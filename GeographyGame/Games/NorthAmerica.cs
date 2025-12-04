@@ -1,16 +1,19 @@
 ﻿namespace GeographyGame.Games;
 
-public sealed record Tile(string Name, string ISO, int CountInDeck, string[] BordersISOs)
+internal sealed record Tile(string Name, string ISO, int CountInDeck, string[] BordersISOs)
 {
     public override int GetHashCode() => ISO.GetHashCode();
     public bool Equals(Tile? obj) => obj is not null && ISO == obj.ISO;
 }
 
-public record Deck(Tile[] Tiles);
+internal sealed record Player(List<Tile> Tiles)
+{
+    public Tile? TileInHand { get; set; }
+}
 
 public class NorthAmerica
 {
-    private readonly Tile[] tiles = [
+    private static readonly Tile[] tiles = [
         new("Atlantic Ocean", "$AO", 2, ["AIA", "ATG", "BHS", "BLM", "BMU", "BQ-SA", "BQ-SE", "BRB", "CAN", "CUB", "DOM", "DMA", "GLP", "GRD", "GRL", "HTI", "LCA", "MAF", "MEX", "MTQ", "PRI", "KNA", "MSR", "SPM", "SXM", "TCA", "TTO", "USA", "VCT", "VGB"]),
         new("Pacific Ocean", "$PO", 1, ["CAN", "CRI", "GTM", "MEX", "NIC", "PAN", "SLV", "USA"]),
         new("Caribbean Sea", "$CS", 2, ["ABW", "AIA", "ATG", "BHS", "BLM", "BLZ", "BQ-BO", "BQ-SA", "BQ-SE", "BRB", "CRI", "CUB", "CUW", "CYM", "DOM", "DMA", "GLP", "GTM", "GRD", "HND", "HTI", "JAM", "LCA", "MAF", "MTQ", "NIC", "PAN", "PRI", "KNA", "MEX", "MSR", "SXM", "TCA", "TTO", "VCT", "VGB", "VIR"]),
@@ -59,5 +62,58 @@ public class NorthAmerica
         new("Sint Maarten", "SXM", 1, ["$AO", "$CS", "AIA", "BLM", "MAF"])
     ];
 
-    internal Deck Deck => new([.. tiles.SelectMany(s => Enumerable.Repeat(s, s.CountInDeck))]);
+    internal List<Tile> Deck { get; } = [.. tiles.SelectMany(s => Enumerable.Repeat(s, s.CountInDeck)).Shuffle()];
+
+    internal List<Tile> Discards { get; } = [];
+
+    internal List<Player> Players { get; } = [];
+
+    private int currentPlayerIndex = 0;
+    internal Player CurrentPlayer { get => Players[currentPlayerIndex]; }
+
+    public void DrawCard()
+    {
+        if (Deck.Count == 0)
+        {
+            Deck.AddRange(Discards);
+            Discards.Clear();
+        }
+
+        CurrentPlayer.TileInHand = Deck[0];
+        Deck.RemoveAt(0);
+    }
+
+    public void DiscardCard()
+    {
+        if (CurrentPlayer.TileInHand is null)
+        {
+            throw new Exception("Current player does not have card in hand");
+        }
+
+        Discards.Add(CurrentPlayer.TileInHand);
+        CurrentPlayer.TileInHand = null;
+    }
+
+    public bool HasCurrentPlayerWon()
+    {
+        // todo: ensure player has full hand
+
+        for (int i = 1; i < CurrentPlayer.Tiles.Count; i++)
+        {
+            var previousTile = CurrentPlayer.Tiles[i - 1];
+            var tile = CurrentPlayer.Tiles[i];
+            
+            if (!previousTile.BordersISOs.Contains(tile.ISO))
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    public void EndTurn()
+    {
+        currentPlayerIndex = (currentPlayerIndex + 1) % Players.Count;
+    }
 }
