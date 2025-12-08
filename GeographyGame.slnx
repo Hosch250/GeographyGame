@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="GeographyGame.AppHost/GeographyGame.AppHost.csproj" />
+  <Project Path="GeographyGame.Console/GeographyGame.Console.csproj" Id="52c0cdbf-2e73-4c70-ac7d-0999da24e672" />
+  <Project Path="GeographyGame.Games/GeographyGame.Games.csproj" Id="7a485e28-60df-4cca-9227-f5c5a5c0aa21" />
   <Project Path="GeographyGame.ServiceDefaults/GeographyGame.ServiceDefaults.csproj" />
   <Project Path="GeographyGame/GeographyGame.csproj" />
 </Solution>
