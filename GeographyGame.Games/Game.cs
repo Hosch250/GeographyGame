@@ -17,7 +17,7 @@ public enum TileSet
 {
     NorthAmerica = 0,
 }
-public record CreateGameEvent(List<Tile> Deck);
+public record CreateGameEvent(TileSet TileSet, List<Tile> Deck);
 
 public record PlayerJoinEvent(Guid Id, string Name);
 
@@ -44,8 +44,8 @@ public class Game(Guid id)
 
     public Tile?[] LastDiscards { get => Discards.Select(s => s.LastOrDefault()).ToArray(); }
 
-    public int MinPlayers { get; } = 2;
-    public int MaxPlayers { get; } = 4;
+    public const int MinPlayers = 2;
+    public const int MaxPlayers = 4;
     public List<Player> Players { get; } = [];
 
     public Player? WinningPlayer

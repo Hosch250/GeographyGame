@@ -22,7 +22,7 @@ public class GameManager(ISqlContext sqlContext)
     public async Task<Game> CreateGameAsync(Guid playerId, TileSet tileSet)
     {
         var game = new Game(Guid.NewGuid());
-        var ev = new CreateGameEvent(tileSet switch
+        var ev = new CreateGameEvent(tileSet, tileSet switch
         {
             TileSet.NorthAmerica => NorthAmericaDeck.Tiles,
             _ => throw new NotImplementedException()
