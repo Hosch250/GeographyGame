@@ -1,39 +1,50 @@
-﻿using GeographyGame.Games;
+﻿using GeographyGame.Console;
+using GeographyGame.Database.Extensions;
+using GeographyGame.Games;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
 using System.Text;
-using System.Text.Json;
 
-var game = new Game();
-game.HandleEvent(new GameEvent(GameEventType.CreateGame, JsonDocument.Parse(JsonSerializer.Serialize(new CreateGameEvent(Deck.NorthAmerica)))));
+var config = new ConfigurationBuilder()
+    .AddJsonFile("appsettings.json")
+    .Build();
+
+var services = new ServiceCollection();
+var sp = services.AddDatabase(config)
+    .AddTransient<GameManager>()
+    .BuildServiceProvider();
+
+var gameManager = sp.GetRequiredService<GameManager>();
+
+Guid[] playerIds = [ Guid.NewGuid(), Guid.NewGuid(), Guid.NewGuid() ];
+
+var game = await gameManager.CreateGameAsync(playerIds[0], TileSet.NorthAmerica);
 
 // step one: players are joining the game
-var playerNames = new[]
-{
-    "Meg", "Joe", "Kim"
-};
+string[] playerNames = [ "Meg", "Joe", "Kim" ];
 for (var i = 0; i < 3; i++)
 {
-    var data = new PlayerJoinEvent(playerNames[i]);
-    game.HandleEvent(new GameEvent(GameEventType.PlayerJoin, JsonDocument.Parse(JsonSerializer.Serialize(data))));
+    var data = new PlayerJoinEvent(playerIds[i], playerNames[i]);
+    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(playerIds[i], GameEventType.PlayerJoin, data.ToJsonDocument()));
 }
 
 // step two: players are seeding their decks
 while (game.CurrentPlayer.IsSeeding)
 {
-    var currentPlayer = game.CurrentPlayer;
-    Console.WriteLine($"{currentPlayer.Name} is playing");
+    Console.WriteLine($"{game.CurrentPlayer.Name} is playing");
 
     var drawData = new DrawTileEvent(DrawFromEnum.Deck);
-    game.HandleEvent(new GameEvent(GameEventType.DrawTile, JsonDocument.Parse(JsonSerializer.Serialize(drawData))));
+    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DrawTile, drawData.ToJsonDocument()));
 
-    Console.WriteLine($"{currentPlayer.Name} draws {currentPlayer.TileInHand!.Name}");
-    Console.WriteLine("Current deck: {0}", FormatPlayerDeck(currentPlayer.Tiles));
+    Console.WriteLine($"{game.CurrentPlayer.Name} draws {game.CurrentPlayer.TileInHand!.Name}");
+    Console.WriteLine("Current deck: {0}", FormatPlayerDeck(game.CurrentPlayer.Tiles));
     Console.Write("Which tile do you wish to place your card in? ");
     var input = Console.ReadLine();
 
     var index = int.Parse(input!);
 
     var playData = new PlayTileEvent(index);
-    game.HandleEvent(new GameEvent(GameEventType.PlayTile, JsonDocument.Parse(JsonSerializer.Serialize(playData))));
+    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.PlayTile, playData.ToJsonDocument()));
 
     Console.WriteLine();
 }
@@ -41,9 +52,8 @@ while (game.CurrentPlayer.IsSeeding)
 // step three: playing the actual game
 while (game.WinningPlayer == null)
 {
-    var currentPlayer = game.CurrentPlayer;
-    Console.WriteLine($"{currentPlayer.Name} is playing");
-    Console.WriteLine("Current deck: {0}", FormatPlayerDeck(currentPlayer.Tiles));
+    Console.WriteLine($"{game.CurrentPlayer.Name} is playing");
+    Console.WriteLine("Current deck: {0}", FormatPlayerDeck(game.CurrentPlayer.Tiles));
 
     var input = "N";
     if (game.LastDiscard is not null)
@@ -53,9 +63,9 @@ while (game.WinningPlayer == null)
     }
 
     var drawData = new DrawTileEvent(input!.ToUpper() == "Y" ? DrawFromEnum.Discard : DrawFromEnum.Deck);
-    game.HandleEvent(new GameEvent(GameEventType.DrawTile, JsonDocument.Parse(JsonSerializer.Serialize(drawData))));
+    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DrawTile, drawData.ToJsonDocument()));
 
-    Console.WriteLine($"{currentPlayer.Name} draws {currentPlayer.TileInHand!.Name} ({currentPlayer.TileInHand!.ISO})");
+    Console.WriteLine($"{game.CurrentPlayer.Name} draws {game.CurrentPlayer.TileInHand!.Name} ({game.CurrentPlayer.TileInHand!.ISO})");
     Console.Write("Which tile do you wish to place your card in? ");
     input = Console.ReadLine();
 
@@ -64,14 +74,14 @@ while (game.WinningPlayer == null)
     if (index != -1)
     {
         var playData = new PlayTileEvent(index);
-        game.HandleEvent(new GameEvent(GameEventType.PlayTile, JsonDocument.Parse(JsonSerializer.Serialize(playData))));
+        game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.PlayTile, playData.ToJsonDocument()));
     }
 
-    Console.WriteLine($"Discarding {currentPlayer.TileInHand.ISO}");
+    Console.WriteLine("Resulting deck: {0}", FormatPlayerDeck(game.CurrentPlayer.Tiles));
+    Console.WriteLine($"Discarding {game.CurrentPlayer.TileInHand!.ISO}");
 
-    game.HandleEvent(new GameEvent(GameEventType.DiscardTile));
+    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DiscardTile, new DiscardTileEvent().ToJsonDocument()));
 
-    Console.WriteLine("Resulting deck: {0}", FormatPlayerDeck(currentPlayer.Tiles));
     Console.WriteLine();
 }
 

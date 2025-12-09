@@ -1,4 +1,6 @@
-﻿namespace GeographyGame.Database;
+﻿using System.Text.Json;
+
+namespace GeographyGame.Database;
 
 public static class Utilities
 {
@@ -7,4 +9,10 @@ public static class Utilities
 
     public static Guid FromTinyUuid(this string guid) =>
         new(Convert.FromBase64String((guid + "==").Replace('-', '+').Replace('_', '/')));
+
+
+    extension(object obj)
+    {
+        public JsonDocument ToJsonDocument() => JsonDocument.Parse(JsonSerializer.Serialize(obj));
+    }
 }

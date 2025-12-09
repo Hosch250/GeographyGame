@@ -1,7 +1,4 @@
-﻿using GeographyGame.Database.Models;
-using GeographyGame.Games.Database;
-using GeographyGame.Games.Decks;
-using System.Text.Json;
+﻿using GeographyGame.Games.Decks;
 
 namespace GeographyGame.Games;
 
@@ -18,11 +15,11 @@ public sealed record Player(Guid Id, string Name, Tile?[] Tiles)
     public bool IsSeeding { get => Tiles.Any(a => a is null); }
 }
 
-public enum Deck
+public enum TileSet
 {
     NorthAmerica = 0,
 }
-public record CreateGameEvent(Deck Deck);
+public record CreateGameEvent(List<Tile> Deck);
 
 public record PlayerJoinEvent(Guid Id, string Name);
 
@@ -31,11 +28,11 @@ public record DrawTileEvent(DrawFromEnum DrawFrom);
 
 public record PlayTileEvent(int AtIndex);
 
-public record DiscardTileEvent(int AtIndex);
+public record DiscardTileEvent();
 
-public class Game
+public class Game(Guid id)
 {
-    public Guid Id { get; private set; }
+    public Guid Id => id;
 
     internal List<Tile> Deck { get; } = [];
     internal List<Tile> Discards { get; } = [];
@@ -86,17 +83,16 @@ public class Game
             throw new Exception("Game has already been created");
         }
 
-        var deck = ev.Deck switch
-        {
-            Games.Deck.NorthAmerica => NorthAmericaDeck.Tiles,
-            _ => throw new NotImplementedException()
-        };
-
-        Deck.AddRange(deck);
+        Deck.AddRange(ev.Deck);
     }
 
     internal void Handle(PlayerJoinEvent ev)
     {
+        if (Players.Count == MaxPlayers)
+        {
+            throw new Exception("Player limit hit");
+        }
+
         var emptyDeck = new Tile[10];
         Array.Fill(emptyDeck, null);
 

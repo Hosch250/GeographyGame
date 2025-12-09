@@ -1,4 +1,5 @@
-﻿using System.Text.Json;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Text.Json;
 
 namespace GeographyGame.Database.Models;
 
@@ -8,6 +9,9 @@ public class Game
     public string FriendlyId => Id.ToTinyUuid();
 
     public virtual List<Event> Events { get; } = [];
+
+    [Timestamp]
+    public byte[] Version { get; set; } = null!;
 }
 
 public class Event
