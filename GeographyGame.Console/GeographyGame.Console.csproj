@@ -8,7 +8,9 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\GeographyGame.Database\GeographyGame.Database.csproj" />
     <ProjectReference Include="..\GeographyGame.Games\GeographyGame.Games.csproj" />
+    <ProjectReference Include="..\GeographyGame.ServiceDefaults\GeographyGame.ServiceDefaults.csproj" />
   </ItemGroup>
 
 </Project>

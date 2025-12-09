@@ -1,8 +1,9 @@
-﻿using GeographyGame.Games.NorthAmerica;
+﻿using GeographyGame.Games;
 using System.Text;
 using System.Text.Json;
 
-var game = new NorthAmerica();
+var game = new Game();
+game.HandleEvent(new GameEvent(GameEventType.CreateGame, JsonDocument.Parse(JsonSerializer.Serialize(new CreateGameEvent(Deck.NorthAmerica)))));
 
 // step one: players are joining the game
 var playerNames = new[]
