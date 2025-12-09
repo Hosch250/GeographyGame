@@ -11,10 +11,11 @@ public enum GameEventType
     Unknown = 0,
     CreateGame = 1,
     PlayerJoin = 2,
-    DrawTile = 3,
-    PlayTile = 4,
-    DiscardTile = 5,
-    RevealDiscards = 6,
+    PlayerLeave = 3,
+    DrawTile = 4,
+    PlayTile = 5,
+    DiscardTile = 6,
+    RevealDiscards = 7,
 }
 
 public class GameManager(ISqlContext sqlContext)
@@ -60,7 +61,7 @@ public class GameManager(ISqlContext sqlContext)
         return game;
     }
 
-    private async Task<(GeographyGame.Database.Models.Game, Game)> LoadGameAsync(Guid id)
+    public async Task<(GeographyGame.Database.Models.Game, Game)> LoadGameAsync(Guid id)
     {
         var dbRecord = await sqlContext.Games.Include(i => i.Events).FirstOrDefaultAsync(f => f.Id == id) ?? throw new Exception($"Key '{id}' was not found");
 
@@ -79,6 +80,7 @@ public class GameManager(ISqlContext sqlContext)
         {
             GameEventType.CreateGame => gameEvent.Data.Deserialize<CreateGameEvent>()!,
             GameEventType.PlayerJoin => gameEvent.Data.Deserialize<PlayerJoinEvent>()!,
+            GameEventType.PlayerLeave => gameEvent.Data.Deserialize<PlayerLeaveEvent>()!,
             GameEventType.DrawTile => gameEvent.Data.Deserialize<DrawTileEvent>()!,
             GameEventType.PlayTile => gameEvent.Data.Deserialize<PlayTileEvent>()!,
             GameEventType.DiscardTile => gameEvent.Data.Deserialize<DiscardTileEvent>()!,

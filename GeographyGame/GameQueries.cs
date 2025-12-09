@@ -6,27 +6,32 @@ using System.Text.Json;
 
 namespace GeographyGame;
 
-public record JoinableGame(TileSet Region, int PlayerCount, DateTime LastActiveOn);
+public record JoinableGame(Guid Id, TileSet Region, int PlayerCount, DateTime LastActiveOn);
 public record NetworkGame(string[] PlayerNames, List<Tile>[] Discards);
 
-public class GameQueries(ISqlContext sqlContext)
+public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
 {
-    public List<JoinableGame> GetJoinableGames()
+    public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync()
     {
-        var playerJoin = (int)GameEventType.PlayerJoin;
-
-        var games = sqlContext.Games
-            .Where(w => w.Events.Count(w => w.EventType == playerJoin) < Game.MaxPlayers)   // these games have slots open still
-            .Where(w => w.Events.Count(w => w.EventType > playerJoin) == 0)                 // and they have not yet been started
+        var games = await sqlContext.Games
+            .Where(w => (w.Events.Count(w => w.EventType == (int)GameEventType.PlayerJoin) - w.Events.Count(w => w.EventType == (int)GameEventType.PlayerLeave)) < Game.MaxPlayers)     // these games have slots open still
+            .Where(w => w.Events.Count(w => w.EventType > (int)GameEventType.PlayerLeave) == 0)                                                                                          // and they have not yet been started
             .Include(i => i.Events)
-            .ToList();
+            .ToListAsync();
 
         return games
             .Select(s =>
                 new JoinableGame(
+                    s.Id,
                     s.Events.Single(s => s.EventType == (int)GameEventType.CreateGame).EventData!.Deserialize<CreateGameEvent>()!.TileSet,
-                    s.Events.Count(s => s.EventType == playerJoin),
+                    s.Events.Count(s => s.EventType == (int)GameEventType.PlayerJoin),
                     s.Events.OrderByDescending(o => o.CreatedOn).First().CreatedOn))
             .ToList();
+    }
+
+    public async ValueTask<NetworkGame> GetGameAsync(Guid gameId)
+    {
+        var (_, game) = await gameManager.LoadGameAsync(gameId);
+        return new NetworkGame(game.Players.Select(s => s.Name).ToArray(), game.Discards);
     }
 }

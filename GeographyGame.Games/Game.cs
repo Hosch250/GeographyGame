@@ -21,6 +21,8 @@ public record CreateGameEvent(TileSet TileSet, List<Tile> Deck);
 
 public record PlayerJoinEvent(Guid Id, string Name);
 
+public record PlayerLeaveEvent(Guid Id);
+
 public enum DrawFromEnum { Deck, Discard1, Discard2, Discard3 }
 public record DrawTileEvent(DrawFromEnum DrawFrom);
 
@@ -33,10 +35,13 @@ public record RevealDiscardsEvent();
 
 public class Game(Guid id)
 {
+    public const int MinPlayers = 2;
+    public const int MaxPlayers = 4;
+
     public Guid Id => id;
 
     internal List<Tile> Deck { get; private set; } = [];
-    internal List<Tile>[] Discards { get; private set; } = [[], [], []];
+    public List<Tile>[] Discards { get; private set; } = [[], [], []];
 
 
     private int currentPlayerIndex = 0;
@@ -44,8 +49,6 @@ public class Game(Guid id)
 
     public Tile?[] LastDiscards { get => Discards.Select(s => s.LastOrDefault()).ToArray(); }
 
-    public const int MinPlayers = 2;
-    public const int MaxPlayers = 4;
     public List<Player> Players { get; } = [];
 
     public Player? WinningPlayer
@@ -98,6 +101,16 @@ public class Game(Guid id)
         Array.Fill(emptyDeck, null);
 
         Players.Add(new Player(ev.Id, ev.Name, emptyDeck));
+    }
+
+    internal void Handle(PlayerLeaveEvent ev)
+    {
+        if (Discards.Any(a => a.Count > 0))
+        {
+            throw new Exception("Game has already started");
+        }
+
+        Players.RemoveAll(player => player.Id == ev.Id);
     }
 
     internal void Handle(DrawTileEvent ev)
