@@ -1,6 +1,4 @@
-﻿using GeographyGame.Games.Decks;
-
-namespace GeographyGame.Games;
+﻿namespace GeographyGame.Games;
 
 public sealed record Tile(string Name, string ISO, int CountInDeck, string[] BordersISOs)
 {
@@ -23,25 +21,28 @@ public record CreateGameEvent(List<Tile> Deck);
 
 public record PlayerJoinEvent(Guid Id, string Name);
 
-public enum DrawFromEnum { Deck, Discard }
+public enum DrawFromEnum { Deck, Discard1, Discard2, Discard3 }
 public record DrawTileEvent(DrawFromEnum DrawFrom);
 
 public record PlayTileEvent(int AtIndex);
 
-public record DiscardTileEvent();
+public enum DiscardToEnum { Discard1, Discard2, Discard3 }
+public record DiscardTileEvent(DiscardToEnum DiscardTo);
+
+public record RevealDiscardsEvent();
 
 public class Game(Guid id)
 {
     public Guid Id => id;
 
-    internal List<Tile> Deck { get; } = [];
-    internal List<Tile> Discards { get; } = [];
+    internal List<Tile> Deck { get; private set; } = [];
+    internal List<Tile>[] Discards { get; private set; } = [[], [], []];
 
 
     private int currentPlayerIndex = 0;
     public Player CurrentPlayer { get => Players[currentPlayerIndex]; }
 
-    public Tile? LastDiscard { get => Discards.LastOrDefault(); }
+    public Tile?[] LastDiscards { get => Discards.Select(s => s.LastOrDefault()).ToArray(); }
 
     public int MinPlayers { get; } = 2;
     public int MaxPlayers { get; } = 4;
@@ -106,18 +107,16 @@ public class Game(Guid id)
             throw new Exception("Current player has already drawn a tile");
         }
 
-        if (Deck.Count == 0 && Discards.Count == 0)
-        {
-            throw new Exception("Corrupted game state!");
-        }
-
         if (ev.DrawFrom == DrawFromEnum.Deck)
         {
             if (Deck.Count == 0)
             {
-                // question: should the discard pile be shuffled?
-                Deck.AddRange(Discards);
-                Discards.Clear();
+                Deck.AddRange(Discards[0][0..^1]);
+                Deck.AddRange(Discards[1][0..^1]);
+                Deck.AddRange(Discards[2][0..^1]);
+                Deck = Deck.Shuffle().ToList();
+
+                Discards = [[Discards[0][^1]], [Discards[1][^1]], [Discards[2][^1]]];
             }
 
             CurrentPlayer.TileInHand = Deck[0];
@@ -125,13 +124,16 @@ public class Game(Guid id)
         }
         else
         {
-            if (Deck.Count == 0)
+            var discardIndex = ev.DrawFrom switch
             {
-                throw new Exception("No tiles in discard");
-            }
+                DrawFromEnum.Discard1 => 0,
+                DrawFromEnum.Discard2 => 1,
+                DrawFromEnum.Discard3 => 2,
+                _ => throw new NotImplementedException(),
+            };
 
-            CurrentPlayer.TileInHand = Discards[^1];
-            Discards.RemoveAt(Discards.Count - 1);
+            CurrentPlayer.TileInHand = Discards[discardIndex][^1];
+            Discards[discardIndex].RemoveAt(Discards[discardIndex].Count - 1);
         }
     }
 
@@ -172,15 +174,68 @@ public class Game(Guid id)
             throw new Exception("Current player has not drawn a tile");
         }
 
-        Discards.Add(CurrentPlayer.TileInHand);
+        if (Discards.Any(a => a.Count == 0) && Discards.FirstIndexOf(a => a.Count == 0) != (int)ev.DiscardTo)
+        {
+            throw new Exception("Invalid discard pile");
+        }
+
+        var discardIndex = ev.DiscardTo switch
+        {
+            DiscardToEnum.Discard1 => 0,
+            DiscardToEnum.Discard2 => 1,
+            DiscardToEnum.Discard3 => 2,
+            _ => throw new NotImplementedException(),
+        };
+
+        Discards[discardIndex].Add(CurrentPlayer.TileInHand);
         CurrentPlayer.TileInHand = null;
 
         // discarding a tile ends a player's turn
         EndTurn();
     }
 
+    internal void Handle(RevealDiscardsEvent ev)
+    {
+        if (Discards.Any(a => a.Count > 0))
+        {
+            throw new Exception("Game has already started");
+        }
+
+        SeedDiscard(0);
+        SeedDiscard(1);
+        SeedDiscard(2);
+
+        void SeedDiscard(int index)
+        {
+            Discards[index].Add(Deck[0]);
+            Deck.RemoveAt(0);
+        }
+    }
+
     private void EndTurn()
     {
         currentPlayerIndex = (currentPlayerIndex + 1) % Players.Count;
+    }
+}
+
+static class Extensions
+{
+    extension<TSource>(IEnumerable<TSource> source)
+    {
+        public int FirstIndexOf(Func<TSource, bool> predicate)
+        {
+            var i = 0;
+            foreach (var item in source)
+            {
+                if (predicate(item))
+                {
+                    return i;
+                }
+
+                i++;
+            }
+
+            return -1;
+        }
     }
 }

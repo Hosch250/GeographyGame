@@ -13,7 +13,8 @@ public enum GameEventType
     PlayerJoin = 2,
     DrawTile = 3,
     PlayTile = 4,
-    DiscardTile = 5
+    DiscardTile = 5,
+    RevealDiscards = 6,
 }
 
 public class GameManager(ISqlContext sqlContext)
@@ -81,6 +82,7 @@ public class GameManager(ISqlContext sqlContext)
             GameEventType.DrawTile => gameEvent.Data.Deserialize<DrawTileEvent>()!,
             GameEventType.PlayTile => gameEvent.Data.Deserialize<PlayTileEvent>()!,
             GameEventType.DiscardTile => gameEvent.Data.Deserialize<DiscardTileEvent>()!,
+            GameEventType.RevealDiscards => gameEvent.Data.Deserialize<RevealDiscardsEvent>()!,
             _ => throw new NotImplementedException()
         };
 

@@ -20,7 +20,7 @@ Guid[] playerIds = [ Guid.NewGuid(), Guid.NewGuid(), Guid.NewGuid() ];
 
 var game = await gameManager.CreateGameAsync(playerIds[0], TileSet.NorthAmerica);
 
-// step one: players are joining the game
+// step 1: players are joining the game
 string[] playerNames = [ "Meg", "Joe", "Kim" ];
 for (var i = 0; i < 3; i++)
 {
@@ -28,7 +28,7 @@ for (var i = 0; i < 3; i++)
     game = await gameManager.HandleEventAsync(game.Id, new GameEvent(playerIds[i], GameEventType.PlayerJoin, data.ToJsonDocument()));
 }
 
-// step two: players are seeding their decks
+// step 2: players are seeding their decks
 while (game.CurrentPlayer.IsSeeding)
 {
     Console.WriteLine($"{game.CurrentPlayer.Name} is playing");
@@ -49,20 +49,19 @@ while (game.CurrentPlayer.IsSeeding)
     Console.WriteLine();
 }
 
-// step three: playing the actual game
+// step 3: seed the initial discard piles
+game = await gameManager.HandleEventAsync(game.Id, new GameEvent(playerIds[0], GameEventType.RevealDiscards, new RevealDiscardsEvent().ToJsonDocument()));
+
+// step 4: playing the actual game
 while (game.WinningPlayer == null)
 {
     Console.WriteLine($"{game.CurrentPlayer.Name} is playing");
     Console.WriteLine("Current deck: {0}", FormatPlayerDeck(game.CurrentPlayer.Tiles));
 
-    var input = "N";
-    if (game.LastDiscard is not null)
-    {
-        Console.Write($"The last discard was {game.LastDiscard?.ISO ?? ""}--do you wish to draw it? ");
-        input = Console.ReadLine();
-    }
+    Console.Write($"The top discards are (1): {game.LastDiscards[0]!.ISO}, (2): {game.LastDiscards[1]!.ISO}, and (3): {game.LastDiscards[2]!.ISO}. Choose the respective number, or 0 to draw from the deck: ");
+    var input = Console.ReadLine();
 
-    var drawData = new DrawTileEvent(input!.ToUpper() == "Y" ? DrawFromEnum.Discard : DrawFromEnum.Deck);
+    var drawData = new DrawTileEvent(Enum.Parse<DrawFromEnum>(input!));
     game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DrawTile, drawData.ToJsonDocument()));
 
     Console.WriteLine($"{game.CurrentPlayer.Name} draws {game.CurrentPlayer.TileInHand!.Name} ({game.CurrentPlayer.TileInHand!.ISO})");
@@ -78,9 +77,10 @@ while (game.WinningPlayer == null)
     }
 
     Console.WriteLine("Resulting deck: {0}", FormatPlayerDeck(game.CurrentPlayer.Tiles));
-    Console.WriteLine($"Discarding {game.CurrentPlayer.TileInHand!.ISO}");
+    Console.Write($"Choose a discard pile to discard {game.CurrentPlayer.TileInHand!.ISO} to: ");
+    input = Console.ReadLine();
 
-    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DiscardTile, new DiscardTileEvent().ToJsonDocument()));
+    game = await gameManager.HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DiscardTile, new DiscardTileEvent(Enum.Parse<DiscardToEnum>(input!)).ToJsonDocument()));
 
     Console.WriteLine();
 }
