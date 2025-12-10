@@ -14,6 +14,7 @@ import {
 import { parseISO } from "date-fns";
 import { useEffect, useState } from "react";
 import { sortBy } from "lodash";
+import env from "./environment";
 
 export default function Home() {
   return (
@@ -69,7 +70,7 @@ function JoinAGame() {
   useEffect(() => {
     const fetchData = async () => {
       const response = await fetch(
-        "/api/games/joinable"
+        `${env.apiServer}/api/games/joinable`
       );
       const json = await response.json();
       updateGames(
