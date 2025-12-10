@@ -69,7 +69,7 @@ function JoinAGame() {
   useEffect(() => {
     const fetchData = async () => {
       const response = await fetch(
-        "https://geographygame.dev.localhost:7272/api/games/joinable"
+        "/api/games/joinable"
       );
       const json = await response.json();
       updateGames(
