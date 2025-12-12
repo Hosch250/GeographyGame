@@ -1,7 +1,9 @@
 using GeographyGame;
+using GeographyGame.Database;
 using GeographyGame.Database.Extensions;
 using GeographyGame.Games;
 using Microsoft.AspNetCore.Mvc;
+using System.Text.Json;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -31,6 +33,26 @@ builder.Services
 
 var app = builder.Build();
 
+app.Use((context, next) =>
+{
+    if (!context.Request.Cookies.ContainsKey("userId"))
+    {
+        var userId = Guid.NewGuid().ToString();
+        foreach (var corsOrigins in builder.Configuration.GetSection("Cors:Origins").Get<string[]>()!)
+        {
+            context.Response.Cookies.Append("userId", userId.ToString(), new CookieOptions
+            {
+                HttpOnly = true,
+                IsEssential = true,
+                Secure = true,
+                Expires = DateTime.UtcNow.AddDays(1)
+            });
+        }
+    }
+
+    return next(context);
+});
+
 if (!app.Environment.IsDevelopment())
 {
     // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
@@ -52,6 +74,32 @@ app.MapGet("/api/games/{id}", async (Guid id, [FromServices] GameQueries queries
 app.MapGet("/api/games/joinable", async ([FromServices] GameQueries queries) =>
 {
     return await queries.GetJoinableGamesAsync();
+});
+
+app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
+{
+    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
+    {
+        return Results.Unauthorized();
+    }
+
+    var playerId = Guid.Parse(context.HttpContext.Request.Cookies["userId"]!);
+    var game = await gameManager.CreateGameAsync(playerId, tileSet);
+
+    return Results.Ok(new NetworkGame(game));
+});
+
+app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
+{
+    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
+    {
+        return Results.Unauthorized();
+    }
+
+    var playerId = Guid.Parse(context.HttpContext.Request.Cookies["userId"]!);
+    var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(playerId, eventType, body));
+
+    return Results.Ok(new NetworkGame(game));
 });
 
 app.MapFallbackToFile("/index.html");

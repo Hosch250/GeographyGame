@@ -97,6 +97,11 @@ public class Game(Guid id)
             throw new Exception("Player limit hit");
         }
 
+        if (Players.Any(a => a.Id == ev.Id))
+        {
+            throw new Exception("You are already in the game");
+        }
+
         var emptyDeck = new Tile[10];
         Array.Fill(emptyDeck, null);
 
