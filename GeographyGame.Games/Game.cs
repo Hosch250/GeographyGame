@@ -43,7 +43,6 @@ public class Game(Guid id)
     internal List<Tile> Deck { get; private set; } = [];
     public List<Tile>[] Discards { get; private set; } = [[], [], []];
 
-
     private int currentPlayerIndex = 0;
     public Player CurrentPlayer { get => Players[currentPlayerIndex]; }
 
@@ -233,27 +232,5 @@ public class Game(Guid id)
     private void EndTurn()
     {
         currentPlayerIndex = (currentPlayerIndex + 1) % Players.Count;
-    }
-}
-
-static class Extensions
-{
-    extension<TSource>(IEnumerable<TSource> source)
-    {
-        public int FirstIndexOf(Func<TSource, bool> predicate)
-        {
-            var i = 0;
-            foreach (var item in source)
-            {
-                if (predicate(item))
-                {
-                    return i;
-                }
-
-                i++;
-            }
-
-            return -1;
-        }
     }
 }

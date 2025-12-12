@@ -4,17 +4,21 @@ import {
   Box,
   CardActionArea,
   CardContent,
+  Divider,
   Grid,
+  IconButton,
   List,
   ListItem,
-  ListItemButton,
   Stack,
   Typography,
 } from "@mui/material";
 import { parseISO } from "date-fns";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { sortBy } from "lodash";
 import env from "./environment";
+import type { JoinableGame, Game } from "./types/types";
+import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
+import { useNavigate } from "react-router-dom";
 
 export default function Home() {
   return (
@@ -26,6 +30,27 @@ export default function Home() {
 }
 
 function GameList() {
+  const navigate = useNavigate();
+
+  const createGame = useCallback(
+    (tileSet: number) => {
+      const fetchData = async () => {
+        const response = await fetch(
+          `${env.apiServer}/api/games/create/${tileSet}`,
+          {
+            method: "POST",
+          }
+        );
+        const json: Game = await response.json();
+
+        navigate(`/${json.id}`);
+      };
+
+      fetchData();
+    },
+    [navigate]
+  );
+
   return (
     <Box>
       <Typography component="h2" variant="h3">
@@ -33,7 +58,7 @@ function GameList() {
       </Typography>
       <Stack direction="row">
         <Box sx={{ minWidth: 150 }}>
-          <CardActionArea href={`/`}>
+          <CardActionArea onClick={() => createGame(0)}>
             <CardContent
               sx={{
                 alignItems: "center",
@@ -52,27 +77,17 @@ function GameList() {
 }
 
 function JoinAGame() {
-  type gameJson = {
-    id: string;
-    region: number;
-    playerCount: number;
-    lastActiveOn: string;
-  };
+  const navigate = useNavigate();
 
-  type game = {
-    id: string;
-    region: number;
-    playerCount: number;
-    lastActiveOn: Date;
-  };
-
-  const [games, updateGames] = useState<game[]>([]);
+  const [games, updateGames] = useState<JoinableGame[]>([]);
   useEffect(() => {
     const fetchData = async () => {
-      const response = await fetch(
-        `${env.apiServer}/api/games/joinable`
-      );
+      const response = await fetch(`${env.apiServer}/api/games/joinable`);
       const json = await response.json();
+
+      type gameJson = Omit<JoinableGame, "lastActiveOn"> & {
+        lastActiveOn: string;
+      };
       updateGames(
         json.map((m: gameJson) => ({
           ...m,
@@ -84,6 +99,30 @@ function JoinAGame() {
     fetchData();
   }, []);
 
+  const joinGame = useCallback(
+    (gameId: string) => {
+      const fetchData = async () => {
+        const response = await fetch(
+          `${env.apiServer}/api/games/${gameId}/act/2`,
+          {
+            method: "POST",
+            body: JSON.stringify({
+              id: "AB3B0683-68E2-4A58-A799-B72AD29CB582",
+              name: "<Player 2>",
+            }),
+            headers: [["content-type", "application/json"]],
+          }
+        );
+        const json: Game = await response.json();
+
+        navigate(`/${json.id}`);
+      };
+
+      fetchData();
+    },
+    [navigate]
+  );
+
   return (
     <Box>
       <Typography component="h2" variant="h4">
@@ -91,9 +130,9 @@ function JoinAGame() {
       </Typography>
       <nav aria-label="join a game">
         <List>
-          {sortBy(games, ['lastActiveOn']).map((game) => (
-            <ListItem disablePadding key={game.id}>
-              <ListItemButton>
+          {sortBy(games, ["lastActiveOn"]).map((game, index) => (
+            <>
+              <ListItem disablePadding key={game.id}>
                 <Grid
                   container
                   spacing={2}
@@ -110,15 +149,25 @@ function JoinAGame() {
                       </>
                     )}
                   </Grid>
-                  <Grid size="auto">
+                  <Grid size={3}>
                     <FontAwesomeIcon icon={faUsers} />
                     <Typography component="span" sx={{ pl: 1 }} variant="body2">
                       {game.playerCount} Players
                     </Typography>
                   </Grid>
+                  <Grid size="auto">
+                    <IconButton
+                      color="primary"
+                      aria-label="join game"
+                      onClick={() => joinGame(game.id)}
+                    >
+                      <PlayCircleOutlineIcon aria-hidden />
+                    </IconButton>
+                  </Grid>
                 </Grid>
-              </ListItemButton>
-            </ListItem>
+              </ListItem>
+              {index !== games.length - 1 && <Divider />}
+            </>
           ))}
         </List>
       </nav>

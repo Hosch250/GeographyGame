@@ -23,19 +23,23 @@ public class GameManager(ISqlContext sqlContext)
     public async Task<Game> CreateGameAsync(Guid playerId, TileSet tileSet)
     {
         var game = new Game(Guid.NewGuid());
-        var ev = new CreateGameEvent(tileSet, tileSet switch
+
+        var createEv = new CreateGameEvent(tileSet, tileSet switch
         {
             TileSet.NorthAmerica => NorthAmericaDeck.Tiles,
             _ => throw new NotImplementedException()
         });
+        game.Handle(createEv);
 
-        game.Handle(ev);
+        var joinEv = new PlayerJoinEvent(playerId, "<Player 1>");  // todo: populate player name
+        game.Handle(joinEv);
 
         var dbRecord = new GeographyGame.Database.Models.Game
         {
             Id = game.Id
         };
-        AppendEvent(dbRecord, new GameEvent(playerId, GameEventType.CreateGame, ev.ToJsonDocument()));
+        AppendEvent(dbRecord, new GameEvent(playerId, GameEventType.CreateGame, createEv.ToJsonDocument()));
+        AppendEvent(dbRecord, new GameEvent(playerId, GameEventType.PlayerJoin, joinEv.ToJsonDocument()));
 
         sqlContext.Games.Add(dbRecord);
         await sqlContext.SaveChangesAsync();
@@ -78,13 +82,13 @@ public class GameManager(ISqlContext sqlContext)
     {
         dynamic data = (gameEvent.Type) switch
         {
-            GameEventType.CreateGame => gameEvent.Data.Deserialize<CreateGameEvent>()!,
-            GameEventType.PlayerJoin => gameEvent.Data.Deserialize<PlayerJoinEvent>()!,
-            GameEventType.PlayerLeave => gameEvent.Data.Deserialize<PlayerLeaveEvent>()!,
-            GameEventType.DrawTile => gameEvent.Data.Deserialize<DrawTileEvent>()!,
-            GameEventType.PlayTile => gameEvent.Data.Deserialize<PlayTileEvent>()!,
-            GameEventType.DiscardTile => gameEvent.Data.Deserialize<DiscardTileEvent>()!,
-            GameEventType.RevealDiscards => gameEvent.Data.Deserialize<RevealDiscardsEvent>()!,
+            GameEventType.CreateGame => gameEvent.Data.FromJsonDocument<CreateGameEvent>()!,
+            GameEventType.PlayerJoin => gameEvent.Data.FromJsonDocument<PlayerJoinEvent>()!,
+            GameEventType.PlayerLeave => gameEvent.Data.FromJsonDocument<PlayerLeaveEvent>()!,
+            GameEventType.DrawTile => gameEvent.Data.FromJsonDocument<DrawTileEvent>()!,
+            GameEventType.PlayTile => gameEvent.Data.FromJsonDocument<PlayTileEvent>()!,
+            GameEventType.DiscardTile => gameEvent.Data.FromJsonDocument<DiscardTileEvent>()!,
+            GameEventType.RevealDiscards => gameEvent.Data.FromJsonDocument<RevealDiscardsEvent>()!,
             _ => throw new NotImplementedException()
         };
 

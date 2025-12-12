@@ -66,7 +66,7 @@ app.UseCors("allowClientOrigins");
 
 app.MapDefaultEndpoints();
 
-app.MapGet("/api/games/{id}", async (Guid id, [FromServices] GameQueries queries) =>
+app.MapGet("/api/games/{id}", async (string id, [FromServices] GameQueries queries) =>
 {
     return await queries.GetGameAsync(id);
 });

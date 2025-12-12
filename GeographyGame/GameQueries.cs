@@ -2,14 +2,40 @@
 using GeographyGame.Games;
 using GeographyGame.Games.Database;
 using Microsoft.EntityFrameworkCore;
-using System.Text.Json;
 
 namespace GeographyGame;
 
 public record JoinableGame(string Id, TileSet Region, int PlayerCount, DateTime LastActiveOn);
-public record NetworkGame(string Id, string[] PlayerNames, List<Tile>[] Discards)
+
+public enum GameState
 {
-    public NetworkGame(Game game) : this(game.Id.ToTinyUuid(), game.Players.Select(s => s.Name).ToArray(), game.Discards) { }
+    NotStarted,
+    InProgress,
+    Finished
+}
+public record NetworkGame(string Id, GameState GameState, string[] PlayerNames, int CurrentPlayerIndex, List<Tile>[] Discards)
+{
+    public NetworkGame(Game game) : this(
+        game.Id.ToTinyUuid(),
+        GetGameState(game),
+        game.Players.Select(s => s.Name).ToArray(),
+        game.Players.IndexOf(game.CurrentPlayer),
+        game.Discards) { }
+
+    private static GameState GetGameState(Game game)
+    {
+        if (game.Discards.All(a => a.Count == 0))
+        {
+            return GameState.NotStarted;
+        }
+
+        if (game.WinningPlayer is not null)
+        {
+            return GameState.Finished;
+        }
+
+        return GameState.InProgress;
+    }
 }
 
 public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
@@ -26,15 +52,15 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
             .Select(s =>
                 new JoinableGame(
                     s.Id.ToTinyUuid(),
-                    s.Events.Single(s => s.EventType == (int)GameEventType.CreateGame).EventData!.Deserialize<CreateGameEvent>()!.TileSet,
+                    s.Events.Single(s => s.EventType == (int)GameEventType.CreateGame).EventData!.FromJsonDocument<CreateGameEvent>().TileSet,
                     s.Events.Count(s => s.EventType == (int)GameEventType.PlayerJoin),
                     s.Events.OrderByDescending(o => o.CreatedOn).First().CreatedOn))
             .ToList();
     }
 
-    public async ValueTask<NetworkGame> GetGameAsync(Guid gameId)
+    public async ValueTask<NetworkGame> GetGameAsync(string gameId)
     {
-        var (_, game) = await gameManager.LoadGameAsync(gameId);
+        var (_, game) = await gameManager.LoadGameAsync(gameId.FromTinyUuid());
         return new NetworkGame(game);
     }
 }

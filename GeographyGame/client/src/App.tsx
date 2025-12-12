@@ -4,7 +4,7 @@ import {
   createTheme,
   ThemeProvider,
 } from "@mui/material";
-import Home from "./Home";
+import { Outlet } from "react-router-dom";
 
 export default function App() {
   const theme = createTheme({
@@ -16,7 +16,7 @@ export default function App() {
   return (
     <ThemeProvider theme={theme}>
       <Container sx={{ height: "100vh", width: "100vw", overflow: "hidden" }}>
-        <Home />
+        <Outlet />
       </Container>
     </ThemeProvider>
   );
