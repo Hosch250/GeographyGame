@@ -74,12 +74,12 @@ app.MapGet("/api/games/joinable", async ([FromServices] GameQueries queries) =>
 
 app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
 {
-    //if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
-    //{
-    //    return Results.Unauthorized();
-    //}
+    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
+    {
+        return Results.Unauthorized();
+    }
 
-    var playerId = Guid.NewGuid(); // Guid.Parse(context.HttpContext.Request.Cookies["userId"]!);
+    var playerId = Guid.Parse(context.HttpContext.Request.Cookies["userId"]!);
     var game = await gameManager.CreateGameAsync(playerId, tileSet);
 
     return Results.Ok(new NetworkGame(game));
@@ -87,12 +87,12 @@ app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServ
 
 app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
 {
-    //if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
-    //{
-    //    return Results.Unauthorized();
-    //}
+    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
+    {
+        return Results.Unauthorized();
+    }
 
-    var playerId = Guid.NewGuid(); //Guid.Parse(context.HttpContext.Request.Cookies["userId"]!);
+    var playerId = Guid.Parse(context.HttpContext.Request.Cookies["userId"]!);
     var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(playerId, eventType, body));
 
     return Results.Ok(new NetworkGame(game));
