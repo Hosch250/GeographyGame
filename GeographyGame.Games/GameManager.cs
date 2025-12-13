@@ -16,6 +16,7 @@ public enum GameEventType
     PlayTile = 5,
     DiscardTile = 6,
     RevealDiscards = 7,
+    ChangeName = 8
 }
 
 public class GameManager(ISqlContext sqlContext)
@@ -53,7 +54,7 @@ public class GameManager(ISqlContext sqlContext)
 
         // these events can be taken by any player without waiting for "their turn"
         // specific validation of all events is handled inside the game class
-        GameEventType[] nonValidated = [GameEventType.CreateGame, GameEventType.PlayerJoin, GameEventType.PlayerLeave];
+        GameEventType[] nonValidated = [GameEventType.CreateGame, GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName];
         if (!nonValidated.Contains(gameEvent.Type) && gameEvent.PlayerId != game.CurrentPlayer.Id)
         {
             throw new Exception("Wait for your turn");
@@ -91,6 +92,7 @@ public class GameManager(ISqlContext sqlContext)
             GameEventType.PlayTile => gameEvent.Data.FromJsonDocument<PlayTileEvent>()!,
             GameEventType.DiscardTile => gameEvent.Data.FromJsonDocument<DiscardTileEvent>()!,
             GameEventType.RevealDiscards => gameEvent.Data.FromJsonDocument<RevealDiscardsEvent>()!,
+            GameEventType.ChangeName => gameEvent.Data.FromJsonDocument<ChangeNameEvent>()!,
             _ => throw new NotImplementedException()
         };
 

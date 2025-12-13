@@ -18,6 +18,11 @@ export type gameContextType = {
     gameId: string,
     discardTo: "Discard1" | "Discard2" | "Discard3"
   ): Promise<Game>;
+  changeName(
+    gameId: string,
+    playerId: string,
+    playerName: string
+  ): Promise<Game>;
   startGame(gameId: string): Promise<Game>;
 };
 
@@ -36,6 +41,7 @@ export const gameContext = createContext<gameContextType>({
   playTile: notImplemented,
   discardTile: notImplemented,
   startGame: notImplemented,
+  changeName: notImplemented,
 });
 
 export default function GameProvider({ children }: { children: ReactNode }) {
@@ -121,6 +127,16 @@ export default function GameProvider({ children }: { children: ReactNode }) {
     discardTo: "Discard1" | "Discard2" | "Discard3"
   ) => await post<Game>(`api/games/${gameId}/act/6`, { discardTo });
 
+  const changeName = async (
+    gameId: string,
+    playerId: string,
+    playerName: string
+  ) =>
+    await post<Game>(`api/games/${gameId}/act/8`, {
+      id: playerId,
+      newName: playerName,
+    });
+
   const startGame = async (gameId: string) =>
     await post<Game>(`api/games/${gameId}/act/7`, {});
 
@@ -135,6 +151,7 @@ export default function GameProvider({ children }: { children: ReactNode }) {
         drawTile,
         playTile,
         discardTile,
+        changeName,
         startGame,
       }}
     >

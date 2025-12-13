@@ -61,7 +61,7 @@ function GameList() {
               }}
             >
               <FontAwesomeIcon icon={faEarthAmerica} size="3x" />
-              <Typography>North America</Typography>
+              <Typography pt={1}>North America</Typography>
             </CardContent>
           </CardActionArea>
         </Box>
@@ -89,7 +89,7 @@ function JoinAGame() {
         const game = await joinGame(
           gameId,
           "AB3B0683-68E2-4A58-A799-B72AD29CB582",
-          "<Player 2>"
+          ""
         );
 
         navigate(`/${game.id}`);
@@ -100,54 +100,58 @@ function JoinAGame() {
     [navigate, joinGame]
   );
 
+  const gridItemSx = (index: number) =>
+    index !== games.length - 1
+      ? {
+          alignContent: "center",
+          borderBottom: "var(--Grid-borderWidth) solid",
+          borderColor: "divider",
+        }
+      : { alignContent: "center" };
+
   return (
     <Box>
       <Typography component="h2" variant="h4">
         Join a Game
       </Typography>
-      <nav aria-label="join a game">
-        <List>
-          {orderBy(games, ["lastActiveOn"], ['desc']).map((game, index) => (
-            <>
-              <ListItem disablePadding key={game.id}>
-                <Grid
-                  container
-                  spacing={2}
-                  size="grow"
-                  sx={{ alignItems: "center" }}
-                >
-                  <Grid size={3}>
-                    {game.region === 0 && (
-                      <>
-                        <FontAwesomeIcon icon={faEarthAmerica} />
-                        <Typography component="span" sx={{ pl: 1 }}>
-                          North America
-                        </Typography>
-                      </>
-                    )}
-                  </Grid>
-                  <Grid size={3}>
-                    <FontAwesomeIcon icon={faUsers} />
-                    <Typography component="span" sx={{ pl: 1 }} variant="body2">
-                      {game.playerCount} Players
-                    </Typography>
-                  </Grid>
-                  <Grid size="auto">
-                    <IconButton
-                      color="primary"
-                      aria-label="join game"
-                      onClick={() => joinGameClick(game.id)}
-                    >
-                      <PlayCircleOutlineIcon aria-hidden />
-                    </IconButton>
-                  </Grid>
-                </Grid>
-              </ListItem>
-              {index !== games.length - 1 && <Divider />}
-            </>
-          ))}
-        </List>
-      </nav>
+      <Grid
+        container
+        size="grow"
+        sx={{
+          "--Grid-borderWidth": "1px",
+          borderColor: "divider",
+        }}
+      >
+        {orderBy(games, ["lastActiveOn"], ["desc"]).map((game, index) => (
+          <>
+            <Grid key={game.id} size={3} sx={gridItemSx(index)}>
+              {game.region === 0 && (
+                <>
+                  <FontAwesomeIcon icon={faEarthAmerica} />
+                  <Typography component="span" sx={{ pl: 1 }}>
+                    North America
+                  </Typography>
+                </>
+              )}
+            </Grid>
+            <Grid size={3} sx={gridItemSx(index)}>
+              <FontAwesomeIcon icon={faUsers} />
+              <Typography component="span" sx={{ pl: 1 }} fontSize="small">
+                {game.playerCount} Players
+              </Typography>
+            </Grid>
+            <Grid size={6} sx={gridItemSx(index)}>
+              <IconButton
+                color="primary"
+                aria-label="join game"
+                onClick={() => joinGameClick(game.id)}
+              >
+                <PlayCircleOutlineIcon aria-hidden />
+              </IconButton>
+            </Grid>
+          </>
+        ))}
+      </Grid>
     </Box>
   );
 }

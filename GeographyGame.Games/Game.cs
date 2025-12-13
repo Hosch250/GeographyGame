@@ -33,6 +33,8 @@ public record DiscardTileEvent(DiscardToEnum DiscardTo);
 
 public record RevealDiscardsEvent();
 
+public record ChangeNameEvent(Guid Id, string NewName);
+
 public class Game(Guid id)
 {
     public const int MinPlayers = 2;
@@ -104,7 +106,8 @@ public class Game(Guid id)
         var emptyDeck = new Tile[10];
         Array.Fill(emptyDeck, null);
 
-        Players.Add(new Player(ev.Id, ev.Name, emptyDeck));
+        var name = string.IsNullOrWhiteSpace(ev.Name) ? $"Player {Players.Count + 1}" : ev.Name;
+        Players.Add(new Player(ev.Id, name, emptyDeck));
     }
 
     internal void Handle(PlayerLeaveEvent ev)
@@ -232,6 +235,21 @@ public class Game(Guid id)
             Discards[index].Add(Deck[0]);
             Deck.RemoveAt(0);
         }
+    }
+
+    internal void Handle(ChangeNameEvent ev)
+    {
+        if (Players.All(a => a.Id != ev.Id))
+        {
+            throw new Exception("You are not in the game");
+        }
+
+        var name = string.IsNullOrWhiteSpace(ev.NewName) ? $"Player {Players.Count + 1}" : ev.NewName;
+        var index = Players.FindIndex(a => a.Id == ev.Id);
+        var player = Players[index];
+
+        Players.RemoveAll(a => a.Id == ev.Id);
+        Players.Insert(index, player with { Name = name });
     }
 
     private void EndTurn()
