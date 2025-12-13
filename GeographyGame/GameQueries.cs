@@ -44,7 +44,7 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
     {
         var games = await sqlContext.Games
             .Where(w => (w.Events.Count(w => w.EventType == (int)GameEventType.PlayerJoin) - w.Events.Count(w => w.EventType == (int)GameEventType.PlayerLeave)) < Game.MaxPlayers)     // these games have slots open still
-            .Where(w => w.Events.Count(w => w.EventType > (int)GameEventType.PlayerLeave) == 0)                                                                                         // and they have not yet been started
+            .Where(w => w.Events.Count(w => new[] { (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile }.Contains(w.EventType)) == 0)                                                                                         // and they have not yet been started
             .Include(i => i.Events)
             .ToListAsync();
 

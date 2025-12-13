@@ -4,11 +4,8 @@ import {
   Box,
   CardActionArea,
   CardContent,
-  Divider,
   Grid,
   IconButton,
-  List,
-  ListItem,
   Stack,
   Typography,
 } from "@mui/material";
