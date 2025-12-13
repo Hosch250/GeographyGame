@@ -19,7 +19,7 @@ public record NetworkGame(string Id, GameState GameState, string[] PlayerNames, 
         game.Id.ToTinyUuid(),
         GetGameState(game),
         game.Players.Select(s => s.Name).ToArray(),
-        game.Players.IndexOf(game.CurrentPlayer),
+        game.CurrentPlayerIndex,
         game.Discards) { }
 
     private static GameState GetGameState(Game game)
@@ -53,7 +53,7 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
                 new JoinableGame(
                     s.Id.ToTinyUuid(),
                     s.Events.Single(s => s.EventType == (int)GameEventType.CreateGame).EventData!.FromJsonDocument<CreateGameEvent>().TileSet,
-                    s.Events.Count(s => s.EventType == (int)GameEventType.PlayerJoin),
+                    s.Events.Count(s => s.EventType == (int)GameEventType.PlayerJoin) - s.Events.Count(s => s.EventType == (int)GameEventType.PlayerLeave),
                     s.Events.OrderByDescending(o => o.CreatedOn).First().CreatedOn))
             .ToList();
     }

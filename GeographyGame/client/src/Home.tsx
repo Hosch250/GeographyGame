@@ -12,13 +12,12 @@ import {
   Stack,
   Typography,
 } from "@mui/material";
-import { parseISO } from "date-fns";
-import { useCallback, useEffect, useState } from "react";
-import { sortBy } from "lodash";
-import env from "./environment";
-import type { JoinableGame, Game } from "./types/types";
+import { useCallback, useContext, useEffect, useState } from "react";
+import { orderBy } from "lodash";
+import type { JoinableGame } from "./types/types";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
 import { useNavigate } from "react-router-dom";
+import { gameContext } from "./contexts/GameContext";
 
 export default function Home() {
   return (
@@ -31,24 +30,19 @@ export default function Home() {
 
 function GameList() {
   const navigate = useNavigate();
+  const { createGame } = useContext(gameContext);
 
-  const createGame = useCallback(
+  const createGameClick = useCallback(
     (tileSet: number) => {
       const fetchData = async () => {
-        const response = await fetch(
-          `${env.apiServer}/api/games/create/${tileSet}`,
-          {
-            method: "POST",
-          }
-        );
-        const json: Game = await response.json();
+        const game = await createGame(tileSet);
 
-        navigate(`/${json.id}`);
+        navigate(`/${game.id}`);
       };
 
       fetchData();
     },
-    [navigate]
+    [navigate, createGame]
   );
 
   return (
@@ -58,7 +52,7 @@ function GameList() {
       </Typography>
       <Stack direction="row">
         <Box sx={{ minWidth: 150 }}>
-          <CardActionArea onClick={() => createGame(0)}>
+          <CardActionArea onClick={() => createGameClick(0)}>
             <CardContent
               sx={{
                 alignItems: "center",
@@ -78,49 +72,32 @@ function GameList() {
 
 function JoinAGame() {
   const navigate = useNavigate();
+  const { getJoinableGames, joinGame } = useContext(gameContext);
 
   const [games, updateGames] = useState<JoinableGame[]>([]);
   useEffect(() => {
     const fetchData = async () => {
-      const response = await fetch(`${env.apiServer}/api/games/joinable`);
-      const json = await response.json();
-
-      type gameJson = Omit<JoinableGame, "lastActiveOn"> & {
-        lastActiveOn: string;
-      };
-      updateGames(
-        json.map((m: gameJson) => ({
-          ...m,
-          lastActiveOn: parseISO(m.lastActiveOn),
-        }))
-      );
+      updateGames(await getJoinableGames());
     };
 
     fetchData();
-  }, []);
+  }, [getJoinableGames]);
 
-  const joinGame = useCallback(
+  const joinGameClick = useCallback(
     (gameId: string) => {
       const fetchData = async () => {
-        const response = await fetch(
-          `${env.apiServer}/api/games/${gameId}/act/2`,
-          {
-            method: "POST",
-            body: JSON.stringify({
-              id: "AB3B0683-68E2-4A58-A799-B72AD29CB582",
-              name: "<Player 2>",
-            }),
-            headers: [["content-type", "application/json"]],
-          }
+        const game = await joinGame(
+          gameId,
+          "AB3B0683-68E2-4A58-A799-B72AD29CB582",
+          "<Player 2>"
         );
-        const json: Game = await response.json();
 
-        navigate(`/${json.id}`);
+        navigate(`/${game.id}`);
       };
 
       fetchData();
     },
-    [navigate]
+    [navigate, joinGame]
   );
 
   return (
@@ -130,7 +107,7 @@ function JoinAGame() {
       </Typography>
       <nav aria-label="join a game">
         <List>
-          {sortBy(games, ["lastActiveOn"]).map((game, index) => (
+          {orderBy(games, ["lastActiveOn"], ['desc']).map((game, index) => (
             <>
               <ListItem disablePadding key={game.id}>
                 <Grid
@@ -159,7 +136,7 @@ function JoinAGame() {
                     <IconButton
                       color="primary"
                       aria-label="join game"
-                      onClick={() => joinGame(game.id)}
+                      onClick={() => joinGameClick(game.id)}
                     >
                       <PlayCircleOutlineIcon aria-hidden />
                     </IconButton>

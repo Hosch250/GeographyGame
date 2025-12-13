@@ -51,7 +51,9 @@ public class GameManager(ISqlContext sqlContext)
     {
         var (dbRecord, game) = await LoadGameAsync(gameId);
 
-        GameEventType[] nonValidated = [GameEventType.CreateGame, GameEventType.PlayerJoin];
+        // these events can be taken by any player without waiting for "their turn"
+        // specific validation of all events is handled inside the game class
+        GameEventType[] nonValidated = [GameEventType.CreateGame, GameEventType.PlayerJoin, GameEventType.PlayerLeave];
         if (!nonValidated.Contains(gameEvent.Type) && gameEvent.PlayerId != game.CurrentPlayer.Id)
         {
             throw new Exception("Wait for your turn");

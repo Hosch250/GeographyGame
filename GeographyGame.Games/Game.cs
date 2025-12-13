@@ -43,8 +43,8 @@ public class Game(Guid id)
     internal List<Tile> Deck { get; private set; } = [];
     public List<Tile>[] Discards { get; private set; } = [[], [], []];
 
-    private int currentPlayerIndex = 0;
-    public Player CurrentPlayer { get => Players[currentPlayerIndex]; }
+    public int CurrentPlayerIndex { get; private set; } = 0;
+    internal Player CurrentPlayer { get => Players[CurrentPlayerIndex]; }
 
     public Tile?[] LastDiscards { get => Discards.Select(s => s.LastOrDefault()).ToArray(); }
 
@@ -112,6 +112,11 @@ public class Game(Guid id)
         if (Discards.Any(a => a.Count > 0))
         {
             throw new Exception("Game has already started");
+        }
+
+        if (Players.All(a => a.Id != ev.Id))
+        {
+            throw new Exception("You are not in the game");
         }
 
         Players.RemoveAll(player => player.Id == ev.Id);
@@ -231,6 +236,6 @@ public class Game(Guid id)
 
     private void EndTurn()
     {
-        currentPlayerIndex = (currentPlayerIndex + 1) % Players.Count;
+        CurrentPlayerIndex = (CurrentPlayerIndex + 1) % Players.Count;
     }
 }
