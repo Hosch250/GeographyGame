@@ -15,6 +15,7 @@ import type { JoinableGame } from "./types/types";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
 import { useNavigate } from "react-router-dom";
 import { gameContext } from "./contexts/GameContext";
+import { userContext } from "./contexts/UserContext";
 
 export default function Home() {
   return (
@@ -69,6 +70,7 @@ function GameList() {
 
 function JoinAGame() {
   const navigate = useNavigate();
+  const { me } = useContext(userContext);
   const { getJoinableGames, joinGame } = useContext(gameContext);
 
   const [games, updateGames] = useState<JoinableGame[]>([]);
@@ -85,8 +87,8 @@ function JoinAGame() {
       const fetchData = async () => {
         const game = await joinGame(
           gameId,
-          "AB3B0683-68E2-4A58-A799-B72AD29CB582",
-          ""
+          me.userId,
+          me.name
         );
 
         navigate(`/${game.id}`);
@@ -94,7 +96,7 @@ function JoinAGame() {
 
       fetchData();
     },
-    [navigate, joinGame]
+    [navigate, joinGame, me]
   );
 
   const gridItemSx = (index: number) =>

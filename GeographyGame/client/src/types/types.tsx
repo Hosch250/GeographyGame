@@ -7,10 +7,20 @@ export type JoinableGame = {
   lastActiveOn: Date;
 };
 
+export type Player = {
+  name: string;
+  isMe: boolean;
+}
+
 export type Game = {
   id: string;
   gameState: number;
-  playerNames: string[];
+  players: Player[];
   currentPlayerIndex: number;
   discards: Tile[][];
 };
+
+export type Me = {
+  userId: string;
+  name: string;
+}

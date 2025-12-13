@@ -19,6 +19,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import type { Game } from "./types/types";
 import { gameContext } from "./contexts/GameContext";
 import LogoutIcon from "@mui/icons-material/Logout";
+import { userContext } from "./contexts/UserContext";
 
 export default function GamePending() {
   const { gameId } = useParams();
@@ -49,22 +50,23 @@ export default function GamePending() {
 
 function GameNotStarted({ game }: { game: Game }) {
   const navigate = useNavigate();
+  const { me, setName } = useContext(userContext);
   const { leaveGame, changeName } = useContext(gameContext);
 
   const [open, setOpen] = useState(false);
-  const [name, setName] = useState(game.playerNames[0]);
+  const [nameInput, setNameInput] = useState(me.name);
 
   const leaveGameClick = useCallback(
     (gameId: string) => {
       const fetchData = async () => {
-        await leaveGame(gameId, "AB3B0683-68E2-4A58-A799-B72AD29CB582");
+        await leaveGame(gameId, me.userId);
 
         navigate(`/`);
       };
 
       fetchData();
     },
-    [navigate, leaveGame]
+    [navigate, leaveGame, me]
   );
 
   return (
@@ -83,8 +85,8 @@ function GameNotStarted({ game }: { game: Game }) {
               <TextField
                 id="standard-basic"
                 label="Change Name"
-                value={name}
-                onChange={(ev) => setName(ev.target.value)}
+                value={nameInput}
+                onChange={(ev) => setNameInput(ev.target.value)}
               />
             </FormControl>
           </Stack>
@@ -93,7 +95,8 @@ function GameNotStarted({ game }: { game: Game }) {
           <Button onClick={() => setOpen(false)}>Cancel</Button>
           <Button
             onClick={() => {
-              changeName(game.id, "AB3B0683-68E2-4A58-A799-B72AD29CB582", name);
+              setName(nameInput)
+              changeName(game.id, me.userId, nameInput);
               setOpen(false);
             }}
             autoFocus
@@ -104,9 +107,9 @@ function GameNotStarted({ game }: { game: Game }) {
       </Dialog>
 
       <List>
-        {game.playerNames.map((player) => (
+        {game.players.map((player) => (
           <ListItem
-            key={player}
+            key={player.name}
             disablePadding
             secondaryAction={
               <IconButton
@@ -119,19 +122,21 @@ function GameNotStarted({ game }: { game: Game }) {
             }
           >
             <ListItemText>
-              <Typography component="span">{player}</Typography>
-              <Link
-                component="button"
-                variant="button"
-                onClick={() => setOpen(true)}
-                underline="none"
-                sx={{
-                  fontSize: ".75rem",
-                  paddingLeft: 2,
-                }}
-              >
-                change name
-              </Link>
+              <Typography component="span">{player.name}</Typography>
+              {player.isMe && (
+                <Link
+                  component="button"
+                  variant="button"
+                  onClick={() => setOpen(true)}
+                  underline="none"
+                  sx={{
+                    fontSize: ".75rem",
+                    paddingLeft: 2,
+                  }}
+                >
+                  change name
+                </Link>
+              )}
             </ListItemText>
           </ListItem>
         ))}

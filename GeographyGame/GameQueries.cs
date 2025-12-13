@@ -2,6 +2,7 @@
 using GeographyGame.Games;
 using GeographyGame.Games.Database;
 using Microsoft.EntityFrameworkCore;
+using System.Text.Json;
 
 namespace GeographyGame;
 
@@ -13,12 +14,14 @@ public enum GameState
     InProgress,
     Finished
 }
-public record NetworkGame(string Id, GameState GameState, string[] PlayerNames, int CurrentPlayerIndex, List<Tile>[] Discards)
+
+public record NetworkPlayer(string Name, bool IsMe);
+public record NetworkGame(string Id, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards)
 {
-    public NetworkGame(Game game) : this(
+    public NetworkGame(Game game, Guid me) : this(
         game.Id.ToTinyUuid(),
         GetGameState(game),
-        game.Players.Select(s => s.Name).ToArray(),
+        game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards) { }
 
@@ -38,7 +41,7 @@ public record NetworkGame(string Id, GameState GameState, string[] PlayerNames, 
     }
 }
 
-public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
+public class GameQueries(ISqlContext sqlContext, IHttpContextAccessor context, GameManager gameManager)
 {
     public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync()
     {
@@ -61,6 +64,14 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
     public async ValueTask<NetworkGame> GetGameAsync(string gameId)
     {
         var (_, game) = await gameManager.LoadGameAsync(gameId.FromTinyUuid());
-        return new NetworkGame(game);
+
+        return new NetworkGame(game, GetPlayerId(context.HttpContext!));
+    }
+
+    private Guid GetPlayerId(HttpContext context)
+    {
+        var cookieValue = context.Request.Cookies["userId"];
+        var results = JsonDocument.Parse(cookieValue!);
+        return results.RootElement.GetProperty("userId").GetGuid();
     }
 }
