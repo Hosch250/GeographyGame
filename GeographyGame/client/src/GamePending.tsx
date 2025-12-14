@@ -93,9 +93,9 @@ function GameNotStarted({ game }: { game: Game }) {
         <DialogActions>
           <Button onClick={() => setOpen(false)}>Cancel</Button>
           <Button
-            onClick={() => {
+            onClick={async () => {
               setName(nameInput)
-              changeName(game.id, me.userId, nameInput);
+              await changeName(game.id, me.userId, nameInput);
               setOpen(false);
             }}
             autoFocus
