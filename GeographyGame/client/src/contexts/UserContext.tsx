@@ -1,4 +1,4 @@
-import { createContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useCallback, useEffect, useState, type ReactNode } from "react";
 import type { Me } from "../types/types";
 import env from "../environment";
 
@@ -46,10 +46,12 @@ export default function UserProvider({ children }: { children: ReactNode }) {
     fetchData();
   }, [setMe]);
 
-  const setName = (newName: string) => {
-    setMe((me) => ({ ...me, name: newName }));
-    document.cookie = `userId=${encodeURIComponent(JSON.stringify(me))}; path=/`;
-  }
+  const setName = useCallback((newName: string) => {
+    const newMe = { ...me, name: newName };
+
+    setMe(newMe);
+    document.cookie = `userId=${encodeURIComponent(JSON.stringify(newMe))}; path=/`;
+  }, [me])
 
   return <userContext.Provider value={{ me, setName }}>{children}</userContext.Provider>;
 }

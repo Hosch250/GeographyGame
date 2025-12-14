@@ -125,5 +125,5 @@ app.Run();
 {
     var cookieValue = context.Request.Cookies["userId"];
     var results = JsonDocument.Parse(cookieValue!);
-    return results.RootElement.GetProperty("userId").GetGuid();
+    return (results.RootElement.GetProperty("userId").GetGuid(), results.RootElement.GetProperty("name").GetString()!);
 }
