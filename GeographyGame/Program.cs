@@ -98,8 +98,8 @@ app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServ
         return Results.Unauthorized();
     }
 
-    var playerId = GetPlayerId(context.HttpContext);
-    var game = await gameManager.CreateGameAsync(playerId, tileSet);
+    var (playerId, playerName) = GetPlayer(context.HttpContext);
+    var game = await gameManager.CreateGameAsync(tileSet, playerId, playerName);
 
     return Results.Ok(new NetworkGame(game, playerId));
 });
@@ -111,7 +111,7 @@ app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, Gam
         return Results.Unauthorized();
     }
 
-    var playerId = GetPlayerId(context.HttpContext);
+    var (playerId, _) = GetPlayer(context.HttpContext);
     var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(playerId, eventType, body));
 
     return Results.Ok(new NetworkGame(game, playerId));
@@ -121,7 +121,7 @@ app.MapFallbackToFile("/index.html");
 
 app.Run();
 
-Guid GetPlayerId(HttpContext context)
+(Guid playerId, string playerName) GetPlayer(HttpContext context)
 {
     var cookieValue = context.Request.Cookies["userId"];
     var results = JsonDocument.Parse(cookieValue!);

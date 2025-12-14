@@ -83,7 +83,6 @@ function GameNotStarted({ game }: { game: Game }) {
           <Stack marginTop={1}>
             <FormControl size="small">
               <TextField
-                id="standard-basic"
                 label="Change Name"
                 value={nameInput}
                 onChange={(ev) => setNameInput(ev.target.value)}

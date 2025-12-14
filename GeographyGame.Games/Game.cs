@@ -106,7 +106,7 @@ public class Game(Guid id)
         var emptyDeck = new Tile[10];
         Array.Fill(emptyDeck, null);
 
-        var name = string.IsNullOrWhiteSpace(ev.Name) ? $"Player {Players.Count + 1}" : ev.Name;
+        var name = string.IsNullOrWhiteSpace(ev.Name) ? $"<Player {Players.Count + 1}>" : ev.Name;
         Players.Add(new Player(ev.Id, name, emptyDeck));
     }
 
@@ -244,8 +244,8 @@ public class Game(Guid id)
             throw new Exception("You are not in the game");
         }
 
-        var name = string.IsNullOrWhiteSpace(ev.NewName) ? $"Player {Players.Count + 1}" : ev.NewName;
         var index = Players.FindIndex(a => a.Id == ev.Id);
+        var name = string.IsNullOrWhiteSpace(ev.NewName) ? $"<Player {index + 1}>" : ev.NewName;
         var player = Players[index];
 
         Players.RemoveAll(a => a.Id == ev.Id);

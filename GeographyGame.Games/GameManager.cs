@@ -21,7 +21,7 @@ public enum GameEventType
 
 public class GameManager(ISqlContext sqlContext)
 {
-    public async Task<Game> CreateGameAsync(Guid playerId, TileSet tileSet)
+    public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName)
     {
         var game = new Game(Guid.NewGuid());
 
@@ -32,7 +32,7 @@ public class GameManager(ISqlContext sqlContext)
         });
         game.Handle(createEv);
 
-        var joinEv = new PlayerJoinEvent(playerId, "<Player 1>");  // todo: populate player name
+        var joinEv = new PlayerJoinEvent(playerId, string.IsNullOrWhiteSpace(playerName) ? "<Player 1>" : playerName);
         game.Handle(joinEv);
 
         var dbRecord = new GeographyGame.Database.Models.Game
