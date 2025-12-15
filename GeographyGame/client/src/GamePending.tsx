@@ -1,4 +1,5 @@
 import {
+  Box,
   Button,
   Dialog,
   DialogActions,
@@ -51,7 +52,7 @@ export default function GamePending() {
 function GameNotStarted({ game }: { game: Game }) {
   const navigate = useNavigate();
   const { me, setName } = useContext(userContext);
-  const { leaveGame, changeName } = useContext(gameContext);
+  const { leaveGame, changeName, startGame } = useContext(gameContext);
 
   const [open, setOpen] = useState(false);
   const [nameInput, setNameInput] = useState(me.name);
@@ -94,7 +95,7 @@ function GameNotStarted({ game }: { game: Game }) {
           <Button onClick={() => setOpen(false)}>Cancel</Button>
           <Button
             onClick={async () => {
-              setName(nameInput)
+              setName(nameInput);
               await changeName(game.id, me.userId, nameInput);
               setOpen(false);
             }}
@@ -140,6 +141,19 @@ function GameNotStarted({ game }: { game: Game }) {
           </ListItem>
         ))}
       </List>
+
+      {game.players[0].isMe && (
+        <Box sx={{ alignSelf: "center" }}>
+          <Button
+            variant="outlined"
+            onClick={async () => {
+              await startGame(game.id);
+            }}
+          >
+            Start Game
+          </Button>
+        </Box>
+      )}
     </>
   );
 }

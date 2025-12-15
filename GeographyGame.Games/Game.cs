@@ -226,6 +226,11 @@ public class Game(Guid id)
             throw new Exception("Game has already started");
         }
 
+        if (Players.Count < MinPlayers || Players.Count > MaxPlayers)
+        {
+            throw new Exception($"Game can only be played with {MinPlayers}-{MaxPlayers} players");
+        }
+
         SeedDiscard(0);
         SeedDiscard(1);
         SeedDiscard(2);

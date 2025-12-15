@@ -85,11 +85,7 @@ function JoinAGame() {
   const joinGameClick = useCallback(
     (gameId: string) => {
       const fetchData = async () => {
-        const game = await joinGame(
-          gameId,
-          me.userId,
-          me.name
-        );
+        const game = await joinGame(gameId, me.userId, me.name);
 
         navigate(`/${game.id}`);
       };
@@ -139,7 +135,7 @@ function JoinAGame() {
                 {game.playerCount} Players
               </Typography>
             </Grid>
-            <Grid size={6} sx={gridItemSx(index)}>
+            <Grid size={1} sx={gridItemSx(index)}>
               <IconButton
                 color="primary"
                 aria-label="join game"
@@ -148,6 +144,7 @@ function JoinAGame() {
                 <PlayCircleOutlineIcon aria-hidden />
               </IconButton>
             </Grid>
+            <Grid size={5} sx={gridItemSx(index)}></Grid>
           </>
         ))}
       </Grid>
