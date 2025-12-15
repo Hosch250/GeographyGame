@@ -107,7 +107,7 @@ function GameNotStarted({ game }: { game: Game }) {
       </Dialog>
 
       <List>
-        {game.players.map((player) => (
+        {game.players.map((player, index) => (
           <ListItem
             key={player.name}
             disablePadding
@@ -136,6 +136,17 @@ function GameNotStarted({ game }: { game: Game }) {
                 >
                   change name
                 </Link>
+              )}
+              {!player.isMe && index === 0 && (
+                <Typography
+                  sx={{
+                    fontSize: ".75rem",
+                    paddingLeft: 2,
+                  }}
+                  variant="button"
+                >
+                  host
+                </Typography>
               )}
             </ListItemText>
           </ListItem>
