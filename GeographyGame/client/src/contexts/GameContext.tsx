@@ -1,7 +1,7 @@
-import { createContext, type ReactNode } from "react";
+import { createContext, useContext, type ReactNode } from "react";
 import type { JoinableGame, Game } from "../types/types";
-import env from "../environment";
 import { parseISO } from "date-fns";
+import { httpContext } from "./HttpContext";
 
 export type gameContextType = {
   getJoinableGames(): Promise<JoinableGame[]>;
@@ -45,43 +45,7 @@ export const gameContext = createContext<gameContextType>({
 });
 
 export default function GameProvider({ children }: { children: ReactNode }) {
-  const get = async <T,>(path: string) => {
-    const response = await fetch(`${env.apiServer}/${path}`);
-
-    if (response.status < 200 || response.status >= 300) {
-      throw response;
-    }
-
-    if (response.headers.get("Content-Type")?.startsWith("text/plain")) {
-      return response.text() as T;
-    }
-
-    if (response.headers.get("Content-Type")?.startsWith("application/zip")) {
-      return response.blob() as T;
-    }
-
-    return (await response.json()) as T;
-  };
-
-  const post = async <T,>(path: string, body: object) => {
-    const headers: HeadersInit = {};
-
-    if (!(body instanceof FormData)) {
-      headers["Content-Type"] = "application/json";
-    }
-
-    const response = await fetch(`${env.apiServer}/${path}`, {
-      method: "POST",
-      headers,
-      body: body instanceof FormData ? body : JSON.stringify(body),
-    });
-
-    if (response.status < 200 || response.status >= 300) {
-      throw response;
-    }
-
-    return (await response.json()) as T;
-  };
+  const { get, post } = useContext(httpContext);
 
   const getJoinableGames = async () =>
     (

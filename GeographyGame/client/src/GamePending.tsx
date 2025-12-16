@@ -1,18 +1,12 @@
 import {
   Box,
   Button,
-  Dialog,
-  DialogActions,
-  DialogContent,
-  DialogTitle,
-  FormControl,
   IconButton,
   Link,
   List,
   ListItem,
   ListItemText,
   Stack,
-  TextField,
   Typography,
 } from "@mui/material";
 import { useCallback, useContext, useEffect, useState } from "react";
@@ -21,6 +15,7 @@ import type { Game } from "./types/types";
 import { gameContext } from "./contexts/GameContext";
 import LogoutIcon from "@mui/icons-material/Logout";
 import { userContext } from "./contexts/UserContext";
+import ChangeNameDialog from "./dialogs/ChangeNameDialog";
 
 export default function GamePending() {
   const { gameId } = useParams();
@@ -51,11 +46,10 @@ export default function GamePending() {
 
 function GameNotStarted({ game }: { game: Game }) {
   const navigate = useNavigate();
-  const { me, setName } = useContext(userContext);
-  const { leaveGame, changeName, startGame } = useContext(gameContext);
+  const { me } = useContext(userContext);
+  const { leaveGame, startGame } = useContext(gameContext);
 
   const [open, setOpen] = useState(false);
-  const [nameInput, setNameInput] = useState(me.name);
 
   const leaveGameClick = useCallback(
     (gameId: string) => {
@@ -72,39 +66,7 @@ function GameNotStarted({ game }: { game: Game }) {
 
   return (
     <>
-      <Dialog
-        fullWidth
-        maxWidth="xs"
-        open={open}
-        onClose={() => setOpen(false)}
-        aria-labelledby="change-name"
-      >
-        <DialogTitle id="change-name">Change Name</DialogTitle>
-        <DialogContent>
-          <Stack marginTop={1}>
-            <FormControl size="small">
-              <TextField
-                label="Change Name"
-                value={nameInput}
-                onChange={(ev) => setNameInput(ev.target.value)}
-              />
-            </FormControl>
-          </Stack>
-        </DialogContent>
-        <DialogActions>
-          <Button onClick={() => setOpen(false)}>Cancel</Button>
-          <Button
-            onClick={async () => {
-              setName(nameInput);
-              await changeName(game.id, me.userId, nameInput);
-              setOpen(false);
-            }}
-            autoFocus
-          >
-            Change Name
-          </Button>
-        </DialogActions>
-      </Dialog>
+      <ChangeNameDialog open={open} onClose={() => setOpen(false)} />
 
       <List>
         {game.players.map((player, index) => (
