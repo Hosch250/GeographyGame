@@ -1,5 +1,6 @@
-import { createContext, type ReactNode } from "react";
+import { createContext, useContext, type ReactNode } from "react";
 import env from "../environment";
+import { userContext } from "./UserContext";
 
 export type httpContextType = {
   get<T>(path: string): Promise<T>;
@@ -21,8 +22,12 @@ export const httpContext = createContext<httpContextType>({
 });
 
 export default function HttpProvider({ children }: { children: ReactNode }) {
+  const { me } = useContext(userContext);
+
   const get = async <T,>(path: string) => {
-    const response = await fetch(`${env.apiServer}/${path}`);
+    const response = await fetch(`${env.apiServer}/${path}`, {
+      headers: { Authorization: `Basic ${me.userId}` },
+    });
 
     if (response.status < 200 || response.status >= 300) {
       throw response;
@@ -40,7 +45,9 @@ export default function HttpProvider({ children }: { children: ReactNode }) {
   };
 
   const post = async <T,>(path: string, body: object) => {
-    const headers: HeadersInit = {};
+    const headers: HeadersInit = {
+      Authorization: `Basic ${me.userId}`,
+    };
 
     if (!(body instanceof FormData)) {
       headers["Content-Type"] = "application/json";
@@ -60,7 +67,9 @@ export default function HttpProvider({ children }: { children: ReactNode }) {
   };
 
   const put = async <T,>(path: string, body: object) => {
-    const headers: HeadersInit = {};
+    const headers: HeadersInit = {
+      Authorization: `Basic ${me.userId}`,
+    };
 
     if (!(body instanceof FormData)) {
       headers["Content-Type"] = "application/json";
@@ -82,7 +91,9 @@ export default function HttpProvider({ children }: { children: ReactNode }) {
   const del = async (path: string) => {
     const response = await fetch(`${env.apiServer}/${path}`, {
       method: "DELETE",
-      headers: {},
+      headers: {
+        Authorization: `Basic ${me.userId}`,
+      },
     });
 
     if (response.status < 200 || response.status >= 300) {

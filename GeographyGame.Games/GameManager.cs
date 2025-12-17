@@ -86,13 +86,13 @@ public class GameManager(ISqlContext sqlContext)
         dynamic data = (gameEvent.Type) switch
         {
             GameEventType.CreateGame => gameEvent.Data.FromJsonDocument<CreateGameEvent>()!,
-            GameEventType.PlayerJoin => gameEvent.Data.FromJsonDocument<PlayerJoinEvent>()!,
-            GameEventType.PlayerLeave => gameEvent.Data.FromJsonDocument<PlayerLeaveEvent>()!,
+            GameEventType.PlayerJoin => gameEvent.Data.FromJsonDocument<PlayerJoinEvent>()! with { Id = gameEvent.PlayerId },
+            GameEventType.PlayerLeave => gameEvent.Data.FromJsonDocument<PlayerLeaveEvent>()! with { Id = gameEvent.PlayerId },
             GameEventType.DrawTile => gameEvent.Data.FromJsonDocument<DrawTileEvent>()!,
             GameEventType.PlayTile => gameEvent.Data.FromJsonDocument<PlayTileEvent>()!,
             GameEventType.DiscardTile => gameEvent.Data.FromJsonDocument<DiscardTileEvent>()!,
             GameEventType.RevealDiscards => gameEvent.Data.FromJsonDocument<RevealDiscardsEvent>()!,
-            GameEventType.ChangeName => gameEvent.Data.FromJsonDocument<ChangeNameEvent>()!,
+            GameEventType.ChangeName => gameEvent.Data.FromJsonDocument<ChangeNameEvent>()! with { Id = gameEvent.PlayerId },
             _ => throw new NotImplementedException()
         };
 

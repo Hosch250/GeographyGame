@@ -14,8 +14,8 @@ export default function App() {
   });
 
   return (
-    <HttpProvider>
-      <UserProvider>
+    <UserProvider>
+      <HttpProvider>
         <GameProvider>
           <SiteHeader />
           <ThemeProvider theme={theme}>
@@ -26,7 +26,7 @@ export default function App() {
             </Container>
           </ThemeProvider>
         </GameProvider>
-      </UserProvider>
-    </HttpProvider>
+      </HttpProvider>
+    </UserProvider>
   );
 }

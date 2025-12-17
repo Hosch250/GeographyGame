@@ -2,6 +2,7 @@
 using GeographyGame.Games;
 using GeographyGame.Games.Database;
 using Microsoft.EntityFrameworkCore;
+using System.Security.Claims;
 using System.Text.Json;
 
 namespace GeographyGame;
@@ -68,10 +69,5 @@ public class GameQueries(ISqlContext sqlContext, IHttpContextAccessor context, G
         return new NetworkGame(game, GetPlayerId(context.HttpContext!));
     }
 
-    private Guid GetPlayerId(HttpContext context)
-    {
-        var cookieValue = context.Request.Cookies["userId"];
-        var results = JsonDocument.Parse(cookieValue!);
-        return results.RootElement.GetProperty("userId").GetGuid();
-    }
+    private Guid GetPlayerId(HttpContext context) => Guid.Parse(context.User.FindFirstValue(ClaimTypes.NameIdentifier)!);
 }

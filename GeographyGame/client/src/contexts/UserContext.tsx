@@ -1,13 +1,12 @@
 import {
   createContext,
   useCallback,
-  useContext,
   useEffect,
   useState,
   type ReactNode,
 } from "react";
 import type { Me } from "../types/types";
-import { httpContext } from "./HttpContext";
+import env from "../environment";
 
 export type userContextType = {
   me: Me;
@@ -25,13 +24,12 @@ export const userContext = createContext<userContextType>({
 });
 
 export default function UserProvider({ children }: { children: ReactNode }) {
-  const { get } = useContext(httpContext);
-
   const [me, setMe] = useState<Me>(undefined!);
 
   useEffect(() => {
     const fetchData = async () => {
-      setMe(await get<Me>(`api/me`));
+      const response = await fetch(`${env.apiServer}/api/me`);
+      setMe(await response.json());
     };
 
     fetchData();
@@ -42,7 +40,7 @@ export default function UserProvider({ children }: { children: ReactNode }) {
       const newMe = { ...me, name: newName };
 
       setMe(newMe);
-      document.cookie = `userId=${encodeURIComponent(
+      document.cookie = `user=${encodeURIComponent(
         JSON.stringify(newMe)
       )}; path=/`;
     },

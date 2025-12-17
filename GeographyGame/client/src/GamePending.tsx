@@ -74,13 +74,15 @@ function GameNotStarted({ game }: { game: Game }) {
             key={player.name}
             disablePadding
             secondaryAction={
-              <IconButton
-                edge="end"
-                aria-label="leave game"
-                onClick={() => leaveGameClick(game.id)}
-              >
-                <LogoutIcon />
-              </IconButton>
+              player.isMe && (
+                <IconButton
+                  edge="end"
+                  aria-label="leave game"
+                  onClick={() => leaveGameClick(game.id)}
+                >
+                  <LogoutIcon />
+                </IconButton>
+              )
             }
           >
             <ListItemText>

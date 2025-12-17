@@ -2,7 +2,9 @@ using GeographyGame;
 using GeographyGame.Database;
 using GeographyGame.Database.Extensions;
 using GeographyGame.Games;
+using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Mvc;
+using System.Security.Claims;
 using System.Text.Json;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -23,6 +25,9 @@ builder.Services.AddCors(options =>
     );
 });
 
+builder.Services.AddAuthentication("BasicAuthentication")
+    .AddScheme<AuthenticationSchemeOptions, BasicAuthenticationHandler>("BasicAuthentication", options => { });
+
 builder.Services.AddDatabase(builder.Configuration);
 
 builder.Services
@@ -30,25 +35,6 @@ builder.Services
     .AddTransient<GameQueries>();
 
 var app = builder.Build();
-
-app.Use((context, next) =>
-{
-    if (!context.Request.Cookies.ContainsKey("userId"))
-    {
-        var userId = Guid.NewGuid().ToString();
-        foreach (var corsOrigins in builder.Configuration.GetSection("Cors:Origins").Get<string[]>()!)
-        {
-            context.Response.Cookies.Append("userId", JsonSerializer.Serialize(new { userId, name = string.Empty }), new CookieOptions
-            {
-                IsEssential = true,
-                Secure = true,
-                Expires = DateTime.UtcNow.AddDays(1)
-            });
-        }
-    }
-
-    return next(context);
-});
 
 if (!app.Environment.IsDevelopment())
 {
@@ -63,67 +49,60 @@ app.UseCors("allowClientOrigins");
 
 app.MapGet("/api/me", async ([FromServices] IHttpContextAccessor context) =>
 {
-    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
+    if (!context.HttpContext!.Request.Cookies.ContainsKey("user"))
     {
-        return Results.Unauthorized();
+        var userId = Guid.NewGuid();
+        context.HttpContext!.Response.Cookies.Append("user", JsonSerializer.Serialize(new { userId, name = string.Empty }), new CookieOptions
+        {
+            IsEssential = true,
+            Secure = true,
+            Expires = DateTime.UtcNow.AddDays(1)
+        });
+
+        return Results.Ok(new { userId, name = string.Empty });
     }
 
-    return Results.Ok(JsonSerializer.Deserialize<JsonDocument>(context.HttpContext.Request.Cookies["userId"]!));
-});
+    return Results.Ok(JsonSerializer.Deserialize<JsonDocument>(context.HttpContext.Request.Cookies["user"]!));
+}).AllowAnonymous();
 
 app.MapGet("/api/games/{id}", async (string id, [FromServices] IHttpContextAccessor context, [FromServices] GameQueries queries) =>
 {
-    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
-    {
-        return Results.Unauthorized();
-    }
-
     return Results.Ok(await queries.GetGameAsync(id));
 });
 
 app.MapGet("/api/games/joinable", async ([FromServices] IHttpContextAccessor context, [FromServices] GameQueries queries) =>
 {
-    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
-    {
-        return Results.Unauthorized();
-    }
-
     return Results.Ok(await queries.GetJoinableGamesAsync());
 });
 
 app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
 {
-    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
-    {
-        return Results.Unauthorized();
-    }
+    var userIdClaim = context.HttpContext!.User.FindFirstValue(ClaimTypes.NameIdentifier);
+    var userId = Guid.Parse(userIdClaim!);
 
-    var (playerId, playerName) = GetPlayer(context.HttpContext);
-    var game = await gameManager.CreateGameAsync(tileSet, playerId, playerName);
+    var playerName = GetPlayer(context.HttpContext);
+    var game = await gameManager.CreateGameAsync(tileSet, userId, playerName);
 
-    return Results.Ok(new NetworkGame(game, playerId));
+    return Results.Ok(new NetworkGame(game, userId));
 });
 
 app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
 {
-    if (!context.HttpContext!.Request.Cookies.ContainsKey("userId"))
-    {
-        return Results.Unauthorized();
-    }
+    var userIdClaim = context.HttpContext!.User.FindFirstValue(ClaimTypes.NameIdentifier);
+    var userId = Guid.Parse(userIdClaim!);
 
-    var (playerId, _) = GetPlayer(context.HttpContext);
-    var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(playerId, eventType, body));
+    var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(userId, eventType, body));
 
-    return Results.Ok(new NetworkGame(game, playerId));
+    return Results.Ok(new NetworkGame(game, userId));
 });
 
 app.MapFallbackToFile("/index.html");
 
 app.Run();
 
-(Guid playerId, string playerName) GetPlayer(HttpContext context)
+string GetPlayer(HttpContext context)
 {
-    var cookieValue = context.Request.Cookies["userId"];
+    var cookieValue = context.Request.Cookies["user"];
     var results = JsonDocument.Parse(cookieValue!);
-    return (results.RootElement.GetProperty("userId").GetGuid(), results.RootElement.GetProperty("name").GetString()!);
+    return results.RootElement.GetProperty("name").GetString()!;
 }
