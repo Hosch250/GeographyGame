@@ -1,4 +1,7 @@
-type Tile = {};
+type Tile = {
+  name: string;
+  iso: string;
+};
 
 export type JoinableGame = {
   id: string;
@@ -10,7 +13,7 @@ export type JoinableGame = {
 export type Player = {
   name: string;
   isMe: boolean;
-}
+};
 
 export type Game = {
   id: string;
@@ -25,4 +28,4 @@ export type Game = {
 export type Me = {
   userId: string;
   name: string;
-}
+};

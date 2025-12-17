@@ -51,5 +51,5 @@ public static class NorthAmericaDeck
         new("Sint Maarten", "SXM", 1, ["$AO", "$CS", "AIA", "BLM", "MAF"])
     ];
 
-    public static List<Tile> Tiles { get; } = [.. tiles.SelectMany(s => Enumerable.Repeat(s, s.CountInDeck)).Shuffle()];
+    public static List<Tile> Tiles => [.. tiles.SelectMany(s => Enumerable.Repeat(s, s.CountInDeck)).Shuffle()];
 }

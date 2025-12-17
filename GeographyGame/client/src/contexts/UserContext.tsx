@@ -27,14 +27,35 @@ export default function UserProvider({ children }: { children: ReactNode }) {
   const [me, setMe] = useState<Me>(undefined!);
 
   useEffect(() => {
+    function getCookie() {
+      const name = "user=";
+      const decodedCookie = decodeURIComponent(document.cookie);
+      const ca = decodedCookie.split(";");
+      for (let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) == " ") {
+          c = c.substring(1);
+        }
+        if (c.indexOf(name) == 0) {
+          return c.substring(name.length, c.length);
+        }
+      }
+      return undefined;
+    }
+
     const fetchData = async () => {
-      const response = await fetch(`${env.apiServer}/api/me`);
-      const me = await response.json()
-      setMe(me);
-      
-      document.cookie = `user=${encodeURIComponent(
-        JSON.stringify(me)
-      )}; path=/`;
+      const cookie = getCookie();
+      if (!cookie) {
+        const response = await fetch(`${env.apiServer}/api/me`);
+        const me = await response.json();
+        setMe(me);
+
+        document.cookie = `user=${encodeURIComponent(
+          JSON.stringify(me)
+        )}; path=/`;
+      } else {
+        setMe(JSON.parse(decodeURIComponent(cookie)))
+      }
     };
 
     fetchData();

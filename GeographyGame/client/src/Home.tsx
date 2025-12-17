@@ -46,7 +46,7 @@ function GameList() {
   );
 
   return (
-    <Box sx={{ paddingTop: 2 }}>
+    <Box>
       <Typography component="h2" variant="h3">
         Games
       </Typography>

@@ -17,12 +17,22 @@ export default function App() {
     <UserProvider>
       <HttpProvider>
         <GameProvider>
-          <SiteHeader />
           <ThemeProvider theme={theme}>
             <Container
-              sx={{ height: "100vh", width: "100vw", overflow: "hidden" }}
+              sx={{
+                height: "100vh",
+                width: "100vw",
+                overflow: "hidden",
+                padding: "0 !important",
+                maxWidth: "none !important",
+                display: "flex",
+                flexDirection: "column",
+              }}
             >
-              <Outlet />
+              <SiteHeader />
+              <Container sx={{ display: "flex", flex: 1, paddingY: 2 }}>
+                <Outlet />
+              </Container>
             </Container>
           </ThemeProvider>
         </GameProvider>
