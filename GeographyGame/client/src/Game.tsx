@@ -17,7 +17,7 @@ import LogoutIcon from "@mui/icons-material/Logout";
 import { userContext } from "./contexts/UserContext";
 import ChangeNameDialog from "./dialogs/ChangeNameDialog";
 
-export default function GamePending() {
+export default function Game() {
   const { gameId } = useParams();
   const { getGame } = useContext(gameContext);
 
