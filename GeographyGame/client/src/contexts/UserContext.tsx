@@ -29,7 +29,12 @@ export default function UserProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const fetchData = async () => {
       const response = await fetch(`${env.apiServer}/api/me`);
-      setMe(await response.json());
+      const me = await response.json()
+      setMe(me);
+      
+      document.cookie = `user=${encodeURIComponent(
+        JSON.stringify(me)
+      )}; path=/`;
     };
 
     fetchData();

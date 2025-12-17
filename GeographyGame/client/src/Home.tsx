@@ -4,6 +4,7 @@ import {
   Box,
   CardActionArea,
   CardContent,
+  Divider,
   Grid,
   IconButton,
   Stack,
@@ -21,6 +22,7 @@ export default function Home() {
   return (
     <Stack spacing={2}>
       <GameList />
+      <Divider />
       <JoinAGame />
     </Stack>
   );
@@ -44,7 +46,7 @@ function GameList() {
   );
 
   return (
-    <Box>
+    <Box sx={{ paddingTop: 2 }}>
       <Typography component="h2" variant="h3">
         Games
       </Typography>

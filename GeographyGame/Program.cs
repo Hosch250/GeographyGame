@@ -103,6 +103,11 @@ app.Run();
 string GetPlayer(HttpContext context)
 {
     var cookieValue = context.Request.Cookies["user"];
-    var results = JsonDocument.Parse(cookieValue!);
+    if (cookieValue is null)
+    {
+        return string.Empty;
+    }
+
+    var results = JsonDocument.Parse(cookieValue);
     return results.RootElement.GetProperty("name").GetString()!;
 }
