@@ -40,6 +40,9 @@ export default function Game() {
       {game && game.gameState === GameState.NotStarted && (
         <GameNotStarted game={game} />
       )}
+      {game && game.gameState === GameState.InProgress && (
+        <GameInProgress game={game} />
+      )}
     </Stack>
   );
 }
@@ -117,18 +120,27 @@ function GameNotStarted({ game }: { game: Game }) {
         ))}
       </List>
 
-      {game.players[0].isMe && (
-        <Box sx={{ alignSelf: "center" }}>
-          <Button
-            variant="outlined"
-            onClick={async () => {
-              await startGame(game.id);
-            }}
-          >
-            Start Game
-          </Button>
-        </Box>
-      )}
+      {game.players[0].isMe &&
+        game.minPlayers >= game.players.length &&
+        game.maxPlayers <= game.players.length && (
+          <Box sx={{ alignSelf: "center" }}>
+            <Button
+              variant="outlined"
+              onClick={async () => {
+                await startGame(game.id);
+              }}
+            >
+              Start Game
+            </Button>
+          </Box>
+        )}
     </>
   );
+}
+
+function GameInProgress({ game }: { game: Game }) {
+  const navigate = useNavigate();
+  const { drawTile } = useContext(gameContext);
+
+  return <></>;
 }

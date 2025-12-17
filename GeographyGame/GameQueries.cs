@@ -3,7 +3,6 @@ using GeographyGame.Games;
 using GeographyGame.Games.Database;
 using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
-using System.Text.Json;
 
 namespace GeographyGame;
 
@@ -17,10 +16,12 @@ public enum GameState
 }
 
 public record NetworkPlayer(string Name, bool IsMe);
-public record NetworkGame(string Id, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards)
+public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards)
 {
     public NetworkGame(Game game, Guid me) : this(
         game.Id.ToTinyUuid(),
+        Game.MinPlayers,
+        Game.MaxPlayers,
         GetGameState(game),
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,

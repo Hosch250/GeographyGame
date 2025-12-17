@@ -14,6 +14,8 @@ export type Player = {
 
 export type Game = {
   id: string;
+  maxPlayers: number;
+  minPlayers: number;
   gameState: number;
   players: Player[];
   currentPlayerIndex: number;
