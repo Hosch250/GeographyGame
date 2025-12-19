@@ -3,21 +3,25 @@ import {
   Button,
   Card,
   CardContent,
+  Divider,
   Grid,
+  Icon,
   IconButton,
   Link,
   List,
   ListItem,
   ListItemText,
   Stack,
+  SvgIcon,
   Typography,
 } from "@mui/material";
 import { useCallback, useContext, useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import type { Game, Tile } from "./types/types";
+import type { Game, Tile as TileType } from "./types/types";
 import { gameContext } from "./contexts/GameContext";
 import LogoutIcon from "@mui/icons-material/Logout";
 import CircleIcon from "@mui/icons-material/Circle";
+import InfoOutlineIcon from "@mui/icons-material/InfoOutline";
 import { userContext } from "./contexts/UserContext";
 import ChangeNameDialog from "./dialogs/ChangeNameDialog";
 
@@ -145,7 +149,7 @@ function GameInProgress({ game }: { game: Game }) {
   const { drawTile } = useContext(gameContext);
 
   return (
-    <Stack spacing={2}>
+    <Stack spacing={2} sx={{ overflow: "hidden" }}>
       <Grid container spacing={2} sx={{ flexGrow: 0 }}>
         {game.players.map((player, index) => (
           <Grid key={index} size={12 / game.players.length}>
@@ -191,38 +195,20 @@ function GameInProgress({ game }: { game: Game }) {
         <Grid size={8} sx={{ flexGrow: 1 }}></Grid>
       </Grid>
 
-      <Grid container spacing={2} columns={10} sx={{ flexGrow: 0 }}>
-        <Grid size={1}>
-          <Deck />
-        </Grid>
-        <Grid size={1}>
+      <Box sx={{ flexGrow: 0 }}>
+        <Stack direction="row" spacing={2} sx={{ overflowX: "auto" }}>
           <Tile tile={game.discards[0][0]} />
-        </Grid>
-        <Grid size={1}>
           <Tile tile={game.discards[1][0]} />
-        </Grid>
-        <Grid size={1}>
           <Tile tile={game.discards[2][0]} />
-        </Grid>
-        <Grid size={1}>
-          <Deck />
-        </Grid>
-        <Grid size={1}>
           <Tile tile={game.discards[0][0]} />
-        </Grid>
-        <Grid size={1}>
           <Tile tile={game.discards[1][0]} />
-        </Grid>
-        <Grid size={1}>
           <Tile tile={game.discards[2][0]} />
-        </Grid>
-        <Grid size={1}>
-          <Deck />
-        </Grid>
-        <Grid size={1}>
           <Tile tile={game.discards[0][0]} />
-        </Grid>
-      </Grid>
+          <Tile tile={game.discards[1][0]} />
+          <Tile tile={game.discards[2][0]} />
+          <Tile tile={game.discards[0][0]} />
+        </Stack>
+      </Box>
     </Stack>
   );
 }
@@ -245,9 +231,9 @@ function Deck() {
   );
 }
 
-function Tile({ tile }: { tile: Tile }) {
+function Tile({ tile }: { tile: TileType }) {
   return (
-    <Card variant="outlined">
+    <Card variant="outlined" sx={{ width: 150, height: 175, display: 'block' }}>
       <CardContent
         sx={{
           [":last-child"]: {
@@ -255,9 +241,25 @@ function Tile({ tile }: { tile: Tile }) {
           },
         }}
       >
-        <Typography gutterBottom sx={{ color: "text.primary", fontSize: 14 }}>
-          {tile.name}
-        </Typography>
+        <Stack direction="row" sx={{ alignItems: "center" }}>
+          <Typography
+            gutterBottom
+            sx={{ color: "text.primary", fontSize: 14, flexGrow: 1 }}
+          >
+            {tile.name}
+          </Typography>
+          <IconButton>
+            <InfoOutlineIcon />
+          </IconButton>
+        </Stack>
+        <Divider />
+        <img
+          src={tile.icon}
+          style={{
+            height: "100px",
+            width: "100px",
+          }}
+        />
       </CardContent>
     </Card>
   );

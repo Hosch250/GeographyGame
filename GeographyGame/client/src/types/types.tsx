@@ -1,4 +1,5 @@
-type Tile = {
+export type Tile = {
+  icon: string
   name: string;
   iso: string;
 };
