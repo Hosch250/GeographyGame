@@ -43,11 +43,11 @@ public static class NorthAmericaDeck
         new("Greenland", "GRL", 1, ["$AO", "CAN"], "/north-america-svgs/grl.svg"),
         new("Guadaloupe", "GLP", 1, ["$AO", "$CS", "DMA", "MSR"], "/north-america-svgs/glp.svg"),
         new("Martinique", "MTQ", 1, ["$AO", "$CS", "DMA", "LCA"], "/north-america-svgs/mtq.svg"),
-        new("Saba", "BQ-SA", 1, ["$AO", "$CS", "AIA", "BQ-SE"], "/north-america-svgs/bq.svg"),
+        //new("Saba", "BQ-SA", 1, ["$AO", "$CS", "AIA", "BQ-SE"], "/north-america-svgs/bq.svg"),
         new("St Barthélemy", "BLM", 1, ["$AO", "$CS", "KNA", "MAF", "SXM"], "/north-america-svgs/blm.svg"),
         new("Saint Martin", "MAF", 1, ["$AO", "$CS", "AIA", "BLM", "SXM"], "/north-america-svgs/maf.svg"),
         new("Saint Pierre and Miquelon", "SPM", 1, ["$AO", "CAN"], "/north-america-svgs/spm.svg"),
-        new("Sint Eustatius", "BQ-SE", 1, ["$AO", "$CS", "BQ-SA", "KNA"], "/north-america-svgs/bq.svg"),
+        //new("Sint Eustatius", "BQ-SE", 1, ["$AO", "$CS", "BQ-SA", "KNA"], "/north-america-svgs/bq.svg"),
         new("Sint Maarten", "SXM", 1, ["$AO", "$CS", "AIA", "BLM", "MAF"], "/north-america-svgs/sxm.svg")
     ];
 
