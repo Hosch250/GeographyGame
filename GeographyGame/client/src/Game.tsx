@@ -151,7 +151,7 @@ function GameNotStarted({ game }: { game: Game }) {
 }
 
 function GameInProgress({ game }: { game: Game }) {
-  const { drawTile } = useContext(gameContext);
+  // const { drawTile } = useContext(gameContext);
 
   return (
     <Stack spacing={2} sx={{ overflow: "hidden" }}>

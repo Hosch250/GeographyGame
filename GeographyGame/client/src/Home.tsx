@@ -1,5 +1,3 @@
-import { faEarthAmerica, faUsers } from "@fortawesome/free-solid-svg-icons";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   Box,
   CardActionArea,
@@ -14,13 +12,14 @@ import { useCallback, useContext, useEffect, useState } from "react";
 import { orderBy } from "lodash";
 import type { JoinableGame } from "./types/types";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
+import GroupIcon from "@mui/icons-material/Group";
 import { useNavigate } from "react-router-dom";
 import { gameContext } from "./contexts/GameContext";
 import { userContext } from "./contexts/UserContext";
 
 export default function Home() {
   return (
-    <Stack spacing={2}>
+    <Stack spacing={2} sx={{ flexGrow: 1 }}>
       <GameList />
       <Divider />
       <JoinAGame />
@@ -60,7 +59,13 @@ function GameList() {
                 flexDirection: "column",
               }}
             >
-              <FontAwesomeIcon icon={faEarthAmerica} size="3x" />
+              <img
+                src="/north-america-svgs/cover.svg"
+                style={{
+                  height: "100px",
+                  width: "100px",
+                }}
+              />
               <Typography pt={1}>North America</Typography>
             </CardContent>
           </CardActionArea>
@@ -124,16 +129,30 @@ function JoinAGame() {
             <Grid key={game.id} size={3} sx={gridItemSx(index)}>
               {game.region === 0 && (
                 <>
-                  <FontAwesomeIcon icon={faEarthAmerica} />
-                  <Typography component="span" sx={{ pl: 1 }}>
+                  <img
+                    src="/north-america-svgs/cover.svg"
+                    style={{
+                      height: "25px",
+                      width: "25px",
+                      verticalAlign: "middle",
+                    }}
+                  />
+                  <Typography
+                    component="span"
+                    sx={{ pl: 1, verticalAlign: "middle" }}
+                  >
                     North America
                   </Typography>
                 </>
               )}
             </Grid>
             <Grid size={3} sx={gridItemSx(index)}>
-              <FontAwesomeIcon icon={faUsers} />
-              <Typography component="span" sx={{ pl: 1 }} fontSize="small">
+              <GroupIcon sx={{ verticalAlign: "middle" }} />
+              <Typography
+                component="span"
+                sx={{ pl: 1, verticalAlign: "middle" }}
+                fontSize="small"
+              >
                 {game.playerCount} Players
               </Typography>
             </Grid>
@@ -142,6 +161,7 @@ function JoinAGame() {
                 color="primary"
                 aria-label="join game"
                 onClick={() => joinGameClick(game.id)}
+                sx={{ verticalAlign: "middle" }}
               >
                 <PlayCircleOutlineIcon aria-hidden />
               </IconButton>
