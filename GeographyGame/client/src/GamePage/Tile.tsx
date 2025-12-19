@@ -1,30 +1,38 @@
-import { Card, CardContent, Typography, Stack, IconButton, Divider } from "@mui/material";
+import {
+  Card,
+  CardContent,
+  Typography,
+  Stack,
+  IconButton,
+  Divider,
+  Paper,
+} from "@mui/material";
 import { createElement } from "react";
 import type { Tile as TileType } from "../types/types";
 import InfoOutlineIcon from "@mui/icons-material/InfoOutline";
 import * as MuiIcon from "@mui/icons-material";
 
-export function Deck() {
+export function TileBack({ label }: { label?: string }) {
   return (
-    <Card variant="outlined">
+    <Card variant="outlined" sx={{ width: 150, height: 175, display: "block", alignContent: 'center',background: 'repeating-linear-gradient(135deg, #606dbc, #606dbc 2px, transparent 2px, transparent 20px)', borderColor: 'grey.300' }}>
       <CardContent
         sx={{
           [":last-child"]: {
             paddingBottom: 2,
+            display: 'flex',
+            justifyContent: 'center'
           },
         }}
       >
-        <Typography gutterBottom sx={{ color: "text.primary", fontSize: 14 }}>
-          Deck
-        </Typography>
+        {label && <Paper><Typography variant="body2" sx={{textAlign: 'center', paddingX: 2, paddingY: 1}}>{label}</Typography></Paper>}
       </CardContent>
     </Card>
   );
 }
 
-export function Tile({ tile }: { tile: TileType | undefined }) {
+export function Tile({ tile }: { tile?: TileType }) {
   if (!tile) {
-    return <></>;
+    return <TileBack />;
   }
 
   return (
@@ -52,7 +60,7 @@ export function Tile({ tile }: { tile: TileType | undefined }) {
           <img
             src={tile.icon}
             style={{
-              padding: '5px',
+              padding: "5px",
               height: "100px",
               width: "100px",
             }}
