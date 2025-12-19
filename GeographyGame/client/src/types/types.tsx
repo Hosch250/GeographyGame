@@ -1,3 +1,8 @@
+export type PlayerHand = {
+  tileSet: (Tile | undefined)[]
+  tileInHand?: Tile
+};
+
 export type Tile = {
   icon: string
   name: string;
@@ -24,6 +29,7 @@ export type Game = {
   players: Player[];
   currentPlayerIndex: number;
   discards: Tile[][];
+  me: PlayerHand
 };
 
 export type Me = {

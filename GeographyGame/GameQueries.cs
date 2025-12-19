@@ -15,8 +15,10 @@ public enum GameState
     Finished
 }
 
+public record Me(Tile?[] TileSet, Tile? TileInHand);
+
 public record NetworkPlayer(string Name, bool IsMe);
-public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards)
+public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me)
 {
     public NetworkGame(Game game, Guid me) : this(
         game.Id.ToTinyUuid(),
@@ -25,7 +27,8 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         GetGameState(game),
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,
-        game.Discards) { }
+        game.Discards,
+        game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand) : null) { }
 
     private static GameState GetGameState(Game game)
     {

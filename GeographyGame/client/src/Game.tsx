@@ -5,17 +5,21 @@ import {
   CardContent,
   Divider,
   Grid,
-  Icon,
   IconButton,
   Link,
   List,
   ListItem,
   ListItemText,
   Stack,
-  SvgIcon,
   Typography,
 } from "@mui/material";
-import { useCallback, useContext, useEffect, useState } from "react";
+import {
+  createElement,
+  useCallback,
+  useContext,
+  useEffect,
+  useState,
+} from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import type { Game, Tile as TileType } from "./types/types";
 import { gameContext } from "./contexts/GameContext";
@@ -24,6 +28,7 @@ import CircleIcon from "@mui/icons-material/Circle";
 import InfoOutlineIcon from "@mui/icons-material/InfoOutline";
 import { userContext } from "./contexts/UserContext";
 import ChangeNameDialog from "./dialogs/ChangeNameDialog";
+import * as MuiIcon from "@mui/icons-material";
 
 export default function Game() {
   const { gameId } = useParams();
@@ -197,16 +202,7 @@ function GameInProgress({ game }: { game: Game }) {
 
       <Box sx={{ flexGrow: 0 }}>
         <Stack direction="row" spacing={2} sx={{ overflowX: "auto" }}>
-          <Tile tile={game.discards[0][0]} />
-          <Tile tile={game.discards[1][0]} />
-          <Tile tile={game.discards[2][0]} />
-          <Tile tile={game.discards[0][0]} />
-          <Tile tile={game.discards[1][0]} />
-          <Tile tile={game.discards[2][0]} />
-          <Tile tile={game.discards[0][0]} />
-          <Tile tile={game.discards[1][0]} />
-          <Tile tile={game.discards[2][0]} />
-          <Tile tile={game.discards[0][0]} />
+          {game.me && game.me.tileSet.map((tile) => <Tile tile={tile} />)}
         </Stack>
       </Box>
     </Stack>
@@ -231,9 +227,13 @@ function Deck() {
   );
 }
 
-function Tile({ tile }: { tile: TileType }) {
+function Tile({ tile }: { tile: TileType | undefined }) {
+  if (!tile) {
+    return <></>;
+  }
+
   return (
-    <Card variant="outlined" sx={{ width: 150, height: 175, display: 'block' }}>
+    <Card variant="outlined" sx={{ width: 150, height: 175, display: "block" }}>
       <CardContent
         sx={{
           [":last-child"]: {
@@ -253,13 +253,20 @@ function Tile({ tile }: { tile: TileType }) {
           </IconButton>
         </Stack>
         <Divider />
-        <img
-          src={tile.icon}
-          style={{
-            height: "100px",
-            width: "100px",
-          }}
-        />
+        {tile.icon.startsWith("/") && (
+          <img
+            src={tile.icon}
+            style={{
+              padding: '5px',
+              height: "100px",
+              width: "100px",
+            }}
+          />
+        )}
+        {!tile.icon.startsWith("/") &&
+          createElement(MuiIcon[tile.icon as keyof typeof MuiIcon], {
+            sx: { fontSize: "70px", padding: "20px" },
+          })}
       </CardContent>
     </Card>
   );

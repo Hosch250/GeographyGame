@@ -3,9 +3,9 @@
 public static class NorthAmericaDeck
 {
     private static readonly Tile[] tiles = [
-        new("Atlantic Ocean", "$AO", 2, ["AIA", "ATG", "BHS", "BLM", "BMU", "BQ-SA", "BQ-SE", "BRB", "CAN", "CUB", "DOM", "DMA", "GLP", "GRD", "GRL", "HTI", "LCA", "MAF", "MEX", "MTQ", "PRI", "KNA", "MSR", "SPM", "SXM", "TCA", "TTO", "USA", "VCT", "VGB"]),
-        new("Pacific Ocean", "$PO", 1, ["CAN", "CRI", "GTM", "MEX", "NIC", "PAN", "SLV", "USA"]),
-        new("Caribbean Sea", "$CS", 2, ["ABW", "AIA", "ATG", "BHS", "BLM", "BLZ", "BQ-BO", "BQ-SA", "BQ-SE", "BRB", "CRI", "CUB", "CUW", "CYM", "DOM", "DMA", "GLP", "GTM", "GRD", "HND", "HTI", "JAM", "LCA", "MAF", "MTQ", "NIC", "PAN", "PRI", "KNA", "MEX", "MSR", "SXM", "TCA", "TTO", "VCT", "VGB", "VIR"]),
+        new("Atlantic Ocean", "$AO", 2, ["AIA", "ATG", "BHS", "BLM", "BMU", "BQ-SA", "BQ-SE", "BRB", "CAN", "CUB", "DOM", "DMA", "GLP", "GRD", "GRL", "HTI", "LCA", "MAF", "MEX", "MTQ", "PRI", "KNA", "MSR", "SPM", "SXM", "TCA", "TTO", "USA", "VCT", "VGB"], "DirectionsBoat"),
+        new("Pacific Ocean", "$PO", 1, ["CAN", "CRI", "GTM", "MEX", "NIC", "PAN", "SLV", "USA"], "DirectionsBoat"),
+        new("Caribbean Sea", "$CS", 2, ["ABW", "AIA", "ATG", "BHS", "BLM", "BLZ", "BQ-BO", "BQ-SA", "BQ-SE", "BRB", "CRI", "CUB", "CUW", "CYM", "DOM", "DMA", "GLP", "GTM", "GRD", "HND", "HTI", "JAM", "LCA", "MAF", "MTQ", "NIC", "PAN", "PRI", "KNA", "MEX", "MSR", "SXM", "TCA", "TTO", "VCT", "VGB", "VIR"], "DirectionsBoat"),
         new("Antigua and Barbuda", "ATG", 1, ["$AO", "$CS", "KNA", "MSR"], "/north-america-svgs/atg.svg"),
         new("Bahamas", "BHS", 1, ["$AO", "$CS", "CUB", "HTI", "TCA", "USA"], "/north-america-svgs/bhs.svg"),
         new("Barbados", "BRB", 1, ["$AO", "$CS", "LCA", "VCT"], "/north-america-svgs/brb.svg"),
