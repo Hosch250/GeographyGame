@@ -10,14 +10,14 @@ import {
 } from "@mui/material";
 import { useCallback, useContext, useEffect, useState } from "react";
 import { orderBy } from "lodash";
-import type { JoinableGame } from "./types/types";
+import type { JoinableGame } from "../types/types";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
 import GroupIcon from "@mui/icons-material/Group";
 import { useNavigate } from "react-router-dom";
-import { gameContext } from "./contexts/GameContext";
-import { userContext } from "./contexts/UserContext";
+import { gameContext } from "../contexts/GameContext";
+import { userContext } from "../contexts/UserContext";
 
-export default function Home() {
+export default function HomePage() {
   return (
     <Stack spacing={2} sx={{ flexGrow: 1 }}>
       <GameList />

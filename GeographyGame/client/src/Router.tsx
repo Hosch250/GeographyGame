@@ -1,12 +1,12 @@
 import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from "react-router-dom";
 import App from "./App";
-import Home from "./Home";
-import Game from "./Game";
+import HomePage from "./HomePage/HomePage";
+import GamePage from "./GamePage/GamePage";
 
 const router = createBrowserRouter(
   createRoutesFromElements(<Route element={<App />}>
-    <Route index element={<Home />} />
-    <Route path=":gameId" element={<Game />} />
+    <Route index element={<HomePage />} />
+    <Route path=":gameId" element={<GamePage />} />
   </Route>)
 );
 
