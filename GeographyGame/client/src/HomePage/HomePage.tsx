@@ -2,6 +2,7 @@ import {
   Box,
   CardActionArea,
   CardContent,
+  Container,
   Divider,
   Grid,
   IconButton,
@@ -19,11 +20,13 @@ import { userContext } from "../contexts/UserContext";
 
 export default function HomePage() {
   return (
-    <Stack spacing={2} sx={{ flexGrow: 1 }}>
-      <GameList />
-      <Divider />
-      <JoinAGame />
-    </Stack>
+    <Container sx={{ display: "flex", flex: 1, paddingY: 2 }}>
+      <Stack spacing={2} sx={{ flexGrow: 1 }}>
+        <GameList />
+        <Divider />
+        <JoinAGame />
+      </Stack>
+    </Container>
   );
 }
 

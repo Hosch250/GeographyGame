@@ -9,7 +9,7 @@ export default function GameInProgress({ game }: { game: Game }) {
   const { drawTile } = useContext(gameContext);
 
   return (
-    <Stack spacing={2} sx={{ overflow: "hidden", flexGrow: 1 }}>
+    <Stack spacing={2} sx={{ padding: 2, overflow: "hidden", flexGrow: 1 }}>
       <Grid
         container
         spacing={2}
@@ -48,10 +48,16 @@ export default function GameInProgress({ game }: { game: Game }) {
         ))}
       </Grid>
 
-      <Grid container spacing={2} sx={{ flexGrow: 1 }}>
-        <Grid size={4}>
-          <Grid container columns={2} spacing={2} sx={{ flexGrow: 1 }}>
-            <Grid>
+      <Grid container spacing={2} columnGap={2} sx={{ flexGrow: 1 }}>
+        <Grid size={3}>
+          <Grid
+            container
+            columns={3}
+            columnGap={4}
+            spacing={2}
+            sx={{ flexGrow: 1 }}
+          >
+            <Grid size="auto">
               <TileBack
                 label="Deck"
                 action={async () => {
@@ -67,6 +73,7 @@ export default function GameInProgress({ game }: { game: Game }) {
             <Grid>
               <Tile
                 tile={game.discards[0][0]}
+                cardBack="Discard 1"
                 action={async () => {
                   if (
                     game.me &&
@@ -78,9 +85,10 @@ export default function GameInProgress({ game }: { game: Game }) {
                 }}
               />
             </Grid>
-            <Grid>
+            <Grid size="auto">
               <Tile
                 tile={game.discards[1][0]}
+                cardBack="Discard 2"
                 action={async () => {
                   if (
                     game.me &&
@@ -92,9 +100,10 @@ export default function GameInProgress({ game }: { game: Game }) {
                 }}
               />
             </Grid>
-            <Grid>
+            <Grid size="auto">
               <Tile
                 tile={game.discards[2][0]}
+                cardBack="Discard 3"
                 action={async () => {
                   if (
                     game.me &&
@@ -108,7 +117,10 @@ export default function GameInProgress({ game }: { game: Game }) {
             </Grid>
           </Grid>
         </Grid>
-        <Grid size={8} sx={{ flexGrow: 1 }}>
+        <Grid size="auto" sx={{ marginTop: `${175 / 2}px` }}>
+          <Tile tile={game.me?.tileInHand} cardBack="Tile In Hand" action={() => {}} />
+        </Grid>
+        <Grid size="grow" sx={{ flexGrow: 1 }}>
           <Box
             sx={{
               background: "lightblue",
@@ -121,9 +133,9 @@ export default function GameInProgress({ game }: { game: Game }) {
         </Grid>
       </Grid>
 
-      <Box sx={{ flexGrow: 0 }}>
-        <Stack direction="row" spacing={2} sx={{ overflowX: "auto" }}>
-          {game.me && game.me.tileSet.map((tile) => <Tile tile={tile} />)}
+      <Box sx={{ flexGrow: 0, alignSelf: "center", maxWidth: '100%' }}>
+        <Stack direction="row" spacing={2} sx={{ overflowX: "auto", padding: 1 }}>
+          {game.me && game.me.tileSet.map((tile) => <Tile tile={tile} action={() => {}} />)}
         </Stack>
       </Box>
     </Stack>

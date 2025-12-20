@@ -1,4 +1,15 @@
-import { Stack, List, ListItem, IconButton, ListItemText, Typography, Box, Button, Link } from "@mui/material";
+import {
+  Stack,
+  List,
+  ListItem,
+  IconButton,
+  ListItemText,
+  Typography,
+  Box,
+  Button,
+  Link,
+  Container,
+} from "@mui/material";
 import { useContext, useState, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import { gameContext } from "../contexts/GameContext";
@@ -28,71 +39,73 @@ export default function GameNotStarted({ game }: { game: Game }) {
   );
 
   return (
-    <Stack sx={{ flex: 1 }} spacing={2}>
-      <ChangeNameDialog open={open} onClose={() => setOpen(false)} />
-      <List>
-        {game.players.map((player, index) => (
-          <ListItem
-            key={player.name}
-            disablePadding
-            secondaryAction={
-              player.isMe && (
-                <IconButton
-                  edge="end"
-                  aria-label="leave game"
-                  onClick={() => leaveGameClick(game.id)}
-                >
-                  <LogoutIcon />
-                </IconButton>
-              )
-            }
-          >
-            <ListItemText>
-              <Typography component="span">{player.name}</Typography>
-              {player.isMe && (
-                <Link
-                  component="button"
-                  variant="button"
-                  onClick={() => setOpen(true)}
-                  underline="none"
-                  sx={{
-                    fontSize: ".75rem",
-                    paddingLeft: 2,
-                  }}
-                >
-                  change name
-                </Link>
-              )}
-              {!player.isMe && index === 0 && (
-                <Typography
-                  sx={{
-                    fontSize: ".75rem",
-                    paddingLeft: 2,
-                  }}
-                  variant="button"
-                >
-                  host
-                </Typography>
-              )}
-            </ListItemText>
-          </ListItem>
-        ))}
-      </List>
-
-      {game.players[0].isMe &&
-        game.minPlayers <= game.players.length &&
-        game.maxPlayers >= game.players.length && (
-          <Box sx={{ alignSelf: "center" }}>
-            <Button
-              variant="outlined"
-              onClick={async () => {
-                await startGame(game.id);
-              }}
+    <Container sx={{ display: "flex", flex: 1, paddingY: 2 }}>
+      <Stack sx={{ flex: 1 }} spacing={2}>
+        <ChangeNameDialog open={open} onClose={() => setOpen(false)} />
+        <List>
+          {game.players.map((player, index) => (
+            <ListItem
+              key={player.name}
+              disablePadding
+              secondaryAction={
+                player.isMe && (
+                  <IconButton
+                    edge="end"
+                    aria-label="leave game"
+                    onClick={() => leaveGameClick(game.id)}
+                  >
+                    <LogoutIcon />
+                  </IconButton>
+                )
+              }
             >
-              Start Game
-            </Button>
-          </Box>
-        )}
-    </Stack>
+              <ListItemText>
+                <Typography component="span">{player.name}</Typography>
+                {player.isMe && (
+                  <Link
+                    component="button"
+                    variant="button"
+                    onClick={() => setOpen(true)}
+                    underline="none"
+                    sx={{
+                      fontSize: ".75rem",
+                      paddingLeft: 2,
+                    }}
+                  >
+                    change name
+                  </Link>
+                )}
+                {!player.isMe && index === 0 && (
+                  <Typography
+                    sx={{
+                      fontSize: ".75rem",
+                      paddingLeft: 2,
+                    }}
+                    variant="button"
+                  >
+                    host
+                  </Typography>
+                )}
+              </ListItemText>
+            </ListItem>
+          ))}
+        </List>
+
+        {game.players[0].isMe &&
+          game.minPlayers <= game.players.length &&
+          game.maxPlayers >= game.players.length && (
+            <Box sx={{ alignSelf: "center" }}>
+              <Button
+                variant="outlined"
+                onClick={async () => {
+                  await startGame(game.id);
+                }}
+              >
+                Start Game
+              </Button>
+            </Box>
+          )}
+      </Stack>
+    </Container>
   );
 }

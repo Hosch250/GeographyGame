@@ -17,7 +17,7 @@ export function TileBack({
   action,
 }: {
   label?: string;
-  action?: () => Promise<void>;
+  action?: (() => Promise<void>) | (() => void);
 }) {
   return (
     <Card
@@ -27,10 +27,14 @@ export function TileBack({
         width: 150,
         height: 175,
         display: "block",
+        flexShrink: 0,
         alignContent: "center",
         background:
-          "repeating-linear-gradient(135deg, #606dbc, #606dbc 2px, transparent 2px, transparent 20px)",
+          "repeating-linear-gradient(135deg, var(--mui-palette-primary-main), var(--mui-palette-primary-main) 2px, transparent 2px, transparent 20px)",
         borderColor: "grey.300",
+        boxShadow: action
+          ? "0px 2px 4px -1px rgba(var(--mui-palette-primary-lightChannel) / 0.3), 0px 4px 5px 0px rgba(var(--mui-palette-primary-lightChannel) / 0.3), 0px 1px 10px 0px rgba(var(--mui-palette-primary-lightChannel) / 0.3)"
+          : "none",
       }}
     >
       <CardContent
@@ -59,20 +63,29 @@ export function TileBack({
 
 export function Tile({
   tile,
+  cardBack,
   action,
 }: {
   tile?: TileType;
-  action?: () => Promise<void>;
+  cardBack?: string;
+  action?: (() => Promise<void>) | (() => void);
 }) {
   if (!tile) {
-    return <TileBack />;
+    return <TileBack label={cardBack} action={action} />;
   }
 
   return (
     <Card
       variant="outlined"
       onClick={action}
-      sx={{ width: 150, height: 175, display: "block" }}
+      sx={{
+        width: 150,
+        height: 175,
+        flexShrink: 0,
+        boxShadow: action
+          ? "0px 2px 4px -1px rgba(var(--mui-palette-primary-lightChannel) / 0.3), 0px 4px 5px 0px rgba(var(--mui-palette-primary-lightChannel) / 0.3), 0px 1px 10px 0px rgba(var(--mui-palette-primary-lightChannel) / 0.3)"
+          : "none",
+      }}
     >
       <CardContent
         sx={{

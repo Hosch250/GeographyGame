@@ -1,4 +1,3 @@
-import "./App.css";
 import { Container, createTheme, ThemeProvider } from "@mui/material";
 import { Outlet } from "react-router-dom";
 import GameProvider from "./contexts/GameContext";
@@ -8,6 +7,7 @@ import SiteHeader from "./SiteHeader";
 
 export default function App() {
   const theme = createTheme({
+    cssVariables: true,
     palette: {
       mode: "light",
     },
@@ -30,9 +30,7 @@ export default function App() {
               }}
             >
               <SiteHeader />
-              <Container sx={{ display: "flex", flex: 1, paddingY: 2 }}>
-                <Outlet />
-              </Container>
+              <Outlet />
             </Container>
           </ThemeProvider>
         </GameProvider>
