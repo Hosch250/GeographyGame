@@ -96,13 +96,13 @@ export default function GameProvider({ children }: { children: ReactNode }) {
     playerId: string,
     playerName: string
   ) =>
-    await post<Game>(`api/games/${gameId}/act/8`, {
+    await post<Game>(`api/games/${gameId}/act/7`, {
       id: playerId,
       newName: playerName,
     });
 
   const startGame = async (gameId: string) =>
-    await post<Game>(`api/games/${gameId}/act/7`, {});
+    await post<Game>(`api/games/${gameId}/act/8`, {});
 
   return (
     <gameContext.Provider

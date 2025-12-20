@@ -1,10 +1,11 @@
 export type PlayerHand = {
-  tileSet: (Tile | undefined)[]
-  tileInHand?: Tile
+  tileSet: (Tile | undefined)[];
+  tileInHand?: Tile;
+  nextActionTypes: number[];
 };
 
 export type Tile = {
-  icon: string
+  icon: string;
   name: string;
   iso: string;
 };
@@ -29,10 +30,21 @@ export type Game = {
   players: Player[];
   currentPlayerIndex: number;
   discards: Tile[][];
-  me: PlayerHand
+  me: PlayerHand;
 };
 
 export type Me = {
   userId: string;
   name: string;
+};
+
+export const ActionTypes = {
+  CreateGame: 1,
+  PlayerJoin: 2,
+  PlayerLeave: 3,
+  DrawTile: 4,
+  PlayTile: 5,
+  DiscardTile: 6,
+  ChangeName: 7,
+  StartGame: 8,
 };

@@ -15,7 +15,7 @@ public enum GameState
     Finished
 }
 
-public record Me(Tile?[] TileSet, Tile? TileInHand);
+public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes);
 
 public record NetworkPlayer(string Name, bool IsMe);
 public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me)
@@ -28,11 +28,44 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
-        game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand) : null) { }
+        game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, [GameEventType.DrawTile]) : null) { }
+
+    public static NetworkGame Create(Database.Models.Game dbGame, Game game, Guid me)
+    {
+        var lastAction = dbGame.Events.OrderBy(l => l.CreatedOn).Last();
+
+        GameEventType[] nextAction;
+        if (game.Players[game.CurrentPlayerIndex].TileInHand is null)
+        {
+            nextAction = [GameEventType.DrawTile];
+        }
+        else if (lastAction.EventType == (int) GameEventType.PlayTile)
+        {
+            nextAction = [GameEventType.DiscardTile];
+        }
+        else
+        {
+            nextAction = [GameEventType.PlayTile, GameEventType.DiscardTile];
+        }
+
+        var meObj = game.Players.Any(a => a.Id == me)
+            ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, nextAction)
+            : null;
+
+        return new(
+                game.Id.ToTinyUuid(),
+                Game.MinPlayers,
+                Game.MaxPlayers,
+                GetGameState(game),
+                game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
+                game.CurrentPlayerIndex,
+                game.Discards,
+                meObj);
+    }
 
     private static GameState GetGameState(Game game)
     {
-        if (game.Discards.All(a => a.Count == 0))
+        if (!game.IsStarted)
         {
             return GameState.NotStarted;
         }
@@ -52,7 +85,7 @@ public class GameQueries(ISqlContext sqlContext, IHttpContextAccessor context, G
     {
         var games = await sqlContext.Games
             .Where(w => (w.Events.Count(w => w.EventType == (int)GameEventType.PlayerJoin) - w.Events.Count(w => w.EventType == (int)GameEventType.PlayerLeave)) < Game.MaxPlayers)     // these games have slots open still
-            .Where(w => w.Events.Count(w => new[] { (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile }.Contains(w.EventType)) == 0)                                                                                         // and they have not yet been started
+            .Where(w => w.Events.Count(w => new[] { (int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile }.Contains(w.EventType)) == 0)                                                                                         // and they have not yet been started
             .Include(i => i.Events)
             .ToListAsync();
 
@@ -68,7 +101,7 @@ public class GameQueries(ISqlContext sqlContext, IHttpContextAccessor context, G
 
     public async ValueTask<NetworkGame> GetGameAsync(string gameId)
     {
-        var (_, game) = await gameManager.LoadGameAsync(gameId.FromTinyUuid());
+        var (dbGame, game) = await gameManager.LoadGameAsync(gameId.FromTinyUuid());
 
         return new NetworkGame(game, GetPlayerId(context.HttpContext!));
     }

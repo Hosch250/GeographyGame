@@ -31,9 +31,9 @@ public record PlayTileEvent(int AtIndex);
 public enum DiscardToEnum { Discard1, Discard2, Discard3 }
 public record DiscardTileEvent(DiscardToEnum DiscardTo);
 
-public record RevealDiscardsEvent();
-
 public record ChangeNameEvent(Guid Id, string NewName);
+
+public record StartGameEvent();
 
 public class Game(Guid id)
 {
@@ -41,6 +41,7 @@ public class Game(Guid id)
     public const int MaxPlayers = 4;
 
     public Guid Id => id;
+    public bool IsStarted { get; private set; }
 
     internal List<Tile> Deck { get; private set; } = [];
     public List<Tile>[] Discards { get; private set; } = [[], [], []];
@@ -93,6 +94,11 @@ public class Game(Guid id)
 
     internal void Handle(PlayerJoinEvent ev)
     {
+        if (IsStarted)
+        {
+            throw new Exception("Game is already started");
+        }
+
         if (Players.Count == MaxPlayers)
         {
             throw new Exception("Player limit hit");
@@ -219,7 +225,27 @@ public class Game(Guid id)
         EndTurn();
     }
 
-    internal void Handle(RevealDiscardsEvent ev)
+    internal void Handle(ChangeNameEvent ev)
+    {
+        if (Players.All(a => a.Id != ev.Id))
+        {
+            throw new Exception("You are not in the game");
+        }
+
+        var index = Players.FindIndex(a => a.Id == ev.Id);
+        var name = string.IsNullOrWhiteSpace(ev.NewName) ? $"<Player {index + 1}>" : ev.NewName;
+        var player = Players[index];
+
+        Players.RemoveAll(a => a.Id == ev.Id);
+        Players.Insert(index, player with { Name = name });
+    }
+
+    internal void Handle(StartGameEvent ev)
+    {
+        IsStarted = true;
+    }
+
+    internal void RevealDiscards()
     {
         if (Discards.Any(a => a.Count > 0))
         {
@@ -240,21 +266,6 @@ public class Game(Guid id)
             Discards[index].Add(Deck[0]);
             Deck.RemoveAt(0);
         }
-    }
-
-    internal void Handle(ChangeNameEvent ev)
-    {
-        if (Players.All(a => a.Id != ev.Id))
-        {
-            throw new Exception("You are not in the game");
-        }
-
-        var index = Players.FindIndex(a => a.Id == ev.Id);
-        var name = string.IsNullOrWhiteSpace(ev.NewName) ? $"<Player {index + 1}>" : ev.NewName;
-        var player = Players[index];
-
-        Players.RemoveAll(a => a.Id == ev.Id);
-        Players.Insert(index, player with { Name = name });
     }
 
     private void EndTurn()

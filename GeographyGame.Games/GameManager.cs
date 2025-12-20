@@ -15,8 +15,8 @@ public enum GameEventType
     DrawTile = 4,
     PlayTile = 5,
     DiscardTile = 6,
-    RevealDiscards = 7,
-    ChangeName = 8
+    ChangeName = 7,
+    StartGame = 8
 }
 
 public class GameManager(ISqlContext sqlContext)
@@ -91,12 +91,13 @@ public class GameManager(ISqlContext sqlContext)
             GameEventType.DrawTile => gameEvent.Data.FromJsonDocument<DrawTileEvent>()!,
             GameEventType.PlayTile => gameEvent.Data.FromJsonDocument<PlayTileEvent>()!,
             GameEventType.DiscardTile => gameEvent.Data.FromJsonDocument<DiscardTileEvent>()!,
-            GameEventType.RevealDiscards => gameEvent.Data.FromJsonDocument<RevealDiscardsEvent>()!,
             GameEventType.ChangeName => gameEvent.Data.FromJsonDocument<ChangeNameEvent>()! with { Id = gameEvent.PlayerId },
+            GameEventType.StartGame => gameEvent.Data.FromJsonDocument<StartGameEvent>()!,
             _ => throw new NotImplementedException()
         };
 
         game.Handle(data);
+        AutomatedEvents(game);
     }
 
     private static void AppendEvent(GeographyGame.Database.Models.Game game, GameEvent ev)
@@ -108,5 +109,23 @@ public class GameManager(ISqlContext sqlContext)
             EventData = ev.Data,
             EventType = (int)ev.Type
         });
+    }
+
+    private static void AutomatedEvents(Game game)
+    {
+        if (!game.IsStarted)
+        {
+            return;
+        }
+
+        if (game.Discards.All(a => a.Count == 0) && !game.Players.Any(a => a.IsSeeding))
+        {
+            game.RevealDiscards();
+        }
+
+        if (game.CurrentPlayer.IsSeeding)
+        {
+            game.Handle(new DrawTileEvent(DrawFromEnum.Deck));
+        }
     }
 }

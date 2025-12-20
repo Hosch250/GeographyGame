@@ -1,10 +1,12 @@
 import { Stack, Grid, Card, CardContent, Typography, Box } from "@mui/material";
-import type { Game } from "../types/types";
+import { ActionTypes, type Game } from "../types/types";
 import CircleIcon from "@mui/icons-material/Circle";
 import { Tile, TileBack } from "./Tile";
+import { useContext } from "react";
+import { gameContext } from "../contexts/GameContext";
 
 export default function GameInProgress({ game }: { game: Game }) {
-  // const { drawTile } = useContext(gameContext);
+  const { drawTile } = useContext(gameContext);
 
   return (
     <Stack spacing={2} sx={{ overflow: "hidden", flexGrow: 1 }}>
@@ -50,16 +52,59 @@ export default function GameInProgress({ game }: { game: Game }) {
         <Grid size={4}>
           <Grid container columns={2} spacing={2} sx={{ flexGrow: 1 }}>
             <Grid>
-              <TileBack label="Deck" />
+              <TileBack
+                label="Deck"
+                action={async () => {
+                  if (
+                    game.me &&
+                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
+                  ) {
+                    await drawTile(game.id, "Deck");
+                  }
+                }}
+              />
             </Grid>
             <Grid>
-              <Tile tile={game.discards[0][0]} />
+              <Tile
+                tile={game.discards[0][0]}
+                action={async () => {
+                  if (
+                    game.me &&
+                    !!game.discards[0][0] &&
+                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
+                  ) {
+                    await drawTile(game.id, "Discard1");
+                  }
+                }}
+              />
             </Grid>
             <Grid>
-              <Tile tile={game.discards[1][0]} />
+              <Tile
+                tile={game.discards[1][0]}
+                action={async () => {
+                  if (
+                    game.me &&
+                    !!game.discards[1][0] &&
+                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
+                  ) {
+                    await drawTile(game.id, "Discard2");
+                  }
+                }}
+              />
             </Grid>
             <Grid>
-              <Tile tile={game.discards[2][0]} />
+              <Tile
+                tile={game.discards[2][0]}
+                action={async () => {
+                  if (
+                    game.me &&
+                    !!game.discards[2][0] &&
+                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
+                  ) {
+                    await drawTile(game.id, "Discard3");
+                  }
+                }}
+              />
             </Grid>
           </Grid>
         </Grid>
