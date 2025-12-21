@@ -101,9 +101,6 @@ export function Tile({
           >
             {tile.name}
           </Typography>
-          <IconButton>
-            <InfoOutlineIcon />
-          </IconButton>
         </Stack>
         <Divider />
         {tile.icon.startsWith("/") && (
