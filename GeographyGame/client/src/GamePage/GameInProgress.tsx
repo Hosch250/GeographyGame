@@ -6,8 +6,6 @@ import { useContext } from "react";
 import { gameContext } from "../contexts/GameContext";
 
 export default function GameInProgress({ game }: { game: Game }) {
-  const { drawTile } = useContext(gameContext);
-
   return (
     <Stack spacing={2} sx={{ padding: 2, overflow: "hidden", flexGrow: 1 }}>
       <Grid
@@ -58,67 +56,24 @@ export default function GameInProgress({ game }: { game: Game }) {
             sx={{ flexGrow: 1 }}
           >
             <Grid size="auto">
-              <TileBack
-                label="Deck"
-                action={async () => {
-                  if (
-                    game.me &&
-                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
-                  ) {
-                    await drawTile(game.id, "Deck");
-                  }
-                }}
-              />
+              <Deck game={game} />
             </Grid>
             <Grid>
-              <Tile
-                tile={game.discards[0][0]}
-                cardBack="Discard 1"
-                action={async () => {
-                  if (
-                    game.me &&
-                    !!game.discards[0][0] &&
-                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
-                  ) {
-                    await drawTile(game.id, "Discard1");
-                  }
-                }}
-              />
+              <Discard game={game} discard={1} />
             </Grid>
             <Grid size="auto">
-              <Tile
-                tile={game.discards[1][0]}
-                cardBack="Discard 2"
-                action={async () => {
-                  if (
-                    game.me &&
-                    !!game.discards[1][0] &&
-                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
-                  ) {
-                    await drawTile(game.id, "Discard2");
-                  }
-                }}
-              />
+              <Discard game={game} discard={2} />
             </Grid>
             <Grid size="auto">
-              <Tile
-                tile={game.discards[2][0]}
-                cardBack="Discard 3"
-                action={async () => {
-                  if (
-                    game.me &&
-                    !!game.discards[2][0] &&
-                    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1
-                  ) {
-                    await drawTile(game.id, "Discard3");
-                  }
-                }}
-              />
+              <Discard game={game} discard={3} />
             </Grid>
           </Grid>
         </Grid>
         <Grid size="auto" sx={{ marginTop: `${175 / 2}px` }}>
-          <Tile tile={game.me?.tileInHand} cardBack="Tile In Hand" action={() => {}} />
+          <Tile
+            tile={game.me?.tileInHand}
+            cardBack="Tile In Hand"
+          />
         </Grid>
         <Grid size="grow" sx={{ flexGrow: 1 }}>
           <Box
@@ -133,11 +88,78 @@ export default function GameInProgress({ game }: { game: Game }) {
         </Grid>
       </Grid>
 
-      <Box sx={{ flexGrow: 0, alignSelf: "center", maxWidth: '100%' }}>
-        <Stack direction="row" spacing={2} sx={{ overflowX: "auto", padding: 1 }}>
-          {game.me && game.me.tileSet.map((tile) => <Tile tile={tile} action={() => {}} />)}
+      <Box sx={{ flexGrow: 0, alignSelf: "center", maxWidth: "100%" }}>
+        <Stack
+          direction="row"
+          spacing={2}
+          sx={{ overflowX: "auto", padding: 1 }}
+        >
+          {game.me &&
+            game.me.tileSet.map((tile, index) => (
+              <PlayerTile key={tile?.iso || index} game={game} tileIndex={index} />
+            ))}
         </Stack>
       </Box>
     </Stack>
   );
+}
+
+function Deck({ game }: { game: Game }) {
+  const { drawTile } = useContext(gameContext);
+
+  const canDrawTile =
+    game.me && game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1;
+
+  const action = async () => {
+    if (canDrawTile) {
+      await drawTile(game.id, "Deck");
+    }
+  };
+
+  return <TileBack label="Deck" action={canDrawTile ? action : undefined} />;
+}
+
+function Discard({ game, discard }: { game: Game; discard: 1 | 2 | 3 }) {
+  const { drawTile, discardTile } = useContext(gameContext);
+
+  const canDrawTile =
+    game.me &&
+    !!game.discards[2][0] &&
+    game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1;
+
+  const canDiscardTile =
+    game.me &&
+    !!game.discards[2][0] &&
+    game.me.nextActionTypes.indexOf(ActionTypes.DiscardTile) !== -1;
+
+  const action = async () => {
+    if (canDrawTile) {
+      await drawTile(game.id, `Discard${discard}`);
+    } else if (canDiscardTile) {
+      await discardTile(game.id, `Discard${discard}`)
+    }
+  };
+
+  return (
+    <Tile
+      tile={game.discards[2][0]}
+      cardBack="Discard 3"
+      action={canDrawTile || canDiscardTile ? action : undefined}
+    />
+  );
+}
+
+function PlayerTile({ game, tileIndex }: { game: Game, tileIndex: number }) {
+  const { playTile } = useContext(gameContext);
+
+  const canPlayTile =
+    game.me && game.me.nextActionTypes.indexOf(ActionTypes.PlayTile) !== -1;
+
+  const action = async () => {
+    if (canPlayTile) {
+      await playTile(game.id, tileIndex);
+    }
+  };
+
+  return <Tile tile={game.me.tileSet[tileIndex]} cardBack={`Tile ${tileIndex}`} action={canPlayTile ? action : undefined} />;
 }

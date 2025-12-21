@@ -83,7 +83,7 @@ app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServ
     var playerName = GetPlayer(context.HttpContext);
     var game = await gameManager.CreateGameAsync(tileSet, userId, playerName);
 
-    return Results.Ok(new NetworkGame(game, userId));
+    return Results.Ok(new NetworkGame(game, userId, GameEventType.PlayerJoin));
 });
 
 app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
@@ -93,7 +93,7 @@ app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, Gam
 
     var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(userId, eventType, body));
 
-    return Results.Ok(new NetworkGame(game, userId));
+    return Results.Ok(new NetworkGame(game, userId, eventType));
 });
 
 app.MapFallbackToFile("/index.html");

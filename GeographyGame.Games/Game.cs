@@ -1,4 +1,6 @@
-﻿namespace GeographyGame.Games;
+﻿using GeographyGame.Database.Models;
+
+namespace GeographyGame.Games;
 
 public sealed record Tile(string Name, string ISO, int CountInDeck, string[] BordersISOs, string? Icon = null)
 {
@@ -79,6 +81,34 @@ public class Game(Guid id)
             }
 
             return null;
+        }
+    }
+
+    public GameEventType[] AvailableActions(Guid playerId, GameEventType lastActionType)
+    {
+        if (WinningPlayer is not null)
+        {
+            return [];
+        }
+        else if (!IsStarted && Players.Count >= MinPlayers && Players[0].Id == playerId)
+        {
+            return [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.StartGame];
+        }
+        else if (!IsStarted)
+        {
+            return [GameEventType.PlayerLeave, GameEventType.ChangeName];
+        }
+        if (CurrentPlayer.TileInHand is null)
+        {
+            return [GameEventType.DrawTile];
+        }
+        else if (lastActionType == GameEventType.PlayTile)
+        {
+            return [GameEventType.DiscardTile];
+        }
+        else
+        {
+            return [GameEventType.PlayTile, GameEventType.DiscardTile];
         }
     }
 

@@ -20,7 +20,7 @@ public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTy
 public record NetworkPlayer(string Name, bool IsMe);
 public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me)
 {
-    public NetworkGame(Game game, Guid me) : this(
+    public NetworkGame(Game game, Guid me, GameEventType lastActionType) : this(
         game.Id.ToTinyUuid(),
         Game.MinPlayers,
         Game.MaxPlayers,
@@ -28,13 +28,25 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
-        game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, [GameEventType.DrawTile]) : null) { }
+        game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, game.AvailableActions(me, lastActionType)) : null) { }
 
     public static NetworkGame Create(Database.Models.Game dbGame, Game game, Guid me)
     {
         var lastAction = dbGame.Events.OrderBy(l => l.CreatedOn).Last();
 
         GameEventType[] nextAction;
+        if (game.WinningPlayer is not null)
+        {
+            nextAction = [];
+        }
+        else if (!game.IsStarted && game.Players.Count >= Game.MinPlayers && game.Players[0].Id == me)
+        {
+            nextAction = [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.StartGame];
+        }
+        else if (!game.IsStarted)
+        {
+            nextAction = [GameEventType.PlayerLeave, GameEventType.ChangeName];
+        }
         if (game.Players[game.CurrentPlayerIndex].TileInHand is null)
         {
             nextAction = [GameEventType.DrawTile];
@@ -103,7 +115,7 @@ public class GameQueries(ISqlContext sqlContext, IHttpContextAccessor context, G
     {
         var (dbGame, game) = await gameManager.LoadGameAsync(gameId.FromTinyUuid());
 
-        return new NetworkGame(game, GetPlayerId(context.HttpContext!));
+        return new NetworkGame(game, GetPlayerId(context.HttpContext!), (GameEventType) dbGame.Events.OrderBy(o => o.CreatedOn).Last().EventType);
     }
 
     private Guid GetPlayerId(HttpContext context) => Guid.Parse(context.User.FindFirstValue(ClaimTypes.NameIdentifier)!);

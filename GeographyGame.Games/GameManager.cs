@@ -8,7 +8,6 @@ namespace GeographyGame.Games;
 public record GameEvent(Guid PlayerId, GameEventType Type, JsonDocument Data);
 public enum GameEventType
 {
-    Unknown = 0,
     CreateGame = 1,
     PlayerJoin = 2,
     PlayerLeave = 3,
@@ -60,7 +59,7 @@ public class GameManager(ISqlContext sqlContext)
             throw new Exception("Wait for your turn");
         }
 
-        HandleEvent(game, gameEvent);
+        await HandleEventAsync(game, gameEvent);
 
         AppendEvent(dbRecord, gameEvent);
         await sqlContext.SaveChangesAsync();
@@ -75,13 +74,13 @@ public class GameManager(ISqlContext sqlContext)
         var game = new Game(dbRecord.Id);
         foreach (var ev in dbRecord.Events.OrderBy(o => o.CreatedOn))
         {
-            HandleEvent(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!));
+            await HandleEventAsync(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!));
         }
 
         return (dbRecord, game);
     }
 
-    private static void HandleEvent(Game game, GameEvent gameEvent)
+    private async Task HandleEventAsync(Game game, GameEvent gameEvent)
     {
         dynamic data = (gameEvent.Type) switch
         {
@@ -97,7 +96,7 @@ public class GameManager(ISqlContext sqlContext)
         };
 
         game.Handle(data);
-        AutomatedEvents(game);
+        await AutomatedEventsAsync(game);
     }
 
     private static void AppendEvent(GeographyGame.Database.Models.Game game, GameEvent ev)
@@ -111,7 +110,7 @@ public class GameManager(ISqlContext sqlContext)
         });
     }
 
-    private static void AutomatedEvents(Game game)
+    private async Task AutomatedEventsAsync(Game game)
     {
         if (!game.IsStarted)
         {
@@ -123,9 +122,9 @@ public class GameManager(ISqlContext sqlContext)
             game.RevealDiscards();
         }
 
-        if (game.CurrentPlayer.IsSeeding)
+        if (game.CurrentPlayer.IsSeeding && game.CurrentPlayer.TileInHand is null)
         {
-            game.Handle(new DrawTileEvent(DrawFromEnum.Deck));
+            await HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck).ToJsonDocument()));
         }
     }
 }
