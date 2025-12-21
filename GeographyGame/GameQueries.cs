@@ -30,51 +30,6 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         game.Discards,
         game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, game.AvailableActions(me, lastActionType)) : null) { }
 
-    public static NetworkGame Create(Database.Models.Game dbGame, Game game, Guid me)
-    {
-        var lastAction = dbGame.Events.OrderBy(l => l.CreatedOn).Last();
-
-        GameEventType[] nextAction;
-        if (game.WinningPlayer is not null)
-        {
-            nextAction = [];
-        }
-        else if (!game.IsStarted && game.Players.Count >= Game.MinPlayers && game.Players[0].Id == me)
-        {
-            nextAction = [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.StartGame];
-        }
-        else if (!game.IsStarted)
-        {
-            nextAction = [GameEventType.PlayerLeave, GameEventType.ChangeName];
-        }
-        if (game.Players[game.CurrentPlayerIndex].TileInHand is null)
-        {
-            nextAction = [GameEventType.DrawTile];
-        }
-        else if (lastAction.EventType == (int) GameEventType.PlayTile)
-        {
-            nextAction = [GameEventType.DiscardTile];
-        }
-        else
-        {
-            nextAction = [GameEventType.PlayTile, GameEventType.DiscardTile];
-        }
-
-        var meObj = game.Players.Any(a => a.Id == me)
-            ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, nextAction)
-            : null;
-
-        return new(
-                game.Id.ToTinyUuid(),
-                Game.MinPlayers,
-                Game.MaxPlayers,
-                GetGameState(game),
-                game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
-                game.CurrentPlayerIndex,
-                game.Discards,
-                meObj);
-    }
-
     private static GameState GetGameState(Game game)
     {
         if (!game.IsStarted)

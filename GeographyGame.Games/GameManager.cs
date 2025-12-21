@@ -121,10 +121,5 @@ public class GameManager(ISqlContext sqlContext)
         {
             game.RevealDiscards();
         }
-
-        if (game.CurrentPlayer.IsSeeding && game.CurrentPlayer.TileInHand is null)
-        {
-            await HandleEventAsync(game.Id, new GameEvent(game.CurrentPlayer.Id, GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck).ToJsonDocument()));
-        }
     }
 }

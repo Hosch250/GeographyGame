@@ -1,9 +1,21 @@
-﻿using System.Text.Json;
+﻿using Microsoft.Extensions.Options;
+using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace GeographyGame.Games;
 
 public static class Extensions
 {
+    private static JsonSerializerOptions opts = new JsonSerializerOptions
+    {
+        PropertyNameCaseInsensitive = true
+    };
+
+    static Extensions()
+    {
+        opts.Converters.Add(new JsonStringEnumConverter());
+    }
+
     extension<TSource>(IEnumerable<TSource> source)
     {
         public int FirstIndexOf(Func<TSource, bool> predicate)
@@ -30,9 +42,6 @@ public static class Extensions
 
     extension<T>(JsonDocument obj)
     {
-        public T FromJsonDocument() => JsonSerializer.Deserialize<T>(obj, new JsonSerializerOptions
-        {
-            PropertyNameCaseInsensitive = true
-        })!;
+        public T FromJsonDocument() => JsonSerializer.Deserialize<T>(obj, opts)!;
     }
 }

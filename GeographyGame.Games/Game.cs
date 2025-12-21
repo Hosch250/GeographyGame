@@ -49,7 +49,7 @@ public class Game(Guid id)
     public List<Tile>[] Discards { get; private set; } = [[], [], []];
 
     public int CurrentPlayerIndex { get; private set; } = 0;
-    internal Player CurrentPlayer { get => Players[CurrentPlayerIndex]; }
+    public Player CurrentPlayer { get => Players[CurrentPlayerIndex]; }
 
     public Tile?[] LastDiscards { get => Discards.Select(s => s.LastOrDefault()).ToArray(); }
 
@@ -86,7 +86,7 @@ public class Game(Guid id)
 
     public GameEventType[] AvailableActions(Guid playerId, GameEventType lastActionType)
     {
-        if (WinningPlayer is not null)
+        if (CurrentPlayer.Id != playerId || WinningPlayer is not null)
         {
             return [];
         }

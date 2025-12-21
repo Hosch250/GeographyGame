@@ -70,10 +70,7 @@ export default function GameInProgress({ game }: { game: Game }) {
           </Grid>
         </Grid>
         <Grid size="auto" sx={{ marginTop: `${175 / 2}px` }}>
-          <Tile
-            tile={game.me?.tileInHand}
-            cardBack="Tile In Hand"
-          />
+          <Tile tile={game.me?.tileInHand} cardBack="Tile In Hand" />
         </Grid>
         <Grid size="grow" sx={{ flexGrow: 1 }}>
           <Box
@@ -96,7 +93,11 @@ export default function GameInProgress({ game }: { game: Game }) {
         >
           {game.me &&
             game.me.tileSet.map((tile, index) => (
-              <PlayerTile key={tile?.iso || index} game={game} tileIndex={index} />
+              <PlayerTile
+                key={tile?.iso || index}
+                game={game}
+                tileIndex={index}
+              />
             ))}
         </Stack>
       </Box>
@@ -124,36 +125,41 @@ function Discard({ game, discard }: { game: Game; discard: 1 | 2 | 3 }) {
 
   const canDrawTile =
     game.me &&
-    !!game.discards[2][0] &&
+    !!game.discards[discard - 1][0] &&
     game.me.nextActionTypes.indexOf(ActionTypes.DrawTile) !== -1;
 
   const canDiscardTile =
     game.me &&
-    !!game.discards[2][0] &&
-    game.me.nextActionTypes.indexOf(ActionTypes.DiscardTile) !== -1;
+    game.me.nextActionTypes.indexOf(ActionTypes.DiscardTile) !== -1 &&
+    (game.discards.every(tile => tile.length > 0) || game.discards[discard - 1].length === 0);
 
   const action = async () => {
     if (canDrawTile) {
       await drawTile(game.id, `Discard${discard}`);
     } else if (canDiscardTile) {
-      await discardTile(game.id, `Discard${discard}`)
+      await discardTile(game.id, `Discard${discard}`);
     }
   };
 
   return (
     <Tile
-      tile={game.discards[2][0]}
-      cardBack="Discard 3"
+      tile={game.discards[discard - 1].at(-1)}
+      cardBack={`Discard ${discard}`}
       action={canDrawTile || canDiscardTile ? action : undefined}
     />
   );
 }
 
-function PlayerTile({ game, tileIndex }: { game: Game, tileIndex: number }) {
+function PlayerTile({ game, tileIndex }: { game: Game; tileIndex: number }) {
   const { playTile } = useContext(gameContext);
 
+  const isSeedingTile = game.me && !game.me.tileSet.every((tile) => tile);
+  console.log(isSeedingTile);
+
   const canPlayTile =
-    game.me && game.me.nextActionTypes.indexOf(ActionTypes.PlayTile) !== -1;
+    game.me &&
+    game.me.nextActionTypes.indexOf(ActionTypes.PlayTile) !== -1 &&
+    (!isSeedingTile || (isSeedingTile && !game.me.tileSet[tileIndex]));
 
   const action = async () => {
     if (canPlayTile) {
@@ -161,5 +167,11 @@ function PlayerTile({ game, tileIndex }: { game: Game, tileIndex: number }) {
     }
   };
 
-  return <Tile tile={game.me.tileSet[tileIndex]} cardBack={`Tile ${tileIndex}`} action={canPlayTile ? action : undefined} />;
+  return (
+    <Tile
+      tile={game.me.tileSet[tileIndex]}
+      cardBack={`Tile ${tileIndex + 1}`}
+      action={canPlayTile ? action : undefined}
+    />
+  );
 }
