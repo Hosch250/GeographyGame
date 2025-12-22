@@ -154,7 +154,6 @@ function PlayerTile({ game, tileIndex }: { game: Game; tileIndex: number }) {
   const { playTile } = useContext(gameContext);
 
   const isSeedingTile = game.me && !game.me.tileSet.every((tile) => tile);
-  console.log(isSeedingTile);
 
   const canPlayTile =
     game.me &&
