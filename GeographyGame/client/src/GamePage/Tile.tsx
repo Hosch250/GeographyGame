@@ -10,7 +10,7 @@ import { createElement } from "react";
 import type { Tile as TileType } from "../types/types";
 import * as MuiIcon from "@mui/icons-material";
 
-export function TileBack({
+function TileBack({
   label,
   action,
 }: {

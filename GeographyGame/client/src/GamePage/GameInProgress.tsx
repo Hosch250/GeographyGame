@@ -1,7 +1,7 @@
 import { Stack, Grid, Card, CardContent, Typography, Box } from "@mui/material";
 import { ActionTypes, type Game } from "../types/types";
 import CircleIcon from "@mui/icons-material/Circle";
-import { Tile, TileBack } from "./Tile";
+import { Tile } from "./Tile";
 import { useContext } from "react";
 import { gameContext } from "../contexts/GameContext";
 
@@ -117,7 +117,7 @@ function Deck({ game }: { game: Game }) {
     }
   };
 
-  return <TileBack label="Deck" action={canDrawTile ? action : undefined} />;
+  return <Tile cardBack="Deck" action={canDrawTile ? action : undefined} />;
 }
 
 function Discard({ game, discard }: { game: Game; discard: 1 | 2 | 3 }) {
