@@ -1,13 +1,10 @@
-import {
-  useContext,
-  useEffect,
-  useState,
-} from "react";
+import { useContext, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import type { Game } from "../types/types";
 import { gameContext } from "../contexts/GameContext";
 import GameInProgress from "./GameInProgress";
 import GameNotStarted from "./GameNotStarted";
+import * as signalR from "@microsoft/signalr";
 
 export default function GamePage() {
   const { gameId } = useParams();
@@ -27,6 +24,26 @@ export default function GamePage() {
 
     fetchData();
   }, [gameId, getGame]);
+
+  useEffect(() => {
+    const connection = new signalR.HubConnectionBuilder()
+      .withUrl("/gameHub")
+      .build();
+
+    connection
+      .start()
+      .then(() => connection.send("JoinGame", gameId))
+      .catch((err) => console.log("Error: " + err));
+
+    connection.on("UpdateGame", async () => {
+      updateGame(await getGame(gameId!));
+    });
+
+    return () => {
+      connection.send("LeaveGame", gameId);
+    };
+  }, [gameId, getGame]);
+
   return (
     <>
       {game && game.gameState === GameState.NotStarted && (

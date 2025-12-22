@@ -2,8 +2,10 @@ using GeographyGame;
 using GeographyGame.Database;
 using GeographyGame.Database.Extensions;
 using GeographyGame.Games;
+using GeographyGame.SignalR;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.SignalR;
 using System.Security.Claims;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -12,6 +14,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddHttpClient();
+builder.Services.AddSignalR();
 
 builder.Services.AddCors(options =>
 {
@@ -54,6 +57,9 @@ app.UseStaticFiles();
 app.UseRouting();
 app.UseCors("allowClientOrigins");
 
+app.UseAuthentication();
+app.MapHub<GameHub>("/gameHub");
+
 app.MapGet("/api/me", async ([FromServices] IHttpContextAccessor context) =>
 {
     if (!context.HttpContext!.Request.Cookies.ContainsKey("user"))
@@ -93,12 +99,14 @@ app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServ
     return Results.Ok(new NetworkGame(game, userId, GameEventType.PlayerJoin));
 });
 
-app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
+app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager, [FromServices] IHubContext<GameHub> gameHub) =>
 {
     var userIdClaim = context.HttpContext!.User.FindFirstValue(ClaimTypes.NameIdentifier);
     var userId = Guid.Parse(userIdClaim!);
 
     var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(userId, eventType, body));
+
+    await gameHub.Clients.All.SendAsync("UpdateGame", game.Id.ToTinyUuid());
 
     return Results.Ok(new NetworkGame(game, userId, eventType));
 });

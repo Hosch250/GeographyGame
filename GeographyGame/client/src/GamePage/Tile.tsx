@@ -3,13 +3,11 @@ import {
   CardContent,
   Typography,
   Stack,
-  IconButton,
   Divider,
   Paper,
 } from "@mui/material";
 import { createElement } from "react";
 import type { Tile as TileType } from "../types/types";
-import InfoOutlineIcon from "@mui/icons-material/InfoOutline";
 import * as MuiIcon from "@mui/icons-material";
 
 export function TileBack({
