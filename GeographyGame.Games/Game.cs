@@ -1,6 +1,4 @@
-﻿using GeographyGame.Database.Models;
-
-namespace GeographyGame.Games;
+﻿namespace GeographyGame.Games;
 
 public sealed record Tile(string Name, string ISO, int CountInDeck, string[] BordersISOs, string? Icon = null)
 {

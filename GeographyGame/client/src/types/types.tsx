@@ -8,6 +8,7 @@ export type Tile = {
   icon: string;
   name: string;
   iso: string;
+  bordersISOs: string[];
 };
 
 export type JoinableGame = {

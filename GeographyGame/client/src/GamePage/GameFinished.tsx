@@ -1,6 +1,9 @@
 import { Stack, Grid, Card, CardContent, Typography, Box } from "@mui/material";
 import type { Game, Tile as TileType } from "../types/types";
 import { Tile } from "./Tile";
+import { Fragment } from "react";
+import RemoveIcon from "@mui/icons-material/Remove";
+import CloseIcon from "@mui/icons-material/Close";
 
 export default function GameFinished({ game }: { game: Game }) {
   return (
@@ -89,8 +92,29 @@ export default function GameFinished({ game }: { game: Game }) {
           sx={{ overflowX: "auto", padding: 1 }}
         >
           {game.winningPlayer &&
-            game.winningPlayer.tileSet.map((tile) => (
-              <PlayerTile key={tile!.iso} tile={tile!} />
+            game.winningPlayer.tileSet.map((tile, index) => (
+              <Fragment key={`${tile?.iso}-${index}`}>
+                {index !== 0 &&
+                  tile &&
+                  game.me.tileSet[index - 1] &&
+                  game.me.tileSet[index - 1]!.bordersISOs.indexOf(tile.iso) >
+                    -1 && (
+                    <RemoveIcon
+                      sx={{ color: "success.main", alignSelf: "center" }}
+                    />
+                  )}
+                {index !== 0 &&
+                  (!tile ||
+                    !game.me.tileSet[index - 1] ||
+                    game.me.tileSet[index - 1]!.bordersISOs.indexOf(
+                      tile.iso
+                    ) === -1) && (
+                    <CloseIcon
+                      sx={{ color: "error.main", alignSelf: "center" }}
+                    />
+                  )}
+                <PlayerTile tile={tile!} />
+              </Fragment>
             ))}
         </Stack>
       </Box>

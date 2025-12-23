@@ -2,8 +2,10 @@ import { Stack, Grid, Card, CardContent, Typography, Box } from "@mui/material";
 import { ActionTypes, type Game } from "../types/types";
 import CircleIcon from "@mui/icons-material/Circle";
 import { Tile } from "./Tile";
-import { useContext } from "react";
+import { Fragment, useContext } from "react";
 import { gameContext } from "../contexts/GameContext";
+import RemoveIcon from "@mui/icons-material/Remove";
+import CloseIcon from "@mui/icons-material/Close";
 
 export default function GameInProgress({ game }: { game: Game }) {
   return (
@@ -88,16 +90,33 @@ export default function GameInProgress({ game }: { game: Game }) {
       <Box sx={{ flexGrow: 0, alignSelf: "center", maxWidth: "100%" }}>
         <Stack
           direction="row"
-          spacing={2}
+          spacing={0}
           sx={{ overflowX: "auto", padding: 1 }}
         >
           {game.me &&
             game.me.tileSet.map((tile, index) => (
-              <PlayerTile
-                key={tile?.iso || index}
-                game={game}
-                tileIndex={index}
-              />
+              <Fragment key={`${tile?.iso}-${index}`}>
+                {index !== 0 &&
+                  tile &&
+                  game.me.tileSet[index - 1] &&
+                  game.me.tileSet[index - 1]!.bordersISOs.indexOf(tile.iso) >
+                    -1 && (
+                    <RemoveIcon
+                      sx={{ color: "success.main", alignSelf: "center" }}
+                    />
+                  )}
+                {index !== 0 &&
+                  (!tile ||
+                    !game.me.tileSet[index - 1] ||
+                    game.me.tileSet[index - 1]!.bordersISOs.indexOf(
+                      tile.iso
+                    ) === -1) && (
+                    <CloseIcon
+                      sx={{ color: "error.main", alignSelf: "center" }}
+                    />
+                  )}
+                <PlayerTile game={game} tileIndex={index} />
+              </Fragment>
             ))}
         </Stack>
       </Box>
@@ -123,6 +142,8 @@ function Deck({ game }: { game: Game }) {
 function Discard({ game, discard }: { game: Game; discard: 1 | 2 | 3 }) {
   const { drawTile, discardTile } = useContext(gameContext);
 
+  const isSeedingTile = game.me && !game.me.tileSet.every((tile) => tile);
+
   const canDrawTile =
     game.me &&
     !!game.discards[discard - 1][0] &&
@@ -130,8 +151,10 @@ function Discard({ game, discard }: { game: Game; discard: 1 | 2 | 3 }) {
 
   const canDiscardTile =
     game.me &&
+    !isSeedingTile &&
     game.me.nextActionTypes.indexOf(ActionTypes.DiscardTile) !== -1 &&
-    (game.discards.every(tile => tile.length > 0) || game.discards[discard - 1].length === 0);
+    (game.discards.every((tile) => tile.length > 0) ||
+      game.discards[discard - 1].length === 0);
 
   const action = async () => {
     if (canDrawTile) {
