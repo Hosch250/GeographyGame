@@ -31,6 +31,7 @@ export type Game = {
   currentPlayerIndex: number;
   discards: Tile[][];
   me: PlayerHand;
+  winningPlayer: Omit<PlayerHand, "nextActionTypes">;
 };
 
 export type Me = {
@@ -47,4 +48,10 @@ export const ActionTypes = {
   DiscardTile: 6,
   ChangeName: 7,
   StartGame: 8,
+};
+
+export const GameState = {
+  NotStarted: 0,
+  InProgress: 1,
+  Finished: 2,
 };

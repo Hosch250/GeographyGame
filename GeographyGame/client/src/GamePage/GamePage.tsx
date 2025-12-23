@@ -1,20 +1,15 @@
 import { useContext, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-import type { Game } from "../types/types";
+import { GameState, type Game } from "../types/types";
 import { gameContext } from "../contexts/GameContext";
 import GameInProgress from "./GameInProgress";
 import GameNotStarted from "./GameNotStarted";
+import GameFinished from "./GameFinished";
 import * as signalR from "@microsoft/signalr";
 
 export default function GamePage() {
   const { gameId } = useParams();
   const { getGame } = useContext(gameContext);
-
-  const GameState = {
-    NotStarted: 0,
-    InProgress: 1,
-    Finished: 2,
-  };
 
   const [game, updateGame] = useState<Game>();
   useEffect(() => {
@@ -51,6 +46,9 @@ export default function GamePage() {
       )}
       {game && game.gameState === GameState.InProgress && (
         <GameInProgress game={game} />
+      )}
+      {game && game.gameState === GameState.Finished && (
+        <GameFinished game={game} />
       )}
     </>
   );

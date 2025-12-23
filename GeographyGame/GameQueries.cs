@@ -16,9 +16,10 @@ public enum GameState
 }
 
 public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes);
+public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand);
 
 public record NetworkPlayer(string Name, bool IsMe);
-public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me)
+public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer)
 {
     public NetworkGame(Game game, Guid me, GameEventType lastActionType) : this(
         game.Id.ToTinyUuid(),
@@ -28,7 +29,8 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
-        game.Players.Any(a => a.Id == me) ? new Me(game.Players.Single(s => s.Id == me).Tiles, game.Players.Single(s => s.Id == me).TileInHand, game.AvailableActions(me, lastActionType)) : null) { }
+        GetMe(game, me, lastActionType),
+        GetWinningPlayer(game)) { }
 
     private static GameState GetGameState(Game game)
     {
@@ -43,6 +45,31 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         }
 
         return GameState.InProgress;
+    }
+
+    private static Me? GetMe(Game game, Guid me, GameEventType lastActionType)
+    {
+        if (!game.Players.Any(a => a.Id == me))
+        {
+            return null;
+        }
+
+        return new Me(
+            game.Players.Single(s => s.Id == me).Tiles,
+            game.Players.Single(s => s.Id == me).TileInHand,
+            game.AvailableActions(me, lastActionType));
+    }
+
+    private static WinningPlayer? GetWinningPlayer(Game game)
+    {
+        if (game.WinningPlayer is null)
+        {
+            return null;
+        }
+
+        return new WinningPlayer(
+            game.WinningPlayer.Tiles,
+            game.WinningPlayer.TileInHand);
     }
 }
 

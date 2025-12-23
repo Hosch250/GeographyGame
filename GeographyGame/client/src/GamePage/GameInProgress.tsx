@@ -31,7 +31,7 @@ export default function GameInProgress({ game }: { game: Game }) {
                   {index === game.currentPlayerIndex && (
                     <CircleIcon
                       sx={{
-                        color: "green",
+                        color: "success.main",
                         fontSize: "10px",
                         verticalAlign: "middle",
                         paddingRight: 1,

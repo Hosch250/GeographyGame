@@ -66,6 +66,12 @@ public class Game(Guid id)
                     return null;
                 }
 
+                string[] transportationTiles = ["$AO", "$PO", "$CS"];
+                if (transportationTiles.Contains(player.Tiles.First()!.ISO) || transportationTiles.Contains(player.Tiles.Last()!.ISO))
+                {
+                    return null;
+                }
+
                 for (int i = 1; i < player.Tiles.Length; i++)
                 {
                     var previousTile = player.Tiles[i - 1]!;
