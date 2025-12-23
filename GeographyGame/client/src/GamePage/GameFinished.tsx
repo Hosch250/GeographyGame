@@ -4,6 +4,7 @@ import { Tile } from "./Tile";
 import { Fragment } from "react";
 import RemoveIcon from "@mui/icons-material/Remove";
 import CloseIcon from "@mui/icons-material/Close";
+import Map from "./Map"
 
 export default function GameFinished({ game }: { game: Game }) {
   return (
@@ -75,12 +76,11 @@ export default function GameFinished({ game }: { game: Game }) {
         <Grid size="grow" sx={{ flexGrow: 1 }}>
           <Box
             sx={{
-              background: "lightblue",
-              height: "100%",
+              height: "500px",
               alignContent: "center",
             }}
           >
-            <Typography sx={{ textAlign: "center" }}>Map</Typography>
+            <Map />
           </Box>
         </Grid>
       </Grid>
