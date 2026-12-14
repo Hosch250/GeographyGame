@@ -31,6 +31,11 @@ public class GameManager(ISqlContext sqlContext)
         var deck = tileSet switch
         {
             TileSet.NorthAmerica => NorthAmericaDeck.Tiles,
+            TileSet.SouthAmerica => SouthAmericaDeck.Tiles,
+            TileSet.Europe => EuropeDeck.Tiles,
+            TileSet.Africa => AfricaDeck.Tiles,
+            TileSet.Asia => AsiaDeck.Tiles,
+            TileSet.Oceania => OceaniaDeck.Tiles,
             _ => throw new GameRuleException($"Unknown tile set '{tileSet}'")
         };
 

@@ -16,6 +16,11 @@ public sealed record Player(Guid Id, string Name, Tile?[] Tiles)
 public enum TileSet
 {
     NorthAmerica = 0,
+    SouthAmerica = 1,
+    Europe = 2,
+    Africa = 3,
+    Asia = 4,
+    Oceania = 5,
 }
 public record CreateGameEvent(TileSet TileSet, List<Tile> Deck);
 
@@ -46,7 +51,8 @@ public class Game(Guid id)
     public const int MaxPlayers = 4;
     public const int HandSize = 10;
 
-    private static readonly string[] TransportationTiles = ["$AO", "$PO", "$CS"];
+    /// <summary>Transport tiles ("$" codes: seas, rivers, cruises, roads, railways, flights) link countries but cannot start or end a winning route.</summary>
+    private static bool IsTransportation(Tile tile) => tile.ISO.StartsWith('$');
 
     private bool isCreated;
 
@@ -86,7 +92,7 @@ public class Game(Guid id)
             return false;
         }
 
-        if (TransportationTiles.Contains(player.Tiles[0]!.ISO) || TransportationTiles.Contains(player.Tiles[^1]!.ISO))
+        if (IsTransportation(player.Tiles[0]!) || IsTransportation(player.Tiles[^1]!))
         {
             return false;
         }
