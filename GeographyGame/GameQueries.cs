@@ -1,8 +1,6 @@
-﻿using GeographyGame.Database;
+using GeographyGame.Database;
 using GeographyGame.Games;
-using GeographyGame.Games.Database;
 using Microsoft.EntityFrameworkCore;
-using System.Security.Claims;
 
 namespace GeographyGame;
 
@@ -19,9 +17,9 @@ public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTy
 public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand);
 
 public record NetworkPlayer(string Name, bool IsMe);
-public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer)
+public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex)
 {
-    public NetworkGame(Game game, Guid me, GameEventType lastActionType) : this(
+    public NetworkGame(Game game, Guid me) : this(
         game.Id.ToTinyUuid(),
         Game.MinPlayers,
         Game.MaxPlayers,
@@ -29,8 +27,9 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
-        GetMe(game, me, lastActionType),
-        GetWinningPlayer(game)) { }
+        GetMe(game, me),
+        GetWinningPlayer(game),
+        game.WinningPlayerIndex) { }
 
     private static GameState GetGameState(Game game)
     {
@@ -47,17 +46,15 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         return GameState.InProgress;
     }
 
-    private static Me? GetMe(Game game, Guid me, GameEventType lastActionType)
+    private static Me? GetMe(Game game, Guid me)
     {
-        if (!game.Players.Any(a => a.Id == me))
+        var player = game.Players.SingleOrDefault(s => s.Id == me);
+        if (player is null)
         {
             return null;
         }
 
-        return new Me(
-            game.Players.Single(s => s.Id == me).Tiles,
-            game.Players.Single(s => s.Id == me).TileInHand,
-            game.AvailableActions(me, lastActionType));
+        return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me));
     }
 
     private static WinningPlayer? GetWinningPlayer(Game game)
@@ -73,32 +70,40 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
     }
 }
 
-public class GameQueries(ISqlContext sqlContext, IHttpContextAccessor context, GameManager gameManager)
+public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
 {
+    private static readonly int[] StartedEventTypes =
+        [(int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile];
+
     public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync()
     {
         var games = await sqlContext.Games
-            .Where(w => (w.Events.Count(w => w.EventType == (int)GameEventType.PlayerJoin) - w.Events.Count(w => w.EventType == (int)GameEventType.PlayerLeave)) < Game.MaxPlayers)     // these games have slots open still
-            .Where(w => w.Events.Count(w => new[] { (int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile }.Contains(w.EventType)) == 0)                                                                                         // and they have not yet been started
-            .Include(i => i.Events)
+            .Where(w => !w.Events.Any(e => StartedEventTypes.Contains(e.EventType)))
+            .Select(s => new
+            {
+                s.Id,
+                s.LastActiveOn,
+                PlayerCount = s.Events.Count(e => e.EventType == (int)GameEventType.PlayerJoin) - s.Events.Count(e => e.EventType == (int)GameEventType.PlayerLeave),
+                CreateEventData = s.Events.Where(e => e.EventType == (int)GameEventType.CreateGame).Select(e => e.EventData).FirstOrDefault()
+            })
+            .Where(w => w.PlayerCount > 0 && w.PlayerCount < Game.MaxPlayers)
+            .OrderByDescending(o => o.LastActiveOn)
             .ToListAsync();
 
         return games
-            .Select(s =>
-                new JoinableGame(
-                    s.Id.ToTinyUuid(),
-                    s.Events.Single(s => s.EventType == (int)GameEventType.CreateGame).EventData!.FromJsonDocument<CreateGameEvent>().TileSet,
-                    s.Events.Count(s => s.EventType == (int)GameEventType.PlayerJoin) - s.Events.Count(s => s.EventType == (int)GameEventType.PlayerLeave),
-                    s.Events.OrderByDescending(o => o.CreatedOn).First().CreatedOn))
+            .Where(w => w.CreateEventData is not null)
+            .Select(s => new JoinableGame(
+                s.Id.ToTinyUuid(),
+                s.CreateEventData!.FromJsonDocument<CreateGameEvent>().TileSet,
+                s.PlayerCount,
+                s.LastActiveOn))
             .ToList();
     }
 
-    public async ValueTask<NetworkGame> GetGameAsync(string gameId)
+    public async ValueTask<NetworkGame> GetGameAsync(Guid gameId, Guid playerId)
     {
-        var (dbGame, game) = await gameManager.LoadGameAsync(gameId.FromTinyUuid());
+        var (_, game) = await gameManager.LoadGameAsync(gameId);
 
-        return new NetworkGame(game, GetPlayerId(context.HttpContext!), (GameEventType) dbGame.Events.OrderBy(o => o.CreatedOn).Last().EventType);
+        return new NetworkGame(game, playerId);
     }
-
-    private Guid GetPlayerId(HttpContext context) => Guid.Parse(context.User.FindFirstValue(ClaimTypes.NameIdentifier)!);
 }

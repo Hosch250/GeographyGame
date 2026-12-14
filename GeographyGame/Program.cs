@@ -8,12 +8,9 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR;
 using System.Security.Claims;
 using System.Text.Json;
-using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddHttpContextAccessor();
-builder.Services.AddHttpClient();
 builder.Services.AddSignalR();
 
 builder.Services.AddCors(options =>
@@ -22,29 +19,31 @@ builder.Services.AddCors(options =>
         name: "allowClientOrigins",
         policy =>
         {
-            policy.WithOrigins(builder.Configuration.GetSection("Cors:Origins").Get<string[]>()!);
-            policy.WithHeaders("Content-Type", "Authorization", "Content-Length");
+            policy.WithOrigins(builder.Configuration.GetSection("Cors:Origins").Get<string[]>() ?? []);
+            // X-Requested-With and X-SignalR-User-Agent are sent by the SignalR client during negotiation
+            policy.WithHeaders("Content-Type", "Authorization", "Content-Length", "X-Requested-With", "X-SignalR-User-Agent");
             policy.WithMethods("OPTIONS", "GET", "POST", "PUT", "DELETE");
+            policy.AllowCredentials();
         }
     );
 });
 
 builder.Services.AddAuthentication("BasicAuthentication")
     .AddScheme<AuthenticationSchemeOptions, BasicAuthenticationHandler>("BasicAuthentication", options => { });
+builder.Services.AddAuthorization();
+
+builder.Services.AddProblemDetails();
+builder.Services.AddExceptionHandler<GameExceptionHandler>();
 
 builder.Services.AddDatabase(builder.Configuration);
 
 builder.Services
-    .AddTransient<GameManager>()
-    .AddTransient<GameQueries>();
-
-builder.Services.Configure<JsonOptions>(options =>
-{
-    options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
-    options.JsonSerializerOptions.PropertyNameCaseInsensitive = true;
-});
+    .AddScoped<GameManager>()
+    .AddScoped<GameQueries>();
 
 var app = builder.Build();
+
+app.UseExceptionHandler();
 
 if (!app.Environment.IsDevelopment())
 {
@@ -58,14 +57,15 @@ app.UseRouting();
 app.UseCors("allowClientOrigins");
 
 app.UseAuthentication();
+app.UseAuthorization();
 app.MapHub<GameHub>("/gameHub");
 
-app.MapGet("/api/me", async ([FromServices] IHttpContextAccessor context) =>
+app.MapGet("/api/me", (HttpContext context) =>
 {
-    if (!context.HttpContext!.Request.Cookies.ContainsKey("user"))
+    if (!context.Request.Cookies.ContainsKey("user"))
     {
         var userId = Guid.NewGuid();
-        context.HttpContext!.Response.Cookies.Append("user", JsonSerializer.Serialize(new { userId, name = string.Empty }), new CookieOptions
+        context.Response.Cookies.Append("user", JsonSerializer.Serialize(new { userId, name = string.Empty }), new CookieOptions
         {
             IsEssential = true,
             Secure = true,
@@ -75,47 +75,61 @@ app.MapGet("/api/me", async ([FromServices] IHttpContextAccessor context) =>
         return Results.Ok(new { userId, name = string.Empty });
     }
 
-    return Results.Ok(JsonSerializer.Deserialize<JsonDocument>(context.HttpContext.Request.Cookies["user"]!));
+    return Results.Ok(JsonSerializer.Deserialize<JsonDocument>(context.Request.Cookies["user"]!));
 }).AllowAnonymous();
 
-app.MapGet("/api/games/{id}", async (string id, [FromServices] IHttpContextAccessor context, [FromServices] GameQueries queries) =>
+var games = app.MapGroup("/api/games").RequireAuthorization();
+
+games.MapGet("/{id}", async (string id, ClaimsPrincipal user, [FromServices] GameQueries queries) =>
 {
-    return Results.Ok(await queries.GetGameAsync(id));
+    return Results.Ok(await queries.GetGameAsync(ParseGameId(id), GetUserId(user)));
 });
 
-app.MapGet("/api/games/joinable", async ([FromServices] IHttpContextAccessor context, [FromServices] GameQueries queries) =>
+games.MapGet("/joinable", async ([FromServices] GameQueries queries) =>
 {
     return Results.Ok(await queries.GetJoinableGamesAsync());
 });
 
-app.MapPost("/api/games/create/{tileSet:int}", async (TileSet tileSet, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager) =>
+games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager) =>
 {
-    var userIdClaim = context.HttpContext!.User.FindFirstValue(ClaimTypes.NameIdentifier);
-    var userId = Guid.Parse(userIdClaim!);
+    if (!Enum.IsDefined(tileSet))
+    {
+        throw new GameRuleException($"Unknown tile set '{(int)tileSet}'");
+    }
 
-    var playerName = GetPlayer(context.HttpContext);
-    var game = await gameManager.CreateGameAsync(tileSet, userId, playerName);
+    var userId = GetUserId(context.User);
+    var game = await gameManager.CreateGameAsync(tileSet, userId, GetPlayerName(context));
 
-    return Results.Ok(new NetworkGame(game, userId, GameEventType.PlayerJoin));
+    return Results.Ok(new NetworkGame(game, userId));
 });
 
-app.MapPost("/api/games/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, [FromServices] IHttpContextAccessor context, [FromServices] GameManager gameManager, [FromServices] IHubContext<GameHub> gameHub) =>
+games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] IHubContext<GameHub> gameHub) =>
 {
-    var userIdClaim = context.HttpContext!.User.FindFirstValue(ClaimTypes.NameIdentifier);
-    var userId = Guid.Parse(userIdClaim!);
+    if (!Enum.IsDefined(eventType))
+    {
+        throw new GameRuleException($"Unknown event type '{(int)eventType}'");
+    }
 
-    var game = await gameManager.HandleEventAsync(gameId.FromTinyUuid(), new GameEvent(userId, eventType, body));
+    var userId = GetUserId(user);
+    var game = await gameManager.HandleEventAsync(ParseGameId(gameId), new GameEvent(userId, eventType, body));
 
-    await gameHub.Clients.All.SendAsync("UpdateGame", game.Id.ToTinyUuid());
+    var friendlyId = game.Id.ToTinyUuid();
+    await gameHub.Clients.Group(friendlyId).SendAsync("UpdateGame", friendlyId);
 
-    return Results.Ok(new NetworkGame(game, userId, eventType));
+    return Results.Ok(new NetworkGame(game, userId));
 });
 
 app.MapFallbackToFile("/index.html");
 
 app.Run();
 
-string GetPlayer(HttpContext context)
+// only called from endpoints that require authorization, so the claim is always present
+static Guid GetUserId(ClaimsPrincipal user) => Guid.Parse(user.FindFirstValue(ClaimTypes.NameIdentifier)!);
+
+static Guid ParseGameId(string gameId) =>
+    gameId.TryFromTinyUuid(out var id) ? id : throw new GameNotFoundException(gameId);
+
+static string GetPlayerName(HttpContext context)
 {
     var cookieValue = context.Request.Cookies["user"];
     if (cookieValue is null)
@@ -123,6 +137,15 @@ string GetPlayer(HttpContext context)
         return string.Empty;
     }
 
-    var results = JsonDocument.Parse(cookieValue);
-    return results.RootElement.GetProperty("name").GetString()!;
+    try
+    {
+        using var results = JsonDocument.Parse(cookieValue);
+        return results.RootElement.TryGetProperty("name", out var name) && name.ValueKind == JsonValueKind.String
+            ? name.GetString()!
+            : string.Empty;
+    }
+    catch (JsonException)
+    {
+        return string.Empty;
+    }
 }

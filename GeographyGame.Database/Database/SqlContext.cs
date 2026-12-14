@@ -1,8 +1,8 @@
-﻿using GeographyGame.Database.Models;
+using GeographyGame.Database.Models;
 using Microsoft.EntityFrameworkCore;
 using System.Text.Json;
 
-namespace GeographyGame.Games.Database;
+namespace GeographyGame.Database;
 
 public interface ISqlContext
 {

@@ -1,6 +1,4 @@
-﻿using System.Text.Json;
-
-namespace GeographyGame.Database;
+﻿namespace GeographyGame.Database;
 
 public static class Utilities
 {
@@ -10,8 +8,19 @@ public static class Utilities
     public static Guid FromTinyUuid(this string guid) =>
         new(Convert.FromBase64String((guid + "==").Replace('-', '+').Replace('_', '/')));
 
-    extension(object obj)
+    public static bool TryFromTinyUuid(this string value, out Guid guid)
     {
-        public JsonDocument ToJsonDocument() => JsonDocument.Parse(JsonSerializer.Serialize(obj));
+        guid = default;
+
+        var buffer = new byte[16];
+        if (value.Length != 22
+            || !Convert.TryFromBase64String((value + "==").Replace('-', '+').Replace('_', '/'), buffer, out var written)
+            || written != 16)
+        {
+            return false;
+        }
+
+        guid = new Guid(buffer);
+        return true;
     }
 }

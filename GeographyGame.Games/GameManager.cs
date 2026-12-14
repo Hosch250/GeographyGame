@@ -1,8 +1,10 @@
 ﻿using GeographyGame.Database;
-using GeographyGame.Games.Database;
 using GeographyGame.Games.Decks;
 using Microsoft.EntityFrameworkCore;
 using System.Text.Json;
+using DbGame = GeographyGame.Database.Models.Game;
+using DbEvent = GeographyGame.Database.Models.Event;
+
 namespace GeographyGame.Games;
 
 public record GameEvent(Guid PlayerId, GameEventType Type, JsonDocument Data);
@@ -20,26 +22,23 @@ public enum GameEventType
 
 public class GameManager(ISqlContext sqlContext)
 {
+    // these events can be taken by any player without waiting for "their turn"
+    // specific validation of all events is handled inside the game class
+    private static readonly GameEventType[] AnyTimeEvents = [GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName];
+
     public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName)
     {
-        var game = new Game(Guid.NewGuid());
-
-        var createEv = new CreateGameEvent(tileSet, tileSet switch
+        var deck = tileSet switch
         {
             TileSet.NorthAmerica => NorthAmericaDeck.Tiles,
-            _ => throw new NotImplementedException()
-        });
-        game.Handle(createEv);
-
-        var joinEv = new PlayerJoinEvent(playerId, string.IsNullOrWhiteSpace(playerName) ? "<Player 1>" : playerName);
-        game.Handle(joinEv);
-
-        var dbRecord = new GeographyGame.Database.Models.Game
-        {
-            Id = game.Id
+            _ => throw new GameRuleException($"Unknown tile set '{tileSet}'")
         };
-        AppendEvent(dbRecord, new GameEvent(playerId, GameEventType.CreateGame, createEv.ToJsonDocument()));
-        AppendEvent(dbRecord, new GameEvent(playerId, GameEventType.PlayerJoin, joinEv.ToJsonDocument()));
+
+        var game = new Game(Guid.NewGuid());
+        var dbRecord = new DbGame { Id = game.Id };
+
+        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck).ToJsonDocument()), isReplay: false));
+        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.PlayerJoin, new PlayerJoinEvent(playerId, playerName).ToJsonDocument()), isReplay: false));
 
         sqlContext.Games.Add(dbRecord);
         await sqlContext.SaveChangesAsync();
@@ -49,68 +48,105 @@ public class GameManager(ISqlContext sqlContext)
 
     public async Task<Game> HandleEventAsync(Guid gameId, GameEvent gameEvent)
     {
-        var (dbRecord, game) = await LoadGameAsync(gameId);
-
-        // these events can be taken by any player without waiting for "their turn"
-        // specific validation of all events is handled inside the game class
-        GameEventType[] nonValidated = [GameEventType.CreateGame, GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName];
-        if (!nonValidated.Contains(gameEvent.Type) && gameEvent.PlayerId != game.CurrentPlayer.Id)
+        if (gameEvent.Type == GameEventType.CreateGame)
         {
-            throw new Exception("Wait for your turn");
+            throw new GameRuleException("Games can only be created through the create endpoint");
         }
 
-        await HandleEventAsync(game, gameEvent);
+        var (dbRecord, game) = await LoadGameAsync(gameId);
 
-        AppendEvent(dbRecord, gameEvent);
+        if (!AnyTimeEvents.Contains(gameEvent.Type) && gameEvent.PlayerId != game.CurrentPlayer.Id)
+        {
+            throw new GameRuleException("Wait for your turn");
+        }
+
+        AppendEvent(dbRecord, Apply(game, gameEvent, isReplay: false));
+
+        // LastActiveOn changes on every append, so the Games row is updated and EF checks its rowversion:
+        // a concurrent append to the same game fails with DbUpdateConcurrencyException instead of interleaving
         await sqlContext.SaveChangesAsync();
 
         return game;
     }
 
-    public async Task<(GeographyGame.Database.Models.Game, Game)> LoadGameAsync(Guid id)
+    public async Task<(DbGame, Game)> LoadGameAsync(Guid id)
     {
-        var dbRecord = await sqlContext.Games.Include(i => i.Events).FirstOrDefaultAsync(f => f.Id == id) ?? throw new Exception($"Key '{id}' was not found");
+        var dbRecord = await sqlContext.Games.Include(i => i.Events).FirstOrDefaultAsync(f => f.Id == id)
+            ?? throw new GameNotFoundException(id.ToTinyUuid());
 
         var game = new Game(dbRecord.Id);
-        foreach (var ev in dbRecord.Events.OrderBy(o => o.CreatedOn))
+        foreach (var ev in dbRecord.Events.OrderBy(o => o.Id))
         {
-            await HandleEventAsync(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!));
+            Apply(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!), isReplay: true);
         }
 
         return (dbRecord, game);
     }
 
-    private async Task HandleEventAsync(Game game, GameEvent gameEvent)
+    /// <summary>
+    /// Applies one event to the game and returns the event as it must be stored. For a live event the server may
+    /// fill in data the client must not choose (the reshuffled deck order); a replayed event is used as stored.
+    /// </summary>
+    internal static GameEvent Apply(Game game, GameEvent gameEvent, bool isReplay)
     {
-        dynamic data = (gameEvent.Type) switch
+        var data = gameEvent.Data;
+        switch (gameEvent.Type)
         {
-            GameEventType.CreateGame => gameEvent.Data.FromJsonDocument<CreateGameEvent>()!,
-            GameEventType.PlayerJoin => gameEvent.Data.FromJsonDocument<PlayerJoinEvent>()! with { Id = gameEvent.PlayerId },
-            GameEventType.PlayerLeave => gameEvent.Data.FromJsonDocument<PlayerLeaveEvent>()! with { Id = gameEvent.PlayerId },
-            GameEventType.DrawTile => gameEvent.Data.FromJsonDocument<DrawTileEvent>()!,
-            GameEventType.PlayTile => gameEvent.Data.FromJsonDocument<PlayTileEvent>()!,
-            GameEventType.DiscardTile => gameEvent.Data.FromJsonDocument<DiscardTileEvent>()!,
-            GameEventType.ChangeName => gameEvent.Data.FromJsonDocument<ChangeNameEvent>()! with { Id = gameEvent.PlayerId },
-            GameEventType.StartGame => gameEvent.Data.FromJsonDocument<StartGameEvent>()!,
-            _ => throw new NotImplementedException()
-        };
+            case GameEventType.CreateGame:
+                game.Handle(data.FromJsonDocument<CreateGameEvent>());
+                break;
+            case GameEventType.PlayerJoin:
+                game.Handle(data.FromJsonDocument<PlayerJoinEvent>() with { Id = gameEvent.PlayerId });
+                break;
+            case GameEventType.PlayerLeave:
+                game.Handle(data.FromJsonDocument<PlayerLeaveEvent>() with { Id = gameEvent.PlayerId });
+                break;
+            case GameEventType.DrawTile:
+                var draw = data.FromJsonDocument<DrawTileEvent>();
+                if (!isReplay)
+                {
+                    draw = draw with
+                    {
+                        ReshuffledDeck = game.NeedsReshuffle(draw.DrawFrom) ? [.. game.ReshufflePool().Shuffle()] : null
+                    };
+                    gameEvent = gameEvent with { Data = draw.ToJsonDocument() };
+                }
+                game.Handle(draw);
+                break;
+            case GameEventType.PlayTile:
+                game.Handle(data.FromJsonDocument<PlayTileEvent>());
+                break;
+            case GameEventType.DiscardTile:
+                game.Handle(data.FromJsonDocument<DiscardTileEvent>());
+                break;
+            case GameEventType.ChangeName:
+                game.Handle(data.FromJsonDocument<ChangeNameEvent>() with { Id = gameEvent.PlayerId });
+                break;
+            case GameEventType.StartGame:
+                game.Handle(data.FromJsonDocument<StartGameEvent>() with { Id = gameEvent.PlayerId });
+                break;
+            default:
+                throw new GameRuleException($"Unknown event type '{gameEvent.Type}'");
+        }
 
-        game.Handle(data);
-        await AutomatedEventsAsync(game);
+        AutomatedEvents(game);
+        return gameEvent;
     }
 
-    private static void AppendEvent(GeographyGame.Database.Models.Game game, GameEvent ev)
+    private static void AppendEvent(DbGame game, GameEvent ev)
     {
-        game.Events.Add(new GeographyGame.Database.Models.Event
+        var now = DateTime.UtcNow;
+        game.LastActiveOn = now;
+        game.Events.Add(new DbEvent
         {
             Actor = ev.PlayerId,
-            CreatedOn = DateTime.UtcNow,
+            CreatedOn = now,
             EventData = ev.Data,
             EventType = (int)ev.Type
         });
     }
 
-    private async Task AutomatedEventsAsync(Game game)
+    private static void AutomatedEvents(Game game)
     {
         if (!game.IsStarted)
         {

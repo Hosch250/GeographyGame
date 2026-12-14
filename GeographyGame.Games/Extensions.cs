@@ -41,6 +41,7 @@ public static class Extensions
 
     extension<T>(JsonDocument obj)
     {
-        public T FromJsonDocument() => JsonSerializer.Deserialize<T>(obj, opts)!;
+        public T FromJsonDocument() =>
+            JsonSerializer.Deserialize<T>(obj, opts) ?? throw new JsonException($"Expected a {typeof(T).Name} but the body was null");
     }
 }
