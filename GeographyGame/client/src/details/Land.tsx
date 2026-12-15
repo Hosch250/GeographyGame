@@ -2,9 +2,6 @@ import { fmtMetres } from "./format";
 import { SourceRef } from "./SourceRef";
 import type { CountryFacts, Point, Profile } from "./types";
 
-/** The Factbook writes "Negl" for negligible. */
-const resourceName = (item: string) => (item === "Negl" ? "Negligible" : item);
-
 function Height({ label, point }: { label: string; point: Point }) {
   return (
     <div className="pd-fact">
@@ -24,7 +21,8 @@ export function LandSection({ facts, profile }: { facts: CountryFacts; profile: 
   const { terrain, climateSummary, elevation, resources } = profile;
   const heights = elevation && (elevation.highest || elevation.lowest) ? elevation : null;
   const items = resources?.items.filter((item) => item.trim() !== "") ?? [];
-  if (!terrain && !climateSummary && !heights && items.length === 0) {
+  const negligible = resources?.negligible && items.length === 0;
+  if (!terrain && !climateSummary && !heights && items.length === 0 && !negligible) {
     return null;
   }
 
@@ -64,11 +62,17 @@ export function LandSection({ facts, profile }: { facts: CountryFacts; profile: 
           <div className="pd-chips">
             {items.map((item) => (
               <span key={item} className="pd-chip plain">
-                {resourceName(item)}
+                {item}
               </span>
             ))}
           </div>
         </>
+      )}
+      {resources && negligible && (
+        <p className="pd-runin">
+          <b>Natural resources.</b> None of any significance.
+          <SourceRef index={resources.source} sources={sources} />
+        </p>
       )}
     </section>
   );

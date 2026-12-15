@@ -51,7 +51,8 @@ export type Profile = {
   nationalHoliday: Text | null;
   /** capital: "UTC+1". */
   timeZones: { capital: string; count: number | null; note: string | null; source: number } | null;
-  resources: { items: string[]; source: number } | null;
+  /** `negligible` when the place has no significant natural resources; `items` is then empty. */
+  resources: { items: string[]; negligible?: true; source: number } | null;
   /** Current US$. */
   gdpPerPerson: Figure | null;
   /** Years. */

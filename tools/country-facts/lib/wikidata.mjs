@@ -74,7 +74,11 @@ export async function lookupDetails(qids) {
       VALUES ?item { ${qids.map((q) => `wd:${q}`).join(" ")} }
       OPTIONAL { ?item wdt:P41 ?flag. }
       OPTIONAL { ?item wdt:P474 ?calling. }
-      OPTIONAL { ?item wdt:P38 ?currency. OPTIONAL { ?currency wdt:P498 ?currencyCode. } }
+      OPTIONAL {
+        ?item wdt:P38 ?currency.
+        FILTER NOT EXISTS { ?item p:P38 [ ps:P38 ?currency; pq:P582 [] ] } # skip currencies with an end date
+        OPTIONAL { ?currency wdt:P498 ?currencyCode. }
+      }
       OPTIONAL { ?item wdt:P36 ?capital. }
       OPTIONAL { ?item p:P2046 ?areaSt. ?areaSt wikibase:rank wikibase:PreferredRank; psn:P2046/wikibase:quantityAmount ?areaM2. }
       OPTIONAL { ?item p:P2046 ?areaAny. ?areaAny wikibase:rank wikibase:NormalRank; psn:P2046/wikibase:quantityAmount ?areaM2. }

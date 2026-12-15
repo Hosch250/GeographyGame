@@ -4,6 +4,7 @@
 // code and currency, and the World Bank for per-person figures.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { CURRENCIES, ELEVATION_OVERRIDES, RESOURCE_NAMES } from "../overrides.mjs";
 import { getBytes } from "./http.mjs";
 import { parseYear } from "./parse.mjs";
 import { lookupDetails } from "./wikidata.mjs";
@@ -65,8 +66,9 @@ export function countryProfile({ code, data, wikidataEntry, fb, population, cite
   const flagFile = data.flags[code];
   const factbookArea = parseArea(raw.area);
   const area = factbookArea ?? (wd?.areaKm2 ? { value: wd.areaKm2 } : null);
-  const currencies = wd?.currencies.length
-    ? sourced({ items: wd.currencies.map((c) => ({ name: capitalize(c.name), code: c.code })) }, fromWikidata)
+  const wdCurrencies = wd ? pickCurrencies(code, wd.currencies) : [];
+  const currencies = wdCurrencies.length
+    ? sourced({ items: wdCurrencies.map((c) => ({ name: capitalize(c.name), code: c.code })) }, fromWikidata)
     : sourced(factbookCurrency(raw.currency), fromFactbook);
 
   return {
@@ -80,7 +82,7 @@ export function countryProfile({ code, data, wikidataEntry, fb, population, cite
     cities: sourced(parseCities(raw.cities), fromFactbook),
     area: factbookArea ? { ...factbookArea, source: fromFactbook() } : sourced(wd?.areaKm2 ? { value: round(wd.areaKm2, 2), year: null } : null, fromWikidata),
     density: population && area ? { value: round(population.value / area.value, population.value / area.value < 10 ? 1 : 0), year: population.year } : null,
-    elevation: sourced(parseElevation(raw.highest, raw.lowest), fromFactbook),
+    elevation: sourced(parseElevation(raw.highest, raw.lowest, ELEVATION_OVERRIDES[code]), fromFactbook),
     languages: sourced(parseLanguages(raw.languages), fromFactbook),
     currency: currencies,
     callingCode: sourced(wd?.callingCode ? { value: wd.callingCode } : null, fromWikidata),
@@ -90,7 +92,7 @@ export function countryProfile({ code, data, wikidataEntry, fb, population, cite
     independence: sourced(textValue(sentence(firstClause(raw.independence))), fromFactbook),
     nationalHoliday: sourced(textValue(clean(stripNote(raw.holiday))), fromFactbook),
     timeZones: sourced(parseTimeZones(raw.timeDifference, raw.timeZoneNote), fromFactbook),
-    resources: sourced(parseList(raw.resources), fromFactbook),
+    resources: sourced(parseResources(raw.resources), fromFactbook),
     gdpPerPerson: perPerson("gdpPerPerson", code, data, cite, null),
     lifeExpectancy: perPerson("lifeExpectancy", code, data, cite, factbookNumber(raw.lifeExpectancy, /([\d.]+)\s*years/), fromFactbook),
     urbanShare: perPerson("urbanShare", code, data, cite, factbookNumber(raw.urbanShare, /([\d.]+)\s*%/), fromFactbook),
@@ -166,7 +168,8 @@ const capitalize = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 // numerals stay as they are.
 const ACRONYMS = new Set(["USSR", "NATO", "UAE", "DRC", "FRG", "GDR", "UNESCO", "OPEC", "USA", "ASEAN", "CARICOM", "ECOWAS", "EEC", "SFSR", "SSR", "UNTAET", "UNMIK", "DST", "UTC", "GMT", "CFA", "ISO", "BCE"]);
 function uncap(text) {
-  return text.replace(/\b[A-Z][A-Z'’]{2,}\b/g, (w) =>
+  // Unicode-aware, so accented capitals count: "SÉCHELLES" → "Séchelles".
+  return text.replace(/(?<!\p{L})\p{Lu}[\p{Lu}'’]{2,}(?!\p{L})/gu, (w) =>
     ACRONYMS.has(w) || /^[IVXLC]+$/.test(w)
       ? w
       : (w.charAt(0) + w.slice(1).toLowerCase()).replace(/^(\w['’])(\w)/, (_, a, b) => a + b.toUpperCase()), // N'DJAMENA → N'Djamena
@@ -176,10 +179,23 @@ function uncap(text) {
 /** Drops a trailing "note - …" or "; note: …". */
 const stripNote = (text) => text?.replace(/[;,.]?\s*note\b\s*[-:].*$/is, "").trim() || null;
 
-/** Factbook text tidied for display: notes dropped, names in normal case, spacing collapsed. */
+// Accent entities become the letter plus a combining mark, recomposed by normalize("NFC").
+const ACCENTS = { acute: "́", grave: "̀", circ: "̂", uml: "̈", tilde: "̃", cedil: "̧", ring: "̊", caron: "̌" };
+const ENTITIES = { amp: "&", quot: '"', apos: "'", nbsp: " ", lt: "<", gt: ">", ndash: "–", mdash: "—", rsquo: "’", lsquo: "‘", szlig: "ß", aelig: "æ", oslash: "ø", Oslash: "Ø", eth: "ð", thorn: "þ" };
+
+/** Turns the HTML entities the Factbook sometimes leaves in its text ("Carb&oacute;n") into characters. */
+function decodeEntities(text) {
+  return text
+    .replace(/&([A-Za-z])(acute|grave|circ|uml|tilde|cedil|ring|caron);/g, (_, letter, accent) => (letter + ACCENTS[accent]).normalize("NFC"))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([A-Za-z]+);/g, (entity, name) => ENTITIES[name] ?? entity);
+}
+
+/** Factbook text tidied for display: entities decoded, notes dropped, names in normal case, spacing collapsed. */
 function clean(text) {
   if (!text) return null;
-  return uncap(stripNote(text) ?? "").replace(/\s+/g, " ").trim() || null;
+  return uncap(stripNote(decodeEntities(text)) ?? "").replace(/\s+/g, " ").trim() || null;
 }
 
 /** `clean`, capitalized and ending in a full stop. */
@@ -222,6 +238,23 @@ function parseList(text) {
   return items.length ? { items } : null;
 }
 
+// The Factbook's word for "next to none", and entries that describe tourism rather than a resource.
+const NEGLIGIBLE = /^(negl\.?|negligible|none)$/i;
+const NOT_A_RESOURCE = /tourism|pleasant climate|^beaches\b/i;
+
+/**
+ * Natural resources: a list like parseList's, without "Negl", "None" and tourism entries ("Pleasant climate fosters
+ * tourism"). When nothing is left, the place is marked { items: [], negligible: true }.
+ */
+function parseResources(text) {
+  const list = parseList(text);
+  if (!list) return null;
+  const items = list.items
+    .filter((item) => !NEGLIGIBLE.test(item) && !NOT_A_RESOURCE.test(item))
+    .map((item) => RESOURCE_NAMES[item] ?? item.replace(/\s*\((?:supporting tourism|largely undeveloped)\)$/i, ""));
+  return items.length ? { items } : { items: [], negligible: true };
+}
+
 /** "English only (official) 78.2%, Spanish 13.4%, … (2017 est.)" → items with optional shares, plus the year. */
 function parseLanguages(text) {
   const t = clean(text);
@@ -262,13 +295,29 @@ function parseArea(text) {
 }
 
 /** "Zugspitze 2,963 m" and "Neuendorf bei Wilster -3.5 m" → { highest: { name, metres }, lowest: … }. */
-function parseElevation(highest, lowest) {
+function parseElevation(highest, lowest, override) {
   const point = (text) => {
     const m = /^(.*?)\s+(-?[\d,.]+)\s*m\b/.exec(clean(text) ?? "");
-    return m ? { name: m[1].replace(/[,:]\s*$/, ""), metres: Number(m[2].replace(/,/g, "")) } : null;
+    return m ? { name: pointName(m[1]), metres: Number(m[2].replace(/,/g, "")) } : null;
   };
-  const result = { highest: point(highest), lowest: point(lowest) };
+  const result = { highest: point(highest), lowest: point(lowest), ...override };
   return result.highest || result.lowest ? result : null;
+}
+
+/**
+ * The name part of a Factbook elevation, without its asides: "Cerro Aconcagua (located in … highest point in South
+ * America)" → "Cerro Aconcagua". A short alternative name in brackets stays ("Snezka", "Labe (Elbe) River").
+ */
+function pointName(text) {
+  let name = splitOutside(text, ";")[0]
+    .replace(/\s*\([^)]*$/, "") // a bracket the number cut off
+    .replace(/\s*\(([^)]*)\)/g, (whole, inside) =>
+      inside.length > 30 || /\b(highest|lowest|located|considered|alternatively|point|peak)\b/i.test(inside) ? "" : whole,
+    )
+    .replace(/\s+(?:height\s+)?(?:was|is)$/i, "")
+    .replace(/[,:]\s*$/, "")
+    .trim();
+  return capitalize(name);
 }
 
 const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13 };
@@ -278,19 +327,42 @@ const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven
  * → { capital: "UTC+1", count: 6, note: "Canada has six time zones." }. Without a note the country has one zone.
  */
 function parseTimeZones(difference, note) {
-  const m = /UTC\s*([+\-−]\s*\d{1,2}(?::\d{2})?)?/.exec(difference ?? "");
+  const m = /UTC\s*([+\-−]\s*\d{1,2}(?:[:.]\d{1,2})?)?/.exec(difference ?? "");
   if (!m) return null;
-  const offset = m[1]?.replace(/\s|−/g, (c) => (c === "−" ? "-" : ""));
+  // The Factbook writes half and quarter hours as decimals: "UTC+5.5" → "+5:30", "UTC+5.75" → "+5:45".
+  const offset = m[1]
+    ?.replace(/\s|−/g, (c) => (c === "−" ? "-" : ""))
+    .replace(/\.(\d+)$/, (_, frac) => `:${String(Math.round(Number(`0.${frac}`) * 60)).padStart(2, "0")}`);
   const count = note && /(?:has|have|covers?|spans?)\s+(\w+)\s+time zones/i.exec(note)?.[1];
   return {
-    capital: offset && !/^[+-]0+$/.test(offset) ? `UTC${offset}` : "UTC",
+    capital: offset && !/^[+-]0+$/.test(offset) ? `UTC${offset.replace("-", "−")}` : "UTC", // a real minus sign
     count: note ? (Number(count) || NUMBER_WORDS[count?.toLowerCase()] || null) : 1,
     note: note ? sentence(note) : null,
   };
 }
 
+/**
+ * The currencies to show from Wikidata's list. Where overrides.mjs names them (by ISO code or English name), those, in
+ * that order; otherwise every currency with an ISO code, or the whole list when none has one.
+ */
+function pickCurrencies(code, list) {
+  const wanted = CURRENCIES[code];
+  if (wanted) {
+    const picked = wanted.map((key) => list.find((c) => c.code === key || c.name.toLowerCase() === key.toLowerCase()));
+    if (picked.every(Boolean)) return picked;
+    console.warn(`  ${code}: Wikidata no longer lists every currency in overrides.mjs (${wanted.join(", ")}); showing its own list`);
+  }
+  const coded = list.filter((c) => c.code);
+  // Wikidata returns rows in no fixed order; sorting keeps re-runs stable. A second currency is worth an override.
+  const shown = (coded.length ? coded : list).toSorted((a, b) => (a.code ?? a.name).localeCompare(b.code ?? b.name));
+  if (shown.length > 1) console.warn(`  ${code}: ${shown.length} currencies and no order in overrides.mjs (CURRENCIES)`);
+  return shown;
+}
+
 /** "euros (EUR) per US dollar -" → { items: [{ name: "Euros", code: "EUR" }] }. */
 function factbookCurrency(text) {
   const m = /^(.*?)\s*\(([A-Z]{3})\)/.exec(text ?? "");
-  return m ? { items: [{ name: capitalize(m[1].trim()), code: m[2] }] } : null;
+  // The Factbook writes them in the plural ("Liberian dollars"); the sheet names the currency.
+  const name = m && capitalize(m[1].trim()).replace(/(dollar|euro|franc|pound|peso|rupee|shilling|dinar|dirham|riyal|rial|krona|krone|lira|cedi|naira|kwacha|rand|real)s$/i, "$1");
+  return m ? { items: [{ name, code: m[2] }] } : null;
 }

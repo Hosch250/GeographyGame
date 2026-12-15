@@ -49,3 +49,32 @@ export const TRANSPORT_ARTICLES = {
 
 /** Section headings that aren't about the culture itself. */
 export const SKIP_SECTIONS = /^(see also|references|notes|footnotes|further reading|external links|bibliography|sources|citations|gallery|literature cited|works cited)$/i;
+
+/**
+ * Which of Wikidata's currencies to show, in order, by ISO code or English name. Wikidata also lists currencies that
+ * are only accepted, or no longer used, and returns them in no fixed order, so every place with more than one is listed.
+ * Places not listed here show every currency that has an ISO code.
+ */
+export const CURRENCIES = {
+  FRA: ["EUR", "XPF"], // the CFP franc is used in French Polynesia, New Caledonia and Wallis and Futuna
+  LSO: ["LSL", "ZAR"], // the loti, pegged to the rand, which also circulates
+  NAM: ["NAD", "ZAR"], // the Namibian dollar, pegged to the rand, which also circulates
+  PAN: ["PAB", "USD"], // the balboa, alongside the US dollar
+  ZWE: ["ZWG", "USD"], // Zimbabwe Gold since 2024; the US dollar is also legal tender. Wikidata lists ten.
+  "BQ-BO": ["USD"], // the US dollar replaced the Netherlands Antillean guilder in 2011
+  SLV: ["USD"], // Bitcoin stopped being required legal tender in 2025
+  COK: ["NZD", "Cook Islands dollar"], // the New Zealand dollar, with local notes and coins
+  KIR: ["AUD", "Kiribati dollar"], // the Australian dollar, with local coins
+  TUV: ["AUD", "Tuvaluan dollar"], // the Australian dollar, with local coins
+};
+
+/** Elevation points the Factbook's text can't be parsed into a clean name. */
+export const ELEVATION_OVERRIDES = {
+  MSR: { highest: { name: "Soufrière Hills (before the 1995 eruption)", metres: 915 } },
+  NLD: { highest: { name: "Mount Scenery, Saba", metres: 862 } },
+};
+
+/** Natural resources the Factbook describes in a sentence, shortened to the resource. */
+export const RESOURCE_NAMES = {
+  "Coastal climate and soils allow for important tea and citrus growth": "Soils for tea and citrus",
+};

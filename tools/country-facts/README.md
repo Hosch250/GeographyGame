@@ -31,9 +31,9 @@ Each field takes the first source that has a value.
 | Climate | World Bank [Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/), country-average monthly climatology 1991–2020, both series it has: weather stations (CRU TS 4.07, 0.5° grid) and model (ERA5 reanalysis, 0.25° grid). The portal knows Kosovo as `KSV` and Bonaire as `BES` (`lib/climate.mjs`); the Falklands and Western Sahara have no data, and Saint Barthélemy has only ERA5. The source links to the portal's country page, whose path is the World Bank's country name ("Congo, Dem. Rep." → `congo-dem-rep`); places the World Bank doesn't list link to the portal's home page. |
 | Blurb | Written by hand in `blurbs/<deck>.json`, in an active, encyclopedic "Civilopedia" voice, grounded in the tile's Wikipedia article, which is cited as "Written for Geo.Games from Wikipedia, “Title”". A tile with no entry has none. Flight and cruise tiles have no article, so their blurb's `source` is `null`. |
 | Transport tiles | The Wikipedia article in `overrides.mjs` (`TRANSPORT_ARTICLES`), else the tile's name; flight and cruise tiles have none |
-| Profile: name origin, capital, largest cities, area, highest and lowest points, languages, web domain, climate and terrain text, independence, national holiday, time zones, natural resources | CIA World Factbook text, parsed in `lib/profile.mjs`. Capital falls back to Wikidata P36, and area to Wikidata P2046 (the Factbook rounds Vatican City to 0 sq km). The Factbook writes surnames and cities in capitals ("Amerigo VESPUCCI", "BERLIN"); they're put back in normal case, apart from known acronyms. Independence keeps only the first clause. |
+| Profile: name origin, capital, largest cities, area, highest and lowest points, languages, web domain, climate and terrain text, independence, national holiday, time zones, natural resources | CIA World Factbook text, parsed in `lib/profile.mjs`. Capital falls back to Wikidata P36, and area to Wikidata P2046 (the Factbook rounds Vatican City to 0 sq km). The Factbook writes surnames and cities in capitals ("Amerigo VESPUCCI", "BERLIN"); they're put back in normal case, apart from known acronyms. Independence keeps only the first clause. HTML entities ("Carb&oacute;n") are decoded. Elevation names lose the Factbook's asides in brackets ("(highest point in Africa)"), keeping short alternative names ("Labe (Elbe) River"). Natural resources drop "Negl", "None" and tourism entries; a place left with none is marked `negligible`. Time zones use a real minus sign and hours:minutes ("UTC−3", "UTC+5:30"). |
 | Profile: flag | Wikidata P41 → the Commons file, downloaded as a 320 px wide PNG to `client/public/flags/<code>.png` so the game makes no outside requests. Western Sahara has none. |
-| Profile: currency, calling code | Wikidata P38 (with its ISO 4217 code, P498) and P474; currency falls back to the Factbook's exchange-rate line |
+| Profile: currency, calling code | Wikidata P38 (with its ISO 4217 code, P498) and P474. Currencies whose statement has an end date are skipped, and only those with an ISO code are shown unless `CURRENCIES` in `overrides.mjs` picks them. Currency falls back to the Factbook's exchange-rate line |
 | Profile: GDP per person, life expectancy, urban share | World Bank `NY.GDP.PCAP.CD`, `SP.DYN.LE00.IN`, `SP.URB.TOTL.IN.ZS`, or the Factbook's figure when it's newer (not for GDP: the Factbook's is in PPP dollars) |
 | Profile: density | Population ÷ area, so it has no source of its own |
 | Profile: deck ranks | Worked out per deck: rank by area and population among the deck's countries, and the deck country closest in area (within 25%) |
@@ -94,7 +94,7 @@ type Profile = {
   independence: Text | null;                                   // "none (overseas territory of the UK)" for territories
   nationalHoliday: Text | null;
   timeZones: { capital: string; count: number | null; note: string | null; source: number } | null; // capital: "UTC+1"
-  resources: { items: string[]; source: number } | null;
+  resources: { items: string[]; negligible?: true; source: number } | null; // negligible: no significant resources, items empty
   gdpPerPerson: Figure | null;                                 // current US$
   lifeExpectancy: Figure | null;                               // years
   urbanShare: Figure | null;                                   // % of people
@@ -141,4 +141,4 @@ Then run `node generate.mjs` again (no `--refresh` needed) to merge the entries 
 
 ## Fixing a tile
 
-Hand-kept mappings live in `overrides.mjs`: Wikidata items for codes that aren't ISO 3166-1 (Kosovo, Bonaire), FIPS codes Wikidata lacks, outline sources, and transport tile articles.
+Hand-kept mappings live in `overrides.mjs`: Wikidata items for codes that aren't ISO 3166-1 (Kosovo, Bonaire), FIPS codes Wikidata lacks, outline sources, transport tile articles, which currencies to show where Wikidata lists old or merely accepted ones (`CURRENCIES`), elevation points the Factbook's text garbles (`ELEVATION_OVERRIDES`), and resources it describes in a sentence (`RESOURCE_NAMES`). The generator warns when a `CURRENCIES` entry no longer matches Wikidata.
