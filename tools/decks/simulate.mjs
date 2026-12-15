@@ -1,0 +1,256 @@
+// Plays many bot games with a destination deck under design/half-day-rules.md and reports how many reshuffles it
+// takes before someone wins. Balance target: mean + 1 standard deviation of reshuffles-at-win is about 5.
+//
+//   node simulate.mjs [--deck peru] [--players 4] [--days 8] [--full 3] [--games 1000] [--seed 1] [--sweep]
+//                    [--deal aside-first] [--cap 15]
+//
+// A route is the trip's slots in order (day 1 AM, day 1 PM, day 2 full, ...). It wins when every slot links to
+// the next one and neither end is a transport ("$") tile, as the continent decks win today.
+//
+// The bots plan: of every winning route that fits their slots, they find the one that keeps the most tiles they
+// already hold (forward and backward Viterbi passes over the link graph), then take and keep tiles that bring them
+// closer to it. A game still going after 15 reshuffles (--cap) counts as stalled.
+
+const args = Object.fromEntries(
+  process.argv.slice(2).reduce((acc, a, i, all) => {
+    if (a.startsWith('--')) acc.push([a.slice(2), all[i + 1] && !all[i + 1].startsWith('--') ? all[i + 1] : true]);
+    return acc;
+  }, []),
+);
+const deckName = args.deck ?? 'peru';
+const players = Number(args.players ?? 4);
+const days = Number(args.days ?? 8);
+const games = Number(args.games ?? 1000);
+const asideFirst = args.deal === 'aside-first';
+const maxReshuffles = Number(args.cap ?? 15);
+
+const { buildDeck } = await import(`./${deckName}.mjs`);
+
+let seed = Number(args.seed ?? 1);
+function rand() {
+  // mulberry32
+  seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+}
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Three templates with `full` full days each, spread over different days. */
+function templates(full) {
+  const out = [];
+  for (let t = 0; t < 3; t++) {
+    const set = new Set();
+    for (let k = 0; k < full; k++) {
+      let d = Math.floor(((k + 0.5) * days) / full + (t * days) / full / 3) % days;
+      while (set.has(d)) d = (d + 1) % days;
+      set.add(d);
+    }
+    out.push([...set].sort((a, b) => a - b));
+  }
+  return out;
+}
+
+function slotsFor(template) {
+  const slots = [];
+  for (let d = 0; d < days; d++) {
+    if (template.includes(d)) slots.push(1);
+    else slots.push(0.5, 0.5);
+  }
+  return slots;
+}
+
+function prepare(tiles) {
+  tiles.forEach((t, i) => (t.id = i));
+  const byCode = new Map(tiles.map((t) => [t.code, t]));
+  for (const t of tiles) {
+    t.link = t.code.startsWith('$');
+    t.nbrs = Int32Array.from([...t.borders].filter((b) => byCode.has(b)).map((b) => byCode.get(b).id));
+    t.nbrSet = new Set(t.nbrs);
+  }
+  return tiles;
+}
+
+function play(tiles, full) {
+  const n = tiles.length;
+  const NEG = -1e9;
+  const linked = (a, b) => a.nbrSet.has(b.id);
+
+  let deck = shuffle(tiles.flatMap((t) => Array(t.count).fill(t)));
+  const tpls = templates(full);
+  const routes = [];
+  const routeSlots = [];
+  const aside = [];
+  for (let p = 0; p < players; p++) {
+    const slots = slotsFor(tpls[Math.floor(rand() * 3)]);
+    routeSlots.push(slots);
+    const route = [];
+    for (const size of slots) {
+      let t;
+      // --deal aside-first: a set-aside tile that fits this slot is used before drawing again.
+      const k = asideFirst ? aside.findIndex((a) => a.size === size) : -1;
+      if (k >= 0) t = aside.splice(k, 1)[0];
+      else while ((t = deck.pop()) && t.size !== size) aside.push(t);
+      if (!t) return { result: 'undealt' };
+      route.push(t);
+    }
+    routes.push(route);
+  }
+  deck = shuffle(deck.concat(aside));
+  if (deck.length < 4) return { result: 'undealt' };
+  const discards = [[deck.pop()], [deck.pop()], [deck.pop()]];
+
+  const wins = (r) => {
+    if (r[0].link || r[r.length - 1].link) return false;
+    for (let i = 1; i < r.length; i++) if (!linked(r[i - 1], r[i])) return false;
+    return true;
+  };
+
+  // fb[i][t]: most held tiles a winning route through tile t at slot i keeps, not counting slot i itself.
+  function plan(r, slots, me) {
+    const L = r.length;
+    // A tile can be planned for a slot only if the player holds it there or a copy is still out of everyone's routes.
+    const free = new Int32Array(n);
+    for (const t of tiles) free[t.id] = t.count;
+    for (const route of routes) for (const t of route) free[t.id]--;
+    const allowed = (i, t) =>
+      t.size === slots[i] && !((i === 0 || i === L - 1) && t.link) && (r[i].id === t.id || free[t.id] > 0);
+    const F = new Array(L), B = new Array(L);
+    for (let i = 0; i < L; i++) {
+      const f = new Float64Array(n).fill(NEG);
+      for (const t of tiles) {
+        if (!allowed(i, t)) continue;
+        if (i === 0) { f[t.id] = 0; continue; }
+        const prev = F[i - 1], held = r[i - 1].id;
+        let best = NEG;
+        for (const u of t.nbrs) {
+          const w = prev[u] + (held === u ? 1 : 0);
+          if (w > best) best = w;
+        }
+        f[t.id] = best;
+      }
+      F[i] = f;
+    }
+    for (let i = L - 1; i >= 0; i--) {
+      const b = new Float64Array(n).fill(NEG);
+      for (const t of tiles) {
+        if (!allowed(i, t)) continue;
+        if (i === L - 1) { b[t.id] = 0; continue; }
+        const next = B[i + 1], held = r[i + 1].id;
+        let best = NEG;
+        for (const u of t.nbrs) {
+          const w = next[u] + (held === u ? 1 : 0);
+          if (w > best) best = w;
+        }
+        b[t.id] = best;
+      }
+      B[i] = b;
+    }
+    const fb = new Array(L), maxFb = new Array(L);
+    for (let i = 0; i < L; i++) {
+      const row = new Float64Array(n);
+      let m = NEG;
+      for (let t = 0; t < n; t++) {
+        row[t] = F[i][t] + B[i][t];
+        if (row[t] > m) m = row[t];
+      }
+      fb[i] = row;
+      maxFb[i] = m;
+    }
+    return { fb, maxFb };
+  }
+
+  // Value of putting `tile` in slot i: the best plan's kept-tile count, with local links as a tie-break.
+  function bestPlacement(route, slots, p, tile) {
+    let best = { gain: 0, index: -1 };
+    for (let i = 0; i < route.length; i++) {
+      if (slots[i] !== tile.size) continue;
+      const withNew = Math.max(p.maxFb[i], p.fb[i][tile.id] + 1);
+      const withOld = Math.max(p.maxFb[i], p.fb[i][route[i].id] + 1);
+      const localLinks = (t) =>
+        (i > 0 && linked(route[i - 1], t) ? 1 : 0) + (i < route.length - 1 && linked(t, route[i + 1]) ? 1 : 0);
+      const gain = withNew - withOld + (localLinks(tile) - localLinks(route[i])) / 10;
+      if (gain > best.gain) best = { gain, index: i };
+    }
+    return best;
+  }
+
+  let reshuffles = 0;
+  let turns = 0;
+  for (let p = 0; ; p = (p + 1) % players, turns++) {
+    const route = routes[p];
+    const slots = routeSlots[p];
+    const pl = plan(route, slots, p);
+
+    // Take a discard top if it moves the plan forward; otherwise draw blind.
+    let bestPile = -1;
+    let bestGain = 0.5;
+    discards.forEach((pile, k) => {
+      if (!pile.length) return;
+      const { gain } = bestPlacement(route, slots, pl, pile[pile.length - 1]);
+      if (gain > bestGain) { bestGain = gain; bestPile = k; }
+    });
+    let tile;
+    if (bestPile >= 0) tile = discards[bestPile].pop();
+    else {
+      if (!deck.length) {
+        deck = shuffle(discards.flatMap((pile) => pile.splice(0, pile.length - 1)));
+        reshuffles++;
+        if (!deck.length) return { result: 'dry', reshuffles, turns };
+        if (reshuffles > maxReshuffles) return { result: 'stalled', reshuffles, turns };
+      }
+      tile = deck.pop();
+    }
+
+    const { gain, index } = bestPlacement(route, slots, pl, tile);
+    let out = tile;
+    if (index >= 0 && gain > 0) {
+      out = route[index];
+      route[index] = tile;
+    }
+    discards[Math.floor(rand() * 3)].push(out);
+
+    if (wins(route)) return { result: 'won', reshuffles, turns };
+  }
+}
+
+export function stats(full, counts) {
+  const tiles = prepare(buildDeck(counts));
+  const results = [];
+  for (let g = 0; g < games; g++) results.push(play(tiles, full));
+  const won = results.filter((r) => r.result === 'won');
+  // Stalled and dry games count as cap + 1 reshuffles, so they still widen the spread rather than vanish.
+  const xs = results.filter((r) => r.result !== 'undealt').map((r) => (r.result === 'won' ? r.reshuffles : maxReshuffles + 1));
+  const mean = xs.reduce((a, b) => a + b, 0) / xs.length;
+  const sd = Math.sqrt(xs.reduce((a, b) => a + (b - mean) ** 2, 0) / xs.length);
+  const sorted = [...xs].sort((a, b) => a - b);
+  const count = (k) => results.filter((r) => r.result === k).length;
+  const fullTiles = tiles.filter((t) => t.size === 1).reduce((a, t) => a + t.count, 0);
+  const total = tiles.reduce((a, t) => a + t.count, 0);
+  return {
+    full, mean, sd, meanPlusSd: mean + sd,
+    p50: sorted[Math.floor(0.5 * sorted.length)], p84: sorted[Math.floor(0.8413 * sorted.length)],
+    within5: won.filter((r) => r.reshuffles <= 5).length / results.length,
+    turns: won.reduce((a, r) => a + r.turns, 0) / won.length,
+    stalled: count('stalled'), dry: count('dry'), undealt: count('undealt'), total, fullTiles,
+  };
+}
+
+export function report(s) {
+  const slots = 2 * days - s.full;
+  console.log(
+    `full ${s.full} (${slots} slots) | deck ${s.total}, ${s.fullTiles} full (${Math.round((100 * s.fullTiles) / s.total)}%)` +
+      ` | reshuffles mean ${s.mean.toFixed(2)} sd ${s.sd.toFixed(2)} mean+sd ${s.meanPlusSd.toFixed(2)}` +
+      ` median ${s.p50} p84 ${s.p84} | won by 5: ${(100 * s.within5).toFixed(0)}% | turns ${s.turns.toFixed(0)}` +
+      ` | stalled ${s.stalled} dry ${s.dry} undealt ${s.undealt} of ${games}`,
+  );
+}
+
+if (args.sweep) for (let f = 0; f <= days; f++) report(stats(f));
+else if (!args.lib) report(stats(Number(args.full ?? 3)));
