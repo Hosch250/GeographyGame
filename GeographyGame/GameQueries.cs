@@ -17,8 +17,18 @@ public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTy
 public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand);
 
 public record NetworkPlayer(string Name, bool IsMe);
-public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex)
+/// <summary>
+/// One activity entry as a player sees it (see <see cref="GameActivity.ForViewer"/>).
+/// <paramref name="Player"/> is the actor's current seat, or null for game events and players who have left;
+/// <paramref name="Name"/> is their name at the time.
+/// </summary>
+public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Player, string? Name, int? Pile, Tile? Tile, Tile? SwappedOut, int? Stop, string? PreviousName, TileSet? Region);
+
+public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity)
 {
+    /// <summary>Only the latest entries are sent; the feed shows fewer than this.</summary>
+    public const int MaxActivity = 100;
+
     public NetworkGame(Game game, Guid me) : this(
         game.Id.ToTinyUuid(),
         Game.MinPlayers,
@@ -29,7 +39,26 @@ public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState G
         game.Discards,
         GetMe(game, me),
         GetWinningPlayer(game),
-        game.WinningPlayerIndex) { }
+        game.WinningPlayerIndex,
+        GetActivity(game, me)) { }
+
+    private static NetworkActivity[] GetActivity(Game game, Guid me) =>
+        game.Activity
+            .TakeLast(MaxActivity)
+            .Select(entry => entry.ForViewer(me))
+            .Select(entry => new NetworkActivity(
+                entry.Seq,
+                entry.At,
+                entry.Type,
+                entry.PlayerId is Guid id && game.Players.FindIndex(p => p.Id == id) is var seat and >= 0 ? seat : null,
+                entry.PlayerName,
+                entry.Pile,
+                entry.Tile,
+                entry.SwappedOut,
+                entry.Stop,
+                entry.PreviousName,
+                entry.Region))
+            .ToArray();
 
     private static GameState GetGameState(Game game)
     {

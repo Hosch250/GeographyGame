@@ -43,6 +43,45 @@ export type Game = {
   me: PlayerHand | null;
   winningPlayer: Omit<PlayerHand, "nextActionTypes"> | null;
   winningPlayerIndex: number | null;
+  /** The latest activity, oldest first, already filtered by the server for this player. */
+  activity: GameActivity[];
+};
+
+export const ActivityType = {
+  Created: 1,
+  Joined: 2,
+  Left: 3,
+  Renamed: 4,
+  Started: 5,
+  DrewFromDeck: 6,
+  TookFromDiscard: 7,
+  PlacedTile: 8,
+  Discarded: 9,
+  DeckReshuffled: 10,
+  DiscardsRevealed: 11,
+  Won: 12,
+} as const;
+
+/**
+ * One activity entry. An opponent's deck draw arrives without `tile`, and their placement without
+ * `tile`, `swappedOut` or `stop`; the server never sends what other players may not see.
+ */
+export type GameActivity = {
+  seq: number;
+  at: string | null;
+  type: (typeof ActivityType)[keyof typeof ActivityType];
+  /** The actor's current seat, or null for game events and players who have left. */
+  player: number | null;
+  /** The actor's name at the time. */
+  name: string | null;
+  /** Discard pile index, 0-2. */
+  pile: number | null;
+  tile: Tile | null;
+  swappedOut: Tile | null;
+  /** Route stop index, 0-9. */
+  stop: number | null;
+  previousName: string | null;
+  region: number | null;
 };
 
 export const MAX_PLAYERS = 4;

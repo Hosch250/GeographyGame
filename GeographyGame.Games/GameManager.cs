@@ -42,8 +42,9 @@ public class GameManager(ISqlContext sqlContext)
         var game = new Game(Guid.NewGuid());
         var dbRecord = new DbGame { Id = game.Id };
 
-        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck).ToJsonDocument()), isReplay: false));
-        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.PlayerJoin, new PlayerJoinEvent(playerId, playerName).ToJsonDocument()), isReplay: false));
+        var now = DateTime.UtcNow;
+        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck).ToJsonDocument()), isReplay: false, now), now);
+        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.PlayerJoin, new PlayerJoinEvent(playerId, playerName).ToJsonDocument()), isReplay: false, now), now);
 
         sqlContext.Games.Add(dbRecord);
         await sqlContext.SaveChangesAsync();
@@ -65,7 +66,8 @@ public class GameManager(ISqlContext sqlContext)
             throw new GameRuleException("Wait for your turn");
         }
 
-        AppendEvent(dbRecord, Apply(game, gameEvent, isReplay: false));
+        var now = DateTime.UtcNow;
+        AppendEvent(dbRecord, Apply(game, gameEvent, isReplay: false, now), now);
 
         // LastActiveOn changes on every append, so the Games row is updated and EF checks its rowversion:
         // a concurrent append to the same game fails with DbUpdateConcurrencyException instead of interleaving
@@ -82,7 +84,8 @@ public class GameManager(ISqlContext sqlContext)
         var game = new Game(dbRecord.Id);
         foreach (var ev in dbRecord.Events.OrderBy(o => o.Id))
         {
-            Apply(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!), isReplay: true);
+            // stored times are UTC, but come back from the database with an unspecified kind
+            Apply(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!), isReplay: true, DateTime.SpecifyKind(ev.CreatedOn, DateTimeKind.Utc));
         }
 
         return (dbRecord, game);
@@ -92,55 +95,107 @@ public class GameManager(ISqlContext sqlContext)
     /// Applies one event to the game and returns the event as it must be stored. For a live event the server may
     /// fill in data the client must not choose (the reshuffled deck order); a replayed event is used as stored.
     /// </summary>
-    internal static GameEvent Apply(Game game, GameEvent gameEvent, bool isReplay)
+    /// <param name="at">When the event happened, recorded on its activity entries.</param>
+    internal static GameEvent Apply(Game game, GameEvent gameEvent, bool isReplay, DateTime? at = null)
     {
         var data = gameEvent.Data;
+        var actorId = gameEvent.PlayerId;
+        var discardsRevealed = game.Discards.Any(a => a.Count > 0);
+        var hadWinner = game.WinningPlayer is not null;
+
+        string? NameOf(Guid id) => game.Players.Find(p => p.Id == id)?.Name;
+
+        // entries are added only after the event applied cleanly, so a rejected event leaves no trace
+        void Log(ActivityType type, Guid? playerId, string? name, int? pile = null, Tile? tile = null,
+            Tile? swappedOut = null, int? stop = null, string? previousName = null, TileSet? region = null) =>
+            game.Activity.Add(new GameActivity(game.Activity.Count + 1, at, type, playerId, name, pile, tile, swappedOut, stop, previousName, region));
+
         switch (gameEvent.Type)
         {
             case GameEventType.CreateGame:
-                game.Handle(data.FromJsonDocument<CreateGameEvent>());
+                var create = data.FromJsonDocument<CreateGameEvent>();
+                game.Handle(create);
+                Log(ActivityType.Created, actorId, null, region: create.TileSet);
                 break;
             case GameEventType.PlayerJoin:
-                game.Handle(data.FromJsonDocument<PlayerJoinEvent>() with { Id = gameEvent.PlayerId });
+                game.Handle(data.FromJsonDocument<PlayerJoinEvent>() with { Id = actorId });
+                Log(ActivityType.Joined, actorId, NameOf(actorId));
                 break;
             case GameEventType.PlayerLeave:
-                game.Handle(data.FromJsonDocument<PlayerLeaveEvent>() with { Id = gameEvent.PlayerId });
+                var leaverName = NameOf(actorId);
+                game.Handle(data.FromJsonDocument<PlayerLeaveEvent>() with { Id = actorId });
+                Log(ActivityType.Left, actorId, leaverName);
                 break;
             case GameEventType.DrawTile:
                 var draw = data.FromJsonDocument<DrawTileEvent>();
+                var reshuffling = game.NeedsReshuffle(draw.DrawFrom);
                 if (!isReplay)
                 {
                     draw = draw with
                     {
-                        ReshuffledDeck = game.NeedsReshuffle(draw.DrawFrom) ? [.. game.ReshufflePool().Shuffle()] : null
+                        ReshuffledDeck = reshuffling ? [.. game.ReshufflePool().Shuffle()] : null
                     };
                     gameEvent = gameEvent with { Data = draw.ToJsonDocument() };
                 }
                 game.Handle(draw);
+
+                var drawer = game.CurrentPlayer;
+                if (reshuffling)
+                {
+                    Log(ActivityType.DeckReshuffled, null, null);
+                }
+                if (draw.DrawFrom == DrawFromEnum.Deck)
+                {
+                    Log(ActivityType.DrewFromDeck, drawer.Id, drawer.Name, tile: drawer.TileInHand);
+                }
+                else
+                {
+                    Log(ActivityType.TookFromDiscard, drawer.Id, drawer.Name, pile: (int)draw.DrawFrom - (int)DrawFromEnum.Discard1, tile: drawer.TileInHand);
+                }
                 break;
             case GameEventType.PlayTile:
-                game.Handle(data.FromJsonDocument<PlayTileEvent>());
+                var play = data.FromJsonDocument<PlayTileEvent>();
+                var placer = game.CurrentPlayer; // placing can end the turn, so capture the player first
+                var placed = placer.TileInHand;
+                game.Handle(play);
+                Log(ActivityType.PlacedTile, placer.Id, placer.Name, tile: placed, swappedOut: placer.TileInHand, stop: play.AtIndex);
                 break;
             case GameEventType.DiscardTile:
-                game.Handle(data.FromJsonDocument<DiscardTileEvent>());
+                var discard = data.FromJsonDocument<DiscardTileEvent>();
+                var discarder = game.CurrentPlayer;
+                var discarded = discarder.TileInHand;
+                game.Handle(discard);
+                Log(ActivityType.Discarded, discarder.Id, discarder.Name, pile: (int)discard.DiscardTo, tile: discarded);
                 break;
             case GameEventType.ChangeName:
-                game.Handle(data.FromJsonDocument<ChangeNameEvent>() with { Id = gameEvent.PlayerId });
+                var oldName = NameOf(actorId);
+                game.Handle(data.FromJsonDocument<ChangeNameEvent>() with { Id = actorId });
+                Log(ActivityType.Renamed, actorId, NameOf(actorId), previousName: oldName);
                 break;
             case GameEventType.StartGame:
-                game.Handle(data.FromJsonDocument<StartGameEvent>() with { Id = gameEvent.PlayerId });
+                game.Handle(data.FromJsonDocument<StartGameEvent>() with { Id = actorId });
+                Log(ActivityType.Started, actorId, NameOf(actorId));
                 break;
             default:
                 throw new GameRuleException($"Unknown event type '{gameEvent.Type}'");
         }
 
         AutomatedEvents(game);
+
+        if (!discardsRevealed && game.Discards.Any(a => a.Count > 0))
+        {
+            Log(ActivityType.DiscardsRevealed, null, null);
+        }
+        if (!hadWinner && game.WinningPlayer is { } winner)
+        {
+            Log(ActivityType.Won, winner.Id, winner.Name);
+        }
+
         return gameEvent;
     }
 
-    private static void AppendEvent(DbGame game, GameEvent ev)
+    private static void AppendEvent(DbGame game, GameEvent ev, DateTime now)
     {
-        var now = DateTime.UtcNow;
         game.LastActiveOn = now;
         game.Events.Add(new DbEvent
         {

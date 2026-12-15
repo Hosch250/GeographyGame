@@ -1,81 +1,57 @@
-import { GameState, type Game, type Tile } from "../api/types";
+import { ActivityType, type Game, type GameActivity } from "../api/types";
+import { regionFor } from "../HomePage/regions";
 
-/** One line of the activity feed. `player` is the player index, or null for game events. */
-export type ActivityEvent = { id: number; text: string; player: number | null };
-export type ActivityDraft = Omit<ActivityEvent, "id">;
+/** One line of the activity feed. `player` is the player index, or null for game events and players who left. */
+export type ActivityEvent = { id: number; text: string; player: number | null; at: Date | null };
 
-const playerName = (game: Game, index: number) =>
-  game.players[index]?.isMe ? "You" : (game.players[index]?.name ?? `Player ${index + 1}`);
+/** Turns the server's activity entries into feed lines. The server has already hidden what this player may not see. */
+export function describeActivity(game: Game): ActivityEvent[] {
+  return game.activity.map((entry) => ({
+    id: entry.seq,
+    text: describe(game, entry),
+    player: entry.player,
+    at: entry.at ? new Date(entry.at) : null,
+  }));
+}
 
-const top = (pile: Tile[]) => pile.at(-1);
+function describe(game: Game, entry: GameActivity): string {
+  const seat = entry.player != null ? game.players[entry.player] : undefined;
+  const isMe = !!seat?.isMe;
+  const who = isMe ? "You" : (seat?.name ?? entry.name ?? "A player");
+  const tile = entry.tile?.name;
+  const pile = entry.pile != null ? `Discard ${entry.pile + 1}` : "a discard pile";
 
-/**
- * The API has no event log, so the feed is rebuilt on the client by comparing successive snapshots of the game.
- * It only covers what this session saw, and an opponent's deck draw or route swap is invisible to us.
- */
-export function diffGames(prev: Game | undefined, next: Game): ActivityDraft[] {
-  if (!prev || prev.id !== next.id) {
-    if (next.gameState === GameState.InProgress) {
-      return [{ text: "Joined the game in progress.", player: null }];
-    }
-    return [];
-  }
-
-  const events: ActivityDraft[] = [];
-
-  if (prev.gameState === GameState.NotStarted && next.gameState !== GameState.NotStarted) {
-    events.push({ text: "Game started. Fill your route, then link 10 places that border each other.", player: null });
-  }
-
-  if (prev.gameState === GameState.NotStarted) {
-    return events;
-  }
-
-  // The player who acted between the two snapshots: the one whose turn it was.
-  const actor = prev.currentPlayerIndex;
-  const actorName = playerName(next, actor);
-  const meIndex = next.players.findIndex((p) => p.isMe);
-
-  const prevCounts = prev.discards.map((p) => p.length);
-  const nextCounts = next.discards.map((p) => p.length);
-
-  if (prevCounts.every((c) => c === 0) && nextCounts.every((c) => c > 0)) {
-    events.push({ text: "Everyone's route is full. The discard piles are revealed.", player: null });
-  } else if (prevCounts.some((c) => c > 1) && nextCounts.every((c) => c <= 1) && nextCounts.some((c, i) => c < prevCounts[i] - 1)) {
-    events.push({ text: "The deck ran out. The discard piles were shuffled into a new deck.", player: null });
-  } else {
-    next.discards.forEach((pile, i) => {
-      const before = prev.discards[i];
-      if (pile.length < before.length) {
-        const taken = top(before)!;
-        events.push({ text: `${actorName} took ${taken.name} from Discard ${i + 1}.`, player: actor });
-      } else if (pile.length > before.length) {
-        events.push({ text: `${actorName} discarded ${top(pile)!.name} to Discard ${i + 1}.`, player: actor });
+  switch (entry.type) {
+    case ActivityType.Created:
+      return `${who} created a ${regionFor(entry.region ?? 0).name} game.`;
+    case ActivityType.Joined:
+      return `${who} joined.`;
+    case ActivityType.Left:
+      return `${entry.name ?? "A player"} left.`;
+    case ActivityType.Renamed:
+      return isMe ? `You changed your name to ${entry.name}.` : `${entry.previousName} is now ${entry.name}.`;
+    case ActivityType.Started:
+      return `${who} started the game. Fill your route, then link 10 places that border each other.`;
+    case ActivityType.DrewFromDeck:
+      return tile ? `${who} drew ${tile} from the deck.` : `${who} drew from the deck.`;
+    case ActivityType.TookFromDiscard:
+      return `${who} took ${tile} from ${pile}.`;
+    case ActivityType.PlacedTile:
+      if (!tile || entry.stop == null) {
+        return `${who} placed a tile in their route.`;
       }
-    });
+      return entry.swappedOut
+        ? `${who} swapped ${tile} into stop ${entry.stop + 1}, taking out ${entry.swappedOut.name}.`
+        : `${who} placed ${tile} at stop ${entry.stop + 1}.`;
+    case ActivityType.Discarded:
+      return `${who} discarded ${tile} to ${pile}.`;
+    case ActivityType.DeckReshuffled:
+      return "The deck ran out. The discard piles were shuffled into a new deck.";
+    case ActivityType.DiscardsRevealed:
+      return "Every route is full. The discard piles are revealed.";
+    case ActivityType.Won:
+      return isMe ? "Route complete. You win!" : `${who} completed their route and wins!`;
+    default:
+      return "Something happened.";
   }
-
-  // My own deck draws and swaps are visible through my hand and route.
-  if (meIndex === actor && prev.me && next.me) {
-    const tookFromDiscard = nextCounts.some((c, i) => c < prevCounts[i]);
-    if (!prev.me.tileInHand && next.me.tileInHand && !tookFromDiscard) {
-      events.push({ text: `You drew ${next.me.tileInHand.name} from the deck.`, player: actor });
-    }
-
-    next.me.tileSet.forEach((tile, i) => {
-      if (tile && tile.iso !== prev.me!.tileSet[i]?.iso) {
-        events.push({ text: `You placed ${tile.name} at stop ${i + 1}.`, player: actor });
-      }
-    });
-  }
-
-  if (prev.winningPlayerIndex == null && next.winningPlayerIndex != null) {
-    const winner = next.winningPlayerIndex;
-    events.push({
-      text: next.players[winner]?.isMe ? "Route complete. You win!" : `${playerName(next, winner)} completed their route and wins!`,
-      player: winner,
-    });
-  }
-
-  return events;
 }

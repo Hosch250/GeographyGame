@@ -4,7 +4,7 @@ import { gameApi, type GameApi as Api } from "../../api/gameApi";
 import { ApiError, apiServer } from "../../api/http";
 import type { Game } from "../../api/types";
 import { useUser } from "../../user/userContext";
-import { useActivityLog } from "./useActivityLog";
+import { describeActivity } from "../activity";
 
 export type LoadError = { status: number; message: string };
 
@@ -15,7 +15,9 @@ export type LoadError = { status: number; message: string };
 export function useGameSession(gameId: string) {
   const userId = useUser().me?.userId;
   const api = useMemo(() => (userId ? gameApi(userId) : undefined), [userId]);
-  const { game, log, applySnapshot } = useActivityLog();
+  const [game, setGame] = useState<Game>();
+  // the server sends the activity with every snapshot, filtered for this player
+  const log = useMemo(() => (game ? describeActivity(game) : []), [game]);
   const [loadError, setLoadError] = useState<LoadError>();
   const [actionError, setActionError] = useState<string>();
   const [busy, setBusy] = useState(false);
@@ -29,11 +31,11 @@ export function useGameSession(gameId: string) {
       const result = await request;
       if (ticket > applied.current) {
         applied.current = ticket;
-        applySnapshot(result);
+        setGame(result);
       }
       return result;
     },
-    [applySnapshot],
+    [],
   );
 
   const refresh = useCallback(async () => {

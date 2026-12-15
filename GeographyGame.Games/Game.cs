@@ -74,6 +74,9 @@ public class Game(Guid id)
 
     public List<Player> Players { get; } = [];
 
+    /// <summary>Everything that has happened, oldest first. Filter it with <see cref="GameActivity.ForViewer"/> before sending it.</summary>
+    public List<GameActivity> Activity { get; } = [];
+
     public int? WinningPlayerIndex
     {
         get
