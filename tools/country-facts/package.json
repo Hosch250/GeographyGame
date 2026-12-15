@@ -1,0 +1,11 @@
+{
+  "name": "country-facts",
+  "private": true,
+  "type": "module",
+  "description": "Generates the country details shown from each tile (client/public/country-facts/*.json).",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generate": "node generate.mjs",
+    "refresh": "node generate.mjs --refresh"
+  }
+}
