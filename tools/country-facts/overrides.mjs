@@ -1,4 +1,4 @@
-// Hand-kept mappings for the few tiles the generic lookups get wrong. Everything else is derived from the deck files.
+// Hand-kept mappings for the few tiles the generic lookups get wrong. Everything else is derived from the deck files, except the blurbs, which are written in blurbs/<deck>.json.
 
 /** Deck codes that aren't ISO 3166-1 alpha-3, pinned to their Wikidata item. */
 export const WIKIDATA_ITEMS = {

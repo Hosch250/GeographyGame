@@ -4,20 +4,24 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { readBlurbs } from "./lib/blurbs.mjs";
+import { CLIMATE_LABEL, CLIMATE_PERIOD, climateNormals, climatePageUrl } from "./lib/climate.mjs";
 import { readDecks } from "./lib/decks.mjs";
 import { factbookFacts } from "./lib/factbook.mjs";
 import { configureHttp } from "./lib/http.mjs";
 import { buildOutlines, NATURAL_EARTH_URL } from "./lib/outlines.mjs";
 import { parseAmount, parseGoods } from "./lib/parse.mjs";
+import { countryProfile, loadProfileData, profileGaps, withDeckRanks } from "./lib/profile.mjs";
 import { lookupCountries } from "./lib/wikidata.mjs";
 import { articleUrl, getLeadWikitext, getSectionParagraphs, getSections, getSummaries, infoboxFields, plainWikitext, shortSummary } from "./lib/wikipedia.mjs";
-import { INDICATORS, indicatorUrl, latestValues } from "./lib/worldbank.mjs";
+import { countryNames, INDICATORS, indicatorUrl, latestValues } from "./lib/worldbank.mjs";
 import { FIPS, OUTLINES, SKIP_SECTIONS, TRANSPORT_ARTICLES, WIKIDATA_ITEMS } from "./overrides.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = join(here, "..", "..");
 const DECKS_DIR = join(repo, "GeographyGame.Games", "Decks");
 const OUT_DIR = join(repo, "GeographyGame", "client", "public", "country-facts");
+const BLURBS_DIR = join(here, "blurbs");
 
 const args = process.argv.slice(2);
 const onlyDeck = args.includes("--deck") ? args[args.indexOf("--deck") + 1] : null;
@@ -39,9 +43,16 @@ const wbCodes = codes.filter((c) => /^[A-Z]{3}$/.test(c));
 const worldBank = {};
 for (const [field, { id }] of Object.entries(INDICATORS)) worldBank[field] = await latestValues(id, wbCodes);
 
+console.log("World Bank: climate (Climate Change Knowledge Portal)");
+const climate = await climateNormals(codes);
+const wbNames = await countryNames();
+
 console.log("World Factbook");
 const factbook = {};
 for (const code of codes) factbook[code] = await factbookFacts(FIPS[code] ?? wikidata[code]?.fips);
+
+console.log("Profiles: Wikidata details, World Bank per-person figures, flags");
+const profileData = await loadProfileData(codes, wikidata, join(OUT_DIR, "..", "flags"));
 
 console.log("Natural Earth outlines");
 const outlines = await buildOutlines(codes, OUTLINES);
@@ -73,23 +84,41 @@ console.log("Wikipedia: transport tiles");
 const transportTitle = (t) => (t.name in TRANSPORT_ARTICLES ? TRANSPORT_ARTICLES[t.name] : t.name);
 const transportSummaries = await getSummaries(transportTiles.map(transportTitle).filter(Boolean));
 
+const blurbs = readBlurbs(BLURBS_DIR, decks.map((d) => d.deck));
+/** The tile's entry from its own deck's file, else from any deck that shares the tile. */
+const blurbFor = (deck, code) => blurbs[deck][code] ?? Object.values(blurbs).find((b) => b[code])?.[code] ?? null;
+
 const generatedAt = new Date().toISOString().slice(0, 10);
 mkdirSync(OUT_DIR, { recursive: true });
 const gaps = [];
+const noBlurb = new Set();
+const profileMissing = {};
 for (const { deck, tiles } of decks) {
   const out = { deck, generatedAt, tiles: {} };
   for (const tile of tiles) {
-    out.tiles[tile.iso] = tile.transport ? transportFacts(tile) : facts[tile.iso];
-    const missing = ["outline", "population", "exports", "imports", "exportGoods", "importGoods", "culture"]
+    out.tiles[tile.iso] = withBlurb(tile.transport ? transportFacts(tile) : facts[tile.iso], blurbFor(deck, tile.iso));
+    const missing = ["outline", "population", "exports", "imports", "exportGoods", "importGoods", "culture", "climate"]
       .filter((f) => !tile.transport && !out.tiles[tile.iso][f]);
     if (tile.transport && !out.tiles[tile.iso].about) missing.push("about");
+    if (!out.tiles[tile.iso].blurb) {
+      missing.push("blurb");
+      noBlurb.add(tile.iso);
+    }
     if (missing.length) gaps.push(`${deck.padEnd(14)} ${tile.iso.padEnd(6)} ${tile.name.padEnd(32)} ${missing.join(", ")}`);
+    if (!tile.transport) for (const field of profileGaps(out.tiles[tile.iso])) (profileMissing[field] ??= new Set()).add(tile.iso);
   }
+  out.tiles = withDeckRanks(out.tiles);
   const file = join(OUT_DIR, `${deck}.json`);
   writeFileSync(file, JSON.stringify(out) + "\n");
   console.log(`Wrote ${file}`);
 }
 console.log(gaps.length ? `\nMissing fields (${gaps.length} tiles):\n${gaps.join("\n")}` : "\nNo missing fields.");
+if (noBlurb.size) console.log(`\nNo blurb yet (${noBlurb.size} tiles): ${[...noBlurb].join(" ")}`);
+const profileFields = Object.entries(profileMissing);
+if (profileFields.length) {
+  console.log("\nMissing profile fields (territories often have no independence date or own currency):");
+  for (const [field, tiles] of profileFields) console.log(`  ${field.padEnd(24)} ${tiles.size}: ${[...tiles].join(" ")}`);
+}
 
 // ---------------------------------------------------------------------------------------------------------------
 
@@ -148,6 +177,7 @@ async function countryFacts(tile) {
   if (outline) cite(outline.source.label, NATURAL_EARTH_URL);
 
   const country = countrySummaries[titleOf(code)];
+  const normals = climate[code];
   return {
     name: tile.name,
     article: country && { title: country.title, url: articleUrl(country.title) },
@@ -158,6 +188,10 @@ async function countryFacts(tile) {
     exportGoods,
     importGoods,
     culture: await culture(code, country, cite),
+    climate: normals
+      ? { station: normals.station, model: normals.model, period: CLIMATE_PERIOD, source: cite(CLIMATE_LABEL, climatePageUrl(wbNames[code])) }
+      : null,
+    profile: countryProfile({ code, data: profileData, wikidataEntry: wd, fb, population, cite }),
     sources,
   };
 }
@@ -201,6 +235,21 @@ function transportFacts(tile) {
     article: article ? { title: article.title, url: articleUrl(article.title) } : null,
     sources: article ? [{ label: `Wikipedia, “${article.title}”, revision ${article.revid}`, url: articleUrl(article.title, article.revid) }] : [],
   };
+}
+
+/**
+ * Adds the tile's hand-written blurb (from blurbs/<deck>.json), citing the tile's Wikipedia article, which it's
+ * written from. Done per deck, after the shared facts are built, so a later run picks up newly written entries.
+ */
+function withBlurb(tileFacts, text) {
+  const { article } = tileFacts;
+  if (!text) return { ...tileFacts, blurb: null };
+  // Flight and cruise tiles have no article, so their blurb cites nothing.
+  if (!article) return { ...tileFacts, blurb: { text, source: null } };
+  const sources = [...tileFacts.sources];
+  let source = sources.findIndex((s) => s.url === article.url);
+  if (source < 0) source = sources.push({ label: `Written for Geo.Games from Wikipedia, “${article.title}”`, url: article.url }) - 1;
+  return { ...tileFacts, blurb: { text, source }, sources };
 }
 
 function uniqueBy(list, key) {

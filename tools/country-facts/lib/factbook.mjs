@@ -50,5 +50,36 @@ export async function factbookFacts(fips) {
     imports: newestYearly(economy.Imports),
     exportGoods: parseGoods(text(economy["Exports - commodities"])),
     importGoods: parseGoods(text(economy["Imports - commodities"])),
+    profile: profileFields(json),
+  };
+}
+
+/** The raw Factbook text behind the profile fields; lib/profile.mjs parses it. */
+function profileFields(json) {
+  const geo = json.Geography ?? {};
+  const gov = json.Government ?? {};
+  const people = json["People and Society"] ?? {};
+  const capital = gov.Capital ?? {};
+  const langs = people.Languages;
+  return {
+    etymology: text(gov["Country name"]?.etymology),
+    capital: text(capital.name),
+    capitalNote: typeof capital.note === "string" ? stripHtml(capital.note) : text(capital.note),
+    timeDifference: text(capital["time difference"]),
+    timeZoneNote: text(capital["time zone note"]),
+    cities: text(people["Major urban areas - population"]),
+    area: text(geo.Area?.["total "] ?? geo.Area?.total),
+    highest: text(geo.Elevation?.["highest point"]),
+    lowest: text(geo.Elevation?.["lowest point"]),
+    climate: text(geo.Climate),
+    terrain: text(geo.Terrain),
+    resources: text(geo["Natural resources"]),
+    languages: text(langs?.Languages ?? langs),
+    currency: text(json.Economy?.["Exchange rates"]?.Currency),
+    webDomain: text(json.Communications?.["Internet country code"]),
+    independence: text(gov.Independence),
+    holiday: text(gov["National holiday"]),
+    lifeExpectancy: text(people["Life expectancy at birth"]?.["total population"]),
+    urbanShare: text(people.Urbanization?.["urban population"]),
   };
 }

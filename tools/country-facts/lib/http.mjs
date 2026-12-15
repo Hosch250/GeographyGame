@@ -21,7 +21,7 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // One queue per host, so Wikipedia's throttle doesn't slow down the World Bank.
 const lastCall = new Map();
-const GAP_MS = { "en.wikipedia.org": 6000, "query.wikidata.org": 1000 };
+const GAP_MS = { "en.wikipedia.org": 6000, "query.wikidata.org": 1000, "commons.wikimedia.org": 1000, "upload.wikimedia.org": 1000 };
 
 async function throttle(host) {
   const gap = GAP_MS[host] ?? 150;
@@ -66,4 +66,27 @@ export async function getJson(url) {
   } catch {
     throw new Error(`Not JSON from ${url}: ${text.slice(0, 120)}`);
   }
+}
+
+/** GET a URL as bytes (null for 404), cached by URL like getText. */
+export async function getBytes(url, attempt = 1) {
+  const file = join(cacheDir, createHash("sha1").update(url).digest("hex") + ".bin");
+  if ((!refresh || fetchedThisRun.has(file)) && existsSync(file)) {
+    const cached = readFileSync(file);
+    return cached.length === 0 ? null : cached;
+  }
+  const host = new URL(url).host;
+  await throttle(host);
+  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
+  if ((res.status === 429 || res.status >= 500) && attempt < 10) {
+    const retryAfter = Number(res.headers.get("retry-after")) || Math.min(2 ** attempt, 60);
+    console.warn(`  ${res.status} from ${host}, retrying in ${retryAfter}s`);
+    await sleep(retryAfter * 1000);
+    return getBytes(url, attempt + 1);
+  }
+  if (!res.ok && res.status !== 404) throw new Error(`${res.status} ${res.statusText} for ${url}`);
+  const body = res.status === 404 ? Buffer.alloc(0) : Buffer.from(await res.arrayBuffer());
+  writeFileSync(file, body);
+  fetchedThisRun.add(file);
+  return body.length ? body : null;
 }

@@ -1,0 +1,296 @@
+// The "profile" of each country: name origin, flag, capital, largest cities, area, elevation, languages, currency,
+// codes, climate and terrain, independence, national holiday, time zones, natural resources and per-person figures.
+// Mostly parsed from the CIA World Factbook text (lib/factbook.mjs gathers it), with Wikidata for the flag, calling
+// code and currency, and the World Bank for per-person figures.
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { getBytes } from "./http.mjs";
+import { parseYear } from "./parse.mjs";
+import { lookupDetails } from "./wikidata.mjs";
+import { indicatorUrl, latestValues } from "./worldbank.mjs";
+
+const FACTBOOK_LABEL = "CIA World Factbook (via the factbook.json mirror)";
+const FLAG_WIDTH = 320;
+
+/** World Bank per-person indicators, with the decimals each one keeps. */
+const PER_PERSON = {
+  gdpPerPerson: { id: "NY.GDP.PCAP.CD", label: "GDP per capita (current US$)", decimals: 0 },
+  lifeExpectancy: { id: "SP.DYN.LE00.IN", label: "Life expectancy at birth, total (years)", decimals: 1 },
+  urbanShare: { id: "SP.URB.TOTL.IN.ZS", label: "Urban population (% of total population)", decimals: 1 },
+};
+
+/** Fields that should be filled for a sovereign country; listed by `profileGaps` when they aren't. */
+const EXPECTED = ["nameOrigin", "flag", "capital", "cities", "area", "elevation", "languages", "currency", "callingCode",
+  "webDomain", "climateSummary", "terrain", "independence", "nationalHoliday", "timeZones", "resources", "gdpPerPerson",
+  "lifeExpectancy", "urbanShare"];
+
+/**
+ * Fetches everything the profiles need that generate.mjs doesn't already have: Wikidata details, World Bank
+ * per-person indicators, and each flag as a PNG written to `<flagsDir>/<code>.png` (served as /flags/<code>.png).
+ */
+export async function loadProfileData(codes, wikidata, flagsDir) {
+  const qids = codes.map((c) => wikidata[c]?.qid).filter(Boolean);
+  const details = await lookupDetails(qids);
+
+  const wbCodes = codes.filter((c) => /^[A-Z]{3}$/.test(c));
+  const worldBank = {};
+  for (const [field, { id, decimals }] of Object.entries(PER_PERSON)) worldBank[field] = await latestValues(id, wbCodes, decimals);
+
+  mkdirSync(flagsDir, { recursive: true });
+  const flags = {};
+  for (const code of codes) {
+    const file = details[wikidata[code]?.qid]?.flag;
+    if (!file) continue;
+    const png = await getBytes(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${FLAG_WIDTH}`);
+    if (!png) continue;
+    writeFileSync(join(flagsDir, `${code}.png`), png);
+    flags[code] = file;
+  }
+  return { details, worldBank, flags };
+}
+
+/**
+ * One country's profile. `fb` is its factbookFacts() result, `population` the figure chosen for the tile, and
+ * `cite(label, url)` adds a source to the tile and returns its index.
+ */
+export function countryProfile({ code, data, wikidataEntry, fb, population, cite }) {
+  const raw = fb?.profile ?? {};
+  const fromFactbook = () => cite(FACTBOOK_LABEL, fb.url);
+  const qid = wikidataEntry?.qid;
+  const wd = (qid && data.details[qid]) || null;
+  const fromWikidata = () => cite(`Wikidata, ${qid}`, `https://www.wikidata.org/wiki/${qid}`);
+  /** `value` with its source, or null; the source is only cited when there's a value. */
+  const sourced = (value, source) => (value == null ? null : { ...value, source: source() });
+
+  const flagFile = data.flags[code];
+  const factbookArea = parseArea(raw.area);
+  const area = factbookArea ?? (wd?.areaKm2 ? { value: wd.areaKm2 } : null);
+  const currencies = wd?.currencies.length
+    ? sourced({ items: wd.currencies.map((c) => ({ name: capitalize(c.name), code: c.code })) }, fromWikidata)
+    : sourced(factbookCurrency(raw.currency), fromFactbook);
+
+  return {
+    nameOrigin: sourced(textValue(sentence(raw.etymology)), fromFactbook),
+    flag: flagFile
+      ? { image: `/flags/${code}.png`, source: cite(`Wikimedia Commons, “File:${flagFile}”`, `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(flagFile.replace(/ /g, "_"))}`) }
+      : null,
+    capital: raw.capital
+      ? sourced({ name: clean(raw.capital), note: firstSentence(raw.capitalNote) }, fromFactbook)
+      : sourced(wd?.capitals.length ? { name: wd.capitals.join("; "), note: null } : null, fromWikidata),
+    cities: sourced(parseCities(raw.cities), fromFactbook),
+    area: factbookArea ? { ...factbookArea, source: fromFactbook() } : sourced(wd?.areaKm2 ? { value: round(wd.areaKm2, 2), year: null } : null, fromWikidata),
+    density: population && area ? { value: round(population.value / area.value, population.value / area.value < 10 ? 1 : 0), year: population.year } : null,
+    elevation: sourced(parseElevation(raw.highest, raw.lowest), fromFactbook),
+    languages: sourced(parseLanguages(raw.languages), fromFactbook),
+    currency: currencies,
+    callingCode: sourced(wd?.callingCode ? { value: wd.callingCode } : null, fromWikidata),
+    webDomain: sourced(raw.webDomain ? { value: raw.webDomain.split(/[;\s]/)[0] } : null, fromFactbook),
+    climateSummary: sourced(textValue(sentence(raw.climate)), fromFactbook),
+    terrain: sourced(textValue(sentence(raw.terrain)), fromFactbook),
+    independence: sourced(textValue(sentence(firstClause(raw.independence))), fromFactbook),
+    nationalHoliday: sourced(textValue(clean(stripNote(raw.holiday))), fromFactbook),
+    timeZones: sourced(parseTimeZones(raw.timeDifference, raw.timeZoneNote), fromFactbook),
+    resources: sourced(parseList(raw.resources), fromFactbook),
+    gdpPerPerson: perPerson("gdpPerPerson", code, data, cite, null),
+    lifeExpectancy: perPerson("lifeExpectancy", code, data, cite, factbookNumber(raw.lifeExpectancy, /([\d.]+)\s*years/), fromFactbook),
+    urbanShare: perPerson("urbanShare", code, data, cite, factbookNumber(raw.urbanShare, /([\d.]+)\s*%/), fromFactbook),
+  };
+}
+
+/** The profile fields a country tile is missing. */
+export function profileGaps(tile) {
+  if (!tile.profile) return ["profile"];
+  return EXPECTED.filter((f) => !tile.profile[f]).map((f) => `profile.${f}`);
+}
+
+/**
+ * Adds `profile.deckRanks` to every country tile of one deck: its rank by area and population among the deck's
+ * countries, and the deck country closest to it in area (when one is within 25%). Returns new tile objects, since
+ * the same facts are shared between decks.
+ */
+export function withDeckRanks(tiles) {
+  const countries = Object.entries(tiles).filter(([, t]) => !t.transport && t.profile);
+  const rankBy = (value) => {
+    const ranked = countries.filter(([, t]) => value(t) != null).sort(([, a], [, b]) => value(b) - value(a));
+    return new Map(ranked.map(([code], i) => [code, { rank: i + 1, of: ranked.length }]));
+  };
+  const areaOf = (t) => t.profile.area?.value ?? null;
+  const byArea = rankBy(areaOf);
+  const byPopulation = rankBy((t) => t.population?.value ?? null);
+
+  const out = { ...tiles };
+  for (const [code, tile] of countries) {
+    const area = areaOf(tile);
+    let similar = null;
+    if (area) {
+      for (const [other, t] of countries) {
+        const ratio = areaOf(t) && Math.abs(Math.log(areaOf(t) / area));
+        if (other !== code && ratio && ratio < Math.log(1.25) && (!similar || ratio < similar.ratio)) similar = { code: other, name: t.name, ratio };
+      }
+    }
+    out[code] = {
+      ...tile,
+      profile: {
+        ...tile.profile,
+        deckRanks: {
+          area: byArea.get(code) ?? null,
+          population: byPopulation.get(code) ?? null,
+          similarArea: similar && { code: similar.code, name: similar.name },
+        },
+      },
+    };
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+
+/** The newer of the World Bank figure and the Factbook's; on a tie the World Bank's. */
+function perPerson(field, code, data, cite, factbookValue, fromFactbook) {
+  const wb = data.worldBank[field][code];
+  const { id, label } = PER_PERSON[field];
+  if (wb && (!factbookValue || (factbookValue.year ?? 0) <= wb.year)) return { ...wb, source: cite(`World Bank, ${label} (${id})`, indicatorUrl(id, code)) };
+  return factbookValue ? { ...factbookValue, source: fromFactbook() } : null;
+}
+
+function factbookNumber(text, pattern) {
+  const m = pattern.exec(text ?? "");
+  return m ? { value: Number(m[1]), year: parseYear(text) } : null;
+}
+
+const round = (n, digits) => Number(n.toFixed(digits));
+const textValue = (text) => (text ? { text } : null);
+const capitalize = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+// The Factbook writes surnames and capital cities in capitals ("Amerigo VESPUCCI", "BERLIN"); acronyms and Roman
+// numerals stay as they are.
+const ACRONYMS = new Set(["USSR", "NATO", "UAE", "DRC", "FRG", "GDR", "UNESCO", "OPEC", "USA", "ASEAN", "CARICOM", "ECOWAS", "EEC", "SFSR", "SSR", "UNTAET", "UNMIK", "DST", "UTC", "GMT", "CFA", "ISO", "BCE"]);
+function uncap(text) {
+  return text.replace(/\b[A-Z][A-Z'’]{2,}\b/g, (w) =>
+    ACRONYMS.has(w) || /^[IVXLC]+$/.test(w)
+      ? w
+      : (w.charAt(0) + w.slice(1).toLowerCase()).replace(/^(\w['’])(\w)/, (_, a, b) => a + b.toUpperCase()), // N'DJAMENA → N'Djamena
+  );
+}
+
+/** Drops a trailing "note - …" or "; note: …". */
+const stripNote = (text) => text?.replace(/[;,.]?\s*note\b\s*[-:].*$/is, "").trim() || null;
+
+/** Factbook text tidied for display: notes dropped, names in normal case, spacing collapsed. */
+function clean(text) {
+  if (!text) return null;
+  return uncap(stripNote(text) ?? "").replace(/\s+/g, " ").trim() || null;
+}
+
+/** `clean`, capitalized and ending in a full stop. */
+function sentence(text) {
+  const t = clean(text);
+  return t && capitalize(t).replace(/[\s;,]*$/, "").replace(/([^.!?])$/, "$1.");
+}
+
+function firstSentence(text) {
+  const t = clean(text?.replace(/^note:?\s*/i, ""));
+  return t ? capitalize(t.split(/(?<=\.)\s+(?=[A-Z])/)[0]) : null;
+}
+
+/** The text up to the first semicolon outside brackets. */
+function firstClause(text) {
+  return text ? splitOutside(text, ";")[0] : null;
+}
+
+function splitOutside(text, separators) {
+  const parts = [];
+  let depth = 0;
+  let current = "";
+  for (const ch of text) {
+    if (ch === "(" || ch === "[") depth++;
+    if (ch === ")" || ch === "]") depth--;
+    if (separators.includes(ch) && depth === 0) {
+      parts.push(current.trim());
+      current = "";
+    } else current += ch;
+  }
+  parts.push(current.trim());
+  return parts.filter(Boolean);
+}
+
+/** "coal, lignite, natural gas, …" → { items: ["Coal", "Lignite", "Natural gas", …] }. */
+function parseList(text) {
+  const t = clean(text)?.replace(/\((?:FY)?\s*(?:19|20)\d{2}[^()]*\)\s*\.?\s*$/, "");
+  if (!t) return null;
+  const items = splitOutside(t, ",;").map((s) => capitalize(s.replace(/^(?:and|&)\s+/i, "").replace(/\.$/, ""))).filter((s) => s.length > 1);
+  return items.length ? { items } : null;
+}
+
+/** "English only (official) 78.2%, Spanish 13.4%, … (2017 est.)" → items with optional shares, plus the year. */
+function parseLanguages(text) {
+  const t = clean(text);
+  if (!t) return null;
+  const year = parseYear(t);
+  const items = splitOutside(t.replace(/\((?:FY)?\s*(?:19|20)\d{2}[^()]*\)\s*\.?\s*$/, ""), ",;")
+    .map((raw) => raw.replace(/^(?:and|&)\s+/i, "").trim())
+    .filter((raw) => raw && !/^(?:other|others|unspecified|unknown|none)\b/i.test(raw))
+    .map((raw) => {
+      const share = /\s*([<>]?\s*[\d.]+)\s*%\s*$/.exec(raw);
+      const name = capitalize((share ? raw.slice(0, share.index) : raw).trim());
+      const value = share && Number(share[1].replace(/[<>\s]/g, ""));
+      return share && Number.isFinite(value) ? { name, share: value } : { name };
+    });
+  return items.length ? { items: items.slice(0, 8), year } : null;
+}
+
+/** "3.574 million BERLIN (capital), 1.788 million Hamburg, 796,000 Frankfurt (2023)" → cities, largest first. */
+function parseCities(text) {
+  if (!text) return null;
+  const year = parseYear(text);
+  const body = stripNote(text).replace(/\((?:FY)?\s*(?:19|20)\d{2}[^()]*\)\s*\.?\s*$/, "");
+  const city = /(\d[\d.,]*)\s*(million|thousand)?\s+(.+?)(?=,\s*\d[\d.,]*\s*(?:million|thousand)?\s+\D|;|$)/g;
+  const items = [...body.matchAll(city)].map(([, num, scale, rawName]) => {
+    const value = Number(num.replace(/,/g, "")) * (scale === "million" ? 1e6 : scale === "thousand" ? 1e3 : 1);
+    const capital = /\((?:[\w ]+ )?capital\)/i.test(rawName);
+    const name = uncap(rawName.replace(/\s*\((?:[\w ]+ )?capital\)/gi, "").replace(/[,.\s]+$/, "")).trim();
+    return { name, population: Math.round(value), ...(capital ? { capital: true } : {}) };
+  });
+  return items.length ? { items: items.sort((a, b) => b.population - a.population).slice(0, 5), year } : null;
+}
+
+/** "357,022 sq km" or "1.284 million sq km" → { value: 357022, year: null } (sq km); "0 sq km" (Vatican City) is no value. */
+function parseArea(text) {
+  const m = /([\d,.]+)\s*(million)?\s*sq km/.exec(text ?? "");
+  const value = m && Number(m[1].replace(/,/g, "")) * (m[2] ? 1e6 : 1);
+  return value > 0 ? { value, year: null } : null;
+}
+
+/** "Zugspitze 2,963 m" and "Neuendorf bei Wilster -3.5 m" → { highest: { name, metres }, lowest: … }. */
+function parseElevation(highest, lowest) {
+  const point = (text) => {
+    const m = /^(.*?)\s+(-?[\d,.]+)\s*m\b/.exec(clean(text) ?? "");
+    return m ? { name: m[1].replace(/[,:]\s*$/, ""), metres: Number(m[2].replace(/,/g, "")) } : null;
+  };
+  const result = { highest: point(highest), lowest: point(lowest) };
+  return result.highest || result.lowest ? result : null;
+}
+
+const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13 };
+
+/**
+ * "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)" plus a note such as "Canada has six time zones"
+ * → { capital: "UTC+1", count: 6, note: "Canada has six time zones." }. Without a note the country has one zone.
+ */
+function parseTimeZones(difference, note) {
+  const m = /UTC\s*([+\-−]\s*\d{1,2}(?::\d{2})?)?/.exec(difference ?? "");
+  if (!m) return null;
+  const offset = m[1]?.replace(/\s|−/g, (c) => (c === "−" ? "-" : ""));
+  const count = note && /(?:has|have|covers?|spans?)\s+(\w+)\s+time zones/i.exec(note)?.[1];
+  return {
+    capital: offset && !/^[+-]0+$/.test(offset) ? `UTC${offset}` : "UTC",
+    count: note ? (Number(count) || NUMBER_WORDS[count?.toLowerCase()] || null) : 1,
+    note: note ? sentence(note) : null,
+  };
+}
+
+/** "euros (EUR) per US dollar -" → { items: [{ name: "Euros", code: "EUR" }] }. */
+function factbookCurrency(text) {
+  const m = /^(.*?)\s*\(([A-Z]{3})\)/.exec(text ?? "");
+  return m ? { items: [{ name: capitalize(m[1].trim()), code: m[2] }] } : null;
+}

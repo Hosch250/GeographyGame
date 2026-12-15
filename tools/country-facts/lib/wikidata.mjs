@@ -63,3 +63,34 @@ function pickPopulation(pops) {
   const best = pool.reduce((a, b) => (b.year > a.year ? b : a));
   return { value: best.value, year: best.year };
 }
+
+/**
+ * Flag file, calling code, currency, capital and area (km²) for each Wikidata item, using only best-ranked (truthy) statements:
+ * { Q183: { flag: "Flag of Germany.svg", callingCode: "+49", currency: { name: "euro", code: "EUR" }, capital: "Berlin" } }.
+ */
+export async function lookupDetails(qids) {
+  const query = `
+    SELECT ?item ?flag ?calling ?currencyLabel ?currencyCode ?capitalLabel ?areaM2 WHERE {
+      VALUES ?item { ${qids.map((q) => `wd:${q}`).join(" ")} }
+      OPTIONAL { ?item wdt:P41 ?flag. }
+      OPTIONAL { ?item wdt:P474 ?calling. }
+      OPTIONAL { ?item wdt:P38 ?currency. OPTIONAL { ?currency wdt:P498 ?currencyCode. } }
+      OPTIONAL { ?item wdt:P36 ?capital. }
+      OPTIONAL { ?item p:P2046 ?areaSt. ?areaSt wikibase:rank wikibase:PreferredRank; psn:P2046/wikibase:quantityAmount ?areaM2. }
+      OPTIONAL { ?item p:P2046 ?areaAny. ?areaAny wikibase:rank wikibase:NormalRank; psn:P2046/wikibase:quantityAmount ?areaM2. }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+    }`;
+  const json = await getJson(ENDPOINT + encodeURIComponent(query));
+  const result = {};
+  for (const row of json.results.bindings) {
+    const qid = row.item.value.split("/").pop();
+    const entry = (result[qid] ??= { flag: null, callingCode: null, currencies: [], capitals: [], areaKm2: null });
+    if (row.flag && !entry.flag) entry.flag = decodeURIComponent(row.flag.value.split("/").pop()).replace(/_/g, " ");
+    if (row.calling && !entry.callingCode) entry.callingCode = row.calling.value.replace(/^\+?\s*/, "+");
+    const currency = row.currencyLabel && { name: row.currencyLabel.value, code: row.currencyCode?.value ?? null };
+    if (currency && !entry.currencies.some((c) => c.name === currency.name)) entry.currencies.push(currency);
+    if (row.areaM2 && !entry.areaKm2) entry.areaKm2 = Number(row.areaM2.value) / 1e6;
+    if (row.capitalLabel && !entry.capitals.includes(row.capitalLabel.value)) entry.capitals.push(row.capitalLabel.value);
+  }
+  return result;
+}

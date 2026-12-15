@@ -8,8 +8,8 @@ export const INDICATORS = {
 
 export const indicatorUrl = (indicatorId, iso3) => `https://data.worldbank.org/indicator/${indicatorId}?locations=${iso3}`;
 
-/** The most recent non-empty value of one indicator for each ISO3 code: { USA: { value, year } }. */
-export async function latestValues(indicatorId, iso3Codes) {
+/** The most recent non-empty value of one indicator for each ISO3 code, rounded to `decimals`: { USA: { value, year } }. */
+export async function latestValues(indicatorId, iso3Codes, decimals = 0) {
   const result = {};
   // The World Bank uses ISO3 codes (and XKX for Kosovo) but rejects a whole request if any code is unknown,
   // so only ask for the economies it lists.
@@ -22,7 +22,7 @@ export async function latestValues(indicatorId, iso3Codes) {
       if (row.value == null) continue;
       const code = row.countryiso3code;
       const year = Number(row.date);
-      if (!result[code] || year > result[code].year) result[code] = { value: Math.round(row.value), year };
+      if (!result[code] || year > result[code].year) result[code] = { value: Number(row.value.toFixed(decimals)), year };
     }
   }
   return result;
@@ -43,4 +43,10 @@ async function fetchRows(indicatorId, codes) {
   // An unknown code makes the API answer [{ message }] for the whole batch; a known code with no data gives [paging, null].
   if (!Array.isArray(json) || json[0]?.message) return null;
   return json[1] ?? [];
+}
+
+/** The World Bank's name for each economy it lists, by code: { SVK: "Slovak Republic" }. */
+export async function countryNames() {
+  const json = await getJson("https://api.worldbank.org/v2/country?format=json&per_page=500");
+  return Object.fromEntries(json[1].map((c) => [c.id, c.name]));
 }
