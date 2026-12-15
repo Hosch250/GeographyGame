@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geo.Games destination deck</title>
+<style>
+  :root {
+    --page: #eef1f6; --page-ink: #1b2a41; --page-muted: #5d6b80;
+    --bg: #0e1a2b; --surface: #15243a; --surface-2: #1d3150; --line: #2a3f5f; --text: #e8eef7; --muted: #8fa3bd;
+    --accent: #f5b13d; --paper: #fbf6ea; --ink: #1d2433;
+    --half: #3f9a8a; --full: #c0504d; --am: #f0a43a; --pm: #6b7fd6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--page); color: var(--page-ink); }
+  .page { max-width: 1240px; margin: 0 auto; padding: 32px 32px 60px; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  h2 { margin: 36px 0 6px; font-size: 20px; }
+  p.note { color: var(--page-muted); line-height: 1.55; max-width: 920px; margin: 0 0 14px; }
+  p.note b { color: var(--page-ink); }
+  .stage { background: radial-gradient(900px 400px at 70% -20%, #1f3a5e 0%, transparent 60%), var(--bg); color: var(--text); border-radius: 16px; padding: 22px; box-shadow: 0 14px 40px rgba(20,35,60,.18); }
+  .cap { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+  /* ---------- tile ---------- */
+  .t { width: 96px; height: 124px; background: var(--paper); color: var(--ink); border-radius: 9px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 0 rgba(0,0,0,.25); flex: none; position: relative; --band: var(--half); }
+  .t .b { background: var(--band); color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .t .ic { flex: 1; display: grid; place-items: center; font-size: 30px; }
+  .t .n { font-size: 11px; font-weight: 700; text-align: center; padding: 0 5px 7px; line-height: 1.2; min-height: 34px; display: grid; place-items: center; }
+  .t .sz { position: absolute; top: 18px; right: 4px; font-size: 10px; font-weight: 800; background: rgba(0,0,0,.08); border-radius: 6px; padding: 1px 4px; }
+  .t .only { position: absolute; top: 18px; left: 4px; font-size: 9px; font-weight: 800; color: #fff; border-radius: 6px; padding: 1px 4px; }
+  .t .only.am { background: var(--am); }
+  .t .only.pm { background: var(--pm); }
+  .t.full { --band: var(--full); }
+  .t.full .sz { background: var(--full); color: #fff; }
+  .t.full .ic { font-size: 40px; }
+
+  /* ---------- route board: AM row above PM row, full days span both ---------- */
+  .board { display: grid; grid-template-columns: 88px repeat(8, 96px); gap: 10px 12px; align-items: center; }
+  .board .day { text-align: center; }
+  .board .day.f { color: var(--full); }
+  .rl { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13px; }
+  .rl i { font-style: normal; font-size: 18px; }
+  .board .t.full { grid-row: 2 / span 2; height: auto; align-self: stretch; }
+  .board .t.full::after { content: ""; }
+  .c1 { grid-column: 2; } .c2 { grid-column: 3; } .c3 { grid-column: 4; } .c4 { grid-column: 5; }
+  .c5 { grid-column: 6; } .c6 { grid-column: 7; } .c7 { grid-column: 8; } .c8 { grid-column: 9; }
+  .r-am { grid-row: 2; } .r-pm { grid-row: 3; }
+
+  /* swap targets while holding a drawn tile */
+  .board.holding .t { opacity: .38; }
+  .board.holding .t.ok { opacity: 1; outline: 3px solid var(--accent); outline-offset: 2px; }
+  .board.holding .t.ok.hover { transform: translateY(-4px); box-shadow: 0 8px 18px rgba(0,0,0,.4); }
+
+  /* ---------- header: template chooser ---------- */
+  .tpls { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+  .tpl { background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: 10px 12px; min-width: 210px; }
+  .tpl.sel { border-color: var(--accent); }
+  .tpl .h { display: flex; justify-content: space-between; align-items: baseline; font-weight: 800; margin-bottom: 8px; }
+  .tpl .h span { font-size: 11px; color: var(--muted); font-weight: 600; }
+  .strip { display: flex; gap: 3px; }
+  .strip i { width: 20px; height: 28px; border-radius: 4px; display: flex; flex-direction: column; gap: 2px; font-style: normal; }
+  .strip i.f { background: var(--full); }
+  .strip i.s::before, .strip i.s::after { content: ""; flex: 1; border-radius: 3px; background: var(--half); }
+  .strip-n { display: flex; gap: 3px; margin-top: 3px; }
+  .strip-n b { width: 20px; text-align: center; font-size: 9px; color: var(--muted); }
+  .lock { margin-top: 12px; font-size: 12px; color: var(--muted); }
+  .lock b { color: var(--accent); }
+  .btn { display: inline-block; margin-left: 10px; background: var(--accent); color: #1b2a41; font-weight: 800; border-radius: 8px; padding: 5px 12px; font-size: 12px; }
+
+  /* ---------- table: deck + piles + held tile ---------- */
+  .table { display: flex; gap: 28px; align-items: flex-end; margin-bottom: 22px; flex-wrap: wrap; }
+  .pile { display: flex; flex-direction: column; gap: 6px; align-items: center; }
+  .deck { width: 96px; height: 124px; border-radius: 9px; background: repeating-linear-gradient(45deg, #24406a 0 8px, #1d3456 8px 16px); border: 2px solid #3a5a88; box-shadow: 3px 3px 0 #0a1422, 6px 6px 0 #0a1422; display: grid; place-items: center; font-weight: 800; font-size: 18px; }
+  .held { padding: 10px 14px; border-radius: 12px; background: var(--surface-2); border: 1px dashed var(--accent); display: flex; gap: 14px; align-items: center; }
+  .held p { margin: 0; font-size: 12px; color: var(--muted); max-width: 210px; line-height: 1.45; }
+  .held p b { color: var(--text); }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 18px; }
+  .legend span { display: flex; align-items: center; gap: 6px; }
+  .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .divider { height: 1px; background: var(--line); margin: 6px 0 18px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Destination deck: route board</h1>
+  <p class="note">Built on option A (mornings stacked above afternoons) and reworked to follow <b>half-day-rules.md</b>. The deck is Tokyo, with an 8-day trip, 3 full days per template and 2 players.</p>
+
+  <h2>1 · Pick a template (before the deal)</h2>
+  <p class="note">Each template fixes which days are full days. All three have the same number of full days; only where they fall differs. Once you confirm, the choice is <b>locked</b> and the route below is laid out to match it.</p>
+  <div class="stage">
+    <div class="cap">Tokyo · 8 days · 3 full days</div>
+    <div class="tpls">
+      <div class="tpl sel">
+        <div class="h">Template A <span>days 2, 5, 7 full</span></div>
+        <div class="strip"><i class="s"></i><i class="f"></i><i class="s"></i><i class="s"></i><i class="f"></i><i class="s"></i><i class="f"></i><i class="s"></i></div>
+        <div class="strip-n"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b></div>
+      </div>
+      <div class="tpl">
+        <div class="h">Template B <span>days 3, 4, 8 full</span></div>
+        <div class="strip"><i class="s"></i><i class="s"></i><i class="f"></i><i class="f"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="f"></i></div>
+        <div class="strip-n"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b></div>
+      </div>
+      <div class="tpl">
+        <div class="h">Template C <span>days 1, 4, 6 full</span></div>
+        <div class="strip"><i class="f"></i><i class="s"></i><i class="s"></i><i class="f"></i><i class="s"></i><i class="f"></i><i class="s"></i><i class="s"></i></div>
+        <div class="strip-n"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b></div>
+      </div>
+    </div>
+    <div class="lock">Opponent: <b>chose a template ✓</b> <span class="btn">Lock in template A</span></div>
+  </div>
+
+  <h2>2 · Your turn: holding a drawn tile</h2>
+  <p class="note">This is the route after the deal. Full days are tall tiles that cover both rows, and split days have an AM tile above a PM tile. You've drawn a <b>PM-only</b> half tile, so only the PM half slots are lit as swap targets. Full days and AM slots are dimmed. Dropping the tile on a lit slot sends the tile already there to a discard pile; dropping it on a pile discards it instead.</p>
+  <div class="stage">
+    <div class="table">
+      <div class="pile"><div class="deck">41</div><div class="cap">Deck</div></div>
+      <div class="pile">
+        <div class="t full"><div class="b">Day trip</div><span class="sz">1</span><div class="ic">🛕</div><div class="n">Nikkō</div></div>
+        <div class="cap">Pile 1</div></div>
+      <div class="pile">
+        <div class="t"><div class="b">Museum</div><span class="sz">½</span><div class="ic">🎨</div><div class="n">teamLab Planets</div></div>
+        <div class="cap">Pile 2</div></div>
+      <div class="pile">
+        <div class="t"><div class="b">Park</div><span class="sz">½</span><div class="ic">🌳</div><div class="n">Ueno Park</div></div>
+        <div class="cap">Pile 3</div></div>
+      <div class="held">
+        <div class="t"><div class="b">City life</div><span class="only pm">PM</span><span class="sz">½</span><div class="ic">🍶</div><div class="n">Golden Gai</div></div>
+        <p><b>Drawn from the deck.</b><br>Swap it into a lit PM slot or discard it. Half tiles can only replace half tiles, and this one only fits PM.</p>
+      </div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="board holding">
+      <div></div>
+      <div class="cap day">Day 1</div><div class="cap day f">Day 2 · full</div><div class="cap day">Day 3</div><div class="cap day">Day 4</div>
+      <div class="cap day f">Day 5 · full</div><div class="cap day">Day 6</div><div class="cap day f">Day 7 · full</div><div class="cap day">Day 8</div>
+
+      <div class="rl r-am" style="grid-column:1"><i>☀️</i>AM</div>
+      <div class="rl r-pm" style="grid-column:1"><i>🌙</i>PM</div>
+
+      <!-- Day 1 -->
+      <div class="t c1 r-am"><div class="b">Transport</div><span class="sz">½</span><div class="ic">✈️</div><div class="n">Haneda Airport</div></div>
+      <div class="t c1 r-pm ok"><div class="b">City life</div><span class="sz">½</span><div class="ic">🚦</div><div class="n">Shibuya Crossing</div></div>
+      <!-- Day 2 full -->
+      <div class="t full c2"><div class="b">Day trip</div><span class="sz">1</span><div class="ic">🗻</div><div class="n">Mount Fuji &amp; Fuji Five Lakes</div></div>
+      <!-- Day 3 -->
+      <div class="t c3 r-am"><div class="b">Market</div><span class="only am">AM</span><span class="sz">½</span><div class="ic">🐟</div><div class="n">Toyosu tuna auction</div></div>
+      <div class="t c3 r-pm ok hover"><div class="b">Temple</div><span class="sz">½</span><div class="ic">🏮</div><div class="n">Sensō-ji</div></div>
+      <!-- Day 4 -->
+      <div class="t c4 r-am"><div class="b">Shrine</div><span class="sz">½</span><div class="ic">⛩️</div><div class="n">Meiji Jingū</div></div>
+      <div class="t c4 r-pm ok"><div class="b">City life</div><span class="sz">½</span><div class="ic">👗</div><div class="n">Harajuku</div></div>
+      <!-- Day 5 full -->
+      <div class="t full c5"><div class="b">Theme park</div><span class="sz">1</span><div class="ic">🎢</div><div class="n">Tokyo DisneySea</div></div>
+      <!-- Day 6 -->
+      <div class="t c6 r-am"><div class="b">Museum</div><span class="sz">½</span><div class="ic">🏛️</div><div class="n">Tokyo National Museum</div></div>
+      <div class="t c6 r-pm ok"><div class="b">Temple</div><span class="sz">½</span><div class="ic">🏮</div><div class="n">Sensō-ji</div></div>
+      <!-- Day 7 full -->
+      <div class="t full c7"><div class="b">Day trip</div><span class="sz">1</span><div class="ic">♨️</div><div class="n">Hakone</div></div>
+      <!-- Day 8 -->
+      <div class="t c8 r-am"><div class="b">Garden</div><span class="sz">½</span><div class="ic">🌸</div><div class="n">Shinjuku Gyoen</div></div>
+      <div class="t c8 r-pm ok"><div class="b">View</div><span class="sz">½</span><div class="ic">🗼</div><div class="n">Tokyo Skytree</div></div>
+    </div>
+
+    <div class="legend">
+      <span><i style="background:var(--half)"></i>½ half-day tile (AM or PM)</span>
+      <span><i style="background:var(--full)"></i>1 full-day tile</span>
+      <span><i style="background:var(--am)"></i>AM-only marker</span>
+      <span><i style="background:var(--pm)"></i>PM-only marker</span>
+      <span>Sensō-ji appears twice: places can have 2–3 copies</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
