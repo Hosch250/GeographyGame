@@ -25,7 +25,7 @@ export function MobileGameLayout() {
         onTab={(tab) => setPref("sheetTab", tab)}
       >
         {prefs.sheetTab === "activity" ? (
-          <ActivityFeed limit={prefs.sheetOpen ? 14 : 2} />
+          <ActivityFeed limit={prefs.sheetOpen ? undefined : 2} />
         ) : prefs.sheetOpen ? (
           <Route variant="list" compact />
         ) : (

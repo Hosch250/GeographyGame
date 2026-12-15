@@ -49,7 +49,7 @@ export function DesktopGameLayout() {
             </div>
           </GlassPanel>
           <GlassPanel className="d-activity">
-            <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} limit={8} />
+            <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} />
           </GlassPanel>
         </div>
 

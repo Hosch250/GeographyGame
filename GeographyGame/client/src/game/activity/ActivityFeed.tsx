@@ -15,14 +15,14 @@ export function EventDot({ event }: { event: ActivityEvent }) {
   return <Avatar name={game.players[event.player]?.name ?? "?"} index={event.player} size="sm" />;
 }
 
-/** Newest first, up to `limit` events. */
-export function ActivityFeed({ limit }: { limit: number }) {
+/** Newest first; every event unless `limit` is given. Scrolls inside its panel. */
+export function ActivityFeed({ limit }: { limit?: number }) {
   const log = useActivity();
-  const events = log.slice(-limit).reverse();
+  const events = (limit ? log.slice(-limit) : [...log]).reverse();
 
   return (
     <ul className="feed">
-      {events.length === 0 && <li className="empty-feed">Nothing yet. Moves made while you're here show up in this list.</li>}
+      {events.length === 0 && <li className="empty-feed">Nothing yet.</li>}
       {events.map((event) => (
         <li key={event.id}>
           <EventDot event={event} />

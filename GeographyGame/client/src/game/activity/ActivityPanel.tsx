@@ -2,10 +2,10 @@ import { useActivity } from "../hooks/GameSessionContext";
 import { CollapseToggle } from "../primitives/CollapseToggle";
 import { ActivityFeed, EventDot } from "./ActivityFeed";
 
-type Props = { open: boolean; onToggle(): void; limit: number };
+type Props = { open: boolean; onToggle(): void };
 
 /** Collapsed: the latest event on one line. Expanded: the feed. Expands downward, so it collapses up. */
-export function ActivityPanel({ open, onToggle, limit }: Props) {
+export function ActivityPanel({ open, onToggle }: Props) {
   const log = useActivity();
   const last = log.at(-1);
 
@@ -31,7 +31,7 @@ export function ActivityPanel({ open, onToggle, limit }: Props) {
         )}
         <CollapseToggle open={open} direction="up" onToggle={onToggle} label="activity" size="sm" />
       </div>
-      {open && <ActivityFeed limit={limit} />}
+      {open && <ActivityFeed />}
     </div>
   );
 }

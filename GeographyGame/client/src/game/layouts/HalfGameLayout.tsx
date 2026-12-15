@@ -20,7 +20,7 @@ export function HalfGameLayout() {
 
   const feed = (
     <GlassPanel className="h-feed">
-      <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} limit={6} />
+      <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} />
     </GlassPanel>
   );
 
