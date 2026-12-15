@@ -247,7 +247,7 @@
 .gg .desk .d-right { grid-column: 3; grid-row: 1 / span 2; align-items: stretch; min-width: 0; }
 .gg .desk.left .d-right { grid-row: 1 / span 3; }
 .gg .desk .d-piles { padding: 16px 18px; display: grid; gap: 14px; justify-items: start; }
-.gg .desk .hand-row { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid rgba(143, 163, 189, .18); padding-top: 14px; width: 100%; }
+.gg .desk .hand-row { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid rgba(143, 163, 189, .18); padding-top: 14px; width: 100%; contain: inline-size; }
 /* contain: the one-line latest event must not widen the column; it takes the piles panel's width */
 .gg .desk .d-activity { max-height: 312px; min-height: 0; display: flex; contain: inline-size; }
 .gg .desk .d-dock { grid-column: 1 / -1; grid-row: 3; justify-self: center; align-self: end; max-width: 100%; min-width: 0; }
