@@ -19,7 +19,7 @@ All three share the same structure: a map underneath, with panels floating over 
 | `StatusDot` | inside `TurnStatus` | States: mine, won, waiting. |
 
 ### Standard icons
-The mockup mixes «/», ▾/▴, ▸/▾ and text buttons such as "Collapse ▾" and "All stops ▴". Replace them all with one chevron family (MUI `ChevronLeft`, `ChevronRight`, `ExpandMore`, `ExpandLess`), under one rule: **the chevron points the way the panel will move when clicked**.
+The mockup mixes «/», ▾/▴, ▸/▾ and text buttons such as "Collapse ▾" and "All stops ▴". Replace them all with one chevron family (a single inline SVG chevron, rotated to point left, right, up or down; no icon library), under one rule: **the chevron points the way the panel will move when clicked**.
 | Panel | Open shows | Collapsed shows |
 |---|---|---|
 | Route dock / tray (bottom) | down: collapse | up: expand |

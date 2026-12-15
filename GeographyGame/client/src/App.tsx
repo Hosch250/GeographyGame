@@ -1,5 +1,5 @@
 import { createBrowserRouter, Outlet, RouterProvider } from "react-router-dom";
-import GamePage from "./GamePage/GamePage";
+import GamePage from "./game/GamePage";
 import HomePage from "./HomePage/HomePage";
 import SiteHeader from "./SiteHeader/SiteHeader";
 import UserProvider from "./user/UserProvider";
@@ -16,11 +16,10 @@ function Layout() {
 const router = createBrowserRouter([
   {
     element: <Layout />,
-    children: [
-      { index: true, element: <HomePage /> },
-      { path: ":gameId", element: <GamePage /> },
-    ],
+    children: [{ index: true, element: <HomePage /> }],
   },
+  // The game screen is full-bleed with the brand on its own floating panels, so it has no site header.
+  { path: ":gameId", element: <GamePage /> },
 ]);
 
 export default function App() {

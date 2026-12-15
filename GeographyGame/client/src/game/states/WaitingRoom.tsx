@@ -1,0 +1,132 @@
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { useUser } from "../../user/userContext";
+import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
+import { MapPlaceholder } from "../map/MapPlaceholder";
+import { Avatar } from "../primitives/Avatar";
+import { Brand } from "../primitives/Brand";
+import { GlassPanel } from "../primitives/GlassPanel";
+
+/** Before the game starts: seats, join or leave, change your name, and (host only) start. */
+export function WaitingRoom() {
+  const game = useGame();
+  const { run, busy } = useGameSessionContext();
+  const { me: user, setName } = useUser();
+  const navigate = useNavigate();
+
+  const meIndex = game.players.findIndex((p) => p.isMe);
+  const inGame = meIndex !== -1;
+  const isHost = meIndex === 0;
+  const full = game.players.length >= game.maxPlayers;
+  const canStart = isHost && game.players.length >= game.minPlayers;
+
+  const [draftName, setDraftName] = useState(user?.name ?? "");
+  const [copied, setCopied] = useState(false);
+  const currentName = inGame ? game.players[meIndex].name : (user?.name ?? "");
+  const nameChanged = draftName.trim() !== currentName && draftName.trim() !== "";
+
+  const join = async () => {
+    const name = draftName.trim();
+    if (await run((api) => api.joinGame(game.id, name))) {
+      setName(name);
+    }
+  };
+
+  const rename = async () => {
+    const name = draftName.trim();
+    if (await run((api) => api.changeName(game.id, name))) {
+      setName(name);
+    }
+  };
+
+  const leave = async () => {
+    if (await run((api) => api.leaveGame(game.id))) {
+      navigate("/");
+    }
+  };
+
+  const copyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // clipboard blocked: the address bar still has the link
+    }
+  };
+
+  const seats = Array.from({ length: game.maxPlayers }, (_, i) => game.players[i]);
+
+  return (
+    <>
+      <MapPlaceholder />
+      <GlassPanel className="center-card">
+        <Brand />
+        <div>
+          <h2>Waiting for players</h2>
+          <p>
+            {game.players.length} of {game.maxPlayers} seats taken. The host starts the game once at least {game.minPlayers} players have
+            joined.
+          </p>
+        </div>
+
+        <ul className="seats">
+          {seats.map((player, i) =>
+            player ? (
+              <li key={i} className="seat">
+                <Avatar name={player.name} index={i} />
+                <span>
+                  {player.name}
+                  {player.isMe && " (you)"}
+                </span>
+                {i === 0 && <span className="tag">Host</span>}
+              </li>
+            ) : (
+              <li key={i} className="seat open">
+                Open seat
+              </li>
+            ),
+          )}
+        </ul>
+
+        <label className="row">
+          <input
+            className="field"
+            value={draftName}
+            maxLength={40}
+            placeholder="Your name"
+            aria-label="Your name"
+            onChange={(e) => setDraftName(e.target.value)}
+          />
+          {inGame && (
+            <button type="button" className="btn" disabled={busy || !nameChanged} onClick={rename}>
+              Rename
+            </button>
+          )}
+        </label>
+
+        <div className="row">
+          {!inGame && (
+            <button type="button" className="btn primary" disabled={busy || full || !user} onClick={join}>
+              {full ? "Game is full" : "Join game"}
+            </button>
+          )}
+          {isHost && (
+            <button type="button" className="btn primary" disabled={busy || !canStart} onClick={() => run((api) => api.startGame(game.id))}>
+              Start game
+            </button>
+          )}
+          {inGame && !isHost && <p>Waiting for the host to start…</p>}
+          <button type="button" className="btn" onClick={copyLink}>
+            {copied ? "Link copied" : "Copy invite link"}
+          </button>
+          {inGame && (
+            <button type="button" className="btn" disabled={busy} onClick={leave}>
+              Leave
+            </button>
+          )}
+        </div>
+      </GlassPanel>
+    </>
+  );
+}
