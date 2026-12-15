@@ -44,7 +44,7 @@ export function DesktopGameLayout() {
           <GlassPanel className="d-piles">
             <Piles width={78} />
             <div className="hand-row">
-              <HandTile width={96} />
+              <HandTile width={112} />
               <HandHint variant="full" />
             </div>
           </GlassPanel>

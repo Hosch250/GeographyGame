@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geo.Games tile redesign</title>
+<style>
+  :root {
+    --page: #eef1f6; --page-ink: #1b2a41; --page-muted: #5d6b80;
+    --bg: #0e1a2b; --surface: #15243a; --surface-2: #1d3150; --line: #2a3f5f; --text: #e8eef7; --muted: #8fa3bd;
+    --accent: #f5b13d; --ok: #34c18a; --bad: #e06464; --paper: #fbf6ea; --ink: #1d2433;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--page); color: var(--page-ink); }
+  button { font: inherit; cursor: pointer; }
+  .page { max-width: 1240px; margin: 0 auto; padding: 32px 32px 60px; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  h2 { margin: 40px 0 6px; font-size: 20px; }
+  p.lead, .note { color: var(--page-muted); line-height: 1.55; max-width: 900px; margin: 0 0 14px; }
+  .note b { color: var(--page-ink); }
+  ul.points { color: var(--page-muted); line-height: 1.6; margin: 6px 0 16px; padding-left: 20px; max-width: 900px; }
+  ul.points b { color: var(--page-ink); }
+  .stage { background: radial-gradient(900px 400px at 70% -20%, #1f3a5e 0%, transparent 60%), var(--bg); color: var(--text); border-radius: 16px; padding: 22px; box-shadow: 0 14px 40px rgba(20,35,60,.18); }
+  .row { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; }
+  .grp { display: flex; flex-direction: column; gap: 8px; }
+  .grp > .cap { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .grp > .tiles { display: flex; gap: 8px; align-items: flex-end; }
+  .vs { display: grid; grid-template-columns: 110px 1fr; gap: 14px 18px; align-items: center; }
+  .vs > .lbl { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+  /* ---------- Current tile (replica of game.css) ---------- */
+  .ot { --w: 78px; width: var(--w); height: calc(var(--w) * 1.3); background: var(--paper); color: var(--ink); border-radius: 9px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 0 rgba(0,0,0,.25); flex: none; }
+  .ot .b { background: var(--band, #8fa3bd); color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ot .c { flex: 1; display: grid; place-items: center; font-size: 22px; font-weight: 850; letter-spacing: .04em; }
+  .ot .n { font-size: 8.5px; text-align: center; color: #6b6555; padding: 0 4px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* ---------- New tile ---------- */
+  .nt { --w: 98px; --band: #8fa3bd; width: var(--w); height: calc(var(--w) * 1.34); flex: none; position: relative;
+    background: var(--paper); color: var(--ink); border-radius: calc(var(--w) * .1); overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 3px 0 rgba(0,0,0,.25), 0 8px 18px rgba(0,0,0,.25); }
+  .nt .nt-band { background: var(--band); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 4px;
+    font-size: calc(var(--w) * .085); font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: calc(var(--w) * .035) calc(var(--w) * .07); white-space: nowrap; }
+  .nt .nt-band span { overflow: hidden; text-overflow: ellipsis; }
+  .nt .nt-band b { background: rgba(0,0,0,.22); border-radius: 4px; padding: 0 4px; }
+  .nt .nt-map { height: calc(var(--w) * .5); display: grid; place-items: center; padding: calc(var(--w) * .04) calc(var(--w) * .08) 0; }
+  .nt .nt-map svg { width: 100%; height: 100%; overflow: visible; }
+  .nt .nt-name { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 calc(var(--w) * .06);
+    font-weight: 800; line-height: 1.08; letter-spacing: -.01em; font-size: calc(var(--w) * var(--fs, .14)); overflow-wrap: anywhere; }
+  .nt .nt-foot { display: flex; justify-content: center; align-items: center; padding: 0 calc(var(--w) * .07) calc(var(--w) * .06);
+    font-size: calc(var(--w) * .082); color: #6b6555; font-weight: 700; }
+  .nt.xs .nt-foot, .nt.xs .nt-band { display: none; }
+  .nt.xs .nt-map { height: calc(var(--w) * .62); padding-top: calc(var(--w) * .08); }
+  .nt.xs { border-top: 4px solid var(--band); }
+  /* transport links: cool paper, striped band, a symbol instead of a pin */
+  .nt.link { background: #e7eef7; }
+  .nt.link .nt-band { background: repeating-linear-gradient(135deg, #4f7cac 0 8px, #5f8cbc 8px 16px); }
+  .nt.link .nt-name { font-style: italic; }
+  .nt.glow-ok { box-shadow: 0 0 0 3px var(--ok), 0 8px 18px rgba(0,0,0,.25); }
+  .nt.best { outline: 3px dashed var(--accent); outline-offset: 3px; }
+  .nt.dim { opacity: .55; }
+
+  /* tile back */
+  .back { width: var(--w, 78px); height: calc(var(--w, 78px) * 1.34); border-radius: 9px; background: linear-gradient(160deg, #1f3a5e, #15243a); border: 1px solid var(--line);
+    display: grid; place-items: center; flex: none; box-shadow: 0 3px 0 rgba(0,0,0,.3); }
+  .back svg { width: 46%; }
+
+  /* ---------- Drawing demo ---------- */
+  .demo { display: grid; grid-template-columns: 440px minmax(0, 1fr); gap: 18px; align-items: start; }
+  .demo > .panel { min-width: 0; }
+  .panel { background: rgba(21,36,58,.85); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+  .piles { display: flex; gap: 10px; align-items: flex-end; }
+  .pile { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); }
+  .pile button { border: 0; padding: 0; background: none; border-radius: 10px; }
+  .pile button:hover .back, .pile button:hover .nt { box-shadow: 0 0 0 3px var(--accent); }
+  .hand { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); display: flex; gap: 14px; align-items: flex-start; }
+  .flip { perspective: 800px; }
+  .flip > * { animation: flipin .45s ease-out; transform-origin: 50% 50%; }
+  @keyframes flipin { from { transform: rotateY(90deg) scale(.9); opacity: .3; } to { transform: none; opacity: 1; } }
+  .empty-hand { width: 150px; height: 201px; border: 2px dashed rgba(143,163,189,.35); border-radius: 14px; display: grid; place-items: center; color: var(--muted); font-size: 13px; text-align: center; }
+  .info { flex: 1; min-width: 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+  .info .kicker { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .info h3 { margin: 2px 0 2px; font-size: 20px; color: var(--text); line-height: 1.15; }
+  .info .sub { margin-bottom: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0 10px; }
+  .chip { font-size: 11.5px; padding: 3px 8px; border-radius: 20px; background: rgba(143,163,189,.14); color: var(--muted); }
+  .chip.on { background: rgba(52,193,138,.18); color: #8ff0c6; font-weight: 700; }
+  .chip.on i { font-style: normal; background: var(--ok); color: var(--bg); border-radius: 10px; padding: 0 5px; margin-left: 4px; font-size: 10.5px; }
+  .fit { background: rgba(245,177,61,.12); border: 1px solid rgba(245,177,61,.4); color: #ffd99a; border-radius: 10px; padding: 8px 10px; font-size: 12.5px; }
+  .warn { background: rgba(224,100,100,.12); border: 1px solid rgba(224,100,100,.4); color: #f3b5b5; border-radius: 10px; padding: 8px 10px; font-size: 12.5px; margin-top: 8px; }
+  .route { display: flex; align-items: center; gap: 0; overflow-x: auto; padding: 10px 4px 4px; }
+  .route .stop { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .route .tag { font-size: 10.5px; font-weight: 800; height: 14px; letter-spacing: .03em; }
+  .route .tag.ok { color: var(--ok); } .route .tag.best { color: var(--accent); }
+  .link-mark { width: 14px; height: 4px; border-radius: 2px; flex: none; margin-top: -18px; }
+  .link-mark.ok { background: var(--ok); } .link-mark.bad { background: repeating-linear-gradient(90deg, var(--bad) 0 3px, transparent 3px 6px); }
+  .btns { display: flex; gap: 8px; margin-top: 14px; }
+  .btn { border: 0; background: var(--accent); color: var(--bg); font-weight: 800; border-radius: 9px; padding: 8px 14px; font-size: 13px; }
+  .btn.ghost { background: none; border: 1px solid var(--line); color: var(--muted); }
+  .route-cap { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .route-cap b { color: var(--text); font-size: 14px; }
+  .opt { display: flex; gap: 14px; align-items: center; font-size: 13px; color: var(--muted); margin-top: 12px; }
+  .opt label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  @media (max-width: 900px) { .demo { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Tiles you can tell apart</h1>
+  <p class="lead">Right now a tile is mostly a three-letter code with the name in 8px type, and every Europe, Africa, Asia, South America and Oceania tile shows a grey <b>Unknown</b> band, because the client's region map only covers North America. Unfamiliar codes such as SVK and SVN, or NER and NGA, look nearly identical. This page proposes a tile that leads with <b>where</b> the country is and <b>what it's called</b>, and a "just drawn" card that says what you took and where it fits in your route.</p>
+
+  <h2>1. The problem</h2>
+  <p class="note">Pairs players mix up, drawn as the game draws them today. The code is the biggest thing on the tile; the name is too small to read at a glance.</p>
+  <div class="stage"><div class="row" id="old-row"></div></div>
+
+  <h2>2. Proposed tile</h2>
+  <ul class="points">
+    <li><b>A locator map</b> of the deck's continent with a pin on the country. "The one in West Africa's far north" beats remembering NER vs NGA, and it teaches the map as you play.</li>
+    <li><b>The full name is the headline,</b> sized to fit up to two lines. The three-letter code is gone: it is the hardest part to tell apart, and the name and map say the same thing more clearly.</li>
+    <li><b>The band names the subregion</b> (Western Europe, Southern Europe, West Africa, Caribbean…) in its own colour, instead of "Unknown".</li>
+    <li><b>A border count</b> along the bottom: a quick sense of how easy the tile is to link.</li>
+    <li><b>Transport tiles look different:</b> cool blue paper, a striped band, an italic name, and dots on every country they connect instead of one pin.</li>
+  </ul>
+  <div class="stage">
+    <div class="vs" id="vs"></div>
+  </div>
+
+  <h2>3. Sizes</h2>
+  <p class="note">The game draws tiles at 98px (desktop route dock), 78px (piles), 72px (half-desktop tray) and 52px (compact piles and mobile). Below 60px the band and footer drop away, and the map and name carry the tile; the subregion colour moves to a top border.</p>
+  <div class="stage"><div class="row" id="sizes"></div></div>
+
+  <h2>4. Drawing from the deck</h2>
+  <p class="note">Click <b>Draw from deck</b>. The tile flips into your hand at full size, with its name, subregion and neighbours spelled out. Neighbours already in your route light up with their stop number, and those stops glow on the route below. Hover a discard pile to <b>peek</b> at its top tile the same way before you take it. The <b>best fit</b> line is optional (toggle below): it gives a real strategy hint, so it might be better as a setting, or left out.</p>
+  <div class="stage">
+    <div class="demo">
+      <div class="panel">
+        <div class="piles" id="piles"></div>
+        <div class="hand" id="hand"></div>
+        <div class="btns"><button class="btn" id="draw">Draw from deck</button><button class="btn ghost" id="reset">Put it back</button></div>
+        <div class="opt"><label><input type="checkbox" id="fit-toggle" checked> Show best fit</label></div>
+      </div>
+      <div class="panel">
+        <div class="route-cap"><b>Your route</b><span>Green links border each other · dashed red ones don't</span></div>
+        <div class="route" id="route"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>What it needs</h2>
+  <ul class="points">
+    <li><b>Per-tile data on the client:</b> a centroid (longitude, latitude) and subregion for every ISO code across the six decks, about 280 entries. That's a static file, like today's <code>regions.ts</code>; no backend change. The continent outlines can reuse <code>public/region-covers/</code> (they're rough placeholders today; real outlines would sharpen the maps).</li>
+    <li><b>Neighbour names</b> come from the tile's existing <code>bordersISOs</code> plus a name lookup built from the deck.</li>
+    <li>Pins here use rough centroids and outlines; small islands and micro-states (Monaco, Dominica) would get a larger pin with a ring so they stay visible.</li>
+  </ul>
+</div>
+
+<script>
+/* ---------- data (real borders from the decks; centroids are approximate) ---------- */
+const T = {
+  // Europe
+  SVK: ["Slovakia", "E", [19.5, 48.7], ["$DR", "AUT", "CZE", "HUN", "POL", "UKR"]],
+  SVN: ["Slovenia", "S", [14.9, 46.1], ["$MS", "AUT", "HRV", "HUN", "ITA"]],
+  AUT: ["Austria", "W", [14.5, 47.5], ["$DR", "$OE", "CHE", "CZE", "DEU", "HUN", "ITA", "LIE", "SVK", "SVN"]],
+  HUN: ["Hungary", "E", [19.4, 47.2], ["$DR", "$FL", "$OE", "AUT", "HRV", "ROU", "SRB", "SVK", "SVN", "UKR"]],
+  CZE: ["Czechia", "E", [15.4, 49.8], ["AUT", "DEU", "POL", "SVK"]],
+  POL: ["Poland", "E", [19.4, 52], ["$BS", "$FL", "BLR", "CZE", "DEU", "LTU", "RUS", "SVK", "UKR"]],
+  SRB: ["Serbia", "S", [20.9, 44], ["$DR", "BGR", "BIH", "HRV", "HUN", "MKD", "MNE", "ROU", "XKX"]],
+  MKD: ["North Macedonia", "S", [21.7, 41.6], ["ALB", "BGR", "GRC", "SRB", "XKX"]],
+  XKX: ["Kosovo", "S", [20.9, 42.6], ["ALB", "MKD", "MNE", "SRB"]],
+  MNE: ["Montenegro", "S", [19.3, 42.8], ["$MS", "ALB", "BIH", "HRV", "SRB", "XKX"]],
+  ITA: ["Italy", "S", [12.6, 42.8], ["$FL", "$MS", "AUT", "CHE", "FRA", "MLT", "SMR", "SVN", "VAT"]],
+  FRA: ["France", "W", [2.4, 46.6], ["$AO", "$EU", "$MS", "$NS", "$OE", "AND", "BEL", "CHE", "DEU", "ESP", "GBR", "ITA", "LUX", "MCO"]],
+  CHE: ["Switzerland", "W", [8.2, 46.8], ["AUT", "DEU", "FRA", "ITA", "LIE"]],
+  LIE: ["Liechtenstein", "W", [9.55, 47.15], ["AUT", "CHE"]],
+  GRC: ["Greece", "S", [22, 39.3], ["$FL", "$MS", "ALB", "BGR", "MKD", "TUR"]],
+  TUR: ["Turkey", "A", [28.8, 40.6], ["$BK", "$MS", "$OE", "BGR", "CYP", "GRC"]],
+  DEU: ["Germany", "W", [10.4, 51.1], ["$BS", "$DR", "$NS", "$OE", "AUT", "BEL", "CHE", "CZE", "DNK", "FRA", "LUX", "NLD", "POL"]], HRV: ["Croatia", "S", [15.6, 45.2], []], ROU: ["Romania", "E", [25, 45.9], []],
+  BGR: ["Bulgaria", "E", [25.3, 42.7], ["$BK", "$DR", "$OE", "GRC", "MKD", "ROU", "SRB", "TUR"]], UKR: ["Ukraine", "E", [31, 49], []], MDA: ["Moldova", "E", [28.5, 47.2], ["$DR", "ROU", "UKR"]],
+  ALB: ["Albania", "S", [20, 41.1], []], BIH: ["Bosnia and Herzegovina", "S", [17.8, 44.2], []],
+  $DR: ["Danube River", "L", null, ["AUT", "BGR", "DEU", "HRV", "HUN", "MDA", "ROU", "SRB", "SVK", "UKR"]],
+  // Africa
+  NER: ["Niger", "WA", [9, 17.6], ["$TH", "BEN", "BFA", "DZA", "LBY", "MLI", "NGA", "TCD"]],
+  NGA: ["Nigeria", "WA", [8, 9.6], ["$AO", "$FL", "$TH", "BEN", "CMR", "NER", "TCD"]],
+  GIN: ["Guinea", "WA", [-10.9, 10.4], ["$AO", "CIV", "GNB", "LBR", "MLI", "SEN", "SLE"]],
+  GNB: ["Guinea-Bissau", "WA", [-15, 12], ["$AO", "GIN", "SEN"]],
+  GNQ: ["Equatorial Guinea", "MA", [10.5, 1.6], ["$AO", "CMR", "GAB", "STP"]],
+  // North America
+  DMA: ["Dominica", "CB", [-61.4, 15.4], ["$AO", "$CS", "$IH", "GLP", "MTQ"]],
+  DOM: ["Dominican Republic", "CB", [-70.5, 18.8], ["$AO", "$CR", "$CS", "HTI", "PRI", "TCA"]],
+};
+const NAMES = { $DR: "Danube River", $MS: "Mediterranean Sea", $OE: "Orient Express", $FL: "Low-cost Flights", $BS: "Baltic Sea", $BK: "Black Sea", $EU: "Eurostar", $NS: "North Sea", $AO: "Atlantic Ocean",
+  BLR: "Belarus", LTU: "Lithuania", RUS: "Russia", MLT: "Malta", SMR: "San Marino", VAT: "Vatican City", AND: "Andorra", BEL: "Belgium", ESP: "Spain", GBR: "United Kingdom", LUX: "Luxembourg", MCO: "Monaco", CYP: "Cyprus", DNK: "Denmark", NLD: "Netherlands" };
+const nameOf = (iso) => T[iso]?.[0] ?? NAMES[iso] ?? iso;
+const SUB = {
+  W: ["Western Europe", "#4f7fd1"], E: ["Eastern Europe", "#8a6bd1"], S: ["Southern Europe", "#2f9e72"], A: ["Western Asia", "#d65a5a"], L: ["Transport link", "#4f7cac"],
+  WA: ["West Africa", "#c99a2e"], MA: ["Middle Africa", "#d0743a"], CB: ["Caribbean", "#2a9d8f"],
+};
+const CONT = { W: "EU", E: "EU", S: "EU", A: "EU", L: "EU", WA: "AF", MA: "AF", CB: "NA" };
+
+/* rough continent outlines (lon/lat), as in public/region-covers */
+const POLYS = {
+  EU: [[[-10,36],[-9,43],[-2,44],[-4,48],[2,51],[8,54],[9,57],[5,62],[15,69],[25,71],[40,67],[50,68],[60,68],[60,55],[50,47],[40,46],[37,45],[30,45],[28,41],[26,40],[23,36],[20,40],[18,40],[15,38],[16,41],[12,44],[8,44],[3,43],[-1,37],[-6,36]],
+      [[-5,50],[1,51],[2,53],[-1,55],[-2,57],[-5,58],[-6,56],[-3,54],[-5,52]], [[-10,52],[-6,52],[-6,55],[-8,55]], [[-24,64],[-14,64],[-14,66],[-22,66]]],
+  AF: [[[-17,15],[-17,21],[-10,30],[-6,36],[10,37],[11,33],[20,31],[31,31],[34,28],[38,18],[43,12],[51,11],[42,-1],[40,-15],[35,-24],[32,-29],[20,-35],[17,-29],[12,-17],[13,-5],[9,4],[-8,5],[-13,8]],
+      [[44,-25],[47,-25],[50,-15],[49,-12],[44,-17]]],
+  NA: [[[-168,65],[-160,70],[-140,70],[-120,70],[-95,72],[-80,72],[-75,62],[-62,58],[-56,52],[-60,47],[-66,44],[-70,42],[-74,40],[-76,35],[-81,31],[-80,25],[-82,27],[-84,30],[-89,30],[-94,29],[-97,26],[-97,22],[-92,19],[-88,21],[-87,16],[-83,15],[-83,10],[-79,9],[-77,8],[-80,7],[-85,10],[-88,13],[-92,15],[-96,16],[-105,20],[-110,24],[-112,29],[-115,30],[-117,33],[-121,35],[-124,40],[-124,47],[-130,55],[-140,60],[-150,61],[-158,57],[-165,60]],
+      [[-85,22],[-80,23],[-75,20],[-78,20]], [[-74,19.8],[-69,19.5],[-68.5,18.5],[-72,18]]],
+};
+const PROJ = {};
+for (const [c, polys] of Object.entries(POLYS)) {
+  const all = polys.flat(), k = Math.cos(all.reduce((s, p) => s + p[1], 0) / all.length * Math.PI / 180);
+  const pr = ([lo, la]) => [lo * k, -la];
+  const pts = polys.map((p) => p.map(pr)), xs = pts.flat().map((p) => p[0]), ys = pts.flat().map((p) => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), pad = Math.max(x1 - x0, y1 - y0) * .05;
+  PROJ[c] = { pr, size: Math.max(x1 - x0, y1 - y0), vb: `${x0 - pad} ${y0 - pad} ${x1 - x0 + 2 * pad} ${y1 - y0 + 2 * pad}`,
+    d: pts.map((p) => "M" + p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join("L") + "Z").join("") };
+}
+
+/* ---------- renderers ---------- */
+function locator(iso) {
+  const [, sub, ll, borders] = T[iso];
+  const P = PROJ[CONT[sub]], r = P.size * .05;
+  let marks;
+  if (!ll) { // transport: a dot on every country it links
+    marks = borders.filter((b) => T[b]?.[2]).map((b) => { const [x, y] = P.pr(T[b][2]); return `<circle cx="${x}" cy="${y}" r="${r * .55}" fill="#4f7cac"/>`; }).join("");
+  } else {
+    const [x, y] = P.pr(ll);
+    marks = `<circle cx="${x}" cy="${y}" r="${r * 2.1}" fill="none" stroke="#e05a3a" stroke-width="${r * .45}" opacity=".45"/><circle cx="${x}" cy="${y}" r="${r}" fill="#e05a3a" stroke="#fff" stroke-width="${r * .35}"/>`;
+  }
+  return `<svg viewBox="${P.vb}" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="${P.d}" fill="rgba(29,36,51,.16)" stroke="rgba(29,36,51,.35)" stroke-width="${P.size * .006}"/>${marks}</svg>`;
+}
+function newTile(iso, w = 98, { index, cls = "" } = {}) {
+  const [name, sub, , borders] = T[iso];
+  const [subName, color] = SUB[sub];
+  const len = name.length;
+  const fs = len > 16 ? .105 : len > 11 ? .12 : len > 8 ? .135 : .155;
+  const link = sub === "L";
+  const countries = borders.filter((b) => !b.startsWith("$")).length;
+  const xs = w < 60 ? "xs" : "";
+  return `<div class="nt ${link ? "link" : ""} ${xs} ${cls}" style="--w:${w}px;--band:${color};--fs:${w < 60 ? fs * 1.15 : fs}" title="${name}">
+    <div class="nt-band"><span>${subName}</span>${index != null ? `<b>${index + 1}</b>` : ""}</div>
+    <div class="nt-map">${locator(iso)}</div>
+    <div class="nt-name">${name}</div>
+    <div class="nt-foot"><span>${link ? `Links ${countries} countries` : `${borders.length} borders`}</span></div>
+  </div>`;
+}
+function oldTile(iso, w = 78) {
+  const [name, sub] = T[iso];
+  const band = sub === "CB" ? ["Caribbean", "#2a9d8f"] : ["Unknown", "#8fa3bd"];
+  return `<div class="ot" style="--w:${w}px;--band:${band[1]}"><div class="b">${band[0]}</div><div class="c">${iso.replace("$", "")}</div><div class="n">${name}</div></div>`;
+}
+const BACK = `<div class="back" style="--w:78px"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#8fa3bd" stroke-width="1.5" opacity=".6"/><path d="M20 4l4 16-4 16-4-16z" fill="#f5b13d"/><path d="M4 20l16-4 16 4-16 4z" fill="#8fa3bd" opacity=".55"/></svg></div>`;
+
+/* ---------- sections 1-3 ---------- */
+const PAIRS = [["SVK", "SVN"], ["NER", "NGA"], ["GIN", "GNB", "GNQ"], ["DMA", "DOM"], ["XKX", "MKD"]];
+document.getElementById("old-row").innerHTML = PAIRS.map((p) => `<div class="grp"><div class="tiles">${p.map((i) => oldTile(i)).join("")}</div></div>`).join("");
+document.getElementById("vs").innerHTML =
+  `<div class="lbl">Today</div><div class="row">${PAIRS.map((p) => `<div class="tiles" style="display:flex;gap:8px">${p.map((i) => oldTile(i, 98)).join("")}</div>`).join("")}</div>
+   <div class="lbl">Proposed</div><div class="row">${PAIRS.map((p) => `<div class="tiles" style="display:flex;gap:8px">${p.map((i) => newTile(i)).join("")}</div>`).join("")}</div>
+   <div class="lbl">Transport</div><div class="row">${newTile("$DR")}<span style="color:var(--muted);font-size:13px;max-width:420px;line-height:1.5">Links count as a border for every country they touch, but can't start or end a route. The dots show where they reach.</span></div>`;
+document.getElementById("sizes").innerHTML = [[98, "Route dock"], [78, "Piles"], [72, "Tray"], [52, "Compact"]]
+  .map(([w, c]) => `<div class="grp"><div class="cap">${w}px · ${c}</div><div class="tiles">${newTile("SVK", w)}${newTile("GNB", w)}${newTile("$DR", w)}</div></div>`).join("");
+
+/* ---------- section 4: drawing ---------- */
+const ROUTE = ["FRA", "CHE", "ITA", "CZE", "POL", "HUN", "SRB", "MNE", "GRC", "TUR"];
+const DECK = ["SVK", "XKX", "SVN", "LIE", "$DR", "MKD", "AUT"];
+const DISCARDS = ["DEU", "BGR", "MDA"];
+let drawn = null, deckPos = 0, peek = null, flipKey = 0;
+const borders = (a, b) => (T[a]?.[3] ?? []).includes(b) || (T[b]?.[3] ?? []).includes(a);
+
+function bestFit(iso) {
+  let best = null;
+  ROUTE.forEach((_, i) => {
+    const prev = ROUTE[i - 1], next = ROUTE[i + 1];
+    const now = (prev ? +borders(prev, ROUTE[i]) : 0) + (next ? +borders(ROUTE[i], next) : 0);
+    const after = (prev ? +borders(prev, iso) : 0) + (next ? +borders(iso, next) : 0);
+    const gain = after - now;
+    if (gain > 0 && (!best || gain > best.gain)) best = { i, gain, prev, next };
+  });
+  return best;
+}
+
+function render() {
+  const showing = peek ?? drawn;
+
+  const hand = document.getElementById("hand");
+  if (!showing) {
+    hand.innerHTML = `<div class="empty-hand">No tile<br>in hand</div><div class="info"><div class="kicker">Your turn</div><h3>Draw a tile</h3>Take the top of the deck, or a discard pile. Hover a discard to peek at it.</div>`;
+  } else {
+    const [name, sub, , bs] = T[showing];
+    const inRoute = new Map(ROUTE.map((r, i) => [r, i]));
+    const chips = bs.map((b) => inRoute.has(b) ? `<span class="chip on">${nameOf(b)}<i>stop ${inRoute.get(b) + 1}</i></span>` : `<span class="chip">${nameOf(b)}</span>`).join("");
+    const hits = bs.filter((b) => inRoute.has(b)).length;
+    const fit = bestFit(showing);
+    const showFit = document.getElementById("fit-toggle").checked;
+    hand.innerHTML = `<div class="${peek ? "" : "flip"}" data-k="${flipKey}">${newTile(showing, 150)}</div>
+      <div class="info"><div class="kicker">${peek ? `Peeking at Discard ${DISCARDS.indexOf(peek) + 1}` : "You drew from the deck"}</div>
+        <h3>${name}</h3><div class="sub">${SUB[sub][0]} · ${hits ? `borders ${hits} of your stops` : "borders none of your stops yet"}</div>
+        Borders<div class="chips">${chips}</div>
+        ${showFit && fit ? `<div class="fit">Best fit: <b>stop ${fit.i + 1}</b>, replacing ${nameOf(ROUTE[fit.i])}, links to ${[fit.prev, fit.next].filter((x) => x && borders(x, showing)).map(nameOf).join(" and ")}.</div>` : ""}
+        ${sub === "L" ? `<div class="warn">A transport link can't be your first or last stop.</div>` : ""}
+      </div>`;
+  }
+
+  const fit = showing && document.getElementById("fit-toggle").checked ? bestFit(showing) : null;
+  document.getElementById("route").innerHTML = ROUTE.map((iso, i) => {
+    const ok = showing && borders(iso, showing);
+    const isBest = fit && fit.i === i;
+    const link = i < ROUTE.length - 1 ? `<div class="link-mark ${borders(iso, ROUTE[i + 1]) ? "ok" : "bad"}"></div>` : "";
+    const tag = isBest ? `<span class="tag best">BEST FIT</span>` : ok ? `<span class="tag ok">BORDERS</span>` : `<span class="tag"></span>`;
+    return `<div class="stop">${tag}${newTile(iso, 72, { index: i, cls: (ok ? "glow-ok " : "") + (isBest ? "best " : "") + (showing && !ok && !isBest ? "dim" : "") })}</div>${link}`;
+  }).join("");
+}
+
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-act], #draw, #reset");
+  if (!t) return;
+  if (t.id === "draw" || t.dataset.act === "draw") { drawn = DECK[deckPos++ % DECK.length]; peek = null; flipKey++; render(); }
+  if (t.id === "reset") { drawn = null; render(); }
+});
+document.addEventListener("mouseover", (e) => { const p = e.target.closest("[data-peek]"); if (p && !drawn && peek !== p.dataset.peek) { peek = p.dataset.peek; render(); } });
+document.addEventListener("mouseout", (e) => { const p = e.target.closest("[data-peek]"); if (p && !p.contains(e.relatedTarget) && peek) { peek = null; render(); } });
+document.getElementById("fit-toggle").addEventListener("change", render);
+document.getElementById("piles").innerHTML =
+  `<div class="pile"><button data-act="draw" title="Draw from deck">${BACK}</button>Deck</div>` +
+  DISCARDS.map((iso, i) => `<div class="pile"><button data-peek="${iso}" data-act="noop">${newTile(iso, 62)}</button>Discard ${i + 1}</div>`).join("");
+render();
+</script>
+</body>
+</html>

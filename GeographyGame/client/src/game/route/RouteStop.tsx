@@ -1,33 +1,39 @@
 import type { CSSProperties } from "react";
 import type { Tile } from "../../api/types";
+import { placeInfo } from "../geo/geo";
+import { Locator } from "../geo/Locator";
+import { useGame } from "../hooks/GameSessionContext";
 import { useHoverIso } from "../hooks/useHoverIso";
-import { displayCode, regionOf } from "../regions";
 
 type Props = {
   tile: Tile | null;
   index: number;
   target: boolean;
-  /** The tile in hand, for the "⇄ XXX" swap hint. */
+  /** This stop borders the tile in hand. */
+  borders?: boolean;
+  /** The tile in hand, for the "⇄ name" swap hint. */
   hand: Tile | null;
   onClick?(): void;
 };
 
-/** One row of the itinerary list: number, code, name, region and the swap hint. */
-export function RouteStop({ tile, index, target, hand, onClick }: Props) {
+/** One row of the itinerary list: number, locator map, name, subregion and the swap hint. */
+export function RouteStop({ tile, index, target, borders, hand, onClick }: Props) {
+  const { tileSet } = useGame();
   const { highlighted, hoverProps } = useHoverIso(tile?.iso);
-  const region = tile ? regionOf(tile.iso) : undefined;
-  const className = ["stop", tile ? "" : "empty", target ? "target" : "", highlighted ? "hl" : ""].join(" ");
-  const style = { "--band": region?.color } as CSSProperties;
+  const info = tile ? placeInfo(tileSet, tile) : undefined;
+  const handName = hand ? placeInfo(tileSet, hand).name : "";
+  const className = ["stop", tile ? "" : "empty", target ? "target" : "", borders ? "borders" : "", highlighted ? "hl" : ""].join(" ");
+  const style = { "--band": info?.subregion.color } as CSSProperties;
 
   const content = (
     <>
       <div className="stop-n">{index + 1}</div>
-      <div className="stop-code">{tile ? displayCode(tile.iso) : "—"}</div>
+      <div className={`stop-map ${info?.transport ? "link" : ""}`}>{tile ? <Locator tile={tile} /> : "—"}</div>
       <div className="stop-meta">
-        <b>{tile ? tile.name : "Empty stop"}</b>
-        <span>{region ? region.name : " "}</span>
+        <b>{info ? info.name : "Empty stop"}</b>
+        <span>{info ? info.subregion.name : " "}</span>
       </div>
-      <div className="stop-swap">{target && hand ? `${tile ? "⇄" : "+"} ${displayCode(hand.iso)}` : ""}</div>
+      <div className="stop-swap">{target && hand ? `${tile ? "⇄" : "+"} ${handName}` : borders ? "Borders" : ""}</div>
     </>
   );
 

@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { useGameActions } from "../hooks/useGameActions";
+import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
 import { BorderLink } from "../pieces/BorderLink";
 import { Tile } from "../pieces/Tile";
@@ -19,11 +20,15 @@ export function Route(props: Props) {
   const turn = useTurn();
   const { swap } = useGameActions();
   const { route, hand } = turn;
+  const { peek } = usePeek();
+  // the tile you hold, or the discard top you are previewing: stops it borders light up
+  const focus = hand ?? peek?.tile ?? null;
 
   const items = route.map((tile, i) => {
     const target = turn.canPlaceAt(i);
     const onClick = target ? () => swap(i) : undefined;
     const prev = i > 0 ? route[i - 1] : null;
+    const borders = !!(focus && tile && focus.bordersISOs.includes(tile.iso));
 
     let link = null;
     let item;
@@ -35,7 +40,7 @@ export function Route(props: Props) {
             tile={tile}
             width={props.tileWidth}
             index={i}
-            states={[target && "target"]}
+            states={[target && "target", borders && "borders"]}
             label={`Stop ${i + 1}`}
             title={tile ? `${i + 1}. ${tile.name}` : `Stop ${i + 1} (empty)`}
             onClick={onClick}
@@ -44,11 +49,11 @@ export function Route(props: Props) {
         break;
       case "strip":
         link = i > 0 && <BorderLink a={prev} b={tile} orientation="strip" />;
-        item = <TilePill tile={tile} index={i} target={target} onClick={onClick} />;
+        item = <TilePill tile={tile} index={i} target={target} borders={borders} onClick={onClick} />;
         break;
       case "list":
         link = i > 0 && <BorderLink a={prev} b={tile} orientation="v" compact={props.compact} />;
-        item = <RouteStop tile={tile} index={i} target={target} hand={hand} onClick={onClick} />;
+        item = <RouteStop tile={tile} index={i} target={target} borders={borders} hand={hand} onClick={onClick} />;
         break;
     }
 

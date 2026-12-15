@@ -1,6 +1,7 @@
 import type { DiscardTo, PileSource } from "../../api/types";
 import { useGame } from "../hooks/GameSessionContext";
 import { useGameActions } from "../hooks/useGameActions";
+import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
 import { Tile } from "./Tile";
 
@@ -19,6 +20,7 @@ export function Pile({ source, width, short }: Props) {
   const game = useGame();
   const turn = useTurn();
   const { draw, discard } = useGameActions();
+  const { setPeek } = usePeek();
 
   if (source === "Deck") {
     const enabled = turn.canDraw;
@@ -47,8 +49,18 @@ export function Pile({ source, width, short }: Props) {
   const onClick = canTake ? () => draw(source) : canDrop ? () => discard(source as DiscardTo) : undefined;
   const title = canTake ? `Take ${top!.name} from ${name}` : canDrop ? `Discard ${turn.hand!.name} to ${name}` : name;
 
+  // hovering or focusing a discard previews its top tile in the hand details and on the route
+  const peekProps = top
+    ? {
+        onMouseEnter: () => setPeek({ tile: top, pile: index }),
+        onMouseLeave: () => setPeek(null),
+        onFocus: () => setPeek({ tile: top, pile: index }),
+        onBlur: () => setPeek(null),
+      }
+    : {};
+
   return (
-    <div className="pile-wrap">
+    <div className="pile-wrap" {...peekProps}>
       {top ? (
         <Tile tile={top} width={width} states={[enabled && "can", pile.length > 1 && "stacked"]} title={title} onClick={onClick} />
       ) : (

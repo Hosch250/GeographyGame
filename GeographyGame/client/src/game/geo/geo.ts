@@ -1,0 +1,112 @@
+import type { Tile } from "../../api/types";
+import { DECK_GEO, LINK_SUBREGION, type DeckGeo, type LonLat, type Subregion } from "./deckGeo";
+
+/** Transport tiles ("$" codes) link countries but cannot start or end a winning route. */
+export const isTransport = (iso: string) => iso.startsWith("$");
+
+const UNKNOWN_SUBREGION: Subregion = { name: "", color: "#8fa3bd" };
+
+/** Name, subregion and kind of a place in a deck. Falls back to the tile's own name when the deck has no entry. */
+export function placeInfo(tileSet: number, tile: Tile) {
+  const geo = DECK_GEO[tileSet];
+  const place = geo?.places[tile.iso];
+  const transport = isTransport(tile.iso);
+  const subregion = transport ? LINK_SUBREGION : ((place && geo.subregions[place[1]]) ?? UNKNOWN_SUBREGION);
+  // transport links count the countries they reach; places count every border, links included
+  const borders = transport ? tile.bordersISOs.filter((iso) => !isTransport(iso)).length : tile.bordersISOs.length;
+  return { name: place?.[0] ?? tile.name, subregion, transport, borders };
+}
+
+/** A place's name in a deck, for neighbour lists (bordersISOs only carry codes). */
+export const placeName = (tileSet: number, iso: string) => DECK_GEO[tileSet]?.places[iso]?.[0] ?? iso;
+
+/* ---------- locator maps ---------- */
+
+type Projection = {
+  project(p: LonLat): [number, number];
+  path: string;
+  /** Full view: the outline plus every place, padded. */
+  view: Box;
+  /** Size of the full view, for stroke and pin scaling. */
+  size: number;
+};
+type Box = { x: number; y: number; w: number; h: number };
+
+const projections = new Map<number, Projection | null>();
+
+/** Equirectangular, with longitude scaled by the cosine of the outline's mean latitude so shapes aren't stretched. */
+function projectionFor(tileSet: number): Projection | null {
+  if (projections.has(tileSet)) {
+    return projections.get(tileSet)!;
+  }
+  const geo: DeckGeo | undefined = DECK_GEO[tileSet];
+  if (!geo) {
+    projections.set(tileSet, null);
+    return null;
+  }
+
+  const wrap = (lon: number) => (geo.wrapBelow != null && lon < geo.wrapBelow ? lon + 360 : lon);
+  const all = geo.outline.flat();
+  const k = Math.cos(((all.reduce((s, p) => s + p[1], 0) / all.length) * Math.PI) / 180);
+  const project = ([lon, lat]: LonLat): [number, number] => [wrap(lon) * k, -lat];
+
+  const shapes = geo.outline.map((ring) => ring.map(project));
+  const points = [
+    ...shapes.flat(),
+    ...Object.values(geo.places).flatMap((p) => (p[2] != null && p[3] != null ? [project([p[2], p[3]])] : [])),
+  ];
+  const xs = points.map((p) => p[0]);
+  const ys = points.map((p) => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const pad = Math.max(x1 - x0, y1 - y0) * 0.05;
+  const view = { x: x0 - pad, y: y0 - pad, w: x1 - x0 + 2 * pad, h: y1 - y0 + 2 * pad };
+
+  const path = shapes.map((ring) => "M" + ring.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join("L") + "Z").join("");
+  const projection = { project, path, view, size: Math.max(view.w, view.h) };
+  projections.set(tileSet, projection);
+  return projection;
+}
+
+export type LocatorShape = {
+  viewBox: string;
+  path: string;
+  stroke: number;
+  /** The place itself (one pin), or every place a transport link reaches (dots). */
+  pins: { x: number; y: number; r: number }[];
+  dots: { x: number; y: number; r: number }[];
+};
+
+/** Everything needed to draw a tile's locator map, or null when the deck has no map data. */
+export function locatorFor(tileSet: number, tile: Tile): LocatorShape | null {
+  const projection = projectionFor(tileSet);
+  const geo = DECK_GEO[tileSet];
+  if (!projection || !geo) {
+    return null;
+  }
+
+  const place = geo.places[tile.iso];
+  const frame = place && geo.subregions[place[1]]?.frame;
+  let view = projection.view;
+  if (frame) {
+    const [a, b] = [projection.project([frame[0], frame[3]]), projection.project([frame[2], frame[1]])];
+    view = { x: a[0], y: a[1], w: b[0] - a[0], h: b[1] - a[1] };
+  }
+  const size = Math.max(view.w, view.h);
+  const r = size * 0.05;
+
+  const pointOf = (iso: string) => {
+    const p = geo.places[iso];
+    return p && p[2] != null && p[3] != null ? projection.project([p[2], p[3]]) : null;
+  };
+
+  const own = isTransport(tile.iso) ? null : pointOf(tile.iso);
+  const pins = own ? [{ x: own[0], y: own[1], r }] : [];
+  const dots = isTransport(tile.iso)
+    ? tile.bordersISOs.flatMap((iso) => {
+        const p = pointOf(iso);
+        return p ? [{ x: p[0], y: p[1], r: r * 0.6 }] : [];
+      })
+    : [];
+
+  return { viewBox: `${view.x} ${view.y} ${view.w} ${view.h}`, path: projection.path, stroke: size * 0.007, pins, dots };
+}

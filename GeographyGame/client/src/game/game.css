@@ -52,13 +52,27 @@
 .gg button.tile { cursor: default; }
 .gg .t-band { background: var(--band); color: #fff; font-size: .52em; font-weight: 750; letter-spacing: .07em; text-transform: uppercase; padding: .5em .75em; display: flex; justify-content: space-between; gap: .4em; white-space: nowrap; }
 .gg .t-band span { overflow: hidden; text-overflow: ellipsis; }
-.gg .t-code { flex: 1; display: grid; place-items: center; font-size: 1.85em; font-weight: 850; letter-spacing: .04em; position: relative; }
-.gg .t-code::before { content: ""; position: absolute; width: 2.2em; height: 2.2em; border-radius: 50%; border: .07em dashed var(--band); opacity: .55; transform: rotate(-12deg); }
-.gg .t-name { font-size: .72em; text-align: center; padding: 0 .45em .85em; color: #4a5568; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+.gg .t-map { height: 3.9em; padding: .3em .55em 0; display: grid; place-items: center; }
+.gg .t-map .locator { width: 100%; height: 100%; }
+.gg .t-name { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 .35em; font-size: var(--name, 1em); font-weight: 800; line-height: 1.08; letter-spacing: -.01em; overflow-wrap: anywhere; overflow: hidden; }
+.gg .t-foot { font-size: .55em; font-weight: 700; color: #6b6555; text-align: center; padding: 0 .4em .9em; white-space: nowrap; }
 .gg .tile.sm .t-band span { display: none; }
 .gg .tile.sm .t-band { justify-content: center; font-size: .75em; padding: .25em; }
-.gg .tile.sm .t-name { font-size: .8em; padding-bottom: .5em; }
-.gg .tile.xs .t-name { display: none; }
+.gg .tile.sm .t-foot { display: none; }
+.gg .tile.sm .t-name { padding-bottom: .35em; }
+.gg .tile.xs { border-top: .35em solid var(--band); }
+.gg .tile.xs .t-band { display: none; }
+.gg .tile.xs .t-map { height: 5em; padding-top: .45em; }
+/* transport links: cool paper, striped band, italic name; their map marks every place they link */
+.gg .tile.link { background: #e7eef7; }
+.gg .tile.link .t-band { background: repeating-linear-gradient(135deg, #4f7cac 0 .7em, #5f8cbc .7em 1.4em); }
+.gg .tile.link .t-name { font-style: italic; }
+/* locator maps */
+.gg .locator { display: block; overflow: hidden; }
+.gg .loc-land { fill: rgba(29, 36, 51, .16); stroke: rgba(29, 36, 51, .35); }
+.gg .loc-ring { fill: none; stroke: #e05a3a; opacity: .45; }
+.gg .loc-pin { fill: #e05a3a; stroke: #fff; }
+.gg .loc-dot { fill: #4f7cac; }
 .gg .tile.back { background: radial-gradient(circle at 50% 40%, #27466b, #142640); color: #cfe0f5; border: .12em solid #31527a; align-items: center; justify-content: center; }
 .gg .tile.back::after { content: ""; position: absolute; inset: .35em; border: .06em solid rgba(207, 224, 245, .25); border-radius: .35em; }
 .gg .back-art svg { width: 2.6em; height: 2.6em; display: block; }
@@ -71,8 +85,12 @@
 .gg .tile.target:hover { transform: translateY(-6px); outline: 3px solid var(--accent); outline-offset: 3px; }
 .gg .tile.hl { transform: translateY(-6px); box-shadow: 0 0 0 3px var(--accent), 0 10px 20px rgba(0, 0, 0, .35); }
 .gg .tile.in-hand { animation: gg-float 2.4s ease-in-out infinite; box-shadow: 0 0 0 3px var(--accent), 0 14px 30px rgba(0, 0, 0, .45); }
+.gg .tile.borders { box-shadow: 0 0 0 3px var(--ok), 0 6px 14px rgba(0, 0, 0, .25); }
+.gg .tile.peek { opacity: .92; outline: 2px dashed var(--accent); outline-offset: 3px; }
+.gg .hand-flip { animation: gg-flip .45s ease-out; }
+@keyframes gg-flip { from { transform: perspective(600px) rotateY(90deg) scale(.9); opacity: .3; } }
 @keyframes gg-float { 50% { transform: translateY(-5px) rotate(-1.5deg); } }
-@media (prefers-reduced-motion: reduce) { .gg .tile.in-hand, .gg .av.turn::after { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .gg .tile.in-hand, .gg .av.turn::after, .gg .hand-flip { animation: none; } }
 
 /* padding keeps the highlight rings and stacked-pile shadows of neighbouring piles apart */
 .gg .pile-wrap { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 4px; }
@@ -84,6 +102,9 @@
 /* small cards in collapsed strips */
 .gg .pill { --band: #888; flex: none; display: flex; flex-direction: column; align-items: center; gap: 1px; width: 54px; padding: 6px 0 5px; border-radius: 10px; background: var(--paper); color: var(--ink); border: 0; border-top: 4px solid var(--band); }
 .gg .pill b { font-size: 14px; font-weight: 850; letter-spacing: .03em; }
+.gg .pill .pill-map { width: 42px; height: 26px; }
+.gg .pill.link { background: #e7eef7; }
+.gg .pill.borders { box-shadow: 0 0 0 2px var(--ok); }
 .gg .pill span { font-size: 9.5px; color: #6b7a8f; font-weight: 700; }
 .gg .pill.empty { background: transparent; border: 2px dashed rgba(143, 163, 189, .35); color: var(--muted); }
 .gg .pill.empty span { color: var(--muted); }
@@ -114,23 +135,29 @@
 .gg .vstrip .strip { flex-direction: column; padding: 0; overflow: visible; }
 .gg .vstrip .pill { width: 52px; padding: 5px 0 4px; }
 .gg .vstrip .pill b { font-size: 13px; }
+.gg .vstrip .pill .pill-map { width: 40px; height: 24px; }
 .gg .route-list { display: flex; flex-direction: column; }
 .gg .stop { --band: #888; display: flex; align-items: center; gap: 12px; padding: 8px 12px 8px 8px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); position: relative; transition: background .15s, border-color .15s; color: var(--text); text-align: left; width: 100%; }
 .gg .stop::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 3px; background: var(--band); }
 .gg .stop-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--surface-2); color: var(--muted); font-size: 12px; font-weight: 700; display: grid; place-items: center; margin-left: 6px; }
-.gg .stop-code { flex: none; width: 52px; height: 40px; border-radius: 8px; background: var(--paper); color: var(--ink); font-weight: 850; display: grid; place-items: center; font-size: 15px; letter-spacing: .04em; }
-.gg .stop.empty .stop-code { background: transparent; border: 2px dashed rgba(143, 163, 189, .35); color: var(--muted); }
+.gg .stop-map { flex: none; width: 52px; height: 40px; border-radius: 8px; background: var(--paper); color: var(--muted); display: grid; place-items: center; padding: 3px 4px; }
+.gg .stop-map.link { background: #e7eef7; }
+.gg .stop-map .locator { width: 100%; height: 100%; }
+.gg .stop.empty .stop-map { background: transparent; border: 2px dashed rgba(143, 163, 189, .35); }
+.gg .stop.borders, .gg .stop.target.borders { border-color: var(--ok); border-style: solid; }
+.gg .stop.borders .stop-swap { opacity: 1; color: var(--ok); }
+.gg .stop.borders.target .stop-swap { color: var(--accent); }
 .gg .stop-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .gg .stop-meta b { font-size: 14px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.gg .stop-meta span { font-size: 11px; color: var(--band); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
-.gg .stop-swap { font-size: 11px; font-weight: 700; color: var(--accent); white-space: nowrap; opacity: 0; transition: opacity .15s; }
+.gg .stop-meta span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11px; color: var(--band); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.gg .stop-swap { max-width: 38%; overflow: hidden; text-overflow: ellipsis; flex: none; font-size: 11px; font-weight: 700; color: var(--accent); white-space: nowrap; opacity: 0; transition: opacity .15s; }
 .gg .stop.target { cursor: pointer; border-style: dashed; border-color: rgba(255, 181, 71, .45); }
 .gg .stop.target .stop-swap { opacity: .7; }
 .gg .stop.target:hover { background: var(--surface-2); border-color: var(--accent); border-style: solid; }
 .gg .stop.target:hover .stop-swap { opacity: 1; }
 .gg .stop.hl { background: var(--surface-2); border-color: var(--accent); }
 .gg .route-list.compact .stop { padding: 6px 10px 6px 6px; }
-.gg .route-list.compact .stop-code { width: 46px; height: 34px; font-size: 13px; }
+.gg .route-list.compact .stop-map { width: 46px; height: 34px; }
 
 /* ---------- players ---------- */
 .gg .pcards { display: grid; gap: 8px; width: 220px; }
@@ -166,8 +193,17 @@
 .gg .fp-txt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 
 /* ---------- hand ---------- */
-.gg .hand-hint { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.45; max-width: 180px; }
-.gg .hand-hint b { color: var(--text); }
+.gg .hand-details { flex: 1; min-width: 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
+.gg .hd-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.gg .hand-details h3 { margin: 2px 0 1px; font-size: 18px; color: var(--text); line-height: 1.15; }
+.gg .hd-sub { font-size: 12px; margin-bottom: 6px; }
+.gg .hd-chips { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; max-height: 96px; overflow-y: auto; scrollbar-width: thin; }
+.gg .hd-chips li { font-size: 11px; padding: 2px 7px; border-radius: 20px; background: rgba(143, 163, 189, .14); }
+.gg .hd-chips li.on { background: rgba(52, 193, 138, .18); color: #8ff0c6; font-weight: 700; }
+.gg .hd-chips li i { font-style: normal; background: var(--ok); color: var(--bg); border-radius: 10px; padding: 0 5px; margin-left: 4px; font-size: 10px; }
+.gg .hd-warn { font-size: 11.5px; color: #f3b5b5; margin-bottom: 6px; }
+.gg .hd-next { margin: 0; color: var(--text); font-size: 12.5px; font-weight: 600; }
+.gg .hd-tip { margin: 4px 0 0; font-size: 12px; }
 .gg .hand-col { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
 .gg .hint { font-size: 11.5px; color: var(--muted); line-height: 1.35; min-width: 0; }
 .gg .hint b { color: var(--text); display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -194,7 +230,7 @@
 .gg .rcol-head { display: flex; justify-content: space-between; align-items: center; padding: 0 4px; }
 .gg .rcol .route-list { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; }
 .gg .rcol .stop { background: rgba(14, 26, 43, .85); padding: 6px 10px 6px 6px; }
-.gg .rcol .stop-code { width: 48px; height: 36px; font-size: 14px; }
+.gg .rcol .stop-map { width: 48px; height: 36px; }
 .gg .rcol .link.v { height: 16px; }
 .gg .rcol-players { padding: 2px 4px 10px; border-bottom: 1px solid rgba(143, 163, 189, .18); }
 .gg .rcol.slim { width: 76px; align-items: center; padding: 12px 10px; gap: 12px; overflow-y: auto; scrollbar-width: none; }
@@ -210,7 +246,7 @@
 .gg .desk .d-right { grid-column: 3; grid-row: 1 / span 2; align-items: stretch; min-width: 0; }
 .gg .desk.left .d-right { grid-row: 1 / span 3; }
 .gg .desk .d-piles { padding: 16px 18px; display: grid; gap: 14px; justify-items: start; }
-.gg .desk .hand-row { display: flex; gap: 16px; align-items: center; border-top: 1px solid rgba(143, 163, 189, .18); padding-top: 14px; width: 100%; }
+.gg .desk .hand-row { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid rgba(143, 163, 189, .18); padding-top: 14px; width: 100%; }
 /* contain: the one-line latest event must not widen the column; it takes the piles panel's width */
 .gg .desk .d-activity { max-height: 312px; min-height: 0; display: flex; contain: inline-size; }
 .gg .desk .d-dock { grid-column: 1 / -1; grid-row: 3; justify-self: center; align-self: end; max-width: 100%; min-width: 0; }

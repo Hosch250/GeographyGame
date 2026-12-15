@@ -1,4 +1,4 @@
-import { displayCode } from "../regions";
+import { placeInfo } from "../geo/geo";
 import { useGame } from "./GameSessionContext";
 import { useTurn } from "./useTurn";
 
@@ -34,15 +34,15 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
     };
   }
 
-  const code = displayCode(hand.iso);
+  const name = placeInfo(game.tileSet, hand).name;
   if (turn.seeding) {
-    return { text: short ? `Place ${code} in an empty stop` : `Place ${hand.name} in an empty stop on your route.`, state: "mine" };
+    return { text: short ? `Place ${name} in an empty stop` : `Place ${name} in an empty stop on your route.`, state: "mine" };
   }
 
   const pile = turn.firstEmptyPile === -1 ? "any pile" : `Discard ${turn.firstEmptyPile + 1}`;
   if (turn.mustDiscard) {
-    return { text: short ? `Discard ${code} to end turn` : `Discard ${hand.name} onto ${pile} to end your turn.`, state: "mine" };
+    return { text: short ? `Discard ${name} to end turn` : `Discard ${name} onto ${pile} to end your turn.`, state: "mine" };
   }
 
-  return { text: short ? `Place ${code} or discard it` : `Swap ${hand.name} into a stop on your route, or discard it.`, state: "mine" };
+  return { text: short ? `Place ${name} or discard it` : `Swap ${name} into a stop on your route, or discard it.`, state: "mine" };
 }

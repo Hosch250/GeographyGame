@@ -25,6 +25,8 @@ public class ActivityTests
             [ActivityType.Created, ActivityType.Joined, ActivityType.Joined, ActivityType.Renamed, ActivityType.Started],
             Types(driver.Game));
         Assert.Equal(TileSet.NorthAmerica, driver.Game.Activity[0].Region);
+        Assert.Equal(TileSet.NorthAmerica, driver.Game.TileSet);
+        Assert.Equal(TileSet.NorthAmerica, driver.Replay().TileSet);
 
         var rename = driver.Game.Activity[3];
         Assert.Equal(driver.PlayerIds[1], rename.PlayerId);

@@ -24,13 +24,14 @@ public record NetworkPlayer(string Name, bool IsMe);
 /// </summary>
 public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Player, string? Name, int? Pile, Tile? Tile, Tile? SwappedOut, int? Stop, string? PreviousName, TileSet? Region);
 
-public record NetworkGame(string Id, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity)
+public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity)
 {
     /// <summary>Only the latest entries are sent; the feed shows fewer than this.</summary>
     public const int MaxActivity = 100;
 
     public NetworkGame(Game game, Guid me) : this(
         game.Id.ToTinyUuid(),
+        game.TileSet,
         Game.MinPlayers,
         Game.MaxPlayers,
         GetGameState(game),

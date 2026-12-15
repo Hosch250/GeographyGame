@@ -34,6 +34,8 @@ export type PlayerHand = {
 
 export type Game = {
   id: string;
+  /** The deck: 0 North America, 1 South America, 2 Europe, 3 Africa, 4 Asia, 5 Oceania. */
+  tileSet: number;
   maxPlayers: number;
   minPlayers: number;
   gameState: number;

@@ -57,6 +57,9 @@ public class Game(Guid id)
     private bool isCreated;
 
     public Guid Id => id;
+
+    /// <summary>The deck the game was created with.</summary>
+    public TileSet TileSet { get; private set; }
     public bool IsStarted { get; private set; }
 
     internal List<Tile> Deck { get; private set; } = [];
@@ -158,6 +161,7 @@ public class Game(Guid id)
         }
 
         isCreated = true;
+        TileSet = ev.TileSet;
         Deck.AddRange(ev.Deck);
     }
 

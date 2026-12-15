@@ -1,0 +1,242 @@
+/**
+ * Static map data for the tile locators, one entry per backend TileSet. The API's Tile has no location or region,
+ * and the same code can sit in two decks (Russia, Turkey, Indonesia, Timor-Leste, Trinidad and Tobago), so places
+ * are looked up per deck.
+ *
+ * Outlines and centre points are rough (a few lon/lat points per landmass): enough to show where a place is on its
+ * continent, not a real map. Transport tiles ("$" codes) have no point; their locator marks the places they link.
+ */
+
+export type LonLat = [number, number];
+
+/** [name, subregion key, longitude, latitude]; transport links have no point. */
+export type Place = [name: string, subregion: string, lon?: number, lat?: number];
+
+export type Subregion = {
+  name: string;
+  color: string;
+  /** Zooms the locator to [west, south, east, north] for crowded subregions (the Caribbean). */
+  frame?: [number, number, number, number];
+};
+
+export type DeckGeo = {
+  outline: LonLat[][];
+  subregions: Record<string, Subregion>;
+  places: Record<string, Place>;
+  /** Longitudes below this are moved east by 360°, so Pacific islands sit east of Australia instead of off the far west. */
+  wrapBelow?: number;
+};
+
+export const LINK_SUBREGION: Subregion = { name: "Transport link", color: "#4f7cac" };
+
+const NORTH_AMERICA: DeckGeo = {
+  outline: [
+    [[-168, 65], [-160, 70], [-140, 70], [-120, 70], [-95, 72], [-80, 72], [-75, 62], [-62, 58], [-56, 52], [-60, 47], [-66, 44], [-70, 42], [-74, 40], [-76, 35], [-81, 31], [-80, 25.3], [-81.5, 25.5], [-82.7, 28], [-84, 30], [-89, 30.2], [-94, 29.5], [-97, 26], [-97.5, 22], [-95.5, 18.8], [-91.5, 18.5], [-90.4, 21.2], [-87, 21.5], [-87.6, 18.3], [-88.3, 15.9], [-84, 15.8], [-83.3, 12], [-83.6, 10.8], [-81.5, 9], [-79, 9.5], [-77.4, 8.6], [-78.5, 7.5], [-80.5, 7.3], [-85.5, 9.8], [-87.5, 13], [-91.5, 14], [-94.5, 16.2], [-97, 15.8], [-105, 20], [-110, 24], [-112, 29], [-115, 30], [-117, 33], [-121, 35], [-124, 40], [-124, 47], [-130, 55], [-140, 60], [-150, 61], [-158, 57], [-165, 60]],
+    [[-55, 60], [-43, 60], [-35, 66], [-20, 70], [-18, 77], [-30, 83], [-55, 82], [-70, 78], [-60, 70]],
+    [[-84.9, 21.9], [-82, 23.1], [-77.3, 22.3], [-74.2, 20.3], [-77.7, 19.9], [-80.5, 22]],
+    [[-74.4, 19.9], [-71.7, 19.8], [-68.4, 18.6], [-70, 18.2], [-71.4, 17.7], [-74.4, 18.4]],
+    [[-78.4, 18.5], [-76.2, 18.4], [-76.3, 17.9], [-78.3, 18.2]],
+    [[-67.2, 18.5], [-65.6, 18.4], [-65.7, 18], [-67.2, 18]],
+    [[-77.5, 8.6], [-75.5, 10.5], [-72, 12.2], [-68.5, 11.2], [-64.5, 10.6], [-61.6, 10.2], [-60.5, 8.5], [-62, 6], [-75, 6]],
+  ],
+  subregions: {
+    north: { name: "Northern America", color: "#4f7fd1" },
+    central: { name: "Central America", color: "#e9a03b" },
+    caribbean: { name: "Caribbean", color: "#2a9d8f", frame: [-88.5, 8.5, -58.5, 27.5] },
+  },
+  places: {
+    $AO: ["Atlantic Ocean", "link"], $PO: ["Pacific Ocean", "link"], $CS: ["Caribbean Sea", "link"], $GM: ["Gulf of Mexico", "link"],
+    $PH: ["Pan-American Highway", "link"], $RR: ["Transcontinental Railroad", "link"], $IH: ["Island Hopper Flights", "link"],
+    $SL: ["St. Lawrence Seaway", "link"], $CR: ["Caribbean Cruise", "link"],
+    AIA: ["Anguilla", "caribbean", -63.05, 18.22], ATG: ["Antigua and Barbuda", "caribbean", -61.8, 17.1], ABW: ["Aruba", "caribbean", -70, 12.5],
+    BHS: ["Bahamas", "caribbean", -77.4, 24.3], BRB: ["Barbados", "caribbean", -59.5, 13.2], BLZ: ["Belize", "central", -88.6, 17.2],
+    BMU: ["Bermuda", "north", -64.75, 32.3], "BQ-BO": ["Bonaire", "caribbean", -68.25, 12.2], VGB: ["British Virgin Islands", "caribbean", -64.6, 18.45],
+    CAN: ["Canada", "north", -106, 58], CYM: ["Cayman Islands", "caribbean", -81.2, 19.3], CRI: ["Costa Rica", "central", -84, 9.9],
+    CUB: ["Cuba", "caribbean", -79.5, 21.9], CUW: ["Curaçao", "caribbean", -69, 12.2], DMA: ["Dominica", "caribbean", -61.37, 15.42],
+    DOM: ["Dominican Republic", "caribbean", -70.5, 18.8], SLV: ["El Salvador", "central", -88.9, 13.8], GRL: ["Greenland", "north", -42, 73],
+    GRD: ["Grenada", "caribbean", -61.68, 12.12], GLP: ["Guadeloupe", "caribbean", -61.55, 16.25], GTM: ["Guatemala", "central", -90.3, 15.7],
+    HTI: ["Haiti", "caribbean", -72.6, 19], HND: ["Honduras", "central", -86.6, 14.8], JAM: ["Jamaica", "caribbean", -77.3, 18.1],
+    MTQ: ["Martinique", "caribbean", -61.02, 14.65], MEX: ["Mexico", "central", -102, 23.6], MSR: ["Montserrat", "caribbean", -62.19, 16.74],
+    NIC: ["Nicaragua", "central", -85.2, 12.9], PAN: ["Panama", "central", -80.1, 8.5], PRI: ["Puerto Rico", "caribbean", -66.5, 18.2],
+    BLM: ["Saint Barthélemy", "caribbean", -62.83, 17.9], KNA: ["Saint Kitts and Nevis", "caribbean", -62.75, 17.33],
+    LCA: ["Saint Lucia", "caribbean", -60.98, 13.9], MAF: ["Saint Martin", "caribbean", -63.07, 18.08],
+    SPM: ["Saint Pierre and Miquelon", "north", -56.3, 46.9], VCT: ["Saint Vincent and the Grenadines", "caribbean", -61.2, 13.25],
+    SXM: ["Sint Maarten", "caribbean", -63.05, 18.03], TTO: ["Trinidad and Tobago", "caribbean", -61.25, 10.7],
+    TCA: ["Turks and Caicos Islands", "caribbean", -71.8, 21.7], USA: ["United States of America", "north", -98, 39],
+    VIR: ["United States Virgin Islands", "caribbean", -64.8, 18.33],
+  },
+};
+
+const SOUTH_AMERICA: DeckGeo = {
+  outline: [
+    [[-77, 8], [-72, 12], [-62, 10], [-52, 5], [-50, 0], [-44, -2], [-35, -7], [-39, -15], [-41, -22], [-48, -26], [-53, -34], [-58, -38], [-65, -42], [-68, -50], [-69, -55], [-74, -50], [-73, -40], [-71, -30], [-70, -18], [-76, -14], [-81, -5], [-80, 0], [-78, 4]],
+    [[-61.5, -51], [-57.7, -51.3], [-58.5, -52.3], [-61, -52.2]],
+    [[-61.9, 10.8], [-60.9, 10.9], [-61, 10.1], [-61.9, 10.1]],
+  ],
+  subregions: {
+    andes: { name: "Andes", color: "#d65a5a" },
+    cone: { name: "Southern Cone", color: "#4f7fd1" },
+    atlantic: { name: "Brazil and the Guianas", color: "#2f9e72" },
+    caribbean: { name: "Caribbean", color: "#2a9d8f" },
+  },
+  places: {
+    $AO: ["Atlantic Ocean", "link"], $PO: ["Pacific Ocean", "link"], $CS: ["Caribbean Sea", "link"], $PH: ["Pan-American Highway", "link"],
+    $OH: ["Interoceanic Highway", "link"], $TA: ["Trans-Andean Railway", "link"], $AM: ["Amazon River", "link"],
+    ARG: ["Argentina", "cone", -64, -34], BOL: ["Bolivia", "andes", -64.7, -16.3], BRA: ["Brazil", "atlantic", -51.9, -10],
+    CHL: ["Chile", "andes", -71, -33], COL: ["Colombia", "andes", -73.3, 4], ECU: ["Ecuador", "andes", -78.2, -1.5],
+    FLK: ["Falkland Islands", "cone", -59.5, -51.8], GUF: ["French Guiana", "atlantic", -53.1, 4], GUY: ["Guyana", "atlantic", -58.9, 4.9],
+    PRY: ["Paraguay", "cone", -58.4, -23.4], PER: ["Peru", "andes", -75, -9.2], SUR: ["Suriname", "atlantic", -56, 4],
+    TTO: ["Trinidad and Tobago", "caribbean", -61.25, 10.5], URY: ["Uruguay", "cone", -55.8, -32.5], VEN: ["Venezuela", "andes", -66.6, 7.1],
+  },
+};
+
+const EUROPE: DeckGeo = {
+  outline: [
+    [[-10, 36], [-9, 43], [-2, 44], [-4, 48], [2, 51], [8, 54], [9, 57], [5, 62], [15, 69], [25, 71], [40, 67], [50, 68], [60, 68], [60, 55], [50, 47], [40, 46], [37, 45], [30, 45], [28, 41], [26, 40], [23, 36], [20, 40], [18, 40], [15, 38], [16, 41], [12, 44], [8, 44], [3, 43], [-1, 37], [-6, 36]],
+    [[-5, 50], [1, 51], [2, 53], [-1, 55], [-2, 57], [-5, 58], [-6, 56], [-3, 54], [-5, 52]],
+    [[-10, 52], [-6, 52], [-6, 55], [-8, 55]],
+    [[-24, 64], [-14, 64], [-14, 66], [-22, 66]],
+    [[26, 40], [30, 41], [36, 41.5], [41, 41], [44, 39], [42, 37], [36, 36], [30, 36.5], [27, 37]],
+    [[32.3, 35.1], [34.6, 35.7], [33.9, 34.7], [32.6, 34.7]],
+  ],
+  subregions: {
+    north: { name: "Northern Europe", color: "#4f7fd1" },
+    west: { name: "Western Europe", color: "#2a9d8f" },
+    south: { name: "Southern Europe", color: "#2f9e72" },
+    east: { name: "Eastern Europe", color: "#8a6bd1" },
+    anatolia: { name: "Western Asia", color: "#d65a5a" },
+  },
+  places: {
+    $AO: ["Atlantic Ocean", "link"], $NS: ["North Sea", "link"], $BS: ["Baltic Sea", "link"], $MS: ["Mediterranean Sea", "link"],
+    $BK: ["Black Sea", "link"], $EU: ["Eurostar", "link"], $OE: ["Orient Express", "link"], $FL: ["Low-cost Flights", "link"], $DR: ["Danube River", "link"],
+    ALB: ["Albania", "south", 20, 41.1], AND: ["Andorra", "south", 1.6, 42.5], AUT: ["Austria", "west", 14.5, 47.5], BLR: ["Belarus", "east", 28, 53.5],
+    BEL: ["Belgium", "west", 4.6, 50.6], BIH: ["Bosnia and Herzegovina", "south", 17.8, 44.2], BGR: ["Bulgaria", "east", 25.3, 42.7],
+    HRV: ["Croatia", "south", 15.6, 45.2], CYP: ["Cyprus", "south", 33.2, 35.1], CZE: ["Czechia", "east", 15.4, 49.8], DNK: ["Denmark", "north", 9.5, 56],
+    EST: ["Estonia", "north", 25.5, 58.7], FIN: ["Finland", "north", 26, 64], FRA: ["France", "west", 2.4, 46.6], DEU: ["Germany", "west", 10.4, 51.1],
+    GRC: ["Greece", "south", 22, 39.3], HUN: ["Hungary", "east", 19.4, 47.2], ISL: ["Iceland", "north", -18.6, 64.9], IRL: ["Ireland", "north", -8, 53.3],
+    ITA: ["Italy", "south", 12.6, 42.8], XKX: ["Kosovo", "south", 20.9, 42.6], LVA: ["Latvia", "north", 24.9, 56.9], LIE: ["Liechtenstein", "west", 9.55, 47.15],
+    LTU: ["Lithuania", "north", 23.9, 55.3], LUX: ["Luxembourg", "west", 6.1, 49.8], MLT: ["Malta", "south", 14.4, 35.9], MDA: ["Moldova", "east", 28.5, 47.2],
+    MCO: ["Monaco", "west", 7.42, 43.74], MNE: ["Montenegro", "south", 19.3, 42.8], NLD: ["Netherlands", "west", 5.3, 52.2],
+    MKD: ["North Macedonia", "south", 21.7, 41.6], NOR: ["Norway", "north", 9, 61], POL: ["Poland", "east", 19.4, 52], PRT: ["Portugal", "south", -8.2, 39.6],
+    ROU: ["Romania", "east", 25, 45.9], RUS: ["Russia", "east", 40, 56], SMR: ["San Marino", "south", 12.45, 43.94], SRB: ["Serbia", "south", 20.9, 44],
+    SVK: ["Slovakia", "east", 19.5, 48.7], SVN: ["Slovenia", "south", 14.9, 46.1], ESP: ["Spain", "south", -3.7, 40.3], SWE: ["Sweden", "north", 15, 62],
+    CHE: ["Switzerland", "west", 8.2, 46.8], TUR: ["Turkey", "anatolia", 34, 39], UKR: ["Ukraine", "east", 31, 49], GBR: ["United Kingdom", "north", -2, 53.5],
+    VAT: ["Vatican City", "south", 12.45, 41.9],
+  },
+};
+
+const AFRICA: DeckGeo = {
+  outline: [
+    [[-17, 15], [-17, 21], [-10, 30], [-6, 36], [10, 37], [11, 33], [20, 31], [31, 31], [34, 28], [38, 18], [43, 12], [51, 11], [42, -1], [40, -15], [35, -24], [32, -29], [20, -35], [17, -29], [12, -17], [13, -5], [9, 4], [-8, 5], [-13, 8]],
+    [[44, -25], [47, -25], [50, -15], [49, -12], [44, -17]],
+  ],
+  subregions: {
+    north: { name: "North Africa", color: "#c99a2e" },
+    west: { name: "West Africa", color: "#d0743a" },
+    middle: { name: "Middle Africa", color: "#2f9e72" },
+    east: { name: "East Africa", color: "#4f7fd1" },
+    south: { name: "Southern Africa", color: "#8a6bd1" },
+  },
+  places: {
+    $AO: ["Atlantic Ocean", "link"], $IO: ["Indian Ocean", "link"], $MS: ["Mediterranean Sea", "link"], $RS: ["Red Sea", "link"],
+    $CC: ["Cape to Cairo Road", "link"], $TH: ["Trans-Sahara Highway", "link"], $BR: ["Benguela Railway", "link"],
+    $FL: ["Pan-African Flights", "link"], $NL: ["Nile River", "link"],
+    DZA: ["Algeria", "north", 2.6, 28], AGO: ["Angola", "middle", 17.5, -12.3], BEN: ["Benin", "west", 2.3, 9.3], BWA: ["Botswana", "south", 24, -22.3],
+    BFA: ["Burkina Faso", "west", -1.6, 12.3], BDI: ["Burundi", "east", 29.9, -3.4], CPV: ["Cabo Verde", "west", -24, 16],
+    CMR: ["Cameroon", "middle", 12.5, 5.7], CAF: ["Central African Republic", "middle", 20.9, 6.6], TCD: ["Chad", "middle", 18.7, 15.4],
+    COM: ["Comoros", "east", 43.3, -11.9], COG: ["Congo", "middle", 15.2, -0.7], CIV: ["Côte d'Ivoire", "west", -5.5, 7.5],
+    DJI: ["Djibouti", "east", 42.6, 11.8], COD: ["DR Congo", "middle", 23.6, -2.9], EGY: ["Egypt", "north", 30, 26.5],
+    GNQ: ["Equatorial Guinea", "middle", 10.5, 1.6], ERI: ["Eritrea", "east", 39, 15.2], SWZ: ["Eswatini", "south", 31.5, -26.5],
+    ETH: ["Ethiopia", "east", 39.6, 8.6], GAB: ["Gabon", "middle", 11.6, -0.8], GMB: ["Gambia", "west", -15.4, 13.4], GHA: ["Ghana", "west", -1, 7.9],
+    GIN: ["Guinea", "west", -10.9, 10.4], GNB: ["Guinea-Bissau", "west", -15, 12], KEN: ["Kenya", "east", 37.9, 0.5], LSO: ["Lesotho", "south", 28.2, -29.6],
+    LBR: ["Liberia", "west", -9.4, 6.4], LBY: ["Libya", "north", 17, 27], MDG: ["Madagascar", "east", 46.7, -19.4], MWI: ["Malawi", "east", 34.3, -13.2],
+    MLI: ["Mali", "west", -2, 17.6], MRT: ["Mauritania", "west", -10.9, 20.3], MUS: ["Mauritius", "east", 57.6, -20.3], MAR: ["Morocco", "north", -6.3, 31.8],
+    MOZ: ["Mozambique", "east", 35.5, -17.3], NAM: ["Namibia", "south", 17.2, -22.1], NER: ["Niger", "west", 9, 17.6], NGA: ["Nigeria", "west", 8, 9.6],
+    RWA: ["Rwanda", "east", 29.9, -2], STP: ["São Tomé and Príncipe", "middle", 6.6, 0.3], SEN: ["Senegal", "west", -14.5, 14.5],
+    SYC: ["Seychelles", "east", 55.5, -4.7], SLE: ["Sierra Leone", "west", -11.8, 8.5], SOM: ["Somalia", "east", 46, 5.2],
+    ZAF: ["South Africa", "south", 24.7, -29], SSD: ["South Sudan", "east", 30.3, 7.3], SDN: ["Sudan", "north", 30, 15.6],
+    TZA: ["Tanzania", "east", 34.8, -6.4], TGO: ["Togo", "west", 1, 8.6], TUN: ["Tunisia", "north", 9.5, 34], UGA: ["Uganda", "east", 32.4, 1.3],
+    ESH: ["Western Sahara", "north", -12.9, 24.5], ZMB: ["Zambia", "east", 27.8, -13.5], ZWE: ["Zimbabwe", "east", 29.9, -19],
+  },
+};
+
+const ASIA: DeckGeo = {
+  outline: [
+    [[60, 68], [80, 73], [100, 78], [120, 73], [140, 72], [160, 70], [180, 68], [180, 62], [163, 60], [156, 51], [142, 54], [140, 48], [131, 43], [127, 39], [122, 40], [121, 31], [117, 24], [108, 21], [106, 11], [100, 13], [103, 1], [98, 8], [98, 16], [92, 21], [88, 22], [80, 15], [77, 8], [72, 20], [67, 25], [57, 25], [56, 27], [50, 30], [48, 30], [56, 24], [59, 22], [52, 16], [43, 12], [39, 21], [35, 28], [34, 32], [36, 36], [30, 37], [26, 40], [30, 41], [37, 45], [40, 46], [50, 47], [60, 55]],
+    [[130, 31], [133, 34], [136, 35], [140, 36], [141, 41], [140, 39], [137, 37], [134, 35]],
+    [[95, 5], [106, -6], [114, -8], [104, -6], [95, 3]],
+    [[109, 1], [117, 7], [119, 1], [116, -4], [110, -3]],
+    [[79.8, 9.8], [81.8, 7.5], [80.6, 5.9], [79.7, 7.5]],
+    [[120.2, 22.5], [121.9, 25.2], [121.5, 22]],
+    [[120, 18.5], [122.5, 18.4], [124, 12.5], [126.5, 7], [122, 7], [119.5, 10.5]],
+  ],
+  subregions: {
+    west: { name: "Western Asia", color: "#c99a2e" },
+    central: { name: "Central Asia", color: "#d0743a" },
+    south: { name: "South Asia", color: "#d65a5a" },
+    east: { name: "East Asia", color: "#4f7fd1" },
+    southeast: { name: "Southeast Asia", color: "#2f9e72" },
+    north: { name: "North Asia", color: "#8a6bd1" },
+  },
+  places: {
+    $IO: ["Indian Ocean", "link"], $PO: ["Pacific Ocean", "link"], $SC: ["South China Sea", "link"], $PG: ["Persian Gulf", "link"],
+    $RS: ["Red Sea", "link"], $MS: ["Mediterranean Sea", "link"], $CA: ["Caspian Sea", "link"], $BK: ["Black Sea", "link"],
+    $TR: ["Trans-Siberian Railway", "link"], $SR: ["Silk Road Highway", "link"], $FL: ["Gulf Hub Flights", "link"], $MK: ["Mekong River", "link"],
+    AFG: ["Afghanistan", "south", 66, 33.9], ARM: ["Armenia", "west", 44.9, 40.2], AZE: ["Azerbaijan", "west", 47.6, 40.3], BHR: ["Bahrain", "west", 50.6, 26],
+    BGD: ["Bangladesh", "south", 90.3, 23.7], BTN: ["Bhutan", "south", 90.4, 27.5], BRN: ["Brunei", "southeast", 114.7, 4.5],
+    KHM: ["Cambodia", "southeast", 104.9, 12.6], CHN: ["China", "east", 104, 35], GEO: ["Georgia", "west", 43.4, 42.3], IND: ["India", "south", 79, 22],
+    IDN: ["Indonesia", "southeast", 113.9, -0.8], IRN: ["Iran", "south", 53.7, 32.4], IRQ: ["Iraq", "west", 43.7, 33.2], ISR: ["Israel", "west", 34.9, 31],
+    JPN: ["Japan", "east", 138.3, 36.2], JOR: ["Jordan", "west", 36.2, 31.2], KAZ: ["Kazakhstan", "central", 67, 48], KWT: ["Kuwait", "west", 47.5, 29.3],
+    KGZ: ["Kyrgyzstan", "central", 74.8, 41.2], LAO: ["Laos", "southeast", 102.5, 19.9], LBN: ["Lebanon", "west", 35.9, 33.9],
+    MYS: ["Malaysia", "southeast", 102, 4.2], MDV: ["Maldives", "south", 73.2, 3.2], MNG: ["Mongolia", "east", 103.8, 46.9], MMR: ["Myanmar", "southeast", 96, 21],
+    NPL: ["Nepal", "south", 84.1, 28.4], PRK: ["North Korea", "east", 127.5, 40.3], OMN: ["Oman", "west", 57, 21.5], PAK: ["Pakistan", "south", 69.3, 30.4],
+    PSE: ["Palestine", "west", 35.2, 31.9], PHL: ["Philippines", "southeast", 122, 12.9], QAT: ["Qatar", "west", 51.2, 25.3], RUS: ["Russia", "north", 95, 62],
+    SAU: ["Saudi Arabia", "west", 45, 24], SGP: ["Singapore", "southeast", 103.8, 1.35], KOR: ["South Korea", "east", 127.8, 36.5],
+    LKA: ["Sri Lanka", "south", 80.7, 7.9], SYR: ["Syria", "west", 38.9, 35], TWN: ["Taiwan", "east", 121, 23.7], TJK: ["Tajikistan", "central", 71.3, 38.9],
+    THA: ["Thailand", "southeast", 101, 15.9], TLS: ["Timor-Leste", "southeast", 125.7, -8.9], TUR: ["Turkey", "west", 35.2, 39],
+    TKM: ["Turkmenistan", "central", 59.6, 39], ARE: ["United Arab Emirates", "west", 54, 23.4], UZB: ["Uzbekistan", "central", 64.6, 41.4],
+    VNM: ["Vietnam", "southeast", 106.3, 16], YEM: ["Yemen", "west", 48.5, 15.6],
+  },
+};
+
+const OCEANIA: DeckGeo = {
+  outline: [
+    [[114, -22], [122, -18], [130, -12], [137, -12], [142, -11], [146, -19], [153, -25], [150, -37], [140, -38], [131, -31], [115, -34]],
+    [[166, -46], [172, -41], [175, -37], [178, -38], [174, -42], [169, -46]],
+    [[131, -1], [141, -3], [150, -6], [147, -8], [141, -9], [137, -5]],
+    [[146, -42], [148, -41], [148, -43], [146, -43]],
+    [[109, 1], [117, 7], [119, 1], [116, -4], [110, -3]],
+    [[105, -6], [114, -8], [115, -8.8], [106, -7.5]],
+    [[119.5, -5.5], [121, 1], [125, 1.5], [123, -1], [121, -5.5]],
+  ],
+  wrapBelow: 0,
+  subregions: {
+    aus: { name: "Australia and New Zealand", color: "#c99a2e" },
+    melanesia: { name: "Melanesia", color: "#2f9e72" },
+    micronesia: { name: "Micronesia", color: "#4f7fd1" },
+    polynesia: { name: "Polynesia", color: "#d65a5a" },
+    asia: { name: "Maritime Southeast Asia", color: "#8a6bd1" },
+  },
+  places: {
+    $PO: ["Pacific Ocean", "link"], $IO: ["Indian Ocean", "link"], $CO: ["Coral Sea", "link"], $TS: ["Tasman Sea", "link"],
+    $FL: ["Pacific Flights", "link"], $IH: ["Island Hopper Flights", "link"], $CR: ["Island Cruise", "link"],
+    ASM: ["American Samoa", "polynesia", -170.7, -14.3], AUS: ["Australia", "aus", 134, -25], COK: ["Cook Islands", "polynesia", -159.8, -21.2],
+    FJI: ["Fiji", "melanesia", 178, -17.8], PYF: ["French Polynesia", "polynesia", -149.4, -17.7], GUM: ["Guam", "micronesia", 144.8, 13.4],
+    IDN: ["Indonesia", "asia", 117, -1], KIR: ["Kiribati", "micronesia", 173, 1.4], MHL: ["Marshall Islands", "micronesia", 171.2, 7.1],
+    FSM: ["Micronesia", "micronesia", 158.2, 6.9], NRU: ["Nauru", "micronesia", 166.9, -0.5], NCL: ["New Caledonia", "melanesia", 165.6, -21.3],
+    NZL: ["New Zealand", "aus", 172.5, -41.5], NIU: ["Niue", "polynesia", -169.9, -19.05], PLW: ["Palau", "micronesia", 134.6, 7.5],
+    PNG: ["Papua New Guinea", "melanesia", 145, -6.5], WSM: ["Samoa", "polynesia", -172.1, -13.75], SLB: ["Solomon Islands", "melanesia", 160, -9.6],
+    TLS: ["Timor-Leste", "asia", 125.7, -8.9], TKL: ["Tokelau", "polynesia", -171.85, -9.2], TON: ["Tonga", "polynesia", -175.2, -21.2],
+    TUV: ["Tuvalu", "polynesia", 179.2, -8.5], VUT: ["Vanuatu", "melanesia", 167.7, -16], WLF: ["Wallis and Futuna", "polynesia", -176.2, -13.3],
+  },
+};
+
+/** Keyed by the backend's TileSet value. */
+export const DECK_GEO: Record<number, DeckGeo> = {
+  0: NORTH_AMERICA,
+  1: SOUTH_AMERICA,
+  2: EUROPE,
+  3: AFRICA,
+  4: ASIA,
+  5: OCEANIA,
+};
