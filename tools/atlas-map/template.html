@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geo.Games atlas map</title>
+<style>
+  :root {
+    --page: #eef1f6; --page-ink: #1b2a41; --page-muted: #5d6b80;
+    --bg: #0e1a2b; --surface: #15243a; --surface-2: #1d3150; --line: #2a3f5f; --text: #e8eef7; --muted: #8fa3bd;
+    --accent: #f5b13d; --ok: #34c18a; --link: #6fa3dc; --ocean: #10233b; --ocean-2: #0b1a2d;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--page); color: var(--page-ink); }
+  button, input { font: inherit; }
+  button { cursor: pointer; }
+  .page { max-width: 1320px; margin: 0 auto; padding: 32px 32px 60px; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  h2 { margin: 40px 0 6px; font-size: 20px; }
+  p.lead, .note { color: var(--page-muted); line-height: 1.55; max-width: 940px; margin: 0 0 14px; }
+  .lead b, .note b { color: var(--page-ink); }
+  ul.points { color: var(--page-muted); line-height: 1.6; margin: 6px 0 16px; padding-left: 20px; max-width: 940px; }
+  ul.points b { color: var(--page-ink); }
+  code { background: rgba(27,42,65,.08); border-radius: 4px; padding: 0 4px; font-size: .92em; }
+
+  /* ---------- explorer ---------- */
+  .viewsw { display: flex; gap: 4px; margin: 0 0 10px; }
+  .viewsw button { border: 1px solid #c9d2df; background: #fff; color: var(--page-ink); border-radius: 8px; padding: 5px 12px; font-weight: 700; font-size: 13px; }
+  .viewsw button[aria-pressed="true"] { background: var(--page-ink); color: #fff; border-color: var(--page-ink); }
+  .atlas-wrap.phone .atlas { width: 390px; height: 760px; margin: 0; border-radius: 28px; }
+  .atlas { --pr: 0px; --pb: 0px; container-type: inline-size; position: relative; height: 760px; border-radius: 16px; overflow: hidden; background: var(--bg); color: var(--text);
+    box-shadow: 0 14px 40px rgba(20,35,60,.22); user-select: none; }
+  #map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab;
+    background: radial-gradient(1200px 700px at 45% 40%, var(--ocean) 0%, var(--ocean-2) 100%); }
+  #map.dragging { cursor: grabbing; }
+  .land path, .dots circle { fill: var(--f); stroke: rgba(9,18,32,.85); stroke-width: .7px; vector-effect: non-scaling-stroke; stroke-linejoin: round;
+    transition: opacity .15s, fill-opacity .15s; }
+  .panning .land path { fill: var(--b); }
+  .land path.off, .dots circle.off { fill: #20314a; stroke: rgba(9,18,32,.7); }
+  .land path.none, .dots circle.none { fill: #2a3a52; }
+  .dots circle { r: var(--dotr); stroke: rgba(255,255,255,.75); stroke-width: 1px; }
+  .dots circle.off { stroke: rgba(255,255,255,.15); }
+  .has-focus .land path:not(.focus):not(.nb):not(.rt), .has-focus .dots circle:not(.focus):not(.nb):not(.rt) { opacity: .38; }
+  .land path.nb, .dots circle.nb { stroke: #ffe2a3; stroke-width: 1.4px; }
+  .land path.focus, .dots circle.focus { stroke: #fff; stroke-width: 2.2px; }
+  .land path.rt, .dots circle.rt { stroke: var(--accent); stroke-width: 2px; }
+  .land path.theme-hi, .dots circle.theme-hi { stroke: #fff; stroke-width: 1.6px; }
+  .has-theme .land path:not(.theme-hi), .has-theme .dots circle:not(.theme-hi) { opacity: .3; }
+  .graticule { stroke: rgba(143,163,189,.08); stroke-width: 1px; vector-effect: non-scaling-stroke; fill: none; }
+  .labels text { font-size: 11px; font-weight: 700; fill: #fff; paint-order: stroke; stroke: rgba(9,18,32,.75); stroke-width: 3px; stroke-linejoin: round;
+    text-anchor: middle; pointer-events: none; transform: scale(var(--inv)); transform-box: fill-box; transform-origin: center; display: none; }
+  .labels text.show { display: block; }
+  .labels g { pointer-events: none; }
+  .arc { fill: none; stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; pointer-events: none; }
+  .arc.land-arc { stroke: #ffd27a; }
+  .arc.link-arc { stroke: var(--link); stroke-dasharray: 5 4; }
+  .arc.net { stroke: rgba(232,238,247,.22); stroke-width: 1px; }
+  .arc.net.link-arc { stroke: rgba(111,163,220,.28); }
+  .arc.route { stroke: var(--accent); stroke-width: 4px; }
+  /* transport: seas as texture under the land, routes as lines over it; names only on focus */
+  .water path { fill: url(#p-water); opacity: .6; transition: opacity .15s; cursor: pointer; pointer-events: all; }
+  .water path.on { fill: url(#p-water-on); opacity: 1; stroke: rgba(143,196,245,.8); stroke-width: 1.2px; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
+  .water path.dim { opacity: .25; }
+  .water path.hide, .tlines g.hide { display: none; }
+  .tlines g { opacity: .8; transition: opacity .15s; }
+  .tlines g.dim { opacity: .22; }
+  .tlines g.on { opacity: 1; }
+  .tl { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+  .tl.river { stroke: #5fa8e8; stroke-width: 1.8px; }
+  .tl.road { stroke: #e0bd72; stroke-width: 1.5px; stroke-dasharray: 6 4; }
+  .tl.rail { stroke: #c3ccd8; stroke-width: 1.3px; }
+  .tl.ties { stroke: #c3ccd8; stroke-width: 5px; stroke-dasharray: 1.2 5; stroke-linecap: butt; }
+  .tlines g.on .tl.river { stroke: #9fd0ff; stroke-width: 4px; }
+  .tlines g.on .tl.road { stroke: #ffd98a; stroke-width: 3.2px; }
+  .tlines g.on .tl.rail { stroke: #fff; stroke-width: 2.6px; }
+  .tlines g.on .tl.ties { stroke: #fff; stroke-width: 8px; }
+  .tlhit { fill: none; stroke: transparent; stroke-width: 12px; vector-effect: non-scaling-stroke; pointer-events: stroke; cursor: pointer; }
+  .arc.air { stroke: #dbe8f7; stroke-width: 1.5px; stroke-dasharray: 2 5; }
+  .arc.ship { stroke: #7fd3ea; stroke-width: 2px; stroke-dasharray: 7 5; }
+  .hubdot { r: var(--dotr); fill: #dbe8f7; stroke: #0e1a2b; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+  .hubdot.ship { fill: #7fd3ea; }
+  .tname { pointer-events: none; }
+  .tname > g { transform: scale(var(--inv)); }
+  .tname rect { fill: rgba(14,26,43,.88); stroke: rgba(143,196,245,.8); stroke-width: 1px; }
+  .tname text { font-size: 12px; font-weight: 700; fill: #e3eefb; text-anchor: middle; dominant-baseline: central; }
+  .stop circle { fill: var(--accent); stroke: #0e1a2b; stroke-width: 2px; }
+  .stop text { font-size: 11px; font-weight: 800; fill: #0e1a2b; text-anchor: middle; dominant-baseline: central; }
+  .stop > g { transform: scale(var(--inv)); }
+
+  /* overlay chrome */
+  .glass { background: rgba(21,36,58,.88); backdrop-filter: blur(8px); border: 1px solid rgba(143,163,189,.22); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .topbar { position: absolute; left: 12px; top: 12px; right: calc(var(--pr) + 12px); display: flex; gap: 8px; align-items: center; pointer-events: none; }
+  .topbar > * { pointer-events: auto; }
+  .bar { display: flex; align-items: center; gap: 2px; padding: 4px; min-width: 0; }
+  .brand { padding: 0 8px 0 6px; font-weight: 800; white-space: nowrap; }
+  .decks { display: flex; gap: 1px; }
+  .decks button { border: 0; background: none; color: var(--muted); padding: 5px 8px; border-radius: 7px; font-weight: 700; font-size: 12.5px; white-space: nowrap; }
+  .decks button:hover { color: var(--text); background: rgba(143,163,189,.12); }
+  .decks button[aria-pressed="true"] { background: var(--accent); color: #1b2a41; }
+  #deckSel { display: none; border: 0; background: rgba(143,163,189,.14); color: var(--text); border-radius: 7px; padding: 5px 6px; font-weight: 700; font-size: 13px; }
+  #deckSel option { background: var(--surface); }
+  .sep { width: 1px; align-self: stretch; background: rgba(143,163,189,.2); margin: 3px 4px; }
+  .search { display: flex; align-items: center; gap: 4px; padding: 0 6px; min-width: 0; }
+  .search input { border: 0; background: none; color: var(--text); width: 110px; outline: none; font-size: 13px; transition: width .15s; }
+  .search input:focus { width: 170px; }
+  .search input::placeholder { color: var(--muted); }
+  .iconbtn { border: 0; background: none; color: var(--text); padding: 5px 8px; border-radius: 7px; font-weight: 700; font-size: 12.5px; white-space: nowrap; }
+  .iconbtn:hover, .layers.open .iconbtn { background: rgba(143,163,189,.16); }
+  .layers { position: relative; }
+  .menu { position: absolute; top: calc(100% + 10px); right: -4px; width: 236px; padding: 12px; display: none; z-index: 6; }
+  .layers.open .menu { display: block; }
+  .menu h6 { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .menu .seg { display: flex; gap: 2px; background: rgba(143,163,189,.1); border-radius: 8px; padding: 3px; margin-bottom: 10px; }
+  .menu .seg button { flex: 1; border: 0; background: none; color: var(--muted); padding: 5px 6px; border-radius: 6px; font-weight: 700; font-size: 12.5px; }
+  .menu .seg button[aria-pressed="true"] { background: rgba(143,163,189,.25); color: var(--text); }
+  .menu .tog { display: flex; align-items: center; justify-content: space-between; width: 100%; border: 0; background: none; color: var(--text); padding: 6px 2px; font-size: 13px; }
+  .menu .tog:disabled { opacity: .45; }
+  .menu .tog i { width: 30px; height: 17px; border-radius: 9px; background: rgba(143,163,189,.3); position: relative; flex: none; }
+  .menu .tog i::after { content: ""; position: absolute; left: 2px; top: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; transition: left .15s; }
+  .menu .tog[aria-pressed="true"] i { background: var(--accent); }
+  .menu .tog[aria-pressed="true"] i::after { left: 15px; }
+  .menu .hint { font-size: 11.5px; color: var(--muted); margin: 2px 0 0; }
+  .legend { position: absolute; left: 12px; bottom: calc(var(--pb) + 12px); padding: 10px 12px; max-width: min(520px, calc(100% - var(--pr) - 80px)); display: none; }
+  .atlas.key .legend { display: block; }
+  .legend h5 { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .legend .items { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+  .legend .it { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text); padding: 2px 4px; border-radius: 6px; cursor: default; }
+  .legend .it:hover { background: rgba(143,163,189,.15); }
+  .legend .sw { width: 22px; height: 14px; border-radius: 3px; overflow: hidden; flex: none; box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); }
+  .legend .sw svg { display: block; }
+  .legend .keys { display: flex; gap: 14px; margin-top: 8px; padding-top: 7px; border-top: 1px solid rgba(143,163,189,.18); font-size: 12px; color: var(--muted); }
+  .legend .keys i { display: inline-block; width: 18px; height: 0; border-top: 2px solid #ffd27a; vertical-align: middle; margin-right: 5px; }
+  .legend .keys i.rv { border-top: 2px solid #5fa8e8; }
+  .legend .keys i.rd { border-top: 2px dashed #e0bd72; }
+  .legend .keys i.rl { border-top: 3px dotted #c3ccd8; }
+  .legend .keys i.sea { height: 10px; border: 0; background: rgba(95,160,230,.35); border-radius: 2px; vertical-align: -1px; }
+  .legend .keys i.r { border-top: 4px solid var(--accent); }
+
+  .tl-head { padding: 12px 16px 6px; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+  .tl-head b { color: var(--text); }
+  .tl-rows { padding: 0 8px 10px; }
+  .tgroup { font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 10px 8px 3px; }
+  .trow { display: flex; align-items: center; gap: 9px; padding: 7px 8px; border-radius: 8px; font-size: 13px; border: 0; background: none; color: var(--text); width: 100%; text-align: left; }
+  .trow:hover, .trow.on { background: rgba(111,163,220,.2); }
+  .trow.sel { background: rgba(111,163,220,.38); }
+  .trow.dim { opacity: .45; }
+  .trow svg { flex: none; }
+  .trow small { margin-left: auto; color: var(--muted); }
+  .zoom { position: absolute; right: calc(var(--pr) + 12px); bottom: calc(var(--pb) + 12px); display: flex; flex-direction: column; overflow: hidden; }
+  .zoom button { border: 0; background: none; color: var(--text); width: 36px; height: 34px; font-size: 17px; font-weight: 700; }
+  .zoom button + button { border-top: 1px solid rgba(143,163,189,.2); }
+  .zoom button:hover { background: rgba(143,163,189,.15); }
+
+  .tip { position: absolute; pointer-events: none; padding: 7px 10px; font-size: 12.5px; transform: translate(14px, 14px); display: none; max-width: 260px; z-index: 5; }
+  .tip b { display: block; font-size: 13.5px; }
+  .tip span { color: var(--muted); }
+
+  /* side panel */
+  .panel { position: absolute; top: 12px; right: 12px; bottom: 12px; width: 348px; display: flex; flex-direction: column; overflow: hidden; transition: height .2s; }
+  .atlas.pclosed:not(.mobile) .panel { display: none; }
+  .pshow { position: absolute; top: 12px; right: 12px; display: none; border: 0; color: var(--text); padding: 9px 12px; font-weight: 700; font-size: 13px; }
+  .atlas.pclosed:not(.mobile) .pshow { display: block; }
+  .pcollapse { flex: none; width: 40px; border: 0; background: none; color: var(--muted); font-size: 16px; }
+  .pcollapse:hover { color: var(--text); }
+  .grab { display: none; }
+  /* narrow: the panel is a bottom sheet, the deck tabs become a menu */
+  @container (max-width: 700px) {
+    .topbar { right: 12px; left: 10px; top: 10px; }
+    .decks, .brand span, .sep.wide { display: none; }
+    #deckSel { display: block; }
+    .search input { width: 72px; } .search input:focus { width: 120px; }
+    .panel { top: auto; left: 0; right: 0; bottom: 0; width: auto; height: var(--sheet); border-radius: 18px 18px 0 0; border-bottom: 0; }
+    .grab { display: block; width: 40px; height: 4px; border-radius: 2px; background: rgba(143,163,189,.45); margin: 7px auto 0; flex: none; }
+    .tabs button { padding: 9px 6px; }
+    .pfoot { display: none; }
+    .tip { display: none !important; }
+    .menu { right: -8px; }
+  }
+  .tabs { display: flex; border-bottom: 1px solid rgba(143,163,189,.2); flex: none; }
+  .tabs button { flex: 1; border: 0; background: none; color: var(--muted); padding: 11px 8px; font-weight: 700; font-size: 13px; border-bottom: 2px solid transparent; }
+  .tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+  .pbody { flex: 1; overflow: auto; min-height: 0; }
+  .pbody::-webkit-scrollbar { width: 8px; } .pbody::-webkit-scrollbar-thumb { background: rgba(143,163,189,.25); border-radius: 8px; }
+  .card { position: relative; height: 150px; overflow: hidden; }
+  .card .scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .card .sil { position: absolute; right: 14px; top: 14px; width: 120px; height: 100px; filter: drop-shadow(0 3px 6px rgba(0,0,0,.35)); }
+  .card .shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(14,26,43,.85)); }
+  .card .ttl { position: absolute; left: 16px; bottom: 12px; right: 16px; }
+  .card .kicker { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.8); }
+  .card h3 { margin: 2px 0 0; font-size: 24px; line-height: 1.1; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .card .close { position: absolute; left: 10px; top: 10px; width: 28px; height: 28px; border-radius: 50%; border: 0; background: rgba(14,26,43,.55); color: #fff; }
+  .card .themechip { position: absolute; left: 44px; top: 12px; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 20px; background: rgba(14,26,43,.55); color: #fff; }
+  .sec { padding: 12px 16px; border-bottom: 1px solid rgba(42,63,95,.7); }
+  .sec:last-child { border-bottom: 0; }
+  .sec h4 { margin: 0 0 8px; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+  .sec h4 span { letter-spacing: 0; text-transform: none; font-weight: 600; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .fact { background: rgba(143,163,189,.1); border-radius: 9px; padding: 8px 10px; }
+  .fact .v { font-size: 18px; font-weight: 800; }
+  .fact .k { font-size: 11px; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { font-size: 12.5px; padding: 4px 10px; border-radius: 20px; background: rgba(143,163,189,.14); color: var(--text); border: 0; display: inline-flex; gap: 6px; align-items: center; }
+  .chip:hover { background: rgba(245,177,61,.22); }
+  .chip .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .chip.link { background: rgba(111,163,220,.16); color: #cfe0f5; }
+  .chip.link:hover { background: rgba(111,163,220,.32); }
+  .chip.other { opacity: .55; }
+  .deckhead { font-size: 12px; color: var(--muted); margin: 10px 0 6px; font-weight: 700; }
+  .deckhead:first-child { margin-top: 0; }
+  .big { font-size: 22px; font-weight: 800; }
+  .meta { font-size: 11.5px; color: var(--muted); }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .stat .v { font-size: 16px; font-weight: 800; }
+  .goods { margin: 8px 0 0; padding: 0; list-style: none; font-size: 12.5px; }
+  .goods li { display: flex; justify-content: space-between; padding: 3px 0; border-bottom: 1px dashed rgba(143,163,189,.18); }
+  .goods li span:last-child { color: var(--muted); }
+  .glabel { font-size: 12px; font-weight: 700; margin-top: 10px; display: flex; gap: 8px; align-items: center; }
+  .dated { font-size: 10px; font-weight: 800; color: #1b2a41; background: var(--accent); padding: 1px 6px; border-radius: 4px; }
+  .missing { font-size: 12.5px; color: var(--muted); background: rgba(143,163,189,.08); border-left: 3px solid var(--line); padding: 7px 10px; border-radius: 4px; margin-top: 8px; }
+  .summary { font-size: 13px; line-height: 1.5; margin: 0 0 8px; }
+  .sources { margin: 0; padding-left: 18px; font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .sources a { color: #b9cbe2; }
+  sup.ref { font-size: 9px; color: var(--link); }
+  .skel { height: 10px; border-radius: 5px; background: linear-gradient(90deg, rgba(143,163,189,.12), rgba(143,163,189,.24), rgba(143,163,189,.12)); background-size: 200% 100%; animation: sh 1.6s infinite linear; margin: 6px 0; }
+  @keyframes sh { to { background-position: -200% 0; } }
+  .pending { font-size: 12px; color: var(--muted); line-height: 1.45; margin-top: 8px; }
+  .pending b { color: var(--text); }
+  .clim { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+  .clim .fact .v { font-size: 15px; }
+  .climo { width: 100%; height: auto; display: block; }
+  .climo text { font-size: 9px; fill: var(--muted); }
+  .climo .bar { fill: rgba(95,168,232,.6); }
+  .climo .bar2 { fill: none; stroke: rgba(170,210,245,.75); stroke-width: 1; stroke-dasharray: 2 2; }
+  .climo .t2 { fill: none; stroke: #f7d9a0; stroke-width: 1.4; stroke-dasharray: 4 3; }
+  .fact .v2 { font-size: 11px; color: var(--muted); margin-top: 1px; }
+  .disagree { font-size: 12px; color: #f3d9a6; background: rgba(245,177,61,.1); border-left: 3px solid var(--accent); padding: 6px 9px; border-radius: 4px; margin-top: 8px; line-height: 1.45; }
+  .climo .t { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+  .climo .td { fill: var(--accent); }
+  .climo .g { stroke: rgba(143,163,189,.15); }
+  .climo .z { stroke: rgba(143,163,189,.4); stroke-dasharray: 3 3; }
+  .ckey { display: flex; gap: 12px; font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+  .ckey i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: rgba(95,168,232,.55); margin-right: 4px; vertical-align: -1px; }
+  .ckey i.t { height: 2px; background: var(--accent); vertical-align: 3px; }
+  .ckey i.b2 { background: none; border: 1px dashed rgba(170,210,245,.75); }
+  .ckey i.t2 { height: 0; border-top: 2px dashed #f7d9a0; background: none; border-radius: 0; vertical-align: 3px; }
+  .ckey { flex-wrap: wrap; row-gap: 2px; }
+  .pfoot { padding: 9px 16px; font-size: 11.5px; color: var(--muted); border-top: 1px solid rgba(143,163,189,.2); flex: none; display: flex; justify-content: space-between; }
+  .empty { padding: 22px 18px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+  .empty h3 { color: var(--text); margin: 0 0 8px; font-size: 17px; }
+  .empty ul { padding-left: 18px; margin: 8px 0; }
+  .empty .tryrow { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+  /* route finder */
+  .rf { padding: 14px 16px; }
+  .rf label { display: block; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 8px 0 4px; }
+  .rf input { width: 100%; border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 8px; padding: 8px 10px; }
+  .rf .row { display: flex; gap: 8px; margin-top: 12px; }
+  .btn { border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 800; background: var(--accent); color: #1b2a41; }
+  .btn.ghost { background: rgba(143,163,189,.16); color: var(--text); }
+  .steps { list-style: none; margin: 14px 0 0; padding: 0; counter-reset: s; }
+  .steps li { display: flex; align-items: center; gap: 10px; padding: 6px 0; font-size: 13.5px; border-bottom: 1px dashed rgba(143,163,189,.18); cursor: pointer; }
+  .steps li::before { counter-increment: s; content: counter(s); width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #1b2a41; font-weight: 800; font-size: 11.5px; display: grid; place-items: center; flex: none; }
+  .steps li.l::before { background: var(--link); color: #fff; }
+  .steps li small { color: var(--muted); margin-left: auto; }
+  .rfmsg { margin-top: 12px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .rfmsg b { color: var(--text); }
+
+  /* placement mock frames */
+  .frames { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 12px; }
+  .frame { background: var(--bg); color: var(--text); border-radius: 12px; padding: 14px; min-height: 170px; position: relative; overflow: hidden; box-shadow: 0 8px 22px rgba(20,35,60,.15); }
+  .frame h5 { margin: 0 0 4px; font-size: 13px; }
+  .frame p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+  .frame .mini { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .fbtn { border-radius: 8px; padding: 7px 12px; font-size: 12.5px; font-weight: 800; background: var(--accent); color: #1b2a41; display: inline-flex; gap: 6px; align-items: center; }
+  .fbtn.ghost { background: rgba(143,163,189,.16); color: var(--text); }
+  .fpill { font-size: 11.5px; padding: 3px 8px; border-radius: 12px; background: rgba(143,163,189,.14); }
+  table.src { border-collapse: collapse; width: 100%; max-width: 1100px; font-size: 13.5px; margin-top: 8px; }
+  table.src th, table.src td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #d5dbe5; vertical-align: top; }
+  table.src th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--page-muted); }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Atlas: an explorable map of every deck</h1>
+  <p class="lead">One map component that works with <b>no tiles at all</b>. Before a game you can browse a deck, see what each place connects to, and open the country details from the other design (<code>country-details-options.html</code>). In a game, the same map sits under the panels in place of <code>MapPlaceholder</code>. Each place is filled with a <b>landscape theme</b> (desert, rainforest, ice, steppe…), drawn as a small pattern on the map and as a postcard header in the details panel.</p>
+  <ul class="points">
+    <li><b>Try it:</b> hover any country to see its connections, click one for details, or pick a deck along the top. Drag to pan, scroll to zoom. The map wraps east to west, so the Oceania deck doesn't break at the date line.</li>
+    <li><b>Connections</b> come from the deck files, the same data as <code>deck-connections.html</code>. Gold lines go to neighbouring places. Transport tiles have no labels on the map: seas and oceans are a faint wave texture on the water, and rivers, roads and railways are thin lines along their real course. Flights and cruises only appear when in focus. Names show on hover. The panel's <b>Transport</b> tab names every link in the deck; hovering an entry lights up where it runs and the places it joins.</li>
+    <li><b>Layout:</b> one slim bar on top (deck, search, and a Layers menu holding the fill mode, all links and the key) and a panel you can hide with ›. On narrow screens the deck tabs become a menu and the panel becomes a bottom sheet; use the <b>Phone</b> switch above the map to see it.</li>
+    <li><b>Route finder</b> (Route tab): pick two places and it shows the shortest chain of tiles that would join them. It's a way to learn the deck before playing.</li>
+    <li><b>Climate</b> in the details panel is real for 224 of the 226 places: monthly temperature and rain averaged over 1991–2020, from the World Bank Climate Change Knowledge Portal. It shows both series the portal has: weather-station records (CRU TS 4.07) as the main figures, and the ERA5 model as a dashed overlay with its own numbers. When they disagree by more than a quarter on rain or 1.5 °C on temperature, the panel says so (Niger: 184 mm from stations, 87 mm from the model). Saint Barthélemy has only the model series. The Falkland Islands and Western Sahara have neither. The facts generator in <code>country-details-options.html</code> would add this as one more field, from the same allowed source.</li>
+    <li>Outlines are Natural Earth 1:10m, US worldview (Kosovo, Western Sahara, Palestine, Taiwan…), simplified to about 750 KB. Real details appear for <b>Slovakia, Niger, Dominica and the Danube</b>, the four places the details mockup researched. Every other place shows where those fields will go.</li>
+  </ul>
+
+  <div class="viewsw" id="viewsw"><button data-view="desk" aria-pressed="true">Desktop</button><button data-view="phone" aria-pressed="false">Phone (390 px)</button></div>
+  <div class="atlas-wrap" id="atlas-wrap">
+  <div class="atlas" id="atlas">
+    <svg id="map" aria-label="World map"><defs id="defs"></defs><g id="cam"></g></svg>
+
+    <div class="topbar">
+      <div class="glass bar">
+        <span class="brand">🧭<span> Atlas</span></span>
+        <div class="decks" id="decks"></div>
+        <select id="deckSel" aria-label="Deck"></select>
+        <span class="sep"></span>
+        <label class="search" title="Find a place">🔎<input id="q" list="names" placeholder="Find…" autocomplete="off"></label>
+        <datalist id="names"></datalist>
+        <span class="sep"></span>
+        <div class="layers" id="layers"><button class="iconbtn" id="layersBtn" aria-haspopup="true">Layers ▾</button>
+          <div class="glass menu" role="menu">
+            <h6>Fill places by</h6>
+            <div class="seg" id="mode">
+              <button data-mode="land" aria-pressed="true" title="Fill by landscape theme">Landscape</button>
+              <button data-mode="region" aria-pressed="false" title="Fill by deck subregion, as on the tiles">Tile colours</button>
+            </div>
+            <button class="tog" id="net" aria-pressed="false">All links in the deck <i></i></button>
+            <button class="tog" id="keyBtn" aria-pressed="false">Show key <i></i></button>
+            <p class="hint" id="nethint">Pick a deck to draw all its links.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="glass pshow" id="pshow">‹ Details</button>
+    <div class="glass legend" id="legend"></div>
+    <div class="glass zoom"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zhome" title="Fit deck">⌂</button></div>
+    <div class="glass tip" id="tip"></div>
+
+    <aside class="glass panel">
+      <div class="grab"></div>
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="place" aria-selected="true">Place</button>
+        <button role="tab" data-tab="transport" aria-selected="false">Transport</button>
+        <button role="tab" data-tab="route" aria-selected="false">Route</button>
+        <button class="pcollapse" id="pcollapse" aria-label="Hide panel" title="Hide panel">›</button>
+      </div>
+      <div class="pbody" id="pbody"></div>
+      <div class="pfoot"><span>Facts generated <b>14 Dec 2026</b></span><span id="pfoot-r"></span></div>
+    </aside>
+  </div>
+  </div>
+
+  <h2>Where the map appears</h2>
+  <p class="note">It's one component with three entry points. The URL holds the deck and place (<code>/atlas?deck=Europe&amp;place=SVK</code>), so any view can be shared as a link.</p>
+  <div class="frames">
+    <div class="frame"><h5>Lobby</h5><p>An "Atlas" button beside "New game" opens the map at the All view. You don't need an account or a game.</p>
+      <div class="mini"><span class="fbtn">＋ New game</span><span class="fbtn ghost">🧭 Atlas</span></div></div>
+    <div class="frame"><h5>Waiting room</h5><p>Before the game starts, "Explore the Europe deck" opens the map filtered to that game's deck, with the route finder ready.</p>
+      <div class="mini"><span class="fpill">Waiting for 2 more players…</span><span class="fbtn ghost">🧭 Explore the Europe deck</span></div></div>
+    <div class="frame"><h5>In a game</h5><p>It replaces <code>MapPlaceholder</code> under the panels. Your route's places get gold rings, and hovering a tile lights up its country (<code>useHoverIso</code>). The details panel is the same sheet the tile ⓘ opens.</p>
+      <div class="mini"><span class="fpill">Route: Austria → Danube → Hungary</span></div></div>
+  </div>
+
+  <h2>Landscape themes</h2>
+  <p class="note">Each place gets one of eleven themes. Each theme has a map pattern and a postcard scene. The themes are assigned by hand in a short table (184 entries) with a fallback by latitude (ice above 66°, boreal above 55°, otherwise temperate), and Caribbean and Pacific places default to <i>Islands</i>. They're there to make the map feel alive, not to be a climate map, so a large varied country (China, the USA, Brazil) gets the one picture most people expect. Hover a theme in the map's legend to see every place that has it.</p>
+  <p class="note"><b>Tile colours</b> mode fills each place with its deck subregion colour, the same colour as the band on its tile, and keeps the theme pattern on top. That way the map and the tiles in your hand match.</p>
+
+  <h2>Decisions (14 Dec 2026, not yet built)</h2>
+  <p class="note">These replace the open questions. The mockup above still shows the earlier behaviour.</p>
+  <ul class="points">
+    <li><b>Themes come from the hand-made table and from data, and a place can have several.</b> Keep the hand-assigned theme from the table. Add themes derived from climate data (for example Köppen zones by land area) and from cultural exports (for example the "Culture of X" sections and export goods in <code>country-facts.json</code>). A place shows every theme that applies: the map pattern could rotate between them or split the fill, and the postcard could show one scene per theme.</li>
+    <li><b>Load the whole globe for now.</b> Don't cut the map down to the game's deck yet. Measured size of the outlines: 794 KB raw, 203 KB gzipped, 177 KB with Brotli. If the server compresses it, that's an acceptable download. Revisit only if it causes problems.</li>
+    <li><b>Tiny places stay as dots of a fixed size on screen</b> at every zoom, as now (Monaco, Vatican City, most Pacific islands).</li>
+    <li><b>Replace the transport badges</b> (built, above). Their labels covered countries and each other. The new design combines two ideas:
+      <ul>
+        <li><b>No labels at rest:</b> draw seas and oceans as a faint area or wave texture on the water, and rivers, roads and railways as thin lines along their real course. Show a name only on hover or when selected.</li>
+        <li><b>A side list:</b> a "Transport in this deck" list beside the map. Hovering an entry lights up its line or area and the places it joins; clicking one selects it.</li>
+      </ul>
+      Rejected for now: icon-only markers, showing only the selected place's links, and collision-aware labels.</li>
+  </ul>
+</div>
+
+<script>
+/*MAPDATA*/
+/*FACTS*/
+/*TRANSPORT*/
+/*CLIMATE*/
+
+/* ---------- themes ---------- */
+const THEMES = {
+  ice:        { name: "Ice and glaciers", base: "#dfe9f2", ink: "#9fb9d1" },
+  boreal:     { name: "Boreal forest",    base: "#4f7d63", ink: "#2b5440" },
+  temperate:  { name: "Fields and woods", base: "#86a86b", ink: "#5a7f45" },
+  mountain:   { name: "Mountains",        base: "#9d917f", ink: "#f2efe9" },
+  desert:     { name: "Desert",           base: "#e0c287", ink: "#b8914e" },
+  steppe:     { name: "Steppe",           base: "#c8bf82", ink: "#988c4c" },
+  savanna:    { name: "Savanna",          base: "#d3a35c", ink: "#8f6428" },
+  rainforest: { name: "Rainforest",       base: "#2f8a5c", ink: "#16583a" },
+  med:        { name: "Mediterranean",    base: "#c79469", ink: "#8a5d3a" },
+  paddy:      { name: "Rice terraces",    base: "#9cc46b", ink: "#5f8f35" },
+  islands:    { name: "Islands and reefs", base: "#7fcfb4", ink: "#2f8f86" },
+};
+const THEME_LIST = {
+  ice: "GRL ISL SJM",
+  boreal: "CAN RUS FIN SWE NOR EST LVA SPM FRO ALA",
+  mountain: "CHE AUT LIE AND NPL BTN TJK KGZ AFG BOL PER CHL LSO ARM GEO SVN MNE ALB XKX MKD BIH ECU RWA BDI ETH",
+  desert: "DZA LBY EGY MRT MLI NER TCD SDN ESH SAU ARE OMN YEM QAT KWT BHR IRQ JOR SYR IRN TKM UZB NAM DJI ERI SOM AUS MEX PAK",
+  steppe: "KAZ MNG ARG URY UKR MDA FLK AZE",
+  savanna: "SEN GMB GNB GIN BFA GHA TGO BEN NGA CAF SSD KEN TZA UGA ZMB ZWE MWI MOZ AGO ZAF SWZ MDG BWA VEN PRY",
+  rainforest: "BRA COL GUY SUR GUF COD COG GAB GNQ CMR CIV LBR SLE IDN MYS BRN PNG LAO MMR SLB CRI PAN NIC HND GTM BLZ TLS SGP SLV",
+  med: "ESP PRT ITA GRC HRV MLT CYP MCO VAT SMR LBN ISR PSE TUN MAR TUR",
+  paddy: "IND BGD LKA VNM THA KHM PHL CHN TWN",
+  islands: "MDV SYC MUS COM STP CPV BHS BMU",
+  temperate: "USA FRA DEU GBR IRL BEL NLD LUX DNK POL CZE SVK HUN ROU BGR SRB BLR LTU JPN KOR PRK NZL",
+};
+const THEME_OF = {};
+for (const [t, s] of Object.entries(THEME_LIST)) for (const c of s.split(" ")) THEME_OF[c] = t;
+const ISLAND_SUBS = new Set(["caribbean", "micronesia", "polynesia", "melanesia"]);
+
+function patternBody(t, ink) {
+  const s = `stroke="${ink}" fill="none" stroke-width="1.3" stroke-linecap="round"`;
+  switch (t) {
+    case "ice": return `<path d="M2 5h6M10 13h5M1 14h3M11 4l3 2" ${s}/>`;
+    case "boreal": return `<path d="M4.5 1.5l3 5.5h-6zM12.5 9.5l3 5.5h-6z" fill="${ink}"/>`;
+    case "temperate": return `<circle cx="4" cy="4" r="2" fill="${ink}"/><circle cx="12" cy="12" r="2" fill="${ink}"/><path d="M9 4h6M1 12h6" ${s} opacity=".6"/>`;
+    case "mountain": return `<path d="M1 8l3.5-5 3.5 5M9 16l3.5-5 3.5 5" ${s} opacity=".85"/>`;
+    case "desert": return `<path d="M0 6q4-4 8 0t8 0M0 14q4-4 8 0t8 0" ${s}/>`;
+    case "steppe": return `<path d="M3 6v-3M5 6v-4M7 6v-3M11 14v-3M13 14v-4M15 14v-3" ${s}/>`;
+    case "savanna": return `<path d="M4.5 8.5v-3" ${s}/><ellipse cx="4.5" cy="5" rx="3.4" ry="1.2" fill="${ink}"/><circle cx="12" cy="13" r="1" fill="${ink}"/>`;
+    case "rainforest": return `<ellipse cx="4" cy="4" rx="3" ry="1.6" transform="rotate(-35 4 4)" fill="${ink}"/><ellipse cx="12" cy="7" rx="3" ry="1.6" transform="rotate(30 12 7)" fill="${ink}"/><ellipse cx="6" cy="12.5" rx="3" ry="1.6" transform="rotate(20 6 12.5)" fill="${ink}"/>`;
+    case "med": return `<path d="M0 6.5h16M0 14.5h16" ${s} opacity=".55"/><circle cx="4" cy="4.5" r="1.5" fill="${ink}"/><circle cx="12" cy="12.5" r="1.5" fill="${ink}"/>`;
+    case "paddy": return `<path d="M0 4q4 2 8 0t8 0M0 9.5q4 2 8 0t8 0M0 15q4 2 8 0t8 0" ${s}/>`;
+    case "islands": return `<path d="M1 6q2-2 4 0t4 0M8 13q2-2 4 0t4 0" ${s}/>`;
+  }
+  return "";
+}
+
+/* ---------- postcard scenes (360×150) ---------- */
+function sceneSvg(t) {
+  const sky = (a, b) => `<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="360" height="150" fill="url(#sky)"/>`;
+  const S = {
+    ice: sky("#1c3a63", "#7fb3d9") + `<path d="M0 40q90-30 180 0t180-10" stroke="#7fe3b8" stroke-width="10" fill="none" opacity=".35"/><path d="M0 105l40-22 30 14 50-30 40 26 60-18 50 20 40-12 50 14v53H0z" fill="#eef5fb"/><path d="M0 125q60-10 120 0t120 0 120-4v29H0z" fill="#cfe2f1"/><path d="M120 67l20 15-10 0zM70 97l-12 12" stroke="#b5cde2" stroke-width="2" fill="none"/>`,
+    boreal: sky("#26476a", "#a9c3cf") + `<path d="M0 110q90-25 180-5t180-10v55H0z" fill="#355f4a"/>` + Array.from({ length: 16 }, (_, i) => { const x = 8 + i * 23 + (i % 3) * 4, h = 40 + (i * 37) % 28; return `<path d="M${x} ${130 - h}l11 ${h * .45}h-6l9 ${h * .3}h-6l9 ${h * .3}h-34l9-${h * .3}h-6l9-${h * .3}h-6z" transform="translate(-6 0)" fill="#1f4433"/>`; }).join("") + `<rect y="128" width="360" height="22" fill="#2b5240"/>`,
+    temperate: sky("#5e9fd6", "#cfe6f4") + `<circle cx="300" cy="34" r="14" fill="#fff4c2"/><path d="M0 100q70-35 150-10t210-5v65H0z" fill="#8db86f"/><path d="M0 120q100-30 200 0t160-6v36H0z" fill="#6f9e52"/><path d="M40 140l60-30M110 146l70-38M190 150l60-36" stroke="#a9c98d" stroke-width="2"/>` + [[70, 88], [96, 92], [250, 86], [272, 90]].map(([x, y]) => `<rect x="${x - 1.5}" y="${y}" width="3" height="10" fill="#5b4632"/><circle cx="${x}" cy="${y - 4}" r="9" fill="#4d7d3a"/>`).join(""),
+    mountain: sky("#4f87c2", "#d7e7f3") + `<path d="M0 150V95l50-45 35 30 55-60 50 55 40-35 60 55 40-25 30 20v60z" fill="#7d7468"/><path d="M140 20l-22 24 12-2 10 8 10-8 12 4z M50 50l-14 13 10-1 4 5 6-6 8 3zM230 40l-14 12 9 0 5 5 6-5 9 1z" fill="#fff"/><path d="M0 150v-30q90-20 180 0t180-12v42z" fill="#5f8a55"/>`,
+    desert: sky("#f0b65d", "#fbe3b0") + `<circle cx="80" cy="44" r="18" fill="#fff6dc"/><path d="M0 105q60-30 130-5t120-10 110 5v55H0z" fill="#e2b56f"/><path d="M0 125q90-25 180 0t180-5v30H0z" fill="#cf9b52"/><path d="M40 112v-28M40 94h-8v-10M40 100h8v-9" stroke="#5f7a3a" stroke-width="5" stroke-linecap="round" fill="none"/>`,
+    steppe: sky("#6ea3d6", "#e3eef7") + `<path d="M40 40q30-12 60 0M180 30q40-14 80 0" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7"/><path d="M0 108h360v42H0z" fill="#cbbf7c"/><path d="M0 108q180-6 360 0" stroke="#b3a663" stroke-width="2" fill="none"/>` + Array.from({ length: 40 }, (_, i) => `<path d="M${i * 9 + 3} ${150 - (i % 4) * 6}v-${8 + (i % 3) * 4}" stroke="#a3964f" stroke-width="2"/>`).join(""),
+    savanna: sky("#e7793d", "#f8c76e") + `<circle cx="180" cy="98" r="34" fill="#ffd98a"/><path d="M0 112h360v38H0z" fill="#b97b35"/><path d="M80 112v-34M80 82q-20-6-30-2M80 82q20-6 34-2" stroke="#3a2614" stroke-width="4" fill="none"/><ellipse cx="80" cy="76" rx="40" ry="8" fill="#3a2614"/><path d="M280 112v-22" stroke="#3a2614" stroke-width="3"/><ellipse cx="280" cy="88" rx="22" ry="5" fill="#3a2614"/>`,
+    rainforest: sky("#4f9c7c", "#bfe3c9") + [["#1f6b47", 60], ["#17573a", 85], ["#0f442c", 112]].map(([c, y]) => `<path d="M0 ${y + 20}` + Array.from({ length: 10 }, (_, i) => `q18 -${22 + (i * 7) % 14} 36 0`).join("") + `V150H0z" fill="${c}"/>`).join("") + `<path d="M300 150q-10-40 10-80M300 70q-26-6-40 10M300 70q24-10 40 4M300 70q-6-22 -24-28" stroke="#0b3221" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+    med: sky("#3c86c9", "#bfe0f4") + `<path d="M0 90h360v60H0z" fill="#2f78b8"/><path d="M150 150V95l60-20 150 10v65z" fill="#d9a77c"/><path d="M160 120h200M175 105h185" stroke="#bf8a5c" stroke-width="3"/>` + [[200, 98], [240, 96], [290, 99], [330, 97], [220, 115], [280, 115], [320, 115]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="6" fill="#6f7f3e"/>`).join("") + `<rect x="250" y="70" width="26" height="22" fill="#fff"/><path d="M247 71l16-10 16 10z" fill="#c4572f"/>`,
+    paddy: sky("#7cb7cf", "#e6f2e1") + [0, 1, 2, 3, 4].map((i) => `<path d="M0 ${70 + i * 18}q90 ${-10 + i * 2} 180 0t180 ${-4}V150H0z" fill="${["#b9d98f", "#a5cd75", "#8fbf5e", "#7cb04d", "#6a9f40"][i]}"/><path d="M0 ${70 + i * 18}q90 ${-10 + i * 2} 180 0t180 ${-4}" stroke="#d9ecc0" stroke-width="2" fill="none"/>`).join(""),
+    islands: sky("#3fa7d6", "#c9ecf5") + `<path d="M0 100h360v50H0z" fill="#1f8fb8"/><path d="M0 118q30-6 60 0t60 0 60 0 60 0 60 0 60 0" stroke="#7fd3ea" stroke-width="2" fill="none"/><ellipse cx="220" cy="102" rx="70" ry="10" fill="#f1dfa8"/><path d="M220 100q4-30 -6-56" stroke="#6b4a2a" stroke-width="5" fill="none"/><path d="M214 44q-26 0 -36 16M214 44q24-4 34 14M214 44q-12-20 -30-20M214 44q16-18 32-14" stroke="#2f8a4f" stroke-width="6" fill="none" stroke-linecap="round"/>`,
+  };
+  return `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice">${S[t] ?? S.temperate}</svg>`;
+}
+const LINK_SCENES = {
+  water: () => `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><rect width="360" height="150" fill="#2c6fa8"/>${[30, 60, 90, 120].map((y, i) => `<path d="M${-20 + i * 9} ${y}q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" stroke="#6fb0e0" stroke-width="3" fill="none" opacity=".7"/>`).join("")}</svg>`,
+  river: () => `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><rect width="360" height="150" fill="#7fa66a"/><path d="M-10 40q80-30 140 20t120 30 120-20" stroke="#3d82bf" stroke-width="30" fill="none"/><path d="M-10 40q80-30 140 20t120 30 120-20" stroke="#6fb0e0" stroke-width="6" fill="none" stroke-dasharray="10 14"/></svg>`,
+  rail: () => `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><rect width="360" height="150" fill="#8d9a7a"/><path d="M0 110h360" stroke="#5b4632" stroke-width="22"/>${Array.from({ length: 24 }, (_, i) => `<rect x="${i * 16}" y="96" width="6" height="28" fill="#3d2f22"/>`).join("")}<path d="M0 103h360M0 117h360" stroke="#c9ced6" stroke-width="3"/><rect x="40" y="62" width="120" height="34" rx="6" fill="#c4572f"/><rect x="50" y="68" width="18" height="12" fill="#cfe0f5"/><rect x="78" y="68" width="18" height="12" fill="#cfe0f5"/><rect x="106" y="68" width="18" height="12" fill="#cfe0f5"/></svg>`,
+  road: () => `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><rect width="360" height="150" fill="#c9b27a"/><path d="M150 0h60l110 150H40z" fill="#4a4f57"/><path d="M180 0v150" stroke="#f5d36b" stroke-width="4" stroke-dasharray="14 12"/></svg>`,
+  air: () => `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><rect width="360" height="150" fill="#5ea2db"/><path d="M40 50q20-10 50 0M220 100q30-14 70 0" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".6"/><path d="M60 120Q180 20 320 60" stroke="#fff" stroke-width="2" stroke-dasharray="6 6" fill="none"/><path d="M300 52l22 6-20 8-4 10-4-2 2-9-12-2-4 5-3-1 3-8z" fill="#fff"/></svg>`,
+  ship: () => `<svg class="scene" viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><rect width="360" height="150" fill="#9fd4ee"/><rect y="98" width="360" height="52" fill="#2c7fb3"/><path d="M90 98h170l-20 22H112z" fill="#fff"/><rect x="120" y="76" width="110" height="22" fill="#fff"/><rect x="140" y="60" width="70" height="16" fill="#f2f2f2"/><rect x="190" y="44" width="14" height="16" fill="#c4572f"/></svg>`,
+};
+const linkKind = (n) => /River|Seaway/.test(n) ? "river" : /Rail|Express|Eurostar|Trans-Siberian/.test(n) ? "rail" : /Highway|Road/.test(n) ? "road" : /Flight|Hopper|Hub/.test(n) ? "air" : /Cruise/.test(n) ? "ship" : "water";
+const LINK_ICON = {
+  water: `<path d="M-5 -1q2.5-2.5 5 0t5 0M-5 3q2.5-2.5 5 0t5 0" stroke="#7fb8ee"/>`,
+  river: `<path d="M-5 -4q5 0 4 4t5 4" stroke="#5fa8e8"/>`,
+  rail: `<path d="M-5 -4v8M5 -4v8M-5 -2h10M-5 2h10" stroke="#c3ccd8"/>`,
+  road: `<path d="M-3 5l2-10M3 5l-2-10M0 -1v2" stroke="#e0bd72"/>`,
+  air: `<path d="M-5 1l10-4-3 5-3 3z" stroke="#dbe8f7"/>`,
+  ship: `<path d="M-5 1h10l-2 3h-6zM-2 1v-4h4v4" stroke="#7fd3ea"/>`,
+};
+const iconSvg = (kind) => `<svg width="18" height="16" viewBox="-7 -7 14 14"><g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${LINK_ICON[kind]}</g></svg>`;
+const KIND_ORDER = ["water", "river", "road", "rail", "ship", "air"];
+const LINK_KIND_NAME = { water: "sea or ocean", river: "river", rail: "railway", road: "road", air: "flights", ship: "cruise" };
+
+/* ---------- projection (same Miller projection as the outlines) ---------- */
+const MY0 = -1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * 84 * Math.PI / 180)) * W / (2 * Math.PI);
+const projLL = ([lon, lat]) => [(lon + 180) / 360 * W, -1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat * Math.PI / 180)) * W / (2 * Math.PI) - MY0];
+const unwrapAround = (pts, ref) => pts.map(([x, y]) => [x + Math.round((ref - x) / W) * W, y]);
+const centroid = (p) => [p.reduce((s, q) => s + q[0], 0) / p.length, p.reduce((s, q) => s + q[1], 0) / p.length];
+const f1 = (v) => Math.round(v * 10) / 10;
+// Catmull-Rom through the points, as cubic Béziers
+function smoothPath(p, closed) {
+  const n = p.length, at = (i) => (closed ? p[(i + n) % n] : p[Math.max(0, Math.min(n - 1, i))]);
+  let s = `M${f1(p[0][0])} ${f1(p[0][1])}`;
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const p0 = at(i - 1), p1 = at(i), p2 = at(i + 1), p3 = at(i + 2);
+    s += `C${f1(p1[0] + (p2[0] - p0[0]) / 6)} ${f1(p1[1] + (p2[1] - p0[1]) / 6)} ${f1(p2[0] - (p3[0] - p1[0]) / 6)} ${f1(p2[1] - (p3[1] - p1[1]) / 6)} ${f1(p2[0])} ${f1(p2[1])}`;
+  }
+  return s + (closed ? "Z" : "");
+}
+
+/* ---------- index the decks ---------- */
+const $ = (id) => document.getElementById(id);
+const DECK_BY_ID = Object.fromEntries(DECKS.map((d) => [d.id, d]));
+const PLACE = {}; // code -> { name, decks: [{ d, sub, copies }], theme }
+for (const d of DECKS) {
+  d.adj = {}; d.tile = {};
+  for (const t of d.tiles) { d.tile[t.c] = t; d.adj[t.c] = new Set(); }
+  for (const [a, b] of d.edges) { d.adj[a]?.add(b); d.adj[b]?.add(a); }
+  // transport geometry and anchor (where a route line meets it and where its name goes)
+  d.tgeo = {};
+  for (const t of d.tiles) {
+    if (!t.c.startsWith("$")) continue;
+    const g = TRANSPORT_GEO[d.id + ":" + t.c] ?? {};
+    const kind = linkKind(t.n);
+    const ms = [...d.adj[t.c]].filter((c) => d.pts[c]);
+    const tg = { kind, box: null };
+    const pts = [];
+    if (g.area) { const p = g.area.map(projLL); tg.d = smoothPath(p, true); tg.anchor = g.at ? projLL(g.at) : centroid(p); pts.push(...p); }
+    if (g.lines) {
+      const ls = g.lines.map((l) => l.map(projLL));
+      tg.d = ls.map((l) => smoothPath(l, false)).join("");
+      const long = ls.reduce((a, b) => (b.length > a.length ? b : a));
+      tg.anchor = long[Math.floor(long.length / 2)];
+      pts.push(...ls.flat());
+    }
+    if (g.hub) { tg.anchor = projLL(g.hub); pts.push(tg.anchor, ...unwrapAround(ms.map((c) => d.pts[c]), tg.anchor[0])); }
+    if (g.from) {
+      // a cruise calls at each place in turn, always sailing to the nearest one not yet visited
+      let cur = projLL(g.from); const route = [cur]; const left = ms.filter((c) => c !== g.skip);
+      while (left.length) {
+        let bi = 0, bd = Infinity;
+        left.forEach((c, i) => { const [x, y] = unwrapAround([d.pts[c]], cur[0])[0]; const dd = Math.hypot(x - cur[0], y - cur[1]); if (dd < bd) { bd = dd; bi = i; } });
+        cur = unwrapAround([d.pts[left[bi]]], cur[0])[0]; route.push(cur); left.splice(bi, 1);
+      }
+      tg.anchor = route[0]; tg.cruise = route; pts.push(...route);
+    }
+    if (!tg.anchor) { tg.anchor = centroid(unwrapAround(ms.map((c) => d.pts[c]), d.pts[ms[0]][0])); pts.push(tg.anchor); }
+    const r = pts[0][0];
+    const up = unwrapAround(pts, r);
+    tg.box = [Math.min(...up.map((p) => p[0])), Math.min(...up.map((p) => p[1])), Math.max(...up.map((p) => p[0])), Math.max(...up.map((p) => p[1]))];
+    d.tgeo[t.c] = tg;
+    d.pts[t.c] = tg.anchor;
+  }
+  for (const t of d.tiles) {
+    if (t.c.startsWith("$")) continue;
+    const p = (PLACE[t.c] ??= { code: t.c, name: t.n, decks: [] });
+    p.decks.push({ d, sub: d.sub[t.c], copies: t.k });
+  }
+}
+for (const c of Object.keys(SHAPES)) PLACE[c] ??= { code: c, name: NE_NAMES[c] ?? c, decks: [] };
+const latOf = (y) => { const yy = -(y + Y_OFF) * 2 * Math.PI / W / 1.25; return (2.5 * Math.atan(Math.exp(yy)) - 0.625 * Math.PI) * 180 / Math.PI; };
+// Y_OFF: map y = projected y - Y0; recover Y0 from the 84°N line
+const Y_OFF = (() => { const phi = 84 * Math.PI / 180; return -1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * phi)) * W / (2 * Math.PI); })();
+for (const p of Object.values(PLACE)) {
+  const s = SHAPES[p.code];
+  const sub = p.decks[0]?.sub;
+  if (THEME_OF[p.code]) p.theme = THEME_OF[p.code];
+  else if (ISLAND_SUBS.has(sub) || (s && (s.box[2] - s.box[0]) * (s.box[3] - s.box[1]) < 30)) p.theme = "islands";
+  else { const lat = Math.abs(latOf(s ? (s.box[1] + s.box[3]) / 2 : 0)); p.theme = lat > 66 ? "ice" : lat > 55 ? "boreal" : "temperate"; }
+}
+// postcard / fly-to box: main landmasses only, unwrapped across the date line
+function mainBox(code) {
+  const s = SHAPES[code]; if (!s) return null;
+  const rings = s.d.split("z").filter(Boolean).map((r) => {
+    let x = 0, y = 0, x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const m of r.matchAll(/([Ml])(-?[\d.]+)[ ,]?(-?[\d.]+)/g)) {
+      if (m[1] === "M") { x = +m[2]; y = +m[3]; } else { x += +m[2]; y += +m[3]; }
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+    }
+    return { r, x0, y0, x1, y1, a: (x1 - x0) * (y1 - y0) };
+  });
+  const big = Math.max(...rings.map((r) => r.a));
+  const main = rings.filter((r) => r.a >= big * 0.04);
+  const xs = main.map((r) => (r.x0 + r.x1) / 2);
+  const wrap = Math.max(...xs) - Math.min(...xs) > W / 2;
+  let b = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const r of main) { const sh = wrap && (r.x0 + r.x1) / 2 < W / 2 ? W : 0; b = [Math.min(b[0], r.x0 + sh), Math.min(b[1], r.y0), Math.max(b[2], r.x1 + sh), Math.max(b[3], r.y1)]; }
+  const top = rings.find((r) => r.a === big);
+  return { box: b, wrap, bigDim: Math.max(top.x1 - top.x0, top.y1 - top.y0) };
+}
+
+/* ---------- state ---------- */
+const ST = { deck: null, mode: "land", sel: null, hover: null, net: false, tab: "place", route: null, themeHi: null, pclosed: false, key: false };
+// a selection is { t: "place", c } or { t: "link", d: deckId, c }
+
+/* ---------- build the map ---------- */
+const svg = $("map"), cam = $("cam"), defs = $("defs");
+// a dot when the main landmass is too small to see or hover (archipelagos have wide boxes but little land)
+const isDot = (c) => { const mb = mainBox(c); return !mb || mb.bigDim < 4; };
+function dotPos(c) {
+  const p = PLACE[c]; const d = p.decks[0]?.d;
+  if (d?.pts[c]) return d.pts[c];
+  const s = SHAPES[c]; return [(s.box[0] + s.box[2]) / 2, (s.box[1] + s.box[3]) / 2];
+}
+function labelPos(c) {
+  const d = PLACE[c].decks[0]?.d;
+  if (d?.pts[c]) return d.pts[c];
+  const s = SHAPES[c]; return [(s.box[0] + s.box[2]) / 2, (s.box[1] + s.box[3]) / 2];
+}
+let grat = "";
+for (let lon = -180; lon <= 180; lon += 30) grat += `M${(lon + 180) / 360 * W} 0V${H}`;
+const landHtml = Object.entries(SHAPES).map(([c, s]) => `<path data-c="${c}" d="${s.d}"/>`).join("");
+const dotHtml = Object.keys(PLACE).filter(isDot).map((c) => { const [x, y] = dotPos(c); return `<circle data-c="${c}" cx="${x}" cy="${y}"/>`; }).join("");
+const labelHtml = Object.values(PLACE).filter((p) => p.decks.length && SHAPES[p.code]).map((p) => { const [x, y] = labelPos(p.code); return `<text data-l="${p.code}" x="${x}" y="${y}">${p.name}</text>`; }).join("");
+// oceans first so the smaller seas sit on top of them
+const LINKS = DECKS.flatMap((d) => Object.entries(d.tgeo).map(([c, g]) => ({ d, c, g, key: d.id + c })));
+const waterHtml = LINKS.filter((l) => l.g.kind === "water" && l.g.d).sort((a, b) => /Ocean/.test(b.d.tile[b.c].n) - /Ocean/.test(a.d.tile[a.c].n))
+  .map((l) => `<path data-td="${l.d.id}" data-tc="${l.c}" d="${l.g.d}"/>`).join("");
+const lineHtml = LINKS.filter((l) => ["river", "road", "rail"].includes(l.g.kind) && l.g.d)
+  .map((l) => `<g data-td="${l.d.id}" data-tc="${l.c}">${l.g.kind === "rail" ? `<path class="tl ties" d="${l.g.d}"/>` : ""}<path class="tl ${l.g.kind}" d="${l.g.d}"/><path class="tlhit" d="${l.g.d}"/></g>`).join("");
+cam.innerHTML = [-W, 0, W].map((dx) => `<g transform="translate(${dx} 0)"><path class="graticule" d="${grat}"/><g class="water">${waterHtml}</g><g class="land">${landHtml}</g><g class="dots">${dotHtml}</g><g class="tlines">${lineHtml}</g><g class="labels">${labelHtml}</g><g class="ovl"></g></g>`).join("");
+const TELS = {}; // deck+code -> transport elements across copies
+cam.querySelectorAll("[data-tc]").forEach((el) => (TELS[el.dataset.td + el.dataset.tc] ??= []).push(el));
+defs.insertAdjacentHTML("beforeend", `<pattern id="p-water" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" fill="rgba(95,160,230,.10)"/><path d="M1 5q2-2 4 0t4 0M9 13q2-2 4 0t4 0" stroke="rgba(140,190,240,.38)" fill="none" stroke-width="1.1" stroke-linecap="round"/></pattern><pattern id="p-water-on" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" fill="rgba(95,160,230,.28)"/><path d="M1 5q2-2 4 0t4 0M9 13q2-2 4 0t4 0" stroke="rgba(190,225,255,.9)" fill="none" stroke-width="1.2" stroke-linecap="round"/></pattern>`);
+const ELS = {}; // code -> shape elements across copies
+cam.querySelectorAll("[data-c]").forEach((el) => (ELS[el.dataset.c] ??= []).push(el));
+const LABELS = [...cam.querySelectorAll("text[data-l]")];
+for (const el of LABELS) el._w = SHAPES[el.dataset.l].box[2] - SHAPES[el.dataset.l].box[0], el._n = el.textContent.length;
+
+/* ---------- patterns ---------- */
+const madePat = new Set();
+function pat(theme, base, ink) {
+  const id = `p-${theme}-${base.slice(1)}`;
+  if (!madePat.has(id)) {
+    madePat.add(id);
+    defs.insertAdjacentHTML("beforeend", `<pattern id="${id}" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" fill="${base}"/>${patternBody(theme, ink)}</pattern>`);
+  }
+  return `url(#${id})`;
+}
+function swatch(theme, base, ink) {
+  return `<svg viewBox="0 0 22 14" width="22" height="14"><defs><pattern id="sw-${theme}-${base.slice(1)}" patternUnits="userSpaceOnUse" width="11" height="11"><g transform="scale(.6875)"><rect width="16" height="16" fill="${base}"/>${patternBody(theme, ink)}</g></pattern></defs><rect width="22" height="14" fill="url(#sw-${theme}-${base.slice(1)})"/></svg>`;
+}
+function fillFor(c) {
+  const p = PLACE[c];
+  const th = THEMES[p.theme];
+  const inDeck = ST.deck ? p.decks.find((x) => x.d.id === ST.deck) : p.decks[0];
+  if (!inDeck) return { cls: ST.deck ? "off" : "none", f: "", b: "" };
+  if (ST.mode === "region") {
+    const col = inDeck.d.subregions[inDeck.sub]?.color ?? "#8fa3bd";
+    return { cls: "", f: pat(p.theme, col, "rgba(255,255,255,.38)"), b: col };
+  }
+  return { cls: "", f: pat(p.theme, th.base, th.ink), b: th.base };
+}
+function paint() {
+  for (const [c, els] of Object.entries(ELS)) {
+    const { cls, f, b } = fillFor(c);
+    for (const el of els) {
+      el.classList.toggle("off", cls === "off"); el.classList.toggle("none", cls === "none");
+      el.style.setProperty("--f", f || "#20314a"); el.style.setProperty("--b", b || "#20314a");
+    }
+  }
+  renderLegend();
+}
+
+/* ---------- camera ---------- */
+const CAM = { x: W / 2, y: H * 0.45, k: 1 };
+let VW = 1, VH = 1;
+function minK() { return VW / W; }
+function applyCam() {
+  CAM.k = Math.max(minK(), Math.min(60, CAM.k));
+  CAM.x = ((CAM.x % W) + W) % W;
+  const half = VH / 2 / CAM.k;
+  CAM.y = H < 2 * half ? H / 2 : Math.max(half, Math.min(H - half, CAM.y));
+  cam.setAttribute("transform", `translate(${VW / 2 - CAM.x * CAM.k} ${VH / 2 - CAM.y * CAM.k}) scale(${CAM.k})`);
+  svg.style.setProperty("--inv", 1 / CAM.k);
+  svg.style.setProperty("--dotr", `${(CAM.k > 6 ? 4 : 3.4) / CAM.k}px`);
+  scheduleZoomWork();
+}
+let zoomWorkPending = false, lastPatK = 0;
+function scheduleZoomWork() {
+  if (zoomWorkPending) return; zoomWorkPending = true;
+  requestAnimationFrame(() => {
+    zoomWorkPending = false;
+    const k = CAM.k;
+    // patterns keep a constant on-screen size, in steps so they don't redraw every frame
+    const pk = Math.pow(1.35, Math.round(Math.log(k) / Math.log(1.35)));
+    if (pk !== lastPatK) { lastPatK = pk; const s = 0.9 / pk; defs.querySelectorAll("pattern.pat").forEach((p) => p.setAttribute("patternTransform", `scale(${s})`)); }
+    for (const el of LABELS) el.classList.toggle("show", el._w * k > el._n * 6.6 + 10 && (!ST.deck || PLACE[el.dataset.l].decks.some((x) => x.d.id === ST.deck)));
+  });
+}
+const atlas = document.getElementById("atlas");
+const isMobile = () => atlas.clientWidth <= 700;
+// how much of the map the panel covers: a column on the right, or a bottom sheet when narrow
+function layout() {
+  const m = isMobile();
+  atlas.classList.toggle("mobile", m); atlas.classList.toggle("pclosed", ST.pclosed); atlas.classList.toggle("key", ST.key);
+  const sheet = ST.pclosed ? 58 : Math.round(VH * 0.52);
+  atlas.style.setProperty("--sheet", sheet + "px");
+  atlas.style.setProperty("--pr", (!m && !ST.pclosed ? 360 : 0) + "px");
+  atlas.style.setProperty("--pb", (m ? sheet : 0) + "px");
+  const pc = document.getElementById("pcollapse");
+  if (pc) { pc.textContent = m ? (ST.pclosed ? "▴" : "▾") : "›"; pc.title = ST.pclosed ? "Show panel" : "Hide panel"; }
+}
+function insets() {
+  const m = isMobile();
+  return { t: m ? 56 : 60, r: !m && !ST.pclosed ? 360 : 0, b: m ? (ST.pclosed ? 58 : Math.round(VH * 0.52)) : 0, l: 0 };
+}
+function resize() { const r = svg.getBoundingClientRect(); VW = r.width; VH = r.height; layout(); applyCam(); }
+new ResizeObserver(resize).observe(svg);
+
+let anim = null;
+function flyTo(box, opts = {}) {
+  // fit the box into the part of the map left of the panel
+  // fit the box into the part of the map the panel and top bar leave free
+  const ins = insets(), pad = Math.min(opts.pad ?? 50, isMobile() ? 18 : 99);
+  const uw = Math.max(80, VW - ins.l - ins.r - pad * 2), uh = Math.max(80, VH - ins.t - ins.b - pad * 2);
+  const k = Math.min(uw / Math.max(box[2] - box[0], 1), uh / Math.max(box[3] - box[1], 1), opts.maxK ?? 40);
+  const cx = ins.l + (VW - ins.l - ins.r) / 2, cy = ins.t + (VH - ins.t - ins.b) / 2;
+  const tx = (box[0] + box[2]) / 2 - (cx - VW / 2) / k, ty = (box[1] + box[3]) / 2 - (cy - VH / 2) / k;
+  let fx = CAM.x; const dx = tx - fx; const wrapDx = dx - Math.round(dx / W) * W;
+  const from = { x: CAM.x, y: CAM.y, k: CAM.k }, to = { x: fx + wrapDx, y: ty, k };
+  cancelAnimationFrame(anim);
+  const t0 = performance.now(), dur = 600;
+  svg.classList.add("panning");
+  const step = (now) => {
+    const t = Math.min(1, (now - t0) / dur), e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const lk = Math.log(from.k) + (Math.log(to.k) - Math.log(from.k)) * e;
+    CAM.k = Math.exp(lk); CAM.x = from.x + (to.x - from.x) * e; CAM.y = from.y + (to.y - from.y) * e;
+    applyCam();
+    if (t < 1) anim = requestAnimationFrame(step); else svg.classList.remove("panning");
+  };
+  anim = requestAnimationFrame(step);
+}
+function deckBox(d) {
+  const xs = [], ys = [];
+  let ref = null;
+  for (const [c, [x, y]] of Object.entries(d.pts)) { if (c.startsWith("$")) continue; let xx = x; if (ref == null) ref = x; else xx += Math.round((ref - x) / W) * W; xs.push(xx); ys.push(y); }
+  // Oceania: centre the unwrapped spread
+  return [Math.min(...xs) - 30, Math.min(...ys) - 40, Math.max(...xs) + 30, Math.max(...ys) + 40];
+}
+function home() {
+  if (ST.deck) flyTo(deckBox(DECK_BY_ID[ST.deck]), { pad: 30 });
+  else flyTo([0, 60, W, H - 40], { pad: 10 });
+}
+
+/* pan + zoom */
+let drag = null;
+svg.addEventListener("pointerdown", (e) => {
+  if (e.button !== 0) return;
+  drag = { x: e.clientX, y: e.clientY, cx: CAM.x, cy: CAM.y, moved: false };
+  svg.setPointerCapture(e.pointerId);
+});
+svg.addEventListener("pointermove", (e) => {
+  if (drag) {
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved && Math.hypot(dx, dy) > 4) { drag.moved = true; svg.classList.add("dragging", "panning"); hideTip(); }
+    if (drag.moved) { CAM.x = drag.cx - dx / CAM.k; CAM.y = drag.cy - dy / CAM.k; applyCam(); return; }
+  }
+  onHover(e);
+});
+svg.addEventListener("pointerup", (e) => {
+  const wasDrag = drag?.moved; drag = null;
+  svg.classList.remove("dragging", "panning");
+  if (!wasDrag) onClick(e);
+});
+svg.addEventListener("pointerleave", () => { if (!drag) { setHover(null); hideTip(); } });
+svg.addEventListener("wheel", (e) => {
+  e.preventDefault();
+  const r = svg.getBoundingClientRect();
+  const mx = e.clientX - r.left, my = e.clientY - r.top;
+  const wx = CAM.x + (mx - VW / 2) / CAM.k, wy = CAM.y + (my - VH / 2) / CAM.k;
+  CAM.k *= Math.exp(-e.deltaY * 0.0015);
+  CAM.k = Math.max(minK(), Math.min(60, CAM.k));
+  CAM.x = wx - (mx - VW / 2) / CAM.k; CAM.y = wy - (my - VH / 2) / CAM.k;
+  applyCam();
+}, { passive: false });
+const zoomBy = (f) => { cancelAnimationFrame(anim); CAM.k *= f; applyCam(); };
+$("zin").onclick = () => zoomBy(1.6); $("zout").onclick = () => zoomBy(1 / 1.6); $("zhome").onclick = home;
+
+/* ---------- hover, tooltip, selection ---------- */
+const tip = $("tip");
+function hideTip() { tip.style.display = "none"; }
+function targetOf(e) {
+  // the svg holds pointer capture during a press, so hit-test where the pointer is
+  const el = document.elementFromPoint(e.clientX, e.clientY) ?? e.target;
+  const b = el.closest?.("[data-tc]"); if (b) return { t: "link", d: b.dataset.td, c: b.dataset.tc };
+  const p = el.closest?.("[data-c]"); if (p) return { t: "place", c: p.dataset.c };
+  const s = el.closest?.(".stop"); if (s) return { t: "place", c: s.dataset.c };
+  return null;
+}
+const same = (a, b) => a === b || (a && b && a.t === b.t && a.c === b.c && a.d === b.d);
+function onHover(e) {
+  const t = targetOf(e);
+  if (!same(t, ST.hover)) setHover(t);
+  if (!t) return hideTip();
+  const r = $("atlas").getBoundingClientRect();
+  tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX - r.left, r.width - 290) + "px";
+  tip.style.top = (e.clientY - r.top) + "px";
+  tip.innerHTML = tipHtml(t);
+}
+function tipHtml(t) {
+  if (t.t === "link") { const d = DECK_BY_ID[t.d]; const tl = d.tile[t.c]; return `<b>${tl.n}</b><span>Transport · ${LINK_KIND_NAME[linkKind(tl.n)]} · ${d.name}<br>Joins ${[...d.adj[t.c]].filter((x) => x[0] !== "$").length} places · click for details</span>`; }
+  const p = PLACE[t.c];
+  if (!p.decks.length) return `<b>${p.name}</b><span>Not in any deck</span>`;
+  const ds = p.decks.map((x) => `${x.d.name}${x.copies > 1 ? " ×" + x.copies : ""}`).join(", ");
+  const n = new Set(p.decks.filter((x) => !ST.deck || x.d.id === ST.deck).flatMap((x) => [...x.d.adj[t.c]])).size;
+  return `<b>${p.name}</b><span>${THEMES[p.theme].name} · ${ds}<br>${n} connection${n === 1 ? "" : "s"} · click for details</span>`;
+}
+function onClick(e) {
+  const t = targetOf(e);
+  select(t, { fly: false });
+}
+function select(t, { fly = true } = {}) {
+  ST.sel = t; ST.tab = "place";
+  if (t && ST.pclosed) { ST.pclosed = false; layout(); }
+  if (t?.t === "place" && ST.deck && !PLACE[t.c].decks.some((x) => x.d.id === ST.deck) && PLACE[t.c].decks.length) {
+    // jumped to a place outside the current deck: follow it
+    ST.deck = PLACE[t.c].decks[0].d.id; paint(); renderDecks(); renderTList();
+  }
+  if (fly && t?.t === "place") flyTo(placeBox(t.c), { maxK: 9 });
+  if (fly && t?.t === "link") { const b = DECK_BY_ID[t.d].tgeo[t.c].box; flyTo([b[0] - 15, b[1] - 15, b[2] + 15, b[3] + 15], { maxK: 10 }); }
+  renderPanel(); highlight(); syncUrl();
+}
+function placeBox(c) {
+  const mb = mainBox(c);
+  const [px, py] = dotPos(c);
+  let b = mb ? [...mb.box] : [px - 20, py - 15, px + 20, py + 15];
+  const ref = (b[0] + b[2]) / 2;
+  // pull in the neighbours, but not ones on the far side of a huge country
+  for (const x of PLACE[c].decks) {
+    if (ST.deck && x.d.id !== ST.deck) continue;
+    for (const n of x.d.adj[c]) {
+      if (n[0] === "$" || !x.d.pts[n]) continue;
+      let [nx, ny] = x.d.pts[n]; nx += Math.round((ref - nx) / W) * W;
+      b = [Math.min(b[0], nx - 8), Math.min(b[1], ny - 8), Math.max(b[2], nx + 8), Math.max(b[3], ny + 8)];
+    }
+  }
+  return b;
+}
+function setHover(t) { ST.hover = t; highlight(); }
+
+/* the focus is the hovered thing, else the selection */
+function related(f) {
+  // -> { places: Set, links: [{d, c}], arcs: [[from, to, kind]] }
+  const out = { places: new Set(), links: [], arcs: [] };
+  if (!f) return out;
+  if (f.t === "link") {
+    const d = DECK_BY_ID[f.d];
+    for (const c of d.adj[f.c]) if (!c.startsWith("$")) out.places.add(c);
+    out.links.push({ d: f.d, c: f.c });
+    return out;
+  }
+  const p = PLACE[f.c];
+  for (const x of p.decks) {
+    if (ST.deck && x.d.id !== ST.deck) continue;
+    const from = x.d.pts[f.c]; if (!from) continue;
+    for (const c of x.d.adj[f.c]) {
+      if (c.startsWith("$")) out.links.push({ d: x.d.id, c, from: f.c });
+      else { out.places.add(c); if (x.d.pts[c]) out.arcs.push([from, x.d.pts[c], "land"]); }
+    }
+  }
+  return out;
+}
+function arcPath([x1, y1], [x2, y2]) {
+  x2 += Math.round((x1 - x2) / W) * W;
+  const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, dx = x2 - x1, dy = y2 - y1;
+  const bend = 0.18;
+  return `M${x1} ${y1}Q${mx - dy * bend} ${my + dx * bend} ${x2} ${y2}`;
+}
+function nameTag([x, y], text) {
+  const w = 22 + text.length * 6.6;
+  return `<g class="tname" transform="translate(${x} ${y})"><g><rect x="${-w / 2}" y="-11" width="${w}" height="22" rx="11"/><text y="0.5">${text}</text></g></g>`;
+}
+function highlight() {
+  const f = ST.hover ?? ST.sel;
+  const rel = related(f);
+  const route = ST.tab === "route" && ST.route?.path ? ST.route : null;
+  const rset = new Set(route ? route.path : []);
+  for (const [c, els] of Object.entries(ELS)) {
+    const isF = f?.t === "place" && f.c === c, isN = rel.places.has(c), isR = rset.has(c);
+    const isT = ST.themeHi && PLACE[c].theme === ST.themeHi && !els[0].classList.contains("off");
+    for (const el of els) { el.classList.toggle("focus", isF); el.classList.toggle("nb", isN && !isF); el.classList.toggle("rt", isR && !isF); el.classList.toggle("theme-hi", !!isT); }
+  }
+  svg.classList.toggle("has-focus", !!f || !!route);
+  svg.classList.toggle("has-theme", !!ST.themeHi);
+
+  // overlay: network, arcs, transport badges, route
+  let h = "";
+  const deck = ST.deck ? DECK_BY_ID[ST.deck] : null;
+  if (deck && ST.net) for (const [a, b] of deck.edges) if (deck.pts[a] && deck.pts[b]) h += `<path class="arc net ${a[0] === "$" || b[0] === "$" ? "link-arc" : ""}" d="${arcPath(deck.pts[a], deck.pts[b])}"/>`;
+  if (!route) for (const [a, b, k] of rel.arcs) if (a && b) h += `<path class="arc ${k}-arc" d="${arcPath(a, b)}"/>`;
+  if (route) {
+    const d = DECK_BY_ID[route.deck];
+    const pts = route.path.map((c) => d.pts[c]).filter(Boolean);
+    for (let i = 1; i < pts.length; i++) h += `<path class="arc route" d="${arcPath(pts[i - 1], pts[i])}"/>`;
+  }
+  // transport: geometry is always there in the deck view; focus lights it up and names it
+  const on = new Set(rel.links.map((l) => l.d + l.c));
+  if (route) for (const c of route.path) if (c[0] === "$") on.add(route.deck + c);
+  const named = [];
+  if (f?.t === "link") named.push([f.d, f.c]);
+  if (route) for (const c of route.path) if (c[0] === "$") named.push([route.deck, c]);
+  const dimRest = !!(f || route);
+  for (const [k, els] of Object.entries(TELS)) {
+    const isOn = on.has(k), d = els[0].dataset.td;
+    const isWater = els[0].tagName === "path";
+    // at rest: the shown deck's seas; every deck's rivers, roads and railways in the All view
+    const visible = isOn || (ST.deck ? d === ST.deck : !isWater);
+    for (const el of els) { el.classList.toggle("on", isOn); el.classList.toggle("hide", !visible); el.classList.toggle("dim", visible && !isOn && dimRest); }
+  }
+  // flights and cruises have no line at rest: draw them when they're in focus
+  for (const k of on) {
+    const l = LINKS.find((x) => x.key === k); if (!l) continue;
+    const focusLink = (f?.t === "link" && f.d === l.d.id && f.c === l.c) || (route && route.deck === l.d.id && route.path.includes(l.c));
+    if (l.g.kind === "air") {
+      const to = focusLink ? [...l.d.adj[l.c]].filter((c) => c[0] !== "$") : rel.links.filter((x) => x.d + x.c === k).map((x) => x.from);
+      for (const c of to) if (l.d.pts[c]) h += `<path class="arc air" d="${arcPath(l.g.anchor, l.d.pts[c])}"/>`;
+      h += `<circle class="hubdot" cx="${l.g.anchor[0]}" cy="${l.g.anchor[1]}"/>`;
+    }
+    if (l.g.kind === "ship" && focusLink) h += `<path class="arc ship" d="${smoothPath(l.g.cruise, false)}"/><circle class="hubdot ship" cx="${l.g.anchor[0]}" cy="${l.g.anchor[1]}"/>`;
+  }
+  for (const [dk, c] of named) { const d = DECK_BY_ID[dk]; h += nameTag(d.tgeo[c].anchor, d.tile[c].n); }
+  if (route) {
+    const d = DECK_BY_ID[route.deck];
+    route.path.forEach((c, i) => { if (c[0] === "$" || !d.pts[c]) return; const [x, y] = d.pts[c]; h += `<g class="stop" data-c="${c}" transform="translate(${x} ${y})"><g><circle r="9"/><text>${i + 1}</text></g></g>`; });
+  }
+  cam.querySelectorAll(".ovl").forEach((g) => (g.innerHTML = h));
+  // side list follows the focus
+  const sel = ST.sel?.t === "link" ? ST.sel.d + ST.sel.c : null;
+  $("pbody").querySelectorAll(".trow").forEach((r) => {
+    const k = r.dataset.td + r.dataset.tc;
+    r.classList.toggle("on", on.has(k)); r.classList.toggle("sel", k === sel); r.classList.toggle("dim", dimRest && !on.has(k));
+  });
+}
+
+/* ---------- top bar ---------- */
+function deckInfoHtml() {
+  if (ST.deck) {
+    const d = DECK_BY_ID[ST.deck];
+    const places = d.tiles.filter((t) => t.c[0] !== "$"), links = d.tiles.filter((t) => t.c[0] === "$");
+    const copies = d.tiles.reduce((s, t) => s + t.k, 0);
+    return `<b>${d.name} deck</b> · ${places.length} places · ${links.length} transport links · ${copies} tiles · ${d.edges.length} connections`;
+  }
+  const n = Object.values(PLACE).filter((p) => p.decks.length).length;
+  return `<b>All decks</b> · ${n} places in ${DECKS.length} decks. Grey land isn't in any deck.`;
+}
+function renderDecks() {
+  $("decks").innerHTML = [`<button data-deck="" aria-pressed="${!ST.deck}">All</button>`, ...DECKS.map((d) => `<button data-deck="${d.id}" aria-pressed="${ST.deck === d.id}">${d.name.replace("North ", "N. ").replace("South ", "S. ")}</button>`)].join("");
+  $("deckSel").innerHTML = [`<option value="">All decks</option>`, ...DECKS.map((d) => `<option value="${d.id}" ${ST.deck === d.id ? "selected" : ""}>${d.name}</option>`)].join("");
+  $("net").disabled = !ST.deck; $("nethint").style.display = ST.deck ? "none" : "block";
+}
+function setDeck(id) {
+  ST.deck = id || null; ST.route = null;
+  if (ST.sel?.t === "link" && ST.sel.d !== ST.deck) ST.sel = null;
+  if (ST.sel?.t === "place" && ST.deck && !PLACE[ST.sel.c].decks.some((x) => x.d.id === ST.deck)) ST.sel = null;
+  renderDecks(); paint(); renderPanel(); highlight(); home(); scheduleZoomWork(); syncUrl();
+}
+$("decks").onclick = (e) => { const b = e.target.closest("button"); if (b) setDeck(b.dataset.deck); };
+$("deckSel").onchange = (e) => setDeck(e.target.value);
+$("layersBtn").onclick = (e) => { e.stopPropagation(); $("layers").classList.toggle("open"); };
+document.addEventListener("pointerdown", (e) => { if (!e.target.closest("#layers")) $("layers").classList.remove("open"); });
+$("keyBtn").onclick = () => { ST.key = !ST.key; $("keyBtn").setAttribute("aria-pressed", ST.key); layout(); };
+$("pcollapse").onclick = () => { ST.pclosed = !ST.pclosed; layout(); };
+$("pshow").onclick = () => { ST.pclosed = false; layout(); };
+$("viewsw").onclick = (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  $("viewsw").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  $("atlas-wrap").classList.toggle("phone", b.dataset.view === "phone");
+  requestAnimationFrame(() => { resize(); home(); });
+};
+$("mode").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; ST.mode = b.dataset.mode; $("mode").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); paint(); renderPanel(); };
+$("net").onclick = () => { if (!ST.deck) return; ST.net = !ST.net; $("net").setAttribute("aria-pressed", ST.net); highlight(); };
+$("names").innerHTML = Object.values(PLACE).filter((p) => p.decks.length).map((p) => p.name).sort().map((n) => `<option value="${n}">`).join("");
+const byName = (n) => Object.values(PLACE).find((p) => p.name.toLowerCase() === n.trim().toLowerCase());
+$("q").addEventListener("change", (e) => { const p = byName(e.target.value); if (p) { select({ t: "place", c: p.code }); e.target.value = ""; e.target.blur(); } });
+
+function renderTList() { if (ST.tab === "transport") renderPanel(); }
+function transportTabHtml() {
+  const ds = ST.deck ? [DECK_BY_ID[ST.deck]] : DECKS;
+  const rows = ds.map((d) => {
+    const ls = Object.entries(d.tgeo).sort((a, b) => KIND_ORDER.indexOf(a[1].kind) - KIND_ORDER.indexOf(b[1].kind) || d.tile[a[0]].n.localeCompare(d.tile[b[0]].n));
+    return (ST.deck ? "" : `<div class="tgroup">${d.name}</div>`) + ls.map(([c, g]) => { const n = [...d.adj[c]].filter((x) => x[0] !== "$").length; return `<button class="trow" data-td="${d.id}" data-tc="${c}" title="${LINK_KIND_NAME[g.kind]} · joins ${n} places">${iconSvg(g.kind)}${d.tile[c].n}<small>${n}</small></button>`; }).join("");
+  }).join("");
+  return `<div class="tl-head">${deckInfoHtml()}<br>Hover a link to see where it runs and what it joins.</div><div class="tl-rows">${rows}</div>`;
+}
+$("pbody").addEventListener("mouseover", (e) => { const r = e.target.closest(".trow"); const t = r ? { t: "link", d: r.dataset.td, c: r.dataset.tc } : null; if (!same(t, ST.hover)) setHover(t); });
+$("pbody").addEventListener("mouseleave", () => { if (ST.hover) setHover(null); });
+
+function renderLegend() {
+  const lg = $("legend");
+  let items;
+  if (ST.mode === "land") {
+    items = Object.entries(THEMES).map(([k, t]) => `<span class="it" data-theme="${k}"><span class="sw">${swatch(k, t.base, t.ink)}</span>${t.name}</span>`).join("");
+    lg.innerHTML = `<h5>Landscape themes · hover to find them</h5><div class="items">${items}</div>`;
+  } else {
+    const ds = ST.deck ? [DECK_BY_ID[ST.deck]] : DECKS;
+    items = ds.flatMap((d) => Object.values(d.subregions).map((s) => `<span class="it"><span class="sw" style="background:${s.color}"></span>${s.name}${ST.deck ? "" : ` <span style="color:var(--muted)">· ${d.name}</span>`}</span>`)).join("");
+    lg.innerHTML = `<h5>Tile colours · deck subregions</h5><div class="items" style="${ST.deck ? "" : "max-height:84px;overflow:auto"}">${items}</div>`;
+  }
+  lg.innerHTML += `<div class="keys"><span><i></i>neighbour</span><span><i class="sea"></i>sea</span><span><i class="rv"></i>river</span><span><i class="rd"></i>road</span><span><i class="rl"></i>rail</span><span><i class="r"></i>route</span></div>`;
+}
+$("legend").addEventListener("mouseover", (e) => { const it = e.target.closest("[data-theme]"); const t = it?.dataset.theme ?? null; if (t !== ST.themeHi) { ST.themeHi = t; highlight(); } });
+$("legend").addEventListener("mouseleave", () => { ST.themeHi = null; highlight(); });
+
+/* ---------- panel ---------- */
+const fmtNum = (n) => n.toLocaleString("en-US");
+const fmtMoney = (n) => n >= 1e9 ? `US$${(n / 1e9).toFixed(n >= 1e10 ? 1 : 2)} billion` : `US$${Math.round(n / 1e6)} million`;
+const ref = (n) => `<sup class="ref">[${n}]</sup>`;
+const NOW_YEAR = 2026;
+function chip(c, d, other) {
+  if (c[0] === "$") { const t = d.tile[c]; return `<button class="chip link" data-go-link="${c}" data-d="${d.id}">${t.n}</button>`; }
+  const p = PLACE[c]; const x = p.decks.find((y) => y.d === d) ?? p.decks[0];
+  const col = x ? x.d.subregions[x.sub]?.color : "#8fa3bd";
+  return `<button class="chip ${other ? "other" : ""}" data-go="${c}"><span class="dot" style="background:${col}"></span>${p.name}</button>`;
+}
+function silhouette(c) {
+  const mb = mainBox(c); if (!mb) return "";
+  const [x0, y0, x1, y1] = mb.box; const pad = Math.max(x1 - x0, y1 - y0) * 0.06;
+  const d = SHAPES[c].d;
+  const k = 0.7 / Math.max((x1 - x0) / 120, (y1 - y0) / 100, 0.001);
+  return `<svg class="sil" viewBox="${x0 - pad} ${y0 - pad} ${x1 - x0 + 2 * pad} ${y1 - y0 + 2 * pad}" preserveAspectRatio="xMaxYMin meet"><g fill="rgba(255,255,255,.92)" stroke="rgba(14,26,43,.5)" stroke-width="${1.2 / k}"><path d="${d}"/>${mb.wrap ? `<path d="${d}" transform="translate(${W} 0)"/>` : ""}</g></svg>`;
+}
+function goodsBlock(label, g, p) {
+  if (!g) return `<div class="glabel">${label}</div><div class="missing">Not listed by an allowed source. <a href="#" style="color:#b9cbe2">${p.goodsArticle ?? "Economy article"} ↗</a></div>`;
+  const dated = g.year && NOW_YEAR - g.year > 5 ? `<span class="dated">DATED · ${g.year}</span>` : "";
+  return `<div class="glabel">${label}${ref(g.src)} <span class="meta">${g.year ?? "year not given"}</span>${dated}</div><ul class="goods">${g.items.map((i) => `<li><span>${i[0]}</span><span>${i[1] != null ? i[1] + "%" : ""}</span></li>`).join("")}</ul>`;
+}
+function factsHtml(code) {
+  const f = PLACES[code];
+  if (!f) {
+    return `<div class="sec"><h4>Population · trade · culture</h4>
+      <div class="skel" style="width:40%;height:18px"></div><div class="skel" style="width:70%"></div><div class="skel" style="width:85%"></div><div class="skel" style="width:60%"></div>
+      <div class="pending">These come from <b>country-facts.json</b>, built by the facts generator in <code>country-details-options.html</code> (World Bank, Wikidata, Wikipedia). In this mockup only Slovakia, Niger, Dominica and the Danube have them. <button class="chip" data-go="SVK" style="margin-top:6px">See Slovakia</button></div></div>`;
+  }
+  let h = "";
+  if (!f.transport) {
+    const totals = f.exportsTotal
+      ? `<div class="stats"><div class="stat"><div class="meta">Exports · ${f.exportsTotal.year}${ref(f.exportsTotal.src)}</div><div class="v">${fmtMoney(f.exportsTotal.value)}</div></div><div class="stat"><div class="meta">Imports · ${f.importsTotal.year}${ref(f.importsTotal.src)}</div><div class="v">${fmtMoney(f.importsTotal.value)}</div></div></div>`
+      : `<div class="missing" style="margin-top:0">Trade totals not available. ${f.totalsNote}</div>`;
+    h += `<div class="sec"><h4>Population</h4><div class="big">${fmtNum(f.population.value)}</div><div class="meta">${f.population.year} estimate${ref(f.population.src)}</div></div>
+      <div class="sec"><h4>Trade</h4>${totals}${goodsBlock("Main exports", f.exportGoods, f)}${goodsBlock("Main imports", f.importGoods, f)}</div>`;
+  }
+  const c = f.culture;
+  h += `<div class="sec"><h4>${f.transport ? "About" : "Culture"}</h4><p class="summary">${c.summary}${ref(c.src)}</p><div class="chips">${c.sections.map((s) => `<a class="chip" href="${WP(c.article, c.oldid)}#${encodeURIComponent(s.replace(/ /g, "_"))}" target="_blank" rel="noopener" style="text-decoration:none">${s} ↗</a>`).join("")}</div></div>`;
+  h += `<div class="sec"><h4>Sources</h4><ol class="sources">${f.sources.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join("")}</ol></div>`;
+  return h;
+}
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const CCKP = "https://climateknowledgeportal.worldbank.org/";
+// main = station records (CRU) when present, alt = model (ERA5) drawn as a dashed ghost
+function climograph(main, alt) {
+  const [tas, pr] = main;
+  const allT = alt ? tas.concat(alt[0]) : tas, allP = alt ? pr.concat(alt[1]) : pr;
+  const w = 344, h = 128, l = 30, r = 30, top = 8, bot = 18, iw = w - l - r, ih = h - top - bot;
+  const pMax = Math.max(50, Math.ceil(Math.max(...allP) / 50) * 50);
+  const tLo = Math.min(0, Math.floor(Math.min(...allT) / 10) * 10), tHi = Math.max(tLo + 20, Math.ceil(Math.max(...allT) / 10) * 10);
+  const bx = (i) => l + (i + 0.5) * iw / 12, py = (v) => top + ih - v / pMax * ih, ty = (v) => top + ih - (v - tLo) / (tHi - tLo) * ih;
+  const bw = iw / 15;
+  let s = `<svg class="climo" viewBox="0 0 ${w} ${h}">`;
+  for (let k = 0; k <= 2; k++) { const y = top + ih * k / 2; s += `<line class="g" x1="${l}" x2="${w - r}" y1="${y}" y2="${y}"/><text x="${l - 4}" y="${y + 3}" text-anchor="end">${Math.round(pMax * (2 - k) / 2)}</text><text x="${w - r + 4}" y="${y + 3}">${Math.round(tLo + (tHi - tLo) * (2 - k) / 2)}°</text>`; }
+  if (tLo < 0 && tHi > 0) s += `<line class="z" x1="${l}" x2="${w - r}" y1="${ty(0)}" y2="${ty(0)}"/>`;
+  pr.forEach((v, i) => { s += `<rect class="bar" x="${bx(i) - bw / 2}" width="${bw}" y="${py(v)}" height="${top + ih - py(v)}" rx="1.5"><title>${MONTHS[i]}: ${v} mm${alt ? " (stations)" : ""}</title></rect>`; });
+  if (alt) alt[1].forEach((v, i) => { s += `<rect class="bar2" x="${bx(i) - bw / 2}" width="${bw}" y="${py(v)}" height="${top + ih - py(v)}" rx="1.5"><title>${MONTHS[i]}: ${v} mm (model)</title></rect>`; });
+  if (alt) s += `<path class="t2" d="${alt[0].map((v, i) => (i ? "L" : "M") + bx(i).toFixed(1) + " " + ty(v).toFixed(1)).join("")}"/>`;
+  s += `<path class="t" d="${tas.map((v, i) => (i ? "L" : "M") + bx(i).toFixed(1) + " " + ty(v).toFixed(1)).join("")}"/>`;
+  tas.forEach((v, i) => { s += `<circle class="td" cx="${bx(i)}" cy="${ty(v)}" r="2.4"><title>${MONTHS[i]}: ${v} °C${alt ? " (stations)" : ""}</title></circle>`; });
+  MONTHS.forEach((m, i) => { s += `<text x="${bx(i)}" y="${h - 5}" text-anchor="middle">${m[0]}</text>`; });
+  return s + "</svg>";
+}
+const climStats = ([tas, pr]) => {
+  const mean = tas.reduce((a, b) => a + b, 0) / 12, rain = pr.reduce((a, b) => a + b, 0);
+  return { tas, pr, mean, rain, iMax: tas.indexOf(Math.max(...tas)), iMin: tas.indexOf(Math.min(...tas)), iWet: pr.indexOf(Math.max(...pr)), iDry: pr.indexOf(Math.min(...pr)) };
+};
+const fmtT = (v) => `${v < 0 ? "−" : ""}${Math.abs(v).toFixed(1)} °C`;
+const fmtMm = (v) => `${Math.round(v).toLocaleString("en-US")} mm`;
+function climateHtml(code) {
+  const c = CLIMATE[code];
+  if (!c) return `<div class="sec"><h4>Climate</h4><div class="missing" style="margin-top:0">Not available. The World Bank climate portal has no country average for ${PLACE[code].name}, from either weather stations or the model.</div></div>`;
+  const main = c.cru ?? c.era5, alt = c.cru && c.era5 ? c.era5 : null;
+  const m = climStats(main), a = alt ? climStats(alt) : null;
+  const mainName = c.cru ? "stations" : "model";
+  const v2 = (txt) => a ? `<div class="v2">model: ${txt}</div>` : "";
+  const rainGap = a ? Math.abs(m.rain - a.rain) / Math.max(m.rain, a.rain) : 0, tGap = a ? Math.abs(m.mean - a.mean) : 0;
+  const warn = a && (rainGap > 0.25 || tGap > 1.5)
+    ? `<div class="disagree">The two sources disagree: ${rainGap > 0.25 ? `rain ${fmtMm(m.rain)} from stations vs ${fmtMm(a.rain)} from the model` : ""}${rainGap > 0.25 && tGap > 1.5 ? "; " : ""}${tGap > 1.5 ? `mean temperature ${fmtT(m.mean)} vs ${fmtT(a.mean)}` : ""}. Stations are sparse in deserts, mountains and on small islands, and the model smooths over places smaller than its 25 km grid.</div>` : "";
+  const only = !a ? `<div class="meta" style="margin-top:6px">Only ${c.cru ? "station" : "model"} figures exist for this place.</div>` : "";
+  const as = CLIMATE_AS[code] === "BES" ? `<div class="meta" style="margin-top:6px">Figures cover the Caribbean Netherlands (Bonaire, Sint Eustatius and Saba); the portal has no Bonaire-only average.</div>` : "";
+  return `<div class="sec"><h4>Climate <span>1991–2020 average</span></h4>
+    <div class="clim">
+      <div class="fact"><div class="v">${fmtT(m.mean)}</div><div class="k">mean temperature</div>${v2(fmtT(a?.mean ?? 0))}</div>
+      <div class="fact"><div class="v">${fmtMm(m.rain)}</div><div class="k">rain a year</div>${v2(fmtMm(a?.rain ?? 0))}</div>
+      <div class="fact"><div class="v">${(m.tas[m.iMax] - m.tas[m.iMin]).toFixed(1)} °C</div><div class="k">yearly swing</div>${v2(a ? (a.tas[a.iMax] - a.tas[a.iMin]).toFixed(1) + " °C" : "")}</div>
+    </div>
+    ${climograph(main, alt)}
+    <div class="ckey"><span><i></i>rain, ${mainName}</span><span><i class="t"></i>temperature, ${mainName}</span>${alt ? `<span><i class="b2"></i>rain, model</span><span><i class="t2"></i>temperature, model</span>` : ""}</div>
+    ${warn}
+    <div class="meta" style="margin-top:8px;line-height:1.5">Warmest ${MONTHS[m.iMax]} (${fmtT(m.tas[m.iMax])}), coldest ${MONTHS[m.iMin]} (${fmtT(m.tas[m.iMin])}). Wettest ${MONTHS[m.iWet]} (${Math.round(m.pr[m.iWet])} mm), driest ${MONTHS[m.iDry]} (${Math.round(m.pr[m.iDry])} mm)${alt ? ", from stations" : ""}.</div>${only}${as}
+    <div class="meta" style="margin-top:6px;line-height:1.5">Source: <a href="${CCKP}" target="_blank" rel="noopener" style="color:#b9cbe2">World Bank Climate Change Knowledge Portal</a>, country-average monthly climatology 1991–2020. Stations: CRU TS 4.07 (gridded weather-station records, 0.5°). Model: ERA5 reanalysis (0.25°).</div></div>`;
+}
+function connectionsHtml(code) {
+  const p = PLACE[code];
+  if (!p.decks.length) return `<div class="sec"><h4>Connections</h4><div class="meta">Not in any deck, so it has no tile and no connections.</div></div>`;
+  return `<div class="sec"><h4>Connects to <span>click to jump</span></h4>${p.decks.map((x) => {
+    const other = ST.deck && x.d.id !== ST.deck;
+    const adj = [...x.d.adj[code]];
+    const places = adj.filter((c) => c[0] !== "$").sort((a, b) => PLACE[a].name.localeCompare(PLACE[b].name));
+    const links = adj.filter((c) => c[0] === "$");
+    return `<div class="deckhead">${x.d.name} deck${other ? " (not the deck shown)" : ""}</div>
+      <div class="chips">${places.map((c) => chip(c, x.d, other)).join("")}${links.map((c) => chip(c, x.d, other)).join("")}</div>`;
+  }).join("")}</div>`;
+}
+function renderPanel() {
+  const body = $("pbody");
+  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === ST.tab));
+  if (ST.tab === "route") return renderRoute();
+  if (ST.tab === "transport") { body.innerHTML = transportTabHtml(); return; }
+  const s = ST.sel;
+  $("pfoot-r").textContent = s ? "" : "";
+  if (!s) {
+    const tryCodes = ST.deck ? DECK_BY_ID[ST.deck].tiles.filter((t) => t.c[0] !== "$" && t.k > 1).slice(0, 6).map((t) => t.c) : ["SVK", "NER", "DMA", "JPN", "PER", "FJI"];
+    body.innerHTML = `<div class="empty"><h3>Explore before you play</h3><div class="meta" style="margin:-2px 0 8px">${deckInfoHtml()}</div>
+      <ul><li>Hover a place to see what it connects to.</li><li>Click it for its theme, tiles and facts.</li><li>Pick a deck at the top to see only that deck's places and transport links.</li><li>The Transport tab lists every sea, river, road, railway, flight and cruise.</li></ul>
+      Try one:<div class="tryrow">${tryCodes.map((c) => chip(c, PLACE[c].decks[0]?.d)).join("")}</div>
+      <div class="tryrow"><button class="chip link" data-go-link="$DR" data-d="Europe">Danube River</button></div></div>`;
+    return;
+  }
+  if (s.t === "link") {
+    const d = DECK_BY_ID[s.d], t = d.tile[s.c], kind = linkKind(t.n);
+    const members = [...d.adj[s.c]].filter((c) => c[0] !== "$").sort((a, b) => PLACE[a].name.localeCompare(PLACE[b].name));
+    const otherLinks = [...d.adj[s.c]].filter((c) => c[0] === "$");
+    const facts = PLACES[s.c] && PLACES[s.c].deck === d.name ? factsHtml(s.c) : `<div class="sec"><h4>About</h4><div class="skel" style="width:90%"></div><div class="skel" style="width:75%"></div><div class="pending">A Wikipedia summary comes from <b>country-facts.json</b>. See the <button class="chip link" data-go-link="$DR" data-d="Europe">Danube River</button> for a filled-in example.</div></div>`;
+    body.innerHTML = `<div class="card">${LINK_SCENES[kind]()}<div class="shade"></div><button class="close" data-close aria-label="Close">✕</button><span class="themechip">Transport · ${LINK_KIND_NAME[kind]}</span>
+      <div class="ttl"><div class="kicker">${d.name} deck</div><h3>${t.n}</h3></div></div>
+      <div class="sec"><div class="facts"><div class="fact"><div class="v">${members.length}</div><div class="k">places it joins</div></div><div class="fact"><div class="v">${t.k}</div><div class="k">${t.k === 1 ? "copy" : "copies"} in deck</div></div><div class="fact"><div class="v">Middle</div><div class="k">of a route only</div></div></div></div>
+      <div class="sec"><h4>Joins <span>click to jump</span></h4><div class="chips">${members.map((c) => chip(c, d)).join("")}${otherLinks.map((c) => chip(c, d)).join("")}</div></div>${facts}`;
+    return;
+  }
+  const p = PLACE[s.c], th = THEMES[p.theme];
+  const x = (ST.deck && p.decks.find((y) => y.d.id === ST.deck)) || p.decks[0];
+  const sub = x ? x.d.subregions[x.sub] : null;
+  const nConn = new Set(p.decks.flatMap((y) => [...y.d.adj[s.c]])).size;
+  const copies = p.decks.map((y) => y.copies).reduce((a, b) => a + b, 0);
+  body.innerHTML = `<div class="card">${sceneSvg(p.theme)}${silhouette(s.c)}<div class="shade"></div><button class="close" data-close aria-label="Close">✕</button><span class="themechip">${th.name}</span>
+      <div class="ttl"><div class="kicker" style="${sub ? `color:${sub.color};filter:brightness(1.5)` : ""}">${sub ? sub.name : "Not in a deck"}</div><h3>${p.name}</h3></div></div>
+    <div class="sec"><div class="facts">
+      <div class="fact"><div class="v" style="font-size:${p.decks.length > 1 ? 13 : 15}px;line-height:1.25">${p.decks.length ? p.decks.map((y) => y.d.name).join(" + ") : "—"}</div><div class="k">${p.decks.length > 1 ? "decks" : "deck"}</div></div>
+      <div class="fact"><div class="v">${copies || "—"}</div><div class="k">${copies === 1 ? "tile" : "tiles"} in ${p.decks.length > 1 ? "decks" : "deck"}</div></div>
+      <div class="fact"><div class="v">${nConn}</div><div class="k">connections</div></div></div></div>
+    ${connectionsHtml(s.c)}${climateHtml(s.c)}${factsHtml(s.c)}`;
+}
+$("pbody").addEventListener("click", (e) => {
+  const g = e.target.closest("[data-go]"); if (g) return select({ t: "place", c: g.dataset.go });
+  const l = e.target.closest("[data-go-link]"); if (l) { if (ST.deck && ST.deck !== l.dataset.d) { ST.deck = l.dataset.d; renderDecks(); paint(); renderTList(); } return select({ t: "link", d: l.dataset.d, c: l.dataset.goLink }); }
+  if (e.target.closest("[data-close]")) { ST.sel = null; renderPanel(); highlight(); syncUrl(); }
+  const tr = e.target.closest(".trow"); if (tr) { if (ST.deck && ST.deck !== tr.dataset.td) { ST.deck = tr.dataset.td; renderDecks(); paint(); } return select({ t: "link", d: tr.dataset.td, c: tr.dataset.tc }); }
+  const st = e.target.closest("[data-step]"); if (st) { const c = st.dataset.step; c[0] === "$" ? select({ t: "link", d: ST.route.deck, c }) : select({ t: "place", c }); }
+  if (e.target.closest("#rf-go")) findRoute();
+  if (e.target.closest("#rf-swap")) { const a = $("rf-a").value; $("rf-a").value = $("rf-b").value; $("rf-b").value = a; findRoute(); }
+});
+document.querySelector(".tabs").onclick = (e) => { const b = e.target.closest("button[data-tab]"); if (!b) return; ST.tab = b.dataset.tab; if (ST.pclosed) { ST.pclosed = false; layout(); } renderPanel(); highlight(); };
+
+/* ---------- route finder ---------- */
+const rfState = { a: "Portugal", b: "Russia" };
+function renderRoute() {
+  const r = ST.route;
+  let res = "";
+  if (r?.err) res = `<div class="rfmsg">${r.err}</div>`;
+  else if (r?.path) {
+    const d = DECK_BY_ID[r.deck];
+    const placesN = r.path.filter((c) => c[0] !== "$").length;
+    res = `<div class="rfmsg">Shortest chain in the <b>${d.name}</b> deck: <b>${r.path.length} tiles</b> (${placesN} places, ${r.path.length - placesN} transport). Transport tiles can sit in the middle of a route but never at either end.</div>
+      <ol class="steps">${r.path.map((c) => `<li class="${c[0] === "$" ? "l" : ""}" data-step="${c}">${c[0] === "$" ? d.tile[c].n : PLACE[c].name}<small>${c[0] === "$" ? LINK_KIND_NAME[linkKind(d.tile[c].n)] : (d.tile[c].k > 1 ? d.tile[c].k + " copies" : "1 copy")}</small></li>`).join("")}</ol>`;
+  }
+  $("pbody").innerHTML = `<div class="rf"><div class="meta" style="font-size:13px;line-height:1.5">Pick two places to see the fewest tiles that would join them. No tiles needed. This is a way to learn the deck before you play.</div>
+    <label for="rf-a">From</label><input id="rf-a" list="names" value="${rfState.a}">
+    <label for="rf-b">To</label><input id="rf-b" list="names" value="${rfState.b}">
+    <div class="row"><button class="btn" id="rf-go">Find route</button><button class="btn ghost" id="rf-swap">⇅ Swap</button></div>${res}</div>`;
+}
+function findRoute() {
+  rfState.a = $("rf-a").value; rfState.b = $("rf-b").value;
+  const A = byName(rfState.a), B = byName(rfState.b);
+  if (!A || !B) { ST.route = { err: "Pick both places from the list." }; renderPanel(); highlight(); return; }
+  const common = A.decks.map((x) => x.d).filter((d) => B.decks.some((y) => y.d === d));
+  const order = ST.deck ? [...common.filter((d) => d.id === ST.deck), ...common.filter((d) => d.id !== ST.deck)] : common;
+  if (!order.length) { ST.route = { err: `<b>${A.name}</b> and <b>${B.name}</b> aren't in the same deck, so no route can join them.` }; renderPanel(); highlight(); return; }
+  let best = null;
+  for (const d of order) {
+    const prev = { [A.code]: null }, q = [A.code];
+    while (q.length) { const c = q.shift(); if (c === B.code) break; for (const n of d.adj[c]) if (!(n in prev)) { prev[n] = c; q.push(n); } }
+    if (!(B.code in prev)) continue;
+    const path = []; for (let c = B.code; c; c = prev[c]) path.unshift(c);
+    if (!best || path.length < best.path.length) best = { deck: d.id, path };
+  }
+  ST.route = best ?? { err: "No chain of connections joins them." };
+  if (best && ST.deck !== best.deck) { ST.deck = best.deck; renderDecks(); paint(); renderTList(); }
+  ST.sel = null; renderPanel(); highlight();
+  if (best) { const d = DECK_BY_ID[best.deck]; const pts = unwrapAround(best.path.map((c) => d.pts[c]).filter(Boolean), d.pts[A.code][0]); flyTo([Math.min(...pts.map((p) => p[0])) - 30, Math.min(...pts.map((p) => p[1])) - 30, Math.max(...pts.map((p) => p[0])) + 30, Math.max(...pts.map((p) => p[1])) + 30], { maxK: 12 }); }
+}
+$("pbody").addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches(".rf input")) findRoute(); });
+
+/* ---------- url + keys ---------- */
+function syncUrl() {
+  try {
+    const u = new URL(location.href);
+    ST.deck ? u.searchParams.set("deck", ST.deck) : u.searchParams.delete("deck");
+    ST.sel?.t === "place" ? u.searchParams.set("place", ST.sel.c) : u.searchParams.delete("place");
+    history.replaceState(null, "", u);
+  } catch { /* file:// in some browsers */ }
+}
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { ST.sel = null; ST.route = null; renderPanel(); highlight(); syncUrl(); } });
+
+/* ---------- start ---------- */
+(() => {
+  const u = new URLSearchParams(location.search);
+  ST.deck = DECK_BY_ID[u.get("deck")] ? u.get("deck") : null;
+  const pl = u.get("place");
+  renderDecks(); paint(); renderTList(); resize();
+  if (pl && PLACE[pl]) select({ t: "place", c: pl });
+  else { renderPanel(); highlight(); CAM.k = minK() * 1.05; CAM.x = W * 0.53; CAM.y = H * 0.46; applyCam(); }
+})();
+</script>
+</body>
+</html>
