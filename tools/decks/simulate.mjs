@@ -19,12 +19,15 @@ const args = Object.fromEntries(
 );
 const deckName = args.deck ?? 'peru';
 const players = Number(args.players ?? 4);
-const days = Number(args.days ?? 8);
+
 const games = Number(args.games ?? 1000);
 const asideFirst = args.deal === 'aside-first';
 const maxReshuffles = Number(args.cap ?? 15);
 
-const { buildDeck } = await import(`./${deckName}.mjs`);
+const { buildDeck, meta } = await import(`./${deckName}.mjs`);
+const { templates: makeTemplates } = await import('./lib.mjs');
+const days = Number(args.days ?? meta?.tripDays ?? 8);
+const templates = (full) => makeTemplates(days, full);
 
 let seed = Number(args.seed ?? 1);
 function rand() {
@@ -42,28 +45,18 @@ function shuffle(a) {
   return a;
 }
 
-/** Three templates with `full` full days each, spread over different days. */
-function templates(full) {
-  const out = [];
-  for (let t = 0; t < 3; t++) {
-    const set = new Set();
-    for (let k = 0; k < full; k++) {
-      let d = Math.floor(((k + 0.5) * days) / full + (t * days) / full / 3) % days;
-      while (set.has(d)) d = (d + 1) % days;
-      set.add(d);
-    }
-    out.push([...set].sort((a, b) => a - b));
-  }
-  return out;
-}
-
 function slotsFor(template) {
   const slots = [];
   for (let d = 0; d < days; d++) {
-    if (template.includes(d)) slots.push(1);
-    else slots.push(0.5, 0.5);
+    if (template.includes(d)) slots.push('full');
+    else slots.push('am', 'pm');
   }
   return slots;
+}
+
+/** A full tile fits a full slot; a half tile fits an AM or PM slot unless it is marked for the other one. */
+function fits(tile, slot) {
+  return slot === 'full' ? tile.size === 1 : tile.size === 0.5 && (!tile.only || tile.only === slot);
 }
 
 function prepare(tiles) {
@@ -91,12 +84,12 @@ function play(tiles, full) {
     const slots = slotsFor(tpls[Math.floor(rand() * 3)]);
     routeSlots.push(slots);
     const route = [];
-    for (const size of slots) {
+    for (const slot of slots) {
       let t;
       // --deal aside-first: a set-aside tile that fits this slot is used before drawing again.
-      const k = asideFirst ? aside.findIndex((a) => a.size === size) : -1;
+      const k = asideFirst ? aside.findIndex((a) => fits(a, slot)) : -1;
       if (k >= 0) t = aside.splice(k, 1)[0];
-      else while ((t = deck.pop()) && t.size !== size) aside.push(t);
+      else while ((t = deck.pop()) && !fits(t, slot)) aside.push(t);
       if (!t) return { result: 'undealt' };
       route.push(t);
     }
@@ -120,7 +113,7 @@ function play(tiles, full) {
     for (const t of tiles) free[t.id] = t.count;
     for (const route of routes) for (const t of route) free[t.id]--;
     const allowed = (i, t) =>
-      t.size === slots[i] && !((i === 0 || i === L - 1) && t.link) && (r[i].id === t.id || free[t.id] > 0);
+      fits(t, slots[i]) && !((i === 0 || i === L - 1) && t.link) && (r[i].id === t.id || free[t.id] > 0);
     const F = new Array(L), B = new Array(L);
     for (let i = 0; i < L; i++) {
       const f = new Float64Array(n).fill(NEG);
@@ -170,7 +163,7 @@ function play(tiles, full) {
   function bestPlacement(route, slots, p, tile) {
     let best = { gain: 0, index: -1 };
     for (let i = 0; i < route.length; i++) {
-      if (slots[i] !== tile.size) continue;
+      if (!fits(tile, slots[i])) continue;
       const withNew = Math.max(p.maxFb[i], p.fb[i][tile.id] + 1);
       const withOld = Math.max(p.maxFb[i], p.fb[i][route[i].id] + 1);
       const localLinks = (t) =>
@@ -253,4 +246,4 @@ export function report(s) {
 }
 
 if (args.sweep) for (let f = 0; f <= days; f++) report(stats(f));
-else if (!args.lib) report(stats(Number(args.full ?? 3)));
+else if (!args.lib) report(stats(Number(args.full ?? meta?.templateFullDays ?? 3)));

@@ -10,6 +10,16 @@
 //
 // Each entry: [code, name, size, copies]. Run `node simulate.mjs` to check the balance after any change.
 
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'PeruDeck',
+  title: 'Peru',
+  tripDays: 8,
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+};
+
 export const areas = {
   limaCentre: [
     ['LIM', 'Lima Jorge Chávez Airport', 0.5, 3],
@@ -18,12 +28,12 @@ export const areas = {
   ],
   limaCoast: [
     ['MIR', 'Miraflores clifftops', 0.5, 3],
-    ['BAR', 'Barranco', 0.5, 3],
+    ['BAR', 'Barranco', 0.5, 3, 'pm'],
     ['HPU', 'Huaca Pucllana', 0.5, 3],
   ],
   ica: [
     ['PAR', 'Paracas & Ballestas Islands', 1, 2],
-    ['HUA', 'Huacachina dunes', 0.5, 3],
+    ['HUA', 'Huacachina dunes', 0.5, 3, 'pm'],
   ],
   nazca: [
     ['NAZ', 'Nazca Lines flight', 1, 2],
@@ -115,28 +125,4 @@ export const links = [
   ['$AE', 'CUS'], ['$AE', 'PUN'],
 ];
 
-export function buildDeck(counts = {}) {
-  const tiles = new Map();
-  for (const [area, places] of Object.entries(areas)) {
-    for (const [code, name, size, count] of places) {
-      tiles.set(code, { code, name, size, count: counts[code] ?? count, area, borders: new Set() });
-    }
-  }
-  const expand = (x) => (areas[x] ? areas[x].map((p) => p[0]) : [x]);
-  const join = (a, b) => {
-    if (a === b) return;
-    tiles.get(a).borders.add(b);
-    tiles.get(b).borders.add(a);
-  };
-  for (const [area, places] of Object.entries(areas)) {
-    if (area === 'transport') continue;
-    for (const [a] of places) for (const [b] of places) join(a, b);
-  }
-  for (const [x, y] of links) {
-    for (const a of expand(x)) for (const b of expand(y)) {
-      if (!tiles.has(a) || !tiles.has(b)) throw new Error(`Unknown code in link ${x}–${y}`);
-      join(a, b);
-    }
-  }
-  return [...tiles.values()];
-}
+export const buildDeck = (counts) => makeDeck(areas, links, counts);
