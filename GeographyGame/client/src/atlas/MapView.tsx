@@ -2,7 +2,7 @@ import { memo, useEffect, useId, useImperativeHandle, useLayoutEffect, useMemo, 
 import { deckBox, placeBox, type Atlas, type Deck } from "./data";
 import { arcPath, boxOf, smoothPath, unwrapAround, W, type Box, type Pt } from "./geo";
 import type { Target } from "./target";
-import { HOLIDAY_OFF, isFlatMode, KNOWN_KINDS, HOLIDAY_ON, holidaysIn, NO_DATA, rainColor, tempColor, yearRain, ZONES } from "./climate";
+import { HOLIDAY_OFF, isFlatMode, HOLIDAY_ON, holidaysIn, NO_DATA, rainColor, tempColor, yearRain, ZONES } from "./climate";
 import { patternMarkup, themeOf } from "./themes";
 
 /**
@@ -15,7 +15,7 @@ import { patternMarkup, themeOf } from "./themes";
  */
 
 
-export type FillMode = "land" | "region" | "temp" | "rain" | "zone" | "holiday" | "known";
+export type FillMode = "land" | "region" | "temp" | "rain" | "zone" | "holiday";
 export type Insets = { t: number; r: number; b: number; l: number };
 export type RoutePath = { deck: string; path: string[] };
 
@@ -64,7 +64,6 @@ type Fill = { cls: "" | "off" | "none"; pat: string; base: string; themes: strin
 
 function flatColor(p: Atlas["places"][string], mode: FillMode, month: number): string {
   const cl = p.climate;
-  if (mode === "known") return p.knownFor ? KNOWN_KINDS[p.knownFor.k].color : NO_DATA;
   if (mode === "holiday") return holidaysIn(p.holidays, month).length ? HOLIDAY_ON : HOLIDAY_OFF;
   if (!cl) return NO_DATA;
   if (mode === "temp") return tempColor(cl.t[month]);
@@ -150,7 +149,7 @@ const LinesLayer = memo(function LinesLayer({ atlas, deckId }: { atlas: Atlas; d
   );
 });
 
-const LabelsLayer = memo(function LabelsLayer({ atlas, deckId, known }: { atlas: Atlas; deckId: string | null; known: boolean }) {
+const LabelsLayer = memo(function LabelsLayer({ atlas, deckId }: { atlas: Atlas; deckId: string | null }) {
   const ps = Object.values(atlas.places).filter((p) => p.decks.length && atlas.shapes[p.code] && (!deckId || p.decks.some((x) => x.d.id === deckId)));
   return (
     <g className="labels">
@@ -158,12 +157,10 @@ const LabelsLayer = memo(function LabelsLayer({ atlas, deckId, known }: { atlas:
         const d = (deckId && p.decks.find((x) => x.d.id === deckId)?.d) || p.decks[0].d;
         const [x, y] = d.pts[p.code] ?? atlas.dotPos(p.code);
         const s = atlas.shapes[p.code];
-        // the Known for fill labels each place with its item instead of its name
-        const text = known && p.knownFor ? `${KNOWN_KINDS[p.knownFor.k].icon} ${p.knownFor.n}` : p.name;
         // shown by the camera once the place is wide enough on screen for its name (see zoomWork)
         return (
-          <text key={p.code} x={x} y={y} data-w={s.box[2] - s.box[0]} data-n={text.length}>
-            {text}
+          <text key={p.code} x={x} y={y} data-w={s.box[2] - s.box[0]} data-n={p.name.length}>
+            {p.name}
           </text>
         );
       })}
@@ -505,7 +502,7 @@ export function MapView(props: Props) {
     };
     if (themeHi) {
       for (const p of Object.values(atlas.places)) {
-        if ((mode === "zone" ? p.climate?.z === themeHi : mode === "known" ? p.knownFor?.k === themeHi : p.themes.includes(themeHi)) && (!deckId || p.decks.some((x) => x.d.id === deckId)) && (deckId || p.decks.length)) add(p.code, "theme-hi");
+        if ((mode === "zone" ? p.climate?.z === themeHi : p.themes.includes(themeHi)) && (!deckId || p.decks.some((x) => x.d.id === deckId)) && (deckId || p.decks.length)) add(p.code, "theme-hi");
       }
     }
     for (const c of rset) add(c, "rt");
@@ -602,7 +599,7 @@ export function MapView(props: Props) {
       water: <WaterLayer atlas={atlas} deckId={deckId} />,
       land: <LandLayer atlas={atlas} deckId={deckId} mode={mode} month={month} uid={uid} />,
       lines: <LinesLayer atlas={atlas} deckId={deckId} />,
-      labels: <LabelsLayer atlas={atlas} deckId={deckId} known={mode === "known"} />,
+      labels: <LabelsLayer atlas={atlas} deckId={deckId} />,
     }),
     [atlas, deckId, mode, month, uid],
   );

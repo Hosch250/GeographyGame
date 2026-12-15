@@ -9,7 +9,7 @@ export type PlaceClimate = { t: number[]; r: number[]; z: ZoneKey };
 export type Holiday = { n: string; m: number; d: number | null };
 
 /** Fill modes drawn as flat colours from the climate and holiday data. */
-export const isFlatMode = (mode: string) => mode === "temp" || mode === "rain" || mode === "zone" || mode === "holiday" || mode === "known";
+export const isFlatMode = (mode: string) => mode === "temp" || mode === "rain" || mode === "zone" || mode === "holiday";
 
 export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 export const MONTHS_SHORT = MONTHS.map((m) => m.slice(0, 3));
@@ -89,17 +89,6 @@ export function barPos(stops: Stop[], v: number, log = false): number {
 /** Holidays that fall in a month. */
 export const holidaysIn = (hs: Holiday[] | undefined, m: number) => (hs ?? []).filter((h) => h.m === m);
 export const holidayDate = (h: Holiday) => (h.d ? `${h.d} ${MONTHS[h.m]}` : `a ${MONTHS[h.m]} date that moves`);
-
-/** What a place is best known for (tools/atlas-map/known-for.js): `k` is a KNOWN_KINDS key. */
-export type KnownFor = { k: KnownKind; n: string };
-export const KNOWN_KINDS = {
-  food: { name: "Food", color: "#e0904a", icon: "🍲" },
-  music: { name: "Music and dance", color: "#9b7fd6", icon: "🎵" },
-  sport: { name: "Sport", color: "#4fa6c9", icon: "🏅" },
-  tradition: { name: "Tradition", color: "#d6c25a", icon: "🏮" },
-} as const;
-export type KnownKind = keyof typeof KNOWN_KINDS;
-export const KNOWN_KEYS = Object.keys(KNOWN_KINDS) as KnownKind[];
 
 export const HOLIDAY_ON = "#f2b84b";
 export const HOLIDAY_OFF = "#3b4c66";

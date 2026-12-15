@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import { Link, useSearchParams } from "react-router-dom";
 import { PlaceDetails, usePlaceParam } from "../details";
 import { findRoute, useAtlas, type Atlas, type Deck } from "./data";
-import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidayDate, holidaysIn, isFlatMode, KNOWN_KEYS, KNOWN_KINDS, MONTHS, MONTHS_SHORT, RAIN_STOPS, TEMP_STOPS, yearRain, ZONE_KEYS, ZONES } from "./climate";
+import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidayDate, holidaysIn, isFlatMode, MONTHS, MONTHS_SHORT, RAIN_STOPS, TEMP_STOPS, yearRain, ZONE_KEYS, ZONES } from "./climate";
 import { MapView, type FillMode, type MapHandle, type RoutePath } from "./MapView";
 import { sameTarget, type Target } from "./target";
 import { LinkPostcard, Postcard } from "./Postcard";
@@ -20,7 +20,6 @@ const FILL_MODES: { k: FillMode; label: string; title: string }[] = [
   { k: "rain", label: "Rainfall", title: "Rain in an average year" },
   { k: "zone", label: "Climate zones", title: "Climate zone from the monthly temperature and rain" },
   { k: "holiday", label: "Holidays", title: "National holidays in a month you pick" },
-  { k: "known", label: "Known for", title: "The food, music, sport or tradition each place is best known for" },
 ];
 const fmtC = (c: number) => `${c.toFixed(1).replace(/\.0$/, "").replace("-", "−")} °C`;
 const fmtMm = (mm: number) => `${Math.round(mm).toLocaleString("en-US")} mm`;
@@ -317,12 +316,6 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
           <b>{ZONES[cl.z].name}</b> · {ZONES[cl.z].why.toLowerCase()}
         </>
       ) : "No climate data";
-    } else if (mode === "known") {
-      line = p.knownFor ? (
-        <>
-          {KNOWN_KINDS[p.knownFor.k].icon} <b>{p.knownFor.n}</b> · {KNOWN_KINDS[p.knownFor.k].name.toLowerCase()}
-        </>
-      ) : "Nothing chosen yet";
     } else if (mode === "holiday") {
       const now = holidaysIn(p.holidays, month);
       line = now.length ? (
@@ -580,19 +573,6 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
             ))}
           </div>
           <p className="lnote">Worked out from each country's average month by month, after Köppen. Mountain climates don't show at country scale.</p>
-        </>
-      ) : mode === "known" ? (
-        <>
-          <h5>Known for · hover to find them</h5>
-          <div className="items" onMouseLeave={() => setThemeHi(null)}>
-            {KNOWN_KEYS.map((k) => (
-              <span key={k} className="it" onMouseEnter={() => setThemeHi(k)}>
-                <span className="sw" style={{ background: KNOWN_KINDS[k].color }} />
-                {KNOWN_KINDS[k].name} ({shownPlaces.filter((p) => p.knownFor?.k === k).length})
-              </span>
-            ))}
-          </div>
-          <p className="lnote">Hover a place for what it's associated with. A draft: many items are shared with neighbours.</p>
         </>
       ) : mode === "holiday" ? (
         <>

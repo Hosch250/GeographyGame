@@ -345,15 +345,11 @@ for (const c of placeCodes) {
   else noHoliday.push(`${c}: ${text}`);
 }
 
-// What each place is known for: the hand-kept table in known-for.js
-const KNOWN_FOR = new Function(fs.readFileSync(path.join(HERE, "known-for.js"), "utf8") + "\nreturn KNOWN_FOR;")();
-const knownFor = Object.fromEntries(Object.entries(KNOWN_FOR).filter(([, v]) => v).map(([c, [k, n]]) => [c, { k, n }]));
-
 /* ---------- write ---------- */
 
 fs.mkdirSync(OUT, { recursive: true });
 const outlines = JSON.stringify({ W, H, shapes, names });
-const deckData = JSON.stringify({ generatedAt: new Date().toISOString().slice(0, 10), decks, transport: TRANSPORT_GEO, themes, climate, holidays, knownFor });
+const deckData = JSON.stringify({ generatedAt: new Date().toISOString().slice(0, 10), decks, transport: TRANSPORT_GEO, themes, climate, holidays });
 fs.writeFileSync(path.join(OUT, "outlines.json"), outlines);
 fs.writeFileSync(path.join(OUT, "decks.json"), deckData);
 const counts = {};
