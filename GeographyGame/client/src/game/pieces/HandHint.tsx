@@ -1,4 +1,5 @@
 import { ActivityType, type Tile } from "../../api/types";
+import { usePlaceParam } from "../../details/usePlaceParam";
 import { placeInfo, placeName } from "../geo/geo";
 import { useGame } from "../hooks/GameSessionContext";
 import { usePeek } from "../hooks/usePeek";
@@ -41,6 +42,7 @@ function useHandSource(): string {
 function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string; instruction?: string }) {
   const { tileSet } = useGame();
   const { route } = useTurn();
+  const [, openPlace] = usePlaceParam();
   const info = placeInfo(tileSet, tile);
   const stops = new Map(route.flatMap((t, i) => (t ? [[t.iso, i] as const] : [])));
   const onRoute = tile.bordersISOs.filter((iso) => stops.has(iso)).length;
@@ -48,7 +50,12 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
   return (
     <div className="hand-details">
       <div className="hd-kicker">{kicker}</div>
-      <h3>{info.name}</h3>
+      <h3>
+        {info.name}{" "}
+        <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.iso)}>
+          Details
+        </button>
+      </h3>
       <div className="hd-sub">
         {info.subregion.name}
         {info.subregion.name && " · "}
@@ -81,6 +88,7 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
   const { tileSet } = useGame();
   const { peek } = usePeek();
   const source = useHandSource();
+  const [, openPlace] = usePlaceParam();
   const { hand } = turn;
 
   if (variant === "compact") {
@@ -90,6 +98,14 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
         <div className="hint">
           <b>{hand ? placeInfo(tileSet, hand).name : "Empty hand"}</b>
           {instruction(turn, true)}
+          {hand && (
+            <>
+              {" · "}
+              <button type="button" className="pd-hint-link" onClick={() => openPlace(hand.iso)}>
+                Details
+              </button>
+            </>
+          )}
         </div>
       </div>
     );

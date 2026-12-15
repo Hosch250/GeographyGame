@@ -1,5 +1,7 @@
 import type { CSSProperties } from "react";
 import type { Tile } from "../../api/types";
+import { useLongPress } from "../../details/useLongPress";
+import { usePlaceParam } from "../../details/usePlaceParam";
 import { placeInfo } from "../geo/geo";
 import { Locator } from "../geo/Locator";
 import { useGame } from "../hooks/GameSessionContext";
@@ -21,6 +23,8 @@ export function RouteStop({ tile, index, target, borders, hand, onClick }: Props
   const { tileSet } = useGame();
   const { highlighted, hoverProps } = useHoverIso(tile?.iso);
   const info = tile ? placeInfo(tileSet, tile) : undefined;
+  const [, openPlace] = usePlaceParam();
+  const longPress = useLongPress(tile ? () => openPlace(tile.iso) : null);
   const handName = hand ? placeInfo(tileSet, hand).name : "";
   const className = ["stop", tile ? "" : "empty", target ? "target" : "", borders ? "borders" : "", highlighted ? "hl" : ""].join(" ");
   const style = { "--band": info?.subregion.color } as CSSProperties;
@@ -38,11 +42,11 @@ export function RouteStop({ tile, index, target, borders, hand, onClick }: Props
   );
 
   return onClick ? (
-    <button type="button" className={className} style={style} onClick={onClick} {...hoverProps}>
+    <button type="button" className={className} style={style} onClick={onClick} {...hoverProps} {...longPress}>
       {content}
     </button>
   ) : (
-    <div className={className} style={style} {...hoverProps}>
+    <div className={className} style={style} {...hoverProps} {...longPress}>
       {content}
     </div>
   );

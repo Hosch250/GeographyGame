@@ -1,3 +1,4 @@
+import { GamePlaceSheet } from "../details/GamePlaceSheet";
 import { HoverIsoProvider } from "./hooks/useHoverIso";
 import { PeekProvider } from "./hooks/usePeek";
 import { useViewState } from "./hooks/useViewState";
@@ -15,6 +16,7 @@ export function GameInProgress() {
       {view === "mobile" && <MobileGameLayout />}
       {view === "half" && <HalfGameLayout />}
       {view === "desktop" && <DesktopGameLayout />}
+      <GamePlaceSheet view={view} />
       </PeekProvider>
     </HoverIsoProvider>
   );

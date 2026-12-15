@@ -1,5 +1,8 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties, KeyboardEvent, ReactNode } from "react";
 import type { Tile as TileType } from "../../api/types";
+import { InfoButton } from "../../details/InfoButton";
+import { useLongPress } from "../../details/useLongPress";
+import { usePlaceParam } from "../../details/usePlaceParam";
 import { placeInfo } from "../geo/geo";
 import { Locator } from "../geo/Locator";
 import { useGame } from "../hooks/GameSessionContext";
@@ -41,6 +44,9 @@ const Compass = () => (
 /** Longer names get smaller type so they fit in two or three lines. */
 const nameSize = (name: string) => (name.length > 20 ? 0.72 : name.length > 14 ? 0.84 : name.length > 9 ? 0.98 : 1.12);
 
+/** Face-up tiles at least this wide get an ⓘ details button; smaller ones open their details with a long press. */
+const INFO_MIN_WIDTH = 60;
+
 /**
  * The single tile renderer: a face-up place, the deck's back, or an empty slot. Size classes follow `width`.
  * A face leads with where the place is (a locator map) and its full name; there is no ISO code.
@@ -49,8 +55,12 @@ export function Tile({ tile, width, index, variant, states = [], label, title, o
   const { tileSet } = useGame();
   const kind = variant ?? (tile ? "face" : "empty");
   const { highlighted, hoverProps } = useHoverIso(kind === "face" ? tile?.iso : null);
+  const [, openPlace] = usePlaceParam();
 
   const info = tile && kind === "face" ? placeInfo(tileSet, tile) : undefined;
+  const openDetails = info && tile ? () => openPlace(tile.iso) : null;
+  const longPress = useLongPress(openDetails);
+  const hasInfo = !!openDetails && width >= INFO_MIN_WIDTH;
   const size = width < 60 ? "sm xs" : width < 84 ? "sm" : "";
   const classes = [
     "tile",
@@ -58,6 +68,7 @@ export function Tile({ tile, width, index, variant, states = [], label, title, o
     info?.transport ? "link" : "",
     ...states.filter((s): s is TileState => !!s).map((s) => STATE_CLASS[s]),
     highlighted ? "hl" : "",
+    hasInfo ? "has-info" : "",
   ].join(" ");
 
   const style = {
@@ -87,21 +98,48 @@ export function Tile({ tile, width, index, variant, states = [], label, title, o
         </div>
         <div className="t-name">{info.name}</div>
         <div className="t-foot">{info.transport ? `Links ${info.borders} ${info.borders === 1 ? "country" : "countries"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
+        {hasInfo && openDetails && <InfoButton name={info.name} onOpen={openDetails} />}
       </>
     );
   }
 
   const tooltip = title ?? (info ? `${info.name}${info.subregion.name ? ` · ${info.subregion.name}` : ""}` : undefined);
+
+  if (onClick && hasInfo) {
+    // A button can't hold the ⓘ button, so a playable tile with one acts as a button instead.
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.target === e.currentTarget && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        onClick();
+      }
+    };
+    return (
+      <div
+        role="button"
+        tabIndex={0}
+        className={classes}
+        style={style}
+        title={tooltip}
+        onClick={onClick}
+        onKeyDown={onKeyDown}
+        {...hoverProps}
+        {...longPress}
+      >
+        {content}
+      </div>
+    );
+  }
+
   if (onClick) {
     return (
-      <button type="button" className={classes} style={style} title={tooltip} onClick={onClick} {...hoverProps}>
+      <button type="button" className={classes} style={style} title={tooltip} onClick={onClick} {...hoverProps} {...longPress}>
         {content}
       </button>
     );
   }
 
   return (
-    <div className={classes} style={style} title={tooltip} {...hoverProps}>
+    <div className={classes} style={style} title={tooltip} {...hoverProps} {...longPress}>
       {content}
     </div>
   );
