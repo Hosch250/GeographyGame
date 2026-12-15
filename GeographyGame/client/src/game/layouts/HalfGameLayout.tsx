@@ -2,7 +2,7 @@ import { ActivityPanel } from "../activity/ActivityPanel";
 import { RoutePlacement, RoutePosControl } from "../containers/RoutePlacement";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { useWindowWidth } from "../hooks/useViewState";
-import { MapPlaceholder } from "../map/MapPlaceholder";
+import { GameBackdrop } from "../map/GameMap";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
 import { PlayerList } from "../players/PlayerList";
@@ -26,7 +26,7 @@ export function HalfGameLayout() {
 
   return (
     <>
-      <MapPlaceholder />
+      <GameBackdrop />
       <div className={`overlay half ${prefs.routePos}`}>
         <GlassPanel className="h-top">
           <Brand />

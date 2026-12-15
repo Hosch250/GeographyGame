@@ -1,8 +1,12 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { ATLAS_DECK_IDS } from "../../atlas/data";
+import { DECK_LABELS, deckForTileSet } from "../../details/decks";
+import { GamePlaceSheet } from "../../details/GamePlaceSheet";
 import { useUser } from "../../user/userContext";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
-import { MapPlaceholder } from "../map/MapPlaceholder";
+import { useViewState } from "../hooks/useViewState";
+import { GameBackdrop } from "../map/GameMap";
 import { Avatar } from "../primitives/Avatar";
 import { Brand } from "../primitives/Brand";
 import { GlassPanel } from "../primitives/GlassPanel";
@@ -13,6 +17,9 @@ export function WaitingRoom() {
   const { run, busy } = useGameSessionContext();
   const { me: user, setName } = useUser();
   const navigate = useNavigate();
+  const view = useViewState();
+  const factsDeck = deckForTileSet(game.tileSet);
+  const atlasDeck = ATLAS_DECK_IDS[game.tileSet];
 
   const meIndex = game.players.findIndex((p) => p.isMe);
   const inGame = meIndex !== -1;
@@ -59,7 +66,7 @@ export function WaitingRoom() {
 
   return (
     <>
-      <MapPlaceholder />
+      <GameBackdrop />
       <GlassPanel className="center-card">
         <Brand />
         <div>
@@ -126,7 +133,14 @@ export function WaitingRoom() {
             </button>
           )}
         </div>
+
+        {atlasDeck && (
+          <a className="btn explore" href={`/atlas?deck=${atlasDeck}&tab=route`} target="_blank" rel="noopener">
+            🧭 Explore the {factsDeck ? DECK_LABELS[factsDeck] : ""} deck
+          </a>
+        )}
       </GlassPanel>
+      <GamePlaceSheet view={view} />
     </>
   );
 }

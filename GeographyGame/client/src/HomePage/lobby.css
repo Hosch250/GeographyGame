@@ -498,3 +498,29 @@
     padding: 8px 12px;
   }
 }
+
+/* "Start a game" with the Atlas link beside it */
+.lobby .start-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.lobby .start-head .section-label {
+  margin: 0;
+}
+.lobby .atlas-link {
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.lobby .atlas-link:hover {
+  border-color: var(--accent);
+}

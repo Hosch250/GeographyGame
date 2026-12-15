@@ -2,7 +2,7 @@ import { ActivityFeed } from "../activity/ActivityFeed";
 import { ActionBar } from "../containers/ActionBar";
 import { BottomSheet } from "../containers/BottomSheet";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
-import { MapPlaceholder } from "../map/MapPlaceholder";
+import { GameBackdrop } from "../map/GameMap";
 import { PlayerList } from "../players/PlayerList";
 import { TurnStatus } from "../players/TurnStatus";
 import { Route } from "../route/Route";
@@ -13,7 +13,7 @@ export function MobileGameLayout() {
 
   return (
     <>
-      <MapPlaceholder />
+      <GameBackdrop />
       <div className="mob-top">
         <PlayerList style="avatars" />
         <TurnStatus short pill />

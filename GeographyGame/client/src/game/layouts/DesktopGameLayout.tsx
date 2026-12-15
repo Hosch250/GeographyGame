@@ -2,7 +2,7 @@ import { ActivityPanel } from "../activity/ActivityPanel";
 import { RoutePlacement, RoutePosControl } from "../containers/RoutePlacement";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { useWindowWidth } from "../hooks/useViewState";
-import { MapPlaceholder } from "../map/MapPlaceholder";
+import { GameBackdrop } from "../map/GameMap";
 import { HandHint } from "../pieces/HandHint";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
@@ -23,7 +23,7 @@ export function DesktopGameLayout() {
 
   return (
     <>
-      <MapPlaceholder />
+      <GameBackdrop />
       <div className={`overlay desk ${prefs.routePos}`}>
         <GlassPanel className="d-brand">
           <Brand />

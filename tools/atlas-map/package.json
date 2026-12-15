@@ -2,9 +2,10 @@
   "name": "atlas-map",
   "private": true,
   "type": "module",
-  "description": "Builds the atlas map mockup (design/map-options.html).",
+  "description": "Builds the atlas map data (client public/atlas) and mockup (design/map-options.html).",
   "engines": { "node": ">=23.6" },
   "scripts": {
+    "data": "node build-data.mjs",
     "build": "node build.mjs",
     "refresh": "node build.mjs --refresh"
   }

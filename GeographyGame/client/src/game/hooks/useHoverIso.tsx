@@ -22,3 +22,9 @@ export function useHoverIso(iso: string | null | undefined) {
       : {},
   };
 }
+
+/** The raw shared hover state, for the map: it lights up the hovered tile's country and sets the hover from the map. */
+// eslint-disable-next-line react-refresh/only-export-components
+export function useHoverIsoState(): HoverIso {
+  return useContext(HoverIsoContext);
+}

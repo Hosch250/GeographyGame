@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { REGIONS } from "../regions";
 import RegionTile from "./RegionTile";
 
@@ -13,9 +14,14 @@ export default function StartGameSection({
 }) {
   return (
     <section aria-labelledby="start-game-label">
-      <h2 id="start-game-label" className="section-label">
-        Start a game
-      </h2>
+      <div className="start-head">
+        <h2 id="start-game-label" className="section-label">
+          Start a game
+        </h2>
+        <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
+          🧭 Atlas
+        </Link>
+      </div>
       <div className="regions">
         {REGIONS.map((region) => (
           <RegionTile

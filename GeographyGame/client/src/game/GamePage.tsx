@@ -4,7 +4,7 @@ import { GameState } from "../api/types";
 import { GameInProgress } from "./GameInProgress";
 import { GameSessionContext } from "./hooks/GameSessionContext";
 import { useGameSession } from "./hooks/useGameSession";
-import { MapPlaceholder } from "./map/MapPlaceholder";
+import { GameMap } from "./map/GameMap";
 import { Brand } from "./primitives/Brand";
 import { GlassPanel } from "./primitives/GlassPanel";
 import { WaitingRoom } from "./states/WaitingRoom";
@@ -13,7 +13,7 @@ import "./game.css";
 function Message({ title, text }: { title: string; text: string }) {
   return (
     <>
-      <MapPlaceholder />
+      <GameMap />
       <GlassPanel className="center-card">
         <Brand />
         <div>
