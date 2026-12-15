@@ -73,6 +73,7 @@
 .gg .loc-ring { fill: none; stroke: #e05a3a; opacity: .45; }
 .gg .loc-pin { fill: #e05a3a; stroke: #fff; }
 .gg .loc-dot { fill: #4f7cac; }
+.gg .loc-water { fill: rgba(79, 124, 172, .62); stroke: rgba(44, 74, 116, .75); stroke-linejoin: round; }
 .gg .tile.back { background: radial-gradient(circle at 50% 40%, #27466b, #142640); color: #cfe0f5; border: .12em solid #31527a; align-items: center; justify-content: center; }
 .gg .tile.back::after { content: ""; position: absolute; inset: .35em; border: .06em solid rgba(207, 224, 245, .25); border-radius: .35em; }
 .gg .back-art svg { width: 2.6em; height: 2.6em; display: block; }

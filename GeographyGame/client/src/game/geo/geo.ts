@@ -32,6 +32,9 @@ type Projection = {
 };
 type Box = { x: number; y: number; w: number; h: number };
 
+const ringsPath = (rings: [number, number][][]) =>
+  rings.map((ring) => "M" + ring.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join("L") + "Z").join("");
+
 const projections = new Map<number, Projection | null>();
 
 /** Equirectangular, with longitude scaled by the cosine of the outline's mean latitude so shapes aren't stretched. */
@@ -61,10 +64,26 @@ function projectionFor(tileSet: number): Projection | null {
   const pad = Math.max(x1 - x0, y1 - y0) * 0.05;
   const view = { x: x0 - pad, y: y0 - pad, w: x1 - x0 + 2 * pad, h: y1 - y0 + 2 * pad };
 
-  const path = shapes.map((ring) => "M" + ring.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join("L") + "Z").join("");
+  const path = ringsPath(shapes);
   const projection = { project, path, view, size: Math.max(view.w, view.h) };
   projections.set(tileSet, projection);
   return projection;
+}
+
+/**
+ * A small sea (the part inside the view) would be a speck on the whole-continent map, so zoom in on it, keeping some
+ * coast around it for context. Oceans fill much of the view and stay unzoomed.
+ */
+function zoomTo(view: Box, points: [number, number][]): Box {
+  const size = Math.max(view.w, view.h);
+  const xs = points.map((p) => Math.min(Math.max(p[0], view.x), view.x + view.w));
+  const ys = points.map((p) => Math.min(Math.max(p[1], view.y), view.y + view.h));
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  if (Math.max(x1 - x0, y1 - y0) > size * 0.55) {
+    return view;
+  }
+  const side = Math.max(x1 - x0, y1 - y0, size * 0.1) * 1.7;
+  return { x: (x0 + x1 - side * 1.3) / 2, y: (y0 + y1 - side) / 2, w: side * 1.3, h: side };
 }
 
 export type LocatorShape = {
@@ -74,6 +93,10 @@ export type LocatorShape = {
   /** The place itself (one pin), or every place a transport link reaches (dots). */
   pins: { x: number; y: number; r: number }[];
   dots: { x: number; y: number; r: number }[];
+  /** A sea or ocean tile's outline; `over` means draw it over the land instead of masking it with the land. */
+  water?: { path: string; over: boolean };
+  /** The view, for sizing the water's land mask. */
+  box: Box;
 };
 
 /** Everything needed to draw a tile's locator map, or null when the deck has no map data. */
@@ -91,6 +114,12 @@ export function locatorFor(tileSet: number, tile: Tile): LocatorShape | null {
     const [a, b] = [projection.project([frame[0], frame[3]]), projection.project([frame[2], frame[1]])];
     view = { x: a[0], y: a[1], w: b[0] - a[0], h: b[1] - a[1] };
   }
+  const waterOf = geo.waters?.[tile.iso];
+  const waterRings = waterOf?.rings.map((ring) => ring.map(projection.project));
+  const water = waterOf && waterRings && { path: ringsPath(waterRings), over: !!waterOf.over };
+  if (waterRings) {
+    view = zoomTo(view, waterRings.flat());
+  }
   const size = Math.max(view.w, view.h);
   const r = size * 0.05;
 
@@ -101,12 +130,12 @@ export function locatorFor(tileSet: number, tile: Tile): LocatorShape | null {
 
   const own = isTransport(tile.iso) ? null : pointOf(tile.iso);
   const pins = own ? [{ x: own[0], y: own[1], r }] : [];
-  const dots = isTransport(tile.iso)
+  const dots = isTransport(tile.iso) && !water
     ? tile.bordersISOs.flatMap((iso) => {
         const p = pointOf(iso);
         return p ? [{ x: p[0], y: p[1], r: r * 0.6 }] : [];
       })
     : [];
 
-  return { viewBox: `${view.x} ${view.y} ${view.w} ${view.h}`, path: projection.path, stroke: size * 0.007, pins, dots };
+  return { viewBox: `${view.x} ${view.y} ${view.w} ${view.h}`, path: projection.path, stroke: size * 0.007, pins, dots, water, box: view };
 }
