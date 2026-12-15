@@ -1,0 +1,33 @@
+import { request } from "./http";
+import type { Game, JoinableGame } from "./types";
+
+const ActionTypes = {
+  PlayerJoin: 2,
+} as const;
+
+/** The server sends UTC timestamps without an offset; without a "Z" the browser would read them as local time. */
+const parseUtc = (value: string) => new Date(/(Z|[+-]\d\d:\d\d)$/.test(value) ? value : `${value}Z`);
+
+/** Calls for the lobby, bound to the current user. Endpoint shapes match the backend contract. */
+export function gamesApi(userId: string) {
+  return {
+    async getJoinableGames(): Promise<JoinableGame[]> {
+      const games = await request<(Omit<JoinableGame, "lastActiveOn"> & { lastActiveOn: string })[]>(
+        "GET",
+        "api/games/joinable",
+        userId,
+      );
+      return games.map((game) => ({ ...game, lastActiveOn: parseUtc(game.lastActiveOn) }));
+    },
+
+    createGame: (tileSet: number) => request<Game>("POST", `api/games/create/${tileSet}`, userId, {}),
+
+    joinGame: (gameId: string, playerName: string) =>
+      request<Game>("POST", `api/games/${gameId}/act/${ActionTypes.PlayerJoin}`, userId, {
+        id: userId,
+        name: playerName,
+      }),
+  };
+}
+
+export type GamesApi = ReturnType<typeof gamesApi>;

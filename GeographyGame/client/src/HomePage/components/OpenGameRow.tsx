@@ -1,0 +1,44 @@
+import type { CSSProperties } from "react";
+import { MAX_PLAYERS, type JoinableGame } from "../../api/types";
+import { regionFor } from "../regions";
+import { activeAgo, roomCode } from "../utils/format";
+import RegionArt from "./RegionArt";
+import SeatMeter from "./SeatMeter";
+
+export default function OpenGameRow({
+  game,
+  disabled,
+  pending,
+  onJoin,
+}: {
+  game: JoinableGame;
+  disabled: boolean;
+  pending: boolean;
+  onJoin(gameId: string): void;
+}) {
+  const region = regionFor(game.region);
+
+  return (
+    <li className="open-game" style={{ "--band": region.color } as CSSProperties}>
+      <RegionArt region={region} tone="dark" />
+      <div className="info">
+        <b>
+          {region.name} <small>· {roomCode(game.id)}</small>
+        </b>
+        <small>
+          {game.playerCount} of {MAX_PLAYERS} players · active {activeAgo(game.lastActiveOn)}
+        </small>
+        <SeatMeter playerCount={game.playerCount} />
+      </div>
+      <button
+        type="button"
+        className="btn-gold"
+        disabled={disabled}
+        onClick={() => onJoin(game.id)}
+        aria-label={`Join ${region.name} game ${roomCode(game.id)}`}
+      >
+        {pending ? "Joining…" : "Join"}
+      </button>
+    </li>
+  );
+}

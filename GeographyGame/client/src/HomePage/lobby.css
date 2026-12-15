@@ -1,0 +1,500 @@
+/* Lobby home page. Breakpoints: desktop >= 1200px, half desktop 600-1199px, mobile < 600px. */
+
+.lobby {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 520px;
+  gap: 32px;
+  align-items: start;
+  padding: 36px 40px 40px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.lobby h1 {
+  margin: 0 0 6px;
+  font-size: 32px;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.lobby .lead {
+  margin: 0 0 26px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 520px;
+}
+
+.lobby .section-label {
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+/* ---------- Region tiles ---------- */
+.regions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.region-tile {
+  --band: #e8823a;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25), 0 10px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s, box-shadow 0.15s;
+  display: flex;
+  flex-direction: column;
+}
+
+.region-tile:hover:not(:disabled) {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 3px var(--accent), 0 18px 36px rgba(0, 0, 0, 0.4);
+}
+
+.region-tile:disabled {
+  opacity: 0.6;
+}
+
+.region-tile .band {
+  background: var(--band);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.region-tile .art {
+  height: 96px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.region-tile .art::before {
+  content: "";
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 2px dashed var(--band);
+  opacity: 0.5;
+  transform: rotate(-12deg);
+}
+
+.region-tile .region-art {
+  width: 76px;
+  height: 76px;
+  position: relative;
+  opacity: 0.82;
+}
+
+.region-tile .meta {
+  display: block;
+  padding: 2px 12px 10px;
+  min-width: 0;
+}
+
+.region-tile .meta b {
+  display: block;
+  font-size: 16px;
+}
+
+.region-tile .meta span {
+  display: block;
+  font-size: 12px;
+  color: #6b6555;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.region-tile .cta {
+  display: block;
+  margin: auto 12px 12px;
+  text-align: center;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 9px;
+  padding: 7px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* ---------- Region art ---------- */
+.region-art {
+  display: block;
+  object-fit: contain;
+  flex: none;
+}
+
+.region-art-dark {
+  filter: invert(1);
+  opacity: 0.75;
+}
+
+/* ---------- How to play ---------- */
+.how-to-play {
+  display: flex;
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.how-to-play li {
+  flex: 1;
+  background: rgba(21, 36, 58, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.how-to-play b {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.how-to-play i {
+  font-style: normal;
+  color: var(--accent);
+  font-weight: 800;
+  margin-right: 6px;
+}
+
+/* ---------- Open games panel ---------- */
+.open-games {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  /* desktop: stays in view and scrolls inside itself */
+  position: sticky;
+  top: 24px;
+  max-height: calc(100vh - 48px);
+}
+
+.quick-join {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  border: 0;
+  border-radius: 14px;
+  padding: 12px 16px 12px 12px;
+  margin-bottom: 18px;
+  text-align: left;
+  background: linear-gradient(135deg, #f5b13d, #f08c3a);
+  color: var(--bg);
+  box-shadow: 0 10px 26px -10px rgba(245, 177, 61, 0.7);
+  transition: transform 0.15s;
+}
+
+.quick-join:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.quick-join:disabled {
+  opacity: 0.7;
+}
+
+.quick-join .icon {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+  padding: 2px;
+}
+
+.quick-join .text {
+  flex: 1;
+  min-width: 0;
+}
+
+.quick-join b {
+  display: block;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.quick-join small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quick-join .go {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.open-games-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.open-games-head h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.open-games-head h2 span {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 14px;
+  margin-left: 6px;
+}
+
+.open-games-list {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  scrollbar-width: thin;
+}
+
+.open-game {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--band, var(--line));
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.open-game .region-art {
+  width: 40px;
+  height: 40px;
+}
+
+.open-game .info {
+  flex: 1;
+  min-width: 0;
+}
+
+.open-game .info b {
+  display: block;
+  font-size: 15px;
+}
+
+.open-game .info small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.seat-meter {
+  display: flex;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.seat-meter i {
+  width: 18px;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(143, 163, 189, 0.22);
+}
+
+.seat-meter i.on {
+  background: var(--ok);
+}
+
+.empty-state,
+.list-loading {
+  text-align: center;
+  color: var(--muted);
+  padding: 40px 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.empty-state b {
+  display: block;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.list-error {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(214, 90, 90, 0.15);
+  border: 1px solid rgba(214, 90, 90, 0.5);
+  color: #f2b8b8;
+  font-size: 13px;
+}
+
+/* ---------- Half desktop: one column, regions in one row ---------- */
+@media (max-width: 1199.98px) {
+  .lobby {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 26px;
+    padding: 28px 32px 32px;
+  }
+
+  .lobby h1 {
+    font-size: 28px;
+  }
+
+  .lobby .lead {
+    margin-bottom: 20px;
+  }
+
+  .regions {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .region-tile {
+    flex: 1 1 0;
+    min-width: 132px;
+  }
+
+  .region-tile .art {
+    height: 78px;
+  }
+
+  .region-tile .art::before {
+    width: 68px;
+    height: 68px;
+  }
+
+  .region-tile .region-art {
+    width: 60px;
+    height: 60px;
+  }
+
+  .region-tile .meta b {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .region-tile .meta span {
+    display: none;
+  }
+
+  .region-tile .cta {
+    margin: 6px 10px 10px;
+    padding: 6px;
+    font-size: 12px;
+  }
+
+  .open-games {
+    position: static;
+    max-height: none;
+  }
+
+  .open-games-list {
+    overflow: visible;
+  }
+}
+
+/* ---------- Mobile: one scrolling column ---------- */
+@media (max-width: 599.98px) {
+  .lobby {
+    gap: 22px;
+    padding: 20px 16px 24px;
+  }
+
+  .lobby h1 {
+    font-size: 24px;
+  }
+
+  .lobby .lead {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .regions {
+    margin: 0 -16px;
+    padding: 2px 16px 8px;
+  }
+
+  .region-tile {
+    flex: none;
+    width: 150px;
+  }
+
+  .how-to-play {
+    display: none;
+  }
+
+  .open-games {
+    padding: 14px;
+  }
+
+  .quick-join {
+    padding: 10px 12px 10px 10px;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .quick-join .icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .quick-join b {
+    font-size: 15px;
+  }
+
+  .open-game {
+    gap: 10px;
+    padding: 9px 10px;
+  }
+
+  .open-game .region-art {
+    width: 32px;
+    height: 32px;
+  }
+
+  .open-game .btn-gold {
+    padding: 8px 12px;
+  }
+}
