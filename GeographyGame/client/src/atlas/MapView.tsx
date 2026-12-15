@@ -26,6 +26,8 @@ export type MapHandle = {
   showPlace(code: string): void;
   showLink(deckId: string, code: string): void;
   showRoute(route: RoutePath): void;
+  /** Pans a place or link to the middle of the free view, framing it. */
+  center(t: Target): void;
 };
 
 type Props = {
@@ -273,12 +275,14 @@ export function MapView(props: Props) {
     }
     zoomWork();
   };
-  const flyTo = (box: Box, opts: { pad?: number; maxK?: number } = {}, instant = false) => {
+  const flyTo = (box: Box, opts: { pad?: number; maxK?: number; nudge?: boolean } = {}, instant = false) => {
     const C = cam.current;
     const ins = latest.current.insets?.() ?? NO_INSETS;
     const pad = Math.min(opts.pad ?? 50, C.vw < 700 ? 18 : 99);
     const uw = Math.max(80, C.vw - ins.l - ins.r - pad * 2), uh = Math.max(80, C.vh - ins.t - ins.b - pad * 2);
-    const k = Math.min(uw / Math.max(box[2] - box[0], 1), uh / Math.max(box[3] - box[1], 1), opts.maxK ?? 40);
+    const fit = Math.min(uw / Math.max(box[2] - box[0], 1), uh / Math.max(box[3] - box[1], 1), opts.maxK ?? 40);
+    // a nudge frames the place with room around it, in or out
+    const k = opts.nudge ? Math.min(fit * 0.7, opts.maxK ?? 40) : fit;
     const cx = ins.l + (C.vw - ins.l - ins.r) / 2, cy = ins.t + (C.vh - ins.t - ins.b) / 2;
     const tx = (box[0] + box[2]) / 2 - (cx - C.vw / 2) / k, ty = (box[1] + box[3]) / 2 - (cy - C.vh / 2) / k;
     const dx = tx - C.x;
@@ -324,6 +328,10 @@ export function MapView(props: Props) {
       const pts = r.path.map((c) => d?.pts[c]).filter((p): p is Pt => !!p);
       if (pts.length) flyTo(boxOf(unwrapAround(pts, pts[0][0]), 30), { maxK: 12 });
     },
+    center: (t) => {
+      const b = t.t === "place" ? placeBox(atlas, t.c, latest.current.deck?.id ?? null) : atlas.deckById[t.d]?.tgeo[t.c]?.box;
+      if (b) flyTo(b, { nudge: true, maxK: latest.current.placeMaxK ?? 9 });
+    },
   };
   const handleRef = useRef(handle);
   useLayoutEffect(() => {
@@ -336,6 +344,7 @@ export function MapView(props: Props) {
     showPlace: (c) => handleRef.current.showPlace(c),
     showLink: (d, c) => handleRef.current.showLink(d, c),
     showRoute: (r) => handleRef.current.showRoute(r),
+    center: (t) => handleRef.current.center(t),
   }), []);
 
   // size, and the first view: the deck, or the whole world

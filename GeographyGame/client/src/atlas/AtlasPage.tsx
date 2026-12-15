@@ -169,8 +169,8 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   };
 
   /* ----- selecting ----- */
-  const flyNext = useRef(true); // a place opened from the url flies there once the map is up
-  const select = (t: Target | null, fly = true) => {
+  const flyNext = useRef<boolean | "center">(true); // a place opened from the url flies there once the map is up
+  const select = (t: Target | null, fly: boolean | "center" = true) => {
     setTab("place");
     if (t) setPclosed(false);
     flyNext.current = fly;
@@ -196,8 +196,10 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   }, [deckId]);  
   useEffect(() => {
     if (!flyNext.current || !sel) return;
+    const how = flyNext.current;
     flyNext.current = false;
-    if (sel.t === "place") mapRef.current?.showPlace(sel.c);
+    if (how === "center") mapRef.current?.center(sel);
+    else if (sel.t === "place") mapRef.current?.showPlace(sel.c);
     else mapRef.current?.showLink(sel.d, sel.c);
   }, [sel?.t, sel?.c]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -271,7 +273,8 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
     setHover(null);
     if (tipRef.current) tipRef.current.style.display = "none";
   }, []);
-  const onSelect = (t: Target | null) => select(t, false);
+  // the panel covers part of the map: bring a clicked place into the free part
+  const onSelect = (t: Target | null) => select(t, "center");
 
   const tipContent = (() => {
     const t = hover;
