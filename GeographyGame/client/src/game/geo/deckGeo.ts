@@ -59,8 +59,7 @@ const NORTH_AMERICA: DeckGeo = {
   },
   places: {
     $AO: ["Atlantic Ocean", "link"], $PO: ["Pacific Ocean", "link"], $CS: ["Caribbean Sea", "link"], $GM: ["Gulf of Mexico", "link"],
-    $PH: ["Pan-American Highway", "link"], $RR: ["Transcontinental Railroad", "link"], $IH: ["Island Hopper Flights", "link"],
-    $SL: ["St. Lawrence Seaway", "link"], $CR: ["Caribbean Cruise", "link"],
+    $PH: ["Pan-American Highway", "link"], $IH: ["Island Hopper Flights", "link"],
     AIA: ["Anguilla", "caribbean", -63.05, 18.22], ATG: ["Antigua and Barbuda", "caribbean", -61.8, 17.1], ABW: ["Aruba", "caribbean", -70, 12.5],
     BHS: ["Bahamas", "caribbean", -77.4, 24.3], BRB: ["Barbados", "caribbean", -59.5, 13.2], BLZ: ["Belize", "central", -88.6, 17.2],
     BMU: ["Bermuda", "north", -64.75, 32.3], "BQ-BO": ["Bonaire", "caribbean", -68.25, 12.2], VGB: ["British Virgin Islands", "caribbean", -64.6, 18.45],
@@ -132,7 +131,7 @@ const EUROPE: DeckGeo = {
   },
   places: {
     $AO: ["Atlantic Ocean", "link"], $NS: ["North Sea", "link"], $BS: ["Baltic Sea", "link"], $MS: ["Mediterranean Sea", "link"],
-    $BK: ["Black Sea", "link"], $EU: ["Eurostar", "link"], $OE: ["Orient Express", "link"], $FL: ["Low-cost Flights", "link"], $DR: ["Danube River", "link"],
+    $BK: ["Black Sea", "link"], $TE: ["Trans-Europ Express", "link"], $OE: ["Orient Express", "link"], $FL: ["Low-cost Flights", "link"], $DR: ["Danube River", "link"],
     ALB: ["Albania", "south", 20, 41.1], AND: ["Andorra", "south", 1.6, 42.5], AUT: ["Austria", "west", 14.5, 47.5], BLR: ["Belarus", "east", 28, 53.5],
     BEL: ["Belgium", "west", 4.6, 50.6], BIH: ["Bosnia and Herzegovina", "south", 17.8, 44.2], BGR: ["Bulgaria", "east", 25.3, 42.7],
     HRV: ["Croatia", "south", 15.6, 45.2], CYP: ["Cyprus", "south", 33.2, 35.1], CZE: ["Czechia", "east", 15.4, 49.8], DNK: ["Denmark", "north", 9.5, 56],
@@ -266,7 +265,7 @@ const OCEANIA: DeckGeo = {
   },
   places: {
     $PO: ["Pacific Ocean", "link"], $IO: ["Indian Ocean", "link"], $CO: ["Coral Sea", "link"], $TS: ["Tasman Sea", "link"],
-    $FL: ["Pacific Flights", "link"], $IH: ["Island Hopper Flights", "link"], $CR: ["Island Cruise", "link"],
+    $FL: ["Pacific Flights", "link"], $IH: ["Island Hopper Flights", "link"],
     ASM: ["American Samoa", "polynesia", -170.7, -14.3], AUS: ["Australia", "aus", 134, -25], COK: ["Cook Islands", "polynesia", -159.8, -21.2],
     FJI: ["Fiji", "melanesia", 178, -17.8], PYF: ["French Polynesia", "polynesia", -149.4, -17.7], GUM: ["Guam", "micronesia", 144.8, 13.4],
     IDN: ["Indonesia", "asia", 117, -1], KIR: ["Kiribati", "micronesia", 173, 1.4], MHL: ["Marshall Islands", "micronesia", 171.2, 7.1],

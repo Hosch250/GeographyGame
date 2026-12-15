@@ -37,8 +37,7 @@ export const TRANSPORT_ARTICLES = {
   "Amazon River": "Amazon River",
   "Cape to Cairo Road": "Cape to Cairo Road",
   "Silk Road Highway": "Silk Road",
-  "Transcontinental Railroad": "First transcontinental railroad",
-  "St. Lawrence Seaway": "St. Lawrence Seaway",
+  "Trans-Europ Express": "Trans Europ Express",
   "Trans-Andean Railway": "Transandine Railway",
   "Interoceanic Highway": "Interoceanic Highway",
   "Low-cost Flights": "Low-cost carrier",
@@ -46,8 +45,6 @@ export const TRANSPORT_ARTICLES = {
   "Gulf Hub Flights": null,
   "Island Hopper Flights": null,
   "Pacific Flights": null,
-  "Caribbean Cruise": null,
-  "Island Cruise": null,
 };
 
 /** Section headings that aren't about the culture itself. */

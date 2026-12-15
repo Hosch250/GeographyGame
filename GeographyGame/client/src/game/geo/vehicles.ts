@@ -12,15 +12,12 @@ export type Vehicle = "jet" | "seaplane" | "cruise" | "freighter" | "riverboat" 
 const VEHICLE_BY_CODE: Record<string, Vehicle> = {
   $FL: "jet", // Low-cost, Gulf Hub, Pan-African and Pacific Flights
   $IH: "seaplane", // Island Hopper Flights
-  $CR: "cruise", // Caribbean Cruise, Island Cruise
-  $SL: "freighter", // St. Lawrence Seaway
   $AM: "riverboat", // Amazon
   $DR: "riverboat", // Danube
   $MK: "riverboat", // Mekong
   $NL: "riverboat", // Nile
-  $RR: "steam", // Transcontinental Railroad
   $OE: "steam", // Orient Express
-  $EU: "highspeed", // Eurostar
+  $TE: "diesel", // Trans-Europ Express
   $TR: "diesel", // Trans-Siberian Railway
   $BR: "diesel", // Benguela Railway
   $TA: "diesel", // Trans-Andean Railway
