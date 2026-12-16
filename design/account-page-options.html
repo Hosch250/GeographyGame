@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geo.Games account page options</title>
+<style>
+  :root {
+    --page: #eef1f6; --page-ink: #1b2a41; --page-muted: #5d6b80;
+    /* game UI palette (matches the lobby) */
+    --bg: #0e1a2b; --surface: #15243a; --surface-2: #1d3150; --line: #2a3f5f; --text: #e8eef7; --muted: #8fa3bd;
+    --accent: #f5b13d; --ok: #34c18a; --bad: #d65a5a; --paper: #fbf6ea; --ink: #1d2433;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--page); color: var(--page-ink); }
+  button, input { font: inherit; }
+  button { cursor: pointer; }
+  .page-head { max-width: 1500px; margin: 0 auto; padding: 32px 32px 8px; }
+  .page-head h1 { margin: 0 0 6px; font-size: 26px; }
+  .page-head p { margin: 0; color: var(--page-muted); max-width: 900px; line-height: 1.5; }
+  .page-head .ctl { display: flex; gap: 10px; align-items: center; margin-top: 16px; flex-wrap: wrap; font-size: 14px; color: var(--page-muted); }
+  .seg { display: inline-flex; background: #fff; border: 1px solid #cfd8e3; border-radius: 10px; padding: 3px; }
+  .seg button { border: 0; background: none; padding: 6px 14px; border-radius: 7px; color: #44546a; font-weight: 600; }
+  .seg button.on { background: var(--page-ink); color: #fff; }
+  .option { max-width: 1500px; margin: 0 auto; padding: 28px 32px 12px; }
+  .option + .option { border-top: 1px solid #d5dce6; margin-top: 20px; }
+  .opt-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+  .opt-tag { flex: none; width: 30px; height: 30px; border-radius: 8px; background: var(--page-ink); color: #fff; display: grid; place-items: center; font-weight: 700; transform: translateY(2px); }
+  .opt-head h2 { margin: 0 0 4px; font-size: 20px; }
+  .opt-head p { margin: 0; color: var(--page-muted); line-height: 1.5; max-width: 980px; }
+  .opt-head ul { margin: 6px 0 0; padding-left: 18px; color: var(--page-muted); line-height: 1.5; max-width: 980px; }
+  .frames { display: flex; gap: 28px; align-items: flex-start; }
+  .frames .desk-col { flex: 1 1 auto; min-width: 0; }
+  .frames .mob-col { flex: 0 0 312px; }
+  @media (max-width: 1100px) { .frames { flex-wrap: wrap; } .frames .desk-col { flex-basis: 100%; } }
+  .frame-lbl { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--page-muted); margin-bottom: 8px; }
+  .scaler { position: relative; overflow: hidden; }
+  .scaler > .device { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  .device { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(20,35,60,.18), 0 0 0 1px rgba(20,35,60,.08); display: flex; flex-direction: column; }
+  .device.mobile { border-radius: 44px; border: 10px solid #0b1220; }
+  .chrome { flex: none; height: 38px; background: #e9edf3; display: flex; align-items: center; gap: 8px; padding: 0 14px; border-bottom: 1px solid #d5dce6; }
+  .chrome i { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; } .chrome i:nth-child(2) { background: #febc2e; } .chrome i:nth-child(3) { background: #28c840; }
+  .chrome span { margin-left: 14px; background: #fff; border-radius: 6px; padding: 4px 12px; font-size: 12px; color: #5d6b80; width: 420px; }
+  .ios { flex: none; height: 44px; display: flex; justify-content: space-between; align-items: center; padding: 0 26px; font-size: 15px; font-weight: 650; background: var(--bg); color: var(--text); }
+  .screen { position: relative; flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+
+  /* ---------- app shell shared by all options ---------- */
+  .app { flex: 1; min-height: 0; display: flex; flex-direction: column; background: radial-gradient(1200px 600px at 75% -10%, #1f3a5e 0%, transparent 60%), var(--bg); color: var(--text); }
+  .top { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 18px 40px; border-bottom: 1px solid rgba(143,163,189,.14); }
+  .brand { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 500; white-space: nowrap; }
+  .brand b { font-weight: 800; color: var(--accent); }
+  .brand svg { width: 30px; height: 30px; }
+  .back { color: var(--muted); font-size: 14px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; background: var(--surface); }
+  .scroll { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .av { --c: var(--accent); width: 32px; height: 32px; border-radius: 50%; background: var(--c); color: var(--bg); display: grid; place-items: center; font-weight: 800; flex: none; }
+  .btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 10px; padding: 8px 14px; font-weight: 650; font-size: 13px; white-space: nowrap; }
+  .btn:hover { border-color: var(--accent); }
+  .btn.gold { background: var(--accent); border-color: var(--accent); color: #1a1a1a; }
+  .btn.danger { background: transparent; border-color: rgba(214,90,90,.5); color: #f2b8b8; }
+  .card { background: rgba(21,36,58,.75); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .label { font-size: 12px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+  .code { font-family: Consolas, "Cascadia Mono", monospace; font-size: 20px; font-weight: 700; letter-spacing: .12em; color: var(--accent); background: var(--bg); border: 1px dashed var(--line); border-radius: 10px; padding: 10px 14px; text-align: center; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; line-height: 1.45; }
+  .pill { display: inline-block; font-size: 11px; font-weight: 750; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+  .pill.won { background: rgba(52,193,138,.18); color: #7fe0b8; }
+  .pill.lost { background: rgba(143,163,189,.15); color: var(--muted); }
+  .pill.playing { background: rgba(245,177,61,.18); color: var(--accent); }
+  .pill.left { background: rgba(214,90,90,.15); color: #f2b8b8; }
+  .gseg { display: inline-flex; gap: 3px; padding: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .gseg button { border: 0; background: none; color: var(--muted); font-weight: 700; font-size: 12.5px; padding: 5px 11px; border-radius: 7px; white-space: nowrap; }
+  .gseg button.on { background: var(--accent); color: #1a1a1a; }
+
+  /* game rows (A and C) */
+  .grow { --band: var(--line); display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--line); border-left: 4px solid var(--band); border-radius: 10px; background: rgba(21,36,58,.6); }
+  .grow + .grow { margin-top: 8px; }
+  .grow .gi { flex: 1; min-width: 0; }
+  .grow .gi b { display: block; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .grow .gi small { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .grow .btn { padding: 6px 12px; }
+
+  /* ================= A: Profile dashboard ================= */
+  .a-body { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; padding: 32px 40px 40px; align-items: start; }
+  .a-side { display: flex; flex-direction: column; gap: 18px; }
+  .a-id { text-align: center; padding: 26px 20px 20px; }
+  .a-id .av { width: 88px; height: 88px; font-size: 38px; margin: 0 auto 12px; box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--c); }
+  .a-id h2 { margin: 0; font-size: 26px; letter-spacing: -.01em; }
+  .a-id .since { margin: 4px 0 14px; color: var(--muted); font-size: 13px; }
+  .a-id .swatches { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+  .sw { width: 22px; height: 22px; border-radius: 50%; border: 2px solid transparent; padding: 0; background: var(--c); }
+  .sw.on { border-color: var(--text); box-shadow: 0 0 0 2px var(--bg) inset; }
+  .a-main { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .a-main h1 { margin: 0; font-size: 30px; letter-spacing: -.02em; }
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .stat { background: rgba(21,36,58,.75); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
+  .stat span { font-size: 12.5px; color: var(--muted); }
+  .stat.hl b { color: var(--accent); }
+  .a-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 22px; align-items: start; }
+  .bars .row { display: grid; grid-template-columns: 112px 1fr 44px; align-items: center; gap: 10px; font-size: 13px; }
+  .bars .row + .row { margin-top: 10px; }
+  .bars .track { height: 10px; border-radius: 6px; background: var(--surface-2); overflow: hidden; display: flex; }
+  .bars .track i { display: block; height: 100%; }
+  .bars .row span:last-child { text-align: right; color: var(--muted); }
+  .hist-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 10px; }
+  .hist-head .label { margin: 0; }
+  .mob .a-body { display: flex; flex-direction: column; align-items: stretch; gap: 16px; padding: 18px 16px 28px; }
+  .mob .a-main { display: contents; }
+  .mob .a-main h1 { display: none; }
+  .mob .a-side { display: contents; }
+  .mob .a-id { order: 0; display: grid; grid-template-columns: auto 1fr; text-align: left; gap: 0 14px; align-items: center; padding: 16px; }
+  .mob .a-id .av { width: 60px; height: 60px; font-size: 26px; margin: 0; grid-row: span 3; }
+  .mob .a-id h2 { font-size: 21px; }
+  .mob .a-id .since { margin: 2px 0 8px; }
+  .mob .a-id .swatches { justify-content: flex-start; margin: 0; grid-column: 2; display: none; }
+  .mob .a-id .btn { justify-self: start; padding: 5px 10px; font-size: 12px; }
+  .mob .stats { order: 1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .mob .stat b { font-size: 24px; }
+  .mob .a-cols { order: 2; display: flex; flex-direction: column; gap: 16px; }
+  .mob .a-acct { order: 3; }
+  .mob .card { padding: 16px; }
+  .mob .bars .row { grid-template-columns: 96px 1fr 38px; font-size: 12.5px; }
+
+  /* ================= B: Passport ================= */
+  .b-body { padding: 30px 40px 40px; display: flex; flex-direction: column; align-items: center; gap: 22px; }
+  .b-intro { text-align: center; }
+  .b-intro h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+  .b-intro p { margin: 0; color: var(--muted); font-size: 14px; }
+  .passport { display: grid; grid-template-columns: 1fr 1fr; width: 1180px; background: var(--paper); color: var(--ink); border-radius: 14px; box-shadow: 0 4px 0 #1a2c46, 0 30px 60px rgba(0,0,0,.45); position: relative; }
+  .passport::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 26px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(0,0,0,.09) 45%, rgba(0,0,0,.14) 50%, rgba(0,0,0,.09) 55%, transparent); pointer-events: none; }
+  .ppage { padding: 26px 30px 22px; min-width: 0; background-image: repeating-linear-gradient(135deg, rgba(29,36,51,.025) 0 2px, transparent 2px 9px); }
+  .ppage h3 { margin: 0 0 14px; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #8a7f66; font-weight: 800; display: flex; justify-content: space-between; }
+  .idrow { display: grid; grid-template-columns: 140px 1fr; gap: 22px; }
+  .photo { --c: var(--accent); width: 140px; height: 172px; border-radius: 8px; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 30%, #fff), color-mix(in srgb, var(--c) 55%, #fff)); display: grid; place-items: end center; overflow: hidden; border: 1px solid rgba(29,36,51,.15); }
+  .photo b { width: 100px; height: 100px; border-radius: 50% 50% 0 0; background: var(--c); color: var(--bg); display: grid; place-items: center; font-size: 46px; font-weight: 800; transform: translateY(14px); }
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; align-content: start; }
+  .fields div { min-width: 0; }
+  .fields small { display: block; font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: #8a7f66; font-weight: 700; }
+  .fields b { display: block; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fields .wide { grid-column: span 2; }
+  .fields .name b { font-size: 24px; font-family: Georgia, serif; }
+  .fields .edit { border: 0; background: none; color: #4f7fd1; font-weight: 700; font-size: 12px; padding: 0; margin-left: 6px; vertical-align: 3px; }
+  .mrz { margin-top: 18px; font-family: Consolas, "Cascadia Mono", monospace; font-size: 14.5px; letter-spacing: .18em; color: #5f5a4c; line-height: 1.5; white-space: nowrap; overflow: hidden; border-top: 1px solid rgba(29,36,51,.15); padding-top: 10px; }
+  .visa { margin-top: 16px; display: flex; gap: 14px; align-items: center; border: 2px dashed rgba(29,36,51,.22); border-radius: 10px; padding: 10px 14px; }
+  .visa .t { flex: 1; font-size: 12.5px; color: #5f5a4c; line-height: 1.4; }
+  .visa .t b { display: block; color: var(--ink); font-size: 13.5px; }
+  .visa .code { background: #fff; color: var(--ink); font-size: 16px; padding: 6px 10px; border-color: rgba(29,36,51,.25); }
+  .visa .pbtn { border: 0; background: var(--ink); color: #fff; border-radius: 8px; padding: 7px 12px; font-weight: 700; font-size: 12.5px; }
+  .stamps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px 8px; }
+  .stamp { --c: #4f7fd1; aspect-ratio: 1; border-radius: 50%; border: 2.5px solid var(--c); color: var(--c); display: grid; place-items: center; text-align: center; padding: 6px; position: relative; opacity: .88; background: none; }
+  .stamp.sq { border-radius: 10px; }
+  .stamp::before { content: ""; position: absolute; inset: 3px; border-radius: inherit; border: 1px solid var(--c); opacity: .6; }
+  .stamp b { display: block; font-size: 11px; font-weight: 850; letter-spacing: .04em; text-transform: uppercase; line-height: 1.05; }
+  .stamp small { display: block; font-size: 9px; font-weight: 700; margin-top: 3px; letter-spacing: .06em; }
+  .stamp.off { --c: #c3b99f; opacity: .55; border-style: dashed; }
+  .stamp.off::before { display: none; }
+  .stamp:nth-child(3n) { transform: rotate(-8deg); } .stamp:nth-child(3n+1) { transform: rotate(5deg); } .stamp:nth-child(4n+2) { transform: rotate(-3deg); }
+  .stamp .star { position: absolute; top: -4px; right: -2px; background: var(--c); color: var(--paper); width: 18px; height: 18px; border-radius: 50%; font-size: 10px; display: grid; place-items: center; font-weight: 800; }
+  .stamp-key { margin-top: 12px; font-size: 11.5px; color: #8a7f66; display: flex; gap: 14px; }
+  .trips { width: 1180px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .ticket { --band: var(--line); display: flex; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .ticket .stub { width: 8px; background: var(--band); flex: none; }
+  .ticket .tb { flex: 1; padding: 10px 12px; min-width: 0; }
+  .ticket b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ticket small { display: block; font-size: 12px; color: var(--muted); }
+  .ticket .pill { margin-top: 6px; }
+  .mob .b-body { padding: 16px 12px 28px; gap: 16px; align-items: stretch; }
+  .mob .b-intro h1 { font-size: 22px; }
+  .mob .passport { width: auto; grid-template-columns: 1fr; }
+  .mob .passport::after { display: none; }
+  .mob .ppage { padding: 18px 16px; }
+  .mob .ppage + .ppage { border-top: 2px dashed rgba(29,36,51,.18); }
+  .mob .idrow { grid-template-columns: 92px 1fr; gap: 14px; }
+  .mob .photo { width: 92px; height: 116px; }
+  .mob .photo b { width: 68px; height: 68px; font-size: 30px; }
+  .mob .fields { grid-template-columns: 1fr; gap: 6px; }
+  .mob .fields .wide { grid-column: auto; }
+  .mob .fields .hide-m { display: none; }
+  .mob .fields .name b { font-size: 20px; }
+  .mob .mrz { font-size: 10.5px; letter-spacing: .1em; }
+  .mob .visa { flex-wrap: wrap; }
+  .mob .visa .t { flex-basis: 100%; }
+  .mob .stamps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .mob .trips { width: auto; grid-template-columns: 1fr; gap: 8px; }
+
+  /* ================= C: Settings ================= */
+  .c-body { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 32px; padding: 32px 40px 40px; align-items: start; max-width: 1180px; width: 100%; margin: 0 auto; }
+  .c-nav { display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; }
+  .c-nav .who { display: flex; align-items: center; gap: 10px; padding: 0 10px 16px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+  .c-nav .who b { display: block; font-size: 15px; }
+  .c-nav .who small { color: var(--muted); font-size: 12px; }
+  .c-nav button { display: flex; align-items: center; gap: 10px; text-align: left; border: 0; background: none; color: var(--muted); font-weight: 650; font-size: 14px; padding: 10px 12px; border-radius: 10px; }
+  .c-nav button:hover { color: var(--text); background: var(--surface); }
+  .c-nav button.on { background: var(--surface-2); color: var(--text); box-shadow: inset 3px 0 0 var(--accent); }
+  .c-nav button svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+  .c-main h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -.01em; }
+  .c-main > p { margin: 0 0 22px; color: var(--muted); font-size: 14px; }
+  .c-main .card + .card { margin-top: 16px; }
+  .field { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; align-items: center; padding: 14px 0; }
+  .field + .field { border-top: 1px solid var(--line); }
+  .field > label, .field > span { font-weight: 650; font-size: 14px; }
+  .field > label small, .field > span small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .field input { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; color: var(--text); padding: 9px 12px; width: 100%; max-width: 320px; }
+  .field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .field .inline { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .preview { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); max-width: 320px; }
+  .preview .nm { font-weight: 700; font-size: 14px; flex: 1; }
+  .preview .turn { font-size: 11px; font-weight: 750; color: var(--accent); }
+  .toggle { width: 42px; height: 24px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); position: relative; padding: 0; }
+  .toggle::after { content: ""; position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%; background: var(--muted); transition: left .15s; }
+  .toggle.on { background: var(--ok); border-color: var(--ok); }
+  .toggle.on::after { left: 20px; background: #fff; }
+  .devices .dev { display: flex; align-items: center; gap: 12px; padding: 12px 0; }
+  .devices .dev + .dev { border-top: 1px solid var(--line); }
+  .devices .dev svg { width: 26px; height: 26px; fill: var(--muted); flex: none; }
+  .devices .dev div { flex: 1; }
+  .devices .dev b { display: block; font-size: 14px; }
+  .devices .dev small { color: var(--muted); font-size: 12px; }
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+  .steps div { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+  .steps b { display: block; color: var(--text); font-size: 13px; }
+  .htable { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .htable th { text-align: left; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 750; padding: 0 10px 8px; }
+  .htable td { padding: 10px; border-top: 1px solid var(--line); white-space: nowrap; }
+  .htable td:first-child { border-left: 4px solid var(--band); }
+  .htable .btn { padding: 5px 10px; font-size: 12px; }
+  .mob .c-body { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 14px 16px 28px; }
+  .mob .c-nav { position: static; flex-direction: row; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 2px; }
+  .mob .c-nav .who { display: none; }
+  .mob .c-nav button { flex: none; padding: 8px 12px; font-size: 13px; }
+  .mob .c-nav button.on { box-shadow: inset 0 -3px 0 var(--accent); }
+  .mob .c-nav button svg { display: none; }
+  .mob .c-main h1 { font-size: 21px; }
+  .mob .field { grid-template-columns: 1fr; gap: 8px; }
+  .mob .steps { grid-template-columns: 1fr; }
+  .mob .hide-m { display: none; }
+  .mob .htable td, .mob .htable th { padding-left: 8px; padding-right: 8px; }
+
+  /* toast + dialog */
+  .toast { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); background: #fff; color: var(--page-ink); padding: 11px 18px; border-radius: 10px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,.35); white-space: nowrap; z-index: 20; animation: pop .2s ease-out; }
+  .mob .toast { bottom: 36px; white-space: normal; width: 86%; text-align: center; font-size: 13px; }
+  @keyframes pop { from { opacity: 0; transform: translate(-50%, 8px); } }
+  .scrim { position: absolute; inset: 0; background: rgba(0,0,0,.55); display: grid; place-items: center; z-index: 10; }
+  .dlg { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; width: 380px; max-width: 90%; color: var(--text); }
+  .dlg h3 { margin: 0 0 4px; font-size: 18px; }
+  .dlg p { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+  .dlg input { width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; color: var(--text); padding: 10px 12px; }
+  .dlg .acts { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <h1>Account page: three options</h1>
+  <p>Today a player is a GUID in a cookie plus a display name, so the account lives in one browser. Each option shows the
+    same things: name and avatar colour, stats and game history from the event log, and a way to carry the account
+    to another device with a sign-in code (no email or password). Click around: names, colours, filters, tabs and
+    buttons work. All numbers are made up.</p>
+  <div class="ctl">Player:
+    <div class="seg" id="seg-data">
+      <button data-action="data" data-v="vet" class="on">Regular (42 games)</button>
+      <button data-action="data" data-v="new">Brand new (0 games)</button>
+    </div>
+  </div>
+</header>
+
+<section class="option">
+  <div class="opt-head"><div class="opt-tag">A</div><div>
+    <h2>Profile dashboard</h2>
+    <p>Lobby styling: an identity card and the device code on the left, stats, a per-region breakdown and recent games on the right.</p>
+    <ul>
+      <li>Everything is on one screen, with no tabs to hunt through. The history filter uses the lobby's Border chain / Trip split.</li>
+      <li>On a phone it becomes one column: identity, stats, regions, history, then the device code.</li>
+      <li>Simplest to build: it reuses the lobby's cards, rows and pills.</li>
+    </ul>
+  </div></div>
+  <div class="frames">
+    <div class="desk-col"><div class="frame-lbl">Desktop · 1440 × 900</div>
+      <div class="scaler" data-w="1440" data-h="938"><div class="device" style="width:1440px;height:938px">
+        <div class="chrome"><i></i><i></i><i></i><span>geographygame.dev.localhost/account</span></div>
+        <div class="screen" data-o="a" data-m="0" style="height:900px"></div></div></div></div>
+    <div class="mob-col"><div class="frame-lbl">Mobile · 390 × 844</div>
+      <div class="scaler" data-w="410" data-h="864"><div class="device mobile" style="width:410px;height:864px">
+        <div class="ios"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="screen mob" data-o="a" data-m="1" style="height:800px"></div></div></div></div>
+  </div>
+</section>
+
+<section class="option">
+  <div class="opt-head"><div class="opt-tag">B</div><div>
+    <h2>Passport</h2>
+    <p>The account as a travel passport. The left page is the identity page, with a photo in your colour, your details and a machine-readable strip. The right page collects a stamp for each region and destination you have played, with a star for every win.</p>
+    <ul>
+      <li>It fits the theme and gives players a reason to try new decks: blank stamps show what is left to collect.</li>
+      <li>The device code is a "visa" on the identity page. Recent games are tickets under the passport.</li>
+      <li>Most work to build and the least room for future settings. Stats are summarised, not charted.</li>
+    </ul>
+  </div></div>
+  <div class="frames">
+    <div class="desk-col"><div class="frame-lbl">Desktop · 1440 × 900</div>
+      <div class="scaler" data-w="1440" data-h="938"><div class="device" style="width:1440px;height:938px">
+        <div class="chrome"><i></i><i></i><i></i><span>geographygame.dev.localhost/account</span></div>
+        <div class="screen" data-o="b" data-m="0" style="height:900px"></div></div></div></div>
+    <div class="mob-col"><div class="frame-lbl">Mobile · 390 × 844</div>
+      <div class="scaler" data-w="410" data-h="864"><div class="device mobile" style="width:410px;height:864px">
+        <div class="ios"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="screen mob" data-o="b" data-m="1" style="height:800px"></div></div></div></div>
+  </div>
+</section>
+
+<section class="option">
+  <div class="opt-head"><div class="opt-tag">C</div><div>
+    <h2>Settings sections</h2>
+    <p>A conventional settings page with a side nav: Profile, Game history, Devices and Preferences. One section shows at a time.</p>
+    <ul>
+      <li>Room to grow: sounds, turn notifications, colour-blind tile patterns and a real sign-in can each slot in as a section.</li>
+      <li>Profile shows how your name and colour look in a game's player list as you edit them.</li>
+      <li>Least exciting to look at. Stats sit in the history section rather than taking centre stage. On a phone the nav becomes a row of tabs.</li>
+    </ul>
+  </div></div>
+  <div class="frames">
+    <div class="desk-col"><div class="frame-lbl">Desktop · 1440 × 900</div>
+      <div class="scaler" data-w="1440" data-h="938"><div class="device" style="width:1440px;height:938px">
+        <div class="chrome"><i></i><i></i><i></i><span>geographygame.dev.localhost/account</span></div>
+        <div class="screen" data-o="c" data-m="0" style="height:900px"></div></div></div></div>
+    <div class="mob-col"><div class="frame-lbl">Mobile · 390 × 844</div>
+      <div class="scaler" data-w="410" data-h="864"><div class="device mobile" style="width:410px;height:864px">
+        <div class="ios"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="screen mob" data-o="c" data-m="1" style="height:800px"></div></div></div></div>
+  </div>
+</section>
+<div style="height:40px"></div>
+
+<script>
+const BRAND = `<div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="#f5b13d" stroke-width="2.2"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M5.5 9h21M5.5 23h21"/></svg><span>Geo.<b>Games</b></span></div>`;
+const COLORS = ['#f5b13d', '#34c18a', '#4f7fd1', '#d65a5a', '#8a6bd1', '#e8823a'];
+const REGIONS = [
+  { n: 'North America', c: '#e8823a' }, { n: 'South America', c: '#2f9e72' }, { n: 'Europe', c: '#4f7fd1' },
+  { n: 'Africa', c: '#c99a2e' }, { n: 'Asia', c: '#d65a5a' }, { n: 'Oceania', c: '#8a6bd1' },
+];
+// destination -> continent index (as in destinations.ts)
+const DESTS = [['Peru',1],['Spain',2],['Iceland',2],['Morocco',3],['North India',4],['Vietnam',4],['Indonesia',4],['New Zealand',5],
+  ['Los Angeles',0],['Mexico City',0],['Cusco',1],['Berlin',2],['Rome',2],['Istanbul',2],['Cairo',3],['Nairobi',3],['Cape Town',3],['Tokyo',4],['Sydney',5]];
+const colorOf = deck => { const r = REGIONS.find(r => r.n === deck); if (r) return r.c; const d = DESTS.find(d => d[0] === deck); return REGIONS[d[1]].c; };
+const isTrip = deck => !REGIONS.some(r => r.n === deck);
+
+const VET = {
+  since: 'December 2025', played: 42, won: 15, fastest: 9, streak: 3,
+  byRegion: [[11, 5], [6, 2], [9, 4], [5, 1], [7, 2], [4, 1]], // [played, won] per continent (chains + trips there)
+  plays: { 'North America': [6, 3], 'South America': [3, 1], Europe: [5, 2], Africa: [4, 1], Asia: [4, 1], Oceania: [2, 0],
+    Peru: [2, 1], Spain: [1, 1], Iceland: [1, 0], 'Los Angeles': [2, 1], Cusco: [1, 0], Berlin: [1, 1], Rome: [1, 1], Istanbul: [1, 0],
+    Cairo: [1, 0], Tokyo: [2, 1], Sydney: [1, 0], Morocco: [1, 0], Vietnam: [1, 1], 'New Zealand': [1, 0] },
+  games: [
+    { deck: 'Europe', res: 'playing', players: 4, when: 'Now', note: 'Your turn' },
+    { deck: 'Peru', res: 'won', players: 3, when: 'Today', note: '14 turns' },
+    { deck: 'Tokyo', res: 'lost', players: 2, when: 'Yesterday', note: '21 turns' },
+    { deck: 'North America', res: 'won', players: 2, when: 'Yesterday', note: '9 turns' },
+    { deck: 'Africa', res: 'lost', players: 4, when: '3 days ago', note: '18 turns' },
+    { deck: 'Rome', res: 'won', players: 3, when: '5 days ago', note: '16 turns' },
+    { deck: 'Asia', res: 'left', players: 2, when: '1 week ago', note: 'Left on turn 6' },
+    { deck: 'Iceland', res: 'lost', players: 4, when: '2 weeks ago', note: '19 turns' },
+  ],
+};
+const NEW = { since: 'today', played: 0, won: 0, fastest: null, streak: 0, byRegion: REGIONS.map(() => [0, 0]), plays: {}, games: [] };
+
+const S = { data: VET, name: 'Rowan', color: COLORS[0], filter: 'all', tab: 'profile', dialog: null, toast: null, turnAlerts: true, sounds: false, patterns: false };
+const RES = { won: 'Won', lost: 'Lost', playing: 'In progress', left: 'Left' };
+const CODE = 'GEO-7KQ2-MX4P';
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const initial = () => esc(S.name.trim()[0]?.toUpperCase() ?? '?');
+const pct = (w, p) => p ? Math.round(100 * w / p) + '%' : '–';
+const filtered = () => S.data.games.filter(g => S.filter === 'all' || (S.filter === 'trip') === isTrip(g.deck));
+const topBar = () => `<div class="top">${BRAND}<a class="back" href="#" data-action="noop">← Lobby</a></div>`;
+const topBarM = () => `<div class="top" style="padding:12px 16px">${BRAND.replace('<svg', '<svg style="width:24px;height:24px"').replace('class="brand"', 'class="brand" style="font-size:18px"')}<a class="back" href="#" data-action="noop">← Lobby</a></div>`;
+const gameAction = g => g.res === 'playing' ? `<button class="btn gold" data-action="toast" data-t="Going to your ${g.deck} game">Resume</button>` : `<button class="btn" data-action="toast" data-t="Opening the ${g.deck} game's final board">View</button>`;
+const filterSeg = f => `<div class="gseg">${[['all', 'All'], ['chain', 'Border chain'], ['trip', 'Trips']].map(([k, l]) => `<button class="${S.filter === k ? 'on' : ''}" data-action="filter" data-v="${k}">${l}</button>`).join('')}</div>`;
+const emptyGames = `<div class="small muted" style="padding:18px;text-align:center;border:1px dashed var(--line);border-radius:10px">No games yet. Finished games show up here.</div>`;
+const swatches = () => `<div class="swatches">${COLORS.map(c => `<button class="sw ${S.color === c ? 'on' : ''}" style="--c:${c}" data-action="color" data-v="${c}" aria-label="Colour ${c}"></button>`).join('')}</div>`;
+const codeBlock = () => `<div class="code">${CODE}</div>`;
+
+/* ---------- A ---------- */
+function vA(m) {
+  const d = S.data;
+  const stats = `<div class="stats">
+    <div class="stat"><b>${d.played}</b><span>Games played</span></div>
+    <div class="stat hl"><b>${d.won}</b><span>Wins</span></div>
+    <div class="stat"><b>${pct(d.won, d.played)}</b><span>Win rate</span></div>
+    <div class="stat"><b>${d.fastest ?? '–'}</b><span>Fastest win (turns)</span></div></div>`;
+  const max = Math.max(1, ...d.byRegion.map(r => r[0]));
+  const bars = `<div class="card"><div class="label">By region</div><div class="bars">${REGIONS.map((r, i) => { const [p, w] = d.byRegion[i];
+    return `<div class="row"><span>${r.n}</span><div class="track"><i style="width:${100 * w / max}%;background:${r.c}"></i><i style="width:${100 * (p - w) / max}%;background:${r.c};opacity:.35"></i></div><span>${w}/${p}</span></div>`; }).join('')}</div>
+    <div class="small muted" style="margin-top:12px">Solid: wins. Faded: other games. Trips count toward their continent.</div></div>`;
+  const gs = filtered();
+  const hist = `<div class="card"><div class="hist-head"><div class="label">Recent games</div>${filterSeg()}</div>
+    ${gs.length ? gs.slice(0, m ? 5 : 6).map(g => `<div class="grow" style="--band:${colorOf(g.deck)}"><div class="gi"><b>${g.deck} <span class="pill ${g.res}">${RES[g.res]}</span></b><small>${isTrip(g.deck) ? 'Trip' : 'Border chain'} · ${g.players} players · ${g.when} · ${g.note}</small></div>${gameAction(g)}</div>`).join('') : emptyGames}</div>`;
+  const acct = `<div class="card a-acct"><div class="label">Play on another device</div>
+    <p class="small muted" style="margin:0 0 12px">Your account lives in this browser. Enter this code on another device to keep your name and history.</p>
+    ${codeBlock()}
+    <div style="display:flex;gap:8px;margin-top:12px"><button class="btn" style="flex:1" data-action="toast" data-t="Code copied">Copy code</button><button class="btn" style="flex:1" data-action="dialog" data-v="code">I have a code</button></div>
+    <button class="btn danger" style="width:100%;margin-top:10px" data-action="dialog" data-v="forget">Forget me on this device</button></div>`;
+  return `<div class="app">${m ? topBarM() : topBar()}<div class="scroll"><div class="a-body">
+    <div class="a-side">
+      <div class="card a-id"><div class="av" style="--c:${S.color}">${initial()}</div>
+        <h2>${esc(S.name)}</h2><div class="since">Playing since ${d.since}</div>
+        <button class="btn" data-action="dialog" data-v="name">Edit name</button>${swatches()}</div>
+      ${m ? '' : acct}
+    </div>
+    <div class="a-main"><h1>Your account</h1>${stats}<div class="a-cols">${bars}${hist}</div></div>
+    ${m ? acct : ''}
+  </div></div></div>`;
+}
+
+/* ---------- B ---------- */
+function vB(m) {
+  const d = S.data;
+  const mrzName = S.name.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 12) || 'PLAYER';
+  const stamp = (n, c, sq) => { const p = d.plays[n]; const short = n.replace('North ', 'N. ').replace('South ', 'S. ');
+    return p ? `<div class="stamp ${sq ? 'sq' : ''}" style="--c:${c}" title="${n}: ${p[0]} played, ${p[1]} won"><div><b>${short}</b><small>×${p[0]}</small></div>${p[1] ? `<span class="star">★${p[1] > 1 ? '' : ''}</span>` : ''}</div>`
+      : `<div class="stamp off ${sq ? 'sq' : ''}" title="${n}: not played yet"><div><b>${short}</b><small>—</small></div></div>`; };
+  const collected = Object.keys(d.plays).length, total = REGIONS.length + DESTS.length;
+  const idPage = `<div class="ppage"><h3><span>Geo.Games · Passport</span><span>No. ${CODE.slice(4)}</span></h3>
+    <div class="idrow"><div class="photo" style="--c:${S.color}"><b>${initial()}</b></div>
+      <div class="fields">
+        <div class="wide name"><small>Name</small><b>${esc(S.name)}<button class="edit" data-action="dialog" data-v="name">Edit</button></b></div>
+        <div><small>Issued</small><b>${d.since === 'today' ? 'Today' : 'Dec 2025'}</b></div>
+        <div><small>Games</small><b>${d.played} played · ${d.won} won</b></div>
+        <div class="hide-m"><small>Win rate</small><b>${pct(d.won, d.played)}</b></div>
+        <div class="hide-m"><small>Fastest win</small><b>${d.fastest ? d.fastest + ' turns' : '–'}</b></div>
+        <div class="wide"><small>Colour</small>${swatches().replace('class="swatches"', 'class="swatches" style="display:flex;gap:8px;margin-top:4px"')}</div>
+      </div></div>
+    <div class="mrz">P&lt;GEO${mrzName}&lt;&lt;${'&lt;'.repeat(Math.max(2, 24 - mrzName.length))}<br>${CODE.replace(/-/g, '')}&lt;${d.played}W${d.won}&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</div>
+    <div class="visa"><div class="t"><b>Travel visa: play on another device</b>Enter this code there to bring your passport along.</div>
+      <div class="code">${CODE}</div><button class="pbtn" data-action="toast" data-t="Code copied">Copy</button><button class="pbtn" style="background:#8a7f66" data-action="dialog" data-v="code">I have a code</button></div>
+  </div>`;
+  const stampPage = `<div class="ppage"><h3><span>Stamps</span><span>${collected} of ${total} collected</span></h3>
+    <div class="stamps">${REGIONS.map(r => stamp(r.n, r.c, false)).join('')}${DESTS.slice(0, m ? 14 : 19).map(([n, ri]) => stamp(n, REGIONS[ri].c, true)).join('')}</div>
+    <div class="stamp-key"><span>○ Border chain</span><span>□ Trip</span><span>★ Won there</span><span>Dashed: not visited yet</span></div></div>`;
+  const tickets = d.games.length ? `<div class="trips">${d.games.slice(0, m ? 4 : 4).map(g => `<div class="ticket" style="--band:${colorOf(g.deck)}"><div class="stub"></div><div class="tb"><b>${g.deck}</b><small>${g.when} · ${g.players} players · ${g.note}</small><span class="pill ${g.res}">${RES[g.res]}</span></div></div>`).join('')}</div>` : '';
+  return `<div class="app">${m ? topBarM() : topBar()}<div class="scroll"><div class="b-body">
+    <div class="b-intro"><h1>Your passport</h1><p>${d.played ? 'Every deck you play earns a stamp. Win there to star it.' : 'Play any region or trip to earn your first stamp.'}</p></div>
+    <div class="passport">${idPage}${stampPage}</div>
+    ${tickets ? `<div style="${m ? '' : 'width:1180px'}"><div class="label">Recent trips</div>${tickets}</div>` : ''}
+    <button class="btn danger" data-action="dialog" data-v="forget">Forget me on this device</button>
+  </div></div></div>`;
+}
+
+/* ---------- C ---------- */
+const ICONS = {
+  profile: '<svg viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></svg>',
+  history: '<svg viewBox="0 0 24 24"><path d="M13 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-2.05-4.95L15 10h7V3l-2.64 2.64A8.97 8.97 0 0 0 13 3Zm-1 5v5l4.25 2.52.77-1.28-3.52-2.09V8H12Z"/></svg>',
+  devices: '<svg viewBox="0 0 24 24"><path d="M4 6h14V4H4a2 2 0 0 0-2 2v11H0v3h12v-3H4V6Zm19 2h-7a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1Zm-1 9h-5v-7h5v7Z"/></svg>',
+  prefs: '<svg viewBox="0 0 24 24"><path d="M3 17v2h6v-2H3ZM3 5v2h10V5H3Zm10 16v-2h8v-2h-8v-2h-2v6h2ZM7 9v2H3v2h4v2h2V9H7Zm14 4v-2H11v2h10Zm-6-4h2V7h4V5h-4V3h-2v6Z"/></svg>',
+};
+const TABS = [['profile', 'Profile'], ['history', 'Game history'], ['devices', 'Devices'], ['prefs', 'Preferences']];
+function vC(m) {
+  const d = S.data;
+  let body;
+  if (S.tab === 'profile') body = `<h1>Profile</h1><p>How other players see you.</p>
+    <div class="card">
+      <div class="field"><label>Display name<small>Shown in games and the lobby</small></label><div class="inline"><input value="${esc(S.name)}" data-action="liveName" maxlength="20"></div></div>
+      <div class="field"><span>Colour<small>Your avatar and route marker</small></span>${swatches().replace('class="swatches"', 'class="swatches" style="display:flex;gap:10px"')}</div>
+      <div class="field"><span>Preview<small>In a game's player list</small></span><div class="preview"><div class="av" style="--c:${S.color}">${initial()}</div><span class="nm">${esc(S.name)} (you)</span><span class="turn">YOUR TURN</span></div></div>
+    </div>`;
+  else if (S.tab === 'history') { const gs = filtered();
+    body = `<h1>Game history</h1><p>${d.played} games · ${d.won} wins · ${pct(d.won, d.played)} win rate · fastest win ${d.fastest ?? '–'} turns</p>
+    <div class="card"><div class="hist-head"><div class="label">Games</div>${filterSeg()}</div>
+    ${gs.length ? `<table class="htable"><thead><tr><th>Deck</th><th>Result</th><th class="hide-m">Players</th><th class="hide-m">When</th><th class="hide-m">Length</th><th></th></tr></thead><tbody>
+      ${gs.map(g => `<tr style="--band:${colorOf(g.deck)}"><td><b>${g.deck}</b>${m ? '' : ` <span class="muted small">${isTrip(g.deck) ? 'Trip' : 'Chain'}</span>`}</td><td><span class="pill ${g.res}">${RES[g.res]}</span></td><td class="hide-m">${g.players}</td><td class="hide-m">${g.when}</td><td class="hide-m muted">${g.note}</td><td style="text-align:right">${gameAction(g)}</td></tr>`).join('')}
+    </tbody></table>` : emptyGames}</div>`; }
+  else if (S.tab === 'devices') body = `<h1>Devices</h1><p>There is no password. Your account is tied to this browser until you link another device.</p>
+    <div class="card"><div class="label">Link another device</div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">${codeBlock()}<button class="btn" data-action="toast" data-t="Code copied">Copy code</button><button class="btn" data-action="toast" data-t="New code made; the old one stops working">New code</button></div>
+      <div class="steps"><div><b>1. Open Geo.Games</b>On your phone, tablet or another browser.</div><div><b>2. Account → I have a code</b>Enter ${CODE}.</div><div><b>3. Play</b>Your name, colour and history come with you.</div></div></div>
+    <div class="card devices"><div class="label">Signed in</div>
+      <div class="dev"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H4V5Zm-2 0v10a2 2 0 0 0 2 2h6v2H7v2h10v-2h-3v-2h6a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/></svg><div><b>Edge on Windows · this device</b><small>Active now</small></div></div>
+      ${d.played ? `<div class="dev"><svg viewBox="0 0 24 24"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm0 3v14h10V4H7Z"/></svg><div><b>Safari on iPhone</b><small>Last active 2 days ago</small></div><button class="btn danger" data-action="toast" data-t="iPhone signed out">Sign out</button></div>` : ''}
+      <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" data-action="dialog" data-v="code">I have a code</button><button class="btn danger" data-action="dialog" data-v="forget">Forget me on this device</button></div></div>`;
+  else body = `<h1>Preferences</h1><p>Saved to your account, so they follow you to other devices.</p>
+    <div class="card">
+      <div class="field"><span>Turn alerts<small>Flash the tab title when it's your turn</small></span><button class="toggle ${S.turnAlerts ? 'on' : ''}" data-action="pref" data-v="turnAlerts" aria-label="Turn alerts"></button></div>
+      <div class="field"><span>Sounds<small>Draws, swaps and wins</small></span><button class="toggle ${S.sounds ? 'on' : ''}" data-action="pref" data-v="sounds" aria-label="Sounds"></button></div>
+      <div class="field"><span>Region patterns<small>Add stripes and dots to region colours</small></span><button class="toggle ${S.patterns ? 'on' : ''}" data-action="pref" data-v="patterns" aria-label="Region patterns"></button></div>
+    </div>`;
+  return `<div class="app">${m ? topBarM() : topBar()}<div class="scroll"><div class="c-body">
+    <nav class="c-nav"><div class="who"><div class="av" style="--c:${S.color}">${initial()}</div><div><b>${esc(S.name)}</b><small>Since ${d.since}</small></div></div>
+      ${TABS.map(([k, l]) => `<button class="${S.tab === k ? 'on' : ''}" data-action="tab" data-v="${k}">${ICONS[k]}${l}</button>`).join('')}</nav>
+    <div class="c-main">${body}</div>
+  </div></div></div>`;
+}
+
+const DIALOGS = {
+  name: () => `<h3>Your name</h3><p>Other players see this in the game.</p><input id="dlg-in" value="${esc(S.name)}" maxlength="20">
+    <div class="acts"><button class="btn" data-action="close">Cancel</button><button class="btn gold" data-action="saveName">Save</button></div>`,
+  code: () => `<h3>Use a code</h3><p>Enter the code from your other device. This browser switches to that account; your current games here stay with this one.</p><input id="dlg-in" placeholder="GEO-XXXX-XXXX">
+    <div class="acts"><button class="btn" data-action="close">Cancel</button><button class="btn gold" data-action="useCode">Link</button></div>`,
+  forget: () => `<h3>Forget me on this device?</h3><p>This browser starts over as a new player. Save your code first if you want to come back: <b style="color:var(--accent)">${CODE}</b></p>
+    <div class="acts"><button class="btn" data-action="close">Cancel</button><button class="btn danger" data-action="forget">Forget me</button></div>`,
+};
+const VIEWS = { a: vA, b: vB, c: vC };
+function render() {
+  document.querySelectorAll('.screen').forEach(sc => {
+    const key = sc.dataset.o + sc.dataset.m, m = sc.dataset.m === '1';
+    const scroll = sc.querySelector('.scroll')?.scrollTop ?? 0;
+    sc.innerHTML = VIEWS[sc.dataset.o](m)
+      + (S.dialog && S.dialog.key === key ? `<div class="scrim" data-action="close">${'<div class="dlg">' + DIALOGS[S.dialog.v]() + '</div>'}</div>` : '')
+      + (S.toast && S.toast.key === key ? `<div class="toast">${S.toast.t}</div>` : '');
+    const sEl = sc.querySelector('.scroll'); if (sEl) sEl.scrollTop = scroll;
+  });
+  document.querySelectorAll('#seg-data button').forEach(b => b.classList.toggle('on', (b.dataset.v === 'new') === (S.data === NEW)));
+  const i = document.getElementById('dlg-in'); if (i && document.activeElement !== i) { i.focus(); i.select(); }
+}
+let toastTimer;
+function toast(key, t) { S.toast = { key, t }; render(); clearTimeout(toastTimer); toastTimer = setTimeout(() => { S.toast = null; render(); }, 2200); }
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-action]'); if (!t) return;
+  if (t.classList.contains('scrim') && e.target !== t) return; // clicks inside the dialog
+  const sc = t.closest('.screen'), key = sc ? sc.dataset.o + sc.dataset.m : null, a = t.dataset.action, v = t.dataset.v;
+  if (a !== 'liveName') e.preventDefault();
+  if (a === 'data') { S.data = v === 'new' ? NEW : VET; render(); }
+  else if (a === 'filter') { S.filter = v; render(); }
+  else if (a === 'tab') { S.tab = v; render(); }
+  else if (a === 'color') { S.color = v; render(); }
+  else if (a === 'pref') { S[v] = !S[v]; render(); }
+  else if (a === 'dialog') { S.dialog = { key, v }; render(); }
+  else if (a === 'close') { S.dialog = null; render(); }
+  else if (a === 'saveName') { const n = document.getElementById('dlg-in').value.trim(); if (n) S.name = n; S.dialog = null; render(); }
+  else if (a === 'useCode') { S.dialog = null; toast(key, 'Linked: this browser now plays as your other account'); }
+  else if (a === 'forget') { S.dialog = null; toast(key, 'Forgotten: this browser is a new player'); }
+  else if (a === 'toast') toast(key, t.dataset.t);
+  else if (a === 'noop') toast(key, 'Back to the lobby');
+});
+document.addEventListener('input', e => {
+  if (e.target.dataset.action !== 'liveName') return;
+  S.name = e.target.value || '';
+  // update the other screens without re-rendering the field being typed in
+  const pos = e.target.selectionStart, sc = e.target.closest('.screen');
+  render();
+  const again = sc.querySelector('[data-action="liveName"]'); again.focus(); again.setSelectionRange(pos, pos);
+});
+document.addEventListener('keydown', e => {
+  if (!S.dialog) return;
+  if (e.key === 'Escape') { S.dialog = null; render(); }
+  if (e.key === 'Enter') document.querySelector('.dlg .btn.gold, .dlg .btn.danger')?.click();
+});
+
+function fit() {
+  document.querySelectorAll('.scaler').forEach(sc => {
+    const w = +sc.dataset.w, h = +sc.dataset.h, k = Math.min(1, sc.clientWidth / w);
+    sc.firstElementChild.style.transform = `scale(${k})`;
+    sc.style.height = h * k + 'px';
+  });
+}
+window.addEventListener('resize', fit);
+render(); fit();
+</script>
+</body>
+</html>
