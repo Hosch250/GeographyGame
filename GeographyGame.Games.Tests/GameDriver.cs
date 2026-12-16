@@ -10,12 +10,12 @@ internal sealed class GameDriver
     public Guid[] PlayerIds { get; }
     public List<GameEvent> Stored { get; } = [];
 
-    public GameDriver(int playerCount, List<Tile> deck)
+    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica)
     {
         Game = new Game(Guid.NewGuid());
         PlayerIds = Enumerable.Range(0, playerCount).Select(_ => Guid.NewGuid()).ToArray();
 
-        Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(TileSet.NorthAmerica, deck));
+        Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck));
         foreach (var id in PlayerIds)
         {
             Record(id, GameEventType.PlayerJoin, new PlayerJoinEvent(id, string.Empty));

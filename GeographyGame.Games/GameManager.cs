@@ -17,14 +17,15 @@ public enum GameEventType
     PlayTile = 5,
     DiscardTile = 6,
     ChangeName = 7,
-    StartGame = 8
+    StartGame = 8,
+    ChooseTemplate = 9,
 }
 
 public class GameManager(ISqlContext sqlContext)
 {
     // these events can be taken by any player without waiting for "their turn"
     // specific validation of all events is handled inside the game class
-    private static readonly GameEventType[] AnyTimeEvents = [GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName];
+    private static readonly GameEventType[] AnyTimeEvents = [GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate];
 
     public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName)
     {
@@ -36,7 +37,7 @@ public class GameManager(ISqlContext sqlContext)
             TileSet.Africa => AfricaDeck.Tiles,
             TileSet.Asia => AsiaDeck.Tiles,
             TileSet.Oceania => OceaniaDeck.Tiles,
-            _ => throw new GameRuleException($"Unknown tile set '{tileSet}'")
+            _ => DestinationDecks.For(tileSet)?.NewDeck() ?? throw new GameRuleException($"Unknown tile set '{tileSet}'")
         };
 
         var game = new Game(Guid.NewGuid());
@@ -107,8 +108,8 @@ public class GameManager(ISqlContext sqlContext)
 
         // entries are added only after the event applied cleanly, so a rejected event leaves no trace
         void Log(ActivityType type, Guid? playerId, string? name, int? pile = null, Tile? tile = null,
-            Tile? swappedOut = null, int? stop = null, string? previousName = null, TileSet? region = null) =>
-            game.Activity.Add(new GameActivity(game.Activity.Count + 1, at, type, playerId, name, pile, tile, swappedOut, stop, previousName, region));
+            Tile? swappedOut = null, int? stop = null, string? previousName = null, TileSet? region = null, int? template = null) =>
+            game.Activity.Add(new GameActivity(game.Activity.Count + 1, at, type, playerId, name, pile, tile, swappedOut, stop, previousName, region, template));
 
         switch (gameEvent.Type)
         {
@@ -173,8 +174,22 @@ public class GameManager(ISqlContext sqlContext)
                 Log(ActivityType.Renamed, actorId, NameOf(actorId), previousName: oldName);
                 break;
             case GameEventType.StartGame:
-                game.Handle(data.FromJsonDocument<StartGameEvent>() with { Id = actorId });
+                var start = data.FromJsonDocument<StartGameEvent>() with { Id = actorId };
+                if (!isReplay)
+                {
+                    start = start with
+                    {
+                        DeckAfterDeal = game.Destination is not null && !game.IsStarted ? [.. game.UndealtTiles().Shuffle()] : null
+                    };
+                    gameEvent = gameEvent with { Data = start.ToJsonDocument() };
+                }
+                game.Handle(start);
                 Log(ActivityType.Started, actorId, NameOf(actorId));
+                break;
+            case GameEventType.ChooseTemplate:
+                var choice = data.FromJsonDocument<ChooseTemplateEvent>() with { Id = actorId };
+                game.Handle(choice);
+                Log(ActivityType.ChoseTemplate, actorId, NameOf(actorId), template: choice.Template);
                 break;
             default:
                 throw new GameRuleException($"Unknown event type '{gameEvent.Type}'");

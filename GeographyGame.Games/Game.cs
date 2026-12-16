@@ -1,4 +1,6 @@
-﻿namespace GeographyGame.Games;
+﻿using GeographyGame.Games.Decks;
+
+namespace GeographyGame.Games;
 
 public sealed record Tile(string Name, string ISO, int CountInDeck, string[] BordersISOs, string? Icon = null)
 {
@@ -10,9 +12,19 @@ public sealed record Player(Guid Id, string Name, Tile?[] Tiles)
 {
     public Tile? TileInHand { get; set; }
 
+    /// <summary>Destination games: the itinerary template (0-2) the player picked, or null if they haven't yet.</summary>
+    public int? Template { get; set; }
+
+    /// <summary>Destination games: the slot type of each route position, set when the routes are dealt.</summary>
+    public DaySlot[]? Slots { get; set; }
+
     public bool IsSeeding { get => Tiles.Any(a => a is null); }
 }
 
+/// <summary>
+/// The deck a game is played with: a continent (0-5), or a destination (see <see cref="DestinationDecks"/>), which
+/// is played over a trip of full and split days (design/half-day-rules.md).
+/// </summary>
 public enum TileSet
 {
     NorthAmerica = 0,
@@ -21,6 +33,25 @@ public enum TileSet
     Africa = 3,
     Asia = 4,
     Oceania = 5,
+    Peru = 6,
+    Spain = 7,
+    Indonesia = 8,
+    LosAngeles = 9,
+    Cusco = 10,
+    Tokyo = 11,
+    Berlin = 12,
+    Nairobi = 13,
+    NewZealand = 14,
+    Morocco = 15,
+    NorthIndia = 16,
+    Iceland = 17,
+    Vietnam = 18,
+    Istanbul = 19,
+    Cairo = 20,
+    Rome = 21,
+    Sydney = 22,
+    MexicoCity = 23,
+    CapeTown = 24,
 }
 public record CreateGameEvent(TileSet TileSet, List<Tile> Deck);
 
@@ -43,7 +74,14 @@ public record DiscardTileEvent(DiscardToEnum DiscardTo);
 
 public record ChangeNameEvent(Guid Id, string NewName);
 
-public record StartGameEvent(Guid Id = default);
+/// <param name="DeckAfterDeal">
+/// Set by the server, never the client, when a destination game starts: the deck order after the routes are dealt
+/// and the set-aside tiles are shuffled back in. Storing it keeps replaying the events deterministic.
+/// </param>
+public record StartGameEvent(Guid Id = default, List<Tile>? DeckAfterDeal = null);
+
+/// <summary>Destination games, before the start: pick itinerary template 0, 1 or 2 (A, B or C).</summary>
+public record ChooseTemplateEvent(Guid Id, int Template);
 
 public class Game(Guid id)
 {
@@ -60,6 +98,13 @@ public class Game(Guid id)
 
     /// <summary>The deck the game was created with.</summary>
     public TileSet TileSet { get; private set; }
+
+    /// <summary>The destination deck's rules (templates, full days, AM/PM-only places), or null for a continent game.</summary>
+    public DestinationDeck? Destination { get; private set; }
+
+    /// <summary>Stops in each player's route: 10 in a continent game, the trip's slots in a destination game.</summary>
+    public int RouteLength => Destination?.RouteLength ?? HandSize;
+
     public bool IsStarted { get; private set; }
 
     internal List<Tile> Deck { get; private set; } = [];
@@ -123,9 +168,12 @@ public class Game(Guid id)
                 return [];
             }
 
+            GameEventType[] always = Destination is null
+                ? [GameEventType.PlayerLeave, GameEventType.ChangeName]
+                : [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate];
             return Players.Count >= MinPlayers && Players[0].Id == playerId
-                ? [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.StartGame]
-                : [GameEventType.PlayerLeave, GameEventType.ChangeName];
+                ? [.. always, GameEventType.StartGame]
+                : always;
         }
 
         if (Players.Count == 0 || CurrentPlayer.Id != playerId || WinningPlayer is not null)
@@ -162,6 +210,7 @@ public class Game(Guid id)
 
         isCreated = true;
         TileSet = ev.TileSet;
+        Destination = DestinationDecks.For(ev.TileSet);
         Deck.AddRange(ev.Deck);
     }
 
@@ -183,7 +232,7 @@ public class Game(Guid id)
         }
 
         var name = string.IsNullOrWhiteSpace(ev.Name) ? $"<Player {Players.Count + 1}>" : ev.Name;
-        Players.Add(new Player(ev.Id, name, new Tile?[HandSize]));
+        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]));
     }
 
     internal void Handle(PlayerLeaveEvent ev)
@@ -268,7 +317,7 @@ public class Game(Guid id)
     {
         EnsureInProgress();
 
-        if (ev.AtIndex < 0 || ev.AtIndex >= HandSize)
+        if (ev.AtIndex < 0 || ev.AtIndex >= CurrentPlayer.Tiles.Length)
         {
             throw new GameRuleException("Invalid index");
         }
@@ -286,6 +335,11 @@ public class Game(Guid id)
         if (CurrentPlayer.IsSeeding && CurrentPlayer.Tiles[ev.AtIndex] is not null)
         {
             throw new GameRuleException("You already have a tile there");
+        }
+
+        if (Destination is not null && CurrentPlayer.Slots is { } slots && !Destination.FitsSlot(CurrentPlayer.TileInHand, slots[ev.AtIndex]))
+        {
+            throw new GameRuleException(WhyItDoesNotFit(CurrentPlayer.TileInHand, slots[ev.AtIndex]));
         }
 
         (CurrentPlayer.TileInHand, CurrentPlayer.Tiles[ev.AtIndex]) = (CurrentPlayer.Tiles[ev.AtIndex], CurrentPlayer.TileInHand);
@@ -350,6 +404,25 @@ public class Game(Guid id)
         Players[index] = Players[index] with { Name = name };
     }
 
+    internal void Handle(ChooseTemplateEvent ev)
+    {
+        if (Destination is null)
+        {
+            throw new GameRuleException("Only destination games have itinerary templates");
+        }
+
+        if (IsStarted)
+        {
+            throw new GameRuleException("Templates are locked once the game starts");
+        }
+
+        var player = Players.Find(p => p.Id == ev.Id) ?? throw new GameRuleException("You are not in the game");
+
+        // validates the index
+        Destination.SlotsFor(ev.Template);
+        player.Template = ev.Template;
+    }
+
     internal void Handle(StartGameEvent ev)
     {
         if (IsStarted)
@@ -367,7 +440,108 @@ public class Game(Guid id)
             throw new GameRuleException($"Game can only be played with {MinPlayers}-{MaxPlayers} players");
         }
 
+        if (Destination is not null)
+        {
+            DealRoutes(ev.DeckAfterDeal);
+        }
+
         IsStarted = true;
+    }
+
+    /// <summary>
+    /// Destination games: what dealing the routes from the current deck would leave behind, in deck order, before it is
+    /// shuffled. Players without a template get template A. Throws if the deck can't fill every route.
+    /// </summary>
+    internal List<Tile> UndealtTiles() => Deal().Undealt;
+
+    /// <summary>
+    /// Fills each route slot by slot from the top of the deck, following the player's template. A tile that doesn't fit
+    /// the slot is set aside, and a set-aside tile that fits a later slot is used before drawing again (the deal the
+    /// decks are balanced for, tools/decks/simulate.mjs --deal aside-first). Deterministic for a given deck order.
+    /// </summary>
+    private (List<(Player Player, DaySlot[] Slots, Tile[] Route)> Routes, List<Tile> Undealt) Deal()
+    {
+        var destination = Destination ?? throw new InvalidOperationException("Only destination games are dealt");
+        var deck = new Queue<Tile>(Deck);
+        var aside = new List<Tile>();
+        var routes = new List<(Player, DaySlot[], Tile[])>();
+
+        foreach (var player in Players)
+        {
+            var slots = destination.SlotsFor(player.Template ?? 0);
+            var route = new Tile[slots.Length];
+            for (var i = 0; i < slots.Length; i++)
+            {
+                var slot = slots[i];
+                var k = aside.FindIndex(t => destination.FitsSlot(t, slot));
+                if (k >= 0)
+                {
+                    route[i] = aside[k];
+                    aside.RemoveAt(k);
+                    continue;
+                }
+
+                while (true)
+                {
+                    if (!deck.TryDequeue(out var tile))
+                    {
+                        throw new GameRuleException("The deck is too small to deal every route");
+                    }
+
+                    if (destination.FitsSlot(tile, slot))
+                    {
+                        route[i] = tile;
+                        break;
+                    }
+
+                    aside.Add(tile);
+                }
+            }
+
+            routes.Add((player, slots, route));
+        }
+
+        return (routes, [.. deck, .. aside]);
+    }
+
+    private void DealRoutes(List<Tile>? deckAfterDeal)
+    {
+        var (routes, rest) = Deal();
+
+        // GameManager always sets the order before storing the event; a missing one means the event is corrupt.
+        if (deckAfterDeal is null)
+        {
+            throw new InvalidOperationException("Starting a destination game requires the deck order after the deal");
+        }
+
+        if (!deckAfterDeal.Select(s => s.ISO).Order().SequenceEqual(rest.Select(s => s.ISO).Order()))
+        {
+            throw new GameRuleException("The dealt deck does not match the tiles left after the deal");
+        }
+
+        foreach (var (player, slots, route) in routes)
+        {
+            player.Template ??= 0;
+            player.Slots = slots;
+            route.CopyTo(player.Tiles, 0);
+        }
+
+        Deck = [.. deckAfterDeal];
+    }
+
+    private string WhyItDoesNotFit(Tile tile, DaySlot slot)
+    {
+        if (Destination!.IsFullDay(tile))
+        {
+            return $"{tile.Name} takes a full day, so it can only replace a full-day stop";
+        }
+
+        if (slot == DaySlot.Full)
+        {
+            return $"{tile.Name} is a half day, so it can only replace a morning or afternoon stop";
+        }
+
+        return slot == DaySlot.Am ? $"{tile.Name} is afternoon only" : $"{tile.Name} is morning only";
     }
 
     internal void RevealDiscards()

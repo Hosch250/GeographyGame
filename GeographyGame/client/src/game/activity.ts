@@ -1,5 +1,6 @@
 import { ActivityType, type Game, type GameActivity } from "../api/types";
-import { regionFor } from "../HomePage/regions";
+import { gameRegionFor } from "../HomePage/destinations";
+import { mySlots, slotLabel, templateLetter } from "./destination";
 
 /** One line of the activity feed. `player` is the player index, or null for game events and players who left. */
 export type ActivityEvent = { id: number; text: string; player: number | null; at: Date | null };
@@ -20,10 +21,14 @@ function describe(game: Game, entry: GameActivity): string {
   const who = isMe ? "You" : (seat?.name ?? entry.name ?? "A player");
   const tile = entry.tile?.name;
   const pile = entry.pile != null ? `Discard ${entry.pile + 1}` : "a discard pile";
+  const destination = game.destination;
+  // only your own placements carry a stop, and those are on your route
+  const slots = mySlots(game);
+  const stop = (i: number) => (slots ? slotLabel(slots, i).toLowerCase() : `stop ${i + 1}`);
 
   switch (entry.type) {
     case ActivityType.Created:
-      return `${who} created a ${regionFor(entry.region ?? 0).name} game.`;
+      return `${who} created a ${destination ? destination.title : gameRegionFor(entry.region ?? 0).name} game.`;
     case ActivityType.Joined:
       return `${who} joined.`;
     case ActivityType.Left:
@@ -31,7 +36,11 @@ function describe(game: Game, entry: GameActivity): string {
     case ActivityType.Renamed:
       return isMe ? `You changed your name to ${entry.name}.` : `${entry.previousName} is now ${entry.name}.`;
     case ActivityType.Started:
-      return `${who} started the game. Fill your route, then link 10 places that border each other.`;
+      return destination
+        ? `${who} started the game. Routes are dealt: link all ${game.routeLength} stops of your ${destination.tripDays}-day trip.`
+        : `${who} started the game. Fill your route, then link 10 places that border each other.`;
+    case ActivityType.ChoseTemplate:
+      return `${who} picked template ${templateLetter(entry.template ?? 0)}.`;
     case ActivityType.DrewFromDeck:
       return tile ? `${who} drew ${tile} from the deck.` : `${who} drew from the deck.`;
     case ActivityType.TookFromDiscard:
@@ -41,14 +50,14 @@ function describe(game: Game, entry: GameActivity): string {
         return `${who} placed a tile in their route.`;
       }
       return entry.swappedOut
-        ? `${who} swapped ${tile} into stop ${entry.stop + 1}, taking out ${entry.swappedOut.name}.`
-        : `${who} placed ${tile} at stop ${entry.stop + 1}.`;
+        ? `${who} swapped ${tile} into ${stop(entry.stop)}, taking out ${entry.swappedOut.name}.`
+        : `${who} placed ${tile} at ${stop(entry.stop)}.`;
     case ActivityType.Discarded:
       return `${who} discarded ${tile} to ${pile}.`;
     case ActivityType.DeckReshuffled:
       return "The deck ran out. The discard piles were shuffled into a new deck.";
     case ActivityType.DiscardsRevealed:
-      return "Every route is full. The discard piles are revealed.";
+      return destination ? "The discard piles are revealed." : "Every route is full. The discard piles are revealed.";
     case ActivityType.Won:
       return isMe ? "Route complete. You win!" : `${who} completed their route and wins!`;
     default:

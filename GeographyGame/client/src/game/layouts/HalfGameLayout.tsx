@@ -1,5 +1,6 @@
 import { ActivityPanel } from "../activity/ActivityPanel";
 import { RoutePlacement, RoutePosControl } from "../containers/RoutePlacement";
+import { useGame } from "../hooks/GameSessionContext";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
@@ -15,8 +16,11 @@ export function HalfGameLayout() {
   const { prefs, setPref } = useLayoutPrefs("half");
   const width = useWindowWidth();
   const gap = width < 800 ? 8 : 14;
-  // inset (32) + tray padding (32) + gap and toggle (42) + the nine links
-  const tileWidth = Math.max(40, Math.min(72, Math.floor((width - 106 - 9 * gap) / 10)));
+  const days = useGame().destination?.tripDays;
+  // inset (32) + tray padding (32) + gap and toggle (42) + the nine links; a day board adds its AM/PM labels
+  const tileWidth = days
+    ? Math.max(44, Math.min(64, Math.floor((width - 136 - (days - 1) * gap) / days)))
+    : Math.max(40, Math.min(72, Math.floor((width - 106 - 9 * gap) / 10)));
 
   const feed = (
     <GlassPanel className="h-feed">

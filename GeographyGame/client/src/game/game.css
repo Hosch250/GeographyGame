@@ -298,3 +298,83 @@
 .gg .field:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .gg a { color: var(--accent); }
 .gg .game-toast { top: 20px; bottom: auto; cursor: pointer; z-index: 30; }
+
+/* ---------- destination decks (design/half-day-deck-options.html) ---------- */
+.gg { --full-day: #c0504d; --half-day: #3f9a8a; --am-only: #d9892a; --pm-only: #6b7fd6; }
+/* the size badge in a destination tile's band: ½ or 1 */
+.gg .tile.half-day .t-band b, .gg .tile.full-day .t-band b { background: rgba(255, 255, 255, .28); border-radius: .5em; padding: 0 .45em; letter-spacing: 0; }
+/* the day glyph in place of a locator map */
+.gg .dg-full { fill: var(--full-day); }
+.gg .dg-half circle { fill: none; stroke: var(--half-day); stroke-width: 2.5; }
+.gg .dg-half path { fill: var(--half-day); }
+.gg .dg-sun circle { fill: var(--am-only); }
+.gg .dg-sun line { stroke: var(--am-only); stroke-width: 2.5; stroke-linecap: round; }
+.gg .dg-moon { fill: var(--pm-only); }
+/* a slot the tile in hand (or the previewed discard) can't fill */
+.gg .tile.misfit { opacity: .36; filter: saturate(.55); box-shadow: none; }
+.gg .pill.misfit, .gg .stop.misfit { opacity: .42; }
+
+/* the day board: one column per day, AM above PM, a full day spanning both */
+.gg .day-board { display: grid; grid-template-rows: auto var(--db-w) 12px var(--db-w); align-items: center; min-width: 0; }
+.gg .day-board .tile:not(.tall) { aspect-ratio: 1; }
+.gg .day-board .tile .t-foot { display: none; }
+.gg .day-board .tile:not(.tall) .t-map { height: 2.5em; padding-top: .2em; }
+.gg .day-board .tile.tall { aspect-ratio: auto; height: 100%; }
+.gg .day-board .tile.tall .t-map { flex: 1; height: auto; min-height: 0; padding: .4em .8em; }
+.gg .day-board .tile.tall .t-name { flex: none; min-height: 3.2em; padding-bottom: .5em; }
+.gg .db-day { grid-row: 1; text-align: center; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-bottom: 6px; white-space: nowrap; }
+.gg .db-day.full { color: #ec8a87; }
+.gg .db-day span { font-weight: 600; }
+.gg .db-slot { grid-column: 1; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--muted); padding-right: 8px; }
+.gg .db-slot.am { color: #f0b061; }
+.gg .db-slot.pm { color: #9aa8ea; }
+.gg .db-cell { display: flex; justify-content: center; align-self: stretch; align-items: center; min-height: 0; }
+.gg .db-link { align-self: stretch; display: flex; align-items: center; }
+.gg .db-mid { display: flex; justify-content: center; align-self: stretch; }
+.gg .link.vs { width: 4px; height: 100%; border-radius: 2px; background: var(--lc); }
+.gg .link.vs:not(.ok) { border-radius: 0; background: repeating-linear-gradient(180deg, var(--lc) 0 3px, transparent 3px 6px); }
+
+/* day headings in the itinerary list */
+.gg .day-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 4px 4px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--text); }
+.gg .day-heading span { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; text-transform: none; color: var(--muted); }
+.gg .day-heading.full span { color: #ec8a87; }
+.gg .route-list > .day-heading:first-child { padding-top: 0; }
+.gg .stop.labelled .stop-n { font-size: 9px; letter-spacing: .02em; }
+
+/* what a held tile fits */
+.gg .hd-kind { font-weight: 700; }
+.gg .hint .hint-kind { display: block; color: var(--accent); font-size: 11px; font-weight: 700; }
+
+/* the waiting room's template picker */
+.gg .center-card.wide { width: min(600px, calc(100% - 24px)); }
+.gg .seat .tag.tpl-tag { margin-left: auto; color: var(--accent); }
+.gg .seat .tag.tpl-tag.none { color: var(--muted); font-weight: 600; }
+.gg .seat .tag.tpl-tag + .tag.host { margin-left: 10px; }
+.gg .tpl-picker { display: flex; flex-direction: column; gap: 8px; }
+.gg .tpl-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.gg .tpl-head h3 { font-size: 15px; }
+.gg .tpl-head span { font-size: 12px; color: var(--muted); font-weight: 600; }
+.gg .center-card .tpl-note { font-size: 12.5px; }
+.gg .tpls { display: grid; gap: 8px; }
+.gg .tpl { display: grid; grid-template-columns: 118px 1fr auto; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--surface); border: 2px solid var(--line); color: var(--text); text-align: left; }
+.gg .tpl:not(:disabled):hover { border-color: rgba(255, 181, 71, .55); }
+.gg .tpl.sel { border-color: var(--accent); background: var(--surface-2); }
+.gg .tpl:disabled { opacity: 1; }
+.gg .tpl-name { display: flex; flex-direction: column; font-weight: 800; font-size: 14px; }
+.gg .tpl-name small { font-size: 11px; font-weight: 600; color: var(--muted); }
+.gg .tpl-strip { display: flex; gap: 3px; flex-wrap: wrap; }
+.gg .tpl-day { position: relative; width: 22px; height: 30px; border-radius: 4px; display: flex; flex-direction: column; gap: 2px; }
+.gg .tpl-day.f { background: var(--full-day); }
+.gg .tpl-day.s::before, .gg .tpl-day.s::after { content: ""; flex: 1; border-radius: 3px; background: var(--half-day); }
+.gg .tpl-day b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 10px; font-weight: 800; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.gg .tpl-who { display: flex; gap: 3px; justify-content: flex-end; min-width: 54px; }
+.gg .tpl-who i { font-size: 11px; color: var(--muted); }
+.gg .tpl-legend { display: flex; gap: 14px; font-size: 11.5px; color: var(--muted); }
+.gg .tpl-legend span { display: flex; align-items: center; gap: 6px; }
+.gg .tpl-legend i { width: 10px; height: 12px; border-radius: 3px; display: inline-block; }
+.gg .tpl-legend i.f { background: var(--full-day); }
+.gg .tpl-legend i.s { background: linear-gradient(180deg, var(--half-day) 0 45%, transparent 45% 55%, var(--half-day) 55%); }
+@media (max-width: 599.98px) {
+  .gg .tpl { grid-template-columns: 1fr auto; }
+  .gg .tpl-strip { grid-column: 1 / -1; grid-row: 2; }
+}

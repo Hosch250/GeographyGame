@@ -13,6 +13,7 @@ export function gameApi(userId: string) {
     leaveGame: (gameId: string) => act(gameId, ActionType.PlayerLeave, { id: userId }),
     changeName: (gameId: string, newName: string) => act(gameId, ActionType.ChangeName, { id: userId, newName }),
     startGame: (gameId: string) => act(gameId, ActionType.StartGame),
+    chooseTemplate: (gameId: string, template: number) => act(gameId, ActionType.ChooseTemplate, { id: userId, template }),
     drawTile: (gameId: string, drawFrom: DrawFrom) => act(gameId, ActionType.DrawTile, { drawFrom }),
     playTile: (gameId: string, atIndex: number) => act(gameId, ActionType.PlayTile, { atIndex }),
     discardTile: (gameId: string, discardTo: DiscardTo) => act(gameId, ActionType.DiscardTile, { discardTo }),

@@ -3,7 +3,8 @@ import { useNavigate } from "react-router-dom";
 import type { GamesApi } from "../../api/games";
 import { ApiError } from "../../api/http";
 import type { JoinableGame, Me } from "../../api/types";
-import { availableRegions, regionFor } from "../regions";
+import { gameRegionFor } from "../destinations";
+import { availableRegions } from "../regions";
 
 export type PendingAction =
   | { kind: "create"; tileSet: number }
@@ -53,7 +54,7 @@ export default function useLobbyActions(
         try {
           return (await api.createGame(tileSet)).id;
         } catch (e) {
-          throw new Error(`Couldn't create a ${regionFor(tileSet).name} game: ${messageOf(e)}`);
+          throw new Error(`Couldn't create a ${gameRegionFor(tileSet).name} game: ${messageOf(e)}`);
         }
       }),
     [run],

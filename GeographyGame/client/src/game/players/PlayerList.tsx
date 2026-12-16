@@ -12,12 +12,15 @@ type PlayerView = {
   state: string;
   /** Border count, only once someone has won, and only for players we can see (you and the winner). */
   links: number | null;
+  /** Links in a complete route: one fewer than the stops. */
+  total: number;
 };
 
 function usePlayers(): PlayerView[] {
   const game = useGame();
   const turn = useTurn();
   const n = game.players.length;
+  const maxLinks = (game.routeLength ?? 10) - 1;
 
   return game.players.map((player, index) => {
     const isTurn = !turn.finished && index === game.currentPlayerIndex;
@@ -39,7 +42,7 @@ function usePlayers(): PlayerView[] {
       }
     }
 
-    return { index, name: player.name, you: player.isMe, turn: isTurn, state, links };
+    return { index, name: player.name, you: player.isMe, turn: isTurn, state, links, total: maxLinks };
   });
 }
 
@@ -50,6 +53,7 @@ function usePlayers(): PlayerView[] {
  */
 export function PlayerList({ style, column }: { style: "cards" | "stack" | "avatars"; column?: boolean }) {
   const players = usePlayers();
+  const unit = useGame().destination ? "links" : "borders";
 
   if (style === "cards") {
     return (
@@ -64,7 +68,7 @@ export function PlayerList({ style, column }: { style: "cards" | "stack" | "avat
               </div>
               <div className="psub">
                 {p.turn ? <b>{p.state}</b> : p.state}
-                {p.links != null && ` · ${p.links}/9 borders`}
+                {p.links != null && ` · ${p.links}/${p.total} ${unit}`}
               </div>
             </div>
           </div>
@@ -86,7 +90,7 @@ export function PlayerList({ style, column }: { style: "cards" | "stack" | "avat
               </div>
             </div>
           ) : (
-            <Avatar key={p.index} name={p.name} index={p.index} title={`${p.name}${p.you ? " (you)" : ""} · ${p.state}${p.links != null ? ` · ${p.links}/9` : ""}`} />
+            <Avatar key={p.index} name={p.name} index={p.index} title={`${p.name}${p.you ? " (you)" : ""} · ${p.state}${p.links != null ? ` · ${p.links}/${p.total}` : ""}`} />
           ),
         )}
       </div>

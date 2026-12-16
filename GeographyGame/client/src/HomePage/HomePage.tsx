@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo } from "react";
 import { gamesApi } from "../api/games";
 import { useUser } from "../user/userContext";
+import DestinationsSection from "./components/DestinationsSection";
 import HowToPlay from "./components/HowToPlay";
 import OpenGamesPanel from "./components/OpenGamesPanel";
 import StartGameSection from "./components/StartGameSection";
@@ -36,6 +37,11 @@ export default function HomePage() {
           together. 2 to 4 players.
         </p>
         <StartGameSection
+          disabled={disabled}
+          pendingTileSet={pending?.kind === "create" ? pending.tileSet : undefined}
+          onCreate={create}
+        />
+        <DestinationsSection
           disabled={disabled}
           pendingTileSet={pending?.kind === "create" ? pending.tileSet : undefined}
           onCreate={create}

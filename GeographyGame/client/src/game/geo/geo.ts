@@ -1,4 +1,5 @@
-import type { Tile } from "../../api/types";
+import type { Game, Tile } from "../../api/types";
+import { dayKind, placeOf } from "../destination";
 import { DECK_GEO, LINK_SUBREGION, type DeckGeo, type LonLat, type Subregion } from "./deckGeo";
 
 /** Transport tiles ("$" codes) link countries but cannot start or end a winning route. */
@@ -19,6 +20,36 @@ export function placeInfo(tileSet: number, tile: Tile) {
 
 /** A place's name in a deck, for neighbour lists (bordersISOs only carry codes). */
 export const placeName = (tileSet: number, iso: string) => DECK_GEO[tileSet]?.places[iso]?.[0] ?? iso;
+
+/** Band colours for destination tiles, by the kind of day they take (design/half-day-deck-options.html). */
+const DAY_COLORS: Record<string, string> = {
+  "Full day": "#c0504d",
+  "Half day": "#3f9a8a",
+  "Morning only": "#d9892a",
+  "Afternoon only": "#6b7fd6",
+};
+
+/**
+ * `placeInfo` for any game. A destination deck has no map data, so its "subregion" band says what kind of day the
+ * place takes (full, half, morning or afternoon only), and it counts every link.
+ */
+export function gamePlaceInfo(game: Game, tile: Tile) {
+  const destination = game.destination;
+  if (!destination) {
+    return placeInfo(game.tileSet, tile);
+  }
+  const transport = isTransport(tile.iso);
+  const kind = dayKind(destination, tile);
+  const subregion: Subregion = transport
+    ? { ...LINK_SUBREGION, name: kind === "Full day" ? "Full-day transport" : "Transport" }
+    : { name: kind, color: DAY_COLORS[kind] ?? UNKNOWN_SUBREGION.color };
+  const borders = transport ? tile.bordersISOs.filter((iso) => !isTransport(iso)).length : tile.bordersISOs.length;
+  return { name: tile.name, subregion, transport, borders };
+}
+
+/** `placeName` for any game. */
+export const gamePlaceName = (game: Game, iso: string) =>
+  game.destination ? (placeOf(game.destination, iso)?.name ?? iso) : placeName(game.tileSet, iso);
 
 /* ---------- locator maps ---------- */
 

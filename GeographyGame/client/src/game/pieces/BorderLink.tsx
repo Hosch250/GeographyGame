@@ -5,7 +5,8 @@ import { borders } from "../route/borders";
 type Props = {
   a: Tile | null;
   b: Tile | null;
-  orientation: "h" | "v" | "strip";
+  /** "vs": a short vertical link, between a morning and an afternoon on the day board. */
+  orientation: "h" | "v" | "vs" | "strip";
   /** Width of a horizontal link: the gap between two tiles. */
   size?: number;
   /** Hides the text on a vertical link. */

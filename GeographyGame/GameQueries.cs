@@ -1,5 +1,6 @@
 using GeographyGame.Database;
 using GeographyGame.Games;
+using GeographyGame.Games.Decks;
 using Microsoft.EntityFrameworkCore;
 
 namespace GeographyGame;
@@ -13,18 +14,44 @@ public enum GameState
     Finished
 }
 
-public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes);
-public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand);
+/// <param name="Slots">Destination games, once the routes are dealt: the slot type of each route position.</param>
+public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes, DaySlot[]? Slots);
+public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand, DaySlot[]? Slots);
 
-public record NetworkPlayer(string Name, bool IsMe);
+/// <param name="Template">Destination games: the itinerary template (0-2) the player picked, or null if they haven't yet.</param>
+public record NetworkPlayer(string Name, bool IsMe, int? Template);
+
+/// <summary>A place in a destination deck. <paramref name="Only"/> is Am or Pm for a half day that fits only that slot.</summary>
+public record NetworkPlace(string Code, string Name, bool FullDay, DaySlot? Only, int Copies);
+
+/// <summary>
+/// A destination deck's rules: the trip, its three itinerary templates (0-based full days) and every place, so the
+/// client can name a tile's links and show which slots it fits.
+/// </summary>
+public record NetworkDestination(string Title, string Country, int TripDays, int[][] Templates, NetworkPlace[] Places)
+{
+    public NetworkDestination(DestinationDeck deck) : this(
+        deck.Title,
+        deck.Country,
+        deck.TripDays,
+        [.. deck.Templates],
+        [.. deck.DistinctTiles.Select(t => new NetworkPlace(
+            t.ISO,
+            t.Name,
+            deck.IsFullDay(t),
+            deck.AmOnlyCodes.Contains(t.ISO) ? DaySlot.Am : deck.PmOnlyCodes.Contains(t.ISO) ? DaySlot.Pm : null,
+            t.CountInDeck))]) { }
+}
 /// <summary>
 /// One activity entry as a player sees it (see <see cref="GameActivity.ForViewer"/>).
 /// <paramref name="Player"/> is the actor's current seat, or null for game events and players who have left;
 /// <paramref name="Name"/> is their name at the time.
 /// </summary>
-public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Player, string? Name, int? Pile, Tile? Tile, Tile? SwappedOut, int? Stop, string? PreviousName, TileSet? Region);
+public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Player, string? Name, int? Pile, Tile? Tile, Tile? SwappedOut, int? Stop, string? PreviousName, TileSet? Region, int? Template);
 
-public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity)
+/// <param name="Destination">The destination deck's rules, or null for a continent game.</param>
+/// <param name="RouteLength">Stops in every route: 10 for a continent, the trip's slots for a destination.</param>
+public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength)
 {
     /// <summary>Only the latest entries are sent; the feed shows fewer than this.</summary>
     public const int MaxActivity = 100;
@@ -35,13 +62,15 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         Game.MinPlayers,
         Game.MaxPlayers,
         GetGameState(game),
-        game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me)).ToArray(),
+        game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me, s.Template)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
         GetMe(game, me),
         GetWinningPlayer(game),
         game.WinningPlayerIndex,
-        GetActivity(game, me)) { }
+        GetActivity(game, me),
+        game.Destination is { } destination ? new NetworkDestination(destination) : null,
+        game.RouteLength) { }
 
     private static NetworkActivity[] GetActivity(Game game, Guid me) =>
         game.Activity
@@ -58,7 +87,8 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
                 entry.SwappedOut,
                 entry.Stop,
                 entry.PreviousName,
-                entry.Region))
+                entry.Region,
+                entry.Template))
             .ToArray();
 
     private static GameState GetGameState(Game game)
@@ -84,7 +114,7 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
             return null;
         }
 
-        return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me));
+        return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots);
     }
 
     private static WinningPlayer? GetWinningPlayer(Game game)
@@ -96,7 +126,8 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
 
         return new WinningPlayer(
             game.WinningPlayer.Tiles,
-            game.WinningPlayer.TileInHand);
+            game.WinningPlayer.TileInHand,
+            game.WinningPlayer.Slots);
     }
 }
 

@@ -4,14 +4,19 @@ import { ATLAS_DECK_IDS } from "../../atlas/data";
 import { DECK_LABELS, deckForTileSet } from "../../details/decks";
 import { GamePlaceSheet } from "../../details/GamePlaceSheet";
 import { useUser } from "../../user/userContext";
+import { templateLetter } from "../destination";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
 import { useViewState } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
 import { Avatar } from "../primitives/Avatar";
 import { Brand } from "../primitives/Brand";
 import { GlassPanel } from "../primitives/GlassPanel";
+import { TemplatePicker } from "./TemplatePicker";
 
-/** Before the game starts: seats, join or leave, change your name, and (host only) start. */
+/**
+ * Before the game starts: seats, join or leave, change your name, and (host only) start. In a destination game each
+ * player also picks an itinerary template.
+ */
 export function WaitingRoom() {
   const game = useGame();
   const { run, busy } = useGameSessionContext();
@@ -63,14 +68,15 @@ export function WaitingRoom() {
   };
 
   const seats = Array.from({ length: game.maxPlayers }, (_, i) => game.players[i]);
+  const { destination } = game;
 
   return (
     <>
       <GameBackdrop />
-      <GlassPanel className="center-card">
+      <GlassPanel className={`center-card ${destination ? "wide" : ""}`}>
         <Brand />
         <div>
-          <h2>Waiting for players</h2>
+          <h2>{destination ? `${destination.title}: waiting for players` : "Waiting for players"}</h2>
           <p>
             {game.players.length} of {game.maxPlayers} seats taken. The host starts the game once at least {game.minPlayers} players have
             joined.
@@ -86,7 +92,12 @@ export function WaitingRoom() {
                   {player.name}
                   {player.isMe && " (you)"}
                 </span>
-                {i === 0 && <span className="tag">Host</span>}
+                {destination && (
+                  <span className={`tag tpl-tag ${player.template == null ? "none" : ""}`}>
+                    {player.template == null ? "No template yet" : `Template ${templateLetter(player.template)}`}
+                  </span>
+                )}
+                {i === 0 && <span className={`tag ${destination ? "host" : ""}`}>Host</span>}
               </li>
             ) : (
               <li key={i} className="seat open">
@@ -95,6 +106,15 @@ export function WaitingRoom() {
             ),
           )}
         </ul>
+
+        {destination && (
+          <TemplatePicker
+            game={game}
+            destination={destination}
+            busy={busy}
+            onPick={inGame ? (template) => run((api) => api.chooseTemplate(game.id, template)) : null}
+          />
+        )}
 
         <label className="row">
           <input

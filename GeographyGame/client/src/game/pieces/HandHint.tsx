@@ -1,6 +1,7 @@
 import { ActivityType, type Tile } from "../../api/types";
 import { usePlaceParam } from "../../details/usePlaceParam";
-import { placeInfo, placeName } from "../geo/geo";
+import { fitsWhere, slotShort } from "../destination";
+import { gamePlaceInfo, gamePlaceName } from "../geo/geo";
 import { useGame } from "../hooks/GameSessionContext";
 import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
@@ -22,6 +23,10 @@ function instruction(turn: ReturnType<typeof useTurn>, compact: boolean): string
   if (turn.mustDiscard) {
     return compact ? "Discard to end turn" : "Discard to end your turn.";
   }
+  if (turn.destination) {
+    // a tile always fits some slot, but it may not help: discarding it is the other choice
+    return compact ? "Tap a lit slot or a discard" : "Swap it into a lit slot, or discard it onto a pile.";
+  }
   return compact ? "Tap a stop to swap" : "Swap into a stop, or discard.";
 }
 
@@ -40,35 +45,48 @@ function useHandSource(): string {
 
 /** Name, subregion and every neighbour of a tile; neighbours already on your route show their stop number. */
 function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string; instruction?: string }) {
-  const { tileSet } = useGame();
-  const { route } = useTurn();
+  const game = useGame();
+  const { route, slots, destination } = useTurn();
   const [, openPlace] = usePlaceParam();
-  const info = placeInfo(tileSet, tile);
+  const info = gamePlaceInfo(game, tile);
   const stops = new Map(route.flatMap((t, i) => (t ? [[t.iso, i] as const] : [])));
   const onRoute = tile.bordersISOs.filter((iso) => stops.has(iso)).length;
+  const stopName = (i: number) => (slots ? `day ${slotShort(slots, i)}` : `stop ${i + 1}`);
+  const noun = destination ? "links" : "borders";
 
   return (
     <div className="hand-details">
       <div className="hd-kicker">{kicker}</div>
       <h3>
-        {info.name}{" "}
-        <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.iso)}>
-          Details
-        </button>
+        {info.name}
+        {!destination && (
+          <>
+            {" "}
+            <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.iso)}>
+              Details
+            </button>
+          </>
+        )}
       </h3>
       <div className="hd-sub">
-        {info.subregion.name}
+        {destination ? (
+          <span className="hd-kind" style={{ color: info.subregion.color }}>
+            {info.subregion.name}, {fitsWhere(destination, tile)}
+          </span>
+        ) : (
+          info.subregion.name
+        )}
         {info.subregion.name && " · "}
-        {onRoute ? `borders ${onRoute} of your stops` : "borders none of your stops"}
+        {onRoute ? `${noun} ${onRoute} of your stops` : `${noun} none of your stops`}
       </div>
       {info.transport && <div className="hd-warn">A transport link can't be your first or last stop.</div>}
-      <ul className="hd-chips" aria-label={info.transport ? "Places it links" : "Borders"}>
+      <ul className="hd-chips" aria-label={info.transport || destination ? "Places it links" : "Borders"}>
         {tile.bordersISOs.map((iso) => {
           const stop = stops.get(iso);
           return (
             <li key={iso} className={stop != null ? "on" : ""}>
-              {placeName(tileSet, iso)}
-              {stop != null && <i>stop {stop + 1}</i>}
+              {gamePlaceName(game, iso)}
+              {stop != null && <i>{stopName(stop)}</i>}
             </li>
           );
         })}
@@ -85,7 +103,7 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
  */
 export function HandHint({ variant }: { variant: "full" | "compact" }) {
   const turn = useTurn();
-  const { tileSet } = useGame();
+  const game = useGame();
   const { peek } = usePeek();
   const source = useHandSource();
   const [, openPlace] = usePlaceParam();
@@ -96,9 +114,10 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
       <div className="hand-col">
         <HandTile width={50} />
         <div className="hint">
-          <b>{hand ? placeInfo(tileSet, hand).name : "Empty hand"}</b>
+          <b>{hand ? gamePlaceInfo(game, hand).name : "Empty hand"}</b>
+          {hand && turn.destination && <span className="hint-kind">{fitsWhere(turn.destination, hand)}</span>}
           {instruction(turn, true)}
-          {hand && (
+          {hand && !turn.destination && (
             <>
               {" · "}
               <button type="button" className="pd-hint-link" onClick={() => openPlace(hand.iso)}>
@@ -122,7 +141,13 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
     <div className="hand-details">
       <div className="hd-kicker">In hand</div>
       <p className="hd-next">{instruction(turn, false)}</p>
-      {turn.canDraw && <p className="hd-tip">Hover a discard pile to see what it borders before you take it.</p>}
+      {turn.canDraw && (
+        <p className="hd-tip">
+          {turn.destination
+            ? "Hover a discard pile to see what it links to and which of your slots it fits before you take it."
+            : "Hover a discard pile to see what it borders before you take it."}
+        </p>
+      )}
     </div>
   );
 }

@@ -14,6 +14,7 @@ public enum ActivityType
     DeckReshuffled = 10,
     DiscardsRevealed = 11,
     Won = 12,
+    ChoseTemplate = 13,
 }
 
 /// <summary>
@@ -30,6 +31,7 @@ public enum ActivityType
 /// <param name="Stop">Route index (0-9) for placements.</param>
 /// <param name="PreviousName">For renames, the old name.</param>
 /// <param name="Region">For creation, the tile set.</param>
+/// <param name="Template">For a template choice, the template picked (0-2).</param>
 public sealed record GameActivity(
     int Seq,
     DateTime? At,
@@ -41,7 +43,8 @@ public sealed record GameActivity(
     Tile? SwappedOut = null,
     int? Stop = null,
     string? PreviousName = null,
-    TileSet? Region = null)
+    TileSet? Region = null,
+    int? Template = null)
 {
     /// <summary>
     /// What <paramref name="viewer"/> may see: an opponent's deck draw hides the tile, and an opponent's

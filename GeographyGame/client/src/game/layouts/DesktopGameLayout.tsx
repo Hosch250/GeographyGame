@@ -1,5 +1,6 @@
 import { ActivityPanel } from "../activity/ActivityPanel";
 import { RoutePlacement, RoutePosControl } from "../containers/RoutePlacement";
+import { useGame } from "../hooks/GameSessionContext";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
@@ -14,12 +15,17 @@ import { GlassPanel } from "../primitives/GlassPanel";
 const DOCK_GAP = 22;
 // inset (48) + dock padding (38) + gap and toggle (44) + the nine links
 const DOCK_CHROME = 48 + 38 + 44 + 9 * DOCK_GAP;
+// a destination's day board: the same chrome plus the AM/PM labels, one column per day
+const BOARD_CHROME = 48 + 38 + 44 + 30;
 
 /** Desktop "Map-first": full-bleed map, glass panels floating over it, Bottom/Left route switch. */
 export function DesktopGameLayout() {
   const { prefs, setPref } = useLayoutPrefs("desktop");
   const width = useWindowWidth();
-  const tileWidth = Math.max(60, Math.min(98, Math.floor((width - DOCK_CHROME) / 10)));
+  const days = useGame().destination?.tripDays;
+  const tileWidth = days
+    ? Math.max(60, Math.min(92, Math.floor((width - BOARD_CHROME - (days - 1) * DOCK_GAP) / days)))
+    : Math.max(60, Math.min(98, Math.floor((width - DOCK_CHROME) / 10)));
 
   return (
     <>

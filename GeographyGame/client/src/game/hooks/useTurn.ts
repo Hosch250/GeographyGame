@@ -1,7 +1,14 @@
 import { ActionType, GameState, ROUTE_LENGTH, type DiscardTo, type Tile } from "../../api/types";
+import { fits, mySlots } from "../destination";
 import { useGame, useGameSessionContext } from "./GameSessionContext";
 
-const EMPTY_ROUTE: (Tile | null)[] = Array(ROUTE_LENGTH).fill(null);
+const emptyRoutes = new Map<number, (Tile | null)[]>();
+const emptyRoute = (length: number) => {
+  if (!emptyRoutes.has(length)) {
+    emptyRoutes.set(length, Array(length).fill(null));
+  }
+  return emptyRoutes.get(length)!;
+};
 
 /** Everything a component needs to know about what the player may do right now, derived from `me.nextActionTypes`. */
 export function useTurn() {
@@ -10,7 +17,12 @@ export function useTurn() {
   const me = game.me;
   const actions = busy ? [] : (me?.nextActionTypes ?? []);
 
-  const route = me?.tileSet ?? EMPTY_ROUTE;
+  const route = me?.tileSet ?? emptyRoute(game.routeLength ?? ROUTE_LENGTH);
+  const destination = game.destination;
+  /** Destination games: the slot type of each route position (full, AM, PM). */
+  const slots = mySlots(game);
+  /** Whether `tile` may go at route position `index`: always in a continent game. */
+  const fitsAt = (tile: Tile, index: number) => !destination || !slots || fits(destination, tile, slots[index]);
   const hand = me?.tileInHand ?? null;
   const seeding = route.some((t) => t === null);
   const finished = game.gameState === GameState.Finished;
@@ -26,13 +38,16 @@ export function useTurn() {
   const firstEmptyPile = game.discards.findIndex((p) => p.length === 0);
   const canDiscardTo = (pile: number) => canDiscard && (firstEmptyPile === -1 || firstEmptyPile === pile);
   const canDrawFrom = (pile: number) => canDraw && game.discards[pile].length > 0;
-  const canPlaceAt = (index: number) => canPlace && (!seeding || route[index] === null);
+  const canPlaceAt = (index: number) => canPlace && (!seeding || route[index] === null) && (!hand || fitsAt(hand, index));
 
   return {
     me,
     meIndex,
     route,
     hand,
+    destination,
+    slots,
+    fitsAt,
     seeding,
     finished,
     myTurn,

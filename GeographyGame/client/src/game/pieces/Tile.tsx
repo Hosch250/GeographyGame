@@ -3,12 +3,13 @@ import type { Tile as TileType } from "../../api/types";
 import { InfoButton } from "../../details/InfoButton";
 import { useLongPress } from "../../details/useLongPress";
 import { usePlaceParam } from "../../details/usePlaceParam";
-import { placeInfo } from "../geo/geo";
+import { placeOf } from "../destination";
+import { gamePlaceInfo } from "../geo/geo";
 import { Locator } from "../geo/Locator";
 import { useGame } from "../hooks/GameSessionContext";
 import { useHoverIso } from "../hooks/useHoverIso";
 
-export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek";
+export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit";
 
 const STATE_CLASS: Record<TileState, string> = {
   can: "can",
@@ -17,6 +18,7 @@ const STATE_CLASS: Record<TileState, string> = {
   stacked: "stacked",
   borders: "borders",
   peek: "peek",
+  misfit: "misfit",
 };
 
 type Props = {
@@ -28,6 +30,8 @@ type Props = {
   states?: (TileState | false | null | undefined)[];
   /** Text inside an empty slot. */
   label?: ReactNode;
+  /** A full day on the destination board: as tall as a morning and an afternoon together. */
+  tall?: boolean;
   title?: string;
   onClick?(): void;
 };
@@ -51,14 +55,17 @@ const INFO_MIN_WIDTH = 60;
  * The single tile renderer: a face-up place, the deck's back, or an empty slot. Size classes follow `width`.
  * A face leads with where the place is (a locator map) and its full name; there is no ISO code.
  */
-export function Tile({ tile, width, index, variant, states = [], label, title, onClick }: Props) {
-  const { tileSet } = useGame();
+export function Tile({ tile, width, index, variant, states = [], label, title, tall, onClick }: Props) {
+  const game = useGame();
+  const { destination } = game;
   const kind = variant ?? (tile ? "face" : "empty");
   const { highlighted, hoverProps } = useHoverIso(kind === "face" ? tile?.iso : null);
   const [, openPlace] = usePlaceParam();
 
-  const info = tile && kind === "face" ? placeInfo(tileSet, tile) : undefined;
-  const openDetails = info && tile ? () => openPlace(tile.iso) : null;
+  const info = tile && kind === "face" ? gamePlaceInfo(game, tile) : undefined;
+  // destination places have no details sheet yet
+  const openDetails = info && tile && !destination ? () => openPlace(tile.iso) : null;
+  const place = destination && tile ? placeOf(destination, tile.iso) : undefined;
   const longPress = useLongPress(openDetails);
   const hasInfo = !!openDetails && width >= INFO_MIN_WIDTH;
   const size = width < 60 ? "sm xs" : width < 84 ? "sm" : "";
@@ -69,6 +76,8 @@ export function Tile({ tile, width, index, variant, states = [], label, title, o
     ...states.filter((s): s is TileState => !!s).map((s) => STATE_CLASS[s]),
     highlighted ? "hl" : "",
     hasInfo ? "has-info" : "",
+    tall ? "tall" : "",
+    place ? (place.fullDay ? "full-day" : "half-day") : "",
   ].join(" ");
 
   const style = {
@@ -91,7 +100,7 @@ export function Tile({ tile, width, index, variant, states = [], label, title, o
       <>
         <div className="t-band">
           <span>{info.subregion.name}</span>
-          {index != null && <b>{index + 1}</b>}
+          {place ? <b title={place.fullDay ? "Full day" : "Half day"}>{place.fullDay ? "1" : "½"}</b> : index != null && <b>{index + 1}</b>}
         </div>
         <div className="t-map">
           <Locator tile={tile} />

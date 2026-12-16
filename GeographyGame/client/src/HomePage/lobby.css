@@ -363,6 +363,77 @@
   font-size: 13px;
 }
 
+/* ---------- Destinations: each creates a game ---------- */
+.destinations-section {
+  margin-top: 24px;
+}
+
+.destinations-lead {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.destinations {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.destination {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  background: rgba(21, 36, 58, 0.7);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--band, var(--line));
+  border-radius: 10px;
+  padding: 7px 10px;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s, background 0.15s;
+}
+
+.destination:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  border-left-color: var(--band, var(--line));
+  background: rgba(29, 49, 80, 0.85);
+}
+
+.destination:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.destination:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.destination b {
+  display: block;
+  font-size: 14px;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.destination small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* ---------- Half desktop: one column, regions in one row ---------- */
 @media (max-width: 1199.98px) {
   .lobby {
