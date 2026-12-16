@@ -30,6 +30,17 @@ public class DestinationDeckTests
         new("Tokyo", TokyoDeck.DistinctTiles, TokyoDeck.FullDayCodes, TokyoDeck.TripDays, TokyoDeck.TemplateFullDays, TokyoDeck.Templates, TokyoDeck.AmOnlyCodes, TokyoDeck.PmOnlyCodes, TokyoDeck.FitsSlot),
         new("Berlin", BerlinDeck.DistinctTiles, BerlinDeck.FullDayCodes, BerlinDeck.TripDays, BerlinDeck.TemplateFullDays, BerlinDeck.Templates, BerlinDeck.AmOnlyCodes, BerlinDeck.PmOnlyCodes, BerlinDeck.FitsSlot),
         new("Nairobi", NairobiDeck.DistinctTiles, NairobiDeck.FullDayCodes, NairobiDeck.TripDays, NairobiDeck.TemplateFullDays, NairobiDeck.Templates, NairobiDeck.AmOnlyCodes, NairobiDeck.PmOnlyCodes, NairobiDeck.FitsSlot),
+        new("New Zealand", NewZealandDeck.DistinctTiles, NewZealandDeck.FullDayCodes, NewZealandDeck.TripDays, NewZealandDeck.TemplateFullDays, NewZealandDeck.Templates, NewZealandDeck.AmOnlyCodes, NewZealandDeck.PmOnlyCodes, NewZealandDeck.FitsSlot),
+        new("Morocco", MoroccoDeck.DistinctTiles, MoroccoDeck.FullDayCodes, MoroccoDeck.TripDays, MoroccoDeck.TemplateFullDays, MoroccoDeck.Templates, MoroccoDeck.AmOnlyCodes, MoroccoDeck.PmOnlyCodes, MoroccoDeck.FitsSlot),
+        new("North India", NorthIndiaDeck.DistinctTiles, NorthIndiaDeck.FullDayCodes, NorthIndiaDeck.TripDays, NorthIndiaDeck.TemplateFullDays, NorthIndiaDeck.Templates, NorthIndiaDeck.AmOnlyCodes, NorthIndiaDeck.PmOnlyCodes, NorthIndiaDeck.FitsSlot),
+        new("Iceland", IcelandDeck.DistinctTiles, IcelandDeck.FullDayCodes, IcelandDeck.TripDays, IcelandDeck.TemplateFullDays, IcelandDeck.Templates, IcelandDeck.AmOnlyCodes, IcelandDeck.PmOnlyCodes, IcelandDeck.FitsSlot),
+        new("Vietnam", VietnamDeck.DistinctTiles, VietnamDeck.FullDayCodes, VietnamDeck.TripDays, VietnamDeck.TemplateFullDays, VietnamDeck.Templates, VietnamDeck.AmOnlyCodes, VietnamDeck.PmOnlyCodes, VietnamDeck.FitsSlot),
+        new("Istanbul", IstanbulDeck.DistinctTiles, IstanbulDeck.FullDayCodes, IstanbulDeck.TripDays, IstanbulDeck.TemplateFullDays, IstanbulDeck.Templates, IstanbulDeck.AmOnlyCodes, IstanbulDeck.PmOnlyCodes, IstanbulDeck.FitsSlot),
+        new("Cairo", CairoDeck.DistinctTiles, CairoDeck.FullDayCodes, CairoDeck.TripDays, CairoDeck.TemplateFullDays, CairoDeck.Templates, CairoDeck.AmOnlyCodes, CairoDeck.PmOnlyCodes, CairoDeck.FitsSlot),
+        new("Rome", RomeDeck.DistinctTiles, RomeDeck.FullDayCodes, RomeDeck.TripDays, RomeDeck.TemplateFullDays, RomeDeck.Templates, RomeDeck.AmOnlyCodes, RomeDeck.PmOnlyCodes, RomeDeck.FitsSlot),
+        new("Sydney", SydneyDeck.DistinctTiles, SydneyDeck.FullDayCodes, SydneyDeck.TripDays, SydneyDeck.TemplateFullDays, SydneyDeck.Templates, SydneyDeck.AmOnlyCodes, SydneyDeck.PmOnlyCodes, SydneyDeck.FitsSlot),
+        new("Mexico City", MexicoCityDeck.DistinctTiles, MexicoCityDeck.FullDayCodes, MexicoCityDeck.TripDays, MexicoCityDeck.TemplateFullDays, MexicoCityDeck.Templates, MexicoCityDeck.AmOnlyCodes, MexicoCityDeck.PmOnlyCodes, MexicoCityDeck.FitsSlot),
+        new("Cape Town", CapeTownDeck.DistinctTiles, CapeTownDeck.FullDayCodes, CapeTownDeck.TripDays, CapeTownDeck.TemplateFullDays, CapeTownDeck.Templates, CapeTownDeck.AmOnlyCodes, CapeTownDeck.PmOnlyCodes, CapeTownDeck.FitsSlot),
     ];
 
     public static TheoryData<Deck> AllDecks => [.. decks];
