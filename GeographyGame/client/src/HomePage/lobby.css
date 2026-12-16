@@ -25,15 +25,6 @@
   max-width: 520px;
 }
 
-.lobby .section-label {
-  font-size: 12px;
-  font-weight: 750;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin: 0 0 12px;
-}
-
 /* ---------- Region tiles ---------- */
 .regions {
   display: grid;
@@ -364,17 +355,6 @@
 }
 
 /* ---------- Destinations: each creates a game ---------- */
-.destinations-section {
-  margin-top: 24px;
-}
-
-.destinations-lead {
-  margin: 0 0 10px;
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.45;
-}
-
 .destinations {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -570,16 +550,13 @@
   }
 }
 
-/* "Start a game" with the Atlas link beside it */
+/* Mode tabs with the Atlas link beside them */
 .lobby .start-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   margin: 0 0 12px;
-}
-.lobby .start-head .section-label {
-  margin: 0;
 }
 .lobby .atlas-link {
   border: 1px solid var(--line);
@@ -594,4 +571,37 @@
 }
 .lobby .atlas-link:hover {
   border-color: var(--accent);
+}
+
+/* Border chain / Plan a trip */
+.mode-tabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.mode-tabs button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  border-radius: 8px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.mode-tabs button:hover:not(.active) {
+  color: var(--text);
+}
+.mode-tabs button.active {
+  background: var(--accent);
+  color: #1a1a1a;
+}
+.mode-tabs button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }

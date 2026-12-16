@@ -1,5 +1,6 @@
 import type { JoinableGame } from "../../api/types";
-import type { PendingAction } from "../hooks/useLobbyActions";
+import { isModeGame, type PendingAction } from "../hooks/useLobbyActions";
+import type { LobbyMode } from "./ModeTabs";
 import EmptyState from "./EmptyState";
 import OpenGameRow from "./OpenGameRow";
 import QuickJoinButton from "./QuickJoinButton";
@@ -10,6 +11,7 @@ export default function OpenGamesPanel({
   error,
   disabled,
   pending,
+  mode,
   onRefresh,
   onJoin,
   onQuickJoin,
@@ -19,6 +21,7 @@ export default function OpenGamesPanel({
   error: string | undefined;
   disabled: boolean;
   pending: PendingAction | undefined;
+  mode: LobbyMode;
   onRefresh(): void;
   onJoin(gameId: string, tileSet: number): void;
   onQuickJoin(): void;
@@ -28,7 +31,8 @@ export default function OpenGamesPanel({
   return (
     <section className="open-games" aria-labelledby="open-games-title">
       <QuickJoinButton
-        openCount={games.length}
+        mode={mode}
+        openCount={games.filter((game) => isModeGame(game, mode)).length}
         disabled={disabled || firstLoad}
         pending={pending?.kind === "quick"}
         onClick={onQuickJoin}

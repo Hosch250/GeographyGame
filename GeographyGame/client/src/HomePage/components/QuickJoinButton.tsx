@@ -1,9 +1,13 @@
+import type { LobbyMode } from "./ModeTabs";
+
 export default function QuickJoinButton({
+  mode,
   openCount,
   disabled,
   pending,
   onClick,
 }: {
+  mode: LobbyMode;
   openCount: number;
   disabled: boolean;
   pending: boolean;
@@ -12,8 +16,12 @@ export default function QuickJoinButton({
   const subtitle = pending
     ? "Finding you a seat…"
     : openCount
-      ? `Join the next open game in any region · ${openCount} waiting`
-      : "No open games: starts one in a random region";
+      ? mode === "trip"
+        ? `Join the next open trip · ${openCount} waiting`
+        : `Join the next open game in any region · ${openCount} waiting`
+      : mode === "trip"
+        ? "No open trips: starts one to a random destination"
+        : "No open games: starts one in a random region";
 
   return (
     <button type="button" className="quick-join" disabled={disabled} onClick={onClick}>

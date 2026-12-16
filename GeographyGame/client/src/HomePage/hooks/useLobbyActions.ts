@@ -3,8 +3,12 @@ import { useNavigate } from "react-router-dom";
 import type { GamesApi } from "../../api/games";
 import { ApiError } from "../../api/http";
 import type { JoinableGame, Me } from "../../api/types";
-import { destinationFor, gameRegionFor } from "../destinations";
+import type { LobbyMode } from "../components/ModeTabs";
+import { DESTINATIONS, destinationFor, gameRegionFor } from "../destinations";
 import { availableRegions } from "../regions";
+
+/** Whether an open game is one the lobby's mode plays: a destination for "trip", a region for "chain". */
+export const isModeGame = (game: JoinableGame, mode: LobbyMode) => !!destinationFor(game.region) === (mode === "trip");
 
 export type PendingAction =
   | { kind: "create"; tileSet: number }
@@ -76,11 +80,15 @@ export default function useLobbyActions(
     [run],
   );
 
-  /** Join the most recently active open game; fall through on races; otherwise start one in a random region. */
+  /**
+   * Join the most recently active open game of the lobby's mode (a region or a destination); fall through on races;
+   * otherwise start one with a random region or destination.
+   */
   const quickJoin = useCallback(
-    (games: JoinableGame[]) =>
+    (games: JoinableGame[], mode: LobbyMode) =>
       run({ kind: "quick" }, async (api, me) => {
-        const candidates = [...games]
+        const candidates = games
+          .filter((game) => isModeGame(game, mode))
           .sort((a, b) => b.lastActiveOn.getTime() - a.lastActiveOn.getTime())
           .slice(0, QUICK_JOIN_ATTEMPTS);
 
@@ -96,9 +104,8 @@ export default function useLobbyActions(
           }
         }
 
-        const regions = availableRegions();
-        const region = regions[Math.floor(Math.random() * regions.length)];
-        return (await api.createGame(region.tileSet)).id;
+        const tileSets = mode === "trip" ? DESTINATIONS.map((d) => d.tileSet) : availableRegions().map((r) => r.tileSet);
+        return (await api.createGame(tileSets[Math.floor(Math.random() * tileSets.length)])).id;
       }),
     [run],
   );
