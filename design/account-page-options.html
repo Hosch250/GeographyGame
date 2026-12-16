@@ -236,6 +236,40 @@
   .mob .hide-m { display: none; }
   .mob .htable td, .mob .htable th { padding-left: 8px; padding-right: 8px; }
 
+  /* ================= D: A + B (dashboard with a passport) ================= */
+  .d-body { display: grid; grid-template-columns: 372px minmax(0, 1fr); gap: 28px; padding: 30px 40px 40px; align-items: start; }
+  .d-side { display: flex; flex-direction: column; gap: 12px; }
+  .d-main { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+  .d-main h1 { margin: 0; font-size: 30px; letter-spacing: -.02em; }
+  .paper { background: var(--paper); color: var(--ink); border-radius: 14px; box-shadow: 0 4px 0 #1a2c46, 0 18px 40px rgba(0,0,0,.4); background-image: repeating-linear-gradient(135deg, rgba(29,36,51,.025) 0 2px, transparent 2px 9px); padding: 18px 20px; }
+  .paper h3 { margin: 0 0 12px; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #8a7f66; font-weight: 800; display: flex; justify-content: space-between; gap: 10px; }
+  .d-id .idrow { grid-template-columns: 100px 1fr; gap: 16px; }
+  .d-id .photo { width: 100px; height: 126px; }
+  .d-id .photo b { width: 74px; height: 74px; font-size: 34px; transform: translateY(10px); }
+  .d-id .fields { grid-template-columns: 1fr; gap: 6px; }
+  .d-id .fields .name b { font-size: 22px; }
+  .d-id .mrz { font-size: 11px; letter-spacing: .12em; margin-top: 14px; }
+  .d-id .visa { flex-wrap: wrap; gap: 8px 10px; margin-top: 12px; }
+  .d-id .visa .t { flex-basis: 100%; }
+  .d-id .visa .code { flex: 1; font-size: 15px; letter-spacing: .08em; white-space: nowrap; padding: 6px 8px; }
+  .mob .d-body > * { order: 0; }
+  .d-forget { align-self: center; border: 0; background: none; color: #f2b8b8; font-size: 12.5px; font-weight: 650; padding: 4px; opacity: .8; }
+  .d-forget:hover { opacity: 1; text-decoration: underline; }
+  .d-cols { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+  .d-stamps .stamps { gap: 9px 8px; }
+  .d-stamps .stamp b { font-size: 10px; }
+  .d-stamps .stamp-key { flex-wrap: wrap; gap: 4px 12px; }
+  .stat .of { font-size: 16px; color: var(--muted); font-weight: 700; }
+  .mob .d-body { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 16px 14px 28px; }
+  .mob .d-body > h1 { margin: 0; font-size: 22px; }
+  .mob .stats.d4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .mob .d-stamps .stamps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px 5px; }
+  .mob .d-stamps .stamp { padding: 3px; }
+  .mob .d-stamps .stamp b { font-size: 8px; }
+  .mob .d-stamps .stamp small { display: none; }
+  .mob .d-stamps .stamp .star { width: 14px; height: 14px; font-size: 8px; }
+  .mob .d-id .visa .code { font-size: 14px; }
+
   /* toast + dialog */
   .toast { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); background: #fff; color: var(--page-ink); padding: 11px 18px; border-radius: 10px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,.35); white-space: nowrap; z-index: 20; animation: pop .2s ease-out; }
   .mob .toast { bottom: 36px; white-space: normal; width: 86%; text-align: center; font-size: 13px; }
@@ -250,7 +284,7 @@
 </head>
 <body>
 <header class="page-head">
-  <h1>Account page: three options</h1>
+  <h1>Account page options</h1>
   <p>Today a player is a GUID in a cookie plus a display name, so the account lives in one browser. Each option shows the
     same things: name and avatar colour, stats and game history from the event log, and a way to carry the account
     to another device with a sign-in code (no email or password). Click around: names, colours, filters, tabs and
@@ -262,6 +296,28 @@
     </div>
   </div>
 </header>
+
+<section class="option">
+  <div class="opt-head"><div class="opt-tag">D</div><div>
+    <h2>A + B: dashboard with a passport</h2>
+    <p>A's layout, with B's passport in place of the plain cards: the identity card becomes the passport's ID page (photo, name, colour, machine-readable strip, and the device code as a visa), and the per-region bars become the stamp page.</p>
+    <ul>
+      <li>Stats and recent games stay on screen with no tabs. A fourth stat tile counts stamps collected instead of fastest win.</li>
+      <li>Stamps show more than the bars did: every region and destination, how often you played each, a star where you won, and blanks still to collect.</li>
+      <li>On a phone the order is ID page, stats, stamps, recent games, then the device code.</li>
+    </ul>
+  </div></div>
+  <div class="frames">
+    <div class="desk-col"><div class="frame-lbl">Desktop · 1440 × 900</div>
+      <div class="scaler" data-w="1440" data-h="938"><div class="device" style="width:1440px;height:938px">
+        <div class="chrome"><i></i><i></i><i></i><span>geographygame.dev.localhost/account</span></div>
+        <div class="screen" data-o="d" data-m="0" style="height:900px"></div></div></div></div>
+    <div class="mob-col"><div class="frame-lbl">Mobile · 390 × 844</div>
+      <div class="scaler" data-w="410" data-h="864"><div class="device mobile" style="width:410px;height:864px">
+        <div class="ios"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="screen mob" data-o="d" data-m="1" style="height:800px"></div></div></div></div>
+  </div>
+</section>
 
 <section class="option">
   <div class="opt-head"><div class="opt-tag">A</div><div>
@@ -495,7 +551,45 @@ const DIALOGS = {
   forget: () => `<h3>Forget me on this device?</h3><p>This browser starts over as a new player. Save your code first if you want to come back: <b style="color:var(--accent)">${CODE}</b></p>
     <div class="acts"><button class="btn" data-action="close">Cancel</button><button class="btn danger" data-action="forget">Forget me</button></div>`,
 };
-const VIEWS = { a: vA, b: vB, c: vC };
+/* ---------- D: A + B ---------- */
+function vD(m) {
+  const d = S.data;
+  const collected = Object.keys(d.plays).length, total = REGIONS.length + DESTS.length;
+  const stamp = (n, c, sq) => { const p = d.plays[n]; const short = n.replace('North ', 'N. ').replace('South ', 'S. ').replace('New Zealand', 'N. Zealand');
+    return p ? `<div class="stamp ${sq ? 'sq' : ''}" style="--c:${c}" title="${n}: ${p[0]} played, ${p[1]} won"><div><b>${short}</b><small>×${p[0]}</small></div>${p[1] ? '<span class="star">★</span>' : ''}</div>`
+      : `<div class="stamp off ${sq ? 'sq' : ''}" title="${n}: not played yet"><div><b>${short}</b><small>—</small></div></div>`; };
+  const mrzName = S.name.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 12) || 'PLAYER';
+  const visa = `<div class="visa"><div class="t"><b>Visa: play on another device</b>Enter this code there to bring your passport along.</div>
+    <div class="code">${CODE}</div><button class="pbtn" data-action="toast" data-t="Code copied">Copy</button><button class="pbtn" style="background:#8a7f66" data-action="dialog" data-v="code">I have a code</button></div>`;
+  const idCard = withVisa => `<div class="paper d-id"><h3><span>Geo.Games · Passport</span><span>No. ${CODE.slice(4)}</span></h3>
+    <div class="idrow"><div class="photo" style="--c:${S.color}"><b>${initial()}</b></div>
+      <div class="fields">
+        <div class="name"><small>Name</small><b>${esc(S.name)}<button class="edit" data-action="dialog" data-v="name">Edit</button></b></div>
+        <div><small>Issued</small><b>${d.since === 'today' ? 'Today' : 'December 2025'}</b></div>
+        <div><small>Colour</small>${swatches().replace('class="swatches"', 'class="swatches" style="display:flex;gap:7px;margin-top:4px"')}</div>
+      </div></div>
+    <div class="mrz">P&lt;GEO${mrzName}&lt;&lt;${'&lt;'.repeat(Math.max(2, 22 - mrzName.length))}<br>${CODE.replace(/-/g, '')}&lt;${d.played}W${d.won}&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</div>
+    ${withVisa ? visa : ''}</div>`;
+  const stats = `<div class="stats d4">
+    <div class="stat"><b>${d.played}</b><span>Games played</span></div>
+    <div class="stat hl"><b>${d.won}</b><span>Wins</span></div>
+    <div class="stat"><b>${pct(d.won, d.played)}</b><span>Win rate</span></div>
+    <div class="stat"><b>${collected}<span class="of"> / ${total}</span></b><span>Stamps collected</span></div></div>`;
+  const stamps = `<div class="paper d-stamps"><h3><span>Stamps</span><span>${collected ? `${collected} of ${total}` : 'Play any deck to earn one'}</span></h3>
+    <div class="stamps">${REGIONS.map(r => stamp(r.n, r.c, false)).join('')}${DESTS.map(([n, ri]) => stamp(n, REGIONS[ri].c, true)).join('')}</div>
+    <div class="stamp-key"><span>○ Border chain</span><span>□ Trip</span><span>★ Won there</span><span>Dashed: not visited yet</span></div></div>`;
+  const gs = filtered();
+  const hist = `<div class="card"><div class="hist-head"><div class="label">Recent games</div>${filterSeg()}</div>
+    ${gs.length ? gs.slice(0, m ? 4 : 7).map(g => `<div class="grow" style="--band:${colorOf(g.deck)}"><div class="gi"><b>${g.deck} <span class="pill ${g.res}">${RES[g.res]}</span></b><small>${isTrip(g.deck) ? 'Trip' : 'Border chain'} · ${g.players} players · ${g.when} · ${g.note}</small></div>${gameAction(g)}</div>`).join('') : emptyGames}</div>`;
+  const forget = `<button class="d-forget" data-action="dialog" data-v="forget">Forget me on this device</button>`;
+  const body = m
+    ? `<h1>Your account</h1>${idCard(false)}${stats}${stamps}${hist}<div class="paper d-id" style="padding-top:6px">${visa}</div>${forget}`
+    : `<div class="d-side">${idCard(true)}${forget}</div>
+       <div class="d-main"><h1>Your account</h1>${stats}<div class="d-cols">${stamps}${hist}</div></div>`;
+  return `<div class="app">${m ? topBarM() : topBar()}<div class="scroll"><div class="d-body">${body}</div></div></div>`;
+}
+
+const VIEWS = { a: vA, b: vB, c: vC, d: vD };
 function render() {
   document.querySelectorAll('.screen').forEach(sc => {
     const key = sc.dataset.o + sc.dataset.m, m = sc.dataset.m === '1';
