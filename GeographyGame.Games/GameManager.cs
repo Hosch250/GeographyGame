@@ -119,8 +119,16 @@ public class GameManager(ISqlContext sqlContext)
                 Log(ActivityType.Created, actorId, null, region: create.TileSet);
                 break;
             case GameEventType.PlayerJoin:
-                game.Handle(data.FromJsonDocument<PlayerJoinEvent>() with { Id = actorId });
-                Log(ActivityType.Joined, actorId, NameOf(actorId));
+                var join = data.FromJsonDocument<PlayerJoinEvent>() with { Id = actorId };
+
+                // checked on live events only, so games stored before joining took a template still replay
+                if (!isReplay && game.Destination is not null && game.Players.Count > 0 && join.Template is null)
+                {
+                    throw new GameRuleException("Pick an itinerary template to join");
+                }
+
+                game.Handle(join);
+                Log(ActivityType.Joined, actorId, NameOf(actorId), template: join.Template);
                 break;
             case GameEventType.PlayerLeave:
                 var leaverName = NameOf(actorId);
@@ -156,6 +164,14 @@ public class GameManager(ISqlContext sqlContext)
                 break;
             case GameEventType.PlayTile:
                 var play = data.FromJsonDocument<PlayTileEvent>();
+                if (!isReplay)
+                {
+                    play = play with
+                    {
+                        DeckAfterSeeding = game.PlayEndsSeeding() ? [.. game.DeckAfterSeedingPool().Shuffle()] : null
+                    };
+                    gameEvent = gameEvent with { Data = play.ToJsonDocument() };
+                }
                 var placer = game.CurrentPlayer; // placing can end the turn, so capture the player first
                 var placed = placer.TileInHand;
                 game.Handle(play);
@@ -174,16 +190,7 @@ public class GameManager(ISqlContext sqlContext)
                 Log(ActivityType.Renamed, actorId, NameOf(actorId), previousName: oldName);
                 break;
             case GameEventType.StartGame:
-                var start = data.FromJsonDocument<StartGameEvent>() with { Id = actorId };
-                if (!isReplay)
-                {
-                    start = start with
-                    {
-                        DeckAfterDeal = game.Destination is not null && !game.IsStarted ? [.. game.UndealtTiles().Shuffle()] : null
-                    };
-                    gameEvent = gameEvent with { Data = start.ToJsonDocument() };
-                }
-                game.Handle(start);
+                game.Handle(data.FromJsonDocument<StartGameEvent>() with { Id = actorId });
                 Log(ActivityType.Started, actorId, NameOf(actorId));
                 break;
             case GameEventType.ChooseTemplate:

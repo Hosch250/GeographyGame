@@ -10,17 +10,24 @@ internal sealed class GameDriver
     public Guid[] PlayerIds { get; }
     public List<GameEvent> Stored { get; } = [];
 
-    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica)
+    /// <param name="joinTemplates">
+    /// Destination games: the template each player after the host joins with (they must pick one); template A when
+    /// not given.
+    /// </param>
+    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica, int[]? joinTemplates = null)
     {
         Game = new Game(Guid.NewGuid());
         PlayerIds = Enumerable.Range(0, playerCount).Select(_ => Guid.NewGuid()).ToArray();
 
         Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck));
-        foreach (var id in PlayerIds)
+        for (var i = 0; i < PlayerIds.Length; i++)
         {
-            Record(id, GameEventType.PlayerJoin, new PlayerJoinEvent(id, string.Empty));
+            int? template = Game.Destination is null || i == 0 ? null : joinTemplates?[i - 1] ?? 0;
+            Record(PlayerIds[i], GameEventType.PlayerJoin, new PlayerJoinEvent(PlayerIds[i], string.Empty, template));
         }
     }
+
+    public void Join(Guid id, int? template) => Record(id, GameEventType.PlayerJoin, new PlayerJoinEvent(id, string.Empty, template));
 
     public void Act(int playerIndex, GameEventType type, object data) => Record(PlayerIds[playerIndex], type, data);
 
@@ -36,10 +43,17 @@ internal sealed class GameDriver
     {
         while (Game.Players.Any(p => p.IsSeeding) && Game.WinningPlayer is null)
         {
-            var slot = Array.IndexOf(Game.CurrentPlayer.Tiles, null);
             ActAsCurrent(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
-            ActAsCurrent(GameEventType.PlayTile, new PlayTileEvent(slot));
+            ActAsCurrent(GameEventType.PlayTile, new PlayTileEvent(FirstEmptySlotForHand()));
         }
+    }
+
+    /// <summary>The current player's first empty slot that the tile in their hand fits (any empty slot in a continent game).</summary>
+    public int FirstEmptySlotForHand()
+    {
+        var player = Game.CurrentPlayer;
+        return Enumerable.Range(0, player.Tiles.Length).First(i =>
+            player.Tiles[i] is null && (Game.Destination is null || Game.Destination.FitsSlot(player.TileInHand!, player.Slots![i])));
     }
 
     public Game Replay()

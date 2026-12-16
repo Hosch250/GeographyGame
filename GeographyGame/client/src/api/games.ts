@@ -22,10 +22,12 @@ export function gamesApi(userId: string) {
 
     createGame: (tileSet: number) => request<Game>("POST", `api/games/create/${tileSet}`, userId, {}),
 
-    joinGame: (gameId: string, playerName: string) =>
+    /** `template` is required for a destination game (0-2), and must be left out of a continent game. */
+    joinGame: (gameId: string, playerName: string, template?: number) =>
       request<Game>("POST", `api/games/${gameId}/act/${ActionTypes.PlayerJoin}`, userId, {
         id: userId,
         name: playerName,
+        template: template ?? null,
       }),
   };
 }

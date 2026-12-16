@@ -14,7 +14,7 @@ export default function OpenGameRow({
   game: JoinableGame;
   disabled: boolean;
   pending: boolean;
-  onJoin(gameId: string): void;
+  onJoin(gameId: string, tileSet: number): void;
 }) {
   const region = gameRegionFor(game.region);
 
@@ -34,7 +34,7 @@ export default function OpenGameRow({
         type="button"
         className="btn-gold"
         disabled={disabled}
-        onClick={() => onJoin(game.id)}
+        onClick={() => onJoin(game.id, game.region)}
         aria-label={`Join ${region.name} game ${roomCode(game.id)}`}
       >
         {pending ? "Joining…" : "Join"}

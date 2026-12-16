@@ -20,7 +20,7 @@ export default function OpenGamesPanel({
   disabled: boolean;
   pending: PendingAction | undefined;
   onRefresh(): void;
-  onJoin(gameId: string): void;
+  onJoin(gameId: string, tileSet: number): void;
   onQuickJoin(): void;
 }) {
   const firstLoad = loading && games.length === 0;

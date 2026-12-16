@@ -59,7 +59,7 @@ export type PlayerHand = {
   tileSet: (Tile | null)[];
   tileInHand: Tile | null;
   nextActionTypes: number[];
-  /** Destination games, once the routes are dealt: the slot type of each route position. */
+  /** Destination games, once the game starts: the slot type of each route position. */
   slots: DaySlot[] | null;
 };
 

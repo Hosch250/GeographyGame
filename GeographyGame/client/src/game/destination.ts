@@ -91,7 +91,7 @@ export function fitsWhere(destination: Destination, tile: Tile): string {
   return place.only === DaySlot.Am ? "fits a morning" : place.only === DaySlot.Pm ? "fits an afternoon" : "fits a morning or afternoon";
 }
 
-/** The slots the viewer's own route uses: from the deal, or from their template before it. */
+/** The slots the viewer's own route uses: from the server once the game starts, or from their template before it. */
 export function mySlots(game: Game): DaySlot[] | null {
   if (!game.destination) {
     return null;

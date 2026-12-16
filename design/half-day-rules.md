@@ -7,7 +7,7 @@ How a destination deck mixes half-day and full-day tiles without mismatched swap
   - Example, 8-day trip: A = days 2, 5, 7 full · B = days 3, 4, 8 full · C = days 1, 4, 6 full.
 - All three templates in a deck have the **same number of full days**. Only their positions differ.
 - Templates can differ between decks (e.g. Cusco, heavy on day trips, can have more full days than Tokyo).
-- Each player picks a template before the deal. The choice is **locked before the first tile is drawn** and shown on that player's route.
+- Each player picks a template before the game starts. The choice is **locked before the first tile is drawn** and shown on that player's route.
 
 ## Slots
 - A full day is one **full slot**. A split day is two **half slots**: AM and PM.
@@ -33,10 +33,11 @@ Every turn moves exactly one tile into the route and one tile out, so slots neve
 - A deck that fails the sizing for a player count caps that count (or adds copies).
 - **Reshuffle:** when the deck is empty, shuffle every discard except each pile's top tile into a new deck.
 
-## Deal
-- Fill each player's route slot by slot from the deck, following their template.
-- If a tile doesn't fit the slot (a full tile for a half slot, a half tile for a full slot, an AM-only tile for a PM slot), set it aside and draw again.
-- Shuffle the set-aside tiles back into the deck after the deal.
+## Filling the routes
+- As in a continent game, players take turns drawing a tile and placing it in an empty slot of their route that it fits. They choose the slot.
+- A drawn tile that fits none of the drawer's empty slots is set aside and they draw again. A set-aside tile that fits one of their empty slots is drawn before the deck.
+- When the last route is full, the set-aside tiles are shuffled back into the deck and the discard piles are revealed.
+- Players after the host pick their template before they join; the host picks theirs in the waiting room.
 
 ## Backend notes
 - The game needs a template per player and a slot type per route position (full, AM, PM).

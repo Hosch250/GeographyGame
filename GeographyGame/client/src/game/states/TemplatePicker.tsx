@@ -8,6 +8,8 @@ type Props = {
   /** Null when watching: the cards show the choices but can't be picked. */
   onPick: ((template: number) => void) | null;
   busy: boolean;
+  /** Before joining: the template the viewer will join with, if they've picked one. Players' own picks come from the game. */
+  joining?: { template: number | null };
 };
 
 const dayList = (days: number[]) => {
@@ -19,9 +21,9 @@ const dayList = (days: number[]) => {
  * Destination games, before the start: the three itinerary templates as cards, each a strip of the trip's days (a full
  * day is one block, a split day a morning and an afternoon), with the players who picked it.
  */
-export function TemplatePicker({ game, destination, onPick, busy }: Props) {
+export function TemplatePicker({ game, destination, onPick, busy, joining }: Props) {
   const me = game.players.find((p) => p.isMe);
-  const mine = me?.template ?? null;
+  const mine = joining ? joining.template : (me?.template ?? null);
   const fullDays = destination.templates[0]?.length ?? 0;
 
   return (
@@ -33,8 +35,10 @@ export function TemplatePicker({ game, destination, onPick, busy }: Props) {
         </span>
       </div>
       <p className="tpl-note">
-        A template fixes which days are full days; every other day has a morning and an afternoon. It's locked when the
-        game starts{me && mine == null ? ", and you get template A if you don't pick" : ""}.
+        A template fixes which days are full days; every other day has a morning and an afternoon.{" "}
+        {joining
+          ? "Pick one to join; you can change it until the game starts."
+          : `It's locked when the game starts${me && mine == null ? ", and you get template A if you don't pick" : ""}.`}
       </p>
       <div className="tpls" role="radiogroup" aria-labelledby="tpl-title">
         {destination.templates.map((full, t) => {

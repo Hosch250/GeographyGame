@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import type { GamesApi } from "../../api/games";
 import { ApiError } from "../../api/http";
 import type { JoinableGame, Me } from "../../api/types";
-import { gameRegionFor } from "../destinations";
+import { destinationFor, gameRegionFor } from "../destinations";
 import { availableRegions } from "../regions";
 
 export type PendingAction =
@@ -60,9 +60,11 @@ export default function useLobbyActions(
     [run],
   );
 
+  /** A destination game is joined from its waiting room, after picking a template: go there without joining. */
   const join = useCallback(
-    (gameId: string) =>
+    (gameId: string, tileSet: number) =>
       run({ kind: "join", gameId }, async (api, me) => {
+        if (destinationFor(tileSet)) return gameId;
         try {
           return (await api.joinGame(gameId, me.name)).id;
         } catch (e) {
@@ -83,6 +85,8 @@ export default function useLobbyActions(
           .slice(0, QUICK_JOIN_ATTEMPTS);
 
         for (const game of candidates) {
+          // joining a destination game needs a template, picked in its waiting room
+          if (destinationFor(game.region)) return game.id;
           try {
             return (await api.joinGame(game.id, me.name)).id;
           } catch (e) {

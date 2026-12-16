@@ -37,9 +37,13 @@ export function WaitingRoom() {
   const currentName = inGame ? game.players[meIndex].name : (user?.name ?? "");
   const nameChanged = draftName.trim() !== currentName && draftName.trim() !== "";
 
+  // destination games: the template a visitor picks before joining (the server requires one)
+  const [joinTemplate, setJoinTemplate] = useState<number | null>(null);
+  const needsTemplate = !!game.destination && joinTemplate == null;
+
   const join = async () => {
     const name = draftName.trim();
-    if (await run((api) => api.joinGame(game.id, name))) {
+    if (await run((api) => api.joinGame(game.id, name, game.destination ? (joinTemplate ?? undefined) : undefined))) {
       setName(name);
     }
   };
@@ -112,7 +116,14 @@ export function WaitingRoom() {
             game={game}
             destination={destination}
             busy={busy}
-            onPick={inGame ? (template) => run((api) => api.chooseTemplate(game.id, template)) : null}
+            onPick={
+              inGame
+                ? (template) => run((api) => api.chooseTemplate(game.id, template))
+                : full || !user
+                  ? null
+                  : setJoinTemplate
+            }
+            joining={inGame || full ? undefined : { template: joinTemplate }}
           />
         )}
 
@@ -134,8 +145,8 @@ export function WaitingRoom() {
 
         <div className="row">
           {!inGame && (
-            <button type="button" className="btn primary" disabled={busy || full || !user} onClick={join}>
-              {full ? "Game is full" : "Join game"}
+            <button type="button" className="btn primary" disabled={busy || full || !user || needsTemplate} onClick={join}>
+              {full ? "Game is full" : needsTemplate ? "Pick a template to join" : "Join game"}
             </button>
           )}
           {isHost && (

@@ -30,14 +30,14 @@ function describe(game: Game, entry: GameActivity): string {
     case ActivityType.Created:
       return `${who} created a ${destination ? destination.title : gameRegionFor(entry.region ?? 0).name} game.`;
     case ActivityType.Joined:
-      return `${who} joined.`;
+      return entry.template == null ? `${who} joined.` : `${who} joined with template ${templateLetter(entry.template)}.`;
     case ActivityType.Left:
       return `${entry.name ?? "A player"} left.`;
     case ActivityType.Renamed:
       return isMe ? `You changed your name to ${entry.name}.` : `${entry.previousName} is now ${entry.name}.`;
     case ActivityType.Started:
       return destination
-        ? `${who} started the game. Routes are dealt: link all ${game.routeLength} stops of your ${destination.tripDays}-day trip.`
+        ? `${who} started the game. Take turns filling your route, placing each tile in a stop it fits, then link all ${game.routeLength} stops of your ${destination.tripDays}-day trip.`
         : `${who} started the game. Fill your route, then link 10 places that border each other.`;
     case ActivityType.ChoseTemplate:
       return `${who} picked template ${templateLetter(entry.template ?? 0)}.`;

@@ -55,7 +55,11 @@ public enum TileSet
 }
 public record CreateGameEvent(TileSet TileSet, List<Tile> Deck);
 
-public record PlayerJoinEvent(Guid Id, string Name);
+/// <param name="Template">
+/// Destination games: the itinerary template (0-2) the player joins with. Every player but the host must pick one to
+/// join (GameManager checks it on live events); the host picks theirs in the waiting room.
+/// </param>
+public record PlayerJoinEvent(Guid Id, string Name, int? Template = null);
 
 public record PlayerLeaveEvent(Guid Id);
 
@@ -67,18 +71,18 @@ public enum DrawFromEnum { Deck, Discard1, Discard2, Discard3 }
 /// </param>
 public record DrawTileEvent(DrawFromEnum DrawFrom, List<Tile>? ReshuffledDeck = null);
 
-public record PlayTileEvent(int AtIndex);
+/// <param name="DeckAfterSeeding">
+/// Set by the server, never the client, on the play that fills the last empty slot in a destination game: the deck
+/// order after the set-aside tiles are shuffled back in. Storing it keeps replaying the events deterministic.
+/// </param>
+public record PlayTileEvent(int AtIndex, List<Tile>? DeckAfterSeeding = null);
 
 public enum DiscardToEnum { Discard1, Discard2, Discard3 }
 public record DiscardTileEvent(DiscardToEnum DiscardTo);
 
 public record ChangeNameEvent(Guid Id, string NewName);
 
-/// <param name="DeckAfterDeal">
-/// Set by the server, never the client, when a destination game starts: the deck order after the routes are dealt
-/// and the set-aside tiles are shuffled back in. Storing it keeps replaying the events deterministic.
-/// </param>
-public record StartGameEvent(Guid Id = default, List<Tile>? DeckAfterDeal = null);
+public record StartGameEvent(Guid Id = default);
 
 /// <summary>Destination games, before the start: pick itinerary template 0, 1 or 2 (A, B or C).</summary>
 public record ChooseTemplateEvent(Guid Id, int Template);
@@ -109,6 +113,12 @@ public class Game(Guid id)
 
     internal List<Tile> Deck { get; private set; } = [];
     public List<Tile>[] Discards { get; private set; } = [[], [], []];
+
+    /// <summary>
+    /// Destination games, while seeding: tiles drawn that fit none of the drawer's empty slots. A later draw that fits
+    /// takes one of these first; the rest are shuffled back into the deck when seeding ends.
+    /// </summary>
+    internal List<Tile> SetAside { get; } = [];
 
     public int CurrentPlayerIndex { get; private set; } = 0;
     public Player CurrentPlayer => Players.Count > 0
@@ -199,7 +209,10 @@ public class Game(Guid id)
     /// <summary>Every tile below the top tile of each discard pile: what goes back into the deck when it runs out.</summary>
     internal List<Tile> ReshufflePool() => Discards.SelectMany(pile => pile.Take(pile.Count - 1)).ToList();
 
-    internal bool NeedsReshuffle(DrawFromEnum drawFrom) => drawFrom == DrawFromEnum.Deck && Deck.Count == 0;
+    internal bool NeedsReshuffle(DrawFromEnum drawFrom) => drawFrom == DrawFromEnum.Deck && Deck.Count == 0 && !IsDestinationSeeding;
+
+    /// <summary>Destination games, while the current player is still filling their route: draws skip tiles that fit no empty slot.</summary>
+    private bool IsDestinationSeeding => Destination is not null && CurrentPlayer.IsSeeding;
 
     internal void Handle(CreateGameEvent ev)
     {
@@ -231,8 +244,19 @@ public class Game(Guid id)
             throw new GameRuleException("You are already in the game");
         }
 
+        if (ev.Template is int template)
+        {
+            if (Destination is null)
+            {
+                throw new GameRuleException("Only destination games have itinerary templates");
+            }
+
+            // validates the index
+            Destination.SlotsFor(template);
+        }
+
         var name = string.IsNullOrWhiteSpace(ev.Name) ? $"<Player {Players.Count + 1}>" : ev.Name;
-        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]));
+        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]) { Template = ev.Template });
     }
 
     internal void Handle(PlayerLeaveEvent ev)
@@ -259,7 +283,11 @@ public class Game(Guid id)
             throw new GameRuleException("Current player has already drawn a tile");
         }
 
-        if (ev.DrawFrom == DrawFromEnum.Deck)
+        if (ev.DrawFrom == DrawFromEnum.Deck && IsDestinationSeeding)
+        {
+            DrawForSeeding();
+        }
+        else if (ev.DrawFrom == DrawFromEnum.Deck)
         {
             if (Deck.Count == 0)
             {
@@ -342,7 +370,13 @@ public class Game(Guid id)
             throw new GameRuleException(WhyItDoesNotFit(CurrentPlayer.TileInHand, slots[ev.AtIndex]));
         }
 
+        var endsSeeding = PlayEndsSeeding();
         (CurrentPlayer.TileInHand, CurrentPlayer.Tiles[ev.AtIndex]) = (CurrentPlayer.Tiles[ev.AtIndex], CurrentPlayer.TileInHand);
+
+        if (endsSeeding)
+        {
+            ReturnSetAside(ev.DeckAfterSeeding);
+        }
 
         // if the player does not have a tile to discard after playing, their turn is over
         // this case handles while the users are seeding their tiles at the game start
@@ -440,93 +474,75 @@ public class Game(Guid id)
             throw new GameRuleException($"Game can only be played with {MinPlayers}-{MaxPlayers} players");
         }
 
+        // destination games: templates lock now, and each player fills their own route's slots while seeding
         if (Destination is not null)
         {
-            DealRoutes(ev.DeckAfterDeal);
+            foreach (var player in Players)
+            {
+                player.Template ??= 0;
+                player.Slots = Destination.SlotsFor(player.Template.Value);
+            }
         }
 
         IsStarted = true;
     }
 
-    /// <summary>
-    /// Destination games: what dealing the routes from the current deck would leave behind, in deck order, before it is
-    /// shuffled. Players without a template get template A. Throws if the deck can't fill every route.
-    /// </summary>
-    internal List<Tile> UndealtTiles() => Deal().Undealt;
+    private bool FitsAnEmptySlot(Player player, Tile tile) =>
+        Enumerable.Range(0, player.Tiles.Length).Any(i => player.Tiles[i] is null && Destination!.FitsSlot(tile, player.Slots![i]));
 
     /// <summary>
-    /// Fills each route slot by slot from the top of the deck, following the player's template. A tile that doesn't fit
-    /// the slot is set aside, and a set-aside tile that fits a later slot is used before drawing again (the deal the
-    /// decks are balanced for, tools/decks/simulate.mjs --deal aside-first). Deterministic for a given deck order.
+    /// Destination games, seeding: the player draws the first tile that fits one of their empty slots, using a
+    /// set-aside tile that fits before the deck. Tiles drawn from the deck that don't fit are set aside.
     /// </summary>
-    private (List<(Player Player, DaySlot[] Slots, Tile[] Route)> Routes, List<Tile> Undealt) Deal()
+    private void DrawForSeeding()
     {
-        var destination = Destination ?? throw new InvalidOperationException("Only destination games are dealt");
-        var deck = new Queue<Tile>(Deck);
-        var aside = new List<Tile>();
-        var routes = new List<(Player, DaySlot[], Tile[])>();
-
-        foreach (var player in Players)
+        var player = CurrentPlayer;
+        var k = SetAside.FindIndex(t => FitsAnEmptySlot(player, t));
+        if (k >= 0)
         {
-            var slots = destination.SlotsFor(player.Template ?? 0);
-            var route = new Tile[slots.Length];
-            for (var i = 0; i < slots.Length; i++)
+            player.TileInHand = SetAside[k];
+            SetAside.RemoveAt(k);
+            return;
+        }
+
+        while (Deck.Count > 0)
+        {
+            var tile = Deck[0];
+            Deck.RemoveAt(0);
+            if (FitsAnEmptySlot(player, tile))
             {
-                var slot = slots[i];
-                var k = aside.FindIndex(t => destination.FitsSlot(t, slot));
-                if (k >= 0)
-                {
-                    route[i] = aside[k];
-                    aside.RemoveAt(k);
-                    continue;
-                }
-
-                while (true)
-                {
-                    if (!deck.TryDequeue(out var tile))
-                    {
-                        throw new GameRuleException("The deck is too small to deal every route");
-                    }
-
-                    if (destination.FitsSlot(tile, slot))
-                    {
-                        route[i] = tile;
-                        break;
-                    }
-
-                    aside.Add(tile);
-                }
+                player.TileInHand = tile;
+                return;
             }
 
-            routes.Add((player, slots, route));
+            SetAside.Add(tile);
         }
 
-        return (routes, [.. deck, .. aside]);
+        throw new GameRuleException("There are no tiles left that fit your route");
     }
 
-    private void DealRoutes(List<Tile>? deckAfterDeal)
+    /// <summary>True when the play would fill the last empty slot of the last player still seeding a destination route.</summary>
+    internal bool PlayEndsSeeding() =>
+        Destination is not null && IsStarted && Players.Count(p => p.IsSeeding) == 1 && CurrentPlayer.Tiles.Count(t => t is null) == 1;
+
+    /// <summary>What goes back into the deck when seeding ends: the deck and the set-aside tiles, before shuffling.</summary>
+    internal List<Tile> DeckAfterSeedingPool() => [.. Deck, .. SetAside];
+
+    private void ReturnSetAside(List<Tile>? deckAfterSeeding)
     {
-        var (routes, rest) = Deal();
-
         // GameManager always sets the order before storing the event; a missing one means the event is corrupt.
-        if (deckAfterDeal is null)
+        if (deckAfterSeeding is null)
         {
-            throw new InvalidOperationException("Starting a destination game requires the deck order after the deal");
+            throw new InvalidOperationException("Ending a destination game's seeding requires the deck order after it");
         }
 
-        if (!deckAfterDeal.Select(s => s.ISO).Order().SequenceEqual(rest.Select(s => s.ISO).Order()))
+        if (!deckAfterSeeding.Select(s => s.ISO).Order().SequenceEqual(DeckAfterSeedingPool().Select(s => s.ISO).Order()))
         {
-            throw new GameRuleException("The dealt deck does not match the tiles left after the deal");
+            throw new GameRuleException("The deck after seeding does not match the deck and the set-aside tiles");
         }
 
-        foreach (var (player, slots, route) in routes)
-        {
-            player.Template ??= 0;
-            player.Slots = slots;
-            route.CopyTo(player.Tiles, 0);
-        }
-
-        Deck = [.. deckAfterDeal];
+        Deck = [.. deckAfterSeeding];
+        SetAside.Clear();
     }
 
     private string WhyItDoesNotFit(Tile tile, DaySlot slot)

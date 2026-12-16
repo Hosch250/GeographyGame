@@ -37,7 +37,7 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
 
   const name = gamePlaceInfo(game, hand).name;
   if (turn.seeding) {
-    return { text: short ? `Place ${name} in an empty stop` : `Place ${name} in an empty stop on your route.`, state: "mine" };
+    return { text: short ? `Place ${name} in an empty stop` : `Place ${name} in an empty stop on your route${turn.destination ? " that it fits" : ""}.`, state: "mine" };
   }
 
   const pile = turn.firstEmptyPile === -1 ? "any pile" : `Discard ${turn.firstEmptyPile + 1}`;
