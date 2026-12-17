@@ -34,8 +34,10 @@ jobs:
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
       - name: Build the migration bundle
+        # dotnet ef reads the project before it builds it, so a fresh checkout needs its packages restored first
         run: |
           dotnet tool restore
+          dotnet restore GeographyGame/GeographyGame.csproj -r linux-x64
           dotnet ef migrations bundle --project GeographyGame --self-contained -r linux-x64 -o efbundle --force
 
       # The database only accepts Azure services; open it to this runner for the migration, then close it again
