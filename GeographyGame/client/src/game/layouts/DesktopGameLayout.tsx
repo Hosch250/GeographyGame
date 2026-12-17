@@ -4,6 +4,7 @@ import { useGame } from "../hooks/GameSessionContext";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
+import { MapModeControl } from "../map/MapModeControl";
 import { HandHint } from "../pieces/HandHint";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
@@ -34,6 +35,7 @@ export function DesktopGameLayout() {
         <GlassPanel className="d-brand">
           <Brand />
           <RoutePosControl prefs={prefs} setPref={setPref} />
+          <MapModeControl />
         </GlassPanel>
 
         {prefs.routePos === "bottom" && (

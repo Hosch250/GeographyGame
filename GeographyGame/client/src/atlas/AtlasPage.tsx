@@ -4,6 +4,7 @@ import { PlaceDetails, usePlaceParam } from "../details";
 import { findRoute, useAtlas, type Atlas, type Deck } from "./data";
 import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidayDate, holidaysIn, isFlatMode, MONTHS, MONTHS_SHORT, RAIN_STOPS, TEMP_STOPS, yearRain, ZONE_KEYS, ZONES } from "./climate";
 import { MapView, type FillMode, type MapHandle, type RoutePath } from "./MapView";
+import { FILL_MODES } from "./fillModes";
 import { sameTarget, type Target } from "./target";
 import { LinkPostcard, Postcard } from "./Postcard";
 import { KIND_ORDER, LINK_ICON, LINK_KIND_NAME, linkKind, patternMarkup, THEME_KEYS, themeOf, type LinkKind } from "./themes";
@@ -13,14 +14,6 @@ type Tab = "place" | "transport" | "route";
 const isLink = (c: string) => c.startsWith("$");
 const MOBILE_W = 700;
 
-const FILL_MODES: { k: FillMode; label: string; title: string }[] = [
-  { k: "land", label: "Landscape", title: "Fill by landscape theme" },
-  { k: "region", label: "Tile colours", title: "Fill by deck subregion, as on the tiles" },
-  { k: "temp", label: "Temperature", title: "Average temperature in a month you pick" },
-  { k: "rain", label: "Rainfall", title: "Rain in an average year" },
-  { k: "zone", label: "Climate zones", title: "Climate zone from the monthly temperature and rain" },
-  { k: "holiday", label: "Holidays", title: "National holidays in a month you pick" },
-];
 const fmtC = (c: number) => `${c.toFixed(1).replace(/\.0$/, "").replace("-", "−")} °C`;
 const fmtMm = (mm: number) => `${Math.round(mm).toLocaleString("en-US")} mm`;
 const argMax = (xs: number[]) => xs.indexOf(Math.max(...xs));

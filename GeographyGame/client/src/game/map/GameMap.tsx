@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { deckForTileSet, useAtlas } from "../../atlas/data";
 import { MapView, type MapHandle } from "../../atlas/MapView";
+import { shownMode, useMapMode } from "../hooks/useMapMode";
 import { sameTarget, type Target } from "../../atlas/target";
 import "../../atlas/atlas.css";
 import { usePlaceParam } from "../../details";
@@ -21,6 +22,8 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   const [place, setPlace] = usePlaceParam();
   const [hover, setHover] = useState<Target | null>(null);
   const mapRef = useRef<MapHandle>(null);
+  const { mode: savedMode, month } = useMapMode();
+  const mode = shownMode(savedMode, !!country);
 
   useEffect(() => {
     if (atlas && country) {
@@ -67,6 +70,8 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
         className="game-map"
         atlas={atlas}
         deck={null}
+        mode={mode}
+        month={month}
         hover={hover}
         selected={atlas.places[country] ? { t: "place", c: country } : null}
         placeMaxK={6}
@@ -80,6 +85,8 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
       className="game-map"
       atlas={atlas}
       deck={deck}
+      mode={mode}
+      month={month}
       hover={hover ?? ext}
       selected={selected}
       rings={rings}

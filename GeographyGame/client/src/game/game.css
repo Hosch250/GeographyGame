@@ -378,3 +378,31 @@
   .gg .tpl { grid-template-columns: 1fr auto; }
   .gg .tpl-strip { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* ---------- map colours (MapModeControl) ---------- */
+.gg .mm { position: relative; flex: none; }
+.gg .mm-btn { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-weight: 700; font-size: 12px; white-space: nowrap; }
+.gg .mm-btn:hover, .gg .mm.open .mm-btn { border-color: var(--accent); }
+.gg .mm-btn svg { width: 15px; height: 15px; flex: none; color: var(--muted); }
+/* a glass panel inside another one gets no blur of its own, so the menu is nearly opaque instead */
+.gg .mm-menu { position: absolute; top: calc(100% + 8px); left: 0; z-index: 31; background: rgba(14, 26, 43, .97); width: 272px; max-width: calc(100vw - 28px); padding: 12px; border-radius: 14px; }
+.gg .mm-menu h6 { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.gg .mm-grid { display: flex; flex-wrap: wrap; gap: 2px; background: rgba(143, 163, 189, .1); border-radius: 8px; padding: 3px; margin-bottom: 10px; }
+.gg .mm-grid button { flex: 1 1 calc(50% - 2px); border: 0; background: none; color: var(--muted); padding: 6px; border-radius: 6px; font-weight: 700; font-size: 12.5px; }
+.gg .mm-grid button[aria-pressed="true"] { background: rgba(143, 163, 189, .25); color: var(--text); }
+.gg .mm-items { display: flex; flex-wrap: wrap; gap: 3px 10px; }
+.gg .mm-it { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.gg .mm-it svg, .gg .mm-sw { display: block; width: 22px; height: 14px; border-radius: 3px; flex: none; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .25); }
+.gg .mm-scale { margin: 2px 0 2px; }
+.gg .mm-bar { height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .25); }
+.gg .mm-ticks { position: relative; height: 16px; font-size: 11px; color: var(--muted); }
+.gg .mm-ticks span { position: absolute; top: 2px; transform: translateX(-50%); white-space: nowrap; }
+.gg .mm-ticks span:first-child { transform: none; }
+.gg .mm-ticks span:last-child { transform: translateX(-100%); }
+.gg .mm-month { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 12px; font-weight: 700; }
+.gg .mm-month input { flex: 1; accent-color: var(--accent); }
+.gg .mm-month span { width: 72px; }
+.gg .mm-note { margin: 6px 0 0; font-size: 11.5px; color: var(--muted); }
+/* the phone's top bar is tight: the button shows only its icon */
+.gg .mob-top .mm-btn .mm-lbl { display: none; }
+.gg .mob-top .mm-btn { height: 34px; border-radius: 17px; background: rgba(14, 26, 43, .78); }

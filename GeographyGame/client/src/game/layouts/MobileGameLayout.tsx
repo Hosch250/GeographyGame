@@ -3,6 +3,7 @@ import { ActionBar } from "../containers/ActionBar";
 import { BottomSheet } from "../containers/BottomSheet";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { GameBackdrop } from "../map/GameMap";
+import { MapModeControl } from "../map/MapModeControl";
 import { PlayerList } from "../players/PlayerList";
 import { TurnStatus } from "../players/TurnStatus";
 import { Route } from "../route/Route";
@@ -16,6 +17,7 @@ export function MobileGameLayout() {
       <GameBackdrop />
       <div className="mob-top">
         <PlayerList style="avatars" />
+        <MapModeControl />
         <TurnStatus short pill />
       </div>
       <BottomSheet

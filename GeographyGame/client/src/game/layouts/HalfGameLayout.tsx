@@ -4,6 +4,7 @@ import { useGame } from "../hooks/GameSessionContext";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
 import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
+import { MapModeControl } from "../map/MapModeControl";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
 import { PlayerList } from "../players/PlayerList";
@@ -36,6 +37,7 @@ export function HalfGameLayout() {
           <Brand />
           <TurnStatus short />
           <RoutePosControl prefs={prefs} setPref={setPref} />
+          <MapModeControl />
           <PlayerList style="stack" />
         </GlassPanel>
 
