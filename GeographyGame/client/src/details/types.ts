@@ -98,7 +98,8 @@ export type TransportFacts = {
 export type DestinationFacts = {
   deck: string;
   title: string;
-  tiles: Record<string, { name: string; icon: string; blurb: string }>;
+  /** `at` is [latitude, longitude], where the place's pin goes on the destination map; transport has none. */
+  tiles: Record<string, { name: string; icon: string; blurb: string; at?: [number, number] }>;
 };
 
 export type DeckFacts = {

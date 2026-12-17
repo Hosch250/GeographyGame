@@ -1,0 +1,14 @@
+/* Destination pins (Pins.tsx), on the atlas map of a country and on the city maps. */
+.pins .pin { cursor: pointer; }
+.pins .pin > g { transform: scale(var(--inv)); }
+.pins .pin-body { fill: #f3f6fb; stroke: #0e1a2b; stroke-width: 1.6px; vector-effect: non-scaling-stroke; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .55)); }
+.pins .pin-icon { font-size: 11px; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.pins .pin.route .pin-body { fill: var(--accent, #f5b13d); }
+.pins .pin.hover > g, .pins .pin.sel > g { transform: scale(calc(var(--inv) * 1.3)); }
+.pins .pin.hover .pin-body, .pins .pin.sel .pin-body { stroke: #fff; stroke-width: 2.4px; }
+.pins .pin.sel .pin-body { fill: #ffe2a3; }
+.pins .pin-tag { pointer-events: none; }
+.pins .pin-tag rect { fill: rgba(14, 26, 43, .92); stroke: rgba(143, 196, 245, .8); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.pins .pin-tag text { font-size: 11.5px; font-weight: 700; fill: #e3eefb; dominant-baseline: central; }
+/* while the map moves, pins skip their shadows */
+.panning .pins .pin-body { filter: none; }

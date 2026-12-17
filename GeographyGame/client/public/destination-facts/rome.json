@@ -5,222 +5,398 @@
     "STP": {
       "name": "St Peter's Basilica",
       "icon": "⛪",
-      "blurb": "One of the largest churches in the world, built over the tomb of Saint Peter, with Michelangelo's dome and Pietà."
+      "blurb": "One of the largest churches in the world, built over the tomb of Saint Peter, with Michelangelo's dome and Pietà.",
+      "at": [
+        41.9022,
+        12.4539
+      ]
     },
     "VMU": {
       "name": "Vatican Museums & Sistine Chapel",
       "icon": "🎨",
-      "blurb": "The popes' vast collection, ending in the Sistine Chapel, where Michelangelo painted the ceiling and the Last Judgement."
+      "blurb": "The popes' vast collection, ending in the Sistine Chapel, where Michelangelo painted the ceiling and the Last Judgement.",
+      "at": [
+        41.9065,
+        12.4536
+      ]
     },
     "CAS": {
       "name": "Castel Sant'Angelo",
       "icon": "🏰",
-      "blurb": "Hadrian's mausoleum, turned into a papal fortress linked to the Vatican by a secret passage."
+      "blurb": "Hadrian's mausoleum, turned into a papal fortress linked to the Vatican by a secret passage.",
+      "at": [
+        41.9031,
+        12.4663
+      ]
     },
     "PAP": {
       "name": "Papal audience (Wednesday)",
       "icon": "🙏",
-      "blurb": "On Wednesday mornings, the Pope addresses crowds in St Peter's Square."
+      "blurb": "On Wednesday mornings, the Pope addresses crowds in St Peter's Square.",
+      "at": [
+        41.9022,
+        12.4567
+      ]
     },
     "PAN": {
       "name": "Pantheon",
       "icon": "🏛️",
-      "blurb": "A Roman temple nearly 2,000 years old, with the world's largest unreinforced concrete dome and an open oculus to the sky."
+      "blurb": "A Roman temple nearly 2,000 years old, with the world's largest unreinforced concrete dome and an open oculus to the sky.",
+      "at": [
+        41.8986,
+        12.4769
+      ]
     },
     "NAV": {
       "name": "Piazza Navona",
       "icon": "⛲",
-      "blurb": "A baroque square on the site of a Roman stadium, with Bernini's Fountain of the Four Rivers."
+      "blurb": "A baroque square on the site of a Roman stadium, with Bernini's Fountain of the Four Rivers.",
+      "at": [
+        41.8992,
+        12.4731
+      ]
     },
     "CDF": {
       "name": "Campo de' Fiori market",
       "icon": "🍅",
-      "blurb": "A morning market of fruit and flowers in a square that turns into a lively bar scene at night."
+      "blurb": "A morning market of fruit and flowers in a square that turns into a lively bar scene at night.",
+      "at": [
+        41.8956,
+        12.4722
+      ]
     },
     "TRE": {
       "name": "Trevi Fountain",
       "icon": "🪙",
-      "blurb": "Rome's largest baroque fountain. Toss a coin over your shoulder to make sure you return to Rome."
+      "blurb": "Rome's largest baroque fountain. Toss a coin over your shoulder to make sure you return to Rome.",
+      "at": [
+        41.9009,
+        12.4833
+      ]
     },
     "SPA": {
       "name": "Spanish Steps",
       "icon": "🪜",
-      "blurb": "135 steps rising from the Piazza di Spagna to the church of Trinità dei Monti."
+      "blurb": "135 steps rising from the Piazza di Spagna to the church of Trinità dei Monti.",
+      "at": [
+        41.9058,
+        12.4823
+      ]
     },
     "POP": {
       "name": "Piazza del Popolo",
       "icon": "🏛️",
-      "blurb": "A vast square at the old northern gate of Rome, with an Egyptian obelisk and twin churches."
+      "blurb": "A vast square at the old northern gate of Rome, with an Egyptian obelisk and twin churches.",
+      "at": [
+        41.9107,
+        12.4764
+      ]
     },
     "BOR": {
       "name": "Borghese Gallery",
       "icon": "🗿",
-      "blurb": "A villa holding Bernini's sculptures and Caravaggio's paintings, booked in timed slots."
+      "blurb": "A villa holding Bernini's sculptures and Caravaggio's paintings, booked in timed slots.",
+      "at": [
+        41.9142,
+        12.4921
+      ]
     },
     "PIN": {
       "name": "Pincio terrace at sunset",
       "icon": "🌇",
-      "blurb": "A terrace above Piazza del Popolo with a view over the domes of Rome at sunset."
+      "blurb": "A terrace above Piazza del Popolo with a view over the domes of Rome at sunset.",
+      "at": [
+        41.9115,
+        12.4797
+      ]
     },
     "COL": {
       "name": "Colosseum",
       "icon": "🏟️",
-      "blurb": "The largest amphitheatre ever built, opened in 80 AD, where gladiators fought before 50,000 spectators."
+      "blurb": "The largest amphitheatre ever built, opened in 80 AD, where gladiators fought before 50,000 spectators.",
+      "at": [
+        41.8902,
+        12.4922
+      ]
     },
     "FOR": {
       "name": "Roman Forum & Palatine Hill",
       "icon": "🏛️",
-      "blurb": "The heart of ancient Rome, a valley of temples, arches and law courts, below the Palatine Hill where Rome was founded."
+      "blurb": "The heart of ancient Rome, a valley of temples, arches and law courts, below the Palatine Hill where Rome was founded.",
+      "at": [
+        41.8925,
+        12.4853
+      ]
     },
     "CAP": {
       "name": "Capitoline Museums",
       "icon": "🐺",
-      "blurb": "The world's oldest public museums, with the Capitoline Wolf and the statue of Marcus Aurelius, on a square by Michelangelo."
+      "blurb": "The world's oldest public museums, with the Capitoline Wolf and the statue of Marcus Aurelius, on a square by Michelangelo.",
+      "at": [
+        41.8933,
+        12.4828
+      ]
     },
     "VIT": {
       "name": "Vittoriano",
       "icon": "🏛️",
-      "blurb": "A white marble monument to Victor Emmanuel II, the first king of united Italy, nicknamed the wedding cake."
+      "blurb": "A white marble monument to Victor Emmanuel II, the first king of united Italy, nicknamed the wedding cake.",
+      "at": [
+        41.8946,
+        12.4831
+      ]
     },
     "MON": {
       "name": "Monti",
       "icon": "🍷",
-      "blurb": "Rome's oldest neighbourhood, now hip with ivy-covered lanes, vintage shops and wine bars."
+      "blurb": "Rome's oldest neighbourhood, now hip with ivy-covered lanes, vintage shops and wine bars.",
+      "at": [
+        41.8955,
+        12.492
+      ]
     },
     "SMM": {
       "name": "Santa Maria Maggiore",
       "icon": "⛪",
-      "blurb": "One of Rome's four major basilicas, with 5th-century mosaics and a gilded ceiling."
+      "blurb": "One of Rome's four major basilicas, with 5th-century mosaics and a gilded ceiling.",
+      "at": [
+        41.8976,
+        12.4984
+      ]
     },
     "SPV": {
       "name": "San Pietro in Vincoli (Michelangelo's Moses)",
       "icon": "⛓️",
-      "blurb": "A church that keeps the chains of Saint Peter and Michelangelo's horned statue of Moses."
+      "blurb": "A church that keeps the chains of Saint Peter and Michelangelo's horned statue of Moses.",
+      "at": [
+        41.8937,
+        12.4932
+      ]
     },
     "SCL": {
       "name": "San Clemente underground basilica",
       "icon": "⛪",
-      "blurb": "A 12th-century basilica built over a 4th-century church, built over a Roman house and a temple of Mithras."
+      "blurb": "A 12th-century basilica built over a 4th-century church, built over a Roman house and a temple of Mithras.",
+      "at": [
+        41.8894,
+        12.4975
+      ]
     },
     "LAT": {
       "name": "San Giovanni in Laterano",
       "icon": "⛪",
-      "blurb": "The cathedral of Rome, the oldest of the four major basilicas, facing the Holy Stairs."
+      "blurb": "The cathedral of Rome, the oldest of the four major basilicas, facing the Holy Stairs.",
+      "at": [
+        41.8859,
+        12.5057
+      ]
     },
     "KEY": {
       "name": "Aventine keyhole & Orange Garden",
       "icon": "🔑",
-      "blurb": "A keyhole in a gate on the Aventine that perfectly frames the dome of St Peter's. Nearby, an orange garden overlooks the city."
+      "blurb": "A keyhole in a gate on the Aventine that perfectly frames the dome of St Peter's. Nearby, an orange garden overlooks the city.",
+      "at": [
+        41.883,
+        12.4782
+      ]
     },
     "TES": {
       "name": "Testaccio market",
       "icon": "🥙",
-      "blurb": "A neighbourhood market for traditional Roman street food, near a hill made of ancient broken amphorae."
+      "blurb": "A neighbourhood market for traditional Roman street food, near a hill made of ancient broken amphorae.",
+      "at": [
+        41.877,
+        12.476
+      ]
     },
     "CIR": {
       "name": "Circus Maximus",
       "icon": "🏇",
-      "blurb": "The chariot-racing ground of ancient Rome, now a grassy field below the Palatine."
+      "blurb": "The chariot-racing ground of ancient Rome, now a grassy field below the Palatine.",
+      "at": [
+        41.8861,
+        12.4851
+      ]
     },
     "TRA": {
       "name": "Trastevere dinner",
       "icon": "🍝",
-      "blurb": "Dinner in Rome's medieval neighbourhood, with cacio e pepe and carbonara in cobbled lanes."
+      "blurb": "Dinner in Rome's medieval neighbourhood, with cacio e pepe and carbonara in cobbled lanes.",
+      "at": [
+        41.889,
+        12.47
+      ]
     },
     "SMT": {
       "name": "Santa Maria in Trastevere",
       "icon": "⛪",
-      "blurb": "One of Rome's oldest churches, with golden 12th-century mosaics glittering in its apse."
+      "blurb": "One of Rome's oldest churches, with golden 12th-century mosaics glittering in its apse.",
+      "at": [
+        41.8895,
+        12.4704
+      ]
     },
     "GIA": {
       "name": "Gianicolo Hill",
       "icon": "🌄",
-      "blurb": "A hill with the best views of Rome, where a cannon fires every day at noon."
+      "blurb": "A hill with the best views of Rome, where a cannon fires every day at noon.",
+      "at": [
+        41.891,
+        12.461
+      ]
     },
     "APP": {
       "name": "Appian Way by bike",
       "icon": "🚲",
-      "blurb": "The Queen of Roads, built in 312 BC, ridden by bike past tombs and pines."
+      "blurb": "The Queen of Roads, built in 312 BC, ridden by bike past tombs and pines.",
+      "at": [
+        41.858,
+        12.515
+      ]
     },
     "CAT": {
       "name": "Catacombs of San Callisto",
       "icon": "⚰️",
-      "blurb": "Underground burial galleries where early Christians buried their dead, including several popes."
+      "blurb": "Underground burial galleries where early Christians buried their dead, including several popes.",
+      "at": [
+        41.858,
+        12.511
+      ]
     },
     "CAR": {
       "name": "Baths of Caracalla",
       "icon": "🛁",
-      "blurb": "The ruins of vast Roman baths, now used for summer opera."
+      "blurb": "The ruins of vast Roman baths, now used for summer opera.",
+      "at": [
+        41.879,
+        12.492
+      ]
     },
     "FCO": {
       "name": "Fiumicino Airport",
       "icon": "✈️",
-      "blurb": "Rome's main airport, named after Leonardo da Vinci, near the sea."
+      "blurb": "Rome's main airport, named after Leonardo da Vinci, near the sea.",
+      "at": [
+        41.8003,
+        12.2389
+      ]
     },
     "OST": {
       "name": "Ostia Antica",
       "icon": "🏛️",
-      "blurb": "Ancient Rome's port, its streets, shops and theatre as well preserved as Pompeii, with fewer crowds."
+      "blurb": "Ancient Rome's port, its streets, shops and theatre as well preserved as Pompeii, with fewer crowds.",
+      "at": [
+        41.7556,
+        12.291
+      ]
     },
     "CER": {
       "name": "Cerveteri Etruscan tombs",
       "icon": "⚰️",
-      "blurb": "An Etruscan city of the dead with round tombs carved and built like houses, a UNESCO site."
+      "blurb": "An Etruscan city of the dead with round tombs carved and built like houses, a UNESCO site.",
+      "at": [
+        42.005,
+        12.106
+      ]
     },
     "TIV": {
       "name": "Tivoli (Villa d'Este & Hadrian's Villa)",
       "icon": "⛲",
-      "blurb": "Villa d'Este's Renaissance gardens of hundreds of fountains, and Hadrian's Villa, the emperor's vast retreat."
+      "blurb": "Villa d'Este's Renaissance gardens of hundreds of fountains, and Hadrian's Villa, the emperor's vast retreat.",
+      "at": [
+        41.963,
+        12.796
+      ]
     },
     "CGA": {
       "name": "Castel Gandolfo & the Castelli Romani wine towns",
       "icon": "🍷",
-      "blurb": "The Pope's summer residence on a volcanic lake, and wine towns in the Alban Hills."
+      "blurb": "The Pope's summer residence on a volcanic lake, and wine towns in the Alban Hills.",
+      "at": [
+        41.747,
+        12.65
+      ]
     },
     "ORV": {
       "name": "Orvieto",
       "icon": "⛪",
-      "blurb": "A hilltop town on volcanic rock, with a cathedral façade of shimmering mosaics."
+      "blurb": "A hilltop town on volcanic rock, with a cathedral façade of shimmering mosaics.",
+      "at": [
+        42.7185,
+        12.1107
+      ]
     },
     "CIV": {
       "name": "Civita di Bagnoregio",
       "icon": "🌉",
-      "blurb": "The dying town, a village on a crumbling hilltop reached only by footbridge."
+      "blurb": "The dying town, a village on a crumbling hilltop reached only by footbridge.",
+      "at": [
+        42.628,
+        12.114
+      ]
     },
     "ASS": {
       "name": "Assisi",
       "icon": "🕊️",
-      "blurb": "The hometown of Saint Francis, with his basilica decorated by Giotto's frescoes."
+      "blurb": "The hometown of Saint Francis, with his basilica decorated by Giotto's frescoes.",
+      "at": [
+        43.0707,
+        12.617
+      ]
     },
     "FLO": {
       "name": "Florence",
       "icon": "🎨",
-      "blurb": "The birthplace of the Renaissance, with the Duomo, the Uffizi and Michelangelo's David."
+      "blurb": "The birthplace of the Renaissance, with the Duomo, the Uffizi and Michelangelo's David.",
+      "at": [
+        43.7696,
+        11.2558
+      ]
     },
     "SIE": {
       "name": "Siena",
       "icon": "🏇",
-      "blurb": "A medieval city around a shell-shaped square, where the Palio horse race is held each summer."
+      "blurb": "A medieval city around a shell-shaped square, where the Palio horse race is held each summer.",
+      "at": [
+        43.3188,
+        11.3308
+      ]
     },
     "NAP": {
       "name": "Naples & pizza",
       "icon": "🍕",
-      "blurb": "The birthplace of pizza, a vibrant city under Mount Vesuvius, with a great archaeological museum."
+      "blurb": "The birthplace of pizza, a vibrant city under Mount Vesuvius, with a great archaeological museum.",
+      "at": [
+        40.8518,
+        14.2681
+      ]
     },
     "POM": {
       "name": "Pompeii",
       "icon": "🌋",
-      "blurb": "A Roman town buried by Vesuvius in 79 AD and preserved under ash, with streets, frescoes and casts of victims."
+      "blurb": "A Roman town buried by Vesuvius in 79 AD and preserved under ash, with streets, frescoes and casts of victims.",
+      "at": [
+        40.7462,
+        14.4989
+      ]
     },
     "AMA": {
       "name": "Amalfi Coast",
       "icon": "🍋",
-      "blurb": "A coast of cliffside villages like Positano and Amalfi, with lemon groves and a winding road."
+      "blurb": "A coast of cliffside villages like Positano and Amalfi, with lemon groves and a winding road.",
+      "at": [
+        40.634,
+        14.602
+      ]
     },
     "SPE": {
       "name": "Sperlonga beach",
       "icon": "🏖️",
-      "blurb": "A white hilltop village by a long beach, with the grotto of Emperor Tiberius."
+      "blurb": "A white hilltop village by a long beach, with the grotto of Emperor Tiberius.",
+      "at": [
+        41.26,
+        13.43
+      ]
     },
     "$FR": {
       "name": "Frecciarossa high-speed train",

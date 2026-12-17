@@ -5,297 +5,533 @@
     "HAL": {
       "name": "Hallgrímskirkja",
       "icon": "⛪",
-      "blurb": "Reykjavík's Lutheran church, whose concrete tower is shaped like basalt columns. A lift climbs to views over the city's coloured roofs."
+      "blurb": "Reykjavík's Lutheran church, whose concrete tower is shaped like basalt columns. A lift climbs to views over the city's coloured roofs.",
+      "at": [
+        64.1417,
+        -21.9266
+      ]
     },
     "LAU": {
       "name": "Laugavegur nightlife",
       "icon": "🍻",
-      "blurb": "Reykjavík's main shopping street, which turns into a bar crawl on weekend nights, the runtur."
+      "blurb": "Reykjavík's main shopping street, which turns into a bar crawl on weekend nights, the runtur.",
+      "at": [
+        64.144,
+        -21.925
+      ]
     },
     "HAR": {
       "name": "Harpa concert hall",
       "icon": "🎼",
-      "blurb": "A concert hall on the harbour, its glass façade by Olafur Eliasson inspired by basalt crystals."
+      "blurb": "A concert hall on the harbour, its glass façade by Olafur Eliasson inspired by basalt crystals.",
+      "at": [
+        64.1504,
+        -21.9325
+      ]
     },
     "SUN": {
       "name": "Sun Voyager & the old harbour",
       "icon": "⛵",
-      "blurb": "A steel sculpture of a dream boat on the seafront, and the old harbour's fish restaurants and boat tours."
+      "blurb": "A steel sculpture of a dream boat on the seafront, and the old harbour's fish restaurants and boat tours.",
+      "at": [
+        64.1476,
+        -21.9224
+      ]
     },
     "WHA": {
       "name": "Whale watching from Reykjavík",
       "icon": "🐋",
-      "blurb": "Boat trips out of Reykjavík's old harbour to spot minke whales, humpbacks and dolphins in Faxaflói bay."
+      "blurb": "Boat trips out of Reykjavík's old harbour to spot minke whales, humpbacks and dolphins in Faxaflói bay.",
+      "at": [
+        64.152,
+        -21.942
+      ]
     },
     "PER": {
       "name": "Perlan",
       "icon": "🧊",
-      "blurb": "A glass dome on top of hot water tanks, housing a museum with a man-made ice cave and a planetarium."
+      "blurb": "A glass dome on top of hot water tanks, housing a museum with a man-made ice cave and a planetarium.",
+      "at": [
+        64.129,
+        -21.919
+      ]
     },
     "SKL": {
       "name": "Sky Lagoon",
       "icon": "♨️",
-      "blurb": "A geothermal lagoon on the coast with an infinity edge looking out over the ocean."
+      "blurb": "A geothermal lagoon on the coast with an infinity edge looking out over the ocean.",
+      "at": [
+        64.1166,
+        -21.9452
+      ]
     },
     "KEF": {
       "name": "Keflavík Airport",
       "icon": "✈️",
-      "blurb": "Iceland's international airport, built by the US military during the Second World War."
+      "blurb": "Iceland's international airport, built by the US military during the Second World War.",
+      "at": [
+        63.985,
+        -22.6056
+      ]
     },
     "BLU": {
       "name": "Blue Lagoon",
       "icon": "♨️",
-      "blurb": "A geothermal spa of milky-blue water in a lava field, warmed by the outflow of a power plant."
+      "blurb": "A geothermal spa of milky-blue water in a lava field, warmed by the outflow of a power plant.",
+      "at": [
+        63.8804,
+        -22.4495
+      ]
     },
     "REY": {
       "name": "Reykjanes volcanoes & the bridge between continents",
       "icon": "🌋",
-      "blurb": "A peninsula of volcanoes, active again since 2021. A footbridge crosses the rift between the North American and Eurasian plates."
+      "blurb": "A peninsula of volcanoes, active again since 2021. A footbridge crosses the rift between the North American and Eurasian plates.",
+      "at": [
+        63.868,
+        -22.675
+      ]
     },
     "THI": {
       "name": "Þingvellir National Park",
       "icon": "🏛️",
-      "blurb": "The site of Iceland's parliament from 930 AD, in a rift valley where the tectonic plates pull apart."
+      "blurb": "The site of Iceland's parliament from 930 AD, in a rift valley where the tectonic plates pull apart.",
+      "at": [
+        64.2559,
+        -21.1299
+      ]
     },
     "SIL": {
       "name": "Silfra snorkelling",
       "icon": "🤿",
-      "blurb": "A fissure of glacial water so clear divers can see over 100 metres, between two continental plates."
+      "blurb": "A fissure of glacial water so clear divers can see over 100 metres, between two continental plates.",
+      "at": [
+        64.2557,
+        -21.1172
+      ]
     },
     "GEY": {
       "name": "Geysir & Strokkur",
       "icon": "💨",
-      "blurb": "Strokkur shoots water up to 30 metres every few minutes. Geysir, which gave all geysers their name, now erupts rarely."
+      "blurb": "Strokkur shoots water up to 30 metres every few minutes. Geysir, which gave all geysers their name, now erupts rarely.",
+      "at": [
+        64.3104,
+        -20.3024
+      ]
     },
     "GUL": {
       "name": "Gullfoss",
       "icon": "💦",
-      "blurb": "The Golden Falls, where the Hvítá river plunges in two steps into a deep canyon."
+      "blurb": "The Golden Falls, where the Hvítá river plunges in two steps into a deep canyon.",
+      "at": [
+        64.3271,
+        -20.1199
+      ]
     },
     "KER": {
       "name": "Kerið crater",
       "icon": "🌋",
-      "blurb": "A volcanic crater lake with red slopes and an aquamarine lake."
+      "blurb": "A volcanic crater lake with red slopes and an aquamarine lake.",
+      "at": [
+        64.0413,
+        -20.8853
+      ]
     },
     "SEC": {
       "name": "Secret Lagoon (Flúðir)",
       "icon": "♨️",
-      "blurb": "Iceland's oldest swimming pool, built in 1891, fed by hot springs that bubble around it."
+      "blurb": "Iceland's oldest swimming pool, built in 1891, fed by hot springs that bubble around it.",
+      "at": [
+        64.137,
+        -20.31
+      ]
     },
     "RDL": {
       "name": "Reykjadalur hot river hike",
       "icon": "♨️",
-      "blurb": "A hike up a steaming valley to a warm river where people bathe."
+      "blurb": "A hike up a steaming valley to a warm river where people bathe.",
+      "at": [
+        64.029,
+        -21.21
+      ]
     },
     "SEL": {
       "name": "Seljalandsfoss",
       "icon": "💦",
-      "blurb": "A waterfall with a path behind it, so visitors can walk behind the falling water."
+      "blurb": "A waterfall with a path behind it, so visitors can walk behind the falling water.",
+      "at": [
+        63.6156,
+        -19.9886
+      ]
     },
     "SKO": {
       "name": "Skógafoss",
       "icon": "🌈",
-      "blurb": "A 60-metre waterfall that often holds a rainbow. Legend says a Viking hid treasure behind it."
+      "blurb": "A 60-metre waterfall that often holds a rainbow. Legend says a Viking hid treasure behind it.",
+      "at": [
+        63.5321,
+        -19.5114
+      ]
     },
     "SOL": {
       "name": "Sólheimajökull glacier hike",
       "icon": "🧊",
-      "blurb": "A glacier tongue walked with crampons and ice axes, past crevasses and ash."
+      "blurb": "A glacier tongue walked with crampons and ice axes, past crevasses and ash.",
+      "at": [
+        63.532,
+        -19.37
+      ]
     },
     "DYR": {
       "name": "Dyrhólaey",
       "icon": "🌉",
-      "blurb": "A headland with a giant sea arch, puffins in summer and a lighthouse."
+      "blurb": "A headland with a giant sea arch, puffins in summer and a lighthouse.",
+      "at": [
+        63.402,
+        -19.129
+      ]
     },
     "VIK": {
       "name": "Reynisfjara black sand beach (Vík)",
       "icon": "🖤",
-      "blurb": "A black sand beach with basalt columns and sea stacks, beautiful but known for dangerous sneaker waves."
+      "blurb": "A black sand beach with basalt columns and sea stacks, beautiful but known for dangerous sneaker waves.",
+      "at": [
+        63.404,
+        -19.044
+      ]
     },
     "VES": {
       "name": "Westman Islands (Heimaey) puffins",
       "icon": "🐦",
-      "blurb": "Islands with one of the world's largest puffin colonies, where a 1973 eruption buried part of the town."
+      "blurb": "Islands with one of the world's largest puffin colonies, where a 1973 eruption buried part of the town.",
+      "at": [
+        63.44,
+        -20.27
+      ]
     },
     "THO": {
       "name": "Þórsmörk",
       "icon": "🏞️",
-      "blurb": "A valley named after the god Thor, reached by bus through rivers, ringed by glaciers."
+      "blurb": "A valley named after the god Thor, reached by bus through rivers, ringed by glaciers.",
+      "at": [
+        63.68,
+        -19.51
+      ]
     },
     "LML": {
       "name": "Landmannalaugar",
       "icon": "🏔️",
-      "blurb": "Rhyolite mountains striped red, gold and green, with hot springs in the highlands."
+      "blurb": "Rhyolite mountains striped red, gold and green, with hot springs in the highlands.",
+      "at": [
+        63.99,
+        -19.06
+      ]
     },
     "SKA": {
       "name": "Skaftafell & Svartifoss",
       "icon": "💦",
-      "blurb": "A wilderness area of glaciers, where Svartifoss falls over black basalt columns."
+      "blurb": "A wilderness area of glaciers, where Svartifoss falls over black basalt columns.",
+      "at": [
+        64.016,
+        -16.966
+      ]
     },
     "FJA": {
       "name": "Fjaðrárgljúfur canyon",
       "icon": "🏞️",
-      "blurb": "A winding mossy canyon, 100 metres deep, made famous by a Justin Bieber music video."
+      "blurb": "A winding mossy canyon, 100 metres deep, made famous by a Justin Bieber music video.",
+      "at": [
+        63.771,
+        -18.172
+      ]
     },
     "JOK": {
       "name": "Jökulsárlón glacier lagoon & Diamond Beach",
       "icon": "🧊",
-      "blurb": "A lagoon of icebergs from a glacier, which wash up on a black beach like diamonds."
+      "blurb": "A lagoon of icebergs from a glacier, which wash up on a black beach like diamonds.",
+      "at": [
+        64.048,
+        -16.179
+      ]
     },
     "ICE": {
       "name": "Vatnajökull ice cave tour",
       "icon": "🧊",
-      "blurb": "Blue ice caves inside Vatnajökull, Iceland's largest glacier, safe to visit only in winter."
+      "blurb": "Blue ice caves inside Vatnajökull, Iceland's largest glacier, safe to visit only in winter.",
+      "at": [
+        64.1,
+        -16.32
+      ]
     },
     "HOF": {
       "name": "Höfn",
       "icon": "🦞",
-      "blurb": "A fishing town known for its langoustine, with glacier views."
+      "blurb": "A fishing town known for its langoustine, with glacier views.",
+      "at": [
+        64.254,
+        -15.212
+      ]
     },
     "STO": {
       "name": "Stokksnes & Vestrahorn",
       "icon": "⛰️",
-      "blurb": "A black dune beach beneath the jagged Vestrahorn mountain."
+      "blurb": "A black dune beach beneath the jagged Vestrahorn mountain.",
+      "at": [
+        64.25,
+        -14.97
+      ]
     },
     "EGI": {
       "name": "Egilsstaðir",
       "icon": "🌲",
-      "blurb": "The main town of East Iceland, beside a lake said to hold a serpent monster."
+      "blurb": "The main town of East Iceland, beside a lake said to hold a serpent monster.",
+      "at": [
+        65.265,
+        -14.394
+      ]
     },
     "SEY": {
       "name": "Seyðisfjörður",
       "icon": "🌈",
-      "blurb": "A colourful fjord town with a rainbow street leading to a blue church, where the ferry to Denmark docks."
+      "blurb": "A colourful fjord town with a rainbow street leading to a blue church, where the ferry to Denmark docks.",
+      "at": [
+        65.26,
+        -14.01
+      ]
     },
     "STE": {
       "name": "Stuðlagil canyon",
       "icon": "🏞️",
-      "blurb": "A canyon of basalt columns with a turquoise river, revealed when a dam lowered the water."
+      "blurb": "A canyon of basalt columns with a turquoise river, revealed when a dam lowered the water.",
+      "at": [
+        65.153,
+        -15.305
+      ]
     },
     "DET": {
       "name": "Dettifoss",
       "icon": "💦",
-      "blurb": "Europe's most powerful waterfall, roaring through a canyon."
+      "blurb": "Europe's most powerful waterfall, roaring through a canyon.",
+      "at": [
+        65.815,
+        -16.385
+      ]
     },
     "ASB": {
       "name": "Ásbyrgi canyon",
       "icon": "🐴",
-      "blurb": "A horseshoe-shaped canyon said to be a hoofprint of Odin's eight-legged horse."
+      "blurb": "A horseshoe-shaped canyon said to be a hoofprint of Odin's eight-legged horse.",
+      "at": [
+        66.027,
+        -16.505
+      ]
     },
     "HUS": {
       "name": "Húsavík whale watching",
       "icon": "🐋",
-      "blurb": "Iceland's whale-watching capital, with a whale museum."
+      "blurb": "Iceland's whale-watching capital, with a whale museum.",
+      "at": [
+        66.045,
+        -17.338
+      ]
     },
     "MYV": {
       "name": "Mývatn Nature Baths",
       "icon": "♨️",
-      "blurb": "A geothermal lagoon above Lake Mývatn, quieter than the Blue Lagoon."
+      "blurb": "A geothermal lagoon above Lake Mývatn, quieter than the Blue Lagoon.",
+      "at": [
+        65.631,
+        -16.848
+      ]
     },
     "HVE": {
       "name": "Hverir geothermal area",
       "icon": "💨",
-      "blurb": "A field of boiling mud pots and hissing steam vents."
+      "blurb": "A field of boiling mud pots and hissing steam vents.",
+      "at": [
+        65.641,
+        -16.809
+      ]
     },
     "DIM": {
       "name": "Dimmuborgir lava fields",
       "icon": "🏚️",
-      "blurb": "Lava formations called the Dark Castles, said to be home to trolls."
+      "blurb": "Lava formations called the Dark Castles, said to be home to trolls.",
+      "at": [
+        65.592,
+        -16.91
+      ]
     },
     "AEY": {
       "name": "Akureyri",
       "icon": "🏙️",
-      "blurb": "The capital of the north, a town at the end of a long fjord with heart-shaped traffic lights."
+      "blurb": "The capital of the north, a town at the end of a long fjord with heart-shaped traffic lights.",
+      "at": [
+        65.6826,
+        -18.09
+      ]
     },
     "GOD": {
       "name": "Goðafoss",
       "icon": "💦",
-      "blurb": "The Waterfall of the Gods, where a chieftain threw pagan idols after Iceland converted to Christianity in 1000."
+      "blurb": "The Waterfall of the Gods, where a chieftain threw pagan idols after Iceland converted to Christianity in 1000.",
+      "at": [
+        65.683,
+        -17.55
+      ]
     },
     "FOR": {
       "name": "Forest Lagoon",
       "icon": "♨️",
-      "blurb": "A geothermal lagoon in the woods across the fjord from Akureyri."
+      "blurb": "A geothermal lagoon in the woods across the fjord from Akureyri.",
+      "at": [
+        65.689,
+        -18.055
+      ]
     },
     "SIG": {
       "name": "Siglufjörður & the Troll Peninsula",
       "icon": "🐟",
-      "blurb": "Iceland's northernmost town, once the herring capital of the world, in mountains reached by tunnels."
+      "blurb": "Iceland's northernmost town, once the herring capital of the world, in mountains reached by tunnels.",
+      "at": [
+        66.152,
+        -18.91
+      ]
     },
     "HVI": {
       "name": "Hvítserkur & Vatnsnes seals",
       "icon": "🦕",
-      "blurb": "A basalt stack shaped like a dinosaur drinking from the sea. Seals lounge on the peninsula."
+      "blurb": "A basalt stack shaped like a dinosaur drinking from the sea. Seals lounge on the peninsula.",
+      "at": [
+        65.606,
+        -20.634
+      ]
     },
     "HRA": {
       "name": "Hraunfossar & Deildartunguhver",
       "icon": "💦",
-      "blurb": "Lava Falls, where springs pour out of a lava field. Nearby is Europe's most powerful hot spring."
+      "blurb": "Lava Falls, where springs pour out of a lava field. Nearby is Europe's most powerful hot spring.",
+      "at": [
+        64.703,
+        -20.977
+      ]
     },
     "LAJ": {
       "name": "Langjökull ice tunnel",
       "icon": "🧊",
-      "blurb": "A man-made tunnel into Iceland's second-largest glacier."
+      "blurb": "A man-made tunnel into Iceland's second-largest glacier.",
+      "at": [
+        64.62,
+        -20.45
+      ]
     },
     "KIR": {
       "name": "Kirkjufell",
       "icon": "⛰️",
-      "blurb": "The most photographed mountain in Iceland, behind a waterfall, featured in Game of Thrones."
+      "blurb": "The most photographed mountain in Iceland, behind a waterfall, featured in Game of Thrones.",
+      "at": [
+        64.942,
+        -23.306
+      ]
     },
     "ARN": {
       "name": "Arnarstapi & Hellnar",
       "icon": "🌊",
-      "blurb": "Two fishing villages joined by a coastal path of basalt arches."
+      "blurb": "Two fishing villages joined by a coastal path of basalt arches.",
+      "at": [
+        64.768,
+        -23.626
+      ]
     },
     "DJU": {
       "name": "Djúpalónssandur",
       "icon": "🪨",
-      "blurb": "A black pebble beach with iron wreckage from a trawler and lifting stones used to test fishermen."
+      "blurb": "A black pebble beach with iron wreckage from a trawler and lifting stones used to test fishermen.",
+      "at": [
+        64.753,
+        -23.896
+      ]
     },
     "DYN": {
       "name": "Dynjandi",
       "icon": "💦",
-      "blurb": "A series of waterfalls spreading like a bridal veil, in the Westfjords."
+      "blurb": "A series of waterfalls spreading like a bridal veil, in the Westfjords.",
+      "at": [
+        65.733,
+        -23.2
+      ]
     },
     "LAT": {
       "name": "Látrabjarg bird cliffs",
       "icon": "🐦",
-      "blurb": "Europe's largest bird cliff and the westernmost point of Iceland, with puffins that come close."
+      "blurb": "Europe's largest bird cliff and the westernmost point of Iceland, with puffins that come close.",
+      "at": [
+        65.503,
+        -24.53
+      ]
     },
     "KAT": {
       "name": "Katla ice cave",
       "icon": "🧊",
-      "blurb": "An ice cave inside a glacier on the slopes of the Katla volcano, visitable all year."
+      "blurb": "An ice cave inside a glacier on the slopes of the Katla volcano, visitable all year.",
+      "at": [
+        63.55,
+        -19.05
+      ]
     },
     "GLY": {
       "name": "Glymur waterfall hike",
       "icon": "💦",
-      "blurb": "Iceland's second-tallest waterfall, reached by a hike crossing a log over a river."
+      "blurb": "Iceland's second-tallest waterfall, reached by a hike crossing a log over a river.",
+      "at": [
+        64.391,
+        -21.255
+      ]
     },
     "FAG": {
       "name": "Fagradalsfjall lava fields hike",
       "icon": "🌋",
-      "blurb": "A mountain where, in 2021, the Reykjanes peninsula erupted for the first time in about 800 years, leaving fresh black lava fields to hike across."
+      "blurb": "A mountain where, in 2021, the Reykjanes peninsula erupted for the first time in about 800 years, leaving fresh black lava fields to hike across.",
+      "at": [
+        63.903,
+        -22.273
+      ]
     },
     "KRL": {
       "name": "Kerlingarfjöll geothermal mountains",
       "icon": "♨️",
-      "blurb": "Highland mountains of red and yellow clay, streaked with snow and steam."
+      "blurb": "Highland mountains of red and yellow clay, streaked with snow and steam.",
+      "at": [
+        64.655,
+        -19.3
+      ]
     },
     "ASK": {
       "name": "Askja caldera & Víti crater",
       "icon": "🌋",
-      "blurb": "A caldera with a lake where astronauts trained, and a warm crater named Hell."
+      "blurb": "A caldera with a lake where astronauts trained, and a warm crater named Hell.",
+      "at": [
+        65.05,
+        -16.75
+      ]
     },
     "GRI": {
       "name": "Grímsey & the Arctic Circle",
       "icon": "🧭",
-      "blurb": "A small island of puffins and seabirds, the only part of Iceland the Arctic Circle crosses. A concrete sphere marks the line."
+      "blurb": "A small island of puffins and seabirds, the only part of Iceland the Arctic Circle crosses. A concrete sphere marks the line.",
+      "at": [
+        66.544,
+        -18.017
+      ]
     },
     "NOR": {
       "name": "Northern lights hunt",
       "icon": "🌌",
-      "blurb": "Chasing the northern lights on clear winter nights away from city lights."
+      "blurb": "Chasing the northern lights on clear winter nights away from city lights.",
+      "at": [
+        64.25,
+        -21
+      ]
     },
     "$R1": {
       "name": "Ring Road drive",

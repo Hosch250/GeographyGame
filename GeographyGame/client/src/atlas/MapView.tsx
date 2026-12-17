@@ -4,6 +4,7 @@ import { arcPath, boxOf, smoothPath, unwrapAround, W, type Box, type Pt } from "
 import type { Target } from "./target";
 import { HOLIDAY_OFF, isFlatMode, HOLIDAY_ON, holidaysIn, NO_DATA, rainColor, tempColor, yearRain, ZONES } from "./climate";
 import { patternMarkup, themeOf } from "./themes";
+import { pinAt, PinLayer, type PinSpot, type PinState } from "./Pins";
 
 /**
  * The explorable world map: Natural Earth outlines filled with landscape patterns, transport drawn on its real course,
@@ -50,6 +51,11 @@ type Props = {
   insets?: () => Insets;
   /** Max zoom when fitting a single place. */
   placeMaxK?: number;
+  /** Destination pins over the map, in map units; they take hover and clicks before the places under them. */
+  pins?: PinSpot[];
+  pinState?: PinState;
+  /** A pin hovered (or null when it's left), or clicked with `select`. */
+  onPin?(code: string | null, select: boolean): void;
   onHover?(t: Target | null, e: PointerEvent): void;
   onLeave?(): void;
   onSelect?(t: Target | null): void;
@@ -59,6 +65,7 @@ type Props = {
 
 const isLink = (c: string) => c.startsWith("$");
 const NO_INSETS: Insets = { t: 0, r: 0, b: 0, l: 0 };
+const NO_PIN_STATE: PinState = {};
 
 /* ---------- fills ---------- */
 
@@ -213,7 +220,7 @@ function NameTag({ at: [x, y], text }: { at: Pt; text: string }) {
 /* ---------- the component ---------- */
 
 export function MapView(props: Props) {
-  const { atlas, deck, mode = "land", hover = null, selected = null, route = null, rings, net = false, themeHi = null, month: monthProp = 0, className, ref } = props;
+  const { atlas, deck, mode = "land", hover = null, selected = null, route = null, rings, net = false, themeHi = null, month: monthProp = 0, className, ref, pins, pinState } = props;
   // the month only changes the fill in the modes that use it, so the outlines don't redraw for nothing
   const month = mode === "temp" || mode === "holiday" ? monthProp : 0;
   const deckId = deck?.id ?? null;
@@ -452,7 +459,17 @@ export function MapView(props: Props) {
           return;
         }
       }
-      if (e.pointerType === "mouse" || e.pointerType === "pen") latest.current.onHover?.(targetAt(e.clientX, e.clientY), e);
+      if (e.pointerType === "mouse" || e.pointerType === "pen") {
+        if (latest.current.pins) {
+          const pin = pinAt(svg, e.clientX, e.clientY);
+          latest.current.onPin?.(pin, false);
+          if (pin) {
+            latest.current.onHover?.(null, e);
+            return;
+          }
+        }
+        latest.current.onHover?.(targetAt(e.clientX, e.clientY), e);
+      }
     };
     const up = (e: PointerEvent) => {
       const wasPinch = !!pinch;
@@ -466,10 +483,16 @@ export function MapView(props: Props) {
       const wasDrag = drag?.moved;
       drag = null;
       svg.classList.remove("dragging", "panning");
-      if (!wasDrag && e.type === "pointerup") latest.current.onSelect?.(targetAt(e.clientX, e.clientY));
+      if (!wasDrag && e.type === "pointerup") {
+        const pin = latest.current.pins ? pinAt(svg, e.clientX, e.clientY) : null;
+        if (pin) latest.current.onPin?.(pin, true);
+        else latest.current.onSelect?.(targetAt(e.clientX, e.clientY));
+      }
     };
     const leave = () => {
-      if (!drag) latest.current.onLeave?.();
+      if (drag) return;
+      latest.current.onLeave?.();
+      latest.current.onPin?.(null, false);
     };
     const wheel = (e: WheelEvent) => {
       e.preventDefault();
@@ -636,6 +659,7 @@ export function MapView(props: Props) {
               {hl.lines}
               {statics.labels}
               {hl.ovl}
+              {pins && <PinLayer pins={pins} state={pinState ?? NO_PIN_STATE} />}
             </g>
           ))}
         </g>

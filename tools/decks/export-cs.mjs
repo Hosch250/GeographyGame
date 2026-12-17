@@ -1,5 +1,6 @@
 // Writes GeographyGame.Games/Decks/<ClassName>.cs from a deck module, so the game's deck matches the balanced one,
-// and GeographyGame/client/public/destination-facts/<name>.json from details/<name>.json, each place's icon and blurb.
+// and GeographyGame/client/public/destination-facts/<name>.json from details/<name>.json, each place's icon, blurb and
+// position (its pin on the destination map).
 //   node export-cs.mjs peru spain ...   (no names: every deck in decks.mjs)
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { templates } from './lib.mjs';
@@ -7,14 +8,20 @@ import { deckNames } from './decks.mjs';
 
 const q = (s) => JSON.stringify(s);
 
-/** details/<name>.json: { CODE: { icon, blurb } } for every place in the deck and nothing else. */
+const validAt = (at) => Array.isArray(at) && at.length === 2 && Math.abs(at[0]) <= 90 && Math.abs(at[1]) <= 180;
+
+/**
+ * details/<name>.json: { CODE: { icon, blurb, at } } for every place in the deck and nothing else. `at` is [latitude,
+ * longitude], where the place's pin goes; transport ("$" codes) has none.
+ */
 function readDetails(name, tiles) {
   const details = JSON.parse(readFileSync(new URL(`./details/${name}.json`, import.meta.url), 'utf8'));
   const codes = new Set(tiles.map((t) => t.code));
   const missing = [...codes].filter((c) => !details[c]?.icon || !details[c]?.blurb);
+  const unplaced = [...codes].filter((c) => !c.startsWith('$') && !validAt(details[c]?.at));
   const extra = Object.keys(details).filter((c) => !codes.has(c));
-  if (missing.length || extra.length) {
-    throw new Error(`details/${name}.json: missing icon or blurb for [${missing}], unknown codes [${extra}]`);
+  if (missing.length || extra.length || unplaced.length) {
+    throw new Error(`details/${name}.json: missing icon or blurb for [${missing}], no [lat, lon] for [${unplaced}], unknown codes [${extra}]`);
   }
   return details;
 }
@@ -99,7 +106,7 @@ ${lines.join('\n')}
   const facts = {
     deck: name,
     title: meta.title,
-    tiles: Object.fromEntries(tiles.map((t) => [t.code, { name: t.name, icon: details[t.code].icon, blurb: details[t.code].blurb }])),
+    tiles: Object.fromEntries(tiles.map((t) => [t.code, { name: t.name, icon: details[t.code].icon, blurb: details[t.code].blurb, ...(details[t.code].at ? { at: details[t.code].at } : {}) }])),
   };
   writeFileSync(new URL(`${name}.json`, factsDir), JSON.stringify(facts, null, 2) + '\n');
   console.log(`${meta.className}: ${tiles.length} places, ${total} tiles, ${fullCount} full`);

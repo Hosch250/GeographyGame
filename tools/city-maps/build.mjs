@@ -1,0 +1,636 @@
+// Builds the city destination maps the client serves from GeographyGame/client/public/city-maps/<deck>.json. See README.md.
+//
+//   node tools/city-maps/build.mjs              every city deck, from cached tiles where there are any
+//   node tools/city-maps/build.mjs tokyo rome   only these
+//   node tools/city-maps/build.mjs --refresh    download the tiles again
+//
+// The data is OpenStreetMap, as the OpenMapTiles vector tiles OpenFreeMap serves: water (sea, lakes and wide rivers as
+// polygons), rivers, parks, roads, and the railways that link the deck's places; and the city's limits, from
+// OpenStreetMap's Nominatim. The map covers every pin in the deck (tools/decks/details/<deck>.json
+// `at`), out to day trips hours away, in three tiers of detail: the region at a low zoom, a ring round the city at a
+// middle one, and the centre ("core", which the map frames when it opens) at a high zoom. Each finer tier replaces the
+// coarser ones inside its box. Small streets are left out at every tier.
+import fs from "node:fs";
+import path from "node:path";
+import zlib from "node:zlib";
+import { fileURLToPath } from "node:url";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(HERE, "../..");
+const CACHE = path.join(HERE, ".cache");
+const OUT = path.join(ROOT, "GeographyGame/client/public/city-maps");
+const DETAILS = path.join(ROOT, "tools/decks/details");
+const REFRESH = process.argv.includes("--refresh");
+const TILEJSON = "https://tiles.openfreemap.org/planet";
+const UA = { "User-Agent": "geography-game-city-map-build" };
+
+/**
+ * core: [lat, lon, radius km] of the detailed middle. ringKm: the middle ring's radius (default four core radii).
+ * coreRoads / ringRoads / regionRoads: road classes drawn besides motorways and trunk roads, which every tier has; the
+ * core and the ring always add primary roads. limits: the OpenStreetMap relation ("R" and its id) whose boundary the
+ * map draws as the city's limits.
+ */
+const CITIES = {
+  losangeles: { core: [34.05, -118.33, 28], limits: "R207359" }, // City of Los Angeles
+  cusco: { core: [-13.52, -71.975, 7], ringKm: 45, coreRoads: ["secondary"], ringRoads: ["secondary"], regionRoads: ["primary"], limits: "R1923702" }, // Cusco province
+  tokyo: { core: [35.68, 139.74, 20], limits: "R1543125" }, // Tokyo Metropolis
+  berlin: { core: [52.515, 13.4, 22], limits: "R62422" },
+  nairobi: { core: [-1.3, 36.8, 15], coreRoads: ["secondary"], regionRoads: ["primary"], limits: "R3492709" }, // Nairobi County
+  istanbul: { core: [41.03, 29.0, 14], coreRoads: ["secondary"], limits: "R223474" }, // the metropolitan municipality
+  cairo: { core: [30.03, 31.22, 18], limits: "R4103336" }, // Cairo Governorate
+  rome: { core: [41.89, 12.49, 10], coreRoads: ["secondary"], limits: "R41485" }, // the comune
+  sydney: { core: [-33.87, 151.22, 18], limits: "R5750005" }, // the city (place=city), not the City of Sydney council
+  mexicocity: { core: [19.4, -99.15, 18], limits: "R1376330" },
+  capetown: { core: [-33.95, 18.45, 18], regionRoads: ["primary"], limits: "R79604" }, // City of Cape Town
+};
+
+/* ---------- tiles ---------- */
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function get(url) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(60000) });
+      if (res.ok) return Buffer.from(await res.arrayBuffer());
+      if (res.status === 404 || res.status === 204) return Buffer.alloc(0);
+      if (attempt >= 5) throw new Error(`${res.status} ${url}`);
+    } catch (err) {
+      if (attempt >= 5) throw err;
+    }
+    await sleep(2000 * attempt);
+  }
+}
+
+let tileUrl = null;
+/** A vector tile, cached in .cache/tiles/ (by position only: the planet build changes weekly, the map barely). */
+async function tile(z, x, y) {
+  const file = path.join(CACHE, "tiles", `${z}`, `${x}`, `${y}.pbf`);
+  let buf;
+  if (!REFRESH && fs.existsSync(file)) buf = fs.readFileSync(file);
+  else {
+    tileUrl ??= JSON.parse((await get(TILEJSON)).toString("utf8")).tiles[0];
+    buf = await get(tileUrl.replace("{z}", z).replace("{x}", x).replace("{y}", y));
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, buf);
+  }
+  if (buf.length > 2 && buf[0] === 0x1f && buf[1] === 0x8b) buf = zlib.gunzipSync(buf);
+  return decodeTile(buf);
+}
+
+/* ---------- Mapbox vector tile decoding (protobuf, just what the spec needs) ---------- */
+
+class Pbf {
+  constructor(buf) { this.buf = buf; this.pos = 0; }
+  varint() {
+    let r = 0, s = 1, b;
+    do { b = this.buf[this.pos++]; r += (b & 0x7f) * s; s *= 128; } while (b & 0x80);
+    return r;
+  }
+  fields(end, fn) {
+    while (this.pos < end) {
+      const tag = this.varint(), f = tag >> 3, t = tag & 7;
+      const start = this.pos;
+      fn(f, t);
+      if (this.pos === start) this.skip(t);
+    }
+  }
+  skip(t) {
+    if (t === 0) this.varint();
+    else if (t === 1) this.pos += 8;
+    else if (t === 2) { const n = this.varint(); this.pos += n; }
+    else if (t === 5) this.pos += 4;
+  }
+  bytes() { const n = this.varint(), s = this.pos; this.pos += n; return [s, s + n]; }
+  string() { const [s, e] = this.bytes(); return this.buf.toString("utf8", s, e); }
+  packed() { const [s, e] = this.bytes(), out = []; const save = this.pos; this.pos = s; while (this.pos < e) out.push(this.varint()); this.pos = save; return out; }
+}
+
+function decodeTile(buf) {
+  const pbf = new Pbf(buf), layers = {};
+  pbf.fields(buf.length, (f) => {
+    if (f !== 3) return;
+    const [s, e] = pbf.bytes(), save = pbf.pos;
+    pbf.pos = s;
+    const layer = { name: "", extent: 4096, keys: [], values: [], features: [] };
+    pbf.fields(e, (lf, lt) => {
+      if (lf === 1) layer.name = pbf.string();
+      else if (lf === 5) layer.extent = pbf.varint();
+      else if (lf === 3) layer.keys.push(pbf.string());
+      else if (lf === 4) {
+        const [vs, ve] = pbf.bytes(), sv = pbf.pos;
+        pbf.pos = vs;
+        let v = null;
+        pbf.fields(ve, (vf, vt) => {
+          if (vf === 1) v = pbf.string();
+          else if (vf === 2) { v = pbf.buf.readFloatLE(pbf.pos); pbf.pos += 4; }
+          else if (vf === 3) { v = pbf.buf.readDoubleLE(pbf.pos); pbf.pos += 8; }
+          else if (vf === 4 || vf === 5) v = pbf.varint();
+          else if (vf === 6) { const n = pbf.varint(); v = (n >>> 1) ^ -(n & 1); }
+          else if (vf === 7) v = !!pbf.varint();
+          else pbf.skip(vt);
+        });
+        pbf.pos = sv;
+        layer.values.push(v);
+      } else if (lf === 2) {
+        const [fs_, fe] = pbf.bytes(), sv = pbf.pos;
+        pbf.pos = fs_;
+        const feat = { tags: [], type: 0, geom: [] };
+        pbf.fields(fe, (ff) => {
+          if (ff === 2) feat.tags = pbf.packed();
+          else if (ff === 3) feat.type = pbf.varint();
+          else if (ff === 4) feat.geom = pbf.packed();
+        });
+        pbf.pos = sv;
+        layer.features.push(feat);
+      }
+    });
+    pbf.pos = save;
+    for (const feat of layer.features) {
+      const props = {};
+      for (let i = 0; i < feat.tags.length; i += 2) props[layer.keys[feat.tags[i]]] = layer.values[feat.tags[i + 1]];
+      feat.props = props;
+    }
+    layers[layer.name] = layer;
+  });
+  return layers;
+}
+
+/** A feature's geometry as lists of tile points: lines (type 2) or rings (type 3, closed). */
+function geometry(geom, type) {
+  const out = [];
+  let x = 0, y = 0, cur = null;
+  for (let i = 0; i < geom.length; ) {
+    const cmd = geom[i] & 7, n = geom[i] >> 3;
+    i++;
+    if (cmd === 7) { if (cur) cur.push(cur[0]); continue; }
+    for (let k = 0; k < n; k++) {
+      const dx = geom[i++], dy = geom[i++];
+      x += (dx >>> 1) ^ -(dx & 1);
+      y += (dy >>> 1) ^ -(dy & 1);
+      if (cmd === 1) { cur = [[x, y]]; out.push(cur); } else cur.push([x, y]);
+    }
+  }
+  return type === 1 ? [] : out;
+}
+
+/* ---------- geometry ---------- */
+
+const lon2x = (lon, z) => ((lon + 180) / 360) * 2 ** z;
+const lat2y = (lat, z) => ((1 - Math.log(Math.tan((lat * Math.PI) / 180) + 1 / Math.cos((lat * Math.PI) / 180)) / Math.PI) / 2) * 2 ** z;
+const x2lon = (x, z) => (x / 2 ** z) * 360 - 180;
+const y2lat = (y, z) => (Math.atan(Math.sinh(Math.PI * (1 - (2 * y) / 2 ** z))) * 180) / Math.PI;
+
+/** Local projection in units of 10 m: x east, y south (SVG), from the core centre. */
+function makeProj(lat0, lon0) {
+  const kx = 11132 * Math.cos((lat0 * Math.PI) / 180), ky = 11057.4;
+  return { lat0, lon0, kx: +kx.toFixed(3), ky, p: (lat, lon) => [(lon - lon0) * kx, (lat0 - lat) * ky] };
+}
+
+/** Douglas–Peucker. */
+function simplify(pts, tol) {
+  if (pts.length < 3 || tol <= 0) return pts;
+  const keep = new Uint8Array(pts.length);
+  keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]];
+  while (stack.length) {
+    const [i, j] = stack.pop();
+    const [ax, ay] = pts[i], [bx, by] = pts[j];
+    const dx = bx - ax, dy = by - ay, len = Math.hypot(dx, dy);
+    let best = -1, bd = 0;
+    for (let k = i + 1; k < j; k++) {
+      const [px, py] = pts[k];
+      const d = len ? Math.abs(dy * px - dx * py + bx * ay - by * ax) / len : Math.hypot(px - ax, py - ay);
+      if (d > bd) { bd = d; best = k; }
+    }
+    if (best >= 0 && bd > tol) { keep[best] = 1; stack.push([i, best], [best, j]); }
+  }
+  return pts.filter((_, k) => keep[k]);
+}
+
+const span = (l) => {
+  let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+  for (const [x, y] of l) { a = Math.min(a, x); b = Math.min(b, y); c = Math.max(c, x); d = Math.max(d, y); }
+  return Math.max(c - a, d - b);
+};
+
+/** A relative SVG path ("M x y l dx dy …", closed with z for areas) in whole map units. */
+function pathOf(lines, close) {
+  let s = "";
+  for (const l of lines) {
+    let px = Math.round(l[0][0]), py = Math.round(l[0][1]);
+    let seg = `M${px} ${py}`, n = 0;
+    for (let i = 1; i < l.length - (close ? 1 : 0); i++) {
+      const x = Math.round(l[i][0]), y = Math.round(l[i][1]);
+      if (x === px && y === py) continue;
+      seg += `l${x - px} ${y - py}`;
+      px = x; py = y; n++;
+    }
+    if (n >= (close ? 2 : 1)) s += seg + (close ? "z" : "");
+  }
+  return s;
+}
+
+/** Does a box (in map units) overlap another? */
+const overlaps = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+
+/** The part [t0, t1] of segment a→b inside box r [x0, y0, x1, y1] (Liang–Barsky), or null. */
+function segIn(a, b, r) {
+  let t0 = 0, t1 = 1;
+  const dx = b[0] - a[0], dy = b[1] - a[1];
+  const ps = [-dx, dx, -dy, dy], qs = [a[0] - r[0], r[2] - a[0], a[1] - r[1], r[3] - a[1]];
+  for (let i = 0; i < 4; i++) {
+    if (ps[i] === 0) { if (qs[i] < 0) return null; continue; }
+    const t = qs[i] / ps[i];
+    if (ps[i] < 0) { if (t > t1) return null; if (t > t0) t0 = t; }
+    else { if (t < t0) return null; if (t < t1) t1 = t; }
+  }
+  return t0 < t1 ? [t0, t1] : null;
+}
+
+/** The pieces of a line inside box r, or (inside false) outside it. */
+function cut(l, r, inside = true) {
+  const out = [], lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  let cur = null;
+  for (let i = 0; i < l.length - 1; i++) {
+    const a = l[i], b = l[i + 1], iv = segIn(a, b, r);
+    const ivs = (inside ? (iv ? [iv] : []) : iv ? [[0, iv[0]], [iv[1], 1]] : [[0, 1]]).filter(([u, v]) => v - u > 1e-9);
+    for (const [u, v] of ivs) {
+      if (cur && u === 0) cur.push(lerp(a, b, v));
+      else { if (cur) out.push(cur); cur = [lerp(a, b, u), lerp(a, b, v)]; }
+      if (v < 1) { out.push(cur); cur = null; }
+    }
+    if (cur && !ivs.some(([, v]) => v === 1)) { out.push(cur); cur = null; }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+/**
+ * The railways a player could use: of every tier's rail (each piece clipped to the area its tier draws), the lines
+ * that take a traveller from one pin to another: for each two pins near rail, the shortest route between them, unless
+ * it wanders more than twice as far as the crow flies (plus 3 km). Rail is a graph of points `snap` apart, joined
+ * across each tier boundary. Returns each tier's lines.
+ */
+function railToPins(tiers, pinXY) {
+  const nodes = []; // [x, y, tier]
+  const adj = []; // node → Map(node → edge id)
+  const edges = []; // [a, b, alive]
+  const grids = tiers.map(() => new Map());
+  const node = (ti, [x, y]) => {
+    const g = tiers[ti].snap, grid = grids[ti], cx = Math.floor(x / g), cy = Math.floor(y / g);
+    let best = -1, bd = g;
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++)
+      for (const k of grid.get(`${cx + i},${cy + j}`) ?? []) { const d = Math.hypot(nodes[k][0] - x, nodes[k][1] - y); if (d < bd) { bd = d; best = k; } }
+    if (best >= 0) return best;
+    nodes.push([x, y, ti]); adj.push(new Map());
+    const key = `${cx},${cy}`;
+    if (!grid.has(key)) grid.set(key, []);
+    grid.get(key).push(nodes.length - 1);
+    return nodes.length - 1;
+  };
+  const link = (a, b) => {
+    if (a === b || adj[a].has(b)) return;
+    edges.push([a, b, true]);
+    adj[a].set(b, edges.length - 1); adj[b].set(a, edges.length - 1);
+  };
+  tiers.forEach((t, ti) => {
+    for (const l of t.lines) {
+      // densify to the snapping distance, so a branch meets its main line wherever it joins it
+      let prev = node(ti, l[0]);
+      for (let i = 1; i < l.length; i++) {
+        const [ax, ay] = l[i - 1], [bx, by] = l[i], n = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / t.snap));
+        for (let k = 1; k <= n; k++) { const cur = node(ti, [ax + ((bx - ax) * k) / n, ay + ((by - ay) * k) / n]); link(prev, cur); prev = cur; }
+      }
+    }
+  });
+  // a dead end joins any other line within three snaps (snapping alone can pick a different node from the line's own
+  // ends, and tiles drop a short piece here and there), but not its own line a few nodes back
+  for (let i = 0; i < nodes.length; i++) {
+    if (adj[i].size !== 1) continue;
+    const ti = nodes[i][2], g = tiers[ti].snap, grid = grids[ti], cx = Math.floor(nodes[i][0] / g), cy = Math.floor(nodes[i][1] / g);
+    const own = new Set([i]);
+    let ring = [i];
+    for (let h = 0; h < 8; h++) ring = ring.flatMap((k) => [...adj[k].keys()].filter((j) => !own.has(j) && own.add(j)));
+    let best = -1, bd = g * 3;
+    for (let a = -3; a <= 3; a++) for (let b = -3; b <= 3; b++)
+      for (const k of grid.get(`${cx + a},${cy + b}`) ?? []) {
+        if (own.has(k)) continue;
+        const d = Math.hypot(nodes[k][0] - nodes[i][0], nodes[k][1] - nodes[i][1]);
+        if (d < bd) { bd = d; best = k; }
+      }
+    if (best >= 0) link(i, best);
+  }
+  // across each tier boundary: a dead end on the finer tier's box joins the nearest dead end of the coarser tier there
+  const onEdge = ([x, y], r, eps) => x > r[0] - eps && x < r[2] + eps && y > r[1] - eps && y < r[3] + eps &&
+    (Math.abs(x - r[0]) < eps || Math.abs(x - r[2]) < eps || Math.abs(y - r[1]) < eps || Math.abs(y - r[3]) < eps);
+  for (let ti = 1; ti < tiers.length; ti++) {
+    const r = tiers[ti].box, eps = tiers[ti - 1].snap, ends = (k) => nodes.map((n, i) => i).filter((i) => nodes[i][2] === k && adj[i].size === 1 && onEdge(nodes[i], r, eps));
+    const outer = ends(ti - 1);
+    for (const i of ends(ti)) {
+      let best = -1, bd = tiers[ti - 1].snap * 6;
+      for (const j of outer) { const d = Math.hypot(nodes[i][0] - nodes[j][0], nodes[i][1] - nodes[j][1]); if (d < bd) { bd = d; best = j; } }
+      if (best >= 0) link(i, best);
+    }
+  }
+  // each pin's stop: the nearest rail within its tier's reach
+  const stops = pinXY.map(([px, py]) => {
+    let best = -1, bd = Infinity;
+    nodes.forEach(([x, y, ti], i) => { const d = Math.hypot(x - px, y - py); if (d < tiers[ti].reach && d < bd) { bd = d; best = i; } });
+    return best;
+  });
+  // keep the shortest rail route between each two pins with stops, unless it is more than a fair detour
+  const len = edges.map(([a, b]) => Math.hypot(nodes[a][0] - nodes[b][0], nodes[a][1] - nodes[b][1]));
+  for (const e of edges) e[2] = false;
+  stops.forEach((src, si) => {
+    if (src < 0) return;
+    const dist = new Float64Array(nodes.length).fill(Infinity), via = new Int32Array(nodes.length).fill(-1);
+    dist[src] = 0;
+    const heap = [[0, src]];
+    const push = (item) => { heap.push(item); let i = heap.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+    const pop = () => {
+      const top = heap[0], last = heap.pop();
+      if (heap.length) {
+        heap[0] = last;
+        for (let i = 0; ;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; }
+      }
+      return top;
+    };
+    while (heap.length) {
+      const [d, i] = pop();
+      if (d > dist[i]) continue;
+      for (const [j, e] of adj[i]) if (d + len[e] < dist[j]) { dist[j] = d + len[e]; via[j] = e; push([dist[j], j]); }
+    }
+    stops.forEach((dst, di) => {
+      if (di <= si || dst < 0 || dist[dst] === Infinity) return;
+      const crow = Math.hypot(pinXY[si][0] - pinXY[di][0], pinXY[si][1] - pinXY[di][1]);
+      if (dist[dst] > crow * 2 + 300) return;
+      for (let k = dst; k !== src; ) { const e = via[k]; edges[e][2] = true; k = edges[e][0] === k ? edges[e][1] : edges[e][0]; }
+    });
+  });
+  // what is left, as lines: chains of live edges through nodes with two of them
+  const live = (i) => [...adj[i]].filter(([, e]) => edges[e][2]);
+  const used = new Uint8Array(edges.length), out = tiers.map(() => []);
+  for (let e0 = 0; e0 < edges.length; e0++) {
+    const [a0, b0, alive] = edges[e0];
+    if (!alive || used[e0] || nodes[a0][2] !== nodes[b0][2]) continue;
+    used[e0] = 1;
+    const walk = (from, to) => {
+      const pts = [];
+      let prev = from, cur = to;
+      for (;;) {
+        const next = live(cur).filter(([j, e]) => j !== prev && !used[e] && nodes[j][2] === nodes[cur][2]);
+        if (live(cur).length !== 2 || next.length !== 1) break;
+        used[next[0][1]] = 1;
+        pts.push(nodes[next[0][0]]);
+        prev = cur; cur = next[0][0];
+      }
+      return pts;
+    };
+    const fwd = walk(a0, b0), back = walk(b0, a0);
+    const chain = [...back.reverse(), nodes[a0], nodes[b0], ...fwd].map(([x, y]) => [x, y]);
+    out[nodes[a0][2]].push(chain);
+  }
+  return out;
+}
+
+/* ---------- one city ---------- */
+
+/**
+ * Railways people ride: main lines and narrow gauge (tunnels too, which would otherwise break a line in two), and light
+ * rail, metro and monorail above ground (a metro underground is a network of its own the map can't show); not sidings
+ * or yards.
+ */
+const isRail = (pp) =>
+  pp.service == null &&
+  ((pp.class === "rail" && (pp.subclass == null || pp.subclass === "rail" || pp.subclass === "narrow_gauge")) ||
+    (pp.class === "transit" && pp.brunnel !== "tunnel" && ["light_rail", "subway", "monorail"].includes(pp.subclass)));
+
+/** A boundary's outer rings as [lon, lat] lines, from OpenStreetMap's Nominatim (cached in .cache/limits/). */
+async function limitsOf(deck, osmId) {
+  const file = path.join(CACHE, "limits", `${osmId}.json`);
+  let geo;
+  if (!REFRESH && fs.existsSync(file)) geo = JSON.parse(fs.readFileSync(file, "utf8"));
+  else {
+    const res = JSON.parse((await get(`https://nominatim.openstreetmap.org/lookup?format=json&polygon_geojson=1&osm_ids=${osmId}`)).toString("utf8"));
+    geo = res[0]?.geojson;
+    if (!geo) throw new Error(`${deck}: no boundary for ${osmId}`);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, JSON.stringify(geo));
+    await sleep(1100); // Nominatim's limit is a request a second
+  }
+  if (geo.type === "Polygon") return [geo.coordinates[0]];
+  if (geo.type === "MultiPolygon") return geo.coordinates.map((poly) => poly[0]);
+  throw new Error(`${deck}: ${osmId} is a ${geo.type}, not an area`);
+}
+
+const URBAN = new Set(["residential", "suburb", "neighbourhood", "commercial", "retail", "industrial"]);
+const CITY_PARKS = new Set(["park", "garden", "recreation_ground", "village_green"]);
+
+async function buildCity(deck) {
+  const cfg = CITIES[deck];
+  const details = JSON.parse(fs.readFileSync(path.join(DETAILS, `${deck}.json`), "utf8"));
+  const pins = Object.entries(details).filter(([c, v]) => !c.startsWith("$") && v.at).map(([c, v]) => [c, ...v.at]);
+  const [clat, clon, R] = cfg.core;
+  const proj = makeProj(clat, clon);
+  const { p } = proj;
+
+  // boxes in lat/lon [s, w, n, e]: the core, the middle ring (4 radii), the region (every pin with a margin)
+  const llBox = (r) => { const dLat = r / 110.574, dLon = r / (111.32 * Math.cos((clat * Math.PI) / 180)); return [clat - dLat, clon - dLon, clat + dLat, clon + dLon]; };
+  const coreLL = llBox(R), midLL = llBox(cfg.ringKm ?? R * 4);
+  let [s, w, n, e] = coreLL;
+  for (const [, la, lo] of pins) { s = Math.min(s, la); n = Math.max(n, la); w = Math.min(w, lo); e = Math.max(e, lo); }
+  const mLat = Math.max((n - s) * 0.08, 0.05), mLon = Math.max((e - w) * 0.08, 0.05);
+  const regionLL = [s - mLat, w - mLon, n + mLat, e + mLon];
+  const toBox = ([bs, bw, bn, be]) => { const [x0, y1] = p(bs, bw), [x1, y0] = p(bn, be); return [x0, y0, x1, y1]; };
+  const box = toBox(regionLL), coreBox = toBox(coreLL);
+
+  // zooms: the core about eight tiles across, the ring two zooms out, the region about five tiles across
+  const cos = Math.cos((clat * Math.PI) / 180);
+  const zFor = (km, tiles) => Math.max(5, Math.min(14, Math.floor(Math.log2((40075 * cos * tiles) / km))));
+  const zCore = zFor(2 * R, 7), zMid = Math.max(5, Math.min(zCore - 2, zFor(2 * (cfg.ringKm ?? R * 4), 7)));
+  const regionKm = Math.max((box[2] - box[0]) / 100, (box[3] - box[1]) / 100);
+  const zRegion = Math.min(zMid - 1, zFor(regionKm, 5));
+  // the ring only when the region reaches past it
+  const midInside = regionLL[0] < midLL[0] || regionLL[1] < midLL[1] || regionLL[2] > midLL[2] || regionLL[3] > midLL[3];
+  const tiers = [
+    { name: "region", ll: regionLL, z: zRegion, roads: ["motorway", "trunk", ...(cfg.regionRoads ?? [])], detail: false },
+    ...(midInside ? [{ name: "ring", ll: midLL.map((v, i) => (i < 2 ? Math.max(v, regionLL[i]) : Math.min(v, regionLL[i]))), z: zMid, roads: ["motorway", "trunk", "primary", ...(cfg.ringRoads ?? [])], detail: true }] : []),
+    { name: "core", ll: coreLL, z: zCore, roads: ["motorway", "trunk", "primary", ...(cfg.coreRoads ?? [])], detail: true },
+  ];
+  console.log(`${deck}: ${pins.length} pins, region ${Math.round((box[2] - box[0]) / 100)} × ${Math.round((box[3] - box[1]) / 100)} km at z${zRegion}, ${tiers.length === 3 ? `ring ${2 * (cfg.ringKm ?? 4 * R)} km at z${zMid}, ` : ""}core ${2 * R} km at z${zCore}`);
+
+  const outTiers = [];
+  let tileCount = 0;
+  /** Every tile at zoom z over a lat/lon box, a few at a time. */
+  const scan = async (z, [ts, tw, tn, te], fn) => {
+    const x0 = Math.floor(lon2x(tw, z)), x1 = Math.floor(lon2x(te, z)), y0 = Math.floor(lat2y(tn, z)), y1 = Math.floor(lat2y(ts, z));
+    const jobs = [];
+    for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) jobs.push([x, y]);
+    for (let i = 0; i < jobs.length; i += 6) {
+      const batch = await Promise.all(jobs.slice(i, i + 6).map(async ([x, y]) => [x, y, await tile(z, x, y)]));
+      for (const [x, y, ls] of batch) { tileCount++; fn(x, y, ls); }
+    }
+  };
+  /** A tile's railways, cut to the tile itself (tiles overlap a little) so neighbours' pieces meet end to end. */
+  const railOf = (z, x, y, ls, into) => {
+    const l = ls.transportation;
+    if (!l) return;
+    for (const f of l.features) {
+      if (f.type !== 2 || !isRail(f.props)) continue;
+      for (const g of geometry(f.geom, 2)) for (const piece of cut(g, [0, 0, l.extent, l.extent])) into.push(piece.map(([px, py]) => p(y2lat(y + py / l.extent, z), x2lon(x + px / l.extent, z))));
+    }
+  };
+  const railTiers = [];
+  for (let ti = 0; ti < tiers.length; ti++) {
+    const t = tiers[ti];
+    const tb = toBox(t.ll);
+    const inner = tiers[ti + 1] ? toBox(tiers[ti + 1].ll) : null;
+    const z = t.z;
+    // tolerance: about a screen pixel when the tier fills a 1500-pixel screen
+    const tol = Math.max(tb[2] - tb[0], tb[3] - tb[1]) / 1500;
+    const layers = { urban: [], water: [], park: [], reserve: [], river: [], motorway: [], trunk: [], primary: [] };
+    // low zooms leave railways out (narrow gauge until z10), so a wide tier reads them from finer tiles
+    const railZ = Math.max(z, Math.min(10, zFor((tb[2] - tb[0]) / 100, 24)));
+    const rail = [];
+    await scan(z, t.ll, (x, y, ls) => {
+        if (railZ === z) railOf(z, x, y, ls, rail);
+        const proj1 = (ext) => ([px, py]) => p(y2lat(y + py / ext, z), x2lon(x + px / ext, z));
+        const each = (name, fn) => {
+          const l = ls[name];
+          if (!l) return;
+          const pr = proj1(l.extent);
+          for (const f of l.features) fn(f.props, geometry(f.geom, f.type).map((g) => g.map(pr)), f.type);
+        };
+        each("water", (pp, g, type) => {
+          if (type !== 3 || pp.class === "swimming_pool" || pp.brunnel === "tunnel") return;
+          for (const r of g) layers.water.push(r);
+        });
+        // the park layer is protected land of every kind (national parks, reserves, heritage sites): a faint tint
+        each("park", (pp, g, type) => {
+          if (type === 3) layers.reserve.push(...g);
+        });
+        // built-up land, so the city shows where its small streets would be
+        each("landuse", (pp, g, type) => {
+          if (type === 3 && URBAN.has(pp.class)) layers.urban.push(...g);
+        });
+        // city parks and gardens are land cover
+        each("landcover", (pp, g, type) => {
+          if (type === 3 && t.detail && CITY_PARKS.has(pp.subclass)) layers.park.push(...g);
+        });
+        each("waterway", (pp, g, type) => {
+          if (type !== 2 || !t.detail || pp.brunnel === "tunnel" || !(pp.class === "river" || (t.name === "core" && pp.class === "canal"))) return;
+          layers.river.push(...g);
+        });
+        each("transportation", (pp, g, type) => {
+          if (type !== 2 || pp.ramp === 1 || pp.brunnel === "tunnel") return;
+          const cls = String(pp.class ?? "").replace(/_construction$/, "");
+          if (cls !== pp.class || !t.roads.includes(cls)) return;
+          (cls === "motorway" ? layers.motorway : cls === "trunk" ? layers.trunk : layers.primary).push(...g);
+        });
+    });
+    if (railZ !== z) await scan(railZ, t.ll, (x, y, ls) => railOf(railZ, x, y, ls, rail));
+    // the rail this tier draws, its box less the finer tier's
+    railTiers.push({
+      box: tb, tol, snap: tol * 2, reach: Math.max(80, tol * 8),
+      lines: rail.flatMap((l) => cut(l, tb)).flatMap((l) => (inner ? cut(l, inner, false) : [l])),
+    });
+    // keep what reaches this tier's own area (its box less the finer tier's)
+    const area = (l) => { const b = [Math.min(...l.map((q) => q[0])), Math.min(...l.map((q) => q[1])), Math.max(...l.map((q) => q[0])), Math.max(...l.map((q) => q[1]))]; return overlaps(b, tb) && !(inner && b[0] >= inner[0] && b[2] <= inner[2] && b[1] >= inner[1] && b[3] <= inner[3]); };
+    // shading (built-up land, protected land) is simplified harder than shores and parks
+    const polys = (rs, min, rough = 1) => rs.filter(area).map((r) => simplify(r, tol * rough)).filter((r) => r.length > 3 && span(r) > min);
+    const lines = (ls) => ls.filter(area).map((l) => simplify(l, tol)).filter((l) => l.length > 1 && span(l) > tol * 2);
+    outTiers.push({
+      box: tb.map(Math.round),
+      ...(inner ? { hole: inner.map(Math.round) } : {}),
+      urban: pathOf(polys(layers.urban, tol * 25, 4), true),
+      water: pathOf(polys(layers.water, tol * 3), true),
+      park: pathOf(polys(layers.park, tol * 6), true),
+      reserve: pathOf(polys(layers.reserve, tol * 25, 3), true),
+      river: pathOf(lines(layers.river), false),
+      rail: "",
+      roads: { motorway: pathOf(lines(layers.motorway), false), trunk: pathOf(lines(layers.trunk), false), primary: pathOf(lines(layers.primary), false) },
+    });
+    t.waterRings = polys(layers.water, 0);
+    t.box = tb;
+  }
+
+  // railways that lead to pins
+  const pinXY = pins.map(([, la, lo]) => p(la, lo));
+  railToPins(railTiers, pinXY).forEach((ls, ti) => {
+    const { tol } = railTiers[ti];
+    outTiers[ti].rail = pathOf(ls.map((l) => simplify(l, tol)).filter((l) => span(l) > tol * 2), false);
+  });
+
+  /** Is a point in the water, by the finest tier that has it (non-zero winding, as the client fills)? Its tier's name if so. */
+  const winding = ([x, y], r) => {
+    let wn = 0;
+    for (let i = 0; i < r.length - 1; i++) {
+      const [ax, ay] = r[i], [bx, by] = r[i + 1];
+      const side = (bx - ax) * (y - ay) - (x - ax) * (by - ay);
+      if (ay <= y) { if (by > y && side > 0) wn++; } else if (by <= y && side < 0) wn--;
+    }
+    return wn;
+  };
+  for (const t of tiers) t.waterBoxes = t.waterRings.map((r) => [Math.min(...r.map((q) => q[0])), Math.min(...r.map((q) => q[1])), Math.max(...r.map((q) => q[0])), Math.max(...r.map((q) => q[1]))]);
+  const inWater = (pt) => {
+    const t = [...tiers].reverse().find((q) => pt[0] >= q.box[0] && pt[0] <= q.box[2] && pt[1] >= q.box[1] && pt[1] <= q.box[3]);
+    if (!t) return null;
+    const hit = t.waterRings.some((r, i) => { const b = t.waterBoxes[i]; return pt[0] >= b[0] && pt[0] <= b[2] && pt[1] >= b[1] && pt[1] <= b[3] && winding(pt, r) !== 0; });
+    return hit ? t.name : null;
+  };
+
+  // the city's limits, less where they run out to sea, across a lake or along a shore (the shore draws those)
+  const limits = cfg.limits ? await limitsOf(deck, cfg.limits) : [];
+  const coreTol = railTiers.at(-1).tol, step = coreTol * 3, shore = Math.max(coreTol * 6, 15);
+  const nearWater = ([x, y]) => [[0, 0], [shore, 0], [-shore, 0], [0, shore], [0, -shore]].some(([dx, dy]) => inWater([x + dx, y + dy]));
+  const limitLines = limits
+    .flatMap((ring) => cut(ring.map(([lo, la]) => p(la, lo)), box))
+    .map((l) => simplify(l, coreTol * 1.5))
+    .flatMap((l) => {
+      const runs = [];
+      let run = [];
+      for (let i = 0; i < l.length; i++) {
+        const pts = [l[i]];
+        if (i + 1 < l.length) {
+          const [ax, ay] = l[i], [bx, by] = l[i + 1], n = Math.ceil(Math.hypot(bx - ax, by - ay) / step);
+          for (let k = 1; k < n; k++) pts.push([ax + ((bx - ax) * k) / n, ay + ((by - ay) * k) / n]);
+        }
+        for (const q of pts) {
+          if (nearWater(q)) { if (run.length > 1) runs.push(run); run = []; }
+          else run.push(q);
+        }
+      }
+      if (run.length > 1) runs.push(run);
+      return runs.map((r) => simplify(r, coreTol * 1.5));
+    })
+    .filter((l) => span(l) > coreTol * 25);
+
+  const out = {
+    deck,
+    // x = (lon - lon0) * kx, y = (lat0 - lat) * ky, in units of 10 m
+    proj: { lat0: clat, lon0: clon, kx: proj.kx, ky: proj.ky },
+    box: box.map(Math.round),
+    core: coreBox.map(Math.round),
+    // coarse to fine; each is drawn inside its box less the next one's (its hole)
+    tiers: outTiers,
+    // the city's limits, a line over every tier
+    limits: pathOf(limitLines, false),
+  };
+  fs.mkdirSync(OUT, { recursive: true });
+  const json = JSON.stringify(out);
+  fs.writeFileSync(path.join(OUT, `${deck}.json`), json + "\n");
+  console.log(`  ${tileCount} tiles, wrote ${(json.length / 1024).toFixed(0)} KB`);
+
+  // pins that look wrong: in the water
+  for (const [c, la, lo] of pins) {
+    const t = inWater(p(la, lo));
+    if (t) console.warn(`  ! ${c} ${details[c].at} is in the water (${t})`);
+  }
+}
+
+const names = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+for (const deck of names.length ? names : Object.keys(CITIES)) {
+  if (!CITIES[deck]) throw new Error(`not a city deck: ${deck}`);
+  await buildCity(deck);
+}

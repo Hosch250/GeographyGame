@@ -1,0 +1,57 @@
+import { memo } from "react";
+import "./pins.css";
+
+/** A destination place on a map, at a point in the map's own units. */
+export type PinSpot = { code: string; name: string; icon: string; x: number; y: number };
+
+/** What the pins show: the viewer's route in gold, the hovered and the open place raised with their name. */
+export type PinState = { route?: ReadonlySet<string>; hover?: string | null; selected?: string | null };
+
+const BODY = "M0 0C-2.6-5.2-9-9.2-9-15.5a9 9 0 1 1 18 0C9-9.2 2.6-5.2 0 0Z";
+
+function Pin({ p, cls, label }: { p: PinSpot; cls: string; label: boolean }) {
+  return (
+    <g className={`pin${cls}`} data-pin={p.code} transform={`translate(${p.x} ${p.y})`}>
+      <g>
+        <path className="pin-body" d={BODY} />
+        <text className="pin-icon" y={-15.5}>
+          {p.icon}
+        </text>
+        {label && (
+          <g className="pin-tag" transform="translate(13 -16)">
+            <rect x={0} y={-11} width={18 + p.name.length * 6.4} height={22} rx={11} />
+            <text x={9} y={0.5}>
+              {p.name}
+            </text>
+          </g>
+        )}
+      </g>
+    </g>
+  );
+}
+
+/**
+ * Teardrop pins with each place's icon, a constant size on screen: the map sets `--inv` to 1 / zoom.
+ * Lower pins are drawn over higher ones, and the route, hovered and open places over the rest.
+ */
+export const PinLayer = memo(function PinLayer({ pins, state }: { pins: PinSpot[]; state: PinState }) {
+  const rank = (c: string) => (c === state.hover || c === state.selected ? 2 : state.route?.has(c) ? 1 : 0);
+  const sorted = [...pins].sort((a, b) => rank(a.code) - rank(b.code) || a.y - b.y);
+  return (
+    <g className="pins">
+      {sorted.map((p) => {
+        const hi = p.code === state.hover, sel = p.code === state.selected;
+        const cls = (state.route?.has(p.code) ? " route" : "") + (hi ? " hover" : "") + (sel ? " sel" : "");
+        return <Pin key={p.code} p={p} cls={cls} label={hi || sel} />;
+      })}
+    </g>
+  );
+});
+
+/** The pin code under a screen point, if any. */
+// eslint-disable-next-line react-refresh/only-export-components
+export function pinAt(root: Element, x: number, y: number): string | null {
+  const el = document.elementFromPoint(x, y);
+  if (!el || !root.contains(el)) return null;
+  return el.closest<SVGElement>("[data-pin]")?.dataset.pin ?? null;
+}

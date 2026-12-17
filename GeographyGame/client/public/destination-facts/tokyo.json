@@ -5,292 +5,524 @@
     "SEN": {
       "name": "Sensō-ji (Asakusa)",
       "icon": "⛩️",
-      "blurb": "Tokyo's oldest temple, founded in 628. Visitors pass through the giant red lantern of Kaminarimon and along Nakamise-dōri's snack stalls to the main hall."
+      "blurb": "Tokyo's oldest temple, founded in 628. Visitors pass through the giant red lantern of Kaminarimon and along Nakamise-dōri's snack stalls to the main hall.",
+      "at": [
+        35.7148,
+        139.7967
+      ]
     },
     "SKY": {
       "name": "Tokyo Skytree",
       "icon": "🗼",
-      "blurb": "At 634 metres, the tallest tower in the world, with two observation decks looking out over the city to Mount Fuji on clear days."
+      "blurb": "At 634 metres, the tallest tower in the world, with two observation decks looking out over the city to Mount Fuji on clear days.",
+      "at": [
+        35.7101,
+        139.8107
+      ]
     },
     "UEP": {
       "name": "Ueno Park",
       "icon": "🌸",
-      "blurb": "Tokyo's first public park, full of museums, temples and a zoo. It is the city's most famous cherry-blossom picnic spot."
+      "blurb": "Tokyo's first public park, full of museums, temples and a zoo. It is the city's most famous cherry-blossom picnic spot.",
+      "at": [
+        35.7156,
+        139.7737
+      ]
     },
     "TNM": {
       "name": "Tokyo National Museum",
       "icon": "🏺",
-      "blurb": "Japan's oldest and largest museum, with samurai armour, swords, kimono and national treasures of Japanese art."
+      "blurb": "Japan's oldest and largest museum, with samurai armour, swords, kimono and national treasures of Japanese art.",
+      "at": [
+        35.7188,
+        139.7765
+      ]
     },
     "YAN": {
       "name": "Yanaka old town",
       "icon": "🐈",
-      "blurb": "A neighbourhood that survived the war and the 1923 earthquake, with old wooden houses, temples, cats and a shopping street called Yanaka Ginza."
+      "blurb": "A neighbourhood that survived the war and the 1923 earthquake, with old wooden houses, temples, cats and a shopping street called Yanaka Ginza.",
+      "at": [
+        35.727,
+        139.766
+      ]
     },
     "AKB": {
       "name": "Akihabara",
       "icon": "🎮",
-      "blurb": "Tokyo's electric town, packed with electronics stores, anime and manga shops, arcades and maid cafés."
+      "blurb": "Tokyo's electric town, packed with electronics stores, anime and manga shops, arcades and maid cafés.",
+      "at": [
+        35.6984,
+        139.7731
+      ]
     },
     "RYO": {
       "name": "Ryōgoku Kokugikan (sumo)",
       "icon": "🤼",
-      "blurb": "Japan's sumo hall, hosting three of the six grand tournaments each year. Sumo stables and chanko-nabe restaurants fill the streets around it."
+      "blurb": "Japan's sumo hall, hosting three of the six grand tournaments each year. Sumo stables and chanko-nabe restaurants fill the streets around it.",
+      "at": [
+        35.697,
+        139.793
+      ]
     },
     "KIY": {
       "name": "Kiyosumi Garden",
       "icon": "🪨",
-      "blurb": "A landscape garden of a pond, islands and stepping stones, once owned by the founder of Mitsubishi."
+      "blurb": "A landscape garden of a pond, islands and stepping stones, once owned by the founder of Mitsubishi.",
+      "at": [
+        35.681,
+        139.798
+      ]
     },
     "DOM": {
       "name": "Tokyo Dome (baseball)",
       "icon": "⚾",
-      "blurb": "Home of the Yomiuri Giants, Japan's most popular baseball team, nicknamed the Big Egg. An amusement park sits next to it."
+      "blurb": "Home of the Yomiuri Giants, Japan's most popular baseball team, nicknamed the Big Egg. An amusement park sits next to it.",
+      "at": [
+        35.7056,
+        139.7519
+      ]
     },
     "RIK": {
       "name": "Rikugien",
       "icon": "🍁",
-      "blurb": "An Edo-period strolling garden recreating 88 scenes from famous poems, beautiful in autumn colours and lit up at night."
+      "blurb": "An Edo-period strolling garden recreating 88 scenes from famous poems, beautiful in autumn colours and lit up at night.",
+      "at": [
+        35.7345,
+        139.748
+      ]
     },
     "IKE": {
       "name": "Ikebukuro & Sunshine City",
       "icon": "🛍️",
-      "blurb": "A busy hub with Sunshine City's mall, aquarium and observatory, plus Otome Road, an anime street aimed at women."
+      "blurb": "A busy hub with Sunshine City's mall, aquarium and observatory, plus Otome Road, an anime street aimed at women.",
+      "at": [
+        35.729,
+        139.7196
+      ]
     },
     "TKS": {
       "name": "Tokyo Station",
       "icon": "🚉",
-      "blurb": "A red-brick station from 1914, restored to its original domes, where the shinkansen lines start. Its underground holds Ramen Street and Character Street."
+      "blurb": "A red-brick station from 1914, restored to its original domes, where the shinkansen lines start. Its underground holds Ramen Street and Character Street.",
+      "at": [
+        35.6812,
+        139.7671
+      ]
     },
     "IPG": {
       "name": "Imperial Palace East Gardens",
       "icon": "🏯",
-      "blurb": "Gardens on the site of Edo Castle's innermost circle, with moats, stone walls and the base of the old keep."
+      "blurb": "Gardens on the site of Edo Castle's innermost circle, with moats, stone walls and the base of the old keep.",
+      "at": [
+        35.685,
+        139.757
+      ]
     },
     "TSU": {
       "name": "Tsukiji Outer Market",
       "icon": "🍣",
-      "blurb": "The market streets that stayed behind when the wholesale fish market moved, full of sushi counters, tamagoyaki and knife shops."
+      "blurb": "The market streets that stayed behind when the wholesale fish market moved, full of sushi counters, tamagoyaki and knife shops.",
+      "at": [
+        35.6654,
+        139.7706
+      ]
     },
     "HAM": {
       "name": "Hamarikyu Gardens",
       "icon": "🍵",
-      "blurb": "A former shogun's duck-hunting garden with a seawater pond and a teahouse on an island, set against skyscrapers."
+      "blurb": "A former shogun's duck-hunting garden with a seawater pond and a teahouse on an island, set against skyscrapers.",
+      "at": [
+        35.66,
+        139.763
+      ]
     },
     "KAB": {
       "name": "Kabuki-za",
       "icon": "🎭",
-      "blurb": "Tokyo's main kabuki theatre, where single-act tickets let visitors sample the stylised drama, costumes and makeup."
+      "blurb": "Tokyo's main kabuki theatre, where single-act tickets let visitors sample the stylised drama, costumes and makeup.",
+      "at": [
+        35.6695,
+        139.768
+      ]
     },
     "ODA": {
       "name": "Odaiba",
       "icon": "🤖",
-      "blurb": "An artificial island in Tokyo Bay with shopping, a life-size Gundam statue, beaches and views of the Rainbow Bridge."
+      "blurb": "An artificial island in Tokyo Bay with shopping, a life-size Gundam statue, beaches and views of the Rainbow Bridge.",
+      "at": [
+        35.63,
+        139.775
+      ]
     },
     "MIR": {
       "name": "Miraikan (science museum)",
       "icon": "🌏",
-      "blurb": "Japan's National Museum of Emerging Science and Innovation, with robots and a giant glowing globe."
+      "blurb": "Japan's National Museum of Emerging Science and Innovation, with robots and a giant glowing globe.",
+      "at": [
+        35.6195,
+        139.7765
+      ]
     },
     "TLP": {
       "name": "teamLab Planets",
       "icon": "💡",
-      "blurb": "An immersive digital art museum where visitors walk barefoot through water and rooms of light and mirrors."
+      "blurb": "An immersive digital art museum where visitors walk barefoot through water and rooms of light and mirrors.",
+      "at": [
+        35.6492,
+        139.7899
+      ]
     },
     "TOY": {
       "name": "Toyosu tuna auction",
       "icon": "🐟",
-      "blurb": "The wholesale fish market that replaced Tsukiji in 2018. Early risers watch the tuna auctions from a viewing gallery."
+      "blurb": "The wholesale fish market that replaced Tsukiji in 2018. Early risers watch the tuna auctions from a viewing gallery.",
+      "at": [
+        35.645,
+        139.784
+      ]
     },
     "ZOJ": {
       "name": "Zōjō-ji",
       "icon": "⛩️",
-      "blurb": "The family temple of the Tokugawa shoguns, with rows of small Jizō statues in red hats and Tokyo Tower rising behind."
+      "blurb": "The family temple of the Tokugawa shoguns, with rows of small Jizō statues in red hats and Tokyo Tower rising behind.",
+      "at": [
+        35.6575,
+        139.7486
+      ]
     },
     "TTW": {
       "name": "Tokyo Tower",
       "icon": "🗼",
-      "blurb": "A red-and-white tower from 1958 inspired by the Eiffel Tower, a symbol of Japan's postwar rebirth."
+      "blurb": "A red-and-white tower from 1958 inspired by the Eiffel Tower, a symbol of Japan's postwar rebirth.",
+      "at": [
+        35.6586,
+        139.7454
+      ]
     },
     "MAM": {
       "name": "Mori Art Museum",
       "icon": "🖼️",
-      "blurb": "A contemporary art museum near the top of Roppongi Hills' tower, with an open-air sky deck."
+      "blurb": "A contemporary art museum near the top of Roppongi Hills' tower, with an open-air sky deck.",
+      "at": [
+        35.6604,
+        139.7292
+      ]
     },
     "NEZ": {
       "name": "Nezu Museum",
       "icon": "🎋",
-      "blurb": "A museum of pre-modern Asian art with a hidden garden of teahouses, stone lanterns and irises."
+      "blurb": "A museum of pre-modern Asian art with a hidden garden of teahouses, stone lanterns and irises.",
+      "at": [
+        35.6623,
+        139.7172
+      ]
     },
     "EBI": {
       "name": "Ebisu & Yebisu Garden Place",
       "icon": "🍺",
-      "blurb": "A neighbourhood named after a beer brand, with Yebisu Garden Place and its beer museum on the old brewery site."
+      "blurb": "A neighbourhood named after a beer brand, with Yebisu Garden Place and its beer museum on the old brewery site.",
+      "at": [
+        35.6422,
+        139.7135
+      ]
     },
     "NAK": {
       "name": "Nakameguro canal",
       "icon": "🌸",
-      "blurb": "A canal lined with cherry trees, cafés and boutiques, magical under lanterns in spring."
+      "blurb": "A canal lined with cherry trees, cafés and boutiques, magical under lanterns in spring.",
+      "at": [
+        35.644,
+        139.699
+      ]
     },
     "SHC": {
       "name": "Shibuya Crossing",
       "icon": "🚦",
-      "blurb": "Said to be the busiest pedestrian crossing in the world, where crowds surge from every side each time the lights change. Hachikō, the loyal dog, has a statue here."
+      "blurb": "Said to be the busiest pedestrian crossing in the world, where crowds surge from every side each time the lights change. Hachikō, the loyal dog, has a statue here.",
+      "at": [
+        35.6595,
+        139.7005
+      ]
     },
     "SSK": {
       "name": "Shibuya Sky",
       "icon": "🏙️",
-      "blurb": "An open-air rooftop observation deck 229 metres above Shibuya Crossing."
+      "blurb": "An open-air rooftop observation deck 229 metres above Shibuya Crossing.",
+      "at": [
+        35.6584,
+        139.7022
+      ]
     },
     "SHI": {
       "name": "Shimokitazawa",
       "icon": "🎸",
-      "blurb": "A bohemian neighbourhood of vintage clothing shops, small theatres, live music venues and cafés."
+      "blurb": "A bohemian neighbourhood of vintage clothing shops, small theatres, live music venues and cafés.",
+      "at": [
+        35.6614,
+        139.668
+      ]
     },
     "HAR": {
       "name": "Harajuku & Takeshita Street",
       "icon": "🍭",
-      "blurb": "The centre of Tokyo's youth fashion, with Takeshita Street's crêpes, rainbow candy floss and quirky shops."
+      "blurb": "The centre of Tokyo's youth fashion, with Takeshita Street's crêpes, rainbow candy floss and quirky shops.",
+      "at": [
+        35.6716,
+        139.7031
+      ]
     },
     "MEI": {
       "name": "Meiji Jingū",
       "icon": "⛩️",
-      "blurb": "A Shinto shrine dedicated to Emperor Meiji, set in a forest of 100,000 trees in the middle of the city."
+      "blurb": "A Shinto shrine dedicated to Emperor Meiji, set in a forest of 100,000 trees in the middle of the city.",
+      "at": [
+        35.6764,
+        139.6993
+      ]
     },
     "YOY": {
       "name": "Yoyogi Park",
       "icon": "🌳",
-      "blurb": "A large park next to Meiji Jingū with buskers, dancers and picnickers, and the site of the 1964 Olympic village."
+      "blurb": "A large park next to Meiji Jingū with buskers, dancers and picnickers, and the site of the 1964 Olympic village.",
+      "at": [
+        35.6717,
+        139.6949
+      ]
     },
     "SJS": {
       "name": "Shinjuku Station",
       "icon": "🚉",
-      "blurb": "The world's busiest railway station, used by over three million people a day, with hundreds of exits."
+      "blurb": "The world's busiest railway station, used by over three million people a day, with hundreds of exits.",
+      "at": [
+        35.6896,
+        139.7006
+      ]
     },
     "GOL": {
       "name": "Golden Gai",
       "icon": "🍶",
-      "blurb": "Six narrow alleys of tiny bars, some with only a handful of seats, a survivor from postwar Tokyo."
+      "blurb": "Six narrow alleys of tiny bars, some with only a handful of seats, a survivor from postwar Tokyo.",
+      "at": [
+        35.6938,
+        139.7046
+      ]
     },
     "OMO": {
       "name": "Omoide Yokochō",
       "icon": "🍢",
-      "blurb": "Memory Lane: a smoky alley of yakitori stalls beside the Shinjuku tracks."
+      "blurb": "Memory Lane: a smoky alley of yakitori stalls beside the Shinjuku tracks.",
+      "at": [
+        35.693,
+        139.6997
+      ]
     },
     "SGY": {
       "name": "Shinjuku Gyoen",
       "icon": "🌸",
-      "blurb": "A huge garden mixing Japanese, English and French styles, one of the best places for cherry blossoms."
+      "blurb": "A huge garden mixing Japanese, English and French styles, one of the best places for cherry blossoms.",
+      "at": [
+        35.6852,
+        139.7101
+      ]
     },
     "GHI": {
       "name": "Ghibli Museum",
       "icon": "🐱",
-      "blurb": "Hayao Miyazaki's whimsical museum of Studio Ghibli animation, with a Catbus to climb on and short films shown only here."
+      "blurb": "Hayao Miyazaki's whimsical museum of Studio Ghibli animation, with a Catbus to climb on and short films shown only here.",
+      "at": [
+        35.6962,
+        139.5704
+      ]
     },
     "GTK": {
       "name": "Gōtoku-ji (the beckoning-cat temple)",
       "icon": "🐈",
-      "blurb": "A temple filled with thousands of white maneki-neko beckoning cats, said to be where the lucky cat legend began."
+      "blurb": "A temple filled with thousands of white maneki-neko beckoning cats, said to be where the lucky cat legend began.",
+      "at": [
+        35.6488,
+        139.6474
+      ]
     },
     "PUR": {
       "name": "Sanrio Puroland",
       "icon": "🎀",
-      "blurb": "An indoor theme park of Hello Kitty and the other Sanrio characters."
+      "blurb": "An indoor theme park of Hello Kitty and the other Sanrio characters.",
+      "at": [
+        35.6245,
+        139.4283
+      ]
     },
     "HND": {
       "name": "Haneda Airport",
       "icon": "✈️",
-      "blurb": "Tokyo's closer airport, by the bay, handling domestic flights and many international ones."
+      "blurb": "Tokyo's closer airport, by the bay, handling domestic flights and many international ones.",
+      "at": [
+        35.5494,
+        139.7798
+      ]
     },
     "NRT": {
       "name": "Narita Airport",
       "icon": "✈️",
-      "blurb": "Tokyo's main international airport, an hour east of the city in Chiba."
+      "blurb": "Tokyo's main international airport, an hour east of the city in Chiba.",
+      "at": [
+        35.772,
+        140.3929
+      ]
     },
     "TDL": {
       "name": "Tokyo Disneyland",
       "icon": "🏰",
-      "blurb": "The first Disney park outside the US, opened in 1983, with Cinderella Castle."
+      "blurb": "The first Disney park outside the US, opened in 1983, with Cinderella Castle.",
+      "at": [
+        35.6329,
+        139.8804
+      ]
     },
     "TDS": {
       "name": "Tokyo DisneySea",
       "icon": "🌋",
-      "blurb": "A nautical Disney park found only in Japan, with themed ports and a smoking volcano."
+      "blurb": "A nautical Disney park found only in Japan, with themed ports and a smoking volcano.",
+      "at": [
+        35.6267,
+        139.8851
+      ]
     },
     "FUJ": {
       "name": "Mount Fuji & Fuji Five Lakes",
       "icon": "🗻",
-      "blurb": "Japan's highest and most sacred mountain, a near-perfect volcanic cone. The Fuji Five Lakes at its base give classic views."
+      "blurb": "Japan's highest and most sacred mountain, a near-perfect volcanic cone. The Fuji Five Lakes at its base give classic views.",
+      "at": [
+        35.5,
+        138.76
+      ]
     },
     "HAK": {
       "name": "Hakone",
       "icon": "♨️",
-      "blurb": "A hot-spring resort with a pirate ship cruise on Lake Ashi, a ropeway over steaming Ōwakudani and views of Fuji."
+      "blurb": "A hot-spring resort with a pirate ship cruise on Lake Ashi, a ropeway over steaming Ōwakudani and views of Fuji.",
+      "at": [
+        35.2324,
+        139.1069
+      ]
     },
     "IZU": {
       "name": "Izu Peninsula",
       "icon": "🏖️",
-      "blurb": "A peninsula of hot springs, beaches and rugged coastline south-west of Tokyo."
+      "blurb": "A peninsula of hot springs, beaches and rugged coastline south-west of Tokyo.",
+      "at": [
+        34.85,
+        138.95
+      ]
     },
     "NIK": {
       "name": "Nikkō",
       "icon": "⛩️",
-      "blurb": "The lavishly decorated shrine of Tokugawa Ieyasu, home of the three wise monkeys, set in mountain forests with waterfalls."
+      "blurb": "The lavishly decorated shrine of Tokugawa Ieyasu, home of the three wise monkeys, set in mountain forests with waterfalls.",
+      "at": [
+        36.758,
+        139.599
+      ]
     },
     "KAR": {
       "name": "Karuizawa",
       "icon": "🌲",
-      "blurb": "A cool mountain resort town of forests, villas and outlet shopping, loved by Tokyo residents in summer."
+      "blurb": "A cool mountain resort town of forests, villas and outlet shopping, loved by Tokyo residents in summer.",
+      "at": [
+        36.348,
+        138.597
+      ]
     },
     "KUS": {
       "name": "Kusatsu Onsen",
       "icon": "♨️",
-      "blurb": "One of Japan's most famous hot-spring towns, whose centre is a steaming field of wooden channels called the yubatake."
+      "blurb": "One of Japan's most famous hot-spring towns, whose centre is a steaming field of wooden channels called the yubatake.",
+      "at": [
+        36.622,
+        138.596
+      ]
     },
     "CHI": {
       "name": "Chichibu",
       "icon": "🏮",
-      "blurb": "A mountain town known for its night festival with lantern-lit floats, and pink moss fields in spring."
+      "blurb": "A mountain town known for its night festival with lantern-lit floats, and pink moss fields in spring.",
+      "at": [
+        35.9917,
+        139.085
+      ]
     },
     "MIT": {
       "name": "Mount Mitake",
       "icon": "🥾",
-      "blurb": "A sacred mountain with a shrine village, mossy forests and waterfalls, reached by cable car."
+      "blurb": "A sacred mountain with a shrine village, mossy forests and waterfalls, reached by cable car.",
+      "at": [
+        35.7807,
+        139.1491
+      ]
     },
     "BOS": {
       "name": "Nokogiriyama (Bōsō Peninsula)",
       "icon": "🗿",
-      "blurb": "A mountain with a giant Buddha carved into its rock and a viewing platform jutting out over a quarry, called the Peek into Hell."
+      "blurb": "A mountain with a giant Buddha carved into its rock and a viewing platform jutting out over a quarry, called the Peek into Hell.",
+      "at": [
+        35.159,
+        139.835
+      ]
     },
     "KYO": {
       "name": "Shinkansen to Kyoto",
       "icon": "🚅",
-      "blurb": "The bullet train reaches Kyoto in just over two hours, putting the old capital within reach of a day trip."
+      "blurb": "The bullet train reaches Kyoto in just over two hours, putting the old capital within reach of a day trip.",
+      "at": [
+        34.9858,
+        135.7588
+      ]
     },
     "YOK": {
       "name": "Yokohama",
       "icon": "⚓",
-      "blurb": "Japan's second city, with a big Chinatown, a waterfront Ferris wheel and the Cup Noodles Museum."
+      "blurb": "Japan's second city, with a big Chinatown, a waterfront Ferris wheel and the Cup Noodles Museum.",
+      "at": [
+        35.4437,
+        139.638
+      ]
     },
     "KAM": {
       "name": "Kamakura (Great Buddha)",
       "icon": "🧘",
-      "blurb": "A seaside town and medieval capital, famous for its bronze Great Buddha sitting outdoors since a tsunami destroyed its hall."
+      "blurb": "A seaside town and medieval capital, famous for its bronze Great Buddha sitting outdoors since a tsunami destroyed its hall.",
+      "at": [
+        35.3167,
+        139.5358
+      ]
     },
     "ENO": {
       "name": "Enoshima",
       "icon": "🏝️",
-      "blurb": "A small island linked by bridge to the shore, with shrines, caves, a lighthouse and views of Fuji."
+      "blurb": "A small island linked by bridge to the shore, with shrines, caves, a lighthouse and views of Fuji.",
+      "at": [
+        35.2992,
+        139.48
+      ]
     },
     "KWG": {
       "name": "Kawagoe (\"Little Edo\")",
       "icon": "🏚️",
-      "blurb": "A town of black-plastered Edo-period warehouses, a bell tower and a candy alley."
+      "blurb": "A town of black-plastered Edo-period warehouses, a bell tower and a candy alley.",
+      "at": [
+        35.925,
+        139.4856
+      ]
     },
     "TAK": {
       "name": "Mount Takao",
       "icon": "🥾",
-      "blurb": "A popular hiking mountain an hour from Shinjuku, with a temple, cable car and views to Fuji."
+      "blurb": "A popular hiking mountain an hour from Shinjuku, with a temple, cable car and views to Fuji.",
+      "at": [
+        35.6251,
+        139.2436
+      ]
     },
     "$YL": {
       "name": "Yamanote Line loop",

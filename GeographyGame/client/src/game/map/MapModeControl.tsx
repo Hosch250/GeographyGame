@@ -3,6 +3,7 @@ import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, MONTHS, MONTHS_SHORT, RAIN_S
 import { FILL_MODES } from "../../atlas/fillModes";
 import type { FillMode } from "../../atlas/MapView";
 import { patternMarkup, THEME_KEYS, themeOf } from "../../atlas/themes";
+import { destinationFor } from "../../HomePage/destinations";
 import { useGame } from "../hooks/GameSessionContext";
 import { modesFor, shownMode, useMapMode } from "../hooks/useMapMode";
 
@@ -101,9 +102,14 @@ function Key({ mode, month, setMonth }: { mode: FillMode; month: number; setMont
   }
 }
 
-/** The Map button: picks how the game map fills places, and shows the key for the pick. */
+/**
+ * The Map button: picks how the game map fills places, and shows the key for the pick. Every mode fills the world
+ * map, which a city game doesn't show (it has its own street map), so a city game has no button.
+ */
 export function MapModeControl() {
-  const destination = !!useGame().destination;
+  const game = useGame();
+  const destination = !!game.destination;
+  const city = destinationFor(game.tileSet)?.kind === "City";
   const { mode: saved, month, setMode, setMonth } = useMapMode();
   const [open, setOpen] = useState(false);
   const mode = shownMode(saved, destination);
@@ -127,6 +133,7 @@ export function MapModeControl() {
     };
   }, [open]);
   const label = FILL_MODES.find((m) => m.k === mode)?.label ?? "Map";
+  if (city) return null;
 
   return (
     <div className={`mm ${open ? "open" : ""}`} ref={rootRef}>

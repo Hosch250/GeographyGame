@@ -1,0 +1,33 @@
+/* City destination maps (CityMap.tsx): OpenStreetMap shapes on the atlas's night-blue palette. */
+.city-map .city-svg { background: #0b1626; }
+.city-svg .cm-land { fill: #1d2e45; }
+.city-svg .cm-urban { fill: #26384f; }
+.city-svg .cm-reserve { fill: rgba(86, 140, 96, .12); }
+.city-svg .cm-park { fill: #25463b; }
+/* tiles overlap a little at their edges, so water is filled non-zero to keep the overlaps solid */
+.city-svg .cm-water { fill: #0f2a47; }
+.city-svg path { vector-effect: non-scaling-stroke; }
+.city-svg .cm-river, .city-svg .cm-rail, .city-svg .cm-rail-ties, .city-svg .cm-road { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.city-svg .cm-river { stroke: #2f6ea8; stroke-width: 1.3px; opacity: .75; }
+/* only the rail that links the deck's places, so it can stand out a little */
+.city-svg .cm-rail { stroke: #94a0b6; stroke-width: 1.2px; opacity: .9; }
+/* cross-ties only close up: a city's whole rail network with ties is a blur */
+.city-svg .cm-rail-ties { stroke: #7f8ba0; stroke-width: 4px; stroke-dasharray: 1 5; stroke-linecap: butt; opacity: .6; display: none; }
+.city-svg[data-zoom="near"] .cm-rail-ties { display: inline; }
+.city-svg .cm-road.motorway { stroke: #e9bd6a; stroke-width: 2.2px; }
+.city-svg .cm-road.trunk { stroke: #c9a66b; stroke-width: 1.6px; }
+.city-svg .cm-road.primary { stroke: rgba(214, 196, 160, .6); stroke-width: 1.1px; }
+.city-svg[data-zoom="near"] .cm-road.motorway { stroke-width: 3.4px; }
+.city-svg[data-zoom="near"] .cm-road.trunk { stroke-width: 2.6px; }
+.city-svg[data-zoom="near"] .cm-road.primary { stroke-width: 1.8px; }
+.city-svg[data-zoom="near"] .cm-river { stroke-width: 2.4px; }
+.city-svg[data-zoom="far"] .cm-road.primary, .city-svg[data-zoom="far"] .cm-river { display: none; }
+.city-svg[data-zoom="far"] .cm-road.trunk { stroke-width: 1.1px; }
+.city-svg[data-zoom="far"] .cm-road.motorway { stroke-width: 1.5px; }
+.city-svg.panning .cm-rail-ties { display: none; }
+/* the city's limits: a faint dashed line over the map, under the pins */
+.city-svg .cm-limits { fill: none; stroke: rgba(214, 228, 250, .5); stroke-width: 1.2px; stroke-dasharray: 5 4; stroke-linejoin: round; pointer-events: none; }
+.city-svg[data-zoom="far"] .cm-limits { stroke-width: 1px; stroke-dasharray: 4 3; }
+.city-map-credit { position: absolute; right: 6px; bottom: 4px; font-size: 10px; z-index: 1; }
+.city-map-credit a { color: rgba(200, 214, 232, .55); text-decoration: none; }
+.city-map-credit a:hover { color: #e3eefb; }

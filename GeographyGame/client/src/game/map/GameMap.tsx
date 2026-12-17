@@ -7,14 +7,30 @@ import "../../atlas/atlas.css";
 import { usePlaceParam } from "../../details";
 import { useGame } from "../hooks/GameSessionContext";
 import { useHoverIsoState } from "../hooks/useHoverIso";
+import { boxOf, projLL, type Pt } from "../../atlas/geo";
+import type { PinSpot, PinState } from "../../atlas/Pins";
+import { CityMap } from "./CityMap";
+import { useDestinationPins } from "./useDestinationPins";
+
+/** The points without far-off outliers (the Canary Islands, seen from Madrid), for framing: they're a pan away. */
+function mainCluster(pts: Pt[]): Pt[] {
+  const mid = (vs: number[]) => [...vs].sort((a, b) => a - b)[Math.floor(vs.length / 2)];
+  const cx = mid(pts.map((p) => p[0])), cy = mid(pts.map((p) => p[1]));
+  const d = pts.map(([x, y]) => Math.hypot(x - cx, y - cy));
+  const reach = 3 * Math.max(mid(d), 1);
+  const near = pts.filter((_, i) => d[i] <= reach);
+  return near.length ? near : pts;
+}
 
 /**
  * The atlas map behind the game panels, in place of the old placeholder. It shows the game's deck; the viewer's route
  * places get gold rings; hovering a tile lights up its country (and hovering a country lights up its tiles); clicking
  * a place opens the same details sheet as the tile ⓘ, through ?place=.
  * Without a tile set (the game is still loading) it shows the whole world.
- * A destination game (`country`) frames and lights up the destination's country instead: its tile codes are not
- * country codes, so tiles and the map don't highlight each other.
+ * A destination game (`country`) shows a pin for each place in the deck instead; hovering a pin lights up its tiles
+ * and the other way round, and clicking one opens its details. A country deck frames the pins on the atlas with the
+ * country lit up; a city deck has its own street map (CityMap). Destination codes can match country codes ("CAN" is
+ * Canberra in Sydney), so they never light up a country.
  */
 export function GameMap({ tileSet, route, country }: { tileSet?: number; route?: string[]; country?: string }) {
   const { atlas } = useAtlas();
@@ -24,12 +40,17 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   const mapRef = useRef<MapHandle>(null);
   const { mode: savedMode, month } = useMapMode();
   const mode = shownMode(savedMode, !!country);
+  const { destination, pins } = useDestinationPins(country ? tileSet : undefined);
+  const spots = useMemo<PinSpot[] | undefined>(
+    () => pins?.map((p) => { const [x, y] = projLL([p.lon, p.lat]); return { code: p.code, name: p.name, icon: p.icon, x, y }; }),
+    [pins],
+  );
 
   useEffect(() => {
-    if (atlas && country) {
-      mapRef.current?.showPlace(country);
-    }
-  }, [atlas, country]);
+    if (!atlas || !country || destination?.kind === "City") return;
+    if (spots?.length) mapRef.current?.flyTo(boxOf(mainCluster(spots.map((p) => [p.x, p.y])), 6), { maxK: 12 });
+    else mapRef.current?.showPlace(country);
+  }, [atlas, country, destination, spots]);
 
   const deck = atlas && tileSet != null ? deckForTileSet(atlas, tileSet) : null;
   const ext: Target | null = hoverIso && atlas && (hoverIso.startsWith("$") ? deck?.tile[hoverIso] : atlas.places[hoverIso])
@@ -38,6 +59,24 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   // a destination place's code can match a country's ("CAN" is Canberra in Sydney), so it never selects on the map
   const selected: Target | null = place && atlas && !country ? (place.startsWith("$") ? (deck?.tile[place] ? { t: "link", d: deck.id, c: place } : null) : atlas.places[place] ? { t: "place", c: place } : null) : null;
   const rings = useMemo(() => route?.filter((c) => !c.startsWith("$")), [route]);
+  const pinState = useMemo<PinState>(
+    () => ({ route: new Set(rings), hover: hoverIso, selected: country ? place : null }),
+    [rings, hoverIso, country, place],
+  );
+  // a pin hover sets the shared hover only when it changes, so moving over the map doesn't clear a tile's
+  const lastPin = useRef<string | null>(null);
+  const onPin = useCallback(
+    (code: string | null, select: boolean) => {
+      if (select) {
+        if (code) setPlace(code);
+        return;
+      }
+      if (code === lastPin.current) return;
+      lastPin.current = code;
+      setHoverIso(code);
+    },
+    [setPlace, setHoverIso],
+  );
 
   const onHover = useCallback(
     (t: Target | null) => {
@@ -60,6 +99,9 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
     [atlas, deck, setPlace],
   );
 
+  if (destination?.kind === "City") {
+    return <CityMap className="game-map" deck={destination.id} pins={pins} pinState={pinState} onPin={onPin} />;
+  }
   if (!atlas) {
     return <div className="game-map-msg" aria-hidden="true" />;
   }
@@ -75,6 +117,9 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
         hover={hover}
         selected={atlas.places[country] ? { t: "place", c: country } : null}
         placeMaxK={6}
+        pins={spots}
+        pinState={pinState}
+        onPin={onPin}
         onHover={onHover}
         onLeave={onLeave}
       />
@@ -103,7 +148,7 @@ export function GameBackdrop() {
   const game = useGame();
   const route = useMemo(() => (game.me?.tileSet ?? []).flatMap((t) => (t ? [t.iso] : [])), [game.me]);
   if (game.destination) {
-    return <GameMap tileSet={game.tileSet} country={game.destination.country} />;
+    return <GameMap tileSet={game.tileSet} route={route} country={game.destination.country} />;
   }
   return <GameMap tileSet={game.tileSet} route={route} />;
 }

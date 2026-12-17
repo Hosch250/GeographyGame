@@ -5,282 +5,506 @@
     "HAN": {
       "name": "Noi Bai Airport",
       "icon": "✈️",
-      "blurb": "Hanoi's international airport, north of the city across the Red River."
+      "blurb": "Hanoi's international airport, north of the city across the Red River.",
+      "at": [
+        21.2212,
+        105.8072
+      ]
     },
     "OQT": {
       "name": "Old Quarter street food",
       "icon": "🍜",
-      "blurb": "Hanoi's tangle of streets each once named for a single trade, now a feast of phở, bún chả and egg coffee on plastic stools."
+      "blurb": "Hanoi's tangle of streets each once named for a single trade, now a feast of phở, bún chả and egg coffee on plastic stools.",
+      "at": [
+        21.035,
+        105.85
+      ]
     },
     "HKL": {
       "name": "Hoan Kiem Lake & Ngoc Son Temple",
       "icon": "🐢",
-      "blurb": "A lake in central Hanoi where legend says a golden turtle took back a magic sword. A red bridge leads to Ngọc Sơn Temple."
+      "blurb": "A lake in central Hanoi where legend says a golden turtle took back a magic sword. A red bridge leads to Ngọc Sơn Temple.",
+      "at": [
+        21.0285,
+        105.8522
+      ]
     },
     "WAT": {
       "name": "Thang Long water puppets",
       "icon": "🎎",
-      "blurb": "Water puppetry, a tradition born in flooded rice paddies, with wooden puppets dancing on a pool to live music."
+      "blurb": "Water puppetry, a tradition born in flooded rice paddies, with wooden puppets dancing on a pool to live music.",
+      "at": [
+        21.0317,
+        105.8534
+      ]
     },
     "TRS": {
       "name": "Train Street",
       "icon": "🚂",
-      "blurb": "A narrow street where trains pass inches from the doors of homes and cafés."
+      "blurb": "A narrow street where trains pass inches from the doors of homes and cafés.",
+      "at": [
+        21.03,
+        105.8458
+      ]
     },
     "MAU": {
       "name": "Ho Chi Minh Mausoleum",
       "icon": "🏛️",
-      "blurb": "A granite mausoleum where Ho Chi Minh's embalmed body lies, beside his stilt house and the One Pillar Pagoda."
+      "blurb": "A granite mausoleum where Ho Chi Minh's embalmed body lies, beside his stilt house and the One Pillar Pagoda.",
+      "at": [
+        21.0368,
+        105.8346
+      ]
     },
     "LIT": {
       "name": "Temple of Literature",
       "icon": "🎓",
-      "blurb": "Vietnam's first university, founded in 1070 and dedicated to Confucius, with courtyards and stone steles on turtles."
+      "blurb": "Vietnam's first university, founded in 1070 and dedicated to Confucius, with courtyards and stone steles on turtles.",
+      "at": [
+        21.0293,
+        105.8355
+      ]
     },
     "HOA": {
       "name": "Hoa Lo Prison",
       "icon": "⛓️",
-      "blurb": "A prison built by the French for Vietnamese revolutionaries, later nicknamed the Hanoi Hilton by American POWs."
+      "blurb": "A prison built by the French for Vietnamese revolutionaries, later nicknamed the Hanoi Hilton by American POWs.",
+      "at": [
+        21.0253,
+        105.8466
+      ]
     },
     "WLK": {
       "name": "West Lake (Tây Hồ)",
       "icon": "🌅",
-      "blurb": "Hanoi's largest lake, with the Trấn Quốc Pagoda, cafés and sunset views."
+      "blurb": "Hanoi's largest lake, with the Trấn Quốc Pagoda, cafés and sunset views.",
+      "at": [
+        21.058,
+        105.819
+      ]
     },
     "ETH": {
       "name": "Vietnam Museum of Ethnology",
       "icon": "🏠",
-      "blurb": "A museum of Vietnam's 54 ethnic groups, with traditional houses rebuilt in its garden."
+      "blurb": "A museum of Vietnam's 54 ethnic groups, with traditional houses rebuilt in its garden.",
+      "at": [
+        21.0405,
+        105.7985
+      ]
     },
     "HLB": {
       "name": "Ha Long Bay cruise",
       "icon": "🛳️",
-      "blurb": "Thousands of limestone islands rising from emerald water, a UNESCO site explored on overnight junk cruises."
+      "blurb": "Thousands of limestone islands rising from emerald water, a UNESCO site explored on overnight junk cruises.",
+      "at": [
+        20.91,
+        107.184
+      ]
     },
     "LAN": {
       "name": "Lan Ha Bay & Cat Ba",
       "icon": "🛶",
-      "blurb": "A quieter neighbour of Ha Long, with kayaking among karsts, floating villages and Cát Bà island's national park."
+      "blurb": "A quieter neighbour of Ha Long, with kayaking among karsts, floating villages and Cát Bà island's national park.",
+      "at": [
+        20.76,
+        107.05
+      ]
     },
     "TAM": {
       "name": "Tam Cốc by rowboat",
       "icon": "🚣",
-      "blurb": "Rowers who paddle with their feet carry visitors through rice fields and caves beneath karst peaks."
+      "blurb": "Rowers who paddle with their feet carry visitors through rice fields and caves beneath karst peaks.",
+      "at": [
+        20.215,
+        105.937
+      ]
     },
     "TRA": {
       "name": "Tràng An",
       "icon": "🛶",
-      "blurb": "A UNESCO landscape of rivers, caves and temples among limestone towers, explored by boat."
+      "blurb": "A UNESCO landscape of rivers, caves and temples among limestone towers, explored by boat.",
+      "at": [
+        20.255,
+        105.915
+      ]
     },
     "HMU": {
       "name": "Hang Múa viewpoint at sunset",
       "icon": "🐉",
-      "blurb": "A climb of 500 steps to a stone dragon on a peak overlooking the rice fields of Ninh Bình."
+      "blurb": "A climb of 500 steps to a stone dragon on a peak overlooking the rice fields of Ninh Bình.",
+      "at": [
+        20.227,
+        105.932
+      ]
     },
     "PER": {
       "name": "Perfume Pagoda",
       "icon": "🛕",
-      "blurb": "A complex of temples and pagodas in limestone mountains, reached by boat and cable car."
+      "blurb": "A complex of temples and pagodas in limestone mountains, reached by boat and cable car.",
+      "at": [
+        20.617,
+        105.748
+      ]
     },
     "SAP": {
       "name": "Sapa rice terraces trek",
       "icon": "🌾",
-      "blurb": "Treks through rice terraces carved into hillsides, past villages of the Hmong and Dao peoples."
+      "blurb": "Treks through rice terraces carved into hillsides, past villages of the Hmong and Dao peoples.",
+      "at": [
+        22.336,
+        103.844
+      ]
     },
     "FAN": {
       "name": "Fansipan cable car",
       "icon": "🚡",
-      "blurb": "A cable car to the summit of Indochina's highest peak, 3,143 metres high."
+      "blurb": "A cable car to the summit of Indochina's highest peak, 3,143 metres high.",
+      "at": [
+        22.303,
+        103.775
+      ]
     },
     "HAG": {
       "name": "Hà Giang loop",
       "icon": "🏍️",
-      "blurb": "A motorbike loop through Vietnam's far north, past mountain passes and the Mã Pí Lèng gorge."
+      "blurb": "A motorbike loop through Vietnam's far north, past mountain passes and the Mã Pí Lèng gorge.",
+      "at": [
+        22.823,
+        104.983
+      ]
     },
     "BGI": {
       "name": "Bản Giốc waterfall",
       "icon": "💦",
-      "blurb": "A wide waterfall on the border with China, crossed by bamboo rafts."
+      "blurb": "A wide waterfall on the border with China, crossed by bamboo rafts.",
+      "at": [
+        22.855,
+        106.724
+      ]
     },
     "HUE": {
       "name": "Hue Imperial City",
       "icon": "🏯",
-      "blurb": "The walled citadel of the Nguyễn emperors, Vietnam's last dynasty, with the Forbidden Purple City at its heart."
+      "blurb": "The walled citadel of the Nguyễn emperors, Vietnam's last dynasty, with the Forbidden Purple City at its heart.",
+      "at": [
+        16.469,
+        107.578
+      ]
     },
     "TOM": {
       "name": "Royal tombs of Hue",
       "icon": "⚰️",
-      "blurb": "The grand tombs of the Nguyễn emperors along the Perfume River, with pavilions, lakes and stone mandarins."
+      "blurb": "The grand tombs of the Nguyễn emperors along the Perfume River, with pavilions, lakes and stone mandarins.",
+      "at": [
+        16.4,
+        107.59
+      ]
     },
     "THI": {
       "name": "Thiên Mụ Pagoda",
       "icon": "🛕",
-      "blurb": "A seven-storey pagoda on a hill over the Perfume River, Hue's unofficial symbol."
+      "blurb": "A seven-storey pagoda on a hill over the Perfume River, Hue's unofficial symbol.",
+      "at": [
+        16.453,
+        107.545
+      ]
     },
     "DMZ": {
       "name": "DMZ & Vịnh Mốc tunnels",
       "icon": "🪖",
-      "blurb": "The former line dividing North and South Vietnam. At Vịnh Mốc, villagers lived in tunnels to escape bombing."
+      "blurb": "The former line dividing North and South Vietnam. At Vịnh Mốc, villagers lived in tunnels to escape bombing.",
+      "at": [
+        17.064,
+        107.11
+      ]
     },
     "PNG": {
       "name": "Phong Nha cave",
       "icon": "🕳️",
-      "blurb": "A national park of vast caves, including Sơn Đoòng, the world's largest. Boats row into Phong Nha cave along an underground river."
+      "blurb": "A national park of vast caves, including Sơn Đoòng, the world's largest. Boats row into Phong Nha cave along an underground river.",
+      "at": [
+        17.59,
+        106.284
+      ]
     },
     "PAR": {
       "name": "Paradise Cave",
       "icon": "💎",
-      "blurb": "A dry cave of stalactites, explored by a wooden walkway for over a kilometre."
+      "blurb": "A dry cave of stalactites, explored by a wooden walkway for over a kilometre.",
+      "at": [
+        17.527,
+        106.229
+      ]
     },
     "HVP": {
       "name": "Hai Van Pass motorbike ride",
       "icon": "🏍️",
-      "blurb": "A winding coastal mountain pass between Huế and Đà Nẵng, made famous by Top Gear."
+      "blurb": "A winding coastal mountain pass between Huế and Đà Nẵng, made famous by Top Gear.",
+      "at": [
+        16.196,
+        108.131
+      ]
     },
     "DAD": {
       "name": "Da Nang Airport",
       "icon": "✈️",
-      "blurb": "Da Nang's airport, the gateway to Hoi An and central Vietnam."
+      "blurb": "Da Nang's airport, the gateway to Hoi An and central Vietnam.",
+      "at": [
+        16.0544,
+        108.2022
+      ]
     },
     "MYK": {
       "name": "My Khe Beach",
       "icon": "🏖️",
-      "blurb": "A long sandy city beach in Da Nang, used by US troops during the war as a rest spot."
+      "blurb": "A long sandy city beach in Da Nang, used by US troops during the war as a rest spot.",
+      "at": [
+        16.06,
+        108.247
+      ]
     },
     "DRG": {
       "name": "Dragon Bridge fire show",
       "icon": "🐉",
-      "blurb": "A bridge shaped like a dragon that breathes fire and water on weekend nights."
+      "blurb": "A bridge shaped like a dragon that breathes fire and water on weekend nights.",
+      "at": [
+        16.0611,
+        108.227
+      ]
     },
     "MAR": {
       "name": "Marble Mountains",
       "icon": "⛰️",
-      "blurb": "Five marble and limestone hills named after the five elements, with caves and pagodas."
+      "blurb": "Five marble and limestone hills named after the five elements, with caves and pagodas.",
+      "at": [
+        16.003,
+        108.264
+      ]
     },
     "BAN": {
       "name": "Ba Na Hills & Golden Bridge",
       "icon": "🤲",
-      "blurb": "A hilltop resort reached by cable car, with the Golden Bridge held up by giant stone hands."
+      "blurb": "A hilltop resort reached by cable car, with the Golden Bridge held up by giant stone hands.",
+      "at": [
+        15.995,
+        107.996
+      ]
     },
     "HOI": {
       "name": "Hoi An Ancient Town",
       "icon": "🏮",
-      "blurb": "A preserved trading port with Japanese, Chinese and French buildings, a UNESCO site."
+      "blurb": "A preserved trading port with Japanese, Chinese and French buildings, a UNESCO site.",
+      "at": [
+        15.877,
+        108.328
+      ]
     },
     "LTN": {
       "name": "Hoi An lantern night market",
       "icon": "🏮",
-      "blurb": "Lanterns light up Hoi An at night, as boats float candles on the river."
+      "blurb": "Lanterns light up Hoi An at night, as boats float candles on the river.",
+      "at": [
+        15.8755,
+        108.3262
+      ]
     },
     "TAI": {
       "name": "Hoi An tailors",
       "icon": "🧵",
-      "blurb": "Hoi An's tailors can make made-to-measure suits and dresses within a day."
+      "blurb": "Hoi An's tailors can make made-to-measure suits and dresses within a day.",
+      "at": [
+        15.879,
+        108.331
+      ]
     },
     "CAM": {
       "name": "Cẩm Thanh basket boats",
       "icon": "🥣",
-      "blurb": "Round bamboo basket boats spin through a flooded water-coconut forest."
+      "blurb": "Round bamboo basket boats spin through a flooded water-coconut forest.",
+      "at": [
+        15.877,
+        108.37
+      ]
     },
     "ANB": {
       "name": "An Bang beach",
       "icon": "🏖️",
-      "blurb": "A relaxed beach near Hoi An with cafés and bars."
+      "blurb": "A relaxed beach near Hoi An with cafés and bars.",
+      "at": [
+        15.912,
+        108.341
+      ]
     },
     "MYS": {
       "name": "My Son sanctuary",
       "icon": "🛕",
-      "blurb": "Ruined Hindu temples of the Champa kingdom in a jungle valley, a UNESCO site."
+      "blurb": "Ruined Hindu temples of the Champa kingdom in a jungle valley, a UNESCO site.",
+      "at": [
+        15.764,
+        108.124
+      ]
     },
     "CHM": {
       "name": "Cham Islands snorkelling",
       "icon": "🐠",
-      "blurb": "Islands off Hoi An with coral reefs for snorkelling."
+      "blurb": "Islands off Hoi An with coral reefs for snorkelling.",
+      "at": [
+        15.95,
+        108.517
+      ]
     },
     "NHA": {
       "name": "Nha Trang beaches & islands",
       "icon": "🏝️",
-      "blurb": "A beach city with islands, diving and Po Nagar's Cham towers."
+      "blurb": "A beach city with islands, diving and Po Nagar's Cham towers.",
+      "at": [
+        12.2388,
+        109.1967
+      ]
     },
     "DLI": {
       "name": "Da Lat",
       "icon": "🌲",
-      "blurb": "A cool highland town of pine forests, French villas, flowers and coffee."
+      "blurb": "A cool highland town of pine forests, French villas, flowers and coffee.",
+      "at": [
+        11.9404,
+        108.4583
+      ]
     },
     "MNE": {
       "name": "Mui Ne sand dunes",
       "icon": "🏜️",
-      "blurb": "Red and white sand dunes by the sea, a kitesurfing capital."
+      "blurb": "Red and white sand dunes by the sea, a kitesurfing capital.",
+      "at": [
+        10.95,
+        108.29
+      ]
     },
     "SGN": {
       "name": "Tan Son Nhat Airport",
       "icon": "✈️",
-      "blurb": "Ho Chi Minh City's airport, Vietnam's busiest."
+      "blurb": "Ho Chi Minh City's airport, Vietnam's busiest.",
+      "at": [
+        10.8188,
+        106.652
+      ]
     },
     "BTM": {
       "name": "Ben Thanh Market",
       "icon": "🛍️",
-      "blurb": "Saigon's landmark market with a clock tower, selling food, souvenirs and fabrics."
+      "blurb": "Saigon's landmark market with a clock tower, selling food, souvenirs and fabrics.",
+      "at": [
+        10.7725,
+        106.698
+      ]
     },
     "WRM": {
       "name": "War Remnants Museum",
       "icon": "🪖",
-      "blurb": "A museum of the Vietnam War, with tanks, aircraft and photographs of its devastation."
+      "blurb": "A museum of the Vietnam War, with tanks, aircraft and photographs of its devastation.",
+      "at": [
+        10.7795,
+        106.6922
+      ]
     },
     "IPL": {
       "name": "Independence Palace",
       "icon": "🏛️",
-      "blurb": "The South Vietnamese presidential palace, where a tank crashed through the gates in 1975 to end the war."
+      "blurb": "The South Vietnamese presidential palace, where a tank crashed through the gates in 1975 to end the war.",
+      "at": [
+        10.777,
+        106.6953
+      ]
     },
     "NDC": {
       "name": "Notre-Dame Cathedral & Central Post Office",
       "icon": "⛪",
-      "blurb": "A cathedral built of red bricks shipped from France, beside a grand French colonial post office watched over by a portrait of Ho Chi Minh."
+      "blurb": "A cathedral built of red bricks shipped from France, beside a grand French colonial post office watched over by a portrait of Ho Chi Minh.",
+      "at": [
+        10.7798,
+        106.699
+      ]
     },
     "BVI": {
       "name": "Bui Vien walking street",
       "icon": "🍻",
-      "blurb": "Saigon's backpacker street of bars, street food and neon."
+      "blurb": "Saigon's backpacker street of bars, street food and neon.",
+      "at": [
+        10.7672,
+        106.6936
+      ]
     },
     "CHO": {
       "name": "Cholon (Chinatown) & Thien Hau Temple",
       "icon": "🏮",
-      "blurb": "Saigon's Chinatown, with markets and the incense-filled Thiên Hậu Temple."
+      "blurb": "Saigon's Chinatown, with markets and the incense-filled Thiên Hậu Temple.",
+      "at": [
+        10.753,
+        106.661
+      ]
     },
     "CUC": {
       "name": "Cu Chi tunnels",
       "icon": "🕳️",
-      "blurb": "Tunnels dug by the Viet Cong, where visitors crawl through narrow passages."
+      "blurb": "Tunnels dug by the Viet Cong, where visitors crawl through narrow passages.",
+      "at": [
+        11.143,
+        106.462
+      ]
     },
     "CAO": {
       "name": "Cao Dai Holy See (Tây Ninh)",
       "icon": "👁️",
-      "blurb": "The colourful temple of the Cao Đài religion, with the divine eye watching over its noon service."
+      "blurb": "The colourful temple of the Cao Đài religion, with the divine eye watching over its noon service.",
+      "at": [
+        11.3,
+        106.13
+      ]
     },
     "MEK": {
       "name": "Mekong Delta (Ben Tre)",
       "icon": "🛶",
-      "blurb": "Canals, coconut groves and orchards in the Mekong Delta, explored by small boats."
+      "blurb": "Canals, coconut groves and orchards in the Mekong Delta, explored by small boats.",
+      "at": [
+        10.241,
+        106.375
+      ]
     },
     "CAI": {
       "name": "Cái Răng floating market (Cần Thơ)",
       "icon": "🍉",
-      "blurb": "The Mekong Delta's largest floating market, where boats sell produce at dawn."
+      "blurb": "The Mekong Delta's largest floating market, where boats sell produce at dawn.",
+      "at": [
+        10.004,
+        105.745
+      ]
     },
     "CHD": {
       "name": "Châu Đốc & Tra Su forest",
       "icon": "🌿",
-      "blurb": "A town near Cambodia, with Tra Su's flooded forest explored by rowing boat."
+      "blurb": "A town near Cambodia, with Tra Su's flooded forest explored by rowing boat.",
+      "at": [
+        10.697,
+        105.121
+      ]
     },
     "PQC": {
       "name": "Phu Quoc island",
       "icon": "🏝️",
-      "blurb": "An island of beaches and fish-sauce factories, with the world's longest sea-crossing cable car."
+      "blurb": "An island of beaches and fish-sauce factories, with the world's longest sea-crossing cable car.",
+      "at": [
+        10.229,
+        103.964
+      ]
     },
     "CON": {
       "name": "Côn Đảo islands",
       "icon": "🐢",
-      "blurb": "Remote islands with a grim prison history, now protected for turtles and dugongs."
+      "blurb": "Remote islands with a grim prison history, now protected for turtles and dugongs.",
+      "at": [
+        8.683,
+        106.608
+      ]
     },
     "$RE": {
       "name": "Reunification Express",
