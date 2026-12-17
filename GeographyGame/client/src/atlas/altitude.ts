@@ -1,12 +1,18 @@
-import { PLACE_HEIGHTS } from "./altitudePlaces";
+import { ALT_TILES, PLACE_HEIGHTS } from "./altitudePlaces";
 import { scale, type Stop } from "./climate";
 
 /**
- * The Altitude fill: the land coloured by height and shaded by its slopes, from public/atlas/altitude.png, which
+ * The Altitude fill: the land coloured by height and shaded by its slopes, from public/atlas/altitude/, which
  * tools/atlas-map/build-altitude.mjs bakes in the atlas's projection (transparent over the sea), so it lies exactly
- * under the place outlines. Places too small to show it, drawn as dots, take the colour of their typical height.
+ * under the place outlines: a small overview of the world (ALT_OVERVIEW), and the full detail in tiles (ALT_TILES)
+ * for a zoomed-in map, where only a few are on screen. Places too small to show it, drawn as dots, take the colour
+ * of their typical height.
  */
-export const ALT_IMAGE = "/atlas/altitude.png";
+export const ALT_DIR = "/atlas/altitude/";
+export const ALT_OVERVIEW = `${ALT_DIR}lo.png`;
+export { ALT_TILES };
+/** The zoom from which the map shows the detail tiles instead of the overview. */
+export const ALT_DETAIL_K = 1;
 
 /** Height in metres to colour: keep in step with STOPS in tools/atlas-map/build-altitude.mjs. */
 export const ALT_STOPS: Stop[] = [

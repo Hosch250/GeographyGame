@@ -2,7 +2,7 @@ import { memo, useEffect, useId, useImperativeHandle, useLayoutEffect, useMemo, 
 import { deckBox, placeBox, type Atlas, type Deck } from "./data";
 import { arcPath, boxOf, smoothPath, unwrapAround, W, type Box, type Pt } from "./geo";
 import type { Target } from "./target";
-import { ALT_IMAGE, altColor, placeHeight } from "./altitude";
+import { ALT_DETAIL_K, ALT_DIR, ALT_OVERVIEW, ALT_TILES, altColor, placeHeight } from "./altitude";
 import { HOLIDAY_OFF, isFlatMode, HOLIDAY_ON, holidaysIn, NO_DATA, rainColor, tempColor, yearRain, ZONES } from "./climate";
 import { patternMarkup, themeOf } from "./themes";
 import { pinAt, PinLayer, type PinSpot, type PinState } from "./Pins";
@@ -102,6 +102,18 @@ const Graticule = memo(function Graticule({ H }: { H: number }) {
   let d = "";
   for (let lon = -180; lon <= 180; lon += 30) d += `M${((lon + 180) / 360) * W} 0V${H}`;
   return <path className="graticule" d={d} />;
+});
+
+/** The Altitude picture under the land: the world overview, and the detail tiles the camera shows once zoomed in. */
+const AltLayer = memo(function AltLayer({ H }: { H: number }) {
+  return (
+    <g className="alt-img">
+      <image href={ALT_OVERVIEW} x={0} y={0} width={W} height={H} preserveAspectRatio="none" />
+      {ALT_TILES.map(([f, x, y, w, h]) => (
+        <image key={f} className="alt-hi" href={ALT_DIR + f} x={x} y={y} width={w} height={h} preserveAspectRatio="none" />
+      ))}
+    </g>
+  );
 });
 
 const WaterLayer = memo(function WaterLayer({ atlas, deckId }: { atlas: Atlas; deckId: string | null }) {
@@ -246,9 +258,7 @@ export function MapView(props: Props) {
     }
     const wave = (id: string, bg: string, ink: string, w: number) =>
       `<pattern id="${uid}${id}" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" fill="${bg}"/><path d="M1 5q2-2 4 0t4 0M9 13q2-2 4 0t4 0" stroke="${ink}" fill="none" stroke-width="${w}" stroke-linecap="round"/></pattern>`;
-    // Altitude: the height image as a fill, so the highlight copies of a focus show their land at full strength
-    const alt = mode === "alt" ? `<pattern id="${uid}p-alt" patternUnits="userSpaceOnUse" width="${W}" height="${atlas.H}"><image href="${ALT_IMAGE}" width="${W}" height="${atlas.H}" preserveAspectRatio="none"/></pattern>` : "";
-    return [...seen.values()].join("") + alt + wave("p-water", "rgba(95,160,230,.10)", "rgba(140,190,240,.38)", 1.1) + wave("p-water-on", "rgba(95,160,230,.28)", "rgba(190,225,255,.9)", 1.2);
+    return [...seen.values()].join("") + wave("p-water", "rgba(95,160,230,.10)", "rgba(140,190,240,.38)", 1.1) + wave("p-water-on", "rgba(95,160,230,.28)", "rgba(190,225,255,.9)", 1.2);
   }, [atlas, deckId, mode, uid]);
 
   /* ----- camera ----- */
@@ -267,6 +277,8 @@ export function MapView(props: Props) {
         const s = 0.9 / pk;
         svg.querySelectorAll("pattern.pat").forEach((p) => p.setAttribute("patternTransform", `scale(${s})`));
       }
+      // Altitude: the detail tiles once zoomed in (atlas.css)
+      svg.dataset.altz = C.k >= ALT_DETAIL_K ? "hi" : "lo";
       svg.querySelectorAll<SVGTextElement>(".labels text").forEach((el) => {
         el.classList.toggle("show", +el.dataset.w! * C.k > +el.dataset.n! * 6.6 + 10);
       });
@@ -633,7 +645,7 @@ export function MapView(props: Props) {
   const statics = useMemo(
     () => ({
       grat: <Graticule H={atlas.H} />,
-      alt: mode === "alt" ? <image className="alt-img" href={ALT_IMAGE} x={0} y={0} width={W} height={atlas.H} preserveAspectRatio="none" /> : null,
+      alt: mode === "alt" ? <AltLayer H={atlas.H} /> : null,
       water: <WaterLayer atlas={atlas} deckId={deckId} />,
       land: <LandLayer atlas={atlas} deckId={deckId} mode={mode} month={month} uid={uid} />,
       lines: <LinesLayer atlas={atlas} deckId={deckId} />,
@@ -648,7 +660,7 @@ export function MapView(props: Props) {
   }, [statics]);
 
   const wrapCls = ["atlas-map", hl.focus && "has-focus", themeHi && "has-theme", mode === "alt" && "alt-mode", className].filter(Boolean).join(" ");
-  const wrapStyle = { "--water": `url(#${uid}p-water)`, "--water-on": `url(#${uid}p-water-on)`, "--alt": `url(#${uid}p-alt)` } as CSSProperties;
+  const wrapStyle = { "--water": `url(#${uid}p-water)`, "--water-on": `url(#${uid}p-water-on)` } as CSSProperties;
   return (
     <div className={wrapCls} style={wrapStyle}>
       <svg ref={svgRef} className="atlas-svg" aria-label="World map">

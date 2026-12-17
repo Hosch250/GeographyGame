@@ -10,11 +10,11 @@
 .atlas-svg.panning .land path { fill: var(--b); }
 .atlas-svg .land .off, .atlas-svg .dots .off { fill: #20314a; stroke: rgba(9,18,32,.7); }
 .atlas-svg .land .none, .atlas-svg .dots .none { fill: #2a3a52; }
-/* Altitude: the height image (altitude.ts) shows through the shapes of the places in play; a focus darkens the rest */
+/* Altitude: the height picture (altitude.ts) shows through the shapes of the places in play; a focus is shown by
+   its outlines alone, since lighting the picture inside a shape costs the browser too much */
 .alt-mode .atlas-svg .land path:not(.off):not(.none) { fill: transparent; }
-.alt-mode.has-focus .atlas-svg .land:not(.hi) path:not(.off):not(.none) { fill: rgba(11, 22, 38, .62); opacity: 1; }
-.alt-mode .atlas-svg .land.hi path:not(.off):not(.none) { fill: var(--alt); }
 .atlas-svg .alt-img { pointer-events: none; }
+.atlas-svg:not([data-altz="hi"]) .alt-hi { display: none; }
 .atlas-svg .dots circle, .atlas-svg .land circle.dot { r: var(--dotr); stroke: rgba(255,255,255,.75); stroke-width: 1px; }
 .atlas-svg .dots circle.off { stroke: rgba(255,255,255,.15); }
 .has-focus .atlas-svg .land:not(.hi) path, .has-focus .atlas-svg .dots circle { opacity: .38; }

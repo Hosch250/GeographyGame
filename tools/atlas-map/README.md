@@ -3,7 +3,7 @@
 Two scripts share the inputs and the download cache here:
 
 - `build-data.mjs` writes the data the client's atlas serves (`/atlas`, the waiting room and the in-game map): `GeographyGame/client/public/atlas/outlines.json` and `decks.json`. Run it after a deck, `deckGeo.ts`, `transport-geo.js` or the country facts change, and commit the output.
-- `build-altitude.mjs` writes the Altitude fill: `public/atlas/altitude.png` (the land coloured by height and shaded by its slopes, in the atlas projection, transparent over the sea) and `src/atlas/altitudePlaces.ts` (each place's typical height). Run it after `build-data.mjs` changes the outlines, and commit the output. Its height colours must match `ALT_STOPS` in `client/src/atlas/altitude.ts`.
+- `build-altitude.mjs` writes the Altitude fill: `public/atlas/altitude/` (the land coloured by height and shaded by its slopes, in the atlas projection, transparent over the sea: a 1500-pixel overview for a zoomed-out map and 750-pixel detail tiles the map shows once zoomed in, since one big picture is too slow for the browser to draw) and `src/atlas/altitudePlaces.ts` (each place's typical height). Run it after `build-data.mjs` changes the outlines, and commit the output. Its height colours must match `ALT_STOPS` in `client/src/atlas/altitude.ts`.
 - `build.mjs` builds `design/map-options.html`, the self-contained mockup the client's atlas was ported from.
 
 ```
