@@ -97,14 +97,13 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
  * previewing, or what to do next.
  * `compact` (mobile action bar): the hand tile with a two-line hint.
  */
-export function HandHint({ variant }: { variant: "full" | "compact" }) {
+export function HandHint({ variant, onOpenLinks }: { variant: "full" | "compact"; onOpenLinks?: () => void }) {
   const turn = useTurn();
   const game = useGame();
   const { peek, setPeek } = usePeek();
   const { busy } = useGameSessionContext();
   const { draw } = useGameActions();
   const source = useHandSource();
-  const [, openPlace] = usePlaceParam();
   const { hand } = turn;
 
   if (variant === "compact" && !hand && peek) {
@@ -116,8 +115,8 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
         <div className="hint">
           <span className="hint-pile">
             Discard {peek.pile + 1} ·{" "}
-            <button type="button" className="pd-hint-link" onClick={() => openPlace(peek.tile.iso)}>
-              Details
+            <button type="button" className="pd-hint-link" onClick={onOpenLinks}>
+              Links
             </button>
           </span>
           <b>{gamePlaceInfo(game, peek.tile).name}</b>
@@ -147,15 +146,16 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
     return (
       <div className="hand-col">
         <HandTile width={50} />
-        <div className="hint">
+        {/* holding a tile, the whole hint opens its links: a bigger target than the link alone */}
+        <div className={`hint ${hand ? "tappable" : ""}`} onClick={hand ? onOpenLinks : undefined}>
           <b>{hand ? gamePlaceInfo(game, hand).name : "Empty hand"}</b>
           {hand && turn.destination && <span className="hint-kind">{fitsWhere(turn.destination, hand)}</span>}
           {instruction(turn, true)}
           {hand && (
             <>
               {" · "}
-              <button type="button" className="pd-hint-link" onClick={() => openPlace(hand.iso)}>
-                Details
+              <button type="button" className="pd-hint-link">
+                Links
               </button>
             </>
           )}
@@ -183,5 +183,36 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
         </p>
       )}
     </div>
+  );
+}
+
+/**
+ * Mobile: the desktop tile details in a short bottom sheet, opened from the action bar's hint. It shows the tile
+ * you hold, or the discard you are previewing, and closes on ×, the scrim, or once there is no such tile.
+ * The name's Details link opens the full place facts above it.
+ */
+export function MobileTileSheet({ open, onClose }: { open: boolean; onClose(): void }) {
+  const turn = useTurn();
+  const { peek } = usePeek();
+  const source = useHandSource();
+  const tile = turn.hand ?? peek?.tile ?? null;
+
+  if (!open || !tile) {
+    return null;
+  }
+
+  const kicker = turn.hand ? source : `Top of Discard ${peek!.pile + 1}`;
+  const next = turn.hand ? instruction(turn, false) : "Take it, or cancel to keep looking.";
+
+  return (
+    <>
+      <div className="tile-scrim" onClick={onClose} />
+      <section className="tile-sheet" aria-label="Tile links">
+        <button type="button" className="tile-sheet-x" onClick={onClose} aria-label="Close">
+          ×
+        </button>
+        <TileDetails tile={tile} kicker={kicker} instruction={next} />
+      </section>
+    </>
   );
 }

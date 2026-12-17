@@ -415,3 +415,12 @@
 /* the phone's top bar is tight: the button shows only its icon */
 .gg .mob-top .mm-btn .mm-lbl { display: none; }
 .gg .mob-top .mm-btn { height: 34px; border-radius: 17px; background: rgba(14, 26, 43, .78); }
+
+/* ---------- mobile tile links sheet (below the place details sheet, z 19-20) ---------- */
+.gg .tile-scrim { position: absolute; inset: 0; z-index: 9; background: rgba(5, 10, 18, .45); animation: pd-fade .2s ease-out; }
+.gg .tile-sheet { position: absolute; z-index: 10; left: 0; right: 0; bottom: 0; max-height: 70%; overflow-y: auto; padding: 16px 18px 22px; background: var(--surface); border-radius: 18px 18px 0 0; border-top: 1px solid var(--line); box-shadow: 0 -12px 40px rgba(0, 0, 0, .45); animation: pd-up .25s ease-out; }
+.gg .tile-sheet .hand-details h3 { font-size: 20px; padding-right: 28px; }
+.gg .tile-sheet .hd-chips { max-height: none; }
+.gg .tile-sheet .hd-chips li { font-size: 12.5px; padding: 4px 10px; }
+.gg .tile-sheet-x { position: absolute; top: 8px; right: 10px; border: 0; background: none; color: var(--muted); font-size: 24px; line-height: 1; padding: 6px 8px; }
+.gg .hint.tappable { cursor: pointer; }
