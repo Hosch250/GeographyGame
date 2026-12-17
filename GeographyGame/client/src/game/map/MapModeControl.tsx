@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, MONTHS, MONTHS_SHORT, RAIN_STOPS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../../atlas/climate";
+import { ALT_STOPS } from "../../atlas/altitude";
 import { FILL_MODES } from "../../atlas/fillModes";
 import type { FillMode } from "../../atlas/MapView";
 import { patternMarkup, THEME_KEYS, themeOf } from "../../atlas/themes";
@@ -58,6 +59,13 @@ function Key({ mode, month, setMonth }: { mode: FillMode; month: number; setMont
       );
     case "region":
       return <p className="mm-note">Each place takes the colour of its band on the tiles.</p>;
+    case "alt":
+      return (
+        <>
+          <Scale stops={ALT_STOPS} log={false} ticks={[[0, "0"], [2000, "2,000"], [4000, "4,000"], [6000, "6,000 m"]]} />
+          <p className="mm-note">Height of the land, shaded by its slopes.</p>
+        </>
+      );
     case "temp":
       return (
         <>

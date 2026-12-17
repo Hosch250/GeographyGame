@@ -3,6 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { PlaceDetails, usePlaceParam } from "../details";
 import { findRoute, useAtlas, type Atlas, type Deck } from "./data";
 import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidayDate, holidaysIn, isFlatMode, MONTHS, MONTHS_SHORT, RAIN_STOPS, TEMP_STOPS, yearRain, ZONE_KEYS, ZONES } from "./climate";
+import { ALT_STOPS, fmtM, placeHeight } from "./altitude";
 import { MapView, type FillMode, type MapHandle, type RoutePath } from "./MapView";
 import { FILL_MODES } from "./fillModes";
 import { sameTarget, type Target } from "./target";
@@ -312,6 +313,9 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
           <b>{ZONES[cl.z].name}</b> · {ZONES[cl.z].why.toLowerCase()}
         </>
       ) : "No climate data";
+    } else if (mode === "alt") {
+      const m = placeHeight(t.c);
+      line = m != null ? <>Typical height <b>{fmtM(m)}</b></> : "No height data";
     } else if (mode === "holiday") {
       const now = holidaysIn(p.holidays, month);
       line = now.length ? (
@@ -569,6 +573,12 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
             ))}
           </div>
           <p className="lnote">Worked out from each country's average month by month, after Köppen. Mountain climates don't show at country scale.</p>
+        </>
+      ) : mode === "alt" ? (
+        <>
+          <h5>Altitude</h5>
+          {scaleBar(ALT_STOPS, false, [[0, "0"], [1000, "1,000"], [2000, "2,000"], [4000, "4,000"], [6000, "6,000 m"]], hoverPlace ? (placeHeight(hoverPlace.code) ?? null) : null)}
+          <p className="lnote">Height of the land, shaded by its slopes. Hover a place for its typical height. Terrain Tiles (Mapzen): ETOPO1, GMTED2010, SRTM.</p>
         </>
       ) : mode === "holiday" ? (
         <>

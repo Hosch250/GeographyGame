@@ -2,6 +2,7 @@ import { memo, useEffect, useId, useImperativeHandle, useLayoutEffect, useMemo, 
 import { deckBox, placeBox, type Atlas, type Deck } from "./data";
 import { arcPath, boxOf, smoothPath, unwrapAround, W, type Box, type Pt } from "./geo";
 import type { Target } from "./target";
+import { ALT_IMAGE, altColor, placeHeight } from "./altitude";
 import { HOLIDAY_OFF, isFlatMode, HOLIDAY_ON, holidaysIn, NO_DATA, rainColor, tempColor, yearRain, ZONES } from "./climate";
 import { patternMarkup, themeOf } from "./themes";
 import { pinAt, PinLayer, type PinSpot, type PinState } from "./Pins";
@@ -16,7 +17,7 @@ import { pinAt, PinLayer, type PinSpot, type PinState } from "./Pins";
  */
 
 
-export type FillMode = "land" | "region" | "temp" | "rain" | "zone" | "holiday";
+export type FillMode = "land" | "alt" | "region" | "temp" | "rain" | "zone" | "holiday";
 export type Insets = { t: number; r: number; b: number; l: number };
 export type RoutePath = { deck: string; path: string[] };
 
@@ -72,6 +73,8 @@ const NO_PIN_STATE: PinState = {};
 type Fill = { cls: "" | "off" | "none"; pat: string; base: string; themes: string[]; ink: "theme" | "white" };
 
 function flatColor(p: Atlas["places"][string], mode: FillMode, month: number): string {
+  // shapes show the height image through (see atlas.css); this colours the dots
+  if (mode === "alt") return altColor(placeHeight(p.code) ?? 0);
   const cl = p.climate;
   if (mode === "holiday") return holidaysIn(p.holidays, month).length ? HOLIDAY_ON : HOLIDAY_OFF;
   if (!cl) return NO_DATA;
@@ -243,7 +246,9 @@ export function MapView(props: Props) {
     }
     const wave = (id: string, bg: string, ink: string, w: number) =>
       `<pattern id="${uid}${id}" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" fill="${bg}"/><path d="M1 5q2-2 4 0t4 0M9 13q2-2 4 0t4 0" stroke="${ink}" fill="none" stroke-width="${w}" stroke-linecap="round"/></pattern>`;
-    return [...seen.values()].join("") + wave("p-water", "rgba(95,160,230,.10)", "rgba(140,190,240,.38)", 1.1) + wave("p-water-on", "rgba(95,160,230,.28)", "rgba(190,225,255,.9)", 1.2);
+    // Altitude: the height image as a fill, so the highlight copies of a focus show their land at full strength
+    const alt = mode === "alt" ? `<pattern id="${uid}p-alt" patternUnits="userSpaceOnUse" width="${W}" height="${atlas.H}"><image href="${ALT_IMAGE}" width="${W}" height="${atlas.H}" preserveAspectRatio="none"/></pattern>` : "";
+    return [...seen.values()].join("") + alt + wave("p-water", "rgba(95,160,230,.10)", "rgba(140,190,240,.38)", 1.1) + wave("p-water-on", "rgba(95,160,230,.28)", "rgba(190,225,255,.9)", 1.2);
   }, [atlas, deckId, mode, uid]);
 
   /* ----- camera ----- */
@@ -628,6 +633,7 @@ export function MapView(props: Props) {
   const statics = useMemo(
     () => ({
       grat: <Graticule H={atlas.H} />,
+      alt: mode === "alt" ? <image className="alt-img" href={ALT_IMAGE} x={0} y={0} width={W} height={atlas.H} preserveAspectRatio="none" /> : null,
       water: <WaterLayer atlas={atlas} deckId={deckId} />,
       land: <LandLayer atlas={atlas} deckId={deckId} mode={mode} month={month} uid={uid} />,
       lines: <LinesLayer atlas={atlas} deckId={deckId} />,
@@ -641,8 +647,8 @@ export function MapView(props: Props) {
     zoomWork();
   }, [statics]);
 
-  const wrapCls = ["atlas-map", hl.focus && "has-focus", themeHi && "has-theme", className].filter(Boolean).join(" ");
-  const wrapStyle = { "--water": `url(#${uid}p-water)`, "--water-on": `url(#${uid}p-water-on)` } as CSSProperties;
+  const wrapCls = ["atlas-map", hl.focus && "has-focus", themeHi && "has-theme", mode === "alt" && "alt-mode", className].filter(Boolean).join(" ");
+  const wrapStyle = { "--water": `url(#${uid}p-water)`, "--water-on": `url(#${uid}p-water-on)`, "--alt": `url(#${uid}p-alt)` } as CSSProperties;
   return (
     <div className={wrapCls} style={wrapStyle}>
       <svg ref={svgRef} className="atlas-svg" aria-label="World map">
@@ -653,6 +659,7 @@ export function MapView(props: Props) {
               {statics.grat}
               {statics.water}
               {hl.water}
+              {statics.alt}
               {statics.land}
               {hl.land}
               {statics.lines}

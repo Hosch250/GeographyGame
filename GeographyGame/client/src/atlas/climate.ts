@@ -8,8 +8,8 @@ export type PlaceClimate = { t: number[]; r: number[]; z: ZoneKey };
 /** A national holiday: `m` is the month (0 = January); `d` is null when the date moves ("the first Monday in July"). */
 export type Holiday = { n: string; m: number; d: number | null };
 
-/** Fill modes drawn as flat colours from the climate and holiday data. */
-export const isFlatMode = (mode: string) => mode === "temp" || mode === "rain" || mode === "zone" || mode === "holiday";
+/** Fill modes drawn as flat colours from the climate, holiday and height data, which always show their key. */
+export const isFlatMode = (mode: string) => mode === "temp" || mode === "rain" || mode === "zone" || mode === "holiday" || mode === "alt";
 
 export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 export const MONTHS_SHORT = MONTHS.map((m) => m.slice(0, 3));
@@ -32,9 +32,9 @@ export const ZONE_KEYS = Object.keys(ZONES) as ZoneKey[];
 
 /* ---------- colour scales ---------- */
 
-type Stop = [number, string];
+export type Stop = [number, string];
 const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-function scale(stops: Stop[], v: number): string {
+export function scale(stops: Stop[], v: number): string {
   if (v <= stops[0][0]) return stops[0][1];
   for (let i = 1; i < stops.length; i++) {
     const [b, cb] = stops[i];

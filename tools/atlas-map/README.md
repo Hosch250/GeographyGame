@@ -3,11 +3,13 @@
 Two scripts share the inputs and the download cache here:
 
 - `build-data.mjs` writes the data the client's atlas serves (`/atlas`, the waiting room and the in-game map): `GeographyGame/client/public/atlas/outlines.json` and `decks.json`. Run it after a deck, `deckGeo.ts`, `transport-geo.js` or the country facts change, and commit the output.
+- `build-altitude.mjs` writes the Altitude fill: `public/atlas/altitude.png` (the land coloured by height and shaded by its slopes, in the atlas projection, transparent over the sea) and `src/atlas/altitudePlaces.ts` (each place's typical height). Run it after `build-data.mjs` changes the outlines, and commit the output. Its height colours must match `ALT_STOPS` in `client/src/atlas/altitude.ts`.
 - `build.mjs` builds `design/map-options.html`, the self-contained mockup the client's atlas was ported from.
 
 ```
 node tools/atlas-map/build-data.mjs            # client data, from cached downloads where there are any
 node tools/atlas-map/build-data.mjs --refresh  # download the outlines again
+node tools/atlas-map/build-altitude.mjs        # the Altitude image, from cached tiles where there are any
 node tools/atlas-map/build.mjs                 # the mockup page
 ```
 
@@ -26,6 +28,7 @@ Both need Node 23.6 or later (they import the client's `deckGeo.ts`, and Node st
 
 | Data | Source |
 | --- | --- |
+| Heights | Terrain Tiles on AWS Open Data (Mapzen/Tilezen, terrarium PNGs at zoom 5, about 5 km a pixel; at that zoom ETOPO1, GMTED2010 and SRTM, all public domain), for `build-altitude.mjs`. Only tiles under land are fetched: about 430 tiles, 30 MB. |
 | Outlines | Natural Earth 1:10m Admin 0 Countries, **US point of view** (`ne_10m_admin_0_countries_usa`), downloaded from the natural-earth-vector repository. Miller projection, simplified to about 750 KB. Guadeloupe, Martinique, French Guiana, Bonaire and Tokelau are cut out of their parent country by a longitude/latitude box. |
 | Decks and connections | The snapshot embedded in `design/deck-connections.html`. Regenerate that file first if a deck changes. |
 | Subregions and centre points | `GeographyGame/client/src/game/geo/deckGeo.ts` |
