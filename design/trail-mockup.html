@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trail deck – mockup</title>
+<style>
+  :root {
+    --bg: #0e1a2b; --surface: #15243a; --surface-2: #1d3150; --line: #2a3f5f;
+    --text: #e8eef7; --muted: #8fa3bd; --accent: #f5b13d; --ok: #34c18a; --paper: #fbf6ea; --ink: #1d2433;
+    --walk: #2f9e72; --camp: #8a6bd1; --start: #c98a12; --finish: #d65a5a;
+    color-scheme: dark;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--text);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(1200px 600px at 75% -10%, #1f3a5e 0%, transparent 60%), var(--bg); background-repeat: no-repeat; min-height: 100vh; }
+  button { font: inherit; cursor: pointer; color: inherit; }
+  .page { max-width: 1480px; margin: 0 auto; padding: 24px 28px 48px; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  .intro { color: var(--muted); max-width: 1000px; margin: 0 0 16px; line-height: 1.5; font-size: 14px; }
+  .intro b { color: var(--text); }
+  .opts { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-bottom: 16px; font-size: 13px; color: var(--muted); }
+  .seg { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 2px; margin-left: 8px; }
+  .seg button { border: 0; background: none; color: var(--muted); font-weight: 700; font-size: 12px; padding: 5px 10px; border-radius: 8px; }
+  .seg button.on { background: var(--surface-2); color: var(--text); }
+
+  .frame { background: rgba(14, 26, 43, .6); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .top { display: flex; align-items: center; gap: 14px; padding: 12px 18px; border-bottom: 1px solid var(--line); background: rgba(21, 36, 58, .7); }
+  .brand { font-weight: 800; }
+  .brand span { color: var(--accent); }
+  .deck-name { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; padding: 4px 12px; border-radius: 999px; background: rgba(47, 158, 114, .16); color: #7fe0b5; font-size: 13px; }
+  .status { flex: 1; text-align: center; font-size: 14px; font-weight: 600; }
+  .status i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-right: 8px; box-shadow: 0 0 0 3px rgba(245, 177, 61, .25); }
+  .players { display: flex; gap: 6px; }
+  .players b { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; color: var(--ink); }
+  .players b.me { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }
+
+  .mid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; }
+  .maps { border-right: 1px solid var(--line); background: #0b1626; display: flex; flex-direction: column; }
+  .maps h5 { margin: 0; padding: 10px 14px 0; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: #5d7290; }
+  .trailmap, .profile { width: 100%; display: block; }
+  .trailmap .node text { font-size: 10.5px; font-weight: 700; fill: #c8d4e4; paint-order: stroke; stroke: #0b1626; stroke-width: 3px; }
+  .trailmap .node.on text { fill: #fff; }
+  .trailmap .node.held circle, .trailmap .node.held rect { stroke: var(--accent); stroke-width: 3; }
+  .trailmap .stage { font-size: 10px; font-weight: 800; fill: #5d7290; letter-spacing: .08em; }
+  .profile text { font-size: 10px; fill: var(--muted); font-weight: 700; }
+
+  .side { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+  .piles { display: flex; gap: 10px; }
+  .pile { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 11px; color: var(--muted); background: none; border: 0; padding: 0; }
+  .pile .card { width: 70px; height: 92px; }
+  .deck-back { width: 70px; height: 92px; border-radius: 10px; border: 2px solid var(--accent); background: repeating-linear-gradient(45deg, #1d3150 0 6px, #19294a 6px 12px); display: grid; place-items: center; font-size: 22px; }
+  .hand { display: grid; grid-template-columns: 104px 1fr; gap: 14px; align-items: start; padding-top: 12px; border-top: 1px solid var(--line); }
+  .hand .card { width: 104px; height: 138px; }
+  .hand .card .nm { font-size: 13px; }
+  .hand h4 { margin: 0; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .hand h3 { margin: 2px 0 4px; font-size: 19px; }
+  .hand p { margin: 0 0 8px; color: var(--muted); font-size: 13px; line-height: 1.4; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; background: rgba(143, 163, 189, .14); }
+  .chip.ok { background: rgba(52, 193, 138, .16); color: #8ff0c6; }
+  .chip.past { opacity: .5; text-decoration: line-through; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.45; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .hint b { color: var(--text); }
+
+  .card { position: relative; border-radius: 10px; background: var(--paper); color: var(--ink); overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: 0 2px 0 rgba(0, 0, 0, .25); }
+  .card .band { width: 100%; height: 16px; background: var(--c); color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; line-height: 16px; padding: 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card .ic { font-size: 24px; margin-top: 8px; }
+  .card .nm { font-size: 11.5px; font-weight: 800; line-height: 1.12; padding: 4px 5px 0; }
+  .card .kd { margin-top: auto; margin-bottom: 6px; font-size: 9px; font-weight: 700; color: #5b6478; }
+  .card .alt { position: absolute; top: 19px; right: 5px; font-size: 8.5px; font-weight: 800; color: #5b6478; }
+
+  .dock { padding: 14px 16px 18px; border-top: 1px solid var(--line); background: rgba(21, 36, 58, .55); overflow-x: auto; }
+  .days { display: flex; gap: 14px; min-width: max-content; }
+  .day { display: flex; flex-direction: column; gap: 6px; }
+  .day-lbl { font-size: 11px; font-weight: 800; color: var(--muted); padding-left: 2px; }
+  .day-lbl small { font-weight: 600; color: #5d7290; margin-left: 4px; }
+  .day-slots { display: flex; align-items: center; }
+  .slot { position: relative; width: 74px; height: 104px; border-radius: 10px; border: 1.5px dashed #3c5172; display: grid; place-items: center; font-size: 10.5px; color: var(--muted); text-align: center; background: none; padding: 4px; }
+  .slot.camp { border-color: rgba(138, 107, 209, .6); }
+  .slot.start, .slot.finish { border-color: rgba(245, 177, 61, .6); }
+  .slot .need { position: absolute; bottom: 7px; left: 0; right: 0; font-size: 9.5px; font-weight: 800; }
+  .slot.fits { border: 2px solid var(--ok); background: rgba(52, 193, 138, .1); color: #8ff0c6; cursor: pointer; animation: pulse 1.6s infinite; }
+  .slot.dim { opacity: .45; }
+  .pile.blocked { cursor: not-allowed; }
+  .pile.blocked .card { opacity: .45; filter: grayscale(.6); }
+  .pile.blocked .bl { position: absolute; top: 34px; left: 0; right: 0; text-align: center; font-size: 22px; filter: drop-shadow(0 1px 2px #000); }
+  .pile { position: relative; }
+  .pile.blocked .cap { color: #9fc3ff; font-weight: 700; }
+  .slot.locked { border: 1.5px solid #5d7290; background: repeating-linear-gradient(135deg, rgba(93, 114, 144, .16) 0 6px, transparent 6px 12px); opacity: 1; cursor: not-allowed; }
+  .slot.locked::after { content: attr(data-wx); position: absolute; top: -9px; right: -7px; font-size: 17px; filter: drop-shadow(0 1px 2px #000); }
+  .day-lbl .wx { color: #9fc3ff; font-weight: 800; margin-left: 6px; }
+  .weather { display: grid; grid-template-columns: 70px 1fr; gap: 12px; align-items: center; background: linear-gradient(135deg, #1e3456, #16243a); border: 1px solid #3b5a86; border-radius: 12px; padding: 10px 12px; }
+  .wx-card { width: 70px; height: 92px; border-radius: 10px; background: linear-gradient(160deg, #cfe0f7, #9db8de); color: #1d2433; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 4px; font-size: 9.5px; font-weight: 800; box-shadow: 0 2px 0 rgba(0, 0, 0, .25); }
+  .wx-card span { font-size: 26px; }
+  .weather h4 { margin: 0; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #9fc3ff; }
+  .weather b { display: block; font-size: 15px; margin: 2px 0 3px; }
+  .weather p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+  .slot .card { width: 100%; height: 100%; position: absolute; inset: 0; }
+  .slot.filled { border: 0; }
+  .slot.filled.new .card { box-shadow: 0 0 0 3px var(--ok); }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 4px rgba(52, 193, 138, .18); } }
+  .link { width: 10px; height: 4px; border-radius: 2px; }
+  .link.on { background: var(--ok); }
+  .link.off { background: repeating-linear-gradient(90deg, #3c5172 0 3px, transparent 3px 6px); }
+
+  .done-scrim { position: fixed; inset: 0; background: rgba(5, 10, 20, .72); display: grid; place-items: center; z-index: 30; }
+  .done-card { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 26px 34px; text-align: center; max-width: 440px; }
+  .done-card h3 { margin: 0 0 6px; font-size: 24px; }
+  .done-card p { margin: 0 0 16px; color: #4b5468; }
+  .route-stamp { display: inline-flex; gap: 6px; align-items: center; border: 3px solid #2f7d5a; color: #2f7d5a; border-radius: 12px; padding: 8px 14px; font-weight: 900; letter-spacing: .08em; rotate: -4deg; margin-bottom: 14px; }
+  .btn { border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 800; background: var(--accent); color: var(--ink); }
+
+  .notes { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  .note { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; font-size: 13.5px; line-height: 1.5; color: #c8d4e4; }
+  .note h3 { margin: 0 0 6px; font-size: 14px; color: var(--text); }
+  .note ul { margin: 6px 0 0; padding-left: 18px; }
+  code { font-size: 12px; background: rgba(143, 163, 189, .14); padding: 1px 5px; border-radius: 5px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Trail deck: the Inca Trail</h1>
+  <p class="intro">
+    A trail is a walk from a trailhead to a goal, opened by winning its city (Cusco). The route is <b>5 days</b> of
+    <b>walks</b> and <b>camps</b>: it has to start at a <b>trailhead</b> and finish at <b>Machu Picchu</b>, and every
+    place belongs to a <b>stage</b> of the trail, so the route only goes <b>forward</b>: a place can't go before one
+    from an earlier stage. Most stages have two or three choices (start on the classic trail at Km 82 or come over the
+    Salkantay Pass), but everyone has to cross <b>Dead Woman's Pass</b>. Pick a moment; green slots are where your tile
+    fits. Click one to place it, or click a discard to hold that tile instead.
+  </p>
+  <div class="opts">
+    <span>Moment<span class="seg" data-opt="moment">
+      <button data-v="start">Start</button><button data-v="pass" class="on">The pass</button><button data-v="back">Too late for it</button><button data-v="last">Last tile</button><button data-v="storm">⛈️ Storm</button>
+    </span></span>
+  </div>
+
+  <div class="frame" id="game"></div>
+
+  <div class="notes">
+    <div class="note">
+      <h3>How a trail differs from a city</h3>
+      <ul>
+        <li><b>Fixed ends.</b> Day 1 opens on a trailhead (Km 82 or Soraypampa); day 5 ends at Machu Picchu. There are
+          only a few copies of each.</li>
+        <li><b>Forward only.</b> Each place has a stage. A tile can't sit before a place from an earlier stage, or after
+          one from a later stage. Draw Llactapata after you've crossed the pass and it's no use to you.</li>
+        <li><b>Walks and camps</b> in place of mornings and afternoons. Each day ends in a camp, and only campsites
+          fit there.</li>
+        <li><b>Fill as you go.</b> Routes start empty and fill during the game; a placed tile stays put, so it has to
+          link to the tiles already beside it. The first full route wins.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <h3>The deck</h3>
+      18 places, 13 slots over 5 days: smaller and tighter than a city (Cusco has 48 places over 8 days). Choke points
+      like Dead Woman's Pass and the Sun Gate are where the race is; the alternates around them (Salkantay Pass and
+      Paucarcancha, Miskay, Qunchamarca) give you a way round a tile that isn't coming.
+    </div>
+    <div class="note">
+      <h3>What the engine needs</h3>
+      Places get a stage and a kind (trailhead, walk, camp, finish); templates get walk and camp slots in place of AM
+      and PM, plus a start and a finish slot. Placing a tile adds the stage check against its filled neighbours. Links,
+      the deck, the discards and the turn don't change. Weather is new: see below.
+    </div>
+    <div class="note">
+      <h3>Weather</h3>
+      A few weather tiles (3 in this deck) are played the moment they're drawn: each locks one day of the route for
+      <b>everyone</b> until the next turn of the player who drew it. No one can place a tile in that day; every route keeps
+      what it has. Then the player draws again, so the turn isn't lost. A new weather tile replaces the old one. A tile on top of a
+      discard pile that only fits the locked day is <b>blocked</b>: no one can take it until the weather clears, so
+      the weather can't be used to grab a tile and sit on it. For the
+      Inca Trail: <b>⛈️ Storm on the pass</b> (day 2), <b>🌧️ Rain in the valley</b> (day 1), <b>🌫️ Cloud forest fog</b>
+      (day 4). Try the ⛈️ Storm moment above.
+    </div>
+    <div class="note">
+      <h3>A different mode from city decks</h3>
+      City and country decks fill the route at the start and then swap tiles in and out. Trails and journeys move
+      forward instead: routes start empty and fill as the game goes, and nothing is swapped. That's what makes the
+      stage order and the weather mean something: a locked day is time lost, and a place you didn't take in time is gone.
+    </div>
+    <div class="note">
+      <h3>In the Grand Tour</h3>
+      The Inca Trail opens with a win on Cusco, and it's the deepest deck on its branch: South America → Andes → Peru →
+      Sacred Valley → Cusco → Inca Trail. It also counts towards the <b>Spine of the Andes</b> journey.
+    </div>
+  </div>
+</div>
+
+<script>
+// [code, name, kind, stage, icon, altitude m, links]   kind: start | walk | camp | finish
+const PLACES = [
+  ["K82", "Km 82 Piscacucho", "start", 1, "🎒", 2700, ["LLA", "MIS"]],
+  ["SOR", "Soraypampa", "start", 1, "🏕️", 3900, ["SAP"]],
+  ["LLA", "Llactapata", "walk", 2, "🏚️", 2650, ["K82", "WAY"]],
+  ["MIS", "Miskay", "walk", 2, "🌾", 2750, ["K82", "WAY"]],
+  ["SAP", "Salkantay Pass", "walk", 2, "🏔️", 4600, ["SOR", "PAU"]],
+  ["WAY", "Wayllabamba", "camp", 3, "⛺", 3000, ["LLA", "MIS", "DWP"]],
+  ["PAU", "Paucarcancha", "camp", 3, "⛺", 3150, ["SAP", "DWP"]],
+  ["DWP", "Dead Woman's Pass", "walk", 4, "🥶", 4215, ["WAY", "PAU", "PAC"]],
+  ["PAC", "Pacaymayo", "camp", 5, "⛺", 3600, ["DWP", "RUN"]],
+  ["RUN", "Runkurakay", "walk", 6, "🗿", 3760, ["PAC", "SAY", "QUN"]],
+  ["SAY", "Sayacmarca", "walk", 6, "🏯", 3600, ["RUN", "CHA"]],
+  ["QUN", "Qunchamarca", "walk", 6, "🧱", 3500, ["RUN", "CHA"]],
+  ["CHA", "Chaquicocha", "camp", 6, "⛺", 3600, ["SAY", "QUN", "PHU"]],
+  ["PHU", "Phuyupatamarca", "walk", 7, "☁️", 3680, ["CHA", "INT"]],
+  ["INT", "Intipata terraces", "walk", 7, "🌿", 2750, ["PHU", "WIN"]],
+  ["WIN", "Wiñay Wayna", "camp", 7, "⛺", 2650, ["INT", "SUN"]],
+  ["SUN", "Sun Gate (Inti Punku)", "walk", 8, "🌄", 2720, ["WIN", "MAC"]],
+  ["MAC", "Machu Picchu", "finish", 9, "🏛️", 2430, ["SUN"]],
+];
+const T = {};
+for (const [code, name, kind, stage, icon, alt, links] of PLACES) T[code] = { code, name, kind, stage, icon, alt, links };
+
+// 5 days, 13 slots
+const SLOTS = [
+  { day: 1, kind: "start" }, { day: 1, kind: "walk" }, { day: 1, kind: "camp" },
+  { day: 2, kind: "walk" }, { day: 2, kind: "camp" },
+  { day: 3, kind: "walk" }, { day: 3, kind: "walk" }, { day: 3, kind: "camp" },
+  { day: 4, kind: "walk" }, { day: 4, kind: "walk" }, { day: 4, kind: "camp" },
+  { day: 5, kind: "walk" }, { day: 5, kind: "finish" },
+];
+const DAY_NOTE = { 1: "to the first camp", 2: "over the pass", 3: "the ruins", 4: "the cloud forest", 5: "into Machu Picchu" };
+
+const MOMENTS = {
+  start: { route: [], hand: "K82", piles: ["SOR", "DWP", "WIN"], status: "Your turn. A trailhead opens day 1." },
+  pass: {
+    route: ["SOR", "SAP", "PAU", null, null, null, "SAY", null, null, null, null, null, null],
+    hand: "DWP", piles: ["LLA", "PAC", "CHA"],
+    status: "Your turn. You came over the Salkantay Pass: now Dead Woman's Pass.",
+  },
+  back: {
+    route: ["K82", "LLA", "WAY", "DWP", "PAC", "RUN", null, "CHA", null, null, null, null, null],
+    hand: "MIS", piles: ["SAP", "QUN", "SUN"],
+    status: "Your turn. Miskay is stage 2, but your trail is already past stage 6.",
+  },
+  storm: {
+    route: ["SOR", "SAP", "PAU", null, null, null, null, null, null, null, null, null, null],
+    weather: { icon: "⛈️", name: "Storm on the pass", day: 2 },
+    hand: "RUN", piles: ["LLA", "PAC", "DWP"],
+    status: "⛈️ Maya drew Storm on the pass: day 2 is locked for everyone until her next turn.",
+  },
+  last: {
+    route: ["K82", "MIS", "WAY", "DWP", "PAC", "RUN", "QUN", "CHA", "PHU", "INT", "WIN", null, "MAC"],
+    hand: "SUN", piles: ["SAY", "LLA", "PAU"],
+    status: "Your turn. One slot left: the Sun Gate, then Machu Picchu.",
+  },
+};
+
+const state = { weather: null, moment: "pass", route: [], hand: null, piles: [], status: "", lastPlaced: -1 };
+function load() {
+  const m = MOMENTS[state.moment];
+  state.route = Array.from({ length: SLOTS.length }, (_, i) => m.route[i] ?? null);
+  state.weather = m.weather ?? null; state.hand = m.hand; state.piles = [...m.piles]; state.status = m.status; state.lastPlaced = -1;
+}
+
+// ---------- rules ----------
+function stageBounds(i) {
+  let lo = 0, hi = 99;
+  for (let j = i - 1; j >= 0; j--) if (state.route[j]) { lo = T[state.route[j]].stage; break; }
+  for (let j = i + 1; j < SLOTS.length; j++) if (state.route[j]) { hi = T[state.route[j]].stage; break; }
+  return [lo, hi];
+}
+function kindFits(code, i) {
+  const t = T[code], s = SLOTS[i];
+  return s.kind === t.kind;
+}
+const lockedDay = (i) => !!state.weather && SLOTS[i].day === state.weather.day;
+// tiles stay where they're put, so a new tile has to link to the tiles already beside it
+const linksNeighbours = (code, i) => [i - 1, i + 1].every((j) => !state.route[j] || T[code].links.includes(state.route[j]));
+function rawFits(code, i) {
+  if (!linksNeighbours(code, i)) return false;
+  if (state.route[i] || !kindFits(code, i)) return false;
+  const [lo, hi] = stageBounds(i), st = T[code].stage;
+  return st >= lo && st <= hi;
+}
+// Nothing is swapped out later, so only light up a slot if the route can still be finished with the tile there
+// (some place from the deck can still go in every empty slot). The game would run the same check.
+function completable(route) {
+  const saved = state.route;
+  state.route = route;
+  const codes = Object.keys(T);
+  const dfs = () => {
+    const i = state.route.indexOf(null);
+    if (i < 0) return true;
+    for (const c of codes) {
+      if (!rawFits(c, i)) continue;
+      state.route[i] = c;
+      const ok = dfs();
+      state.route[i] = null;
+      if (ok) return true;
+    }
+    return false;
+  };
+  const ok = dfs();
+  state.route = saved;
+  return ok;
+}
+function blockedByWeather(code) {
+  if (!state.weather) return false;
+  const open = SLOTS.some((_, i) => fits(code, i));
+  if (open) return false;
+  const w = state.weather;
+  state.weather = null;
+  const would = SLOTS.some((_, i) => fits(code, i));
+  state.weather = w;
+  return would;
+}
+function fits(code, i) {
+  if (lockedDay(i) || !rawFits(code, i)) return false;
+  const next = [...state.route];
+  next[i] = code;
+  return completable(next);
+}
+const linked = (a, b) => !!a && !!b && T[a].links.includes(b);
+const KIND = { start: "Trailhead", walk: "Walk", camp: "Camp", finish: "Finish" };
+const KIND_COLOR = { start: "#c98a12", walk: "#2f9e72", camp: "#8a6bd1", finish: "#d65a5a" };
+
+// ---------- drawing ----------
+function cardHtml(code) {
+  const t = T[code];
+  return `<div class="card" style="--c:${KIND_COLOR[t.kind]}"><div class="band">Stage ${t.stage}</div><span class="alt">${t.alt.toLocaleString("en-US")} m</span><div class="ic">${t.icon}</div><div class="nm">${t.name}</div><div class="kd">${KIND[t.kind]}</div></div>`;
+}
+
+// trail map: stages left to right; the classic trail on the middle row, alternates above and below
+const POS = {
+  K82: [1, 1], SOR: [1, 0], LLA: [2, 1], MIS: [2, 2], SAP: [2, 0], WAY: [3, 1], PAU: [3, 0], DWP: [4, 1], PAC: [5, 1],
+  RUN: [6, 1], SAY: [6.8, 1], QUN: [6.8, 2], CHA: [7.6, 1], PHU: [8.4, 1], INT: [9.2, 1], WIN: [10, 1], SUN: [10.8, 1], MAC: [11.6, 1],
+};
+function trailMapHtml() {
+  const W = 1000, H = 205, x = (c) => 70 + (c - 1) * ((W - 120) / 10.6), y = (r) => 40 + r * 62;
+  const onRoute = new Set(state.route.filter(Boolean));
+  let edges = "";
+  const seen = new Set();
+  for (const t of Object.values(T)) for (const l of t.links) {
+    const key = [t.code, l].sort().join();
+    if (seen.has(key)) continue; seen.add(key);
+    const [a, b] = [POS[t.code], POS[l]];
+    const both = onRoute.has(t.code) && onRoute.has(l) && Math.abs(state.route.indexOf(t.code) - state.route.indexOf(l)) === 1;
+    edges += `<line x1="${x(a[0])}" y1="${y(a[1])}" x2="${x(b[0])}" y2="${y(b[1])}" stroke="${both ? "#f5b13d" : "#33476a"}" stroke-width="${both ? 3.5 : 2}"/>`;
+  }
+  const nodes = Object.values(T).map((t) => {
+    const [cx, cy] = [x(POS[t.code][0]), y(POS[t.code][1])], on = onRoute.has(t.code), held = state.hand === t.code;
+    const fill = on ? KIND_COLOR[t.kind] : "#1d3150";
+    const shape = t.kind === "camp" ? `<rect x="${cx - 8}" y="${cy - 8}" width="16" height="16" rx="3" fill="${fill}" stroke="#0b1626" stroke-width="2"/>` : `<circle cx="${cx}" cy="${cy}" r="${t.kind === "walk" ? 7 : 9}" fill="${fill}" stroke="#0b1626" stroke-width="2"/>`;
+    const below = POS[t.code][1] === 2 || (POS[t.code][1] === 1 && ["LLA", "DWP", "RUN", "CHA", "INT", "SUN"].includes(t.code));
+    return `<g class="node ${on ? "on" : ""} ${held ? "held" : ""}">${shape}<text x="${cx}" y="${below ? cy + 22 : cy - 14}" text-anchor="middle">${t.name.replace(/ \(.*\)/, "")}</text></g>`;
+  }).join("");
+  const stages = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((s) => {
+    const cols = Object.values(T).filter((t) => t.stage === s).map((t) => POS[t.code][0]);
+    const cx = x((Math.min(...cols) + Math.max(...cols)) / 2);
+    return `<text class="stage" x="${cx}" y="${H - 6}" text-anchor="middle">STAGE ${s}</text>`;
+  }).join("");
+  return `<svg class="trailmap" viewBox="0 0 ${W} ${H}">${edges}${nodes}${stages}</svg>`;
+}
+function profileHtml() {
+  const W = 1000, H = 120, pad = 40, lo = 2200, hi = 4800;
+  const x = (i) => pad + (i * (W - 2 * pad)) / (SLOTS.length - 1), y = (a) => H - 18 - ((a - lo) / (hi - lo)) * (H - 36);
+  const pts = state.route.map((c, i) => (c ? [x(i), y(T[c].alt), c] : null)).filter(Boolean);
+  const line = pts.length > 1 ? `<polyline points="${pts.map((p) => p.slice(0, 2).join(",")).join(" ")}" fill="none" stroke="#7fe0b5" stroke-width="2.5" stroke-linejoin="round"/>` : "";
+  const area = pts.length > 1 ? `<polygon points="${pts[0][0]},${H - 18} ${pts.map((p) => p.slice(0, 2).join(",")).join(" ")} ${pts.at(-1)[0]},${H - 18}" fill="rgba(47,158,114,.14)"/>` : "";
+  const grid = [3000, 4000].map((a) => `<line x1="${pad}" x2="${W - pad}" y1="${y(a)}" y2="${y(a)}" stroke="#1d3150" stroke-dasharray="3 5"/><text x="${pad - 6}" y="${y(a) + 3}" text-anchor="end">${a / 1000}k</text>`).join("");
+  const dots = pts.map(([px, py, c]) => `<circle cx="${px}" cy="${py}" r="3.5" fill="#7fe0b5"/>${T[c].alt >= 4000 ? `<text x="${px}" y="${py - 8}" text-anchor="middle" fill="#fff">${T[c].name} ${T[c].alt.toLocaleString("en-US")} m</text>` : ""}`).join("");
+  const days = [1, 2, 3, 4, 5].map((d) => { const i = SLOTS.findIndex((s) => s.day === d); return `<text x="${x(i)}" y="${H - 4}">Day ${d}</text>`; }).join("");
+  return `<svg class="profile" viewBox="0 0 ${W} ${H}">${grid}${area}${line}${dots}${days}</svg>`;
+}
+
+function routeHtml() {
+  const fitSet = new Set(state.hand ? SLOTS.map((_, i) => i).filter((i) => fits(state.hand, i)) : []);
+  const days = [1, 2, 3, 4, 5].map((d) => {
+    const idx = SLOTS.map((s, i) => (s.day === d ? i : -1)).filter((i) => i >= 0);
+    const slots = idx.map((i, k) => {
+      const s = SLOTS[i], code = state.route[i];
+      const prev = i > 0 ? state.route[i - 1] : null;
+      const link = i > 0 ? `<span class="link ${linked(prev, code) ? "on" : prev && code ? "off" : ""}"></span>` : "";
+      const need = s.kind === "camp" ? `<span class="need" style="color:#c3b0f0">Camp</span>` : s.kind === "start" ? `<span class="need" style="color:#ffd58a">Trailhead</span>` : s.kind === "finish" ? `<span class="need" style="color:#ffb3a8">Machu Picchu</span>` : "";
+      const label = s.kind === "walk" ? "Walk" : "";
+      const cls = `slot ${s.kind} ${code ? "filled" : ""} ${lockedDay(i) ? "locked" : fitSet.has(i) ? "fits" : state.hand && !code ? "dim" : ""} ${i === state.lastPlaced ? "new" : ""}`;
+      return `${link}<button class="${cls}" data-slot="${i}" data-wx="${state.weather?.icon ?? ""}">${code ? cardHtml(code) : `${label}${need}`}</button>`;
+    }).join("");
+    return `<div class="day"><div class="day-lbl">Day ${d}<small>${DAY_NOTE[d]}</small>${state.weather?.day === d ? `<span class="wx">${state.weather.icon} locked</span>` : ""}</div><div class="day-slots">${slots}</div></div>`;
+  }).join("");
+  return `<div class="dock"><div class="days">${days}</div></div>`;
+}
+
+function sideHtml() {
+  const t = state.hand && T[state.hand];
+  const at = state.hand ? SLOTS.map((_, i) => i).filter((i) => fits(state.hand, i)) : [];
+  const label = (i) => `Day ${SLOTS[i].day} ${KIND[SLOTS[i].kind].toLowerCase()}`;
+  let reason = "";
+  if (t && !at.length && SLOTS.some((_, i) => !state.route[i] && kindFits(state.hand, i) && lockedDay(i))) {
+    reason = `Fits nowhere this turn: day ${state.weather.day} is locked by the weather. Discard it, or hope it's still in a discard when the weather clears.`;
+  } else if (t && !at.length) {
+    const kindOk = SLOTS.some((_, i) => !state.route[i] && kindFits(state.hand, i));
+    reason = kindOk
+      ? `Fits nowhere: there's no open ${KIND[t.kind].toLowerCase()} slot where your trail could still reach Machu Picchu with it. You're past it, so discard it.`
+      : `Fits nowhere: no open ${KIND[t.kind].toLowerCase()} slot is left.`;
+  }
+  const links = t ? t.links.map((l) => `<span class="chip ${state.route.includes(l) ? "ok" : ""}">${T[l].name.replace(/ \(.*\)/, "")}${state.route.includes(l) ? ` · day ${SLOTS[state.route.indexOf(l)].day}` : ""}</span>`).join("") : "";
+  let hint = "";
+  if (state.weather && t) hint = `<b>No one can cross the pass today.</b> You can still plan ahead: Runkurakay on day 3 leaves day 2 for Dead Woman's Pass and the Pacaymayo camp once the storm clears. The Dead Woman's Pass on top of discard 3 is <b>blocked</b>: it only fits the locked day, so no one can take it until the storm clears.`;
+  else if (t?.code === "DWP") hint = `<b>Every route crosses Dead Woman's Pass.</b> There are only 3 in the deck, so when one turns up in a discard, someone usually takes it.`;
+  else if (t?.kind === "start") hint = `<b>Trailheads</b> only go in day 1's first slot. Km 82 starts the classic trail; Soraypampa starts the harder Salkantay approach and meets it at Dead Woman's Pass.`;
+  else if (t && !at.length) hint = `<b>Forward only.</b> A stage-${t.stage} place can't follow a stage-${Math.max(...state.route.filter(Boolean).map((c) => T[c].stage).filter((s) => s > t.stage), t.stage)} one. On a trail, being early with the wrong tile is fine, being late isn't.`;
+  else if (t) hint = `Stage ${t.stage}: it can go anywhere between the last place before it with a lower or equal stage and the next with a higher or equal one.`;
+  return `<div class="side">
+    <div class="piles"><div class="pile"><div class="deck-back">🧭</div>Deck · 27</div>${state.piles.map((c, k) => blockedByWeather(c) ? `<button class="pile blocked" disabled title="Blocked by the weather: it only fits the locked day">${cardHtml(c)}<span class="bl">${state.weather.icon}</span><span class="cap">Blocked</span></button>` : `<button class="pile" data-pile="${k}">${cardHtml(c)}<span class="cap">Discard ${k + 1}</span></button>`).join("")}</div>
+    ${t ? `<div class="hand">${cardHtml(state.hand)}<div><h4>In your hand</h4><h3>${t.name}</h3><p>Stage ${t.stage} · ${KIND[t.kind]} · ${t.alt.toLocaleString("en-US")} m</p>
+      <div class="chips">${links}</div>
+      <p style="margin-top:8px">${at.length ? `Fits <b style="color:#8ff0c6">${at.map(label).join(", ")}</b>` : reason}</p></div></div>` : `<div class="hand"><div class="slot">No tile</div><div><h4>Your hand</h4><p>Draw from the deck or take a discard.</p></div></div>`}
+    ${state.weather ? `<div class="weather"><div class="wx-card"><span>${state.weather.icon}</span>Weather</div><div><h4>Weather · just drawn by Maya</h4><b>${state.weather.name}</b><p>Day ${state.weather.day} is locked for everyone until Maya's next turn: no one can place a tile there. Every route keeps what it has.</p></div></div>` : ""}
+    ${hint ? `<div class="hint">${hint}</div>` : ""}
+  </div>`;
+}
+
+function render() {
+  document.getElementById("game").innerHTML = `
+    <div class="top"><div class="brand">Geo.<span>Games</span></div><span class="deck-name">🥾 Inca Trail · trail</span>
+      <div class="status"><i></i>${state.status}</div>
+      <div class="players"><b class="me" style="background:#f5b13d">A</b><b style="background:#4fd1c5">M</b><b style="background:#f28fb5">J</b></div></div>
+    <div class="mid"><div class="maps"><h5>Trail map</h5>${trailMapHtml()}<h5>Your altitude</h5>${profileHtml()}</div>${sideHtml()}</div>
+    ${routeHtml()}`;
+  const g = document.getElementById("game");
+  g.querySelectorAll("[data-slot]").forEach((b) => (b.onclick = () => place(+b.dataset.slot)));
+  g.querySelectorAll("[data-pile]").forEach((b) => (b.onclick = () => take(+b.dataset.pile)));
+}
+function place(i) {
+  if (!state.hand || !fits(state.hand, i)) return;
+  state.route[i] = state.hand; state.lastPlaced = i; state.hand = null;
+  state.status = "Placed. Next turn: draw a tile or take a discard.";
+  render();
+  if (state.route.every(Boolean)) {
+    const ok = state.route.every((c, k) => k === 0 || linked(state.route[k - 1], c));
+    const el = document.createElement("div");
+    el.className = "done-scrim";
+    el.innerHTML = ok
+      ? `<div class="done-card"><div class="route-stamp">🥾 INCA TRAIL · TRAIL</div><h3>You made it to Machu Picchu</h3><p>Five days and 4,215 m over Dead Woman's Pass. The Inca Trail is stamped in your passport.</p><button class="btn">Back to the tour</button></div>`
+      : `<div class="done-card"><h3>Every slot is full</h3><p>…but some neighbours don't link, so you haven't finished the trail yet.</p><button class="btn">Keep playing</button></div>`;
+    el.onclick = () => el.remove();
+    document.body.appendChild(el);
+  }
+}
+function take(k) {
+  if (blockedByWeather(state.piles[k])) return;
+  const code = state.piles[k];
+  if (state.hand) state.piles[k] = state.hand; else state.piles.splice(k, 1);
+  state.hand = code; state.lastPlaced = -1;
+  state.status = `Holding ${T[code].name}.`;
+  render();
+}
+document.querySelectorAll(".seg").forEach((seg) => seg.querySelectorAll("button").forEach((b) => (b.onclick = () => {
+  seg.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+  state[seg.dataset.opt] = b.dataset.v; load(); render();
+})));
+load();
+render();
+</script>
+</body>
+</html>
