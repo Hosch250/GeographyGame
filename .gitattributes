@@ -61,3 +61,7 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+# Shell scripts and the Dockerfile run on Linux (and in Git Bash): always LF
+*.sh text eol=lf
+Dockerfile text eol=lf

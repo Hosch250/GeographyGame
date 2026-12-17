@@ -54,7 +54,7 @@ if (!app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseStaticFiles();
+app.UseStaticFiles(new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
 app.UseRouting();
 app.UseCors("allowClientOrigins");
 
@@ -125,7 +125,7 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
 app.MapFeedback();
 app.MapAccount();
 
-app.MapFallbackToFile("/index.html");
+app.MapFallbackToFile("/index.html", new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
 
 app.Run();
 

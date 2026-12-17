@@ -1,0 +1,17 @@
+# Keep the build context small, and keep local env files (with their API host) out of the client build
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/TestResults
+**/test-results
+**/*.local
+**/.env*
+.git
+.vs
+.github
+tools
+GeographyGame.Tests
+GeographyGame.Games.Tests
+GeographyGame.ServiceDefaults
+GeographyGame/client/e2e/.auth
