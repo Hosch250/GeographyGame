@@ -1,0 +1,313 @@
+import type { Page } from "@playwright/test";
+import type { Destination, PlayerHand, Tile } from "../src/api/types";
+import type { FakeApi, FakeGame, FakeUser } from "./fakeApi";
+import { expect, test } from "./fixtures";
+
+const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
+
+const FRANCE = tile("FRA", "France", ["ESP", "BEL", "DEU", "CHE", "ITA", "LUX", "AND", "MCO"]);
+const SPAIN = tile("ESP", "Spain", ["FRA", "PRT", "AND"]);
+const PORTUGAL = tile("PRT", "Portugal", ["ESP"]);
+const ITALY = tile("ITA", "Italy", ["FRA", "CHE", "AUT", "SVN", "SMR", "VAT"]);
+const GERMANY = tile("DEU", "Germany", ["FRA", "BEL", "NLD", "LUX", "DNK", "POL", "CZE", "AUT", "CHE"]);
+const AUSTRIA = tile("AUT", "Austria", ["DEU", "CZE", "SVK", "HUN", "SVN", "ITA", "CHE", "LIE"]);
+const CZECHIA = tile("CZE", "Czechia", ["DEU", "POL", "SVK", "AUT"]);
+const POLAND = tile("POL", "Poland", ["DEU", "CZE", "SVK", "UKR", "BLR", "LTU", "RUS"]);
+const SLOVAKIA = tile("SVK", "Slovakia", ["POL", "CZE", "AUT", "HUN", "UKR"]);
+const HUNGARY = tile("HUN", "Hungary", ["SVK", "AUT", "SVN", "HRV", "SRB", "ROU", "UKR"]);
+const BELGIUM = tile("BEL", "Belgium", ["FRA", "LUX", "DEU", "NLD"]);
+const FULL_ROUTE = [PORTUGAL, SPAIN, BELGIUM, GERMANY, CZECHIA, POLAND, SLOVAKIA, AUSTRIA, HUNGARY, ITALY];
+
+const PERU: Destination = {
+  title: "Peru",
+  country: "PER",
+  tripDays: 8,
+  templates: [
+    [0, 3, 6],
+    [1, 4, 7],
+    [2, 5, 7],
+  ],
+  places: [],
+};
+
+const hand = (extra: Partial<PlayerHand>): PlayerHand => ({
+  tileSet: Array(10).fill(null),
+  tileInHand: null,
+  nextActionTypes: [],
+  slots: null,
+  ...extra,
+});
+
+/** A Europe game in play: this browser's player in the first seat, Ash in the second. */
+function europeGame(fake: FakeApi, me: FakeUser, mine: Partial<PlayerHand>, extra: Partial<FakeGame> = {}) {
+  const ash = fake.guest("Ash");
+  return fake.waitingGame(
+    2,
+    [
+      { userId: me.userId, name: me.name, template: null },
+      { userId: ash.userId, name: "Ash", template: null },
+    ],
+    { gameState: 1, hands: { [me.userId]: hand(mine), [ash.userId]: hand({}) }, ...extra },
+  );
+}
+
+const status = (page: Page) => page.locator(".status-pill");
+const byTitle = (page: Page, title: string) => page.locator(`[title="${title}"]`);
+
+test.describe("waiting room", () => {
+  test("the host starts once a second player is in", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const ash = fake.guest("Ash");
+    const game = fake.waitingGame(2, [{ userId: rowan.userId, name: "Rowan", template: null }], {
+      hands: { [rowan.userId]: hand({ nextActionTypes: [4] }), [ash.userId]: hand({}) },
+    });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByText("1 of 4 seats taken.")).toBeVisible();
+    await expect(page.locator(".seat").first()).toContainText("Rowan (you)");
+    await expect(page.locator(".seat").first()).toContainText("Host");
+    await expect(page.locator(".seat.open")).toHaveCount(3);
+    await expect(page.getByRole("button", { name: "Start game" })).toBeDisabled();
+
+    // Ash joins from another browser; the page picks it up the next time it loads the game
+    game.seats.push({ userId: ash.userId, name: "Ash", template: null });
+    await page.reload();
+    await expect(page.getByText("2 of 4 seats taken.")).toBeVisible();
+    await page.getByRole("button", { name: "Start game" }).click();
+
+    await expect(status(page)).toHaveText("Your turn. Draw a tile to fill an empty stop on your route.");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/8`)).toHaveLength(1);
+  });
+
+  test("a visitor joins under their name", async ({ page, fake, playAs }) => {
+    const ash = fake.guest("Ash");
+    const game = fake.waitingGame(2, [{ userId: ash.userId, name: "Ash", template: null }]);
+    const rowan = fake.guest("Rowan");
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByRole("button", { name: "Start game" })).toHaveCount(0);
+    await expect(page.getByRole("textbox", { name: "Your name" })).toHaveValue("Rowan");
+    await page.getByRole("textbox", { name: "Your name" }).fill("Ro");
+    await page.getByRole("button", { name: "Join game" }).click();
+
+    await expect(page.locator(".seat").nth(1)).toContainText("Ro (you)");
+    await expect(page.getByText("Waiting for the host to start…")).toBeVisible();
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/2`)[0].body).toEqual({ id: rowan.userId, name: "Ro", template: null });
+  });
+
+  test("a full game can't be joined", async ({ page, fake, playAs }) => {
+    const seats = ["Ash", "Bo", "Cy", "Di"].map((name) => ({ userId: fake.guest(name).userId, name, template: null }));
+    const game = fake.waitingGame(2, seats);
+    await playAs(fake.guest("Rowan"));
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByRole("button", { name: "Game is full" })).toBeDisabled();
+  });
+
+  test("a player renames themselves", async ({ page, fake, playAs, cookieUser }) => {
+    const rowan = fake.guest("Rowan");
+    const game = fake.waitingGame(2, [{ userId: rowan.userId, name: "Rowan", template: null }]);
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    const rename = page.getByRole("button", { name: "Rename" });
+    await expect(rename).toBeDisabled();
+    await page.getByRole("textbox", { name: "Your name" }).fill("Rowan B");
+    await rename.click();
+
+    await expect(page.locator(".seat").first()).toContainText("Rowan B (you)");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/7`)[0].body).toEqual({ id: rowan.userId, newName: "Rowan B" });
+    expect((await cookieUser())?.name).toBe("Rowan B");
+  });
+
+  test("leaving goes back to the lobby", async ({ page, fake, playAs }) => {
+    const ash = fake.guest("Ash");
+    const rowan = fake.guest("Rowan");
+    const game = fake.waitingGame(2, [
+      { userId: ash.userId, name: "Ash", template: null },
+      { userId: rowan.userId, name: "Rowan", template: null },
+    ]);
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await page.getByRole("button", { name: "Leave" }).click();
+
+    await expect(page).toHaveURL("/");
+    expect(game.seats.map((s) => s.name)).toEqual(["Ash"]);
+  });
+
+  test("a trip is joined with the template the visitor picks", async ({ page, fake, playAs }) => {
+    const ash = fake.guest("Ash");
+    const game = fake.waitingGame(6, [{ userId: ash.userId, name: "Ash", template: 0 }], { destination: PERU, routeLength: 13 });
+    const rowan = fake.guest("Rowan");
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByRole("heading", { name: "Peru: waiting for players" })).toBeVisible();
+    await expect(page.locator(".seat").first()).toContainText("Template A");
+    const join = page.getByRole("button", { name: "Pick a template to join" });
+    await expect(join).toBeDisabled();
+
+    const templates = page.locator(".tpls");
+    await templates.getByRole("radio", { name: /^Template B/ }).click();
+    await expect(templates.getByRole("radio", { name: /^Template B/ })).toHaveAttribute("aria-checked", "true");
+    await page.getByRole("button", { name: "Join game" }).click();
+
+    await expect(page.locator(".seat").nth(1)).toContainText("Rowan (you)");
+    await expect(page.locator(".seat").nth(1)).toContainText("Template B");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/2`)[0].body).toEqual({ id: rowan.userId, name: "Rowan", template: 1 });
+  });
+
+  test("a player in a trip changes their template", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = fake.waitingGame(6, [{ userId: rowan.userId, name: "Rowan", template: null }], { destination: PERU, routeLength: 13 });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByText("you get template A if you don't pick")).toBeVisible();
+    await page.locator(".tpls").getByRole("radio", { name: /^Template C/ }).click();
+
+    await expect(page.locator(".seat").first()).toContainText("Template C");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/9`)[0].body).toEqual({ id: rowan.userId, template: 2 });
+  });
+});
+
+test.describe("playing", () => {
+  test("draws a tile and places it in an empty stop", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { nextActionTypes: [4] }, {
+      onMove(type, body, userId, g) {
+        const mine = g.hands[userId];
+        if (type === 4) {
+          mine.tileInHand = SPAIN;
+          mine.nextActionTypes = [5];
+        } else if (type === 5) {
+          mine.tileSet[body.atIndex as number] = mine.tileInHand;
+          mine.tileInHand = null;
+          mine.nextActionTypes = [];
+          g.currentPlayerIndex = 1;
+        }
+      },
+    });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(status(page)).toHaveText("Your turn. Draw a tile to fill an empty stop on your route.");
+    await byTitle(page, "Draw from the deck").click();
+
+    await expect(status(page)).toHaveText("Place Spain in an empty stop on your route.");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/4`)[0].body).toEqual({ drawFrom: "Deck" });
+
+    await byTitle(page, "Stop 4 (empty)").click();
+
+    await expect(status(page)).toHaveText("Ash is playing…");
+    await expect(byTitle(page, "4. Spain")).toBeVisible();
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/5`)[0].body).toEqual({ atIndex: 3 });
+  });
+
+  test("takes the top of a discard pile", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE], nextActionTypes: [4] }, {
+      discards: [[FRANCE], [], []],
+      onMove(_type, _body, userId, g) {
+        g.hands[userId].tileInHand = g.discards[0].pop()!;
+        g.hands[userId].nextActionTypes = [5, 6];
+      },
+    });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(status(page)).toHaveText("Your turn. Draw from the deck or take the top of a discard pile.");
+    // an empty pile can't be drawn from
+    await expect(byTitle(page, "Discard 2")).toBeVisible();
+    await byTitle(page, "Take France from Discard 1").click();
+
+    await expect(status(page)).toHaveText("Swap France into a stop on your route, or discard it.");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/4`)[0].body).toEqual({ drawFrom: "Discard1" });
+  });
+
+  test("discards onto the first empty pile to end the turn", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE], tileInHand: FRANCE, nextActionTypes: [5, 6] }, {
+      discards: [[GERMANY], [], []],
+      onMove(_type, body, userId, g) {
+        const index = Number(String(body.discardTo).slice(-1)) - 1;
+        g.discards[index].push(g.hands[userId].tileInHand!);
+        g.hands[userId].tileInHand = null;
+        g.hands[userId].nextActionTypes = [];
+        g.currentPlayerIndex = 1;
+      },
+    });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    // empty piles fill from the left: Discard 3 waits for Discard 2
+    await expect(byTitle(page, "Discard 3")).toBeVisible();
+    await byTitle(page, "Discard France to Discard 2").click();
+
+    await expect(status(page)).toHaveText("Ash is playing…");
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/6`)[0].body).toEqual({ discardTo: "Discard2" });
+  });
+
+  test("can't move while another player is playing", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { currentPlayerIndex: 1, discards: [[FRANCE], [], []] });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(status(page)).toHaveText("Ash is playing…");
+    await expect(byTitle(page, "Draw from the deck")).toHaveCount(0);
+    await expect(byTitle(page, "Deck")).toBeVisible();
+    await expect(byTitle(page, "Discard 1")).toBeVisible();
+  });
+
+  test("a refused move is shown to the player", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { nextActionTypes: [4] });
+    fake.fail("POST", /\/act\/4$/, 400, "The deck is empty");
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await byTitle(page, "Draw from the deck").click();
+
+    await expect(page.locator(".game-toast")).toHaveText("The deck is empty");
+    await expect(status(page)).toHaveText("Your turn. Draw a tile to fill an empty stop on your route.");
+  });
+
+  test("the winner is announced", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 1 });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(status(page)).toHaveText("Ash completed their route and wins!");
+  });
+
+  test("winning says so", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 0 });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(status(page)).toHaveText("Route complete. You win!");
+  });
+});
+
+test("a game that doesn't exist says so", async ({ page }) => {
+  await page.goto("/no-such-game");
+
+  await expect(page.getByRole("heading", { name: "Game not found" })).toBeVisible();
+  await expect(page.getByText("Check the link, or start a new game from the lobby.")).toBeVisible();
+});
+
+test("a phone shows the short turn status @phone", async ({ page, fake, playAs }) => {
+  const rowan = fake.guest("Rowan");
+  const game = europeGame(fake, rowan, { nextActionTypes: [4] });
+  await playAs(rowan);
+  await page.goto(`/${game.id}`);
+
+  await expect(page.getByRole("status").filter({ hasText: "Your turn" }).first()).toHaveText("Your turn: draw a tile");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+});
