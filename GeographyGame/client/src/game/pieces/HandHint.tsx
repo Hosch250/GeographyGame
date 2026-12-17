@@ -1,8 +1,9 @@
-import { ActivityType, type Tile } from "../../api/types";
+import { ActivityType, type DrawFrom, type Tile } from "../../api/types";
 import { usePlaceParam } from "../../details/usePlaceParam";
 import { fitsWhere, slotShort } from "../destination";
 import { gamePlaceInfo, gamePlaceName } from "../geo/geo";
-import { useGame } from "../hooks/GameSessionContext";
+import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
+import { useGameActions } from "../hooks/useGameActions";
 import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
 import { HandTile } from "./HandTile";
@@ -15,7 +16,7 @@ function instruction(turn: ReturnType<typeof useTurn>, compact: boolean): string
     return compact ? "Waiting…" : "Wait for your turn.";
   }
   if (!turn.hand) {
-    return compact ? "Tap the deck to draw" : "Draw a tile to start your turn.";
+    return compact ? "Draw from the deck, or tap a discard to look" : "Draw a tile to start your turn.";
   }
   if (turn.seeding) {
     return compact ? "Tap an empty stop" : "Place it in an empty stop.";
@@ -99,10 +100,48 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
 export function HandHint({ variant }: { variant: "full" | "compact" }) {
   const turn = useTurn();
   const game = useGame();
-  const { peek } = usePeek();
+  const { peek, setPeek } = usePeek();
+  const { busy } = useGameSessionContext();
+  const { draw } = useGameActions();
   const source = useHandSource();
   const [, openPlace] = usePlaceParam();
   const { hand } = turn;
+
+  if (variant === "compact" && !hand && peek) {
+    // a tapped discard: its route stops light up; take it, or cancel to look at another pile. The empty hand slot
+    // gives way to the buttons here: the bar is narrow, and the outlined pile already says what is previewed.
+    const pile = `Discard${peek.pile + 1}` as DrawFrom;
+    return (
+      <div className="hand-col">
+        <div className="hint">
+          <span className="hint-pile">
+            Discard {peek.pile + 1} ·{" "}
+            <button type="button" className="pd-hint-link" onClick={() => openPlace(peek.tile.iso)}>
+              Details
+            </button>
+          </span>
+          <b>{gamePlaceInfo(game, peek.tile).name}</b>
+          {turn.destination && <span className="hint-kind">{fitsWhere(turn.destination, peek.tile)}</span>}
+          <span className="hint-acts">
+            <button
+              type="button"
+              className="btn primary"
+              disabled={busy}
+              onClick={() => {
+                setPeek(null);
+                draw(pile);
+              }}
+            >
+              Take it
+            </button>
+            <button type="button" className="btn" onClick={() => setPeek(null)}>
+              Cancel
+            </button>
+          </span>
+        </div>
+      </div>
+    );
+  }
 
   if (variant === "compact") {
     return (

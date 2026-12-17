@@ -1,4 +1,4 @@
-import { ActivityPanel } from "../activity/ActivityPanel";
+import { HalfFeed } from "../containers/HalfFeed";
 import { RoutePlacement, RoutePosControl } from "../containers/RoutePlacement";
 import { useGame } from "../hooks/GameSessionContext";
 import { useLayoutPrefs } from "../hooks/useLayoutPrefs";
@@ -25,7 +25,7 @@ export function HalfGameLayout() {
 
   const feed = (
     <GlassPanel className="h-feed">
-      <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} />
+      <HalfFeed prefs={prefs} setPref={setPref} />
     </GlassPanel>
   );
 

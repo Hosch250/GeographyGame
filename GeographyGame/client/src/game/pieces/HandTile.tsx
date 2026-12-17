@@ -1,14 +1,13 @@
-import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
 import { Tile } from "./Tile";
 
 /**
- * The tile in your hand, floating; flips in whenever a new tile arrives. With an empty hand it previews the
- * discard you are hovering, or shows the "No tile in hand" placeholder.
+ * The tile in your hand, floating; flips in whenever a new tile arrives. With an empty hand it shows the
+ * "No tile in hand" placeholder, even while you preview a discard: the previewed pile is outlined instead, so
+ * the preview never looks like a tile you hold.
  */
 export function HandTile({ width }: { width: number }) {
   const { hand } = useTurn();
-  const { peek } = usePeek();
 
   if (hand) {
     return (
@@ -16,10 +15,6 @@ export function HandTile({ width }: { width: number }) {
         <Tile tile={hand} width={width} states={["inHand"]} />
       </div>
     );
-  }
-
-  if (peek) {
-    return <Tile tile={peek.tile} width={width} states={["peek"]} title={`Top of Discard ${peek.pile + 1}`} />;
   }
 
   return (

@@ -3,6 +3,8 @@ import type { ViewState } from "./useViewState";
 
 export type RoutePos = "bottom" | "left";
 export type SheetTab = "route" | "activity";
+/** Half desktop's feed panel: the tile details or the activity feed. */
+export type FeedTab = "hand" | "activity";
 
 export type LayoutPrefs = {
   routePos: RoutePos;
@@ -11,6 +13,7 @@ export type LayoutPrefs = {
   feedOpen: boolean;
   sheetOpen: boolean;
   sheetTab: SheetTab;
+  feedTab: FeedTab;
 };
 
 const DEFAULTS: LayoutPrefs = {
@@ -20,6 +23,7 @@ const DEFAULTS: LayoutPrefs = {
   feedOpen: false,
   sheetOpen: false,
   sheetTab: "route",
+  feedTab: "hand",
 };
 
 const key = (view: ViewState) => `geographygame.layout.${view}`;
