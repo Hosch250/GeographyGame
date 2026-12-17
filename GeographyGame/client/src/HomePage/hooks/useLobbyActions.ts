@@ -3,17 +3,23 @@ import { useNavigate } from "react-router-dom";
 import type { GamesApi } from "../../api/games";
 import { ApiError } from "../../api/http";
 import type { JoinableGame, Me } from "../../api/types";
-import type { LobbyMode } from "../components/ModeTabs";
 import { DESTINATIONS, destinationFor, gameRegionFor } from "../destinations";
 import { availableRegions } from "../regions";
 
-/** Whether an open game is one the lobby's mode plays: a destination for "trip", a region for "chain". */
-export const isModeGame = (game: JoinableGame, mode: LobbyMode) => !!destinationFor(game.region) === (mode === "trip");
+/** Which decks the lobby is showing: every deck, the border chains (continents) or the trips (destinations). */
+export type DeckScope = "all" | "chain" | "trip";
+
+/** The decks a scope covers, by TileSet. */
+export const scopeTileSets = (scope: DeckScope) => [
+  ...(scope === "trip" ? [] : availableRegions().map((r) => r.tileSet)),
+  ...(scope === "chain" ? [] : DESTINATIONS.map((d) => d.tileSet)),
+];
 
 export type PendingAction =
   | { kind: "create"; tileSet: number }
   | { kind: "join"; gameId: string }
-  | { kind: "quick" };
+  /** `tileSet` when it was one deck's quick join, not the lobby's. */
+  | { kind: "quick"; tileSet?: number };
 
 const QUICK_JOIN_ATTEMPTS = 3;
 
@@ -81,14 +87,14 @@ export default function useLobbyActions(
   );
 
   /**
-   * Join the most recently active open game of the lobby's mode (a region or a destination); fall through on races;
-   * otherwise start one with a random region or destination.
+   * Join the most recently active open game of one of `tileSets`; fall through on races; otherwise start one with a
+   * random deck of them. `deck` marks a single deck's quick join, for its pending state.
    */
   const quickJoin = useCallback(
-    (games: JoinableGame[], mode: LobbyMode) =>
-      run({ kind: "quick" }, async (api, me) => {
+    (games: JoinableGame[], tileSets: number[], deck?: number) =>
+      run({ kind: "quick", tileSet: deck }, async (api, me) => {
         const candidates = games
-          .filter((game) => isModeGame(game, mode))
+          .filter((game) => tileSets.includes(game.region))
           .sort((a, b) => b.lastActiveOn.getTime() - a.lastActiveOn.getTime())
           .slice(0, QUICK_JOIN_ATTEMPTS);
 
@@ -104,7 +110,6 @@ export default function useLobbyActions(
           }
         }
 
-        const tileSets = mode === "trip" ? DESTINATIONS.map((d) => d.tileSet) : availableRegions().map((r) => r.tileSet);
         return (await api.createGame(tileSets[Math.floor(Math.random() * tileSets.length)])).id;
       }),
     [run],

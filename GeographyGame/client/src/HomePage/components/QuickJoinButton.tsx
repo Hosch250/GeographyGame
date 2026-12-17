@@ -1,13 +1,16 @@
-import type { LobbyMode } from "./ModeTabs";
+import type { DeckScope } from "../hooks/useLobbyActions";
+
+const SCOPE_NOUN = { all: "game", chain: "border chain", trip: "trip" } as const;
+const SCOPE_RANDOM = { all: "with a random deck", chain: "in a random region", trip: "to a random destination" } as const;
 
 export default function QuickJoinButton({
-  mode,
+  scope,
   openCount,
   disabled,
   pending,
   onClick,
 }: {
-  mode: LobbyMode;
+  scope: DeckScope;
   openCount: number;
   disabled: boolean;
   pending: boolean;
@@ -16,12 +19,8 @@ export default function QuickJoinButton({
   const subtitle = pending
     ? "Finding you a seat…"
     : openCount
-      ? mode === "trip"
-        ? `Join the next open trip · ${openCount} waiting`
-        : `Join the next open game in any region · ${openCount} waiting`
-      : mode === "trip"
-        ? "No open trips: starts one to a random destination"
-        : "No open games: starts one in a random region";
+      ? `Join the next open ${SCOPE_NOUN[scope]} · ${openCount} waiting`
+      : `No open ${SCOPE_NOUN[scope]}s: starts one ${SCOPE_RANDOM[scope]}`;
 
   return (
     <button type="button" className="quick-join" disabled={disabled} onClick={onClick}>
