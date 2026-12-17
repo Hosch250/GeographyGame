@@ -56,6 +56,8 @@ export default function AccountPage() {
   const [filter, setFilter] = useState<Filter>("all");
   const [dialog, setDialog] = useState<Dialog>();
   const [toast, setToast] = useState<string>();
+  // bumped to load the account again: signing up keeps the player id, so `api` alone wouldn't change
+  const [loads, setLoads] = useState(0);
 
   useEffect(() => {
     if (!api) return;
@@ -71,7 +73,7 @@ export default function AccountPage() {
     return () => {
       cancelled = true;
     };
-  }, [api]);
+  }, [api, loads]);
 
   // names were once kept only in the browser: give the account this browser's name, once per load; and a browser
   // signed up before it remembered usernames learns its own
@@ -388,7 +390,10 @@ export default function AccountPage() {
         open={dialog === "login" || dialog === "register" || dialog === "password"}
         mode={dialog === "login" || dialog === "password" ? dialog : "register"}
         onDone={(message) => {
-          if (dialog !== "password") setAccount(undefined);
+          if (dialog !== "password") {
+            setAccount(undefined);
+            setLoads((n) => n + 1);
+          }
           setDialog(undefined);
           setToast(message);
         }}
