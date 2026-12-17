@@ -1,6 +1,6 @@
 # Deploys one built image to one environment: applies the database migrations, then rolls out the image.
-# Called by deploy.yml. Each GitHub environment (development, production) holds its own Azure login, database
-# connection and resource names, so the two never share a database.
+# Called by deploy.yml. Each GitHub environment (development, production) holds its own Azure login and resource
+# names, so the two never share a database. No step uses a password: the Azure login also signs in to SQL.
 name: Deploy to an environment
 
 on:
@@ -45,8 +45,15 @@ jobs:
           az sql server firewall-rule create -g "${{ vars.AZURE_RESOURCE_GROUP }}" -s "${{ vars.AZURE_SQL_SERVER }}" \
             -n "github-${{ github.run_id }}" --start-ip-address "$ip" --end-ip-address "$ip" -o none
       - name: Apply migrations
-        # the free database may be paused; the bundle's connection retries give it time to resume
-        run: ./efbundle --connection "${{ secrets.DB_CONNECTION_STRING }}"
+        # No password: "Active Directory Default" signs in with the Azure CLI login above, as the deploy identity,
+        # which has db_owner in the database. The free database may be paused; the bundle's connection retries
+        # give it time to resume.
+        env:
+          CONNECTION: >-
+            Server=tcp:${{ vars.AZURE_SQL_SERVER }}.database.windows.net,1433;
+            Initial Catalog=${{ vars.AZURE_SQL_DATABASE || 'GeographyGame' }};
+            Authentication=Active Directory Default;Encrypt=True;Connect Timeout=60;
+        run: ./efbundle --connection "$CONNECTION"
       - name: Close the database firewall
         if: always()
         run: |

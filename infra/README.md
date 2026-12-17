@@ -34,45 +34,46 @@ replica without adding a backplane (Azure SignalR Service or Redis).
 
 ## Setting up an environment
 
-Do these steps once for development now, and again for production when it's time. `STAGE` is `dev` or `prod`.
+Do these steps once for development now, and again for production when it's time. The commands are PowerShell
+(Windows PowerShell 5.1 or PowerShell 7), run from the repository root with the Azure CLI signed in (`az login`).
+If Windows refuses to run the scripts, start them with `powershell -ExecutionPolicy Bypass -File .\infra\<script>.ps1 …`.
 
 1. **Budget alert first.** Neither subscription has a spending limit. In the Azure portal, open *Cost Management →
    Budgets* for the subscription and add a budget of $1 a month with an email alert at 100%.
 
-2. **Provision Azure.** From a bash shell with the Azure CLI signed in (`az login`):
+2. **Provision Azure** with [provision.ps1](provision.ps1):
 
-   ```bash
-   export SUBSCRIPTION='Pay-As-You-Go Dev/Test'   # production: 'Azure subscription'
-   export SQL_ADMIN_PASSWORD='…'                  # 12+ characters: upper, lower, digit, symbol
-   export GHCR_USER='<github user>'
-   export GHCR_TOKEN='<token with read:packages>' # lets the app pull the private image
-   export FEEDBACK_REVIEW_KEY='…'                 # key for reading player feedback; one per environment
-   bash infra/provision.sh dev                    # production: prod
+   ```powershell
+   # development
+   .\infra\provision.ps1 -Stage dev -Subscription 'Pay-As-You-Go Dev/Test' -GhcrUser <github user>
+   # production, later
+   .\infra\provision.ps1 -Stage prod -Subscription 'Azure subscription' -GhcrUser <github user>
    ```
 
-   It prints the app URL, the SQL server name and the connection string (password included, so clear the
-   terminal afterwards). The app shows a placeholder page until the first deploy. If the free database is
-   refused on the subscription, replace the `--use-free-limit` options with `--edition Basic` (about $5 a month).
+   There's no SQL password. The SQL server accepts only Microsoft Entra sign-ins, and the account you're signed in
+   with becomes its admin, so you connect to the database (SSMS, Azure Data Studio, the portal's query editor) as
+   yourself. The app gets its own managed identity, and GitHub's deploy identity (step 3) runs the migrations.
 
-3. **Let GitHub Actions deploy** (OpenID Connect, no stored Azure password). Each environment gets its own Azure
-   identity, allowed into its own resource group only. Replace `OWNER/REPO`:
+   The script asks for two secrets without echoing them:
+   - a GitHub token with `read:packages`, so the app can pull the private image;
+   - a key for reading player feedback, different for each environment.
 
-   ```bash
-   STAGE=dev; GH_ENV=development                  # production: STAGE=prod; GH_ENV=production
-   az account set --subscription "$SUBSCRIPTION"
-   SUB=$(az account show --query id -o tsv)
-   APP_ID=$(az ad app create --display-name "geographygame-deploy-$STAGE" --query appId -o tsv)
-   az ad sp create --id "$APP_ID" -o none
-   az ad app federated-credential create --id "$APP_ID" --parameters "{
-     \"name\": \"github-$GH_ENV\",
-     \"issuer\": \"https://token.actions.githubusercontent.com\",
-     \"subject\": \"repo:OWNER/REPO:environment:$GH_ENV\",
-     \"audiences\": [\"api://AzureADTokenExchange\"]
-   }"
-   az role assignment create --assignee "$APP_ID" --role Contributor \
-     --scope "/subscriptions/$SUB/resourceGroups/geographygame-$STAGE" -o none
-   echo "AZURE_CLIENT_ID=$APP_ID  AZURE_TENANT_ID=$(az account show --query tenantId -o tsv)  AZURE_SUBSCRIPTION_ID=$SUB"
+   They can't contain `& | < > ^ %` or `"`, because `az` runs through cmd.exe on Windows. To skip the prompts, set
+   `$env:GHCR_TOKEN` and `$env:FEEDBACK_REVIEW_KEY` first.
+
+   It prints the app URL, the SQL server name, and the SQL for step 5. The app shows a placeholder page until the
+   first deploy. If the free database is refused on the subscription, replace the `--use-free-limit` options in
+   the script with `--edition Basic` (about $5 a month).
+
+3. **Let GitHub Actions deploy** (OpenID Connect, no stored Azure password) with
+   [github-login.ps1](github-login.ps1). Each environment gets its own Azure identity, allowed into its own resource
+   group only:
+
+   ```powershell
+   .\infra\github-login.ps1 -Stage dev -Subscription 'Pay-As-You-Go Dev/Test' -Repo <owner>/<repo>
    ```
+
+   It prints the three Azure secrets for the GitHub environment. Running it again reuses what it made.
 
 4. **In the GitHub repository** (*Settings → Environments*), create the environment (`development` or
    `production`) and add:
@@ -82,14 +83,31 @@ Do these steps once for development now, and again for production when it's time
    | Secret | `AZURE_CLIENT_ID` | from step 3 |
    | Secret | `AZURE_TENANT_ID` | from step 3 |
    | Secret | `AZURE_SUBSCRIPTION_ID` | from step 3 |
-   | Secret | `DB_CONNECTION_STRING` | printed by step 2 |
    | Variable | `AZURE_RESOURCE_GROUP` | `geographygame-dev` or `geographygame-prod` |
    | Variable | `AZURE_SQL_SERVER` | printed by step 2 |
    | Variable | `AZURE_CONTAINER_APP` | `geographygame-dev` or `geographygame-prod` |
+   | Variable (optional) | `AZURE_SQL_DATABASE` | only if you changed the database name from `GeographyGame` |
 
    For `production`, also turn on *Required reviewers* (yourself), so a production deploy waits for a click.
 
-5. **First deploy.** Development: push to `main`, or run *Actions → Deploy → Run workflow* with `development`.
+5. **Database users.** The app's identity and the deploy identity need users in the database, and only an admin
+   connected to the database can create them (the Azure CLI can't). Once step 3 has run: in the Azure portal,
+   open the database, choose *Query editor*, sign in with your account (allow your IP address if it asks), and
+   run the SQL that step 2 printed. For dev it is:
+
+   ```sql
+   CREATE USER [geographygame-dev] FROM EXTERNAL PROVIDER;
+   ALTER ROLE db_datareader ADD MEMBER [geographygame-dev];
+   ALTER ROLE db_datawriter ADD MEMBER [geographygame-dev];
+   CREATE USER [geographygame-deploy-dev] FROM EXTERNAL PROVIDER;
+   ALTER ROLE db_owner ADD MEMBER [geographygame-deploy-dev];
+   ```
+
+   The app can read and write game data; the deploy identity can also change the schema, which migrations need.
+   Allowing your IP address adds a firewall rule for it; delete it afterwards under the SQL server's
+   *Networking* page if you don't want it kept.
+
+6. **First deploy.** Development: push to `main`, or run *Actions → Deploy → Run workflow* with `development`.
    Production: run it with `production`. Each run:
    - runs the client lint and build, and the .NET tests;
    - builds the image and pushes it to `ghcr.io/<owner>/geographygame:<commit>`;
@@ -97,12 +115,12 @@ Do these steps once for development now, and again for production when it's time
      that step;
    - rolls out the new image.
 
-6. **Custom domain (optional, usually production only).** Add a CNAME from your domain to the app's
+7. **Custom domain (optional, usually production only).** Add a CNAME from your domain to the app's
    `*.azurecontainerapps.io` name and a TXT record `asuid.<subdomain>` with the app's domain verification ID, then:
 
-   ```bash
+   ```powershell
    az containerapp hostname add -g geographygame-prod -n geographygame-prod --hostname play.example.com
-   az containerapp hostname bind -g geographygame-prod -n geographygame-prod --hostname play.example.com \
+   az containerapp hostname bind -g geographygame-prod -n geographygame-prod --hostname play.example.com `
      --environment geographygame-prod-env --validation-method CNAME
    ```
 
@@ -122,10 +140,10 @@ Commands use dev; swap in `prod` for production.
 
 ## Building the image locally
 
-```bash
+```powershell
 docker build -t geographygame .
-docker run --rm -p 8080:8080 \
-  -e ConnectionStrings__Database='Server=host.docker.internal,1433;Initial Catalog=GeographyGame;User ID=…;Password=…;TrustServerCertificate=True' \
+docker run --rm -p 8080:8080 `
+  -e 'ConnectionStrings__Database=Server=host.docker.internal,1433;Initial Catalog=GeographyGame;User ID=…;Password=…;TrustServerCertificate=True' `
   geographygame
 ```
 
