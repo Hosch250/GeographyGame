@@ -82,6 +82,12 @@ public class GameManager(ISqlContext sqlContext)
         var dbRecord = await sqlContext.Games.Include(i => i.Events).FirstOrDefaultAsync(f => f.Id == id)
             ?? throw new GameNotFoundException(id.ToTinyUuid());
 
+        return (dbRecord, Replay(dbRecord));
+    }
+
+    /// <summary>Rebuilds a game from its stored events, which must be loaded.</summary>
+    public static Game Replay(DbGame dbRecord)
+    {
         var game = new Game(dbRecord.Id);
         foreach (var ev in dbRecord.Events.OrderBy(o => o.Id))
         {
@@ -89,7 +95,7 @@ public class GameManager(ISqlContext sqlContext)
             Apply(game, new GameEvent(ev.Actor, (GameEventType)ev.EventType, ev.EventData!), isReplay: true, DateTime.SpecifyKind(ev.CreatedOn, DateTimeKind.Utc));
         }
 
-        return (dbRecord, game);
+        return game;
     }
 
     /// <summary>

@@ -339,10 +339,16 @@
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 12px;
+}
+/* on a narrow screen the links drop below the heading instead of squeezing it */
+.lobby .start-head h1 {
+  flex-shrink: 0;
 }
 .lobby .start-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 .lobby .atlas-link {

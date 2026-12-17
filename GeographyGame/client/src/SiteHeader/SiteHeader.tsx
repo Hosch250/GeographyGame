@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
+import AuthDialog, { type AuthMode } from "../account/AuthDialog";
 import { useUser } from "../user/userContext";
 import NameDialog from "./NameDialog";
 import "./SiteHeader.css";
@@ -28,11 +29,13 @@ function PlayerPill() {
   const name = me.name.trim();
 
   return (
-    <div className="player-pill">
-      <span className="avatar" aria-hidden="true">
-        {(name[0] ?? "?").toUpperCase()}
-      </span>
-      <span className={name ? "name" : "name unset"}>{name || "No name yet"}</span>
+    <div className={me.username ? "player-pill" : "player-pill guest"}>
+      <Link to="/account" className="pill-account" title="Your account: stats and stamps">
+        <span className="avatar" aria-hidden="true" style={me.color ? ({ background: me.color } as CSSProperties) : undefined}>
+          {(name[0] ?? "?").toUpperCase()}
+        </span>
+        <span className={name ? "name" : "name unset"}>{name || "No name yet"}</span>
+      </Link>
       <button type="button" onClick={() => setEditing(true)} aria-label="Edit your name">
         Edit
       </button>
@@ -48,11 +51,59 @@ function PlayerPill() {
   );
 }
 
+/** Guests can log in or sign up from any page; once signed in only the player pill shows. */
+function AuthButtons() {
+  const { me } = useUser();
+  const [mode, setMode] = useState<AuthMode>();
+  const [notice, setNotice] = useState<string>();
+
+  useEffect(() => {
+    if (!notice) return;
+    const timer = setTimeout(() => setNotice(undefined), 4000);
+    return () => clearTimeout(timer);
+  }, [notice]);
+
+  if (!me) return null;
+
+  return (
+    <>
+      {!me.username && (
+        <>
+          <button type="button" className="header-auth login" onClick={() => setMode("login")}>
+            Log in
+          </button>
+          <button type="button" className="header-auth signup" onClick={() => setMode("register")}>
+            Sign up
+          </button>
+        </>
+      )}
+      <AuthDialog
+        key={mode ?? "closed"}
+        open={!!mode}
+        mode={mode ?? "login"}
+        onDone={(message) => {
+          setMode(undefined);
+          setNotice(message);
+        }}
+        onClose={() => setMode(undefined)}
+      />
+      {notice && (
+        <div className="header-toast" role="status" onClick={() => setNotice(undefined)}>
+          {notice}
+        </div>
+      )}
+    </>
+  );
+}
+
 export default function SiteHeader() {
   return (
     <header className="site-header">
       <Brand />
-      <PlayerPill />
+      <div className="header-end">
+        <AuthButtons />
+        <PlayerPill />
+      </div>
     </header>
   );
 }

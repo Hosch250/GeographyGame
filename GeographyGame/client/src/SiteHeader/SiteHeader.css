@@ -29,6 +29,54 @@
   height: 30px;
 }
 
+.header-end {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+/* Log in and Sign up, for guests */
+.header-auth {
+  flex: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 20px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 14px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.header-auth:hover {
+  border-color: var(--accent);
+}
+
+.header-auth.signup {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1a1a1a;
+}
+
+.header-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 50;
+  transform: translateX(-50%);
+  background: #fff;
+  color: #1b2a41;
+  padding: 11px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 650;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
 .player-pill {
   display: flex;
   align-items: center;
@@ -51,6 +99,25 @@
   place-items: center;
   font-weight: 800;
   font-size: 14px;
+}
+
+.player-pill .pill-account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+.player-pill .pill-account:hover .name {
+  text-decoration: underline;
+}
+
+.player-pill .pill-account:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .player-pill .name {
@@ -149,5 +216,19 @@
 
   .player-pill button {
     padding: 5px 10px;
+  }
+
+  /* room for Sign up beside the pill: a guest's pill is just their initial and Edit, and Log in is a link in the dialog */
+  .header-end {
+    gap: 8px;
+  }
+
+  .header-auth {
+    padding: 7px 12px;
+  }
+
+  .header-auth.login,
+  .player-pill.guest .name {
+    display: none;
   }
 }

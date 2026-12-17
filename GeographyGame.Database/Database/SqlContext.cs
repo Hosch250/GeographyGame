@@ -8,6 +8,7 @@ public interface ISqlContext
 {
     DbSet<Game> Games { get; set; }
     DbSet<Feedback> Feedback { get; set; }
+    DbSet<Account> Accounts { get; set; }
 
     Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade Database { get; }
     Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
@@ -17,18 +18,26 @@ public class SqlContext(DbContextOptions<SqlContext> options) : DbContext(option
 {
     public DbSet<Game> Games { get; set; }
     public DbSet<Feedback> Feedback { get; set; }
+    public DbSet<Account> Accounts { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Game>(e =>
         {
-            e.OwnsMany(e => e.Events, e => e.Property(e => e.EventData)
-                .HasConversion(
-                    v => JsonSerializer.Serialize(v),
-                    v => JsonDocument.Parse(v)
-                )
-                .HasJsonPropertyName("EventData"));
+            e.OwnsMany(e => e.Events, e =>
+            {
+                e.Property(e => e.EventData)
+                    .HasConversion(
+                        v => JsonSerializer.Serialize(v),
+                        v => JsonDocument.Parse(v)
+                    )
+                    .HasJsonPropertyName("EventData");
+                // finds the games a player took part in, for their account
+                e.HasIndex(e => e.Actor);
+            });
         });
+
+        modelBuilder.Entity<Account>(e => e.HasIndex(a => a.NormalizedUsername).IsUnique());
 
         modelBuilder.Entity<Feedback>(e =>
         {

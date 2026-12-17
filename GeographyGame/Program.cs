@@ -34,6 +34,7 @@ builder.Services.AddAuthentication("BasicAuthentication")
 builder.Services.AddAuthorization();
 
 builder.Services.AddProblemDetails();
+builder.Services.AddAccountRateLimits();
 builder.Services.AddExceptionHandler<GameExceptionHandler>();
 
 builder.Services.AddDatabase(builder.Configuration);
@@ -59,6 +60,7 @@ app.UseCors("allowClientOrigins");
 
 app.UseAuthentication();
 app.UseAuthorization();
+app.UseRateLimiter();
 app.MapHub<GameHub>("/gameHub");
 
 app.MapGet("/api/me", (HttpContext context) =>
@@ -121,6 +123,7 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
 });
 
 app.MapFeedback();
+app.MapAccount();
 
 app.MapFallbackToFile("/index.html");
 
@@ -132,23 +135,4 @@ static Guid GetUserId(ClaimsPrincipal user) => Guid.Parse(user.FindFirstValue(Cl
 static Guid ParseGameId(string gameId) =>
     gameId.TryFromTinyUuid(out var id) ? id : throw new GameNotFoundException(gameId);
 
-static string GetPlayerName(HttpContext context)
-{
-    var cookieValue = context.Request.Cookies["user"];
-    if (cookieValue is null)
-    {
-        return string.Empty;
-    }
-
-    try
-    {
-        using var results = JsonDocument.Parse(cookieValue);
-        return results.RootElement.TryGetProperty("name", out var name) && name.ValueKind == JsonValueKind.String
-            ? name.GetString()!
-            : string.Empty;
-    }
-    catch (JsonException)
-    {
-        return string.Empty;
-    }
-}
+static string GetPlayerName(HttpContext context) => UserCookie.Name(context);

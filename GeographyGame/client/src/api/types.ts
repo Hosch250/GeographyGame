@@ -3,6 +3,10 @@
 export type Me = {
   userId: string;
   name: string;
+  /** The avatar colour picked on the account page; absent until one is picked. */
+  color?: string;
+  /** The account's login name once the player has signed up or logged in; absent for a guest. */
+  username?: string;
 };
 
 export type JoinableGame = {

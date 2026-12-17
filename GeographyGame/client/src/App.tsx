@@ -9,6 +9,7 @@ import UserProvider from "./user/UserProvider";
 const AtlasPage = lazy(() => import("./atlas/AtlasPage"));
 // the owner reads player feedback here; nothing links to it
 const FeedbackReviewPage = lazy(() => import("./feedback/FeedbackReviewPage"));
+const AccountPage = lazy(() => import("./account/AccountPage"));
 
 function Layout() {
   return (
@@ -24,7 +25,15 @@ const router = createBrowserRouter([
     element: <Layout />,
     children: [
       { index: true, element: <HomePage /> },
-      // a static path, so it wins over :gameId
+      // static paths, so they win over :gameId
+      {
+        path: "account",
+        element: (
+          <Suspense fallback={null}>
+            <AccountPage />
+          </Suspense>
+        ),
+      },
       {
         path: "feedback",
         element: (
