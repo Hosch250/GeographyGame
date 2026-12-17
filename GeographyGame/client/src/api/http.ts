@@ -26,8 +26,9 @@ export async function request<T>(
   path: string,
   userId?: string,
   body?: object,
+  extraHeaders?: Record<string, string>,
 ): Promise<T> {
-  const headers: HeadersInit = {};
+  const headers: Record<string, string> = { ...extraHeaders };
   if (userId) headers.Authorization = `Basic ${userId}`;
   if (body) headers["Content-Type"] = "application/json";
 

@@ -8,6 +8,7 @@
     <SpaProxyServerUrl>http://localhost:5173</SpaProxyServerUrl>
     <SpaProxyLaunchCommand>npm run dev</SpaProxyLaunchCommand>
     <DefaultItemExcludes>$(DefaultItemExcludes);$(SpaRoot)node_modules\**</DefaultItemExcludes>
+    <UserSecretsId>1a8f5bc0-799d-4fa6-a0af-374a130ccc3d</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

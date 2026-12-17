@@ -14,6 +14,8 @@ internal sealed class GameExceptionHandler(IProblemDetailsService problemDetails
         {
             GameRuleException => (StatusCodes.Status400BadRequest, "Invalid move", exception.Message),
             JsonException => (StatusCodes.Status400BadRequest, "Invalid request body", exception.Message),
+            // a body that doesn't bind to the endpoint's parameters, e.g. an unknown enum name
+            BadHttpRequestException bad => (bad.StatusCode, "Invalid request", exception.Message),
             GameNotFoundException => (StatusCodes.Status404NotFound, "Game not found", exception.Message),
             DbUpdateConcurrencyException => (StatusCodes.Status409Conflict, "Game changed", "Another move was made at the same time; refresh and try again."),
             _ => null

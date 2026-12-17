@@ -1,4 +1,5 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import FeedbackLink from "../feedback/FeedbackLink";
 import { ConnectionsSection } from "./PlaceDetails";
 import { useDestinationFactsEntry } from "./useCountryFacts";
 import "./details.css";
@@ -101,6 +102,9 @@ export function DestinationPlaceDetails({
       </div>
       <footer className="pd-foot">
         <span>Written for Geo.Games</span>
+        <FeedbackLink className="feedback-link" context={{ deck, place: code, placeName: title }}>
+          Report a problem
+        </FeedbackLink>
       </footer>
     </article>
   );

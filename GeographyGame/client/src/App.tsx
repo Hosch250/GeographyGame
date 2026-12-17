@@ -7,6 +7,8 @@ import UserProvider from "./user/UserProvider";
 
 // the atlas is a big page with its own map data, so it loads on demand
 const AtlasPage = lazy(() => import("./atlas/AtlasPage"));
+// the owner reads player feedback here; nothing links to it
+const FeedbackReviewPage = lazy(() => import("./feedback/FeedbackReviewPage"));
 
 function Layout() {
   return (
@@ -20,7 +22,18 @@ function Layout() {
 const router = createBrowserRouter([
   {
     element: <Layout />,
-    children: [{ index: true, element: <HomePage /> }],
+    children: [
+      { index: true, element: <HomePage /> },
+      // a static path, so it wins over :gameId
+      {
+        path: "feedback",
+        element: (
+          <Suspense fallback={null}>
+            <FeedbackReviewPage />
+          </Suspense>
+        ),
+      },
+    ],
   },
   // The atlas: an explorable map of every deck, no account or game needed. A static path, so it wins over :gameId.
   {

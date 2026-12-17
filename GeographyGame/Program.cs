@@ -21,7 +21,8 @@ builder.Services.AddCors(options =>
         {
             policy.WithOrigins(builder.Configuration.GetSection("Cors:Origins").Get<string[]>() ?? []);
             // X-Requested-With and X-SignalR-User-Agent are sent by the SignalR client during negotiation
-            policy.WithHeaders("Content-Type", "Authorization", "Content-Length", "X-Requested-With", "X-SignalR-User-Agent");
+            // X-Review-Key carries the feedback review key (FeedbackEndpoints)
+            policy.WithHeaders("Content-Type", "Authorization", "Content-Length", "X-Requested-With", "X-SignalR-User-Agent", FeedbackEndpoints.ReviewKeyHeader);
             policy.WithMethods("OPTIONS", "GET", "POST", "PUT", "DELETE");
             policy.AllowCredentials();
         }
@@ -118,6 +119,8 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
 
     return Results.Ok(new NetworkGame(game, userId));
 });
+
+app.MapFeedback();
 
 app.MapFallbackToFile("/index.html");
 

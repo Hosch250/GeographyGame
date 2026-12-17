@@ -1,4 +1,5 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import FeedbackLink from "../feedback/FeedbackLink";
 import { DECK_GEO, LINK_SUBREGION } from "../game/geo/deckGeo";
 import { VEHICLE_VIEWBOX, vehicleFor, vehicleSvg } from "../game/geo/vehicles";
 import { AtAGlance } from "./AtAGlance";
@@ -405,6 +406,9 @@ export function PlaceDetails({ deck, code, routeIsos, onClose, header, onSelectP
       <footer className="pd-foot">
         <span>{deckFacts ? <>Facts generated <b>{fmtDate(deckFacts.generatedAt)}</b></> : "Facts"}</span>
         <span>Figures show the year they describe</span>
+        <FeedbackLink className="feedback-link" context={{ deck, place: code, placeName: name }}>
+          Report a problem
+        </FeedbackLink>
       </footer>
     </article>
   );

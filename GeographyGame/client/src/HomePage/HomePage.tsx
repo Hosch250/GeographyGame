@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { gamesApi } from "../api/games";
+import FeedbackLink from "../feedback/FeedbackLink";
 import { useUser } from "../user/userContext";
 import DeckList from "./components/DeckList";
 import DeckPreview from "./components/DeckPreview";
@@ -85,9 +86,12 @@ export default function HomePage() {
       <div className="lobby-main">
         <div className="start-head">
           <h1>{HEADINGS[scope].title}</h1>
-          <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
-            🧭 Atlas
-          </Link>
+          <div className="start-links">
+            <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
+              🧭 Atlas
+            </Link>
+            <FeedbackLink className="atlas-link" />
+          </div>
         </div>
         <p className="lead">{HEADINGS[scope].lead}</p>
         <div className={`deck-browser${previewing ? " previewing" : ""}`}>
