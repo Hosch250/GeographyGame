@@ -8,6 +8,8 @@
 
   <ItemGroup>
     <InternalsVisibleTo Include="GeographyGame.Games.Tests" />
+    <!-- the API tests seed finished games by applying events the way the server does -->
+    <InternalsVisibleTo Include="GeographyGame.Tests" />
   </ItemGroup>
 
   <ItemGroup>
