@@ -1,20 +1,34 @@
-// Writes GeographyGame.Games/Decks/<ClassName>.cs from a deck module, so the game's deck matches the balanced one.
+// Writes GeographyGame.Games/Decks/<ClassName>.cs from a deck module, so the game's deck matches the balanced one,
+// and GeographyGame/client/public/destination-facts/<name>.json from details/<name>.json, each place's icon and blurb.
 //   node export-cs.mjs peru spain ...   (no names: every deck in decks.mjs)
-import { writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { templates } from './lib.mjs';
 import { deckNames } from './decks.mjs';
 
 const q = (s) => JSON.stringify(s);
 
+/** details/<name>.json: { CODE: { icon, blurb } } for every place in the deck and nothing else. */
+function readDetails(name, tiles) {
+  const details = JSON.parse(readFileSync(new URL(`./details/${name}.json`, import.meta.url), 'utf8'));
+  const codes = new Set(tiles.map((t) => t.code));
+  const missing = [...codes].filter((c) => !details[c]?.icon || !details[c]?.blurb);
+  const extra = Object.keys(details).filter((c) => !codes.has(c));
+  if (missing.length || extra.length) {
+    throw new Error(`details/${name}.json: missing icon or blurb for [${missing}], unknown codes [${extra}]`);
+  }
+  return details;
+}
+
 async function exportDeck(name) {
   const { meta, areas, buildDeck } = await import(`./${name}.mjs`);
   const tiles = buildDeck();
+  const details = readDetails(name, tiles);
   const lines = [];
   for (const [area, places] of Object.entries(areas)) {
     lines.push(`        // ${area}`);
     for (const [code] of places) {
       const t = tiles.find((x) => x.code === code);
-      lines.push(`        new(${q(t.name)}, ${q(t.code)}, ${t.count}, [${[...t.borders].sort().map(q).join(', ')}]),`);
+      lines.push(`        new(${q(t.name)}, ${q(t.code)}, ${t.count}, [${[...t.borders].sort().map(q).join(', ')}], ${q(details[code].icon)}),`);
     }
   }
   lines[lines.length - 1] = lines[lines.length - 1].replace(/,$/, '');
@@ -79,6 +93,15 @@ ${lines.join('\n')}
 }
 `;
   writeFileSync(new URL(`../../GeographyGame.Games/Decks/${meta.className}.cs`, import.meta.url), cs);
+
+  const factsDir = new URL('../../GeographyGame/client/public/destination-facts/', import.meta.url);
+  mkdirSync(factsDir, { recursive: true });
+  const facts = {
+    deck: name,
+    title: meta.title,
+    tiles: Object.fromEntries(tiles.map((t) => [t.code, { name: t.name, icon: details[t.code].icon, blurb: details[t.code].blurb }])),
+  };
+  writeFileSync(new URL(`${name}.json`, factsDir), JSON.stringify(facts, null, 2) + '\n');
   console.log(`${meta.className}: ${tiles.length} places, ${total} tiles, ${fullCount} full`);
 }
 

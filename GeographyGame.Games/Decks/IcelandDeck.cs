@@ -25,98 +25,98 @@ public static class IcelandDeck
 
     private static readonly Tile[] tiles = [
         // reykjavik
-        new("Hallgrímskirkja", "HAL", 2, ["HRA", "LAU", "PER", "THI"]),
-        new("Laugavegur nightlife", "LAU", 2, ["GLY", "HAL", "HAR"]),
+        new("Hallgrímskirkja", "HAL", 2, ["HRA", "LAU", "PER", "THI"], "⛪"),
+        new("Laugavegur nightlife", "LAU", 2, ["GLY", "HAL", "HAR"], "🍻"),
         // harbour
-        new("Harpa concert hall", "HAR", 2, ["LAU", "SUN", "WHA"]),
-        new("Sun Voyager & the old harbour", "SUN", 2, ["ARN", "HAR", "KEF", "WHA"]),
-        new("Whale watching from Reykjavík", "WHA", 2, ["HAR", "SUN"]),
+        new("Harpa concert hall", "HAR", 2, ["LAU", "SUN", "WHA"], "🎼"),
+        new("Sun Voyager & the old harbour", "SUN", 2, ["ARN", "HAR", "KEF", "WHA"], "⛵"),
+        new("Whale watching from Reykjavík", "WHA", 2, ["HAR", "SUN"], "🐋"),
         // perlan
-        new("Perlan", "PER", 2, ["$DF", "HAL", "KEF", "RDL", "SKL"]),
+        new("Perlan", "PER", 2, ["$DF", "HAL", "KEF", "RDL", "SKL"], "🧊"),
         // skyLagoon
-        new("Sky Lagoon", "SKL", 2, ["PER"]),
+        new("Sky Lagoon", "SKL", 2, ["PER"], "♨️"),
         // reykjanes
-        new("Keflavík Airport", "KEF", 2, ["BLU", "PER", "REY", "SUN"]),
-        new("Blue Lagoon", "BLU", 2, ["KEF", "REY"]),
-        new("Reykjanes volcanoes & the bridge between continents", "REY", 2, ["BLU", "FAG", "KEF"]),
+        new("Keflavík Airport", "KEF", 2, ["BLU", "PER", "REY", "SUN"], "✈️"),
+        new("Blue Lagoon", "BLU", 2, ["KEF", "REY"], "♨️"),
+        new("Reykjanes volcanoes & the bridge between continents", "REY", 2, ["BLU", "FAG", "KEF"], "🌋"),
         // goldenCircle
-        new("Þingvellir National Park", "THI", 2, ["GEY", "GUL", "HAL", "SIL"]),
-        new("Silfra snorkelling", "SIL", 2, ["GEY", "GUL", "THI"]),
-        new("Geysir & Strokkur", "GEY", 2, ["GUL", "SIL", "THI"]),
-        new("Gullfoss", "GUL", 2, ["GEY", "KRL", "LAJ", "SEC", "SIL", "THI"]),
+        new("Þingvellir National Park", "THI", 2, ["GEY", "GUL", "HAL", "SIL"], "🏛️"),
+        new("Silfra snorkelling", "SIL", 2, ["GEY", "GUL", "THI"], "🤿"),
+        new("Geysir & Strokkur", "GEY", 2, ["GUL", "SIL", "THI"], "💨"),
+        new("Gullfoss", "GUL", 2, ["GEY", "KRL", "LAJ", "SEC", "SIL", "THI"], "💦"),
         // kerid
-        new("Kerið crater", "KER", 2, ["RDL", "SEC"]),
-        new("Secret Lagoon (Flúðir)", "SEC", 2, ["GUL", "KER", "LML"]),
+        new("Kerið crater", "KER", 2, ["RDL", "SEC"], "🌋"),
+        new("Secret Lagoon (Flúðir)", "SEC", 2, ["GUL", "KER", "LML"], "♨️"),
         // hveragerdi
-        new("Reykjadalur hot river hike", "RDL", 2, ["KER", "PER", "SEL"]),
+        new("Reykjadalur hot river hike", "RDL", 2, ["KER", "PER", "SEL"], "♨️"),
         // southCoast
-        new("Seljalandsfoss", "SEL", 2, ["DYR", "RDL", "SKO", "SOL", "THO", "VES", "VIK"]),
-        new("Skógafoss", "SKO", 2, ["DYR", "SEL", "SOL", "VIK"]),
-        new("Sólheimajökull glacier hike", "SOL", 2, ["DYR", "KAT", "SEL", "SKO", "VIK"]),
+        new("Seljalandsfoss", "SEL", 2, ["DYR", "RDL", "SKO", "SOL", "THO", "VES", "VIK"], "💦"),
+        new("Skógafoss", "SKO", 2, ["DYR", "SEL", "SOL", "VIK"], "🌈"),
+        new("Sólheimajökull glacier hike", "SOL", 2, ["DYR", "KAT", "SEL", "SKO", "VIK"], "🧊"),
         // vik
-        new("Dyrhólaey", "DYR", 2, ["SEL", "SKO", "SOL", "VIK"]),
-        new("Reynisfjara black sand beach (Vík)", "VIK", 2, ["$R1", "DYR", "FJA", "KAT", "NOR", "SEL", "SKO", "SOL"]),
+        new("Dyrhólaey", "DYR", 2, ["SEL", "SKO", "SOL", "VIK"], "🌉"),
+        new("Reynisfjara black sand beach (Vík)", "VIK", 2, ["$R1", "DYR", "FJA", "KAT", "NOR", "SEL", "SKO", "SOL"], "🖤"),
         // westman
-        new("Westman Islands (Heimaey) puffins", "VES", 2, ["SEL"]),
+        new("Westman Islands (Heimaey) puffins", "VES", 2, ["SEL"], "🐦"),
         // highlands
-        new("Þórsmörk", "THO", 2, ["LML", "SEL"]),
-        new("Landmannalaugar", "LML", 2, ["KRL", "SEC", "THO"]),
+        new("Þórsmörk", "THO", 2, ["LML", "SEL"], "🏞️"),
+        new("Landmannalaugar", "LML", 2, ["KRL", "SEC", "THO"], "🏔️"),
         // skaftafell
-        new("Skaftafell & Svartifoss", "SKA", 2, ["FJA", "ICE", "JOK"]),
-        new("Fjaðrárgljúfur canyon", "FJA", 2, ["SKA", "VIK"]),
+        new("Skaftafell & Svartifoss", "SKA", 2, ["FJA", "ICE", "JOK"], "💦"),
+        new("Fjaðrárgljúfur canyon", "FJA", 2, ["SKA", "VIK"], "🏞️"),
         // jokulsarlon
-        new("Jökulsárlón glacier lagoon & Diamond Beach", "JOK", 2, ["$R1", "HOF", "ICE", "SKA"]),
-        new("Vatnajökull ice cave tour", "ICE", 2, ["JOK", "SKA"]),
+        new("Jökulsárlón glacier lagoon & Diamond Beach", "JOK", 2, ["$R1", "HOF", "ICE", "SKA"], "🧊"),
+        new("Vatnajökull ice cave tour", "ICE", 2, ["JOK", "SKA"], "🧊"),
         // hofn
-        new("Höfn", "HOF", 2, ["EGI", "JOK", "STO"]),
-        new("Stokksnes & Vestrahorn", "STO", 2, ["HOF"]),
+        new("Höfn", "HOF", 2, ["EGI", "JOK", "STO"], "🦞"),
+        new("Stokksnes & Vestrahorn", "STO", 2, ["HOF"], "⛰️"),
         // eastfjords
-        new("Egilsstaðir", "EGI", 2, ["$DF", "$R1", "HOF", "MYV", "SEY", "STE"]),
-        new("Seyðisfjörður", "SEY", 2, ["EGI", "STE"]),
-        new("Stuðlagil canyon", "STE", 2, ["DET", "EGI", "SEY"]),
+        new("Egilsstaðir", "EGI", 2, ["$DF", "$R1", "HOF", "MYV", "SEY", "STE"], "🌲"),
+        new("Seyðisfjörður", "SEY", 2, ["EGI", "STE"], "🌈"),
+        new("Stuðlagil canyon", "STE", 2, ["DET", "EGI", "SEY"], "🏞️"),
         // diamondCircle
-        new("Dettifoss", "DET", 2, ["ASB", "HUS", "HVE", "STE"]),
-        new("Ásbyrgi canyon", "ASB", 2, ["DET", "HUS"]),
-        new("Húsavík whale watching", "HUS", 2, ["AEY", "ASB", "DET"]),
+        new("Dettifoss", "DET", 2, ["ASB", "HUS", "HVE", "STE"], "💦"),
+        new("Ásbyrgi canyon", "ASB", 2, ["DET", "HUS"], "🐴"),
+        new("Húsavík whale watching", "HUS", 2, ["AEY", "ASB", "DET"], "🐋"),
         // myvatn
-        new("Mývatn Nature Baths", "MYV", 2, ["ASK", "DIM", "EGI", "GOD", "HVE", "NOR"]),
-        new("Hverir geothermal area", "HVE", 2, ["DET", "DIM", "GOD", "MYV"]),
-        new("Dimmuborgir lava fields", "DIM", 2, ["GOD", "HVE", "MYV"]),
+        new("Mývatn Nature Baths", "MYV", 2, ["ASK", "DIM", "EGI", "GOD", "HVE", "NOR"], "♨️"),
+        new("Hverir geothermal area", "HVE", 2, ["DET", "DIM", "GOD", "MYV"], "💨"),
+        new("Dimmuborgir lava fields", "DIM", 2, ["GOD", "HVE", "MYV"], "🏚️"),
         // akureyri
-        new("Akureyri", "AEY", 3, ["$DF", "$R1", "FOR", "GOD", "GRI", "HUS", "HVI", "SIG"]),
-        new("Goðafoss", "GOD", 2, ["AEY", "DIM", "FOR", "HVE", "MYV"]),
-        new("Forest Lagoon", "FOR", 2, ["AEY", "GOD"]),
+        new("Akureyri", "AEY", 3, ["$DF", "$R1", "FOR", "GOD", "GRI", "HUS", "HVI", "SIG"], "🏙️"),
+        new("Goðafoss", "GOD", 2, ["AEY", "DIM", "FOR", "HVE", "MYV"], "💦"),
+        new("Forest Lagoon", "FOR", 2, ["AEY", "GOD"], "♨️"),
         // trollPeninsula
-        new("Siglufjörður & the Troll Peninsula", "SIG", 2, ["AEY"]),
+        new("Siglufjörður & the Troll Peninsula", "SIG", 2, ["AEY"], "🐟"),
         // vatnsnes
-        new("Hvítserkur & Vatnsnes seals", "HVI", 2, ["AEY", "HRA"]),
+        new("Hvítserkur & Vatnsnes seals", "HVI", 2, ["AEY", "HRA"], "🦕"),
         // borgarfjordur
-        new("Hraunfossar & Deildartunguhver", "HRA", 2, ["GLY", "HAL", "HVI", "KIR", "LAJ"]),
-        new("Langjökull ice tunnel", "LAJ", 2, ["GUL", "HRA"]),
+        new("Hraunfossar & Deildartunguhver", "HRA", 2, ["GLY", "HAL", "HVI", "KIR", "LAJ"], "💦"),
+        new("Langjökull ice tunnel", "LAJ", 2, ["GUL", "HRA"], "🧊"),
         // snaefellsnes
-        new("Kirkjufell", "KIR", 2, ["ARN", "DJU", "DYN", "HRA"]),
-        new("Arnarstapi & Hellnar", "ARN", 2, ["DJU", "KIR", "SUN"]),
-        new("Djúpalónssandur", "DJU", 2, ["ARN", "KIR"]),
+        new("Kirkjufell", "KIR", 2, ["ARN", "DJU", "DYN", "HRA"], "⛰️"),
+        new("Arnarstapi & Hellnar", "ARN", 2, ["DJU", "KIR", "SUN"], "🌊"),
+        new("Djúpalónssandur", "DJU", 2, ["ARN", "KIR"], "🪨"),
         // westfjords
-        new("Dynjandi", "DYN", 2, ["$DF", "KIR", "LAT"]),
-        new("Látrabjarg bird cliffs", "LAT", 2, ["DYN"]),
+        new("Dynjandi", "DYN", 2, ["$DF", "KIR", "LAT"], "💦"),
+        new("Látrabjarg bird cliffs", "LAT", 2, ["DYN"], "🐦"),
         // katla
-        new("Katla ice cave", "KAT", 2, ["SOL", "VIK"]),
+        new("Katla ice cave", "KAT", 2, ["SOL", "VIK"], "🧊"),
         // glymur
-        new("Glymur waterfall hike", "GLY", 2, ["HRA", "LAU"]),
+        new("Glymur waterfall hike", "GLY", 2, ["HRA", "LAU"], "💦"),
         // fagradalsfjall
-        new("Fagradalsfjall lava fields hike", "FAG", 2, ["REY"]),
+        new("Fagradalsfjall lava fields hike", "FAG", 2, ["REY"], "🌋"),
         // kerlingarfjoll
-        new("Kerlingarfjöll geothermal mountains", "KRL", 2, ["GUL", "LML"]),
+        new("Kerlingarfjöll geothermal mountains", "KRL", 2, ["GUL", "LML"], "♨️"),
         // askja
-        new("Askja caldera & Víti crater", "ASK", 2, ["MYV"]),
+        new("Askja caldera & Víti crater", "ASK", 2, ["MYV"], "🌋"),
         // grimsey
-        new("Grímsey & the Arctic Circle", "GRI", 2, ["AEY"]),
+        new("Grímsey & the Arctic Circle", "GRI", 2, ["AEY"], "🧭"),
         // aurora
-        new("Northern lights hunt", "NOR", 2, ["MYV", "VIK"]),
+        new("Northern lights hunt", "NOR", 2, ["MYV", "VIK"], "🌌"),
         // transport
-        new("Ring Road drive", "$R1", 2, ["AEY", "EGI", "JOK", "VIK"]),
-        new("Domestic flight from Reykjavík", "$DF", 2, ["AEY", "DYN", "EGI", "PER"])
+        new("Ring Road drive", "$R1", 2, ["AEY", "EGI", "JOK", "VIK"], "🚗"),
+        new("Domestic flight from Reykjavík", "$DF", 2, ["AEY", "DYN", "EGI", "PER"], "🛩️")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

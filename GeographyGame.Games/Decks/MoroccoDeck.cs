@@ -25,91 +25,91 @@ public static class MoroccoDeck
 
     private static readonly Tile[] tiles = [
         // casablanca
-        new("Casablanca Mohammed V Airport", "CMN", 3, ["$AB", "$TR", "AGD", "COR", "HAS", "RAK", "TNG"]),
-        new("Hassan II Mosque", "HAS", 2, ["$AB", "$TR", "CMN", "COR", "ELJ"]),
-        new("Casablanca Corniche", "COR", 2, ["$AB", "$TR", "CMN", "HAS"]),
+        new("Casablanca Mohammed V Airport", "CMN", 3, ["$AB", "$TR", "AGD", "COR", "HAS", "RAK", "TNG"], "✈️"),
+        new("Hassan II Mosque", "HAS", 2, ["$AB", "$TR", "CMN", "COR", "ELJ"], "🕌"),
+        new("Casablanca Corniche", "COR", 2, ["$AB", "$TR", "CMN", "HAS"], "🌊"),
         // rabat
-        new("Kasbah of the Udayas", "KAS", 2, ["$AB", "CHL", "HAT"]),
-        new("Hassan Tower & Mausoleum of Mohammed V", "HAT", 2, ["$AB", "$TR", "CHL", "KAS"]),
-        new("Chellah", "CHL", 2, ["$AB", "HAT", "KAS"]),
+        new("Kasbah of the Udayas", "KAS", 2, ["$AB", "CHL", "HAT"], "🏰"),
+        new("Hassan Tower & Mausoleum of Mohammed V", "HAT", 2, ["$AB", "$TR", "CHL", "KAS"], "🕌"),
+        new("Chellah", "CHL", 2, ["$AB", "HAT", "KAS"], "🏛️"),
         // tangier
-        new("Tangier medina & Kasbah", "TNG", 2, ["$AB", "ASI", "CMN", "HER", "TET"]),
-        new("Caves of Hercules & Cap Spartel", "HER", 2, ["$AB", "ASI", "TNG"]),
+        new("Tangier medina & Kasbah", "TNG", 2, ["$AB", "ASI", "CMN", "HER", "TET"], "🏘️"),
+        new("Caves of Hercules & Cap Spartel", "HER", 2, ["$AB", "ASI", "TNG"], "🕳️"),
         // asilah
-        new("Asilah", "ASI", 2, ["HER", "TNG"]),
+        new("Asilah", "ASI", 2, ["HER", "TNG"], "🎨"),
         // tetouan
-        new("Tétouan medina", "TET", 2, ["AKC", "ALH", "CHE", "TNG"]),
+        new("Tétouan medina", "TET", 2, ["AKC", "ALH", "CHE", "TNG"], "🏘️"),
         // chefchaouen
-        new("Chefchaouen blue medina", "CHE", 2, ["AKC", "ALH", "FEZ", "SPM", "TET"]),
-        new("Spanish Mosque at sunset", "SPM", 2, ["AKC", "ALH", "CHE"]),
-        new("Akchour waterfalls", "AKC", 2, ["ALH", "CHE", "SPM", "TET"]),
+        new("Chefchaouen blue medina", "CHE", 2, ["AKC", "ALH", "FEZ", "SPM", "TET"], "🔵"),
+        new("Spanish Mosque at sunset", "SPM", 2, ["AKC", "ALH", "CHE"], "🌅"),
+        new("Akchour waterfalls", "AKC", 2, ["ALH", "CHE", "SPM", "TET"], "💦"),
         // fes
-        new("Fes el-Bali medina", "FEZ", 3, ["$TR", "ATT", "BOU", "CHE", "CHO", "FMT", "IFR", "MEK"]),
-        new("Chouara tannery", "CHO", 2, ["ATT", "BOU", "FEZ"]),
-        new("Bou Inania Madrasa", "BOU", 2, ["ATT", "CHO", "FEZ", "FMT", "MEK"]),
-        new("Al-Attarine Madrasa", "ATT", 2, ["BOU", "CHO", "FEZ"]),
+        new("Fes el-Bali medina", "FEZ", 3, ["$TR", "ATT", "BOU", "CHE", "CHO", "FMT", "IFR", "MEK"], "🏘️"),
+        new("Chouara tannery", "CHO", 2, ["ATT", "BOU", "FEZ"], "🧪"),
+        new("Bou Inania Madrasa", "BOU", 2, ["ATT", "CHO", "FEZ", "FMT", "MEK"], "🕌"),
+        new("Al-Attarine Madrasa", "ATT", 2, ["BOU", "CHO", "FEZ"], "🕌"),
         // merenid
-        new("Merenid Tombs at sunset", "FMT", 2, ["BOU", "FEZ"]),
+        new("Merenid Tombs at sunset", "FMT", 2, ["BOU", "FEZ"], "🌇"),
         // meknes
-        new("Meknes & Bab Mansour", "MEK", 2, ["$TR", "BOU", "FEZ", "IFR", "MOU", "VOL"]),
-        new("Volubilis Roman ruins", "VOL", 2, ["MEK", "MOU"]),
-        new("Moulay Idriss", "MOU", 2, ["MEK", "VOL"]),
+        new("Meknes & Bab Mansour", "MEK", 2, ["$TR", "BOU", "FEZ", "IFR", "MOU", "VOL"], "🚪"),
+        new("Volubilis Roman ruins", "VOL", 2, ["MEK", "MOU"], "🏛️"),
+        new("Moulay Idriss", "MOU", 2, ["MEK", "VOL"], "🕌"),
         // ifrane
-        new("Ifrane & the Azrou cedar forest", "IFR", 2, ["ERG", "FEZ", "MEK"]),
+        new("Ifrane & the Azrou cedar forest", "IFR", 2, ["ERG", "FEZ", "MEK"], "🐒"),
         // merzouga
-        new("Erg Chebbi camel trek & desert camp", "ERG", 2, ["IFR", "KHA", "RIS", "TOD", "ZAG"]),
-        new("Khamlia Gnawa music village", "KHA", 2, ["ERG", "RIS", "TOD"]),
-        new("Rissani souk", "RIS", 2, ["ERG", "KHA"]),
+        new("Erg Chebbi camel trek & desert camp", "ERG", 2, ["IFR", "KHA", "RIS", "TOD", "ZAG"], "🐪"),
+        new("Khamlia Gnawa music village", "KHA", 2, ["ERG", "RIS", "TOD"], "🥁"),
+        new("Rissani souk", "RIS", 2, ["ERG", "KHA"], "🧺"),
         // gorges
-        new("Todra Gorge", "TOD", 2, ["DAD", "ERG", "KHA", "TIN"]),
-        new("Dadès Valley", "DAD", 2, ["OUA", "SKO", "TIN", "TOD"]),
-        new("Tinghir oasis", "TIN", 2, ["DAD", "TOD"]),
+        new("Todra Gorge", "TOD", 2, ["DAD", "ERG", "KHA", "TIN"], "🧗"),
+        new("Dadès Valley", "DAD", 2, ["OUA", "SKO", "TIN", "TOD"], "🌹"),
+        new("Tinghir oasis", "TIN", 2, ["DAD", "TOD"], "🌴"),
         // ouarzazate
-        new("Ouarzazate film studios", "OUA", 2, ["AIT", "DAD", "SKO", "TEL", "ZAG"]),
-        new("Aït Benhaddou", "AIT", 2, ["KOU", "OUA", "TEL"]),
-        new("Telouet Kasbah", "TEL", 2, ["AGF", "AIT", "OUA"]),
+        new("Ouarzazate film studios", "OUA", 2, ["AIT", "DAD", "SKO", "TEL", "ZAG"], "🎬"),
+        new("Aït Benhaddou", "AIT", 2, ["KOU", "OUA", "TEL"], "🏰"),
+        new("Telouet Kasbah", "TEL", 2, ["AGF", "AIT", "OUA"], "🏰"),
         // marrakech
-        new("Marrakech Menara Airport", "RAK", 3, ["BAH", "CMN", "JEF", "KOU", "MAJ", "SAA", "SOU"]),
-        new("Jemaa el-Fnaa night market", "JEF", 2, ["BAH", "KOU", "RAK", "SAA", "SOU"]),
-        new("Koutoubia Mosque", "KOU", 3, ["AIT", "BAH", "ESS", "JEF", "MAJ", "OZD", "RAK", "SAA", "SOU"]),
-        new("Souks of the medina", "SOU", 2, ["BAH", "IML", "JEF", "KOU", "OUR", "RAK", "SAA"]),
-        new("Bahia Palace", "BAH", 2, ["JEF", "KOU", "RAK", "SAA", "SOU"]),
-        new("Saadian Tombs", "SAA", 3, ["BAH", "IML", "JEF", "KOU", "OUR", "RAK", "SOU"]),
+        new("Marrakech Menara Airport", "RAK", 3, ["BAH", "CMN", "JEF", "KOU", "MAJ", "SAA", "SOU"], "✈️"),
+        new("Jemaa el-Fnaa night market", "JEF", 2, ["BAH", "KOU", "RAK", "SAA", "SOU"], "🐍"),
+        new("Koutoubia Mosque", "KOU", 3, ["AIT", "BAH", "ESS", "JEF", "MAJ", "OZD", "RAK", "SAA", "SOU"], "🕌"),
+        new("Souks of the medina", "SOU", 2, ["BAH", "IML", "JEF", "KOU", "OUR", "RAK", "SAA"], "🛍️"),
+        new("Bahia Palace", "BAH", 2, ["JEF", "KOU", "RAK", "SAA", "SOU"], "🏛️"),
+        new("Saadian Tombs", "SAA", 3, ["BAH", "IML", "JEF", "KOU", "OUR", "RAK", "SOU"], "⚰️"),
         // gueliz
-        new("Jardin Majorelle & YSL Museum", "MAJ", 2, ["$TR", "BAL", "KOU", "PAL", "RAK"]),
+        new("Jardin Majorelle & YSL Museum", "MAJ", 2, ["$TR", "BAL", "KOU", "PAL", "RAK"], "💙"),
         // palmeraie
-        new("Palmeraie camel ride", "PAL", 2, ["BAL", "MAJ", "OZD"]),
-        new("Hot-air balloon at sunrise", "BAL", 2, ["AGF", "MAJ", "PAL"]),
+        new("Palmeraie camel ride", "PAL", 2, ["BAL", "MAJ", "OZD"], "🐪"),
+        new("Hot-air balloon at sunrise", "BAL", 2, ["AGF", "MAJ", "PAL"], "🎈"),
         // agafay
-        new("Agafay desert dinner", "AGF", 2, ["BAL", "TEL"]),
+        new("Agafay desert dinner", "AGF", 2, ["BAL", "TEL"], "🏕️"),
         // atlas
-        new("Imlil & the Toubkal foothills", "IML", 2, ["OUR", "SAA", "SOU"]),
-        new("Ourika Valley", "OUR", 2, ["IML", "SAA", "SOU"]),
+        new("Imlil & the Toubkal foothills", "IML", 2, ["OUR", "SAA", "SOU"], "🏔️"),
+        new("Ourika Valley", "OUR", 2, ["IML", "SAA", "SOU"], "💦"),
         // hoceima
-        new("Al Hoceima & the Rif coast", "ALH", 2, ["AKC", "CHE", "SPM", "TET"]),
+        new("Al Hoceima & the Rif coast", "ALH", 2, ["AKC", "CHE", "SPM", "TET"], "🏖️"),
         // elJadida
-        new("El Jadida Portuguese cistern", "ELJ", 2, ["ESS", "HAS"]),
+        new("El Jadida Portuguese cistern", "ELJ", 2, ["ESS", "HAS"], "💧"),
         // zagora
-        new("Zagora & the Draa Valley", "ZAG", 2, ["ERG", "OUA"]),
+        new("Zagora & the Draa Valley", "ZAG", 2, ["ERG", "OUA"], "🌴"),
         // skoura
-        new("Skoura palm grove & Kasbah Amridil", "SKO", 2, ["DAD", "OUA"]),
+        new("Skoura palm grove & Kasbah Amridil", "SKO", 2, ["DAD", "OUA"], "🏰"),
         // legzira
-        new("Legzira arches & Sidi Ifni", "LEG", 2, ["AGD", "TAF"]),
+        new("Legzira arches & Sidi Ifni", "LEG", 2, ["AGD", "TAF"], "🌉"),
         // tafraoute
-        new("Tafraoute & the painted rocks", "TAF", 2, ["LEG", "PAR"]),
+        new("Tafraoute & the painted rocks", "TAF", 2, ["LEG", "PAR"], "🪨"),
         // ouzoud
-        new("Ouzoud Falls", "OZD", 2, ["KOU", "PAL"]),
+        new("Ouzoud Falls", "OZD", 2, ["KOU", "PAL"], "💦"),
         // essaouira
-        new("Essaouira medina & port", "ESS", 2, ["ELJ", "KIT", "KOU", "TAG"]),
-        new("Sidi Kaouki kitesurfing", "KIT", 2, ["ESS", "TAG"]),
+        new("Essaouira medina & port", "ESS", 2, ["ELJ", "KIT", "KOU", "TAG"], "⚓"),
+        new("Sidi Kaouki kitesurfing", "KIT", 2, ["ESS", "TAG"], "🪁"),
         // taghazout
-        new("Taghazout surf", "TAG", 2, ["AGD", "ESS", "KIT", "PAR"]),
+        new("Taghazout surf", "TAG", 2, ["AGD", "ESS", "KIT", "PAR"], "🏄"),
         // agadir
-        new("Agadir beach & Kasbah", "AGD", 2, ["CMN", "LEG", "PAR", "TAG"]),
-        new("Paradise Valley", "PAR", 2, ["AGD", "TAF", "TAG"]),
+        new("Agadir beach & Kasbah", "AGD", 2, ["CMN", "LEG", "PAR", "TAG"], "🏖️"),
+        new("Paradise Valley", "PAR", 2, ["AGD", "TAF", "TAG"], "🏞️"),
         // transport
-        new("Al Boraq high-speed train", "$AB", 3, ["CHL", "CMN", "COR", "HAS", "HAT", "HER", "KAS", "TNG"]),
-        new("ONCF train (Casablanca–Fes–Marrakech)", "$TR", 3, ["CMN", "COR", "FEZ", "HAS", "HAT", "MAJ", "MEK"])
+        new("Al Boraq high-speed train", "$AB", 3, ["CHL", "CMN", "COR", "HAS", "HAT", "HER", "KAS", "TNG"], "🚄"),
+        new("ONCF train (Casablanca–Fes–Marrakech)", "$TR", 3, ["CMN", "COR", "FEZ", "HAS", "HAT", "MAJ", "MEK"], "🚆")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

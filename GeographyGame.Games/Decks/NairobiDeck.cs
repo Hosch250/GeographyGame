@@ -25,83 +25,83 @@ public static class NairobiDeck
 
     private static readonly Tile[] tiles = [
         // cbd
-        new("Kenyatta International Convention Centre rooftop", "KIC", 3, ["CMK", "NGA", "NRF", "NTH", "UHU"]),
-        new("City Market", "CMK", 3, ["KIC", "MAS", "NGA", "RWM"]),
-        new("Nairobi Gallery", "NGA", 3, ["CMK", "KIC"]),
+        new("Kenyatta International Convention Centre rooftop", "KIC", 3, ["CMK", "NGA", "NRF", "NTH", "UHU"], "🏢"),
+        new("City Market", "CMK", 3, ["KIC", "MAS", "NGA", "RWM"], "🧺"),
+        new("Nairobi Gallery", "NGA", 3, ["CMK", "KIC"], "🖼️"),
         // uhuru
-        new("Uhuru Park", "UHU", 2, ["KIC", "NMU"]),
+        new("Uhuru Park", "UHU", 2, ["KIC", "NMU"], "🌳"),
         // maasaiMarket
-        new("Maasai Market", "MAS", 2, ["CMK"]),
+        new("Maasai Market", "MAS", 2, ["CMK"], "🛍️"),
         // museumHill
-        new("Nairobi National Museum", "NMU", 3, ["ARB", "KAR", "NTH", "SNK", "UHU"]),
-        new("Nairobi Snake Park", "SNK", 2, ["NMU", "NTH"]),
-        new("Kenya National Theatre", "NTH", 3, ["KIC", "NMU", "SNK"]),
+        new("Nairobi National Museum", "NMU", 3, ["ARB", "KAR", "NTH", "SNK", "UHU"], "🦴"),
+        new("Nairobi Snake Park", "SNK", 2, ["NMU", "NTH"], "🐍"),
+        new("Kenya National Theatre", "NTH", 3, ["KIC", "NMU", "SNK"], "🎭"),
         // arboretum
-        new("Nairobi Arboretum", "ARB", 3, ["NMU", "VIL"]),
+        new("Nairobi Arboretum", "ARB", 3, ["NMU", "VIL"], "🌲"),
         // railways
-        new("Nairobi Railway Museum", "RWM", 3, ["$SG", "CMK", "NYS"]),
+        new("Nairobi Railway Museum", "RWM", 3, ["$SG", "CMK", "NYS"], "🚂"),
         // stadium
-        new("Nyayo Stadium", "NYS", 3, ["JKI", "RWM", "WIL"]),
+        new("Nyayo Stadium", "NYS", 3, ["JKI", "RWM", "WIL"], "🏟️"),
         // jkia
-        new("Jomo Kenyatta International Airport", "JKI", 3, ["$SG", "MOM", "NNP", "NYS"]),
+        new("Jomo Kenyatta International Airport", "JKI", 3, ["$SG", "MOM", "NNP", "NYS"], "✈️"),
         // park
-        new("Nairobi National Park", "NNP", 3, ["BOM", "CAR", "GIR", "JKI", "KIT", "NSW", "SHE", "WIL"]),
-        new("Nairobi Safari Walk", "NSW", 3, ["NNP", "SHE"]),
-        new("Sheldrick elephant orphanage", "SHE", 2, ["NNP", "NSW"]),
+        new("Nairobi National Park", "NNP", 3, ["BOM", "CAR", "GIR", "JKI", "KIT", "NSW", "SHE", "WIL"], "🦒"),
+        new("Nairobi Safari Walk", "NSW", 3, ["NNP", "SHE"], "🐆"),
+        new("Sheldrick elephant orphanage", "SHE", 2, ["NNP", "NSW"], "🐘"),
         // kitengela
-        new("Kitengela Glass", "KIT", 2, ["NNP"]),
+        new("Kitengela Glass", "KIT", 2, ["NNP"], "🫙"),
         // wilson
-        new("Wilson Airport (bush flights)", "WIL", 3, ["AMB", "CAR", "DIA", "MMA", "NNP", "NYS", "OLP", "SAM"]),
+        new("Wilson Airport (bush flights)", "WIL", 3, ["AMB", "CAR", "DIA", "MMA", "NNP", "NYS", "OLP", "SAM"], "🛩️"),
         // langata
-        new("Bomas of Kenya (cultural dances)", "BOM", 3, ["CAR", "GIR", "KAZ", "KBM", "NNP"]),
-        new("Carnivore restaurant", "CAR", 3, ["BOM", "NNP", "WIL"]),
+        new("Bomas of Kenya (cultural dances)", "BOM", 3, ["CAR", "GIR", "KAZ", "KBM", "NNP"], "🥁"),
+        new("Carnivore restaurant", "CAR", 3, ["BOM", "NNP", "WIL"], "🍖"),
         // karen
-        new("Karen Blixen Museum", "KBM", 3, ["BOM", "GIR", "KAZ", "NGH", "NRF", "OLO"]),
-        new("Giraffe Centre", "GIR", 3, ["BOM", "KAZ", "KBM", "NGH", "NNP", "NRF"]),
-        new("Kazuri Beads workshop", "KAZ", 3, ["BOM", "GIR", "KBM", "NGH", "NRF"]),
+        new("Karen Blixen Museum", "KBM", 3, ["BOM", "GIR", "KAZ", "NGH", "NRF", "OLO"], "🏡"),
+        new("Giraffe Centre", "GIR", 3, ["BOM", "KAZ", "KBM", "NGH", "NNP", "NRF"], "🦒"),
+        new("Kazuri Beads workshop", "KAZ", 3, ["BOM", "GIR", "KBM", "NGH", "NRF"], "📿"),
         // ngongRoad
-        new("Ngong Road Forest", "NRF", 3, ["GIR", "KAZ", "KBM", "KIC"]),
+        new("Ngong Road Forest", "NRF", 3, ["GIR", "KAZ", "KBM", "KIC"], "🌳"),
         // ngong
-        new("Ngong Hills hike", "NGH", 3, ["GIR", "KAZ", "KBM", "MAG", "OLO", "OLR"]),
-        new("Oloolua Nature Trail", "OLO", 3, ["KBM", "NGH"]),
+        new("Ngong Hills hike", "NGH", 3, ["GIR", "KAZ", "KBM", "MAG", "OLO", "OLR"], "⛰️"),
+        new("Oloolua Nature Trail", "OLO", 3, ["KBM", "NGH"], "🌿"),
         // gigiri
-        new("Karura Forest", "KAR", 3, ["FFT", "NMU", "PLC", "TEA", "VIL"]),
-        new("Village Market", "VIL", 2, ["ARB", "KAR"]),
+        new("Karura Forest", "KAR", 3, ["FFT", "NMU", "PLC", "TEA", "VIL"], "🌲"),
+        new("Village Market", "VIL", 2, ["ARB", "KAR"], "🛍️"),
         // kiambu
-        new("Kiambu tea farm tour", "TEA", 3, ["HGT", "KAR", "KER", "LON", "NAI", "PLC"]),
-        new("Paradise Lost caves", "PLC", 3, ["KAR", "TEA"]),
+        new("Kiambu tea farm tour", "TEA", 3, ["HGT", "KAR", "KER", "LON", "NAI", "PLC"], "🍵"),
+        new("Paradise Lost caves", "PLC", 3, ["KAR", "TEA"], "🕳️"),
         // thika
-        new("Fourteen Falls (Thika)", "FFT", 3, ["ABE", "KAR", "ODS"]),
+        new("Fourteen Falls (Thika)", "FFT", 3, ["ABE", "KAR", "ODS"], "💦"),
         // donyoSabuk
-        new("Ol Donyo Sabuk National Park", "ODS", 2, ["FFT"]),
+        new("Ol Donyo Sabuk National Park", "ODS", 2, ["FFT"], "🐃"),
         // mara
-        new("Maasai Mara (fly-in)", "MMA", 2, ["WIL"]),
+        new("Maasai Mara (fly-in)", "MMA", 2, ["WIL"], "🦁"),
         // samburu
-        new("Samburu (fly-in)", "SAM", 2, ["OLP", "WIL"]),
+        new("Samburu (fly-in)", "SAM", 2, ["OLP", "WIL"], "🦓"),
         // amboseli
-        new("Amboseli (Kilimanjaro views)", "AMB", 2, ["$SG", "WIL"]),
+        new("Amboseli (Kilimanjaro views)", "AMB", 2, ["$SG", "WIL"], "🐘"),
         // tsavo
-        new("Tsavo West", "TSA", 2, ["$SG"]),
+        new("Tsavo West", "TSA", 2, ["$SG"], "🌋"),
         // coast
-        new("Mombasa Old Town & Fort Jesus", "MOM", 2, ["$SG", "DIA", "JKI"]),
-        new("Diani Beach", "DIA", 2, ["MOM", "WIL"]),
+        new("Mombasa Old Town & Fort Jesus", "MOM", 2, ["$SG", "DIA", "JKI"], "🏰"),
+        new("Diani Beach", "DIA", 2, ["MOM", "WIL"], "🏖️"),
         // laikipia
-        new("Ol Pejeta Conservancy (the last northern white rhinos)", "OLP", 2, ["ABE", "SAM", "WIL"]),
-        new("Aberdare National Park", "ABE", 2, ["FFT", "OLP"]),
+        new("Ol Pejeta Conservancy (the last northern white rhinos)", "OLP", 2, ["ABE", "SAM", "WIL"], "🦏"),
+        new("Aberdare National Park", "ABE", 2, ["FFT", "OLP"], "🌄"),
         // riftEscarpment
-        new("Kereita Forest zipline", "KER", 2, ["NAI", "TEA"]),
+        new("Kereita Forest zipline", "KER", 2, ["NAI", "TEA"], "🌲"),
         // naivasha
-        new("Lake Naivasha & Crescent Island", "NAI", 2, ["ELM", "HGT", "KER", "LON", "TEA"]),
-        new("Hell's Gate (cycling safari)", "HGT", 2, ["LON", "NAI", "TEA"]),
-        new("Mount Longonot hike", "LON", 2, ["HGT", "NAI", "TEA"]),
+        new("Lake Naivasha & Crescent Island", "NAI", 2, ["ELM", "HGT", "KER", "LON", "TEA"], "🦛"),
+        new("Hell's Gate (cycling safari)", "HGT", 2, ["LON", "NAI", "TEA"], "🚲"),
+        new("Mount Longonot hike", "LON", 2, ["HGT", "NAI", "TEA"], "🌋"),
         // nakuru
-        new("Lake Nakuru (flamingos, rhinos)", "NAK", 2, ["ELM"]),
-        new("Lake Elementaita", "ELM", 2, ["NAI", "NAK"]),
+        new("Lake Nakuru (flamingos, rhinos)", "NAK", 2, ["ELM"], "🦩"),
+        new("Lake Elementaita", "ELM", 2, ["NAI", "NAK"], "🦩"),
         // magadi
-        new("Lake Magadi", "MAG", 2, ["NGH", "OLR"]),
-        new("Olorgesailie prehistoric site", "OLR", 2, ["MAG", "NGH"]),
+        new("Lake Magadi", "MAG", 2, ["NGH", "OLR"], "🧂"),
+        new("Olorgesailie prehistoric site", "OLR", 2, ["MAG", "NGH"], "🪓"),
         // transport
-        new("Madaraka Express to Mombasa", "$SG", 2, ["AMB", "JKI", "MOM", "RWM", "TSA"])
+        new("Madaraka Express to Mombasa", "$SG", 2, ["AMB", "JKI", "MOM", "RWM", "TSA"], "🚄")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

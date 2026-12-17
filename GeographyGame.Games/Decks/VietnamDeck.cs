@@ -25,94 +25,94 @@ public static class VietnamDeck
 
     private static readonly Tile[] tiles = [
         // hanoiAirport
-        new("Noi Bai Airport", "HAN", 3, ["DAD", "DLI", "OQT", "PQC", "SGN", "WLK"]),
+        new("Noi Bai Airport", "HAN", 3, ["DAD", "DLI", "OQT", "PQC", "SGN", "WLK"], "✈️"),
         // hanoiOldQuarter
-        new("Old Quarter street food", "OQT", 3, ["BGI", "HAG", "HAN", "HKL", "HLB", "LAN", "TRA", "TRS", "WAT"]),
-        new("Hoan Kiem Lake & Ngoc Son Temple", "HKL", 3, ["HOA", "OQT", "TAM", "TRS", "WAT"]),
-        new("Thang Long water puppets", "WAT", 2, ["HKL", "OQT", "TRS"]),
-        new("Train Street", "TRS", 2, ["HKL", "LIT", "OQT", "SAP", "WAT"]),
+        new("Old Quarter street food", "OQT", 3, ["BGI", "HAG", "HAN", "HKL", "HLB", "LAN", "TRA", "TRS", "WAT"], "🍜"),
+        new("Hoan Kiem Lake & Ngoc Son Temple", "HKL", 3, ["HOA", "OQT", "TAM", "TRS", "WAT"], "🐢"),
+        new("Thang Long water puppets", "WAT", 2, ["HKL", "OQT", "TRS"], "🎎"),
+        new("Train Street", "TRS", 2, ["HKL", "LIT", "OQT", "SAP", "WAT"], "🚂"),
         // hanoiCentral
-        new("Ho Chi Minh Mausoleum", "MAU", 2, ["HOA", "LIT", "WLK"]),
-        new("Temple of Literature", "LIT", 2, ["HOA", "MAU", "TRS"]),
-        new("Hoa Lo Prison", "HOA", 3, ["$RE", "HKL", "LIT", "MAU", "PER"]),
+        new("Ho Chi Minh Mausoleum", "MAU", 2, ["HOA", "LIT", "WLK"], "🏛️"),
+        new("Temple of Literature", "LIT", 2, ["HOA", "MAU", "TRS"], "🎓"),
+        new("Hoa Lo Prison", "HOA", 3, ["$RE", "HKL", "LIT", "MAU", "PER"], "⛓️"),
         // westLake
-        new("West Lake (Tây Hồ)", "WLK", 2, ["ETH", "HAN", "MAU"]),
-        new("Vietnam Museum of Ethnology", "ETH", 2, ["WLK"]),
+        new("West Lake (Tây Hồ)", "WLK", 2, ["ETH", "HAN", "MAU"], "🌅"),
+        new("Vietnam Museum of Ethnology", "ETH", 2, ["WLK"], "🏠"),
         // halong
-        new("Ha Long Bay cruise", "HLB", 2, ["LAN", "OQT"]),
-        new("Lan Ha Bay & Cat Ba", "LAN", 2, ["HLB", "OQT"]),
+        new("Ha Long Bay cruise", "HLB", 2, ["LAN", "OQT"], "🛳️"),
+        new("Lan Ha Bay & Cat Ba", "LAN", 2, ["HLB", "OQT"], "🛶"),
         // ninhBinh
-        new("Tam Cốc by rowboat", "TAM", 2, ["$RE", "HKL", "HMU", "TRA"]),
-        new("Tràng An", "TRA", 2, ["$RE", "HMU", "OQT", "PER", "TAM"]),
-        new("Hang Múa viewpoint at sunset", "HMU", 2, ["$RE", "TAM", "TRA"]),
+        new("Tam Cốc by rowboat", "TAM", 2, ["$RE", "HKL", "HMU", "TRA"], "🚣"),
+        new("Tràng An", "TRA", 2, ["$RE", "HMU", "OQT", "PER", "TAM"], "🛶"),
+        new("Hang Múa viewpoint at sunset", "HMU", 2, ["$RE", "TAM", "TRA"], "🐉"),
         // perfume
-        new("Perfume Pagoda", "PER", 2, ["HOA", "TRA"]),
+        new("Perfume Pagoda", "PER", 2, ["HOA", "TRA"], "🛕"),
         // sapa
-        new("Sapa rice terraces trek", "SAP", 2, ["FAN", "HAG", "TRS"]),
-        new("Fansipan cable car", "FAN", 2, ["SAP"]),
+        new("Sapa rice terraces trek", "SAP", 2, ["FAN", "HAG", "TRS"], "🌾"),
+        new("Fansipan cable car", "FAN", 2, ["SAP"], "🚡"),
         // haGiang
-        new("Hà Giang loop", "HAG", 2, ["BGI", "OQT", "SAP"]),
+        new("Hà Giang loop", "HAG", 2, ["BGI", "OQT", "SAP"], "🏍️"),
         // banGioc
-        new("Bản Giốc waterfall", "BGI", 2, ["HAG", "OQT"]),
+        new("Bản Giốc waterfall", "BGI", 2, ["HAG", "OQT"], "💦"),
         // hue
-        new("Hue Imperial City", "HUE", 2, ["$RE", "DMZ", "HVP", "THI", "TOM"]),
-        new("Royal tombs of Hue", "TOM", 2, ["HUE", "THI"]),
-        new("Thiên Mụ Pagoda", "THI", 2, ["HUE", "TOM"]),
+        new("Hue Imperial City", "HUE", 2, ["$RE", "DMZ", "HVP", "THI", "TOM"], "🏯"),
+        new("Royal tombs of Hue", "TOM", 2, ["HUE", "THI"], "⚰️"),
+        new("Thiên Mụ Pagoda", "THI", 2, ["HUE", "TOM"], "🛕"),
         // dmz
-        new("DMZ & Vịnh Mốc tunnels", "DMZ", 2, ["HUE", "PNG"]),
+        new("DMZ & Vịnh Mốc tunnels", "DMZ", 2, ["HUE", "PNG"], "🪖"),
         // phongNha
-        new("Phong Nha cave", "PNG", 2, ["$RE", "DMZ", "PAR"]),
-        new("Paradise Cave", "PAR", 2, ["PNG"]),
+        new("Phong Nha cave", "PNG", 2, ["$RE", "DMZ", "PAR"], "🕳️"),
+        new("Paradise Cave", "PAR", 2, ["PNG"], "💎"),
         // haiVan
-        new("Hai Van Pass motorbike ride", "HVP", 2, ["HUE", "MYK"]),
+        new("Hai Van Pass motorbike ride", "HVP", 2, ["HUE", "MYK"], "🏍️"),
         // daNang
-        new("Da Nang Airport", "DAD", 3, ["$RE", "BAN", "DRG", "HAN", "MYK", "SGN"]),
-        new("My Khe Beach", "MYK", 2, ["DAD", "DRG", "HVP", "MAR"]),
-        new("Dragon Bridge fire show", "DRG", 2, ["BAN", "DAD", "MYK"]),
+        new("Da Nang Airport", "DAD", 3, ["$RE", "BAN", "DRG", "HAN", "MYK", "SGN"], "✈️"),
+        new("My Khe Beach", "MYK", 2, ["DAD", "DRG", "HVP", "MAR"], "🏖️"),
+        new("Dragon Bridge fire show", "DRG", 2, ["BAN", "DAD", "MYK"], "🐉"),
         // marble
-        new("Marble Mountains", "MAR", 2, ["ANB", "MYK"]),
+        new("Marble Mountains", "MAR", 2, ["ANB", "MYK"], "⛰️"),
         // baNa
-        new("Ba Na Hills & Golden Bridge", "BAN", 2, ["DAD", "DRG"]),
+        new("Ba Na Hills & Golden Bridge", "BAN", 2, ["DAD", "DRG"], "🤲"),
         // hoiAn
-        new("Hoi An Ancient Town", "HOI", 3, ["ANB", "CAM", "CHM", "LTN", "MYS", "TAI"]),
-        new("Hoi An lantern night market", "LTN", 2, ["CAM", "HOI", "TAI"]),
-        new("Hoi An tailors", "TAI", 2, ["CAM", "HOI", "LTN"]),
-        new("Cẩm Thanh basket boats", "CAM", 2, ["HOI", "LTN", "TAI"]),
+        new("Hoi An Ancient Town", "HOI", 3, ["ANB", "CAM", "CHM", "LTN", "MYS", "TAI"], "🏮"),
+        new("Hoi An lantern night market", "LTN", 2, ["CAM", "HOI", "TAI"], "🏮"),
+        new("Hoi An tailors", "TAI", 2, ["CAM", "HOI", "LTN"], "🧵"),
+        new("Cẩm Thanh basket boats", "CAM", 2, ["HOI", "LTN", "TAI"], "🥣"),
         // anBang
-        new("An Bang beach", "ANB", 2, ["CHM", "HOI", "MAR"]),
+        new("An Bang beach", "ANB", 2, ["CHM", "HOI", "MAR"], "🏖️"),
         // mySon
-        new("My Son sanctuary", "MYS", 2, ["HOI"]),
+        new("My Son sanctuary", "MYS", 2, ["HOI"], "🛕"),
         // chamIslands
-        new("Cham Islands snorkelling", "CHM", 2, ["ANB", "HOI"]),
+        new("Cham Islands snorkelling", "CHM", 2, ["ANB", "HOI"], "🐠"),
         // nhaTrang
-        new("Nha Trang beaches & islands", "NHA", 2, ["$RE", "DLI", "SGN"]),
+        new("Nha Trang beaches & islands", "NHA", 2, ["$RE", "DLI", "SGN"], "🏝️"),
         // dalat
-        new("Da Lat", "DLI", 2, ["HAN", "MNE", "NHA", "SGN"]),
+        new("Da Lat", "DLI", 2, ["HAN", "MNE", "NHA", "SGN"], "🌲"),
         // muiNe
-        new("Mui Ne sand dunes", "MNE", 2, ["BTM", "DLI"]),
+        new("Mui Ne sand dunes", "MNE", 2, ["BTM", "DLI"], "🏜️"),
         // saigon
-        new("Tan Son Nhat Airport", "SGN", 3, ["BTM", "BVI", "CON", "DAD", "DLI", "HAN", "IPL", "NDC", "NHA", "PQC", "WRM"]),
-        new("Ben Thanh Market", "BTM", 3, ["BVI", "CHO", "IPL", "MEK", "MNE", "NDC", "SGN", "WRM"]),
-        new("War Remnants Museum", "WRM", 3, ["BTM", "BVI", "CUC", "IPL", "NDC", "SGN"]),
-        new("Independence Palace", "IPL", 3, ["$RE", "BTM", "BVI", "NDC", "SGN", "WRM"]),
-        new("Notre-Dame Cathedral & Central Post Office", "NDC", 2, ["BTM", "BVI", "IPL", "SGN", "WRM"]),
-        new("Bui Vien walking street", "BVI", 3, ["BTM", "IPL", "NDC", "SGN", "WRM"]),
+        new("Tan Son Nhat Airport", "SGN", 3, ["BTM", "BVI", "CON", "DAD", "DLI", "HAN", "IPL", "NDC", "NHA", "PQC", "WRM"], "✈️"),
+        new("Ben Thanh Market", "BTM", 3, ["BVI", "CHO", "IPL", "MEK", "MNE", "NDC", "SGN", "WRM"], "🛍️"),
+        new("War Remnants Museum", "WRM", 3, ["BTM", "BVI", "CUC", "IPL", "NDC", "SGN"], "🪖"),
+        new("Independence Palace", "IPL", 3, ["$RE", "BTM", "BVI", "NDC", "SGN", "WRM"], "🏛️"),
+        new("Notre-Dame Cathedral & Central Post Office", "NDC", 2, ["BTM", "BVI", "IPL", "SGN", "WRM"], "⛪"),
+        new("Bui Vien walking street", "BVI", 3, ["BTM", "IPL", "NDC", "SGN", "WRM"], "🍻"),
         // cholon
-        new("Cholon (Chinatown) & Thien Hau Temple", "CHO", 2, ["BTM", "MEK"]),
+        new("Cholon (Chinatown) & Thien Hau Temple", "CHO", 2, ["BTM", "MEK"], "🏮"),
         // cuChi
-        new("Cu Chi tunnels", "CUC", 2, ["CAO", "WRM"]),
+        new("Cu Chi tunnels", "CUC", 2, ["CAO", "WRM"], "🕳️"),
         // caoDai
-        new("Cao Dai Holy See (Tây Ninh)", "CAO", 2, ["CUC"]),
+        new("Cao Dai Holy See (Tây Ninh)", "CAO", 2, ["CUC"], "👁️"),
         // mekong
-        new("Mekong Delta (Ben Tre)", "MEK", 2, ["BTM", "CAI", "CHD", "CHO"]),
-        new("Cái Răng floating market (Cần Thơ)", "CAI", 2, ["CHD", "MEK"]),
-        new("Châu Đốc & Tra Su forest", "CHD", 2, ["CAI", "MEK", "PQC"]),
+        new("Mekong Delta (Ben Tre)", "MEK", 2, ["BTM", "CAI", "CHD", "CHO"], "🛶"),
+        new("Cái Răng floating market (Cần Thơ)", "CAI", 2, ["CHD", "MEK"], "🍉"),
+        new("Châu Đốc & Tra Su forest", "CHD", 2, ["CAI", "MEK", "PQC"], "🌿"),
         // phuQuoc
-        new("Phu Quoc island", "PQC", 2, ["CHD", "HAN", "SGN"]),
+        new("Phu Quoc island", "PQC", 2, ["CHD", "HAN", "SGN"], "🏝️"),
         // conDao
-        new("Côn Đảo islands", "CON", 2, ["SGN"]),
+        new("Côn Đảo islands", "CON", 2, ["SGN"], "🐢"),
         // transport
-        new("Reunification Express", "$RE", 2, ["DAD", "HMU", "HOA", "HUE", "IPL", "NHA", "PNG", "TAM", "TRA"])
+        new("Reunification Express", "$RE", 2, ["DAD", "HMU", "HOA", "HUE", "IPL", "NHA", "PNG", "TAM", "TRA"], "🚆")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

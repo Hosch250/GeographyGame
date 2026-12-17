@@ -1,0 +1,321 @@
+{
+  "deck": "berlin",
+  "title": "Berlin",
+  "tiles": {
+    "BRG": {
+      "name": "Brandenburg Gate",
+      "icon": "🏛️",
+      "blurb": "An 18th-century neoclassical gate topped by the Quadriga, a chariot of victory. Once stranded beside the Berlin Wall, it is now the symbol of reunified Germany."
+    },
+    "REI": {
+      "name": "Reichstag dome",
+      "icon": "🔮",
+      "blurb": "The seat of Germany's parliament, burned in 1933 and rebuilt after reunification with Norman Foster's glass dome, which visitors climb by a spiral ramp."
+    },
+    "MEM": {
+      "name": "Memorial to the Murdered Jews of Europe",
+      "icon": "⬛",
+      "blurb": "Peter Eisenman's field of 2,711 concrete slabs of varying heights, remembering the six million Jews murdered in the Holocaust. An information centre lies beneath it."
+    },
+    "TIE": {
+      "name": "Tiergarten",
+      "icon": "🌳",
+      "blurb": "Berlin's great central park, once a royal hunting ground, with lakes, beer gardens and paths through the woods."
+    },
+    "VIC": {
+      "name": "Victory Column",
+      "icon": "👼",
+      "blurb": "A column topped by a gilded statue of Victoria, celebrating Prussian victories in the 19th century, with a viewing platform reached by 285 steps."
+    },
+    "GEM": {
+      "name": "Gemäldegalerie",
+      "icon": "🖼️",
+      "blurb": "One of the world's great collections of European paintings from the 13th to 18th centuries, with works by Rembrandt, Vermeer and Caravaggio."
+    },
+    "PHI": {
+      "name": "Berliner Philharmonie",
+      "icon": "🎻",
+      "blurb": "Hans Scharoun's tent-like concert hall, home of the Berlin Philharmonic, with the orchestra in the middle of terraced seating."
+    },
+    "POP": {
+      "name": "Potsdamer Platz",
+      "icon": "🏙️",
+      "blurb": "A wasteland beside the Wall until the 1990s, rebuilt as a district of glass towers including the Sony Center's tented roof."
+    },
+    "HBF": {
+      "name": "Berlin Hauptbahnhof",
+      "icon": "🚉",
+      "blurb": "Europe's largest crossing station, opened in 2006, with trains on several levels under a glass roof."
+    },
+    "NHM": {
+      "name": "Natural History Museum (Brachiosaurus)",
+      "icon": "🦕",
+      "blurb": "Home to the tallest mounted dinosaur skeleton, a Giraffatitan, and a fossil of the feathered Archaeopteryx."
+    },
+    "HBH": {
+      "name": "Hamburger Bahnhof (contemporary art)",
+      "icon": "🎨",
+      "blurb": "A former railway terminus turned museum of contemporary art, with works by Joseph Beuys and Andy Warhol."
+    },
+    "MUI": {
+      "name": "Museum Island",
+      "icon": "🏛️",
+      "blurb": "An island in the Spree with five world-class museums, a UNESCO World Heritage Site. The Pergamon Museum houses the Ishtar Gate of Babylon."
+    },
+    "NEU": {
+      "name": "Neues Museum (Nefertiti)",
+      "icon": "👑",
+      "blurb": "A museum restored by David Chipperfield with its war damage still visible. Its star is the painted bust of Queen Nefertiti."
+    },
+    "BDM": {
+      "name": "Berlin Cathedral",
+      "icon": "⛪",
+      "blurb": "A domed Protestant cathedral completed in 1905, with the Hohenzollern crypt below and views from its dome walkway."
+    },
+    "DDR": {
+      "name": "DDR Museum",
+      "icon": "🚗",
+      "blurb": "A hands-on museum of everyday life in East Germany, where visitors can sit in a Trabant and explore a recreated flat."
+    },
+    "FTV": {
+      "name": "Fernsehturm (TV Tower)",
+      "icon": "🗼",
+      "blurb": "East Berlin's TV tower, at 368 metres the tallest structure in Germany, with a revolving restaurant in its sphere."
+    },
+    "ALX": {
+      "name": "Alexanderplatz",
+      "icon": "🕰️",
+      "blurb": "A huge square and transport hub of East Berlin, with the World Clock and the Fountain of International Friendship."
+    },
+    "GEN": {
+      "name": "Gendarmenmarkt",
+      "icon": "🎶",
+      "blurb": "Often called Berlin's most beautiful square, with matching French and German churches facing the Konzerthaus."
+    },
+    "TRA": {
+      "name": "Tränenpalast",
+      "icon": "😢",
+      "blurb": "The Palace of Tears, the border hall at Friedrichstraße station where East Berliners said goodbye to visitors from the West. It is now a museum of division."
+    },
+    "CHK": {
+      "name": "Checkpoint Charlie",
+      "icon": "🛂",
+      "blurb": "The best-known crossing point between East and West Berlin, where US and Soviet tanks faced each other in 1961."
+    },
+    "TOP": {
+      "name": "Topography of Terror",
+      "icon": "📜",
+      "blurb": "A documentation centre on the site of the Gestapo and SS headquarters, with a stretch of the Wall still standing."
+    },
+    "KRZ": {
+      "name": "Kreuzberg",
+      "icon": "🥙",
+      "blurb": "Berlin's multicultural, alternative quarter of street art, Turkish markets, bars and canalside cafés, and the heart of the city's punk and squat scene in the 1980s."
+    },
+    "JMB": {
+      "name": "Jewish Museum",
+      "icon": "✡️",
+      "blurb": "Daniel Libeskind's zigzag building tells the story of Jewish life in Germany, with voids and the Garden of Exile."
+    },
+    "DTM": {
+      "name": "German Museum of Technology",
+      "icon": "🚂",
+      "blurb": "A museum of technology with steam locomotives, aircraft including a raisin bomber on the roof, and hands-on science."
+    },
+    "MHN": {
+      "name": "Markthalle Neun",
+      "icon": "🥨",
+      "blurb": "A 19th-century market hall revived with food stalls. Its Street Food Thursday draws crowds."
+    },
+    "TEM": {
+      "name": "Tempelhofer Feld (former airport)",
+      "icon": "🛫",
+      "blurb": "The runways of a closed airport, famous for the 1948 Berlin Airlift, are now a vast park for kites, bikes and picnics."
+    },
+    "NKN": {
+      "name": "Neukölln",
+      "icon": "🍻",
+      "blurb": "A working-class district turned creative hub, with bars, galleries and the canal-side Maybachufer market."
+    },
+    "ESG": {
+      "name": "East Side Gallery",
+      "icon": "🎨",
+      "blurb": "The longest surviving stretch of the Berlin Wall, painted by artists from around the world in 1990, including the famous kiss of Brezhnev and Honecker."
+    },
+    "TRP": {
+      "name": "Treptower Park & Soviet War Memorial",
+      "icon": "🗿",
+      "blurb": "A riverside park with a huge Soviet memorial to soldiers killed in the battle for Berlin, crowned by a soldier holding a child."
+    },
+    "STA": {
+      "name": "Stasi Museum",
+      "icon": "🕵️",
+      "blurb": "The former headquarters of East Germany's secret police, with Erich Mielke's office and spy gadgets."
+    },
+    "GDW": {
+      "name": "Gardens of the World",
+      "icon": "🌸",
+      "blurb": "Gardens from around the world, Chinese, Japanese, Korean and Balinese, with a cable car above them."
+    },
+    "KOP": {
+      "name": "Köpenick old town",
+      "icon": "🏰",
+      "blurb": "A historic island town with a baroque palace, famous for the Captain of Köpenick, a con man who seized the town hall in 1906."
+    },
+    "MUG": {
+      "name": "Müggelsee",
+      "icon": "⛵",
+      "blurb": "Berlin's largest lake, ringed by forest and beer gardens, for swimming and sailing."
+    },
+    "BWM": {
+      "name": "Berlin Wall Memorial (Bernauer Straße)",
+      "icon": "🧱",
+      "blurb": "A preserved stretch of the Wall with its death strip and watchtower, telling stories of escape along Bernauer Straße."
+    },
+    "MAU": {
+      "name": "Mauerpark Sunday flea market",
+      "icon": "🎤",
+      "blurb": "A park on the old Wall strip with a Sunday flea market and open-air karaoke in an amphitheatre."
+    },
+    "PRB": {
+      "name": "Prenzlauer Berg (Kollwitzplatz)",
+      "icon": "☕",
+      "blurb": "A neighbourhood of restored 19th-century apartment blocks, cafés and a Saturday farmers' market at Kollwitzplatz."
+    },
+    "HAK": {
+      "name": "Hackesche Höfe",
+      "icon": "🏛️",
+      "blurb": "Eight Art Nouveau courtyards linked together, with shops, a cinema and the Anne Frank Centre."
+    },
+    "KAD": {
+      "name": "KaDeWe",
+      "icon": "🛍️",
+      "blurb": "The Kaufhaus des Westens, continental Europe's largest department store, with a famous food hall on its sixth floor."
+    },
+    "KUR": {
+      "name": "Kurfürstendamm",
+      "icon": "🛍️",
+      "blurb": "West Berlin's grand shopping boulevard, beside the ruined Kaiser Wilhelm Memorial Church, left as a war memorial."
+    },
+    "ZOO": {
+      "name": "Berlin Zoo",
+      "icon": "🐼",
+      "blurb": "Germany's oldest zoo, opened in 1844, with more species than almost any zoo in the world, and an aquarium."
+    },
+    "CHP": {
+      "name": "Charlottenburg Palace",
+      "icon": "🏰",
+      "blurb": "The largest palace in Berlin, built for Sophie Charlotte, Prussia's first queen, with baroque rooms and gardens."
+    },
+    "OLY": {
+      "name": "Olympiastadion",
+      "icon": "🏟️",
+      "blurb": "The stadium built for the 1936 Olympics, where Jesse Owens won four gold medals. Hertha BSC plays here today."
+    },
+    "SPA": {
+      "name": "Spandau Citadel",
+      "icon": "🏰",
+      "blurb": "One of Europe's best-preserved Renaissance fortresses, whose Julius Tower held Germany's war treasury."
+    },
+    "GRU": {
+      "name": "Grunewald & Teufelsberg",
+      "icon": "🌲",
+      "blurb": "Berlin's great forest. Teufelsberg, a hill made of war rubble, is topped by a ruined US listening station covered in graffiti."
+    },
+    "WAN": {
+      "name": "Wannsee",
+      "icon": "⛵",
+      "blurb": "A lake with a popular beach and the villa where the Nazi Wannsee Conference planned the Holocaust in 1942, now a memorial."
+    },
+    "PFI": {
+      "name": "Peacock Island",
+      "icon": "🦚",
+      "blurb": "A car-free island in the Havel where peacocks roam around a mock-ruined castle built for a Prussian king."
+    },
+    "GLI": {
+      "name": "Glienicke Bridge (\"Bridge of Spies\")",
+      "icon": "🌉",
+      "blurb": "A bridge between Berlin and Potsdam where the US and the Soviet Union swapped captured spies during the Cold War."
+    },
+    "SAC": {
+      "name": "Sachsenhausen Memorial",
+      "icon": "🕯️",
+      "blurb": "A Nazi concentration camp from 1936 to 1945, where tens of thousands died, now a memorial and museum."
+    },
+    "BER": {
+      "name": "Berlin Brandenburg Airport (BER)",
+      "icon": "✈️",
+      "blurb": "Berlin's single airport, opened in 2020 after years of delays, replacing Tegel and Schönefeld."
+    },
+    "POT": {
+      "name": "Potsdam & Sanssouci",
+      "icon": "🏰",
+      "blurb": "Frederick the Great's summer palace Sanssouci, set above terraced vineyards in a park of palaces, a UNESCO World Heritage Site."
+    },
+    "BEE": {
+      "name": "Beelitz treetop walk",
+      "icon": "🌲",
+      "blurb": "A treetop walkway over the ruins of a former sanatorium, overgrown with trees."
+    },
+    "SPW": {
+      "name": "Spreewald by punt",
+      "icon": "🛶",
+      "blurb": "A maze of canals and forest where boats are punted between villages, famous for pickled gherkins."
+    },
+    "TIS": {
+      "name": "Tropical Islands resort",
+      "icon": "🌴",
+      "blurb": "A tropical beach resort inside a giant former airship hangar, with a rainforest, a lagoon and water slides."
+    },
+    "DRE": {
+      "name": "Dresden",
+      "icon": "⛪",
+      "blurb": "Saxony's baroque capital, flattened in 1945 and rebuilt, with the Frauenkirche and the Zwinger palace."
+    },
+    "SSW": {
+      "name": "Saxon Switzerland & the Bastei",
+      "icon": "🌉",
+      "blurb": "Sandstone cliffs above the Elbe, with the Bastei Bridge, a stone bridge spanning rock towers."
+    },
+    "LEI": {
+      "name": "Leipzig",
+      "icon": "🎼",
+      "blurb": "The city of Bach and the peaceful 1989 Monday demonstrations that helped bring down the Wall."
+    },
+    "WIT": {
+      "name": "Wittenberg (Luther)",
+      "icon": "📜",
+      "blurb": "The town where Martin Luther posted his 95 Theses in 1517, sparking the Reformation."
+    },
+    "WOR": {
+      "name": "Wörlitz Garden Realm",
+      "icon": "🌳",
+      "blurb": "Landscape gardens of lakes, temples and bridges from the 18th century, among the first English-style parks in continental Europe."
+    },
+    "HAM": {
+      "name": "Hamburg",
+      "icon": "⚓",
+      "blurb": "Germany's great port city, with the Elbphilharmonie concert hall, the brick Speicherstadt warehouses and Miniatur Wunderland."
+    },
+    "RHE": {
+      "name": "Rheinsberg Palace",
+      "icon": "🏰",
+      "blurb": "A lakeside palace where Frederick the Great lived as crown prince, said to be his happiest years."
+    },
+    "CHO": {
+      "name": "Chorin Abbey & Niederfinow boat lift",
+      "icon": "⛪",
+      "blurb": "A ruined brick Gothic abbey in the woods. Nearby, a giant boat lift raises ships 36 metres between canals."
+    },
+    "$BU": {
+      "name": "Bus 100 sightseeing route",
+      "icon": "🚌",
+      "blurb": "A regular city bus route, often double-decker, running past the Reichstag, Brandenburg Gate and Alexanderplatz."
+    },
+    "$SP": {
+      "name": "Spree river cruise",
+      "icon": "🛥️",
+      "blurb": "Boats cruise the Spree past Museum Island, the government quarter and the Reichstag."
+    }
+  }
+}

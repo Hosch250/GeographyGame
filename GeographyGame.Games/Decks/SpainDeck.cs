@@ -25,114 +25,114 @@ public static class SpainDeck
 
     private static readonly Tile[] tiles = [
         // madridCentre
-        new("Madrid–Barajas Airport", "MAD", 3, ["BCN", "GUG", "MAL", "MAS", "MLL", "PMS", "RAS", "SCO", "SMI", "TEI", "TIM"]),
-        new("Plaza Mayor & Puerta del Sol", "PMS", 3, ["AVI", "BER", "MAD", "PRA", "RAS", "RPL", "SMI"]),
-        new("Mercado de San Miguel", "SMI", 2, ["MAD", "PMS", "RAS"]),
-        new("El Rastro flea market", "RAS", 2, ["MAD", "PMS", "SMI"]),
+        new("Madrid–Barajas Airport", "MAD", 3, ["BCN", "GUG", "MAL", "MAS", "MLL", "PMS", "RAS", "SCO", "SMI", "TEI", "TIM"], "✈️"),
+        new("Plaza Mayor & Puerta del Sol", "PMS", 3, ["AVI", "BER", "MAD", "PRA", "RAS", "RPL", "SMI"], "🏛️"),
+        new("Mercado de San Miguel", "SMI", 2, ["MAD", "PMS", "RAS"], "🍤"),
+        new("El Rastro flea market", "RAS", 2, ["MAD", "PMS", "SMI"], "🧺"),
         // madridPalace
-        new("Royal Palace", "RPL", 2, ["DEB", "PMS", "RET"]),
-        new("Temple of Debod", "DEB", 2, ["ESC", "RPL", "SEG"]),
+        new("Royal Palace", "RPL", 2, ["DEB", "PMS", "RET"], "🏰"),
+        new("Temple of Debod", "DEB", 2, ["ESC", "RPL", "SEG"], "🛕"),
         // madridArt
-        new("Prado Museum", "PRA", 3, ["$AV", "CUE", "PMS", "RET", "RSO", "THY", "TOL"]),
-        new("Reina Sofía (Guernica)", "RSO", 2, ["PRA", "RET", "THY"]),
-        new("Thyssen-Bornemisza Museum", "THY", 2, ["PRA", "RET", "RSO"]),
-        new("Retiro Park", "RET", 2, ["PRA", "RPL", "RSO", "THY"]),
+        new("Prado Museum", "PRA", 3, ["$AV", "CUE", "PMS", "RET", "RSO", "THY", "TOL"], "🖼️"),
+        new("Reina Sofía (Guernica)", "RSO", 2, ["PRA", "RET", "THY"], "🐂"),
+        new("Thyssen-Bornemisza Museum", "THY", 2, ["PRA", "RET", "RSO"], "🎨"),
+        new("Retiro Park", "RET", 2, ["PRA", "RPL", "RSO", "THY"], "🌳"),
         // bernabeu
-        new("Santiago Bernabéu", "BER", 2, ["PMS"]),
+        new("Santiago Bernabéu", "BER", 2, ["PMS"], "⚽"),
         // toledo
-        new("Toledo", "TOL", 2, ["PRA"]),
+        new("Toledo", "TOL", 2, ["PRA"], "⚔️"),
         // segovia
-        new("Segovia aqueduct & Alcázar", "SEG", 2, ["AVI", "DEB"]),
+        new("Segovia aqueduct & Alcázar", "SEG", 2, ["AVI", "DEB"], "🏰"),
         // escorial
-        new("El Escorial & Valley of Cuelgamuros", "ESC", 2, ["DEB"]),
+        new("El Escorial & Valley of Cuelgamuros", "ESC", 2, ["DEB"], "👑"),
         // avila
-        new("Ávila walls", "AVI", 2, ["PMS", "SAL", "SEG"]),
+        new("Ávila walls", "AVI", 2, ["PMS", "SAL", "SEG"], "🧱"),
         // salamanca
-        new("Salamanca", "SAL", 2, ["AVI"]),
+        new("Salamanca", "SAL", 2, ["AVI"], "🎓"),
         // cuenca
-        new("Cuenca hanging houses", "CUE", 2, ["PRA"]),
+        new("Cuenca hanging houses", "CUE", 2, ["PRA"], "🏚️"),
         // merida
-        new("Mérida Roman theatre", "MER", 2, ["$AV"]),
+        new("Mérida Roman theatre", "MER", 2, ["$AV"], "🎭"),
         // zaragoza
-        new("Zaragoza Basílica del Pilar & Aljafería", "ZAR", 2, ["$AV"]),
+        new("Zaragoza Basílica del Pilar & Aljafería", "ZAR", 2, ["$AV"], "⛪"),
         // barcelonaOld
-        new("Barcelona El Prat Airport", "BCN", 3, ["ALC", "BOQ", "GOT", "GUG", "IBZ", "MAD", "MLL", "PAL", "PIC", "SCO"]),
-        new("Gothic Quarter", "GOT", 3, ["BCN", "BOQ", "BTA", "CBP", "GIR", "PAL", "PIC"]),
-        new("La Boqueria & Las Ramblas", "BOQ", 3, ["$AV", "BCN", "CBP", "GOT", "MTJ", "PAL", "PIC"]),
-        new("Picasso Museum", "PIC", 2, ["BCN", "BOQ", "BTA", "GOT", "PAL"]),
-        new("Palau de la Música Catalana", "PAL", 2, ["BCN", "BOQ", "GOT", "PIC"]),
+        new("Barcelona El Prat Airport", "BCN", 3, ["ALC", "BOQ", "GOT", "GUG", "IBZ", "MAD", "MLL", "PAL", "PIC", "SCO"], "✈️"),
+        new("Gothic Quarter", "GOT", 3, ["BCN", "BOQ", "BTA", "CBP", "GIR", "PAL", "PIC"], "🏘️"),
+        new("La Boqueria & Las Ramblas", "BOQ", 3, ["$AV", "BCN", "CBP", "GOT", "MTJ", "PAL", "PIC"], "🍓"),
+        new("Picasso Museum", "PIC", 2, ["BCN", "BOQ", "BTA", "GOT", "PAL"], "🖌️"),
+        new("Palau de la Música Catalana", "PAL", 2, ["BCN", "BOQ", "GOT", "PIC"], "🎼"),
         // barceloneta
-        new("Barceloneta beach", "BTA", 2, ["GOT", "PIC"]),
+        new("Barceloneta beach", "BTA", 2, ["GOT", "PIC"], "🏖️"),
         // gaudi
-        new("Sagrada Família", "SAG", 2, ["CBP", "GUE"]),
-        new("Park Güell", "GUE", 2, ["CBP", "SAG", "TIB"]),
-        new("Casa Batlló & La Pedrera", "CBP", 2, ["BOQ", "GOT", "GUE", "SAG"]),
+        new("Sagrada Família", "SAG", 2, ["CBP", "GUE"], "⛪"),
+        new("Park Güell", "GUE", 2, ["CBP", "SAG", "TIB"], "🦎"),
+        new("Casa Batlló & La Pedrera", "CBP", 2, ["BOQ", "GOT", "GUE", "SAG"], "🏠"),
         // montjuic
-        new("Montjuïc", "MTJ", 2, ["BOQ", "CNO", "MSE", "SIT"]),
-        new("Camp Nou", "CNO", 2, ["MTJ"]),
+        new("Montjuïc", "MTJ", 2, ["BOQ", "CNO", "MSE", "SIT"], "⛰️"),
+        new("Camp Nou", "CNO", 2, ["MTJ"], "⚽"),
         // tibidabo
-        new("Tibidabo", "TIB", 2, ["GUE"]),
+        new("Tibidabo", "TIB", 2, ["GUE"], "🎡"),
         // montserrat
-        new("Montserrat", "MSE", 2, ["MTJ"]),
+        new("Montserrat", "MSE", 2, ["MTJ"], "⛰️"),
         // sitges
-        new("Sitges", "SIT", 2, ["MTJ", "PAV"]),
+        new("Sitges", "SIT", 2, ["MTJ", "PAV"], "🏖️"),
         // portAventura
-        new("PortAventura World", "PAV", 2, ["SIT"]),
+        new("PortAventura World", "PAV", 2, ["SIT"], "🎢"),
         // costaBrava
-        new("Costa Brava (Tossa de Mar)", "CBR", 2, ["GIR"]),
+        new("Costa Brava (Tossa de Mar)", "CBR", 2, ["GIR"], "🏰"),
         // girona
-        new("Girona", "GIR", 2, ["CBR", "DAL", "GOT"]),
-        new("Dalí Theatre-Museum (Figueres)", "DAL", 2, ["GIR"]),
+        new("Girona", "GIR", 2, ["CBR", "DAL", "GOT"], "🌉"),
+        new("Dalí Theatre-Museum (Figueres)", "DAL", 2, ["GIR"], "🥚"),
         // valencia
-        new("Valencia City of Arts & Sciences", "VAC", 2, ["VAO", "VCM"]),
-        new("Valencia old town", "VAO", 2, ["$AV", "ALB", "IBZ", "VAC", "VCM"]),
-        new("Valencia Central Market", "VCM", 2, ["VAC", "VAO"]),
+        new("Valencia City of Arts & Sciences", "VAC", 2, ["VAO", "VCM"], "🔭"),
+        new("Valencia old town", "VAO", 2, ["$AV", "ALB", "IBZ", "VAC", "VCM"], "🏛️"),
+        new("Valencia Central Market", "VCM", 2, ["VAC", "VAO"], "🍊"),
         // albufera
-        new("Albufera lagoon & paella", "ALB", 2, ["VAO"]),
+        new("Albufera lagoon & paella", "ALB", 2, ["VAO"], "🥘"),
         // seville
-        new("Seville Real Alcázar", "ALC", 2, ["BCN", "CAT", "PES"]),
-        new("Seville Cathedral & Giralda", "CAT", 3, ["$AV", "ALC", "MEZ", "PES", "SET", "TRI"]),
-        new("Plaza de España", "PES", 2, ["ALC", "CAT", "RON"]),
+        new("Seville Real Alcázar", "ALC", 2, ["BCN", "CAT", "PES"], "🌺"),
+        new("Seville Cathedral & Giralda", "CAT", 3, ["$AV", "ALC", "MEZ", "PES", "SET", "TRI"], "🔔"),
+        new("Plaza de España", "PES", 2, ["ALC", "CAT", "RON"], "🛶"),
         // sevilleTriana
-        new("Triana & a flamenco show", "TRI", 2, ["CAD", "CAT", "SET"]),
-        new("Setas de Sevilla (Metropol Parasol)", "SET", 2, ["CAT", "TRI"]),
+        new("Triana & a flamenco show", "TRI", 2, ["CAD", "CAT", "SET"], "💃"),
+        new("Setas de Sevilla (Metropol Parasol)", "SET", 2, ["CAT", "TRI"], "🍄"),
         // cadiz
-        new("Cádiz & Jerez sherry bodegas", "CAD", 2, ["TRI"]),
+        new("Cádiz & Jerez sherry bodegas", "CAD", 2, ["TRI"], "🍷"),
         // cordoba
-        new("Córdoba Mezquita", "MEZ", 2, ["$AV", "CAT"]),
+        new("Córdoba Mezquita", "MEZ", 2, ["$AV", "CAT"], "🕌"),
         // granada
-        new("Granada Albaicín", "GRA", 2, ["ALH", "MAL", "SCR", "SNV"]),
-        new("Sacromonte cave flamenco", "SCR", 2, ["ALH", "GRA"]),
-        new("Alhambra (Granada)", "ALH", 2, ["GRA", "SCR"]),
+        new("Granada Albaicín", "GRA", 2, ["ALH", "MAL", "SCR", "SNV"], "🏘️"),
+        new("Sacromonte cave flamenco", "SCR", 2, ["ALH", "GRA"], "💃"),
+        new("Alhambra (Granada)", "ALH", 2, ["GRA", "SCR"], "🏰"),
         // sierraNevada
-        new("Sierra Nevada", "SNV", 2, ["GRA"]),
+        new("Sierra Nevada", "SNV", 2, ["GRA"], "⛷️"),
         // malaga
-        new("Málaga", "MAL", 3, ["$AV", "ACZ", "CDR", "GRA", "MAD", "RON"]),
-        new("Alcazaba of Málaga", "ACZ", 2, ["MAL"]),
+        new("Málaga", "MAL", 3, ["$AV", "ACZ", "CDR", "GRA", "MAD", "RON"], "🏖️"),
+        new("Alcazaba of Málaga", "ACZ", 2, ["MAL"], "🏯"),
         // ronda
-        new("Ronda", "RON", 2, ["CDR", "MAL", "PES"]),
-        new("Caminito del Rey", "CDR", 2, ["MAL", "RON"]),
+        new("Ronda", "RON", 2, ["CDR", "MAL", "PES"], "🌉"),
+        new("Caminito del Rey", "CDR", 2, ["MAL", "RON"], "🧗"),
         // basque
-        new("Guggenheim Bilbao", "GUG", 2, ["ALT", "BCN", "BCV", "MAD"]),
-        new("Bilbao Casco Viejo", "BCV", 2, ["GUG", "RIO", "SSE"]),
+        new("Guggenheim Bilbao", "GUG", 2, ["ALT", "BCN", "BCV", "MAD"], "🐶"),
+        new("Bilbao Casco Viejo", "BCV", 2, ["GUG", "RIO", "SSE"], "🍢"),
         // sanSebastian
-        new("San Sebastián & pintxos", "SSE", 2, ["ALT", "BCV"]),
+        new("San Sebastián & pintxos", "SSE", 2, ["ALT", "BCV"], "🍢"),
         // rioja
-        new("La Rioja wine tour", "RIO", 2, ["BCV"]),
+        new("La Rioja wine tour", "RIO", 2, ["BCV"], "🍷"),
         // cantabria
-        new("Altamira caves (Neocave)", "ALT", 2, ["GUG", "PIK", "SSE"]),
-        new("Picos de Europa", "PIK", 2, ["ALT"]),
+        new("Altamira caves (Neocave)", "ALT", 2, ["GUG", "PIK", "SSE"], "🦬"),
+        new("Picos de Europa", "PIK", 2, ["ALT"], "🏔️"),
         // galicia
-        new("Santiago de Compostela", "SCO", 2, ["BCN", "MAD"]),
+        new("Santiago de Compostela", "SCO", 2, ["BCN", "MAD"], "🐚"),
         // balearics
-        new("Mallorca", "MLL", 2, ["BCN", "IBZ", "MAD"]),
-        new("Ibiza", "IBZ", 2, ["BCN", "MLL", "VAO"]),
+        new("Mallorca", "MLL", 2, ["BCN", "IBZ", "MAD"], "🏝️"),
+        new("Ibiza", "IBZ", 2, ["BCN", "MLL", "VAO"], "🪩"),
         // canaries
-        new("Teide National Park (Tenerife)", "TEI", 2, ["MAD", "MAS", "TIM"]),
-        new("Timanfaya (Lanzarote)", "TIM", 2, ["MAD", "MAS", "TEI"]),
-        new("Maspalomas dunes (Gran Canaria)", "MAS", 2, ["MAD", "TEI", "TIM"]),
+        new("Teide National Park (Tenerife)", "TEI", 2, ["MAD", "MAS", "TIM"], "🌋"),
+        new("Timanfaya (Lanzarote)", "TIM", 2, ["MAD", "MAS", "TEI"], "🌋"),
+        new("Maspalomas dunes (Gran Canaria)", "MAS", 2, ["MAD", "TEI", "TIM"], "🐪"),
         // transport
-        new("AVE high-speed rail", "$AV", 3, ["BOQ", "CAT", "MAL", "MER", "MEZ", "PRA", "VAO", "ZAR"])
+        new("AVE high-speed rail", "$AV", 3, ["BOQ", "CAT", "MAL", "MER", "MEZ", "PRA", "VAO", "ZAR"], "🚄")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

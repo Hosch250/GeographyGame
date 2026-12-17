@@ -25,71 +25,71 @@ public static class CairoDeck
 
     private static readonly Tile[] tiles = [
         // downtown
-        new("Tahrir Square", "TAH", 3, ["$MT", "$NS", "ALX", "AZH", "CTW", "EGM", "FEL", "KHA", "OPR"]),
-        new("Egyptian Museum (Tahrir)", "EGM", 3, ["$NS", "CTW", "FEL", "GEM", "KHA", "OPR", "TAH"]),
+        new("Tahrir Square", "TAH", 3, ["$MT", "$NS", "ALX", "AZH", "CTW", "EGM", "FEL", "KHA", "OPR"], "🏙️"),
+        new("Egyptian Museum (Tahrir)", "EGM", 3, ["$NS", "CTW", "FEL", "GEM", "KHA", "OPR", "TAH"], "🏺"),
         // zamalek
-        new("Cairo Tower", "CTW", 3, ["EGM", "FEL", "OPR", "TAH"]),
-        new("Cairo Opera House", "OPR", 3, ["$MT", "CTW", "EGM", "FEL", "TAH"]),
-        new("Felucca on the Nile at sunset", "FEL", 3, ["COP", "CTW", "EGM", "OPR", "TAH"]),
+        new("Cairo Tower", "CTW", 3, ["EGM", "FEL", "OPR", "TAH"], "🗼"),
+        new("Cairo Opera House", "OPR", 3, ["$MT", "CTW", "EGM", "FEL", "TAH"], "🎭"),
+        new("Felucca on the Nile at sunset", "FEL", 3, ["COP", "CTW", "EGM", "OPR", "TAH"], "⛵"),
         // islamic
-        new("Khan el-Khalili bazaar", "KHA", 3, ["AZH", "EGM", "MUI", "TAH", "TAN"]),
-        new("Al-Azhar Mosque", "AZH", 3, ["AZP", "HEL", "KHA", "MUI", "SHN", "TAH", "TAN"]),
-        new("Al-Muizz Street", "MUI", 3, ["AZH", "KHA", "SHN", "TAN"]),
-        new("Tanoura show (Wekalet El Ghouri)", "TAN", 3, ["AZH", "KHA", "MUI"]),
+        new("Khan el-Khalili bazaar", "KHA", 3, ["AZH", "EGM", "MUI", "TAH", "TAN"], "🏮"),
+        new("Al-Azhar Mosque", "AZH", 3, ["AZP", "HEL", "KHA", "MUI", "SHN", "TAH", "TAN"], "🕌"),
+        new("Al-Muizz Street", "MUI", 3, ["AZH", "KHA", "SHN", "TAN"], "🕌"),
+        new("Tanoura show (Wekalet El Ghouri)", "TAN", 3, ["AZH", "KHA", "MUI"], "🌀"),
         // azharPark
-        new("Al-Azhar Park", "AZP", 3, ["AZH", "CIT", "CTD"]),
+        new("Al-Azhar Park", "AZP", 3, ["AZH", "CIT", "CTD"], "🌳"),
         // citadel
-        new("Citadel & Muhammad Ali Mosque", "CIT", 3, ["AZP", "CTD", "GAR", "IBN", "NMC", "SHN"]),
-        new("Sultan Hassan & Al-Rifa'i Mosques", "SHN", 3, ["AZH", "CIT", "IBN", "MUI"]),
-        new("Ibn Tulun Mosque & Gayer-Anderson Museum", "IBN", 3, ["BEN", "CIT", "COP", "NMC", "SHN"]),
+        new("Citadel & Muhammad Ali Mosque", "CIT", 3, ["AZP", "CTD", "GAR", "IBN", "NMC", "SHN"], "🏰"),
+        new("Sultan Hassan & Al-Rifa'i Mosques", "SHN", 3, ["AZH", "CIT", "IBN", "MUI"], "🕌"),
+        new("Ibn Tulun Mosque & Gayer-Anderson Museum", "IBN", 3, ["BEN", "CIT", "COP", "NMC", "SHN"], "🕌"),
         // cityOfDead
-        new("City of the Dead", "CTD", 2, ["AZP", "CIT"]),
+        new("City of the Dead", "CTD", 2, ["AZP", "CIT"], "⚰️"),
         // mokattam
-        new("Garbage City & the Cave Church", "GAR", 2, ["CIT"]),
+        new("Garbage City & the Cave Church", "GAR", 2, ["CIT"], "⛪"),
         // coptic
-        new("Coptic Cairo & the Hanging Church", "COP", 3, ["$MT", "BEN", "FEL", "IBN", "NMC"]),
-        new("Ben Ezra Synagogue", "BEN", 3, ["COP", "IBN", "NMC"]),
-        new("National Museum of Egyptian Civilization (royal mummies)", "NMC", 3, ["BEN", "CIT", "COP", "IBN"]),
+        new("Coptic Cairo & the Hanging Church", "COP", 3, ["$MT", "BEN", "FEL", "IBN", "NMC"], "⛪"),
+        new("Ben Ezra Synagogue", "BEN", 3, ["COP", "IBN", "NMC"], "🕍"),
+        new("National Museum of Egyptian Civilization (royal mummies)", "NMC", 3, ["BEN", "CIT", "COP", "IBN"], "🧟"),
         // giza
-        new("Pyramids of Giza", "PYR", 3, ["BAH", "CML", "DAH", "ELA", "FAY", "GEM", "MEM", "SAQ", "SLS", "SPH", "WNT", "WRY"]),
-        new("Great Sphinx", "SPH", 3, ["CML", "GEM", "PYR", "SLS"]),
-        new("Grand Egyptian Museum", "GEM", 3, ["$NS", "ALX", "BAH", "CML", "EGM", "ELA", "FAY", "PYR", "SLS", "SPH", "WNT", "WRY"]),
-        new("Pyramids sound & light show", "SLS", 3, ["CML", "GEM", "PYR", "SPH"]),
-        new("Camel ride on the Giza plateau", "CML", 3, ["DAH", "GEM", "PYR", "SAQ", "SLS", "SPH"]),
+        new("Pyramids of Giza", "PYR", 3, ["BAH", "CML", "DAH", "ELA", "FAY", "GEM", "MEM", "SAQ", "SLS", "SPH", "WNT", "WRY"], "🔺"),
+        new("Great Sphinx", "SPH", 3, ["CML", "GEM", "PYR", "SLS"], "🦁"),
+        new("Grand Egyptian Museum", "GEM", 3, ["$NS", "ALX", "BAH", "CML", "EGM", "ELA", "FAY", "PYR", "SLS", "SPH", "WNT", "WRY"], "🏛️"),
+        new("Pyramids sound & light show", "SLS", 3, ["CML", "GEM", "PYR", "SPH"], "💡"),
+        new("Camel ride on the Giza plateau", "CML", 3, ["DAH", "GEM", "PYR", "SAQ", "SLS", "SPH"], "🐪"),
         // saqqara
-        new("Saqqara step pyramid", "SAQ", 3, ["CML", "DAH", "MED", "MEM", "PYR"]),
-        new("Memphis", "MEM", 3, ["DAH", "PYR", "SAQ"]),
-        new("Dahshur Bent & Red Pyramids", "DAH", 3, ["CML", "MED", "MEM", "PYR", "SAQ"]),
+        new("Saqqara step pyramid", "SAQ", 3, ["CML", "DAH", "MED", "MEM", "PYR"], "🔺"),
+        new("Memphis", "MEM", 3, ["DAH", "PYR", "SAQ"], "🗿"),
+        new("Dahshur Bent & Red Pyramids", "DAH", 3, ["CML", "MED", "MEM", "PYR", "SAQ"], "🔺"),
         // meidum
-        new("Meidum pyramid", "MED", 2, ["DAH", "FAY", "SAQ"]),
+        new("Meidum pyramid", "MED", 2, ["DAH", "FAY", "SAQ"], "🔺"),
         // heliopolis
-        new("Cairo International Airport", "CAI", 3, ["ABS", "ASW", "HEL", "LXR", "SIN", "SKH", "SUZ"]),
-        new("Heliopolis & Baron Empain Palace", "HEL", 3, ["$MT", "ABS", "ASW", "AZH", "CAI", "LXR", "SIN", "SKH", "SUZ"]),
+        new("Cairo International Airport", "CAI", 3, ["ABS", "ASW", "HEL", "LXR", "SIN", "SKH", "SUZ"], "✈️"),
+        new("Heliopolis & Baron Empain Palace", "HEL", 3, ["$MT", "ABS", "ASW", "AZH", "CAI", "LXR", "SIN", "SKH", "SUZ"], "🏰"),
         // fayoum
-        new("Fayoum & Wadi el-Hitan (whale valley)", "FAY", 2, ["GEM", "MED", "PYR", "WRY"]),
-        new("Wadi Rayan waterfalls", "WRY", 2, ["FAY", "GEM", "PYR"]),
+        new("Fayoum & Wadi el-Hitan (whale valley)", "FAY", 2, ["GEM", "MED", "PYR", "WRY"], "🐋"),
+        new("Wadi Rayan waterfalls", "WRY", 2, ["FAY", "GEM", "PYR"], "💦"),
         // bahariya
-        new("White Desert & Bahariya", "BAH", 2, ["GEM", "PYR"]),
+        new("White Desert & Bahariya", "BAH", 2, ["GEM", "PYR"], "🏜️"),
         // wadiNatrun
-        new("Wadi Natrun monasteries", "WNT", 2, ["ALX", "GEM", "PYR"]),
+        new("Wadi Natrun monasteries", "WNT", 2, ["ALX", "GEM", "PYR"], "⛪"),
         // alexandria
-        new("Alexandria (Bibliotheca, Qaitbay)", "ALX", 2, ["ELA", "GEM", "TAH", "WNT"]),
+        new("Alexandria (Bibliotheca, Qaitbay)", "ALX", 2, ["ELA", "GEM", "TAH", "WNT"], "📚"),
         // alamein
-        new("El Alamein", "ELA", 2, ["ALX", "GEM", "PYR"]),
+        new("El Alamein", "ELA", 2, ["ALX", "GEM", "PYR"], "🪖"),
         // sokhna
-        new("Ain Sokhna Red Sea beaches", "SKH", 2, ["CAI", "HEL"]),
+        new("Ain Sokhna Red Sea beaches", "SKH", 2, ["CAI", "HEL"], "🏖️"),
         // suez
-        new("Suez Canal (Ismailia)", "SUZ", 2, ["CAI", "HEL", "SIN"]),
+        new("Suez Canal (Ismailia)", "SUZ", 2, ["CAI", "HEL", "SIN"], "🚢"),
         // sinai
-        new("Mount Sinai & St Catherine", "SIN", 2, ["CAI", "HEL", "SUZ"]),
+        new("Mount Sinai & St Catherine", "SIN", 2, ["CAI", "HEL", "SUZ"], "⛰️"),
         // luxor
-        new("Luxor (Karnak & Valley of the Kings)", "LXR", 2, ["$NS", "CAI", "HEL"]),
+        new("Luxor (Karnak & Valley of the Kings)", "LXR", 2, ["$NS", "CAI", "HEL"], "🏛️"),
         // aswan
-        new("Aswan & Philae", "ASW", 2, ["$NS", "ABS", "CAI", "HEL"]),
-        new("Abu Simbel", "ABS", 2, ["ASW", "CAI", "HEL"]),
+        new("Aswan & Philae", "ASW", 2, ["$NS", "ABS", "CAI", "HEL"], "🛕"),
+        new("Abu Simbel", "ABS", 2, ["ASW", "CAI", "HEL"], "🗿"),
         // transport
-        new("Overnight sleeper train to Luxor & Aswan", "$NS", 2, ["ASW", "EGM", "GEM", "LXR", "TAH"]),
-        new("Cairo Metro", "$MT", 3, ["COP", "HEL", "OPR", "TAH"])
+        new("Overnight sleeper train to Luxor & Aswan", "$NS", 2, ["ASW", "EGM", "GEM", "LXR", "TAH"], "🛏️"),
+        new("Cairo Metro", "$MT", 3, ["COP", "HEL", "OPR", "TAH"], "🚇")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

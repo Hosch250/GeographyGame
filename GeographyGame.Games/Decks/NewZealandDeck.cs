@@ -25,96 +25,96 @@ public static class NewZealandDeck
 
     private static readonly Tile[] tiles = [
         // auckland
-        new("Auckland Airport", "AKL", 2, ["$NE", "AKM", "CHC", "MTE", "ONE", "SKY", "VIA", "WLG", "ZQN"]),
-        new("Sky Tower", "SKY", 2, ["$NE", "AKL", "AKM", "HOB", "MTE", "ONE", "VIA", "WTO"]),
-        new("Viaduct Harbour & Wynyard Quarter", "VIA", 2, ["$NE", "AKL", "AKM", "BOI", "HOT", "MTE", "ONE", "RAN", "SKY", "WAI"]),
-        new("Auckland War Memorial Museum & Domain", "AKM", 2, ["$NE", "AKL", "MTE", "ONE", "PIH", "SKY", "VIA"]),
+        new("Auckland Airport", "AKL", 2, ["$NE", "AKM", "CHC", "MTE", "ONE", "SKY", "VIA", "WLG", "ZQN"], "✈️"),
+        new("Sky Tower", "SKY", 2, ["$NE", "AKL", "AKM", "HOB", "MTE", "ONE", "VIA", "WTO"], "🗼"),
+        new("Viaduct Harbour & Wynyard Quarter", "VIA", 2, ["$NE", "AKL", "AKM", "BOI", "HOT", "MTE", "ONE", "RAN", "SKY", "WAI"], "⛵"),
+        new("Auckland War Memorial Museum & Domain", "AKM", 2, ["$NE", "AKL", "MTE", "ONE", "PIH", "SKY", "VIA"], "🏛️"),
         // aucklandVolcanoes
-        new("Maungawhau / Mount Eden", "MTE", 2, ["AKL", "AKM", "ONE", "SKY", "VIA"]),
-        new("Maungakiekie / One Tree Hill", "ONE", 2, ["AKL", "AKM", "MTE", "SKY", "VIA"]),
+        new("Maungawhau / Mount Eden", "MTE", 2, ["AKL", "AKM", "ONE", "SKY", "VIA"], "🌋"),
+        new("Maungakiekie / One Tree Hill", "ONE", 2, ["AKL", "AKM", "MTE", "SKY", "VIA"], "⛰️"),
         // haurakiGulf
-        new("Waiheke Island wineries", "WAI", 2, ["RAN", "VIA"]),
-        new("Rangitoto Island volcano walk", "RAN", 2, ["VIA", "WAI"]),
+        new("Waiheke Island wineries", "WAI", 2, ["RAN", "VIA"], "🍷"),
+        new("Rangitoto Island volcano walk", "RAN", 2, ["VIA", "WAI"], "🌋"),
         // piha
-        new("Piha & the Waitākere Ranges", "PIH", 2, ["AKM"]),
+        new("Piha & the Waitākere Ranges", "PIH", 2, ["AKM"], "🏄"),
         // northland
-        new("Bay of Islands", "BOI", 2, ["CRE", "VIA", "WAP"]),
-        new("Waipoua Forest (Tāne Mahuta)", "WAP", 2, ["BOI", "CRE"]),
-        new("Cape Reinga & Ninety Mile Beach", "CRE", 2, ["BOI", "WAP"]),
+        new("Bay of Islands", "BOI", 2, ["CRE", "VIA", "WAP"], "🐬"),
+        new("Waipoua Forest (Tāne Mahuta)", "WAP", 2, ["BOI", "CRE"], "🌳"),
+        new("Cape Reinga & Ninety Mile Beach", "CRE", 2, ["BOI", "WAP"], "🗼"),
         // coromandel
-        new("Hot Water Beach & Cathedral Cove", "HOT", 2, ["HOB", "VIA"]),
+        new("Hot Water Beach & Cathedral Cove", "HOT", 2, ["HOB", "VIA"], "♨️"),
         // waikato
-        new("Hobbiton Movie Set", "HOB", 2, ["HOT", "ROT", "SKY", "WTO"]),
-        new("Waitomo glowworm caves", "WTO", 2, ["HOB", "ROT", "SKY"]),
+        new("Hobbiton Movie Set", "HOB", 2, ["HOT", "ROT", "SKY", "WTO"], "🏡"),
+        new("Waitomo glowworm caves", "WTO", 2, ["HOB", "ROT", "SKY"], "✨"),
         // rotorua
-        new("Rotorua & Te Puia geysers", "ROT", 2, ["HOB", "RED", "TAM", "TAU", "WAO", "WTO"]),
-        new("Wai-O-Tapu thermal wonderland", "WAO", 2, ["RED", "ROT", "TAM", "TAU"]),
-        new("Tamaki Māori Village hāngī", "TAM", 2, ["RED", "ROT", "WAO"]),
-        new("Redwoods Treewalk", "RED", 2, ["ROT", "TAM", "WAO"]),
+        new("Rotorua & Te Puia geysers", "ROT", 2, ["HOB", "RED", "TAM", "TAU", "WAO", "WTO"], "♨️"),
+        new("Wai-O-Tapu thermal wonderland", "WAO", 2, ["RED", "ROT", "TAM", "TAU"], "🟢"),
+        new("Tamaki Māori Village hāngī", "TAM", 2, ["RED", "ROT", "WAO"], "🍠"),
+        new("Redwoods Treewalk", "RED", 2, ["ROT", "TAM", "WAO"], "🌲"),
         // taupo
-        new("Lake Taupō & Huka Falls", "TAU", 2, ["NAP", "ROT", "TON", "WAO"]),
-        new("Tongariro Alpine Crossing", "TON", 2, ["$NE", "TAU"]),
+        new("Lake Taupō & Huka Falls", "TAU", 2, ["NAP", "ROT", "TON", "WAO"], "💦"),
+        new("Tongariro Alpine Crossing", "TON", 2, ["$NE", "TAU"], "🌋"),
         // hawkesBay
-        new("Napier Art Deco & Hawke's Bay wineries", "NAP", 2, ["TAU"]),
+        new("Napier Art Deco & Hawke's Bay wineries", "NAP", 2, ["TAU"], "🍷"),
         // wellington
-        new("Wellington Airport", "WLG", 2, ["$IF", "AKL", "CAB", "CHC", "CUB", "TEP", "WET", "ZQN"]),
-        new("Te Papa museum", "TEP", 2, ["$IF", "$NE", "CAB", "CUB", "WET", "WLG", "ZEA"]),
-        new("Wellington Cable Car & Botanic Garden", "CAB", 2, ["$IF", "CUB", "TEP", "WLG", "ZEA"]),
-        new("Cuba Street", "CUB", 2, ["$IF", "CAB", "TEP", "WLG"]),
+        new("Wellington Airport", "WLG", 2, ["$IF", "AKL", "CAB", "CHC", "CUB", "TEP", "WET", "ZQN"], "✈️"),
+        new("Te Papa museum", "TEP", 2, ["$IF", "$NE", "CAB", "CUB", "WET", "WLG", "ZEA"], "🏛️"),
+        new("Wellington Cable Car & Botanic Garden", "CAB", 2, ["$IF", "CUB", "TEP", "WLG", "ZEA"], "🚡"),
+        new("Cuba Street", "CUB", 2, ["$IF", "CAB", "TEP", "WLG"], "☕"),
         // zealandia
-        new("Zealandia ecosanctuary", "ZEA", 2, ["CAB", "TEP"]),
+        new("Zealandia ecosanctuary", "ZEA", 2, ["CAB", "TEP"], "🦜"),
         // weta
-        new("Wētā Workshop", "WET", 2, ["TEP", "WLG"]),
+        new("Wētā Workshop", "WET", 2, ["TEP", "WLG"], "🧌"),
         // marlborough
-        new("Picton & the Marlborough Sounds", "PIC", 2, ["$IF", "ABE", "KAI", "MBW"]),
-        new("Marlborough wineries (Blenheim)", "MBW", 2, ["$IF", "ABE", "KAI", "PIC"]),
+        new("Picton & the Marlborough Sounds", "PIC", 2, ["$IF", "ABE", "KAI", "MBW"], "⛴️"),
+        new("Marlborough wineries (Blenheim)", "MBW", 2, ["$IF", "ABE", "KAI", "PIC"], "🍇"),
         // kaikoura
-        new("Kaikōura whale watching", "KAI", 2, ["CHB", "MBW", "PIC"]),
+        new("Kaikōura whale watching", "KAI", 2, ["CHB", "MBW", "PIC"], "🐋"),
         // abelTasman
-        new("Abel Tasman Coast Track", "ABE", 2, ["MBW", "PIC", "PUN"]),
+        new("Abel Tasman Coast Track", "ABE", 2, ["MBW", "PIC", "PUN"], "🥾"),
         // christchurch
-        new("Christchurch Airport", "CHC", 2, ["$TA", "AKL", "ANT", "CHB", "TEK", "WLG", "ZQN"]),
-        new("Christchurch Botanic Gardens & Avon punting", "CHB", 2, ["$TA", "AKA", "ANT", "CHC", "KAI", "MOE"]),
-        new("International Antarctic Centre", "ANT", 2, ["$TA", "CHB", "CHC"]),
+        new("Christchurch Airport", "CHC", 2, ["$TA", "AKL", "ANT", "CHB", "TEK", "WLG", "ZQN"], "✈️"),
+        new("Christchurch Botanic Gardens & Avon punting", "CHB", 2, ["$TA", "AKA", "ANT", "CHC", "KAI", "MOE"], "🛶"),
+        new("International Antarctic Centre", "ANT", 2, ["$TA", "CHB", "CHC"], "🐧"),
         // akaroa
-        new("Akaroa & Banks Peninsula", "AKA", 2, ["CHB"]),
+        new("Akaroa & Banks Peninsula", "AKA", 2, ["CHB"], "🐬"),
         // westCoast
-        new("Punakaiki Pancake Rocks", "PUN", 2, ["$TA", "ABE", "FRZ"]),
-        new("Franz Josef Glacier heli-hike", "FRZ", 2, ["LMA", "PUN"]),
+        new("Punakaiki Pancake Rocks", "PUN", 2, ["$TA", "ABE", "FRZ"], "🥞"),
+        new("Franz Josef Glacier heli-hike", "FRZ", 2, ["LMA", "PUN"], "🧊"),
         // matheson
-        new("Lake Matheson", "LMA", 2, ["FRZ", "WAN"]),
+        new("Lake Matheson", "LMA", 2, ["FRZ", "WAN"], "🪞"),
         // mtCook
-        new("Aoraki/Mount Cook Hooker Valley", "AOR", 2, ["DST", "TEK"]),
-        new("Lake Tekapo & Church of the Good Shepherd", "TEK", 2, ["AOR", "CHC", "DST", "WAN"]),
-        new("Mount John stargazing", "DST", 2, ["AOR", "TEK"]),
+        new("Aoraki/Mount Cook Hooker Valley", "AOR", 2, ["DST", "TEK"], "🏔️"),
+        new("Lake Tekapo & Church of the Good Shepherd", "TEK", 2, ["AOR", "CHC", "DST", "WAN"], "⛪"),
+        new("Mount John stargazing", "DST", 2, ["AOR", "TEK"], "🌌"),
         // wanaka
-        new("Wānaka & Roys Peak", "WAN", 2, ["ARR", "LMA", "TEK"]),
+        new("Wānaka & Roys Peak", "WAN", 2, ["ARR", "LMA", "TEK"], "🌳"),
         // queenstown
-        new("Queenstown Airport", "ZQN", 2, ["AKL", "ARR", "BUN", "CHC", "DUD", "MIL", "SHO", "SKG", "WLG"]),
-        new("Skyline gondola & luge", "SKG", 2, ["ARR", "BUN", "GLE", "SHO", "TEA", "ZQN"]),
-        new("Kawarau Bridge bungy", "BUN", 2, ["ARR", "SHO", "SKG", "ZQN"]),
-        new("Shotover Jet", "SHO", 2, ["ARR", "BUN", "SKG", "ZQN"]),
-        new("Arrowtown", "ARR", 2, ["BUN", "SHO", "SKG", "WAN", "ZQN"]),
+        new("Queenstown Airport", "ZQN", 2, ["AKL", "ARR", "BUN", "CHC", "DUD", "MIL", "SHO", "SKG", "WLG"], "✈️"),
+        new("Skyline gondola & luge", "SKG", 2, ["ARR", "BUN", "GLE", "SHO", "TEA", "ZQN"], "🚡"),
+        new("Kawarau Bridge bungy", "BUN", 2, ["ARR", "SHO", "SKG", "ZQN"], "🪢"),
+        new("Shotover Jet", "SHO", 2, ["ARR", "BUN", "SKG", "ZQN"], "🚤"),
+        new("Arrowtown", "ARR", 2, ["BUN", "SHO", "SKG", "WAN", "ZQN"], "🍂"),
         // glenorchy
-        new("Glenorchy & Paradise", "GLE", 2, ["ROU", "SKG"]),
-        new("Routeburn Track day hike", "ROU", 2, ["GLE"]),
+        new("Glenorchy & Paradise", "GLE", 2, ["ROU", "SKG"], "🏔️"),
+        new("Routeburn Track day hike", "ROU", 2, ["GLE"], "🥾"),
         // fiordland
-        new("Milford Sound cruise", "MIL", 2, ["DOU", "TEA", "ZQN"]),
-        new("Doubtful Sound", "DOU", 2, ["MIL", "TEA"]),
-        new("Te Anau glowworm caves", "TEA", 2, ["DOU", "MIL", "SKG", "STW"]),
+        new("Milford Sound cruise", "MIL", 2, ["DOU", "TEA", "ZQN"], "🛳️"),
+        new("Doubtful Sound", "DOU", 2, ["MIL", "TEA"], "🛶"),
+        new("Te Anau glowworm caves", "TEA", 2, ["DOU", "MIL", "SKG", "STW"], "✨"),
         // dunedin
-        new("Dunedin & Larnach Castle", "DUD", 2, ["CAT", "MOE", "OTP", "ZQN"]),
-        new("Otago Peninsula albatrosses & penguins", "OTP", 2, ["DUD"]),
+        new("Dunedin & Larnach Castle", "DUD", 2, ["CAT", "MOE", "OTP", "ZQN"], "🏰"),
+        new("Otago Peninsula albatrosses & penguins", "OTP", 2, ["DUD"], "🐧"),
         // moeraki
-        new("Moeraki Boulders", "MOE", 2, ["CHB", "DUD"]),
+        new("Moeraki Boulders", "MOE", 2, ["CHB", "DUD"], "🥚"),
         // catlins
-        new("The Catlins", "CAT", 2, ["DUD", "STW"]),
+        new("The Catlins", "CAT", 2, ["DUD", "STW"], "🌊"),
         // stewart
-        new("Stewart Island (Rakiura)", "STW", 2, ["CAT", "TEA"]),
+        new("Stewart Island (Rakiura)", "STW", 2, ["CAT", "TEA"], "🥝"),
         // transport
-        new("Northern Explorer train (Auckland–Wellington)", "$NE", 2, ["AKL", "AKM", "SKY", "TEP", "TON", "VIA"]),
-        new("Interislander ferry (Wellington–Picton)", "$IF", 2, ["CAB", "CUB", "MBW", "PIC", "TEP", "WLG"]),
-        new("TranzAlpine train (Christchurch–Greymouth)", "$TA", 2, ["ANT", "CHB", "CHC", "PUN"])
+        new("Northern Explorer train (Auckland–Wellington)", "$NE", 2, ["AKL", "AKM", "SKY", "TEP", "TON", "VIA"], "🚆"),
+        new("Interislander ferry (Wellington–Picton)", "$IF", 2, ["CAB", "CUB", "MBW", "PIC", "TEP", "WLG"], "⛴️"),
+        new("TranzAlpine train (Christchurch–Greymouth)", "$TA", 2, ["ANT", "CHB", "CHC", "PUN"], "🚂")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

@@ -25,65 +25,65 @@ public static class CapeTownDeck
 
     private static readonly Tile[] tiles = [
         // waterfront
-        new("V&A Waterfront", "VAW", 3, ["$MY", "BOK", "CED", "HER", "ROB", "SEA", "STE", "TWO", "WCN", "ZMO"]),
-        new("Zeitz MOCAA", "ZMO", 2, ["TWO", "VAW"]),
-        new("Two Oceans Aquarium", "TWO", 2, ["VAW", "ZMO"]),
+        new("V&A Waterfront", "VAW", 3, ["$MY", "BOK", "CED", "HER", "ROB", "SEA", "STE", "TWO", "WCN", "ZMO"], "⚓"),
+        new("Zeitz MOCAA", "ZMO", 2, ["TWO", "VAW"], "🖼️"),
+        new("Two Oceans Aquarium", "TWO", 2, ["VAW", "ZMO"], "🐠"),
         // robben
-        new("Robben Island", "ROB", 2, ["VAW"]),
+        new("Robben Island", "ROB", 2, ["VAW"], "⛓️"),
         // cityBowl
-        new("Company's Garden & Iziko South African Museum", "CGA", 3, ["$MY", "AQU", "BOK", "BRE", "CAS", "DSM", "FRA", "GAN", "PLA"]),
-        new("Bo-Kaap", "BOK", 3, ["BRE", "CAS", "CGA", "DSM", "PAR", "SIG", "VAW"]),
-        new("District Six Museum", "DSM", 3, ["BOK", "BRE", "CAS", "CGA", "OLD"]),
-        new("Castle of Good Hope", "CAS", 3, ["$SL", "BOK", "BRE", "CGA", "DSM", "OLD"]),
-        new("Bree Street dinner", "BRE", 3, ["BOK", "CAS", "CGA", "DSM"]),
+        new("Company's Garden & Iziko South African Museum", "CGA", 3, ["$MY", "AQU", "BOK", "BRE", "CAS", "DSM", "FRA", "GAN", "PLA"], "🌳"),
+        new("Bo-Kaap", "BOK", 3, ["BRE", "CAS", "CGA", "DSM", "PAR", "SIG", "VAW"], "🏘️"),
+        new("District Six Museum", "DSM", 3, ["BOK", "BRE", "CAS", "CGA", "OLD"], "📜"),
+        new("Castle of Good Hope", "CAS", 3, ["$SL", "BOK", "BRE", "CGA", "DSM", "OLD"], "🏰"),
+        new("Bree Street dinner", "BRE", 3, ["BOK", "CAS", "CGA", "DSM"], "🍷"),
         // tableMountain
-        new("Table Mountain cableway", "TMC", 3, ["CAM", "LIO", "PLA", "SIG"]),
-        new("Lion's Head sunrise hike", "LIO", 3, ["CLI", "PLA", "SIG", "TMC"]),
-        new("Signal Hill at sunset", "SIG", 3, ["BOK", "LIO", "PLA", "TMC"]),
-        new("Platteklip Gorge hike", "PLA", 3, ["CGA", "LIO", "SIG", "TMC"]),
+        new("Table Mountain cableway", "TMC", 3, ["CAM", "LIO", "PLA", "SIG"], "🚡"),
+        new("Lion's Head sunrise hike", "LIO", 3, ["CLI", "PLA", "SIG", "TMC"], "🌄"),
+        new("Signal Hill at sunset", "SIG", 3, ["BOK", "LIO", "PLA", "TMC"], "🌇"),
+        new("Platteklip Gorge hike", "PLA", 3, ["CGA", "LIO", "SIG", "TMC"], "🥾"),
         // atlantic
-        new("Camps Bay", "CAM", 3, ["$MY", "CLI", "HOU", "SEA", "TMC"]),
-        new("Clifton beaches", "CLI", 3, ["CAM", "LIO", "SEA"]),
-        new("Sea Point promenade", "SEA", 3, ["$MY", "CAM", "CLI", "VAW", "WCN"]),
+        new("Camps Bay", "CAM", 3, ["$MY", "CLI", "HOU", "SEA", "TMC"], "🏖️"),
+        new("Clifton beaches", "CLI", 3, ["CAM", "LIO", "SEA"], "🏖️"),
+        new("Sea Point promenade", "SEA", 3, ["$MY", "CAM", "CLI", "VAW", "WCN"], "🚶"),
         // woodstock
-        new("Old Biscuit Mill Saturday market", "OLD", 3, ["CAS", "DSM", "LAN"]),
+        new("Old Biscuit Mill Saturday market", "OLD", 3, ["CAS", "DSM", "LAN"], "🧺"),
         // langa
-        new("Langa township tour", "LAN", 2, ["CPT", "OLD"]),
+        new("Langa township tour", "LAN", 2, ["CPT", "OLD"], "🏘️"),
         // kirstenbosch
-        new("Kirstenbosch Botanical Garden", "KIR", 3, ["$SL", "CON", "KCS"]),
-        new("Kirstenbosch sunset concert", "KCS", 2, ["KIR"]),
+        new("Kirstenbosch Botanical Garden", "KIR", 3, ["$SL", "CON", "KCS"], "🌺"),
+        new("Kirstenbosch sunset concert", "KCS", 2, ["KIR"], "🎶"),
         // constantia
-        new("Constantia wine estates", "CON", 3, ["HOU", "KIR", "MUI"]),
+        new("Constantia wine estates", "CON", 3, ["HOU", "KIR", "MUI"], "🍷"),
         // houtBay
-        new("Hout Bay & Seal Island", "HOU", 3, ["$MY", "CAM", "CHP", "CON"]),
-        new("Chapman's Peak Drive", "CHP", 3, ["CPO", "HOU"]),
+        new("Hout Bay & Seal Island", "HOU", 3, ["$MY", "CAM", "CHP", "CON"], "🦭"),
+        new("Chapman's Peak Drive", "CHP", 3, ["CPO", "HOU"], "🚗"),
         // capePoint
-        new("Cape Point & Cape of Good Hope", "CPO", 3, ["BOU", "CHP", "SIM"]),
-        new("Boulders Beach penguins", "BOU", 3, ["CPO", "SIM"]),
-        new("Simon's Town", "SIM", 3, ["$SL", "BOU", "CPO", "KAL"]),
+        new("Cape Point & Cape of Good Hope", "CPO", 3, ["BOU", "CHP", "SIM"], "🗼"),
+        new("Boulders Beach penguins", "BOU", 3, ["CPO", "SIM"], "🐧"),
+        new("Simon's Town", "SIM", 3, ["$SL", "BOU", "CPO", "KAL"], "⚓"),
         // falseBay
-        new("Kalk Bay harbour", "KAL", 3, ["$SL", "MUI", "SIM"]),
-        new("Muizenberg surf", "MUI", 3, ["$SL", "BET", "CON", "KAL"]),
+        new("Kalk Bay harbour", "KAL", 3, ["$SL", "MUI", "SIM"], "🐟"),
+        new("Muizenberg surf", "MUI", 3, ["$SL", "BET", "CON", "KAL"], "🏄"),
         // airport
-        new("Cape Town International Airport", "CPT", 3, ["$MY", "CAG", "FRA", "LAN", "PAR", "STE"]),
+        new("Cape Town International Airport", "CPT", 3, ["$MY", "CAG", "FRA", "LAN", "PAR", "STE"], "✈️"),
         // winelands
-        new("Stellenbosch wine farms", "STE", 2, ["BET", "CPT", "FRA", "PAR", "VAW"]),
-        new("Franschhoek Wine Tram", "FRA", 2, ["CGA", "CPT", "PAR", "STE"]),
-        new("Paarl & Babylonstoren", "PAR", 2, ["AQU", "BOK", "CPT", "FRA", "STE"]),
+        new("Stellenbosch wine farms", "STE", 2, ["BET", "CPT", "FRA", "PAR", "VAW"], "🍇"),
+        new("Franschhoek Wine Tram", "FRA", 2, ["CGA", "CPT", "PAR", "STE"], "🚋"),
+        new("Paarl & Babylonstoren", "PAR", 2, ["AQU", "BOK", "CPT", "FRA", "STE"], "🍐"),
         // aquila
-        new("Aquila game reserve safari", "AQU", 2, ["CGA", "PAR"]),
+        new("Aquila game reserve safari", "AQU", 2, ["CGA", "PAR"], "🦁"),
         // bettysBay
-        new("Betty's Bay & Stony Point penguins", "BET", 2, ["HER", "MUI", "STE"]),
+        new("Betty's Bay & Stony Point penguins", "BET", 2, ["HER", "MUI", "STE"], "🐧"),
         // overberg
-        new("Hermanus whale watching", "HER", 2, ["BET", "CAG", "GAN", "VAW"]),
-        new("Gansbaai shark cage diving", "GAN", 2, ["CAG", "CGA", "HER"]),
-        new("Cape Agulhas (the southernmost tip)", "CAG", 2, ["CPT", "GAN", "HER"]),
+        new("Hermanus whale watching", "HER", 2, ["BET", "CAG", "GAN", "VAW"], "🐋"),
+        new("Gansbaai shark cage diving", "GAN", 2, ["CAG", "CGA", "HER"], "🦈"),
+        new("Cape Agulhas (the southernmost tip)", "CAG", 2, ["CPT", "GAN", "HER"], "🧭"),
         // westCoast
-        new("West Coast National Park (Langebaan)", "WCN", 2, ["CED", "SEA", "VAW"]),
-        new("Cederberg rock art", "CED", 2, ["VAW", "WCN"]),
+        new("West Coast National Park (Langebaan)", "WCN", 2, ["CED", "SEA", "VAW"], "🌸"),
+        new("Cederberg rock art", "CED", 2, ["VAW", "WCN"], "🪨"),
         // transport
-        new("MyCiTi bus", "$MY", 3, ["CAM", "CGA", "CPT", "HOU", "SEA", "VAW"]),
-        new("Southern Line train", "$SL", 3, ["CAS", "KAL", "KIR", "MUI", "SIM"])
+        new("MyCiTi bus", "$MY", 3, ["CAM", "CGA", "CPT", "HOU", "SEA", "VAW"], "🚌"),
+        new("Southern Line train", "$SL", 3, ["CAS", "KAL", "KIR", "MUI", "SIM"], "🚆")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

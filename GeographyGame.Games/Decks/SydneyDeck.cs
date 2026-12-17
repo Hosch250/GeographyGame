@@ -25,78 +25,78 @@ public static class SydneyDeck
 
     private static readonly Tile[] tiles = [
         // circularQuay
-        new("Sydney Opera House", "SYO", 3, ["$FY", "AGN", "HBC", "MCA", "RBG", "ROC"]),
-        new("Sydney Harbour Bridge climb", "HBC", 3, ["$FY", "AGN", "LUN", "MCA", "RBG", "ROC", "SYO"]),
-        new("The Rocks markets & pubs", "ROC", 3, ["$FY", "AGN", "HBC", "HUN", "MCA", "PST", "RBG", "SYO", "TOW", "WSF"]),
-        new("Museum of Contemporary Art", "MCA", 3, ["$FY", "AGN", "HBC", "QVB", "RBG", "ROC", "SYO"]),
+        new("Sydney Opera House", "SYO", 3, ["$FY", "AGN", "HBC", "MCA", "RBG", "ROC"], "🎭"),
+        new("Sydney Harbour Bridge climb", "HBC", 3, ["$FY", "AGN", "LUN", "MCA", "RBG", "ROC", "SYO"], "🌉"),
+        new("The Rocks markets & pubs", "ROC", 3, ["$FY", "AGN", "HBC", "HUN", "MCA", "PST", "RBG", "SYO", "TOW", "WSF"], "🍺"),
+        new("Museum of Contemporary Art", "MCA", 3, ["$FY", "AGN", "HBC", "QVB", "RBG", "ROC", "SYO"], "🖼️"),
         // botanic
-        new("Royal Botanic Garden & Mrs Macquarie's Chair", "RBG", 3, ["AGN", "HBC", "MCA", "ROC", "SYO"]),
-        new("Art Gallery of NSW", "AGN", 3, ["HBC", "HYP", "MCA", "RBG", "ROC", "SYO"]),
+        new("Royal Botanic Garden & Mrs Macquarie's Chair", "RBG", 3, ["AGN", "HBC", "MCA", "ROC", "SYO"], "🌿"),
+        new("Art Gallery of NSW", "AGN", 3, ["HBC", "HYP", "MCA", "RBG", "ROC", "SYO"], "🎨"),
         // cbd
-        new("Queen Victoria Building", "QVB", 3, ["AUM", "BLM", "DAR", "HYP", "JEN", "MCA", "TOW"]),
-        new("Hyde Park & St Mary's Cathedral", "HYP", 3, ["AGN", "AUM", "CHT", "PAD", "QVB", "TOW"]),
-        new("Australian Museum", "AUM", 3, ["HYP", "QVB", "TOW"]),
-        new("Sydney Tower Eye", "TOW", 3, ["AQU", "AUM", "HYP", "QVB", "ROC"]),
+        new("Queen Victoria Building", "QVB", 3, ["AUM", "BLM", "DAR", "HYP", "JEN", "MCA", "TOW"], "🛍️"),
+        new("Hyde Park & St Mary's Cathedral", "HYP", 3, ["AGN", "AUM", "CHT", "PAD", "QVB", "TOW"], "⛪"),
+        new("Australian Museum", "AUM", 3, ["HYP", "QVB", "TOW"], "🦘"),
+        new("Sydney Tower Eye", "TOW", 3, ["AQU", "AUM", "HYP", "QVB", "ROC"], "🗼"),
         // darlingHarbour
-        new("Darling Harbour", "DAR", 3, ["$FY", "AQU", "CHG", "CHT", "COC", "FSM", "MAR", "QVB"]),
-        new("SEA LIFE Sydney Aquarium", "AQU", 3, ["CHG", "CHT", "DAR", "MAR", "TOW"]),
-        new("Australian National Maritime Museum", "MAR", 3, ["AQU", "CHG", "CHT", "DAR", "FSM"]),
-        new("Chinese Garden of Friendship", "CHG", 3, ["AQU", "CHT", "DAR", "MAR"]),
-        new("Chinatown & Haymarket night market", "CHT", 3, ["$CS", "AQU", "CHG", "DAR", "HYP", "MAR"]),
+        new("Darling Harbour", "DAR", 3, ["$FY", "AQU", "CHG", "CHT", "COC", "FSM", "MAR", "QVB"], "🎆"),
+        new("SEA LIFE Sydney Aquarium", "AQU", 3, ["CHG", "CHT", "DAR", "MAR", "TOW"], "🦈"),
+        new("Australian National Maritime Museum", "MAR", 3, ["AQU", "CHG", "CHT", "DAR", "FSM"], "⚓"),
+        new("Chinese Garden of Friendship", "CHG", 3, ["AQU", "CHT", "DAR", "MAR"], "🏯"),
+        new("Chinatown & Haymarket night market", "CHT", 3, ["$CS", "AQU", "CHG", "DAR", "HYP", "MAR"], "🥟"),
         // fishMarket
-        new("Sydney Fish Market", "FSM", 3, ["DAR", "MAR"]),
+        new("Sydney Fish Market", "FSM", 3, ["DAR", "MAR"], "🦞"),
         // paddington
-        new("Paddington & Oxford Street", "PAD", 3, ["BON", "HYP", "NEW", "SCG"]),
-        new("Sydney Cricket Ground", "SCG", 2, ["PAD"]),
+        new("Paddington & Oxford Street", "PAD", 3, ["BON", "HYP", "NEW", "SCG"], "🛍️"),
+        new("Sydney Cricket Ground", "SCG", 2, ["PAD"], "🏏"),
         // newtown
-        new("Newtown street art & bars", "NEW", 3, ["$CS", "PAD"]),
+        new("Newtown street art & bars", "NEW", 3, ["$CS", "PAD"], "🎨"),
         // bondi
-        new("Bondi Beach", "BON", 3, ["BCW", "ICE", "PAD", "WAT"]),
-        new("Bondi to Coogee coastal walk", "BCW", 3, ["BON", "ICE", "LAP"]),
-        new("Bondi Icebergs pool", "ICE", 3, ["BCW", "BON", "WAT"]),
+        new("Bondi Beach", "BON", 3, ["BCW", "ICE", "PAD", "WAT"], "🏄"),
+        new("Bondi to Coogee coastal walk", "BCW", 3, ["BON", "ICE", "LAP"], "🥾"),
+        new("Bondi Icebergs pool", "ICE", 3, ["BCW", "BON", "WAT"], "🏊"),
         // watsonsBay
-        new("Watsons Bay & The Gap", "WAT", 3, ["$FY", "BON", "ICE"]),
+        new("Watsons Bay & The Gap", "WAT", 3, ["$FY", "BON", "ICE"], "🐟"),
         // manly
-        new("Manly Beach", "MAN", 3, ["$FY", "KUR", "PAL", "SHW", "WSF"]),
-        new("North Head & Shelly Beach snorkel", "SHW", 2, ["MAN"]),
+        new("Manly Beach", "MAN", 3, ["$FY", "KUR", "PAL", "SHW", "WSF"], "🏖️"),
+        new("North Head & Shelly Beach snorkel", "SHW", 2, ["MAN"], "🤿"),
         // taronga
-        new("Taronga Zoo", "TAR", 3, ["$FY", "LUN"]),
+        new("Taronga Zoo", "TAR", 3, ["$FY", "LUN"], "🦒"),
         // lunaPark
-        new("Luna Park", "LUN", 3, ["$FY", "HBC", "TAR"]),
+        new("Luna Park", "LUN", 3, ["$FY", "HBC", "TAR"], "🎡"),
         // cockatoo
-        new("Cockatoo Island", "COC", 3, ["$FY", "DAR"]),
+        new("Cockatoo Island", "COC", 3, ["$FY", "DAR"], "🏚️"),
         // parramatta
-        new("Parramatta", "PAR", 3, ["$CS", "$FY", "BLM", "HAW", "SOU"]),
+        new("Parramatta", "PAR", 3, ["$CS", "$FY", "BLM", "HAW", "SOU"], "🏛️"),
         // whales
-        new("Whale-watching cruise", "WSF", 2, ["MAN", "ROC"]),
+        new("Whale-watching cruise", "WSF", 2, ["MAN", "ROC"], "🐋"),
         // airport
-        new("Sydney Airport", "SYD", 3, ["$CS", "CAN", "JER", "KIA", "LAP", "RNP"]),
+        new("Sydney Airport", "SYD", 3, ["$CS", "CAN", "JER", "KIA", "LAP", "RNP"], "✈️"),
         // laPerouse
-        new("La Perouse & Kamay Botany Bay", "LAP", 3, ["BCW", "SYD"]),
+        new("La Perouse & Kamay Botany Bay", "LAP", 3, ["BCW", "SYD"], "🌊"),
         // palmBeach
-        new("Palm Beach & Barrenjoey lighthouse", "PAL", 2, ["KUR", "MAN"]),
+        new("Palm Beach & Barrenjoey lighthouse", "PAL", 2, ["KUR", "MAN"], "🗼"),
         // kuringgai
-        new("Ku-ring-gai Chase & Aboriginal rock art", "KUR", 2, ["HAW", "MAN", "PAL"]),
+        new("Ku-ring-gai Chase & Aboriginal rock art", "KUR", 2, ["HAW", "MAN", "PAL"], "🪨"),
         // hawkesbury
-        new("Hawkesbury River cruise", "HAW", 2, ["HUN", "KUR", "PAR"]),
+        new("Hawkesbury River cruise", "HAW", 2, ["HUN", "KUR", "PAR"], "🛥️"),
         // blueMountains
-        new("Blue Mountains (Three Sisters, Scenic World)", "BLM", 2, ["$CS", "JEN", "PAR", "QVB"]),
-        new("Jenolan Caves", "JEN", 2, ["BLM", "QVB"]),
+        new("Blue Mountains (Three Sisters, Scenic World)", "BLM", 2, ["$CS", "JEN", "PAR", "QVB"], "⛰️"),
+        new("Jenolan Caves", "JEN", 2, ["BLM", "QVB"], "🕳️"),
         // hunter
-        new("Hunter Valley wineries", "HUN", 2, ["$CS", "HAW", "PST", "ROC"]),
-        new("Port Stephens dolphins & Stockton dunes", "PST", 2, ["HUN", "ROC"]),
+        new("Hunter Valley wineries", "HUN", 2, ["$CS", "HAW", "PST", "ROC"], "🍷"),
+        new("Port Stephens dolphins & Stockton dunes", "PST", 2, ["HUN", "ROC"], "🐬"),
         // royalNational
-        new("Royal National Park", "RNP", 2, ["$CS", "KIA", "SYD"]),
+        new("Royal National Park", "RNP", 2, ["$CS", "KIA", "SYD"], "🌳"),
         // southCoast
-        new("Kiama & the Grand Pacific Drive", "KIA", 2, ["$CS", "JER", "RNP", "SYD"]),
-        new("Jervis Bay", "JER", 2, ["KIA", "SYD"]),
+        new("Kiama & the Grand Pacific Drive", "KIA", 2, ["$CS", "JER", "RNP", "SYD"], "💨"),
+        new("Jervis Bay", "JER", 2, ["KIA", "SYD"], "🏝️"),
         // highlands
-        new("Southern Highlands (Bowral)", "SOU", 2, ["$CS", "CAN", "PAR"]),
+        new("Southern Highlands (Bowral)", "SOU", 2, ["$CS", "CAN", "PAR"], "🌷"),
         // canberra
-        new("Canberra", "CAN", 2, ["SOU", "SYD"]),
+        new("Canberra", "CAN", 2, ["SOU", "SYD"], "🏛️"),
         // transport
-        new("Sydney Ferries from Circular Quay", "$FY", 3, ["COC", "DAR", "HBC", "LUN", "MAN", "MCA", "PAR", "ROC", "SYO", "TAR", "WAT"]),
-        new("Trains from Central Station", "$CS", 3, ["BLM", "CHT", "HUN", "KIA", "NEW", "PAR", "RNP", "SOU", "SYD"])
+        new("Sydney Ferries from Circular Quay", "$FY", 3, ["COC", "DAR", "HBC", "LUN", "MAN", "MCA", "PAR", "ROC", "SYO", "TAR", "WAT"], "⛴️"),
+        new("Trains from Central Station", "$CS", 3, ["BLM", "CHT", "HUN", "KIA", "NEW", "PAR", "RNP", "SOU", "SYD"], "🚆")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

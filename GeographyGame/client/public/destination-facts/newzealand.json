@@ -1,0 +1,311 @@
+{
+  "deck": "newzealand",
+  "title": "New Zealand",
+  "tiles": {
+    "AKL": {
+      "name": "Auckland Airport",
+      "icon": "✈️",
+      "blurb": "New Zealand's busiest airport and main international gateway, south of Auckland city."
+    },
+    "SKY": {
+      "name": "Sky Tower",
+      "icon": "🗼",
+      "blurb": "At 328 metres, the tallest freestanding structure in the Southern Hemisphere, with glass floors and a SkyJump off the top."
+    },
+    "VIA": {
+      "name": "Viaduct Harbour & Wynyard Quarter",
+      "icon": "⛵",
+      "blurb": "Auckland's waterfront of yachts, bars and restaurants, built for the America's Cup. Auckland is nicknamed the City of Sails."
+    },
+    "AKM": {
+      "name": "Auckland War Memorial Museum & Domain",
+      "icon": "🏛️",
+      "blurb": "A neoclassical museum on a volcanic hill in the Domain, with a fine Māori and Pacific collection and a war memorial."
+    },
+    "MTE": {
+      "name": "Maungawhau / Mount Eden",
+      "icon": "🌋",
+      "blurb": "Auckland's highest volcanic cone, with a deep grassy crater and views over the city's two harbours."
+    },
+    "ONE": {
+      "name": "Maungakiekie / One Tree Hill",
+      "icon": "⛰️",
+      "blurb": "A volcanic peak with the terraces of a large Māori pā, crowned by an obelisk, in Cornwall Park."
+    },
+    "WAI": {
+      "name": "Waiheke Island wineries",
+      "icon": "🍷",
+      "blurb": "An island a ferry ride from Auckland, with vineyards, olive groves and beaches."
+    },
+    "RAN": {
+      "name": "Rangitoto Island volcano walk",
+      "icon": "🌋",
+      "blurb": "Auckland's youngest volcano, which rose from the sea about 600 years ago. Trails cross lava fields to the summit."
+    },
+    "PIH": {
+      "name": "Piha & the Waitākere Ranges",
+      "icon": "🏄",
+      "blurb": "A black-sand surf beach dominated by Lion Rock, below the rainforest of the Waitākere Ranges."
+    },
+    "BOI": {
+      "name": "Bay of Islands",
+      "icon": "🐬",
+      "blurb": "A bay of 144 islands, with dolphins and sailing. At Waitangi, the Treaty of Waitangi was signed in 1840."
+    },
+    "WAP": {
+      "name": "Waipoua Forest (Tāne Mahuta)",
+      "icon": "🌳",
+      "blurb": "A forest of ancient kauri trees, home to Tāne Mahuta, Lord of the Forest, the largest kauri alive."
+    },
+    "CRE": {
+      "name": "Cape Reinga & Ninety Mile Beach",
+      "icon": "🗼",
+      "blurb": "The lighthouse at the top of the North Island, where Māori believe spirits leave for their homeland. Ninety Mile Beach runs south."
+    },
+    "HOT": {
+      "name": "Hot Water Beach & Cathedral Cove",
+      "icon": "♨️",
+      "blurb": "A beach where visitors dig their own hot pools at low tide. Nearby, Cathedral Cove's arch frames the sea."
+    },
+    "HOB": {
+      "name": "Hobbiton Movie Set",
+      "icon": "🏡",
+      "blurb": "The Shire from The Lord of the Rings and The Hobbit films, with hobbit holes and the Green Dragon Inn on a sheep farm."
+    },
+    "WTO": {
+      "name": "Waitomo glowworm caves",
+      "icon": "✨",
+      "blurb": "Caves lit by thousands of glowworms, seen from a boat drifting silently through the dark."
+    },
+    "ROT": {
+      "name": "Rotorua & Te Puia geysers",
+      "icon": "♨️",
+      "blurb": "A geothermal city of hot pools and mud. At Te Puia, Pōhutu geyser erupts many times a day and Māori carvers work."
+    },
+    "WAO": {
+      "name": "Wai-O-Tapu thermal wonderland",
+      "icon": "🟢",
+      "blurb": "Colourful geothermal pools including the orange-rimmed Champagne Pool and the Lady Knox Geyser."
+    },
+    "TAM": {
+      "name": "Tamaki Māori Village hāngī",
+      "icon": "🍠",
+      "blurb": "An evening of Māori culture with a haka, songs and a hāngī feast cooked in an earth oven."
+    },
+    "RED": {
+      "name": "Redwoods Treewalk",
+      "icon": "🌲",
+      "blurb": "A walkway of suspension bridges strung between giant Californian redwoods, lit with lanterns at night."
+    },
+    "TAU": {
+      "name": "Lake Taupō & Huka Falls",
+      "icon": "💦",
+      "blurb": "New Zealand's largest lake, filling a supervolcano's crater. Huka Falls pours the Waikato River through a narrow gorge."
+    },
+    "TON": {
+      "name": "Tongariro Alpine Crossing",
+      "icon": "🌋",
+      "blurb": "A 19.4 km hike across a volcanic landscape of craters and emerald lakes, past Mount Ngauruhoe, Mount Doom in the films."
+    },
+    "NAP": {
+      "name": "Napier Art Deco & Hawke's Bay wineries",
+      "icon": "🍷",
+      "blurb": "A town rebuilt in Art Deco style after the 1931 earthquake, in a region of wineries."
+    },
+    "WLG": {
+      "name": "Wellington Airport",
+      "icon": "✈️",
+      "blurb": "The capital's airport, known for gusty landings between the hills and the sea."
+    },
+    "TEP": {
+      "name": "Te Papa museum",
+      "icon": "🏛️",
+      "blurb": "New Zealand's national museum, free to enter, with Māori treasures, a colossal squid and an earthquake house."
+    },
+    "CAB": {
+      "name": "Wellington Cable Car & Botanic Garden",
+      "icon": "🚡",
+      "blurb": "A red cable car climbing from Lambton Quay to the Botanic Garden, with views over the harbour."
+    },
+    "CUB": {
+      "name": "Cuba Street",
+      "icon": "☕",
+      "blurb": "Wellington's bohemian street of cafés, bars, vintage shops and a bucket fountain."
+    },
+    "ZEA": {
+      "name": "Zealandia ecosanctuary",
+      "icon": "🦜",
+      "blurb": "A valley fenced against predators, where native birds like takahē and kākā have been brought back to the city."
+    },
+    "WET": {
+      "name": "Wētā Workshop",
+      "icon": "🧌",
+      "blurb": "The workshop behind the props, costumes and creatures for The Lord of the Rings and many other films."
+    },
+    "PIC": {
+      "name": "Picton & the Marlborough Sounds",
+      "icon": "⛴️",
+      "blurb": "The port town where the ferry lands, at the head of the drowned valleys of the Marlborough Sounds."
+    },
+    "MBW": {
+      "name": "Marlborough wineries (Blenheim)",
+      "icon": "🍇",
+      "blurb": "New Zealand's largest wine region, famous for Sauvignon Blanc."
+    },
+    "KAI": {
+      "name": "Kaikōura whale watching",
+      "icon": "🐋",
+      "blurb": "A coastal town where sperm whales feed close to shore, with dolphins, seals and crayfish."
+    },
+    "ABE": {
+      "name": "Abel Tasman Coast Track",
+      "icon": "🥾",
+      "blurb": "A coastal track of golden beaches, granite headlands and turquoise bays, often walked with a water taxi."
+    },
+    "CHC": {
+      "name": "Christchurch Airport",
+      "icon": "✈️",
+      "blurb": "The South Island's main airport, near Christchurch."
+    },
+    "CHB": {
+      "name": "Christchurch Botanic Gardens & Avon punting",
+      "icon": "🛶",
+      "blurb": "A garden city with punts gliding down the Avon River past the Botanic Gardens."
+    },
+    "ANT": {
+      "name": "International Antarctic Centre",
+      "icon": "🐧",
+      "blurb": "A centre next to the airport that supplies Antarctic bases, with blue penguins and a snowstorm room."
+    },
+    "AKA": {
+      "name": "Akaroa & Banks Peninsula",
+      "icon": "🐬",
+      "blurb": "A village with French roots in an old volcano's harbour, where Hector's dolphins, the world's smallest, swim."
+    },
+    "PUN": {
+      "name": "Punakaiki Pancake Rocks",
+      "icon": "🥞",
+      "blurb": "Limestone stacked like pancakes, with blowholes that spout at high tide."
+    },
+    "FRZ": {
+      "name": "Franz Josef Glacier heli-hike",
+      "icon": "🧊",
+      "blurb": "A glacier that descends into rainforest, explored by landing on the ice by helicopter."
+    },
+    "LMA": {
+      "name": "Lake Matheson",
+      "icon": "🪞",
+      "blurb": "A lake famous for its mirror reflections of Aoraki/Mount Cook and Mount Tasman."
+    },
+    "AOR": {
+      "name": "Aoraki/Mount Cook Hooker Valley",
+      "icon": "🏔️",
+      "blurb": "New Zealand's highest mountain. The Hooker Valley Track crosses swing bridges to a lake with icebergs."
+    },
+    "TEK": {
+      "name": "Lake Tekapo & Church of the Good Shepherd",
+      "icon": "⛪",
+      "blurb": "A turquoise lake beside a small stone church, surrounded by lupins in early summer."
+    },
+    "DST": {
+      "name": "Mount John stargazing",
+      "icon": "🌌",
+      "blurb": "An observatory in a dark-sky reserve, where the Milky Way and the Southern Cross blaze overhead."
+    },
+    "WAN": {
+      "name": "Wānaka & Roys Peak",
+      "icon": "🌳",
+      "blurb": "A lakeside town known for a lone willow in the lake. Roys Peak's ridge has one of the most famous views in the country."
+    },
+    "ZQN": {
+      "name": "Queenstown Airport",
+      "icon": "✈️",
+      "blurb": "An airport surrounded by mountains, famous for its scenic approach."
+    },
+    "SKG": {
+      "name": "Skyline gondola & luge",
+      "icon": "🚡",
+      "blurb": "A gondola up Bob's Peak over Queenstown, with luge tracks winding back down."
+    },
+    "BUN": {
+      "name": "Kawarau Bridge bungy",
+      "icon": "🪢",
+      "blurb": "The world's first commercial bungy jump, opened in 1988 by AJ Hackett, from a bridge over the Kawarau River."
+    },
+    "SHO": {
+      "name": "Shotover Jet",
+      "icon": "🚤",
+      "blurb": "A jet boat ride spinning through the narrow canyons of the Shotover River."
+    },
+    "ARR": {
+      "name": "Arrowtown",
+      "icon": "🍂",
+      "blurb": "A gold-rush town with old miners' cottages and a Chinese settlement, glorious in autumn."
+    },
+    "GLE": {
+      "name": "Glenorchy & Paradise",
+      "icon": "🏔️",
+      "blurb": "A hamlet at the head of Lake Wakatipu, near the valleys used as Isengard and Lothlórien in the films."
+    },
+    "ROU": {
+      "name": "Routeburn Track day hike",
+      "icon": "🥾",
+      "blurb": "One of New Zealand's Great Walks, crossing beech forest and alpine meadows to Key Summit."
+    },
+    "MIL": {
+      "name": "Milford Sound cruise",
+      "icon": "🛳️",
+      "blurb": "A fiord of sheer cliffs and waterfalls, with Mitre Peak rising from the water. Kipling called it the eighth wonder of the world."
+    },
+    "DOU": {
+      "name": "Doubtful Sound",
+      "icon": "🛶",
+      "blurb": "A larger, quieter fiord reached by boat and bus, home to dolphins and silence."
+    },
+    "TEA": {
+      "name": "Te Anau glowworm caves",
+      "icon": "✨",
+      "blurb": "Glowworm caves reached by boat across Lake Te Anau, where an underground river roars."
+    },
+    "DUD": {
+      "name": "Dunedin & Larnach Castle",
+      "icon": "🏰",
+      "blurb": "A Scottish-founded city with Victorian buildings and Larnach Castle, New Zealand's only castle."
+    },
+    "OTP": {
+      "name": "Otago Peninsula albatrosses & penguins",
+      "icon": "🐧",
+      "blurb": "The world's only mainland royal albatross colony, with yellow-eyed penguins and fur seals."
+    },
+    "MOE": {
+      "name": "Moeraki Boulders",
+      "icon": "🥚",
+      "blurb": "Large spherical boulders scattered on a beach, formed on the seabed millions of years ago."
+    },
+    "CAT": {
+      "name": "The Catlins",
+      "icon": "🌊",
+      "blurb": "A wild coast of waterfalls, rainforest, sea lions and the Curio Bay petrified forest."
+    },
+    "STW": {
+      "name": "Stewart Island (Rakiura)",
+      "icon": "🥝",
+      "blurb": "New Zealand's third island, mostly national park, where kiwi can be seen in the wild."
+    },
+    "$NE": {
+      "name": "Northern Explorer train (Auckland–Wellington)",
+      "icon": "🚆",
+      "blurb": "A train down the North Island past the volcanoes of Tongariro National Park and over viaducts."
+    },
+    "$IF": {
+      "name": "Interislander ferry (Wellington–Picton)",
+      "icon": "⛴️",
+      "blurb": "A ferry crossing Cook Strait between Wellington and Picton through the Marlborough Sounds."
+    },
+    "$TA": {
+      "name": "TranzAlpine train (Christchurch–Greymouth)",
+      "icon": "🚂",
+      "blurb": "One of the world's great train journeys, crossing the Southern Alps over Arthur's Pass to the West Coast."
+    }
+  }
+}

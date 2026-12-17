@@ -25,104 +25,104 @@ public static class LosAngelesDeck
 
     private static readonly Tile[] tiles = [
         // elPueblo
-        new("Olvera Street (El Pueblo)", "OLV", 3, ["$US", "DOD", "GCM", "LTK"]),
-        new("Little Tokyo", "LTK", 3, ["$US", "ART", "GCM", "OLV"]),
+        new("Olvera Street (El Pueblo)", "OLV", 3, ["$US", "DOD", "GCM", "LTK"], "🌮"),
+        new("Little Tokyo", "LTK", 3, ["$US", "ART", "GCM", "OLV"], "🏮"),
         // artsDistrict
-        new("Arts District", "ART", 2, ["LTK"]),
+        new("Arts District", "ART", 2, ["LTK"], "🎨"),
         // bunkerHill
-        new("Grand Central Market", "GCM", 3, ["BRD", "CSC", "LBS", "LTK", "OLV", "WDC"]),
-        new("Walt Disney Concert Hall", "WDC", 2, ["BRD", "GCM", "LBS"]),
-        new("The Broad", "BRD", 3, ["ECH", "GCM", "KTN", "LBS", "WDC"]),
-        new("The Last Bookstore", "LBS", 3, ["BRD", "CRY", "GCM", "WDC"]),
+        new("Grand Central Market", "GCM", 3, ["BRD", "CSC", "LBS", "LTK", "OLV", "WDC"], "🥪"),
+        new("Walt Disney Concert Hall", "WDC", 2, ["BRD", "GCM", "LBS"], "🎼"),
+        new("The Broad", "BRD", 3, ["ECH", "GCM", "KTN", "LBS", "WDC"], "🖼️"),
+        new("The Last Bookstore", "LBS", 3, ["BRD", "CRY", "GCM", "WDC"], "📚"),
         // southPark
-        new("Crypto.com Arena", "CRY", 2, ["CSC", "LBS"]),
+        new("Crypto.com Arena", "CRY", 2, ["CSC", "LBS"], "🏀"),
         // dodgers
-        new("Dodger Stadium", "DOD", 2, ["ECH", "OLV"]),
+        new("Dodger Stadium", "DOD", 2, ["ECH", "OLV"], "⚾"),
         // eastside
-        new("Echo Park Lake", "ECH", 2, ["BRD", "DOD", "SIL"]),
-        new("Silver Lake", "SIL", 2, ["ECH", "GPH"]),
+        new("Echo Park Lake", "ECH", 2, ["BRD", "DOD", "SIL"], "🪷"),
+        new("Silver Lake", "SIL", 2, ["ECH", "GPH"], "☕"),
         // expoPark
-        new("California Science Center (Space Shuttle Endeavour)", "CSC", 3, ["$US", "CRY", "GCM", "NHM", "WAT"]),
-        new("Natural History Museum", "NHM", 2, ["CSC"]),
+        new("California Science Center (Space Shuttle Endeavour)", "CSC", 3, ["$US", "CRY", "GCM", "NHM", "WAT"], "🚀"),
+        new("Natural History Museum", "NHM", 2, ["CSC"], "🦖"),
         // watts
-        new("Watts Towers", "WAT", 2, ["CSC"]),
+        new("Watts Towers", "WAT", 2, ["CSC"], "🗼"),
         // koreatown
-        new("Koreatown", "KTN", 2, ["BRD", "LAC"]),
+        new("Koreatown", "KTN", 2, ["BRD", "LAC"], "🍖"),
         // museumRow
-        new("LACMA", "LAC", 3, ["ACM", "HWF", "KTN", "LBT", "MEL", "PET", "ROD"]),
-        new("La Brea Tar Pits", "LBT", 3, ["ACM", "LAC", "MEL", "PET"]),
-        new("Academy Museum of Motion Pictures", "ACM", 3, ["LAC", "LBT", "MEL", "PET"]),
-        new("Petersen Automotive Museum", "PET", 2, ["ACM", "LAC", "LBT", "MEL"]),
+        new("LACMA", "LAC", 3, ["ACM", "HWF", "KTN", "LBT", "MEL", "PET", "ROD"], "💡"),
+        new("La Brea Tar Pits", "LBT", 3, ["ACM", "LAC", "MEL", "PET"], "🦣"),
+        new("Academy Museum of Motion Pictures", "ACM", 3, ["LAC", "LBT", "MEL", "PET"], "🎬"),
+        new("Petersen Automotive Museum", "PET", 2, ["ACM", "LAC", "LBT", "MEL"], "🏎️"),
         // melrose
-        new("Melrose Avenue", "MEL", 3, ["ACM", "HWF", "LAC", "LBT", "PET"]),
+        new("Melrose Avenue", "MEL", 3, ["ACM", "HWF", "LAC", "LBT", "PET"], "👟"),
         // hollywood
-        new("Hollywood Walk of Fame & TCL Chinese Theatre", "HWF", 3, ["$US", "GPH", "HBL", "LAC", "MEL", "RUN", "UNI"]),
-        new("Runyon Canyon", "RUN", 2, ["GOB", "HBL", "HWF"]),
-        new("Hollywood Bowl", "HBL", 2, ["HWF", "RUN"]),
+        new("Hollywood Walk of Fame & TCL Chinese Theatre", "HWF", 3, ["$US", "GPH", "HBL", "LAC", "MEL", "RUN", "UNI"], "⭐"),
+        new("Runyon Canyon", "RUN", 2, ["GOB", "HBL", "HWF"], "🥾"),
+        new("Hollywood Bowl", "HBL", 2, ["HWF", "RUN"], "🎶"),
         // griffith
-        new("Griffith Park & Hollywood Sign hike", "GPH", 3, ["GOB", "HWF", "ROS", "SIL"]),
-        new("Griffith Observatory", "GOB", 2, ["GPH", "RUN"]),
+        new("Griffith Park & Hollywood Sign hike", "GPH", 3, ["GOB", "HWF", "ROS", "SIL"], "🪧"),
+        new("Griffith Observatory", "GOB", 2, ["GPH", "RUN"], "🔭"),
         // valley
-        new("Hollywood Burbank Airport", "BUR", 2, ["SFM", "WBS"]),
-        new("Warner Bros. Studio Tour", "WBS", 2, ["BUR", "UNI"]),
+        new("Hollywood Burbank Airport", "BUR", 2, ["SFM", "WBS"], "✈️"),
+        new("Warner Bros. Studio Tour", "WBS", 2, ["BUR", "UNI"], "🎥"),
         // universal
-        new("Universal Studios Hollywood", "UNI", 2, ["HWF", "WBS"]),
+        new("Universal Studios Hollywood", "UNI", 2, ["HWF", "WBS"], "🎢"),
         // westside
-        new("Getty Center", "GET", 2, ["ROD", "SMP"]),
-        new("Rodeo Drive", "ROD", 2, ["GET", "LAC"]),
+        new("Getty Center", "GET", 2, ["ROD", "SMP"], "🏛️"),
+        new("Rodeo Drive", "ROD", 2, ["GET", "LAC"], "💎"),
         // santaMonica
-        new("Santa Monica Pier", "SMP", 3, ["$PC", "$US", "GET", "GVI", "VEN"]),
-        new("Venice Beach & Canals", "VEN", 2, ["LAX", "SMP"]),
+        new("Santa Monica Pier", "SMP", 3, ["$PC", "$US", "GET", "GVI", "VEN"], "🎡"),
+        new("Venice Beach & Canals", "VEN", 2, ["LAX", "SMP"], "🛹"),
         // malibu
-        new("Getty Villa", "GVI", 2, ["MAB", "SMM", "SMP"]),
-        new("Santa Monica Mountains", "SMM", 2, ["GVI", "MAB"]),
-        new("Malibu (El Matador Beach)", "MAB", 2, ["$PC", "GVI", "SMM"]),
+        new("Getty Villa", "GVI", 2, ["MAB", "SMM", "SMP"], "🏺"),
+        new("Santa Monica Mountains", "SMM", 2, ["GVI", "MAB"], "⛰️"),
+        new("Malibu (El Matador Beach)", "MAB", 2, ["$PC", "GVI", "SMM"], "🏖️"),
         // southBay
-        new("LAX", "LAX", 2, ["MBH", "SOF", "VEN"]),
-        new("Manhattan Beach", "MBH", 2, ["$PC", "LAX", "POL"]),
+        new("LAX", "LAX", 2, ["MBH", "SOF", "VEN"], "✈️"),
+        new("Manhattan Beach", "MBH", 2, ["$PC", "LAX", "POL"], "🏐"),
         // inglewood
-        new("SoFi Stadium", "SOF", 2, ["LAX"]),
+        new("SoFi Stadium", "SOF", 2, ["LAX"], "🏈"),
         // sanPedro
-        new("Port of Los Angeles (San Pedro)", "POL", 2, ["CAT", "LGB", "MBH"]),
+        new("Port of Los Angeles (San Pedro)", "POL", 2, ["CAT", "LGB", "MBH"], "🚢"),
         // longBeach
-        new("Long Beach (Queen Mary & Aquarium of the Pacific)", "LGB", 3, ["$PC", "CAT", "HTB", "POL"]),
+        new("Long Beach (Queen Mary & Aquarium of the Pacific)", "LGB", 3, ["$PC", "CAT", "HTB", "POL"], "🛳️"),
         // catalina
-        new("Catalina Island", "CAT", 2, ["LGB", "POL"]),
+        new("Catalina Island", "CAT", 2, ["LGB", "POL"], "🏝️"),
         // pasadena
-        new("The Huntington Library & Gardens", "HUN", 3, ["$US", "MWO", "NSM", "ROS"]),
-        new("Norton Simon Museum", "NSM", 2, ["HUN", "MWO", "ROS"]),
-        new("Rose Bowl", "ROS", 2, ["GPH", "HUN", "MWO", "NSM"]),
+        new("The Huntington Library & Gardens", "HUN", 3, ["$US", "MWO", "NSM", "ROS"], "🌵"),
+        new("Norton Simon Museum", "NSM", 2, ["HUN", "MWO", "ROS"], "🖼️"),
+        new("Rose Bowl", "ROS", 2, ["GPH", "HUN", "MWO", "NSM"], "🌹"),
         // mountWilson
-        new("Mount Wilson Observatory", "MWO", 3, ["BBL", "HUN", "NSM", "ROS"]),
+        new("Mount Wilson Observatory", "MWO", 3, ["BBL", "HUN", "NSM", "ROS"], "🔭"),
         // anaheim
-        new("Disneyland (Anaheim)", "DIS", 2, ["$US", "HTB", "KNB", "TEM"]),
-        new("Knott's Berry Farm", "KNB", 2, ["DIS", "HTB"]),
+        new("Disneyland (Anaheim)", "DIS", 2, ["$US", "HTB", "KNB", "TEM"], "🏰"),
+        new("Knott's Berry Farm", "KNB", 2, ["DIS", "HTB"], "🎢"),
         // orangeCoast
-        new("Huntington Beach", "HTB", 3, ["DIS", "KNB", "LAG", "LGB"]),
-        new("Laguna Beach", "LAG", 2, ["HTB", "SDG"]),
+        new("Huntington Beach", "HTB", 3, ["DIS", "KNB", "LAG", "LGB"], "🏄"),
+        new("Laguna Beach", "LAG", 2, ["HTB", "SDG"], "🎨"),
         // sanDiego
-        new("San Diego", "SDG", 2, ["$US", "LAG", "TEM"]),
+        new("San Diego", "SDG", 2, ["$US", "LAG", "TEM"], "🌴"),
         // temecula
-        new("Temecula wine country", "TEM", 2, ["DIS", "SDG"]),
+        new("Temecula wine country", "TEM", 2, ["DIS", "SDG"], "🍇"),
         // santaClarita
-        new("Six Flags Magic Mountain", "SFM", 2, ["AVP", "BUR"]),
+        new("Six Flags Magic Mountain", "SFM", 2, ["AVP", "BUR"], "🎢"),
         // antelopeValley
-        new("Antelope Valley poppy reserve", "AVP", 2, ["SFM"]),
+        new("Antelope Valley poppy reserve", "AVP", 2, ["SFM"], "🌼"),
         // desert
-        new("Palm Springs", "PSP", 2, ["$US", "JTN"]),
-        new("Joshua Tree National Park", "JTN", 2, ["BBL", "PSP"]),
+        new("Palm Springs", "PSP", 2, ["$US", "JTN"], "🌴"),
+        new("Joshua Tree National Park", "JTN", 2, ["BBL", "PSP"], "🌵"),
         // bigBear
-        new("Big Bear Lake", "BBL", 2, ["JTN", "MWO"]),
+        new("Big Bear Lake", "BBL", 2, ["JTN", "MWO"], "🏔️"),
         // santaBarbara
-        new("Santa Barbara", "SBA", 2, ["$PC", "$US", "OJA", "SOL"]),
-        new("Solvang", "SOL", 2, ["SBA"]),
+        new("Santa Barbara", "SBA", 2, ["$PC", "$US", "OJA", "SOL"], "⛪"),
+        new("Solvang", "SOL", 2, ["SBA"], "🏘️"),
         // ojai
-        new("Ojai", "OJA", 2, ["$PC", "SBA"]),
+        new("Ojai", "OJA", 2, ["$PC", "SBA"], "🌅"),
         // channelIslands
-        new("Channel Islands National Park", "CHI", 2, ["$PC"]),
+        new("Channel Islands National Park", "CHI", 2, ["$PC"], "🦊"),
         // transport
-        new("Union Station", "$US", 3, ["CSC", "DIS", "HUN", "HWF", "LTK", "OLV", "PSP", "SBA", "SDG", "SMP"]),
-        new("Pacific Coast Highway drive", "$PC", 2, ["CHI", "LGB", "MAB", "MBH", "OJA", "SBA", "SMP"])
+        new("Union Station", "$US", 3, ["CSC", "DIS", "HUN", "HWF", "LTK", "OLV", "PSP", "SBA", "SDG", "SMP"], "🚉"),
+        new("Pacific Coast Highway drive", "$PC", 2, ["CHI", "LGB", "MAB", "MBH", "OJA", "SBA", "SMP"], "🚗")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

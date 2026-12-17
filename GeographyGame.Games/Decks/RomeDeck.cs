@@ -25,71 +25,71 @@ public static class RomeDeck
 
     private static readonly Tile[] tiles = [
         // vatican
-        new("St Peter's Basilica", "STP", 2, ["AMA", "CAS", "CER", "CIV", "GIA", "PAP", "VMU"]),
-        new("Vatican Museums & Sistine Chapel", "VMU", 2, ["CAS", "GIA", "PAP", "STP"]),
-        new("Castel Sant'Angelo", "CAS", 2, ["CDF", "FLO", "GIA", "NAV", "PAN", "PAP", "SIE", "STP", "TRE", "VMU"]),
-        new("Papal audience (Wednesday)", "PAP", 2, ["CAS", "GIA", "STP", "VMU"]),
+        new("St Peter's Basilica", "STP", 2, ["AMA", "CAS", "CER", "CIV", "GIA", "PAP", "VMU"], "⛪"),
+        new("Vatican Museums & Sistine Chapel", "VMU", 2, ["CAS", "GIA", "PAP", "STP"], "🎨"),
+        new("Castel Sant'Angelo", "CAS", 2, ["CDF", "FLO", "GIA", "NAV", "PAN", "PAP", "SIE", "STP", "TRE", "VMU"], "🏰"),
+        new("Papal audience (Wednesday)", "PAP", 2, ["CAS", "GIA", "STP", "VMU"], "🙏"),
         // centro
-        new("Pantheon", "PAN", 2, ["CAP", "CAS", "CDF", "NAV", "TRE", "VIT"]),
-        new("Piazza Navona", "NAV", 2, ["CAS", "CDF", "PAN", "TRE", "VIT"]),
-        new("Campo de' Fiori market", "CDF", 2, ["CAS", "GIA", "NAV", "PAN", "SMT", "TRA", "TRE", "VIT"]),
-        new("Trevi Fountain", "TRE", 2, ["CAS", "CDF", "MON", "NAV", "PAN", "POP", "SPA", "VIT"]),
+        new("Pantheon", "PAN", 2, ["CAP", "CAS", "CDF", "NAV", "TRE", "VIT"], "🏛️"),
+        new("Piazza Navona", "NAV", 2, ["CAS", "CDF", "PAN", "TRE", "VIT"], "⛲"),
+        new("Campo de' Fiori market", "CDF", 2, ["CAS", "GIA", "NAV", "PAN", "SMT", "TRA", "TRE", "VIT"], "🍅"),
+        new("Trevi Fountain", "TRE", 2, ["CAS", "CDF", "MON", "NAV", "PAN", "POP", "SPA", "VIT"], "🪙"),
         // tridente
-        new("Spanish Steps", "SPA", 2, ["BOR", "PIN", "POP", "TRE"]),
-        new("Piazza del Popolo", "POP", 2, ["BOR", "PIN", "SPA", "TRE"]),
+        new("Spanish Steps", "SPA", 2, ["BOR", "PIN", "POP", "TRE"], "🪜"),
+        new("Piazza del Popolo", "POP", 2, ["BOR", "PIN", "SPA", "TRE"], "🏛️"),
         // borghese
-        new("Borghese Gallery", "BOR", 2, ["PIN", "POP", "SPA"]),
-        new("Pincio terrace at sunset", "PIN", 2, ["BOR", "POP", "SPA"]),
+        new("Borghese Gallery", "BOR", 2, ["PIN", "POP", "SPA"], "🗿"),
+        new("Pincio terrace at sunset", "PIN", 2, ["BOR", "POP", "SPA"], "🌇"),
         // ancient
-        new("Colosseum", "COL", 3, ["AMA", "CAP", "CIR", "CIV", "FOR", "LAT", "MON", "POM", "SCL", "SMM", "SPV", "VIT"]),
-        new("Roman Forum & Palatine Hill", "FOR", 2, ["CAP", "CIR", "COL", "MON", "SMM", "SPV", "VIT"]),
-        new("Capitoline Museums", "CAP", 2, ["CIR", "COL", "FOR", "MON", "PAN", "SMM", "SPV", "VIT"]),
-        new("Vittoriano", "VIT", 2, ["CAP", "CDF", "CIR", "COL", "FOR", "MON", "NAV", "PAN", "SMM", "SPV", "TRE"]),
+        new("Colosseum", "COL", 3, ["AMA", "CAP", "CIR", "CIV", "FOR", "LAT", "MON", "POM", "SCL", "SMM", "SPV", "VIT"], "🏟️"),
+        new("Roman Forum & Palatine Hill", "FOR", 2, ["CAP", "CIR", "COL", "MON", "SMM", "SPV", "VIT"], "🏛️"),
+        new("Capitoline Museums", "CAP", 2, ["CIR", "COL", "FOR", "MON", "PAN", "SMM", "SPV", "VIT"], "🐺"),
+        new("Vittoriano", "VIT", 2, ["CAP", "CDF", "CIR", "COL", "FOR", "MON", "NAV", "PAN", "SMM", "SPV", "TRE"], "🏛️"),
         // monti
-        new("Monti", "MON", 3, ["$FR", "ASS", "CAP", "CIV", "COL", "FLO", "FOR", "NAP", "ORV", "SIE", "SMM", "SPE", "SPV", "TIV", "TRE", "VIT"]),
-        new("Santa Maria Maggiore", "SMM", 3, ["$FR", "AMA", "ASS", "CAP", "COL", "FLO", "FOR", "MON", "NAP", "ORV", "POM", "SIE", "SPE", "SPV", "TIV", "VIT"]),
-        new("San Pietro in Vincoli (Michelangelo's Moses)", "SPV", 2, ["CAP", "COL", "FOR", "MON", "SMM", "VIT"]),
+        new("Monti", "MON", 3, ["$FR", "ASS", "CAP", "CIV", "COL", "FLO", "FOR", "NAP", "ORV", "SIE", "SMM", "SPE", "SPV", "TIV", "TRE", "VIT"], "🍷"),
+        new("Santa Maria Maggiore", "SMM", 3, ["$FR", "AMA", "ASS", "CAP", "COL", "FLO", "FOR", "MON", "NAP", "ORV", "POM", "SIE", "SPE", "SPV", "TIV", "VIT"], "⛪"),
+        new("San Pietro in Vincoli (Michelangelo's Moses)", "SPV", 2, ["CAP", "COL", "FOR", "MON", "SMM", "VIT"], "⛓️"),
         // celio
-        new("San Clemente underground basilica", "SCL", 2, ["COL", "LAT"]),
-        new("San Giovanni in Laterano", "LAT", 2, ["APP", "CAR", "CAT", "CGA", "COL", "SCL", "TIV"]),
+        new("San Clemente underground basilica", "SCL", 2, ["COL", "LAT"], "⛪"),
+        new("San Giovanni in Laterano", "LAT", 2, ["APP", "CAR", "CAT", "CGA", "COL", "SCL", "TIV"], "⛪"),
         // aventine
-        new("Aventine keyhole & Orange Garden", "KEY", 2, ["CAR", "CIR", "TES"]),
-        new("Testaccio market", "TES", 3, ["CAR", "CIR", "FLO", "GIA", "KEY", "NAP", "OST", "POM", "SMT", "SPE", "TRA"]),
-        new("Circus Maximus", "CIR", 2, ["CAP", "CAR", "COL", "FOR", "KEY", "TES", "VIT"]),
+        new("Aventine keyhole & Orange Garden", "KEY", 2, ["CAR", "CIR", "TES"], "🔑"),
+        new("Testaccio market", "TES", 3, ["CAR", "CIR", "FLO", "GIA", "KEY", "NAP", "OST", "POM", "SMT", "SPE", "TRA"], "🥙"),
+        new("Circus Maximus", "CIR", 2, ["CAP", "CAR", "COL", "FOR", "KEY", "TES", "VIT"], "🏇"),
         // trastevere
-        new("Trastevere dinner", "TRA", 2, ["CDF", "FCO", "GIA", "SMT", "TES"]),
-        new("Santa Maria in Trastevere", "SMT", 2, ["CDF", "GIA", "TES", "TRA"]),
-        new("Gianicolo Hill", "GIA", 2, ["CAS", "CDF", "PAP", "SMT", "STP", "TES", "TRA", "VMU"]),
+        new("Trastevere dinner", "TRA", 2, ["CDF", "FCO", "GIA", "SMT", "TES"], "🍝"),
+        new("Santa Maria in Trastevere", "SMT", 2, ["CDF", "GIA", "TES", "TRA"], "⛪"),
+        new("Gianicolo Hill", "GIA", 2, ["CAS", "CDF", "PAP", "SMT", "STP", "TES", "TRA", "VMU"], "🌄"),
         // appia
-        new("Appian Way by bike", "APP", 2, ["CAR", "CAT", "CGA", "LAT"]),
-        new("Catacombs of San Callisto", "CAT", 2, ["APP", "CAR", "LAT"]),
-        new("Baths of Caracalla", "CAR", 2, ["APP", "CAT", "CGA", "CIR", "KEY", "LAT", "TES"]),
+        new("Appian Way by bike", "APP", 2, ["CAR", "CAT", "CGA", "LAT"], "🚲"),
+        new("Catacombs of San Callisto", "CAT", 2, ["APP", "CAR", "LAT"], "⚰️"),
+        new("Baths of Caracalla", "CAR", 2, ["APP", "CAT", "CGA", "CIR", "KEY", "LAT", "TES"], "🛁"),
         // airport
-        new("Fiumicino Airport", "FCO", 2, ["CER", "OST", "TRA"]),
+        new("Fiumicino Airport", "FCO", 2, ["CER", "OST", "TRA"], "✈️"),
         // ostia
-        new("Ostia Antica", "OST", 2, ["FCO", "TES"]),
+        new("Ostia Antica", "OST", 2, ["FCO", "TES"], "🏛️"),
         // cerveteri
-        new("Cerveteri Etruscan tombs", "CER", 2, ["FCO", "STP"]),
+        new("Cerveteri Etruscan tombs", "CER", 2, ["FCO", "STP"], "⚰️"),
         // tivoli
-        new("Tivoli (Villa d'Este & Hadrian's Villa)", "TIV", 2, ["LAT", "MON", "SMM"]),
+        new("Tivoli (Villa d'Este & Hadrian's Villa)", "TIV", 2, ["LAT", "MON", "SMM"], "⛲"),
         // castelli
-        new("Castel Gandolfo & the Castelli Romani wine towns", "CGA", 2, ["APP", "CAR", "LAT"]),
+        new("Castel Gandolfo & the Castelli Romani wine towns", "CGA", 2, ["APP", "CAR", "LAT"], "🍷"),
         // orvieto
-        new("Orvieto", "ORV", 2, ["ASS", "CIV", "MON", "SMM"]),
-        new("Civita di Bagnoregio", "CIV", 2, ["COL", "MON", "ORV", "STP"]),
+        new("Orvieto", "ORV", 2, ["ASS", "CIV", "MON", "SMM"], "⛪"),
+        new("Civita di Bagnoregio", "CIV", 2, ["COL", "MON", "ORV", "STP"], "🌉"),
         // assisi
-        new("Assisi", "ASS", 2, ["MON", "ORV", "SMM"]),
+        new("Assisi", "ASS", 2, ["MON", "ORV", "SMM"], "🕊️"),
         // tuscany
-        new("Florence", "FLO", 2, ["$FR", "CAS", "MON", "SIE", "SMM", "TES"]),
-        new("Siena", "SIE", 2, ["CAS", "FLO", "MON", "SMM"]),
+        new("Florence", "FLO", 2, ["$FR", "CAS", "MON", "SIE", "SMM", "TES"], "🎨"),
+        new("Siena", "SIE", 2, ["CAS", "FLO", "MON", "SMM"], "🏇"),
         // campania
-        new("Naples & pizza", "NAP", 2, ["$FR", "AMA", "MON", "POM", "SMM", "SPE", "TES"]),
-        new("Pompeii", "POM", 2, ["AMA", "COL", "NAP", "SMM", "TES"]),
-        new("Amalfi Coast", "AMA", 2, ["COL", "NAP", "POM", "SMM", "STP"]),
+        new("Naples & pizza", "NAP", 2, ["$FR", "AMA", "MON", "POM", "SMM", "SPE", "TES"], "🍕"),
+        new("Pompeii", "POM", 2, ["AMA", "COL", "NAP", "SMM", "TES"], "🌋"),
+        new("Amalfi Coast", "AMA", 2, ["COL", "NAP", "POM", "SMM", "STP"], "🍋"),
         // sperlonga
-        new("Sperlonga beach", "SPE", 2, ["MON", "NAP", "SMM", "TES"]),
+        new("Sperlonga beach", "SPE", 2, ["MON", "NAP", "SMM", "TES"], "🏖️"),
         // transport
-        new("Frecciarossa high-speed train", "$FR", 2, ["FLO", "MON", "NAP", "SMM"])
+        new("Frecciarossa high-speed train", "$FR", 2, ["FLO", "MON", "NAP", "SMM"], "🚄")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

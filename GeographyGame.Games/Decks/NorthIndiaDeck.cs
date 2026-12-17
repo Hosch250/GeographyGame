@@ -25,84 +25,84 @@ public static class NorthIndiaDeck
 
     private static readonly Tile[] tiles = [
         // oldDelhi
-        new("Red Fort", "RED", 2, ["$SL", "CHC", "HAR", "IND", "JAM"]),
-        new("Jama Masjid", "JAM", 2, ["CHC", "RED"]),
-        new("Chandni Chowk food walk", "CHC", 2, ["GUR", "JAM", "RED"]),
+        new("Red Fort", "RED", 2, ["$SL", "CHC", "HAR", "IND", "JAM"], "🏰"),
+        new("Jama Masjid", "JAM", 2, ["CHC", "RED"], "🕌"),
+        new("Chandni Chowk food walk", "CHC", 2, ["GUR", "JAM", "RED"], "🍛"),
         // newDelhi
-        new("India Gate & Kartavya Path", "IND", 3, ["GOL", "GUR", "HUM", "LOT", "NIZ", "RED"]),
-        new("Gurudwara Bangla Sahib", "GUR", 2, ["CHC", "IND", "LOT"]),
-        new("Lotus Temple", "LOT", 2, ["DEL", "GUR", "HUM", "IND", "NIZ", "QUT"]),
+        new("India Gate & Kartavya Path", "IND", 3, ["GOL", "GUR", "HUM", "LOT", "NIZ", "RED"], "🏛️"),
+        new("Gurudwara Bangla Sahib", "GUR", 2, ["CHC", "IND", "LOT"], "🛕"),
+        new("Lotus Temple", "LOT", 2, ["DEL", "GUR", "HUM", "IND", "NIZ", "QUT"], "🪷"),
         // nizamuddin
-        new("Humayun's Tomb", "HUM", 2, ["$GE", "AKS", "IND", "LOT", "NIZ"]),
-        new("Nizamuddin Dargah qawwali", "NIZ", 2, ["$GE", "HUM", "IND", "LOT"]),
+        new("Humayun's Tomb", "HUM", 2, ["$GE", "AKS", "IND", "LOT", "NIZ"], "🕌"),
+        new("Nizamuddin Dargah qawwali", "NIZ", 2, ["$GE", "HUM", "IND", "LOT"], "🎶"),
         // akshardham
-        new("Akshardham", "AKS", 2, ["HUM"]),
+        new("Akshardham", "AKS", 2, ["HUM"], "🛕"),
         // south
-        new("Indira Gandhi International Airport", "DEL", 3, ["AMB", "GOL", "KHA", "LOT", "MGF", "QUT", "RIS", "UCP", "VNS"]),
-        new("Qutub Minar", "QUT", 2, ["DEL", "LOT"]),
+        new("Indira Gandhi International Airport", "DEL", 3, ["AMB", "GOL", "KHA", "LOT", "MGF", "QUT", "RIS", "UCP", "VNS"], "✈️"),
+        new("Qutub Minar", "QUT", 2, ["DEL", "LOT"], "🗼"),
         // agra
-        new("Taj Mahal at sunrise", "TAJ", 2, ["AGF", "ITI", "MEH"]),
-        new("Agra Fort", "AGF", 3, ["$GE", "$SL", "FAT", "ITI", "KHA", "MEH", "TAJ"]),
-        new("Mehtab Bagh at sunset", "MEH", 2, ["AGF", "ITI", "TAJ"]),
-        new("Itmad-ud-Daulah (\"Baby Taj\")", "ITI", 2, ["AGF", "MEH", "TAJ"]),
+        new("Taj Mahal at sunrise", "TAJ", 2, ["AGF", "ITI", "MEH"], "🕌"),
+        new("Agra Fort", "AGF", 3, ["$GE", "$SL", "FAT", "ITI", "KHA", "MEH", "TAJ"], "🏰"),
+        new("Mehtab Bagh at sunset", "MEH", 2, ["AGF", "ITI", "TAJ"], "🌇"),
+        new("Itmad-ud-Daulah (\"Baby Taj\")", "ITI", 2, ["AGF", "MEH", "TAJ"], "🕌"),
         // fatehpur
-        new("Fatehpur Sikri", "FAT", 2, ["ABH", "AGF", "KEO"]),
+        new("Fatehpur Sikri", "FAT", 2, ["ABH", "AGF", "KEO"], "🏯"),
         // bharatpur
-        new("Keoladeo bird sanctuary", "KEO", 2, ["FAT", "RAN"]),
+        new("Keoladeo bird sanctuary", "KEO", 2, ["FAT", "RAN"], "🦢"),
         // abhaneri
-        new("Chand Baori stepwell (Abhaneri)", "ABH", 2, ["CIT", "FAT"]),
+        new("Chand Baori stepwell (Abhaneri)", "ABH", 2, ["CIT", "FAT"], "🪜"),
         // jaipur
-        new("Hawa Mahal", "HAW", 3, ["AJM", "AMB", "CIT", "JAN", "JBZ", "NAH", "RAN"]),
-        new("City Palace (Jaipur)", "CIT", 3, ["$SL", "ABH", "BUN", "HAW", "JAN", "JBZ", "RAN"]),
-        new("Jantar Mantar", "JAN", 2, ["CIT", "HAW", "JBZ"]),
-        new("Johari & Bapu Bazaars", "JBZ", 2, ["CIT", "HAW", "JAN"]),
+        new("Hawa Mahal", "HAW", 3, ["AJM", "AMB", "CIT", "JAN", "JBZ", "NAH", "RAN"], "🪟"),
+        new("City Palace (Jaipur)", "CIT", 3, ["$SL", "ABH", "BUN", "HAW", "JAN", "JBZ", "RAN"], "🏰"),
+        new("Jantar Mantar", "JAN", 2, ["CIT", "HAW", "JBZ"], "☀️"),
+        new("Johari & Bapu Bazaars", "JBZ", 2, ["CIT", "HAW", "JAN"], "💍"),
         // amber
-        new("Amber Fort", "AMB", 2, ["DEL", "HAW", "NAH"]),
-        new("Nahargarh Fort at sunset", "NAH", 2, ["AMB", "HAW"]),
+        new("Amber Fort", "AMB", 2, ["DEL", "HAW", "NAH"], "🏰"),
+        new("Nahargarh Fort at sunset", "NAH", 2, ["AMB", "HAW"], "🌇"),
         // ranthambore
-        new("Ranthambore tiger safari", "RAN", 2, ["BUN", "CIT", "HAW", "KEO"]),
+        new("Ranthambore tiger safari", "RAN", 2, ["BUN", "CIT", "HAW", "KEO"], "🐅"),
         // pushkar
-        new("Pushkar & its holy lake", "PUS", 2, ["AJM", "BLU"]),
-        new("Ajmer Sharif Dargah", "AJM", 2, ["HAW", "PUS"]),
+        new("Pushkar & its holy lake", "PUS", 2, ["AJM", "BLU"], "🐫"),
+        new("Ajmer Sharif Dargah", "AJM", 2, ["HAW", "PUS"], "🕌"),
         // jodhpur
-        new("Mehrangarh Fort", "MGF", 2, ["BLU", "DEL", "MAN", "RNK", "UMA"]),
-        new("Blue City walk", "BLU", 2, ["$SL", "JSF", "MGF", "PUS", "UMA"]),
-        new("Umaid Bhawan Palace", "UMA", 2, ["BLU", "MGF"]),
+        new("Mehrangarh Fort", "MGF", 2, ["BLU", "DEL", "MAN", "RNK", "UMA"], "🏰"),
+        new("Blue City walk", "BLU", 2, ["$SL", "JSF", "MGF", "PUS", "UMA"], "🔵"),
+        new("Umaid Bhawan Palace", "UMA", 2, ["BLU", "MGF"], "🏛️"),
         // mandore
-        new("Mandore Gardens", "MAN", 2, ["MGF"]),
+        new("Mandore Gardens", "MAN", 2, ["MGF"], "🌳"),
         // jaisalmer
-        new("Jaisalmer Fort", "JSF", 2, ["$SL", "BLU", "PAT", "SAM"]),
-        new("Patwon ki Haveli", "PAT", 2, ["JSF", "SAM"]),
-        new("Sam sand dunes camel safari", "SAM", 2, ["JSF", "PAT"]),
+        new("Jaisalmer Fort", "JSF", 2, ["$SL", "BLU", "PAT", "SAM"], "🏰"),
+        new("Patwon ki Haveli", "PAT", 2, ["JSF", "SAM"], "🏛️"),
+        new("Sam sand dunes camel safari", "SAM", 2, ["JSF", "PAT"], "🐪"),
         // udaipur
-        new("City Palace (Udaipur)", "UCP", 2, ["CHI", "DEL", "JAG", "PIC", "SAJ"]),
-        new("Lake Pichola boat ride", "PIC", 2, ["JAG", "UCP"]),
-        new("Jagdish Temple", "JAG", 3, ["$SL", "BUN", "KUM", "PIC", "RNK", "UCP"]),
+        new("City Palace (Udaipur)", "UCP", 2, ["CHI", "DEL", "JAG", "PIC", "SAJ"], "🏰"),
+        new("Lake Pichola boat ride", "PIC", 2, ["JAG", "UCP"], "🛶"),
+        new("Jagdish Temple", "JAG", 3, ["$SL", "BUN", "KUM", "PIC", "RNK", "UCP"], "🛕"),
         // sajjangarh
-        new("Monsoon Palace (Sajjangarh)", "SAJ", 2, ["ABU", "UCP"]),
+        new("Monsoon Palace (Sajjangarh)", "SAJ", 2, ["ABU", "UCP"], "🌇"),
         // aravalli
-        new("Kumbhalgarh Fort", "KUM", 2, ["JAG", "RNK"]),
-        new("Ranakpur Jain temple", "RNK", 2, ["JAG", "KUM", "MGF"]),
+        new("Kumbhalgarh Fort", "KUM", 2, ["JAG", "RNK"], "🧱"),
+        new("Ranakpur Jain temple", "RNK", 2, ["JAG", "KUM", "MGF"], "🛕"),
         // chittor
-        new("Chittorgarh Fort", "CHI", 2, ["BUN", "UCP"]),
+        new("Chittorgarh Fort", "CHI", 2, ["BUN", "UCP"], "🏰"),
         // mountAbu
-        new("Mount Abu & Dilwara temples", "ABU", 2, ["SAJ"]),
+        new("Mount Abu & Dilwara temples", "ABU", 2, ["SAJ"], "🛕"),
         // bundi
-        new("Bundi stepwells & palace", "BUN", 2, ["CHI", "CIT", "JAG", "RAN"]),
+        new("Bundi stepwells & palace", "BUN", 2, ["CHI", "CIT", "JAG", "RAN"], "🪜"),
         // varanasi
-        new("Varanasi ghats & Ganga aarti", "VNS", 2, ["$SL", "DEL", "KHA", "SAR"]),
-        new("Sarnath", "SAR", 2, ["VNS"]),
+        new("Varanasi ghats & Ganga aarti", "VNS", 2, ["$SL", "DEL", "KHA", "SAR"], "🪔"),
+        new("Sarnath", "SAR", 2, ["VNS"], "☸️"),
         // khajuraho
-        new("Khajuraho temples", "KHA", 2, ["AGF", "DEL", "VNS"]),
+        new("Khajuraho temples", "KHA", 2, ["AGF", "DEL", "VNS"], "🛕"),
         // rishikesh
-        new("Rishikesh", "RIS", 2, ["DEL", "HAR"]),
-        new("Haridwar Ganga aarti", "HAR", 2, ["RED", "RIS"]),
+        new("Rishikesh", "RIS", 2, ["DEL", "HAR"], "🧘"),
+        new("Haridwar Ganga aarti", "HAR", 2, ["RED", "RIS"], "🪔"),
         // amritsar
-        new("Golden Temple (Amritsar)", "GOL", 2, ["$SL", "DEL", "IND", "WAG"]),
-        new("Wagah border ceremony", "WAG", 2, ["GOL"]),
+        new("Golden Temple (Amritsar)", "GOL", 2, ["$SL", "DEL", "IND", "WAG"], "🛕"),
+        new("Wagah border ceremony", "WAG", 2, ["GOL"], "🪖"),
         // transport
-        new("Gatimaan Express (Delhi–Agra)", "$GE", 2, ["AGF", "HUM", "NIZ"]),
-        new("Overnight sleeper train", "$SL", 2, ["AGF", "BLU", "CIT", "GOL", "JAG", "JSF", "RED", "VNS"])
+        new("Gatimaan Express (Delhi–Agra)", "$GE", 2, ["AGF", "HUM", "NIZ"], "🚆"),
+        new("Overnight sleeper train", "$SL", 2, ["AGF", "BLU", "CIT", "GOL", "JAG", "JSF", "RED", "VNS"], "🛏️")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

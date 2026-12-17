@@ -25,63 +25,63 @@ public static class PeruDeck
 
     private static readonly Tile[] tiles = [
         // limaCentre
-        new("Lima Jorge Chávez Airport", "LIM", 3, ["ARE", "CHA", "CUS", "HCH", "IQU", "LAR", "LHC", "MIR", "PEM", "PUN", "SIP"]),
-        new("Historic Centre & Plaza Mayor", "LHC", 3, ["$LP", "BAR", "HUZ", "LAR", "LIM"]),
-        new("Larco Museum", "LAR", 3, ["HPU", "LHC", "LIM"]),
+        new("Lima Jorge Chávez Airport", "LIM", 3, ["ARE", "CHA", "CUS", "HCH", "IQU", "LAR", "LHC", "MIR", "PEM", "PUN", "SIP"], "✈️"),
+        new("Historic Centre & Plaza Mayor", "LHC", 3, ["$LP", "BAR", "HUZ", "LAR", "LIM"], "⛪"),
+        new("Larco Museum", "LAR", 3, ["HPU", "LHC", "LIM"], "🏺"),
         // limaCoast
-        new("Miraflores clifftops", "MIR", 3, ["$LP", "BAR", "HPU", "LIM"]),
-        new("Barranco", "BAR", 3, ["$LP", "HPU", "LHC", "MIR"]),
-        new("Huaca Pucllana", "HPU", 3, ["$LP", "BAR", "LAR", "MIR"]),
+        new("Miraflores clifftops", "MIR", 3, ["$LP", "BAR", "HPU", "LIM"], "🌊"),
+        new("Barranco", "BAR", 3, ["$LP", "HPU", "LHC", "MIR"], "🎨"),
+        new("Huaca Pucllana", "HPU", 3, ["$LP", "BAR", "LAR", "MIR"], "🧱"),
         // ica
-        new("Paracas & Ballestas Islands", "PAR", 2, ["$LP", "HUA", "NAZ"]),
-        new("Huacachina dunes", "HUA", 3, ["$LP", "NAZ", "PAR"]),
+        new("Paracas & Ballestas Islands", "PAR", 2, ["$LP", "HUA", "NAZ"], "🐧"),
+        new("Huacachina dunes", "HUA", 3, ["$LP", "NAZ", "PAR"], "🏜️"),
         // nazca
-        new("Nazca Lines flight", "NAZ", 2, ["ARE", "HUA", "PAR"]),
+        new("Nazca Lines flight", "NAZ", 2, ["ARE", "HUA", "PAR"], "🛩️"),
         // cusco
-        new("Cusco old town", "CUS", 4, ["$AE", "$PR", "LIM", "MOR", "PEM", "PIS", "PUN", "QOR", "SAC", "VIN"]),
-        new("Sacsayhuamán", "SAC", 3, ["CUS", "PIS", "QOR"]),
-        new("Qorikancha", "QOR", 3, ["CUS", "PIS", "SAC"]),
+        new("Cusco old town", "CUS", 4, ["$AE", "$PR", "LIM", "MOR", "PEM", "PIS", "PUN", "QOR", "SAC", "VIN"], "🏘️"),
+        new("Sacsayhuamán", "SAC", 3, ["CUS", "PIS", "QOR"], "🗿"),
+        new("Qorikancha", "QOR", 3, ["CUS", "PIS", "SAC"], "☀️"),
         // rainbow
-        new("Rainbow Mountain (Vinicunca)", "VIN", 2, ["CUS"]),
+        new("Rainbow Mountain (Vinicunca)", "VIN", 2, ["CUS"], "🌈"),
         // valley
-        new("Pisac", "PIS", 3, ["CUS", "MOR", "OLL", "QOR", "SAC"]),
-        new("Moray & Maras salt pans", "MOR", 3, ["CUS", "OLL", "PIS"]),
+        new("Pisac", "PIS", 3, ["CUS", "MOR", "OLL", "QOR", "SAC"], "🛍️"),
+        new("Moray & Maras salt pans", "MOR", 3, ["CUS", "OLL", "PIS"], "🧂"),
         // ollantaytambo
-        new("Ollantaytambo", "OLL", 3, ["$PR", "ITR", "MOR", "PIS"]),
+        new("Ollantaytambo", "OLL", 3, ["$PR", "ITR", "MOR", "PIS"], "🏯"),
         // machu
-        new("Machu Picchu", "MAP", 3, ["$PR", "ITR"]),
-        new("Short Inca Trail", "ITR", 2, ["$PR", "MAP", "OLL"]),
+        new("Machu Picchu", "MAP", 3, ["$PR", "ITR"], "⛰️"),
+        new("Short Inca Trail", "ITR", 2, ["$PR", "MAP", "OLL"], "🥾"),
         // arequipa
-        new("Arequipa", "ARE", 3, ["COL", "LIM", "NAZ", "PUN", "SCM"]),
-        new("Santa Catalina Monastery", "SCM", 3, ["ARE", "COL"]),
+        new("Arequipa", "ARE", 3, ["COL", "LIM", "NAZ", "PUN", "SCM"], "🌋"),
+        new("Santa Catalina Monastery", "SCM", 3, ["ARE", "COL"], "🕍"),
         // colca
-        new("Colca Canyon & condors", "COL", 2, ["ARE", "SCM"]),
+        new("Colca Canyon & condors", "COL", 2, ["ARE", "SCM"], "🦅"),
         // titicaca
-        new("Puno", "PUN", 4, ["$AE", "ARE", "CUS", "LIM", "TAQ", "TIT"]),
-        new("Lake Titicaca & Uros floating islands", "TIT", 2, ["PUN", "TAQ"]),
-        new("Taquile Island", "TAQ", 2, ["PUN", "TIT"]),
+        new("Puno", "PUN", 4, ["$AE", "ARE", "CUS", "LIM", "TAQ", "TIT"], "🎭"),
+        new("Lake Titicaca & Uros floating islands", "TIT", 2, ["PUN", "TAQ"], "🛶"),
+        new("Taquile Island", "TAQ", 2, ["PUN", "TIT"], "🧶"),
         // trujillo
-        new("Chan Chan", "CHC", 2, ["HCH"]),
-        new("Huanchaco", "HCH", 3, ["CHC", "LIM", "SIP"]),
+        new("Chan Chan", "CHC", 2, ["HCH"], "🏛️"),
+        new("Huanchaco", "HCH", 3, ["CHC", "LIM", "SIP"], "🏄"),
         // chiclayo
-        new("Lord of Sipán Museum", "SIP", 3, ["CHA", "HCH", "LIM"]),
+        new("Lord of Sipán Museum", "SIP", 3, ["CHA", "HCH", "LIM"], "👑"),
         // chachapoyas
-        new("Chachapoyas", "CHA", 3, ["GOC", "KUE", "LIM", "SIP"]),
-        new("Kuélap fortress", "KUE", 2, ["CHA", "GOC"]),
-        new("Gocta Falls", "GOC", 2, ["CHA", "KUE"]),
+        new("Chachapoyas", "CHA", 3, ["GOC", "KUE", "LIM", "SIP"], "🏞️"),
+        new("Kuélap fortress", "KUE", 2, ["CHA", "GOC"], "🏰"),
+        new("Gocta Falls", "GOC", 2, ["CHA", "KUE"], "💦"),
         // huaraz
-        new("Huaraz", "HUZ", 3, ["HSC", "LHC"]),
-        new("Huascarán & Laguna 69", "HSC", 2, ["HUZ"]),
+        new("Huaraz", "HUZ", 3, ["HSC", "LHC"], "🏔️"),
+        new("Huascarán & Laguna 69", "HSC", 2, ["HUZ"], "💎"),
         // iquitos
-        new("Iquitos", "IQU", 3, ["AML", "LIM"]),
-        new("Amazon river lodge", "AML", 2, ["IQU"]),
+        new("Iquitos", "IQU", 3, ["AML", "LIM"], "🚤"),
+        new("Amazon river lodge", "AML", 2, ["IQU"], "🛖"),
         // tambopata
-        new("Puerto Maldonado", "PEM", 3, ["CUS", "LIM", "TAM"]),
-        new("Tambopata Reserve", "TAM", 2, ["PEM"]),
+        new("Puerto Maldonado", "PEM", 3, ["CUS", "LIM", "TAM"], "🌿"),
+        new("Tambopata Reserve", "TAM", 2, ["PEM"], "🦜"),
         // transport
-        new("PeruRail to Aguas Calientes", "$PR", 3, ["CUS", "ITR", "MAP", "OLL"]),
-        new("Andean Explorer train (Cusco–Puno)", "$AE", 2, ["CUS", "PUN"]),
-        new("Lima–Paracas coastal drive", "$LP", 3, ["BAR", "HPU", "HUA", "LHC", "MIR", "PAR"])
+        new("PeruRail to Aguas Calientes", "$PR", 3, ["CUS", "ITR", "MAP", "OLL"], "🚆"),
+        new("Andean Explorer train (Cusco–Puno)", "$AE", 2, ["CUS", "PUN"], "🚂"),
+        new("Lima–Paracas coastal drive", "$LP", 3, ["BAR", "HPU", "HUA", "LHC", "MIR", "PAR"], "🚗")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

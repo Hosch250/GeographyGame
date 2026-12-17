@@ -25,83 +25,83 @@ public static class CuscoDeck
 
     private static readonly Tile[] tiles = [
         // plaza
-        new("Plaza de Armas", "PDA", 3, ["AUS", "CCA", "CHI", "CHO", "HUM", "INT", "MIN", "PSF", "QOR", "SAC", "TWS", "VIN"]),
-        new("Cusco Cathedral", "CCA", 3, ["CHO", "MIN", "PDA", "TWS"]),
-        new("Twelve-Angled Stone (Hatun Rumiyoq)", "TWS", 3, ["CCA", "CHO", "MIN", "PDA", "SBL"]),
+        new("Plaza de Armas", "PDA", 3, ["AUS", "CCA", "CHI", "CHO", "HUM", "INT", "MIN", "PSF", "QOR", "SAC", "TWS", "VIN"], "⛲"),
+        new("Cusco Cathedral", "CCA", 3, ["CHO", "MIN", "PDA", "TWS"], "⛪"),
+        new("Twelve-Angled Stone (Hatun Rumiyoq)", "TWS", 3, ["CCA", "CHO", "MIN", "PDA", "SBL"], "🧱"),
         // plazaMuseums
-        new("Museo Inka", "MIN", 3, ["CCA", "CHO", "PDA", "TWS"]),
-        new("ChocoMuseo", "CHO", 3, ["CCA", "MIN", "PDA", "TWS"]),
+        new("Museo Inka", "MIN", 3, ["CCA", "CHO", "PDA", "TWS"], "🏺"),
+        new("ChocoMuseo", "CHO", 3, ["CCA", "MIN", "PDA", "TWS"], "🍫"),
         // sanFrancisco
-        new("Plaza San Francisco", "PSF", 3, ["PDA", "SPM"]),
+        new("Plaza San Francisco", "PSF", 3, ["PDA", "SPM"], "⛪"),
         // sanBlas
-        new("San Blas", "SBL", 3, ["CRB", "MAP", "TWS"]),
-        new("Museo de Arte Precolombino", "MAP", 3, ["SBL"]),
+        new("San Blas", "SBL", 3, ["CRB", "MAP", "TWS"], "🎨"),
+        new("Museo de Arte Precolombino", "MAP", 3, ["SBL"], "🗿"),
         // avenidaSol
-        new("Qorikancha (Temple of the Sun)", "QOR", 3, ["$PP", "AIR", "INT", "PDA", "SPM", "TIP"]),
-        new("San Pedro Market", "SPM", 3, ["PSF", "QOR"]),
+        new("Qorikancha (Temple of the Sun)", "QOR", 3, ["$PP", "AIR", "INT", "PDA", "SPM", "TIP"], "☀️"),
+        new("San Pedro Market", "SPM", 3, ["PSF", "QOR"], "🥤"),
         // airport
-        new("Cusco Airport (Alejandro Velasco Astete)", "AIR", 3, ["PAU", "QOR"]),
+        new("Cusco Airport (Alejandro Velasco Astete)", "AIR", 3, ["PAU", "QOR"], "✈️"),
         // hillRuins
-        new("Sacsayhuamán", "SAC", 3, ["CRB", "INT", "PDA", "PLA", "QEN"]),
-        new("Q'enqo", "QEN", 3, ["CRB", "SAC", "TAM"]),
-        new("Cristo Blanco", "CRB", 3, ["PLA", "QEN", "SAC", "SBL"]),
+        new("Sacsayhuamán", "SAC", 3, ["CRB", "INT", "PDA", "PLA", "QEN"], "🗿"),
+        new("Q'enqo", "QEN", 3, ["CRB", "SAC", "TAM"], "🪨"),
+        new("Cristo Blanco", "CRB", 3, ["PLA", "QEN", "SAC", "SBL"], "✝️"),
         // planetarium
-        new("Cusco Planetarium", "PLA", 3, ["CRB", "SAC"]),
+        new("Cusco Planetarium", "PLA", 3, ["CRB", "SAC"], "🌌"),
         // tambomachay
-        new("Tambomachay & Puka Pukara", "TAM", 3, ["AWA", "QEN"]),
+        new("Tambomachay & Puka Pukara", "TAM", 3, ["AWA", "QEN"], "⛲"),
         // festival
-        new("Inti Raymi festival (24 June)", "INT", 3, ["PDA", "QOR", "SAC"]),
+        new("Inti Raymi festival (24 June)", "INT", 3, ["PDA", "QOR", "SAC"], "🌞"),
         // southValley
-        new("Tipón", "TIP", 3, ["$PP", "AND", "PAU", "PIK", "QOR"]),
-        new("Pikillacta", "PIK", 3, ["AND", "TIP"]),
-        new("Andahuaylillas (\"Sistine Chapel of the Andes\")", "AND", 3, ["$PP", "PAL", "PIK", "PPU", "QES", "RAF", "RAQ", "TIP", "VIN", "WAQ"]),
+        new("Tipón", "TIP", 3, ["$PP", "AND", "PAU", "PIK", "QOR"], "💧"),
+        new("Pikillacta", "PIK", 3, ["AND", "TIP"], "🏚️"),
+        new("Andahuaylillas (\"Sistine Chapel of the Andes\")", "AND", 3, ["$PP", "PAL", "PIK", "PPU", "QES", "RAF", "RAQ", "TIP", "VIN", "WAQ"], "⛪"),
         // rainbows
-        new("Rainbow Mountain (Vinicunca)", "VIN", 3, ["AND", "AUS", "PAL", "PDA", "PPU"]),
-        new("Palccoyo (the quieter rainbow mountain)", "PAL", 3, ["AND", "PPU", "VIN"]),
-        new("Pallay Punchu", "PPU", 3, ["AND", "PAL", "VIN"]),
+        new("Rainbow Mountain (Vinicunca)", "VIN", 3, ["AND", "AUS", "PAL", "PDA", "PPU"], "🌈"),
+        new("Palccoyo (the quieter rainbow mountain)", "PAL", 3, ["AND", "PPU", "VIN"], "🌈"),
+        new("Pallay Punchu", "PPU", 3, ["AND", "PAL", "VIN"], "🌈"),
         // farSouth
-        new("Waqrapukara", "WAQ", 2, ["AND", "QES"]),
-        new("Q'eswachaka rope bridge", "QES", 3, ["AND", "WAQ"]),
+        new("Waqrapukara", "WAQ", 2, ["AND", "QES"], "🏰"),
+        new("Q'eswachaka rope bridge", "QES", 3, ["AND", "WAQ"], "🌉"),
         // raqchi
-        new("Raqchi temple of Wiracocha", "RAQ", 2, ["$PP", "AND"]),
+        new("Raqchi temple of Wiracocha", "RAQ", 2, ["$PP", "AND"], "🏛️"),
         // ausangate
-        new("Ausangate seven lakes", "AUS", 3, ["PDA", "VIN"]),
+        new("Ausangate seven lakes", "AUS", 3, ["PDA", "VIN"], "🏔️"),
         // rafting
-        new("Urubamba river rafting (Cusipata)", "RAF", 2, ["AND"]),
+        new("Urubamba river rafting (Cusipata)", "RAF", 2, ["AND"], "🚣"),
         // paucartambo
-        new("Paucartambo & Tres Cruces sunrise", "PAU", 3, ["AIR", "TIP"]),
+        new("Paucartambo & Tres Cruces sunrise", "PAU", 3, ["AIR", "TIP"], "🌅"),
         // awana
-        new("Awana Kancha llama farm", "AWA", 3, ["PIS", "TAM"]),
+        new("Awana Kancha llama farm", "AWA", 3, ["PIS", "TAM"], "🦙"),
         // pisac
-        new("Pisac ruins & market", "PIS", 3, ["AWA", "HUC", "URU", "ZIP"]),
+        new("Pisac ruins & market", "PIS", 3, ["AWA", "HUC", "URU", "ZIP"], "🛍️"),
         // huchuyQosqo
-        new("Huchuy Qosqo hike", "HUC", 3, ["CHI", "PIS", "URU"]),
+        new("Huchuy Qosqo hike", "HUC", 3, ["CHI", "PIS", "URU"], "🥾"),
         // urubamba
-        new("Urubamba", "URU", 3, ["HUC", "LAR", "MAR", "OLL", "PIS", "ZIP"]),
-        new("Sacred Valley via ferrata & zipline", "ZIP", 3, ["PIS", "URU"]),
+        new("Urubamba", "URU", 3, ["HUC", "LAR", "MAR", "OLL", "PIS", "ZIP"], "🏞️"),
+        new("Sacred Valley via ferrata & zipline", "ZIP", 3, ["PIS", "URU"], "🧗"),
         // lares
-        new("Lares hot springs", "LAR", 2, ["URU"]),
+        new("Lares hot springs", "LAR", 2, ["URU"], "♨️"),
         // chinchero
-        new("Chinchero weaving village", "CHI", 3, ["HUC", "MOR", "PDA"]),
+        new("Chinchero weaving village", "CHI", 3, ["HUC", "MOR", "PDA"], "🧶"),
         // moray
-        new("Moray terraces", "MOR", 3, ["CHI", "HUM", "MAR"]),
-        new("Maras salt pans", "MAR", 3, ["MOR", "URU"]),
+        new("Moray terraces", "MOR", 3, ["CHI", "HUM", "MAR"], "🌀"),
+        new("Maras salt pans", "MAR", 3, ["MOR", "URU"], "🧂"),
         // ollantaytambo
-        new("Ollantaytambo fortress", "OLL", 3, ["$OS", "PIN", "SIT", "URU"]),
-        new("Pinkuylluna storehouses", "PIN", 3, ["$OS", "OLL"]),
+        new("Ollantaytambo fortress", "OLL", 3, ["$OS", "PIN", "SIT", "URU"], "🏯"),
+        new("Pinkuylluna storehouses", "PIN", 3, ["$OS", "OLL"], "🏚️"),
         // aguasCalientes
-        new("Aguas Calientes", "AGC", 3, ["$OS", "HPC", "MPI", "MPM"]),
+        new("Aguas Calientes", "AGC", 3, ["$OS", "HPC", "MPI", "MPM"], "♨️"),
         // machuPicchu
-        new("Machu Picchu", "MPI", 3, ["AGC", "HPC", "MPM", "SIT"]),
-        new("Huayna Picchu climb", "HPC", 3, ["AGC", "MPI", "MPM"]),
-        new("Machu Picchu Mountain", "MPM", 3, ["AGC", "HPC", "MPI"]),
+        new("Machu Picchu", "MPI", 3, ["AGC", "HPC", "MPM", "SIT"], "⛰️"),
+        new("Huayna Picchu climb", "HPC", 3, ["AGC", "MPI", "MPM"], "🧗"),
+        new("Machu Picchu Mountain", "MPM", 3, ["AGC", "HPC", "MPI"], "🥾"),
         // incaTrail
-        new("Short Inca Trail", "SIT", 2, ["MPI", "OLL"]),
+        new("Short Inca Trail", "SIT", 2, ["MPI", "OLL"], "🥾"),
         // humantay
-        new("Humantay Lake", "HUM", 3, ["MOR", "PDA"]),
+        new("Humantay Lake", "HUM", 3, ["MOR", "PDA"], "💎"),
         // transport
-        new("Ollantaytambo station (train to Machu Picchu)", "$OS", 3, ["AGC", "OLL", "PIN"]),
-        new("PeruRail train to Puno", "$PP", 3, ["AND", "QOR", "RAQ", "TIP"])
+        new("Ollantaytambo station (train to Machu Picchu)", "$OS", 3, ["AGC", "OLL", "PIN"], "🚉"),
+        new("PeruRail train to Puno", "$PP", 3, ["AND", "QOR", "RAQ", "TIP"], "🚂")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

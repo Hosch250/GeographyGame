@@ -25,82 +25,82 @@ public static class IstanbulDeck
 
     private static readonly Tile[] tiles = [
         // sultanahmet
-        new("Hagia Sophia", "HAG", 2, ["ARC", "BLU", "CIS", "GUL", "HIP", "TOP"]),
-        new("Blue Mosque", "BLU", 2, ["ARC", "CIS", "GUL", "HAG", "HIP", "TOP"]),
-        new("Basilica Cistern", "CIS", 2, ["ARC", "BLU", "CEM", "GUL", "HAG", "HIP", "TOP"]),
-        new("Hippodrome", "HIP", 3, ["$FY", "ARC", "BLU", "CIS", "GBZ", "GUL", "HAG", "TOP"]),
+        new("Hagia Sophia", "HAG", 2, ["ARC", "BLU", "CIS", "GUL", "HIP", "TOP"], "🕌"),
+        new("Blue Mosque", "BLU", 2, ["ARC", "CIS", "GUL", "HAG", "HIP", "TOP"], "🕌"),
+        new("Basilica Cistern", "CIS", 2, ["ARC", "BLU", "CEM", "GUL", "HAG", "HIP", "TOP"], "🏛️"),
+        new("Hippodrome", "HIP", 3, ["$FY", "ARC", "BLU", "CIS", "GBZ", "GUL", "HAG", "TOP"], "🏇"),
         // topkapi
-        new("Topkapı Palace", "TOP", 2, ["ARC", "BLU", "CIS", "GUL", "HAG", "HIP"]),
-        new("Gülhane Park", "GUL", 3, ["$MR", "ARC", "BLU", "CIS", "HAG", "HIP", "SEM", "TOP"]),
-        new("Istanbul Archaeology Museums", "ARC", 2, ["BLU", "CIS", "GUL", "HAG", "HIP", "TOP"]),
+        new("Topkapı Palace", "TOP", 2, ["ARC", "BLU", "CIS", "GUL", "HAG", "HIP"], "👑"),
+        new("Gülhane Park", "GUL", 3, ["$MR", "ARC", "BLU", "CIS", "HAG", "HIP", "SEM", "TOP"], "🌷"),
+        new("Istanbul Archaeology Museums", "ARC", 2, ["BLU", "CIS", "GUL", "HAG", "HIP", "TOP"], "🏺"),
         // sirkeci
-        new("Whirling dervishes (Hodjapasha)", "SEM", 2, ["GUL", "SPB"]),
+        new("Whirling dervishes (Hodjapasha)", "SEM", 2, ["GUL", "SPB"], "🌀"),
         // bazaars
-        new("Grand Bazaar", "GBZ", 2, ["CEM", "HIP", "RUS", "SPB", "SUL"]),
-        new("Spice Bazaar", "SPB", 3, ["$BF", "BOS", "CEM", "GBZ", "KAR", "RUS", "SEM", "SUL"]),
-        new("Süleymaniye Mosque", "SUL", 2, ["BAL", "CEM", "GBZ", "RUS", "SPB"]),
-        new("Rüstem Paşa Mosque", "RUS", 2, ["CEM", "GBZ", "SPB", "SUL"]),
-        new("Çemberlitaş Hammam", "CEM", 2, ["CIS", "GBZ", "RUS", "SPB", "SUL"]),
+        new("Grand Bazaar", "GBZ", 2, ["CEM", "HIP", "RUS", "SPB", "SUL"], "🛍️"),
+        new("Spice Bazaar", "SPB", 3, ["$BF", "BOS", "CEM", "GBZ", "KAR", "RUS", "SEM", "SUL"], "🌶️"),
+        new("Süleymaniye Mosque", "SUL", 2, ["BAL", "CEM", "GBZ", "RUS", "SPB"], "🕌"),
+        new("Rüstem Paşa Mosque", "RUS", 2, ["CEM", "GBZ", "SPB", "SUL"], "🕌"),
+        new("Çemberlitaş Hammam", "CEM", 2, ["CIS", "GBZ", "RUS", "SPB", "SUL"], "🛁"),
         // galata
-        new("Galata Tower", "GAL", 2, ["ISK", "ISM", "KAR", "PER"]),
-        new("Karaköy & Galata Bridge fishermen", "KAR", 2, ["$BF", "GAL", "ISM", "PER", "PRI", "SPB"]),
-        new("Istanbul Modern", "ISM", 2, ["GAL", "KAR", "PER"]),
-        new("Pera Museum", "PER", 2, ["GAL", "ISK", "ISM", "KAR"]),
+        new("Galata Tower", "GAL", 2, ["ISK", "ISM", "KAR", "PER"], "🗼"),
+        new("Karaköy & Galata Bridge fishermen", "KAR", 2, ["$BF", "GAL", "ISM", "PER", "PRI", "SPB"], "🎣"),
+        new("Istanbul Modern", "ISM", 2, ["GAL", "KAR", "PER"], "🖼️"),
+        new("Pera Museum", "PER", 2, ["GAL", "ISK", "ISM", "KAR"], "🐢"),
         // beyoglu
-        new("İstiklal Avenue & the nostalgic tram", "ISK", 2, ["GAL", "MEY", "PER", "TAK"]),
-        new("Taksim Square", "TAK", 2, ["DOL", "ISK", "IST", "MEY"]),
-        new("Meyhane dinner in Asmalımescit", "MEY", 2, ["ISK", "TAK"]),
+        new("İstiklal Avenue & the nostalgic tram", "ISK", 2, ["GAL", "MEY", "PER", "TAK"], "🚋"),
+        new("Taksim Square", "TAK", 2, ["DOL", "ISK", "IST", "MEY"], "🇹🇷"),
+        new("Meyhane dinner in Asmalımescit", "MEY", 2, ["ISK", "TAK"], "🥂"),
         // besiktas
-        new("Dolmabahçe Palace", "DOL", 2, ["$BF", "BJK", "TAK"]),
-        new("Beşiktaş football match", "BJK", 2, ["DOL", "ORT"]),
+        new("Dolmabahçe Palace", "DOL", 2, ["$BF", "BJK", "TAK"], "🏛️"),
+        new("Beşiktaş football match", "BJK", 2, ["DOL", "ORT"], "⚽"),
         // ortakoy
-        new("Ortaköy Mosque & kumpir", "ORT", 2, ["$BF", "BEB", "BJK", "RUM"]),
-        new("Rumeli Fortress", "RUM", 2, ["BEB", "BEL", "ORT"]),
-        new("Bebek", "BEB", 2, ["ORT", "RUM"]),
+        new("Ortaköy Mosque & kumpir", "ORT", 2, ["$BF", "BEB", "BJK", "RUM"], "🥔"),
+        new("Rumeli Fortress", "RUM", 2, ["BEB", "BEL", "ORT"], "🏰"),
+        new("Bebek", "BEB", 2, ["ORT", "RUM"], "⛵"),
         // balat
-        new("Balat & Fener colourful streets", "BAL", 2, ["CHO", "EYU", "SUL"]),
-        new("Chora (Kariye) mosaics", "CHO", 2, ["BAL", "EYU", "WAL"]),
-        new("Eyüp Sultan & Pierre Loti hill", "EYU", 2, ["BAL", "CHO"]),
+        new("Balat & Fener colourful streets", "BAL", 2, ["CHO", "EYU", "SUL"], "🏘️"),
+        new("Chora (Kariye) mosaics", "CHO", 2, ["BAL", "EYU", "WAL"], "🎨"),
+        new("Eyüp Sultan & Pierre Loti hill", "EYU", 2, ["BAL", "CHO"], "☕"),
         // walls
-        new("Theodosian Walls", "WAL", 2, ["CHO", "EDI", "GLP"]),
+        new("Theodosian Walls", "WAL", 2, ["CHO", "EDI", "GLP"], "🧱"),
         // kadikoy
-        new("Kadıköy market", "KAD", 2, ["$BF", "$MR", "MOD", "PRI", "SAW", "USK"]),
-        new("Moda seaside", "MOD", 2, ["KAD"]),
+        new("Kadıköy market", "KAD", 2, ["$BF", "$MR", "MOD", "PRI", "SAW", "USK"], "🐟"),
+        new("Moda seaside", "MOD", 2, ["KAD"], "🌊"),
         // uskudar
-        new("Üsküdar", "USK", 2, ["$BF", "$MR", "BEY", "BOS", "CAM", "KAD", "MAI"]),
-        new("Maiden's Tower", "MAI", 2, ["BEY", "CAM", "USK"]),
-        new("Çamlıca Hill & Mosque", "CAM", 2, ["BEY", "MAI", "SIL", "USK"]),
-        new("Beylerbeyi Palace", "BEY", 2, ["CAM", "MAI", "USK"]),
+        new("Üsküdar", "USK", 2, ["$BF", "$MR", "BEY", "BOS", "CAM", "KAD", "MAI"], "🕌"),
+        new("Maiden's Tower", "MAI", 2, ["BEY", "CAM", "USK"], "🗼"),
+        new("Çamlıca Hill & Mosque", "CAM", 2, ["BEY", "MAI", "SIL", "USK"], "⛰️"),
+        new("Beylerbeyi Palace", "BEY", 2, ["CAM", "MAI", "USK"], "🏛️"),
         // istAirport
-        new("Istanbul Airport", "IST", 2, ["CAP", "TAK"]),
+        new("Istanbul Airport", "IST", 2, ["CAP", "TAK"], "✈️"),
         // sawAirport
-        new("Sabiha Gökçen Airport", "SAW", 2, ["CAP", "KAD", "SAP"]),
+        new("Sabiha Gökçen Airport", "SAW", 2, ["CAP", "KAD", "SAP"], "✈️"),
         // princes
-        new("Princes' Islands (Büyükada)", "PRI", 2, ["KAD", "KAR"]),
+        new("Princes' Islands (Büyükada)", "PRI", 2, ["KAD", "KAR"], "🚲"),
         // bosphorus
-        new("Full Bosphorus cruise to Anadolu Kavağı", "BOS", 2, ["SPB", "USK"]),
+        new("Full Bosphorus cruise to Anadolu Kavağı", "BOS", 2, ["SPB", "USK"], "🛳️"),
         // belgrade
-        new("Belgrade Forest", "BEL", 2, ["RUM"]),
+        new("Belgrade Forest", "BEL", 2, ["RUM"], "🌳"),
         // sile
-        new("Şile & the Black Sea coast", "SIL", 2, ["CAM"]),
+        new("Şile & the Black Sea coast", "SIL", 2, ["CAM"], "🏖️"),
         // sapanca
-        new("Sapanca lake & Maşukiye", "SAP", 2, ["SAW"]),
+        new("Sapanca lake & Maşukiye", "SAP", 2, ["SAW"], "🏞️"),
         // bursa
-        new("Bursa & Uludağ", "BUR", 2, ["$FY", "IZN"]),
+        new("Bursa & Uludağ", "BUR", 2, ["$FY", "IZN"], "⛷️"),
         // iznik
-        new("İznik tiles & walls", "IZN", 2, ["BUR", "YAL"]),
+        new("İznik tiles & walls", "IZN", 2, ["BUR", "YAL"], "🎨"),
         // yalova
-        new("Yalova thermal springs", "YAL", 2, ["$FY", "IZN"]),
+        new("Yalova thermal springs", "YAL", 2, ["$FY", "IZN"], "♨️"),
         // edirne
-        new("Edirne Selimiye Mosque", "EDI", 2, ["WAL"]),
+        new("Edirne Selimiye Mosque", "EDI", 2, ["WAL"], "🕌"),
         // gallipoli
-        new("Gallipoli battlefields", "GLP", 2, ["WAL"]),
+        new("Gallipoli battlefields", "GLP", 2, ["WAL"], "🪖"),
         // cappadocia
-        new("Cappadocia by air", "CAP", 2, ["IST", "SAW"]),
+        new("Cappadocia by air", "CAP", 2, ["IST", "SAW"], "🎈"),
         // transport
-        new("Bosphorus ferry", "$BF", 2, ["DOL", "KAD", "KAR", "ORT", "SPB", "USK"]),
-        new("Marmaray rail tunnel", "$MR", 2, ["GUL", "KAD", "USK"]),
-        new("Fast ferry from Yenikapı", "$FY", 2, ["BUR", "HIP", "YAL"])
+        new("Bosphorus ferry", "$BF", 2, ["DOL", "KAD", "KAR", "ORT", "SPB", "USK"], "⛴️"),
+        new("Marmaray rail tunnel", "$MR", 2, ["GUL", "KAD", "USK"], "🚇"),
+        new("Fast ferry from Yenikapı", "$FY", 2, ["BUR", "HIP", "YAL"], "🚤")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

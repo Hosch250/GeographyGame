@@ -1,0 +1,236 @@
+{
+  "deck": "sydney",
+  "title": "Sydney",
+  "tiles": {
+    "SYO": {
+      "name": "Sydney Opera House",
+      "icon": "🎭",
+      "blurb": "Jørn Utzon's sail-roofed performing arts centre on Bennelong Point, opened in 1973 and a UNESCO World Heritage Site."
+    },
+    "HBC": {
+      "name": "Sydney Harbour Bridge climb",
+      "icon": "🌉",
+      "blurb": "The steel Coathanger, opened in 1932. Climbers in harnesses scale its arch for views across the harbour."
+    },
+    "ROC": {
+      "name": "The Rocks markets & pubs",
+      "icon": "🍺",
+      "blurb": "The site of the first European settlement in 1788, with sandstone lanes, weekend markets and some of Sydney's oldest pubs."
+    },
+    "MCA": {
+      "name": "Museum of Contemporary Art",
+      "icon": "🖼️",
+      "blurb": "A free museum of contemporary art on Circular Quay, with Aboriginal and Torres Strait Islander works."
+    },
+    "RBG": {
+      "name": "Royal Botanic Garden & Mrs Macquarie's Chair",
+      "icon": "🌿",
+      "blurb": "Australia's oldest botanic garden, from 1816, curving round to a sandstone bench carved for a governor's wife, with a classic view of the Opera House and Bridge."
+    },
+    "AGN": {
+      "name": "Art Gallery of NSW",
+      "icon": "🎨",
+      "blurb": "A free gallery of Australian, Aboriginal, Asian and European art, with a new building opened in 2022."
+    },
+    "QVB": {
+      "name": "Queen Victoria Building",
+      "icon": "🛍️",
+      "blurb": "A Romanesque shopping arcade from 1898 with stained glass and a hanging clock."
+    },
+    "HYP": {
+      "name": "Hyde Park & St Mary's Cathedral",
+      "icon": "⛪",
+      "blurb": "Australia's oldest park, with the Archibald Fountain, facing the Gothic Revival St Mary's Cathedral."
+    },
+    "AUM": {
+      "name": "Australian Museum",
+      "icon": "🦘",
+      "blurb": "Australia's oldest museum, with dinosaurs, minerals and First Nations collections."
+    },
+    "TOW": {
+      "name": "Sydney Tower Eye",
+      "icon": "🗼",
+      "blurb": "Sydney's tallest structure, with an observation deck 250 metres above the city."
+    },
+    "DAR": {
+      "name": "Darling Harbour",
+      "icon": "🎆",
+      "blurb": "A waterfront precinct of restaurants, museums and promenades, built on old railway yards and wharves."
+    },
+    "AQU": {
+      "name": "SEA LIFE Sydney Aquarium",
+      "icon": "🦈",
+      "blurb": "An aquarium with walk-through tunnels of sharks, dugongs and a Great Barrier Reef tank."
+    },
+    "MAR": {
+      "name": "Australian National Maritime Museum",
+      "icon": "⚓",
+      "blurb": "A museum with a destroyer, a submarine and a replica of Cook's Endeavour that visitors can board."
+    },
+    "CHG": {
+      "name": "Chinese Garden of Friendship",
+      "icon": "🏯",
+      "blurb": "A walled Chinese garden of pavilions, waterfalls and koi, a gift from Guangzhou."
+    },
+    "CHT": {
+      "name": "Chinatown & Haymarket night market",
+      "icon": "🥟",
+      "blurb": "Sydney's Chinatown, with dumplings, hot pot and a Friday night market on Dixon Street."
+    },
+    "FSM": {
+      "name": "Sydney Fish Market",
+      "icon": "🦞",
+      "blurb": "One of the largest seafood markets in the world, where oysters, prawns and sashimi are eaten by the water."
+    },
+    "PAD": {
+      "name": "Paddington & Oxford Street",
+      "icon": "🛍️",
+      "blurb": "Victorian terrace houses with iron lace balconies, boutiques, and the Saturday Paddington Markets."
+    },
+    "SCG": {
+      "name": "Sydney Cricket Ground",
+      "icon": "🏏",
+      "blurb": "A cricket ground in use since the 19th century, famous for the New Year Test match."
+    },
+    "NEW": {
+      "name": "Newtown street art & bars",
+      "icon": "🎨",
+      "blurb": "An inner-west neighbourhood of street art, live music, vintage shops and bars."
+    },
+    "BON": {
+      "name": "Bondi Beach",
+      "icon": "🏄",
+      "blurb": "Australia's most famous beach, a crescent of sand and surf, with lifeguards since 1907."
+    },
+    "BCW": {
+      "name": "Bondi to Coogee coastal walk",
+      "icon": "🥾",
+      "blurb": "A clifftop walk of six kilometres past bays, rock pools and Waverley Cemetery."
+    },
+    "ICE": {
+      "name": "Bondi Icebergs pool",
+      "icon": "🏊",
+      "blurb": "An ocean pool where waves crash over the edge, with a club whose members swim through winter."
+    },
+    "WAT": {
+      "name": "Watsons Bay & The Gap",
+      "icon": "🐟",
+      "blurb": "A harbour village with fish and chips and The Gap's sheer cliffs."
+    },
+    "MAN": {
+      "name": "Manly Beach",
+      "icon": "🏖️",
+      "blurb": "A beach suburb a ferry ride from the city, with surf and the Corso."
+    },
+    "SHW": {
+      "name": "North Head & Shelly Beach snorkel",
+      "icon": "🤿",
+      "blurb": "A sheltered cove for snorkelling near the headland of North Head, with views back to the city."
+    },
+    "TAR": {
+      "name": "Taronga Zoo",
+      "icon": "🦒",
+      "blurb": "A zoo where giraffes look out over the harbour and the city skyline."
+    },
+    "LUN": {
+      "name": "Luna Park",
+      "icon": "🎡",
+      "blurb": "A 1935 amusement park entered through a giant smiling face, under the Harbour Bridge."
+    },
+    "COC": {
+      "name": "Cockatoo Island",
+      "icon": "🏚️",
+      "blurb": "A harbour island with a convict prison and shipyard, where visitors can camp."
+    },
+    "PAR": {
+      "name": "Parramatta",
+      "icon": "🏛️",
+      "blurb": "Sydney's second centre, with Old Government House, the oldest public building in Australia."
+    },
+    "WSF": {
+      "name": "Whale-watching cruise",
+      "icon": "🐋",
+      "blurb": "Cruises from May to November to see humpback whales migrating along the coast."
+    },
+    "SYD": {
+      "name": "Sydney Airport",
+      "icon": "✈️",
+      "blurb": "Sydney's airport, on Botany Bay, one of the oldest continuously operating in the world."
+    },
+    "LAP": {
+      "name": "La Perouse & Kamay Botany Bay",
+      "icon": "🌊",
+      "blurb": "Kamay Botany Bay, where Cook first landed in 1770 and the Gweagal people met the Endeavour."
+    },
+    "PAL": {
+      "name": "Palm Beach & Barrenjoey lighthouse",
+      "icon": "🗼",
+      "blurb": "Sydney's northernmost beach, where the TV series Home and Away is filmed. A track climbs to the Barrenjoey lighthouse."
+    },
+    "KUR": {
+      "name": "Ku-ring-gai Chase & Aboriginal rock art",
+      "icon": "🪨",
+      "blurb": "Bushland and waterways with Aboriginal rock engravings and the view over Pittwater."
+    },
+    "HAW": {
+      "name": "Hawkesbury River cruise",
+      "icon": "🛥️",
+      "blurb": "A river winding through sandstone cliffs, with the Riverboat Postman cruise delivering mail."
+    },
+    "BLM": {
+      "name": "Blue Mountains (Three Sisters, Scenic World)",
+      "icon": "⛰️",
+      "blurb": "A plateau of eucalyptus forests whose oil gives a blue haze. The Three Sisters rock formation and the world's steepest railway are here."
+    },
+    "JEN": {
+      "name": "Jenolan Caves",
+      "icon": "🕳️",
+      "blurb": "Some of the world's oldest open caves, with limestone formations."
+    },
+    "HUN": {
+      "name": "Hunter Valley wineries",
+      "icon": "🍷",
+      "blurb": "Australia's oldest wine region, known for Semillon and Shiraz."
+    },
+    "PST": {
+      "name": "Port Stephens dolphins & Stockton dunes",
+      "icon": "🐬",
+      "blurb": "A bay of dolphins, with the Southern Hemisphere's largest coastal sand dunes at Stockton."
+    },
+    "RNP": {
+      "name": "Royal National Park",
+      "icon": "🌳",
+      "blurb": "The world's second oldest national park, from 1879, with cliffs, beaches and the Figure Eight Pools."
+    },
+    "KIA": {
+      "name": "Kiama & the Grand Pacific Drive",
+      "icon": "💨",
+      "blurb": "A blowhole that sprays high on rough days, and a coastal drive with the Sea Cliff Bridge."
+    },
+    "JER": {
+      "name": "Jervis Bay",
+      "icon": "🏝️",
+      "blurb": "A bay with some of the whitest sand in the world, with dolphins and whales."
+    },
+    "SOU": {
+      "name": "Southern Highlands (Bowral)",
+      "icon": "🌷",
+      "blurb": "Rolling hills, wineries and Bowral's tulip festival and Bradman cricket museum."
+    },
+    "CAN": {
+      "name": "Canberra",
+      "icon": "🏛️",
+      "blurb": "Australia's capital, a planned city around a lake, with Parliament House and national museums."
+    },
+    "$FY": {
+      "name": "Sydney Ferries from Circular Quay",
+      "icon": "⛴️",
+      "blurb": "Green-and-gold ferries cross the harbour from Circular Quay to Manly, Taronga and beyond."
+    },
+    "$CS": {
+      "name": "Trains from Central Station",
+      "icon": "🚆",
+      "blurb": "Sydney's main station, with trains to the Blue Mountains, the coast and the country."
+    }
+  }
+}

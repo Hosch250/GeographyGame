@@ -25,102 +25,102 @@ public static class TokyoDeck
 
     private static readonly Tile[] tiles = [
         // asakusa
-        new("Sensō-ji (Asakusa)", "SEN", 2, ["$SR", "NIK", "SKY", "UEP"]),
-        new("Tokyo Skytree", "SKY", 2, ["RYO", "SEN"]),
+        new("Sensō-ji (Asakusa)", "SEN", 2, ["$SR", "NIK", "SKY", "UEP"], "⛩️"),
+        new("Tokyo Skytree", "SKY", 2, ["RYO", "SEN"], "🗼"),
         // ueno
-        new("Ueno Park", "UEP", 3, ["$YL", "AKB", "KUS", "NRT", "SEN", "TNM", "YAN"]),
-        new("Tokyo National Museum", "TNM", 2, ["UEP", "YAN"]),
-        new("Yanaka old town", "YAN", 2, ["RIK", "TNM", "UEP"]),
+        new("Ueno Park", "UEP", 3, ["$YL", "AKB", "KUS", "NRT", "SEN", "TNM", "YAN"], "🌸"),
+        new("Tokyo National Museum", "TNM", 2, ["UEP", "YAN"], "🏺"),
+        new("Yanaka old town", "YAN", 2, ["RIK", "TNM", "UEP"], "🐈"),
         // akihabara
-        new("Akihabara", "AKB", 3, ["$YL", "DOM", "RYO", "TKS", "UEP"]),
+        new("Akihabara", "AKB", 3, ["$YL", "DOM", "RYO", "TKS", "UEP"], "🎮"),
         // ryogoku
-        new("Ryōgoku Kokugikan (sumo)", "RYO", 2, ["AKB", "KIY", "SKY"]),
+        new("Ryōgoku Kokugikan (sumo)", "RYO", 2, ["AKB", "KIY", "SKY"], "🤼"),
         // kiyosumi
-        new("Kiyosumi Garden", "KIY", 2, ["$SR", "RYO"]),
+        new("Kiyosumi Garden", "KIY", 2, ["$SR", "RYO"], "🪨"),
         // suidobashi
-        new("Tokyo Dome (baseball)", "DOM", 2, ["AKB", "RIK"]),
+        new("Tokyo Dome (baseball)", "DOM", 2, ["AKB", "RIK"], "⚾"),
         // komagome
-        new("Rikugien", "RIK", 2, ["$YL", "DOM", "IKE", "YAN"]),
+        new("Rikugien", "RIK", 2, ["$YL", "DOM", "IKE", "YAN"], "🍁"),
         // ikebukuro
-        new("Ikebukuro & Sunshine City", "IKE", 2, ["$YL", "CHI", "KWG", "RIK"]),
+        new("Ikebukuro & Sunshine City", "IKE", 2, ["$YL", "CHI", "KWG", "RIK"], "🛍️"),
         // marunouchi
-        new("Tokyo Station", "TKS", 3, ["$YL", "AKB", "BOS", "IPG", "IZU", "KAB", "KAR", "KYO", "NRT", "TDL", "TDS"]),
-        new("Imperial Palace East Gardens", "IPG", 2, ["TKS"]),
+        new("Tokyo Station", "TKS", 3, ["$YL", "AKB", "BOS", "IPG", "IZU", "KAB", "KAR", "KYO", "NRT", "TDL", "TDS"], "🚉"),
+        new("Imperial Palace East Gardens", "IPG", 2, ["TKS"], "🏯"),
         // ginza
-        new("Tsukiji Outer Market", "TSU", 2, ["HAM", "KAB", "TOY"]),
-        new("Hamarikyu Gardens", "HAM", 3, ["$SR", "HND", "KAB", "ODA", "TSU"]),
-        new("Kabuki-za", "KAB", 2, ["HAM", "TKS", "TSU"]),
+        new("Tsukiji Outer Market", "TSU", 2, ["HAM", "KAB", "TOY"], "🍣"),
+        new("Hamarikyu Gardens", "HAM", 3, ["$SR", "HND", "KAB", "ODA", "TSU"], "🍵"),
+        new("Kabuki-za", "KAB", 2, ["HAM", "TKS", "TSU"], "🎭"),
         // bay
-        new("Odaiba", "ODA", 3, ["$SR", "HAM", "MIR", "TLP", "TOY"]),
-        new("Miraikan (science museum)", "MIR", 2, ["ODA", "TLP", "TOY"]),
-        new("teamLab Planets", "TLP", 2, ["MIR", "ODA", "TOY"]),
-        new("Toyosu tuna auction", "TOY", 2, ["MIR", "ODA", "TLP", "TSU"]),
+        new("Odaiba", "ODA", 3, ["$SR", "HAM", "MIR", "TLP", "TOY"], "🤖"),
+        new("Miraikan (science museum)", "MIR", 2, ["ODA", "TLP", "TOY"], "🌏"),
+        new("teamLab Planets", "TLP", 2, ["MIR", "ODA", "TOY"], "💡"),
+        new("Toyosu tuna auction", "TOY", 2, ["MIR", "ODA", "TLP", "TSU"], "🐟"),
         // minato
-        new("Zōjō-ji", "ZOJ", 2, ["$YL", "HND", "MAM", "TTW"]),
-        new("Tokyo Tower", "TTW", 2, ["MAM", "ZOJ"]),
-        new("Mori Art Museum", "MAM", 2, ["NEZ", "TTW", "ZOJ"]),
+        new("Zōjō-ji", "ZOJ", 2, ["$YL", "HND", "MAM", "TTW"], "⛩️"),
+        new("Tokyo Tower", "TTW", 2, ["MAM", "ZOJ"], "🗼"),
+        new("Mori Art Museum", "MAM", 2, ["NEZ", "TTW", "ZOJ"], "🖼️"),
         // aoyama
-        new("Nezu Museum", "NEZ", 2, ["HAR", "MAM"]),
+        new("Nezu Museum", "NEZ", 2, ["HAR", "MAM"], "🎋"),
         // ebisu
-        new("Ebisu & Yebisu Garden Place", "EBI", 2, ["$YL", "NAK", "SHC"]),
-        new("Nakameguro canal", "NAK", 2, ["EBI", "SHC"]),
+        new("Ebisu & Yebisu Garden Place", "EBI", 2, ["$YL", "NAK", "SHC"], "🍺"),
+        new("Nakameguro canal", "NAK", 2, ["EBI", "SHC"], "🌸"),
         // shibuya
-        new("Shibuya Crossing", "SHC", 3, ["$YL", "EBI", "HAR", "NAK", "SHI", "SSK", "YOK"]),
-        new("Shibuya Sky", "SSK", 2, ["HAR", "SHC"]),
+        new("Shibuya Crossing", "SHC", 3, ["$YL", "EBI", "HAR", "NAK", "SHI", "SSK", "YOK"], "🚦"),
+        new("Shibuya Sky", "SSK", 2, ["HAR", "SHC"], "🏙️"),
         // shimokita
-        new("Shimokitazawa", "SHI", 2, ["GTK", "SHC"]),
+        new("Shimokitazawa", "SHI", 2, ["GTK", "SHC"], "🎸"),
         // harajuku
-        new("Harajuku & Takeshita Street", "HAR", 3, ["$YL", "MEI", "NEZ", "SHC", "SSK", "YOY"]),
-        new("Meiji Jingū", "MEI", 2, ["HAR", "SJS", "YOY"]),
-        new("Yoyogi Park", "YOY", 2, ["HAR", "MEI"]),
+        new("Harajuku & Takeshita Street", "HAR", 3, ["$YL", "MEI", "NEZ", "SHC", "SSK", "YOY"], "🍭"),
+        new("Meiji Jingū", "MEI", 2, ["HAR", "SJS", "YOY"], "⛩️"),
+        new("Yoyogi Park", "YOY", 2, ["HAR", "MEI"], "🌳"),
         // shinjuku
-        new("Shinjuku Station", "SJS", 3, ["$YL", "ENO", "FUJ", "GHI", "GOL", "GTK", "HAK", "MEI", "MIT", "OMO", "PUR", "SGY", "TAK"]),
-        new("Golden Gai", "GOL", 2, ["OMO", "SGY", "SJS"]),
-        new("Omoide Yokochō", "OMO", 2, ["GOL", "SGY", "SJS"]),
-        new("Shinjuku Gyoen", "SGY", 2, ["GOL", "OMO", "SJS"]),
+        new("Shinjuku Station", "SJS", 3, ["$YL", "ENO", "FUJ", "GHI", "GOL", "GTK", "HAK", "MEI", "MIT", "OMO", "PUR", "SGY", "TAK"], "🚉"),
+        new("Golden Gai", "GOL", 2, ["OMO", "SGY", "SJS"], "🍶"),
+        new("Omoide Yokochō", "OMO", 2, ["GOL", "SGY", "SJS"], "🍢"),
+        new("Shinjuku Gyoen", "SGY", 2, ["GOL", "OMO", "SJS"], "🌸"),
         // mitaka
-        new("Ghibli Museum", "GHI", 2, ["SJS"]),
+        new("Ghibli Museum", "GHI", 2, ["SJS"], "🐱"),
         // setagaya
-        new("Gōtoku-ji (the beckoning-cat temple)", "GTK", 2, ["SHI", "SJS"]),
+        new("Gōtoku-ji (the beckoning-cat temple)", "GTK", 2, ["SHI", "SJS"], "🐈"),
         // tama
-        new("Sanrio Puroland", "PUR", 2, ["SJS", "TAK"]),
+        new("Sanrio Puroland", "PUR", 2, ["SJS", "TAK"], "🎀"),
         // airports
-        new("Haneda Airport", "HND", 2, ["HAM", "NRT", "YOK", "ZOJ"]),
-        new("Narita Airport", "NRT", 2, ["HND", "TKS", "UEP", "YOK"]),
+        new("Haneda Airport", "HND", 2, ["HAM", "NRT", "YOK", "ZOJ"], "✈️"),
+        new("Narita Airport", "NRT", 2, ["HND", "TKS", "UEP", "YOK"], "✈️"),
         // resort
-        new("Tokyo Disneyland", "TDL", 2, ["TDS", "TKS"]),
-        new("Tokyo DisneySea", "TDS", 2, ["TDL", "TKS"]),
+        new("Tokyo Disneyland", "TDL", 2, ["TDS", "TKS"], "🏰"),
+        new("Tokyo DisneySea", "TDS", 2, ["TDL", "TKS"], "🌋"),
         // fuji
-        new("Mount Fuji & Fuji Five Lakes", "FUJ", 2, ["HAK", "SJS"]),
-        new("Hakone", "HAK", 2, ["FUJ", "IZU", "SJS"]),
+        new("Mount Fuji & Fuji Five Lakes", "FUJ", 2, ["HAK", "SJS"], "🗻"),
+        new("Hakone", "HAK", 2, ["FUJ", "IZU", "SJS"], "♨️"),
         // izu
-        new("Izu Peninsula", "IZU", 2, ["HAK", "TKS"]),
+        new("Izu Peninsula", "IZU", 2, ["HAK", "TKS"], "🏖️"),
         // nikko
-        new("Nikkō", "NIK", 2, ["SEN"]),
+        new("Nikkō", "NIK", 2, ["SEN"], "⛩️"),
         // karuizawa
-        new("Karuizawa", "KAR", 2, ["KUS", "TKS"]),
+        new("Karuizawa", "KAR", 2, ["KUS", "TKS"], "🌲"),
         // kusatsu
-        new("Kusatsu Onsen", "KUS", 2, ["KAR", "UEP"]),
+        new("Kusatsu Onsen", "KUS", 2, ["KAR", "UEP"], "♨️"),
         // chichibu
-        new("Chichibu", "CHI", 2, ["IKE"]),
+        new("Chichibu", "CHI", 2, ["IKE"], "🏮"),
         // mitake
-        new("Mount Mitake", "MIT", 2, ["SJS", "TAK"]),
+        new("Mount Mitake", "MIT", 2, ["SJS", "TAK"], "🥾"),
         // boso
-        new("Nokogiriyama (Bōsō Peninsula)", "BOS", 2, ["TKS"]),
+        new("Nokogiriyama (Bōsō Peninsula)", "BOS", 2, ["TKS"], "🗿"),
         // kyoto
-        new("Shinkansen to Kyoto", "KYO", 2, ["TKS", "YOK"]),
+        new("Shinkansen to Kyoto", "KYO", 2, ["TKS", "YOK"], "🚅"),
         // yokohama
-        new("Yokohama", "YOK", 3, ["HND", "KAM", "KYO", "NRT", "SHC"]),
+        new("Yokohama", "YOK", 3, ["HND", "KAM", "KYO", "NRT", "SHC"], "⚓"),
         // shonan
-        new("Kamakura (Great Buddha)", "KAM", 2, ["ENO", "YOK"]),
-        new("Enoshima", "ENO", 2, ["KAM", "SJS"]),
+        new("Kamakura (Great Buddha)", "KAM", 2, ["ENO", "YOK"], "🧘"),
+        new("Enoshima", "ENO", 2, ["KAM", "SJS"], "🏝️"),
         // kawagoe
-        new("Kawagoe (\"Little Edo\")", "KWG", 2, ["IKE"]),
+        new("Kawagoe (\"Little Edo\")", "KWG", 2, ["IKE"], "🏚️"),
         // takao
-        new("Mount Takao", "TAK", 2, ["MIT", "PUR", "SJS"]),
+        new("Mount Takao", "TAK", 2, ["MIT", "PUR", "SJS"], "🥾"),
         // transport
-        new("Yamanote Line loop", "$YL", 3, ["AKB", "EBI", "HAR", "IKE", "RIK", "SHC", "SJS", "TKS", "UEP", "ZOJ"]),
-        new("Sumida river water bus", "$SR", 2, ["HAM", "KIY", "ODA", "SEN"])
+        new("Yamanote Line loop", "$YL", 3, ["AKB", "EBI", "HAR", "IKE", "RIK", "SHC", "SJS", "TKS", "UEP", "ZOJ"], "🚃"),
+        new("Sumida river water bus", "$SR", 2, ["HAM", "KIY", "ODA", "SEN"], "🛥️")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

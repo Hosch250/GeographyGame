@@ -25,101 +25,101 @@ public static class IndonesiaDeck
 
     private static readonly Tile[] tiles = [
         // jakartaNorth
-        new("Soekarno–Hatta Airport", "CGK", 3, ["BEJ", "BKT", "DPS", "KOT", "MDN", "MKS", "SUB", "TPU", "UJK", "YKR"]),
-        new("Kota Tua (old town)", "KOT", 2, ["CGK", "MON", "TIS"]),
+        new("Soekarno–Hatta Airport", "CGK", 3, ["BEJ", "BKT", "DPS", "KOT", "MDN", "MKS", "SUB", "TPU", "UJK", "YKR"], "✈️"),
+        new("Kota Tua (old town)", "KOT", 2, ["CGK", "MON", "TIS"], "🏛️"),
         // jakartaCentre
-        new("National Monument (Monas)", "MON", 2, ["$WH", "BGR", "IST", "KOT", "TMI"]),
-        new("Istiqlal Mosque", "IST", 2, ["$WH", "MON"]),
+        new("National Monument (Monas)", "MON", 2, ["$WH", "BGR", "IST", "KOT", "TMI"], "🗼"),
+        new("Istiqlal Mosque", "IST", 2, ["$WH", "MON"], "🕌"),
         // tmii
-        new("Taman Mini Indonesia Indah", "TMI", 2, ["MON"]),
+        new("Taman Mini Indonesia Indah", "TMI", 2, ["MON"], "🏡"),
         // thousandIslands
-        new("Thousand Islands", "TIS", 2, ["KOT"]),
+        new("Thousand Islands", "TIS", 2, ["KOT"], "🏝️"),
         // bogor
-        new("Bogor Botanical Gardens", "BGR", 2, ["MON"]),
+        new("Bogor Botanical Gardens", "BGR", 2, ["MON"], "🌺"),
         // ujungKulon
-        new("Ujung Kulon National Park", "UJK", 2, ["CGK"]),
+        new("Ujung Kulon National Park", "UJK", 2, ["CGK"], "🦏"),
         // bandung
-        new("Bandung & Tangkuban Perahu", "BDG", 2, ["$WH", "KWP"]),
-        new("Kawah Putih crater lake", "KWP", 2, ["$WH", "BDG"]),
+        new("Bandung & Tangkuban Perahu", "BDG", 2, ["$WH", "KWP"], "🌋"),
+        new("Kawah Putih crater lake", "KWP", 2, ["$WH", "BDG"], "🩵"),
         // yogyakarta
-        new("Yogyakarta Kraton", "YKR", 3, ["BOR", "CGK", "DPS", "JOM", "MLB", "PRB", "PRT"]),
-        new("Malioboro Street", "MLB", 2, ["BOR", "DIE", "PRB", "YKR"]),
+        new("Yogyakarta Kraton", "YKR", 3, ["BOR", "CGK", "DPS", "JOM", "MLB", "PRB", "PRT"], "👑"),
+        new("Malioboro Street", "MLB", 2, ["BOR", "DIE", "PRB", "YKR"], "🛍️"),
         // yogyaCoast
-        new("Parangtritis beach", "PRT", 2, ["YKR"]),
+        new("Parangtritis beach", "PRT", 2, ["YKR"], "🌊"),
         // temples
-        new("Borobudur", "BOR", 2, ["DIE", "MLB", "PRB", "YKR"]),
-        new("Prambanan", "PRB", 2, ["BOR", "MLB", "YKR"]),
+        new("Borobudur", "BOR", 2, ["DIE", "MLB", "PRB", "YKR"], "🛕"),
+        new("Prambanan", "PRB", 2, ["BOR", "MLB", "YKR"], "🛕"),
         // dieng
-        new("Dieng Plateau", "DIE", 2, ["BOR", "MLB"]),
+        new("Dieng Plateau", "DIE", 2, ["BOR", "MLB"], "♨️"),
         // jomblang
-        new("Jomblang Cave", "JOM", 2, ["YKR"]),
+        new("Jomblang Cave", "JOM", 2, ["YKR"], "🕳️"),
         // eastJava
-        new("Surabaya", "SUB", 2, ["BRO", "CGK", "DPS"]),
-        new("Mount Bromo sunrise", "BRO", 2, ["IJE", "SUB"]),
+        new("Surabaya", "SUB", 2, ["BRO", "CGK", "DPS"], "🏙️"),
+        new("Mount Bromo sunrise", "BRO", 2, ["IJE", "SUB"], "🌄"),
         // ijen
-        new("Ijen Crater blue fire", "IJE", 2, ["BRO", "SEM", "TAN"]),
+        new("Ijen Crater blue fire", "IJE", 2, ["BRO", "SEM", "TAN"], "🔥"),
         // baliSouth
-        new("Bali Ngurah Rai Airport", "DPS", 3, ["CGK", "JIM", "LBJ", "LOM", "MKS", "SAN", "SEM", "SUB", "ULU", "YKR"]),
-        new("Uluwatu & Kecak dance", "ULU", 2, ["DPS", "JIM"]),
-        new("Jimbaran Bay seafood", "JIM", 2, ["DPS", "ULU"]),
+        new("Bali Ngurah Rai Airport", "DPS", 3, ["CGK", "JIM", "LBJ", "LOM", "MKS", "SAN", "SEM", "SUB", "ULU", "YKR"], "✈️"),
+        new("Uluwatu & Kecak dance", "ULU", 2, ["DPS", "JIM"], "🔥"),
+        new("Jimbaran Bay seafood", "JIM", 2, ["DPS", "ULU"], "🦞"),
         // baliWest
-        new("Seminyak & Canggu", "SEM", 2, ["$GF", "DPS", "IJE", "TAN", "UBD"]),
-        new("Tanah Lot", "TAN", 2, ["IJE", "SEM"]),
+        new("Seminyak & Canggu", "SEM", 2, ["$GF", "DPS", "IJE", "TAN", "UBD"], "🍹"),
+        new("Tanah Lot", "TAN", 2, ["IJE", "SEM"], "⛩️"),
         // sanur
-        new("Sanur", "SAN", 2, ["$GF", "DPS", "NLE", "NUS", "UBD"]),
+        new("Sanur", "SAN", 2, ["$GF", "DPS", "NLE", "NUS", "UBD"], "🌅"),
         // ubud
-        new("Ubud & Sacred Monkey Forest", "UBD", 3, ["BAT", "BES", "SAN", "SEM", "TEG", "TEM"]),
-        new("Tegallalang rice terraces", "TEG", 2, ["BAT", "TEM", "UBD"]),
-        new("Tirta Empul water temple", "TEM", 2, ["BAT", "TEG", "UBD"]),
+        new("Ubud & Sacred Monkey Forest", "UBD", 3, ["BAT", "BES", "SAN", "SEM", "TEG", "TEM"], "🐒"),
+        new("Tegallalang rice terraces", "TEG", 2, ["BAT", "TEM", "UBD"], "🌾"),
+        new("Tirta Empul water temple", "TEM", 2, ["BAT", "TEG", "UBD"], "💧"),
         // baliHighlands
-        new("Besakih Temple", "BES", 2, ["BAT", "LEM", "UBD"]),
-        new("Mount Batur sunrise", "BAT", 2, ["BES", "LOV", "TEG", "TEM", "UBD"]),
+        new("Besakih Temple", "BES", 2, ["BAT", "LEM", "UBD"], "🛕"),
+        new("Mount Batur sunrise", "BAT", 2, ["BES", "LOV", "TEG", "TEM", "UBD"], "🌋"),
         // baliEast
-        new("Lempuyang Gates of Heaven", "LEM", 2, ["BES"]),
+        new("Lempuyang Gates of Heaven", "LEM", 2, ["BES"], "⛩️"),
         // baliNorth
-        new("Lovina dolphins & Sekumpul waterfall", "LOV", 2, ["BAT"]),
+        new("Lovina dolphins & Sekumpul waterfall", "LOV", 2, ["BAT"], "🐬"),
         // nusa
-        new("Nusa Penida", "NUS", 2, ["NLE", "SAN"]),
-        new("Nusa Lembongan", "NLE", 2, ["NUS", "SAN"]),
+        new("Nusa Penida", "NUS", 2, ["NLE", "SAN"], "🦖"),
+        new("Nusa Lembongan", "NLE", 2, ["NUS", "SAN"], "🤿"),
         // lombok
-        new("Gili Islands", "GIL", 2, ["$GF", "LOM"]),
-        new("Lombok & Mount Rinjani", "LOM", 2, ["$GF", "DPS", "GIL"]),
+        new("Gili Islands", "GIL", 2, ["$GF", "LOM"], "🐢"),
+        new("Lombok & Mount Rinjani", "LOM", 2, ["$GF", "DPS", "GIL"], "🏔️"),
         // flores
-        new("Labuan Bajo", "LBJ", 2, ["DPS", "KEL", "KOM"]),
-        new("Komodo National Park", "KOM", 2, ["LBJ"]),
+        new("Labuan Bajo", "LBJ", 2, ["DPS", "KEL", "KOM"], "⛵"),
+        new("Komodo National Park", "KOM", 2, ["LBJ"], "🦎"),
         // kelimutu
-        new("Kelimutu crater lakes", "KEL", 2, ["LBJ"]),
+        new("Kelimutu crater lakes", "KEL", 2, ["LBJ"], "🎨"),
         // northSumatra
-        new("Medan", "MDN", 2, ["BKL", "CGK", "TOB"]),
-        new("Lake Toba & Samosir", "TOB", 2, ["BKT", "MDN"]),
+        new("Medan", "MDN", 2, ["BKL", "CGK", "TOB"], "🏙️"),
+        new("Lake Toba & Samosir", "TOB", 2, ["BKT", "MDN"], "🏞️"),
         // bukitLawang
-        new("Bukit Lawang orangutans", "BKL", 2, ["MDN"]),
+        new("Bukit Lawang orangutans", "BKL", 2, ["MDN"], "🦧"),
         // westSumatra
-        new("Bukittinggi", "BKT", 2, ["CGK", "HAR", "TOB"]),
-        new("Harau Valley", "HAR", 2, ["BKT"]),
+        new("Bukittinggi", "BKT", 2, ["CGK", "HAR", "TOB"], "🕰️"),
+        new("Harau Valley", "HAR", 2, ["BKT"], "🏞️"),
         // southSulawesi
-        new("Makassar", "MKS", 3, ["AMB", "BEJ", "CGK", "DPS", "MDC", "SOQ", "TOR", "WMX"]),
-        new("Tana Toraja", "TOR", 2, ["MKS"]),
+        new("Makassar", "MKS", 3, ["AMB", "BEJ", "CGK", "DPS", "MDC", "SOQ", "TOR", "WMX"], "⛵"),
+        new("Tana Toraja", "TOR", 2, ["MKS"], "🏠"),
         // northSulawesi
-        new("Manado", "MDC", 2, ["BUN", "MKS", "SOQ"]),
-        new("Bunaken Marine Park", "BUN", 2, ["MDC"]),
+        new("Manado", "MDC", 2, ["BUN", "MKS", "SOQ"], "🏙️"),
+        new("Bunaken Marine Park", "BUN", 2, ["MDC"], "🐠"),
         // kalimantan
-        new("Tanjung Puting orangutans", "TPU", 2, ["CGK"]),
+        new("Tanjung Puting orangutans", "TPU", 2, ["CGK"], "🦧"),
         // derawan
-        new("Berau", "BEJ", 2, ["CGK", "DER", "MKS"]),
-        new("Derawan Islands", "DER", 2, ["BEJ"]),
+        new("Berau", "BEJ", 2, ["CGK", "DER", "MKS"], "🛥️"),
+        new("Derawan Islands", "DER", 2, ["BEJ"], "🪼"),
         // maluku
-        new("Ambon", "AMB", 2, ["BND", "MKS", "SOQ"]),
-        new("Banda Islands", "BND", 2, ["AMB"]),
+        new("Ambon", "AMB", 2, ["BND", "MKS", "SOQ"], "🏝️"),
+        new("Banda Islands", "BND", 2, ["AMB"], "🌰"),
         // rajaAmpat
-        new("Sorong", "SOQ", 2, ["AMB", "MDC", "MKS", "RAJ"]),
-        new("Raja Ampat", "RAJ", 2, ["SOQ"]),
+        new("Sorong", "SOQ", 2, ["AMB", "MDC", "MKS", "RAJ"], "⚓"),
+        new("Raja Ampat", "RAJ", 2, ["SOQ"], "🐡"),
         // baliem
-        new("Wamena", "WMX", 2, ["BAL", "MKS"]),
-        new("Baliem Valley", "BAL", 2, ["WMX"]),
+        new("Wamena", "WMX", 2, ["BAL", "MKS"], "🛩️"),
+        new("Baliem Valley", "BAL", 2, ["WMX"], "🏞️"),
         // transport
-        new("Whoosh high-speed rail (Jakarta–Bandung)", "$WH", 2, ["BDG", "IST", "KWP", "MON"]),
-        new("Bali–Gili fast boat", "$GF", 2, ["GIL", "LOM", "SAN", "SEM"])
+        new("Whoosh high-speed rail (Jakarta–Bandung)", "$WH", 2, ["BDG", "IST", "KWP", "MON"], "🚄"),
+        new("Bali–Gili fast boat", "$GF", 2, ["GIL", "LOM", "SAN", "SEM"], "🚤")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

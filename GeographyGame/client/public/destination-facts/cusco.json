@@ -1,0 +1,246 @@
+{
+  "deck": "cusco",
+  "title": "Cusco",
+  "tiles": {
+    "PDA": {
+      "name": "Plaza de Armas",
+      "icon": "⛲",
+      "blurb": "Cusco's main square was the Inca ceremonial plaza of Huacaypata, and later the place where the Spanish executed the rebel Túpac Amaru II in 1781. Arcades, balconies and two great churches surround it."
+    },
+    "CCA": {
+      "name": "Cusco Cathedral",
+      "icon": "⛪",
+      "blurb": "Built over an Inca palace with stones from Sacsayhuamán, the cathedral holds a Last Supper painting in which Christ and the apostles dine on roast guinea pig."
+    },
+    "TWS": {
+      "name": "Twelve-Angled Stone (Hatun Rumiyoq)",
+      "icon": "🧱",
+      "blurb": "A single stone in an Inca palace wall cut with twelve angles that fit its neighbours perfectly, on the lane of Hatun Rumiyoq."
+    },
+    "MIN": {
+      "name": "Museo Inka",
+      "icon": "🏺",
+      "blurb": "A museum in a colonial mansion telling the story of the Inca, with mummies, gold, quipu knotted cords and textiles."
+    },
+    "CHO": {
+      "name": "ChocoMuseo",
+      "icon": "🍫",
+      "blurb": "A museum and workshop where visitors roast cacao beans and make their own Peruvian chocolate."
+    },
+    "PSF": {
+      "name": "Plaza San Francisco",
+      "icon": "⛪",
+      "blurb": "A quieter square west of the Plaza de Armas, overlooked by the church and convent of San Francisco, whose crypt holds bones arranged in patterns."
+    },
+    "SBL": {
+      "name": "San Blas",
+      "icon": "🎨",
+      "blurb": "Cusco's artisans' quarter of steep, whitewashed lanes and blue doors, with a church famous for its carved cedar pulpit."
+    },
+    "MAP": {
+      "name": "Museo de Arte Precolombino",
+      "icon": "🗿",
+      "blurb": "A colonial mansion displaying 450 works of pre-Columbian art, from Nazca pottery to Inca gold and silver."
+    },
+    "QOR": {
+      "name": "Qorikancha (Temple of the Sun)",
+      "icon": "☀️",
+      "blurb": "The Inca Empire's Temple of the Sun, whose walls were once covered in gold. A Dominican convent was built on top of its fine stonework."
+    },
+    "SPM": {
+      "name": "San Pedro Market",
+      "icon": "🥤",
+      "blurb": "Cusco's central market, where locals shop for potatoes, cheese, flowers and fresh juices, and eat breakfast at long counters."
+    },
+    "AIR": {
+      "name": "Cusco Airport (Alejandro Velasco Astete)",
+      "icon": "✈️",
+      "blurb": "Cusco's airport, at 3,300 metres, receives flights from Lima and other cities. Visitors often feel the altitude as soon as they land."
+    },
+    "SAC": {
+      "name": "Sacsayhuamán",
+      "icon": "🗿",
+      "blurb": "A massive Inca complex above the city, with zigzag walls of enormous stones fitted without mortar. Inti Raymi is re-enacted here every June."
+    },
+    "QEN": {
+      "name": "Q'enqo",
+      "icon": "🪨",
+      "blurb": "A limestone outcrop carved by the Inca with zigzag channels, steps and an underground altar, probably used for rituals."
+    },
+    "CRB": {
+      "name": "Cristo Blanco",
+      "icon": "✝️",
+      "blurb": "A statue of Christ with open arms above the city, given by Palestinian Christian refugees in 1945 in thanks for their welcome in Cusco."
+    },
+    "PLA": {
+      "name": "Cusco Planetarium",
+      "icon": "🌌",
+      "blurb": "A small planetarium where a local family explains how the Inca read the stars and the dark constellations of the Milky Way."
+    },
+    "TAM": {
+      "name": "Tambomachay & Puka Pukara",
+      "icon": "⛲",
+      "blurb": "Tambomachay, the Inca baths, still channels spring water through fine stone fountains. Across the road stands the red-stone fort of Puka Pukara."
+    },
+    "INT": {
+      "name": "Inti Raymi festival (24 June)",
+      "icon": "🌞",
+      "blurb": "The Inca Festival of the Sun, revived in 1944, honours the sun god Inti at the winter solstice. Processions move from Qorikancha to Sacsayhuamán."
+    },
+    "TIP": {
+      "name": "Tipón",
+      "icon": "💧",
+      "blurb": "An Inca royal estate of terraces watered by stone canals and fountains still flowing after five centuries, a masterpiece of hydraulic engineering."
+    },
+    "PIK": {
+      "name": "Pikillacta",
+      "icon": "🏚️",
+      "blurb": "A vast pre-Inca city of the Wari culture, built around 550 AD, with hundreds of buildings laid out in a grid."
+    },
+    "AND": {
+      "name": "Andahuaylillas (\"Sistine Chapel of the Andes\")",
+      "icon": "⛪",
+      "blurb": "A village church whose plain exterior hides an interior of gilded altars and murals, earning it the name Sistine Chapel of the Andes."
+    },
+    "VIN": {
+      "name": "Rainbow Mountain (Vinicunca)",
+      "icon": "🌈",
+      "blurb": "A mountain with stripes of red, gold and turquoise minerals, reached by a strenuous hike above 5,000 metres."
+    },
+    "PAL": {
+      "name": "Palccoyo (the quieter rainbow mountain)",
+      "icon": "🌈",
+      "blurb": "A gentler rainbow mountain with several striped ridges and fewer crowds, reached by a short walk."
+    },
+    "PPU": {
+      "name": "Pallay Punchu",
+      "icon": "🌈",
+      "blurb": "A colourful jagged ridge with stripes like a woven textile, newly opened to visitors."
+    },
+    "WAQ": {
+      "name": "Waqrapukara",
+      "icon": "🏰",
+      "blurb": "A remote Inca and pre-Inca fortress built on a horned rock outcrop above the Apurímac canyon, reached by a long hike."
+    },
+    "QES": {
+      "name": "Q'eswachaka rope bridge",
+      "icon": "🌉",
+      "blurb": "The last Inca rope bridge, woven from grass and rebuilt every year by Quechua communities in a festival over the Apurímac River."
+    },
+    "RAQ": {
+      "name": "Raqchi temple of Wiracocha",
+      "icon": "🏛️",
+      "blurb": "The remains of an Inca temple to the creator god Wiracocha, with a central adobe wall towering on a stone base."
+    },
+    "AUS": {
+      "name": "Ausangate seven lakes",
+      "icon": "🏔️",
+      "blurb": "A sacred snowy peak above lakes coloured turquoise, green and red by minerals, with alpacas grazing around them."
+    },
+    "RAF": {
+      "name": "Urubamba river rafting (Cusipata)",
+      "icon": "🚣",
+      "blurb": "Whitewater rafting through rapids on the Urubamba near Cusipata, in a canyon below snow-capped peaks."
+    },
+    "PAU": {
+      "name": "Paucartambo & Tres Cruces sunrise",
+      "icon": "🌅",
+      "blurb": "Paucartambo is a colonial town known for the Virgen del Carmen festival. From Tres Cruces, sunrises over the Amazon look like the sun rising twice."
+    },
+    "AWA": {
+      "name": "Awana Kancha llama farm",
+      "icon": "🦙",
+      "blurb": "A farm where visitors can feed llamas and alpacas and watch weavers spin and dye wool with natural dyes."
+    },
+    "PIS": {
+      "name": "Pisac ruins & market",
+      "icon": "🛍️",
+      "blurb": "A Sacred Valley town with a busy craft market below an Inca citadel of agricultural terraces and temples."
+    },
+    "HUC": {
+      "name": "Huchuy Qosqo hike",
+      "icon": "🥾",
+      "blurb": "A hike to the ruins of an Inca royal estate on a high ledge above the Sacred Valley, its name meaning little Cusco."
+    },
+    "URU": {
+      "name": "Urubamba",
+      "icon": "🏞️",
+      "blurb": "A market town in the heart of the Sacred Valley and a base for exploring it."
+    },
+    "ZIP": {
+      "name": "Sacred Valley via ferrata & zipline",
+      "icon": "🧗",
+      "blurb": "A cliff climbing route using steel rungs, ending with ziplines across the valley. Some sleep in glass pods hung on the cliff."
+    },
+    "LAR": {
+      "name": "Lares hot springs",
+      "icon": "♨️",
+      "blurb": "Natural hot springs in a remote Andean valley, popular after a trek."
+    },
+    "CHI": {
+      "name": "Chinchero weaving village",
+      "icon": "🧶",
+      "blurb": "A hilltop village where weavers show how they spin, dye and weave alpaca wool, built on Inca terraces and walls."
+    },
+    "MOR": {
+      "name": "Moray terraces",
+      "icon": "🌀",
+      "blurb": "Circular terraces sunk into the ground, believed to be an Inca agricultural laboratory where each level had its own microclimate."
+    },
+    "MAR": {
+      "name": "Maras salt pans",
+      "icon": "🧂",
+      "blurb": "Thousands of salt pans terraced into a hillside, fed by a salty spring and worked by local families since pre-Inca times."
+    },
+    "OLL": {
+      "name": "Ollantaytambo fortress",
+      "icon": "🏯",
+      "blurb": "A steep fortress-temple above the village, where Manco Inca defeated the Spanish in 1537. Its unfinished temple holds six giant pink granite blocks."
+    },
+    "PIN": {
+      "name": "Pinkuylluna storehouses",
+      "icon": "🏚️",
+      "blurb": "Inca storehouses on the mountainside across from Ollantaytambo, built where cold winds preserved grain."
+    },
+    "AGC": {
+      "name": "Aguas Calientes",
+      "icon": "♨️",
+      "blurb": "The town at the foot of Machu Picchu, crowded with hotels and restaurants, with hot springs that give it its name."
+    },
+    "MPI": {
+      "name": "Machu Picchu",
+      "icon": "⛰️",
+      "blurb": "The Inca citadel built in the 15th century for the emperor Pachacuti, on a ridge above the Urubamba. It is one of the New Seven Wonders of the World."
+    },
+    "HPC": {
+      "name": "Huayna Picchu climb",
+      "icon": "🧗",
+      "blurb": "The steep peak behind Machu Picchu, climbed by stone stairs to temples at the top with dizzying views over the citadel."
+    },
+    "MPM": {
+      "name": "Machu Picchu Mountain",
+      "icon": "🥾",
+      "blurb": "A taller, longer climb than Huayna Picchu, with views over the citadel and the river canyon far below."
+    },
+    "SIT": {
+      "name": "Short Inca Trail",
+      "icon": "🥾",
+      "blurb": "A one-day trek from kilometre 104 past the terraces of Wiñay Wayna to Machu Picchu's Sun Gate."
+    },
+    "HUM": {
+      "name": "Humantay Lake",
+      "icon": "💎",
+      "blurb": "A turquoise glacial lake beneath snowy Humantay mountain, sacred to local communities, reached by a steep day hike."
+    },
+    "$OS": {
+      "name": "Ollantaytambo station (train to Machu Picchu)",
+      "icon": "🚉",
+      "blurb": "The Sacred Valley's railway station, where most trains to Aguas Calientes and Machu Picchu depart."
+    },
+    "$PP": {
+      "name": "PeruRail train to Puno",
+      "icon": "🚂",
+      "blurb": "A day-long train across the high Altiplano from Cusco to Puno on Lake Titicaca, past the La Raya pass."
+    }
+  }
+}

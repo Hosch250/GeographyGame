@@ -1,0 +1,306 @@
+{
+  "deck": "tokyo",
+  "title": "Tokyo",
+  "tiles": {
+    "SEN": {
+      "name": "Sensō-ji (Asakusa)",
+      "icon": "⛩️",
+      "blurb": "Tokyo's oldest temple, founded in 628. Visitors pass through the giant red lantern of Kaminarimon and along Nakamise-dōri's snack stalls to the main hall."
+    },
+    "SKY": {
+      "name": "Tokyo Skytree",
+      "icon": "🗼",
+      "blurb": "At 634 metres, the tallest tower in the world, with two observation decks looking out over the city to Mount Fuji on clear days."
+    },
+    "UEP": {
+      "name": "Ueno Park",
+      "icon": "🌸",
+      "blurb": "Tokyo's first public park, full of museums, temples and a zoo. It is the city's most famous cherry-blossom picnic spot."
+    },
+    "TNM": {
+      "name": "Tokyo National Museum",
+      "icon": "🏺",
+      "blurb": "Japan's oldest and largest museum, with samurai armour, swords, kimono and national treasures of Japanese art."
+    },
+    "YAN": {
+      "name": "Yanaka old town",
+      "icon": "🐈",
+      "blurb": "A neighbourhood that survived the war and the 1923 earthquake, with old wooden houses, temples, cats and a shopping street called Yanaka Ginza."
+    },
+    "AKB": {
+      "name": "Akihabara",
+      "icon": "🎮",
+      "blurb": "Tokyo's electric town, packed with electronics stores, anime and manga shops, arcades and maid cafés."
+    },
+    "RYO": {
+      "name": "Ryōgoku Kokugikan (sumo)",
+      "icon": "🤼",
+      "blurb": "Japan's sumo hall, hosting three of the six grand tournaments each year. Sumo stables and chanko-nabe restaurants fill the streets around it."
+    },
+    "KIY": {
+      "name": "Kiyosumi Garden",
+      "icon": "🪨",
+      "blurb": "A landscape garden of a pond, islands and stepping stones, once owned by the founder of Mitsubishi."
+    },
+    "DOM": {
+      "name": "Tokyo Dome (baseball)",
+      "icon": "⚾",
+      "blurb": "Home of the Yomiuri Giants, Japan's most popular baseball team, nicknamed the Big Egg. An amusement park sits next to it."
+    },
+    "RIK": {
+      "name": "Rikugien",
+      "icon": "🍁",
+      "blurb": "An Edo-period strolling garden recreating 88 scenes from famous poems, beautiful in autumn colours and lit up at night."
+    },
+    "IKE": {
+      "name": "Ikebukuro & Sunshine City",
+      "icon": "🛍️",
+      "blurb": "A busy hub with Sunshine City's mall, aquarium and observatory, plus Otome Road, an anime street aimed at women."
+    },
+    "TKS": {
+      "name": "Tokyo Station",
+      "icon": "🚉",
+      "blurb": "A red-brick station from 1914, restored to its original domes, where the shinkansen lines start. Its underground holds Ramen Street and Character Street."
+    },
+    "IPG": {
+      "name": "Imperial Palace East Gardens",
+      "icon": "🏯",
+      "blurb": "Gardens on the site of Edo Castle's innermost circle, with moats, stone walls and the base of the old keep."
+    },
+    "TSU": {
+      "name": "Tsukiji Outer Market",
+      "icon": "🍣",
+      "blurb": "The market streets that stayed behind when the wholesale fish market moved, full of sushi counters, tamagoyaki and knife shops."
+    },
+    "HAM": {
+      "name": "Hamarikyu Gardens",
+      "icon": "🍵",
+      "blurb": "A former shogun's duck-hunting garden with a seawater pond and a teahouse on an island, set against skyscrapers."
+    },
+    "KAB": {
+      "name": "Kabuki-za",
+      "icon": "🎭",
+      "blurb": "Tokyo's main kabuki theatre, where single-act tickets let visitors sample the stylised drama, costumes and makeup."
+    },
+    "ODA": {
+      "name": "Odaiba",
+      "icon": "🤖",
+      "blurb": "An artificial island in Tokyo Bay with shopping, a life-size Gundam statue, beaches and views of the Rainbow Bridge."
+    },
+    "MIR": {
+      "name": "Miraikan (science museum)",
+      "icon": "🌏",
+      "blurb": "Japan's National Museum of Emerging Science and Innovation, with robots and a giant glowing globe."
+    },
+    "TLP": {
+      "name": "teamLab Planets",
+      "icon": "💡",
+      "blurb": "An immersive digital art museum where visitors walk barefoot through water and rooms of light and mirrors."
+    },
+    "TOY": {
+      "name": "Toyosu tuna auction",
+      "icon": "🐟",
+      "blurb": "The wholesale fish market that replaced Tsukiji in 2018. Early risers watch the tuna auctions from a viewing gallery."
+    },
+    "ZOJ": {
+      "name": "Zōjō-ji",
+      "icon": "⛩️",
+      "blurb": "The family temple of the Tokugawa shoguns, with rows of small Jizō statues in red hats and Tokyo Tower rising behind."
+    },
+    "TTW": {
+      "name": "Tokyo Tower",
+      "icon": "🗼",
+      "blurb": "A red-and-white tower from 1958 inspired by the Eiffel Tower, a symbol of Japan's postwar rebirth."
+    },
+    "MAM": {
+      "name": "Mori Art Museum",
+      "icon": "🖼️",
+      "blurb": "A contemporary art museum near the top of Roppongi Hills' tower, with an open-air sky deck."
+    },
+    "NEZ": {
+      "name": "Nezu Museum",
+      "icon": "🎋",
+      "blurb": "A museum of pre-modern Asian art with a hidden garden of teahouses, stone lanterns and irises."
+    },
+    "EBI": {
+      "name": "Ebisu & Yebisu Garden Place",
+      "icon": "🍺",
+      "blurb": "A neighbourhood named after a beer brand, with Yebisu Garden Place and its beer museum on the old brewery site."
+    },
+    "NAK": {
+      "name": "Nakameguro canal",
+      "icon": "🌸",
+      "blurb": "A canal lined with cherry trees, cafés and boutiques, magical under lanterns in spring."
+    },
+    "SHC": {
+      "name": "Shibuya Crossing",
+      "icon": "🚦",
+      "blurb": "Said to be the busiest pedestrian crossing in the world, where crowds surge from every side each time the lights change. Hachikō, the loyal dog, has a statue here."
+    },
+    "SSK": {
+      "name": "Shibuya Sky",
+      "icon": "🏙️",
+      "blurb": "An open-air rooftop observation deck 229 metres above Shibuya Crossing."
+    },
+    "SHI": {
+      "name": "Shimokitazawa",
+      "icon": "🎸",
+      "blurb": "A bohemian neighbourhood of vintage clothing shops, small theatres, live music venues and cafés."
+    },
+    "HAR": {
+      "name": "Harajuku & Takeshita Street",
+      "icon": "🍭",
+      "blurb": "The centre of Tokyo's youth fashion, with Takeshita Street's crêpes, rainbow candy floss and quirky shops."
+    },
+    "MEI": {
+      "name": "Meiji Jingū",
+      "icon": "⛩️",
+      "blurb": "A Shinto shrine dedicated to Emperor Meiji, set in a forest of 100,000 trees in the middle of the city."
+    },
+    "YOY": {
+      "name": "Yoyogi Park",
+      "icon": "🌳",
+      "blurb": "A large park next to Meiji Jingū with buskers, dancers and picnickers, and the site of the 1964 Olympic village."
+    },
+    "SJS": {
+      "name": "Shinjuku Station",
+      "icon": "🚉",
+      "blurb": "The world's busiest railway station, used by over three million people a day, with hundreds of exits."
+    },
+    "GOL": {
+      "name": "Golden Gai",
+      "icon": "🍶",
+      "blurb": "Six narrow alleys of tiny bars, some with only a handful of seats, a survivor from postwar Tokyo."
+    },
+    "OMO": {
+      "name": "Omoide Yokochō",
+      "icon": "🍢",
+      "blurb": "Memory Lane: a smoky alley of yakitori stalls beside the Shinjuku tracks."
+    },
+    "SGY": {
+      "name": "Shinjuku Gyoen",
+      "icon": "🌸",
+      "blurb": "A huge garden mixing Japanese, English and French styles, one of the best places for cherry blossoms."
+    },
+    "GHI": {
+      "name": "Ghibli Museum",
+      "icon": "🐱",
+      "blurb": "Hayao Miyazaki's whimsical museum of Studio Ghibli animation, with a Catbus to climb on and short films shown only here."
+    },
+    "GTK": {
+      "name": "Gōtoku-ji (the beckoning-cat temple)",
+      "icon": "🐈",
+      "blurb": "A temple filled with thousands of white maneki-neko beckoning cats, said to be where the lucky cat legend began."
+    },
+    "PUR": {
+      "name": "Sanrio Puroland",
+      "icon": "🎀",
+      "blurb": "An indoor theme park of Hello Kitty and the other Sanrio characters."
+    },
+    "HND": {
+      "name": "Haneda Airport",
+      "icon": "✈️",
+      "blurb": "Tokyo's closer airport, by the bay, handling domestic flights and many international ones."
+    },
+    "NRT": {
+      "name": "Narita Airport",
+      "icon": "✈️",
+      "blurb": "Tokyo's main international airport, an hour east of the city in Chiba."
+    },
+    "TDL": {
+      "name": "Tokyo Disneyland",
+      "icon": "🏰",
+      "blurb": "The first Disney park outside the US, opened in 1983, with Cinderella Castle."
+    },
+    "TDS": {
+      "name": "Tokyo DisneySea",
+      "icon": "🌋",
+      "blurb": "A nautical Disney park found only in Japan, with themed ports and a smoking volcano."
+    },
+    "FUJ": {
+      "name": "Mount Fuji & Fuji Five Lakes",
+      "icon": "🗻",
+      "blurb": "Japan's highest and most sacred mountain, a near-perfect volcanic cone. The Fuji Five Lakes at its base give classic views."
+    },
+    "HAK": {
+      "name": "Hakone",
+      "icon": "♨️",
+      "blurb": "A hot-spring resort with a pirate ship cruise on Lake Ashi, a ropeway over steaming Ōwakudani and views of Fuji."
+    },
+    "IZU": {
+      "name": "Izu Peninsula",
+      "icon": "🏖️",
+      "blurb": "A peninsula of hot springs, beaches and rugged coastline south-west of Tokyo."
+    },
+    "NIK": {
+      "name": "Nikkō",
+      "icon": "⛩️",
+      "blurb": "The lavishly decorated shrine of Tokugawa Ieyasu, home of the three wise monkeys, set in mountain forests with waterfalls."
+    },
+    "KAR": {
+      "name": "Karuizawa",
+      "icon": "🌲",
+      "blurb": "A cool mountain resort town of forests, villas and outlet shopping, loved by Tokyo residents in summer."
+    },
+    "KUS": {
+      "name": "Kusatsu Onsen",
+      "icon": "♨️",
+      "blurb": "One of Japan's most famous hot-spring towns, whose centre is a steaming field of wooden channels called the yubatake."
+    },
+    "CHI": {
+      "name": "Chichibu",
+      "icon": "🏮",
+      "blurb": "A mountain town known for its night festival with lantern-lit floats, and pink moss fields in spring."
+    },
+    "MIT": {
+      "name": "Mount Mitake",
+      "icon": "🥾",
+      "blurb": "A sacred mountain with a shrine village, mossy forests and waterfalls, reached by cable car."
+    },
+    "BOS": {
+      "name": "Nokogiriyama (Bōsō Peninsula)",
+      "icon": "🗿",
+      "blurb": "A mountain with a giant Buddha carved into its rock and a viewing platform jutting out over a quarry, called the Peek into Hell."
+    },
+    "KYO": {
+      "name": "Shinkansen to Kyoto",
+      "icon": "🚅",
+      "blurb": "The bullet train reaches Kyoto in just over two hours, putting the old capital within reach of a day trip."
+    },
+    "YOK": {
+      "name": "Yokohama",
+      "icon": "⚓",
+      "blurb": "Japan's second city, with a big Chinatown, a waterfront Ferris wheel and the Cup Noodles Museum."
+    },
+    "KAM": {
+      "name": "Kamakura (Great Buddha)",
+      "icon": "🧘",
+      "blurb": "A seaside town and medieval capital, famous for its bronze Great Buddha sitting outdoors since a tsunami destroyed its hall."
+    },
+    "ENO": {
+      "name": "Enoshima",
+      "icon": "🏝️",
+      "blurb": "A small island linked by bridge to the shore, with shrines, caves, a lighthouse and views of Fuji."
+    },
+    "KWG": {
+      "name": "Kawagoe (\"Little Edo\")",
+      "icon": "🏚️",
+      "blurb": "A town of black-plastered Edo-period warehouses, a bell tower and a candy alley."
+    },
+    "TAK": {
+      "name": "Mount Takao",
+      "icon": "🥾",
+      "blurb": "A popular hiking mountain an hour from Shinjuku, with a temple, cable car and views to Fuji."
+    },
+    "$YL": {
+      "name": "Yamanote Line loop",
+      "icon": "🚃",
+      "blurb": "Tokyo's green loop line circles central Tokyo, linking Shinjuku, Shibuya, Tokyo Station, Ueno and Ikebukuro."
+    },
+    "$SR": {
+      "name": "Sumida river water bus",
+      "icon": "🛥️",
+      "blurb": "Water buses run along the Sumida River between Asakusa, Hamarikyu and Odaiba, some in futuristic boats designed by a manga artist."
+    }
+  }
+}

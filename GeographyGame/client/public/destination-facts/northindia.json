@@ -1,0 +1,266 @@
+{
+  "deck": "northindia",
+  "title": "North India",
+  "tiles": {
+    "RED": {
+      "name": "Red Fort",
+      "icon": "🏰",
+      "blurb": "The Mughal emperors' red sandstone palace-fortress, built by Shah Jahan. The Prime Minister raises the flag here every Independence Day."
+    },
+    "JAM": {
+      "name": "Jama Masjid",
+      "icon": "🕌",
+      "blurb": "One of India's largest mosques, built by Shah Jahan, whose courtyard holds 25,000 worshippers."
+    },
+    "CHC": {
+      "name": "Chandni Chowk food walk",
+      "icon": "🍛",
+      "blurb": "Old Delhi's chaotic main bazaar, a food walk of parathas, jalebis and chaat down narrow lanes."
+    },
+    "IND": {
+      "name": "India Gate & Kartavya Path",
+      "icon": "🏛️",
+      "blurb": "A war memorial arch at the end of the ceremonial avenue Kartavya Path, which leads to the President's palace."
+    },
+    "GUR": {
+      "name": "Gurudwara Bangla Sahib",
+      "icon": "🛕",
+      "blurb": "Delhi's main Sikh temple, with a golden dome and a sacred pool. Its kitchen serves free meals to thousands each day."
+    },
+    "LOT": {
+      "name": "Lotus Temple",
+      "icon": "🪷",
+      "blurb": "A Bahá'í house of worship shaped like a lotus flower, with 27 marble petals, open to all faiths."
+    },
+    "HUM": {
+      "name": "Humayun's Tomb",
+      "icon": "🕌",
+      "blurb": "The garden tomb of the Mughal emperor Humayun, built in the 16th century. It inspired the Taj Mahal."
+    },
+    "NIZ": {
+      "name": "Nizamuddin Dargah qawwali",
+      "icon": "🎶",
+      "blurb": "The shrine of a Sufi saint where qawwali singers perform devotional music on Thursday evenings."
+    },
+    "AKS": {
+      "name": "Akshardham",
+      "icon": "🛕",
+      "blurb": "A huge Hindu temple complex of carved pink stone and marble, opened in 2005, with a musical fountain show."
+    },
+    "DEL": {
+      "name": "Indira Gandhi International Airport",
+      "icon": "✈️",
+      "blurb": "India's busiest airport, named after the former Prime Minister Indira Gandhi."
+    },
+    "QUT": {
+      "name": "Qutub Minar",
+      "icon": "🗼",
+      "blurb": "A 73-metre minaret begun in 1199, the tallest brick minaret in the world, beside an iron pillar that has not rusted in 1,600 years."
+    },
+    "TAJ": {
+      "name": "Taj Mahal at sunrise",
+      "icon": "🕌",
+      "blurb": "Shah Jahan's white marble mausoleum for his wife Mumtaz Mahal, glowing pink and gold at sunrise. It is one of the New Seven Wonders of the World."
+    },
+    "AGF": {
+      "name": "Agra Fort",
+      "icon": "🏰",
+      "blurb": "The red sandstone fortress of the Mughals, where Shah Jahan spent his last years imprisoned, gazing at the Taj Mahal."
+    },
+    "MEH": {
+      "name": "Mehtab Bagh at sunset",
+      "icon": "🌇",
+      "blurb": "A garden across the river from the Taj Mahal, the best place to watch it at sunset."
+    },
+    "ITI": {
+      "name": "Itmad-ud-Daulah (\"Baby Taj\")",
+      "icon": "🕌",
+      "blurb": "A marble tomb inlaid with semi-precious stones, considered a draft of the Taj Mahal."
+    },
+    "FAT": {
+      "name": "Fatehpur Sikri",
+      "icon": "🏯",
+      "blurb": "Akbar's abandoned capital of red sandstone palaces and a great mosque, a UNESCO site."
+    },
+    "KEO": {
+      "name": "Keoladeo bird sanctuary",
+      "icon": "🦢",
+      "blurb": "Wetlands once a maharaja's duck-hunting reserve, now a sanctuary for hundreds of bird species, including Siberian visitors."
+    },
+    "ABH": {
+      "name": "Chand Baori stepwell (Abhaneri)",
+      "icon": "🪜",
+      "blurb": "A stepwell with 3,500 steps zigzagging down 13 storeys, one of the deepest in India."
+    },
+    "HAW": {
+      "name": "Hawa Mahal",
+      "icon": "🪟",
+      "blurb": "The Palace of the Winds, a pink sandstone façade with 953 windows, built so royal women could watch street life unseen."
+    },
+    "CIT": {
+      "name": "City Palace (Jaipur)",
+      "icon": "🏰",
+      "blurb": "The palace of Jaipur's royal family, who still live in part of it, with peacock gates and textile museums."
+    },
+    "JAN": {
+      "name": "Jantar Mantar",
+      "icon": "☀️",
+      "blurb": "An 18th-century observatory of giant stone instruments, including a sundial 27 metres tall, a UNESCO site."
+    },
+    "JBZ": {
+      "name": "Johari & Bapu Bazaars",
+      "icon": "💍",
+      "blurb": "Jaipur's colourful bazaars of jewellery, textiles, shoes and block prints."
+    },
+    "AMB": {
+      "name": "Amber Fort",
+      "icon": "🏰",
+      "blurb": "A hilltop palace-fortress of honey-coloured stone above a lake, with a mirrored hall that sparkles in candlelight."
+    },
+    "NAH": {
+      "name": "Nahargarh Fort at sunset",
+      "icon": "🌇",
+      "blurb": "A fort on a ridge above Jaipur, a popular viewpoint at sunset."
+    },
+    "RAN": {
+      "name": "Ranthambore tiger safari",
+      "icon": "🐅",
+      "blurb": "A former royal hunting ground and one of the best places to see wild tigers, with a ruined fort in the jungle."
+    },
+    "PUS": {
+      "name": "Pushkar & its holy lake",
+      "icon": "🐫",
+      "blurb": "A holy town around a sacred lake with 52 bathing ghats, home to a rare Brahma temple and a famous camel fair."
+    },
+    "AJM": {
+      "name": "Ajmer Sharif Dargah",
+      "icon": "🕌",
+      "blurb": "The shrine of the Sufi saint Moinuddin Chishti, one of the most visited holy places in India."
+    },
+    "MGF": {
+      "name": "Mehrangarh Fort",
+      "icon": "🏰",
+      "blurb": "One of India's largest forts, rising from a cliff above Jodhpur, with palace rooms and a museum."
+    },
+    "BLU": {
+      "name": "Blue City walk",
+      "icon": "🔵",
+      "blurb": "A walk through Jodhpur's old town of blue-painted houses below the fort."
+    },
+    "UMA": {
+      "name": "Umaid Bhawan Palace",
+      "icon": "🏛️",
+      "blurb": "An Art Deco palace finished in 1943, part royal residence, part hotel, part museum."
+    },
+    "MAN": {
+      "name": "Mandore Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens with the red sandstone memorials of Jodhpur's rulers, in the former capital of Marwar."
+    },
+    "JSF": {
+      "name": "Jaisalmer Fort",
+      "icon": "🏰",
+      "blurb": "A golden sandstone fort rising from the Thar Desert, one of the few in the world where people still live."
+    },
+    "PAT": {
+      "name": "Patwon ki Haveli",
+      "icon": "🏛️",
+      "blurb": "A cluster of five merchant houses with intricately carved sandstone balconies."
+    },
+    "SAM": {
+      "name": "Sam sand dunes camel safari",
+      "icon": "🐪",
+      "blurb": "Sand dunes in the Thar Desert, crossed by camel at sunset."
+    },
+    "UCP": {
+      "name": "City Palace (Udaipur)",
+      "icon": "🏰",
+      "blurb": "A vast palace complex on the shore of Lake Pichola, the largest in Rajasthan."
+    },
+    "PIC": {
+      "name": "Lake Pichola boat ride",
+      "icon": "🛶",
+      "blurb": "A boat ride on the lake past the Lake Palace, which seems to float on the water, and Jag Mandir island."
+    },
+    "JAG": {
+      "name": "Jagdish Temple",
+      "icon": "🛕",
+      "blurb": "A 17th-century Hindu temple to Vishnu, covered in carvings, in the heart of Udaipur."
+    },
+    "SAJ": {
+      "name": "Monsoon Palace (Sajjangarh)",
+      "icon": "🌇",
+      "blurb": "A hilltop palace built to watch the monsoon clouds, with views of Udaipur at sunset."
+    },
+    "KUM": {
+      "name": "Kumbhalgarh Fort",
+      "icon": "🧱",
+      "blurb": "A fort whose wall runs 36 kilometres over the Aravalli hills, one of the longest in the world."
+    },
+    "RNK": {
+      "name": "Ranakpur Jain temple",
+      "icon": "🛕",
+      "blurb": "A white marble Jain temple with 1,444 carved pillars, no two alike."
+    },
+    "CHI": {
+      "name": "Chittorgarh Fort",
+      "icon": "🏰",
+      "blurb": "India's largest fort, scene of legendary sieges and Rajput sacrifice."
+    },
+    "ABU": {
+      "name": "Mount Abu & Dilwara temples",
+      "icon": "🛕",
+      "blurb": "Rajasthan's only hill station, with the Dilwara Jain temples of exquisitely carved marble."
+    },
+    "BUN": {
+      "name": "Bundi stepwells & palace",
+      "icon": "🪜",
+      "blurb": "A small town of stepwells and a palace with murals, below a hilltop fort."
+    },
+    "VNS": {
+      "name": "Varanasi ghats & Ganga aarti",
+      "icon": "🪔",
+      "blurb": "One of the world's oldest living cities, on the Ganges, where pilgrims bathe and priests perform a fire ceremony every evening."
+    },
+    "SAR": {
+      "name": "Sarnath",
+      "icon": "☸️",
+      "blurb": "The deer park where the Buddha gave his first sermon, with a great stupa and the Lion Capital of Ashoka, India's national emblem."
+    },
+    "KHA": {
+      "name": "Khajuraho temples",
+      "icon": "🛕",
+      "blurb": "Hindu and Jain temples of the 10th and 11th centuries, covered in carvings, some famously erotic."
+    },
+    "RIS": {
+      "name": "Rishikesh",
+      "icon": "🧘",
+      "blurb": "The yoga capital of the world, on the Ganges at the foot of the Himalayas, where the Beatles studied meditation in 1968."
+    },
+    "HAR": {
+      "name": "Haridwar Ganga aarti",
+      "icon": "🪔",
+      "blurb": "A holy city where the Ganges leaves the mountains. Every evening, thousands float lamps on the river at Har Ki Pauri."
+    },
+    "GOL": {
+      "name": "Golden Temple (Amritsar)",
+      "icon": "🛕",
+      "blurb": "The holiest Sikh shrine, covered in gold leaf and surrounded by a sacred pool. Its community kitchen feeds up to 100,000 people a day."
+    },
+    "WAG": {
+      "name": "Wagah border ceremony",
+      "icon": "🪖",
+      "blurb": "A border crossing with Pakistan where guards from both sides perform a dramatic flag-lowering ceremony every evening."
+    },
+    "$GE": {
+      "name": "Gatimaan Express (Delhi–Agra)",
+      "icon": "🚆",
+      "blurb": "One of India's fastest trains, linking Delhi and Agra in under two hours."
+    },
+    "$SL": {
+      "name": "Overnight sleeper train",
+      "icon": "🛏️",
+      "blurb": "An overnight train across India, sleeping in berths while chai sellers walk the corridors."
+    }
+  }
+}

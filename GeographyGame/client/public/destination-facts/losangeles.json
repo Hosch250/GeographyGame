@@ -1,0 +1,316 @@
+{
+  "deck": "losangeles",
+  "title": "Los Angeles",
+  "tiles": {
+    "OLV": {
+      "name": "Olvera Street (El Pueblo)",
+      "icon": "🌮",
+      "blurb": "A colourful Mexican-style marketplace street in El Pueblo, the historic heart of LA, near where the city was founded in 1781. Avila Adobe here is the city's oldest house."
+    },
+    "LTK": {
+      "name": "Little Tokyo",
+      "icon": "🏮",
+      "blurb": "One of only three official Japantowns in the US, with ramen shops, mochi bakeries and the Japanese American National Museum."
+    },
+    "ART": {
+      "name": "Arts District",
+      "icon": "🎨",
+      "blurb": "Former warehouses on the east edge of Downtown turned into murals, galleries, breweries and restaurants."
+    },
+    "GCM": {
+      "name": "Grand Central Market",
+      "icon": "🥪",
+      "blurb": "Downtown's food hall since 1917, packed with stalls selling tacos, egg sandwiches, pupusas and more. The Angels Flight funicular climbs from across the street."
+    },
+    "WDC": {
+      "name": "Walt Disney Concert Hall",
+      "icon": "🎼",
+      "blurb": "Frank Gehry's stainless-steel concert hall, home of the LA Philharmonic. Its curving sails are a symbol of Downtown."
+    },
+    "BRD": {
+      "name": "The Broad",
+      "icon": "🖼️",
+      "blurb": "A free contemporary art museum in a honeycomb-clad building, with works by Warhol, Koons and Kusama's Infinity Mirror Room."
+    },
+    "LBS": {
+      "name": "The Last Bookstore",
+      "icon": "📚",
+      "blurb": "California's largest new and used bookstore, in an old bank, famed for its tunnel of books."
+    },
+    "CRY": {
+      "name": "Crypto.com Arena",
+      "icon": "🏀",
+      "blurb": "The Downtown arena where the Lakers, Clippers, Kings and Sparks play, and a regular host of the Grammys."
+    },
+    "DOD": {
+      "name": "Dodger Stadium",
+      "icon": "⚾",
+      "blurb": "Home of the Dodgers since 1962 and the oldest ballpark in Major League Baseball west of the Mississippi, set in Chavez Ravine."
+    },
+    "ECH": {
+      "name": "Echo Park Lake",
+      "icon": "🪷",
+      "blurb": "A lake in the hills with swan boats, a lotus bed and a view of the Downtown skyline."
+    },
+    "SIL": {
+      "name": "Silver Lake",
+      "icon": "☕",
+      "blurb": "A hip neighbourhood around a reservoir, with cafés, vintage shops and staircases climbing the hills."
+    },
+    "CSC": {
+      "name": "California Science Center (Space Shuttle Endeavour)",
+      "icon": "🚀",
+      "blurb": "A free science museum in Exposition Park whose star is the Space Shuttle Endeavour, which flew 25 missions to space."
+    },
+    "NHM": {
+      "name": "Natural History Museum",
+      "icon": "🦖",
+      "blurb": "The largest natural history museum in the western US, with a dinosaur hall and a T. rex growth series."
+    },
+    "WAT": {
+      "name": "Watts Towers",
+      "icon": "🗼",
+      "blurb": "Seventeen spires built by Simon Rodia over 33 years from steel and mortar decorated with broken tile, glass and shells."
+    },
+    "KTN": {
+      "name": "Koreatown",
+      "icon": "🍖",
+      "blurb": "A dense, 24-hour neighbourhood of Korean barbecue, karaoke, spas and late-night bars."
+    },
+    "LAC": {
+      "name": "LACMA",
+      "icon": "💡",
+      "blurb": "The largest art museum in the western US. Chris Burden's Urban Light, made of 202 old streetlamps, stands at its entrance."
+    },
+    "LBT": {
+      "name": "La Brea Tar Pits",
+      "icon": "🦣",
+      "blurb": "Pools of natural asphalt in Hancock Park that trapped Ice Age animals. Fossils of mammoths, sabre-toothed cats and dire wolves are still dug up here."
+    },
+    "ACM": {
+      "name": "Academy Museum of Motion Pictures",
+      "icon": "🎬",
+      "blurb": "A museum of film history opened in 2021, with the ruby slippers and a glass-domed theatre called the Sphere."
+    },
+    "PET": {
+      "name": "Petersen Automotive Museum",
+      "icon": "🏎️",
+      "blurb": "A car museum wrapped in a ribbon of red and steel, with a vault of rare vehicles."
+    },
+    "MEL": {
+      "name": "Melrose Avenue",
+      "icon": "👟",
+      "blurb": "A street of quirky boutiques, sneaker stores, vintage shops and murals."
+    },
+    "HWF": {
+      "name": "Hollywood Walk of Fame & TCL Chinese Theatre",
+      "icon": "⭐",
+      "blurb": "More than 2,700 stars set in the pavement honour entertainers. At the Chinese Theatre, stars have left handprints in concrete since 1927."
+    },
+    "RUN": {
+      "name": "Runyon Canyon",
+      "icon": "🥾",
+      "blurb": "A steep canyon hike just above Hollywood, popular with joggers and dog walkers, with views to the ocean."
+    },
+    "HBL": {
+      "name": "Hollywood Bowl",
+      "icon": "🎶",
+      "blurb": "An outdoor amphitheatre in the hills, known for its band shell, summer concerts and picnics under the stars."
+    },
+    "GPH": {
+      "name": "Griffith Park & Hollywood Sign hike",
+      "icon": "🪧",
+      "blurb": "One of the largest urban parks in North America, with trails up Mount Lee to the famous Hollywood Sign."
+    },
+    "GOB": {
+      "name": "Griffith Observatory",
+      "icon": "🔭",
+      "blurb": "An Art Deco observatory on Mount Hollywood, free to visit, with telescopes, a planetarium and views of the city and the sign."
+    },
+    "BUR": {
+      "name": "Hollywood Burbank Airport",
+      "icon": "✈️",
+      "blurb": "A small airport in the San Fernando Valley close to Hollywood and the studios, often quicker than LAX."
+    },
+    "WBS": {
+      "name": "Warner Bros. Studio Tour",
+      "icon": "🎥",
+      "blurb": "A working studio lot in Burbank where tours visit the sets of Friends, Gilmore Girls and the Batmobiles."
+    },
+    "UNI": {
+      "name": "Universal Studios Hollywood",
+      "icon": "🎢",
+      "blurb": "A film studio and theme park with the Studio Tour backlot ride, the Wizarding World of Harry Potter and Super Nintendo World."
+    },
+    "GET": {
+      "name": "Getty Center",
+      "icon": "🏛️",
+      "blurb": "Richard Meier's hilltop museum of travertine and gardens, with European paintings including Van Gogh's Irises. Entry is free."
+    },
+    "ROD": {
+      "name": "Rodeo Drive",
+      "icon": "💎",
+      "blurb": "Three blocks of luxury boutiques in Beverly Hills, made famous by the film Pretty Woman."
+    },
+    "SMP": {
+      "name": "Santa Monica Pier",
+      "icon": "🎡",
+      "blurb": "A century-old amusement pier with a solar-powered Ferris wheel. It marks the end of Route 66."
+    },
+    "VEN": {
+      "name": "Venice Beach & Canals",
+      "icon": "🛹",
+      "blurb": "A boardwalk of street performers, skateboarders and Muscle Beach. Nearby canals with arched footbridges recall the original Italian-style plan."
+    },
+    "GVI": {
+      "name": "Getty Villa",
+      "icon": "🏺",
+      "blurb": "A recreation of a Roman country house above the Pacific, displaying Greek, Roman and Etruscan antiquities."
+    },
+    "SMM": {
+      "name": "Santa Monica Mountains",
+      "icon": "⛰️",
+      "blurb": "A mountain range between the city and the sea, with trails, canyons and the old sets of M*A*S*H in Malibu Creek."
+    },
+    "MAB": {
+      "name": "Malibu (El Matador Beach)",
+      "icon": "🏖️",
+      "blurb": "Twenty-one miles of Pacific coast home to surfers and celebrities. El Matador Beach is a cove of sea stacks and arches."
+    },
+    "LAX": {
+      "name": "LAX",
+      "icon": "✈️",
+      "blurb": "One of the busiest airports in the world. Its space-age Theme Building looks like a flying saucer."
+    },
+    "MBH": {
+      "name": "Manhattan Beach",
+      "icon": "🏐",
+      "blurb": "A beach town with a long pier, surfing and beach volleyball, home of the Manhattan Beach Open, the sport's most storied tournament."
+    },
+    "SOF": {
+      "name": "SoFi Stadium",
+      "icon": "🏈",
+      "blurb": "The most expensive stadium ever built, home of the Rams and Chargers. It hosted Super Bowl LVI and is set to share the 2028 Olympic opening ceremony with the Coliseum."
+    },
+    "POL": {
+      "name": "Port of Los Angeles (San Pedro)",
+      "icon": "🚢",
+      "blurb": "The busiest container port in the US. San Pedro's waterfront has the battleship USS Iowa museum."
+    },
+    "LGB": {
+      "name": "Long Beach (Queen Mary & Aquarium of the Pacific)",
+      "icon": "🛳️",
+      "blurb": "Long Beach is home to the Queen Mary, a 1930s ocean liner now a hotel, and the Aquarium of the Pacific."
+    },
+    "CAT": {
+      "name": "Catalina Island",
+      "icon": "🏝️",
+      "blurb": "An island an hour offshore, with the harbour town of Avalon, its round Casino, golf carts and wild bison."
+    },
+    "HUN": {
+      "name": "The Huntington Library & Gardens",
+      "icon": "🌵",
+      "blurb": "A library, art collection and botanical gardens in San Marino, with Gainsborough's Blue Boy and desert, Japanese and Chinese gardens."
+    },
+    "NSM": {
+      "name": "Norton Simon Museum",
+      "icon": "🖼️",
+      "blurb": "A Pasadena museum with Degas ballerinas, Van Goghs and a sculpture garden."
+    },
+    "ROS": {
+      "name": "Rose Bowl",
+      "icon": "🌹",
+      "blurb": "A historic stadium that hosts the Rose Bowl game each New Year's Day. A huge flea market fills it every month."
+    },
+    "MWO": {
+      "name": "Mount Wilson Observatory",
+      "icon": "🔭",
+      "blurb": "A mountaintop observatory where Edwin Hubble showed the universe is expanding, using the 100-inch Hooker telescope."
+    },
+    "DIS": {
+      "name": "Disneyland (Anaheim)",
+      "icon": "🏰",
+      "blurb": "Walt Disney's original theme park, opened in 1955, with Sleeping Beauty Castle and Disney California Adventure next door."
+    },
+    "KNB": {
+      "name": "Knott's Berry Farm",
+      "icon": "🎢",
+      "blurb": "A theme park that began as a berry stand where Cordelia Knott's fried chicken dinners drew crowds. The boysenberry was popularised here."
+    },
+    "HTB": {
+      "name": "Huntington Beach",
+      "icon": "🏄",
+      "blurb": "Surf City USA, with a long pier, a surfing museum and wide sandy beaches."
+    },
+    "LAG": {
+      "name": "Laguna Beach",
+      "icon": "🎨",
+      "blurb": "An artists' colony with coves, tide pools and galleries, ringed by hills."
+    },
+    "SDG": {
+      "name": "San Diego",
+      "icon": "🌴",
+      "blurb": "California's second city, near the Mexican border, with Balboa Park, the San Diego Zoo, the Gaslamp Quarter and beaches."
+    },
+    "TEM": {
+      "name": "Temecula wine country",
+      "icon": "🍇",
+      "blurb": "Southern California's wine country, with rolling vineyards, tasting rooms and hot-air balloon rides."
+    },
+    "SFM": {
+      "name": "Six Flags Magic Mountain",
+      "icon": "🎢",
+      "blurb": "A theme park known as the thrill capital of the world, with more roller coasters than almost anywhere."
+    },
+    "AVP": {
+      "name": "Antelope Valley poppy reserve",
+      "icon": "🌼",
+      "blurb": "A state reserve in the Mojave Desert where California poppies cover the hills in orange in spring."
+    },
+    "PSP": {
+      "name": "Palm Springs",
+      "icon": "🌴",
+      "blurb": "A desert resort of mid-century modern homes, pools and golf courses, with an aerial tramway to Mount San Jacinto."
+    },
+    "JTN": {
+      "name": "Joshua Tree National Park",
+      "icon": "🌵",
+      "blurb": "A desert park where the Mojave and Colorado deserts meet, with spiky Joshua trees, boulder piles and dark skies."
+    },
+    "BBL": {
+      "name": "Big Bear Lake",
+      "icon": "🏔️",
+      "blurb": "A mountain lake town in the San Bernardino Mountains for skiing in winter and boating and hiking in summer."
+    },
+    "SBA": {
+      "name": "Santa Barbara",
+      "icon": "⛪",
+      "blurb": "The American Riviera: a Spanish Colonial Revival town between mountains and sea, with Mission Santa Barbara."
+    },
+    "SOL": {
+      "name": "Solvang",
+      "icon": "🏘️",
+      "blurb": "A Danish-style village founded in 1911, with windmills, half-timbered houses and æbleskiver pastries."
+    },
+    "OJA": {
+      "name": "Ojai",
+      "icon": "🌅",
+      "blurb": "An arty valley town known for the pink moment, when the mountains glow at sunset."
+    },
+    "CHI": {
+      "name": "Channel Islands National Park",
+      "icon": "🦊",
+      "blurb": "Five wild islands off the coast with sea caves, kelp forests and the island fox, found nowhere else."
+    },
+    "$US": {
+      "name": "Union Station",
+      "icon": "🚉",
+      "blurb": "LA's grand 1939 train station, blending Mission Revival and Art Deco. It is the hub for Metro, Metrolink and Amtrak."
+    },
+    "$PC": {
+      "name": "Pacific Coast Highway drive",
+      "icon": "🚗",
+      "blurb": "California's Highway 1 hugs the coast through Malibu and beyond, one of the world's classic drives."
+    }
+  }
+}

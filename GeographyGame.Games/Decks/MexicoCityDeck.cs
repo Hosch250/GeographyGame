@@ -25,77 +25,77 @@ public static class MexicoCityDeck
 
     private static readonly Tile[] tiles = [
         // centro
-        new("Zócalo", "ZOC", 3, ["$MB", "AZU", "CAT", "PNA", "POP", "PUE", "TEO", "TMA"]),
-        new("Metropolitan Cathedral", "CAT", 2, ["LAT", "PNA", "TMA", "ZOC"]),
-        new("Templo Mayor", "TMA", 2, ["CAT", "PNA", "ZOC"]),
-        new("National Palace (Diego Rivera murals)", "PNA", 2, ["CAT", "TMA", "ZOC"]),
+        new("Zócalo", "ZOC", 3, ["$MB", "AZU", "CAT", "PNA", "POP", "PUE", "TEO", "TMA"], "🇲🇽"),
+        new("Metropolitan Cathedral", "CAT", 2, ["LAT", "PNA", "TMA", "ZOC"], "⛪"),
+        new("Templo Mayor", "TMA", 2, ["CAT", "PNA", "ZOC"], "🛕"),
+        new("National Palace (Diego Rivera murals)", "PNA", 2, ["CAT", "TMA", "ZOC"], "🖼️"),
         // alameda
-        new("Palacio de Bellas Artes", "BEL", 3, ["ALA", "AZU", "GAR", "LAT"]),
-        new("Alameda Central", "ALA", 3, ["$MB", "ANG", "AZU", "BEL", "GAR", "LAT", "LUC"]),
-        new("Torre Latinoamericana", "LAT", 2, ["ALA", "AZU", "BEL", "CAT"]),
-        new("Casa de los Azulejos", "AZU", 3, ["ALA", "BEL", "LAT", "ZOC"]),
+        new("Palacio de Bellas Artes", "BEL", 3, ["ALA", "AZU", "GAR", "LAT"], "🎭"),
+        new("Alameda Central", "ALA", 3, ["$MB", "ANG", "AZU", "BEL", "GAR", "LAT", "LUC"], "🌳"),
+        new("Torre Latinoamericana", "LAT", 2, ["ALA", "AZU", "BEL", "CAT"], "🏙️"),
+        new("Casa de los Azulejos", "AZU", 3, ["ALA", "BEL", "LAT", "ZOC"], "🏠"),
         // garibaldi
-        new("Plaza Garibaldi mariachis", "GAR", 2, ["ALA", "BEL"]),
+        new("Plaza Garibaldi mariachis", "GAR", 2, ["ALA", "BEL"], "🎺"),
         // lucha
-        new("Lucha libre at Arena México", "LUC", 2, ["ALA", "ROM"]),
+        new("Lucha libre at Arena México", "LUC", 2, ["ALA", "ROM"], "🤼"),
         // reforma
-        new("Angel of Independence & Paseo de la Reforma", "ANG", 3, ["$MB", "ALA", "CAS", "MAR", "ROM"]),
+        new("Angel of Independence & Paseo de la Reforma", "ANG", 3, ["$MB", "ALA", "CAS", "MAR", "ROM"], "👼"),
         // chapultepec
-        new("National Museum of Anthropology", "ANT", 3, ["CAS", "JUM", "SOU", "TAM", "TEO"]),
-        new("Chapultepec Castle", "CAS", 3, ["ANG", "ANT", "CON", "TAM", "TOL", "VAL"]),
-        new("Museo Tamayo", "TAM", 2, ["ANT", "CAS"]),
+        new("National Museum of Anthropology", "ANT", 3, ["CAS", "JUM", "SOU", "TAM", "TEO"], "🗿"),
+        new("Chapultepec Castle", "CAS", 3, ["ANG", "ANT", "CON", "TAM", "TOL", "VAL"], "🏰"),
+        new("Museo Tamayo", "TAM", 2, ["ANT", "CAS"], "🎨"),
         // polanco
-        new("Museo Soumaya", "SOU", 2, ["ANT", "JUM"]),
-        new("Museo Jumex", "JUM", 2, ["ANT", "SOU"]),
+        new("Museo Soumaya", "SOU", 2, ["ANT", "JUM"], "🪩"),
+        new("Museo Jumex", "JUM", 2, ["ANT", "SOU"], "🖼️"),
         // condesaRoma
-        new("Condesa", "CON", 2, ["CAS", "ROM"]),
-        new("Roma Norte", "ROM", 2, ["$MB", "ANG", "CON", "LUC"]),
+        new("Condesa", "CON", 2, ["CAS", "ROM"], "🐕"),
+        new("Roma Norte", "ROM", 2, ["$MB", "ANG", "CON", "LUC"], "☕"),
         // coyoacan
-        new("Frida Kahlo Museum (Casa Azul)", "FRI", 2, ["COY", "TRO"]),
-        new("Coyoacán market & plaza", "COY", 3, ["$BS", "AZT", "CUE", "FRI", "SAN", "TAX", "TEP", "TRO", "UNA", "XOC"]),
-        new("Leon Trotsky House", "TRO", 2, ["COY", "FRI"]),
+        new("Frida Kahlo Museum (Casa Azul)", "FRI", 2, ["COY", "TRO"], "💙"),
+        new("Coyoacán market & plaza", "COY", 3, ["$BS", "AZT", "CUE", "FRI", "SAN", "TAX", "TEP", "TRO", "UNA", "XOC"], "🌮"),
+        new("Leon Trotsky House", "TRO", 2, ["COY", "FRI"], "🏠"),
         // sanAngel
-        new("San Ángel Saturday bazaar", "SAN", 2, ["COY", "RDS", "TOL", "UNA"]),
-        new("Diego Rivera & Frida Kahlo Studio Museum", "RDS", 2, ["SAN"]),
+        new("San Ángel Saturday bazaar", "SAN", 2, ["COY", "RDS", "TOL", "UNA"], "🎨"),
+        new("Diego Rivera & Frida Kahlo Studio Museum", "RDS", 2, ["SAN"], "🏠"),
         // unam
-        new("UNAM campus & Central Library murals", "UNA", 2, ["COY", "SAN"]),
+        new("UNAM campus & Central Library murals", "UNA", 2, ["COY", "SAN"], "📚"),
         // azteca
-        new("Estadio Azteca", "AZT", 2, ["COY", "XOC"]),
+        new("Estadio Azteca", "AZT", 2, ["COY", "XOC"], "⚽"),
         // xochimilco
-        new("Xochimilco trajineras", "XOC", 2, ["AZT", "COY", "DOL", "POP"]),
-        new("Island of the Dolls", "DOL", 2, ["XOC"]),
+        new("Xochimilco trajineras", "XOC", 2, ["AZT", "COY", "DOL", "POP"], "🛶"),
+        new("Island of the Dolls", "DOL", 2, ["XOC"], "🪆"),
         // guadalupe
-        new("Basilica of Our Lady of Guadalupe", "GUA", 3, ["$BN", "$MB", "GRA", "PRI", "SMA", "TEO"]),
+        new("Basilica of Our Lady of Guadalupe", "GUA", 3, ["$BN", "$MB", "GRA", "PRI", "SMA", "TEO"], "⛪"),
         // airport
-        new("Mexico City International Airport", "MEX", 2, ["$MB", "PUE"]),
+        new("Mexico City International Airport", "MEX", 2, ["$MB", "PUE"], "✈️"),
         // teotihuacan
-        new("Teotihuacán", "TEO", 2, ["$BN", "ANT", "BAL", "GUA", "ZOC"]),
-        new("Hot-air balloon over Teotihuacán", "BAL", 2, ["TEO"]),
+        new("Teotihuacán", "TEO", 2, ["$BN", "ANT", "BAL", "GUA", "ZOC"], "🔺"),
+        new("Hot-air balloon over Teotihuacán", "BAL", 2, ["TEO"], "🎈"),
         // puebla
-        new("Puebla", "PUE", 2, ["CHO", "MEX", "POP", "ZOC"]),
-        new("Cholula pyramid", "CHO", 2, ["PUE"]),
+        new("Puebla", "PUE", 2, ["CHO", "MEX", "POP", "ZOC"], "🌶️"),
+        new("Cholula pyramid", "CHO", 2, ["PUE"], "⛪"),
         // izta
-        new("Izta-Popo National Park", "POP", 2, ["PUE", "XOC", "ZOC"]),
+        new("Izta-Popo National Park", "POP", 2, ["PUE", "XOC", "ZOC"], "🌋"),
         // morelos
-        new("Cuernavaca", "CUE", 2, ["$BS", "COY", "TAX", "TEP"]),
-        new("Tepoztlán", "TEP", 2, ["$BS", "COY", "CUE"]),
+        new("Cuernavaca", "CUE", 2, ["$BS", "COY", "TAX", "TEP"], "🌸"),
+        new("Tepoztlán", "TEP", 2, ["$BS", "COY", "CUE"], "⛰️"),
         // taxco
-        new("Taxco silver town", "TAX", 2, ["$BS", "COY", "CUE"]),
+        new("Taxco silver town", "TAX", 2, ["$BS", "COY", "CUE"], "💍"),
         // toluca
-        new("Nevado de Toluca crater lakes", "TOL", 2, ["CAS", "SAN", "VAL"]),
+        new("Nevado de Toluca crater lakes", "TOL", 2, ["CAS", "SAN", "VAL"], "🌋"),
         // valle
-        new("Valle de Bravo", "VAL", 2, ["CAS", "MAR", "TOL"]),
+        new("Valle de Bravo", "VAL", 2, ["CAS", "MAR", "TOL"], "🪂"),
         // monarchs
-        new("Monarch butterfly sanctuary (El Rosario)", "MAR", 2, ["ANG", "VAL"]),
+        new("Monarch butterfly sanctuary (El Rosario)", "MAR", 2, ["ANG", "VAL"], "🦋"),
         // hidalgo
-        new("Las Grutas de Tolantongo", "GRA", 2, ["$BN", "GUA", "PRI"]),
-        new("Prismas Basálticos & Huasca de Ocampo", "PRI", 2, ["$BN", "GRA", "GUA"]),
+        new("Las Grutas de Tolantongo", "GRA", 2, ["$BN", "GUA", "PRI"], "♨️"),
+        new("Prismas Basálticos & Huasca de Ocampo", "PRI", 2, ["$BN", "GRA", "GUA"], "💦"),
         // sanMiguel
-        new("San Miguel de Allende", "SMA", 2, ["$BN", "GUA"]),
+        new("San Miguel de Allende", "SMA", 2, ["$BN", "GUA"], "⛪"),
         // transport
-        new("Metrobús", "$MB", 3, ["ALA", "ANG", "GUA", "MEX", "ROM", "ZOC"]),
-        new("Buses from Terminal Norte", "$BN", 3, ["GRA", "GUA", "PRI", "SMA", "TEO"]),
-        new("Buses from Taxqueña", "$BS", 3, ["COY", "CUE", "TAX", "TEP"])
+        new("Metrobús", "$MB", 3, ["ALA", "ANG", "GUA", "MEX", "ROM", "ZOC"], "🚌"),
+        new("Buses from Terminal Norte", "$BN", 3, ["GRA", "GUA", "PRI", "SMA", "TEO"], "🚌"),
+        new("Buses from Taxqueña", "$BS", 3, ["COY", "CUE", "TAX", "TEP"], "🚌")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

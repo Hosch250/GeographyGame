@@ -1,0 +1,236 @@
+{
+  "deck": "mexicocity",
+  "title": "Mexico City",
+  "tiles": {
+    "ZOC": {
+      "name": "Zócalo",
+      "icon": "🇲🇽",
+      "blurb": "One of the largest city squares in the world, on the site of the Aztec capital Tenochtitlan, flying a giant flag."
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "The largest cathedral in the Americas, built over almost 250 years on the ruins of the Aztec sacred precinct."
+    },
+    "TMA": {
+      "name": "Templo Mayor",
+      "icon": "🛕",
+      "blurb": "The excavated ruins of the Aztec Great Temple, uncovered in 1978 when workers found a giant stone of the moon goddess."
+    },
+    "PNA": {
+      "name": "National Palace (Diego Rivera murals)",
+      "icon": "🖼️",
+      "blurb": "The seat of Mexico's government, whose staircase is covered in Diego Rivera's murals of Mexican history."
+    },
+    "BEL": {
+      "name": "Palacio de Bellas Artes",
+      "icon": "🎭",
+      "blurb": "A marble Art Nouveau palace with an Art Deco interior and murals by Rivera and Siqueiros, home to the Ballet Folklórico."
+    },
+    "ALA": {
+      "name": "Alameda Central",
+      "icon": "🌳",
+      "blurb": "Mexico City's oldest public park, laid out in 1592 with fountains and statues."
+    },
+    "LAT": {
+      "name": "Torre Latinoamericana",
+      "icon": "🏙️",
+      "blurb": "A skyscraper from 1956 that survived the 1985 earthquake, with an observation deck at the top."
+    },
+    "AZU": {
+      "name": "Casa de los Azulejos",
+      "icon": "🏠",
+      "blurb": "The House of Tiles, a colonial palace covered in blue Puebla tiles, now a restaurant."
+    },
+    "GAR": {
+      "name": "Plaza Garibaldi mariachis",
+      "icon": "🎺",
+      "blurb": "A square where mariachi bands play and wait to be hired, day and night."
+    },
+    "LUC": {
+      "name": "Lucha libre at Arena México",
+      "icon": "🤼",
+      "blurb": "Masked wrestlers fly through the air in Mexican wrestling at the Arena México."
+    },
+    "ANG": {
+      "name": "Angel of Independence & Paseo de la Reforma",
+      "icon": "👼",
+      "blurb": "A golden winged victory statue on a column, on the city's grand boulevard, where crowds celebrate."
+    },
+    "ANT": {
+      "name": "National Museum of Anthropology",
+      "icon": "🗿",
+      "blurb": "Mexico's greatest museum, with the Aztec Sun Stone and treasures of the Maya and Olmec."
+    },
+    "CAS": {
+      "name": "Chapultepec Castle",
+      "icon": "🏰",
+      "blurb": "The only royal castle in the Americas, home of Emperor Maximilian, on a hill in Chapultepec Park."
+    },
+    "TAM": {
+      "name": "Museo Tamayo",
+      "icon": "🎨",
+      "blurb": "A museum of contemporary art founded by Rufino Tamayo, in Chapultepec Park."
+    },
+    "SOU": {
+      "name": "Museo Soumaya",
+      "icon": "🪩",
+      "blurb": "A free art museum covered in shiny hexagonal tiles, with a big Rodin collection."
+    },
+    "JUM": {
+      "name": "Museo Jumex",
+      "icon": "🖼️",
+      "blurb": "A contemporary art museum by David Chipperfield, with a saw-tooth roof."
+    },
+    "CON": {
+      "name": "Condesa",
+      "icon": "🐕",
+      "blurb": "A leafy neighbourhood of Art Deco buildings, parks and cafés, popular with dog walkers."
+    },
+    "ROM": {
+      "name": "Roma Norte",
+      "icon": "☕",
+      "blurb": "A neighbourhood of Porfirian mansions, galleries, bars and restaurants."
+    },
+    "FRI": {
+      "name": "Frida Kahlo Museum (Casa Azul)",
+      "icon": "💙",
+      "blurb": "The blue house where Frida Kahlo was born, lived and died, with her paintings and dresses."
+    },
+    "COY": {
+      "name": "Coyoacán market & plaza",
+      "icon": "🌮",
+      "blurb": "A colonial village with a lively plaza, churros and a market."
+    },
+    "TRO": {
+      "name": "Leon Trotsky House",
+      "icon": "🏠",
+      "blurb": "The house where Leon Trotsky was assassinated with an ice axe in 1940."
+    },
+    "SAN": {
+      "name": "San Ángel Saturday bazaar",
+      "icon": "🎨",
+      "blurb": "A cobbled colonial neighbourhood with a Saturday art and craft bazaar."
+    },
+    "RDS": {
+      "name": "Diego Rivera & Frida Kahlo Studio Museum",
+      "icon": "🏠",
+      "blurb": "Twin studios built by Juan O'Gorman for Diego Rivera and Frida Kahlo, linked by a bridge."
+    },
+    "UNA": {
+      "name": "UNAM campus & Central Library murals",
+      "icon": "📚",
+      "blurb": "The campus of Mexico's national university, a UNESCO site, with a library wrapped in a mosaic."
+    },
+    "AZT": {
+      "name": "Estadio Azteca",
+      "icon": "⚽",
+      "blurb": "The only stadium to host two World Cup finals, in 1970 and 1986, and the venue of the 2026 World Cup's opening match."
+    },
+    "XOC": {
+      "name": "Xochimilco trajineras",
+      "icon": "🛶",
+      "blurb": "Colourful boats glide through ancient Aztec canals, with mariachis and food sold from other boats."
+    },
+    "DOL": {
+      "name": "Island of the Dolls",
+      "icon": "🪆",
+      "blurb": "An island in Xochimilco's canals hung with hundreds of creepy dolls."
+    },
+    "GUA": {
+      "name": "Basilica of Our Lady of Guadalupe",
+      "icon": "⛪",
+      "blurb": "The most visited Catholic shrine in the world, home to the image of the Virgin of Guadalupe."
+    },
+    "MEX": {
+      "name": "Mexico City International Airport",
+      "icon": "✈️",
+      "blurb": "Mexico City's main airport, unusually close to the city centre, east of downtown."
+    },
+    "TEO": {
+      "name": "Teotihuacán",
+      "icon": "🔺",
+      "blurb": "A vast ancient city with the Pyramids of the Sun and Moon along the Avenue of the Dead."
+    },
+    "BAL": {
+      "name": "Hot-air balloon over Teotihuacán",
+      "icon": "🎈",
+      "blurb": "A sunrise balloon ride over the pyramids of Teotihuacán."
+    },
+    "PUE": {
+      "name": "Puebla",
+      "icon": "🌶️",
+      "blurb": "A colonial city of tiled buildings, famous for mole poblano and Talavera pottery."
+    },
+    "CHO": {
+      "name": "Cholula pyramid",
+      "icon": "⛪",
+      "blurb": "The largest pyramid in the world by volume, hidden under a hill with a church on top."
+    },
+    "POP": {
+      "name": "Izta-Popo National Park",
+      "icon": "🌋",
+      "blurb": "The volcanoes Iztaccíhuatl and Popocatépetl, whose legend tells of a warrior and a princess."
+    },
+    "CUE": {
+      "name": "Cuernavaca",
+      "icon": "🌸",
+      "blurb": "The city of eternal spring, with Cortés's palace and Rivera murals."
+    },
+    "TEP": {
+      "name": "Tepoztlán",
+      "icon": "⛰️",
+      "blurb": "A magical town below a mountain with a temple of the Aztec god of pulque."
+    },
+    "TAX": {
+      "name": "Taxco silver town",
+      "icon": "💍",
+      "blurb": "A hillside silver mining town with white houses and the church of Santa Prisca."
+    },
+    "TOL": {
+      "name": "Nevado de Toluca crater lakes",
+      "icon": "🌋",
+      "blurb": "A volcano with two crater lakes, the Sun and the Moon, at over 4,000 metres."
+    },
+    "VAL": {
+      "name": "Valle de Bravo",
+      "icon": "🪂",
+      "blurb": "A lakeside town popular for paragliding and sailing."
+    },
+    "MAR": {
+      "name": "Monarch butterfly sanctuary (El Rosario)",
+      "icon": "🦋",
+      "blurb": "Forests where millions of monarch butterflies spend the winter, covering the trees."
+    },
+    "GRA": {
+      "name": "Las Grutas de Tolantongo",
+      "icon": "♨️",
+      "blurb": "A canyon with hot springs, turquoise pools and caves."
+    },
+    "PRI": {
+      "name": "Prismas Basálticos & Huasca de Ocampo",
+      "icon": "💦",
+      "blurb": "Waterfalls cascading over basalt columns, near Huasca de Ocampo, Mexico's first Pueblo Mágico."
+    },
+    "SMA": {
+      "name": "San Miguel de Allende",
+      "icon": "⛪",
+      "blurb": "A colonial town with a pink Gothic church, a UNESCO site popular with artists."
+    },
+    "$MB": {
+      "name": "Metrobús",
+      "icon": "🚌",
+      "blurb": "Rapid buses in their own lanes across the city."
+    },
+    "$BN": {
+      "name": "Buses from Terminal Norte",
+      "icon": "🚌",
+      "blurb": "The northern bus terminal, with buses to Teotihuacán and the north."
+    },
+    "$BS": {
+      "name": "Buses from Taxqueña",
+      "icon": "🚌",
+      "blurb": "The southern bus terminal, with buses to Cuernavaca, Taxco and the south."
+    }
+  }
+}

@@ -25,98 +25,98 @@ public static class BerlinDeck
 
     private static readonly Tile[] tiles = [
         // government
-        new("Brandenburg Gate", "BRG", 3, ["$BU", "MEM", "REI", "TIE"]),
-        new("Reichstag dome", "REI", 3, ["$BU", "$SP", "BRG", "HBF", "MEM", "TRA"]),
-        new("Memorial to the Murdered Jews of Europe", "MEM", 3, ["BRG", "GEM", "GEN", "PHI", "POP", "REI"]),
+        new("Brandenburg Gate", "BRG", 3, ["$BU", "MEM", "REI", "TIE"], "🏛️"),
+        new("Reichstag dome", "REI", 3, ["$BU", "$SP", "BRG", "HBF", "MEM", "TRA"], "🔮"),
+        new("Memorial to the Murdered Jews of Europe", "MEM", 3, ["BRG", "GEM", "GEN", "PHI", "POP", "REI"], "⬛"),
         // tiergarten
-        new("Tiergarten", "TIE", 3, ["BRG", "GEM", "KAD", "KUR", "PHI", "POP", "VIC", "ZOO"]),
-        new("Victory Column", "VIC", 2, ["$BU", "TIE"]),
+        new("Tiergarten", "TIE", 3, ["BRG", "GEM", "KAD", "KUR", "PHI", "POP", "VIC", "ZOO"], "🌳"),
+        new("Victory Column", "VIC", 2, ["$BU", "TIE"], "👼"),
         // kulturforum
-        new("Gemäldegalerie", "GEM", 3, ["MEM", "PHI", "POP", "TIE"]),
-        new("Berliner Philharmonie", "PHI", 3, ["GEM", "MEM", "POP", "TIE"]),
-        new("Potsdamer Platz", "POP", 3, ["GEM", "MEM", "PHI", "TIE", "TOP"]),
+        new("Gemäldegalerie", "GEM", 3, ["MEM", "PHI", "POP", "TIE"], "🖼️"),
+        new("Berliner Philharmonie", "PHI", 3, ["GEM", "MEM", "POP", "TIE"], "🎻"),
+        new("Potsdamer Platz", "POP", 3, ["GEM", "MEM", "PHI", "TIE", "TOP"], "🏙️"),
         // hauptbahnhof
-        new("Berlin Hauptbahnhof", "HBF", 3, ["$SP", "BER", "CHO", "DRE", "HAM", "HBH", "LEI", "NHM", "POT", "REI", "RHE", "SPW", "SSW", "WIT", "WOR"]),
-        new("Natural History Museum (Brachiosaurus)", "NHM", 2, ["HBF", "HBH"]),
-        new("Hamburger Bahnhof (contemporary art)", "HBH", 2, ["HBF", "NHM"]),
+        new("Berlin Hauptbahnhof", "HBF", 3, ["$SP", "BER", "CHO", "DRE", "HAM", "HBH", "LEI", "NHM", "POT", "REI", "RHE", "SPW", "SSW", "WIT", "WOR"], "🚉"),
+        new("Natural History Museum (Brachiosaurus)", "NHM", 2, ["HBF", "HBH"], "🦕"),
+        new("Hamburger Bahnhof (contemporary art)", "HBH", 2, ["HBF", "NHM"], "🎨"),
         // museumIsland
-        new("Museum Island", "MUI", 3, ["$SP", "BDM", "DDR", "HAK", "NEU"]),
-        new("Neues Museum (Nefertiti)", "NEU", 3, ["BDM", "DDR", "MUI"]),
-        new("Berlin Cathedral", "BDM", 3, ["$BU", "DDR", "MUI", "NEU"]),
-        new("DDR Museum", "DDR", 3, ["BDM", "FTV", "MUI", "NEU"]),
+        new("Museum Island", "MUI", 3, ["$SP", "BDM", "DDR", "HAK", "NEU"], "🏛️"),
+        new("Neues Museum (Nefertiti)", "NEU", 3, ["BDM", "DDR", "MUI"], "👑"),
+        new("Berlin Cathedral", "BDM", 3, ["$BU", "DDR", "MUI", "NEU"], "⛪"),
+        new("DDR Museum", "DDR", 3, ["BDM", "FTV", "MUI", "NEU"], "🚗"),
         // alexanderplatz
-        new("Fernsehturm (TV Tower)", "FTV", 2, ["ALX", "DDR"]),
-        new("Alexanderplatz", "ALX", 3, ["$BU", "BER", "FTV", "GDW", "PRB", "STA"]),
+        new("Fernsehturm (TV Tower)", "FTV", 2, ["ALX", "DDR"], "🗼"),
+        new("Alexanderplatz", "ALX", 3, ["$BU", "BER", "FTV", "GDW", "PRB", "STA"], "🕰️"),
         // friedrichstrasse
-        new("Gendarmenmarkt", "GEN", 3, ["CHK", "MEM", "TRA"]),
-        new("Tränenpalast", "TRA", 3, ["GEN", "HAK", "REI", "SAC"]),
+        new("Gendarmenmarkt", "GEN", 3, ["CHK", "MEM", "TRA"], "🎶"),
+        new("Tränenpalast", "TRA", 3, ["GEN", "HAK", "REI", "SAC"], "😢"),
         // checkpoint
-        new("Checkpoint Charlie", "CHK", 3, ["GEN", "JMB", "TOP"]),
-        new("Topography of Terror", "TOP", 2, ["CHK", "DTM", "POP"]),
+        new("Checkpoint Charlie", "CHK", 3, ["GEN", "JMB", "TOP"], "🛂"),
+        new("Topography of Terror", "TOP", 2, ["CHK", "DTM", "POP"], "📜"),
         // kreuzberg
-        new("Kreuzberg", "KRZ", 3, ["DTM", "ESG", "JMB", "MHN", "NKN", "TEM"]),
-        new("Jewish Museum", "JMB", 3, ["CHK", "DTM", "KRZ", "MHN"]),
-        new("German Museum of Technology", "DTM", 3, ["JMB", "KRZ", "MHN", "TOP"]),
-        new("Markthalle Neun", "MHN", 3, ["DTM", "ESG", "JMB", "KRZ"]),
+        new("Kreuzberg", "KRZ", 3, ["DTM", "ESG", "JMB", "MHN", "NKN", "TEM"], "🥙"),
+        new("Jewish Museum", "JMB", 3, ["CHK", "DTM", "KRZ", "MHN"], "✡️"),
+        new("German Museum of Technology", "DTM", 3, ["JMB", "KRZ", "MHN", "TOP"], "🚂"),
+        new("Markthalle Neun", "MHN", 3, ["DTM", "ESG", "JMB", "KRZ"], "🥨"),
         // neukolln
-        new("Tempelhofer Feld (former airport)", "TEM", 2, ["KRZ", "NKN"]),
-        new("Neukölln", "NKN", 3, ["KRZ", "TEM", "TRP"]),
+        new("Tempelhofer Feld (former airport)", "TEM", 2, ["KRZ", "NKN"], "🛫"),
+        new("Neukölln", "NKN", 3, ["KRZ", "TEM", "TRP"], "🍻"),
         // friedrichshain
-        new("East Side Gallery", "ESG", 3, ["$SP", "KRZ", "MHN", "TRP"]),
-        new("Treptower Park & Soviet War Memorial", "TRP", 3, ["$SP", "ESG", "KOP", "NKN"]),
+        new("East Side Gallery", "ESG", 3, ["$SP", "KRZ", "MHN", "TRP"], "🎨"),
+        new("Treptower Park & Soviet War Memorial", "TRP", 3, ["$SP", "ESG", "KOP", "NKN"], "🗿"),
         // lichtenberg
-        new("Stasi Museum", "STA", 2, ["ALX"]),
+        new("Stasi Museum", "STA", 2, ["ALX"], "🕵️"),
         // marzahn
-        new("Gardens of the World", "GDW", 2, ["ALX"]),
+        new("Gardens of the World", "GDW", 2, ["ALX"], "🌸"),
         // kopenick
-        new("Köpenick old town", "KOP", 3, ["BER", "MUG", "TRP"]),
-        new("Müggelsee", "MUG", 2, ["KOP"]),
+        new("Köpenick old town", "KOP", 3, ["BER", "MUG", "TRP"], "🏰"),
+        new("Müggelsee", "MUG", 2, ["KOP"], "⛵"),
         // wall
-        new("Berlin Wall Memorial (Bernauer Straße)", "BWM", 3, ["HAK", "MAU", "PRB"]),
-        new("Mauerpark Sunday flea market", "MAU", 2, ["BWM", "PRB"]),
-        new("Prenzlauer Berg (Kollwitzplatz)", "PRB", 3, ["ALX", "BWM", "CHO", "MAU"]),
+        new("Berlin Wall Memorial (Bernauer Straße)", "BWM", 3, ["HAK", "MAU", "PRB"], "🧱"),
+        new("Mauerpark Sunday flea market", "MAU", 2, ["BWM", "PRB"], "🎤"),
+        new("Prenzlauer Berg (Kollwitzplatz)", "PRB", 3, ["ALX", "BWM", "CHO", "MAU"], "☕"),
         // hackescher
-        new("Hackesche Höfe", "HAK", 3, ["BWM", "MUI", "TRA"]),
+        new("Hackesche Höfe", "HAK", 3, ["BWM", "MUI", "TRA"], "🏛️"),
         // cityWest
-        new("KaDeWe", "KAD", 3, ["KUR", "TIE", "ZOO"]),
-        new("Kurfürstendamm", "KUR", 3, ["CHP", "KAD", "TIE", "ZOO"]),
-        new("Berlin Zoo", "ZOO", 3, ["$BU", "KAD", "KUR", "TIE"]),
+        new("KaDeWe", "KAD", 3, ["KUR", "TIE", "ZOO"], "🛍️"),
+        new("Kurfürstendamm", "KUR", 3, ["CHP", "KAD", "TIE", "ZOO"], "🛍️"),
+        new("Berlin Zoo", "ZOO", 3, ["$BU", "KAD", "KUR", "TIE"], "🐼"),
         // charlottenburg
-        new("Charlottenburg Palace", "CHP", 2, ["KUR", "OLY"]),
-        new("Olympiastadion", "OLY", 3, ["CHP", "GRU", "SPA"]),
+        new("Charlottenburg Palace", "CHP", 2, ["KUR", "OLY"], "🏰"),
+        new("Olympiastadion", "OLY", 3, ["CHP", "GRU", "SPA"], "🏟️"),
         // spandau
-        new("Spandau Citadel", "SPA", 2, ["HAM", "OLY"]),
+        new("Spandau Citadel", "SPA", 2, ["HAM", "OLY"], "🏰"),
         // southwest
-        new("Grunewald & Teufelsberg", "GRU", 3, ["GLI", "OLY", "PFI", "WAN"]),
-        new("Wannsee", "WAN", 3, ["BEE", "GLI", "GRU", "PFI", "POT"]),
-        new("Peacock Island", "PFI", 2, ["GLI", "GRU", "WAN"]),
-        new("Glienicke Bridge (\"Bridge of Spies\")", "GLI", 3, ["GRU", "PFI", "POT", "WAN"]),
+        new("Grunewald & Teufelsberg", "GRU", 3, ["GLI", "OLY", "PFI", "WAN"], "🌲"),
+        new("Wannsee", "WAN", 3, ["BEE", "GLI", "GRU", "PFI", "POT"], "⛵"),
+        new("Peacock Island", "PFI", 2, ["GLI", "GRU", "WAN"], "🦚"),
+        new("Glienicke Bridge (\"Bridge of Spies\")", "GLI", 3, ["GRU", "PFI", "POT", "WAN"], "🌉"),
         // oranienburg
-        new("Sachsenhausen Memorial", "SAC", 2, ["TRA"]),
+        new("Sachsenhausen Memorial", "SAC", 2, ["TRA"], "🕯️"),
         // airport
-        new("Berlin Brandenburg Airport (BER)", "BER", 3, ["ALX", "HBF", "KOP", "SPW", "TIS"]),
+        new("Berlin Brandenburg Airport (BER)", "BER", 3, ["ALX", "HBF", "KOP", "SPW", "TIS"], "✈️"),
         // potsdam
-        new("Potsdam & Sanssouci", "POT", 2, ["BEE", "GLI", "HBF", "WAN"]),
+        new("Potsdam & Sanssouci", "POT", 2, ["BEE", "GLI", "HBF", "WAN"], "🏰"),
         // beelitz
-        new("Beelitz treetop walk", "BEE", 2, ["POT", "WAN"]),
+        new("Beelitz treetop walk", "BEE", 2, ["POT", "WAN"], "🌲"),
         // spreewald
-        new("Spreewald by punt", "SPW", 2, ["BER", "HBF", "TIS"]),
-        new("Tropical Islands resort", "TIS", 2, ["BER", "SPW"]),
+        new("Spreewald by punt", "SPW", 2, ["BER", "HBF", "TIS"], "🛶"),
+        new("Tropical Islands resort", "TIS", 2, ["BER", "SPW"], "🌴"),
         // saxony
-        new("Dresden", "DRE", 2, ["HBF", "SSW"]),
-        new("Saxon Switzerland & the Bastei", "SSW", 2, ["DRE", "HBF"]),
+        new("Dresden", "DRE", 2, ["HBF", "SSW"], "⛪"),
+        new("Saxon Switzerland & the Bastei", "SSW", 2, ["DRE", "HBF"], "🌉"),
         // leipzig
-        new("Leipzig", "LEI", 2, ["HBF", "WIT", "WOR"]),
-        new("Wittenberg (Luther)", "WIT", 2, ["HBF", "LEI", "WOR"]),
-        new("Wörlitz Garden Realm", "WOR", 2, ["HBF", "LEI", "WIT"]),
+        new("Leipzig", "LEI", 2, ["HBF", "WIT", "WOR"], "🎼"),
+        new("Wittenberg (Luther)", "WIT", 2, ["HBF", "LEI", "WOR"], "📜"),
+        new("Wörlitz Garden Realm", "WOR", 2, ["HBF", "LEI", "WIT"], "🌳"),
         // hamburg
-        new("Hamburg", "HAM", 2, ["HBF", "SPA"]),
+        new("Hamburg", "HAM", 2, ["HBF", "SPA"], "⚓"),
         // north
-        new("Rheinsberg Palace", "RHE", 2, ["CHO", "HBF"]),
-        new("Chorin Abbey & Niederfinow boat lift", "CHO", 2, ["HBF", "PRB", "RHE"]),
+        new("Rheinsberg Palace", "RHE", 2, ["CHO", "HBF"], "🏰"),
+        new("Chorin Abbey & Niederfinow boat lift", "CHO", 2, ["HBF", "PRB", "RHE"], "⛪"),
         // transport
-        new("Bus 100 sightseeing route", "$BU", 3, ["ALX", "BDM", "BRG", "REI", "VIC", "ZOO"]),
-        new("Spree river cruise", "$SP", 3, ["ESG", "HBF", "MUI", "REI", "TRP"])
+        new("Bus 100 sightseeing route", "$BU", 3, ["ALX", "BDM", "BRG", "REI", "VIC", "ZOO"], "🚌"),
+        new("Spree river cruise", "$SP", 3, ["ESG", "HBF", "MUI", "REI", "TRP"], "🛥️")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>
