@@ -32,7 +32,8 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   const ext: Target | null = hoverIso && atlas && (hoverIso.startsWith("$") ? deck?.tile[hoverIso] : atlas.places[hoverIso])
     ? hoverIso.startsWith("$") ? { t: "link", d: deck!.id, c: hoverIso } : { t: "place", c: hoverIso }
     : null;
-  const selected: Target | null = place && atlas ? (place.startsWith("$") ? (deck?.tile[place] ? { t: "link", d: deck.id, c: place } : null) : atlas.places[place] ? { t: "place", c: place } : null) : null;
+  // a destination place's code can match a country's ("CAN" is Canberra in Sydney), so it never selects on the map
+  const selected: Target | null = place && atlas && !country ? (place.startsWith("$") ? (deck?.tile[place] ? { t: "link", d: deck.id, c: place } : null) : atlas.places[place] ? { t: "place", c: place } : null) : null;
   const rings = useMemo(() => route?.filter((c) => !c.startsWith("$")), [route]);
 
   const onHover = useCallback(

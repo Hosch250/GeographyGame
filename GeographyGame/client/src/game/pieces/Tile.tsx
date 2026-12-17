@@ -63,8 +63,7 @@ export function Tile({ tile, width, index, variant, states = [], label, title, t
   const [, openPlace] = usePlaceParam();
 
   const info = tile && kind === "face" ? gamePlaceInfo(game, tile) : undefined;
-  // destination places have no details sheet yet
-  const openDetails = info && tile && !destination ? () => openPlace(tile.iso) : null;
+  const openDetails = info && tile ? () => openPlace(tile.iso) : null;
   const place = destination && tile ? placeOf(destination, tile.iso) : undefined;
   const longPress = useLongPress(openDetails);
   const hasInfo = !!openDetails && width >= INFO_MIN_WIDTH;

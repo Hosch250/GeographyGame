@@ -58,15 +58,10 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
     <div className="hand-details">
       <div className="hd-kicker">{kicker}</div>
       <h3>
-        {info.name}
-        {!destination && (
-          <>
-            {" "}
-            <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.iso)}>
-              Details
-            </button>
-          </>
-        )}
+        {info.name}{" "}
+        <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.iso)}>
+          Details
+        </button>
       </h3>
       <div className="hd-sub">
         {destination ? (
@@ -117,7 +112,7 @@ export function HandHint({ variant }: { variant: "full" | "compact" }) {
           <b>{hand ? gamePlaceInfo(game, hand).name : "Empty hand"}</b>
           {hand && turn.destination && <span className="hint-kind">{fitsWhere(turn.destination, hand)}</span>}
           {instruction(turn, true)}
-          {hand && !turn.destination && (
+          {hand && (
             <>
               {" · "}
               <button type="button" className="pd-hint-link" onClick={() => openPlace(hand.iso)}>

@@ -28,7 +28,7 @@ export function RouteStop({ tile, index, target, borders, hand, misfit, label, o
   const { highlighted, hoverProps } = useHoverIso(tile?.iso);
   const info = tile ? gamePlaceInfo(game, tile) : undefined;
   const [, openPlace] = usePlaceParam();
-  const longPress = useLongPress(tile && !game.destination ? () => openPlace(tile.iso) : null);
+  const longPress = useLongPress(tile ? () => openPlace(tile.iso) : null);
   const handName = hand ? gamePlaceInfo(game, hand).name : "";
   const className = ["stop", tile ? "" : "empty", target ? "target" : "", borders ? "borders" : "", misfit ? "misfit" : "", highlighted ? "hl" : "", label ? "labelled" : ""].join(" ");
   const style = { "--band": info?.subregion.color } as CSSProperties;

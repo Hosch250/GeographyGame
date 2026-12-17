@@ -51,10 +51,22 @@ function DayGlyph({ destination, tile, className }: { destination: Destination; 
   );
 }
 
+/** A destination place's own icon (an emoji from tools/decks/details), centred in the locator's frame. */
+function PlaceIcon({ icon, className }: { icon: string; className: string }) {
+  return (
+    <svg className={`locator place-icon ${className}`} viewBox={VEHICLE_VIEWBOX} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <text x="40" y="26" textAnchor="middle" dominantBaseline="central" fontSize="38">
+        {icon}
+      </text>
+    </svg>
+  );
+}
+
 /**
  * A small map of the deck's continent with a pin on the place. A sea or ocean is shaded in instead, and a road,
  * railway, river or flight shows its vehicle rather than a map. Caribbean places zoom in to the Caribbean.
- * Decorative: the tile's name says the same thing in words.
+ * A destination place shows its own icon; tiles from games started before places had icons fall back to a vehicle or
+ * the day glyph. Decorative: the tile's name says the same thing in words.
  */
 export function Locator({ tile, className = "" }: { tile: Tile; className?: string }) {
   const { tileSet, destination } = useGame();
@@ -62,6 +74,9 @@ export function Locator({ tile, className = "" }: { tile: Tile; className?: stri
   const vehicle = destination ? (isTransport(tile.iso) ? vehicleByName(tile.name) : undefined) : vehicleFor(tile.iso);
   const shape = useMemo(() => (vehicle || destination ? null : locatorFor(tileSet, tile)), [vehicle, destination, tileSet, tile]);
 
+  if (destination && tile.icon) {
+    return <PlaceIcon icon={tile.icon} className={className} />;
+  }
   if (vehicle) {
     return (
       <svg

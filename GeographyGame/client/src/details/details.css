@@ -45,6 +45,9 @@
 .pd-outline { width: 88px; height: 88px; background: rgba(255, 255, 255, .04); border-radius: 12px; display: grid; place-items: center; padding: 6px; }
 .pd-outline.link { background: #e7eef7; }
 .pd-outline svg { width: 100%; height: 100%; display: block; }
+.pd-outline.pd-icon { font-size: 52px; line-height: 1; background: color-mix(in srgb, var(--band) 18%, transparent); }
+.pd-outline.pd-icon.link { background: #e7eef7; }
+.pd-bottom .pd-outline.pd-icon { font-size: 38px; }
 .pd-shape { fill: var(--band); stroke: rgba(255, 255, 255, .7); stroke-width: 1.2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .pd-titles { min-width: 0; }
 .pd-kicker { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--band) 70%, #fff); }

@@ -26,7 +26,7 @@ export function TilePill({ tile, index, target, borders, misfit, label, onClick 
   const { highlighted, hoverProps } = useHoverIso(tile?.iso);
   const info = tile ? gamePlaceInfo(game, tile) : undefined;
   const [, openPlace] = usePlaceParam();
-  const longPress = useLongPress(tile && !game.destination ? () => openPlace(tile.iso) : null);
+  const longPress = useLongPress(tile ? () => openPlace(tile.iso) : null);
   const number = label ?? `${index + 1}`;
   const className = ["pill", tile ? "" : "empty", info?.transport ? "link" : "", target ? "target" : "", borders ? "borders" : "", misfit ? "misfit" : "", highlighted ? "hl" : ""].join(" ");
   const style = { "--band": info?.subregion.color } as CSSProperties;

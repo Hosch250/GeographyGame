@@ -94,6 +94,13 @@ export type TransportFacts = {
   sources: Source[];
 };
 
+/** /destination-facts/<deck>.json: a destination deck's places, written by hand in tools/decks/details. */
+export type DestinationFacts = {
+  deck: string;
+  title: string;
+  tiles: Record<string, { name: string; icon: string; blurb: string }>;
+};
+
 export type DeckFacts = {
   deck: string;
   generatedAt: string;

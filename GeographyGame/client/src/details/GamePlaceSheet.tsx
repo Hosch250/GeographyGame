@@ -1,7 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent } from "react";
 import type { Game, Tile } from "../api/types";
+import { placeOf } from "../game/destination";
+import { gamePlaceInfo } from "../game/geo/geo";
 import { useGame } from "../game/hooks/GameSessionContext";
-import { deckForTileSet } from "./decks";
+import { deckForTileSet, destinationDeckForTileSet } from "./decks";
+import { DestinationPlaceDetails } from "./DestinationPlaceDetails";
 import { PlaceDetails } from "./PlaceDetails";
 import { usePlaceParam } from "./usePlaceParam";
 
@@ -77,21 +80,48 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
     },
   };
 
-  if (!place || !deck || !connections) {
+  const destinationDeck = game.destination ? destinationDeckForTileSet(game.tileSet) : undefined;
+  if (!place || !connections || (!deck && !destinationDeck)) {
     return null;
   }
 
-  const details = (
-    <PlaceDetails
-      deck={deck}
-      code={place}
-      routeIsos={routeIsos}
-      onClose={() => setPlace(null)}
-      onSelectPlace={(code) => setPlace(code)}
-      connections={connections.codes}
-      connectionsNote={connections.partial ? "This place hasn't come up in the game yet, so only the places seen so far that border it are listed." : undefined}
-    />
-  );
+  let details;
+  if (game.destination && destinationDeck) {
+    const destination = game.destination;
+    const nameOf = (code: string) => placeOf(destination, code)?.name ?? code;
+    const seen = seenTiles(game).find((t) => t.iso === place);
+    const tile: Tile = seen ?? { name: nameOf(place), iso: place, countInDeck: 0, bordersISOs: connections.codes };
+    const info = gamePlaceInfo(game, tile);
+    details = (
+      <DestinationPlaceDetails
+        deck={destinationDeck}
+        deckTitle={destination.title}
+        code={place}
+        name={info.name}
+        kicker={info.transport ? "Transport link" : info.subregion.name}
+        color={info.subregion.color}
+        icon={seen?.icon}
+        routeIsos={routeIsos}
+        onClose={() => setPlace(null)}
+        onSelectPlace={(code) => setPlace(code)}
+        connections={connections.codes}
+        connectionsNote={connections.partial ? "This place hasn't come up in the game yet, so only the places seen so far that link to it are listed." : undefined}
+        nameOf={nameOf}
+      />
+    );
+  } else if (deck) {
+    details = (
+      <PlaceDetails
+        deck={deck}
+        code={place}
+        routeIsos={routeIsos}
+        onClose={() => setPlace(null)}
+        onSelectPlace={(code) => setPlace(code)}
+        connections={connections.codes}
+        connectionsNote={connections.partial ? "This place hasn't come up in the game yet, so only the places seen so far that border it are listed." : undefined}
+      />
+    );
+  }
 
   if (!mobile) {
     return <aside className={`pd-panel ${view}`}>{details}</aside>;
