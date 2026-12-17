@@ -1,28 +1,43 @@
 #!/usr/bin/env bash
-# One-time Azure setup for GeographyGame: a free serverless Azure SQL database and a Container App that scales to
-# zero. Run it with the Azure CLI, signed in (az login) to the subscription to use. Safe to read top to bottom
-# before running; see infra/README.md for what to do before and after.
+# One-time Azure setup for one GeographyGame environment (dev or prod): a free serverless Azure SQL database and a
+# Container App that scales to zero. Run it once per environment with the Azure CLI signed in (az login). Safe to
+# read top to bottom before running; see infra/README.md for what to do before and after.
+#
+#   bash infra/provision.sh dev     # in the Pay-As-You-Go Dev/Test subscription
+#   bash infra/provision.sh prod    # in the production subscription
 #
 # Required environment:
+#   SUBSCRIPTION         name or id of the subscription for this environment; set explicitly so a changed CLI
+#                        default can't put dev resources in production or the other way round
 #   SQL_ADMIN_PASSWORD   password for the SQL admin login (12+ chars, upper, lower, digit, symbol)
 #   GHCR_USER            GitHub user that owns the image
 #   GHCR_TOKEN           GitHub token with read:packages, so the app can pull the private image
-#   FEEDBACK_REVIEW_KEY  key for reading feedback (FeedbackEndpoints)
+#   FEEDBACK_REVIEW_KEY  key for reading feedback (FeedbackEndpoints); use a different one per environment
 # Optional (defaults below): LOCATION, RG, SQL_SERVER, DB, ENV_NAME, APP, SQL_ADMIN
 set -euo pipefail
 
+STAGE=${1:-}
+case "$STAGE" in
+  dev | prod) ;;
+  *) echo "usage: bash infra/provision.sh dev|prod" >&2; exit 1 ;;
+esac
+
 LOCATION=${LOCATION:-eastus}
-RG=${RG:-geographygame}
-SQL_SERVER=${SQL_SERVER:-geographygame-sql-$RANDOM}   # must be globally unique
+RG=${RG:-geographygame-$STAGE}
+SQL_SERVER=${SQL_SERVER:-geographygame-$STAGE-sql-$RANDOM}   # must be globally unique
 DB=${DB:-GeographyGame}
-ENV_NAME=${ENV_NAME:-geographygame-env}
-APP=${APP:-geographygame}
+ENV_NAME=${ENV_NAME:-geographygame-$STAGE-env}
+APP=${APP:-geographygame-$STAGE}
 SQL_ADMIN=${SQL_ADMIN:-ggadmin}
 
+: "${SUBSCRIPTION:?set SUBSCRIPTION to the subscription for $STAGE}"
 : "${SQL_ADMIN_PASSWORD:?set SQL_ADMIN_PASSWORD}"
 : "${GHCR_USER:?set GHCR_USER}"
 : "${GHCR_TOKEN:?set GHCR_TOKEN}"
 : "${FEEDBACK_REVIEW_KEY:?set FEEDBACK_REVIEW_KEY}"
+
+az account set --subscription "$SUBSCRIPTION"
+echo "== $STAGE in subscription: $(az account show --query name -o tsv)"
 
 az extension add --name containerapp --upgrade -y -o none
 az provider register -n Microsoft.App --wait -o none
@@ -63,14 +78,14 @@ FQDN=$(az containerapp show -g "$RG" -n "$APP" --query properties.configuration.
 
 cat <<DONE
 
-Done.
+Done: $STAGE
   App URL:              https://$FQDN
   SQL server:           $SQL_SERVER
   Resource group:       $RG
   Container App:        $APP
 
-Next (infra/README.md):
-  1. GitHub secret DB_CONNECTION_STRING:
+Next (infra/README.md), in the GitHub environment "$([ "$STAGE" = dev ] && echo development || echo production)":
+  1. Secret DB_CONNECTION_STRING:
        $CONNECTION
-  2. GitHub variables AZURE_RESOURCE_GROUP=$RG, AZURE_SQL_SERVER=$SQL_SERVER, AZURE_CONTAINER_APP=$APP
+  2. Variables AZURE_RESOURCE_GROUP=$RG, AZURE_SQL_SERVER=$SQL_SERVER, AZURE_CONTAINER_APP=$APP
 DONE

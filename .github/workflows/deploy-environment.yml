@@ -1,0 +1,62 @@
+# Deploys one built image to one environment: applies the database migrations, then rolls out the image.
+# Called by deploy.yml. Each GitHub environment (development, production) holds its own Azure login, database
+# connection and resource names, so the two never share a database.
+name: Deploy to an environment
+
+on:
+  workflow_call:
+    inputs:
+      environment:
+        description: GitHub environment, development or production
+        type: string
+        required: true
+      image:
+        description: Image to run, ghcr.io/<owner>/geographygame:<commit>
+        type: string
+        required: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Build the migration bundle
+        run: |
+          dotnet tool restore
+          dotnet ef migrations bundle --project GeographyGame --self-contained -r linux-x64 -o efbundle --force
+
+      # The database only accepts Azure services; open it to this runner for the migration, then close it again
+      - name: Open the database firewall to this runner
+        run: |
+          ip=$(curl -fsS https://api.ipify.org)
+          az sql server firewall-rule create -g "${{ vars.AZURE_RESOURCE_GROUP }}" -s "${{ vars.AZURE_SQL_SERVER }}" \
+            -n "github-${{ github.run_id }}" --start-ip-address "$ip" --end-ip-address "$ip" -o none
+      - name: Apply migrations
+        # the free database may be paused; the bundle's connection retries give it time to resume
+        run: ./efbundle --connection "${{ secrets.DB_CONNECTION_STRING }}"
+      - name: Close the database firewall
+        if: always()
+        run: |
+          az sql server firewall-rule delete -g "${{ vars.AZURE_RESOURCE_GROUP }}" -s "${{ vars.AZURE_SQL_SERVER }}" \
+            -n "github-${{ github.run_id }}" -o none || true
+
+      - name: Roll out the new image
+        run: |
+          az containerapp update -g "${{ vars.AZURE_RESOURCE_GROUP }}" -n "${{ vars.AZURE_CONTAINER_APP }}" \
+            --image "${{ inputs.image }}" -o none
+          # the setup script starts on a placeholder image that listens on 80; the game listens on 8080
+          az containerapp ingress update -g "${{ vars.AZURE_RESOURCE_GROUP }}" -n "${{ vars.AZURE_CONTAINER_APP }}" \
+            --target-port 8080 -o none
