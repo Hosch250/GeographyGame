@@ -1,21 +1,9 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import type { Tour, TourMode } from "./model";
 import TourLevel, { type LevelMotion } from "./TourLevel";
 import TourMap from "./TourMap";
 import TourMobile from "./TourMobile";
-
-const PHONE = "(max-width: 599.98px)";
-
-function useIsPhone() {
-  const [phone, setPhone] = useState(() => window.matchMedia(PHONE).matches);
-  useEffect(() => {
-    const query = window.matchMedia(PHONE);
-    const onChange = () => setPhone(query.matches);
-    query.addEventListener("change", onChange);
-    return () => query.removeEventListener("change", onChange);
-  }, []);
-  return phone;
-}
+import { useIsPhone } from "./useIsPhone";
 
 /**
  * The tree, one level at a time, or the map, beside the picked deck's details; on a phone, one list with the details

@@ -1,10 +1,10 @@
 import { useCallback, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router-dom";
 import { gamesApi } from "../api/games";
 import { GameMode } from "../api/types";
-import FeedbackLink from "../feedback/FeedbackLink";
 import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
+import HomeHeading from "./components/HomeHeading";
 import OpenGamesPanel from "./components/OpenGamesPanel";
 import useJoinableGames from "./hooks/useJoinableGames";
 import useLobbyActions from "./hooks/useLobbyActions";
@@ -18,17 +18,6 @@ import "./lobby.css";
 import "./tour/tour.css";
 
 const TOAST_MS = 5000;
-
-const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
-  tour: {
-    title: "The Grand Tour.",
-    lead: "Win a game on a deck to earn visas for the decks inside it: Europe opens Spain, Iceland, Berlin and Rome. Every game you finish stamps your passport. 2 to 4 players.",
-  },
-  free: {
-    title: "Free play.",
-    lead: "Every deck is open and anyone can join. Free play games don't earn passport stamps, visas or achievements. 2 to 4 players.",
-  },
-};
 
 /**
  * The home page: the Grand Tour tree, every time. Free play is one tap away and uses the same tree with every deck
@@ -80,16 +69,7 @@ export default function HomePage() {
   return (
     <main className="lobby lobby-tour">
       <div className="lobby-main">
-        <div className="start-head">
-          <h1>{HEADINGS[mode].title}</h1>
-          <div className="start-links">
-            <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
-              🧭 Atlas
-            </Link>
-            <FeedbackLink className="atlas-link" />
-          </div>
-        </div>
-        <p className="lead">{HEADINGS[mode].lead}</p>
+        <HomeHeading mode={mode} />
         <section className="tour" aria-label={mode === "tour" ? "Grand Tour" : "Free play"}>
           <TourBar tour={tour} mode={mode} onMode={setMode} />
           {tour && node ? (
