@@ -10,7 +10,7 @@ node tools/city-maps/build.mjs tokyo rome   # only these
 node tools/city-maps/build.mjs --refresh    # download the tiles again
 ```
 
-Node 18 or later, no dependencies. Tiles and boundaries are cached in `.cache/` (git-ignored, about 70 MB for all eleven cities). From
+Node 18 or later, no dependencies. Tiles and boundaries are cached in `.cache/` (git-ignored, about 1.3 GB for all 125 cities). From
 an empty cache a city takes a few seconds. Run it again after moving or adding a pin (it decides which railways show, and
 how far the map reaches) or after changing `CITIES`, and commit the output.
 

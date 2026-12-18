@@ -42,6 +42,124 @@ const CITIES = {
   sydney: { core: [-33.87, 151.22, 18], limits: "R5750005" }, // the city (place=city), not the City of Sydney council
   mexicocity: { core: [19.4, -99.15, 18], limits: "R1376330" },
   capetown: { core: [-33.95, 18.45, 18], regionRoads: ["primary"], limits: "R79604" }, // City of Cape Town
+  // no limits: OpenStreetMap has only the town centre's suburb, not the town council's area
+  alicesprings: { core: [-23.7, 133.875, 8], ringKm: 140, coreRoads: ["secondary"], ringRoads: ["secondary"], regionRoads: ["primary", "secondary"] },
+  honolulu: { core: [21.3, -157.84, 8], coreRoads: ["secondary"], limits: "R119231" }, // urban Honolulu, not the City and County (all of Oahu)
+  johannesburg: { core: [-26.17, 28.03, 15], regionRoads: ["primary"], limits: "R594508" }, // City of Johannesburg Metropolitan Municipality
+  kyoto: { core: [35.0, 135.77, 7], ringKm: 40, coreRoads: ["secondary"], limits: "R357794" }, // Kyoto City
+  lapaz: { core: [-16.5, -68.13, 8], coreRoads: ["secondary"], ringRoads: ["secondary"], regionRoads: ["primary"], limits: "R4499870" }, // the municipality
+  santiago: { core: [-33.44, -70.65, 12], regionRoads: ["primary"], limits: "R1674530" }, // Santiago Province, not the central commune
+  singapore: { core: [1.3, 103.83, 10], coreRoads: ["secondary"] }, // no limits: the coast is the border
+  // The rest were placed from their pins: the core is centred on the densest cluster of pins, with a radius of 1.3 times
+  // the 80th-percentile distance of the pins within 20 km (7 to 25 km). Limits are the administrative boundary Nominatim
+  // finds for the deck's title; there are none where it finds nothing near, or only an area much bigger than the city.
+  abudhabi: { core: [24.498, 54.366, 12], limits: "R4479763" },
+  accra: { core: [5.558, -0.187, 7], coreRoads: ["secondary"], limits: "R12803764" },
+  addisababa: { core: [9.029, 38.763, 7], coreRoads: ["secondary"], limits: "R1707699" },
+  agra: { core: [27.182, 78.023, 7], coreRoads: ["secondary"], limits: "R10001144" },
+  almaty: { core: [43.241, 76.947, 10], coreRoads: ["secondary"], limits: "R2465058" },
+  amsterdam: { core: [52.369, 4.893, 7], coreRoads: ["secondary"], limits: "R271110" },
+  anchorage: { core: [61.204, -149.918, 7], coreRoads: ["secondary"], limits: "R2605259" },
+  athens: { core: [37.972, 23.726, 7], coreRoads: ["secondary"] },
+  auckland: { core: [-36.849, 174.771, 7], coreRoads: ["secondary"] },
+  banff: { core: [51.18, -115.562, 12], limits: "R8452792" },
+  bangkok: { core: [13.746, 100.514, 7], coreRoads: ["secondary"], limits: "R92277" },
+  barcelona: { core: [41.387, 2.166, 7], coreRoads: ["secondary"], limits: "R347950" },
+  beijing: { core: [39.916, 116.399, 9], coreRoads: ["secondary"], limits: "R912940" },
+  brisbane: { core: [-27.472, 153.024, 7], coreRoads: ["secondary"], limits: "R11677792" },
+  budapest: { core: [47.502, 19.051, 7], coreRoads: ["secondary"], limits: "R37244" },
+  buenosaires: { core: [-34.602, -58.389, 7], coreRoads: ["secondary"], limits: "R1224652" },
+  busan: { core: [35.126, 129.087, 12], limits: "R2396450" },
+  cairns: { core: [-16.92, 145.767, 21], limits: "R11677109" },
+  cancun: { core: [21.132, -86.784, 15], limits: "R17611454" },
+  cartagena: { core: [10.422, -75.546, 7], coreRoads: ["secondary"], limits: "R1343457" },
+  chamonix: { core: [45.912, 6.871, 12], limits: "R104836" },
+  chengdu: { core: [30.658, 104.06, 7], coreRoads: ["secondary"] },
+  chiangmai: { core: [18.791, 98.972, 7], coreRoads: ["secondary"], limits: "R18271830" },
+  chicago: { core: [41.891, -87.631, 7], coreRoads: ["secondary"], limits: "R122604" },
+  copenhagen: { core: [55.68, 12.578, 7], coreRoads: ["secondary"] },
+  dakar: { core: [14.694, -17.454, 9], coreRoads: ["secondary"], limits: "R12982139" },
+  darwin: { core: [-12.441, 130.846, 7], coreRoads: ["secondary"], limits: "R5515884" },
+  delhi: { core: [28.617, 77.229, 10], coreRoads: ["secondary"], limits: "R1942586" },
+  dubai: { core: [25.232, 55.286, 22], limits: "R4479752" },
+  dublin: { core: [53.348, -6.268, 8], coreRoads: ["secondary"], limits: "R1109531" },
+  dubrovnik: { core: [42.644, 18.103, 7], coreRoads: ["secondary"], limits: "R8796464" },
+  edinburgh: { core: [55.953, -3.19, 7], coreRoads: ["secondary"], limits: "R1920901" },
+  fes: { core: [34.06, -4.976, 7], coreRoads: ["secondary"], limits: "R2799557" },
+  florence: { core: [43.772, 11.255, 7], coreRoads: ["secondary"], limits: "R42602" },
+  hanoi: { core: [21.035, 105.846, 7], coreRoads: ["secondary"], limits: "R1903516" },
+  havana: { core: [23.136, -82.365, 7], coreRoads: ["secondary"], limits: "R1854615" },
+  hiroshima: { core: [34.394, 132.461, 22], limits: "R4097196" },
+  hochiminh: { core: [10.776, 106.693, 7], coreRoads: ["secondary"] },
+  hoian: { core: [15.879, 108.333, 7], coreRoads: ["secondary"] },
+  hongkong: { core: [22.29, 114.171, 9], coreRoads: ["secondary"], limits: "R20044132" },
+  irkutsk: { core: [52.281, 104.294, 7], coreRoads: ["secondary"], limits: "R1430614" },
+  jaipur: { core: [26.926, 75.83, 9], coreRoads: ["secondary"] },
+  jakarta: { core: [-6.162, 106.818, 10], coreRoads: ["secondary"], limits: "R6362934" },
+  kathmandu: { core: [27.701, 85.337, 12], limits: "R12394677" },
+  kigali: { core: [-1.954, 30.079, 7], coreRoads: ["secondary"], limits: "R1708283" },
+  kochi: { core: [9.962, 76.259, 7], coreRoads: ["secondary"], limits: "R10123746" },
+  krakow: { core: [50.054, 19.936, 7], coreRoads: ["secondary"], limits: "R449696" },
+  kualalumpur: { core: [3.146, 101.699, 7], coreRoads: ["secondary"], limits: "R2939672" },
+  lagos: { core: [6.448, 3.407, 19] },
+  lima: { core: [-12.095, -77.033, 8], coreRoads: ["secondary"], limits: "R1944670" },
+  lisbon: { core: [38.713, -9.15, 7], coreRoads: ["secondary"], limits: "R5400890" },
+  london: { core: [51.512, -0.121, 7], coreRoads: ["secondary"], limits: "R175342" },
+  luxor: { core: [25.719, 32.623, 7], coreRoads: ["secondary"], limits: "R3726211" },
+  madrid: { core: [40.419, -3.698, 7], coreRoads: ["secondary"], limits: "R5326784" },
+  manaus: { core: [-3.117, -60.03, 15] },
+  manila: { core: [14.575, 120.996, 7], coreRoads: ["secondary"], limits: "R103703" },
+  marrakech: { core: [31.628, -7.989, 7], coreRoads: ["secondary"], limits: "R2799538" },
+  medellin: { core: [6.247, -75.57, 8], coreRoads: ["secondary"], limits: "R1343264" },
+  melbourne: { core: [-37.821, 144.97, 7], coreRoads: ["secondary"], limits: "R2404870" },
+  mendoza: { core: [-32.886, -68.856, 16], limits: "R4206710" },
+  mombasa: { core: [-4.05, 39.686, 11], limits: "R3495554" },
+  montevideo: { core: [-34.905, -56.189, 7], coreRoads: ["secondary"], limits: "R2929054" },
+  montreal: { core: [45.513, -73.569, 7], coreRoads: ["secondary"], limits: "R1634158" },
+  moscow: { core: [55.758, 37.615, 7], coreRoads: ["secondary"], limits: "R102269" },
+  mumbai: { core: [18.959, 72.825, 12], limits: "R7888990" },
+  munich: { core: [48.144, 11.574, 7], coreRoads: ["secondary"], limits: "R62428" },
+  neworleans: { core: [29.953, -90.075, 7], coreRoads: ["secondary"], limits: "R131885" },
+  newyork: { core: [40.743, -73.986, 10], coreRoads: ["secondary"], limits: "R175905" },
+  nice: { core: [43.7, 7.28, 9], coreRoads: ["secondary"], limits: "R170100" },
+  oaxaca: { core: [17.061, -96.725, 7], coreRoads: ["secondary"] },
+  oslo: { core: [59.917, 10.725, 7], coreRoads: ["secondary"], limits: "R406091" },
+  panamacity: { core: [8.962, -79.535, 7], coreRoads: ["secondary"] },
+  paris: { core: [48.862, 2.339, 7], coreRoads: ["secondary"], limits: "R7444" },
+  patagonia: { core: [-51.723, -72.505, 22] },
+  perth: { core: [-31.959, 115.839, 18] },
+  prague: { core: [50.087, 14.415, 7], coreRoads: ["secondary"], limits: "R435514" },
+  queenstown: { core: [-45.02, 168.66, 19] },
+  quito: { core: [-0.21, -78.505, 7], coreRoads: ["secondary"], limits: "R113714" },
+  rio: { core: [-22.937, -43.194, 10], coreRoads: ["secondary"], limits: "R22076541" },
+  salvador: { core: [-12.975, -38.509, 7], coreRoads: ["secondary"], limits: "R362362" },
+  samarkand: { core: [39.661, 66.978, 7], coreRoads: ["secondary"], limits: "R15589846" },
+  sanfrancisco: { core: [37.792, -122.437, 7], coreRoads: ["secondary"], limits: "R111968" },
+  saopaulo: { core: [-23.559, -46.657, 7], coreRoads: ["secondary"], limits: "R298285" },
+  seoul: { core: [37.556, 126.986, 8], coreRoads: ["secondary"], limits: "R2297418" },
+  seville: { core: [37.389, -5.993, 7], coreRoads: ["secondary"], limits: "R342563" },
+  shanghai: { core: [31.224, 121.48, 7], coreRoads: ["secondary"], limits: "R913067" },
+  siemreap: { core: [13.408, 103.869, 9], coreRoads: ["secondary"], limits: "R13233283" },
+  stockholm: { core: [59.325, 18.086, 7], coreRoads: ["secondary"], limits: "R398021" },
+  stpetersburg: { core: [59.938, 30.323, 7], coreRoads: ["secondary"], limits: "R337422" },
+  taipei: { core: [25.051, 121.528, 7], coreRoads: ["secondary"], limits: "R1293250" },
+  tbilisi: { core: [41.698, 44.802, 7], coreRoads: ["secondary"], limits: "R1996871" },
+  toronto: { core: [43.655, -79.382, 7], coreRoads: ["secondary"], limits: "R324211" },
+  tunis: { core: [36.802, 10.175, 19], limits: "R8896976" },
+  ulaanbaatar: { core: [47.911, 106.916, 7], coreRoads: ["secondary"], limits: "R4479697" },
+  ushuaia: { core: [-54.809, -68.303, 23], limits: "R11347693" },
+  vancouver: { core: [49.277, -123.135, 12], limits: "R1852574" },
+  varanasi: { core: [25.309, 83.01, 7], coreRoads: ["secondary"], limits: "R1959916" },
+  venice: { core: [45.438, 12.342, 7], coreRoads: ["secondary"], limits: "R44741" },
+  victoriafalls: { core: [-17.918, 25.841, 9], coreRoads: ["secondary"] },
+  vienna: { core: [48.209, 16.367, 7], coreRoads: ["secondary"], limits: "R109166" },
+  vladivostok: { core: [43.099, 131.889, 11], limits: "R1704857" },
+  washingtondc: { core: [38.89, -77.034, 7], coreRoads: ["secondary"], limits: "R5396194" },
+  wellington: { core: [-41.297, 174.785, 7], coreRoads: ["secondary"], limits: "R4266321" },
+  windhoek: { core: [-22.559, 17.08, 7], coreRoads: ["secondary"], limits: "R8650326" },
+  xian: { core: [34.247, 108.955, 7], coreRoads: ["secondary"] },
+  yogyakarta: { core: [-7.802, 110.368, 19], limits: "R5616105" },
+  zanzibar: { core: [-6.151, 39.193, 7], coreRoads: ["secondary"] },
 };
 
 /* ---------- tiles ---------- */
@@ -576,8 +694,10 @@ async function buildCity(deck) {
   const inWater = (pt) => {
     const t = [...tiers].reverse().find((q) => pt[0] >= q.box[0] && pt[0] <= q.box[2] && pt[1] >= q.box[1] && pt[1] <= q.box[3]);
     if (!t) return null;
-    const hit = t.waterRings.some((r, i) => { const b = t.waterBoxes[i]; return pt[0] >= b[0] && pt[0] <= b[2] && pt[1] >= b[1] && pt[1] <= b[3] && winding(pt, r) !== 0; });
-    return hit ? t.name : null;
+    // summed over every ring, so an island (a hole, wound the other way) is land
+    let wn = 0;
+    t.waterRings.forEach((r, i) => { const b = t.waterBoxes[i]; if (pt[0] >= b[0] && pt[0] <= b[2] && pt[1] >= b[1] && pt[1] <= b[3]) wn += winding(pt, r); });
+    return wn !== 0 ? t.name : null;
   };
 
   // the city's limits, less where they run out to sea, across a lake or along a shore (the shore draws those)
