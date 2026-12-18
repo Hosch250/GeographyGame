@@ -9,15 +9,12 @@ the e2e suite (`--workers 4`).
 Order: shared pieces first (Dialog, which shrinks nine files), then atlas,
 account, game, home, feedback.
 
-## Shared: new `ui/` folder
+## Shared (done)
 
-| Component | Replaces |
-|---|---|
-| `Dialog` (backdrop, close, focus, title) | The hand-rolled dialogs in AccountDialog, AuthDialog, NameDialog, FeedbackDialog, AchievementDetail, GameOverCard, VisaGranted, TourMobile and MapModeControl |
-| `Toast` | Separate copies in AccountPage and HomePage |
-| `ThemeSwatch` | The duplicate `Swatch` in `atlas/AtlasPage.tsx` and `game/map/MapModeControl.tsx` |
-| `FormField` | `Field` in AuthDialog (FeedbackDialog and NameDialog can use it too) |
-| `Avatar`, `IconButton`, `SegmentedControl`, `StatusDot`, `GlassPanel`, `CollapseToggle`, `Brand` | Move out of `game/primitives/`: none of them is specific to games |
+- `ui/Dialog` is used by AccountDialog, AuthDialog, NameDialog, FeedbackDialog and AchievementDetail. GameOverCard, VisaGranted and TourMobile are full-screen overlays and sheets, not native dialogs, and MapModeControl is a popover, so those four keep their own markup.
+- `ui/Toast` (with `ui/toast.css`) is used on the home, account, game and header pages, in an error tone and a notice tone.
+- `atlas/ThemeSwatch` replaces the two `Swatch` copies.
+- Not done: moving `game/primitives/` out of `game/`. Their styles are scoped to the game page and nothing else uses them. Also not done: a shared `FormField`, since only AuthDialog uses one.
 
 ## Atlas page
 

@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
-import { createPortal } from "react-dom";
+import { useRef, useState, type FormEvent } from "react";
 import { sendFeedback, type FeedbackContext, type FeedbackKind } from "../api/feedback";
+import { Dialog } from "../ui/Dialog";
 import { useUser } from "../user/userContext";
 import "./feedback.css";
 
@@ -29,23 +29,11 @@ export default function FeedbackDialog({
   onClose(): void;
 }) {
   const { me } = useUser();
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const textRef = useRef<HTMLTextAreaElement>(null);
   const [kind, setKind] = useState<FeedbackKind>(context?.place ? "WrongFact" : "Idea");
   const [message, setMessage] = useState("");
   const [sending, setSending] = useState<Sending>("idle");
   const [error, setError] = useState<string>();
-
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
-      dialog.showModal();
-      textRef.current?.focus();
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
 
   const close = () => {
     onClose();
@@ -77,16 +65,14 @@ export default function FeedbackDialog({
     }
   };
 
-  return createPortal(
-    <dialog
-      ref={dialogRef}
+  return (
+    <Dialog
+      open={open}
+      portal
       className="feedback-dialog"
       aria-labelledby="feedback-title"
       onClose={close}
-      onClick={(ev) => {
-        // a click on the backdrop lands on the dialog element itself
-        if (ev.target === dialogRef.current) close();
-      }}
+      onOpen={() => textRef.current?.focus()}
     >
       {sending === "sent" ? (
         <div className="feedback-sent">
@@ -159,7 +145,6 @@ export default function FeedbackDialog({
           </div>
         </form>
       )}
-    </dialog>,
-    document.body,
+    </Dialog>
   );
 }

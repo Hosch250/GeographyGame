@@ -1,6 +1,7 @@
-import { useEffect, useState, type CSSProperties } from "react";
+import { useCallback, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import AuthDialog, { type AuthMode } from "../account/AuthDialog";
+import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
 import NameDialog from "./NameDialog";
 import "./SiteHeader.css";
@@ -57,11 +58,7 @@ function AuthButtons() {
   const [mode, setMode] = useState<AuthMode>();
   const [notice, setNotice] = useState<string>();
 
-  useEffect(() => {
-    if (!notice) return;
-    const timer = setTimeout(() => setNotice(undefined), 4000);
-    return () => clearTimeout(timer);
-  }, [notice]);
+  const dismiss = useCallback(() => setNotice(undefined), []);
 
   if (!me) return null;
 
@@ -87,11 +84,7 @@ function AuthButtons() {
         }}
         onClose={() => setMode(undefined)}
       />
-      {notice && (
-        <div className="header-toast" role="status" onClick={() => setNotice(undefined)}>
-          {notice}
-        </div>
-      )}
+      <Toast message={notice} onDismiss={dismiss} ms={4000} />
     </>
   );
 }

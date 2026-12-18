@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useState, type FormEvent, type ReactNode } from "react";
+import { Dialog } from "../ui/Dialog";
 import "./dialog.css";
 
 /** A small confirm dialog for the account page. `onConfirm` may throw: its message is shown and the dialog stays open. */
@@ -19,16 +20,8 @@ export default function AccountDialog({
   onConfirm(): Promise<void>;
   onClose(): void;
 }) {
-  const ref = useRef<HTMLDialogElement>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
-
-  useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog) return;
-    if (open && !dialog.open) dialog.showModal();
-    else if (!open && dialog.open) dialog.close();
-  }, [open]);
 
   const close = () => {
     setError(undefined);
@@ -51,16 +44,7 @@ export default function AccountDialog({
   };
 
   return (
-    <dialog
-      ref={ref}
-      className="acct-dialog"
-      aria-label={title}
-      onClose={close}
-      onClick={(ev) => {
-        // a click on the backdrop lands on the dialog element itself
-        if (ev.target === ref.current) close();
-      }}
-    >
+    <Dialog open={open} className="acct-dialog" aria-label={title} onClose={close}>
       <form onSubmit={submit}>
         <h3>{title}</h3>
         <p>{text}</p>
@@ -78,6 +62,6 @@ export default function AccountDialog({
           </button>
         </div>
       </form>
-    </dialog>
+    </Dialog>
   );
 }

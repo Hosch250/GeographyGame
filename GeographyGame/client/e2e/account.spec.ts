@@ -33,7 +33,7 @@ test.describe("a guest's account page", () => {
     await dialog.getByLabel("Password", { exact: true }).fill("correct horse 1");
     await dialog.getByRole("button", { name: "Create account" }).click();
 
-    await expect(page.locator(".acct-toast")).toHaveText("You're signed up as rowan");
+    await expect(page.locator(".toast")).toHaveText("You're signed up as rowan");
     await expect(passport(page)).toContainText("No. rowan");
     await expect(passport(page)).toContainText("Signed in as rowan");
     await expect(page.getByRole("button", { name: "Forget me on this device" })).toHaveCount(0);
@@ -50,7 +50,7 @@ test.describe("a guest's account page", () => {
     await dialog.getByLabel("Password", { exact: true }).fill("correct horse 1");
     await dialog.getByRole("button", { name: "Log in" }).click();
 
-    await expect(page.locator(".acct-toast")).toHaveText("Welcome back, Marlo");
+    await expect(page.locator(".toast")).toHaveText("Welcome back, Marlo");
     await expect(passport(page)).toContainText("Signed in as marlo");
     await expect(stat(page, "Games played")).toHaveText("7");
   });
@@ -64,7 +64,7 @@ test.describe("a guest's account page", () => {
     const dialog = page.getByRole("dialog", { name: "Forget me on this device?" });
     await dialog.getByRole("button", { name: "Forget me" }).click();
 
-    await expect(page.locator(".acct-toast")).toHaveText("This browser is a new player now");
+    await expect(page.locator(".toast")).toHaveText("This browser is a new player now");
     await expect(passport(page)).toContainText("No name yet");
     const me = await cookieUser();
     expect(me?.userId).toBeTruthy();
@@ -152,7 +152,7 @@ test.describe("a member's account page", () => {
 
     await dialog.getByLabel("Current password").fill("correct horse 1");
     await dialog.getByRole("button", { name: "Change password" }).click();
-    await expect(page.locator(".acct-toast")).toHaveText("Password changed");
+    await expect(page.locator(".toast")).toHaveText("Password changed");
     expect(fake.users.get(marlo.userId)?.password).toBe("brand new pass");
   });
 
@@ -176,7 +176,7 @@ test.describe("a member's account page", () => {
     await passport(page).getByRole("button", { name: "Log out" }).click();
     await page.getByRole("dialog", { name: "Log out of marlo?" }).getByRole("button", { name: "Log out" }).click();
 
-    await expect(page.locator(".acct-toast")).toHaveText("Logged out");
+    await expect(page.locator(".toast")).toHaveText("Logged out");
     await expect(passport(page)).toContainText("Guest");
     await expect(stat(page, "Games played")).toHaveText("0");
     const me = await cookieUser();

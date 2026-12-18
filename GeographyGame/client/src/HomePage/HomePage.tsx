@@ -1,8 +1,9 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { gamesApi } from "../api/games";
 import { GameMode } from "../api/types";
 import FeedbackLink from "../feedback/FeedbackLink";
+import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
 import OpenGamesPanel from "./components/OpenGamesPanel";
 import useJoinableGames from "./hooks/useJoinableGames";
@@ -44,12 +45,6 @@ export default function HomePage() {
     void refreshTour();
   }, [refresh, refreshTour]);
   const { pending, error, dismissError, create, join, quickJoin } = useLobbyActions(api, me, onListStale);
-
-  useEffect(() => {
-    if (!error) return;
-    const timer = setTimeout(dismissError, TOAST_MS);
-    return () => clearTimeout(timer);
-  }, [error, dismissError]);
 
   // nothing can be done until we know who the player is, and only one action runs at a time
   const disabled = !me || !!pending;
@@ -137,11 +132,7 @@ export default function HomePage() {
         onJoin={join}
         onQuickJoin={() => quickJoin(games, playable, gameMode)}
       />
-      {error && (
-        <div className="toast" role="status" onClick={dismissError}>
-          {error}
-        </div>
-      )}
+      <Toast message={error} onDismiss={dismissError} tone="error" ms={TOAST_MS} />
     </main>
   );
 }

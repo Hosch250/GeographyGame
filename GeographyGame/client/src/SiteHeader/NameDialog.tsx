@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
+import { Dialog } from "../ui/Dialog";
 
 const MAX_NAME_LENGTH = 40;
 
@@ -13,20 +14,8 @@ export default function NameDialog({
   onSave(name: string): void;
   onClose(): void;
 }) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [value, setValue] = useState(name);
-
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
-      dialog.showModal();
-      inputRef.current?.select();
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
 
   const submit = (ev: FormEvent) => {
     ev.preventDefault();
@@ -36,15 +25,12 @@ export default function NameDialog({
   };
 
   return (
-    <dialog
-      ref={dialogRef}
+    <Dialog
+      open={open}
       className="name-dialog"
       aria-labelledby="name-dialog-title"
       onClose={onClose}
-      onClick={(ev) => {
-        // a click on the backdrop lands on the dialog element itself
-        if (ev.target === dialogRef.current) onClose();
-      }}
+      onOpen={() => inputRef.current?.select()}
     >
       <form onSubmit={submit}>
         <h2 id="name-dialog-title">Your name</h2>
@@ -65,6 +51,6 @@ export default function NameDialog({
           </button>
         </div>
       </form>
-    </dialog>
+    </Dialog>
   );
 }

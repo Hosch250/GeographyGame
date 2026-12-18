@@ -61,22 +61,6 @@
   color: #1a1a1a;
 }
 
-.header-toast {
-  position: fixed;
-  left: 50%;
-  bottom: 28px;
-  z-index: 50;
-  transform: translateX(-50%);
-  background: #fff;
-  color: #1b2a41;
-  padding: 11px 18px;
-  border-radius: 12px;
-  font-size: 14px;
-  font-weight: 650;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-  cursor: pointer;
-}
-
 .player-pill {
   display: flex;
   align-items: center;

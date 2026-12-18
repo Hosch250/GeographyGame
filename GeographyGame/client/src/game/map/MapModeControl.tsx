@@ -3,21 +3,11 @@ import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, MONTHS, MONTHS_SHORT, RAIN_S
 import { ALT_STOPS } from "../../atlas/altitude";
 import { FILL_MODES } from "../../atlas/fillModes";
 import type { FillMode } from "../../atlas/MapView";
-import { patternMarkup, THEME_KEYS, themeOf } from "../../atlas/themes";
+import { ThemeSwatch } from "../../atlas/ThemeSwatch";
+import { THEME_KEYS, themeOf } from "../../atlas/themes";
 import { destinationFor } from "../../HomePage/destinations";
 import { useGame } from "../hooks/GameSessionContext";
 import { modesFor, shownMode, useMapMode } from "../hooks/useMapMode";
-
-function Swatch({ theme }: { theme: string }) {
-  const t = themeOf(theme);
-  const html = patternMarkup(`mm-${theme}`, [theme], t.base, () => t.ink).replace("<pattern ", '<pattern patternTransform="scale(.6875)" ');
-  return (
-    <svg width="22" height="14" aria-hidden="true">
-      <defs dangerouslySetInnerHTML={{ __html: html }} />
-      <rect width="22" height="14" fill={`url(#mm-${theme})`} />
-    </svg>
-  );
-}
 
 function Scale({ stops, log, ticks }: { stops: typeof TEMP_STOPS; log: boolean; ticks: [number, string][] }) {
   return (
@@ -51,7 +41,7 @@ function Key({ mode, month, setMonth }: { mode: FillMode; month: number; setMont
         <div className="mm-items">
           {THEME_KEYS.map((k) => (
             <span key={k} className="mm-it">
-              <Swatch theme={k} />
+              <ThemeSwatch theme={k} />
               {themeOf(k).name}
             </span>
           ))}

@@ -1,5 +1,6 @@
-import { useEffect, useId, useRef, useState, type FormEvent, type InputHTMLAttributes } from "react";
+import { useId, useState, type FormEvent, type InputHTMLAttributes } from "react";
 import { accountApi, PASSWORD_MIN_LENGTH, USERNAME_LENGTH, type SignedIn } from "../api/account";
+import { Dialog } from "../ui/Dialog";
 import { useUser } from "../user/userContext";
 import "./dialog.css";
 
@@ -70,7 +71,6 @@ export default function AuthDialog({
   onClose(): void;
 }) {
   const { me, switchTo } = useUser();
-  const ref = useRef<HTMLDialogElement>(null);
   const [mode, setMode] = useState(initialMode);
   const [username, setUsername] = useState("");
   const [current, setCurrent] = useState("");
@@ -78,13 +78,6 @@ export default function AuthDialog({
   const [show, setShow] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
-
-  useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog) return;
-    if (open && !dialog.open) dialog.showModal();
-    else if (!open && dialog.open) dialog.close();
-  }, [open]);
 
   const name = username.trim();
   const nameProblem = mode === "register" && name ? usernameProblem(name) : undefined;
@@ -140,16 +133,7 @@ export default function AuthDialog({
   const passwordType = show ? "text" : "password";
 
   return (
-    <dialog
-      ref={ref}
-      className="acct-dialog auth-dialog"
-      aria-label={text.title}
-      onClose={onClose}
-      onClick={(ev) => {
-        // a click on the backdrop lands on the dialog element itself
-        if (ev.target === ref.current) onClose();
-      }}
-    >
+    <Dialog open={open} className="acct-dialog auth-dialog" aria-label={text.title} onClose={onClose}>
       <form onSubmit={submit}>
         <h3>{text.title}</h3>
         <p>{text.lead}</p>
@@ -220,6 +204,6 @@ export default function AuthDialog({
           </p>
         )}
       </form>
-    </dialog>
+    </Dialog>
   );
 }

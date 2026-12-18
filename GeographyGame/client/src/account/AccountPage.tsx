@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import AchievementsSection from "../achievements/AchievementsSection";
 import { ACCOUNT_COLORS } from "../api/account";
+import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
 import { AccountDialogs, type AccountDialogKind } from "./AccountDialogs";
 import { AccountStats } from "./AccountStats";
@@ -29,11 +30,7 @@ export default function AccountPage() {
     if (loaded && hash === "#achievements") document.getElementById("achievements")?.scrollIntoView({ block: "start" });
   }, [loaded, hash]);
 
-  useEffect(() => {
-    if (!toast) return;
-    const timer = setTimeout(() => setToast(undefined), 2400);
-    return () => clearTimeout(timer);
-  }, [toast]);
+  const dismissToast = useCallback(() => setToast(undefined), []);
 
   if (error) {
     return (
@@ -113,11 +110,7 @@ export default function AccountPage() {
         }}
         onClose={() => setDialog(undefined)}
       />
-      {toast && (
-        <div className="acct-toast" role="status">
-          {toast}
-        </div>
-      )}
+      <Toast message={toast} onDismiss={dismissToast} ms={2400} />
     </main>
   );
 }

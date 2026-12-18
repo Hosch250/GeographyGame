@@ -8,7 +8,8 @@ import { MapView, type FillMode, type MapHandle, type RoutePath } from "./MapVie
 import { FILL_MODES } from "./fillModes";
 import { sameTarget, type Target } from "./target";
 import { LinkPostcard, Postcard } from "./Postcard";
-import { KIND_ORDER, LINK_ICON, LINK_KIND_NAME, linkKind, patternMarkup, THEME_KEYS, themeOf, type LinkKind } from "./themes";
+import { KIND_ORDER, LINK_ICON, LINK_KIND_NAME, linkKind, THEME_KEYS, themeOf, type LinkKind } from "./themes";
+import { ThemeSwatch } from "./ThemeSwatch";
 import "./atlas.css";
 
 type Tab = "place" | "transport" | "route";
@@ -24,17 +25,6 @@ function KindIcon({ kind }: { kind: LinkKind }) {
   return (
     <svg width="18" height="16" viewBox="-7 -7 14 14" aria-hidden="true">
       <g fill="none" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" dangerouslySetInnerHTML={{ __html: LINK_ICON[kind] }} />
-    </svg>
-  );
-}
-
-function Swatch({ theme }: { theme: string }) {
-  const t = themeOf(theme);
-  const html = patternMarkup(`sw-${theme}`, [theme], t.base, () => t.ink).replace("<pattern ", '<pattern patternTransform="scale(.6875)" ');
-  return (
-    <svg viewBox="0 0 22 14" width="22" height="14" aria-hidden="true">
-      <defs dangerouslySetInnerHTML={{ __html: html }} />
-      <rect width="22" height="14" fill={`url(#sw-${theme})`} />
     </svg>
   );
 }
@@ -596,7 +586,7 @@ function AtlasExplorer({ atlas }: { atlas: Atlas }) {
             {THEME_KEYS.map((k) => (
               <span key={k} className="it" onMouseEnter={() => setThemeHi(k)}>
                 <span className="sw">
-                  <Swatch theme={k} />
+                  <ThemeSwatch theme={k} />
                 </span>
                 {themeOf(k).name}
               </span>

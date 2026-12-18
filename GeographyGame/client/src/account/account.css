@@ -547,22 +547,6 @@
   color: var(--accent);
   font-family: Consolas, "Cascadia Mono", monospace;
 }
-.acct-toast {
-  position: fixed;
-  left: 50%;
-  bottom: 28px;
-  transform: translateX(-50%);
-  background: #fff;
-  color: #1b2a41;
-  padding: 11px 18px;
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 600;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-  z-index: 60;
-  max-width: 90vw;
-  text-align: center;
-}
 .acct :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;

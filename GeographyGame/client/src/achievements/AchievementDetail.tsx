@@ -1,8 +1,9 @@
-import { useEffect, useRef, type CSSProperties } from "react";
+import type { CSSProperties } from "react";
 import type { AchievementHints } from "../api/achievements";
 import { categoryOf, TIERS, TRIPLE_CROWN } from "./catalog";
 import Medal from "./Medal";
 import { deckLabel, formatDay, type AchievementItem } from "./model";
+import { Dialog } from "../ui/Dialog";
 
 /** How to earn an achievement, when it was earned, and what's done so far, in a dialog. */
 export default function AchievementDetail({
@@ -17,12 +18,6 @@ export default function AchievementDetail({
   hints: AchievementHints;
   onClose(): void;
 }) {
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const dialog = ref.current;
-    if (dialog && !dialog.open) dialog.showModal();
-  }, []);
-
   const { def, earned, progress } = item;
   const locked = !earned;
   const hidden = def.secret && locked;
@@ -112,16 +107,7 @@ export default function AchievementDetail({
   }
 
   return (
-    <dialog
-      ref={ref}
-      className="ach-detail"
-      aria-labelledby="ach-detail-title"
-      onClose={onClose}
-      onClick={(ev) => {
-        // a click on the backdrop lands on the dialog element itself
-        if (ev.target === ref.current) ref.current?.close();
-      }}
-    >
+    <Dialog className="ach-detail" aria-labelledby="ach-detail-title" onClose={onClose}>
       <div className="detail" style={{ "--c": cat.color } as CSSProperties}>
         <div className="detail-top">
           <Medal def={def} locked={locked} />
@@ -145,11 +131,11 @@ export default function AchievementDetail({
         </p>
         {!hidden && extra}
         <div className="acts">
-          <button type="button" autoFocus onClick={() => ref.current?.close()}>
+          <button type="button" autoFocus onClick={onClose}>
             Close
           </button>
         </div>
       </div>
-    </dialog>
+    </Dialog>
   );
 }

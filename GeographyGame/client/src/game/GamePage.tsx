@@ -8,6 +8,7 @@ import { GameMap } from "./map/GameMap";
 import { Brand } from "./primitives/Brand";
 import { GlassPanel } from "./primitives/GlassPanel";
 import { WaitingRoom } from "./states/WaitingRoom";
+import { Toast } from "../ui/Toast";
 import GameOver from "./GameOver";
 import "./game.css";
 
@@ -62,11 +63,7 @@ export default function GamePage() {
   return (
     <div className="gg">
       {content}
-      {session.actionError && (
-        <div className="toast game-toast" role="alert" onClick={session.clearActionError}>
-          {session.actionError}
-        </div>
-      )}
+      <Toast message={session.actionError} onDismiss={session.clearActionError} tone="error" className="game-toast" />
     </div>
   );
 }

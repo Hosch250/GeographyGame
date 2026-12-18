@@ -63,7 +63,7 @@ test.describe("signing up", () => {
     await dialog.getByLabel("Password", { exact: true }).fill("correct horse 1");
     await dialog.getByRole("button", { name: "Create account" }).click();
 
-    await expect(page.locator(".header-toast")).toHaveText("You're signed up as rowan");
+    await expect(page.locator(".toast")).toHaveText("You're signed up as rowan");
     await expect(dialog).toBeHidden();
     await expect(header(page).getByRole("button", { name: "Sign up" })).toBeHidden();
     await expect(header(page).getByRole("button", { name: "Log in" })).toBeHidden();
@@ -169,7 +169,7 @@ test.describe("logging in", () => {
     await dialog.getByLabel("Password", { exact: true }).fill("correct horse 1");
     await dialog.getByRole("button", { name: "Log in" }).click();
 
-    await expect(page.locator(".header-toast")).toHaveText("Welcome back, Marlo");
+    await expect(page.locator(".toast")).toHaveText("Welcome back, Marlo");
     await expect(header(page).getByRole("link", { name: /Marlo/ })).toBeVisible();
     expect(await cookieUser()).toEqual({ userId: marlo.userId, name: "Marlo", color: "#4f7fd1", username: "marlo" });
     // the next requests are made as the account
