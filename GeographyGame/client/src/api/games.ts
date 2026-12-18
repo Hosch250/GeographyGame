@@ -1,5 +1,5 @@
 import { request } from "./http";
-import type { Game, JoinableGame } from "./types";
+import { GameMode, type Game, type JoinableGame } from "./types";
 
 const ActionTypes = {
   PlayerJoin: 2,
@@ -20,7 +20,9 @@ export function gamesApi(userId: string) {
       return games.map((game) => ({ ...game, lastActiveOn: parseUtc(game.lastActiveOn) }));
     },
 
-    createGame: (tileSet: number) => request<Game>("POST", `api/games/create/${tileSet}`, userId, {}),
+    /** A Grand Tour game needs a visa for the deck; the server refuses it otherwise. */
+    createGame: (tileSet: number, mode: GameMode = GameMode.GrandTour) =>
+      request<Game>("POST", `api/games/create/${tileSet}${mode === GameMode.FreePlay ? `?mode=${mode}` : ""}`, userId, {}),
 
     /** `template` is required for a destination game (0-2), and must be left out of a continent game. */
     joinGame: (gameId: string, playerName: string, template?: number) =>

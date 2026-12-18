@@ -53,7 +53,18 @@ public enum TileSet
     MexicoCity = 23,
     CapeTown = 24,
 }
-public record CreateGameEvent(TileSet TileSet, List<Tile> Deck);
+/// <summary>
+/// How a game was started. Grand Tour games need a visa for the deck (<see cref="GrandTour"/>) and count towards the
+/// passport; Free play games are open on every deck and count for nothing.
+/// </summary>
+public enum GameMode
+{
+    GrandTour = 0,
+    FreePlay = 1,
+}
+
+/// <param name="Mode">Grand Tour unless set: games created before modes existed were all Grand Tour games.</param>
+public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = GameMode.GrandTour);
 
 /// <param name="Template">
 /// Destination games: the itinerary template (0-2) the player joins with. Every player but the host must pick one to
@@ -102,6 +113,8 @@ public class Game(Guid id)
 
     /// <summary>The deck the game was created with.</summary>
     public TileSet TileSet { get; private set; }
+
+    public GameMode Mode { get; private set; }
 
     /// <summary>The destination deck's rules (templates, full days, AM/PM-only places), or null for a continent game.</summary>
     public DestinationDeck? Destination { get; private set; }
@@ -223,6 +236,7 @@ public class Game(Guid id)
 
         isCreated = true;
         TileSet = ev.TileSet;
+        Mode = ev.Mode;
         Destination = DestinationDecks.For(ev.TileSet);
         Deck.AddRange(ev.Deck);
     }

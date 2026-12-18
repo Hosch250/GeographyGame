@@ -1,16 +1,13 @@
-import type { DeckScope } from "../hooks/useLobbyActions";
-
-const SCOPE_NOUN = { all: "game", chain: "border chain", trip: "trip" } as const;
-const SCOPE_RANDOM = { all: "with a random deck", chain: "in a random region", trip: "to a random destination" } as const;
-
+/** Joins the next open game, Grand Tour first; with none open, starts one on a random deck the player can play. */
 export default function QuickJoinButton({
-  scope,
+  tourFirst,
   openCount,
   disabled,
   pending,
   onClick,
 }: {
-  scope: DeckScope;
+  /** Whether a Grand Tour game is among the open ones. */
+  tourFirst: boolean;
   openCount: number;
   disabled: boolean;
   pending: boolean;
@@ -19,8 +16,8 @@ export default function QuickJoinButton({
   const subtitle = pending
     ? "Finding you a seat…"
     : openCount
-      ? `Join the next open ${SCOPE_NOUN[scope]} · ${openCount} waiting`
-      : `No open ${SCOPE_NOUN[scope]}s: starts one ${SCOPE_RANDOM[scope]}`;
+      ? `${tourFirst ? "Grand Tour first · " : ""}${openCount} open`
+      : "No open games: starts one with a random deck";
 
   return (
     <button type="button" className="quick-join" disabled={disabled} onClick={onClick}>

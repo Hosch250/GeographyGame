@@ -1,5 +1,5 @@
-import type { JoinableGame } from "../../api/types";
-import { scopeTileSets, type DeckScope, type PendingAction } from "../hooks/useLobbyActions";
+import { GameMode, type JoinableGame } from "../../api/types";
+import type { PendingAction } from "../hooks/useLobbyActions";
 import EmptyState from "./EmptyState";
 import OpenGameRow from "./OpenGameRow";
 import QuickJoinButton from "./QuickJoinButton";
@@ -10,7 +10,6 @@ export default function OpenGamesPanel({
   error,
   disabled,
   pending,
-  scope,
   onRefresh,
   onJoin,
   onQuickJoin,
@@ -20,19 +19,19 @@ export default function OpenGamesPanel({
   error: string | undefined;
   disabled: boolean;
   pending: PendingAction | undefined;
-  scope: DeckScope;
   onRefresh(): void;
   onJoin(gameId: string, tileSet: number): void;
   onQuickJoin(): void;
 }) {
   const firstLoad = loading && games.length === 0;
-  const tileSets = scopeTileSets(scope);
+  // one list for both modes, Grand Tour games first; the server leaves out those the player has no visa for
+  const sorted = [...games].sort((a, b) => a.mode - b.mode);
 
   return (
     <section className="open-games" aria-labelledby="open-games-title">
       <QuickJoinButton
-        scope={scope}
-        openCount={games.filter((game) => tileSets.includes(game.region)).length}
+        tourFirst={games.some((game) => game.mode === GameMode.GrandTour)}
+        openCount={games.length}
         disabled={disabled || firstLoad}
         pending={pending?.kind === "quick" && pending.tileSet === undefined}
         onClick={onQuickJoin}
@@ -54,7 +53,7 @@ export default function OpenGamesPanel({
         <p className="list-loading">Loading open games…</p>
       ) : games.length ? (
         <ul className="open-games-list">
-          {games.map((game) => (
+          {sorted.map((game) => (
             <OpenGameRow
               key={game.id}
               game={game}

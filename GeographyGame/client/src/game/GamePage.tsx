@@ -8,6 +8,7 @@ import { GameMap } from "./map/GameMap";
 import { Brand } from "./primitives/Brand";
 import { GlassPanel } from "./primitives/GlassPanel";
 import { WaitingRoom } from "./states/WaitingRoom";
+import VisaOnWin from "./VisaOnWin";
 import "./game.css";
 
 function Message({ title, text }: { title: string; text: string }) {
@@ -52,6 +53,7 @@ export default function GamePage() {
     content = (
       <GameSessionContext.Provider value={{ game, log: session.log, busy: session.busy, run: session.run }}>
         {game.gameState === GameState.NotStarted ? <WaitingRoom /> : <GameInProgress />}
+        <VisaOnWin game={game} />
       </GameSessionContext.Provider>
     );
   }

@@ -140,7 +140,7 @@ test.describe("waiting room", () => {
 
   test("a trip is joined with the template the visitor picks", async ({ page, fake, playAs }) => {
     const ash = fake.guest("Ash");
-    const game = fake.waitingGame(6, [{ userId: ash.userId, name: "Ash", template: 0 }], { destination: PERU, routeLength: 13 });
+    const game = fake.waitingGame(6, [{ userId: ash.userId, name: "Ash", template: 0 }], { destination: PERU, routeLength: 13, mode: 1 });
     const rowan = fake.guest("Rowan");
     await playAs(rowan);
     await page.goto(`/${game.id}`);
@@ -292,6 +292,39 @@ test.describe("playing", () => {
     await page.goto(`/${game.id}`);
 
     await expect(status(page)).toHaveText("Route complete. You win!");
+  });
+});
+
+test.describe("visa granted", () => {
+  test("a first Grand Tour win on a deck shows the visas it opens", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan", { stamps: [{ tileSet: 2, played: 1, won: 1 }] });
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 0 });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    const card = page.getByRole("dialog", { name: "Visa granted" });
+    await expect(card).toContainText("Europe is in your passport.");
+    await expect(card.locator(".vstamp b")).toHaveText(["Spain", "Iceland", "Berlin", "Rome"]);
+    await card.getByRole("button", { name: "See the tour" }).click();
+
+    await expect(page).toHaveURL("/?at=eu&fresh=spain,iceland,berlin,rome");
+    await expect(page.locator(".stage .node.fresh")).toHaveCount(4);
+  });
+
+  test("a later win, or a Free play win, shows no card", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan", { stamps: [{ tileSet: 2, played: 3, won: 2 }] });
+    const again = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 0 });
+    const free = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 0, mode: 1 });
+    await playAs(rowan);
+
+    await page.goto(`/${again.id}`);
+    await expect(status(page)).toHaveText("Route complete. You win!");
+    await expect.poll(() => fake.callsTo("GET", "api/tour").length).toBe(1);
+    await page.goto(`/${free.id}`);
+    await expect(status(page)).toHaveText("Route complete. You win!");
+
+    expect(fake.callsTo("GET", "api/tour")).toHaveLength(1);
+    await expect(page.getByRole("dialog", { name: "Visa granted" })).toHaveCount(0);
   });
 });
 

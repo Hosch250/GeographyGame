@@ -96,9 +96,9 @@ test.describe("a member's account page", () => {
         { tileSet: 4, played: 1, won: 0 },
       ],
       games: [
-        { id: "peru-game", tileSet: 6, result: "Waiting", players: 1, turns: 0, lastActiveOn: hoursAgo(1) },
-        { id: "europe-game", tileSet: 2, result: "Won", players: 3, turns: 14, lastActiveOn: hoursAgo(5) },
-        { id: "asia-game", tileSet: 4, result: "Lost", players: 2, turns: 1, lastActiveOn: hoursAgo(30) },
+        { id: "peru-game", tileSet: 6, result: "Waiting", players: 1, turns: 0, lastActiveOn: hoursAgo(1), mode: 0 },
+        { id: "europe-game", tileSet: 2, result: "Won", players: 3, turns: 14, lastActiveOn: hoursAgo(5), mode: 0 },
+        { id: "asia-game", tileSet: 4, result: "Lost", players: 2, turns: 1, lastActiveOn: hoursAgo(30), mode: 0 },
       ],
     });
     await playAs(marlo);

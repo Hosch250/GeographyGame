@@ -11,9 +11,11 @@ export type AccountGame = {
   /** Tiles the player drew: their turns in that game. */
   turns: number;
   lastActiveOn: Date;
+  /** Grand Tour or Free play (the API's GameMode); only Grand Tour games count towards the stats and stamps. */
+  mode: number;
 };
 
-/** Finished games and wins on one deck. */
+/** Finished Grand Tour games and wins on one deck. */
 export type AccountStamp = { tileSet: number; played: number; won: number };
 
 export type Account = {
@@ -22,7 +24,7 @@ export type Account = {
   since: Date;
   /** The login name, or null for a guest who hasn't signed up. */
   username: string | null;
-  /** Finished games the player was in at the end. */
+  /** Finished Grand Tour games the player was in at the end. */
   played: number;
   won: number;
   stamps: AccountStamp[];

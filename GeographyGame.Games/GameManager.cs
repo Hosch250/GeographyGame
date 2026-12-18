@@ -27,7 +27,7 @@ public class GameManager(ISqlContext sqlContext)
     // specific validation of all events is handled inside the game class
     private static readonly GameEventType[] AnyTimeEvents = [GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate];
 
-    public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName)
+    public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName, GameMode mode = GameMode.GrandTour)
     {
         var deck = tileSet switch
         {
@@ -44,7 +44,7 @@ public class GameManager(ISqlContext sqlContext)
         var dbRecord = new DbGame { Id = game.Id };
 
         var now = DateTime.UtcNow;
-        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck).ToJsonDocument()), isReplay: false, now), now);
+        AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode).ToJsonDocument()), isReplay: false, now), now);
         AppendEvent(dbRecord, Apply(game, new GameEvent(playerId, GameEventType.PlayerJoin, new PlayerJoinEvent(playerId, playerName).ToJsonDocument()), isReplay: false, now), now);
 
         sqlContext.Games.Add(dbRecord);
@@ -53,7 +53,8 @@ public class GameManager(ISqlContext sqlContext)
         return game;
     }
 
-    public async Task<Game> HandleEventAsync(Guid gameId, GameEvent gameEvent)
+    /// <param name="check">Runs on the loaded game before the event applies, to refuse it (a visa check on joining).</param>
+    public async Task<Game> HandleEventAsync(Guid gameId, GameEvent gameEvent, Func<Game, Task>? check = null)
     {
         if (gameEvent.Type == GameEventType.CreateGame)
         {
@@ -65,6 +66,11 @@ public class GameManager(ISqlContext sqlContext)
         if (!AnyTimeEvents.Contains(gameEvent.Type) && gameEvent.PlayerId != game.CurrentPlayer.Id)
         {
             throw new GameRuleException("Wait for your turn");
+        }
+
+        if (check is not null)
+        {
+            await check(game);
         }
 
         var now = DateTime.UtcNow;

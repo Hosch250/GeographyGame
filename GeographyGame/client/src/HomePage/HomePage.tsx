@@ -1,48 +1,47 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { gamesApi } from "../api/games";
+import { GameMode } from "../api/types";
 import FeedbackLink from "../feedback/FeedbackLink";
 import { useUser } from "../user/userContext";
-import DeckList from "./components/DeckList";
-import DeckPreview from "./components/DeckPreview";
-import { deckForTileSet, deckTileSet, visibleDeckGroups } from "./decks";
 import OpenGamesPanel from "./components/OpenGamesPanel";
 import useJoinableGames from "./hooks/useJoinableGames";
-import useLobbyActions, { scopeTileSets, type DeckScope } from "./hooks/useLobbyActions";
+import useLobbyActions from "./hooks/useLobbyActions";
+import type { TourMode } from "./tour/model";
+import TourBar from "./tour/TourBar";
+import TourPanel from "./tour/TourPanel";
+import TourView from "./tour/TourView";
+import useTour from "./tour/useTour";
 import "./lobby.css";
+import "./tour/tour.css";
 
 const TOAST_MS = 5000;
-/** The last game type picked on the lobby, so a returning player lands on the game they play. */
-const SCOPE_KEY = "lobby-mode";
-/** The last deck looked at, so the preview opens on it again. */
-const DECK_KEY = "lobby-deck";
 
-const readScope = (): DeckScope => {
-  const stored = localStorage.getItem(SCOPE_KEY);
-  return stored === "chain" || stored === "trip" ? stored : "all";
-};
-
-const HEADINGS: Record<DeckScope, { title: string; lead: string }> = {
-  all: {
-    title: "Pick a deck.",
-    lead: "Chain ten neighbouring countries across a continent, or plan an eight-day trip through a country or a city. 2 to 4 players.",
+const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
+  tour: {
+    title: "The Grand Tour.",
+    lead: "Win a game on a deck to earn visas for the decks inside it: Europe opens Spain, Iceland, Berlin and Rome. Every game you finish stamps your passport. 2 to 4 players.",
   },
-  chain: {
-    title: "Link 10 countries that border each other.",
-    lead: "Pick a region, draw tiles, swap them into your route and be the first to chain ten neighbours together. 2 to 4 players.",
-  },
-  trip: {
-    title: "Plan a trip, one stop at a time.",
-    lead: "Pick a country or a city and fill every morning, afternoon and full day with stops you can travel between. 2 to 4 players.",
+  free: {
+    title: "Free play.",
+    lead: "Every deck is open and anyone can join. Free play games don't earn passport stamps, visas or achievements. 2 to 4 players.",
   },
 };
 
+/**
+ * The home page: the Grand Tour tree, every time. Free play is one tap away and uses the same tree with every deck
+ * open. A visa card's "See the tour" lands here with ?at=<level>&fresh=<decks>, and the new decks pulse.
+ */
 export default function HomePage() {
   const { me } = useUser();
   const userId = me?.userId;
   const api = useMemo(() => (userId ? gamesApi(userId) : undefined), [userId]);
   const { games, loading, error: listError, refresh } = useJoinableGames(api);
-  const onListStale = useCallback(() => void refresh(), [refresh]);
+  const { tour, error: tourError, refresh: refreshTour } = useTour(userId);
+  const onListStale = useCallback(() => {
+    void refresh();
+    void refreshTour();
+  }, [refresh, refreshTour]);
   const { pending, error, dismissError, create, join, quickJoin } = useLobbyActions(api, me, onListStale);
 
   useEffect(() => {
@@ -54,38 +53,34 @@ export default function HomePage() {
   // nothing can be done until we know who the player is, and only one action runs at a time
   const disabled = !me || !!pending;
 
-  const [scope, setScopeState] = useState<DeckScope>(readScope);
-  const setScope = useCallback((next: DeckScope) => {
-    setScopeState(next);
-    localStorage.setItem(SCOPE_KEY, next);
+  const [params] = useSearchParams();
+  const [mode, setMode] = useState<TourMode>("tour");
+  const [at, setAt] = useState(() => params.get("at") ?? "world");
+  const [selected, setSelected] = useState(() => params.get("at") ?? "eu");
+  const [fresh, setFresh] = useState(() => new Set((params.get("fresh") ?? "").split(",").filter(Boolean)));
+  const onAt = useCallback((next: string) => {
+    setAt(next);
+    setFresh(new Set());
   }, []);
 
-  const [query, setQuery] = useState("");
-  const [picked, setPicked] = useState(() => Number(localStorage.getItem(DECK_KEY) ?? NaN));
-  // on a phone the preview covers the list once a deck is picked
-  const [previewing, setPreviewing] = useState(false);
-  const pick = useCallback((tileSet: number) => {
-    setPicked(tileSet);
-    setPreviewing(true);
-    localStorage.setItem(DECK_KEY, String(tileSet));
-  }, []);
+  // a level or deck from the address that the tree doesn't have falls back to the world
+  const level = tour && at !== "world" && !tour.byId[at] ? "world" : at;
+  const pick = tour?.byId[selected] ? selected : "eu";
+  const node = tour?.byId[pick];
+  const gameMode = mode === "free" ? GameMode.FreePlay : GameMode.GrandTour;
+  const tileSet = node?.tileSet ?? undefined;
+  const deckGames = games.filter((g) => g.region === tileSet && g.mode === gameMode);
 
-  const openCounts = useMemo(() => {
-    const counts = new Map<number, number>();
-    for (const game of games) counts.set(game.region, (counts.get(game.region) ?? 0) + 1);
-    return counts;
-  }, [games]);
-
-  // the picked deck while the filters still list it, otherwise the first deck they do
-  const visible = visibleDeckGroups(scope, query).flatMap((group) => group.decks);
-  const deck = visible.find((d) => deckTileSet(d) === picked) ?? visible[0] ?? deckForTileSet(picked);
-  const tileSet = deck ? deckTileSet(deck) : undefined;
+  // what the lobby-wide quick join may start when nothing is open: any built deck in Free play, a deck with a visa in Grand Tour
+  const playable = tour
+    ? tour.nodes.filter((n) => n.tileSet !== null && (mode === "free" || n.visa || n.played > 0)).map((n) => n.tileSet!)
+    : [];
 
   return (
-    <main className="lobby">
+    <main className="lobby lobby-tour">
       <div className="lobby-main">
         <div className="start-head">
-          <h1>{HEADINGS[scope].title}</h1>
+          <h1>{HEADINGS[mode].title}</h1>
           <div className="start-links">
             <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
               🧭 Atlas
@@ -93,41 +88,48 @@ export default function HomePage() {
             <FeedbackLink className="atlas-link" />
           </div>
         </div>
-        <p className="lead">{HEADINGS[scope].lead}</p>
-        <div className={`deck-browser${previewing ? " previewing" : ""}`}>
-          <DeckList
-            scope={scope}
-            onScopeChange={setScope}
-            query={query}
-            onQueryChange={setQuery}
-            selected={tileSet}
-            onSelect={pick}
-            openCounts={openCounts}
-          />
-          {deck && tileSet !== undefined && (
-            <DeckPreview
-              deck={deck}
-              openCount={openCounts.get(tileSet) ?? 0}
-              disabled={disabled}
-              creating={pending?.kind === "create" && pending.tileSet === tileSet}
-              joining={pending?.kind === "quick" && pending.tileSet === tileSet}
-              onCreate={() => create(tileSet)}
-              onQuickJoin={() => quickJoin(games, [tileSet], tileSet)}
-              onBack={() => setPreviewing(false)}
+        <p className="lead">{HEADINGS[mode].lead}</p>
+        <section className="tour" aria-label={mode === "tour" ? "Grand Tour" : "Free play"}>
+          <TourBar tour={tour} mode={mode} onMode={setMode} />
+          {tour && node ? (
+            <TourView
+              tour={tour}
+              mode={mode}
+              at={level}
+              selected={pick}
+              fresh={fresh}
+              onAt={onAt}
+              onSelect={setSelected}
+              panel={
+                <TourPanel
+                  tour={tour}
+                  mode={mode}
+                  id={pick}
+                  openCount={deckGames.length}
+                  disabled={disabled}
+                  creating={pending?.kind === "create" && pending.tileSet === tileSet}
+                  joining={pending?.kind === "quick" && pending.tileSet === tileSet}
+                  onPlay={() => tileSet !== undefined && create(tileSet, gameMode)}
+                  onQuickJoin={() => tileSet !== undefined && quickJoin(deckGames, [tileSet], gameMode, tileSet)}
+                />
+              }
             />
+          ) : (
+            <p className="tour-error" role={tourError ? "alert" : undefined}>
+              {tourError ? `Couldn't load the Grand Tour: ${tourError}` : "Loading the Grand Tour…"}
+            </p>
           )}
-        </div>
+        </section>
       </div>
       <OpenGamesPanel
         games={games}
         loading={loading}
         error={listError}
-        disabled={disabled}
+        disabled={disabled || !tour}
         pending={pending}
         onRefresh={refresh}
         onJoin={join}
-        scope={scope}
-        onQuickJoin={() => quickJoin(games, scopeTileSets(scope))}
+        onQuickJoin={() => quickJoin(games, playable, gameMode)}
       />
       {error && (
         <div className="toast" role="status" onClick={dismissError}>

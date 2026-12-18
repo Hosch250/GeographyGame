@@ -88,25 +88,34 @@ games.MapGet("/{id}", async (string id, ClaimsPrincipal user, [FromServices] Gam
     return Results.Ok(await queries.GetGameAsync(ParseGameId(id), GetUserId(user)));
 });
 
-games.MapGet("/joinable", async ([FromServices] GameQueries queries) =>
+games.MapGet("/joinable", async (ClaimsPrincipal user, [FromServices] GameQueries queries) =>
 {
-    return Results.Ok(await queries.GetJoinableGamesAsync());
+    return Results.Ok(await queries.GetJoinableGamesAsync(GetUserId(user)));
 });
 
-games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager) =>
+// ?mode=1 starts a Free play game; a Grand Tour game (the default) needs a visa for the deck
+games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromQuery] GameMode mode = GameMode.GrandTour) =>
 {
     if (!Enum.IsDefined(tileSet))
     {
         throw new GameRuleException($"Unknown tile set '{(int)tileSet}'");
     }
+    if (!Enum.IsDefined(mode))
+    {
+        throw new GameRuleException($"Unknown game mode '{(int)mode}'");
+    }
 
     var userId = GetUserId(context.User);
-    var game = await gameManager.CreateGameAsync(tileSet, userId, GetPlayerName(context));
+    if (mode == GameMode.GrandTour && GrandTour.For(tileSet)?.Kind != TourDeckKind.Continent)
+    {
+        (await Passport.LoadAsync(db, userId)).EnsureCanPlay(tileSet);
+    }
+    var game = await gameManager.CreateGameAsync(tileSet, userId, GetPlayerName(context), mode);
 
     return Results.Ok(new NetworkGame(game, userId));
 });
 
-games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] IHubContext<GameHub> gameHub) =>
+games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] IHubContext<GameHub> gameHub) =>
 {
     if (!Enum.IsDefined(eventType))
     {
@@ -114,7 +123,15 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
     }
 
     var userId = GetUserId(user);
-    var game = await gameManager.HandleEventAsync(ParseGameId(gameId), new GameEvent(userId, eventType, body));
+    // joining a Grand Tour game needs a visa for its deck, as starting one does
+    Func<Game, Task>? check = eventType != GameEventType.PlayerJoin ? null : async game =>
+    {
+        if (game.Mode == GameMode.GrandTour && GrandTour.For(game.TileSet)?.Kind != TourDeckKind.Continent && !game.Players.Any(p => p.Id == userId))
+        {
+            (await Passport.LoadAsync(db, userId)).EnsureCanPlay(game.TileSet);
+        }
+    };
+    var game = await gameManager.HandleEventAsync(ParseGameId(gameId), new GameEvent(userId, eventType, body), check);
 
     var friendlyId = game.Id.ToTinyUuid();
     await gameHub.Clients.Group(friendlyId).SendAsync("UpdateGame", friendlyId);
@@ -124,6 +141,7 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
 
 app.MapFeedback();
 app.MapAccount();
+app.MapTour();
 
 app.MapFallbackToFile("/index.html", new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
 

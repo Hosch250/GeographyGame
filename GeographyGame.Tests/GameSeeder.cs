@@ -16,16 +16,20 @@ internal sealed class GameSeeder
 
     public Game Game => game;
 
-    private GameSeeder(TileSet tileSet, List<Tile> deck, Guid host)
+    private GameSeeder(TileSet tileSet, List<Tile> deck, Guid host, GameMode mode)
     {
         Stored.Id = game.Id;
-        Record(host, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck));
+        Record(host, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode));
     }
 
-    /// <summary>A game where <paramref name="players"/> have joined, in order; the first is the host.</summary>
-    public static GameSeeder Joined(TileSet tileSet, List<Tile> deck, params Guid[] players)
+    /// <summary>A Grand Tour game where <paramref name="players"/> have joined, in order; the first is the host.</summary>
+    public static GameSeeder Joined(TileSet tileSet, List<Tile> deck, params Guid[] players) =>
+        JoinedIn(GameMode.GrandTour, tileSet, deck, players);
+
+    /// <summary>A game in <paramref name="mode"/> where <paramref name="players"/> have joined, in order; the first is the host.</summary>
+    public static GameSeeder JoinedIn(GameMode mode, TileSet tileSet, List<Tile> deck, params Guid[] players)
     {
-        var seeder = new GameSeeder(tileSet, deck, players[0]);
+        var seeder = new GameSeeder(tileSet, deck, players[0], mode);
         foreach (var player in players)
         {
             seeder.Record(player, GameEventType.PlayerJoin, new PlayerJoinEvent(player, $"P{player.ToString()[..4]}"));
@@ -33,10 +37,14 @@ internal sealed class GameSeeder
         return seeder;
     }
 
-    /// <summary>A continent game the player at <paramref name="winner"/> wins while seeding; the others lose.</summary>
-    public static GameSeeder Won(TileSet tileSet, int winner, params Guid[] players)
+    /// <summary>A Grand Tour continent game the player at <paramref name="winner"/> wins while seeding; the others lose.</summary>
+    public static GameSeeder Won(TileSet tileSet, int winner, params Guid[] players) =>
+        WonIn(GameMode.GrandTour, tileSet, winner, players);
+
+    /// <summary>A continent game in <paramref name="mode"/> the player at <paramref name="winner"/> wins while seeding.</summary>
+    public static GameSeeder WonIn(GameMode mode, TileSet tileSet, int winner, params Guid[] players)
     {
-        var seeder = Joined(tileSet, DeckWhereSeedingDealsAChain(players.Length, winner), players);
+        var seeder = JoinedIn(mode, tileSet, DeckWhereSeedingDealsAChain(players.Length, winner), players);
         seeder.Record(players[0], GameEventType.StartGame, new StartGameEvent());
         while (seeder.game.WinningPlayer is null)
         {

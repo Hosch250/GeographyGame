@@ -2,7 +2,8 @@ import type { BrowserContext, Route } from "@playwright/test";
 import { FAKE_API } from "../playwright.config";
 import type { AccountGame, AccountStamp } from "../src/api/account";
 import type { FeedbackItem } from "../src/api/feedback";
-import type { Destination, Game, GameActivity, PlayerHand, Tile } from "../src/api/types";
+import type { Destination, Game, GameActivity, GameMode, PlayerHand, Tile } from "../src/api/types";
+import { TOUR_TREE } from "./tourTree";
 
 /**
  * A stand-in for the GeographyGame API, answering the client's requests inside the browser. It keeps just enough state
@@ -39,6 +40,8 @@ export type FakeGame = {
   activity: GameActivity[];
   destination: Destination | null;
   routeLength: number;
+  /** 0 Grand Tour, 1 Free play. */
+  mode: GameMode;
   /** Draw, play and discard (action types 4 to 6): the test scripts what each does to the game. */
   onMove?(type: number, body: Record<string, unknown>, userId: string, game: FakeGame): void;
 };
@@ -60,7 +63,7 @@ export const utc = (date: Date) => date.toISOString().replace("Z", "");
 export class FakeApi {
   readonly users = new Map<string, FakeUser>();
   readonly games = new Map<string, FakeGame>();
-  joinable: { id: string; region: number; playerCount: number; lastActiveOn: string }[] = [];
+  joinable: { id: string; region: number; playerCount: number; lastActiveOn: string; mode: GameMode }[] = [];
   readonly feedback: (Omit<FeedbackItem, "createdOn" | "resolvedOn"> & { createdOn: string; resolvedOn: string | null })[] = [];
   /** Every request the page made, oldest first. */
   readonly calls: Call[] = [];
@@ -113,6 +116,7 @@ export class FakeApi {
       activity: [],
       destination: null,
       routeLength: 10,
+      mode: 0,
       ...extra,
     });
   }
@@ -141,6 +145,7 @@ export class FakeApi {
       activity: game.activity,
       destination: game.destination,
       routeLength: game.routeLength,
+      mode: game.mode,
     };
   }
 
@@ -225,9 +230,15 @@ export class FakeApi {
 
     if (method === "GET" && path === "api/games/joinable") return ok(this.joinable);
 
+    if (method === "GET" && path === "api/tour") return ok({ decks: this.tour(user) });
+
     const create = path.match(/^api\/games\/create\/(\d+)$/);
     if (method === "POST" && create) {
-      const game = this.waitingGame(Number(create[1]), [{ userId, name: user.name, template: null }]);
+      const tileSet = Number(create[1]);
+      const mode = Number(query.get("mode") ?? 0) as GameMode;
+      const closed = mode === 0 ? this.visaNeeded(user, tileSet) : null;
+      if (closed) return problem(400, closed);
+      const game = this.waitingGame(tileSet, [{ userId, name: user.name, template: null }], { mode });
       return ok(this.view(game, userId));
     }
 
@@ -251,12 +262,15 @@ export class FakeApi {
   private act(game: FakeGame, type: number, body: Record<string, unknown>, userId: string): Reply | undefined {
     const seat = game.seats.findIndex((s) => s.userId === userId);
     switch (type) {
-      case ActionType.Join:
+      case ActionType.Join: {
         if (seat !== -1) return problem(400, "You are already in the game");
+        const closed = game.mode === 0 ? this.visaNeeded(this.users.get(userId)!, game.tileSet) : null;
+        if (closed) return problem(400, closed);
         if (game.seats.length >= 4) return problem(400, "Player limit hit");
         if (game.destination && body.template == null) return problem(400, "Pick a template to join");
         game.seats.push({ userId, name: String(body.name ?? ""), template: (body.template as number) ?? null });
         return;
+      }
       case ActionType.Leave:
         game.seats.splice(seat, 1);
         return;
@@ -275,6 +289,32 @@ export class FakeApi {
         game.onMove(type, body, userId, game);
         return;
     }
+  }
+
+  /** /api/tour for `user`: the tree with their stamps, and visas worked out as GrandTour.cs does. */
+  tour(user: FakeUser) {
+    const won = (tileSet: number | null) => tileSet !== null && (user.stamps.find((s) => s.tileSet === tileSet)?.won ?? 0) > 0;
+    const byId = new Map(TOUR_TREE.map((row) => [row[0], row]));
+    const visa = (id: string): boolean => {
+      const [, , kind, parents] = byId.get(id)!;
+      return kind === 0 || parents.every((p) => (byId.get(p)![4] === null ? visa(p) : won(byId.get(p)![4])));
+    };
+    return TOUR_TREE.map(([id, name, kind, parents, tileSet]) => {
+      const stamp = user.stamps.find((s) => s.tileSet === tileSet);
+      return { id, name, kind, parents, tileSet, played: stamp?.played ?? 0, won: stamp?.won ?? 0, visa: visa(id) };
+    });
+  }
+
+  /** Why `user` can't play a Grand Tour game on `tileSet`, as the server words it, or null if they can. */
+  private visaNeeded(user: FakeUser, tileSet: number) {
+    const decks = this.tour(user);
+    const deck = decks.find((d) => d.tileSet === tileSet);
+    if (!deck || deck.visa || deck.played > 0) return null;
+    const byId = new Map(decks.map((d) => [d.id, d]));
+    const needs = (id: string): typeof decks => byId.get(id)!.parents.flatMap((p) => (byId.get(p)!.tileSet === null ? needs(p) : [byId.get(p)!]));
+    const missing = [...new Set(needs(deck.id).filter((d) => d.won === 0).map((d) => d.name))];
+    const names = missing.length > 1 ? `${missing.slice(0, -1).join(", ")} and ${missing[missing.length - 1]}` : missing[0];
+    return `Win a game on ${names} to get a visa for ${deck.name}.`;
   }
 
   private account(method: string, path: string, user: FakeUser, body: Record<string, unknown>): Reply {

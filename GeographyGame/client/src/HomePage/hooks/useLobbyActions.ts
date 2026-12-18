@@ -2,18 +2,8 @@ import { useCallback, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import type { GamesApi } from "../../api/games";
 import { ApiError } from "../../api/http";
-import type { JoinableGame, Me } from "../../api/types";
-import { DESTINATIONS, destinationFor, gameRegionFor } from "../destinations";
-import { availableRegions } from "../regions";
-
-/** Which decks the lobby is showing: every deck, the border chains (continents) or the trips (destinations). */
-export type DeckScope = "all" | "chain" | "trip";
-
-/** The decks a scope covers, by TileSet. */
-export const scopeTileSets = (scope: DeckScope) => [
-  ...(scope === "trip" ? [] : availableRegions().map((r) => r.tileSet)),
-  ...(scope === "chain" ? [] : DESTINATIONS.map((d) => d.tileSet)),
-];
+import { GameMode, type JoinableGame, type Me } from "../../api/types";
+import { destinationFor, gameRegionFor } from "../destinations";
 
 export type PendingAction =
   | { kind: "create"; tileSet: number }
@@ -59,10 +49,10 @@ export default function useLobbyActions(
   );
 
   const create = useCallback(
-    (tileSet: number) =>
+    (tileSet: number, mode: GameMode = GameMode.GrandTour) =>
       run({ kind: "create", tileSet }, async (api) => {
         try {
-          return (await api.createGame(tileSet)).id;
+          return (await api.createGame(tileSet, mode)).id;
         } catch (e) {
           throw new Error(`Couldn't create a ${gameRegionFor(tileSet).name} game: ${messageOf(e)}`);
         }
@@ -87,15 +77,15 @@ export default function useLobbyActions(
   );
 
   /**
-   * Join the most recently active open game of one of `tileSets`; fall through on races; otherwise start one with a
-   * random deck of them. `deck` marks a single deck's quick join, for its pending state.
+   * Join one of `games`: Grand Tour games first, then Free play, most recently active first; fall through on races;
+   * otherwise start a game of `mode` with a random deck of `createFrom`. `deck` marks a single deck's quick join,
+   * for its pending state. The server only lists Grand Tour games the player has a visa for.
    */
   const quickJoin = useCallback(
-    (games: JoinableGame[], tileSets: number[], deck?: number) =>
+    (games: JoinableGame[], createFrom: number[], mode: GameMode, deck?: number) =>
       run({ kind: "quick", tileSet: deck }, async (api, me) => {
-        const candidates = games
-          .filter((game) => tileSets.includes(game.region))
-          .sort((a, b) => b.lastActiveOn.getTime() - a.lastActiveOn.getTime())
+        const candidates = [...games]
+          .sort((a, b) => a.mode - b.mode || b.lastActiveOn.getTime() - a.lastActiveOn.getTime())
           .slice(0, QUICK_JOIN_ATTEMPTS);
 
         for (const game of candidates) {
@@ -110,7 +100,8 @@ export default function useLobbyActions(
           }
         }
 
-        return (await api.createGame(tileSets[Math.floor(Math.random() * tileSets.length)])).id;
+        if (!createFrom.length) throw new Error("There's no deck you can start a game on yet.");
+        return (await api.createGame(createFrom[Math.floor(Math.random() * createFrom.length)], mode)).id;
       }),
     [run],
   );

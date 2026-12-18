@@ -9,11 +9,20 @@ export type Me = {
   username?: string;
 };
 
+/** How a game was started (the API's GameMode): Grand Tour games need visas and earn stamps; Free play earns nothing. */
+export const GameMode = {
+  GrandTour: 0,
+  FreePlay: 1,
+} as const;
+export type GameMode = (typeof GameMode)[keyof typeof GameMode];
+
+/** An open game. The server leaves out Grand Tour games on decks the player has no visa for. */
 export type JoinableGame = {
   id: string;
   region: number;
   playerCount: number;
   lastActiveOn: Date;
+  mode: GameMode;
 };
 
 export type Player = {
@@ -86,6 +95,8 @@ export type Game = {
   destination: Destination | null;
   /** Stops in every route: 10 for a continent, the trip's slots for a destination. */
   routeLength: number;
+  /** Grand Tour or Free play: only a Grand Tour win earns visas. */
+  mode: GameMode;
 };
 
 export const ActivityType = {

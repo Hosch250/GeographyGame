@@ -5,7 +5,8 @@ using Microsoft.EntityFrameworkCore;
 
 namespace GeographyGame;
 
-public record JoinableGame(string Id, TileSet Region, int PlayerCount, DateTime LastActiveOn);
+/// <param name="Mode">Grand Tour or Free play. Grand Tour games on decks the player has no visa for aren't listed.</param>
+public record JoinableGame(string Id, TileSet Region, int PlayerCount, DateTime LastActiveOn, GameMode Mode);
 
 public enum GameState
 {
@@ -51,7 +52,8 @@ public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Pla
 
 /// <param name="Destination">The destination deck's rules, or null for a continent game.</param>
 /// <param name="RouteLength">Stops in every route: 10 for a continent, the trip's slots for a destination.</param>
-public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength)
+/// <param name="Mode">Grand Tour or Free play: only a Grand Tour win earns visas.</param>
+public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength, GameMode Mode)
 {
     /// <summary>Only the latest entries are sent; the feed shows fewer than this.</summary>
     public const int MaxActivity = 100;
@@ -70,7 +72,8 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         game.WinningPlayerIndex,
         GetActivity(game, me),
         game.Destination is { } destination ? new NetworkDestination(destination) : null,
-        game.RouteLength) { }
+        game.RouteLength,
+        game.Mode) { }
 
     private static NetworkActivity[] GetActivity(Game game, Guid me) =>
         game.Activity
@@ -136,7 +139,8 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
     private static readonly int[] StartedEventTypes =
         [(int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile];
 
-    public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync()
+    /// <summary>Open games the player may join: every Free play game, and Grand Tour games on decks they have a visa for.</summary>
+    public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync(Guid playerId)
     {
         var games = await sqlContext.Games
             .Where(w => !w.Events.Any(e => StartedEventTypes.Contains(e.EventType)))
@@ -151,13 +155,18 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
             .OrderByDescending(o => o.LastActiveOn)
             .ToListAsync();
 
-        return games
+        var open = games
             .Where(w => w.CreateEventData is not null)
-            .Select(s => new JoinableGame(
-                s.Id.ToTinyUuid(),
-                s.CreateEventData!.FromJsonDocument<CreateGameEvent>().TileSet,
-                s.PlayerCount,
-                s.LastActiveOn))
+            .Select(s => (Game: s, Create: s.CreateEventData!.FromJsonDocument<CreateGameEvent>()))
+            .ToList();
+
+        // continents are open to everyone, so the passport is only replayed when a Grand Tour game needs a visa
+        bool NeedsVisa(CreateGameEvent create) => create.Mode == GameMode.GrandTour && GrandTour.For(create.TileSet)?.Kind != TourDeckKind.Continent;
+        var passport = open.Any(o => NeedsVisa(o.Create)) ? await Passport.LoadAsync(sqlContext, playerId) : null;
+
+        return open
+            .Where(o => !NeedsVisa(o.Create) || passport!.CanPlay(o.Create.TileSet))
+            .Select(o => new JoinableGame(o.Game.Id.ToTinyUuid(), o.Create.TileSet, o.Game.PlayerCount, o.Game.LastActiveOn, o.Create.Mode))
             .ToList();
     }
 

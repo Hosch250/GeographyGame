@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { MAX_PLAYERS, type JoinableGame } from "../../api/types";
+import { GameMode, MAX_PLAYERS, type JoinableGame } from "../../api/types";
 import { gameRegionFor } from "../destinations";
 import { activeAgo, roomCode } from "../utils/format";
 import RegionArt from "./RegionArt";
@@ -23,7 +23,9 @@ export default function OpenGameRow({
       <RegionArt region={region} tone="dark" />
       <div className="info">
         <b>
-          {region.name} <small>· {roomCode(game.id)}</small>
+          {region.name}
+          {game.mode === GameMode.FreePlay ? <span className="badge free">🎲 Free play</span> : <span className="badge tour">🛂 Grand Tour</span>}{" "}
+          <small>· {roomCode(game.id)}</small>
         </b>
         <small>
           {game.playerCount} of {MAX_PLAYERS} players · active {activeAgo(game.lastActiveOn)}

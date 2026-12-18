@@ -1,0 +1,98 @@
+using GeographyGame.Database;
+using GeographyGame.Games;
+using Microsoft.EntityFrameworkCore;
+
+namespace GeographyGame;
+
+/// <summary>One game a player joined, as the account page and the Grand Tour see it.</summary>
+public sealed record PlayedGame(Guid Id, TileSet TileSet, GameMode Mode, GameResult Result, int Players, int Turns, DateTime LastActiveOn);
+
+/// <summary>
+/// A player's games, replayed from their events: the account page's stats and the Grand Tour's stamps and visas.
+/// Only finished Grand Tour games count towards stamps and visas; Free play games are listed but earn nothing.
+/// </summary>
+public sealed class Passport
+{
+    /// <summary>Games replayed, newest first. Older games aren't counted.</summary>
+    public const int MaxGames = 300;
+
+    private readonly Dictionary<TileSet, AccountStamp> stamps;
+
+    private Passport(List<PlayedGame> games, DateTime? firstEvent)
+    {
+        Games = games;
+        FirstEvent = firstEvent;
+        Finished = games.Where(g => g.Mode == GameMode.GrandTour && g.Result is GameResult.Won or GameResult.Lost).ToList();
+        stamps = Finished
+            .GroupBy(g => g.TileSet)
+            .ToDictionary(group => group.Key, group => new AccountStamp(group.Key, group.Count(), group.Count(g => g.Result == GameResult.Won)));
+    }
+
+    /// <summary>Every game the player joined, newest activity first, either mode.</summary>
+    public IReadOnlyList<PlayedGame> Games { get; }
+
+    /// <summary>Finished Grand Tour games the player was still in at the end: the passport's games.</summary>
+    public IReadOnlyList<PlayedGame> Finished { get; }
+
+    /// <summary>When the player first did anything in a game, or null if they never joined one.</summary>
+    public DateTime? FirstEvent { get; }
+
+    public IReadOnlyCollection<AccountStamp> Stamps => stamps.Values;
+
+    public AccountStamp StampFor(TileSet tileSet) => stamps.GetValueOrDefault(tileSet) ?? new AccountStamp(tileSet, 0, 0);
+
+    public bool Won(TileSet tileSet) => StampFor(tileSet).Won > 0;
+
+    public bool Played(TileSet tileSet) => StampFor(tileSet).Played > 0;
+
+    public bool HasVisa(TourDeck deck) => GrandTour.HasVisa(deck, Won);
+
+    /// <summary>Whether the player may start or join a Grand Tour game on the deck.</summary>
+    public bool CanPlay(TileSet tileSet) => GrandTour.CanPlay(tileSet, Won, Played);
+
+    /// <summary>Throws the reason a Grand Tour game on the deck is closed to the player, if it is.</summary>
+    public void EnsureCanPlay(TileSet tileSet)
+    {
+        if (!CanPlay(tileSet))
+        {
+            throw new GameRuleException(GrandTour.VisaNeeded(tileSet, Won));
+        }
+    }
+
+    public static async Task<Passport> LoadAsync(ISqlContext db, Guid userId)
+    {
+        var joined = await db.Games
+            .Include(g => g.Events)
+            .Where(g => g.Events.Any(e => e.Actor == userId && e.EventType == (int)GameEventType.PlayerJoin))
+            .OrderByDescending(g => g.LastActiveOn)
+            .Take(MaxGames)
+            .AsNoTracking()
+            .ToListAsync();
+
+        var games = joined.Select(PlayedGame? (dbGame) =>
+        {
+            Game game;
+            try
+            {
+                game = GameManager.Replay(dbGame);
+            }
+            catch (GameRuleException)
+            {
+                // a game stored under older rules that no longer replays: leave it out rather than fail
+                return null;
+            }
+
+            var inGame = game.Players.Any(p => p.Id == userId);
+            var winner = game.WinningPlayer;
+            var result = winner is not null
+                ? winner.Id == userId ? GameResult.Won : inGame ? GameResult.Lost : GameResult.Left
+                : !inGame ? GameResult.Left : game.IsStarted ? GameResult.Playing : GameResult.Waiting;
+            var players = game.Activity.Where(a => a.Type == ActivityType.Joined).Select(a => a.PlayerId).Distinct().Count();
+            var turns = dbGame.Events.Count(e => e.Actor == userId && e.EventType == (int)GameEventType.DrawTile);
+            return new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, DateTime.SpecifyKind(dbGame.LastActiveOn, DateTimeKind.Utc));
+        }).OfType<PlayedGame>().ToList();
+
+        var firstEvent = joined.SelectMany(g => g.Events).Where(e => e.Actor == userId).Select(e => (DateTime?)e.CreatedOn).Min();
+        return new Passport(games, firstEvent);
+    }
+}

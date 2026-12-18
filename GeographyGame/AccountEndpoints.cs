@@ -24,13 +24,14 @@ public enum GameResult
 }
 
 /// <param name="Turns">Tiles the player drew: their turns in that game.</param>
-public record AccountGame(string Id, TileSet TileSet, [property: JsonConverter(typeof(JsonStringEnumConverter<GameResult>))] GameResult Result, int Players, int Turns, DateTime LastActiveOn);
+/// <param name="Mode">Grand Tour or Free play; only Grand Tour games count towards the stats and stamps.</param>
+public record AccountGame(string Id, TileSet TileSet, [property: JsonConverter(typeof(JsonStringEnumConverter<GameResult>))] GameResult Result, int Players, int Turns, DateTime LastActiveOn, GameMode Mode);
 
-/// <summary>Finished games and wins on one deck: its stamp in the passport.</summary>
+/// <summary>Finished Grand Tour games and wins on one deck: its stamp in the passport.</summary>
 public record AccountStamp(TileSet TileSet, int Played, int Won);
 
 /// <param name="Username">The login name, or null for a guest who hasn't signed up.</param>
-/// <param name="Played">Finished games the player was still in at the end (wins and losses).</param>
+/// <param name="Played">Finished Grand Tour games the player was still in at the end (wins and losses).</param>
 public record AccountView(
     string Name,
     string Color,
@@ -59,8 +60,6 @@ public static partial class AccountEndpoints
     /// <summary>The avatar colours a player can pick; the first is the default.</summary>
     public static readonly string[] Colors = ["#f5b13d", "#34c18a", "#4f7fd1", "#d65a5a", "#8a6bd1", "#e8823a"];
 
-    /// <summary>Games replayed for the stats, newest first. Older games aren't counted.</summary>
-    private const int MaxGames = 300;
     /// <summary>Games listed as recent.</summary>
     private const int RecentGames = 30;
 
@@ -265,56 +264,19 @@ public static partial class AccountEndpoints
 
     private static async Task<AccountView> BuildViewAsync(ISqlContext db, Account row)
     {
-        var userId = row.Id;
-        var joined = await db.Games
-            .Include(g => g.Events)
-            .Where(g => g.Events.Any(e => e.Actor == userId && e.EventType == (int)GameEventType.PlayerJoin))
-            .OrderByDescending(g => g.LastActiveOn)
-            .Take(MaxGames)
-            .AsNoTracking()
-            .ToListAsync();
-
-        var games = joined.Select(AccountGame? (dbGame) =>
-        {
-            GeographyGame.Games.Game game;
-            try
-            {
-                game = GameManager.Replay(dbGame);
-            }
-            catch (GameRuleException)
-            {
-                // a game stored under older rules that no longer replays: leave it out rather than fail the page
-                return null;
-            }
-
-            var inGame = game.Players.Any(p => p.Id == userId);
-            var winner = game.WinningPlayer;
-            var result = winner is not null
-                ? winner.Id == userId ? GameResult.Won : inGame ? GameResult.Lost : GameResult.Left
-                : !inGame ? GameResult.Left : game.IsStarted ? GameResult.Playing : GameResult.Waiting;
-            var players = game.Activity.Where(a => a.Type == ActivityType.Joined).Select(a => a.PlayerId).Distinct().Count();
-            var turns = dbGame.Events.Count(e => e.Actor == userId && e.EventType == (int)GameEventType.DrawTile);
-            return new AccountGame(game.Id.ToTinyUuid(), game.TileSet, result, players, turns, DateTime.SpecifyKind(dbGame.LastActiveOn, DateTimeKind.Utc));
-        }).OfType<AccountGame>().ToList();
-
-        var finished = games.Where(g => g.Result is GameResult.Won or GameResult.Lost).ToList();
-        var stamps = finished
-            .GroupBy(g => g.TileSet)
-            .Select(group => new AccountStamp(group.Key, group.Count(), group.Count(g => g.Result == GameResult.Won)))
-            .ToArray();
+        var passport = await Passport.LoadAsync(db, row.Id);
 
         // a player who played before opening their account has been playing since their first game
-        var firstGame = joined.SelectMany(g => g.Events).Where(e => e.Actor == userId).Select(e => (DateTime?)e.CreatedOn).Min();
-        var since = firstGame is { } first && first < row.CreatedOn ? first : row.CreatedOn;
+        var since = passport.FirstEvent is { } first && first < row.CreatedOn ? first : row.CreatedOn;
 
         return new AccountView(
             row.Name,
             row.Color,
             DateTime.SpecifyKind(since, DateTimeKind.Utc),
             row.Username,
-            finished.Count,
-            finished.Count(g => g.Result == GameResult.Won),
-            stamps,
-            [.. games.Take(RecentGames)]);
+            passport.Finished.Count,
+            passport.Finished.Count(g => g.Result == GameResult.Won),
+            [.. passport.Stamps],
+            [.. passport.Games.Take(RecentGames).Select(g => new AccountGame(g.Id.ToTinyUuid(), g.TileSet, g.Result, g.Players, g.Turns, g.LastActiveOn, g.Mode))]);
     }
 }

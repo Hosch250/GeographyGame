@@ -2,97 +2,126 @@ import type { Page } from "@playwright/test";
 import { utc } from "./fakeApi";
 import { expect, test } from "./fixtures";
 
-const preview = (page: Page) => page.locator("article.deck-preview");
-const deckList = (page: Page) => page.locator(".deck-list");
+const tour = (page: Page) => page.locator("section.tour");
+const panel = (page: Page) => page.getByRole("complementary", { name: "Deck details" });
+const stage = (page: Page) => tour(page).locator(".stage");
 const openGames = (page: Page) => page.getByRole("region", { name: /Open games/ });
 const minutesAgo = (m: number) => utc(new Date(Date.now() - m * 60_000));
+/** A deck's node on the level that's open. */
+const node = (page: Page, name: string) => stage(page).getByRole("button", { name: new RegExp(`^${name}\\b`) });
 
-test.describe("deck browser", () => {
-  test("previews the deck that's picked", async ({ page }) => {
+test.describe("Grand Tour", () => {
+  test("opens to the tree, where a new traveller holds the six continents' visas", async ({ page }) => {
     await page.goto("/");
 
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Pick a deck.");
-    await deckList(page).getByRole("button", { name: /^Peru/ }).click();
-
-    await expect(preview(page).getByRole("heading", { name: "Peru" })).toBeVisible();
-    await expect(preview(page).getByRole("region", { name: "Highlights" })).toContainText("Machu Picchu");
-    await expect(preview(page).getByText("No open games yet: start one and share the link.")).toBeVisible();
-    await expect(deckList(page).getByRole("button", { name: /^Peru/ })).toHaveAttribute("aria-current", "true");
-
-    await deckList(page).getByRole("button", { name: /^Europe chain/ }).click();
-    await expect(preview(page).getByRole("heading", { name: "Europe" })).toBeVisible();
-    await expect(preview(page).getByRole("region", { name: "How to play" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("The Grand Tour.");
+    await expect(page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Grand Tour/ })).toHaveAttribute("aria-pressed", "true");
+    await expect(tour(page).locator(".meter")).toContainText("Visas 6 of 25");
+    await expect(stage(page).locator(".node.open")).toHaveCount(6);
   });
 
-  test("remembers the last deck looked at", async ({ page }) => {
+  test("a continent opens its level, and a deck without a visa says what it needs", async ({ page }) => {
     await page.goto("/");
-    await deckList(page).getByRole("button", { name: /^Tokyo/ }).click();
-    await page.reload();
 
-    await expect(preview(page).getByRole("heading", { name: "Tokyo" })).toBeVisible();
+    await node(page, "Europe").click();
+    await expect(tour(page).getByRole("navigation", { name: "Where you are" })).toContainText("Europe");
+    await expect(node(page, "Spain")).toContainText("Win Europe");
+
+    await node(page, "Istanbul").click();
+    await expect(panel(page).getByRole("heading", { name: "Istanbul" })).toBeVisible();
+    await expect(panel(page)).toContainText("Visa needed");
+    await expect(panel(page).getByRole("listitem")).toHaveText(["Win a game on Europe", "Win a game on Asia"]);
+    await expect(panel(page).getByRole("button", { name: "Play Istanbul" })).toBeDisabled();
+
+    // Istanbul holds journeys, so it opened its own level; Back climbs to its first parent
+    await expect(tour(page).getByRole("navigation", { name: "Where you are" })).toContainText("Istanbul");
+    await tour(page).getByRole("button", { name: "‹ Back" }).click();
+    await expect(node(page, "Spain")).toBeVisible();
   });
 
-  test("searches decks and places", async ({ page }) => {
+  test("a win opens the decks inside, which can then be played", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan", { stamps: [{ tileSet: 2, played: 1, won: 1 }] });
+    await playAs(rowan);
     await page.goto("/");
-    const search = page.getByRole("searchbox", { name: "Search decks and places" });
 
-    await search.fill("Machu Picchu");
-    await expect(deckList(page).getByRole("button", { name: /^Peru/ })).toBeVisible();
-    await expect(deckList(page).getByRole("button", { name: /^Europe chain/ })).toHaveCount(0);
+    await expect(tour(page).locator(".meter")).toContainText("Stamps 1");
+    await node(page, "Europe").click();
+    await node(page, "Spain").click();
+    await expect(panel(page)).toContainText("Visa granted");
+    await panel(page).getByRole("button", { name: "Play Spain" }).click();
 
-    await search.fill("zzzz");
-    await expect(page.getByText("No deck matches “zzzz”.")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Waiting for players" })).toBeVisible();
+    expect(fake.callsTo("POST", "api/games/create/7")).toHaveLength(1);
+    expect([...fake.games.values()][0].mode).toBe(0);
   });
 
-  test("filters by game type, and remembers it", async ({ page }) => {
+  test("a planned deck is coming later, and its cities keep the visa it would need", async ({ page }) => {
     await page.goto("/");
-    const types = page.getByRole("group", { name: "Game type" });
 
-    await types.getByRole("button", { name: /Trips/ }).click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Plan a trip, one stop at a time.");
-    // the decks, not the game-type buttons above them
-    await expect(page.locator(".deck-items").getByRole("button", { name: /chain/ })).toHaveCount(0);
-    await expect(deckList(page).getByRole("button", { name: /^Cusco/ })).toBeVisible();
+    await node(page, "North America").click();
+    await node(page, "USA").click();
+    await expect(panel(page)).toContainText("Planned");
+    await expect(panel(page).getByRole("button", { name: "Coming later" })).toBeDisabled();
 
-    await page.reload();
-    await expect(types.getByRole("button", { name: /Trips/ })).toHaveAttribute("aria-pressed", "true");
+    await node(page, "Los Angeles").click();
+    await expect(panel(page).getByRole("listitem")).toHaveText(["Win a game on North America (until USA is built)"]);
+  });
 
-    await types.getByRole("button", { name: /Border chains/ }).click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Link 10 countries that border each other.");
-    await expect(deckList(page).getByRole("button", { name: /^Cusco/ })).toHaveCount(0);
+  test("Free play opens every deck and starts Free play games", async ({ page, fake, playAs }) => {
+    await playAs(fake.guest("Rowan"));
+    await page.goto("/");
+
+    await page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Free play/ }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Free play.");
+    await expect(tour(page).locator(".meter")).toHaveCount(0);
+    await node(page, "South America").click();
+    await node(page, "Peru").click();
+    await expect(panel(page)).toContainText("Free play games don't earn passport stamps");
+    await panel(page).getByRole("button", { name: "Play Peru" }).click();
+
+    await expect(page.getByRole("heading", { name: "Waiting for players" })).toBeVisible();
+    expect(fake.callsTo("POST", "api/games/create/6")).toHaveLength(1);
+    expect([...fake.games.values()][0].mode).toBe(1);
+  });
+
+  test("the map shows the decks as pins, zoomed to a continent", async ({ page }) => {
+    await page.goto("/");
+
+    await tour(page).getByRole("button", { name: "🗺️ Map" }).click();
+    await tour(page).locator(".focus").getByRole("button", { name: /South America/ }).click();
+    await tour(page).getByRole("button", { name: /^Cusco: Win Peru/ }).click();
+
+    await expect(panel(page).getByRole("heading", { name: "Cusco" })).toBeVisible();
+  });
+
+  test("a visa card's link opens the level with the new decks pulsing", async ({ page }) => {
+    await page.goto("/?at=eu&fresh=spain,iceland");
+
+    await expect(tour(page).getByRole("navigation", { name: "Where you are" }).locator("[aria-current]")).toHaveText("Europe");
+    await expect(stage(page).locator(".node.fresh")).toHaveCount(2);
   });
 });
 
 test.describe("starting and joining games", () => {
-  test("starts a game of the picked deck", async ({ page, fake, playAs }) => {
-    const rowan = fake.guest("Rowan");
-    await playAs(rowan);
-    await page.goto("/");
-
-    await deckList(page).getByRole("button", { name: /^Europe chain/ }).click();
-    await preview(page).getByRole("button", { name: "Start a game" }).click();
-
-    await expect(page.getByRole("heading", { name: "Waiting for players" })).toBeVisible();
-    expect(fake.callsTo("POST", "api/games/create/2")).toHaveLength(1);
-    const [game] = fake.games.values();
-    await expect(page).toHaveURL(`/${game.id}`);
-    await expect(page.locator(".seat").first()).toContainText("Rowan (you)");
-  });
-
-  test("lists open games and joins one", async ({ page, fake, playAs }) => {
+  test("lists open games, Grand Tour first, and joins one", async ({ page, fake, playAs }) => {
     const ash = fake.guest("Ash");
     const game = fake.waitingGame(2, [{ userId: ash.userId, name: "Ash", template: null }]);
-    fake.joinable = [{ id: game.id, region: 2, playerCount: 1, lastActiveOn: minutesAgo(3) }];
+    const free = fake.waitingGame(3, [], { mode: 1 });
+    fake.joinable = [
+      { id: free.id, region: 3, playerCount: 1, lastActiveOn: minutesAgo(1), mode: 1 },
+      { id: game.id, region: 2, playerCount: 1, lastActiveOn: minutesAgo(3), mode: 0 },
+    ];
     const rowan = fake.guest("Rowan");
     await playAs(rowan);
     await page.goto("/");
 
-    const row = openGames(page).getByRole("listitem");
-    await expect(row).toHaveCount(1);
-    await expect(row).toContainText("1 of 4 players · active 3 min ago");
-    await expect(deckList(page).getByRole("button", { name: /^Europe chain/ }).getByLabel("1 open game")).toBeVisible();
+    const rows = openGames(page).getByRole("listitem");
+    await expect(rows).toHaveCount(2);
+    await expect(rows.first()).toContainText("Europe🛂 Grand Tour");
+    await expect(rows.first()).toContainText("1 of 4 players · active 3 min ago");
+    await expect(rows.nth(1)).toContainText("🎲 Free play");
 
-    await row.getByRole("button", { name: /^Join Europe game/ }).click();
+    await rows.first().getByRole("button", { name: /^Join Europe game/ }).click();
 
     await expect(page).toHaveURL(`/${game.id}`);
     await expect(page.locator(".seat").nth(1)).toContainText("Rowan (you)");
@@ -101,8 +130,8 @@ test.describe("starting and joining games", () => {
 
   test("a trip is joined from its waiting room, where a template is picked", async ({ page, fake, playAs }) => {
     const ash = fake.guest("Ash");
-    const game = fake.waitingGame(6, [{ userId: ash.userId, name: "Ash", template: 0 }]);
-    fake.joinable = [{ id: game.id, region: 6, playerCount: 1, lastActiveOn: minutesAgo(1) }];
+    const game = fake.waitingGame(6, [{ userId: ash.userId, name: "Ash", template: 0 }], { mode: 1 });
+    fake.joinable = [{ id: game.id, region: 6, playerCount: 1, lastActiveOn: minutesAgo(1), mode: 1 }];
     await playAs(fake.guest("Rowan"));
     await page.goto("/");
 
@@ -114,7 +143,7 @@ test.describe("starting and joining games", () => {
 
   test("a game that filled up meanwhile is dropped from the list", async ({ page, fake, playAs }) => {
     const game = fake.waitingGame(3, []);
-    fake.joinable = [{ id: game.id, region: 3, playerCount: 3, lastActiveOn: minutesAgo(1) }];
+    fake.joinable = [{ id: game.id, region: 3, playerCount: 3, lastActiveOn: minutesAgo(1), mode: 0 }];
     fake.fail("POST", /\/act\/2$/, 400, "Player limit hit");
     await playAs(fake.guest("Rowan"));
     await page.goto("/");
@@ -128,25 +157,26 @@ test.describe("starting and joining games", () => {
     await expect(page).toHaveURL("/");
   });
 
-  test("the deck's quick join takes the most recently active open game", async ({ page, fake, playAs }) => {
+  test("a deck's join takes its most recently active open game", async ({ page, fake, playAs }) => {
     const older = fake.waitingGame(2, []);
     const newer = fake.waitingGame(2, []);
     const other = fake.waitingGame(4, []);
     fake.joinable = [
-      { id: older.id, region: 2, playerCount: 1, lastActiveOn: minutesAgo(20) },
-      { id: other.id, region: 4, playerCount: 1, lastActiveOn: minutesAgo(1) },
-      { id: newer.id, region: 2, playerCount: 2, lastActiveOn: minutesAgo(5) },
+      { id: older.id, region: 2, playerCount: 1, lastActiveOn: minutesAgo(20), mode: 0 },
+      { id: other.id, region: 4, playerCount: 1, lastActiveOn: minutesAgo(1), mode: 0 },
+      { id: newer.id, region: 2, playerCount: 2, lastActiveOn: minutesAgo(5), mode: 0 },
     ];
     await playAs(fake.guest("Rowan"));
     await page.goto("/");
 
-    await deckList(page).getByRole("button", { name: /^Europe chain/ }).click();
-    await preview(page).getByRole("button", { name: "Join an open game · 2 waiting" }).click();
+    await node(page, "Europe").click();
+    await stage(page).locator(".node.top").click();
+    await panel(page).getByRole("button", { name: "Join an open game · 2" }).click();
 
     await expect(page).toHaveURL(`/${newer.id}`);
   });
 
-  test("quick join with no open games starts one", async ({ page, fake, playAs }) => {
+  test("quick join with no open games starts a Grand Tour game on a deck with a visa", async ({ page, fake, playAs }) => {
     await playAs(fake.guest("Rowan"));
     await page.goto("/");
 
@@ -155,7 +185,9 @@ test.describe("starting and joining games", () => {
     await quick.click();
 
     await expect(page.getByRole("heading", { name: /Waiting for players/ })).toBeVisible();
-    expect(fake.callsTo("POST", /^api\/games\/create\/\d+$/)).toHaveLength(1);
+    const [call] = fake.callsTo("POST", /^api\/games\/create\/\d+$/);
+    // a new traveller holds only the continents' visas
+    expect(Number(call.path.split("/").pop())).toBeLessThanOrEqual(5);
   });
 
   test("an error starting a game is shown", async ({ page, fake, playAs }) => {
@@ -163,8 +195,7 @@ test.describe("starting and joining games", () => {
     await playAs(fake.guest("Rowan"));
     await page.goto("/");
 
-    await deckList(page).getByRole("button", { name: /^Europe chain/ }).click();
-    await preview(page).getByRole("button", { name: "Start a game" }).click();
+    await panel(page).getByRole("button", { name: "Play Europe" }).click();
 
     await expect(page.locator(".toast")).toHaveText("Couldn't create a Europe game: Out of tiles");
   });
@@ -175,15 +206,24 @@ test.describe("starting and joining games", () => {
 
     await expect(openGames(page).getByRole("alert")).toHaveText("Couldn't load open games: Service Unavailable");
   });
+
+  test("says so when the tour can't be loaded", async ({ page, fake }) => {
+    fake.fail("GET", /^api\/tour$/, 503, "Service Unavailable");
+    await page.goto("/");
+
+    await expect(tour(page).getByRole("alert")).toHaveText("Couldn't load the Grand Tour: Service Unavailable");
+  });
 });
 
-test("a phone shows the list, then the picked deck full screen @phone", async ({ page }) => {
+test("a phone shows the tour as one list, with a deck's details in a sheet @phone", async ({ page }) => {
   await page.goto("/");
 
-  await deckList(page).getByRole("button", { name: /^Cusco/ }).click();
-  await expect(preview(page).getByRole("heading", { name: "Cusco" })).toBeVisible();
+  await tour(page).getByRole("button", { name: /^Cusco\b/ }).click();
+  const sheet = page.getByRole("dialog", { name: "Deck details" });
+  await expect(sheet.getByRole("heading", { name: "Cusco" })).toBeVisible();
+  await expect(sheet).toContainText("Win a game on Peru");
 
-  await preview(page).getByRole("button", { name: "Back to all decks" }).click();
-  await expect(deckList(page).getByRole("button", { name: /^Cusco/ })).toBeVisible();
+  await sheet.getByRole("button", { name: "Close" }).click();
+  await expect(sheet).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
