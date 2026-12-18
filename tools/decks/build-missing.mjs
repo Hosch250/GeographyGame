@@ -1,6 +1,6 @@
 // Balances and exports every deck module in this folder that has no C# deck yet.
 //
-//   node build-missing.mjs [--list] [--no-balance] [balance.mjs options: --days 8 --target 4 --full auto ...]
+//   node build-missing.mjs [--list] [--no-balance] [balance.mjs options: --days 8 --target 5 --full auto ...]
 //
 // A deck module is any .mjs file here that exports meta.className and buildDeck (berlin.mjs and the like). If
 // GeographyGame.Games/Decks/<className>.cs is missing, the deck goes through balance.mjs, which tunes its copy
@@ -45,7 +45,7 @@ if (isMain(import.meta.url)) {
       }
       const r = await balanceDeck(name, {
         days: Number(args.days ?? 8),
-        target: Number(args.target ?? 4),
+        target: Number(args.target ?? 5),
         full: args.full ?? 'auto',
         candidates: String(args.candidates ?? '2,3').split(',').map(Number),
         games: Number(args.games ?? 2000),
