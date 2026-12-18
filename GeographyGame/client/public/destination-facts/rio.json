@@ -1,0 +1,490 @@
+{
+  "deck": "rio",
+  "title": "Rio de Janeiro",
+  "tiles": {
+    "CRI": {
+      "name": "Christ the Redeemer",
+      "icon": "✝️",
+      "blurb": "The 30-meter Art Deco Christ, arms open over the city from Corcovado.",
+      "at": [
+        -22.9519,
+        -43.2105
+      ]
+    },
+    "SUG": {
+      "name": "Sugarloaf at sunset",
+      "icon": "🌅",
+      "blurb": "A granite peak over Guanabara Bay at sunset.",
+      "at": [
+        -22.9486,
+        -43.1566
+      ]
+    },
+    "TRA": {
+      "name": "Corcovado rack railway",
+      "icon": "🚞",
+      "blurb": "A cog railway through the forest.",
+      "at": [
+        -22.94,
+        -43.199
+      ]
+    },
+    "MAR": {
+      "name": "Maracanã stadium tour",
+      "icon": "🏟️",
+      "blurb": "A legendary stadium.",
+      "at": [
+        -22.9122,
+        -43.2302
+      ]
+    },
+    "FUT": {
+      "name": "Football match at Maracanã",
+      "icon": "⚽",
+      "blurb": "A football match.",
+      "at": [
+        -22.9125,
+        -43.23
+      ]
+    },
+    "COP": {
+      "name": "Copacabana",
+      "icon": "🏖️",
+      "blurb": "The famous wave-pattern promenade.",
+      "at": [
+        -22.9711,
+        -43.1822
+      ]
+    },
+    "IPA": {
+      "name": "Ipanema",
+      "icon": "🏖️",
+      "blurb": "The beach of the song.",
+      "at": [
+        -22.9868,
+        -43.203
+      ]
+    },
+    "ARP": {
+      "name": "Arpoador sunset",
+      "icon": "🌅",
+      "blurb": "Applause for the sunset.",
+      "at": [
+        -22.9886,
+        -43.192
+      ]
+    },
+    "LEB": {
+      "name": "Leblon",
+      "icon": "🏖️",
+      "blurb": "An upscale beach.",
+      "at": [
+        -22.987,
+        -43.224
+      ]
+    },
+    "PRA": {
+      "name": "Prainha surf",
+      "icon": "🏄",
+      "blurb": "A wild surf beach.",
+      "at": [
+        -23.041,
+        -43.505
+      ]
+    },
+    "GRU": {
+      "name": "Grumari",
+      "icon": "🏖️",
+      "blurb": "An unspoiled beach.",
+      "at": [
+        -23.048,
+        -43.525
+      ]
+    },
+    "VBA": {
+      "name": "Barra da Tijuca",
+      "icon": "🏖️",
+      "blurb": "A long beach.",
+      "at": [
+        -23.01,
+        -43.365
+      ]
+    },
+    "VER": {
+      "name": "Praia Vermelha",
+      "icon": "🏖️",
+      "blurb": "A small beach.",
+      "at": [
+        -22.955,
+        -43.165
+      ]
+    },
+    "ESC": {
+      "name": "Selarón Steps",
+      "icon": "🪜",
+      "blurb": "Tiled stairs.",
+      "at": [
+        -22.9153,
+        -43.1791
+      ]
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "A cone-shaped cathedral.",
+      "at": [
+        -22.9108,
+        -43.1802
+      ]
+    },
+    "MUS": {
+      "name": "Museum of Tomorrow",
+      "icon": "🔭",
+      "blurb": "A futuristic museum.",
+      "at": [
+        -22.8945,
+        -43.1795
+      ]
+    },
+    "MRA": {
+      "name": "MAR art museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        -22.8965,
+        -43.182
+      ]
+    },
+    "BOU": {
+      "name": "Boulevard Olímpico murals",
+      "icon": "🎨",
+      "blurb": "Giant murals.",
+      "at": [
+        -22.895,
+        -43.185
+      ]
+    },
+    "TMU": {
+      "name": "Theatro Municipal",
+      "icon": "🎭",
+      "blurb": "A grand theater.",
+      "at": [
+        -22.909,
+        -43.1765
+      ]
+    },
+    "RGL": {
+      "name": "Real Gabinete Português de Leitura",
+      "icon": "📚",
+      "blurb": "A stunning reading room.",
+      "at": [
+        -22.9055,
+        -43.1825
+      ]
+    },
+    "COL": {
+      "name": "Confeitaria Colombo",
+      "icon": "☕",
+      "blurb": "A Belle Époque café.",
+      "at": [
+        -22.905,
+        -43.1785
+      ]
+    },
+    "CAN": {
+      "name": "Candelária Church",
+      "icon": "⛪",
+      "blurb": "A baroque church.",
+      "at": [
+        -22.901,
+        -43.1775
+      ]
+    },
+    "PDI": {
+      "name": "Praça XV and the Imperial Palace",
+      "icon": "🏛️",
+      "blurb": "Imperial palace square.",
+      "at": [
+        -22.903,
+        -43.174
+      ]
+    },
+    "LAP": {
+      "name": "Lapa arches",
+      "icon": "🌉",
+      "blurb": "White aqueduct arches.",
+      "at": [
+        -22.913,
+        -43.18
+      ]
+    },
+    "SAM": {
+      "name": "Samba night in Lapa",
+      "icon": "💃",
+      "blurb": "Samba clubs.",
+      "at": [
+        -22.914,
+        -43.181
+      ]
+    },
+    "STE": {
+      "name": "Santa Teresa",
+      "icon": "🏘️",
+      "blurb": "A hilltop bohemian district.",
+      "at": [
+        -22.92,
+        -43.188
+      ]
+    },
+    "BON": {
+      "name": "Santa Teresa tram",
+      "icon": "🚋",
+      "blurb": "A yellow tram.",
+      "at": [
+        -22.918,
+        -43.185
+      ]
+    },
+    "PAR": {
+      "name": "Parque das Ruínas",
+      "icon": "🏚️",
+      "blurb": "A ruined mansion.",
+      "at": [
+        -22.917,
+        -43.184
+      ]
+    },
+    "JAR": {
+      "name": "Botanical Garden",
+      "icon": "🌴",
+      "blurb": "Royal palms.",
+      "at": [
+        -22.967,
+        -43.224
+      ]
+    },
+    "LAG": {
+      "name": "Lagoa Rodrigo de Freitas",
+      "icon": "🏞️",
+      "blurb": "A lagoon.",
+      "at": [
+        -22.974,
+        -43.212
+      ]
+    },
+    "PLA": {
+      "name": "Parque Lage",
+      "icon": "🏛️",
+      "blurb": "A mansion in a forest.",
+      "at": [
+        -22.96,
+        -43.212
+      ]
+    },
+    "TIJ": {
+      "name": "Tijuca Forest hike",
+      "icon": "🌳",
+      "blurb": "Urban rainforest.",
+      "at": [
+        -22.95,
+        -43.28
+      ]
+    },
+    "DOI": {
+      "name": "Dois Irmãos hike",
+      "icon": "⛰️",
+      "blurb": "Twin peaks.",
+      "at": [
+        -22.989,
+        -43.238
+      ]
+    },
+    "PDA": {
+      "name": "Pedra da Gávea",
+      "icon": "🗿",
+      "blurb": "A giant rock.",
+      "at": [
+        -22.999,
+        -43.285
+      ]
+    },
+    "HAN": {
+      "name": "Hang-gliding from Pedra Bonita",
+      "icon": "🪂",
+      "blurb": "Hang-gliding.",
+      "at": [
+        -22.99,
+        -43.28
+      ]
+    },
+    "FAV": {
+      "name": "Favela tour in Rocinha or Vidigal",
+      "icon": "🏘️",
+      "blurb": "A favela tour.",
+      "at": [
+        -22.988,
+        -43.248
+      ]
+    },
+    "FEI": {
+      "name": "Hippie fair in Ipanema",
+      "icon": "🧺",
+      "blurb": "Sunday craft fair.",
+      "at": [
+        -22.984,
+        -43.198
+      ]
+    },
+    "CHU": {
+      "name": "Churrascaria dinner",
+      "icon": "🥩",
+      "blurb": "All-you-can-eat barbecue.",
+      "at": [
+        -22.965,
+        -43.18
+      ]
+    },
+    "CAI": {
+      "name": "Caipirinha at a beach kiosk",
+      "icon": "🍹",
+      "blurb": "Lime cocktail.",
+      "at": [
+        -22.975,
+        -43.186
+      ]
+    },
+    "FEJ": {
+      "name": "Feijoada Saturday",
+      "icon": "🍲",
+      "blurb": "Black bean stew.",
+      "at": [
+        -22.915,
+        -43.183
+      ]
+    },
+    "SCH": {
+      "name": "Samba school rehearsal",
+      "icon": "🥁",
+      "blurb": "Carnival rehearsal.",
+      "at": [
+        -22.91,
+        -43.2
+      ]
+    },
+    "BOT": {
+      "name": "Botafogo bars",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        -22.95,
+        -43.185
+      ]
+    },
+    "MAC": {
+      "name": "Niterói Contemporary Art Museum",
+      "icon": "🛸",
+      "blurb": "A flying saucer museum.",
+      "at": [
+        -22.9075,
+        -43.126
+      ]
+    },
+    "ITA": {
+      "name": "Itacoatiara beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -22.975,
+        -43.035
+      ]
+    },
+    "PET": {
+      "name": "Petrópolis",
+      "icon": "🏰",
+      "blurb": "The imperial city.",
+      "at": [
+        -22.505,
+        -43.179
+      ]
+    },
+    "ILH": {
+      "name": "Ilha Grande",
+      "icon": "🏝️",
+      "blurb": "A car-free island.",
+      "at": [
+        -23.14,
+        -44.23
+      ]
+    },
+    "PTY": {
+      "name": "Paraty",
+      "icon": "🏘️",
+      "blurb": "A colonial town.",
+      "at": [
+        -23.2178,
+        -44.7131
+      ]
+    },
+    "BUZ": {
+      "name": "Búzios",
+      "icon": "🏖️",
+      "blurb": "A beach resort.",
+      "at": [
+        -22.747,
+        -41.882
+      ]
+    },
+    "ARR": {
+      "name": "Arraial do Cabo",
+      "icon": "🏖️",
+      "blurb": "Turquoise water.",
+      "at": [
+        -22.966,
+        -42.027
+      ]
+    },
+    "ITP": {
+      "name": "Itatiaia National Park",
+      "icon": "⛰️",
+      "blurb": "Brazil's first national park.",
+      "at": [
+        -22.45,
+        -44.61
+      ]
+    },
+    "GIG": {
+      "name": "Galeão Airport",
+      "icon": "✈️",
+      "blurb": "Rio's airport.",
+      "at": [
+        -22.81,
+        -43.2506
+      ]
+    },
+    "$MET": {
+      "name": "MetrôRio",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$VLT": {
+      "name": "VLT light rail",
+      "icon": "🚋",
+      "blurb": "Light rail."
+    },
+    "$FER": {
+      "name": "Barcas ferry to Niterói",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$CAB": {
+      "name": "Sugarloaf cable car",
+      "icon": "🚡",
+      "blurb": "Cable car."
+    },
+    "$BUS": {
+      "name": "Rodoviária coach",
+      "icon": "🚌",
+      "blurb": "Coaches."
+    }
+  }
+}

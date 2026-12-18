@@ -1,0 +1,485 @@
+{
+  "deck": "chiangmai",
+  "title": "Chiang Mai",
+  "tiles": {
+    "WPS": {
+      "name": "Wat Phra Singh",
+      "icon": "🛕",
+      "blurb": "The old city's most revered temple, home of the Phra Singh Buddha.",
+      "at": [
+        18.7883,
+        98.9817
+      ]
+    },
+    "WCL": {
+      "name": "Wat Chedi Luang",
+      "icon": "🛕",
+      "blurb": "A massive ruined chedi, partly toppled by an earthquake in 1545.",
+      "at": [
+        18.787,
+        98.9867
+      ]
+    },
+    "MCH": {
+      "name": "Monk chat at Wat Chedi Luang",
+      "icon": "🧘",
+      "blurb": "Monks practice English by answering visitors' questions.",
+      "at": [
+        18.7868,
+        98.9862
+      ]
+    },
+    "WCM": {
+      "name": "Wat Chiang Man",
+      "icon": "🐘",
+      "blurb": "The city's oldest temple, founded in 1296, ringed by elephant sculptures.",
+      "at": [
+        18.7942,
+        98.9897
+      ]
+    },
+    "THA": {
+      "name": "Tha Phae Gate",
+      "icon": "🧱",
+      "blurb": "The main gate of the old city walls.",
+      "at": [
+        18.7877,
+        98.9933
+      ]
+    },
+    "SWM": {
+      "name": "Sunday Walking Street",
+      "icon": "🛍️",
+      "blurb": "A Sunday night market of crafts and food along the old city's main street.",
+      "at": [
+        18.788,
+        98.99
+      ]
+    },
+    "LAN": {
+      "name": "Lanna Folklife Museum",
+      "icon": "🏛️",
+      "blurb": "A museum of northern Thai life and Buddhism.",
+      "at": [
+        18.7905,
+        98.9882
+      ]
+    },
+    "ART": {
+      "name": "Chiang Mai City Arts and Cultural Centre",
+      "icon": "🏛️",
+      "blurb": "The city's history in a colonial building.",
+      "at": [
+        18.7908,
+        98.9873
+      ]
+    },
+    "THR": {
+      "name": "Three Kings Monument",
+      "icon": "👑",
+      "blurb": "Statues of the three kings who founded Chiang Mai.",
+      "at": [
+        18.7912,
+        98.9878
+      ]
+    },
+    "MAS": {
+      "name": "Thai massage at the women's prison centre",
+      "icon": "💆",
+      "blurb": "Massage by women training for life after prison.",
+      "at": [
+        18.792,
+        98.987
+      ]
+    },
+    "NIM": {
+      "name": "Nimmanhaemin cafés",
+      "icon": "☕",
+      "blurb": "A trendy district of cafés and boutiques.",
+      "at": [
+        18.799,
+        98.968
+      ]
+    },
+    "MAY": {
+      "name": "Maya Mall rooftop",
+      "icon": "🍹",
+      "blurb": "A mall rooftop with mountain views.",
+      "at": [
+        18.802,
+        98.967
+      ]
+    },
+    "UMO": {
+      "name": "Wat Umong tunnels",
+      "icon": "🕳️",
+      "blurb": "A forest temple with meditation tunnels.",
+      "at": [
+        18.783,
+        98.951
+      ]
+    },
+    "WSS": {
+      "name": "Wat Suan Dok",
+      "icon": "🤍",
+      "blurb": "White memorials of the royal family.",
+      "at": [
+        18.788,
+        98.968
+      ]
+    },
+    "CMU": {
+      "name": "Ang Kaew reservoir at CMU",
+      "icon": "🌅",
+      "blurb": "A reservoir at the university, beneath the mountain.",
+      "at": [
+        18.805,
+        98.95
+      ]
+    },
+    "ZOO": {
+      "name": "Chiang Mai Zoo",
+      "icon": "🐼",
+      "blurb": "A hillside zoo.",
+      "at": [
+        18.81,
+        98.947
+      ]
+    },
+    "NSF": {
+      "name": "Night Safari",
+      "icon": "🌙",
+      "blurb": "A safari park after dark.",
+      "at": [
+        18.742,
+        98.918
+      ]
+    },
+    "DSU": {
+      "name": "Wat Phra That Doi Suthep",
+      "icon": "🛕",
+      "blurb": "A golden temple on the mountain, reached by 306 steps.",
+      "at": [
+        18.805,
+        98.9218
+      ]
+    },
+    "MON": {
+      "name": "Monk's Trail",
+      "icon": "🥾",
+      "blurb": "A forest trail up to a hidden temple.",
+      "at": [
+        18.799,
+        98.94
+      ]
+    },
+    "BHU": {
+      "name": "Bhubing Palace",
+      "icon": "🌹",
+      "blurb": "The royal winter palace's gardens.",
+      "at": [
+        18.804,
+        98.899
+      ]
+    },
+    "HMO": {
+      "name": "Doi Pui Hmong village",
+      "icon": "🏘️",
+      "blurb": "A Hmong village on the mountain.",
+      "at": [
+        18.815,
+        98.884
+      ]
+    },
+    "PHL": {
+      "name": "Wat Pha Lat",
+      "icon": "🛕",
+      "blurb": "A quiet temple beside a waterfall.",
+      "at": [
+        18.799,
+        98.933
+      ]
+    },
+    "WAR": {
+      "name": "Warorot Market",
+      "icon": "🧺",
+      "blurb": "A market of local food and goods.",
+      "at": [
+        18.79,
+        99
+      ]
+    },
+    "NBZ": {
+      "name": "Night Bazaar",
+      "icon": "🌙",
+      "blurb": "The nightly bazaar of souvenirs.",
+      "at": [
+        18.786,
+        98.999
+      ]
+    },
+    "SWS": {
+      "name": "Saturday Wualai Walking Street",
+      "icon": "🛍️",
+      "blurb": "A Saturday night market on the silver street.",
+      "at": [
+        18.777,
+        98.985
+      ]
+    },
+    "JIN": {
+      "name": "Jing Jai farmers' market",
+      "icon": "🥬",
+      "blurb": "A weekend organic farmers' market.",
+      "at": [
+        18.807,
+        99
+      ]
+    },
+    "KHA": {
+      "name": "Khao soi lunch",
+      "icon": "🍜",
+      "blurb": "Curry noodle soup with crispy noodles on top.",
+      "at": [
+        18.795,
+        98.995
+      ]
+    },
+    "KAN": {
+      "name": "Khantoke dinner",
+      "icon": "🍽️",
+      "blurb": "A northern Thai dinner on low tables with dances.",
+      "at": [
+        18.78,
+        98.99
+      ]
+    },
+    "COO": {
+      "name": "Thai cooking class on a farm",
+      "icon": "👩‍🍳",
+      "blurb": "Cook Thai dishes on an organic farm.",
+      "at": [
+        18.85,
+        99
+      ]
+    },
+    "MUA": {
+      "name": "Muay Thai at Thapae Stadium",
+      "icon": "🥊",
+      "blurb": "Thai boxing in a local stadium.",
+      "at": [
+        18.788,
+        98.996
+      ]
+    },
+    "BOS": {
+      "name": "Bo Sang umbrella village",
+      "icon": "☂️",
+      "blurb": "A village of painted paper umbrellas.",
+      "at": [
+        18.77,
+        99.08
+      ]
+    },
+    "SAN": {
+      "name": "San Kamphaeng hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs where you can boil eggs.",
+      "at": [
+        18.813,
+        99.228
+      ]
+    },
+    "BAA": {
+      "name": "Baan Kang Wat artists' village",
+      "icon": "🎨",
+      "blurb": "An artists' village of studios.",
+      "at": [
+        18.772,
+        98.948
+      ]
+    },
+    "SIL": {
+      "name": "Silverware temple (Wat Sri Suphan)",
+      "icon": "🥈",
+      "blurb": "A temple covered in silver.",
+      "at": [
+        18.781,
+        98.982
+      ]
+    },
+    "CEL": {
+      "name": "Celadon workshop",
+      "icon": "🏺",
+      "blurb": "Celadon pottery workshops.",
+      "at": [
+        18.76,
+        99.05
+      ]
+    },
+    "ELE": {
+      "name": "Elephant sanctuary",
+      "icon": "🐘",
+      "blurb": "Feeding and bathing rescued elephants.",
+      "at": [
+        19,
+        98.85
+      ]
+    },
+    "STI": {
+      "name": "Sticky Waterfall",
+      "icon": "💦",
+      "blurb": "Limestone falls you can walk up.",
+      "at": [
+        19.11,
+        99.08
+      ]
+    },
+    "DIN": {
+      "name": "Doi Inthanon",
+      "icon": "🏔️",
+      "blurb": "Thailand's highest mountain.",
+      "at": [
+        18.588,
+        98.487
+      ]
+    },
+    "MAE": {
+      "name": "Mae Kampong village",
+      "icon": "🏘️",
+      "blurb": "A mountain village of coffee and homestays.",
+      "at": [
+        18.865,
+        99.351
+      ]
+    },
+    "ZIP": {
+      "name": "Jungle zip line",
+      "icon": "🪢",
+      "blurb": "Zip lines through the jungle.",
+      "at": [
+        18.9,
+        99.3
+      ]
+    },
+    "RAF": {
+      "name": "Bamboo rafting on the Mae Taeng",
+      "icon": "🛶",
+      "blurb": "A bamboo raft down a gentle river.",
+      "at": [
+        19.1,
+        98.9
+      ]
+    },
+    "CHD": {
+      "name": "Chiang Dao cave",
+      "icon": "🕳️",
+      "blurb": "A deep cave temple.",
+      "at": [
+        19.397,
+        98.928
+      ]
+    },
+    "GRC": {
+      "name": "Grand Canyon water park",
+      "icon": "💦",
+      "blurb": "A flooded quarry turned water park.",
+      "at": [
+        18.7,
+        98.89
+      ]
+    },
+    "YIP": {
+      "name": "Yi Peng lantern release",
+      "icon": "🏮",
+      "blurb": "Thousands of lanterns released into the sky.",
+      "at": [
+        18.788,
+        99.001
+      ]
+    },
+    "WRK": {
+      "name": "Chiang Rai's White Temple",
+      "icon": "🤍",
+      "blurb": "A dazzling white temple.",
+      "at": [
+        19.8241,
+        99.763
+      ]
+    },
+    "BLU": {
+      "name": "Blue Temple and Black House",
+      "icon": "💙",
+      "blurb": "A blue temple and a dark art house.",
+      "at": [
+        19.92,
+        99.84
+      ]
+    },
+    "GOL": {
+      "name": "Golden Triangle",
+      "icon": "🔺",
+      "blurb": "Where Thailand, Laos and Myanmar meet.",
+      "at": [
+        20.353,
+        100.083
+      ]
+    },
+    "PAI": {
+      "name": "Pai",
+      "icon": "🌄",
+      "blurb": "A laid-back mountain town.",
+      "at": [
+        19.358,
+        98.442
+      ]
+    },
+    "LAM": {
+      "name": "Lampang horse carts",
+      "icon": "🐴",
+      "blurb": "Horse carts in an old town.",
+      "at": [
+        18.29,
+        99.49
+      ]
+    },
+    "LPH": {
+      "name": "Lamphun",
+      "icon": "🛕",
+      "blurb": "An ancient city with a golden chedi.",
+      "at": [
+        18.58,
+        99.01
+      ]
+    },
+    "CNX": {
+      "name": "Chiang Mai Airport",
+      "icon": "✈️",
+      "blurb": "Chiang Mai's airport.",
+      "at": [
+        18.7668,
+        98.9626
+      ]
+    },
+    "$SGT": {
+      "name": "Songthaew red truck",
+      "icon": "🛻",
+      "blurb": "Red shared pickup trucks."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuks."
+    },
+    "$SCO": {
+      "name": "Scooter",
+      "icon": "🛵",
+      "blurb": "A rented scooter."
+    },
+    "$SLP": {
+      "name": "Sleeper train to Bangkok",
+      "icon": "🛏️",
+      "blurb": "The overnight train to Bangkok."
+    }
+  }
+}

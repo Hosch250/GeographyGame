@@ -1,0 +1,476 @@
+{
+  "deck": "marrakech",
+  "title": "Marrakech",
+  "tiles": {
+    "JEM": {
+      "name": "Jemaa el-Fnaa at dusk",
+      "icon": "🐍",
+      "blurb": "Snake charmers, storytellers and musicians fill the great square at dusk.",
+      "at": [
+        31.6258,
+        -7.9891
+      ]
+    },
+    "FOO": {
+      "name": "Night food stalls",
+      "icon": "🍢",
+      "blurb": "Smoky grills and long tables.",
+      "at": [
+        31.6255,
+        -7.9885
+      ]
+    },
+    "ROO": {
+      "name": "Café rooftop over the square",
+      "icon": "☕",
+      "blurb": "Mint tea above the square.",
+      "at": [
+        31.6262,
+        -7.9895
+      ]
+    },
+    "KOU": {
+      "name": "Koutoubia Mosque",
+      "icon": "🕌",
+      "blurb": "A 12th-century minaret.",
+      "at": [
+        31.6237,
+        -7.9938
+      ]
+    },
+    "JUI": {
+      "name": "Orange juice and snail stalls",
+      "icon": "🍊",
+      "blurb": "Fresh orange juice and snail soup.",
+      "at": [
+        31.626,
+        -7.9888
+      ]
+    },
+    "SOU": {
+      "name": "The souks",
+      "icon": "🛍️",
+      "blurb": "A maze of shops.",
+      "at": [
+        31.629,
+        -7.987
+      ]
+    },
+    "SPI": {
+      "name": "Spice square (Rahba Kedima)",
+      "icon": "🌶️",
+      "blurb": "A square of spices.",
+      "at": [
+        31.6295,
+        -7.986
+      ]
+    },
+    "DYE": {
+      "name": "Dyers' souk",
+      "icon": "🧶",
+      "blurb": "Skeins of dyed wool.",
+      "at": [
+        31.6305,
+        -7.989
+      ]
+    },
+    "LEA": {
+      "name": "Leather souk",
+      "icon": "👜",
+      "blurb": "Leather goods.",
+      "at": [
+        31.631,
+        -7.987
+      ]
+    },
+    "CAR": {
+      "name": "Carpet auction",
+      "icon": "🧶",
+      "blurb": "Bidding on carpets.",
+      "at": [
+        31.63,
+        -7.9855
+      ]
+    },
+    "MET": {
+      "name": "Metalworkers' souk",
+      "icon": "🏮",
+      "blurb": "Lantern makers.",
+      "at": [
+        31.6315,
+        -7.988
+      ]
+    },
+    "FON": {
+      "name": "Mouassine fountain",
+      "icon": "⛲",
+      "blurb": "A carved fountain.",
+      "at": [
+        31.63,
+        -7.9905
+      ]
+    },
+    "BEN": {
+      "name": "Ben Youssef Madrasa",
+      "icon": "🕌",
+      "blurb": "A tiled madrasa.",
+      "at": [
+        31.632,
+        -7.986
+      ]
+    },
+    "MDM": {
+      "name": "Musée de Marrakech",
+      "icon": "🏛️",
+      "blurb": "A museum in a palace.",
+      "at": [
+        31.6318,
+        -7.9865
+      ]
+    },
+    "SEC": {
+      "name": "Le Jardin Secret",
+      "icon": "🌳",
+      "blurb": "A restored garden.",
+      "at": [
+        31.6305,
+        -7.99
+      ]
+    },
+    "TAN": {
+      "name": "The tanneries",
+      "icon": "🎨",
+      "blurb": "Leather vats.",
+      "at": [
+        31.635,
+        -7.978
+      ]
+    },
+    "PHO": {
+      "name": "Maison de la Photographie",
+      "icon": "📷",
+      "blurb": "Old photos.",
+      "at": [
+        31.6325,
+        -7.985
+      ]
+    },
+    "DAR": {
+      "name": "Dar el Bacha",
+      "icon": "🏛️",
+      "blurb": "A palace and café.",
+      "at": [
+        31.631,
+        -7.992
+      ]
+    },
+    "BAH": {
+      "name": "Bahia Palace",
+      "icon": "🏰",
+      "blurb": "A palace of painted ceilings.",
+      "at": [
+        31.6216,
+        -7.9827
+      ]
+    },
+    "BAD": {
+      "name": "El Badi Palace",
+      "icon": "🏚️",
+      "blurb": "A ruined palace with storks.",
+      "at": [
+        31.6185,
+        -7.9855
+      ]
+    },
+    "SAD": {
+      "name": "Saadian Tombs",
+      "icon": "⚰️",
+      "blurb": "Tombs of a dynasty.",
+      "at": [
+        31.617,
+        -7.9888
+      ]
+    },
+    "MEL": {
+      "name": "The Mellah and its spice market",
+      "icon": "🕍",
+      "blurb": "The Jewish quarter.",
+      "at": [
+        31.619,
+        -7.981
+      ]
+    },
+    "DSI": {
+      "name": "Dar Si Said museum",
+      "icon": "🏺",
+      "blurb": "Woodwork museum.",
+      "at": [
+        31.6235,
+        -7.983
+      ]
+    },
+    "BAB": {
+      "name": "Bab Agnaou gate",
+      "icon": "🚪",
+      "blurb": "A carved gate.",
+      "at": [
+        31.618,
+        -7.99
+      ]
+    },
+    "HAM": {
+      "name": "Hammam scrub",
+      "icon": "🧖",
+      "blurb": "Steam and scrub.",
+      "at": [
+        31.627,
+        -7.988
+      ]
+    },
+    "RIA": {
+      "name": "Riad dinner",
+      "icon": "🍲",
+      "blurb": "Courtyard dinner.",
+      "at": [
+        31.628,
+        -7.99
+      ]
+    },
+    "COO": {
+      "name": "Moroccan cooking class",
+      "icon": "🥘",
+      "blurb": "Tagine class.",
+      "at": [
+        31.6275,
+        -7.9875
+      ]
+    },
+    "TEA": {
+      "name": "Mint tea ceremony",
+      "icon": "🍵",
+      "blurb": "Mint tea poured high.",
+      "at": [
+        31.6265,
+        -7.988
+      ]
+    },
+    "MAJ": {
+      "name": "Jardin Majorelle",
+      "icon": "💙",
+      "blurb": "A cobalt-blue garden.",
+      "at": [
+        31.6417,
+        -8.0033
+      ]
+    },
+    "YSL": {
+      "name": "Musée Yves Saint Laurent",
+      "icon": "👗",
+      "blurb": "The designer's museum.",
+      "at": [
+        31.6413,
+        -8.004
+      ]
+    },
+    "MEN": {
+      "name": "Menara Gardens",
+      "icon": "🌳",
+      "blurb": "Olive groves and a pool.",
+      "at": [
+        31.6133,
+        -8.0215
+      ]
+    },
+    "AGD": {
+      "name": "Agdal Gardens",
+      "icon": "🌳",
+      "blurb": "Royal orchards.",
+      "at": [
+        31.6,
+        -7.98
+      ]
+    },
+    "GUE": {
+      "name": "Gueliz cafés and galleries",
+      "icon": "☕",
+      "blurb": "The new town.",
+      "at": [
+        31.635,
+        -8.01
+      ]
+    },
+    "MAC": {
+      "name": "MACAAL art museum",
+      "icon": "🖼️",
+      "blurb": "African art.",
+      "at": [
+        31.59,
+        -7.95
+      ]
+    },
+    "CYB": {
+      "name": "Cyber Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        31.628,
+        -7.998
+      ]
+    },
+    "PAL": {
+      "name": "Palmeraie camel ride",
+      "icon": "🐪",
+      "blurb": "Camel ride.",
+      "at": [
+        31.67,
+        -7.97
+      ]
+    },
+    "QUA": {
+      "name": "Quad bikes in the Palmeraie",
+      "icon": "🏍️",
+      "blurb": "Quad bikes.",
+      "at": [
+        31.68,
+        -7.95
+      ]
+    },
+    "ANI": {
+      "name": "Anima Garden",
+      "icon": "🌺",
+      "blurb": "Art garden.",
+      "at": [
+        31.5,
+        -7.95
+      ]
+    },
+    "BAL": {
+      "name": "Hot-air balloon at dawn",
+      "icon": "🎈",
+      "blurb": "Balloon at dawn.",
+      "at": [
+        31.75,
+        -7.95
+      ]
+    },
+    "OUR": {
+      "name": "Ourika Valley",
+      "icon": "🏞️",
+      "blurb": "A valley.",
+      "at": [
+        31.36,
+        -7.77
+      ]
+    },
+    "IML": {
+      "name": "Imlil and Toubkal foothills",
+      "icon": "🏔️",
+      "blurb": "Mountain village.",
+      "at": [
+        31.137,
+        -7.919
+      ]
+    },
+    "AGA": {
+      "name": "Agafay Desert dinner",
+      "icon": "🏜️",
+      "blurb": "Stony desert dinner.",
+      "at": [
+        31.44,
+        -8.23
+      ]
+    },
+    "ESS": {
+      "name": "Essaouira",
+      "icon": "🌊",
+      "blurb": "A windy port.",
+      "at": [
+        31.5085,
+        -9.7595
+      ]
+    },
+    "OUZ": {
+      "name": "Ouzoud Falls",
+      "icon": "💦",
+      "blurb": "Tall waterfalls.",
+      "at": [
+        32.015,
+        -6.719
+      ]
+    },
+    "AIT": {
+      "name": "Aït Benhaddou",
+      "icon": "🏰",
+      "blurb": "A mud-brick ksar.",
+      "at": [
+        31.047,
+        -7.129
+      ]
+    },
+    "OUA": {
+      "name": "Ouarzazate film studios",
+      "icon": "🎬",
+      "blurb": "Film studios.",
+      "at": [
+        30.933,
+        -6.937
+      ]
+    },
+    "TIZ": {
+      "name": "Tizi n'Tichka pass",
+      "icon": "🛣️",
+      "blurb": "An Atlas pass.",
+      "at": [
+        31.287,
+        -7.383
+      ]
+    },
+    "LAL": {
+      "name": "Lalla Takerkoust lake",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        31.36,
+        -8.13
+      ]
+    },
+    "ASN": {
+      "name": "Asni Saturday market",
+      "icon": "🧺",
+      "blurb": "A Berber market.",
+      "at": [
+        31.248,
+        -7.979
+      ]
+    },
+    "RAK": {
+      "name": "Marrakech Menara Airport",
+      "icon": "✈️",
+      "blurb": "Marrakech's airport.",
+      "at": [
+        31.6069,
+        -8.0363
+      ]
+    },
+    "$CAL": {
+      "name": "Calèche horse carriage",
+      "icon": "🐎",
+      "blurb": "Carriages."
+    },
+    "$TAX": {
+      "name": "Petit taxi",
+      "icon": "🚕",
+      "blurb": "Taxis."
+    },
+    "$GTX": {
+      "name": "Grand taxi",
+      "icon": "🚖",
+      "blurb": "Shared taxis."
+    },
+    "$ONC": {
+      "name": "ONCF train from Marrakech station",
+      "icon": "🚆",
+      "blurb": "Trains."
+    }
+  }
+}

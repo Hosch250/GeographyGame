@@ -1,0 +1,607 @@
+{
+  "deck": "russia",
+  "title": "Russia",
+  "tiles": {
+    "SVO": {
+      "name": "Sheremetyevo Airport",
+      "icon": "✈️",
+      "blurb": "Moscow's main international airport, north of the city.",
+      "at": [
+        55.9726,
+        37.4146
+      ]
+    },
+    "RED": {
+      "name": "Red Square",
+      "icon": "🏛️",
+      "blurb": "The vast cobbled square beside the Kremlin walls and Lenin's tomb.",
+      "at": [
+        55.7539,
+        37.6208
+      ]
+    },
+    "BAS": {
+      "name": "St. Basil's Cathedral",
+      "icon": "⛪",
+      "blurb": "Onion domes in candy-striped swirls at the end of Red Square.",
+      "at": [
+        55.7525,
+        37.6231
+      ]
+    },
+    "KRE": {
+      "name": "Kremlin and Armoury",
+      "icon": "🏰",
+      "blurb": "Cathedrals, palaces and the tsars' treasures inside red walls.",
+      "at": [
+        55.752,
+        37.6175
+      ]
+    },
+    "GUM": {
+      "name": "GUM",
+      "icon": "🛍️",
+      "blurb": "A glass-roofed arcade on Red Square.",
+      "at": [
+        55.7547,
+        37.6215
+      ]
+    },
+    "BOL": {
+      "name": "Bolshoi Theatre",
+      "icon": "🩰",
+      "blurb": "Ballet and opera in a columned theater.",
+      "at": [
+        55.7601,
+        37.6186
+      ]
+    },
+    "TRE": {
+      "name": "Tretyakov Gallery",
+      "icon": "🖼️",
+      "blurb": "Russian icons and paintings.",
+      "at": [
+        55.7414,
+        37.6208
+      ]
+    },
+    "PUS": {
+      "name": "Pushkin Museum",
+      "icon": "🖼️",
+      "blurb": "European art.",
+      "at": [
+        55.7473,
+        37.6051
+      ]
+    },
+    "MET": {
+      "name": "Metro station tour",
+      "icon": "🚇",
+      "blurb": "Chandeliers and mosaics underground.",
+      "at": [
+        55.757,
+        37.615
+      ]
+    },
+    "ARB": {
+      "name": "Arbat",
+      "icon": "🚶",
+      "blurb": "A pedestrian street.",
+      "at": [
+        55.75,
+        37.592
+      ]
+    },
+    "ZAR": {
+      "name": "Zaryadye Park",
+      "icon": "🌳",
+      "blurb": "A floating bridge over the river.",
+      "at": [
+        55.751,
+        37.628
+      ]
+    },
+    "GOR": {
+      "name": "Gorky Park",
+      "icon": "🎡",
+      "blurb": "A riverside park.",
+      "at": [
+        55.7298,
+        37.6011
+      ]
+    },
+    "VDN": {
+      "name": "VDNKh",
+      "icon": "🚀",
+      "blurb": "Soviet pavilions.",
+      "at": [
+        55.8264,
+        37.6377
+      ]
+    },
+    "NOV": {
+      "name": "Novodevichy Convent",
+      "icon": "⛪",
+      "blurb": "A convent and cemetery.",
+      "at": [
+        55.7262,
+        37.5565
+      ]
+    },
+    "KOL": {
+      "name": "Kolomenskoye",
+      "icon": "⛪",
+      "blurb": "A tsars' estate.",
+      "at": [
+        55.6676,
+        37.6708
+      ]
+    },
+    "IZM": {
+      "name": "Izmailovo market",
+      "icon": "🪆",
+      "blurb": "Souvenir market.",
+      "at": [
+        55.7945,
+        37.749
+      ]
+    },
+    "BAN": {
+      "name": "Sanduny banya",
+      "icon": "♨️",
+      "blurb": "A historic bathhouse.",
+      "at": [
+        55.764,
+        37.625
+      ]
+    },
+    "LED": {
+      "name": "Pulkovo Airport",
+      "icon": "✈️",
+      "blurb": "St. Petersburg's airport.",
+      "at": [
+        59.8003,
+        30.2625
+      ]
+    },
+    "HER": {
+      "name": "Hermitage",
+      "icon": "🖼️",
+      "blurb": "The Winter Palace museum.",
+      "at": [
+        59.9398,
+        30.3146
+      ]
+    },
+    "NEV": {
+      "name": "Nevsky Prospekt",
+      "icon": "🚶",
+      "blurb": "The main avenue.",
+      "at": [
+        59.9343,
+        30.3351
+      ]
+    },
+    "SPB": {
+      "name": "Church of the Savior on Spilled Blood",
+      "icon": "⛪",
+      "blurb": "Mosaic-covered church.",
+      "at": [
+        59.94,
+        30.3288
+      ]
+    },
+    "ISA": {
+      "name": "St. Isaac's colonnade",
+      "icon": "⛪",
+      "blurb": "A golden-domed cathedral.",
+      "at": [
+        59.9341,
+        30.3061
+      ]
+    },
+    "PPF": {
+      "name": "Peter and Paul Fortress",
+      "icon": "🏰",
+      "blurb": "The city's founding fortress.",
+      "at": [
+        59.95,
+        30.3167
+      ]
+    },
+    "MAR": {
+      "name": "Mariinsky ballet",
+      "icon": "🩰",
+      "blurb": "Ballet.",
+      "at": [
+        59.9256,
+        30.296
+      ]
+    },
+    "CAN": {
+      "name": "Canal boat",
+      "icon": "🛶",
+      "blurb": "Canal boat.",
+      "at": [
+        59.936,
+        30.33
+      ]
+    },
+    "BRI": {
+      "name": "Drawbridges at night",
+      "icon": "🌉",
+      "blurb": "Bridges open at night.",
+      "at": [
+        59.941,
+        30.308
+      ]
+    },
+    "WHN": {
+      "name": "White Nights",
+      "icon": "🌅",
+      "blurb": "Midnight light.",
+      "at": [
+        59.939,
+        30.32
+      ]
+    },
+    "FAB": {
+      "name": "Fabergé Museum",
+      "icon": "🥚",
+      "blurb": "Jeweled eggs.",
+      "at": [
+        59.933,
+        30.343
+      ]
+    },
+    "PET": {
+      "name": "Peterhof",
+      "icon": "⛲",
+      "blurb": "Fountains and palace.",
+      "at": [
+        59.885,
+        29.9086
+      ]
+    },
+    "TSA": {
+      "name": "Catherine Palace and Amber Room",
+      "icon": "🏰",
+      "blurb": "Amber Room.",
+      "at": [
+        59.7163,
+        30.3956
+      ]
+    },
+    "PAV": {
+      "name": "Pavlovsk",
+      "icon": "🌳",
+      "blurb": "A palace park.",
+      "at": [
+        59.686,
+        30.452
+      ]
+    },
+    "KRO": {
+      "name": "Kronstadt",
+      "icon": "⚓",
+      "blurb": "A naval island.",
+      "at": [
+        59.993,
+        29.767
+      ]
+    },
+    "SER": {
+      "name": "Sergiev Posad",
+      "icon": "⛪",
+      "blurb": "A monastery town.",
+      "at": [
+        56.31,
+        38.13
+      ]
+    },
+    "VLA": {
+      "name": "Vladimir",
+      "icon": "⛪",
+      "blurb": "White-stone cathedrals.",
+      "at": [
+        56.129,
+        40.407
+      ]
+    },
+    "SUZ": {
+      "name": "Suzdal",
+      "icon": "⛪",
+      "blurb": "A museum town.",
+      "at": [
+        56.42,
+        40.45
+      ]
+    },
+    "YAR": {
+      "name": "Yaroslavl",
+      "icon": "⛪",
+      "blurb": "A Volga city.",
+      "at": [
+        57.6261,
+        39.8845
+      ]
+    },
+    "ROS": {
+      "name": "Rostov Veliky",
+      "icon": "🏰",
+      "blurb": "A lakeside kremlin.",
+      "at": [
+        57.184,
+        39.415
+      ]
+    },
+    "KOS": {
+      "name": "Kostroma",
+      "icon": "⛪",
+      "blurb": "A Volga town.",
+      "at": [
+        57.767,
+        40.926
+      ]
+    },
+    "VEL": {
+      "name": "Veliky Novgorod",
+      "icon": "🏰",
+      "blurb": "An ancient city.",
+      "at": [
+        58.521,
+        31.275
+      ]
+    },
+    "PSK": {
+      "name": "Pskov",
+      "icon": "🏰",
+      "blurb": "A medieval kremlin.",
+      "at": [
+        57.822,
+        28.329
+      ]
+    },
+    "KIZ": {
+      "name": "Kizhi",
+      "icon": "⛪",
+      "blurb": "Wooden churches.",
+      "at": [
+        62.067,
+        35.224
+      ]
+    },
+    "VAL": {
+      "name": "Valaam",
+      "icon": "⛪",
+      "blurb": "An island monastery.",
+      "at": [
+        61.383,
+        30.947
+      ]
+    },
+    "SOL": {
+      "name": "Solovetsky Islands",
+      "icon": "🏰",
+      "blurb": "A White Sea monastery.",
+      "at": [
+        65.025,
+        35.711
+      ]
+    },
+    "MUR": {
+      "name": "Murmansk northern lights",
+      "icon": "🌌",
+      "blurb": "Northern lights.",
+      "at": [
+        68.97,
+        33.075
+      ]
+    },
+    "TER": {
+      "name": "Teriberka",
+      "icon": "🌊",
+      "blurb": "An Arctic coast village.",
+      "at": [
+        69.165,
+        35.14
+      ]
+    },
+    "KAR": {
+      "name": "Karelian lakes",
+      "icon": "🏞️",
+      "blurb": "Lakes and forests.",
+      "at": [
+        61.785,
+        34.35
+      ]
+    },
+    "KZN": {
+      "name": "Kazan",
+      "icon": "🕌",
+      "blurb": "A Tatar city.",
+      "at": [
+        55.7963,
+        49.1088
+      ]
+    },
+    "KKR": {
+      "name": "Kazan Kremlin",
+      "icon": "🕌",
+      "blurb": "A blue-domed mosque in a kremlin.",
+      "at": [
+        55.799,
+        49.106
+      ]
+    },
+    "SVI": {
+      "name": "Sviyazhsk",
+      "icon": "⛪",
+      "blurb": "An island town.",
+      "at": [
+        55.772,
+        48.658
+      ]
+    },
+    "NIZ": {
+      "name": "Nizhny Novgorod",
+      "icon": "🏰",
+      "blurb": "A river-confluence city.",
+      "at": [
+        56.3269,
+        44.0059
+      ]
+    },
+    "VOL": {
+      "name": "Volgograd Motherland Calls",
+      "icon": "🗽",
+      "blurb": "A colossal statue.",
+      "at": [
+        48.7425,
+        44.537
+      ]
+    },
+    "SOC": {
+      "name": "Sochi",
+      "icon": "🏖️",
+      "blurb": "A Black Sea resort.",
+      "at": [
+        43.5855,
+        39.7231
+      ]
+    },
+    "KRP": {
+      "name": "Krasnaya Polyana",
+      "icon": "⛷️",
+      "blurb": "Mountain resort.",
+      "at": [
+        43.68,
+        40.205
+      ]
+    },
+    "ELB": {
+      "name": "Mount Elbrus",
+      "icon": "🏔️",
+      "blurb": "Europe's highest peak.",
+      "at": [
+        43.3499,
+        42.4453
+      ]
+    },
+    "KAL": {
+      "name": "Kaliningrad",
+      "icon": "🏛️",
+      "blurb": "A Baltic exclave.",
+      "at": [
+        54.7104,
+        20.4522
+      ]
+    },
+    "CUR": {
+      "name": "Curonian Spit",
+      "icon": "🏖️",
+      "blurb": "Dunes.",
+      "at": [
+        55.15,
+        20.85
+      ]
+    },
+    "EKA": {
+      "name": "Yekaterinburg",
+      "icon": "🏙️",
+      "blurb": "A Ural city.",
+      "at": [
+        56.8389,
+        60.6057
+      ]
+    },
+    "ALT": {
+      "name": "Altai Mountains",
+      "icon": "🏔️",
+      "blurb": "Mountains.",
+      "at": [
+        50.5,
+        86
+      ]
+    },
+    "BAI": {
+      "name": "Lake Baikal",
+      "icon": "🏞️",
+      "blurb": "The world's deepest lake.",
+      "at": [
+        51.85,
+        104.86
+      ]
+    },
+    "OLK": {
+      "name": "Olkhon Island",
+      "icon": "🏝️",
+      "blurb": "A sacred island.",
+      "at": [
+        53.15,
+        107.35
+      ]
+    },
+    "ICE": {
+      "name": "Baikal ice",
+      "icon": "🧊",
+      "blurb": "Clear ice.",
+      "at": [
+        53.2,
+        107.3
+      ]
+    },
+    "KAM": {
+      "name": "Kamchatka volcanoes",
+      "icon": "🌋",
+      "blurb": "Volcanoes.",
+      "at": [
+        53.0194,
+        158.65
+      ]
+    },
+    "GEY": {
+      "name": "Valley of Geysers",
+      "icon": "♨️",
+      "blurb": "Geysers.",
+      "at": [
+        54.43,
+        160.14
+      ]
+    },
+    "YAK": {
+      "name": "Yakutsk",
+      "icon": "🥶",
+      "blurb": "The coldest city.",
+      "at": [
+        62.0355,
+        129.6755
+      ]
+    },
+    "$SAP": {
+      "name": "Sapsan train",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$TSR": {
+      "name": "Trans-Siberian sleeper",
+      "icon": "🚂",
+      "blurb": "Sleeper train."
+    },
+    "$RIV": {
+      "name": "Volga river cruise",
+      "icon": "🛳️",
+      "blurb": "River cruise."
+    },
+    "$DOM": {
+      "name": "Aeroflot flight",
+      "icon": "✈️",
+      "blurb": "Domestic flight."
+    },
+    "$MET": {
+      "name": "Moscow Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    }
+  }
+}

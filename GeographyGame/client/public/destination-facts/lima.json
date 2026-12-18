@@ -1,0 +1,467 @@
+{
+  "deck": "lima",
+  "title": "Lima",
+  "tiles": {
+    "PDA": {
+      "name": "Plaza de Armas",
+      "icon": "🏛️",
+      "blurb": "The colonial heart of the City of Kings, ringed by wooden balconies.",
+      "at": [
+        -12.0464,
+        -77.03
+      ]
+    },
+    "CAT": {
+      "name": "Lima Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral holding Francisco Pizarro's tomb.",
+      "at": [
+        -12.046,
+        -77.0295
+      ]
+    },
+    "SFC": {
+      "name": "San Francisco Monastery catacombs",
+      "icon": "💀",
+      "blurb": "A yellow monastery with bone-filled catacombs.",
+      "at": [
+        -12.0455,
+        -77.027
+      ]
+    },
+    "GOV": {
+      "name": "Changing of the guard at the Government Palace",
+      "icon": "💂",
+      "blurb": "A brass-band guard change at noon.",
+      "at": [
+        -12.045,
+        -77.0305
+      ]
+    },
+    "SDO": {
+      "name": "Santo Domingo convent",
+      "icon": "⛪",
+      "blurb": "A convent with tiled cloisters.",
+      "at": [
+        -12.0445,
+        -77.0315
+      ]
+    },
+    "PSM": {
+      "name": "Plaza San Martín",
+      "icon": "🗿",
+      "blurb": "A square around the liberator's statue.",
+      "at": [
+        -12.051,
+        -77.0345
+      ]
+    },
+    "JIR": {
+      "name": "Jirón de la Unión",
+      "icon": "🛍️",
+      "blurb": "A pedestrian shopping street.",
+      "at": [
+        -12.049,
+        -77.032
+      ]
+    },
+    "CHI": {
+      "name": "Barrio Chino chifa",
+      "icon": "🥢",
+      "blurb": "Peruvian-Chinese food.",
+      "at": [
+        -12.05,
+        -77.025
+      ]
+    },
+    "MER": {
+      "name": "Mercado Central",
+      "icon": "🧺",
+      "blurb": "The central market.",
+      "at": [
+        -12.05,
+        -77.027
+      ]
+    },
+    "TOR": {
+      "name": "Torre Tagle Palace",
+      "icon": "🏛️",
+      "blurb": "A baroque mansion.",
+      "at": [
+        -12.047,
+        -77.0285
+      ]
+    },
+    "CDA": {
+      "name": "Casa de Aliaga",
+      "icon": "🏠",
+      "blurb": "A house in one family since 1535.",
+      "at": [
+        -12.0455,
+        -77.03
+      ]
+    },
+    "MCI": {
+      "name": "Magic Water Circuit",
+      "icon": "⛲",
+      "blurb": "Lit fountains at night.",
+      "at": [
+        -12.07,
+        -77.034
+      ]
+    },
+    "MAL": {
+      "name": "Malecón clifftop walk",
+      "icon": "🌅",
+      "blurb": "Clifftop parks over the Pacific.",
+      "at": [
+        -12.125,
+        -77.037
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding over the Costa Verde",
+      "icon": "🪂",
+      "blurb": "Glide along the cliffs.",
+      "at": [
+        -12.118,
+        -77.045
+      ]
+    },
+    "LAR": {
+      "name": "Larcomar",
+      "icon": "🛍️",
+      "blurb": "A mall built into the cliff.",
+      "at": [
+        -12.132,
+        -77.0305
+      ]
+    },
+    "LOV": {
+      "name": "Parque del Amor",
+      "icon": "💑",
+      "blurb": "A park with a kissing statue.",
+      "at": [
+        -12.12,
+        -77.044
+      ]
+    },
+    "HUA": {
+      "name": "Huaca Pucllana",
+      "icon": "🏛️",
+      "blurb": "An adobe pyramid in Miraflores.",
+      "at": [
+        -12.111,
+        -77.033
+      ]
+    },
+    "KEN": {
+      "name": "Parque Kennedy cats",
+      "icon": "🐈",
+      "blurb": "A park full of cats.",
+      "at": [
+        -12.1215,
+        -77.03
+      ]
+    },
+    "SUR": {
+      "name": "Surf at Waikiki beach",
+      "icon": "🏄",
+      "blurb": "Surf below the cliffs.",
+      "at": [
+        -12.13,
+        -77.035
+      ]
+    },
+    "BAR": {
+      "name": "Barranco",
+      "icon": "🎨",
+      "blurb": "Lima's bohemian district.",
+      "at": [
+        -12.149,
+        -77.021
+      ]
+    },
+    "BOS": {
+      "name": "Bridge of Sighs",
+      "icon": "🌉",
+      "blurb": "A wooden bridge.",
+      "at": [
+        -12.1495,
+        -77.0225
+      ]
+    },
+    "MAC": {
+      "name": "MAC Lima",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        -12.146,
+        -77.022
+      ]
+    },
+    "MAT": {
+      "name": "MATE photography museum",
+      "icon": "📷",
+      "blurb": "Mario Testino's photographs.",
+      "at": [
+        -12.143,
+        -77.0215
+      ]
+    },
+    "PCM": {
+      "name": "Peña criolla music",
+      "icon": "🎸",
+      "blurb": "Afro-Peruvian music.",
+      "at": [
+        -12.148,
+        -77.02
+      ]
+    },
+    "STR": {
+      "name": "Barranco street art",
+      "icon": "🎨",
+      "blurb": "Murals.",
+      "at": [
+        -12.15,
+        -77.0215
+      ]
+    },
+    "OLI": {
+      "name": "El Olivar park",
+      "icon": "🫒",
+      "blurb": "An olive grove park.",
+      "at": [
+        -12.1,
+        -77.035
+      ]
+    },
+    "HHU": {
+      "name": "Huaca Huallamarca",
+      "icon": "🏛️",
+      "blurb": "A pyramid in San Isidro.",
+      "at": [
+        -12.096,
+        -77.041
+      ]
+    },
+    "LAC": {
+      "name": "Larco Museum",
+      "icon": "🏺",
+      "blurb": "Pre-Columbian art.",
+      "at": [
+        -12.073,
+        -77.071
+      ]
+    },
+    "MNA": {
+      "name": "National Museum of Archaeology",
+      "icon": "🏺",
+      "blurb": "Peru's archaeology.",
+      "at": [
+        -12.085,
+        -77.067
+      ]
+    },
+    "BOD": {
+      "name": "Antigua Taberna Queirolo",
+      "icon": "🍷",
+      "blurb": "An old bar.",
+      "at": [
+        -12.07,
+        -77.065
+      ]
+    },
+    "CEV": {
+      "name": "Ceviche lunch",
+      "icon": "🐟",
+      "blurb": "Raw fish in lime.",
+      "at": [
+        -12.11,
+        -77.03
+      ]
+    },
+    "TAS": {
+      "name": "Tasting menu at a top restaurant",
+      "icon": "🍽️",
+      "blurb": "World-class Peruvian cuisine.",
+      "at": [
+        -12.117,
+        -77.038
+      ]
+    },
+    "PIS": {
+      "name": "Pisco sour",
+      "icon": "🍸",
+      "blurb": "Peru's cocktail.",
+      "at": [
+        -12.05,
+        -77.033
+      ]
+    },
+    "ANT": {
+      "name": "Anticuchos",
+      "icon": "🍢",
+      "blurb": "Grilled beef hearts.",
+      "at": [
+        -12.145,
+        -77.02
+      ]
+    },
+    "COO": {
+      "name": "Peruvian cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Make ceviche.",
+      "at": [
+        -12.115,
+        -77.03
+      ]
+    },
+    "SUQ": {
+      "name": "Surquillo market",
+      "icon": "🧺",
+      "blurb": "A food market.",
+      "at": [
+        -12.112,
+        -77.026
+      ]
+    },
+    "CAL": {
+      "name": "Callao's Real Felipe fortress",
+      "icon": "🏰",
+      "blurb": "A Spanish fortress.",
+      "at": [
+        -12.06,
+        -77.15
+      ]
+    },
+    "MON": {
+      "name": "Callao Monumental street art",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        -12.062,
+        -77.152
+      ]
+    },
+    "PAL": {
+      "name": "Palomino Islands sea lion swim",
+      "icon": "🦭",
+      "blurb": "Swim with sea lions.",
+      "at": [
+        -12.135,
+        -77.24
+      ]
+    },
+    "PUN": {
+      "name": "Punta Hermosa",
+      "icon": "🏄",
+      "blurb": "A surf beach.",
+      "at": [
+        -12.34,
+        -76.82
+      ]
+    },
+    "PAC": {
+      "name": "Pachacamac",
+      "icon": "🏛️",
+      "blurb": "A temple city.",
+      "at": [
+        -12.256,
+        -76.9
+      ]
+    },
+    "CAR": {
+      "name": "Caral",
+      "icon": "🏛️",
+      "blurb": "The Americas' oldest city.",
+      "at": [
+        -10.893,
+        -77.52
+      ]
+    },
+    "PAT": {
+      "name": "Paracas and the Ballestas Islands",
+      "icon": "🐧",
+      "blurb": "Penguins and sea lions.",
+      "at": [
+        -13.834,
+        -76.25
+      ]
+    },
+    "HUC": {
+      "name": "Huacachina dunes",
+      "icon": "🏜️",
+      "blurb": "An oasis in dunes.",
+      "at": [
+        -14.087,
+        -75.763
+      ]
+    },
+    "NAZ": {
+      "name": "Nazca Lines flight",
+      "icon": "🛩️",
+      "blurb": "Giant desert drawings.",
+      "at": [
+        -14.739,
+        -75.13
+      ]
+    },
+    "LOM": {
+      "name": "Lomas de Lúcumo",
+      "icon": "🌿",
+      "blurb": "Fog-fed hills.",
+      "at": [
+        -12.25,
+        -76.87
+      ]
+    },
+    "MAR": {
+      "name": "Marcahuasi",
+      "icon": "🗿",
+      "blurb": "A plateau of rock faces.",
+      "at": [
+        -11.77,
+        -76.58
+      ]
+    },
+    "APV": {
+      "name": "Antioquía painted village",
+      "icon": "🎨",
+      "blurb": "A painted village.",
+      "at": [
+        -12.08,
+        -76.5
+      ]
+    },
+    "LIM": {
+      "name": "Jorge Chávez Airport",
+      "icon": "✈️",
+      "blurb": "Lima's airport.",
+      "at": [
+        -12.0219,
+        -77.1143
+      ]
+    },
+    "$MET": {
+      "name": "Metropolitano bus",
+      "icon": "🚌",
+      "blurb": "Bus rapid transit."
+    },
+    "$CMB": {
+      "name": "Combi minibus",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$CRU": {
+      "name": "Cruz del Sur bus",
+      "icon": "🚌",
+      "blurb": "Intercity buses."
+    },
+    "$FLT": {
+      "name": "Flight to Cusco",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

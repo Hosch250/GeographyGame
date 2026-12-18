@@ -7,7 +7,7 @@ export const meta = {
   title: 'Italy',
   tripDays: 8,
   templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -55,17 +55,17 @@ export const areas = {
     ['BER', 'Bergamo', 1, 2],
   ],
   northwest: [
-    ['CIN', 'Cinque Terre', 1, 1],
+    ['CIN', 'Cinque Terre', 1, 2],
     ['POR', 'Portofino', 1, 1],
-    ['GEN', 'Genoa', 1, 1],
-    ['TUR', 'Turin', 1, 1],
-    ['LAN', 'Langhe truffles and Barolo', 1, 1],
+    ['GEN', 'Genoa', 1, 2],
+    ['TUR', 'Turin', 1, 2],
+    ['LAN', 'Langhe truffles and Barolo', 1, 2],
   ],
   central: [
     ['BOL', 'Bologna food tour', 1, 2],
-    ['MOD', 'Modena balsamic and Parmigiano', 1, 1],
-    ['RAV', 'Ravenna mosaics', 1, 1],
-    ['ASS', 'Assisi', 1, 1],
+    ['MOD', 'Modena balsamic and Parmigiano', 1, 2],
+    ['RAV', 'Ravenna mosaics', 1, 2],
+    ['ASS', 'Assisi', 1, 2],
     ['ORV', 'Orvieto', 1, 2],
     ['CIV', 'Civita di Bagnoregio', 1, 2],
   ],
@@ -82,18 +82,18 @@ export const areas = {
   ],
   sicilyAndSardinia: [
     ['PMO', 'Palermo', 1, 2],
-    ['TAO', 'Taormina', 1, 1],
-    ['ETN', 'Mount Etna', 1, 1],
-    ['AGR', 'Valley of the Temples', 1, 1],
-    ['SYR', 'Syracuse and Ortigia', 1, 1],
+    ['TAO', 'Taormina', 1, 2],
+    ['ETN', 'Mount Etna', 1, 2],
+    ['AGR', 'Valley of the Temples', 1, 2],
+    ['SYR', 'Syracuse and Ortigia', 1, 2],
     ['SAR', 'Sardinia\'s Costa Smeralda', 1, 2],
   ],
   transport: [
     ['$FRE', 'Frecciarossa', 0.5, 2],
     ['$REG', 'Regional train', 0.5, 2],
-    ['$FER', 'Ferry', 0.5, 1],
+    ['$FER', 'Ferry', 0.5, 2],
     ['$CAR', 'Rental car', 0.5, 2],
-    ['$FLT', 'Domestic flight', 0.5, 1],
+    ['$FLT', 'Domestic flight', 0.5, 2],
   ],
 };
 
@@ -126,4 +126,20 @@ export const links = [
   ['$FLT', 'PMO'], ['$FLT', 'SAR'], ['$FLT', 'LEC'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['FLR', 'PIS'], ['SIE', 'VDO'], ['FLR', 'SIE'], ['PIS', 'VDO'], ['CHI', 'LUC'], ['AMA', 'NAP'], ['COL', 'NAP'], ['FLR', 'UFF'],
+  ['DUO', 'PVE'], ['DAV', 'PIS'], ['SGI', 'SIE'], ['CHI', 'VDO'], ['FLR', 'LUC'], ['VCE', 'VRN'], ['NAP', 'POM'], ['DUO', 'UFF'],
+  ['DAV', 'PVE'], ['PIS', 'SIE'], ['SGI', 'VDO'], ['MDU', 'MXP'], ['AMA', 'CAP'], ['ALB', 'NAP'], ['COL', 'FCO'], ['DUO', 'LUC'],
+  ['CHI', 'FLR'], ['MUR', 'VRN'], ['COM', 'MDU'], ['AMA', 'LEC'], ['UFF', 'VDO'], ['DAV', 'SIE'], ['PVE', 'SGI'], ['CHI', 'PIS'],
+  ['DOL', 'VCE'], ['GAR', 'MDU'], ['NAP', 'VES'], ['POM', 'POS'], ['CAP', 'MAT'], ['ALB', 'LEC'], ['PMO', 'SAR'], ['$FRE', 'FCO'],
+  ['DAV', 'LUC'], ['SMB', 'VRN'], ['FCO', 'VAT'], ['COL', 'STP'], ['PAN', 'TRE'], ['TIV', 'TRA'], ['FLR', 'PVE'], ['DUO', 'PIS'],
+  ['SIE', 'UFF'], ['CHI', 'SGI'], ['LUC', 'VDO'], ['GON', 'VCE'], ['MUR', 'PAD'], ['DOL', 'VRN'], ['MXP', 'SCA'], ['LSC', 'MDU'],
+  ['COM', 'GAR'], ['BER', 'MAG'], ['BOL', 'ORV'], ['CIV', 'SAR'], ['NAP', 'POS'], ['POM', 'VES'], ['AMA', 'MAT'], ['CAP', 'LEC'],
+  ['SMB', 'TRI'], ['NAP', 'PMO'], ['ALB', 'POM'], ['$FRE', 'FLR'], ['$REG', 'PIS'], ['FCO', 'STP'], ['COL', 'VAT'], ['PAN', 'TRA'],
+  ['TIV', 'TRE'], ['DUO', 'SIE'], ['DAV', 'UFF'], ['PVE', 'VDO'], ['LUC', 'SGI'], ['GON', 'MUR'], ['PAD', 'VCE'], ['DOL', 'TRI'],
+  ['MDU', 'SCA'], ['LSC', 'MXP'], ['COM', 'MAG'], ['GAR', 'VRN'], ['CIN', 'TUR'], ['BOL', 'MOD'], ['ASS', 'ORV'], ['AMA', 'VES'],
+  ['CAP', 'POS'], ['ALB', 'MAT'], ['$FER', 'PMO'], ['$CAR', 'CHI'], ['$FLT', 'SAR'], ['BER', 'MXP'], ['BOL', 'CIV'], ['LEC', 'NAP'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

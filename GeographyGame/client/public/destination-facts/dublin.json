@@ -1,0 +1,521 @@
+{
+  "deck": "dublin",
+  "title": "Dublin",
+  "tiles": {
+    "TCD": {
+      "name": "Trinity College and the Book of Kells",
+      "icon": "📜",
+      "blurb": "Ireland's oldest university, home of a 9th-century illuminated gospel.",
+      "at": [
+        53.3438,
+        -6.2546
+      ]
+    },
+    "LRM": {
+      "name": "The Long Room",
+      "icon": "📚",
+      "blurb": "A barrel-vaulted library hall of 200,000 old books.",
+      "at": [
+        53.344,
+        -6.2565
+      ]
+    },
+    "GRA": {
+      "name": "Grafton Street buskers",
+      "icon": "🎸",
+      "blurb": "A shopping street of buskers.",
+      "at": [
+        53.3414,
+        -6.26
+      ]
+    },
+    "STG": {
+      "name": "St Stephen's Green",
+      "icon": "🌳",
+      "blurb": "A Victorian park in the city center.",
+      "at": [
+        53.3382,
+        -6.2591
+      ]
+    },
+    "LIT": {
+      "name": "Little Museum of Dublin",
+      "icon": "🏛️",
+      "blurb": "A tiny museum of the city's 20th century.",
+      "at": [
+        53.3395,
+        -6.258
+      ]
+    },
+    "BEW": {
+      "name": "Bewley's café",
+      "icon": "☕",
+      "blurb": "A historic café with Harry Clarke windows.",
+      "at": [
+        53.342,
+        -6.26
+      ]
+    },
+    "NGI": {
+      "name": "National Gallery of Ireland",
+      "icon": "🖼️",
+      "blurb": "Irish and European art, including a Caravaggio.",
+      "at": [
+        53.3409,
+        -6.2526
+      ]
+    },
+    "NMA": {
+      "name": "National Museum of Archaeology",
+      "icon": "🏺",
+      "blurb": "Celtic gold and bog bodies.",
+      "at": [
+        53.3404,
+        -6.2547
+      ]
+    },
+    "MER": {
+      "name": "Merrion Square and the Oscar Wilde statue",
+      "icon": "🌳",
+      "blurb": "A Georgian square with Oscar Wilde's statue.",
+      "at": [
+        53.3399,
+        -6.2496
+      ]
+    },
+    "TBR": {
+      "name": "Temple Bar pubs",
+      "icon": "🍺",
+      "blurb": "Cobbled lanes of pubs.",
+      "at": [
+        53.3454,
+        -6.2644
+      ]
+    },
+    "TRA": {
+      "name": "Trad music session",
+      "icon": "🎻",
+      "blurb": "Fiddles and tin whistles in a pub.",
+      "at": [
+        53.345,
+        -6.265
+      ]
+    },
+    "HAP": {
+      "name": "Ha'penny Bridge",
+      "icon": "🌉",
+      "blurb": "An 1816 cast-iron footbridge.",
+      "at": [
+        53.3463,
+        -6.263
+      ]
+    },
+    "FOO": {
+      "name": "Temple Bar food market",
+      "icon": "🧀",
+      "blurb": "Saturday food stalls.",
+      "at": [
+        53.345,
+        -6.266
+      ]
+    },
+    "IFI": {
+      "name": "Irish Film Institute",
+      "icon": "🎬",
+      "blurb": "Art-house cinema.",
+      "at": [
+        53.3447,
+        -6.2654
+      ]
+    },
+    "CAS": {
+      "name": "Dublin Castle",
+      "icon": "🏰",
+      "blurb": "The seat of British rule for 700 years.",
+      "at": [
+        53.3429,
+        -6.2674
+      ]
+    },
+    "CHE": {
+      "name": "Chester Beatty Library",
+      "icon": "📜",
+      "blurb": "Manuscripts and art from around the world.",
+      "at": [
+        53.3422,
+        -6.2675
+      ]
+    },
+    "CCC": {
+      "name": "Christ Church Cathedral",
+      "icon": "⛪",
+      "blurb": "A medieval cathedral with a crypt.",
+      "at": [
+        53.3435,
+        -6.271
+      ]
+    },
+    "DUB": {
+      "name": "Dublinia",
+      "icon": "🛡️",
+      "blurb": "Viking and medieval Dublin.",
+      "at": [
+        53.3431,
+        -6.2717
+      ]
+    },
+    "SPC": {
+      "name": "St Patrick's Cathedral",
+      "icon": "⛪",
+      "blurb": "Ireland's largest church, where Swift was dean.",
+      "at": [
+        53.3395,
+        -6.2715
+      ]
+    },
+    "MAR": {
+      "name": "Marsh's Library",
+      "icon": "📚",
+      "blurb": "An 18th-century library with reading cages.",
+      "at": [
+        53.339,
+        -6.271
+      ]
+    },
+    "GUI": {
+      "name": "Guinness Storehouse",
+      "icon": "🍺",
+      "blurb": "Seven floors of stout.",
+      "at": [
+        53.3419,
+        -6.2867
+      ]
+    },
+    "GRV": {
+      "name": "Gravity Bar pint",
+      "icon": "🍺",
+      "blurb": "A pint with panoramic views.",
+      "at": [
+        53.342,
+        -6.2868
+      ]
+    },
+    "TEE": {
+      "name": "Teeling Distillery",
+      "icon": "🥃",
+      "blurb": "Dublin's first new distillery in 125 years.",
+      "at": [
+        53.3376,
+        -6.277
+      ]
+    },
+    "ROE": {
+      "name": "Roe & Co distillery",
+      "icon": "🥃",
+      "blurb": "A distillery in the Guinness power station.",
+      "at": [
+        53.3432,
+        -6.285
+      ]
+    },
+    "KIL": {
+      "name": "Kilmainham Gaol",
+      "icon": "⛓️",
+      "blurb": "The jail of Irish rebels.",
+      "at": [
+        53.3418,
+        -6.3097
+      ]
+    },
+    "IMM": {
+      "name": "Irish Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Modern art in a 17th-century hospital.",
+      "at": [
+        53.343,
+        -6.3
+      ]
+    },
+    "OCS": {
+      "name": "O'Connell Street and the GPO",
+      "icon": "📮",
+      "blurb": "The post office of the 1916 Rising.",
+      "at": [
+        53.3498,
+        -6.2603
+      ]
+    },
+    "EPI": {
+      "name": "EPIC, the Irish Emigration Museum",
+      "icon": "🚢",
+      "blurb": "The story of the Irish diaspora.",
+      "at": [
+        53.3486,
+        -6.248
+      ]
+    },
+    "JAM": {
+      "name": "Jameson Distillery Bow St",
+      "icon": "🥃",
+      "blurb": "The original Jameson distillery.",
+      "at": [
+        53.3486,
+        -6.277
+      ]
+    },
+    "JJC": {
+      "name": "James Joyce Centre",
+      "icon": "📖",
+      "blurb": "Ulysses and its author.",
+      "at": [
+        53.355,
+        -6.261
+      ]
+    },
+    "WRI": {
+      "name": "Museum of Literature Ireland",
+      "icon": "📖",
+      "blurb": "Ireland's literary museum.",
+      "at": [
+        53.3376,
+        -6.2575
+      ]
+    },
+    "ABB": {
+      "name": "Abbey Theatre play",
+      "icon": "🎭",
+      "blurb": "Ireland's national theater.",
+      "at": [
+        53.3483,
+        -6.257
+      ]
+    },
+    "GLA": {
+      "name": "Glasnevin Cemetery",
+      "icon": "🪦",
+      "blurb": "Ireland's national cemetery.",
+      "at": [
+        53.372,
+        -6.278
+      ]
+    },
+    "CRO": {
+      "name": "Croke Park and hurling",
+      "icon": "🏑",
+      "blurb": "Gaelic games in a huge stadium.",
+      "at": [
+        53.3607,
+        -6.2512
+      ]
+    },
+    "PHX": {
+      "name": "Phoenix Park deer",
+      "icon": "🦌",
+      "blurb": "A city park of wild deer.",
+      "at": [
+        53.3559,
+        -6.3298
+      ]
+    },
+    "ZOO": {
+      "name": "Dublin Zoo",
+      "icon": "🦁",
+      "blurb": "One of the world's oldest zoos.",
+      "at": [
+        53.3562,
+        -6.3053
+      ]
+    },
+    "FAR": {
+      "name": "Farmleigh House",
+      "icon": "🏡",
+      "blurb": "A Guinness family estate.",
+      "at": [
+        53.362,
+        -6.36
+      ]
+    },
+    "SAM": {
+      "name": "Samuel Beckett Bridge and the Docklands",
+      "icon": "🌉",
+      "blurb": "A bridge shaped like a harp.",
+      "at": [
+        53.347,
+        -6.241
+      ]
+    },
+    "JJS": {
+      "name": "Jeanie Johnston famine ship",
+      "icon": "⛵",
+      "blurb": "A replica emigrant ship.",
+      "at": [
+        53.3475,
+        -6.247
+      ]
+    },
+    "HOW": {
+      "name": "Howth cliff walk",
+      "icon": "🥾",
+      "blurb": "Cliffs around a headland.",
+      "at": [
+        53.374,
+        -6.067
+      ]
+    },
+    "HWF": {
+      "name": "Howth fish and chips",
+      "icon": "🐟",
+      "blurb": "Fish and chips at the harbour.",
+      "at": [
+        53.389,
+        -6.066
+      ]
+    },
+    "MAL": {
+      "name": "Malahide Castle",
+      "icon": "🏰",
+      "blurb": "A medieval castle.",
+      "at": [
+        53.444,
+        -6.165
+      ]
+    },
+    "DLA": {
+      "name": "Dún Laoghaire pier",
+      "icon": "⚓",
+      "blurb": "A granite pier walk.",
+      "at": [
+        53.295,
+        -6.132
+      ]
+    },
+    "FTP": {
+      "name": "Forty Foot swim",
+      "icon": "🏊",
+      "blurb": "Year-round sea swimming.",
+      "at": [
+        53.289,
+        -6.114
+      ]
+    },
+    "DAL": {
+      "name": "Dalkey",
+      "icon": "🏘️",
+      "blurb": "A seaside village.",
+      "at": [
+        53.277,
+        -6.101
+      ]
+    },
+    "BUL": {
+      "name": "Bull Island",
+      "icon": "🐦",
+      "blurb": "Birds and a beach.",
+      "at": [
+        53.37,
+        -6.15
+      ]
+    },
+    "GLE": {
+      "name": "Glendalough",
+      "icon": "⛪",
+      "blurb": "A monastic site in a valley.",
+      "at": [
+        53.011,
+        -6.329
+      ]
+    },
+    "WIC": {
+      "name": "Wicklow Mountains",
+      "icon": "⛰️",
+      "blurb": "Mountains of heather.",
+      "at": [
+        53.08,
+        -6.35
+      ]
+    },
+    "POW": {
+      "name": "Powerscourt Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens and a waterfall.",
+      "at": [
+        53.184,
+        -6.187
+      ]
+    },
+    "NEW": {
+      "name": "Newgrange",
+      "icon": "🪨",
+      "blurb": "A passage tomb older than the pyramids.",
+      "at": [
+        53.6947,
+        -6.4755
+      ]
+    },
+    "KIK": {
+      "name": "Kilkenny",
+      "icon": "🏰",
+      "blurb": "A medieval city and castle.",
+      "at": [
+        52.654,
+        -7.244
+      ]
+    },
+    "CLI": {
+      "name": "Cliffs of Moher",
+      "icon": "🌊",
+      "blurb": "Sea cliffs on the west coast.",
+      "at": [
+        52.9715,
+        -9.4309
+      ]
+    },
+    "BEL": {
+      "name": "Belfast and the Titanic Quarter",
+      "icon": "🚢",
+      "blurb": "Where the Titanic was built.",
+      "at": [
+        54.608,
+        -5.91
+      ]
+    },
+    "GCW": {
+      "name": "Giant's Causeway",
+      "icon": "🪨",
+      "blurb": "Hexagonal basalt columns.",
+      "at": [
+        55.2408,
+        -6.5116
+      ]
+    },
+    "DUA": {
+      "name": "Dublin Airport",
+      "icon": "✈️",
+      "blurb": "Dublin's airport.",
+      "at": [
+        53.4213,
+        -6.2701
+      ]
+    },
+    "$DRT": {
+      "name": "DART coastal train",
+      "icon": "🚆",
+      "blurb": "A coastal train."
+    },
+    "$LUA": {
+      "name": "Luas tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    },
+    "$BUS": {
+      "name": "Dublin Bus",
+      "icon": "🚌",
+      "blurb": "Double-decker buses."
+    },
+    "$IRL": {
+      "name": "Irish Rail from Heuston",
+      "icon": "🚆",
+      "blurb": "Trains across Ireland."
+    }
+  }
+}

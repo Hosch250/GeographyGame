@@ -1,0 +1,571 @@
+{
+  "deck": "nigeria",
+  "title": "Nigeria",
+  "tiles": {
+    "LOS": {
+      "name": "Murtala Muhammed Airport",
+      "icon": "✈️",
+      "blurb": "Murtala Muhammed International, Lagos's main airport.",
+      "at": [
+        6.5774,
+        3.3212
+      ]
+    },
+    "LEK": {
+      "name": "Lekki Conservation Centre",
+      "icon": "🌉",
+      "blurb": "Africa's longest canopy walkway, in a Lagos nature reserve.",
+      "at": [
+        6.442,
+        3.536
+      ]
+    },
+    "NIK": {
+      "name": "Nike Art Gallery",
+      "icon": "🖼️",
+      "blurb": "Five floors of Nigerian art.",
+      "at": [
+        6.436,
+        3.48
+      ]
+    },
+    "LKM": {
+      "name": "Lekki Arts and Crafts Market",
+      "icon": "🧺",
+      "blurb": "Carvings, beads and fabrics.",
+      "at": [
+        6.438,
+        3.49
+      ]
+    },
+    "BAL": {
+      "name": "Balogun Market",
+      "icon": "🛍️",
+      "blurb": "A sprawling fabric market.",
+      "at": [
+        6.458,
+        3.39
+      ]
+    },
+    "FRE": {
+      "name": "Freedom Park",
+      "icon": "🌳",
+      "blurb": "A colonial prison turned park.",
+      "at": [
+        6.45,
+        3.396
+      ]
+    },
+    "TBS": {
+      "name": "Tafawa Balewa Square",
+      "icon": "🏛️",
+      "blurb": "The independence parade ground.",
+      "at": [
+        6.447,
+        3.4
+      ]
+    },
+    "NAT": {
+      "name": "National Museum, Onikan",
+      "icon": "🗿",
+      "blurb": "Nok terracottas and Benin bronzes.",
+      "at": [
+        6.444,
+        3.404
+      ]
+    },
+    "SHR": {
+      "name": "New Afrika Shrine",
+      "icon": "🎷",
+      "blurb": "Afrobeat at Fela's shrine.",
+      "at": [
+        6.596,
+        3.348
+      ]
+    },
+    "TAR": {
+      "name": "Tarkwa Bay",
+      "icon": "🏖️",
+      "blurb": "A beach by boat.",
+      "at": [
+        6.402,
+        3.375
+      ]
+    },
+    "ELE": {
+      "name": "Elegushi Beach",
+      "icon": "🏖️",
+      "blurb": "A party beach.",
+      "at": [
+        6.425,
+        3.5
+      ]
+    },
+    "VIC": {
+      "name": "Victoria Island nightlife",
+      "icon": "🍸",
+      "blurb": "Clubs and lounges.",
+      "at": [
+        6.43,
+        3.425
+      ]
+    },
+    "JOL": {
+      "name": "Jollof and suya",
+      "icon": "🍚",
+      "blurb": "Spicy rice and grilled beef.",
+      "at": [
+        6.433,
+        3.423
+      ]
+    },
+    "KAL": {
+      "name": "Kalakuta Museum",
+      "icon": "🎷",
+      "blurb": "Fela's home.",
+      "at": [
+        6.585,
+        3.35
+      ]
+    },
+    "BAD": {
+      "name": "Badagry slave route",
+      "icon": "⛓️",
+      "blurb": "Slave trade relics.",
+      "at": [
+        6.415,
+        2.885
+      ]
+    },
+    "OMU": {
+      "name": "Omu Resort",
+      "icon": "🦁",
+      "blurb": "A resort zoo.",
+      "at": [
+        6.53,
+        3.77
+      ]
+    },
+    "ABK": {
+      "name": "Abeokuta",
+      "icon": "🏘️",
+      "blurb": "Under the rock.",
+      "at": [
+        7.16,
+        3.35
+      ]
+    },
+    "OLU": {
+      "name": "Olumo Rock",
+      "icon": "🪨",
+      "blurb": "A refuge rock.",
+      "at": [
+        7.16,
+        3.348
+      ]
+    },
+    "ADI": {
+      "name": "Adire dyeing",
+      "icon": "🔵",
+      "blurb": "Indigo tie-dye.",
+      "at": [
+        7.155,
+        3.345
+      ]
+    },
+    "IBA": {
+      "name": "Ibadan",
+      "icon": "🏙️",
+      "blurb": "A vast city of rusty roofs.",
+      "at": [
+        7.3775,
+        3.947
+      ]
+    },
+    "OSO": {
+      "name": "Osun-Osogbo Sacred Grove",
+      "icon": "🌳",
+      "blurb": "A sacred forest of shrines.",
+      "at": [
+        7.755,
+        4.552
+      ]
+    },
+    "OSF": {
+      "name": "Osun festival",
+      "icon": "🙏",
+      "blurb": "Osun festival.",
+      "at": [
+        7.756,
+        4.553
+      ]
+    },
+    "IFE": {
+      "name": "Ile-Ife",
+      "icon": "🗿",
+      "blurb": "Yoruba bronze heads.",
+      "at": [
+        7.49,
+        4.56
+      ]
+    },
+    "ERI": {
+      "name": "Erin-Ijesha waterfall",
+      "icon": "💦",
+      "blurb": "Tiered falls.",
+      "at": [
+        7.57,
+        4.83
+      ]
+    },
+    "IKO": {
+      "name": "Ikogosi warm springs",
+      "icon": "♨️",
+      "blurb": "Warm and cold springs meet.",
+      "at": [
+        7.59,
+        4.98
+      ]
+    },
+    "IDA": {
+      "name": "Idanre Hills",
+      "icon": "⛰️",
+      "blurb": "Hills with steps.",
+      "at": [
+        7.11,
+        5.1
+      ]
+    },
+    "OYO": {
+      "name": "Old Oyo park",
+      "icon": "🏚️",
+      "blurb": "Ruins of an empire.",
+      "at": [
+        8.5,
+        4
+      ]
+    },
+    "BEN": {
+      "name": "Benin City",
+      "icon": "🏛️",
+      "blurb": "The Benin Kingdom city.",
+      "at": [
+        6.335,
+        5.6037
+      ]
+    },
+    "BRZ": {
+      "name": "Bronze casters' street",
+      "icon": "🔥",
+      "blurb": "Bronze casting guild.",
+      "at": [
+        6.33,
+        5.62
+      ]
+    },
+    "OBA": {
+      "name": "Oba's Palace",
+      "icon": "👑",
+      "blurb": "The king's palace.",
+      "at": [
+        6.338,
+        5.62
+      ]
+    },
+    "CAL": {
+      "name": "Calabar",
+      "icon": "🏘️",
+      "blurb": "A colonial river city.",
+      "at": [
+        4.9757,
+        8.3417
+      ]
+    },
+    "CAR": {
+      "name": "Calabar Carnival",
+      "icon": "🎭",
+      "blurb": "Africa's biggest street party.",
+      "at": [
+        4.96,
+        8.33
+      ]
+    },
+    "DRL": {
+      "name": "Drill Ranch",
+      "icon": "🐒",
+      "blurb": "Drill monkeys.",
+      "at": [
+        4.95,
+        8.33
+      ]
+    },
+    "AFI": {
+      "name": "Afi Mountain canopy walk",
+      "icon": "🌉",
+      "blurb": "Canopy walk.",
+      "at": [
+        6.3,
+        8.99
+      ]
+    },
+    "OBU": {
+      "name": "Obudu Mountain Resort",
+      "icon": "🚡",
+      "blurb": "A mountain resort.",
+      "at": [
+        6.4,
+        9.37
+      ]
+    },
+    "CRO": {
+      "name": "Cross River National Park",
+      "icon": "🦍",
+      "blurb": "Gorillas.",
+      "at": [
+        5.4,
+        8.8
+      ]
+    },
+    "PHC": {
+      "name": "Port Harcourt",
+      "icon": "🛢️",
+      "blurb": "An oil city.",
+      "at": [
+        4.8156,
+        7.0498
+      ]
+    },
+    "OGB": {
+      "name": "Ogbunike Caves",
+      "icon": "🕳️",
+      "blurb": "Sacred caves.",
+      "at": [
+        6.18,
+        6.92
+      ]
+    },
+    "AWH": {
+      "name": "Awhum waterfall",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        6.53,
+        7.38
+      ]
+    },
+    "IGB": {
+      "name": "Igbo-Ukwu",
+      "icon": "🏺",
+      "blurb": "Ancient bronzes.",
+      "at": [
+        6.02,
+        7.02
+      ]
+    },
+    "ABV": {
+      "name": "Abuja",
+      "icon": "🏙️",
+      "blurb": "The capital.",
+      "at": [
+        9.0765,
+        7.3986
+      ]
+    },
+    "ASO": {
+      "name": "Aso Rock",
+      "icon": "🪨",
+      "blurb": "A huge monolith.",
+      "at": [
+        9.07,
+        7.53
+      ]
+    },
+    "NMS": {
+      "name": "National Mosque",
+      "icon": "🕌",
+      "blurb": "A golden-domed mosque.",
+      "at": [
+        9.06,
+        7.49
+      ]
+    },
+    "MIL": {
+      "name": "Millennium Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        9.07,
+        7.5
+      ]
+    },
+    "ZUM": {
+      "name": "Zuma Rock",
+      "icon": "🗿",
+      "blurb": "A face-like rock.",
+      "at": [
+        9.13,
+        7.23
+      ]
+    },
+    "JOS": {
+      "name": "Jos Plateau",
+      "icon": "⛰️",
+      "blurb": "A cool plateau.",
+      "at": [
+        9.8965,
+        8.8583
+      ]
+    },
+    "NOK": {
+      "name": "Nok terracottas",
+      "icon": "🗿",
+      "blurb": "Ancient terracotta heads.",
+      "at": [
+        9.5,
+        8
+      ]
+    },
+    "RIY": {
+      "name": "Riyom rocks",
+      "icon": "🪨",
+      "blurb": "Balancing rocks.",
+      "at": [
+        9.65,
+        8.75
+      ]
+    },
+    "GUR": {
+      "name": "Gurara Falls",
+      "icon": "💦",
+      "blurb": "Falls.",
+      "at": [
+        9.32,
+        7.03
+      ]
+    },
+    "FAR": {
+      "name": "Farin Ruwa Falls",
+      "icon": "💦",
+      "blurb": "A tall waterfall.",
+      "at": [
+        8.77,
+        8.9
+      ]
+    },
+    "KAN": {
+      "name": "Kano",
+      "icon": "🏘️",
+      "blurb": "An ancient trading city.",
+      "at": [
+        12.0022,
+        8.592
+      ]
+    },
+    "KUR": {
+      "name": "Kurmi Market",
+      "icon": "🧺",
+      "blurb": "An old market.",
+      "at": [
+        12,
+        8.52
+      ]
+    },
+    "DYE": {
+      "name": "Kofar Mata dye pits",
+      "icon": "🔵",
+      "blurb": "500-year-old indigo pits.",
+      "at": [
+        11.998,
+        8.515
+      ]
+    },
+    "EMR": {
+      "name": "Emir's Palace",
+      "icon": "🏰",
+      "blurb": "A mud palace.",
+      "at": [
+        11.995,
+        8.52
+      ]
+    },
+    "DUR": {
+      "name": "Durbar festival",
+      "icon": "🐎",
+      "blurb": "Horsemen in regalia.",
+      "at": [
+        11.994,
+        8.521
+      ]
+    },
+    "ZAR": {
+      "name": "Zaria",
+      "icon": "🏘️",
+      "blurb": "An old city.",
+      "at": [
+        11.0855,
+        7.7199
+      ]
+    },
+    "YAN": {
+      "name": "Yankari",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        9.75,
+        10.5
+      ]
+    },
+    "WIK": {
+      "name": "Wikki warm springs",
+      "icon": "♨️",
+      "blurb": "Warm springs.",
+      "at": [
+        9.75,
+        10.51
+      ]
+    },
+    "SUK": {
+      "name": "Sukur cultural landscape",
+      "icon": "🏔️",
+      "blurb": "A UNESCO highland.",
+      "at": [
+        10.74,
+        13.57
+      ]
+    },
+    "GAS": {
+      "name": "Gashaka-Gumti",
+      "icon": "🦍",
+      "blurb": "A remote park.",
+      "at": [
+        7.3,
+        11.6
+      ]
+    },
+    "$DAN": {
+      "name": "Danfo bus",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$OKA": {
+      "name": "Okada",
+      "icon": "🏍️",
+      "blurb": "Motorbike taxis."
+    },
+    "$KEK": {
+      "name": "Keke napep",
+      "icon": "🛺",
+      "blurb": "Tricycles."
+    },
+    "$TRN": {
+      "name": "Lagos–Ibadan train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

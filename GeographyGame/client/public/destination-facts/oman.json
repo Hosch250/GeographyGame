@@ -1,0 +1,557 @@
+{
+  "deck": "oman",
+  "title": "Oman",
+  "tiles": {
+    "MCT": {
+      "name": "Muscat Airport",
+      "icon": "✈️",
+      "blurb": "Muscat International, Oman's main airport.",
+      "at": [
+        23.5933,
+        58.2844
+      ]
+    },
+    "SQG": {
+      "name": "Sultan Qaboos Grand Mosque",
+      "icon": "🕌",
+      "blurb": "A white marble mosque with one of the world's largest hand-woven carpets.",
+      "at": [
+        23.5841,
+        58.3889
+      ]
+    },
+    "ROY": {
+      "name": "Royal Opera House",
+      "icon": "🎭",
+      "blurb": "An opera house of white stone and teak.",
+      "at": [
+        23.614,
+        58.459
+      ]
+    },
+    "MUT": {
+      "name": "Mutrah Souq",
+      "icon": "🧺",
+      "blurb": "A souq of frankincense and silver.",
+      "at": [
+        23.617,
+        58.566
+      ]
+    },
+    "COR": {
+      "name": "Mutrah Corniche",
+      "icon": "🌅",
+      "blurb": "A harbourside promenade.",
+      "at": [
+        23.62,
+        58.57
+      ]
+    },
+    "ALA": {
+      "name": "Al Alam Palace",
+      "icon": "🏰",
+      "blurb": "The Sultan's ceremonial palace.",
+      "at": [
+        23.614,
+        58.594
+      ]
+    },
+    "JAL": {
+      "name": "Al Jalali and Mirani forts",
+      "icon": "🏰",
+      "blurb": "Portuguese forts guarding the cove.",
+      "at": [
+        23.616,
+        58.598
+      ]
+    },
+    "BAI": {
+      "name": "Bait Al Zubair",
+      "icon": "🏛️",
+      "blurb": "Omani heritage.",
+      "at": [
+        23.615,
+        58.59
+      ]
+    },
+    "NMO": {
+      "name": "National Museum",
+      "icon": "🏺",
+      "blurb": "Oman's history.",
+      "at": [
+        23.613,
+        58.592
+      ]
+    },
+    "FIS": {
+      "name": "Mutrah fish market",
+      "icon": "🐟",
+      "blurb": "A wave-shaped fish market.",
+      "at": [
+        23.625,
+        58.562
+      ]
+    },
+    "QUR": {
+      "name": "Qurum Beach",
+      "icon": "🏖️",
+      "blurb": "A city beach.",
+      "at": [
+        23.617,
+        58.48
+      ]
+    },
+    "DOL": {
+      "name": "Dolphin cruise",
+      "icon": "🐬",
+      "blurb": "Spinner dolphins.",
+      "at": [
+        23.6,
+        58.62
+      ]
+    },
+    "DAY": {
+      "name": "Daymaniyat Islands snorkel",
+      "icon": "🐢",
+      "blurb": "Turtles and reefs.",
+      "at": [
+        23.85,
+        58.1
+      ]
+    },
+    "BAN": {
+      "name": "Bandar Khayran",
+      "icon": "⛵",
+      "blurb": "Fjord-like coves.",
+      "at": [
+        23.51,
+        58.73
+      ]
+    },
+    "HAL": {
+      "name": "Halwa and kahwa",
+      "icon": "☕",
+      "blurb": "Sweets and cardamom coffee.",
+      "at": [
+        23.618,
+        58.565
+      ]
+    },
+    "SHU": {
+      "name": "Shuwa feast",
+      "icon": "🍖",
+      "blurb": "Underground-roasted lamb.",
+      "at": [
+        22.933,
+        57.53
+      ]
+    },
+    "NIZ": {
+      "name": "Nizwa",
+      "icon": "🏘️",
+      "blurb": "The old capital.",
+      "at": [
+        22.9333,
+        57.5333
+      ]
+    },
+    "NFO": {
+      "name": "Nizwa Fort",
+      "icon": "🏰",
+      "blurb": "A round fort tower.",
+      "at": [
+        22.933,
+        57.531
+      ]
+    },
+    "GOA": {
+      "name": "Nizwa goat market",
+      "icon": "🐐",
+      "blurb": "A Friday livestock auction.",
+      "at": [
+        22.932,
+        57.53
+      ]
+    },
+    "JAB": {
+      "name": "Jabrin Castle",
+      "icon": "🏰",
+      "blurb": "A painted castle.",
+      "at": [
+        22.91,
+        57.26
+      ]
+    },
+    "BAH": {
+      "name": "Bahla Fort",
+      "icon": "🏰",
+      "blurb": "A mud-brick UNESCO fort.",
+      "at": [
+        22.964,
+        57.3
+      ]
+    },
+    "MIS": {
+      "name": "Misfat al Abriyeen",
+      "icon": "🏘️",
+      "blurb": "A terraced village.",
+      "at": [
+        22.98,
+        57.33
+      ]
+    },
+    "JAK": {
+      "name": "Jebel Akhdar",
+      "icon": "⛰️",
+      "blurb": "The Green Mountain.",
+      "at": [
+        23.07,
+        57.67
+      ]
+    },
+    "ROS": {
+      "name": "Rose harvest",
+      "icon": "🌹",
+      "blurb": "Rose water.",
+      "at": [
+        23.08,
+        57.66
+      ]
+    },
+    "JSH": {
+      "name": "Jebel Shams",
+      "icon": "🏔️",
+      "blurb": "Oman's highest peak.",
+      "at": [
+        23.237,
+        57.263
+      ]
+    },
+    "BAL": {
+      "name": "Balcony Walk",
+      "icon": "🥾",
+      "blurb": "A cliff walk.",
+      "at": [
+        23.22,
+        57.22
+      ]
+    },
+    "GHU": {
+      "name": "Wadi Ghul",
+      "icon": "🏞️",
+      "blurb": "Oman's Grand Canyon.",
+      "at": [
+        23.2,
+        57.2
+      ]
+    },
+    "ALH": {
+      "name": "Al Hamra",
+      "icon": "🏘️",
+      "blurb": "A mud village.",
+      "at": [
+        23.12,
+        57.29
+      ]
+    },
+    "HOO": {
+      "name": "Al Hoota Cave",
+      "icon": "🕳️",
+      "blurb": "A cave.",
+      "at": [
+        23.09,
+        57.36
+      ]
+    },
+    "BAT": {
+      "name": "Bat tombs",
+      "icon": "🪨",
+      "blurb": "Beehive tombs.",
+      "at": [
+        23.27,
+        56.74
+      ]
+    },
+    "NAK": {
+      "name": "Nakhal Fort",
+      "icon": "🏰",
+      "blurb": "A hilltop fort.",
+      "at": [
+        23.395,
+        57.83
+      ]
+    },
+    "WBK": {
+      "name": "Wadi Bani Khalid",
+      "icon": "🏊",
+      "blurb": "Emerald pools.",
+      "at": [
+        22.61,
+        59.09
+      ]
+    },
+    "IBR": {
+      "name": "Ibra",
+      "icon": "🧺",
+      "blurb": "A women's market.",
+      "at": [
+        22.69,
+        58.53
+      ]
+    },
+    "SHA": {
+      "name": "Wadi Shab",
+      "icon": "🏊",
+      "blurb": "Swim into a cave.",
+      "at": [
+        22.836,
+        59.24
+      ]
+    },
+    "TIW": {
+      "name": "Wadi Tiwi",
+      "icon": "🏞️",
+      "blurb": "A village wadi.",
+      "at": [
+        22.82,
+        59.26
+      ]
+    },
+    "BIM": {
+      "name": "Bimmah Sinkhole",
+      "icon": "🕳️",
+      "blurb": "A turquoise sinkhole.",
+      "at": [
+        23.036,
+        59.071
+      ]
+    },
+    "SUR": {
+      "name": "Sur",
+      "icon": "⛵",
+      "blurb": "A dhow port.",
+      "at": [
+        22.5667,
+        59.5289
+      ]
+    },
+    "DHO": {
+      "name": "Dhow yard",
+      "icon": "🪵",
+      "blurb": "Dhow builders.",
+      "at": [
+        22.57,
+        59.52
+      ]
+    },
+    "RAS": {
+      "name": "Ras al Jinz turtles",
+      "icon": "🐢",
+      "blurb": "Nesting turtles.",
+      "at": [
+        22.53,
+        59.77
+      ]
+    },
+    "RHA": {
+      "name": "Ras al Hadd",
+      "icon": "🌅",
+      "blurb": "The easternmost point.",
+      "at": [
+        22.53,
+        59.8
+      ]
+    },
+    "WAH": {
+      "name": "Wahiba Sands",
+      "icon": "🏜️",
+      "blurb": "Sand dunes.",
+      "at": [
+        22,
+        58.7
+      ]
+    },
+    "CAM": {
+      "name": "Desert camp",
+      "icon": "⛺",
+      "blurb": "A night in the dunes.",
+      "at": [
+        22.2,
+        58.7
+      ]
+    },
+    "DUN": {
+      "name": "Dune bashing",
+      "icon": "🚙",
+      "blurb": "4x4 over dunes.",
+      "at": [
+        22.1,
+        58.8
+      ]
+    },
+    "MAS": {
+      "name": "Masirah Island",
+      "icon": "🏝️",
+      "blurb": "A kitesurf island.",
+      "at": [
+        20.4,
+        58.8
+      ]
+    },
+    "DUQ": {
+      "name": "Duqm rock garden",
+      "icon": "🪨",
+      "blurb": "Eroded rocks.",
+      "at": [
+        19.65,
+        57.7
+      ]
+    },
+    "KHS": {
+      "name": "Khasab",
+      "icon": "⛵",
+      "blurb": "Musandam's port.",
+      "at": [
+        26.18,
+        56.25
+      ]
+    },
+    "DHW": {
+      "name": "Musandam dhow cruise",
+      "icon": "🐬",
+      "blurb": "Fjords and dolphins.",
+      "at": [
+        26.2,
+        56.3
+      ]
+    },
+    "TEL": {
+      "name": "Telegraph Island",
+      "icon": "🏝️",
+      "blurb": "A telegraph island.",
+      "at": [
+        26.23,
+        56.35
+      ]
+    },
+    "JHA": {
+      "name": "Jebel Harim",
+      "icon": "⛰️",
+      "blurb": "A mountain drive.",
+      "at": [
+        25.98,
+        56.23
+      ]
+    },
+    "SLL": {
+      "name": "Salalah",
+      "icon": "🌴",
+      "blurb": "The south's tropical city.",
+      "at": [
+        17.015,
+        54.0924
+      ]
+    },
+    "KHA": {
+      "name": "Khareef green season",
+      "icon": "🌧️",
+      "blurb": "Monsoon greenery.",
+      "at": [
+        17.1,
+        54.2
+      ]
+    },
+    "FRA": {
+      "name": "Frankincense Land Museum",
+      "icon": "🌿",
+      "blurb": "Frankincense trade.",
+      "at": [
+        17.01,
+        54.14
+      ]
+    },
+    "SOU": {
+      "name": "Al Haffa souq",
+      "icon": "🧺",
+      "blurb": "Incense market.",
+      "at": [
+        17.005,
+        54.11
+      ]
+    },
+    "MIR": {
+      "name": "Mughsail blowholes",
+      "icon": "🌊",
+      "blurb": "Blowholes.",
+      "at": [
+        16.88,
+        53.78
+      ]
+    },
+    "DAR": {
+      "name": "Wadi Darbat",
+      "icon": "💦",
+      "blurb": "A green wadi.",
+      "at": [
+        17.11,
+        54.45
+      ]
+    },
+    "SUM": {
+      "name": "Sumhuram",
+      "icon": "🏛️",
+      "blurb": "An ancient port.",
+      "at": [
+        17.04,
+        54.43
+      ]
+    },
+    "UBA": {
+      "name": "Ubar",
+      "icon": "🏜️",
+      "blurb": "Atlantis of the Sands.",
+      "at": [
+        18.25,
+        53.65
+      ]
+    },
+    "JEB": {
+      "name": "Jebel Samhan",
+      "icon": "⛰️",
+      "blurb": "A plateau.",
+      "at": [
+        17.2,
+        54.9
+      ]
+    },
+    "EMP": {
+      "name": "Empty Quarter",
+      "icon": "🏜️",
+      "blurb": "The Empty Quarter.",
+      "at": [
+        19,
+        52.5
+      ]
+    },
+    "$CAR": {
+      "name": "Rental 4WD",
+      "icon": "🚙",
+      "blurb": "4WD."
+    },
+    "$BUS": {
+      "name": "Mwasalat bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$FER": {
+      "name": "Musandam ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$DOM": {
+      "name": "Salalah flight",
+      "icon": "✈️",
+      "blurb": "Flight south."
+    }
+  }
+}

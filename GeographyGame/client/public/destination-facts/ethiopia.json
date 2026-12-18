@@ -1,0 +1,539 @@
+{
+  "deck": "ethiopia",
+  "title": "Ethiopia",
+  "tiles": {
+    "ADD": {
+      "name": "Bole Airport",
+      "icon": "✈️",
+      "blurb": "Bole International, hub of Ethiopian Airlines.",
+      "at": [
+        8.9779,
+        38.7993
+      ]
+    },
+    "NMU": {
+      "name": "National Museum and Lucy",
+      "icon": "🦴",
+      "blurb": "The 3.2-million-year-old skeleton of the hominin Lucy.",
+      "at": [
+        9.039,
+        38.762
+      ]
+    },
+    "HTC": {
+      "name": "Holy Trinity Cathedral",
+      "icon": "⛪",
+      "blurb": "The cathedral where Emperor Haile Selassie is buried.",
+      "at": [
+        9.031,
+        38.765
+      ]
+    },
+    "MER": {
+      "name": "Merkato",
+      "icon": "🛍️",
+      "blurb": "One of Africa's largest open-air markets.",
+      "at": [
+        9.035,
+        38.735
+      ]
+    },
+    "UNP": {
+      "name": "Unity Park",
+      "icon": "🦁",
+      "blurb": "The imperial palace grounds and their lions.",
+      "at": [
+        9.023,
+        38.763
+      ]
+    },
+    "ENT": {
+      "name": "Entoto",
+      "icon": "⛰️",
+      "blurb": "Eucalyptus hills above the capital.",
+      "at": [
+        9.095,
+        38.76
+      ]
+    },
+    "CER": {
+      "name": "Coffee ceremony",
+      "icon": "☕",
+      "blurb": "Beans roasted and brewed in a clay pot.",
+      "at": [
+        9.01,
+        38.76
+      ]
+    },
+    "CUL": {
+      "name": "Cultural dinner and dance",
+      "icon": "💃",
+      "blurb": "Injera and shoulder-shaking eskista.",
+      "at": [
+        9,
+        38.78
+      ]
+    },
+    "TOM": {
+      "name": "Tomoca coffee",
+      "icon": "☕",
+      "blurb": "A classic coffeehouse.",
+      "at": [
+        9.033,
+        38.751
+      ]
+    },
+    "TEJ": {
+      "name": "Tej house",
+      "icon": "🍯",
+      "blurb": "Honey wine.",
+      "at": [
+        9.015,
+        38.755
+      ]
+    },
+    "LAL": {
+      "name": "Lalibela rock churches",
+      "icon": "⛪",
+      "blurb": "Eleven churches carved from solid rock.",
+      "at": [
+        12.0317,
+        39.0411
+      ]
+    },
+    "BGI": {
+      "name": "Bete Giyorgis",
+      "icon": "✝️",
+      "blurb": "A cross-shaped church cut into the ground.",
+      "at": [
+        12.0308,
+        39.041
+      ]
+    },
+    "LMS": {
+      "name": "Lalibela Mass at dawn",
+      "icon": "🕯️",
+      "blurb": "White-robed pilgrims at dawn.",
+      "at": [
+        12.032,
+        39.042
+      ]
+    },
+    "ASH": {
+      "name": "Asheton Maryam",
+      "icon": "⛰️",
+      "blurb": "A mountaintop monastery.",
+      "at": [
+        12.06,
+        39.06
+      ]
+    },
+    "YIM": {
+      "name": "Yemrehanna Kristos",
+      "icon": "⛪",
+      "blurb": "A church built inside a cave.",
+      "at": [
+        12.14,
+        38.97
+      ]
+    },
+    "GON": {
+      "name": "Gondar's Fasil Ghebbi",
+      "icon": "🏰",
+      "blurb": "Castles of the 17th-century emperors.",
+      "at": [
+        12.608,
+        37.469
+      ]
+    },
+    "DEB": {
+      "name": "Debre Berhan Selassie",
+      "icon": "👼",
+      "blurb": "A ceiling of painted angels.",
+      "at": [
+        12.612,
+        37.48
+      ]
+    },
+    "FAS": {
+      "name": "Fasilides' Bath",
+      "icon": "🌊",
+      "blurb": "A pool filled for Timkat.",
+      "at": [
+        12.602,
+        37.485
+      ]
+    },
+    "TIM": {
+      "name": "Timkat festival",
+      "icon": "✝️",
+      "blurb": "Ethiopian Epiphany.",
+      "at": [
+        12.6025,
+        37.4855
+      ]
+    },
+    "BAH": {
+      "name": "Bahir Dar",
+      "icon": "🌴",
+      "blurb": "A lakeside city.",
+      "at": [
+        11.593,
+        37.391
+      ]
+    },
+    "TAN": {
+      "name": "Lake Tana monasteries",
+      "icon": "⛪",
+      "blurb": "Island monasteries.",
+      "at": [
+        11.7,
+        37.3
+      ]
+    },
+    "BLN": {
+      "name": "Blue Nile Falls",
+      "icon": "💦",
+      "blurb": "Smoke-that-thunders falls.",
+      "at": [
+        11.49,
+        37.587
+      ]
+    },
+    "AXU": {
+      "name": "Axum obelisks",
+      "icon": "🗿",
+      "blurb": "Giant carved stelae.",
+      "at": [
+        14.131,
+        38.72
+      ]
+    },
+    "QUE": {
+      "name": "Queen of Sheba's palace",
+      "icon": "👑",
+      "blurb": "Ruins of a palace.",
+      "at": [
+        14.12,
+        38.71
+      ]
+    },
+    "ARK": {
+      "name": "Church of Our Lady Mary of Zion",
+      "icon": "⛪",
+      "blurb": "Said to hold the Ark of the Covenant.",
+      "at": [
+        14.13,
+        38.719
+      ]
+    },
+    "YEH": {
+      "name": "Yeha temple",
+      "icon": "🏛️",
+      "blurb": "A pre-Aksumite temple.",
+      "at": [
+        14.286,
+        39.019
+      ]
+    },
+    "SIM": {
+      "name": "Simien Mountains",
+      "icon": "⛰️",
+      "blurb": "Jagged peaks and escarpments.",
+      "at": [
+        13.25,
+        38.05
+      ]
+    },
+    "GEL": {
+      "name": "Gelada baboons",
+      "icon": "🐒",
+      "blurb": "Bleeding-heart monkeys.",
+      "at": [
+        13.23,
+        38.03
+      ]
+    },
+    "RAS": {
+      "name": "Ras Dashen",
+      "icon": "🏔️",
+      "blurb": "Ethiopia's highest peak.",
+      "at": [
+        13.236,
+        38.372
+      ]
+    },
+    "WAL": {
+      "name": "Walia ibex",
+      "icon": "🐐",
+      "blurb": "Rare mountain goats.",
+      "at": [
+        13.25,
+        38.1
+      ]
+    },
+    "BAL": {
+      "name": "Bale Mountains",
+      "icon": "⛰️",
+      "blurb": "A plateau of rare wildlife.",
+      "at": [
+        6.8,
+        39.8
+      ]
+    },
+    "WOL": {
+      "name": "Ethiopian wolves",
+      "icon": "🐺",
+      "blurb": "Africa's rarest carnivore.",
+      "at": [
+        6.85,
+        39.85
+      ]
+    },
+    "HAR": {
+      "name": "Harenna Forest",
+      "icon": "🌲",
+      "blurb": "A cloud forest.",
+      "at": [
+        6.6,
+        39.7
+      ]
+    },
+    "SOF": {
+      "name": "Sof Omar caves",
+      "icon": "🕳️",
+      "blurb": "A river cave system.",
+      "at": [
+        6.9,
+        40.85
+      ]
+    },
+    "TIG": {
+      "name": "Gheralta rock churches",
+      "icon": "⛪",
+      "blurb": "Cliff churches.",
+      "at": [
+        13.85,
+        39.5
+      ]
+    },
+    "ABU": {
+      "name": "Abuna Yemata Guh",
+      "icon": "🧗",
+      "blurb": "A church reached by climbing.",
+      "at": [
+        13.87,
+        39.45
+      ]
+    },
+    "DAN": {
+      "name": "Danakil Depression",
+      "icon": "🔥",
+      "blurb": "One of Earth's hottest places.",
+      "at": [
+        13.9,
+        40.2
+      ]
+    },
+    "ERT": {
+      "name": "Erta Ale lava lake",
+      "icon": "🌋",
+      "blurb": "A lava lake.",
+      "at": [
+        13.6,
+        40.67
+      ]
+    },
+    "DAL": {
+      "name": "Dallol",
+      "icon": "🟡",
+      "blurb": "Yellow-green hot springs.",
+      "at": [
+        14.24,
+        40.3
+      ]
+    },
+    "SAL": {
+      "name": "Salt caravans",
+      "icon": "🐪",
+      "blurb": "Camel caravans of salt.",
+      "at": [
+        14.2,
+        40.28
+      ]
+    },
+    "HOT": {
+      "name": "Harar old town",
+      "icon": "🏘️",
+      "blurb": "A walled Muslim city.",
+      "at": [
+        9.31,
+        42.125
+      ]
+    },
+    "HYE": {
+      "name": "Hyena feeding",
+      "icon": "🐺",
+      "blurb": "Feeding hyenas at night.",
+      "at": [
+        9.315,
+        42.13
+      ]
+    },
+    "RIM": {
+      "name": "Rimbaud's House",
+      "icon": "📜",
+      "blurb": "The poet's merchant house.",
+      "at": [
+        9.311,
+        42.126
+      ]
+    },
+    "DIR": {
+      "name": "Dire Dawa",
+      "icon": "🚂",
+      "blurb": "A railway town.",
+      "at": [
+        9.6,
+        41.85
+      ]
+    },
+    "AWA": {
+      "name": "Awash National Park",
+      "icon": "🦓",
+      "blurb": "A savanna park.",
+      "at": [
+        8.9,
+        40
+      ]
+    },
+    "RIF": {
+      "name": "Rift Valley lakes",
+      "icon": "🏞️",
+      "blurb": "Lakes of the Rift.",
+      "at": [
+        7.5,
+        38.6
+      ]
+    },
+    "LAN": {
+      "name": "Lake Langano",
+      "icon": "🏊",
+      "blurb": "A swimmable lake.",
+      "at": [
+        7.6,
+        38.75
+      ]
+    },
+    "ABI": {
+      "name": "Abijatta-Shalla",
+      "icon": "🦩",
+      "blurb": "Flamingo lakes.",
+      "at": [
+        7.48,
+        38.6
+      ]
+    },
+    "HAW": {
+      "name": "Hawassa fish market",
+      "icon": "🐟",
+      "blurb": "Fish market and marabou storks.",
+      "at": [
+        7.05,
+        38.47
+      ]
+    },
+    "ARB": {
+      "name": "Arba Minch",
+      "icon": "🌳",
+      "blurb": "Forty springs.",
+      "at": [
+        6.03,
+        37.55
+      ]
+    },
+    "CHA": {
+      "name": "Lake Chamo crocodiles",
+      "icon": "🐊",
+      "blurb": "Giant crocodiles.",
+      "at": [
+        5.85,
+        37.55
+      ]
+    },
+    "DOR": {
+      "name": "Dorze village",
+      "icon": "🛖",
+      "blurb": "Beehive huts.",
+      "at": [
+        6.17,
+        37.58
+      ]
+    },
+    "OMO": {
+      "name": "Omo Valley tribes",
+      "icon": "🎨",
+      "blurb": "Traditional peoples.",
+      "at": [
+        5.5,
+        36.2
+      ]
+    },
+    "JIN": {
+      "name": "Jinka",
+      "icon": "🏘️",
+      "blurb": "A southern market town.",
+      "at": [
+        5.78,
+        36.57
+      ]
+    },
+    "MAG": {
+      "name": "Mago National Park",
+      "icon": "🦒",
+      "blurb": "A remote park.",
+      "at": [
+        5.8,
+        36.2
+      ]
+    },
+    "TIY": {
+      "name": "Tiya stelae",
+      "icon": "🗿",
+      "blurb": "Carved standing stones.",
+      "at": [
+        8.43,
+        38.61
+      ]
+    },
+    "KAF": {
+      "name": "Kaffa wild coffee forest",
+      "icon": "☕",
+      "blurb": "The birthplace of coffee.",
+      "at": [
+        7.3,
+        36.2
+      ]
+    },
+    "$FLT": {
+      "name": "Ethiopian Airlines domestic flight",
+      "icon": "✈️",
+      "blurb": "Domestic flights."
+    },
+    "$JEE": {
+      "name": "4x4",
+      "icon": "🚙",
+      "blurb": "A 4x4."
+    },
+    "$TRN": {
+      "name": "Addis–Djibouti railway",
+      "icon": "🚆",
+      "blurb": "Electric railway."
+    },
+    "$BUS": {
+      "name": "Sky Bus",
+      "icon": "🚌",
+      "blurb": "Long-distance buses."
+    }
+  }
+}

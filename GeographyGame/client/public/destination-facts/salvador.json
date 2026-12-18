@@ -1,0 +1,431 @@
+{
+  "deck": "salvador",
+  "title": "Salvador",
+  "tiles": {
+    "PEL": {
+      "name": "Pelourinho squares",
+      "icon": "🏘️",
+      "blurb": "Pastel colonial squares on a hill over the bay.",
+      "at": [
+        -12.9716,
+        -38.5089
+      ]
+    },
+    "SFC": {
+      "name": "São Francisco church, the gold church",
+      "icon": "⛪",
+      "blurb": "A baroque church whose walls are covered in gold.",
+      "at": [
+        -12.9747,
+        -38.508
+      ]
+    },
+    "TDJ": {
+      "name": "Terreiro de Jesus",
+      "icon": "🏛️",
+      "blurb": "A square of churches.",
+      "at": [
+        -12.974,
+        -38.5095
+      ]
+    },
+    "CAT": {
+      "name": "Salvador Cathedral",
+      "icon": "⛪",
+      "blurb": "A Jesuit cathedral.",
+      "at": [
+        -12.9738,
+        -38.5105
+      ]
+    },
+    "ROS": {
+      "name": "Nossa Senhora do Rosário dos Pretos",
+      "icon": "⛪",
+      "blurb": "A blue church built by enslaved people.",
+      "at": [
+        -12.9713,
+        -38.5083
+      ]
+    },
+    "AFR": {
+      "name": "Afro-Brazilian Museum",
+      "icon": "🏺",
+      "blurb": "Afro-Brazilian art.",
+      "at": [
+        -12.9737,
+        -38.51
+      ]
+    },
+    "JAM": {
+      "name": "Jorge Amado House",
+      "icon": "📚",
+      "blurb": "A writer's foundation.",
+      "at": [
+        -12.9718,
+        -38.5088
+      ]
+    },
+    "OLO": {
+      "name": "Olodum drum rehearsal",
+      "icon": "🥁",
+      "blurb": "Drums.",
+      "at": [
+        -12.972,
+        -38.5085
+      ]
+    },
+    "TUE": {
+      "name": "Tuesday night in Pelourinho",
+      "icon": "🎉",
+      "blurb": "Street party.",
+      "at": [
+        -12.9722,
+        -38.509
+      ]
+    },
+    "CAP": {
+      "name": "Capoeira show",
+      "icon": "🤸",
+      "blurb": "Capoeira.",
+      "at": [
+        -12.9725,
+        -38.5092
+      ]
+    },
+    "BAL": {
+      "name": "Balé Folclórico da Bahia",
+      "icon": "💃",
+      "blurb": "Folk dance.",
+      "at": [
+        -12.973,
+        -38.5087
+      ]
+    },
+    "CAN": {
+      "name": "Candomblé ceremony",
+      "icon": "🕯️",
+      "blurb": "A ceremony.",
+      "at": [
+        -12.95,
+        -38.49
+      ]
+    },
+    "ACA": {
+      "name": "Acarajé on the street",
+      "icon": "🍤",
+      "blurb": "Fried bean fritters.",
+      "at": [
+        -13.011,
+        -38.488
+      ]
+    },
+    "MOQ": {
+      "name": "Moqueca dinner",
+      "icon": "🍲",
+      "blurb": "Fish stew.",
+      "at": [
+        -12.9728,
+        -38.5098
+      ]
+    },
+    "LAC": {
+      "name": "Lacerda Elevator",
+      "icon": "🛗",
+      "blurb": "An Art Deco elevator.",
+      "at": [
+        -12.9744,
+        -38.5131
+      ]
+    },
+    "MOD": {
+      "name": "Mercado Modelo",
+      "icon": "🧺",
+      "blurb": "Crafts market.",
+      "at": [
+        -12.9737,
+        -38.5146
+      ]
+    },
+    "SOL": {
+      "name": "Solar do Unhão and MAM",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        -12.984,
+        -38.522
+      ]
+    },
+    "FEI": {
+      "name": "São Joaquim market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        -12.963,
+        -38.505
+      ]
+    },
+    "BON": {
+      "name": "Bonfim church and its ribbons",
+      "icon": "⛪",
+      "blurb": "Ribbon church.",
+      "at": [
+        -12.9236,
+        -38.5076
+      ]
+    },
+    "RIB": {
+      "name": "Ribeira ice cream",
+      "icon": "🍦",
+      "blurb": "Ice cream.",
+      "at": [
+        -12.911,
+        -38.498
+      ]
+    },
+    "MON": {
+      "name": "Monte Serrat fort",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        -12.929,
+        -38.516
+      ]
+    },
+    "FAR": {
+      "name": "Farol da Barra at sunset",
+      "icon": "🌅",
+      "blurb": "Lighthouse sunset.",
+      "at": [
+        -13.01,
+        -38.5325
+      ]
+    },
+    "BAR": {
+      "name": "Porto da Barra beach",
+      "icon": "🏖️",
+      "blurb": "A calm beach.",
+      "at": [
+        -13.004,
+        -38.531
+      ]
+    },
+    "RIO": {
+      "name": "Rio Vermelho nightlife",
+      "icon": "🍺",
+      "blurb": "Nightlife.",
+      "at": [
+        -13.012,
+        -38.489
+      ]
+    },
+    "ITP": {
+      "name": "Itapuã",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -12.956,
+        -38.36
+      ]
+    },
+    "STM": {
+      "name": "Stella Maris beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -12.94,
+        -38.33
+      ]
+    },
+    "ABA": {
+      "name": "Abaeté lagoon",
+      "icon": "🏞️",
+      "blurb": "Dark lagoon.",
+      "at": [
+        -12.94,
+        -38.36
+      ]
+    },
+    "IEM": {
+      "name": "Iemanjá festival",
+      "icon": "🌊",
+      "blurb": "Sea goddess festival.",
+      "at": [
+        -13.013,
+        -38.487
+      ]
+    },
+    "CAR": {
+      "name": "Carnival in Salvador",
+      "icon": "🎭",
+      "blurb": "Carnival.",
+      "at": [
+        -13.008,
+        -38.525
+      ]
+    },
+    "ITA": {
+      "name": "Itaparica Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -12.9,
+        -38.68
+      ]
+    },
+    "FRA": {
+      "name": "Ilha dos Frades",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -12.8,
+        -38.63
+      ]
+    },
+    "MAR": {
+      "name": "Ilha da Maré",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -12.76,
+        -38.53
+      ]
+    },
+    "SAI": {
+      "name": "Schooner tour of the bay",
+      "icon": "⛵",
+      "blurb": "Schooner tour.",
+      "at": [
+        -12.85,
+        -38.6
+      ]
+    },
+    "CAC": {
+      "name": "Cachoeira and the Recôncavo",
+      "icon": "🏘️",
+      "blurb": "A colonial town.",
+      "at": [
+        -12.618,
+        -38.956
+      ]
+    },
+    "PDF": {
+      "name": "Praia do Forte",
+      "icon": "🏖️",
+      "blurb": "A beach village.",
+      "at": [
+        -12.578,
+        -38
+      ]
+    },
+    "TAM": {
+      "name": "Projeto Tamar turtles",
+      "icon": "🐢",
+      "blurb": "Sea turtles.",
+      "at": [
+        -12.579,
+        -37.999
+      ]
+    },
+    "IMB": {
+      "name": "Imbassaí",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -12.48,
+        -37.96
+      ]
+    },
+    "CSA": {
+      "name": "Costa do Sauípe",
+      "icon": "🏖️",
+      "blurb": "Resort.",
+      "at": [
+        -12.42,
+        -37.9
+      ]
+    },
+    "MAN": {
+      "name": "Mangue Seco",
+      "icon": "🏜️",
+      "blurb": "Dunes.",
+      "at": [
+        -11.47,
+        -37.34
+      ]
+    },
+    "MOR": {
+      "name": "Morro de São Paulo",
+      "icon": "🏝️",
+      "blurb": "An island village.",
+      "at": [
+        -13.38,
+        -38.91
+      ]
+    },
+    "BOI": {
+      "name": "Boipeba",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        -13.62,
+        -38.93
+      ]
+    },
+    "ITC": {
+      "name": "Itacaré",
+      "icon": "🏄",
+      "blurb": "Surf town.",
+      "at": [
+        -14.278,
+        -38.996
+      ]
+    },
+    "CDI": {
+      "name": "Chapada Diamantina",
+      "icon": "⛰️",
+      "blurb": "Tablelands.",
+      "at": [
+        -12.56,
+        -41.39
+      ]
+    },
+    "PRO": {
+      "name": "Projeto Fumaça waterfall",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -12.6,
+        -41.46
+      ]
+    },
+    "SSA": {
+      "name": "Salvador Airport",
+      "icon": "✈️",
+      "blurb": "Salvador's airport.",
+      "at": [
+        -12.9086,
+        -38.3225
+      ]
+    },
+    "$MET": {
+      "name": "Salvador Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$PLA": {
+      "name": "Gonçalves funicular",
+      "icon": "🚞",
+      "blurb": "Funicular."
+    },
+    "$FER": {
+      "name": "Ferry to Itaparica",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$CAT": {
+      "name": "Catamaran to Morro de São Paulo",
+      "icon": "⛴️",
+      "blurb": "Catamaran."
+    }
+  }
+}

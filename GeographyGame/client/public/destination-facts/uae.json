@@ -1,0 +1,580 @@
+{
+  "deck": "uae",
+  "title": "United Arab Emirates",
+  "tiles": {
+    "DXB": {
+      "name": "Dubai Airport",
+      "icon": "✈️",
+      "blurb": "One of the world's busiest airports.",
+      "at": [
+        25.2532,
+        55.3657
+      ]
+    },
+    "BUR": {
+      "name": "Burj Khalifa",
+      "icon": "🏙️",
+      "blurb": "The world's tallest building, 828 meters.",
+      "at": [
+        25.1972,
+        55.2744
+      ]
+    },
+    "FOU": {
+      "name": "Dubai Fountain",
+      "icon": "⛲",
+      "blurb": "Fountains dancing to music.",
+      "at": [
+        25.1955,
+        55.2755
+      ]
+    },
+    "MAL": {
+      "name": "Dubai Mall",
+      "icon": "🛍️",
+      "blurb": "A giant mall.",
+      "at": [
+        25.1985,
+        55.2796
+      ]
+    },
+    "FUT": {
+      "name": "Museum of the Future",
+      "icon": "🔮",
+      "blurb": "A torus museum.",
+      "at": [
+        25.2192,
+        55.282
+      ]
+    },
+    "ABR": {
+      "name": "Abra across the creek",
+      "icon": "🛶",
+      "blurb": "Water taxi.",
+      "at": [
+        25.264,
+        55.297
+      ]
+    },
+    "GLD": {
+      "name": "Gold and Spice Souks",
+      "icon": "💰",
+      "blurb": "Souks.",
+      "at": [
+        25.27,
+        55.297
+      ]
+    },
+    "FAH": {
+      "name": "Al Fahidi",
+      "icon": "🏘️",
+      "blurb": "Wind towers.",
+      "at": [
+        25.2635,
+        55.3
+      ]
+    },
+    "BUA": {
+      "name": "Burj Al Arab",
+      "icon": "⛵",
+      "blurb": "Sail hotel.",
+      "at": [
+        25.1412,
+        55.1853
+      ]
+    },
+    "MAD": {
+      "name": "Madinat Jumeirah",
+      "icon": "🏘️",
+      "blurb": "Canal resort.",
+      "at": [
+        25.133,
+        55.185
+      ]
+    },
+    "PAL": {
+      "name": "The Palm",
+      "icon": "🌴",
+      "blurb": "Palm island.",
+      "at": [
+        25.1124,
+        55.139
+      ]
+    },
+    "ATL": {
+      "name": "Atlantis Aquaventure",
+      "icon": "🌊",
+      "blurb": "Water park.",
+      "at": [
+        25.131,
+        55.117
+      ]
+    },
+    "MAR": {
+      "name": "Dubai Marina",
+      "icon": "⛵",
+      "blurb": "Marina.",
+      "at": [
+        25.0805,
+        55.1403
+      ]
+    },
+    "SKY": {
+      "name": "Skydive Dubai",
+      "icon": "🪂",
+      "blurb": "Skydive.",
+      "at": [
+        25.09,
+        55.135
+      ]
+    },
+    "FRA": {
+      "name": "Dubai Frame",
+      "icon": "🖼️",
+      "blurb": "Giant frame.",
+      "at": [
+        25.235,
+        55.3004
+      ]
+    },
+    "GLV": {
+      "name": "Global Village",
+      "icon": "🎡",
+      "blurb": "Global fair.",
+      "at": [
+        25.07,
+        55.305
+      ]
+    },
+    "SKI": {
+      "name": "Ski Dubai",
+      "icon": "⛷️",
+      "blurb": "Indoor ski.",
+      "at": [
+        25.118,
+        55.2
+      ]
+    },
+    "MIR": {
+      "name": "Miracle Garden",
+      "icon": "🌸",
+      "blurb": "Flower garden.",
+      "at": [
+        25.06,
+        55.244
+      ]
+    },
+    "SAF": {
+      "name": "Desert safari",
+      "icon": "🏜️",
+      "blurb": "Dune safari.",
+      "at": [
+        24.95,
+        55.55
+      ]
+    },
+    "BAL": {
+      "name": "Desert balloon",
+      "icon": "🎈",
+      "blurb": "Balloon.",
+      "at": [
+        24.9,
+        55.65
+      ]
+    },
+    "AUH": {
+      "name": "Abu Dhabi Airport",
+      "icon": "✈️",
+      "blurb": "Abu Dhabi's airport.",
+      "at": [
+        24.433,
+        54.6511
+      ]
+    },
+    "SZG": {
+      "name": "Sheikh Zayed Grand Mosque",
+      "icon": "🕌",
+      "blurb": "White marble mosque.",
+      "at": [
+        24.4128,
+        54.4749
+      ]
+    },
+    "LOU": {
+      "name": "Louvre Abu Dhabi",
+      "icon": "🖼️",
+      "blurb": "Domed museum.",
+      "at": [
+        24.5337,
+        54.3983
+      ]
+    },
+    "QAW": {
+      "name": "Qasr Al Watan",
+      "icon": "🏛️",
+      "blurb": "Palace.",
+      "at": [
+        24.462,
+        54.306
+      ]
+    },
+    "EMP": {
+      "name": "Emirates Palace",
+      "icon": "🏰",
+      "blurb": "Grand hotel.",
+      "at": [
+        24.4615,
+        54.3173
+      ]
+    },
+    "COR": {
+      "name": "Abu Dhabi Corniche",
+      "icon": "🏖️",
+      "blurb": "Corniche.",
+      "at": [
+        24.475,
+        54.335
+      ]
+    },
+    "FER": {
+      "name": "Ferrari World",
+      "icon": "🏎️",
+      "blurb": "Theme park.",
+      "at": [
+        24.4837,
+        54.607
+      ]
+    },
+    "YAS": {
+      "name": "Yas Island",
+      "icon": "🏁",
+      "blurb": "Leisure island.",
+      "at": [
+        24.488,
+        54.605
+      ]
+    },
+    "MAN": {
+      "name": "Mangrove kayak",
+      "icon": "🛶",
+      "blurb": "Mangroves.",
+      "at": [
+        24.45,
+        54.4
+      ]
+    },
+    "ZNM": {
+      "name": "Zayed National Museum",
+      "icon": "🏛️",
+      "blurb": "National museum.",
+      "at": [
+        24.53,
+        54.403
+      ]
+    },
+    "SHJ": {
+      "name": "Sharjah Museum of Islamic Civilization",
+      "icon": "🕌",
+      "blurb": "Islamic museum.",
+      "at": [
+        25.36,
+        55.385
+      ]
+    },
+    "BLU": {
+      "name": "Blue Souk",
+      "icon": "🧺",
+      "blurb": "Souk.",
+      "at": [
+        25.329,
+        55.383
+      ]
+    },
+    "ART": {
+      "name": "Sharjah Art Foundation",
+      "icon": "🎨",
+      "blurb": "Art foundation.",
+      "at": [
+        25.357,
+        55.388
+      ]
+    },
+    "RAI": {
+      "name": "Rain Room",
+      "icon": "🌧️",
+      "blurb": "Rain installation.",
+      "at": [
+        25.32,
+        55.43
+      ]
+    },
+    "MLE": {
+      "name": "Mleiha archaeology and desert",
+      "icon": "🏜️",
+      "blurb": "Desert archaeology.",
+      "at": [
+        25.13,
+        55.88
+      ]
+    },
+    "ALN": {
+      "name": "Al Noor Island",
+      "icon": "🌳",
+      "blurb": "Island garden.",
+      "at": [
+        25.329,
+        55.39
+      ]
+    },
+    "AJM": {
+      "name": "Ajman beach",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        25.41,
+        55.44
+      ]
+    },
+    "UAQ": {
+      "name": "Umm Al Quwain mangroves",
+      "icon": "🛶",
+      "blurb": "Mangroves.",
+      "at": [
+        25.565,
+        55.555
+      ]
+    },
+    "DRM": {
+      "name": "Dreamland water park",
+      "icon": "🌊",
+      "blurb": "Water park.",
+      "at": [
+        25.62,
+        55.67
+      ]
+    },
+    "JAI": {
+      "name": "Jebel Jais",
+      "icon": "⛰️",
+      "blurb": "Highest peak.",
+      "at": [
+        25.95,
+        56.13
+      ]
+    },
+    "ZIP": {
+      "name": "Jais Flight zip line",
+      "icon": "🪢",
+      "blurb": "Zip line.",
+      "at": [
+        25.96,
+        56.14
+      ]
+    },
+    "DHA": {
+      "name": "Dhayah Fort",
+      "icon": "🏰",
+      "blurb": "Hill fort.",
+      "at": [
+        25.89,
+        56.05
+      ]
+    },
+    "JAZ": {
+      "name": "Al Jazirat Al Hamra ghost town",
+      "icon": "🏚️",
+      "blurb": "Ghost town.",
+      "at": [
+        25.68,
+        55.79
+      ]
+    },
+    "RAK": {
+      "name": "RAK pearl farm",
+      "icon": "🦪",
+      "blurb": "Pearl farm.",
+      "at": [
+        25.79,
+        55.94
+      ]
+    },
+    "FUJ": {
+      "name": "Fujairah Fort",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        25.124,
+        56.34
+      ]
+    },
+    "BID": {
+      "name": "Al Bidya Mosque",
+      "icon": "🕌",
+      "blurb": "Oldest mosque.",
+      "at": [
+        25.44,
+        56.36
+      ]
+    },
+    "SNO": {
+      "name": "Snoopy Island snorkel",
+      "icon": "🐠",
+      "blurb": "Snorkel.",
+      "at": [
+        25.498,
+        56.364
+      ]
+    },
+    "DIB": {
+      "name": "Dibba dhow cruise",
+      "icon": "⛵",
+      "blurb": "Dhow cruise.",
+      "at": [
+        25.6,
+        56.27
+      ]
+    },
+    "WAD": {
+      "name": "Wadi Wurayah",
+      "icon": "💦",
+      "blurb": "Wadi.",
+      "at": [
+        25.4,
+        56.28
+      ]
+    },
+    "FFM": {
+      "name": "Friday Market",
+      "icon": "🧺",
+      "blurb": "Roadside market.",
+      "at": [
+        25.3,
+        56
+      ]
+    },
+    "AIN": {
+      "name": "Al Ain Oasis",
+      "icon": "🌴",
+      "blurb": "Oasis.",
+      "at": [
+        24.215,
+        55.765
+      ]
+    },
+    "JHA": {
+      "name": "Jebel Hafeet",
+      "icon": "⛰️",
+      "blurb": "Mountain road.",
+      "at": [
+        24.06,
+        55.77
+      ]
+    },
+    "AZO": {
+      "name": "Al Ain Zoo",
+      "icon": "🦒",
+      "blurb": "Zoo.",
+      "at": [
+        24.175,
+        55.74
+      ]
+    },
+    "JAH": {
+      "name": "Al Jahili Fort",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        24.22,
+        55.75
+      ]
+    },
+    "CMK": {
+      "name": "Camel market",
+      "icon": "🐪",
+      "blurb": "Camel market.",
+      "at": [
+        24.19,
+        55.71
+      ]
+    },
+    "LIW": {
+      "name": "Liwa Oasis",
+      "icon": "🏜️",
+      "blurb": "Desert oasis.",
+      "at": [
+        23.13,
+        53.77
+      ]
+    },
+    "MOR": {
+      "name": "Moreeb Dune",
+      "icon": "🏜️",
+      "blurb": "Giant dune.",
+      "at": [
+        22.99,
+        54.13
+      ]
+    },
+    "SBY": {
+      "name": "Sir Bani Yas Island",
+      "icon": "🦌",
+      "blurb": "Wildlife island.",
+      "at": [
+        24.32,
+        52.6
+      ]
+    },
+    "SAR": {
+      "name": "Qasr Al Sarab",
+      "icon": "🏰",
+      "blurb": "Desert resort.",
+      "at": [
+        23.06,
+        54.2
+      ]
+    },
+    "HAT": {
+      "name": "Hatta Dam kayak",
+      "icon": "🛶",
+      "blurb": "Dam kayak.",
+      "at": [
+        24.8,
+        56.13
+      ]
+    },
+    "HMB": {
+      "name": "Hatta mountain biking",
+      "icon": "🚵",
+      "blurb": "Mountain biking.",
+      "at": [
+        24.81,
+        56.12
+      ]
+    },
+    "$MET": {
+      "name": "Dubai Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$ETR": {
+      "name": "Etihad Rail",
+      "icon": "🚆",
+      "blurb": "Rail."
+    },
+    "$BUS": {
+      "name": "Intercity bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Car."
+    },
+    "$SEA": {
+      "name": "Seaplane",
+      "icon": "🛩️",
+      "blurb": "Seaplane."
+    }
+  }
+}

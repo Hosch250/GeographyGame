@@ -7,7 +7,7 @@ export const meta = {
   title: 'Queenstown',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -21,7 +21,7 @@ export const areas = {
     ['STE', 'TSS Earnslaw steamship', 0.5, 2],
     ['WAL', 'Walter Peak farm dinner', 0.5, 2, 'pm'],
     ['ICE', 'Ice bar', 0.5, 2, 'pm'],
-    ['SKY', 'Stargazing above the Skyline', 0.5, 2, 'pm'],
+    ['SKY', 'Stargazing above the Skyline', 0.5, 1, 'pm'],
   ],
   adrenaline: [
     ['BUN', 'Kawarau Bridge bungy', 0.5, 2],
@@ -35,7 +35,7 @@ export const areas = {
     ['CAN', 'Canyoning in the Routeburn', 1, 2],
   ],
   hikes: [
-    ['QHL', 'Queenstown Hill', 0.5, 2, 'am'],
+    ['QHL', 'Queenstown Hill', 0.5, 1, 'am'],
     ['BPK', 'Ben Lomond', 1, 2],
     ['ROY', 'Roy\'s Peak', 1, 2],
     ['TMB', 'Tiki Trail', 0.5, 2],
@@ -48,24 +48,24 @@ export const areas = {
     ['CHI', 'Chinese settlement', 0.5, 2],
     ['GPN', 'Gold panning', 0.5, 2],
     ['AUT', 'Arrowtown in autumn', 0.5, 2],
-    ['LAK', 'Lakes District Museum', 0.5, 2],
+    ['LAK', 'Lakes District Museum', 0.5, 1],
   ],
   gibbstonAndTheKawarau: [
-    ['GIB', 'Gibbston Valley wine tasting', 0.5, 2],
-    ['CAV', 'Wine cave', 0.5, 2],
-    ['CYC', 'Gibbston River Trail by bike', 0.5, 2],
-    ['ONS', 'Onsen Hot Pools', 0.5, 2, 'pm'],
+    ['GIB', 'Gibbston Valley wine tasting', 0.5, 1],
+    ['CAV', 'Wine cave', 0.5, 1],
+    ['CYC', 'Gibbston River Trail by bike', 0.5, 1],
+    ['ONS', 'Onsen Hot Pools', 0.5, 1, 'pm'],
   ],
   glenorchy: [
     ['GLE', 'Glenorchy', 0.5, 2],
-    ['PDS', 'Paradise and the Lord of the Rings sites', 1, 2],
-    ['DRT', 'Dart River jet boat', 1, 2],
-    ['HOR', 'Horse trekking', 0.5, 2],
+    ['PDS', 'Paradise and the Lord of the Rings sites', 1, 1],
+    ['DRT', 'Dart River jet boat', 1, 1],
+    ['HOR', 'Horse trekking', 0.5, 1],
   ],
   skiFields: [
-    ['REM', 'The Remarkables', 1, 2],
+    ['REM', 'The Remarkables', 1, 1],
     ['COR', 'Coronet Peak', 1, 2],
-    ['CAR', 'Cardrona', 1, 2],
+    ['CAR', 'Cardrona', 1, 1],
   ],
   dayTrips: [
     ['MIL', 'Milford Sound cruise', 1, 2],
@@ -81,9 +81,9 @@ export const areas = {
   ],
   transport: [
     ['$ORB', 'Orbus', 0.5, 2],
-    ['$WTX', 'Water taxi', 0.5, 2],
+    ['$WTX', 'Water taxi', 0.5, 1],
     ['$HEL', 'Helicopter', 0.5, 2],
-    ['$COA', 'Coach to Milford Sound', 0.5, 2],
+    ['$COA', 'Coach to Milford Sound', 0.5, 1],
   ],
 };
 

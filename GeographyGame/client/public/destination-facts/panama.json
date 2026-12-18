@@ -1,0 +1,517 @@
+{
+  "deck": "panama",
+  "title": "Panama",
+  "tiles": {
+    "PTY": {
+      "name": "Tocumen Airport",
+      "icon": "✈️",
+      "blurb": "Tocumen International, the hub of the Americas.",
+      "at": [
+        9.0714,
+        -79.3835
+      ]
+    },
+    "CAS": {
+      "name": "Casco Viejo",
+      "icon": "🏘️",
+      "blurb": "The restored colonial quarter on a peninsula.",
+      "at": [
+        8.952,
+        -79.535
+      ]
+    },
+    "ROO": {
+      "name": "Casco Viejo rooftop",
+      "icon": "🍸",
+      "blurb": "Drinks facing the skyline.",
+      "at": [
+        8.9525,
+        -79.5345
+      ]
+    },
+    "CIN": {
+      "name": "Cinta Costera",
+      "icon": "🚶",
+      "blurb": "A bayfront promenade.",
+      "at": [
+        8.97,
+        -79.525
+      ]
+    },
+    "FIS": {
+      "name": "Fish market ceviche",
+      "icon": "🐟",
+      "blurb": "Ceviche stalls.",
+      "at": [
+        8.958,
+        -79.537
+      ]
+    },
+    "BIO": {
+      "name": "Biomuseo",
+      "icon": "🦋",
+      "blurb": "Gehry's colorful museum.",
+      "at": [
+        8.932,
+        -79.546
+      ]
+    },
+    "AMA": {
+      "name": "Amador Causeway",
+      "icon": "🚲",
+      "blurb": "A causeway of islands.",
+      "at": [
+        8.915,
+        -79.53
+      ]
+    },
+    "PVJ": {
+      "name": "Panamá Viejo",
+      "icon": "🏚️",
+      "blurb": "Ruins of the first city.",
+      "at": [
+        9.007,
+        -79.485
+      ]
+    },
+    "ANC": {
+      "name": "Cerro Ancón",
+      "icon": "🌄",
+      "blurb": "A hill with a flag.",
+      "at": [
+        8.96,
+        -79.55
+      ]
+    },
+    "MET": {
+      "name": "Metropolitan Natural Park",
+      "icon": "🦥",
+      "blurb": "Rainforest in the city.",
+      "at": [
+        8.995,
+        -79.542
+      ]
+    },
+    "MIR": {
+      "name": "Miraflores Locks",
+      "icon": "🚢",
+      "blurb": "Ships in the locks.",
+      "at": [
+        9.016,
+        -79.592
+      ]
+    },
+    "AGU": {
+      "name": "Agua Clara Locks",
+      "icon": "🚢",
+      "blurb": "The new locks.",
+      "at": [
+        9.29,
+        -79.92
+      ]
+    },
+    "TRA": {
+      "name": "Partial canal transit",
+      "icon": "🛳️",
+      "blurb": "Ride through the canal.",
+      "at": [
+        9.1,
+        -79.7
+      ]
+    },
+    "GAT": {
+      "name": "Gatún Lake monkey islands",
+      "icon": "🐒",
+      "blurb": "Monkey islands.",
+      "at": [
+        9.15,
+        -79.85
+      ]
+    },
+    "SOB": {
+      "name": "Soberanía rainforest",
+      "icon": "🌿",
+      "blurb": "Rainforest park.",
+      "at": [
+        9.13,
+        -79.7
+      ]
+    },
+    "PIP": {
+      "name": "Pipeline Road birding",
+      "icon": "🦜",
+      "blurb": "A birding road.",
+      "at": [
+        9.16,
+        -79.74
+      ]
+    },
+    "EMB": {
+      "name": "Emberá village",
+      "icon": "🛖",
+      "blurb": "An indigenous village.",
+      "at": [
+        9.25,
+        -79.6
+      ]
+    },
+    "CHA": {
+      "name": "Chagres River",
+      "icon": "🛶",
+      "blurb": "A jungle river.",
+      "at": [
+        9.28,
+        -79.55
+      ]
+    },
+    "SBL": {
+      "name": "San Blas Islands",
+      "icon": "🏝️",
+      "blurb": "Tiny palm islands.",
+      "at": [
+        9.56,
+        -78.95
+      ]
+    },
+    "GUN": {
+      "name": "Guna Yala island stay",
+      "icon": "🛖",
+      "blurb": "Stay with the Guna.",
+      "at": [
+        9.55,
+        -78.8
+      ]
+    },
+    "POB": {
+      "name": "Portobelo forts",
+      "icon": "🏰",
+      "blurb": "Spanish forts.",
+      "at": [
+        9.55,
+        -79.65
+      ]
+    },
+    "SLR": {
+      "name": "San Lorenzo Fort",
+      "icon": "🏰",
+      "blurb": "A clifftop fort.",
+      "at": [
+        9.33,
+        -79.99
+      ]
+    },
+    "ISG": {
+      "name": "Isla Grande",
+      "icon": "🏝️",
+      "blurb": "A Caribbean island.",
+      "at": [
+        9.63,
+        -79.56
+      ]
+    },
+    "BOC": {
+      "name": "Bocas del Toro town",
+      "icon": "🌴",
+      "blurb": "A Caribbean town.",
+      "at": [
+        9.34,
+        -82.24
+      ]
+    },
+    "STA": {
+      "name": "Starfish Beach",
+      "icon": "⭐",
+      "blurb": "Starfish in shallow water.",
+      "at": [
+        9.41,
+        -82.32
+      ]
+    },
+    "ZAP": {
+      "name": "Cayos Zapatilla",
+      "icon": "🏝️",
+      "blurb": "Uninhabited cays.",
+      "at": [
+        9.26,
+        -82.05
+      ]
+    },
+    "RBB": {
+      "name": "Red Frog Beach",
+      "icon": "🐸",
+      "blurb": "Poison dart frogs.",
+      "at": [
+        9.34,
+        -82.17
+      ]
+    },
+    "DOL": {
+      "name": "Dolphin Bay",
+      "icon": "🐬",
+      "blurb": "Dolphins.",
+      "at": [
+        9.23,
+        -82.21
+      ]
+    },
+    "BAS": {
+      "name": "Bastimentos",
+      "icon": "🏝️",
+      "blurb": "An island park.",
+      "at": [
+        9.3,
+        -82.15
+      ]
+    },
+    "SUR": {
+      "name": "Bocas surf",
+      "icon": "🏄",
+      "blurb": "Reef breaks.",
+      "at": [
+        9.36,
+        -82.25
+      ]
+    },
+    "TAB": {
+      "name": "Taboga",
+      "icon": "🌺",
+      "blurb": "Flower island.",
+      "at": [
+        8.79,
+        -79.555
+      ]
+    },
+    "CON": {
+      "name": "Contadora",
+      "icon": "🏝️",
+      "blurb": "A resort island.",
+      "at": [
+        8.625,
+        -79.04
+      ]
+    },
+    "PEA": {
+      "name": "Pearl Islands",
+      "icon": "🦪",
+      "blurb": "Pearl Islands.",
+      "at": [
+        8.4,
+        -79
+      ]
+    },
+    "COI": {
+      "name": "Coiba National Park",
+      "icon": "🦈",
+      "blurb": "A marine park.",
+      "at": [
+        7.45,
+        -81.77
+      ]
+    },
+    "SCA": {
+      "name": "Santa Catalina surf",
+      "icon": "🏄",
+      "blurb": "Surf town.",
+      "at": [
+        7.63,
+        -81.26
+      ]
+    },
+    "VEN": {
+      "name": "Playa Venao",
+      "icon": "🏄",
+      "blurb": "A surf beach.",
+      "at": [
+        7.43,
+        -80.19
+      ]
+    },
+    "PED": {
+      "name": "Pedasí",
+      "icon": "🏘️",
+      "blurb": "A sleepy town.",
+      "at": [
+        7.53,
+        -80.03
+      ]
+    },
+    "IGU": {
+      "name": "Isla Iguana",
+      "icon": "🦎",
+      "blurb": "A reef island.",
+      "at": [
+        7.63,
+        -79.99
+      ]
+    },
+    "ICT": {
+      "name": "Isla Cañas turtles",
+      "icon": "🐢",
+      "blurb": "Nesting turtles.",
+      "at": [
+        7.38,
+        -80.28
+      ]
+    },
+    "COR": {
+      "name": "Coronado",
+      "icon": "🏖️",
+      "blurb": "A beach town.",
+      "at": [
+        8.48,
+        -79.9
+      ]
+    },
+    "CHI": {
+      "name": "Gulf of Chiriquí islands",
+      "icon": "🏝️",
+      "blurb": "Marine park islands.",
+      "at": [
+        8.05,
+        -82.2
+      ]
+    },
+    "WHA": {
+      "name": "Humpback whales",
+      "icon": "🐋",
+      "blurb": "Humpbacks.",
+      "at": [
+        8.2,
+        -82.1
+      ]
+    },
+    "VAL": {
+      "name": "El Valle de Antón",
+      "icon": "🌋",
+      "blurb": "A village in a crater.",
+      "at": [
+        8.6,
+        -80.13
+      ]
+    },
+    "BOQ": {
+      "name": "Boquete",
+      "icon": "☕",
+      "blurb": "A highland town.",
+      "at": [
+        8.78,
+        -82.44
+      ]
+    },
+    "GES": {
+      "name": "Geisha coffee farm",
+      "icon": "☕",
+      "blurb": "Prized coffee.",
+      "at": [
+        8.8,
+        -82.46
+      ]
+    },
+    "BAR": {
+      "name": "Volcán Barú at sunrise",
+      "icon": "🌋",
+      "blurb": "See both oceans.",
+      "at": [
+        8.808,
+        -82.542
+      ]
+    },
+    "QUE": {
+      "name": "Sendero Los Quetzales",
+      "icon": "🐦",
+      "blurb": "Quetzals.",
+      "at": [
+        8.85,
+        -82.53
+      ]
+    },
+    "CAL": {
+      "name": "Caldera hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        8.65,
+        -82.4
+      ]
+    },
+    "LWF": {
+      "name": "Lost Waterfalls",
+      "icon": "💦",
+      "blurb": "Hidden falls.",
+      "at": [
+        8.82,
+        -82.45
+      ]
+    },
+    "RAF": {
+      "name": "Chiriquí Viejo rafting",
+      "icon": "🚣",
+      "blurb": "Rafting.",
+      "at": [
+        8.6,
+        -82.65
+      ]
+    },
+    "CER": {
+      "name": "Cerro Punta",
+      "icon": "🥬",
+      "blurb": "Mountain farms.",
+      "at": [
+        8.85,
+        -82.58
+      ]
+    },
+    "CHT": {
+      "name": "Chitré",
+      "icon": "🏘️",
+      "blurb": "A folklore town.",
+      "at": [
+        7.96,
+        -80.43
+      ]
+    },
+    "LST": {
+      "name": "Las Tablas Carnival",
+      "icon": "🎭",
+      "blurb": "Carnival.",
+      "at": [
+        7.77,
+        -80.27
+      ]
+    },
+    "DAR": {
+      "name": "Darién",
+      "icon": "🌿",
+      "blurb": "Wild jungle.",
+      "at": [
+        8,
+        -77.7
+      ]
+    },
+    "$CNR": {
+      "name": "Panama Canal Railway",
+      "icon": "🚂",
+      "blurb": "Canal railway."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    },
+    "$LAN": {
+      "name": "Lancha",
+      "icon": "🚤",
+      "blurb": "Boats."
+    },
+    "$BUS": {
+      "name": "Diablo rojo bus",
+      "icon": "🚌",
+      "blurb": "Painted buses."
+    },
+    "$FER": {
+      "name": "Taboga ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    }
+  }
+}

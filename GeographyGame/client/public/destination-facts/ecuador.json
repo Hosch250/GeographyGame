@@ -1,0 +1,562 @@
+{
+  "deck": "ecuador",
+  "title": "Ecuador",
+  "tiles": {
+    "UIO": {
+      "name": "Quito Airport",
+      "icon": "✈️",
+      "blurb": "Mariscal Sucre Airport, in a valley east of Quito.",
+      "at": [
+        -0.1292,
+        -78.3575
+      ]
+    },
+    "OLD": {
+      "name": "Quito Old Town",
+      "icon": "🏛️",
+      "blurb": "One of the first UNESCO sites, with colonial plazas and churches at 2,850 meters.",
+      "at": [
+        -0.22,
+        -78.512
+      ]
+    },
+    "CDC": {
+      "name": "La Compañía church",
+      "icon": "⛪",
+      "blurb": "A Jesuit church covered inside with gold leaf.",
+      "at": [
+        -0.2205,
+        -78.5135
+      ]
+    },
+    "BAS": {
+      "name": "Basílica del Voto Nacional",
+      "icon": "⛪",
+      "blurb": "A Gothic basilica with gargoyles of tortoises and iguanas.",
+      "at": [
+        -0.2147,
+        -78.5072
+      ]
+    },
+    "RON": {
+      "name": "La Ronda at night",
+      "icon": "🌙",
+      "blurb": "A colonial lane of music and canelazo at night.",
+      "at": [
+        -0.224,
+        -78.513
+      ]
+    },
+    "TEL": {
+      "name": "TelefériQo",
+      "icon": "🚡",
+      "blurb": "A cable car up Pichincha volcano.",
+      "at": [
+        -0.192,
+        -78.518
+      ]
+    },
+    "MDM": {
+      "name": "Mitad del Mundo",
+      "icon": "🌐",
+      "blurb": "Straddle the equator.",
+      "at": [
+        -0.0022,
+        -78.4558
+      ]
+    },
+    "GUA": {
+      "name": "Capilla del Hombre",
+      "icon": "🖼️",
+      "blurb": "Guayasamín's chapel of humanity.",
+      "at": [
+        -0.18,
+        -78.468
+      ]
+    },
+    "OTA": {
+      "name": "Otavalo market",
+      "icon": "🧶",
+      "blurb": "A huge indigenous craft market.",
+      "at": [
+        0.234,
+        -78.262
+      ]
+    },
+    "CUI": {
+      "name": "Cuicocha",
+      "icon": "🌋",
+      "blurb": "A crater lake with islands.",
+      "at": [
+        0.305,
+        -78.355
+      ]
+    },
+    "COT": {
+      "name": "Cotopaxi",
+      "icon": "🌋",
+      "blurb": "A snow-capped volcano.",
+      "at": [
+        -0.68,
+        -78.438
+      ]
+    },
+    "QUI": {
+      "name": "Quilotoa Loop",
+      "icon": "🌋",
+      "blurb": "A turquoise crater lake.",
+      "at": [
+        -0.86,
+        -78.9
+      ]
+    },
+    "PAP": {
+      "name": "Papallacta hot springs",
+      "icon": "♨️",
+      "blurb": "Thermal pools in the highlands.",
+      "at": [
+        -0.37,
+        -78.14
+      ]
+    },
+    "MIN": {
+      "name": "Mindo cloud forest",
+      "icon": "🐦",
+      "blurb": "A cloud forest of hummingbirds.",
+      "at": [
+        -0.05,
+        -78.775
+      ]
+    },
+    "BAN": {
+      "name": "Baños",
+      "icon": "♨️",
+      "blurb": "An adventure town below a volcano.",
+      "at": [
+        -1.396,
+        -78.424
+      ]
+    },
+    "SWI": {
+      "name": "Casa del Árbol swing",
+      "icon": "🌳",
+      "blurb": "A swing over a valley.",
+      "at": [
+        -1.37,
+        -78.43
+      ]
+    },
+    "PDD": {
+      "name": "Pailón del Diablo",
+      "icon": "💦",
+      "blurb": "The Devil's Cauldron waterfall.",
+      "at": [
+        -1.4,
+        -78.29
+      ]
+    },
+    "CHI": {
+      "name": "Chimborazo",
+      "icon": "🏔️",
+      "blurb": "The point farthest from Earth's center.",
+      "at": [
+        -1.469,
+        -78.817
+      ]
+    },
+    "NAR": {
+      "name": "Nariz del Diablo train",
+      "icon": "🚂",
+      "blurb": "A switchback railway.",
+      "at": [
+        -2.21,
+        -78.84
+      ]
+    },
+    "ING": {
+      "name": "Ingapirca",
+      "icon": "🏛️",
+      "blurb": "Ecuador's largest Inca ruins.",
+      "at": [
+        -2.54,
+        -78.875
+      ]
+    },
+    "CUE": {
+      "name": "Cuenca's old town",
+      "icon": "⛪",
+      "blurb": "A colonial city of blue domes.",
+      "at": [
+        -2.9001,
+        -79.0059
+      ]
+    },
+    "HAT": {
+      "name": "Panama hat weavers",
+      "icon": "👒",
+      "blurb": "Toquilla straw hats are from Ecuador.",
+      "at": [
+        -2.895,
+        -79
+      ]
+    },
+    "CAJ": {
+      "name": "El Cajas",
+      "icon": "⛰️",
+      "blurb": "A park of lakes.",
+      "at": [
+        -2.78,
+        -79.22
+      ]
+    },
+    "VIL": {
+      "name": "Vilcabamba",
+      "icon": "🌄",
+      "blurb": "The valley of longevity.",
+      "at": [
+        -4.26,
+        -79.22
+      ]
+    },
+    "POD": {
+      "name": "Podocarpus",
+      "icon": "🌿",
+      "blurb": "A park of birds.",
+      "at": [
+        -4.1,
+        -79.15
+      ]
+    },
+    "TEN": {
+      "name": "Tena rafting",
+      "icon": "🚣",
+      "blurb": "Whitewater rafting.",
+      "at": [
+        -0.99,
+        -77.81
+      ]
+    },
+    "YAS": {
+      "name": "Yasuní lodge",
+      "icon": "🐒",
+      "blurb": "One of Earth's most biodiverse places.",
+      "at": [
+        -0.95,
+        -76
+      ]
+    },
+    "CUY": {
+      "name": "Cuyabeno lagoons",
+      "icon": "🛶",
+      "blurb": "Blackwater lagoons with pink dolphins.",
+      "at": [
+        -0.05,
+        -76.3
+      ]
+    },
+    "PAR": {
+      "name": "Parrot clay lick",
+      "icon": "🦜",
+      "blurb": "Parrots eating clay.",
+      "at": [
+        -0.65,
+        -76.4
+      ]
+    },
+    "CAN": {
+      "name": "Canopy tower",
+      "icon": "🌳",
+      "blurb": "Above the forest canopy.",
+      "at": [
+        -0.5,
+        -76.35
+      ]
+    },
+    "KIC": {
+      "name": "Kichwa community",
+      "icon": "🛖",
+      "blurb": "Visit a community.",
+      "at": [
+        -1.05,
+        -77.65
+      ]
+    },
+    "PIR": {
+      "name": "Piranha fishing",
+      "icon": "🐟",
+      "blurb": "Fishing for piranhas.",
+      "at": [
+        -0.52,
+        -76.4
+      ]
+    },
+    "MIS": {
+      "name": "Misahuallí",
+      "icon": "🐒",
+      "blurb": "A river town of monkeys.",
+      "at": [
+        -1.04,
+        -77.66
+      ]
+    },
+    "GYE": {
+      "name": "Guayaquil Airport",
+      "icon": "✈️",
+      "blurb": "Guayaquil's airport.",
+      "at": [
+        -2.1574,
+        -79.8836
+      ]
+    },
+    "MAL": {
+      "name": "Guayaquil's Malecón 2000",
+      "icon": "🌴",
+      "blurb": "A riverside promenade.",
+      "at": [
+        -2.19,
+        -79.88
+      ]
+    },
+    "LPN": {
+      "name": "Las Peñas",
+      "icon": "🏘️",
+      "blurb": "Painted houses on a hill.",
+      "at": [
+        -2.18,
+        -79.876
+      ]
+    },
+    "IGU": {
+      "name": "Iguana Park",
+      "icon": "🦎",
+      "blurb": "Iguanas in a park.",
+      "at": [
+        -2.195,
+        -79.882
+      ]
+    },
+    "MON": {
+      "name": "Montañita",
+      "icon": "🏄",
+      "blurb": "A surf town.",
+      "at": [
+        -1.827,
+        -80.753
+      ]
+    },
+    "ISL": {
+      "name": "Isla de la Plata",
+      "icon": "🏝️",
+      "blurb": "The poor man's Galápagos.",
+      "at": [
+        -1.27,
+        -81.07
+      ]
+    },
+    "PDL": {
+      "name": "Puerto López whales",
+      "icon": "🐋",
+      "blurb": "Humpbacks in season.",
+      "at": [
+        -1.56,
+        -80.81
+      ]
+    },
+    "MAC": {
+      "name": "Machalilla",
+      "icon": "🏖️",
+      "blurb": "A coastal park.",
+      "at": [
+        -1.55,
+        -80.69
+      ]
+    },
+    "CAO": {
+      "name": "Canoa",
+      "icon": "🏄",
+      "blurb": "A surf beach.",
+      "at": [
+        -0.46,
+        -80.45
+      ]
+    },
+    "MOM": {
+      "name": "Mompiche",
+      "icon": "🏖️",
+      "blurb": "A quiet beach.",
+      "at": [
+        0.505,
+        -80.03
+      ]
+    },
+    "GPS": {
+      "name": "Galápagos Airport",
+      "icon": "✈️",
+      "blurb": "The airport on Baltra.",
+      "at": [
+        -0.4538,
+        -90.2659
+      ]
+    },
+    "SCZ": {
+      "name": "Santa Cruz and the giant tortoises",
+      "icon": "🐢",
+      "blurb": "Giant tortoises in the wild.",
+      "at": [
+        -0.65,
+        -90.4
+      ]
+    },
+    "DAR": {
+      "name": "Charles Darwin Research Station",
+      "icon": "🔬",
+      "blurb": "The tortoise breeding center.",
+      "at": [
+        -0.74,
+        -90.303
+      ]
+    },
+    "TOR": {
+      "name": "Tortuga Bay",
+      "icon": "🏖️",
+      "blurb": "A white beach of iguanas.",
+      "at": [
+        -0.765,
+        -90.33
+      ]
+    },
+    "BAR": {
+      "name": "Bartolomé",
+      "icon": "🌋",
+      "blurb": "A volcanic islet with Pinnacle Rock.",
+      "at": [
+        -0.28,
+        -90.55
+      ]
+    },
+    "ISA": {
+      "name": "Isabela",
+      "icon": "🦩",
+      "blurb": "The largest island.",
+      "at": [
+        -0.96,
+        -90.97
+      ]
+    },
+    "TUN": {
+      "name": "Los Túneles",
+      "icon": "🐢",
+      "blurb": "Lava arches with turtles.",
+      "at": [
+        -1.03,
+        -91.1
+      ]
+    },
+    "SNC": {
+      "name": "San Cristóbal sea lions",
+      "icon": "🦭",
+      "blurb": "Sea lions on the beaches.",
+      "at": [
+        -0.9,
+        -89.61
+      ]
+    },
+    "KIK": {
+      "name": "Kicker Rock",
+      "icon": "🪨",
+      "blurb": "A split rock for snorkeling.",
+      "at": [
+        -0.78,
+        -89.52
+      ]
+    },
+    "ESP": {
+      "name": "Española albatross",
+      "icon": "🦢",
+      "blurb": "Albatross colony.",
+      "at": [
+        -1.37,
+        -89.7
+      ]
+    },
+    "NSY": {
+      "name": "North Seymour boobies",
+      "icon": "🐦",
+      "blurb": "Blue-footed boobies.",
+      "at": [
+        -0.4,
+        -90.29
+      ]
+    },
+    "GEN": {
+      "name": "Genovesa",
+      "icon": "🐦",
+      "blurb": "The bird island.",
+      "at": [
+        0.32,
+        -89.95
+      ]
+    },
+    "FER": {
+      "name": "Fernandina iguanas",
+      "icon": "🦎",
+      "blurb": "Marine iguanas.",
+      "at": [
+        -0.37,
+        -91.55
+      ]
+    },
+    "FLO": {
+      "name": "Floreana",
+      "icon": "📮",
+      "blurb": "A barrel post office.",
+      "at": [
+        -1.28,
+        -90.45
+      ]
+    },
+    "CEV": {
+      "name": "Ecuadorian ceviche",
+      "icon": "🦐",
+      "blurb": "Shrimp in a tomato broth.",
+      "at": [
+        -2.19,
+        -79.89
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate tasting",
+      "icon": "🍫",
+      "blurb": "Fine cacao.",
+      "at": [
+        -0.21,
+        -78.49
+      ]
+    },
+    "$FLT": {
+      "name": "Flight to the Galápagos",
+      "icon": "✈️",
+      "blurb": "Flights to the islands."
+    },
+    "$BUS": {
+      "name": "Andean bus",
+      "icon": "🚌",
+      "blurb": "Buses through the Andes."
+    },
+    "$TRN": {
+      "name": "Tren Ecuador",
+      "icon": "🚂",
+      "blurb": "Tourist trains."
+    },
+    "$YAC": {
+      "name": "Galápagos yacht",
+      "icon": "⛵",
+      "blurb": "A cruise yacht."
+    },
+    "$CAN": {
+      "name": "Motor canoe",
+      "icon": "🛶",
+      "blurb": "Amazon canoes."
+    }
+  }
+}

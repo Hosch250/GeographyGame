@@ -6,8 +6,8 @@ export const meta = {
   className: 'MendozaDeck',
   title: 'Mendoza',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -54,13 +54,13 @@ export const areas = {
     ['HOR', 'Horseback ride with gauchos', 0.5, 2],
     ['PDI', 'Puente del Inca', 0.5, 2],
     ['ACO', 'Aconcagua Park and Plaza Francia', 1, 2],
-    ['CRI', 'Christ the Redeemer of the Andes', 1, 2],
-    ['USP', 'Uspallata', 1, 2],
+    ['CRI', 'Christ the Redeemer of the Andes', 1, 3],
+    ['USP', 'Uspallata', 1, 3],
     ['PEN', 'Penitentes', 1, 2],
-    ['LAS', 'Las Leñas skiing', 1, 2],
+    ['LAS', 'Las Leñas skiing', 1, 3],
     ['VAL', 'Villavicencio', 1, 2],
     ['CAR', 'Caracoles road', 0.5, 2],
-    ['PAR', 'Paragliding at Cerro Arco', 0.5, 2],
+    ['PAR', 'Paragliding at Cerro Arco', 0.5, 3],
   ],
   south: [
     ['SRF', 'San Rafael', 1, 2],

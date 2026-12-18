@@ -1,0 +1,431 @@
+{
+  "deck": "lapaz",
+  "title": "La Paz",
+  "tiles": {
+    "PMU": {
+      "name": "Plaza Murillo",
+      "icon": "🏛️",
+      "blurb": "The main square of government buildings and pigeons.",
+      "at": [
+        -16.4955,
+        -68.1336
+      ]
+    },
+    "CAT": {
+      "name": "La Paz Cathedral",
+      "icon": "⛪",
+      "blurb": "A neoclassical cathedral on the square.",
+      "at": [
+        -16.4958,
+        -68.1333
+      ]
+    },
+    "PAL": {
+      "name": "Palacio Quemado",
+      "icon": "🏛️",
+      "blurb": "The Burnt Palace, the presidential residence.",
+      "at": [
+        -16.496,
+        -68.133
+      ]
+    },
+    "JAE": {
+      "name": "Calle Jaén museums",
+      "icon": "🏛️",
+      "blurb": "A colonial lane of small museums.",
+      "at": [
+        -16.492,
+        -68.136
+      ]
+    },
+    "SFR": {
+      "name": "San Francisco Basilica",
+      "icon": "⛪",
+      "blurb": "A baroque church carved with Andean motifs.",
+      "at": [
+        -16.4965,
+        -68.1375
+      ]
+    },
+    "SAG": {
+      "name": "Calle Sagárnaga",
+      "icon": "🧶",
+      "blurb": "A street of alpaca wool and crafts.",
+      "at": [
+        -16.4975,
+        -68.1385
+      ]
+    },
+    "WIT": {
+      "name": "Witches' Market",
+      "icon": "🔮",
+      "blurb": "Dried llama fetuses and potions.",
+      "at": [
+        -16.498,
+        -68.139
+      ]
+    },
+    "COC": {
+      "name": "Coca Museum",
+      "icon": "🌿",
+      "blurb": "The history of coca.",
+      "at": [
+        -16.4978,
+        -68.1388
+      ]
+    },
+    "ETH": {
+      "name": "Ethnography and Folklore Museum",
+      "icon": "🎭",
+      "blurb": "Masks and textiles.",
+      "at": [
+        -16.495,
+        -68.1345
+      ]
+    },
+    "MER": {
+      "name": "Mercado Rodríguez",
+      "icon": "🧺",
+      "blurb": "A food market.",
+      "at": [
+        -16.505,
+        -68.128
+      ]
+    },
+    "LAN": {
+      "name": "Mercado Lanza",
+      "icon": "🧃",
+      "blurb": "Juice stalls.",
+      "at": [
+        -16.496,
+        -68.138
+      ]
+    },
+    "SAL": {
+      "name": "Salteñas breakfast",
+      "icon": "🥟",
+      "blurb": "Juicy baked empanadas.",
+      "at": [
+        -16.5,
+        -68.13
+      ]
+    },
+    "PFS": {
+      "name": "Peña folk show",
+      "icon": "🎶",
+      "blurb": "Andean folk music.",
+      "at": [
+        -16.4985,
+        -68.138
+      ]
+    },
+    "KIL": {
+      "name": "Kilometro Cero viewpoint",
+      "icon": "🌄",
+      "blurb": "A viewpoint.",
+      "at": [
+        -16.488,
+        -68.13
+      ]
+    },
+    "ALT": {
+      "name": "El Alto 16 de Julio market",
+      "icon": "🧺",
+      "blurb": "A vast market.",
+      "at": [
+        -16.495,
+        -68.18
+      ]
+    },
+    "CHO": {
+      "name": "Cholita wrestling",
+      "icon": "🤼",
+      "blurb": "Women wrestling in skirts.",
+      "at": [
+        -16.51,
+        -68.165
+      ]
+    },
+    "CHT": {
+      "name": "Cholets of El Alto",
+      "icon": "🏰",
+      "blurb": "Colorful mansions.",
+      "at": [
+        -16.505,
+        -68.16
+      ]
+    },
+    "MIR": {
+      "name": "Mi Teleférico views",
+      "icon": "🚡",
+      "blurb": "Cable cars over the city.",
+      "at": [
+        -16.5,
+        -68.15
+      ]
+    },
+    "KKL": {
+      "name": "Killi Killi lookout",
+      "icon": "🌄",
+      "blurb": "Panoramic views.",
+      "at": [
+        -16.489,
+        -68.129
+      ]
+    },
+    "MOO": {
+      "name": "Valle de la Luna",
+      "icon": "🌕",
+      "blurb": "Eroded clay spires.",
+      "at": [
+        -16.567,
+        -68.093
+      ]
+    },
+    "MUE": {
+      "name": "Muela del Diablo",
+      "icon": "🦷",
+      "blurb": "The Devil's Molar.",
+      "at": [
+        -16.55,
+        -68.07
+      ]
+    },
+    "SAN": {
+      "name": "San Miguel cafés",
+      "icon": "☕",
+      "blurb": "Zona Sur cafés.",
+      "at": [
+        -16.54,
+        -68.08
+      ]
+    },
+    "GUS": {
+      "name": "Gustu restaurant",
+      "icon": "🍽️",
+      "blurb": "Bolivian fine dining.",
+      "at": [
+        -16.539,
+        -68.079
+      ]
+    },
+    "ANI": {
+      "name": "Valle de las Animas",
+      "icon": "🏜️",
+      "blurb": "Rock spires.",
+      "at": [
+        -16.53,
+        -68.04
+      ]
+    },
+    "MAL": {
+      "name": "Mallasa zoo",
+      "icon": "🦙",
+      "blurb": "Andean animals.",
+      "at": [
+        -16.575,
+        -68.09
+      ]
+    },
+    "CHA": {
+      "name": "Chacaltaya",
+      "icon": "🏔️",
+      "blurb": "A former ski slope at 5,400 m.",
+      "at": [
+        -16.35,
+        -68.13
+      ]
+    },
+    "HUA": {
+      "name": "Huayna Potosí",
+      "icon": "🏔️",
+      "blurb": "A 6,000-meter peak.",
+      "at": [
+        -16.26,
+        -68.15
+      ]
+    },
+    "ILL": {
+      "name": "Illimani view",
+      "icon": "🏔️",
+      "blurb": "The city's guardian peak.",
+      "at": [
+        -16.65,
+        -67.79
+      ]
+    },
+    "CDR": {
+      "name": "Condoriri",
+      "icon": "🏔️",
+      "blurb": "Condor-shaped peaks.",
+      "at": [
+        -16.17,
+        -68.23
+      ]
+    },
+    "DEA": {
+      "name": "Death Road by bike",
+      "icon": "🚵",
+      "blurb": "Ride the world's most dangerous road.",
+      "at": [
+        -16.32,
+        -67.8
+      ]
+    },
+    "COP": {
+      "name": "Copacabana",
+      "icon": "⛪",
+      "blurb": "A lakeside pilgrimage town.",
+      "at": [
+        -16.166,
+        -69.086
+      ]
+    },
+    "SOL": {
+      "name": "Isla del Sol",
+      "icon": "☀️",
+      "blurb": "The Inca birthplace.",
+      "at": [
+        -16.02,
+        -69.18
+      ]
+    },
+    "LUN": {
+      "name": "Isla de la Luna",
+      "icon": "🌙",
+      "blurb": "A temple island.",
+      "at": [
+        -15.99,
+        -69.06
+      ]
+    },
+    "HRB": {
+      "name": "Huatajata reed boats",
+      "icon": "🛶",
+      "blurb": "Totora reed boats.",
+      "at": [
+        -16.2,
+        -68.7
+      ]
+    },
+    "TIK": {
+      "name": "Tiquina strait",
+      "icon": "⛴️",
+      "blurb": "A lake crossing.",
+      "at": [
+        -16.22,
+        -68.85
+      ]
+    },
+    "TIW": {
+      "name": "Tiwanaku",
+      "icon": "🗿",
+      "blurb": "Pre-Inca ruins.",
+      "at": [
+        -16.555,
+        -68.673
+      ]
+    },
+    "COR": {
+      "name": "Coroico",
+      "icon": "🌴",
+      "blurb": "A subtropical town.",
+      "at": [
+        -16.19,
+        -67.73
+      ]
+    },
+    "YUN": {
+      "name": "Yungas coffee",
+      "icon": "☕",
+      "blurb": "Coffee farms.",
+      "at": [
+        -16.2,
+        -67.7
+      ]
+    },
+    "SOR": {
+      "name": "Sorata",
+      "icon": "⛰️",
+      "blurb": "A mountain town.",
+      "at": [
+        -15.77,
+        -68.65
+      ]
+    },
+    "RUR": {
+      "name": "Rurrenabaque and Madidi",
+      "icon": "🐒",
+      "blurb": "Amazon gateway.",
+      "at": [
+        -14.44,
+        -67.53
+      ]
+    },
+    "UYU": {
+      "name": "Uyuni salt flats",
+      "icon": "🪞",
+      "blurb": "The world's largest salt flat.",
+      "at": [
+        -20.1338,
+        -67.4891
+      ]
+    },
+    "POT": {
+      "name": "Potosí silver mines",
+      "icon": "⛏️",
+      "blurb": "Silver mines.",
+      "at": [
+        -19.5836,
+        -65.7531
+      ]
+    },
+    "SUC": {
+      "name": "Sucre",
+      "icon": "🏛️",
+      "blurb": "The white city.",
+      "at": [
+        -19.0196,
+        -65.2619
+      ]
+    },
+    "ORU": {
+      "name": "Oruro Carnival",
+      "icon": "🎭",
+      "blurb": "Devil dancers.",
+      "at": [
+        -17.9647,
+        -67.106
+      ]
+    },
+    "LPB": {
+      "name": "El Alto Airport",
+      "icon": "✈️",
+      "blurb": "La Paz's airport.",
+      "at": [
+        -16.5133,
+        -68.1923
+      ]
+    },
+    "$CAB": {
+      "name": "Teleférico",
+      "icon": "🚡",
+      "blurb": "Cable cars."
+    },
+    "$MIN": {
+      "name": "Minibus",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$BUS": {
+      "name": "Overnight bus to Uyuni",
+      "icon": "🚌",
+      "blurb": "Night buses."
+    },
+    "$FLT": {
+      "name": "Flight to Rurrenabaque",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

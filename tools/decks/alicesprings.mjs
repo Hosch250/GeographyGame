@@ -7,7 +7,7 @@ export const meta = {
   title: 'Alice Springs',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {

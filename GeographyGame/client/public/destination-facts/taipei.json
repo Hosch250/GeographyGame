@@ -1,0 +1,512 @@
+{
+  "deck": "taipei",
+  "title": "Taipei",
+  "tiles": {
+    "TOH": {
+      "name": "Taipei 101 observatory",
+      "icon": "🏙️",
+      "blurb": "The observatory atop a bamboo-shaped skyscraper.",
+      "at": [
+        25.0339,
+        121.5645
+      ]
+    },
+    "ELE": {
+      "name": "Elephant Mountain at sunset",
+      "icon": "🌇",
+      "blurb": "A stair climb to the classic Taipei 101 view.",
+      "at": [
+        25.027,
+        121.576
+      ]
+    },
+    "SYS": {
+      "name": "Sun Yat-sen Memorial Hall",
+      "icon": "🏛️",
+      "blurb": "A memorial hall.",
+      "at": [
+        25.04,
+        121.56
+      ]
+    },
+    "SSC": {
+      "name": "Songshan Cultural and Creative Park",
+      "icon": "🎨",
+      "blurb": "Creative park.",
+      "at": [
+        25.044,
+        121.561
+      ]
+    },
+    "XIN": {
+      "name": "Xinyi nightlife",
+      "icon": "🍸",
+      "blurb": "Nightlife.",
+      "at": [
+        25.036,
+        121.567
+      ]
+    },
+    "FOU": {
+      "name": "Four Four South Village",
+      "icon": "🏘️",
+      "blurb": "Military village.",
+      "at": [
+        25.031,
+        121.562
+      ]
+    },
+    "CKS": {
+      "name": "Chiang Kai-shek Memorial Hall",
+      "icon": "🏛️",
+      "blurb": "A white memorial.",
+      "at": [
+        25.0346,
+        121.5218
+      ]
+    },
+    "GUA": {
+      "name": "Changing of the guard at the CKS hall",
+      "icon": "💂",
+      "blurb": "Guard change.",
+      "at": [
+        25.035,
+        121.5215
+      ]
+    },
+    "NTH": {
+      "name": "National Theater concert",
+      "icon": "🎭",
+      "blurb": "Theater.",
+      "at": [
+        25.036,
+        121.519
+      ]
+    },
+    "PRS": {
+      "name": "Presidential Office Building",
+      "icon": "🏛️",
+      "blurb": "Presidential office.",
+      "at": [
+        25.04,
+        121.512
+      ]
+    },
+    "PMP": {
+      "name": "228 Peace Memorial Park",
+      "icon": "🌳",
+      "blurb": "Memorial park.",
+      "at": [
+        25.042,
+        121.515
+      ]
+    },
+    "NTM": {
+      "name": "National Taiwan Museum",
+      "icon": "🏛️",
+      "blurb": "Museum.",
+      "at": [
+        25.043,
+        121.515
+      ]
+    },
+    "HUA": {
+      "name": "Huashan 1914 Creative Park",
+      "icon": "🎨",
+      "blurb": "Creative park.",
+      "at": [
+        25.044,
+        121.529
+      ]
+    },
+    "LON": {
+      "name": "Longshan Temple",
+      "icon": "🏮",
+      "blurb": "A temple.",
+      "at": [
+        25.0372,
+        121.4999
+      ]
+    },
+    "BOP": {
+      "name": "Bopiliao Historic Block",
+      "icon": "🏘️",
+      "blurb": "Old street.",
+      "at": [
+        25.036,
+        121.502
+      ]
+    },
+    "XIM": {
+      "name": "Ximending",
+      "icon": "🛍️",
+      "blurb": "Youth district.",
+      "at": [
+        25.042,
+        121.508
+      ]
+    },
+    "RED": {
+      "name": "Red House",
+      "icon": "🏛️",
+      "blurb": "Red brick theater.",
+      "at": [
+        25.042,
+        121.507
+      ]
+    },
+    "HUX": {
+      "name": "Huaxi Street night market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.038,
+        121.498
+      ]
+    },
+    "DIH": {
+      "name": "Dihua Street",
+      "icon": "🏘️",
+      "blurb": "Old shophouses.",
+      "at": [
+        25.056,
+        121.51
+      ]
+    },
+    "DAD": {
+      "name": "Dadaocheng wharf at sunset",
+      "icon": "🌅",
+      "blurb": "Riverside sunset.",
+      "at": [
+        25.057,
+        121.508
+      ]
+    },
+    "XIA": {
+      "name": "Xiahai City God Temple",
+      "icon": "🏮",
+      "blurb": "Matchmaker temple.",
+      "at": [
+        25.0555,
+        121.51
+      ]
+    },
+    "TEA": {
+      "name": "Tea house tasting",
+      "icon": "🍵",
+      "blurb": "Tea tasting.",
+      "at": [
+        25.0545,
+        121.5105
+      ]
+    },
+    "NPM": {
+      "name": "National Palace Museum",
+      "icon": "🏺",
+      "blurb": "Imperial treasures.",
+      "at": [
+        25.1024,
+        121.5485
+      ]
+    },
+    "SHI": {
+      "name": "Shilin Night Market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.088,
+        121.524
+      ]
+    },
+    "SHR": {
+      "name": "Shilin Official Residence",
+      "icon": "🌹",
+      "blurb": "Residence garden.",
+      "at": [
+        25.095,
+        121.531
+      ]
+    },
+    "GRH": {
+      "name": "Grand Hotel",
+      "icon": "🏨",
+      "blurb": "Palace hotel.",
+      "at": [
+        25.079,
+        121.526
+      ]
+    },
+    "MAR": {
+      "name": "Martyrs' Shrine guard",
+      "icon": "💂",
+      "blurb": "Shrine guard.",
+      "at": [
+        25.078,
+        121.532
+      ]
+    },
+    "FIN": {
+      "name": "Taipei Fine Arts Museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        25.0725,
+        121.5245
+      ]
+    },
+    "RAO": {
+      "name": "Raohe Night Market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.051,
+        121.577
+      ]
+    },
+    "NIN": {
+      "name": "Ningxia Night Market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.056,
+        121.515
+      ]
+    },
+    "DIN": {
+      "name": "Din Tai Fung xiaolongbao",
+      "icon": "🥟",
+      "blurb": "Soup dumplings.",
+      "at": [
+        25.033,
+        121.53
+      ]
+    },
+    "DAP": {
+      "name": "Da'an Forest Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        25.03,
+        121.536
+      ]
+    },
+    "YON": {
+      "name": "Yongkang Street",
+      "icon": "🍜",
+      "blurb": "Food street.",
+      "at": [
+        25.032,
+        121.53
+      ]
+    },
+    "MAG": {
+      "name": "Mango shaved ice",
+      "icon": "🥭",
+      "blurb": "Shaved ice.",
+      "at": [
+        25.0325,
+        121.5295
+      ]
+    },
+    "NTU": {
+      "name": "National Taiwan University",
+      "icon": "🎓",
+      "blurb": "University.",
+      "at": [
+        25.0174,
+        121.5398
+      ]
+    },
+    "TRE": {
+      "name": "Treasure Hill artist village",
+      "icon": "🎨",
+      "blurb": "Artist village.",
+      "at": [
+        25.01,
+        121.532
+      ]
+    },
+    "YMS": {
+      "name": "Yangmingshan",
+      "icon": "🌋",
+      "blurb": "Volcanic park.",
+      "at": [
+        25.16,
+        121.55
+      ]
+    },
+    "BEI": {
+      "name": "Beitou hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        25.137,
+        121.507
+      ]
+    },
+    "THV": {
+      "name": "Thermal Valley",
+      "icon": "♨️",
+      "blurb": "Steaming pond.",
+      "at": [
+        25.138,
+        121.511
+      ]
+    },
+    "MAO": {
+      "name": "Maokong gondola and tea",
+      "icon": "🚡",
+      "blurb": "Gondola and tea.",
+      "at": [
+        24.969,
+        121.588
+      ]
+    },
+    "QIX": {
+      "name": "Qixingshan hike",
+      "icon": "⛰️",
+      "blurb": "Highest peak.",
+      "at": [
+        25.172,
+        121.548
+      ]
+    },
+    "JIU": {
+      "name": "Jiufen",
+      "icon": "🏮",
+      "blurb": "Hillside lantern town.",
+      "at": [
+        25.109,
+        121.844
+      ]
+    },
+    "SHF": {
+      "name": "Shifen sky lanterns",
+      "icon": "🏮",
+      "blurb": "Sky lanterns.",
+      "at": [
+        25.043,
+        121.776
+      ]
+    },
+    "SFW": {
+      "name": "Shifen Waterfall",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        25.048,
+        121.787
+      ]
+    },
+    "PIN": {
+      "name": "Pingxi line villages",
+      "icon": "🚂",
+      "blurb": "Rail villages.",
+      "at": [
+        25.026,
+        121.739
+      ]
+    },
+    "HOU": {
+      "name": "Houtong Cat Village",
+      "icon": "🐈",
+      "blurb": "Cat village.",
+      "at": [
+        25.087,
+        121.827
+      ]
+    },
+    "TAM": {
+      "name": "Tamsui at sunset",
+      "icon": "🌅",
+      "blurb": "River sunset.",
+      "at": [
+        25.169,
+        121.44
+      ]
+    },
+    "YEH": {
+      "name": "Yehliu Geopark",
+      "icon": "🪨",
+      "blurb": "Rock formations.",
+      "at": [
+        25.206,
+        121.69
+      ]
+    },
+    "KEE": {
+      "name": "Keelung night market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.128,
+        121.744
+      ]
+    },
+    "WUL": {
+      "name": "Wulai waterfall and hot springs",
+      "icon": "♨️",
+      "blurb": "Waterfall and springs.",
+      "at": [
+        24.865,
+        121.55
+      ]
+    },
+    "YIN": {
+      "name": "Yingge pottery town",
+      "icon": "🏺",
+      "blurb": "Pottery town.",
+      "at": [
+        24.953,
+        121.35
+      ]
+    },
+    "TAR": {
+      "name": "Taroko Gorge",
+      "icon": "🏞️",
+      "blurb": "Marble gorge.",
+      "at": [
+        24.158,
+        121.621
+      ]
+    },
+    "SML": {
+      "name": "Sun Moon Lake",
+      "icon": "🏞️",
+      "blurb": "Mountain lake.",
+      "at": [
+        23.865,
+        120.915
+      ]
+    },
+    "TPE": {
+      "name": "Taoyuan Airport",
+      "icon": "✈️",
+      "blurb": "Taipei's main airport.",
+      "at": [
+        25.0797,
+        121.2342
+      ]
+    },
+    "$MRT": {
+      "name": "Taipei MRT",
+      "icon": "🚇",
+      "blurb": "MRT."
+    },
+    "$YOU": {
+      "name": "YouBike",
+      "icon": "🚲",
+      "blurb": "Bike."
+    },
+    "$HSR": {
+      "name": "Taiwan High Speed Rail",
+      "icon": "🚄",
+      "blurb": "High-speed rail."
+    },
+    "$PXL": {
+      "name": "Pingxi branch line",
+      "icon": "🚂",
+      "blurb": "Branch line."
+    }
+  }
+}

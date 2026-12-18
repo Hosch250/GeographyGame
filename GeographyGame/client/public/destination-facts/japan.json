@@ -1,0 +1,571 @@
+{
+  "deck": "japan",
+  "title": "Japan",
+  "tiles": {
+    "NRT": {
+      "name": "Narita Airport",
+      "icon": "✈️",
+      "blurb": "Narita, Tokyo's main international airport.",
+      "at": [
+        35.772,
+        140.3929
+      ]
+    },
+    "HND": {
+      "name": "Haneda Airport",
+      "icon": "✈️",
+      "blurb": "Haneda, Tokyo's airport close to the city.",
+      "at": [
+        35.5494,
+        139.7798
+      ]
+    },
+    "SHB": {
+      "name": "Shibuya Crossing",
+      "icon": "🚶",
+      "blurb": "The world's busiest pedestrian crossing.",
+      "at": [
+        35.6595,
+        139.7005
+      ]
+    },
+    "SEN": {
+      "name": "Sensō-ji, Asakusa",
+      "icon": "🛕",
+      "blurb": "Tokyo's oldest temple, reached through the Thunder Gate.",
+      "at": [
+        35.7148,
+        139.7967
+      ]
+    },
+    "MEI": {
+      "name": "Meiji Shrine",
+      "icon": "⛩️",
+      "blurb": "A forested Shinto shrine.",
+      "at": [
+        35.6764,
+        139.6993
+      ]
+    },
+    "SKT": {
+      "name": "Tokyo Skytree",
+      "icon": "🗼",
+      "blurb": "The world's tallest tower.",
+      "at": [
+        35.7101,
+        139.8107
+      ]
+    },
+    "TSU": {
+      "name": "Tsukiji Outer Market",
+      "icon": "🍣",
+      "blurb": "Sushi and street food stalls.",
+      "at": [
+        35.6654,
+        139.7707
+      ]
+    },
+    "SHJ": {
+      "name": "Shinjuku at night",
+      "icon": "🌃",
+      "blurb": "Neon, tiny bars and alleys.",
+      "at": [
+        35.6938,
+        139.7034
+      ]
+    },
+    "AKI": {
+      "name": "Akihabara",
+      "icon": "🎮",
+      "blurb": "Electronics and anime.",
+      "at": [
+        35.6984,
+        139.7731
+      ]
+    },
+    "TDL": {
+      "name": "Tokyo Disneyland",
+      "icon": "🏰",
+      "blurb": "A theme park.",
+      "at": [
+        35.6329,
+        139.8804
+      ]
+    },
+    "TLB": {
+      "name": "teamLab Planets",
+      "icon": "🌈",
+      "blurb": "Immersive digital art.",
+      "at": [
+        35.649,
+        139.79
+      ]
+    },
+    "FUJ": {
+      "name": "Mount Fuji and the Five Lakes",
+      "icon": "🗻",
+      "blurb": "Japan's sacred volcano.",
+      "at": [
+        35.3606,
+        138.7274
+      ]
+    },
+    "HAK": {
+      "name": "Hakone",
+      "icon": "♨️",
+      "blurb": "Hot springs and Fuji views.",
+      "at": [
+        35.2324,
+        139.1069
+      ]
+    },
+    "KAM": {
+      "name": "Kamakura's Great Buddha",
+      "icon": "🙏",
+      "blurb": "A giant bronze Buddha.",
+      "at": [
+        35.3167,
+        139.5358
+      ]
+    },
+    "NIK": {
+      "name": "Nikkō",
+      "icon": "⛩️",
+      "blurb": "Gilded shrines in cedar forest.",
+      "at": [
+        36.758,
+        139.5988
+      ]
+    },
+    "YOK": {
+      "name": "Yokohama",
+      "icon": "🌉",
+      "blurb": "A port city with Chinatown.",
+      "at": [
+        35.4437,
+        139.638
+      ]
+    },
+    "FUS": {
+      "name": "Fushimi Inari",
+      "icon": "⛩️",
+      "blurb": "Thousands of orange torii gates.",
+      "at": [
+        34.9671,
+        135.7727
+      ]
+    },
+    "KIN": {
+      "name": "Kinkaku-ji",
+      "icon": "🏯",
+      "blurb": "The Golden Pavilion.",
+      "at": [
+        35.0394,
+        135.7292
+      ]
+    },
+    "KIY": {
+      "name": "Kiyomizu-dera",
+      "icon": "🛕",
+      "blurb": "A wooden temple on stilts.",
+      "at": [
+        34.9949,
+        135.785
+      ]
+    },
+    "GIO": {
+      "name": "Gion at dusk",
+      "icon": "👘",
+      "blurb": "Geisha in lantern-lit lanes.",
+      "at": [
+        35.0037,
+        135.7788
+      ]
+    },
+    "ARA": {
+      "name": "Arashiyama bamboo",
+      "icon": "🎋",
+      "blurb": "A bamboo grove.",
+      "at": [
+        35.017,
+        135.6713
+      ]
+    },
+    "TEA": {
+      "name": "Tea ceremony",
+      "icon": "🍵",
+      "blurb": "Matcha ritual.",
+      "at": [
+        35.005,
+        135.775
+      ]
+    },
+    "KIX": {
+      "name": "Kansai Airport",
+      "icon": "✈️",
+      "blurb": "Kansai's airport.",
+      "at": [
+        34.4347,
+        135.244
+      ]
+    },
+    "NAR": {
+      "name": "Nara's deer",
+      "icon": "🦌",
+      "blurb": "Bowing deer and a giant Buddha.",
+      "at": [
+        34.6851,
+        135.843
+      ]
+    },
+    "OSA": {
+      "name": "Osaka's Dōtonbori",
+      "icon": "🦀",
+      "blurb": "Neon canal and street food.",
+      "at": [
+        34.6687,
+        135.5013
+      ]
+    },
+    "OSC": {
+      "name": "Osaka Castle",
+      "icon": "🏯",
+      "blurb": "A castle in a park.",
+      "at": [
+        34.6873,
+        135.5262
+      ]
+    },
+    "USJ": {
+      "name": "Universal Studios Japan",
+      "icon": "🎢",
+      "blurb": "A movie theme park.",
+      "at": [
+        34.6654,
+        135.4323
+      ]
+    },
+    "HIM": {
+      "name": "Himeji Castle",
+      "icon": "🏯",
+      "blurb": "The White Heron castle.",
+      "at": [
+        34.8394,
+        134.6939
+      ]
+    },
+    "KOY": {
+      "name": "Kōyasan temple stay",
+      "icon": "🛕",
+      "blurb": "Stay with monks.",
+      "at": [
+        34.213,
+        135.586
+      ]
+    },
+    "KUM": {
+      "name": "Kumano Kodō",
+      "icon": "🥾",
+      "blurb": "Ancient pilgrimage trails.",
+      "at": [
+        33.84,
+        135.77
+      ]
+    },
+    "KOB": {
+      "name": "Kobe beef",
+      "icon": "🥩",
+      "blurb": "Marbled wagyu beef.",
+      "at": [
+        34.6901,
+        135.1955
+      ]
+    },
+    "TAK": {
+      "name": "Takayama",
+      "icon": "🏘️",
+      "blurb": "An old merchant town.",
+      "at": [
+        36.1461,
+        137.2522
+      ]
+    },
+    "SHI": {
+      "name": "Shirakawa-gō",
+      "icon": "🛖",
+      "blurb": "Steep thatched farmhouses.",
+      "at": [
+        36.2577,
+        136.906
+      ]
+    },
+    "KAN": {
+      "name": "Kanazawa",
+      "icon": "🌳",
+      "blurb": "A garden city.",
+      "at": [
+        36.5613,
+        136.6562
+      ]
+    },
+    "ALP": {
+      "name": "Tateyama Kurobe Alpine Route",
+      "icon": "🏔️",
+      "blurb": "Snow walls.",
+      "at": [
+        36.577,
+        137.601
+      ]
+    },
+    "MAT": {
+      "name": "Matsumoto Castle",
+      "icon": "🏯",
+      "blurb": "The Crow Castle.",
+      "at": [
+        36.238,
+        137.969
+      ]
+    },
+    "SNO": {
+      "name": "Jigokudani snow monkeys",
+      "icon": "🐒",
+      "blurb": "Monkeys in a hot spring.",
+      "at": [
+        36.733,
+        138.462
+      ]
+    },
+    "KIS": {
+      "name": "Kiso Valley, Magome to Tsumago",
+      "icon": "🥾",
+      "blurb": "A post-road walk.",
+      "at": [
+        35.55,
+        137.58
+      ]
+    },
+    "HIR": {
+      "name": "Hiroshima Peace Park",
+      "icon": "🕊️",
+      "blurb": "The A-bomb memorial.",
+      "at": [
+        34.3955,
+        132.4536
+      ]
+    },
+    "MIY": {
+      "name": "Miyajima",
+      "icon": "⛩️",
+      "blurb": "A floating torii.",
+      "at": [
+        34.296,
+        132.319
+      ]
+    },
+    "NAO": {
+      "name": "Naoshima art island",
+      "icon": "🎃",
+      "blurb": "An art island.",
+      "at": [
+        34.46,
+        133.995
+      ]
+    },
+    "OKY": {
+      "name": "Okayama's Kōraku-en",
+      "icon": "🌳",
+      "blurb": "A great garden.",
+      "at": [
+        34.667,
+        133.935
+      ]
+    },
+    "KUR": {
+      "name": "Kurashiki",
+      "icon": "🛶",
+      "blurb": "Willow-lined canals.",
+      "at": [
+        34.595,
+        133.772
+      ]
+    },
+    "IZU": {
+      "name": "Izumo Taisha",
+      "icon": "⛩️",
+      "blurb": "Japan's oldest shrine.",
+      "at": [
+        35.402,
+        132.6855
+      ]
+    },
+    "FUK": {
+      "name": "Fukuoka yatai",
+      "icon": "🍜",
+      "blurb": "Ramen stalls by the river.",
+      "at": [
+        33.5902,
+        130.4017
+      ]
+    },
+    "NAG": {
+      "name": "Nagasaki",
+      "icon": "⛪",
+      "blurb": "A port of history.",
+      "at": [
+        32.7503,
+        129.8779
+      ]
+    },
+    "BEP": {
+      "name": "Beppu hells",
+      "icon": "♨️",
+      "blurb": "Boiling hot springs.",
+      "at": [
+        33.2846,
+        131.4914
+      ]
+    },
+    "ASO": {
+      "name": "Mount Aso",
+      "icon": "🌋",
+      "blurb": "An active caldera.",
+      "at": [
+        32.884,
+        131.104
+      ]
+    },
+    "YAK": {
+      "name": "Yakushima cedars",
+      "icon": "🌲",
+      "blurb": "Ancient cedars.",
+      "at": [
+        30.35,
+        130.53
+      ]
+    },
+    "OKI": {
+      "name": "Okinawa beaches",
+      "icon": "🏖️",
+      "blurb": "Tropical islands.",
+      "at": [
+        26.2124,
+        127.6809
+      ]
+    },
+    "SAP": {
+      "name": "Sapporo",
+      "icon": "🍺",
+      "blurb": "Hokkaido's capital.",
+      "at": [
+        43.0618,
+        141.3545
+      ]
+    },
+    "SFE": {
+      "name": "Sapporo Snow Festival",
+      "icon": "❄️",
+      "blurb": "Giant snow sculptures.",
+      "at": [
+        43.06,
+        141.35
+      ]
+    },
+    "NIS": {
+      "name": "Niseko skiing",
+      "icon": "⛷️",
+      "blurb": "Powder snow.",
+      "at": [
+        42.8048,
+        140.6874
+      ]
+    },
+    "OTA": {
+      "name": "Otaru canal",
+      "icon": "🛶",
+      "blurb": "A canal town.",
+      "at": [
+        43.1907,
+        140.9947
+      ]
+    },
+    "FUR": {
+      "name": "Furano lavender",
+      "icon": "💜",
+      "blurb": "Lavender fields.",
+      "at": [
+        43.342,
+        142.383
+      ]
+    },
+    "MAS": {
+      "name": "Matsushima Bay",
+      "icon": "🏝️",
+      "blurb": "A bay of pine islands.",
+      "at": [
+        38.368,
+        141.063
+      ]
+    },
+    "GIN": {
+      "name": "Ginzan Onsen",
+      "icon": "♨️",
+      "blurb": "A snowy onsen town.",
+      "at": [
+        38.57,
+        140.53
+      ]
+    },
+    "ONS": {
+      "name": "Ryokan and onsen night",
+      "icon": "♨️",
+      "blurb": "A night at a ryokan.",
+      "at": [
+        35.24,
+        139.05
+      ]
+    },
+    "SUM": {
+      "name": "Sumo tournament",
+      "icon": "🤼",
+      "blurb": "A sumo tournament.",
+      "at": [
+        35.697,
+        139.793
+      ]
+    },
+    "KAR": {
+      "name": "Karaoke",
+      "icon": "🎤",
+      "blurb": "Sing in a private room.",
+      "at": [
+        35.66,
+        139.7
+      ]
+    },
+    "$SHI": {
+      "name": "Shinkansen",
+      "icon": "🚄",
+      "blurb": "Bullet trains."
+    },
+    "$JRP": {
+      "name": "JR Pass local train",
+      "icon": "🚆",
+      "blurb": "Local trains."
+    },
+    "$FER": {
+      "name": "Ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Domestic flights."
+    },
+    "$NBS": {
+      "name": "Night bus",
+      "icon": "🚌",
+      "blurb": "Night buses."
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "deck": "tanzania",
+  "title": "Tanzania",
+  "tiles": {
+    "JRO": {
+      "name": "Kilimanjaro Airport",
+      "icon": "✈️",
+      "blurb": "The safari gateway airport between Arusha and Moshi.",
+      "at": [
+        -3.4294,
+        37.0745
+      ]
+    },
+    "ARU": {
+      "name": "Arusha market",
+      "icon": "🧺",
+      "blurb": "A bustling central market in the safari capital.",
+      "at": [
+        -3.37,
+        36.688
+      ]
+    },
+    "ANP": {
+      "name": "Arusha National Park canoe",
+      "icon": "🛶",
+      "blurb": "Canoeing among giraffes and buffalo.",
+      "at": [
+        -3.25,
+        36.87
+      ]
+    },
+    "MER": {
+      "name": "Mount Meru",
+      "icon": "🏔️",
+      "blurb": "Tanzania's second-highest peak.",
+      "at": [
+        -3.247,
+        36.748
+      ]
+    },
+    "MAT": {
+      "name": "Materuni waterfall and coffee",
+      "icon": "☕",
+      "blurb": "Waterfall and coffee.",
+      "at": [
+        -3.27,
+        37.4
+      ]
+    },
+    "KIG": {
+      "name": "Kilimanjaro Machame Gate day hike",
+      "icon": "🥾",
+      "blurb": "A day on Kilimanjaro.",
+      "at": [
+        -3.17,
+        37.24
+      ]
+    },
+    "CHE": {
+      "name": "Chemka hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -3.45,
+        37.2
+      ]
+    },
+    "MOS": {
+      "name": "Moshi",
+      "icon": "🏘️",
+      "blurb": "Kilimanjaro town.",
+      "at": [
+        -3.3349,
+        37.3404
+      ]
+    },
+    "TAN": {
+      "name": "Tanzanite mine",
+      "icon": "💎",
+      "blurb": "Gem mine.",
+      "at": [
+        -3.53,
+        37.04
+      ]
+    },
+    "SER": {
+      "name": "Serengeti game drive",
+      "icon": "🦁",
+      "blurb": "Endless plains.",
+      "at": [
+        -2.3333,
+        34.8333
+      ]
+    },
+    "MIG": {
+      "name": "Wildebeest migration",
+      "icon": "🐃",
+      "blurb": "The great migration.",
+      "at": [
+        -2,
+        34.9
+      ]
+    },
+    "CAL": {
+      "name": "Ndutu calving season",
+      "icon": "🐃",
+      "blurb": "Calving season.",
+      "at": [
+        -3,
+        35
+      ]
+    },
+    "BAL": {
+      "name": "Serengeti balloon",
+      "icon": "🎈",
+      "blurb": "Balloon safari.",
+      "at": [
+        -2.45,
+        34.83
+      ]
+    },
+    "GRU": {
+      "name": "Grumeti River crossing",
+      "icon": "🐊",
+      "blurb": "River crossing.",
+      "at": [
+        -2.1,
+        34.3
+      ]
+    },
+    "NGO": {
+      "name": "Ngorongoro Crater",
+      "icon": "🌋",
+      "blurb": "A wildlife crater.",
+      "at": [
+        -3.17,
+        35.58
+      ]
+    },
+    "OLD": {
+      "name": "Olduvai Gorge",
+      "icon": "💀",
+      "blurb": "Fossil gorge.",
+      "at": [
+        -2.99,
+        35.35
+      ]
+    },
+    "TAR": {
+      "name": "Tarangire elephants",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        -4,
+        36
+      ]
+    },
+    "MAN": {
+      "name": "Lake Manyara tree-climbing lions",
+      "icon": "🦁",
+      "blurb": "Tree-climbing lions.",
+      "at": [
+        -3.5,
+        35.8
+      ]
+    },
+    "NAT": {
+      "name": "Lake Natron flamingos",
+      "icon": "🦩",
+      "blurb": "Flamingos.",
+      "at": [
+        -2.38,
+        36.03
+      ]
+    },
+    "ODL": {
+      "name": "Ol Doinyo Lengai",
+      "icon": "🌋",
+      "blurb": "Sacred volcano.",
+      "at": [
+        -2.764,
+        35.914
+      ]
+    },
+    "EYA": {
+      "name": "Lake Eyasi Hadzabe hunters",
+      "icon": "🏹",
+      "blurb": "Hunter-gatherers.",
+      "at": [
+        -3.6,
+        35.05
+      ]
+    },
+    "KAR": {
+      "name": "Karatu coffee farm",
+      "icon": "☕",
+      "blurb": "Coffee farm.",
+      "at": [
+        -3.34,
+        35.67
+      ]
+    },
+    "MAA": {
+      "name": "Maasai boma",
+      "icon": "🛖",
+      "blurb": "Maasai village.",
+      "at": [
+        -3.2,
+        35.7
+      ]
+    },
+    "NIG": {
+      "name": "Night drive",
+      "icon": "🌙",
+      "blurb": "Night drive.",
+      "at": [
+        -3.8,
+        36.05
+      ]
+    },
+    "SUN": {
+      "name": "Sundowner",
+      "icon": "🌅",
+      "blurb": "Sundowner.",
+      "at": [
+        -2.4,
+        34.85
+      ]
+    },
+    "NYE": {
+      "name": "Nyerere (Selous) boat safari",
+      "icon": "🛥️",
+      "blurb": "Boat safari.",
+      "at": [
+        -7.8,
+        38
+      ]
+    },
+    "RUA": {
+      "name": "Ruaha",
+      "icon": "🦁",
+      "blurb": "Remote park.",
+      "at": [
+        -7.5,
+        34.7
+      ]
+    },
+    "MIK": {
+      "name": "Mikumi",
+      "icon": "🦓",
+      "blurb": "Park.",
+      "at": [
+        -7.4,
+        37
+      ]
+    },
+    "UDZ": {
+      "name": "Udzungwa waterfalls",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        -7.85,
+        36.88
+      ]
+    },
+    "KAT": {
+      "name": "Katavi",
+      "icon": "🦛",
+      "blurb": "Remote park.",
+      "at": [
+        -6.8,
+        31.2
+      ]
+    },
+    "MAH": {
+      "name": "Mahale chimpanzees",
+      "icon": "🐒",
+      "blurb": "Chimpanzees.",
+      "at": [
+        -6.1,
+        29.8
+      ]
+    },
+    "GOM": {
+      "name": "Gombe Stream",
+      "icon": "🐒",
+      "blurb": "Goodall's chimps.",
+      "at": [
+        -4.66,
+        29.62
+      ]
+    },
+    "TGK": {
+      "name": "Lake Tanganyika",
+      "icon": "🏞️",
+      "blurb": "Deep lake.",
+      "at": [
+        -6,
+        29.7
+      ]
+    },
+    "RUB": {
+      "name": "Rubondo Island",
+      "icon": "🏝️",
+      "blurb": "Island park.",
+      "at": [
+        -2.3,
+        31.85
+      ]
+    },
+    "DAR": {
+      "name": "Dar es Salaam Airport",
+      "icon": "✈️",
+      "blurb": "Dar es Salaam's airport.",
+      "at": [
+        -6.8781,
+        39.2026
+      ]
+    },
+    "KIV": {
+      "name": "Kivukoni fish market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        -6.82,
+        39.295
+      ]
+    },
+    "NAM": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Museum.",
+      "at": [
+        -6.815,
+        39.288
+      ]
+    },
+    "MBU": {
+      "name": "Mbudya Island",
+      "icon": "🏝️",
+      "blurb": "Islet.",
+      "at": [
+        -6.66,
+        39.25
+      ]
+    },
+    "BAG": {
+      "name": "Bagamoyo",
+      "icon": "🏚️",
+      "blurb": "Old slave port.",
+      "at": [
+        -6.44,
+        38.9
+      ]
+    },
+    "SAA": {
+      "name": "Saadani",
+      "icon": "🐘",
+      "blurb": "Beach park.",
+      "at": [
+        -6.05,
+        38.77
+      ]
+    },
+    "KIL": {
+      "name": "Kilwa Kisiwani ruins",
+      "icon": "🏚️",
+      "blurb": "Swahili ruins.",
+      "at": [
+        -8.958,
+        39.515
+      ]
+    },
+    "MAF": {
+      "name": "Mafia Island whale sharks",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        -7.9,
+        39.7
+      ]
+    },
+    "PAN": {
+      "name": "Pangani",
+      "icon": "🏖️",
+      "blurb": "Coastal town.",
+      "at": [
+        -5.43,
+        38.97
+      ]
+    },
+    "ZNZ": {
+      "name": "Zanzibar Airport",
+      "icon": "✈️",
+      "blurb": "Zanzibar's airport.",
+      "at": [
+        -6.222,
+        39.2249
+      ]
+    },
+    "STN": {
+      "name": "Stone Town",
+      "icon": "🏘️",
+      "blurb": "Carved doors and alleys.",
+      "at": [
+        -6.163,
+        39.188
+      ]
+    },
+    "FOR": {
+      "name": "Forodhani night market",
+      "icon": "🍢",
+      "blurb": "Night food market.",
+      "at": [
+        -6.16,
+        39.188
+      ]
+    },
+    "SPI": {
+      "name": "Spice farm",
+      "icon": "🌶️",
+      "blurb": "Spice farm.",
+      "at": [
+        -6.08,
+        39.23
+      ]
+    },
+    "PRI": {
+      "name": "Prison Island tortoises",
+      "icon": "🐢",
+      "blurb": "Giant tortoises.",
+      "at": [
+        -6.13,
+        39.17
+      ]
+    },
+    "JOZ": {
+      "name": "Jozani Forest",
+      "icon": "🐒",
+      "blurb": "Red colobus.",
+      "at": [
+        -6.26,
+        39.41
+      ]
+    },
+    "NUN": {
+      "name": "Nungwi Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -5.727,
+        39.296
+      ]
+    },
+    "PAJ": {
+      "name": "Paje kitesurf",
+      "icon": "🪁",
+      "blurb": "Kitesurf.",
+      "at": [
+        -6.27,
+        39.537
+      ]
+    },
+    "MNE": {
+      "name": "Mnemba snorkel",
+      "icon": "🐠",
+      "blurb": "Snorkeling.",
+      "at": [
+        -5.82,
+        39.38
+      ]
+    },
+    "ROC": {
+      "name": "The Rock restaurant",
+      "icon": "🍽️",
+      "blurb": "Restaurant on a rock.",
+      "at": [
+        -6.28,
+        39.54
+      ]
+    },
+    "DHO": {
+      "name": "Sunset dhow",
+      "icon": "⛵",
+      "blurb": "Sunset dhow.",
+      "at": [
+        -6.165,
+        39.185
+      ]
+    },
+    "PEM": {
+      "name": "Pemba Island",
+      "icon": "🏝️",
+      "blurb": "Clove island.",
+      "at": [
+        -5.2,
+        39.75
+      ]
+    },
+    "MWZ": {
+      "name": "Mwanza's Bismarck Rock",
+      "icon": "🪨",
+      "blurb": "Lake rock.",
+      "at": [
+        -2.52,
+        32.9
+      ]
+    },
+    "UKE": {
+      "name": "Ukerewe Island",
+      "icon": "🏝️",
+      "blurb": "Lake island.",
+      "at": [
+        -2.05,
+        33
+      ]
+    },
+    "$JEE": {
+      "name": "Safari jeep",
+      "icon": "🚙",
+      "blurb": "Jeep."
+    },
+    "$FLT": {
+      "name": "Bush flight",
+      "icon": "🛩️",
+      "blurb": "Bush flight."
+    },
+    "$FER": {
+      "name": "Ferry to Zanzibar",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$TAZ": {
+      "name": "TAZARA railway",
+      "icon": "🚂",
+      "blurb": "Railway."
+    },
+    "$DAL": {
+      "name": "Dala-dala",
+      "icon": "🚐",
+      "blurb": "Minibus."
+    }
+  }
+}

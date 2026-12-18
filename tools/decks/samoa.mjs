@@ -6,8 +6,8 @@ export const meta = {
   className: 'SamoaDeck',
   title: 'Samoa',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -15,7 +15,7 @@ export const areas = {
     ['APW', 'Faleolo Airport', 0.5, 2],
     ['MAR', 'Maketi Fou market', 0.5, 2],
     ['FLE', 'Flea market', 0.5, 2],
-    ['FIS', 'Apia fish market', 0.5, 2, 'am'],
+    ['FIS', 'Apia fish market', 0.5, 1, 'am'],
     ['IMM', 'Immaculate Conception Cathedral', 0.5, 2],
     ['MUS', 'Museum of Samoa', 0.5, 2],
     ['CLO', 'Clock tower and waterfront', 0.5, 2, 'pm'],
@@ -66,7 +66,7 @@ export const areas = {
     ['GIA', 'Giant clam sanctuary', 0.5, 2],
   ],
   transport: [
-    ['$FER', 'Upolu–Savai\'i ferry', 1, 2],
+    ['$FER', 'Upolu–Savai\'i ferry', 1, 1],
     ['$BUS', 'Painted wooden bus', 0.5, 2],
     ['$TAX', 'Taxi', 0.5, 2],
     ['$CAR', 'Rental car', 1, 2],
@@ -91,4 +91,36 @@ export const links = [
   ['$CAR', 'LAV'], ['$CAR', 'FCW'], ['$CAR', 'TOS'], ['$CAR', 'LEF'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['APW', 'MAR'], ['APW', 'STE'], ['APW', 'CLO'], ['APW', 'FLE'], ['APW', 'FIS'], ['MAR', 'STE'], ['APW', 'IMM'], ['APW', 'MUS'],
+  ['MAR', 'SIV'], ['CLO', 'FIA'], ['UMU', 'VAE'], ['PAL', 'TAT'], ['KOK', 'PDM'], ['CHU', 'CUL'], ['STE', 'TEU'], ['APW', 'PAP'],
+  ['MAR', 'MUS'], ['FLE', 'IMM'], ['FIS', 'SIV'], ['CLO', 'UMU'], ['FIA', 'PAL'], ['KOK', 'TAT'], ['CHU', 'PDM'], ['CUL', 'STE'],
+  ['PAP', 'VAE'], ['APW', 'TEU'], ['MAR', 'UMU'], ['FLE', 'MUS'], ['FIS', 'IMM'], ['CLO', 'SIV'], ['FIA', 'KOK'], ['PAL', 'PDM'],
+  ['CHU', 'TAT'], ['CUL', 'VAE'], ['PAP', 'STE'], ['APW', 'LEF'], ['MAR', 'TEU'], ['FLE', 'SIV'], ['FIS', 'MUS'], ['IMM', 'UMU'],
+  ['CLO', 'PAL'], ['FIA', 'TAT'], ['KOK', 'STE'], ['CHU', 'VAE'], ['CUL', 'PDM'], ['PAP', 'TEU'], ['TOS', 'TUR'], ['LEF', 'PIP'],
+  ['APW', 'FIA'], ['MAR', 'PAL'], ['FLE', 'UMU'], ['FIS', 'KOK'], ['IMM', 'MUS'], ['CLO', 'CUL'], ['SIV', 'TAT'], ['CHU', 'STE'],
+  ['PDM', 'VAE'], ['LAL', 'TOS'], ['PIP', 'TUR'], ['FUI', 'LEF'], ['APW', 'MAN'], ['MAR', 'PAP'], ['FLE', 'TEU'], ['SAV', 'TUR'],
+  ['FIS', 'UMU'], ['IMM', 'SIV'], ['MUS', 'PAL'], ['CLO', 'KOK'], ['FIA', 'PDM'], ['CHU', 'PAP'], ['CUL', 'TAT'], ['STE', 'VAE'],
+  ['LAL', 'NAM'], ['FAL', 'TOS'], ['PIP', 'SOP'], ['FUI', 'TOG'], ['OLE', 'SAL'], ['LEF', 'MAN'], ['COC', 'SUR'], ['FIS', 'TEU'],
+  ['LAV', 'SAV'], ['APW', 'SIV'], ['MAR', 'TAT'], ['FLE', 'PAL'], ['IMM', 'KOK'], ['MUS', 'UMU'], ['CLO', 'PDM'], ['FIA', 'STE'],
+  ['CHU', 'TEU'], ['CUL', 'PAP'], ['LAL', 'PIP'], ['FAL', 'NAM'], ['SOP', 'TOS'], ['FUI', 'OLE'], ['TOG', 'TUR'], ['LEF', 'SAL'],
+  ['MAN', 'SUR'], ['FCW', 'SAV'], ['APW', 'VAE'], ['COC', 'TOS'], ['MAR', 'PDM'], ['FLE', 'KOK'], ['FIS', 'PAL'], ['IMM', 'TAT'],
+  ['MUS', 'SIV'], ['CLO', 'STE'], ['FIA', 'UMU'], ['CUL', 'TEU'], ['LAL', 'SOP'], ['FAL', 'PIP'], ['NAM', 'TOG'], ['FUI', 'SAL'],
+  ['OLE', 'SUR'], ['LEF', 'TUR'], ['COC', 'MAN'], ['SAV', 'TAF'], ['ALO', 'LAV'], ['AFU', 'FCW'], ['MOU', 'PUL'], ['DEV', 'MAA'],
+  ['CAP', 'LAN'], ['APW', 'CHU'], ['MAR', 'VAE'], ['FLE', 'PAP'], ['ALO', 'GIA'], ['FIS', 'TAT'], ['IMM', 'PAL'], ['MUS', 'PDM'],
+  ['CLO', 'VAE'], ['FIA', 'SIV'], ['KOK', 'UMU'], ['LAL', 'TOG'], ['FAL', 'SOP'], ['NAM', 'TOS'], ['PIP', 'SAL'], ['FUI', 'MAN'],
+  ['OLE', 'TUR'], ['LEF', 'SUR'], ['AFU', 'SAV'], ['LAV', 'MOU'], ['FCW', 'PUL'], ['MAA', 'TAF'], ['DEV', 'LAN'], ['CAP', 'GIA'],
+  ['APW', 'CUL'], ['FLE', 'STE'], ['FIS', 'PAP'], ['IMM', 'TEU'], ['CHU', 'MAR'], ['COC', 'LAL'], ['MUS', 'TAT'], ['CLO', 'PAP'],
+  ['FIA', 'VAE'], ['SIV', 'UMU'], ['PAL', 'STE'], ['KOK', 'TEU'], ['FAL', 'FUI'], ['NAM', 'PIP'], ['SOP', 'TOG'], ['OLE', 'TOS'],
+  ['SAL', 'SUR'], ['MAN', 'TUR'], ['COC', 'LEF'], ['ALO', 'SAV'], ['AFU', 'LAV'], ['FCW', 'MOU'], ['PUL', 'TAF'], ['DEV', 'GIA'],
+  ['CAP', 'MAA'], ['APW', 'PDM'], ['CHU', 'FLE'], ['CUL', 'MAR'], ['ALO', 'LAN'], ['FIS', 'PDM'], ['IMM', 'STE'], ['MUS', 'VAE'],
+  ['CLO', 'TAT'], ['FIA', 'PAP'], ['SIV', 'TEU'], ['PAL', 'UMU'], ['CHU', 'KOK'], ['LAL', 'OLE'], ['FAL', 'TOG'], ['NAM', 'SOP'],
+  ['PIP', 'TOS'], ['FUI', 'SUR'], ['SAL', 'TUR'], ['AFU', 'MOU'], ['LAV', 'PUL'], ['FCW', 'MAA'], ['DEV', 'SAV'], ['CAP', 'TAF'],
+  ['GIA', 'LAN'], ['CUL', 'FLE'], ['LAL', 'LEF'], ['FAL', 'MAN'], ['COC', 'NAM'], ['APW', 'UMU'], ['MAR', 'PIP'], ['FIS', 'STE'],
+  ['IMM', 'PDM'], ['MUS', 'PAP'], ['CLO', 'TEU'], ['SIV', 'VAE'], ['KOK', 'PAL'], ['CHU', 'FIA'], ['SOP', 'SUR'], ['FUI', 'TOS'],
+  ['OLE', 'TOG'], ['MAN', 'SAL'], ['COC', 'TUR'], ['ALO', 'FCW'], ['AFU', 'PUL'], ['LAV', 'MAA'], ['MOU', 'SAV'], ['DEV', 'TAF'],
+  ['APW', 'TAT'], ['CUL', 'FIS'], ['FAL', 'LEF'], ['ALO', 'CAP'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

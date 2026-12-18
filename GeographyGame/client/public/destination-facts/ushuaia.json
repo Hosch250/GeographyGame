@@ -1,0 +1,431 @@
+{
+  "deck": "ushuaia",
+  "title": "Ushuaia",
+  "tiles": {
+    "PRI": {
+      "name": "End of the World prison museum",
+      "icon": "⛓️",
+      "blurb": "A former penal colony at the world's southern edge.",
+      "at": [
+        -54.8056,
+        -68.299
+      ]
+    },
+    "MAR": {
+      "name": "Maritime Museum",
+      "icon": "⚓",
+      "blurb": "Ships and polar expeditions.",
+      "at": [
+        -54.805,
+        -68.2985
+      ]
+    },
+    "MFM": {
+      "name": "Museo del Fin del Mundo",
+      "icon": "🏛️",
+      "blurb": "Local history.",
+      "at": [
+        -54.807,
+        -68.305
+      ]
+    },
+    "SAN": {
+      "name": "San Martín street",
+      "icon": "🛍️",
+      "blurb": "Main street.",
+      "at": [
+        -54.806,
+        -68.306
+      ]
+    },
+    "SIG": {
+      "name": "End of the World sign",
+      "icon": "🪧",
+      "blurb": "The famous sign.",
+      "at": [
+        -54.8075,
+        -68.303
+      ]
+    },
+    "PIE": {
+      "name": "Pier and port",
+      "icon": "⚓",
+      "blurb": "Port.",
+      "at": [
+        -54.809,
+        -68.302
+      ]
+    },
+    "CRA": {
+      "name": "King crab dinner",
+      "icon": "🦀",
+      "blurb": "King crab.",
+      "at": [
+        -54.8065,
+        -68.307
+      ]
+    },
+    "LAM": {
+      "name": "Patagonian lamb",
+      "icon": "🍖",
+      "blurb": "Roast lamb.",
+      "at": [
+        -54.8068,
+        -68.308
+      ]
+    },
+    "BEE": {
+      "name": "Beagle craft beer",
+      "icon": "🍺",
+      "blurb": "Craft beer.",
+      "at": [
+        -54.8062,
+        -68.31
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate shop",
+      "icon": "🍫",
+      "blurb": "Chocolate.",
+      "at": [
+        -54.8058,
+        -68.304
+      ]
+    },
+    "MAL": {
+      "name": "Malvinas memorial",
+      "icon": "🕯️",
+      "blurb": "War memorial.",
+      "at": [
+        -54.808,
+        -68.311
+      ]
+    },
+    "USH": {
+      "name": "Ushuaia Airport",
+      "icon": "✈️",
+      "blurb": "Ushuaia's airport.",
+      "at": [
+        -54.8433,
+        -68.2958
+      ]
+    },
+    "MAT": {
+      "name": "Martial Glacier",
+      "icon": "🧊",
+      "blurb": "Glacier above town.",
+      "at": [
+        -54.785,
+        -68.4
+      ]
+    },
+    "VIN": {
+      "name": "Vinciguerra Glacier and Laguna de los Témpanos",
+      "icon": "🧊",
+      "blurb": "Glacier lagoon.",
+      "at": [
+        -54.75,
+        -68.35
+      ]
+    },
+    "OJO": {
+      "name": "Ojo del Albino glacier",
+      "icon": "🧊",
+      "blurb": "Glacier hike.",
+      "at": [
+        -54.73,
+        -68.18
+      ]
+    },
+    "ESM": {
+      "name": "Laguna Esmeralda",
+      "icon": "💚",
+      "blurb": "Emerald lake.",
+      "at": [
+        -54.675,
+        -68.13
+      ]
+    },
+    "CHE": {
+      "name": "Cerro Castor skiing",
+      "icon": "⛷️",
+      "blurb": "Skiing.",
+      "at": [
+        -54.72,
+        -68
+      ]
+    },
+    "DOG": {
+      "name": "Dog sledding",
+      "icon": "🐕",
+      "blurb": "Dog sledding.",
+      "at": [
+        -54.7,
+        -68.1
+      ]
+    },
+    "SNO": {
+      "name": "Snowshoeing",
+      "icon": "❄️",
+      "blurb": "Snowshoeing.",
+      "at": [
+        -54.69,
+        -68.08
+      ]
+    },
+    "CRS": {
+      "name": "Cross-country skiing",
+      "icon": "⛷️",
+      "blurb": "Cross-country.",
+      "at": [
+        -54.71,
+        -68.05
+      ]
+    },
+    "BEA": {
+      "name": "Beagle Channel cruise",
+      "icon": "🛳️",
+      "blurb": "Channel cruise.",
+      "at": [
+        -54.85,
+        -68.2
+      ]
+    },
+    "LES": {
+      "name": "Les Éclaireurs Lighthouse",
+      "icon": "🗼",
+      "blurb": "Lighthouse.",
+      "at": [
+        -54.87,
+        -68.09
+      ]
+    },
+    "SEA": {
+      "name": "Sea lion island",
+      "icon": "🦭",
+      "blurb": "Sea lions.",
+      "at": [
+        -54.86,
+        -68.15
+      ]
+    },
+    "BIR": {
+      "name": "Bird Island cormorants",
+      "icon": "🐦",
+      "blurb": "Cormorants.",
+      "at": [
+        -54.865,
+        -68.13
+      ]
+    },
+    "PEN": {
+      "name": "Martillo Island penguin walk",
+      "icon": "🐧",
+      "blurb": "Penguins.",
+      "at": [
+        -54.91,
+        -67.38
+      ]
+    },
+    "HAR": {
+      "name": "Estancia Harberton",
+      "icon": "🏡",
+      "blurb": "Historic ranch.",
+      "at": [
+        -54.87,
+        -67.33
+      ]
+    },
+    "ACA": {
+      "name": "Acatushún marine museum",
+      "icon": "🐋",
+      "blurb": "Marine museum.",
+      "at": [
+        -54.872,
+        -67.325
+      ]
+    },
+    "KAY": {
+      "name": "Kayak the channel",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        -54.84,
+        -68.25
+      ]
+    },
+    "SAI": {
+      "name": "Sailing the channel",
+      "icon": "⛵",
+      "blurb": "Sailing.",
+      "at": [
+        -54.855,
+        -68.1
+      ]
+    },
+    "TDF": {
+      "name": "Tierra del Fuego National Park",
+      "icon": "🌲",
+      "blurb": "National park.",
+      "at": [
+        -54.83,
+        -68.55
+      ]
+    },
+    "LAP": {
+      "name": "Lapataia Bay",
+      "icon": "🏞️",
+      "blurb": "A bay.",
+      "at": [
+        -54.85,
+        -68.57
+      ]
+    },
+    "ROC": {
+      "name": "Laguna Negra and Lago Roca",
+      "icon": "🏞️",
+      "blurb": "Lakes.",
+      "at": [
+        -54.83,
+        -68.6
+      ]
+    },
+    "END": {
+      "name": "End of Route 3",
+      "icon": "🛣️",
+      "blurb": "Road's end.",
+      "at": [
+        -54.853,
+        -68.573
+      ]
+    },
+    "ZAR": {
+      "name": "Zaratiegui Bay post office",
+      "icon": "📮",
+      "blurb": "Post office.",
+      "at": [
+        -54.855,
+        -68.53
+      ]
+    },
+    "BEV": {
+      "name": "Beaver dams",
+      "icon": "🦫",
+      "blurb": "Beaver dams.",
+      "at": [
+        -54.82,
+        -68.58
+      ]
+    },
+    "CMA": {
+      "name": "Cerro Guanaco",
+      "icon": "⛰️",
+      "blurb": "Mountain hike.",
+      "at": [
+        -54.835,
+        -68.56
+      ]
+    },
+    "SEN": {
+      "name": "Senda Costera coastal path",
+      "icon": "🥾",
+      "blurb": "Coastal path.",
+      "at": [
+        -54.845,
+        -68.5
+      ]
+    },
+    "ESC": {
+      "name": "Lago Escondido",
+      "icon": "🏞️",
+      "blurb": "Lake.",
+      "at": [
+        -54.64,
+        -67.77
+      ]
+    },
+    "FAG": {
+      "name": "Lago Fagnano",
+      "icon": "🏞️",
+      "blurb": "Long lake.",
+      "at": [
+        -54.55,
+        -67.5
+      ]
+    },
+    "TOL": {
+      "name": "Tolhuin bakery",
+      "icon": "🥐",
+      "blurb": "Bakery.",
+      "at": [
+        -54.51,
+        -67.19
+      ]
+    },
+    "RGR": {
+      "name": "Río Grande fly fishing",
+      "icon": "🎣",
+      "blurb": "Fly fishing.",
+      "at": [
+        -53.787,
+        -67.7
+      ]
+    },
+    "CAB": {
+      "name": "Cabo San Pablo shipwreck",
+      "icon": "🚢",
+      "blurb": "Shipwreck.",
+      "at": [
+        -54.28,
+        -66.73
+      ]
+    },
+    "PWI": {
+      "name": "Puerto Williams, Chile",
+      "icon": "🇨🇱",
+      "blurb": "Across the channel.",
+      "at": [
+        -54.9333,
+        -67.6167
+      ]
+    },
+    "HOR": {
+      "name": "Cape Horn flight",
+      "icon": "🛩️",
+      "blurb": "Cape Horn flight.",
+      "at": [
+        -55.98,
+        -67.27
+      ]
+    },
+    "ANT": {
+      "name": "Antarctica cruise departure",
+      "icon": "🧊",
+      "blurb": "Antarctica cruises.",
+      "at": [
+        -54.8095,
+        -68.3
+      ]
+    },
+    "$TRN": {
+      "name": "End of the World Train",
+      "icon": "🚂",
+      "blurb": "Steam train."
+    },
+    "$CAT": {
+      "name": "Catamaran",
+      "icon": "⛴️",
+      "blurb": "Catamaran."
+    },
+    "$CAB": {
+      "name": "Chairlift to Martial Glacier",
+      "icon": "🚡",
+      "blurb": "Chairlift."
+    },
+    "$FLT": {
+      "name": "Flight to El Calafate",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

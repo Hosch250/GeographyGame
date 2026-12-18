@@ -1,0 +1,449 @@
+{
+  "deck": "darwin",
+  "title": "Darwin",
+  "tiles": {
+    "MIN": {
+      "name": "Mindil Beach Sunset Market",
+      "icon": "🌅",
+      "blurb": "Food stalls, buskers and sunsets over the Timor Sea on dry-season evenings.",
+      "at": [
+        -12.445,
+        130.834
+      ]
+    },
+    "CRO": {
+      "name": "Crocosaurus Cove cage of death",
+      "icon": "🐊",
+      "blurb": "Be lowered in a clear tank beside a saltwater crocodile.",
+      "at": [
+        -12.463,
+        130.84
+      ]
+    },
+    "MAG": {
+      "name": "Museum and Art Gallery of the NT",
+      "icon": "🖼️",
+      "blurb": "Aboriginal art and Sweetheart, a stuffed 5-meter crocodile.",
+      "at": [
+        -12.438,
+        130.834
+      ]
+    },
+    "CYC": {
+      "name": "Cyclone Tracy exhibit",
+      "icon": "🌀",
+      "blurb": "The storm that flattened Darwin on Christmas Eve 1974.",
+      "at": [
+        -12.4382,
+        130.8345
+      ]
+    },
+    "WAT": {
+      "name": "Waterfront Precinct lagoon",
+      "icon": "🏊",
+      "blurb": "A safe swimming lagoon and wave pool.",
+      "at": [
+        -12.468,
+        130.845
+      ]
+    },
+    "WWI": {
+      "name": "WWII oil tunnels",
+      "icon": "🪖",
+      "blurb": "Tunnels dug to store fuel during the war.",
+      "at": [
+        -12.467,
+        130.842
+      ]
+    },
+    "MIL": {
+      "name": "Darwin Military Museum",
+      "icon": "🪖",
+      "blurb": "The 1942 bombing of Darwin.",
+      "at": [
+        -12.413,
+        130.815
+      ]
+    },
+    "AVI": {
+      "name": "Aviation Heritage Centre",
+      "icon": "✈️",
+      "blurb": "A B-52 bomber in a hangar.",
+      "at": [
+        -12.404,
+        130.88
+      ]
+    },
+    "DEC": {
+      "name": "Deckchair Cinema",
+      "icon": "🎬",
+      "blurb": "Outdoor movies under the stars.",
+      "at": [
+        -12.464,
+        130.838
+      ]
+    },
+    "PAR": {
+      "name": "Parap Saturday market",
+      "icon": "🧺",
+      "blurb": "Laksa and tropical fruit.",
+      "at": [
+        -12.43,
+        130.842
+      ]
+    },
+    "BAR": {
+      "name": "Barramundi",
+      "icon": "🐟",
+      "blurb": "The Top End's prized fish.",
+      "at": [
+        -12.464,
+        130.845
+      ]
+    },
+    "FIS": {
+      "name": "Aquascene fish feeding",
+      "icon": "🐠",
+      "blurb": "Wild fish fed by hand at high tide.",
+      "at": [
+        -12.448,
+        130.83
+      ]
+    },
+    "SUN": {
+      "name": "Harbour sunset cruise",
+      "icon": "⛵",
+      "blurb": "A cruise on the harbour.",
+      "at": [
+        -12.47,
+        130.85
+      ]
+    },
+    "BOT": {
+      "name": "George Brown Botanic Gardens",
+      "icon": "🌺",
+      "blurb": "Tropical gardens.",
+      "at": [
+        -12.445,
+        130.838
+      ]
+    },
+    "EAS": {
+      "name": "East Point Reserve wallabies",
+      "icon": "🦘",
+      "blurb": "Wallabies at dusk.",
+      "at": [
+        -12.41,
+        130.825
+      ]
+    },
+    "STO": {
+      "name": "Stokes Hill Wharf",
+      "icon": "⚓",
+      "blurb": "A wharf of eateries.",
+      "at": [
+        -12.47,
+        130.846
+      ]
+    },
+    "DRW": {
+      "name": "Darwin Airport",
+      "icon": "✈️",
+      "blurb": "Darwin's airport.",
+      "at": [
+        -12.4147,
+        130.877
+      ]
+    },
+    "BER": {
+      "name": "Berry Springs",
+      "icon": "🏊",
+      "blurb": "Spring-fed swimming holes.",
+      "at": [
+        -12.7,
+        131
+      ]
+    },
+    "TWP": {
+      "name": "Territory Wildlife Park",
+      "icon": "🦅",
+      "blurb": "Birds of prey and native animals.",
+      "at": [
+        -12.71,
+        130.98
+      ]
+    },
+    "JUM": {
+      "name": "Jumping crocodile cruise",
+      "icon": "🐊",
+      "blurb": "Crocodiles leap for meat.",
+      "at": [
+        -12.66,
+        131.35
+      ]
+    },
+    "FOG": {
+      "name": "Fogg Dam",
+      "icon": "🦢",
+      "blurb": "Wetlands of birds.",
+      "at": [
+        -12.57,
+        131.3
+      ]
+    },
+    "CRK": {
+      "name": "Crocodylus Park",
+      "icon": "🐊",
+      "blurb": "A crocodile research park.",
+      "at": [
+        -12.38,
+        130.91
+      ]
+    },
+    "TIW": {
+      "name": "Tiwi Islands",
+      "icon": "🏝️",
+      "blurb": "Islands of Tiwi art and football.",
+      "at": [
+        -11.6,
+        130.8
+      ]
+    },
+    "LIT": {
+      "name": "Litchfield National Park",
+      "icon": "💦",
+      "blurb": "A park of waterfalls.",
+      "at": [
+        -13.2,
+        130.75
+      ]
+    },
+    "WAN": {
+      "name": "Wangi Falls",
+      "icon": "💦",
+      "blurb": "Twin falls into a swimming hole.",
+      "at": [
+        -13.16,
+        130.68
+      ]
+    },
+    "FLO": {
+      "name": "Florence Falls",
+      "icon": "💦",
+      "blurb": "A plunge pool in a monsoon forest.",
+      "at": [
+        -13.1,
+        130.78
+      ]
+    },
+    "BUL": {
+      "name": "Buley Rockhole",
+      "icon": "🏊",
+      "blurb": "Cascading rock pools.",
+      "at": [
+        -13.11,
+        130.79
+      ]
+    },
+    "MTM": {
+      "name": "Magnetic termite mounds",
+      "icon": "🐜",
+      "blurb": "Termite mounds aligned north-south.",
+      "at": [
+        -13.09,
+        130.85
+      ]
+    },
+    "LOS": {
+      "name": "Lost City",
+      "icon": "🪨",
+      "blurb": "Sandstone towers.",
+      "at": [
+        -13.25,
+        130.75
+      ]
+    },
+    "KAK": {
+      "name": "Kakadu",
+      "icon": "🌿",
+      "blurb": "Australia's largest national park.",
+      "at": [
+        -12.67,
+        132.83
+      ]
+    },
+    "UBI": {
+      "name": "Ubirr rock art at sunset",
+      "icon": "🎨",
+      "blurb": "Ancient paintings and a sunset lookout.",
+      "at": [
+        -12.41,
+        132.96
+      ]
+    },
+    "NOU": {
+      "name": "Nourlangie",
+      "icon": "🎨",
+      "blurb": "Rock art of the Lightning Man.",
+      "at": [
+        -12.86,
+        132.82
+      ]
+    },
+    "YEL": {
+      "name": "Yellow Water cruise",
+      "icon": "🛶",
+      "blurb": "A wetland cruise of crocodiles.",
+      "at": [
+        -12.9,
+        132.52
+      ]
+    },
+    "JIM": {
+      "name": "Jim Jim Falls",
+      "icon": "💦",
+      "blurb": "A 200-meter waterfall.",
+      "at": [
+        -13.27,
+        132.83
+      ]
+    },
+    "TWI": {
+      "name": "Twin Falls",
+      "icon": "💦",
+      "blurb": "Twin falls in a gorge.",
+      "at": [
+        -13.32,
+        132.78
+      ]
+    },
+    "GUN": {
+      "name": "Gunlom infinity pool",
+      "icon": "🏊",
+      "blurb": "A pool on a cliff edge.",
+      "at": [
+        -13.44,
+        132.42
+      ]
+    },
+    "MAU": {
+      "name": "Maguk",
+      "icon": "🏊",
+      "blurb": "A plunge pool in a gorge.",
+      "at": [
+        -13.32,
+        132.44
+      ]
+    },
+    "WAR": {
+      "name": "Warradjan cultural centre",
+      "icon": "🐢",
+      "blurb": "Aboriginal culture.",
+      "at": [
+        -12.91,
+        132.53
+      ]
+    },
+    "CAH": {
+      "name": "Cahills Crossing crocodiles",
+      "icon": "🐊",
+      "blurb": "Crocodiles at a causeway.",
+      "at": [
+        -12.43,
+        132.97
+      ]
+    },
+    "KAT": {
+      "name": "Katherine Gorge",
+      "icon": "🏞️",
+      "blurb": "Thirteen gorges.",
+      "at": [
+        -14.32,
+        132.42
+      ]
+    },
+    "NIT": {
+      "name": "Nitmiluk canoe",
+      "icon": "🛶",
+      "blurb": "Canoe the gorge.",
+      "at": [
+        -14.31,
+        132.43
+      ]
+    },
+    "EDI": {
+      "name": "Edith Falls",
+      "icon": "💦",
+      "blurb": "A waterfall pool.",
+      "at": [
+        -14.18,
+        132.11
+      ]
+    },
+    "MAT": {
+      "name": "Mataranka hot springs",
+      "icon": "♨️",
+      "blurb": "Thermal pools in palms.",
+      "at": [
+        -14.93,
+        133.07
+      ]
+    },
+    "ARN": {
+      "name": "Arnhem Land",
+      "icon": "🌿",
+      "blurb": "Aboriginal land.",
+      "at": [
+        -12.5,
+        134.5
+      ]
+    },
+    "COB": {
+      "name": "Cobourg Peninsula",
+      "icon": "🏖️",
+      "blurb": "A remote peninsula.",
+      "at": [
+        -11.3,
+        132.2
+      ]
+    },
+    "BAT": {
+      "name": "Bathurst Island art",
+      "icon": "🎨",
+      "blurb": "Tiwi art centers.",
+      "at": [
+        -11.77,
+        130.62
+      ]
+    },
+    "KIM": {
+      "name": "Kimberley flight",
+      "icon": "🛩️",
+      "blurb": "Fly over the Kimberley.",
+      "at": [
+        -15.77,
+        128.74
+      ]
+    },
+    "$FER": {
+      "name": "Ferry to the Tiwi Islands",
+      "icon": "⛴️",
+      "blurb": "A ferry."
+    },
+    "$GHN": {
+      "name": "The Ghan",
+      "icon": "🚂",
+      "blurb": "The train from Adelaide."
+    },
+    "$CAR": {
+      "name": "4x4 rental",
+      "icon": "🚙",
+      "blurb": "A 4x4 for tracks."
+    },
+    "$FLT": {
+      "name": "Scenic flight",
+      "icon": "🛩️",
+      "blurb": "Sightseeing flights."
+    }
+  }
+}

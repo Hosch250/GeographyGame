@@ -1,0 +1,607 @@
+{
+  "deck": "brazil",
+  "title": "Brazil",
+  "tiles": {
+    "GIG": {
+      "name": "Rio Galeão Airport",
+      "icon": "✈️",
+      "blurb": "Rio de Janeiro's international airport on Governador Island.",
+      "at": [
+        -22.81,
+        -43.2506
+      ]
+    },
+    "CRI": {
+      "name": "Christ the Redeemer",
+      "icon": "✝️",
+      "blurb": "The 30-meter art deco statue with open arms on top of Corcovado.",
+      "at": [
+        -22.9519,
+        -43.2105
+      ]
+    },
+    "SUG": {
+      "name": "Sugarloaf",
+      "icon": "🚡",
+      "blurb": "Two cable cars climb the granite peak at the mouth of Guanabara Bay.",
+      "at": [
+        -22.9492,
+        -43.1546
+      ]
+    },
+    "COP": {
+      "name": "Copacabana",
+      "icon": "🏖️",
+      "blurb": "Rio's four-kilometer beach and its wave-patterned promenade.",
+      "at": [
+        -22.9711,
+        -43.1822
+      ]
+    },
+    "IPA": {
+      "name": "Ipanema",
+      "icon": "🌅",
+      "blurb": "The beach of the famous song, where crowds applaud the sunset.",
+      "at": [
+        -22.9868,
+        -43.204
+      ]
+    },
+    "ESC": {
+      "name": "Selarón Steps",
+      "icon": "🎨",
+      "blurb": "215 steps covered in tiles from around the world by artist Jorge Selarón.",
+      "at": [
+        -22.9154,
+        -43.1791
+      ]
+    },
+    "SAM": {
+      "name": "Lapa samba night",
+      "icon": "💃",
+      "blurb": "Live samba in the bars and street parties beneath Lapa's arches.",
+      "at": [
+        -22.913,
+        -43.18
+      ]
+    },
+    "MAR": {
+      "name": "Maracanã football",
+      "icon": "⚽",
+      "blurb": "The legendary stadium that hosted two World Cup finals.",
+      "at": [
+        -22.9122,
+        -43.2302
+      ]
+    },
+    "CAR": {
+      "name": "Carnival parade",
+      "icon": "🎭",
+      "blurb": "Samba schools parade through the Sambadrome in feathers and floats.",
+      "at": [
+        -22.911,
+        -43.197
+      ]
+    },
+    "TIJ": {
+      "name": "Tijuca Forest",
+      "icon": "🌳",
+      "blurb": "One of the world's largest urban rainforests, replanted in the 1800s.",
+      "at": [
+        -22.95,
+        -43.28
+      ]
+    },
+    "HAN": {
+      "name": "Hang-gliding",
+      "icon": "🪂",
+      "blurb": "Fly from Pedra Bonita and land on São Conrado beach.",
+      "at": [
+        -22.997,
+        -43.285
+      ]
+    },
+    "PTY": {
+      "name": "Paraty",
+      "icon": "🏘️",
+      "blurb": "A colonial gold port of whitewashed houses and cobbles that flood at high tide.",
+      "at": [
+        -23.2178,
+        -44.7131
+      ]
+    },
+    "ILH": {
+      "name": "Ilha Grande",
+      "icon": "🏝️",
+      "blurb": "A car-free island of rainforest trails and beaches.",
+      "at": [
+        -23.14,
+        -44.17
+      ]
+    },
+    "BUZ": {
+      "name": "Búzios",
+      "icon": "⛵",
+      "blurb": "A peninsula of beaches made famous by Brigitte Bardot.",
+      "at": [
+        -22.747,
+        -41.882
+      ]
+    },
+    "PET": {
+      "name": "Petrópolis",
+      "icon": "👑",
+      "blurb": "The emperor's summer city in the mountains.",
+      "at": [
+        -22.505,
+        -43.178
+      ]
+    },
+    "ARR": {
+      "name": "Arraial do Cabo",
+      "icon": "🐠",
+      "blurb": "Beaches of Caribbean-blue water, called the Brazilian Caribbean.",
+      "at": [
+        -22.966,
+        -42.027
+      ]
+    },
+    "GRU": {
+      "name": "São Paulo Airport",
+      "icon": "✈️",
+      "blurb": "São Paulo's main airport, Brazil's busiest.",
+      "at": [
+        -23.4356,
+        -46.4731
+      ]
+    },
+    "PAU": {
+      "name": "Avenida Paulista and MASP",
+      "icon": "🖼️",
+      "blurb": "The avenue of skyscrapers and the art museum raised on red pillars.",
+      "at": [
+        -23.5614,
+        -46.6559
+      ]
+    },
+    "IBI": {
+      "name": "Ibirapuera Park",
+      "icon": "🌳",
+      "blurb": "São Paulo's great park, with buildings by Oscar Niemeyer.",
+      "at": [
+        -23.5874,
+        -46.6576
+      ]
+    },
+    "BEC": {
+      "name": "Beco do Batman",
+      "icon": "🎨",
+      "blurb": "An alley covered wall to wall in graffiti.",
+      "at": [
+        -23.556,
+        -46.687
+      ]
+    },
+    "MUN": {
+      "name": "Mercado Municipal",
+      "icon": "🥪",
+      "blurb": "A market hall with stained glass, known for its giant mortadella sandwich.",
+      "at": [
+        -23.5418,
+        -46.6294
+      ]
+    },
+    "IGU": {
+      "name": "Iguaçu Falls",
+      "icon": "💦",
+      "blurb": "The Brazilian side of the falls, with a panorama of 275 cascades.",
+      "at": [
+        -25.687,
+        -54.437
+      ]
+    },
+    "IGA": {
+      "name": "Iguaçu helicopter",
+      "icon": "🚁",
+      "blurb": "A helicopter flight over the falls.",
+      "at": [
+        -25.64,
+        -54.48
+      ]
+    },
+    "FLN": {
+      "name": "Florianópolis beaches",
+      "icon": "🏄",
+      "blurb": "An island city of 42 beaches.",
+      "at": [
+        -27.5954,
+        -48.548
+      ]
+    },
+    "GRA": {
+      "name": "Gramado",
+      "icon": "🍫",
+      "blurb": "A Bavarian-style mountain town of chocolate and fondue.",
+      "at": [
+        -29.379,
+        -50.874
+      ]
+    },
+    "CUR": {
+      "name": "Curitiba",
+      "icon": "🌳",
+      "blurb": "A green city of parks and an opera house of wire.",
+      "at": [
+        -25.4284,
+        -49.2733
+      ]
+    },
+    "ILB": {
+      "name": "Ilhabela",
+      "icon": "🏝️",
+      "blurb": "A mountainous island of waterfalls and beaches.",
+      "at": [
+        -23.778,
+        -45.358
+      ]
+    },
+    "OUR": {
+      "name": "Ouro Preto",
+      "icon": "⛪",
+      "blurb": "A colonial gold-rush town of baroque churches.",
+      "at": [
+        -20.3856,
+        -43.5035
+      ]
+    },
+    "INH": {
+      "name": "Inhotim",
+      "icon": "🎨",
+      "blurb": "A vast garden museum of contemporary art.",
+      "at": [
+        -20.124,
+        -44.22
+      ]
+    },
+    "TIR": {
+      "name": "Tiradentes",
+      "icon": "🏘️",
+      "blurb": "A small colonial town of cobbled lanes.",
+      "at": [
+        -21.11,
+        -44.178
+      ]
+    },
+    "BSB": {
+      "name": "Brasília",
+      "icon": "🏛️",
+      "blurb": "The modernist capital designed by Niemeyer.",
+      "at": [
+        -15.7998,
+        -47.8645
+      ]
+    },
+    "CHA": {
+      "name": "Chapada dos Veadeiros",
+      "icon": "💦",
+      "blurb": "A plateau of waterfalls and crystal formations.",
+      "at": [
+        -14.13,
+        -47.52
+      ]
+    },
+    "BON": {
+      "name": "Bonito's clear rivers",
+      "icon": "🐠",
+      "blurb": "Snorkel rivers so clear the fish seem to fly.",
+      "at": [
+        -21.126,
+        -56.482
+      ]
+    },
+    "PAN": {
+      "name": "Pantanal jaguar safari",
+      "icon": "🐆",
+      "blurb": "The world's largest wetland, the best place to see jaguars.",
+      "at": [
+        -17.36,
+        -56.78
+      ]
+    },
+    "TRA": {
+      "name": "Transpantaneira",
+      "icon": "🛣️",
+      "blurb": "A dirt road of 120 bridges through the Pantanal.",
+      "at": [
+        -16.6,
+        -56.7
+      ]
+    },
+    "PIR": {
+      "name": "Piranha fishing",
+      "icon": "🐟",
+      "blurb": "Fishing for piranhas with a hook and some meat.",
+      "at": [
+        -16.8,
+        -56.8
+      ]
+    },
+    "SSA": {
+      "name": "Salvador Airport",
+      "icon": "✈️",
+      "blurb": "Salvador's airport.",
+      "at": [
+        -12.9086,
+        -38.3225
+      ]
+    },
+    "PEL": {
+      "name": "Pelourinho",
+      "icon": "⛪",
+      "blurb": "Salvador's colonial center of colorful houses and churches.",
+      "at": [
+        -12.9714,
+        -38.51
+      ]
+    },
+    "CAP": {
+      "name": "Capoeira",
+      "icon": "🤸",
+      "blurb": "A martial art disguised as a dance.",
+      "at": [
+        -12.973,
+        -38.508
+      ]
+    },
+    "ACA": {
+      "name": "Acarajé",
+      "icon": "🥘",
+      "blurb": "Black-eyed pea fritters fried in palm oil.",
+      "at": [
+        -13.01,
+        -38.49
+      ]
+    },
+    "MOR": {
+      "name": "Morro de São Paulo",
+      "icon": "🏝️",
+      "blurb": "A car-free island village of beaches.",
+      "at": [
+        -13.38,
+        -38.913
+      ]
+    },
+    "CDI": {
+      "name": "Chapada Diamantina",
+      "icon": "⛰️",
+      "blurb": "Tablelands, caves and waterfalls.",
+      "at": [
+        -12.56,
+        -41.39
+      ]
+    },
+    "ITA": {
+      "name": "Itacaré",
+      "icon": "🏄",
+      "blurb": "A surf town of jungle beaches.",
+      "at": [
+        -14.277,
+        -38.997
+      ]
+    },
+    "TRC": {
+      "name": "Trancoso",
+      "icon": "🏘️",
+      "blurb": "A chic village around a grassy square.",
+      "at": [
+        -16.59,
+        -39.096
+      ]
+    },
+    "PRA": {
+      "name": "Praia do Forte",
+      "icon": "🐢",
+      "blurb": "A beach town with a sea turtle project.",
+      "at": [
+        -12.577,
+        -38
+      ]
+    },
+    "REC": {
+      "name": "Recife and Olinda",
+      "icon": "⛪",
+      "blurb": "A colonial hilltop town and its modern twin.",
+      "at": [
+        -8.0476,
+        -34.877
+      ]
+    },
+    "POR": {
+      "name": "Porto de Galinhas",
+      "icon": "🐠",
+      "blurb": "Natural reef pools at low tide.",
+      "at": [
+        -8.5,
+        -35
+      ]
+    },
+    "FEN": {
+      "name": "Fernando de Noronha",
+      "icon": "🐬",
+      "blurb": "Islands of spinner dolphins and stunning beaches.",
+      "at": [
+        -3.854,
+        -32.424
+      ]
+    },
+    "JER": {
+      "name": "Jericoacoara",
+      "icon": "🏜️",
+      "blurb": "A remote village of dunes and lagoons.",
+      "at": [
+        -2.796,
+        -40.512
+      ]
+    },
+    "LEN": {
+      "name": "Lençóis Maranhenses",
+      "icon": "💧",
+      "blurb": "White dunes with rainwater lagoons.",
+      "at": [
+        -2.53,
+        -43.1
+      ]
+    },
+    "MAC": {
+      "name": "Maceió",
+      "icon": "🏖️",
+      "blurb": "Turquoise beaches and natural pools.",
+      "at": [
+        -9.6658,
+        -35.735
+      ]
+    },
+    "NAT": {
+      "name": "Natal dunes",
+      "icon": "🏜️",
+      "blurb": "Dune buggy rides over giant dunes.",
+      "at": [
+        -5.7945,
+        -35.211
+      ]
+    },
+    "PIP": {
+      "name": "Pipa",
+      "icon": "🐬",
+      "blurb": "A beach town of cliffs and dolphins.",
+      "at": [
+        -6.228,
+        -35.048
+      ]
+    },
+    "MAO": {
+      "name": "Manaus Airport",
+      "icon": "✈️",
+      "blurb": "Manaus's airport, gateway to the Amazon.",
+      "at": [
+        -3.0386,
+        -60.0497
+      ]
+    },
+    "TEA": {
+      "name": "Teatro Amazonas",
+      "icon": "🎭",
+      "blurb": "A grand opera house from the rubber boom.",
+      "at": [
+        -3.1302,
+        -60.0234
+      ]
+    },
+    "MEE": {
+      "name": "Meeting of the Waters",
+      "icon": "🌊",
+      "blurb": "Where dark and sandy rivers flow side by side without mixing.",
+      "at": [
+        -3.133,
+        -59.9
+      ]
+    },
+    "LOD": {
+      "name": "Amazon jungle lodge",
+      "icon": "🛖",
+      "blurb": "A lodge deep in the rainforest.",
+      "at": [
+        -3,
+        -60.3
+      ]
+    },
+    "DOL": {
+      "name": "Pink river dolphins",
+      "icon": "🐬",
+      "blurb": "Swim with pink river dolphins.",
+      "at": [
+        -2.62,
+        -60.94
+      ]
+    },
+    "ANA": {
+      "name": "Anavilhanas",
+      "icon": "🏝️",
+      "blurb": "One of the world's largest river archipelagos.",
+      "at": [
+        -2.5,
+        -60.8
+      ]
+    },
+    "BEL": {
+      "name": "Belém's Ver-o-Peso market",
+      "icon": "🧺",
+      "blurb": "A riverside market of Amazon fruits and fish.",
+      "at": [
+        -1.452,
+        -48.504
+      ]
+    },
+    "ALT": {
+      "name": "Alter do Chão",
+      "icon": "🏖️",
+      "blurb": "White river beaches in the Amazon.",
+      "at": [
+        -2.5,
+        -54.95
+      ]
+    },
+    "CHU": {
+      "name": "Churrascaria",
+      "icon": "🥩",
+      "blurb": "Waiters carving endless skewers of grilled meat.",
+      "at": [
+        -23.57,
+        -46.67
+      ]
+    },
+    "CAI": {
+      "name": "Caipirinha on the beach",
+      "icon": "🍹",
+      "blurb": "Cachaça, lime and sugar on the beach.",
+      "at": [
+        -22.98,
+        -43.195
+      ]
+    },
+    "FEJ": {
+      "name": "Feijoada",
+      "icon": "🍲",
+      "blurb": "Black bean and pork stew, a Saturday tradition.",
+      "at": [
+        -22.97,
+        -43.19
+      ]
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Flights over the vast country."
+    },
+    "$BUS": {
+      "name": "Overnight bus",
+      "icon": "🚌",
+      "blurb": "Overnight buses."
+    },
+    "$RIV": {
+      "name": "Amazon riverboat",
+      "icon": "🛳️",
+      "blurb": "Hammock boats on the Amazon."
+    },
+    "$FER": {
+      "name": "Ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to the islands."
+    },
+    "$MET": {
+      "name": "Metro",
+      "icon": "🚇",
+      "blurb": "City metros."
+    }
+  }
+}

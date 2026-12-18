@@ -6,8 +6,8 @@ export const meta = {
   className: 'MexicoDeck',
   title: 'Mexico',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -47,13 +47,13 @@ export const areas = {
     ['AGU', 'Agua Azul waterfalls', 1, 2],
   ],
   yucatan: [
-    ['CUN', 'Cancún Airport', 0.5, 2],
+    ['CUN', 'Cancún Airport', 0.5, 3],
     ['CHI', 'Chichén Itzá', 1, 2],
     ['TUL', 'Tulum', 1, 2],
     ['COB', 'Cobá', 0.5, 2],
     ['CEN', 'Cenote swim', 0.5, 2],
     ['VAL', 'Valladolid', 0.5, 2],
-    ['MER', 'Mérida', 1, 2],
+    ['MER', 'Mérida', 1, 3],
     ['UXM', 'Uxmal', 1, 2],
     ['BAC', 'Bacalar lagoon', 1, 2],
     ['HOL', 'Holbox', 1, 2],
@@ -61,7 +61,7 @@ export const areas = {
     ['COZ', 'Cozumel diving', 1, 2],
     ['XCA', 'Xcaret', 1, 2],
     ['PDC', 'Playa del Carmen', 0.5, 2],
-    ['CAM', 'Campeche', 1, 2],
+    ['CAM', 'Campeche', 1, 3],
   ],
   pacificCoast: [
     ['PVR', 'Puerto Vallarta', 1, 2],

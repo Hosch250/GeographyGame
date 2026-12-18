@@ -1,0 +1,562 @@
+{
+  "deck": "vancouver",
+  "title": "Vancouver",
+  "tiles": {
+    "SEA": {
+      "name": "Seawall by bike",
+      "icon": "🚲",
+      "blurb": "A loop around Stanley Park between forest and sea.",
+      "at": [
+        49.3,
+        -123.14
+      ]
+    },
+    "TOT": {
+      "name": "Totem poles at Brockton Point",
+      "icon": "🗿",
+      "blurb": "Carved First Nations poles at Brockton Point.",
+      "at": [
+        49.299,
+        -123.121
+      ]
+    },
+    "AQU": {
+      "name": "Vancouver Aquarium",
+      "icon": "🐬",
+      "blurb": "Aquarium.",
+      "at": [
+        49.3005,
+        -123.1309
+      ]
+    },
+    "PRO": {
+      "name": "Prospect Point",
+      "icon": "🌉",
+      "blurb": "View of Lions Gate.",
+      "at": [
+        49.3135,
+        -123.142
+      ]
+    },
+    "LOS": {
+      "name": "Lost Lagoon",
+      "icon": "🦢",
+      "blurb": "A lagoon.",
+      "at": [
+        49.293,
+        -123.14
+      ]
+    },
+    "ENG": {
+      "name": "English Bay sunset",
+      "icon": "🌅",
+      "blurb": "Sunset beach.",
+      "at": [
+        49.2867,
+        -123.1428
+      ]
+    },
+    "SBE": {
+      "name": "Second and Third Beach",
+      "icon": "🏖️",
+      "blurb": "Park beaches.",
+      "at": [
+        49.296,
+        -123.155
+      ]
+    },
+    "CAN": {
+      "name": "Canada Place",
+      "icon": "⛵",
+      "blurb": "Sail-roofed pier.",
+      "at": [
+        49.2888,
+        -123.1111
+      ]
+    },
+    "FLY": {
+      "name": "FlyOver Canada",
+      "icon": "🎢",
+      "blurb": "Flight ride.",
+      "at": [
+        49.289,
+        -123.112
+      ]
+    },
+    "LOO": {
+      "name": "Vancouver Lookout",
+      "icon": "🏙️",
+      "blurb": "Tower view.",
+      "at": [
+        49.2848,
+        -123.1116
+      ]
+    },
+    "VAG": {
+      "name": "Vancouver Art Gallery",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        49.2829,
+        -123.1205
+      ]
+    },
+    "ROB": {
+      "name": "Robson Street",
+      "icon": "🛍️",
+      "blurb": "Shopping.",
+      "at": [
+        49.285,
+        -123.124
+      ]
+    },
+    "SEP": {
+      "name": "Seaplane terminal",
+      "icon": "🛩️",
+      "blurb": "Seaplanes.",
+      "at": [
+        49.29,
+        -123.117
+      ]
+    },
+    "COA": {
+      "name": "Coal Harbour",
+      "icon": "⛵",
+      "blurb": "Harbour walk.",
+      "at": [
+        49.292,
+        -123.125
+      ]
+    },
+    "CAU": {
+      "name": "Canucks game",
+      "icon": "🏒",
+      "blurb": "Hockey.",
+      "at": [
+        49.2778,
+        -123.1089
+      ]
+    },
+    "BCP": {
+      "name": "BC Place and the Lions game",
+      "icon": "🏈",
+      "blurb": "Football.",
+      "at": [
+        49.2768,
+        -123.1119
+      ]
+    },
+    "GAS": {
+      "name": "Gastown and the steam clock",
+      "icon": "🕰️",
+      "blurb": "Steam clock.",
+      "at": [
+        49.2844,
+        -123.1089
+      ]
+    },
+    "GCO": {
+      "name": "Gastown cocktails",
+      "icon": "🍸",
+      "blurb": "Cocktails.",
+      "at": [
+        49.2835,
+        -123.105
+      ]
+    },
+    "SUN": {
+      "name": "Dr Sun Yat-Sen Classical Chinese Garden",
+      "icon": "🏯",
+      "blurb": "Chinese garden.",
+      "at": [
+        49.2796,
+        -123.1036
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown",
+      "icon": "🏮",
+      "blurb": "Chinatown.",
+      "at": [
+        49.2795,
+        -123.1
+      ]
+    },
+    "DIM": {
+      "name": "Dim sum in Richmond",
+      "icon": "🥟",
+      "blurb": "Dim sum.",
+      "at": [
+        49.17,
+        -123.137
+      ]
+    },
+    "GIM": {
+      "name": "Granville Island Public Market",
+      "icon": "🧺",
+      "blurb": "Public market.",
+      "at": [
+        49.2712,
+        -123.134
+      ]
+    },
+    "GIB": {
+      "name": "Granville Island brewery",
+      "icon": "🍺",
+      "blurb": "Brewery.",
+      "at": [
+        49.2705,
+        -123.1355
+      ]
+    },
+    "GIT": {
+      "name": "Granville Island theatre",
+      "icon": "🎭",
+      "blurb": "Theatre.",
+      "at": [
+        49.27,
+        -123.1345
+      ]
+    },
+    "KIT": {
+      "name": "Kitsilano Beach",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        49.2733,
+        -123.1536
+      ]
+    },
+    "KIP": {
+      "name": "Kits Pool",
+      "icon": "🏊",
+      "blurb": "Saltwater pool.",
+      "at": [
+        49.274,
+        -123.156
+      ]
+    },
+    "MOV": {
+      "name": "Museum of Vancouver",
+      "icon": "🏛️",
+      "blurb": "City museum.",
+      "at": [
+        49.2763,
+        -123.1446
+      ]
+    },
+    "MAI": {
+      "name": "Main Street",
+      "icon": "☕",
+      "blurb": "Indie shops.",
+      "at": [
+        49.25,
+        -123.101
+      ]
+    },
+    "COM": {
+      "name": "Commercial Drive",
+      "icon": "☕",
+      "blurb": "Cafés.",
+      "at": [
+        49.27,
+        -123.069
+      ]
+    },
+    "SCI": {
+      "name": "Science World",
+      "icon": "🔬",
+      "blurb": "Science dome.",
+      "at": [
+        49.2734,
+        -123.1038
+      ]
+    },
+    "OLV": {
+      "name": "Olympic Village",
+      "icon": "🏅",
+      "blurb": "Olympic village.",
+      "at": [
+        49.27,
+        -123.11
+      ]
+    },
+    "MOA": {
+      "name": "Museum of Anthropology",
+      "icon": "🗿",
+      "blurb": "Anthropology.",
+      "at": [
+        49.2694,
+        -123.2595
+      ]
+    },
+    "WRE": {
+      "name": "Wreck Beach",
+      "icon": "🏖️",
+      "blurb": "Wild beach.",
+      "at": [
+        49.262,
+        -123.261
+      ]
+    },
+    "VDP": {
+      "name": "VanDusen Botanical Garden",
+      "icon": "🌳",
+      "blurb": "Gardens.",
+      "at": [
+        49.2385,
+        -123.1295
+      ]
+    },
+    "QEP": {
+      "name": "Queen Elizabeth Park",
+      "icon": "🌺",
+      "blurb": "Hilltop park.",
+      "at": [
+        49.2418,
+        -123.1126
+      ]
+    },
+    "NIT": {
+      "name": "Nitobe Memorial Garden",
+      "icon": "🍵",
+      "blurb": "Japanese garden.",
+      "at": [
+        49.2665,
+        -123.2595
+      ]
+    },
+    "PAC": {
+      "name": "Pacific Spirit Park",
+      "icon": "🌲",
+      "blurb": "Forest.",
+      "at": [
+        49.25,
+        -123.22
+      ]
+    },
+    "CAP": {
+      "name": "Capilano Suspension Bridge",
+      "icon": "🌉",
+      "blurb": "Suspension bridge.",
+      "at": [
+        49.3429,
+        -123.1149
+      ]
+    },
+    "GRS": {
+      "name": "Grouse Mountain",
+      "icon": "🚡",
+      "blurb": "Mountain.",
+      "at": [
+        49.38,
+        -123.082
+      ]
+    },
+    "GRG": {
+      "name": "Grouse Grind",
+      "icon": "🥾",
+      "blurb": "Steep hike.",
+      "at": [
+        49.372,
+        -123.099
+      ]
+    },
+    "LYN": {
+      "name": "Lynn Canyon",
+      "icon": "🌉",
+      "blurb": "Canyon bridge.",
+      "at": [
+        49.3434,
+        -123.0185
+      ]
+    },
+    "DEE": {
+      "name": "Deep Cove kayak",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        49.327,
+        -122.95
+      ]
+    },
+    "QUA": {
+      "name": "Quarry Rock hike",
+      "icon": "🥾",
+      "blurb": "A hike.",
+      "at": [
+        49.333,
+        -122.945
+      ]
+    },
+    "LON": {
+      "name": "Lonsdale Quay",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        49.31,
+        -123.083
+      ]
+    },
+    "CYP": {
+      "name": "Cypress Mountain",
+      "icon": "⛷️",
+      "blurb": "Skiing.",
+      "at": [
+        49.396,
+        -123.204
+      ]
+    },
+    "SAL": {
+      "name": "Salmon and sushi",
+      "icon": "🍣",
+      "blurb": "Sushi.",
+      "at": [
+        49.286,
+        -123.13
+      ]
+    },
+    "RNM": {
+      "name": "Richmond Night Market",
+      "icon": "🏮",
+      "blurb": "Night market.",
+      "at": [
+        49.194,
+        -123.131
+      ]
+    },
+    "JAP": {
+      "name": "JapaDog",
+      "icon": "🌭",
+      "blurb": "Hot dogs.",
+      "at": [
+        49.284,
+        -123.118
+      ]
+    },
+    "WHI": {
+      "name": "Whistler",
+      "icon": "⛷️",
+      "blurb": "Ski resort.",
+      "at": [
+        50.1163,
+        -122.9574
+      ]
+    },
+    "PTP": {
+      "name": "Peak 2 Peak gondola",
+      "icon": "🚡",
+      "blurb": "Gondola.",
+      "at": [
+        50.07,
+        -122.93
+      ]
+    },
+    "SSG": {
+      "name": "Sea to Sky Gondola",
+      "icon": "🚡",
+      "blurb": "Gondola.",
+      "at": [
+        49.676,
+        -123.156
+      ]
+    },
+    "SHA": {
+      "name": "Shannon Falls",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        49.671,
+        -123.158
+      ]
+    },
+    "JOF": {
+      "name": "Joffre Lakes",
+      "icon": "🏞️",
+      "blurb": "Turquoise lakes.",
+      "at": [
+        50.369,
+        -122.499
+      ]
+    },
+    "VIC": {
+      "name": "Victoria",
+      "icon": "🏛️",
+      "blurb": "Island capital.",
+      "at": [
+        48.4284,
+        -123.3656
+      ]
+    },
+    "BUT": {
+      "name": "Butchart Gardens",
+      "icon": "🌸",
+      "blurb": "Gardens.",
+      "at": [
+        48.5635,
+        -123.4697
+      ]
+    },
+    "WHW": {
+      "name": "Whale watching",
+      "icon": "🐋",
+      "blurb": "Orcas.",
+      "at": [
+        48.42,
+        -123.37
+      ]
+    },
+    "BOW": {
+      "name": "Bowen Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        49.38,
+        -123.37
+      ]
+    },
+    "STE": {
+      "name": "Steveston fishing village",
+      "icon": "🎣",
+      "blurb": "Fishing village.",
+      "at": [
+        49.125,
+        -123.183
+      ]
+    },
+    "YVR": {
+      "name": "Vancouver Airport",
+      "icon": "✈️",
+      "blurb": "Vancouver's airport.",
+      "at": [
+        49.1967,
+        -123.1815
+      ]
+    },
+    "$SKY": {
+      "name": "SkyTrain",
+      "icon": "🚇",
+      "blurb": "SkyTrain."
+    },
+    "$SBU": {
+      "name": "SeaBus",
+      "icon": "⛴️",
+      "blurb": "SeaBus."
+    },
+    "$AQB": {
+      "name": "Aquabus",
+      "icon": "🛥️",
+      "blurb": "Aquabus."
+    },
+    "$BCF": {
+      "name": "BC Ferries",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$FLT": {
+      "name": "Floatplane",
+      "icon": "🛩️",
+      "blurb": "Floatplane."
+    }
+  }
+}

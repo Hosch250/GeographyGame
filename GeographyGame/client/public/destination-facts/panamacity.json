@@ -1,0 +1,458 @@
+{
+  "deck": "panamacity",
+  "title": "Panama City",
+  "tiles": {
+    "PLZ": {
+      "name": "Plaza de la Independencia",
+      "icon": "🏛️",
+      "blurb": "Casco Viejo's main square, where independence was declared in 1903.",
+      "at": [
+        8.9525,
+        -79.5345
+      ]
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "A white cathedral with mother-of-pearl towers.",
+      "at": [
+        8.9523,
+        -79.5348
+      ]
+    },
+    "GOL": {
+      "name": "Golden Altar of San José",
+      "icon": "✨",
+      "blurb": "A gilded altar said to have been hidden from pirates.",
+      "at": [
+        8.951,
+        -79.5365
+      ]
+    },
+    "CAN": {
+      "name": "Canal Museum",
+      "icon": "🚢",
+      "blurb": "The canal's story.",
+      "at": [
+        8.9527,
+        -79.5343
+      ]
+    },
+    "FRA": {
+      "name": "Plaza de Francia",
+      "icon": "🇫🇷",
+      "blurb": "A seaside square honoring the French canal effort.",
+      "at": [
+        8.95,
+        -79.533
+      ]
+    },
+    "BOV": {
+      "name": "Las Bóvedas",
+      "icon": "🧱",
+      "blurb": "Vaults in the old sea wall.",
+      "at": [
+        8.9503,
+        -79.5333
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar in Casco Viejo",
+      "icon": "🍸",
+      "blurb": "Drinks facing the skyline.",
+      "at": [
+        8.953,
+        -79.535
+      ]
+    },
+    "HAT": {
+      "name": "Panama hat shop",
+      "icon": "👒",
+      "blurb": "Toquilla straw hats.",
+      "at": [
+        8.952,
+        -79.5355
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate tasting",
+      "icon": "🍫",
+      "blurb": "Panamanian cacao.",
+      "at": [
+        8.9515,
+        -79.535
+      ]
+    },
+    "CAF": {
+      "name": "Geisha coffee",
+      "icon": "☕",
+      "blurb": "The world's priciest coffee.",
+      "at": [
+        8.9518,
+        -79.5358
+      ]
+    },
+    "SAL": {
+      "name": "Salsa night",
+      "icon": "💃",
+      "blurb": "Salsa dancing.",
+      "at": [
+        8.9535,
+        -79.534
+      ]
+    },
+    "CIN": {
+      "name": "Cinta Costera",
+      "icon": "🚶",
+      "blurb": "A bayfront promenade.",
+      "at": [
+        8.97,
+        -79.525
+      ]
+    },
+    "FIS": {
+      "name": "Mercado de Mariscos ceviche",
+      "icon": "🐟",
+      "blurb": "Ceviche stalls.",
+      "at": [
+        8.958,
+        -79.537
+      ]
+    },
+    "SKY": {
+      "name": "Skyline at night",
+      "icon": "🌃",
+      "blurb": "Glittering towers.",
+      "at": [
+        8.98,
+        -79.52
+      ]
+    },
+    "BIO": {
+      "name": "Biomuseo",
+      "icon": "🦋",
+      "blurb": "Gehry's colorful museum.",
+      "at": [
+        8.932,
+        -79.546
+      ]
+    },
+    "CAU": {
+      "name": "Amador Causeway by bike",
+      "icon": "🚲",
+      "blurb": "A causeway of islands.",
+      "at": [
+        8.915,
+        -79.53
+      ]
+    },
+    "PVJ": {
+      "name": "Panamá Viejo ruins",
+      "icon": "🏚️",
+      "blurb": "Ruins of the first city.",
+      "at": [
+        9.007,
+        -79.485
+      ]
+    },
+    "ANC": {
+      "name": "Cerro Ancón",
+      "icon": "🌄",
+      "blurb": "A hill with a flag.",
+      "at": [
+        8.96,
+        -79.55
+      ]
+    },
+    "MET": {
+      "name": "Metropolitan Natural Park",
+      "icon": "🦥",
+      "blurb": "Rainforest in the city.",
+      "at": [
+        8.995,
+        -79.542
+      ]
+    },
+    "BAL": {
+      "name": "Balboa Avenue",
+      "icon": "🌴",
+      "blurb": "A bayside boulevard.",
+      "at": [
+        8.975,
+        -79.52
+      ]
+    },
+    "MAL": {
+      "name": "Albrook Mall",
+      "icon": "🛍️",
+      "blurb": "A huge mall.",
+      "at": [
+        8.975,
+        -79.55
+      ]
+    },
+    "MIR": {
+      "name": "Miraflores Locks",
+      "icon": "🚢",
+      "blurb": "Ships in the locks.",
+      "at": [
+        9.016,
+        -79.592
+      ]
+    },
+    "AGU": {
+      "name": "Agua Clara Locks",
+      "icon": "🚢",
+      "blurb": "The new locks.",
+      "at": [
+        9.29,
+        -79.92
+      ]
+    },
+    "PAR": {
+      "name": "Partial canal transit",
+      "icon": "🛳️",
+      "blurb": "Ride the canal.",
+      "at": [
+        9.1,
+        -79.7
+      ]
+    },
+    "GAT": {
+      "name": "Gatún Lake boat and monkeys",
+      "icon": "🐒",
+      "blurb": "Monkey islands.",
+      "at": [
+        9.15,
+        -79.85
+      ]
+    },
+    "SOB": {
+      "name": "Soberanía National Park",
+      "icon": "🌿",
+      "blurb": "Rainforest park.",
+      "at": [
+        9.13,
+        -79.7
+      ]
+    },
+    "PIP": {
+      "name": "Pipeline Road birding",
+      "icon": "🦜",
+      "blurb": "A birding road.",
+      "at": [
+        9.16,
+        -79.74
+      ]
+    },
+    "GAM": {
+      "name": "Gamboa",
+      "icon": "🌳",
+      "blurb": "A canal town.",
+      "at": [
+        9.118,
+        -79.693
+      ]
+    },
+    "EMB": {
+      "name": "Emberá village",
+      "icon": "🛖",
+      "blurb": "An indigenous village.",
+      "at": [
+        9.25,
+        -79.6
+      ]
+    },
+    "TAB": {
+      "name": "Taboga Island",
+      "icon": "🌺",
+      "blurb": "Flower island.",
+      "at": [
+        8.79,
+        -79.555
+      ]
+    },
+    "CON": {
+      "name": "Contadora",
+      "icon": "🏝️",
+      "blurb": "A resort island.",
+      "at": [
+        8.625,
+        -79.04
+      ]
+    },
+    "PDP": {
+      "name": "Pearl Islands",
+      "icon": "🦪",
+      "blurb": "Pearl Islands.",
+      "at": [
+        8.4,
+        -79
+      ]
+    },
+    "CRL": {
+      "name": "Coronado beaches",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        8.48,
+        -79.9
+      ]
+    },
+    "VAL": {
+      "name": "El Valle de Antón",
+      "icon": "🌋",
+      "blurb": "A crater village.",
+      "at": [
+        8.6,
+        -80.13
+      ]
+    },
+    "SBL": {
+      "name": "San Blas Islands",
+      "icon": "🏝️",
+      "blurb": "Palm islands.",
+      "at": [
+        9.56,
+        -78.95
+      ]
+    },
+    "GUN": {
+      "name": "Guna Yala overnight",
+      "icon": "🛖",
+      "blurb": "Stay with the Guna.",
+      "at": [
+        9.55,
+        -78.8
+      ]
+    },
+    "POB": {
+      "name": "Portobelo forts",
+      "icon": "🏰",
+      "blurb": "Spanish forts.",
+      "at": [
+        9.55,
+        -79.65
+      ]
+    },
+    "SLR": {
+      "name": "San Lorenzo Fort",
+      "icon": "🏰",
+      "blurb": "A clifftop fort.",
+      "at": [
+        9.33,
+        -79.99
+      ]
+    },
+    "ISG": {
+      "name": "Isla Grande",
+      "icon": "🏝️",
+      "blurb": "A Caribbean island.",
+      "at": [
+        9.63,
+        -79.56
+      ]
+    },
+    "COL": {
+      "name": "Colón",
+      "icon": "⚓",
+      "blurb": "The Caribbean port.",
+      "at": [
+        9.359,
+        -79.901
+      ]
+    },
+    "BOC": {
+      "name": "Bocas del Toro",
+      "icon": "🌴",
+      "blurb": "Caribbean islands.",
+      "at": [
+        9.34,
+        -82.24
+      ]
+    },
+    "BOQ": {
+      "name": "Boquete coffee",
+      "icon": "☕",
+      "blurb": "Highland coffee.",
+      "at": [
+        8.78,
+        -82.44
+      ]
+    },
+    "BAR": {
+      "name": "Volcán Barú",
+      "icon": "🌋",
+      "blurb": "A volcano.",
+      "at": [
+        8.808,
+        -82.542
+      ]
+    },
+    "CHI": {
+      "name": "Chiriquí hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        8.65,
+        -82.4
+      ]
+    },
+    "COI": {
+      "name": "Coiba diving",
+      "icon": "🦈",
+      "blurb": "Diving.",
+      "at": [
+        7.45,
+        -81.77
+      ]
+    },
+    "SCA": {
+      "name": "Santa Catalina surf",
+      "icon": "🏄",
+      "blurb": "Surf.",
+      "at": [
+        7.63,
+        -81.26
+      ]
+    },
+    "DAR": {
+      "name": "Darién",
+      "icon": "🌿",
+      "blurb": "Wild jungle.",
+      "at": [
+        8,
+        -77.7
+      ]
+    },
+    "PTY": {
+      "name": "Tocumen Airport",
+      "icon": "✈️",
+      "blurb": "Panama City's airport.",
+      "at": [
+        9.0714,
+        -79.3835
+      ]
+    },
+    "$MET": {
+      "name": "Panama Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$CNR": {
+      "name": "Panama Canal Railway",
+      "icon": "🚂",
+      "blurb": "Canal railway."
+    },
+    "$FER": {
+      "name": "Taboga ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

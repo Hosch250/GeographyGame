@@ -7,7 +7,7 @@ export const meta = {
   title: 'Nice',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -28,7 +28,7 @@ export const areas = {
     ['RAU', 'Rauba Capeu and the I ♥ Nice sign', 0.5, 2],
     ['NEG', 'Hôtel Negresco', 0.5, 2, 'pm'],
     ['MAS', 'Place Masséna', 0.5, 2],
-    ['PRM', 'Promenade du Paillon', 0.5, 2],
+    ['PRM', 'Promenade du Paillon', 0.5, 3],
   ],
   portAndTheEast: [
     ['POR', 'Port Lympia', 0.5, 2],
@@ -59,19 +59,19 @@ export const areas = {
     ['BEA', 'Beaulieu-sur-Mer', 0.5, 2],
     ['EZE', 'Èze village', 0.5, 2],
     ['NIE', 'Nietzsche Path', 0.5, 2, 'am'],
-    ['MOC', 'Monaco and Monte-Carlo', 0.5, 2],
+    ['MOC', 'Monaco and Monte-Carlo', 0.5, 3],
     ['CAS', 'Monte-Carlo Casino', 0.5, 2, 'pm'],
     ['OCE', 'Oceanographic Museum', 0.5, 2],
-    ['MEN', 'Menton', 1, 2],
+    ['MEN', 'Menton', 1, 3],
   ],
   rivieraWest: [
-    ['ANT', 'Antibes and the Picasso Museum', 1, 2],
+    ['ANT', 'Antibes and the Picasso Museum', 1, 3],
     ['JLP', 'Juan-les-Pins', 0.5, 2],
     ['CAN', 'Cannes', 1, 2],
     ['LER', 'Lérins Islands', 1, 2],
-    ['STP', 'Saint-Paul-de-Vence', 0.5, 2],
+    ['STP', 'Saint-Paul-de-Vence', 0.5, 3],
     ['FON', 'Fondation Maeght', 0.5, 2],
-    ['GRA', 'Grasse perfumeries', 1, 2],
+    ['GRA', 'Grasse perfumeries', 1, 3],
     ['EST', 'Esterel red rocks', 1, 2],
     ['STT', 'Saint-Tropez', 1, 2],
   ],

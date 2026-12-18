@@ -1,0 +1,526 @@
+{
+  "deck": "kyoto",
+  "title": "Kyoto",
+  "tiles": {
+    "KIY": {
+      "name": "Kiyomizu-dera",
+      "icon": "🛕",
+      "blurb": "A wooden temple on a stilted stage built without nails, high over the hillside.",
+      "at": [
+        34.9949,
+        135.785
+      ]
+    },
+    "SAN": {
+      "name": "Sannenzaka and Ninenzaka lanes",
+      "icon": "🏘️",
+      "blurb": "Stone-paved slopes of teahouses and pottery shops.",
+      "at": [
+        34.9965,
+        135.781
+      ]
+    },
+    "KOD": {
+      "name": "Kōdai-ji",
+      "icon": "🎋",
+      "blurb": "A Zen temple with a small bamboo grove.",
+      "at": [
+        35.0005,
+        135.781
+      ]
+    },
+    "YAS": {
+      "name": "Yasaka Shrine",
+      "icon": "⛩️",
+      "blurb": "Gion's vermilion shrine, glowing with lanterns.",
+      "at": [
+        35.0037,
+        135.7785
+      ]
+    },
+    "MAR": {
+      "name": "Maruyama Park",
+      "icon": "🌸",
+      "blurb": "Kyoto's favorite cherry-blossom park.",
+      "at": [
+        35.0035,
+        135.781
+      ]
+    },
+    "CHI": {
+      "name": "Chion-in",
+      "icon": "🛕",
+      "blurb": "A huge gate and temple bell.",
+      "at": [
+        35.005,
+        135.783
+      ]
+    },
+    "SHO": {
+      "name": "Shōren-in",
+      "icon": "🌳",
+      "blurb": "A quiet temple with gardens.",
+      "at": [
+        35.0075,
+        135.782
+      ]
+    },
+    "SAJ": {
+      "name": "Sanjūsangen-dō",
+      "icon": "🙏",
+      "blurb": "1,001 golden Kannon statues.",
+      "at": [
+        34.9877,
+        135.7717
+      ]
+    },
+    "KNM": {
+      "name": "Kyoto National Museum",
+      "icon": "🏺",
+      "blurb": "Japanese art.",
+      "at": [
+        34.99,
+        135.773
+      ]
+    },
+    "GIO": {
+      "name": "Gion at dusk, spotting geiko",
+      "icon": "👘",
+      "blurb": "Wooden machiya at dusk.",
+      "at": [
+        35.003,
+        135.775
+      ]
+    },
+    "HAN": {
+      "name": "Hanamikoji Street",
+      "icon": "🏮",
+      "blurb": "The geisha district's main lane.",
+      "at": [
+        35.0025,
+        135.7755
+      ]
+    },
+    "MAI": {
+      "name": "Maiko dinner show",
+      "icon": "🍱",
+      "blurb": "Dinner with an apprentice geisha.",
+      "at": [
+        35.0028,
+        135.7752
+      ]
+    },
+    "SHI": {
+      "name": "Shirakawa canal",
+      "icon": "🌸",
+      "blurb": "A willow-lined canal.",
+      "at": [
+        35.0055,
+        135.7745
+      ]
+    },
+    "KEN": {
+      "name": "Kennin-ji",
+      "icon": "🐉",
+      "blurb": "Kyoto's oldest Zen temple.",
+      "at": [
+        35.0005,
+        135.7735
+      ]
+    },
+    "TEA": {
+      "name": "Tea ceremony",
+      "icon": "🍵",
+      "blurb": "Matcha ritual.",
+      "at": [
+        35.002,
+        135.776
+      ]
+    },
+    "GIN": {
+      "name": "Ginkaku-ji, the Silver Pavilion",
+      "icon": "🏯",
+      "blurb": "A Zen temple with a sand garden.",
+      "at": [
+        35.027,
+        135.7982
+      ]
+    },
+    "PHI": {
+      "name": "Philosopher's Path",
+      "icon": "🚶",
+      "blurb": "A canal-side path.",
+      "at": [
+        35.021,
+        135.7945
+      ]
+    },
+    "NAN": {
+      "name": "Nanzen-ji and the aqueduct",
+      "icon": "🧱",
+      "blurb": "A brick aqueduct in a temple.",
+      "at": [
+        35.011,
+        135.794
+      ]
+    },
+    "EIK": {
+      "name": "Eikan-dō",
+      "icon": "🍁",
+      "blurb": "A temple famed for autumn leaves.",
+      "at": [
+        35.015,
+        135.795
+      ]
+    },
+    "HEI": {
+      "name": "Heian Shrine",
+      "icon": "⛩️",
+      "blurb": "A giant torii.",
+      "at": [
+        35.016,
+        135.7825
+      ]
+    },
+    "NIS": {
+      "name": "Nishiki Market",
+      "icon": "🍢",
+      "blurb": "Kyoto's Kitchen.",
+      "at": [
+        35.005,
+        135.765
+      ]
+    },
+    "PON": {
+      "name": "Pontochō dinner",
+      "icon": "🏮",
+      "blurb": "A narrow lane by the river.",
+      "at": [
+        35.006,
+        135.771
+      ]
+    },
+    "NIJ": {
+      "name": "Nijō Castle",
+      "icon": "🏯",
+      "blurb": "A castle of nightingale floors.",
+      "at": [
+        35.0142,
+        135.7481
+      ]
+    },
+    "IMP": {
+      "name": "Kyoto Imperial Palace",
+      "icon": "🏯",
+      "blurb": "The emperors' palace.",
+      "at": [
+        35.0254,
+        135.7621
+      ]
+    },
+    "MAN": {
+      "name": "Kyoto International Manga Museum",
+      "icon": "📚",
+      "blurb": "Manga.",
+      "at": [
+        35.011,
+        135.759
+      ]
+    },
+    "TER": {
+      "name": "Teramachi arcade",
+      "icon": "🛍️",
+      "blurb": "A covered shopping street.",
+      "at": [
+        35.006,
+        135.767
+      ]
+    },
+    "KAM": {
+      "name": "Kamogawa riverbank",
+      "icon": "🌊",
+      "blurb": "Riverbank strolling.",
+      "at": [
+        35.008,
+        135.772
+      ]
+    },
+    "FUS": {
+      "name": "Fushimi Inari's torii gates",
+      "icon": "⛩️",
+      "blurb": "Thousands of orange gates.",
+      "at": [
+        34.9671,
+        135.7727
+      ]
+    },
+    "TOJ": {
+      "name": "Tō-ji pagoda",
+      "icon": "🛕",
+      "blurb": "Japan's tallest wooden pagoda.",
+      "at": [
+        34.9806,
+        135.7478
+      ]
+    },
+    "HIG": {
+      "name": "Higashi Hongan-ji",
+      "icon": "🛕",
+      "blurb": "A huge wooden hall.",
+      "at": [
+        34.991,
+        135.759
+      ]
+    },
+    "TOW": {
+      "name": "Kyoto Tower",
+      "icon": "🗼",
+      "blurb": "A city tower.",
+      "at": [
+        34.9875,
+        135.7593
+      ]
+    },
+    "TOF": {
+      "name": "Tōfuku-ji",
+      "icon": "🍁",
+      "blurb": "A temple of maples.",
+      "at": [
+        34.976,
+        135.774
+      ]
+    },
+    "SAK": {
+      "name": "Fushimi sake breweries",
+      "icon": "🍶",
+      "blurb": "Sake breweries.",
+      "at": [
+        34.932,
+        135.761
+      ]
+    },
+    "KIN": {
+      "name": "Kinkaku-ji, the Golden Pavilion",
+      "icon": "🏯",
+      "blurb": "A gold-leaf pavilion on a pond.",
+      "at": [
+        35.0394,
+        135.7292
+      ]
+    },
+    "RYO": {
+      "name": "Ryōan-ji rock garden",
+      "icon": "🪨",
+      "blurb": "Fifteen stones in gravel.",
+      "at": [
+        35.0345,
+        135.7183
+      ]
+    },
+    "NIN": {
+      "name": "Ninna-ji",
+      "icon": "🌸",
+      "blurb": "A temple of late cherry trees.",
+      "at": [
+        35.031,
+        135.714
+      ]
+    },
+    "DAI": {
+      "name": "Daitoku-ji Zen temples",
+      "icon": "🛕",
+      "blurb": "Zen sub-temples.",
+      "at": [
+        35.044,
+        135.746
+      ]
+    },
+    "KIT": {
+      "name": "Kitano Tenmangū",
+      "icon": "⛩️",
+      "blurb": "A shrine of plum trees.",
+      "at": [
+        35.031,
+        135.735
+      ]
+    },
+    "BAM": {
+      "name": "Arashiyama Bamboo Grove",
+      "icon": "🎋",
+      "blurb": "Towering bamboo.",
+      "at": [
+        35.017,
+        135.6713
+      ]
+    },
+    "TEN": {
+      "name": "Tenryū-ji",
+      "icon": "🛕",
+      "blurb": "A Zen garden.",
+      "at": [
+        35.0158,
+        135.6737
+      ]
+    },
+    "MON": {
+      "name": "Iwatayama Monkey Park",
+      "icon": "🐒",
+      "blurb": "Monkeys on a hill.",
+      "at": [
+        35.01,
+        135.677
+      ]
+    },
+    "TOG": {
+      "name": "Togetsukyō Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge over a river.",
+      "at": [
+        35.0129,
+        135.6778
+      ]
+    },
+    "OKO": {
+      "name": "Ōkōchi Sansō villa",
+      "icon": "🏡",
+      "blurb": "An actor's villa garden.",
+      "at": [
+        35.018,
+        135.669
+      ]
+    },
+    "HOZ": {
+      "name": "Hozugawa river boat",
+      "icon": "🚣",
+      "blurb": "A river boat.",
+      "at": [
+        35.02,
+        135.65
+      ]
+    },
+    "KUR": {
+      "name": "Kurama to Kibune hike",
+      "icon": "🥾",
+      "blurb": "A mountain hike.",
+      "at": [
+        35.115,
+        135.773
+      ]
+    },
+    "OHA": {
+      "name": "Ōhara and Sanzen-in",
+      "icon": "🛕",
+      "blurb": "A rural temple.",
+      "at": [
+        35.12,
+        135.834
+      ]
+    },
+    "HIE": {
+      "name": "Mount Hiei and Enryaku-ji",
+      "icon": "⛰️",
+      "blurb": "A monastery on a mountain.",
+      "at": [
+        35.07,
+        135.841
+      ]
+    },
+    "KOK": {
+      "name": "Kokedera, the Moss Temple",
+      "icon": "🌿",
+      "blurb": "A moss garden.",
+      "at": [
+        34.992,
+        135.674
+      ]
+    },
+    "NAR": {
+      "name": "Nara's deer and Tōdai-ji",
+      "icon": "🦌",
+      "blurb": "Deer and a giant Buddha.",
+      "at": [
+        34.6851,
+        135.843
+      ]
+    },
+    "UJI": {
+      "name": "Uji, green tea and Byōdō-in",
+      "icon": "🍵",
+      "blurb": "Tea town.",
+      "at": [
+        34.889,
+        135.8077
+      ]
+    },
+    "OSA": {
+      "name": "Osaka's Dōtonbori",
+      "icon": "🦀",
+      "blurb": "Neon canal.",
+      "at": [
+        34.6687,
+        135.5013
+      ]
+    },
+    "HIM": {
+      "name": "Himeji Castle",
+      "icon": "🏯",
+      "blurb": "A white castle.",
+      "at": [
+        34.8394,
+        134.6939
+      ]
+    },
+    "AMA": {
+      "name": "Amanohashidate",
+      "icon": "🌉",
+      "blurb": "A pine sandbar.",
+      "at": [
+        35.57,
+        135.19
+      ]
+    },
+    "MIH": {
+      "name": "Miho Museum",
+      "icon": "🖼️",
+      "blurb": "A mountain museum.",
+      "at": [
+        34.93,
+        136.01
+      ]
+    },
+    "KIX": {
+      "name": "Kansai Airport",
+      "icon": "✈️",
+      "blurb": "Kansai's airport.",
+      "at": [
+        34.4347,
+        135.244
+      ]
+    },
+    "$BUS": {
+      "name": "City bus",
+      "icon": "🚌",
+      "blurb": "City buses."
+    },
+    "$SUB": {
+      "name": "Subway",
+      "icon": "🚇",
+      "blurb": "Subway."
+    },
+    "$SAG": {
+      "name": "Sagano Romantic Train",
+      "icon": "🚂",
+      "blurb": "Scenic train."
+    },
+    "$SHI": {
+      "name": "Shinkansen from Kyoto Station",
+      "icon": "🚄",
+      "blurb": "Bullet trains."
+    },
+    "$EIZ": {
+      "name": "Eizan railway",
+      "icon": "🚃",
+      "blurb": "Mountain railway."
+    }
+  }
+}

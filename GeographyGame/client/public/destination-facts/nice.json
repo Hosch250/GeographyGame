@@ -1,0 +1,490 @@
+{
+  "deck": "nice",
+  "title": "Nice",
+  "tiles": {
+    "VIE": {
+      "name": "Vieux Nice lanes",
+      "icon": "🏘️",
+      "blurb": "Narrow ochre lanes of the old town below Castle Hill.",
+      "at": [
+        43.697,
+        7.276
+      ]
+    },
+    "SAL": {
+      "name": "Cours Saleya flower market",
+      "icon": "💐",
+      "blurb": "A flower and produce market.",
+      "at": [
+        43.6955,
+        7.2755
+      ]
+    },
+    "SOC": {
+      "name": "Socca and pissaladière",
+      "icon": "🥞",
+      "blurb": "Chickpea pancakes and onion tart.",
+      "at": [
+        43.6965,
+        7.2765
+      ]
+    },
+    "CAT": {
+      "name": "Sainte-Réparate Cathedral",
+      "icon": "⛪",
+      "blurb": "A baroque cathedral with a tiled dome.",
+      "at": [
+        43.6973,
+        7.2755
+      ]
+    },
+    "LAS": {
+      "name": "Palais Lascaris",
+      "icon": "🏛️",
+      "blurb": "A baroque palace.",
+      "at": [
+        43.698,
+        7.277
+      ]
+    },
+    "ROS": {
+      "name": "Place Rossetti gelato",
+      "icon": "🍦",
+      "blurb": "Ice cream in many flavors.",
+      "at": [
+        43.6975,
+        7.2757
+      ]
+    },
+    "OPE": {
+      "name": "Opéra de Nice",
+      "icon": "🎭",
+      "blurb": "Opera house.",
+      "at": [
+        43.695,
+        7.273
+      ]
+    },
+    "PRO": {
+      "name": "Promenade des Anglais",
+      "icon": "🌴",
+      "blurb": "A seafront boulevard.",
+      "at": [
+        43.695,
+        7.265
+      ]
+    },
+    "PLA": {
+      "name": "Pebble beach and a beach club",
+      "icon": "🏖️",
+      "blurb": "Pebble beaches.",
+      "at": [
+        43.6945,
+        7.268
+      ]
+    },
+    "CHA": {
+      "name": "Castle Hill viewpoint",
+      "icon": "🌄",
+      "blurb": "A hilltop park view.",
+      "at": [
+        43.695,
+        7.28
+      ]
+    },
+    "CHW": {
+      "name": "Castle Hill waterfall",
+      "icon": "💦",
+      "blurb": "An artificial waterfall.",
+      "at": [
+        43.6955,
+        7.2805
+      ]
+    },
+    "RAU": {
+      "name": "Rauba Capeu and the I ♥ Nice sign",
+      "icon": "❤️",
+      "blurb": "A selfie spot.",
+      "at": [
+        43.6935,
+        7.281
+      ]
+    },
+    "NEG": {
+      "name": "Hôtel Negresco",
+      "icon": "🏨",
+      "blurb": "A pink-domed hotel.",
+      "at": [
+        43.6945,
+        7.258
+      ]
+    },
+    "MAS": {
+      "name": "Place Masséna",
+      "icon": "🏛️",
+      "blurb": "A checkerboard square.",
+      "at": [
+        43.6975,
+        7.27
+      ]
+    },
+    "PRM": {
+      "name": "Promenade du Paillon",
+      "icon": "⛲",
+      "blurb": "Fountain promenade.",
+      "at": [
+        43.699,
+        7.273
+      ]
+    },
+    "POR": {
+      "name": "Port Lympia",
+      "icon": "⛵",
+      "blurb": "The port.",
+      "at": [
+        43.696,
+        7.286
+      ]
+    },
+    "COC": {
+      "name": "Coco Beach",
+      "icon": "🏖️",
+      "blurb": "A rocky beach.",
+      "at": [
+        43.692,
+        7.292
+      ]
+    },
+    "MBO": {
+      "name": "Mont Boron",
+      "icon": "🌲",
+      "blurb": "A forested hill.",
+      "at": [
+        43.698,
+        7.3
+      ]
+    },
+    "MAT": {
+      "name": "Musée Matisse",
+      "icon": "🖼️",
+      "blurb": "Matisse in a red villa.",
+      "at": [
+        43.7195,
+        7.276
+      ]
+    },
+    "CHG": {
+      "name": "Musée Chagall",
+      "icon": "🖼️",
+      "blurb": "Chagall's biblical paintings.",
+      "at": [
+        43.709,
+        7.269
+      ]
+    },
+    "ARE": {
+      "name": "Roman arena of Cimiez",
+      "icon": "🏛️",
+      "blurb": "Roman ruins.",
+      "at": [
+        43.7195,
+        7.2755
+      ]
+    },
+    "MON": {
+      "name": "Cimiez Monastery gardens",
+      "icon": "🌹",
+      "blurb": "Monastery gardens.",
+      "at": [
+        43.72,
+        7.278
+      ]
+    },
+    "MAM": {
+      "name": "MAMAC rooftop",
+      "icon": "🖼️",
+      "blurb": "Modern art and a roof terrace.",
+      "at": [
+        43.701,
+        7.278
+      ]
+    },
+    "RUS": {
+      "name": "Russian Orthodox Cathedral",
+      "icon": "⛪",
+      "blurb": "Onion-domed cathedral.",
+      "at": [
+        43.704,
+        7.253
+      ]
+    },
+    "VMA": {
+      "name": "Villa Masséna",
+      "icon": "🏛️",
+      "blurb": "A Belle Époque villa.",
+      "at": [
+        43.695,
+        7.26
+      ]
+    },
+    "PHO": {
+      "name": "Parc Phoenix",
+      "icon": "🦜",
+      "blurb": "A botanical park.",
+      "at": [
+        43.665,
+        7.215
+      ]
+    },
+    "NIC": {
+      "name": "Salade niçoise lunch",
+      "icon": "🥗",
+      "blurb": "Tuna, eggs and olives.",
+      "at": [
+        43.696,
+        7.275
+      ]
+    },
+    "WIN": {
+      "name": "Bellet wine tasting",
+      "icon": "🍷",
+      "blurb": "Local wine.",
+      "at": [
+        43.73,
+        7.21
+      ]
+    },
+    "MKT": {
+      "name": "Libération market",
+      "icon": "🧺",
+      "blurb": "A local market.",
+      "at": [
+        43.71,
+        7.262
+      ]
+    },
+    "VIL": {
+      "name": "Villefranche-sur-Mer",
+      "icon": "⛵",
+      "blurb": "A bay village.",
+      "at": [
+        43.704,
+        7.311
+      ]
+    },
+    "CFE": {
+      "name": "Cap Ferrat coastal path",
+      "icon": "🥾",
+      "blurb": "A coastal path.",
+      "at": [
+        43.683,
+        7.33
+      ]
+    },
+    "ROT": {
+      "name": "Villa Ephrussi de Rothschild",
+      "icon": "🌸",
+      "blurb": "A pink villa and gardens.",
+      "at": [
+        43.695,
+        7.329
+      ]
+    },
+    "BEA": {
+      "name": "Beaulieu-sur-Mer",
+      "icon": "🏖️",
+      "blurb": "A resort.",
+      "at": [
+        43.707,
+        7.333
+      ]
+    },
+    "EZE": {
+      "name": "Èze village",
+      "icon": "🏘️",
+      "blurb": "A perched village.",
+      "at": [
+        43.728,
+        7.361
+      ]
+    },
+    "NIE": {
+      "name": "Nietzsche Path",
+      "icon": "🥾",
+      "blurb": "A philosopher's path.",
+      "at": [
+        43.723,
+        7.36
+      ]
+    },
+    "MOC": {
+      "name": "Monaco and Monte-Carlo",
+      "icon": "🏎️",
+      "blurb": "A tiny principality.",
+      "at": [
+        43.7384,
+        7.4246
+      ]
+    },
+    "CAS": {
+      "name": "Monte-Carlo Casino",
+      "icon": "🎰",
+      "blurb": "The famous casino.",
+      "at": [
+        43.7395,
+        7.428
+      ]
+    },
+    "OCE": {
+      "name": "Oceanographic Museum",
+      "icon": "🐟",
+      "blurb": "Cousteau's museum.",
+      "at": [
+        43.7307,
+        7.4253
+      ]
+    },
+    "MEN": {
+      "name": "Menton",
+      "icon": "🍋",
+      "blurb": "A lemon town.",
+      "at": [
+        43.7747,
+        7.4975
+      ]
+    },
+    "ANT": {
+      "name": "Antibes and the Picasso Museum",
+      "icon": "🖼️",
+      "blurb": "Picasso in a castle.",
+      "at": [
+        43.5808,
+        7.128
+      ]
+    },
+    "JLP": {
+      "name": "Juan-les-Pins",
+      "icon": "🎷",
+      "blurb": "A jazz resort.",
+      "at": [
+        43.57,
+        7.11
+      ]
+    },
+    "CAN": {
+      "name": "Cannes",
+      "icon": "🎬",
+      "blurb": "The film festival.",
+      "at": [
+        43.5513,
+        7.0128
+      ]
+    },
+    "LER": {
+      "name": "Lérins Islands",
+      "icon": "🏝️",
+      "blurb": "Monk islands.",
+      "at": [
+        43.515,
+        7.045
+      ]
+    },
+    "STP": {
+      "name": "Saint-Paul-de-Vence",
+      "icon": "🏘️",
+      "blurb": "An artists' village.",
+      "at": [
+        43.697,
+        7.122
+      ]
+    },
+    "FON": {
+      "name": "Fondation Maeght",
+      "icon": "🗿",
+      "blurb": "Modern art.",
+      "at": [
+        43.701,
+        7.117
+      ]
+    },
+    "GRA": {
+      "name": "Grasse perfumeries",
+      "icon": "🌸",
+      "blurb": "Perfume capital.",
+      "at": [
+        43.658,
+        6.923
+      ]
+    },
+    "EST": {
+      "name": "Esterel red rocks",
+      "icon": "🪨",
+      "blurb": "Red cliffs.",
+      "at": [
+        43.45,
+        6.9
+      ]
+    },
+    "STT": {
+      "name": "Saint-Tropez",
+      "icon": "⛵",
+      "blurb": "A glamorous port.",
+      "at": [
+        43.2727,
+        6.6406
+      ]
+    },
+    "GRD": {
+      "name": "Gorges du Verdon",
+      "icon": "🏞️",
+      "blurb": "A turquoise canyon.",
+      "at": [
+        43.75,
+        6.35
+      ]
+    },
+    "MER": {
+      "name": "Vallée des Merveilles",
+      "icon": "🗿",
+      "blurb": "Rock engravings.",
+      "at": [
+        44.05,
+        7.43
+      ]
+    },
+    "NCE": {
+      "name": "Nice Côte d'Azur Airport",
+      "icon": "✈️",
+      "blurb": "Nice's airport.",
+      "at": [
+        43.6584,
+        7.2159
+      ]
+    },
+    "$TRM": {
+      "name": "Nice tramway",
+      "icon": "🚋",
+      "blurb": "Tram."
+    },
+    "$TER": {
+      "name": "TER coast train",
+      "icon": "🚆",
+      "blurb": "Coast train."
+    },
+    "$BUS": {
+      "name": "Bus to Èze",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$HEL": {
+      "name": "Helicopter to Monaco",
+      "icon": "🚁",
+      "blurb": "Helicopter."
+    },
+    "$BOA": {
+      "name": "Boat to Saint-Tropez",
+      "icon": "🛥️",
+      "blurb": "Boats."
+    }
+  }
+}

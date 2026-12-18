@@ -1,0 +1,467 @@
+{
+  "deck": "ulaanbaatar",
+  "title": "Ulaanbaatar",
+  "tiles": {
+    "SUK": {
+      "name": "Sükhbaatar Square",
+      "icon": "🏛️",
+      "blurb": "The central square, watched over by a seated Chinggis Khaan.",
+      "at": [
+        47.9188,
+        106.9176
+      ]
+    },
+    "GAN": {
+      "name": "Gandan Monastery",
+      "icon": "🏯",
+      "blurb": "Mongolia's main monastery and its towering Buddha.",
+      "at": [
+        47.921,
+        106.895
+      ]
+    },
+    "CHO": {
+      "name": "Choijin Lama Temple Museum",
+      "icon": "🏯",
+      "blurb": "A temple museum.",
+      "at": [
+        47.915,
+        106.92
+      ]
+    },
+    "BOG": {
+      "name": "Bogd Khan Winter Palace",
+      "icon": "🏯",
+      "blurb": "The last king's palace.",
+      "at": [
+        47.896,
+        106.907
+      ]
+    },
+    "NMM": {
+      "name": "National Museum of Mongolia",
+      "icon": "🏛️",
+      "blurb": "National museum.",
+      "at": [
+        47.921,
+        106.915
+      ]
+    },
+    "DIN": {
+      "name": "Central Museum of Mongolian Dinosaurs",
+      "icon": "🦖",
+      "blurb": "Dinosaurs.",
+      "at": [
+        47.92,
+        106.922
+      ]
+    },
+    "ZAN": {
+      "name": "Zanabazar Fine Arts Museum",
+      "icon": "🖼️",
+      "blurb": "Fine arts.",
+      "at": [
+        47.918,
+        106.91
+      ]
+    },
+    "ZAI": {
+      "name": "Zaisan Memorial",
+      "icon": "🗿",
+      "blurb": "Hilltop memorial.",
+      "at": [
+        47.885,
+        106.918
+      ]
+    },
+    "STB": {
+      "name": "State Department Store",
+      "icon": "🛍️",
+      "blurb": "Department store.",
+      "at": [
+        47.915,
+        106.908
+      ]
+    },
+    "NAR": {
+      "name": "Naran Tuul black market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        47.905,
+        106.945
+      ]
+    },
+    "TUM": {
+      "name": "Tumen Ekh folk show and throat singing",
+      "icon": "🎶",
+      "blurb": "Throat singing.",
+      "at": [
+        47.914,
+        106.918
+      ]
+    },
+    "KHO": {
+      "name": "Khuushuur",
+      "icon": "🥟",
+      "blurb": "Fried pastries.",
+      "at": [
+        47.917,
+        106.912
+      ]
+    },
+    "BUU": {
+      "name": "Buuz dumplings",
+      "icon": "🥟",
+      "blurb": "Dumplings.",
+      "at": [
+        47.9175,
+        106.913
+      ]
+    },
+    "AIR": {
+      "name": "Airag fermented mare's milk",
+      "icon": "🥛",
+      "blurb": "Mare's milk.",
+      "at": [
+        47.919,
+        106.905
+      ]
+    },
+    "HOT": {
+      "name": "Hot pot",
+      "icon": "🍲",
+      "blurb": "Hot pot.",
+      "at": [
+        47.916,
+        106.915
+      ]
+    },
+    "NAA": {
+      "name": "Naadam opening ceremony",
+      "icon": "🎉",
+      "blurb": "Festival opening.",
+      "at": [
+        47.899,
+        106.92
+      ]
+    },
+    "WRE": {
+      "name": "Naadam wrestling",
+      "icon": "🤼",
+      "blurb": "Wrestling.",
+      "at": [
+        47.8995,
+        106.921
+      ]
+    },
+    "ARC": {
+      "name": "Naadam archery",
+      "icon": "🏹",
+      "blurb": "Archery.",
+      "at": [
+        47.898,
+        106.919
+      ]
+    },
+    "HRA": {
+      "name": "Naadam horse race",
+      "icon": "🐎",
+      "blurb": "Horse race.",
+      "at": [
+        47.75,
+        106.6
+      ]
+    },
+    "CHG": {
+      "name": "Chinggis Khaan Equestrian Statue",
+      "icon": "🗽",
+      "blurb": "Giant statue.",
+      "at": [
+        47.808,
+        107.53
+      ]
+    },
+    "TER": {
+      "name": "Terelj National Park",
+      "icon": "🏞️",
+      "blurb": "National park.",
+      "at": [
+        47.99,
+        107.46
+      ]
+    },
+    "TUR": {
+      "name": "Turtle Rock",
+      "icon": "🐢",
+      "blurb": "Turtle Rock.",
+      "at": [
+        47.907,
+        107.421
+      ]
+    },
+    "ARY": {
+      "name": "Aryapala meditation temple",
+      "icon": "🏯",
+      "blurb": "Cliff temple.",
+      "at": [
+        47.93,
+        107.44
+      ]
+    },
+    "GER": {
+      "name": "Nomad family ger stay",
+      "icon": "🛖",
+      "blurb": "Ger stay.",
+      "at": [
+        47.97,
+        107.48
+      ]
+    },
+    "HOR": {
+      "name": "Horse riding on the steppe",
+      "icon": "🐎",
+      "blurb": "Horse ride.",
+      "at": [
+        47.95,
+        107.5
+      ]
+    },
+    "EAG": {
+      "name": "Eagle hunter demonstration",
+      "icon": "🦅",
+      "blurb": "Eagle hunters.",
+      "at": [
+        47.94,
+        107.43
+      ]
+    },
+    "ARH": {
+      "name": "Archery lesson",
+      "icon": "🏹",
+      "blurb": "Archery lesson.",
+      "at": [
+        47.96,
+        107.47
+      ]
+    },
+    "HUS": {
+      "name": "Hustai wild Przewalski's horses",
+      "icon": "🐴",
+      "blurb": "Wild horses.",
+      "at": [
+        47.75,
+        105.88
+      ]
+    },
+    "BKM": {
+      "name": "Bogd Khan Mountain hike",
+      "icon": "⛰️",
+      "blurb": "Mountain hike.",
+      "at": [
+        47.81,
+        106.98
+      ]
+    },
+    "MAN": {
+      "name": "Manzushir Monastery",
+      "icon": "🏯",
+      "blurb": "Ruined monastery.",
+      "at": [
+        47.76,
+        106.99
+      ]
+    },
+    "GAB": {
+      "name": "Gun-Galuut reserve",
+      "icon": "🦢",
+      "blurb": "Reserve.",
+      "at": [
+        47.68,
+        109.5
+      ]
+    },
+    "ELS": {
+      "name": "Elsen Tasarkhai sand dunes",
+      "icon": "🏜️",
+      "blurb": "Sand dunes.",
+      "at": [
+        47.37,
+        103.68
+      ]
+    },
+    "KHA": {
+      "name": "Kharkhorin and Erdene Zuu Monastery",
+      "icon": "🏯",
+      "blurb": "Ancient capital.",
+      "at": [
+        47.2,
+        102.84
+      ]
+    },
+    "ORK": {
+      "name": "Orkhon Valley",
+      "icon": "🏞️",
+      "blurb": "River valley.",
+      "at": [
+        47,
+        102.5
+      ]
+    },
+    "ORW": {
+      "name": "Orkhon waterfall",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        46.79,
+        101.96
+      ]
+    },
+    "TSE": {
+      "name": "Tsenkher hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        47.32,
+        101.65
+      ]
+    },
+    "TUV": {
+      "name": "Tövkhön Monastery",
+      "icon": "🏯",
+      "blurb": "Hilltop monastery.",
+      "at": [
+        47.02,
+        102.26
+      ]
+    },
+    "TTL": {
+      "name": "Terkhiin Tsagaan Lake",
+      "icon": "🏞️",
+      "blurb": "Volcanic lake.",
+      "at": [
+        48.16,
+        99.73
+      ]
+    },
+    "KHB": {
+      "name": "Khongoryn Els singing dunes",
+      "icon": "🏜️",
+      "blurb": "Singing dunes.",
+      "at": [
+        43.78,
+        102.32
+      ]
+    },
+    "FLA": {
+      "name": "Flaming Cliffs",
+      "icon": "🔥",
+      "blurb": "Red cliffs.",
+      "at": [
+        44.139,
+        103.728
+      ]
+    },
+    "YOL": {
+      "name": "Yolyn Am ice canyon",
+      "icon": "🧊",
+      "blurb": "Ice canyon.",
+      "at": [
+        43.49,
+        104.07
+      ]
+    },
+    "CAM": {
+      "name": "Bactrian camel trek",
+      "icon": "🐫",
+      "blurb": "Camel trek.",
+      "at": [
+        43.76,
+        102.4
+      ]
+    },
+    "TSA": {
+      "name": "Tsagaan Suvarga White Stupa",
+      "icon": "🏜️",
+      "blurb": "White cliffs.",
+      "at": [
+        44.59,
+        105.77
+      ]
+    },
+    "BAY": {
+      "name": "Bayanzag dinosaur fossils",
+      "icon": "🦖",
+      "blurb": "Fossils.",
+      "at": [
+        44.14,
+        103.72
+      ]
+    },
+    "LAK": {
+      "name": "Lake Khövsgöl",
+      "icon": "🏞️",
+      "blurb": "Blue lake.",
+      "at": [
+        51,
+        100.5
+      ]
+    },
+    "REI": {
+      "name": "Tsaatan reindeer herders",
+      "icon": "🦌",
+      "blurb": "Reindeer herders.",
+      "at": [
+        51.4,
+        99.3
+      ]
+    },
+    "ALT": {
+      "name": "Altai eagle festival",
+      "icon": "🦅",
+      "blurb": "Eagle festival.",
+      "at": [
+        48.97,
+        89.96
+      ]
+    },
+    "AMA": {
+      "name": "Amarbayasgalant Monastery",
+      "icon": "🏯",
+      "blurb": "A monastery.",
+      "at": [
+        49.48,
+        105.08
+      ]
+    },
+    "ULN": {
+      "name": "Chinggis Khaan Airport",
+      "icon": "✈️",
+      "blurb": "Ulaanbaatar's airport.",
+      "at": [
+        47.6469,
+        106.8197
+      ]
+    },
+    "$TSB": {
+      "name": "Trans-Mongolian train",
+      "icon": "🚂",
+      "blurb": "Train."
+    },
+    "$JEE": {
+      "name": "Russian UAZ van",
+      "icon": "🚐",
+      "blurb": "Van."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    },
+    "$BUS": {
+      "name": "City bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    }
+  }
+}

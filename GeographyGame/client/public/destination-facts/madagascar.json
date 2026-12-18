@@ -1,0 +1,544 @@
+{
+  "deck": "madagascar",
+  "title": "Madagascar",
+  "tiles": {
+    "TNR": {
+      "name": "Ivato Airport",
+      "icon": "✈️",
+      "blurb": "Ivato International, Antananarivo's airport.",
+      "at": [
+        -18.7969,
+        47.4788
+      ]
+    },
+    "ROV": {
+      "name": "Rova palace",
+      "icon": "🏰",
+      "blurb": "The Merina queens' palace, crowning the capital's highest hill.",
+      "at": [
+        -18.923,
+        47.532
+      ]
+    },
+    "ANA": {
+      "name": "Analakely Market",
+      "icon": "🧺",
+      "blurb": "Tana's busy central market.",
+      "at": [
+        -18.905,
+        47.525
+      ]
+    },
+    "LAK": {
+      "name": "Lake Anosy",
+      "icon": "🌸",
+      "blurb": "A heart-shaped lake of jacarandas.",
+      "at": [
+        -18.915,
+        47.52
+      ]
+    },
+    "AMB": {
+      "name": "Ambohimanga",
+      "icon": "👑",
+      "blurb": "A sacred royal hill.",
+      "at": [
+        -18.759,
+        47.563
+      ]
+    },
+    "LEM": {
+      "name": "Lemurs' Park",
+      "icon": "🐒",
+      "blurb": "Rescued lemurs.",
+      "at": [
+        -18.93,
+        47.31
+      ]
+    },
+    "TSI": {
+      "name": "Tsimbazaza zoo",
+      "icon": "🦎",
+      "blurb": "Zoo and botanical garden.",
+      "at": [
+        -18.928,
+        47.528
+      ]
+    },
+    "ROM": {
+      "name": "Romazava dinner",
+      "icon": "🍲",
+      "blurb": "Beef and greens stew.",
+      "at": [
+        -18.91,
+        47.527
+      ]
+    },
+    "HIR": {
+      "name": "Hira gasy show",
+      "icon": "🎶",
+      "blurb": "Song and oratory.",
+      "at": [
+        -18.912,
+        47.525
+      ]
+    },
+    "AND": {
+      "name": "Andasibe-Mantadia",
+      "icon": "🌿",
+      "blurb": "Rainforest of lemurs.",
+      "at": [
+        -18.93,
+        48.42
+      ]
+    },
+    "IND": {
+      "name": "Indri call at dawn",
+      "icon": "🐒",
+      "blurb": "The largest lemur's eerie song.",
+      "at": [
+        -18.935,
+        48.425
+      ]
+    },
+    "NIG": {
+      "name": "Night walk",
+      "icon": "🔦",
+      "blurb": "Chameleons and frogs.",
+      "at": [
+        -18.94,
+        48.41
+      ]
+    },
+    "VAK": {
+      "name": "Vakona reserve",
+      "icon": "🐊",
+      "blurb": "Lemur island.",
+      "at": [
+        -18.89,
+        48.43
+      ]
+    },
+    "PAN": {
+      "name": "Pangalanes Canal",
+      "icon": "🛶",
+      "blurb": "A coastal waterway.",
+      "at": [
+        -18.7,
+        49.2
+      ]
+    },
+    "TAM": {
+      "name": "Toamasina",
+      "icon": "⚓",
+      "blurb": "The main port.",
+      "at": [
+        -18.149,
+        49.402
+      ]
+    },
+    "MAS": {
+      "name": "Masoala",
+      "icon": "🌿",
+      "blurb": "Rainforest to the sea.",
+      "at": [
+        -15.68,
+        50
+      ]
+    },
+    "NOS": {
+      "name": "Nosy Mangabe aye-aye",
+      "icon": "🌙",
+      "blurb": "The aye-aye.",
+      "at": [
+        -15.5,
+        49.76
+      ]
+    },
+    "SAI": {
+      "name": "Île Sainte-Marie",
+      "icon": "🏝️",
+      "blurb": "A tropical island.",
+      "at": [
+        -16.9,
+        49.9
+      ]
+    },
+    "WHA": {
+      "name": "Humpback whales",
+      "icon": "🐋",
+      "blurb": "Humpbacks in winter.",
+      "at": [
+        -16.95,
+        49.85
+      ]
+    },
+    "PIR": {
+      "name": "Pirate cemetery",
+      "icon": "🏴‍☠️",
+      "blurb": "Pirates' graves.",
+      "at": [
+        -17.09,
+        49.82
+      ]
+    },
+    "NBE": {
+      "name": "Nosy Be",
+      "icon": "🏖️",
+      "blurb": "A beach island.",
+      "at": [
+        -13.33,
+        48.27
+      ]
+    },
+    "LOK": {
+      "name": "Lokobe reserve",
+      "icon": "🐒",
+      "blurb": "Black lemurs.",
+      "at": [
+        -13.41,
+        48.32
+      ]
+    },
+    "NOK": {
+      "name": "Nosy Komba",
+      "icon": "🐒",
+      "blurb": "Lemur island.",
+      "at": [
+        -13.45,
+        48.35
+      ]
+    },
+    "NTA": {
+      "name": "Nosy Tanikely snorkel",
+      "icon": "🐢",
+      "blurb": "Marine reserve.",
+      "at": [
+        -13.48,
+        48.24
+      ]
+    },
+    "NIR": {
+      "name": "Nosy Iranja",
+      "icon": "🏝️",
+      "blurb": "A sandbar island.",
+      "at": [
+        -13.6,
+        47.82
+      ]
+    },
+    "YLA": {
+      "name": "Ylang-ylang distillery",
+      "icon": "🌸",
+      "blurb": "Perfume flowers.",
+      "at": [
+        -13.35,
+        48.25
+      ]
+    },
+    "DIE": {
+      "name": "Diego Suarez",
+      "icon": "⚓",
+      "blurb": "A northern port.",
+      "at": [
+        -12.279,
+        49.292
+      ]
+    },
+    "EME": {
+      "name": "Emerald Sea",
+      "icon": "💚",
+      "blurb": "A turquoise lagoon.",
+      "at": [
+        -12.15,
+        49.35
+      ]
+    },
+    "AMR": {
+      "name": "Amber Mountain",
+      "icon": "🌲",
+      "blurb": "A cloud forest.",
+      "at": [
+        -12.53,
+        49.17
+      ]
+    },
+    "TSR": {
+      "name": "Red Tsingy",
+      "icon": "🟥",
+      "blurb": "Red eroded spires.",
+      "at": [
+        -12.47,
+        49.41
+      ]
+    },
+    "ANK": {
+      "name": "Ankarana",
+      "icon": "🪨",
+      "blurb": "Limestone tsingy.",
+      "at": [
+        -12.95,
+        49.12
+      ]
+    },
+    "ANT": {
+      "name": "Antsirabe",
+      "icon": "🛺",
+      "blurb": "A spa town.",
+      "at": [
+        -19.865,
+        47.033
+      ]
+    },
+    "POU": {
+      "name": "Pousse-pousse ride",
+      "icon": "🛺",
+      "blurb": "Rickshaws.",
+      "at": [
+        -19.866,
+        47.034
+      ]
+    },
+    "AMV": {
+      "name": "Ambositra woodcarvers",
+      "icon": "🪵",
+      "blurb": "Woodcarvers.",
+      "at": [
+        -20.53,
+        47.24
+      ]
+    },
+    "RAN": {
+      "name": "Ranomafana",
+      "icon": "🐒",
+      "blurb": "Rainforest and hot springs.",
+      "at": [
+        -21.26,
+        47.42
+      ]
+    },
+    "FIA": {
+      "name": "Fianarantsoa",
+      "icon": "🍷",
+      "blurb": "A wine town.",
+      "at": [
+        -21.44,
+        47.09
+      ]
+    },
+    "ANJ": {
+      "name": "Anja community reserve",
+      "icon": "🐒",
+      "blurb": "Ring-tailed lemurs.",
+      "at": [
+        -21.85,
+        46.85
+      ]
+    },
+    "TSA": {
+      "name": "Tsaranoro Valley",
+      "icon": "⛰️",
+      "blurb": "Granite cliffs.",
+      "at": [
+        -22.08,
+        46.77
+      ]
+    },
+    "ISA": {
+      "name": "Isalo",
+      "icon": "🏜️",
+      "blurb": "Sandstone canyons.",
+      "at": [
+        -22.55,
+        45.37
+      ]
+    },
+    "PIS": {
+      "name": "Natural swimming pool",
+      "icon": "🏊",
+      "blurb": "An oasis pool.",
+      "at": [
+        -22.54,
+        45.36
+      ]
+    },
+    "WIN": {
+      "name": "Isalo window at sunset",
+      "icon": "🌅",
+      "blurb": "A rock window.",
+      "at": [
+        -22.62,
+        45.35
+      ]
+    },
+    "ZAF": {
+      "name": "Zafimaniry villages",
+      "icon": "🛖",
+      "blurb": "Wooden villages.",
+      "at": [
+        -20.6,
+        47.35
+      ]
+    },
+    "MOR": {
+      "name": "Morondava",
+      "icon": "🏖️",
+      "blurb": "A west coast town.",
+      "at": [
+        -20.285,
+        44.317
+      ]
+    },
+    "BAO": {
+      "name": "Avenue of the Baobabs",
+      "icon": "🌳",
+      "blurb": "Giant baobabs at sunset.",
+      "at": [
+        -20.2507,
+        44.4186
+      ]
+    },
+    "KIR": {
+      "name": "Kirindy forest",
+      "icon": "🐾",
+      "blurb": "Fossas.",
+      "at": [
+        -20.07,
+        44.66
+      ]
+    },
+    "TSB": {
+      "name": "Tsingy de Bemaraha",
+      "icon": "🪨",
+      "blurb": "A stone forest.",
+      "at": [
+        -18.75,
+        44.7
+      ]
+    },
+    "MAN": {
+      "name": "Manambolo gorge",
+      "icon": "🛶",
+      "blurb": "A canoe gorge.",
+      "at": [
+        -19,
+        44.6
+      ]
+    },
+    "TRT": {
+      "name": "Tsiribihina river trip",
+      "icon": "🛶",
+      "blurb": "A river trip.",
+      "at": [
+        -19.7,
+        44.6
+      ]
+    },
+    "BEL": {
+      "name": "Belo-sur-Mer",
+      "icon": "⛵",
+      "blurb": "Dhow builders.",
+      "at": [
+        -20.73,
+        44
+      ]
+    },
+    "ANZ": {
+      "name": "Anjajavy",
+      "icon": "🏝️",
+      "blurb": "A remote lodge.",
+      "at": [
+        -14.99,
+        47.23
+      ]
+    },
+    "TUL": {
+      "name": "Toliara",
+      "icon": "🏖️",
+      "blurb": "A southern town.",
+      "at": [
+        -23.35,
+        43.67
+      ]
+    },
+    "IFA": {
+      "name": "Ifaty",
+      "icon": "🌵",
+      "blurb": "Beach and spiny forest.",
+      "at": [
+        -23.15,
+        43.61
+      ]
+    },
+    "ANS": {
+      "name": "Anakao",
+      "icon": "🏖️",
+      "blurb": "A fishing village.",
+      "at": [
+        -23.66,
+        43.65
+      ]
+    },
+    "NVE": {
+      "name": "Nosy Ve",
+      "icon": "🐦",
+      "blurb": "A sacred islet.",
+      "at": [
+        -23.64,
+        43.6
+      ]
+    },
+    "SPI": {
+      "name": "Spiny forest",
+      "icon": "🌵",
+      "blurb": "Octopus trees.",
+      "at": [
+        -23.2,
+        43.7
+      ]
+    },
+    "FOR": {
+      "name": "Fort Dauphin",
+      "icon": "🏖️",
+      "blurb": "A southeast town.",
+      "at": [
+        -25.03,
+        46.98
+      ]
+    },
+    "BER": {
+      "name": "Berenty",
+      "icon": "🐒",
+      "blurb": "Dancing sifakas.",
+      "at": [
+        -24.99,
+        46.29
+      ]
+    },
+    "$TAX": {
+      "name": "Taxi-brousse",
+      "icon": "🚐",
+      "blurb": "Bush taxis."
+    },
+    "$TRN": {
+      "name": "FCE railway",
+      "icon": "🚂",
+      "blurb": "Jungle railway."
+    },
+    "$DOM": {
+      "name": "Tsaradia flight",
+      "icon": "✈️",
+      "blurb": "Domestic flights."
+    },
+    "$PIR": {
+      "name": "Pirogue",
+      "icon": "🛶",
+      "blurb": "Dugout canoes."
+    },
+    "$XWD": {
+      "name": "4x4 with driver",
+      "icon": "🚙",
+      "blurb": "4x4 with driver."
+    }
+  }
+}

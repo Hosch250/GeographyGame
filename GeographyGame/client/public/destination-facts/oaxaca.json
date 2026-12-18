@@ -1,0 +1,476 @@
+{
+  "deck": "oaxaca",
+  "title": "Oaxaca",
+  "tiles": {
+    "ZOC": {
+      "name": "Zócalo",
+      "icon": "🌳",
+      "blurb": "Oaxaca's shady main square of laurel trees and marimba bands.",
+      "at": [
+        17.0608,
+        -96.7253
+      ]
+    },
+    "SDO": {
+      "name": "Santo Domingo church",
+      "icon": "⛪",
+      "blurb": "A baroque church covered inside with gilded stucco.",
+      "at": [
+        17.0657,
+        -96.7232
+      ]
+    },
+    "CUL": {
+      "name": "Museum of Oaxacan Cultures",
+      "icon": "🏺",
+      "blurb": "Mixtec gold from Monte Albán's Tomb 7.",
+      "at": [
+        17.066,
+        -96.7225
+      ]
+    },
+    "ETH": {
+      "name": "Ethnobotanical Garden",
+      "icon": "🌵",
+      "blurb": "A garden of native plants.",
+      "at": [
+        17.0665,
+        -96.722
+      ]
+    },
+    "ALC": {
+      "name": "Andador Macedonio Alcalá",
+      "icon": "🚶",
+      "blurb": "A pedestrian street of galleries.",
+      "at": [
+        17.0635,
+        -96.724
+      ]
+    },
+    "CAT": {
+      "name": "Oaxaca Cathedral",
+      "icon": "⛪",
+      "blurb": "A green-stone cathedral.",
+      "at": [
+        17.0613,
+        -96.7255
+      ]
+    },
+    "SOL": {
+      "name": "Basílica de la Soledad",
+      "icon": "⛪",
+      "blurb": "The patron virgin's basilica.",
+      "at": [
+        17.062,
+        -96.731
+      ]
+    },
+    "MAC": {
+      "name": "MACO contemporary art",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        17.063,
+        -96.7245
+      ]
+    },
+    "TAM": {
+      "name": "Rufino Tamayo Museum",
+      "icon": "🗿",
+      "blurb": "Pre-Hispanic art.",
+      "at": [
+        17.064,
+        -96.727
+      ]
+    },
+    "TEX": {
+      "name": "Textile Museum",
+      "icon": "🧶",
+      "blurb": "Textiles.",
+      "at": [
+        17.061,
+        -96.727
+      ]
+    },
+    "IAG": {
+      "name": "IAGO graphic arts",
+      "icon": "🖼️",
+      "blurb": "Printmaking.",
+      "at": [
+        17.0645,
+        -96.7235
+      ]
+    },
+    "JAL": {
+      "name": "Jalatlaco street art",
+      "icon": "🎨",
+      "blurb": "Colorful murals.",
+      "at": [
+        17.066,
+        -96.716
+      ]
+    },
+    "XOC": {
+      "name": "Xochimilco neighbourhood",
+      "icon": "🏘️",
+      "blurb": "A quiet barrio.",
+      "at": [
+        17.072,
+        -96.716
+      ]
+    },
+    "FOR": {
+      "name": "Cerro del Fortín",
+      "icon": "🌄",
+      "blurb": "A hill over the city.",
+      "at": [
+        17.068,
+        -96.732
+      ]
+    },
+    "GUE": {
+      "name": "Guelaguetza festival",
+      "icon": "💃",
+      "blurb": "Regional dances.",
+      "at": [
+        17.069,
+        -96.731
+      ]
+    },
+    "DOD": {
+      "name": "Day of the Dead",
+      "icon": "💀",
+      "blurb": "Altars and cemeteries.",
+      "at": [
+        17.06,
+        -96.725
+      ]
+    },
+    "CAL": {
+      "name": "Calenda parade",
+      "icon": "🎉",
+      "blurb": "Street parades.",
+      "at": [
+        17.065,
+        -96.7235
+      ]
+    },
+    "MBJ": {
+      "name": "Mercado Benito Juárez",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        17.059,
+        -96.726
+      ]
+    },
+    "MDN": {
+      "name": "Mercado 20 de Noviembre smoke alley",
+      "icon": "🍖",
+      "blurb": "Grilled meat corridor.",
+      "at": [
+        17.0585,
+        -96.7265
+      ]
+    },
+    "ABA": {
+      "name": "Central de Abasto",
+      "icon": "🧺",
+      "blurb": "A huge market.",
+      "at": [
+        17.055,
+        -96.735
+      ]
+    },
+    "MOL": {
+      "name": "Mole tasting",
+      "icon": "🍫",
+      "blurb": "Seven moles.",
+      "at": [
+        17.062,
+        -96.724
+      ]
+    },
+    "TLA": {
+      "name": "Tlayudas at night",
+      "icon": "🫓",
+      "blurb": "Giant crispy tortillas.",
+      "at": [
+        17.06,
+        -96.72
+      ]
+    },
+    "CHO": {
+      "name": "Hot chocolate at Mayordomo",
+      "icon": "☕",
+      "blurb": "Hot chocolate.",
+      "at": [
+        17.0595,
+        -96.7255
+      ]
+    },
+    "CHA": {
+      "name": "Chapulines",
+      "icon": "🦗",
+      "blurb": "Toasted grasshoppers.",
+      "at": [
+        17.0592,
+        -96.7262
+      ]
+    },
+    "MEZ": {
+      "name": "Mezcal bar",
+      "icon": "🥃",
+      "blurb": "Mezcal.",
+      "at": [
+        17.064,
+        -96.723
+      ]
+    },
+    "COO": {
+      "name": "Oaxacan cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Cook mole.",
+      "at": [
+        17.063,
+        -96.72
+      ]
+    },
+    "MAL": {
+      "name": "Monte Albán",
+      "icon": "🏛️",
+      "blurb": "A Zapotec mountaintop city.",
+      "at": [
+        17.0436,
+        -96.7678
+      ]
+    },
+    "MIT": {
+      "name": "Mitla",
+      "icon": "🏛️",
+      "blurb": "Geometric stone mosaics.",
+      "at": [
+        16.926,
+        -96.36
+      ]
+    },
+    "YAG": {
+      "name": "Yagul",
+      "icon": "🏛️",
+      "blurb": "A hilltop fortress.",
+      "at": [
+        16.95,
+        -96.46
+      ]
+    },
+    "LAM": {
+      "name": "Lambityeco",
+      "icon": "🗿",
+      "blurb": "Stucco masks.",
+      "at": [
+        16.96,
+        -96.51
+      ]
+    },
+    "ATZ": {
+      "name": "Atzompa ruins",
+      "icon": "🏛️",
+      "blurb": "Ruins above a pottery village.",
+      "at": [
+        17.09,
+        -96.78
+      ]
+    },
+    "TEO": {
+      "name": "Teotitlán del Valle rugs",
+      "icon": "🧶",
+      "blurb": "Weavers.",
+      "at": [
+        17.035,
+        -96.52
+      ]
+    },
+    "ARR": {
+      "name": "San Bartolo Coyotepec black pottery",
+      "icon": "🏺",
+      "blurb": "Black clay.",
+      "at": [
+        16.96,
+        -96.7
+      ]
+    },
+    "ALE": {
+      "name": "San Martín Tilcajete alebrijes",
+      "icon": "🐉",
+      "blurb": "Carved creatures.",
+      "at": [
+        16.85,
+        -96.77
+      ]
+    },
+    "OCO": {
+      "name": "Ocotlán market",
+      "icon": "🧺",
+      "blurb": "A Friday market.",
+      "at": [
+        16.79,
+        -96.67
+      ]
+    },
+    "TLC": {
+      "name": "Tlacolula Sunday market",
+      "icon": "🧺",
+      "blurb": "A Sunday market.",
+      "at": [
+        16.95,
+        -96.48
+      ]
+    },
+    "SAN": {
+      "name": "Santa María del Tule tree",
+      "icon": "🌳",
+      "blurb": "The world's widest tree.",
+      "at": [
+        17.0464,
+        -96.6355
+      ]
+    },
+    "MZP": {
+      "name": "Mezcal palenque in Santiago Matatlán",
+      "icon": "🥃",
+      "blurb": "Mezcal capital.",
+      "at": [
+        16.87,
+        -96.38
+      ]
+    },
+    "HIE": {
+      "name": "Hierve el Agua",
+      "icon": "🏞️",
+      "blurb": "Petrified waterfalls.",
+      "at": [
+        16.865,
+        -96.276
+      ]
+    },
+    "PUE": {
+      "name": "Pueblos Mancomunados hike",
+      "icon": "🥾",
+      "blurb": "Mountain villages.",
+      "at": [
+        17.12,
+        -96.47
+      ]
+    },
+    "CUA": {
+      "name": "Cuajimoloyas zip line",
+      "icon": "🪢",
+      "blurb": "Zip line.",
+      "at": [
+        17.11,
+        -96.45
+      ]
+    },
+    "SJE": {
+      "name": "San José del Pacífico",
+      "icon": "🍄",
+      "blurb": "A misty mountain village.",
+      "at": [
+        16.16,
+        -96.5
+      ]
+    },
+    "APO": {
+      "name": "Apoala canyon",
+      "icon": "🏞️",
+      "blurb": "A Mixtec canyon.",
+      "at": [
+        17.65,
+        -97.15
+      ]
+    },
+    "PES": {
+      "name": "Puerto Escondido",
+      "icon": "🏄",
+      "blurb": "Big surf.",
+      "at": [
+        15.862,
+        -97.07
+      ]
+    },
+    "MAZ": {
+      "name": "Mazunte turtles",
+      "icon": "🐢",
+      "blurb": "Turtle center.",
+      "at": [
+        15.665,
+        -96.555
+      ]
+    },
+    "ZIP": {
+      "name": "Zipolite",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        15.664,
+        -96.518
+      ]
+    },
+    "HUA": {
+      "name": "Huatulco bays",
+      "icon": "🏖️",
+      "blurb": "Nine bays.",
+      "at": [
+        15.77,
+        -96.13
+      ]
+    },
+    "CHC": {
+      "name": "Chacahua lagoon",
+      "icon": "🛶",
+      "blurb": "A lagoon park.",
+      "at": [
+        15.98,
+        -97.68
+      ]
+    },
+    "BIO": {
+      "name": "Bioluminescent lagoon",
+      "icon": "✨",
+      "blurb": "Glowing water.",
+      "at": [
+        15.95,
+        -97.55
+      ]
+    },
+    "OAX": {
+      "name": "Oaxaca Airport",
+      "icon": "✈️",
+      "blurb": "Oaxaca's airport.",
+      "at": [
+        16.9999,
+        -96.7266
+      ]
+    },
+    "$COL": {
+      "name": "Colectivo taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxis."
+    },
+    "$ADO": {
+      "name": "ADO bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$VAN": {
+      "name": "Mountain van to the coast",
+      "icon": "🚐",
+      "blurb": "Mountain vans."
+    },
+    "$FLT": {
+      "name": "Small-plane flight to the coast",
+      "icon": "🛩️",
+      "blurb": "Small planes."
+    }
+  }
+}

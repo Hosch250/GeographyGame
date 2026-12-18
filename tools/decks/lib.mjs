@@ -5,14 +5,16 @@
 //   areas: { neighbourhood: [[code, name, size, copies, only?], ...] }  size 0.5 = half day, 1 = full day;
 //          only = 'am' or 'pm' for a half day that fits only that slot (a dawn market, a night show)
 //   links: [[a, b], ...]  trips between neighbourhoods, both ways; a neighbourhood name stands for every place in it
-//   buildDeck = (counts) => makeDeck(areas, links, counts)
+//   cuts:  [[a, b], ...]  optional; place pairs that do not link after all (balance.mjs writes these to make an
+//          over-linked deck harder)
+//   buildDeck = (counts) => makeDeck(areas, links, counts, cuts)
 //
 // Every place links to the rest of its neighbourhood (except in the `transport` group). Codes starting with "$" are
 // transport: they link places but cannot start or end a route.
 import { basename, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-export function makeDeck(areas, links, counts = {}) {
+export function makeDeck(areas, links, counts = {}, cuts = []) {
   const tiles = new Map();
   for (const [area, places] of Object.entries(areas)) {
     for (const [code, name, size, count, only] of places) {
@@ -34,7 +36,18 @@ export function makeDeck(areas, links, counts = {}) {
     for (const [a] of places) for (const [b] of places) join(a, b);
   }
   for (const [x, y] of links) for (const a of expand(x)) for (const b of expand(y)) join(a, b);
-  return [...tiles.values()];
+  return cutLinks([...tiles.values()], cuts);
+}
+
+/** Removes the given place pairs' links from tiles in place (both directions) and returns the tiles. */
+export function cutLinks(tiles, cuts) {
+  const byCode = new Map(tiles.map((t) => [t.code, t]));
+  for (const [a, b] of cuts) {
+    if (!byCode.has(a) || !byCode.has(b)) throw new Error(`Unknown code in cut ${a}–${b}`);
+    byCode.get(a).borders.delete(b);
+    byCode.get(b).borders.delete(a);
+  }
+  return tiles;
 }
 
 /** Three templates with `full` full days each (0-based day indexes), spread out so full days rarely touch. */
@@ -80,6 +93,30 @@ export async function loadDeck(nameOrPath) {
   const file = deckFile(nameOrPath);
   const mod = await import(`${pathToFileURL(file).href}?t=${Date.now()}`);
   return { ...mod, file, name: basename(file, '.mjs') };
+}
+
+/**
+ * The numbers of full days per template worth tuning, to save balance.mjs coarse runs that won't be kept. The
+ * registered decks (DestinationDeck.cs), tuned near the target, settled on about one full day per 2·P full-day places
+ * (Berlin 12 → 2, Spain 25 → 3, Germany 38 → 4, France 45 → 5), so only the counts within 1.5 of that are tried,
+ * from 2 up to 6 and below the trip length, among those the sizing rules allow with every place at `maxCopies`.
+ * A deck too small for 2 gets 1, which still gives three distinct templates.
+ */
+export function fullDayCandidates(tiles, days, players = 4, maxCopies = 4) {
+  const count = (f) => tiles.filter(f).length;
+  const full = count((t) => t.size === 1), half = count((t) => t.size === 0.5);
+  const only = Math.max(count((t) => t.only === 'am'), count((t) => t.only === 'pm'));
+  const fits = (f) =>
+    full * maxCopies >= 2 * players * f &&
+    half * maxCopies >= 1.5 * players * 2 * (days - f) &&
+    only <= players * (days - f); // at 1 copy each
+  const top = Math.min(6, days - 1);
+  const allowed = [];
+  for (let f = 2; f <= top; f++) if (fits(f)) allowed.push(f);
+  if (!allowed.length) return fits(1) ? [1] : [];
+  const suits = Math.min(top, Math.max(2, full / (2 * players)));
+  const near = allowed.filter((f) => Math.abs(f - suits) <= 1.5);
+  return near.length ? near : allowed;
 }
 
 /**

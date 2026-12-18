@@ -7,49 +7,49 @@ export const meta = {
   title: 'Chile',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   santiagoAndTheCentre: [
-    ['SCL', 'Santiago Airport', 0.5, 2],
+    ['SCL', 'Santiago Airport', 0.5, 1],
     ['PDA', 'Santiago\'s Plaza de Armas', 0.5, 1],
     ['SCR', 'Cerro San Cristóbal', 0.5, 1],
     ['CHA', 'La Chascona', 0.5, 1],
-    ['MER', 'Mercado Central', 0.5, 2],
+    ['MER', 'Mercado Central', 0.5, 1],
     ['COS', 'Sky Costanera', 0.5, 1, 'pm'],
-    ['MAI', 'Maipo Valley wine', 1, 1],
-    ['COL', 'Colchagua Valley', 1, 2],
-    ['CDM', 'Cajón del Maipo', 1, 1],
+    ['MAI', 'Maipo Valley wine', 1, 2],
+    ['COL', 'Colchagua Valley', 1, 1],
+    ['CDM', 'Cajón del Maipo', 1, 2],
     ['VAL', 'Valle Nevado skiing', 1, 1],
     ['POR', 'Portillo', 1, 1],
-    ['VAP', 'Valparaíso', 1, 2],
+    ['VAP', 'Valparaíso', 1, 1],
     ['VIN', 'Viña del Mar', 1, 1],
     ['ISN', 'Isla Negra', 1, 1],
     ['PIC', 'Pichilemu surf', 1, 1],
   ],
   north: [
-    ['ATA', 'San Pedro de Atacama', 1, 2],
+    ['ATA', 'San Pedro de Atacama', 1, 1],
     ['MOO', 'Valle de la Luna', 1, 1],
     ['GEY', 'El Tatio geysers at dawn', 1, 1],
     ['PIE', 'Piedras Rojas and the altiplano lagoons', 1, 1],
-    ['CHX', 'Chaxa flamingos', 0.5, 1],
-    ['CEJ', 'Laguna Cejar float', 0.5, 1],
+    ['CHX', 'Chaxa flamingos', 0.5, 2],
+    ['CEJ', 'Laguna Cejar float', 0.5, 2],
     ['STA', 'Atacama stargazing', 0.5, 1, 'pm'],
-    ['ALM', 'ALMA observatory', 1, 1],
+    ['ALM', 'ALMA observatory', 1, 2],
     ['PAR', 'Paranal observatory', 1, 1],
     ['HAN', 'Hand of the Desert', 0.5, 1],
     ['HUM', 'Humberstone ghost town', 1, 1],
     ['LAU', 'Lauca National Park', 1, 1],
     ['ELQ', 'Elqui Valley pisco', 1, 1],
-    ['LSE', 'La Serena', 1, 2],
+    ['LSE', 'La Serena', 1, 1],
   ],
   lakeDistrict: [
-    ['PUC', 'Pucón', 1, 1],
+    ['PUC', 'Pucón', 1, 2],
     ['VIL', 'Villarrica volcano', 1, 1],
     ['TER', 'Termas Geométricas', 1, 1],
     ['HUE', 'Huerquehue', 1, 1],
-    ['PVR', 'Puerto Varas', 1, 1],
+    ['PVR', 'Puerto Varas', 1, 2],
     ['OSO', 'Osorno volcano', 1, 1],
     ['PET', 'Petrohué waterfalls', 1, 1],
     ['LLA', 'Llanquihue German towns', 1, 1],
@@ -118,4 +118,13 @@ export const links = [
   ['$TRN', 'COL'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['SCL', 'VAP'], ['COL', 'SCL'], ['LSE', 'SCL'], ['MER', 'SCL'], ['SCL', 'SCR'], ['ATA', 'LSE'], ['SCL', 'VAL'], ['COL', 'VAP'],
+  ['SCL', 'VIN'], ['PDA', 'SCL'], ['CHA', 'MER'], ['COS', 'MAI'], ['COL', 'POR'], ['CDM', 'VAP'], ['ISN', 'PIC'], ['ATA', 'MOO'],
+  ['ATA', 'GEY'], ['CHX', 'LSE'], ['PDA', 'SCR'], ['CHA', 'SCL'], ['MER', 'VAL'], ['COS', 'POR'], ['MAI', 'VAP'], ['COL', 'VIN'],
+  ['CDM', 'ISN'], ['ATA', 'PIE'], ['CEJ', 'STA'], ['ALM', 'PAR'], ['HAN', 'HUM'], ['LAU', 'LSE'], ['PDA', 'PIC'], ['ATA', 'ELQ'],
+  ['SCR', 'VAL'], ['CHA', 'COS'], ['MER', 'POR'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

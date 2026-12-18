@@ -1,0 +1,485 @@
+{
+  "deck": "busan",
+  "title": "Busan",
+  "tiles": {
+    "HAE": {
+      "name": "Haeundae Beach",
+      "icon": "🏖️",
+      "blurb": "Korea's most famous beach, a curve of sand backed by skyscrapers.",
+      "at": [
+        35.1587,
+        129.1604
+      ]
+    },
+    "SEA": {
+      "name": "Sea Life Busan",
+      "icon": "🦈",
+      "blurb": "An aquarium with an underwater tunnel beneath Haeundae beach.",
+      "at": [
+        35.1595,
+        129.1615
+      ]
+    },
+    "DAL": {
+      "name": "Dalmaji Hill",
+      "icon": "🌙",
+      "blurb": "A cherry-lined hill road famous for watching the moonrise.",
+      "at": [
+        35.158,
+        129.173
+      ]
+    },
+    "BSK": {
+      "name": "Busan X the Sky",
+      "icon": "🏙️",
+      "blurb": "An observatory at the top of one of Korea's tallest buildings.",
+      "at": [
+        35.16,
+        129.168
+      ]
+    },
+    "SKY": {
+      "name": "Haeundae Blueline sky capsule",
+      "icon": "🚃",
+      "blurb": "Colorful pods gliding along an old coastal rail line.",
+      "at": [
+        35.161,
+        129.175
+      ]
+    },
+    "CHE": {
+      "name": "Cheongsapo",
+      "icon": "🗼",
+      "blurb": "A fishing village with lighthouses and a glass skywalk.",
+      "at": [
+        35.161,
+        129.191
+      ]
+    },
+    "DON": {
+      "name": "Dongbaek Island",
+      "icon": "🌲",
+      "blurb": "A wooded island walk with views of the Gwangan Bridge.",
+      "at": [
+        35.153,
+        129.152
+      ]
+    },
+    "APE": {
+      "name": "APEC Nurimaru House",
+      "icon": "🏛️",
+      "blurb": "The venue of the 2005 APEC summit, shaped like a traditional pavilion.",
+      "at": [
+        35.1525,
+        129.1525
+      ]
+    },
+    "MAR": {
+      "name": "Marine City at night",
+      "icon": "🌃",
+      "blurb": "Skyscrapers lit up around a marina.",
+      "at": [
+        35.156,
+        129.145
+      ]
+    },
+    "SHI": {
+      "name": "Shinsegae Centum City spa",
+      "icon": "♨️",
+      "blurb": "The world's largest department store, with a hot spring spa inside.",
+      "at": [
+        35.169,
+        129.129
+      ]
+    },
+    "GWA": {
+      "name": "Gwangalli Beach",
+      "icon": "🏖️",
+      "blurb": "A beach facing the illuminated Gwangan Bridge.",
+      "at": [
+        35.153,
+        129.119
+      ]
+    },
+    "GDR": {
+      "name": "Gwangan Bridge drone show",
+      "icon": "🎆",
+      "blurb": "Weekend drone light shows over the bridge.",
+      "at": [
+        35.152,
+        129.12
+      ]
+    },
+    "MIL": {
+      "name": "Millak raw fish centre",
+      "icon": "🐟",
+      "blurb": "Pick your fish downstairs and eat it raw upstairs.",
+      "at": [
+        35.155,
+        129.132
+      ]
+    },
+    "JAG": {
+      "name": "Jagalchi Fish Market",
+      "icon": "🦑",
+      "blurb": "Korea's largest fish market.",
+      "at": [
+        35.0966,
+        129.0306
+      ]
+    },
+    "BIF": {
+      "name": "BIFF Square street food",
+      "icon": "🍢",
+      "blurb": "Street food on the square of the Busan film festival.",
+      "at": [
+        35.099,
+        129.028
+      ]
+    },
+    "GUK": {
+      "name": "Gukje Market",
+      "icon": "🛍️",
+      "blurb": "A market born in the Korean War refugee era.",
+      "at": [
+        35.101,
+        129.029
+      ]
+    },
+    "BOS": {
+      "name": "Bosu-dong book alley",
+      "icon": "📚",
+      "blurb": "An alley of secondhand bookshops.",
+      "at": [
+        35.103,
+        129.027
+      ]
+    },
+    "YON": {
+      "name": "Yongdusan Park and Busan Tower",
+      "icon": "🗼",
+      "blurb": "A hilltop park and tower above the port.",
+      "at": [
+        35.101,
+        129.032
+      ]
+    },
+    "SCS": {
+      "name": "40-Step Culture Street",
+      "icon": "🪜",
+      "blurb": "Steps where war refugees once waited for lost family.",
+      "at": [
+        35.104,
+        129.035
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown and Texas Street",
+      "icon": "🏮",
+      "blurb": "A Chinatown and Russian quarter near the station.",
+      "at": [
+        35.115,
+        129.039
+      ]
+    },
+    "YEO": {
+      "name": "Yeongdo Bridge lifting",
+      "icon": "🌉",
+      "blurb": "A drawbridge that lifts once a day.",
+      "at": [
+        35.095,
+        129.036
+      ]
+    },
+    "TAE": {
+      "name": "Taejongdae",
+      "icon": "🪨",
+      "blurb": "Wave-battered cliffs and a lighthouse on Yeongdo.",
+      "at": [
+        35.052,
+        129.087
+      ]
+    },
+    "HUI": {
+      "name": "Huinnyeoul Culture Village",
+      "icon": "🏘️",
+      "blurb": "A cliffside village of cafés facing the sea.",
+      "at": [
+        35.078,
+        129.045
+      ]
+    },
+    "JEJ": {
+      "name": "Jeollyeong-dong cafés",
+      "icon": "☕",
+      "blurb": "Cafés along a coastal road on Yeongdo.",
+      "at": [
+        35.077,
+        129.047
+      ]
+    },
+    "GAM": {
+      "name": "Gamcheon Culture Village",
+      "icon": "🎨",
+      "blurb": "A hillside village of pastel houses and art.",
+      "at": [
+        35.0975,
+        129.0106
+      ]
+    },
+    "HYO": {
+      "name": "Haedong Yonggungsa",
+      "icon": "🛕",
+      "blurb": "A Buddhist temple on the rocks above the sea.",
+      "at": [
+        35.1883,
+        129.2233
+      ]
+    },
+    "BEO": {
+      "name": "Beomeosa",
+      "icon": "🛕",
+      "blurb": "A mountain temple founded in 678.",
+      "at": [
+        35.284,
+        129.068
+      ]
+    },
+    "GEU": {
+      "name": "Geumjeongsan Fortress",
+      "icon": "🏯",
+      "blurb": "Korea's largest mountain fortress.",
+      "at": [
+        35.26,
+        129.05
+      ]
+    },
+    "HWA": {
+      "name": "Hwangnyeongsan night view",
+      "icon": "🌃",
+      "blurb": "A mountain lookout over the city lights.",
+      "at": [
+        35.155,
+        129.08
+      ]
+    },
+    "IGI": {
+      "name": "Igidae coastal walk",
+      "icon": "🥾",
+      "blurb": "A coastal trail of cliffs and views.",
+      "at": [
+        35.12,
+        129.12
+      ]
+    },
+    "OLY": {
+      "name": "Oryukdo Skywalk",
+      "icon": "🌊",
+      "blurb": "A glass walkway over the sea.",
+      "at": [
+        35.1,
+        129.124
+      ]
+    },
+    "SEO": {
+      "name": "Seomyeon nights",
+      "icon": "🍻",
+      "blurb": "Busan's downtown of bars and food.",
+      "at": [
+        35.158,
+        129.06
+      ]
+    },
+    "JEO": {
+      "name": "Jeonpo Café Street",
+      "icon": "☕",
+      "blurb": "A street of specialty coffee shops.",
+      "at": [
+        35.155,
+        129.065
+      ]
+    },
+    "SPA": {
+      "name": "Heosimcheong spa",
+      "icon": "♨️",
+      "blurb": "One of Asia's largest hot spring spas.",
+      "at": [
+        35.221,
+        129.085
+      ]
+    },
+    "SON": {
+      "name": "Songdo Beach and the cable car",
+      "icon": "🚡",
+      "blurb": "Korea's first beach, with a cable car over the sea.",
+      "at": [
+        35.075,
+        129.017
+      ]
+    },
+    "AMN": {
+      "name": "Amnam Park",
+      "icon": "🌳",
+      "blurb": "A coastal park on the cliffs.",
+      "at": [
+        35.062,
+        129.018
+      ]
+    },
+    "DAD": {
+      "name": "Dadaepo sunset",
+      "icon": "🌅",
+      "blurb": "A beach of sunsets and a fountain.",
+      "at": [
+        35.048,
+        128.964
+      ]
+    },
+    "GIJ": {
+      "name": "Gijang crab market",
+      "icon": "🦀",
+      "blurb": "A market of snow crab and king crab.",
+      "at": [
+        35.24,
+        129.22
+      ]
+    },
+    "ILK": {
+      "name": "Ilgwang beach",
+      "icon": "🏖️",
+      "blurb": "A beach town north of the city.",
+      "at": [
+        35.26,
+        129.234
+      ]
+    },
+    "ART": {
+      "name": "Busan Museum of Art",
+      "icon": "🖼️",
+      "blurb": "The city's art museum.",
+      "at": [
+        35.166,
+        129.136
+      ]
+    },
+    "DWA": {
+      "name": "Dwaeji gukbap pork soup",
+      "icon": "🍲",
+      "blurb": "Busan's pork and rice soup.",
+      "at": [
+        35.157,
+        129.059
+      ]
+    },
+    "MCN": {
+      "name": "Milmyeon cold noodles",
+      "icon": "🍜",
+      "blurb": "Wheat noodles in icy broth, a refugee-era dish.",
+      "at": [
+        35.159,
+        129.061
+      ]
+    },
+    "SSI": {
+      "name": "Ssiat hotteok",
+      "icon": "🥞",
+      "blurb": "Pancakes stuffed with seeds and syrup.",
+      "at": [
+        35.099,
+        129.027
+      ]
+    },
+    "EOM": {
+      "name": "Fishcake at Samjin Eomuk",
+      "icon": "🍢",
+      "blurb": "Busan's famous fishcakes.",
+      "at": [
+        35.091,
+        129.04
+      ]
+    },
+    "GYE": {
+      "name": "Gyeongju",
+      "icon": "🛕",
+      "blurb": "The ancient Silla capital of tombs and temples.",
+      "at": [
+        35.8562,
+        129.2247
+      ]
+    },
+    "TON": {
+      "name": "Tongyeong",
+      "icon": "⚓",
+      "blurb": "A harbour town of seafood and a cable car.",
+      "at": [
+        34.8544,
+        128.433
+      ]
+    },
+    "GEO": {
+      "name": "Geoje Island",
+      "icon": "🏝️",
+      "blurb": "An island of shipyards and coastal roads.",
+      "at": [
+        34.88,
+        128.62
+      ]
+    },
+    "OED": {
+      "name": "Oedo Botania",
+      "icon": "🌺",
+      "blurb": "An island garden.",
+      "at": [
+        34.77,
+        128.71
+      ]
+    },
+    "JIN": {
+      "name": "Jinhae cherry blossoms",
+      "icon": "🌸",
+      "blurb": "A naval town famous for its cherry blossom festival.",
+      "at": [
+        35.15,
+        128.66
+      ]
+    },
+    "TSU": {
+      "name": "Tsushima, Japan",
+      "icon": "🇯🇵",
+      "blurb": "A Japanese island a ferry ride away.",
+      "at": [
+        34.2,
+        129.29
+      ]
+    },
+    "PUS": {
+      "name": "Gimhae Airport",
+      "icon": "✈️",
+      "blurb": "Busan's airport.",
+      "at": [
+        35.1795,
+        128.9382
+      ]
+    },
+    "$MET": {
+      "name": "Busan Metro",
+      "icon": "🚇",
+      "blurb": "Busan's metro."
+    },
+    "$BHT": {
+      "name": "Haeundae Beach Train",
+      "icon": "🚃",
+      "blurb": "A coastal train along the old rail line."
+    },
+    "$KTX": {
+      "name": "KTX",
+      "icon": "🚄",
+      "blurb": "High-speed trains to Seoul."
+    },
+    "$FER": {
+      "name": "Ferry to Japan",
+      "icon": "⛴️",
+      "blurb": "Ferries to Japan."
+    }
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "deck": "windhoek",
+  "title": "Windhoek",
+  "tiles": {
+    "CHR": {
+      "name": "Christuskirche",
+      "icon": "⛪",
+      "blurb": "A 1910 sandstone Lutheran church, Windhoek's landmark.",
+      "at": [
+        -22.568,
+        17.086
+      ]
+    },
+    "IND": {
+      "name": "Independence Memorial Museum",
+      "icon": "🏛️",
+      "blurb": "A gold-faced museum of Namibia's road to independence.",
+      "at": [
+        -22.5685,
+        17.085
+      ]
+    },
+    "TIN": {
+      "name": "Tintenpalast and its gardens",
+      "icon": "🏛️",
+      "blurb": "The 'ink palace' parliament.",
+      "at": [
+        -22.57,
+        17.088
+      ]
+    },
+    "ALT": {
+      "name": "Alte Feste",
+      "icon": "🏰",
+      "blurb": "Old colonial fort.",
+      "at": [
+        -22.5695,
+        17.0855
+      ]
+    },
+    "GAL": {
+      "name": "National Art Gallery",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        -22.566,
+        17.084
+      ]
+    },
+    "KAT": {
+      "name": "Katutura township tour",
+      "icon": "🏘️",
+      "blurb": "Township tour.",
+      "at": [
+        -22.52,
+        17.05
+      ]
+    },
+    "SFM": {
+      "name": "Single Quarters meat market",
+      "icon": "🥩",
+      "blurb": "Kapana grill market.",
+      "at": [
+        -22.515,
+        17.055
+      ]
+    },
+    "JOE": {
+      "name": "Joe's Beerhouse",
+      "icon": "🍺",
+      "blurb": "Quirky beerhouse.",
+      "at": [
+        -22.553,
+        17.089
+      ]
+    },
+    "GAM": {
+      "name": "Game meat dinner",
+      "icon": "🦌",
+      "blurb": "Game meat.",
+      "at": [
+        -22.565,
+        17.082
+      ]
+    },
+    "CRA": {
+      "name": "Namibia Craft Centre",
+      "icon": "🧺",
+      "blurb": "Crafts.",
+      "at": [
+        -22.572,
+        17.081
+      ]
+    },
+    "POS": {
+      "name": "Post Street Mall meteorites",
+      "icon": "☄️",
+      "blurb": "Meteorites.",
+      "at": [
+        -22.569,
+        17.083
+      ]
+    },
+    "HEI": {
+      "name": "Heinitzburg Castle sundowner",
+      "icon": "🏰",
+      "blurb": "Castle sundowner.",
+      "at": [
+        -22.576,
+        17.09
+      ]
+    },
+    "DAN": {
+      "name": "Daan Viljoen game park",
+      "icon": "🦓",
+      "blurb": "Game park.",
+      "at": [
+        -22.54,
+        16.97
+      ]
+    },
+    "WDH": {
+      "name": "Hosea Kutako Airport",
+      "icon": "✈️",
+      "blurb": "Windhoek's airport.",
+      "at": [
+        -22.4799,
+        17.4709
+      ]
+    },
+    "NAU": {
+      "name": "Naankuse wildlife sanctuary",
+      "icon": "🐆",
+      "blurb": "Wildlife sanctuary.",
+      "at": [
+        -22.4,
+        17.35
+      ]
+    },
+    "OKA": {
+      "name": "Okapuka Ranch",
+      "icon": "🦏",
+      "blurb": "Ranch.",
+      "at": [
+        -22.35,
+        17.05
+      ]
+    },
+    "OKO": {
+      "name": "Okonjima cheetahs and leopards",
+      "icon": "🐆",
+      "blurb": "Big cats.",
+      "at": [
+        -20.85,
+        16.65
+      ]
+    },
+    "OKH": {
+      "name": "Okahandja woodcarvers",
+      "icon": "🪵",
+      "blurb": "Woodcarvers.",
+      "at": [
+        -21.98,
+        16.91
+      ]
+    },
+    "SOS": {
+      "name": "Sossusvlei dunes",
+      "icon": "🏜️",
+      "blurb": "Red dunes.",
+      "at": [
+        -24.73,
+        15.29
+      ]
+    },
+    "DUN": {
+      "name": "Dune 45 at sunrise",
+      "icon": "🌅",
+      "blurb": "Dune climb.",
+      "at": [
+        -24.73,
+        15.47
+      ]
+    },
+    "DEA": {
+      "name": "Deadvlei",
+      "icon": "🌳",
+      "blurb": "Dead trees in a clay pan.",
+      "at": [
+        -24.759,
+        15.294
+      ]
+    },
+    "SES": {
+      "name": "Sesriem Canyon",
+      "icon": "🏞️",
+      "blurb": "Canyon.",
+      "at": [
+        -24.52,
+        15.79
+      ]
+    },
+    "BAL": {
+      "name": "Balloon over the Namib",
+      "icon": "🎈",
+      "blurb": "Balloon.",
+      "at": [
+        -24.6,
+        15.8
+      ]
+    },
+    "SOL": {
+      "name": "Solitaire apple pie",
+      "icon": "🥧",
+      "blurb": "Apple pie stop.",
+      "at": [
+        -23.89,
+        16
+      ]
+    },
+    "FIS": {
+      "name": "Fish River Canyon",
+      "icon": "🏞️",
+      "blurb": "Huge canyon.",
+      "at": [
+        -27.6,
+        17.6
+      ]
+    },
+    "KOL": {
+      "name": "Kolmanskop ghost town",
+      "icon": "🏚️",
+      "blurb": "Ghost town.",
+      "at": [
+        -26.7,
+        15.23
+      ]
+    },
+    "LUD": {
+      "name": "Lüderitz",
+      "icon": "⚓",
+      "blurb": "Coastal town.",
+      "at": [
+        -26.6481,
+        15.1538
+      ]
+    },
+    "QUI": {
+      "name": "Quiver Tree Forest",
+      "icon": "🌳",
+      "blurb": "Quiver trees.",
+      "at": [
+        -26.47,
+        18.24
+      ]
+    },
+    "WIL": {
+      "name": "Wild horses of Garub",
+      "icon": "🐎",
+      "blurb": "Wild horses.",
+      "at": [
+        -26.6,
+        16.05
+      ]
+    },
+    "NRR": {
+      "name": "NamibRand stargazing",
+      "icon": "🌌",
+      "blurb": "Stargazing.",
+      "at": [
+        -25,
+        16
+      ]
+    },
+    "SWA": {
+      "name": "Swakopmund",
+      "icon": "🏘️",
+      "blurb": "Seaside town.",
+      "at": [
+        -22.6792,
+        14.5272
+      ]
+    },
+    "SAD": {
+      "name": "Sandboarding",
+      "icon": "🏂",
+      "blurb": "Sandboarding.",
+      "at": [
+        -22.72,
+        14.55
+      ]
+    },
+    "QUA": {
+      "name": "Quad biking the dunes",
+      "icon": "🏍️",
+      "blurb": "Quad bikes.",
+      "at": [
+        -22.71,
+        14.56
+      ]
+    },
+    "LIV": {
+      "name": "Living Desert tour",
+      "icon": "🦎",
+      "blurb": "Desert creatures.",
+      "at": [
+        -22.73,
+        14.54
+      ]
+    },
+    "WVB": {
+      "name": "Walvis Bay flamingos",
+      "icon": "🦩",
+      "blurb": "Flamingos.",
+      "at": [
+        -22.9575,
+        14.5053
+      ]
+    },
+    "SAN": {
+      "name": "Sandwich Harbour",
+      "icon": "🏜️",
+      "blurb": "Dunes meet sea.",
+      "at": [
+        -23.35,
+        14.48
+      ]
+    },
+    "DOL": {
+      "name": "Dolphin and seal cruise",
+      "icon": "🐬",
+      "blurb": "Dolphin cruise.",
+      "at": [
+        -22.94,
+        14.48
+      ]
+    },
+    "CAP": {
+      "name": "Cape Cross seal colony",
+      "icon": "🦭",
+      "blurb": "Seal colony.",
+      "at": [
+        -21.77,
+        13.95
+      ]
+    },
+    "SKE": {
+      "name": "Skeleton Coast shipwrecks",
+      "icon": "🚢",
+      "blurb": "Shipwrecks.",
+      "at": [
+        -20.5,
+        13.3
+      ]
+    },
+    "MOO": {
+      "name": "Moon Landscape",
+      "icon": "🌑",
+      "blurb": "Moonscape.",
+      "at": [
+        -22.62,
+        14.8
+      ]
+    },
+    "SPI": {
+      "name": "Spitzkoppe",
+      "icon": "⛰️",
+      "blurb": "Granite peaks.",
+      "at": [
+        -21.83,
+        15.2
+      ]
+    },
+    "TWY": {
+      "name": "Twyfelfontein rock engravings",
+      "icon": "🪨",
+      "blurb": "Rock art.",
+      "at": [
+        -20.59,
+        14.37
+      ]
+    },
+    "ELE": {
+      "name": "Desert elephants",
+      "icon": "🐘",
+      "blurb": "Desert elephants.",
+      "at": [
+        -20.3,
+        14
+      ]
+    },
+    "PET": {
+      "name": "Petrified Forest",
+      "icon": "🌳",
+      "blurb": "Stone trees.",
+      "at": [
+        -20.43,
+        14.6
+      ]
+    },
+    "ETO": {
+      "name": "Etosha game drive",
+      "icon": "🦁",
+      "blurb": "Salt pan park.",
+      "at": [
+        -18.85,
+        16.33
+      ]
+    },
+    "OKW": {
+      "name": "Okaukuejo waterhole at night",
+      "icon": "🌙",
+      "blurb": "Floodlit waterhole.",
+      "at": [
+        -19.18,
+        15.92
+      ]
+    },
+    "HIM": {
+      "name": "Himba village",
+      "icon": "🛖",
+      "blurb": "Himba village.",
+      "at": [
+        -18.05,
+        13.84
+      ]
+    },
+    "EPU": {
+      "name": "Epupa Falls",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        -17,
+        13.24
+      ]
+    },
+    "WAT": {
+      "name": "Waterberg Plateau",
+      "icon": "⛰️",
+      "blurb": "Plateau.",
+      "at": [
+        -20.4,
+        17.35
+      ]
+    },
+    "CAV": {
+      "name": "Caprivi Strip and the Okavango",
+      "icon": "🛶",
+      "blurb": "River strip.",
+      "at": [
+        -17.9,
+        21.5
+      ]
+    },
+    "$CAR": {
+      "name": "4x4 with a rooftop tent",
+      "icon": "🚙",
+      "blurb": "4x4."
+    },
+    "$FLT": {
+      "name": "Bush flight",
+      "icon": "🛩️",
+      "blurb": "Bush flight."
+    },
+    "$DES": {
+      "name": "Desert Express train",
+      "icon": "🚂",
+      "blurb": "Train."
+    },
+    "$SHU": {
+      "name": "Intercape coach",
+      "icon": "🚌",
+      "blurb": "Coach."
+    }
+  }
+}

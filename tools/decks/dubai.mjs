@@ -7,13 +7,13 @@ export const meta = {
   title: 'Dubai',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.6 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   downtown: [
     ['BUR', 'Burj Khalifa At the Top', 0.5, 3],
-    ['FOU', 'Dubai Fountain show', 0.5, 3, 'pm'],
+    ['FOU', 'Dubai Fountain show', 0.5, 2, 'pm'],
     ['MAL', 'Dubai Mall and the aquarium', 0.5, 3],
     ['OPR', 'Dubai Opera', 0.5, 3, 'pm'],
     ['SOU', 'Souk Al Bahar dinner', 0.5, 2, 'pm'],
@@ -21,10 +21,10 @@ export const areas = {
     ['FRA', 'Dubai Frame', 0.5, 3],
   ],
   oldDubai: [
-    ['ABR', 'Abra across Dubai Creek', 0.5, 4],
+    ['ABR', 'Abra across Dubai Creek', 0.5, 3],
     ['GLD', 'Gold Souk', 0.5, 3],
     ['SPI', 'Spice Souk', 0.5, 3],
-    ['FAH', 'Al Fahidi historic district', 0.5, 4],
+    ['FAH', 'Al Fahidi historic district', 0.5, 3],
     ['MUS', 'Al Shindagha Museum', 0.5, 3],
     ['JUM', 'Jumeirah Mosque tour', 0.5, 3, 'am'],
     ['ETI', 'Etihad Museum', 0.5, 3],
@@ -39,13 +39,13 @@ export const areas = {
     ['CTW', 'City Walk', 0.5, 3],
   ],
   palmAndMarina: [
-    ['PAL', 'The Palm Jumeirah monorail', 0.5, 4],
+    ['PAL', 'The Palm Jumeirah monorail', 0.5, 3],
     ['ATL', 'Atlantis Aquaventure', 0.5, 3],
     ['VPA', 'The View at the Palm', 0.5, 3],
-    ['MAR', 'Dubai Marina walk', 0.5, 4],
-    ['JBR', 'JBR beach', 0.5, 4],
+    ['MAR', 'Dubai Marina walk', 0.5, 3],
+    ['JBR', 'JBR beach', 0.5, 3],
     ['AIN', 'Ain Dubai wheel', 0.5, 3],
-    ['YAC', 'Marina yacht cruise', 0.5, 3, 'pm'],
+    ['YAC', 'Marina yacht cruise', 0.5, 2, 'pm'],
     ['SKY', 'Skydive over the Palm', 0.5, 3, 'am'],
   ],
   newDubai: [
@@ -58,11 +58,11 @@ export const areas = {
     ['PKS', 'Dubai Parks and Resorts', 1, 3],
   ],
   desert: [
-    ['SAF', 'Desert safari and dune bashing', 0.5, 2, 'pm'],
+    ['SAF', 'Desert safari and dune bashing', 0.5, 3, 'pm'],
     ['BAL', 'Hot-air balloon over the dunes', 0.5, 3, 'am'],
     ['FAL', 'Falconry display', 0.5, 3],
     ['CAM', 'Camel trek', 0.5, 3],
-    ['CON', 'Desert conservation reserve dinner', 0.5, 2, 'pm'],
+    ['CON', 'Desert conservation reserve dinner', 0.5, 3, 'pm'],
     ['HAT', 'Hatta Dam kayaking', 1, 3],
   ],
   dayTrips: [
@@ -76,8 +76,8 @@ export const areas = {
   transport: [
     ['$MET', 'Dubai Metro', 0.5, 4],
     ['$TRM', 'Dubai Tram', 0.5, 3],
-    ['$TAX', 'Water taxi', 0.5, 3],
-    ['$BUS', 'Intercity bus to Abu Dhabi', 0.5, 3],
+    ['$TAX', 'Water taxi', 0.5, 4],
+    ['$BUS', 'Intercity bus to Abu Dhabi', 0.5, 4],
   ],
 };
 
@@ -103,4 +103,19 @@ export const links = [
   ['$BUS', 'SHJ'], ['$BUS', 'FUJ'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['MAR', 'PAL'], ['JBR', 'MAR'], ['ABR', 'FAH'], ['ATL', 'MAR'], ['FAH', 'JUM'], ['CRE', 'ETI'], ['JBR', 'PAL'], ['BUR', 'FRA'],
+  ['MAR', 'VPA'], ['ADH', 'DXB'], ['BUR', 'CTW'], ['ABR', 'GLD'], ['FAH', 'SPI'], ['JUM', 'MUS'], ['MAD', 'PAL'], ['ATL', 'JBR'],
+  ['MAR', 'YAC'], ['AIN', 'SKY'], ['ALS', 'SKI'], ['ALQ', 'PKS'], ['DXB', 'FUJ'], ['$MET', 'ETI'], ['ABR', 'CRE'], ['BUR', 'FOU'],
+  ['MAL', 'OPR'], ['FUT', 'SOU'], ['GLD', 'SPI'], ['FAH', 'MUS'], ['JUM', 'KIT'], ['LAM', 'MAD'], ['PAL', 'VPA'], ['ATL', 'YAC'],
+  ['MAR', 'SKY'], ['AIN', 'JBR'], ['MIR', 'SKI'], ['GLV', 'IMG'], ['ALS', 'PKS'], ['ALQ', 'SAF'], ['ADH', 'SHJ'], ['$MET', 'DXB'],
+  ['$TAX', 'CRE'], ['FOU', 'FRA'], ['ABR', 'ETI'], ['BUA', 'CTW'], ['BAL', 'HAT'], ['ADH', 'FUJ'], ['BUR', 'MAL'], ['OPR', 'SOU'],
+  ['FRA', 'FUT'], ['GLD', 'MUS'], ['JUM', 'SPI'], ['ETI', 'FAH'], ['MAD', 'WAD'], ['KIT', 'LAM'], ['PAL', 'YAC'], ['ATL', 'VPA'],
+  ['MAR', 'SKI'], ['JBR', 'SKY'], ['MIR', 'PKS'], ['ALS', 'GLV'], ['ALQ', 'IMG'], ['FAL', 'SAF'], ['CAM', 'CON'], ['LAB', 'SHJ'],
+  ['FUJ', 'MSD'], ['CRE', 'GLD'], ['CTW', 'MAD'], ['AIN', 'PAL'], ['FAL', 'HAT'], ['DXB', 'LAB'], ['$MET', 'BUR'], ['$TAX', 'ABR'],
+  ['FOU', 'MAL'], ['FUT', 'OPR'], ['FRA', 'SOU'], ['MUS', 'SPI'], ['ETI', 'JUM'], ['CRE', 'FAH'], ['BUA', 'KIT'], ['LAM', 'WAD'],
+  ['ATL', 'SKY'], ['VPA', 'YAC'], ['AIN', 'MAR'], ['GLV', 'MIR'], ['IMG', 'SKI'], ['ALS', 'CTW'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

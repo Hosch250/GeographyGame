@@ -1,0 +1,616 @@
+{
+  "deck": "georgia",
+  "title": "Georgia",
+  "tiles": {
+    "TBS": {
+      "name": "Tbilisi Airport",
+      "icon": "✈️",
+      "blurb": "Tbilisi International, Georgia's main airport.",
+      "at": [
+        41.6692,
+        44.9547
+      ]
+    },
+    "OLD": {
+      "name": "Old Tbilisi",
+      "icon": "🏘️",
+      "blurb": "Carved wooden balconies tumbling down to the Mtkvari river.",
+      "at": [
+        41.69,
+        44.807
+      ]
+    },
+    "NAR": {
+      "name": "Narikala Fortress",
+      "icon": "🏰",
+      "blurb": "A 4th-century fortress over the old town.",
+      "at": [
+        41.688,
+        44.809
+      ]
+    },
+    "CAB": {
+      "name": "Narikala cable car",
+      "icon": "🚡",
+      "blurb": "A gondola from Rike Park to the fortress.",
+      "at": [
+        41.691,
+        44.811
+      ]
+    },
+    "ABA": {
+      "name": "Abanotubani sulfur baths",
+      "icon": "♨️",
+      "blurb": "Domed brick bathhouses fed by hot sulfur springs.",
+      "at": [
+        41.6875,
+        44.8105
+      ]
+    },
+    "RUS": {
+      "name": "Rustaveli Avenue",
+      "icon": "🏛️",
+      "blurb": "The capital's grand boulevard.",
+      "at": [
+        41.699,
+        44.798
+      ]
+    },
+    "BRI": {
+      "name": "Bridge of Peace",
+      "icon": "🌉",
+      "blurb": "A glass and steel footbridge.",
+      "at": [
+        41.693,
+        44.8085
+      ]
+    },
+    "MTA": {
+      "name": "Mtatsminda Park",
+      "icon": "🎡",
+      "blurb": "An amusement park on the hill above the city.",
+      "at": [
+        41.695,
+        44.786
+      ]
+    },
+    "HOL": {
+      "name": "Holy Trinity Cathedral",
+      "icon": "⛪",
+      "blurb": "The huge Sameba cathedral.",
+      "at": [
+        41.697,
+        44.817
+      ]
+    },
+    "FAB": {
+      "name": "Fabrika",
+      "icon": "🎨",
+      "blurb": "A Soviet sewing factory turned hostel and bars.",
+      "at": [
+        41.709,
+        44.802
+      ]
+    },
+    "DRY": {
+      "name": "Dry Bridge Market",
+      "icon": "🧺",
+      "blurb": "A flea market of Soviet souvenirs.",
+      "at": [
+        41.699,
+        44.805
+      ]
+    },
+    "KHA": {
+      "name": "Khinkali dinner",
+      "icon": "🥟",
+      "blurb": "Soup dumplings eaten by the twisted top.",
+      "at": [
+        41.7,
+        44.8
+      ]
+    },
+    "SUP": {
+      "name": "Supra feast",
+      "icon": "🍷",
+      "blurb": "A feast led by a toastmaster.",
+      "at": [
+        41.695,
+        44.805
+      ]
+    },
+    "KHC": {
+      "name": "Khachapuri",
+      "icon": "🧀",
+      "blurb": "Cheese-filled bread.",
+      "at": [
+        41.696,
+        44.801
+      ]
+    },
+    "GNM": {
+      "name": "Georgian National Museum",
+      "icon": "🥇",
+      "blurb": "Ancient gold treasures.",
+      "at": [
+        41.696,
+        44.8
+      ]
+    },
+    "CHR": {
+      "name": "Chronicles of Georgia",
+      "icon": "🗿",
+      "blurb": "Towering pillars carved with history.",
+      "at": [
+        41.768,
+        44.815
+      ]
+    },
+    "MTK": {
+      "name": "Mtskheta",
+      "icon": "⛪",
+      "blurb": "The ancient capital and spiritual heart.",
+      "at": [
+        41.843,
+        44.72
+      ]
+    },
+    "JVA": {
+      "name": "Jvari Monastery",
+      "icon": "⛪",
+      "blurb": "A hilltop monastery at the confluence.",
+      "at": [
+        41.838,
+        44.733
+      ]
+    },
+    "SVE": {
+      "name": "Svetitskhoveli",
+      "icon": "⛪",
+      "blurb": "A cathedral said to hold Christ's robe.",
+      "at": [
+        41.842,
+        44.721
+      ]
+    },
+    "SIG": {
+      "name": "Sighnaghi",
+      "icon": "🏘️",
+      "blurb": "A walled hill town over the vineyards.",
+      "at": [
+        41.62,
+        45.923
+      ]
+    },
+    "BOD": {
+      "name": "Bodbe Monastery",
+      "icon": "⛪",
+      "blurb": "St Nino's resting place.",
+      "at": [
+        41.606,
+        45.933
+      ]
+    },
+    "TEL": {
+      "name": "Telavi",
+      "icon": "🍇",
+      "blurb": "Kakheti's wine capital.",
+      "at": [
+        41.919,
+        45.473
+      ]
+    },
+    "ALA": {
+      "name": "Alaverdi",
+      "icon": "⛪",
+      "blurb": "A tall monastery among vineyards.",
+      "at": [
+        42.033,
+        45.377
+      ]
+    },
+    "QVE": {
+      "name": "Qvevri winery",
+      "icon": "🏺",
+      "blurb": "Wine aged in buried clay jars.",
+      "at": [
+        41.9,
+        45.45
+      ]
+    },
+    "KIN": {
+      "name": "Kindzmarauli cellars",
+      "icon": "🍷",
+      "blurb": "Wine in tunnels.",
+      "at": [
+        41.99,
+        45.6
+      ]
+    },
+    "GRE": {
+      "name": "Gremi",
+      "icon": "🏰",
+      "blurb": "A royal citadel.",
+      "at": [
+        42.01,
+        45.64
+      ]
+    },
+    "DAV": {
+      "name": "David Gareja",
+      "icon": "⛪",
+      "blurb": "Cave monasteries in the desert.",
+      "at": [
+        41.447,
+        45.375
+      ]
+    },
+    "TUS": {
+      "name": "Tusheti",
+      "icon": "⛰️",
+      "blurb": "A remote mountain region.",
+      "at": [
+        42.38,
+        45.6
+      ]
+    },
+    "OMA": {
+      "name": "Omalo",
+      "icon": "🗼",
+      "blurb": "Stone towers.",
+      "at": [
+        42.37,
+        45.63
+      ]
+    },
+    "LAG": {
+      "name": "Lagodekhi",
+      "icon": "🌲",
+      "blurb": "A forest reserve.",
+      "at": [
+        41.83,
+        46.28
+      ]
+    },
+    "KAZ": {
+      "name": "Kazbegi",
+      "icon": "🏔️",
+      "blurb": "A mountain town below a glacier.",
+      "at": [
+        42.657,
+        44.643
+      ]
+    },
+    "GER": {
+      "name": "Gergeti Trinity Church",
+      "icon": "⛪",
+      "blurb": "A church below Mount Kazbek.",
+      "at": [
+        42.662,
+        44.62
+      ]
+    },
+    "ANA": {
+      "name": "Ananuri",
+      "icon": "🏰",
+      "blurb": "A fortress on a reservoir.",
+      "at": [
+        42.164,
+        44.703
+      ]
+    },
+    "GUD": {
+      "name": "Gudauri",
+      "icon": "⛷️",
+      "blurb": "A ski resort.",
+      "at": [
+        42.475,
+        44.48
+      ]
+    },
+    "FRI": {
+      "name": "Friendship Monument",
+      "icon": "🌄",
+      "blurb": "A mosaic monument.",
+      "at": [
+        42.492,
+        44.45
+      ]
+    },
+    "TRU": {
+      "name": "Truso Valley",
+      "icon": "🏞️",
+      "blurb": "A valley of mineral springs.",
+      "at": [
+        42.57,
+        44.4
+      ]
+    },
+    "JUT": {
+      "name": "Juta",
+      "icon": "⛰️",
+      "blurb": "A village below jagged peaks.",
+      "at": [
+        42.58,
+        44.74
+      ]
+    },
+    "SVA": {
+      "name": "Svaneti",
+      "icon": "🗼",
+      "blurb": "A highland region of towers.",
+      "at": [
+        43,
+        42.5
+      ]
+    },
+    "MES": {
+      "name": "Mestia",
+      "icon": "🏘️",
+      "blurb": "Svaneti's main town.",
+      "at": [
+        43.045,
+        42.727
+      ]
+    },
+    "USH": {
+      "name": "Ushguli",
+      "icon": "🗼",
+      "blurb": "One of Europe's highest villages.",
+      "at": [
+        42.917,
+        43.015
+      ]
+    },
+    "TOW": {
+      "name": "Svan towers",
+      "icon": "🗼",
+      "blurb": "Medieval defensive towers.",
+      "at": [
+        43.044,
+        42.73
+      ]
+    },
+    "CHA": {
+      "name": "Chalaadi Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier hike.",
+      "at": [
+        43.1,
+        42.69
+      ]
+    },
+    "KOR": {
+      "name": "Koruldi Lakes",
+      "icon": "🏔️",
+      "blurb": "Alpine lakes.",
+      "at": [
+        43.07,
+        42.72
+      ]
+    },
+    "KHE": {
+      "name": "Khevsureti",
+      "icon": "⛰️",
+      "blurb": "A remote region.",
+      "at": [
+        42.6,
+        45.1
+      ]
+    },
+    "SHA": {
+      "name": "Shatili",
+      "icon": "🏰",
+      "blurb": "A fortress village.",
+      "at": [
+        42.658,
+        45.16
+      ]
+    },
+    "KUT": {
+      "name": "Kutaisi",
+      "icon": "🏛️",
+      "blurb": "Georgia's third city.",
+      "at": [
+        42.2679,
+        42.6946
+      ]
+    },
+    "GEL": {
+      "name": "Gelati Monastery",
+      "icon": "⛪",
+      "blurb": "A UNESCO monastery.",
+      "at": [
+        42.295,
+        42.768
+      ]
+    },
+    "BAG": {
+      "name": "Bagrati Cathedral",
+      "icon": "⛪",
+      "blurb": "An 11th-century cathedral.",
+      "at": [
+        42.277,
+        42.704
+      ]
+    },
+    "PRO": {
+      "name": "Prometheus Cave",
+      "icon": "🕳️",
+      "blurb": "Caves.",
+      "at": [
+        42.377,
+        42.6
+      ]
+    },
+    "MAR": {
+      "name": "Martvili Canyon",
+      "icon": "🛶",
+      "blurb": "A canyon boat ride.",
+      "at": [
+        42.457,
+        42.377
+      ]
+    },
+    "OKA": {
+      "name": "Okatse Canyon",
+      "icon": "🌉",
+      "blurb": "A cliffside walkway.",
+      "at": [
+        42.455,
+        42.548
+      ]
+    },
+    "KAT": {
+      "name": "Katskhi Pillar",
+      "icon": "⛪",
+      "blurb": "A church on a rock pillar.",
+      "at": [
+        42.287,
+        43.215
+      ]
+    },
+    "TSK": {
+      "name": "Tskaltubo spa",
+      "icon": "♨️",
+      "blurb": "A faded Soviet spa.",
+      "at": [
+        42.325,
+        42.6
+      ]
+    },
+    "BAT": {
+      "name": "Batumi",
+      "icon": "🏙️",
+      "blurb": "A Black Sea resort.",
+      "at": [
+        41.6168,
+        41.6367
+      ]
+    },
+    "ALI": {
+      "name": "Ali and Nino statue",
+      "icon": "💑",
+      "blurb": "Moving statues of lovers.",
+      "at": [
+        41.656,
+        41.64
+      ]
+    },
+    "BOT": {
+      "name": "Batumi Botanical Garden",
+      "icon": "🌺",
+      "blurb": "Gardens on a sea cliff.",
+      "at": [
+        41.693,
+        41.71
+      ]
+    },
+    "MAK": {
+      "name": "Makhuntseti waterfall",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        41.57,
+        41.86
+      ]
+    },
+    "ADJ": {
+      "name": "Adjarian khachapuri",
+      "icon": "🥚",
+      "blurb": "Boat-shaped bread with egg.",
+      "at": [
+        41.645,
+        41.64
+      ]
+    },
+    "GON": {
+      "name": "Gonio Fortress",
+      "icon": "🏰",
+      "blurb": "A Roman fort.",
+      "at": [
+        41.573,
+        41.57
+      ]
+    },
+    "VAR": {
+      "name": "Vardzia",
+      "icon": "🏔️",
+      "blurb": "A cave city in a cliff.",
+      "at": [
+        41.381,
+        43.284
+      ]
+    },
+    "RAB": {
+      "name": "Rabati Castle",
+      "icon": "🏰",
+      "blurb": "A restored castle.",
+      "at": [
+        41.64,
+        42.98
+      ]
+    },
+    "BOR": {
+      "name": "Borjomi",
+      "icon": "💧",
+      "blurb": "A mineral water spa.",
+      "at": [
+        41.84,
+        43.38
+      ]
+    },
+    "BOJ": {
+      "name": "Borjomi-Kharagauli",
+      "icon": "🌲",
+      "blurb": "A large national park.",
+      "at": [
+        41.85,
+        43.3
+      ]
+    },
+    "GOR": {
+      "name": "Gori",
+      "icon": "🏛️",
+      "blurb": "Stalin's birthplace.",
+      "at": [
+        41.985,
+        44.11
+      ]
+    },
+    "UPL": {
+      "name": "Uplistsikhe",
+      "icon": "🏔️",
+      "blurb": "An ancient rock-cut town.",
+      "at": [
+        41.967,
+        44.208
+      ]
+    },
+    "$MAR": {
+      "name": "Marshrutka",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$TRN": {
+      "name": "Stadler train",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$MET": {
+      "name": "Tbilisi Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$DOM": {
+      "name": "Mestia flight",
+      "icon": "🛩️",
+      "blurb": "Small planes to Mestia."
+    },
+    "$TAX": {
+      "name": "Bolt taxi",
+      "icon": "🚕",
+      "blurb": "App taxis."
+    }
+  }
+}

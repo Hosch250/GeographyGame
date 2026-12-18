@@ -1,0 +1,472 @@
+{
+  "deck": "jakarta",
+  "title": "Jakarta",
+  "tiles": {
+    "FAT": {
+      "name": "Fatahillah Square",
+      "icon": "🏛️",
+      "blurb": "The cobbled square of old Batavia, the Dutch colonial capital.",
+      "at": [
+        -6.1352,
+        106.8133
+      ]
+    },
+    "HIS": {
+      "name": "Jakarta History Museum",
+      "icon": "🏛️",
+      "blurb": "The old Dutch city hall, now a history museum.",
+      "at": [
+        -6.135,
+        106.813
+      ]
+    },
+    "WAY": {
+      "name": "Wayang Museum",
+      "icon": "🎎",
+      "blurb": "Shadow puppets from across Indonesia.",
+      "at": [
+        -6.1347,
+        106.8125
+      ]
+    },
+    "FIN": {
+      "name": "Fine Arts and Ceramics Museum",
+      "icon": "🏺",
+      "blurb": "Ceramics in a colonial courthouse.",
+      "at": [
+        -6.1357,
+        106.8143
+      ]
+    },
+    "BAT": {
+      "name": "Café Batavia",
+      "icon": "☕",
+      "blurb": "A colonial-style café on the square.",
+      "at": [
+        -6.1345,
+        106.8135
+      ]
+    },
+    "SUN": {
+      "name": "Sunda Kelapa harbour schooners",
+      "icon": "⛵",
+      "blurb": "Wooden pinisi schooners unloading at the old port.",
+      "at": [
+        -6.123,
+        106.809
+      ]
+    },
+    "MAR": {
+      "name": "Maritime Museum",
+      "icon": "⚓",
+      "blurb": "Dutch warehouses of maritime history.",
+      "at": [
+        -6.127,
+        106.808
+      ]
+    },
+    "BIK": {
+      "name": "Colourful bikes of Kota Tua",
+      "icon": "🚲",
+      "blurb": "Pastel bikes with floppy hats for rent.",
+      "at": [
+        -6.1355,
+        106.813
+      ]
+    },
+    "GLO": {
+      "name": "Glodok Chinatown",
+      "icon": "🏮",
+      "blurb": "Jakarta's Chinatown.",
+      "at": [
+        -6.145,
+        106.815
+      ]
+    },
+    "PET": {
+      "name": "Petak Sembilan market",
+      "icon": "🧺",
+      "blurb": "A lane of medicinal and food stalls.",
+      "at": [
+        -6.144,
+        106.813
+      ]
+    },
+    "DHA": {
+      "name": "Dharma Bhakti Temple",
+      "icon": "🛕",
+      "blurb": "Jakarta's oldest Chinese temple.",
+      "at": [
+        -6.143,
+        106.813
+      ]
+    },
+    "MON": {
+      "name": "Monas, the National Monument",
+      "icon": "🗼",
+      "blurb": "A 132-meter obelisk topped with a gold flame.",
+      "at": [
+        -6.1754,
+        106.8272
+      ]
+    },
+    "IST": {
+      "name": "Istiqlal Mosque",
+      "icon": "🕌",
+      "blurb": "Southeast Asia's largest mosque.",
+      "at": [
+        -6.1702,
+        106.8312
+      ]
+    },
+    "CAT": {
+      "name": "Jakarta Cathedral",
+      "icon": "⛪",
+      "blurb": "A neo-Gothic cathedral across from the mosque.",
+      "at": [
+        -6.169,
+        106.833
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🐘",
+      "blurb": "The Elephant Museum.",
+      "at": [
+        -6.1764,
+        106.8217
+      ]
+    },
+    "GAL": {
+      "name": "National Gallery",
+      "icon": "🖼️",
+      "blurb": "Indonesian art.",
+      "at": [
+        -6.178,
+        106.833
+      ]
+    },
+    "MEN": {
+      "name": "Menteng",
+      "icon": "🏡",
+      "blurb": "A leafy colonial district.",
+      "at": [
+        -6.196,
+        106.833
+      ]
+    },
+    "CIK": {
+      "name": "Cikini art centre",
+      "icon": "🎭",
+      "blurb": "An arts complex.",
+      "at": [
+        -6.19,
+        106.839
+      ]
+    },
+    "PAS": {
+      "name": "Pasar Baru",
+      "icon": "🛍️",
+      "blurb": "An old market street.",
+      "at": [
+        -6.162,
+        106.834
+      ]
+    },
+    "JAL": {
+      "name": "Jalan Sabang street food",
+      "icon": "🍢",
+      "blurb": "Street food at night.",
+      "at": [
+        -6.185,
+        106.826
+      ]
+    },
+    "KEM": {
+      "name": "Kemang nightlife",
+      "icon": "🍸",
+      "blurb": "Expat bars.",
+      "at": [
+        -6.26,
+        106.813
+      ]
+    },
+    "SEN": {
+      "name": "SCBD rooftop bars",
+      "icon": "🌃",
+      "blurb": "Skyscraper rooftop bars.",
+      "at": [
+        -6.225,
+        106.809
+      ]
+    },
+    "MAC": {
+      "name": "Museum MACAN",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        -6.19,
+        106.77
+      ]
+    },
+    "BLM": {
+      "name": "Blok M",
+      "icon": "🛍️",
+      "blurb": "A shopping district.",
+      "at": [
+        -6.244,
+        106.8
+      ]
+    },
+    "RAG": {
+      "name": "Ragunan Zoo",
+      "icon": "🦍",
+      "blurb": "A large zoo.",
+      "at": [
+        -6.312,
+        106.82
+      ]
+    },
+    "SET": {
+      "name": "Setu Babakan Betawi village",
+      "icon": "🏘️",
+      "blurb": "Betawi culture.",
+      "at": [
+        -6.342,
+        106.825
+      ]
+    },
+    "GBK": {
+      "name": "Gelora Bung Karno",
+      "icon": "🏟️",
+      "blurb": "A huge stadium.",
+      "at": [
+        -6.2185,
+        106.802
+      ]
+    },
+    "TMI": {
+      "name": "Taman Mini Indonesia Indah",
+      "icon": "🏛️",
+      "blurb": "Indonesia in miniature.",
+      "at": [
+        -6.3025,
+        106.895
+      ]
+    },
+    "LUB": {
+      "name": "Lubang Buaya monument",
+      "icon": "🗿",
+      "blurb": "A 1965 memorial.",
+      "at": [
+        -6.293,
+        106.91
+      ]
+    },
+    "ANC": {
+      "name": "Ancol Dreamland",
+      "icon": "🎢",
+      "blurb": "A seaside theme park.",
+      "at": [
+        -6.125,
+        106.84
+      ]
+    },
+    "SEA": {
+      "name": "SeaWorld Ancol",
+      "icon": "🦈",
+      "blurb": "An aquarium.",
+      "at": [
+        -6.126,
+        106.845
+      ]
+    },
+    "PIK": {
+      "name": "Pantai Indah Kapuk",
+      "icon": "🏙️",
+      "blurb": "A waterfront district.",
+      "at": [
+        -6.11,
+        106.74
+      ]
+    },
+    "MUA": {
+      "name": "Muara Angke fish market",
+      "icon": "🐟",
+      "blurb": "A fish market.",
+      "at": [
+        -6.108,
+        106.775
+      ]
+    },
+    "THO": {
+      "name": "Thousand Islands",
+      "icon": "🏝️",
+      "blurb": "Island getaways.",
+      "at": [
+        -5.75,
+        106.55
+      ]
+    },
+    "NAS": {
+      "name": "Nasi goreng",
+      "icon": "🍳",
+      "blurb": "Fried rice.",
+      "at": [
+        -6.188,
+        106.827
+      ]
+    },
+    "SAT": {
+      "name": "Satay",
+      "icon": "🍢",
+      "blurb": "Grilled skewers.",
+      "at": [
+        -6.195,
+        106.83
+      ]
+    },
+    "SOT": {
+      "name": "Soto Betawi",
+      "icon": "🍲",
+      "blurb": "Coconut milk soup.",
+      "at": [
+        -6.2,
+        106.84
+      ]
+    },
+    "KER": {
+      "name": "Kerak telor",
+      "icon": "🥚",
+      "blurb": "A Betawi omelet.",
+      "at": [
+        -6.136,
+        106.814
+      ]
+    },
+    "KOP": {
+      "name": "Kopi tubruk",
+      "icon": "☕",
+      "blurb": "Grainy coffee.",
+      "at": [
+        -6.146,
+        106.814
+      ]
+    },
+    "BOG": {
+      "name": "Bogor Botanical Gardens",
+      "icon": "🌺",
+      "blurb": "Historic botanical gardens.",
+      "at": [
+        -6.5976,
+        106.7996
+      ]
+    },
+    "PUN": {
+      "name": "Puncak tea plantations",
+      "icon": "🍵",
+      "blurb": "Tea hills.",
+      "at": [
+        -6.7,
+        106.98
+      ]
+    },
+    "BAN": {
+      "name": "Bandung",
+      "icon": "🏙️",
+      "blurb": "A highland city.",
+      "at": [
+        -6.9175,
+        107.6191
+      ]
+    },
+    "TAN": {
+      "name": "Tangkuban Perahu",
+      "icon": "🌋",
+      "blurb": "A volcanic crater.",
+      "at": [
+        -6.759,
+        107.61
+      ]
+    },
+    "KAW": {
+      "name": "Kawah Putih",
+      "icon": "🌋",
+      "blurb": "A white crater lake.",
+      "at": [
+        -7.166,
+        107.402
+      ]
+    },
+    "UJK": {
+      "name": "Ujung Kulon",
+      "icon": "🦏",
+      "blurb": "Javan rhinos.",
+      "at": [
+        -6.75,
+        105.33
+      ]
+    },
+    "KRA": {
+      "name": "Krakatoa",
+      "icon": "🌋",
+      "blurb": "Child of the 1883 volcano.",
+      "at": [
+        -6.102,
+        105.423
+      ]
+    },
+    "ANY": {
+      "name": "Anyer beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -6.05,
+        105.88
+      ]
+    },
+    "BAD": {
+      "name": "Baduy villages",
+      "icon": "🛖",
+      "blurb": "Isolated villages.",
+      "at": [
+        -6.59,
+        106.22
+      ]
+    },
+    "CGK": {
+      "name": "Soekarno-Hatta Airport",
+      "icon": "✈️",
+      "blurb": "Jakarta's airport.",
+      "at": [
+        -6.1256,
+        106.6559
+      ]
+    },
+    "$MRT": {
+      "name": "MRT Jakarta",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$TRJ": {
+      "name": "TransJakarta",
+      "icon": "🚌",
+      "blurb": "Bus rapid transit."
+    },
+    "$OJE": {
+      "name": "Ojek",
+      "icon": "🛵",
+      "blurb": "Motorbike taxis."
+    },
+    "$BAJ": {
+      "name": "Bajaj",
+      "icon": "🛺",
+      "blurb": "Three-wheelers."
+    },
+    "$WHO": {
+      "name": "Whoosh high-speed train",
+      "icon": "🚄",
+      "blurb": "High-speed train to Bandung."
+    }
+  }
+}

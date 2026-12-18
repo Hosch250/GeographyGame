@@ -1,0 +1,575 @@
+{
+  "deck": "namibia",
+  "title": "Namibia",
+  "tiles": {
+    "WDH": {
+      "name": "Hosea Kutako Airport",
+      "icon": "✈️",
+      "blurb": "Hosea Kutako International, east of Windhoek.",
+      "at": [
+        -22.4799,
+        17.4709
+      ]
+    },
+    "CHR": {
+      "name": "Christuskirche",
+      "icon": "⛪",
+      "blurb": "A German Lutheran church from 1910.",
+      "at": [
+        -22.568,
+        17.088
+      ]
+    },
+    "IND": {
+      "name": "Independence Memorial Museum",
+      "icon": "🏛️",
+      "blurb": "A gold-glass museum of independence.",
+      "at": [
+        -22.5675,
+        17.087
+      ]
+    },
+    "TIN": {
+      "name": "Tintenpalast",
+      "icon": "🏛️",
+      "blurb": "The Ink Palace parliament.",
+      "at": [
+        -22.569,
+        17.09
+      ]
+    },
+    "KAT": {
+      "name": "Katutura township",
+      "icon": "🏘️",
+      "blurb": "A township tour.",
+      "at": [
+        -22.52,
+        17.05
+      ]
+    },
+    "JOE": {
+      "name": "Joe's Beerhouse",
+      "icon": "🍺",
+      "blurb": "A game-meat restaurant.",
+      "at": [
+        -22.555,
+        17.088
+      ]
+    },
+    "KAP": {
+      "name": "Kapana street grill",
+      "icon": "🍖",
+      "blurb": "Street grilled meat.",
+      "at": [
+        -22.525,
+        17.055
+      ]
+    },
+    "CRA": {
+      "name": "Namibia Craft Centre",
+      "icon": "🧺",
+      "blurb": "Crafts.",
+      "at": [
+        -22.565,
+        17.083
+      ]
+    },
+    "DAA": {
+      "name": "Daan Viljoen",
+      "icon": "🦓",
+      "blurb": "A game park.",
+      "at": [
+        -22.54,
+        16.97
+      ]
+    },
+    "OKA": {
+      "name": "Okapuka game farm",
+      "icon": "🦏",
+      "blurb": "A game farm.",
+      "at": [
+        -22.35,
+        17.08
+      ]
+    },
+    "SOS": {
+      "name": "Sossusvlei",
+      "icon": "🏜️",
+      "blurb": "Red dunes and white pans.",
+      "at": [
+        -24.7333,
+        15.29
+      ]
+    },
+    "DUN": {
+      "name": "Dune 45 at sunrise",
+      "icon": "🌅",
+      "blurb": "Climb a dune at dawn.",
+      "at": [
+        -24.73,
+        15.47
+      ]
+    },
+    "BIG": {
+      "name": "Big Daddy dune",
+      "icon": "🏜️",
+      "blurb": "One of the tallest dunes.",
+      "at": [
+        -24.76,
+        15.295
+      ]
+    },
+    "DEA": {
+      "name": "Deadvlei",
+      "icon": "🌳",
+      "blurb": "Dead trees on a white pan.",
+      "at": [
+        -24.7593,
+        15.2928
+      ]
+    },
+    "SES": {
+      "name": "Sesriem Canyon",
+      "icon": "🏞️",
+      "blurb": "A narrow canyon.",
+      "at": [
+        -24.5,
+        15.79
+      ]
+    },
+    "BAL": {
+      "name": "Balloon over the Namib",
+      "icon": "🎈",
+      "blurb": "Balloon over the desert.",
+      "at": [
+        -24.6,
+        15.8
+      ]
+    },
+    "NAM": {
+      "name": "NamibRand stargazing",
+      "icon": "🌌",
+      "blurb": "Dark-sky reserve.",
+      "at": [
+        -25,
+        16
+      ]
+    },
+    "SOL": {
+      "name": "Solitaire apple pie",
+      "icon": "🥧",
+      "blurb": "Apple pie in the desert.",
+      "at": [
+        -23.89,
+        16
+      ]
+    },
+    "KOL": {
+      "name": "Kolmanskop ghost town",
+      "icon": "🏚️",
+      "blurb": "Sand-filled houses.",
+      "at": [
+        -26.705,
+        15.23
+      ]
+    },
+    "LUD": {
+      "name": "Lüderitz",
+      "icon": "⚓",
+      "blurb": "A German coast town.",
+      "at": [
+        -26.648,
+        15.153
+      ]
+    },
+    "HOR": {
+      "name": "Wild horses of Garub",
+      "icon": "🐎",
+      "blurb": "Feral desert horses.",
+      "at": [
+        -26.59,
+        16.06
+      ]
+    },
+    "FIS": {
+      "name": "Fish River Canyon",
+      "icon": "🏞️",
+      "blurb": "Africa's largest canyon.",
+      "at": [
+        -27.59,
+        17.59
+      ]
+    },
+    "AIA": {
+      "name": "Ai-Ais hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -27.92,
+        17.49
+      ]
+    },
+    "QUI": {
+      "name": "Quiver tree forest",
+      "icon": "🌳",
+      "blurb": "Aloe trees.",
+      "at": [
+        -26.47,
+        18.23
+      ]
+    },
+    "KAL": {
+      "name": "Kalahari dunes",
+      "icon": "🏜️",
+      "blurb": "Red Kalahari dunes.",
+      "at": [
+        -24.5,
+        18.5
+      ]
+    },
+    "DUW": {
+      "name": "Duwisib Castle",
+      "icon": "🏰",
+      "blurb": "A desert castle.",
+      "at": [
+        -25.26,
+        16.54
+      ]
+    },
+    "SWA": {
+      "name": "Swakopmund",
+      "icon": "🏘️",
+      "blurb": "A German seaside town.",
+      "at": [
+        -22.6792,
+        14.5272
+      ]
+    },
+    "SAN": {
+      "name": "Sandboarding",
+      "icon": "🏂",
+      "blurb": "Board down dunes.",
+      "at": [
+        -22.7,
+        14.58
+      ]
+    },
+    "QUA": {
+      "name": "Quad biking the dunes",
+      "icon": "🏍️",
+      "blurb": "Quad biking.",
+      "at": [
+        -22.71,
+        14.56
+      ]
+    },
+    "LIV": {
+      "name": "Living Desert tour",
+      "icon": "🦎",
+      "blurb": "Desert creatures.",
+      "at": [
+        -22.73,
+        14.55
+      ]
+    },
+    "WAL": {
+      "name": "Walvis Bay",
+      "icon": "🦩",
+      "blurb": "A lagoon of flamingos.",
+      "at": [
+        -22.9575,
+        14.5053
+      ]
+    },
+    "KAY": {
+      "name": "Kayaking with seals",
+      "icon": "🛶",
+      "blurb": "Seals.",
+      "at": [
+        -22.88,
+        14.43
+      ]
+    },
+    "PEL": {
+      "name": "Pelican Point",
+      "icon": "🦭",
+      "blurb": "A seal colony.",
+      "at": [
+        -22.86,
+        14.43
+      ]
+    },
+    "SAW": {
+      "name": "Sandwich Harbour",
+      "icon": "🏜️",
+      "blurb": "Dunes meet the sea.",
+      "at": [
+        -23.35,
+        14.49
+      ]
+    },
+    "MOO": {
+      "name": "Moon Landscape",
+      "icon": "🌕",
+      "blurb": "Eroded hills.",
+      "at": [
+        -22.64,
+        14.8
+      ]
+    },
+    "WEL": {
+      "name": "Welwitschia drive",
+      "icon": "🌿",
+      "blurb": "Ancient desert plants.",
+      "at": [
+        -22.65,
+        15
+      ]
+    },
+    "CRO": {
+      "name": "Cape Cross seals",
+      "icon": "🦭",
+      "blurb": "A huge seal colony.",
+      "at": [
+        -21.77,
+        13.95
+      ]
+    },
+    "SKE": {
+      "name": "Skeleton Coast",
+      "icon": "🚢",
+      "blurb": "A coast of shipwrecks.",
+      "at": [
+        -20.5,
+        13.3
+      ]
+    },
+    "SPI": {
+      "name": "Spitzkoppe",
+      "icon": "⛰️",
+      "blurb": "Granite peaks.",
+      "at": [
+        -21.83,
+        15.2
+      ]
+    },
+    "BRA": {
+      "name": "Brandberg White Lady",
+      "icon": "🎨",
+      "blurb": "Rock painting.",
+      "at": [
+        -21.15,
+        14.55
+      ]
+    },
+    "TWY": {
+      "name": "Twyfelfontein engravings",
+      "icon": "🦒",
+      "blurb": "Rock engravings.",
+      "at": [
+        -20.596,
+        14.373
+      ]
+    },
+    "ORG": {
+      "name": "Organ Pipes",
+      "icon": "🪨",
+      "blurb": "Basalt columns.",
+      "at": [
+        -20.61,
+        14.38
+      ]
+    },
+    "PET": {
+      "name": "Petrified forest",
+      "icon": "🌳",
+      "blurb": "Petrified trees.",
+      "at": [
+        -20.44,
+        14.6
+      ]
+    },
+    "ELE": {
+      "name": "Desert elephant tracking",
+      "icon": "🐘",
+      "blurb": "Desert elephants.",
+      "at": [
+        -20.3,
+        13.9
+      ]
+    },
+    "RHI": {
+      "name": "Rhino tracking",
+      "icon": "🦏",
+      "blurb": "Black rhinos on foot.",
+      "at": [
+        -20,
+        14
+      ]
+    },
+    "DLM": {
+      "name": "Damara Living Museum",
+      "icon": "🛖",
+      "blurb": "Traditional life.",
+      "at": [
+        -20.58,
+        14.4
+      ]
+    },
+    "HIM": {
+      "name": "Himba village",
+      "icon": "🛖",
+      "blurb": "Ochre-painted people.",
+      "at": [
+        -18.05,
+        13.85
+      ]
+    },
+    "EPU": {
+      "name": "Epupa Falls",
+      "icon": "💦",
+      "blurb": "Falls on the Kunene.",
+      "at": [
+        -16.999,
+        13.247
+      ]
+    },
+    "OPU": {
+      "name": "Opuwo",
+      "icon": "🏘️",
+      "blurb": "A frontier town.",
+      "at": [
+        -18.06,
+        13.84
+      ]
+    },
+    "HAR": {
+      "name": "Hartmann Valley",
+      "icon": "🏜️",
+      "blurb": "A remote valley.",
+      "at": [
+        -17.3,
+        12.3
+      ]
+    },
+    "ETO": {
+      "name": "Etosha",
+      "icon": "🦁",
+      "blurb": "Wildlife at waterholes.",
+      "at": [
+        -18.8556,
+        16.3293
+      ]
+    },
+    "OKK": {
+      "name": "Okaukuejo waterhole",
+      "icon": "🌙",
+      "blurb": "A floodlit waterhole.",
+      "at": [
+        -19.17,
+        15.92
+      ]
+    },
+    "HAL": {
+      "name": "Halali",
+      "icon": "🐆",
+      "blurb": "A camp.",
+      "at": [
+        -19.03,
+        16.47
+      ]
+    },
+    "NAU": {
+      "name": "Namutoni fort",
+      "icon": "🏰",
+      "blurb": "A German fort.",
+      "at": [
+        -18.81,
+        16.94
+      ]
+    },
+    "PAN": {
+      "name": "Etosha Pan",
+      "icon": "⬜",
+      "blurb": "A vast salt pan.",
+      "at": [
+        -18.8,
+        16.3
+      ]
+    },
+    "WAT": {
+      "name": "Waterberg Plateau",
+      "icon": "⛰️",
+      "blurb": "A plateau.",
+      "at": [
+        -20.51,
+        17.25
+      ]
+    },
+    "CHE": {
+      "name": "Cheetah Conservation Fund",
+      "icon": "🐆",
+      "blurb": "Cheetah center.",
+      "at": [
+        -20.47,
+        16.93
+      ]
+    },
+    "OTJ": {
+      "name": "Otjikoto Lake",
+      "icon": "🏞️",
+      "blurb": "A sinkhole lake.",
+      "at": [
+        -19.19,
+        17.55
+      ]
+    },
+    "HOB": {
+      "name": "Hoba meteorite",
+      "icon": "☄️",
+      "blurb": "The largest meteorite.",
+      "at": [
+        -19.588,
+        17.933
+      ]
+    },
+    "ZAM": {
+      "name": "Zambezi Region",
+      "icon": "🐘",
+      "blurb": "A river strip.",
+      "at": [
+        -17.8,
+        24
+      ]
+    },
+    "BWA": {
+      "name": "Bwabwata",
+      "icon": "🦛",
+      "blurb": "A river park.",
+      "at": [
+        -18.1,
+        21.6
+      ]
+    },
+    "$ROO": {
+      "name": "Rooftop-tent 4x4",
+      "icon": "🚙",
+      "blurb": "Self-drive 4x4."
+    },
+    "$FLY": {
+      "name": "Fly-in safari",
+      "icon": "🛩️",
+      "blurb": "Fly-in safari."
+    },
+    "$DES": {
+      "name": "Desert Express train",
+      "icon": "🚂",
+      "blurb": "Train."
+    },
+    "$INT": {
+      "name": "Intercape coach",
+      "icon": "🚌",
+      "blurb": "Coaches."
+    }
+  }
+}

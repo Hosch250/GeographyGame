@@ -1,0 +1,553 @@
+{
+  "deck": "vanuatu",
+  "title": "Vanuatu",
+  "tiles": {
+    "VLI": {
+      "name": "Bauerfield Airport",
+      "icon": "✈️",
+      "blurb": "Vanuatu's main airport, above Port Vila.",
+      "at": [
+        -17.6993,
+        168.32
+      ]
+    },
+    "MAR": {
+      "name": "Port Vila market",
+      "icon": "🧺",
+      "blurb": "Port Vila's waterfront produce market.",
+      "at": [
+        -17.738,
+        168.312
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Culture and sand drawings.",
+      "at": [
+        -17.74,
+        168.315
+      ]
+    },
+    "WAT": {
+      "name": "Waterfront",
+      "icon": "🌊",
+      "blurb": "Waterfront.",
+      "at": [
+        -17.739,
+        168.311
+      ]
+    },
+    "KAV": {
+      "name": "Kava bar (nakamal)",
+      "icon": "🥥",
+      "blurb": "Kava bar.",
+      "at": [
+        -17.745,
+        168.315
+      ]
+    },
+    "LAP": {
+      "name": "Laplap",
+      "icon": "🍠",
+      "blurb": "Root pudding.",
+      "at": [
+        -17.7385,
+        168.3125
+      ]
+    },
+    "MEL": {
+      "name": "Mele Cascades",
+      "icon": "💦",
+      "blurb": "Cascades.",
+      "at": [
+        -17.68,
+        168.27
+      ]
+    },
+    "HID": {
+      "name": "Hideaway Island underwater post office",
+      "icon": "📮",
+      "blurb": "Underwater post office.",
+      "at": [
+        -17.695,
+        168.25
+      ]
+    },
+    "ERA": {
+      "name": "Erakor Lagoon",
+      "icon": "🛶",
+      "blurb": "Lagoon.",
+      "at": [
+        -17.76,
+        168.33
+      ]
+    },
+    "IRI": {
+      "name": "Iririki Island",
+      "icon": "🏝️",
+      "blurb": "Islet.",
+      "at": [
+        -17.745,
+        168.305
+      ]
+    },
+    "EKA": {
+      "name": "Ekasup cultural village",
+      "icon": "🛖",
+      "blurb": "Culture village.",
+      "at": [
+        -17.73,
+        168.36
+      ]
+    },
+    "BLU": {
+      "name": "Blue Lagoon",
+      "icon": "💙",
+      "blurb": "Blue lagoon.",
+      "at": [
+        -17.66,
+        168.51
+      ]
+    },
+    "ETO": {
+      "name": "Eton Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -17.74,
+        168.55
+      ]
+    },
+    "RON": {
+      "name": "Rarru Rentapao River",
+      "icon": "🏞️",
+      "blurb": "River.",
+      "at": [
+        -17.65,
+        168.45
+      ]
+    },
+    "PEL": {
+      "name": "Pele Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -17.5,
+        168.4
+      ]
+    },
+    "NGU": {
+      "name": "Nguna Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -17.45,
+        168.35
+      ]
+    },
+    "LEL": {
+      "name": "Lelepa Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -17.6,
+        168.22
+      ]
+    },
+    "ROI": {
+      "name": "Roi Mata's Domain",
+      "icon": "🪦",
+      "blurb": "Chief's domain.",
+      "at": [
+        -17.62,
+        168.18
+      ]
+    },
+    "FES": {
+      "name": "Fest'Napuan",
+      "icon": "🎶",
+      "blurb": "Music festival.",
+      "at": [
+        -17.742,
+        168.314
+      ]
+    },
+    "ZIP": {
+      "name": "Vanuatu Jungle Zipline",
+      "icon": "🪢",
+      "blurb": "Zip line.",
+      "at": [
+        -17.7,
+        168.38
+      ]
+    },
+    "TAN": {
+      "name": "Tanna",
+      "icon": "🌋",
+      "blurb": "Volcano island.",
+      "at": [
+        -19.53,
+        169.27
+      ]
+    },
+    "YAS": {
+      "name": "Mount Yasur crater rim",
+      "icon": "🌋",
+      "blurb": "Crater rim.",
+      "at": [
+        -19.532,
+        169.442
+      ]
+    },
+    "ASH": {
+      "name": "Ash plain",
+      "icon": "🌑",
+      "blurb": "Ash plain.",
+      "at": [
+        -19.52,
+        169.42
+      ]
+    },
+    "JFR": {
+      "name": "John Frum village",
+      "icon": "🇺🇸",
+      "blurb": "Cargo cult village.",
+      "at": [
+        -19.51,
+        169.47
+      ]
+    },
+    "CUS": {
+      "name": "Kastom village",
+      "icon": "🛖",
+      "blurb": "Custom village.",
+      "at": [
+        -19.55,
+        169.35
+      ]
+    },
+    "NEK": {
+      "name": "Nekowiar ceremony",
+      "icon": "🎉",
+      "blurb": "Ceremony.",
+      "at": [
+        -19.56,
+        169.38
+      ]
+    },
+    "BLA": {
+      "name": "Blue Cave swim",
+      "icon": "🕳️",
+      "blurb": "Sea cave.",
+      "at": [
+        -19.58,
+        169.24
+      ]
+    },
+    "SHA": {
+      "name": "Shark Bay",
+      "icon": "🦈",
+      "blurb": "Shark bay.",
+      "at": [
+        -19.47,
+        169.46
+      ]
+    },
+    "PFF": {
+      "name": "Port Resolution",
+      "icon": "⚓",
+      "blurb": "Cook's bay.",
+      "at": [
+        -19.53,
+        169.49
+      ]
+    },
+    "TOW": {
+      "name": "Tanna coffee",
+      "icon": "☕",
+      "blurb": "Volcanic coffee.",
+      "at": [
+        -19.5,
+        169.3
+      ]
+    },
+    "SON": {
+      "name": "Luganville",
+      "icon": "🏘️",
+      "blurb": "Santo's town.",
+      "at": [
+        -15.5333,
+        167.1667
+      ]
+    },
+    "PRE": {
+      "name": "SS President Coolidge dive",
+      "icon": "🤿",
+      "blurb": "Wreck dive.",
+      "at": [
+        -15.528,
+        167.228
+      ]
+    },
+    "MIL": {
+      "name": "Million Dollar Point",
+      "icon": "🤿",
+      "blurb": "Dumped wartime gear.",
+      "at": [
+        -15.531,
+        167.24
+      ]
+    },
+    "CHA": {
+      "name": "Champagne Beach",
+      "icon": "🏖️",
+      "blurb": "White beach.",
+      "at": [
+        -15.145,
+        167.121
+      ]
+    },
+    "POR": {
+      "name": "Port Olry",
+      "icon": "🏖️",
+      "blurb": "Village beach.",
+      "at": [
+        -15.05,
+        167.07
+      ]
+    },
+    "BLH": {
+      "name": "Matevulu Blue Hole",
+      "icon": "💙",
+      "blurb": "Blue hole.",
+      "at": [
+        -15.42,
+        167.17
+      ]
+    },
+    "NAN": {
+      "name": "Nanda Blue Hole",
+      "icon": "💙",
+      "blurb": "Blue hole.",
+      "at": [
+        -15.36,
+        167.13
+      ]
+    },
+    "RIR": {
+      "name": "Riri Blue Hole",
+      "icon": "💙",
+      "blurb": "Blue hole.",
+      "at": [
+        -15.39,
+        167.15
+      ]
+    },
+    "MIE": {
+      "name": "Millennium Cave",
+      "icon": "🕳️",
+      "blurb": "Cave trek.",
+      "at": [
+        -15.41,
+        166.98
+      ]
+    },
+    "LON": {
+      "name": "Lonnoc Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -15.13,
+        167.11
+      ]
+    },
+    "OYS": {
+      "name": "Oyster Island",
+      "icon": "🦪",
+      "blurb": "Oysters.",
+      "at": [
+        -15.35,
+        167.17
+      ]
+    },
+    "BIG": {
+      "name": "Big Bay",
+      "icon": "🏞️",
+      "blurb": "Remote bay.",
+      "at": [
+        -15.05,
+        166.87
+      ]
+    },
+    "PEN": {
+      "name": "Pentecost",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -15.7,
+        168.18
+      ]
+    },
+    "LAN": {
+      "name": "Land diving (naghol)",
+      "icon": "🪢",
+      "blurb": "Land diving.",
+      "at": [
+        -15.95,
+        168.2
+      ]
+    },
+    "AMB": {
+      "name": "Ambrym",
+      "icon": "🌋",
+      "blurb": "Volcano island.",
+      "at": [
+        -16.25,
+        168.12
+      ]
+    },
+    "MLL": {
+      "name": "Marum lava lake",
+      "icon": "🔥",
+      "blurb": "Lava lake.",
+      "at": [
+        -16.26,
+        168.11
+      ]
+    },
+    "ROM": {
+      "name": "Rom dance",
+      "icon": "🎭",
+      "blurb": "Masked dance.",
+      "at": [
+        -16.15,
+        168.08
+      ]
+    },
+    "SAN": {
+      "name": "Sand drawing",
+      "icon": "✍️",
+      "blurb": "Sand drawing.",
+      "at": [
+        -16.2,
+        168.05
+      ]
+    },
+    "MLK": {
+      "name": "Malekula",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -16.2,
+        167.5
+      ]
+    },
+    "BIN": {
+      "name": "Big Nambas",
+      "icon": "🛖",
+      "blurb": "Tribe.",
+      "at": [
+        -16.05,
+        167.3
+      ]
+    },
+    "SMA": {
+      "name": "Smol Nambas",
+      "icon": "🛖",
+      "blurb": "Tribe.",
+      "at": [
+        -16.35,
+        167.5
+      ]
+    },
+    "MAS": {
+      "name": "Maskelyne Islands",
+      "icon": "🏝️",
+      "blurb": "Islets.",
+      "at": [
+        -16.53,
+        167.8
+      ]
+    },
+    "DUG": {
+      "name": "Dugongs at Epi",
+      "icon": "🐄",
+      "blurb": "Dugongs.",
+      "at": [
+        -16.7,
+        168.2
+      ]
+    },
+    "ANE": {
+      "name": "Aneityum Mystery Island",
+      "icon": "🏝️",
+      "blurb": "Mystery Island.",
+      "at": [
+        -20.25,
+        169.78
+      ]
+    },
+    "BAN": {
+      "name": "Banks Islands",
+      "icon": "🏝️",
+      "blurb": "Islands.",
+      "at": [
+        -13.9,
+        167.5
+      ]
+    },
+    "WMO": {
+      "name": "Water music of Gaua",
+      "icon": "🎶",
+      "blurb": "Water music.",
+      "at": [
+        -14.25,
+        167.5
+      ]
+    },
+    "TOR": {
+      "name": "Torres Islands",
+      "icon": "🏝️",
+      "blurb": "Islands.",
+      "at": [
+        -13.25,
+        166.6
+      ]
+    },
+    "AMA": {
+      "name": "Ambae",
+      "icon": "🌋",
+      "blurb": "Volcano island.",
+      "at": [
+        -15.4,
+        167.8
+      ]
+    },
+    "$AIR": {
+      "name": "Air Vanuatu flight",
+      "icon": "🛩️",
+      "blurb": "Flight."
+    },
+    "$CAR": {
+      "name": "Cargo boat",
+      "icon": "🚢",
+      "blurb": "Cargo boat."
+    },
+    "$MIN": {
+      "name": "Minibus",
+      "icon": "🚐",
+      "blurb": "Minibus."
+    },
+    "$BAN": {
+      "name": "Banana boat",
+      "icon": "🚤",
+      "blurb": "Banana boat."
+    },
+    "$TRU": {
+      "name": "Truck taxi",
+      "icon": "🛻",
+      "blurb": "Truck taxi."
+    }
+  }
+}

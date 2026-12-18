@@ -1,0 +1,562 @@
+{
+  "deck": "southafrica",
+  "title": "South Africa",
+  "tiles": {
+    "CPT": {
+      "name": "Cape Town Airport",
+      "icon": "✈️",
+      "blurb": "Cape Town's airport.",
+      "at": [
+        -33.9715,
+        18.6021
+      ]
+    },
+    "TAB": {
+      "name": "Table Mountain",
+      "icon": "⛰️",
+      "blurb": "A flat-topped mountain over Cape Town.",
+      "at": [
+        -33.9628,
+        18.4098
+      ]
+    },
+    "LIO": {
+      "name": "Lion's Head at sunset",
+      "icon": "🌅",
+      "blurb": "A sunset scramble above the Atlantic.",
+      "at": [
+        -33.935,
+        18.389
+      ]
+    },
+    "ROB": {
+      "name": "Robben Island",
+      "icon": "🏝️",
+      "blurb": "Mandela's prison island.",
+      "at": [
+        -33.8067,
+        18.3664
+      ]
+    },
+    "VAW": {
+      "name": "V&A Waterfront",
+      "icon": "⚓",
+      "blurb": "Harbor shops.",
+      "at": [
+        -33.9036,
+        18.4205
+      ]
+    },
+    "BOK": {
+      "name": "Bo-Kaap",
+      "icon": "🏠",
+      "blurb": "Bright houses.",
+      "at": [
+        -33.921,
+        18.415
+      ]
+    },
+    "KIR": {
+      "name": "Kirstenbosch Gardens",
+      "icon": "🌺",
+      "blurb": "Gardens.",
+      "at": [
+        -33.9875,
+        18.4327
+      ]
+    },
+    "ZEI": {
+      "name": "Zeitz MOCAA",
+      "icon": "🖼️",
+      "blurb": "African art.",
+      "at": [
+        -33.9085,
+        18.4225
+      ]
+    },
+    "CAM": {
+      "name": "Camps Bay",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -33.951,
+        18.377
+      ]
+    },
+    "CAP": {
+      "name": "Cape Point",
+      "icon": "🌊",
+      "blurb": "Cape cliffs.",
+      "at": [
+        -34.357,
+        18.497
+      ]
+    },
+    "BOU": {
+      "name": "Boulders Beach penguins",
+      "icon": "🐧",
+      "blurb": "Penguins.",
+      "at": [
+        -34.197,
+        18.451
+      ]
+    },
+    "CHA": {
+      "name": "Chapman's Peak Drive",
+      "icon": "🚗",
+      "blurb": "Cliff road.",
+      "at": [
+        -34.088,
+        18.358
+      ]
+    },
+    "SHK": {
+      "name": "Shark cage diving",
+      "icon": "🦈",
+      "blurb": "Shark cage.",
+      "at": [
+        -34.61,
+        19.35
+      ]
+    },
+    "STE": {
+      "name": "Stellenbosch",
+      "icon": "🍷",
+      "blurb": "Wine town.",
+      "at": [
+        -33.9321,
+        18.8602
+      ]
+    },
+    "FRA": {
+      "name": "Franschhoek Wine Tram",
+      "icon": "🚋",
+      "blurb": "Wine tram.",
+      "at": [
+        -33.913,
+        19.121
+      ]
+    },
+    "PAA": {
+      "name": "Paarl",
+      "icon": "🍷",
+      "blurb": "Wine.",
+      "at": [
+        -33.734,
+        18.962
+      ]
+    },
+    "HER": {
+      "name": "Hermanus whale watching",
+      "icon": "🐋",
+      "blurb": "Whales.",
+      "at": [
+        -34.419,
+        19.235
+      ]
+    },
+    "CED": {
+      "name": "Cederberg",
+      "icon": "🏜️",
+      "blurb": "Rock formations.",
+      "at": [
+        -32.4,
+        19.1
+      ]
+    },
+    "WCN": {
+      "name": "West Coast flowers",
+      "icon": "🌼",
+      "blurb": "Wildflowers.",
+      "at": [
+        -33.1,
+        18.05
+      ]
+    },
+    "CAG": {
+      "name": "Cape Agulhas",
+      "icon": "🗼",
+      "blurb": "Africa's southern tip.",
+      "at": [
+        -34.833,
+        20
+      ]
+    },
+    "KNY": {
+      "name": "Knysna",
+      "icon": "🏞️",
+      "blurb": "Lagoon town.",
+      "at": [
+        -34.036,
+        23.047
+      ]
+    },
+    "PLE": {
+      "name": "Plettenberg Bay",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        -34.053,
+        23.371
+      ]
+    },
+    "TSI": {
+      "name": "Tsitsikamma suspension bridge",
+      "icon": "🌉",
+      "blurb": "Suspension bridge.",
+      "at": [
+        -34.023,
+        23.897
+      ]
+    },
+    "BLO": {
+      "name": "Bloukrans bungy",
+      "icon": "🪂",
+      "blurb": "Bungy.",
+      "at": [
+        -33.967,
+        23.647
+      ]
+    },
+    "OUD": {
+      "name": "Oudtshoorn ostriches",
+      "icon": "🐦",
+      "blurb": "Ostriches.",
+      "at": [
+        -33.592,
+        22.201
+      ]
+    },
+    "CAN": {
+      "name": "Cango Caves",
+      "icon": "🕳️",
+      "blurb": "Caves.",
+      "at": [
+        -33.392,
+        22.215
+      ]
+    },
+    "WIL": {
+      "name": "Wilderness",
+      "icon": "🏞️",
+      "blurb": "Lakes and beach.",
+      "at": [
+        -33.993,
+        22.58
+      ]
+    },
+    "ADD": {
+      "name": "Addo Elephant Park",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        -33.45,
+        25.75
+      ]
+    },
+    "JEF": {
+      "name": "Jeffreys Bay surf",
+      "icon": "🏄",
+      "blurb": "Surf.",
+      "at": [
+        -34.05,
+        24.92
+      ]
+    },
+    "JNB": {
+      "name": "Johannesburg Airport",
+      "icon": "✈️",
+      "blurb": "Johannesburg's airport.",
+      "at": [
+        -26.1392,
+        28.246
+      ]
+    },
+    "APA": {
+      "name": "Apartheid Museum",
+      "icon": "🏛️",
+      "blurb": "Apartheid history.",
+      "at": [
+        -26.237,
+        28.009
+      ]
+    },
+    "SOW": {
+      "name": "Soweto",
+      "icon": "🏘️",
+      "blurb": "Township.",
+      "at": [
+        -26.238,
+        27.908
+      ]
+    },
+    "MAB": {
+      "name": "Maboneng",
+      "icon": "🎨",
+      "blurb": "Arts district.",
+      "at": [
+        -26.204,
+        28.059
+      ]
+    },
+    "CON": {
+      "name": "Constitution Hill",
+      "icon": "⚖️",
+      "blurb": "Old prison and court.",
+      "at": [
+        -26.19,
+        28.043
+      ]
+    },
+    "PRE": {
+      "name": "Pretoria's Union Buildings",
+      "icon": "🏛️",
+      "blurb": "Government buildings.",
+      "at": [
+        -25.74,
+        28.212
+      ]
+    },
+    "CRA": {
+      "name": "Cradle of Humankind",
+      "icon": "💀",
+      "blurb": "Fossil caves.",
+      "at": [
+        -25.92,
+        27.77
+      ]
+    },
+    "PIL": {
+      "name": "Pilanesberg",
+      "icon": "🦏",
+      "blurb": "Game reserve.",
+      "at": [
+        -25.25,
+        27.09
+      ]
+    },
+    "SUN": {
+      "name": "Sun City",
+      "icon": "🎰",
+      "blurb": "Resort.",
+      "at": [
+        -25.334,
+        27.092
+      ]
+    },
+    "KRU": {
+      "name": "Kruger game drive",
+      "icon": "🦁",
+      "blurb": "Game drive.",
+      "at": [
+        -24,
+        31.5
+      ]
+    },
+    "KRN": {
+      "name": "Kruger night drive",
+      "icon": "🌙",
+      "blurb": "Night drive.",
+      "at": [
+        -25,
+        31.6
+      ]
+    },
+    "SAB": {
+      "name": "Sabi Sands private reserve",
+      "icon": "🐆",
+      "blurb": "Private reserve.",
+      "at": [
+        -24.8,
+        31.45
+      ]
+    },
+    "PAN": {
+      "name": "Panorama Route",
+      "icon": "🚗",
+      "blurb": "Scenic route.",
+      "at": [
+        -24.8,
+        30.8
+      ]
+    },
+    "BRC": {
+      "name": "Blyde River Canyon",
+      "icon": "🏞️",
+      "blurb": "A canyon.",
+      "at": [
+        -24.58,
+        30.8
+      ]
+    },
+    "GOD": {
+      "name": "God's Window",
+      "icon": "🌄",
+      "blurb": "Viewpoint.",
+      "at": [
+        -24.875,
+        30.89
+      ]
+    },
+    "BOR": {
+      "name": "Bourke's Luck Potholes",
+      "icon": "🕳️",
+      "blurb": "Potholes.",
+      "at": [
+        -24.675,
+        30.813
+      ]
+    },
+    "PIG": {
+      "name": "Pilgrim's Rest",
+      "icon": "⛏️",
+      "blurb": "Gold-rush town.",
+      "at": [
+        -24.905,
+        30.756
+      ]
+    },
+    "DUR": {
+      "name": "Durban's Golden Mile",
+      "icon": "🏖️",
+      "blurb": "Beachfront.",
+      "at": [
+        -29.85,
+        31.035
+      ]
+    },
+    "BUN": {
+      "name": "Bunny chow",
+      "icon": "🍛",
+      "blurb": "Curry in bread.",
+      "at": [
+        -29.858,
+        31.021
+      ]
+    },
+    "ISI": {
+      "name": "iSimangaliso Wetland",
+      "icon": "🦛",
+      "blurb": "Wetlands.",
+      "at": [
+        -28.35,
+        32.42
+      ]
+    },
+    "HLU": {
+      "name": "Hluhluwe-iMfolozi rhinos",
+      "icon": "🦏",
+      "blurb": "Rhinos.",
+      "at": [
+        -28.22,
+        31.95
+      ]
+    },
+    "DRA": {
+      "name": "Drakensberg",
+      "icon": "🏔️",
+      "blurb": "Mountains.",
+      "at": [
+        -29,
+        29.25
+      ]
+    },
+    "SAN": {
+      "name": "Sani Pass",
+      "icon": "🚙",
+      "blurb": "Mountain pass.",
+      "at": [
+        -29.585,
+        29.29
+      ]
+    },
+    "BAT": {
+      "name": "Battlefields",
+      "icon": "⚔️",
+      "blurb": "Battlefields.",
+      "at": [
+        -28.36,
+        30.65
+      ]
+    },
+    "WIC": {
+      "name": "Wild Coast",
+      "icon": "🌊",
+      "blurb": "Wild coast.",
+      "at": [
+        -32,
+        29.2
+      ]
+    },
+    "KAL": {
+      "name": "Kgalagadi",
+      "icon": "🏜️",
+      "blurb": "Kalahari park.",
+      "at": [
+        -26,
+        20.5
+      ]
+    },
+    "AUG": {
+      "name": "Augrabies Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -28.59,
+        20.34
+      ]
+    },
+    "NAM": {
+      "name": "Namaqualand flowers",
+      "icon": "🌼",
+      "blurb": "Wildflowers.",
+      "at": [
+        -30,
+        17.8
+      ]
+    },
+    "BRA": {
+      "name": "Braai",
+      "icon": "🔥",
+      "blurb": "Barbecue.",
+      "at": [
+        -33.925,
+        18.425
+      ]
+    },
+    "TOW": {
+      "name": "Township tour",
+      "icon": "🏘️",
+      "blurb": "Township tour.",
+      "at": [
+        -34,
+        18.6
+      ]
+    },
+    "$BLU": {
+      "name": "Blue Train",
+      "icon": "🚂",
+      "blurb": "Luxury train."
+    },
+    "$GAU": {
+      "name": "Gautrain",
+      "icon": "🚆",
+      "blurb": "Gautrain."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Car."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    },
+    "$CAB": {
+      "name": "Table Mountain cableway",
+      "icon": "🚡",
+      "blurb": "Cableway."
+    }
+  }
+}

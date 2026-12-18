@@ -1,0 +1,607 @@
+{
+  "deck": "southkorea",
+  "title": "South Korea",
+  "tiles": {
+    "ICN": {
+      "name": "Incheon Airport",
+      "icon": "✈️",
+      "blurb": "Korea's main airport, on an island west of Seoul.",
+      "at": [
+        37.4602,
+        126.4407
+      ]
+    },
+    "GYE": {
+      "name": "Gyeongbokgung",
+      "icon": "🏯",
+      "blurb": "Joseon's main palace.",
+      "at": [
+        37.5796,
+        126.977
+      ]
+    },
+    "BUK": {
+      "name": "Bukchon Hanok Village",
+      "icon": "🏘️",
+      "blurb": "Tile-roofed houses.",
+      "at": [
+        37.5826,
+        126.9836
+      ]
+    },
+    "CHA": {
+      "name": "Changdeokgung Secret Garden",
+      "icon": "🌳",
+      "blurb": "A hidden garden.",
+      "at": [
+        37.5794,
+        126.991
+      ]
+    },
+    "MYE": {
+      "name": "Myeongdong street food",
+      "icon": "🍢",
+      "blurb": "Street food.",
+      "at": [
+        37.5636,
+        126.985
+      ]
+    },
+    "NST": {
+      "name": "N Seoul Tower",
+      "icon": "🗼",
+      "blurb": "Hilltop tower.",
+      "at": [
+        37.5512,
+        126.9882
+      ]
+    },
+    "GWA": {
+      "name": "Gwangjang Market",
+      "icon": "🥞",
+      "blurb": "Market food.",
+      "at": [
+        37.57,
+        126.999
+      ]
+    },
+    "HON": {
+      "name": "Hongdae",
+      "icon": "🎸",
+      "blurb": "Buskers.",
+      "at": [
+        37.5563,
+        126.9236
+      ]
+    },
+    "GAN": {
+      "name": "Gangnam",
+      "icon": "🏙️",
+      "blurb": "Gangnam.",
+      "at": [
+        37.512,
+        127.059
+      ]
+    },
+    "LOT": {
+      "name": "Lotte World Tower",
+      "icon": "🏙️",
+      "blurb": "Tallest tower.",
+      "at": [
+        37.5126,
+        127.1025
+      ]
+    },
+    "HAN": {
+      "name": "Han River picnic",
+      "icon": "🍗",
+      "blurb": "River picnic.",
+      "at": [
+        37.528,
+        126.933
+      ]
+    },
+    "BHS": {
+      "name": "Bukhansan",
+      "icon": "⛰️",
+      "blurb": "Mountain hike.",
+      "at": [
+        37.659,
+        126.978
+      ]
+    },
+    "JJI": {
+      "name": "Jjimjilbang",
+      "icon": "♨️",
+      "blurb": "Bathhouse.",
+      "at": [
+        37.555,
+        126.97
+      ]
+    },
+    "DMZ": {
+      "name": "DMZ",
+      "icon": "🚧",
+      "blurb": "Border zone.",
+      "at": [
+        37.916,
+        126.699
+      ]
+    },
+    "SUW": {
+      "name": "Suwon Hwaseong",
+      "icon": "🏰",
+      "blurb": "A fortress.",
+      "at": [
+        37.287,
+        127.012
+      ]
+    },
+    "NAM": {
+      "name": "Nami Island",
+      "icon": "🌲",
+      "blurb": "Tree-lined island.",
+      "at": [
+        37.791,
+        127.525
+      ]
+    },
+    "EVE": {
+      "name": "Everland",
+      "icon": "🎢",
+      "blurb": "Theme park.",
+      "at": [
+        37.294,
+        127.202
+      ]
+    },
+    "INC": {
+      "name": "Incheon Chinatown",
+      "icon": "🏮",
+      "blurb": "Chinatown.",
+      "at": [
+        37.475,
+        126.618
+      ]
+    },
+    "GAP": {
+      "name": "Ganghwa Island",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        37.747,
+        126.487
+      ]
+    },
+    "SEO": {
+      "name": "Seoraksan",
+      "icon": "🏔️",
+      "blurb": "Granite peaks.",
+      "at": [
+        38.119,
+        128.465
+      ]
+    },
+    "SOK": {
+      "name": "Sokcho seafood",
+      "icon": "🦑",
+      "blurb": "Seafood.",
+      "at": [
+        38.207,
+        128.591
+      ]
+    },
+    "GCS": {
+      "name": "Gangneung coffee street",
+      "icon": "☕",
+      "blurb": "Seaside cafés.",
+      "at": [
+        37.77,
+        128.947
+      ]
+    },
+    "PYE": {
+      "name": "Pyeongchang skiing",
+      "icon": "⛷️",
+      "blurb": "Skiing.",
+      "at": [
+        37.644,
+        128.68
+      ]
+    },
+    "JUN": {
+      "name": "Jeongdongjin sunrise",
+      "icon": "🌅",
+      "blurb": "Sunrise.",
+      "at": [
+        37.69,
+        129.034
+      ]
+    },
+    "CHN": {
+      "name": "Chuncheon dakgalbi",
+      "icon": "🍗",
+      "blurb": "Spicy chicken.",
+      "at": [
+        37.8813,
+        127.7298
+      ]
+    },
+    "ANP": {
+      "name": "Andong Hahoe Village",
+      "icon": "🎭",
+      "blurb": "Folk village.",
+      "at": [
+        36.539,
+        128.518
+      ]
+    },
+    "DAN": {
+      "name": "Danyang paragliding",
+      "icon": "🪂",
+      "blurb": "Paragliding.",
+      "at": [
+        36.984,
+        128.365
+      ]
+    },
+    "BUS": {
+      "name": "Buseoksa",
+      "icon": "🏯",
+      "blurb": "Mountain temple.",
+      "at": [
+        36.999,
+        128.687
+      ]
+    },
+    "SOC": {
+      "name": "Songnisan",
+      "icon": "⛰️",
+      "blurb": "Mountain temple.",
+      "at": [
+        36.543,
+        127.832
+      ]
+    },
+    "BOR": {
+      "name": "Boryeong Mud Festival",
+      "icon": "🟫",
+      "blurb": "Mud festival.",
+      "at": [
+        36.316,
+        126.513
+      ]
+    },
+    "GON": {
+      "name": "Gongju and Buyeo Baekje sites",
+      "icon": "🏯",
+      "blurb": "Baekje ruins.",
+      "at": [
+        36.465,
+        127.126
+      ]
+    },
+    "GYJ": {
+      "name": "Gyeongju's royal tombs",
+      "icon": "⛰️",
+      "blurb": "Royal tombs.",
+      "at": [
+        35.838,
+        129.211
+      ]
+    },
+    "BUL": {
+      "name": "Bulguksa",
+      "icon": "🏯",
+      "blurb": "A temple.",
+      "at": [
+        35.79,
+        129.332
+      ]
+    },
+    "SEK": {
+      "name": "Seokguram Grotto",
+      "icon": "🗿",
+      "blurb": "Buddha grotto.",
+      "at": [
+        35.795,
+        129.349
+      ]
+    },
+    "DON": {
+      "name": "Donggung Palace at night",
+      "icon": "🌙",
+      "blurb": "Palace pond.",
+      "at": [
+        35.835,
+        129.227
+      ]
+    },
+    "CHE": {
+      "name": "Cheomseongdae observatory",
+      "icon": "🔭",
+      "blurb": "Observatory.",
+      "at": [
+        35.8347,
+        129.219
+      ]
+    },
+    "YAN": {
+      "name": "Yangdong Village",
+      "icon": "🏘️",
+      "blurb": "Old village.",
+      "at": [
+        36,
+        129.258
+      ]
+    },
+    "PUS": {
+      "name": "Gimhae Airport, Busan",
+      "icon": "✈️",
+      "blurb": "Busan's airport.",
+      "at": [
+        35.1795,
+        128.9382
+      ]
+    },
+    "HAE": {
+      "name": "Haeundae Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        35.1587,
+        129.1604
+      ]
+    },
+    "GAM": {
+      "name": "Gamcheon Culture Village",
+      "icon": "🏘️",
+      "blurb": "Painted village.",
+      "at": [
+        35.0975,
+        129.0106
+      ]
+    },
+    "JAG": {
+      "name": "Jagalchi Fish Market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        35.0966,
+        129.0306
+      ]
+    },
+    "HYO": {
+      "name": "Haedong Yonggungsa",
+      "icon": "🏯",
+      "blurb": "Seaside temple.",
+      "at": [
+        35.1883,
+        129.2233
+      ]
+    },
+    "GWB": {
+      "name": "Gwangan Bridge at night",
+      "icon": "🌉",
+      "blurb": "Lit bridge.",
+      "at": [
+        35.147,
+        129.13
+      ]
+    },
+    "TAE": {
+      "name": "Taejongdae",
+      "icon": "🌊",
+      "blurb": "Cliffs.",
+      "at": [
+        35.052,
+        129.087
+      ]
+    },
+    "BFF": {
+      "name": "Busan film district",
+      "icon": "🎬",
+      "blurb": "Film center.",
+      "at": [
+        35.171,
+        129.127
+      ]
+    },
+    "JEO": {
+      "name": "Jeonju Hanok Village and bibimbap",
+      "icon": "🍲",
+      "blurb": "Bibimbap.",
+      "at": [
+        35.815,
+        127.153
+      ]
+    },
+    "DAM": {
+      "name": "Damyang bamboo forest",
+      "icon": "🎋",
+      "blurb": "Bamboo forest.",
+      "at": [
+        35.326,
+        126.986
+      ]
+    },
+    "BOS": {
+      "name": "Boseong green tea fields",
+      "icon": "🍵",
+      "blurb": "Tea fields.",
+      "at": [
+        34.711,
+        127.083
+      ]
+    },
+    "SUN": {
+      "name": "Suncheon Bay reeds",
+      "icon": "🌾",
+      "blurb": "Reeds.",
+      "at": [
+        34.886,
+        127.509
+      ]
+    },
+    "YEO": {
+      "name": "Yeosu night sea",
+      "icon": "🌃",
+      "blurb": "Night sea.",
+      "at": [
+        34.7604,
+        127.6622
+      ]
+    },
+    "TON": {
+      "name": "Tongyeong",
+      "icon": "⚓",
+      "blurb": "Harbor town.",
+      "at": [
+        34.8544,
+        128.4331
+      ]
+    },
+    "HAD": {
+      "name": "Haeinsa",
+      "icon": "📜",
+      "blurb": "Woodblock temple.",
+      "at": [
+        35.801,
+        128.098
+      ]
+    },
+    "NAE": {
+      "name": "Naejangsan autumn leaves",
+      "icon": "🍁",
+      "blurb": "Autumn leaves.",
+      "at": [
+        35.487,
+        126.889
+      ]
+    },
+    "CJU": {
+      "name": "Jeju Airport",
+      "icon": "✈️",
+      "blurb": "Jeju's airport.",
+      "at": [
+        33.5113,
+        126.4929
+      ]
+    },
+    "HAL": {
+      "name": "Hallasan",
+      "icon": "🌋",
+      "blurb": "Volcano summit.",
+      "at": [
+        33.3617,
+        126.5292
+      ]
+    },
+    "SIS": {
+      "name": "Seongsan Ilchulbong sunrise",
+      "icon": "🌅",
+      "blurb": "Sunrise crater.",
+      "at": [
+        33.458,
+        126.942
+      ]
+    },
+    "MAN": {
+      "name": "Manjanggul lava tube",
+      "icon": "🕳️",
+      "blurb": "Lava tube.",
+      "at": [
+        33.528,
+        126.771
+      ]
+    },
+    "HAY": {
+      "name": "Haenyeo divers",
+      "icon": "🤿",
+      "blurb": "Women divers.",
+      "at": [
+        33.46,
+        126.93
+      ]
+    },
+    "UDO": {
+      "name": "Udo Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        33.505,
+        126.953
+      ]
+    },
+    "OLL": {
+      "name": "Jeju Olle trail",
+      "icon": "🥾",
+      "blurb": "Coastal trail.",
+      "at": [
+        33.25,
+        126.56
+      ]
+    },
+    "CHO": {
+      "name": "Cheonjiyeon Falls",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        33.247,
+        126.554
+      ]
+    },
+    "BBQ": {
+      "name": "Korean barbecue",
+      "icon": "🥩",
+      "blurb": "Barbecue.",
+      "at": [
+        37.565,
+        126.98
+      ]
+    },
+    "TEM": {
+      "name": "Temple stay",
+      "icon": "🧘",
+      "blurb": "Temple stay.",
+      "at": [
+        37.574,
+        126.981
+      ]
+    },
+    "KPO": {
+      "name": "K-pop concert",
+      "icon": "🎤",
+      "blurb": "Concert.",
+      "at": [
+        37.519,
+        127.073
+      ]
+    },
+    "$KTX": {
+      "name": "KTX",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$SUB": {
+      "name": "Subway",
+      "icon": "🚇",
+      "blurb": "Subway."
+    },
+    "$FLT": {
+      "name": "Domestic flight to Jeju",
+      "icon": "✈️",
+      "blurb": "Flight."
+    },
+    "$FER": {
+      "name": "Ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$EXB": {
+      "name": "Express bus",
+      "icon": "🚌",
+      "blurb": "Express bus."
+    }
+  }
+}

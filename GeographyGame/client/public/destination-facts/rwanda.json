@@ -1,0 +1,539 @@
+{
+  "deck": "rwanda",
+  "title": "Rwanda",
+  "tiles": {
+    "KGL": {
+      "name": "Kigali Airport",
+      "icon": "✈️",
+      "blurb": "Kigali's airport.",
+      "at": [
+        -1.9686,
+        30.1395
+      ]
+    },
+    "GEN": {
+      "name": "Kigali Genocide Memorial",
+      "icon": "🕯️",
+      "blurb": "Where a quarter of a million victims of the 1994 genocide are buried.",
+      "at": [
+        -1.9306,
+        30.0608
+      ]
+    },
+    "KIM": {
+      "name": "Kimironko Market",
+      "icon": "🧺",
+      "blurb": "Kigali's biggest market.",
+      "at": [
+        -1.935,
+        30.126
+      ]
+    },
+    "INE": {
+      "name": "Inema Arts Center",
+      "icon": "🎨",
+      "blurb": "Contemporary art.",
+      "at": [
+        -1.952,
+        30.093
+      ]
+    },
+    "NIY": {
+      "name": "Niyo Art Gallery",
+      "icon": "🎨",
+      "blurb": "An art gallery.",
+      "at": [
+        -1.953,
+        30.064
+      ]
+    },
+    "CAP": {
+      "name": "Kandt House Museum",
+      "icon": "🏠",
+      "blurb": "Kigali's first house.",
+      "at": [
+        -1.947,
+        30.06
+      ]
+    },
+    "CAM": {
+      "name": "Camp Kigali memorial",
+      "icon": "🕯️",
+      "blurb": "A memorial to Belgian peacekeepers.",
+      "at": [
+        -1.954,
+        30.064
+      ]
+    },
+    "NYA": {
+      "name": "Nyamirambo walking tour",
+      "icon": "🚶",
+      "blurb": "A lively neighborhood.",
+      "at": [
+        -1.98,
+        30.045
+      ]
+    },
+    "GRE": {
+      "name": "Green Mosque",
+      "icon": "🕌",
+      "blurb": "A mosque.",
+      "at": [
+        -1.979,
+        30.046
+      ]
+    },
+    "MIL": {
+      "name": "Hôtel des Mille Collines",
+      "icon": "🏨",
+      "blurb": "The hotel of the film.",
+      "at": [
+        -1.951,
+        30.062
+      ]
+    },
+    "QUE": {
+      "name": "Question Coffee",
+      "icon": "☕",
+      "blurb": "Rwandan coffee.",
+      "at": [
+        -1.955,
+        30.103
+      ]
+    },
+    "BRO": {
+      "name": "Brochettes and Primus",
+      "icon": "🍢",
+      "blurb": "Skewers and beer.",
+      "at": [
+        -1.945,
+        30.07
+      ]
+    },
+    "REP": {
+      "name": "Repub Lounge",
+      "icon": "🍸",
+      "blurb": "Bar.",
+      "at": [
+        -1.95,
+        30.07
+      ]
+    },
+    "CAR": {
+      "name": "Car-free day",
+      "icon": "🚴",
+      "blurb": "Car-free day.",
+      "at": [
+        -1.95,
+        30.06
+      ]
+    },
+    "MTK": {
+      "name": "Mount Kigali",
+      "icon": "⛰️",
+      "blurb": "A hike.",
+      "at": [
+        -1.98,
+        30.03
+      ]
+    },
+    "NYD": {
+      "name": "Nyandungu Eco-Park",
+      "icon": "🌳",
+      "blurb": "Wetland park.",
+      "at": [
+        -1.95,
+        30.15
+      ]
+    },
+    "VOL": {
+      "name": "Volcanoes National Park",
+      "icon": "🌋",
+      "blurb": "Volcanoes.",
+      "at": [
+        -1.47,
+        29.58
+      ]
+    },
+    "GOR": {
+      "name": "Gorilla trek",
+      "icon": "🦍",
+      "blurb": "Mountain gorillas.",
+      "at": [
+        -1.45,
+        29.55
+      ]
+    },
+    "GOL": {
+      "name": "Golden monkey trek",
+      "icon": "🐒",
+      "blurb": "Golden monkeys.",
+      "at": [
+        -1.46,
+        29.6
+      ]
+    },
+    "BIS": {
+      "name": "Bisoke crater lake",
+      "icon": "🌋",
+      "blurb": "Crater lake.",
+      "at": [
+        -1.46,
+        29.49
+      ]
+    },
+    "KAR": {
+      "name": "Karisimbi",
+      "icon": "🏔️",
+      "blurb": "Highest volcano.",
+      "at": [
+        -1.508,
+        29.452
+      ]
+    },
+    "FOS": {
+      "name": "Dian Fossey's grave",
+      "icon": "🪦",
+      "blurb": "Fossey's grave.",
+      "at": [
+        -1.48,
+        29.49
+      ]
+    },
+    "ELL": {
+      "name": "Ellen DeGeneres Campus",
+      "icon": "🦍",
+      "blurb": "Gorilla research campus.",
+      "at": [
+        -1.47,
+        29.53
+      ]
+    },
+    "IBY": {
+      "name": "Iby'Iwacu cultural village",
+      "icon": "🥁",
+      "blurb": "A cultural village.",
+      "at": [
+        -1.45,
+        29.58
+      ]
+    },
+    "MUS": {
+      "name": "Musanze caves",
+      "icon": "🕳️",
+      "blurb": "Lava caves.",
+      "at": [
+        -1.495,
+        29.62
+      ]
+    },
+    "TWI": {
+      "name": "Twin Lakes Burera and Ruhondo",
+      "icon": "🏞️",
+      "blurb": "Twin lakes.",
+      "at": [
+        -1.48,
+        29.73
+      ]
+    },
+    "BUH": {
+      "name": "Buhanga Eco-Park",
+      "icon": "🌳",
+      "blurb": "A sacred forest.",
+      "at": [
+        -1.49,
+        29.64
+      ]
+    },
+    "KIV": {
+      "name": "Lake Kivu",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        -2,
+        29.2
+      ]
+    },
+    "GIS": {
+      "name": "Gisenyi beach",
+      "icon": "🏖️",
+      "blurb": "A lake beach.",
+      "at": [
+        -1.7,
+        29.26
+      ]
+    },
+    "RUB": {
+      "name": "Rubavu hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -1.73,
+        29.26
+      ]
+    },
+    "KIB": {
+      "name": "Kibuye",
+      "icon": "🏘️",
+      "blurb": "A lake town.",
+      "at": [
+        -2.06,
+        29.35
+      ]
+    },
+    "NAP": {
+      "name": "Napoleon's Island bats",
+      "icon": "🦇",
+      "blurb": "Fruit bats.",
+      "at": [
+        -2.08,
+        29.33
+      ]
+    },
+    "AMA": {
+      "name": "Amahoro Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -2.07,
+        29.32
+      ]
+    },
+    "KAY": {
+      "name": "Kayaking on Kivu",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        -1.8,
+        29.28
+      ]
+    },
+    "CNT": {
+      "name": "Congo Nile Trail",
+      "icon": "🥾",
+      "blurb": "Lakeside trail.",
+      "at": [
+        -2.2,
+        29.28
+      ]
+    },
+    "NSH": {
+      "name": "Nyamyumba coffee washing station",
+      "icon": "☕",
+      "blurb": "Coffee station.",
+      "at": [
+        -1.8,
+        29.3
+      ]
+    },
+    "KAM": {
+      "name": "Kamembe",
+      "icon": "🏘️",
+      "blurb": "A lake town.",
+      "at": [
+        -2.48,
+        28.9
+      ]
+    },
+    "GTE": {
+      "name": "Gisakura tea estate",
+      "icon": "🍵",
+      "blurb": "Tea estate.",
+      "at": [
+        -2.46,
+        29.11
+      ]
+    },
+    "NYU": {
+      "name": "Nyungwe Forest",
+      "icon": "🌳",
+      "blurb": "Rainforest.",
+      "at": [
+        -2.48,
+        29.2
+      ]
+    },
+    "CHM": {
+      "name": "Chimpanzee tracking",
+      "icon": "🐒",
+      "blurb": "Chimpanzees.",
+      "at": [
+        -2.45,
+        29.15
+      ]
+    },
+    "CNO": {
+      "name": "Canopy walkway",
+      "icon": "🌉",
+      "blurb": "A canopy walk.",
+      "at": [
+        -2.474,
+        29.21
+      ]
+    },
+    "ISU": {
+      "name": "Isumo waterfall",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -2.47,
+        29.13
+      ]
+    },
+    "CYA": {
+      "name": "Cyamudongo forest",
+      "icon": "🌳",
+      "blurb": "A forest.",
+      "at": [
+        -2.53,
+        28.99
+      ]
+    },
+    "HUY": {
+      "name": "Huye",
+      "icon": "🎓",
+      "blurb": "A university town.",
+      "at": [
+        -2.596,
+        29.739
+      ]
+    },
+    "ETH": {
+      "name": "Ethnographic Museum",
+      "icon": "🏛️",
+      "blurb": "Ethnographic museum.",
+      "at": [
+        -2.58,
+        29.75
+      ]
+    },
+    "KPA": {
+      "name": "King's Palace, Nyanza",
+      "icon": "🛖",
+      "blurb": "A royal palace.",
+      "at": [
+        -2.354,
+        29.742
+      ]
+    },
+    "INY": {
+      "name": "Inyambo cattle",
+      "icon": "🐂",
+      "blurb": "Long-horned cattle.",
+      "at": [
+        -2.355,
+        29.743
+      ]
+    },
+    "MUR": {
+      "name": "Murambi memorial",
+      "icon": "🕯️",
+      "blurb": "A memorial.",
+      "at": [
+        -2.49,
+        29.56
+      ]
+    },
+    "NYM": {
+      "name": "Nyamata Church",
+      "icon": "🕯️",
+      "blurb": "A memorial church.",
+      "at": [
+        -2.15,
+        30.09
+      ]
+    },
+    "NTA": {
+      "name": "Ntarama Church",
+      "icon": "🕯️",
+      "blurb": "A memorial church.",
+      "at": [
+        -2.1,
+        30.05
+      ]
+    },
+    "AKA": {
+      "name": "Akagera",
+      "icon": "🦁",
+      "blurb": "Savannah park.",
+      "at": [
+        -1.87,
+        30.7
+      ]
+    },
+    "GAM": {
+      "name": "Game drive",
+      "icon": "🦒",
+      "blurb": "Game drive.",
+      "at": [
+        -1.75,
+        30.75
+      ]
+    },
+    "BOA": {
+      "name": "Lake Ihema boat trip",
+      "icon": "🛶",
+      "blurb": "Hippos.",
+      "at": [
+        -1.88,
+        30.79
+      ]
+    },
+    "NIG": {
+      "name": "Night drive",
+      "icon": "🌙",
+      "blurb": "Night drive.",
+      "at": [
+        -1.85,
+        30.73
+      ]
+    },
+    "BEH": {
+      "name": "Behind the scenes with rangers",
+      "icon": "🛻",
+      "blurb": "With rangers.",
+      "at": [
+        -1.9,
+        30.71
+      ]
+    },
+    "RWE": {
+      "name": "Rwesero hills",
+      "icon": "⛰️",
+      "blurb": "Hills.",
+      "at": [
+        -2.34,
+        29.75
+      ]
+    },
+    "LAK": {
+      "name": "Lake Muhazi",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        -1.85,
+        30.33
+      ]
+    },
+    "$MOT": {
+      "name": "Moto taxi",
+      "icon": "🏍️",
+      "blurb": "Moto taxi."
+    },
+    "$BUS": {
+      "name": "Volcano Express bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    },
+    "$HEL": {
+      "name": "Akagera helicopter",
+      "icon": "🚁",
+      "blurb": "Helicopter."
+    },
+    "$BOT": {
+      "name": "Kivu boat",
+      "icon": "⛴️",
+      "blurb": "Boat."
+    }
+  }
+}

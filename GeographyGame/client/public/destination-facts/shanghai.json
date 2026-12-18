@@ -1,0 +1,499 @@
+{
+  "deck": "shanghai",
+  "title": "Shanghai",
+  "tiles": {
+    "BUN": {
+      "name": "The Bund at night",
+      "icon": "🌃",
+      "blurb": "Colonial riverfront facing Pudong's skyline lit up at night.",
+      "at": [
+        31.24,
+        121.49
+      ]
+    },
+    "BUA": {
+      "name": "The Bund at dawn with tai chi",
+      "icon": "🌅",
+      "blurb": "Tai chi on the promenade at dawn.",
+      "at": [
+        31.238,
+        121.4905
+      ]
+    },
+    "PHT": {
+      "name": "Peace Hotel jazz bar",
+      "icon": "🎷",
+      "blurb": "An old jazz band in an Art Deco hotel.",
+      "at": [
+        31.241,
+        121.488
+      ]
+    },
+    "ROC": {
+      "name": "Rockbund Art Museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        31.244,
+        121.487
+      ]
+    },
+    "NJR": {
+      "name": "Nanjing Road",
+      "icon": "🛍️",
+      "blurb": "Shopping street.",
+      "at": [
+        31.235,
+        121.477
+      ]
+    },
+    "PEO": {
+      "name": "People's Square",
+      "icon": "🏛️",
+      "blurb": "Central square.",
+      "at": [
+        31.232,
+        121.474
+      ]
+    },
+    "SHM": {
+      "name": "Shanghai Museum",
+      "icon": "🏺",
+      "blurb": "Chinese art.",
+      "at": [
+        31.2283,
+        121.4753
+      ]
+    },
+    "RIV": {
+      "name": "Huangpu river cruise",
+      "icon": "🛥️",
+      "blurb": "River cruise.",
+      "at": [
+        31.239,
+        121.492
+      ]
+    },
+    "TOW": {
+      "name": "Shanghai Tower observation deck",
+      "icon": "🏙️",
+      "blurb": "Observation deck.",
+      "at": [
+        31.2335,
+        121.5055
+      ]
+    },
+    "OPT": {
+      "name": "Oriental Pearl Tower",
+      "icon": "🗼",
+      "blurb": "TV tower.",
+      "at": [
+        31.2397,
+        121.4998
+      ]
+    },
+    "SWF": {
+      "name": "Shanghai World Financial Center",
+      "icon": "🏙️",
+      "blurb": "The bottle opener.",
+      "at": [
+        31.2345,
+        121.5075
+      ]
+    },
+    "JMT": {
+      "name": "Jin Mao Tower",
+      "icon": "🏙️",
+      "blurb": "Pagoda tower.",
+      "at": [
+        31.2355,
+        121.506
+      ]
+    },
+    "AQU": {
+      "name": "Shanghai Ocean Aquarium",
+      "icon": "🐠",
+      "blurb": "Aquarium.",
+      "at": [
+        31.241,
+        121.501
+      ]
+    },
+    "LUJ": {
+      "name": "Lujiazui skywalk",
+      "icon": "🚶",
+      "blurb": "Skywalk.",
+      "at": [
+        31.238,
+        121.502
+      ]
+    },
+    "SCI": {
+      "name": "Science and Technology Museum",
+      "icon": "🔬",
+      "blurb": "Science museum.",
+      "at": [
+        31.219,
+        121.542
+      ]
+    },
+    "CEN": {
+      "name": "Century Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        31.215,
+        121.55
+      ]
+    },
+    "YUG": {
+      "name": "Yu Garden",
+      "icon": "🏯",
+      "blurb": "Classical garden.",
+      "at": [
+        31.2272,
+        121.4921
+      ]
+    },
+    "BAZ": {
+      "name": "Yuyuan Bazaar",
+      "icon": "🏮",
+      "blurb": "Bazaar.",
+      "at": [
+        31.2265,
+        121.491
+      ]
+    },
+    "XLB": {
+      "name": "Xiaolongbao at Nanxiang",
+      "icon": "🥟",
+      "blurb": "Soup dumplings.",
+      "at": [
+        31.227,
+        121.4905
+      ]
+    },
+    "CGM": {
+      "name": "City God Temple",
+      "icon": "🏮",
+      "blurb": "A temple.",
+      "at": [
+        31.226,
+        121.49
+      ]
+    },
+    "HXT": {
+      "name": "Huxinting teahouse",
+      "icon": "🍵",
+      "blurb": "Teahouse.",
+      "at": [
+        31.2275,
+        121.4915
+      ]
+    },
+    "DON": {
+      "name": "Dongtai Road antiques",
+      "icon": "🏺",
+      "blurb": "Antiques.",
+      "at": [
+        31.223,
+        121.484
+      ]
+    },
+    "FRC": {
+      "name": "French Concession plane-tree streets",
+      "icon": "🌳",
+      "blurb": "Leafy streets.",
+      "at": [
+        31.213,
+        121.455
+      ]
+    },
+    "XIN": {
+      "name": "Xintiandi",
+      "icon": "🍸",
+      "blurb": "Shikumen bars.",
+      "at": [
+        31.219,
+        121.474
+      ]
+    },
+    "TIA": {
+      "name": "Tianzifang lanes",
+      "icon": "🏘️",
+      "blurb": "Lane shops.",
+      "at": [
+        31.21,
+        121.469
+      ]
+    },
+    "WUK": {
+      "name": "Wukang Road",
+      "icon": "🏠",
+      "blurb": "A historic street.",
+      "at": [
+        31.208,
+        121.438
+      ]
+    },
+    "FUX": {
+      "name": "Fuxing Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        31.216,
+        121.468
+      ]
+    },
+    "PRO": {
+      "name": "Propaganda Poster Art Centre",
+      "icon": "🖼️",
+      "blurb": "Propaganda posters.",
+      "at": [
+        31.211,
+        121.433
+      ]
+    },
+    "CPC": {
+      "name": "Site of the First CPC Congress",
+      "icon": "🏛️",
+      "blurb": "Party founding site.",
+      "at": [
+        31.221,
+        121.475
+      ]
+    },
+    "SPK": {
+      "name": "Speakeasy bar",
+      "icon": "🍸",
+      "blurb": "Speakeasy.",
+      "at": [
+        31.215,
+        121.46
+      ]
+    },
+    "JAT": {
+      "name": "Jing'an Temple",
+      "icon": "🏮",
+      "blurb": "Golden temple.",
+      "at": [
+        31.2235,
+        121.4455
+      ]
+    },
+    "JDB": {
+      "name": "Jade Buddha Temple",
+      "icon": "🏮",
+      "blurb": "Jade Buddha.",
+      "at": [
+        31.242,
+        121.445
+      ]
+    },
+    "MFT": {
+      "name": "M50 art district",
+      "icon": "🎨",
+      "blurb": "Art district.",
+      "at": [
+        31.251,
+        121.448
+      ]
+    },
+    "ACR": {
+      "name": "Shanghai acrobatics show",
+      "icon": "🤸",
+      "blurb": "Acrobatics.",
+      "at": [
+        31.229,
+        121.453
+      ]
+    },
+    "WBD": {
+      "name": "West Bund galleries",
+      "icon": "🖼️",
+      "blurb": "Galleries.",
+      "at": [
+        31.175,
+        121.46
+      ]
+    },
+    "LON": {
+      "name": "Long Museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        31.173,
+        121.461
+      ]
+    },
+    "LHT": {
+      "name": "Longhua Temple",
+      "icon": "🏯",
+      "blurb": "A pagoda temple.",
+      "at": [
+        31.175,
+        121.45
+      ]
+    },
+    "PWR": {
+      "name": "Power Station of Art",
+      "icon": "🏭",
+      "blurb": "Art in a power station.",
+      "at": [
+        31.205,
+        121.495
+      ]
+    },
+    "SJB": {
+      "name": "Shengjianbao breakfast",
+      "icon": "🥟",
+      "blurb": "Pan-fried buns.",
+      "at": [
+        31.23,
+        121.47
+      ]
+    },
+    "HAI": {
+      "name": "Hairy crab dinner",
+      "icon": "🦀",
+      "blurb": "Hairy crab.",
+      "at": [
+        31.225,
+        121.48
+      ]
+    },
+    "WUJ": {
+      "name": "Wujiang Road snacks",
+      "icon": "🍢",
+      "blurb": "Snacks.",
+      "at": [
+        31.231,
+        121.465
+      ]
+    },
+    "DIS": {
+      "name": "Shanghai Disneyland",
+      "icon": "🏰",
+      "blurb": "Theme park.",
+      "at": [
+        31.144,
+        121.657
+      ]
+    },
+    "ZHU": {
+      "name": "Zhujiajiao water town",
+      "icon": "🛶",
+      "blurb": "Water town.",
+      "at": [
+        31.108,
+        121.05
+      ]
+    },
+    "QIB": {
+      "name": "Qibao old town",
+      "icon": "🏮",
+      "blurb": "Old town.",
+      "at": [
+        31.155,
+        121.35
+      ]
+    },
+    "SHE": {
+      "name": "Sheshan Cathedral",
+      "icon": "⛪",
+      "blurb": "Hilltop basilica.",
+      "at": [
+        31.096,
+        121.187
+      ]
+    },
+    "CHO": {
+      "name": "Chongming Island wetlands",
+      "icon": "🦢",
+      "blurb": "Wetlands.",
+      "at": [
+        31.51,
+        121.95
+      ]
+    },
+    "SUZ": {
+      "name": "Suzhou gardens",
+      "icon": "🏯",
+      "blurb": "Classical gardens.",
+      "at": [
+        31.324,
+        120.63
+      ]
+    },
+    "HAN": {
+      "name": "Hangzhou's West Lake",
+      "icon": "🏞️",
+      "blurb": "West Lake.",
+      "at": [
+        30.246,
+        120.15
+      ]
+    },
+    "ZHO": {
+      "name": "Zhouzhuang",
+      "icon": "🛶",
+      "blurb": "Water town.",
+      "at": [
+        31.117,
+        120.849
+      ]
+    },
+    "WUZ": {
+      "name": "Wuzhen",
+      "icon": "🛶",
+      "blurb": "Water town.",
+      "at": [
+        30.745,
+        120.488
+      ]
+    },
+    "NAN": {
+      "name": "Nanjing",
+      "icon": "🏯",
+      "blurb": "Old capital.",
+      "at": [
+        32.0603,
+        118.7969
+      ]
+    },
+    "PVG": {
+      "name": "Pudong Airport",
+      "icon": "✈️",
+      "blurb": "Shanghai's main airport.",
+      "at": [
+        31.1443,
+        121.8083
+      ]
+    },
+    "$MET": {
+      "name": "Shanghai Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$FER": {
+      "name": "Huangpu ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$SBT": {
+      "name": "Bund Sightseeing Tunnel",
+      "icon": "🌈",
+      "blurb": "Light-show tunnel."
+    },
+    "$CRH": {
+      "name": "High-speed rail from Hongqiao",
+      "icon": "🚄",
+      "blurb": "High-speed rail."
+    },
+    "$MGL": {
+      "name": "Maglev to Pudong Airport",
+      "icon": "🚄",
+      "blurb": "Maglev."
+    }
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "deck": "tunisia",
+  "title": "Tunisia",
+  "tiles": {
+    "TUN": {
+      "name": "Carthage Airport",
+      "icon": "✈️",
+      "blurb": "Tunisia's main airport, beside Tunis.",
+      "at": [
+        36.851,
+        10.2272
+      ]
+    },
+    "MED": {
+      "name": "Tunis medina",
+      "icon": "🏘️",
+      "blurb": "Tunis's walled maze of souks and palaces.",
+      "at": [
+        36.7985,
+        10.17
+      ]
+    },
+    "ZIT": {
+      "name": "Zitouna Mosque",
+      "icon": "🕌",
+      "blurb": "The great mosque at the medina's heart.",
+      "at": [
+        36.7975,
+        10.1712
+      ]
+    },
+    "SOU": {
+      "name": "Souks",
+      "icon": "🧺",
+      "blurb": "Covered souks.",
+      "at": [
+        36.798,
+        10.1715
+      ]
+    },
+    "BAR": {
+      "name": "Bardo Museum",
+      "icon": "🏛️",
+      "blurb": "Roman mosaics.",
+      "at": [
+        36.8094,
+        10.1342
+      ]
+    },
+    "CAR": {
+      "name": "Carthage",
+      "icon": "🏛️",
+      "blurb": "Ancient Carthage.",
+      "at": [
+        36.8528,
+        10.3233
+      ]
+    },
+    "ANT": {
+      "name": "Antonine Baths",
+      "icon": "🏛️",
+      "blurb": "Seaside baths.",
+      "at": [
+        36.858,
+        10.33
+      ]
+    },
+    "SID": {
+      "name": "Sidi Bou Said",
+      "icon": "🔵",
+      "blurb": "Blue-and-white village.",
+      "at": [
+        36.8703,
+        10.3414
+      ]
+    },
+    "CDN": {
+      "name": "Café des Nattes",
+      "icon": "🍵",
+      "blurb": "Mint tea café.",
+      "at": [
+        36.8705,
+        10.3418
+      ]
+    },
+    "MAR": {
+      "name": "La Marsa",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        36.878,
+        10.325
+      ]
+    },
+    "BRI": {
+      "name": "Brik and mint tea",
+      "icon": "🥟",
+      "blurb": "Street food.",
+      "at": [
+        36.801,
+        10.18
+      ]
+    },
+    "GAM": {
+      "name": "Gammarth",
+      "icon": "🏖️",
+      "blurb": "Resort.",
+      "at": [
+        36.91,
+        10.29
+      ]
+    },
+    "BIZ": {
+      "name": "Bizerte",
+      "icon": "⚓",
+      "blurb": "Harbor town.",
+      "at": [
+        37.2744,
+        9.8739
+      ]
+    },
+    "TAB": {
+      "name": "Tabarka",
+      "icon": "🤿",
+      "blurb": "Coral coast.",
+      "at": [
+        36.954,
+        8.758
+      ]
+    },
+    "AIN": {
+      "name": "Aïn Draham",
+      "icon": "🌲",
+      "blurb": "Cork-oak hills.",
+      "at": [
+        36.777,
+        8.687
+      ]
+    },
+    "BUL": {
+      "name": "Bulla Regia",
+      "icon": "🏛️",
+      "blurb": "Underground villas.",
+      "at": [
+        36.556,
+        8.755
+      ]
+    },
+    "DOU": {
+      "name": "Dougga",
+      "icon": "🏛️",
+      "blurb": "Roman town.",
+      "at": [
+        36.423,
+        9.219
+      ]
+    },
+    "ICH": {
+      "name": "Ichkeul lake",
+      "icon": "🦩",
+      "blurb": "Bird lake.",
+      "at": [
+        37.15,
+        9.67
+      ]
+    },
+    "CAP": {
+      "name": "Cap Bon",
+      "icon": "🌊",
+      "blurb": "Peninsula.",
+      "at": [
+        37.08,
+        11.04
+      ]
+    },
+    "KEL": {
+      "name": "Kelibia",
+      "icon": "🏰",
+      "blurb": "Fortress beach.",
+      "at": [
+        36.847,
+        11.094
+      ]
+    },
+    "NAB": {
+      "name": "Nabeul pottery",
+      "icon": "🏺",
+      "blurb": "Pottery.",
+      "at": [
+        36.456,
+        10.737
+      ]
+    },
+    "HAM": {
+      "name": "Hammamet",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        36.4,
+        10.6167
+      ]
+    },
+    "ZAG": {
+      "name": "Zaghouan water temple",
+      "icon": "🏛️",
+      "blurb": "Water temple.",
+      "at": [
+        36.394,
+        10.135
+      ]
+    },
+    "SOS": {
+      "name": "Sousse",
+      "icon": "🏘️",
+      "blurb": "Medina city.",
+      "at": [
+        35.8256,
+        10.636
+      ]
+    },
+    "RIB": {
+      "name": "Ribat of Sousse",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        35.827,
+        10.638
+      ]
+    },
+    "MON": {
+      "name": "Monastir",
+      "icon": "🏰",
+      "blurb": "Ribat fort.",
+      "at": [
+        35.778,
+        10.826
+      ]
+    },
+    "ELJ": {
+      "name": "El Jem amphitheatre",
+      "icon": "🏟️",
+      "blurb": "Colosseum.",
+      "at": [
+        35.2964,
+        10.7069
+      ]
+    },
+    "MAH": {
+      "name": "Mahdia",
+      "icon": "🏘️",
+      "blurb": "Fishing town.",
+      "at": [
+        35.5047,
+        11.0622
+      ]
+    },
+    "KAI": {
+      "name": "Kairouan",
+      "icon": "🕌",
+      "blurb": "Holy city.",
+      "at": [
+        35.6781,
+        10.0963
+      ]
+    },
+    "GMQ": {
+      "name": "Great Mosque of Kairouan",
+      "icon": "🕌",
+      "blurb": "Great Mosque.",
+      "at": [
+        35.681,
+        10.103
+      ]
+    },
+    "KAR": {
+      "name": "Kairouan carpets",
+      "icon": "🧶",
+      "blurb": "Carpets.",
+      "at": [
+        35.677,
+        10.1
+      ]
+    },
+    "SBE": {
+      "name": "Sbeitla",
+      "icon": "🏛️",
+      "blurb": "Roman temples.",
+      "at": [
+        35.235,
+        9.12
+      ]
+    },
+    "SFA": {
+      "name": "Sfax",
+      "icon": "🏙️",
+      "blurb": "Medina city.",
+      "at": [
+        34.7406,
+        10.7603
+      ]
+    },
+    "KER": {
+      "name": "Kerkennah Islands",
+      "icon": "🏝️",
+      "blurb": "Flat islands.",
+      "at": [
+        34.7,
+        11.2
+      ]
+    },
+    "DJE": {
+      "name": "Djerba",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        33.8076,
+        10.8451
+      ]
+    },
+    "GHR": {
+      "name": "El Ghriba synagogue",
+      "icon": "🕍",
+      "blurb": "Ancient synagogue.",
+      "at": [
+        33.814,
+        10.859
+      ]
+    },
+    "HOU": {
+      "name": "Houmt Souk",
+      "icon": "🧺",
+      "blurb": "Island town.",
+      "at": [
+        33.875,
+        10.857
+      ]
+    },
+    "ERR": {
+      "name": "Djerbahood street art",
+      "icon": "🎨",
+      "blurb": "Street art village.",
+      "at": [
+        33.82,
+        10.855
+      ]
+    },
+    "MAT": {
+      "name": "Matmata troglodyte homes",
+      "icon": "🕳️",
+      "blurb": "Cave homes.",
+      "at": [
+        33.544,
+        9.968
+      ]
+    },
+    "TOU": {
+      "name": "Toujane",
+      "icon": "🏘️",
+      "blurb": "Berber village.",
+      "at": [
+        33.47,
+        10.12
+      ]
+    },
+    "TAT": {
+      "name": "Tataouine",
+      "icon": "🏜️",
+      "blurb": "Desert town.",
+      "at": [
+        32.9297,
+        10.4518
+      ]
+    },
+    "KSA": {
+      "name": "Ksar Ouled Soltane",
+      "icon": "🏰",
+      "blurb": "Granary ksar.",
+      "at": [
+        32.79,
+        10.51
+      ]
+    },
+    "CHE": {
+      "name": "Chenini",
+      "icon": "🏘️",
+      "blurb": "Hilltop village.",
+      "at": [
+        32.91,
+        10.27
+      ]
+    },
+    "MEE": {
+      "name": "Medenine ksour",
+      "icon": "🏰",
+      "blurb": "Ksour.",
+      "at": [
+        33.354,
+        10.505
+      ]
+    },
+    "DOZ": {
+      "name": "Douz",
+      "icon": "🐪",
+      "blurb": "Sahara gateway.",
+      "at": [
+        33.457,
+        9.021
+      ]
+    },
+    "CAM": {
+      "name": "Camel trek into the Grand Erg",
+      "icon": "🐪",
+      "blurb": "Camel trek.",
+      "at": [
+        33.35,
+        9
+      ]
+    },
+    "KSG": {
+      "name": "Ksar Ghilane",
+      "icon": "🌴",
+      "blurb": "Desert oasis.",
+      "at": [
+        32.98,
+        9.63
+      ]
+    },
+    "CHO": {
+      "name": "Chott el Djerid",
+      "icon": "🧂",
+      "blurb": "Salt lake.",
+      "at": [
+        33.7,
+        8.4
+      ]
+    },
+    "TOZ": {
+      "name": "Tozeur",
+      "icon": "🌴",
+      "blurb": "Oasis town.",
+      "at": [
+        33.9197,
+        8.1335
+      ]
+    },
+    "PAL": {
+      "name": "Tozeur palm groves",
+      "icon": "🌴",
+      "blurb": "Palm groves.",
+      "at": [
+        33.91,
+        8.12
+      ]
+    },
+    "CHB": {
+      "name": "Chebika",
+      "icon": "💦",
+      "blurb": "Mountain oasis.",
+      "at": [
+        34.32,
+        7.93
+      ]
+    },
+    "TAM": {
+      "name": "Tamerza",
+      "icon": "💦",
+      "blurb": "Oasis waterfall.",
+      "at": [
+        34.38,
+        7.94
+      ]
+    },
+    "MID": {
+      "name": "Midès canyon",
+      "icon": "🏞️",
+      "blurb": "A canyon.",
+      "at": [
+        34.41,
+        7.91
+      ]
+    },
+    "ONG": {
+      "name": "Ong Jemel",
+      "icon": "🐫",
+      "blurb": "Camel rock.",
+      "at": [
+        33.98,
+        7.88
+      ]
+    },
+    "MOS": {
+      "name": "Mos Espa film set",
+      "icon": "🚀",
+      "blurb": "Film set.",
+      "at": [
+        33.994,
+        7.833
+      ]
+    },
+    "NEF": {
+      "name": "Nefta",
+      "icon": "🌴",
+      "blurb": "Sufi oasis.",
+      "at": [
+        33.873,
+        7.877
+      ]
+    },
+    "$LOU": {
+      "name": "Louage",
+      "icon": "🚐",
+      "blurb": "Shared taxi."
+    },
+    "$TRN": {
+      "name": "SNCFT train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$TGM": {
+      "name": "TGM light rail",
+      "icon": "🚆",
+      "blurb": "Light rail."
+    },
+    "$FER": {
+      "name": "Djerba ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "deck": "uzbekistan",
+  "title": "Uzbekistan",
+  "tiles": {
+    "TAS": {
+      "name": "Tashkent Airport",
+      "icon": "✈️",
+      "blurb": "Tashkent's airport.",
+      "at": [
+        41.2579,
+        69.2812
+      ]
+    },
+    "CHO": {
+      "name": "Chorsu Bazaar",
+      "icon": "🧺",
+      "blurb": "A blue-domed bazaar in Tashkent's old town.",
+      "at": [
+        41.327,
+        69.236
+      ]
+    },
+    "HAZ": {
+      "name": "Hazrati Imam complex",
+      "icon": "🕌",
+      "blurb": "Holds one of the oldest Qurans.",
+      "at": [
+        41.338,
+        69.24
+      ]
+    },
+    "MET": {
+      "name": "Metro stations",
+      "icon": "🚇",
+      "blurb": "Ornate metro.",
+      "at": [
+        41.311,
+        69.279
+      ]
+    },
+    "AMR": {
+      "name": "Amir Timur Square",
+      "icon": "🐎",
+      "blurb": "Timur on horseback.",
+      "at": [
+        41.311,
+        69.2797
+      ]
+    },
+    "APL": {
+      "name": "Applied Arts Museum",
+      "icon": "🏺",
+      "blurb": "Applied arts.",
+      "at": [
+        41.3,
+        69.27
+      ]
+    },
+    "NAV": {
+      "name": "Navoi Theatre",
+      "icon": "🎭",
+      "blurb": "Opera.",
+      "at": [
+        41.306,
+        69.27
+      ]
+    },
+    "PLO": {
+      "name": "Central Asian Plov Centre",
+      "icon": "🍚",
+      "blurb": "Plov.",
+      "at": [
+        41.33,
+        69.29
+      ]
+    },
+    "TVT": {
+      "name": "TV Tower",
+      "icon": "🗼",
+      "blurb": "TV tower.",
+      "at": [
+        41.345,
+        69.285
+      ]
+    },
+    "MAG": {
+      "name": "Magic City",
+      "icon": "🏰",
+      "blurb": "Theme park.",
+      "at": [
+        41.303,
+        69.247
+      ]
+    },
+    "CHI": {
+      "name": "Chimgan",
+      "icon": "🏔️",
+      "blurb": "Mountains.",
+      "at": [
+        41.55,
+        70.02
+      ]
+    },
+    "CHR": {
+      "name": "Charvak reservoir",
+      "icon": "🏞️",
+      "blurb": "Reservoir.",
+      "at": [
+        41.63,
+        70.05
+      ]
+    },
+    "AMI": {
+      "name": "Amirsoy",
+      "icon": "⛷️",
+      "blurb": "Ski resort.",
+      "at": [
+        41.5,
+        70
+      ]
+    },
+    "SKD": {
+      "name": "Samarkand Airport",
+      "icon": "✈️",
+      "blurb": "Samarkand's airport.",
+      "at": [
+        39.7005,
+        66.9838
+      ]
+    },
+    "REG": {
+      "name": "Registan",
+      "icon": "🕌",
+      "blurb": "Three madrasas.",
+      "at": [
+        39.6547,
+        66.9758
+      ]
+    },
+    "RLS": {
+      "name": "Registan light show",
+      "icon": "🌙",
+      "blurb": "Light show.",
+      "at": [
+        39.6545,
+        66.9755
+      ]
+    },
+    "SHZ": {
+      "name": "Shah-i-Zinda",
+      "icon": "🕌",
+      "blurb": "Tiled necropolis.",
+      "at": [
+        39.6628,
+        66.9878
+      ]
+    },
+    "BIB": {
+      "name": "Bibi-Khanym Mosque",
+      "icon": "🕌",
+      "blurb": "Giant mosque.",
+      "at": [
+        39.6608,
+        66.9792
+      ]
+    },
+    "GUR": {
+      "name": "Gur-e-Amir",
+      "icon": "🕌",
+      "blurb": "Timur's tomb.",
+      "at": [
+        39.6484,
+        66.969
+      ]
+    },
+    "SIY": {
+      "name": "Siyob Bazaar",
+      "icon": "🧺",
+      "blurb": "Bazaar.",
+      "at": [
+        39.662,
+        66.981
+      ]
+    },
+    "ULU": {
+      "name": "Ulugh Beg Observatory",
+      "icon": "🔭",
+      "blurb": "Observatory.",
+      "at": [
+        39.6748,
+        67.0052
+      ]
+    },
+    "AFR": {
+      "name": "Afrasiyab",
+      "icon": "🏺",
+      "blurb": "Ancient city.",
+      "at": [
+        39.67,
+        66.99
+      ]
+    },
+    "MEO": {
+      "name": "Meros paper mill",
+      "icon": "📜",
+      "blurb": "Paper mill.",
+      "at": [
+        39.68,
+        67.07
+      ]
+    },
+    "KON": {
+      "name": "Konigil village",
+      "icon": "🏡",
+      "blurb": "Village.",
+      "at": [
+        39.682,
+        67.075
+      ]
+    },
+    "NON": {
+      "name": "Samarkand bread",
+      "icon": "🍞",
+      "blurb": "Bread.",
+      "at": [
+        39.6622,
+        66.9805
+      ]
+    },
+    "URG": {
+      "name": "Urgut market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        39.42,
+        67.24
+      ]
+    },
+    "SHA": {
+      "name": "Shahrisabz",
+      "icon": "🏰",
+      "blurb": "Timur's hometown.",
+      "at": [
+        39.0566,
+        66.832
+      ]
+    },
+    "AKS": {
+      "name": "Ak-Saray Palace",
+      "icon": "🏰",
+      "blurb": "Palace ruins.",
+      "at": [
+        39.059,
+        66.829
+      ]
+    },
+    "BHK": {
+      "name": "Bukhara Airport",
+      "icon": "✈️",
+      "blurb": "Bukhara's airport.",
+      "at": [
+        39.775,
+        64.4833
+      ]
+    },
+    "LYA": {
+      "name": "Lyabi-Hauz",
+      "icon": "🌳",
+      "blurb": "Pool square.",
+      "at": [
+        39.7738,
+        64.4206
+      ]
+    },
+    "POI": {
+      "name": "Po-i-Kalyan",
+      "icon": "🗼",
+      "blurb": "Great minaret.",
+      "at": [
+        39.7759,
+        64.4146
+      ]
+    },
+    "ARK": {
+      "name": "Ark fortress",
+      "icon": "🏰",
+      "blurb": "Fortress.",
+      "at": [
+        39.7778,
+        64.4108
+      ]
+    },
+    "CHM": {
+      "name": "Chor Minor",
+      "icon": "🕌",
+      "blurb": "Four minarets.",
+      "at": [
+        39.7745,
+        64.428
+      ]
+    },
+    "SAM": {
+      "name": "Samanid Mausoleum",
+      "icon": "🕌",
+      "blurb": "Brick mausoleum.",
+      "at": [
+        39.777,
+        64.401
+      ]
+    },
+    "TOK": {
+      "name": "Trading domes",
+      "icon": "🧺",
+      "blurb": "Trading domes.",
+      "at": [
+        39.7745,
+        64.417
+      ]
+    },
+    "MIR": {
+      "name": "Mir-i-Arab Madrasa",
+      "icon": "🕌",
+      "blurb": "Madrasa.",
+      "at": [
+        39.7765,
+        64.415
+      ]
+    },
+    "HAM": {
+      "name": "Hammam",
+      "icon": "♨️",
+      "blurb": "Bathhouse.",
+      "at": [
+        39.774,
+        64.418
+      ]
+    },
+    "PUP": {
+      "name": "Puppet theatre",
+      "icon": "🎭",
+      "blurb": "Puppets.",
+      "at": [
+        39.7735,
+        64.42
+      ]
+    },
+    "SIT": {
+      "name": "Sitorai Mohi-Hosa",
+      "icon": "🏰",
+      "blurb": "Summer palace.",
+      "at": [
+        39.81,
+        64.438
+      ]
+    },
+    "BAH": {
+      "name": "Bahouddin Naqshband",
+      "icon": "🕌",
+      "blurb": "Sufi shrine.",
+      "at": [
+        39.802,
+        64.538
+      ]
+    },
+    "NUR": {
+      "name": "Nurata",
+      "icon": "🏘️",
+      "blurb": "Mountain town.",
+      "at": [
+        40.56,
+        65.69
+      ]
+    },
+    "YUR": {
+      "name": "Yurt camp at Aydarkul",
+      "icon": "⛺",
+      "blurb": "Yurt camp.",
+      "at": [
+        40.85,
+        66.7
+      ]
+    },
+    "CAM": {
+      "name": "Camel ride",
+      "icon": "🐫",
+      "blurb": "Camel ride.",
+      "at": [
+        40.84,
+        66.68
+      ]
+    },
+    "UGC": {
+      "name": "Urgench Airport",
+      "icon": "✈️",
+      "blurb": "Urgench's airport.",
+      "at": [
+        41.5843,
+        60.6417
+      ]
+    },
+    "ICH": {
+      "name": "Itchan Kala",
+      "icon": "🏰",
+      "blurb": "Walled city.",
+      "at": [
+        41.3783,
+        60.3639
+      ]
+    },
+    "KAL": {
+      "name": "Kalta Minor",
+      "icon": "🗼",
+      "blurb": "Unfinished minaret.",
+      "at": [
+        41.3785,
+        60.359
+      ]
+    },
+    "ISL": {
+      "name": "Islam Khodja minaret",
+      "icon": "🗼",
+      "blurb": "Tall minaret.",
+      "at": [
+        41.3765,
+        60.362
+      ]
+    },
+    "TAH": {
+      "name": "Tash-Hauli Palace",
+      "icon": "🏰",
+      "blurb": "A palace.",
+      "at": [
+        41.379,
+        60.365
+      ]
+    },
+    "DJU": {
+      "name": "Djuma Mosque",
+      "icon": "🕌",
+      "blurb": "Pillared mosque.",
+      "at": [
+        41.3787,
+        60.362
+      ]
+    },
+    "SUN": {
+      "name": "Sunset from the walls",
+      "icon": "🌅",
+      "blurb": "Sunset walls.",
+      "at": [
+        41.377,
+        60.358
+      ]
+    },
+    "ELL": {
+      "name": "Elliq Qala desert fortresses",
+      "icon": "🏜️",
+      "blurb": "Desert fortresses.",
+      "at": [
+        41.9,
+        60.9
+      ]
+    },
+    "NUK": {
+      "name": "Nukus",
+      "icon": "🏙️",
+      "blurb": "Karakalpak capital.",
+      "at": [
+        42.46,
+        59.6
+      ]
+    },
+    "SAV": {
+      "name": "Savitsky Museum",
+      "icon": "🖼️",
+      "blurb": "Banned art.",
+      "at": [
+        42.462,
+        59.61
+      ]
+    },
+    "MOY": {
+      "name": "Moynaq ship graveyard",
+      "icon": "🚢",
+      "blurb": "Ship graveyard.",
+      "at": [
+        43.77,
+        59.02
+      ]
+    },
+    "ARA": {
+      "name": "Aral Sea",
+      "icon": "🏞️",
+      "blurb": "Vanishing sea.",
+      "at": [
+        44.5,
+        58.5
+      ]
+    },
+    "MIZ": {
+      "name": "Mizdakhan",
+      "icon": "🪦",
+      "blurb": "Necropolis.",
+      "at": [
+        42.38,
+        59.45
+      ]
+    },
+    "FER": {
+      "name": "Fergana",
+      "icon": "🏞️",
+      "blurb": "Valley.",
+      "at": [
+        40.3864,
+        71.7864
+      ]
+    },
+    "MAR": {
+      "name": "Margilan silk",
+      "icon": "🧵",
+      "blurb": "Silk.",
+      "at": [
+        40.471,
+        71.725
+      ]
+    },
+    "RIS": {
+      "name": "Rishtan ceramics",
+      "icon": "🏺",
+      "blurb": "Ceramics.",
+      "at": [
+        40.356,
+        71.285
+      ]
+    },
+    "KOK": {
+      "name": "Kokand Khudayar Khan Palace",
+      "icon": "🏰",
+      "blurb": "Khan's palace.",
+      "at": [
+        40.5286,
+        70.9425
+      ]
+    },
+    "AND": {
+      "name": "Andijan",
+      "icon": "🏙️",
+      "blurb": "Valley city.",
+      "at": [
+        40.7821,
+        72.3442
+      ]
+    },
+    "$AFR": {
+      "name": "Afrosiyob high-speed train",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$SHA": {
+      "name": "Shared taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxi."
+    },
+    "$SLP": {
+      "name": "Sleeper train",
+      "icon": "🚂",
+      "blurb": "Sleeper."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

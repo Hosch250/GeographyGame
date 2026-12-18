@@ -7,13 +7,13 @@ export const meta = {
   title: 'Bolivia',
   tripDays: 8,
   templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   laPaz: [
-    ['LPB', 'El Alto Airport', 0.5, 3],
-    ['WIT', 'Witches\' Market', 0.5, 3],
+    ['LPB', 'El Alto Airport', 0.5, 2],
+    ['WIT', 'Witches\' Market', 0.5, 2],
     ['TEL', 'Mi Teleférico', 0.5, 2],
     ['CHO', 'Cholita wrestling', 0.5, 2, 'pm'],
     ['PMU', 'Plaza Murillo', 0.5, 2],
@@ -35,9 +35,9 @@ export const areas = {
     ['MIR', 'Salt flat mirror at sunset', 0.5, 2, 'pm'],
     ['TRA', 'Train cemetery', 0.5, 2],
     ['INC', 'Isla Incahuasi cacti', 0.5, 2],
-    ['COL', 'Laguna Colorada flamingos', 1, 3],
-    ['VER', 'Laguna Verde', 1, 3],
-    ['SDM', 'Sol de Mañana geysers', 1, 3],
+    ['COL', 'Laguna Colorada flamingos', 1, 2],
+    ['VER', 'Laguna Verde', 1, 2],
+    ['SDM', 'Sol de Mañana geysers', 1, 2],
     ['ARB', 'Árbol de Piedra', 0.5, 2],
     ['DAL', 'Salvador Dalí Desert', 1, 2],
     ['POL', 'Polques hot springs', 0.5, 2],
@@ -45,27 +45,27 @@ export const areas = {
     ['SAL', 'Salt hotel night', 0.5, 2, 'pm'],
   ],
   potosiAndSucre: [
-    ['POT', 'Potosí silver mines', 1, 2],
+    ['POT', 'Potosí silver mines', 1, 3],
     ['CDM', 'Casa de la Moneda', 0.5, 2],
-    ['SUC', 'Sucre\'s white city', 1, 2],
+    ['SUC', 'Sucre\'s white city', 1, 3],
     ['REC', 'Recoleta viewpoint', 0.5, 2, 'pm'],
     ['DIN', 'Dinosaur footprints', 0.5, 2],
     ['TAR', 'Tarabuco market', 1, 2],
     ['MAR', 'Maragua crater', 1, 2],
   ],
   cochabambaAndTheCentre: [
-    ['CBB', 'Cochabamba Cristo de la Concordia', 1, 2],
+    ['CBB', 'Cochabamba Cristo de la Concordia', 1, 3],
     ['TOR', 'Torotoro dinosaur canyons', 1, 2],
     ['INA', 'Incallajta', 1, 2],
     ['ORU', 'Oruro Carnival', 1, 2],
     ['SAJ', 'Sajama', 1, 2],
   ],
   lowlands: [
-    ['SCZ', 'Santa Cruz', 1, 2],
+    ['SCZ', 'Santa Cruz', 1, 3],
     ['SAM', 'Samaipata and El Fuerte', 1, 2],
-    ['AMB', 'Amboró cloud forest', 1, 2],
-    ['JES', 'Jesuit missions of Chiquitos', 1, 2],
-    ['RUR', 'Rurrenabaque', 1, 2],
+    ['AMB', 'Amboró cloud forest', 1, 3],
+    ['JES', 'Jesuit missions of Chiquitos', 1, 3],
+    ['RUR', 'Rurrenabaque', 1, 3],
     ['MAD', 'Madidi jungle', 1, 2],
     ['PAM', 'Pampas wildlife tour', 1, 2],
     ['NKM', 'Noel Kempff Mercado', 1, 2],
@@ -79,8 +79,8 @@ export const areas = {
     ['API', 'Api morado', 0.5, 2, 'am'],
   ],
   transport: [
-    ['$FLT', 'BoA domestic flight', 0.5, 2],
-    ['$BUS', 'Overnight bus', 0.5, 2],
+    ['$FLT', 'BoA domestic flight', 0.5, 3],
+    ['$BUS', 'Overnight bus', 0.5, 3],
     ['$JEE', 'Salt flat 4x4', 0.5, 2],
     ['$CAB', 'Teleférico', 0.5, 2],
     ['$TRN', 'Uyuni train', 0.5, 2],
@@ -110,4 +110,15 @@ export const links = [
   ['$TRN', 'ORU'], ['$TRN', 'UYU'], ['$TRN', 'TUP'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['TUP', 'UYU'], ['LPB', 'WIT'], ['UYU', 'VER'], ['COL', 'UYU'], ['LPB', 'TEL'], ['SDM', 'UYU'], ['LPB', 'PMU'], ['MIR', 'TUP'],
+  ['LPB', 'MOO'], ['TRA', 'UYU'], ['INC', 'TUP'], ['LPB', 'TIW'], ['COL', 'TUP'], ['ARB', 'UYU'], ['COR', 'LPB'], ['SDM', 'VER'],
+  ['DAL', 'UYU'], ['POL', 'TUP'], ['TEL', 'WIT'], ['MIR', 'SAL'], ['CHO', 'LPB'], ['PMU', 'WIT'], ['MOO', 'TIW'], ['DEA', 'HUA'],
+  ['CHA', 'COR'], ['TRA', 'VER'], ['INC', 'UYU'], ['COL', 'SDM'], ['ARB', 'DAL'], ['POL', 'SAL'], ['TRA', 'TUP'], ['LPB', 'RUR'],
+  ['TEL', 'TIW'], ['CHO', 'WIT'], ['MOO', 'PMU'], ['CHA', 'DEA'], ['COR', 'HUA'], ['MIR', 'UYU'], ['INC', 'VER'], ['COL', 'DAL'],
+  ['SDM', 'TUP'], ['ARB', 'POL'], ['POT', 'SUC'], ['INC', 'SAL'], ['SAM', 'SCZ'], ['LPB', 'ORU'], ['CHO', 'TEL'], ['PMU', 'TIW'],
+  ['MOO', 'WIT'], ['CHA', 'HUA'], ['COR', 'DEA'], ['MIR', 'TRA'], ['COL', 'VER'], ['ARB', 'SDM'], ['DAL', 'POL'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

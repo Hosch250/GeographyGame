@@ -1,0 +1,544 @@
+{
+  "deck": "guatemala",
+  "title": "Guatemala",
+  "tiles": {
+    "GUA": {
+      "name": "La Aurora Airport",
+      "icon": "✈️",
+      "blurb": "La Aurora International, in the middle of Guatemala City.",
+      "at": [
+        14.5833,
+        -90.5275
+      ]
+    },
+    "CEN": {
+      "name": "Historic centre",
+      "icon": "🏛️",
+      "blurb": "Guatemala City's old core around the Plaza de la Constitución.",
+      "at": [
+        14.642,
+        -90.513
+      ]
+    },
+    "NAT": {
+      "name": "National Palace",
+      "icon": "🏛️",
+      "blurb": "A green-stone palace where the 1996 peace accords were signed.",
+      "at": [
+        14.643,
+        -90.513
+      ]
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "A neoclassical cathedral facing the main square.",
+      "at": [
+        14.6415,
+        -90.512
+      ]
+    },
+    "CEM": {
+      "name": "Central Market",
+      "icon": "🧺",
+      "blurb": "An underground market of textiles and food.",
+      "at": [
+        14.641,
+        -90.511
+      ]
+    },
+    "IXC": {
+      "name": "Ixchel Textile Museum",
+      "icon": "🧶",
+      "blurb": "Mayan weaving from across the highlands.",
+      "at": [
+        14.605,
+        -90.505
+      ]
+    },
+    "POP": {
+      "name": "Popol Vuh Museum",
+      "icon": "🏺",
+      "blurb": "Pre-Columbian ceramics and colonial art.",
+      "at": [
+        14.604,
+        -90.506
+      ]
+    },
+    "ZON": {
+      "name": "Zona 4",
+      "icon": "🎨",
+      "blurb": "A district of murals, cafés and breweries.",
+      "at": [
+        14.618,
+        -90.514
+      ]
+    },
+    "KAM": {
+      "name": "Kaminaljuyú",
+      "icon": "🏛️",
+      "blurb": "Mayan mounds inside the city.",
+      "at": [
+        14.626,
+        -90.552
+      ]
+    },
+    "ANT": {
+      "name": "Antigua's Parque Central",
+      "icon": "⛲",
+      "blurb": "Antigua's leafy main square, ringed by volcanoes.",
+      "at": [
+        14.557,
+        -90.734
+      ]
+    },
+    "ARC": {
+      "name": "Santa Catalina Arch",
+      "icon": "🌉",
+      "blurb": "A yellow arch with Volcán de Agua behind.",
+      "at": [
+        14.56,
+        -90.734
+      ]
+    },
+    "MER": {
+      "name": "La Merced",
+      "icon": "⛪",
+      "blurb": "A yellow baroque church with white plasterwork.",
+      "at": [
+        14.562,
+        -90.735
+      ]
+    },
+    "ACR": {
+      "name": "Antigua Cathedral ruins",
+      "icon": "🏚️",
+      "blurb": "Ruins of a cathedral toppled by earthquakes.",
+      "at": [
+        14.5565,
+        -90.7325
+      ]
+    },
+    "CER": {
+      "name": "Cerro de la Cruz",
+      "icon": "✝️",
+      "blurb": "A cross on a hill over the town.",
+      "at": [
+        14.565,
+        -90.73
+      ]
+    },
+    "CHO": {
+      "name": "ChocoMuseo",
+      "icon": "🍫",
+      "blurb": "Make chocolate from cacao beans.",
+      "at": [
+        14.558,
+        -90.736
+      ]
+    },
+    "COF": {
+      "name": "Coffee farm",
+      "icon": "☕",
+      "blurb": "Volcanic soil coffee.",
+      "at": [
+        14.57,
+        -90.74
+      ]
+    },
+    "JAD": {
+      "name": "Jade factory",
+      "icon": "💚",
+      "blurb": "Mayan jade carving.",
+      "at": [
+        14.559,
+        -90.733
+      ]
+    },
+    "SEM": {
+      "name": "Semana Santa processions",
+      "icon": "✝️",
+      "blurb": "Easter processions over flower carpets.",
+      "at": [
+        14.5575,
+        -90.7345
+      ]
+    },
+    "ALF": {
+      "name": "Alfombras carpets",
+      "icon": "🌸",
+      "blurb": "Carpets of dyed sawdust and petals.",
+      "at": [
+        14.558,
+        -90.733
+      ]
+    },
+    "MAR": {
+      "name": "Antigua market",
+      "icon": "🧺",
+      "blurb": "A big local market.",
+      "at": [
+        14.559,
+        -90.74
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar facing Volcán de Agua",
+      "icon": "🍹",
+      "blurb": "A drink facing a perfect cone.",
+      "at": [
+        14.5585,
+        -90.735
+      ]
+    },
+    "SPA": {
+      "name": "Spanish school",
+      "icon": "📚",
+      "blurb": "Learn Spanish.",
+      "at": [
+        14.556,
+        -90.735
+      ]
+    },
+    "PAC": {
+      "name": "Pacaya volcano hike",
+      "icon": "🌋",
+      "blurb": "Roast marshmallows on lava.",
+      "at": [
+        14.3812,
+        -90.601
+      ]
+    },
+    "ACA": {
+      "name": "Acatenango overnight",
+      "icon": "⛺",
+      "blurb": "Camp facing an erupting volcano.",
+      "at": [
+        14.501,
+        -90.876
+      ]
+    },
+    "FUE": {
+      "name": "Fuego eruptions at night",
+      "icon": "🌋",
+      "blurb": "Lava bursts at night.",
+      "at": [
+        14.473,
+        -90.88
+      ]
+    },
+    "HOB": {
+      "name": "Hobbitenango",
+      "icon": "🏡",
+      "blurb": "Hobbit houses on a hill.",
+      "at": [
+        14.54,
+        -90.7
+      ]
+    },
+    "CIU": {
+      "name": "San Juan del Obispo",
+      "icon": "⛪",
+      "blurb": "A village with views.",
+      "at": [
+        14.525,
+        -90.73
+      ]
+    },
+    "PAN": {
+      "name": "Panajachel",
+      "icon": "🏞️",
+      "blurb": "The gateway to Lake Atitlán.",
+      "at": [
+        14.74,
+        -91.16
+      ]
+    },
+    "SPL": {
+      "name": "San Pedro La Laguna",
+      "icon": "🛶",
+      "blurb": "A backpacker village on the lake.",
+      "at": [
+        14.693,
+        -91.273
+      ]
+    },
+    "SJL": {
+      "name": "San Juan La Laguna weavers",
+      "icon": "🧶",
+      "blurb": "Cooperatives of natural dyes.",
+      "at": [
+        14.695,
+        -91.285
+      ]
+    },
+    "SMA": {
+      "name": "San Marcos yoga",
+      "icon": "🧘",
+      "blurb": "A spiritual retreat village.",
+      "at": [
+        14.725,
+        -91.258
+      ]
+    },
+    "SAN": {
+      "name": "Santiago Atitlán and Maximón",
+      "icon": "🚬",
+      "blurb": "A cigar-smoking folk saint.",
+      "at": [
+        14.637,
+        -91.229
+      ]
+    },
+    "IND": {
+      "name": "Indian Nose sunrise",
+      "icon": "🌄",
+      "blurb": "Dawn over the lake's volcanoes.",
+      "at": [
+        14.715,
+        -91.29
+      ]
+    },
+    "KAY": {
+      "name": "Atitlán kayak",
+      "icon": "🛶",
+      "blurb": "Paddle the lake.",
+      "at": [
+        14.72,
+        -91.22
+      ]
+    },
+    "CHI": {
+      "name": "Chichicastenango market",
+      "icon": "🧺",
+      "blurb": "A huge Mayan market.",
+      "at": [
+        14.944,
+        -91.11
+      ]
+    },
+    "XEL": {
+      "name": "Quetzaltenango",
+      "icon": "🏛️",
+      "blurb": "Guatemala's second city.",
+      "at": [
+        14.834,
+        -91.518
+      ]
+    },
+    "FGH": {
+      "name": "Fuentes Georginas hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs in a cloud forest.",
+      "at": [
+        14.755,
+        -91.48
+      ]
+    },
+    "TAJ": {
+      "name": "Tajumulco",
+      "icon": "🏔️",
+      "blurb": "Central America's highest peak.",
+      "at": [
+        15.034,
+        -91.903
+      ]
+    },
+    "TOD": {
+      "name": "Todos Santos Cuchumatán",
+      "icon": "🐎",
+      "blurb": "A Mam village of horse races.",
+      "at": [
+        15.507,
+        -91.605
+      ]
+    },
+    "NEB": {
+      "name": "Nebaj",
+      "icon": "⛰️",
+      "blurb": "An Ixil highland town.",
+      "at": [
+        15.405,
+        -91.147
+      ]
+    },
+    "FRS": {
+      "name": "Flores",
+      "icon": "🏝️",
+      "blurb": "An island town on a lake.",
+      "at": [
+        16.93,
+        -89.89
+      ]
+    },
+    "TIK": {
+      "name": "Tikal",
+      "icon": "🛕",
+      "blurb": "Mayan temples in the jungle.",
+      "at": [
+        17.222,
+        -89.6237
+      ]
+    },
+    "TSN": {
+      "name": "Tikal sunrise",
+      "icon": "🌄",
+      "blurb": "Howler monkeys at dawn.",
+      "at": [
+        17.223,
+        -89.625
+      ]
+    },
+    "TEM": {
+      "name": "Temple IV",
+      "icon": "🛕",
+      "blurb": "The tallest temple.",
+      "at": [
+        17.223,
+        -89.628
+      ]
+    },
+    "YAX": {
+      "name": "Yaxhá sunset",
+      "icon": "🌅",
+      "blurb": "Ruins by a lagoon.",
+      "at": [
+        17.076,
+        -89.402
+      ]
+    },
+    "MIR": {
+      "name": "El Mirador trek",
+      "icon": "🥾",
+      "blurb": "A multi-day trek to a giant pyramid.",
+      "at": [
+        17.755,
+        -89.92
+      ]
+    },
+    "CEI": {
+      "name": "Ceibal",
+      "icon": "🗿",
+      "blurb": "Carved stelae on a river.",
+      "at": [
+        16.51,
+        -90.06
+      ]
+    },
+    "UAX": {
+      "name": "Uaxactún",
+      "icon": "🛕",
+      "blurb": "An astronomical complex.",
+      "at": [
+        17.393,
+        -89.634
+      ]
+    },
+    "SCP": {
+      "name": "Semuc Champey pools",
+      "icon": "🏞️",
+      "blurb": "Turquoise pools on a bridge.",
+      "at": [
+        15.534,
+        -89.958
+      ]
+    },
+    "KAN": {
+      "name": "K'an Ba caves",
+      "icon": "🕯️",
+      "blurb": "Caves by candlelight.",
+      "at": [
+        15.532,
+        -89.96
+      ]
+    },
+    "LAN": {
+      "name": "Lanquín",
+      "icon": "🛖",
+      "blurb": "A jungle village.",
+      "at": [
+        15.576,
+        -89.98
+      ]
+    },
+    "RIO": {
+      "name": "Río Dulce",
+      "icon": "🛥️",
+      "blurb": "A jungle river.",
+      "at": [
+        15.65,
+        -88.99
+      ]
+    },
+    "LIV": {
+      "name": "Lívingston",
+      "icon": "🌴",
+      "blurb": "A Garífuna town.",
+      "at": [
+        15.827,
+        -88.75
+      ]
+    },
+    "CAS": {
+      "name": "Castillo de San Felipe",
+      "icon": "🏰",
+      "blurb": "A Spanish fort.",
+      "at": [
+        15.637,
+        -89
+      ]
+    },
+    "QUI": {
+      "name": "Quiriguá",
+      "icon": "🗿",
+      "blurb": "Tall Mayan stelae.",
+      "at": [
+        15.269,
+        -89.04
+      ]
+    },
+    "COP": {
+      "name": "Copán, Honduras",
+      "icon": "🗿",
+      "blurb": "Carved Mayan sculpture.",
+      "at": [
+        14.84,
+        -89.142
+      ]
+    },
+    "MON": {
+      "name": "Monterrico turtles",
+      "icon": "🐢",
+      "blurb": "Baby turtle releases.",
+      "at": [
+        13.895,
+        -90.48
+      ]
+    },
+    "$CHB": {
+      "name": "Chicken bus",
+      "icon": "🚌",
+      "blurb": "Painted school buses."
+    },
+    "$SHU": {
+      "name": "Tourist shuttle",
+      "icon": "🚐",
+      "blurb": "Tourist vans."
+    },
+    "$LAN": {
+      "name": "Lancha",
+      "icon": "🚤",
+      "blurb": "Boats."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuks."
+    },
+    "$FLT": {
+      "name": "Flight to Flores",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

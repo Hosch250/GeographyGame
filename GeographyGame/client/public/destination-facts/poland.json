@@ -1,0 +1,571 @@
+{
+  "deck": "poland",
+  "title": "Poland",
+  "tiles": {
+    "WAW": {
+      "name": "Chopin Airport",
+      "icon": "✈️",
+      "blurb": "Warsaw Chopin Airport, Poland's busiest.",
+      "at": [
+        52.1657,
+        20.9671
+      ]
+    },
+    "OLD": {
+      "name": "Old Town and Castle Square",
+      "icon": "🏘️",
+      "blurb": "Warsaw's old town, rebuilt brick by brick after WWII.",
+      "at": [
+        52.2497,
+        21.0122
+      ]
+    },
+    "ROY": {
+      "name": "Royal Castle",
+      "icon": "🏰",
+      "blurb": "The reconstructed royal castle.",
+      "at": [
+        52.2479,
+        21.0153
+      ]
+    },
+    "UPR": {
+      "name": "Warsaw Uprising Museum",
+      "icon": "🪖",
+      "blurb": "The 1944 uprising against the Nazis.",
+      "at": [
+        52.2323,
+        20.9808
+      ]
+    },
+    "POL": {
+      "name": "POLIN Museum",
+      "icon": "🕍",
+      "blurb": "1,000 years of Polish Jewish history.",
+      "at": [
+        52.2496,
+        20.993
+      ]
+    },
+    "PKN": {
+      "name": "Palace of Culture view",
+      "icon": "🏙️",
+      "blurb": "A Stalinist skyscraper's terrace.",
+      "at": [
+        52.2318,
+        21.006
+      ]
+    },
+    "LAZ": {
+      "name": "Łazienki Park",
+      "icon": "🦚",
+      "blurb": "A palace on the water.",
+      "at": [
+        52.215,
+        21.035
+      ]
+    },
+    "CHO": {
+      "name": "Chopin concert",
+      "icon": "🎹",
+      "blurb": "Chopin under his statue.",
+      "at": [
+        52.2145,
+        21.027
+      ]
+    },
+    "WIL": {
+      "name": "Wilanów Palace",
+      "icon": "🏰",
+      "blurb": "A baroque royal palace.",
+      "at": [
+        52.165,
+        21.09
+      ]
+    },
+    "PRA": {
+      "name": "Praga district",
+      "icon": "🏘️",
+      "blurb": "Gritty, artsy district.",
+      "at": [
+        52.255,
+        21.035
+      ]
+    },
+    "VOD": {
+      "name": "Vodka tasting",
+      "icon": "🥃",
+      "blurb": "Polish vodka.",
+      "at": [
+        52.245,
+        21.045
+      ]
+    },
+    "MLE": {
+      "name": "Milk bar lunch",
+      "icon": "🥟",
+      "blurb": "Cheap pierogi.",
+      "at": [
+        52.24,
+        21.015
+      ]
+    },
+    "COP": {
+      "name": "Copernicus Science Centre",
+      "icon": "🔬",
+      "blurb": "Science center.",
+      "at": [
+        52.2419,
+        21.0287
+      ]
+    },
+    "KRK": {
+      "name": "Balice Airport",
+      "icon": "✈️",
+      "blurb": "Kraków's airport.",
+      "at": [
+        50.0777,
+        19.7848
+      ]
+    },
+    "RYN": {
+      "name": "Rynek Główny",
+      "icon": "🏛️",
+      "blurb": "Europe's largest medieval square.",
+      "at": [
+        50.0617,
+        19.9373
+      ]
+    },
+    "CLO": {
+      "name": "Cloth Hall",
+      "icon": "🛍️",
+      "blurb": "Amber stalls.",
+      "at": [
+        50.0616,
+        19.9373
+      ]
+    },
+    "WAE": {
+      "name": "Wawel Castle",
+      "icon": "🏰",
+      "blurb": "A royal castle.",
+      "at": [
+        50.054,
+        19.9354
+      ]
+    },
+    "MAR": {
+      "name": "St. Mary's Basilica and trumpet",
+      "icon": "🎺",
+      "blurb": "An hourly trumpet call.",
+      "at": [
+        50.0616,
+        19.9394
+      ]
+    },
+    "KAZ": {
+      "name": "Kazimierz",
+      "icon": "🕍",
+      "blurb": "The Jewish quarter.",
+      "at": [
+        50.051,
+        19.945
+      ]
+    },
+    "SCH": {
+      "name": "Schindler's Factory",
+      "icon": "🏭",
+      "blurb": "Kraków under occupation.",
+      "at": [
+        50.0475,
+        19.9615
+      ]
+    },
+    "ZAP": {
+      "name": "Zapiekanka at Plac Nowy",
+      "icon": "🍕",
+      "blurb": "Toasted baguette.",
+      "at": [
+        50.0505,
+        19.9455
+      ]
+    },
+    "NOW": {
+      "name": "Nowa Huta",
+      "icon": "🏭",
+      "blurb": "Socialist town.",
+      "at": [
+        50.072,
+        20.038
+      ]
+    },
+    "WIE": {
+      "name": "Wieliczka Salt Mine",
+      "icon": "🧂",
+      "blurb": "Salt chapels.",
+      "at": [
+        49.9833,
+        20.055
+      ]
+    },
+    "AUS": {
+      "name": "Auschwitz-Birkenau",
+      "icon": "🕯️",
+      "blurb": "Death camp memorial.",
+      "at": [
+        50.0343,
+        19.1784
+      ]
+    },
+    "OJC": {
+      "name": "Ojców",
+      "icon": "🪨",
+      "blurb": "Limestone valleys.",
+      "at": [
+        50.21,
+        19.83
+      ]
+    },
+    "ZAK": {
+      "name": "Zakopane",
+      "icon": "🏔️",
+      "blurb": "A mountain resort.",
+      "at": [
+        49.2992,
+        19.9496
+      ]
+    },
+    "KAS": {
+      "name": "Kasprowy Wierch",
+      "icon": "🚡",
+      "blurb": "A cable car peak.",
+      "at": [
+        49.232,
+        19.982
+      ]
+    },
+    "MOR": {
+      "name": "Morskie Oko",
+      "icon": "🏞️",
+      "blurb": "A mountain lake.",
+      "at": [
+        49.201,
+        20.071
+      ]
+    },
+    "GIE": {
+      "name": "Gubałówka",
+      "icon": "🚞",
+      "blurb": "A funicular hill.",
+      "at": [
+        49.306,
+        19.931
+      ]
+    },
+    "OSC": {
+      "name": "Oscypek cheese",
+      "icon": "🧀",
+      "blurb": "Smoked sheep cheese.",
+      "at": [
+        49.298,
+        19.95
+      ]
+    },
+    "THE": {
+      "name": "Chochołowskie thermal baths",
+      "icon": "♨️",
+      "blurb": "Thermal pools.",
+      "at": [
+        49.3,
+        19.8
+      ]
+    },
+    "DUN": {
+      "name": "Dunajec rafting",
+      "icon": "🛶",
+      "blurb": "Raft a gorge.",
+      "at": [
+        49.41,
+        20.42
+      ]
+    },
+    "PIE": {
+      "name": "Pieniny",
+      "icon": "⛰️",
+      "blurb": "Limestone mountains.",
+      "at": [
+        49.42,
+        20.4
+      ]
+    },
+    "BIE": {
+      "name": "Bieszczady",
+      "icon": "🐻",
+      "blurb": "Wild mountains.",
+      "at": [
+        49.15,
+        22.5
+      ]
+    },
+    "WOO": {
+      "name": "Wooden churches",
+      "icon": "⛪",
+      "blurb": "Wooden churches.",
+      "at": [
+        49.5,
+        21.5
+      ]
+    },
+    "LAN": {
+      "name": "Łańcut Castle",
+      "icon": "🏰",
+      "blurb": "A palace.",
+      "at": [
+        50.07,
+        22.23
+      ]
+    },
+    "ZAL": {
+      "name": "Zalipie painted village",
+      "icon": "🌸",
+      "blurb": "Painted houses.",
+      "at": [
+        50.19,
+        20.85
+      ]
+    },
+    "WRO": {
+      "name": "Wrocław",
+      "icon": "🏛️",
+      "blurb": "A city of islands.",
+      "at": [
+        51.1079,
+        17.0385
+      ]
+    },
+    "DWA": {
+      "name": "Wrocław dwarves",
+      "icon": "🧚",
+      "blurb": "Hundreds of bronze gnomes.",
+      "at": [
+        51.11,
+        17.032
+      ]
+    },
+    "PAN": {
+      "name": "Racławice Panorama",
+      "icon": "🖼️",
+      "blurb": "A 360° battle painting.",
+      "at": [
+        51.11,
+        17.044
+      ]
+    },
+    "KSI": {
+      "name": "Książ Castle",
+      "icon": "🏰",
+      "blurb": "A castle.",
+      "at": [
+        50.842,
+        16.292
+      ]
+    },
+    "KAR": {
+      "name": "Karkonosze",
+      "icon": "⛰️",
+      "blurb": "Giant Mountains.",
+      "at": [
+        50.736,
+        15.74
+      ]
+    },
+    "CHU": {
+      "name": "Churches of Peace",
+      "icon": "⛪",
+      "blurb": "Timber-frame churches.",
+      "at": [
+        50.845,
+        16.485
+      ]
+    },
+    "POZ": {
+      "name": "Poznań",
+      "icon": "🏛️",
+      "blurb": "A Renaissance square.",
+      "at": [
+        52.4064,
+        16.9252
+      ]
+    },
+    "GOA": {
+      "name": "Poznań goats",
+      "icon": "🐐",
+      "blurb": "Butting mechanical goats.",
+      "at": [
+        52.4085,
+        16.934
+      ]
+    },
+    "TOR": {
+      "name": "Toruń",
+      "icon": "🏘️",
+      "blurb": "Copernicus's Gothic town.",
+      "at": [
+        53.0138,
+        18.5984
+      ]
+    },
+    "GIN": {
+      "name": "Toruń gingerbread",
+      "icon": "🍪",
+      "blurb": "Gingerbread.",
+      "at": [
+        53.01,
+        18.605
+      ]
+    },
+    "GDA": {
+      "name": "Gdańsk",
+      "icon": "⚓",
+      "blurb": "A Hanseatic port.",
+      "at": [
+        54.352,
+        18.6466
+      ]
+    },
+    "DLU": {
+      "name": "Długi Targ",
+      "icon": "🏘️",
+      "blurb": "The Royal Way.",
+      "at": [
+        54.3485,
+        18.653
+      ]
+    },
+    "ECS": {
+      "name": "European Solidarity Centre",
+      "icon": "✊",
+      "blurb": "Solidarity history.",
+      "at": [
+        54.361,
+        18.649
+      ]
+    },
+    "MOT": {
+      "name": "Museum of the Second World War",
+      "icon": "🪖",
+      "blurb": "WWII museum.",
+      "at": [
+        54.356,
+        18.66
+      ]
+    },
+    "WES": {
+      "name": "Westerplatte",
+      "icon": "💥",
+      "blurb": "Where WWII began.",
+      "at": [
+        54.407,
+        18.67
+      ]
+    },
+    "SOP": {
+      "name": "Sopot pier",
+      "icon": "🌉",
+      "blurb": "A long wooden pier.",
+      "at": [
+        54.447,
+        18.57
+      ]
+    },
+    "GDY": {
+      "name": "Gdynia",
+      "icon": "🚢",
+      "blurb": "A modernist port.",
+      "at": [
+        54.5189,
+        18.5305
+      ]
+    },
+    "HEL": {
+      "name": "Hel Peninsula",
+      "icon": "🏖️",
+      "blurb": "A sandy spit.",
+      "at": [
+        54.608,
+        18.801
+      ]
+    },
+    "MAL": {
+      "name": "Malbork Castle",
+      "icon": "🏰",
+      "blurb": "The largest brick castle.",
+      "at": [
+        54.04,
+        19.027
+      ]
+    },
+    "SLO": {
+      "name": "Słowiński dunes",
+      "icon": "🏜️",
+      "blurb": "Moving dunes.",
+      "at": [
+        54.72,
+        17.43
+      ]
+    },
+    "MAZ": {
+      "name": "Masurian lakes",
+      "icon": "⛵",
+      "blurb": "A thousand lakes.",
+      "at": [
+        53.8,
+        21.6
+      ]
+    },
+    "WOL": {
+      "name": "Wolf's Lair",
+      "icon": "🪖",
+      "blurb": "Hitler's bunker.",
+      "at": [
+        54.079,
+        21.495
+      ]
+    },
+    "BIA": {
+      "name": "Białowieża bison",
+      "icon": "🦬",
+      "blurb": "European bison.",
+      "at": [
+        52.7,
+        23.87
+      ]
+    },
+    "$PKP": {
+      "name": "PKP Intercity",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    },
+    "$BUS": {
+      "name": "FlixBus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$LOT": {
+      "name": "LOT domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    },
+    "$FER": {
+      "name": "Hel ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    }
+  }
+}

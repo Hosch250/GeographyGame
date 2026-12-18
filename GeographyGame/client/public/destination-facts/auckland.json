@@ -1,0 +1,512 @@
+{
+  "deck": "auckland",
+  "title": "Auckland",
+  "tiles": {
+    "SKY": {
+      "name": "Sky Tower",
+      "icon": "🗼",
+      "blurb": "The southern hemisphere's tallest free-standing tower, 328 meters above the city.",
+      "at": [
+        -36.8485,
+        174.7622
+      ]
+    },
+    "SKW": {
+      "name": "SkyWalk round the tower",
+      "icon": "🧗",
+      "blurb": "Walk round the tower's outside ledge, 192 meters up and clipped to a safety line.",
+      "at": [
+        -36.8486,
+        174.7624
+      ]
+    },
+    "SKJ": {
+      "name": "SkyJump",
+      "icon": "🪂",
+      "blurb": "A cable-controlled base jump from the Sky Tower that takes 11 seconds to reach the ground.",
+      "at": [
+        -36.8483,
+        174.7621
+      ]
+    },
+    "VIA": {
+      "name": "Viaduct Harbour",
+      "icon": "⛵",
+      "blurb": "A marina of superyachts and waterfront bars, once home to the America's Cup village.",
+      "at": [
+        -36.844,
+        174.759
+      ]
+    },
+    "WYN": {
+      "name": "Wynyard Quarter",
+      "icon": "🌉",
+      "blurb": "Old docklands turned into a waterfront of parks, playgrounds and restaurants.",
+      "at": [
+        -36.84,
+        174.757
+      ]
+    },
+    "FIS": {
+      "name": "Auckland Fish Market",
+      "icon": "🐟",
+      "blurb": "Fresh snapper, green-lipped mussels and fish and chips by the harbour.",
+      "at": [
+        -36.843,
+        174.756
+      ]
+    },
+    "MAR": {
+      "name": "NZ Maritime Museum",
+      "icon": "⚓",
+      "blurb": "New Zealand's seafaring story, from Polynesian voyaging canoes to yacht racing.",
+      "at": [
+        -36.843,
+        174.764
+      ]
+    },
+    "ART": {
+      "name": "Auckland Art Gallery",
+      "icon": "🖼️",
+      "blurb": "The country's largest art collection, under a roof shaped like a kauri forest canopy.",
+      "at": [
+        -36.851,
+        174.766
+      ]
+    },
+    "ALB": {
+      "name": "Albert Park",
+      "icon": "🌳",
+      "blurb": "A Victorian park of flower beds and old trees beside the university.",
+      "at": [
+        -36.85,
+        174.768
+      ]
+    },
+    "BRI": {
+      "name": "Britomart",
+      "icon": "🍸",
+      "blurb": "Restored brick warehouses full of bars and shops near the ferry terminal.",
+      "at": [
+        -36.8445,
+        174.768
+      ]
+    },
+    "KAR": {
+      "name": "Karangahape Road",
+      "icon": "🎸",
+      "blurb": "K Road, the city's alternative strip of vintage shops, bars and live music.",
+      "at": [
+        -36.859,
+        174.759
+      ]
+    },
+    "PON": {
+      "name": "Ponsonby",
+      "icon": "☕",
+      "blurb": "A neighborhood of villas, cafés and boutiques.",
+      "at": [
+        -36.855,
+        174.743
+      ]
+    },
+    "MUS": {
+      "name": "Auckland War Memorial Museum",
+      "icon": "🏛️",
+      "blurb": "A hilltop museum known for its Māori and Pacific treasures, including a great war canoe.",
+      "at": [
+        -36.8604,
+        174.7778
+      ]
+    },
+    "HAK": {
+      "name": "Haka performance at the museum",
+      "icon": "🗿",
+      "blurb": "A Māori cultural show of song, dance and the haka.",
+      "at": [
+        -36.86,
+        174.7775
+      ]
+    },
+    "WIN": {
+      "name": "Wintergardens",
+      "icon": "🌺",
+      "blurb": "Victorian glasshouses of tropical and temperate plants in the Domain.",
+      "at": [
+        -36.859,
+        174.776
+      ]
+    },
+    "PAR": {
+      "name": "Parnell Rose Gardens",
+      "icon": "🌹",
+      "blurb": "Thousands of roses in bloom above the harbour.",
+      "at": [
+        -36.848,
+        174.787
+      ]
+    },
+    "MIS": {
+      "name": "Mission Bay",
+      "icon": "🏖️",
+      "blurb": "A city beach with a fountain, cafés and a view of Rangitoto.",
+      "at": [
+        -36.848,
+        174.833
+      ]
+    },
+    "KEL": {
+      "name": "Kelly Tarlton's Sea Life",
+      "icon": "🐧",
+      "blurb": "An aquarium with walk-through shark tunnels and a colony of Antarctic penguins.",
+      "at": [
+        -36.847,
+        174.817
+      ]
+    },
+    "TAM": {
+      "name": "Tamaki Drive by bike",
+      "icon": "🚴",
+      "blurb": "A waterfront road from the city to the eastern beaches, best seen by bike.",
+      "at": [
+        -36.846,
+        174.805
+      ]
+    },
+    "EDE": {
+      "name": "Maungawhau / Mount Eden",
+      "icon": "🌋",
+      "blurb": "The highest volcano on the isthmus, with a deep grassy crater.",
+      "at": [
+        -36.877,
+        174.764
+      ]
+    },
+    "ONE": {
+      "name": "One Tree Hill",
+      "icon": "⛰️",
+      "blurb": "A volcanic cone topped by an obelisk, with terraces of a Māori pā.",
+      "at": [
+        -36.9,
+        174.783
+      ]
+    },
+    "COR": {
+      "name": "Cornwall Park",
+      "icon": "🐑",
+      "blurb": "Farmland in the middle of the city, with sheep grazing under old trees.",
+      "at": [
+        -36.894,
+        174.786
+      ]
+    },
+    "MTV": {
+      "name": "Mount Victoria, Devonport",
+      "icon": "🌄",
+      "blurb": "Devonport's highest volcano, with views across the harbour to the city.",
+      "at": [
+        -36.827,
+        174.796
+      ]
+    },
+    "NHD": {
+      "name": "North Head tunnels",
+      "icon": "🔦",
+      "blurb": "Tunnels and gun emplacements dug into a volcanic headland to guard the harbour.",
+      "at": [
+        -36.827,
+        174.811
+      ]
+    },
+    "RAN": {
+      "name": "Rangitoto summit",
+      "icon": "🌋",
+      "blurb": "Auckland's youngest volcano, risen from the sea about 600 years ago, hiked to the crater.",
+      "at": [
+        -36.787,
+        174.862
+      ]
+    },
+    "BRC": {
+      "name": "Harbour Bridge climb",
+      "icon": "🌉",
+      "blurb": "Climb the arch of the Harbour Bridge for views of the Waitematā.",
+      "at": [
+        -36.83,
+        174.746
+      ]
+    },
+    "BRB": {
+      "name": "Harbour Bridge bungy",
+      "icon": "🪢",
+      "blurb": "Bungy jump from the bridge, dipping toward the harbour.",
+      "at": [
+        -36.831,
+        174.745
+      ]
+    },
+    "SAI": {
+      "name": "America's Cup sailing",
+      "icon": "⛵",
+      "blurb": "Sail a former America's Cup yacht on the harbour.",
+      "at": [
+        -36.8435,
+        174.7595
+      ]
+    },
+    "DEV": {
+      "name": "Devonport",
+      "icon": "🏘️",
+      "blurb": "A seaside village of Victorian villas, a short ferry ride from the city.",
+      "at": [
+        -36.83,
+        174.795
+      ]
+    },
+    "TAK": {
+      "name": "Takapuna Beach",
+      "icon": "🏖️",
+      "blurb": "A North Shore beach facing Rangitoto, with a lava reef at its northern end.",
+      "at": [
+        -36.788,
+        174.772
+      ]
+    },
+    "ZOO": {
+      "name": "Auckland Zoo",
+      "icon": "🦒",
+      "blurb": "A zoo with kiwi, giraffes and a recreated New Zealand forest.",
+      "at": [
+        -36.864,
+        174.719
+      ]
+    },
+    "MOT": {
+      "name": "MOTAT",
+      "icon": "🚂",
+      "blurb": "The Museum of Transport and Technology, with old trams, trains and aircraft.",
+      "at": [
+        -36.867,
+        174.727
+      ]
+    },
+    "WAI": {
+      "name": "Waiheke wineries",
+      "icon": "🍷",
+      "blurb": "An island of vineyards, olive groves and beaches, 40 minutes by ferry.",
+      "at": [
+        -36.8,
+        175.08
+      ]
+    },
+    "ONT": {
+      "name": "Oneroa beach",
+      "icon": "🏖️",
+      "blurb": "Waiheke's main village and its sheltered beach.",
+      "at": [
+        -36.786,
+        175.009
+      ]
+    },
+    "ZPW": {
+      "name": "Waiheke zip line",
+      "icon": "🪢",
+      "blurb": "Zip lines through native bush and over the vineyards.",
+      "at": [
+        -36.82,
+        175.05
+      ]
+    },
+    "STO": {
+      "name": "Stony Batter tunnels",
+      "icon": "🔦",
+      "blurb": "World War II gun emplacements and tunnels at the eastern end of Waiheke.",
+      "at": [
+        -36.77,
+        175.16
+      ]
+    },
+    "TIR": {
+      "name": "Tiritiri Mātangi birds",
+      "icon": "🐦",
+      "blurb": "A predator-free island sanctuary of takahē, saddlebacks and bellbirds.",
+      "at": [
+        -36.602,
+        174.89
+      ]
+    },
+    "GBI": {
+      "name": "Great Barrier Island",
+      "icon": "🏝️",
+      "blurb": "A rugged, off-grid island in the outer gulf, a dark sky sanctuary.",
+      "at": [
+        -36.2,
+        175.42
+      ]
+    },
+    "MOU": {
+      "name": "Motuihe Island",
+      "icon": "🏝️",
+      "blurb": "A small island in the gulf with beaches and native bird restoration.",
+      "at": [
+        -36.812,
+        174.94
+      ]
+    },
+    "PIH": {
+      "name": "Piha's black sand",
+      "icon": "🌊",
+      "blurb": "A wild surf beach of black volcanic sand on the west coast.",
+      "at": [
+        -36.954,
+        174.471
+      ]
+    },
+    "LIO": {
+      "name": "Lion Rock",
+      "icon": "🦁",
+      "blurb": "A volcanic rock shaped like a crouching lion in the middle of Piha beach.",
+      "at": [
+        -36.9545,
+        174.4655
+      ]
+    },
+    "KAE": {
+      "name": "Karekare Beach",
+      "icon": "🏖️",
+      "blurb": "A dramatic black sand beach backed by cliffs, made famous by The Piano.",
+      "at": [
+        -36.989,
+        174.48
+      ]
+    },
+    "MUR": {
+      "name": "Muriwai gannets",
+      "icon": "🐦",
+      "blurb": "Thousands of gannets nest on clifftops above a long black sand beach.",
+      "at": [
+        -36.829,
+        174.425
+      ]
+    },
+    "WAT": {
+      "name": "Waitākere Ranges",
+      "icon": "🌲",
+      "blurb": "Rainforest ranges of kauri, waterfalls and tracks west of the city.",
+      "at": [
+        -36.95,
+        174.55
+      ]
+    },
+    "KIT": {
+      "name": "Kitekite Falls",
+      "icon": "💦",
+      "blurb": "A three-tiered waterfall in the bush above Piha.",
+      "at": [
+        -36.944,
+        174.492
+      ]
+    },
+    "HOB": {
+      "name": "Hobbiton",
+      "icon": "🏡",
+      "blurb": "The Shire film set, with 44 hobbit holes on a working farm.",
+      "at": [
+        -37.872,
+        175.683
+      ]
+    },
+    "WTM": {
+      "name": "Waitomo glowworm caves",
+      "icon": "✨",
+      "blurb": "A boat drifts through caves lit by thousands of glowworms.",
+      "at": [
+        -38.261,
+        175.104
+      ]
+    },
+    "ROT": {
+      "name": "Rotorua",
+      "icon": "♨️",
+      "blurb": "A geothermal town of geysers, mud pools and Māori culture.",
+      "at": [
+        -38.1368,
+        176.2497
+      ]
+    },
+    "CAC": {
+      "name": "Coromandel and Cathedral Cove",
+      "icon": "🪨",
+      "blurb": "A peninsula of beaches and a sea arch framing a white sand cove.",
+      "at": [
+        -36.827,
+        175.79
+      ]
+    },
+    "HWB": {
+      "name": "Hot Water Beach",
+      "icon": "♨️",
+      "blurb": "Dig your own hot pool in the sand at low tide.",
+      "at": [
+        -36.888,
+        175.823
+      ]
+    },
+    "GOA": {
+      "name": "Goat Island marine reserve",
+      "icon": "🐠",
+      "blurb": "New Zealand's first marine reserve, where big snapper swim near the shore.",
+      "at": [
+        -36.27,
+        174.796
+      ]
+    },
+    "MAT": {
+      "name": "Matakana farmers' market",
+      "icon": "🧺",
+      "blurb": "A Saturday farmers' market by the river in wine country.",
+      "at": [
+        -36.351,
+        174.723
+      ]
+    },
+    "TAW": {
+      "name": "Tāwharanui",
+      "icon": "🏖️",
+      "blurb": "A peninsula park of beaches, farmland and rare birds.",
+      "at": [
+        -36.37,
+        174.82
+      ]
+    },
+    "AKL": {
+      "name": "Auckland Airport",
+      "icon": "✈️",
+      "blurb": "New Zealand's busiest airport, south of the city.",
+      "at": [
+        -37.0082,
+        174.785
+      ]
+    },
+    "$FER": {
+      "name": "Fullers ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries from downtown to Devonport, Waiheke and the gulf islands."
+    },
+    "$LNK": {
+      "name": "Link bus",
+      "icon": "🚌",
+      "blurb": "Loop buses around the city center and inner suburbs."
+    },
+    "$TRN": {
+      "name": "Auckland train",
+      "icon": "🚆",
+      "blurb": "Suburban trains from Britomart."
+    },
+    "$SBU": {
+      "name": "SkyBus",
+      "icon": "🚌",
+      "blurb": "Express buses between the airport and the city."
+    }
+  }
+}

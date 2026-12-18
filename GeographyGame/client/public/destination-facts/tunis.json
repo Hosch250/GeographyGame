@@ -1,0 +1,476 @@
+{
+  "deck": "tunis",
+  "title": "Tunis",
+  "tiles": {
+    "MED": {
+      "name": "Medina of Tunis",
+      "icon": "🏘️",
+      "blurb": "A maze of souks and palaces within the old walls.",
+      "at": [
+        36.7985,
+        10.17
+      ]
+    },
+    "ZIT": {
+      "name": "Zitouna Mosque",
+      "icon": "🕌",
+      "blurb": "The great mosque at the medina's heart.",
+      "at": [
+        36.7975,
+        10.1712
+      ]
+    },
+    "SOU": {
+      "name": "Souk el Attarine perfumes",
+      "icon": "🌹",
+      "blurb": "Perfume souk.",
+      "at": [
+        36.798,
+        10.1715
+      ]
+    },
+    "CHE": {
+      "name": "Chechia hat makers",
+      "icon": "🧢",
+      "blurb": "Red felt hats.",
+      "at": [
+        36.797,
+        10.1695
+      ]
+    },
+    "DAR": {
+      "name": "Dar Ben Abdallah",
+      "icon": "🏛️",
+      "blurb": "A palace.",
+      "at": [
+        36.795,
+        10.172
+      ]
+    },
+    "TOU": {
+      "name": "Tourbet el Bey",
+      "icon": "🕌",
+      "blurb": "Royal mausoleum.",
+      "at": [
+        36.7945,
+        10.17
+      ]
+    },
+    "KAS": {
+      "name": "Kasbah Square",
+      "icon": "🏛️",
+      "blurb": "Government square.",
+      "at": [
+        36.799,
+        10.166
+      ]
+    },
+    "BAB": {
+      "name": "Bab el Bhar",
+      "icon": "🚪",
+      "blurb": "Sea gate.",
+      "at": [
+        36.7995,
+        10.178
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop café over the medina",
+      "icon": "☕",
+      "blurb": "Rooftop café.",
+      "at": [
+        36.7978,
+        10.1718
+      ]
+    },
+    "HAM": {
+      "name": "Hammam",
+      "icon": "♨️",
+      "blurb": "Bathhouse.",
+      "at": [
+        36.7965,
+        10.1705
+      ]
+    },
+    "MAL": {
+      "name": "Malouf music evening",
+      "icon": "🎶",
+      "blurb": "Andalusian music.",
+      "at": [
+        36.796,
+        10.171
+      ]
+    },
+    "HAB": {
+      "name": "Avenue Habib Bourguiba",
+      "icon": "🌳",
+      "blurb": "Main avenue.",
+      "at": [
+        36.8,
+        10.185
+      ]
+    },
+    "CAT": {
+      "name": "St Vincent de Paul Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        36.7998,
+        10.18
+      ]
+    },
+    "THE": {
+      "name": "Municipal Theatre",
+      "icon": "🎭",
+      "blurb": "Theatre.",
+      "at": [
+        36.8005,
+        10.183
+      ]
+    },
+    "CEN": {
+      "name": "Central Market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        36.799,
+        10.179
+      ]
+    },
+    "BEL": {
+      "name": "Belvédère Park",
+      "icon": "🌳",
+      "blurb": "Park.",
+      "at": [
+        36.82,
+        10.175
+      ]
+    },
+    "BRI": {
+      "name": "Brik and lablabi",
+      "icon": "🥟",
+      "blurb": "Street food.",
+      "at": [
+        36.801,
+        10.18
+      ]
+    },
+    "COU": {
+      "name": "Couscous lunch",
+      "icon": "🍲",
+      "blurb": "Couscous.",
+      "at": [
+        36.799,
+        10.175
+      ]
+    },
+    "BAR": {
+      "name": "Bardo Museum mosaics",
+      "icon": "🏛️",
+      "blurb": "Roman mosaics.",
+      "at": [
+        36.8094,
+        10.1342
+      ]
+    },
+    "CAR": {
+      "name": "Carthage ruins",
+      "icon": "🏛️",
+      "blurb": "Ancient Carthage.",
+      "at": [
+        36.8528,
+        10.3233
+      ]
+    },
+    "BYR": {
+      "name": "Byrsa Hill",
+      "icon": "⛰️",
+      "blurb": "Acropolis hill.",
+      "at": [
+        36.853,
+        10.324
+      ]
+    },
+    "ANT": {
+      "name": "Antonine Baths",
+      "icon": "🏛️",
+      "blurb": "Seaside baths.",
+      "at": [
+        36.858,
+        10.33
+      ]
+    },
+    "TOP": {
+      "name": "Tophet",
+      "icon": "🪦",
+      "blurb": "Punic sanctuary.",
+      "at": [
+        36.844,
+        10.323
+      ]
+    },
+    "PUN": {
+      "name": "Punic ports",
+      "icon": "⚓",
+      "blurb": "Ancient harbor.",
+      "at": [
+        36.847,
+        10.327
+      ]
+    },
+    "AMP": {
+      "name": "Roman amphitheatre",
+      "icon": "🏟️",
+      "blurb": "Amphitheatre.",
+      "at": [
+        36.858,
+        10.315
+      ]
+    },
+    "VIL": {
+      "name": "Roman villas",
+      "icon": "🏛️",
+      "blurb": "Roman villas.",
+      "at": [
+        36.856,
+        10.327
+      ]
+    },
+    "SBS": {
+      "name": "Sidi Bou Said",
+      "icon": "🔵",
+      "blurb": "Blue-and-white village.",
+      "at": [
+        36.8703,
+        10.3414
+      ]
+    },
+    "CDN": {
+      "name": "Café des Nattes mint tea",
+      "icon": "🍵",
+      "blurb": "Mint tea.",
+      "at": [
+        36.8705,
+        10.3418
+      ]
+    },
+    "LAM": {
+      "name": "La Marsa beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        36.878,
+        10.325
+      ]
+    },
+    "GAM": {
+      "name": "Gammarth",
+      "icon": "🏖️",
+      "blurb": "Resort.",
+      "at": [
+        36.91,
+        10.29
+      ]
+    },
+    "GOU": {
+      "name": "La Goulette seafood",
+      "icon": "🐟",
+      "blurb": "Seafood.",
+      "at": [
+        36.818,
+        10.305
+      ]
+    },
+    "DOU": {
+      "name": "Dougga",
+      "icon": "🏛️",
+      "blurb": "Roman town.",
+      "at": [
+        36.423,
+        9.219
+      ]
+    },
+    "BUL": {
+      "name": "Bulla Regia",
+      "icon": "🏛️",
+      "blurb": "Underground villas.",
+      "at": [
+        36.556,
+        8.755
+      ]
+    },
+    "ZAG": {
+      "name": "Zaghouan water temple",
+      "icon": "🏛️",
+      "blurb": "Water temple.",
+      "at": [
+        36.394,
+        10.135
+      ]
+    },
+    "HAA": {
+      "name": "Hammamet",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        36.4,
+        10.6167
+      ]
+    },
+    "NAB": {
+      "name": "Nabeul pottery",
+      "icon": "🏺",
+      "blurb": "Pottery.",
+      "at": [
+        36.456,
+        10.737
+      ]
+    },
+    "KEL": {
+      "name": "Kelibia",
+      "icon": "🏰",
+      "blurb": "Fortress beach.",
+      "at": [
+        36.847,
+        11.094
+      ]
+    },
+    "BIZ": {
+      "name": "Bizerte",
+      "icon": "⚓",
+      "blurb": "Harbor town.",
+      "at": [
+        37.2744,
+        9.8739
+      ]
+    },
+    "TAB": {
+      "name": "Tabarka",
+      "icon": "🤿",
+      "blurb": "Coral coast.",
+      "at": [
+        36.954,
+        8.758
+      ]
+    },
+    "SOS": {
+      "name": "Sousse",
+      "icon": "🏘️",
+      "blurb": "Medina city.",
+      "at": [
+        35.8256,
+        10.636
+      ]
+    },
+    "MON": {
+      "name": "Monastir",
+      "icon": "🏰",
+      "blurb": "Ribat fort.",
+      "at": [
+        35.778,
+        10.826
+      ]
+    },
+    "ELJ": {
+      "name": "El Jem amphitheatre",
+      "icon": "🏟️",
+      "blurb": "Colosseum.",
+      "at": [
+        35.2964,
+        10.7069
+      ]
+    },
+    "KAI": {
+      "name": "Kairouan Great Mosque",
+      "icon": "🕌",
+      "blurb": "Holy city.",
+      "at": [
+        35.681,
+        10.103
+      ]
+    },
+    "TOZ": {
+      "name": "Tozeur oasis",
+      "icon": "🌴",
+      "blurb": "Oasis.",
+      "at": [
+        33.9197,
+        8.1335
+      ]
+    },
+    "CHG": {
+      "name": "Chott el Djerid",
+      "icon": "🧂",
+      "blurb": "Salt lake.",
+      "at": [
+        33.7,
+        8.4
+      ]
+    },
+    "STW": {
+      "name": "Star Wars sets near Tozeur",
+      "icon": "🚀",
+      "blurb": "Film sets.",
+      "at": [
+        33.994,
+        7.833
+      ]
+    },
+    "MAT": {
+      "name": "Matmata cave homes",
+      "icon": "🕳️",
+      "blurb": "Cave homes.",
+      "at": [
+        33.544,
+        9.968
+      ]
+    },
+    "DJE": {
+      "name": "Djerba",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        33.8076,
+        10.8451
+      ]
+    },
+    "DOZ": {
+      "name": "Douz Sahara camel ride",
+      "icon": "🐪",
+      "blurb": "Camel ride.",
+      "at": [
+        33.457,
+        9.021
+      ]
+    },
+    "TUN": {
+      "name": "Tunis-Carthage Airport",
+      "icon": "✈️",
+      "blurb": "Tunis's airport.",
+      "at": [
+        36.851,
+        10.2272
+      ]
+    },
+    "$TGM": {
+      "name": "TGM light rail",
+      "icon": "🚆",
+      "blurb": "Light rail."
+    },
+    "$LOU": {
+      "name": "Louage shared taxi",
+      "icon": "🚐",
+      "blurb": "Shared taxi."
+    },
+    "$TRN": {
+      "name": "SNCFT train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$FLT": {
+      "name": "Flight to Djerba",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

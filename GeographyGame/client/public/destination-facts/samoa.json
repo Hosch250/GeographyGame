@@ -1,0 +1,458 @@
+{
+  "deck": "samoa",
+  "title": "Samoa",
+  "tiles": {
+    "APW": {
+      "name": "Faleolo Airport",
+      "icon": "✈️",
+      "blurb": "Samoa's airport on Upolu's west coast.",
+      "at": [
+        -13.83,
+        -172.0083
+      ]
+    },
+    "MAR": {
+      "name": "Maketi Fou market",
+      "icon": "🧺",
+      "blurb": "Apia's central market, open around the clock.",
+      "at": [
+        -13.837,
+        -171.765
+      ]
+    },
+    "FLE": {
+      "name": "Flea market",
+      "icon": "🧺",
+      "blurb": "Crafts and lavalava.",
+      "at": [
+        -13.832,
+        -171.768
+      ]
+    },
+    "FIS": {
+      "name": "Apia fish market",
+      "icon": "🐟",
+      "blurb": "Morning fish market.",
+      "at": [
+        -13.83,
+        -171.76
+      ]
+    },
+    "IMM": {
+      "name": "Immaculate Conception Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        -13.832,
+        -171.762
+      ]
+    },
+    "MUS": {
+      "name": "Museum of Samoa",
+      "icon": "🏛️",
+      "blurb": "Samoan history.",
+      "at": [
+        -13.835,
+        -171.76
+      ]
+    },
+    "CLO": {
+      "name": "Clock tower and waterfront",
+      "icon": "🕰️",
+      "blurb": "Waterfront.",
+      "at": [
+        -13.832,
+        -171.766
+      ]
+    },
+    "FIA": {
+      "name": "Fiafia night",
+      "icon": "🔥",
+      "blurb": "Fire dancing.",
+      "at": [
+        -13.828,
+        -171.755
+      ]
+    },
+    "SIV": {
+      "name": "Siva dance",
+      "icon": "💃",
+      "blurb": "Dance.",
+      "at": [
+        -13.831,
+        -171.764
+      ]
+    },
+    "UMU": {
+      "name": "Umu Sunday feast",
+      "icon": "🍠",
+      "blurb": "Earth oven feast.",
+      "at": [
+        -13.84,
+        -171.77
+      ]
+    },
+    "PAL": {
+      "name": "Palusami",
+      "icon": "🥬",
+      "blurb": "Taro leaves in coconut cream.",
+      "at": [
+        -13.836,
+        -171.766
+      ]
+    },
+    "KOK": {
+      "name": "Koko Samoa",
+      "icon": "🍫",
+      "blurb": "Cocoa drink.",
+      "at": [
+        -13.837,
+        -171.7655
+      ]
+    },
+    "CHU": {
+      "name": "Sunday church choir",
+      "icon": "⛪",
+      "blurb": "Church choir.",
+      "at": [
+        -13.833,
+        -171.763
+      ]
+    },
+    "CUL": {
+      "name": "Samoa Cultural Village",
+      "icon": "🛖",
+      "blurb": "A cultural village.",
+      "at": [
+        -13.834,
+        -171.764
+      ]
+    },
+    "TAT": {
+      "name": "Traditional tattoo demonstration",
+      "icon": "🖋️",
+      "blurb": "Tattoo demonstration.",
+      "at": [
+        -13.8342,
+        -171.7642
+      ]
+    },
+    "PDM": {
+      "name": "Palolo Deep Marine Reserve",
+      "icon": "🐠",
+      "blurb": "Snorkeling.",
+      "at": [
+        -13.825,
+        -171.75
+      ]
+    },
+    "STE": {
+      "name": "Robert Louis Stevenson Museum",
+      "icon": "🏠",
+      "blurb": "Stevenson's home.",
+      "at": [
+        -13.855,
+        -171.765
+      ]
+    },
+    "VAE": {
+      "name": "Mount Vaea tomb",
+      "icon": "🪦",
+      "blurb": "Hilltop tomb.",
+      "at": [
+        -13.86,
+        -171.765
+      ]
+    },
+    "PAP": {
+      "name": "Papase'ea Sliding Rocks",
+      "icon": "🛝",
+      "blurb": "Natural rock slides.",
+      "at": [
+        -13.88,
+        -171.8
+      ]
+    },
+    "TEU": {
+      "name": "Teuila Festival",
+      "icon": "🌺",
+      "blurb": "A festival.",
+      "at": [
+        -13.832,
+        -171.765
+      ]
+    },
+    "TOS": {
+      "name": "To Sua Ocean Trench",
+      "icon": "🕳️",
+      "blurb": "A swimming hole.",
+      "at": [
+        -14.03,
+        -171.57
+      ]
+    },
+    "LAL": {
+      "name": "Lalomanu Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -14.045,
+        -171.43
+      ]
+    },
+    "FAL": {
+      "name": "Beach fale overnight",
+      "icon": "🛖",
+      "blurb": "Beach hut.",
+      "at": [
+        -14.044,
+        -171.44
+      ]
+    },
+    "NAM": {
+      "name": "Namua Island",
+      "icon": "🏝️",
+      "blurb": "Islet.",
+      "at": [
+        -14.02,
+        -171.41
+      ]
+    },
+    "PIP": {
+      "name": "Piula Cave Pool",
+      "icon": "🕳️",
+      "blurb": "Cave pool.",
+      "at": [
+        -13.85,
+        -171.6
+      ]
+    },
+    "SOP": {
+      "name": "Sopoaga Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -13.99,
+        -171.56
+      ]
+    },
+    "FUI": {
+      "name": "Fuipisia Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -13.97,
+        -171.57
+      ]
+    },
+    "TOG": {
+      "name": "Togitogiga Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -14.01,
+        -171.7
+      ]
+    },
+    "OLE": {
+      "name": "O Le Pupu-Pu'e",
+      "icon": "🌊",
+      "blurb": "Lava coast.",
+      "at": [
+        -14.03,
+        -171.72
+      ]
+    },
+    "LEF": {
+      "name": "Lefaga Return to Paradise Beach",
+      "icon": "🏖️",
+      "blurb": "A film beach.",
+      "at": [
+        -13.99,
+        -171.85
+      ]
+    },
+    "SAL": {
+      "name": "Saleapaga",
+      "icon": "🏖️",
+      "blurb": "A beach village.",
+      "at": [
+        -14.04,
+        -171.47
+      ]
+    },
+    "MAN": {
+      "name": "Manono Island",
+      "icon": "🏝️",
+      "blurb": "Car-free island.",
+      "at": [
+        -13.85,
+        -172.11
+      ]
+    },
+    "SUR": {
+      "name": "Upolu reef surf",
+      "icon": "🏄",
+      "blurb": "Reef surf.",
+      "at": [
+        -14.02,
+        -171.78
+      ]
+    },
+    "COC": {
+      "name": "Coconut cream workshop",
+      "icon": "🥥",
+      "blurb": "Coconut cream.",
+      "at": [
+        -13.98,
+        -171.86
+      ]
+    },
+    "TUR": {
+      "name": "Turtle swim at Satoalepai",
+      "icon": "🐢",
+      "blurb": "Turtles.",
+      "at": [
+        -13.49,
+        -172.35
+      ]
+    },
+    "SAV": {
+      "name": "Savai'i",
+      "icon": "🏝️",
+      "blurb": "The big island.",
+      "at": [
+        -13.6,
+        -172.45
+      ]
+    },
+    "ALO": {
+      "name": "Alofaaga Blowholes",
+      "icon": "🌊",
+      "blurb": "Blowholes.",
+      "at": [
+        -13.8,
+        -172.64
+      ]
+    },
+    "AFU": {
+      "name": "Afu Aau Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -13.74,
+        -172.35
+      ]
+    },
+    "LAV": {
+      "name": "Saleaula lava fields",
+      "icon": "🌋",
+      "blurb": "Lava fields.",
+      "at": [
+        -13.45,
+        -172.33
+      ]
+    },
+    "FCW": {
+      "name": "Falealupo canopy walkway",
+      "icon": "🌳",
+      "blurb": "Canopy walk.",
+      "at": [
+        -13.51,
+        -172.78
+      ]
+    },
+    "MOU": {
+      "name": "Mount Matavanu crater",
+      "icon": "🌋",
+      "blurb": "A crater.",
+      "at": [
+        -13.53,
+        -172.38
+      ]
+    },
+    "PUL": {
+      "name": "Pulemelei Mound",
+      "icon": "🗿",
+      "blurb": "A stone mound.",
+      "at": [
+        -13.73,
+        -172.32
+      ]
+    },
+    "MAA": {
+      "name": "Manase Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -13.47,
+        -172.23
+      ]
+    },
+    "DEV": {
+      "name": "Dwarf's Cave",
+      "icon": "🕳️",
+      "blurb": "A lava cave.",
+      "at": [
+        -13.46,
+        -172.25
+      ]
+    },
+    "TAF": {
+      "name": "Tafua Rainforest",
+      "icon": "🌳",
+      "blurb": "Rainforest.",
+      "at": [
+        -13.76,
+        -172.23
+      ]
+    },
+    "CAP": {
+      "name": "Cape Mulinu'u sunset",
+      "icon": "🌅",
+      "blurb": "Sunset.",
+      "at": [
+        -13.5,
+        -172.79
+      ]
+    },
+    "LAN": {
+      "name": "Last sunset in the world",
+      "icon": "🌅",
+      "blurb": "Westernmost point.",
+      "at": [
+        -13.49,
+        -172.785
+      ]
+    },
+    "GIA": {
+      "name": "Giant clam sanctuary",
+      "icon": "🐚",
+      "blurb": "Giant clams.",
+      "at": [
+        -13.79,
+        -172.15
+      ]
+    },
+    "$FER": {
+      "name": "Upolu–Savai'i ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$BUS": {
+      "name": "Painted wooden bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    },
+    "$TAX": {
+      "name": "Taxi",
+      "icon": "🚕",
+      "blurb": "Taxi."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Car."
+    }
+  }
+}

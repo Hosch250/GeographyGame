@@ -1,0 +1,580 @@
+{
+  "deck": "egypt",
+  "title": "Egypt",
+  "tiles": {
+    "CAI": {
+      "name": "Cairo Airport",
+      "icon": "✈️",
+      "blurb": "Cairo International, Egypt's main gateway.",
+      "at": [
+        30.1219,
+        31.4056
+      ]
+    },
+    "GIZ": {
+      "name": "Pyramids of Giza",
+      "icon": "🔺",
+      "blurb": "The last surviving wonder of the ancient world, built about 4,500 years ago.",
+      "at": [
+        29.9792,
+        31.1342
+      ]
+    },
+    "SPH": {
+      "name": "The Sphinx",
+      "icon": "🦁",
+      "blurb": "A lion with a pharaoh's head, carved from the bedrock of the Giza plateau.",
+      "at": [
+        29.9753,
+        31.1376
+      ]
+    },
+    "GEM": {
+      "name": "Grand Egyptian Museum",
+      "icon": "🏛️",
+      "blurb": "A vast new museum by the pyramids, with Tutankhamun's full treasure.",
+      "at": [
+        29.994,
+        31.119
+      ]
+    },
+    "EGM": {
+      "name": "Egyptian Museum, Tahrir",
+      "icon": "🏺",
+      "blurb": "The pink 1902 museum crammed with pharaonic statues and coffins.",
+      "at": [
+        30.0478,
+        31.2336
+      ]
+    },
+    "NMC": {
+      "name": "National Museum of Egyptian Civilization",
+      "icon": "👑",
+      "blurb": "The royal mummies, moved here in a golden parade in 2021.",
+      "at": [
+        30.008,
+        31.248
+      ]
+    },
+    "KHA": {
+      "name": "Khan el-Khalili",
+      "icon": "🏮",
+      "blurb": "A 14th-century bazaar of lanterns, spices and coffeehouses.",
+      "at": [
+        30.0477,
+        31.2623
+      ]
+    },
+    "CIT": {
+      "name": "Citadel and the Muhammad Ali Mosque",
+      "icon": "🕌",
+      "blurb": "Saladin's fortress, crowned by an Ottoman-style mosque.",
+      "at": [
+        30.0287,
+        31.2599
+      ]
+    },
+    "COP": {
+      "name": "Coptic Cairo",
+      "icon": "⛪",
+      "blurb": "The Hanging Church and Egypt's ancient Christian quarter.",
+      "at": [
+        30.006,
+        31.23
+      ]
+    },
+    "ISL": {
+      "name": "Islamic Cairo and Al-Azhar",
+      "icon": "🕌",
+      "blurb": "Minarets of medieval Cairo and one of the oldest universities.",
+      "at": [
+        30.0458,
+        31.2627
+      ]
+    },
+    "SUF": {
+      "name": "Tanoura Sufi dance",
+      "icon": "🌀",
+      "blurb": "Whirling dancers in colored skirts.",
+      "at": [
+        30.046,
+        31.261
+      ]
+    },
+    "NIL": {
+      "name": "Nile felucca at sunset",
+      "icon": "⛵",
+      "blurb": "A sailboat on the Nile at dusk.",
+      "at": [
+        30.04,
+        31.228
+      ]
+    },
+    "KOS": {
+      "name": "Koshari",
+      "icon": "🍲",
+      "blurb": "Rice, lentils, pasta and tomato sauce.",
+      "at": [
+        30.05,
+        31.24
+      ]
+    },
+    "CAM": {
+      "name": "Camel ride by the pyramids",
+      "icon": "🐪",
+      "blurb": "Ride to a desert viewpoint of the pyramids.",
+      "at": [
+        29.972,
+        31.128
+      ]
+    },
+    "SAQ": {
+      "name": "Saqqara and the Step Pyramid",
+      "icon": "🔺",
+      "blurb": "Djoser's Step Pyramid, the oldest of all.",
+      "at": [
+        29.8713,
+        31.2165
+      ]
+    },
+    "DAH": {
+      "name": "Dahshur's Bent and Red Pyramids",
+      "icon": "🔺",
+      "blurb": "Sneferu's experimental pyramids.",
+      "at": [
+        29.79,
+        31.209
+      ]
+    },
+    "MEM": {
+      "name": "Memphis",
+      "icon": "🗿",
+      "blurb": "The first capital and a fallen colossus of Ramses II.",
+      "at": [
+        29.85,
+        31.255
+      ]
+    },
+    "FAY": {
+      "name": "Fayoum and Wadi El Rayan",
+      "icon": "💦",
+      "blurb": "A lake oasis with Egypt's only waterfalls.",
+      "at": [
+        29.2,
+        30.4
+      ]
+    },
+    "WHV": {
+      "name": "Wadi Al-Hitan whale fossils",
+      "icon": "🐋",
+      "blurb": "Fossils of whales with legs in the desert.",
+      "at": [
+        29.27,
+        30.043
+      ]
+    },
+    "ALX": {
+      "name": "Alexandria's Bibliotheca",
+      "icon": "📚",
+      "blurb": "A modern library on the site of the ancient one.",
+      "at": [
+        31.2089,
+        29.9092
+      ]
+    },
+    "QAI": {
+      "name": "Qaitbay Citadel",
+      "icon": "🏰",
+      "blurb": "A fort on the site of the Pharos lighthouse.",
+      "at": [
+        31.214,
+        29.8856
+      ]
+    },
+    "CAT": {
+      "name": "Catacombs of Kom el Shoqafa",
+      "icon": "⚱️",
+      "blurb": "Roman-era tombs mixing Egyptian and Greek art.",
+      "at": [
+        31.1785,
+        29.893
+      ]
+    },
+    "ALM": {
+      "name": "El Alamein",
+      "icon": "🪖",
+      "blurb": "War cemeteries of the 1942 battle.",
+      "at": [
+        30.836,
+        28.948
+      ]
+    },
+    "SID": {
+      "name": "Siwa Oasis",
+      "icon": "🌴",
+      "blurb": "A remote oasis of salt lakes and mud-brick ruins.",
+      "at": [
+        29.203,
+        25.5195
+      ]
+    },
+    "LXR": {
+      "name": "Luxor Airport",
+      "icon": "✈️",
+      "blurb": "Luxor's airport.",
+      "at": [
+        25.671,
+        32.7066
+      ]
+    },
+    "KAR": {
+      "name": "Karnak",
+      "icon": "🏛️",
+      "blurb": "A temple complex with a forest of giant columns.",
+      "at": [
+        25.7188,
+        32.6573
+      ]
+    },
+    "LUX": {
+      "name": "Luxor Temple at night",
+      "icon": "🌙",
+      "blurb": "A riverside temple lit at night.",
+      "at": [
+        25.6995,
+        32.6391
+      ]
+    },
+    "VOK": {
+      "name": "Valley of the Kings",
+      "icon": "⚰️",
+      "blurb": "Painted royal tombs including Tutankhamun's.",
+      "at": [
+        25.7402,
+        32.6014
+      ]
+    },
+    "HAT": {
+      "name": "Temple of Hatshepsut",
+      "icon": "🏛️",
+      "blurb": "A terraced temple against the cliffs.",
+      "at": [
+        25.7383,
+        32.6065
+      ]
+    },
+    "MED": {
+      "name": "Medinet Habu",
+      "icon": "🏛️",
+      "blurb": "Ramses III's temple of deep carvings.",
+      "at": [
+        25.7195,
+        32.601
+      ]
+    },
+    "BAL": {
+      "name": "Luxor balloon",
+      "icon": "🎈",
+      "blurb": "A sunrise balloon over the west bank.",
+      "at": [
+        25.72,
+        32.61
+      ]
+    },
+    "DEN": {
+      "name": "Dendera",
+      "icon": "🏛️",
+      "blurb": "A temple of Hathor with a zodiac ceiling.",
+      "at": [
+        26.142,
+        32.67
+      ]
+    },
+    "ABY": {
+      "name": "Abydos",
+      "icon": "🏛️",
+      "blurb": "Seti I's temple and its king list.",
+      "at": [
+        26.185,
+        31.919
+      ]
+    },
+    "CRU": {
+      "name": "Nile cruise day",
+      "icon": "🛳️",
+      "blurb": "Sail between Luxor and Aswan.",
+      "at": [
+        25.4,
+        32.55
+      ]
+    },
+    "ESN": {
+      "name": "Esna",
+      "icon": "🏛️",
+      "blurb": "A temple with restored colors.",
+      "at": [
+        25.293,
+        32.556
+      ]
+    },
+    "EDF": {
+      "name": "Edfu",
+      "icon": "🦅",
+      "blurb": "The best-preserved temple, of Horus.",
+      "at": [
+        24.978,
+        32.873
+      ]
+    },
+    "KOM": {
+      "name": "Kom Ombo",
+      "icon": "🐊",
+      "blurb": "A double temple with mummified crocodiles.",
+      "at": [
+        24.452,
+        32.928
+      ]
+    },
+    "DAB": {
+      "name": "Dahabiya sailing",
+      "icon": "⛵",
+      "blurb": "A traditional sailboat cruise.",
+      "at": [
+        24.8,
+        32.9
+      ]
+    },
+    "ASW": {
+      "name": "Aswan Airport",
+      "icon": "✈️",
+      "blurb": "Aswan's airport.",
+      "at": [
+        23.9644,
+        32.82
+      ]
+    },
+    "PHI": {
+      "name": "Philae Temple",
+      "icon": "🏛️",
+      "blurb": "Isis's temple, moved to an island.",
+      "at": [
+        24.025,
+        32.884
+      ]
+    },
+    "HDM": {
+      "name": "High Dam",
+      "icon": "🌊",
+      "blurb": "The dam that created Lake Nasser.",
+      "at": [
+        23.97,
+        32.877
+      ]
+    },
+    "UOB": {
+      "name": "Unfinished Obelisk",
+      "icon": "🪨",
+      "blurb": "An obelisk abandoned in the quarry.",
+      "at": [
+        24.077,
+        32.896
+      ]
+    },
+    "NUB": {
+      "name": "Nubian village",
+      "icon": "🏘️",
+      "blurb": "Painted houses on the river.",
+      "at": [
+        24.11,
+        32.88
+      ]
+    },
+    "ELE": {
+      "name": "Elephantine Island",
+      "icon": "🏝️",
+      "blurb": "An island of ruins.",
+      "at": [
+        24.087,
+        32.887
+      ]
+    },
+    "KIT": {
+      "name": "Kitchener's Island",
+      "icon": "🌳",
+      "blurb": "A botanical island.",
+      "at": [
+        24.093,
+        32.885
+      ]
+    },
+    "ABS": {
+      "name": "Abu Simbel",
+      "icon": "🗿",
+      "blurb": "Ramses II's colossal temples, moved in the 1960s.",
+      "at": [
+        22.3372,
+        31.6258
+      ]
+    },
+    "ABL": {
+      "name": "Abu Simbel sound and light",
+      "icon": "🌙",
+      "blurb": "A light show on the temples.",
+      "at": [
+        22.338,
+        31.626
+      ]
+    },
+    "WHD": {
+      "name": "White Desert camping",
+      "icon": "🏜️",
+      "blurb": "Chalk formations under the stars.",
+      "at": [
+        27.37,
+        28.16
+      ]
+    },
+    "BLD": {
+      "name": "Black Desert",
+      "icon": "🏜️",
+      "blurb": "Volcanic hills.",
+      "at": [
+        28.05,
+        28.7
+      ]
+    },
+    "BAH": {
+      "name": "Bahariya Oasis",
+      "icon": "🌴",
+      "blurb": "An oasis of hot springs.",
+      "at": [
+        28.35,
+        28.86
+      ]
+    },
+    "DAK": {
+      "name": "Dakhla Oasis",
+      "icon": "🏘️",
+      "blurb": "A mud-brick village.",
+      "at": [
+        25.5,
+        29
+      ]
+    },
+    "HRG": {
+      "name": "Hurghada",
+      "icon": "🏖️",
+      "blurb": "A Red Sea resort.",
+      "at": [
+        27.2579,
+        33.8116
+      ]
+    },
+    "GIF": {
+      "name": "Giftun Island snorkel",
+      "icon": "🤿",
+      "blurb": "Snorkeling off an island.",
+      "at": [
+        27.22,
+        33.94
+      ]
+    },
+    "MAR": {
+      "name": "Marsa Alam dugongs",
+      "icon": "🐄",
+      "blurb": "Sea cows in seagrass.",
+      "at": [
+        25.07,
+        34.9
+      ]
+    },
+    "SSH": {
+      "name": "Sharm el-Sheikh",
+      "icon": "🏖️",
+      "blurb": "A Sinai resort.",
+      "at": [
+        27.9158,
+        34.33
+      ]
+    },
+    "RAS": {
+      "name": "Ras Mohammed diving",
+      "icon": "🐠",
+      "blurb": "A marine park.",
+      "at": [
+        27.73,
+        34.25
+      ]
+    },
+    "DBH": {
+      "name": "Dahab's Blue Hole",
+      "icon": "🤿",
+      "blurb": "A deep sinkhole.",
+      "at": [
+        28.572,
+        34.537
+      ]
+    },
+    "SIN": {
+      "name": "Mount Sinai at sunrise",
+      "icon": "🌄",
+      "blurb": "Moses's mountain at dawn.",
+      "at": [
+        28.5394,
+        33.975
+      ]
+    },
+    "STC": {
+      "name": "St Catherine's Monastery",
+      "icon": "⛪",
+      "blurb": "One of the oldest monasteries.",
+      "at": [
+        28.556,
+        33.976
+      ]
+    },
+    "COL": {
+      "name": "Coloured Canyon",
+      "icon": "🏜️",
+      "blurb": "A narrow sandstone canyon.",
+      "at": [
+        29.02,
+        34.62
+      ]
+    },
+    "ELG": {
+      "name": "El Gouna",
+      "icon": "⛵",
+      "blurb": "A lagoon town.",
+      "at": [
+        27.4,
+        33.68
+      ]
+    },
+    "$SLP": {
+      "name": "Sleeper train",
+      "icon": "🚂",
+      "blurb": "Overnight train."
+    },
+    "$FEL": {
+      "name": "Felucca",
+      "icon": "⛵",
+      "blurb": "Nile sailboats."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Domestic flights."
+    },
+    "$MIC": {
+      "name": "Microbus",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$FER": {
+      "name": "Red Sea ferry",
+      "icon": "⛴️",
+      "blurb": "Red Sea ferries."
+    }
+  }
+}

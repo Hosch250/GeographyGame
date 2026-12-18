@@ -1,0 +1,503 @@
+{
+  "deck": "tonga",
+  "title": "Tonga",
+  "tiles": {
+    "TBU": {
+      "name": "Fua'amotu Airport",
+      "icon": "✈️",
+      "blurb": "Tonga's main airport on Tongatapu.",
+      "at": [
+        -21.2412,
+        -175.1497
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace",
+      "icon": "🏰",
+      "blurb": "A white wooden palace on Nuku'alofa's waterfront.",
+      "at": [
+        -21.133,
+        -175.204
+      ]
+    },
+    "TOM": {
+      "name": "Royal Tombs",
+      "icon": "🪦",
+      "blurb": "Terraced burial grounds of the royal family.",
+      "at": [
+        -21.138,
+        -175.199
+      ]
+    },
+    "TAL": {
+      "name": "Talamahu Market",
+      "icon": "🧺",
+      "blurb": "Produce market.",
+      "at": [
+        -21.137,
+        -175.201
+      ]
+    },
+    "FIS": {
+      "name": "Tu'imatamoana fish market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        -21.132,
+        -175.196
+      ]
+    },
+    "CEN": {
+      "name": "Centenary Church choir",
+      "icon": "⛪",
+      "blurb": "Church choir.",
+      "at": [
+        -21.14,
+        -175.205
+      ]
+    },
+    "BAS": {
+      "name": "Basilica of St. Anthony",
+      "icon": "⛪",
+      "blurb": "Basilica.",
+      "at": [
+        -21.135,
+        -175.193
+      ]
+    },
+    "WAT": {
+      "name": "Waterfront",
+      "icon": "🌊",
+      "blurb": "Waterfront.",
+      "at": [
+        -21.1325,
+        -175.2
+      ]
+    },
+    "ARC": {
+      "name": "Langafonua handicrafts",
+      "icon": "🧺",
+      "blurb": "Handicrafts.",
+      "at": [
+        -21.1345,
+        -175.2015
+      ]
+    },
+    "LUP": {
+      "name": "Lu pulu",
+      "icon": "🥬",
+      "blurb": "Corned beef in taro leaves.",
+      "at": [
+        -21.136,
+        -175.202
+      ]
+    },
+    "OTA": {
+      "name": "Ota ika",
+      "icon": "🐟",
+      "blurb": "Raw fish in coconut.",
+      "at": [
+        -21.1335,
+        -175.2005
+      ]
+    },
+    "UMU": {
+      "name": "Umu Sunday feast",
+      "icon": "🍠",
+      "blurb": "Earth oven feast.",
+      "at": [
+        -21.15,
+        -175.22
+      ]
+    },
+    "FAK": {
+      "name": "Faikava evening",
+      "icon": "🥥",
+      "blurb": "Kava evening.",
+      "at": [
+        -21.138,
+        -175.21
+      ]
+    },
+    "DAN": {
+      "name": "Lakalaka dance",
+      "icon": "💃",
+      "blurb": "Group dance.",
+      "at": [
+        -21.139,
+        -175.203
+      ]
+    },
+    "HEI": {
+      "name": "Heilala Festival",
+      "icon": "🌺",
+      "blurb": "Festival.",
+      "at": [
+        -21.134,
+        -175.2025
+      ]
+    },
+    "HAA": {
+      "name": "Ha'amonga 'a Maui trilithon",
+      "icon": "🗿",
+      "blurb": "Stone trilithon.",
+      "at": [
+        -21.135,
+        -175.045
+      ]
+    },
+    "BLO": {
+      "name": "Mapu'a 'a Vaea blowholes",
+      "icon": "🌊",
+      "blurb": "Blowholes.",
+      "at": [
+        -21.185,
+        -175.31
+      ]
+    },
+    "ANA": {
+      "name": "'Anahulu Cave",
+      "icon": "🕳️",
+      "blurb": "Cave pool.",
+      "at": [
+        -21.19,
+        -175.09
+      ]
+    },
+    "FLY": {
+      "name": "Flying foxes of Kolovai",
+      "icon": "🦇",
+      "blurb": "Fruit bats.",
+      "at": [
+        -21.1,
+        -175.33
+      ]
+    },
+    "KEO": {
+      "name": "Keleti Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -21.2,
+        -175.28
+      ]
+    },
+    "HUF": {
+      "name": "Hufangalupe arch",
+      "icon": "🌉",
+      "blurb": "Sea arch.",
+      "at": [
+        -21.26,
+        -175.15
+      ]
+    },
+    "LAN": {
+      "name": "Langi tombs, Lapaha",
+      "icon": "🪦",
+      "blurb": "Ancient tombs.",
+      "at": [
+        -21.165,
+        -175.105
+      ]
+    },
+    "COO": {
+      "name": "Captain Cook landing site",
+      "icon": "⚓",
+      "blurb": "Cook's landing.",
+      "at": [
+        -21.18,
+        -175.08
+      ]
+    },
+    "ABE": {
+      "name": "Abel Tasman landing",
+      "icon": "⚓",
+      "blurb": "Tasman's landing.",
+      "at": [
+        -21.08,
+        -175.33
+      ]
+    },
+    "PAN": {
+      "name": "Pangaimotu",
+      "icon": "🏝️",
+      "blurb": "Islet.",
+      "at": [
+        -21.125,
+        -175.17
+      ]
+    },
+    "FAF": {
+      "name": "Fafa Island",
+      "icon": "🏝️",
+      "blurb": "Resort islet.",
+      "at": [
+        -21.07,
+        -175.18
+      ]
+    },
+    "ATA": {
+      "name": "'Atata Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -21.05,
+        -175.25
+      ]
+    },
+    "TAP": {
+      "name": "Tapa making",
+      "icon": "🎨",
+      "blurb": "Bark cloth.",
+      "at": [
+        -21.145,
+        -175.21
+      ]
+    },
+    "HAP": {
+      "name": "Ha'apai",
+      "icon": "🏝️",
+      "blurb": "Island group.",
+      "at": [
+        -19.95,
+        -174.45
+      ]
+    },
+    "LIF": {
+      "name": "Lifuka",
+      "icon": "🏝️",
+      "blurb": "Main island.",
+      "at": [
+        -19.8,
+        -174.35
+      ]
+    },
+    "UOL": {
+      "name": "'Uoleva",
+      "icon": "🏖️",
+      "blurb": "Empty beaches.",
+      "at": [
+        -19.85,
+        -174.4
+      ]
+    },
+    "FOA": {
+      "name": "Foa",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -19.75,
+        -174.3
+      ]
+    },
+    "TOF": {
+      "name": "Tofua volcano",
+      "icon": "🌋",
+      "blurb": "Volcano.",
+      "at": [
+        -19.75,
+        -175.07
+      ]
+    },
+    "KAO": {
+      "name": "Kao",
+      "icon": "🌋",
+      "blurb": "Tall volcano.",
+      "at": [
+        -19.67,
+        -175.02
+      ]
+    },
+    "HUN": {
+      "name": "Hunga Tonga–Hunga Ha'apai",
+      "icon": "🌋",
+      "blurb": "Erupted volcano.",
+      "at": [
+        -20.55,
+        -175.39
+      ]
+    },
+    "NOM": {
+      "name": "Nomuka",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -20.25,
+        -174.8
+      ]
+    },
+    "HAI": {
+      "name": "Ha'apai kayaking",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        -19.82,
+        -174.37
+      ]
+    },
+    "VAV": {
+      "name": "Vava'u",
+      "icon": "🏝️",
+      "blurb": "Island group.",
+      "at": [
+        -18.65,
+        -173.98
+      ]
+    },
+    "NEI": {
+      "name": "Neiafu",
+      "icon": "⛵",
+      "blurb": "Harbor town.",
+      "at": [
+        -18.65,
+        -173.983
+      ]
+    },
+    "HWS": {
+      "name": "Humpback whale swim",
+      "icon": "🐋",
+      "blurb": "Whale swim.",
+      "at": [
+        -18.72,
+        -174.05
+      ]
+    },
+    "SWA": {
+      "name": "Swallows' Cave",
+      "icon": "🕳️",
+      "blurb": "Sea cave.",
+      "at": [
+        -18.7,
+        -174.07
+      ]
+    },
+    "MAR": {
+      "name": "Mariner's Cave",
+      "icon": "🤿",
+      "blurb": "Underwater cave.",
+      "at": [
+        -18.69,
+        -174.08
+      ]
+    },
+    "SAI": {
+      "name": "Sailing the Vava'u group",
+      "icon": "⛵",
+      "blurb": "Sailing.",
+      "at": [
+        -18.7,
+        -174.02
+      ]
+    },
+    "KAY": {
+      "name": "Sea kayaking",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        -18.67,
+        -174
+      ]
+    },
+    "MTT": {
+      "name": "Mount Talau",
+      "icon": "⛰️",
+      "blurb": "Hilltop view.",
+      "at": [
+        -18.645,
+        -173.995
+      ]
+    },
+    "ANG": {
+      "name": "Ano Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -18.68,
+        -173.94
+      ]
+    },
+    "KAP": {
+      "name": "Kapa Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        -18.71,
+        -174.06
+      ]
+    },
+    "FEA": {
+      "name": "Feast at Lisa Beach",
+      "icon": "🍽️",
+      "blurb": "Beach feast.",
+      "at": [
+        -18.66,
+        -173.96
+      ]
+    },
+    "REG": {
+      "name": "Vava'u Regatta",
+      "icon": "⛵",
+      "blurb": "Regatta.",
+      "at": [
+        -18.651,
+        -173.984
+      ]
+    },
+    "EUA": {
+      "name": "'Eua",
+      "icon": "🏝️",
+      "blurb": "Wild island.",
+      "at": [
+        -21.38,
+        -174.93
+      ]
+    },
+    "ECA": {
+      "name": "'Eua cliffs and caves",
+      "icon": "🕳️",
+      "blurb": "Cliffs and caves.",
+      "at": [
+        -21.4,
+        -174.91
+      ]
+    },
+    "NIU": {
+      "name": "Niuatoputapu",
+      "icon": "🏝️",
+      "blurb": "Remote island.",
+      "at": [
+        -15.96,
+        -173.77
+      ]
+    },
+    "NFO": {
+      "name": "Niuafo'ou \"Tin Can Island\"",
+      "icon": "🥫",
+      "blurb": "Tin Can Island.",
+      "at": [
+        -15.6,
+        -175.63
+      ]
+    },
+    "$FER": {
+      "name": "Inter-island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$DOM": {
+      "name": "Lulutai flight",
+      "icon": "🛩️",
+      "blurb": "Flight."
+    },
+    "$YAC": {
+      "name": "Charter yacht",
+      "icon": "⛵",
+      "blurb": "Yacht."
+    },
+    "$TAX": {
+      "name": "Taxi",
+      "icon": "🚕",
+      "blurb": "Taxi."
+    }
+  }
+}

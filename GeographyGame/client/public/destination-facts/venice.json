@@ -1,0 +1,512 @@
+{
+  "deck": "venice",
+  "title": "Venice",
+  "tiles": {
+    "SMB": {
+      "name": "St Mark's Basilica",
+      "icon": "⛪",
+      "blurb": "Golden mosaics under five Byzantine domes.",
+      "at": [
+        45.4345,
+        12.3397
+      ]
+    },
+    "DOG": {
+      "name": "Doge's Palace",
+      "icon": "🏰",
+      "blurb": "The Gothic seat of the Venetian Republic.",
+      "at": [
+        45.4337,
+        12.3404
+      ]
+    },
+    "SEC": {
+      "name": "Secret Itineraries tour of the Doge's Palace",
+      "icon": "🗝️",
+      "blurb": "Hidden rooms and Casanova's cell.",
+      "at": [
+        45.4339,
+        12.3406
+      ]
+    },
+    "CAM": {
+      "name": "Campanile di San Marco",
+      "icon": "🗼",
+      "blurb": "Bell tower view.",
+      "at": [
+        45.4341,
+        12.339
+      ]
+    },
+    "FLO": {
+      "name": "Caffè Florian on the piazza",
+      "icon": "☕",
+      "blurb": "Historic café.",
+      "at": [
+        45.4337,
+        12.3381
+      ]
+    },
+    "COR": {
+      "name": "Museo Correr",
+      "icon": "🏛️",
+      "blurb": "City museum.",
+      "at": [
+        45.4338,
+        12.337
+      ]
+    },
+    "BRS": {
+      "name": "Bridge of Sighs",
+      "icon": "🌉",
+      "blurb": "Prisoners' bridge.",
+      "at": [
+        45.4341,
+        12.3409
+      ]
+    },
+    "FEN": {
+      "name": "La Fenice opera",
+      "icon": "🎭",
+      "blurb": "Opera house.",
+      "at": [
+        45.4337,
+        12.3335
+      ]
+    },
+    "BOV": {
+      "name": "Scala Contarini del Bovolo",
+      "icon": "🌀",
+      "blurb": "Spiral staircase.",
+      "at": [
+        45.4352,
+        12.334
+      ]
+    },
+    "RIA": {
+      "name": "Rialto Bridge",
+      "icon": "🌉",
+      "blurb": "Stone bridge.",
+      "at": [
+        45.438,
+        12.3358
+      ]
+    },
+    "MKT": {
+      "name": "Rialto fish market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        45.4395,
+        12.334
+      ]
+    },
+    "BAC": {
+      "name": "Bacari cicchetti crawl",
+      "icon": "🍷",
+      "blurb": "Wine bars.",
+      "at": [
+        45.439,
+        12.3345
+      ]
+    },
+    "FRA": {
+      "name": "Frari basilica",
+      "icon": "⛪",
+      "blurb": "Titian basilica.",
+      "at": [
+        45.437,
+        12.3265
+      ]
+    },
+    "SRO": {
+      "name": "Scuola Grande di San Rocco",
+      "icon": "🖼️",
+      "blurb": "Tintoretto.",
+      "at": [
+        45.4365,
+        12.3257
+      ]
+    },
+    "FDT": {
+      "name": "Fondaco dei Tedeschi terrace",
+      "icon": "🏙️",
+      "blurb": "Rooftop terrace.",
+      "at": [
+        45.4382,
+        12.3362
+      ]
+    },
+    "ACC": {
+      "name": "Gallerie dell'Accademia",
+      "icon": "🖼️",
+      "blurb": "Venetian art.",
+      "at": [
+        45.431,
+        12.328
+      ]
+    },
+    "PGC": {
+      "name": "Peggy Guggenheim Collection",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        45.4307,
+        12.3315
+      ]
+    },
+    "SAL": {
+      "name": "Santa Maria della Salute",
+      "icon": "⛪",
+      "blurb": "Domed church.",
+      "at": [
+        45.4307,
+        12.3346
+      ]
+    },
+    "PDP": {
+      "name": "Punta della Dogana",
+      "icon": "🖼️",
+      "blurb": "Customs-house art.",
+      "at": [
+        45.4305,
+        12.3365
+      ]
+    },
+    "ZAT": {
+      "name": "Zattere at sunset",
+      "icon": "🌅",
+      "blurb": "Sunset quay.",
+      "at": [
+        45.4295,
+        12.326
+      ]
+    },
+    "SQU": {
+      "name": "Squero di San Trovaso gondola yard",
+      "icon": "🛶",
+      "blurb": "Gondola yard.",
+      "at": [
+        45.43,
+        12.3265
+      ]
+    },
+    "CAR": {
+      "name": "Ca' Rezzonico",
+      "icon": "🏛️",
+      "blurb": "Palace museum.",
+      "at": [
+        45.4335,
+        12.3265
+      ]
+    },
+    "GHE": {
+      "name": "Jewish Ghetto",
+      "icon": "🕍",
+      "blurb": "The first ghetto.",
+      "at": [
+        45.445,
+        12.326
+      ]
+    },
+    "MOR": {
+      "name": "Madonna dell'Orto",
+      "icon": "⛪",
+      "blurb": "Tintoretto's church.",
+      "at": [
+        45.4465,
+        12.334
+      ]
+    },
+    "CDO": {
+      "name": "Ca' d'Oro",
+      "icon": "🏛️",
+      "blurb": "Golden palace.",
+      "at": [
+        45.4405,
+        12.334
+      ]
+    },
+    "FON": {
+      "name": "Fondamenta della Misericordia aperitivo",
+      "icon": "🍹",
+      "blurb": "Aperitivo.",
+      "at": [
+        45.445,
+        12.332
+      ]
+    },
+    "MIR": {
+      "name": "Santa Maria dei Miracoli",
+      "icon": "⛪",
+      "blurb": "Marble church.",
+      "at": [
+        45.4385,
+        12.34
+      ]
+    },
+    "ARS": {
+      "name": "The Arsenale",
+      "icon": "⚓",
+      "blurb": "Shipyards.",
+      "at": [
+        45.435,
+        12.35
+      ]
+    },
+    "BIE": {
+      "name": "Biennale gardens",
+      "icon": "🎨",
+      "blurb": "Biennale.",
+      "at": [
+        45.429,
+        12.358
+      ]
+    },
+    "ZAN": {
+      "name": "Santi Giovanni e Paolo",
+      "icon": "⛪",
+      "blurb": "Doges' church.",
+      "at": [
+        45.4395,
+        12.3415
+      ]
+    },
+    "LIB": {
+      "name": "Libreria Acqua Alta",
+      "icon": "📚",
+      "blurb": "Flooded bookshop.",
+      "at": [
+        45.438,
+        12.3425
+      ]
+    },
+    "VIA": {
+      "name": "Via Garibaldi",
+      "icon": "🚶",
+      "blurb": "Local street.",
+      "at": [
+        45.432,
+        12.354
+      ]
+    },
+    "SEL": {
+      "name": "Sant'Elena park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        45.427,
+        12.365
+      ]
+    },
+    "SGM": {
+      "name": "San Giorgio Maggiore bell tower",
+      "icon": "🗼",
+      "blurb": "Island bell tower.",
+      "at": [
+        45.429,
+        12.343
+      ]
+    },
+    "RED": {
+      "name": "Il Redentore",
+      "icon": "⛪",
+      "blurb": "Palladian church.",
+      "at": [
+        45.426,
+        12.333
+      ]
+    },
+    "GIU": {
+      "name": "Giudecca stroll",
+      "icon": "🚶",
+      "blurb": "Island stroll.",
+      "at": [
+        45.426,
+        12.325
+      ]
+    },
+    "GON": {
+      "name": "Gondola ride",
+      "icon": "🛶",
+      "blurb": "Gondola.",
+      "at": [
+        45.435,
+        12.337
+      ]
+    },
+    "GRC": {
+      "name": "Grand Canal by vaporetto",
+      "icon": "🛥️",
+      "blurb": "Grand Canal.",
+      "at": [
+        45.436,
+        12.331
+      ]
+    },
+    "TRA": {
+      "name": "Traghetto across the Grand Canal",
+      "icon": "🛶",
+      "blurb": "Standing ferry.",
+      "at": [
+        45.4385,
+        12.333
+      ]
+    },
+    "ROW": {
+      "name": "Venetian rowing lesson",
+      "icon": "🚣",
+      "blurb": "Rowing lesson.",
+      "at": [
+        45.442,
+        12.338
+      ]
+    },
+    "KAY": {
+      "name": "Kayak the back canals",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        45.441,
+        12.345
+      ]
+    },
+    "MAS": {
+      "name": "Mask-making workshop",
+      "icon": "🎭",
+      "blurb": "Masks.",
+      "at": [
+        45.436,
+        12.33
+      ]
+    },
+    "MUR": {
+      "name": "Murano glassblowing",
+      "icon": "🫙",
+      "blurb": "Glassblowing.",
+      "at": [
+        45.458,
+        12.353
+      ]
+    },
+    "BUR": {
+      "name": "Burano's colored houses",
+      "icon": "🏠",
+      "blurb": "Colored houses.",
+      "at": [
+        45.4853,
+        12.4167
+      ]
+    },
+    "TOR": {
+      "name": "Torcello",
+      "icon": "⛪",
+      "blurb": "Ancient island.",
+      "at": [
+        45.498,
+        12.418
+      ]
+    },
+    "LID": {
+      "name": "Lido beach",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        45.405,
+        12.37
+      ]
+    },
+    "SLZ": {
+      "name": "San Lazzaro degli Armeni",
+      "icon": "⛪",
+      "blurb": "Armenian island.",
+      "at": [
+        45.412,
+        12.361
+      ]
+    },
+    "PEL": {
+      "name": "Pellestrina",
+      "icon": "🚲",
+      "blurb": "Lagoon strip.",
+      "at": [
+        45.28,
+        12.3
+      ]
+    },
+    "PAD": {
+      "name": "Padua and the Scrovegni Chapel",
+      "icon": "🖼️",
+      "blurb": "Giotto frescoes.",
+      "at": [
+        45.4064,
+        11.8768
+      ]
+    },
+    "VER": {
+      "name": "Verona",
+      "icon": "🏟️",
+      "blurb": "Roman arena.",
+      "at": [
+        45.4384,
+        10.9916
+      ]
+    },
+    "PRO": {
+      "name": "Prosecco Hills",
+      "icon": "🍾",
+      "blurb": "Prosecco.",
+      "at": [
+        45.9,
+        12.1
+      ]
+    },
+    "DOL": {
+      "name": "The Dolomites",
+      "icon": "🏔️",
+      "blurb": "Mountains.",
+      "at": [
+        46.41,
+        11.84
+      ]
+    },
+    "BRE": {
+      "name": "Brenta Riviera villas",
+      "icon": "🏛️",
+      "blurb": "Canal villas.",
+      "at": [
+        45.41,
+        12.1
+      ]
+    },
+    "VCE": {
+      "name": "Marco Polo Airport",
+      "icon": "✈️",
+      "blurb": "Venice's airport.",
+      "at": [
+        45.5053,
+        12.3519
+      ]
+    },
+    "$VAP": {
+      "name": "Vaporetto",
+      "icon": "🛥️",
+      "blurb": "Water bus."
+    },
+    "$ALI": {
+      "name": "Alilaguna water bus",
+      "icon": "🛥️",
+      "blurb": "Airport boat."
+    },
+    "$WTX": {
+      "name": "Water taxi",
+      "icon": "🚤",
+      "blurb": "Water taxi."
+    },
+    "$FRE": {
+      "name": "Frecciarossa from Santa Lucia",
+      "icon": "🚄",
+      "blurb": "Train."
+    }
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "deck": "lisbon",
+  "title": "Lisbon",
+  "tiles": {
+    "COM": {
+      "name": "Praça do Comércio",
+      "icon": "🏛️",
+      "blurb": "A vast riverside square rebuilt after the 1755 earthquake.",
+      "at": [
+        38.7075,
+        -9.1364
+      ]
+    },
+    "AUG": {
+      "name": "Rua Augusta Arch",
+      "icon": "🏛️",
+      "blurb": "A triumphal arch with a rooftop view.",
+      "at": [
+        38.7087,
+        -9.1366
+      ]
+    },
+    "SJE": {
+      "name": "Santa Justa Lift",
+      "icon": "🛗",
+      "blurb": "A neo-Gothic iron lift between Baixa and Chiado.",
+      "at": [
+        38.7121,
+        -9.1394
+      ]
+    },
+    "CHI": {
+      "name": "Chiado cafés",
+      "icon": "☕",
+      "blurb": "Elegant cafés and bookshops.",
+      "at": [
+        38.7105,
+        -9.142
+      ]
+    },
+    "BER": {
+      "name": "Bertrand, the oldest bookshop",
+      "icon": "📚",
+      "blurb": "The world's oldest bookshop, from 1732.",
+      "at": [
+        38.7108,
+        -9.1425
+      ]
+    },
+    "CAR": {
+      "name": "Carmo Convent ruins",
+      "icon": "⛪",
+      "blurb": "Gothic arches open to the sky.",
+      "at": [
+        38.712,
+        -9.1405
+      ]
+    },
+    "ROS": {
+      "name": "Rossio Square",
+      "icon": "⛲",
+      "blurb": "A square with wavy mosaic paving.",
+      "at": [
+        38.7139,
+        -9.1394
+      ]
+    },
+    "GIN": {
+      "name": "Ginjinha shot",
+      "icon": "🍒",
+      "blurb": "Sour cherry liqueur.",
+      "at": [
+        38.7143,
+        -9.1384
+      ]
+    },
+    "TIM": {
+      "name": "Time Out Market",
+      "icon": "🍴",
+      "blurb": "A food hall.",
+      "at": [
+        38.707,
+        -9.146
+      ]
+    },
+    "SJC": {
+      "name": "São Jorge Castle",
+      "icon": "🏰",
+      "blurb": "A Moorish castle above the city.",
+      "at": [
+        38.7139,
+        -9.1335
+      ]
+    },
+    "SEE": {
+      "name": "Lisbon Cathedral",
+      "icon": "⛪",
+      "blurb": "A fortress-like cathedral.",
+      "at": [
+        38.7098,
+        -9.1334
+      ]
+    },
+    "MIR": {
+      "name": "Miradouro de Santa Luzia",
+      "icon": "🌄",
+      "blurb": "A tiled terrace over Alfama.",
+      "at": [
+        38.7115,
+        -9.1305
+      ]
+    },
+    "FAD": {
+      "name": "Fado dinner",
+      "icon": "🎶",
+      "blurb": "Mournful songs.",
+      "at": [
+        38.711,
+        -9.13
+      ]
+    },
+    "FEI": {
+      "name": "Feira da Ladra flea market",
+      "icon": "🧺",
+      "blurb": "A flea market.",
+      "at": [
+        38.7155,
+        -9.125
+      ]
+    },
+    "PAN": {
+      "name": "National Pantheon",
+      "icon": "🏛️",
+      "blurb": "A domed pantheon.",
+      "at": [
+        38.715,
+        -9.125
+      ]
+    },
+    "SVF": {
+      "name": "São Vicente de Fora",
+      "icon": "⛪",
+      "blurb": "A monastery of tiles.",
+      "at": [
+        38.715,
+        -9.127
+      ]
+    },
+    "TIL": {
+      "name": "National Tile Museum",
+      "icon": "🔷",
+      "blurb": "Azulejos.",
+      "at": [
+        38.725,
+        -9.114
+      ]
+    },
+    "BAI": {
+      "name": "Bairro Alto nightlife",
+      "icon": "🍺",
+      "blurb": "Street drinking.",
+      "at": [
+        38.713,
+        -9.145
+      ]
+    },
+    "SPA": {
+      "name": "Miradouro de São Pedro de Alcântara",
+      "icon": "🌄",
+      "blurb": "A garden viewpoint.",
+      "at": [
+        38.7155,
+        -9.144
+      ]
+    },
+    "PRR": {
+      "name": "Príncipe Real gardens",
+      "icon": "🌳",
+      "blurb": "A garden district.",
+      "at": [
+        38.717,
+        -9.148
+      ]
+    },
+    "BIC": {
+      "name": "Bica funicular",
+      "icon": "🚞",
+      "blurb": "A steep funicular.",
+      "at": [
+        38.7085,
+        -9.1465
+      ]
+    },
+    "ROQ": {
+      "name": "São Roque church",
+      "icon": "⛪",
+      "blurb": "A gilded Jesuit church.",
+      "at": [
+        38.7135,
+        -9.143
+      ]
+    },
+    "JER": {
+      "name": "Jerónimos Monastery",
+      "icon": "⛪",
+      "blurb": "A Manueline monastery.",
+      "at": [
+        38.6979,
+        -9.2068
+      ]
+    },
+    "TOR": {
+      "name": "Belém Tower",
+      "icon": "🗼",
+      "blurb": "A fortress on the river.",
+      "at": [
+        38.6916,
+        -9.216
+      ]
+    },
+    "PAS": {
+      "name": "Pastéis de Belém",
+      "icon": "🥧",
+      "blurb": "Custard tarts.",
+      "at": [
+        38.6975,
+        -9.2032
+      ]
+    },
+    "DIS": {
+      "name": "Monument to the Discoveries",
+      "icon": "⛵",
+      "blurb": "A monument to the explorers.",
+      "at": [
+        38.6936,
+        -9.2058
+      ]
+    },
+    "MAA": {
+      "name": "MAAT",
+      "icon": "🖼️",
+      "blurb": "A wave-shaped museum.",
+      "at": [
+        38.696,
+        -9.194
+      ]
+    },
+    "COA": {
+      "name": "National Coach Museum",
+      "icon": "🐎",
+      "blurb": "Royal carriages.",
+      "at": [
+        38.697,
+        -9.199
+      ]
+    },
+    "AJU": {
+      "name": "Ajuda Palace",
+      "icon": "🏰",
+      "blurb": "A royal palace.",
+      "at": [
+        38.707,
+        -9.198
+      ]
+    },
+    "GUL": {
+      "name": "Gulbenkian Museum",
+      "icon": "🖼️",
+      "blurb": "Art collection.",
+      "at": [
+        38.7372,
+        -9.154
+      ]
+    },
+    "EDU": {
+      "name": "Parque Eduardo VII",
+      "icon": "🌳",
+      "blurb": "A hilltop park.",
+      "at": [
+        38.729,
+        -9.153
+      ]
+    },
+    "LIB": {
+      "name": "Avenida da Liberdade",
+      "icon": "🛍️",
+      "blurb": "A grand boulevard.",
+      "at": [
+        38.72,
+        -9.146
+      ]
+    },
+    "LXF": {
+      "name": "LX Factory",
+      "icon": "🏭",
+      "blurb": "A factory of shops.",
+      "at": [
+        38.7035,
+        -9.1785
+      ]
+    },
+    "PNT": {
+      "name": "25 de Abril Bridge viewpoint",
+      "icon": "🌉",
+      "blurb": "A bridge viewpoint.",
+      "at": [
+        38.693,
+        -9.177
+      ]
+    },
+    "CRI": {
+      "name": "Cristo Rei",
+      "icon": "✝️",
+      "blurb": "A Christ statue.",
+      "at": [
+        38.6785,
+        -9.171
+      ]
+    },
+    "SUN": {
+      "name": "Tagus sunset sail",
+      "icon": "⛵",
+      "blurb": "Sail at sunset.",
+      "at": [
+        38.7,
+        -9.17
+      ]
+    },
+    "SNT": {
+      "name": "Santos and Cais do Sodré bars",
+      "icon": "🍸",
+      "blurb": "Pink Street bars.",
+      "at": [
+        38.707,
+        -9.145
+      ]
+    },
+    "OCE": {
+      "name": "Lisbon Oceanarium",
+      "icon": "🐟",
+      "blurb": "A big aquarium.",
+      "at": [
+        38.7635,
+        -9.0937
+      ]
+    },
+    "EXP": {
+      "name": "Expo riverside",
+      "icon": "🌉",
+      "blurb": "Modern riverside.",
+      "at": [
+        38.768,
+        -9.095
+      ]
+    },
+    "BAC": {
+      "name": "Bacalhau tasting",
+      "icon": "🐟",
+      "blurb": "Salt cod.",
+      "at": [
+        38.71,
+        -9.135
+      ]
+    },
+    "SAR": {
+      "name": "Grilled sardines",
+      "icon": "🐟",
+      "blurb": "Grilled sardines.",
+      "at": [
+        38.712,
+        -9.131
+      ]
+    },
+    "MAR": {
+      "name": "Ribeira market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        38.7068,
+        -9.1458
+      ]
+    },
+    "SIN": {
+      "name": "Sintra's Pena Palace",
+      "icon": "🏰",
+      "blurb": "A colorful palace.",
+      "at": [
+        38.7876,
+        -9.3906
+      ]
+    },
+    "QDR": {
+      "name": "Quinta da Regaleira",
+      "icon": "🌀",
+      "blurb": "An initiation well.",
+      "at": [
+        38.7963,
+        -9.3961
+      ]
+    },
+    "MOO": {
+      "name": "Moorish Castle",
+      "icon": "🏰",
+      "blurb": "Castle ramparts.",
+      "at": [
+        38.7925,
+        -9.389
+      ]
+    },
+    "CAS": {
+      "name": "Cascais",
+      "icon": "🏖️",
+      "blurb": "A seaside town.",
+      "at": [
+        38.697,
+        -9.421
+      ]
+    },
+    "ROC": {
+      "name": "Cabo da Roca",
+      "icon": "🌊",
+      "blurb": "Europe's westernmost point.",
+      "at": [
+        38.7804,
+        -9.4989
+      ]
+    },
+    "ERI": {
+      "name": "Ericeira surf",
+      "icon": "🏄",
+      "blurb": "A surf town.",
+      "at": [
+        38.963,
+        -9.417
+      ]
+    },
+    "ARR": {
+      "name": "Arrábida coves",
+      "icon": "🏖️",
+      "blurb": "Turquoise coves.",
+      "at": [
+        38.48,
+        -8.98
+      ]
+    },
+    "OBI": {
+      "name": "Óbidos",
+      "icon": "🏰",
+      "blurb": "A walled town.",
+      "at": [
+        39.36,
+        -9.157
+      ]
+    },
+    "NAZ": {
+      "name": "Nazaré's big waves",
+      "icon": "🌊",
+      "blurb": "Giant waves.",
+      "at": [
+        39.601,
+        -9.071
+      ]
+    },
+    "EVO": {
+      "name": "Évora",
+      "icon": "🏛️",
+      "blurb": "A Roman temple.",
+      "at": [
+        38.5714,
+        -7.9135
+      ]
+    },
+    "FAT": {
+      "name": "Fátima",
+      "icon": "⛪",
+      "blurb": "A pilgrimage shrine.",
+      "at": [
+        39.632,
+        -8.673
+      ]
+    },
+    "LIS": {
+      "name": "Lisbon Airport",
+      "icon": "✈️",
+      "blurb": "Lisbon's airport.",
+      "at": [
+        38.7742,
+        -9.1342
+      ]
+    },
+    "$TRM": {
+      "name": "Tram 28",
+      "icon": "🚋",
+      "blurb": "Yellow tram."
+    },
+    "$MET": {
+      "name": "Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$FER": {
+      "name": "Cacilhas ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$CPT": {
+      "name": "CP train to Sintra and Cascais",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuks."
+    }
+  }
+}

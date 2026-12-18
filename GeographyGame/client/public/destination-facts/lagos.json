@@ -1,0 +1,481 @@
+{
+  "deck": "lagos",
+  "title": "Lagos",
+  "tiles": {
+    "NAT": {
+      "name": "National Museum Lagos",
+      "icon": "🗿",
+      "blurb": "Nok terracottas, Benin bronzes and the car in which a head of state was shot.",
+      "at": [
+        6.444,
+        3.404
+      ]
+    },
+    "TBS": {
+      "name": "Tafawa Balewa Square",
+      "icon": "🏛️",
+      "blurb": "A parade ground where independence was declared in 1960.",
+      "at": [
+        6.447,
+        3.4
+      ]
+    },
+    "FRE": {
+      "name": "Freedom Park",
+      "icon": "🌳",
+      "blurb": "A colonial prison turned park and arts venue.",
+      "at": [
+        6.45,
+        3.396
+      ]
+    },
+    "BAL": {
+      "name": "Balogun Market",
+      "icon": "🛍️",
+      "blurb": "Lagos Island's sprawling fabric market.",
+      "at": [
+        6.458,
+        3.39
+      ]
+    },
+    "CMS": {
+      "name": "Cathedral Church of Christ",
+      "icon": "⛪",
+      "blurb": "Nigeria's first Anglican cathedral.",
+      "at": [
+        6.453,
+        3.392
+      ]
+    },
+    "BRA": {
+      "name": "Brazilian Quarter",
+      "icon": "🏘️",
+      "blurb": "Houses built by returnees from Brazil.",
+      "at": [
+        6.456,
+        3.388
+      ]
+    },
+    "IGA": {
+      "name": "Iga Idunganran palace",
+      "icon": "👑",
+      "blurb": "The Oba of Lagos's palace.",
+      "at": [
+        6.46,
+        3.385
+      ]
+    },
+    "JAN": {
+      "name": "Jankara market",
+      "icon": "🧺",
+      "blurb": "A market of everything.",
+      "at": [
+        6.461,
+        3.387
+      ]
+    },
+    "CHU": {
+      "name": "Christ Church spire",
+      "icon": "⛪",
+      "blurb": "A colonial church.",
+      "at": [
+        6.452,
+        3.3925
+      ]
+    },
+    "NIK": {
+      "name": "Nike Art Gallery",
+      "icon": "🖼️",
+      "blurb": "Five floors of Nigerian art.",
+      "at": [
+        6.436,
+        3.48
+      ]
+    },
+    "TER": {
+      "name": "Terra Kulture",
+      "icon": "🎭",
+      "blurb": "An arts center.",
+      "at": [
+        6.432,
+        3.42
+      ]
+    },
+    "LEK": {
+      "name": "Lekki Conservation Centre canopy walk",
+      "icon": "🌉",
+      "blurb": "Africa's longest canopy walkway.",
+      "at": [
+        6.442,
+        3.536
+      ]
+    },
+    "LKB": {
+      "name": "Lekki-Ikoyi Link Bridge",
+      "icon": "🌉",
+      "blurb": "A cable-stayed bridge.",
+      "at": [
+        6.447,
+        3.442
+      ]
+    },
+    "EKO": {
+      "name": "Eko Atlantic",
+      "icon": "🏙️",
+      "blurb": "A new city on reclaimed land.",
+      "at": [
+        6.41,
+        3.41
+      ]
+    },
+    "BAR": {
+      "name": "Bar Beach",
+      "icon": "🏖️",
+      "blurb": "A city beach.",
+      "at": [
+        6.42,
+        3.42
+      ]
+    },
+    "ART": {
+      "name": "Art Twenty One",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        6.428,
+        3.422
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop lounge",
+      "icon": "🍸",
+      "blurb": "Drinks above the city.",
+      "at": [
+        6.43,
+        3.425
+      ]
+    },
+    "CLU": {
+      "name": "Afrobeats club night",
+      "icon": "🎶",
+      "blurb": "Dance to Afrobeats.",
+      "at": [
+        6.43,
+        3.43
+      ]
+    },
+    "SHR": {
+      "name": "New Afrika Shrine",
+      "icon": "🎷",
+      "blurb": "Fela's legacy venue.",
+      "at": [
+        6.596,
+        3.348
+      ]
+    },
+    "FEL": {
+      "name": "Kalakuta Museum, Fela's house",
+      "icon": "🎷",
+      "blurb": "Fela's house.",
+      "at": [
+        6.585,
+        3.35
+      ]
+    },
+    "LAA": {
+      "name": "Lekki Arts and Crafts Market",
+      "icon": "🧺",
+      "blurb": "A crafts market.",
+      "at": [
+        6.438,
+        3.49
+      ]
+    },
+    "JOL": {
+      "name": "Jollof rice",
+      "icon": "🍚",
+      "blurb": "Spicy tomato rice.",
+      "at": [
+        6.435,
+        3.42
+      ]
+    },
+    "SUY": {
+      "name": "Suya at night",
+      "icon": "🍢",
+      "blurb": "Spicy grilled beef.",
+      "at": [
+        6.433,
+        3.425
+      ]
+    },
+    "PEP": {
+      "name": "Pepper soup",
+      "icon": "🍲",
+      "blurb": "A spicy soup.",
+      "at": [
+        6.434,
+        3.423
+      ]
+    },
+    "YAB": {
+      "name": "Yaba tech hub",
+      "icon": "💻",
+      "blurb": "Nigeria's tech hub.",
+      "at": [
+        6.51,
+        3.38
+      ]
+    },
+    "UNI": {
+      "name": "University of Lagos lagoon front",
+      "icon": "🎓",
+      "blurb": "A campus on the lagoon.",
+      "at": [
+        6.516,
+        3.398
+      ]
+    },
+    "MAK": {
+      "name": "Makoko floating community",
+      "icon": "🏘️",
+      "blurb": "A stilt village.",
+      "at": [
+        6.495,
+        3.388
+      ]
+    },
+    "OSH": {
+      "name": "Oshodi market",
+      "icon": "🧺",
+      "blurb": "A chaotic market.",
+      "at": [
+        6.555,
+        3.35
+      ]
+    },
+    "NTH": {
+      "name": "National Theatre",
+      "icon": "🎭",
+      "blurb": "A cap-shaped theater.",
+      "at": [
+        6.476,
+        3.37
+      ]
+    },
+    "COM": {
+      "name": "Computer Village",
+      "icon": "📱",
+      "blurb": "Africa's largest phone market.",
+      "at": [
+        6.595,
+        3.34
+      ]
+    },
+    "SUR": {
+      "name": "Surulere stadium football",
+      "icon": "⚽",
+      "blurb": "Football match.",
+      "at": [
+        6.498,
+        3.364
+      ]
+    },
+    "TAR": {
+      "name": "Tarkwa Bay",
+      "icon": "🏖️",
+      "blurb": "A beach by boat.",
+      "at": [
+        6.402,
+        3.375
+      ]
+    },
+    "LBR": {
+      "name": "Lekki beaches",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        6.43,
+        3.55
+      ]
+    },
+    "ILA": {
+      "name": "Ilashe beach",
+      "icon": "🏖️",
+      "blurb": "An island beach.",
+      "at": [
+        6.395,
+        3.35
+      ]
+    },
+    "LAC": {
+      "name": "La Campagne Tropicana",
+      "icon": "🌴",
+      "blurb": "A beach resort.",
+      "at": [
+        6.425,
+        3.75
+      ]
+    },
+    "ELE": {
+      "name": "Elegushi beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        6.425,
+        3.5
+      ]
+    },
+    "ALP": {
+      "name": "Alpha beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        6.428,
+        3.58
+      ]
+    },
+    "EYO": {
+      "name": "Eyo festival",
+      "icon": "👻",
+      "blurb": "Masquerades in white.",
+      "at": [
+        6.455,
+        3.39
+      ]
+    },
+    "FES": {
+      "name": "Felabration",
+      "icon": "🎷",
+      "blurb": "Fela festival.",
+      "at": [
+        6.595,
+        3.348
+      ]
+    },
+    "DET": {
+      "name": "Detty December",
+      "icon": "🎉",
+      "blurb": "December parties.",
+      "at": [
+        6.43,
+        3.44
+      ]
+    },
+    "BAD": {
+      "name": "Badagry slave route",
+      "icon": "⛓️",
+      "blurb": "Slave trade route.",
+      "at": [
+        6.415,
+        2.885
+      ]
+    },
+    "PON": {
+      "name": "Point of No Return",
+      "icon": "🚪",
+      "blurb": "A beach memorial.",
+      "at": [
+        6.395,
+        2.89
+      ]
+    },
+    "ABE": {
+      "name": "Abeokuta's Olumo Rock",
+      "icon": "🪨",
+      "blurb": "A refuge rock.",
+      "at": [
+        7.16,
+        3.348
+      ]
+    },
+    "OSU": {
+      "name": "Osun-Osogbo Sacred Grove",
+      "icon": "🌳",
+      "blurb": "A sacred forest.",
+      "at": [
+        7.755,
+        4.552
+      ]
+    },
+    "IFE": {
+      "name": "Ile-Ife",
+      "icon": "🗿",
+      "blurb": "The cradle of Yoruba.",
+      "at": [
+        7.49,
+        4.56
+      ]
+    },
+    "IDA": {
+      "name": "Idanre Hills",
+      "icon": "⛰️",
+      "blurb": "Hills with steps.",
+      "at": [
+        7.11,
+        5.1
+      ]
+    },
+    "ERI": {
+      "name": "Erin Ijesha waterfall",
+      "icon": "💦",
+      "blurb": "Tiered falls.",
+      "at": [
+        7.57,
+        4.83
+      ]
+    },
+    "IBA": {
+      "name": "Ibadan",
+      "icon": "🏙️",
+      "blurb": "A large city.",
+      "at": [
+        7.3775,
+        3.947
+      ]
+    },
+    "OMO": {
+      "name": "Omo Forest",
+      "icon": "🐘",
+      "blurb": "A forest reserve.",
+      "at": [
+        6.85,
+        4.35
+      ]
+    },
+    "LOS": {
+      "name": "Murtala Muhammed Airport",
+      "icon": "✈️",
+      "blurb": "Lagos's airport.",
+      "at": [
+        6.5774,
+        3.3212
+      ]
+    },
+    "$DAN": {
+      "name": "Danfo bus",
+      "icon": "🚐",
+      "blurb": "Yellow minibuses."
+    },
+    "$FER": {
+      "name": "Lagos ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    },
+    "$OKA": {
+      "name": "Okada motorbike",
+      "icon": "🏍️",
+      "blurb": "Motorbike taxis."
+    },
+    "$BRT": {
+      "name": "BRT bus",
+      "icon": "🚌",
+      "blurb": "Bus rapid transit."
+    },
+    "$RAI": {
+      "name": "Blue Line rail",
+      "icon": "🚆",
+      "blurb": "Rail."
+    }
+  }
+}

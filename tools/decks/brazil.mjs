@@ -6,13 +6,13 @@ export const meta = {
   className: 'BrazilDeck',
   title: 'Brazil',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   rioDeJaneiro: [
-    ['GIG', 'Rio Galeão Airport', 0.5, 2],
+    ['GIG', 'Rio Galeão Airport', 0.5, 3],
     ['CRI', 'Christ the Redeemer', 0.5, 2, 'am'],
     ['SUG', 'Sugarloaf', 0.5, 2, 'pm'],
     ['COP', 'Copacabana', 0.5, 2],
@@ -32,7 +32,7 @@ export const areas = {
     ['ARR', 'Arraial do Cabo', 1, 2],
   ],
   saoPauloAndTheSouth: [
-    ['GRU', 'São Paulo Airport', 0.5, 2],
+    ['GRU', 'São Paulo Airport', 0.5, 3],
     ['PAU', 'Avenida Paulista and MASP', 0.5, 2],
     ['IBI', 'Ibirapuera Park', 0.5, 2],
     ['BEC', 'Beco do Batman', 0.5, 2],

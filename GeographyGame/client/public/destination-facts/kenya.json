@@ -1,0 +1,521 @@
+{
+  "deck": "kenya",
+  "title": "Kenya",
+  "tiles": {
+    "NBO": {
+      "name": "Nairobi Airport",
+      "icon": "✈️",
+      "blurb": "Jomo Kenyatta International, East Africa's busiest airport.",
+      "at": [
+        -1.3192,
+        36.9278
+      ]
+    },
+    "NNP": {
+      "name": "Nairobi National Park",
+      "icon": "🦏",
+      "blurb": "Lions and rhinos with skyscrapers behind them.",
+      "at": [
+        -1.373,
+        36.859
+      ]
+    },
+    "SHE": {
+      "name": "Sheldrick elephant orphanage",
+      "icon": "🐘",
+      "blurb": "Orphaned baby elephants at their mud bath.",
+      "at": [
+        -1.374,
+        36.776
+      ]
+    },
+    "GIR": {
+      "name": "Giraffe Centre",
+      "icon": "🦒",
+      "blurb": "Feed endangered Rothschild giraffes.",
+      "at": [
+        -1.376,
+        36.745
+      ]
+    },
+    "KAR": {
+      "name": "Karen Blixen Museum",
+      "icon": "🏡",
+      "blurb": "The Out of Africa farmhouse.",
+      "at": [
+        -1.35,
+        36.712
+      ]
+    },
+    "BOM": {
+      "name": "Bomas of Kenya",
+      "icon": "💃",
+      "blurb": "Traditional dances.",
+      "at": [
+        -1.344,
+        36.769
+      ]
+    },
+    "KAZ": {
+      "name": "Kazuri beads",
+      "icon": "📿",
+      "blurb": "Handmade ceramic beads.",
+      "at": [
+        -1.33,
+        36.7
+      ]
+    },
+    "NAM": {
+      "name": "Nairobi National Museum",
+      "icon": "🏛️",
+      "blurb": "Kenya's history and fossils.",
+      "at": [
+        -1.274,
+        36.814
+      ]
+    },
+    "CAR": {
+      "name": "Carnivore restaurant",
+      "icon": "🍖",
+      "blurb": "Meat roasted on swords.",
+      "at": [
+        -1.328,
+        36.805
+      ]
+    },
+    "MAA": {
+      "name": "Maasai Market",
+      "icon": "🧺",
+      "blurb": "Crafts market.",
+      "at": [
+        -1.286,
+        36.817
+      ]
+    },
+    "KIB": {
+      "name": "Kibera tour",
+      "icon": "🏘️",
+      "blurb": "Africa's largest urban slum.",
+      "at": [
+        -1.313,
+        36.788
+      ]
+    },
+    "MMR": {
+      "name": "Masai Mara game drive",
+      "icon": "🦁",
+      "blurb": "Big cats on the savanna.",
+      "at": [
+        -1.4061,
+        35.01
+      ]
+    },
+    "MIG": {
+      "name": "Great Migration river crossing",
+      "icon": "🐃",
+      "blurb": "Wildebeest crossing the Mara River.",
+      "at": [
+        -1.5,
+        35.05
+      ]
+    },
+    "BAL": {
+      "name": "Mara balloon safari",
+      "icon": "🎈",
+      "blurb": "A balloon at dawn.",
+      "at": [
+        -1.42,
+        35.07
+      ]
+    },
+    "MAV": {
+      "name": "Maasai village",
+      "icon": "🛖",
+      "blurb": "A Maasai village.",
+      "at": [
+        -1.38,
+        35.1
+      ]
+    },
+    "BUS": {
+      "name": "Bush breakfast",
+      "icon": "🍳",
+      "blurb": "Breakfast in the bush.",
+      "at": [
+        -1.43,
+        35.03
+      ]
+    },
+    "NIG": {
+      "name": "Night game drive",
+      "icon": "🔦",
+      "blurb": "Nocturnal animals.",
+      "at": [
+        -1.35,
+        35.15
+      ]
+    },
+    "SUN": {
+      "name": "Sundowner",
+      "icon": "🌅",
+      "blurb": "Drinks at sunset.",
+      "at": [
+        -1.45,
+        35
+      ]
+    },
+    "NAI": {
+      "name": "Lake Naivasha boat",
+      "icon": "🦛",
+      "blurb": "Hippos on a lake.",
+      "at": [
+        -0.77,
+        36.35
+      ]
+    },
+    "CRE": {
+      "name": "Crescent Island walking safari",
+      "icon": "🦓",
+      "blurb": "Walk among zebras.",
+      "at": [
+        -0.768,
+        36.4
+      ]
+    },
+    "HEL": {
+      "name": "Hell's Gate by bike",
+      "icon": "🚲",
+      "blurb": "Cycle through a gorge.",
+      "at": [
+        -0.91,
+        36.32
+      ]
+    },
+    "LON": {
+      "name": "Mount Longonot",
+      "icon": "🌋",
+      "blurb": "A volcano rim hike.",
+      "at": [
+        -0.914,
+        36.446
+      ]
+    },
+    "NAK": {
+      "name": "Lake Nakuru rhinos",
+      "icon": "🦩",
+      "blurb": "Rhinos and flamingos.",
+      "at": [
+        -0.37,
+        36.08
+      ]
+    },
+    "BOG": {
+      "name": "Lake Bogoria flamingos",
+      "icon": "🦩",
+      "blurb": "Flamingos and geysers.",
+      "at": [
+        0.25,
+        36.1
+      ]
+    },
+    "BAR": {
+      "name": "Lake Baringo",
+      "icon": "🐦",
+      "blurb": "Birdwatching.",
+      "at": [
+        0.63,
+        36.08
+      ]
+    },
+    "KEN": {
+      "name": "Mount Kenya",
+      "icon": "🏔️",
+      "blurb": "Africa's second-highest peak.",
+      "at": [
+        -0.1521,
+        37.3084
+      ]
+    },
+    "OLP": {
+      "name": "Ol Pejeta rhinos",
+      "icon": "🦏",
+      "blurb": "The last northern white rhinos.",
+      "at": [
+        0.01,
+        36.9
+      ]
+    },
+    "ABD": {
+      "name": "Aberdares and Treetops",
+      "icon": "🌲",
+      "blurb": "A treetop lodge.",
+      "at": [
+        -0.39,
+        36.93
+      ]
+    },
+    "NAN": {
+      "name": "Nanyuki and the equator",
+      "icon": "🌐",
+      "blurb": "Cross the equator.",
+      "at": [
+        0.017,
+        37.074
+      ]
+    },
+    "LEW": {
+      "name": "Lewa Conservancy",
+      "icon": "🦓",
+      "blurb": "Grevy's zebras.",
+      "at": [
+        0.2,
+        37.43
+      ]
+    },
+    "SAM": {
+      "name": "Samburu",
+      "icon": "🦒",
+      "blurb": "Northern dry-country animals.",
+      "at": [
+        0.6,
+        37.53
+      ]
+    },
+    "TEA": {
+      "name": "Kericho tea estates",
+      "icon": "🍵",
+      "blurb": "Tea plantations.",
+      "at": [
+        -0.369,
+        35.286
+      ]
+    },
+    "AMB": {
+      "name": "Amboseli under Kilimanjaro",
+      "icon": "🐘",
+      "blurb": "Elephants under Kilimanjaro.",
+      "at": [
+        -2.6527,
+        37.2606
+      ]
+    },
+    "TSE": {
+      "name": "Tsavo East",
+      "icon": "🐘",
+      "blurb": "Red elephants.",
+      "at": [
+        -2.78,
+        38.77
+      ]
+    },
+    "TSW": {
+      "name": "Tsavo West",
+      "icon": "🌋",
+      "blurb": "Lava fields.",
+      "at": [
+        -3,
+        38
+      ]
+    },
+    "MZI": {
+      "name": "Mzima Springs",
+      "icon": "🦛",
+      "blurb": "Hippos underwater.",
+      "at": [
+        -2.99,
+        38.02
+      ]
+    },
+    "CHY": {
+      "name": "Chyulu Hills",
+      "icon": "⛰️",
+      "blurb": "Green hills.",
+      "at": [
+        -2.6,
+        37.85
+      ]
+    },
+    "MBA": {
+      "name": "Mombasa Airport",
+      "icon": "✈️",
+      "blurb": "Mombasa's airport.",
+      "at": [
+        -4.0348,
+        39.5942
+      ]
+    },
+    "FTJ": {
+      "name": "Fort Jesus",
+      "icon": "🏰",
+      "blurb": "A Portuguese fort.",
+      "at": [
+        -4.0627,
+        39.6795
+      ]
+    },
+    "OTM": {
+      "name": "Mombasa Old Town",
+      "icon": "🏘️",
+      "blurb": "Swahili lanes.",
+      "at": [
+        -4.06,
+        39.678
+      ]
+    },
+    "DIA": {
+      "name": "Diani Beach",
+      "icon": "🏖️",
+      "blurb": "White sand beach.",
+      "at": [
+        -4.317,
+        39.575
+      ]
+    },
+    "SHI": {
+      "name": "Shimba Hills",
+      "icon": "🐘",
+      "blurb": "Coastal forest.",
+      "at": [
+        -4.23,
+        39.43
+      ]
+    },
+    "WAS": {
+      "name": "Wasini Island and Kisite dolphins",
+      "icon": "🐬",
+      "blurb": "Dolphins and snorkeling.",
+      "at": [
+        -4.66,
+        39.37
+      ]
+    },
+    "WAT": {
+      "name": "Watamu",
+      "icon": "🐢",
+      "blurb": "A marine park.",
+      "at": [
+        -3.35,
+        40.02
+      ]
+    },
+    "GED": {
+      "name": "Gede Ruins",
+      "icon": "🏚️",
+      "blurb": "A lost Swahili town.",
+      "at": [
+        -3.31,
+        40.017
+      ]
+    },
+    "MAL": {
+      "name": "Malindi",
+      "icon": "🏖️",
+      "blurb": "A beach town.",
+      "at": [
+        -3.219,
+        40.117
+      ]
+    },
+    "LAM": {
+      "name": "Lamu Old Town",
+      "icon": "🫏",
+      "blurb": "A Swahili town of donkeys.",
+      "at": [
+        -2.27,
+        40.902
+      ]
+    },
+    "DHO": {
+      "name": "Lamu dhow sailing",
+      "icon": "⛵",
+      "blurb": "Sail a dhow.",
+      "at": [
+        -2.28,
+        40.91
+      ]
+    },
+    "SHL": {
+      "name": "Shela beach",
+      "icon": "🏖️",
+      "blurb": "A dune beach.",
+      "at": [
+        -2.295,
+        40.915
+      ]
+    },
+    "KAK": {
+      "name": "Kakamega Forest",
+      "icon": "🐒",
+      "blurb": "A rainforest.",
+      "at": [
+        0.29,
+        34.86
+      ]
+    },
+    "VIC": {
+      "name": "Lake Victoria at Kisumu",
+      "icon": "🌊",
+      "blurb": "Africa's largest lake.",
+      "at": [
+        -0.0917,
+        34.768
+      ]
+    },
+    "TUR": {
+      "name": "Lake Turkana",
+      "icon": "🏜️",
+      "blurb": "The Jade Sea.",
+      "at": [
+        3.5,
+        36
+      ]
+    },
+    "MAR": {
+      "name": "Marsabit",
+      "icon": "🌋",
+      "blurb": "A volcanic mountain.",
+      "at": [
+        2.33,
+        37.99
+      ]
+    },
+    "NYA": {
+      "name": "Nyama choma",
+      "icon": "🍖",
+      "blurb": "Grilled goat.",
+      "at": [
+        -1.29,
+        36.82
+      ]
+    },
+    "RUN": {
+      "name": "Run with Kenyan athletes in Iten",
+      "icon": "🏃",
+      "blurb": "The home of champions.",
+      "at": [
+        0.67,
+        35.51
+      ]
+    },
+    "$SGR": {
+      "name": "Madaraka Express train",
+      "icon": "🚄",
+      "blurb": "Train to Mombasa."
+    },
+    "$FLT": {
+      "name": "Bush flight",
+      "icon": "🛩️",
+      "blurb": "Bush planes."
+    },
+    "$MAT": {
+      "name": "Matatu",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$JEE": {
+      "name": "Safari jeep",
+      "icon": "🚙",
+      "blurb": "Safari vehicles."
+    }
+  }
+}

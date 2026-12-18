@@ -7,12 +7,12 @@ export const meta = {
   title: 'Oaxaca',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   centro: [
-    ['ZOC', 'Zócalo', 0.5, 2],
+    ['ZOC', 'Zócalo', 0.5, 3],
     ['SDO', 'Santo Domingo church', 0.5, 2],
     ['CUL', 'Museum of Oaxacan Cultures', 0.5, 2],
     ['ETH', 'Ethnobotanical Garden', 0.5, 2, 'am'],

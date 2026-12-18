@@ -1,0 +1,494 @@
+{
+  "deck": "queenstown",
+  "title": "Queenstown",
+  "tiles": {
+    "GON": {
+      "name": "Skyline gondola",
+      "icon": "🚡",
+      "blurb": "A gondola up Bob's Peak over Lake Wakatipu and the Remarkables.",
+      "at": [
+        -45.03,
+        168.655
+      ]
+    },
+    "LUG": {
+      "name": "Skyline luge",
+      "icon": "🛷",
+      "blurb": "Gravity carts racing down from the gondola top.",
+      "at": [
+        -45.029,
+        168.652
+      ]
+    },
+    "FER": {
+      "name": "Fergburger",
+      "icon": "🍔",
+      "blurb": "Famous giant burgers with a queue.",
+      "at": [
+        -45.034,
+        168.658
+      ]
+    },
+    "BEA": {
+      "name": "Queenstown beach",
+      "icon": "🏖️",
+      "blurb": "A lakefront beach in town.",
+      "at": [
+        -45.0335,
+        168.66
+      ]
+    },
+    "GAR": {
+      "name": "Queenstown Gardens disc golf",
+      "icon": "🥏",
+      "blurb": "Disc golf on a peninsula park.",
+      "at": [
+        -45.037,
+        168.662
+      ]
+    },
+    "KIW": {
+      "name": "Kiwi Birdlife Park",
+      "icon": "🥝",
+      "blurb": "Kiwis in a nocturnal house.",
+      "at": [
+        -45.031,
+        168.656
+      ]
+    },
+    "STE": {
+      "name": "TSS Earnslaw steamship",
+      "icon": "🛳️",
+      "blurb": "A 1912 coal-fired steamship.",
+      "at": [
+        -45.0345,
+        168.6595
+      ]
+    },
+    "WAL": {
+      "name": "Walter Peak farm dinner",
+      "icon": "🐑",
+      "blurb": "A high-country farm dinner.",
+      "at": [
+        -45.117,
+        168.537
+      ]
+    },
+    "ICE": {
+      "name": "Ice bar",
+      "icon": "🧊",
+      "blurb": "A bar made of ice.",
+      "at": [
+        -45.0338,
+        168.6605
+      ]
+    },
+    "SKY": {
+      "name": "Stargazing above the Skyline",
+      "icon": "🌌",
+      "blurb": "Southern stars.",
+      "at": [
+        -45.0295,
+        168.653
+      ]
+    },
+    "BUN": {
+      "name": "Kawarau Bridge bungy",
+      "icon": "🪂",
+      "blurb": "The world's first commercial bungy.",
+      "at": [
+        -45.008,
+        168.887
+      ]
+    },
+    "NEV": {
+      "name": "Nevis Bungy",
+      "icon": "🪂",
+      "blurb": "A 134-meter jump.",
+      "at": [
+        -45.067,
+        168.96
+      ]
+    },
+    "SWI": {
+      "name": "Shotover Canyon Swing",
+      "icon": "🎢",
+      "blurb": "A canyon swing.",
+      "at": [
+        -45.005,
+        168.654
+      ]
+    },
+    "JET": {
+      "name": "Shotover Jet",
+      "icon": "🚤",
+      "blurb": "Jet boat through narrow canyons.",
+      "at": [
+        -44.991,
+        168.68
+      ]
+    },
+    "SKD": {
+      "name": "Skydive over the Remarkables",
+      "icon": "🪂",
+      "blurb": "Skydive.",
+      "at": [
+        -45.02,
+        168.74
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding off Bob's Peak",
+      "icon": "🪂",
+      "blurb": "Paragliding.",
+      "at": [
+        -45.0285,
+        168.651
+      ]
+    },
+    "RAF": {
+      "name": "Shotover River rafting",
+      "icon": "🚣",
+      "blurb": "Rafting a gold-rush river.",
+      "at": [
+        -44.96,
+        168.63
+      ]
+    },
+    "ZIP": {
+      "name": "Ziptrek Ecotours",
+      "icon": "🪢",
+      "blurb": "Zip lines in the forest.",
+      "at": [
+        -45.028,
+        168.65
+      ]
+    },
+    "CAN": {
+      "name": "Canyoning in the Routeburn",
+      "icon": "🧗",
+      "blurb": "Canyoning.",
+      "at": [
+        -44.8,
+        168.3
+      ]
+    },
+    "QHL": {
+      "name": "Queenstown Hill",
+      "icon": "🥾",
+      "blurb": "A hill hike.",
+      "at": [
+        -45.025,
+        168.675
+      ]
+    },
+    "BPK": {
+      "name": "Ben Lomond",
+      "icon": "⛰️",
+      "blurb": "A summit hike.",
+      "at": [
+        -45.02,
+        168.63
+      ]
+    },
+    "ROY": {
+      "name": "Roy's Peak",
+      "icon": "🏔️",
+      "blurb": "A famous ridge view.",
+      "at": [
+        -44.662,
+        169.043
+      ]
+    },
+    "TMB": {
+      "name": "Tiki Trail",
+      "icon": "🥾",
+      "blurb": "A forest trail.",
+      "at": [
+        -45.0315,
+        168.6555
+      ]
+    },
+    "RRT": {
+      "name": "Routeburn Track day walk",
+      "icon": "🥾",
+      "blurb": "A Great Walk.",
+      "at": [
+        -44.73,
+        168.28
+      ]
+    },
+    "MPK": {
+      "name": "Moke Lake loop",
+      "icon": "🏞️",
+      "blurb": "A lake loop.",
+      "at": [
+        -45,
+        168.57
+      ]
+    },
+    "BRV": {
+      "name": "Bob's Cove",
+      "icon": "🌲",
+      "blurb": "A lakeside walk.",
+      "at": [
+        -45.07,
+        168.51
+      ]
+    },
+    "ARR": {
+      "name": "Arrowtown's main street",
+      "icon": "🏘️",
+      "blurb": "A gold-rush village.",
+      "at": [
+        -44.942,
+        168.832
+      ]
+    },
+    "CHI": {
+      "name": "Chinese settlement",
+      "icon": "🛖",
+      "blurb": "Miners' huts.",
+      "at": [
+        -44.94,
+        168.829
+      ]
+    },
+    "GPN": {
+      "name": "Gold panning",
+      "icon": "🥇",
+      "blurb": "Pan for gold.",
+      "at": [
+        -44.941,
+        168.835
+      ]
+    },
+    "AUT": {
+      "name": "Arrowtown in autumn",
+      "icon": "🍂",
+      "blurb": "Golden trees.",
+      "at": [
+        -44.943,
+        168.833
+      ]
+    },
+    "LAK": {
+      "name": "Lakes District Museum",
+      "icon": "🏛️",
+      "blurb": "Local history.",
+      "at": [
+        -44.9425,
+        168.8325
+      ]
+    },
+    "GIB": {
+      "name": "Gibbston Valley wine tasting",
+      "icon": "🍷",
+      "blurb": "Pinot noir.",
+      "at": [
+        -45.02,
+        168.96
+      ]
+    },
+    "CAV": {
+      "name": "Wine cave",
+      "icon": "🍷",
+      "blurb": "A wine cave.",
+      "at": [
+        -45.021,
+        168.961
+      ]
+    },
+    "CYC": {
+      "name": "Gibbston River Trail by bike",
+      "icon": "🚲",
+      "blurb": "A river bike trail.",
+      "at": [
+        -45.015,
+        168.92
+      ]
+    },
+    "ONS": {
+      "name": "Onsen Hot Pools",
+      "icon": "♨️",
+      "blurb": "Cedar hot tubs.",
+      "at": [
+        -44.995,
+        168.675
+      ]
+    },
+    "GLE": {
+      "name": "Glenorchy",
+      "icon": "🏘️",
+      "blurb": "A lake-end village.",
+      "at": [
+        -44.851,
+        168.387
+      ]
+    },
+    "PDS": {
+      "name": "Paradise and the Lord of the Rings sites",
+      "icon": "🧙",
+      "blurb": "Middle-earth scenery.",
+      "at": [
+        -44.75,
+        168.35
+      ]
+    },
+    "DRT": {
+      "name": "Dart River jet boat",
+      "icon": "🚤",
+      "blurb": "Jet boat into wilderness.",
+      "at": [
+        -44.8,
+        168.37
+      ]
+    },
+    "HOR": {
+      "name": "Horse trekking",
+      "icon": "🐎",
+      "blurb": "Horse riding.",
+      "at": [
+        -44.86,
+        168.39
+      ]
+    },
+    "REM": {
+      "name": "The Remarkables",
+      "icon": "⛷️",
+      "blurb": "Ski field.",
+      "at": [
+        -45.057,
+        168.815
+      ]
+    },
+    "COR": {
+      "name": "Coronet Peak",
+      "icon": "⛷️",
+      "blurb": "Ski field.",
+      "at": [
+        -44.926,
+        168.736
+      ]
+    },
+    "CAR": {
+      "name": "Cardrona",
+      "icon": "⛷️",
+      "blurb": "Ski resort.",
+      "at": [
+        -44.874,
+        168.948
+      ]
+    },
+    "MIL": {
+      "name": "Milford Sound cruise",
+      "icon": "🏞️",
+      "blurb": "Fjord cruise.",
+      "at": [
+        -44.6414,
+        167.8974
+      ]
+    },
+    "MSF": {
+      "name": "Milford Sound scenic flight",
+      "icon": "🛩️",
+      "blurb": "A scenic flight.",
+      "at": [
+        -44.67,
+        167.92
+      ]
+    },
+    "DOU": {
+      "name": "Doubtful Sound",
+      "icon": "🏞️",
+      "blurb": "A remote fjord.",
+      "at": [
+        -45.3,
+        167
+      ]
+    },
+    "TEA": {
+      "name": "Te Anau glowworm caves",
+      "icon": "✨",
+      "blurb": "Glowworms.",
+      "at": [
+        -45.414,
+        167.718
+      ]
+    },
+    "WAN": {
+      "name": "Wanaka and That Wanaka Tree",
+      "icon": "🌳",
+      "blurb": "A lone willow in the lake.",
+      "at": [
+        -44.699,
+        169.136
+      ]
+    },
+    "ROB": {
+      "name": "Rob Roy Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier walk.",
+      "at": [
+        -44.48,
+        168.73
+      ]
+    },
+    "CRO": {
+      "name": "Cromwell fruit stalls",
+      "icon": "🍑",
+      "blurb": "Fruit stalls.",
+      "at": [
+        -45.039,
+        169.198
+      ]
+    },
+    "CLY": {
+      "name": "Clyde and the rail trail",
+      "icon": "🚲",
+      "blurb": "Otago rail trail.",
+      "at": [
+        -45.188,
+        169.315
+      ]
+    },
+    "MTC": {
+      "name": "Aoraki / Mount Cook",
+      "icon": "🏔️",
+      "blurb": "NZ's highest peak.",
+      "at": [
+        -43.595,
+        170.142
+      ]
+    },
+    "ZQN": {
+      "name": "Queenstown Airport",
+      "icon": "✈️",
+      "blurb": "Queenstown's airport.",
+      "at": [
+        -45.0211,
+        168.7392
+      ]
+    },
+    "$ORB": {
+      "name": "Orbus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$WTX": {
+      "name": "Water taxi",
+      "icon": "🚤",
+      "blurb": "Water taxi."
+    },
+    "$HEL": {
+      "name": "Helicopter",
+      "icon": "🚁",
+      "blurb": "Helicopter."
+    },
+    "$COA": {
+      "name": "Coach to Milford Sound",
+      "icon": "🚌",
+      "blurb": "Coach."
+    }
+  }
+}

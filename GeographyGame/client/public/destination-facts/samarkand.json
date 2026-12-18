@@ -1,0 +1,485 @@
+{
+  "deck": "samarkand",
+  "title": "Samarkand",
+  "tiles": {
+    "REG": {
+      "name": "Registan",
+      "icon": "🕌",
+      "blurb": "Three tiled madrasas framing the heart of Tamerlane's capital.",
+      "at": [
+        39.6547,
+        66.9758
+      ]
+    },
+    "RLN": {
+      "name": "Registan light show",
+      "icon": "🌙",
+      "blurb": "The Registan lit up after dark.",
+      "at": [
+        39.6545,
+        66.9755
+      ]
+    },
+    "ULU": {
+      "name": "Ulugh Beg Madrasa",
+      "icon": "🕌",
+      "blurb": "A 15th-century madrasa of astronomy.",
+      "at": [
+        39.6545,
+        66.975
+      ]
+    },
+    "SHE": {
+      "name": "Sher-Dor Madrasa",
+      "icon": "🐯",
+      "blurb": "Tigers chasing deer in tile.",
+      "at": [
+        39.6545,
+        66.9767
+      ]
+    },
+    "TIL": {
+      "name": "Tilya-Kori Madrasa",
+      "icon": "✨",
+      "blurb": "A gilded mosque.",
+      "at": [
+        39.6553,
+        66.976
+      ]
+    },
+    "MIN": {
+      "name": "Climb a Registan minaret",
+      "icon": "🗼",
+      "blurb": "A minaret climb.",
+      "at": [
+        39.6548,
+        66.9752
+      ]
+    },
+    "BIB": {
+      "name": "Bibi-Khanym Mosque",
+      "icon": "🕌",
+      "blurb": "A giant ruined mosque.",
+      "at": [
+        39.6608,
+        66.9792
+      ]
+    },
+    "SIY": {
+      "name": "Siyob Bazaar",
+      "icon": "🧺",
+      "blurb": "The bazaar.",
+      "at": [
+        39.662,
+        66.981
+      ]
+    },
+    "BRE": {
+      "name": "Samarkand bread",
+      "icon": "🍞",
+      "blurb": "Round stamped bread.",
+      "at": [
+        39.6622,
+        66.9805
+      ]
+    },
+    "SHA": {
+      "name": "Shah-i-Zinda necropolis",
+      "icon": "🕌",
+      "blurb": "An avenue of tiled tombs.",
+      "at": [
+        39.6628,
+        66.9878
+      ]
+    },
+    "GUR": {
+      "name": "Gur-e-Amir, Tamerlane's tomb",
+      "icon": "🕌",
+      "blurb": "A ribbed blue dome.",
+      "at": [
+        39.6484,
+        66.969
+      ]
+    },
+    "RUK": {
+      "name": "Rukhobod Mausoleum",
+      "icon": "🕌",
+      "blurb": "A mausoleum.",
+      "at": [
+        39.6495,
+        66.97
+      ]
+    },
+    "AKS": {
+      "name": "Ak-Saray",
+      "icon": "🕌",
+      "blurb": "A frescoed tomb.",
+      "at": [
+        39.647,
+        66.971
+      ]
+    },
+    "HAZ": {
+      "name": "Hazrat Khizr Mosque",
+      "icon": "🕌",
+      "blurb": "A painted mosque.",
+      "at": [
+        39.662,
+        66.985
+      ]
+    },
+    "JEW": {
+      "name": "Jewish quarter",
+      "icon": "🕍",
+      "blurb": "Old quarter.",
+      "at": [
+        39.656,
+        66.98
+      ]
+    },
+    "AFR": {
+      "name": "Afrosiyob museum and the murals",
+      "icon": "🏺",
+      "blurb": "Ancient murals.",
+      "at": [
+        39.67,
+        66.99
+      ]
+    },
+    "OBS": {
+      "name": "Ulugh Beg Observatory",
+      "icon": "🔭",
+      "blurb": "A giant sextant.",
+      "at": [
+        39.6748,
+        67.0052
+      ]
+    },
+    "DAN": {
+      "name": "Tomb of the prophet Daniel",
+      "icon": "🕌",
+      "blurb": "A long tomb.",
+      "at": [
+        39.673,
+        66.997
+      ]
+    },
+    "IMA": {
+      "name": "Imam al-Bukhari complex",
+      "icon": "🕌",
+      "blurb": "A shrine.",
+      "at": [
+        39.768,
+        66.91
+      ]
+    },
+    "PAP": {
+      "name": "Meros paper mill at Konigil",
+      "icon": "📜",
+      "blurb": "Mulberry paper.",
+      "at": [
+        39.68,
+        67.07
+      ]
+    },
+    "SIL": {
+      "name": "Silk carpet factory",
+      "icon": "🧶",
+      "blurb": "Carpet weaving.",
+      "at": [
+        39.653,
+        66.97
+      ]
+    },
+    "SUZ": {
+      "name": "Suzani embroidery",
+      "icon": "🧵",
+      "blurb": "Embroidery.",
+      "at": [
+        39.655,
+        66.9745
+      ]
+    },
+    "PLO": {
+      "name": "Plov centre",
+      "icon": "🍚",
+      "blurb": "Rice pilaf.",
+      "at": [
+        39.66,
+        66.96
+      ]
+    },
+    "SAM": {
+      "name": "Samsa",
+      "icon": "🥟",
+      "blurb": "Pastries.",
+      "at": [
+        39.661,
+        66.98
+      ]
+    },
+    "SHH": {
+      "name": "Shashlik",
+      "icon": "🍢",
+      "blurb": "Kebabs.",
+      "at": [
+        39.655,
+        66.96
+      ]
+    },
+    "TEA": {
+      "name": "Chaikhana",
+      "icon": "🍵",
+      "blurb": "Teahouse.",
+      "at": [
+        39.656,
+        66.977
+      ]
+    },
+    "WIN": {
+      "name": "Khovrenko wine tasting",
+      "icon": "🍷",
+      "blurb": "Wine tasting.",
+      "at": [
+        39.65,
+        66.955
+      ]
+    },
+    "NAT": {
+      "name": "National dress show",
+      "icon": "👘",
+      "blurb": "Costume show.",
+      "at": [
+        39.654,
+        66.974
+      ]
+    },
+    "ELM": {
+      "name": "El Merosi theatre",
+      "icon": "🎭",
+      "blurb": "Theater.",
+      "at": [
+        39.6535,
+        66.9735
+      ]
+    },
+    "ETE": {
+      "name": "Eternal City reconstructed town",
+      "icon": "🏘️",
+      "blurb": "A reconstructed town.",
+      "at": [
+        39.687,
+        66.91
+      ]
+    },
+    "SHS": {
+      "name": "Shahrisabz, Ak-Saray Palace",
+      "icon": "🏰",
+      "blurb": "Tamerlane's palace.",
+      "at": [
+        39.0566,
+        66.832
+      ]
+    },
+    "URG": {
+      "name": "Urgut bazaar",
+      "icon": "🧺",
+      "blurb": "Big bazaar.",
+      "at": [
+        39.42,
+        67.24
+      ]
+    },
+    "AMA": {
+      "name": "Amankutan",
+      "icon": "⛰️",
+      "blurb": "A mountain pass.",
+      "at": [
+        39.33,
+        66.91
+      ]
+    },
+    "AYD": {
+      "name": "Aydarkul lake yurt camp",
+      "icon": "⛺",
+      "blurb": "Yurt camp.",
+      "at": [
+        40.85,
+        66.7
+      ]
+    },
+    "NUR": {
+      "name": "Nuratau mountains homestay",
+      "icon": "🏡",
+      "blurb": "Homestay.",
+      "at": [
+        40.5,
+        66.8
+      ]
+    },
+    "SEN": {
+      "name": "Sentob village",
+      "icon": "🏡",
+      "blurb": "Village.",
+      "at": [
+        40.55,
+        66.65
+      ]
+    },
+    "PAN": {
+      "name": "Penjikent, Tajikistan",
+      "icon": "🏛️",
+      "blurb": "A Sogdian site.",
+      "at": [
+        39.495,
+        67.61
+      ]
+    },
+    "SEV": {
+      "name": "Seven Lakes, Tajikistan",
+      "icon": "🏞️",
+      "blurb": "Mountain lakes.",
+      "at": [
+        39.15,
+        67.65
+      ]
+    },
+    "BUK": {
+      "name": "Bukhara",
+      "icon": "🕌",
+      "blurb": "A holy city.",
+      "at": [
+        39.7747,
+        64.4286
+      ]
+    },
+    "POI": {
+      "name": "Po-i-Kalyan, Bukhara",
+      "icon": "🗼",
+      "blurb": "A great minaret.",
+      "at": [
+        39.7759,
+        64.4146
+      ]
+    },
+    "ARK": {
+      "name": "Ark of Bukhara",
+      "icon": "🏰",
+      "blurb": "A fortress.",
+      "at": [
+        39.7778,
+        64.4108
+      ]
+    },
+    "LYA": {
+      "name": "Lyab-i Hauz",
+      "icon": "🌳",
+      "blurb": "A pool square.",
+      "at": [
+        39.7738,
+        64.4206
+      ]
+    },
+    "KHI": {
+      "name": "Khiva's Itchan Kala",
+      "icon": "🏰",
+      "blurb": "A walled city.",
+      "at": [
+        41.3783,
+        60.3639
+      ]
+    },
+    "TAS": {
+      "name": "Tashkent",
+      "icon": "🏙️",
+      "blurb": "The capital.",
+      "at": [
+        41.2995,
+        69.2401
+      ]
+    },
+    "TMT": {
+      "name": "Tashkent Metro",
+      "icon": "🚇",
+      "blurb": "Ornate metro.",
+      "at": [
+        41.311,
+        69.279
+      ]
+    },
+    "CHO": {
+      "name": "Chorsu Bazaar",
+      "icon": "🧺",
+      "blurb": "Domed bazaar.",
+      "at": [
+        41.327,
+        69.236
+      ]
+    },
+    "CHI": {
+      "name": "Chimgan mountains",
+      "icon": "🏔️",
+      "blurb": "Mountains.",
+      "at": [
+        41.55,
+        70.02
+      ]
+    },
+    "FER": {
+      "name": "Fergana Valley",
+      "icon": "🏞️",
+      "blurb": "A valley.",
+      "at": [
+        40.3864,
+        71.7864
+      ]
+    },
+    "RIS": {
+      "name": "Rishtan ceramics",
+      "icon": "🏺",
+      "blurb": "Ceramics.",
+      "at": [
+        40.356,
+        71.285
+      ]
+    },
+    "MAR": {
+      "name": "Margilan silk",
+      "icon": "🧵",
+      "blurb": "Silk weaving.",
+      "at": [
+        40.471,
+        71.725
+      ]
+    },
+    "SKD": {
+      "name": "Samarkand Airport",
+      "icon": "✈️",
+      "blurb": "Samarkand's airport.",
+      "at": [
+        39.7005,
+        66.9838
+      ]
+    },
+    "$AFR": {
+      "name": "Afrosiyob high-speed train",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$SHA": {
+      "name": "Shared taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxi."
+    },
+    "$MIN": {
+      "name": "Marshrutka",
+      "icon": "🚐",
+      "blurb": "Minibus."
+    },
+    "$FLT": {
+      "name": "Flight to Khiva",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

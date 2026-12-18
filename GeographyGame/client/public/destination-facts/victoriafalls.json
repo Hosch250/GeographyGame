@@ -1,0 +1,440 @@
+{
+  "deck": "victoriafalls",
+  "title": "Victoria Falls",
+  "tiles": {
+    "MAI": {
+      "name": "Main Falls viewpoint",
+      "icon": "💦",
+      "blurb": "A mile-wide curtain of the Zambezi thundering into the gorge.",
+      "at": [
+        -17.927,
+        25.856
+      ]
+    },
+    "DCA": {
+      "name": "Devil's Cataract",
+      "icon": "💦",
+      "blurb": "The falls' western cataract.",
+      "at": [
+        -17.925,
+        25.85
+      ]
+    },
+    "DAN": {
+      "name": "Danger Point",
+      "icon": "⚠️",
+      "blurb": "A sheer edge.",
+      "at": [
+        -17.931,
+        25.859
+      ]
+    },
+    "RAI": {
+      "name": "Rainforest walk",
+      "icon": "🌳",
+      "blurb": "Spray forest.",
+      "at": [
+        -17.928,
+        25.853
+      ]
+    },
+    "LUN": {
+      "name": "Lunar rainbow at full moon",
+      "icon": "🌈",
+      "blurb": "Moonbow.",
+      "at": [
+        -17.9275,
+        25.8545
+      ]
+    },
+    "LIV": {
+      "name": "Livingstone statue",
+      "icon": "🗿",
+      "blurb": "Explorer's statue.",
+      "at": [
+        -17.9245,
+        25.849
+      ]
+    },
+    "FLH": {
+      "name": "Flight of Angels helicopter",
+      "icon": "🚁",
+      "blurb": "Helicopter.",
+      "at": [
+        -17.95,
+        25.83
+      ]
+    },
+    "MIC": {
+      "name": "Microlight over the falls",
+      "icon": "🛩️",
+      "blurb": "Microlight.",
+      "at": [
+        -17.88,
+        25.84
+      ]
+    },
+    "ZAM": {
+      "name": "Zambian side, Knife-Edge Bridge",
+      "icon": "🌉",
+      "blurb": "Knife-edge bridge.",
+      "at": [
+        -17.93,
+        25.862
+      ]
+    },
+    "DEV": {
+      "name": "Devil's Pool on Livingstone Island",
+      "icon": "🏊",
+      "blurb": "Edge pool.",
+      "at": [
+        -17.924,
+        25.857
+      ]
+    },
+    "ANG": {
+      "name": "Angel's Pool",
+      "icon": "🏊",
+      "blurb": "Rock pool.",
+      "at": [
+        -17.9238,
+        25.8575
+      ]
+    },
+    "BRI": {
+      "name": "Victoria Falls Bridge",
+      "icon": "🌉",
+      "blurb": "Gorge bridge.",
+      "at": [
+        -17.9282,
+        25.8613
+      ]
+    },
+    "BUN": {
+      "name": "Bridge bungy",
+      "icon": "🪂",
+      "blurb": "Bungy.",
+      "at": [
+        -17.9283,
+        25.8614
+      ]
+    },
+    "SWI": {
+      "name": "Gorge swing",
+      "icon": "🎢",
+      "blurb": "Gorge swing.",
+      "at": [
+        -17.93,
+        25.86
+      ]
+    },
+    "ZIP": {
+      "name": "Zip line",
+      "icon": "🪢",
+      "blurb": "Zip line.",
+      "at": [
+        -17.9295,
+        25.8605
+      ]
+    },
+    "BTO": {
+      "name": "Bridge tour",
+      "icon": "🌉",
+      "blurb": "Bridge tour.",
+      "at": [
+        -17.9285,
+        25.861
+      ]
+    },
+    "RAF": {
+      "name": "Zambezi white-water rafting",
+      "icon": "🚣",
+      "blurb": "Rafting.",
+      "at": [
+        -17.95,
+        25.87
+      ]
+    },
+    "BAT": {
+      "name": "Batoka Gorge hike",
+      "icon": "🥾",
+      "blurb": "Gorge hike.",
+      "at": [
+        -17.96,
+        25.89
+      ]
+    },
+    "SUN": {
+      "name": "Sunset cruise on the Zambezi",
+      "icon": "🌅",
+      "blurb": "Sunset cruise.",
+      "at": [
+        -17.9,
+        25.82
+      ]
+    },
+    "CAN": {
+      "name": "Upper Zambezi canoeing",
+      "icon": "🛶",
+      "blurb": "Canoeing.",
+      "at": [
+        -17.88,
+        25.78
+      ]
+    },
+    "FIS": {
+      "name": "Tigerfish fishing",
+      "icon": "🎣",
+      "blurb": "Fishing.",
+      "at": [
+        -17.89,
+        25.79
+      ]
+    },
+    "JET": {
+      "name": "Jet boat",
+      "icon": "🚤",
+      "blurb": "Jet boat.",
+      "at": [
+        -17.945,
+        25.875
+      ]
+    },
+    "HOT": {
+      "name": "Victoria Falls Hotel high tea",
+      "icon": "🫖",
+      "blurb": "High tea.",
+      "at": [
+        -17.933,
+        25.836
+      ]
+    },
+    "LOO": {
+      "name": "Lookout Café",
+      "icon": "☕",
+      "blurb": "Gorge café.",
+      "at": [
+        -17.935,
+        25.845
+      ]
+    },
+    "BOM": {
+      "name": "Boma dinner and drum show",
+      "icon": "🥁",
+      "blurb": "Boma dinner.",
+      "at": [
+        -17.915,
+        25.825
+      ]
+    },
+    "ELM": {
+      "name": "Elephant's Walk craft village",
+      "icon": "🪵",
+      "blurb": "Craft village.",
+      "at": [
+        -17.93,
+        25.832
+      ]
+    },
+    "VUL": {
+      "name": "Vulture feeding at Lookout",
+      "icon": "🦅",
+      "blurb": "Vulture feeding.",
+      "at": [
+        -17.916,
+        25.826
+      ]
+    },
+    "BIG": {
+      "name": "The Big Tree",
+      "icon": "🌳",
+      "blurb": "A baobab.",
+      "at": [
+        -17.91,
+        25.83
+      ]
+    },
+    "CRO": {
+      "name": "Crocodile ranch",
+      "icon": "🐊",
+      "blurb": "Crocodile ranch.",
+      "at": [
+        -17.92,
+        25.82
+      ]
+    },
+    "VIL": {
+      "name": "Village tour",
+      "icon": "🛖",
+      "blurb": "Village tour.",
+      "at": [
+        -17.94,
+        25.8
+      ]
+    },
+    "VFA": {
+      "name": "Victoria Falls Airport",
+      "icon": "✈️",
+      "blurb": "Victoria Falls airport.",
+      "at": [
+        -18.0959,
+        25.839
+      ]
+    },
+    "ZNP": {
+      "name": "Zambezi National Park",
+      "icon": "🦁",
+      "blurb": "National park.",
+      "at": [
+        -17.87,
+        25.7
+      ]
+    },
+    "RHI": {
+      "name": "Walking with rhinos in Mosi-oa-Tunya",
+      "icon": "🦏",
+      "blurb": "White rhinos.",
+      "at": [
+        -17.88,
+        25.82
+      ]
+    },
+    "HOR": {
+      "name": "Horseback safari",
+      "icon": "🐎",
+      "blurb": "Horse safari.",
+      "at": [
+        -17.89,
+        25.76
+      ]
+    },
+    "ELE": {
+      "name": "Elephant encounter",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        -17.86,
+        25.75
+      ]
+    },
+    "CHO": {
+      "name": "Chobe National Park",
+      "icon": "🐘",
+      "blurb": "Elephant park.",
+      "at": [
+        -18,
+        24.8
+      ]
+    },
+    "CHR": {
+      "name": "Chobe River boat safari",
+      "icon": "🛥️",
+      "blurb": "River safari.",
+      "at": [
+        -17.82,
+        25.15
+      ]
+    },
+    "KAZ": {
+      "name": "Kazungula",
+      "icon": "🌉",
+      "blurb": "Four-border point.",
+      "at": [
+        -17.79,
+        25.26
+      ]
+    },
+    "HWA": {
+      "name": "Hwange National Park",
+      "icon": "🦁",
+      "blurb": "Big park.",
+      "at": [
+        -18.8,
+        26.5
+      ]
+    },
+    "LTZ": {
+      "name": "Livingstone town, Zambia",
+      "icon": "🏘️",
+      "blurb": "Zambian town.",
+      "at": [
+        -17.8419,
+        25.8543
+      ]
+    },
+    "LMU": {
+      "name": "Livingstone Museum",
+      "icon": "🏛️",
+      "blurb": "Museum.",
+      "at": [
+        -17.85,
+        25.86
+      ]
+    },
+    "MTO": {
+      "name": "Matobo Hills",
+      "icon": "🪨",
+      "blurb": "Granite hills.",
+      "at": [
+        -20.55,
+        28.5
+      ]
+    },
+    "GRZ": {
+      "name": "Great Zimbabwe",
+      "icon": "🏚️",
+      "blurb": "Stone city.",
+      "at": [
+        -20.27,
+        30.93
+      ]
+    },
+    "KAR": {
+      "name": "Lake Kariba houseboat",
+      "icon": "🛥️",
+      "blurb": "Houseboat.",
+      "at": [
+        -16.52,
+        28.8
+      ]
+    },
+    "MAN": {
+      "name": "Mana Pools",
+      "icon": "🐘",
+      "blurb": "River park.",
+      "at": [
+        -15.75,
+        29.35
+      ]
+    },
+    "OKA": {
+      "name": "Okavango Delta",
+      "icon": "🛶",
+      "blurb": "Delta.",
+      "at": [
+        -19.3,
+        22.9
+      ]
+    },
+    "$STE": {
+      "name": "Steam train over the bridge",
+      "icon": "🚂",
+      "blurb": "Steam train."
+    },
+    "$TRN": {
+      "name": "Train to Bulawayo",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$FLT": {
+      "name": "Light aircraft",
+      "icon": "🛩️",
+      "blurb": "Light aircraft."
+    },
+    "$TRF": {
+      "name": "Transfer van",
+      "icon": "🚐",
+      "blurb": "Van."
+    }
+  }
+}

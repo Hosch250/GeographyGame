@@ -1,0 +1,503 @@
+{
+  "deck": "oslo",
+  "title": "Oslo",
+  "tiles": {
+    "OPE": {
+      "name": "Opera House roof",
+      "icon": "🎭",
+      "blurb": "A marble opera house you can walk up onto, rising from the fjord.",
+      "at": [
+        59.9075,
+        10.7531
+      ]
+    },
+    "OPB": {
+      "name": "Opera or ballet performance",
+      "icon": "🩰",
+      "blurb": "Opera or ballet in the oak-lined hall.",
+      "at": [
+        59.9073,
+        10.7528
+      ]
+    },
+    "MUN": {
+      "name": "MUNCH museum",
+      "icon": "😱",
+      "blurb": "Munch's work in a leaning tower.",
+      "at": [
+        59.906,
+        10.755
+      ]
+    },
+    "DEI": {
+      "name": "Deichman library",
+      "icon": "📚",
+      "blurb": "A striking library.",
+      "at": [
+        59.91,
+        10.752
+      ]
+    },
+    "SAU": {
+      "name": "Floating sauna",
+      "icon": "🧖",
+      "blurb": "Sauna and fjord plunge.",
+      "at": [
+        59.906,
+        10.75
+      ]
+    },
+    "BAR": {
+      "name": "Barcode district",
+      "icon": "🏙️",
+      "blurb": "A row of slim towers.",
+      "at": [
+        59.908,
+        10.758
+      ]
+    },
+    "AKE": {
+      "name": "Akershus Fortress",
+      "icon": "🏰",
+      "blurb": "A medieval fortress.",
+      "at": [
+        59.907,
+        10.736
+      ]
+    },
+    "RES": {
+      "name": "Resistance Museum",
+      "icon": "🪖",
+      "blurb": "WWII resistance.",
+      "at": [
+        59.9065,
+        10.7365
+      ]
+    },
+    "AKB": {
+      "name": "Aker Brygge",
+      "icon": "🍽️",
+      "blurb": "Waterfront dining.",
+      "at": [
+        59.911,
+        10.727
+      ]
+    },
+    "AST": {
+      "name": "Astrup Fearnley Museum",
+      "icon": "🖼️",
+      "blurb": "Renzo Piano's art museum.",
+      "at": [
+        59.907,
+        10.721
+      ]
+    },
+    "TJU": {
+      "name": "Tjuvholmen",
+      "icon": "🏙️",
+      "blurb": "Canals and art.",
+      "at": [
+        59.9075,
+        10.722
+      ]
+    },
+    "NPC": {
+      "name": "Nobel Peace Center",
+      "icon": "🕊️",
+      "blurb": "Nobel Peace Prize.",
+      "at": [
+        59.9115,
+        10.73
+      ]
+    },
+    "CTH": {
+      "name": "City Hall",
+      "icon": "🏛️",
+      "blurb": "The Peace Prize hall.",
+      "at": [
+        59.9119,
+        10.7336
+      ]
+    },
+    "KJG": {
+      "name": "Karl Johans gate",
+      "icon": "🛍️",
+      "blurb": "The main street.",
+      "at": [
+        59.913,
+        10.74
+      ]
+    },
+    "PAL": {
+      "name": "Royal Palace",
+      "icon": "🏰",
+      "blurb": "The royal palace.",
+      "at": [
+        59.917,
+        10.7274
+      ]
+    },
+    "GUA": {
+      "name": "Palace guard change",
+      "icon": "💂",
+      "blurb": "Guard change.",
+      "at": [
+        59.9168,
+        10.728
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🖼️",
+      "blurb": "Norway's art.",
+      "at": [
+        59.911,
+        10.729
+      ]
+    },
+    "CAT": {
+      "name": "Oslo Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        59.9125,
+        10.7465
+      ]
+    },
+    "PAR": {
+      "name": "Parliament",
+      "icon": "🏛️",
+      "blurb": "Storting.",
+      "at": [
+        59.913,
+        10.74
+      ]
+    },
+    "THE": {
+      "name": "National Theatre",
+      "icon": "🎭",
+      "blurb": "Ibsen's theater.",
+      "at": [
+        59.9145,
+        10.734
+      ]
+    },
+    "MAT": {
+      "name": "Mathallen food hall",
+      "icon": "🧀",
+      "blurb": "Food hall.",
+      "at": [
+        59.922,
+        10.752
+      ]
+    },
+    "GRU": {
+      "name": "Grünerløkka cafés",
+      "icon": "☕",
+      "blurb": "A hip district.",
+      "at": [
+        59.923,
+        10.759
+      ]
+    },
+    "AKR": {
+      "name": "Akerselva river walk",
+      "icon": "🌊",
+      "blurb": "A river walk.",
+      "at": [
+        59.925,
+        10.753
+      ]
+    },
+    "BLA": {
+      "name": "Blå jazz club",
+      "icon": "🎷",
+      "blurb": "Jazz club.",
+      "at": [
+        59.92,
+        10.753
+      ]
+    },
+    "VIN": {
+      "name": "Vintage shops",
+      "icon": "🛍️",
+      "blurb": "Vintage shops.",
+      "at": [
+        59.924,
+        10.76
+      ]
+    },
+    "VIG": {
+      "name": "Vigeland Park",
+      "icon": "🗿",
+      "blurb": "Granite sculptures.",
+      "at": [
+        59.927,
+        10.7008
+      ]
+    },
+    "FRO": {
+      "name": "Frogner Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        59.926,
+        10.703
+      ]
+    },
+    "EMA": {
+      "name": "Emanuel Vigeland Mausoleum",
+      "icon": "🕯️",
+      "blurb": "A dark frescoed tomb.",
+      "at": [
+        59.948,
+        10.695
+      ]
+    },
+    "VIK": {
+      "name": "Viking Age Museum",
+      "icon": "🛶",
+      "blurb": "Viking ships.",
+      "at": [
+        59.905,
+        10.684
+      ]
+    },
+    "FRA": {
+      "name": "Fram Museum",
+      "icon": "🚢",
+      "blurb": "Polar ship.",
+      "at": [
+        59.903,
+        10.693
+      ]
+    },
+    "KON": {
+      "name": "Kon-Tiki Museum",
+      "icon": "🛶",
+      "blurb": "Heyerdahl's raft.",
+      "at": [
+        59.9035,
+        10.698
+      ]
+    },
+    "FOL": {
+      "name": "Norwegian Folk Museum",
+      "icon": "⛪",
+      "blurb": "Stave church.",
+      "at": [
+        59.907,
+        10.685
+      ]
+    },
+    "MAR": {
+      "name": "Maritime Museum",
+      "icon": "⚓",
+      "blurb": "Maritime history.",
+      "at": [
+        59.9025,
+        10.699
+      ]
+    },
+    "HUK": {
+      "name": "Huk beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        59.896,
+        10.675
+      ]
+    },
+    "ISL": {
+      "name": "Oslofjord island hopping",
+      "icon": "⛴️",
+      "blurb": "Island hopping.",
+      "at": [
+        59.895,
+        10.73
+      ]
+    },
+    "HOV": {
+      "name": "Hovedøya",
+      "icon": "🏝️",
+      "blurb": "Monastery island.",
+      "at": [
+        59.896,
+        10.733
+      ]
+    },
+    "SAI": {
+      "name": "Fjord sailing",
+      "icon": "⛵",
+      "blurb": "Sailing.",
+      "at": [
+        59.89,
+        10.72
+      ]
+    },
+    "KAY": {
+      "name": "Fjord kayak",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        59.893,
+        10.74
+      ]
+    },
+    "SHR": {
+      "name": "Shrimp from the boats",
+      "icon": "🦐",
+      "blurb": "Fresh shrimp.",
+      "at": [
+        59.91,
+        10.731
+      ]
+    },
+    "HOL": {
+      "name": "Holmenkollen ski jump",
+      "icon": "⛷️",
+      "blurb": "Ski jump.",
+      "at": [
+        59.964,
+        10.668
+      ]
+    },
+    "ZIP": {
+      "name": "Holmenkollen zip line",
+      "icon": "🪢",
+      "blurb": "Zip line.",
+      "at": [
+        59.9645,
+        10.6685
+      ]
+    },
+    "FRS": {
+      "name": "Frognerseteren",
+      "icon": "☕",
+      "blurb": "A mountain restaurant.",
+      "at": [
+        59.977,
+        10.674
+      ]
+    },
+    "KOR": {
+      "name": "Korketrekkeren toboggan",
+      "icon": "🛷",
+      "blurb": "Toboggan run.",
+      "at": [
+        59.975,
+        10.68
+      ]
+    },
+    "SOG": {
+      "name": "Sognsvann lake",
+      "icon": "🏞️",
+      "blurb": "A forest lake.",
+      "at": [
+        59.98,
+        10.73
+      ]
+    },
+    "NOR": {
+      "name": "Nordmarka",
+      "icon": "🌲",
+      "blurb": "Forests.",
+      "at": [
+        60.03,
+        10.7
+      ]
+    },
+    "EKE": {
+      "name": "Ekeberg sculpture park",
+      "icon": "🗿",
+      "blurb": "Sculpture park.",
+      "at": [
+        59.899,
+        10.768
+      ]
+    },
+    "DRO": {
+      "name": "Drøbak",
+      "icon": "🏘️",
+      "blurb": "A fjord village.",
+      "at": [
+        59.663,
+        10.63
+      ]
+    },
+    "FRE": {
+      "name": "Fredrikstad",
+      "icon": "🏰",
+      "blurb": "A fortress town.",
+      "at": [
+        59.218,
+        10.93
+      ]
+    },
+    "TUS": {
+      "name": "Tusenfryd",
+      "icon": "🎢",
+      "blurb": "Amusement park.",
+      "at": [
+        59.748,
+        10.778
+      ]
+    },
+    "LIL": {
+      "name": "Lillehammer",
+      "icon": "⛷️",
+      "blurb": "Olympic town.",
+      "at": [
+        61.115,
+        10.466
+      ]
+    },
+    "HAD": {
+      "name": "Hadeland Glassverk",
+      "icon": "🏺",
+      "blurb": "Glassworks.",
+      "at": [
+        60.38,
+        10.57
+      ]
+    },
+    "KIS": {
+      "name": "Kistefos",
+      "icon": "🌉",
+      "blurb": "A twisting gallery.",
+      "at": [
+        60.18,
+        10.14
+      ]
+    },
+    "OSL": {
+      "name": "Oslo Airport",
+      "icon": "✈️",
+      "blurb": "Oslo's airport.",
+      "at": [
+        60.1976,
+        11.1004
+      ]
+    },
+    "$TBN": {
+      "name": "T-bane",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$FER": {
+      "name": "Fjord ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    },
+    "$FLY": {
+      "name": "Flytoget",
+      "icon": "🚄",
+      "blurb": "Airport train."
+    },
+    "$BER": {
+      "name": "Bergen Railway",
+      "icon": "🚆",
+      "blurb": "Bergen Railway."
+    }
+  }
+}

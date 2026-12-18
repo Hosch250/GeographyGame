@@ -1,0 +1,467 @@
+{
+  "deck": "irkutsk",
+  "title": "Irkutsk",
+  "tiles": {
+    "THQ": {
+      "name": "130th Quarter",
+      "icon": "🏘️",
+      "blurb": "A restored quarter of wooden houses, cafés and shops.",
+      "at": [
+        52.278,
+        104.277
+      ]
+    },
+    "KAR": {
+      "name": "Karl Marx Street",
+      "icon": "🏛️",
+      "blurb": "The main street of merchant mansions.",
+      "at": [
+        52.285,
+        104.286
+      ]
+    },
+    "EPI": {
+      "name": "Epiphany Cathedral",
+      "icon": "⛪",
+      "blurb": "A baroque cathedral painted with frescoes.",
+      "at": [
+        52.289,
+        104.281
+      ]
+    },
+    "SPA": {
+      "name": "Church of the Saviour",
+      "icon": "⛪",
+      "blurb": "Irkutsk's oldest stone building.",
+      "at": [
+        52.2885,
+        104.28
+      ]
+    },
+    "ZNA": {
+      "name": "Znamensky Monastery",
+      "icon": "⛪",
+      "blurb": "A monastery where Decembrist wives are buried.",
+      "at": [
+        52.296,
+        104.295
+      ]
+    },
+    "VOL": {
+      "name": "Volkonsky House-Museum",
+      "icon": "🏠",
+      "blurb": "An exiled prince's house.",
+      "at": [
+        52.282,
+        104.294
+      ]
+    },
+    "TRU": {
+      "name": "Trubetskoy House-Museum",
+      "icon": "🏠",
+      "blurb": "An exiled prince's home.",
+      "at": [
+        52.2825,
+        104.296
+      ]
+    },
+    "DEC": {
+      "name": "Decembrist history walk",
+      "icon": "🚶",
+      "blurb": "The exiled 1825 rebels.",
+      "at": [
+        52.283,
+        104.29
+      ]
+    },
+    "ANG": {
+      "name": "Angara embankment",
+      "icon": "🌊",
+      "blurb": "A riverside promenade.",
+      "at": [
+        52.287,
+        104.277
+      ]
+    },
+    "ICE": {
+      "name": "Angara icebreaker museum",
+      "icon": "🚢",
+      "blurb": "The 1899 icebreaker Angara.",
+      "at": [
+        52.25,
+        104.32
+      ]
+    },
+    "MKT": {
+      "name": "Central market",
+      "icon": "🧺",
+      "blurb": "Central market.",
+      "at": [
+        52.277,
+        104.29
+      ]
+    },
+    "REG": {
+      "name": "Regional museum",
+      "icon": "🏛️",
+      "blurb": "Siberian history.",
+      "at": [
+        52.286,
+        104.28
+      ]
+    },
+    "ART": {
+      "name": "Sukachev art museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        52.284,
+        104.283
+      ]
+    },
+    "WOO": {
+      "name": "Wooden lace houses",
+      "icon": "🪵",
+      "blurb": "Carved window frames.",
+      "at": [
+        52.28,
+        104.295
+      ]
+    },
+    "BUR": {
+      "name": "Buryat buuzy",
+      "icon": "🥟",
+      "blurb": "Steamed meat dumplings.",
+      "at": [
+        52.279,
+        104.278
+      ]
+    },
+    "OML": {
+      "name": "Smoked omul",
+      "icon": "🐟",
+      "blurb": "A Baikal fish.",
+      "at": [
+        52.2775,
+        104.2895
+      ]
+    },
+    "BAN": {
+      "name": "Russian banya",
+      "icon": "🧖",
+      "blurb": "Steam and birch branches.",
+      "at": [
+        52.275,
+        104.3
+      ]
+    },
+    "THE": {
+      "name": "Okhlopkov drama theatre",
+      "icon": "🎭",
+      "blurb": "Drama theater.",
+      "at": [
+        52.285,
+        104.288
+      ]
+    },
+    "LIS": {
+      "name": "Listvyanka",
+      "icon": "🏘️",
+      "blurb": "A lakeside village.",
+      "at": [
+        51.853,
+        104.87
+      ]
+    },
+    "BMU": {
+      "name": "Baikal Museum and the nerpa seals",
+      "icon": "🦭",
+      "blurb": "Freshwater seals.",
+      "at": [
+        51.867,
+        104.827
+      ]
+    },
+    "CHE": {
+      "name": "Chersky Stone viewpoint",
+      "icon": "⛰️",
+      "blurb": "A view over the Angara's source.",
+      "at": [
+        51.86,
+        104.84
+      ]
+    },
+    "FIS": {
+      "name": "Fish market at Listvyanka",
+      "icon": "🐟",
+      "blurb": "Smoked fish stalls.",
+      "at": [
+        51.855,
+        104.86
+      ]
+    },
+    "TAL": {
+      "name": "Taltsy wooden architecture museum",
+      "icon": "🪵",
+      "blurb": "Wooden buildings.",
+      "at": [
+        52.03,
+        104.65
+      ]
+    },
+    "DOG": {
+      "name": "Dog sledding on Baikal",
+      "icon": "🐕",
+      "blurb": "Huskies on the ice.",
+      "at": [
+        51.86,
+        104.89
+      ]
+    },
+    "ICY": {
+      "name": "Walking on Baikal's ice",
+      "icon": "🧊",
+      "blurb": "Clear ice.",
+      "at": [
+        51.85,
+        104.9
+      ]
+    },
+    "ICC": {
+      "name": "Ice caves",
+      "icon": "🧊",
+      "blurb": "Icicle grottoes.",
+      "at": [
+        53.2,
+        107.3
+      ]
+    },
+    "SKA": {
+      "name": "Skating on the clear ice",
+      "icon": "⛸️",
+      "blurb": "Skate on glassy ice.",
+      "at": [
+        51.845,
+        104.92
+      ]
+    },
+    "HOV": {
+      "name": "Hovercraft over the ice",
+      "icon": "🛥️",
+      "blurb": "Hover over the ice.",
+      "at": [
+        51.84,
+        104.95
+      ]
+    },
+    "DIV": {
+      "name": "Diving under the ice",
+      "icon": "🤿",
+      "blurb": "Dive below the ice.",
+      "at": [
+        51.855,
+        104.88
+      ]
+    },
+    "KAY": {
+      "name": "Summer kayak",
+      "icon": "🛶",
+      "blurb": "Paddle the lake.",
+      "at": [
+        51.86,
+        104.95
+      ]
+    },
+    "GTT": {
+      "name": "Great Baikal Trail",
+      "icon": "🥾",
+      "blurb": "A lakeside path.",
+      "at": [
+        51.88,
+        105
+      ]
+    },
+    "BOL": {
+      "name": "Bolshiye Koty",
+      "icon": "🏘️",
+      "blurb": "A village by trail.",
+      "at": [
+        51.9,
+        105.07
+      ]
+    },
+    "POL": {
+      "name": "Port Baikal",
+      "icon": "⚓",
+      "blurb": "A railway port.",
+      "at": [
+        51.87,
+        104.81
+      ]
+    },
+    "CIR": {
+      "name": "Circum-Baikal Railway",
+      "icon": "🚂",
+      "blurb": "A lakeshore railway.",
+      "at": [
+        51.75,
+        104.3
+      ]
+    },
+    "SVI": {
+      "name": "Sviyatoy Nos",
+      "icon": "🏞️",
+      "blurb": "A peninsula.",
+      "at": [
+        53.5,
+        108.8
+      ]
+    },
+    "OLK": {
+      "name": "Olkhon Island",
+      "icon": "🏝️",
+      "blurb": "The lake's largest island.",
+      "at": [
+        53.15,
+        107.4
+      ]
+    },
+    "SHA": {
+      "name": "Shaman Rock",
+      "icon": "🪨",
+      "blurb": "A sacred rock.",
+      "at": [
+        53.205,
+        107.34
+      ]
+    },
+    "KHO": {
+      "name": "Khoboy Cape",
+      "icon": "🪨",
+      "blurb": "A northern cape.",
+      "at": [
+        53.41,
+        107.79
+      ]
+    },
+    "KHU": {
+      "name": "Khuzhir village",
+      "icon": "🏘️",
+      "blurb": "Olkhon's village.",
+      "at": [
+        53.194,
+        107.34
+      ]
+    },
+    "UZU": {
+      "name": "Uzury",
+      "icon": "🏘️",
+      "blurb": "A remote hamlet.",
+      "at": [
+        53.32,
+        107.74
+      ]
+    },
+    "SAN": {
+      "name": "Sandy Bay",
+      "icon": "🏖️",
+      "blurb": "A cove.",
+      "at": [
+        52.1,
+        105.4
+      ]
+    },
+    "ARS": {
+      "name": "Arshan in the Tunka Valley",
+      "icon": "⛰️",
+      "blurb": "A Buryat spa village.",
+      "at": [
+        51.92,
+        102.42
+      ]
+    },
+    "TUN": {
+      "name": "Tunka Valley hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        51.73,
+        102.5
+      ]
+    },
+    "SLY": {
+      "name": "Slyudyanka marble quarry",
+      "icon": "🪨",
+      "blurb": "A marble quarry.",
+      "at": [
+        51.66,
+        103.7
+      ]
+    },
+    "MAM": {
+      "name": "Mamai ski resort",
+      "icon": "⛷️",
+      "blurb": "Ski resort.",
+      "at": [
+        51.45,
+        104.8
+      ]
+    },
+    "ULA": {
+      "name": "Ulan-Ude Lenin head",
+      "icon": "🗿",
+      "blurb": "A giant Lenin head.",
+      "at": [
+        51.834,
+        107.585
+      ]
+    },
+    "IVO": {
+      "name": "Ivolginsky Datsan",
+      "icon": "🛕",
+      "blurb": "A Buddhist monastery.",
+      "at": [
+        51.758,
+        107.195
+      ]
+    },
+    "BRA": {
+      "name": "Bratsk",
+      "icon": "🌊",
+      "blurb": "A huge dam.",
+      "at": [
+        56.15,
+        101.63
+      ]
+    },
+    "IKT": {
+      "name": "Irkutsk Airport",
+      "icon": "✈️",
+      "blurb": "Irkutsk's airport.",
+      "at": [
+        52.268,
+        104.389
+      ]
+    },
+    "$TSB": {
+      "name": "Trans-Siberian Railway",
+      "icon": "🚂",
+      "blurb": "Trans-Siberian."
+    },
+    "$HYD": {
+      "name": "Hydrofoil to Olkhon",
+      "icon": "🛥️",
+      "blurb": "Hydrofoil."
+    },
+    "$MIN": {
+      "name": "Marshrutka",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    }
+  }
+}

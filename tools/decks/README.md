@@ -38,7 +38,7 @@ A deck takes about 4 minutes. It prints a `WARNING:` line for anything the C# te
 | `--days` | 8 | Trip length |
 | `--target` | 5 | Mean + 1 SD of reshuffles before a win |
 | `--full` | auto | Full days per template; `auto` picks from `--candidates` |
-| `--candidates` | 2,3 | Full-day counts `auto` tries |
+| `--candidates` | auto | Full-day counts `--full auto` tries. `auto` tries every count from 2 to 6 the deck's places can be sized for with 4 copies each, or 1 when the deck is too small for 2 |
 | `--games` | 2000 | Games per level in the final pass |
 | `--coarse` | 300 | Games per level in the search |
 | `--seed` | 11 | Random seed. The same seed gives the same result |

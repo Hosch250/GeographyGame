@@ -6,8 +6,8 @@ export const meta = {
   className: 'ThailandDeck',
   title: 'Thailand',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -18,7 +18,7 @@ export const areas = {
     ['ARU', 'Wat Arun at sunset', 0.5, 2, 'pm'],
     ['CHA', 'Chatuchak Weekend Market', 0.5, 2, 'am'],
     ['YAO', 'Chinatown street food', 0.5, 2, 'pm'],
-    ['ROF', 'Rooftop bar', 0.5, 2, 'pm'],
+    ['ROF', 'Rooftop bar', 0.5, 1, 'pm'],
     ['KSR', 'Khao San Road', 0.5, 2, 'pm'],
     ['DAM', 'Damnoen Saduak floating market', 0.5, 2, 'am'],
     ['MAE', 'Maeklong railway market', 0.5, 2],
@@ -45,9 +45,9 @@ export const areas = {
     ['YIP', 'Yi Peng lanterns', 0.5, 2, 'pm'],
   ],
   northeastIsan: [
-    ['PHR', 'Phanom Rung', 1, 2],
+    ['PHR', 'Phanom Rung', 1, 1],
     ['KHO', 'Khon Kaen', 1, 2],
-    ['MEK', 'Mekong at Nong Khai', 1, 2],
+    ['MEK', 'Mekong at Nong Khai', 1, 1],
   ],
   eastCoast: [
     ['PAT', 'Pattaya', 1, 2],
@@ -80,10 +80,10 @@ export const areas = {
     ['KHS', 'Khao Sok jungle lake', 1, 2],
   ],
   experiences: [
-    ['MUA', 'Muay Thai fight', 0.5, 2, 'pm'],
+    ['MUA', 'Muay Thai fight', 0.5, 1, 'pm'],
     ['COO', 'Thai cooking class', 0.5, 2],
     ['MAS', 'Thai massage', 0.5, 2],
-    ['SON', 'Songkran water festival', 0.5, 2],
+    ['SON', 'Songkran water festival', 0.5, 1],
   ],
   transport: [
     ['$SLP', 'Sleeper train', 0.5, 2],

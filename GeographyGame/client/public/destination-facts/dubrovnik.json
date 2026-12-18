@@ -1,0 +1,494 @@
+{
+  "deck": "dubrovnik",
+  "title": "Dubrovnik",
+  "tiles": {
+    "WAL": {
+      "name": "City walls walk",
+      "icon": "🧱",
+      "blurb": "Two kilometers of medieval walls with views over terracotta roofs and the sea.",
+      "at": [
+        42.641,
+        18.11
+      ]
+    },
+    "STR": {
+      "name": "Stradun",
+      "icon": "🏛️",
+      "blurb": "The Old Town's limestone main street, polished smooth by centuries of feet.",
+      "at": [
+        42.6413,
+        18.109
+      ]
+    },
+    "PIL": {
+      "name": "Pile Gate",
+      "icon": "🚪",
+      "blurb": "The western gate, entered across a drawbridge under St Blaise.",
+      "at": [
+        42.6417,
+        18.1063
+      ]
+    },
+    "ONO": {
+      "name": "Onofrio's Fountain",
+      "icon": "⛲",
+      "blurb": "A domed 15th-century fountain with 16 carved spouts.",
+      "at": [
+        42.6417,
+        18.1069
+      ]
+    },
+    "REC": {
+      "name": "Rector's Palace",
+      "icon": "🏛️",
+      "blurb": "The Gothic-Renaissance palace of the Ragusan Republic's rectors.",
+      "at": [
+        42.6403,
+        18.1112
+      ]
+    },
+    "SPO": {
+      "name": "Sponza Palace",
+      "icon": "🏛️",
+      "blurb": "A 16th-century customs house holding the city archives.",
+      "at": [
+        42.6413,
+        18.111
+      ]
+    },
+    "CAT": {
+      "name": "Dubrovnik Cathedral treasury",
+      "icon": "⛪",
+      "blurb": "A baroque cathedral with a treasury of gilded reliquaries.",
+      "at": [
+        42.64,
+        18.1105
+      ]
+    },
+    "FRA": {
+      "name": "Franciscan Monastery pharmacy",
+      "icon": "💊",
+      "blurb": "A cloister and one of Europe's oldest pharmacies, open since 1317.",
+      "at": [
+        42.642,
+        18.1072
+      ]
+    },
+    "DOM": {
+      "name": "Dominican Monastery",
+      "icon": "⛪",
+      "blurb": "A Gothic cloister and a museum of Ragusan paintings.",
+      "at": [
+        42.642,
+        18.112
+      ]
+    },
+    "SBL": {
+      "name": "St Blaise's Church",
+      "icon": "⛪",
+      "blurb": "The baroque church of the city's patron saint.",
+      "at": [
+        42.6408,
+        18.1108
+      ]
+    },
+    "SYN": {
+      "name": "Old synagogue",
+      "icon": "🕍",
+      "blurb": "One of Europe's oldest synagogues still in use.",
+      "at": [
+        42.6416,
+        18.1103
+      ]
+    },
+    "WAR": {
+      "name": "War Photo Limited",
+      "icon": "📷",
+      "blurb": "A gallery of war photography.",
+      "at": [
+        42.6418,
+        18.1085
+      ]
+    },
+    "JES": {
+      "name": "Jesuit Stairs",
+      "icon": "🪜",
+      "blurb": "Baroque stairs modeled on Rome's Spanish Steps.",
+      "at": [
+        42.64,
+        18.109
+      ]
+    },
+    "GOT": {
+      "name": "Game of Thrones walking tour",
+      "icon": "🐉",
+      "blurb": "The streets that played King's Landing.",
+      "at": [
+        42.6405,
+        18.1095
+      ]
+    },
+    "BUZ": {
+      "name": "Buža cliff bar",
+      "icon": "🍹",
+      "blurb": "A bar on the rocks outside the walls.",
+      "at": [
+        42.6393,
+        18.1093
+      ]
+    },
+    "LOV": {
+      "name": "Fort Lovrijenac",
+      "icon": "🏰",
+      "blurb": "A fortress on a sea cliff outside the walls.",
+      "at": [
+        42.6407,
+        18.1043
+      ]
+    },
+    "MIN": {
+      "name": "Minčeta Tower",
+      "icon": "🗼",
+      "blurb": "The round tower at the walls' high point.",
+      "at": [
+        42.6428,
+        18.1085
+      ]
+    },
+    "REV": {
+      "name": "Fort Revelin",
+      "icon": "🏰",
+      "blurb": "A fortress guarding the eastern gate.",
+      "at": [
+        42.6423,
+        18.1128
+      ]
+    },
+    "IMP": {
+      "name": "Fort Imperial on Mount Srđ",
+      "icon": "⛰️",
+      "blurb": "A Napoleonic fort on the mountain above the city.",
+      "at": [
+        42.648,
+        18.115
+      ]
+    },
+    "HOM": {
+      "name": "Homeland War Museum",
+      "icon": "🪖",
+      "blurb": "The 1991–92 siege, in the fort.",
+      "at": [
+        42.6482,
+        18.1152
+      ]
+    },
+    "PRT": {
+      "name": "Old Port",
+      "icon": "⚓",
+      "blurb": "The little harbour of fishing boats.",
+      "at": [
+        42.6408,
+        18.1125
+      ]
+    },
+    "BAN": {
+      "name": "Banje Beach",
+      "icon": "🏖️",
+      "blurb": "A pebble beach facing the walls.",
+      "at": [
+        42.6405,
+        18.117
+      ]
+    },
+    "PLO": {
+      "name": "Ploče Gate",
+      "icon": "🚪",
+      "blurb": "The eastern gate.",
+      "at": [
+        42.6422,
+        18.113
+      ]
+    },
+    "ART": {
+      "name": "Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Croatian art in a villa.",
+      "at": [
+        42.639,
+        18.119
+      ]
+    },
+    "SUN": {
+      "name": "Sunset kayak round the walls",
+      "icon": "🛶",
+      "blurb": "Paddle around the walls at sunset.",
+      "at": [
+        42.639,
+        18.106
+      ]
+    },
+    "SEA": {
+      "name": "Sea cave kayaking",
+      "icon": "🛶",
+      "blurb": "Kayak into Betina cave.",
+      "at": [
+        42.63,
+        18.12
+      ]
+    },
+    "LAP": {
+      "name": "Lapad Bay promenade",
+      "icon": "🌴",
+      "blurb": "A bay promenade of cafés.",
+      "at": [
+        42.652,
+        18.075
+      ]
+    },
+    "GRU": {
+      "name": "Gruž market",
+      "icon": "🧺",
+      "blurb": "A morning fish and produce market.",
+      "at": [
+        42.659,
+        18.085
+      ]
+    },
+    "PET": {
+      "name": "Mount Petka",
+      "icon": "🌲",
+      "blurb": "A forested hill park.",
+      "at": [
+        42.65,
+        18.07
+      ]
+    },
+    "SVJ": {
+      "name": "Sveti Jakov beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach down steps.",
+      "at": [
+        42.637,
+        18.127
+      ]
+    },
+    "OYS": {
+      "name": "Ston oysters",
+      "icon": "🦪",
+      "blurb": "Oysters farmed since Roman times.",
+      "at": [
+        42.838,
+        17.697
+      ]
+    },
+    "BLK": {
+      "name": "Black risotto dinner",
+      "icon": "🦑",
+      "blurb": "Squid ink risotto.",
+      "at": [
+        42.641,
+        18.11
+      ]
+    },
+    "WIN": {
+      "name": "Pelješac wine tasting",
+      "icon": "🍷",
+      "blurb": "Plavac Mali wines.",
+      "at": [
+        42.965,
+        17.4
+      ]
+    },
+    "KON": {
+      "name": "Konoba lunch in Konavle",
+      "icon": "🍖",
+      "blurb": "Peka under a bell in the countryside.",
+      "at": [
+        42.55,
+        18.35
+      ]
+    },
+    "LOK": {
+      "name": "Lokrum Island",
+      "icon": "🦚",
+      "blurb": "An island of peacocks and a monastery.",
+      "at": [
+        42.625,
+        18.12
+      ]
+    },
+    "ELA": {
+      "name": "Elaphiti islands boat",
+      "icon": "⛵",
+      "blurb": "Island hopping by boat.",
+      "at": [
+        42.68,
+        17.98
+      ]
+    },
+    "KOL": {
+      "name": "Koločep",
+      "icon": "🏝️",
+      "blurb": "A car-free island.",
+      "at": [
+        42.675,
+        18
+      ]
+    },
+    "LOP": {
+      "name": "Lopud and Šunj beach",
+      "icon": "🏖️",
+      "blurb": "A sandy beach on a car-free island.",
+      "at": [
+        42.68,
+        17.945
+      ]
+    },
+    "MLJ": {
+      "name": "Mljet National Park",
+      "icon": "🌲",
+      "blurb": "Saltwater lakes and a monastery islet.",
+      "at": [
+        42.78,
+        17.37
+      ]
+    },
+    "KOR": {
+      "name": "Korčula",
+      "icon": "🏘️",
+      "blurb": "A walled town, said to be Marco Polo's.",
+      "at": [
+        42.96,
+        17.137
+      ]
+    },
+    "CAV": {
+      "name": "Cavtat",
+      "icon": "⛵",
+      "blurb": "A harbour town.",
+      "at": [
+        42.58,
+        18.22
+      ]
+    },
+    "TRS": {
+      "name": "Trsteno Arboretum",
+      "icon": "🌳",
+      "blurb": "Renaissance gardens.",
+      "at": [
+        42.712,
+        17.975
+      ]
+    },
+    "STO": {
+      "name": "Ston walls",
+      "icon": "🧱",
+      "blurb": "Europe's longest defensive walls.",
+      "at": [
+        42.838,
+        17.698
+      ]
+    },
+    "ZAT": {
+      "name": "Zaton",
+      "icon": "⛵",
+      "blurb": "A bay village.",
+      "at": [
+        42.68,
+        18.045
+      ]
+    },
+    "KOT": {
+      "name": "Kotor, Montenegro",
+      "icon": "🏰",
+      "blurb": "A walled town in a fjord-like bay.",
+      "at": [
+        42.4247,
+        18.7712
+      ]
+    },
+    "PER": {
+      "name": "Perast and Our Lady of the Rocks",
+      "icon": "⛪",
+      "blurb": "An island church.",
+      "at": [
+        42.486,
+        18.699
+      ]
+    },
+    "BUD": {
+      "name": "Budva",
+      "icon": "🏖️",
+      "blurb": "A walled beach town.",
+      "at": [
+        42.286,
+        18.84
+      ]
+    },
+    "MOS": {
+      "name": "Mostar's Old Bridge",
+      "icon": "🌉",
+      "blurb": "An Ottoman bridge rebuilt after the war.",
+      "at": [
+        43.3373,
+        17.815
+      ]
+    },
+    "KRA": {
+      "name": "Kravice waterfalls",
+      "icon": "💦",
+      "blurb": "Cascading falls.",
+      "at": [
+        43.156,
+        17.608
+      ]
+    },
+    "NER": {
+      "name": "Neretva Delta safari",
+      "icon": "🛶",
+      "blurb": "Delta of tangerine orchards.",
+      "at": [
+        43.02,
+        17.45
+      ]
+    },
+    "SPL": {
+      "name": "Split",
+      "icon": "🏛️",
+      "blurb": "Diocletian's palace city.",
+      "at": [
+        43.5081,
+        16.4402
+      ]
+    },
+    "DBV": {
+      "name": "Dubrovnik Airport",
+      "icon": "✈️",
+      "blurb": "Dubrovnik's airport.",
+      "at": [
+        42.5614,
+        18.2682
+      ]
+    },
+    "$CAB": {
+      "name": "Cable car up Srđ",
+      "icon": "🚡",
+      "blurb": "Cable car to Srđ."
+    },
+    "$FER": {
+      "name": "Jadrolinija ferry",
+      "icon": "⛴️",
+      "blurb": "Car ferries."
+    },
+    "$CAT": {
+      "name": "Catamaran",
+      "icon": "🛥️",
+      "blurb": "Fast catamarans."
+    },
+    "$BUS": {
+      "name": "Libertas bus",
+      "icon": "🚌",
+      "blurb": "City buses."
+    }
+  }
+}

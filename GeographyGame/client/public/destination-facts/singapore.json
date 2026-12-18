@@ -1,0 +1,503 @@
+{
+  "deck": "singapore",
+  "title": "Singapore",
+  "tiles": {
+    "MBS": {
+      "name": "Marina Bay Sands SkyPark",
+      "icon": "🏙️",
+      "blurb": "A ship-shaped deck atop three towers over the bay.",
+      "at": [
+        1.2834,
+        103.8607
+      ]
+    },
+    "GBB": {
+      "name": "Gardens by the Bay",
+      "icon": "🌳",
+      "blurb": "Futuristic gardens on reclaimed land.",
+      "at": [
+        1.2816,
+        103.8636
+      ]
+    },
+    "SUP": {
+      "name": "Supertree Grove light show",
+      "icon": "🌈",
+      "blurb": "Steel trees glowing to music.",
+      "at": [
+        1.282,
+        103.864
+      ]
+    },
+    "CLD": {
+      "name": "Cloud Forest and Flower Dome",
+      "icon": "🌺",
+      "blurb": "Glass domes and a misty indoor mountain.",
+      "at": [
+        1.284,
+        103.866
+      ]
+    },
+    "MER": {
+      "name": "Merlion Park",
+      "icon": "🦁",
+      "blurb": "The lion-fish statue.",
+      "at": [
+        1.2868,
+        103.8545
+      ]
+    },
+    "ASM": {
+      "name": "ArtScience Museum",
+      "icon": "🪷",
+      "blurb": "Lotus-shaped museum.",
+      "at": [
+        1.2863,
+        103.8593
+      ]
+    },
+    "SPE": {
+      "name": "Spectra light show",
+      "icon": "🎆",
+      "blurb": "Light show.",
+      "at": [
+        1.284,
+        103.859
+      ]
+    },
+    "ESP": {
+      "name": "Esplanade",
+      "icon": "🎭",
+      "blurb": "Durian-shaped theatres.",
+      "at": [
+        1.2897,
+        103.8555
+      ]
+    },
+    "FLY": {
+      "name": "Singapore Flyer",
+      "icon": "🎡",
+      "blurb": "Giant wheel.",
+      "at": [
+        1.2893,
+        103.8631
+      ]
+    },
+    "NGS": {
+      "name": "National Gallery Singapore",
+      "icon": "🖼️",
+      "blurb": "National gallery.",
+      "at": [
+        1.2903,
+        103.8515
+      ]
+    },
+    "ACM": {
+      "name": "Asian Civilisations Museum",
+      "icon": "🏺",
+      "blurb": "Asian art.",
+      "at": [
+        1.2875,
+        103.8514
+      ]
+    },
+    "RAF": {
+      "name": "Raffles Hotel and a Singapore Sling",
+      "icon": "🍸",
+      "blurb": "The Singapore Sling.",
+      "at": [
+        1.2949,
+        103.8545
+      ]
+    },
+    "FCH": {
+      "name": "Fort Canning Park",
+      "icon": "🌳",
+      "blurb": "Hill park.",
+      "at": [
+        1.2945,
+        103.846
+      ]
+    },
+    "NMS": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "National museum.",
+      "at": [
+        1.2966,
+        103.8485
+      ]
+    },
+    "CLQ": {
+      "name": "Clarke Quay at night",
+      "icon": "🍹",
+      "blurb": "Riverside nightlife.",
+      "at": [
+        1.2906,
+        103.8465
+      ]
+    },
+    "BTR": {
+      "name": "Buddha Tooth Relic Temple",
+      "icon": "🏮",
+      "blurb": "A temple.",
+      "at": [
+        1.2815,
+        103.8443
+      ]
+    },
+    "MAX": {
+      "name": "Maxwell Food Centre",
+      "icon": "🍗",
+      "blurb": "Chicken rice.",
+      "at": [
+        1.2803,
+        103.8447
+      ]
+    },
+    "SMT": {
+      "name": "Sri Mariamman Temple",
+      "icon": "🛕",
+      "blurb": "Hindu temple.",
+      "at": [
+        1.2826,
+        103.8452
+      ]
+    },
+    "CHC": {
+      "name": "Chinatown Heritage Centre",
+      "icon": "🏛️",
+      "blurb": "Heritage museum.",
+      "at": [
+        1.2832,
+        103.844
+      ]
+    },
+    "KTG": {
+      "name": "Keong Saik and Tiong Bahru",
+      "icon": "☕",
+      "blurb": "Shophouse cafés.",
+      "at": [
+        1.28,
+        103.83
+      ]
+    },
+    "LAU": {
+      "name": "Lau Pa Sat satay street",
+      "icon": "🍢",
+      "blurb": "Satay street.",
+      "at": [
+        1.2806,
+        103.8504
+      ]
+    },
+    "LIN": {
+      "name": "Little India",
+      "icon": "🌸",
+      "blurb": "Little India.",
+      "at": [
+        1.3066,
+        103.8518
+      ]
+    },
+    "TEK": {
+      "name": "Tekka Centre",
+      "icon": "🍛",
+      "blurb": "Food centre.",
+      "at": [
+        1.306,
+        103.85
+      ]
+    },
+    "SVK": {
+      "name": "Sri Veeramakaliamman Temple",
+      "icon": "🛕",
+      "blurb": "A temple.",
+      "at": [
+        1.3075,
+        103.8525
+      ]
+    },
+    "SUL": {
+      "name": "Sultan Mosque",
+      "icon": "🕌",
+      "blurb": "Golden-domed mosque.",
+      "at": [
+        1.3022,
+        103.859
+      ]
+    },
+    "HAJ": {
+      "name": "Haji Lane",
+      "icon": "🎨",
+      "blurb": "Murals and boutiques.",
+      "at": [
+        1.301,
+        103.859
+      ]
+    },
+    "ARA": {
+      "name": "Arab Street",
+      "icon": "🧶",
+      "blurb": "Textiles.",
+      "at": [
+        1.302,
+        103.8575
+      ]
+    },
+    "ORC": {
+      "name": "Orchard Road",
+      "icon": "🛍️",
+      "blurb": "Shopping.",
+      "at": [
+        1.304,
+        103.832
+      ]
+    },
+    "BOT": {
+      "name": "Singapore Botanic Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens.",
+      "at": [
+        1.3138,
+        103.8159
+      ]
+    },
+    "ORG": {
+      "name": "National Orchid Garden",
+      "icon": "🌸",
+      "blurb": "Orchids.",
+      "at": [
+        1.3115,
+        103.814
+      ]
+    },
+    "DEM": {
+      "name": "Dempsey Hill",
+      "icon": "🍷",
+      "blurb": "Restaurants.",
+      "at": [
+        1.304,
+        103.81
+      ]
+    },
+    "USS": {
+      "name": "Universal Studios Singapore",
+      "icon": "🎢",
+      "blurb": "Theme park.",
+      "at": [
+        1.254,
+        103.8238
+      ]
+    },
+    "SEA": {
+      "name": "S.E.A. Aquarium",
+      "icon": "🦈",
+      "blurb": "Aquarium.",
+      "at": [
+        1.258,
+        103.82
+      ]
+    },
+    "SIL": {
+      "name": "Siloso Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        1.254,
+        103.81
+      ]
+    },
+    "SKL": {
+      "name": "Skyline Luge",
+      "icon": "🛷",
+      "blurb": "Luge.",
+      "at": [
+        1.251,
+        103.817
+      ]
+    },
+    "FTS": {
+      "name": "Fort Siloso",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        1.259,
+        103.808
+      ]
+    },
+    "WOS": {
+      "name": "Wings of Time show",
+      "icon": "🎆",
+      "blurb": "Night show.",
+      "at": [
+        1.253,
+        103.816
+      ]
+    },
+    "ZOO": {
+      "name": "Singapore Zoo",
+      "icon": "🦧",
+      "blurb": "Zoo.",
+      "at": [
+        1.4043,
+        103.793
+      ]
+    },
+    "NSA": {
+      "name": "Night Safari",
+      "icon": "🌙",
+      "blurb": "Night safari.",
+      "at": [
+        1.4021,
+        103.788
+      ]
+    },
+    "RIV": {
+      "name": "River Wonders",
+      "icon": "🐼",
+      "blurb": "River animals.",
+      "at": [
+        1.404,
+        103.79
+      ]
+    },
+    "BPK": {
+      "name": "Bird Paradise",
+      "icon": "🦜",
+      "blurb": "Bird park.",
+      "at": [
+        1.405,
+        103.786
+      ]
+    },
+    "MCR": {
+      "name": "MacRitchie TreeTop Walk",
+      "icon": "🌉",
+      "blurb": "Treetop walk.",
+      "at": [
+        1.348,
+        103.81
+      ]
+    },
+    "BTM": {
+      "name": "Bukit Timah Hill",
+      "icon": "⛰️",
+      "blurb": "The highest hill.",
+      "at": [
+        1.35,
+        103.776
+      ]
+    },
+    "JUR": {
+      "name": "Jurong Lake Gardens",
+      "icon": "🌳",
+      "blurb": "Lake gardens.",
+      "at": [
+        1.338,
+        103.729
+      ]
+    },
+    "HAW": {
+      "name": "Haw Par Villa",
+      "icon": "🐉",
+      "blurb": "Quirky statues.",
+      "at": [
+        1.283,
+        103.782
+      ]
+    },
+    "EAS": {
+      "name": "East Coast Park and chilli crab",
+      "icon": "🦀",
+      "blurb": "Chilli crab.",
+      "at": [
+        1.301,
+        103.912
+      ]
+    },
+    "JOO": {
+      "name": "Joo Chiat Peranakan houses",
+      "icon": "🏠",
+      "blurb": "Peranakan houses.",
+      "at": [
+        1.312,
+        103.901
+      ]
+    },
+    "CHA": {
+      "name": "Changi Chapel and Museum",
+      "icon": "⛪",
+      "blurb": "War museum.",
+      "at": [
+        1.362,
+        103.974
+      ]
+    },
+    "UBN": {
+      "name": "Pulau Ubin by bike",
+      "icon": "🚲",
+      "blurb": "Island by bike.",
+      "at": [
+        1.404,
+        103.96
+      ]
+    },
+    "JWL": {
+      "name": "Jewel Changi waterfall",
+      "icon": "💦",
+      "blurb": "Indoor waterfall.",
+      "at": [
+        1.3603,
+        103.9897
+      ]
+    },
+    "SIN": {
+      "name": "Changi Airport",
+      "icon": "✈️",
+      "blurb": "Singapore's airport.",
+      "at": [
+        1.3644,
+        103.9915
+      ]
+    },
+    "JHB": {
+      "name": "Johor Bahru",
+      "icon": "🇲🇾",
+      "blurb": "Across the causeway.",
+      "at": [
+        1.4655,
+        103.7578
+      ]
+    },
+    "BAT": {
+      "name": "Batam or Bintan by ferry",
+      "icon": "🏝️",
+      "blurb": "Indonesian islands.",
+      "at": [
+        1.1,
+        104.05
+      ]
+    },
+    "$MRT": {
+      "name": "MRT",
+      "icon": "🚇",
+      "blurb": "MRT."
+    },
+    "$BUM": {
+      "name": "Bumboat on the Singapore River",
+      "icon": "🛶",
+      "blurb": "Bumboat."
+    },
+    "$CAB": {
+      "name": "Cable car to Sentosa",
+      "icon": "🚡",
+      "blurb": "Cable car."
+    },
+    "$FER": {
+      "name": "Ferry from Changi Point",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    }
+  }
+}

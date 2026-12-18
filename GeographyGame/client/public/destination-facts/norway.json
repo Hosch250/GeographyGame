@@ -1,0 +1,589 @@
+{
+  "deck": "norway",
+  "title": "Norway",
+  "tiles": {
+    "OSL": {
+      "name": "Oslo Airport",
+      "icon": "✈️",
+      "blurb": "Oslo Gardermoen, Norway's main airport.",
+      "at": [
+        60.1976,
+        11.1004
+      ]
+    },
+    "OPE": {
+      "name": "Oslo Opera House roof",
+      "icon": "🎭",
+      "blurb": "A marble opera house you can walk up onto.",
+      "at": [
+        59.9075,
+        10.7531
+      ]
+    },
+    "MUN": {
+      "name": "MUNCH museum",
+      "icon": "😱",
+      "blurb": "Edvard Munch's work, including The Scream.",
+      "at": [
+        59.906,
+        10.755
+      ]
+    },
+    "VIG": {
+      "name": "Vigeland Park",
+      "icon": "🗿",
+      "blurb": "200 granite and bronze figures.",
+      "at": [
+        59.927,
+        10.7008
+      ]
+    },
+    "VIK": {
+      "name": "Viking Ship Museum",
+      "icon": "🛶",
+      "blurb": "Viking ships.",
+      "at": [
+        59.905,
+        10.684
+      ]
+    },
+    "FRA": {
+      "name": "Fram Museum",
+      "icon": "🚢",
+      "blurb": "A polar expedition ship.",
+      "at": [
+        59.903,
+        10.693
+      ]
+    },
+    "KON": {
+      "name": "Kon-Tiki Museum",
+      "icon": "🛶",
+      "blurb": "Heyerdahl's raft.",
+      "at": [
+        59.9035,
+        10.698
+      ]
+    },
+    "AKE": {
+      "name": "Akershus Fortress",
+      "icon": "🏰",
+      "blurb": "A medieval fortress.",
+      "at": [
+        59.907,
+        10.736
+      ]
+    },
+    "HOL": {
+      "name": "Holmenkollen ski jump",
+      "icon": "⛷️",
+      "blurb": "A famous ski jump.",
+      "at": [
+        59.964,
+        10.668
+      ]
+    },
+    "SAU": {
+      "name": "Floating sauna in the fjord",
+      "icon": "🧖",
+      "blurb": "Sauna and plunge.",
+      "at": [
+        59.906,
+        10.75
+      ]
+    },
+    "AKB": {
+      "name": "Aker Brygge",
+      "icon": "🍽️",
+      "blurb": "Waterfront dining.",
+      "at": [
+        59.911,
+        10.727
+      ]
+    },
+    "NFM": {
+      "name": "Norwegian Folk Museum",
+      "icon": "⛪",
+      "blurb": "A stave church.",
+      "at": [
+        59.907,
+        10.685
+      ]
+    },
+    "KRS": {
+      "name": "Kristiansand",
+      "icon": "🏖️",
+      "blurb": "A southern beach town.",
+      "at": [
+        58.146,
+        7.995
+      ]
+    },
+    "LIN": {
+      "name": "Lindesnes Lighthouse",
+      "icon": "🗼",
+      "blurb": "The southernmost point.",
+      "at": [
+        57.983,
+        7.048
+      ]
+    },
+    "TEL": {
+      "name": "Telemark Canal",
+      "icon": "🚢",
+      "blurb": "A canal of locks.",
+      "at": [
+        59.25,
+        9
+      ]
+    },
+    "HED": {
+      "name": "Heddal Stave Church",
+      "icon": "⛪",
+      "blurb": "Norway's largest stave church.",
+      "at": [
+        59.579,
+        9.176
+      ]
+    },
+    "RJU": {
+      "name": "Rjukan",
+      "icon": "⚛️",
+      "blurb": "Heavy water sabotage.",
+      "at": [
+        59.879,
+        8.593
+      ]
+    },
+    "BGO": {
+      "name": "Bergen Airport",
+      "icon": "✈️",
+      "blurb": "Bergen's airport.",
+      "at": [
+        60.2934,
+        5.2181
+      ]
+    },
+    "BRY": {
+      "name": "Bryggen",
+      "icon": "🏘️",
+      "blurb": "Colorful Hanseatic wharf.",
+      "at": [
+        60.3975,
+        5.3245
+      ]
+    },
+    "FLO": {
+      "name": "Fløyen funicular",
+      "icon": "🚞",
+      "blurb": "A funicular up a hill.",
+      "at": [
+        60.3946,
+        5.342
+      ]
+    },
+    "FIS": {
+      "name": "Bergen fish market",
+      "icon": "🦞",
+      "blurb": "Seafood stalls.",
+      "at": [
+        60.395,
+        5.325
+      ]
+    },
+    "ULR": {
+      "name": "Ulriken",
+      "icon": "🚡",
+      "blurb": "The highest of the seven hills.",
+      "at": [
+        60.377,
+        5.387
+      ]
+    },
+    "TRO": {
+      "name": "Troldhaugen, Grieg's home",
+      "icon": "🎹",
+      "blurb": "Grieg's home.",
+      "at": [
+        60.329,
+        5.333
+      ]
+    },
+    "NAE": {
+      "name": "Nærøyfjord cruise",
+      "icon": "🛳️",
+      "blurb": "A narrow UNESCO fjord.",
+      "at": [
+        60.89,
+        6.85
+      ]
+    },
+    "FLM": {
+      "name": "Flåm",
+      "icon": "🚂",
+      "blurb": "A fjord village.",
+      "at": [
+        60.863,
+        7.114
+      ]
+    },
+    "STE": {
+      "name": "Stegastein viewpoint",
+      "icon": "🌄",
+      "blurb": "A platform over a fjord.",
+      "at": [
+        60.907,
+        7.21
+      ]
+    },
+    "GEI": {
+      "name": "Geirangerfjord",
+      "icon": "🏞️",
+      "blurb": "A famous fjord.",
+      "at": [
+        62.1015,
+        7.094
+      ]
+    },
+    "SEV": {
+      "name": "Seven Sisters waterfall",
+      "icon": "💦",
+      "blurb": "Seven falls.",
+      "at": [
+        62.105,
+        7.094
+      ]
+    },
+    "DAL": {
+      "name": "Dalsnibba",
+      "icon": "🏔️",
+      "blurb": "A mountain viewpoint.",
+      "at": [
+        62.05,
+        7.27
+      ]
+    },
+    "TRS": {
+      "name": "Trollstigen",
+      "icon": "🛣️",
+      "blurb": "A hairpin mountain road.",
+      "at": [
+        62.457,
+        7.67
+      ]
+    },
+    "ATL": {
+      "name": "Atlantic Ocean Road",
+      "icon": "🌉",
+      "blurb": "Bridges over the sea.",
+      "at": [
+        63.017,
+        7.354
+      ]
+    },
+    "ALE": {
+      "name": "Ålesund Art Nouveau",
+      "icon": "🏘️",
+      "blurb": "An Art Nouveau town.",
+      "at": [
+        62.4722,
+        6.1549
+      ]
+    },
+    "BRI": {
+      "name": "Briksdal Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier arm.",
+      "at": [
+        61.65,
+        6.86
+      ]
+    },
+    "UND": {
+      "name": "Urnes Stave Church",
+      "icon": "⛪",
+      "blurb": "The oldest stave church.",
+      "at": [
+        61.298,
+        7.322
+      ]
+    },
+    "HAR": {
+      "name": "Hardangerfjord orchards",
+      "icon": "🍎",
+      "blurb": "Fjord orchards.",
+      "at": [
+        60.35,
+        6.5
+      ]
+    },
+    "VOS": {
+      "name": "Vøringsfossen",
+      "icon": "💦",
+      "blurb": "A big waterfall.",
+      "at": [
+        60.43,
+        7.25
+      ]
+    },
+    "TRT": {
+      "name": "Trolltunga",
+      "icon": "🪨",
+      "blurb": "A rock tongue.",
+      "at": [
+        60.124,
+        6.74
+      ]
+    },
+    "PRE": {
+      "name": "Preikestolen",
+      "icon": "🪨",
+      "blurb": "Pulpit Rock.",
+      "at": [
+        58.9864,
+        6.1904
+      ]
+    },
+    "KJE": {
+      "name": "Kjeragbolten",
+      "icon": "🪨",
+      "blurb": "A wedged boulder.",
+      "at": [
+        59.034,
+        6.578
+      ]
+    },
+    "LYS": {
+      "name": "Lysefjord cruise",
+      "icon": "🛳️",
+      "blurb": "A fjord cruise.",
+      "at": [
+        59,
+        6.3
+      ]
+    },
+    "STV": {
+      "name": "Stavanger",
+      "icon": "🏘️",
+      "blurb": "An oil city.",
+      "at": [
+        58.97,
+        5.7331
+      ]
+    },
+    "JOT": {
+      "name": "Jotunheimen and Besseggen",
+      "icon": "🏔️",
+      "blurb": "Ridge hike.",
+      "at": [
+        61.5,
+        8.75
+      ]
+    },
+    "ROD": {
+      "name": "Rondane",
+      "icon": "⛰️",
+      "blurb": "A national park.",
+      "at": [
+        61.9,
+        9.8
+      ]
+    },
+    "DOV": {
+      "name": "Dovrefjell musk oxen",
+      "icon": "🦬",
+      "blurb": "Musk oxen.",
+      "at": [
+        62.27,
+        9.5
+      ]
+    },
+    "LIL": {
+      "name": "Lillehammer",
+      "icon": "⛷️",
+      "blurb": "The 1994 Olympics.",
+      "at": [
+        61.115,
+        10.466
+      ]
+    },
+    "ROR": {
+      "name": "Røros",
+      "icon": "🏘️",
+      "blurb": "A copper town.",
+      "at": [
+        62.574,
+        11.385
+      ]
+    },
+    "TRD": {
+      "name": "Trondheim's Nidaros Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral.",
+      "at": [
+        63.4269,
+        10.3969
+      ]
+    },
+    "LOF": {
+      "name": "Lofoten's Reine",
+      "icon": "🏔️",
+      "blurb": "Peaks over a fishing village.",
+      "at": [
+        67.933,
+        13.088
+      ]
+    },
+    "HAM": {
+      "name": "Hamnøy fishing cabins",
+      "icon": "🏘️",
+      "blurb": "Red cabins.",
+      "at": [
+        67.947,
+        13.137
+      ]
+    },
+    "HEN": {
+      "name": "Henningsvær football pitch",
+      "icon": "⚽",
+      "blurb": "A pitch on rocks.",
+      "at": [
+        68.15,
+        14.2
+      ]
+    },
+    "KVA": {
+      "name": "Kvalvika Beach",
+      "icon": "🏖️",
+      "blurb": "A hidden beach.",
+      "at": [
+        68.08,
+        13.03
+      ]
+    },
+    "TOS": {
+      "name": "Tromsø",
+      "icon": "⛪",
+      "blurb": "The Arctic Cathedral.",
+      "at": [
+        69.6492,
+        18.9553
+      ]
+    },
+    "AUR": {
+      "name": "Northern lights chase",
+      "icon": "🌌",
+      "blurb": "Aurora borealis.",
+      "at": [
+        69.6,
+        19.2
+      ]
+    },
+    "DOG": {
+      "name": "Dog sledding",
+      "icon": "🐕",
+      "blurb": "Husky sledding.",
+      "at": [
+        69.7,
+        19
+      ]
+    },
+    "WHA": {
+      "name": "Whale watching in Skjervøy",
+      "icon": "🐋",
+      "blurb": "Orcas and humpbacks.",
+      "at": [
+        70.03,
+        20.97
+      ]
+    },
+    "SEN": {
+      "name": "Senja",
+      "icon": "🏔️",
+      "blurb": "A wild island.",
+      "at": [
+        69.3,
+        17.4
+      ]
+    },
+    "NOR": {
+      "name": "North Cape",
+      "icon": "🌐",
+      "blurb": "Europe's northern tip.",
+      "at": [
+        71.17,
+        25.783
+      ]
+    },
+    "SVA": {
+      "name": "Svalbard polar bears",
+      "icon": "🐻‍❄️",
+      "blurb": "Polar bears.",
+      "at": [
+        78.2232,
+        15.6267
+      ]
+    },
+    "ICE": {
+      "name": "Kirkenes Snow Hotel",
+      "icon": "🧊",
+      "blurb": "An ice hotel.",
+      "at": [
+        69.727,
+        30.045
+      ]
+    },
+    "KRA": {
+      "name": "King crab safari",
+      "icon": "🦀",
+      "blurb": "Giant crabs.",
+      "at": [
+        69.73,
+        30.05
+      ]
+    },
+    "SAM": {
+      "name": "Sámi reindeer camp",
+      "icon": "🦌",
+      "blurb": "Reindeer herders.",
+      "at": [
+        69.4,
+        23.2
+      ]
+    },
+    "MID": {
+      "name": "Midnight sun",
+      "icon": "☀️",
+      "blurb": "Sun at midnight.",
+      "at": [
+        68.23,
+        14.56
+      ]
+    },
+    "$FLB": {
+      "name": "Flåm Railway",
+      "icon": "🚂",
+      "blurb": "A steep railway."
+    },
+    "$HUR": {
+      "name": "Hurtigruten",
+      "icon": "🛳️",
+      "blurb": "Coastal ships."
+    },
+    "$BER": {
+      "name": "Bergen Railway",
+      "icon": "🚆",
+      "blurb": "Mountain railway."
+    },
+    "$FER": {
+      "name": "Fjord ferry",
+      "icon": "⛴️",
+      "blurb": "Fjord ferries."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

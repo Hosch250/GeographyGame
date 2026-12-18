@@ -6,27 +6,27 @@ export const meta = {
   className: 'SrilankaDeck',
   title: 'Sri Lanka',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   colombo: [
     ['CMB', 'Bandaranaike Airport', 0.5, 2],
-    ['GAL', 'Galle Face Green', 0.5, 2, 'pm'],
+    ['GAL', 'Galle Face Green', 0.5, 1, 'pm'],
     ['PET', 'Pettah market', 0.5, 2],
     ['RED', 'Red Mosque', 0.5, 2],
     ['GAN', 'Gangaramaya Temple', 0.5, 2],
     ['NAT', 'National Museum', 0.5, 2],
     ['INF', 'Independence Square', 0.5, 2],
-    ['MIN', 'Ministry of Crab', 0.5, 2, 'pm'],
+    ['MIN', 'Ministry of Crab', 0.5, 1, 'pm'],
     ['KOT', 'Kottu roti', 0.5, 2],
     ['NEG', 'Negombo', 1, 2],
     ['HOP', 'Hoppers breakfast', 0.5, 2],
   ],
   culturalTriangle: [
     ['SIG', 'Sigiriya', 1, 2],
-    ['PID', 'Pidurangala at sunrise', 0.5, 2, 'am'],
+    ['PID', 'Pidurangala at sunrise', 0.5, 1, 'am'],
     ['DAM', 'Dambulla cave temple', 1, 2],
     ['POL', 'Polonnaruwa', 1, 2],
     ['ANU', 'Anuradhapura', 1, 2],
@@ -39,13 +39,13 @@ export const areas = {
     ['KAN', 'Kandy', 1, 2],
     ['TOO', 'Temple of the Tooth', 0.5, 2],
     ['PER', 'Esala Perahera', 1, 2],
-    ['KDA', 'Kandyan dance', 0.5, 2, 'pm'],
+    ['KDA', 'Kandyan dance', 0.5, 1, 'pm'],
     ['PEA', 'Peradeniya Gardens', 0.5, 2],
     ['PIN', 'Pinnawala', 1, 2],
     ['NUW', 'Nuwara Eliya', 1, 2],
     ['TEA', 'Tea factory', 0.5, 2],
     ['HOR', 'Horton Plains', 1, 2],
-    ['WOR', 'World\'s End', 0.5, 2, 'am'],
+    ['WOR', 'World\'s End', 0.5, 1, 'am'],
     ['ELL', 'Ella', 1, 2],
     ['NIN', 'Nine Arches Bridge', 0.5, 2],
     ['LIT', 'Little Adam\'s Peak', 0.5, 2],
@@ -60,7 +60,7 @@ export const areas = {
     ['JUN', 'Jungle Beach', 0.5, 2],
     ['STI', 'Stilt fishermen', 0.5, 2],
     ['MIR', 'Mirissa', 1, 2],
-    ['WHA', 'Blue whale watching', 0.5, 2, 'am'],
+    ['WHA', 'Blue whale watching', 0.5, 1, 'am'],
     ['WEL', 'Weligama surf', 1, 2],
     ['TAN', 'Tangalle', 1, 2],
     ['HIK', 'Hikkaduwa turtles', 1, 2],
@@ -119,4 +119,27 @@ export const links = [
   ['$SEA', 'NUW'], ['$SEA', 'TRI'], ['$SEA', 'KAL'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['KAN', 'NUW'], ['ELL', 'KAN'], ['HAP', 'KAN'], ['KAN', 'PIN'], ['ELL', 'NUW'], ['KAN', 'TOO'], ['ELL', 'HAP'], ['GLL', 'YAL'],
+  ['KAN', 'PER'], ['KDA', 'NUW'], ['KAN', 'PEA'], ['PIN', 'TEA'], ['NUW', 'WOR'], ['HOR', 'NIN'], ['ELL', 'LIT'], ['ADA', 'RAV'],
+  ['HAP', 'KNU'], ['ELL', 'YAL'], ['GLL', 'MIR'], ['KAN', 'KDA'], ['TOO', 'WOR'], ['PER', 'PIN'], ['PEA', 'TEA'], ['NUW', 'RAV'],
+  ['HOR', 'LIT'], ['ADA', 'NIN'], ['HAP', 'UDA'], ['GLL', 'TAN'], ['BEN', 'YAL'], ['KAN', 'KNU'], ['CMB', 'PIN'], ['PER', 'TOO'],
+  ['KDA', 'PEA'], ['NUW', 'TEA'], ['HOR', 'WOR'], ['ELL', 'NIN'], ['LIT', 'RAV'], ['ADA', 'HAP'], ['GLL', 'UNA'], ['JUN', 'STI'],
+  ['MIR', 'WHA'], ['WEL', 'YAL'], ['TAN', 'UDA'], ['HIK', 'SIN'], ['BEN', 'BRI'], ['KDA', 'KNU'], ['GLL', 'KAT'], ['CMB', 'PET'],
+  ['KAN', 'TEA'], ['PER', 'WOR'], ['PEA', 'TOO'], ['PIN', 'RAV'], ['HOR', 'NUW'], ['ELL', 'KNU'], ['LIT', 'NIN'], ['UNA', 'WHA'],
+  ['JUN', 'MIR'], ['STI', 'WEL'], ['TAN', 'YAL'], ['HIK', 'UDA'], ['BEN', 'SIN'], ['BRI', 'KAT'], ['ADA', 'KAN'], ['HAP', 'TOO'],
+  ['ARU', 'TRI'], ['PER', 'TEA'], ['KDA', 'PIN'], ['PEA', 'WOR'], ['HOR', 'RAV'], ['NIN', 'NUW'], ['ADA', 'ELL'], ['HAP', 'LIT'],
+  ['GLL', 'JUN'], ['UNA', 'WEL'], ['STI', 'WHA'], ['MIR', 'TAN'], ['HIK', 'YAL'], ['BEN', 'UDA'], ['BRI', 'SIN'], ['CMB', 'GAL'],
+  ['NEG', 'PET'], ['HOR', 'KNU'], ['JUN', 'KAT'], ['JAF', 'TRI'], ['KAN', 'WOR'], ['PER', 'RAV'], ['KDA', 'TOO'], ['PEA', 'PIN'],
+  ['ELL', 'TEA'], ['LIT', 'NUW'], ['ADA', 'KNU'], ['HAP', 'NIN'], ['GLL', 'STI'], ['UNA', 'YAL'], ['MIR', 'WEL'], ['TAN', 'WHA'],
+  ['HIK', 'KAT'], ['BEN', 'PET'], ['BRI', 'UDA'], ['ARU', 'KAL'], ['CMB', 'RED'], ['GLL', 'SIN'], ['TRI', 'WIL'], ['CMB', 'GAN'],
+  ['GAL', 'PET'], ['NAT', 'NEG'], ['INF', 'MIN'], ['HOP', 'KOT'], ['DAM', 'SIG'], ['ANU', 'JAF'], ['KAN', 'NIN'], ['KDA', 'PER'],
+  ['PEA', 'RAV'], ['PIN', 'TOO'], ['TEA', 'WOR'], ['ELL', 'HOR'], ['ADA', 'NUW'], ['KNU', 'LIT'], ['JUN', 'UNA'], ['STI', 'TAN'],
+  ['MIR', 'SIN'], ['WHA', 'YAL'], ['HIK', 'WEL'], ['BEN', 'KAT'], ['ARU', 'PAS'], ['KAL', 'TRI'], ['HAP', 'PER'], ['GLL', 'UDA'],
+  ['BRI', 'UNA'], ['CMB', 'NAT'], ['GAL', 'RED'], ['GAN', 'PET'], ['INF', 'KOT'], ['MIN', 'NEG'], ['DAM', 'POL'], ['ANU', 'SIG'],
+  ['MIH', 'TRI'], ['KAN', 'LIT'], ['KDA', 'TEA'], ['PIN', 'WOR'], ['NUW', 'TOO'], ['HOR', 'PEA'], ['ELL', 'RAV'], ['KNU', 'NIN'],
+  ['JUN', 'WHA'], ['STI', 'UDA'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

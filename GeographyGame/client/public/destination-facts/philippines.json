@@ -1,0 +1,634 @@
+{
+  "deck": "philippines",
+  "title": "Philippines",
+  "tiles": {
+    "MNL": {
+      "name": "NAIA Airport",
+      "icon": "✈️",
+      "blurb": "Ninoy Aquino International, Manila's airport.",
+      "at": [
+        14.5086,
+        121.0198
+      ]
+    },
+    "INT": {
+      "name": "Intramuros",
+      "icon": "🏰",
+      "blurb": "The walled Spanish city of old Manila.",
+      "at": [
+        14.5896,
+        120.9747
+      ]
+    },
+    "FTS": {
+      "name": "Fort Santiago",
+      "icon": "🏰",
+      "blurb": "Where José Rizal was imprisoned.",
+      "at": [
+        14.595,
+        120.97
+      ]
+    },
+    "SAG": {
+      "name": "San Agustin Church",
+      "icon": "⛪",
+      "blurb": "The country's oldest stone church.",
+      "at": [
+        14.5888,
+        120.9752
+      ]
+    },
+    "RIZ": {
+      "name": "Rizal Park",
+      "icon": "🌳",
+      "blurb": "A park around Rizal's monument.",
+      "at": [
+        14.5831,
+        120.9794
+      ]
+    },
+    "NMP": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "National Museum.",
+      "at": [
+        14.587,
+        120.981
+      ]
+    },
+    "BIN": {
+      "name": "Binondo food walk",
+      "icon": "🥟",
+      "blurb": "The oldest Chinatown.",
+      "at": [
+        14.6,
+        120.975
+      ]
+    },
+    "BGC": {
+      "name": "BGC street art",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        14.55,
+        121.05
+      ]
+    },
+    "POB": {
+      "name": "Poblacion bars",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        14.565,
+        121.03
+      ]
+    },
+    "MOA": {
+      "name": "Manila Bay sunset",
+      "icon": "🌅",
+      "blurb": "Sunset.",
+      "at": [
+        14.535,
+        120.979
+      ]
+    },
+    "TAG": {
+      "name": "Tagaytay and Taal",
+      "icon": "🌋",
+      "blurb": "A volcano in a lake.",
+      "at": [
+        14.1,
+        120.94
+      ]
+    },
+    "COR": {
+      "name": "Corregidor",
+      "icon": "🪖",
+      "blurb": "WWII island.",
+      "at": [
+        14.386,
+        120.573
+      ]
+    },
+    "PAG": {
+      "name": "Pagsanjan Falls",
+      "icon": "💦",
+      "blurb": "Falls by canoe.",
+      "at": [
+        14.27,
+        121.47
+      ]
+    },
+    "ANI": {
+      "name": "Anilao diving",
+      "icon": "🤿",
+      "blurb": "Muck diving.",
+      "at": [
+        13.77,
+        120.89
+      ]
+    },
+    "BAN": {
+      "name": "Banaue rice terraces",
+      "icon": "🌾",
+      "blurb": "2,000-year-old terraces.",
+      "at": [
+        16.92,
+        121.06
+      ]
+    },
+    "BAT": {
+      "name": "Batad",
+      "icon": "🌾",
+      "blurb": "An amphitheater of terraces.",
+      "at": [
+        16.95,
+        121.11
+      ]
+    },
+    "SHC": {
+      "name": "Sagada hanging coffins",
+      "icon": "⚰️",
+      "blurb": "Coffins on cliffs.",
+      "at": [
+        17.083,
+        120.9
+      ]
+    },
+    "CAV": {
+      "name": "Sumaguing Cave",
+      "icon": "🕳️",
+      "blurb": "A cave.",
+      "at": [
+        17.07,
+        120.91
+      ]
+    },
+    "BAG": {
+      "name": "Baguio",
+      "icon": "🌲",
+      "blurb": "Summer capital.",
+      "at": [
+        16.4023,
+        120.596
+      ]
+    },
+    "VIG": {
+      "name": "Vigan",
+      "icon": "🏘️",
+      "blurb": "A Spanish colonial town.",
+      "at": [
+        17.5747,
+        120.3869
+      ]
+    },
+    "CAL": {
+      "name": "Calle Crisologo",
+      "icon": "🐎",
+      "blurb": "A cobbled street.",
+      "at": [
+        17.573,
+        120.388
+      ]
+    },
+    "PAU": {
+      "name": "Paoay Church",
+      "icon": "⛪",
+      "blurb": "Earthquake baroque.",
+      "at": [
+        18.062,
+        120.522
+      ]
+    },
+    "PAD": {
+      "name": "Pagudpud",
+      "icon": "🏖️",
+      "blurb": "Northern beaches.",
+      "at": [
+        18.56,
+        120.85
+      ]
+    },
+    "BTA": {
+      "name": "Batanes",
+      "icon": "🏔️",
+      "blurb": "Remote islands.",
+      "at": [
+        20.45,
+        121.97
+      ]
+    },
+    "PIN": {
+      "name": "Mount Pinatubo",
+      "icon": "🌋",
+      "blurb": "A crater lake.",
+      "at": [
+        15.14,
+        120.35
+      ]
+    },
+    "LEG": {
+      "name": "Legazpi",
+      "icon": "🏘️",
+      "blurb": "A city by the volcano.",
+      "at": [
+        13.1391,
+        123.7438
+      ]
+    },
+    "MAY": {
+      "name": "Mayon Volcano",
+      "icon": "🌋",
+      "blurb": "A perfect cone.",
+      "at": [
+        13.257,
+        123.685
+      ]
+    },
+    "DON": {
+      "name": "Donsol whale sharks",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        12.91,
+        123.59
+      ]
+    },
+    "CAR": {
+      "name": "Caramoan",
+      "icon": "🏝️",
+      "blurb": "Limestone islands.",
+      "at": [
+        13.77,
+        123.86
+      ]
+    },
+    "BAL": {
+      "name": "Baler surf",
+      "icon": "🏄",
+      "blurb": "Surfing.",
+      "at": [
+        15.76,
+        121.56
+      ]
+    },
+    "PPS": {
+      "name": "Puerto Princesa",
+      "icon": "🏙️",
+      "blurb": "Palawan's capital.",
+      "at": [
+        9.7392,
+        118.7353
+      ]
+    },
+    "UND": {
+      "name": "Underground River",
+      "icon": "🛶",
+      "blurb": "An underground river.",
+      "at": [
+        10.17,
+        118.92
+      ]
+    },
+    "ELN": {
+      "name": "El Nido",
+      "icon": "🏝️",
+      "blurb": "Limestone lagoons.",
+      "at": [
+        11.195,
+        119.4
+      ]
+    },
+    "TOU": {
+      "name": "Island-hopping Tour A",
+      "icon": "🚤",
+      "blurb": "Island hopping.",
+      "at": [
+        11.15,
+        119.37
+      ]
+    },
+    "BIG": {
+      "name": "Big Lagoon",
+      "icon": "🛶",
+      "blurb": "Kayak a lagoon.",
+      "at": [
+        11.17,
+        119.33
+      ]
+    },
+    "NAC": {
+      "name": "Nacpan Beach",
+      "icon": "🏖️",
+      "blurb": "A long beach.",
+      "at": [
+        11.32,
+        119.42
+      ]
+    },
+    "POR": {
+      "name": "Port Barton",
+      "icon": "🏝️",
+      "blurb": "A quiet village.",
+      "at": [
+        10.41,
+        119.17
+      ]
+    },
+    "COO": {
+      "name": "Coron",
+      "icon": "🏝️",
+      "blurb": "Karst islands.",
+      "at": [
+        12,
+        120.2
+      ]
+    },
+    "KAY": {
+      "name": "Kayangan Lake",
+      "icon": "🏊",
+      "blurb": "A clear lake.",
+      "at": [
+        11.96,
+        120.23
+      ]
+    },
+    "WRE": {
+      "name": "WWII wreck diving",
+      "icon": "🚢",
+      "blurb": "Japanese wrecks.",
+      "at": [
+        11.98,
+        120.05
+      ]
+    },
+    "BAA": {
+      "name": "Balabac",
+      "icon": "🏝️",
+      "blurb": "Remote islands.",
+      "at": [
+        7.97,
+        117.05
+      ]
+    },
+    "TUB": {
+      "name": "Tubbataha",
+      "icon": "🤿",
+      "blurb": "A remote reef.",
+      "at": [
+        8.95,
+        119.92
+      ]
+    },
+    "CEB": {
+      "name": "Cebu",
+      "icon": "🏙️",
+      "blurb": "The oldest city.",
+      "at": [
+        10.3157,
+        123.8854
+      ]
+    },
+    "MAG": {
+      "name": "Magellan's Cross",
+      "icon": "✝️",
+      "blurb": "Magellan's cross.",
+      "at": [
+        10.2935,
+        123.902
+      ]
+    },
+    "LEC": {
+      "name": "Lechon",
+      "icon": "🐖",
+      "blurb": "Roast pig.",
+      "at": [
+        10.31,
+        123.89
+      ]
+    },
+    "OSL": {
+      "name": "Oslob",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        9.46,
+        123.38
+      ]
+    },
+    "KAW": {
+      "name": "Kawasan Falls canyoneering",
+      "icon": "💦",
+      "blurb": "Jump into falls.",
+      "at": [
+        9.8,
+        123.37
+      ]
+    },
+    "MSR": {
+      "name": "Moalboal sardine run",
+      "icon": "🐟",
+      "blurb": "Sardine ball.",
+      "at": [
+        9.95,
+        123.37
+      ]
+    },
+    "MAL": {
+      "name": "Malapascua thresher sharks",
+      "icon": "🦈",
+      "blurb": "Thresher sharks.",
+      "at": [
+        11.33,
+        124.11
+      ]
+    },
+    "BOR": {
+      "name": "Boracay White Beach",
+      "icon": "🏖️",
+      "blurb": "Powdery sand.",
+      "at": [
+        11.9674,
+        121.9248
+      ]
+    },
+    "BSU": {
+      "name": "Boracay sunset sail",
+      "icon": "⛵",
+      "blurb": "Sunset sail.",
+      "at": [
+        11.96,
+        121.92
+      ]
+    },
+    "BOH": {
+      "name": "Bohol",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        9.85,
+        124.14
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate Hills",
+      "icon": "🍫",
+      "blurb": "Cone-shaped hills.",
+      "at": [
+        9.8297,
+        124.1397
+      ]
+    },
+    "TAR": {
+      "name": "Tarsier sanctuary",
+      "icon": "🐒",
+      "blurb": "Tiny primates.",
+      "at": [
+        9.69,
+        124
+      ]
+    },
+    "LOB": {
+      "name": "Loboc river lunch",
+      "icon": "🛶",
+      "blurb": "River cruise.",
+      "at": [
+        9.64,
+        124.03
+      ]
+    },
+    "PAN": {
+      "name": "Panglao",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        9.55,
+        123.77
+      ]
+    },
+    "SIQ": {
+      "name": "Siquijor",
+      "icon": "🔮",
+      "blurb": "A mystic island.",
+      "at": [
+        9.2,
+        123.55
+      ]
+    },
+    "APO": {
+      "name": "Apo Island",
+      "icon": "🐢",
+      "blurb": "Turtles.",
+      "at": [
+        9.07,
+        123.27
+      ]
+    },
+    "DUM": {
+      "name": "Dumaguete",
+      "icon": "🏘️",
+      "blurb": "A university town.",
+      "at": [
+        9.3068,
+        123.3054
+      ]
+    },
+    "ILO": {
+      "name": "Iloilo",
+      "icon": "⛪",
+      "blurb": "Churches.",
+      "at": [
+        10.7202,
+        122.5621
+      ]
+    },
+    "SIN": {
+      "name": "Sinulog festival",
+      "icon": "🥁",
+      "blurb": "Street dancing.",
+      "at": [
+        10.295,
+        123.901
+      ]
+    },
+    "ATI": {
+      "name": "Ati-Atihan",
+      "icon": "🎭",
+      "blurb": "Face-painted festival.",
+      "at": [
+        11.7,
+        122.37
+      ]
+    },
+    "SIA": {
+      "name": "Siargao",
+      "icon": "🏄",
+      "blurb": "Surf island.",
+      "at": [
+        9.85,
+        126.05
+      ]
+    },
+    "CLO": {
+      "name": "Cloud 9 surf",
+      "icon": "🌊",
+      "blurb": "A famous wave.",
+      "at": [
+        9.81,
+        126.16
+      ]
+    },
+    "SUG": {
+      "name": "Sugba Lagoon",
+      "icon": "🏞️",
+      "blurb": "A lagoon.",
+      "at": [
+        9.95,
+        125.95
+      ]
+    },
+    "CAM": {
+      "name": "Camiguin",
+      "icon": "🌋",
+      "blurb": "A volcanic island.",
+      "at": [
+        9.17,
+        124.73
+      ]
+    },
+    "DAV": {
+      "name": "Davao",
+      "icon": "🦅",
+      "blurb": "Philippine eagles.",
+      "at": [
+        7.1907,
+        125.4553
+      ]
+    },
+    "$BAN": {
+      "name": "Bangka boat",
+      "icon": "🚤",
+      "blurb": "Outrigger boats."
+    },
+    "$TRI": {
+      "name": "Tricycle",
+      "icon": "🛺",
+      "blurb": "Tricycles."
+    },
+    "$FER": {
+      "name": "2GO ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    },
+    "$JEE": {
+      "name": "Jeepney",
+      "icon": "🚙",
+      "blurb": "Jeepneys."
+    }
+  }
+}

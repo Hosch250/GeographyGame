@@ -1,0 +1,607 @@
+{
+  "deck": "taiwan",
+  "title": "Taiwan",
+  "tiles": {
+    "TPE": {
+      "name": "Taoyuan Airport",
+      "icon": "✈️",
+      "blurb": "Taiwan's main airport, west of Taipei.",
+      "at": [
+        25.0797,
+        121.2342
+      ]
+    },
+    "TAI": {
+      "name": "Taipei 101",
+      "icon": "🏙️",
+      "blurb": "A bamboo-shaped skyscraper.",
+      "at": [
+        25.0339,
+        121.5645
+      ]
+    },
+    "ELE": {
+      "name": "Elephant Mountain",
+      "icon": "🌇",
+      "blurb": "Sunset over Taipei 101.",
+      "at": [
+        25.027,
+        121.576
+      ]
+    },
+    "NPM": {
+      "name": "National Palace Museum",
+      "icon": "🏺",
+      "blurb": "Imperial treasures.",
+      "at": [
+        25.1024,
+        121.5485
+      ]
+    },
+    "CKS": {
+      "name": "Chiang Kai-shek Memorial Hall",
+      "icon": "🏛️",
+      "blurb": "A white memorial.",
+      "at": [
+        25.0346,
+        121.5218
+      ]
+    },
+    "LON": {
+      "name": "Longshan Temple",
+      "icon": "🏮",
+      "blurb": "A temple.",
+      "at": [
+        25.0372,
+        121.4999
+      ]
+    },
+    "DIH": {
+      "name": "Dihua Street",
+      "icon": "🏘️",
+      "blurb": "Old shophouses.",
+      "at": [
+        25.056,
+        121.51
+      ]
+    },
+    "XIM": {
+      "name": "Ximending",
+      "icon": "🛍️",
+      "blurb": "Youth district.",
+      "at": [
+        25.042,
+        121.508
+      ]
+    },
+    "SHI": {
+      "name": "Shilin Night Market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.088,
+        121.524
+      ]
+    },
+    "RAO": {
+      "name": "Raohe Night Market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.051,
+        121.577
+      ]
+    },
+    "DIN": {
+      "name": "Din Tai Fung",
+      "icon": "🥟",
+      "blurb": "Soup dumplings.",
+      "at": [
+        25.033,
+        121.53
+      ]
+    },
+    "BEI": {
+      "name": "Beitou hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        25.137,
+        121.507
+      ]
+    },
+    "MAO": {
+      "name": "Maokong Gondola tea",
+      "icon": "🚡",
+      "blurb": "Gondola and tea.",
+      "at": [
+        24.969,
+        121.588
+      ]
+    },
+    "HUA": {
+      "name": "Huashan 1914",
+      "icon": "🎨",
+      "blurb": "Creative park.",
+      "at": [
+        25.044,
+        121.529
+      ]
+    },
+    "YAN": {
+      "name": "Yangmingshan",
+      "icon": "🌋",
+      "blurb": "Volcanic park.",
+      "at": [
+        25.16,
+        121.55
+      ]
+    },
+    "BOB": {
+      "name": "Bubble tea",
+      "icon": "🧋",
+      "blurb": "Bubble tea.",
+      "at": [
+        25.04,
+        121.54
+      ]
+    },
+    "TAM": {
+      "name": "Tamsui",
+      "icon": "🌅",
+      "blurb": "River sunset.",
+      "at": [
+        25.169,
+        121.44
+      ]
+    },
+    "JIU": {
+      "name": "Jiufen",
+      "icon": "🏮",
+      "blurb": "Lantern hill town.",
+      "at": [
+        25.109,
+        121.844
+      ]
+    },
+    "SHF": {
+      "name": "Shifen sky lanterns",
+      "icon": "🏮",
+      "blurb": "Sky lanterns.",
+      "at": [
+        25.043,
+        121.776
+      ]
+    },
+    "SHW": {
+      "name": "Shifen Waterfall",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        25.048,
+        121.787
+      ]
+    },
+    "HOU": {
+      "name": "Houtong Cat Village",
+      "icon": "🐈",
+      "blurb": "Cat village.",
+      "at": [
+        25.087,
+        121.827
+      ]
+    },
+    "YEH": {
+      "name": "Yehliu Geopark",
+      "icon": "🪨",
+      "blurb": "Rock formations.",
+      "at": [
+        25.206,
+        121.69
+      ]
+    },
+    "KEE": {
+      "name": "Keelung night market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        25.128,
+        121.744
+      ]
+    },
+    "WUL": {
+      "name": "Wulai",
+      "icon": "♨️",
+      "blurb": "Springs village.",
+      "at": [
+        24.865,
+        121.55
+      ]
+    },
+    "PIN": {
+      "name": "Pingxi Lantern Festival",
+      "icon": "🏮",
+      "blurb": "Lantern festival.",
+      "at": [
+        25.026,
+        121.739
+      ]
+    },
+    "YIL": {
+      "name": "Yilan",
+      "icon": "🌾",
+      "blurb": "Plains county.",
+      "at": [
+        24.757,
+        121.753
+      ]
+    },
+    "TAO": {
+      "name": "Toucheng and Turtle Island",
+      "icon": "🐢",
+      "blurb": "Turtle Island.",
+      "at": [
+        24.84,
+        121.82
+      ]
+    },
+    "HSI": {
+      "name": "Hsinchu",
+      "icon": "🌬️",
+      "blurb": "Windy city.",
+      "at": [
+        24.8138,
+        120.9675
+      ]
+    },
+    "TXG": {
+      "name": "Taichung",
+      "icon": "🏙️",
+      "blurb": "Central city.",
+      "at": [
+        24.1477,
+        120.6736
+      ]
+    },
+    "RAI": {
+      "name": "Rainbow Village",
+      "icon": "🌈",
+      "blurb": "Painted village.",
+      "at": [
+        24.134,
+        120.61
+      ]
+    },
+    "GAO": {
+      "name": "Gaomei Wetlands",
+      "icon": "🌅",
+      "blurb": "Wetlands.",
+      "at": [
+        24.312,
+        120.549
+      ]
+    },
+    "FEN": {
+      "name": "Fengjia Night Market",
+      "icon": "🍢",
+      "blurb": "Night market.",
+      "at": [
+        24.179,
+        120.646
+      ]
+    },
+    "SUN": {
+      "name": "Sun Moon Lake",
+      "icon": "🏞️",
+      "blurb": "Mountain lake.",
+      "at": [
+        23.865,
+        120.915
+      ]
+    },
+    "CIE": {
+      "name": "Ci'en Pagoda",
+      "icon": "🏯",
+      "blurb": "A pagoda.",
+      "at": [
+        23.853,
+        120.93
+      ]
+    },
+    "ALI": {
+      "name": "Alishan",
+      "icon": "🌲",
+      "blurb": "Mountain forest.",
+      "at": [
+        23.51,
+        120.805
+      ]
+    },
+    "ALS": {
+      "name": "Alishan sunrise",
+      "icon": "🌅",
+      "blurb": "Sunrise over clouds.",
+      "at": [
+        23.5,
+        120.82
+      ]
+    },
+    "TEA": {
+      "name": "High mountain tea farm",
+      "icon": "🍵",
+      "blurb": "Tea farm.",
+      "at": [
+        23.53,
+        120.75
+      ]
+    },
+    "HEH": {
+      "name": "Hehuanshan",
+      "icon": "🏔️",
+      "blurb": "Mountain pass.",
+      "at": [
+        24.142,
+        121.272
+      ]
+    },
+    "CNG": {
+      "name": "Cingjing Farm",
+      "icon": "🐑",
+      "blurb": "Sheep farm.",
+      "at": [
+        24.056,
+        121.163
+      ]
+    },
+    "YUS": {
+      "name": "Yushan",
+      "icon": "🏔️",
+      "blurb": "Highest peak.",
+      "at": [
+        23.47,
+        120.957
+      ]
+    },
+    "LUK": {
+      "name": "Lukang",
+      "icon": "🏮",
+      "blurb": "Old town.",
+      "at": [
+        24.056,
+        120.435
+      ]
+    },
+    "TNN": {
+      "name": "Tainan",
+      "icon": "🏯",
+      "blurb": "Old capital.",
+      "at": [
+        22.9999,
+        120.227
+      ]
+    },
+    "ANP": {
+      "name": "Anping Fort",
+      "icon": "🏰",
+      "blurb": "Dutch fort.",
+      "at": [
+        23.0016,
+        120.1606
+      ]
+    },
+    "CHI": {
+      "name": "Chihkan Tower",
+      "icon": "🏯",
+      "blurb": "Tower.",
+      "at": [
+        22.9975,
+        120.2025
+      ]
+    },
+    "TSC": {
+      "name": "Tainan snack crawl",
+      "icon": "🍜",
+      "blurb": "Snacks.",
+      "at": [
+        22.993,
+        120.2
+      ]
+    },
+    "KHH": {
+      "name": "Kaohsiung",
+      "icon": "🏙️",
+      "blurb": "Harbor city.",
+      "at": [
+        22.6273,
+        120.3014
+      ]
+    },
+    "PIE": {
+      "name": "Pier-2 Art Center",
+      "icon": "🎨",
+      "blurb": "Art center.",
+      "at": [
+        22.62,
+        120.282
+      ]
+    },
+    "LOT": {
+      "name": "Lotus Pond",
+      "icon": "🐉",
+      "blurb": "Dragon pagodas.",
+      "at": [
+        22.68,
+        120.295
+      ]
+    },
+    "FGS": {
+      "name": "Fo Guang Shan",
+      "icon": "🪷",
+      "blurb": "Buddha monastery.",
+      "at": [
+        22.755,
+        120.443
+      ]
+    },
+    "KEN": {
+      "name": "Kenting",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        21.945,
+        120.798
+      ]
+    },
+    "ELU": {
+      "name": "Eluanbi Lighthouse",
+      "icon": "🗼",
+      "blurb": "Lighthouse.",
+      "at": [
+        21.902,
+        120.853
+      ]
+    },
+    "LIU": {
+      "name": "Xiaoliuqiu turtles",
+      "icon": "🐢",
+      "blurb": "Turtles.",
+      "at": [
+        22.34,
+        120.37
+      ]
+    },
+    "HUN": {
+      "name": "Hualien",
+      "icon": "🌊",
+      "blurb": "East coast city.",
+      "at": [
+        23.991,
+        121.611
+      ]
+    },
+    "TAR": {
+      "name": "Taroko Gorge",
+      "icon": "🏞️",
+      "blurb": "Marble gorge.",
+      "at": [
+        24.158,
+        121.621
+      ]
+    },
+    "QIN": {
+      "name": "Qingshui Cliffs",
+      "icon": "🌊",
+      "blurb": "Sea cliffs.",
+      "at": [
+        24.215,
+        121.69
+      ]
+    },
+    "QIX": {
+      "name": "Qixingtan",
+      "icon": "🏖️",
+      "blurb": "Pebble beach.",
+      "at": [
+        24.03,
+        121.63
+      ]
+    },
+    "TTT": {
+      "name": "Taitung",
+      "icon": "🌊",
+      "blurb": "East coast town.",
+      "at": [
+        22.7583,
+        121.1444
+      ]
+    },
+    "BAL": {
+      "name": "Hot air balloon festival",
+      "icon": "🎈",
+      "blurb": "Balloon festival.",
+      "at": [
+        22.89,
+        121.1
+      ]
+    },
+    "CHS": {
+      "name": "Chishang rice paddies",
+      "icon": "🌾",
+      "blurb": "Rice paddies.",
+      "at": [
+        23.1,
+        121.21
+      ]
+    },
+    "SAN": {
+      "name": "Sanxiantai",
+      "icon": "🌉",
+      "blurb": "Dragon bridge.",
+      "at": [
+        23.124,
+        121.413
+      ]
+    },
+    "GRE": {
+      "name": "Green Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        22.66,
+        121.49
+      ]
+    },
+    "ORC": {
+      "name": "Orchid Island",
+      "icon": "🏝️",
+      "blurb": "Tao island.",
+      "at": [
+        22.05,
+        121.55
+      ]
+    },
+    "PEN": {
+      "name": "Penghu",
+      "icon": "🏝️",
+      "blurb": "Archipelago.",
+      "at": [
+        23.57,
+        119.58
+      ]
+    },
+    "KIN": {
+      "name": "Kinmen",
+      "icon": "🏝️",
+      "blurb": "Frontline island.",
+      "at": [
+        24.44,
+        118.32
+      ]
+    },
+    "$HSR": {
+      "name": "High-speed rail",
+      "icon": "🚄",
+      "blurb": "High-speed rail."
+    },
+    "$TRA": {
+      "name": "TRA train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$MRT": {
+      "name": "MRT",
+      "icon": "🚇",
+      "blurb": "MRT."
+    },
+    "$YOU": {
+      "name": "YouBike",
+      "icon": "🚲",
+      "blurb": "Bike."
+    },
+    "$FER": {
+      "name": "Island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    }
+  }
+}

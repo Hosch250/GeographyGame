@@ -6,8 +6,8 @@ export const meta = {
   className: 'NamibiaDeck',
   title: 'Namibia',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -17,7 +17,7 @@ export const areas = {
     ['IND', 'Independence Memorial Museum', 0.5, 2],
     ['TIN', 'Tintenpalast', 0.5, 2],
     ['KAT', 'Katutura township', 0.5, 2],
-    ['JOE', 'Joe\'s Beerhouse', 0.5, 2, 'pm'],
+    ['JOE', 'Joe\'s Beerhouse', 0.5, 1, 'pm'],
     ['KAP', 'Kapana street grill', 0.5, 2],
     ['CRA', 'Namibia Craft Centre', 0.5, 2],
     ['DAA', 'Daan Viljoen', 1, 2],
@@ -25,16 +25,16 @@ export const areas = {
   ],
   namibAndTheSouth: [
     ['SOS', 'Sossusvlei', 1, 2],
-    ['DUN', 'Dune 45 at sunrise', 0.5, 2, 'am'],
+    ['DUN', 'Dune 45 at sunrise', 0.5, 1, 'am'],
     ['BIG', 'Big Daddy dune', 1, 2],
     ['DEA', 'Deadvlei', 0.5, 2],
     ['SES', 'Sesriem Canyon', 0.5, 2],
-    ['BAL', 'Balloon over the Namib', 0.5, 2, 'am'],
-    ['NAM', 'NamibRand stargazing', 0.5, 2, 'pm'],
+    ['BAL', 'Balloon over the Namib', 0.5, 1, 'am'],
+    ['NAM', 'NamibRand stargazing', 0.5, 1, 'pm'],
     ['SOL', 'Solitaire apple pie', 0.5, 2],
     ['KOL', 'Kolmanskop ghost town', 1, 2],
     ['LUD', 'Lüderitz', 1, 2],
-    ['HOR', 'Wild horses of Garub', 0.5, 2],
+    ['HOR', 'Wild horses of Garub', 0.5, 1],
     ['FIS', 'Fish River Canyon', 1, 2],
     ['AIA', 'Ai-Ais hot springs', 1, 2],
     ['QUI', 'Quiver tree forest', 1, 2],
@@ -71,7 +71,7 @@ export const areas = {
   ],
   etoshaAndTheNorth: [
     ['ETO', 'Etosha', 1, 2],
-    ['OKK', 'Okaukuejo waterhole', 0.5, 2, 'pm'],
+    ['OKK', 'Okaukuejo waterhole', 0.5, 1, 'pm'],
     ['HAL', 'Halali', 1, 2],
     ['NAU', 'Namutoni fort', 0.5, 2],
     ['PAN', 'Etosha Pan', 1, 2],
@@ -85,7 +85,7 @@ export const areas = {
   transport: [
     ['$ROO', 'Rooftop-tent 4x4', 1, 2],
     ['$FLY', 'Fly-in safari', 0.5, 2],
-    ['$DES', 'Desert Express train', 1, 2],
+    ['$DES', 'Desert Express train', 1, 1],
     ['$INT', 'Intercape coach', 1, 2],
   ],
 };
@@ -114,4 +114,34 @@ export const links = [
   ['$INT', 'OTJ'], ['$INT', 'ZAM'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['SOL', 'SOS'], ['FIS', 'KAL'], ['LUD', 'SOS'], ['KAL', 'SOL'], ['DUN', 'SOS'], ['BIG', 'DEA'], ['SES', 'SOL'], ['BAL', 'NAM'],
+  ['KOL', 'LUD'], ['HOR', 'QUI'], ['AIA', 'FIS'], ['DUW', 'KAL'], ['DUN', 'SES'], ['BIG', 'SOS'], ['DEA', 'NAM'], ['BAL', 'SOL'],
+  ['KOL', 'QUI'], ['HOR', 'LUD'], ['AIA', 'KAL'], ['DUW', 'FIS'], ['SWA', 'WAL'], ['DUN', 'NAM'], ['BIG', 'SES'], ['DEA', 'SOS'],
+  ['BAL', 'KOL'], ['LUD', 'SOL'], ['HOR', 'KAL'], ['FIS', 'QUI'], ['AIA', 'DUW'], ['CRO', 'SWA'], ['KAL', 'WDH'], ['SKE', 'SWA'],
+  ['BRA', 'OPU'], ['DUN', 'SOL'], ['BIG', 'NAM'], ['DEA', 'SES'], ['BAL', 'SOS'], ['LUD', 'QUI'], ['HOR', 'KOL'], ['SPI', 'TWY'],
+  ['HAR', 'OPU'], ['DUN', 'FIS'], ['BIG', 'DUW'], ['SOL', 'WAL'], ['AIA', 'SOS'], ['SWA', 'WEL'], ['ETO', 'ZAM'], ['DAA', 'WDH'],
+  ['DEA', 'KOL'], ['BAL', 'SES'], ['NAM', 'QUI'], ['FIS', 'LUD'], ['AIA', 'HOR'], ['SAN', 'SWA'], ['QUA', 'WAL'], ['LIV', 'PEL'],
+  ['KAY', 'SAW'], ['MOO', 'SKE'], ['BRA', 'SPI'], ['ORG', 'TWY'], ['PET', 'RHI'], ['ELE', 'HIM'], ['DLM', 'EPU'], ['OKK', 'OTJ'],
+  ['CHE', 'ZAM'], ['OKA', 'WDH'], ['DUN', 'KAL'], ['DEA', 'DUW'], ['CRO', 'SAN'], ['BRA', 'HAR'], ['ELE', 'OPU'], ['BIG', 'SOL'],
+  ['SES', 'SOS'], ['BAL', 'LUD'], ['KOL', 'NAM'], ['FIS', 'HOR'], ['AIA', 'QUI'], ['QUA', 'SWA'], ['LIV', 'WAL'], ['KAY', 'PEL'],
+  ['SAW', 'WEL'], ['CRO', 'MOO'], ['ORG', 'SPI'], ['PET', 'TWY'], ['DLM', 'RHI'], ['HIM', 'OPU'], ['EPU', 'HAR'], ['ETO', 'OKK'],
+  ['HAL', 'NAU'], ['PAN', 'WAT'], ['CHE', 'OTJ'], ['HOB', 'ZAM'], ['CHR', 'WDH'], ['DUN', 'DUW'], ['BIG', 'KAL'], ['SAN', 'SKE'],
+  ['BWA', 'ETO'], ['IND', 'WDH'], ['KAT', 'TIN'], ['JOE', 'KAP'], ['CRA', 'DAA'], ['DEA', 'SOL'], ['BAL', 'HOR'], ['NAM', 'SOS'],
+  ['KOL', 'SES'], ['AIA', 'LUD'], ['KAL', 'QUI'], ['QUA', 'SAW'], ['LIV', 'SWA'], ['WAL', 'WEL'], ['KAY', 'MOO'], ['PEL', 'SKE'],
+  ['BRA', 'TWY'], ['ORG', 'PET'], ['ELE', 'SPI'], ['DLM', 'HIM'], ['EPU', 'RHI'], ['OKK', 'PAN'], ['HAL', 'WAT'], ['NAU', 'OTJ'],
+  ['CHE', 'HOB'], ['BWA', 'ZAM'], ['CHR', 'OKA'], ['BIG', 'FIS'], ['BAL', 'DUW'], ['CRO', 'QUA'], ['ELE', 'HAR'], ['DLM', 'OPU'],
+  ['IND', 'TIN'], ['KAT', 'WDH'], ['JOE', 'OKA'], ['CRA', 'KAP'], ['DAA', 'SOL'], ['DUN', 'KOL'], ['DEA', 'LUD'], ['NAM', 'SES'],
+  ['HOR', 'SOS'], ['DUW', 'QUI'], ['SAN', 'WAL'], ['LIV', 'SAW'], ['KAY', 'SWA'], ['PEL', 'WEL'], ['CRO', 'SKE'], ['BRA', 'ORG'],
+  ['PET', 'SPI'], ['RHI', 'TWY'], ['EPU', 'HIM'], ['ETO', 'HAL'], ['OKK', 'WAT'], ['NAU', 'PAN'], ['OTJ', 'ZAM'], ['BWA', 'CHE'],
+  ['DEA', 'FIS'], ['BAL', 'KAL'], ['AIA', 'DUN'], ['LIV', 'MOO'], ['DLM', 'HAR'], ['EPU', 'OPU'], ['ETO', 'HOB'], ['CHR', 'IND'],
+  ['TIN', 'WDH'], ['KAT', 'OKA'], ['CRA', 'JOE'], ['DAA', 'KAP'], ['BIG', 'KOL'], ['NAM', 'SOL'], ['LUD', 'SES'], ['FIS', 'SOS'],
+  ['DUW', 'HOR'], ['SAN', 'SAW'], ['QUA', 'WEL'], ['KAY', 'WAL'], ['PEL', 'SWA'], ['BRA', 'PET'], ['ORG', 'RHI'], ['ELE', 'TWY'],
+  ['HIM', 'SPI'], ['OKK', 'ZAM'], ['HAL', 'PAN'], ['NAU', 'WAT'], ['HOB', 'OTJ'], ['$ROO', 'OPU'], ['DUN', 'QUI'], ['DEA', 'KAL'],
+  ['AIA', 'BIG'], ['QUA', 'SKE'], ['MOO', 'SWA'], ['CRO', 'LIV'], ['HAR', 'SPI'], ['CHE', 'ETO'], ['BWA', 'OKK'], ['CHR', 'TIN'],
+  ['IND', 'KAT'], ['JOE', 'WDH'], ['KAP', 'OKA'], ['BAL', 'FIS'], ['KOL', 'SOS'], ['LUD', 'NAM'], ['HOR', 'SES'], ['AIA', 'SOL'],
+  ['SAN', 'WEL'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

@@ -6,8 +6,8 @@ export const meta = {
   className: 'CostaricaDeck',
   title: 'Costa Rica',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -61,12 +61,12 @@ export const areas = {
     ['MAN', 'Manuel Antonio', 1, 2],
     ['UVI', 'Uvita\'s whale tail', 1, 2],
     ['MAR', 'Marino Ballena whale watching', 1, 2],
-    ['DOM', 'Dominical surf', 1, 2],
+    ['DOM', 'Dominical surf', 1, 3],
     ['NAU', 'Nauyaca Waterfalls', 1, 2],
   ],
   south: [
     ['COR', 'Corcovado', 1, 2],
-    ['DRA', 'Drake Bay', 1, 2],
+    ['DRA', 'Drake Bay', 1, 3],
     ['CAN', 'Caño Island diving', 1, 2],
     ['CHI', 'Chirripó summit', 1, 2],
     ['GOF', 'Golfo Dulce', 1, 2],
@@ -76,8 +76,8 @@ export const areas = {
     ['TCN', 'Tortuguero canals', 1, 2],
     ['PVI', 'Puerto Viejo', 1, 2],
     ['CAH', 'Cahuita National Park', 1, 2],
-    ['JAG', 'Jaguar Rescue Center', 0.5, 2],
-    ['CHO', 'Chocolate tour', 0.5, 2],
+    ['JAG', 'Jaguar Rescue Center', 0.5, 3],
+    ['CHO', 'Chocolate tour', 0.5, 3],
     ['MAZ', 'Manzanillo', 1, 2],
   ],
   adventure: [
@@ -87,10 +87,10 @@ export const areas = {
     ['TUR', 'Turtle nesting night', 0.5, 2, 'pm'],
   ],
   transport: [
-    ['$SHU', 'Tourist shuttle', 0.5, 2],
-    ['$CAR', '4x4 rental', 0.5, 2],
+    ['$SHU', 'Tourist shuttle', 0.5, 3],
+    ['$CAR', '4x4 rental', 0.5, 3],
     ['$BOA', 'Boat', 0.5, 2],
-    ['$FLT', 'Small-plane flight', 0.5, 2],
+    ['$FLT', 'Small-plane flight', 0.5, 3],
   ],
 };
 
@@ -119,4 +119,19 @@ export const links = [
   ['$FLT', 'GOF'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['JAC', 'SJO'], ['MAL', 'TOR'], ['LAP', 'SJO'], ['LIR', 'TAM'], ['MAL', 'UVI'], ['ORO', 'SJO'], ['MOT', 'TOR'], ['JAC', 'MAN'],
+  ['DOM', 'UVI'], ['ARE', 'LAP'], ['SJO', 'TNA'], ['LIR', 'NOS'], ['MAL', 'MOT'], ['TOR', 'UVI'], ['JAC', 'TAR'], ['CNP', 'MAN'],
+  ['MAR', 'NAU'], ['GOL', 'SJO'], ['ARE', 'LAK'], ['LIR', 'SAM'], ['CNP', 'DOM'], ['MER', 'SJO'], ['IRA', 'POA'], ['COF', 'ORO'],
+  ['ARE', 'RIO'], ['RIN', 'TAM'], ['MAL', 'TAR'], ['MOT', 'UVI'], ['JAC', 'TOR'], ['MAN', 'MAR'], ['DOM', 'NAU'], ['CAR', 'SJO'],
+  ['LIR', 'PPA'], ['NOS', 'TAM'], ['TCN', 'TOT'], ['$SHU', 'ARE'], ['GOL', 'TNA'], ['MER', 'POA'], ['IRA', 'LAP'], ['CAR', 'COF'],
+  ['LIR', 'PAP'], ['SAM', 'TAM'], ['LBR', 'PTV'], ['MAL', 'MAN'], ['MOT', 'TAR'], ['JAC', 'UVI'], ['CNP', 'TOR'], ['DOM', 'MAR'],
+  ['GOL', 'ORO'], ['ARE', 'HOT'], ['MAL', 'NAU'], ['PVI', 'TOT'], ['SJO', 'TCN'], ['MER', 'TNA'], ['IRA', 'ORO'], ['LAP', 'POA'],
+  ['ARE', 'HBR'], ['LFF', 'ZIP'], ['LAK', 'RIO'], ['LIR', 'RIN'], ['NOS', 'SAM'], ['PPA', 'TAM'], ['PAP', 'PTV'], ['MOT', 'NAU'],
+  ['JAC', 'MAR'], ['TAR', 'TOR'], ['CNP', 'UVI'], ['DOM', 'MAN'], ['COF', 'SJO'], ['CAR', 'TNA'], ['ARE', 'CAV'], ['LBR', 'LIR'],
+  ['DRA', 'UVI'], ['CAH', 'TOT'], ['$SHU', 'MON'], ['GOL', 'MER'], ['LAP', 'ORO'], ['COF', 'POA'], ['CAR', 'IRA'], ['HOT', 'LFF'],
+  ['HBR', 'ZIP'], ['CAV', 'LAK'], ['RIN', 'SAM'], ['NOS', 'PPA'], ['PAP', 'TAM'], ['MAL', 'MAR'], ['JAC', 'MOT'], ['CNP', 'TAR'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

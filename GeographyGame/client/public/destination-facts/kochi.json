@@ -1,0 +1,463 @@
+{
+  "deck": "kochi",
+  "title": "Kochi",
+  "tiles": {
+    "NET": {
+      "name": "Chinese fishing nets at sunset",
+      "icon": "🎣",
+      "blurb": "Giant cantilevered nets brought by Chinese traders, silhouetted at dusk.",
+      "at": [
+        9.968,
+        76.242
+      ]
+    },
+    "SFC": {
+      "name": "St Francis Church",
+      "icon": "⛪",
+      "blurb": "India's oldest European church, where Vasco da Gama was first buried.",
+      "at": [
+        9.965,
+        76.243
+      ]
+    },
+    "SCB": {
+      "name": "Santa Cruz Basilica",
+      "icon": "⛪",
+      "blurb": "A white basilica with painted ceilings.",
+      "at": [
+        9.962,
+        76.243
+      ]
+    },
+    "PRB": {
+      "name": "Princess Street",
+      "icon": "🏘️",
+      "blurb": "A colonial street of cafés.",
+      "at": [
+        9.9655,
+        76.244
+      ]
+    },
+    "DUT": {
+      "name": "Dutch Cemetery",
+      "icon": "🪦",
+      "blurb": "An 18th-century cemetery.",
+      "at": [
+        9.964,
+        76.24
+      ]
+    },
+    "IND": {
+      "name": "Indo-Portuguese Museum",
+      "icon": "🏺",
+      "blurb": "Church art of the Portuguese era.",
+      "at": [
+        9.9625,
+        76.2425
+      ]
+    },
+    "BEA": {
+      "name": "Fort Kochi beach",
+      "icon": "🌊",
+      "blurb": "A seafront promenade.",
+      "at": [
+        9.966,
+        76.239
+      ]
+    },
+    "BIE": {
+      "name": "Kochi-Muziris Biennale",
+      "icon": "🖼️",
+      "blurb": "India's biggest contemporary art festival.",
+      "at": [
+        9.964,
+        76.245
+      ]
+    },
+    "CAF": {
+      "name": "Kashi Art Café",
+      "icon": "☕",
+      "blurb": "An art café.",
+      "at": [
+        9.9645,
+        76.2445
+      ]
+    },
+    "STR": {
+      "name": "Street art walk",
+      "icon": "🎨",
+      "blurb": "Murals in the old town.",
+      "at": [
+        9.9635,
+        76.245
+      ]
+    },
+    "KAT": {
+      "name": "Kathakali show",
+      "icon": "🎭",
+      "blurb": "Painted faces and dance drama.",
+      "at": [
+        9.963,
+        76.246
+      ]
+    },
+    "KAL": {
+      "name": "Kalaripayattu martial arts",
+      "icon": "⚔️",
+      "blurb": "Kerala's ancient martial art.",
+      "at": [
+        9.962,
+        76.247
+      ]
+    },
+    "COO": {
+      "name": "Kerala cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Coconut curries.",
+      "at": [
+        9.961,
+        76.245
+      ]
+    },
+    "FIS": {
+      "name": "Fish curry lunch",
+      "icon": "🐟",
+      "blurb": "Fish in coconut and tamarind.",
+      "at": [
+        9.967,
+        76.2425
+      ]
+    },
+    "PAL": {
+      "name": "Mattancherry Palace murals",
+      "icon": "🏯",
+      "blurb": "Murals of the Ramayana.",
+      "at": [
+        9.958,
+        76.259
+      ]
+    },
+    "SYN": {
+      "name": "Paradesi Synagogue",
+      "icon": "🕍",
+      "blurb": "A 1568 synagogue of blue tiles.",
+      "at": [
+        9.957,
+        76.2595
+      ]
+    },
+    "JEW": {
+      "name": "Jew Town antiques",
+      "icon": "🏺",
+      "blurb": "Antique shops.",
+      "at": [
+        9.9575,
+        76.26
+      ]
+    },
+    "SPI": {
+      "name": "Spice warehouses",
+      "icon": "🌶️",
+      "blurb": "Pepper and cardamom.",
+      "at": [
+        9.959,
+        76.258
+      ]
+    },
+    "GIN": {
+      "name": "Ginger market",
+      "icon": "🫚",
+      "blurb": "Drying ginger.",
+      "at": [
+        9.956,
+        76.26
+      ]
+    },
+    "DHO": {
+      "name": "Dhobi Khana laundry",
+      "icon": "👕",
+      "blurb": "Hand laundry.",
+      "at": [
+        9.96,
+        76.247
+      ]
+    },
+    "MAR": {
+      "name": "Marine Drive",
+      "icon": "🌅",
+      "blurb": "Ernakulam's waterfront.",
+      "at": [
+        9.98,
+        76.276
+      ]
+    },
+    "HIL": {
+      "name": "Hill Palace Museum",
+      "icon": "🏰",
+      "blurb": "A royal palace museum.",
+      "at": [
+        9.952,
+        76.364
+      ]
+    },
+    "LUL": {
+      "name": "Lulu Mall",
+      "icon": "🛍️",
+      "blurb": "A giant mall.",
+      "at": [
+        10.027,
+        76.308
+      ]
+    },
+    "BRO": {
+      "name": "Broadway market",
+      "icon": "🧺",
+      "blurb": "A busy bazaar.",
+      "at": [
+        9.981,
+        76.279
+      ]
+    },
+    "KER": {
+      "name": "Kerala Folklore Museum",
+      "icon": "🎭",
+      "blurb": "Folk art.",
+      "at": [
+        9.945,
+        76.315
+      ]
+    },
+    "ART": {
+      "name": "Durbar Hall art centre",
+      "icon": "🖼️",
+      "blurb": "An art gallery.",
+      "at": [
+        9.975,
+        76.286
+      ]
+    },
+    "TOD": {
+      "name": "Toddy shop",
+      "icon": "🥥",
+      "blurb": "Palm wine and spicy food.",
+      "at": [
+        9.92,
+        76.27
+      ]
+    },
+    "VYP": {
+      "name": "Vypeen Island",
+      "icon": "⛴️",
+      "blurb": "An island by ferry.",
+      "at": [
+        9.98,
+        76.235
+      ]
+    },
+    "CHE": {
+      "name": "Cherai Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        10.14,
+        76.18
+      ]
+    },
+    "BOL": {
+      "name": "Bolgatty Island",
+      "icon": "🏝️",
+      "blurb": "A Dutch palace island.",
+      "at": [
+        9.99,
+        76.27
+      ]
+    },
+    "MAN": {
+      "name": "Mangalavanam bird sanctuary",
+      "icon": "🐦",
+      "blurb": "A mangrove reserve.",
+      "at": [
+        9.989,
+        76.274
+      ]
+    },
+    "KUM": {
+      "name": "Kumbalangi village",
+      "icon": "🛶",
+      "blurb": "A fishing village.",
+      "at": [
+        9.9,
+        76.28
+      ]
+    },
+    "KAY": {
+      "name": "Backwater kayak at dawn",
+      "icon": "🛶",
+      "blurb": "Paddle at dawn.",
+      "at": [
+        9.89,
+        76.29
+      ]
+    },
+    "ALL": {
+      "name": "Alleppey houseboat",
+      "icon": "🛶",
+      "blurb": "Sleep on a houseboat.",
+      "at": [
+        9.4981,
+        76.3388
+      ]
+    },
+    "KBS": {
+      "name": "Kumarakom bird sanctuary",
+      "icon": "🐦",
+      "blurb": "A bird sanctuary.",
+      "at": [
+        9.63,
+        76.42
+      ]
+    },
+    "VEM": {
+      "name": "Vembanad Lake",
+      "icon": "🌊",
+      "blurb": "India's longest lake.",
+      "at": [
+        9.6,
+        76.38
+      ]
+    },
+    "MUN": {
+      "name": "Munnar tea gardens",
+      "icon": "🍵",
+      "blurb": "Tea hills.",
+      "at": [
+        10.0889,
+        77.0595
+      ]
+    },
+    "ERV": {
+      "name": "Eravikulam and the Nilgiri tahr",
+      "icon": "🐐",
+      "blurb": "Mountain goats.",
+      "at": [
+        10.19,
+        77.06
+      ]
+    },
+    "ATH": {
+      "name": "Athirappilly Falls",
+      "icon": "💦",
+      "blurb": "Kerala's largest falls.",
+      "at": [
+        10.285,
+        76.57
+      ]
+    },
+    "THR": {
+      "name": "Thrissur Pooram",
+      "icon": "🐘",
+      "blurb": "Elephant parade festival.",
+      "at": [
+        10.524,
+        76.214
+      ]
+    },
+    "GUR": {
+      "name": "Guruvayur elephants",
+      "icon": "🐘",
+      "blurb": "Temple elephants.",
+      "at": [
+        10.594,
+        76.04
+      ]
+    },
+    "THE": {
+      "name": "Thekkady and Periyar",
+      "icon": "🐅",
+      "blurb": "A tiger reserve.",
+      "at": [
+        9.6,
+        77.16
+      ]
+    },
+    "SPF": {
+      "name": "Spice plantation",
+      "icon": "🌿",
+      "blurb": "Spice gardens.",
+      "at": [
+        9.61,
+        77.17
+      ]
+    },
+    "MAA": {
+      "name": "Marari Beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach.",
+      "at": [
+        9.6,
+        76.3
+      ]
+    },
+    "VAR": {
+      "name": "Varkala cliffs",
+      "icon": "🌅",
+      "blurb": "Cliffs over a beach.",
+      "at": [
+        8.7379,
+        76.7163
+      ]
+    },
+    "KOV": {
+      "name": "Kovalam",
+      "icon": "🏖️",
+      "blurb": "A beach resort.",
+      "at": [
+        8.4,
+        76.98
+      ]
+    },
+    "AYU": {
+      "name": "Ayurvedic retreat",
+      "icon": "🌿",
+      "blurb": "Ayurvedic massage.",
+      "at": [
+        9.58,
+        76.31
+      ]
+    },
+    "COK": {
+      "name": "Kochi Airport",
+      "icon": "✈️",
+      "blurb": "Kochi's solar-powered airport.",
+      "at": [
+        10.152,
+        76.4019
+      ]
+    },
+    "$WTM": {
+      "name": "Water Metro",
+      "icon": "⛴️",
+      "blurb": "Electric ferries."
+    },
+    "$FER": {
+      "name": "Government ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    },
+    "$MET": {
+      "name": "Kochi Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$RIC": {
+      "name": "Auto-rickshaw",
+      "icon": "🛺",
+      "blurb": "Three-wheelers."
+    },
+    "$TRN": {
+      "name": "Train to Trivandrum",
+      "icon": "🚆",
+      "blurb": "Trains."
+    }
+  }
+}

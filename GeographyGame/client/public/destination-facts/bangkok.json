@@ -1,0 +1,454 @@
+{
+  "deck": "bangkok",
+  "title": "Bangkok",
+  "tiles": {
+    "GPA": {
+      "name": "Grand Palace and the Emerald Buddha",
+      "icon": "👑",
+      "blurb": "The royal palace complex since 1782, with the revered Emerald Buddha in Wat Phra Kaew.",
+      "at": [
+        13.75,
+        100.4913
+      ]
+    },
+    "WPH": {
+      "name": "Wat Pho, the Reclining Buddha",
+      "icon": "🛕",
+      "blurb": "A temple with a 46-meter gold Reclining Buddha, its feet inlaid with mother-of-pearl.",
+      "at": [
+        13.7465,
+        100.4927
+      ]
+    },
+    "MAS": {
+      "name": "Thai massage at Wat Pho",
+      "icon": "💆",
+      "blurb": "Traditional Thai massage at the school where it has been taught for generations.",
+      "at": [
+        13.746,
+        100.4935
+      ]
+    },
+    "MUS": {
+      "name": "Museum Siam",
+      "icon": "🏛️",
+      "blurb": "A playful museum about what it means to be Thai.",
+      "at": [
+        13.744,
+        100.494
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🏺",
+      "blurb": "Thailand's largest museum of art and history, in a former palace.",
+      "at": [
+        13.7576,
+        100.4925
+      ]
+    },
+    "AMU": {
+      "name": "Amulet market",
+      "icon": "🧿",
+      "blurb": "Lanes of stalls selling Buddhist amulets, studied with magnifying glasses.",
+      "at": [
+        13.755,
+        100.489
+      ]
+    },
+    "SAN": {
+      "name": "Sanam Luang and the City Pillar",
+      "icon": "🏛️",
+      "blurb": "The royal field and the shrine of the city pillar, Bangkok's founding stone.",
+      "at": [
+        13.755,
+        100.493
+      ]
+    },
+    "ARU": {
+      "name": "Wat Arun at sunset",
+      "icon": "🌇",
+      "blurb": "The Temple of Dawn, its porcelain-studded spire glowing at sunset across the river.",
+      "at": [
+        13.7437,
+        100.4888
+      ]
+    },
+    "KLO": {
+      "name": "Thonburi canal long-tail tour",
+      "icon": "🛶",
+      "blurb": "A long-tail boat through Thonburi's canals of stilt houses and temples.",
+      "at": [
+        13.74,
+        100.48
+      ]
+    },
+    "RBA": {
+      "name": "Royal Barges Museum",
+      "icon": "🚣",
+      "blurb": "Gilded royal barges with dragon prows, used in river processions.",
+      "at": [
+        13.761,
+        100.485
+      ]
+    },
+    "ICS": {
+      "name": "Iconsiam",
+      "icon": "🛍️",
+      "blurb": "A giant riverside mall with an indoor floating market.",
+      "at": [
+        13.7266,
+        100.5103
+      ]
+    },
+    "DCR": {
+      "name": "Chao Phraya dinner cruise",
+      "icon": "🛳️",
+      "blurb": "Dinner on a boat past the lit temples and palace.",
+      "at": [
+        13.723,
+        100.513
+      ]
+    },
+    "ASI": {
+      "name": "Asiatique night bazaar",
+      "icon": "🎡",
+      "blurb": "A riverside night market in old warehouses, with a Ferris wheel.",
+      "at": [
+        13.704,
+        100.503
+      ]
+    },
+    "KSR": {
+      "name": "Khao San Road",
+      "icon": "🍻",
+      "blurb": "The backpacker street of bars, street food and cheap guesthouses.",
+      "at": [
+        13.759,
+        100.4974
+      ]
+    },
+    "GMO": {
+      "name": "Golden Mount (Wat Saket)",
+      "icon": "⛰️",
+      "blurb": "A gold stupa on an artificial hill, climbed by 300 steps for city views.",
+      "at": [
+        13.754,
+        100.5066
+      ]
+    },
+    "PRA": {
+      "name": "Phra Athit riverside",
+      "icon": "🌳",
+      "blurb": "A riverside street of cafés and an old fort.",
+      "at": [
+        13.762,
+        100.494
+      ]
+    },
+    "DEM": {
+      "name": "Democracy Monument and the Giant Swing",
+      "icon": "🏛️",
+      "blurb": "The monument to the 1932 revolution and the towering red Giant Swing.",
+      "at": [
+        13.7567,
+        100.5018
+      ]
+    },
+    "YAO": {
+      "name": "Yaowarat street food",
+      "icon": "🍜",
+      "blurb": "Chinatown's neon street of night food stalls.",
+      "at": [
+        13.74,
+        100.51
+      ]
+    },
+    "GBU": {
+      "name": "Wat Traimit, the Golden Buddha",
+      "icon": "🌟",
+      "blurb": "A five-ton solid gold Buddha, hidden under plaster for centuries.",
+      "at": [
+        13.7377,
+        100.5136
+      ]
+    },
+    "SAM": {
+      "name": "Sampeng Lane market",
+      "icon": "🛍️",
+      "blurb": "A narrow lane of wholesale stalls in Chinatown.",
+      "at": [
+        13.742,
+        100.504
+      ]
+    },
+    "TAL": {
+      "name": "Talat Noi street art",
+      "icon": "🎨",
+      "blurb": "An old riverside quarter of workshops and murals.",
+      "at": [
+        13.733,
+        100.514
+      ]
+    },
+    "FLO": {
+      "name": "Pak Khlong Talat flower market",
+      "icon": "🌸",
+      "blurb": "Bangkok's round-the-clock flower market of marigolds and orchids.",
+      "at": [
+        13.742,
+        100.497
+      ]
+    },
+    "SIA": {
+      "name": "Siam Paragon and MBK",
+      "icon": "🛍️",
+      "blurb": "Siam Square's malls, from luxury to bargain electronics.",
+      "at": [
+        13.746,
+        100.534
+      ]
+    },
+    "JTH": {
+      "name": "Jim Thompson House",
+      "icon": "🏡",
+      "blurb": "The teak house of the American who revived Thai silk, then vanished in 1967.",
+      "at": [
+        13.7495,
+        100.528
+      ]
+    },
+    "ERA": {
+      "name": "Erawan Shrine",
+      "icon": "🙏",
+      "blurb": "A busy Hindu shrine to Brahma where dancers perform for worshippers.",
+      "at": [
+        13.7444,
+        100.5404
+      ]
+    },
+    "LUM": {
+      "name": "Lumphini Park monitor lizards",
+      "icon": "🦎",
+      "blurb": "The city's central park, where large water monitors roam the lawns.",
+      "at": [
+        13.7314,
+        100.5414
+      ]
+    },
+    "ROF": {
+      "name": "Rooftop bar at sunset",
+      "icon": "🍸",
+      "blurb": "Cocktails above the skyline as the sun sets over the river.",
+      "at": [
+        13.722,
+        100.517
+      ]
+    },
+    "MUA": {
+      "name": "Muay Thai at Rajadamnern",
+      "icon": "🥊",
+      "blurb": "Thai boxing at the country's oldest stadium.",
+      "at": [
+        13.757,
+        100.508
+      ]
+    },
+    "TER": {
+      "name": "Terminal 21",
+      "icon": "✈️",
+      "blurb": "A mall whose floors are themed on world cities, with a cheap food court.",
+      "at": [
+        13.7378,
+        100.5604
+      ]
+    },
+    "BEN": {
+      "name": "Benjakitti Forest Park",
+      "icon": "🌿",
+      "blurb": "Wetland boardwalks of a new forest park.",
+      "at": [
+        13.73,
+        100.558
+      ]
+    },
+    "SNA": {
+      "name": "Snake farm at the Red Cross",
+      "icon": "🐍",
+      "blurb": "Venom milking shows at the Thai Red Cross serpent farm.",
+      "at": [
+        13.732,
+        100.536
+      ]
+    },
+    "COO": {
+      "name": "Thai cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn to make green curry, pad thai and som tam.",
+      "at": [
+        13.725,
+        100.53
+      ]
+    },
+    "CHA": {
+      "name": "Chatuchak Weekend Market",
+      "icon": "🛍️",
+      "blurb": "One of the world's largest markets, with 15,000 stalls.",
+      "at": [
+        13.7999,
+        100.55
+      ]
+    },
+    "OTK": {
+      "name": "Or Tor Kor market",
+      "icon": "🥭",
+      "blurb": "A spotless market of the best fruit and ready meals.",
+      "at": [
+        13.798,
+        100.548
+      ]
+    },
+    "JOD": {
+      "name": "Jodd Fairs night market",
+      "icon": "🌙",
+      "blurb": "A night market of food stalls and bars.",
+      "at": [
+        13.757,
+        100.567
+      ]
+    },
+    "MOC": {
+      "name": "MOCA, Museum of Contemporary Art",
+      "icon": "🎨",
+      "blurb": "A large private museum of modern Thai art.",
+      "at": [
+        13.878,
+        100.577
+      ]
+    },
+    "ANC": {
+      "name": "Ancient City (Muang Boran)",
+      "icon": "🏯",
+      "blurb": "A vast park of replicas of Thailand's famous buildings.",
+      "at": [
+        13.54,
+        100.625
+      ]
+    },
+    "AYU": {
+      "name": "Ayutthaya temples",
+      "icon": "🛕",
+      "blurb": "The old royal capital's ruined temples, with a Buddha head in tree roots.",
+      "at": [
+        14.356,
+        100.568
+      ]
+    },
+    "DAM": {
+      "name": "Damnoen Saduak floating market",
+      "icon": "🛶",
+      "blurb": "A floating market of boats loaded with fruit and noodles.",
+      "at": [
+        13.519,
+        99.959
+      ]
+    },
+    "MAE": {
+      "name": "Maeklong railway market",
+      "icon": "🚂",
+      "blurb": "A market laid on train tracks, folded back when the train passes.",
+      "at": [
+        13.407,
+        100.001
+      ]
+    },
+    "KAN": {
+      "name": "Kanchanaburi and the River Kwai bridge",
+      "icon": "🌉",
+      "blurb": "The Death Railway bridge built by prisoners of war.",
+      "at": [
+        14.041,
+        99.504
+      ]
+    },
+    "ERW": {
+      "name": "Erawan Falls",
+      "icon": "💦",
+      "blurb": "Seven tiers of turquoise pools in the jungle.",
+      "at": [
+        14.368,
+        99.144
+      ]
+    },
+    "KHA": {
+      "name": "Khao Yai National Park",
+      "icon": "🐘",
+      "blurb": "A large park of wild elephants, gibbons and waterfalls.",
+      "at": [
+        14.439,
+        101.372
+      ]
+    },
+    "PAT": {
+      "name": "Pattaya",
+      "icon": "🏖️",
+      "blurb": "A beach resort famous for its nightlife.",
+      "at": [
+        12.9276,
+        100.8771
+      ]
+    },
+    "KOS": {
+      "name": "Ko Samet",
+      "icon": "🏝️",
+      "blurb": "The nearest island beach to Bangkok.",
+      "at": [
+        12.57,
+        101.45
+      ]
+    },
+    "AMP": {
+      "name": "Amphawa fireflies",
+      "icon": "✨",
+      "blurb": "A canal market town with firefly boat trips at night.",
+      "at": [
+        13.425,
+        99.955
+      ]
+    },
+    "BKK": {
+      "name": "Suvarnabhumi Airport",
+      "icon": "✈️",
+      "blurb": "Bangkok's main international airport.",
+      "at": [
+        13.69,
+        100.7501
+      ]
+    },
+    "$BTS": {
+      "name": "BTS Skytrain",
+      "icon": "🚝",
+      "blurb": "Elevated trains above the traffic."
+    },
+    "$BOA": {
+      "name": "Chao Phraya Express boat",
+      "icon": "⛴️",
+      "blurb": "Express boats along the Chao Phraya River."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Three-wheeled tuk-tuks."
+    },
+    "$TRN": {
+      "name": "Train from Hua Lamphong",
+      "icon": "🚂",
+      "blurb": "Trains to Ayutthaya and beyond."
+    },
+    "$CAN": {
+      "name": "Saen Saep canal boat",
+      "icon": "🛥️",
+      "blurb": "Fast boats on a canal through the city."
+    }
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "deck": "czechia",
+  "title": "Czechia",
+  "tiles": {
+    "PRG": {
+      "name": "Prague Airport",
+      "icon": "✈️",
+      "blurb": "Václav Havel Airport, the main gateway to Czechia.",
+      "at": [
+        50.1008,
+        14.26
+      ]
+    },
+    "CAS": {
+      "name": "Prague Castle",
+      "icon": "🏰",
+      "blurb": "The world's largest ancient castle complex, seat of Czech kings and presidents.",
+      "at": [
+        50.0911,
+        14.4016
+      ]
+    },
+    "VIT": {
+      "name": "St Vitus Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral inside the castle that took nearly 600 years to finish.",
+      "at": [
+        50.0909,
+        14.4005
+      ]
+    },
+    "CHB": {
+      "name": "Charles Bridge at dawn",
+      "icon": "🌉",
+      "blurb": "A 14th-century stone bridge lined with 30 baroque saints, empty only at sunrise.",
+      "at": [
+        50.0865,
+        14.4114
+      ]
+    },
+    "OTS": {
+      "name": "Old Town Square",
+      "icon": "🏛️",
+      "blurb": "A square of pastel facades below the spiky towers of the Týn Church.",
+      "at": [
+        50.0875,
+        14.4213
+      ]
+    },
+    "AST": {
+      "name": "Astronomical Clock",
+      "icon": "🕰️",
+      "blurb": "A 1410 clock where the apostles parade every hour.",
+      "at": [
+        50.087,
+        14.4207
+      ]
+    },
+    "JEW": {
+      "name": "Jewish Quarter",
+      "icon": "🕍",
+      "blurb": "Josefov's synagogues and an old cemetery of layered tombstones.",
+      "at": [
+        50.09,
+        14.418
+      ]
+    },
+    "LEN": {
+      "name": "Lennon Wall",
+      "icon": "🎨",
+      "blurb": "A wall of graffiti and peace slogans that began after John Lennon's death.",
+      "at": [
+        50.0862,
+        14.4067
+      ]
+    },
+    "PET": {
+      "name": "Petřín",
+      "icon": "🗼",
+      "blurb": "A wooded hill with a miniature Eiffel Tower lookout.",
+      "at": [
+        50.0836,
+        14.3951
+      ]
+    },
+    "VYS": {
+      "name": "Vyšehrad",
+      "icon": "🏯",
+      "blurb": "A legendary hilltop fortress where Dvořák and Smetana are buried.",
+      "at": [
+        50.0644,
+        14.418
+      ]
+    },
+    "DAN": {
+      "name": "Dancing House",
+      "icon": "💃",
+      "blurb": "Frank Gehry's curving building nicknamed Fred and Ginger.",
+      "at": [
+        50.0755,
+        14.414
+      ]
+    },
+    "BLK": {
+      "name": "Black light theatre",
+      "icon": "🖤",
+      "blurb": "Prague's signature theater of ultraviolet light and black-clad performers.",
+      "at": [
+        50.085,
+        14.418
+      ]
+    },
+    "BEE": {
+      "name": "Beer hall",
+      "icon": "🍺",
+      "blurb": "Long tables and frothy pilsner in a Prague beer hall.",
+      "at": [
+        50.082,
+        14.42
+      ]
+    },
+    "CON": {
+      "name": "Church concert",
+      "icon": "🎻",
+      "blurb": "Mozart and Vivaldi under baroque frescoes.",
+      "at": [
+        50.088,
+        14.404
+      ]
+    },
+    "STR": {
+      "name": "Strahov Library",
+      "icon": "📚",
+      "blurb": "Monastery library halls painted with frescoes and lined with globes.",
+      "at": [
+        50.0862,
+        14.3912
+      ]
+    },
+    "KUT": {
+      "name": "Kutná Hora's Sedlec Ossuary",
+      "icon": "💀",
+      "blurb": "A chapel decorated with the bones of about 40,000 people.",
+      "at": [
+        49.962,
+        15.2885
+      ]
+    },
+    "KAR": {
+      "name": "Karlštejn Castle",
+      "icon": "🏰",
+      "blurb": "A Gothic castle built by Charles IV to guard the crown jewels.",
+      "at": [
+        49.939,
+        14.188
+      ]
+    },
+    "KON": {
+      "name": "Konopiště",
+      "icon": "🦌",
+      "blurb": "The hunting lodge of Archduke Franz Ferdinand, full of his trophies.",
+      "at": [
+        49.779,
+        14.656
+      ]
+    },
+    "KRI": {
+      "name": "Křivoklát",
+      "icon": "🏰",
+      "blurb": "A royal hunting castle deep in the forest.",
+      "at": [
+        50.04,
+        13.873
+      ]
+    },
+    "TER": {
+      "name": "Terezín",
+      "icon": "🕯️",
+      "blurb": "A fortress town turned Nazi ghetto and prison.",
+      "at": [
+        50.511,
+        14.15
+      ]
+    },
+    "MEL": {
+      "name": "Mělník wine",
+      "icon": "🍷",
+      "blurb": "A château and vineyards where the Vltava meets the Elbe.",
+      "at": [
+        50.35,
+        14.474
+      ]
+    },
+    "LID": {
+      "name": "Lidice",
+      "icon": "🌹",
+      "blurb": "A memorial to the village destroyed in 1942.",
+      "at": [
+        50.143,
+        14.192
+      ]
+    },
+    "PIL": {
+      "name": "Pilsner Urquell brewery",
+      "icon": "🍺",
+      "blurb": "The birthplace of pilsner lager, with tours of its cellars.",
+      "at": [
+        49.7475,
+        13.386
+      ]
+    },
+    "KVA": {
+      "name": "Karlovy Vary",
+      "icon": "♨️",
+      "blurb": "A spa town of colonnades and hot springs sipped from special cups.",
+      "at": [
+        50.231,
+        12.871
+      ]
+    },
+    "MAR": {
+      "name": "Mariánské Lázně",
+      "icon": "⛲",
+      "blurb": "A spa town with a singing fountain.",
+      "at": [
+        49.964,
+        12.701
+      ]
+    },
+    "LOK": {
+      "name": "Loket Castle",
+      "icon": "🏰",
+      "blurb": "A castle on a bend of the Ohře river.",
+      "at": [
+        50.186,
+        12.754
+      ]
+    },
+    "FRA": {
+      "name": "Františkovy Lázně",
+      "icon": "♨️",
+      "blurb": "A small yellow spa town.",
+      "at": [
+        50.12,
+        12.352
+      ]
+    },
+    "CKR": {
+      "name": "Český Krumlov",
+      "icon": "🏘️",
+      "blurb": "A medieval town wrapped in a loop of the Vltava.",
+      "at": [
+        48.811,
+        14.315
+      ]
+    },
+    "CKC": {
+      "name": "Český Krumlov Castle",
+      "icon": "🏰",
+      "blurb": "A castle with a painted tower and a baroque theater.",
+      "at": [
+        48.813,
+        14.315
+      ]
+    },
+    "CKB": {
+      "name": "Rafting the Vltava",
+      "icon": "🛶",
+      "blurb": "Float down the river through weirs.",
+      "at": [
+        48.805,
+        14.32
+      ]
+    },
+    "BUD": {
+      "name": "Budweiser Budvar brewery",
+      "icon": "🍺",
+      "blurb": "The original Budweiser, brewed in České Budějovice.",
+      "at": [
+        48.99,
+        14.472
+      ]
+    },
+    "HLU": {
+      "name": "Hluboká Castle",
+      "icon": "🏰",
+      "blurb": "A white château modeled on Windsor.",
+      "at": [
+        49.053,
+        14.442
+      ]
+    },
+    "HOL": {
+      "name": "Holašovice",
+      "icon": "🏘️",
+      "blurb": "A UNESCO village of rural baroque farmhouses.",
+      "at": [
+        48.969,
+        14.273
+      ]
+    },
+    "TRE": {
+      "name": "Třeboň ponds",
+      "icon": "🐟",
+      "blurb": "Medieval carp ponds around a spa town.",
+      "at": [
+        49.004,
+        14.77
+      ]
+    },
+    "LIP": {
+      "name": "Lipno treetop walk",
+      "icon": "🌲",
+      "blurb": "A boardwalk above the treetops.",
+      "at": [
+        48.633,
+        14.224
+      ]
+    },
+    "SUM": {
+      "name": "Šumava forests",
+      "icon": "🌲",
+      "blurb": "Central Europe's largest forest.",
+      "at": [
+        48.97,
+        13.55
+      ]
+    },
+    "TEL": {
+      "name": "Telč",
+      "icon": "🏘️",
+      "blurb": "A square of Renaissance gabled houses.",
+      "at": [
+        49.184,
+        15.453
+      ]
+    },
+    "BOH": {
+      "name": "Bohemian Switzerland's Pravčická brána",
+      "icon": "🪨",
+      "blurb": "Europe's largest natural sandstone arch.",
+      "at": [
+        50.883,
+        14.281
+      ]
+    },
+    "KAM": {
+      "name": "Kamenice gorge boats",
+      "icon": "🚣",
+      "blurb": "Boat rides through a narrow gorge.",
+      "at": [
+        50.868,
+        14.256
+      ]
+    },
+    "PAR": {
+      "name": "Bohemian Paradise rock towns",
+      "icon": "🪨",
+      "blurb": "Sandstone rock towns and castles.",
+      "at": [
+        50.54,
+        15.17
+      ]
+    },
+    "ADR": {
+      "name": "Adršpach rocks",
+      "icon": "🪨",
+      "blurb": "A maze of sandstone pillars.",
+      "at": [
+        50.613,
+        16.118
+      ]
+    },
+    "KRK": {
+      "name": "Krkonoše",
+      "icon": "⛰️",
+      "blurb": "The Giant Mountains.",
+      "at": [
+        50.73,
+        15.65
+      ]
+    },
+    "SNE": {
+      "name": "Sněžka",
+      "icon": "🏔️",
+      "blurb": "Czechia's highest peak.",
+      "at": [
+        50.736,
+        15.74
+      ]
+    },
+    "LIB": {
+      "name": "Liberec's Ještěd",
+      "icon": "🗼",
+      "blurb": "A futuristic tower on a mountain.",
+      "at": [
+        50.732,
+        14.985
+      ]
+    },
+    "BRQ": {
+      "name": "Brno",
+      "icon": "🏙️",
+      "blurb": "Moravia's capital.",
+      "at": [
+        49.195,
+        16.608
+      ]
+    },
+    "VIL": {
+      "name": "Villa Tugendhat",
+      "icon": "🏠",
+      "blurb": "Mies van der Rohe's modernist villa.",
+      "at": [
+        49.207,
+        16.616
+      ]
+    },
+    "SPI": {
+      "name": "Špilberk Castle",
+      "icon": "🏰",
+      "blurb": "A hilltop castle and prison.",
+      "at": [
+        49.194,
+        16.599
+      ]
+    },
+    "OSS": {
+      "name": "Brno ossuary",
+      "icon": "💀",
+      "blurb": "Europe's second-largest ossuary.",
+      "at": [
+        49.191,
+        16.609
+      ]
+    },
+    "MAC": {
+      "name": "Macocha Abyss",
+      "icon": "🕳️",
+      "blurb": "A gorge 138 meters deep.",
+      "at": [
+        49.373,
+        16.729
+      ]
+    },
+    "PUN": {
+      "name": "Punkva Caves",
+      "icon": "🛶",
+      "blurb": "Caves explored by boat.",
+      "at": [
+        49.367,
+        16.724
+      ]
+    },
+    "LVA": {
+      "name": "Lednice-Valtice",
+      "icon": "🏰",
+      "blurb": "A landscape of château gardens.",
+      "at": [
+        48.803,
+        16.804
+      ]
+    },
+    "MIK": {
+      "name": "Mikulov wine",
+      "icon": "🍷",
+      "blurb": "A wine town under a castle.",
+      "at": [
+        48.805,
+        16.638
+      ]
+    },
+    "PAL": {
+      "name": "Pálava hills",
+      "icon": "⛰️",
+      "blurb": "Limestone hills and vineyards.",
+      "at": [
+        48.85,
+        16.65
+      ]
+    },
+    "KRO": {
+      "name": "Kroměříž gardens",
+      "icon": "🌳",
+      "blurb": "UNESCO gardens of an archbishop's palace.",
+      "at": [
+        49.3,
+        17.393
+      ]
+    },
+    "OLO": {
+      "name": "Olomouc",
+      "icon": "⛲",
+      "blurb": "A university town with a Holy Trinity Column.",
+      "at": [
+        49.594,
+        17.251
+      ]
+    },
+    "HOS": {
+      "name": "Holy Hill",
+      "icon": "⛪",
+      "blurb": "A hilltop pilgrimage basilica.",
+      "at": [
+        49.626,
+        17.328
+      ]
+    },
+    "TRB": {
+      "name": "Třebíč",
+      "icon": "🕍",
+      "blurb": "A Jewish quarter.",
+      "at": [
+        49.215,
+        15.88
+      ]
+    },
+    "ZLE": {
+      "name": "Zlín",
+      "icon": "👞",
+      "blurb": "Bata's functionalist shoe city.",
+      "at": [
+        49.226,
+        17.667
+      ]
+    },
+    "STV": {
+      "name": "Štramberk",
+      "icon": "🏘️",
+      "blurb": "A hill town below a castle tower.",
+      "at": [
+        49.591,
+        18.117
+      ]
+    },
+    "PUS": {
+      "name": "Pustevny",
+      "icon": "🏔️",
+      "blurb": "Wooden chalets in the Beskydy.",
+      "at": [
+        49.49,
+        18.26
+      ]
+    },
+    "SVI": {
+      "name": "Svíčková",
+      "icon": "🥩",
+      "blurb": "Beef in cream sauce with dumplings.",
+      "at": [
+        50.084,
+        14.425
+      ]
+    },
+    "TRD": {
+      "name": "Trdelník",
+      "icon": "🥐",
+      "blurb": "Sugared spiral pastry.",
+      "at": [
+        50.086,
+        14.41
+      ]
+    },
+    "BEC": {
+      "name": "Becherovka",
+      "icon": "🥃",
+      "blurb": "A herbal liqueur from Karlovy Vary.",
+      "at": [
+        50.228,
+        12.87
+      ]
+    },
+    "$TRN": {
+      "name": "České dráhy train",
+      "icon": "🚆",
+      "blurb": "National railways."
+    },
+    "$RGJ": {
+      "name": "RegioJet",
+      "icon": "🚌",
+      "blurb": "Yellow trains and buses."
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Prague's trams."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Explore the countryside."
+    }
+  }
+}

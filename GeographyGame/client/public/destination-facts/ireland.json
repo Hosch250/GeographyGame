@@ -1,0 +1,584 @@
+{
+  "deck": "ireland",
+  "title": "Ireland",
+  "tiles": {
+    "DUB": {
+      "name": "Dublin Airport",
+      "icon": "✈️",
+      "blurb": "Dublin Airport, Ireland's busiest gateway.",
+      "at": [
+        53.4213,
+        -6.2701
+      ]
+    },
+    "TCD": {
+      "name": "Trinity College and the Book of Kells",
+      "icon": "📜",
+      "blurb": "Ireland's oldest university and its 9th-century illuminated gospel.",
+      "at": [
+        53.3438,
+        -6.2546
+      ]
+    },
+    "GUI": {
+      "name": "Guinness Storehouse",
+      "icon": "🍺",
+      "blurb": "Seven floors of stout, topped by a panoramic bar.",
+      "at": [
+        53.3419,
+        -6.2867
+      ]
+    },
+    "TBR": {
+      "name": "Temple Bar trad session",
+      "icon": "🎻",
+      "blurb": "Fiddles and bodhráns in a cobbled-lane pub.",
+      "at": [
+        53.3454,
+        -6.2644
+      ]
+    },
+    "CAS": {
+      "name": "Dublin Castle",
+      "icon": "🏰",
+      "blurb": "The seat of British rule for 700 years.",
+      "at": [
+        53.3429,
+        -6.2674
+      ]
+    },
+    "KIL": {
+      "name": "Kilmainham Gaol",
+      "icon": "⛓️",
+      "blurb": "The jail where the 1916 leaders were executed.",
+      "at": [
+        53.3418,
+        -6.3097
+      ]
+    },
+    "JAM": {
+      "name": "Jameson Distillery",
+      "icon": "🥃",
+      "blurb": "The original Jameson distillery in Smithfield.",
+      "at": [
+        53.3486,
+        -6.277
+      ]
+    },
+    "HOW": {
+      "name": "Howth cliff walk",
+      "icon": "🥾",
+      "blurb": "Cliffs around a headland north of Dublin.",
+      "at": [
+        53.374,
+        -6.067
+      ]
+    },
+    "PHX": {
+      "name": "Phoenix Park",
+      "icon": "🦌",
+      "blurb": "A vast city park of wild deer.",
+      "at": [
+        53.3559,
+        -6.3298
+      ]
+    },
+    "EPI": {
+      "name": "EPIC emigration museum",
+      "icon": "🚢",
+      "blurb": "The story of the Irish diaspora.",
+      "at": [
+        53.3486,
+        -6.248
+      ]
+    },
+    "GLE": {
+      "name": "Glendalough",
+      "icon": "⛪",
+      "blurb": "A monastic site in a glacial valley.",
+      "at": [
+        53.011,
+        -6.329
+      ]
+    },
+    "WIC": {
+      "name": "Wicklow Mountains",
+      "icon": "⛰️",
+      "blurb": "The Garden of Ireland's mountains.",
+      "at": [
+        53.08,
+        -6.35
+      ]
+    },
+    "POW": {
+      "name": "Powerscourt",
+      "icon": "🌳",
+      "blurb": "Gardens and Ireland's highest waterfall.",
+      "at": [
+        53.184,
+        -6.187
+      ]
+    },
+    "NEW": {
+      "name": "Newgrange",
+      "icon": "🪨",
+      "blurb": "A passage tomb lit by the winter solstice sun.",
+      "at": [
+        53.6947,
+        -6.4755
+      ]
+    },
+    "HIL": {
+      "name": "Hill of Tara",
+      "icon": "👑",
+      "blurb": "The seat of the High Kings.",
+      "at": [
+        53.579,
+        -6.611
+      ]
+    },
+    "TRI": {
+      "name": "Trim Castle",
+      "icon": "🏰",
+      "blurb": "Ireland's largest Norman castle.",
+      "at": [
+        53.555,
+        -6.79
+      ]
+    },
+    "KIK": {
+      "name": "Kilkenny Castle",
+      "icon": "🏰",
+      "blurb": "A medieval city and castle.",
+      "at": [
+        52.65,
+        -7.249
+      ]
+    },
+    "WAT": {
+      "name": "Waterford Crystal",
+      "icon": "💎",
+      "blurb": "Glassblowers at work.",
+      "at": [
+        52.26,
+        -7.108
+      ]
+    },
+    "HOO": {
+      "name": "Hook Lighthouse",
+      "icon": "🗼",
+      "blurb": "One of the world's oldest lighthouses.",
+      "at": [
+        52.124,
+        -6.929
+      ]
+    },
+    "SNN": {
+      "name": "Shannon Airport",
+      "icon": "✈️",
+      "blurb": "Shannon Airport in the west.",
+      "at": [
+        52.702,
+        -8.9248
+      ]
+    },
+    "ORK": {
+      "name": "Cork Airport",
+      "icon": "✈️",
+      "blurb": "Cork Airport.",
+      "at": [
+        51.8413,
+        -8.4911
+      ]
+    },
+    "CRK": {
+      "name": "Cork's English Market",
+      "icon": "🧀",
+      "blurb": "A covered food market since 1788.",
+      "at": [
+        51.8975,
+        -8.474
+      ]
+    },
+    "BLA": {
+      "name": "Blarney Stone",
+      "icon": "💋",
+      "blurb": "Kiss the stone for the gift of the gab.",
+      "at": [
+        51.9291,
+        -8.5709
+      ]
+    },
+    "COB": {
+      "name": "Cobh and the Titanic Experience",
+      "icon": "🚢",
+      "blurb": "The Titanic's last port.",
+      "at": [
+        51.851,
+        -8.296
+      ]
+    },
+    "KIN": {
+      "name": "Kinsale",
+      "icon": "⛵",
+      "blurb": "A gourmet harbour town.",
+      "at": [
+        51.706,
+        -8.522
+      ]
+    },
+    "JMD": {
+      "name": "Jameson Midleton distillery",
+      "icon": "🥃",
+      "blurb": "Where Jameson is made today.",
+      "at": [
+        51.915,
+        -8.171
+      ]
+    },
+    "ROK": {
+      "name": "Rock of Cashel",
+      "icon": "🏰",
+      "blurb": "A medieval complex on a rock.",
+      "at": [
+        52.52,
+        -7.89
+      ]
+    },
+    "KNP": {
+      "name": "Killarney National Park",
+      "icon": "🦌",
+      "blurb": "Lakes and red deer.",
+      "at": [
+        52.01,
+        -9.52
+      ]
+    },
+    "RIN": {
+      "name": "Ring of Kerry",
+      "icon": "🚗",
+      "blurb": "A coastal loop.",
+      "at": [
+        51.9,
+        -10
+      ]
+    },
+    "GAP": {
+      "name": "Gap of Dunloe",
+      "icon": "🐎",
+      "blurb": "A mountain pass by jaunting car.",
+      "at": [
+        52.01,
+        -9.63
+      ]
+    },
+    "SKE": {
+      "name": "Skellig Michael",
+      "icon": "⛪",
+      "blurb": "Monks' beehive huts on a sea crag.",
+      "at": [
+        51.771,
+        -10.539
+      ]
+    },
+    "DIN": {
+      "name": "Dingle Peninsula",
+      "icon": "🐬",
+      "blurb": "A peninsula of the Gaeltacht.",
+      "at": [
+        52.14,
+        -10.27
+      ]
+    },
+    "SLE": {
+      "name": "Slea Head Drive",
+      "icon": "🌊",
+      "blurb": "A cliff road at Europe's western edge.",
+      "at": [
+        52.11,
+        -10.45
+      ]
+    },
+    "BEA": {
+      "name": "Beara Peninsula",
+      "icon": "🚗",
+      "blurb": "A quieter peninsula.",
+      "at": [
+        51.67,
+        -9.9
+      ]
+    },
+    "MIZ": {
+      "name": "Mizen Head",
+      "icon": "🌉",
+      "blurb": "Ireland's southwestern tip.",
+      "at": [
+        51.45,
+        -9.82
+      ]
+    },
+    "CLI": {
+      "name": "Cliffs of Moher",
+      "icon": "🌊",
+      "blurb": "Sea cliffs 200 meters high.",
+      "at": [
+        52.9715,
+        -9.4309
+      ]
+    },
+    "BUR": {
+      "name": "The Burren",
+      "icon": "🪨",
+      "blurb": "A limestone landscape.",
+      "at": [
+        53.05,
+        -9.15
+      ]
+    },
+    "BUN": {
+      "name": "Bunratty Castle medieval banquet",
+      "icon": "🍗",
+      "blurb": "A medieval feast in a castle.",
+      "at": [
+        52.699,
+        -8.812
+      ]
+    },
+    "DOO": {
+      "name": "Doolin trad music",
+      "icon": "🎶",
+      "blurb": "Traditional music.",
+      "at": [
+        53.017,
+        -9.402
+      ]
+    },
+    "GAL": {
+      "name": "Galway's Latin Quarter",
+      "icon": "🎸",
+      "blurb": "Buskers and pubs.",
+      "at": [
+        53.272,
+        -9.053
+      ]
+    },
+    "ARA": {
+      "name": "Aran Islands",
+      "icon": "🧶",
+      "blurb": "Stone walls and cliff forts.",
+      "at": [
+        53.12,
+        -9.72
+      ]
+    },
+    "CON": {
+      "name": "Connemara",
+      "icon": "⛰️",
+      "blurb": "Bogs and mountains.",
+      "at": [
+        53.5,
+        -9.8
+      ]
+    },
+    "KYL": {
+      "name": "Kylemore Abbey",
+      "icon": "🏰",
+      "blurb": "An abbey on a lake.",
+      "at": [
+        53.561,
+        -9.889
+      ]
+    },
+    "WES": {
+      "name": "Westport",
+      "icon": "🏘️",
+      "blurb": "A lively town.",
+      "at": [
+        53.8,
+        -9.52
+      ]
+    },
+    "CRO": {
+      "name": "Croagh Patrick",
+      "icon": "⛰️",
+      "blurb": "St Patrick's holy mountain.",
+      "at": [
+        53.76,
+        -9.66
+      ]
+    },
+    "ACH": {
+      "name": "Achill Island",
+      "icon": "🏖️",
+      "blurb": "Ireland's largest island.",
+      "at": [
+        53.96,
+        -10
+      ]
+    },
+    "SLI": {
+      "name": "Sligo and Benbulben",
+      "icon": "⛰️",
+      "blurb": "Yeats country.",
+      "at": [
+        54.35,
+        -8.46
+      ]
+    },
+    "DON": {
+      "name": "Donegal's Slieve League",
+      "icon": "🌊",
+      "blurb": "Some of Europe's highest sea cliffs.",
+      "at": [
+        54.634,
+        -8.68
+      ]
+    },
+    "GVE": {
+      "name": "Glenveagh National Park",
+      "icon": "🏰",
+      "blurb": "A castle in the wilds.",
+      "at": [
+        55.04,
+        -7.94
+      ]
+    },
+    "MAL": {
+      "name": "Malin Head",
+      "icon": "🌌",
+      "blurb": "Ireland's northernmost point.",
+      "at": [
+        55.38,
+        -7.37
+      ]
+    },
+    "CLO": {
+      "name": "Clonmacnoise",
+      "icon": "⛪",
+      "blurb": "A monastic site on the Shannon.",
+      "at": [
+        53.326,
+        -7.987
+      ]
+    },
+    "BIR": {
+      "name": "Birr Castle",
+      "icon": "🔭",
+      "blurb": "A giant telescope.",
+      "at": [
+        53.097,
+        -7.913
+      ]
+    },
+    "BEL": {
+      "name": "Belfast's Titanic Quarter",
+      "icon": "🚢",
+      "blurb": "Where the Titanic was built.",
+      "at": [
+        54.608,
+        -5.91
+      ]
+    },
+    "MUR": {
+      "name": "Belfast murals",
+      "icon": "🎨",
+      "blurb": "Murals of the Troubles.",
+      "at": [
+        54.597,
+        -5.95
+      ]
+    },
+    "GCW": {
+      "name": "Giant's Causeway",
+      "icon": "🪨",
+      "blurb": "Hexagonal basalt columns.",
+      "at": [
+        55.2408,
+        -6.5116
+      ]
+    },
+    "CAR": {
+      "name": "Carrick-a-Rede Rope Bridge",
+      "icon": "🌉",
+      "blurb": "A rope bridge to an island.",
+      "at": [
+        55.24,
+        -6.332
+      ]
+    },
+    "DAR": {
+      "name": "Dark Hedges",
+      "icon": "🌳",
+      "blurb": "A tunnel of beech trees.",
+      "at": [
+        55.134,
+        -6.38
+      ]
+    },
+    "BUS": {
+      "name": "Bushmills distillery",
+      "icon": "🥃",
+      "blurb": "An old licensed distillery.",
+      "at": [
+        55.204,
+        -6.519
+      ]
+    },
+    "DER": {
+      "name": "Derry's walls",
+      "icon": "🧱",
+      "blurb": "Intact city walls.",
+      "at": [
+        54.996,
+        -7.321
+      ]
+    },
+    "MOU": {
+      "name": "Mourne Mountains",
+      "icon": "⛰️",
+      "blurb": "Mountains to the sea.",
+      "at": [
+        54.18,
+        -5.92
+      ]
+    },
+    "PUB": {
+      "name": "Pub with a pint",
+      "icon": "🍺",
+      "blurb": "A pint.",
+      "at": [
+        53.274,
+        -9.051
+      ]
+    },
+    "HUR": {
+      "name": "Hurling match",
+      "icon": "🏑",
+      "blurb": "The fastest field game.",
+      "at": [
+        52.66,
+        -8.63
+      ]
+    },
+    "$IRL": {
+      "name": "Irish Rail",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Drive on the left."
+    },
+    "$FER": {
+      "name": "Island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to islands."
+    },
+    "$BUS": {
+      "name": "Bus Éireann",
+      "icon": "🚌",
+      "blurb": "Buses."
+    }
+  }
+}

@@ -56,10 +56,21 @@ export function countsAt(tiles, ladder, level, { days, full, players = 4, base =
 export const miss = (s, target) => (s && Number.isFinite(s.meanPlusSd) ? Math.abs(s.meanPlusSd - target) : Infinity);
 
 /**
+ * Stats for one set of counts, screened: `screen` games first, and the simulator's full game count only when that
+ * lands within 2 of the target. Levels far from the target only steer the search, so a few games are enough for
+ * them, and those are the slow ones (hard decks stall).
+ */
+export function screened(sim, full, counts, target, screen = 100) {
+  if (!screen || screen >= sim.games) return sim.stats(full, counts);
+  const quick = sim.stats(full, counts, screen);
+  return miss(quick, target) > 2 ? quick : sim.stats(full, counts);
+}
+
+/**
  * Binary-searches the ladder level for one number of full days. Returns { level, counts, s, tried } for the level
  * closest to the target; `tried` maps every level looked at to its stats (null when the level does not fit).
  */
-export function tune({ sim, buildDeck, full, target = 5, days = 8, players = 4, log = () => {} }) {
+export function tune({ sim, buildDeck, full, target = 5, days = 8, players = 4, screen = 100, log = () => {} }) {
   const tiles = buildDeck();
   const ladder = rank(tiles);
   const n = ladder.length;
@@ -67,7 +78,7 @@ export function tune({ sim, buildDeck, full, target = 5, days = 8, players = 4, 
   const at = (level) => {
     if (!tried.has(level)) {
       const counts = countsAt(tiles, ladder, level, { days, full, players });
-      const s = counts ? sim.stats(full, counts) : null;
+      const s = counts ? screened(sim, full, counts, target, screen) : null;
       tried.set(level, s && { ...s, counts });
       log(`  F=${full} level ${level}: ${s ? `mean+sd ${s.meanPlusSd.toFixed(2)} (stalled ${s.stalled}, undealt ${s.undealt})` : 'breaks the sizing rules'}`);
     }

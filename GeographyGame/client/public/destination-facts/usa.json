@@ -1,0 +1,638 @@
+{
+  "deck": "usa",
+  "title": "USA",
+  "tiles": {
+    "JFK": {
+      "name": "JFK Airport",
+      "icon": "✈️",
+      "blurb": "New York's main international airport.",
+      "at": [
+        40.6413,
+        -73.7781
+      ]
+    },
+    "LIB": {
+      "name": "Statue of Liberty",
+      "icon": "🗽",
+      "blurb": "The copper lady in New York Harbor.",
+      "at": [
+        40.6892,
+        -74.0445
+      ]
+    },
+    "CPK": {
+      "name": "Central Park",
+      "icon": "🌳",
+      "blurb": "843 acres of green in Manhattan.",
+      "at": [
+        40.7829,
+        -73.9654
+      ]
+    },
+    "TIM": {
+      "name": "Times Square and Broadway",
+      "icon": "🎭",
+      "blurb": "Neon and theaters.",
+      "at": [
+        40.758,
+        -73.9855
+      ]
+    },
+    "MET": {
+      "name": "The Met",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        40.7794,
+        -73.9632
+      ]
+    },
+    "BRB": {
+      "name": "Brooklyn Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge walk.",
+      "at": [
+        40.7061,
+        -73.9969
+      ]
+    },
+    "BOS": {
+      "name": "Boston's Freedom Trail",
+      "icon": "🔔",
+      "blurb": "Revolutionary trail.",
+      "at": [
+        42.3601,
+        -71.0589
+      ]
+    },
+    "NIA": {
+      "name": "Niagara Falls",
+      "icon": "💦",
+      "blurb": "The falls.",
+      "at": [
+        43.0828,
+        -79.0742
+      ]
+    },
+    "PHI": {
+      "name": "Philadelphia",
+      "icon": "🔔",
+      "blurb": "Liberty Bell.",
+      "at": [
+        39.9496,
+        -75.1503
+      ]
+    },
+    "ACA": {
+      "name": "Acadia National Park",
+      "icon": "🌊",
+      "blurb": "Rocky coast park.",
+      "at": [
+        44.3386,
+        -68.2733
+      ]
+    },
+    "CAP": {
+      "name": "Cape Cod",
+      "icon": "🏖️",
+      "blurb": "Dunes and lighthouses.",
+      "at": [
+        41.6688,
+        -70.2962
+      ]
+    },
+    "NEF": {
+      "name": "New England fall foliage",
+      "icon": "🍁",
+      "blurb": "Fall leaves.",
+      "at": [
+        44.27,
+        -71.3
+      ]
+    },
+    "IAD": {
+      "name": "Dulles Airport",
+      "icon": "✈️",
+      "blurb": "Washington's airport.",
+      "at": [
+        38.9531,
+        -77.4565
+      ]
+    },
+    "MAL": {
+      "name": "National Mall",
+      "icon": "🏛️",
+      "blurb": "Monuments.",
+      "at": [
+        38.8895,
+        -77.0353
+      ]
+    },
+    "SMI": {
+      "name": "Smithsonian museums",
+      "icon": "🦕",
+      "blurb": "Free museums.",
+      "at": [
+        38.8913,
+        -77.0261
+      ]
+    },
+    "NOL": {
+      "name": "New Orleans",
+      "icon": "🎷",
+      "blurb": "Jazz city.",
+      "at": [
+        29.9584,
+        -90.0644
+      ]
+    },
+    "NAS": {
+      "name": "Nashville honky-tonks",
+      "icon": "🎸",
+      "blurb": "Country music.",
+      "at": [
+        36.1612,
+        -86.7775
+      ]
+    },
+    "MEM": {
+      "name": "Memphis and Graceland",
+      "icon": "🎸",
+      "blurb": "Elvis's home.",
+      "at": [
+        35.0477,
+        -90.026
+      ]
+    },
+    "SMK": {
+      "name": "Great Smoky Mountains",
+      "icon": "⛰️",
+      "blurb": "Misty mountains.",
+      "at": [
+        35.6118,
+        -83.4895
+      ]
+    },
+    "SAV": {
+      "name": "Savannah",
+      "icon": "🌳",
+      "blurb": "Oak squares.",
+      "at": [
+        32.0809,
+        -81.0912
+      ]
+    },
+    "CHS": {
+      "name": "Charleston",
+      "icon": "🏘️",
+      "blurb": "Pastel houses.",
+      "at": [
+        32.7765,
+        -79.9311
+      ]
+    },
+    "ATL": {
+      "name": "Atlanta Airport",
+      "icon": "✈️",
+      "blurb": "Atlanta's airport.",
+      "at": [
+        33.6407,
+        -84.4277
+      ]
+    },
+    "MCO": {
+      "name": "Orlando Airport",
+      "icon": "✈️",
+      "blurb": "Orlando's airport.",
+      "at": [
+        28.4312,
+        -81.3081
+      ]
+    },
+    "WDW": {
+      "name": "Walt Disney World",
+      "icon": "🏰",
+      "blurb": "Theme parks.",
+      "at": [
+        28.3852,
+        -81.5639
+      ]
+    },
+    "UNI": {
+      "name": "Universal Orlando",
+      "icon": "🎢",
+      "blurb": "Theme parks.",
+      "at": [
+        28.472,
+        -81.4678
+      ]
+    },
+    "KSC": {
+      "name": "Kennedy Space Center",
+      "icon": "🚀",
+      "blurb": "Rockets.",
+      "at": [
+        28.5729,
+        -80.649
+      ]
+    },
+    "MIA": {
+      "name": "Miami Beach",
+      "icon": "🏖️",
+      "blurb": "Art Deco beach.",
+      "at": [
+        25.7907,
+        -80.13
+      ]
+    },
+    "EVE": {
+      "name": "Everglades",
+      "icon": "🐊",
+      "blurb": "Swamps.",
+      "at": [
+        25.2866,
+        -80.8987
+      ]
+    },
+    "KEY": {
+      "name": "Key West",
+      "icon": "🌴",
+      "blurb": "Island town.",
+      "at": [
+        24.5551,
+        -81.78
+      ]
+    },
+    "ORD": {
+      "name": "O'Hare Airport",
+      "icon": "✈️",
+      "blurb": "Chicago's airport.",
+      "at": [
+        41.9742,
+        -87.9073
+      ]
+    },
+    "CHI": {
+      "name": "Chicago",
+      "icon": "🏙️",
+      "blurb": "Skyscrapers.",
+      "at": [
+        41.8781,
+        -87.6298
+      ]
+    },
+    "RUS": {
+      "name": "Mount Rushmore",
+      "icon": "🗿",
+      "blurb": "Presidents' faces.",
+      "at": [
+        43.8791,
+        -103.4591
+      ]
+    },
+    "BAD": {
+      "name": "Badlands",
+      "icon": "🏜️",
+      "blurb": "Eroded buttes.",
+      "at": [
+        43.8554,
+        -102.3397
+      ]
+    },
+    "SAA": {
+      "name": "San Antonio's River Walk and the Alamo",
+      "icon": "🏰",
+      "blurb": "The Alamo.",
+      "at": [
+        29.426,
+        -98.4861
+      ]
+    },
+    "AUS": {
+      "name": "Austin live music",
+      "icon": "🎸",
+      "blurb": "Live music.",
+      "at": [
+        30.2672,
+        -97.7431
+      ]
+    },
+    "SFE": {
+      "name": "Santa Fe",
+      "icon": "🏜️",
+      "blurb": "Adobe town.",
+      "at": [
+        35.687,
+        -105.9378
+      ]
+    },
+    "WHS": {
+      "name": "White Sands",
+      "icon": "🏜️",
+      "blurb": "White dunes.",
+      "at": [
+        32.7872,
+        -106.3257
+      ]
+    },
+    "MON": {
+      "name": "Monument Valley",
+      "icon": "🏜️",
+      "blurb": "Sandstone buttes.",
+      "at": [
+        36.998,
+        -110.0985
+      ]
+    },
+    "SED": {
+      "name": "Sedona",
+      "icon": "🏜️",
+      "blurb": "Red rocks.",
+      "at": [
+        34.8697,
+        -111.761
+      ]
+    },
+    "GCN": {
+      "name": "Grand Canyon",
+      "icon": "🏞️",
+      "blurb": "A vast canyon.",
+      "at": [
+        36.0544,
+        -112.1401
+      ]
+    },
+    "ANT": {
+      "name": "Antelope Canyon",
+      "icon": "🌀",
+      "blurb": "Slot canyon.",
+      "at": [
+        36.8619,
+        -111.3743
+      ]
+    },
+    "LAS": {
+      "name": "Las Vegas Strip",
+      "icon": "🎰",
+      "blurb": "The Strip.",
+      "at": [
+        36.1147,
+        -115.1728
+      ]
+    },
+    "LSA": {
+      "name": "Las Vegas Airport",
+      "icon": "✈️",
+      "blurb": "Las Vegas's airport.",
+      "at": [
+        36.084,
+        -115.1537
+      ]
+    },
+    "YEL": {
+      "name": "Yellowstone",
+      "icon": "♨️",
+      "blurb": "Geysers.",
+      "at": [
+        44.4605,
+        -110.8281
+      ]
+    },
+    "GTE": {
+      "name": "Grand Teton",
+      "icon": "🏔️",
+      "blurb": "Jagged peaks.",
+      "at": [
+        43.7904,
+        -110.6818
+      ]
+    },
+    "ZIO": {
+      "name": "Zion",
+      "icon": "🏞️",
+      "blurb": "Red canyon.",
+      "at": [
+        37.2982,
+        -113.0263
+      ]
+    },
+    "ARC": {
+      "name": "Arches",
+      "icon": "🌉",
+      "blurb": "Stone arches.",
+      "at": [
+        38.7331,
+        -109.5925
+      ]
+    },
+    "BRY": {
+      "name": "Bryce Canyon",
+      "icon": "🏜️",
+      "blurb": "Hoodoos.",
+      "at": [
+        37.593,
+        -112.1871
+      ]
+    },
+    "RMN": {
+      "name": "Rocky Mountain National Park",
+      "icon": "🏔️",
+      "blurb": "Alpine park.",
+      "at": [
+        40.3428,
+        -105.6836
+      ]
+    },
+    "GLA": {
+      "name": "Glacier National Park",
+      "icon": "🏔️",
+      "blurb": "Glacier park.",
+      "at": [
+        48.7596,
+        -113.787
+      ]
+    },
+    "LAX": {
+      "name": "Los Angeles Airport",
+      "icon": "✈️",
+      "blurb": "Los Angeles's airport.",
+      "at": [
+        33.9416,
+        -118.4085
+      ]
+    },
+    "HOL": {
+      "name": "Hollywood",
+      "icon": "🎬",
+      "blurb": "Hollywood.",
+      "at": [
+        34.0928,
+        -118.3287
+      ]
+    },
+    "SMO": {
+      "name": "Santa Monica Pier",
+      "icon": "🎡",
+      "blurb": "Pier.",
+      "at": [
+        34.0094,
+        -118.4973
+      ]
+    },
+    "DIS": {
+      "name": "Disneyland",
+      "icon": "🏰",
+      "blurb": "Disneyland.",
+      "at": [
+        33.8121,
+        -117.919
+      ]
+    },
+    "SFO": {
+      "name": "San Francisco's Golden Gate",
+      "icon": "🌉",
+      "blurb": "Golden Gate.",
+      "at": [
+        37.8199,
+        -122.4783
+      ]
+    },
+    "ALC": {
+      "name": "Alcatraz",
+      "icon": "🏝️",
+      "blurb": "Prison island.",
+      "at": [
+        37.8267,
+        -122.423
+      ]
+    },
+    "YOS": {
+      "name": "Yosemite",
+      "icon": "🏔️",
+      "blurb": "Granite valley.",
+      "at": [
+        37.7456,
+        -119.5936
+      ]
+    },
+    "BIG": {
+      "name": "Big Sur",
+      "icon": "🌊",
+      "blurb": "Coast road.",
+      "at": [
+        36.2704,
+        -121.8081
+      ]
+    },
+    "NAP": {
+      "name": "Napa Valley",
+      "icon": "🍷",
+      "blurb": "Wine.",
+      "at": [
+        38.5025,
+        -122.2654
+      ]
+    },
+    "DEA": {
+      "name": "Death Valley",
+      "icon": "🏜️",
+      "blurb": "Hottest desert.",
+      "at": [
+        36.5054,
+        -117.0794
+      ]
+    },
+    "SDG": {
+      "name": "San Diego",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        32.7157,
+        -117.1611
+      ]
+    },
+    "SEA": {
+      "name": "Seattle's Pike Place Market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        47.6097,
+        -122.3422
+      ]
+    },
+    "RAI": {
+      "name": "Mount Rainier",
+      "icon": "🏔️",
+      "blurb": "Volcano.",
+      "at": [
+        46.8523,
+        -121.7603
+      ]
+    },
+    "DEN": {
+      "name": "Denali",
+      "icon": "🏔️",
+      "blurb": "Highest peak.",
+      "at": [
+        63.0692,
+        -151.007
+      ]
+    },
+    "JNU": {
+      "name": "Juneau glaciers",
+      "icon": "🧊",
+      "blurb": "Glaciers.",
+      "at": [
+        58.3019,
+        -134.4197
+      ]
+    },
+    "HNL": {
+      "name": "Honolulu and Waikiki",
+      "icon": "🏄",
+      "blurb": "Waikiki.",
+      "at": [
+        21.2793,
+        -157.8292
+      ]
+    },
+    "MAU": {
+      "name": "Maui's Road to Hana",
+      "icon": "🌺",
+      "blurb": "Road to Hana.",
+      "at": [
+        20.7576,
+        -155.9884
+      ]
+    },
+    "HAV": {
+      "name": "Hawaiʻi Volcanoes",
+      "icon": "🌋",
+      "blurb": "Volcanoes.",
+      "at": [
+        19.4194,
+        -155.2885
+      ]
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    },
+    "$AMT": {
+      "name": "Amtrak",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$RTE": {
+      "name": "Route 66 road trip",
+      "icon": "🛣️",
+      "blurb": "Route 66."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Car."
+    }
+  }
+}

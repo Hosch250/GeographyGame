@@ -1,0 +1,589 @@
+{
+  "deck": "washingtondc",
+  "title": "Washington, D.C.",
+  "tiles": {
+    "LIN": {
+      "name": "Lincoln Memorial",
+      "icon": "🏛️",
+      "blurb": "A seated Lincoln looking down the Mall.",
+      "at": [
+        38.8893,
+        -77.0502
+      ]
+    },
+    "LNT": {
+      "name": "Monuments by night",
+      "icon": "🌙",
+      "blurb": "The memorials lit up after dark.",
+      "at": [
+        38.889,
+        -77.045
+      ]
+    },
+    "WAS": {
+      "name": "Washington Monument",
+      "icon": "🗼",
+      "blurb": "A marble obelisk.",
+      "at": [
+        38.8895,
+        -77.0353
+      ]
+    },
+    "REF": {
+      "name": "Reflecting Pool",
+      "icon": "🏞️",
+      "blurb": "Reflecting pool.",
+      "at": [
+        38.8893,
+        -77.0434
+      ]
+    },
+    "WWI": {
+      "name": "World War II Memorial",
+      "icon": "🎖️",
+      "blurb": "WWII memorial.",
+      "at": [
+        38.8894,
+        -77.0405
+      ]
+    },
+    "VIE": {
+      "name": "Vietnam Veterans Memorial",
+      "icon": "🕯️",
+      "blurb": "Black granite wall.",
+      "at": [
+        38.8913,
+        -77.0477
+      ]
+    },
+    "KOR": {
+      "name": "Korean War Memorial",
+      "icon": "🪖",
+      "blurb": "Soldier statues.",
+      "at": [
+        38.8878,
+        -77.0475
+      ]
+    },
+    "MLK": {
+      "name": "Martin Luther King Jr. Memorial",
+      "icon": "🗿",
+      "blurb": "Stone of hope.",
+      "at": [
+        38.8862,
+        -77.0442
+      ]
+    },
+    "JEF": {
+      "name": "Jefferson Memorial",
+      "icon": "🏛️",
+      "blurb": "Domed memorial.",
+      "at": [
+        38.8814,
+        -77.0365
+      ]
+    },
+    "FDR": {
+      "name": "FDR Memorial",
+      "icon": "🗿",
+      "blurb": "Garden memorial.",
+      "at": [
+        38.8838,
+        -77.0441
+      ]
+    },
+    "TID": {
+      "name": "Tidal Basin cherry blossoms",
+      "icon": "🌸",
+      "blurb": "Cherry blossoms.",
+      "at": [
+        38.884,
+        -77.039
+      ]
+    },
+    "AIR": {
+      "name": "National Air and Space Museum",
+      "icon": "🚀",
+      "blurb": "Air and space.",
+      "at": [
+        38.8882,
+        -77.0199
+      ]
+    },
+    "NHN": {
+      "name": "Natural History Museum",
+      "icon": "🦕",
+      "blurb": "Natural history.",
+      "at": [
+        38.8913,
+        -77.0261
+      ]
+    },
+    "AMH": {
+      "name": "American History Museum",
+      "icon": "🇺🇸",
+      "blurb": "American history.",
+      "at": [
+        38.8912,
+        -77.03
+      ]
+    },
+    "AAH": {
+      "name": "African American History and Culture Museum",
+      "icon": "🏛️",
+      "blurb": "Bronze-clad museum.",
+      "at": [
+        38.8911,
+        -77.0327
+      ]
+    },
+    "NGA": {
+      "name": "National Gallery of Art",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        38.8913,
+        -77.0199
+      ]
+    },
+    "HIR": {
+      "name": "Hirshhorn",
+      "icon": "🍩",
+      "blurb": "Round museum.",
+      "at": [
+        38.8881,
+        -77.023
+      ]
+    },
+    "AMI": {
+      "name": "National Museum of the American Indian",
+      "icon": "🪶",
+      "blurb": "Native museum.",
+      "at": [
+        38.8881,
+        -77.0163
+      ]
+    },
+    "CAS": {
+      "name": "Smithsonian Castle",
+      "icon": "🏰",
+      "blurb": "Red castle.",
+      "at": [
+        38.8888,
+        -77.026
+      ]
+    },
+    "HOL": {
+      "name": "Holocaust Memorial Museum",
+      "icon": "🕯️",
+      "blurb": "Holocaust museum.",
+      "at": [
+        38.8867,
+        -77.0326
+      ]
+    },
+    "BOT": {
+      "name": "US Botanic Garden",
+      "icon": "🌺",
+      "blurb": "Conservatory.",
+      "at": [
+        38.8881,
+        -77.013
+      ]
+    },
+    "SCU": {
+      "name": "Sculpture Garden",
+      "icon": "🗿",
+      "blurb": "Sculpture garden.",
+      "at": [
+        38.8913,
+        -77.0231
+      ]
+    },
+    "CAP": {
+      "name": "US Capitol tour",
+      "icon": "🏛️",
+      "blurb": "Capitol dome.",
+      "at": [
+        38.8899,
+        -77.0091
+      ]
+    },
+    "LOC": {
+      "name": "Library of Congress",
+      "icon": "📚",
+      "blurb": "Library reading room.",
+      "at": [
+        38.8887,
+        -77.0047
+      ]
+    },
+    "SCO": {
+      "name": "Supreme Court",
+      "icon": "⚖️",
+      "blurb": "Supreme Court.",
+      "at": [
+        38.8906,
+        -77.0044
+      ]
+    },
+    "EAS": {
+      "name": "Eastern Market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        38.8865,
+        -76.9963
+      ]
+    },
+    "FOL": {
+      "name": "Folger Shakespeare Library",
+      "icon": "🎭",
+      "blurb": "Shakespeare library.",
+      "at": [
+        38.889,
+        -77.003
+      ]
+    },
+    "UNS": {
+      "name": "Union Station",
+      "icon": "🚉",
+      "blurb": "Grand station.",
+      "at": [
+        38.8973,
+        -77.0063
+      ]
+    },
+    "WHI": {
+      "name": "The White House",
+      "icon": "🏛️",
+      "blurb": "The White House.",
+      "at": [
+        38.8977,
+        -77.0365
+      ]
+    },
+    "LAF": {
+      "name": "Lafayette Square",
+      "icon": "🌳",
+      "blurb": "Park square.",
+      "at": [
+        38.8995,
+        -77.0366
+      ]
+    },
+    "REN": {
+      "name": "Renwick Gallery",
+      "icon": "🖼️",
+      "blurb": "Craft gallery.",
+      "at": [
+        38.8987,
+        -77.0393
+      ]
+    },
+    "POR": {
+      "name": "National Portrait Gallery",
+      "icon": "🖼️",
+      "blurb": "Portraits.",
+      "at": [
+        38.8977,
+        -77.023
+      ]
+    },
+    "ARC": {
+      "name": "National Archives",
+      "icon": "📜",
+      "blurb": "The Constitution.",
+      "at": [
+        38.8928,
+        -77.023
+      ]
+    },
+    "FOR": {
+      "name": "Ford's Theatre",
+      "icon": "🎭",
+      "blurb": "Lincoln's theatre.",
+      "at": [
+        38.8967,
+        -77.0257
+      ]
+    },
+    "SPY": {
+      "name": "International Spy Museum",
+      "icon": "🕵️",
+      "blurb": "Spy museum.",
+      "at": [
+        38.884,
+        -77.0255
+      ]
+    },
+    "KEN": {
+      "name": "Kennedy Center performance",
+      "icon": "🎻",
+      "blurb": "Performing arts.",
+      "at": [
+        38.8957,
+        -77.0559
+      ]
+    },
+    "WTR": {
+      "name": "Watergate",
+      "icon": "🏢",
+      "blurb": "Watergate.",
+      "at": [
+        38.899,
+        -77.055
+      ]
+    },
+    "GEO": {
+      "name": "Georgetown",
+      "icon": "🏘️",
+      "blurb": "Old town.",
+      "at": [
+        38.9097,
+        -77.0654
+      ]
+    },
+    "CAN": {
+      "name": "C&O Canal towpath",
+      "icon": "🚲",
+      "blurb": "Towpath.",
+      "at": [
+        38.904,
+        -77.063
+      ]
+    },
+    "DUM": {
+      "name": "Dumbarton Oaks",
+      "icon": "🌳",
+      "blurb": "Gardens.",
+      "at": [
+        38.9146,
+        -77.0638
+      ]
+    },
+    "DUP": {
+      "name": "Dupont Circle",
+      "icon": "⛲",
+      "blurb": "Circle.",
+      "at": [
+        38.9096,
+        -77.0434
+      ]
+    },
+    "UST": {
+      "name": "U Street jazz and Ben's Chili Bowl",
+      "icon": "🎷",
+      "blurb": "Jazz and chili.",
+      "at": [
+        38.917,
+        -77.0287
+      ]
+    },
+    "WHA": {
+      "name": "The Wharf",
+      "icon": "⛵",
+      "blurb": "Waterfront.",
+      "at": [
+        38.879,
+        -77.023
+      ]
+    },
+    "NAT": {
+      "name": "Nationals game",
+      "icon": "⚾",
+      "blurb": "Baseball.",
+      "at": [
+        38.873,
+        -77.0074
+      ]
+    },
+    "NAV": {
+      "name": "Navy Yard",
+      "icon": "⚓",
+      "blurb": "Navy Yard.",
+      "at": [
+        38.876,
+        -76.995
+      ]
+    },
+    "CAT": {
+      "name": "Washington National Cathedral",
+      "icon": "⛪",
+      "blurb": "Cathedral.",
+      "at": [
+        38.9306,
+        -77.0707
+      ]
+    },
+    "ZOO": {
+      "name": "National Zoo pandas",
+      "icon": "🐼",
+      "blurb": "Zoo.",
+      "at": [
+        38.9296,
+        -77.0498
+      ]
+    },
+    "ARB": {
+      "name": "National Arboretum",
+      "icon": "🌳",
+      "blurb": "Arboretum.",
+      "at": [
+        38.912,
+        -76.965
+      ]
+    },
+    "ARL": {
+      "name": "Arlington National Cemetery",
+      "icon": "🪦",
+      "blurb": "Cemetery.",
+      "at": [
+        38.8783,
+        -77.0687
+      ]
+    },
+    "TOM": {
+      "name": "Tomb of the Unknown Soldier guard",
+      "icon": "💂",
+      "blurb": "Guard change.",
+      "at": [
+        38.8762,
+        -77.072
+      ]
+    },
+    "IWO": {
+      "name": "Marine Corps War Memorial",
+      "icon": "🗿",
+      "blurb": "Flag raising.",
+      "at": [
+        38.8904,
+        -77.07
+      ]
+    },
+    "PEN": {
+      "name": "Pentagon Memorial",
+      "icon": "🕯️",
+      "blurb": "9/11 memorial.",
+      "at": [
+        38.87,
+        -77.058
+      ]
+    },
+    "ALX": {
+      "name": "Old Town Alexandria",
+      "icon": "🏘️",
+      "blurb": "Colonial town.",
+      "at": [
+        38.8048,
+        -77.0469
+      ]
+    },
+    "UDV": {
+      "name": "Udvar-Hazy Center",
+      "icon": "🛩️",
+      "blurb": "Shuttle hangar.",
+      "at": [
+        38.911,
+        -77.444
+      ]
+    },
+    "MTV": {
+      "name": "Mount Vernon",
+      "icon": "🏡",
+      "blurb": "Washington's home.",
+      "at": [
+        38.7293,
+        -77.1074
+      ]
+    },
+    "ANN": {
+      "name": "Annapolis",
+      "icon": "⛵",
+      "blurb": "Sailing capital.",
+      "at": [
+        38.9784,
+        -76.4922
+      ]
+    },
+    "BAL": {
+      "name": "Baltimore Inner Harbor",
+      "icon": "⚓",
+      "blurb": "Harbor.",
+      "at": [
+        39.2858,
+        -76.6131
+      ]
+    },
+    "GTB": {
+      "name": "Gettysburg",
+      "icon": "⚔️",
+      "blurb": "Battlefield.",
+      "at": [
+        39.8309,
+        -77.2311
+      ]
+    },
+    "HAR": {
+      "name": "Harpers Ferry",
+      "icon": "🏘️",
+      "blurb": "River town.",
+      "at": [
+        39.3254,
+        -77.7389
+      ]
+    },
+    "SHE": {
+      "name": "Shenandoah's Skyline Drive",
+      "icon": "🛣️",
+      "blurb": "Ridge drive.",
+      "at": [
+        38.53,
+        -78.44
+      ]
+    },
+    "GFP": {
+      "name": "Great Falls Park",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        38.9985,
+        -77.255
+      ]
+    },
+    "DCA": {
+      "name": "Reagan National Airport",
+      "icon": "✈️",
+      "blurb": "Washington's close-in airport.",
+      "at": [
+        38.8512,
+        -77.0402
+      ]
+    },
+    "$MET": {
+      "name": "Metrorail",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$CBS": {
+      "name": "Capital Bikeshare",
+      "icon": "🚲",
+      "blurb": "Bikeshare."
+    },
+    "$CIR": {
+      "name": "DC Circulator",
+      "icon": "🚌",
+      "blurb": "Circulator."
+    },
+    "$WTX": {
+      "name": "Potomac water taxi",
+      "icon": "🚤",
+      "blurb": "Water taxi."
+    },
+    "$AMT": {
+      "name": "Amtrak from Union Station",
+      "icon": "🚆",
+      "blurb": "Amtrak."
+    }
+  }
+}

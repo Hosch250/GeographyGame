@@ -1,0 +1,481 @@
+{
+  "deck": "montreal",
+  "title": "Montreal",
+  "tiles": {
+    "NDB": {
+      "name": "Notre-Dame Basilica",
+      "icon": "⛪",
+      "blurb": "A Gothic Revival basilica with a deep blue, gold-starred interior.",
+      "at": [
+        45.5045,
+        -73.5561
+      ]
+    },
+    "AUR": {
+      "name": "Aura light show at Notre-Dame",
+      "icon": "✨",
+      "blurb": "A light and sound show inside the basilica.",
+      "at": [
+        45.5046,
+        -73.556
+      ]
+    },
+    "PDA": {
+      "name": "Place d'Armes",
+      "icon": "🏛️",
+      "blurb": "The old city's central square.",
+      "at": [
+        45.505,
+        -73.557
+      ]
+    },
+    "PJC": {
+      "name": "Place Jacques-Cartier",
+      "icon": "🌸",
+      "blurb": "A sloping square of cafés and street performers.",
+      "at": [
+        45.5075,
+        -73.553
+      ]
+    },
+    "BSC": {
+      "name": "Bonsecours Market",
+      "icon": "🏛️",
+      "blurb": "A domed 19th-century market hall.",
+      "at": [
+        45.5085,
+        -73.5515
+      ]
+    },
+    "PAC": {
+      "name": "Pointe-à-Callière museum",
+      "icon": "🏺",
+      "blurb": "The city's birthplace, underground.",
+      "at": [
+        45.5025,
+        -73.5545
+      ]
+    },
+    "CHT": {
+      "name": "Château Ramezay",
+      "icon": "🏰",
+      "blurb": "A governor's 1705 mansion.",
+      "at": [
+        45.508,
+        -73.553
+      ]
+    },
+    "STP": {
+      "name": "Rue Saint-Paul",
+      "icon": "🏘️",
+      "blurb": "A cobbled street of galleries.",
+      "at": [
+        45.506,
+        -73.554
+      ]
+    },
+    "OPO": {
+      "name": "Old Port",
+      "icon": "⚓",
+      "blurb": "A waterfront park.",
+      "at": [
+        45.507,
+        -73.55
+      ]
+    },
+    "WHE": {
+      "name": "La Grande Roue",
+      "icon": "🎡",
+      "blurb": "Canada's tallest wheel.",
+      "at": [
+        45.508,
+        -73.548
+      ]
+    },
+    "ZIP": {
+      "name": "MTL Zipline",
+      "icon": "🪢",
+      "blurb": "A zip line over the port.",
+      "at": [
+        45.5065,
+        -73.549
+      ]
+    },
+    "SPA": {
+      "name": "Bota Bota spa boat",
+      "icon": "🧖",
+      "blurb": "A floating spa.",
+      "at": [
+        45.5,
+        -73.552
+      ]
+    },
+    "HAB": {
+      "name": "Habitat 67",
+      "icon": "🏢",
+      "blurb": "Stacked concrete boxes from Expo 67.",
+      "at": [
+        45.4999,
+        -73.5433
+      ]
+    },
+    "MMF": {
+      "name": "Montreal Museum of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "Fine arts.",
+      "at": [
+        45.4985,
+        -73.5795
+      ]
+    },
+    "MCC": {
+      "name": "McCord Stewart Museum",
+      "icon": "🏛️",
+      "blurb": "Social history.",
+      "at": [
+        45.5045,
+        -73.5735
+      ]
+    },
+    "CAT": {
+      "name": "Mary Queen of the World Cathedral",
+      "icon": "⛪",
+      "blurb": "A small St Peter's.",
+      "at": [
+        45.499,
+        -73.569
+      ]
+    },
+    "UND": {
+      "name": "Underground City",
+      "icon": "🛍️",
+      "blurb": "A tunnel network of shops.",
+      "at": [
+        45.502,
+        -73.568
+      ]
+    },
+    "QDS": {
+      "name": "Quartier des Spectacles",
+      "icon": "🎭",
+      "blurb": "The festival district.",
+      "at": [
+        45.5085,
+        -73.566
+      ]
+    },
+    "JFS": {
+      "name": "Jazz Festival",
+      "icon": "🎷",
+      "blurb": "The world's largest jazz festival.",
+      "at": [
+        45.508,
+        -73.5665
+      ]
+    },
+    "JPL": {
+      "name": "Just for Laughs",
+      "icon": "😂",
+      "blurb": "Comedy festival.",
+      "at": [
+        45.509,
+        -73.565
+      ]
+    },
+    "CGA": {
+      "name": "Canadiens game at the Bell Centre",
+      "icon": "🏒",
+      "blurb": "Habs hockey.",
+      "at": [
+        45.4961,
+        -73.5693
+      ]
+    },
+    "MCG": {
+      "name": "McGill campus",
+      "icon": "🎓",
+      "blurb": "A campus.",
+      "at": [
+        45.5048,
+        -73.5772
+      ]
+    },
+    "MRY": {
+      "name": "Mount Royal lookout",
+      "icon": "🌄",
+      "blurb": "The city view.",
+      "at": [
+        45.504,
+        -73.5875
+      ]
+    },
+    "TAM": {
+      "name": "Tam-Tams on Sunday",
+      "icon": "🥁",
+      "blurb": "Sunday drum circle.",
+      "at": [
+        45.514,
+        -73.586
+      ]
+    },
+    "ORA": {
+      "name": "Saint Joseph's Oratory",
+      "icon": "⛪",
+      "blurb": "A huge domed shrine.",
+      "at": [
+        45.4924,
+        -73.6178
+      ]
+    },
+    "BEA": {
+      "name": "Beaver Lake",
+      "icon": "⛸️",
+      "blurb": "A park lake.",
+      "at": [
+        45.499,
+        -73.597
+      ]
+    },
+    "PLA": {
+      "name": "Plateau staircases",
+      "icon": "🪜",
+      "blurb": "Outdoor spiral staircases.",
+      "at": [
+        45.523,
+        -73.58
+      ]
+    },
+    "MIL": {
+      "name": "Mile End",
+      "icon": "☕",
+      "blurb": "A creative district.",
+      "at": [
+        45.525,
+        -73.6
+      ]
+    },
+    "BAG": {
+      "name": "St-Viateur bagels",
+      "icon": "🥯",
+      "blurb": "Wood-fired bagels.",
+      "at": [
+        45.523,
+        -73.602
+      ]
+    },
+    "SMO": {
+      "name": "Schwartz's smoked meat",
+      "icon": "🥪",
+      "blurb": "Smoked meat sandwiches.",
+      "at": [
+        45.5165,
+        -73.5778
+      ]
+    },
+    "JTM": {
+      "name": "Jean-Talon Market",
+      "icon": "🧺",
+      "blurb": "A farmers' market.",
+      "at": [
+        45.536,
+        -73.615
+      ]
+    },
+    "LAF": {
+      "name": "Parc La Fontaine",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        45.527,
+        -73.57
+      ]
+    },
+    "MUR": {
+      "name": "Mural festival walls",
+      "icon": "🎨",
+      "blurb": "Street murals.",
+      "at": [
+        45.518,
+        -73.582
+      ]
+    },
+    "LIT": {
+      "name": "Little Italy",
+      "icon": "🍝",
+      "blurb": "Little Italy.",
+      "at": [
+        45.534,
+        -73.613
+      ]
+    },
+    "OLY": {
+      "name": "Olympic Stadium tower",
+      "icon": "🏟️",
+      "blurb": "A leaning tower.",
+      "at": [
+        45.5579,
+        -73.5515
+      ]
+    },
+    "BIO": {
+      "name": "Biodôme",
+      "icon": "🐧",
+      "blurb": "Four ecosystems.",
+      "at": [
+        45.5597,
+        -73.5497
+      ]
+    },
+    "BOT": {
+      "name": "Botanical Garden",
+      "icon": "🌺",
+      "blurb": "Botanical gardens.",
+      "at": [
+        45.56,
+        -73.563
+      ]
+    },
+    "INS": {
+      "name": "Insectarium",
+      "icon": "🦋",
+      "blurb": "Insects.",
+      "at": [
+        45.561,
+        -73.564
+      ]
+    },
+    "LAC": {
+      "name": "Lachine Canal by bike",
+      "icon": "🚲",
+      "blurb": "A canal bike path.",
+      "at": [
+        45.48,
+        -73.58
+      ]
+    },
+    "ATW": {
+      "name": "Atwater Market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        45.48,
+        -73.578
+      ]
+    },
+    "SJE": {
+      "name": "Parc Jean-Drapeau and the Biosphere",
+      "icon": "🌐",
+      "blurb": "A geodesic dome.",
+      "at": [
+        45.514,
+        -73.531
+      ]
+    },
+    "SIX": {
+      "name": "La Ronde",
+      "icon": "🎢",
+      "blurb": "An amusement park.",
+      "at": [
+        45.522,
+        -73.534
+      ]
+    },
+    "POU": {
+      "name": "Poutine",
+      "icon": "🍟",
+      "blurb": "Fries, curds and gravy.",
+      "at": [
+        45.52,
+        -73.58
+      ]
+    },
+    "TRE": {
+      "name": "Mont-Tremblant",
+      "icon": "⛷️",
+      "blurb": "A ski resort.",
+      "at": [
+        46.21,
+        -74.585
+      ]
+    },
+    "QUE": {
+      "name": "Quebec City",
+      "icon": "🏰",
+      "blurb": "A walled French city.",
+      "at": [
+        46.8139,
+        -71.208
+      ]
+    },
+    "EAS": {
+      "name": "Eastern Townships wine",
+      "icon": "🍷",
+      "blurb": "Wineries.",
+      "at": [
+        45.2,
+        -72.1
+      ]
+    },
+    "SUG": {
+      "name": "Sugar shack",
+      "icon": "🍁",
+      "blurb": "Maple taffy on snow.",
+      "at": [
+        45.5,
+        -73.9
+      ]
+    },
+    "OKA": {
+      "name": "Oka National Park",
+      "icon": "🏖️",
+      "blurb": "A lake park.",
+      "at": [
+        45.48,
+        -74.03
+      ]
+    },
+    "OTT": {
+      "name": "Ottawa",
+      "icon": "🏛️",
+      "blurb": "Canada's capital.",
+      "at": [
+        45.4215,
+        -75.6972
+      ]
+    },
+    "YUL": {
+      "name": "Trudeau Airport",
+      "icon": "✈️",
+      "blurb": "Montreal's airport.",
+      "at": [
+        45.4706,
+        -73.7408
+      ]
+    },
+    "$MET": {
+      "name": "Montreal Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$BIX": {
+      "name": "BIXI bike",
+      "icon": "🚲",
+      "blurb": "Bike share."
+    },
+    "$REM": {
+      "name": "REM light rail",
+      "icon": "🚈",
+      "blurb": "Light rail."
+    },
+    "$VIA": {
+      "name": "VIA Rail",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$FER": {
+      "name": "Navette fluviale",
+      "icon": "⛴️",
+      "blurb": "River shuttle."
+    }
+  }
+}

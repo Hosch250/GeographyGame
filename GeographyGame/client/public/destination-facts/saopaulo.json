@@ -1,0 +1,467 @@
+{
+  "deck": "saopaulo",
+  "title": "São Paulo",
+  "tiles": {
+    "SEC": {
+      "name": "Sé Cathedral",
+      "icon": "⛪",
+      "blurb": "A neo-Gothic cathedral at the city's zero point.",
+      "at": [
+        -23.5507,
+        -46.634
+      ]
+    },
+    "MER": {
+      "name": "Mercadão and the mortadella sandwich",
+      "icon": "🥪",
+      "blurb": "A stained-glass market famous for towering mortadella sandwiches.",
+      "at": [
+        -23.5418,
+        -46.6296
+      ]
+    },
+    "PAT": {
+      "name": "Pátio do Colégio",
+      "icon": "⛪",
+      "blurb": "The Jesuit site where the city began.",
+      "at": [
+        -23.548,
+        -46.6325
+      ]
+    },
+    "TMU": {
+      "name": "Theatro Municipal",
+      "icon": "🎭",
+      "blurb": "A grand opera house.",
+      "at": [
+        -23.5452,
+        -46.6383
+      ]
+    },
+    "EDI": {
+      "name": "Edifício Itália rooftop",
+      "icon": "🏙️",
+      "blurb": "Rooftop view.",
+      "at": [
+        -23.5455,
+        -46.643
+      ]
+    },
+    "COP": {
+      "name": "Copan Building",
+      "icon": "🏢",
+      "blurb": "Niemeyer's wave building.",
+      "at": [
+        -23.5466,
+        -46.6445
+      ]
+    },
+    "SBB": {
+      "name": "São Bento Monastery Mass",
+      "icon": "⛪",
+      "blurb": "Monastery Mass.",
+      "at": [
+        -23.544,
+        -46.634
+      ]
+    },
+    "FAR": {
+      "name": "Farol Santander view",
+      "icon": "🏙️",
+      "blurb": "Tower view.",
+      "at": [
+        -23.5465,
+        -46.634
+      ]
+    },
+    "PIN": {
+      "name": "Pinacoteca",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        -23.5342,
+        -46.6339
+      ]
+    },
+    "LUZ": {
+      "name": "Luz Station and the Portuguese Language Museum",
+      "icon": "🚉",
+      "blurb": "Station and museum.",
+      "at": [
+        -23.535,
+        -46.6355
+      ]
+    },
+    "BEC": {
+      "name": "25 de Março street market",
+      "icon": "🛍️",
+      "blurb": "Street market.",
+      "at": [
+        -23.542,
+        -46.631
+      ]
+    },
+    "PAU": {
+      "name": "Avenida Paulista",
+      "icon": "🏙️",
+      "blurb": "The main avenue.",
+      "at": [
+        -23.5614,
+        -46.6559
+      ]
+    },
+    "MAS": {
+      "name": "MASP",
+      "icon": "🖼️",
+      "blurb": "Art on red stilts.",
+      "at": [
+        -23.5614,
+        -46.6558
+      ]
+    },
+    "PSU": {
+      "name": "Paulista on a car-free Sunday",
+      "icon": "🚶",
+      "blurb": "Car-free Sunday.",
+      "at": [
+        -23.563,
+        -46.654
+      ]
+    },
+    "IMS": {
+      "name": "Instituto Moreira Salles",
+      "icon": "📷",
+      "blurb": "Photography.",
+      "at": [
+        -23.558,
+        -46.662
+      ]
+    },
+    "JAP": {
+      "name": "Japan House",
+      "icon": "🏯",
+      "blurb": "Japanese culture.",
+      "at": [
+        -23.564,
+        -46.653
+      ]
+    },
+    "TRI": {
+      "name": "Trianon Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        -23.562,
+        -46.657
+      ]
+    },
+    "LIB": {
+      "name": "Liberdade Japanese quarter",
+      "icon": "🏮",
+      "blurb": "Japanese quarter.",
+      "at": [
+        -23.558,
+        -46.635
+      ]
+    },
+    "LFF": {
+      "name": "Liberdade Sunday fair",
+      "icon": "🧺",
+      "blurb": "Street fair.",
+      "at": [
+        -23.555,
+        -46.6355
+      ]
+    },
+    "BIX": {
+      "name": "Bixiga cantinas",
+      "icon": "🍝",
+      "blurb": "Italian cantinas.",
+      "at": [
+        -23.558,
+        -46.645
+      ]
+    },
+    "BAT": {
+      "name": "Beco do Batman",
+      "icon": "🎨",
+      "blurb": "Graffiti alley.",
+      "at": [
+        -23.556,
+        -46.688
+      ]
+    },
+    "VIL": {
+      "name": "Vila Madalena bars",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        -23.555,
+        -46.69
+      ]
+    },
+    "PFS": {
+      "name": "Pinheiros food scene",
+      "icon": "🍽️",
+      "blurb": "Food scene.",
+      "at": [
+        -23.565,
+        -46.685
+      ]
+    },
+    "INS": {
+      "name": "Instituto Tomie Ohtake",
+      "icon": "🖼️",
+      "blurb": "Art institute.",
+      "at": [
+        -23.568,
+        -46.696
+      ]
+    },
+    "BEN": {
+      "name": "Benedito Calixto antiques fair",
+      "icon": "🧺",
+      "blurb": "Antiques fair.",
+      "at": [
+        -23.559,
+        -46.683
+      ]
+    },
+    "IBI": {
+      "name": "Ibirapuera Park",
+      "icon": "🌳",
+      "blurb": "The big park.",
+      "at": [
+        -23.5874,
+        -46.6576
+      ]
+    },
+    "MAM": {
+      "name": "MAM and the Oca",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        -23.587,
+        -46.655
+      ]
+    },
+    "AFR": {
+      "name": "Afro Brasil Museum",
+      "icon": "🏺",
+      "blurb": "Afro-Brazilian art.",
+      "at": [
+        -23.585,
+        -46.657
+      ]
+    },
+    "BOT": {
+      "name": "Botanical Garden",
+      "icon": "🌺",
+      "blurb": "Gardens.",
+      "at": [
+        -23.64,
+        -46.62
+      ]
+    },
+    "VLA": {
+      "name": "Villa-Lobos Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        -23.546,
+        -46.723
+      ]
+    },
+    "PIZ": {
+      "name": "São Paulo pizza",
+      "icon": "🍕",
+      "blurb": "Pizza.",
+      "at": [
+        -23.56,
+        -46.648
+      ]
+    },
+    "FEI": {
+      "name": "Feijoada Saturday",
+      "icon": "🍲",
+      "blurb": "Feijoada.",
+      "at": [
+        -23.568,
+        -46.66
+      ]
+    },
+    "TAS": {
+      "name": "Tasting menu at D.O.M.",
+      "icon": "🍽️",
+      "blurb": "Tasting menu.",
+      "at": [
+        -23.568,
+        -46.668
+      ]
+    },
+    "SAM": {
+      "name": "Samba in Vila Madalena",
+      "icon": "💃",
+      "blurb": "Samba.",
+      "at": [
+        -23.554,
+        -46.691
+      ]
+    },
+    "FUT": {
+      "name": "Corinthians or Palmeiras match",
+      "icon": "⚽",
+      "blurb": "Football.",
+      "at": [
+        -23.5275,
+        -46.6785
+      ]
+    },
+    "FTM": {
+      "name": "Football Museum",
+      "icon": "⚽",
+      "blurb": "Football museum.",
+      "at": [
+        -23.548,
+        -46.665
+      ]
+    },
+    "ITA": {
+      "name": "Itaú Cultural",
+      "icon": "🖼️",
+      "blurb": "Cultural center.",
+      "at": [
+        -23.571,
+        -46.645
+      ]
+    },
+    "ZOO": {
+      "name": "Zoo and Zoo Safari",
+      "icon": "🦒",
+      "blurb": "Zoo.",
+      "at": [
+        -23.651,
+        -46.62
+      ]
+    },
+    "BUT": {
+      "name": "Butantan snake institute",
+      "icon": "🐍",
+      "blurb": "Snake institute.",
+      "at": [
+        -23.566,
+        -46.719
+      ]
+    },
+    "EMB": {
+      "name": "Embu das Artes",
+      "icon": "🎨",
+      "blurb": "Arts town.",
+      "at": [
+        -23.649,
+        -46.852
+      ]
+    },
+    "INT": {
+      "name": "Interlagos circuit",
+      "icon": "🏎️",
+      "blurb": "Racing circuit.",
+      "at": [
+        -23.7036,
+        -46.6997
+      ]
+    },
+    "SAN": {
+      "name": "Santos and the coffee museum",
+      "icon": "☕",
+      "blurb": "Coffee museum.",
+      "at": [
+        -23.934,
+        -46.329
+      ]
+    },
+    "GUA": {
+      "name": "Guarujá",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        -23.993,
+        -46.256
+      ]
+    },
+    "UBA": {
+      "name": "Ubatuba",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        -23.433,
+        -45.071
+      ]
+    },
+    "ILH": {
+      "name": "Ilhabela",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        -23.778,
+        -45.358
+      ]
+    },
+    "CAM": {
+      "name": "Campos do Jordão",
+      "icon": "🏔️",
+      "blurb": "Mountain town.",
+      "at": [
+        -22.739,
+        -45.591
+      ]
+    },
+    "HOL": {
+      "name": "Holambra flowers",
+      "icon": "🌷",
+      "blurb": "Dutch flower town.",
+      "at": [
+        -22.633,
+        -47.057
+      ]
+    },
+    "BRO": {
+      "name": "Brotas rafting",
+      "icon": "🚣",
+      "blurb": "Rafting.",
+      "at": [
+        -22.284,
+        -48.126
+      ]
+    },
+    "GRU": {
+      "name": "Guarulhos Airport",
+      "icon": "✈️",
+      "blurb": "São Paulo's main airport.",
+      "at": [
+        -23.4356,
+        -46.4731
+      ]
+    },
+    "$MET": {
+      "name": "São Paulo Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$HEL": {
+      "name": "Helicopter taxi",
+      "icon": "🚁",
+      "blurb": "Helicopter."
+    },
+    "$BUS": {
+      "name": "Coach",
+      "icon": "🚌",
+      "blurb": "Coach."
+    },
+    "$CPT": {
+      "name": "CPTM train",
+      "icon": "🚆",
+      "blurb": "Train."
+    }
+  }
+}

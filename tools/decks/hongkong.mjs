@@ -7,7 +7,7 @@ export const meta = {
   title: 'Hong Kong',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -18,8 +18,8 @@ export const areas = {
     ['SOH', 'SoHo and the Mid-Levels escalator', 0.5, 2],
     ['TAI', 'Tai Kwun', 0.5, 2],
     ['PMQ', 'PMQ design studios', 0.5, 2],
-    ['MAN', 'Man Mo Temple', 0.5, 2],
-    ['HKP', 'Hong Kong Park and the aviary', 0.5, 2],
+    ['MAN', 'Man Mo Temple', 0.5, 3],
+    ['HKP', 'Hong Kong Park and the aviary', 0.5, 3],
     ['IFC', 'IFC rooftop', 0.5, 2, 'pm'],
   ],
   sheungWanAndTheWest: [
@@ -29,11 +29,11 @@ export const areas = {
   ],
   wanChaiAndCausewayBay: [
     ['WCH', 'Wan Chai markets', 0.5, 2],
-    ['CBY', 'Causeway Bay shopping', 0.5, 2],
+    ['CBY', 'Causeway Bay shopping', 0.5, 3],
     ['HVR', 'Happy Valley races', 0.5, 2, 'pm'],
     ['VIC', 'Victoria Park', 0.5, 2],
     ['TIN', 'Tin Hau Temple', 0.5, 2],
-    ['BLU', 'Blue House', 0.5, 2],
+    ['BLU', 'Blue House', 0.5, 3],
   ],
   southside: [
     ['ABE', 'Aberdeen sampan ride', 0.5, 2],
@@ -41,7 +41,7 @@ export const areas = {
     ['REP', 'Repulse Bay beach', 0.5, 2],
     ['STA', 'Stanley Market', 0.5, 2],
     ['DRA', 'Dragon\'s Back hike', 0.5, 2, 'am'],
-    ['SHE', 'Shek O', 0.5, 2],
+    ['SHE', 'Shek O', 0.5, 3],
   ],
   tsimShaTsui: [
     ['AVE', 'Avenue of Stars', 0.5, 2],
@@ -51,7 +51,7 @@ export const areas = {
     ['PEN', 'Afternoon tea at the Peninsula', 0.5, 2, 'pm'],
     ['CHU', 'Chungking Mansions curry', 0.5, 2],
     ['KPK', 'Kowloon Park', 0.5, 2],
-    ['HKM', 'Hong Kong Museum of History', 0.5, 2],
+    ['HKM', 'Hong Kong Museum of History', 0.5, 3],
   ],
   mongKokAndYauMaTei: [
     ['TEM', 'Temple Street Night Market', 0.5, 2, 'pm'],
@@ -65,27 +65,27 @@ export const areas = {
     ['WTS', 'Wong Tai Sin Temple', 0.5, 2],
     ['CHI', 'Chi Lin Nunnery and Nan Lian Garden', 0.5, 2],
     ['WAL', 'Kowloon Walled City Park', 0.5, 2],
-    ['LIO', 'Lion Rock hike', 0.5, 2],
+    ['LIO', 'Lion Rock hike', 0.5, 3],
   ],
   newTerritories: [
-    ['SAI', 'Sai Kung seafood', 0.5, 2],
-    ['GEO', 'Sai Kung geopark boat', 0.5, 2],
-    ['TFB', 'Ten Thousand Buddhas Monastery', 0.5, 2],
-    ['TAO', 'Tai O fishing village', 0.5, 2],
-    ['BUD', 'Tian Tan Big Buddha', 0.5, 2],
-    ['DIS', 'Hong Kong Disneyland', 1, 2],
-    ['MAC', 'MacLehose Trail section', 1, 2],
+    ['SAI', 'Sai Kung seafood', 0.5, 3],
+    ['GEO', 'Sai Kung geopark boat', 0.5, 3],
+    ['TFB', 'Ten Thousand Buddhas Monastery', 0.5, 3],
+    ['TAO', 'Tai O fishing village', 0.5, 3],
+    ['BUD', 'Tian Tan Big Buddha', 0.5, 3],
+    ['DIS', 'Hong Kong Disneyland', 1, 3],
+    ['MAC', 'MacLehose Trail section', 1, 3],
   ],
   islandsAndBeyond: [
-    ['LAM', 'Lamma Island', 1, 2],
-    ['CHE', 'Cheung Chau', 1, 2],
+    ['LAM', 'Lamma Island', 1, 3],
+    ['CHE', 'Cheung Chau', 1, 3],
     ['MCU', 'Macau', 1, 2],
-    ['HKG', 'Hong Kong Airport', 0.5, 2],
+    ['HKG', 'Hong Kong Airport', 0.5, 3],
   ],
   transport: [
     ['$STF', 'Star Ferry', 0.5, 2],
-    ['$DIN', 'Ding Ding tram', 0.5, 2],
-    ['$MTR', 'MTR', 0.5, 2],
+    ['$DIN', 'Ding Ding tram', 0.5, 3],
+    ['$MTR', 'MTR', 0.5, 3],
     ['$NGP', 'Ngong Ping 360 cable car', 0.5, 2],
     ['$TUR', 'TurboJET ferry', 0.5, 2],
   ],
@@ -112,4 +112,16 @@ export const links = [
   ['$TUR', 'IFC'], ['$TUR', 'MCU'], ['$TUR', 'LAM'], ['$TUR', 'CHE'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['IFC', 'MAN'], ['HKP', 'IFC'], ['MAN', 'PEA'], ['IFC', 'PEA'], ['AVE', 'MPL'], ['PTR', 'SOH'], ['LAN', 'TAI'], ['MAN', 'PMQ'],
+  ['HKP', 'WCH'], ['CBY', 'HKM'], ['AVE', 'KPK'], ['BUD', 'TFB'], ['DIS', 'HKG'], ['$MTR', 'IFC'], ['PEA', 'PTR'], ['LAN', 'SOH'],
+  ['PMQ', 'TAI'], ['HKP', 'MAN'], ['CBY', 'WCH'], ['AVE', 'SYM'], ['MPL', 'PAL'], ['CHU', 'PEN'], ['KPK', 'TEM'], ['BUD', 'DIS'],
+  ['MAC', 'TFB'], ['$MTR', 'HKG'], ['IFC', 'PTR'], ['AVE', 'HKM'], ['PEA', 'SOH'], ['LAN', 'PMQ'], ['MAN', 'TAI'], ['CBY', 'HVR'],
+  ['MPL', 'SYM'], ['PAL', 'PEN'], ['CHU', 'KPK'], ['BIR', 'TEM'], ['LIO', 'MAC'], ['SAI', 'TFB'], ['GEO', 'TAO'], ['BUD', 'HKG'],
+  ['$MTR', 'DIS'], ['HKP', 'PEA'], ['IFC', 'LAN'], ['HVR', 'WCH'], ['ABE', 'OCP'], ['CHU', 'HKM'], ['PTR', 'TAI'], ['PMQ', 'SOH'],
+  ['CBY', 'VIC'], ['TIN', 'WCH'], ['ABE', 'REP'], ['DRA', 'STA'], ['AVE', 'PAL'], ['MPL', 'PEN'], ['KPK', 'SYM'], ['LAD', 'TEM'],
+  ['BIR', 'GOL'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

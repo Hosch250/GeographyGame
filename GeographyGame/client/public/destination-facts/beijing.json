@@ -1,0 +1,503 @@
+{
+  "deck": "beijing",
+  "title": "Beijing",
+  "tiles": {
+    "TSQ": {
+      "name": "Tiananmen Square",
+      "icon": "🏛️",
+      "blurb": "One of the world's largest public squares, faced by Mao's portrait on Tiananmen Gate.",
+      "at": [
+        39.9055,
+        116.3976
+      ]
+    },
+    "FLG": {
+      "name": "Flag-raising at dawn",
+      "icon": "🇨🇳",
+      "blurb": "Soldiers raise the national flag at sunrise before crowds.",
+      "at": [
+        39.907,
+        116.3975
+      ]
+    },
+    "MAO": {
+      "name": "Mao Mausoleum",
+      "icon": "⚰️",
+      "blurb": "Mao Zedong's embalmed body lies in a crystal coffin.",
+      "at": [
+        39.9025,
+        116.3977
+      ]
+    },
+    "NMC": {
+      "name": "National Museum of China",
+      "icon": "🏺",
+      "blurb": "One of the world's largest museums, covering 5,000 years of history.",
+      "at": [
+        39.905,
+        116.401
+      ]
+    },
+    "FBC": {
+      "name": "Forbidden City",
+      "icon": "🏯",
+      "blurb": "The palace of 24 emperors, a walled city of 980 buildings.",
+      "at": [
+        39.9163,
+        116.3972
+      ]
+    },
+    "JSH": {
+      "name": "Jingshan Park view",
+      "icon": "🌄",
+      "blurb": "A hill park with the best view over the Forbidden City's golden roofs.",
+      "at": [
+        39.925,
+        116.396
+      ]
+    },
+    "BEH": {
+      "name": "Beihai Park",
+      "icon": "⛩️",
+      "blurb": "An imperial garden around a lake, crowned by a white dagoba.",
+      "at": [
+        39.925,
+        116.388
+      ]
+    },
+    "DRU": {
+      "name": "Drum and Bell Towers",
+      "icon": "🥁",
+      "blurb": "The towers that once kept time for the city, with drum performances.",
+      "at": [
+        39.941,
+        116.392
+      ]
+    },
+    "QIA": {
+      "name": "Qianmen Street",
+      "icon": "🏮",
+      "blurb": "A restored old shopping street south of Tiananmen.",
+      "at": [
+        39.896,
+        116.398
+      ]
+    },
+    "ZHO": {
+      "name": "Zhongshan Park",
+      "icon": "🌷",
+      "blurb": "A park of old cypresses beside the Forbidden City.",
+      "at": [
+        39.911,
+        116.393
+      ]
+    },
+    "HOU": {
+      "name": "Houhai Lake bars",
+      "icon": "🍻",
+      "blurb": "A lake ringed by bars, skating in winter and boats in summer.",
+      "at": [
+        39.941,
+        116.383
+      ]
+    },
+    "NLG": {
+      "name": "Nanluoguxiang",
+      "icon": "🏘️",
+      "blurb": "A busy hutong lane of snacks and boutiques.",
+      "at": [
+        39.937,
+        116.403
+      ]
+    },
+    "RIC": {
+      "name": "Hutong rickshaw tour",
+      "icon": "🛺",
+      "blurb": "A pedicab through narrow old alleys.",
+      "at": [
+        39.94,
+        116.39
+      ]
+    },
+    "SIH": {
+      "name": "Siheyuan courtyard lunch",
+      "icon": "🥟",
+      "blurb": "Lunch with a family in a traditional courtyard home.",
+      "at": [
+        39.938,
+        116.396
+      ]
+    },
+    "YDK": {
+      "name": "Yandai Xiejie",
+      "icon": "🏮",
+      "blurb": "Beijing's oldest commercial street.",
+      "at": [
+        39.9405,
+        116.391
+      ]
+    },
+    "PRI": {
+      "name": "Prince Gong's Mansion",
+      "icon": "🏯",
+      "blurb": "The largest surviving princely mansion, with a famous garden.",
+      "at": [
+        39.938,
+        116.381
+      ]
+    },
+    "TOH": {
+      "name": "Temple of Heaven at dawn",
+      "icon": "⛩️",
+      "blurb": "The emperors' temple for harvest prayers, with locals doing tai chi at dawn.",
+      "at": [
+        39.8822,
+        116.4066
+      ]
+    },
+    "LAM": {
+      "name": "Lama Temple",
+      "icon": "☸️",
+      "blurb": "A Tibetan Buddhist temple with an 18-meter sandalwood Buddha.",
+      "at": [
+        39.947,
+        116.417
+      ]
+    },
+    "CON": {
+      "name": "Confucius Temple and Imperial College",
+      "icon": "📜",
+      "blurb": "Halls where scholars took the imperial exams.",
+      "at": [
+        39.946,
+        116.412
+      ]
+    },
+    "WTT": {
+      "name": "White Pagoda Temple",
+      "icon": "🤍",
+      "blurb": "A 13th-century white stupa built by Kublai Khan's court.",
+      "at": [
+        39.924,
+        116.36
+      ]
+    },
+    "FYU": {
+      "name": "Fayuan Temple",
+      "icon": "🛕",
+      "blurb": "The city's oldest Buddhist temple, a quiet monastery.",
+      "at": [
+        39.881,
+        116.366
+      ]
+    },
+    "NIU": {
+      "name": "Niujie Mosque",
+      "icon": "🕌",
+      "blurb": "Beijing's oldest mosque, built in Chinese style.",
+      "at": [
+        39.885,
+        116.36
+      ]
+    },
+    "SUM": {
+      "name": "Summer Palace",
+      "icon": "🛶",
+      "blurb": "An imperial garden of lakes, pavilions and a long painted corridor.",
+      "at": [
+        39.9999,
+        116.2755
+      ]
+    },
+    "KUN": {
+      "name": "Kunming Lake boat",
+      "icon": "⛵",
+      "blurb": "A dragon boat across the palace lake.",
+      "at": [
+        39.993,
+        116.27
+      ]
+    },
+    "OSP": {
+      "name": "Old Summer Palace ruins",
+      "icon": "🏚️",
+      "blurb": "Ruins of the European palaces burned in 1860.",
+      "at": [
+        40.008,
+        116.298
+      ]
+    },
+    "FRG": {
+      "name": "Fragrant Hills",
+      "icon": "🍁",
+      "blurb": "Hills famous for red autumn leaves.",
+      "at": [
+        39.99,
+        116.19
+      ]
+    },
+    "BOT": {
+      "name": "Beijing Botanical Garden",
+      "icon": "🌺",
+      "blurb": "Gardens and greenhouses at the foot of the western hills.",
+      "at": [
+        40.005,
+        116.205
+      ]
+    },
+    "ZOO": {
+      "name": "Beijing Zoo pandas",
+      "icon": "🐼",
+      "blurb": "The zoo's giant pandas.",
+      "at": [
+        39.94,
+        116.337
+      ]
+    },
+    "OLY": {
+      "name": "Bird's Nest and Water Cube",
+      "icon": "🏟️",
+      "blurb": "The 2008 Olympic stadium and aquatic center.",
+      "at": [
+        39.992,
+        116.39
+      ]
+    },
+    "SNE": {
+      "name": "798 Art District",
+      "icon": "🎨",
+      "blurb": "Old factories turned into galleries.",
+      "at": [
+        39.984,
+        116.495
+      ]
+    },
+    "CCT": {
+      "name": "CCTV Tower and Guomao",
+      "icon": "🏢",
+      "blurb": "The 'big pants' TV headquarters in the business district.",
+      "at": [
+        39.915,
+        116.462
+      ]
+    },
+    "SAN": {
+      "name": "Sanlitun nightlife",
+      "icon": "🍸",
+      "blurb": "A district of bars, clubs and shopping.",
+      "at": [
+        39.936,
+        116.454
+      ]
+    },
+    "NCP": {
+      "name": "National Centre for the Performing Arts",
+      "icon": "🎭",
+      "blurb": "A titanium and glass dome on a lake, nicknamed the Egg.",
+      "at": [
+        39.903,
+        116.389
+      ]
+    },
+    "UNI": {
+      "name": "Universal Beijing",
+      "icon": "🎢",
+      "blurb": "Universal's theme park in Beijing.",
+      "at": [
+        39.854,
+        116.675
+      ]
+    },
+    "DUC": {
+      "name": "Peking duck dinner",
+      "icon": "🦆",
+      "blurb": "Crisp roast duck carved at the table.",
+      "at": [
+        39.9,
+        116.41
+      ]
+    },
+    "WAN": {
+      "name": "Wangfujing snack street",
+      "icon": "🍢",
+      "blurb": "Skewers of scorpions and starfish at a famous snack street.",
+      "at": [
+        39.914,
+        116.411
+      ]
+    },
+    "OPE": {
+      "name": "Peking opera at Liyuan Theatre",
+      "icon": "🎭",
+      "blurb": "Painted faces, acrobatics and high voices in Peking opera.",
+      "at": [
+        39.887,
+        116.37
+      ]
+    },
+    "KUF": {
+      "name": "Kung fu show",
+      "icon": "🥋",
+      "blurb": "A stage show of martial arts.",
+      "at": [
+        39.884,
+        116.416
+      ]
+    },
+    "ACR": {
+      "name": "Chaoyang acrobatics",
+      "icon": "🤸",
+      "blurb": "Chinese acrobats in a theater.",
+      "at": [
+        39.922,
+        116.451
+      ]
+    },
+    "PAN": {
+      "name": "Panjiayuan antique market",
+      "icon": "🏺",
+      "blurb": "A huge weekend antiques and curios market.",
+      "at": [
+        39.872,
+        116.456
+      ]
+    },
+    "SLK": {
+      "name": "Silk Market",
+      "icon": "🧵",
+      "blurb": "A market of silk, tailors and bargaining.",
+      "at": [
+        39.907,
+        116.448
+      ]
+    },
+    "TEA": {
+      "name": "Maliandao tea street",
+      "icon": "🍵",
+      "blurb": "A street of tea shops and tastings.",
+      "at": [
+        39.87,
+        116.34
+      ]
+    },
+    "MUT": {
+      "name": "Mutianyu with the toboggan",
+      "icon": "🛷",
+      "blurb": "A restored forested Great Wall section, with a toboggan down.",
+      "at": [
+        40.4319,
+        116.5704
+      ]
+    },
+    "BAD": {
+      "name": "Badaling",
+      "icon": "🧱",
+      "blurb": "The most visited section of the Great Wall.",
+      "at": [
+        40.359,
+        116.02
+      ]
+    },
+    "JIN": {
+      "name": "Jinshanling to Simatai hike",
+      "icon": "🥾",
+      "blurb": "A hike along watchtowers of the wall.",
+      "at": [
+        40.676,
+        117.239
+      ]
+    },
+    "JIA": {
+      "name": "Jiankou wild wall",
+      "icon": "🏔️",
+      "blurb": "A crumbling unrestored section on steep ridges.",
+      "at": [
+        40.45,
+        116.5
+      ]
+    },
+    "GBW": {
+      "name": "Gubeikou water town",
+      "icon": "🏘️",
+      "blurb": "A recreated water town below the Simatai wall.",
+      "at": [
+        40.664,
+        117.169
+      ]
+    },
+    "MIN": {
+      "name": "Ming Tombs",
+      "icon": "⚱️",
+      "blurb": "The tombs of 13 Ming emperors.",
+      "at": [
+        40.29,
+        116.23
+      ]
+    },
+    "SDS": {
+      "name": "Sacred Way",
+      "icon": "🐘",
+      "blurb": "An avenue of stone animals and officials leading to the tombs.",
+      "at": [
+        40.26,
+        116.24
+      ]
+    },
+    "CDX": {
+      "name": "Cuandixia village",
+      "icon": "🏘️",
+      "blurb": "A Ming village of stone courtyard houses in the hills.",
+      "at": [
+        39.99,
+        115.64
+      ]
+    },
+    "TJN": {
+      "name": "Tianjin",
+      "icon": "🏙️",
+      "blurb": "A port city of European concession architecture.",
+      "at": [
+        39.134,
+        117.2
+      ]
+    },
+    "CHE": {
+      "name": "Chengde Mountain Resort",
+      "icon": "🏞️",
+      "blurb": "The emperors' summer resort of palaces and temples.",
+      "at": [
+        40.99,
+        117.94
+      ]
+    },
+    "PEK": {
+      "name": "Beijing Capital Airport",
+      "icon": "✈️",
+      "blurb": "Beijing's main airport.",
+      "at": [
+        40.0799,
+        116.6031
+      ]
+    },
+    "$SUB": {
+      "name": "Beijing Subway",
+      "icon": "🚇",
+      "blurb": "One of the world's largest subway systems."
+    },
+    "$BIK": {
+      "name": "Shared bike",
+      "icon": "🚲",
+      "blurb": "Dockless shared bikes."
+    },
+    "$TOB": {
+      "name": "Mutianyu toboggan",
+      "icon": "🛷",
+      "blurb": "A toboggan run down from the wall."
+    },
+    "$CRH": {
+      "name": "High-speed rail from Beijing South",
+      "icon": "🚄",
+      "blurb": "High-speed trains from Beijing South."
+    }
+  }
+}

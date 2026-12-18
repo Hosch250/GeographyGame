@@ -1,0 +1,508 @@
+{
+  "deck": "seoul",
+  "title": "Seoul",
+  "tiles": {
+    "GYE": {
+      "name": "Gyeongbokgung Palace",
+      "icon": "🏯",
+      "blurb": "Joseon's main palace, beneath the mountains north of downtown.",
+      "at": [
+        37.5796,
+        126.977
+      ]
+    },
+    "GUA": {
+      "name": "Changing of the guard at Gwanghwamun",
+      "icon": "💂",
+      "blurb": "Guards in bright robes at the palace gate.",
+      "at": [
+        37.5759,
+        126.9768
+      ]
+    },
+    "CHA": {
+      "name": "Changdeokgung and the Secret Garden",
+      "icon": "🌳",
+      "blurb": "A palace and its hidden royal garden.",
+      "at": [
+        37.5794,
+        126.991
+      ]
+    },
+    "DEO": {
+      "name": "Deoksugung",
+      "icon": "🏯",
+      "blurb": "A palace beside downtown towers.",
+      "at": [
+        37.5658,
+        126.9751
+      ]
+    },
+    "JON": {
+      "name": "Jongmyo Shrine",
+      "icon": "⛩️",
+      "blurb": "The royal ancestral shrine.",
+      "at": [
+        37.5744,
+        126.994
+      ]
+    },
+    "HAN": {
+      "name": "Hanbok rental",
+      "icon": "👘",
+      "blurb": "Hanbok rental.",
+      "at": [
+        37.578,
+        126.98
+      ]
+    },
+    "NFM": {
+      "name": "National Folk Museum",
+      "icon": "🏛️",
+      "blurb": "Folk museum.",
+      "at": [
+        37.5815,
+        126.979
+      ]
+    },
+    "BUK": {
+      "name": "Bukchon Hanok Village",
+      "icon": "🏘️",
+      "blurb": "Tile-roofed houses.",
+      "at": [
+        37.5826,
+        126.9836
+      ]
+    },
+    "INS": {
+      "name": "Insadong teahouses",
+      "icon": "🍵",
+      "blurb": "Teahouses.",
+      "at": [
+        37.574,
+        126.985
+      ]
+    },
+    "SAM": {
+      "name": "Samcheong-dong",
+      "icon": "☕",
+      "blurb": "Cafés.",
+      "at": [
+        37.585,
+        126.981
+      ]
+    },
+    "JOG": {
+      "name": "Jogyesa Temple",
+      "icon": "🏮",
+      "blurb": "A Buddhist temple.",
+      "at": [
+        37.574,
+        126.981
+      ]
+    },
+    "IKS": {
+      "name": "Ikseon-dong",
+      "icon": "🏘️",
+      "blurb": "Hanok alleys.",
+      "at": [
+        37.5745,
+        126.99
+      ]
+    },
+    "MYE": {
+      "name": "Myeongdong street food",
+      "icon": "🍢",
+      "blurb": "Street food.",
+      "at": [
+        37.5636,
+        126.985
+      ]
+    },
+    "NAM": {
+      "name": "N Seoul Tower",
+      "icon": "🗼",
+      "blurb": "A hilltop tower.",
+      "at": [
+        37.5512,
+        126.9882
+      ]
+    },
+    "CGC": {
+      "name": "Cheonggyecheon stream",
+      "icon": "🏞️",
+      "blurb": "Urban stream.",
+      "at": [
+        37.569,
+        126.978
+      ]
+    },
+    "GWA": {
+      "name": "Gwangjang Market",
+      "icon": "🥞",
+      "blurb": "Market food.",
+      "at": [
+        37.57,
+        126.999
+      ]
+    },
+    "NDM": {
+      "name": "Namdaemun Market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        37.559,
+        126.977
+      ]
+    },
+    "DDP": {
+      "name": "Dongdaemun Design Plaza",
+      "icon": "🛸",
+      "blurb": "Futuristic plaza.",
+      "at": [
+        37.5665,
+        127.0092
+      ]
+    },
+    "DNM": {
+      "name": "Dongdaemun night shopping",
+      "icon": "🛍️",
+      "blurb": "Night shopping.",
+      "at": [
+        37.568,
+        127.008
+      ]
+    },
+    "MYC": {
+      "name": "Myeongdong Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        37.5633,
+        126.987
+      ]
+    },
+    "HON": {
+      "name": "Hongdae buskers",
+      "icon": "🎸",
+      "blurb": "Buskers.",
+      "at": [
+        37.5563,
+        126.9236
+      ]
+    },
+    "YEO": {
+      "name": "Yeonnam-dong",
+      "icon": "☕",
+      "blurb": "Cafés.",
+      "at": [
+        37.562,
+        126.925
+      ]
+    },
+    "MAN": {
+      "name": "Mangwon Market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        37.556,
+        126.906
+      ]
+    },
+    "NOR": {
+      "name": "Noryangjin Fish Market",
+      "icon": "🐙",
+      "blurb": "Fish market.",
+      "at": [
+        37.513,
+        126.94
+      ]
+    },
+    "KAR": {
+      "name": "Noraebang karaoke",
+      "icon": "🎤",
+      "blurb": "Karaoke.",
+      "at": [
+        37.557,
+        126.925
+      ]
+    },
+    "ITA": {
+      "name": "Itaewon",
+      "icon": "🍔",
+      "blurb": "International district.",
+      "at": [
+        37.5345,
+        126.994
+      ]
+    },
+    "WAR": {
+      "name": "War Memorial of Korea",
+      "icon": "🎖️",
+      "blurb": "War memorial.",
+      "at": [
+        37.5365,
+        126.977
+      ]
+    },
+    "NMK": {
+      "name": "National Museum of Korea",
+      "icon": "🏛️",
+      "blurb": "National museum.",
+      "at": [
+        37.524,
+        126.98
+      ]
+    },
+    "LEE": {
+      "name": "Leeum Museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        37.538,
+        126.999
+      ]
+    },
+    "HAE": {
+      "name": "Haebangchon",
+      "icon": "🍺",
+      "blurb": "Hillside bars.",
+      "at": [
+        37.544,
+        126.987
+      ]
+    },
+    "GAN": {
+      "name": "Gangnam and COEX",
+      "icon": "🏙️",
+      "blurb": "Gangnam.",
+      "at": [
+        37.512,
+        127.059
+      ]
+    },
+    "STA": {
+      "name": "Starfield Library",
+      "icon": "📚",
+      "blurb": "Giant bookshelves.",
+      "at": [
+        37.51,
+        127.06
+      ]
+    },
+    "BON": {
+      "name": "Bongeunsa Temple",
+      "icon": "🏮",
+      "blurb": "A temple.",
+      "at": [
+        37.515,
+        127.058
+      ]
+    },
+    "LOT": {
+      "name": "Lotte World Tower",
+      "icon": "🏙️",
+      "blurb": "Tallest tower.",
+      "at": [
+        37.5126,
+        127.1025
+      ]
+    },
+    "LWA": {
+      "name": "Lotte World",
+      "icon": "🎢",
+      "blurb": "Theme park.",
+      "at": [
+        37.5111,
+        127.098
+      ]
+    },
+    "SEO": {
+      "name": "Seokchon Lake",
+      "icon": "🌸",
+      "blurb": "A lake.",
+      "at": [
+        37.509,
+        127.104
+      ]
+    },
+    "BAN": {
+      "name": "Banpo Bridge rainbow fountain",
+      "icon": "🌈",
+      "blurb": "Fountain bridge.",
+      "at": [
+        37.512,
+        126.996
+      ]
+    },
+    "HRP": {
+      "name": "Han River park picnic and chimaek",
+      "icon": "🍗",
+      "blurb": "Chicken and beer.",
+      "at": [
+        37.528,
+        126.933
+      ]
+    },
+    "GAR": {
+      "name": "Garosu-gil",
+      "icon": "🛍️",
+      "blurb": "A tree-lined street.",
+      "at": [
+        37.521,
+        127.023
+      ]
+    },
+    "BUH": {
+      "name": "Bukhansan hike",
+      "icon": "⛰️",
+      "blurb": "Mountain hike.",
+      "at": [
+        37.659,
+        126.978
+      ]
+    },
+    "IWA": {
+      "name": "Inwangsan at dawn",
+      "icon": "🌄",
+      "blurb": "Dawn view.",
+      "at": [
+        37.585,
+        126.96
+      ]
+    },
+    "NAK": {
+      "name": "Naksan Park and the city wall",
+      "icon": "🧱",
+      "blurb": "City wall.",
+      "at": [
+        37.58,
+        127.007
+      ]
+    },
+    "JJI": {
+      "name": "Jjimjilbang overnight",
+      "icon": "♨️",
+      "blurb": "Bathhouse.",
+      "at": [
+        37.555,
+        126.97
+      ]
+    },
+    "SEU": {
+      "name": "Seongsu cafés",
+      "icon": "☕",
+      "blurb": "Warehouse cafés.",
+      "at": [
+        37.5445,
+        127.056
+      ]
+    },
+    "SFF": {
+      "name": "Seoul Forest",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        37.544,
+        127.037
+      ]
+    },
+    "KCO": {
+      "name": "Korean cooking class",
+      "icon": "🍲",
+      "blurb": "Cooking class.",
+      "at": [
+        37.575,
+        126.987
+      ]
+    },
+    "DMZ": {
+      "name": "DMZ and the Third Tunnel",
+      "icon": "🚧",
+      "blurb": "The border zone.",
+      "at": [
+        37.916,
+        126.699
+      ]
+    },
+    "SUW": {
+      "name": "Suwon Hwaseong Fortress",
+      "icon": "🏰",
+      "blurb": "A fortress.",
+      "at": [
+        37.287,
+        127.012
+      ]
+    },
+    "NMI": {
+      "name": "Nami Island",
+      "icon": "🌲",
+      "blurb": "Tree-lined island.",
+      "at": [
+        37.791,
+        127.525
+      ]
+    },
+    "KFV": {
+      "name": "Korean Folk Village",
+      "icon": "🏘️",
+      "blurb": "Folk village.",
+      "at": [
+        37.259,
+        127.118
+      ]
+    },
+    "INC": {
+      "name": "Incheon Chinatown",
+      "icon": "🏮",
+      "blurb": "Chinatown.",
+      "at": [
+        37.475,
+        126.618
+      ]
+    },
+    "EVE": {
+      "name": "Everland",
+      "icon": "🎢",
+      "blurb": "Theme park.",
+      "at": [
+        37.294,
+        127.202
+      ]
+    },
+    "ICN": {
+      "name": "Incheon Airport",
+      "icon": "✈️",
+      "blurb": "Seoul's main airport.",
+      "at": [
+        37.4602,
+        126.4407
+      ]
+    },
+    "$SUB": {
+      "name": "Seoul Metro",
+      "icon": "🚇",
+      "blurb": "Subway."
+    },
+    "$CAB": {
+      "name": "Namsan cable car",
+      "icon": "🚡",
+      "blurb": "Cable car."
+    },
+    "$KTX": {
+      "name": "KTX from Seoul Station",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$ARX": {
+      "name": "AREX airport railroad",
+      "icon": "🚆",
+      "blurb": "Airport train."
+    },
+    "$BIK": {
+      "name": "Ttareungyi bike",
+      "icon": "🚲",
+      "blurb": "Bike."
+    }
+  }
+}

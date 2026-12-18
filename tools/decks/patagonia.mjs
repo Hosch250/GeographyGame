@@ -6,17 +6,17 @@ export const meta = {
   className: 'PatagoniaDeck',
   title: 'Puerto Natales',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   town: [
-    ['WAT', 'Waterfront at sunset', 0.5, 2, 'pm'],
+    ['WAT', 'Waterfront at sunset', 0.5, 1, 'pm'],
     ['MAN', 'Monumento de la Mano', 0.5, 2],
     ['MUN', 'Municipal museum', 0.5, 2],
     ['LAM', 'Lamb asado', 0.5, 2, 'pm'],
-    ['BEE', 'Baguales brewery', 0.5, 2, 'pm'],
+    ['BEE', 'Baguales brewery', 0.5, 1, 'pm'],
     ['GEA', 'Gear shop and trail briefing', 0.5, 2],
     ['PNT', 'Puerto Natales Airport', 0.5, 2],
   ],
@@ -48,7 +48,7 @@ export const areas = {
     ['ESC', 'Refugio night', 0.5, 2, 'pm'],
   ],
   fjordsAndGlaciers: [
-    ['BAL', 'Balmaceda and Serrano glaciers boat', 1, 2],
+    ['BAL', 'Balmaceda and Serrano glaciers boat', 1, 1],
     ['ULT', 'Última Esperanza Sound', 0.5, 2],
     ['PIO', 'Pío XI Glacier', 1, 2],
   ],
@@ -100,4 +100,24 @@ export const links = [
   ['$CAR', 'KIN'], ['$CAR', 'FER'], ['$CAR', 'SAR'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['AMA', 'SAR'], ['FRA', 'PEH'], ['AMA', 'PAI'], ['FER', 'SAR'], ['SUN', 'TOR'], ['GRE', 'PEH'], ['GKY', 'SAL'], ['FRA', 'MIR'],
+  ['CUE', 'NOR'], ['AMA', 'GUA'], ['PUM', 'SAR'], ['CON', 'PAI'], ['ESC', 'FER'], ['GRE', 'TOR'], ['GKY', 'SUN'], ['FRA', 'SAL'],
+  ['CUE', 'PEH'], ['MIR', 'NOR'], ['AMA', 'PUM'], ['GUA', 'PAI'], ['CON', 'SAR'], ['CUE', 'FER'], ['AMA', 'ESC'], ['GRE', 'SUN'],
+  ['GKY', 'TOR'], ['FRA', 'NOR'], ['PEH', 'SAL'], ['MIR', 'PUM'], ['GUA', 'SAR'], ['CON', 'FER'], ['ESC', 'PAI'], ['GRE', 'SAL'],
+  ['GKY', 'PEH'], ['FRA', 'TOR'], ['CUE', 'SUN'], ['MIR', 'PAI'], ['NOR', 'PUM'], ['AMA', 'CON'], ['FER', 'GUA'], ['ESC', 'SAR'],
+  ['GRE', 'MIR'], ['GKY', 'NOR'], ['FRA', 'SUN'], ['CUE', 'TOR'], ['PEH', 'PUM'], ['SAL', 'SAR'], ['AMA', 'FER'], ['CON', 'GUA'],
+  ['GRE', 'PAI'], ['CUE', 'ESC'], ['GKY', 'MIR'], ['FRA', 'GUA'], ['PEH', 'TOR'], ['SAL', 'SUN'], ['NOR', 'PAI'], ['CON', 'PUM'],
+  ['GRE', 'SAR'], ['AMA', 'TOR'], ['CON', 'ESC'], ['FER', 'SUN'], ['GKY', 'GUA'], ['FRA', 'PUM'], ['CUE', 'SAL'], ['PEH', 'SAR'],
+  ['AMA', 'MIR'], ['FER', 'NOR'], ['GKY', 'PAI'], ['ESC', 'TOR'], ['GRE', 'NOR'], ['FRA', 'PAI'], ['CUE', 'MIR'], ['PEH', 'SUN'],
+  ['AMA', 'SAL'], ['GUA', 'PUM'], ['KIN', 'PUQ'], ['GKY', 'SAR'], ['CON', 'TOR'], ['FER', 'GRE'], ['ESC', 'SUN'], ['PAL', 'PUQ'],
+  ['PNT', 'WAT'], ['FRA', 'SAR'], ['CUE', 'GUA'], ['MIR', 'PEH'], ['NOR', 'SAL'], ['PAI', 'PUM'], ['POR', 'PUQ'], ['AMA', 'SUN'],
+  ['CON', 'GRE'], ['FER', 'TOR'], ['ESC', 'GKY'], ['CUE', 'FRA'], ['MIR', 'SAL'], ['NOR', 'PEH'], ['PAI', 'SAR'], ['FER', 'PUM'],
+  ['ESC', 'GUA'], ['PUQ', 'WHA'], ['MAG', 'NAO'], ['KIN', 'PAL'], ['FAM', 'POR'], ['MAN', 'WAT'], ['AMA', 'GRE'], ['CON', 'SUN'],
+  ['CEM', 'PUQ'], ['MUN', 'WAT'], ['GKY', 'PUM'], ['CUE', 'PAI'], ['SAL', 'TOR'], ['MIR', 'SAR'], ['AMA', 'FRA'], ['GUA', 'PEH'],
+  ['CON', 'NOR'], ['MAG', 'WHA'], ['KIN', 'NAO'], ['FAM', 'PAL'], ['CEM', 'POR'], ['LAM', 'WAT'], ['BEE', 'PNT'], ['FER', 'GKY'],
+  ['ESC', 'GRE'], ['GEA', 'WAT'], ['PNT', 'PUQ'], ['MIL', 'SAR'], ['CUE', 'PUM'], ['MIR', 'TOR'], ['NOR', 'SUN'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

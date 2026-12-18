@@ -1,0 +1,571 @@
+{
+  "deck": "greece",
+  "title": "Greece",
+  "tiles": {
+    "ATH": {
+      "name": "Athens Airport",
+      "icon": "✈️",
+      "blurb": "Athens International Airport Eleftherios Venizelos.",
+      "at": [
+        37.9364,
+        23.9445
+      ]
+    },
+    "ACR": {
+      "name": "The Acropolis",
+      "icon": "🏛️",
+      "blurb": "The Parthenon and temples on Athens's sacred rock, built in the 5th century BC.",
+      "at": [
+        37.9715,
+        23.7257
+      ]
+    },
+    "AMU": {
+      "name": "Acropolis Museum",
+      "icon": "🗿",
+      "blurb": "Sculptures from the Acropolis, over a glass floor of ruins.",
+      "at": [
+        37.9685,
+        23.7285
+      ]
+    },
+    "PLA": {
+      "name": "Plaka tavernas",
+      "icon": "🍽️",
+      "blurb": "Old lanes of tavernas below the Acropolis.",
+      "at": [
+        37.9725,
+        23.73
+      ]
+    },
+    "AAG": {
+      "name": "Ancient Agora",
+      "icon": "🏛️",
+      "blurb": "Athens's marketplace, with a nearly intact temple.",
+      "at": [
+        37.975,
+        23.722
+      ]
+    },
+    "NAM": {
+      "name": "National Archaeological Museum",
+      "icon": "🏺",
+      "blurb": "The mask of Agamemnon and bronze gods.",
+      "at": [
+        37.989,
+        23.732
+      ]
+    },
+    "LYC": {
+      "name": "Mount Lycabettus",
+      "icon": "⛰️",
+      "blurb": "The highest point in Athens.",
+      "at": [
+        37.9817,
+        23.7431
+      ]
+    },
+    "EVZ": {
+      "name": "Evzones guard",
+      "icon": "💂",
+      "blurb": "Guards in kilts and pom-pom shoes.",
+      "at": [
+        37.9755,
+        23.7365
+      ]
+    },
+    "PIR": {
+      "name": "Piraeus port",
+      "icon": "⛴️",
+      "blurb": "Athens's port for the islands.",
+      "at": [
+        37.942,
+        23.646
+      ]
+    },
+    "SNO": {
+      "name": "Cape Sounion",
+      "icon": "🌅",
+      "blurb": "A temple of Poseidon on a cape.",
+      "at": [
+        37.65,
+        24.024
+      ]
+    },
+    "DEL": {
+      "name": "Delphi",
+      "icon": "🏛️",
+      "blurb": "The oracle's sanctuary on a mountainside.",
+      "at": [
+        38.4824,
+        22.501
+      ]
+    },
+    "MET": {
+      "name": "Meteora monasteries",
+      "icon": "⛪",
+      "blurb": "Monasteries on rock pillars.",
+      "at": [
+        39.7217,
+        21.6306
+      ]
+    },
+    "MYC": {
+      "name": "Mycenae",
+      "icon": "🦁",
+      "blurb": "Agamemnon's citadel and its Lion Gate.",
+      "at": [
+        37.7308,
+        22.7564
+      ]
+    },
+    "EPI": {
+      "name": "Epidaurus theatre",
+      "icon": "🎭",
+      "blurb": "A theater of perfect acoustics.",
+      "at": [
+        37.596,
+        23.079
+      ]
+    },
+    "NAF": {
+      "name": "Nafplio",
+      "icon": "🏰",
+      "blurb": "A Venetian harbour town.",
+      "at": [
+        37.5675,
+        22.8017
+      ]
+    },
+    "OLY": {
+      "name": "Ancient Olympia",
+      "icon": "🏅",
+      "blurb": "Where the Olympic Games began.",
+      "at": [
+        37.6383,
+        21.63
+      ]
+    },
+    "MON": {
+      "name": "Monemvasia",
+      "icon": "🏰",
+      "blurb": "A fortified town on a rock island.",
+      "at": [
+        36.687,
+        23.056
+      ]
+    },
+    "MAN": {
+      "name": "The Mani",
+      "icon": "🗼",
+      "blurb": "Stone tower houses.",
+      "at": [
+        36.6,
+        22.4
+      ]
+    },
+    "COR": {
+      "name": "Corinth Canal",
+      "icon": "🚢",
+      "blurb": "A narrow canal through rock.",
+      "at": [
+        37.935,
+        22.985
+      ]
+    },
+    "ZAG": {
+      "name": "Zagori stone villages",
+      "icon": "🌉",
+      "blurb": "Stone villages and arched bridges.",
+      "at": [
+        39.87,
+        20.75
+      ]
+    },
+    "VIK": {
+      "name": "Vikos Gorge",
+      "icon": "🏞️",
+      "blurb": "One of the world's deepest gorges.",
+      "at": [
+        39.96,
+        20.73
+      ]
+    },
+    "PEL": {
+      "name": "Mount Olympus",
+      "icon": "🏔️",
+      "blurb": "The home of the gods.",
+      "at": [
+        40.0856,
+        22.3586
+      ]
+    },
+    "SKG": {
+      "name": "Thessaloniki Airport",
+      "icon": "✈️",
+      "blurb": "Thessaloniki's airport.",
+      "at": [
+        40.5197,
+        22.9709
+      ]
+    },
+    "THE": {
+      "name": "Thessaloniki waterfront",
+      "icon": "🗼",
+      "blurb": "A promenade and the White Tower.",
+      "at": [
+        40.6264,
+        22.9484
+      ]
+    },
+    "VER": {
+      "name": "Vergina royal tombs",
+      "icon": "👑",
+      "blurb": "Philip II's tomb.",
+      "at": [
+        40.48,
+        22.32
+      ]
+    },
+    "HAL": {
+      "name": "Halkidiki beaches",
+      "icon": "🏖️",
+      "blurb": "Three peninsulas of beaches.",
+      "at": [
+        40.2,
+        23.6
+      ]
+    },
+    "ATO": {
+      "name": "Mount Athos cruise",
+      "icon": "⛪",
+      "blurb": "A monastic peninsula seen from a boat.",
+      "at": [
+        40.25,
+        24.2
+      ]
+    },
+    "SAN": {
+      "name": "Santorini's Oia at sunset",
+      "icon": "🌅",
+      "blurb": "White houses and blue domes on the caldera.",
+      "at": [
+        36.4618,
+        25.3753
+      ]
+    },
+    "FIR": {
+      "name": "Fira to Oia hike",
+      "icon": "🥾",
+      "blurb": "A clifftop hike.",
+      "at": [
+        36.44,
+        25.4
+      ]
+    },
+    "CAL": {
+      "name": "Santorini caldera cruise",
+      "icon": "⛵",
+      "blurb": "Sail the volcanic caldera.",
+      "at": [
+        36.4,
+        25.39
+      ]
+    },
+    "AKR": {
+      "name": "Akrotiri ruins",
+      "icon": "🏺",
+      "blurb": "A Bronze Age town buried in ash.",
+      "at": [
+        36.351,
+        25.404
+      ]
+    },
+    "MYK": {
+      "name": "Mykonos windmills and Little Venice",
+      "icon": "🌬️",
+      "blurb": "Windmills and waterfront bars.",
+      "at": [
+        37.444,
+        25.327
+      ]
+    },
+    "DEO": {
+      "name": "Delos",
+      "icon": "🏛️",
+      "blurb": "Apollo's sacred island.",
+      "at": [
+        37.396,
+        25.27
+      ]
+    },
+    "NAX": {
+      "name": "Naxos",
+      "icon": "🚪",
+      "blurb": "A giant marble doorway.",
+      "at": [
+        37.105,
+        25.376
+      ]
+    },
+    "PAR": {
+      "name": "Paros",
+      "icon": "🏘️",
+      "blurb": "Fishing villages.",
+      "at": [
+        37.085,
+        25.15
+      ]
+    },
+    "MIL": {
+      "name": "Milos's Sarakiniko",
+      "icon": "🌕",
+      "blurb": "Moonlike white rocks.",
+      "at": [
+        36.757,
+        24.42
+      ]
+    },
+    "IOS": {
+      "name": "Ios",
+      "icon": "🎉",
+      "blurb": "A party island.",
+      "at": [
+        36.73,
+        25.28
+      ]
+    },
+    "FOL": {
+      "name": "Folegandros",
+      "icon": "🏘️",
+      "blurb": "A cliff-top village.",
+      "at": [
+        36.62,
+        24.92
+      ]
+    },
+    "HER": {
+      "name": "Heraklion Airport",
+      "icon": "✈️",
+      "blurb": "Crete's airport.",
+      "at": [
+        35.3397,
+        25.1803
+      ]
+    },
+    "KNO": {
+      "name": "Knossos",
+      "icon": "🐂",
+      "blurb": "The Minoan palace of the labyrinth.",
+      "at": [
+        35.298,
+        25.163
+      ]
+    },
+    "CHA": {
+      "name": "Chania old harbour",
+      "icon": "⛵",
+      "blurb": "A Venetian harbour.",
+      "at": [
+        35.517,
+        24.018
+      ]
+    },
+    "SAM": {
+      "name": "Samaria Gorge",
+      "icon": "🥾",
+      "blurb": "A 16-kilometer gorge hike.",
+      "at": [
+        35.27,
+        23.96
+      ]
+    },
+    "BAL": {
+      "name": "Balos lagoon",
+      "icon": "🏖️",
+      "blurb": "A turquoise lagoon.",
+      "at": [
+        35.58,
+        23.59
+      ]
+    },
+    "ELA": {
+      "name": "Elafonisi pink sand",
+      "icon": "🏖️",
+      "blurb": "A pink sand beach.",
+      "at": [
+        35.27,
+        23.54
+      ]
+    },
+    "SPI": {
+      "name": "Spinalonga",
+      "icon": "🏝️",
+      "blurb": "A former leper colony.",
+      "at": [
+        35.297,
+        25.738
+      ]
+    },
+    "RHO": {
+      "name": "Rhodes old town",
+      "icon": "🏰",
+      "blurb": "A medieval knights' town.",
+      "at": [
+        36.445,
+        28.227
+      ]
+    },
+    "LIN": {
+      "name": "Lindos",
+      "icon": "🏛️",
+      "blurb": "An acropolis above a white village.",
+      "at": [
+        36.091,
+        28.088
+      ]
+    },
+    "SYM": {
+      "name": "Symi",
+      "icon": "🏘️",
+      "blurb": "A colorful harbour.",
+      "at": [
+        36.615,
+        27.838
+      ]
+    },
+    "PAT": {
+      "name": "Patmos",
+      "icon": "⛪",
+      "blurb": "Where Revelation was written.",
+      "at": [
+        37.31,
+        26.547
+      ]
+    },
+    "KOS": {
+      "name": "Kos",
+      "icon": "🌳",
+      "blurb": "Hippocrates' island.",
+      "at": [
+        36.893,
+        27.288
+      ]
+    },
+    "CFU": {
+      "name": "Corfu old town",
+      "icon": "🏰",
+      "blurb": "A Venetian town.",
+      "at": [
+        39.6243,
+        19.9217
+      ]
+    },
+    "PAX": {
+      "name": "Paxos and Antipaxos",
+      "icon": "🏝️",
+      "blurb": "Small green islands.",
+      "at": [
+        39.2,
+        20.18
+      ]
+    },
+    "ZAK": {
+      "name": "Zakynthos's Navagio Beach",
+      "icon": "🚢",
+      "blurb": "A shipwreck cove.",
+      "at": [
+        37.859,
+        20.625
+      ]
+    },
+    "KEF": {
+      "name": "Kefalonia's Myrtos Beach",
+      "icon": "🏖️",
+      "blurb": "A dramatic beach.",
+      "at": [
+        38.346,
+        20.539
+      ]
+    },
+    "MEL": {
+      "name": "Melissani Cave",
+      "icon": "🛶",
+      "blurb": "A cave lake.",
+      "at": [
+        38.257,
+        20.624
+      ]
+    },
+    "LEF": {
+      "name": "Lefkada",
+      "icon": "🏖️",
+      "blurb": "Turquoise beaches.",
+      "at": [
+        38.7,
+        20.65
+      ]
+    },
+    "HYD": {
+      "name": "Hydra",
+      "icon": "🫏",
+      "blurb": "A car-free island.",
+      "at": [
+        37.35,
+        23.464
+      ]
+    },
+    "AEG": {
+      "name": "Aegina",
+      "icon": "🏛️",
+      "blurb": "A pistachio island.",
+      "at": [
+        37.747,
+        23.428
+      ]
+    },
+    "TAV": {
+      "name": "Island taverna dinner",
+      "icon": "🐙",
+      "blurb": "Grilled octopus by the sea.",
+      "at": [
+        37.09,
+        25.152
+      ]
+    },
+    "OUZ": {
+      "name": "Ouzo and meze",
+      "icon": "🥃",
+      "blurb": "Anise spirit and small plates.",
+      "at": [
+        39.11,
+        26.55
+      ]
+    },
+    "$FER": {
+      "name": "Blue Star ferry",
+      "icon": "⛴️",
+      "blurb": "Island ferries."
+    },
+    "$FAS": {
+      "name": "Fast catamaran",
+      "icon": "🛥️",
+      "blurb": "Fast catamarans."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Domestic flights."
+    },
+    "$KTL": {
+      "name": "KTEL bus",
+      "icon": "🚌",
+      "blurb": "Intercity buses."
+    },
+    "$QUA": {
+      "name": "Quad bike",
+      "icon": "🏍️",
+      "blurb": "Quad bikes on the islands."
+    }
+  }
+}

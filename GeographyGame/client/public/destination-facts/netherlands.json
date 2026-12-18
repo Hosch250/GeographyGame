@@ -1,0 +1,566 @@
+{
+  "deck": "netherlands",
+  "title": "Netherlands",
+  "tiles": {
+    "AMS": {
+      "name": "Schiphol Airport",
+      "icon": "✈️",
+      "blurb": "Schiphol, one of Europe's busiest hubs, below sea level.",
+      "at": [
+        52.3105,
+        4.7683
+      ]
+    },
+    "RIJ": {
+      "name": "Rijksmuseum",
+      "icon": "🖼️",
+      "blurb": "Rembrandt's Night Watch and Vermeer's Milkmaid.",
+      "at": [
+        52.36,
+        4.8852
+      ]
+    },
+    "VGM": {
+      "name": "Van Gogh Museum",
+      "icon": "🌻",
+      "blurb": "The world's largest Van Gogh collection.",
+      "at": [
+        52.3584,
+        4.8811
+      ]
+    },
+    "AFH": {
+      "name": "Anne Frank House",
+      "icon": "📔",
+      "blurb": "The secret annex where Anne Frank hid.",
+      "at": [
+        52.3752,
+        4.884
+      ]
+    },
+    "CAN": {
+      "name": "Canal cruise",
+      "icon": "🛥️",
+      "blurb": "A boat through the canal ring.",
+      "at": [
+        52.37,
+        4.89
+      ]
+    },
+    "JOR": {
+      "name": "Jordaan",
+      "icon": "🏘️",
+      "blurb": "Narrow canals and cafés.",
+      "at": [
+        52.375,
+        4.881
+      ]
+    },
+    "DAM": {
+      "name": "Dam Square",
+      "icon": "🏛️",
+      "blurb": "The royal palace square.",
+      "at": [
+        52.3731,
+        4.8926
+      ]
+    },
+    "RLD": {
+      "name": "Red Light District",
+      "icon": "🏮",
+      "blurb": "Medieval lanes.",
+      "at": [
+        52.374,
+        4.898
+      ]
+    },
+    "VON": {
+      "name": "Vondelpark",
+      "icon": "🌳",
+      "blurb": "Amsterdam's park.",
+      "at": [
+        52.358,
+        4.8686
+      ]
+    },
+    "HEI": {
+      "name": "Heineken Experience",
+      "icon": "🍺",
+      "blurb": "The old brewery.",
+      "at": [
+        52.3578,
+        4.8919
+      ]
+    },
+    "LOO": {
+      "name": "A'DAM Lookout",
+      "icon": "🎢",
+      "blurb": "A swing over the edge.",
+      "at": [
+        52.3841,
+        4.902
+      ]
+    },
+    "BRO": {
+      "name": "Brown café",
+      "icon": "🍺",
+      "blurb": "Old pubs.",
+      "at": [
+        52.372,
+        4.885
+      ]
+    },
+    "ZAA": {
+      "name": "Zaanse Schans windmills",
+      "icon": "🌬️",
+      "blurb": "Working windmills.",
+      "at": [
+        52.474,
+        4.817
+      ]
+    },
+    "VOL": {
+      "name": "Volendam and Marken",
+      "icon": "🎣",
+      "blurb": "Fishing villages.",
+      "at": [
+        52.495,
+        5.07
+      ]
+    },
+    "EDM": {
+      "name": "Edam cheese market",
+      "icon": "🧀",
+      "blurb": "A cheese market.",
+      "at": [
+        52.513,
+        5.048
+      ]
+    },
+    "ALK": {
+      "name": "Alkmaar cheese market",
+      "icon": "🧀",
+      "blurb": "Cheese carried on sledges.",
+      "at": [
+        52.632,
+        4.748
+      ]
+    },
+    "HAA": {
+      "name": "Haarlem",
+      "icon": "⛪",
+      "blurb": "A historic town.",
+      "at": [
+        52.381,
+        4.637
+      ]
+    },
+    "ZAN": {
+      "name": "Zandvoort beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        52.37,
+        4.53
+      ]
+    },
+    "TEX": {
+      "name": "Texel",
+      "icon": "🐑",
+      "blurb": "An island of sheep and dunes.",
+      "at": [
+        53.06,
+        4.8
+      ]
+    },
+    "HOO": {
+      "name": "Hoorn",
+      "icon": "⛵",
+      "blurb": "A port town.",
+      "at": [
+        52.642,
+        5.06
+      ]
+    },
+    "KEU": {
+      "name": "Keukenhof",
+      "icon": "🌷",
+      "blurb": "Seven million bulbs.",
+      "at": [
+        52.2697,
+        4.5469
+      ]
+    },
+    "BUL": {
+      "name": "Bulb fields by bike",
+      "icon": "🚲",
+      "blurb": "Ride through stripes of tulips.",
+      "at": [
+        52.28,
+        4.53
+      ]
+    },
+    "AAL": {
+      "name": "Aalsmeer flower auction",
+      "icon": "💐",
+      "blurb": "The world's largest flower auction.",
+      "at": [
+        52.27,
+        4.76
+      ]
+    },
+    "LEI": {
+      "name": "Leiden",
+      "icon": "🎓",
+      "blurb": "A university town.",
+      "at": [
+        52.1601,
+        4.497
+      ]
+    },
+    "DHA": {
+      "name": "The Hague's Mauritshuis",
+      "icon": "🖼️",
+      "blurb": "Girl with a Pearl Earring.",
+      "at": [
+        52.0804,
+        4.3143
+      ]
+    },
+    "BIN": {
+      "name": "Binnenhof",
+      "icon": "🏛️",
+      "blurb": "The parliament complex.",
+      "at": [
+        52.0799,
+        4.313
+      ]
+    },
+    "SCH": {
+      "name": "Scheveningen beach",
+      "icon": "🏖️",
+      "blurb": "A beach resort.",
+      "at": [
+        52.11,
+        4.27
+      ]
+    },
+    "MAD": {
+      "name": "Madurodam",
+      "icon": "🏘️",
+      "blurb": "Miniature Netherlands.",
+      "at": [
+        52.099,
+        4.298
+      ]
+    },
+    "DEL": {
+      "name": "Delft and Delftware",
+      "icon": "🔷",
+      "blurb": "Blue pottery.",
+      "at": [
+        52.0116,
+        4.3571
+      ]
+    },
+    "GOU": {
+      "name": "Gouda cheese",
+      "icon": "🧀",
+      "blurb": "Cheese town.",
+      "at": [
+        52.0115,
+        4.7105
+      ]
+    },
+    "KIN": {
+      "name": "Kinderdijk windmills",
+      "icon": "🌬️",
+      "blurb": "19 windmills.",
+      "at": [
+        51.884,
+        4.64
+      ]
+    },
+    "RTM": {
+      "name": "Rotterdam's Markthal",
+      "icon": "🏛️",
+      "blurb": "An arched market hall.",
+      "at": [
+        51.92,
+        4.487
+      ]
+    },
+    "CUB": {
+      "name": "Cube Houses",
+      "icon": "🟨",
+      "blurb": "Tilted houses.",
+      "at": [
+        51.92,
+        4.49
+      ]
+    },
+    "ERA": {
+      "name": "Erasmus Bridge",
+      "icon": "🌉",
+      "blurb": "The Swan bridge.",
+      "at": [
+        51.909,
+        4.487
+      ]
+    },
+    "EUR": {
+      "name": "Euromast",
+      "icon": "🗼",
+      "blurb": "An observation tower.",
+      "at": [
+        51.9054,
+        4.4666
+      ]
+    },
+    "HAR": {
+      "name": "Rotterdam harbour tour",
+      "icon": "🚢",
+      "blurb": "Europe's largest port.",
+      "at": [
+        51.9,
+        4.48
+      ]
+    },
+    "DEP": {
+      "name": "Depot Boijmans",
+      "icon": "🪞",
+      "blurb": "A mirrored art depot.",
+      "at": [
+        51.914,
+        4.472
+      ]
+    },
+    "DOR": {
+      "name": "Dordrecht",
+      "icon": "⛵",
+      "blurb": "The oldest town.",
+      "at": [
+        51.813,
+        4.67
+      ]
+    },
+    "UTR": {
+      "name": "Utrecht canals",
+      "icon": "🛶",
+      "blurb": "Wharf-level canals.",
+      "at": [
+        52.0907,
+        5.1214
+      ]
+    },
+    "DOM": {
+      "name": "Dom Tower",
+      "icon": "🗼",
+      "blurb": "The tallest church tower.",
+      "at": [
+        52.0907,
+        5.1213
+      ]
+    },
+    "DHC": {
+      "name": "De Haar Castle",
+      "icon": "🏰",
+      "blurb": "A fairy-tale castle.",
+      "at": [
+        52.121,
+        4.983
+      ]
+    },
+    "HOG": {
+      "name": "Hoge Veluwe and the Kröller-Müller",
+      "icon": "🚲",
+      "blurb": "A park with an art museum.",
+      "at": [
+        52.095,
+        5.817
+      ]
+    },
+    "APE": {
+      "name": "Apenheul",
+      "icon": "🐒",
+      "blurb": "Free-roaming monkeys.",
+      "at": [
+        52.215,
+        5.92
+      ]
+    },
+    "HET": {
+      "name": "Het Loo Palace",
+      "icon": "🏰",
+      "blurb": "A royal palace.",
+      "at": [
+        52.234,
+        5.946
+      ]
+    },
+    "EFT": {
+      "name": "Efteling",
+      "icon": "🎢",
+      "blurb": "A fairy-tale park.",
+      "at": [
+        51.65,
+        5.049
+      ]
+    },
+    "AMF": {
+      "name": "Amersfoort",
+      "icon": "🚪",
+      "blurb": "A medieval gate.",
+      "at": [
+        52.156,
+        5.387
+      ]
+    },
+    "GIE": {
+      "name": "Giethoorn",
+      "icon": "🛶",
+      "blurb": "A village without roads.",
+      "at": [
+        52.74,
+        6.08
+      ]
+    },
+    "GRO": {
+      "name": "Groningen",
+      "icon": "🎓",
+      "blurb": "A student city.",
+      "at": [
+        53.2194,
+        6.5665
+      ]
+    },
+    "WAD": {
+      "name": "Wadden Sea mudflat walk",
+      "icon": "🦶",
+      "blurb": "Walk on the seabed.",
+      "at": [
+        53.4,
+        6.5
+      ]
+    },
+    "AFS": {
+      "name": "Afsluitdijk",
+      "icon": "🌊",
+      "blurb": "A 32-km dike.",
+      "at": [
+        53,
+        5.2
+      ]
+    },
+    "DEV": {
+      "name": "Deventer",
+      "icon": "📚",
+      "blurb": "A Hanseatic town.",
+      "at": [
+        52.255,
+        6.16
+      ]
+    },
+    "BOU": {
+      "name": "Bourtange star fort",
+      "icon": "⭐",
+      "blurb": "A star fort.",
+      "at": [
+        53.006,
+        7.191
+      ]
+    },
+    "MAA": {
+      "name": "Maastricht",
+      "icon": "🏛️",
+      "blurb": "A southern city.",
+      "at": [
+        50.8514,
+        5.691
+      ]
+    },
+    "VAL": {
+      "name": "Valkenburg caves",
+      "icon": "🕳️",
+      "blurb": "Marl caves.",
+      "at": [
+        50.865,
+        5.83
+      ]
+    },
+    "DEN": {
+      "name": "Den Bosch",
+      "icon": "🎨",
+      "blurb": "Bosch's hometown.",
+      "at": [
+        51.698,
+        5.304
+      ]
+    },
+    "EIN": {
+      "name": "Eindhoven",
+      "icon": "💡",
+      "blurb": "A design city.",
+      "at": [
+        51.4416,
+        5.4697
+      ]
+    },
+    "ZEE": {
+      "name": "Zeeland's Delta Works",
+      "icon": "🌊",
+      "blurb": "Storm surge barriers.",
+      "at": [
+        51.65,
+        3.7
+      ]
+    },
+    "MID": {
+      "name": "Middelburg",
+      "icon": "🏘️",
+      "blurb": "A medieval town.",
+      "at": [
+        51.499,
+        3.61
+      ]
+    },
+    "STR": {
+      "name": "Stroopwafel and herring",
+      "icon": "🧇",
+      "blurb": "Syrup waffles and raw herring.",
+      "at": [
+        52.37,
+        4.895
+      ]
+    },
+    "KIG": {
+      "name": "King's Day",
+      "icon": "🧡",
+      "blurb": "A city in orange.",
+      "at": [
+        52.372,
+        4.89
+      ]
+    },
+    "$NSI": {
+      "name": "NS intercity",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$BIK": {
+      "name": "Bike",
+      "icon": "🚲",
+      "blurb": "Bikes."
+    },
+    "$FER": {
+      "name": "Ferry to Texel",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    }
+  }
+}

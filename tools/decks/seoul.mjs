@@ -7,7 +7,7 @@ export const meta = {
   title: 'Seoul',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -21,16 +21,16 @@ export const areas = {
     ['NFM', 'National Folk Museum', 0.5, 2],
   ],
   bukchonAndInsadong: [
-    ['BUK', 'Bukchon Hanok Village', 0.5, 2],
-    ['INS', 'Insadong teahouses', 0.5, 2],
+    ['BUK', 'Bukchon Hanok Village', 0.5, 3],
+    ['INS', 'Insadong teahouses', 0.5, 3],
     ['SAM', 'Samcheong-dong', 0.5, 2],
     ['JOG', 'Jogyesa Temple', 0.5, 2],
-    ['IKS', 'Ikseon-dong', 0.5, 2],
+    ['IKS', 'Ikseon-dong', 0.5, 3],
   ],
   downtown: [
     ['MYE', 'Myeongdong street food', 0.5, 2, 'pm'],
     ['NAM', 'N Seoul Tower', 0.5, 2, 'pm'],
-    ['CGC', 'Cheonggyecheon stream', 0.5, 2],
+    ['CGC', 'Cheonggyecheon stream', 0.5, 3],
     ['GWA', 'Gwangjang Market', 0.5, 2],
     ['NDM', 'Namdaemun Market', 0.5, 2],
     ['DDP', 'Dongdaemun Design Plaza', 0.5, 2],
@@ -54,13 +54,13 @@ export const areas = {
   gangnamAndTheRiver: [
     ['GAN', 'Gangnam and COEX', 0.5, 2],
     ['STA', 'Starfield Library', 0.5, 2],
-    ['BON', 'Bongeunsa Temple', 0.5, 2],
+    ['BON', 'Bongeunsa Temple', 0.5, 3],
     ['LOT', 'Lotte World Tower', 0.5, 2],
     ['LWA', 'Lotte World', 1, 2],
-    ['SEO', 'Seokchon Lake', 0.5, 2],
+    ['SEO', 'Seokchon Lake', 0.5, 3],
     ['BAN', 'Banpo Bridge rainbow fountain', 0.5, 2, 'pm'],
     ['HRP', 'Han River park picnic and chimaek', 0.5, 2, 'pm'],
-    ['GAR', 'Garosu-gil', 0.5, 2],
+    ['GAR', 'Garosu-gil', 0.5, 3],
   ],
   mountains: [
     ['BUH', 'Bukhansan hike', 1, 2],
@@ -75,12 +75,12 @@ export const areas = {
   ],
   dayTrips: [
     ['DMZ', 'DMZ and the Third Tunnel', 1, 2],
-    ['SUW', 'Suwon Hwaseong Fortress', 1, 2],
-    ['NMI', 'Nami Island', 1, 2],
-    ['KFV', 'Korean Folk Village', 1, 2],
-    ['INC', 'Incheon Chinatown', 0.5, 2],
-    ['EVE', 'Everland', 1, 2],
-    ['ICN', 'Incheon Airport', 0.5, 2],
+    ['SUW', 'Suwon Hwaseong Fortress', 1, 3],
+    ['NMI', 'Nami Island', 1, 3],
+    ['KFV', 'Korean Folk Village', 1, 3],
+    ['INC', 'Incheon Chinatown', 0.5, 3],
+    ['EVE', 'Everland', 1, 3],
+    ['ICN', 'Incheon Airport', 0.5, 3],
   ],
   transport: [
     ['$SUB', 'Seoul Metro', 0.5, 2],
@@ -119,4 +119,15 @@ export const links = [
   ['$BIK', 'SFF'], ['$BIK', 'CGC'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['GAN', 'HRP'], ['MYE', 'NDM'], ['HRP', 'LOT'], ['CGC', 'MYE'], ['HRP', 'SEO'], ['$SUB', 'GYE'], ['NAM', 'NDM'], ['CGC', 'DDP'],
+  ['DEO', 'GYE'], ['GAN', 'STA'], ['BON', 'HRP'], ['MYE', 'NAM'], ['CGC', 'NDM'], ['GAN', 'LOT'], ['LWA', 'SEO'], ['BAN', 'HRP'],
+  ['$SUB', 'DDP'], ['GYE', 'JON'], ['GAN', 'GAR'], ['DMZ', 'SUW'], ['CHA', 'GYE'], ['DEO', 'NDM'], ['CGC', 'NAM'], ['GWA', 'MYE'],
+  ['DDP', 'DNM'], ['BON', 'STA'], ['LOT', 'LWA'], ['BAN', 'SEO'], ['GAR', 'HRP'], ['ICN', 'SUW'], ['CGC', 'MYC'], ['$SUB', 'MYE'],
+  ['GYE', 'HAN'], ['GUA', 'JON'], ['CHA', 'DEO'], ['IKS', 'INS'], ['GWA', 'NAM'], ['DDP', 'NDM'], ['DNM', 'MYC'], ['HON', 'NOR'],
+  ['GAN', 'LWA'], ['BON', 'LOT'], ['SEO', 'STA'], ['BAN', 'GAR'], ['DMZ', 'NMI'], ['KFV', 'SUW'], ['EVE', 'INC'], ['$SUB', 'ITA'],
+  ['GYE', 'NFM'], ['HRP', 'STA'], ['DMZ', 'ICN'], ['GUA', 'HAN'], ['CHA', 'JON'], ['DEO', 'NFM'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

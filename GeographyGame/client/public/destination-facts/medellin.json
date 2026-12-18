@@ -1,0 +1,431 @@
+{
+  "deck": "medellin",
+  "title": "Medellín",
+  "tiles": {
+    "BOT": {
+      "name": "Plaza Botero",
+      "icon": "🗿",
+      "blurb": "23 rotund bronze sculptures donated by Fernando Botero.",
+      "at": [
+        6.2523,
+        -75.5687
+      ]
+    },
+    "MUA": {
+      "name": "Museo de Antioquia",
+      "icon": "🖼️",
+      "blurb": "Botero's paintings and Colombian art.",
+      "at": [
+        6.2528,
+        -75.5685
+      ]
+    },
+    "RAF": {
+      "name": "Palace of Culture",
+      "icon": "🏛️",
+      "blurb": "A black-and-white Gothic Revival palace.",
+      "at": [
+        6.2518,
+        -75.5695
+      ]
+    },
+    "PSA": {
+      "name": "Parque San Antonio",
+      "icon": "🕊️",
+      "blurb": "A bombed Botero bird beside its replacement.",
+      "at": [
+        6.246,
+        -75.568
+      ]
+    },
+    "PLC": {
+      "name": "Plaza Cisneros lights",
+      "icon": "💡",
+      "blurb": "A forest of light poles.",
+      "at": [
+        6.244,
+        -75.573
+      ]
+    },
+    "PAR": {
+      "name": "Parque Berrío",
+      "icon": "⛲",
+      "blurb": "A square in the old center.",
+      "at": [
+        6.25,
+        -75.568
+      ]
+    },
+    "JUN": {
+      "name": "Junín pedestrian street",
+      "icon": "🛍️",
+      "blurb": "A pedestrian street.",
+      "at": [
+        6.248,
+        -75.565
+      ]
+    },
+    "MIN": {
+      "name": "Minorista market",
+      "icon": "🍍",
+      "blurb": "A fruit market.",
+      "at": [
+        6.257,
+        -75.572
+      ]
+    },
+    "PPI": {
+      "name": "Pueblito Paisa on Nutibara Hill",
+      "icon": "🏘️",
+      "blurb": "A replica village on a hill.",
+      "at": [
+        6.237,
+        -75.58
+      ]
+    },
+    "CAS": {
+      "name": "Casa de la Memoria",
+      "icon": "🕯️",
+      "blurb": "A museum of memory.",
+      "at": [
+        6.248,
+        -75.558
+      ]
+    },
+    "CGT": {
+      "name": "Comuna 13 graffiti tour",
+      "icon": "🎨",
+      "blurb": "A transformed neighborhood.",
+      "at": [
+        6.258,
+        -75.62
+      ]
+    },
+    "ESC": {
+      "name": "Comuna 13 outdoor escalators",
+      "icon": "🪜",
+      "blurb": "Escalators up a hillside.",
+      "at": [
+        6.259,
+        -75.622
+      ]
+    },
+    "HIP": {
+      "name": "Hip-hop dancers",
+      "icon": "🎤",
+      "blurb": "Breakdancers.",
+      "at": [
+        6.2585,
+        -75.621
+      ]
+    },
+    "POB": {
+      "name": "El Poblado nights",
+      "icon": "🌃",
+      "blurb": "Nightlife.",
+      "at": [
+        6.209,
+        -75.567
+      ]
+    },
+    "PLL": {
+      "name": "Parque Lleras",
+      "icon": "🍺",
+      "blurb": "A party park.",
+      "at": [
+        6.2085,
+        -75.567
+      ]
+    },
+    "PRV": {
+      "name": "Provenza",
+      "icon": "🍸",
+      "blurb": "Trendy bars.",
+      "at": [
+        6.21,
+        -75.565
+      ]
+    },
+    "MAM": {
+      "name": "MAMM, Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        6.223,
+        -75.573
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar",
+      "icon": "🍸",
+      "blurb": "Valley views.",
+      "at": [
+        6.208,
+        -75.568
+      ]
+    },
+    "SAL": {
+      "name": "Salsa club",
+      "icon": "💃",
+      "blurb": "Salsa.",
+      "at": [
+        6.245,
+        -75.59
+      ]
+    },
+    "JBO": {
+      "name": "Botanical Garden",
+      "icon": "🌺",
+      "blurb": "Orchids.",
+      "at": [
+        6.271,
+        -75.565
+      ]
+    },
+    "EXP": {
+      "name": "Parque Explora",
+      "icon": "🔬",
+      "blurb": "A science museum.",
+      "at": [
+        6.27,
+        -75.566
+      ]
+    },
+    "PDL": {
+      "name": "Parque de los Deseos",
+      "icon": "🌌",
+      "blurb": "A planetarium park.",
+      "at": [
+        6.269,
+        -75.567
+      ]
+    },
+    "UNI": {
+      "name": "Universidad de Antioquia",
+      "icon": "🎓",
+      "blurb": "A campus.",
+      "at": [
+        6.267,
+        -75.569
+      ]
+    },
+    "LAU": {
+      "name": "Laureles",
+      "icon": "🌳",
+      "blurb": "A leafy district.",
+      "at": [
+        6.244,
+        -75.594
+      ]
+    },
+    "MAN": {
+      "name": "Atanasio Girardot football",
+      "icon": "⚽",
+      "blurb": "Football.",
+      "at": [
+        6.257,
+        -75.59
+      ]
+    },
+    "CEV": {
+      "name": "Cerro El Volador",
+      "icon": "⛰️",
+      "blurb": "A hill park.",
+      "at": [
+        6.265,
+        -75.58
+      ]
+    },
+    "ARV": {
+      "name": "Parque Arví",
+      "icon": "🌲",
+      "blurb": "A forest park by cable car.",
+      "at": [
+        6.28,
+        -75.5
+      ]
+    },
+    "SDE": {
+      "name": "Santa Elena flower farms",
+      "icon": "💐",
+      "blurb": "Flower farms.",
+      "at": [
+        6.22,
+        -75.5
+      ]
+    },
+    "SIL": {
+      "name": "Silleteros flower parade",
+      "icon": "🌸",
+      "blurb": "Flower parade.",
+      "at": [
+        6.22,
+        -75.505
+      ]
+    },
+    "PIC": {
+      "name": "Picacho hill",
+      "icon": "⛰️",
+      "blurb": "A hill.",
+      "at": [
+        6.3,
+        -75.58
+      ]
+    },
+    "BAN": {
+      "name": "Bandeja paisa",
+      "icon": "🍛",
+      "blurb": "Beans, pork and egg.",
+      "at": [
+        6.249,
+        -75.567
+      ]
+    },
+    "ARE": {
+      "name": "Arepas",
+      "icon": "🫓",
+      "blurb": "Corn cakes.",
+      "at": [
+        6.247,
+        -75.566
+      ]
+    },
+    "CFE": {
+      "name": "Coffee tasting",
+      "icon": "☕",
+      "blurb": "Colombian coffee.",
+      "at": [
+        6.2095,
+        -75.566
+      ]
+    },
+    "FRU": {
+      "name": "Exotic fruit tour",
+      "icon": "🍈",
+      "blurb": "Exotic fruits.",
+      "at": [
+        6.2575,
+        -75.5715
+      ]
+    },
+    "GUA": {
+      "name": "Guatapé and El Peñol rock",
+      "icon": "🪨",
+      "blurb": "A giant rock and painted town.",
+      "at": [
+        6.221,
+        -75.179
+      ]
+    },
+    "GPT": {
+      "name": "Guatapé boat on the reservoir",
+      "icon": "🚤",
+      "blurb": "Reservoir boat.",
+      "at": [
+        6.23,
+        -75.16
+      ]
+    },
+    "SFA": {
+      "name": "Santa Fe de Antioquia",
+      "icon": "🏘️",
+      "blurb": "A colonial town.",
+      "at": [
+        6.556,
+        -75.827
+      ]
+    },
+    "JAR": {
+      "name": "Jardín",
+      "icon": "🏘️",
+      "blurb": "A coffee town.",
+      "at": [
+        5.598,
+        -75.819
+      ]
+    },
+    "JCC": {
+      "name": "Jardín's Cave of Splendor",
+      "icon": "🕳️",
+      "blurb": "A waterfall cave.",
+      "at": [
+        5.58,
+        -75.8
+      ]
+    },
+    "RDC": {
+      "name": "Río Claro canyon",
+      "icon": "🏞️",
+      "blurb": "A marble canyon.",
+      "at": [
+        5.9,
+        -74.86
+      ]
+    },
+    "POS": {
+      "name": "Paragliding over San Félix",
+      "icon": "🪂",
+      "blurb": "Paragliding.",
+      "at": [
+        6.34,
+        -75.6
+      ]
+    },
+    "COC": {
+      "name": "Coffee farm in Fredonia",
+      "icon": "☕",
+      "blurb": "A coffee farm.",
+      "at": [
+        5.93,
+        -75.67
+      ]
+    },
+    "SAT": {
+      "name": "Salento and the Cocora Valley",
+      "icon": "🌴",
+      "blurb": "Wax palms.",
+      "at": [
+        4.637,
+        -75.57
+      ]
+    },
+    "JER": {
+      "name": "Jericó",
+      "icon": "🏘️",
+      "blurb": "A colorful town.",
+      "at": [
+        5.79,
+        -75.79
+      ]
+    },
+    "MDE": {
+      "name": "José María Córdova Airport",
+      "icon": "✈️",
+      "blurb": "Medellín's airport.",
+      "at": [
+        6.1645,
+        -75.4231
+      ]
+    },
+    "$MET": {
+      "name": "Medellín Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$CAB": {
+      "name": "Metrocable",
+      "icon": "🚡",
+      "blurb": "Cable cars."
+    },
+    "$TRV": {
+      "name": "Tranvía",
+      "icon": "🚋",
+      "blurb": "Tram."
+    },
+    "$BUS": {
+      "name": "Coach",
+      "icon": "🚌",
+      "blurb": "Coaches."
+    }
+  }
+}

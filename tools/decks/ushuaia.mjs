@@ -6,8 +6,8 @@ export const meta = {
   className: 'UshuaiaDeck',
   title: 'Ushuaia',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -67,9 +67,9 @@ export const areas = {
     ['ANT', 'Antarctica cruise departure', 1, 2],
   ],
   transport: [
-    ['$TRN', 'End of the World Train', 0.5, 2],
+    ['$TRN', 'End of the World Train', 0.5, 1],
     ['$CAT', 'Catamaran', 0.5, 2],
-    ['$CAB', 'Chairlift to Martial Glacier', 0.5, 2],
+    ['$CAB', 'Chairlift to Martial Glacier', 0.5, 1],
     ['$FLT', 'Flight to El Calafate', 0.5, 2],
   ],
 };
@@ -95,4 +95,12 @@ export const links = [
   ['$CAT', 'PWI'], ['$CAB', 'MAT'], ['$CAB', 'SAN'], ['$FLT', 'USH'], ['$FLT', 'HOR'], ['$FLT', 'PWI'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['PIE', 'SAN'], ['PIE', 'USH'], ['MAR', 'PIE'], ['SAN', 'USH'], ['MFM', 'PIE'], ['PRI', 'SAN'], ['PIE', 'SIG'], ['CRA', 'SAN'],
+  ['LAM', 'PIE'], ['BEE', 'CHO'], ['MAL', 'USH'], ['PRI', 'SIG'], ['MAR', 'MFM'], ['CRA', 'PIE'], ['LAM', 'SAN'], ['BEE', 'MAL'],
+  ['CHO', 'USH'], ['BEA', 'HAR'], ['PRI', 'USH'], ['MAR', 'SAN'], ['MFM', 'SIG'], ['PIE', 'SAI'], ['CRA', 'LAM'], ['CHO', 'MAL'],
+  ['BEA', 'PEN'], ['HAR', 'KAY'], ['BEE', 'PRI'], ['MAT', 'SAN'], ['TDF', 'USH'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

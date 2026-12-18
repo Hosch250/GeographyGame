@@ -1,0 +1,634 @@
+{
+  "deck": "papuanewguinea",
+  "title": "Papua New Guinea",
+  "tiles": {
+    "POM": {
+      "name": "Jacksons Airport",
+      "icon": "✈️",
+      "blurb": "Jacksons International, Port Moresby's airport.",
+      "at": [
+        -9.4434,
+        147.22
+      ]
+    },
+    "NMA": {
+      "name": "National Museum and Art Gallery",
+      "icon": "🗿",
+      "blurb": "Masks, canoes and carvings from across PNG.",
+      "at": [
+        -9.43,
+        147.19
+      ]
+    },
+    "PAR": {
+      "name": "Parliament House",
+      "icon": "🏛️",
+      "blurb": "A parliament shaped like a Sepik spirit house.",
+      "at": [
+        -9.432,
+        147.188
+      ]
+    },
+    "BOT": {
+      "name": "Port Moresby Nature Park",
+      "icon": "🦜",
+      "blurb": "Birds of paradise and tree kangaroos.",
+      "at": [
+        -9.42,
+        147.18
+      ]
+    },
+    "KOK": {
+      "name": "Koki fish market",
+      "icon": "🐟",
+      "blurb": "A fish market.",
+      "at": [
+        -9.47,
+        147.17
+      ]
+    },
+    "ELA": {
+      "name": "Ela Beach",
+      "icon": "🏖️",
+      "blurb": "A city beach.",
+      "at": [
+        -9.48,
+        147.155
+      ]
+    },
+    "BOM": {
+      "name": "Bomana War Cemetery",
+      "icon": "🪦",
+      "blurb": "WWII graves.",
+      "at": [
+        -9.38,
+        147.25
+      ]
+    },
+    "VAR": {
+      "name": "Varirata",
+      "icon": "🌳",
+      "blurb": "Rainforest lookouts.",
+      "at": [
+        -9.43,
+        147.37
+      ]
+    },
+    "HAN": {
+      "name": "Hanuabada stilt village",
+      "icon": "🏘️",
+      "blurb": "A village over the sea.",
+      "at": [
+        -9.46,
+        147.15
+      ]
+    },
+    "HIR": {
+      "name": "Hiri Moale festival",
+      "icon": "⛵",
+      "blurb": "Canoe racing festival.",
+      "at": [
+        -9.479,
+        147.16
+      ]
+    },
+    "LOL": {
+      "name": "Loloata Island",
+      "icon": "🏝️",
+      "blurb": "An island resort.",
+      "at": [
+        -9.53,
+        147.28
+      ]
+    },
+    "MUM": {
+      "name": "Mumu feast",
+      "icon": "🔥",
+      "blurb": "Food cooked on hot stones.",
+      "at": [
+        -9.435,
+        147.195
+      ]
+    },
+    "KOO": {
+      "name": "Kokoda Track",
+      "icon": "🥾",
+      "blurb": "A WWII jungle track.",
+      "at": [
+        -8.88,
+        147.73
+      ]
+    },
+    "OWE": {
+      "name": "Owers' Corner",
+      "icon": "🪧",
+      "blurb": "The track's start.",
+      "at": [
+        -9.37,
+        147.47
+      ]
+    },
+    "ISU": {
+      "name": "Isurava memorial",
+      "icon": "🕯️",
+      "blurb": "A battle memorial.",
+      "at": [
+        -8.99,
+        147.73
+      ]
+    },
+    "EFO": {
+      "name": "Efogi village",
+      "icon": "🛖",
+      "blurb": "A track village.",
+      "at": [
+        -9.15,
+        147.65
+      ]
+    },
+    "POP": {
+      "name": "Popondetta",
+      "icon": "🏘️",
+      "blurb": "A northern town.",
+      "at": [
+        -8.765,
+        148.235
+      ]
+    },
+    "TAP": {
+      "name": "Tapa cloth",
+      "icon": "🎨",
+      "blurb": "Painted bark cloth.",
+      "at": [
+        -9.15,
+        149.3
+      ]
+    },
+    "BIR": {
+      "name": "Queen Alexandra's birdwing",
+      "icon": "🦋",
+      "blurb": "The world's largest butterfly.",
+      "at": [
+        -8.8,
+        148.2
+      ]
+    },
+    "TUF": {
+      "name": "Tufi fjords",
+      "icon": "🏞️",
+      "blurb": "Tropical fjords.",
+      "at": [
+        -9.08,
+        149.32
+      ]
+    },
+    "GKA": {
+      "name": "Goroka",
+      "icon": "🏘️",
+      "blurb": "A highland town.",
+      "at": [
+        -6.082,
+        145.387
+      ]
+    },
+    "GSH": {
+      "name": "Goroka Show",
+      "icon": "🪶",
+      "blurb": "A cultural show.",
+      "at": [
+        -6.083,
+        145.388
+      ]
+    },
+    "MUD": {
+      "name": "Asaro Mudmen",
+      "icon": "👺",
+      "blurb": "Clay-masked warriors.",
+      "at": [
+        -6.02,
+        145.32
+      ]
+    },
+    "MOU": {
+      "name": "Mount Hagen",
+      "icon": "⛰️",
+      "blurb": "A highland town.",
+      "at": [
+        -5.859,
+        144.231
+      ]
+    },
+    "HSH": {
+      "name": "Mount Hagen Show",
+      "icon": "🪶",
+      "blurb": "Tribal gathering.",
+      "at": [
+        -5.86,
+        144.23
+      ]
+    },
+    "BAI": {
+      "name": "Baiyer River birds of paradise",
+      "icon": "🦜",
+      "blurb": "Birds of paradise.",
+      "at": [
+        -5.53,
+        144.17
+      ]
+    },
+    "WAH": {
+      "name": "Wahgi Valley",
+      "icon": "☕",
+      "blurb": "A coffee valley.",
+      "at": [
+        -5.85,
+        144.5
+      ]
+    },
+    "KUM": {
+      "name": "Kumul Lodge",
+      "icon": "🦜",
+      "blurb": "A birding lodge.",
+      "at": [
+        -5.79,
+        143.98
+      ]
+    },
+    "WIL": {
+      "name": "Mount Wilhelm",
+      "icon": "🏔️",
+      "blurb": "PNG's highest peak.",
+      "at": [
+        -5.78,
+        145.03
+      ]
+    },
+    "HUL": {
+      "name": "Huli wigmen",
+      "icon": "💇",
+      "blurb": "Wigs of human hair.",
+      "at": [
+        -5.8,
+        142.95
+      ]
+    },
+    "TAR": {
+      "name": "Tari Valley",
+      "icon": "🌄",
+      "blurb": "A highland valley.",
+      "at": [
+        -5.85,
+        142.95
+      ]
+    },
+    "AMB": {
+      "name": "Ambua Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -5.96,
+        143.07
+      ]
+    },
+    "SIN": {
+      "name": "Sing-sing",
+      "icon": "🥁",
+      "blurb": "A dance gathering.",
+      "at": [
+        -6.085,
+        145.39
+      ]
+    },
+    "COF": {
+      "name": "Highland coffee",
+      "icon": "☕",
+      "blurb": "Highland coffee.",
+      "at": [
+        -6.09,
+        145.4
+      ]
+    },
+    "PIG": {
+      "name": "Pig kill feast",
+      "icon": "🐖",
+      "blurb": "A ceremonial feast.",
+      "at": [
+        -5.87,
+        144.25
+      ]
+    },
+    "WEW": {
+      "name": "Wewak",
+      "icon": "🏖️",
+      "blurb": "A coastal town.",
+      "at": [
+        -3.58,
+        143.65
+      ]
+    },
+    "SEP": {
+      "name": "Sepik River",
+      "icon": "🛶",
+      "blurb": "A great river.",
+      "at": [
+        -4.2,
+        143
+      ]
+    },
+    "HOU": {
+      "name": "Spirit houses",
+      "icon": "🛖",
+      "blurb": "Haus tambaran.",
+      "at": [
+        -4.18,
+        143.05
+      ]
+    },
+    "CRO": {
+      "name": "Crocodile scarification",
+      "icon": "🐊",
+      "blurb": "Skin cut like crocodile scales.",
+      "at": [
+        -4.19,
+        143.02
+      ]
+    },
+    "CRF": {
+      "name": "Crocodile Festival",
+      "icon": "🐊",
+      "blurb": "Crocodile festival.",
+      "at": [
+        -4.17,
+        143.5
+      ]
+    },
+    "CAR": {
+      "name": "Woodcarving villages",
+      "icon": "🪵",
+      "blurb": "Carvers.",
+      "at": [
+        -4.22,
+        142.9
+      ]
+    },
+    "CHA": {
+      "name": "Chambri Lakes",
+      "icon": "🏞️",
+      "blurb": "Lakes.",
+      "at": [
+        -4.3,
+        143.13
+      ]
+    },
+    "KAR": {
+      "name": "Karawari",
+      "icon": "🌿",
+      "blurb": "A jungle lodge.",
+      "at": [
+        -4.58,
+        143.52
+      ]
+    },
+    "BLA": {
+      "name": "Blackwater Lakes",
+      "icon": "🛶",
+      "blurb": "Lakes.",
+      "at": [
+        -4.38,
+        143.2
+      ]
+    },
+    "MAD": {
+      "name": "Madang",
+      "icon": "🌴",
+      "blurb": "A coastal town.",
+      "at": [
+        -5.2246,
+        145.7853
+      ]
+    },
+    "WRE": {
+      "name": "Madang wreck dives",
+      "icon": "🤿",
+      "blurb": "WWII wrecks.",
+      "at": [
+        -5.21,
+        145.8
+      ]
+    },
+    "KRA": {
+      "name": "Kranket Island",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        -5.19,
+        145.82
+      ]
+    },
+    "LAE": {
+      "name": "Lae",
+      "icon": "🏙️",
+      "blurb": "PNG's second city.",
+      "at": [
+        -6.723,
+        146.996
+      ]
+    },
+    "RAI": {
+      "name": "Rainforest Habitat",
+      "icon": "🦜",
+      "blurb": "A bird dome.",
+      "at": [
+        -6.68,
+        146.99
+      ]
+    },
+    "MIL": {
+      "name": "Milne Bay",
+      "icon": "🤿",
+      "blurb": "A bay of reefs.",
+      "at": [
+        -10.3,
+        150.4
+      ]
+    },
+    "ALO": {
+      "name": "Alotau",
+      "icon": "🏘️",
+      "blurb": "A bay town.",
+      "at": [
+        -10.31,
+        150.45
+      ]
+    },
+    "CAN": {
+      "name": "Canoe and Kundu Festival",
+      "icon": "🛶",
+      "blurb": "Canoe and drum festival.",
+      "at": [
+        -10.315,
+        150.455
+      ]
+    },
+    "RAB": {
+      "name": "Rabaul",
+      "icon": "🌋",
+      "blurb": "A volcano-buried town.",
+      "at": [
+        -4.2,
+        152.18
+      ]
+    },
+    "TAV": {
+      "name": "Tavurvur volcano",
+      "icon": "🌋",
+      "blurb": "An active volcano.",
+      "at": [
+        -4.27,
+        152.2
+      ]
+    },
+    "HOT": {
+      "name": "Rabaul hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -4.24,
+        152.19
+      ]
+    },
+    "TUN": {
+      "name": "Japanese tunnels",
+      "icon": "🪖",
+      "blurb": "WWII tunnels.",
+      "at": [
+        -4.2,
+        152.17
+      ]
+    },
+    "KIM": {
+      "name": "Kimbe Bay reefs",
+      "icon": "🤿",
+      "blurb": "Coral reefs.",
+      "at": [
+        -5.4,
+        150.3
+      ]
+    },
+    "WAL": {
+      "name": "Walindi",
+      "icon": "🤿",
+      "blurb": "Dive resort.",
+      "at": [
+        -5.42,
+        150.08
+      ]
+    },
+    "NIU": {
+      "name": "New Ireland",
+      "icon": "🏝️",
+      "blurb": "A long island.",
+      "at": [
+        -3.3,
+        151.8
+      ]
+    },
+    "KAV": {
+      "name": "Kavieng",
+      "icon": "🏄",
+      "blurb": "Surf and dive town.",
+      "at": [
+        -2.58,
+        150.8
+      ]
+    },
+    "SHA": {
+      "name": "Shark callers",
+      "icon": "🦈",
+      "blurb": "Calling sharks.",
+      "at": [
+        -3.5,
+        152
+      ]
+    },
+    "MAL": {
+      "name": "Malagan carving",
+      "icon": "🗿",
+      "blurb": "Ceremonial carving.",
+      "at": [
+        -3,
+        151.5
+      ]
+    },
+    "TRO": {
+      "name": "Trobriand Islands",
+      "icon": "🏝️",
+      "blurb": "Islands of love.",
+      "at": [
+        -8.5,
+        151
+      ]
+    },
+    "KUL": {
+      "name": "Kula ring",
+      "icon": "🐚",
+      "blurb": "Shell exchange.",
+      "at": [
+        -8.55,
+        151.05
+      ]
+    },
+    "YAM": {
+      "name": "Yam festival",
+      "icon": "🍠",
+      "blurb": "Harvest festival.",
+      "at": [
+        -8.53,
+        151.08
+      ]
+    },
+    "MAN": {
+      "name": "Manus",
+      "icon": "🏝️",
+      "blurb": "A remote island.",
+      "at": [
+        -2.06,
+        147.36
+      ]
+    },
+    "BOU": {
+      "name": "Bougainville",
+      "icon": "🏝️",
+      "blurb": "An autonomous island.",
+      "at": [
+        -6.22,
+        155.55
+      ]
+    },
+    "$DOM": {
+      "name": "Air Niugini flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    },
+    "$PMV": {
+      "name": "PMV bus",
+      "icon": "🚐",
+      "blurb": "Minibuses."
+    },
+    "$DUG": {
+      "name": "Dugout canoe",
+      "icon": "🛶",
+      "blurb": "Canoes."
+    },
+    "$BAN": {
+      "name": "Banana boat",
+      "icon": "🚤",
+      "blurb": "Banana boats."
+    },
+    "$CHA": {
+      "name": "Charter bush plane",
+      "icon": "🛩️",
+      "blurb": "Bush planes."
+    }
+  }
+}

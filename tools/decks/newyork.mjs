@@ -6,8 +6,8 @@ export const meta = {
   className: 'NewyorkDeck',
   title: 'New York',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -57,7 +57,7 @@ export const areas = {
     ['GUG', 'Guggenheim', 0.5, 2],
     ['AMN', 'American Museum of Natural History', 0.5, 2],
     ['LIN', 'Lincoln Center opera', 0.5, 2, 'pm'],
-    ['BIK', 'Central Park by bike', 0.5, 2],
+    ['BIK', 'Central Park by bike', 0.5, 3],
   ],
   uptown: [
     ['HAR', 'Harlem gospel brunch', 0.5, 2, 'am'],
@@ -66,32 +66,32 @@ export const areas = {
     ['COL', 'Columbia University and the cathedral', 0.5, 2],
   ],
   brooklyn: [
-    ['BRB', 'Walk the Brooklyn Bridge', 0.5, 2],
-    ['DUM', 'DUMBO', 0.5, 2],
-    ['WIL', 'Williamsburg', 0.5, 2],
-    ['SMO', 'Smorgasburg', 0.5, 2],
-    ['CON', 'Coney Island', 0.5, 2],
-    ['BBG', 'Brooklyn Botanic Garden', 0.5, 2],
+    ['BRB', 'Walk the Brooklyn Bridge', 0.5, 3],
+    ['DUM', 'DUMBO', 0.5, 3],
+    ['WIL', 'Williamsburg', 0.5, 3],
+    ['SMO', 'Smorgasburg', 0.5, 3],
+    ['CON', 'Coney Island', 0.5, 3],
+    ['BBG', 'Brooklyn Botanic Garden', 0.5, 3],
   ],
   queensAndTheBronx: [
-    ['FLU', 'Flushing food', 0.5, 2],
+    ['FLU', 'Flushing food', 0.5, 3],
     ['MOV', 'Museum of the Moving Image', 0.5, 2],
     ['YAN', 'Yankee Stadium game', 0.5, 2, 'pm'],
     ['ZOO', 'Bronx Zoo', 0.5, 2],
     ['NYB', 'New York Botanical Garden', 0.5, 2],
   ],
   dayTrips: [
-    ['HUD', 'Hudson Valley and Storm King', 1, 2],
+    ['HUD', 'Hudson Valley and Storm King', 1, 3],
     ['HAM', 'The Hamptons', 1, 2],
-    ['PHI', 'Philadelphia', 1, 2],
-    ['JFK', 'JFK Airport', 0.5, 2],
+    ['PHI', 'Philadelphia', 1, 3],
+    ['JFK', 'JFK Airport', 0.5, 3],
   ],
   transport: [
     ['$SUB', 'Subway', 0.5, 2],
-    ['$FER', 'Staten Island Ferry', 0.5, 2],
+    ['$FER', 'Staten Island Ferry', 0.5, 3],
     ['$TRA', 'Roosevelt Island Tramway', 0.5, 2],
     ['$AMT', 'Amtrak from Penn Station', 0.5, 2],
-    ['$CAB', 'Yellow cab', 0.5, 2],
+    ['$CAB', 'Yellow cab', 0.5, 3],
   ],
 };
 
@@ -124,4 +124,22 @@ export const links = [
   ['$CAB', 'JFK'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['ESB', 'TIM'], ['ESB', 'GCT'], ['ESB', 'UNH'], ['TIM', 'UNH'], ['ESB', 'FAO'], ['GCT', 'TIM'], ['BWY', 'CAR'], ['ESB', 'ROC'],
+  ['GCT', 'NYP'], ['MOM', 'TIM'], ['STP', 'SUM'], ['FAO', 'UNH'], ['CAR', 'ESB'], ['BWY', 'TIM'], ['ROC', 'STP'], ['GCT', 'MOM'],
+  ['NYP', 'SUM'], ['CAR', 'FAO'], ['BWY', 'UNH'], ['$SUB', 'TIM'], ['ESB', 'NYP'], ['ROC', 'SUM'], ['GCT', 'STP'], ['MOM', 'UNH'],
+  ['SSP', 'WTC'], ['BWY', 'FAO'], ['CAR', 'TIM'], ['$SUB', 'GCT'], ['ESB', 'MOM'], ['ROC', 'UNH'], ['NYP', 'STP'], ['FAO', 'SUM'],
+  ['$SUB', 'CPK'], ['LIB', 'SSP'], ['CHN', 'SOH'], ['CAR', 'ROC'], ['BAT', 'WTC'], ['GRV', 'SOH'], ['ESB', 'STP'], ['BWY', 'GCT'],
+  ['NYP', 'TIM'], ['MOM', 'SUM'], ['CAR', 'UNH'], ['CPK', 'FAO'], ['$SUB', 'WIL'], ['ELL', 'SSP'], ['FLU', 'YAN'], ['LIB', 'MEM'],
+  ['WAL', 'WTC'], ['BAT', 'SSP'], ['CHN', 'LIT'], ['SOH', 'WSP'], ['GRV', 'LES'], ['CHM', 'VES'], ['INT', 'WHI'], ['ESB', 'SUM'],
+  ['BWY', 'ROC'], ['GCT', 'UNH'], ['MOM', 'NYP'], ['STP', 'TIM'], ['CAR', 'LIN'], ['CPK', 'MET'], ['BRB', 'DUM'], ['CON', 'WIL'],
+  ['FLU', 'JFK'], ['$SUB', 'HAR'], ['CHN', 'KAT'], ['FAO', 'TIM'], ['LIB', 'WTC'], ['ELL', 'MEM'], ['BAT', 'WAL'], ['LIT', 'SOH'],
+  ['GRV', 'WSP'], ['KAT', 'LES'], ['HIG', 'VES'], ['CHM', 'WHI'], ['INT', 'LTI'], ['ESB', 'PHI'], ['BWY', 'NYP'], ['GCT', 'ROC'],
+  ['MOM', 'STP'], ['SUM', 'UNH'], ['CPK', 'GUG'], ['AMN', 'MET'], ['BIK', 'LIN'], ['HAR', 'YAN'], ['BRB', 'WIL'], ['DUM', 'SMO'],
+  ['BBG', 'CON'], ['FLU', 'MOV'], ['HUD', 'JFK'], ['$FER', 'SSP'], ['FAO', 'ROC'], ['CAR', 'GCT'], ['$SUB', 'WTC'], ['$CAB', 'TIM'],
+  ['LIB', 'WAL'], ['MEM', 'SSP'], ['BAT', 'ELL'], ['CHN', 'GRV'], ['LIT', 'WSP'], ['LES', 'SOH'], ['HIG', 'WHI'], ['CHM', 'LTI'],
+  ['INT', 'VES'], ['BWY', 'ESB'], ['NYP', 'UNH'], ['FAO', 'MOM'], ['CAR', 'STP'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

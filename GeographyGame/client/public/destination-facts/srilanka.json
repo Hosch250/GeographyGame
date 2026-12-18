@@ -1,0 +1,589 @@
+{
+  "deck": "srilanka",
+  "title": "Sri Lanka",
+  "tiles": {
+    "CMB": {
+      "name": "Bandaranaike Airport",
+      "icon": "✈️",
+      "blurb": "Sri Lanka's main airport, north of Colombo.",
+      "at": [
+        7.1808,
+        79.8841
+      ]
+    },
+    "GAL": {
+      "name": "Galle Face Green",
+      "icon": "🪁",
+      "blurb": "A seafront lawn of kites and street food in Colombo.",
+      "at": [
+        6.9271,
+        79.845
+      ]
+    },
+    "PET": {
+      "name": "Pettah market",
+      "icon": "🧺",
+      "blurb": "A crowded bazaar.",
+      "at": [
+        6.937,
+        79.851
+      ]
+    },
+    "RED": {
+      "name": "Red Mosque",
+      "icon": "🕌",
+      "blurb": "Candy-striped mosque.",
+      "at": [
+        6.938,
+        79.854
+      ]
+    },
+    "GAN": {
+      "name": "Gangaramaya Temple",
+      "icon": "🛕",
+      "blurb": "A temple.",
+      "at": [
+        6.9165,
+        79.8565
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Museum.",
+      "at": [
+        6.91,
+        79.861
+      ]
+    },
+    "INF": {
+      "name": "Independence Square",
+      "icon": "🏛️",
+      "blurb": "Independence hall.",
+      "at": [
+        6.904,
+        79.868
+      ]
+    },
+    "MIN": {
+      "name": "Ministry of Crab",
+      "icon": "🦀",
+      "blurb": "Crab restaurant.",
+      "at": [
+        6.934,
+        79.843
+      ]
+    },
+    "KOT": {
+      "name": "Kottu roti",
+      "icon": "🥘",
+      "blurb": "Chopped roti.",
+      "at": [
+        6.92,
+        79.855
+      ]
+    },
+    "NEG": {
+      "name": "Negombo",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        7.2083,
+        79.8358
+      ]
+    },
+    "HOP": {
+      "name": "Hoppers breakfast",
+      "icon": "🥞",
+      "blurb": "Hoppers.",
+      "at": [
+        6.925,
+        79.86
+      ]
+    },
+    "SIG": {
+      "name": "Sigiriya",
+      "icon": "🪨",
+      "blurb": "Lion Rock fortress.",
+      "at": [
+        7.957,
+        80.7603
+      ]
+    },
+    "PID": {
+      "name": "Pidurangala at sunrise",
+      "icon": "🌅",
+      "blurb": "Sunrise rock.",
+      "at": [
+        7.967,
+        80.759
+      ]
+    },
+    "DAM": {
+      "name": "Dambulla cave temple",
+      "icon": "🛕",
+      "blurb": "Cave temple.",
+      "at": [
+        7.8567,
+        80.6492
+      ]
+    },
+    "POL": {
+      "name": "Polonnaruwa",
+      "icon": "🗿",
+      "blurb": "Ancient capital.",
+      "at": [
+        7.9403,
+        81.0188
+      ]
+    },
+    "ANU": {
+      "name": "Anuradhapura",
+      "icon": "🛕",
+      "blurb": "Sacred city.",
+      "at": [
+        8.3114,
+        80.4037
+      ]
+    },
+    "MIH": {
+      "name": "Mihintale",
+      "icon": "⛰️",
+      "blurb": "Sacred hill.",
+      "at": [
+        8.35,
+        80.51
+      ]
+    },
+    "MEG": {
+      "name": "Minneriya elephant gathering",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        8.04,
+        80.85
+      ]
+    },
+    "HAB": {
+      "name": "Habarana village tour",
+      "icon": "🛖",
+      "blurb": "Village tour.",
+      "at": [
+        8.04,
+        80.75
+      ]
+    },
+    "RIT": {
+      "name": "Ritigala",
+      "icon": "🌳",
+      "blurb": "Forest monastery.",
+      "at": [
+        8.11,
+        80.65
+      ]
+    },
+    "KAN": {
+      "name": "Kandy",
+      "icon": "🏞️",
+      "blurb": "Hill capital.",
+      "at": [
+        7.2906,
+        80.6337
+      ]
+    },
+    "TOO": {
+      "name": "Temple of the Tooth",
+      "icon": "🛕",
+      "blurb": "Buddha's tooth.",
+      "at": [
+        7.2936,
+        80.6413
+      ]
+    },
+    "PER": {
+      "name": "Esala Perahera",
+      "icon": "🐘",
+      "blurb": "Festival.",
+      "at": [
+        7.293,
+        80.64
+      ]
+    },
+    "KDA": {
+      "name": "Kandyan dance",
+      "icon": "💃",
+      "blurb": "Dance.",
+      "at": [
+        7.292,
+        80.638
+      ]
+    },
+    "PEA": {
+      "name": "Peradeniya Gardens",
+      "icon": "🌺",
+      "blurb": "Gardens.",
+      "at": [
+        7.269,
+        80.596
+      ]
+    },
+    "PIN": {
+      "name": "Pinnawala",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        7.3,
+        80.388
+      ]
+    },
+    "NUW": {
+      "name": "Nuwara Eliya",
+      "icon": "🍵",
+      "blurb": "Hill town.",
+      "at": [
+        6.9497,
+        80.7891
+      ]
+    },
+    "TEA": {
+      "name": "Tea factory",
+      "icon": "🍵",
+      "blurb": "Tea factory.",
+      "at": [
+        6.97,
+        80.77
+      ]
+    },
+    "HOR": {
+      "name": "Horton Plains",
+      "icon": "🏞️",
+      "blurb": "Plateau.",
+      "at": [
+        6.802,
+        80.806
+      ]
+    },
+    "WOR": {
+      "name": "World's End",
+      "icon": "🌄",
+      "blurb": "A sheer drop.",
+      "at": [
+        6.79,
+        80.795
+      ]
+    },
+    "ELL": {
+      "name": "Ella",
+      "icon": "🏞️",
+      "blurb": "Hill village.",
+      "at": [
+        6.8667,
+        81.0466
+      ]
+    },
+    "NIN": {
+      "name": "Nine Arches Bridge",
+      "icon": "🌉",
+      "blurb": "Railway bridge.",
+      "at": [
+        6.8768,
+        81.0608
+      ]
+    },
+    "LIT": {
+      "name": "Little Adam's Peak",
+      "icon": "⛰️",
+      "blurb": "A hike.",
+      "at": [
+        6.865,
+        81.06
+      ]
+    },
+    "RAV": {
+      "name": "Ravana Falls",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        6.84,
+        81.05
+      ]
+    },
+    "ADA": {
+      "name": "Adam's Peak night climb",
+      "icon": "🌄",
+      "blurb": "Night pilgrimage.",
+      "at": [
+        6.8096,
+        80.4994
+      ]
+    },
+    "HAP": {
+      "name": "Haputale",
+      "icon": "🍵",
+      "blurb": "Tea views.",
+      "at": [
+        6.768,
+        80.958
+      ]
+    },
+    "KNU": {
+      "name": "Knuckles Range",
+      "icon": "⛰️",
+      "blurb": "Mountains.",
+      "at": [
+        7.45,
+        80.8
+      ]
+    },
+    "GLL": {
+      "name": "Galle Fort",
+      "icon": "🏰",
+      "blurb": "Dutch fort.",
+      "at": [
+        6.026,
+        80.217
+      ]
+    },
+    "UNA": {
+      "name": "Unawatuna",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        6.01,
+        80.249
+      ]
+    },
+    "JUN": {
+      "name": "Jungle Beach",
+      "icon": "🏖️",
+      "blurb": "Hidden beach.",
+      "at": [
+        6.018,
+        80.239
+      ]
+    },
+    "STI": {
+      "name": "Stilt fishermen",
+      "icon": "🎣",
+      "blurb": "Stilt fishing.",
+      "at": [
+        5.97,
+        80.38
+      ]
+    },
+    "MIR": {
+      "name": "Mirissa",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        5.9483,
+        80.4716
+      ]
+    },
+    "WHA": {
+      "name": "Blue whale watching",
+      "icon": "🐋",
+      "blurb": "Whales.",
+      "at": [
+        5.85,
+        80.47
+      ]
+    },
+    "WEL": {
+      "name": "Weligama surf",
+      "icon": "🏄",
+      "blurb": "Surf.",
+      "at": [
+        5.973,
+        80.429
+      ]
+    },
+    "TAN": {
+      "name": "Tangalle",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        6.024,
+        80.794
+      ]
+    },
+    "HIK": {
+      "name": "Hikkaduwa turtles",
+      "icon": "🐢",
+      "blurb": "Turtles.",
+      "at": [
+        6.14,
+        80.1
+      ]
+    },
+    "BEN": {
+      "name": "Bentota river",
+      "icon": "🛶",
+      "blurb": "River.",
+      "at": [
+        6.42,
+        80
+      ]
+    },
+    "BRI": {
+      "name": "Brief Garden",
+      "icon": "🌺",
+      "blurb": "Garden.",
+      "at": [
+        6.46,
+        80.04
+      ]
+    },
+    "SIN": {
+      "name": "Sinharaja rainforest",
+      "icon": "🌳",
+      "blurb": "Rainforest.",
+      "at": [
+        6.4,
+        80.5
+      ]
+    },
+    "UDA": {
+      "name": "Udawalawe",
+      "icon": "🐘",
+      "blurb": "Elephants.",
+      "at": [
+        6.474,
+        80.899
+      ]
+    },
+    "YAL": {
+      "name": "Yala leopards",
+      "icon": "🐆",
+      "blurb": "Leopards.",
+      "at": [
+        6.37,
+        81.52
+      ]
+    },
+    "KAT": {
+      "name": "Kataragama",
+      "icon": "🛕",
+      "blurb": "Pilgrim shrine.",
+      "at": [
+        6.413,
+        81.333
+      ]
+    },
+    "ARU": {
+      "name": "Arugam Bay",
+      "icon": "🏄",
+      "blurb": "Surf bay.",
+      "at": [
+        6.84,
+        81.836
+      ]
+    },
+    "TRI": {
+      "name": "Trincomalee",
+      "icon": "⚓",
+      "blurb": "Harbor town.",
+      "at": [
+        8.5874,
+        81.2152
+      ]
+    },
+    "NIL": {
+      "name": "Nilaveli",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        8.69,
+        81.19
+      ]
+    },
+    "PIG": {
+      "name": "Pigeon Island",
+      "icon": "🐠",
+      "blurb": "Snorkeling.",
+      "at": [
+        8.723,
+        81.205
+      ]
+    },
+    "PAS": {
+      "name": "Pasikudah",
+      "icon": "🏖️",
+      "blurb": "Shallow bay.",
+      "at": [
+        7.93,
+        81.56
+      ]
+    },
+    "JAF": {
+      "name": "Jaffna",
+      "icon": "🏘️",
+      "blurb": "Tamil city.",
+      "at": [
+        9.6615,
+        80.0255
+      ]
+    },
+    "NAL": {
+      "name": "Nallur Kandaswamy",
+      "icon": "🛕",
+      "blurb": "A temple.",
+      "at": [
+        9.674,
+        80.029
+      ]
+    },
+    "DEL": {
+      "name": "Delft Island",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        9.51,
+        79.69
+      ]
+    },
+    "WIL": {
+      "name": "Wilpattu",
+      "icon": "🐆",
+      "blurb": "Leopards.",
+      "at": [
+        8.45,
+        80
+      ]
+    },
+    "KAL": {
+      "name": "Kalpitiya kitesurf",
+      "icon": "🪁",
+      "blurb": "Kitesurf.",
+      "at": [
+        8.23,
+        79.76
+      ]
+    },
+    "$TRN": {
+      "name": "Kandy–Ella train",
+      "icon": "🚂",
+      "blurb": "Train."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuk."
+    },
+    "$BUS": {
+      "name": "Local bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    },
+    "$DRV": {
+      "name": "Car and driver",
+      "icon": "🚗",
+      "blurb": "Driver."
+    },
+    "$SEA": {
+      "name": "Seaplane",
+      "icon": "🛩️",
+      "blurb": "Seaplane."
+    }
+  }
+}

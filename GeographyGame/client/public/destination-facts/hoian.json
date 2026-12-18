@@ -1,0 +1,458 @@
+{
+  "deck": "hoian",
+  "title": "Hoi An",
+  "tiles": {
+    "JAP": {
+      "name": "Japanese Covered Bridge",
+      "icon": "🌉",
+      "blurb": "A 16th-century bridge with a small temple inside.",
+      "at": [
+        15.877,
+        108.326
+      ]
+    },
+    "TAK": {
+      "name": "Tấn Ký Old House",
+      "icon": "🏠",
+      "blurb": "A merchant house of Japanese and Chinese design.",
+      "at": [
+        15.8768,
+        108.3285
+      ]
+    },
+    "PHU": {
+      "name": "Phùng Hưng House",
+      "icon": "🏠",
+      "blurb": "A two-story wooden house.",
+      "at": [
+        15.8772,
+        108.3255
+      ]
+    },
+    "FUJ": {
+      "name": "Fujian Assembly Hall",
+      "icon": "🛕",
+      "blurb": "A temple-like hall of Chinese traders.",
+      "at": [
+        15.8775,
+        108.331
+      ]
+    },
+    "CAN": {
+      "name": "Cantonese Assembly Hall",
+      "icon": "🐉",
+      "blurb": "A hall with a dragon fountain.",
+      "at": [
+        15.8772,
+        108.3268
+      ]
+    },
+    "QCT": {
+      "name": "Quan Công Temple",
+      "icon": "🛕",
+      "blurb": "A temple to a Chinese general.",
+      "at": [
+        15.878,
+        108.3325
+      ]
+    },
+    "TRC": {
+      "name": "Trần Family Chapel",
+      "icon": "🏠",
+      "blurb": "A family ancestral chapel.",
+      "at": [
+        15.8785,
+        108.33
+      ]
+    },
+    "MUS": {
+      "name": "Museum of Folk Culture",
+      "icon": "🏺",
+      "blurb": "Folk crafts.",
+      "at": [
+        15.877,
+        108.33
+      ]
+    },
+    "CEN": {
+      "name": "Central Market",
+      "icon": "🧺",
+      "blurb": "A riverside market.",
+      "at": [
+        15.8765,
+        108.3335
+      ]
+    },
+    "TAI": {
+      "name": "Tailor shop fitting",
+      "icon": "🧵",
+      "blurb": "A suit made in a day.",
+      "at": [
+        15.879,
+        108.328
+      ]
+    },
+    "ART": {
+      "name": "Traditional arts performance",
+      "icon": "🎶",
+      "blurb": "Folk music and dance.",
+      "at": [
+        15.877,
+        108.329
+      ]
+    },
+    "LAN": {
+      "name": "Lantern-lit streets",
+      "icon": "🏮",
+      "blurb": "Silk lanterns at night.",
+      "at": [
+        15.8775,
+        108.328
+      ]
+    },
+    "RIV": {
+      "name": "Floating a lantern on the Thu Bồn",
+      "icon": "🕯️",
+      "blurb": "Floating a candle on the river.",
+      "at": [
+        15.876,
+        108.328
+      ]
+    },
+    "NIG": {
+      "name": "Night market on An Hội",
+      "icon": "🏮",
+      "blurb": "Lantern stalls.",
+      "at": [
+        15.8755,
+        108.326
+      ]
+    },
+    "FUL": {
+      "name": "Full-moon lantern festival",
+      "icon": "🌕",
+      "blurb": "Lights off and lanterns on.",
+      "at": [
+        15.877,
+        108.329
+      ]
+    },
+    "MAS": {
+      "name": "Hội An Memories show",
+      "icon": "🎭",
+      "blurb": "A big outdoor show.",
+      "at": [
+        15.871,
+        108.32
+      ]
+    },
+    "CAO": {
+      "name": "Cao lầu",
+      "icon": "🍜",
+      "blurb": "Hoi An's own noodles.",
+      "at": [
+        15.878,
+        108.327
+      ]
+    },
+    "BMI": {
+      "name": "Bánh mì Phượng",
+      "icon": "🥖",
+      "blurb": "A famous banh mi.",
+      "at": [
+        15.88,
+        108.331
+      ]
+    },
+    "WHR": {
+      "name": "White rose dumplings",
+      "icon": "🥟",
+      "blurb": "Shrimp dumplings.",
+      "at": [
+        15.88,
+        108.325
+      ]
+    },
+    "COO": {
+      "name": "Cooking class with a market tour",
+      "icon": "👩‍🍳",
+      "blurb": "Shop and cook.",
+      "at": [
+        15.8765,
+        108.334
+      ]
+    },
+    "CFE": {
+      "name": "Coconut coffee by the river",
+      "icon": "🥥",
+      "blurb": "Coffee with coconut.",
+      "at": [
+        15.8762,
+        108.33
+      ]
+    },
+    "TRQ": {
+      "name": "Trà Quế vegetable village",
+      "icon": "🥬",
+      "blurb": "Herb gardens.",
+      "at": [
+        15.898,
+        108.336
+      ]
+    },
+    "BAS": {
+      "name": "Basket boats in the coconut forest",
+      "icon": "🥥",
+      "blurb": "Spinning round boats.",
+      "at": [
+        15.88,
+        108.37
+      ]
+    },
+    "CAM": {
+      "name": "Cẩm Thanh by bike",
+      "icon": "🚲",
+      "blurb": "Rice paddies by bike.",
+      "at": [
+        15.875,
+        108.355
+      ]
+    },
+    "BUF": {
+      "name": "Water buffalo ride",
+      "icon": "🐃",
+      "blurb": "Ride a buffalo.",
+      "at": [
+        15.89,
+        108.34
+      ]
+    },
+    "THA": {
+      "name": "Thanh Hà pottery village",
+      "icon": "🏺",
+      "blurb": "Potters' village.",
+      "at": [
+        15.878,
+        108.302
+      ]
+    },
+    "KIM": {
+      "name": "Kim Bồng carpentry village",
+      "icon": "🪵",
+      "blurb": "Wood carvers.",
+      "at": [
+        15.87,
+        108.325
+      ]
+    },
+    "LMC": {
+      "name": "Lantern-making class",
+      "icon": "🏮",
+      "blurb": "Make a lantern.",
+      "at": [
+        15.8775,
+        108.327
+      ]
+    },
+    "FIS": {
+      "name": "Fishing with locals",
+      "icon": "🎣",
+      "blurb": "Net fishing.",
+      "at": [
+        15.87,
+        108.36
+      ]
+    },
+    "ANB": {
+      "name": "An Bàng Beach",
+      "icon": "🏖️",
+      "blurb": "A relaxed beach.",
+      "at": [
+        15.912,
+        108.34
+      ]
+    },
+    "CUA": {
+      "name": "Cửa Đại Beach",
+      "icon": "🏖️",
+      "blurb": "A long beach.",
+      "at": [
+        15.885,
+        108.38
+      ]
+    },
+    "CHM": {
+      "name": "Cham Islands snorkel",
+      "icon": "🤿",
+      "blurb": "Snorkeling off islands.",
+      "at": [
+        15.95,
+        108.51
+      ]
+    },
+    "DNB": {
+      "name": "Mỹ Khê Beach",
+      "icon": "🏖️",
+      "blurb": "Da Nang's city beach.",
+      "at": [
+        16.06,
+        108.247
+      ]
+    },
+    "MAR": {
+      "name": "Marble Mountains",
+      "icon": "⛰️",
+      "blurb": "Marble hills of caves.",
+      "at": [
+        16.004,
+        108.263
+      ]
+    },
+    "SON": {
+      "name": "Sơn Trà Peninsula and Lady Buddha",
+      "icon": "🙏",
+      "blurb": "A giant white statue.",
+      "at": [
+        16.1,
+        108.278
+      ]
+    },
+    "DRG": {
+      "name": "Dragon Bridge fire show",
+      "icon": "🐉",
+      "blurb": "A bridge breathing fire.",
+      "at": [
+        16.061,
+        108.227
+      ]
+    },
+    "HAN": {
+      "name": "Hàn Market",
+      "icon": "🧺",
+      "blurb": "Da Nang's market.",
+      "at": [
+        16.068,
+        108.224
+      ]
+    },
+    "CHA": {
+      "name": "Museum of Cham Sculpture",
+      "icon": "🗿",
+      "blurb": "Cham art.",
+      "at": [
+        16.06,
+        108.223
+      ]
+    },
+    "GBR": {
+      "name": "Golden Bridge at Bà Nà Hills",
+      "icon": "🤲",
+      "blurb": "A bridge in giant stone hands.",
+      "at": [
+        15.995,
+        107.996
+      ]
+    },
+    "DAD": {
+      "name": "Đà Nẵng Airport",
+      "icon": "✈️",
+      "blurb": "Da Nang's airport.",
+      "at": [
+        16.0439,
+        108.1994
+      ]
+    },
+    "MYS": {
+      "name": "Mỹ Sơn sanctuary",
+      "icon": "🛕",
+      "blurb": "Cham temple ruins.",
+      "at": [
+        15.764,
+        108.124
+      ]
+    },
+    "HUE": {
+      "name": "Huế Imperial City",
+      "icon": "🏯",
+      "blurb": "The Nguyen dynasty citadel.",
+      "at": [
+        16.4698,
+        107.5786
+      ]
+    },
+    "TOM": {
+      "name": "Huế royal tombs",
+      "icon": "⚰️",
+      "blurb": "Imperial tombs.",
+      "at": [
+        16.43,
+        107.57
+      ]
+    },
+    "HVP": {
+      "name": "Hải Vân Pass",
+      "icon": "🛣️",
+      "blurb": "A coastal mountain pass.",
+      "at": [
+        16.195,
+        108.13
+      ]
+    },
+    "LCO": {
+      "name": "Lăng Cô lagoon",
+      "icon": "🏖️",
+      "blurb": "A lagoon.",
+      "at": [
+        16.24,
+        108.07
+      ]
+    },
+    "PHN": {
+      "name": "Phong Nha caves",
+      "icon": "🕳️",
+      "blurb": "Giant caves.",
+      "at": [
+        17.59,
+        106.283
+      ]
+    },
+    "BMS": {
+      "name": "Bạch Mã National Park",
+      "icon": "⛰️",
+      "blurb": "A mountain park.",
+      "at": [
+        16.2,
+        107.86
+      ]
+    },
+    "TAM": {
+      "name": "Tam Kỳ mural village",
+      "icon": "🎨",
+      "blurb": "Painted village walls.",
+      "at": [
+        15.57,
+        108.48
+      ]
+    },
+    "$BIK": {
+      "name": "Bicycle",
+      "icon": "🚲",
+      "blurb": "Bicycles."
+    },
+    "$BOA": {
+      "name": "Thu Bồn river boat",
+      "icon": "🚣",
+      "blurb": "River boats."
+    },
+    "$EAS": {
+      "name": "Easy Rider motorbike",
+      "icon": "🏍️",
+      "blurb": "Motorbike tours."
+    },
+    "$TRN": {
+      "name": "Train over the Hải Vân Pass",
+      "icon": "🚂",
+      "blurb": "Coastal train."
+    }
+  }
+}

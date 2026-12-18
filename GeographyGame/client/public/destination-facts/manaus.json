@@ -1,0 +1,422 @@
+{
+  "deck": "manaus",
+  "title": "Manaus",
+  "tiles": {
+    "TEA": {
+      "name": "Teatro Amazonas",
+      "icon": "🎭",
+      "blurb": "A pink rubber-boom opera house with a dome of 36,000 tiles, deep in the jungle.",
+      "at": [
+        -3.1302,
+        -60.0234
+      ]
+    },
+    "OPE": {
+      "name": "Amazonas Opera Festival",
+      "icon": "🎶",
+      "blurb": "An annual festival of opera in the Amazon.",
+      "at": [
+        -3.13,
+        -60.0235
+      ]
+    },
+    "SSE": {
+      "name": "São Sebastião square",
+      "icon": "🌊",
+      "blurb": "A square paved in wavy stripes, said to show the Meeting of the Waters.",
+      "at": [
+        -3.131,
+        -60.023
+      ]
+    },
+    "MER": {
+      "name": "Adolpho Lisboa Market",
+      "icon": "🧺",
+      "blurb": "An iron market hall modeled on Les Halles.",
+      "at": [
+        -3.139,
+        -60.024
+      ]
+    },
+    "FIS": {
+      "name": "Fish market at dawn",
+      "icon": "🐟",
+      "blurb": "Giant river fish landed at dawn.",
+      "at": [
+        -3.1395,
+        -60.025
+      ]
+    },
+    "POR": {
+      "name": "Floating port",
+      "icon": "⚓",
+      "blurb": "A floating dock built for the rising river.",
+      "at": [
+        -3.141,
+        -60.027
+      ]
+    },
+    "PAL": {
+      "name": "Palácio Rio Negro",
+      "icon": "🏛️",
+      "blurb": "A rubber baron's mansion.",
+      "at": [
+        -3.125,
+        -60.03
+      ]
+    },
+    "MUS": {
+      "name": "Museum of the Amazon (MUSA) tower",
+      "icon": "🌳",
+      "blurb": "A tower over the rainforest canopy.",
+      "at": [
+        -3.005,
+        -59.94
+      ]
+    },
+    "IND": {
+      "name": "Indigenous Peoples Museum",
+      "icon": "🪶",
+      "blurb": "Amazonian peoples.",
+      "at": [
+        -3.123,
+        -60.015
+      ]
+    },
+    "BOS": {
+      "name": "Bosque da Ciência",
+      "icon": "🐢",
+      "blurb": "Manatees and giant otters.",
+      "at": [
+        -3.096,
+        -59.987
+      ]
+    },
+    "ZOO": {
+      "name": "CIGS zoo",
+      "icon": "🐆",
+      "blurb": "A jungle army zoo.",
+      "at": [
+        -3.095,
+        -60.056
+      ]
+    },
+    "PNE": {
+      "name": "Ponta Negra beach",
+      "icon": "🏖️",
+      "blurb": "A river beach.",
+      "at": [
+        -3.067,
+        -60.1
+      ]
+    },
+    "TAC": {
+      "name": "Tacacá soup",
+      "icon": "🍲",
+      "blurb": "A tingling soup of jambu.",
+      "at": [
+        -3.131,
+        -60.022
+      ]
+    },
+    "TAM": {
+      "name": "Tambaqui grilled fish",
+      "icon": "🐟",
+      "blurb": "Grilled river fish ribs.",
+      "at": [
+        -3.132,
+        -60.02
+      ]
+    },
+    "ACA": {
+      "name": "Açaí and tropical fruits",
+      "icon": "🍇",
+      "blurb": "Fresh açaí.",
+      "at": [
+        -3.138,
+        -60.023
+      ]
+    },
+    "MAO": {
+      "name": "Manaus Airport",
+      "icon": "✈️",
+      "blurb": "Manaus's airport.",
+      "at": [
+        -3.0386,
+        -60.0497
+      ]
+    },
+    "MEE": {
+      "name": "Meeting of the Waters",
+      "icon": "🌊",
+      "blurb": "Dark and pale rivers flowing side by side.",
+      "at": [
+        -3.135,
+        -59.9
+      ]
+    },
+    "JAN": {
+      "name": "January Lake Ecological Park",
+      "icon": "🌿",
+      "blurb": "A lake of water lilies.",
+      "at": [
+        -3.21,
+        -60.07
+      ]
+    },
+    "VIC": {
+      "name": "Giant Victoria lilies",
+      "icon": "🪷",
+      "blurb": "Lily pads 2 meters wide.",
+      "at": [
+        -3.212,
+        -60.072
+      ]
+    },
+    "RUB": {
+      "name": "Rubber plantation museum",
+      "icon": "🌳",
+      "blurb": "The rubber boom.",
+      "at": [
+        -3.02,
+        -60.17
+      ]
+    },
+    "DOL": {
+      "name": "Swimming with pink river dolphins",
+      "icon": "🐬",
+      "blurb": "Pink botos.",
+      "at": [
+        -2.9,
+        -60.4
+      ]
+    },
+    "ICV": {
+      "name": "Indigenous community visit",
+      "icon": "🛖",
+      "blurb": "A riverside village.",
+      "at": [
+        -3,
+        -60.3
+      ]
+    },
+    "PIR": {
+      "name": "Piranha fishing",
+      "icon": "🐟",
+      "blurb": "Fishing for piranha.",
+      "at": [
+        -3.3,
+        -60.2
+      ]
+    },
+    "CAI": {
+      "name": "Caiman spotting at night",
+      "icon": "🐊",
+      "blurb": "Eyes in a flashlight.",
+      "at": [
+        -3.32,
+        -60.22
+      ]
+    },
+    "SUN": {
+      "name": "Sunrise canoe trip",
+      "icon": "🌄",
+      "blurb": "Dawn on the river.",
+      "at": [
+        -3.31,
+        -60.25
+      ]
+    },
+    "SLO": {
+      "name": "Sloths and monkeys",
+      "icon": "🦥",
+      "blurb": "Wildlife spotting.",
+      "at": [
+        -3.33,
+        -60.26
+      ]
+    },
+    "LOD": {
+      "name": "Jungle lodge",
+      "icon": "🛖",
+      "blurb": "A jungle lodge.",
+      "at": [
+        -3.34,
+        -60.28
+      ]
+    },
+    "HAM": {
+      "name": "Hammock night in the jungle",
+      "icon": "🌙",
+      "blurb": "Sleep in the forest.",
+      "at": [
+        -3.36,
+        -60.3
+      ]
+    },
+    "TRE": {
+      "name": "Jungle survival trek",
+      "icon": "🥾",
+      "blurb": "Survival skills.",
+      "at": [
+        -3.35,
+        -60.29
+      ]
+    },
+    "CAN": {
+      "name": "Canopy tower",
+      "icon": "🌳",
+      "blurb": "A canopy tower.",
+      "at": [
+        -3.345,
+        -60.27
+      ]
+    },
+    "IGP": {
+      "name": "Igapó flooded forest canoe",
+      "icon": "🛶",
+      "blurb": "Paddle through flooded trees.",
+      "at": [
+        -3.3,
+        -60.32
+      ]
+    },
+    "BIR": {
+      "name": "Birdwatching",
+      "icon": "🦜",
+      "blurb": "Macaws and toucans.",
+      "at": [
+        -3.28,
+        -60.3
+      ]
+    },
+    "TRC": {
+      "name": "Tree climbing",
+      "icon": "🧗",
+      "blurb": "Climb a giant tree.",
+      "at": [
+        -3.355,
+        -60.285
+      ]
+    },
+    "ANA": {
+      "name": "Anavilhanas Archipelago",
+      "icon": "🏝️",
+      "blurb": "A river archipelago.",
+      "at": [
+        -2.6,
+        -60.9
+      ]
+    },
+    "NOV": {
+      "name": "Novo Airão dolphins",
+      "icon": "🐬",
+      "blurb": "Feeding dolphins.",
+      "at": [
+        -2.62,
+        -60.94
+      ]
+    },
+    "PRE": {
+      "name": "Presidente Figueiredo waterfalls",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        -2.05,
+        -60.02
+      ]
+    },
+    "CAV": {
+      "name": "Cave of the Maroaga",
+      "icon": "🕳️",
+      "blurb": "A sandstone cave.",
+      "at": [
+        -2.03,
+        -60
+      ]
+    },
+    "MAM": {
+      "name": "Mamirauá Reserve",
+      "icon": "🐒",
+      "blurb": "Flooded forest reserve.",
+      "at": [
+        -2.3,
+        -65
+      ]
+    },
+    "JAU": {
+      "name": "Jaú National Park",
+      "icon": "🌿",
+      "blurb": "A vast national park.",
+      "at": [
+        -2,
+        -62.5
+      ]
+    },
+    "PAR": {
+      "name": "Parintins Bumbá festival",
+      "icon": "🐂",
+      "blurb": "A giant folk festival.",
+      "at": [
+        -2.628,
+        -56.736
+      ]
+    },
+    "URU": {
+      "name": "Uruçá river beaches",
+      "icon": "🏖️",
+      "blurb": "River beaches.",
+      "at": [
+        -2.8,
+        -60.6
+      ]
+    },
+    "ACJ": {
+      "name": "Acajatuba lake",
+      "icon": "🏞️",
+      "blurb": "A jungle lake.",
+      "at": [
+        -3.1,
+        -60.45
+      ]
+    },
+    "PRA": {
+      "name": "Praia do Tupé",
+      "icon": "🏖️",
+      "blurb": "A river beach.",
+      "at": [
+        -3.04,
+        -60.25
+      ]
+    },
+    "SGC": {
+      "name": "São Gabriel da Cachoeira",
+      "icon": "⛰️",
+      "blurb": "A remote upriver town.",
+      "at": [
+        -0.13,
+        -67.09
+      ]
+    },
+    "$BOA": {
+      "name": "Riverboat",
+      "icon": "🛳️",
+      "blurb": "Riverboats."
+    },
+    "$SPE": {
+      "name": "Speedboat",
+      "icon": "🚤",
+      "blurb": "Speedboats."
+    },
+    "$CAN": {
+      "name": "Motorized canoe",
+      "icon": "🛶",
+      "blurb": "Canoes."
+    },
+    "$FLT": {
+      "name": "Seaplane",
+      "icon": "🛩️",
+      "blurb": "Seaplanes."
+    }
+  }
+}

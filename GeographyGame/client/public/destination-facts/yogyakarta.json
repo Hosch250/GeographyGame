@@ -1,0 +1,485 @@
+{
+  "deck": "yogyakarta",
+  "title": "Yogyakarta",
+  "tiles": {
+    "KRA": {
+      "name": "Kraton Sultan's Palace",
+      "icon": "🏯",
+      "blurb": "The sultan's palace, still home to Yogyakarta's royal family.",
+      "at": [
+        -7.8053,
+        110.3642
+      ]
+    },
+    "GAM": {
+      "name": "Gamelan performance at the Kraton",
+      "icon": "🎶",
+      "blurb": "Bronze gamelan in a palace pavilion.",
+      "at": [
+        -7.8055,
+        110.364
+      ]
+    },
+    "TAM": {
+      "name": "Taman Sari water castle",
+      "icon": "🏞️",
+      "blurb": "Royal bathing pools.",
+      "at": [
+        -7.81,
+        110.3594
+      ]
+    },
+    "UND": {
+      "name": "Underground mosque",
+      "icon": "🕌",
+      "blurb": "Underground mosque.",
+      "at": [
+        -7.8095,
+        110.359
+      ]
+    },
+    "ALU": {
+      "name": "Alun-Alun Kidul twin banyans",
+      "icon": "🌳",
+      "blurb": "Twin banyans.",
+      "at": [
+        -7.812,
+        110.363
+      ]
+    },
+    "SON": {
+      "name": "Sonobudoyo Museum",
+      "icon": "🏛️",
+      "blurb": "Javanese museum.",
+      "at": [
+        -7.802,
+        110.364
+      ]
+    },
+    "FOR": {
+      "name": "Fort Vredeburg",
+      "icon": "🏰",
+      "blurb": "Dutch fort.",
+      "at": [
+        -7.8,
+        110.366
+      ]
+    },
+    "MAL": {
+      "name": "Malioboro Street",
+      "icon": "🛍️",
+      "blurb": "Main street.",
+      "at": [
+        -7.7926,
+        110.3658
+      ]
+    },
+    "BER": {
+      "name": "Beringharjo market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        -7.799,
+        110.3655
+      ]
+    },
+    "ANG": {
+      "name": "Angkringan street food",
+      "icon": "🍢",
+      "blurb": "Street stalls.",
+      "at": [
+        -7.789,
+        110.364
+      ]
+    },
+    "GUD": {
+      "name": "Gudeg",
+      "icon": "🍲",
+      "blurb": "Jackfruit stew.",
+      "at": [
+        -7.8,
+        110.37
+      ]
+    },
+    "KOP": {
+      "name": "Kopi joss",
+      "icon": "☕",
+      "blurb": "Charcoal coffee.",
+      "at": [
+        -7.7885,
+        110.3635
+      ]
+    },
+    "BEC": {
+      "name": "Becak ride",
+      "icon": "🚲",
+      "blurb": "Pedicab.",
+      "at": [
+        -7.795,
+        110.3655
+      ]
+    },
+    "BAT": {
+      "name": "Batik workshop",
+      "icon": "🎨",
+      "blurb": "Batik.",
+      "at": [
+        -7.807,
+        110.362
+      ]
+    },
+    "SIL": {
+      "name": "Kotagede silversmiths",
+      "icon": "💍",
+      "blurb": "Silversmiths.",
+      "at": [
+        -7.828,
+        110.4
+      ]
+    },
+    "WAY": {
+      "name": "Wayang kulit shadow puppets",
+      "icon": "🎭",
+      "blurb": "Shadow puppets.",
+      "at": [
+        -7.803,
+        110.3645
+      ]
+    },
+    "RAM": {
+      "name": "Ramayana Ballet at Prambanan",
+      "icon": "💃",
+      "blurb": "Ballet.",
+      "at": [
+        -7.753,
+        110.493
+      ]
+    },
+    "AFF": {
+      "name": "Affandi Museum",
+      "icon": "🖼️",
+      "blurb": "Painter's museum.",
+      "at": [
+        -7.783,
+        110.396
+      ]
+    },
+    "ULL": {
+      "name": "Ullen Sentalu Museum",
+      "icon": "🏛️",
+      "blurb": "Royal museum.",
+      "at": [
+        -7.598,
+        110.423
+      ]
+    },
+    "STR": {
+      "name": "Street art",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        -7.79,
+        110.37
+      ]
+    },
+    "PRW": {
+      "name": "Prawirotaman cafés",
+      "icon": "☕",
+      "blurb": "Cafés.",
+      "at": [
+        -7.82,
+        110.369
+      ]
+    },
+    "BOR": {
+      "name": "Borobudur at sunrise",
+      "icon": "🌅",
+      "blurb": "Dawn at Borobudur.",
+      "at": [
+        -7.6079,
+        110.2038
+      ]
+    },
+    "BUP": {
+      "name": "Borobudur upper terraces",
+      "icon": "🛕",
+      "blurb": "Stupa terraces.",
+      "at": [
+        -7.6081,
+        110.2036
+      ]
+    },
+    "SET": {
+      "name": "Setumbu Hill sunrise",
+      "icon": "🌄",
+      "blurb": "Hill sunrise.",
+      "at": [
+        -7.632,
+        110.188
+      ]
+    },
+    "MEN": {
+      "name": "Mendut Temple",
+      "icon": "🛕",
+      "blurb": "Temple.",
+      "at": [
+        -7.605,
+        110.23
+      ]
+    },
+    "PAW": {
+      "name": "Pawon Temple",
+      "icon": "🛕",
+      "blurb": "Small temple.",
+      "at": [
+        -7.606,
+        110.22
+      ]
+    },
+    "CHI": {
+      "name": "Chicken Church",
+      "icon": "🐔",
+      "blurb": "Bird-shaped church.",
+      "at": [
+        -7.605,
+        110.18
+      ]
+    },
+    "VIL": {
+      "name": "Village cycling round Borobudur",
+      "icon": "🚲",
+      "blurb": "Village cycling.",
+      "at": [
+        -7.6,
+        110.21
+      ]
+    },
+    "PRA": {
+      "name": "Prambanan",
+      "icon": "🛕",
+      "blurb": "Hindu spires.",
+      "at": [
+        -7.752,
+        110.4915
+      ]
+    },
+    "SEW": {
+      "name": "Sewu Temple",
+      "icon": "🛕",
+      "blurb": "Buddhist complex.",
+      "at": [
+        -7.744,
+        110.492
+      ]
+    },
+    "PLA": {
+      "name": "Plaosan Temple",
+      "icon": "🛕",
+      "blurb": "Twin temples.",
+      "at": [
+        -7.74,
+        110.504
+      ]
+    },
+    "RAT": {
+      "name": "Ratu Boko at sunset",
+      "icon": "🌇",
+      "blurb": "Hilltop sunset.",
+      "at": [
+        -7.77,
+        110.489
+      ]
+    },
+    "IJO": {
+      "name": "Ijo Temple",
+      "icon": "🛕",
+      "blurb": "Highest temple.",
+      "at": [
+        -7.784,
+        110.512
+      ]
+    },
+    "BAN": {
+      "name": "Banyunibo",
+      "icon": "🛕",
+      "blurb": "Small temple.",
+      "at": [
+        -7.77,
+        110.5
+      ]
+    },
+    "MER": {
+      "name": "Merapi lava tour jeep",
+      "icon": "🌋",
+      "blurb": "Lava jeep tour.",
+      "at": [
+        -7.57,
+        110.44
+      ]
+    },
+    "MRS": {
+      "name": "Merapi sunrise climb",
+      "icon": "🌋",
+      "blurb": "Volcano climb.",
+      "at": [
+        -7.5407,
+        110.4457
+      ]
+    },
+    "KAL": {
+      "name": "Kaliurang",
+      "icon": "🌲",
+      "blurb": "Hill resort.",
+      "at": [
+        -7.595,
+        110.425
+      ]
+    },
+    "JOM": {
+      "name": "Jomblang Cave light beam",
+      "icon": "🕳️",
+      "blurb": "Cave light beam.",
+      "at": [
+        -8.03,
+        110.64
+      ]
+    },
+    "PIN": {
+      "name": "Pindul Cave tubing",
+      "icon": "🛟",
+      "blurb": "Cave tubing.",
+      "at": [
+        -7.93,
+        110.65
+      ]
+    },
+    "TIM": {
+      "name": "Timang Beach gondola",
+      "icon": "🚡",
+      "blurb": "Sea gondola.",
+      "at": [
+        -8.15,
+        110.66
+      ]
+    },
+    "PAR": {
+      "name": "Parangtritis sand dunes",
+      "icon": "🏜️",
+      "blurb": "Dunes.",
+      "at": [
+        -8.025,
+        110.33
+      ]
+    },
+    "IND": {
+      "name": "Indrayanti beach",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        -8.15,
+        110.61
+      ]
+    },
+    "MAN": {
+      "name": "Mangunan pine forest",
+      "icon": "🌲",
+      "blurb": "Pine forest.",
+      "at": [
+        -7.93,
+        110.43
+      ]
+    },
+    "GRE": {
+      "name": "Gumuk Pasir sandboarding",
+      "icon": "🏂",
+      "blurb": "Sandboarding.",
+      "at": [
+        -8.02,
+        110.32
+      ]
+    },
+    "DIE": {
+      "name": "Dieng Plateau",
+      "icon": "🌫️",
+      "blurb": "Plateau temples.",
+      "at": [
+        -7.2,
+        109.91
+      ]
+    },
+    "SOL": {
+      "name": "Solo (Surakarta)",
+      "icon": "🏯",
+      "blurb": "Royal city.",
+      "at": [
+        -7.5755,
+        110.8243
+      ]
+    },
+    "CET": {
+      "name": "Candi Cetho",
+      "icon": "🛕",
+      "blurb": "Mountain temple.",
+      "at": [
+        -7.596,
+        111.157
+      ]
+    },
+    "SUK": {
+      "name": "Candi Sukuh",
+      "icon": "🛕",
+      "blurb": "Pyramid temple.",
+      "at": [
+        -7.627,
+        111.131
+      ]
+    },
+    "BRO": {
+      "name": "Mount Bromo",
+      "icon": "🌋",
+      "blurb": "Smoking crater.",
+      "at": [
+        -7.9425,
+        112.953
+      ]
+    },
+    "IJE": {
+      "name": "Ijen blue fire",
+      "icon": "🔥",
+      "blurb": "Blue fire.",
+      "at": [
+        -8.058,
+        114.242
+      ]
+    },
+    "YIA": {
+      "name": "Yogyakarta Airport",
+      "icon": "✈️",
+      "blurb": "Yogyakarta's airport.",
+      "at": [
+        -7.905,
+        110.057
+      ]
+    },
+    "$TRJ": {
+      "name": "Trans Jogja bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    },
+    "$TRN": {
+      "name": "Prambanan Express train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$SCO": {
+      "name": "Scooter",
+      "icon": "🛵",
+      "blurb": "Scooter."
+    },
+    "$JEE": {
+      "name": "Merapi jeep",
+      "icon": "🚙",
+      "blurb": "Jeep."
+    }
+  }
+}

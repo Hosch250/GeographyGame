@@ -7,24 +7,24 @@ export const meta = {
   title: 'Maldives',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   male: [
     ['MLE', 'Velana Airport', 0.5, 2],
     ['FIS', 'Malé fish market', 0.5, 1, 'am'],
-    ['OLD', 'Old Friday Mosque', 0.5, 1],
+    ['OLD', 'Old Friday Mosque', 0.5, 2],
     ['ISM', 'Islamic Centre', 0.5, 2],
-    ['SUL', 'Sultan Park', 0.5, 2],
+    ['SUL', 'Sultan Park', 0.5, 1],
     ['TSU', 'Tsunami Monument', 0.5, 1],
     ['ART', 'Artificial Beach', 0.5, 2],
     ['HUL', 'Hulhumalé', 0.5, 2],
     ['MAF', 'Maafushi', 1, 2],
     ['GUL', 'Gulhi', 1, 2],
-    ['THU', 'Thulusdhoo surf', 1, 2],
+    ['THU', 'Thulusdhoo surf', 1, 1],
     ['HIM', 'Himmafushi', 1, 2],
-    ['MAS', 'Mas huni breakfast', 0.5, 1],
+    ['MAS', 'Mas huni breakfast', 0.5, 2],
     ['SHO', 'Short eats at a teashop', 0.5, 1],
   ],
   northAndSouthMaleAtolls: [
@@ -123,4 +123,10 @@ export const links = [
   ['$DOM', 'ADD'], ['$DOM', 'HAA'], ['$DOM', 'DHA'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['MAF', 'MLE'], ['GUL', 'MAF'], ['MAF', 'THU'], ['HIM', 'MAF'], ['FEL', 'MAF'], ['GUL', 'MLE'], ['HUL', 'MAF'], ['MLE', 'SUL'],
+  ['MLE', 'THU'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

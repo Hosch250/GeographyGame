@@ -1,0 +1,526 @@
+{
+  "deck": "munich",
+  "title": "Munich",
+  "tiles": {
+    "MAR": {
+      "name": "Marienplatz",
+      "icon": "🏛️",
+      "blurb": "Munich's central square since the 12th century, under the Gothic New Town Hall.",
+      "at": [
+        48.1374,
+        11.5755
+      ]
+    },
+    "GLO": {
+      "name": "Glockenspiel at 11",
+      "icon": "🕰️",
+      "blurb": "Life-size figures joust and dance in the tower.",
+      "at": [
+        48.1375,
+        11.576
+      ]
+    },
+    "NRH": {
+      "name": "New Town Hall tower",
+      "icon": "🗼",
+      "blurb": "A lift up the town hall tower.",
+      "at": [
+        48.1376,
+        11.5758
+      ]
+    },
+    "FRA": {
+      "name": "Frauenkirche",
+      "icon": "⛪",
+      "blurb": "Twin onion-domed towers.",
+      "at": [
+        48.1386,
+        11.5735
+      ]
+    },
+    "PET": {
+      "name": "St Peter's tower (Alter Peter)",
+      "icon": "🗼",
+      "blurb": "Munich's oldest church tower.",
+      "at": [
+        48.1364,
+        11.5755
+      ]
+    },
+    "VIK": {
+      "name": "Viktualienmarkt",
+      "icon": "🧺",
+      "blurb": "A food market with a maypole.",
+      "at": [
+        48.1351,
+        11.5763
+      ]
+    },
+    "ASA": {
+      "name": "Asam Church",
+      "icon": "⛪",
+      "blurb": "A rococo jewel box.",
+      "at": [
+        48.135,
+        11.5695
+      ]
+    },
+    "MIC": {
+      "name": "St Michael's Church",
+      "icon": "⛪",
+      "blurb": "Royal crypt of Ludwig II.",
+      "at": [
+        48.139,
+        11.57
+      ]
+    },
+    "JUD": {
+      "name": "Jewish Museum and Ohel Jakob",
+      "icon": "🕍",
+      "blurb": "Jewish history.",
+      "at": [
+        48.1345,
+        11.572
+      ]
+    },
+    "RES": {
+      "name": "Residenz palace",
+      "icon": "🏰",
+      "blurb": "The Wittelsbach palace.",
+      "at": [
+        48.141,
+        11.579
+      ]
+    },
+    "TRE": {
+      "name": "Residenz Treasury",
+      "icon": "👑",
+      "blurb": "Crowns and jewels.",
+      "at": [
+        48.1408,
+        11.5785
+      ]
+    },
+    "CUV": {
+      "name": "Cuvilliés Theatre",
+      "icon": "🎭",
+      "blurb": "A rococo theater.",
+      "at": [
+        48.1405,
+        11.58
+      ]
+    },
+    "HOG": {
+      "name": "Hofgarten",
+      "icon": "🌳",
+      "blurb": "Palace gardens.",
+      "at": [
+        48.143,
+        11.579
+      ]
+    },
+    "ODE": {
+      "name": "Odeonsplatz and the Theatine Church",
+      "icon": "⛪",
+      "blurb": "A yellow baroque church.",
+      "at": [
+        48.142,
+        11.577
+      ]
+    },
+    "OPE": {
+      "name": "Bavarian State Opera",
+      "icon": "🎶",
+      "blurb": "Opera.",
+      "at": [
+        48.1395,
+        11.5795
+      ]
+    },
+    "HBH": {
+      "name": "Hofbräuhaus",
+      "icon": "🍺",
+      "blurb": "The world's most famous beer hall.",
+      "at": [
+        48.1376,
+        11.5797
+      ]
+    },
+    "AUG": {
+      "name": "Augustiner beer hall",
+      "icon": "🍺",
+      "blurb": "Munich's oldest brewery.",
+      "at": [
+        48.139,
+        11.5685
+      ]
+    },
+    "BEE": {
+      "name": "Chinese Tower beer garden",
+      "icon": "🍺",
+      "blurb": "A beer garden at a pagoda.",
+      "at": [
+        48.1527,
+        11.5921
+      ]
+    },
+    "OKT": {
+      "name": "Oktoberfest on the Theresienwiese",
+      "icon": "🎡",
+      "blurb": "The world's largest beer festival.",
+      "at": [
+        48.1316,
+        11.5495
+      ]
+    },
+    "BRE": {
+      "name": "Brewery tour",
+      "icon": "🍺",
+      "blurb": "Brewery tour.",
+      "at": [
+        48.145,
+        11.555
+      ]
+    },
+    "WEI": {
+      "name": "Weisswurst breakfast",
+      "icon": "🌭",
+      "blurb": "White sausage and pretzel.",
+      "at": [
+        48.136,
+        11.577
+      ]
+    },
+    "ENG": {
+      "name": "Englischer Garten",
+      "icon": "🌳",
+      "blurb": "A huge city park.",
+      "at": [
+        48.1642,
+        11.6056
+      ]
+    },
+    "EIS": {
+      "name": "Eisbach surfers",
+      "icon": "🏄",
+      "blurb": "River surfing.",
+      "at": [
+        48.1435,
+        11.5878
+      ]
+    },
+    "MON": {
+      "name": "Monopteros",
+      "icon": "🏛️",
+      "blurb": "A hilltop temple.",
+      "at": [
+        48.1497,
+        11.5916
+      ]
+    },
+    "ALT": {
+      "name": "Alte Pinakothek",
+      "icon": "🖼️",
+      "blurb": "Old masters.",
+      "at": [
+        48.1483,
+        11.57
+      ]
+    },
+    "NEU": {
+      "name": "Neue Pinakothek",
+      "icon": "🖼️",
+      "blurb": "19th-century art.",
+      "at": [
+        48.15,
+        11.5715
+      ]
+    },
+    "MOD": {
+      "name": "Pinakothek der Moderne",
+      "icon": "🖼️",
+      "blurb": "Modern art and design.",
+      "at": [
+        48.147,
+        11.5725
+      ]
+    },
+    "LEN": {
+      "name": "Lenbachhaus",
+      "icon": "🖼️",
+      "blurb": "Blue Rider paintings.",
+      "at": [
+        48.1468,
+        11.5635
+      ]
+    },
+    "KON": {
+      "name": "Königsplatz",
+      "icon": "🏛️",
+      "blurb": "A neoclassical square.",
+      "at": [
+        48.1458,
+        11.5655
+      ]
+    },
+    "NSD": {
+      "name": "Documentation Centre for the History of National Socialism",
+      "icon": "🕯️",
+      "blurb": "Nazi history.",
+      "at": [
+        48.1453,
+        11.5677
+      ]
+    },
+    "DEU": {
+      "name": "Deutsches Museum",
+      "icon": "🔬",
+      "blurb": "The world's largest science museum.",
+      "at": [
+        48.1299,
+        11.5834
+      ]
+    },
+    "BMW": {
+      "name": "BMW Welt and Museum",
+      "icon": "🚗",
+      "blurb": "BMW's showroom.",
+      "at": [
+        48.177,
+        11.556
+      ]
+    },
+    "OLY": {
+      "name": "Olympic Park and tower",
+      "icon": "🗼",
+      "blurb": "1972 Olympic park.",
+      "at": [
+        48.1731,
+        11.5466
+      ]
+    },
+    "ALL": {
+      "name": "Allianz Arena and a Bayern match",
+      "icon": "⚽",
+      "blurb": "Bayern's glowing stadium.",
+      "at": [
+        48.2188,
+        11.6247
+      ]
+    },
+    "NAT": {
+      "name": "Bavarian National Museum",
+      "icon": "🏺",
+      "blurb": "Bavarian art.",
+      "at": [
+        48.143,
+        11.591
+      ]
+    },
+    "SCH": {
+      "name": "Schwabing cafés",
+      "icon": "☕",
+      "blurb": "A bohemian quarter.",
+      "at": [
+        48.16,
+        11.58
+      ]
+    },
+    "GLE": {
+      "name": "Gärtnerplatz nightlife",
+      "icon": "🍸",
+      "blurb": "Bars.",
+      "at": [
+        48.131,
+        11.576
+      ]
+    },
+    "HAI": {
+      "name": "Haidhausen",
+      "icon": "🏘️",
+      "blurb": "A neighborhood.",
+      "at": [
+        48.131,
+        11.595
+      ]
+    },
+    "ISA": {
+      "name": "Isar river beaches",
+      "icon": "🏖️",
+      "blurb": "River beaches.",
+      "at": [
+        48.12,
+        11.565
+      ]
+    },
+    "TIE": {
+      "name": "Hellabrunn Zoo",
+      "icon": "🦁",
+      "blurb": "A zoo.",
+      "at": [
+        48.0983,
+        11.556
+      ]
+    },
+    "NYM": {
+      "name": "Nymphenburg Palace",
+      "icon": "🏰",
+      "blurb": "A summer palace.",
+      "at": [
+        48.1583,
+        11.5033
+      ]
+    },
+    "SHL": {
+      "name": "Schleissheim Palace",
+      "icon": "🏰",
+      "blurb": "A baroque palace.",
+      "at": [
+        48.249,
+        11.568
+      ]
+    },
+    "NSW": {
+      "name": "Neuschwanstein Castle",
+      "icon": "🏰",
+      "blurb": "Ludwig II's fairy-tale castle.",
+      "at": [
+        47.5576,
+        10.7498
+      ]
+    },
+    "LIN": {
+      "name": "Linderhof Palace",
+      "icon": "🏰",
+      "blurb": "Ludwig's small palace.",
+      "at": [
+        47.571,
+        10.96
+      ]
+    },
+    "DAC": {
+      "name": "Dachau Memorial",
+      "icon": "🕯️",
+      "blurb": "The first Nazi camp.",
+      "at": [
+        48.27,
+        11.468
+      ]
+    },
+    "ZUG": {
+      "name": "Zugspitze",
+      "icon": "🏔️",
+      "blurb": "Germany's highest peak.",
+      "at": [
+        47.421,
+        10.985
+      ]
+    },
+    "GAP": {
+      "name": "Garmisch-Partenkirchen",
+      "icon": "⛷️",
+      "blurb": "An Alpine resort.",
+      "at": [
+        47.492,
+        11.095
+      ]
+    },
+    "BER": {
+      "name": "Berchtesgaden and Eagle's Nest",
+      "icon": "🦅",
+      "blurb": "Hitler's mountain house.",
+      "at": [
+        47.606,
+        13.042
+      ]
+    },
+    "KSE": {
+      "name": "Königssee boat",
+      "icon": "🛶",
+      "blurb": "An emerald lake.",
+      "at": [
+        47.554,
+        12.975
+      ]
+    },
+    "SAL": {
+      "name": "Salzburg",
+      "icon": "🎼",
+      "blurb": "Mozart's city.",
+      "at": [
+        47.8095,
+        13.055
+      ]
+    },
+    "TEG": {
+      "name": "Tegernsee",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        47.72,
+        11.76
+      ]
+    },
+    "CHI": {
+      "name": "Chiemsee and Herrenchiemsee",
+      "icon": "🏰",
+      "blurb": "An island palace.",
+      "at": [
+        47.86,
+        12.4
+      ]
+    },
+    "AND": {
+      "name": "Andechs Monastery beer",
+      "icon": "🍺",
+      "blurb": "Monks' beer.",
+      "at": [
+        47.975,
+        11.183
+      ]
+    },
+    "ROT": {
+      "name": "Rothenburg ob der Tauber",
+      "icon": "🏘️",
+      "blurb": "A walled medieval town.",
+      "at": [
+        49.377,
+        10.179
+      ]
+    },
+    "MUC": {
+      "name": "Munich Airport",
+      "icon": "✈️",
+      "blurb": "Munich's airport.",
+      "at": [
+        48.3538,
+        11.7861
+      ]
+    },
+    "$UBN": {
+      "name": "U-Bahn",
+      "icon": "🚇",
+      "blurb": "Subway."
+    },
+    "$SBN": {
+      "name": "S-Bahn",
+      "icon": "🚆",
+      "blurb": "Commuter rail."
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    },
+    "$ICE": {
+      "name": "ICE from the Hauptbahnhof",
+      "icon": "🚄",
+      "blurb": "High-speed trains."
+    },
+    "$BRB": {
+      "name": "Regional train to the Alps",
+      "icon": "🚆",
+      "blurb": "Regional trains."
+    }
+  }
+}

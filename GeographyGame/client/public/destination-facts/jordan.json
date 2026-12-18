@@ -1,0 +1,575 @@
+{
+  "deck": "jordan",
+  "title": "Jordan",
+  "tiles": {
+    "AMM": {
+      "name": "Amman Airport",
+      "icon": "✈️",
+      "blurb": "Queen Alia International, south of Amman.",
+      "at": [
+        31.7226,
+        35.9932
+      ]
+    },
+    "CIT": {
+      "name": "Amman Citadel",
+      "icon": "🏛️",
+      "blurb": "Amman's hilltop citadel, inhabited for 7,000 years.",
+      "at": [
+        31.9545,
+        35.9349
+      ]
+    },
+    "TEM": {
+      "name": "Temple of Hercules",
+      "icon": "🏛️",
+      "blurb": "Roman columns and a giant marble hand.",
+      "at": [
+        31.954,
+        35.9345
+      ]
+    },
+    "ROM": {
+      "name": "Roman Theatre",
+      "icon": "🎭",
+      "blurb": "A 6,000-seat theater carved into a hillside.",
+      "at": [
+        31.9517,
+        35.9393
+      ]
+    },
+    "RAI": {
+      "name": "Rainbow Street",
+      "icon": "🌈",
+      "blurb": "A street of cafés and boutiques.",
+      "at": [
+        31.95,
+        35.925
+      ]
+    },
+    "DOW": {
+      "name": "Downtown souks",
+      "icon": "🧺",
+      "blurb": "Gold, spice and fabric souks.",
+      "at": [
+        31.952,
+        35.933
+      ]
+    },
+    "HAS": {
+      "name": "Hashem falafel",
+      "icon": "🧆",
+      "blurb": "Kings and backpackers eat falafel here.",
+      "at": [
+        31.953,
+        35.932
+      ]
+    },
+    "KNA": {
+      "name": "Kunafa at Habibah",
+      "icon": "🧀",
+      "blurb": "Hot cheese pastry soaked in syrup.",
+      "at": [
+        31.9525,
+        35.9325
+      ]
+    },
+    "KAM": {
+      "name": "King Abdullah Mosque",
+      "icon": "🕌",
+      "blurb": "A mosque with a blue mosaic dome.",
+      "at": [
+        31.962,
+        35.917
+      ]
+    },
+    "JMU": {
+      "name": "Jordan Museum",
+      "icon": "📜",
+      "blurb": "Dead Sea Scrolls and ancient statues.",
+      "at": [
+        31.95,
+        35.931
+      ]
+    },
+    "DAR": {
+      "name": "Darat al Funun",
+      "icon": "🎨",
+      "blurb": "Art in old villas.",
+      "at": [
+        31.957,
+        35.93
+      ]
+    },
+    "COO": {
+      "name": "Jordanian cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Make maqluba.",
+      "at": [
+        31.951,
+        35.926
+      ]
+    },
+    "MAN": {
+      "name": "Mansaf dinner",
+      "icon": "🍖",
+      "blurb": "Lamb in yogurt over rice.",
+      "at": [
+        31.953,
+        35.93
+      ]
+    },
+    "JER": {
+      "name": "Jerash",
+      "icon": "🏛️",
+      "blurb": "One of the best-preserved Roman cities.",
+      "at": [
+        32.2747,
+        35.8961
+      ]
+    },
+    "JFS": {
+      "name": "Jerash Festival",
+      "icon": "🎶",
+      "blurb": "Concerts among ruins.",
+      "at": [
+        32.275,
+        35.895
+      ]
+    },
+    "AJL": {
+      "name": "Ajloun Castle",
+      "icon": "🏰",
+      "blurb": "A Saladin-era castle.",
+      "at": [
+        32.3255,
+        35.727
+      ]
+    },
+    "AJF": {
+      "name": "Ajloun Forest",
+      "icon": "🌲",
+      "blurb": "Oak forest trails.",
+      "at": [
+        32.37,
+        35.75
+      ]
+    },
+    "UMQ": {
+      "name": "Umm Qais",
+      "icon": "🏛️",
+      "blurb": "Ruins with views of Galilee.",
+      "at": [
+        32.656,
+        35.679
+      ]
+    },
+    "PEL": {
+      "name": "Pella",
+      "icon": "🏛️",
+      "blurb": "Layered ancient ruins.",
+      "at": [
+        32.45,
+        35.62
+      ]
+    },
+    "DES": {
+      "name": "Desert castles",
+      "icon": "🏰",
+      "blurb": "Umayyad desert castles.",
+      "at": [
+        31.8,
+        36.5
+      ]
+    },
+    "QAM": {
+      "name": "Qusayr Amra frescoes",
+      "icon": "🎨",
+      "blurb": "Bathhouse frescoes.",
+      "at": [
+        31.802,
+        36.586
+      ]
+    },
+    "AZR": {
+      "name": "Azraq wetlands",
+      "icon": "🦆",
+      "blurb": "An oasis wetland.",
+      "at": [
+        31.835,
+        36.82
+      ]
+    },
+    "DSF": {
+      "name": "Floating in the Dead Sea",
+      "icon": "🏊",
+      "blurb": "Float in the saltiest sea.",
+      "at": [
+        31.72,
+        35.59
+      ]
+    },
+    "DSM": {
+      "name": "Dead Sea mud",
+      "icon": "🧖",
+      "blurb": "Black mud.",
+      "at": [
+        31.715,
+        35.588
+      ]
+    },
+    "BAP": {
+      "name": "Baptism Site",
+      "icon": "✝️",
+      "blurb": "Where Jesus was baptized.",
+      "at": [
+        31.837,
+        35.55
+      ]
+    },
+    "NEB": {
+      "name": "Mount Nebo",
+      "icon": "⛰️",
+      "blurb": "Where Moses saw the Promised Land.",
+      "at": [
+        31.768,
+        35.725
+      ]
+    },
+    "MAD": {
+      "name": "Madaba mosaic map",
+      "icon": "🗺️",
+      "blurb": "A 6th-century mosaic map.",
+      "at": [
+        31.718,
+        35.794
+      ]
+    },
+    "MUJ": {
+      "name": "Wadi Mujib Siq Trail",
+      "icon": "🌊",
+      "blurb": "Wade up a canyon.",
+      "at": [
+        31.466,
+        35.573
+      ]
+    },
+    "MAI": {
+      "name": "Ma'in hot springs",
+      "icon": "♨️",
+      "blurb": "Hot waterfalls.",
+      "at": [
+        31.607,
+        35.6
+      ]
+    },
+    "MUK": {
+      "name": "Mukawir, Herod's fortress",
+      "icon": "🏰",
+      "blurb": "Where John the Baptist died.",
+      "at": [
+        31.568,
+        35.623
+      ]
+    },
+    "KER": {
+      "name": "Kerak Castle",
+      "icon": "🏰",
+      "blurb": "A Crusader castle.",
+      "at": [
+        31.181,
+        35.701
+      ]
+    },
+    "DAN": {
+      "name": "Dana Biosphere Reserve",
+      "icon": "⛰️",
+      "blurb": "A nature reserve.",
+      "at": [
+        30.675,
+        35.615
+      ]
+    },
+    "FEY": {
+      "name": "Feynan Ecolodge",
+      "icon": "🕯️",
+      "blurb": "A candlelit lodge.",
+      "at": [
+        30.63,
+        35.49
+      ]
+    },
+    "SHO": {
+      "name": "Shobak Castle",
+      "icon": "🏰",
+      "blurb": "A Crusader castle.",
+      "at": [
+        30.531,
+        35.56
+      ]
+    },
+    "DHA": {
+      "name": "Wadi Dana hike",
+      "icon": "🥾",
+      "blurb": "Hike down the valley.",
+      "at": [
+        30.65,
+        35.55
+      ]
+    },
+    "GHU": {
+      "name": "Wadi Ghuweir",
+      "icon": "🥾",
+      "blurb": "A water canyon hike.",
+      "at": [
+        30.6,
+        35.5
+      ]
+    },
+    "SIQ": {
+      "name": "The Siq",
+      "icon": "🏜️",
+      "blurb": "A narrow rose-red gorge.",
+      "at": [
+        30.323,
+        35.456
+      ]
+    },
+    "TRE": {
+      "name": "The Treasury",
+      "icon": "🏛️",
+      "blurb": "Petra's famous facade.",
+      "at": [
+        30.3222,
+        35.4518
+      ]
+    },
+    "MON": {
+      "name": "The Monastery",
+      "icon": "🏛️",
+      "blurb": "800 steps to a huge facade.",
+      "at": [
+        30.3365,
+        35.432
+      ]
+    },
+    "HPS": {
+      "name": "High Place of Sacrifice",
+      "icon": "⛰️",
+      "blurb": "A mountaintop altar.",
+      "at": [
+        30.319,
+        35.45
+      ]
+    },
+    "ROY": {
+      "name": "Royal Tombs",
+      "icon": "⚰️",
+      "blurb": "Colorful tombs.",
+      "at": [
+        30.325,
+        35.448
+      ]
+    },
+    "STR": {
+      "name": "Street of Facades",
+      "icon": "🏛️",
+      "blurb": "A row of tombs.",
+      "at": [
+        30.323,
+        35.45
+      ]
+    },
+    "BAC": {
+      "name": "Petra back trail",
+      "icon": "🥾",
+      "blurb": "A back route in.",
+      "at": [
+        30.34,
+        35.43
+      ]
+    },
+    "NIG": {
+      "name": "Petra by Night",
+      "icon": "🕯️",
+      "blurb": "Candles in the Siq.",
+      "at": [
+        30.3225,
+        35.452
+      ]
+    },
+    "LIT": {
+      "name": "Little Petra",
+      "icon": "🏛️",
+      "blurb": "A smaller Petra.",
+      "at": [
+        30.374,
+        35.451
+      ]
+    },
+    "WMU": {
+      "name": "Wadi Musa",
+      "icon": "🏘️",
+      "blurb": "The town by Petra.",
+      "at": [
+        30.322,
+        35.479
+      ]
+    },
+    "TUR": {
+      "name": "Turkish bath in Wadi Musa",
+      "icon": "🧖",
+      "blurb": "A hammam.",
+      "at": [
+        30.321,
+        35.477
+      ]
+    },
+    "JEE": {
+      "name": "Wadi Rum jeep tour",
+      "icon": "🚙",
+      "blurb": "A jeep through red sands.",
+      "at": [
+        29.576,
+        35.42
+      ]
+    },
+    "CAM": {
+      "name": "Camel trek",
+      "icon": "🐪",
+      "blurb": "Camel trek.",
+      "at": [
+        29.58,
+        35.41
+      ]
+    },
+    "CMP": {
+      "name": "Bedouin camp night",
+      "icon": "⛺",
+      "blurb": "Camp in the desert.",
+      "at": [
+        29.55,
+        35.4
+      ]
+    },
+    "STA": {
+      "name": "Stargazing",
+      "icon": "🌌",
+      "blurb": "Dark skies.",
+      "at": [
+        29.545,
+        35.41
+      ]
+    },
+    "BAL": {
+      "name": "Hot-air balloon over Wadi Rum",
+      "icon": "🎈",
+      "blurb": "Balloon over the desert.",
+      "at": [
+        29.56,
+        35.43
+      ]
+    },
+    "KHA": {
+      "name": "Khazali Canyon",
+      "icon": "🏜️",
+      "blurb": "Inscriptions in a canyon.",
+      "at": [
+        29.55,
+        35.44
+      ]
+    },
+    "LAW": {
+      "name": "Lawrence's Spring",
+      "icon": "💧",
+      "blurb": "A spring.",
+      "at": [
+        29.565,
+        35.415
+      ]
+    },
+    "BUR": {
+      "name": "Burdah Rock Bridge",
+      "icon": "🌉",
+      "blurb": "A rock bridge.",
+      "at": [
+        29.48,
+        35.46
+      ]
+    },
+    "ZAR": {
+      "name": "Zarb barbecue",
+      "icon": "🍖",
+      "blurb": "Meat cooked underground.",
+      "at": [
+        29.555,
+        35.405
+      ]
+    },
+    "AQJ": {
+      "name": "Aqaba Airport",
+      "icon": "✈️",
+      "blurb": "Aqaba's airport.",
+      "at": [
+        29.6116,
+        35.0181
+      ]
+    },
+    "SNO": {
+      "name": "Red Sea snorkel",
+      "icon": "🤿",
+      "blurb": "Coral reefs.",
+      "at": [
+        29.43,
+        34.98
+      ]
+    },
+    "DIV": {
+      "name": "Wreck diving",
+      "icon": "🚢",
+      "blurb": "A sunken ship.",
+      "at": [
+        29.45,
+        34.975
+      ]
+    },
+    "AQF": {
+      "name": "Aqaba Fort",
+      "icon": "🏰",
+      "blurb": "A Mamluk fort.",
+      "at": [
+        29.52,
+        35
+      ]
+    },
+    "GLA": {
+      "name": "Glass-bottom boat",
+      "icon": "🛥️",
+      "blurb": "Glass-bottom boat.",
+      "at": [
+        29.515,
+        34.995
+      ]
+    },
+    "$JET": {
+      "name": "JETT bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "The King's Highway."
+    },
+    "$HOR": {
+      "name": "Horse ride into Petra",
+      "icon": "🐎",
+      "blurb": "Horses to the Siq."
+    },
+    "$TRN": {
+      "name": "Hejaz Railway",
+      "icon": "🚂",
+      "blurb": "Ottoman railway."
+    }
+  }
+}

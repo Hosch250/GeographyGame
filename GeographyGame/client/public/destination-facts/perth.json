@@ -1,0 +1,467 @@
+{
+  "deck": "perth",
+  "title": "Perth",
+  "tiles": {
+    "KPK": {
+      "name": "Kings Park and Botanic Garden",
+      "icon": "🌳",
+      "blurb": "One of the world's largest inner-city parks, above the Swan River.",
+      "at": [
+        -31.9605,
+        115.832
+      ]
+    },
+    "KPS": {
+      "name": "Kings Park at sunset",
+      "icon": "🌅",
+      "blurb": "The skyline glowing at dusk.",
+      "at": [
+        -31.961,
+        115.841
+      ]
+    },
+    "ELI": {
+      "name": "Elizabeth Quay",
+      "icon": "🌉",
+      "blurb": "A waterfront promenade and bridge.",
+      "at": [
+        -31.958,
+        115.857
+      ]
+    },
+    "BEL": {
+      "name": "Bell Tower",
+      "icon": "🔔",
+      "blurb": "Bells from St Martin-in-the-Fields.",
+      "at": [
+        -31.959,
+        115.858
+      ]
+    },
+    "MUS": {
+      "name": "WA Museum Boola Bardip",
+      "icon": "🐋",
+      "blurb": "WA history.",
+      "at": [
+        -31.949,
+        115.86
+      ]
+    },
+    "AGW": {
+      "name": "Art Gallery of WA",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        -31.9495,
+        115.8615
+      ]
+    },
+    "NOR": {
+      "name": "Northbridge nightlife",
+      "icon": "🍸",
+      "blurb": "Bars.",
+      "at": [
+        -31.947,
+        115.859
+      ]
+    },
+    "LON": {
+      "name": "London Court",
+      "icon": "🏘️",
+      "blurb": "A mock-Tudor arcade.",
+      "at": [
+        -31.955,
+        115.859
+      ]
+    },
+    "PEM": {
+      "name": "Perth Mint",
+      "icon": "🥇",
+      "blurb": "A gold refinery.",
+      "at": [
+        -31.958,
+        115.868
+      ]
+    },
+    "SWA": {
+      "name": "Swan River cruise",
+      "icon": "🛥️",
+      "blurb": "River cruise.",
+      "at": [
+        -31.96,
+        115.86
+      ]
+    },
+    "ZOO": {
+      "name": "Perth Zoo",
+      "icon": "🦘",
+      "blurb": "A zoo.",
+      "at": [
+        -31.974,
+        115.854
+      ]
+    },
+    "OPT": {
+      "name": "Optus Stadium AFL",
+      "icon": "🏉",
+      "blurb": "Footy stadium.",
+      "at": [
+        -31.9512,
+        115.889
+      ]
+    },
+    "MTL": {
+      "name": "Mount Lawley bars",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        -31.933,
+        115.87
+      ]
+    },
+    "COT": {
+      "name": "Cottesloe Beach",
+      "icon": "🏖️",
+      "blurb": "Perth's iconic beach.",
+      "at": [
+        -31.994,
+        115.751
+      ]
+    },
+    "CSS": {
+      "name": "Cottesloe sunset",
+      "icon": "🌅",
+      "blurb": "Indian Ocean sunset.",
+      "at": [
+        -31.9945,
+        115.7505
+      ]
+    },
+    "SCA": {
+      "name": "Scarborough Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -31.894,
+        115.755
+      ]
+    },
+    "CIT": {
+      "name": "City Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -31.938,
+        115.757
+      ]
+    },
+    "HIL": {
+      "name": "Hillarys Boat Harbour and AQWA",
+      "icon": "🐠",
+      "blurb": "An aquarium.",
+      "at": [
+        -31.826,
+        115.738
+      ]
+    },
+    "TRI": {
+      "name": "Trigg surf",
+      "icon": "🏄",
+      "blurb": "Surf.",
+      "at": [
+        -31.877,
+        115.752
+      ]
+    },
+    "FRE": {
+      "name": "Fremantle Markets",
+      "icon": "🧺",
+      "blurb": "Markets.",
+      "at": [
+        -32.056,
+        115.749
+      ]
+    },
+    "PRI": {
+      "name": "Fremantle Prison",
+      "icon": "⛓️",
+      "blurb": "A convict prison.",
+      "at": [
+        -32.055,
+        115.753
+      ]
+    },
+    "ROU": {
+      "name": "Round House",
+      "icon": "🏛️",
+      "blurb": "WA's oldest building.",
+      "at": [
+        -32.056,
+        115.741
+      ]
+    },
+    "SHI": {
+      "name": "Shipwreck Galleries",
+      "icon": "🚢",
+      "blurb": "The Batavia wreck.",
+      "at": [
+        -32.056,
+        115.743
+      ]
+    },
+    "CAP": {
+      "name": "Cappuccino Strip",
+      "icon": "☕",
+      "blurb": "Café strip.",
+      "at": [
+        -32.054,
+        115.748
+      ]
+    },
+    "LBC": {
+      "name": "Little Creatures brewery",
+      "icon": "🍺",
+      "blurb": "Brewery.",
+      "at": [
+        -32.058,
+        115.747
+      ]
+    },
+    "FIS": {
+      "name": "Fish and chips at Fishing Boat Harbour",
+      "icon": "🐟",
+      "blurb": "Fish and chips.",
+      "at": [
+        -32.0585,
+        115.746
+      ]
+    },
+    "ROT": {
+      "name": "Rottnest Island",
+      "icon": "🏝️",
+      "blurb": "A car-free island.",
+      "at": [
+        -32,
+        115.5
+      ]
+    },
+    "QUO": {
+      "name": "Quokka selfie",
+      "icon": "😊",
+      "blurb": "Smiling quokkas.",
+      "at": [
+        -31.995,
+        115.54
+      ]
+    },
+    "ROS": {
+      "name": "Rottnest snorkel",
+      "icon": "🤿",
+      "blurb": "Snorkeling.",
+      "at": [
+        -32.015,
+        115.48
+      ]
+    },
+    "ROB": {
+      "name": "Rottnest by bike",
+      "icon": "🚲",
+      "blurb": "Cycling.",
+      "at": [
+        -32.005,
+        115.52
+      ]
+    },
+    "SWV": {
+      "name": "Swan Valley wineries",
+      "icon": "🍷",
+      "blurb": "Wineries.",
+      "at": [
+        -31.8,
+        116
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate factory",
+      "icon": "🍫",
+      "blurb": "Chocolate.",
+      "at": [
+        -31.81,
+        116.01
+      ]
+    },
+    "CAV": {
+      "name": "Caversham Wildlife Park",
+      "icon": "🐨",
+      "blurb": "Wildlife park.",
+      "at": [
+        -31.83,
+        116.02
+      ]
+    },
+    "KAL": {
+      "name": "Kalamunda",
+      "icon": "🌲",
+      "blurb": "Hills.",
+      "at": [
+        -31.98,
+        116.05
+      ]
+    },
+    "JOH": {
+      "name": "John Forrest National Park",
+      "icon": "🌳",
+      "blurb": "A national park.",
+      "at": [
+        -31.88,
+        116.08
+      ]
+    },
+    "PIN": {
+      "name": "The Pinnacles",
+      "icon": "🪨",
+      "blurb": "Limestone pillars.",
+      "at": [
+        -30.605,
+        115.158
+      ]
+    },
+    "LAN": {
+      "name": "Lancelin sandboarding",
+      "icon": "🏂",
+      "blurb": "Dunes.",
+      "at": [
+        -31.017,
+        115.33
+      ]
+    },
+    "YAN": {
+      "name": "Yanchep koalas",
+      "icon": "🐨",
+      "blurb": "Koalas.",
+      "at": [
+        -31.55,
+        115.68
+      ]
+    },
+    "WAV": {
+      "name": "Wave Rock",
+      "icon": "🌊",
+      "blurb": "A wave-shaped rock.",
+      "at": [
+        -32.444,
+        118.897
+      ]
+    },
+    "ROC": {
+      "name": "Rockingham dolphins",
+      "icon": "🐬",
+      "blurb": "Swim with dolphins.",
+      "at": [
+        -32.28,
+        115.73
+      ]
+    },
+    "PEN": {
+      "name": "Penguin Island",
+      "icon": "🐧",
+      "blurb": "Little penguins.",
+      "at": [
+        -32.306,
+        115.691
+      ]
+    },
+    "MAN": {
+      "name": "Mandurah",
+      "icon": "🐬",
+      "blurb": "Canals.",
+      "at": [
+        -32.53,
+        115.72
+      ]
+    },
+    "BUS": {
+      "name": "Busselton Jetty",
+      "icon": "🌉",
+      "blurb": "A 1.8 km jetty.",
+      "at": [
+        -33.643,
+        115.346
+      ]
+    },
+    "MRV": {
+      "name": "Margaret River",
+      "icon": "🍷",
+      "blurb": "Wine and surf.",
+      "at": [
+        -33.955,
+        115.075
+      ]
+    },
+    "MRC": {
+      "name": "Margaret River caves",
+      "icon": "🕳️",
+      "blurb": "Caves.",
+      "at": [
+        -34.21,
+        115.09
+      ]
+    },
+    "NAM": {
+      "name": "Nambung",
+      "icon": "🏜️",
+      "blurb": "A desert park.",
+      "at": [
+        -30.58,
+        115.12
+      ]
+    },
+    "HUT": {
+      "name": "Hutt Lagoon pink lake",
+      "icon": "💗",
+      "blurb": "A pink lake.",
+      "at": [
+        -28.17,
+        114.23
+      ]
+    },
+    "NIN": {
+      "name": "Ningaloo",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        -22.56,
+        113.8
+      ]
+    },
+    "PER": {
+      "name": "Perth Airport",
+      "icon": "✈️",
+      "blurb": "Perth's airport.",
+      "at": [
+        -31.9403,
+        115.9669
+      ]
+    },
+    "$TRA": {
+      "name": "Transperth train",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$FER": {
+      "name": "Rottnest ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$CAT": {
+      "name": "Free CAT bus",
+      "icon": "🚌",
+      "blurb": "Free buses."
+    },
+    "$FLT": {
+      "name": "Flight to Exmouth",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

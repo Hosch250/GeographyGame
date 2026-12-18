@@ -6,8 +6,8 @@ export const meta = {
   className: 'GuatemalaDeck',
   title: 'Guatemala',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -23,7 +23,7 @@ export const areas = {
     ['KAM', 'Kaminaljuyú', 0.5, 2],
   ],
   antigua: [
-    ['ANT', 'Antigua\'s Parque Central', 0.5, 2],
+    ['ANT', 'Antigua\'s Parque Central', 0.5, 3],
     ['ARC', 'Santa Catalina Arch', 0.5, 2],
     ['MER', 'La Merced', 0.5, 2],
     ['ACR', 'Antigua Cathedral ruins', 0.5, 2],

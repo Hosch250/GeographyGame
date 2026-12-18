@@ -1,0 +1,571 @@
+{
+  "deck": "portugal",
+  "title": "Portugal",
+  "tiles": {
+    "LIS": {
+      "name": "Lisbon Airport",
+      "icon": "✈️",
+      "blurb": "Humberto Delgado Airport, right by Lisbon.",
+      "at": [
+        38.7742,
+        -9.1342
+      ]
+    },
+    "ALF": {
+      "name": "Alfama and São Jorge Castle",
+      "icon": "🏰",
+      "blurb": "Lisbon's oldest quarter, climbing to a Moorish castle.",
+      "at": [
+        38.712,
+        -9.131
+      ]
+    },
+    "TRM": {
+      "name": "Tram 28",
+      "icon": "🚋",
+      "blurb": "A yellow 1930s tram rattling up the hills.",
+      "at": [
+        38.711,
+        -9.135
+      ]
+    },
+    "JER": {
+      "name": "Jerónimos Monastery",
+      "icon": "⛪",
+      "blurb": "A Manueline monastery.",
+      "at": [
+        38.6979,
+        -9.2068
+      ]
+    },
+    "BEL": {
+      "name": "Belém Tower",
+      "icon": "🗼",
+      "blurb": "A river fortress.",
+      "at": [
+        38.6916,
+        -9.216
+      ]
+    },
+    "PAS": {
+      "name": "Pastéis de Belém",
+      "icon": "🥧",
+      "blurb": "Custard tarts.",
+      "at": [
+        38.6975,
+        -9.2032
+      ]
+    },
+    "FAD": {
+      "name": "Fado dinner",
+      "icon": "🎶",
+      "blurb": "Mournful songs.",
+      "at": [
+        38.711,
+        -9.13
+      ]
+    },
+    "BAI": {
+      "name": "Bairro Alto nights",
+      "icon": "🍺",
+      "blurb": "Street bars.",
+      "at": [
+        38.713,
+        -9.145
+      ]
+    },
+    "LXF": {
+      "name": "LX Factory",
+      "icon": "🏭",
+      "blurb": "A factory of shops.",
+      "at": [
+        38.7035,
+        -9.1785
+      ]
+    },
+    "OCE": {
+      "name": "Oceanarium",
+      "icon": "🐟",
+      "blurb": "An aquarium.",
+      "at": [
+        38.7635,
+        -9.0937
+      ]
+    },
+    "TIL": {
+      "name": "Tile Museum",
+      "icon": "🔷",
+      "blurb": "Azulejos.",
+      "at": [
+        38.725,
+        -9.114
+      ]
+    },
+    "SIN": {
+      "name": "Sintra's Pena Palace",
+      "icon": "🏰",
+      "blurb": "A colorful palace.",
+      "at": [
+        38.7876,
+        -9.3906
+      ]
+    },
+    "QDR": {
+      "name": "Quinta da Regaleira",
+      "icon": "🌀",
+      "blurb": "An initiation well.",
+      "at": [
+        38.7963,
+        -9.3961
+      ]
+    },
+    "CAS": {
+      "name": "Cascais",
+      "icon": "🏖️",
+      "blurb": "A seaside town.",
+      "at": [
+        38.697,
+        -9.421
+      ]
+    },
+    "ROC": {
+      "name": "Cabo da Roca",
+      "icon": "🌊",
+      "blurb": "Europe's westernmost point.",
+      "at": [
+        38.7804,
+        -9.4989
+      ]
+    },
+    "ARR": {
+      "name": "Arrábida",
+      "icon": "🏖️",
+      "blurb": "Turquoise coves.",
+      "at": [
+        38.48,
+        -8.98
+      ]
+    },
+    "ERI": {
+      "name": "Ericeira",
+      "icon": "🏄",
+      "blurb": "A surf town.",
+      "at": [
+        38.963,
+        -9.417
+      ]
+    },
+    "OBI": {
+      "name": "Óbidos",
+      "icon": "🏰",
+      "blurb": "A walled town.",
+      "at": [
+        39.36,
+        -9.157
+      ]
+    },
+    "NAZ": {
+      "name": "Nazaré's giant waves",
+      "icon": "🌊",
+      "blurb": "Record-breaking waves.",
+      "at": [
+        39.601,
+        -9.071
+      ]
+    },
+    "ALC": {
+      "name": "Alcobaça Monastery",
+      "icon": "⛪",
+      "blurb": "Royal tombs.",
+      "at": [
+        39.548,
+        -8.98
+      ]
+    },
+    "BAT": {
+      "name": "Batalha Monastery",
+      "icon": "⛪",
+      "blurb": "A Gothic monastery.",
+      "at": [
+        39.659,
+        -8.825
+      ]
+    },
+    "FAT": {
+      "name": "Fátima",
+      "icon": "⛪",
+      "blurb": "A pilgrimage shrine.",
+      "at": [
+        39.632,
+        -8.673
+      ]
+    },
+    "TOM": {
+      "name": "Tomar's Convent of Christ",
+      "icon": "🏰",
+      "blurb": "A Templar castle.",
+      "at": [
+        39.604,
+        -8.419
+      ]
+    },
+    "COI": {
+      "name": "Coimbra University",
+      "icon": "🎓",
+      "blurb": "A historic university.",
+      "at": [
+        40.207,
+        -8.426
+      ]
+    },
+    "AVE": {
+      "name": "Aveiro canals",
+      "icon": "🛶",
+      "blurb": "Painted canal boats.",
+      "at": [
+        40.6405,
+        -8.6538
+      ]
+    },
+    "COS": {
+      "name": "Costa Nova striped houses",
+      "icon": "🏘️",
+      "blurb": "Striped houses.",
+      "at": [
+        40.613,
+        -8.75
+      ]
+    },
+    "SER": {
+      "name": "Serra da Estrela",
+      "icon": "🏔️",
+      "blurb": "Portugal's highest mountains.",
+      "at": [
+        40.322,
+        -7.612
+      ]
+    },
+    "SCH": {
+      "name": "Schist villages",
+      "icon": "🏘️",
+      "blurb": "Slate villages.",
+      "at": [
+        40.1,
+        -7.9
+      ]
+    },
+    "BUC": {
+      "name": "Buçaco Forest",
+      "icon": "🌲",
+      "blurb": "An enchanted forest.",
+      "at": [
+        40.377,
+        -8.365
+      ]
+    },
+    "OPO": {
+      "name": "Porto Airport",
+      "icon": "✈️",
+      "blurb": "Porto's airport.",
+      "at": [
+        41.2481,
+        -8.6814
+      ]
+    },
+    "RIB": {
+      "name": "Porto's Ribeira",
+      "icon": "🏘️",
+      "blurb": "A riverside quarter.",
+      "at": [
+        41.1405,
+        -8.613
+      ]
+    },
+    "LIB": {
+      "name": "Livraria Lello",
+      "icon": "📚",
+      "blurb": "A neo-Gothic bookshop.",
+      "at": [
+        41.1469,
+        -8.6148
+      ]
+    },
+    "CLE": {
+      "name": "Clérigos Tower",
+      "icon": "🗼",
+      "blurb": "A baroque tower.",
+      "at": [
+        41.1458,
+        -8.6141
+      ]
+    },
+    "PWC": {
+      "name": "Port wine cellars",
+      "icon": "🍷",
+      "blurb": "Port lodges.",
+      "at": [
+        41.137,
+        -8.613
+      ]
+    },
+    "DLB": {
+      "name": "Dom Luís I Bridge",
+      "icon": "🌉",
+      "blurb": "An iron bridge.",
+      "at": [
+        41.14,
+        -8.6094
+      ]
+    },
+    "FRA": {
+      "name": "Francesinha",
+      "icon": "🥪",
+      "blurb": "A meat sandwich in sauce.",
+      "at": [
+        41.149,
+        -8.611
+      ]
+    },
+    "DOU": {
+      "name": "Douro Valley",
+      "icon": "🍇",
+      "blurb": "Terraced vineyards.",
+      "at": [
+        41.16,
+        -7.79
+      ]
+    },
+    "PIN": {
+      "name": "Pinhão quintas",
+      "icon": "🍷",
+      "blurb": "Wine estates.",
+      "at": [
+        41.19,
+        -7.545
+      ]
+    },
+    "GUI": {
+      "name": "Guimarães",
+      "icon": "🏰",
+      "blurb": "Portugal's birthplace.",
+      "at": [
+        41.4425,
+        -8.2918
+      ]
+    },
+    "BRA": {
+      "name": "Braga's Bom Jesus",
+      "icon": "⛪",
+      "blurb": "A baroque stairway.",
+      "at": [
+        41.5545,
+        -8.377
+      ]
+    },
+    "GER": {
+      "name": "Peneda-Gerês",
+      "icon": "🌲",
+      "blurb": "The only national park.",
+      "at": [
+        41.75,
+        -8.15
+      ]
+    },
+    "VIA": {
+      "name": "Viana do Castelo",
+      "icon": "⛪",
+      "blurb": "A hilltop basilica.",
+      "at": [
+        41.693,
+        -8.834
+      ]
+    },
+    "EVO": {
+      "name": "Évora",
+      "icon": "🏛️",
+      "blurb": "A Roman temple.",
+      "at": [
+        38.5714,
+        -7.9135
+      ]
+    },
+    "MON": {
+      "name": "Monsaraz",
+      "icon": "🏘️",
+      "blurb": "A hilltop village.",
+      "at": [
+        38.442,
+        -7.38
+      ]
+    },
+    "MAR": {
+      "name": "Marvão",
+      "icon": "🏰",
+      "blurb": "A clifftop town.",
+      "at": [
+        39.394,
+        -7.377
+      ]
+    },
+    "ELV": {
+      "name": "Elvas",
+      "icon": "⭐",
+      "blurb": "Star forts.",
+      "at": [
+        38.881,
+        -7.163
+      ]
+    },
+    "COM": {
+      "name": "Comporta",
+      "icon": "🏖️",
+      "blurb": "Rice fields and beaches.",
+      "at": [
+        38.38,
+        -8.78
+      ]
+    },
+    "FAO": {
+      "name": "Faro Airport",
+      "icon": "✈️",
+      "blurb": "Faro's airport.",
+      "at": [
+        37.0144,
+        -7.9659
+      ]
+    },
+    "BEN": {
+      "name": "Benagil Cave",
+      "icon": "🕳️",
+      "blurb": "A sea cave with a skylight.",
+      "at": [
+        37.087,
+        -8.426
+      ]
+    },
+    "LAG": {
+      "name": "Lagos and Ponta da Piedade",
+      "icon": "🪨",
+      "blurb": "Golden cliffs.",
+      "at": [
+        37.08,
+        -8.67
+      ]
+    },
+    "SAG": {
+      "name": "Sagres",
+      "icon": "🌊",
+      "blurb": "The end of the world.",
+      "at": [
+        37.01,
+        -8.94
+      ]
+    },
+    "SEV": {
+      "name": "Seven Hanging Valleys Trail",
+      "icon": "🥾",
+      "blurb": "A cliff trail.",
+      "at": [
+        37.09,
+        -8.4
+      ]
+    },
+    "TAV": {
+      "name": "Tavira",
+      "icon": "🌉",
+      "blurb": "A Roman bridge town.",
+      "at": [
+        37.127,
+        -7.65
+      ]
+    },
+    "RIA": {
+      "name": "Ria Formosa",
+      "icon": "🦩",
+      "blurb": "Lagoon islands.",
+      "at": [
+        37,
+        -7.85
+      ]
+    },
+    "SIL": {
+      "name": "Silves",
+      "icon": "🏰",
+      "blurb": "A Moorish castle.",
+      "at": [
+        37.19,
+        -8.44
+      ]
+    },
+    "FNC": {
+      "name": "Madeira's Funchal",
+      "icon": "🌺",
+      "blurb": "Madeira's capital.",
+      "at": [
+        32.65,
+        -16.908
+      ]
+    },
+    "LEV": {
+      "name": "Madeira levada walk",
+      "icon": "🥾",
+      "blurb": "Irrigation channel walks.",
+      "at": [
+        32.75,
+        -16.95
+      ]
+    },
+    "PIC": {
+      "name": "Pico do Arieiro",
+      "icon": "🏔️",
+      "blurb": "Above the clouds.",
+      "at": [
+        32.736,
+        -16.928
+      ]
+    },
+    "AZO": {
+      "name": "Azores's Sete Cidades",
+      "icon": "🏞️",
+      "blurb": "Twin crater lakes.",
+      "at": [
+        37.86,
+        -25.78
+      ]
+    },
+    "WHA": {
+      "name": "Azores whale watching",
+      "icon": "🐋",
+      "blurb": "Whales.",
+      "at": [
+        37.74,
+        -25.67
+      ]
+    },
+    "$ALF": {
+      "name": "Alfa Pendular train",
+      "icon": "🚄",
+      "blurb": "Fast trains."
+    },
+    "$CPT": {
+      "name": "CP regional train",
+      "icon": "🚆",
+      "blurb": "Regional trains."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Rental car."
+    },
+    "$DRB": {
+      "name": "Douro river boat",
+      "icon": "🛥️",
+      "blurb": "River boat."
+    },
+    "$FLT": {
+      "name": "Flight to the islands",
+      "icon": "✈️",
+      "blurb": "Flights."
+    }
+  }
+}

@@ -6,8 +6,8 @@ export const meta = {
   className: 'UsaDeck',
   title: 'USA',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 5,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -15,7 +15,7 @@ export const areas = {
     ['JFK', 'JFK Airport', 0.5, 2],
     ['LIB', 'Statue of Liberty', 0.5, 2],
     ['CPK', 'Central Park', 0.5, 2],
-    ['TIM', 'Times Square and Broadway', 0.5, 2, 'pm'],
+    ['TIM', 'Times Square and Broadway', 0.5, 1, 'pm'],
     ['MET', 'The Met', 0.5, 2],
     ['BRB', 'Brooklyn Bridge', 0.5, 2],
   ],
@@ -29,8 +29,8 @@ export const areas = {
   ],
   washingtonDC: [
     ['IAD', 'Dulles Airport', 0.5, 2],
-    ['MAL', 'National Mall', 0.5, 2],
-    ['SMI', 'Smithsonian museums', 0.5, 2],
+    ['MAL', 'National Mall', 0.5, 1],
+    ['SMI', 'Smithsonian museums', 0.5, 1],
   ],
   south: [
     ['NOL', 'New Orleans', 1, 2],
@@ -51,21 +51,21 @@ export const areas = {
     ['KEY', 'Key West', 1, 2],
   ],
   midwest: [
-    ['ORD', 'O\'Hare Airport', 0.5, 2],
+    ['ORD', 'O\'Hare Airport', 0.5, 1],
     ['CHI', 'Chicago', 1, 2],
-    ['RUS', 'Mount Rushmore', 1, 2],
-    ['BAD', 'Badlands', 1, 2],
+    ['RUS', 'Mount Rushmore', 1, 1],
+    ['BAD', 'Badlands', 1, 1],
   ],
   texasAndTheSouthwest: [
     ['SAA', 'San Antonio\'s River Walk and the Alamo', 1, 2],
-    ['AUS', 'Austin live music', 0.5, 2, 'pm'],
+    ['AUS', 'Austin live music', 0.5, 1, 'pm'],
     ['SFE', 'Santa Fe', 1, 2],
     ['WHS', 'White Sands', 1, 2],
     ['MON', 'Monument Valley', 1, 2],
     ['SED', 'Sedona', 1, 2],
     ['GCN', 'Grand Canyon', 1, 2],
     ['ANT', 'Antelope Canyon', 1, 2],
-    ['LAS', 'Las Vegas Strip', 0.5, 2, 'pm'],
+    ['LAS', 'Las Vegas Strip', 0.5, 1, 'pm'],
     ['LSA', 'Las Vegas Airport', 0.5, 2],
   ],
   rockiesAndUtah: [
@@ -137,4 +137,10 @@ export const links = [
   ['$CAR', 'MAU'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['LAX', 'SFO'], ['LAS', 'SFE'], ['LAS', 'MON'], ['LAX', 'SMO'], ['BIG', 'SFO'], ['ALC', 'DEA'], ['SAA', 'SFE'], ['GCN', 'MON'],
+  ['LAS', 'LSA'], ['LAX', 'YOS'], ['HOL', 'SMO'], ['DIS', 'SFO'], ['BIG', 'NAP'], ['DEA', 'SDG'], ['$FLT', 'SEA'], ['SAA', 'WHS'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

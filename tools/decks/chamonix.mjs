@@ -7,7 +7,7 @@ export const meta = {
   title: 'Chamonix',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -37,7 +37,7 @@ export const areas = {
     ['SIG', 'Signal Forbes', 0.5, 1],
   ],
   breventAndFlegere: [
-    ['BRE', 'Le Brévent', 0.5, 1],
+    ['BRE', 'Le Brévent', 0.5, 2],
     ['PAR', 'Paragliding from Planpraz', 0.5, 1],
     ['LBL', 'Lac Blanc', 1, 1],
     ['LCH', 'Lacs des Chéserys', 0.5, 1],

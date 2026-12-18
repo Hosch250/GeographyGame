@@ -1,0 +1,431 @@
+{
+  "deck": "vladivostok",
+  "title": "Vladivostok",
+  "tiles": {
+    "TSB": {
+      "name": "Trans-Siberian terminus marker",
+      "icon": "🚂",
+      "blurb": "The marker for kilometer 9288, the end of the Trans-Siberian.",
+      "at": [
+        43.1112,
+        131.8818
+      ]
+    },
+    "STA": {
+      "name": "Vladivostok railway station",
+      "icon": "🚉",
+      "blurb": "A fairy-tale station building by the harbor.",
+      "at": [
+        43.111,
+        131.882
+      ]
+    },
+    "FIG": {
+      "name": "Fighters for Soviet Power Square",
+      "icon": "🏛️",
+      "blurb": "Central square.",
+      "at": [
+        43.1155,
+        131.8855
+      ]
+    },
+    "ARB": {
+      "name": "Admiral Fokin Street",
+      "icon": "🚶",
+      "blurb": "Pedestrian street.",
+      "at": [
+        43.117,
+        131.88
+      ]
+    },
+    "ARS": {
+      "name": "Arsenyev Museum",
+      "icon": "🏛️",
+      "blurb": "Regional museum.",
+      "at": [
+        43.1165,
+        131.883
+      ]
+    },
+    "PRI": {
+      "name": "Primorye art gallery",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        43.1175,
+        131.884
+      ]
+    },
+    "GUM": {
+      "name": "GUM courtyards",
+      "icon": "🎨",
+      "blurb": "Courtyard art.",
+      "at": [
+        43.116,
+        131.886
+      ]
+    },
+    "MIL": {
+      "name": "Millionka quarter",
+      "icon": "🏘️",
+      "blurb": "Old Chinatown.",
+      "at": [
+        43.118,
+        131.888
+      ]
+    },
+    "TRI": {
+      "name": "Triumphal Arch of Nicholas II",
+      "icon": "🏛️",
+      "blurb": "Tsar's arch.",
+      "at": [
+        43.114,
+        131.892
+      ]
+    },
+    "CAT": {
+      "name": "Pokrovsky Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        43.125,
+        131.895
+      ]
+    },
+    "MAR": {
+      "name": "Mariinsky Primorsky Stage",
+      "icon": "🩰",
+      "blurb": "Ballet.",
+      "at": [
+        43.099,
+        131.889
+      ]
+    },
+    "MKT": {
+      "name": "Fish market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        43.112,
+        131.88
+      ]
+    },
+    "CRA": {
+      "name": "King crab dinner",
+      "icon": "🦀",
+      "blurb": "King crab.",
+      "at": [
+        43.116,
+        131.879
+      ]
+    },
+    "URC": {
+      "name": "Sea urchin",
+      "icon": "🦔",
+      "blurb": "Sea urchin.",
+      "at": [
+        43.115,
+        131.8785
+      ]
+    },
+    "KOR": {
+      "name": "Korean food",
+      "icon": "🍜",
+      "blurb": "Korean food.",
+      "at": [
+        43.119,
+        131.887
+      ]
+    },
+    "PIL": {
+      "name": "Pelmeni",
+      "icon": "🥟",
+      "blurb": "Dumplings.",
+      "at": [
+        43.1165,
+        131.8815
+      ]
+    },
+    "GOL": {
+      "name": "Golden Horn Bridge",
+      "icon": "🌉",
+      "blurb": "Bridge.",
+      "at": [
+        43.108,
+        131.9
+      ]
+    },
+    "EAG": {
+      "name": "Eagle's Nest lookout",
+      "icon": "🦅",
+      "blurb": "Lookout.",
+      "at": [
+        43.119,
+        131.899
+      ]
+    },
+    "SSM": {
+      "name": "S-56 submarine museum",
+      "icon": "⚓",
+      "blurb": "Submarine.",
+      "at": [
+        43.113,
+        131.893
+      ]
+    },
+    "RED": {
+      "name": "Red Pennant ship museum",
+      "icon": "🚢",
+      "blurb": "Museum ship.",
+      "at": [
+        43.1125,
+        131.892
+      ]
+    },
+    "MEM": {
+      "name": "Pacific Fleet memorial",
+      "icon": "🕯️",
+      "blurb": "Fleet memorial.",
+      "at": [
+        43.1132,
+        131.8935
+      ]
+    },
+    "HAR": {
+      "name": "Harbour cruise",
+      "icon": "🛥️",
+      "blurb": "Harbour cruise.",
+      "at": [
+        43.11,
+        131.885
+      ]
+    },
+    "SPO": {
+      "name": "Sports Harbour embankment",
+      "icon": "🚶",
+      "blurb": "Embankment.",
+      "at": [
+        43.119,
+        131.875
+      ]
+    },
+    "AQU": {
+      "name": "Primorsky Oceanarium",
+      "icon": "🐬",
+      "blurb": "Oceanarium.",
+      "at": [
+        43.023,
+        131.901
+      ]
+    },
+    "TOK": {
+      "name": "Tokarevsky lighthouse",
+      "icon": "🗼",
+      "blurb": "Lighthouse.",
+      "at": [
+        43.073,
+        131.843
+      ]
+    },
+    "FOR": {
+      "name": "Vladivostok Fortress Museum",
+      "icon": "🏰",
+      "blurb": "Fortress museum.",
+      "at": [
+        43.118,
+        131.873
+      ]
+    },
+    "VOR": {
+      "name": "Voroshilov Battery",
+      "icon": "💥",
+      "blurb": "Gun battery.",
+      "at": [
+        43.001,
+        131.922
+      ]
+    },
+    "FNT": {
+      "name": "Fort No. 7 tunnels",
+      "icon": "🕳️",
+      "blurb": "Fort tunnels.",
+      "at": [
+        43.18,
+        131.95
+      ]
+    },
+    "RUS": {
+      "name": "Russky Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        43.01,
+        131.89
+      ]
+    },
+    "RBR": {
+      "name": "Russky Bridge",
+      "icon": "🌉",
+      "blurb": "Cable bridge.",
+      "at": [
+        43.064,
+        131.91
+      ]
+    },
+    "FEU": {
+      "name": "Far Eastern Federal University",
+      "icon": "🎓",
+      "blurb": "Campus.",
+      "at": [
+        43.025,
+        131.89
+      ]
+    },
+    "TOB": {
+      "name": "Tobizin Cape",
+      "icon": "🌊",
+      "blurb": "Cape.",
+      "at": [
+        42.95,
+        131.85
+      ]
+    },
+    "NOV": {
+      "name": "Novosiltsev battery",
+      "icon": "💥",
+      "blurb": "Battery.",
+      "at": [
+        43.06,
+        131.95
+      ]
+    },
+    "SHA": {
+      "name": "Shamora beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        43.2,
+        132.11
+      ]
+    },
+    "GLA": {
+      "name": "Glass Beach",
+      "icon": "🫙",
+      "blurb": "Glass beach.",
+      "at": [
+        43.07,
+        131.92
+      ]
+    },
+    "POP": {
+      "name": "Popov Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        42.97,
+        131.73
+      ]
+    },
+    "RIK": {
+      "name": "Rikord Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        42.89,
+        131.67
+      ]
+    },
+    "PET": {
+      "name": "Petrov Island",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        42.85,
+        133.8
+      ]
+    },
+    "LAN": {
+      "name": "Land of the Leopard National Park",
+      "icon": "🐆",
+      "blurb": "Leopard park.",
+      "at": [
+        43.1,
+        131.3
+      ]
+    },
+    "SAF": {
+      "name": "Primorsky Safari Park tigers",
+      "icon": "🐅",
+      "blurb": "Tigers.",
+      "at": [
+        43.35,
+        132.5
+      ]
+    },
+    "NAK": {
+      "name": "Nakhodka",
+      "icon": "⚓",
+      "blurb": "Port city.",
+      "at": [
+        42.824,
+        132.892
+      ]
+    },
+    "LAZ": {
+      "name": "Lazovsky reserve",
+      "icon": "🌲",
+      "blurb": "Reserve.",
+      "at": [
+        43.2,
+        133.5
+      ]
+    },
+    "KHA": {
+      "name": "Khabarovsk",
+      "icon": "🏙️",
+      "blurb": "Amur city.",
+      "at": [
+        48.4827,
+        135.0838
+      ]
+    },
+    "SKI": {
+      "name": "Ski at Sinegorye",
+      "icon": "⛷️",
+      "blurb": "Skiing.",
+      "at": [
+        43.35,
+        132
+      ]
+    },
+    "VVO": {
+      "name": "Knevichi Airport",
+      "icon": "✈️",
+      "blurb": "Vladivostok's airport.",
+      "at": [
+        43.399,
+        132.148
+      ]
+    },
+    "$TRN": {
+      "name": "Trans-Siberian Railway",
+      "icon": "🚂",
+      "blurb": "Train."
+    },
+    "$FUN": {
+      "name": "Funicular railway",
+      "icon": "🚞",
+      "blurb": "Funicular."
+    },
+    "$FER": {
+      "name": "Ferry to Popov Island",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$BUS": {
+      "name": "City bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    }
+  }
+}

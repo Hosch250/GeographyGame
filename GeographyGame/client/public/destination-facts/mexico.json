@@ -1,0 +1,571 @@
+{
+  "deck": "mexico",
+  "title": "Mexico",
+  "tiles": {
+    "MEX": {
+      "name": "Mexico City Airport",
+      "icon": "✈️",
+      "blurb": "Benito Juárez International, Mexico City's main airport.",
+      "at": [
+        19.4361,
+        -99.0719
+      ]
+    },
+    "ZOC": {
+      "name": "Zócalo and the cathedral",
+      "icon": "🇲🇽",
+      "blurb": "One of the world's largest squares, under a giant flag and the cathedral.",
+      "at": [
+        19.4326,
+        -99.1332
+      ]
+    },
+    "TEM": {
+      "name": "Templo Mayor",
+      "icon": "🛕",
+      "blurb": "The Aztec great temple, uncovered beside the cathedral.",
+      "at": [
+        19.4351,
+        -99.1314
+      ]
+    },
+    "ANT": {
+      "name": "National Museum of Anthropology",
+      "icon": "🗿",
+      "blurb": "The Aztec Sun Stone and treasures of ancient Mexico.",
+      "at": [
+        19.426,
+        -99.1863
+      ]
+    },
+    "CHA": {
+      "name": "Chapultepec Castle",
+      "icon": "🏰",
+      "blurb": "A hilltop castle in a vast park.",
+      "at": [
+        19.4204,
+        -99.1819
+      ]
+    },
+    "FRI": {
+      "name": "Frida Kahlo's Blue House",
+      "icon": "💙",
+      "blurb": "The painter's cobalt-blue home.",
+      "at": [
+        19.3551,
+        -99.1625
+      ]
+    },
+    "XOC": {
+      "name": "Xochimilco trajineras",
+      "icon": "🛶",
+      "blurb": "Painted boats and mariachis on Aztec canals.",
+      "at": [
+        19.257,
+        -99.103
+      ]
+    },
+    "LUC": {
+      "name": "Lucha libre",
+      "icon": "🤼",
+      "blurb": "Masked wrestlers.",
+      "at": [
+        19.424,
+        -99.152
+      ]
+    },
+    "TEO": {
+      "name": "Teotihuacán",
+      "icon": "🔺",
+      "blurb": "The Pyramids of the Sun and Moon.",
+      "at": [
+        19.6925,
+        -98.8438
+      ]
+    },
+    "BAL": {
+      "name": "Teotihuacán balloon at dawn",
+      "icon": "🎈",
+      "blurb": "Balloon over the pyramids.",
+      "at": [
+        19.69,
+        -98.85
+      ]
+    },
+    "PUE": {
+      "name": "Puebla",
+      "icon": "⛪",
+      "blurb": "A city of tiles and mole.",
+      "at": [
+        19.0414,
+        -98.2063
+      ]
+    },
+    "CHO": {
+      "name": "Cholula pyramid",
+      "icon": "⛪",
+      "blurb": "A church atop the world's largest pyramid.",
+      "at": [
+        19.0575,
+        -98.3019
+      ]
+    },
+    "TAX": {
+      "name": "Taxco silver town",
+      "icon": "💍",
+      "blurb": "A hillside silver town.",
+      "at": [
+        18.556,
+        -99.605
+      ]
+    },
+    "SMA": {
+      "name": "San Miguel de Allende",
+      "icon": "⛪",
+      "blurb": "A pink Gothic church.",
+      "at": [
+        20.9144,
+        -100.7452
+      ]
+    },
+    "GTO": {
+      "name": "Guanajuato",
+      "icon": "🏘️",
+      "blurb": "A colorful silver town.",
+      "at": [
+        21.019,
+        -101.2574
+      ]
+    },
+    "QRO": {
+      "name": "Querétaro",
+      "icon": "🏛️",
+      "blurb": "An aqueduct city.",
+      "at": [
+        20.5888,
+        -100.3899
+      ]
+    },
+    "MON": {
+      "name": "Monarch butterfly reserve",
+      "icon": "🦋",
+      "blurb": "Millions of monarchs in winter.",
+      "at": [
+        19.61,
+        -100.24
+      ]
+    },
+    "PAT": {
+      "name": "Pátzcuaro Day of the Dead",
+      "icon": "🕯️",
+      "blurb": "Candlelit island vigils.",
+      "at": [
+        19.513,
+        -101.609
+      ]
+    },
+    "TEQ": {
+      "name": "Tequila town and agave fields",
+      "icon": "🥃",
+      "blurb": "Blue agave fields.",
+      "at": [
+        20.882,
+        -103.837
+      ]
+    },
+    "GDL": {
+      "name": "Guadalajara",
+      "icon": "🎺",
+      "blurb": "Mariachi's birthplace.",
+      "at": [
+        20.6597,
+        -103.3496
+      ]
+    },
+    "OAX": {
+      "name": "Oaxaca city",
+      "icon": "🌶️",
+      "blurb": "A colonial city of mole.",
+      "at": [
+        17.0732,
+        -96.7266
+      ]
+    },
+    "MAL": {
+      "name": "Monte Albán",
+      "icon": "🏛️",
+      "blurb": "A Zapotec mountaintop city.",
+      "at": [
+        17.0436,
+        -96.7678
+      ]
+    },
+    "HIE": {
+      "name": "Hierve el Agua",
+      "icon": "🏞️",
+      "blurb": "Petrified waterfalls.",
+      "at": [
+        16.865,
+        -96.276
+      ]
+    },
+    "MEZ": {
+      "name": "Mezcal distillery",
+      "icon": "🥃",
+      "blurb": "Smoky mezcal.",
+      "at": [
+        16.92,
+        -96.4
+      ]
+    },
+    "PEN": {
+      "name": "Puerto Escondido",
+      "icon": "🏄",
+      "blurb": "Big surf.",
+      "at": [
+        15.862,
+        -97.07
+      ]
+    },
+    "PAL": {
+      "name": "Palenque",
+      "icon": "🛕",
+      "blurb": "Maya temples in jungle.",
+      "at": [
+        17.484,
+        -92.046
+      ]
+    },
+    "SCC": {
+      "name": "San Cristóbal de las Casas",
+      "icon": "🏘️",
+      "blurb": "A highland town.",
+      "at": [
+        16.737,
+        -92.6376
+      ]
+    },
+    "SUM": {
+      "name": "Sumidero Canyon",
+      "icon": "🏞️",
+      "blurb": "A towering canyon.",
+      "at": [
+        16.85,
+        -93.08
+      ]
+    },
+    "AGU": {
+      "name": "Agua Azul waterfalls",
+      "icon": "💦",
+      "blurb": "Turquoise cascades.",
+      "at": [
+        17.258,
+        -92.114
+      ]
+    },
+    "CUN": {
+      "name": "Cancún Airport",
+      "icon": "✈️",
+      "blurb": "Cancún's airport.",
+      "at": [
+        21.0365,
+        -86.8771
+      ]
+    },
+    "CHI": {
+      "name": "Chichén Itzá",
+      "icon": "🔺",
+      "blurb": "El Castillo pyramid.",
+      "at": [
+        20.6843,
+        -88.5678
+      ]
+    },
+    "TUL": {
+      "name": "Tulum",
+      "icon": "🏛️",
+      "blurb": "Maya ruins on a cliff.",
+      "at": [
+        20.214,
+        -87.429
+      ]
+    },
+    "COB": {
+      "name": "Cobá",
+      "icon": "🔺",
+      "blurb": "A climbable pyramid.",
+      "at": [
+        20.495,
+        -87.736
+      ]
+    },
+    "CEN": {
+      "name": "Cenote swim",
+      "icon": "🏊",
+      "blurb": "A sinkhole swim.",
+      "at": [
+        20.66,
+        -88.24
+      ]
+    },
+    "VAL": {
+      "name": "Valladolid",
+      "icon": "🏘️",
+      "blurb": "A colonial town.",
+      "at": [
+        20.689,
+        -88.202
+      ]
+    },
+    "MER": {
+      "name": "Mérida",
+      "icon": "🏛️",
+      "blurb": "Yucatán's capital.",
+      "at": [
+        20.9674,
+        -89.5926
+      ]
+    },
+    "UXM": {
+      "name": "Uxmal",
+      "icon": "🔺",
+      "blurb": "The Pyramid of the Magician.",
+      "at": [
+        20.36,
+        -89.771
+      ]
+    },
+    "BAC": {
+      "name": "Bacalar lagoon",
+      "icon": "💙",
+      "blurb": "Lagoon of seven colors.",
+      "at": [
+        18.68,
+        -88.39
+      ]
+    },
+    "HOL": {
+      "name": "Holbox",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        21.525,
+        -87.377
+      ]
+    },
+    "ISM": {
+      "name": "Isla Mujeres",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        21.231,
+        -86.731
+      ]
+    },
+    "COZ": {
+      "name": "Cozumel diving",
+      "icon": "🤿",
+      "blurb": "Reef diving.",
+      "at": [
+        20.423,
+        -86.922
+      ]
+    },
+    "XCA": {
+      "name": "Xcaret",
+      "icon": "🎢",
+      "blurb": "An eco-park.",
+      "at": [
+        20.58,
+        -87.12
+      ]
+    },
+    "PDC": {
+      "name": "Playa del Carmen",
+      "icon": "🏖️",
+      "blurb": "A beach town.",
+      "at": [
+        20.6296,
+        -87.0739
+      ]
+    },
+    "CAM": {
+      "name": "Campeche",
+      "icon": "🏰",
+      "blurb": "A walled port.",
+      "at": [
+        19.845,
+        -90.537
+      ]
+    },
+    "PVR": {
+      "name": "Puerto Vallarta",
+      "icon": "🌅",
+      "blurb": "A bay resort.",
+      "at": [
+        20.6534,
+        -105.2253
+      ]
+    },
+    "SAY": {
+      "name": "Sayulita surf",
+      "icon": "🏄",
+      "blurb": "A surf town.",
+      "at": [
+        20.869,
+        -105.44
+      ]
+    },
+    "ACA": {
+      "name": "Acapulco cliff divers",
+      "icon": "🤸",
+      "blurb": "Cliff divers.",
+      "at": [
+        16.845,
+        -99.915
+      ]
+    },
+    "ZIH": {
+      "name": "Zihuatanejo",
+      "icon": "🏖️",
+      "blurb": "A fishing town.",
+      "at": [
+        17.642,
+        -101.552
+      ]
+    },
+    "MAZ": {
+      "name": "Mazatlán",
+      "icon": "🌊",
+      "blurb": "A Pacific port.",
+      "at": [
+        23.2494,
+        -106.4111
+      ]
+    },
+    "CCN": {
+      "name": "Copper Canyon",
+      "icon": "🏞️",
+      "blurb": "Canyons deeper than the Grand Canyon.",
+      "at": [
+        27.5,
+        -107.7
+      ]
+    },
+    "CAB": {
+      "name": "Cabo San Lucas's arch",
+      "icon": "🌉",
+      "blurb": "A rock arch.",
+      "at": [
+        22.876,
+        -109.891
+      ]
+    },
+    "SJD": {
+      "name": "Los Cabos Airport",
+      "icon": "✈️",
+      "blurb": "Los Cabos airport.",
+      "at": [
+        23.1518,
+        -109.721
+      ]
+    },
+    "LAP": {
+      "name": "La Paz whale sharks",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        24.1426,
+        -110.3128
+      ]
+    },
+    "ESP": {
+      "name": "Espíritu Santo sea lions",
+      "icon": "🦭",
+      "blurb": "Sea lions.",
+      "at": [
+        24.49,
+        -110.36
+      ]
+    },
+    "VDG": {
+      "name": "Valle de Guadalupe wine",
+      "icon": "🍷",
+      "blurb": "Baja wine.",
+      "at": [
+        32.08,
+        -116.6
+      ]
+    },
+    "GWW": {
+      "name": "Gray whales in San Ignacio",
+      "icon": "🐋",
+      "blurb": "Friendly gray whales.",
+      "at": [
+        26.8,
+        -113.2
+      ]
+    },
+    "MTY": {
+      "name": "Monterrey's Grutas de García",
+      "icon": "🕳️",
+      "blurb": "Caves.",
+      "at": [
+        25.8,
+        -100.58
+      ]
+    },
+    "TAC": {
+      "name": "Tacos al pastor",
+      "icon": "🌮",
+      "blurb": "Spit-roasted pork.",
+      "at": [
+        19.43,
+        -99.14
+      ]
+    },
+    "MOL": {
+      "name": "Mole tasting",
+      "icon": "🍫",
+      "blurb": "Chili-chocolate sauce.",
+      "at": [
+        17.065,
+        -96.725
+      ]
+    },
+    "MAR": {
+      "name": "Mariachi in Plaza Garibaldi",
+      "icon": "🎺",
+      "blurb": "Mariachis for hire.",
+      "at": [
+        19.44,
+        -99.139
+      ]
+    },
+    "$ADO": {
+      "name": "ADO bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$CHP": {
+      "name": "El Chepe train",
+      "icon": "🚂",
+      "blurb": "Copper Canyon train."
+    },
+    "$TRM": {
+      "name": "Tren Maya",
+      "icon": "🚆",
+      "blurb": "Maya train."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    },
+    "$FER": {
+      "name": "Ferry to Cozumel",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    }
+  }
+}

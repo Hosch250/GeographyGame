@@ -11,7 +11,8 @@
 //
 // The bots plan: of every winning route that fits their slots, they find the one that keeps the most tiles they
 // already hold (forward and backward Viterbi passes over the link graph), then take and keep tiles that bring them
-// closer to it. A game still going after 15 reshuffles (--cap) counts as stalled.
+// closer to it. A game still going after 15 reshuffles (--cap) counts as stalled, and so does one where the bots only
+// pass tiles to each other through the discards, never drawing, for longer than drawing would take to reach the cap.
 //
 // As a library: createSimulator({ buildDeck, days, players, games, seed, asideFirst, cap }) gives { stats, report }.
 // stats(full, counts) restarts from the seed on every call.
@@ -166,7 +167,16 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
   
     let reshuffles = 0;
     let turns = 0;
+    // A game drawing every turn passes the reshuffle cap within (cap + 1) decks of turns. Bots can also trade tiles
+    // through the discards without drawing, so reshuffles never grow: a game that has gone that many turns, or that
+    // has gone a whole deck's worth of turns without anyone drawing, is stalled too. Stalled games are by far the
+    // slowest to play, so they are cut off as soon as they are known to be stuck.
+    const inPlay = tiles.reduce((a, t) => a + t.count, 0) - players * routeSlots[0].length;
+    const maxTurns = (maxReshuffles + 1) * Math.max(inPlay, 1);
+    const maxDry = Math.max(inPlay, 4 * players);
+    let sinceDraw = 0;
     for (let p = 0; ; p = (p + 1) % players, turns++) {
+      if (turns > maxTurns || sinceDraw > maxDry) return { result: 'stalled', reshuffles, turns };
       const route = routes[p];
       const slots = routeSlots[p];
       const pl = plan(route, slots, p);
@@ -180,8 +190,11 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
         if (gain > bestGain) { bestGain = gain; bestPile = k; }
       });
       let tile;
-      if (bestPile >= 0) tile = discards[bestPile].pop();
-      else {
+      if (bestPile >= 0) {
+        tile = discards[bestPile].pop();
+        sinceDraw++;
+      } else {
+        sinceDraw = 0;
         if (!deck.length) {
           deck = shuffle(discards.flatMap((pile) => pile.splice(0, pile.length - 1)));
           reshuffles++;
@@ -203,11 +216,12 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
     }
   }
   
-  function stats(full, counts) {
+  /** Stats over `n` games (default: the simulator's games); the first n games are the same for any n. */
+  function stats(full, counts, n = games) {
     seed = startSeed; // every count vector sees the same games, so comparisons are fair
     const tiles = prepare(buildDeck(counts));
     const results = [];
-    for (let g = 0; g < games; g++) results.push(play(tiles, full));
+    for (let g = 0; g < n; g++) results.push(play(tiles, full));
     const won = results.filter((r) => r.result === 'won');
     // Stalled and dry games count as cap + 1 reshuffles, so they still widen the spread rather than vanish.
     const xs = results.filter((r) => r.result !== 'undealt').map((r) => (r.result === 'won' ? r.reshuffles : maxReshuffles + 1));
@@ -218,7 +232,7 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
     const fullTiles = tiles.filter((t) => t.size === 1).reduce((a, t) => a + t.count, 0);
     const total = tiles.reduce((a, t) => a + t.count, 0);
     return {
-      full, mean, sd, meanPlusSd: mean + sd,
+      full, games: n, mean, sd, meanPlusSd: mean + sd,
       p50: sorted[Math.floor(0.5 * sorted.length)], p84: sorted[Math.floor(0.8413 * sorted.length)],
       within5: won.filter((r) => r.reshuffles <= 5).length / results.length,
       turns: won.reduce((a, r) => a + r.turns, 0) / won.length,
@@ -232,7 +246,7 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
       `full ${s.full} (${slots} slots) | deck ${s.total}, ${s.fullTiles} full (${Math.round((100 * s.fullTiles) / s.total)}%)` +
         ` | reshuffles mean ${s.mean.toFixed(2)} sd ${s.sd.toFixed(2)} mean+sd ${s.meanPlusSd.toFixed(2)}` +
         ` median ${s.p50} p84 ${s.p84} | won by 5: ${(100 * s.within5).toFixed(0)}% | turns ${s.turns.toFixed(0)}` +
-        ` | stalled ${s.stalled} dry ${s.dry} undealt ${s.undealt} of ${games}`,
+        ` | stalled ${s.stalled} dry ${s.dry} undealt ${s.undealt} of ${s.games}`,
     );
   }
 

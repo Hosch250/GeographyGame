@@ -1,0 +1,440 @@
+{
+  "deck": "montevideo",
+  "title": "Montevideo",
+  "tiles": {
+    "PIN": {
+      "name": "Plaza Independencia",
+      "icon": "🏛️",
+      "blurb": "The main square between old and new Montevideo.",
+      "at": [
+        -34.9065,
+        -56.199
+      ]
+    },
+    "ART": {
+      "name": "Artigas Mausoleum",
+      "icon": "🗿",
+      "blurb": "The independence hero's tomb under his statue.",
+      "at": [
+        -34.9066,
+        -56.1992
+      ]
+    },
+    "SAL": {
+      "name": "Palacio Salvo",
+      "icon": "🏙️",
+      "blurb": "A 1928 eclectic tower, once South America's tallest.",
+      "at": [
+        -34.906,
+        -56.1985
+      ]
+    },
+    "PUE": {
+      "name": "Gate of the Citadel",
+      "icon": "🚪",
+      "blurb": "The last piece of the colonial walls.",
+      "at": [
+        -34.9068,
+        -56.2005
+      ]
+    },
+    "SAR": {
+      "name": "Peatonal Sarandí",
+      "icon": "🚶",
+      "blurb": "A pedestrian street of the old city.",
+      "at": [
+        -34.907,
+        -56.203
+      ]
+    },
+    "MAT": {
+      "name": "Plaza Matriz and the cathedral",
+      "icon": "⛪",
+      "blurb": "The oldest square.",
+      "at": [
+        -34.907,
+        -56.205
+      ]
+    },
+    "TSO": {
+      "name": "Teatro Solís",
+      "icon": "🎭",
+      "blurb": "An 1856 theater.",
+      "at": [
+        -34.907,
+        -56.2
+      ]
+    },
+    "MDP": {
+      "name": "Mercado del Puerto asado",
+      "icon": "🥩",
+      "blurb": "Grills under an iron roof.",
+      "at": [
+        -34.906,
+        -56.212
+      ]
+    },
+    "MPC": {
+      "name": "Museo del Carnaval",
+      "icon": "🎭",
+      "blurb": "Carnival costumes.",
+      "at": [
+        -34.9055,
+        -56.2115
+      ]
+    },
+    "AND": {
+      "name": "Andes 1972 Museum",
+      "icon": "✈️",
+      "blurb": "The 1972 plane crash story.",
+      "at": [
+        -34.9075,
+        -56.208
+      ]
+    },
+    "TOR": {
+      "name": "Torres García Museum",
+      "icon": "🖼️",
+      "blurb": "Torres García's art.",
+      "at": [
+        -34.907,
+        -56.204
+      ]
+    },
+    "PRE": {
+      "name": "Pre-Columbian and Indigenous Art Museum",
+      "icon": "🏺",
+      "blurb": "Indigenous art.",
+      "at": [
+        -34.9065,
+        -56.2085
+      ]
+    },
+    "MED": {
+      "name": "Medio y medio at the market",
+      "icon": "🍷",
+      "blurb": "Half wine, half sparkling.",
+      "at": [
+        -34.906,
+        -56.2118
+      ]
+    },
+    "AVE": {
+      "name": "Avenida 18 de Julio",
+      "icon": "🛍️",
+      "blurb": "The main avenue.",
+      "at": [
+        -34.905,
+        -56.19
+      ]
+    },
+    "PAL": {
+      "name": "Palacio Legislativo",
+      "icon": "🏛️",
+      "blurb": "A marble parliament.",
+      "at": [
+        -34.8915,
+        -56.187
+      ]
+    },
+    "GAU": {
+      "name": "Gaucho Museum",
+      "icon": "🐎",
+      "blurb": "Gaucho silverwork.",
+      "at": [
+        -34.905,
+        -56.192
+      ]
+    },
+    "CAF": {
+      "name": "Café Brasilero",
+      "icon": "☕",
+      "blurb": "An 1877 café.",
+      "at": [
+        -34.907,
+        -56.206
+      ]
+    },
+    "TAN": {
+      "name": "Tango at a bodegón",
+      "icon": "💃",
+      "blurb": "Tango.",
+      "at": [
+        -34.908,
+        -56.204
+      ]
+    },
+    "CAN": {
+      "name": "Candombe drum parade",
+      "icon": "🥁",
+      "blurb": "Afro-Uruguayan drums.",
+      "at": [
+        -34.913,
+        -56.185
+      ]
+    },
+    "CHI": {
+      "name": "Chivito sandwich",
+      "icon": "🥪",
+      "blurb": "A loaded steak sandwich.",
+      "at": [
+        -34.905,
+        -56.187
+      ]
+    },
+    "RAM": {
+      "name": "Rambla at sunset",
+      "icon": "🌅",
+      "blurb": "A long seaside promenade.",
+      "at": [
+        -34.92,
+        -56.16
+      ]
+    },
+    "POC": {
+      "name": "Pocitos beach",
+      "icon": "🏖️",
+      "blurb": "A city beach.",
+      "at": [
+        -34.915,
+        -56.15
+      ]
+    },
+    "RAI": {
+      "name": "Ramirez beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        -34.918,
+        -56.17
+      ]
+    },
+    "CAR": {
+      "name": "Carrasco",
+      "icon": "🏡",
+      "blurb": "A leafy district.",
+      "at": [
+        -34.89,
+        -56.06
+      ]
+    },
+    "MON": {
+      "name": "Montevideo sign",
+      "icon": "📸",
+      "blurb": "Big letters.",
+      "at": [
+        -34.913,
+        -56.145
+      ]
+    },
+    "PUN": {
+      "name": "Punta Carretas lighthouse",
+      "icon": "🗼",
+      "blurb": "A lighthouse.",
+      "at": [
+        -34.925,
+        -56.16
+      ]
+    },
+    "MOT": {
+      "name": "Mate on the Rambla",
+      "icon": "🧉",
+      "blurb": "Sip mate.",
+      "at": [
+        -34.916,
+        -56.155
+      ]
+    },
+    "FUT": {
+      "name": "Centenario stadium and the football museum",
+      "icon": "🏟️",
+      "blurb": "The first World Cup stadium.",
+      "at": [
+        -34.8945,
+        -56.153
+      ]
+    },
+    "PON": {
+      "name": "Peñarol or Nacional match",
+      "icon": "⚽",
+      "blurb": "A big derby.",
+      "at": [
+        -34.895,
+        -56.152
+      ]
+    },
+    "PRA": {
+      "name": "Parque Rodó",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        -34.913,
+        -56.168
+      ]
+    },
+    "PAR": {
+      "name": "Prado rose garden",
+      "icon": "🌹",
+      "blurb": "A rose garden.",
+      "at": [
+        -34.86,
+        -56.2
+      ]
+    },
+    "TRI": {
+      "name": "Tristán Narvaja Sunday fair",
+      "icon": "🧺",
+      "blurb": "Sunday street fair.",
+      "at": [
+        -34.9,
+        -56.18
+      ]
+    },
+    "AGR": {
+      "name": "Mercado Agrícola",
+      "icon": "🧺",
+      "blurb": "A food market.",
+      "at": [
+        -34.895,
+        -56.185
+      ]
+    },
+    "CER": {
+      "name": "Cerro de Montevideo fort",
+      "icon": "🏰",
+      "blurb": "A hilltop fort.",
+      "at": [
+        -34.889,
+        -56.26
+      ]
+    },
+    "BOD": {
+      "name": "Bodega Bouza winery",
+      "icon": "🍷",
+      "blurb": "Tannat wine.",
+      "at": [
+        -34.77,
+        -56.26
+      ]
+    },
+    "CAI": {
+      "name": "Carnival",
+      "icon": "🎭",
+      "blurb": "The world's longest carnival.",
+      "at": [
+        -34.905,
+        -56.188
+      ]
+    },
+    "COL": {
+      "name": "Colonia del Sacramento",
+      "icon": "🏘️",
+      "blurb": "A Portuguese colonial town.",
+      "at": [
+        -34.471,
+        -57.844
+      ]
+    },
+    "PDE": {
+      "name": "Punta del Este",
+      "icon": "🏖️",
+      "blurb": "A beach resort.",
+      "at": [
+        -34.96,
+        -54.94
+      ]
+    },
+    "HAN": {
+      "name": "La Mano at Punta del Este",
+      "icon": "✋",
+      "blurb": "A hand in the sand.",
+      "at": [
+        -34.958,
+        -54.937
+      ]
+    },
+    "CAS": {
+      "name": "Casapueblo",
+      "icon": "🏠",
+      "blurb": "A white cliff house.",
+      "at": [
+        -34.907,
+        -55.043
+      ]
+    },
+    "JIG": {
+      "name": "José Ignacio",
+      "icon": "🏖️",
+      "blurb": "A chic village.",
+      "at": [
+        -34.84,
+        -54.63
+      ]
+    },
+    "CPO": {
+      "name": "Cabo Polonio",
+      "icon": "🦭",
+      "blurb": "Sea lions and no roads.",
+      "at": [
+        -34.4,
+        -53.78
+      ]
+    },
+    "PDD": {
+      "name": "Punta del Diablo",
+      "icon": "🏄",
+      "blurb": "A fishing village.",
+      "at": [
+        -34.04,
+        -53.54
+      ]
+    },
+    "PIR": {
+      "name": "Piriápolis",
+      "icon": "🏖️",
+      "blurb": "A resort town.",
+      "at": [
+        -34.87,
+        -55.27
+      ]
+    },
+    "CAE": {
+      "name": "Canelones wineries",
+      "icon": "🍇",
+      "blurb": "Wineries.",
+      "at": [
+        -34.6,
+        -56.2
+      ]
+    },
+    "MVD": {
+      "name": "Carrasco Airport",
+      "icon": "✈️",
+      "blurb": "Montevideo's airport.",
+      "at": [
+        -34.8384,
+        -56.0308
+      ]
+    },
+    "$BUQ": {
+      "name": "Buquebus to Buenos Aires",
+      "icon": "⛴️",
+      "blurb": "Ferry to Argentina."
+    },
+    "$COT": {
+      "name": "COT coach",
+      "icon": "🚌",
+      "blurb": "Coaches."
+    },
+    "$BUS": {
+      "name": "City bus",
+      "icon": "🚌",
+      "blurb": "City buses."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Rental car."
+    }
+  }
+}

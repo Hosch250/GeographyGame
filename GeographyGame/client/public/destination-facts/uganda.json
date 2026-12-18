@@ -1,0 +1,562 @@
+{
+  "deck": "uganda",
+  "title": "Uganda",
+  "tiles": {
+    "EBB": {
+      "name": "Entebbe Airport",
+      "icon": "✈️",
+      "blurb": "Uganda's airport on Lake Victoria's shore.",
+      "at": [
+        0.0424,
+        32.4435
+      ]
+    },
+    "BOT": {
+      "name": "Entebbe Botanical Gardens",
+      "icon": "🌳",
+      "blurb": "Lakeside gardens full of monkeys and birds.",
+      "at": [
+        0.062,
+        32.478
+      ]
+    },
+    "UWE": {
+      "name": "Wildlife Education Centre",
+      "icon": "🦁",
+      "blurb": "Wildlife centre.",
+      "at": [
+        0.054,
+        32.48
+      ]
+    },
+    "NGA": {
+      "name": "Ngamba Island chimps",
+      "icon": "🐒",
+      "blurb": "Chimp sanctuary island.",
+      "at": [
+        -0.105,
+        32.65
+      ]
+    },
+    "MAB": {
+      "name": "Mabamba swamp shoebill",
+      "icon": "🐦",
+      "blurb": "Shoebill swamp.",
+      "at": [
+        0.06,
+        32.33
+      ]
+    },
+    "KAS": {
+      "name": "Kasubi Tombs",
+      "icon": "🛖",
+      "blurb": "Royal tombs.",
+      "at": [
+        0.329,
+        32.553
+      ]
+    },
+    "MEN": {
+      "name": "Mengo Palace",
+      "icon": "🏰",
+      "blurb": "King's palace.",
+      "at": [
+        0.302,
+        32.564
+      ]
+    },
+    "NAM": {
+      "name": "Namugongo Martyrs Shrine",
+      "icon": "⛪",
+      "blurb": "Martyrs shrine.",
+      "at": [
+        0.383,
+        32.655
+      ]
+    },
+    "OWI": {
+      "name": "Owino Market",
+      "icon": "🧺",
+      "blurb": "Huge market.",
+      "at": [
+        0.31,
+        32.577
+      ]
+    },
+    "GAD": {
+      "name": "Gaddafi Mosque minaret",
+      "icon": "🕌",
+      "blurb": "Minaret view.",
+      "at": [
+        0.315,
+        32.571
+      ]
+    },
+    "UGM": {
+      "name": "Uganda Museum",
+      "icon": "🏛️",
+      "blurb": "Museum.",
+      "at": [
+        0.335,
+        32.583
+      ]
+    },
+    "ROL": {
+      "name": "Rolex street snack",
+      "icon": "🌯",
+      "blurb": "Egg roll snack.",
+      "at": [
+        0.315,
+        32.585
+      ]
+    },
+    "KAB": {
+      "name": "Kabalagala nights",
+      "icon": "🍺",
+      "blurb": "Nightlife.",
+      "at": [
+        0.295,
+        32.605
+      ]
+    },
+    "NDE": {
+      "name": "Ndere Centre dance",
+      "icon": "🥁",
+      "blurb": "Dance.",
+      "at": [
+        0.355,
+        32.6
+      ]
+    },
+    "SSE": {
+      "name": "Ssese Islands",
+      "icon": "🏝️",
+      "blurb": "Islands.",
+      "at": [
+        -0.3,
+        32.25
+      ]
+    },
+    "JIN": {
+      "name": "Jinja",
+      "icon": "🏞️",
+      "blurb": "Adventure town.",
+      "at": [
+        0.4244,
+        33.2042
+      ]
+    },
+    "NIL": {
+      "name": "Source of the Nile",
+      "icon": "🏞️",
+      "blurb": "Nile source.",
+      "at": [
+        0.417,
+        33.201
+      ]
+    },
+    "RAF": {
+      "name": "White Nile rafting",
+      "icon": "🚣",
+      "blurb": "Rafting.",
+      "at": [
+        0.5,
+        33.15
+      ]
+    },
+    "KAY": {
+      "name": "Kayaking the Nile",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        0.48,
+        33.17
+      ]
+    },
+    "BUJ": {
+      "name": "Bujagali",
+      "icon": "🏞️",
+      "blurb": "River.",
+      "at": [
+        0.49,
+        33.15
+      ]
+    },
+    "MAI": {
+      "name": "Mabira Forest",
+      "icon": "🌳",
+      "blurb": "Forest.",
+      "at": [
+        0.38,
+        33
+      ]
+    },
+    "SIP": {
+      "name": "Sipi Falls",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        1.333,
+        34.377
+      ]
+    },
+    "COF": {
+      "name": "Sipi coffee tour",
+      "icon": "☕",
+      "blurb": "Coffee.",
+      "at": [
+        1.34,
+        34.38
+      ]
+    },
+    "ELG": {
+      "name": "Mount Elgon",
+      "icon": "🏔️",
+      "blurb": "Volcano.",
+      "at": [
+        1.13,
+        34.55
+      ]
+    },
+    "PIA": {
+      "name": "Pian Upe",
+      "icon": "🦓",
+      "blurb": "Reserve.",
+      "at": [
+        1.8,
+        34.5
+      ]
+    },
+    "MUR": {
+      "name": "Murchison Falls",
+      "icon": "💦",
+      "blurb": "The falls.",
+      "at": [
+        2.278,
+        31.687
+      ]
+    },
+    "TOP": {
+      "name": "Top of the Falls",
+      "icon": "💦",
+      "blurb": "Top of the falls.",
+      "at": [
+        2.279,
+        31.686
+      ]
+    },
+    "LAU": {
+      "name": "Nile launch to the falls",
+      "icon": "🛥️",
+      "blurb": "River launch.",
+      "at": [
+        2.27,
+        31.6
+      ]
+    },
+    "DEL": {
+      "name": "Murchison Delta shoebill",
+      "icon": "🐦",
+      "blurb": "Shoebill.",
+      "at": [
+        2.25,
+        31.4
+      ]
+    },
+    "ZIW": {
+      "name": "Ziwa Rhino Sanctuary",
+      "icon": "🦏",
+      "blurb": "Rhino sanctuary.",
+      "at": [
+        1.41,
+        32.07
+      ]
+    },
+    "BUD": {
+      "name": "Budongo chimps",
+      "icon": "🐒",
+      "blurb": "Chimps.",
+      "at": [
+        1.74,
+        31.55
+      ]
+    },
+    "KID": {
+      "name": "Kidepo Valley",
+      "icon": "🦁",
+      "blurb": "Remote park.",
+      "at": [
+        3.88,
+        33.82
+      ]
+    },
+    "KAR": {
+      "name": "Karamojong manyatta",
+      "icon": "🛖",
+      "blurb": "Homestead.",
+      "at": [
+        2.53,
+        34.66
+      ]
+    },
+    "GUL": {
+      "name": "Gulu",
+      "icon": "🏘️",
+      "blurb": "Northern town.",
+      "at": [
+        2.7746,
+        32.299
+      ]
+    },
+    "KIB": {
+      "name": "Kibale chimps",
+      "icon": "🐒",
+      "blurb": "Chimps.",
+      "at": [
+        0.49,
+        30.4
+      ]
+    },
+    "HAB": {
+      "name": "Chimp habituation day",
+      "icon": "🐒",
+      "blurb": "Full day with chimps.",
+      "at": [
+        0.47,
+        30.38
+      ]
+    },
+    "BIG": {
+      "name": "Bigodi wetland",
+      "icon": "🐦",
+      "blurb": "Wetland.",
+      "at": [
+        0.4,
+        30.42
+      ]
+    },
+    "FOR": {
+      "name": "Fort Portal",
+      "icon": "🏘️",
+      "blurb": "Hill town.",
+      "at": [
+        0.671,
+        30.275
+      ]
+    },
+    "CRA": {
+      "name": "Crater lakes",
+      "icon": "🏞️",
+      "blurb": "Crater lakes.",
+      "at": [
+        0.55,
+        30.27
+      ]
+    },
+    "AMA": {
+      "name": "Amabere caves",
+      "icon": "🕳️",
+      "blurb": "Caves.",
+      "at": [
+        0.7,
+        30.23
+      ]
+    },
+    "SEM": {
+      "name": "Semuliki",
+      "icon": "🌳",
+      "blurb": "Forest.",
+      "at": [
+        0.82,
+        30.1
+      ]
+    },
+    "SEH": {
+      "name": "Sempaya hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        0.83,
+        30.17
+      ]
+    },
+    "RWE": {
+      "name": "Rwenzori",
+      "icon": "🏔️",
+      "blurb": "Mountains of the Moon.",
+      "at": [
+        0.35,
+        29.95
+      ]
+    },
+    "MAR": {
+      "name": "Margherita Peak",
+      "icon": "🏔️",
+      "blurb": "Highest peak.",
+      "at": [
+        0.386,
+        29.872
+      ]
+    },
+    "QEP": {
+      "name": "Queen Elizabeth",
+      "icon": "🦁",
+      "blurb": "Savannah park.",
+      "at": [
+        -0.2,
+        29.9
+      ]
+    },
+    "KAZ": {
+      "name": "Kazinga Channel cruise",
+      "icon": "🦛",
+      "blurb": "Channel cruise.",
+      "at": [
+        -0.18,
+        29.9
+      ]
+    },
+    "ISH": {
+      "name": "Ishasha tree-climbing lions",
+      "icon": "🦁",
+      "blurb": "Tree lions.",
+      "at": [
+        -0.64,
+        29.66
+      ]
+    },
+    "KYA": {
+      "name": "Kyambura Gorge",
+      "icon": "🐒",
+      "blurb": "Chimp gorge.",
+      "at": [
+        -0.15,
+        30.1
+      ]
+    },
+    "KAT": {
+      "name": "Katwe salt lake",
+      "icon": "🧂",
+      "blurb": "Salt lake.",
+      "at": [
+        -0.13,
+        29.87
+      ]
+    },
+    "BWI": {
+      "name": "Bwindi",
+      "icon": "🌳",
+      "blurb": "Impenetrable forest.",
+      "at": [
+        -1.05,
+        29.65
+      ]
+    },
+    "GOR": {
+      "name": "Gorilla trek",
+      "icon": "🦍",
+      "blurb": "Gorillas.",
+      "at": [
+        -1.03,
+        29.67
+      ]
+    },
+    "GOI": {
+      "name": "Gorilla habituation",
+      "icon": "🦍",
+      "blurb": "Habituation.",
+      "at": [
+        -1.07,
+        29.63
+      ]
+    },
+    "BAT": {
+      "name": "Batwa trail",
+      "icon": "🏹",
+      "blurb": "Forest people.",
+      "at": [
+        -1.04,
+        29.68
+      ]
+    },
+    "BUN": {
+      "name": "Lake Bunyonyi",
+      "icon": "🏞️",
+      "blurb": "Island lake.",
+      "at": [
+        -1.27,
+        29.93
+      ]
+    },
+    "MGA": {
+      "name": "Mgahinga golden monkeys",
+      "icon": "🐒",
+      "blurb": "Golden monkeys.",
+      "at": [
+        -1.37,
+        29.65
+      ]
+    },
+    "MUH": {
+      "name": "Mount Muhabura",
+      "icon": "🌋",
+      "blurb": "Volcano.",
+      "at": [
+        -1.38,
+        29.68
+      ]
+    },
+    "MBU": {
+      "name": "Lake Mburo",
+      "icon": "🦓",
+      "blurb": "Zebras.",
+      "at": [
+        -0.62,
+        30.95
+      ]
+    },
+    "HOR": {
+      "name": "Horseback in Mburo",
+      "icon": "🐎",
+      "blurb": "Horse safari.",
+      "at": [
+        -0.6,
+        30.97
+      ]
+    },
+    "EQU": {
+      "name": "Equator line",
+      "icon": "🌐",
+      "blurb": "Equator.",
+      "at": [
+        0,
+        32
+      ]
+    },
+    "$BOD": {
+      "name": "Boda-boda",
+      "icon": "🏍️",
+      "blurb": "Moto taxi."
+    },
+    "$MAT": {
+      "name": "Matatu",
+      "icon": "🚐",
+      "blurb": "Minibus."
+    },
+    "$AER": {
+      "name": "Aerolink flight",
+      "icon": "🛩️",
+      "blurb": "Flight."
+    },
+    "$SAF": {
+      "name": "Safari van",
+      "icon": "🚐",
+      "blurb": "Safari van."
+    },
+    "$FER": {
+      "name": "Lake Victoria ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    }
+  }
+}

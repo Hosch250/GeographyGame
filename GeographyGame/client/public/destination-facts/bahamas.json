@@ -1,0 +1,499 @@
+{
+  "deck": "bahamas",
+  "title": "Bahamas",
+  "tiles": {
+    "NAS": {
+      "name": "Lynden Pindling Airport",
+      "icon": "✈️",
+      "blurb": "The country's main airport, on New Providence west of Nassau.",
+      "at": [
+        25.039,
+        -77.466
+      ]
+    },
+    "BAY": {
+      "name": "Bay Street",
+      "icon": "🛍️",
+      "blurb": "Nassau's main street of pastel colonial buildings, shops and cruise passengers.",
+      "at": [
+        25.078,
+        -77.342
+      ]
+    },
+    "STR": {
+      "name": "Straw Market",
+      "icon": "👒",
+      "blurb": "Stalls of woven straw hats, bags and crafts, with bargaining expected.",
+      "at": [
+        25.0775,
+        -77.344
+      ]
+    },
+    "QST": {
+      "name": "Queen's Staircase",
+      "icon": "🪜",
+      "blurb": "Sixty-six steps carved out of limestone by enslaved people in the 1790s.",
+      "at": [
+        25.074,
+        -77.338
+      ]
+    },
+    "FTF": {
+      "name": "Fort Fincastle",
+      "icon": "🏰",
+      "blurb": "A fort shaped like a paddle steamer on the island's highest point.",
+      "at": [
+        25.0725,
+        -77.3375
+      ]
+    },
+    "FTC": {
+      "name": "Fort Charlotte",
+      "icon": "🏰",
+      "blurb": "Nassau's largest fort, with dungeons and a moat, built in the 1780s.",
+      "at": [
+        25.077,
+        -77.36
+      ]
+    },
+    "PIR": {
+      "name": "Pirates of Nassau museum",
+      "icon": "🏴‍☠️",
+      "blurb": "A museum of Nassau's pirate era, when Blackbeard ruled the harbour.",
+      "at": [
+        25.0768,
+        -77.3448
+      ]
+    },
+    "ART": {
+      "name": "National Art Gallery",
+      "icon": "🖼️",
+      "blurb": "Bahamian art in a restored 19th-century villa.",
+      "at": [
+        25.075,
+        -77.346
+      ]
+    },
+    "JOH": {
+      "name": "John Watling's Distillery",
+      "icon": "🥃",
+      "blurb": "A rum distillery on an 18th-century estate.",
+      "at": [
+        25.0755,
+        -77.343
+      ]
+    },
+    "ARA": {
+      "name": "Arawak Cay fish fry",
+      "icon": "🐟",
+      "blurb": "A strip of colorful shacks serving fried fish, conch and cold Kalik.",
+      "at": [
+        25.079,
+        -77.364
+      ]
+    },
+    "CON": {
+      "name": "Conch salad",
+      "icon": "🐚",
+      "blurb": "Raw conch diced with lime, onion, tomato and hot pepper.",
+      "at": [
+        25.0785,
+        -77.365
+      ]
+    },
+    "JUN": {
+      "name": "Junkanoo",
+      "icon": "🥁",
+      "blurb": "A street parade of costumes, cowbells and goatskin drums on Boxing Day and New Year's.",
+      "at": [
+        25.076,
+        -77.341
+      ]
+    },
+    "CAB": {
+      "name": "Cable Beach",
+      "icon": "🏖️",
+      "blurb": "A long resort beach west of downtown Nassau.",
+      "at": [
+        25.07,
+        -77.4
+      ]
+    },
+    "ARD": {
+      "name": "Ardastra Gardens flamingos",
+      "icon": "🦩",
+      "blurb": "Gardens where trained flamingos, the national bird, march on command.",
+      "at": [
+        25.076,
+        -77.368
+      ]
+    },
+    "CLI": {
+      "name": "Clifton Heritage Park",
+      "icon": "🗿",
+      "blurb": "A coastal park with Lucayan sites, plantation ruins and sculptures.",
+      "at": [
+        25.001,
+        -77.556
+      ]
+    },
+    "ATL": {
+      "name": "Atlantis Aquaventure",
+      "icon": "🌊",
+      "blurb": "A huge water park of slides and lagoons at the Atlantis resort.",
+      "at": [
+        25.087,
+        -77.323
+      ]
+    },
+    "CAA": {
+      "name": "Cabbage Beach",
+      "icon": "🏖️",
+      "blurb": "A long white sand beach on Paradise Island.",
+      "at": [
+        25.088,
+        -77.315
+      ]
+    },
+    "VER": {
+      "name": "Versailles Gardens",
+      "icon": "⛲",
+      "blurb": "Terraced gardens with a medieval French cloister rebuilt stone by stone.",
+      "at": [
+        25.085,
+        -77.304
+      ]
+    },
+    "ROS": {
+      "name": "Rose Island",
+      "icon": "🏝️",
+      "blurb": "A narrow island of beaches a boat ride from Nassau.",
+      "at": [
+        25.085,
+        -77.22
+      ]
+    },
+    "BLU": {
+      "name": "Blue Lagoon Island",
+      "icon": "🐬",
+      "blurb": "A private island for swimming with dolphins and sea lions.",
+      "at": [
+        25.09,
+        -77.27
+      ]
+    },
+    "PIG": {
+      "name": "Swimming pigs at Big Major Cay",
+      "icon": "🐷",
+      "blurb": "Feral pigs swim out to meet boats at Pig Beach in the Exumas.",
+      "at": [
+        24.183,
+        -76.457
+      ]
+    },
+    "THU": {
+      "name": "Thunderball Grotto",
+      "icon": "🐠",
+      "blurb": "A cave filled with fish, where scenes of two Bond films were shot.",
+      "at": [
+        24.176,
+        -76.438
+      ]
+    },
+    "NUR": {
+      "name": "Nurse sharks at Compass Cay",
+      "icon": "🦈",
+      "blurb": "Swim alongside docile nurse sharks at a marina dock.",
+      "at": [
+        24.258,
+        -76.51
+      ]
+    },
+    "IGU": {
+      "name": "Allen's Cay iguanas",
+      "icon": "🦎",
+      "blurb": "Rare rock iguanas found only on a few cays come down to the beach.",
+      "at": [
+        24.747,
+        -76.838
+      ]
+    },
+    "SAN": {
+      "name": "Sandbar at Exuma",
+      "icon": "🏝️",
+      "blurb": "A sandbar of powdery white sand in turquoise water at low tide.",
+      "at": [
+        23.5,
+        -75.8
+      ]
+    },
+    "ELE": {
+      "name": "Exuma Land and Sea Park",
+      "icon": "🐢",
+      "blurb": "The world's first land-and-sea park, a no-take zone of reefs and cays.",
+      "at": [
+        24.38,
+        -76.63
+      ]
+    },
+    "GTW": {
+      "name": "George Town",
+      "icon": "⛵",
+      "blurb": "The Exumas' main town, a yachting harbour.",
+      "at": [
+        23.516,
+        -75.781
+      ]
+    },
+    "STO": {
+      "name": "Stocking Island",
+      "icon": "🏖️",
+      "blurb": "An island of beaches facing George Town across the harbour.",
+      "at": [
+        23.53,
+        -75.76
+      ]
+    },
+    "PIN": {
+      "name": "Harbour Island pink sand",
+      "icon": "🩷",
+      "blurb": "Three miles of pink sand, tinted by tiny red shells.",
+      "at": [
+        25.5,
+        -76.633
+      ]
+    },
+    "GLA": {
+      "name": "Glass Window Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge over a gap where the deep blue Atlantic meets the calm green Bight.",
+      "at": [
+        25.433,
+        -76.593
+      ]
+    },
+    "QBA": {
+      "name": "Queen's Baths",
+      "icon": "🛁",
+      "blurb": "Rock pools filled by Atlantic waves on Eleuthera.",
+      "at": [
+        25.426,
+        -76.588
+      ]
+    },
+    "PRE": {
+      "name": "Preacher's Cave",
+      "icon": "⛪",
+      "blurb": "The cave where shipwrecked Puritan settlers held services in 1648.",
+      "at": [
+        25.56,
+        -76.73
+      ]
+    },
+    "GOV": {
+      "name": "Governor's Harbour",
+      "icon": "🏘️",
+      "blurb": "A hillside town of Victorian houses on Eleuthera.",
+      "at": [
+        25.2,
+        -76.24
+      ]
+    },
+    "DUN": {
+      "name": "Dunmore Town",
+      "icon": "🏘️",
+      "blurb": "Harbour Island's town of pastel cottages and golf carts.",
+      "at": [
+        25.504,
+        -76.638
+      ]
+    },
+    "GBI": {
+      "name": "Grand Bahama",
+      "icon": "🏝️",
+      "blurb": "The northern island of Freeport, beaches and national parks.",
+      "at": [
+        26.533,
+        -78.7
+      ]
+    },
+    "LUC": {
+      "name": "Lucayan National Park caves",
+      "icon": "🕳️",
+      "blurb": "One of the world's longest underwater cave systems, and mangrove walks.",
+      "at": [
+        26.609,
+        -78.34
+      ]
+    },
+    "GOL": {
+      "name": "Gold Rock Beach",
+      "icon": "🏖️",
+      "blurb": "A wide beach of rippled sand at low tide.",
+      "at": [
+        26.599,
+        -78.345
+      ]
+    },
+    "DOL": {
+      "name": "Dolphin swim",
+      "icon": "🐬",
+      "blurb": "A swim with bottlenose dolphins in a lagoon.",
+      "at": [
+        26.51,
+        -78.64
+      ]
+    },
+    "PPM": {
+      "name": "Port Lucaya Marketplace",
+      "icon": "🛍️",
+      "blurb": "A harbourside market of shops, bars and live music.",
+      "at": [
+        26.509,
+        -78.65
+      ]
+    },
+    "AND": {
+      "name": "Andros blue holes",
+      "icon": "🕳️",
+      "blurb": "The largest island, riddled with blue holes and bordered by a barrier reef.",
+      "at": [
+        24.4,
+        -77.9
+      ]
+    },
+    "DBH": {
+      "name": "Dean's Blue Hole, Long Island",
+      "icon": "💙",
+      "blurb": "One of the world's deepest blue holes, over 200 meters, beside a beach.",
+      "at": [
+        23.107,
+        -75.095
+      ]
+    },
+    "BIM": {
+      "name": "Bimini",
+      "icon": "🎣",
+      "blurb": "Hemingway's island for big game fishing, close to Florida.",
+      "at": [
+        25.727,
+        -79.296
+      ]
+    },
+    "ABA": {
+      "name": "Abaco",
+      "icon": "⛵",
+      "blurb": "Islands and cays for sailing, with loyalist villages.",
+      "at": [
+        26.54,
+        -77.06
+      ]
+    },
+    "HOP": {
+      "name": "Hope Town lighthouse",
+      "icon": "🗼",
+      "blurb": "A red-and-white striped lighthouse still lit by kerosene.",
+      "at": [
+        26.539,
+        -76.958
+      ]
+    },
+    "CAT": {
+      "name": "Cat Island",
+      "icon": "⛪",
+      "blurb": "A quiet island with a hilltop hermitage at the country's highest point.",
+      "at": [
+        24.4,
+        -75.5
+      ]
+    },
+    "INA": {
+      "name": "Inagua flamingos",
+      "icon": "🦩",
+      "blurb": "The world's largest breeding colony of West Indian flamingos.",
+      "at": [
+        21.05,
+        -73.35
+      ]
+    },
+    "BER": {
+      "name": "Berry Islands",
+      "icon": "🏝️",
+      "blurb": "A chain of small cays, lightly settled.",
+      "at": [
+        25.6,
+        -77.8
+      ]
+    },
+    "SSL": {
+      "name": "San Salvador",
+      "icon": "⚓",
+      "blurb": "Possibly Columbus's first landfall in the Americas in 1492.",
+      "at": [
+        24.05,
+        -74.5
+      ]
+    },
+    "SHA": {
+      "name": "Shark dive",
+      "icon": "🦈",
+      "blurb": "Dive among Caribbean reef sharks off New Providence.",
+      "at": [
+        25.02,
+        -77.55
+      ]
+    },
+    "SNO": {
+      "name": "Snorkel the reef",
+      "icon": "🤿",
+      "blurb": "Snorkel coral heads full of fish.",
+      "at": [
+        25.04,
+        -77.52
+      ]
+    },
+    "BON": {
+      "name": "Bonefishing",
+      "icon": "🎣",
+      "blurb": "Stalk bonefish on Andros's shallow flats.",
+      "at": [
+        24.5,
+        -77.8
+      ]
+    },
+    "SAI": {
+      "name": "Sailing day",
+      "icon": "⛵",
+      "blurb": "A day of sailing between cays.",
+      "at": [
+        25.1,
+        -77.3
+      ]
+    },
+    "$MAI": {
+      "name": "Mailboat",
+      "icon": "🚢",
+      "blurb": "Mailboats carry passengers and cargo to the out islands."
+    },
+    "$FST": {
+      "name": "Bahamas Fast Ferry",
+      "icon": "⛴️",
+      "blurb": "Fast ferries from Nassau to Eleuthera and Harbour Island."
+    },
+    "$FLT": {
+      "name": "Island-hopper flight",
+      "icon": "🛩️",
+      "blurb": "Small planes hop between the islands."
+    },
+    "$JIT": {
+      "name": "Jitney bus",
+      "icon": "🚌",
+      "blurb": "Nassau's jitney minibuses."
+    },
+    "$GOL": {
+      "name": "Golf cart",
+      "icon": "🛺",
+      "blurb": "Golf carts are the way around the small islands."
+    }
+  }
+}

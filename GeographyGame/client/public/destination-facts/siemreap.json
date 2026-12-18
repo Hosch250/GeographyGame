@@ -1,0 +1,485 @@
+{
+  "deck": "siemreap",
+  "title": "Siem Reap",
+  "tiles": {
+    "AWS": {
+      "name": "Angkor Wat at sunrise",
+      "icon": "🌅",
+      "blurb": "The world's largest temple, its five towers silhouetted at dawn over the lotus pond.",
+      "at": [
+        13.4125,
+        103.867
+      ]
+    },
+    "AWG": {
+      "name": "Angkor Wat galleries and bas-reliefs",
+      "icon": "🛕",
+      "blurb": "Half a mile of carved bas-reliefs: battles, heavens and hells.",
+      "at": [
+        13.412,
+        103.8665
+      ]
+    },
+    "BAK": {
+      "name": "Bakan, the upper level",
+      "icon": "🛕",
+      "blurb": "Steep stairs to the central sanctuary.",
+      "at": [
+        13.4126,
+        103.8667
+      ]
+    },
+    "AWB": {
+      "name": "Angkor Wat by bike",
+      "icon": "🚲",
+      "blurb": "Cycle the temple moats.",
+      "at": [
+        13.41,
+        103.864
+      ]
+    },
+    "BAY": {
+      "name": "Bayon's faces",
+      "icon": "🗿",
+      "blurb": "Over 200 serene stone faces.",
+      "at": [
+        13.4412,
+        103.859
+      ]
+    },
+    "BAP": {
+      "name": "Baphuon",
+      "icon": "🛕",
+      "blurb": "A temple mountain.",
+      "at": [
+        13.4433,
+        103.8571
+      ]
+    },
+    "ELT": {
+      "name": "Terrace of the Elephants",
+      "icon": "🐘",
+      "blurb": "A carved royal terrace.",
+      "at": [
+        13.4465,
+        103.8585
+      ]
+    },
+    "LEP": {
+      "name": "Terrace of the Leper King",
+      "icon": "🗿",
+      "blurb": "A carved terrace.",
+      "at": [
+        13.4485,
+        103.858
+      ]
+    },
+    "PHI": {
+      "name": "Phimeanakas",
+      "icon": "🛕",
+      "blurb": "A palace temple.",
+      "at": [
+        13.446,
+        103.856
+      ]
+    },
+    "SGT": {
+      "name": "South Gate",
+      "icon": "🚪",
+      "blurb": "A face-topped gate.",
+      "at": [
+        13.429,
+        103.859
+      ]
+    },
+    "TAP": {
+      "name": "Ta Prohm",
+      "icon": "🌳",
+      "blurb": "Temple in tree roots.",
+      "at": [
+        13.435,
+        103.889
+      ]
+    },
+    "TAK": {
+      "name": "Ta Keo",
+      "icon": "🛕",
+      "blurb": "Unfinished temple.",
+      "at": [
+        13.444,
+        103.883
+      ]
+    },
+    "BKH": {
+      "name": "Banteay Kdei",
+      "icon": "🛕",
+      "blurb": "A monastery.",
+      "at": [
+        13.429,
+        103.898
+      ]
+    },
+    "SRS": {
+      "name": "Srah Srang",
+      "icon": "🏞️",
+      "blurb": "Royal pool.",
+      "at": [
+        13.431,
+        103.903
+      ]
+    },
+    "PHB": {
+      "name": "Phnom Bakheng at sunset",
+      "icon": "🌇",
+      "blurb": "Hilltop sunset.",
+      "at": [
+        13.424,
+        103.856
+      ]
+    },
+    "CHS": {
+      "name": "Chau Say Tevoda",
+      "icon": "🛕",
+      "blurb": "A small temple.",
+      "at": [
+        13.447,
+        103.874
+      ]
+    },
+    "THM": {
+      "name": "Thommanon",
+      "icon": "🛕",
+      "blurb": "A small temple.",
+      "at": [
+        13.448,
+        103.873
+      ]
+    },
+    "PRK": {
+      "name": "Preah Khan",
+      "icon": "🛕",
+      "blurb": "A sprawling temple.",
+      "at": [
+        13.462,
+        103.872
+      ]
+    },
+    "NEA": {
+      "name": "Neak Pean",
+      "icon": "🏞️",
+      "blurb": "Island temple.",
+      "at": [
+        13.462,
+        103.894
+      ]
+    },
+    "TAS": {
+      "name": "Ta Som",
+      "icon": "🌳",
+      "blurb": "Tree-wrapped gate.",
+      "at": [
+        13.464,
+        103.911
+      ]
+    },
+    "EMB": {
+      "name": "East Mebon",
+      "icon": "🐘",
+      "blurb": "Stone elephants.",
+      "at": [
+        13.447,
+        103.92
+      ]
+    },
+    "PRR": {
+      "name": "Pre Rup at sunset",
+      "icon": "🌇",
+      "blurb": "Sunset temple.",
+      "at": [
+        13.435,
+        103.921
+      ]
+    },
+    "BKG": {
+      "name": "Bakong",
+      "icon": "🛕",
+      "blurb": "Early pyramid.",
+      "at": [
+        13.337,
+        103.974
+      ]
+    },
+    "PKO": {
+      "name": "Preah Ko",
+      "icon": "🛕",
+      "blurb": "Brick towers.",
+      "at": [
+        13.345,
+        103.969
+      ]
+    },
+    "LOL": {
+      "name": "Lolei",
+      "icon": "🛕",
+      "blurb": "Island temple.",
+      "at": [
+        13.353,
+        103.972
+      ]
+    },
+    "BSR": {
+      "name": "Banteay Srei",
+      "icon": "🌸",
+      "blurb": "Pink sandstone carvings.",
+      "at": [
+        13.599,
+        103.963
+      ]
+    },
+    "KBS": {
+      "name": "Kbal Spean riverbed carvings",
+      "icon": "🪨",
+      "blurb": "River carvings.",
+      "at": [
+        13.68,
+        104.02
+      ]
+    },
+    "KUL": {
+      "name": "Phnom Kulen waterfall",
+      "icon": "💦",
+      "blurb": "Sacred mountain waterfall.",
+      "at": [
+        13.58,
+        104.11
+      ]
+    },
+    "BMA": {
+      "name": "Beng Mealea jungle temple",
+      "icon": "🌳",
+      "blurb": "Jungle ruin.",
+      "at": [
+        13.476,
+        104.238
+      ]
+    },
+    "KOH": {
+      "name": "Koh Ker pyramid",
+      "icon": "🛕",
+      "blurb": "A pyramid.",
+      "at": [
+        13.784,
+        104.537
+      ]
+    },
+    "PRV": {
+      "name": "Preah Vihear",
+      "icon": "⛰️",
+      "blurb": "Clifftop temple.",
+      "at": [
+        14.39,
+        104.68
+      ]
+    },
+    "PUB": {
+      "name": "Pub Street",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        13.3546,
+        103.855
+      ]
+    },
+    "ONM": {
+      "name": "Old Market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        13.353,
+        103.855
+      ]
+    },
+    "NIG": {
+      "name": "Angkor Night Market",
+      "icon": "🏮",
+      "blurb": "Night market.",
+      "at": [
+        13.352,
+        103.858
+      ]
+    },
+    "ART": {
+      "name": "Artisans Angkor",
+      "icon": "🪵",
+      "blurb": "Crafts.",
+      "at": [
+        13.357,
+        103.852
+      ]
+    },
+    "PHA": {
+      "name": "Phare, the Cambodian Circus",
+      "icon": "🤸",
+      "blurb": "Circus.",
+      "at": [
+        13.365,
+        103.845
+      ]
+    },
+    "APS": {
+      "name": "Apsara dance dinner",
+      "icon": "💃",
+      "blurb": "Dance.",
+      "at": [
+        13.36,
+        103.856
+      ]
+    },
+    "ANM": {
+      "name": "Angkor National Museum",
+      "icon": "🏛️",
+      "blurb": "Museum.",
+      "at": [
+        13.366,
+        103.86
+      ]
+    },
+    "WAR": {
+      "name": "War Museum",
+      "icon": "🪖",
+      "blurb": "War museum.",
+      "at": [
+        13.385,
+        103.835
+      ]
+    },
+    "WAT": {
+      "name": "Wat Preah Prom Rath",
+      "icon": "🛕",
+      "blurb": "A pagoda.",
+      "at": [
+        13.359,
+        103.857
+      ]
+    },
+    "ROY": {
+      "name": "Royal Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens.",
+      "at": [
+        13.362,
+        103.859
+      ]
+    },
+    "AMK": {
+      "name": "Fish amok cooking class",
+      "icon": "🍛",
+      "blurb": "Cooking class.",
+      "at": [
+        13.35,
+        103.86
+      ]
+    },
+    "MAS": {
+      "name": "Khmer massage",
+      "icon": "💆",
+      "blurb": "Massage.",
+      "at": [
+        13.354,
+        103.857
+      ]
+    },
+    "TON": {
+      "name": "Tonlé Sap floating village",
+      "icon": "🛶",
+      "blurb": "Floating village.",
+      "at": [
+        13.25,
+        103.83
+      ]
+    },
+    "KAM": {
+      "name": "Kampong Phluk stilt village",
+      "icon": "🏘️",
+      "blurb": "Stilt village.",
+      "at": [
+        13.2,
+        103.98
+      ]
+    },
+    "PRE": {
+      "name": "Prek Toal bird sanctuary",
+      "icon": "🐦",
+      "blurb": "Birds.",
+      "at": [
+        13.18,
+        103.65
+      ]
+    },
+    "QUA": {
+      "name": "Quad bike through rice fields",
+      "icon": "🏍️",
+      "blurb": "Quad bikes.",
+      "at": [
+        13.33,
+        103.85
+      ]
+    },
+    "SIL": {
+      "name": "Silk farm",
+      "icon": "🧵",
+      "blurb": "Silk farm.",
+      "at": [
+        13.37,
+        103.77
+      ]
+    },
+    "LAN": {
+      "name": "Landmine Museum",
+      "icon": "💣",
+      "blurb": "Landmine museum.",
+      "at": [
+        13.58,
+        103.95
+      ]
+    },
+    "BUT": {
+      "name": "Butterfly centre",
+      "icon": "🦋",
+      "blurb": "Butterflies.",
+      "at": [
+        13.57,
+        103.95
+      ]
+    },
+    "REP": {
+      "name": "Siem Reap Angkor Airport",
+      "icon": "✈️",
+      "blurb": "Siem Reap's airport.",
+      "at": [
+        13.37,
+        104.224
+      ]
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuk."
+    },
+    "$EBK": {
+      "name": "E-bike",
+      "icon": "🚲",
+      "blurb": "E-bike."
+    },
+    "$BAL": {
+      "name": "Angkor balloon",
+      "icon": "🎈",
+      "blurb": "Balloon."
+    },
+    "$BOA": {
+      "name": "Boat to Battambang",
+      "icon": "🛶",
+      "blurb": "Boat."
+    }
+  }
+}

@@ -6,8 +6,8 @@ export const meta = {
   className: 'EgyptDeck',
   title: 'Egypt',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -71,8 +71,8 @@ export const areas = {
     ['ABL', 'Abu Simbel sound and light', 0.5, 2, 'pm'],
   ],
   westernDesert: [
-    ['WHD', 'White Desert camping', 1, 2],
-    ['BLD', 'Black Desert', 1, 2],
+    ['WHD', 'White Desert camping', 1, 1],
+    ['BLD', 'Black Desert', 1, 1],
     ['BAH', 'Bahariya Oasis', 1, 2],
     ['DAK', 'Dakhla Oasis', 1, 2],
   ],
@@ -93,7 +93,7 @@ export const areas = {
     ['$FEL', 'Felucca', 0.5, 2],
     ['$FLT', 'Domestic flight', 0.5, 2],
     ['$MIC', 'Microbus', 0.5, 2],
-    ['$FER', 'Red Sea ferry', 0.5, 2],
+    ['$FER', 'Red Sea ferry', 0.5, 1],
   ],
 };
 

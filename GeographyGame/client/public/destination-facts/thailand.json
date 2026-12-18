@@ -1,0 +1,553 @@
+{
+  "deck": "thailand",
+  "title": "Thailand",
+  "tiles": {
+    "BKK": {
+      "name": "Suvarnabhumi Airport",
+      "icon": "✈️",
+      "blurb": "Bangkok's main airport.",
+      "at": [
+        13.69,
+        100.7501
+      ]
+    },
+    "GPA": {
+      "name": "Grand Palace",
+      "icon": "🏯",
+      "blurb": "Glittering royal palace and the Emerald Buddha.",
+      "at": [
+        13.75,
+        100.4913
+      ]
+    },
+    "WPH": {
+      "name": "Wat Pho",
+      "icon": "🛕",
+      "blurb": "A 46-meter reclining Buddha.",
+      "at": [
+        13.7465,
+        100.493
+      ]
+    },
+    "ARU": {
+      "name": "Wat Arun at sunset",
+      "icon": "🌇",
+      "blurb": "Porcelain spires at sunset.",
+      "at": [
+        13.7437,
+        100.4889
+      ]
+    },
+    "CHA": {
+      "name": "Chatuchak Weekend Market",
+      "icon": "🧺",
+      "blurb": "Huge weekend market.",
+      "at": [
+        13.7999,
+        100.55
+      ]
+    },
+    "YAO": {
+      "name": "Chinatown street food",
+      "icon": "🍜",
+      "blurb": "Chinatown food.",
+      "at": [
+        13.74,
+        100.51
+      ]
+    },
+    "ROF": {
+      "name": "Rooftop bar",
+      "icon": "🍸",
+      "blurb": "Rooftop bar.",
+      "at": [
+        13.722,
+        100.517
+      ]
+    },
+    "KSR": {
+      "name": "Khao San Road",
+      "icon": "🍺",
+      "blurb": "Backpacker street.",
+      "at": [
+        13.759,
+        100.497
+      ]
+    },
+    "DAM": {
+      "name": "Damnoen Saduak floating market",
+      "icon": "🛶",
+      "blurb": "Floating market.",
+      "at": [
+        13.52,
+        99.96
+      ]
+    },
+    "MAE": {
+      "name": "Maeklong railway market",
+      "icon": "🚂",
+      "blurb": "Railway market.",
+      "at": [
+        13.409,
+        99.999
+      ]
+    },
+    "AYU": {
+      "name": "Ayutthaya",
+      "icon": "🛕",
+      "blurb": "Ancient capital.",
+      "at": [
+        14.3532,
+        100.5689
+      ]
+    },
+    "KAN": {
+      "name": "Kanchanaburi and the River Kwai",
+      "icon": "🌉",
+      "blurb": "River Kwai bridge.",
+      "at": [
+        14.04,
+        99.503
+      ]
+    },
+    "ERW": {
+      "name": "Erawan Falls",
+      "icon": "💦",
+      "blurb": "Turquoise falls.",
+      "at": [
+        14.368,
+        99.144
+      ]
+    },
+    "KHY": {
+      "name": "Khao Yai",
+      "icon": "🐘",
+      "blurb": "Jungle park.",
+      "at": [
+        14.44,
+        101.37
+      ]
+    },
+    "SUK": {
+      "name": "Sukhothai",
+      "icon": "🗿",
+      "blurb": "Ancient ruins.",
+      "at": [
+        17.02,
+        99.703
+      ]
+    },
+    "LOP": {
+      "name": "Lopburi monkeys",
+      "icon": "🐒",
+      "blurb": "Monkey temple.",
+      "at": [
+        14.803,
+        100.614
+      ]
+    },
+    "CNX": {
+      "name": "Chiang Mai Airport",
+      "icon": "✈️",
+      "blurb": "Chiang Mai's airport.",
+      "at": [
+        18.7668,
+        98.9626
+      ]
+    },
+    "DSU": {
+      "name": "Doi Suthep",
+      "icon": "🛕",
+      "blurb": "Mountain temple.",
+      "at": [
+        18.8048,
+        98.9216
+      ]
+    },
+    "CMO": {
+      "name": "Chiang Mai old city temples",
+      "icon": "🛕",
+      "blurb": "Old city temples.",
+      "at": [
+        18.788,
+        98.985
+      ]
+    },
+    "NBZ": {
+      "name": "Chiang Mai Night Bazaar",
+      "icon": "🏮",
+      "blurb": "Night bazaar.",
+      "at": [
+        18.785,
+        99
+      ]
+    },
+    "ELE": {
+      "name": "Elephant sanctuary",
+      "icon": "🐘",
+      "blurb": "Elephant sanctuary.",
+      "at": [
+        19.21,
+        98.86
+      ]
+    },
+    "DIN": {
+      "name": "Doi Inthanon",
+      "icon": "🏔️",
+      "blurb": "Highest peak.",
+      "at": [
+        18.588,
+        98.487
+      ]
+    },
+    "WRK": {
+      "name": "Chiang Rai's White Temple",
+      "icon": "🤍",
+      "blurb": "White temple.",
+      "at": [
+        19.824,
+        99.763
+      ]
+    },
+    "GOL": {
+      "name": "Golden Triangle",
+      "icon": "🔺",
+      "blurb": "Three-border point.",
+      "at": [
+        20.355,
+        100.082
+      ]
+    },
+    "PAI": {
+      "name": "Pai",
+      "icon": "🏞️",
+      "blurb": "Hippie valley.",
+      "at": [
+        19.359,
+        98.441
+      ]
+    },
+    "MHS": {
+      "name": "Mae Hong Son loop",
+      "icon": "🏍️",
+      "blurb": "Mountain loop.",
+      "at": [
+        19.302,
+        97.965
+      ]
+    },
+    "YIP": {
+      "name": "Yi Peng lanterns",
+      "icon": "🏮",
+      "blurb": "Lantern festival.",
+      "at": [
+        18.79,
+        98.99
+      ]
+    },
+    "PHR": {
+      "name": "Phanom Rung",
+      "icon": "🛕",
+      "blurb": "Khmer temple.",
+      "at": [
+        14.532,
+        102.94
+      ]
+    },
+    "KHO": {
+      "name": "Khon Kaen",
+      "icon": "🏙️",
+      "blurb": "Isan city.",
+      "at": [
+        16.432,
+        102.823
+      ]
+    },
+    "MEK": {
+      "name": "Mekong at Nong Khai",
+      "icon": "🏞️",
+      "blurb": "Mekong riverside.",
+      "at": [
+        17.878,
+        102.742
+      ]
+    },
+    "PAT": {
+      "name": "Pattaya",
+      "icon": "🏖️",
+      "blurb": "Beach city.",
+      "at": [
+        12.9236,
+        100.8825
+      ]
+    },
+    "KSA": {
+      "name": "Ko Samet",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        12.57,
+        101.45
+      ]
+    },
+    "KCH": {
+      "name": "Ko Chang",
+      "icon": "🏝️",
+      "blurb": "Jungle island.",
+      "at": [
+        12.05,
+        102.33
+      ]
+    },
+    "USM": {
+      "name": "Koh Samui Airport",
+      "icon": "✈️",
+      "blurb": "Samui's airport.",
+      "at": [
+        9.5478,
+        100.0623
+      ]
+    },
+    "SAM": {
+      "name": "Koh Samui beaches",
+      "icon": "🏖️",
+      "blurb": "Beaches.",
+      "at": [
+        9.53,
+        100.06
+      ]
+    },
+    "BIG": {
+      "name": "Big Buddha, Samui",
+      "icon": "🗿",
+      "blurb": "Big Buddha.",
+      "at": [
+        9.57,
+        100.06
+      ]
+    },
+    "FMP": {
+      "name": "Full Moon Party on Ko Pha Ngan",
+      "icon": "🌕",
+      "blurb": "Full moon party.",
+      "at": [
+        9.677,
+        100.067
+      ]
+    },
+    "KTA": {
+      "name": "Ko Tao diving",
+      "icon": "🤿",
+      "blurb": "Diving.",
+      "at": [
+        10.095,
+        99.84
+      ]
+    },
+    "ANG": {
+      "name": "Ang Thong Marine Park",
+      "icon": "🏝️",
+      "blurb": "Marine park.",
+      "at": [
+        9.63,
+        99.67
+      ]
+    },
+    "HUA": {
+      "name": "Hua Hin",
+      "icon": "🏖️",
+      "blurb": "Royal beach town.",
+      "at": [
+        12.5684,
+        99.9577
+      ]
+    },
+    "HKT": {
+      "name": "Phuket Airport",
+      "icon": "✈️",
+      "blurb": "Phuket's airport.",
+      "at": [
+        8.1132,
+        98.3169
+      ]
+    },
+    "PAO": {
+      "name": "Patong Beach",
+      "icon": "🏖️",
+      "blurb": "Party beach.",
+      "at": [
+        7.896,
+        98.296
+      ]
+    },
+    "PHO": {
+      "name": "Phuket Old Town",
+      "icon": "🏘️",
+      "blurb": "Shophouses.",
+      "at": [
+        7.884,
+        98.388
+      ]
+    },
+    "BBU": {
+      "name": "Big Buddha, Phuket",
+      "icon": "🗿",
+      "blurb": "Hilltop Buddha.",
+      "at": [
+        7.827,
+        98.313
+      ]
+    },
+    "PNG": {
+      "name": "Phang Nga Bay and James Bond Island",
+      "icon": "🪨",
+      "blurb": "Limestone bay.",
+      "at": [
+        8.275,
+        98.501
+      ]
+    },
+    "PHI": {
+      "name": "Phi Phi Islands",
+      "icon": "🏝️",
+      "blurb": "Islands.",
+      "at": [
+        7.74,
+        98.77
+      ]
+    },
+    "MAY": {
+      "name": "Maya Bay",
+      "icon": "🏖️",
+      "blurb": "The Beach.",
+      "at": [
+        7.678,
+        98.766
+      ]
+    },
+    "RAI": {
+      "name": "Railay climbing",
+      "icon": "🧗",
+      "blurb": "Climbing.",
+      "at": [
+        8.011,
+        98.838
+      ]
+    },
+    "KRA": {
+      "name": "Krabi's Ao Nang",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        8.036,
+        98.823
+      ]
+    },
+    "HON": {
+      "name": "Hong Islands kayak",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        8.08,
+        98.68
+      ]
+    },
+    "SIM": {
+      "name": "Similan Islands dive",
+      "icon": "🤿",
+      "blurb": "Diving.",
+      "at": [
+        8.65,
+        97.65
+      ]
+    },
+    "KLA": {
+      "name": "Ko Lanta",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        7.62,
+        99.05
+      ]
+    },
+    "KLI": {
+      "name": "Ko Lipe",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        6.49,
+        99.3
+      ]
+    },
+    "KHS": {
+      "name": "Khao Sok jungle lake",
+      "icon": "🏞️",
+      "blurb": "Jungle lake.",
+      "at": [
+        8.92,
+        98.53
+      ]
+    },
+    "MUA": {
+      "name": "Muay Thai fight",
+      "icon": "🥊",
+      "blurb": "Muay Thai.",
+      "at": [
+        13.757,
+        100.505
+      ]
+    },
+    "COO": {
+      "name": "Thai cooking class",
+      "icon": "🍲",
+      "blurb": "Cooking class.",
+      "at": [
+        13.73,
+        100.53
+      ]
+    },
+    "MAS": {
+      "name": "Thai massage",
+      "icon": "💆",
+      "blurb": "Massage.",
+      "at": [
+        13.747,
+        100.494
+      ]
+    },
+    "SON": {
+      "name": "Songkran water festival",
+      "icon": "💦",
+      "blurb": "Water festival.",
+      "at": [
+        13.758,
+        100.498
+      ]
+    },
+    "$SLP": {
+      "name": "Sleeper train",
+      "icon": "🚂",
+      "blurb": "Sleeper."
+    },
+    "$FER": {
+      "name": "Island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$LTB": {
+      "name": "Long-tail boat",
+      "icon": "🛶",
+      "blurb": "Long-tail boat."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuk."
+    }
+  }
+}

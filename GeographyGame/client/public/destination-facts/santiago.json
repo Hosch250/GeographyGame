@@ -1,0 +1,431 @@
+{
+  "deck": "santiago",
+  "title": "Santiago",
+  "tiles": {
+    "PDA": {
+      "name": "Plaza de Armas",
+      "icon": "🏛️",
+      "blurb": "Santiago's palm-shaded main square, founded in 1541.",
+      "at": [
+        -33.4378,
+        -70.6505
+      ]
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "A neoclassical cathedral on the square.",
+      "at": [
+        -33.4375,
+        -70.6515
+      ]
+    },
+    "PCM": {
+      "name": "Pre-Columbian Art Museum",
+      "icon": "🏺",
+      "blurb": "Pre-Columbian art from across the Americas.",
+      "at": [
+        -33.439,
+        -70.652
+      ]
+    },
+    "MON": {
+      "name": "La Moneda Palace",
+      "icon": "🏛️",
+      "blurb": "The presidential palace.",
+      "at": [
+        -33.443,
+        -70.6538
+      ]
+    },
+    "GUA": {
+      "name": "La Moneda changing of the guard",
+      "icon": "💂",
+      "blurb": "Changing of the guard.",
+      "at": [
+        -33.4425,
+        -70.6535
+      ]
+    },
+    "CEN": {
+      "name": "Mercado Central seafood",
+      "icon": "🦀",
+      "blurb": "Seafood market.",
+      "at": [
+        -33.4335,
+        -70.651
+      ]
+    },
+    "VEG": {
+      "name": "La Vega market",
+      "icon": "🧺",
+      "blurb": "Produce market.",
+      "at": [
+        -33.429,
+        -70.649
+      ]
+    },
+    "CSL": {
+      "name": "Cerro Santa Lucía",
+      "icon": "⛰️",
+      "blurb": "A hilltop park.",
+      "at": [
+        -33.44,
+        -70.6435
+      ]
+    },
+    "MBA": {
+      "name": "Museo de Bellas Artes",
+      "icon": "🖼️",
+      "blurb": "Fine arts.",
+      "at": [
+        -33.4345,
+        -70.643
+      ]
+    },
+    "LAS": {
+      "name": "Lastarria",
+      "icon": "☕",
+      "blurb": "A café district.",
+      "at": [
+        -33.438,
+        -70.64
+      ]
+    },
+    "MEM": {
+      "name": "Museum of Memory and Human Rights",
+      "icon": "🕯️",
+      "blurb": "Dictatorship memorial.",
+      "at": [
+        -33.4398,
+        -70.6797
+      ]
+    },
+    "PIS": {
+      "name": "Pisco sour",
+      "icon": "🍸",
+      "blurb": "Pisco sour.",
+      "at": [
+        -33.437,
+        -70.641
+      ]
+    },
+    "TER": {
+      "name": "Terremoto at La Piojera",
+      "icon": "🍺",
+      "blurb": "The 'earthquake' drink.",
+      "at": [
+        -33.446,
+        -70.668
+      ]
+    },
+    "SCR": {
+      "name": "Cerro San Cristóbal",
+      "icon": "⛪",
+      "blurb": "A hill with a Virgin.",
+      "at": [
+        -33.425,
+        -70.633
+      ]
+    },
+    "FUN": {
+      "name": "San Cristóbal funicular and cable car",
+      "icon": "🚡",
+      "blurb": "Funicular.",
+      "at": [
+        -33.429,
+        -70.634
+      ]
+    },
+    "CHA": {
+      "name": "La Chascona, Neruda's house",
+      "icon": "🏠",
+      "blurb": "Neruda's house.",
+      "at": [
+        -33.431,
+        -70.6345
+      ]
+    },
+    "BEL": {
+      "name": "Bellavista nightlife",
+      "icon": "🍺",
+      "blurb": "Nightlife.",
+      "at": [
+        -33.432,
+        -70.635
+      ]
+    },
+    "PAT": {
+      "name": "Patio Bellavista",
+      "icon": "🍽️",
+      "blurb": "Restaurants.",
+      "at": [
+        -33.433,
+        -70.634
+      ]
+    },
+    "COS": {
+      "name": "Gran Torre Costanera Sky",
+      "icon": "🏙️",
+      "blurb": "Tallest tower.",
+      "at": [
+        -33.417,
+        -70.606
+      ]
+    },
+    "PRO": {
+      "name": "Providencia cafés",
+      "icon": "☕",
+      "blurb": "Cafés.",
+      "at": [
+        -33.426,
+        -70.615
+      ]
+    },
+    "PAR": {
+      "name": "Parque Bicentenario",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        -33.4,
+        -70.6
+      ]
+    },
+    "PAF": {
+      "name": "Pueblito Los Dominicos crafts",
+      "icon": "🧺",
+      "blurb": "Crafts village.",
+      "at": [
+        -33.408,
+        -70.54
+      ]
+    },
+    "BIT": {
+      "name": "Barrio Italia",
+      "icon": "🛍️",
+      "blurb": "Design shops.",
+      "at": [
+        -33.447,
+        -70.622
+      ]
+    },
+    "MAI": {
+      "name": "Maipo Valley winery",
+      "icon": "🍷",
+      "blurb": "Winery.",
+      "at": [
+        -33.62,
+        -70.58
+      ]
+    },
+    "CON": {
+      "name": "Concha y Toro",
+      "icon": "🍷",
+      "blurb": "A famous winery.",
+      "at": [
+        -33.633,
+        -70.577
+      ]
+    },
+    "SAN": {
+      "name": "Santa Rita winery",
+      "icon": "🍷",
+      "blurb": "Winery.",
+      "at": [
+        -33.71,
+        -70.65
+      ]
+    },
+    "CAS": {
+      "name": "Casablanca Valley",
+      "icon": "🍷",
+      "blurb": "White wine valley.",
+      "at": [
+        -33.32,
+        -71.41
+      ]
+    },
+    "COL": {
+      "name": "Colchagua Valley",
+      "icon": "🍷",
+      "blurb": "Red wine valley.",
+      "at": [
+        -34.64,
+        -71.37
+      ]
+    },
+    "CDM": {
+      "name": "Cajón del Maipo",
+      "icon": "🏞️",
+      "blurb": "A canyon.",
+      "at": [
+        -33.65,
+        -70.35
+      ]
+    },
+    "EMB": {
+      "name": "El Yeso reservoir",
+      "icon": "🏞️",
+      "blurb": "Turquoise reservoir.",
+      "at": [
+        -33.68,
+        -70.09
+      ]
+    },
+    "BMH": {
+      "name": "Baños Morales hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -33.84,
+        -70.05
+      ]
+    },
+    "VAL": {
+      "name": "Valle Nevado skiing",
+      "icon": "⛷️",
+      "blurb": "Skiing.",
+      "at": [
+        -33.357,
+        -70.249
+      ]
+    },
+    "FAR": {
+      "name": "Farellones",
+      "icon": "⛷️",
+      "blurb": "Ski village.",
+      "at": [
+        -33.35,
+        -70.32
+      ]
+    },
+    "POR": {
+      "name": "Portillo",
+      "icon": "⛷️",
+      "blurb": "A lake ski resort.",
+      "at": [
+        -32.835,
+        -70.13
+      ]
+    },
+    "HOR": {
+      "name": "Horseback ride in the Andes",
+      "icon": "🐎",
+      "blurb": "Horse ride.",
+      "at": [
+        -33.58,
+        -70.4
+      ]
+    },
+    "LCA": {
+      "name": "La Campana park",
+      "icon": "🌴",
+      "blurb": "Palm park.",
+      "at": [
+        -32.95,
+        -71.13
+      ]
+    },
+    "VAP": {
+      "name": "Valparaíso's ascensores",
+      "icon": "🚞",
+      "blurb": "Funiculars.",
+      "at": [
+        -33.042,
+        -71.628
+      ]
+    },
+    "ART": {
+      "name": "Valparaíso street art",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        -33.043,
+        -71.623
+      ]
+    },
+    "SEB": {
+      "name": "La Sebastiana, Neruda's house",
+      "icon": "🏠",
+      "blurb": "Neruda's house.",
+      "at": [
+        -33.052,
+        -71.62
+      ]
+    },
+    "VIN": {
+      "name": "Viña del Mar",
+      "icon": "🏖️",
+      "blurb": "Beach city.",
+      "at": [
+        -33.0245,
+        -71.5518
+      ]
+    },
+    "ISN": {
+      "name": "Isla Negra",
+      "icon": "🏠",
+      "blurb": "Neruda's sea house.",
+      "at": [
+        -33.44,
+        -71.685
+      ]
+    },
+    "ZAP": {
+      "name": "Zapallar",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        -32.553,
+        -71.46
+      ]
+    },
+    "POM": {
+      "name": "Pomaire pottery",
+      "icon": "🏺",
+      "blurb": "Pottery village.",
+      "at": [
+        -33.65,
+        -71.16
+      ]
+    },
+    "SCL": {
+      "name": "Santiago Airport",
+      "icon": "✈️",
+      "blurb": "Santiago's airport.",
+      "at": [
+        -33.393,
+        -70.7858
+      ]
+    },
+    "COO": {
+      "name": "Colo-Colo match",
+      "icon": "⚽",
+      "blurb": "Football.",
+      "at": [
+        -33.5065,
+        -70.606
+      ]
+    },
+    "$MET": {
+      "name": "Santiago Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$BUS": {
+      "name": "Turbus to the coast",
+      "icon": "🚌",
+      "blurb": "Coach."
+    },
+    "$TEL": {
+      "name": "Teleférico",
+      "icon": "🚡",
+      "blurb": "Cable car."
+    },
+    "$BIK": {
+      "name": "Bike",
+      "icon": "🚲",
+      "blurb": "Bike."
+    }
+  }
+}

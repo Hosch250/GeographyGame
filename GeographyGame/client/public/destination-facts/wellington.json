@@ -1,0 +1,458 @@
+{
+  "deck": "wellington",
+  "title": "Wellington",
+  "tiles": {
+    "TEP": {
+      "name": "Te Papa",
+      "icon": "🏛️",
+      "blurb": "New Zealand's national museum on the waterfront.",
+      "at": [
+        -41.2905,
+        174.782
+      ]
+    },
+    "WAT": {
+      "name": "Waterfront walk",
+      "icon": "🚶",
+      "blurb": "A harborside promenade of sculpture and cafés.",
+      "at": [
+        -41.288,
+        174.78
+      ]
+    },
+    "JUM": {
+      "name": "Jumping platform",
+      "icon": "🤸",
+      "blurb": "Harbor jumping platform.",
+      "at": [
+        -41.2885,
+        174.7795
+      ]
+    },
+    "ORI": {
+      "name": "Oriental Bay",
+      "icon": "🏖️",
+      "blurb": "City beach.",
+      "at": [
+        -41.292,
+        174.792
+      ]
+    },
+    "FRA": {
+      "name": "Frank Kitts Park",
+      "icon": "🌳",
+      "blurb": "Waterfront park.",
+      "at": [
+        -41.286,
+        174.779
+      ]
+    },
+    "HAR": {
+      "name": "Harbour kayak",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        -41.2895,
+        174.783
+      ]
+    },
+    "MUS": {
+      "name": "Wellington Museum",
+      "icon": "🏛️",
+      "blurb": "City museum.",
+      "at": [
+        -41.286,
+        174.7785
+      ]
+    },
+    "CIT": {
+      "name": "City Gallery",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        -41.289,
+        174.777
+      ]
+    },
+    "CUB": {
+      "name": "Cuba Street",
+      "icon": "🎨",
+      "blurb": "Bohemian street.",
+      "at": [
+        -41.294,
+        174.775
+      ]
+    },
+    "BEE": {
+      "name": "Craft beer crawl",
+      "icon": "🍺",
+      "blurb": "Craft beer.",
+      "at": [
+        -41.2945,
+        174.776
+      ]
+    },
+    "COF": {
+      "name": "Flat white",
+      "icon": "☕",
+      "blurb": "Flat white.",
+      "at": [
+        -41.29,
+        174.776
+      ]
+    },
+    "COU": {
+      "name": "Courtenay Place nights",
+      "icon": "🍸",
+      "blurb": "Nightlife.",
+      "at": [
+        -41.2935,
+        174.78
+      ]
+    },
+    "BPT": {
+      "name": "Beehive Parliament tour",
+      "icon": "🐝",
+      "blurb": "Beehive parliament.",
+      "at": [
+        -41.2785,
+        174.7765
+      ]
+    },
+    "OSP": {
+      "name": "Old St Paul's",
+      "icon": "⛪",
+      "blurb": "Wooden church.",
+      "at": [
+        -41.277,
+        174.779
+      ]
+    },
+    "NLB": {
+      "name": "National Library",
+      "icon": "📚",
+      "blurb": "Library.",
+      "at": [
+        -41.277,
+        174.778
+      ]
+    },
+    "EMB": {
+      "name": "Embassy Theatre",
+      "icon": "🎬",
+      "blurb": "Film theatre.",
+      "at": [
+        -41.294,
+        174.784
+      ]
+    },
+    "NIG": {
+      "name": "Night market",
+      "icon": "🏮",
+      "blurb": "Night market.",
+      "at": [
+        -41.293,
+        174.7755
+      ]
+    },
+    "FOO": {
+      "name": "Food truck lane",
+      "icon": "🚚",
+      "blurb": "Food trucks.",
+      "at": [
+        -41.292,
+        174.7765
+      ]
+    },
+    "CCM": {
+      "name": "Cable Car Museum",
+      "icon": "🚞",
+      "blurb": "Cable car museum.",
+      "at": [
+        -41.285,
+        174.767
+      ]
+    },
+    "BOT": {
+      "name": "Botanic Garden",
+      "icon": "🌺",
+      "blurb": "Gardens.",
+      "at": [
+        -41.283,
+        174.767
+      ]
+    },
+    "SPA": {
+      "name": "Space Place observatory",
+      "icon": "🔭",
+      "blurb": "Observatory.",
+      "at": [
+        -41.2845,
+        174.7665
+      ]
+    },
+    "VIC": {
+      "name": "Mount Victoria Lookout",
+      "icon": "⛰️",
+      "blurb": "Lookout.",
+      "at": [
+        -41.296,
+        174.794
+      ]
+    },
+    "ZEA": {
+      "name": "Zealandia sanctuary",
+      "icon": "🐦",
+      "blurb": "Bird sanctuary.",
+      "at": [
+        -41.29,
+        174.753
+      ]
+    },
+    "ZEN": {
+      "name": "Zealandia night tour",
+      "icon": "🌙",
+      "blurb": "Night tour.",
+      "at": [
+        -41.291,
+        174.752
+      ]
+    },
+    "ZOO": {
+      "name": "Wellington Zoo",
+      "icon": "🦒",
+      "blurb": "Zoo.",
+      "at": [
+        -41.319,
+        174.784
+      ]
+    },
+    "WRI": {
+      "name": "Wrights Hill Fortress",
+      "icon": "🕳️",
+      "blurb": "Fortress tunnels.",
+      "at": [
+        -41.3,
+        174.73
+      ]
+    },
+    "WET": {
+      "name": "Wētā Workshop",
+      "icon": "🧌",
+      "blurb": "Film workshop.",
+      "at": [
+        -41.306,
+        174.824
+      ]
+    },
+    "LOT": {
+      "name": "Lord of the Rings filming spots",
+      "icon": "🧙",
+      "blurb": "Film spots.",
+      "at": [
+        -41.299,
+        174.796
+      ]
+    },
+    "KIL": {
+      "name": "Kelburn tunnel and Hobbit hideout",
+      "icon": "🕳️",
+      "blurb": "Hobbit hideout.",
+      "at": [
+        -41.298,
+        174.795
+      ]
+    },
+    "RED": {
+      "name": "Red Rocks seal colony",
+      "icon": "🦭",
+      "blurb": "Seal colony.",
+      "at": [
+        -41.355,
+        174.73
+      ]
+    },
+    "ISL": {
+      "name": "Island Bay",
+      "icon": "🏖️",
+      "blurb": "Bay.",
+      "at": [
+        -41.346,
+        174.769
+      ]
+    },
+    "LYA": {
+      "name": "Lyall Bay surf",
+      "icon": "🏄",
+      "blurb": "Surf.",
+      "at": [
+        -41.327,
+        174.795
+      ]
+    },
+    "PLI": {
+      "name": "Plimmer Steps",
+      "icon": "🪜",
+      "blurb": "Old steps.",
+      "at": [
+        -41.285,
+        174.776
+      ]
+    },
+    "SOM": {
+      "name": "Matiu/Somes Island",
+      "icon": "🏝️",
+      "blurb": "Harbor island.",
+      "at": [
+        -41.258,
+        174.865
+      ]
+    },
+    "EAS": {
+      "name": "Eastbourne",
+      "icon": "🏘️",
+      "blurb": "Bay village.",
+      "at": [
+        -41.292,
+        174.9
+      ]
+    },
+    "PEN": {
+      "name": "Pencarrow Lighthouse",
+      "icon": "🗼",
+      "blurb": "Lighthouse.",
+      "at": [
+        -41.36,
+        174.85
+      ]
+    },
+    "MAK": {
+      "name": "Makara wind farm walk",
+      "icon": "🌬️",
+      "blurb": "Wind farm.",
+      "at": [
+        -41.26,
+        174.64
+      ]
+    },
+    "MAR": {
+      "name": "Martinborough wineries",
+      "icon": "🍷",
+      "blurb": "Pinot noir.",
+      "at": [
+        -41.214,
+        175.459
+      ]
+    },
+    "CAP": {
+      "name": "Cape Palliser seals",
+      "icon": "🦭",
+      "blurb": "Seals and lighthouse.",
+      "at": [
+        -41.611,
+        175.29
+      ]
+    },
+    "PUT": {
+      "name": "Putangirua Pinnacles",
+      "icon": "🪨",
+      "blurb": "Rock pinnacles.",
+      "at": [
+        -41.45,
+        175.23
+      ]
+    },
+    "PUK": {
+      "name": "Pūkaha wildlife centre",
+      "icon": "🥝",
+      "blurb": "Wildlife centre.",
+      "at": [
+        -40.73,
+        175.64
+      ]
+    },
+    "KAP": {
+      "name": "Kapiti Island",
+      "icon": "🏝️",
+      "blurb": "Bird island.",
+      "at": [
+        -40.85,
+        174.92
+      ]
+    },
+    "OTA": {
+      "name": "Ōtaki",
+      "icon": "🏘️",
+      "blurb": "Town.",
+      "at": [
+        -40.75,
+        175.14
+      ]
+    },
+    "PIC": {
+      "name": "Picton",
+      "icon": "⛴️",
+      "blurb": "Ferry town.",
+      "at": [
+        -41.29,
+        174.006
+      ]
+    },
+    "MSO": {
+      "name": "Marlborough Sounds",
+      "icon": "🏞️",
+      "blurb": "Sounds.",
+      "at": [
+        -41.1,
+        174.1
+      ]
+    },
+    "MWN": {
+      "name": "Marlborough wineries",
+      "icon": "🍷",
+      "blurb": "Sauvignon blanc.",
+      "at": [
+        -41.51,
+        173.8
+      ]
+    },
+    "KAI": {
+      "name": "Kaikōura whales",
+      "icon": "🐋",
+      "blurb": "Whales.",
+      "at": [
+        -42.4,
+        173.68
+      ]
+    },
+    "WLG": {
+      "name": "Wellington Airport",
+      "icon": "✈️",
+      "blurb": "Wellington's airport.",
+      "at": [
+        -41.3272,
+        174.8053
+      ]
+    },
+    "$CCR": {
+      "name": "Wellington Cable Car",
+      "icon": "🚞",
+      "blurb": "Cable car."
+    },
+    "$INT": {
+      "name": "Interislander ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$FER": {
+      "name": "East by West ferry",
+      "icon": "⛴️",
+      "blurb": "Harbor ferry."
+    },
+    "$TRN": {
+      "name": "Metlink train",
+      "icon": "🚆",
+      "blurb": "Train."
+    }
+  }
+}

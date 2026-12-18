@@ -6,8 +6,8 @@ export const meta = {
   className: 'PortugalDeck',
   title: 'Portugal',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.6 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -65,7 +65,7 @@ export const areas = {
     ['EVO', 'Évora', 1, 2],
     ['MON', 'Monsaraz', 1, 2],
     ['MAR', 'Marvão', 1, 2],
-    ['ELV', 'Elvas', 1, 2],
+    ['ELV', 'Elvas', 1, 1],
     ['COM', 'Comporta', 1, 2],
   ],
   algarve: [
@@ -80,16 +80,16 @@ export const areas = {
   ],
   islands: [
     ['FNC', 'Madeira\'s Funchal', 1, 2],
-    ['LEV', 'Madeira levada walk', 1, 2],
-    ['PIC', 'Pico do Arieiro', 1, 2],
+    ['LEV', 'Madeira levada walk', 1, 1],
+    ['PIC', 'Pico do Arieiro', 1, 1],
     ['AZO', 'Azores\'s Sete Cidades', 1, 2],
-    ['WHA', 'Azores whale watching', 1, 2],
+    ['WHA', 'Azores whale watching', 1, 1],
   ],
   transport: [
     ['$ALF', 'Alfa Pendular train', 0.5, 2],
     ['$CPT', 'CP regional train', 0.5, 2],
     ['$CAR', 'Rental car', 0.5, 2],
-    ['$DRB', 'Douro river boat', 0.5, 2],
+    ['$DRB', 'Douro river boat', 0.5, 1],
     ['$FLT', 'Flight to the islands', 0.5, 2],
   ],
 };

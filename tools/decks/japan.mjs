@@ -6,18 +6,18 @@ export const meta = {
   className: 'JapanDeck',
   title: 'Japan',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   tokyo: [
-    ['NRT', 'Narita Airport', 0.5, 2],
-    ['HND', 'Haneda Airport', 0.5, 2],
-    ['SHB', 'Shibuya Crossing', 0.5, 2],
-    ['SEN', 'Sensō-ji, Asakusa', 0.5, 2],
+    ['NRT', 'Narita Airport', 0.5, 3],
+    ['HND', 'Haneda Airport', 0.5, 3],
+    ['SHB', 'Shibuya Crossing', 0.5, 3],
+    ['SEN', 'Sensō-ji, Asakusa', 0.5, 3],
     ['MEI', 'Meiji Shrine', 0.5, 2],
-    ['SKT', 'Tokyo Skytree', 0.5, 2],
+    ['SKT', 'Tokyo Skytree', 0.5, 3],
     ['TSU', 'Tsukiji Outer Market', 0.5, 2, 'am'],
     ['SHJ', 'Shinjuku at night', 0.5, 2, 'pm'],
     ['AKI', 'Akihabara', 0.5, 2],
@@ -90,7 +90,7 @@ export const areas = {
     ['KAR', 'Karaoke', 0.5, 2, 'pm'],
   ],
   transport: [
-    ['$SHI', 'Shinkansen', 0.5, 2],
+    ['$SHI', 'Shinkansen', 0.5, 3],
     ['$JRP', 'JR Pass local train', 0.5, 2],
     ['$FER', 'Ferry', 0.5, 2],
     ['$FLT', 'Domestic flight', 0.5, 2],

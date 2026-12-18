@@ -1,0 +1,607 @@
+{
+  "deck": "switzerland",
+  "title": "Switzerland",
+  "tiles": {
+    "ZRH": {
+      "name": "Zurich Airport",
+      "icon": "✈️",
+      "blurb": "Zurich's airport.",
+      "at": [
+        47.4582,
+        8.5555
+      ]
+    },
+    "ZAL": {
+      "name": "Zurich Altstadt",
+      "icon": "🏘️",
+      "blurb": "Guildhalls and church spires along the Limmat.",
+      "at": [
+        47.3717,
+        8.5423
+      ]
+    },
+    "BAH": {
+      "name": "Bahnhofstrasse",
+      "icon": "🛍️",
+      "blurb": "A luxury shopping street.",
+      "at": [
+        47.3725,
+        8.539
+      ]
+    },
+    "LAK": {
+      "name": "Lake Zurich swim",
+      "icon": "🏊",
+      "blurb": "Lake swim.",
+      "at": [
+        47.355,
+        8.544
+      ]
+    },
+    "UET": {
+      "name": "Uetliberg",
+      "icon": "⛰️",
+      "blurb": "City hilltop.",
+      "at": [
+        47.3497,
+        8.4919
+      ]
+    },
+    "KHZ": {
+      "name": "Kunsthaus Zürich",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        47.3703,
+        8.5481
+      ]
+    },
+    "LIN": {
+      "name": "Lindt Home of Chocolate",
+      "icon": "🍫",
+      "blurb": "Chocolate.",
+      "at": [
+        47.317,
+        8.554
+      ]
+    },
+    "RHF": {
+      "name": "Rhine Falls",
+      "icon": "💦",
+      "blurb": "Europe's biggest falls.",
+      "at": [
+        47.6778,
+        8.6153
+      ]
+    },
+    "STE": {
+      "name": "Stein am Rhein",
+      "icon": "🏘️",
+      "blurb": "Painted town.",
+      "at": [
+        47.66,
+        8.859
+      ]
+    },
+    "LUZ": {
+      "name": "Lucerne's Chapel Bridge",
+      "icon": "🌉",
+      "blurb": "Covered bridge.",
+      "at": [
+        47.0517,
+        8.3075
+      ]
+    },
+    "TRA": {
+      "name": "Swiss Museum of Transport",
+      "icon": "🚂",
+      "blurb": "Transport museum.",
+      "at": [
+        47.0525,
+        8.336
+      ]
+    },
+    "LIO": {
+      "name": "Lion Monument",
+      "icon": "🦁",
+      "blurb": "Dying lion.",
+      "at": [
+        47.0585,
+        8.3105
+      ]
+    },
+    "PIL": {
+      "name": "Mount Pilatus",
+      "icon": "🚞",
+      "blurb": "Steepest cog railway.",
+      "at": [
+        46.979,
+        8.255
+      ]
+    },
+    "RIG": {
+      "name": "Mount Rigi",
+      "icon": "⛰️",
+      "blurb": "Lake views.",
+      "at": [
+        47.0567,
+        8.485
+      ]
+    },
+    "TIT": {
+      "name": "Mount Titlis",
+      "icon": "🏔️",
+      "blurb": "Glacier peak.",
+      "at": [
+        46.772,
+        8.437
+      ]
+    },
+    "STO": {
+      "name": "Stoos ridge",
+      "icon": "⛰️",
+      "blurb": "Ridge hike.",
+      "at": [
+        46.977,
+        8.662
+      ]
+    },
+    "ENG": {
+      "name": "Engelberg",
+      "icon": "🏔️",
+      "blurb": "Abbey village.",
+      "at": [
+        46.82,
+        8.408
+      ]
+    },
+    "INT": {
+      "name": "Interlaken",
+      "icon": "🏞️",
+      "blurb": "Between two lakes.",
+      "at": [
+        46.6863,
+        7.8632
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding over Interlaken",
+      "icon": "🪂",
+      "blurb": "Paragliding.",
+      "at": [
+        46.69,
+        7.85
+      ]
+    },
+    "JUN": {
+      "name": "Jungfraujoch",
+      "icon": "🏔️",
+      "blurb": "Top of Europe.",
+      "at": [
+        46.5475,
+        7.9853
+      ]
+    },
+    "GRI": {
+      "name": "Grindelwald First",
+      "icon": "🚡",
+      "blurb": "Cliff walk.",
+      "at": [
+        46.659,
+        8.054
+      ]
+    },
+    "LAU": {
+      "name": "Lauterbrunnen Valley",
+      "icon": "💦",
+      "blurb": "Valley of waterfalls.",
+      "at": [
+        46.5935,
+        7.9085
+      ]
+    },
+    "MUR": {
+      "name": "Mürren",
+      "icon": "🏘️",
+      "blurb": "Cliff village.",
+      "at": [
+        46.559,
+        7.892
+      ]
+    },
+    "SCH": {
+      "name": "Schilthorn",
+      "icon": "🍸",
+      "blurb": "Bond summit.",
+      "at": [
+        46.558,
+        7.835
+      ]
+    },
+    "WEN": {
+      "name": "Wengen",
+      "icon": "🏘️",
+      "blurb": "Car-free village.",
+      "at": [
+        46.606,
+        7.921
+      ]
+    },
+    "OES": {
+      "name": "Oeschinensee",
+      "icon": "🏞️",
+      "blurb": "Turquoise lake.",
+      "at": [
+        46.498,
+        7.727
+      ]
+    },
+    "BRI": {
+      "name": "Brienz and Giessbach Falls",
+      "icon": "💦",
+      "blurb": "Lake falls.",
+      "at": [
+        46.738,
+        8.02
+      ]
+    },
+    "THU": {
+      "name": "Thun Castle",
+      "icon": "🏰",
+      "blurb": "A castle.",
+      "at": [
+        46.759,
+        7.628
+      ]
+    },
+    "TRU": {
+      "name": "Trümmelbach Falls",
+      "icon": "💦",
+      "blurb": "Falls inside a mountain.",
+      "at": [
+        46.567,
+        7.91
+      ]
+    },
+    "BER": {
+      "name": "Bern's old town",
+      "icon": "🕰️",
+      "blurb": "Arcaded old town.",
+      "at": [
+        46.948,
+        7.4474
+      ]
+    },
+    "BEA": {
+      "name": "Bern bear park",
+      "icon": "🐻",
+      "blurb": "Bear park.",
+      "at": [
+        46.948,
+        7.46
+      ]
+    },
+    "AAR": {
+      "name": "Aare river float",
+      "icon": "🏊",
+      "blurb": "River float.",
+      "at": [
+        46.94,
+        7.44
+      ]
+    },
+    "EIN": {
+      "name": "Einstein House",
+      "icon": "🧠",
+      "blurb": "Einstein's flat.",
+      "at": [
+        46.9478,
+        7.45
+      ]
+    },
+    "GRU": {
+      "name": "Gruyères cheese and castle",
+      "icon": "🧀",
+      "blurb": "Cheese and castle.",
+      "at": [
+        46.583,
+        7.082
+      ]
+    },
+    "EMM": {
+      "name": "Emmental cheese",
+      "icon": "🧀",
+      "blurb": "Cheese dairy.",
+      "at": [
+        46.93,
+        7.75
+      ]
+    },
+    "MUT": {
+      "name": "Murten",
+      "icon": "🏰",
+      "blurb": "Walled town.",
+      "at": [
+        46.928,
+        7.117
+      ]
+    },
+    "GVA": {
+      "name": "Geneva Airport",
+      "icon": "✈️",
+      "blurb": "Geneva's airport.",
+      "at": [
+        46.2381,
+        6.109
+      ]
+    },
+    "JET": {
+      "name": "Geneva's Jet d'Eau",
+      "icon": "⛲",
+      "blurb": "Lake fountain.",
+      "at": [
+        46.2074,
+        6.1557
+      ]
+    },
+    "CER": {
+      "name": "CERN",
+      "icon": "⚛️",
+      "blurb": "Particle physics.",
+      "at": [
+        46.234,
+        6.055
+      ]
+    },
+    "UNP": {
+      "name": "Palais des Nations",
+      "icon": "🇺🇳",
+      "blurb": "UN offices.",
+      "at": [
+        46.2265,
+        6.1405
+      ]
+    },
+    "LOM": {
+      "name": "Lausanne Olympic Museum",
+      "icon": "🏅",
+      "blurb": "Olympic museum.",
+      "at": [
+        46.5085,
+        6.634
+      ]
+    },
+    "LAV": {
+      "name": "Lavaux vineyards",
+      "icon": "🍇",
+      "blurb": "Terraced vineyards.",
+      "at": [
+        46.494,
+        6.74
+      ]
+    },
+    "MON": {
+      "name": "Montreux",
+      "icon": "🎷",
+      "blurb": "Lakeside town.",
+      "at": [
+        46.4312,
+        6.9107
+      ]
+    },
+    "CHI": {
+      "name": "Château de Chillon",
+      "icon": "🏰",
+      "blurb": "Lake castle.",
+      "at": [
+        46.4142,
+        6.9275
+      ]
+    },
+    "CAI": {
+      "name": "Caux and Rochers-de-Naye",
+      "icon": "🚞",
+      "blurb": "Mountain railway.",
+      "at": [
+        46.427,
+        6.985
+      ]
+    },
+    "ZER": {
+      "name": "Zermatt and the Matterhorn",
+      "icon": "🏔️",
+      "blurb": "Matterhorn village.",
+      "at": [
+        46.0207,
+        7.7491
+      ]
+    },
+    "GOR": {
+      "name": "Gornergrat",
+      "icon": "🚞",
+      "blurb": "Summit railway.",
+      "at": [
+        45.983,
+        7.785
+      ]
+    },
+    "GLP": {
+      "name": "Matterhorn Glacier Paradise",
+      "icon": "🧊",
+      "blurb": "Glacier summit.",
+      "at": [
+        45.938,
+        7.73
+      ]
+    },
+    "SAA": {
+      "name": "Saas-Fee",
+      "icon": "🏔️",
+      "blurb": "Glacier village.",
+      "at": [
+        46.108,
+        7.927
+      ]
+    },
+    "ALE": {
+      "name": "Aletsch Glacier",
+      "icon": "🧊",
+      "blurb": "The longest glacier.",
+      "at": [
+        46.44,
+        8.07
+      ]
+    },
+    "VER": {
+      "name": "Verbier",
+      "icon": "⛷️",
+      "blurb": "Ski resort.",
+      "at": [
+        46.096,
+        7.228
+      ]
+    },
+    "LEU": {
+      "name": "Leukerbad thermal baths",
+      "icon": "♨️",
+      "blurb": "Thermal baths.",
+      "at": [
+        46.379,
+        7.633
+      ]
+    },
+    "STM": {
+      "name": "St Moritz",
+      "icon": "⛷️",
+      "blurb": "Glamorous resort.",
+      "at": [
+        46.4908,
+        9.8355
+      ]
+    },
+    "DAV": {
+      "name": "Davos",
+      "icon": "⛷️",
+      "blurb": "Alpine town.",
+      "at": [
+        46.8027,
+        9.836
+      ]
+    },
+    "BEM": {
+      "name": "Bernina Pass",
+      "icon": "🏔️",
+      "blurb": "High pass.",
+      "at": [
+        46.41,
+        10.02
+      ]
+    },
+    "LAN": {
+      "name": "Landwasser Viaduct",
+      "icon": "🌉",
+      "blurb": "Railway viaduct.",
+      "at": [
+        46.681,
+        9.676
+      ]
+    },
+    "NAT": {
+      "name": "Swiss National Park",
+      "icon": "🦌",
+      "blurb": "National park.",
+      "at": [
+        46.66,
+        10.2
+      ]
+    },
+    "VAL": {
+      "name": "Vals thermal baths",
+      "icon": "♨️",
+      "blurb": "Stone baths.",
+      "at": [
+        46.616,
+        9.18
+      ]
+    },
+    "LUG": {
+      "name": "Lugano",
+      "icon": "🌴",
+      "blurb": "Lakeside city.",
+      "at": [
+        46.0037,
+        8.9511
+      ]
+    },
+    "LOC": {
+      "name": "Locarno",
+      "icon": "🌴",
+      "blurb": "Lake town.",
+      "at": [
+        46.1709,
+        8.7995
+      ]
+    },
+    "VEZ": {
+      "name": "Verzasca Valley",
+      "icon": "🏞️",
+      "blurb": "Green river.",
+      "at": [
+        46.26,
+        8.84
+      ]
+    },
+    "BEL": {
+      "name": "Bellinzona castles",
+      "icon": "🏰",
+      "blurb": "Three castles.",
+      "at": [
+        46.193,
+        9.017
+      ]
+    },
+    "FON": {
+      "name": "Fondue",
+      "icon": "🫕",
+      "blurb": "Fondue.",
+      "at": [
+        46.582,
+        7.083
+      ]
+    },
+    "SKI": {
+      "name": "Ski day",
+      "icon": "⛷️",
+      "blurb": "Ski day.",
+      "at": [
+        46.01,
+        7.75
+      ]
+    },
+    "$GEX": {
+      "name": "Glacier Express",
+      "icon": "🚂",
+      "blurb": "Glacier Express."
+    },
+    "$BEX": {
+      "name": "Bernina Express",
+      "icon": "🚂",
+      "blurb": "Bernina Express."
+    },
+    "$GPX": {
+      "name": "GoldenPass Express",
+      "icon": "🚂",
+      "blurb": "GoldenPass."
+    },
+    "$SBB": {
+      "name": "SBB train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$BOA": {
+      "name": "Lake steamer",
+      "icon": "⛴️",
+      "blurb": "Steamer."
+    }
+  }
+}

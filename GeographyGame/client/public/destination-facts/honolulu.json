@@ -1,0 +1,507 @@
+{
+  "deck": "honolulu",
+  "title": "Honolulu",
+  "tiles": {
+    "WAI": {
+      "name": "Waikiki Beach",
+      "icon": "🏖️",
+      "blurb": "Honolulu's famous beach, with Diamond Head behind.",
+      "at": [
+        21.276,
+        -157.827
+      ]
+    },
+    "SUR": {
+      "name": "Surf lesson",
+      "icon": "🏄",
+      "blurb": "Gentle Waikiki waves for first-timers.",
+      "at": [
+        21.275,
+        -157.826
+      ]
+    },
+    "DUK": {
+      "name": "Duke Kahanamoku statue",
+      "icon": "🗿",
+      "blurb": "A statue of the father of modern surfing.",
+      "at": [
+        21.2765,
+        -157.8255
+      ]
+    },
+    "ROY": {
+      "name": "Royal Hawaiian mai tai",
+      "icon": "🍹",
+      "blurb": "Cocktails at the Pink Palace.",
+      "at": [
+        21.2785,
+        -157.829
+      ]
+    },
+    "KAP": {
+      "name": "Kapiolani Park",
+      "icon": "🌳",
+      "blurb": "A big park at Waikiki's end.",
+      "at": [
+        21.269,
+        -157.82
+      ]
+    },
+    "ZOO": {
+      "name": "Honolulu Zoo",
+      "icon": "🦒",
+      "blurb": "Honolulu's zoo.",
+      "at": [
+        21.2715,
+        -157.821
+      ]
+    },
+    "AQU": {
+      "name": "Waikiki Aquarium",
+      "icon": "🐠",
+      "blurb": "Reef life.",
+      "at": [
+        21.2655,
+        -157.8215
+      ]
+    },
+    "LUA": {
+      "name": "Lū'au",
+      "icon": "🌺",
+      "blurb": "Kalua pig and fire dancing.",
+      "at": [
+        21.278,
+        -157.83
+      ]
+    },
+    "HUL": {
+      "name": "Hula show at Kūhiō Beach",
+      "icon": "💃",
+      "blurb": "Free hula at sunset.",
+      "at": [
+        21.274,
+        -157.824
+      ]
+    },
+    "INT": {
+      "name": "International Market Place",
+      "icon": "🛍️",
+      "blurb": "Shops under a banyan.",
+      "at": [
+        21.278,
+        -157.826
+      ]
+    },
+    "DIA": {
+      "name": "Diamond Head summit",
+      "icon": "🌋",
+      "blurb": "A crater hike.",
+      "at": [
+        21.261,
+        -157.805
+      ]
+    },
+    "KCC": {
+      "name": "KCC farmers' market",
+      "icon": "🍍",
+      "blurb": "Saturday market.",
+      "at": [
+        21.271,
+        -157.801
+      ]
+    },
+    "IOL": {
+      "name": "ʻIolani Palace",
+      "icon": "👑",
+      "blurb": "America's only royal palace.",
+      "at": [
+        21.3068,
+        -157.859
+      ]
+    },
+    "KAM": {
+      "name": "King Kamehameha statue",
+      "icon": "🗿",
+      "blurb": "Draped in lei on his day.",
+      "at": [
+        21.3055,
+        -157.8595
+      ]
+    },
+    "CAP": {
+      "name": "State Capitol",
+      "icon": "🏛️",
+      "blurb": "A capitol shaped like a volcano.",
+      "at": [
+        21.3075,
+        -157.8575
+      ]
+    },
+    "CHT": {
+      "name": "Chinatown lei stands",
+      "icon": "🌸",
+      "blurb": "Flower garlands.",
+      "at": [
+        21.312,
+        -157.863
+      ]
+    },
+    "HMA": {
+      "name": "Honolulu Museum of Art",
+      "icon": "🖼️",
+      "blurb": "Art in courtyards.",
+      "at": [
+        21.304,
+        -157.849
+      ]
+    },
+    "ALO": {
+      "name": "Aloha Tower",
+      "icon": "🗼",
+      "blurb": "A 1926 harbour tower.",
+      "at": [
+        21.307,
+        -157.865
+      ]
+    },
+    "ARI": {
+      "name": "USS Arizona Memorial",
+      "icon": "⚓",
+      "blurb": "A memorial over the sunken battleship.",
+      "at": [
+        21.365,
+        -157.95
+      ]
+    },
+    "MIS": {
+      "name": "Battleship Missouri",
+      "icon": "🚢",
+      "blurb": "Where WWII ended.",
+      "at": [
+        21.362,
+        -157.954
+      ]
+    },
+    "AVI": {
+      "name": "Pearl Harbor Aviation Museum",
+      "icon": "✈️",
+      "blurb": "Warplanes in hangars.",
+      "at": [
+        21.358,
+        -157.96
+      ]
+    },
+    "BOW": {
+      "name": "USS Bowfin submarine",
+      "icon": "⚓",
+      "blurb": "A WWII submarine.",
+      "at": [
+        21.369,
+        -157.939
+      ]
+    },
+    "ALA": {
+      "name": "Ala Moana Beach Park",
+      "icon": "🏖️",
+      "blurb": "A locals' beach park.",
+      "at": [
+        21.291,
+        -157.848
+      ]
+    },
+    "KAK": {
+      "name": "Kakaʻako murals",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        21.297,
+        -157.859
+      ]
+    },
+    "POK": {
+      "name": "Poke and shave ice",
+      "icon": "🍧",
+      "blurb": "Raw fish and shave ice.",
+      "at": [
+        21.295,
+        -157.845
+      ]
+    },
+    "BIS": {
+      "name": "Bishop Museum",
+      "icon": "🏛️",
+      "blurb": "Hawaiian history.",
+      "at": [
+        21.333,
+        -157.871
+      ]
+    },
+    "PAL": {
+      "name": "Nuʻuanu Pali Lookout",
+      "icon": "🌬️",
+      "blurb": "Windy cliffs.",
+      "at": [
+        21.366,
+        -157.793
+      ]
+    },
+    "MAN": {
+      "name": "Mānoa Falls",
+      "icon": "💦",
+      "blurb": "A rainforest waterfall.",
+      "at": [
+        21.333,
+        -157.8
+      ]
+    },
+    "TAN": {
+      "name": "Tantalus Lookout",
+      "icon": "🌃",
+      "blurb": "City views.",
+      "at": [
+        21.318,
+        -157.82
+      ]
+    },
+    "PUN": {
+      "name": "Punchbowl Cemetery",
+      "icon": "🪦",
+      "blurb": "A crater cemetery.",
+      "at": [
+        21.314,
+        -157.846
+      ]
+    },
+    "LYO": {
+      "name": "Lyon Arboretum",
+      "icon": "🌺",
+      "blurb": "Tropical gardens.",
+      "at": [
+        21.333,
+        -157.802
+      ]
+    },
+    "HAN": {
+      "name": "Hanauma Bay snorkel",
+      "icon": "🤿",
+      "blurb": "A reef in a crater.",
+      "at": [
+        21.269,
+        -157.694
+      ]
+    },
+    "HAL": {
+      "name": "Hālona Blowhole",
+      "icon": "🌊",
+      "blurb": "A sea spout.",
+      "at": [
+        21.283,
+        -157.677
+      ]
+    },
+    "MAK": {
+      "name": "Makapuʻu Lighthouse",
+      "icon": "🗼",
+      "blurb": "A lighthouse trail.",
+      "at": [
+        21.31,
+        -157.65
+      ]
+    },
+    "SEA": {
+      "name": "Sea Life Park",
+      "icon": "🐬",
+      "blurb": "A marine park.",
+      "at": [
+        21.314,
+        -157.664
+      ]
+    },
+    "WML": {
+      "name": "Waimānalo Beach",
+      "icon": "🏖️",
+      "blurb": "A long quiet beach.",
+      "at": [
+        21.333,
+        -157.695
+      ]
+    },
+    "KOK": {
+      "name": "Koko Head stairs",
+      "icon": "🪜",
+      "blurb": "A steep stair climb.",
+      "at": [
+        21.281,
+        -157.693
+      ]
+    },
+    "LAN": {
+      "name": "Lanikai Beach",
+      "icon": "🏖️",
+      "blurb": "Soft sand and islets.",
+      "at": [
+        21.392,
+        -157.715
+      ]
+    },
+    "KAI": {
+      "name": "Kailua kayak to the Mokes",
+      "icon": "🛶",
+      "blurb": "Paddle to the islands.",
+      "at": [
+        21.397,
+        -157.727
+      ]
+    },
+    "PIL": {
+      "name": "Lanikai Pillbox hike",
+      "icon": "🥾",
+      "blurb": "A ridge hike.",
+      "at": [
+        21.389,
+        -157.718
+      ]
+    },
+    "BYO": {
+      "name": "Byōdō-in Temple",
+      "icon": "🛕",
+      "blurb": "A replica Japanese temple.",
+      "at": [
+        21.43,
+        -157.832
+      ]
+    },
+    "KUA": {
+      "name": "Kualoa Ranch",
+      "icon": "🦖",
+      "blurb": "A movie valley ranch.",
+      "at": [
+        21.52,
+        -157.837
+      ]
+    },
+    "KAN": {
+      "name": "Kāneʻohe sandbar",
+      "icon": "🏝️",
+      "blurb": "A sandbar in the bay.",
+      "at": [
+        21.46,
+        -157.81
+      ]
+    },
+    "HLW": {
+      "name": "Haleʻiwa town",
+      "icon": "🏄",
+      "blurb": "A North Shore surf town.",
+      "at": [
+        21.593,
+        -158.103
+      ]
+    },
+    "TUR": {
+      "name": "Laniākea turtles",
+      "icon": "🐢",
+      "blurb": "Sea turtles on a beach.",
+      "at": [
+        21.62,
+        -158.085
+      ]
+    },
+    "WAM": {
+      "name": "Waimea Valley",
+      "icon": "💦",
+      "blurb": "A garden valley and falls.",
+      "at": [
+        21.64,
+        -158.05
+      ]
+    },
+    "PIP": {
+      "name": "Banzai Pipeline",
+      "icon": "🌊",
+      "blurb": "Big winter waves.",
+      "at": [
+        21.665,
+        -158.053
+      ]
+    },
+    "SHR": {
+      "name": "Shrimp trucks at Kahuku",
+      "icon": "🦐",
+      "blurb": "Garlic shrimp.",
+      "at": [
+        21.68,
+        -157.98
+      ]
+    },
+    "PCC": {
+      "name": "Polynesian Cultural Center",
+      "icon": "🛶",
+      "blurb": "Pacific island cultures.",
+      "at": [
+        21.639,
+        -157.92
+      ]
+    },
+    "DOL": {
+      "name": "Dole Plantation",
+      "icon": "🍍",
+      "blurb": "A pineapple maze.",
+      "at": [
+        21.525,
+        -158.038
+      ]
+    },
+    "SHK": {
+      "name": "Shark cage dive",
+      "icon": "🦈",
+      "blurb": "Sharks offshore.",
+      "at": [
+        21.62,
+        -158.11
+      ]
+    },
+    "KAE": {
+      "name": "Kaʻena Point",
+      "icon": "🦭",
+      "blurb": "A wild point.",
+      "at": [
+        21.575,
+        -158.28
+      ]
+    },
+    "KOO": {
+      "name": "Ko Olina lagoons",
+      "icon": "🏖️",
+      "blurb": "Man-made lagoons.",
+      "at": [
+        21.337,
+        -158.123
+      ]
+    },
+    "HNL": {
+      "name": "Honolulu Airport",
+      "icon": "✈️",
+      "blurb": "Honolulu's airport.",
+      "at": [
+        21.3187,
+        -157.9225
+      ]
+    },
+    "$BUS": {
+      "name": "TheBus",
+      "icon": "🚌",
+      "blurb": "Island buses."
+    },
+    "$TRO": {
+      "name": "Waikiki Trolley",
+      "icon": "🚎",
+      "blurb": "Open trolleys."
+    },
+    "$SKY": {
+      "name": "Skyline rail",
+      "icon": "🚈",
+      "blurb": "Elevated rail."
+    }
+  }
+}

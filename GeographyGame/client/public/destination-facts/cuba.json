@@ -1,0 +1,580 @@
+{
+  "deck": "cuba",
+  "title": "Cuba",
+  "tiles": {
+    "HAV": {
+      "name": "Havana Airport",
+      "icon": "✈️",
+      "blurb": "José Martí, Havana's international airport.",
+      "at": [
+        22.9892,
+        -82.4091
+      ]
+    },
+    "OHV": {
+      "name": "Old Havana squares",
+      "icon": "🏛️",
+      "blurb": "Four colonial squares of baroque churches and restored mansions.",
+      "at": [
+        23.139,
+        -82.35
+      ]
+    },
+    "MAL": {
+      "name": "Malecón at sunset",
+      "icon": "🌅",
+      "blurb": "Havana's seafront wall, where the city gathers at sunset.",
+      "at": [
+        23.144,
+        -82.37
+      ]
+    },
+    "CAP": {
+      "name": "El Capitolio",
+      "icon": "🏛️",
+      "blurb": "A domed capitol modeled on Washington's.",
+      "at": [
+        23.1352,
+        -82.3594
+      ]
+    },
+    "CLA": {
+      "name": "Classic car tour",
+      "icon": "🚗",
+      "blurb": "A ride in a 1950s American convertible.",
+      "at": [
+        23.138,
+        -82.357
+      ]
+    },
+    "REV": {
+      "name": "Museum of the Revolution",
+      "icon": "⭐",
+      "blurb": "The revolution's story in Batista's former palace.",
+      "at": [
+        23.142,
+        -82.357
+      ]
+    },
+    "FLO": {
+      "name": "El Floridita",
+      "icon": "🍸",
+      "blurb": "Hemingway's daiquiri bar.",
+      "at": [
+        23.1368,
+        -82.3563
+      ]
+    },
+    "BOD": {
+      "name": "La Bodeguita del Medio",
+      "icon": "🍹",
+      "blurb": "The bar that claims the mojito.",
+      "at": [
+        23.141,
+        -82.351
+      ]
+    },
+    "TRO": {
+      "name": "Tropicana cabaret",
+      "icon": "💃",
+      "blurb": "An open-air cabaret since 1939.",
+      "at": [
+        23.105,
+        -82.42
+      ]
+    },
+    "FAB": {
+      "name": "Fábrica de Arte Cubano",
+      "icon": "🎨",
+      "blurb": "An old oil factory turned art club.",
+      "at": [
+        23.13,
+        -82.405
+      ]
+    },
+    "MOR": {
+      "name": "El Morro",
+      "icon": "🏰",
+      "blurb": "The fortress guarding Havana harbour.",
+      "at": [
+        23.15,
+        -82.356
+      ]
+    },
+    "CAN": {
+      "name": "Cañonazo ceremony",
+      "icon": "💥",
+      "blurb": "Soldiers in costume fire a cannon at 9 pm.",
+      "at": [
+        23.147,
+        -82.35
+      ]
+    },
+    "FUS": {
+      "name": "Fusterlandia",
+      "icon": "🎨",
+      "blurb": "A neighborhood covered in mosaic art.",
+      "at": [
+        23.105,
+        -82.47
+      ]
+    },
+    "HEM": {
+      "name": "Hemingway's Finca Vigía",
+      "icon": "🏡",
+      "blurb": "Hemingway's hilltop home.",
+      "at": [
+        23.068,
+        -82.296
+      ]
+    },
+    "PDE": {
+      "name": "Playas del Este",
+      "icon": "🏖️",
+      "blurb": "Havana's beaches to the east.",
+      "at": [
+        23.17,
+        -82.15
+      ]
+    },
+    "VIN": {
+      "name": "Viñales Valley",
+      "icon": "⛰️",
+      "blurb": "A valley of tobacco farms and limestone hills.",
+      "at": [
+        22.619,
+        -83.707
+      ]
+    },
+    "MOG": {
+      "name": "Mogotes on horseback",
+      "icon": "🐎",
+      "blurb": "Ride among the steep limestone mogotes.",
+      "at": [
+        22.63,
+        -83.73
+      ]
+    },
+    "TOB": {
+      "name": "Tobacco farm",
+      "icon": "🚬",
+      "blurb": "Farmers roll cigars from their own leaves.",
+      "at": [
+        22.61,
+        -83.72
+      ]
+    },
+    "CUE": {
+      "name": "Cueva del Indio",
+      "icon": "🛶",
+      "blurb": "A boat on an underground river.",
+      "at": [
+        22.665,
+        -83.713
+      ]
+    },
+    "CAY": {
+      "name": "Cayo Jutías",
+      "icon": "🏝️",
+      "blurb": "A cay of white sand.",
+      "at": [
+        22.73,
+        -84.02
+      ]
+    },
+    "LST": {
+      "name": "Las Terrazas",
+      "icon": "🌳",
+      "blurb": "An eco-village in the mountains.",
+      "at": [
+        22.835,
+        -82.95
+      ]
+    },
+    "SOR": {
+      "name": "Soroa orchids",
+      "icon": "🌺",
+      "blurb": "An orchid garden and waterfall.",
+      "at": [
+        22.793,
+        -83.013
+      ]
+    },
+    "MLG": {
+      "name": "María la Gorda diving",
+      "icon": "🤿",
+      "blurb": "Remote diving at the western tip.",
+      "at": [
+        21.816,
+        -84.5
+      ]
+    },
+    "VAR": {
+      "name": "Varadero beach",
+      "icon": "🏖️",
+      "blurb": "A 20-kilometer beach of resorts.",
+      "at": [
+        23.154,
+        -81.25
+      ]
+    },
+    "MAT": {
+      "name": "Matanzas",
+      "icon": "🌉",
+      "blurb": "A city of bridges and poets.",
+      "at": [
+        23.041,
+        -81.577
+      ]
+    },
+    "BAY": {
+      "name": "Bay of Pigs",
+      "icon": "⚓",
+      "blurb": "The site of the 1961 failed invasion.",
+      "at": [
+        22.15,
+        -81.15
+      ]
+    },
+    "CDZ": {
+      "name": "Zapata Swamp",
+      "icon": "🐊",
+      "blurb": "The Caribbean's largest wetland.",
+      "at": [
+        22.35,
+        -81.35
+      ]
+    },
+    "CNO": {
+      "name": "Cenote snorkel at Playa Girón",
+      "icon": "🐠",
+      "blurb": "Snorkel in a flooded sinkhole by the sea.",
+      "at": [
+        22.07,
+        -81.03
+      ]
+    },
+    "BEL": {
+      "name": "Bellamar caves",
+      "icon": "🕳️",
+      "blurb": "Caves of crystals.",
+      "at": [
+        23.03,
+        -81.54
+      ]
+    },
+    "CIE": {
+      "name": "Cienfuegos",
+      "icon": "🏛️",
+      "blurb": "A French-founded city of neoclassical buildings.",
+      "at": [
+        22.146,
+        -80.436
+      ]
+    },
+    "ELN": {
+      "name": "El Nicho waterfalls",
+      "icon": "💦",
+      "blurb": "Waterfalls and pools in the mountains.",
+      "at": [
+        22.09,
+        -80.13
+      ]
+    },
+    "TRI": {
+      "name": "Trinidad's Plaza Mayor",
+      "icon": "🏘️",
+      "blurb": "A perfectly preserved colonial town.",
+      "at": [
+        21.804,
+        -79.984
+      ]
+    },
+    "CAS": {
+      "name": "Casa de la Música steps",
+      "icon": "🎶",
+      "blurb": "Live salsa on the steps under the stars.",
+      "at": [
+        21.8055,
+        -79.9825
+      ]
+    },
+    "VDI": {
+      "name": "Valle de los Ingenios",
+      "icon": "🗼",
+      "blurb": "A valley of old sugar mills.",
+      "at": [
+        21.85,
+        -79.85
+      ]
+    },
+    "ANC": {
+      "name": "Playa Ancón",
+      "icon": "🏖️",
+      "blurb": "A beach near Trinidad.",
+      "at": [
+        21.74,
+        -80.04
+      ]
+    },
+    "TOP": {
+      "name": "Topes de Collantes",
+      "icon": "🌲",
+      "blurb": "A mountain park of waterfalls.",
+      "at": [
+        21.92,
+        -80.02
+      ]
+    },
+    "SCL": {
+      "name": "Santa Clara's Che memorial",
+      "icon": "⭐",
+      "blurb": "Che Guevara's mausoleum.",
+      "at": [
+        22.406,
+        -79.981
+      ]
+    },
+    "REM": {
+      "name": "Remedios",
+      "icon": "⛪",
+      "blurb": "A colonial town.",
+      "at": [
+        22.494,
+        -79.545
+      ]
+    },
+    "CSM": {
+      "name": "Cayo Santa María",
+      "icon": "🏝️",
+      "blurb": "Cays of resorts.",
+      "at": [
+        22.66,
+        -79
+      ]
+    },
+    "CAM": {
+      "name": "Camagüey",
+      "icon": "🏺",
+      "blurb": "A maze-like city of clay pots.",
+      "at": [
+        21.38,
+        -77.917
+      ]
+    },
+    "CCO": {
+      "name": "Cayo Coco",
+      "icon": "🏖️",
+      "blurb": "A cay of beaches.",
+      "at": [
+        22.51,
+        -78.4
+      ]
+    },
+    "CGU": {
+      "name": "Cayo Guillermo",
+      "icon": "🦩",
+      "blurb": "A cay of flamingos and beaches.",
+      "at": [
+        22.56,
+        -78.65
+      ]
+    },
+    "SAN": {
+      "name": "Sancti Spíritus",
+      "icon": "⛪",
+      "blurb": "A colonial city.",
+      "at": [
+        21.93,
+        -79.44
+      ]
+    },
+    "SCU": {
+      "name": "Santiago de Cuba",
+      "icon": "🥁",
+      "blurb": "Cuba's most Caribbean city.",
+      "at": [
+        20.0217,
+        -75.8294
+      ]
+    },
+    "CDM": {
+      "name": "Castillo del Morro, Santiago",
+      "icon": "🏰",
+      "blurb": "A fortress on a cliff.",
+      "at": [
+        19.969,
+        -75.871
+      ]
+    },
+    "CAR": {
+      "name": "Santiago Carnival",
+      "icon": "🎭",
+      "blurb": "Cuba's biggest carnival.",
+      "at": [
+        20.024,
+        -75.825
+      ]
+    },
+    "TRV": {
+      "name": "Trova music",
+      "icon": "🎸",
+      "blurb": "Traditional song in a casa de la trova.",
+      "at": [
+        20.02,
+        -75.828
+      ]
+    },
+    "COB": {
+      "name": "El Cobre basilica",
+      "icon": "⛪",
+      "blurb": "The shrine of Cuba's patron saint.",
+      "at": [
+        20.05,
+        -75.95
+      ]
+    },
+    "GRA": {
+      "name": "Gran Piedra",
+      "icon": "🪨",
+      "blurb": "A giant rock with views.",
+      "at": [
+        20.01,
+        -75.62
+      ]
+    },
+    "BAR": {
+      "name": "Baracoa",
+      "icon": "🥥",
+      "blurb": "Cuba's oldest town, in the far east.",
+      "at": [
+        20.346,
+        -74.496
+      ]
+    },
+    "YUN": {
+      "name": "El Yunque, Baracoa",
+      "icon": "⛰️",
+      "blurb": "A flat-topped mountain.",
+      "at": [
+        20.32,
+        -74.57
+      ]
+    },
+    "HUM": {
+      "name": "Alejandro de Humboldt National Park",
+      "icon": "🌿",
+      "blurb": "A UNESCO rainforest.",
+      "at": [
+        20.45,
+        -74.85
+      ]
+    },
+    "HOL": {
+      "name": "Holguín",
+      "icon": "🏘️",
+      "blurb": "The city of parks.",
+      "at": [
+        20.887,
+        -76.263
+      ]
+    },
+    "GUA": {
+      "name": "Guardalavaca",
+      "icon": "🏖️",
+      "blurb": "A beach resort.",
+      "at": [
+        21.11,
+        -75.83
+      ]
+    },
+    "BAA": {
+      "name": "Bayamo",
+      "icon": "🏛️",
+      "blurb": "The city of the national anthem.",
+      "at": [
+        20.38,
+        -76.64
+      ]
+    },
+    "SMA": {
+      "name": "Sierra Maestra and Comandancia de la Plata",
+      "icon": "⛰️",
+      "blurb": "Fidel's rebel headquarters in the mountains.",
+      "at": [
+        20.03,
+        -76.84
+      ]
+    },
+    "IJU": {
+      "name": "Isla de la Juventud",
+      "icon": "🏝️",
+      "blurb": "A large island of diving.",
+      "at": [
+        21.7,
+        -82.85
+      ]
+    },
+    "PUN": {
+      "name": "Punta Francés diving",
+      "icon": "🤿",
+      "blurb": "Diving at Punta Francés.",
+      "at": [
+        21.63,
+        -83.19
+      ]
+    },
+    "SAL": {
+      "name": "Salsa lesson",
+      "icon": "💃",
+      "blurb": "Learn salsa.",
+      "at": [
+        23.135,
+        -82.355
+      ]
+    },
+    "CIG": {
+      "name": "Cigar rolling",
+      "icon": "🚬",
+      "blurb": "Rolling cigars.",
+      "at": [
+        23.134,
+        -82.361
+      ]
+    },
+    "MOJ": {
+      "name": "Mojito",
+      "icon": "🍹",
+      "blurb": "Rum, lime, mint and sugar.",
+      "at": [
+        23.1405,
+        -82.3505
+      ]
+    },
+    "$VIA": {
+      "name": "Víazul bus",
+      "icon": "🚌",
+      "blurb": "Tourist buses between cities."
+    },
+    "$COL": {
+      "name": "Colectivo taxi",
+      "icon": "🚕",
+      "blurb": "Shared classic-car taxis."
+    },
+    "$TRN": {
+      "name": "Train",
+      "icon": "🚂",
+      "blurb": "Slow trains."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights."
+    },
+    "$FER": {
+      "name": "Ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to the Isle of Youth."
+    }
+  }
+}

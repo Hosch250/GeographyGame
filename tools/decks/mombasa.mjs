@@ -7,7 +7,7 @@ export const meta = {
   title: 'Mombasa',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -60,7 +60,7 @@ export const areas = {
     ['FUN', 'Funzi Island', 1, 2],
   ],
   inland: [
-    ['TSE', 'Tsavo East', 1, 1],
+    ['TSE', 'Tsavo East', 1, 2],
     ['TSW', 'Tsavo West', 1, 1],
     ['TAI', 'Taita Hills', 1, 1],
     ['LUM', 'Lumo sanctuary', 1, 1],
@@ -74,7 +74,7 @@ export const areas = {
     ['$SGR', 'Madaraka Express to Nairobi', 0.5, 1],
     ['$FER', 'Likoni Ferry', 0.5, 1],
     ['$TUK', 'Tuk-tuk', 0.5, 1],
-    ['$MAT', 'Matatu', 0.5, 1],
+    ['$MAT', 'Matatu', 0.5, 2],
   ],
 };
 
@@ -100,4 +100,23 @@ export const links = [
   ['$MAT', 'MTW'], ['$MAT', 'KIL'], ['$MAT', 'MAL'], ['$MAT', 'DIA'], ['$MAT', 'TIW'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['OLD', 'TUS'], ['MBA', 'TUS'], ['NYA', 'TUS'], ['FTJ', 'OLD'], ['MAL', 'NYA'], ['FTJ', 'MBA'], ['OLD', 'OPO'], ['MAN', 'SPI'],
+  ['MAR', 'TUS'], ['LEV', 'MAH'], ['CAT', 'HIN'], ['BIR', 'MSK'], ['MBA', 'TAA'], ['MTW', 'NYA'], ['KIL', 'MAL'], ['DIA', 'TIW'],
+  ['FTJ', 'OPO'], ['OLD', 'SPI'], ['MAN', 'MAR'], ['LEV', 'TUS'], ['CAT', 'MAH'], ['HIN', 'MSK'], ['BIR', 'TAA'], ['NYA', 'TAM'],
+  ['BAM', 'HAL'], ['MAM', 'SHA'], ['MTW', 'WAT'], ['JUM', 'KIL'], ['GED', 'MAL'], ['ARA', 'MHK'], ['DIA', 'SHI'], ['MAN', 'MBA'],
+  ['COL', 'TIW'], ['FTJ', 'SPI'], ['OLD', 'TAA'], ['OPO', 'TUS'], ['MAR', 'MSK'], ['LEV', 'MBA'], ['HIN', 'MAH'], ['BIR', 'CAT'],
+  ['NYA', 'SHA'], ['BAM', 'MAM'], ['HAL', 'TAM'], ['JUM', 'MTW'], ['KIL', 'WAT'], ['GED', 'MHK'], ['ARA', 'MAL'], ['DIA', 'KAY'],
+  ['SKY', 'TIW'], ['KIT', 'SHI'], ['GAL', 'SHE'], ['CHA', 'WAS'], ['FUN', 'KIS'], ['FTJ', 'MAN'], ['OPO', 'SPI'], ['MAR', 'OLD'],
+  ['LEV', 'MSK'], ['CAT', 'TUS'], ['HIN', 'TAA'], ['BIR', 'MAH'], ['NYA', 'WAT'], ['BAM', 'TAM'], ['HAL', 'MAM'], ['MTW', 'SHA'],
+  ['JUM', 'MAL'], ['KIL', 'MHK'], ['ARA', 'GED'], ['DIA', 'SKY'], ['COL', 'KAY'], ['KIT', 'TIW'], ['GAL', 'SHI'], ['CHA', 'SHE'],
+  ['KIS', 'WAS'], ['MAR', 'MBA'], ['DIA', 'FUN'], ['FTJ', 'TUS'], ['OPO', 'TAA'], ['MAN', 'OLD'], ['LEV', 'SPI'], ['CAT', 'MSK'],
+  ['HIN', 'MBA'], ['BAM', 'NYA'], ['HAL', 'SHA'], ['MAM', 'TAM'], ['JUM', 'WAT'], ['KIL', 'MTW'], ['MAL', 'MHK'], ['COL', 'SKY'],
+  ['KAY', 'KIT'], ['TIW', 'WAS'], ['GAL', 'KIS'], ['CHA', 'SHI'], ['FUN', 'SHE'], ['FTJ', 'MAH'], ['BIR', 'OLD'], ['BAM', 'GED'],
+  ['ARA', 'NYA'], ['MAN', 'OPO'], ['SPI', 'TUS'], ['MAR', 'TAA'], ['CAT', 'LEV'], ['BIR', 'HIN'], ['MAH', 'MSK'], ['HAL', 'MTW'],
+  ['MAM', 'WAT'], ['SHA', 'TAM'], ['JUM', 'MHK'], ['GED', 'KIL'], ['DIA', 'KIT'], ['COL', 'GAL'], ['KAY', 'SKY'], ['CHA', 'TIW'],
+  ['SHI', 'WAS'], ['KIS', 'SHE'], ['CAT', 'MBA'], ['BAM', 'MAL'], ['ARA', 'HAL'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

@@ -1,0 +1,485 @@
+{
+  "deck": "zanzibar",
+  "title": "Zanzibar City",
+  "tiles": {
+    "HOW": {
+      "name": "House of Wonders",
+      "icon": "🏛️",
+      "blurb": "The sultan's ceremonial palace, the first building in East Africa with electricity.",
+      "at": [
+        -6.162,
+        39.1885
+      ]
+    },
+    "OLD": {
+      "name": "Old Fort",
+      "icon": "🏰",
+      "blurb": "An Omani fort turned courtyard arts venue.",
+      "at": [
+        -6.1625,
+        39.188
+      ]
+    },
+    "PAL": {
+      "name": "Palace Museum",
+      "icon": "🏛️",
+      "blurb": "The sultans' seafront palace.",
+      "at": [
+        -6.1605,
+        39.1895
+      ]
+    },
+    "SLA": {
+      "name": "Slave Market memorial and Anglican cathedral",
+      "icon": "⛓️",
+      "blurb": "Slave market memorial.",
+      "at": [
+        -6.166,
+        39.192
+      ]
+    },
+    "DAR": {
+      "name": "Darajani Market",
+      "icon": "🧺",
+      "blurb": "Main market.",
+      "at": [
+        -6.163,
+        39.1945
+      ]
+    },
+    "FOR": {
+      "name": "Forodhani Gardens night food",
+      "icon": "🍢",
+      "blurb": "Night food.",
+      "at": [
+        -6.1615,
+        39.1875
+      ]
+    },
+    "DOO": {
+      "name": "Carved doors walk",
+      "icon": "🚪",
+      "blurb": "Carved doors.",
+      "at": [
+        -6.1635,
+        39.19
+      ]
+    },
+    "MER": {
+      "name": "Freddie Mercury House",
+      "icon": "🎤",
+      "blurb": "Freddie's house.",
+      "at": [
+        -6.16,
+        39.187
+      ]
+    },
+    "HAM": {
+      "name": "Hamamni Persian Baths",
+      "icon": "♨️",
+      "blurb": "Persian baths.",
+      "at": [
+        -6.165,
+        39.19
+      ]
+    },
+    "TIP": {
+      "name": "Tippu Tip's House",
+      "icon": "🏠",
+      "blurb": "Trader's house.",
+      "at": [
+        -6.1595,
+        39.188
+      ]
+    },
+    "AFR": {
+      "name": "Africa House sunset bar",
+      "icon": "🌅",
+      "blurb": "Sunset bar.",
+      "at": [
+        -6.165,
+        39.187
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop dinner at Emerson",
+      "icon": "🍽️",
+      "blurb": "Rooftop dinner.",
+      "at": [
+        -6.164,
+        39.1905
+      ]
+    },
+    "TAA": {
+      "name": "Taarab music",
+      "icon": "🎶",
+      "blurb": "Taarab music.",
+      "at": [
+        -6.1645,
+        39.191
+      ]
+    },
+    "COO": {
+      "name": "Swahili cooking class",
+      "icon": "🍛",
+      "blurb": "Cooking class.",
+      "at": [
+        -6.1655,
+        39.1915
+      ]
+    },
+    "BIZ": {
+      "name": "Biryani and Zanzibar pizza",
+      "icon": "🍕",
+      "blurb": "Zanzibar pizza.",
+      "at": [
+        -6.1618,
+        39.1878
+      ]
+    },
+    "PRI": {
+      "name": "Prison Island tortoises",
+      "icon": "🐢",
+      "blurb": "Giant tortoises.",
+      "at": [
+        -6.13,
+        39.17
+      ]
+    },
+    "SPI": {
+      "name": "Spice farm tour",
+      "icon": "🌶️",
+      "blurb": "Spice farm.",
+      "at": [
+        -6.08,
+        39.23
+      ]
+    },
+    "MAR": {
+      "name": "Maruhubi Palace ruins",
+      "icon": "🏚️",
+      "blurb": "Palace ruins.",
+      "at": [
+        -6.13,
+        39.21
+      ]
+    },
+    "MTO": {
+      "name": "Mtoni Palace",
+      "icon": "🏚️",
+      "blurb": "Palace ruins.",
+      "at": [
+        -6.12,
+        39.205
+      ]
+    },
+    "CHA": {
+      "name": "Changuu sandbank",
+      "icon": "🏖️",
+      "blurb": "Sandbank.",
+      "at": [
+        -6.115,
+        39.165
+      ]
+    },
+    "NAK": {
+      "name": "Nakupenda sandbank",
+      "icon": "🏖️",
+      "blurb": "Sandbank.",
+      "at": [
+        -6.145,
+        39.155
+      ]
+    },
+    "DHO": {
+      "name": "Sunset dhow cruise",
+      "icon": "⛵",
+      "blurb": "Dhow cruise.",
+      "at": [
+        -6.161,
+        39.186
+      ]
+    },
+    "KDI": {
+      "name": "Kidichi Persian baths",
+      "icon": "♨️",
+      "blurb": "Persian baths.",
+      "at": [
+        -6.075,
+        39.24
+      ]
+    },
+    "NUN": {
+      "name": "Nungwi Beach",
+      "icon": "🏖️",
+      "blurb": "Northern beach.",
+      "at": [
+        -5.727,
+        39.296
+      ]
+    },
+    "KEN": {
+      "name": "Kendwa Beach",
+      "icon": "🏖️",
+      "blurb": "Sunset beach.",
+      "at": [
+        -5.748,
+        39.293
+      ]
+    },
+    "KFM": {
+      "name": "Kendwa full-moon party",
+      "icon": "🌕",
+      "blurb": "Moon party.",
+      "at": [
+        -5.749,
+        39.294
+      ]
+    },
+    "TUR": {
+      "name": "Mnarani turtle aquarium",
+      "icon": "🐢",
+      "blurb": "Turtle lagoon.",
+      "at": [
+        -5.723,
+        39.3
+      ]
+    },
+    "DHB": {
+      "name": "Dhow-building yard",
+      "icon": "🪚",
+      "blurb": "Dhow builders.",
+      "at": [
+        -5.726,
+        39.298
+      ]
+    },
+    "MNE": {
+      "name": "Mnemba Atoll snorkel",
+      "icon": "🐠",
+      "blurb": "Atoll snorkel.",
+      "at": [
+        -5.82,
+        39.38
+      ]
+    },
+    "DIV": {
+      "name": "Scuba diving",
+      "icon": "🤿",
+      "blurb": "Diving.",
+      "at": [
+        -5.74,
+        39.31
+      ]
+    },
+    "PAJ": {
+      "name": "Paje kitesurfing",
+      "icon": "🪁",
+      "blurb": "Kitesurf.",
+      "at": [
+        -6.27,
+        39.537
+      ]
+    },
+    "JAM": {
+      "name": "Jambiani",
+      "icon": "🏖️",
+      "blurb": "Village beach.",
+      "at": [
+        -6.315,
+        39.547
+      ]
+    },
+    "SEA": {
+      "name": "Seaweed centre",
+      "icon": "🌿",
+      "blurb": "Seaweed farms.",
+      "at": [
+        -6.272,
+        39.536
+      ]
+    },
+    "ROC": {
+      "name": "The Rock restaurant",
+      "icon": "🍽️",
+      "blurb": "Restaurant on a rock.",
+      "at": [
+        -6.28,
+        39.54
+      ]
+    },
+    "MCH": {
+      "name": "Michamvi sunset",
+      "icon": "🌅",
+      "blurb": "Sunset.",
+      "at": [
+        -6.24,
+        39.49
+      ]
+    },
+    "KUZ": {
+      "name": "Kuza Cave",
+      "icon": "🕳️",
+      "blurb": "Cave pool.",
+      "at": [
+        -6.32,
+        39.54
+      ]
+    },
+    "BWE": {
+      "name": "Bwejuu",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        -6.22,
+        39.53
+      ]
+    },
+    "MAT": {
+      "name": "Matemwe",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        -5.87,
+        39.35
+      ]
+    },
+    "JOZ": {
+      "name": "Jozani Forest red colobus",
+      "icon": "🐒",
+      "blurb": "Red colobus.",
+      "at": [
+        -6.26,
+        39.41
+      ]
+    },
+    "MAN": {
+      "name": "Mangrove boardwalk",
+      "icon": "🌿",
+      "blurb": "Mangroves.",
+      "at": [
+        -6.265,
+        39.42
+      ]
+    },
+    "KIZ": {
+      "name": "Kizimkazi dolphins",
+      "icon": "🐬",
+      "blurb": "Dolphins.",
+      "at": [
+        -6.438,
+        39.47
+      ]
+    },
+    "MTW": {
+      "name": "Mtende beach",
+      "icon": "🏖️",
+      "blurb": "Beach.",
+      "at": [
+        -6.37,
+        39.51
+      ]
+    },
+    "SAL": {
+      "name": "Salaam Cave",
+      "icon": "🕳️",
+      "blurb": "Cave.",
+      "at": [
+        -6.42,
+        39.48
+      ]
+    },
+    "MNA": {
+      "name": "Menai Bay Safari Blue",
+      "icon": "⛵",
+      "blurb": "Bay safari.",
+      "at": [
+        -6.4,
+        39.35
+      ]
+    },
+    "PEM": {
+      "name": "Pemba Island",
+      "icon": "🏝️",
+      "blurb": "Clove island.",
+      "at": [
+        -5.2,
+        39.75
+      ]
+    },
+    "MIS": {
+      "name": "Misali Island",
+      "icon": "🤿",
+      "blurb": "Coral island.",
+      "at": [
+        -5.24,
+        39.6
+      ]
+    },
+    "MAF": {
+      "name": "Mafia Island whale sharks",
+      "icon": "🦈",
+      "blurb": "Whale sharks.",
+      "at": [
+        -7.9,
+        39.7
+      ]
+    },
+    "DES": {
+      "name": "Dar es Salaam",
+      "icon": "🏙️",
+      "blurb": "Mainland city.",
+      "at": [
+        -6.816,
+        39.28
+      ]
+    },
+    "SEL": {
+      "name": "Nyerere (Selous) safari fly-in",
+      "icon": "🦁",
+      "blurb": "Fly-in safari.",
+      "at": [
+        -7.8,
+        38
+      ]
+    },
+    "BAG": {
+      "name": "Bagamoyo",
+      "icon": "🏚️",
+      "blurb": "Old slave port.",
+      "at": [
+        -6.44,
+        38.9
+      ]
+    },
+    "ZNZ": {
+      "name": "Abeid Amani Karume Airport",
+      "icon": "✈️",
+      "blurb": "Zanzibar's airport.",
+      "at": [
+        -6.222,
+        39.2249
+      ]
+    },
+    "$DAL": {
+      "name": "Dala-dala minibus",
+      "icon": "🚐",
+      "blurb": "Minibus."
+    },
+    "$BOA": {
+      "name": "Boat taxi",
+      "icon": "🛥️",
+      "blurb": "Boat taxi."
+    },
+    "$FER": {
+      "name": "Azam ferry to Dar es Salaam",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$PLN": {
+      "name": "Light aircraft",
+      "icon": "🛩️",
+      "blurb": "Light aircraft."
+    }
+  }
+}

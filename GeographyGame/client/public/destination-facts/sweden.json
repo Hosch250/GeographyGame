@@ -1,0 +1,598 @@
+{
+  "deck": "sweden",
+  "title": "Sweden",
+  "tiles": {
+    "ARN": {
+      "name": "Arlanda Airport",
+      "icon": "✈️",
+      "blurb": "Stockholm's airport.",
+      "at": [
+        59.6519,
+        17.9186
+      ]
+    },
+    "GAM": {
+      "name": "Gamla Stan",
+      "icon": "🏘️",
+      "blurb": "Stockholm's medieval island of ochre houses.",
+      "at": [
+        59.3251,
+        18.0711
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace",
+      "icon": "🏰",
+      "blurb": "A baroque royal palace.",
+      "at": [
+        59.3268,
+        18.0717
+      ]
+    },
+    "VAS": {
+      "name": "Vasa Museum",
+      "icon": "⛵",
+      "blurb": "A salvaged 1628 warship.",
+      "at": [
+        59.328,
+        18.0914
+      ]
+    },
+    "ABB": {
+      "name": "ABBA The Museum",
+      "icon": "🎤",
+      "blurb": "ABBA museum.",
+      "at": [
+        59.3253,
+        18.0965
+      ]
+    },
+    "SKA": {
+      "name": "Skansen",
+      "icon": "🏡",
+      "blurb": "Open-air museum.",
+      "at": [
+        59.3262,
+        18.1036
+      ]
+    },
+    "CIT": {
+      "name": "City Hall tower",
+      "icon": "🗼",
+      "blurb": "City Hall tower.",
+      "at": [
+        59.3275,
+        18.0543
+      ]
+    },
+    "FOT": {
+      "name": "Fotografiska",
+      "icon": "📷",
+      "blurb": "Photography.",
+      "at": [
+        59.3177,
+        18.0855
+      ]
+    },
+    "SOD": {
+      "name": "Södermalm",
+      "icon": "🛍️",
+      "blurb": "Hip island.",
+      "at": [
+        59.315,
+        18.07
+      ]
+    },
+    "MON": {
+      "name": "Monteliusvägen view",
+      "icon": "🌇",
+      "blurb": "Clifftop view.",
+      "at": [
+        59.3195,
+        18.062
+      ]
+    },
+    "MET": {
+      "name": "T-bana art",
+      "icon": "🚇",
+      "blurb": "Metro art.",
+      "at": [
+        59.331,
+        18.059
+      ]
+    },
+    "FIK": {
+      "name": "Fika",
+      "icon": "☕",
+      "blurb": "Coffee break.",
+      "at": [
+        59.3245,
+        18.07
+      ]
+    },
+    "MAR": {
+      "name": "Moderna Museet",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        59.326,
+        18.0845
+      ]
+    },
+    "DRO": {
+      "name": "Drottningholm Palace",
+      "icon": "🏰",
+      "blurb": "Royal residence.",
+      "at": [
+        59.3217,
+        17.8862
+      ]
+    },
+    "ARC": {
+      "name": "Archipelago boat",
+      "icon": "⛴️",
+      "blurb": "Archipelago boat.",
+      "at": [
+        59.33,
+        18.08
+      ]
+    },
+    "SAN": {
+      "name": "Sandhamn",
+      "icon": "⛵",
+      "blurb": "Sailing island.",
+      "at": [
+        59.288,
+        18.915
+      ]
+    },
+    "SIG": {
+      "name": "Sigtuna",
+      "icon": "🏘️",
+      "blurb": "Oldest town.",
+      "at": [
+        59.617,
+        17.724
+      ]
+    },
+    "BIR": {
+      "name": "Birka",
+      "icon": "⚔️",
+      "blurb": "Viking town.",
+      "at": [
+        59.335,
+        17.544
+      ]
+    },
+    "GOT": {
+      "name": "Landvetter Airport",
+      "icon": "✈️",
+      "blurb": "Gothenburg's airport.",
+      "at": [
+        57.6628,
+        12.2798
+      ]
+    },
+    "HAG": {
+      "name": "Haga café",
+      "icon": "🥐",
+      "blurb": "Giant cinnamon buns.",
+      "at": [
+        57.699,
+        11.956
+      ]
+    },
+    "LIS": {
+      "name": "Liseberg",
+      "icon": "🎢",
+      "blurb": "Amusement park.",
+      "at": [
+        57.695,
+        11.992
+      ]
+    },
+    "FEK": {
+      "name": "Feskekörka",
+      "icon": "🐟",
+      "blurb": "Fish church.",
+      "at": [
+        57.701,
+        11.958
+      ]
+    },
+    "SHE": {
+      "name": "Shellfish safari",
+      "icon": "🦞",
+      "blurb": "Shellfish safari.",
+      "at": [
+        58.35,
+        11.25
+      ]
+    },
+    "MAS": {
+      "name": "Marstrand",
+      "icon": "🏰",
+      "blurb": "Island fortress.",
+      "at": [
+        57.887,
+        11.585
+      ]
+    },
+    "SMO": {
+      "name": "Smögen",
+      "icon": "🦐",
+      "blurb": "Fishing village.",
+      "at": [
+        58.354,
+        11.22
+      ]
+    },
+    "KOS": {
+      "name": "Koster Islands",
+      "icon": "🏝️",
+      "blurb": "Islands.",
+      "at": [
+        58.89,
+        11.01
+      ]
+    },
+    "GOC": {
+      "name": "Göta Canal",
+      "icon": "🛶",
+      "blurb": "Canal.",
+      "at": [
+        58.49,
+        14.9
+      ]
+    },
+    "MAL": {
+      "name": "Malmö",
+      "icon": "🏙️",
+      "blurb": "Southern city.",
+      "at": [
+        55.605,
+        13.0038
+      ]
+    },
+    "TUR": {
+      "name": "Turning Torso",
+      "icon": "🏢",
+      "blurb": "Twisting tower.",
+      "at": [
+        55.613,
+        12.976
+      ]
+    },
+    "LUN": {
+      "name": "Lund Cathedral",
+      "icon": "⛪",
+      "blurb": "Cathedral.",
+      "at": [
+        55.704,
+        13.194
+      ]
+    },
+    "ALE": {
+      "name": "Ale's Stones",
+      "icon": "🪨",
+      "blurb": "Stone ship.",
+      "at": [
+        55.383,
+        14.054
+      ]
+    },
+    "OST": {
+      "name": "Österlen",
+      "icon": "🍎",
+      "blurb": "Countryside.",
+      "at": [
+        55.6,
+        14.2
+      ]
+    },
+    "KIV": {
+      "name": "Kivik apple market",
+      "icon": "🍎",
+      "blurb": "Apple market.",
+      "at": [
+        55.683,
+        14.23
+      ]
+    },
+    "KAL": {
+      "name": "Kalmar Castle",
+      "icon": "🏰",
+      "blurb": "A castle.",
+      "at": [
+        56.658,
+        16.359
+      ]
+    },
+    "OLA": {
+      "name": "Öland",
+      "icon": "🌾",
+      "blurb": "Island.",
+      "at": [
+        56.7,
+        16.65
+      ]
+    },
+    "GLA": {
+      "name": "Kingdom of Crystal glassworks",
+      "icon": "🫙",
+      "blurb": "Glassworks.",
+      "at": [
+        56.75,
+        15.6
+      ]
+    },
+    "AST": {
+      "name": "Astrid Lindgren's World",
+      "icon": "📚",
+      "blurb": "Story park.",
+      "at": [
+        57.662,
+        15.856
+      ]
+    },
+    "VIS": {
+      "name": "Visby",
+      "icon": "🏰",
+      "blurb": "Walled town.",
+      "at": [
+        57.6348,
+        18.2948
+      ]
+    },
+    "GOL": {
+      "name": "Gotland",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        57.47,
+        18.49
+      ]
+    },
+    "FAR": {
+      "name": "Fårö",
+      "icon": "🪨",
+      "blurb": "Sea stacks.",
+      "at": [
+        57.93,
+        19.15
+      ]
+    },
+    "UPP": {
+      "name": "Uppsala",
+      "icon": "🎓",
+      "blurb": "University town.",
+      "at": [
+        59.8586,
+        17.6389
+      ]
+    },
+    "GAU": {
+      "name": "Gamla Uppsala mounds",
+      "icon": "⛰️",
+      "blurb": "Royal mounds.",
+      "at": [
+        59.898,
+        17.63
+      ]
+    },
+    "DAL": {
+      "name": "Dalarna",
+      "icon": "🌲",
+      "blurb": "Folk heartland.",
+      "at": [
+        60.6,
+        15
+      ]
+    },
+    "DAH": {
+      "name": "Dala horse workshop",
+      "icon": "🐎",
+      "blurb": "Painted horses.",
+      "at": [
+        61,
+        14.6
+      ]
+    },
+    "SIL": {
+      "name": "Lake Siljan",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        60.95,
+        14.8
+      ]
+    },
+    "MID": {
+      "name": "Midsummer",
+      "icon": "🌸",
+      "blurb": "Midsummer.",
+      "at": [
+        60.93,
+        14.95
+      ]
+    },
+    "FAL": {
+      "name": "Falun copper mine",
+      "icon": "⛏️",
+      "blurb": "Copper mine.",
+      "at": [
+        60.6,
+        15.61
+      ]
+    },
+    "SAR": {
+      "name": "Sälen",
+      "icon": "⛷️",
+      "blurb": "Skiing.",
+      "at": [
+        61.16,
+        13.26
+      ]
+    },
+    "HIG": {
+      "name": "High Coast",
+      "icon": "🌊",
+      "blurb": "Rising coast.",
+      "at": [
+        63,
+        18.3
+      ]
+    },
+    "SKU": {
+      "name": "Skuleberget",
+      "icon": "⛰️",
+      "blurb": "A mountain.",
+      "at": [
+        63.13,
+        18.49
+      ]
+    },
+    "ARE": {
+      "name": "Åre",
+      "icon": "⛷️",
+      "blurb": "Ski town.",
+      "at": [
+        63.399,
+        13.081
+      ]
+    },
+    "KIR": {
+      "name": "Kiruna",
+      "icon": "⛏️",
+      "blurb": "Mining town.",
+      "at": [
+        67.8558,
+        20.2253
+      ]
+    },
+    "ICE": {
+      "name": "Icehotel",
+      "icon": "🧊",
+      "blurb": "Ice hotel.",
+      "at": [
+        67.848,
+        20.596
+      ]
+    },
+    "ABI": {
+      "name": "Abisko Aurora Sky Station",
+      "icon": "🌌",
+      "blurb": "Aurora station.",
+      "at": [
+        68.35,
+        18.82
+      ]
+    },
+    "KUN": {
+      "name": "Kungsleden",
+      "icon": "🥾",
+      "blurb": "Long trail.",
+      "at": [
+        68.2,
+        18.6
+      ]
+    },
+    "KEB": {
+      "name": "Kebnekaise",
+      "icon": "🏔️",
+      "blurb": "Highest peak.",
+      "at": [
+        67.9,
+        18.53
+      ]
+    },
+    "DOG": {
+      "name": "Dog sledding",
+      "icon": "🐕",
+      "blurb": "Dog sledding.",
+      "at": [
+        67.86,
+        20.55
+      ]
+    },
+    "SAM": {
+      "name": "Sámi reindeer",
+      "icon": "🦌",
+      "blurb": "Reindeer.",
+      "at": [
+        67.87,
+        20.4
+      ]
+    },
+    "JOK": {
+      "name": "Jokkmokk winter market",
+      "icon": "🧺",
+      "blurb": "Winter market.",
+      "at": [
+        66.607,
+        19.823
+      ]
+    },
+    "TRE": {
+      "name": "Treehotel",
+      "icon": "🌲",
+      "blurb": "Tree rooms.",
+      "at": [
+        66.044,
+        21.026
+      ]
+    },
+    "LUL": {
+      "name": "Luleå archipelago",
+      "icon": "🏝️",
+      "blurb": "Archipelago.",
+      "at": [
+        65.5,
+        22.3
+      ]
+    },
+    "GCT": {
+      "name": "Gammelstad church town",
+      "icon": "⛪",
+      "blurb": "Church town.",
+      "at": [
+        65.646,
+        22.028
+      ]
+    },
+    "SAU": {
+      "name": "Sauna and ice plunge",
+      "icon": "🧖",
+      "blurb": "Sauna.",
+      "at": [
+        65.5848,
+        22.1547
+      ]
+    },
+    "$SJT": {
+      "name": "SJ train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$NIG": {
+      "name": "Night train to Narvik",
+      "icon": "🚂",
+      "blurb": "Night train."
+    },
+    "$FER": {
+      "name": "Gotland ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$BOA": {
+      "name": "Waxholmsbolaget boat",
+      "icon": "⛴️",
+      "blurb": "Boat."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "deck": "southindia",
+  "title": "South India",
+  "tiles": {
+    "COK": {
+      "name": "Kochi Airport",
+      "icon": "✈️",
+      "blurb": "Kochi's airport.",
+      "at": [
+        10.152,
+        76.4019
+      ]
+    },
+    "FTK": {
+      "name": "Fort Kochi",
+      "icon": "🏘️",
+      "blurb": "Portuguese, Dutch and British layers in a seaside town.",
+      "at": [
+        9.9658,
+        76.2421
+      ]
+    },
+    "NET": {
+      "name": "Chinese fishing nets",
+      "icon": "🎣",
+      "blurb": "Cantilevered fishing nets at sunset.",
+      "at": [
+        9.968,
+        76.242
+      ]
+    },
+    "KAT": {
+      "name": "Kathakali show",
+      "icon": "🎭",
+      "blurb": "Painted-face dance drama.",
+      "at": [
+        9.964,
+        76.245
+      ]
+    },
+    "ALL": {
+      "name": "Alleppey backwaters",
+      "icon": "🛶",
+      "blurb": "Backwater canals.",
+      "at": [
+        9.4981,
+        76.3388
+      ]
+    },
+    "HOU": {
+      "name": "Houseboat night",
+      "icon": "🛥️",
+      "blurb": "A night on a houseboat.",
+      "at": [
+        9.53,
+        76.36
+      ]
+    },
+    "KUM": {
+      "name": "Kumarakom",
+      "icon": "🦢",
+      "blurb": "Lakeside village.",
+      "at": [
+        9.617,
+        76.43
+      ]
+    },
+    "MUN": {
+      "name": "Munnar tea hills",
+      "icon": "🍵",
+      "blurb": "Tea hills.",
+      "at": [
+        10.0889,
+        77.0595
+      ]
+    },
+    "ERA": {
+      "name": "Eravikulam",
+      "icon": "🐐",
+      "blurb": "Mountain goats.",
+      "at": [
+        10.19,
+        77.03
+      ]
+    },
+    "THE": {
+      "name": "Thekkady",
+      "icon": "🌿",
+      "blurb": "Spice town.",
+      "at": [
+        9.603,
+        77.161
+      ]
+    },
+    "PER": {
+      "name": "Periyar boat",
+      "icon": "🐘",
+      "blurb": "Lake boat.",
+      "at": [
+        9.56,
+        77.17
+      ]
+    },
+    "SPI": {
+      "name": "Spice plantation",
+      "icon": "🌶️",
+      "blurb": "Spice garden.",
+      "at": [
+        9.61,
+        77.15
+      ]
+    },
+    "VAR": {
+      "name": "Varkala cliffs",
+      "icon": "🌅",
+      "blurb": "Cliff beach.",
+      "at": [
+        8.7379,
+        76.7163
+      ]
+    },
+    "KOV": {
+      "name": "Kovalam",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        8.4,
+        76.979
+      ]
+    },
+    "TRV": {
+      "name": "Thiruvananthapuram",
+      "icon": "🏙️",
+      "blurb": "Kerala's capital.",
+      "at": [
+        8.5241,
+        76.9366
+      ]
+    },
+    "PAD": {
+      "name": "Padmanabhaswamy Temple",
+      "icon": "🛕",
+      "blurb": "A temple.",
+      "at": [
+        8.483,
+        76.944
+      ]
+    },
+    "AYU": {
+      "name": "Ayurveda retreat",
+      "icon": "🌿",
+      "blurb": "Ayurveda.",
+      "at": [
+        8.42,
+        76.97
+      ]
+    },
+    "WAY": {
+      "name": "Wayanad",
+      "icon": "🌳",
+      "blurb": "Forest hills.",
+      "at": [
+        11.685,
+        76.132
+      ]
+    },
+    "KAL": {
+      "name": "Kalaripayattu",
+      "icon": "🗡️",
+      "blurb": "Martial art.",
+      "at": [
+        9.966,
+        76.244
+      ]
+    },
+    "SAD": {
+      "name": "Sadya on a banana leaf",
+      "icon": "🍌",
+      "blurb": "Banana-leaf feast.",
+      "at": [
+        9.98,
+        76.28
+      ]
+    },
+    "THR": {
+      "name": "Thrissur Pooram",
+      "icon": "🐘",
+      "blurb": "Elephant festival.",
+      "at": [
+        10.5276,
+        76.2144
+      ]
+    },
+    "MAA": {
+      "name": "Chennai Airport",
+      "icon": "✈️",
+      "blurb": "Chennai's airport.",
+      "at": [
+        12.9941,
+        80.1709
+      ]
+    },
+    "CHE": {
+      "name": "Chennai",
+      "icon": "🏙️",
+      "blurb": "Tamil Nadu's capital.",
+      "at": [
+        13.0827,
+        80.2707
+      ]
+    },
+    "MAR": {
+      "name": "Marina Beach",
+      "icon": "🏖️",
+      "blurb": "A long beach.",
+      "at": [
+        13.05,
+        80.2824
+      ]
+    },
+    "KAP": {
+      "name": "Kapaleeshwarar Temple",
+      "icon": "🛕",
+      "blurb": "A temple.",
+      "at": [
+        13.0337,
+        80.2697
+      ]
+    },
+    "MAH": {
+      "name": "Mahabalipuram",
+      "icon": "🗿",
+      "blurb": "Rock carvings.",
+      "at": [
+        12.6208,
+        80.1945
+      ]
+    },
+    "SHO": {
+      "name": "Shore Temple",
+      "icon": "🛕",
+      "blurb": "Seaside temple.",
+      "at": [
+        12.6165,
+        80.199
+      ]
+    },
+    "KAN": {
+      "name": "Kanchipuram silk",
+      "icon": "🧵",
+      "blurb": "Silk saris.",
+      "at": [
+        12.8342,
+        79.7036
+      ]
+    },
+    "PON": {
+      "name": "Pondicherry",
+      "icon": "🏘️",
+      "blurb": "French quarter.",
+      "at": [
+        11.9416,
+        79.8083
+      ]
+    },
+    "AUR": {
+      "name": "Auroville",
+      "icon": "🌐",
+      "blurb": "Golden globe.",
+      "at": [
+        12.007,
+        79.81
+      ]
+    },
+    "TAN": {
+      "name": "Thanjavur Brihadeeswarar",
+      "icon": "🛕",
+      "blurb": "A great temple.",
+      "at": [
+        10.7828,
+        79.1318
+      ]
+    },
+    "CHT": {
+      "name": "Chettinad mansions",
+      "icon": "🏛️",
+      "blurb": "Mansions.",
+      "at": [
+        10.15,
+        78.78
+      ]
+    },
+    "MAD": {
+      "name": "Madurai",
+      "icon": "🏙️",
+      "blurb": "Temple city.",
+      "at": [
+        9.9252,
+        78.1198
+      ]
+    },
+    "MEE": {
+      "name": "Meenakshi Temple",
+      "icon": "🛕",
+      "blurb": "Painted towers.",
+      "at": [
+        9.9195,
+        78.1193
+      ]
+    },
+    "RAM": {
+      "name": "Rameswaram",
+      "icon": "🛕",
+      "blurb": "Island temple.",
+      "at": [
+        9.2881,
+        79.3174
+      ]
+    },
+    "KAY": {
+      "name": "Kanyakumari",
+      "icon": "🌅",
+      "blurb": "India's southern tip.",
+      "at": [
+        8.0883,
+        77.5385
+      ]
+    },
+    "OOT": {
+      "name": "Ooty",
+      "icon": "🏔️",
+      "blurb": "Hill station.",
+      "at": [
+        11.4102,
+        76.695
+      ]
+    },
+    "NIL": {
+      "name": "Nilgiri toy train",
+      "icon": "🚂",
+      "blurb": "Toy train.",
+      "at": [
+        11.35,
+        76.8
+      ]
+    },
+    "KOD": {
+      "name": "Kodaikanal",
+      "icon": "🏞️",
+      "blurb": "Hill station.",
+      "at": [
+        10.2381,
+        77.4892
+      ]
+    },
+    "TRI": {
+      "name": "Trichy Rock Fort",
+      "icon": "🏰",
+      "blurb": "Rock fort.",
+      "at": [
+        10.828,
+        78.697
+      ]
+    },
+    "SRI": {
+      "name": "Srirangam",
+      "icon": "🛕",
+      "blurb": "Island temple.",
+      "at": [
+        10.862,
+        78.69
+      ]
+    },
+    "DOS": {
+      "name": "Dosa breakfast",
+      "icon": "🥞",
+      "blurb": "Dosa.",
+      "at": [
+        13.04,
+        80.25
+      ]
+    },
+    "BLR": {
+      "name": "Bengaluru Airport",
+      "icon": "✈️",
+      "blurb": "Bengaluru's airport.",
+      "at": [
+        13.1986,
+        77.7066
+      ]
+    },
+    "BAN": {
+      "name": "Bengaluru",
+      "icon": "🏙️",
+      "blurb": "Tech city.",
+      "at": [
+        12.9716,
+        77.5946
+      ]
+    },
+    "CRA": {
+      "name": "Craft brewery crawl",
+      "icon": "🍺",
+      "blurb": "Breweries.",
+      "at": [
+        12.972,
+        77.64
+      ]
+    },
+    "MYS": {
+      "name": "Mysore",
+      "icon": "🏰",
+      "blurb": "Royal city.",
+      "at": [
+        12.2958,
+        76.6394
+      ]
+    },
+    "PAL": {
+      "name": "Mysore Palace lit up",
+      "icon": "✨",
+      "blurb": "Palace lights.",
+      "at": [
+        12.3052,
+        76.6552
+      ]
+    },
+    "DEV": {
+      "name": "Devaraja Market",
+      "icon": "🌸",
+      "blurb": "Market.",
+      "at": [
+        12.311,
+        76.652
+      ]
+    },
+    "COO": {
+      "name": "Coorg coffee",
+      "icon": "☕",
+      "blurb": "Coffee hills.",
+      "at": [
+        12.4244,
+        75.7382
+      ]
+    },
+    "HAM": {
+      "name": "Hampi",
+      "icon": "🪨",
+      "blurb": "Boulder ruins.",
+      "at": [
+        15.335,
+        76.46
+      ]
+    },
+    "VIR": {
+      "name": "Virupaksha Temple",
+      "icon": "🛕",
+      "blurb": "A temple.",
+      "at": [
+        15.335,
+        76.459
+      ]
+    },
+    "BAD": {
+      "name": "Badami caves",
+      "icon": "🕳️",
+      "blurb": "Cave temples.",
+      "at": [
+        15.918,
+        75.685
+      ]
+    },
+    "PAT": {
+      "name": "Pattadakal",
+      "icon": "🛕",
+      "blurb": "Temple group.",
+      "at": [
+        15.948,
+        75.816
+      ]
+    },
+    "HAL": {
+      "name": "Hoysala temples",
+      "icon": "🛕",
+      "blurb": "Carved temples.",
+      "at": [
+        13.21,
+        75.995
+      ]
+    },
+    "GOK": {
+      "name": "Gokarna",
+      "icon": "🏖️",
+      "blurb": "Beach town.",
+      "at": [
+        14.5479,
+        74.3188
+      ]
+    },
+    "JOG": {
+      "name": "Jog Falls",
+      "icon": "💦",
+      "blurb": "Waterfall.",
+      "at": [
+        14.229,
+        74.812
+      ]
+    },
+    "BAI": {
+      "name": "Bandipur tigers",
+      "icon": "🐅",
+      "blurb": "Tigers.",
+      "at": [
+        11.67,
+        76.63
+      ]
+    },
+    "KAB": {
+      "name": "Kabini",
+      "icon": "🐘",
+      "blurb": "River safari.",
+      "at": [
+        11.95,
+        76.35
+      ]
+    },
+    "HYD": {
+      "name": "Hyderabad",
+      "icon": "🏙️",
+      "blurb": "Pearl city.",
+      "at": [
+        17.385,
+        78.4867
+      ]
+    },
+    "CHA": {
+      "name": "Charminar",
+      "icon": "🕌",
+      "blurb": "Four minarets.",
+      "at": [
+        17.3616,
+        78.4747
+      ]
+    },
+    "BIR": {
+      "name": "Hyderabadi biryani",
+      "icon": "🍛",
+      "blurb": "Biryani.",
+      "at": [
+        17.365,
+        78.475
+      ]
+    },
+    "GOL": {
+      "name": "Golconda Fort",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        17.3833,
+        78.4011
+      ]
+    },
+    "TIR": {
+      "name": "Tirupati",
+      "icon": "🛕",
+      "blurb": "Pilgrim temple.",
+      "at": [
+        13.6833,
+        79.3474
+      ]
+    },
+    "ARA": {
+      "name": "Araku Valley",
+      "icon": "☕",
+      "blurb": "Coffee valley.",
+      "at": [
+        18.327,
+        82.877
+      ]
+    },
+    "$TRN": {
+      "name": "Indian Railways",
+      "icon": "🚂",
+      "blurb": "Train."
+    },
+    "$AUT": {
+      "name": "Auto-rickshaw",
+      "icon": "🛺",
+      "blurb": "Rickshaw."
+    },
+    "$BOA": {
+      "name": "Kerala ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$KSR": {
+      "name": "KSRTC bus",
+      "icon": "🚌",
+      "blurb": "Bus."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flight."
+    }
+  }
+}

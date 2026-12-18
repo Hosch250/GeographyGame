@@ -1,0 +1,485 @@
+{
+  "deck": "xian",
+  "title": "Xi'an",
+  "tiles": {
+    "POT": {
+      "name": "Pit 1 of the Terracotta Army",
+      "icon": "🗿",
+      "blurb": "Rows of life-size clay soldiers guarding the first emperor.",
+      "at": [
+        34.3853,
+        109.2785
+      ]
+    },
+    "PIT": {
+      "name": "Pits 2 and 3",
+      "icon": "🗿",
+      "blurb": "Archers, chariots and the command pit.",
+      "at": [
+        34.386,
+        109.277
+      ]
+    },
+    "MUS": {
+      "name": "Terracotta Army museum",
+      "icon": "🏛️",
+      "blurb": "Bronze chariots.",
+      "at": [
+        34.3845,
+        109.279
+      ]
+    },
+    "QIN": {
+      "name": "Qin Shi Huang's Mausoleum",
+      "icon": "⛰️",
+      "blurb": "Unopened tomb mound.",
+      "at": [
+        34.381,
+        109.254
+      ]
+    },
+    "HUA": {
+      "name": "Huaqing Palace hot springs",
+      "icon": "♨️",
+      "blurb": "Imperial hot springs.",
+      "at": [
+        34.363,
+        109.212
+      ]
+    },
+    "SOE": {
+      "name": "Song of Everlasting Sorrow show",
+      "icon": "🎭",
+      "blurb": "Outdoor show.",
+      "at": [
+        34.364,
+        109.213
+      ]
+    },
+    "LIS": {
+      "name": "Mount Li cable car",
+      "icon": "🚡",
+      "blurb": "Cable car.",
+      "at": [
+        34.358,
+        109.215
+      ]
+    },
+    "WAL": {
+      "name": "City walls by bike",
+      "icon": "🚲",
+      "blurb": "Wall-top ride.",
+      "at": [
+        34.251,
+        108.947
+      ]
+    },
+    "WAN": {
+      "name": "City walls lit at night",
+      "icon": "🏮",
+      "blurb": "Walls at night.",
+      "at": [
+        34.252,
+        108.948
+      ]
+    },
+    "SOU": {
+      "name": "South Gate (Yongning)",
+      "icon": "🏯",
+      "blurb": "Grand gate.",
+      "at": [
+        34.251,
+        108.947
+      ]
+    },
+    "BEL": {
+      "name": "Bell Tower",
+      "icon": "🔔",
+      "blurb": "Bell tower.",
+      "at": [
+        34.261,
+        108.943
+      ]
+    },
+    "DRU": {
+      "name": "Drum Tower drummers",
+      "icon": "🥁",
+      "blurb": "Drum tower.",
+      "at": [
+        34.262,
+        108.94
+      ]
+    },
+    "STE": {
+      "name": "Forest of Stone Steles",
+      "icon": "🪨",
+      "blurb": "Stone tablets.",
+      "at": [
+        34.255,
+        108.955
+      ]
+    },
+    "CAL": {
+      "name": "Calligraphy street",
+      "icon": "🖌️",
+      "blurb": "Calligraphy.",
+      "at": [
+        34.254,
+        108.952
+      ]
+    },
+    "MUQ": {
+      "name": "Muslim Quarter night food",
+      "icon": "🍢",
+      "blurb": "Night food street.",
+      "at": [
+        34.264,
+        108.939
+      ]
+    },
+    "GRM": {
+      "name": "Great Mosque",
+      "icon": "🕌",
+      "blurb": "Chinese-style mosque.",
+      "at": [
+        34.265,
+        108.937
+      ]
+    },
+    "BIA": {
+      "name": "Biangbiang noodles",
+      "icon": "🍜",
+      "blurb": "Wide noodles.",
+      "at": [
+        34.263,
+        108.938
+      ]
+    },
+    "ROU": {
+      "name": "Roujiamo",
+      "icon": "🥙",
+      "blurb": "Meat sandwich.",
+      "at": [
+        34.2645,
+        108.9395
+      ]
+    },
+    "PAO": {
+      "name": "Yangrou paomo",
+      "icon": "🍲",
+      "blurb": "Bread in mutton soup.",
+      "at": [
+        34.2635,
+        108.94
+      ]
+    },
+    "DUM": {
+      "name": "Dumpling banquet",
+      "icon": "🥟",
+      "blurb": "Dumpling banquet.",
+      "at": [
+        34.26,
+        108.945
+      ]
+    },
+    "BGP": {
+      "name": "Big Wild Goose Pagoda",
+      "icon": "🏯",
+      "blurb": "Tang pagoda.",
+      "at": [
+        34.2196,
+        108.964
+      ]
+    },
+    "FOU": {
+      "name": "Big Wild Goose Pagoda fountain show",
+      "icon": "⛲",
+      "blurb": "Fountain show.",
+      "at": [
+        34.222,
+        108.964
+      ]
+    },
+    "SGP": {
+      "name": "Small Wild Goose Pagoda",
+      "icon": "🏯",
+      "blurb": "Small pagoda.",
+      "at": [
+        34.24,
+        108.938
+      ]
+    },
+    "SHM": {
+      "name": "Shaanxi History Museum",
+      "icon": "🏺",
+      "blurb": "History museum.",
+      "at": [
+        34.224,
+        108.954
+      ]
+    },
+    "DTC": {
+      "name": "Datang Everbright City",
+      "icon": "🏮",
+      "blurb": "Lit Tang street.",
+      "at": [
+        34.215,
+        108.964
+      ]
+    },
+    "TAN": {
+      "name": "Tang Paradise",
+      "icon": "🏯",
+      "blurb": "Tang park.",
+      "at": [
+        34.21,
+        108.98
+      ]
+    },
+    "TDS": {
+      "name": "Tang Dynasty dinner show",
+      "icon": "💃",
+      "blurb": "Dinner show.",
+      "at": [
+        34.23,
+        108.955
+      ]
+    },
+    "QUJ": {
+      "name": "Qujiang Pool Park",
+      "icon": "🏞️",
+      "blurb": "Lake park.",
+      "at": [
+        34.2,
+        108.985
+      ]
+    },
+    "GUA": {
+      "name": "Guangren Lama Temple",
+      "icon": "🏯",
+      "blurb": "Lama temple.",
+      "at": [
+        34.269,
+        108.932
+      ]
+    },
+    "DAX": {
+      "name": "Daxingshan Temple",
+      "icon": "🏯",
+      "blurb": "Old temple.",
+      "at": [
+        34.237,
+        108.947
+      ]
+    },
+    "BAX": {
+      "name": "Baxian Taoist Temple",
+      "icon": "☯️",
+      "blurb": "Taoist temple.",
+      "at": [
+        34.27,
+        108.97
+      ]
+    },
+    "XIN": {
+      "name": "Xingjiao Temple",
+      "icon": "🏯",
+      "blurb": "Xuanzang's temple.",
+      "at": [
+        34.11,
+        108.97
+      ]
+    },
+    "FAM": {
+      "name": "Famen Temple",
+      "icon": "🏯",
+      "blurb": "Relic temple.",
+      "at": [
+        34.44,
+        107.9
+      ]
+    },
+    "HYL": {
+      "name": "Hanyangling Mausoleum",
+      "icon": "⛰️",
+      "blurb": "Han tomb.",
+      "at": [
+        34.44,
+        108.94
+      ]
+    },
+    "QIA": {
+      "name": "Qianling Mausoleum",
+      "icon": "⛰️",
+      "blurb": "Empress Wu's tomb.",
+      "at": [
+        34.58,
+        108.22
+      ]
+    },
+    "MAO": {
+      "name": "Maoling",
+      "icon": "⛰️",
+      "blurb": "Han emperor's tomb.",
+      "at": [
+        34.34,
+        108.57
+      ]
+    },
+    "ZHA": {
+      "name": "Zhaoling",
+      "icon": "⛰️",
+      "blurb": "Tang tomb.",
+      "at": [
+        34.63,
+        108.53
+      ]
+    },
+    "YON": {
+      "name": "Yongxing Fang food street",
+      "icon": "🍜",
+      "blurb": "Food street.",
+      "at": [
+        34.268,
+        108.955
+      ]
+    },
+    "SHU": {
+      "name": "Shuyuanmen",
+      "icon": "🖌️",
+      "blurb": "Old street.",
+      "at": [
+        34.253,
+        108.953
+      ]
+    },
+    "DEF": {
+      "name": "Defu Lane bars",
+      "icon": "🍸",
+      "blurb": "Bar lane.",
+      "at": [
+        34.256,
+        108.942
+      ]
+    },
+    "XIA": {
+      "name": "Xi'an Art Museum",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        34.218,
+        108.962
+      ]
+    },
+    "BAN": {
+      "name": "Banpo Neolithic Village",
+      "icon": "🛖",
+      "blurb": "Neolithic village.",
+      "at": [
+        34.272,
+        109.048
+      ]
+    },
+    "HSH": {
+      "name": "Mount Hua plank walk",
+      "icon": "🧗",
+      "blurb": "Plank walk.",
+      "at": [
+        34.478,
+        110.08
+      ]
+    },
+    "TAI": {
+      "name": "Taibai Mountain",
+      "icon": "🏔️",
+      "blurb": "High peak.",
+      "at": [
+        33.96,
+        107.77
+      ]
+    },
+    "ZHN": {
+      "name": "Zhongnan Mountains",
+      "icon": "⛰️",
+      "blurb": "Hermit mountains.",
+      "at": [
+        33.98,
+        108.95
+      ]
+    },
+    "LOU": {
+      "name": "Louguantai, Laozi's temple",
+      "icon": "☯️",
+      "blurb": "Laozi's temple.",
+      "at": [
+        34.06,
+        108.32
+      ]
+    },
+    "HUK": {
+      "name": "Hukou Waterfall",
+      "icon": "💦",
+      "blurb": "Yellow River falls.",
+      "at": [
+        36.14,
+        110.45
+      ]
+    },
+    "YAN": {
+      "name": "Yan'an caves",
+      "icon": "🕳️",
+      "blurb": "Revolution caves.",
+      "at": [
+        36.5853,
+        109.4897
+      ]
+    },
+    "PIN": {
+      "name": "Pingyao",
+      "icon": "🏯",
+      "blurb": "Walled town.",
+      "at": [
+        37.202,
+        112.178
+      ]
+    },
+    "LUO": {
+      "name": "Luoyang's Longmen Grottoes",
+      "icon": "🗿",
+      "blurb": "Buddha grottoes.",
+      "at": [
+        34.556,
+        112.47
+      ]
+    },
+    "XIY": {
+      "name": "Xianyang Airport",
+      "icon": "✈️",
+      "blurb": "Xi'an's airport.",
+      "at": [
+        34.4471,
+        108.7516
+      ]
+    },
+    "$MET": {
+      "name": "Xi'an Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$BIK": {
+      "name": "City wall bike",
+      "icon": "🚲",
+      "blurb": "Bike."
+    },
+    "$BUS": {
+      "name": "Tourist Bus 5 to the warriors",
+      "icon": "🚌",
+      "blurb": "Tourist bus."
+    },
+    "$CRH": {
+      "name": "High-speed rail from Xi'an North",
+      "icon": "🚄",
+      "blurb": "High-speed rail."
+    }
+  }
+}

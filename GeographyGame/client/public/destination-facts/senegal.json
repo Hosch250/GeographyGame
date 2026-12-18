@@ -1,0 +1,508 @@
+{
+  "deck": "senegal",
+  "title": "Senegal",
+  "tiles": {
+    "DSS": {
+      "name": "Blaise Diagne Airport",
+      "icon": "✈️",
+      "blurb": "Dakar's new airport, east of the city.",
+      "at": [
+        14.67,
+        -17.0733
+      ]
+    },
+    "REN": {
+      "name": "African Renaissance Monument",
+      "icon": "🗽",
+      "blurb": "A colossal bronze family on a hill above Dakar.",
+      "at": [
+        14.7222,
+        -17.495
+      ]
+    },
+    "GOR": {
+      "name": "Gorée Island",
+      "icon": "🏝️",
+      "blurb": "A car-free island of colonial houses.",
+      "at": [
+        14.6667,
+        -17.3983
+      ]
+    },
+    "SLA": {
+      "name": "House of Slaves",
+      "icon": "🚪",
+      "blurb": "The Door of No Return.",
+      "at": [
+        14.667,
+        -17.399
+      ]
+    },
+    "MCN": {
+      "name": "Museum of Black Civilizations",
+      "icon": "🏛️",
+      "blurb": "African civilizations.",
+      "at": [
+        14.678,
+        -17.433
+      ]
+    },
+    "IFA": {
+      "name": "Théodore Monod Museum",
+      "icon": "🎭",
+      "blurb": "West African masks.",
+      "at": [
+        14.667,
+        -17.432
+      ]
+    },
+    "SAN": {
+      "name": "Sandaga Market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        14.673,
+        -17.438
+      ]
+    },
+    "SOU": {
+      "name": "Soumbédioune fish market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        14.683,
+        -17.46
+      ]
+    },
+    "ALM": {
+      "name": "Pointe des Almadies",
+      "icon": "🌅",
+      "blurb": "Westernmost Africa.",
+      "at": [
+        14.745,
+        -17.526
+      ]
+    },
+    "NGO": {
+      "name": "N'Gor Island",
+      "icon": "🏝️",
+      "blurb": "An islet.",
+      "at": [
+        14.755,
+        -17.515
+      ]
+    },
+    "YOF": {
+      "name": "Yoff fishermen",
+      "icon": "🛶",
+      "blurb": "Fishing boats.",
+      "at": [
+        14.76,
+        -17.47
+      ]
+    },
+    "OUA": {
+      "name": "Ouakam mosque",
+      "icon": "🕌",
+      "blurb": "A seaside mosque.",
+      "at": [
+        14.724,
+        -17.504
+      ]
+    },
+    "THI": {
+      "name": "Thieboudienne lunch",
+      "icon": "🍲",
+      "blurb": "Fish and rice.",
+      "at": [
+        14.69,
+        -17.445
+      ]
+    },
+    "MBA": {
+      "name": "Mbalax club",
+      "icon": "🎶",
+      "blurb": "Dance music.",
+      "at": [
+        14.7,
+        -17.46
+      ]
+    },
+    "LUT": {
+      "name": "Senegalese wrestling",
+      "icon": "🤼",
+      "blurb": "Wrestling.",
+      "at": [
+        14.74,
+        -17.44
+      ]
+    },
+    "VDN": {
+      "name": "Village des Arts",
+      "icon": "🎨",
+      "blurb": "Artists' village.",
+      "at": [
+        14.74,
+        -17.46
+      ]
+    },
+    "ROS": {
+      "name": "Lake Retba (Lac Rose)",
+      "icon": "🩷",
+      "blurb": "A pink lake.",
+      "at": [
+        14.839,
+        -17.234
+      ]
+    },
+    "BAN": {
+      "name": "Bandia reserve",
+      "icon": "🦒",
+      "blurb": "Wildlife reserve.",
+      "at": [
+        14.58,
+        -17.02
+      ]
+    },
+    "KAY": {
+      "name": "Kayar fishing beach",
+      "icon": "🛶",
+      "blurb": "Fishing beach.",
+      "at": [
+        14.92,
+        -17.12
+      ]
+    },
+    "TOU": {
+      "name": "Touba",
+      "icon": "🕌",
+      "blurb": "A holy city.",
+      "at": [
+        14.85,
+        -15.8833
+      ]
+    },
+    "THS": {
+      "name": "Thiès tapestries",
+      "icon": "🧶",
+      "blurb": "Tapestries.",
+      "at": [
+        14.791,
+        -16.926
+      ]
+    },
+    "SAL": {
+      "name": "Saly",
+      "icon": "🏖️",
+      "blurb": "Beach resort.",
+      "at": [
+        14.445,
+        -17.01
+      ]
+    },
+    "SOM": {
+      "name": "Somone lagoon",
+      "icon": "🦩",
+      "blurb": "Lagoon.",
+      "at": [
+        14.485,
+        -17.08
+      ]
+    },
+    "POP": {
+      "name": "Popenguine",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        14.55,
+        -17.11
+      ]
+    },
+    "MBO": {
+      "name": "Mbour fish market",
+      "icon": "🐟",
+      "blurb": "Fish market.",
+      "at": [
+        14.42,
+        -16.96
+      ]
+    },
+    "JOA": {
+      "name": "Joal-Fadiouth shell island",
+      "icon": "🐚",
+      "blurb": "Shell island.",
+      "at": [
+        14.16,
+        -16.83
+      ]
+    },
+    "SAO": {
+      "name": "Saloum Delta",
+      "icon": "🌿",
+      "blurb": "Delta.",
+      "at": [
+        13.8,
+        -16.6
+      ]
+    },
+    "MAN": {
+      "name": "Mangrove pirogue",
+      "icon": "🛶",
+      "blurb": "Mangroves.",
+      "at": [
+        13.85,
+        -16.55
+      ]
+    },
+    "PAL": {
+      "name": "Palmarin",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        14,
+        -16.76
+      ]
+    },
+    "TOB": {
+      "name": "Toubacouta",
+      "icon": "🌿",
+      "blurb": "A river village.",
+      "at": [
+        13.78,
+        -16.47
+      ]
+    },
+    "FAT": {
+      "name": "Fathala reserve",
+      "icon": "🦁",
+      "blurb": "A reserve.",
+      "at": [
+        13.65,
+        -16.43
+      ]
+    },
+    "KAO": {
+      "name": "Kaolack market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        14.15,
+        -16.07
+      ]
+    },
+    "STL": {
+      "name": "Saint-Louis",
+      "icon": "🏘️",
+      "blurb": "Colonial island city.",
+      "at": [
+        16.03,
+        -16.5
+      ]
+    },
+    "FAI": {
+      "name": "Faidherbe Bridge",
+      "icon": "🌉",
+      "blurb": "An iron bridge.",
+      "at": [
+        16.025,
+        -16.503
+      ]
+    },
+    "GUE": {
+      "name": "Guet Ndar",
+      "icon": "🛶",
+      "blurb": "Fishing quarter.",
+      "at": [
+        16.02,
+        -16.51
+      ]
+    },
+    "JAZ": {
+      "name": "Saint-Louis Jazz Festival",
+      "icon": "🎷",
+      "blurb": "Jazz festival.",
+      "at": [
+        16.032,
+        -16.5
+      ]
+    },
+    "DJO": {
+      "name": "Djoudj bird sanctuary",
+      "icon": "🦩",
+      "blurb": "Bird sanctuary.",
+      "at": [
+        16.37,
+        -16.27
+      ]
+    },
+    "LAN": {
+      "name": "Langue de Barbarie",
+      "icon": "🏖️",
+      "blurb": "A sand spit.",
+      "at": [
+        15.9,
+        -16.51
+      ]
+    },
+    "LOM": {
+      "name": "Lompoul desert",
+      "icon": "🏜️",
+      "blurb": "Dunes.",
+      "at": [
+        15.45,
+        -16.68
+      ]
+    },
+    "POD": {
+      "name": "Podor",
+      "icon": "🏘️",
+      "blurb": "A river town.",
+      "at": [
+        16.65,
+        -14.96
+      ]
+    },
+    "SEN": {
+      "name": "Senegal River cruise",
+      "icon": "🛳️",
+      "blurb": "River cruise.",
+      "at": [
+        16.4,
+        -15.3
+      ]
+    },
+    "ZIG": {
+      "name": "Ziguinchor",
+      "icon": "🏘️",
+      "blurb": "Casamance capital.",
+      "at": [
+        12.5833,
+        -16.2719
+      ]
+    },
+    "CAP": {
+      "name": "Cap Skirring",
+      "icon": "🏖️",
+      "blurb": "Beach resort.",
+      "at": [
+        12.39,
+        -16.74
+      ]
+    },
+    "OUS": {
+      "name": "Oussouye kingdom",
+      "icon": "👑",
+      "blurb": "A kingdom.",
+      "at": [
+        12.485,
+        -16.545
+      ]
+    },
+    "ELI": {
+      "name": "Elinkine",
+      "icon": "🛶",
+      "blurb": "A river village.",
+      "at": [
+        12.5,
+        -16.66
+      ]
+    },
+    "KAR": {
+      "name": "Karabane Island",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        12.54,
+        -16.7
+      ]
+    },
+    "IMP": {
+      "name": "Impluvium houses",
+      "icon": "🛖",
+      "blurb": "Round houses.",
+      "at": [
+        12.55,
+        -16.55
+      ]
+    },
+    "KAF": {
+      "name": "Kafountine",
+      "icon": "🏖️",
+      "blurb": "A beach village.",
+      "at": [
+        12.93,
+        -16.73
+      ]
+    },
+    "TAM": {
+      "name": "Tambacounda",
+      "icon": "🏘️",
+      "blurb": "A crossroads town.",
+      "at": [
+        13.77,
+        -13.67
+      ]
+    },
+    "NIO": {
+      "name": "Niokolo-Koba",
+      "icon": "🦛",
+      "blurb": "National park.",
+      "at": [
+        13.07,
+        -13
+      ]
+    },
+    "KED": {
+      "name": "Kédougou",
+      "icon": "⛰️",
+      "blurb": "Hill town.",
+      "at": [
+        12.556,
+        -12.18
+      ]
+    },
+    "DIN": {
+      "name": "Dindéfélo Falls",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        12.38,
+        -12.32
+      ]
+    },
+    "BAS": {
+      "name": "Bassari country",
+      "icon": "🛖",
+      "blurb": "Hill villages.",
+      "at": [
+        12.55,
+        -12.6
+      ]
+    },
+    "$SEP": {
+      "name": "Sept-place taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxi."
+    },
+    "$TER": {
+      "name": "TER train",
+      "icon": "🚆",
+      "blurb": "Train."
+    },
+    "$CAR": {
+      "name": "Car rapide",
+      "icon": "🚌",
+      "blurb": "Painted bus."
+    },
+    "$FER": {
+      "name": "Dakar–Ziguinchor ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$CHA": {
+      "name": "Gorée chaloupe",
+      "icon": "⛴️",
+      "blurb": "Gorée boat."
+    }
+  }
+}

@@ -7,12 +7,12 @@ export const meta = {
   title: 'Croatia',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   zagreb: [
-    ['ZAG', 'Zagreb Airport', 0.5, 2],
+    ['ZAG', 'Zagreb Airport', 0.5, 1],
     ['UPT', 'Zagreb Upper Town', 0.5, 1],
     ['STM', 'St Mark\'s Church', 0.5, 1],
     ['DOL', 'Dolac Market', 0.5, 1, 'am'],
@@ -22,7 +22,7 @@ export const areas = {
     ['MED', 'Medvednica', 0.5, 1],
   ],
   continental: [
-    ['PLI', 'Plitvice Lakes', 1, 1],
+    ['PLI', 'Plitvice Lakes', 1, 2],
     ['RAS', 'Rastoke', 0.5, 1],
     ['VAR', 'Varaždin', 1, 1],
     ['TRA', 'Trakošćan Castle', 1, 1],
@@ -61,24 +61,24 @@ export const areas = {
   ],
   splitAndCentralDalmatia: [
     ['SPU', 'Split Airport', 0.5, 2],
-    ['DIO', 'Diocletian\'s Palace', 0.5, 2],
+    ['DIO', 'Diocletian\'s Palace', 0.5, 1],
     ['RIV', 'Split Riva', 0.5, 1, 'pm'],
     ['MAR', 'Marjan Hill', 0.5, 2],
     ['TRO', 'Trogir', 1, 2],
     ['KLI', 'Klis Fortress', 0.5, 2],
-    ['OMI', 'Omiš and the Cetina rafting', 1, 1],
-    ['MAK', 'Makarska Riviera', 1, 2],
+    ['OMI', 'Omiš and the Cetina rafting', 1, 2],
+    ['MAK', 'Makarska Riviera', 1, 1],
     ['BIO', 'Biokovo Skywalk', 1, 2],
     ['HVA', 'Hvar town', 1, 2],
     ['PAL', 'Pakleni Islands', 1, 2],
     ['BOL', 'Bol\'s Zlatni Rat', 1, 2],
-    ['VIS', 'Vis and the Blue Cave', 1, 2],
+    ['VIS', 'Vis and the Blue Cave', 1, 1],
   ],
   southernDalmatia: [
     ['DBV', 'Dubrovnik Airport', 0.5, 1],
     ['DBW', 'Dubrovnik city walls', 0.5, 1, 'am'],
     ['STR', 'Stradun', 0.5, 1],
-    ['LOK', 'Lokrum', 0.5, 1],
+    ['LOK', 'Lokrum', 0.5, 2],
     ['CAB', 'Dubrovnik cable car', 0.5, 1, 'pm'],
     ['KCU', 'Korčula', 1, 1],
     ['MLJ', 'Mljet', 1, 1],
@@ -88,7 +88,7 @@ export const areas = {
   ],
   transport: [
     ['$CAT', 'Catamaran', 0.5, 1],
-    ['$FER', 'Jadrolinija car ferry', 0.5, 1],
+    ['$FER', 'Jadrolinija car ferry', 0.5, 2],
     ['$BUS', 'Coach', 0.5, 1],
     ['$CAR', 'Rental car', 0.5, 1],
     ['$YAC', 'Sailing yacht', 0.5, 1],
@@ -119,4 +119,13 @@ export const links = [
   ['$YAC', 'HVA'], ['$YAC', 'VIS'], ['$YAC', 'KOR'], ['$YAC', 'PAL'], ['$YAC', 'KCU'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['HVA', 'SPU'], ['SPU', 'VIS'], ['BOL', 'SPU'], ['HVA', 'TRO'], ['MAK', 'SPU'], ['HVA', 'PAL'], ['BOL', 'VIS'], ['SPU', 'TRO'],
+  ['DIO', 'RIV'], ['MAR', 'OMI'], ['KLI', 'MAK'], ['BIO', 'HVA'], ['PAL', 'VIS'], ['BIO', 'BOL'], ['KCU', 'PEL'], ['ZAG', 'ZAO'],
+  ['DIO', 'SPU'], ['RIV', 'TRO'], ['MAR', 'PAL'], ['KLI', 'OMI'], ['MAK', 'VIS'], ['BOL', 'HVA'], ['RAS', 'ZAG'], ['DBV', 'KCU'],
+  ['SAM', 'ZAG'], ['DIO', 'MAR'], ['RIV', 'SPU'], ['TRO', 'VIS'], ['KLI', 'PAL'], ['MAK', 'OMI'], ['DBW', 'LOK'], ['KCU', 'MLJ'],
+  ['VUK', 'ZAG'], ['DIO', 'HVA'], ['MAK', 'PEL'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);
