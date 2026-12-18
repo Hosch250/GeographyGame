@@ -1,4 +1,6 @@
+import { RouteDeckKind } from "../../api/types";
 import { fitsWhere } from "../destination";
+import { tripKind } from "../trip";
 import { gamePlaceInfo } from "../geo/geo";
 import { useGame } from "./GameSessionContext";
 import { useTurn } from "./useTurn";
@@ -14,10 +16,11 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
   if (turn.finished) {
     const winner = game.winningPlayerIndex ?? game.currentPlayerIndex;
     const name = game.players[winner]?.name ?? "Someone";
+    const route = turn.trip ? (turn.trip.kind === RouteDeckKind.Trail ? "trail" : "journey") : null;
     if (game.players[winner]?.isMe) {
-      return { text: "Route complete. You win!", state: "won" };
+      return { text: route ? `${route === "trail" ? "Trail" : "Journey"} complete. You win!` : "Route complete. You win!", state: "won" };
     }
-    return { text: short ? `${name} wins!` : `${name} completed their route and wins!`, state: "won" };
+    return { text: short ? `${name} wins!` : `${name} ${route ? `finished the ${route}` : "completed their route"} and wins!`, state: "won" };
   }
 
   if (!turn.myTurn) {
@@ -26,6 +29,14 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
   }
 
   if (!hand) {
+    if (turn.canPutBack) {
+      return {
+        text: short
+          ? "Your turn: draw, or put a tile back"
+          : "Your turn. Your route can no longer be finished: draw, or put one of your placed tiles back on a pile.",
+        state: "mine",
+      };
+    }
     if (turn.seeding) {
       return { text: short ? "Your turn: draw a tile" : "Your turn. Draw a tile to fill an empty stop on your route.", state: "mine" };
     }
@@ -43,6 +54,16 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
   const pile = turn.firstEmptyPile === -1 ? "any pile" : `Discard ${turn.firstEmptyPile + 1}`;
   if (turn.mustDiscard) {
     return { text: short ? `Discard ${name} to end turn` : `Discard ${name} onto ${pile} to end your turn.`, state: "mine" };
+  }
+
+  if (turn.trip) {
+    const where = tripKind(turn.trip, hand);
+    return {
+      text: short
+        ? `Place ${name} or discard it`
+        : `${name}${where ? ` (${where})` : ""}. Place it in a lit slot, where it stays, or discard it.`,
+      state: "mine",
+    };
   }
 
   if (turn.destination) {
