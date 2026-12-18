@@ -1,0 +1,126 @@
+// United Kingdom destination deck (Grand Tour plan). Country deck under Europe. Not balanced yet.
+// Heathrow (LHR), Manchester (MAA) and Edinburgh (EDI) are the hubs; National Rail joins the cities, the Caledonian Sleeper runs to the Highlands, and a ferry or flight reaches Belfast.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'UkDeck',
+  title: 'United Kingdom',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  london: [
+    ['LHR', 'Heathrow Airport', 0.5, 2],
+    ['BIG', 'Big Ben and Westminster', 0.5, 2],
+    ['TOW', 'Tower of London', 0.5, 2],
+    ['BMU', 'British Museum', 0.5, 2],
+    ['BUC', 'Buckingham Palace', 0.5, 2],
+    ['EYE', 'London Eye', 0.5, 2],
+    ['SHO', 'West End show', 0.5, 2, 'pm'],
+    ['TEA', 'Afternoon tea', 0.5, 2, 'pm'],
+    ['BOR', 'Borough Market', 0.5, 2, 'am'],
+    ['GRE', 'Greenwich', 0.5, 2],
+    ['WBS', 'Harry Potter studio tour', 0.5, 2],
+    ['KEW', 'Kew Gardens', 0.5, 2],
+  ],
+  southOfEngland: [
+    ['WIN', 'Windsor Castle', 0.5, 2],
+    ['STO', 'Stonehenge', 1, 2],
+    ['BAT', 'Bath', 1, 2],
+    ['OXF', 'Oxford', 1, 2],
+    ['CAB', 'Cambridge', 1, 2],
+    ['CTS', 'The Cotswolds', 1, 2],
+    ['BRI', 'Brighton', 1, 2],
+    ['CAN', 'Canterbury', 1, 2],
+    ['DOV', 'White Cliffs of Dover', 1, 2],
+    ['SDS', 'Seven Sisters', 1, 2],
+    ['JUR', 'Jurassic Coast and Durdle Door', 1, 2],
+    ['CRN', 'Cornwall\'s St Ives', 1, 2],
+    ['MIN', 'Minack Theatre', 0.5, 2, 'pm'],
+    ['EDP', 'Eden Project', 1, 2],
+  ],
+  midlandsAndTheNorth: [
+    ['STR', 'Stratford-upon-Avon', 1, 2],
+    ['WAR', 'Warwick Castle', 1, 2],
+    ['MAN', 'Manchester', 1, 2],
+    ['OLD', 'Old Trafford', 0.5, 2],
+    ['LIV', 'Liverpool and the Beatles', 1, 2],
+    ['YOR', 'York', 1, 2],
+    ['YKD', 'Yorkshire Dales', 1, 2],
+    ['LAK', 'Lake District', 1, 2],
+    ['HAD', 'Hadrian\'s Wall', 1, 2],
+    ['DUR', 'Durham Cathedral', 1, 2],
+    ['PDK', 'Peak District', 1, 2],
+    ['CHT', 'Chatsworth House', 1, 2],
+    ['MAA', 'Manchester Airport', 0.5, 2],
+  ],
+  wales: [
+    ['CDF', 'Cardiff Castle', 1, 2],
+    ['SNO', 'Snowdonia', 1, 2],
+    ['CON', 'Conwy Castle', 1, 2],
+    ['PEM', 'Pembrokeshire Coast', 1, 2],
+  ],
+  scotland: [
+    ['EDI', 'Edinburgh Airport', 0.5, 2],
+    ['EDC', 'Edinburgh Castle', 0.5, 2],
+    ['RYM', 'Royal Mile', 0.5, 2],
+    ['ART', 'Arthur\'s Seat', 0.5, 2, 'am'],
+    ['GLA', 'Glasgow', 1, 2],
+    ['STI', 'Stirling Castle', 1, 2],
+    ['STA', 'St Andrews', 1, 2],
+    ['LOM', 'Loch Lomond', 1, 2],
+    ['GLC', 'Glencoe', 1, 2],
+    ['NES', 'Loch Ness', 1, 2],
+    ['SKY', 'Isle of Skye', 1, 2],
+    ['GFV', 'Glenfinnan Viaduct', 1, 2],
+    ['WHI', 'Speyside whisky', 1, 2],
+  ],
+  northernIreland: [
+    ['BEL', 'Belfast\'s Titanic Quarter', 1, 2],
+    ['GCW', 'Giant\'s Causeway', 1, 2],
+    ['DAR', 'Dark Hedges', 0.5, 2],
+  ],
+  experiences: [
+    ['PUB', 'Pub quiz', 0.5, 2, 'pm'],
+    ['FIS', 'Fish and chips by the sea', 0.5, 2],
+  ],
+  transport: [
+    ['$TUB', 'The Tube', 0.5, 2],
+    ['$TRN', 'National Rail', 0.5, 2],
+    ['$CAL', 'Caledonian Sleeper', 0.5, 2],
+    ['$JAC', 'Jacobite steam train', 0.5, 2],
+    ['$CAR', 'Rental car', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // London
+  ['LHR', 'KEW'], ['KEW', 'BIG'], ['BIG', 'EYE'], ['EYE', 'BOR'], ['BOR', 'TOW'], ['TOW', 'GRE'], ['BIG', 'BUC'],
+  ['BUC', 'TEA'], ['TEA', 'SHO'], ['SHO', 'BMU'], ['LHR', 'WBS'],
+  // the south of England
+  ['LHR', 'WIN'], ['WIN', 'OXF'], ['OXF', 'CTS'], ['CTS', 'BAT'], ['BAT', 'STO'], ['STO', 'JUR'], ['JUR', 'CRN'],
+  ['CRN', 'MIN'], ['CRN', 'EDP'], ['BMU', 'CAB'], ['GRE', 'CAN'], ['CAN', 'DOV'], ['DOV', 'SDS'], ['SDS', 'BRI'],
+  // the Midlands and the north
+  ['CTS', 'STR'], ['STR', 'WAR'], ['WAR', 'CHT'], ['CHT', 'PDK'], ['PDK', 'MAN'], ['MAN', 'OLD'], ['MAN', 'MAA'],
+  ['MAN', 'LIV'], ['MAN', 'YOR'], ['YOR', 'YKD'], ['YKD', 'LAK'], ['LAK', 'HAD'], ['HAD', 'DUR'], ['DUR', 'YOR'],
+  ['CAB', 'YOR'],
+  // Wales
+  ['BAT', 'CDF'], ['CDF', 'PEM'], ['PEM', 'SNO'], ['SNO', 'CON'], ['CON', 'LIV'],
+  // Scotland
+  ['EDI', 'EDC'], ['EDC', 'RYM'], ['RYM', 'ART'], ['EDI', 'STI'], ['STI', 'GLA'], ['GLA', 'LOM'], ['LOM', 'GLC'],
+  ['GLC', 'GFV'], ['GFV', 'SKY'], ['GLC', 'NES'], ['NES', 'WHI'], ['EDC', 'STA'], ['HAD', 'EDC'], ['STA', 'WHI'],
+  // Northern Ireland
+  ['BEL', 'DAR'], ['DAR', 'GCW'], ['GLA', 'BEL'],
+  // experiences
+  ['PUB', 'SHO'], ['FIS', 'BRI'],
+  // transport
+  ['$TUB', 'BIG'], ['$TUB', 'TOW'], ['$TUB', 'BMU'], ['$TUB', 'LHR'], ['$TUB', 'GRE'], ['$TRN', 'BIG'],
+  ['$TRN', 'BAT'], ['$TRN', 'OXF'], ['$TRN', 'CAB'], ['$TRN', 'YOR'], ['$TRN', 'MAN'], ['$TRN', 'EDC'],
+  ['$TRN', 'GLA'], ['$TRN', 'BRI'], ['$TRN', 'CAN'], ['$CAL', 'BMU'], ['$CAL', 'EDC'], ['$CAL', 'GLC'],
+  ['$CAL', 'NES'], ['$JAC', 'GFV'], ['$JAC', 'SKY'], ['$CAR', 'CTS'], ['$CAR', 'LAK'], ['$CAR', 'SNO'],
+  ['$CAR', 'SKY'], ['$CAR', 'CRN'], ['$CAR', 'YKD'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

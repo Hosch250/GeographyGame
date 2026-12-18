@@ -1,0 +1,104 @@
+// Panama City destination deck (Grand Tour plan). City deck under Panama. Not balanced yet.
+// Day trips leave from Albrook bus terminal, the Corozal station for the Canal Railway, the Amador causeway for the islands, or Tocumen (PTY).
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'PanamacityDeck',
+  title: 'Panama City',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  cascoViejo: [
+    ['PLZ', 'Plaza de la Independencia', 0.5, 2],
+    ['CAT', 'Metropolitan Cathedral', 0.5, 2],
+    ['GOL', 'Golden Altar of San José', 0.5, 2],
+    ['CAN', 'Canal Museum', 0.5, 2],
+    ['FRA', 'Plaza de Francia', 0.5, 2],
+    ['BOV', 'Las Bóvedas', 0.5, 2],
+    ['ROO', 'Rooftop bar in Casco Viejo', 0.5, 2, 'pm'],
+    ['HAT', 'Panama hat shop', 0.5, 2],
+    ['CHO', 'Chocolate tasting', 0.5, 2],
+    ['CAF', 'Geisha coffee', 0.5, 2],
+    ['SAL', 'Salsa night', 0.5, 2, 'pm'],
+  ],
+  bayAndTheCity: [
+    ['CIN', 'Cinta Costera', 0.5, 2],
+    ['FIS', 'Mercado de Mariscos ceviche', 0.5, 2],
+    ['SKY', 'Skyline at night', 0.5, 2, 'pm'],
+    ['BIO', 'Biomuseo', 0.5, 2],
+    ['CAU', 'Amador Causeway by bike', 0.5, 2],
+    ['PVJ', 'Panamá Viejo ruins', 0.5, 2],
+    ['ANC', 'Cerro Ancón', 0.5, 2, 'am'],
+    ['MET', 'Metropolitan Natural Park', 0.5, 2],
+    ['BAL', 'Balboa Avenue', 0.5, 2],
+    ['MAL', 'Albrook Mall', 0.5, 2],
+  ],
+  theCanal: [
+    ['MIR', 'Miraflores Locks', 0.5, 2],
+    ['AGU', 'Agua Clara Locks', 0.5, 2],
+    ['PAR', 'Partial canal transit', 1, 2],
+    ['GAT', 'Gatún Lake boat and monkeys', 0.5, 2],
+    ['SOB', 'Soberanía National Park', 0.5, 2, 'am'],
+    ['PIP', 'Pipeline Road birding', 0.5, 2, 'am'],
+    ['GAM', 'Gamboa', 0.5, 2],
+    ['EMB', 'Emberá village', 1, 2],
+  ],
+  pacificCoastAndIslands: [
+    ['TAB', 'Taboga Island', 1, 2],
+    ['CON', 'Contadora', 1, 2],
+    ['PDP', 'Pearl Islands', 1, 2],
+    ['CRL', 'Coronado beaches', 1, 2],
+    ['VAL', 'El Valle de Antón', 1, 2],
+  ],
+  caribbean: [
+    ['SBL', 'San Blas Islands', 1, 2],
+    ['GUN', 'Guna Yala overnight', 1, 2],
+    ['POB', 'Portobelo forts', 1, 2],
+    ['SLR', 'San Lorenzo Fort', 1, 2],
+    ['ISG', 'Isla Grande', 1, 2],
+    ['COL', 'Colón', 0.5, 2],
+  ],
+  furtherAfield: [
+    ['BOC', 'Bocas del Toro', 1, 2],
+    ['BOQ', 'Boquete coffee', 1, 2],
+    ['BAR', 'Volcán Barú', 1, 2],
+    ['CHI', 'Chiriquí hot springs', 1, 2],
+    ['COI', 'Coiba diving', 1, 2],
+    ['SCA', 'Santa Catalina surf', 1, 2],
+    ['DAR', 'Darién', 1, 2],
+    ['PTY', 'Tocumen Airport', 0.5, 2],
+  ],
+  transport: [
+    ['$MET', 'Panama Metro', 0.5, 2],
+    ['$CNR', 'Panama Canal Railway', 0.5, 2],
+    ['$FER', 'Taboga ferry', 0.5, 2],
+    ['$FLT', 'Domestic flight', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // Casco Viejo
+  ['PLZ', 'CAT'], ['CAT', 'GOL'], ['GOL', 'FRA'], ['FRA', 'BOV'], ['PLZ', 'CAN'], ['CAN', 'FRA'], ['ROO', 'PLZ'],
+  ['HAT', 'PLZ'], ['CHO', 'GOL'], ['CAF', 'PLZ'], ['SAL', 'ROO'],
+  // the bay and the city
+  ['PLZ', 'CIN'], ['CIN', 'FIS'], ['CIN', 'SKY'], ['SKY', 'BAL'], ['BAL', 'PVJ'], ['PVJ', 'PTY'], ['FIS', 'CAU'],
+  ['CAU', 'BIO'], ['ANC', 'CAU'], ['ANC', 'MET'], ['MET', 'MAL'], ['MAL', 'ANC'],
+  // the Canal
+  ['ANC', 'MIR'], ['MIR', 'SOB'], ['SOB', 'GAM'], ['GAM', 'PIP'], ['GAM', 'GAT'], ['GAT', 'PAR'], ['GAT', 'AGU'],
+  ['AGU', 'COL'], ['COL', 'SLR'], ['SOB', 'EMB'],
+  // the Pacific coast and islands
+  ['CAU', 'TAB'], ['CON', 'PDP'], ['PTY', 'CRL'], ['CRL', 'VAL'],
+  // the Caribbean
+  ['COL', 'POB'], ['POB', 'ISG'], ['SBL', 'GUN'],
+  // further afield
+  ['BOQ', 'BAR'], ['BOQ', 'CHI'], ['VAL', 'SCA'], ['SCA', 'COI'], ['PTY', 'DAR'],
+  // transport
+  ['$MET', 'PLZ'], ['$MET', 'BAL'], ['$MET', 'MAL'], ['$MET', 'PTY'], ['$CNR', 'MAL'], ['$CNR', 'COL'],
+  ['$FER', 'CAU'], ['$FER', 'TAB'], ['$FER', 'CON'], ['$FLT', 'MAL'], ['$FLT', 'BOC'], ['$FLT', 'BOQ'],
+  ['$FLT', 'SBL'], ['$FLT', 'CON'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

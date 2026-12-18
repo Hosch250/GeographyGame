@@ -1,0 +1,127 @@
+// New York destination deck (Grand Tour plan). City deck under the USA. Not balanced yet.
+// Day trips leave from Penn Station for Philadelphia, Grand Central for the Hudson Valley, Jamaica for the Hamptons, or JFK.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'NewyorkDeck',
+  title: 'New York',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  lowerManhattan: [
+    ['LIB', 'Statue of Liberty', 0.5, 2, 'am'],
+    ['ELL', 'Ellis Island', 0.5, 2],
+    ['MEM', '9/11 Memorial and Museum', 0.5, 2],
+    ['WTC', 'One World Observatory', 0.5, 2],
+    ['WAL', 'Wall Street and the Charging Bull', 0.5, 2],
+    ['BAT', 'Battery Park', 0.5, 2],
+    ['SSP', 'South Street Seaport', 0.5, 2],
+  ],
+  downtownNeighborhoods: [
+    ['CHN', 'Chinatown dumplings', 0.5, 2],
+    ['LIT', 'Little Italy', 0.5, 2],
+    ['SOH', 'SoHo shopping', 0.5, 2],
+    ['GRV', 'Greenwich Village jazz club', 0.5, 2, 'pm'],
+    ['WSP', 'Washington Square Park', 0.5, 2],
+    ['LES', 'Lower East Side Tenement Museum', 0.5, 2],
+    ['KAT', 'Katz\'s Delicatessen', 0.5, 2],
+  ],
+  chelseaAndTheWestSide: [
+    ['HIG', 'The High Line', 0.5, 2],
+    ['CHM', 'Chelsea Market', 0.5, 2],
+    ['VES', 'Hudson Yards and the Edge', 0.5, 2],
+    ['WHI', 'Whitney Museum', 0.5, 2],
+    ['LTI', 'Little Island', 0.5, 2],
+    ['INT', 'Intrepid Museum', 0.5, 2],
+  ],
+  midtown: [
+    ['ESB', 'Empire State Building', 0.5, 2],
+    ['TIM', 'Times Square at night', 0.5, 2, 'pm'],
+    ['BWY', 'Broadway show', 0.5, 2, 'pm'],
+    ['ROC', 'Top of the Rock', 0.5, 2],
+    ['GCT', 'Grand Central Terminal', 0.5, 2],
+    ['NYP', 'New York Public Library', 0.5, 2],
+    ['MOM', 'MoMA', 0.5, 2],
+    ['STP', 'St Patrick\'s Cathedral', 0.5, 2],
+    ['FAO', 'Fifth Avenue shopping', 0.5, 2],
+    ['SUM', 'Summit One Vanderbilt', 0.5, 2],
+    ['UNH', 'United Nations tour', 0.5, 2],
+    ['CAR', 'Carnegie Hall concert', 0.5, 2, 'pm'],
+  ],
+  centralParkAndTheUpperSides: [
+    ['CPK', 'Central Park', 0.5, 2],
+    ['MET', 'The Met', 0.5, 2],
+    ['GUG', 'Guggenheim', 0.5, 2],
+    ['AMN', 'American Museum of Natural History', 0.5, 2],
+    ['LIN', 'Lincoln Center opera', 0.5, 2, 'pm'],
+    ['BIK', 'Central Park by bike', 0.5, 2],
+  ],
+  uptown: [
+    ['HAR', 'Harlem gospel brunch', 0.5, 2, 'am'],
+    ['APO', 'Apollo Theater', 0.5, 2, 'pm'],
+    ['CLO', 'The Cloisters', 0.5, 2],
+    ['COL', 'Columbia University and the cathedral', 0.5, 2],
+  ],
+  brooklyn: [
+    ['BRB', 'Walk the Brooklyn Bridge', 0.5, 2],
+    ['DUM', 'DUMBO', 0.5, 2],
+    ['WIL', 'Williamsburg', 0.5, 2],
+    ['SMO', 'Smorgasburg', 0.5, 2],
+    ['CON', 'Coney Island', 0.5, 2],
+    ['BBG', 'Brooklyn Botanic Garden', 0.5, 2],
+  ],
+  queensAndTheBronx: [
+    ['FLU', 'Flushing food', 0.5, 2],
+    ['MOV', 'Museum of the Moving Image', 0.5, 2],
+    ['YAN', 'Yankee Stadium game', 0.5, 2, 'pm'],
+    ['ZOO', 'Bronx Zoo', 0.5, 2],
+    ['NYB', 'New York Botanical Garden', 0.5, 2],
+  ],
+  dayTrips: [
+    ['HUD', 'Hudson Valley and Storm King', 1, 2],
+    ['HAM', 'The Hamptons', 1, 2],
+    ['PHI', 'Philadelphia', 1, 2],
+    ['JFK', 'JFK Airport', 0.5, 2],
+  ],
+  transport: [
+    ['$SUB', 'Subway', 0.5, 2],
+    ['$FER', 'Staten Island Ferry', 0.5, 2],
+    ['$TRA', 'Roosevelt Island Tramway', 0.5, 2],
+    ['$AMT', 'Amtrak from Penn Station', 0.5, 2],
+    ['$CAB', 'Yellow cab', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // Lower Manhattan
+  ['BAT', 'LIB'], ['LIB', 'ELL'], ['BAT', 'WAL'], ['WAL', 'MEM'], ['MEM', 'WTC'], ['WAL', 'SSP'],
+  // downtown neighbourhoods
+  ['CHN', 'LIT'], ['LIT', 'SOH'], ['SOH', 'GRV'], ['GRV', 'WSP'], ['CHN', 'LES'], ['LES', 'KAT'], ['WTC', 'SOH'],
+  ['SSP', 'CHN'],
+  // Chelsea and the West Side
+  ['HIG', 'CHM'], ['HIG', 'VES'], ['HIG', 'WHI'], ['WHI', 'LTI'], ['VES', 'INT'], ['GRV', 'WHI'],
+  // Midtown
+  ['ESB', 'NYP'], ['NYP', 'GCT'], ['GCT', 'SUM'], ['SUM', 'UNH'], ['NYP', 'TIM'], ['TIM', 'BWY'], ['TIM', 'ROC'],
+  ['ROC', 'STP'], ['STP', 'FAO'], ['FAO', 'MOM'], ['MOM', 'CAR'], ['ESB', 'CHM'], ['VES', 'ESB'], ['INT', 'TIM'],
+  // Central Park and the Upper Sides
+  ['CPK', 'MET'], ['MET', 'GUG'], ['CPK', 'AMN'], ['AMN', 'LIN'], ['LIN', 'CAR'], ['CPK', 'BIK'], ['CPK', 'FAO'],
+  // uptown
+  ['HAR', 'APO'], ['HAR', 'COL'], ['COL', 'CLO'], ['CPK', 'HAR'],
+  // Brooklyn
+  ['BRB', 'DUM'], ['DUM', 'WIL'], ['WIL', 'SMO'], ['BBG', 'DUM'], ['CON', 'BBG'], ['SSP', 'BRB'],
+  // Queens and the Bronx
+  ['FLU', 'MOV'], ['MOV', 'UNH'], ['YAN', 'ZOO'], ['ZOO', 'NYB'], ['YAN', 'HAR'], ['FLU', 'JFK'],
+  // day trips
+  ['HUD', 'CLO'], ['HAM', 'JFK'], ['PHI', 'ESB'],
+  // transport
+  ['$SUB', 'WTC'], ['$SUB', 'TIM'], ['$SUB', 'GCT'], ['$SUB', 'CPK'], ['$SUB', 'HAR'], ['$SUB', 'WIL'],
+  ['$SUB', 'CON'], ['$SUB', 'FLU'], ['$SUB', 'YAN'], ['$SUB', 'JFK'], ['$FER', 'BAT'], ['$FER', 'LIB'],
+  ['$FER', 'SSP'], ['$FER', 'DUM'], ['$FER', 'WIL'], ['$TRA', 'UNH'], ['$TRA', 'FLU'], ['$AMT', 'ESB'],
+  ['$AMT', 'PHI'], ['$AMT', 'HUD'], ['$CAB', 'TIM'], ['$CAB', 'GCT'], ['$CAB', 'SOH'], ['$CAB', 'MET'],
+  ['$CAB', 'JFK'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

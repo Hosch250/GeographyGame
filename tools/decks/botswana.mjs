@@ -1,0 +1,110 @@
+// Botswana destination deck (Grand Tour plan). Country deck under Africa. Not balanced yet.
+// Gaborone (GBE) and Maun (MUB) are the hubs; bush planes fly into the Delta camps, and the Kazungula crossing joins Chobe to Victoria Falls.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'BotswanaDeck',
+  title: 'Botswana',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  gaborone: [
+    ['GBE', 'Sir Seretse Khama Airport', 0.5, 2],
+    ['THR', 'Three Dikgosi Monument', 0.5, 2],
+    ['NMG', 'National Museum and Art Gallery', 0.5, 2],
+    ['MOK', 'Mokolodi reserve', 1, 2],
+    ['GAM', 'Gaborone Game Reserve', 0.5, 2],
+    ['KGA', 'Kgale Hill', 0.5, 2],
+    ['MAR', 'Main Mall market', 0.5, 2],
+    ['SES', 'Seswaa dinner', 0.5, 2, 'pm'],
+    ['KHA', 'Khama Rhino Sanctuary', 1, 2],
+  ],
+  okavangoDelta: [
+    ['MUB', 'Maun', 1, 2],
+    ['MOR', 'Mokoro trip', 1, 2],
+    ['DEL', 'Delta island camp', 1, 2],
+    ['SCE', 'Scenic flight over the Delta', 0.5, 2],
+    ['MOE', 'Moremi', 1, 2],
+    ['XAK', 'Xakanaxa', 1, 2],
+    ['KHW', 'Khwai', 1, 2],
+    ['CHI', 'Chief\'s Island', 1, 2],
+    ['PAN', 'Okavango Panhandle', 1, 2],
+    ['TSO', 'Tsodilo Hills', 1, 2],
+    ['WIL', 'Wild dog tracking', 1, 2],
+    ['WAL', 'Walking safari', 0.5, 2, 'am'],
+    ['HOR', 'Horseback safari', 1, 2],
+    ['NIG', 'Night drive', 0.5, 2, 'pm'],
+    ['SIT', 'Sitatunga in the papyrus', 0.5, 2],
+  ],
+  chobe: [
+    ['BBK', 'Kasane', 1, 2],
+    ['CHB', 'Chobe River cruise', 0.5, 2, 'pm'],
+    ['CHO', 'Chobe riverfront', 1, 2],
+    ['SAV', 'Savuti', 1, 2],
+    ['LIN', 'Linyanti', 1, 2],
+    ['SEL', 'Selinda', 1, 2],
+    ['KWA', 'Kwando', 1, 2],
+    ['PHO', 'Photo boat', 0.5, 2],
+  ],
+  kalahariAndThePans: [
+    ['CKG', 'Central Kalahari', 1, 2],
+    ['DEC', 'Deception Valley', 1, 2],
+    ['SAN', 'San bushwalk', 0.5, 2],
+    ['MAK', 'Makgadikgadi Pans', 1, 2],
+    ['MEE', 'Meerkats of the pans', 0.5, 2, 'am'],
+    ['KUB', 'Kubu Island', 1, 2],
+    ['SLE', 'Sleeping out on the salt', 0.5, 2, 'pm'],
+    ['QUA', 'Quad biking the pans', 0.5, 2],
+    ['NXA', 'Nxai Pan', 1, 2],
+    ['BAI', 'Baines\' Baobabs', 0.5, 2],
+    ['ZEB', 'Zebra migration', 1, 2],
+    ['PLA', 'Planet Baobab', 0.5, 2],
+    ['KGL', 'Kgalagadi Transfrontier', 1, 2],
+  ],
+  east: [
+    ['TUL', 'Tuli Block', 1, 2],
+    ['MAS', 'Mashatu', 1, 2],
+    ['SOL', 'Solomon\'s Wall', 0.5, 2],
+    ['BIK', 'Cycling safari', 1, 2],
+    ['NAT', 'Nata bird sanctuary', 1, 2],
+    ['FRA', 'Francistown', 1, 2],
+    ['SER', 'Serowe', 1, 2],
+    ['GOO', 'Goo-Moremi gorge', 1, 2],
+  ],
+  transport: [
+    ['$BSH', 'Bush plane', 0.5, 2],
+    ['$SEL', 'Self-drive 4x4', 1, 2],
+    ['$MOK', 'Mokoro transfer', 0.5, 2],
+    ['$BUS', 'Intercity bus', 1, 2],
+    ['$KAZ', 'Kazungula ferry and bridge', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // Gaborone and the east
+  ['GBE', 'THR'], ['GBE', 'MAR'], ['THR', 'NMG'], ['GAM', 'THR'], ['KGA', 'GBE'], ['MOK', 'GBE'], ['SES', 'MAR'],
+  ['KHA', 'SER'], ['SER', 'GBE'], ['FRA', 'SER'], ['FRA', 'NAT'], ['TUL', 'MAS'], ['MAS', 'SOL'], ['MAS', 'BIK'],
+  ['GOO', 'SER'], ['TUL', 'FRA'],
+  // the Okavango Delta
+  ['MUB', 'MOR'], ['MUB', 'SCE'], ['MOR', 'DEL'], ['DEL', 'CHI'], ['MUB', 'MOE'], ['MOE', 'XAK'], ['MOE', 'KHW'],
+  ['XAK', 'WIL'], ['CHI', 'WAL'], ['DEL', 'SIT'], ['PAN', 'TSO'], ['PAN', 'SIT'], ['MUB', 'PAN'], ['HOR', 'MUB'],
+  ['NIG', 'KHW'],
+  // Chobe
+  ['BBK', 'CHB'], ['BBK', 'CHO'], ['CHO', 'SAV'], ['SAV', 'LIN'], ['LIN', 'SEL'], ['SEL', 'KWA'], ['CHB', 'PHO'],
+  ['KHW', 'SAV'],
+  // the Kalahari and the pans
+  ['MUB', 'CKG'], ['CKG', 'DEC'], ['DEC', 'SAN'], ['MUB', 'MAK'], ['MAK', 'MEE'], ['MAK', 'KUB'], ['KUB', 'SLE'],
+  ['MAK', 'QUA'], ['MAK', 'NXA'], ['NXA', 'BAI'], ['NXA', 'ZEB'], ['MAK', 'PLA'], ['NAT', 'MAK'], ['NAT', 'BBK'],
+  ['KGL', 'GBE'], ['KHA', 'MAK'],
+  // transport
+  ['$BSH', 'MUB'], ['$BSH', 'DEL'], ['$BSH', 'CHI'], ['$BSH', 'XAK'], ['$BSH', 'SAV'], ['$BSH', 'LIN'],
+  ['$BSH', 'SEL'], ['$BSH', 'BBK'], ['$SEL', 'MUB'], ['$SEL', 'MOE'], ['$SEL', 'KHW'], ['$SEL', 'SAV'],
+  ['$SEL', 'BBK'], ['$SEL', 'MAK'], ['$SEL', 'CKG'], ['$MOK', 'DEL'], ['$MOK', 'CHI'], ['$MOK', 'MOR'],
+  ['$MOK', 'SIT'], ['$BUS', 'GBE'], ['$BUS', 'FRA'], ['$BUS', 'NAT'], ['$BUS', 'MUB'], ['$BUS', 'BBK'],
+  ['$BUS', 'SER'], ['$KAZ', 'BBK'], ['$KAZ', 'CHB'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

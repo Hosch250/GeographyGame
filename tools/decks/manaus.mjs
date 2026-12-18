@@ -1,0 +1,94 @@
+// Manaus destination deck (Grand Tour plan). City deck under Brazil. Not balanced yet.
+// Day trips leave from the floating port by riverboat or speedboat, or from Manaus Airport (MAO) by seaplane.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'ManausDeck',
+  title: 'Manaus',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  city: [
+    ['TEA', 'Teatro Amazonas', 0.5, 2],
+    ['OPE', 'Amazonas Opera Festival', 0.5, 2, 'pm'],
+    ['SSE', 'São Sebastião square', 0.5, 2],
+    ['MER', 'Adolpho Lisboa Market', 0.5, 2, 'am'],
+    ['FIS', 'Fish market at dawn', 0.5, 2, 'am'],
+    ['POR', 'Floating port', 0.5, 2],
+    ['PAL', 'Palácio Rio Negro', 0.5, 2],
+    ['MUS', 'Museum of the Amazon (MUSA) tower', 0.5, 2],
+    ['IND', 'Indigenous Peoples Museum', 0.5, 2],
+    ['BOS', 'Bosque da Ciência', 0.5, 2],
+    ['ZOO', 'CIGS zoo', 0.5, 2],
+    ['PNE', 'Ponta Negra beach', 0.5, 2, 'pm'],
+    ['TAC', 'Tacacá soup', 0.5, 2],
+    ['TAM', 'Tambaqui grilled fish', 0.5, 2, 'pm'],
+    ['ACA', 'Açaí and tropical fruits', 0.5, 2],
+    ['MAO', 'Manaus Airport', 0.5, 2],
+  ],
+  rivers: [
+    ['MEE', 'Meeting of the Waters', 0.5, 2],
+    ['JAN', 'January Lake Ecological Park', 0.5, 2],
+    ['VIC', 'Giant Victoria lilies', 0.5, 2],
+    ['RUB', 'Rubber plantation museum', 0.5, 2],
+    ['DOL', 'Swimming with pink river dolphins', 0.5, 2],
+    ['ICV', 'Indigenous community visit', 0.5, 2],
+    ['PIR', 'Piranha fishing', 0.5, 2],
+    ['CAI', 'Caiman spotting at night', 0.5, 2, 'pm'],
+    ['SUN', 'Sunrise canoe trip', 0.5, 2, 'am'],
+    ['SLO', 'Sloths and monkeys', 0.5, 2],
+  ],
+  jungleLodge: [
+    ['LOD', 'Jungle lodge', 1, 2],
+    ['HAM', 'Hammock night in the jungle', 0.5, 2, 'pm'],
+    ['TRE', 'Jungle survival trek', 1, 2],
+    ['CAN', 'Canopy tower', 0.5, 2],
+    ['IGP', 'Igapó flooded forest canoe', 0.5, 2],
+    ['BIR', 'Birdwatching', 0.5, 2, 'am'],
+    ['TRC', 'Tree climbing', 0.5, 2],
+  ],
+  furtherOut: [
+    ['ANA', 'Anavilhanas Archipelago', 1, 2],
+    ['NOV', 'Novo Airão dolphins', 1, 2],
+    ['PRE', 'Presidente Figueiredo waterfalls', 1, 2],
+    ['CAV', 'Cave of the Maroaga', 1, 2],
+    ['MAM', 'Mamirauá Reserve', 1, 2],
+    ['JAU', 'Jaú National Park', 1, 2],
+    ['PAR', 'Parintins Bumbá festival', 1, 2],
+    ['URU', 'Uruçá river beaches', 1, 2],
+    ['ACJ', 'Acajatuba lake', 1, 2],
+    ['PRA', 'Praia do Tupé', 1, 2],
+    ['SGC', 'São Gabriel da Cachoeira', 1, 2],
+  ],
+  transport: [
+    ['$BOA', 'Riverboat', 0.5, 2],
+    ['$SPE', 'Speedboat', 0.5, 2],
+    ['$CAN', 'Motorized canoe', 0.5, 2],
+    ['$FLT', 'Seaplane', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // the city
+  ['TEA', 'SSE'], ['SSE', 'OPE'], ['SSE', 'PAL'], ['PAL', 'MUS'], ['MER', 'FIS'], ['FIS', 'POR'], ['POR', 'MER'],
+  ['TEA', 'MER'], ['TAC', 'SSE'], ['TAM', 'MER'], ['ACA', 'FIS'], ['IND', 'PAL'], ['BOS', 'ZOO'], ['MUS', 'BOS'],
+  ['PNE', 'ZOO'], ['MAO', 'PNE'],
+  // the rivers
+  ['POR', 'MEE'], ['MEE', 'JAN'], ['JAN', 'VIC'], ['MEE', 'RUB'], ['DOL', 'ICV'], ['ICV', 'PIR'], ['PIR', 'CAI'],
+  ['CAI', 'SUN'], ['SUN', 'SLO'], ['PNE', 'RUB'],
+  // the jungle lodge
+  ['LOD', 'HAM'], ['LOD', 'TRE'], ['LOD', 'CAN'], ['LOD', 'IGP'], ['IGP', 'BIR'], ['CAN', 'TRC'], ['LOD', 'SUN'],
+  // further out
+  ['ANA', 'NOV'], ['NOV', 'JAU'], ['PRE', 'CAV'], ['PNE', 'PRE'], ['PNE', 'PRA'], ['PRA', 'ACJ'], ['ACJ', 'DOL'],
+  ['URU', 'PRA'], ['MAM', 'PAR'],
+  // transport
+  ['$BOA', 'POR'], ['$BOA', 'MEE'], ['$BOA', 'ANA'], ['$BOA', 'MAM'], ['$BOA', 'PAR'], ['$BOA', 'LOD'],
+  ['$SPE', 'POR'], ['$SPE', 'PNE'], ['$SPE', 'ANA'], ['$SPE', 'ACJ'], ['$SPE', 'PRA'], ['$SPE', 'URU'],
+  ['$CAN', 'LOD'], ['$CAN', 'IGP'], ['$CAN', 'DOL'], ['$CAN', 'CAI'], ['$CAN', 'SUN'], ['$FLT', 'MAO'],
+  ['$FLT', 'ANA'], ['$FLT', 'JAU'], ['$FLT', 'SGC'], ['$FLT', 'MAM'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

@@ -1,0 +1,106 @@
+// Hoi An destination deck (Grand Tour plan). City deck under Vietnam. Not balanced yet.
+// Day trips leave from Đà Nẵng Airport (DAD), Đà Nẵng station or the Ancient Town; the Hải Vân Pass road leads north to Huế.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'HoianDeck',
+  title: 'Hoi An',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  ancientTown: [
+    ['JAP', 'Japanese Covered Bridge', 0.5, 2, 'am'],
+    ['TAK', 'Tấn Ký Old House', 0.5, 2],
+    ['PHU', 'Phùng Hưng House', 0.5, 2],
+    ['FUJ', 'Fujian Assembly Hall', 0.5, 2],
+    ['CAN', 'Cantonese Assembly Hall', 0.5, 2],
+    ['QCT', 'Quan Công Temple', 0.5, 2],
+    ['TRC', 'Trần Family Chapel', 0.5, 2],
+    ['MUS', 'Museum of Folk Culture', 0.5, 2],
+    ['CEN', 'Central Market', 0.5, 2, 'am'],
+    ['TAI', 'Tailor shop fitting', 0.5, 2],
+    ['ART', 'Traditional arts performance', 0.5, 2],
+  ],
+  lanternNights: [
+    ['LAN', 'Lantern-lit streets', 0.5, 2, 'pm'],
+    ['RIV', 'Floating a lantern on the Thu Bồn', 0.5, 2, 'pm'],
+    ['NIG', 'Night market on An Hội', 0.5, 2, 'pm'],
+    ['FUL', 'Full-moon lantern festival', 0.5, 2, 'pm'],
+    ['MAS', 'Hội An Memories show', 0.5, 2, 'pm'],
+  ],
+  food: [
+    ['CAO', 'Cao lầu', 0.5, 2],
+    ['BMI', 'Bánh mì Phượng', 0.5, 2],
+    ['WHR', 'White rose dumplings', 0.5, 2],
+    ['COO', 'Cooking class with a market tour', 0.5, 2],
+    ['CFE', 'Coconut coffee by the river', 0.5, 2],
+  ],
+  countryside: [
+    ['TRQ', 'Trà Quế vegetable village', 0.5, 2],
+    ['BAS', 'Basket boats in the coconut forest', 0.5, 2],
+    ['CAM', 'Cẩm Thanh by bike', 0.5, 2],
+    ['BUF', 'Water buffalo ride', 0.5, 2],
+    ['THA', 'Thanh Hà pottery village', 0.5, 2],
+    ['KIM', 'Kim Bồng carpentry village', 0.5, 2],
+    ['LMC', 'Lantern-making class', 0.5, 2],
+    ['FIS', 'Fishing with locals', 0.5, 2, 'am'],
+  ],
+  beaches: [
+    ['ANB', 'An Bàng Beach', 0.5, 2],
+    ['CUA', 'Cửa Đại Beach', 0.5, 2],
+    ['CHM', 'Cham Islands snorkel', 1, 2],
+  ],
+  aNang: [
+    ['DNB', 'Mỹ Khê Beach', 0.5, 2],
+    ['MAR', 'Marble Mountains', 0.5, 2],
+    ['SON', 'Sơn Trà Peninsula and Lady Buddha', 0.5, 2],
+    ['DRG', 'Dragon Bridge fire show', 0.5, 2, 'pm'],
+    ['HAN', 'Hàn Market', 0.5, 2],
+    ['CHA', 'Museum of Cham Sculpture', 0.5, 2],
+    ['GBR', 'Golden Bridge at Bà Nà Hills', 1, 2],
+    ['DAD', 'Đà Nẵng Airport', 0.5, 2],
+  ],
+  dayTrips: [
+    ['MYS', 'Mỹ Sơn sanctuary', 0.5, 2, 'am'],
+    ['HUE', 'Huế Imperial City', 1, 2],
+    ['TOM', 'Huế royal tombs', 1, 2],
+    ['HVP', 'Hải Vân Pass', 1, 2],
+    ['LCO', 'Lăng Cô lagoon', 1, 2],
+    ['PHN', 'Phong Nha caves', 1, 2],
+    ['BMS', 'Bạch Mã National Park', 1, 2],
+    ['TAM', 'Tam Kỳ mural village', 1, 2],
+  ],
+  transport: [
+    ['$BIK', 'Bicycle', 0.5, 2],
+    ['$BOA', 'Thu Bồn river boat', 0.5, 2],
+    ['$EAS', 'Easy Rider motorbike', 0.5, 2],
+    ['$TRN', 'Train over the Hải Vân Pass', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // the Ancient Town
+  ['JAP', 'TAK'], ['TAK', 'PHU'], ['PHU', 'JAP'], ['FUJ', 'CAN'], ['CAN', 'QCT'], ['QCT', 'CEN'], ['TRC', 'PHU'],
+  ['MUS', 'TAK'], ['CEN', 'JAP'], ['TAI', 'CEN'], ['ART', 'FUJ'],
+  // lantern nights and food
+  ['LAN', 'JAP'], ['RIV', 'LAN'], ['NIG', 'RIV'], ['FUL', 'LAN'], ['MAS', 'NIG'], ['CAO', 'CEN'], ['BMI', 'QCT'],
+  ['WHR', 'CEN'], ['COO', 'CEN'], ['CFE', 'RIV'],
+  // the countryside and the beaches
+  ['TRQ', 'ANB'], ['BAS', 'CAM'], ['CAM', 'CUA'], ['BUF', 'TRQ'], ['THA', 'RIV'], ['KIM', 'NIG'], ['LMC', 'NIG'],
+  ['FIS', 'BAS'], ['ANB', 'CUA'], ['CUA', 'CHM'],
+  // Đà Nẵng
+  ['DAD', 'HAN'], ['HAN', 'DRG'], ['DRG', 'DNB'], ['DNB', 'SON'], ['CHA', 'DRG'], ['MAR', 'DNB'], ['MAR', 'ANB'],
+  ['GBR', 'DAD'],
+  // day trips
+  ['MYS', 'CEN'], ['MYS', 'TRQ'], ['HUE', 'TOM'], ['HVP', 'LCO'], ['HVP', 'DAD'], ['LCO', 'HUE'], ['PHN', 'HUE'],
+  ['BMS', 'LCO'], ['TAM', 'CUA'],
+  // transport
+  ['$BIK', 'CEN'], ['$BIK', 'TRQ'], ['$BIK', 'CAM'], ['$BIK', 'ANB'], ['$BIK', 'THA'], ['$BOA', 'RIV'],
+  ['$BOA', 'BAS'], ['$BOA', 'KIM'], ['$BOA', 'THA'], ['$BOA', 'CHM'], ['$EAS', 'HVP'], ['$EAS', 'MYS'],
+  ['$EAS', 'HUE'], ['$EAS', 'BMS'], ['$TRN', 'DAD'], ['$TRN', 'LCO'], ['$TRN', 'HUE'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

@@ -1,0 +1,107 @@
+// Bangkok destination deck (Grand Tour plan). City deck under Thailand. Not balanced yet.
+// Day trips leave from Suvarnabhumi (BKK), Hua Lamphong or the southern bus terminal.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'BangkokDeck',
+  title: 'Bangkok',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  rattanakosinOldCity: [
+    ['GPA', 'Grand Palace and the Emerald Buddha', 0.5, 2, 'am'],
+    ['WPH', 'Wat Pho, the Reclining Buddha', 0.5, 2],
+    ['MAS', 'Thai massage at Wat Pho', 0.5, 2],
+    ['MUS', 'Museum Siam', 0.5, 2],
+    ['NAT', 'National Museum', 0.5, 2],
+    ['AMU', 'Amulet market', 0.5, 2],
+    ['SAN', 'Sanam Luang and the City Pillar', 0.5, 2],
+  ],
+  thonburiAndTheRiver: [
+    ['ARU', 'Wat Arun at sunset', 0.5, 2, 'pm'],
+    ['KLO', 'Thonburi canal long-tail tour', 0.5, 2],
+    ['RBA', 'Royal Barges Museum', 0.5, 2],
+    ['ICS', 'Iconsiam', 0.5, 2],
+    ['DCR', 'Chao Phraya dinner cruise', 0.5, 2, 'pm'],
+    ['ASI', 'Asiatique night bazaar', 0.5, 2, 'pm'],
+  ],
+  banglamphu: [
+    ['KSR', 'Khao San Road', 0.5, 2, 'pm'],
+    ['GMO', 'Golden Mount (Wat Saket)', 0.5, 2],
+    ['PRA', 'Phra Athit riverside', 0.5, 2],
+    ['DEM', 'Democracy Monument and the Giant Swing', 0.5, 2],
+  ],
+  chinatown: [
+    ['YAO', 'Yaowarat street food', 0.5, 2, 'pm'],
+    ['GBU', 'Wat Traimit, the Golden Buddha', 0.5, 2],
+    ['SAM', 'Sampeng Lane market', 0.5, 2],
+    ['TAL', 'Talat Noi street art', 0.5, 2],
+    ['FLO', 'Pak Khlong Talat flower market', 0.5, 2, 'am'],
+  ],
+  siamAndSukhumvit: [
+    ['SIA', 'Siam Paragon and MBK', 0.5, 2],
+    ['JTH', 'Jim Thompson House', 0.5, 2],
+    ['ERA', 'Erawan Shrine', 0.5, 2],
+    ['LUM', 'Lumphini Park monitor lizards', 0.5, 2],
+    ['ROF', 'Rooftop bar at sunset', 0.5, 2, 'pm'],
+    ['MUA', 'Muay Thai at Rajadamnern', 0.5, 2, 'pm'],
+    ['TER', 'Terminal 21', 0.5, 2],
+    ['BEN', 'Benjakitti Forest Park', 0.5, 2],
+    ['SNA', 'Snake farm at the Red Cross', 0.5, 2],
+    ['COO', 'Thai cooking class', 0.5, 2],
+  ],
+  northBangkok: [
+    ['CHA', 'Chatuchak Weekend Market', 0.5, 2, 'am'],
+    ['OTK', 'Or Tor Kor market', 0.5, 2],
+    ['JOD', 'Jodd Fairs night market', 0.5, 2, 'pm'],
+    ['MOC', 'MOCA, Museum of Contemporary Art', 0.5, 2],
+    ['ANC', 'Ancient City (Muang Boran)', 1, 2],
+  ],
+  dayTrips: [
+    ['AYU', 'Ayutthaya temples', 1, 2],
+    ['DAM', 'Damnoen Saduak floating market', 0.5, 2, 'am'],
+    ['MAE', 'Maeklong railway market', 0.5, 2],
+    ['KAN', 'Kanchanaburi and the River Kwai bridge', 1, 2],
+    ['ERW', 'Erawan Falls', 1, 2],
+    ['KHA', 'Khao Yai National Park', 1, 2],
+    ['PAT', 'Pattaya', 1, 2],
+    ['KOS', 'Ko Samet', 1, 2],
+    ['AMP', 'Amphawa fireflies', 0.5, 2, 'pm'],
+    ['BKK', 'Suvarnabhumi Airport', 0.5, 2],
+  ],
+  transport: [
+    ['$BTS', 'BTS Skytrain', 0.5, 2],
+    ['$BOA', 'Chao Phraya Express boat', 0.5, 2],
+    ['$TUK', 'Tuk-tuk', 0.5, 2],
+    ['$TRN', 'Train from Hua Lamphong', 0.5, 2],
+    ['$CAN', 'Saen Saep canal boat', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // the old city and the river
+  ['GPA', 'WPH'], ['GPA', 'SAN'], ['WPH', 'MAS'], ['MUS', 'WPH'], ['NAT', 'SAN'], ['AMU', 'NAT'], ['WPH', 'ARU'],
+  ['ARU', 'KLO'], ['KLO', 'RBA'], ['ICS', 'TAL'], ['DCR', 'ASI'], ['ASI', 'ICS'], ['RBA', 'PRA'],
+  // Banglamphu and Chinatown
+  ['KSR', 'PRA'], ['KSR', 'DEM'], ['GMO', 'DEM'], ['SAN', 'PRA'], ['YAO', 'GBU'], ['GBU', 'SAM'], ['SAM', 'FLO'],
+  ['FLO', 'WPH'], ['TAL', 'YAO'], ['GMO', 'YAO'],
+  // Siam and Sukhumvit
+  ['SIA', 'JTH'], ['SIA', 'ERA'], ['ERA', 'LUM'], ['LUM', 'SNA'], ['ROF', 'LUM'], ['MUA', 'DEM'], ['TER', 'BEN'],
+  ['BEN', 'LUM'], ['COO', 'SIA'], ['ERA', 'TER'],
+  // the north
+  ['CHA', 'OTK'], ['JOD', 'ERA'], ['MOC', 'CHA'], ['ANC', 'BKK'],
+  // day trips
+  ['BKK', 'TER'], ['BKK', 'dayTrips'], ['AYU', 'CHA'], ['DAM', 'MAE'], ['MAE', 'AMP'], ['KAN', 'ERW'], ['KHA', 'AYU'],
+  ['PAT', 'KOS'], ['KAN', 'DAM'],
+  // transport
+  ['$BTS', 'SIA'], ['$BTS', 'CHA'], ['$BTS', 'TER'], ['$BTS', 'ERA'], ['$BTS', 'ICS'], ['$BTS', 'MOC'],
+  ['$BOA', 'WPH'], ['$BOA', 'ARU'], ['$BOA', 'PRA'], ['$BOA', 'FLO'], ['$BOA', 'ICS'], ['$BOA', 'ASI'],
+  ['$BOA', 'TAL'], ['$TUK', 'GPA'], ['$TUK', 'KSR'], ['$TUK', 'YAO'], ['$TUK', 'GMO'], ['$TUK', 'SAN'],
+  ['$TRN', 'GBU'], ['$TRN', 'AYU'], ['$TRN', 'KAN'], ['$TRN', 'MAE'], ['$TRN', 'PAT'], ['$CAN', 'GMO'],
+  ['$CAN', 'SIA'], ['$CAN', 'JTH'], ['$CAN', 'BEN'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

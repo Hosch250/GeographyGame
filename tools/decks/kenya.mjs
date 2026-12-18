@@ -1,0 +1,119 @@
+// Kenya destination deck (Grand Tour plan). Country deck under Africa. Not balanced yet.
+// Nairobi (NBO) and Mombasa (MBA) are the hubs; the Madaraka Express joins them past Tsavo, and bush flights reach the parks.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'KenyaDeck',
+  title: 'Kenya',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  nairobi: [
+    ['NBO', 'Nairobi Airport', 0.5, 2],
+    ['NNP', 'Nairobi National Park', 0.5, 2, 'am'],
+    ['SHE', 'Sheldrick elephant orphanage', 0.5, 2, 'am'],
+    ['GIR', 'Giraffe Centre', 0.5, 2],
+    ['KAR', 'Karen Blixen Museum', 0.5, 2],
+    ['BOM', 'Bomas of Kenya', 0.5, 2],
+    ['KAZ', 'Kazuri beads', 0.5, 2],
+    ['NAM', 'Nairobi National Museum', 0.5, 2],
+    ['CAR', 'Carnivore restaurant', 0.5, 2, 'pm'],
+    ['MAA', 'Maasai Market', 0.5, 2],
+    ['KIB', 'Kibera tour', 0.5, 2],
+  ],
+  masaiMara: [
+    ['MMR', 'Masai Mara game drive', 1, 2],
+    ['MIG', 'Great Migration river crossing', 1, 2],
+    ['BAL', 'Mara balloon safari', 0.5, 2, 'am'],
+    ['MAV', 'Maasai village', 0.5, 2],
+    ['BUS', 'Bush breakfast', 0.5, 2, 'am'],
+    ['NIG', 'Night game drive', 0.5, 2, 'pm'],
+    ['SUN', 'Sundowner', 0.5, 2, 'pm'],
+  ],
+  riftValley: [
+    ['NAI', 'Lake Naivasha boat', 1, 2],
+    ['CRE', 'Crescent Island walking safari', 0.5, 2],
+    ['HEL', 'Hell\'s Gate by bike', 1, 2],
+    ['LON', 'Mount Longonot', 1, 2],
+    ['NAK', 'Lake Nakuru rhinos', 1, 2],
+    ['BOG', 'Lake Bogoria flamingos', 1, 2],
+    ['BAR', 'Lake Baringo', 1, 2],
+  ],
+  centralHighlands: [
+    ['KEN', 'Mount Kenya', 1, 2],
+    ['OLP', 'Ol Pejeta rhinos', 1, 2],
+    ['ABD', 'Aberdares and Treetops', 1, 2],
+    ['NAN', 'Nanyuki and the equator', 0.5, 2],
+    ['LEW', 'Lewa Conservancy', 1, 2],
+    ['SAM', 'Samburu', 1, 2],
+    ['TEA', 'Kericho tea estates', 1, 2],
+  ],
+  south: [
+    ['AMB', 'Amboseli under Kilimanjaro', 1, 2],
+    ['TSE', 'Tsavo East', 1, 2],
+    ['TSW', 'Tsavo West', 1, 2],
+    ['MZI', 'Mzima Springs', 0.5, 2],
+    ['CHY', 'Chyulu Hills', 1, 2],
+  ],
+  coast: [
+    ['MBA', 'Mombasa Airport', 0.5, 2],
+    ['FTJ', 'Fort Jesus', 0.5, 2],
+    ['OTM', 'Mombasa Old Town', 0.5, 2],
+    ['DIA', 'Diani Beach', 1, 2],
+    ['SHI', 'Shimba Hills', 1, 2],
+    ['WAS', 'Wasini Island and Kisite dolphins', 1, 2],
+    ['WAT', 'Watamu', 1, 2],
+    ['GED', 'Gede Ruins', 0.5, 2],
+    ['MAL', 'Malindi', 1, 2],
+    ['LAM', 'Lamu Old Town', 1, 2],
+    ['DHO', 'Lamu dhow sailing', 0.5, 2, 'pm'],
+    ['SHL', 'Shela beach', 1, 2],
+  ],
+  westAndNorth: [
+    ['KAK', 'Kakamega Forest', 1, 2],
+    ['VIC', 'Lake Victoria at Kisumu', 1, 2],
+    ['TUR', 'Lake Turkana', 1, 2],
+    ['MAR', 'Marsabit', 1, 2],
+  ],
+  experiences: [
+    ['NYA', 'Nyama choma', 0.5, 2, 'pm'],
+    ['RUN', 'Run with Kenyan athletes in Iten', 0.5, 2, 'am'],
+  ],
+  transport: [
+    ['$SGR', 'Madaraka Express train', 0.5, 2],
+    ['$FLT', 'Bush flight', 0.5, 2],
+    ['$MAT', 'Matatu', 0.5, 2],
+    ['$JEE', 'Safari jeep', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // Nairobi
+  ['NBO', 'NNP'], ['NNP', 'SHE'], ['SHE', 'GIR'], ['GIR', 'KAR'], ['KAR', 'KAZ'], ['KAR', 'BOM'], ['NAM', 'MAA'],
+  ['MAA', 'CAR'], ['CAR', 'NNP'], ['KIB', 'KAR'], ['NAM', 'NBO'], ['NYA', 'CAR'], ['RUN', 'NBO'],
+  // the Masai Mara
+  ['MMR', 'MIG'], ['MMR', 'BAL'], ['MMR', 'MAV'], ['MMR', 'BUS'], ['MMR', 'NIG'], ['MMR', 'SUN'],
+  // the Rift Valley
+  ['NAM', 'NAI'], ['NAI', 'CRE'], ['NAI', 'HEL'], ['HEL', 'LON'], ['NAI', 'NAK'], ['NAK', 'BOG'], ['BOG', 'BAR'],
+  ['NAI', 'MMR'],
+  // the central highlands
+  ['NAM', 'NAN'], ['NAN', 'KEN'], ['NAN', 'OLP'], ['OLP', 'LEW'], ['LEW', 'SAM'], ['KEN', 'ABD'], ['ABD', 'NAI'],
+  ['NAK', 'TEA'],
+  // the south
+  ['NBO', 'AMB'], ['AMB', 'CHY'], ['CHY', 'TSW'], ['TSW', 'MZI'], ['TSW', 'TSE'],
+  // the coast
+  ['MBA', 'FTJ'], ['FTJ', 'OTM'], ['MBA', 'DIA'], ['DIA', 'SHI'], ['DIA', 'WAS'], ['MBA', 'WAT'], ['WAT', 'GED'],
+  ['GED', 'MAL'], ['LAM', 'DHO'], ['LAM', 'SHL'], ['TSE', 'MBA'],
+  // the west
+  ['TEA', 'KAK'], ['KAK', 'VIC'],
+  // transport
+  ['$SGR', 'NBO'], ['$SGR', 'TSE'], ['$SGR', 'MBA'], ['$FLT', 'NBO'], ['$FLT', 'MMR'], ['$FLT', 'SAM'],
+  ['$FLT', 'AMB'], ['$FLT', 'LAM'], ['$FLT', 'TUR'], ['$FLT', 'MAR'], ['$FLT', 'MBA'], ['$MAT', 'NBO'],
+  ['$MAT', 'NAI'], ['$MAT', 'NAK'], ['$MAT', 'NAN'], ['$MAT', 'VIC'], ['$JEE', 'MMR'], ['$JEE', 'AMB'],
+  ['$JEE', 'TSE'], ['$JEE', 'TSW'], ['$JEE', 'SAM'], ['$JEE', 'OLP'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);

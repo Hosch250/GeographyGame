@@ -1,0 +1,126 @@
+// Thailand destination deck (Grand Tour plan). Country deck under Asia. Not balanced yet.
+// Bangkok (BKK), Chiang Mai (CNX), Phuket (HKT) and Samui (USM) are the hubs; sleeper trains run north and south, and ferries and long-tails reach the islands.
+import { makeDeck } from './lib.mjs';
+
+export const meta = {
+  className: 'ThailandDeck',
+  title: 'Thailand',
+  tripDays: 8,
+  templateFullDays: 2,
+  summary: 'not balanced yet',
+};
+
+export const areas = {
+  bangkok: [
+    ['BKK', 'Suvarnabhumi Airport', 0.5, 2],
+    ['GPA', 'Grand Palace', 0.5, 2, 'am'],
+    ['WPH', 'Wat Pho', 0.5, 2],
+    ['ARU', 'Wat Arun at sunset', 0.5, 2, 'pm'],
+    ['CHA', 'Chatuchak Weekend Market', 0.5, 2, 'am'],
+    ['YAO', 'Chinatown street food', 0.5, 2, 'pm'],
+    ['ROF', 'Rooftop bar', 0.5, 2, 'pm'],
+    ['KSR', 'Khao San Road', 0.5, 2, 'pm'],
+    ['DAM', 'Damnoen Saduak floating market', 0.5, 2, 'am'],
+    ['MAE', 'Maeklong railway market', 0.5, 2],
+  ],
+  central: [
+    ['AYU', 'Ayutthaya', 1, 2],
+    ['KAN', 'Kanchanaburi and the River Kwai', 1, 2],
+    ['ERW', 'Erawan Falls', 1, 2],
+    ['KHY', 'Khao Yai', 1, 2],
+    ['SUK', 'Sukhothai', 1, 2],
+    ['LOP', 'Lopburi monkeys', 1, 2],
+  ],
+  north: [
+    ['CNX', 'Chiang Mai Airport', 0.5, 2],
+    ['DSU', 'Doi Suthep', 0.5, 2, 'am'],
+    ['CMO', 'Chiang Mai old city temples', 0.5, 2],
+    ['NBZ', 'Chiang Mai Night Bazaar', 0.5, 2, 'pm'],
+    ['ELE', 'Elephant sanctuary', 1, 2],
+    ['DIN', 'Doi Inthanon', 1, 2],
+    ['WRK', 'Chiang Rai\'s White Temple', 1, 2],
+    ['GOL', 'Golden Triangle', 1, 2],
+    ['PAI', 'Pai', 1, 2],
+    ['MHS', 'Mae Hong Son loop', 1, 2],
+    ['YIP', 'Yi Peng lanterns', 0.5, 2, 'pm'],
+  ],
+  northeastIsan: [
+    ['PHR', 'Phanom Rung', 1, 2],
+    ['KHO', 'Khon Kaen', 1, 2],
+    ['MEK', 'Mekong at Nong Khai', 1, 2],
+  ],
+  eastCoast: [
+    ['PAT', 'Pattaya', 1, 2],
+    ['KSA', 'Ko Samet', 1, 2],
+    ['KCH', 'Ko Chang', 1, 2],
+  ],
+  gulfIslands: [
+    ['USM', 'Koh Samui Airport', 0.5, 2],
+    ['SAM', 'Koh Samui beaches', 1, 2],
+    ['BIG', 'Big Buddha, Samui', 0.5, 2],
+    ['FMP', 'Full Moon Party on Ko Pha Ngan', 0.5, 2, 'pm'],
+    ['KTA', 'Ko Tao diving', 1, 2],
+    ['ANG', 'Ang Thong Marine Park', 1, 2],
+    ['HUA', 'Hua Hin', 1, 2],
+  ],
+  andamanCoast: [
+    ['HKT', 'Phuket Airport', 0.5, 2],
+    ['PAO', 'Patong Beach', 0.5, 2],
+    ['PHO', 'Phuket Old Town', 0.5, 2],
+    ['BBU', 'Big Buddha, Phuket', 0.5, 2],
+    ['PNG', 'Phang Nga Bay and James Bond Island', 1, 2],
+    ['PHI', 'Phi Phi Islands', 1, 2],
+    ['MAY', 'Maya Bay', 0.5, 2],
+    ['RAI', 'Railay climbing', 1, 2],
+    ['KRA', 'Krabi\'s Ao Nang', 1, 2],
+    ['HON', 'Hong Islands kayak', 1, 2],
+    ['SIM', 'Similan Islands dive', 1, 2],
+    ['KLA', 'Ko Lanta', 1, 2],
+    ['KLI', 'Ko Lipe', 1, 2],
+    ['KHS', 'Khao Sok jungle lake', 1, 2],
+  ],
+  experiences: [
+    ['MUA', 'Muay Thai fight', 0.5, 2, 'pm'],
+    ['COO', 'Thai cooking class', 0.5, 2],
+    ['MAS', 'Thai massage', 0.5, 2],
+    ['SON', 'Songkran water festival', 0.5, 2],
+  ],
+  transport: [
+    ['$SLP', 'Sleeper train', 0.5, 2],
+    ['$FER', 'Island ferry', 0.5, 2],
+    ['$LTB', 'Long-tail boat', 0.5, 2],
+    ['$FLT', 'Domestic flight', 0.5, 2],
+    ['$TUK', 'Tuk-tuk', 0.5, 2],
+  ],
+};
+
+export const links = [
+  // Bangkok
+  ['BKK', 'CHA'], ['CHA', 'KSR'], ['KSR', 'GPA'], ['GPA', 'WPH'], ['WPH', 'ARU'], ['ARU', 'YAO'], ['YAO', 'ROF'],
+  ['ROF', 'CHA'], ['GPA', 'YAO'], ['DAM', 'MAE'], ['MAE', 'WPH'],
+  // the centre
+  ['BKK', 'AYU'], ['AYU', 'LOP'], ['LOP', 'SUK'], ['DAM', 'KAN'], ['KAN', 'ERW'], ['BKK', 'KHY'], ['KHY', 'PHR'],
+  // the north
+  ['SUK', 'CMO'], ['CNX', 'CMO'], ['CMO', 'DSU'], ['CMO', 'NBZ'], ['NBZ', 'YIP'], ['CMO', 'ELE'], ['CNX', 'DIN'],
+  ['CMO', 'WRK'], ['WRK', 'GOL'], ['CMO', 'PAI'], ['PAI', 'MHS'], ['MHS', 'DIN'],
+  // Isan
+  ['KHY', 'KHO'], ['KHO', 'MEK'], ['PHR', 'KHO'],
+  // the east coast
+  ['BKK', 'PAT'], ['PAT', 'KSA'], ['KSA', 'KCH'],
+  // the Gulf islands
+  ['DAM', 'HUA'], ['HUA', 'SAM'], ['SAM', 'BIG'], ['SAM', 'USM'], ['SAM', 'FMP'], ['FMP', 'KTA'], ['SAM', 'ANG'],
+  // the Andaman coast
+  ['HKT', 'PAO'], ['PAO', 'PHO'], ['PHO', 'BBU'], ['HKT', 'PNG'], ['PNG', 'KRA'], ['KRA', 'RAI'], ['KRA', 'HON'],
+  ['KRA', 'PHI'], ['PHI', 'MAY'], ['KRA', 'KLA'], ['KLA', 'KLI'], ['HKT', 'SIM'], ['KHS', 'KRA'], ['HUA', 'KHS'],
+  ['SAM', 'KHS'],
+  // experiences
+  ['MUA', 'PAO'], ['COO', 'CMO'], ['MAS', 'WPH'], ['SON', 'KSR'],
+  // transport
+  ['$SLP', 'BKK'], ['$SLP', 'AYU'], ['$SLP', 'CMO'], ['$SLP', 'HUA'], ['$SLP', 'SUK'], ['$FER', 'SAM'],
+  ['$FER', 'FMP'], ['$FER', 'KTA'], ['$FER', 'PHI'], ['$FER', 'KLA'], ['$FER', 'KLI'], ['$FER', 'KSA'],
+  ['$FER', 'KCH'], ['$FER', 'RAI'], ['$LTB', 'RAI'], ['$LTB', 'PHI'], ['$LTB', 'MAY'], ['$LTB', 'HON'],
+  ['$LTB', 'ARU'], ['$FLT', 'BKK'], ['$FLT', 'CNX'], ['$FLT', 'HKT'], ['$FLT', 'USM'], ['$FLT', 'KRA'],
+  ['$TUK', 'GPA'], ['$TUK', 'KSR'], ['$TUK', 'YAO'], ['$TUK', 'CMO'], ['$TUK', 'PHO'],
+];
+
+export const buildDeck = (counts) => makeDeck(areas, links, counts);
