@@ -1,7 +1,6 @@
 using GeographyGame.Database;
 using GeographyGame.Games;
 using GeographyGame.Games.Achievements;
-using Microsoft.EntityFrameworkCore;
 
 namespace GeographyGame;
 
@@ -64,22 +63,16 @@ public sealed class Passport
         }
     }
 
-    public static async Task<Passport> LoadAsync(ISqlContext db, Guid userId)
+    /// <summary>The player's games, replayed through <paramref name="cache"/> so only new or changed games are loaded.</summary>
+    public static async Task<Passport> LoadAsync(ISqlContext db, GameReviewCache cache, Guid userId)
     {
-        var joined = await db.Games
-            .Include(g => g.Events)
-            .Where(g => g.Events.Any(e => e.Actor == userId && e.EventType == (int)GameEventType.PlayerJoin))
-            .OrderByDescending(g => g.LastActiveOn)
-            .Take(MaxGames)
-            .AsNoTracking()
-            .ToListAsync();
-
         var reviews = new List<GameReview>();
         var games = new List<PlayedGame>();
-        foreach (var dbGame in joined)
+        DateTime? firstEvent = null;
+        foreach (var (_, lastActiveOn, review) in await cache.ForPlayerAsync(db, userId, MaxGames))
         {
             // a game stored under older rules that no longer replays is left out rather than failing
-            if (GameReview.Of(dbGame) is not { } review)
+            if (review is null)
             {
                 continue;
             }
@@ -92,11 +85,16 @@ public sealed class Passport
                 ? winner.Id == userId ? GameResult.Won : inGame ? GameResult.Lost : GameResult.Left
                 : !inGame ? GameResult.Left : game.IsStarted ? GameResult.Playing : GameResult.Waiting;
             var players = game.Activity.Where(a => a.Type == ActivityType.Joined).Select(a => a.PlayerId).Distinct().Count();
-            var turns = dbGame.Events.Count(e => e.Actor == userId && e.EventType == (int)GameEventType.DrawTile);
-            games.Add(new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, DateTime.SpecifyKind(dbGame.LastActiveOn, DateTimeKind.Utc)));
+            var turns = game.Activity.Count(a => a.PlayerId == userId && a.Type is ActivityType.DrewFromDeck or ActivityType.TookFromDiscard);
+            var first = game.Activity.Where(a => a.PlayerId == userId).Select(a => a.At).Min();
+            if (first < firstEvent || firstEvent is null)
+            {
+                firstEvent = first;
+            }
+
+            games.Add(new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, lastActiveOn));
         }
 
-        var firstEvent = joined.SelectMany(g => g.Events).Where(e => e.Actor == userId).Select(e => (DateTime?)e.CreatedOn).Min();
         return new Passport(games, reviews, firstEvent);
     }
 }

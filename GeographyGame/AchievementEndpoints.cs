@@ -23,7 +23,7 @@ public static class AchievementEndpoints
 {
     public static void MapAchievements(this WebApplication app)
     {
-        app.MapGet("/api/games/{gameId}/achievements", async (string gameId, ClaimsPrincipal user, [FromServices] ISqlContext db) =>
+        app.MapGet("/api/games/{gameId}/achievements", async (string gameId, ClaimsPrincipal user, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews) =>
         {
             if (!gameId.TryFromTinyUuid(out var id))
             {
@@ -31,7 +31,7 @@ public static class AchievementEndpoints
             }
 
             var userId = Guid.Parse(user.FindFirstValue(ClaimTypes.NameIdentifier)!);
-            var book = await LoadAsync(db, await Passport.LoadAsync(db, userId), userId);
+            var book = await LoadAsync(db, await Passport.LoadAsync(db, reviews, userId), userId);
             return Results.Ok(new GameAchievementsView(
                 [.. book.Earned.Where(e => e.GameId == id).Select(View)],
                 book.Progress.Where(p => p.Have > 0 && p.Have < p.Need).OrderByDescending(p => (double)p.Have / p.Need).FirstOrDefault()));

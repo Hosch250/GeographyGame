@@ -100,11 +100,11 @@ public static partial class AccountEndpoints
     {
         var account = app.MapGroup("/api/account").RequireAuthorization();
 
-        account.MapGet("/", async (HttpContext context, [FromServices] ISqlContext db) =>
+        account.MapGet("/", async (HttpContext context, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews) =>
         {
             var userId = UserId(context.User);
             var row = await EnsureAccountAsync(db, userId, UserCookie.Name(context));
-            return Results.Ok(await BuildViewAsync(db, row));
+            return Results.Ok(await BuildViewAsync(db, reviews, row));
         });
 
         account.MapPost("/profile", async ([FromBody] AccountProfileRequest request, HttpContext context, [FromServices] ISqlContext db) =>
@@ -264,9 +264,9 @@ public static partial class AccountEndpoints
         return row;
     }
 
-    private static async Task<AccountView> BuildViewAsync(ISqlContext db, Account row)
+    private static async Task<AccountView> BuildViewAsync(ISqlContext db, GameReviewCache reviews, Account row)
     {
-        var passport = await Passport.LoadAsync(db, row.Id);
+        var passport = await Passport.LoadAsync(db, reviews, row.Id);
 
         // a player who played before opening their account has been playing since their first game
         var since = passport.FirstEvent is { } first && first < row.CreatedOn ? first : row.CreatedOn;

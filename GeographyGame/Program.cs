@@ -38,6 +38,8 @@ builder.Services.AddAccountRateLimits();
 builder.Services.AddExceptionHandler<GameExceptionHandler>();
 
 builder.Services.AddDatabase(builder.Configuration);
+// replayed games, shared by every request: see GameReviewCache
+builder.Services.AddSingleton<GameReviewCache>();
 
 builder.Services
     .AddScoped<GameManager>()
@@ -94,7 +96,7 @@ games.MapGet("/joinable", async (ClaimsPrincipal user, [FromServices] GameQuerie
 });
 
 // ?mode=1 starts a Free play game; a Grand Tour game (the default) needs a visa for the deck
-games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromQuery] GameMode mode = GameMode.GrandTour) =>
+games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour) =>
 {
     if (!Enum.IsDefined(tileSet))
     {
@@ -108,14 +110,14 @@ games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext conte
     var userId = GetUserId(context.User);
     if (mode == GameMode.GrandTour && GrandTour.For(tileSet)?.Kind != TourDeckKind.Continent)
     {
-        (await Passport.LoadAsync(db, userId)).EnsureCanPlay(tileSet);
+        (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(tileSet);
     }
     var game = await gameManager.CreateGameAsync(tileSet, userId, GetPlayerName(context), mode);
 
     return Results.Ok(new NetworkGame(game, userId));
 });
 
-games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] IHubContext<GameHub> gameHub) =>
+games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromServices] IHubContext<GameHub> gameHub) =>
 {
     if (!Enum.IsDefined(eventType))
     {
@@ -128,7 +130,7 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
     {
         if (game.Mode == GameMode.GrandTour && GrandTour.For(game.TileSet)?.Kind != TourDeckKind.Continent && !game.Players.Any(p => p.Id == userId))
         {
-            (await Passport.LoadAsync(db, userId)).EnsureCanPlay(game.TileSet);
+            (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(game.TileSet);
         }
     };
     var game = await gameManager.HandleEventAsync(ParseGameId(gameId), new GameEvent(userId, eventType, body), check);

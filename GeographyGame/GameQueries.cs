@@ -134,7 +134,7 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
     }
 }
 
-public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
+public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameReviewCache reviews)
 {
     private static readonly int[] StartedEventTypes =
         [(int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile];
@@ -162,7 +162,7 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager)
 
         // continents are open to everyone, so the passport is only replayed when a Grand Tour game needs a visa
         bool NeedsVisa(CreateGameEvent create) => create.Mode == GameMode.GrandTour && GrandTour.For(create.TileSet)?.Kind != TourDeckKind.Continent;
-        var passport = open.Any(o => NeedsVisa(o.Create)) ? await Passport.LoadAsync(sqlContext, playerId) : null;
+        var passport = open.Any(o => NeedsVisa(o.Create)) ? await Passport.LoadAsync(sqlContext, reviews, playerId) : null;
 
         return open
             .Where(o => !NeedsVisa(o.Create) || passport!.CanPlay(o.Create.TileSet))
