@@ -104,6 +104,12 @@ export default function TourPanel({
   const continent = CONTINENT_LOOKS[d.id] ? regionFor(CONTINENT_LOOKS[d.id].tileSet) : undefined;
   const destination = d.tileSet !== null ? destinationFor(d.tileSet) : undefined;
   const playable = st === "free" || st === "open" || st === "stamped";
+  // the details page: a continent's atlas deck, or a country picked out on its continent's
+  const atlas = continent
+    ? `/atlas?deck=${ATLAS_DECKS[continent.tileSet]}`
+    : destination?.kind === "Country" && destination.country
+      ? `/atlas?deck=${ATLAS_DECKS[destination.region]}&place=${destination.country}`
+      : null;
 
   return (
     <div className="panel-body" aria-live="polite">
@@ -114,8 +120,8 @@ export default function TourPanel({
         <div className="p-kicker">{kicker}</div>
         <h2 className="p-name">{d.name}</h2>
         <p className="p-blurb">{d.blurb}</p>
-        {continent && (
-          <Link className="p-details" to={`/atlas?deck=${ATLAS_DECKS[continent.tileSet]}`}>
+        {atlas && (
+          <Link className="p-details" to={atlas}>
             See {d.name} on the atlas →
           </Link>
         )}

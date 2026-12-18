@@ -239,6 +239,7 @@ if (isMain(import.meta.url)) {
       `    tileSet: ${value},`,
       `    name: ${q(title)},`,
       `    kind: ${q(deck.kind === 'Country' ? 'Country' : 'City')},`,
+      `    country: ${q(iso)},`,
       `    region: ${CONTINENTS[continent]},`,
       `    blurb: "${blurb}",`,
       `    places: ${tiles.length},`,
