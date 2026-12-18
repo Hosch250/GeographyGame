@@ -1,6 +1,6 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import FeedbackLink from "../feedback/FeedbackLink";
-import { ConnectionsSection } from "./PlaceDetails";
+import { ConnectionsSection } from "./Connections";
 import { useDestinationFactsEntry } from "./useCountryFacts";
 import "./details.css";
 
