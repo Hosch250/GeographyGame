@@ -1,0 +1,607 @@
+{
+  "deck": "finland",
+  "title": "Finland",
+  "tiles": {
+    "HEL": {
+      "name": "Helsinki-Vantaa Airport",
+      "icon": "✈️",
+      "blurb": "Helsinki's airport, a hub for flights between Europe and Asia.",
+      "at": [
+        60.3172,
+        24.9633
+      ]
+    },
+    "SEN": {
+      "name": "Senate Square",
+      "icon": "⛪",
+      "blurb": "A neoclassical square dominated by the white Helsinki Cathedral.",
+      "at": [
+        60.1695,
+        24.9525
+      ]
+    },
+    "USP": {
+      "name": "Uspenski Cathedral",
+      "icon": "⛪",
+      "blurb": "Western Europe's largest Orthodox cathedral, with red brick and gold domes.",
+      "at": [
+        60.1686,
+        24.96
+      ]
+    },
+    "TEM": {
+      "name": "Temppeliaukio rock church",
+      "icon": "🪨",
+      "blurb": "A church carved into solid rock, topped by a copper dome.",
+      "at": [
+        60.173,
+        24.925
+      ]
+    },
+    "SUO": {
+      "name": "Suomenlinna",
+      "icon": "🏰",
+      "blurb": "A sea fortress on six islands, a UNESCO site, reached by ferry.",
+      "at": [
+        60.1454,
+        24.9881
+      ]
+    },
+    "MAR": {
+      "name": "Market Square and Old Market Hall",
+      "icon": "🐟",
+      "blurb": "Harbour stalls and a red brick market hall of fish and pastries.",
+      "at": [
+        60.1675,
+        24.953
+      ]
+    },
+    "ESP": {
+      "name": "Esplanadi",
+      "icon": "🌳",
+      "blurb": "A park boulevard of cafés and design shops.",
+      "at": [
+        60.1675,
+        24.946
+      ]
+    },
+    "OOD": {
+      "name": "Oodi library",
+      "icon": "📚",
+      "blurb": "A wave-shaped central library with 3D printers and sewing machines.",
+      "at": [
+        60.1738,
+        24.9381
+      ]
+    },
+    "ATE": {
+      "name": "Ateneum",
+      "icon": "🖼️",
+      "blurb": "Finland's national gallery of art.",
+      "at": [
+        60.17,
+        24.944
+      ]
+    },
+    "KIA": {
+      "name": "Kiasma",
+      "icon": "🎨",
+      "blurb": "Helsinki's museum of contemporary art.",
+      "at": [
+        60.1718,
+        24.9367
+      ]
+    },
+    "DES": {
+      "name": "Design District",
+      "icon": "🪑",
+      "blurb": "Streets of Finnish design shops, galleries and studios.",
+      "at": [
+        60.163,
+        24.942
+      ]
+    },
+    "LOY": {
+      "name": "Löyly sauna",
+      "icon": "🧖",
+      "blurb": "A modern wooden sauna by the sea, with a dip in the Baltic.",
+      "at": [
+        60.152,
+        24.956
+      ]
+    },
+    "ALL": {
+      "name": "Allas Sea Pool",
+      "icon": "🏊",
+      "blurb": "Seawater pools beside the harbour, open all year.",
+      "at": [
+        60.1665,
+        24.957
+      ]
+    },
+    "SIB": {
+      "name": "Sibelius Monument",
+      "icon": "🎶",
+      "blurb": "A monument of 600 steel pipes honoring the composer.",
+      "at": [
+        60.182,
+        24.913
+      ]
+    },
+    "KAU": {
+      "name": "Kauppatori salmon soup",
+      "icon": "🍲",
+      "blurb": "Creamy salmon soup from a market tent.",
+      "at": [
+        60.1672,
+        24.9535
+      ]
+    },
+    "KAM": {
+      "name": "Kamppi Chapel of Silence",
+      "icon": "🤫",
+      "blurb": "A curved wooden chapel for quiet in the busiest square.",
+      "at": [
+        60.1695,
+        24.9325
+      ]
+    },
+    "NUU": {
+      "name": "Nuuksio",
+      "icon": "🌲",
+      "blurb": "Forests and lakes for hiking on Helsinki's doorstep.",
+      "at": [
+        60.3,
+        24.5
+      ]
+    },
+    "POR": {
+      "name": "Porvoo",
+      "icon": "🏘️",
+      "blurb": "A medieval town of red riverside warehouses.",
+      "at": [
+        60.393,
+        25.665
+      ]
+    },
+    "FIS": {
+      "name": "Fiskars village",
+      "icon": "🔨",
+      "blurb": "An ironworks village turned home of designers and craftsmen.",
+      "at": [
+        60.126,
+        23.516
+      ]
+    },
+    "TUR": {
+      "name": "Turku",
+      "icon": "⛪",
+      "blurb": "Finland's oldest city, on the Aura River.",
+      "at": [
+        60.4518,
+        22.2666
+      ]
+    },
+    "TCA": {
+      "name": "Turku Castle",
+      "icon": "🏰",
+      "blurb": "A medieval castle at the mouth of the river.",
+      "at": [
+        60.435,
+        22.228
+      ]
+    },
+    "ARC": {
+      "name": "Archipelago Trail",
+      "icon": "🚲",
+      "blurb": "A cycling route through the archipelago by bridges and ferries.",
+      "at": [
+        60.25,
+        21.9
+      ]
+    },
+    "ALA": {
+      "name": "Åland Islands",
+      "icon": "⛵",
+      "blurb": "An autonomous Swedish-speaking island group.",
+      "at": [
+        60.1,
+        19.94
+      ]
+    },
+    "NAA": {
+      "name": "Naantali Moominworld",
+      "icon": "🏡",
+      "blurb": "A theme park of the Moomin stories on an island.",
+      "at": [
+        60.47,
+        22.005
+      ]
+    },
+    "RAU": {
+      "name": "Old Rauma",
+      "icon": "🏘️",
+      "blurb": "The largest wooden old town in the Nordic countries.",
+      "at": [
+        61.128,
+        21.511
+      ]
+    },
+    "TAM": {
+      "name": "Tampere",
+      "icon": "🏭",
+      "blurb": "A former mill city between two lakes, the sauna capital.",
+      "at": [
+        61.4978,
+        23.761
+      ]
+    },
+    "PYY": {
+      "name": "Pyynikki tower doughnuts",
+      "icon": "🍩",
+      "blurb": "An observation tower café famous for its doughnuts.",
+      "at": [
+        61.492,
+        23.735
+      ]
+    },
+    "SAR": {
+      "name": "Särkänniemi",
+      "icon": "🎢",
+      "blurb": "An amusement park on a lake peninsula.",
+      "at": [
+        61.505,
+        23.743
+      ]
+    },
+    "HAM": {
+      "name": "Hämeenlinna Castle",
+      "icon": "🏰",
+      "blurb": "A red brick medieval castle on a lake.",
+      "at": [
+        61.004,
+        24.457
+      ]
+    },
+    "SAV": {
+      "name": "Savonlinna",
+      "icon": "🏞️",
+      "blurb": "A lake town on islands in the Saimaa lake district.",
+      "at": [
+        61.869,
+        28.879
+      ]
+    },
+    "OLA": {
+      "name": "Olavinlinna",
+      "icon": "🏰",
+      "blurb": "The world's northernmost medieval stone fortress still standing.",
+      "at": [
+        61.864,
+        28.9
+      ]
+    },
+    "OPE": {
+      "name": "Savonlinna Opera Festival",
+      "icon": "🎭",
+      "blurb": "An opera festival inside the castle each summer.",
+      "at": [
+        61.8645,
+        28.9005
+      ]
+    },
+    "KOL": {
+      "name": "Koli",
+      "icon": "⛰️",
+      "blurb": "A hill with the classic view of forested islands on Lake Pielinen.",
+      "at": [
+        63.097,
+        29.809
+      ]
+    },
+    "LIN": {
+      "name": "Linnansaari seals",
+      "icon": "🦭",
+      "blurb": "Home of the endangered Saimaa ringed seal.",
+      "at": [
+        62.1,
+        28.5
+      ]
+    },
+    "PUN": {
+      "name": "Punkaharju ridge",
+      "icon": "🌲",
+      "blurb": "A narrow ridge of pines between two lakes.",
+      "at": [
+        61.76,
+        29.35
+      ]
+    },
+    "KUO": {
+      "name": "Kuopio",
+      "icon": "🧖",
+      "blurb": "A lake city with a huge smoke sauna.",
+      "at": [
+        62.8924,
+        27.677
+      ]
+    },
+    "JYV": {
+      "name": "Jyväskylä Aalto buildings",
+      "icon": "🏛️",
+      "blurb": "A city of buildings by the architect Alvar Aalto.",
+      "at": [
+        62.2426,
+        25.7473
+      ]
+    },
+    "SMO": {
+      "name": "Smoke sauna",
+      "icon": "🔥",
+      "blurb": "The oldest kind of sauna, heated by smoke, followed by a lake dip.",
+      "at": [
+        62.9,
+        27.7
+      ]
+    },
+    "CAB": {
+      "name": "Lakeside summer cottage",
+      "icon": "🏡",
+      "blurb": "A summer cottage on a lake, the Finnish ideal.",
+      "at": [
+        62,
+        27.5
+      ]
+    },
+    "CAN": {
+      "name": "Canoeing the lakes",
+      "icon": "🛶",
+      "blurb": "Paddle the endless lakes of Saimaa.",
+      "at": [
+        61.9,
+        28.6
+      ]
+    },
+    "ICE": {
+      "name": "Ice swimming",
+      "icon": "🧊",
+      "blurb": "A plunge into icy water after the sauna.",
+      "at": [
+        60.16,
+        24.955
+      ]
+    },
+    "MID": {
+      "name": "Juhannus bonfires",
+      "icon": "🔥",
+      "blurb": "Midsummer bonfires by the lakes at the year's lightest night.",
+      "at": [
+        61.95,
+        28.95
+      ]
+    },
+    "ROV": {
+      "name": "Rovaniemi",
+      "icon": "🎅",
+      "blurb": "Lapland's capital on the Arctic Circle.",
+      "at": [
+        66.5039,
+        25.7294
+      ]
+    },
+    "SAN": {
+      "name": "Santa Claus Village",
+      "icon": "🎄",
+      "blurb": "Meet Santa Claus in his village on the Arctic Circle.",
+      "at": [
+        66.5436,
+        25.8473
+      ]
+    },
+    "ARK": {
+      "name": "Arktikum",
+      "icon": "🏛️",
+      "blurb": "A museum of Arctic nature and Lapland's history.",
+      "at": [
+        66.507,
+        25.729
+      ]
+    },
+    "ACL": {
+      "name": "Arctic Circle line",
+      "icon": "🌐",
+      "blurb": "Step across the Arctic Circle line.",
+      "at": [
+        66.543,
+        25.846
+      ]
+    },
+    "HUS": {
+      "name": "Husky safari",
+      "icon": "🐕",
+      "blurb": "Drive your own team of huskies through snowy forest.",
+      "at": [
+        66.56,
+        25.9
+      ]
+    },
+    "REI": {
+      "name": "Reindeer sleigh",
+      "icon": "🦌",
+      "blurb": "A sleigh ride behind reindeer.",
+      "at": [
+        66.52,
+        25.95
+      ]
+    },
+    "SNO": {
+      "name": "Snowmobile safari",
+      "icon": "🏍️",
+      "blurb": "A snowmobile safari across frozen lakes.",
+      "at": [
+        66.58,
+        25.8
+      ]
+    },
+    "AUR": {
+      "name": "Northern lights hunt",
+      "icon": "🌌",
+      "blurb": "Chasing the aurora borealis on dark Lapland nights.",
+      "at": [
+        66.6,
+        25.8
+      ]
+    },
+    "IGL": {
+      "name": "Glass igloo",
+      "icon": "🌌",
+      "blurb": "Sleep under a glass dome to watch the northern lights.",
+      "at": [
+        68.42,
+        27.41
+      ]
+    },
+    "LEV": {
+      "name": "Levi",
+      "icon": "⛷️",
+      "blurb": "Finland's biggest ski resort.",
+      "at": [
+        67.804,
+        24.809
+      ]
+    },
+    "YLL": {
+      "name": "Ylläs",
+      "icon": "🎿",
+      "blurb": "A ski resort of fells and cross-country trails.",
+      "at": [
+        67.555,
+        24.238
+      ]
+    },
+    "PAL": {
+      "name": "Pallas-Yllästunturi",
+      "icon": "🏔️",
+      "blurb": "A park of treeless fells and the Hetta–Pallas trail.",
+      "at": [
+        68.05,
+        24.07
+      ]
+    },
+    "SAA": {
+      "name": "Saariselkä",
+      "icon": "⛷️",
+      "blurb": "A fell village for skiing and the aurora.",
+      "at": [
+        68.42,
+        27.42
+      ]
+    },
+    "INA": {
+      "name": "Inari",
+      "icon": "🏞️",
+      "blurb": "A vast lake and the heart of Sámi culture.",
+      "at": [
+        68.907,
+        27.03
+      ]
+    },
+    "SII": {
+      "name": "Siida Sámi museum",
+      "icon": "🛖",
+      "blurb": "A museum of the Sámi people and Lapland's nature.",
+      "at": [
+        68.906,
+        27.029
+      ]
+    },
+    "KEM": {
+      "name": "Kemi icebreaker cruise",
+      "icon": "🚢",
+      "blurb": "A cruise on an icebreaker, with a float in the frozen sea.",
+      "at": [
+        65.736,
+        24.564
+      ]
+    },
+    "SNC": {
+      "name": "SnowCastle",
+      "icon": "🏰",
+      "blurb": "A castle built anew from snow and ice every winter.",
+      "at": [
+        65.733,
+        24.559
+      ]
+    },
+    "OUL": {
+      "name": "Oulu",
+      "icon": "🚲",
+      "blurb": "A northern city of cycling, even in winter.",
+      "at": [
+        65.0121,
+        25.4651
+      ]
+    },
+    "OBR": {
+      "name": "Oulanka Bear's Ring",
+      "icon": "🥾",
+      "blurb": "A trail of rapids and suspension bridges.",
+      "at": [
+        66.37,
+        29.32
+      ]
+    },
+    "RUK": {
+      "name": "Ruka",
+      "icon": "⛷️",
+      "blurb": "A ski resort near the Russian border.",
+      "at": [
+        66.168,
+        29.14
+      ]
+    },
+    "BEA": {
+      "name": "Bear watching hide",
+      "icon": "🐻",
+      "blurb": "Watch wild brown bears from a forest hide at night.",
+      "at": [
+        64.15,
+        30.4
+      ]
+    },
+    "MIN": {
+      "name": "Midnight sun",
+      "icon": "☀️",
+      "blurb": "In summer the sun stays up all night in the far north.",
+      "at": [
+        69.9,
+        27.03
+      ]
+    },
+    "$VRT": {
+      "name": "VR train",
+      "icon": "🚆",
+      "blurb": "Finland's railway network."
+    },
+    "$SAN": {
+      "name": "Santa Claus Express sleeper",
+      "icon": "🛏️",
+      "blurb": "An overnight sleeper train from Helsinki to Lapland."
+    },
+    "$FER": {
+      "name": "Archipelago ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries among the archipelago's islands."
+    },
+    "$TRM": {
+      "name": "Helsinki tram",
+      "icon": "🚋",
+      "blurb": "Green trams around Helsinki."
+    },
+    "$DOM": {
+      "name": "Finnair domestic flight",
+      "icon": "🛫",
+      "blurb": "Flights from Helsinki to Lapland."
+    }
+  }
+}

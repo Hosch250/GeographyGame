@@ -1,0 +1,490 @@
+{
+  "deck": "ghana",
+  "title": "Ghana",
+  "tiles": {
+    "ACC": {
+      "name": "Kotoka Airport",
+      "icon": "✈️",
+      "blurb": "Accra's international airport, in the heart of the city.",
+      "at": [
+        5.6052,
+        -0.1668
+      ]
+    },
+    "KNM": {
+      "name": "Kwame Nkrumah Memorial Park",
+      "icon": "🗿",
+      "blurb": "The tomb of Ghana's first president, where he declared independence in 1957.",
+      "at": [
+        5.5446,
+        -0.2016
+      ]
+    },
+    "IND": {
+      "name": "Independence Square",
+      "icon": "⭐",
+      "blurb": "A vast parade ground and the Black Star Gate.",
+      "at": [
+        5.548,
+        -0.1925
+      ]
+    },
+    "JAM": {
+      "name": "Jamestown lighthouse",
+      "icon": "🗼",
+      "blurb": "A red-and-white lighthouse above the old fishing quarter.",
+      "at": [
+        5.5326,
+        -0.2121
+      ]
+    },
+    "MAK": {
+      "name": "Makola Market",
+      "icon": "🧺",
+      "blurb": "Accra's great central market.",
+      "at": [
+        5.548,
+        -0.209
+      ]
+    },
+    "ART": {
+      "name": "Arts Centre",
+      "icon": "🪘",
+      "blurb": "A market of drums, carvings and kente.",
+      "at": [
+        5.546,
+        -0.199
+      ]
+    },
+    "OSU": {
+      "name": "Oxford Street, Osu",
+      "icon": "🛍️",
+      "blurb": "Osu's busy main street of shops and nightlife.",
+      "at": [
+        5.556,
+        -0.182
+      ]
+    },
+    "LAB": {
+      "name": "Labadi Beach",
+      "icon": "🏖️",
+      "blurb": "Accra's busiest beach, with drummers on weekends.",
+      "at": [
+        5.56,
+        -0.148
+      ]
+    },
+    "CHO": {
+      "name": "Chop bar fufu",
+      "icon": "🍲",
+      "blurb": "Pounded fufu with light soup in a local eatery.",
+      "at": [
+        5.552,
+        -0.195
+      ]
+    },
+    "HIG": {
+      "name": "Highlife night",
+      "icon": "🎺",
+      "blurb": "Highlife, Ghana's guitar-and-horn dance music, played live.",
+      "at": [
+        5.557,
+        -0.181
+      ]
+    },
+    "COF": {
+      "name": "Fantasy coffin workshops",
+      "icon": "⚰️",
+      "blurb": "Coffins carved like fish, cars or cocoa pods.",
+      "at": [
+        5.584,
+        -0.106
+      ]
+    },
+    "WEB": {
+      "name": "W.E.B. Du Bois Centre",
+      "icon": "📚",
+      "blurb": "The home and grave of W.E.B. Du Bois.",
+      "at": [
+        5.585,
+        -0.187
+      ]
+    },
+    "CCC": {
+      "name": "Cape Coast Castle",
+      "icon": "🏰",
+      "blurb": "A slave fort with the Door of No Return.",
+      "at": [
+        5.103,
+        -1.242
+      ]
+    },
+    "ELM": {
+      "name": "Elmina Castle",
+      "icon": "🏯",
+      "blurb": "The oldest European building south of the Sahara, built in 1482.",
+      "at": [
+        5.082,
+        -1.348
+      ]
+    },
+    "KAK": {
+      "name": "Kakum canopy walk",
+      "icon": "🌉",
+      "blurb": "Rope bridges through the rainforest canopy.",
+      "at": [
+        5.35,
+        -1.383
+      ]
+    },
+    "HAN": {
+      "name": "Hans Cottage crocodiles",
+      "icon": "🐊",
+      "blurb": "A lakeside restaurant with crocodiles.",
+      "at": [
+        5.179,
+        -1.281
+      ]
+    },
+    "ANO": {
+      "name": "Anomabo",
+      "icon": "🌅",
+      "blurb": "A fishing town with a fort and beach resort.",
+      "at": [
+        5.172,
+        -1.117
+      ]
+    },
+    "BUS": {
+      "name": "Busua surf",
+      "icon": "🏄",
+      "blurb": "A gentle surf beach in the far west.",
+      "at": [
+        4.8,
+        -1.942
+      ]
+    },
+    "AXM": {
+      "name": "Axim",
+      "icon": "🏰",
+      "blurb": "A town with a Portuguese fort and palm-fringed beaches.",
+      "at": [
+        4.87,
+        -2.24
+      ]
+    },
+    "NZU": {
+      "name": "Nzulezo stilt village",
+      "icon": "🏘️",
+      "blurb": "A village built on stilts over a lake.",
+      "at": [
+        5.03,
+        -2.32
+      ]
+    },
+    "ADA": {
+      "name": "Ada Foah estuary",
+      "icon": "🛥️",
+      "blurb": "Where the Volta River meets the sea.",
+      "at": [
+        5.785,
+        0.63
+      ]
+    },
+    "KOK": {
+      "name": "Kokrobite",
+      "icon": "🏄",
+      "blurb": "A laid-back fishing village with surf and reggae.",
+      "at": [
+        5.496,
+        -0.364
+      ]
+    },
+    "ABA": {
+      "name": "Fort Amsterdam",
+      "icon": "🏰",
+      "blurb": "A hilltop fort built by the English and taken by the Dutch.",
+      "at": [
+        5.19,
+        -1.09
+      ]
+    },
+    "VOL": {
+      "name": "Lake Volta",
+      "icon": "🌊",
+      "blurb": "The world's largest reservoir by area.",
+      "at": [
+        6.8,
+        0.05
+      ]
+    },
+    "AKO": {
+      "name": "Akosombo Dam",
+      "icon": "⚡",
+      "blurb": "The dam that created Lake Volta.",
+      "at": [
+        6.299,
+        0.059
+      ]
+    },
+    "WLI": {
+      "name": "Wli Falls",
+      "icon": "💧",
+      "blurb": "Ghana's highest waterfall.",
+      "at": [
+        7.122,
+        0.594
+      ]
+    },
+    "AFA": {
+      "name": "Mount Afadja",
+      "icon": "⛰️",
+      "blurb": "One of Ghana's highest peaks.",
+      "at": [
+        7.088,
+        0.59
+      ]
+    },
+    "TAF": {
+      "name": "Tafi Atome monkeys",
+      "icon": "🐵",
+      "blurb": "A sanctuary of sacred mona monkeys.",
+      "at": [
+        6.914,
+        0.406
+      ]
+    },
+    "AMB": {
+      "name": "Amedzofe",
+      "icon": "⛰️",
+      "blurb": "A cool mountain village with waterfalls and views.",
+      "at": [
+        6.84,
+        0.44
+      ]
+    },
+    "KEN": {
+      "name": "Kente weaving, Agotime",
+      "icon": "🧵",
+      "blurb": "Ewe kente weavers of the Agotime area.",
+      "at": [
+        6.53,
+        0.68
+      ]
+    },
+    "KUM": {
+      "name": "Kumasi",
+      "icon": "🏙️",
+      "blurb": "The Ashanti capital, Ghana's second city.",
+      "at": [
+        6.6885,
+        -1.6244
+      ]
+    },
+    "MAN": {
+      "name": "Manhyia Palace",
+      "icon": "👑",
+      "blurb": "The palace of the Asantehene.",
+      "at": [
+        6.709,
+        -1.607
+      ]
+    },
+    "KEJ": {
+      "name": "Kejetia Market",
+      "icon": "🛒",
+      "blurb": "One of West Africa's largest markets.",
+      "at": [
+        6.697,
+        -1.622
+      ]
+    },
+    "BON": {
+      "name": "Bonwire kente",
+      "icon": "🧵",
+      "blurb": "The village where Ashanti kente was born.",
+      "at": [
+        6.793,
+        -1.444
+      ]
+    },
+    "ADN": {
+      "name": "Adanwomase",
+      "icon": "🧵",
+      "blurb": "A weaving village with tours.",
+      "at": [
+        6.81,
+        -1.5
+      ]
+    },
+    "ASH": {
+      "name": "Ashanti traditional buildings",
+      "icon": "🛖",
+      "blurb": "Traditional shrine buildings, a UNESCO site.",
+      "at": [
+        6.64,
+        -1.54
+      ]
+    },
+    "BOS": {
+      "name": "Lake Bosumtwi",
+      "icon": "🏞️",
+      "blurb": "A sacred crater lake ringed by forest.",
+      "at": [
+        6.505,
+        -1.41
+      ]
+    },
+    "FES": {
+      "name": "Akwasidae festival",
+      "icon": "🥁",
+      "blurb": "A festival of drums and the king in state.",
+      "at": [
+        6.708,
+        -1.608
+      ]
+    },
+    "BOB": {
+      "name": "Bobiri butterflies",
+      "icon": "🦋",
+      "blurb": "A forest sanctuary with hundreds of butterfly species.",
+      "at": [
+        6.69,
+        -1.34
+      ]
+    },
+    "ABO": {
+      "name": "Aburi Botanical Gardens",
+      "icon": "🌳",
+      "blurb": "Botanical gardens on the cool Akuapem ridge.",
+      "at": [
+        5.853,
+        -0.176
+      ]
+    },
+    "BOT": {
+      "name": "Boti Falls",
+      "icon": "💦",
+      "blurb": "Twin waterfalls in the Eastern Region.",
+      "at": [
+        6.19,
+        -0.22
+      ]
+    },
+    "TAM": {
+      "name": "Tamale",
+      "icon": "🏘️",
+      "blurb": "The north's main city.",
+      "at": [
+        9.4008,
+        -0.8393
+      ]
+    },
+    "MOL": {
+      "name": "Mole National Park",
+      "icon": "🐘",
+      "blurb": "Ghana's largest park, with elephants at the waterhole.",
+      "at": [
+        9.26,
+        -1.85
+      ]
+    },
+    "LAR": {
+      "name": "Larabanga Mosque",
+      "icon": "🕌",
+      "blurb": "A mud-and-stick mosque, among the oldest in West Africa.",
+      "at": [
+        9.22,
+        -1.86
+      ]
+    },
+    "MON": {
+      "name": "Mognori eco-village",
+      "icon": "🛶",
+      "blurb": "A village of canoe safaris and homestays.",
+      "at": [
+        9.27,
+        -1.74
+      ]
+    },
+    "PAG": {
+      "name": "Paga crocodiles",
+      "icon": "🐊",
+      "blurb": "Sacred crocodiles you can touch.",
+      "at": [
+        10.988,
+        -1.113
+      ]
+    },
+    "SIR": {
+      "name": "Sirigu painted houses",
+      "icon": "🎨",
+      "blurb": "Houses painted by women with geometric patterns.",
+      "at": [
+        10.88,
+        -0.95
+      ]
+    },
+    "TON": {
+      "name": "Tongo Hills",
+      "icon": "🪨",
+      "blurb": "Granite hills with shrines.",
+      "at": [
+        10.73,
+        -0.81
+      ]
+    },
+    "WEC": {
+      "name": "Wechiau hippos",
+      "icon": "🦛",
+      "blurb": "Hippos in the Black Volta.",
+      "at": [
+        9.8,
+        -2.78
+      ]
+    },
+    "KIN": {
+      "name": "Kintampo Falls",
+      "icon": "💧",
+      "blurb": "Waterfalls in the middle of Ghana.",
+      "at": [
+        8.105,
+        -1.718
+      ]
+    },
+    "SHE": {
+      "name": "Shea butter cooperative",
+      "icon": "🧴",
+      "blurb": "Women making shea butter by hand.",
+      "at": [
+        9.4,
+        -0.85
+      ]
+    },
+    "$TRO": {
+      "name": "Tro-tro",
+      "icon": "🚐",
+      "blurb": "Ghana's shared minibuses."
+    },
+    "$OKA": {
+      "name": "Okada",
+      "icon": "🏍️",
+      "blurb": "Motorbike taxis."
+    },
+    "$STC": {
+      "name": "STC coach",
+      "icon": "🚌",
+      "blurb": "Long-distance coaches."
+    },
+    "$FER": {
+      "name": "Lake Volta ferry",
+      "icon": "⛴️",
+      "blurb": "A ferry along Lake Volta."
+    },
+    "$DOM": {
+      "name": "Domestic flight to Tamale",
+      "icon": "🛫",
+      "blurb": "A flight to Tamale in the north."
+    }
+  }
+}

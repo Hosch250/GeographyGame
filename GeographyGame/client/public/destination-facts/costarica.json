@@ -1,0 +1,557 @@
+{
+  "deck": "costarica",
+  "title": "Costa Rica",
+  "tiles": {
+    "SJO": {
+      "name": "San José Airport",
+      "icon": "✈️",
+      "blurb": "Juan Santamaría, Costa Rica's main airport near San José.",
+      "at": [
+        9.9939,
+        -84.2088
+      ]
+    },
+    "TNA": {
+      "name": "National Theatre",
+      "icon": "🎭",
+      "blurb": "A gilded 1897 theater built with a coffee export tax.",
+      "at": [
+        9.9334,
+        -84.0778
+      ]
+    },
+    "GOL": {
+      "name": "Pre-Columbian Gold Museum",
+      "icon": "🥇",
+      "blurb": "Gold frogs, eagles and shamans under the Plaza de la Cultura.",
+      "at": [
+        9.9332,
+        -84.0765
+      ]
+    },
+    "MER": {
+      "name": "Mercado Central",
+      "icon": "🧺",
+      "blurb": "A maze of sodas, spice stalls and leather shops.",
+      "at": [
+        9.935,
+        -84.08
+      ]
+    },
+    "POA": {
+      "name": "Poás Volcano",
+      "icon": "🌋",
+      "blurb": "An active volcano with a steaming turquoise crater lake.",
+      "at": [
+        10.198,
+        -84.233
+      ]
+    },
+    "IRA": {
+      "name": "Irazú Volcano",
+      "icon": "🌋",
+      "blurb": "The country's highest volcano, where both oceans can be seen on clear days.",
+      "at": [
+        9.979,
+        -83.852
+      ]
+    },
+    "LAP": {
+      "name": "La Paz Waterfall Gardens",
+      "icon": "💦",
+      "blurb": "Waterfalls, hummingbirds and a butterfly garden.",
+      "at": [
+        10.2,
+        -84.16
+      ]
+    },
+    "COF": {
+      "name": "Coffee farm tour",
+      "icon": "☕",
+      "blurb": "From bean to cup on a coffee farm.",
+      "at": [
+        10.05,
+        -84.15
+      ]
+    },
+    "CAR": {
+      "name": "Cartago Basilica",
+      "icon": "⛪",
+      "blurb": "The basilica of the Black Virgin, a pilgrimage site.",
+      "at": [
+        9.864,
+        -83.912
+      ]
+    },
+    "ORO": {
+      "name": "Orosi Valley",
+      "icon": "🌄",
+      "blurb": "A valley of coffee farms and colonial churches.",
+      "at": [
+        9.795,
+        -83.854
+      ]
+    },
+    "ARE": {
+      "name": "Arenal Volcano",
+      "icon": "🌋",
+      "blurb": "A perfect volcanic cone above the town of La Fortuna.",
+      "at": [
+        10.463,
+        -84.703
+      ]
+    },
+    "HOT": {
+      "name": "Tabacón hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs flowing through a rainforest garden.",
+      "at": [
+        10.49,
+        -84.72
+      ]
+    },
+    "HBR": {
+      "name": "Hanging bridges",
+      "icon": "🌉",
+      "blurb": "Bridges through the rainforest canopy.",
+      "at": [
+        10.48,
+        -84.745
+      ]
+    },
+    "LFF": {
+      "name": "La Fortuna Waterfall",
+      "icon": "💦",
+      "blurb": "A 70-meter waterfall into a jungle pool.",
+      "at": [
+        10.44,
+        -84.67
+      ]
+    },
+    "ZIP": {
+      "name": "Zip lining",
+      "icon": "🪢",
+      "blurb": "Zip lines over the forest canopy.",
+      "at": [
+        10.47,
+        -84.69
+      ]
+    },
+    "LAK": {
+      "name": "Lake Arenal kayak",
+      "icon": "🛶",
+      "blurb": "Kayak a lake beneath the volcano.",
+      "at": [
+        10.52,
+        -84.85
+      ]
+    },
+    "RIO": {
+      "name": "Río Celeste",
+      "icon": "💙",
+      "blurb": "A river colored sky blue by minerals.",
+      "at": [
+        10.71,
+        -85.01
+      ]
+    },
+    "CAV": {
+      "name": "Venado caves",
+      "icon": "🦇",
+      "blurb": "Limestone caves of bats and fossils.",
+      "at": [
+        10.54,
+        -84.69
+      ]
+    },
+    "MON": {
+      "name": "Monteverde Cloud Forest",
+      "icon": "☁️",
+      "blurb": "A misty cloud forest home to the resplendent quetzal.",
+      "at": [
+        10.3,
+        -84.79
+      ]
+    },
+    "SAN": {
+      "name": "Santa Elena reserve",
+      "icon": "🌿",
+      "blurb": "A quieter community cloud forest reserve.",
+      "at": [
+        10.34,
+        -84.79
+      ]
+    },
+    "NIT": {
+      "name": "Night walk",
+      "icon": "🔦",
+      "blurb": "A night walk for tarantulas, frogs and sloths.",
+      "at": [
+        10.31,
+        -84.81
+      ]
+    },
+    "SLO": {
+      "name": "Sloth sanctuary",
+      "icon": "🦥",
+      "blurb": "Rescued sloths in a sanctuary.",
+      "at": [
+        10.45,
+        -84.63
+      ]
+    },
+    "HUM": {
+      "name": "Hummingbird garden",
+      "icon": "🐦",
+      "blurb": "A garden buzzing with hummingbirds.",
+      "at": [
+        10.302,
+        -84.793
+      ]
+    },
+    "LIR": {
+      "name": "Liberia Airport",
+      "icon": "✈️",
+      "blurb": "The airport for the Guanacaste beaches.",
+      "at": [
+        10.5933,
+        -85.5444
+      ]
+    },
+    "RIN": {
+      "name": "Rincón de la Vieja",
+      "icon": "♨️",
+      "blurb": "A volcano park of mud pots and hot springs.",
+      "at": [
+        10.78,
+        -85.35
+      ]
+    },
+    "TAM": {
+      "name": "Tamarindo surf",
+      "icon": "🏄",
+      "blurb": "A lively surf town.",
+      "at": [
+        10.299,
+        -85.84
+      ]
+    },
+    "NOS": {
+      "name": "Nosara yoga and surf",
+      "icon": "🧘",
+      "blurb": "A yoga and surf village.",
+      "at": [
+        9.98,
+        -85.66
+      ]
+    },
+    "SAM": {
+      "name": "Sámara",
+      "icon": "🏖️",
+      "blurb": "A calm, family-friendly beach.",
+      "at": [
+        9.88,
+        -85.53
+      ]
+    },
+    "PPA": {
+      "name": "Playa Conchal",
+      "icon": "🐚",
+      "blurb": "A beach made of crushed shells.",
+      "at": [
+        10.4,
+        -85.8
+      ]
+    },
+    "PAP": {
+      "name": "Papagayo Peninsula",
+      "icon": "🏨",
+      "blurb": "A peninsula of resorts and coves.",
+      "at": [
+        10.63,
+        -85.7
+      ]
+    },
+    "LBR": {
+      "name": "Llanos de Cortés waterfall",
+      "icon": "💦",
+      "blurb": "A wide waterfall into a swimming hole.",
+      "at": [
+        10.54,
+        -85.34
+      ]
+    },
+    "PTV": {
+      "name": "Palo Verde wetlands",
+      "icon": "🐊",
+      "blurb": "Wetlands of birds and crocodiles.",
+      "at": [
+        10.35,
+        -85.35
+      ]
+    },
+    "MAL": {
+      "name": "Malpaís and Santa Teresa",
+      "icon": "🏄",
+      "blurb": "Surf beaches at the tip of the peninsula.",
+      "at": [
+        9.6,
+        -85.15
+      ]
+    },
+    "MOT": {
+      "name": "Montezuma waterfalls",
+      "icon": "💦",
+      "blurb": "A bohemian village of waterfalls.",
+      "at": [
+        9.655,
+        -85.07
+      ]
+    },
+    "TOR": {
+      "name": "Tortuga Island",
+      "icon": "🏝️",
+      "blurb": "An island beach of snorkeling.",
+      "at": [
+        9.77,
+        -84.89
+      ]
+    },
+    "JAC": {
+      "name": "Jacó",
+      "icon": "🏄",
+      "blurb": "A surf and party town.",
+      "at": [
+        9.617,
+        -84.63
+      ]
+    },
+    "TAR": {
+      "name": "Tárcoles crocodile bridge",
+      "icon": "🐊",
+      "blurb": "Giant crocodiles below a bridge.",
+      "at": [
+        9.79,
+        -84.62
+      ]
+    },
+    "CNP": {
+      "name": "Carara National Park macaws",
+      "icon": "🦜",
+      "blurb": "Scarlet macaws in a forest park.",
+      "at": [
+        9.78,
+        -84.6
+      ]
+    },
+    "MAN": {
+      "name": "Manuel Antonio",
+      "icon": "🐒",
+      "blurb": "A park of beaches, monkeys and sloths.",
+      "at": [
+        9.39,
+        -84.14
+      ]
+    },
+    "UVI": {
+      "name": "Uvita's whale tail",
+      "icon": "🐋",
+      "blurb": "A sandbar shaped like a whale's tail.",
+      "at": [
+        9.15,
+        -83.75
+      ]
+    },
+    "MAR": {
+      "name": "Marino Ballena whale watching",
+      "icon": "🐋",
+      "blurb": "Humpback whales in a marine park.",
+      "at": [
+        9.13,
+        -83.73
+      ]
+    },
+    "DOM": {
+      "name": "Dominical surf",
+      "icon": "🏄",
+      "blurb": "A surf town with big waves.",
+      "at": [
+        9.25,
+        -83.86
+      ]
+    },
+    "NAU": {
+      "name": "Nauyaca Waterfalls",
+      "icon": "💦",
+      "blurb": "Two-tiered falls reached on horseback.",
+      "at": [
+        9.3,
+        -83.8
+      ]
+    },
+    "COR": {
+      "name": "Corcovado",
+      "icon": "🐆",
+      "blurb": "One of Earth's most biodiverse places.",
+      "at": [
+        8.54,
+        -83.59
+      ]
+    },
+    "DRA": {
+      "name": "Drake Bay",
+      "icon": "🏝️",
+      "blurb": "A remote bay reached by boat.",
+      "at": [
+        8.695,
+        -83.67
+      ]
+    },
+    "CAN": {
+      "name": "Caño Island diving",
+      "icon": "🤿",
+      "blurb": "Diving with reef sharks.",
+      "at": [
+        8.72,
+        -83.88
+      ]
+    },
+    "CHI": {
+      "name": "Chirripó summit",
+      "icon": "🏔️",
+      "blurb": "Costa Rica's highest peak.",
+      "at": [
+        9.484,
+        -83.489
+      ]
+    },
+    "GOF": {
+      "name": "Golfo Dulce",
+      "icon": "🐬",
+      "blurb": "A tropical fjord of dolphins.",
+      "at": [
+        8.65,
+        -83.25
+      ]
+    },
+    "TOT": {
+      "name": "Tortuguero turtles",
+      "icon": "🐢",
+      "blurb": "A beach where green turtles nest.",
+      "at": [
+        10.54,
+        -83.5
+      ]
+    },
+    "TCN": {
+      "name": "Tortuguero canals",
+      "icon": "🛶",
+      "blurb": "Jungle canals explored by boat.",
+      "at": [
+        10.5,
+        -83.53
+      ]
+    },
+    "PVI": {
+      "name": "Puerto Viejo",
+      "icon": "🌴",
+      "blurb": "A Caribbean town of reggae.",
+      "at": [
+        9.655,
+        -82.755
+      ]
+    },
+    "CAH": {
+      "name": "Cahuita National Park",
+      "icon": "🐒",
+      "blurb": "A coastal park of reef and sloths.",
+      "at": [
+        9.74,
+        -82.84
+      ]
+    },
+    "JAG": {
+      "name": "Jaguar Rescue Center",
+      "icon": "🐆",
+      "blurb": "A rescue center for wildlife.",
+      "at": [
+        9.64,
+        -82.73
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate tour",
+      "icon": "🍫",
+      "blurb": "A tour of indigenous cacao farms.",
+      "at": [
+        9.645,
+        -82.74
+      ]
+    },
+    "MAZ": {
+      "name": "Manzanillo",
+      "icon": "🏖️",
+      "blurb": "A quiet beach village.",
+      "at": [
+        9.633,
+        -82.655
+      ]
+    },
+    "PAC": {
+      "name": "Pacuare River rafting",
+      "icon": "🚣",
+      "blurb": "Whitewater rafting through a rainforest canyon.",
+      "at": [
+        9.91,
+        -83.56
+      ]
+    },
+    "CAY": {
+      "name": "Canyoning",
+      "icon": "🧗",
+      "blurb": "Rappelling down waterfalls.",
+      "at": [
+        10.46,
+        -84.65
+      ]
+    },
+    "SUR": {
+      "name": "Surf lesson",
+      "icon": "🏄",
+      "blurb": "A surf lesson on gentle waves.",
+      "at": [
+        10.3,
+        -85.838
+      ]
+    },
+    "TUR": {
+      "name": "Turtle nesting night",
+      "icon": "🌙",
+      "blurb": "Watch turtles lay their eggs at night.",
+      "at": [
+        10.545,
+        -83.505
+      ]
+    },
+    "$SHU": {
+      "name": "Tourist shuttle",
+      "icon": "🚐",
+      "blurb": "Tourist shuttle vans."
+    },
+    "$CAR": {
+      "name": "4x4 rental",
+      "icon": "🚙",
+      "blurb": "A 4x4 for unpaved roads."
+    },
+    "$BOA": {
+      "name": "Boat",
+      "icon": "🚤",
+      "blurb": "Boats to remote areas."
+    },
+    "$FLT": {
+      "name": "Small-plane flight",
+      "icon": "🛩️",
+      "blurb": "Small planes between regions."
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "deck": "cambodia",
+  "title": "Cambodia",
+  "tiles": {
+    "SAI": {
+      "name": "Siem Reap Angkor Airport",
+      "icon": "✈️",
+      "blurb": "Siem Reap's new airport, opened in 2023 east of the city.",
+      "at": [
+        13.3707,
+        104.224
+      ]
+    },
+    "ANG": {
+      "name": "Angkor Wat",
+      "icon": "🛕",
+      "blurb": "The world's largest religious monument, built in the 12th century for Vishnu and later Buddhist.",
+      "at": [
+        13.4125,
+        103.867
+      ]
+    },
+    "SUN": {
+      "name": "Angkor Wat sunrise",
+      "icon": "🌅",
+      "blurb": "The five lotus towers silhouetted against dawn, reflected in the lily pond.",
+      "at": [
+        13.412,
+        103.864
+      ]
+    },
+    "BAY": {
+      "name": "Bayon",
+      "icon": "🗿",
+      "blurb": "A temple of 54 towers carved with over 200 serene smiling faces.",
+      "at": [
+        13.4411,
+        103.859
+      ]
+    },
+    "TAP": {
+      "name": "Ta Prohm",
+      "icon": "🌳",
+      "blurb": "A temple left to the jungle, with giant silk-cotton tree roots wrapped around its walls.",
+      "at": [
+        13.435,
+        103.889
+      ]
+    },
+    "ANT": {
+      "name": "Angkor Thom",
+      "icon": "🏰",
+      "blurb": "The walled royal city of Jayavarman VII, entered through gates guarded by giants.",
+      "at": [
+        13.447,
+        103.858
+      ]
+    },
+    "BAN": {
+      "name": "Banteay Srei",
+      "icon": "🌸",
+      "blurb": "A small temple of pink sandstone with the finest carvings at Angkor.",
+      "at": [
+        13.599,
+        103.963
+      ]
+    },
+    "PRE": {
+      "name": "Preah Khan",
+      "icon": "🏛️",
+      "blurb": "A sprawling temple of long corridors, partly overgrown by forest.",
+      "at": [
+        13.462,
+        103.872
+      ]
+    },
+    "GRC": {
+      "name": "Grand Circuit",
+      "icon": "🚲",
+      "blurb": "The longer loop of outer temples: Pre Rup, East Mebon and Neak Pean.",
+      "at": [
+        13.45,
+        103.9
+      ]
+    },
+    "BAK": {
+      "name": "Phnom Bakheng sunset",
+      "icon": "🌇",
+      "blurb": "A temple mountain where crowds climb to watch the sun set over Angkor.",
+      "at": [
+        13.424,
+        103.856
+      ]
+    },
+    "KUL": {
+      "name": "Phnom Kulen",
+      "icon": "💧",
+      "blurb": "A sacred mountain with a riverbed carved with a thousand lingas and a waterfall.",
+      "at": [
+        13.57,
+        104.11
+      ]
+    },
+    "BMS": {
+      "name": "Beng Mealea",
+      "icon": "🌿",
+      "blurb": "A jungle-swallowed temple of tumbled stones explored on wooden walkways.",
+      "at": [
+        13.476,
+        104.238
+      ]
+    },
+    "KOH": {
+      "name": "Koh Ker",
+      "icon": "🔺",
+      "blurb": "A remote 10th-century capital with a seven-tiered pyramid.",
+      "at": [
+        13.784,
+        104.539
+      ]
+    },
+    "ROL": {
+      "name": "Roluos Group",
+      "icon": "🛕",
+      "blurb": "The earliest Angkorian temples, from the 9th-century capital Hariharalaya.",
+      "at": [
+        13.348,
+        103.973
+      ]
+    },
+    "PRA": {
+      "name": "Preah Vihear",
+      "icon": "⛰️",
+      "blurb": "A clifftop temple on the Thai border, with views over the plains.",
+      "at": [
+        14.389,
+        104.68
+      ]
+    },
+    "TON": {
+      "name": "Tonlé Sap floating village",
+      "icon": "🛶",
+      "blurb": "Floating houses, schools and churches on Southeast Asia's largest lake.",
+      "at": [
+        13.24,
+        103.82
+      ]
+    },
+    "KAM": {
+      "name": "Kampong Phluk",
+      "icon": "🏘️",
+      "blurb": "A village of houses on stilts ten meters high above the flooded forest.",
+      "at": [
+        13.215,
+        103.97
+      ]
+    },
+    "PHA": {
+      "name": "Phare circus",
+      "icon": "🎪",
+      "blurb": "Acrobatics and theater by young Cambodian performers trained in a social project.",
+      "at": [
+        13.34,
+        103.846
+      ]
+    },
+    "PUB": {
+      "name": "Pub Street",
+      "icon": "🍻",
+      "blurb": "Siem Reap's lively street of bars, restaurants and cheap draft beer.",
+      "at": [
+        13.355,
+        103.855
+      ]
+    },
+    "ART": {
+      "name": "Artisans Angkor",
+      "icon": "🪵",
+      "blurb": "Workshops training young Cambodians in stone carving, lacquerware and silk.",
+      "at": [
+        13.354,
+        103.852
+      ]
+    },
+    "AMO": {
+      "name": "Fish amok",
+      "icon": "🍛",
+      "blurb": "Cambodia's national dish: fish steamed in coconut curry in a banana leaf.",
+      "at": [
+        13.356,
+        103.856
+      ]
+    },
+    "PNH": {
+      "name": "Techo Airport",
+      "icon": "✈️",
+      "blurb": "Phnom Penh's new airport, south of the capital.",
+      "at": [
+        11.32,
+        104.92
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace",
+      "icon": "👑",
+      "blurb": "The king's residence, with golden spires and the Throne Hall by the river.",
+      "at": [
+        11.564,
+        104.931
+      ]
+    },
+    "SIL": {
+      "name": "Silver Pagoda",
+      "icon": "💎",
+      "blurb": "A temple floored with 5,000 silver tiles, holding an emerald Buddha.",
+      "at": [
+        11.562,
+        104.932
+      ]
+    },
+    "NMC": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "A red temple-style museum of Khmer sculpture from Angkor.",
+      "at": [
+        11.566,
+        104.929
+      ]
+    },
+    "TUO": {
+      "name": "Tuol Sleng",
+      "icon": "🕯️",
+      "blurb": "A school turned Khmer Rouge prison, S-21, now a museum of genocide.",
+      "at": [
+        11.5494,
+        104.9174
+      ]
+    },
+    "CHO": {
+      "name": "Choeung Ek",
+      "icon": "🕯️",
+      "blurb": "The Killing Fields, mass graves marked by a stupa filled with skulls.",
+      "at": [
+        11.4844,
+        104.902
+      ]
+    },
+    "RUS": {
+      "name": "Russian Market",
+      "icon": "🛍️",
+      "blurb": "A covered market of silk, crafts, spare parts and food stalls.",
+      "at": [
+        11.546,
+        104.918
+      ]
+    },
+    "CEN": {
+      "name": "Central Market",
+      "icon": "🏛️",
+      "blurb": "An art deco market under a great yellow dome.",
+      "at": [
+        11.57,
+        104.921
+      ]
+    },
+    "RIV": {
+      "name": "Riverside promenade",
+      "icon": "🌇",
+      "blurb": "Sisowath Quay, where the Tonlé Sap meets the Mekong.",
+      "at": [
+        11.57,
+        104.93
+      ]
+    },
+    "WAT": {
+      "name": "Wat Phnom",
+      "icon": "🛕",
+      "blurb": "The hilltop pagoda where legend says the city was founded.",
+      "at": [
+        11.576,
+        104.923
+      ]
+    },
+    "MSC": {
+      "name": "Mekong sunset cruise",
+      "icon": "🛥️",
+      "blurb": "A boat cruise as the sun sets over the Royal Palace and river.",
+      "at": [
+        11.568,
+        104.933
+      ]
+    },
+    "SIK": {
+      "name": "Silk Island",
+      "icon": "🧵",
+      "blurb": "A rural Mekong island of silk weavers and village life.",
+      "at": [
+        11.62,
+        104.95
+      ]
+    },
+    "TOL": {
+      "name": "Tonlé Bati",
+      "icon": "🛕",
+      "blurb": "An Angkorian temple beside a lake where locals picnic in bamboo huts.",
+      "at": [
+        11.22,
+        104.95
+      ]
+    },
+    "ODO": {
+      "name": "Oudong",
+      "icon": "⛰️",
+      "blurb": "The old royal capital, with stupas on a hilltop.",
+      "at": [
+        11.82,
+        104.74
+      ]
+    },
+    "SHV": {
+      "name": "Sihanoukville",
+      "icon": "🏖️",
+      "blurb": "Cambodia's port and beach city, departure point for the islands.",
+      "at": [
+        10.627,
+        103.522
+      ]
+    },
+    "RON": {
+      "name": "Koh Rong",
+      "icon": "🏝️",
+      "blurb": "An island of white beaches, jungle and backpacker bars.",
+      "at": [
+        10.72,
+        103.24
+      ]
+    },
+    "RSM": {
+      "name": "Koh Rong Samloem",
+      "icon": "🌴",
+      "blurb": "Koh Rong's quieter neighbor, with long empty beaches.",
+      "at": [
+        10.6,
+        103.3
+      ]
+    },
+    "BIO": {
+      "name": "Bioluminescent plankton",
+      "icon": "✨",
+      "blurb": "Swim at night in water that glows blue with plankton.",
+      "at": [
+        10.58,
+        103.29
+      ]
+    },
+    "REA": {
+      "name": "Ream National Park",
+      "icon": "🌿",
+      "blurb": "A coastal park of mangroves, beaches and fishing villages.",
+      "at": [
+        10.52,
+        103.68
+      ]
+    },
+    "KAP": {
+      "name": "Kampot",
+      "icon": "🏘️",
+      "blurb": "A sleepy riverside town of colonial shophouses.",
+      "at": [
+        10.61,
+        104.181
+      ]
+    },
+    "PEP": {
+      "name": "Kampot pepper farm",
+      "icon": "🌶️",
+      "blurb": "Farms growing Kampot pepper, prized by French chefs.",
+      "at": [
+        10.56,
+        104.26
+      ]
+    },
+    "BOK": {
+      "name": "Bokor Mountain",
+      "icon": "⛪",
+      "blurb": "A misty mountain with an abandoned French hill station and church.",
+      "at": [
+        10.62,
+        104.03
+      ]
+    },
+    "KEP": {
+      "name": "Kep",
+      "icon": "🦀",
+      "blurb": "A seaside town of crumbling villas and fresh crab.",
+      "at": [
+        10.484,
+        104.317
+      ]
+    },
+    "CRA": {
+      "name": "Kep crab market",
+      "icon": "🦀",
+      "blurb": "Crab pulled from bamboo baskets in the sea and cooked with Kampot pepper.",
+      "at": [
+        10.492,
+        104.306
+      ]
+    },
+    "RAB": {
+      "name": "Rabbit Island",
+      "icon": "🏝️",
+      "blurb": "A small island of hammocks and bungalows, a boat ride from Kep.",
+      "at": [
+        10.47,
+        104.28
+      ]
+    },
+    "CAR": {
+      "name": "Cardamom Mountains",
+      "icon": "🐘",
+      "blurb": "One of Southeast Asia's largest rainforests, home to elephants and gibbons.",
+      "at": [
+        11.7,
+        103.4
+      ]
+    },
+    "CHI": {
+      "name": "Chi Phat",
+      "icon": "🛶",
+      "blurb": "A community ecotourism village in the Cardamoms.",
+      "at": [
+        11.34,
+        103.53
+      ]
+    },
+    "BAT": {
+      "name": "Battambang",
+      "icon": "🏘️",
+      "blurb": "Cambodia's second city, with colonial streets and countryside of rice fields.",
+      "at": [
+        13.0957,
+        103.2022
+      ]
+    },
+    "BAM": {
+      "name": "Bamboo train",
+      "icon": "🛤️",
+      "blurb": "A bamboo platform on wheels running along old train tracks.",
+      "at": [
+        13.08,
+        103.24
+      ]
+    },
+    "BAS": {
+      "name": "Phnom Sampeau bat cave",
+      "icon": "🦇",
+      "blurb": "Millions of bats pour out of a cave at dusk, below a hilltop pagoda.",
+      "at": [
+        13.023,
+        103.144
+      ]
+    },
+    "KCH": {
+      "name": "Kampong Cham",
+      "icon": "🌉",
+      "blurb": "A Mekong town with a seasonal bamboo bridge to a farming island.",
+      "at": [
+        11.993,
+        105.464
+      ]
+    },
+    "KRA": {
+      "name": "Kratie dolphins",
+      "icon": "🐬",
+      "blurb": "Rare Irrawaddy dolphins surfacing in the Mekong.",
+      "at": [
+        12.61,
+        106.02
+      ]
+    },
+    "MON": {
+      "name": "Mondulkiri",
+      "icon": "⛰️",
+      "blurb": "Rolling hills and pine forest in the east, home to the Bunong people.",
+      "at": [
+        12.455,
+        107.188
+      ]
+    },
+    "ELE": {
+      "name": "Elephant Valley Project",
+      "icon": "🐘",
+      "blurb": "A sanctuary where rescued elephants live freely in the forest.",
+      "at": [
+        12.48,
+        107.15
+      ]
+    },
+    "BOU": {
+      "name": "Bousra waterfall",
+      "icon": "💦",
+      "blurb": "A two-tiered waterfall in the forests of Mondulkiri.",
+      "at": [
+        12.54,
+        107.45
+      ]
+    },
+    "RAT": {
+      "name": "Ratanakiri",
+      "icon": "🌳",
+      "blurb": "Remote northeast province of red earth, jungle and hill tribes.",
+      "at": [
+        13.736,
+        106.987
+      ]
+    },
+    "YEA": {
+      "name": "Yeak Laom crater lake",
+      "icon": "🏊",
+      "blurb": "A perfectly round volcanic crater lake surrounded by jungle.",
+      "at": [
+        13.724,
+        107.01
+      ]
+    },
+    "SAM": {
+      "name": "Sambor Prei Kuk",
+      "icon": "🛕",
+      "blurb": "Pre-Angkorian brick temples in the forest, a UNESCO site.",
+      "at": [
+        12.871,
+        105.044
+      ]
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Motorbike-drawn carriages, the way to tour the temples."
+    },
+    "$REM": {
+      "name": "Remork",
+      "icon": "🛺",
+      "blurb": "Cambodia's trailer tuk-tuks, pulled by a motorbike."
+    },
+    "$BUS": {
+      "name": "Giant Ibis bus",
+      "icon": "🚌",
+      "blurb": "Comfortable buses between Phnom Penh, Siem Reap and the coast."
+    },
+    "$BOT": {
+      "name": "Siem Reap–Battambang boat",
+      "icon": "⛵",
+      "blurb": "A riverboat through floating villages and the Tonlé Sap."
+    },
+    "$TRN": {
+      "name": "Royal Railway",
+      "icon": "🚂",
+      "blurb": "Cambodia's revived railway links Phnom Penh with Kampot and Sihanoukville."
+    }
+  }
+}

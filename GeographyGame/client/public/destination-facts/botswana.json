@@ -1,0 +1,508 @@
+{
+  "deck": "botswana",
+  "title": "Botswana",
+  "tiles": {
+    "GBE": {
+      "name": "Sir Seretse Khama Airport",
+      "icon": "✈️",
+      "blurb": "Gaborone's airport, named for Botswana's first president.",
+      "at": [
+        -24.5552,
+        25.9182
+      ]
+    },
+    "THR": {
+      "name": "Three Dikgosi Monument",
+      "icon": "🗿",
+      "blurb": "Bronze statues of three chiefs who traveled to London in 1895 to keep their land free.",
+      "at": [
+        -24.652,
+        25.913
+      ]
+    },
+    "NMG": {
+      "name": "National Museum and Art Gallery",
+      "icon": "🖼️",
+      "blurb": "The national museum of Botswana's history, wildlife and art.",
+      "at": [
+        -24.656,
+        25.915
+      ]
+    },
+    "MOK": {
+      "name": "Mokolodi reserve",
+      "icon": "🦒",
+      "blurb": "A nature reserve near the capital with giraffe, zebra and rhino.",
+      "at": [
+        -24.76,
+        25.86
+      ]
+    },
+    "GAM": {
+      "name": "Gaborone Game Reserve",
+      "icon": "🦓",
+      "blurb": "A small game reserve on the edge of Gaborone.",
+      "at": [
+        -24.66,
+        25.95
+      ]
+    },
+    "KGA": {
+      "name": "Kgale Hill",
+      "icon": "⛰️",
+      "blurb": "A granite hill climbed for views of Gaborone.",
+      "at": [
+        -24.69,
+        25.86
+      ]
+    },
+    "MAR": {
+      "name": "Main Mall market",
+      "icon": "🧺",
+      "blurb": "Stalls of crafts and baskets in the capital's pedestrian mall.",
+      "at": [
+        -24.656,
+        25.908
+      ]
+    },
+    "SES": {
+      "name": "Seswaa dinner",
+      "icon": "🍖",
+      "blurb": "The national dish of slow-cooked pounded beef with maize porridge.",
+      "at": [
+        -24.655,
+        25.91
+      ]
+    },
+    "KHA": {
+      "name": "Khama Rhino Sanctuary",
+      "icon": "🦏",
+      "blurb": "A community sanctuary protecting white and black rhinos.",
+      "at": [
+        -22.4,
+        26.75
+      ]
+    },
+    "MUB": {
+      "name": "Maun",
+      "icon": "🛩️",
+      "blurb": "The safari town at the edge of the Okavango Delta.",
+      "at": [
+        -19.9726,
+        23.4311
+      ]
+    },
+    "MOR": {
+      "name": "Mokoro trip",
+      "icon": "🛶",
+      "blurb": "Glide through papyrus channels in a dugout poled by a guide.",
+      "at": [
+        -19.3,
+        23
+      ]
+    },
+    "DEL": {
+      "name": "Delta island camp",
+      "icon": "⛺",
+      "blurb": "A tented camp on an island in the world's largest inland delta.",
+      "at": [
+        -19.2,
+        22.9
+      ]
+    },
+    "SCE": {
+      "name": "Scenic flight over the Delta",
+      "icon": "🚁",
+      "blurb": "A flight over channels, lagoons and elephant herds.",
+      "at": [
+        -19.4,
+        23.1
+      ]
+    },
+    "MOE": {
+      "name": "Moremi",
+      "icon": "🐆",
+      "blurb": "A game reserve of floodplains and forests, rich in predators.",
+      "at": [
+        -19.2,
+        23.4
+      ]
+    },
+    "XAK": {
+      "name": "Xakanaxa",
+      "icon": "🦅",
+      "blurb": "Lagoons in Moremi with heronries and boat trips.",
+      "at": [
+        -19.18,
+        23.42
+      ]
+    },
+    "KHW": {
+      "name": "Khwai",
+      "icon": "🐘",
+      "blurb": "A river concession famous for elephants and wild dogs.",
+      "at": [
+        -19.15,
+        23.8
+      ]
+    },
+    "CHI": {
+      "name": "Chief's Island",
+      "icon": "🦁",
+      "blurb": "The delta's largest island, a stronghold of lions.",
+      "at": [
+        -19.4,
+        22.9
+      ]
+    },
+    "PAN": {
+      "name": "Okavango Panhandle",
+      "icon": "🎣",
+      "blurb": "The river channel feeding the delta, famous for tiger fishing.",
+      "at": [
+        -18.36,
+        21.85
+      ]
+    },
+    "TSO": {
+      "name": "Tsodilo Hills",
+      "icon": "🖌️",
+      "blurb": "Hills holding over 4,500 rock paintings, sacred to the San.",
+      "at": [
+        -18.75,
+        21.73
+      ]
+    },
+    "WIL": {
+      "name": "Wild dog tracking",
+      "icon": "🐕",
+      "blurb": "Following a pack of endangered African wild dogs.",
+      "at": [
+        -19,
+        23.5
+      ]
+    },
+    "WAL": {
+      "name": "Walking safari",
+      "icon": "🥾",
+      "blurb": "A guided bush walk to read the tracks.",
+      "at": [
+        -19.1,
+        23.2
+      ]
+    },
+    "HOR": {
+      "name": "Horseback safari",
+      "icon": "🐎",
+      "blurb": "Riding among zebra and giraffe through the floodplains.",
+      "at": [
+        -19.35,
+        22.8
+      ]
+    },
+    "NIG": {
+      "name": "Night drive",
+      "icon": "🔦",
+      "blurb": "A spotlight drive for leopards, owls and aardvarks.",
+      "at": [
+        -19.05,
+        23.6
+      ]
+    },
+    "SIT": {
+      "name": "Sitatunga in the papyrus",
+      "icon": "🦌",
+      "blurb": "Shy swamp antelope that hide in papyrus.",
+      "at": [
+        -19,
+        22.6
+      ]
+    },
+    "BBK": {
+      "name": "Kasane",
+      "icon": "🛬",
+      "blurb": "The town at the gateway to Chobe National Park.",
+      "at": [
+        -17.7988,
+        25.15
+      ]
+    },
+    "CHB": {
+      "name": "Chobe River cruise",
+      "icon": "🛥️",
+      "blurb": "A sunset cruise among elephants swimming the river.",
+      "at": [
+        -17.81,
+        25.16
+      ]
+    },
+    "CHO": {
+      "name": "Chobe riverfront",
+      "icon": "🐘",
+      "blurb": "One of Africa's largest concentrations of elephants.",
+      "at": [
+        -17.83,
+        25
+      ]
+    },
+    "SAV": {
+      "name": "Savuti",
+      "icon": "🦁",
+      "blurb": "A dry region famous for lions that hunt elephants.",
+      "at": [
+        -18.57,
+        24.06
+      ]
+    },
+    "LIN": {
+      "name": "Linyanti",
+      "icon": "🐆",
+      "blurb": "Private wilderness along a swamp, famous for predators.",
+      "at": [
+        -18.3,
+        23.9
+      ]
+    },
+    "SEL": {
+      "name": "Selinda",
+      "icon": "🌿",
+      "blurb": "A remote reserve of wild dogs and floodplains.",
+      "at": [
+        -18.5,
+        23.5
+      ]
+    },
+    "KWA": {
+      "name": "Kwando",
+      "icon": "🛶",
+      "blurb": "A river wilderness bordering Namibia.",
+      "at": [
+        -18.4,
+        23.2
+      ]
+    },
+    "PHO": {
+      "name": "Photo boat",
+      "icon": "📷",
+      "blurb": "A boat with camera mounts for wildlife photography.",
+      "at": [
+        -17.82,
+        25.13
+      ]
+    },
+    "CKG": {
+      "name": "Central Kalahari",
+      "icon": "🏜️",
+      "blurb": "One of the world's largest reserves, home of black-maned lions.",
+      "at": [
+        -21.5,
+        24
+      ]
+    },
+    "DEC": {
+      "name": "Deception Valley",
+      "icon": "🦁",
+      "blurb": "A fossil river valley where researchers studied lions.",
+      "at": [
+        -21.43,
+        23.78
+      ]
+    },
+    "SAN": {
+      "name": "San bushwalk",
+      "icon": "🏹",
+      "blurb": "San guides show how to find food and water in the desert.",
+      "at": [
+        -20.48,
+        25.2
+      ]
+    },
+    "MAK": {
+      "name": "Makgadikgadi Pans",
+      "icon": "🧂",
+      "blurb": "Huge salt pans, among the largest in the world.",
+      "at": [
+        -20.7,
+        25.5
+      ]
+    },
+    "MEE": {
+      "name": "Meerkats of the pans",
+      "icon": "🦦",
+      "blurb": "Habituated meerkats that use visitors as lookout posts.",
+      "at": [
+        -20.5,
+        25.15
+      ]
+    },
+    "KUB": {
+      "name": "Kubu Island",
+      "icon": "🌳",
+      "blurb": "A granite island of baobabs in a sea of salt.",
+      "at": [
+        -20.896,
+        25.824
+      ]
+    },
+    "SLE": {
+      "name": "Sleeping out on the salt",
+      "icon": "🌌",
+      "blurb": "A night under the stars on the salt pan.",
+      "at": [
+        -20.6,
+        25.3
+      ]
+    },
+    "QUA": {
+      "name": "Quad biking the pans",
+      "icon": "🏍️",
+      "blurb": "Quad bikes across the endless white pans.",
+      "at": [
+        -20.55,
+        25.25
+      ]
+    },
+    "NXA": {
+      "name": "Nxai Pan",
+      "icon": "🦓",
+      "blurb": "A fossil lake of grasslands and springbok.",
+      "at": [
+        -19.9,
+        24.77
+      ]
+    },
+    "BAI": {
+      "name": "Baines' Baobabs",
+      "icon": "🌳",
+      "blurb": "Ancient baobabs painted by Thomas Baines in 1862.",
+      "at": [
+        -20.11,
+        24.77
+      ]
+    },
+    "ZEB": {
+      "name": "Zebra migration",
+      "icon": "🦓",
+      "blurb": "Thousands of zebras on Africa's second-longest migration.",
+      "at": [
+        -20.2,
+        24.6
+      ]
+    },
+    "PLA": {
+      "name": "Planet Baobab",
+      "icon": "🌳",
+      "blurb": "A lodge among giant baobabs.",
+      "at": [
+        -20.2,
+        25.2
+      ]
+    },
+    "KGL": {
+      "name": "Kgalagadi Transfrontier",
+      "icon": "🦁",
+      "blurb": "A cross-border park of red dunes and Kalahari lions.",
+      "at": [
+        -25.3,
+        20.6
+      ]
+    },
+    "TUL": {
+      "name": "Tuli Block",
+      "icon": "🪨",
+      "blurb": "A land of rocky outcrops at the meeting of three countries.",
+      "at": [
+        -22.2,
+        29
+      ]
+    },
+    "MAS": {
+      "name": "Mashatu",
+      "icon": "🐘",
+      "blurb": "A large private game reserve in the Tuli Block.",
+      "at": [
+        -22.2,
+        29.15
+      ]
+    },
+    "SOL": {
+      "name": "Solomon's Wall",
+      "icon": "🧱",
+      "blurb": "A natural dolerite wall across a river.",
+      "at": [
+        -22.15,
+        29.2
+      ]
+    },
+    "BIK": {
+      "name": "Cycling safari",
+      "icon": "🚲",
+      "blurb": "A safari by mountain bike.",
+      "at": [
+        -22.22,
+        29.08
+      ]
+    },
+    "NAT": {
+      "name": "Nata bird sanctuary",
+      "icon": "🦩",
+      "blurb": "Flamingos and pelicans on the pans.",
+      "at": [
+        -20.2,
+        26.2
+      ]
+    },
+    "FRA": {
+      "name": "Francistown",
+      "icon": "🏘️",
+      "blurb": "Botswana's second city.",
+      "at": [
+        -21.17,
+        27.51
+      ]
+    },
+    "SER": {
+      "name": "Serowe",
+      "icon": "👑",
+      "blurb": "The home village of Seretse Khama.",
+      "at": [
+        -22.387,
+        26.711
+      ]
+    },
+    "GOO": {
+      "name": "Goo-Moremi gorge",
+      "icon": "💦",
+      "blurb": "A gorge with a waterfall and vultures.",
+      "at": [
+        -22.65,
+        27.4
+      ]
+    },
+    "$BSH": {
+      "name": "Bush plane",
+      "icon": "🛩️",
+      "blurb": "Small planes fly between remote camps."
+    },
+    "$SEL": {
+      "name": "Self-drive 4x4",
+      "icon": "🚙",
+      "blurb": "A self-drive 4x4 with rooftop tents."
+    },
+    "$MOK": {
+      "name": "Mokoro transfer",
+      "icon": "🛶",
+      "blurb": "A dugout canoe between delta camps."
+    },
+    "$BUS": {
+      "name": "Intercity bus",
+      "icon": "🚌",
+      "blurb": "Buses between the towns."
+    },
+    "$KAZ": {
+      "name": "Kazungula ferry and bridge",
+      "icon": "🌉",
+      "blurb": "The bridge to Zambia where four countries meet."
+    }
+  }
+}

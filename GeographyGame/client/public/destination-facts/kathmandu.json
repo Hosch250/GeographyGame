@@ -1,0 +1,512 @@
+{
+  "deck": "kathmandu",
+  "title": "Kathmandu",
+  "tiles": {
+    "DUR": {
+      "name": "Kathmandu Durbar Square",
+      "icon": "🛕",
+      "blurb": "The old royal square of pagoda temples and palaces, rebuilt after the 2015 earthquake.",
+      "at": [
+        27.7042,
+        85.3067
+      ]
+    },
+    "KUM": {
+      "name": "Kumari Ghar, the living goddess",
+      "icon": "👧",
+      "blurb": "The house of the Kumari, a girl worshipped as a living goddess.",
+      "at": [
+        27.7037,
+        85.306
+      ]
+    },
+    "HAN": {
+      "name": "Hanuman Dhoka palace",
+      "icon": "🐒",
+      "blurb": "The old royal palace, guarded by a statue of Hanuman.",
+      "at": [
+        27.7047,
+        85.3077
+      ]
+    },
+    "ASA": {
+      "name": "Asan Tole market",
+      "icon": "🛒",
+      "blurb": "A busy junction of shrines and spice stalls.",
+      "at": [
+        27.708,
+        85.312
+      ]
+    },
+    "IND": {
+      "name": "Indra Chowk",
+      "icon": "🧣",
+      "blurb": "A market square of shawls, beads and a temple to Indra.",
+      "at": [
+        27.706,
+        85.309
+      ]
+    },
+    "FRE": {
+      "name": "Freak Street",
+      "icon": "☮️",
+      "blurb": "The 1970s hippie trail's end, now quiet cafés.",
+      "at": [
+        27.703,
+        85.308
+      ]
+    },
+    "KAS": {
+      "name": "Kasthamandap",
+      "icon": "🛕",
+      "blurb": "The wooden pavilion said to give Kathmandu its name.",
+      "at": [
+        27.7039,
+        85.3054
+      ]
+    },
+    "THA": {
+      "name": "Thamel",
+      "icon": "🧭",
+      "blurb": "The tourist quarter of trekking shops, bars and guesthouses.",
+      "at": [
+        27.7154,
+        85.3123
+      ]
+    },
+    "GOD": {
+      "name": "Garden of Dreams",
+      "icon": "🌺",
+      "blurb": "A restored neoclassical garden of fountains.",
+      "at": [
+        27.7145,
+        85.3155
+      ]
+    },
+    "NAR": {
+      "name": "Narayanhiti Palace Museum",
+      "icon": "🏛️",
+      "blurb": "The former royal palace, site of the 2001 massacre.",
+      "at": [
+        27.715,
+        85.318
+      ]
+    },
+    "MOM": {
+      "name": "Momo",
+      "icon": "🥟",
+      "blurb": "Steamed dumplings with spicy tomato achar.",
+      "at": [
+        27.715,
+        85.311
+      ]
+    },
+    "DAL": {
+      "name": "Dal bhat",
+      "icon": "🍛",
+      "blurb": "Lentil soup, rice and curry, Nepal's daily meal.",
+      "at": [
+        27.714,
+        85.31
+      ]
+    },
+    "NEW": {
+      "name": "Newari feast",
+      "icon": "🍽️",
+      "blurb": "A Newar feast of beaten rice, buffalo and rice wine.",
+      "at": [
+        27.705,
+        85.31
+      ]
+    },
+    "LIV": {
+      "name": "Live music in Thamel",
+      "icon": "🎸",
+      "blurb": "Bars of live rock and folk music.",
+      "at": [
+        27.716,
+        85.311
+      ]
+    },
+    "SWA": {
+      "name": "Swayambhunath, the Monkey Temple",
+      "icon": "🐒",
+      "blurb": "A hilltop stupa with watchful eyes, overrun by monkeys.",
+      "at": [
+        27.7149,
+        85.2904
+      ]
+    },
+    "BOU": {
+      "name": "Boudhanath stupa",
+      "icon": "☸️",
+      "blurb": "One of the world's largest stupas, center of Tibetan Buddhism in Nepal.",
+      "at": [
+        27.7215,
+        85.362
+      ]
+    },
+    "BKO": {
+      "name": "Boudha kora at dusk",
+      "icon": "🙏",
+      "blurb": "Walk clockwise around the stupa with pilgrims at dusk.",
+      "at": [
+        27.7212,
+        85.3625
+      ]
+    },
+    "KOP": {
+      "name": "Kopan Monastery",
+      "icon": "🧘",
+      "blurb": "A Tibetan monastery offering meditation courses.",
+      "at": [
+        27.742,
+        85.362
+      ]
+    },
+    "PAS": {
+      "name": "Pashupatinath",
+      "icon": "🔥",
+      "blurb": "Nepal's holiest Hindu temple, with cremations on the riverbank.",
+      "at": [
+        27.7104,
+        85.3488
+      ]
+    },
+    "PAA": {
+      "name": "Pashupatinath evening aarti",
+      "icon": "🪔",
+      "blurb": "An evening ceremony of lamps and chanting by the river.",
+      "at": [
+        27.71,
+        85.3495
+      ]
+    },
+    "BUD": {
+      "name": "Budhanilkantha",
+      "icon": "🐍",
+      "blurb": "A stone Vishnu reclining on a bed of serpents in a pool.",
+      "at": [
+        27.782,
+        85.362
+      ]
+    },
+    "CHA": {
+      "name": "Changu Narayan",
+      "icon": "🛕",
+      "blurb": "Nepal's oldest temple, on a hilltop.",
+      "at": [
+        27.716,
+        85.429
+      ]
+    },
+    "DAK": {
+      "name": "Dakshinkali",
+      "icon": "🐐",
+      "blurb": "A temple to Kali where animals are sacrificed.",
+      "at": [
+        27.607,
+        85.262
+      ]
+    },
+    "PAT": {
+      "name": "Patan Durbar Square",
+      "icon": "🛕",
+      "blurb": "A square of temples in the city of fine arts.",
+      "at": [
+        27.6727,
+        85.3253
+      ]
+    },
+    "PMU": {
+      "name": "Patan Museum",
+      "icon": "🏛️",
+      "blurb": "One of Asia's finest museums of sacred art.",
+      "at": [
+        27.6735,
+        85.3255
+      ]
+    },
+    "GOL": {
+      "name": "Golden Temple, Patan",
+      "icon": "🌟",
+      "blurb": "A gilded Buddhist monastery.",
+      "at": [
+        27.676,
+        85.324
+      ]
+    },
+    "MET": {
+      "name": "Patan metalworkers",
+      "icon": "🔨",
+      "blurb": "Craftsmen casting bronze statues.",
+      "at": [
+        27.674,
+        85.323
+      ]
+    },
+    "BHA": {
+      "name": "Bhaktapur Durbar Square",
+      "icon": "🏯",
+      "blurb": "A medieval city of temples and courtyards.",
+      "at": [
+        27.6721,
+        85.4282
+      ]
+    },
+    "NYA": {
+      "name": "Nyatapola Temple",
+      "icon": "🛕",
+      "blurb": "Nepal's tallest pagoda, five stories high.",
+      "at": [
+        27.6714,
+        85.4293
+      ]
+    },
+    "POT": {
+      "name": "Pottery Square",
+      "icon": "🏺",
+      "blurb": "Potters throwing clay in the square.",
+      "at": [
+        27.6705,
+        85.427
+      ]
+    },
+    "JUJ": {
+      "name": "Juju dhau yoghurt",
+      "icon": "🍮",
+      "blurb": "Bhaktapur's 'king of yoghurts'.",
+      "at": [
+        27.672,
+        85.43
+      ]
+    },
+    "NAG": {
+      "name": "Nagarkot sunrise over the Himalaya",
+      "icon": "🌄",
+      "blurb": "A hilltop for sunrise views of the Himalaya.",
+      "at": [
+        27.715,
+        85.52
+      ]
+    },
+    "CHN": {
+      "name": "Chandragiri cable car",
+      "icon": "🚡",
+      "blurb": "A cable car to a hilltop temple with mountain views.",
+      "at": [
+        27.667,
+        85.212
+      ]
+    },
+    "SHI": {
+      "name": "Shivapuri hike",
+      "icon": "🥾",
+      "blurb": "A forest hike above the valley.",
+      "at": [
+        27.8,
+        85.38
+      ]
+    },
+    "DHU": {
+      "name": "Dhulikhel",
+      "icon": "🏘️",
+      "blurb": "A hill town with Himalayan views.",
+      "at": [
+        27.62,
+        85.55
+      ]
+    },
+    "NAM": {
+      "name": "Namobuddha",
+      "icon": "☸️",
+      "blurb": "A monastery where the Buddha is said to have fed a tigress.",
+      "at": [
+        27.57,
+        85.58
+      ]
+    },
+    "KIR": {
+      "name": "Kirtipur",
+      "icon": "🏘️",
+      "blurb": "A hilltop Newar town.",
+      "at": [
+        27.678,
+        85.277
+      ]
+    },
+    "BUN": {
+      "name": "Bungamati",
+      "icon": "🏘️",
+      "blurb": "A traditional Newar village.",
+      "at": [
+        27.629,
+        85.301
+      ]
+    },
+    "KHO": {
+      "name": "Khokana",
+      "icon": "🌻",
+      "blurb": "A village famous for mustard oil.",
+      "at": [
+        27.638,
+        85.293
+      ]
+    },
+    "PHU": {
+      "name": "Phulchowki",
+      "icon": "🌸",
+      "blurb": "The valley's highest peak, covered in rhododendrons.",
+      "at": [
+        27.57,
+        85.4
+      ]
+    },
+    "YOG": {
+      "name": "Yoga and meditation retreat",
+      "icon": "🧘",
+      "blurb": "A retreat of yoga and meditation.",
+      "at": [
+        27.74,
+        85.35
+      ]
+    },
+    "SIN": {
+      "name": "Singing bowl session",
+      "icon": "🔔",
+      "blurb": "Healing sound baths with Himalayan singing bowls.",
+      "at": [
+        27.72,
+        85.36
+      ]
+    },
+    "MOU": {
+      "name": "Everest mountain flight",
+      "icon": "🏔️",
+      "blurb": "A dawn flight along the Himalaya to see Everest.",
+      "at": [
+        27.9881,
+        86.925
+      ]
+    },
+    "IJF": {
+      "name": "Indra Jatra festival",
+      "icon": "🎭",
+      "blurb": "A festival of masked dances and the living goddess's chariot.",
+      "at": [
+        27.7042,
+        85.307
+      ]
+    },
+    "POK": {
+      "name": "Pokhara",
+      "icon": "🏞️",
+      "blurb": "A lakeside town beneath the Annapurnas.",
+      "at": [
+        28.2096,
+        83.9856
+      ]
+    },
+    "PHE": {
+      "name": "Phewa Lake boat",
+      "icon": "🛶",
+      "blurb": "A rowing boat to a temple on an island.",
+      "at": [
+        28.21,
+        83.96
+      ]
+    },
+    "SAR": {
+      "name": "Sarangkot sunrise",
+      "icon": "🌄",
+      "blurb": "Sunrise over Machapuchare and the Annapurnas.",
+      "at": [
+        28.244,
+        83.948
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding over Pokhara",
+      "icon": "🪂",
+      "blurb": "Paragliding above the lake.",
+      "at": [
+        28.245,
+        83.945
+      ]
+    },
+    "CHI": {
+      "name": "Chitwan rhino safari",
+      "icon": "🦏",
+      "blurb": "Jungle safaris for one-horned rhinos and tigers.",
+      "at": [
+        27.58,
+        84.5
+      ]
+    },
+    "BAN": {
+      "name": "Bandipur",
+      "icon": "🏘️",
+      "blurb": "A preserved hilltop trading town.",
+      "at": [
+        27.937,
+        84.408
+      ]
+    },
+    "LUM": {
+      "name": "Lumbini",
+      "icon": "☸️",
+      "blurb": "The birthplace of the Buddha.",
+      "at": [
+        27.484,
+        83.276
+      ]
+    },
+    "BHO": {
+      "name": "Bhote Koshi rafting",
+      "icon": "🚣",
+      "blurb": "Whitewater rafting near the Tibetan border.",
+      "at": [
+        27.84,
+        85.89
+      ]
+    },
+    "LAN": {
+      "name": "Langtang",
+      "icon": "🏔️",
+      "blurb": "A valley trek of glaciers and Tamang villages.",
+      "at": [
+        28.21,
+        85.55
+      ]
+    },
+    "KTM": {
+      "name": "Tribhuvan Airport",
+      "icon": "✈️",
+      "blurb": "Nepal's only international airport for years.",
+      "at": [
+        27.6966,
+        85.3591
+      ]
+    },
+    "$TAX": {
+      "name": "Taxi",
+      "icon": "🚕",
+      "blurb": "Small taxis through the valley's busy streets."
+    },
+    "$TBU": {
+      "name": "Tourist bus to Pokhara",
+      "icon": "🚌",
+      "blurb": "Tourist buses on the winding road to Pokhara."
+    },
+    "$FLT": {
+      "name": "Mountain flight to Lukla",
+      "icon": "🛩️",
+      "blurb": "A flight to Lukla's mountain airstrip."
+    },
+    "$JEE": {
+      "name": "Jeep",
+      "icon": "🚙",
+      "blurb": "Jeeps on rough mountain roads."
+    }
+  }
+}

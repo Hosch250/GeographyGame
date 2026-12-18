@@ -1,0 +1,467 @@
+{
+  "deck": "accra",
+  "title": "Accra",
+  "tiles": {
+    "JAM": {
+      "name": "Jamestown lighthouse",
+      "icon": "🗼",
+      "blurb": "A red-and-white lighthouse above the old fishing quarter, climbed for views over the harbour and rooftops.",
+      "at": [
+        5.5326,
+        -0.2121
+      ]
+    },
+    "USH": {
+      "name": "Ushertown",
+      "icon": "🏚️",
+      "blurb": "The colonial quarter beside Jamestown, around the old Dutch-built Ussher Fort.",
+      "at": [
+        5.537,
+        -0.206
+      ]
+    },
+    "FIS": {
+      "name": "Jamestown fishing harbour",
+      "icon": "🛶",
+      "blurb": "Painted canoes land the morning catch on the beach below the lighthouse, amid smoking ovens.",
+      "at": [
+        5.531,
+        -0.213
+      ]
+    },
+    "CHA": {
+      "name": "Chale Wote street art festival",
+      "icon": "🎨",
+      "blurb": "Each August Jamestown's streets fill with murals, costumes, music and performance art.",
+      "at": [
+        5.534,
+        -0.2105
+      ]
+    },
+    "BOX": {
+      "name": "Boxing gyms of Bukom",
+      "icon": "🥊",
+      "blurb": "Bukom's open-air gyms have produced several world boxing champions, including Azumah Nelson.",
+      "at": [
+        5.536,
+        -0.215
+      ]
+    },
+    "NKR": {
+      "name": "Kwame Nkrumah Memorial Park",
+      "icon": "🗿",
+      "blurb": "The tomb and statue of Ghana's first president, on the spot where he declared independence in 1957.",
+      "at": [
+        5.5446,
+        -0.2016
+      ]
+    },
+    "IND": {
+      "name": "Independence Square",
+      "icon": "🏟️",
+      "blurb": "Black Star Square, one of the world's largest city squares, built for independence parades.",
+      "at": [
+        5.548,
+        -0.1925
+      ]
+    },
+    "BLA": {
+      "name": "Black Star Gate",
+      "icon": "⭐",
+      "blurb": "A monumental arch crowned with the black star of African freedom, facing the parade ground.",
+      "at": [
+        5.547,
+        -0.192
+      ]
+    },
+    "OSU": {
+      "name": "Osu Castle",
+      "icon": "🏰",
+      "blurb": "Christiansborg, a 17th-century Danish castle on the shore, later seat of Ghana's government.",
+      "at": [
+        5.5505,
+        -0.1804
+      ]
+    },
+    "MAK": {
+      "name": "Makola Market",
+      "icon": "🧺",
+      "blurb": "Accra's great central market, a maze of stalls selling cloth, produce and everything else.",
+      "at": [
+        5.548,
+        -0.209
+      ]
+    },
+    "ART": {
+      "name": "Arts Centre crafts",
+      "icon": "🪘",
+      "blurb": "The Centre for National Culture's market of drums, carvings, beads and kente.",
+      "at": [
+        5.546,
+        -0.199
+      ]
+    },
+    "OXF": {
+      "name": "Oxford Street, Osu",
+      "icon": "🛍️",
+      "blurb": "Osu's busy main street of shops, chop bars and nightlife.",
+      "at": [
+        5.556,
+        -0.182
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Ghana's national museum of archaeology, ethnography and art.",
+      "at": [
+        5.559,
+        -0.205
+      ]
+    },
+    "WDB": {
+      "name": "W.E.B. Du Bois Centre",
+      "icon": "📚",
+      "blurb": "The house where the American scholar W.E.B. Du Bois spent his last years; his grave is in the garden.",
+      "at": [
+        5.585,
+        -0.187
+      ]
+    },
+    "NTH": {
+      "name": "National Theatre",
+      "icon": "🎭",
+      "blurb": "A theater shaped like billowing sails, a gift from China, staging dance, drama and concerts.",
+      "at": [
+        5.562,
+        -0.2
+      ]
+    },
+    "GAL": {
+      "name": "Gallery 1957",
+      "icon": "🖼️",
+      "blurb": "A contemporary art gallery showing leading Ghanaian and West African artists.",
+      "at": [
+        5.573,
+        -0.169
+      ]
+    },
+    "ANO": {
+      "name": "ANO Institute",
+      "icon": "🗺️",
+      "blurb": "A cultural institute known for its mobile museum and Ghanaian art and knowledge projects.",
+      "at": [
+        5.6,
+        -0.18
+      ]
+    },
+    "KEN": {
+      "name": "Kente weaving",
+      "icon": "🧵",
+      "blurb": "Kente, Ghana's woven silk and cotton cloth, made in narrow strips with patterns that carry meanings.",
+      "at": [
+        5.547,
+        -0.1985
+      ]
+    },
+    "COF": {
+      "name": "Fantasy coffin workshop, Teshie",
+      "icon": "⚰️",
+      "blurb": "Teshie's workshops carve fantasy coffins shaped like fish, cars or cocoa pods to celebrate a life.",
+      "at": [
+        5.584,
+        -0.106
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate factory",
+      "icon": "🍫",
+      "blurb": "Ghana is a top cocoa grower; local makers turn its beans into bars and tastings.",
+      "at": [
+        5.58,
+        -0.17
+      ]
+    },
+    "JOL": {
+      "name": "Jollof",
+      "icon": "🍛",
+      "blurb": "Rice cooked in spiced tomato sauce, the dish at the heart of West Africa's friendly rivalry.",
+      "at": [
+        5.556,
+        -0.183
+      ]
+    },
+    "KEL": {
+      "name": "Kelewele",
+      "icon": "🍌",
+      "blurb": "Fried plantain cubes spiced with ginger and pepper, a favorite street snack.",
+      "at": [
+        5.558,
+        -0.18
+      ]
+    },
+    "BAN": {
+      "name": "Banku and tilapia",
+      "icon": "🐟",
+      "blurb": "Fermented corn and cassava dough eaten with grilled tilapia and hot pepper sauce.",
+      "at": [
+        5.56,
+        -0.178
+      ]
+    },
+    "CHB": {
+      "name": "Chop bar lunch",
+      "icon": "🍲",
+      "blurb": "Simple local eateries serving fufu, light soup and groundnut soup.",
+      "at": [
+        5.552,
+        -0.195
+      ]
+    },
+    "HIG": {
+      "name": "Highlife live band",
+      "icon": "🎺",
+      "blurb": "Highlife, Ghana's guitar-and-horn dance music, played live in the city's bars.",
+      "at": [
+        5.557,
+        -0.181
+      ]
+    },
+    "AZO": {
+      "name": "Azonto night",
+      "icon": "💃",
+      "blurb": "A night out dancing azonto and afrobeats in Osu and Labone.",
+      "at": [
+        5.56,
+        -0.176
+      ]
+    },
+    "PAP": {
+      "name": "Palm wine",
+      "icon": "🥥",
+      "blurb": "Sweet, fizzy palm wine tapped from oil palms and drunk fresh the same day.",
+      "at": [
+        5.562,
+        -0.185
+      ]
+    },
+    "LAB": {
+      "name": "Labadi Beach",
+      "icon": "🏖️",
+      "blurb": "Accra's busiest beach, with drummers, horse rides and bars on weekends.",
+      "at": [
+        5.56,
+        -0.148
+      ]
+    },
+    "KOK": {
+      "name": "Kokrobite",
+      "icon": "🏄",
+      "blurb": "A laid-back fishing village west of the city with surf, drumming and reggae bars.",
+      "at": [
+        5.496,
+        -0.364
+      ]
+    },
+    "BOJ": {
+      "name": "Bojo Beach",
+      "icon": "🏝️",
+      "blurb": "A quiet beach reached by a short canoe crossing of a lagoon.",
+      "at": [
+        5.505,
+        -0.32
+      ]
+    },
+    "ADA": {
+      "name": "Ada Foah estuary",
+      "icon": "🛥️",
+      "blurb": "Where the Volta River meets the sea, with sandbar beaches and boat trips through the estuary.",
+      "at": [
+        5.785,
+        0.63
+      ]
+    },
+    "ABU": {
+      "name": "Aburi Botanical Gardens",
+      "icon": "🌳",
+      "blurb": "Botanical gardens on the cool Akuapem ridge, founded in 1890.",
+      "at": [
+        5.853,
+        -0.176
+      ]
+    },
+    "AWB": {
+      "name": "Aburi wood carvers",
+      "icon": "🪵",
+      "blurb": "Roadside carvers on the Aburi road making masks, stools and figures.",
+      "at": [
+        5.84,
+        -0.18
+      ]
+    },
+    "SHA": {
+      "name": "Shai Hills",
+      "icon": "🐒",
+      "blurb": "A savanna reserve of baboons, antelope and caves on the plains north of the city.",
+      "at": [
+        5.93,
+        0.07
+      ]
+    },
+    "AKO": {
+      "name": "Akosombo Dam and Lake Volta",
+      "icon": "🌊",
+      "blurb": "The dam that created Lake Volta, the world's largest reservoir by area.",
+      "at": [
+        6.299,
+        0.059
+      ]
+    },
+    "WLI": {
+      "name": "Wli Falls",
+      "icon": "💧",
+      "blurb": "Ghana's highest waterfall, in forest near the Togo border, home to a colony of fruit bats.",
+      "at": [
+        7.122,
+        0.594
+      ]
+    },
+    "AFA": {
+      "name": "Mount Afadja",
+      "icon": "⛰️",
+      "blurb": "One of Ghana's highest peaks, a steep hike above the Volta region's forests.",
+      "at": [
+        7.088,
+        0.59
+      ]
+    },
+    "TAF": {
+      "name": "Tafi Atome monkeys",
+      "icon": "🐵",
+      "blurb": "A village sanctuary where sacred mona monkeys come to take bananas from visitors' hands.",
+      "at": [
+        6.914,
+        0.406
+      ]
+    },
+    "CCC": {
+      "name": "Cape Coast Castle",
+      "icon": "🏰",
+      "blurb": "A whitewashed fort where enslaved Africans were held before the Atlantic crossing; its Door of No Return is a pilgrimage site.",
+      "at": [
+        5.103,
+        -1.242
+      ]
+    },
+    "ELM": {
+      "name": "Elmina Castle",
+      "icon": "🏯",
+      "blurb": "Built by the Portuguese in 1482, the oldest European building south of the Sahara, later a slave fort.",
+      "at": [
+        5.082,
+        -1.348
+      ]
+    },
+    "KAK": {
+      "name": "Kakum canopy walk",
+      "icon": "🌉",
+      "blurb": "Seven rope bridges strung through the rainforest canopy up to 40 meters above the ground.",
+      "at": [
+        5.35,
+        -1.383
+      ]
+    },
+    "ANM": {
+      "name": "Anomabo",
+      "icon": "🌅",
+      "blurb": "A fishing town with a Fort William and a beach resort between Accra and Cape Coast.",
+      "at": [
+        5.172,
+        -1.117
+      ]
+    },
+    "BUS": {
+      "name": "Busua surf",
+      "icon": "🏄",
+      "blurb": "A gentle surf beach in the far west, with palm-fringed sand and beginners' breaks.",
+      "at": [
+        4.8,
+        -1.942
+      ]
+    },
+    "NZU": {
+      "name": "Nzulezu stilt village",
+      "icon": "🏘️",
+      "blurb": "A village built entirely on stilts over a lake, reached by dugout canoe.",
+      "at": [
+        5.03,
+        -2.32
+      ]
+    },
+    "HAN": {
+      "name": "Hans Cottage crocodiles",
+      "icon": "🐊",
+      "blurb": "A lakeside restaurant whose waters hold crocodiles you can approach.",
+      "at": [
+        5.179,
+        -1.281
+      ]
+    },
+    "KUM": {
+      "name": "Kumasi's Manhyia Palace",
+      "icon": "👑",
+      "blurb": "The palace of the Asantehene, king of the Ashanti, now partly a museum of the royal past.",
+      "at": [
+        6.709,
+        -1.607
+      ]
+    },
+    "KEJ": {
+      "name": "Kejetia Market",
+      "icon": "🛒",
+      "blurb": "Kumasi's central market, among the largest in West Africa.",
+      "at": [
+        6.697,
+        -1.622
+      ]
+    },
+    "MOL": {
+      "name": "Mole elephants",
+      "icon": "🐘",
+      "blurb": "Ghana's largest park, where elephants come to drink at a waterhole below the lodge.",
+      "at": [
+        9.26,
+        -1.85
+      ]
+    },
+    "ACC": {
+      "name": "Kotoka Airport",
+      "icon": "✈️",
+      "blurb": "Accra's international airport, in the heart of the city.",
+      "at": [
+        5.6052,
+        -0.1668
+      ]
+    },
+    "$TRO": {
+      "name": "Tro-tro",
+      "icon": "🚐",
+      "blurb": "Ghana's shared minibuses, with a conductor calling out the route from the window."
+    },
+    "$TAX": {
+      "name": "Shared taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxis run fixed routes and pick up passengers along the way."
+    },
+    "$STC": {
+      "name": "STC coach",
+      "icon": "🚌",
+      "blurb": "The state coach company runs long-distance buses between Ghana's cities."
+    },
+    "$FLT": {
+      "name": "Flight to Kumasi",
+      "icon": "🛫",
+      "blurb": "A short domestic flight to Kumasi or Tamale saves hours on the road."
+    }
+  }
+}

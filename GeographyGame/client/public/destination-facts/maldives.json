@@ -1,0 +1,598 @@
+{
+  "deck": "maldives",
+  "title": "Maldives",
+  "tiles": {
+    "MLE": {
+      "name": "Velana Airport",
+      "icon": "✈️",
+      "blurb": "The Maldives' main airport, on its own island beside Malé.",
+      "at": [
+        4.1918,
+        73.5291
+      ]
+    },
+    "FIS": {
+      "name": "Malé fish market",
+      "icon": "🐟",
+      "blurb": "Tuna laid out on tiled floors at Malé's fish market.",
+      "at": [
+        4.177,
+        73.506
+      ]
+    },
+    "OLD": {
+      "name": "Old Friday Mosque",
+      "icon": "🕌",
+      "blurb": "A 17th-century mosque built of carved coral stone.",
+      "at": [
+        4.1785,
+        73.51
+      ]
+    },
+    "ISM": {
+      "name": "Islamic Centre",
+      "icon": "🕌",
+      "blurb": "Malé's grand mosque with a golden dome.",
+      "at": [
+        4.1778,
+        73.5122
+      ]
+    },
+    "SUL": {
+      "name": "Sultan Park",
+      "icon": "🌳",
+      "blurb": "A park on the site of the old sultan's palace.",
+      "at": [
+        4.1765,
+        73.5112
+      ]
+    },
+    "TSU": {
+      "name": "Tsunami Monument",
+      "icon": "🕯️",
+      "blurb": "A memorial to the victims of the 2004 tsunami.",
+      "at": [
+        4.1755,
+        73.5175
+      ]
+    },
+    "ART": {
+      "name": "Artificial Beach",
+      "icon": "🏖️",
+      "blurb": "A small beach built on reclaimed land in Malé.",
+      "at": [
+        4.1745,
+        73.5165
+      ]
+    },
+    "HUL": {
+      "name": "Hulhumalé",
+      "icon": "🏙️",
+      "blurb": "A new town on reclaimed land with a long beach.",
+      "at": [
+        4.211,
+        73.541
+      ]
+    },
+    "MAF": {
+      "name": "Maafushi",
+      "icon": "🏝️",
+      "blurb": "A local island with guesthouses.",
+      "at": [
+        3.943,
+        73.49
+      ]
+    },
+    "GUL": {
+      "name": "Gulhi",
+      "icon": "🏖️",
+      "blurb": "A small local island with a beach.",
+      "at": [
+        3.99,
+        73.5
+      ]
+    },
+    "THU": {
+      "name": "Thulusdhoo surf",
+      "icon": "🏄",
+      "blurb": "A surf island with famous breaks.",
+      "at": [
+        4.374,
+        73.65
+      ]
+    },
+    "HIM": {
+      "name": "Himmafushi",
+      "icon": "🏄",
+      "blurb": "A local island with surf breaks.",
+      "at": [
+        4.306,
+        73.573
+      ]
+    },
+    "MAS": {
+      "name": "Mas huni breakfast",
+      "icon": "🥥",
+      "blurb": "Tuna, coconut and chili with flatbread.",
+      "at": [
+        4.1758,
+        73.509
+      ]
+    },
+    "SHO": {
+      "name": "Short eats at a teashop",
+      "icon": "🥟",
+      "blurb": "Fried snacks and sweet tea at a teashop.",
+      "at": [
+        4.176,
+        73.514
+      ]
+    },
+    "BAN": {
+      "name": "Banana Reef",
+      "icon": "🐠",
+      "blurb": "One of the first dive sites in the Maldives.",
+      "at": [
+        4.235,
+        73.53
+      ]
+    },
+    "MAN": {
+      "name": "Manta Point",
+      "icon": "🐟",
+      "blurb": "A cleaning station where manta rays gather.",
+      "at": [
+        4.28,
+        73.56
+      ]
+    },
+    "HPR": {
+      "name": "HP Reef",
+      "icon": "🪸",
+      "blurb": "Soft corals on a protected reef.",
+      "at": [
+        4.33,
+        73.6
+      ]
+    },
+    "COK": {
+      "name": "Cokes surf break",
+      "icon": "🌊",
+      "blurb": "A powerful surf break.",
+      "at": [
+        4.375,
+        73.655
+      ]
+    },
+    "SAN": {
+      "name": "Sandbank picnic",
+      "icon": "🏝️",
+      "blurb": "A picnic on a strip of sand in the ocean.",
+      "at": [
+        4.2,
+        73.5
+      ]
+    },
+    "RES": {
+      "name": "Resort island",
+      "icon": "🏨",
+      "blurb": "A private island resort.",
+      "at": [
+        4.3,
+        73.55
+      ]
+    },
+    "OWV": {
+      "name": "Overwater villa",
+      "icon": "🏠",
+      "blurb": "A villa on stilts over the lagoon.",
+      "at": [
+        4.32,
+        73.58
+      ]
+    },
+    "UND": {
+      "name": "Underwater restaurant",
+      "icon": "🐠",
+      "blurb": "Dinner in a glass room beneath the sea.",
+      "at": [
+        3.618,
+        72.721
+      ]
+    },
+    "SPA": {
+      "name": "Overwater spa",
+      "icon": "💆",
+      "blurb": "A massage above a glass floor over the lagoon.",
+      "at": [
+        4.29,
+        73.48
+      ]
+    },
+    "ARI": {
+      "name": "Ari Atoll",
+      "icon": "🏝️",
+      "blurb": "An atoll of dive sites and resorts.",
+      "at": [
+        3.85,
+        72.85
+      ]
+    },
+    "WSH": {
+      "name": "Whale shark search, South Ari",
+      "icon": "🦈",
+      "blurb": "Swimming with whale sharks along the reef.",
+      "at": [
+        3.49,
+        72.85
+      ]
+    },
+    "MAY": {
+      "name": "Maaya Thila night dive",
+      "icon": "🌙",
+      "blurb": "A night dive among sharks and turtles.",
+      "at": [
+        4.08,
+        72.86
+      ]
+    },
+    "FIH": {
+      "name": "Fish Head",
+      "icon": "🦈",
+      "blurb": "A dive site of grey reef sharks.",
+      "at": [
+        3.95,
+        72.91
+      ]
+    },
+    "RAN": {
+      "name": "Rangali",
+      "icon": "🏨",
+      "blurb": "A resort of two islands joined by a bridge.",
+      "at": [
+        3.62,
+        72.723
+      ]
+    },
+    "DHI": {
+      "name": "Dhigurah",
+      "icon": "🏖️",
+      "blurb": "A local island near whale shark waters.",
+      "at": [
+        3.53,
+        72.92
+      ]
+    },
+    "DHA": {
+      "name": "Dhangethi",
+      "icon": "🏝️",
+      "blurb": "A local island with guesthouses.",
+      "at": [
+        3.6,
+        72.96
+      ]
+    },
+    "UKU": {
+      "name": "Ukulhas",
+      "icon": "🏖️",
+      "blurb": "A local island with a long beach.",
+      "at": [
+        4.21,
+        72.86
+      ]
+    },
+    "RAS": {
+      "name": "Rasdhoo",
+      "icon": "🏝️",
+      "blurb": "A local island on a small atoll.",
+      "at": [
+        4.26,
+        72.99
+      ]
+    },
+    "HAM": {
+      "name": "Hammerhead dawn dive",
+      "icon": "🦈",
+      "blurb": "Hammerhead sharks at dawn in deep water.",
+      "at": [
+        4.27,
+        73.02
+      ]
+    },
+    "BAA": {
+      "name": "Baa Atoll",
+      "icon": "🌿",
+      "blurb": "A UNESCO biosphere reserve.",
+      "at": [
+        5.15,
+        73
+      ]
+    },
+    "HAN": {
+      "name": "Hanifaru Bay mantas",
+      "icon": "🐟",
+      "blurb": "A bay where hundreds of mantas feed.",
+      "at": [
+        5.172,
+        73.146
+      ]
+    },
+    "DHR": {
+      "name": "Dharavandhoo",
+      "icon": "🏝️",
+      "blurb": "A local island near Hanifaru Bay.",
+      "at": [
+        5.16,
+        73.13
+      ]
+    },
+    "RAA": {
+      "name": "Raa Atoll",
+      "icon": "🏝️",
+      "blurb": "An atoll of resorts.",
+      "at": [
+        5.6,
+        72.95
+      ]
+    },
+    "NOO": {
+      "name": "Noonu",
+      "icon": "🏝️",
+      "blurb": "A remote northern atoll.",
+      "at": [
+        5.85,
+        73.3
+      ]
+    },
+    "LHA": {
+      "name": "Lhaviyani",
+      "icon": "🏝️",
+      "blurb": "An atoll of resorts and dive sites.",
+      "at": [
+        5.4,
+        73.45
+      ]
+    },
+    "NAV": {
+      "name": "Navaido shipwreck",
+      "icon": "🚢",
+      "blurb": "A sunken ship covered in coral.",
+      "at": [
+        5.53,
+        73.46
+      ]
+    },
+    "HAA": {
+      "name": "Haa Alif",
+      "icon": "🏝️",
+      "blurb": "The northernmost atoll.",
+      "at": [
+        7,
+        72.95
+      ]
+    },
+    "UTH": {
+      "name": "Utheemu Ganduvaru",
+      "icon": "🏛️",
+      "blurb": "The wooden palace of a national hero.",
+      "at": [
+        6.8333,
+        73.1167
+      ]
+    },
+    "VAA": {
+      "name": "Vaavu",
+      "icon": "🏝️",
+      "blurb": "A small atoll with few islands.",
+      "at": [
+        3.45,
+        73.45
+      ]
+    },
+    "FOT": {
+      "name": "Fotteyo Kandu",
+      "icon": "🦈",
+      "blurb": "A channel of overhangs and sharks.",
+      "at": [
+        3.47,
+        73.72
+      ]
+    },
+    "ALI": {
+      "name": "Alimatha night sharks",
+      "icon": "🦈",
+      "blurb": "Nurse sharks crowding the reef at night.",
+      "at": [
+        3.63,
+        73.42
+      ]
+    },
+    "FEL": {
+      "name": "Felidhoo",
+      "icon": "🏝️",
+      "blurb": "A local island on Vaavu Atoll.",
+      "at": [
+        3.47,
+        73.51
+      ]
+    },
+    "MEE": {
+      "name": "Meemu",
+      "icon": "🏝️",
+      "blurb": "A quiet atoll.",
+      "at": [
+        2.95,
+        73.55
+      ]
+    },
+    "LAA": {
+      "name": "Laamu",
+      "icon": "🏝️",
+      "blurb": "A southern atoll of surf.",
+      "at": [
+        1.9,
+        73.4
+      ]
+    },
+    "YIN": {
+      "name": "Yin Yang surf",
+      "icon": "🏄",
+      "blurb": "A surf break on Laamu Atoll.",
+      "at": [
+        1.88,
+        73.53
+      ]
+    },
+    "THA": {
+      "name": "Thaa Atoll",
+      "icon": "🏝️",
+      "blurb": "A large southern atoll.",
+      "at": [
+        2.3,
+        73.1
+      ]
+    },
+    "HUV": {
+      "name": "Huvadhoo Atoll",
+      "icon": "🏝️",
+      "blurb": "One of the world's largest atolls.",
+      "at": [
+        0.5,
+        73.3
+      ]
+    },
+    "FUV": {
+      "name": "Fuvahmulah tiger sharks",
+      "icon": "🦈",
+      "blurb": "An island of tiger sharks.",
+      "at": [
+        -0.2983,
+        73.425
+      ]
+    },
+    "ADD": {
+      "name": "Addu Atoll",
+      "icon": "🏝️",
+      "blurb": "The southernmost atoll, once a British base.",
+      "at": [
+        -0.63,
+        73.15
+      ]
+    },
+    "BRI": {
+      "name": "British Loyalty wreck",
+      "icon": "🚢",
+      "blurb": "A wartime tanker wreck.",
+      "at": [
+        -0.655,
+        73.13
+      ]
+    },
+    "EYE": {
+      "name": "Eydhigali Kilhi wetlands",
+      "icon": "🦆",
+      "blurb": "Wetlands of birds and mangroves.",
+      "at": [
+        -0.6,
+        73.09
+      ]
+    },
+    "BIO": {
+      "name": "Bioluminescent beach",
+      "icon": "✨",
+      "blurb": "A beach glowing blue at night.",
+      "at": [
+        4.4,
+        73.5
+      ]
+    },
+    "DOL": {
+      "name": "Dolphin cruise",
+      "icon": "🐬",
+      "blurb": "Spinner dolphins at sunset.",
+      "at": [
+        4.25,
+        73.45
+      ]
+    },
+    "TUR": {
+      "name": "Turtle snorkel",
+      "icon": "🐢",
+      "blurb": "Snorkeling with sea turtles.",
+      "at": [
+        4.15,
+        73.45
+      ]
+    },
+    "NIG": {
+      "name": "Night fishing",
+      "icon": "🎣",
+      "blurb": "Hand-line fishing for snapper at night.",
+      "at": [
+        4.3,
+        73.5
+      ]
+    },
+    "BOD": {
+      "name": "Boduberu drums",
+      "icon": "🥁",
+      "blurb": "Drumming and dance from the islands.",
+      "at": [
+        4.177,
+        73.513
+      ]
+    },
+    "LIV": {
+      "name": "Liveaboard",
+      "icon": "🛥️",
+      "blurb": "A dive boat cruising between atolls.",
+      "at": [
+        4.1,
+        73.45
+      ]
+    },
+    "KIT": {
+      "name": "Kitesurf lagoon",
+      "icon": "🪁",
+      "blurb": "Kitesurfing in a lagoon.",
+      "at": [
+        3.9,
+        73.35
+      ]
+    },
+    "CAS": {
+      "name": "Castaway dinner",
+      "icon": "🍽️",
+      "blurb": "A private dinner on a deserted island.",
+      "at": [
+        4.35,
+        73.4
+      ]
+    },
+    "$SEA": {
+      "name": "Seaplane",
+      "icon": "🛩️",
+      "blurb": "Seaplanes from Malé to the resort islands."
+    },
+    "$SPE": {
+      "name": "Speedboat",
+      "icon": "🚤",
+      "blurb": "Speedboats to nearby islands."
+    },
+    "$FER": {
+      "name": "Public ferry",
+      "icon": "⛴️",
+      "blurb": "Public ferries between local islands."
+    },
+    "$DHO": {
+      "name": "Dhoni",
+      "icon": "⛵",
+      "blurb": "Traditional wooden boats."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights to distant atolls."
+    }
+  }
+}

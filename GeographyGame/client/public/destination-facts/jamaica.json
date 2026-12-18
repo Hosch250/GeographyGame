@@ -1,0 +1,530 @@
+{
+  "deck": "jamaica",
+  "title": "Jamaica",
+  "tiles": {
+    "KIN": {
+      "name": "Norman Manley Airport",
+      "icon": "✈️",
+      "blurb": "Kingston's airport, on the Palisadoes spit.",
+      "at": [
+        17.9357,
+        -76.7875
+      ]
+    },
+    "BOB": {
+      "name": "Bob Marley Museum",
+      "icon": "🎸",
+      "blurb": "Bob Marley's home and studio, now a museum.",
+      "at": [
+        18.017,
+        -76.782
+      ]
+    },
+    "TUF": {
+      "name": "Tuff Gong studios",
+      "icon": "🎙️",
+      "blurb": "The recording studio and label Marley founded.",
+      "at": [
+        17.99,
+        -76.8
+      ]
+    },
+    "DEV": {
+      "name": "Devon House ice cream",
+      "icon": "🍦",
+      "blurb": "A Georgian mansion with Kingston's favorite ice cream.",
+      "at": [
+        18.013,
+        -76.793
+      ]
+    },
+    "NGJ": {
+      "name": "National Gallery of Jamaica",
+      "icon": "🖼️",
+      "blurb": "The Caribbean's oldest national art collection.",
+      "at": [
+        17.967,
+        -76.79
+      ]
+    },
+    "EMA": {
+      "name": "Emancipation Park",
+      "icon": "🌳",
+      "blurb": "A park in New Kingston with a statue of emancipation.",
+      "at": [
+        18.005,
+        -76.784
+      ]
+    },
+    "TRE": {
+      "name": "Trench Town Culture Yard",
+      "icon": "🎶",
+      "blurb": "The yard where Marley lived and learned music.",
+      "at": [
+        17.983,
+        -76.804
+      ]
+    },
+    "DUB": {
+      "name": "Dub Club sound system",
+      "icon": "🔊",
+      "blurb": "A Sunday reggae sound system on a hillside above the city.",
+      "at": [
+        18.04,
+        -76.74
+      ]
+    },
+    "SUN": {
+      "name": "Sunday street dance",
+      "icon": "💃",
+      "blurb": "A street party with dancehall sound systems.",
+      "at": [
+        17.995,
+        -76.81
+      ]
+    },
+    "PRO": {
+      "name": "Port Royal",
+      "icon": "🏴‍☠️",
+      "blurb": "The pirates' city, sunk by an earthquake in 1692.",
+      "at": [
+        17.937,
+        -76.841
+      ]
+    },
+    "LIM": {
+      "name": "Lime Cay",
+      "icon": "🏝️",
+      "blurb": "A tiny sandy cay off Port Royal.",
+      "at": [
+        17.92,
+        -76.82
+      ]
+    },
+    "HEL": {
+      "name": "Hellshire Beach fried fish",
+      "icon": "🐟",
+      "blurb": "Fried fish and festival dumplings on the beach.",
+      "at": [
+        17.88,
+        -76.92
+      ]
+    },
+    "BLU": {
+      "name": "Blue Mountain Peak sunrise",
+      "icon": "🌄",
+      "blurb": "Jamaica's highest peak, climbed at night for sunrise.",
+      "at": [
+        18.047,
+        -76.579
+      ]
+    },
+    "COF": {
+      "name": "Blue Mountain coffee",
+      "icon": "☕",
+      "blurb": "Some of the world's most sought-after coffee.",
+      "at": [
+        18.08,
+        -76.65
+      ]
+    },
+    "HOL": {
+      "name": "Holywell park",
+      "icon": "🌲",
+      "blurb": "A cool mountain park of trails and views.",
+      "at": [
+        18.095,
+        -76.73
+      ]
+    },
+    "MBJ": {
+      "name": "Sangster Airport",
+      "icon": "✈️",
+      "blurb": "Montego Bay's airport, Jamaica's busiest.",
+      "at": [
+        18.5037,
+        -77.9134
+      ]
+    },
+    "HIP": {
+      "name": "Hip Strip",
+      "icon": "🍹",
+      "blurb": "Montego Bay's strip of bars and shops.",
+      "at": [
+        18.485,
+        -77.931
+      ]
+    },
+    "DOC": {
+      "name": "Doctor's Cave Beach",
+      "icon": "🏖️",
+      "blurb": "A beach of clear, calm water.",
+      "at": [
+        18.487,
+        -77.929
+      ]
+    },
+    "ROS": {
+      "name": "Rose Hall Great House",
+      "icon": "👻",
+      "blurb": "A plantation mansion said to be haunted by the White Witch.",
+      "at": [
+        18.516,
+        -77.818
+      ]
+    },
+    "GRE": {
+      "name": "Greenwood Great House",
+      "icon": "🏛️",
+      "blurb": "A great house of the Barrett family.",
+      "at": [
+        18.493,
+        -77.755
+      ]
+    },
+    "LUM": {
+      "name": "Luminous Lagoon",
+      "icon": "✨",
+      "blurb": "A lagoon that glows blue at night.",
+      "at": [
+        18.493,
+        -77.645
+      ]
+    },
+    "MAR": {
+      "name": "Martha Brae rafting",
+      "icon": "🛶",
+      "blurb": "Bamboo rafting down a quiet river.",
+      "at": [
+        18.44,
+        -77.64
+      ]
+    },
+    "FAL": {
+      "name": "Falmouth",
+      "icon": "🏘️",
+      "blurb": "A Georgian town and cruise port.",
+      "at": [
+        18.492,
+        -77.656
+      ]
+    },
+    "REF": {
+      "name": "Reggae Sumfest",
+      "icon": "🎤",
+      "blurb": "Jamaica's biggest reggae festival.",
+      "at": [
+        18.48,
+        -77.92
+      ]
+    },
+    "SCO": {
+      "name": "Scotchie's jerk",
+      "icon": "🍗",
+      "blurb": "Jerk chicken smoked over pimento wood.",
+      "at": [
+        18.5,
+        -77.85
+      ]
+    },
+    "DUN": {
+      "name": "Dunn's River Falls",
+      "icon": "💦",
+      "blurb": "Climb a terraced waterfall from the sea.",
+      "at": [
+        18.417,
+        -77.136
+      ]
+    },
+    "MYS": {
+      "name": "Mystic Mountain bobsled",
+      "icon": "🛷",
+      "blurb": "A bobsled ride through the rainforest.",
+      "at": [
+        18.4,
+        -77.12
+      ]
+    },
+    "BLH": {
+      "name": "Blue Hole",
+      "icon": "💙",
+      "blurb": "Blue pools and waterfalls in the hills.",
+      "at": [
+        18.38,
+        -77.13
+      ]
+    },
+    "FER": {
+      "name": "Fern Gully",
+      "icon": "🌿",
+      "blurb": "A road through a ravine of tree ferns.",
+      "at": [
+        18.385,
+        -77.105
+      ]
+    },
+    "NIN": {
+      "name": "Nine Mile, Bob Marley's birthplace",
+      "icon": "🎸",
+      "blurb": "The village where Marley was born and buried.",
+      "at": [
+        18.27,
+        -77.23
+      ]
+    },
+    "FIR": {
+      "name": "Firefly, Noël Coward's house",
+      "icon": "🏡",
+      "blurb": "Noël Coward's house above the sea.",
+      "at": [
+        18.392,
+        -76.859
+      ]
+    },
+    "GOL": {
+      "name": "GoldenEye",
+      "icon": "🕶️",
+      "blurb": "Ian Fleming's estate, where he wrote James Bond.",
+      "at": [
+        18.405,
+        -76.896
+      ]
+    },
+    "GRN": {
+      "name": "Green Grotto Caves",
+      "icon": "🦇",
+      "blurb": "Limestone caves with an underground lake.",
+      "at": [
+        18.47,
+        -77.48
+      ]
+    },
+    "DOL": {
+      "name": "Dolphin Cove",
+      "icon": "🐬",
+      "blurb": "Swim with dolphins.",
+      "at": [
+        18.413,
+        -77.14
+      ]
+    },
+    "POR": {
+      "name": "Port Antonio",
+      "icon": "⛵",
+      "blurb": "A lush, quiet harbour town.",
+      "at": [
+        18.177,
+        -76.45
+      ]
+    },
+    "BLA": {
+      "name": "Blue Lagoon",
+      "icon": "💙",
+      "blurb": "A deep blue lagoon.",
+      "at": [
+        18.17,
+        -76.39
+      ]
+    },
+    "FRE": {
+      "name": "Frenchman's Cove",
+      "icon": "🏖️",
+      "blurb": "A beach where a river meets the sea.",
+      "at": [
+        18.164,
+        -76.397
+      ]
+    },
+    "REA": {
+      "name": "Reach Falls",
+      "icon": "💦",
+      "blurb": "Waterfalls in the rainforest.",
+      "at": [
+        18.056,
+        -76.308
+      ]
+    },
+    "RIO": {
+      "name": "Rio Grande bamboo rafting",
+      "icon": "🛶",
+      "blurb": "Bamboo rafts poled down the river.",
+      "at": [
+        18.15,
+        -76.49
+      ]
+    },
+    "BOS": {
+      "name": "Boston Bay jerk",
+      "icon": "🌶️",
+      "blurb": "The birthplace of jerk.",
+      "at": [
+        18.16,
+        -76.36
+      ]
+    },
+    "WIN": {
+      "name": "Winnifred Beach",
+      "icon": "🏖️",
+      "blurb": "A local beach.",
+      "at": [
+        18.172,
+        -76.41
+      ]
+    },
+    "TRA": {
+      "name": "Treasure Beach",
+      "icon": "🌅",
+      "blurb": "Quiet fishing villages on the south coast.",
+      "at": [
+        17.88,
+        -77.76
+      ]
+    },
+    "PEL": {
+      "name": "Pelican Bar",
+      "icon": "🍺",
+      "blurb": "A stilt bar on a sandbar out at sea.",
+      "at": [
+        17.85,
+        -77.77
+      ]
+    },
+    "YSF": {
+      "name": "YS Falls",
+      "icon": "💦",
+      "blurb": "Waterfalls with a rope swing.",
+      "at": [
+        18.16,
+        -77.84
+      ]
+    },
+    "BLC": {
+      "name": "Black River safari",
+      "icon": "🐊",
+      "blurb": "A boat safari with crocodiles.",
+      "at": [
+        18.027,
+        -77.853
+      ]
+    },
+    "APP": {
+      "name": "Appleton Estate rum",
+      "icon": "🥃",
+      "blurb": "Jamaica's oldest rum estate.",
+      "at": [
+        18.175,
+        -77.728
+      ]
+    },
+    "LOV": {
+      "name": "Lovers' Leap",
+      "icon": "🌊",
+      "blurb": "A cliff where legend says two lovers leapt.",
+      "at": [
+        17.86,
+        -77.64
+      ]
+    },
+    "COC": {
+      "name": "Cockpit Country",
+      "icon": "⛰️",
+      "blurb": "Wild limestone hills.",
+      "at": [
+        18.29,
+        -77.65
+      ]
+    },
+    "ACC": {
+      "name": "Accompong Maroons",
+      "icon": "🥁",
+      "blurb": "A Maroon village that won its freedom in 1739.",
+      "at": [
+        18.24,
+        -77.75
+      ]
+    },
+    "NEG": {
+      "name": "Seven Mile Beach",
+      "icon": "🏖️",
+      "blurb": "Seven miles of white sand.",
+      "at": [
+        18.32,
+        -78.34
+      ]
+    },
+    "RIC": {
+      "name": "Rick's Café cliff jumping",
+      "icon": "🌅",
+      "blurb": "Cliff jumping and sunset at a cliffside bar.",
+      "at": [
+        18.27,
+        -78.37
+      ]
+    },
+    "LIG": {
+      "name": "Negril Lighthouse",
+      "icon": "🗼",
+      "blurb": "A lighthouse on Jamaica's western tip.",
+      "at": [
+        18.25,
+        -78.365
+      ]
+    },
+    "MAY": {
+      "name": "Mayfield Falls",
+      "icon": "💦",
+      "blurb": "A river of small falls and pools.",
+      "at": [
+        18.37,
+        -78.13
+      ]
+    },
+    "ACK": {
+      "name": "Ackee and saltfish",
+      "icon": "🍳",
+      "blurb": "Jamaica's national dish.",
+      "at": [
+        18.01,
+        -76.79
+      ]
+    },
+    "PAT": {
+      "name": "Patty",
+      "icon": "🥟",
+      "blurb": "Spiced beef in flaky golden pastry.",
+      "at": [
+        18.005,
+        -76.795
+      ]
+    },
+    "RUM": {
+      "name": "Rum punch",
+      "icon": "🍹",
+      "blurb": "One of sour, two of sweet, three of strong, four of weak.",
+      "at": [
+        18.48,
+        -77.925
+      ]
+    },
+    "$ROU": {
+      "name": "Route taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxis on fixed routes."
+    },
+    "$KNU": {
+      "name": "Knutsford Express bus",
+      "icon": "🚌",
+      "blurb": "Express buses between the main towns."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "A car, driving on the left."
+    },
+    "$FLT": {
+      "name": "Domestic hop",
+      "icon": "🛩️",
+      "blurb": "Small planes between Kingston and the north coast."
+    }
+  }
+}

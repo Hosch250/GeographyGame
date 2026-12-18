@@ -1,0 +1,580 @@
+{
+  "deck": "italy",
+  "title": "Italy",
+  "tiles": {
+    "FCO": {
+      "name": "Rome Fiumicino Airport",
+      "icon": "✈️",
+      "blurb": "Rome's main airport, named for Leonardo da Vinci.",
+      "at": [
+        41.8003,
+        12.2389
+      ]
+    },
+    "COL": {
+      "name": "Colosseum and the Forum",
+      "icon": "🏟️",
+      "blurb": "The great Roman amphitheater beside the ruins of the Forum.",
+      "at": [
+        41.8902,
+        12.4922
+      ]
+    },
+    "VAT": {
+      "name": "Vatican Museums and the Sistine Chapel",
+      "icon": "🎨",
+      "blurb": "The popes' collections, ending under Michelangelo's Sistine ceiling.",
+      "at": [
+        41.9065,
+        12.4536
+      ]
+    },
+    "STP": {
+      "name": "St Peter's Basilica",
+      "icon": "⛪",
+      "blurb": "The largest church in Christendom, with Michelangelo's dome.",
+      "at": [
+        41.9022,
+        12.4539
+      ]
+    },
+    "PAN": {
+      "name": "Pantheon and Piazza Navona",
+      "icon": "🏛️",
+      "blurb": "A Roman temple with an open oculus, beside a Baroque square of fountains.",
+      "at": [
+        41.8986,
+        12.4769
+      ]
+    },
+    "TRE": {
+      "name": "Trevi Fountain",
+      "icon": "⛲",
+      "blurb": "Rome's grandest fountain; a coin tossed over the shoulder means a return.",
+      "at": [
+        41.9009,
+        12.4833
+      ]
+    },
+    "TRA": {
+      "name": "Trastevere dinner",
+      "icon": "🍝",
+      "blurb": "Cacio e pepe in the ivy-hung lanes across the Tiber.",
+      "at": [
+        41.889,
+        12.47
+      ]
+    },
+    "TIV": {
+      "name": "Tivoli",
+      "icon": "⛲",
+      "blurb": "Villa d'Este's terraced fountains and Hadrian's Villa.",
+      "at": [
+        41.963,
+        12.796
+      ]
+    },
+    "FLR": {
+      "name": "Florence Airport",
+      "icon": "✈️",
+      "blurb": "Florence's small airport.",
+      "at": [
+        43.81,
+        11.2051
+      ]
+    },
+    "DUO": {
+      "name": "Florence's Duomo",
+      "icon": "⛪",
+      "blurb": "Brunelleschi's red brick dome, climbed by 463 steps.",
+      "at": [
+        43.7731,
+        11.256
+      ]
+    },
+    "UFF": {
+      "name": "Uffizi Gallery",
+      "icon": "🖼️",
+      "blurb": "Botticelli's Birth of Venus and the masters of the Renaissance.",
+      "at": [
+        43.7678,
+        11.2553
+      ]
+    },
+    "DAV": {
+      "name": "Michelangelo's David",
+      "icon": "🗿",
+      "blurb": "Michelangelo's marble giant in the Accademia.",
+      "at": [
+        43.7768,
+        11.2586
+      ]
+    },
+    "PVE": {
+      "name": "Ponte Vecchio",
+      "icon": "🌉",
+      "blurb": "A medieval bridge lined with goldsmiths' shops.",
+      "at": [
+        43.768,
+        11.2531
+      ]
+    },
+    "PIS": {
+      "name": "Pisa",
+      "icon": "🗼",
+      "blurb": "The leaning bell tower on the Field of Miracles.",
+      "at": [
+        43.723,
+        10.3966
+      ]
+    },
+    "SIE": {
+      "name": "Siena",
+      "icon": "🏇",
+      "blurb": "A Gothic city around a shell-shaped square that hosts the Palio horse race.",
+      "at": [
+        43.3188,
+        11.3308
+      ]
+    },
+    "SGI": {
+      "name": "San Gimignano",
+      "icon": "🏰",
+      "blurb": "A hill town of medieval towers.",
+      "at": [
+        43.4677,
+        11.0436
+      ]
+    },
+    "CHI": {
+      "name": "Chianti",
+      "icon": "🍷",
+      "blurb": "Rolling hills of vineyards and castles between Florence and Siena.",
+      "at": [
+        43.55,
+        11.3
+      ]
+    },
+    "VDO": {
+      "name": "Val d'Orcia",
+      "icon": "🌾",
+      "blurb": "Cypress-lined roads and hilltop villages.",
+      "at": [
+        43.07,
+        11.62
+      ]
+    },
+    "LUC": {
+      "name": "Lucca",
+      "icon": "🚲",
+      "blurb": "A town inside Renaissance walls you can cycle on top of.",
+      "at": [
+        43.8429,
+        10.5027
+      ]
+    },
+    "VCE": {
+      "name": "Venice Marco Polo Airport",
+      "icon": "✈️",
+      "blurb": "Venice's airport, with water taxis to the city.",
+      "at": [
+        45.5053,
+        12.3519
+      ]
+    },
+    "SMB": {
+      "name": "St Mark's Square",
+      "icon": "⛪",
+      "blurb": "The square of the golden basilica and the campanile.",
+      "at": [
+        45.4341,
+        12.3388
+      ]
+    },
+    "GON": {
+      "name": "Gondola ride",
+      "icon": "🛶",
+      "blurb": "A gondola through the quiet back canals.",
+      "at": [
+        45.4371,
+        12.3326
+      ]
+    },
+    "MUR": {
+      "name": "Murano and Burano",
+      "icon": "🏺",
+      "blurb": "Glassblowers of Murano and Burano's colorful houses.",
+      "at": [
+        45.458,
+        12.353
+      ]
+    },
+    "VRN": {
+      "name": "Verona",
+      "icon": "🎭",
+      "blurb": "Juliet's balcony and opera in a Roman arena.",
+      "at": [
+        45.4384,
+        10.9916
+      ]
+    },
+    "PAD": {
+      "name": "Padua",
+      "icon": "🎨",
+      "blurb": "Giotto's frescoes in the Scrovegni Chapel.",
+      "at": [
+        45.4064,
+        11.8768
+      ]
+    },
+    "DOL": {
+      "name": "The Dolomites",
+      "icon": "🏔️",
+      "blurb": "Jagged pale peaks turning pink at sunset.",
+      "at": [
+        46.41,
+        11.84
+      ]
+    },
+    "TRI": {
+      "name": "Trieste",
+      "icon": "☕",
+      "blurb": "A Habsburg port of grand cafés.",
+      "at": [
+        45.6495,
+        13.7768
+      ]
+    },
+    "MXP": {
+      "name": "Milan Malpensa Airport",
+      "icon": "✈️",
+      "blurb": "Milan's main airport.",
+      "at": [
+        45.6306,
+        8.7281
+      ]
+    },
+    "MDU": {
+      "name": "Milan's Duomo",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral with a rooftop of spires.",
+      "at": [
+        45.4642,
+        9.1916
+      ]
+    },
+    "LSC": {
+      "name": "The Last Supper",
+      "icon": "🍞",
+      "blurb": "Leonardo's fresco in a convent refectory.",
+      "at": [
+        45.4659,
+        9.1709
+      ]
+    },
+    "SCA": {
+      "name": "La Scala opera",
+      "icon": "🎭",
+      "blurb": "The world's most famous opera house.",
+      "at": [
+        45.4674,
+        9.1895
+      ]
+    },
+    "COM": {
+      "name": "Lake Como",
+      "icon": "⛵",
+      "blurb": "A lake of villas framed by mountains.",
+      "at": [
+        45.98,
+        9.26
+      ]
+    },
+    "GAR": {
+      "name": "Lake Garda",
+      "icon": "🏖️",
+      "blurb": "Italy's largest lake, with lemon groves.",
+      "at": [
+        45.6,
+        10.64
+      ]
+    },
+    "MAG": {
+      "name": "Lake Maggiore's Borromean Islands",
+      "icon": "🌺",
+      "blurb": "Palace gardens on islands in the lake.",
+      "at": [
+        45.896,
+        8.53
+      ]
+    },
+    "BER": {
+      "name": "Bergamo",
+      "icon": "🏰",
+      "blurb": "A walled upper town reached by funicular.",
+      "at": [
+        45.7037,
+        9.663
+      ]
+    },
+    "CIN": {
+      "name": "Cinque Terre",
+      "icon": "🏘️",
+      "blurb": "Five cliffside villages linked by trails.",
+      "at": [
+        44.127,
+        9.709
+      ]
+    },
+    "POR": {
+      "name": "Portofino",
+      "icon": "⛵",
+      "blurb": "A pastel fishing village and yachting harbour.",
+      "at": [
+        44.3036,
+        9.2097
+      ]
+    },
+    "GEN": {
+      "name": "Genoa",
+      "icon": "⚓",
+      "blurb": "A port city of palaces and pesto.",
+      "at": [
+        44.4056,
+        8.9463
+      ]
+    },
+    "TUR": {
+      "name": "Turin",
+      "icon": "🏛️",
+      "blurb": "The first capital of Italy, with the Egyptian Museum.",
+      "at": [
+        45.0703,
+        7.6869
+      ]
+    },
+    "LAN": {
+      "name": "Langhe truffles and Barolo",
+      "icon": "🍄",
+      "blurb": "White truffles and Barolo wine in the Piedmont hills.",
+      "at": [
+        44.608,
+        7.95
+      ]
+    },
+    "BOL": {
+      "name": "Bologna food tour",
+      "icon": "🍝",
+      "blurb": "Tortellini, mortadella and ragù in the food capital.",
+      "at": [
+        44.4949,
+        11.3426
+      ]
+    },
+    "MOD": {
+      "name": "Modena balsamic and Parmigiano",
+      "icon": "🧀",
+      "blurb": "Balsamic vinegar and Parmigiano cellars.",
+      "at": [
+        44.6471,
+        10.9252
+      ]
+    },
+    "RAV": {
+      "name": "Ravenna mosaics",
+      "icon": "✨",
+      "blurb": "Glittering Byzantine mosaics.",
+      "at": [
+        44.4184,
+        12.2035
+      ]
+    },
+    "ASS": {
+      "name": "Assisi",
+      "icon": "⛪",
+      "blurb": "St Francis's hill town.",
+      "at": [
+        43.0707,
+        12.6196
+      ]
+    },
+    "ORV": {
+      "name": "Orvieto",
+      "icon": "⛪",
+      "blurb": "A cliff-top town with a striped cathedral.",
+      "at": [
+        42.7186,
+        12.11
+      ]
+    },
+    "CIV": {
+      "name": "Civita di Bagnoregio",
+      "icon": "🏘️",
+      "blurb": "A crumbling village on a hill, reached by a footbridge.",
+      "at": [
+        42.628,
+        12.114
+      ]
+    },
+    "NAP": {
+      "name": "Naples pizza",
+      "icon": "🍕",
+      "blurb": "The birthplace of pizza.",
+      "at": [
+        40.8518,
+        14.2681
+      ]
+    },
+    "POM": {
+      "name": "Pompeii",
+      "icon": "🏛️",
+      "blurb": "A Roman city buried by Vesuvius in AD 79.",
+      "at": [
+        40.749,
+        14.4848
+      ]
+    },
+    "VES": {
+      "name": "Mount Vesuvius",
+      "icon": "🌋",
+      "blurb": "Hike to the crater of the volcano.",
+      "at": [
+        40.821,
+        14.426
+      ]
+    },
+    "AMA": {
+      "name": "Amalfi Coast",
+      "icon": "🍋",
+      "blurb": "A cliffside road of lemon groves and villages.",
+      "at": [
+        40.634,
+        14.6027
+      ]
+    },
+    "POS": {
+      "name": "Positano",
+      "icon": "🏘️",
+      "blurb": "Pastel houses tumbling down to the sea.",
+      "at": [
+        40.6281,
+        14.485
+      ]
+    },
+    "CAP": {
+      "name": "Capri and the Blue Grotto",
+      "icon": "💙",
+      "blurb": "An island with a glowing blue sea cave.",
+      "at": [
+        40.5532,
+        14.2222
+      ]
+    },
+    "MAT": {
+      "name": "Matera",
+      "icon": "🪨",
+      "blurb": "Ancient cave dwellings carved into a ravine.",
+      "at": [
+        40.6664,
+        16.6043
+      ]
+    },
+    "ALB": {
+      "name": "Alberobello trulli",
+      "icon": "🏠",
+      "blurb": "Whitewashed trulli with conical stone roofs.",
+      "at": [
+        40.784,
+        17.237
+      ]
+    },
+    "LEC": {
+      "name": "Lecce",
+      "icon": "⛪",
+      "blurb": "The 'Florence of the South', in Baroque honey stone.",
+      "at": [
+        40.3515,
+        18.175
+      ]
+    },
+    "PMO": {
+      "name": "Palermo",
+      "icon": "🥘",
+      "blurb": "Street markets, Arab-Norman churches and cannoli.",
+      "at": [
+        38.1157,
+        13.3615
+      ]
+    },
+    "TAO": {
+      "name": "Taormina",
+      "icon": "🏛️",
+      "blurb": "A Greek theater overlooking the sea and Etna.",
+      "at": [
+        37.8516,
+        15.2853
+      ]
+    },
+    "ETN": {
+      "name": "Mount Etna",
+      "icon": "🌋",
+      "blurb": "Europe's highest active volcano.",
+      "at": [
+        37.751,
+        14.9934
+      ]
+    },
+    "AGR": {
+      "name": "Valley of the Temples",
+      "icon": "🏛️",
+      "blurb": "Greek temples on a ridge.",
+      "at": [
+        37.29,
+        13.585
+      ]
+    },
+    "SYR": {
+      "name": "Syracuse and Ortigia",
+      "icon": "🏛️",
+      "blurb": "A Greek city on an island old town.",
+      "at": [
+        37.06,
+        15.293
+      ]
+    },
+    "SAR": {
+      "name": "Sardinia's Costa Smeralda",
+      "icon": "🏖️",
+      "blurb": "Turquoise water and granite coves.",
+      "at": [
+        41.1,
+        9.54
+      ]
+    },
+    "$FRE": {
+      "name": "Frecciarossa",
+      "icon": "🚄",
+      "blurb": "Italy's high-speed trains."
+    },
+    "$REG": {
+      "name": "Regional train",
+      "icon": "🚆",
+      "blurb": "Regional trains to every town."
+    },
+    "$FER": {
+      "name": "Ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to the islands."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "A car for the countryside."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Flights to Sicily and Sardinia."
+    }
+  }
+}

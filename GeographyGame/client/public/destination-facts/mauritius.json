@@ -1,0 +1,548 @@
+{
+  "deck": "mauritius",
+  "title": "Mauritius",
+  "tiles": {
+    "MRU": {
+      "name": "SSR Airport",
+      "icon": "✈️",
+      "blurb": "The island's airport in the southeast, named for its first prime minister.",
+      "at": [
+        -20.4302,
+        57.6836
+      ]
+    },
+    "CAU": {
+      "name": "Caudan Waterfront",
+      "icon": "⛵",
+      "blurb": "Port Louis's harbourside of shops, cafés and the Blue Penny Museum.",
+      "at": [
+        -20.16,
+        57.498
+      ]
+    },
+    "CEN": {
+      "name": "Central Market",
+      "icon": "🍍",
+      "blurb": "A Victorian market hall of fruit, spices and street food.",
+      "at": [
+        -20.161,
+        57.503
+      ]
+    },
+    "AAP": {
+      "name": "Aapravasi Ghat",
+      "icon": "🪨",
+      "blurb": "The immigration depot where half a million indentured laborers arrived, a UNESCO site.",
+      "at": [
+        -20.158,
+        57.503
+      ]
+    },
+    "BLU": {
+      "name": "Blue Penny Museum",
+      "icon": "✉️",
+      "blurb": "The rare Mauritius 'Post Office' stamps of 1847.",
+      "at": [
+        -20.1605,
+        57.4985
+      ]
+    },
+    "CIT": {
+      "name": "Citadel",
+      "icon": "🏰",
+      "blurb": "A British fort on a hill above Port Louis.",
+      "at": [
+        -20.164,
+        57.51
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown",
+      "icon": "🏮",
+      "blurb": "Port Louis's Chinatown of shops and dumplings.",
+      "at": [
+        -20.159,
+        57.507
+      ]
+    },
+    "DHO": {
+      "name": "Dholl puri street food",
+      "icon": "🫓",
+      "blurb": "Split-pea flatbreads filled with curry, the island's favorite snack.",
+      "at": [
+        -20.1615,
+        57.504
+      ]
+    },
+    "JUM": {
+      "name": "Jummah Mosque",
+      "icon": "🕌",
+      "blurb": "A 19th-century mosque with white domes and teak doors.",
+      "at": [
+        -20.1595,
+        57.506
+      ]
+    },
+    "RAC": {
+      "name": "Champ de Mars races",
+      "icon": "🏇",
+      "blurb": "The southern hemisphere's oldest racecourse.",
+      "at": [
+        -20.168,
+        57.513
+      ]
+    },
+    "SIG": {
+      "name": "Signal Mountain",
+      "icon": "⛰️",
+      "blurb": "A hill with views over Port Louis.",
+      "at": [
+        -20.168,
+        57.488
+      ]
+    },
+    "LEP": {
+      "name": "Le Pouce hike",
+      "icon": "🥾",
+      "blurb": "A hike up a thumb-shaped peak.",
+      "at": [
+        -20.205,
+        57.53
+      ]
+    },
+    "GRB": {
+      "name": "Grand Baie",
+      "icon": "⛵",
+      "blurb": "A lively bay of restaurants and boat trips.",
+      "at": [
+        -20.012,
+        57.58
+      ]
+    },
+    "PER": {
+      "name": "Pereybère",
+      "icon": "🏖️",
+      "blurb": "A small beach of snorkeling and local life.",
+      "at": [
+        -19.993,
+        57.59
+      ]
+    },
+    "TDB": {
+      "name": "Trou aux Biches",
+      "icon": "🐠",
+      "blurb": "A long beach with calm lagoon water.",
+      "at": [
+        -20.036,
+        57.545
+      ]
+    },
+    "MON": {
+      "name": "Mont Choisy",
+      "icon": "🌳",
+      "blurb": "A beach shaded by casuarina trees.",
+      "at": [
+        -20.025,
+        57.553
+      ]
+    },
+    "PAM": {
+      "name": "Pamplemousses Garden",
+      "icon": "🪷",
+      "blurb": "Botanical gardens with giant water lilies.",
+      "at": [
+        -20.104,
+        57.58
+      ]
+    },
+    "LAV": {
+      "name": "L'Aventure du Sucre",
+      "icon": "🍬",
+      "blurb": "A museum in an old sugar mill.",
+      "at": [
+        -20.098,
+        57.577
+      ]
+    },
+    "CAP": {
+      "name": "Cap Malheureux red church",
+      "icon": "⛪",
+      "blurb": "A red-roofed church facing the sea.",
+      "at": [
+        -19.984,
+        57.614
+      ]
+    },
+    "GAB": {
+      "name": "Coin de Mire",
+      "icon": "🏝️",
+      "blurb": "A wedge-shaped island off the north coast.",
+      "at": [
+        -19.88,
+        57.63
+      ]
+    },
+    "GAI": {
+      "name": "Île Gabriel",
+      "icon": "🏖️",
+      "blurb": "An island of white sand and clear water.",
+      "at": [
+        -19.9,
+        57.67
+      ]
+    },
+    "FLA": {
+      "name": "Flat Island",
+      "icon": "🗼",
+      "blurb": "An island with a lighthouse.",
+      "at": [
+        -19.882,
+        57.66
+      ]
+    },
+    "SUB": {
+      "name": "Submarine dive",
+      "icon": "🚢",
+      "blurb": "A submarine dive to the reef.",
+      "at": [
+        -20.015,
+        57.57
+      ]
+    },
+    "CAT": {
+      "name": "Catamaran cruise",
+      "icon": "⛵",
+      "blurb": "A day sailing to the islands.",
+      "at": [
+        -20.005,
+        57.58
+      ]
+    },
+    "BEL": {
+      "name": "Belle Mare",
+      "icon": "🏖️",
+      "blurb": "A long beach on the east coast.",
+      "at": [
+        -20.19,
+        57.77
+      ]
+    },
+    "ICE": {
+      "name": "Île aux Cerfs",
+      "icon": "🏝️",
+      "blurb": "An island of beaches in a lagoon.",
+      "at": [
+        -20.272,
+        57.8
+      ]
+    },
+    "GRS": {
+      "name": "Grande Rivière Sud-Est falls",
+      "icon": "💦",
+      "blurb": "A waterfall reached by boat up the river.",
+      "at": [
+        -20.286,
+        57.768
+      ]
+    },
+    "TRO": {
+      "name": "Trou d'Eau Douce",
+      "icon": "🏘️",
+      "blurb": "A fishing village, departure point for Île aux Cerfs.",
+      "at": [
+        -20.238,
+        57.786
+      ]
+    },
+    "POS": {
+      "name": "Poste de Flacq",
+      "icon": "🏨",
+      "blurb": "A resort lagoon on the east coast.",
+      "at": [
+        -20.17,
+        57.75
+      ]
+    },
+    "MAH": {
+      "name": "Mahébourg",
+      "icon": "🏘️",
+      "blurb": "A historic town where the French beat the British in 1810.",
+      "at": [
+        -20.408,
+        57.7
+      ]
+    },
+    "BLB": {
+      "name": "Blue Bay Marine Park",
+      "icon": "🐠",
+      "blurb": "A marine park of coral gardens.",
+      "at": [
+        -20.443,
+        57.712
+      ]
+    },
+    "IAA": {
+      "name": "Île aux Aigrettes",
+      "icon": "🐢",
+      "blurb": "An island nature reserve with giant tortoises.",
+      "at": [
+        -20.42,
+        57.73
+      ]
+    },
+    "LDM": {
+      "name": "Lion Mountain",
+      "icon": "🦁",
+      "blurb": "A peak shaped like a reclining lion.",
+      "at": [
+        -20.37,
+        57.7
+      ]
+    },
+    "POI": {
+      "name": "Pointe d'Esny",
+      "icon": "🏖️",
+      "blurb": "A beach of turquoise water.",
+      "at": [
+        -20.43,
+        57.72
+      ]
+    },
+    "LMO": {
+      "name": "Le Morne",
+      "icon": "⛰️",
+      "blurb": "A mountain where escaped slaves took refuge, a UNESCO site.",
+      "at": [
+        -20.456,
+        57.311
+      ]
+    },
+    "LMH": {
+      "name": "Le Morne hike",
+      "icon": "🥾",
+      "blurb": "A climb to the top of Le Morne.",
+      "at": [
+        -20.453,
+        57.32
+      ]
+    },
+    "KIT": {
+      "name": "Kitesurf at One Eye",
+      "icon": "🪁",
+      "blurb": "A famous kitesurfing spot.",
+      "at": [
+        -20.47,
+        57.315
+      ]
+    },
+    "UND": {
+      "name": "Underwater waterfall flight",
+      "icon": "🌊",
+      "blurb": "A seaplane flight over an illusion of a waterfall underwater.",
+      "at": [
+        -20.48,
+        57.29
+      ]
+    },
+    "DOL": {
+      "name": "Swimming with dolphins",
+      "icon": "🐬",
+      "blurb": "Swim with spinner dolphins.",
+      "at": [
+        -20.36,
+        57.36
+      ]
+    },
+    "BEN": {
+      "name": "Île aux Bénitiers",
+      "icon": "🏝️",
+      "blurb": "An island in the lagoon.",
+      "at": [
+        -20.42,
+        57.34
+      ]
+    },
+    "CRY": {
+      "name": "Crystal Rock",
+      "icon": "🪨",
+      "blurb": "A rock rising from the lagoon.",
+      "at": [
+        -20.43,
+        57.35
+      ]
+    },
+    "GRI": {
+      "name": "Gris Gris",
+      "icon": "🌊",
+      "blurb": "Wild cliffs where there's no reef.",
+      "at": [
+        -20.515,
+        57.53
+      ]
+    },
+    "ROC": {
+      "name": "Rochester Falls",
+      "icon": "💦",
+      "blurb": "A waterfall over basalt columns.",
+      "at": [
+        -20.49,
+        57.505
+      ]
+    },
+    "CHA": {
+      "name": "Chamarel Seven Coloured Earth",
+      "icon": "🌈",
+      "blurb": "Dunes of colored sand.",
+      "at": [
+        -20.44,
+        57.373
+      ]
+    },
+    "CHF": {
+      "name": "Chamarel waterfall",
+      "icon": "💦",
+      "blurb": "Mauritius's highest waterfall.",
+      "at": [
+        -20.428,
+        57.388
+      ]
+    },
+    "RHU": {
+      "name": "Rhumerie de Chamarel",
+      "icon": "🥃",
+      "blurb": "A rum distillery.",
+      "at": [
+        -20.425,
+        57.39
+      ]
+    },
+    "FLO": {
+      "name": "Flic en Flac",
+      "icon": "🏖️",
+      "blurb": "A long beach on the west coast.",
+      "at": [
+        -20.283,
+        57.37
+      ]
+    },
+    "TAM": {
+      "name": "Tamarin Bay",
+      "icon": "🏄",
+      "blurb": "A bay of surf and dolphins.",
+      "at": [
+        -20.325,
+        57.373
+      ]
+    },
+    "CAS": {
+      "name": "Casela",
+      "icon": "🦁",
+      "blurb": "A nature park with big cats.",
+      "at": [
+        -20.292,
+        57.404
+      ]
+    },
+    "BRG": {
+      "name": "Black River Gorges",
+      "icon": "🌳",
+      "blurb": "A national park of forest and ravines.",
+      "at": [
+        -20.41,
+        57.44
+      ]
+    },
+    "ALE": {
+      "name": "Alexandra Falls",
+      "icon": "💦",
+      "blurb": "A waterfall viewpoint.",
+      "at": [
+        -20.398,
+        57.456
+      ]
+    },
+    "GBA": {
+      "name": "Grand Bassin",
+      "icon": "🛕",
+      "blurb": "A sacred lake of Hindu pilgrims.",
+      "at": [
+        -20.418,
+        57.492
+      ]
+    },
+    "SHI": {
+      "name": "Mangal Mahadev statue",
+      "icon": "🗿",
+      "blurb": "A 33-meter statue of Shiva.",
+      "at": [
+        -20.415,
+        57.488
+      ]
+    },
+    "TEA": {
+      "name": "Bois Chéri tea",
+      "icon": "🍵",
+      "blurb": "A tea plantation and museum.",
+      "at": [
+        -20.43,
+        57.53
+      ]
+    },
+    "TRA": {
+      "name": "Trou aux Cerfs crater",
+      "icon": "🌋",
+      "blurb": "A dormant volcanic crater.",
+      "at": [
+        -20.315,
+        57.518
+      ]
+    },
+    "EUR": {
+      "name": "Eureka House",
+      "icon": "🏡",
+      "blurb": "A colonial house with 109 doors.",
+      "at": [
+        -20.205,
+        57.515
+      ]
+    },
+    "TAA": {
+      "name": "Tamarind Falls",
+      "icon": "💦",
+      "blurb": "Seven waterfalls.",
+      "at": [
+        -20.353,
+        57.44
+      ]
+    },
+    "VAL": {
+      "name": "La Vallée des Couleurs",
+      "icon": "🌈",
+      "blurb": "A nature park of colored earth and ziplines.",
+      "at": [
+        -20.47,
+        57.575
+      ]
+    },
+    "$BUS": {
+      "name": "Island bus",
+      "icon": "🚌",
+      "blurb": "Buses around the island."
+    },
+    "$TAX": {
+      "name": "Taxi with driver",
+      "icon": "🚕",
+      "blurb": "A taxi with a driver for the day."
+    },
+    "$MET": {
+      "name": "Metro Express",
+      "icon": "🚊",
+      "blurb": "A light rail between Port Louis and Curepipe."
+    },
+    "$SPE": {
+      "name": "Speedboat",
+      "icon": "🚤",
+      "blurb": "Speedboats to the islands."
+    }
+  }
+}

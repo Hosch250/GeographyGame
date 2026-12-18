@@ -1,0 +1,449 @@
+{
+  "deck": "patagonia",
+  "title": "Puerto Natales",
+  "tiles": {
+    "WAT": {
+      "name": "Waterfront at sunset",
+      "icon": "🌅",
+      "blurb": "Puerto Natales's shore on Última Esperanza Sound, with swans and snowy peaks.",
+      "at": [
+        -51.727,
+        -72.511
+      ]
+    },
+    "MAN": {
+      "name": "Monumento de la Mano",
+      "icon": "✋",
+      "blurb": "A giant hand sculpture by the water.",
+      "at": [
+        -51.728,
+        -72.51
+      ]
+    },
+    "MUN": {
+      "name": "Municipal museum",
+      "icon": "🏛️",
+      "blurb": "Local history and the Kawésqar people.",
+      "at": [
+        -51.729,
+        -72.507
+      ]
+    },
+    "LAM": {
+      "name": "Lamb asado",
+      "icon": "🍖",
+      "blurb": "Lamb roasted on a cross by the fire.",
+      "at": [
+        -51.73,
+        -72.506
+      ]
+    },
+    "BEE": {
+      "name": "Baguales brewery",
+      "icon": "🍺",
+      "blurb": "Local craft beer.",
+      "at": [
+        -51.7295,
+        -72.5065
+      ]
+    },
+    "GEA": {
+      "name": "Gear shop and trail briefing",
+      "icon": "🎒",
+      "blurb": "Gear and a trail briefing.",
+      "at": [
+        -51.7305,
+        -72.505
+      ]
+    },
+    "PNT": {
+      "name": "Puerto Natales Airport",
+      "icon": "✈️",
+      "blurb": "Puerto Natales's airport.",
+      "at": [
+        -51.6716,
+        -72.5284
+      ]
+    },
+    "MIL": {
+      "name": "Cueva del Milodón",
+      "icon": "🦥",
+      "blurb": "A cave where giant sloth remains were found.",
+      "at": [
+        -51.568,
+        -72.611
+      ]
+    },
+    "DOR": {
+      "name": "Cerro Dorotea",
+      "icon": "⛰️",
+      "blurb": "A hike above town.",
+      "at": [
+        -51.74,
+        -72.47
+      ]
+    },
+    "BEN": {
+      "name": "Cerro Benítez",
+      "icon": "⛰️",
+      "blurb": "A viewpoint hike.",
+      "at": [
+        -51.58,
+        -72.6
+      ]
+    },
+    "HOR": {
+      "name": "Estancia horse ride",
+      "icon": "🐎",
+      "blurb": "Ride with gauchos.",
+      "at": [
+        -51.4,
+        -72.6
+      ]
+    },
+    "SHE": {
+      "name": "Sheep-shearing show",
+      "icon": "🐑",
+      "blurb": "Sheep shearing.",
+      "at": [
+        -51.41,
+        -72.61
+      ]
+    },
+    "TOR": {
+      "name": "Base of the Torres",
+      "icon": "🏔️",
+      "blurb": "Three granite towers over a glacial lake.",
+      "at": [
+        -50.942,
+        -72.969
+      ]
+    },
+    "SUN": {
+      "name": "Torres at sunrise",
+      "icon": "🌄",
+      "blurb": "Towers glowing red at dawn.",
+      "at": [
+        -50.9425,
+        -72.9695
+      ]
+    },
+    "GRE": {
+      "name": "Grey Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier from the ice field.",
+      "at": [
+        -51,
+        -73.2
+      ]
+    },
+    "GKY": {
+      "name": "Kayaking among Grey's icebergs",
+      "icon": "🛶",
+      "blurb": "Paddle among icebergs.",
+      "at": [
+        -51.05,
+        -73.15
+      ]
+    },
+    "FRA": {
+      "name": "Valle del Francés",
+      "icon": "🏔️",
+      "blurb": "A valley of hanging glaciers.",
+      "at": [
+        -51.02,
+        -73.06
+      ]
+    },
+    "CUE": {
+      "name": "Cuernos del Paine",
+      "icon": "🏔️",
+      "blurb": "Two-toned horns.",
+      "at": [
+        -51.03,
+        -73.02
+      ]
+    },
+    "PEH": {
+      "name": "Lake Pehoé",
+      "icon": "🏞️",
+      "blurb": "A turquoise lake.",
+      "at": [
+        -51.08,
+        -73.05
+      ]
+    },
+    "SAL": {
+      "name": "Salto Grande",
+      "icon": "💦",
+      "blurb": "A powerful waterfall.",
+      "at": [
+        -51.06,
+        -72.99
+      ]
+    },
+    "MIR": {
+      "name": "Mirador Cuernos",
+      "icon": "🌄",
+      "blurb": "A viewpoint.",
+      "at": [
+        -51.05,
+        -72.98
+      ]
+    },
+    "NOR": {
+      "name": "Lago Nordenskjöld",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        -51.03,
+        -72.95
+      ]
+    },
+    "AMA": {
+      "name": "Laguna Amarga",
+      "icon": "🏞️",
+      "blurb": "Park entrance lagoon.",
+      "at": [
+        -50.97,
+        -72.76
+      ]
+    },
+    "GUA": {
+      "name": "Guanaco herds",
+      "icon": "🦙",
+      "blurb": "Wild guanacos.",
+      "at": [
+        -50.98,
+        -72.78
+      ]
+    },
+    "PUM": {
+      "name": "Puma tracking",
+      "icon": "🐆",
+      "blurb": "Track pumas.",
+      "at": [
+        -51,
+        -72.8
+      ]
+    },
+    "CON": {
+      "name": "Condor lookout",
+      "icon": "🦅",
+      "blurb": "Condors.",
+      "at": [
+        -51.05,
+        -72.85
+      ]
+    },
+    "PAI": {
+      "name": "Paine waterfall",
+      "icon": "💦",
+      "blurb": "A waterfall.",
+      "at": [
+        -50.95,
+        -72.75
+      ]
+    },
+    "SAR": {
+      "name": "Lake Sarmiento thrombolites",
+      "icon": "🪨",
+      "blurb": "Living stromatolite rocks.",
+      "at": [
+        -51.07,
+        -72.7
+      ]
+    },
+    "FER": {
+      "name": "Ferrier lookout",
+      "icon": "🌄",
+      "blurb": "A steep viewpoint.",
+      "at": [
+        -51.09,
+        -73.1
+      ]
+    },
+    "ESC": {
+      "name": "Refugio night",
+      "icon": "🛖",
+      "blurb": "Mountain hut night.",
+      "at": [
+        -50.95,
+        -72.95
+      ]
+    },
+    "BAL": {
+      "name": "Balmaceda and Serrano glaciers boat",
+      "icon": "🛥️",
+      "blurb": "A boat to glaciers.",
+      "at": [
+        -51.4,
+        -73.13
+      ]
+    },
+    "ULT": {
+      "name": "Última Esperanza Sound",
+      "icon": "⛵",
+      "blurb": "A fjord sound.",
+      "at": [
+        -51.6,
+        -72.7
+      ]
+    },
+    "PIO": {
+      "name": "Pío XI Glacier",
+      "icon": "🧊",
+      "blurb": "South America's largest glacier.",
+      "at": [
+        -49.2,
+        -74
+      ]
+    },
+    "CAL": {
+      "name": "El Calafate",
+      "icon": "🏘️",
+      "blurb": "A glacier town.",
+      "at": [
+        -50.338,
+        -72.265
+      ]
+    },
+    "PMO": {
+      "name": "Perito Moreno Glacier",
+      "icon": "🧊",
+      "blurb": "A calving glacier wall.",
+      "at": [
+        -50.4967,
+        -73.1377
+      ]
+    },
+    "ICE": {
+      "name": "Mini ice trek",
+      "icon": "🧗",
+      "blurb": "Walk on the glacier.",
+      "at": [
+        -50.49,
+        -73.13
+      ]
+    },
+    "CHL": {
+      "name": "El Chaltén",
+      "icon": "🥾",
+      "blurb": "Trekking capital.",
+      "at": [
+        -49.331,
+        -72.886
+      ]
+    },
+    "FTZ": {
+      "name": "Fitz Roy",
+      "icon": "🏔️",
+      "blurb": "A granite spire.",
+      "at": [
+        -49.2715,
+        -73.043
+      ]
+    },
+    "PUQ": {
+      "name": "Punta Arenas",
+      "icon": "⚓",
+      "blurb": "A southern port.",
+      "at": [
+        -53.1638,
+        -70.9171
+      ]
+    },
+    "MAG": {
+      "name": "Magdalena Island penguins",
+      "icon": "🐧",
+      "blurb": "Magellanic penguins.",
+      "at": [
+        -52.92,
+        -70.57
+      ]
+    },
+    "KIN": {
+      "name": "King penguins at Bahía Inútil",
+      "icon": "🐧",
+      "blurb": "King penguins.",
+      "at": [
+        -53.5,
+        -69.45
+      ]
+    },
+    "FAM": {
+      "name": "Fuerte Bulnes",
+      "icon": "🏰",
+      "blurb": "A colonial fort.",
+      "at": [
+        -53.63,
+        -70.92
+      ]
+    },
+    "NAO": {
+      "name": "Nao Victoria replica",
+      "icon": "⛵",
+      "blurb": "Magellan's ship replica.",
+      "at": [
+        -53.12,
+        -70.88
+      ]
+    },
+    "CEM": {
+      "name": "Punta Arenas cemetery",
+      "icon": "🪦",
+      "blurb": "A cypress cemetery.",
+      "at": [
+        -53.15,
+        -70.91
+      ]
+    },
+    "WHA": {
+      "name": "Whale watching at Carlos III Island",
+      "icon": "🐋",
+      "blurb": "Humpbacks.",
+      "at": [
+        -53.65,
+        -72.35
+      ]
+    },
+    "PAL": {
+      "name": "Pali Aike volcanic park",
+      "icon": "🌋",
+      "blurb": "Volcanic craters.",
+      "at": [
+        -52.15,
+        -69.7
+      ]
+    },
+    "POR": {
+      "name": "Porvenir",
+      "icon": "🏘️",
+      "blurb": "A Tierra del Fuego town.",
+      "at": [
+        -53.295,
+        -70.37
+      ]
+    },
+    "$BUS": {
+      "name": "Bus to the park",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$CAT": {
+      "name": "Catamaran across Lake Pehoé",
+      "icon": "⛴️",
+      "blurb": "Lake catamaran."
+    },
+    "$FER": {
+      "name": "Navimag ferry through the fjords",
+      "icon": "🛳️",
+      "blurb": "Fjord ferry."
+    },
+    "$CAR": {
+      "name": "4x4 rental",
+      "icon": "🚙",
+      "blurb": "4x4."
+    }
+  }
+}

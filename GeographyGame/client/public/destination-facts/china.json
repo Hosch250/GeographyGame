@@ -1,0 +1,607 @@
+{
+  "deck": "china",
+  "title": "China",
+  "tiles": {
+    "PEK": {
+      "name": "Beijing Capital Airport",
+      "icon": "✈️",
+      "blurb": "Beijing's main airport, with Norman Foster's dragon-shaped Terminal 3.",
+      "at": [
+        40.0799,
+        116.6031
+      ]
+    },
+    "FBC": {
+      "name": "Forbidden City",
+      "icon": "🏯",
+      "blurb": "The palace of 24 emperors, a walled city of 980 buildings closed to commoners for 500 years.",
+      "at": [
+        39.9163,
+        116.3972
+      ]
+    },
+    "TSQ": {
+      "name": "Tiananmen Square",
+      "icon": "🏛️",
+      "blurb": "One of the world's largest public squares, faced by Mao's portrait on Tiananmen Gate.",
+      "at": [
+        39.9055,
+        116.3976
+      ]
+    },
+    "TOH": {
+      "name": "Temple of Heaven",
+      "icon": "⛩️",
+      "blurb": "The round Hall of Prayer for Good Harvests, where emperors prayed each year.",
+      "at": [
+        39.8822,
+        116.4066
+      ]
+    },
+    "SUM": {
+      "name": "Summer Palace",
+      "icon": "🛶",
+      "blurb": "An imperial garden of lakes, pavilions and a long painted corridor.",
+      "at": [
+        39.9999,
+        116.2755
+      ]
+    },
+    "HUT": {
+      "name": "Hutong rickshaw",
+      "icon": "🛺",
+      "blurb": "A pedicab ride through old courtyard alleys around Houhai Lake.",
+      "at": [
+        39.94,
+        116.39
+      ]
+    },
+    "DUC": {
+      "name": "Peking duck",
+      "icon": "🦆",
+      "blurb": "Crisp roast duck carved at the table and wrapped in thin pancakes.",
+      "at": [
+        39.9,
+        116.41
+      ]
+    },
+    "MUT": {
+      "name": "Great Wall at Mutianyu",
+      "icon": "🧱",
+      "blurb": "A restored, forested stretch of the Great Wall with a cable car and toboggan.",
+      "at": [
+        40.4319,
+        116.5704
+      ]
+    },
+    "JIN": {
+      "name": "Great Wall at Jinshanling",
+      "icon": "🏯",
+      "blurb": "A wild, partly restored section of watchtowers across the ridges.",
+      "at": [
+        40.676,
+        117.239
+      ]
+    },
+    "PIN": {
+      "name": "Pingyao",
+      "icon": "🏘️",
+      "blurb": "A walled Ming-era town of courtyard banks and merchant houses.",
+      "at": [
+        37.201,
+        112.179
+      ]
+    },
+    "DAT": {
+      "name": "Datong's Yungang Grottoes",
+      "icon": "🗿",
+      "blurb": "Caves carved with 51,000 Buddhist statues in the 5th century.",
+      "at": [
+        40.11,
+        113.122
+      ]
+    },
+    "HAN": {
+      "name": "Hanging Temple",
+      "icon": "🛕",
+      "blurb": "A temple clinging to a cliff face on wooden stilts for 1,500 years.",
+      "at": [
+        39.66,
+        113.71
+      ]
+    },
+    "CHE": {
+      "name": "Chengde",
+      "icon": "🏞️",
+      "blurb": "The emperors' summer resort of palaces, lakes and temples.",
+      "at": [
+        40.99,
+        117.94
+      ]
+    },
+    "HAR": {
+      "name": "Harbin Ice Festival",
+      "icon": "🧊",
+      "blurb": "A winter city of illuminated ice palaces carved from river ice.",
+      "at": [
+        45.78,
+        126.57
+      ]
+    },
+    "XIY": {
+      "name": "Xi'an Airport",
+      "icon": "✈️",
+      "blurb": "Xi'an's airport, gateway to the old capital.",
+      "at": [
+        34.4471,
+        108.7516
+      ]
+    },
+    "TER": {
+      "name": "Terracotta Army",
+      "icon": "🗿",
+      "blurb": "Thousands of life-size clay warriors guarding the first emperor's tomb.",
+      "at": [
+        34.3853,
+        109.2785
+      ]
+    },
+    "XWL": {
+      "name": "Xi'an city walls",
+      "icon": "🚲",
+      "blurb": "Cycle the 14-kilometer Ming city walls, China's most complete.",
+      "at": [
+        34.26,
+        108.95
+      ]
+    },
+    "MUQ": {
+      "name": "Xi'an Muslim Quarter",
+      "icon": "🥙",
+      "blurb": "Lanes of street food from the Hui Muslim community: lamb skewers and roujiamo.",
+      "at": [
+        34.265,
+        108.942
+      ]
+    },
+    "HUS": {
+      "name": "Mount Hua",
+      "icon": "⛰️",
+      "blurb": "A sacred peak with dizzying cliff paths and a plank walk.",
+      "at": [
+        34.48,
+        110.08
+      ]
+    },
+    "SHA": {
+      "name": "Shaolin Temple",
+      "icon": "🥋",
+      "blurb": "The birthplace of Chan Buddhism and kung fu.",
+      "at": [
+        34.507,
+        112.935
+      ]
+    },
+    "LON": {
+      "name": "Longmen Grottoes",
+      "icon": "🗿",
+      "blurb": "Over 100,000 Buddha statues carved into riverside cliffs.",
+      "at": [
+        34.556,
+        112.47
+      ]
+    },
+    "ZHA": {
+      "name": "Zhangjiajie's floating peaks",
+      "icon": "🏔️",
+      "blurb": "Sandstone pillars rising from the mist that inspired Avatar.",
+      "at": [
+        29.32,
+        110.43
+      ]
+    },
+    "TIA": {
+      "name": "Tianmen Mountain",
+      "icon": "🚪",
+      "blurb": "A mountain with a natural arch and glass walkways along cliffs.",
+      "at": [
+        29.05,
+        110.48
+      ]
+    },
+    "WUD": {
+      "name": "Wudang Mountains",
+      "icon": "☯️",
+      "blurb": "Taoist temples on mountain peaks, the birthplace of tai chi.",
+      "at": [
+        32.4,
+        111
+      ]
+    },
+    "PVG": {
+      "name": "Shanghai Pudong Airport",
+      "icon": "✈️",
+      "blurb": "Shanghai's main international airport.",
+      "at": [
+        31.1443,
+        121.8083
+      ]
+    },
+    "BUN": {
+      "name": "The Bund",
+      "icon": "🌃",
+      "blurb": "Colonial-era banks along the river facing Pudong's skyline.",
+      "at": [
+        31.24,
+        121.49
+      ]
+    },
+    "SHT": {
+      "name": "Shanghai Tower",
+      "icon": "🏙️",
+      "blurb": "China's tallest building, a twisting tower of 632 meters.",
+      "at": [
+        31.2335,
+        121.5055
+      ]
+    },
+    "YUG": {
+      "name": "Yu Garden",
+      "icon": "🏮",
+      "blurb": "A Ming garden of rockeries and ponds beside a teahouse.",
+      "at": [
+        31.2272,
+        121.4921
+      ]
+    },
+    "FRC": {
+      "name": "French Concession",
+      "icon": "🌳",
+      "blurb": "Plane-tree-lined streets of villas, cafés and boutiques.",
+      "at": [
+        31.21,
+        121.45
+      ]
+    },
+    "SUZ": {
+      "name": "Suzhou gardens",
+      "icon": "🌸",
+      "blurb": "Classical gardens of rocks, water and pavilions, a UNESCO site.",
+      "at": [
+        31.32,
+        120.63
+      ]
+    },
+    "HZW": {
+      "name": "Hangzhou's West Lake",
+      "icon": "🛶",
+      "blurb": "A lake of causeways, pagodas and willows, praised by poets.",
+      "at": [
+        30.25,
+        120.14
+      ]
+    },
+    "LGJ": {
+      "name": "Longjing tea fields",
+      "icon": "🍵",
+      "blurb": "Terraced plantations of Dragon Well green tea.",
+      "at": [
+        30.22,
+        120.11
+      ]
+    },
+    "WUZ": {
+      "name": "Wuzhen water town",
+      "icon": "🏘️",
+      "blurb": "A canal town of wooden houses and stone bridges.",
+      "at": [
+        30.745,
+        120.49
+      ]
+    },
+    "HUA": {
+      "name": "Huangshan",
+      "icon": "⛰️",
+      "blurb": "Granite peaks and twisted pines above a sea of clouds.",
+      "at": [
+        30.13,
+        118.17
+      ]
+    },
+    "HON": {
+      "name": "Hongcun village",
+      "icon": "🏘️",
+      "blurb": "A Ming village of white walls reflected in a pond.",
+      "at": [
+        30,
+        117.98
+      ]
+    },
+    "NAN": {
+      "name": "Nanjing",
+      "icon": "🏯",
+      "blurb": "A former capital with Ming walls and Sun Yat-sen's mausoleum.",
+      "at": [
+        32.0603,
+        118.7969
+      ]
+    },
+    "HKG": {
+      "name": "Hong Kong",
+      "icon": "🌃",
+      "blurb": "A harbour city of skyscrapers, the Star Ferry and dim sum.",
+      "at": [
+        22.3193,
+        114.1694
+      ]
+    },
+    "MAC": {
+      "name": "Macau",
+      "icon": "🎰",
+      "blurb": "A former Portuguese colony of casinos and Baroque churches.",
+      "at": [
+        22.1987,
+        113.5439
+      ]
+    },
+    "GZH": {
+      "name": "Guangzhou dim sum",
+      "icon": "🥟",
+      "blurb": "The home of Cantonese cuisine and morning dim sum.",
+      "at": [
+        23.1291,
+        113.2644
+      ]
+    },
+    "GUI": {
+      "name": "Guilin",
+      "icon": "⛰️",
+      "blurb": "A city among karst hills and rivers.",
+      "at": [
+        25.2736,
+        110.29
+      ]
+    },
+    "LIR": {
+      "name": "Li River cruise",
+      "icon": "🛶",
+      "blurb": "A river cruise past limestone peaks on the 20-yuan note.",
+      "at": [
+        25.05,
+        110.4
+      ]
+    },
+    "YAN": {
+      "name": "Yangshuo",
+      "icon": "🚲",
+      "blurb": "A town for cycling among karst peaks and rice fields.",
+      "at": [
+        24.778,
+        110.496
+      ]
+    },
+    "LJR": {
+      "name": "Longji rice terraces",
+      "icon": "🌾",
+      "blurb": "Rice terraces winding up the mountains like a dragon's back.",
+      "at": [
+        25.75,
+        110.1
+      ]
+    },
+    "XIA": {
+      "name": "Xiamen and Gulangyu",
+      "icon": "🎹",
+      "blurb": "A car-free island of colonial villas and piano museums.",
+      "at": [
+        24.447,
+        118.066
+      ]
+    },
+    "TUL": {
+      "name": "Fujian tulou",
+      "icon": "🏘️",
+      "blurb": "Round earthen fortresses housing whole Hakka clans.",
+      "at": [
+        24.6,
+        117.05
+      ]
+    },
+    "SAN": {
+      "name": "Sanya beaches",
+      "icon": "🏖️",
+      "blurb": "Tropical beaches on Hainan Island.",
+      "at": [
+        18.2528,
+        109.5119
+      ]
+    },
+    "CTU": {
+      "name": "Chengdu Airport",
+      "icon": "✈️",
+      "blurb": "Chengdu's airport, gateway to Sichuan.",
+      "at": [
+        30.5785,
+        103.9471
+      ]
+    },
+    "PAN": {
+      "name": "Chengdu panda base",
+      "icon": "🐼",
+      "blurb": "A breeding center where giant pandas munch bamboo.",
+      "at": [
+        30.733,
+        104.146
+      ]
+    },
+    "HOT": {
+      "name": "Sichuan hot pot",
+      "icon": "🌶️",
+      "blurb": "A bubbling pot of chilies and numbing Sichuan pepper.",
+      "at": [
+        30.66,
+        104.06
+      ]
+    },
+    "LSB": {
+      "name": "Leshan Giant Buddha",
+      "icon": "🗿",
+      "blurb": "The world's largest stone Buddha, carved into a cliff.",
+      "at": [
+        29.545,
+        103.77
+      ]
+    },
+    "EMS": {
+      "name": "Mount Emei",
+      "icon": "🐒",
+      "blurb": "A holy Buddhist mountain of temples and monkeys.",
+      "at": [
+        29.52,
+        103.33
+      ]
+    },
+    "JZG": {
+      "name": "Jiuzhaigou",
+      "icon": "💎",
+      "blurb": "Turquoise lakes and waterfalls in a valley of Tibetan villages.",
+      "at": [
+        33.26,
+        103.92
+      ]
+    },
+    "CQG": {
+      "name": "Chongqing",
+      "icon": "🌃",
+      "blurb": "A mountain megacity of neon, hot pot and monorails.",
+      "at": [
+        29.563,
+        106.5516
+      ]
+    },
+    "YTZ": {
+      "name": "Yangtze cruise and the Three Gorges",
+      "icon": "🛳️",
+      "blurb": "A river cruise through the Three Gorges.",
+      "at": [
+        30.9,
+        109.8
+      ]
+    },
+    "LIJ": {
+      "name": "Lijiang",
+      "icon": "🏘️",
+      "blurb": "A Naxi old town of canals and wooden houses.",
+      "at": [
+        26.8721,
+        100.2299
+      ]
+    },
+    "TLG": {
+      "name": "Tiger Leaping Gorge",
+      "icon": "🏔️",
+      "blurb": "One of the world's deepest gorges, hiked along the cliff.",
+      "at": [
+        27.2,
+        100.1
+      ]
+    },
+    "DAL": {
+      "name": "Dali",
+      "icon": "🏯",
+      "blurb": "An old town of the Bai people beside a lake.",
+      "at": [
+        25.6065,
+        100.2676
+      ]
+    },
+    "SHG": {
+      "name": "Shangri-La",
+      "icon": "🛕",
+      "blurb": "A Tibetan town and monastery at 3,200 meters.",
+      "at": [
+        27.83,
+        99.7
+      ]
+    },
+    "STF": {
+      "name": "Stone Forest",
+      "icon": "🪨",
+      "blurb": "Limestone pillars rising like a petrified forest.",
+      "at": [
+        24.82,
+        103.32
+      ]
+    },
+    "YUA": {
+      "name": "Yuanyang terraces",
+      "icon": "🌅",
+      "blurb": "Hani rice terraces mirroring the sunrise.",
+      "at": [
+        23.1,
+        102.75
+      ]
+    },
+    "LHA": {
+      "name": "Lhasa's Potala Palace",
+      "icon": "🏯",
+      "blurb": "The Dalai Lamas' former palace above Lhasa.",
+      "at": [
+        29.6578,
+        91.1172
+      ]
+    },
+    "KAS": {
+      "name": "Kashgar",
+      "icon": "🕌",
+      "blurb": "A Silk Road oasis with a Sunday livestock market.",
+      "at": [
+        39.47,
+        75.99
+      ]
+    },
+    "DUN": {
+      "name": "Dunhuang's Mogao Caves",
+      "icon": "🗿",
+      "blurb": "Caves of Buddhist murals on the Silk Road.",
+      "at": [
+        40.04,
+        94.81
+      ]
+    },
+    "ZYD": {
+      "name": "Zhangye rainbow mountains",
+      "icon": "🌈",
+      "blurb": "Mountains striped in red, yellow and green.",
+      "at": [
+        38.92,
+        100.13
+      ]
+    },
+    "$CRH": {
+      "name": "High-speed rail",
+      "icon": "🚄",
+      "blurb": "The world's largest high-speed rail network."
+    },
+    "$SLP": {
+      "name": "Sleeper train",
+      "icon": "🛏️",
+      "blurb": "Overnight sleeper trains between distant cities."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights cover China's huge distances."
+    },
+    "$MGL": {
+      "name": "Shanghai maglev",
+      "icon": "🚄",
+      "blurb": "A magnetic levitation train reaching 300 km/h to Pudong airport."
+    },
+    "$QTR": {
+      "name": "Qinghai–Tibet railway",
+      "icon": "🚂",
+      "blurb": "The world's highest railway, crossing 5,000-meter passes to Lhasa."
+    }
+  }
+}

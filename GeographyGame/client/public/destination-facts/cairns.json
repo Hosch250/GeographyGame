@@ -1,0 +1,476 @@
+{
+  "deck": "cairns",
+  "title": "Cairns",
+  "tiles": {
+    "ESP": {
+      "name": "Esplanade Lagoon",
+      "icon": "🏊",
+      "blurb": "A free saltwater lagoon pool on the waterfront, safe from crocodiles and stingers.",
+      "at": [
+        -16.919,
+        145.779
+      ]
+    },
+    "NIG": {
+      "name": "Night Markets",
+      "icon": "🌙",
+      "blurb": "Evening market stalls of souvenirs, massages and food.",
+      "at": [
+        -16.924,
+        145.778
+      ]
+    },
+    "AQU": {
+      "name": "Cairns Aquarium",
+      "icon": "🐠",
+      "blurb": "An aquarium of Queensland's rivers, rainforests and reef.",
+      "at": [
+        -16.922,
+        145.772
+      ]
+    },
+    "BOT": {
+      "name": "Botanic Gardens",
+      "icon": "🌺",
+      "blurb": "Tropical gardens of palms, orchids and a rainforest boardwalk.",
+      "at": [
+        -16.9,
+        145.748
+      ]
+    },
+    "MDF": {
+      "name": "Mount Whitfield",
+      "icon": "🥾",
+      "blurb": "Forest trails behind the gardens leading to views over the city.",
+      "at": [
+        -16.896,
+        145.737
+      ]
+    },
+    "RUS": {
+      "name": "Rusty's Markets",
+      "icon": "🥭",
+      "blurb": "A weekend market of tropical fruit, local produce and coffee.",
+      "at": [
+        -16.925,
+        145.774
+      ]
+    },
+    "CRE": {
+      "name": "Crocodile Adventures",
+      "icon": "🐊",
+      "blurb": "Up close with saltwater crocodiles at feeding time.",
+      "at": [
+        -16.93,
+        145.78
+      ]
+    },
+    "MAR": {
+      "name": "Marina sunset",
+      "icon": "🌅",
+      "blurb": "Drinks on the marina boardwalk as the sun sets behind the hills.",
+      "at": [
+        -16.921,
+        145.782
+      ]
+    },
+    "CAI": {
+      "name": "Cairns Airport",
+      "icon": "✈️",
+      "blurb": "Cairns' airport, the gateway to the reef and rainforest.",
+      "at": [
+        -16.8858,
+        145.755
+      ]
+    },
+    "OUT": {
+      "name": "Outer reef snorkel",
+      "icon": "🤿",
+      "blurb": "A boat to the outer reef for clear water, coral gardens and turtles.",
+      "at": [
+        -16.7,
+        146.1
+      ]
+    },
+    "DIV": {
+      "name": "Scuba dive",
+      "icon": "🐢",
+      "blurb": "Scuba diving among giant clams, reef sharks and bright coral.",
+      "at": [
+        -16.65,
+        146.05
+      ]
+    },
+    "GRE": {
+      "name": "Green Island",
+      "icon": "🏝️",
+      "blurb": "A coral cay of rainforest surrounded by reef, 45 minutes by boat.",
+      "at": [
+        -16.759,
+        145.973
+      ]
+    },
+    "FIT": {
+      "name": "Fitzroy Island",
+      "icon": "🌴",
+      "blurb": "A mountainous island of rainforest, coral beaches and a turtle hospital.",
+      "at": [
+        -16.93,
+        146
+      ]
+    },
+    "MIC": {
+      "name": "Michaelmas Cay",
+      "icon": "🐦",
+      "blurb": "A sand cay where thousands of seabirds nest, surrounded by reef.",
+      "at": [
+        -16.604,
+        145.973
+      ]
+    },
+    "SEA": {
+      "name": "Reef seaplane",
+      "icon": "🛩️",
+      "blurb": "A seaplane flight over the reef, landing beside a coral cay.",
+      "at": [
+        -16.6,
+        146
+      ]
+    },
+    "HEL": {
+      "name": "Reef helicopter",
+      "icon": "🚁",
+      "blurb": "A helicopter flight over the reef's turquoise patterns.",
+      "at": [
+        -16.75,
+        146.03
+      ]
+    },
+    "PON": {
+      "name": "Reef pontoon overnight",
+      "icon": "⛺",
+      "blurb": "Spend the night on a reef pontoon, sleeping under the stars on the ocean.",
+      "at": [
+        -16.55,
+        146.12
+      ]
+    },
+    "SEM": {
+      "name": "Semi-submarine",
+      "icon": "🚤",
+      "blurb": "Look at the coral through windows without getting wet.",
+      "at": [
+        -16.758,
+        145.975
+      ]
+    },
+    "SAI": {
+      "name": "Sailing day",
+      "icon": "⛵",
+      "blurb": "A day sailing to the reef on a catamaran.",
+      "at": [
+        -16.8,
+        145.9
+      ]
+    },
+    "MIN": {
+      "name": "Minke whale swim",
+      "icon": "🐋",
+      "blurb": "Swim alongside curious dwarf minke whales in June and July.",
+      "at": [
+        -15.3,
+        145.7
+      ]
+    },
+    "PAL": {
+      "name": "Palm Cove",
+      "icon": "🌴",
+      "blurb": "A palm-lined beach village of resorts and restaurants.",
+      "at": [
+        -16.747,
+        145.672
+      ]
+    },
+    "TRI": {
+      "name": "Trinity Beach",
+      "icon": "🏖️",
+      "blurb": "A calm northern beach popular with families.",
+      "at": [
+        -16.789,
+        145.697
+      ]
+    },
+    "ELL": {
+      "name": "Ellis Beach",
+      "icon": "🏝️",
+      "blurb": "A quiet beach where the coastal road meets the sea.",
+      "at": [
+        -16.72,
+        145.66
+      ]
+    },
+    "HAR": {
+      "name": "Hartley's Crocodile Adventures",
+      "icon": "🐊",
+      "blurb": "Crocodile cruises on a lagoon and a wildlife park on the coastal road.",
+      "at": [
+        -16.665,
+        145.628
+      ]
+    },
+    "WIL": {
+      "name": "Wildlife Habitat Port Douglas",
+      "icon": "🦜",
+      "blurb": "Breakfast with the birds and a close look at cassowaries and koalas.",
+      "at": [
+        -16.487,
+        145.466
+      ]
+    },
+    "POR": {
+      "name": "Port Douglas",
+      "icon": "⛵",
+      "blurb": "A stylish resort town and departure point for the outer reef.",
+      "at": [
+        -16.4836,
+        145.4653
+      ]
+    },
+    "FOU": {
+      "name": "Four Mile Beach",
+      "icon": "🏖️",
+      "blurb": "Port Douglas' long palm-lined beach.",
+      "at": [
+        -16.495,
+        145.463
+      ]
+    },
+    "LOW": {
+      "name": "Low Isles",
+      "icon": "🗼",
+      "blurb": "A coral cay with a lighthouse, easy snorkeling and green turtles.",
+      "at": [
+        -16.383,
+        145.56
+      ]
+    },
+    "KUR": {
+      "name": "Kuranda village",
+      "icon": "🛍️",
+      "blurb": "A rainforest village of markets and wildlife sanctuaries.",
+      "at": [
+        -16.82,
+        145.637
+      ]
+    },
+    "BUT": {
+      "name": "Kuranda butterfly sanctuary",
+      "icon": "🦋",
+      "blurb": "Australia's largest butterfly flight aviary, with blue Ulysses butterflies.",
+      "at": [
+        -16.818,
+        145.634
+      ]
+    },
+    "BAR": {
+      "name": "Barron Gorge",
+      "icon": "💦",
+      "blurb": "A gorge and waterfall roaring in the wet season.",
+      "at": [
+        -16.842,
+        145.644
+      ]
+    },
+    "CRY": {
+      "name": "Crystal Cascades",
+      "icon": "🏊",
+      "blurb": "A series of waterfalls and pools in the rainforest.",
+      "at": [
+        -16.96,
+        145.68
+      ]
+    },
+    "DAI": {
+      "name": "Daintree Rainforest",
+      "icon": "🌿",
+      "blurb": "The world's oldest tropical rainforest, home of the cassowary.",
+      "at": [
+        -16.25,
+        145.4
+      ]
+    },
+    "MOS": {
+      "name": "Mossman Gorge",
+      "icon": "💧",
+      "blurb": "Clear water flowing over granite boulders in the Kuku Yalanji's rainforest.",
+      "at": [
+        -16.472,
+        145.329
+      ]
+    },
+    "CAP": {
+      "name": "Cape Tribulation",
+      "icon": "🏖️",
+      "blurb": "Where the rainforest meets the reef, on beaches backed by jungle.",
+      "at": [
+        -16.088,
+        145.463
+      ]
+    },
+    "RIV": {
+      "name": "Daintree River croc cruise",
+      "icon": "🐊",
+      "blurb": "A cruise past saltwater crocodiles basking on the river banks.",
+      "at": [
+        -16.266,
+        145.397
+      ]
+    },
+    "BIR": {
+      "name": "Birdwatching",
+      "icon": "🐦",
+      "blurb": "Dawn birdwatching for kingfishers and the rare Papuan frogmouth.",
+      "at": [
+        -16.24,
+        145.41
+      ]
+    },
+    "NIH": {
+      "name": "Night walk",
+      "icon": "🔦",
+      "blurb": "A torchlit walk to find tree frogs, possums and glowing fungi.",
+      "at": [
+        -16.1,
+        145.44
+      ]
+    },
+    "ATH": {
+      "name": "Atherton Tablelands",
+      "icon": "🌾",
+      "blurb": "A cool plateau of farms, waterfalls and crater lakes.",
+      "at": [
+        -17.27,
+        145.48
+      ]
+    },
+    "MIL": {
+      "name": "Millaa Millaa Falls",
+      "icon": "💧",
+      "blurb": "A picture-perfect waterfall cascading into a swimming hole.",
+      "at": [
+        -17.507,
+        145.61
+      ]
+    },
+    "CUR": {
+      "name": "Curtain Fig Tree",
+      "icon": "🌳",
+      "blurb": "A strangler fig whose aerial roots hang like a curtain.",
+      "at": [
+        -17.286,
+        145.572
+      ]
+    },
+    "PLA": {
+      "name": "Platypus at Yungaburra",
+      "icon": "🦦",
+      "blurb": "Shy platypus surfacing at dawn and dusk in Peterson Creek.",
+      "at": [
+        -17.27,
+        145.58
+      ]
+    },
+    "LAK": {
+      "name": "Lake Eacham",
+      "icon": "🏞️",
+      "blurb": "A volcanic crater lake ringed by rainforest, perfect for swimming.",
+      "at": [
+        -17.286,
+        145.63
+      ]
+    },
+    "MAL": {
+      "name": "Mareeba coffee",
+      "icon": "☕",
+      "blurb": "Coffee plantations and tastings on the Tablelands.",
+      "at": [
+        -16.99,
+        145.42
+      ]
+    },
+    "BAL": {
+      "name": "Hot-air balloon",
+      "icon": "🎈",
+      "blurb": "A balloon flight at dawn over the Tablelands' farms and kangaroos.",
+      "at": [
+        -16.99,
+        145.43
+      ]
+    },
+    "BAB": {
+      "name": "Babinda Boulders",
+      "icon": "🪨",
+      "blurb": "Clear creek pools between huge granite boulders.",
+      "at": [
+        -17.337,
+        145.87
+      ]
+    },
+    "JOS": {
+      "name": "Josephine Falls",
+      "icon": "💦",
+      "blurb": "A series of falls with a natural rock waterslide.",
+      "at": [
+        -17.433,
+        145.86
+      ]
+    },
+    "PAR": {
+      "name": "Paronella Park",
+      "icon": "🏰",
+      "blurb": "A crumbling Spanish-style castle built by an immigrant in the rainforest.",
+      "at": [
+        -17.675,
+        146.03
+      ]
+    },
+    "RAF": {
+      "name": "Tully River rafting",
+      "icon": "🚣",
+      "blurb": "Rafting grade-four rapids through the rainforest on the Tully River.",
+      "at": [
+        -17.85,
+        145.85
+      ]
+    },
+    "SKD": {
+      "name": "Skydiving",
+      "icon": "🪂",
+      "blurb": "A tandem skydive with views of the reef and rainforest.",
+      "at": [
+        -16.98,
+        145.77
+      ]
+    },
+    "$SKY": {
+      "name": "Skyrail Rainforest Cableway",
+      "icon": "🚡",
+      "blurb": "A cable car gliding over the rainforest canopy to Kuranda."
+    },
+    "$KSR": {
+      "name": "Kuranda Scenic Railway",
+      "icon": "🚂",
+      "blurb": "A heritage train climbing past waterfalls through the rainforest."
+    },
+    "$CAT": {
+      "name": "Reef catamaran",
+      "icon": "🛥️",
+      "blurb": "Fast catamarans to the reef and islands."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "A rental car for the coast road and the Tablelands."
+    }
+  }
+}

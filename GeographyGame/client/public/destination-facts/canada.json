@@ -1,0 +1,616 @@
+{
+  "deck": "canada",
+  "title": "Canada",
+  "tiles": {
+    "YVR": {
+      "name": "Vancouver Airport",
+      "icon": "✈️",
+      "blurb": "Vancouver's airport, with First Nations art throughout its halls.",
+      "at": [
+        49.1947,
+        -123.1792
+      ]
+    },
+    "STA": {
+      "name": "Stanley Park seawall",
+      "icon": "🚴",
+      "blurb": "A 10-kilometer path around a forested park jutting into the harbour.",
+      "at": [
+        49.3017,
+        -123.1417
+      ]
+    },
+    "GRI": {
+      "name": "Granville Island",
+      "icon": "🧺",
+      "blurb": "A former industrial island turned public market, theaters and artist studios.",
+      "at": [
+        49.2712,
+        -123.134
+      ]
+    },
+    "CAP": {
+      "name": "Capilano Suspension Bridge",
+      "icon": "🌉",
+      "blurb": "A swaying footbridge 70 meters above a canyon in the rainforest.",
+      "at": [
+        49.3429,
+        -123.1149
+      ]
+    },
+    "GRS": {
+      "name": "Grouse Mountain",
+      "icon": "🚡",
+      "blurb": "A mountain above Vancouver with grizzly bears, lumberjack shows and city views.",
+      "at": [
+        49.38,
+        -123.08
+      ]
+    },
+    "WHI": {
+      "name": "Whistler",
+      "icon": "⛷️",
+      "blurb": "North America's largest ski resort, linked by the Peak 2 Peak gondola.",
+      "at": [
+        50.1163,
+        -122.9574
+      ]
+    },
+    "SSG": {
+      "name": "Sea to Sky Gondola",
+      "icon": "🚠",
+      "blurb": "A gondola climbing above Howe Sound to a suspension bridge and trails.",
+      "at": [
+        49.676,
+        -123.156
+      ]
+    },
+    "VIC": {
+      "name": "Victoria",
+      "icon": "🏛️",
+      "blurb": "BC's capital, with a harbour framed by the parliament and the Empress Hotel.",
+      "at": [
+        48.4284,
+        -123.3656
+      ]
+    },
+    "BUT": {
+      "name": "Butchart Gardens",
+      "icon": "🌷",
+      "blurb": "Gardens built in an old limestone quarry, blooming since 1904.",
+      "at": [
+        48.5636,
+        -123.47
+      ]
+    },
+    "TOF": {
+      "name": "Tofino storm watching",
+      "icon": "🌊",
+      "blurb": "A surf town on the wild Pacific, where winter storms batter the coast.",
+      "at": [
+        49.153,
+        -125.9066
+      ]
+    },
+    "ORC": {
+      "name": "Orca watching",
+      "icon": "🐋",
+      "blurb": "Boat tours to see orcas in the Salish Sea.",
+      "at": [
+        48.5,
+        -123.2
+      ]
+    },
+    "OKA": {
+      "name": "Okanagan wineries",
+      "icon": "🍇",
+      "blurb": "Lakeside wineries in Canada's warmest, driest valley.",
+      "at": [
+        49.888,
+        -119.496
+      ]
+    },
+    "HGW": {
+      "name": "Haida Gwaii",
+      "icon": "🪶",
+      "blurb": "Remote islands of the Haida Nation, with totem poles and rainforest.",
+      "at": [
+        53.25,
+        -132.07
+      ]
+    },
+    "YYC": {
+      "name": "Calgary Airport",
+      "icon": "✈️",
+      "blurb": "Calgary's airport, the gateway to the Rockies.",
+      "at": [
+        51.1315,
+        -114.0106
+      ]
+    },
+    "STP": {
+      "name": "Calgary Stampede",
+      "icon": "🤠",
+      "blurb": "Ten days of rodeo, chuckwagon races and cowboy hats each July.",
+      "at": [
+        51.0375,
+        -114.0519
+      ]
+    },
+    "BAN": {
+      "name": "Banff",
+      "icon": "🏔️",
+      "blurb": "Canada's first national park and its mountain town.",
+      "at": [
+        51.1784,
+        -115.5708
+      ]
+    },
+    "LLO": {
+      "name": "Lake Louise",
+      "icon": "💎",
+      "blurb": "A turquoise lake below the Victoria Glacier.",
+      "at": [
+        51.4168,
+        -116.2165
+      ]
+    },
+    "MOR": {
+      "name": "Moraine Lake",
+      "icon": "🏞️",
+      "blurb": "A brilliant blue lake ringed by the Valley of the Ten Peaks.",
+      "at": [
+        51.3217,
+        -116.186
+      ]
+    },
+    "ICE": {
+      "name": "Icefields Parkway",
+      "icon": "🛣️",
+      "blurb": "A highway past glaciers, lakes and peaks between Lake Louise and Jasper.",
+      "at": [
+        51.7,
+        -116.5
+      ]
+    },
+    "COL": {
+      "name": "Columbia Icefield",
+      "icon": "🧊",
+      "blurb": "The largest icefield in the Rockies, toured in giant all-terrain buses.",
+      "at": [
+        52.22,
+        -117.226
+      ]
+    },
+    "JAS": {
+      "name": "Jasper",
+      "icon": "🦌",
+      "blurb": "A mountain town in the largest Rockies park, with dark skies.",
+      "at": [
+        52.8737,
+        -118.0814
+      ]
+    },
+    "MAL": {
+      "name": "Maligne Lake",
+      "icon": "🛶",
+      "blurb": "A long glacial lake with tiny Spirit Island, reached by boat.",
+      "at": [
+        52.72,
+        -117.64
+      ]
+    },
+    "EML": {
+      "name": "Emerald Lake, Yoho",
+      "icon": "💚",
+      "blurb": "A green lake with a lodge and canoes in Yoho National Park.",
+      "at": [
+        51.443,
+        -116.532
+      ]
+    },
+    "DRU": {
+      "name": "Drumheller dinosaurs",
+      "icon": "🦖",
+      "blurb": "Badlands rich in dinosaur fossils, with the Royal Tyrrell Museum.",
+      "at": [
+        51.463,
+        -112.715
+      ]
+    },
+    "CHU": {
+      "name": "Churchill polar bears",
+      "icon": "🐻‍❄️",
+      "blurb": "The polar bear capital of the world, where bears gather each fall to wait for sea ice.",
+      "at": [
+        58.7684,
+        -94.165
+      ]
+    },
+    "BEL": {
+      "name": "Churchill belugas",
+      "icon": "🐋",
+      "blurb": "Thousands of white beluga whales fill the Churchill River in summer.",
+      "at": [
+        58.78,
+        -94.2
+      ]
+    },
+    "WIN": {
+      "name": "Winnipeg's Forks",
+      "icon": "🏛️",
+      "blurb": "A meeting place of rivers for 6,000 years, now a market by the Human Rights museum.",
+      "at": [
+        49.888,
+        -97.131
+      ]
+    },
+    "YEL": {
+      "name": "Yellowknife northern lights",
+      "icon": "🌌",
+      "blurb": "One of the best places on Earth to see the aurora borealis.",
+      "at": [
+        62.454,
+        -114.3718
+      ]
+    },
+    "DAW": {
+      "name": "Dawson City",
+      "icon": "⛏️",
+      "blurb": "A Klondike gold rush town of wooden boardwalks and a gambling hall.",
+      "at": [
+        64.0601,
+        -139.433
+      ]
+    },
+    "KLU": {
+      "name": "Kluane",
+      "icon": "🏔️",
+      "blurb": "Canada's highest mountains and the largest non-polar icefields.",
+      "at": [
+        60.75,
+        -138.5
+      ]
+    },
+    "NAH": {
+      "name": "Nahanni",
+      "icon": "💦",
+      "blurb": "A remote wilderness river with Virginia Falls, twice as high as Niagara.",
+      "at": [
+        61.6,
+        -125.7
+      ]
+    },
+    "YYZ": {
+      "name": "Toronto Pearson Airport",
+      "icon": "✈️",
+      "blurb": "Canada's busiest airport.",
+      "at": [
+        43.6777,
+        -79.6248
+      ]
+    },
+    "CNT": {
+      "name": "CN Tower",
+      "icon": "🗼",
+      "blurb": "A 553-meter tower with a glass floor and an outdoor edge walk.",
+      "at": [
+        43.6426,
+        -79.3871
+      ]
+    },
+    "STL": {
+      "name": "St Lawrence Market",
+      "icon": "🥪",
+      "blurb": "A historic market famous for its peameal bacon sandwich.",
+      "at": [
+        43.6487,
+        -79.3715
+      ]
+    },
+    "DIS": {
+      "name": "Distillery District",
+      "icon": "🏭",
+      "blurb": "Victorian distillery buildings turned into a car-free arts district.",
+      "at": [
+        43.6503,
+        -79.3596
+      ]
+    },
+    "ROM": {
+      "name": "Royal Ontario Museum",
+      "icon": "🦕",
+      "blurb": "Canada's largest museum, with dinosaurs and a crystal-shaped wing.",
+      "at": [
+        43.6677,
+        -79.3948
+      ]
+    },
+    "HOC": {
+      "name": "Hockey Hall of Fame",
+      "icon": "🏒",
+      "blurb": "Home of the Stanley Cup and hockey memorabilia.",
+      "at": [
+        43.6473,
+        -79.3774
+      ]
+    },
+    "NIA": {
+      "name": "Niagara Falls",
+      "icon": "🌊",
+      "blurb": "The Horseshoe Falls, explored by boat into the spray.",
+      "at": [
+        43.0896,
+        -79.0849
+      ]
+    },
+    "NOL": {
+      "name": "Niagara-on-the-Lake",
+      "icon": "🍷",
+      "blurb": "A pretty town of icewine wineries and summer theater.",
+      "at": [
+        43.255,
+        -79.071
+      ]
+    },
+    "OTT": {
+      "name": "Ottawa's Parliament Hill",
+      "icon": "🏛️",
+      "blurb": "Gothic Revival parliament buildings on a bluff above the river.",
+      "at": [
+        45.4236,
+        -75.7009
+      ]
+    },
+    "RID": {
+      "name": "Rideau Canal",
+      "icon": "⛸️",
+      "blurb": "A UNESCO canal that becomes the world's largest skating rink in winter.",
+      "at": [
+        45.415,
+        -75.688
+      ]
+    },
+    "ALG": {
+      "name": "Algonquin Park canoe",
+      "icon": "🛶",
+      "blurb": "A park of lakes and forests, explored by canoe with moose and loons.",
+      "at": [
+        45.55,
+        -78.5
+      ]
+    },
+    "THO": {
+      "name": "Thousand Islands",
+      "icon": "🏝️",
+      "blurb": "Over 1,800 islands in the St Lawrence River, some with a single house.",
+      "at": [
+        44.33,
+        -76.16
+      ]
+    },
+    "TOB": {
+      "name": "Tobermory",
+      "icon": "🚢",
+      "blurb": "Clear water over shipwrecks, and the rock pillars of Flowerpot Island.",
+      "at": [
+        45.256,
+        -81.664
+      ]
+    },
+    "YUL": {
+      "name": "Montreal Airport",
+      "icon": "✈️",
+      "blurb": "Montreal's airport, Trudeau.",
+      "at": [
+        45.4706,
+        -73.7408
+      ]
+    },
+    "OMT": {
+      "name": "Old Montreal",
+      "icon": "⛪",
+      "blurb": "Cobbled streets, Notre-Dame Basilica and the old port.",
+      "at": [
+        45.5075,
+        -73.5544
+      ]
+    },
+    "MTR": {
+      "name": "Mount Royal",
+      "icon": "🌳",
+      "blurb": "The hill that gives Montreal its name, with a lookout and a cross.",
+      "at": [
+        45.5048,
+        -73.5874
+      ]
+    },
+    "BAG": {
+      "name": "Montreal bagels and poutine",
+      "icon": "🥯",
+      "blurb": "Wood-fired bagels and poutine, fries with cheese curds and gravy.",
+      "at": [
+        45.523,
+        -73.6
+      ]
+    },
+    "QUE": {
+      "name": "Quebec City's old town",
+      "icon": "🏰",
+      "blurb": "North America's only walled city north of Mexico.",
+      "at": [
+        46.8139,
+        -71.208
+      ]
+    },
+    "FRO": {
+      "name": "Château Frontenac",
+      "icon": "🏨",
+      "blurb": "A castle hotel, said to be the world's most photographed.",
+      "at": [
+        46.8121,
+        -71.2051
+      ]
+    },
+    "MOT": {
+      "name": "Montmorency Falls",
+      "icon": "💦",
+      "blurb": "A waterfall higher than Niagara, crossed by a suspension bridge.",
+      "at": [
+        46.8906,
+        -71.147
+      ]
+    },
+    "CAR": {
+      "name": "Winter Carnival",
+      "icon": "⛄",
+      "blurb": "Ice sculptures, canoe races on the frozen river and Bonhomme the snowman.",
+      "at": [
+        46.807,
+        -71.214
+      ]
+    },
+    "TRE": {
+      "name": "Mont-Tremblant",
+      "icon": "⛷️",
+      "blurb": "A colorful ski village in the Laurentians.",
+      "at": [
+        46.21,
+        -74.585
+      ]
+    },
+    "TAD": {
+      "name": "Tadoussac whales",
+      "icon": "🐋",
+      "blurb": "Where the Saguenay fjord meets the St Lawrence and whales feed.",
+      "at": [
+        48.146,
+        -69.716
+      ]
+    },
+    "GAS": {
+      "name": "Gaspé and Percé Rock",
+      "icon": "🪨",
+      "blurb": "A huge limestone rock with an arch, off a fishing village.",
+      "at": [
+        48.525,
+        -64.204
+      ]
+    },
+    "HFX": {
+      "name": "Halifax",
+      "icon": "⚓",
+      "blurb": "A harbour city with a star fort and the Titanic's graves.",
+      "at": [
+        44.6488,
+        -63.5752
+      ]
+    },
+    "PEG": {
+      "name": "Peggy's Cove",
+      "icon": "🗼",
+      "blurb": "A fishing village and lighthouse on granite rocks.",
+      "at": [
+        44.492,
+        -63.918
+      ]
+    },
+    "CAB": {
+      "name": "Cabot Trail",
+      "icon": "🛣️",
+      "blurb": "A road looping around Cape Breton's highlands and coast.",
+      "at": [
+        46.75,
+        -60.65
+      ]
+    },
+    "FUN": {
+      "name": "Bay of Fundy tides",
+      "icon": "🌊",
+      "blurb": "The world's highest tides, rising up to 16 meters.",
+      "at": [
+        45.817,
+        -64.578
+      ]
+    },
+    "PEI": {
+      "name": "Prince Edward Island",
+      "icon": "🦞",
+      "blurb": "Red sand beaches, lobster suppers and Anne of Green Gables.",
+      "at": [
+        46.25,
+        -63.13
+      ]
+    },
+    "GRO": {
+      "name": "Gros Morne",
+      "icon": "⛰️",
+      "blurb": "Fjords and tablelands of the Earth's mantle, a UNESCO site.",
+      "at": [
+        49.59,
+        -57.8
+      ]
+    },
+    "STJ": {
+      "name": "St John's",
+      "icon": "🏘️",
+      "blurb": "North America's oldest city, with rows of colorful houses.",
+      "at": [
+        47.5615,
+        -52.7126
+      ]
+    },
+    "ICB": {
+      "name": "Iceberg Alley",
+      "icon": "🧊",
+      "blurb": "Icebergs from Greenland drift down Newfoundland's coast in spring.",
+      "at": [
+        49.65,
+        -54.76
+      ]
+    },
+    "HCK": {
+      "name": "Hockey game",
+      "icon": "🏒",
+      "blurb": "An NHL game, Canada's national obsession.",
+      "at": [
+        43.6435,
+        -79.3791
+      ]
+    },
+    "MAP": {
+      "name": "Sugar shack",
+      "icon": "🍁",
+      "blurb": "A spring feast at a cabane à sucre, with maple taffy on snow.",
+      "at": [
+        45.6,
+        -73.3
+      ]
+    },
+    "$VIA": {
+      "name": "VIA Rail",
+      "icon": "🚆",
+      "blurb": "Canada's passenger railway, including the cross-country Canadian."
+    },
+    "$RMR": {
+      "name": "Rocky Mountaineer",
+      "icon": "🚂",
+      "blurb": "A luxury train with glass-domed cars through the Rockies."
+    },
+    "$BCF": {
+      "name": "BC Ferries",
+      "icon": "⛴️",
+      "blurb": "Ferries between Vancouver and Vancouver Island."
+    },
+    "$FLP": {
+      "name": "Floatplane",
+      "icon": "🛩️",
+      "blurb": "Floatplanes connect harbours and remote lakes."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Flights cover Canada's enormous distances."
+    }
+  }
+}

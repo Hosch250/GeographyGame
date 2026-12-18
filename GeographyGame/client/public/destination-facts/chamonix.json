@@ -1,0 +1,508 @@
+{
+  "deck": "chamonix",
+  "title": "Chamonix",
+  "tiles": {
+    "CTR": {
+      "name": "Chamonix town centre",
+      "icon": "🏘️",
+      "blurb": "A lively mountain town of painted hotels and cafés beneath the Mont Blanc massif.",
+      "at": [
+        45.9237,
+        6.8694
+      ]
+    },
+    "ALP": {
+      "name": "Musée Alpin",
+      "icon": "🏛️",
+      "blurb": "A museum of mountaineering history in a former palace hotel.",
+      "at": [
+        45.9245,
+        6.8705
+      ]
+    },
+    "CRY": {
+      "name": "Crystal Museum",
+      "icon": "💎",
+      "blurb": "Quartz, fluorite and other crystals collected from the massif by local hunters.",
+      "at": [
+        45.923,
+        6.868
+      ]
+    },
+    "CHU": {
+      "name": "Church of Saint-Michel",
+      "icon": "⛪",
+      "blurb": "The town's Baroque-style parish church with a tall bell tower.",
+      "at": [
+        45.924,
+        6.8715
+      ]
+    },
+    "STA": {
+      "name": "Statue of Balmat and de Saussure",
+      "icon": "🗿",
+      "blurb": "A statue of Balmat pointing de Saussure to the summit he first climbed in 1786.",
+      "at": [
+        45.9232,
+        6.8692
+      ]
+    },
+    "FON": {
+      "name": "Fondue and raclette",
+      "icon": "🧀",
+      "blurb": "Savoyard cheese dishes: fondue, raclette and tartiflette.",
+      "at": [
+        45.9225,
+        6.869
+      ]
+    },
+    "APR": {
+      "name": "Après-ski",
+      "icon": "🍻",
+      "blurb": "Bars fill as skiers come down from the slopes in the late afternoon.",
+      "at": [
+        45.922,
+        6.87
+      ]
+    },
+    "SPA": {
+      "name": "QC Terme spa",
+      "icon": "♨️",
+      "blurb": "An Italian-style spa with outdoor pools facing Mont Blanc.",
+      "at": [
+        45.918,
+        6.864
+      ]
+    },
+    "GOL": {
+      "name": "Golf de Chamonix",
+      "icon": "⛳",
+      "blurb": "An 18-hole golf course facing the Aiguilles and glaciers.",
+      "at": [
+        45.945,
+        6.89
+      ]
+    },
+    "LAC": {
+      "name": "Lac des Gaillands climbing",
+      "icon": "🧗",
+      "blurb": "Climbing crags beside a small lake with views of Mont Blanc.",
+      "at": [
+        45.915,
+        6.855
+      ]
+    },
+    "AIG": {
+      "name": "Aiguille du Midi",
+      "icon": "🚠",
+      "blurb": "A cable car climbs 2,800 meters to a needle summit at 3,842 meters.",
+      "at": [
+        45.8786,
+        6.8873
+      ]
+    },
+    "VID": {
+      "name": "Step into the Void",
+      "icon": "🫣",
+      "blurb": "A glass box hanging over a 1,000-meter drop at the top of the Aiguille du Midi.",
+      "at": [
+        45.8788,
+        6.8875
+      ]
+    },
+    "PHE": {
+      "name": "Panoramic Mont-Blanc gondola to Helbronner",
+      "icon": "🚡",
+      "blurb": "A gondola across the glaciers to Italy's Helbronner Point.",
+      "at": [
+        45.844,
+        6.93
+      ]
+    },
+    "VBL": {
+      "name": "Vallée Blanche off-piste",
+      "icon": "⛷️",
+      "blurb": "A 20-kilometer guided ski descent across glaciers from the Aiguille du Midi.",
+      "at": [
+        45.88,
+        6.93
+      ]
+    },
+    "MID": {
+      "name": "Plan de l'Aiguille to Montenvers walk",
+      "icon": "🥾",
+      "blurb": "A balcony trail across the mountainside from Plan de l'Aiguille to the Mer de Glace.",
+      "at": [
+        45.895,
+        6.89
+      ]
+    },
+    "MER": {
+      "name": "Mer de Glace",
+      "icon": "🧊",
+      "blurb": "France's longest glacier, reached by a rack railway from town.",
+      "at": [
+        45.9,
+        6.93
+      ]
+    },
+    "ICE": {
+      "name": "Ice grotto",
+      "icon": "🕳️",
+      "blurb": "A cave carved into the Mer de Glace each year.",
+      "at": [
+        45.903,
+        6.925
+      ]
+    },
+    "GLA": {
+      "name": "Glaciorium",
+      "icon": "🏔️",
+      "blurb": "An exhibition on glaciers and climate at Montenvers.",
+      "at": [
+        45.93,
+        6.918
+      ]
+    },
+    "SIG": {
+      "name": "Signal Forbes",
+      "icon": "🌄",
+      "blurb": "A viewpoint above Montenvers with views down the glacier.",
+      "at": [
+        45.933,
+        6.92
+      ]
+    },
+    "BRE": {
+      "name": "Le Brévent",
+      "icon": "🚠",
+      "blurb": "A cable car to a peak facing Mont Blanc across the valley.",
+      "at": [
+        45.933,
+        6.838
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding from Planpraz",
+      "icon": "🪂",
+      "blurb": "Tandem paragliding flights from the mid-station of the Brévent.",
+      "at": [
+        45.929,
+        6.853
+      ]
+    },
+    "LBL": {
+      "name": "Lac Blanc",
+      "icon": "🏞️",
+      "blurb": "A lake at 2,352 meters reflecting Mont Blanc, reached by a popular hike.",
+      "at": [
+        45.98,
+        6.89
+      ]
+    },
+    "LCH": {
+      "name": "Lacs des Chéserys",
+      "icon": "💧",
+      "blurb": "Small alpine lakes below Lac Blanc, with views of the Aiguilles.",
+      "at": [
+        45.975,
+        6.9
+      ]
+    },
+    "FLE": {
+      "name": "La Flégère",
+      "icon": "🚡",
+      "blurb": "A ski and hiking area on the sunny side of the valley.",
+      "at": [
+        45.958,
+        6.884
+      ]
+    },
+    "GRM": {
+      "name": "Grands Montets",
+      "icon": "⛷️",
+      "blurb": "A high ski area of steep runs and glacier views.",
+      "at": [
+        45.97,
+        6.98
+      ]
+    },
+    "ARG": {
+      "name": "Argentière glacier",
+      "icon": "🧊",
+      "blurb": "A glacier tumbling down the valley above the village of Argentière.",
+      "at": [
+        45.95,
+        7
+      ]
+    },
+    "TOU": {
+      "name": "Le Tour and Balme",
+      "icon": "🐄",
+      "blurb": "Quiet meadows at the head of the valley near the Swiss border.",
+      "at": [
+        46,
+        6.95
+      ]
+    },
+    "ALB": {
+      "name": "Albert 1er hut",
+      "icon": "🛖",
+      "blurb": "A mountain refuge at 2,702 meters beside the Tour Glacier.",
+      "at": [
+        45.99,
+        7.01
+      ]
+    },
+    "VAL": {
+      "name": "Vallorcine",
+      "icon": "🌲",
+      "blurb": "A peaceful village beyond the Col des Montets.",
+      "at": [
+        46.03,
+        6.93
+      ]
+    },
+    "HOU": {
+      "name": "Les Houches",
+      "icon": "🏔️",
+      "blurb": "A village at the foot of the valley with family ski runs.",
+      "at": [
+        45.89,
+        6.8
+      ]
+    },
+    "MAP": {
+      "name": "Merlet animal park",
+      "icon": "🦌",
+      "blurb": "Ibex, chamois and marmots in an animal park facing Mont Blanc.",
+      "at": [
+        45.896,
+        6.814
+      ]
+    },
+    "CHR": {
+      "name": "Christ-Roi statue",
+      "icon": "✝️",
+      "blurb": "A large statue of Christ above Les Houches.",
+      "at": [
+        45.885,
+        6.79
+      ]
+    },
+    "PRA": {
+      "name": "Prarion",
+      "icon": "🌄",
+      "blurb": "A grassy summit reached by cable car, with views of the Mont Blanc massif.",
+      "at": [
+        45.87,
+        6.76
+      ]
+    },
+    "NID": {
+      "name": "Nid d'Aigle on the Mont Blanc Tramway",
+      "icon": "🚂",
+      "blurb": "France's highest railway, ending at 2,372 meters at the foot of the Bionnassay Glacier.",
+      "at": [
+        45.858,
+        6.815
+      ]
+    },
+    "SKI": {
+      "name": "Skiing",
+      "icon": "⛷️",
+      "blurb": "Skiing among some of the most dramatic peaks in the Alps.",
+      "at": [
+        45.933,
+        6.84
+      ]
+    },
+    "SKT": {
+      "name": "Ski touring",
+      "icon": "🎿",
+      "blurb": "Climb up on skis with skins and ski down untracked slopes.",
+      "at": [
+        45.96,
+        6.97
+      ]
+    },
+    "ALI": {
+      "name": "Alpine climbing course",
+      "icon": "🧗",
+      "blurb": "A course with a guide in ice axe and crampon techniques.",
+      "at": [
+        45.923,
+        6.87
+      ]
+    },
+    "VIA": {
+      "name": "Via ferrata",
+      "icon": "🧗",
+      "blurb": "Iron ladders and cables up cliffs above the valley.",
+      "at": [
+        45.96,
+        6.93
+      ]
+    },
+    "CAN": {
+      "name": "Canyoning",
+      "icon": "💦",
+      "blurb": "Jumping, sliding and abseiling down mountain streams.",
+      "at": [
+        45.9,
+        6.8
+      ]
+    },
+    "RAF": {
+      "name": "Rafting on the Arve",
+      "icon": "🚣",
+      "blurb": "Whitewater rafting on the glacier-fed Arve River.",
+      "at": [
+        45.91,
+        6.85
+      ]
+    },
+    "ICL": {
+      "name": "Ice climbing",
+      "icon": "🧊",
+      "blurb": "Climbing frozen waterfalls with ice axes.",
+      "at": [
+        45.95,
+        6.98
+      ]
+    },
+    "MTB": {
+      "name": "Mountain biking",
+      "icon": "🚵",
+      "blurb": "Lift-assisted downhill trails through forest and meadow.",
+      "at": [
+        45.89,
+        6.81
+      ]
+    },
+    "MBS": {
+      "name": "Mont Blanc summit",
+      "icon": "🏔️",
+      "blurb": "A two-day guided climb to the roof of Western Europe, 4,806 meters.",
+      "at": [
+        45.8326,
+        6.8652
+      ]
+    },
+    "HUT": {
+      "name": "Night in a refuge",
+      "icon": "🛖",
+      "blurb": "A night in a mountain refuge, with a shared dinner and dawn start.",
+      "at": [
+        45.86,
+        6.82
+      ]
+    },
+    "LUG": {
+      "name": "Alpine Coaster luge",
+      "icon": "🛷",
+      "blurb": "A summer and winter coaster running down the forest slopes.",
+      "at": [
+        45.915,
+        6.86
+      ]
+    },
+    "COU": {
+      "name": "Courmayeur, Italy",
+      "icon": "🍝",
+      "blurb": "An Italian ski town through the tunnel, with pasta and espresso.",
+      "at": [
+        45.793,
+        6.972
+      ]
+    },
+    "AOS": {
+      "name": "Aosta",
+      "icon": "🏛️",
+      "blurb": "A Roman city in the Italian Alps, with an arch and theater.",
+      "at": [
+        45.737,
+        7.32
+      ]
+    },
+    "MAR": {
+      "name": "Martigny, Switzerland",
+      "icon": "🍷",
+      "blurb": "A Swiss town of Roman ruins, vineyards and Saint Bernard dogs.",
+      "at": [
+        46.1,
+        7.07
+      ]
+    },
+    "ZER": {
+      "name": "Zermatt and the Matterhorn",
+      "icon": "🗻",
+      "blurb": "A car-free Swiss village beneath the pyramid of the Matterhorn.",
+      "at": [
+        46.0207,
+        7.7491
+      ]
+    },
+    "ANN": {
+      "name": "Annecy",
+      "icon": "🛶",
+      "blurb": "A canal-laced old town on a clear blue Alpine lake.",
+      "at": [
+        45.8992,
+        6.1294
+      ]
+    },
+    "MEG": {
+      "name": "Megève",
+      "icon": "🏔️",
+      "blurb": "An elegant ski village built by the Rothschilds.",
+      "at": [
+        45.857,
+        6.618
+      ]
+    },
+    "SGE": {
+      "name": "Saint-Gervais thermal baths",
+      "icon": "♨️",
+      "blurb": "A spa of thermal baths at the gateway to Mont Blanc.",
+      "at": [
+        45.89,
+        6.71
+      ]
+    },
+    "GVA": {
+      "name": "Geneva Airport",
+      "icon": "✈️",
+      "blurb": "The airport for Chamonix, an hour's drive away.",
+      "at": [
+        46.2381,
+        6.109
+      ]
+    },
+    "$MBE": {
+      "name": "Mont Blanc Express",
+      "icon": "🚆",
+      "blurb": "A mountain train from Saint-Gervais through Chamonix to Switzerland."
+    },
+    "$MOT": {
+      "name": "Montenvers rack railway",
+      "icon": "🚂",
+      "blurb": "A red rack railway to the Mer de Glace."
+    },
+    "$TMB": {
+      "name": "Mont Blanc Tramway",
+      "icon": "🚂",
+      "blurb": "France's highest railway, climbing to the Nid d'Aigle."
+    },
+    "$BUS": {
+      "name": "Chamonix bus",
+      "icon": "🚌",
+      "blurb": "Free buses run up and down the valley."
+    },
+    "$TUN": {
+      "name": "Mont Blanc Tunnel",
+      "icon": "🚇",
+      "blurb": "An 11-kilometer road tunnel beneath Mont Blanc to Italy."
+    }
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "deck": "cameroon",
+  "title": "Cameroon",
+  "tiles": {
+    "DLA": {
+      "name": "Douala Airport",
+      "icon": "✈️",
+      "blurb": "Douala's international airport, Cameroon's main gateway.",
+      "at": [
+        4.0061,
+        9.7195
+      ]
+    },
+    "DOU": {
+      "name": "Doual'art and public art",
+      "icon": "🎨",
+      "blurb": "An art center whose public sculptures are scattered across Douala.",
+      "at": [
+        4.045,
+        9.695
+      ]
+    },
+    "MAR": {
+      "name": "Marché des Fleurs",
+      "icon": "🌺",
+      "blurb": "Douala's market of flowers and crafts.",
+      "at": [
+        4.047,
+        9.705
+      ]
+    },
+    "PAL": {
+      "name": "Pagode palace",
+      "icon": "🏯",
+      "blurb": "The pagoda-style palace of the Duala king, built in 1905.",
+      "at": [
+        4.042,
+        9.692
+      ]
+    },
+    "BON": {
+      "name": "Bonanjo",
+      "icon": "🏛️",
+      "blurb": "The colonial administrative quarter of Douala.",
+      "at": [
+        4.04,
+        9.69
+      ]
+    },
+    "NDO": {
+      "name": "Ndolé lunch",
+      "icon": "🥬",
+      "blurb": "The national dish of bitterleaf stewed with peanuts and meat.",
+      "at": [
+        4.05,
+        9.71
+      ]
+    },
+    "MAK": {
+      "name": "Makossa club",
+      "icon": "🎶",
+      "blurb": "Dancing to makossa, Douala's own music.",
+      "at": [
+        4.055,
+        9.715
+      ]
+    },
+    "WOU": {
+      "name": "Wouri estuary",
+      "icon": "🛶",
+      "blurb": "Mangroves and fishing villages of the Wouri estuary.",
+      "at": [
+        4.05,
+        9.65
+      ]
+    },
+    "EKO": {
+      "name": "Ekom-Nkam Falls",
+      "icon": "💦",
+      "blurb": "Waterfalls in the forest where Tarzan was filmed.",
+      "at": [
+        5.07,
+        10.04
+      ]
+    },
+    "MAN": {
+      "name": "Manengouba twin crater lakes",
+      "icon": "🌋",
+      "blurb": "Twin crater lakes, one green and one blue, said to be male and female.",
+      "at": [
+        5.03,
+        9.83
+      ]
+    },
+    "NSI": {
+      "name": "Nsimalen Airport",
+      "icon": "✈️",
+      "blurb": "Yaoundé's airport.",
+      "at": [
+        3.7225,
+        11.5533
+      ]
+    },
+    "REU": {
+      "name": "Reunification Monument",
+      "icon": "🗿",
+      "blurb": "A spiral monument celebrating the reunion of the two Cameroons.",
+      "at": [
+        3.88,
+        11.51
+      ]
+    },
+    "MUS": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "The national museum in a former presidential palace.",
+      "at": [
+        3.865,
+        11.516
+      ]
+    },
+    "MFO": {
+      "name": "Mont Fébé",
+      "icon": "⛰️",
+      "blurb": "A hill above Yaoundé with views over the city.",
+      "at": [
+        3.9,
+        11.49
+      ]
+    },
+    "BEN": {
+      "name": "Benedictine Museum",
+      "icon": "🗿",
+      "blurb": "A monastery museum of Cameroonian art.",
+      "at": [
+        3.897,
+        11.495
+      ]
+    },
+    "MAC": {
+      "name": "Marché Mokolo",
+      "icon": "🧺",
+      "blurb": "Yaoundé's biggest market.",
+      "at": [
+        3.878,
+        11.498
+      ]
+    },
+    "MEF": {
+      "name": "Mefou primate sanctuary",
+      "icon": "🦍",
+      "blurb": "A sanctuary of rescued gorillas and chimpanzees.",
+      "at": [
+        3.62,
+        11.58
+      ]
+    },
+    "EBO": {
+      "name": "Ebogo",
+      "icon": "🛶",
+      "blurb": "Canoe trips on the Nyong river through forest.",
+      "at": [
+        3.4,
+        11.47
+      ]
+    },
+    "AKO": {
+      "name": "Mount Akok",
+      "icon": "⛰️",
+      "blurb": "A granite peak in the forest near Yaoundé.",
+      "at": [
+        3.96,
+        11.45
+      ]
+    },
+    "BUE": {
+      "name": "Buea",
+      "icon": "🏘️",
+      "blurb": "The old German capital on the slopes of Mount Cameroon.",
+      "at": [
+        4.155,
+        9.243
+      ]
+    },
+    "CAM": {
+      "name": "Mount Cameroon",
+      "icon": "🌋",
+      "blurb": "West Africa's highest peak, an active volcano.",
+      "at": [
+        4.217,
+        9.17
+      ]
+    },
+    "LIM": {
+      "name": "Limbe",
+      "icon": "🏖️",
+      "blurb": "A seaside town of black sand beaches.",
+      "at": [
+        4.022,
+        9.195
+      ]
+    },
+    "BOT": {
+      "name": "Limbe Botanic Garden",
+      "icon": "🌳",
+      "blurb": "Botanical gardens founded by the Germans in 1892.",
+      "at": [
+        4.013,
+        9.205
+      ]
+    },
+    "WIL": {
+      "name": "Limbe Wildlife Centre",
+      "icon": "🦍",
+      "blurb": "A rescue center for primates.",
+      "at": [
+        4.017,
+        9.21
+      ]
+    },
+    "BLA": {
+      "name": "Black sand beaches",
+      "icon": "🏖️",
+      "blurb": "Beaches of volcanic sand.",
+      "at": [
+        4.03,
+        9.16
+      ]
+    },
+    "SEM": {
+      "name": "Seme beach",
+      "icon": "🌊",
+      "blurb": "A beach resort below the volcano.",
+      "at": [
+        4.07,
+        9.08
+      ]
+    },
+    "KOR": {
+      "name": "Korup",
+      "icon": "🌿",
+      "blurb": "One of Africa's oldest rainforests.",
+      "at": [
+        5,
+        8.85
+      ]
+    },
+    "LOB": {
+      "name": "Lake Barombi Mbo",
+      "icon": "🏞️",
+      "blurb": "A crater lake surrounded by forest.",
+      "at": [
+        4.66,
+        9.4
+      ]
+    },
+    "TEA": {
+      "name": "Tole tea estate",
+      "icon": "🍵",
+      "blurb": "Tea plantations on the mountain.",
+      "at": [
+        4.12,
+        9.26
+      ]
+    },
+    "KRI": {
+      "name": "Kribi",
+      "icon": "🏖️",
+      "blurb": "A beach town of fresh fish and palms.",
+      "at": [
+        2.94,
+        9.91
+      ]
+    },
+    "LOE": {
+      "name": "Lobé Falls",
+      "icon": "💦",
+      "blurb": "Waterfalls that tumble straight into the sea.",
+      "at": [
+        2.88,
+        9.9
+      ]
+    },
+    "EBD": {
+      "name": "Ebodjé turtles",
+      "icon": "🐢",
+      "blurb": "A village protecting nesting sea turtles.",
+      "at": [
+        2.57,
+        9.83
+      ]
+    },
+    "BAG": {
+      "name": "Bagyeli village",
+      "icon": "🛖",
+      "blurb": "A forest village of the Bagyeli people.",
+      "at": [
+        2.8,
+        10
+      ]
+    },
+    "CAP": {
+      "name": "Campo Ma'an",
+      "icon": "🐘",
+      "blurb": "A rainforest park of forest elephants and gorillas.",
+      "at": [
+        2.4,
+        10.1
+      ]
+    },
+    "GRB": {
+      "name": "Grand Batanga",
+      "icon": "🏖️",
+      "blurb": "A quiet beach south of Kribi.",
+      "at": [
+        2.86,
+        9.89
+      ]
+    },
+    "DJA": {
+      "name": "Dja Faunal Reserve",
+      "icon": "🌳",
+      "blurb": "A UNESCO rainforest reserve.",
+      "at": [
+        3.2,
+        13
+      ]
+    },
+    "LBK": {
+      "name": "Lobéké",
+      "icon": "🦍",
+      "blurb": "A remote park of gorillas and forest elephants.",
+      "at": [
+        2.25,
+        15.8
+      ]
+    },
+    "BAF": {
+      "name": "Bafoussam",
+      "icon": "🏘️",
+      "blurb": "The main town of the western highlands.",
+      "at": [
+        5.4778,
+        10.4176
+      ]
+    },
+    "FOU": {
+      "name": "Foumban",
+      "icon": "👑",
+      "blurb": "The royal city of the Bamoun kingdom.",
+      "at": [
+        5.727,
+        10.9
+      ]
+    },
+    "SUL": {
+      "name": "Sultan's Palace",
+      "icon": "🏰",
+      "blurb": "The palace of the Bamoun sultan, with a museum.",
+      "at": [
+        5.728,
+        10.899
+      ]
+    },
+    "ART": {
+      "name": "Artisans' Street",
+      "icon": "🔨",
+      "blurb": "A street of bronze casters and woodcarvers.",
+      "at": [
+        5.724,
+        10.903
+      ]
+    },
+    "BAN": {
+      "name": "Bandjoun chiefdom",
+      "icon": "🛖",
+      "blurb": "A royal chiefdom with a tall thatched hut.",
+      "at": [
+        5.38,
+        10.41
+      ]
+    },
+    "BAM": {
+      "name": "Bamenda",
+      "icon": "🏘️",
+      "blurb": "The main city of the northwest highlands.",
+      "at": [
+        5.9597,
+        10.146
+      ]
+    },
+    "RIN": {
+      "name": "Ring Road",
+      "icon": "🛣️",
+      "blurb": "A loop road through the grassfields.",
+      "at": [
+        6.2,
+        10.4
+      ]
+    },
+    "BAU": {
+      "name": "Bafut Palace",
+      "icon": "👑",
+      "blurb": "A traditional palace of the Fon of Bafut.",
+      "at": [
+        6.09,
+        10.1
+      ]
+    },
+    "NYO": {
+      "name": "Lake Nyos",
+      "icon": "🏞️",
+      "blurb": "A crater lake that released deadly gas in 1986.",
+      "at": [
+        6.438,
+        10.298
+      ]
+    },
+    "OKU": {
+      "name": "Lake Oku",
+      "icon": "🌲",
+      "blurb": "A mountain lake in a montane forest.",
+      "at": [
+        6.2,
+        10.46
+      ]
+    },
+    "DSC": {
+      "name": "Dschang",
+      "icon": "🏘️",
+      "blurb": "A highland town with a climate like Europe.",
+      "at": [
+        5.45,
+        10.05
+      ]
+    },
+    "NGU": {
+      "name": "Ngondo festival",
+      "icon": "🛶",
+      "blurb": "The Duala water festival with canoe races.",
+      "at": [
+        4.04,
+        9.68
+      ]
+    },
+    "NGD": {
+      "name": "Ngaoundéré",
+      "icon": "🏘️",
+      "blurb": "The northern railway terminus.",
+      "at": [
+        7.327,
+        13.584
+      ]
+    },
+    "TIS": {
+      "name": "Lake Tison",
+      "icon": "🏞️",
+      "blurb": "A crater lake.",
+      "at": [
+        7.25,
+        13.58
+      ]
+    },
+    "GAR": {
+      "name": "Garoua",
+      "icon": "🛶",
+      "blurb": "A river town on the Bénoué.",
+      "at": [
+        9.3,
+        13.4
+      ]
+    },
+    "BEO": {
+      "name": "Bénoué",
+      "icon": "🦛",
+      "blurb": "A savanna park of hippos and antelope.",
+      "at": [
+        8.3,
+        13.85
+      ]
+    },
+    "RHU": {
+      "name": "Rhumsiki",
+      "icon": "🏘️",
+      "blurb": "A village among volcanic plugs.",
+      "at": [
+        10.5,
+        13.6
+      ]
+    },
+    "MAD": {
+      "name": "Mandara Mountains",
+      "icon": "⛰️",
+      "blurb": "Mountains of terraced villages.",
+      "at": [
+        10.6,
+        13.8
+      ]
+    },
+    "KAP": {
+      "name": "Kapsiki peaks",
+      "icon": "🗻",
+      "blurb": "Volcanic spires rising from the plain.",
+      "at": [
+        10.51,
+        13.61
+      ]
+    },
+    "MAO": {
+      "name": "Maroua",
+      "icon": "🏘️",
+      "blurb": "The Far North's capital.",
+      "at": [
+        10.591,
+        14.316
+      ]
+    },
+    "WAZ": {
+      "name": "Waza",
+      "icon": "🐘",
+      "blurb": "A savanna park of elephants.",
+      "at": [
+        11.2,
+        14.6
+      ]
+    },
+    "$BUS": {
+      "name": "Agency bus",
+      "icon": "🚌",
+      "blurb": "Agency buses between cities."
+    },
+    "$MOT": {
+      "name": "Moto-taxi",
+      "icon": "🏍️",
+      "blurb": "Motorbike taxis."
+    },
+    "$CAM": {
+      "name": "Camrail sleeper",
+      "icon": "🚂",
+      "blurb": "The sleeper train north."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights."
+    }
+  }
+}

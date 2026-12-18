@@ -1,0 +1,580 @@
+{
+  "deck": "kazakhstan",
+  "title": "Kazakhstan",
+  "tiles": {
+    "ALA": {
+      "name": "Almaty Airport",
+      "icon": "✈️",
+      "blurb": "Kazakhstan's busiest airport, north of Almaty.",
+      "at": [
+        43.3521,
+        77.0405
+      ]
+    },
+    "ZEN": {
+      "name": "Zenkov Cathedral",
+      "icon": "⛪",
+      "blurb": "A pastel wooden cathedral built in 1907 without nails, surviving a major earthquake.",
+      "at": [
+        43.2588,
+        76.953
+      ]
+    },
+    "PAN": {
+      "name": "Panfilov Park",
+      "icon": "🌳",
+      "blurb": "A leafy park with a memorial to the Panfilov guardsmen of World War II.",
+      "at": [
+        43.2585,
+        76.955
+      ]
+    },
+    "GRE": {
+      "name": "Green Bazaar",
+      "icon": "🥒",
+      "blurb": "Almaty's main market of dried fruit, horse meat and Korean salads.",
+      "at": [
+        43.263,
+        76.95
+      ]
+    },
+    "KOK": {
+      "name": "Kok-Tobe cable car",
+      "icon": "🚡",
+      "blurb": "A cable car up a hill with a TV tower and a Beatles statue.",
+      "at": [
+        43.233,
+        76.976
+      ]
+    },
+    "ARB": {
+      "name": "Arbat",
+      "icon": "🚶",
+      "blurb": "A pedestrian street of buskers and artists.",
+      "at": [
+        43.256,
+        76.942
+      ]
+    },
+    "CEN": {
+      "name": "Central State Museum",
+      "icon": "🏺",
+      "blurb": "Kazakhstan's main history museum, with nomad gold.",
+      "at": [
+        43.235,
+        76.95
+      ]
+    },
+    "MED": {
+      "name": "Medeu",
+      "icon": "⛸️",
+      "blurb": "A high-altitude skating rink where many speed records were set.",
+      "at": [
+        43.158,
+        77.059
+      ]
+    },
+    "SHY": {
+      "name": "Shymbulak",
+      "icon": "⛷️",
+      "blurb": "A ski resort above Medeu, reached by gondola.",
+      "at": [
+        43.128,
+        77.08
+      ]
+    },
+    "BIG": {
+      "name": "Big Almaty Lake",
+      "icon": "💎",
+      "blurb": "A turquoise lake at 2,500 meters.",
+      "at": [
+        43.05,
+        76.985
+      ]
+    },
+    "BES": {
+      "name": "Beshbarmak dinner",
+      "icon": "🍖",
+      "blurb": "The national dish of boiled meat on flat noodles.",
+      "at": [
+        43.25,
+        76.93
+      ]
+    },
+    "APP": {
+      "name": "Apple orchards",
+      "icon": "🍎",
+      "blurb": "The birthplace of the apple, whose wild forests grow nearby.",
+      "at": [
+        43.22,
+        76.96
+      ]
+    },
+    "KUM": {
+      "name": "Kumis tasting",
+      "icon": "🥛",
+      "blurb": "Fermented mare's milk, sour and fizzy.",
+      "at": [
+        43.264,
+        76.952
+      ]
+    },
+    "ARA": {
+      "name": "Arasan baths",
+      "icon": "♨️",
+      "blurb": "A grand Soviet bathhouse with steam rooms.",
+      "at": [
+        43.26,
+        76.947
+      ]
+    },
+    "ART": {
+      "name": "Ile-Alatau hike",
+      "icon": "🥾",
+      "blurb": "Mountain trails in the national park above Almaty.",
+      "at": [
+        43.08,
+        76.9
+      ]
+    },
+    "CHA": {
+      "name": "Charyn Canyon",
+      "icon": "🏜️",
+      "blurb": "A canyon of red rock towers carved by the Charyn River.",
+      "at": [
+        43.354,
+        79.08
+      ]
+    },
+    "VAL": {
+      "name": "Valley of Castles",
+      "icon": "🏰",
+      "blurb": "The canyon's deepest section, with castle-like walls.",
+      "at": [
+        43.36,
+        79.07
+      ]
+    },
+    "KOL": {
+      "name": "Kolsai Lakes",
+      "icon": "🏔️",
+      "blurb": "Three alpine lakes in spruce forest.",
+      "at": [
+        42.98,
+        78.32
+      ]
+    },
+    "KAI": {
+      "name": "Kaindy sunken forest",
+      "icon": "🌲",
+      "blurb": "A lake where drowned spruce trunks rise from the water.",
+      "at": [
+        42.985,
+        78.465
+      ]
+    },
+    "SAT": {
+      "name": "Saty village",
+      "icon": "🏡",
+      "blurb": "A mountain village with homestays near the lakes.",
+      "at": [
+        43.05,
+        78.41
+      ]
+    },
+    "ALT": {
+      "name": "Altyn-Emel",
+      "icon": "🦌",
+      "blurb": "A desert park of wild horses, gazelles and colorful hills.",
+      "at": [
+        44.182,
+        78.76
+      ]
+    },
+    "SIN": {
+      "name": "Singing Dune",
+      "icon": "🎶",
+      "blurb": "A 150-meter dune that hums in the wind.",
+      "at": [
+        43.85,
+        78.57
+      ]
+    },
+    "TAM": {
+      "name": "Tamgaly petroglyphs",
+      "icon": "🗿",
+      "blurb": "Bronze Age rock carvings of sun-headed gods.",
+      "at": [
+        43.803,
+        75.535
+      ]
+    },
+    "KAP": {
+      "name": "Kapchagay",
+      "icon": "⛱️",
+      "blurb": "A reservoir that serves as Almaty's beach.",
+      "at": [
+        43.88,
+        77.08
+      ]
+    },
+    "ASS": {
+      "name": "Assy Plateau",
+      "icon": "🐎",
+      "blurb": "A high plateau of herders' yurts.",
+      "at": [
+        43,
+        77.9
+      ]
+    },
+    "TUR": {
+      "name": "Turgen waterfalls",
+      "icon": "💦",
+      "blurb": "A gorge of waterfalls east of Almaty.",
+      "at": [
+        43.26,
+        77.73
+      ]
+    },
+    "BAL": {
+      "name": "Lake Balkhash",
+      "icon": "🌊",
+      "blurb": "A lake that is half fresh and half salt water.",
+      "at": [
+        46.84,
+        74.98
+      ]
+    },
+    "NQZ": {
+      "name": "Astana Airport",
+      "icon": "✈️",
+      "blurb": "The capital's airport.",
+      "at": [
+        51.0222,
+        71.4669
+      ]
+    },
+    "BAY": {
+      "name": "Bayterek",
+      "icon": "🗼",
+      "blurb": "A tower with a golden sphere, the capital's emblem.",
+      "at": [
+        51.1283,
+        71.4305
+      ]
+    },
+    "KHA": {
+      "name": "Khan Shatyr",
+      "icon": "⛺",
+      "blurb": "A giant transparent tent with a beach inside.",
+      "at": [
+        51.1325,
+        71.403
+      ]
+    },
+    "PEA": {
+      "name": "Palace of Peace",
+      "icon": "🔺",
+      "blurb": "A glass pyramid by Norman Foster.",
+      "at": [
+        51.123,
+        71.463
+      ]
+    },
+    "NUR": {
+      "name": "Nur-Astana Mosque",
+      "icon": "🕌",
+      "blurb": "A large mosque with a golden dome.",
+      "at": [
+        51.13,
+        71.418
+      ]
+    },
+    "HAZ": {
+      "name": "Hazret Sultan Mosque",
+      "icon": "🕌",
+      "blurb": "One of Central Asia's largest mosques.",
+      "at": [
+        51.125,
+        71.473
+      ]
+    },
+    "EXP": {
+      "name": "Nur Alem sphere",
+      "icon": "🔮",
+      "blurb": "A giant glass sphere from Expo 2017.",
+      "at": [
+        51.09,
+        71.415
+      ]
+    },
+    "NMK": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Kazakhstan's largest museum.",
+      "at": [
+        51.121,
+        71.469
+      ]
+    },
+    "BUR": {
+      "name": "Burabay lakes",
+      "icon": "🌲",
+      "blurb": "Lakes and pine forest, called Kazakhstan's Switzerland.",
+      "at": [
+        53.08,
+        70.3
+      ]
+    },
+    "KOR": {
+      "name": "Korgalzhyn flamingos",
+      "icon": "🦩",
+      "blurb": "The world's northernmost flamingo colony.",
+      "at": [
+        50.4,
+        69.2
+      ]
+    },
+    "ALZ": {
+      "name": "ALZHIR memorial",
+      "icon": "🕯️",
+      "blurb": "A memorial at a camp for wives of 'traitors to the motherland'.",
+      "at": [
+        51,
+        71
+      ]
+    },
+    "KAR": {
+      "name": "Karaganda",
+      "icon": "⛏️",
+      "blurb": "A coal-mining city in the steppe.",
+      "at": [
+        49.8047,
+        73.1094
+      ]
+    },
+    "KAL": {
+      "name": "Karlag museum",
+      "icon": "🕯️",
+      "blurb": "A museum at the headquarters of a vast Gulag camp.",
+      "at": [
+        49.67,
+        72.68
+      ]
+    },
+    "SHM": {
+      "name": "Shymkent",
+      "icon": "🏘️",
+      "blurb": "Kazakhstan's third city, in the warm south.",
+      "at": [
+        42.3417,
+        69.5901
+      ]
+    },
+    "TUK": {
+      "name": "Turkestan",
+      "icon": "🕌",
+      "blurb": "The spiritual capital of the Kazakhs.",
+      "at": [
+        43.297,
+        68.271
+      ]
+    },
+    "YAS": {
+      "name": "Khoja Ahmed Yasawi Mausoleum",
+      "icon": "🕌",
+      "blurb": "A blue-domed mausoleum built by Timur.",
+      "at": [
+        43.293,
+        68.273
+      ]
+    },
+    "OTR": {
+      "name": "Otrar",
+      "icon": "🏛️",
+      "blurb": "Silk Road ruins where Genghis Khan's invasion began.",
+      "at": [
+        42.85,
+        68.3
+      ]
+    },
+    "SAU": {
+      "name": "Sauran",
+      "icon": "🏰",
+      "blurb": "Walls of a ruined medieval city.",
+      "at": [
+        43.46,
+        68.02
+      ]
+    },
+    "ARS": {
+      "name": "Arystan Bab",
+      "icon": "🕌",
+      "blurb": "The mausoleum of Yasawi's teacher.",
+      "at": [
+        42.853,
+        68.26
+      ]
+    },
+    "AKS": {
+      "name": "Aksu-Zhabagly",
+      "icon": "🌷",
+      "blurb": "Central Asia's oldest nature reserve, famous for wild tulips.",
+      "at": [
+        42.43,
+        70.6
+      ]
+    },
+    "SAI": {
+      "name": "Sairam-Ugam",
+      "icon": "🏔️",
+      "blurb": "A national park of mountains and walnut forest.",
+      "at": [
+        42.3,
+        70.2
+      ]
+    },
+    "TAR": {
+      "name": "Taraz",
+      "icon": "🏛️",
+      "blurb": "An ancient city with mausoleums.",
+      "at": [
+        42.9,
+        71.3667
+      ]
+    },
+    "BAI": {
+      "name": "Baikonur launch",
+      "icon": "🚀",
+      "blurb": "The spaceport where Gagarin launched.",
+      "at": [
+        45.965,
+        63.305
+      ]
+    },
+    "AKT": {
+      "name": "Aktau",
+      "icon": "🌊",
+      "blurb": "A city on the Caspian Sea.",
+      "at": [
+        43.641,
+        51.198
+      ]
+    },
+    "CAS": {
+      "name": "Caspian shore",
+      "icon": "🏖️",
+      "blurb": "The shore of the world's largest lake.",
+      "at": [
+        43.65,
+        51.16
+      ]
+    },
+    "MAN": {
+      "name": "Mangystau",
+      "icon": "🏜️",
+      "blurb": "A desert of chalk cliffs and mesas.",
+      "at": [
+        44.25,
+        52
+      ]
+    },
+    "BOZ": {
+      "name": "Bozjyra",
+      "icon": "🦷",
+      "blurb": "White chalk fangs rising from the desert.",
+      "at": [
+        43.41,
+        54.07
+      ]
+    },
+    "TUS": {
+      "name": "Torysh valley of balls",
+      "icon": "⚪",
+      "blurb": "A valley of perfectly round stone balls.",
+      "at": [
+        44.2,
+        52.05
+      ]
+    },
+    "SHA": {
+      "name": "Shakpak Ata underground mosque",
+      "icon": "🕌",
+      "blurb": "A mosque carved into a cliff.",
+      "at": [
+        44.47,
+        50.65
+      ]
+    },
+    "BEK": {
+      "name": "Beket Ata",
+      "icon": "🕌",
+      "blurb": "An underground mosque, a place of pilgrimage.",
+      "at": [
+        43.595,
+        54.07
+      ]
+    },
+    "ARL": {
+      "name": "Aral Sea ship graveyard",
+      "icon": "🚢",
+      "blurb": "Rusting ships stranded where the Aral Sea used to be.",
+      "at": [
+        45.76,
+        61.4
+      ]
+    },
+    "KAT": {
+      "name": "Katon-Karagay",
+      "icon": "🌲",
+      "blurb": "A park of the Altai Mountains.",
+      "at": [
+        49.17,
+        85.61
+      ]
+    },
+    "BEL": {
+      "name": "Belukha",
+      "icon": "🏔️",
+      "blurb": "The highest peak of the Altai.",
+      "at": [
+        49.8,
+        86.59
+      ]
+    },
+    "MAR": {
+      "name": "Markakol Lake",
+      "icon": "🏞️",
+      "blurb": "A remote mountain lake.",
+      "at": [
+        48.75,
+        85.75
+      ]
+    },
+    "$TAL": {
+      "name": "Talgo train",
+      "icon": "🚄",
+      "blurb": "Spanish-built trains between the cities."
+    },
+    "$SLP": {
+      "name": "Sleeper train",
+      "icon": "🛏️",
+      "blurb": "Sleeper trains across the steppe."
+    },
+    "$MAR": {
+      "name": "Marshrutka",
+      "icon": "🚐",
+      "blurb": "Shared minibuses."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights over the vast country."
+    },
+    "$OFF": {
+      "name": "Off-road jeep",
+      "icon": "🚙",
+      "blurb": "Off-road jeeps for the desert."
+    }
+  }
+}

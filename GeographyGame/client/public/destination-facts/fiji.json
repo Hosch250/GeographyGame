@@ -1,0 +1,544 @@
+{
+  "deck": "fiji",
+  "title": "Fiji",
+  "tiles": {
+    "NAN": {
+      "name": "Nadi Airport",
+      "icon": "✈️",
+      "blurb": "Fiji's international airport, on the dry western side of Viti Levu.",
+      "at": [
+        -17.7554,
+        177.4434
+      ]
+    },
+    "SRI": {
+      "name": "Sri Siva Subramaniya Temple",
+      "icon": "🛕",
+      "blurb": "The largest Hindu temple in the southern hemisphere, painted in bright colors.",
+      "at": [
+        -17.809,
+        177.418
+      ]
+    },
+    "NAD": {
+      "name": "Nadi market",
+      "icon": "🥥",
+      "blurb": "Nadi's produce market of taro, kava root and tropical fruit.",
+      "at": [
+        -17.8,
+        177.417
+      ]
+    },
+    "GAR": {
+      "name": "Garden of the Sleeping Giant",
+      "icon": "🌺",
+      "blurb": "Orchid gardens at the foot of the Sleeping Giant mountain.",
+      "at": [
+        -17.744,
+        177.466
+      ]
+    },
+    "SAB": {
+      "name": "Sabeto mud pools",
+      "icon": "♨️",
+      "blurb": "Warm mud pools and hot springs in the Sabeto valley.",
+      "at": [
+        -17.737,
+        177.475
+      ]
+    },
+    "DEN": {
+      "name": "Denarau",
+      "icon": "⛵",
+      "blurb": "An island of resorts and a marina near Nadi.",
+      "at": [
+        -17.772,
+        177.38
+      ]
+    },
+    "KAV": {
+      "name": "Kava ceremony",
+      "icon": "🥥",
+      "blurb": "Drink kava from a coconut shell in a ceremony of welcome.",
+      "at": [
+        -17.78,
+        177.43
+      ]
+    },
+    "LOV": {
+      "name": "Lovo feast",
+      "icon": "🔥",
+      "blurb": "A feast cooked in an earth oven of hot stones.",
+      "at": [
+        -17.775,
+        177.385
+      ]
+    },
+    "MEK": {
+      "name": "Meke dance",
+      "icon": "💃",
+      "blurb": "Traditional song and dance telling Fijian legends.",
+      "at": [
+        -17.774,
+        177.383
+      ]
+    },
+    "KOK": {
+      "name": "Kokoda",
+      "icon": "🐟",
+      "blurb": "Raw fish marinated in lime and coconut cream.",
+      "at": [
+        -17.801,
+        177.416
+      ]
+    },
+    "LAU": {
+      "name": "Lautoka",
+      "icon": "🏭",
+      "blurb": "The sugar city, Fiji's second-largest.",
+      "at": [
+        -17.616,
+        177.45
+      ]
+    },
+    "KOR": {
+      "name": "Koroyanitu",
+      "icon": "⛰️",
+      "blurb": "Highland trails through forest to views over the islands.",
+      "at": [
+        -17.65,
+        177.55
+      ]
+    },
+    "NAV": {
+      "name": "Navala village",
+      "icon": "🛖",
+      "blurb": "Fiji's last village of thatched bure houses.",
+      "at": [
+        -17.61,
+        177.96
+      ]
+    },
+    "SIG": {
+      "name": "Sigatoka Sand Dunes",
+      "icon": "🏜️",
+      "blurb": "Huge coastal dunes with ancient burial sites.",
+      "at": [
+        -18.16,
+        177.49
+      ]
+    },
+    "SIR": {
+      "name": "Sigatoka River safari",
+      "icon": "🚤",
+      "blurb": "A jet boat ride up the river to inland villages.",
+      "at": [
+        -18.14,
+        177.53
+      ]
+    },
+    "NAT": {
+      "name": "Natadola Beach",
+      "icon": "🏖️",
+      "blurb": "One of Fiji's finest white sand beaches.",
+      "at": [
+        -18.06,
+        177.32
+      ]
+    },
+    "COR": {
+      "name": "Coral Coast",
+      "icon": "🌴",
+      "blurb": "A string of resorts along Viti Levu's south coast.",
+      "at": [
+        -18.15,
+        177.65
+      ]
+    },
+    "KUL": {
+      "name": "Kula Wild Adventure Park",
+      "icon": "🦜",
+      "blurb": "A park of native birds, iguanas and water slides.",
+      "at": [
+        -18.188,
+        177.62
+      ]
+    },
+    "BEQ": {
+      "name": "Beqa Lagoon shark dive",
+      "icon": "🦈",
+      "blurb": "Dive with bull sharks and tiger sharks.",
+      "at": [
+        -18.35,
+        178.1
+      ]
+    },
+    "FIR": {
+      "name": "Firewalkers of Beqa",
+      "icon": "🔥",
+      "blurb": "The Sawau people walking barefoot on white-hot stones.",
+      "at": [
+        -18.39,
+        178.13
+      ]
+    },
+    "PAC": {
+      "name": "Pacific Harbour",
+      "icon": "🏄",
+      "blurb": "Fiji's adventure capital.",
+      "at": [
+        -18.23,
+        178.05
+      ]
+    },
+    "NRR": {
+      "name": "Navua River rafting",
+      "icon": "🚣",
+      "blurb": "Rafting through a gorge of waterfalls.",
+      "at": [
+        -18.2,
+        178.12
+      ]
+    },
+    "UPP": {
+      "name": "Upper Navua canyon",
+      "icon": "🏞️",
+      "blurb": "A remote canyon of rainforest and waterfalls.",
+      "at": [
+        -18.05,
+        178.05
+      ]
+    },
+    "SUV": {
+      "name": "Suva",
+      "icon": "🏛️",
+      "blurb": "Fiji's capital, a harbour city.",
+      "at": [
+        -18.1416,
+        178.4419
+      ]
+    },
+    "FMU": {
+      "name": "Fiji Museum",
+      "icon": "🛶",
+      "blurb": "Fiji's history, from canoes to cannibal forks.",
+      "at": [
+        -18.15,
+        178.425
+      ]
+    },
+    "THU": {
+      "name": "Thurston Gardens",
+      "icon": "🌳",
+      "blurb": "Botanical gardens in central Suva.",
+      "at": [
+        -18.149,
+        178.426
+      ]
+    },
+    "MUN": {
+      "name": "Suva Municipal Market",
+      "icon": "🍍",
+      "blurb": "Suva's bustling market.",
+      "at": [
+        -18.136,
+        178.425
+      ]
+    },
+    "COL": {
+      "name": "Colo-i-Suva",
+      "icon": "🌿",
+      "blurb": "Rainforest trails and swimming pools near Suva.",
+      "at": [
+        -18.06,
+        178.45
+      ]
+    },
+    "GPH": {
+      "name": "Grand Pacific Hotel",
+      "icon": "🏨",
+      "blurb": "A colonial hotel on Suva's waterfront.",
+      "at": [
+        -18.144,
+        178.423
+      ]
+    },
+    "MAM": {
+      "name": "Mamanuca Islands",
+      "icon": "🏝️",
+      "blurb": "Islands of resorts close to Nadi.",
+      "at": [
+        -17.68,
+        177.1
+      ]
+    },
+    "CLO": {
+      "name": "Cloud 9 floating bar",
+      "icon": "🍹",
+      "blurb": "A two-story floating bar on a reef.",
+      "at": [
+        -17.73,
+        177.14
+      ]
+    },
+    "MON": {
+      "name": "Monuriki",
+      "icon": "🏝️",
+      "blurb": "The island where Cast Away was filmed.",
+      "at": [
+        -17.61,
+        177.03
+      ]
+    },
+    "CAS": {
+      "name": "Castaway Island",
+      "icon": "🌴",
+      "blurb": "A resort island of coral reefs.",
+      "at": [
+        -17.74,
+        177.13
+      ]
+    },
+    "MAL": {
+      "name": "Malolo",
+      "icon": "🏖️",
+      "blurb": "An island of resorts and villages.",
+      "at": [
+        -17.76,
+        177.17
+      ]
+    },
+    "RES": {
+      "name": "Resort island",
+      "icon": "🏨",
+      "blurb": "An island resort of thatched bures.",
+      "at": [
+        -17.77,
+        177.2
+      ]
+    },
+    "TAV": {
+      "name": "Tavarua surf",
+      "icon": "🏄",
+      "blurb": "A heart-shaped island with a world-class surf break.",
+      "at": [
+        -17.855,
+        177.2
+      ]
+    },
+    "YAS": {
+      "name": "Yasawa Islands",
+      "icon": "🏝️",
+      "blurb": "A chain of volcanic islands of beaches and villages.",
+      "at": [
+        -16.9,
+        177.4
+      ]
+    },
+    "BLU": {
+      "name": "Blue Lagoon",
+      "icon": "💙",
+      "blurb": "The lagoon where the film The Blue Lagoon was shot.",
+      "at": [
+        -16.95,
+        177.37
+      ]
+    },
+    "SAW": {
+      "name": "Sawa-i-Lau caves",
+      "icon": "🕳️",
+      "blurb": "Limestone caves with a swim to a hidden chamber.",
+      "at": [
+        -16.85,
+        177.47
+      ]
+    },
+    "MAN": {
+      "name": "Manta rays at Drawaqa",
+      "icon": "🐟",
+      "blurb": "Snorkel with manta rays in a channel.",
+      "at": [
+        -17.18,
+        177.2
+      ]
+    },
+    "NAC": {
+      "name": "Nacula",
+      "icon": "🏖️",
+      "blurb": "A northern Yasawa island of beaches.",
+      "at": [
+        -16.91,
+        177.4
+      ]
+    },
+    "VIL": {
+      "name": "Village visit",
+      "icon": "🛖",
+      "blurb": "A visit to a Fijian village, with a sevusevu.",
+      "at": [
+        -16.92,
+        177.39
+      ]
+    },
+    "WAY": {
+      "name": "Waya",
+      "icon": "⛰️",
+      "blurb": "A mountainous island of hikes.",
+      "at": [
+        -17.29,
+        177.13
+      ]
+    },
+    "OVA": {
+      "name": "Ovalau",
+      "icon": "🏝️",
+      "blurb": "A volcanic island with Fiji's old capital.",
+      "at": [
+        -17.7,
+        178.8
+      ]
+    },
+    "LEV": {
+      "name": "Levuka",
+      "icon": "🏘️",
+      "blurb": "Fiji's first capital, a UNESCO-listed port town.",
+      "at": [
+        -17.68,
+        178.835
+      ]
+    },
+    "TAE": {
+      "name": "Taveuni",
+      "icon": "🌺",
+      "blurb": "The Garden Island, lush and rainforested.",
+      "at": [
+        -16.84,
+        179.96
+      ]
+    },
+    "BOU": {
+      "name": "Bouma waterfalls",
+      "icon": "💦",
+      "blurb": "Three waterfalls in a rainforest park.",
+      "at": [
+        -16.817,
+        179.99
+      ]
+    },
+    "LAV": {
+      "name": "Lavena Coastal Walk",
+      "icon": "🥾",
+      "blurb": "A coastal walk to a waterfall.",
+      "at": [
+        -16.86,
+        179.99
+      ]
+    },
+    "RAI": {
+      "name": "Rainbow Reef",
+      "icon": "🌈",
+      "blurb": "Soft corals in every color in Somosomo Strait.",
+      "at": [
+        -16.82,
+        179.86
+      ]
+    },
+    "WHI": {
+      "name": "Great White Wall",
+      "icon": "🤍",
+      "blurb": "A reef wall covered in white soft corals.",
+      "at": [
+        -16.87,
+        179.89
+      ]
+    },
+    "DAT": {
+      "name": "Date line",
+      "icon": "🕰️",
+      "blurb": "Stand with a foot in today and one in tomorrow.",
+      "at": [
+        -16.805,
+        179.999
+      ]
+    },
+    "SAV": {
+      "name": "Savusavu",
+      "icon": "♨️",
+      "blurb": "A yachting town with hot springs.",
+      "at": [
+        -16.777,
+        179.33
+      ]
+    },
+    "NAM": {
+      "name": "Namena Marine Reserve",
+      "icon": "🐠",
+      "blurb": "A marine reserve of pristine reefs.",
+      "at": [
+        -17.08,
+        179.1
+      ]
+    },
+    "LAB": {
+      "name": "Labasa",
+      "icon": "🏭",
+      "blurb": "Vanua Levu's sugar town.",
+      "at": [
+        -16.43,
+        179.37
+      ]
+    },
+    "KAD": {
+      "name": "Kadavu",
+      "icon": "🌴",
+      "blurb": "A remote island without roads.",
+      "at": [
+        -19.05,
+        178.2
+      ]
+    },
+    "GRE": {
+      "name": "Great Astrolabe Reef",
+      "icon": "🐠",
+      "blurb": "One of the world's largest barrier reefs.",
+      "at": [
+        -18.75,
+        178.5
+      ]
+    },
+    "LAI": {
+      "name": "Lau Islands",
+      "icon": "🏝️",
+      "blurb": "Remote eastern islands reached by occasional ships.",
+      "at": [
+        -17.9,
+        179.99
+      ]
+    },
+    "$YAS": {
+      "name": "Yasawa Flyer catamaran",
+      "icon": "🛥️",
+      "blurb": "A catamaran island-hopping through the Yasawas."
+    },
+    "$SEA": {
+      "name": "Seaplane",
+      "icon": "🛩️",
+      "blurb": "Seaplanes land beside the resort islands."
+    },
+    "$BUS": {
+      "name": "Open-air bus",
+      "icon": "🚌",
+      "blurb": "Open-air buses around Viti Levu."
+    },
+    "$FER": {
+      "name": "Inter-island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries between the main islands."
+    },
+    "$DOM": {
+      "name": "Fiji Link flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights to the outer islands."
+    }
+  }
+}

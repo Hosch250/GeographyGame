@@ -1,0 +1,589 @@
+{
+  "deck": "argentina",
+  "title": "Argentina",
+  "tiles": {
+    "EZE": {
+      "name": "Ezeiza Airport",
+      "icon": "✈️",
+      "blurb": "Buenos Aires' international airport, the main gateway to Argentina.",
+      "at": [
+        -34.8222,
+        -58.5358
+      ]
+    },
+    "REC": {
+      "name": "Recoleta Cemetery",
+      "icon": "⚰️",
+      "blurb": "A city of ornate marble mausoleums where Eva Perón lies among presidents and generals.",
+      "at": [
+        -34.5875,
+        -58.3933
+      ]
+    },
+    "CAM": {
+      "name": "La Boca's Caminito",
+      "icon": "🎨",
+      "blurb": "A brightly painted street of corrugated tin houses in the old port of La Boca.",
+      "at": [
+        -34.6393,
+        -58.3626
+      ]
+    },
+    "SAN": {
+      "name": "San Telmo fair",
+      "icon": "🧳",
+      "blurb": "Sunday antiques fair in the cobbled streets of the oldest barrio, with tango dancers.",
+      "at": [
+        -34.621,
+        -58.373
+      ]
+    },
+    "PDM": {
+      "name": "Plaza de Mayo and Casa Rosada",
+      "icon": "🏛️",
+      "blurb": "The square at the heart of Argentine history, faced by the pink presidential palace.",
+      "at": [
+        -34.6083,
+        -58.3712
+      ]
+    },
+    "COL": {
+      "name": "Teatro Colón",
+      "icon": "🎭",
+      "blurb": "One of the world's great opera houses, with near-perfect acoustics.",
+      "at": [
+        -34.6011,
+        -58.3833
+      ]
+    },
+    "TAN": {
+      "name": "Tango show",
+      "icon": "💃",
+      "blurb": "A dinner show of tango, the dance born in Buenos Aires' port neighborhoods.",
+      "at": [
+        -34.62,
+        -58.372
+      ]
+    },
+    "MIL": {
+      "name": "Milonga",
+      "icon": "👠",
+      "blurb": "A social dance hall where porteños dance tango late into the night.",
+      "at": [
+        -34.588,
+        -58.43
+      ]
+    },
+    "PAL": {
+      "name": "Palermo",
+      "icon": "🌳",
+      "blurb": "Buenos Aires' largest barrio, with parks, rose gardens and the bars of Palermo Soho.",
+      "at": [
+        -34.578,
+        -58.425
+      ]
+    },
+    "ATE": {
+      "name": "El Ateneo bookshop",
+      "icon": "📚",
+      "blurb": "A grand old theater turned bookshop, with a café on the stage.",
+      "at": [
+        -34.596,
+        -58.394
+      ]
+    },
+    "BOC": {
+      "name": "Boca Juniors match",
+      "icon": "⚽",
+      "blurb": "A match at La Bombonera, where the stands shake with Boca Juniors fans.",
+      "at": [
+        -34.6356,
+        -58.3647
+      ]
+    },
+    "TIG": {
+      "name": "Tigre Delta",
+      "icon": "🛶",
+      "blurb": "A maze of river channels in the Paraná Delta, with stilt houses and boat launches.",
+      "at": [
+        -34.426,
+        -58.5796
+      ]
+    },
+    "EST": {
+      "name": "Estancia gaucho day",
+      "icon": "🐎",
+      "blurb": "A day on a pampas ranch with gaucho riding skills, folk music and asado.",
+      "at": [
+        -34.246,
+        -59.474
+      ]
+    },
+    "IGU": {
+      "name": "Iguazú Falls",
+      "icon": "💦",
+      "blurb": "Some 275 waterfalls on the Brazil border, walked on catwalks through the rainforest.",
+      "at": [
+        -25.686,
+        -54.444
+      ]
+    },
+    "GTH": {
+      "name": "Devil's Throat",
+      "icon": "🌊",
+      "blurb": "The Devil's Throat, a U-shaped chasm where half the river's water thunders down.",
+      "at": [
+        -25.6953,
+        -54.4367
+      ]
+    },
+    "IBE": {
+      "name": "Esteros del Iberá",
+      "icon": "🐊",
+      "blurb": "Vast wetlands of floating islands, home to caimans, capybaras and marsh deer.",
+      "at": [
+        -28.537,
+        -57.174
+      ]
+    },
+    "SJM": {
+      "name": "San Ignacio Miní",
+      "icon": "⛪",
+      "blurb": "The red sandstone ruins of a Jesuit mission built with Guaraní people in the 1600s.",
+      "at": [
+        -27.255,
+        -55.532
+      ]
+    },
+    "SLA": {
+      "name": "Salta",
+      "icon": "🏛️",
+      "blurb": "A colonial city in the northwest whose museum holds Inca child mummies.",
+      "at": [
+        -24.7821,
+        -65.4232
+      ]
+    },
+    "CAF": {
+      "name": "Cafayate wine",
+      "icon": "🍷",
+      "blurb": "High-altitude vineyards known for the floral white wine Torrontés.",
+      "at": [
+        -26.073,
+        -65.976
+      ]
+    },
+    "QDC": {
+      "name": "Quebrada de las Conchas",
+      "icon": "🏜️",
+      "blurb": "A gorge of red sandstone formations named the Devil's Throat and the Amphitheater.",
+      "at": [
+        -25.8,
+        -65.7
+      ]
+    },
+    "HUM": {
+      "name": "Quebrada de Humahuaca",
+      "icon": "🏔️",
+      "blurb": "A UNESCO-listed valley of colored mountains and adobe villages on an ancient Inca route.",
+      "at": [
+        -23.205,
+        -65.35
+      ]
+    },
+    "PUR": {
+      "name": "Purmamarca's Hill of Seven Colours",
+      "icon": "🌈",
+      "blurb": "A village beneath a hill striped in seven shades of red, green and purple.",
+      "at": [
+        -23.746,
+        -65.499
+      ]
+    },
+    "HOR": {
+      "name": "Hornocal",
+      "icon": "🎨",
+      "blurb": "The Hill of Fourteen Colors, a striped mountain range at 4,300 meters.",
+      "at": [
+        -23.22,
+        -65.2
+      ]
+    },
+    "SAL": {
+      "name": "Salinas Grandes",
+      "icon": "🧂",
+      "blurb": "Blinding white salt flats on the high plateau, cut into rectangles by salt workers.",
+      "at": [
+        -23.62,
+        -65.88
+      ]
+    },
+    "TRN": {
+      "name": "Train to the Clouds",
+      "icon": "🚂",
+      "blurb": "A railway crossing viaducts at 4,200 meters, among the highest in the world.",
+      "at": [
+        -24.2052,
+        -66.3797
+      ]
+    },
+    "TUC": {
+      "name": "Tucumán",
+      "icon": "🏛️",
+      "blurb": "The city where Argentina declared independence in 1816.",
+      "at": [
+        -26.8083,
+        -65.2176
+      ]
+    },
+    "TAL": {
+      "name": "Talampaya",
+      "icon": "🏜️",
+      "blurb": "A canyon of 150-meter red cliffs with condors and ancient petroglyphs.",
+      "at": [
+        -29.79,
+        -67.82
+      ]
+    },
+    "ISC": {
+      "name": "Ischigualasto",
+      "icon": "🦕",
+      "blurb": "Valley of the Moon, a moonscape of eroded rock rich in early dinosaur fossils.",
+      "at": [
+        -30.16,
+        -67.84
+      ]
+    },
+    "COR": {
+      "name": "Córdoba's Jesuit Block",
+      "icon": "⛪",
+      "blurb": "The Jesuit university, church and residences in Córdoba, a UNESCO site.",
+      "at": [
+        -31.419,
+        -64.188
+      ]
+    },
+    "ALT": {
+      "name": "Alta Gracia",
+      "icon": "⛪",
+      "blurb": "A hill town grown around a Jesuit estate of the 1600s.",
+      "at": [
+        -31.658,
+        -64.431
+      ]
+    },
+    "CHE": {
+      "name": "Che Guevara museum",
+      "icon": "⭐",
+      "blurb": "The house where Ernesto 'Che' Guevara spent his childhood, now a museum.",
+      "at": [
+        -31.662,
+        -64.437
+      ]
+    },
+    "MDZ": {
+      "name": "Mendoza Airport",
+      "icon": "✈️",
+      "blurb": "The airport for Mendoza, gateway to Argentina's wine country.",
+      "at": [
+        -32.8317,
+        -68.7929
+      ]
+    },
+    "MAL": {
+      "name": "Malbec winery",
+      "icon": "🍇",
+      "blurb": "Bodegas in Luján de Cuyo pour rich Malbec against a backdrop of the Andes.",
+      "at": [
+        -33.03,
+        -68.88
+      ]
+    },
+    "UCO": {
+      "name": "Uco Valley",
+      "icon": "🍷",
+      "blurb": "High vineyards of striking modern wineries at the foot of the Andes.",
+      "at": [
+        -33.6,
+        -69.2
+      ]
+    },
+    "ACO": {
+      "name": "Aconcagua viewpoint",
+      "icon": "🏔️",
+      "blurb": "The highest mountain outside Asia, 6,961 meters, seen from the Horcones lagoon.",
+      "at": [
+        -32.803,
+        -69.944
+      ]
+    },
+    "PDI": {
+      "name": "Puente del Inca",
+      "icon": "🌉",
+      "blurb": "A natural stone bridge over the river, stained orange by mineral springs.",
+      "at": [
+        -32.824,
+        -69.91
+      ]
+    },
+    "RAF": {
+      "name": "Mendoza River rafting",
+      "icon": "🚣",
+      "blurb": "White-water rafting on the Mendoza River below the Andes.",
+      "at": [
+        -32.95,
+        -69.2
+      ]
+    },
+    "CAC": {
+      "name": "Cacheuta hot springs",
+      "icon": "♨️",
+      "blurb": "Thermal pools in a mountain canyon, an hour from Mendoza.",
+      "at": [
+        -33.03,
+        -69.11
+      ]
+    },
+    "BRC": {
+      "name": "Bariloche",
+      "icon": "🏔️",
+      "blurb": "An alpine-style town on Lake Nahuel Huapi, in the northern Patagonian lake district.",
+      "at": [
+        -41.1335,
+        -71.3103
+      ]
+    },
+    "CHO": {
+      "name": "Bariloche chocolate",
+      "icon": "🍫",
+      "blurb": "Bariloche's main street is lined with chocolate shops, a tradition from Swiss and German settlers.",
+      "at": [
+        -41.134,
+        -71.305
+      ]
+    },
+    "CIR": {
+      "name": "Circuito Chico",
+      "icon": "🚴",
+      "blurb": "A scenic loop past lakes and forests, with a chairlift up Cerro Campanario.",
+      "at": [
+        -41.07,
+        -71.5
+      ]
+    },
+    "CAT": {
+      "name": "Cerro Catedral",
+      "icon": "⛷️",
+      "blurb": "South America's largest ski resort, above Lake Nahuel Huapi.",
+      "at": [
+        -41.17,
+        -71.44
+      ]
+    },
+    "SMA": {
+      "name": "San Martín de los Andes",
+      "icon": "🌲",
+      "blurb": "A lakeside mountain town at the start of the Seven Lakes Road.",
+      "at": [
+        -40.157,
+        -71.353
+      ]
+    },
+    "SLR": {
+      "name": "Seven Lakes Road",
+      "icon": "🛣️",
+      "blurb": "A road past seven glacial lakes and forests between San Martín and Villa La Angostura.",
+      "at": [
+        -40.6,
+        -71.5
+      ]
+    },
+    "VLA": {
+      "name": "Villa La Angostura",
+      "icon": "🌳",
+      "blurb": "A lakeside village near a forest of rare arrayán trees with cinnamon bark.",
+      "at": [
+        -40.762,
+        -71.646
+      ]
+    },
+    "ELB": {
+      "name": "El Bolsón",
+      "icon": "🍓",
+      "blurb": "A hippie town of craft markets, berry farms and local hops.",
+      "at": [
+        -41.964,
+        -71.535
+      ]
+    },
+    "PVA": {
+      "name": "Península Valdés whales",
+      "icon": "🐋",
+      "blurb": "A peninsula where southern right whales come to calve and orcas hunt sea lions on the beach.",
+      "at": [
+        -42.5,
+        -64
+      ]
+    },
+    "PTO": {
+      "name": "Punta Tombo penguins",
+      "icon": "🐧",
+      "blurb": "The largest Magellanic penguin colony on the continent.",
+      "at": [
+        -44.045,
+        -65.224
+      ]
+    },
+    "MDQ": {
+      "name": "Mar del Plata",
+      "icon": "🏖️",
+      "blurb": "Argentina's classic beach resort, crowded with porteños in summer.",
+      "at": [
+        -38.0055,
+        -57.5426
+      ]
+    },
+    "GAI": {
+      "name": "Gaiman Welsh tea",
+      "icon": "🫖",
+      "blurb": "A Welsh-founded town in Patagonia, famous for its tea houses and cake.",
+      "at": [
+        -43.289,
+        -65.492
+      ]
+    },
+    "FTE": {
+      "name": "El Calafate Airport",
+      "icon": "✈️",
+      "blurb": "The airport for El Calafate and the southern glaciers.",
+      "at": [
+        -50.2803,
+        -72.0533
+      ]
+    },
+    "PMO": {
+      "name": "Perito Moreno Glacier",
+      "icon": "🧊",
+      "blurb": "A 5-km-wide glacier whose 70-meter wall calves huge blocks of ice into the lake.",
+      "at": [
+        -50.496,
+        -73.137
+      ]
+    },
+    "ICE": {
+      "name": "Glacier ice trekking",
+      "icon": "🥾",
+      "blurb": "Crampons on, a guided walk across Perito Moreno's ice ends with whisky on glacial ice.",
+      "at": [
+        -50.48,
+        -73.04
+      ]
+    },
+    "UPS": {
+      "name": "Upsala Glacier cruise",
+      "icon": "🛳️",
+      "blurb": "A boat trip among icebergs to the face of the Upsala Glacier.",
+      "at": [
+        -49.95,
+        -73.3
+      ]
+    },
+    "CHL": {
+      "name": "El Chaltén",
+      "icon": "🥾",
+      "blurb": "Argentina's trekking capital, a small village at the foot of Fitz Roy.",
+      "at": [
+        -49.3315,
+        -72.886
+      ]
+    },
+    "FTZ": {
+      "name": "Laguna de los Tres, Fitz Roy",
+      "icon": "⛰️",
+      "blurb": "A steep climb to a glacial lake beneath the granite spires of Fitz Roy.",
+      "at": [
+        -49.27,
+        -73
+      ]
+    },
+    "USH": {
+      "name": "Ushuaia",
+      "icon": "🌎",
+      "blurb": "The world's southernmost city, on the Beagle Channel and a gateway to Antarctica.",
+      "at": [
+        -54.8019,
+        -68.303
+      ]
+    },
+    "TDF": {
+      "name": "Tierra del Fuego National Park",
+      "icon": "🌲",
+      "blurb": "A park of forests, bays and peat bogs where Route 3 ends.",
+      "at": [
+        -54.84,
+        -68.5
+      ]
+    },
+    "BEA": {
+      "name": "Beagle Channel",
+      "icon": "⛵",
+      "blurb": "Cruises pass sea lion colonies and the red-and-white Les Eclaireurs lighthouse.",
+      "at": [
+        -54.87,
+        -68.1
+      ]
+    },
+    "HAR": {
+      "name": "Martillo Island penguins",
+      "icon": "🐧",
+      "blurb": "An island colony of Magellanic and gentoo penguins, walked among on guided visits.",
+      "at": [
+        -54.91,
+        -67.38
+      ]
+    },
+    "ASA": {
+      "name": "Asado",
+      "icon": "🥩",
+      "blurb": "Beef, sausages and offal grilled slowly over wood coals, Argentina's weekend ritual.",
+      "at": [
+        -34.6,
+        -58.4
+      ]
+    },
+    "MAT": {
+      "name": "Mate",
+      "icon": "🧉",
+      "blurb": "Yerba mate sipped through a metal straw from a shared gourd.",
+      "at": [
+        -34.59,
+        -58.41
+      ]
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights cover the vast distances between Buenos Aires and Patagonia."
+    },
+    "$BUS": {
+      "name": "Overnight bus",
+      "icon": "🚌",
+      "blurb": "Comfortable overnight buses with fully reclining seats crisscross the country."
+    },
+    "$END": {
+      "name": "End of the World Train",
+      "icon": "🚂",
+      "blurb": "A steam train built on the old prison railway near Ushuaia."
+    },
+    "$FER": {
+      "name": "Buquebus",
+      "icon": "⛴️",
+      "blurb": "Ferries cross the Río de la Plata from Buenos Aires to Uruguay."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Self-driving opens the long roads of the northwest and Patagonia."
+    }
+  }
+}

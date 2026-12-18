@@ -1,0 +1,535 @@
+{
+  "deck": "nepal",
+  "title": "Nepal",
+  "tiles": {
+    "KTM": {
+      "name": "Tribhuvan Airport",
+      "icon": "✈️",
+      "blurb": "Nepal's main international airport, in the Kathmandu Valley.",
+      "at": [
+        27.6966,
+        85.3591
+      ]
+    },
+    "THA": {
+      "name": "Thamel",
+      "icon": "🧭",
+      "blurb": "Kathmandu's backpacker quarter of trekking shops and bars.",
+      "at": [
+        27.7154,
+        85.3123
+      ]
+    },
+    "DUR": {
+      "name": "Kathmandu Durbar Square",
+      "icon": "🛕",
+      "blurb": "The old royal square of pagoda temples and palaces.",
+      "at": [
+        27.7042,
+        85.3067
+      ]
+    },
+    "SWA": {
+      "name": "Swayambhunath",
+      "icon": "🐒",
+      "blurb": "A hilltop stupa known as the Monkey Temple.",
+      "at": [
+        27.7149,
+        85.2904
+      ]
+    },
+    "BOU": {
+      "name": "Boudhanath",
+      "icon": "☸️",
+      "blurb": "One of the world's largest stupas.",
+      "at": [
+        27.7215,
+        85.362
+      ]
+    },
+    "PAS": {
+      "name": "Pashupatinath",
+      "icon": "🔥",
+      "blurb": "Nepal's holiest Hindu temple, with cremations by the river.",
+      "at": [
+        27.7104,
+        85.3488
+      ]
+    },
+    "GAR": {
+      "name": "Garden of Dreams",
+      "icon": "🌺",
+      "blurb": "A restored neoclassical garden.",
+      "at": [
+        27.7145,
+        85.3155
+      ]
+    },
+    "MOM": {
+      "name": "Momo crawl",
+      "icon": "🥟",
+      "blurb": "A crawl through Kathmandu's best dumpling places.",
+      "at": [
+        27.715,
+        85.311
+      ]
+    },
+    "DAL": {
+      "name": "Dal bhat",
+      "icon": "🍛",
+      "blurb": "Lentils, rice and curry, the meal that fuels trekkers.",
+      "at": [
+        27.714,
+        85.31
+      ]
+    },
+    "PAT": {
+      "name": "Patan Durbar Square",
+      "icon": "🛕",
+      "blurb": "A square of temples in the city of fine arts.",
+      "at": [
+        27.6727,
+        85.3253
+      ]
+    },
+    "BHK": {
+      "name": "Bhaktapur",
+      "icon": "🏯",
+      "blurb": "A medieval city of temples and pottery.",
+      "at": [
+        27.6721,
+        85.4282
+      ]
+    },
+    "JUJ": {
+      "name": "Juju dhau curd",
+      "icon": "🍮",
+      "blurb": "Bhaktapur's famous creamy yoghurt.",
+      "at": [
+        27.672,
+        85.43
+      ]
+    },
+    "CHA": {
+      "name": "Changu Narayan",
+      "icon": "🛕",
+      "blurb": "Nepal's oldest temple.",
+      "at": [
+        27.716,
+        85.429
+      ]
+    },
+    "NAG": {
+      "name": "Nagarkot sunrise",
+      "icon": "🌄",
+      "blurb": "Sunrise views of the Himalaya.",
+      "at": [
+        27.715,
+        85.52
+      ]
+    },
+    "KIR": {
+      "name": "Kirtipur",
+      "icon": "🏘️",
+      "blurb": "A hilltop Newar town.",
+      "at": [
+        27.678,
+        85.277
+      ]
+    },
+    "SHI": {
+      "name": "Shivapuri",
+      "icon": "🥾",
+      "blurb": "A forest hike above the valley.",
+      "at": [
+        27.8,
+        85.38
+      ]
+    },
+    "MTF": {
+      "name": "Everest mountain flight",
+      "icon": "🏔️",
+      "blurb": "A dawn flight along the Himalaya to see Everest.",
+      "at": [
+        27.9881,
+        86.925
+      ]
+    },
+    "IND": {
+      "name": "Indra Jatra",
+      "icon": "🎭",
+      "blurb": "A festival of masked dances and chariots.",
+      "at": [
+        27.7042,
+        85.307
+      ]
+    },
+    "PKR": {
+      "name": "Pokhara",
+      "icon": "🏞️",
+      "blurb": "A lakeside town beneath the Annapurnas.",
+      "at": [
+        28.2096,
+        83.9856
+      ]
+    },
+    "PHE": {
+      "name": "Phewa Lake boat",
+      "icon": "🛶",
+      "blurb": "A rowing boat on the lake.",
+      "at": [
+        28.21,
+        83.96
+      ]
+    },
+    "PEA": {
+      "name": "World Peace Pagoda",
+      "icon": "☸️",
+      "blurb": "A white stupa on a ridge above the lake.",
+      "at": [
+        28.201,
+        83.945
+      ]
+    },
+    "SAR": {
+      "name": "Sarangkot sunrise",
+      "icon": "🌄",
+      "blurb": "Sunrise over Machapuchare.",
+      "at": [
+        28.244,
+        83.948
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding",
+      "icon": "🪂",
+      "blurb": "Paragliding above the lake.",
+      "at": [
+        28.245,
+        83.945
+      ]
+    },
+    "DAV": {
+      "name": "Davis Falls",
+      "icon": "💦",
+      "blurb": "A waterfall that vanishes into a tunnel.",
+      "at": [
+        28.19,
+        83.959
+      ]
+    },
+    "ZIP": {
+      "name": "Zip-flyer",
+      "icon": "🪢",
+      "blurb": "One of the world's steepest zip lines.",
+      "at": [
+        28.243,
+        83.95
+      ]
+    },
+    "BEG": {
+      "name": "Begnas Lake",
+      "icon": "🏞️",
+      "blurb": "A quieter lake near Pokhara.",
+      "at": [
+        28.17,
+        84.1
+      ]
+    },
+    "POO": {
+      "name": "Poon Hill",
+      "icon": "🌅",
+      "blurb": "A short trek to a viewpoint over Dhaulagiri and Annapurna.",
+      "at": [
+        28.4,
+        83.69
+      ]
+    },
+    "GHA": {
+      "name": "Ghandruk",
+      "icon": "🏘️",
+      "blurb": "A Gurung village of stone houses.",
+      "at": [
+        28.375,
+        83.806
+      ]
+    },
+    "ABC": {
+      "name": "Annapurna Base Camp",
+      "icon": "🏔️",
+      "blurb": "A trek into a sanctuary ringed by peaks.",
+      "at": [
+        28.53,
+        83.878
+      ]
+    },
+    "ANC": {
+      "name": "Annapurna Circuit",
+      "icon": "🥾",
+      "blurb": "A classic trek around the Annapurna massif.",
+      "at": [
+        28.67,
+        84.02
+      ]
+    },
+    "THO": {
+      "name": "Thorong La",
+      "icon": "⛰️",
+      "blurb": "A 5,416-meter pass on the circuit.",
+      "at": [
+        28.793,
+        83.937
+      ]
+    },
+    "MUK": {
+      "name": "Muktinath",
+      "icon": "🛕",
+      "blurb": "A temple sacred to Hindus and Buddhists.",
+      "at": [
+        28.817,
+        83.871
+      ]
+    },
+    "JOM": {
+      "name": "Jomsom",
+      "icon": "🍎",
+      "blurb": "A windy town of apple orchards.",
+      "at": [
+        28.78,
+        83.73
+      ]
+    },
+    "MUS": {
+      "name": "Upper Mustang",
+      "icon": "🏜️",
+      "blurb": "A former kingdom of Tibetan culture.",
+      "at": [
+        29,
+        83.9
+      ]
+    },
+    "LOM": {
+      "name": "Lo Manthang",
+      "icon": "🏰",
+      "blurb": "The walled capital of Mustang.",
+      "at": [
+        29.18,
+        83.96
+      ]
+    },
+    "BAN": {
+      "name": "Bandipur",
+      "icon": "🏘️",
+      "blurb": "A preserved hilltop trading town.",
+      "at": [
+        27.937,
+        84.408
+      ]
+    },
+    "LUA": {
+      "name": "Lukla",
+      "icon": "🛬",
+      "blurb": "A steep mountain airstrip, start of the Everest trek.",
+      "at": [
+        27.6869,
+        86.7316
+      ]
+    },
+    "NAM": {
+      "name": "Namche Bazaar",
+      "icon": "🏘️",
+      "blurb": "The Sherpa capital, in a natural amphitheater.",
+      "at": [
+        27.805,
+        86.714
+      ]
+    },
+    "TEN": {
+      "name": "Tengboche Monastery",
+      "icon": "☸️",
+      "blurb": "A monastery with a view of Everest.",
+      "at": [
+        27.836,
+        86.764
+      ]
+    },
+    "EBC": {
+      "name": "Everest Base Camp",
+      "icon": "🏕️",
+      "blurb": "The base camp of the world's highest mountain.",
+      "at": [
+        28.002,
+        86.853
+      ]
+    },
+    "KAL": {
+      "name": "Kala Patthar",
+      "icon": "🏔️",
+      "blurb": "The best viewpoint for Everest's summit.",
+      "at": [
+        27.995,
+        86.829
+      ]
+    },
+    "GOK": {
+      "name": "Gokyo Lakes",
+      "icon": "💎",
+      "blurb": "Turquoise glacial lakes.",
+      "at": [
+        27.96,
+        86.68
+      ]
+    },
+    "ILA": {
+      "name": "Ilam tea gardens",
+      "icon": "🍵",
+      "blurb": "Tea gardens in the east.",
+      "at": [
+        26.91,
+        87.927
+      ]
+    },
+    "KAN": {
+      "name": "Kanchenjunga",
+      "icon": "🏔️",
+      "blurb": "A remote trek to the world's third highest peak.",
+      "at": [
+        27.7,
+        88.15
+      ]
+    },
+    "LAN": {
+      "name": "Langtang Valley",
+      "icon": "🏔️",
+      "blurb": "A valley of glaciers and Tamang villages.",
+      "at": [
+        28.21,
+        85.55
+      ]
+    },
+    "GOS": {
+      "name": "Gosaikunda",
+      "icon": "🏞️",
+      "blurb": "Sacred alpine lakes.",
+      "at": [
+        28.08,
+        85.415
+      ]
+    },
+    "MAN": {
+      "name": "Manaslu Circuit",
+      "icon": "🥾",
+      "blurb": "A trek around the world's eighth highest mountain.",
+      "at": [
+        28.55,
+        84.56
+      ]
+    },
+    "RAR": {
+      "name": "Rara Lake",
+      "icon": "🏞️",
+      "blurb": "Nepal's largest lake, in the remote west.",
+      "at": [
+        29.53,
+        82.08
+      ]
+    },
+    "BAR": {
+      "name": "Bardia",
+      "icon": "🐅",
+      "blurb": "A park in the west with tigers.",
+      "at": [
+        28.38,
+        81.5
+      ]
+    },
+    "CHI": {
+      "name": "Chitwan",
+      "icon": "🌳",
+      "blurb": "Jungle and grassland of the lowlands.",
+      "at": [
+        27.58,
+        84.5
+      ]
+    },
+    "RHI": {
+      "name": "Rhino safari",
+      "icon": "🦏",
+      "blurb": "A jungle safari for one-horned rhinos.",
+      "at": [
+        27.55,
+        84.48
+      ]
+    },
+    "CAN": {
+      "name": "Canoe on the Rapti",
+      "icon": "🛶",
+      "blurb": "A dugout canoe past crocodiles.",
+      "at": [
+        27.575,
+        84.49
+      ]
+    },
+    "THR": {
+      "name": "Tharu village",
+      "icon": "🛖",
+      "blurb": "A village of the Tharu people.",
+      "at": [
+        27.59,
+        84.51
+      ]
+    },
+    "LUM": {
+      "name": "Lumbini",
+      "icon": "☸️",
+      "blurb": "The birthplace of the Buddha.",
+      "at": [
+        27.484,
+        83.276
+      ]
+    },
+    "MAY": {
+      "name": "Maya Devi Temple",
+      "icon": "🛕",
+      "blurb": "The temple at the spot where the Buddha was born.",
+      "at": [
+        27.469,
+        83.276
+      ]
+    },
+    "JAN": {
+      "name": "Janakpur",
+      "icon": "🛕",
+      "blurb": "A city of temples, birthplace of Sita.",
+      "at": [
+        26.7288,
+        85.9263
+      ]
+    },
+    "$MTN": {
+      "name": "Mountain flight",
+      "icon": "🛩️",
+      "blurb": "Flights to mountain airstrips."
+    },
+    "$TOU": {
+      "name": "Tourist bus",
+      "icon": "🚌",
+      "blurb": "Tourist buses between the cities."
+    },
+    "$JEE": {
+      "name": "Shared jeep",
+      "icon": "🚙",
+      "blurb": "Shared jeeps on mountain roads."
+    },
+    "$POR": {
+      "name": "Porter",
+      "icon": "🎒",
+      "blurb": "A porter carries your pack on the trails."
+    },
+    "$RAF": {
+      "name": "Trishuli rafting",
+      "icon": "🚣",
+      "blurb": "Rafting down the Trishuli River."
+    }
+  }
+}

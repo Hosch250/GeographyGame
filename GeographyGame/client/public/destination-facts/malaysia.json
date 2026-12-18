@@ -1,0 +1,580 @@
+{
+  "deck": "malaysia",
+  "title": "Malaysia",
+  "tiles": {
+    "KUL": {
+      "name": "KLIA",
+      "icon": "✈️",
+      "blurb": "Kuala Lumpur's international airport, south of the city.",
+      "at": [
+        2.7456,
+        101.7099
+      ]
+    },
+    "PET": {
+      "name": "Petronas Towers skybridge",
+      "icon": "🏙️",
+      "blurb": "The twin towers, once the world's tallest, joined by a skybridge.",
+      "at": [
+        3.1579,
+        101.7116
+      ]
+    },
+    "KLT": {
+      "name": "KL Tower",
+      "icon": "🗼",
+      "blurb": "A telecom tower with a glass sky box above a rainforest reserve.",
+      "at": [
+        3.1528,
+        101.7038
+      ]
+    },
+    "BAT": {
+      "name": "Batu Caves",
+      "icon": "🛕",
+      "blurb": "A Hindu shrine in a cave up 272 rainbow steps, guarded by a giant golden statue.",
+      "at": [
+        3.2379,
+        101.684
+      ]
+    },
+    "MER": {
+      "name": "Merdeka Square",
+      "icon": "🇲🇾",
+      "blurb": "The square where independence was declared, by Moorish-style buildings.",
+      "at": [
+        3.1478,
+        101.6953
+      ]
+    },
+    "CEN": {
+      "name": "Central Market",
+      "icon": "🛍️",
+      "blurb": "An art deco market hall of crafts and batik.",
+      "at": [
+        3.1453,
+        101.6958
+      ]
+    },
+    "PEA": {
+      "name": "Petaling Street",
+      "icon": "🏮",
+      "blurb": "Chinatown's market street under red lanterns.",
+      "at": [
+        3.144,
+        101.698
+      ]
+    },
+    "JAL": {
+      "name": "Jalan Alor night food",
+      "icon": "🍢",
+      "blurb": "A street of food stalls and satay smoke at night.",
+      "at": [
+        3.146,
+        101.709
+      ]
+    },
+    "BUK": {
+      "name": "Bukit Bintang",
+      "icon": "🛍️",
+      "blurb": "KL's shopping and nightlife district.",
+      "at": [
+        3.1466,
+        101.713
+      ]
+    },
+    "ISL": {
+      "name": "Islamic Arts Museum",
+      "icon": "🕌",
+      "blurb": "One of the world's largest museums of Islamic art.",
+      "at": [
+        3.142,
+        101.69
+      ]
+    },
+    "THE": {
+      "name": "Thean Hou Temple",
+      "icon": "🏮",
+      "blurb": "A multi-tiered Chinese temple on a hill.",
+      "at": [
+        3.1215,
+        101.687
+      ]
+    },
+    "KLE": {
+      "name": "KL Forest Eco Park",
+      "icon": "🌳",
+      "blurb": "Canopy walkways through a rainforest in the city.",
+      "at": [
+        3.153,
+        101.701
+      ]
+    },
+    "NAS": {
+      "name": "Nasi lemak breakfast",
+      "icon": "🍛",
+      "blurb": "Coconut rice with sambal, anchovies and egg.",
+      "at": [
+        3.16,
+        101.628
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar",
+      "icon": "🍹",
+      "blurb": "Drinks with views of the Petronas Towers.",
+      "at": [
+        3.15,
+        101.71
+      ]
+    },
+    "PUT": {
+      "name": "Putrajaya",
+      "icon": "🕌",
+      "blurb": "The planned capital, with a pink mosque on a lake.",
+      "at": [
+        2.9264,
+        101.6964
+      ]
+    },
+    "KUA": {
+      "name": "Kuala Selangor fireflies",
+      "icon": "✨",
+      "blurb": "Mangrove trees lit up by thousands of fireflies.",
+      "at": [
+        3.35,
+        101.25
+      ]
+    },
+    "GEN": {
+      "name": "Genting Highlands",
+      "icon": "🎰",
+      "blurb": "A hilltop resort of casinos and theme parks.",
+      "at": [
+        3.423,
+        101.793
+      ]
+    },
+    "PEN": {
+      "name": "Penang",
+      "icon": "🏝️",
+      "blurb": "An island state of food and heritage.",
+      "at": [
+        5.4141,
+        100.3288
+      ]
+    },
+    "GTN": {
+      "name": "George Town street art",
+      "icon": "🎨",
+      "blurb": "Street murals in a UNESCO-listed old town.",
+      "at": [
+        5.4145,
+        100.338
+      ]
+    },
+    "HAW": {
+      "name": "Penang hawker food",
+      "icon": "🍜",
+      "blurb": "Char kway teow and laksa at hawker stalls.",
+      "at": [
+        5.438,
+        100.31
+      ]
+    },
+    "KEK": {
+      "name": "Kek Lok Si",
+      "icon": "🛕",
+      "blurb": "Malaysia's largest Buddhist temple.",
+      "at": [
+        5.399,
+        100.273
+      ]
+    },
+    "PHI": {
+      "name": "Penang Hill",
+      "icon": "🚞",
+      "blurb": "A funicular to cool views over George Town.",
+      "at": [
+        5.424,
+        100.269
+      ]
+    },
+    "CLA": {
+      "name": "Clan jetties",
+      "icon": "🏘️",
+      "blurb": "Chinese clan villages on stilts over the water.",
+      "at": [
+        5.412,
+        100.342
+      ]
+    },
+    "IPO": {
+      "name": "Ipoh",
+      "icon": "☕",
+      "blurb": "A tin-mining town of white coffee and colonial buildings.",
+      "at": [
+        4.5975,
+        101.0901
+      ]
+    },
+    "IPC": {
+      "name": "Ipoh cave temples",
+      "icon": "🛕",
+      "blurb": "Buddhist temples built inside limestone caves.",
+      "at": [
+        4.564,
+        101.113
+      ]
+    },
+    "CAM": {
+      "name": "Cameron Highlands",
+      "icon": "🍓",
+      "blurb": "Cool highlands of tea, strawberries and scones.",
+      "at": [
+        4.472,
+        101.377
+      ]
+    },
+    "TEA": {
+      "name": "BOH tea plantation",
+      "icon": "🍵",
+      "blurb": "Rolling tea plantations.",
+      "at": [
+        4.5,
+        101.42
+      ]
+    },
+    "MOS": {
+      "name": "Mossy Forest",
+      "icon": "🌿",
+      "blurb": "A cloud forest draped in moss.",
+      "at": [
+        4.52,
+        101.38
+      ]
+    },
+    "LAN": {
+      "name": "Langkawi",
+      "icon": "🏝️",
+      "blurb": "A duty-free island of beaches and rainforest.",
+      "at": [
+        6.35,
+        99.8
+      ]
+    },
+    "SKY": {
+      "name": "Langkawi Sky Bridge",
+      "icon": "🌉",
+      "blurb": "A curved bridge hanging over the rainforest.",
+      "at": [
+        6.386,
+        99.662
+      ]
+    },
+    "MAN": {
+      "name": "Kilim mangroves",
+      "icon": "🦅",
+      "blurb": "A boat trip through mangroves with eagles.",
+      "at": [
+        6.41,
+        99.86
+      ]
+    },
+    "MEL": {
+      "name": "Melaka",
+      "icon": "🏛️",
+      "blurb": "A historic port of Dutch and Portuguese buildings.",
+      "at": [
+        2.1896,
+        102.2501
+      ]
+    },
+    "JON": {
+      "name": "Jonker Street night market",
+      "icon": "🌙",
+      "blurb": "A weekend night market in Melaka.",
+      "at": [
+        2.195,
+        102.247
+      ]
+    },
+    "STP": {
+      "name": "St. Paul's Hill",
+      "icon": "⛪",
+      "blurb": "Ruins of a Portuguese church on a hilltop.",
+      "at": [
+        2.193,
+        102.249
+      ]
+    },
+    "PAN": {
+      "name": "Pangkor Island",
+      "icon": "🏝️",
+      "blurb": "A quiet island of fishing villages.",
+      "at": [
+        4.22,
+        100.55
+      ]
+    },
+    "TAM": {
+      "name": "Taman Negara",
+      "icon": "🌳",
+      "blurb": "One of the world's oldest rainforests.",
+      "at": [
+        4.385,
+        102.4
+      ]
+    },
+    "CAN": {
+      "name": "Canopy walkway",
+      "icon": "🌉",
+      "blurb": "One of the world's longest canopy walkways.",
+      "at": [
+        4.388,
+        102.405
+      ]
+    },
+    "PER": {
+      "name": "Perhentian Islands",
+      "icon": "🏝️",
+      "blurb": "Islands of clear water and turtles.",
+      "at": [
+        5.91,
+        102.74
+      ]
+    },
+    "RED": {
+      "name": "Redang",
+      "icon": "🐠",
+      "blurb": "An island of white sand and coral.",
+      "at": [
+        5.775,
+        103.02
+      ]
+    },
+    "TIO": {
+      "name": "Tioman",
+      "icon": "🌴",
+      "blurb": "A jungle-covered island of dive sites.",
+      "at": [
+        2.8,
+        104.15
+      ]
+    },
+    "KOT": {
+      "name": "Kota Bharu market",
+      "icon": "🧺",
+      "blurb": "A market run by women in Kelantan.",
+      "at": [
+        6.13,
+        102.24
+      ]
+    },
+    "KUT": {
+      "name": "Kuala Terengganu",
+      "icon": "🕌",
+      "blurb": "A city with a crystal mosque.",
+      "at": [
+        5.33,
+        103.14
+      ]
+    },
+    "CHE": {
+      "name": "Cherating turtles",
+      "icon": "🐢",
+      "blurb": "A beach where turtles nest.",
+      "at": [
+        4.13,
+        103.39
+      ]
+    },
+    "BKI": {
+      "name": "Kota Kinabalu",
+      "icon": "🌅",
+      "blurb": "Sabah's capital, by the sea.",
+      "at": [
+        5.9372,
+        116.051
+      ]
+    },
+    "KIN": {
+      "name": "Mount Kinabalu",
+      "icon": "🏔️",
+      "blurb": "Borneo's highest peak, climbed in two days.",
+      "at": [
+        6.075,
+        116.558
+      ]
+    },
+    "KIP": {
+      "name": "Kinabalu Park",
+      "icon": "🌺",
+      "blurb": "A park of orchids and pitcher plants.",
+      "at": [
+        6.005,
+        116.542
+      ]
+    },
+    "SEP": {
+      "name": "Sepilok orangutans",
+      "icon": "🦧",
+      "blurb": "Orphaned orangutans learning to live in the wild.",
+      "at": [
+        5.864,
+        117.95
+      ]
+    },
+    "SUN": {
+      "name": "Sun Bear Centre",
+      "icon": "🐻",
+      "blurb": "Rescued sun bears, the world's smallest bears.",
+      "at": [
+        5.8655,
+        117.9495
+      ]
+    },
+    "KIA": {
+      "name": "Kinabatangan River",
+      "icon": "🐒",
+      "blurb": "A river of proboscis monkeys and pygmy elephants.",
+      "at": [
+        5.42,
+        118.05
+      ]
+    },
+    "DAN": {
+      "name": "Danum Valley",
+      "icon": "🌳",
+      "blurb": "Untouched lowland rainforest.",
+      "at": [
+        4.965,
+        117.8
+      ]
+    },
+    "SIP": {
+      "name": "Sipadan",
+      "icon": "🐢",
+      "blurb": "One of the world's best dive sites.",
+      "at": [
+        4.115,
+        118.628
+      ]
+    },
+    "MAB": {
+      "name": "Mabul",
+      "icon": "🐙",
+      "blurb": "Muck diving for small creatures.",
+      "at": [
+        4.248,
+        118.631
+      ]
+    },
+    "TUN": {
+      "name": "Tunku Abdul Rahman islands",
+      "icon": "🏝️",
+      "blurb": "Islands off Kota Kinabalu.",
+      "at": [
+        5.98,
+        116.02
+      ]
+    },
+    "KCH": {
+      "name": "Kuching",
+      "icon": "🐈",
+      "blurb": "Sarawak's riverside capital.",
+      "at": [
+        1.5535,
+        110.3593
+      ]
+    },
+    "SEM": {
+      "name": "Semenggoh orangutans",
+      "icon": "🦧",
+      "blurb": "Semi-wild orangutans at feeding time.",
+      "at": [
+        1.4,
+        110.32
+      ]
+    },
+    "BAK": {
+      "name": "Bako proboscis monkeys",
+      "icon": "🐒",
+      "blurb": "Proboscis monkeys in a coastal park.",
+      "at": [
+        1.717,
+        110.467
+      ]
+    },
+    "LON": {
+      "name": "Longhouse stay",
+      "icon": "🛖",
+      "blurb": "A night with an Iban family in a longhouse.",
+      "at": [
+        1.15,
+        111.85
+      ]
+    },
+    "RAI": {
+      "name": "Rainforest World Music Festival",
+      "icon": "🥁",
+      "blurb": "A music festival in the rainforest.",
+      "at": [
+        1.75,
+        110.317
+      ]
+    },
+    "MUL": {
+      "name": "Mulu caves",
+      "icon": "🦇",
+      "blurb": "Some of the world's largest caves.",
+      "at": [
+        4.048,
+        114.815
+      ]
+    },
+    "PIN": {
+      "name": "Mulu Pinnacles",
+      "icon": "🗻",
+      "blurb": "Razor-sharp limestone spires.",
+      "at": [
+        4.1,
+        114.9
+      ]
+    },
+    "NIA": {
+      "name": "Niah Caves",
+      "icon": "🦴",
+      "blurb": "Caves where 40,000-year-old human remains were found.",
+      "at": [
+        3.815,
+        113.78
+      ]
+    },
+    "$ETS": {
+      "name": "ETS train",
+      "icon": "🚄",
+      "blurb": "Electric trains along the west coast."
+    },
+    "$GRB": {
+      "name": "Grab",
+      "icon": "🚗",
+      "blurb": "Ride-hailing."
+    },
+    "$FER": {
+      "name": "Island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to the islands."
+    },
+    "$JUN": {
+      "name": "Jungle Railway",
+      "icon": "🚂",
+      "blurb": "A slow train through the jungle."
+    },
+    "$DOM": {
+      "name": "AirAsia flight",
+      "icon": "🛫",
+      "blurb": "Flights to Borneo."
+    }
+  }
+}

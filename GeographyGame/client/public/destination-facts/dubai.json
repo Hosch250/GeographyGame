@@ -1,0 +1,458 @@
+{
+  "deck": "dubai",
+  "title": "Dubai",
+  "tiles": {
+    "BUR": {
+      "name": "Burj Khalifa At the Top",
+      "icon": "🏙️",
+      "blurb": "Observation decks on the world's tallest building, 828 meters, with views across the desert and Gulf.",
+      "at": [
+        25.1972,
+        55.2744
+      ]
+    },
+    "FOU": {
+      "name": "Dubai Fountain show",
+      "icon": "⛲",
+      "blurb": "Choreographed jets shoot up to 150 meters in the lake below the Burj Khalifa.",
+      "at": [
+        25.1955,
+        55.275
+      ]
+    },
+    "MAL": {
+      "name": "Dubai Mall and the aquarium",
+      "icon": "🦈",
+      "blurb": "One of the world's largest malls, with a huge aquarium tank of sharks and rays.",
+      "at": [
+        25.1985,
+        55.2796
+      ]
+    },
+    "OPR": {
+      "name": "Dubai Opera",
+      "icon": "🎭",
+      "blurb": "An opera house shaped like a traditional dhow.",
+      "at": [
+        25.195,
+        55.272
+      ]
+    },
+    "SOU": {
+      "name": "Souk Al Bahar dinner",
+      "icon": "🍽️",
+      "blurb": "An Arabian-style souk with restaurants facing the fountain.",
+      "at": [
+        25.1945,
+        55.2765
+      ]
+    },
+    "FUT": {
+      "name": "Museum of the Future",
+      "icon": "🔮",
+      "blurb": "A torus-shaped museum wrapped in Arabic calligraphy, imagining life in 2071.",
+      "at": [
+        25.2195,
+        55.2817
+      ]
+    },
+    "FRA": {
+      "name": "Dubai Frame",
+      "icon": "🖼️",
+      "blurb": "A 150-meter gold picture frame with a glass-floored bridge at the top.",
+      "at": [
+        25.2352,
+        55.3004
+      ]
+    },
+    "ABR": {
+      "name": "Abra across Dubai Creek",
+      "icon": "⛵",
+      "blurb": "A wooden water taxi across the creek for one dirham.",
+      "at": [
+        25.264,
+        55.298
+      ]
+    },
+    "GLD": {
+      "name": "Gold Souk",
+      "icon": "💍",
+      "blurb": "Window after window of gold jewelry in Deira's covered souk.",
+      "at": [
+        25.27,
+        55.297
+      ]
+    },
+    "SPI": {
+      "name": "Spice Souk",
+      "icon": "🌶️",
+      "blurb": "Sacks of saffron, frankincense and dried limes.",
+      "at": [
+        25.268,
+        55.297
+      ]
+    },
+    "FAH": {
+      "name": "Al Fahidi historic district",
+      "icon": "🏘️",
+      "blurb": "Old Dubai's coral-stone houses with wind towers.",
+      "at": [
+        25.2633,
+        55.3
+      ]
+    },
+    "MUS": {
+      "name": "Al Shindagha Museum",
+      "icon": "🏛️",
+      "blurb": "A museum of pearling and creek life in restored courtyard houses.",
+      "at": [
+        25.268,
+        55.288
+      ]
+    },
+    "JUM": {
+      "name": "Jumeirah Mosque tour",
+      "icon": "🕌",
+      "blurb": "One of the few mosques in Dubai open to non-Muslim visitors.",
+      "at": [
+        25.234,
+        55.265
+      ]
+    },
+    "ETI": {
+      "name": "Etihad Museum",
+      "icon": "📜",
+      "blurb": "A museum telling the story of the UAE's founding in 1971.",
+      "at": [
+        25.239,
+        55.257
+      ]
+    },
+    "CRE": {
+      "name": "Dhow dinner cruise on the creek",
+      "icon": "🚢",
+      "blurb": "Dinner aboard a wooden dhow along the creek.",
+      "at": [
+        25.257,
+        55.308
+      ]
+    },
+    "BUA": {
+      "name": "Burj Al Arab afternoon tea",
+      "icon": "🫖",
+      "blurb": "Afternoon tea in the sail-shaped hotel on its own island.",
+      "at": [
+        25.1412,
+        55.1853
+      ]
+    },
+    "MAD": {
+      "name": "Madinat Jumeirah souk",
+      "icon": "🛍️",
+      "blurb": "A souk and resort of canals and wind towers.",
+      "at": [
+        25.133,
+        55.184
+      ]
+    },
+    "KIT": {
+      "name": "Kite Beach",
+      "icon": "🪁",
+      "blurb": "A beach of kitesurfers with views of the Burj Al Arab.",
+      "at": [
+        25.159,
+        55.201
+      ]
+    },
+    "WAD": {
+      "name": "Wild Wadi water park",
+      "icon": "💦",
+      "blurb": "A water park beside the Burj Al Arab.",
+      "at": [
+        25.1395,
+        55.189
+      ]
+    },
+    "LAM": {
+      "name": "La Mer beachfront",
+      "icon": "🏖️",
+      "blurb": "A beach of cafés, street art and a splash park.",
+      "at": [
+        25.223,
+        55.253
+      ]
+    },
+    "CTW": {
+      "name": "City Walk",
+      "icon": "🛍️",
+      "blurb": "An open-air shopping and dining district.",
+      "at": [
+        25.207,
+        55.262
+      ]
+    },
+    "PAL": {
+      "name": "The Palm Jumeirah monorail",
+      "icon": "🚝",
+      "blurb": "A monorail along the trunk of the palm-shaped artificial island.",
+      "at": [
+        25.1124,
+        55.139
+      ]
+    },
+    "ATL": {
+      "name": "Atlantis Aquaventure",
+      "icon": "🌊",
+      "blurb": "A huge water park at the top of the Palm.",
+      "at": [
+        25.132,
+        55.117
+      ]
+    },
+    "VPA": {
+      "name": "The View at the Palm",
+      "icon": "🔭",
+      "blurb": "An observation deck over the fronds of the Palm.",
+      "at": [
+        25.112,
+        55.141
+      ]
+    },
+    "MAR": {
+      "name": "Dubai Marina walk",
+      "icon": "🌃",
+      "blurb": "A canal lined with skyscrapers and yachts.",
+      "at": [
+        25.08,
+        55.14
+      ]
+    },
+    "JBR": {
+      "name": "JBR beach",
+      "icon": "🏖️",
+      "blurb": "A beach and promenade beneath residential towers.",
+      "at": [
+        25.078,
+        55.133
+      ]
+    },
+    "AIN": {
+      "name": "Ain Dubai wheel",
+      "icon": "🎡",
+      "blurb": "One of the world's tallest observation wheels, on Bluewaters Island.",
+      "at": [
+        25.08,
+        55.123
+      ]
+    },
+    "YAC": {
+      "name": "Marina yacht cruise",
+      "icon": "🛥️",
+      "blurb": "A yacht cruise past the Marina towers and the Palm.",
+      "at": [
+        25.085,
+        55.145
+      ]
+    },
+    "SKY": {
+      "name": "Skydive over the Palm",
+      "icon": "🪂",
+      "blurb": "A tandem skydive with a view of the Palm from above.",
+      "at": [
+        25.09,
+        55.138
+      ]
+    },
+    "MIR": {
+      "name": "Miracle Garden",
+      "icon": "🌸",
+      "blurb": "A garden of 150 million flowers in the desert, in winter.",
+      "at": [
+        25.06,
+        55.244
+      ]
+    },
+    "GLV": {
+      "name": "Global Village",
+      "icon": "🌍",
+      "blurb": "Pavilions of world cultures, food and rides in winter.",
+      "at": [
+        25.07,
+        55.308
+      ]
+    },
+    "IMG": {
+      "name": "IMG Worlds of Adventure",
+      "icon": "🎢",
+      "blurb": "One of the world's largest indoor theme parks.",
+      "at": [
+        25.08,
+        55.318
+      ]
+    },
+    "SKI": {
+      "name": "Ski Dubai",
+      "icon": "⛷️",
+      "blurb": "An indoor ski slope with penguins inside a shopping mall.",
+      "at": [
+        25.118,
+        55.2
+      ]
+    },
+    "ALS": {
+      "name": "Alserkal Avenue galleries",
+      "icon": "🎨",
+      "blurb": "Warehouses turned into galleries and cafés.",
+      "at": [
+        25.143,
+        55.225
+      ]
+    },
+    "ALQ": {
+      "name": "Al Qudra Lakes",
+      "icon": "🦢",
+      "blurb": "Man-made lakes in the desert with swans and flamingos.",
+      "at": [
+        24.84,
+        55.38
+      ]
+    },
+    "PKS": {
+      "name": "Dubai Parks and Resorts",
+      "icon": "🎠",
+      "blurb": "Theme parks including Legoland and Motiongate.",
+      "at": [
+        24.92,
+        55.005
+      ]
+    },
+    "SAF": {
+      "name": "Desert safari and dune bashing",
+      "icon": "🏜️",
+      "blurb": "Dune bashing in a 4x4 and dinner at a desert camp.",
+      "at": [
+        24.9,
+        55.55
+      ]
+    },
+    "BAL": {
+      "name": "Hot-air balloon over the dunes",
+      "icon": "🎈",
+      "blurb": "A sunrise balloon flight over the dunes.",
+      "at": [
+        24.8,
+        55.6
+      ]
+    },
+    "FAL": {
+      "name": "Falconry display",
+      "icon": "🦅",
+      "blurb": "Falcons swooping in the desert to their handlers.",
+      "at": [
+        24.85,
+        55.65
+      ]
+    },
+    "CAM": {
+      "name": "Camel trek",
+      "icon": "🐪",
+      "blurb": "A camel ride across the sand.",
+      "at": [
+        24.85,
+        55.55
+      ]
+    },
+    "CON": {
+      "name": "Desert conservation reserve dinner",
+      "icon": "🦌",
+      "blurb": "Dinner in a reserve where Arabian oryx and gazelles roam.",
+      "at": [
+        24.83,
+        55.66
+      ]
+    },
+    "HAT": {
+      "name": "Hatta Dam kayaking",
+      "icon": "🛶",
+      "blurb": "Kayaking on a turquoise reservoir in the Hajar Mountains.",
+      "at": [
+        24.8,
+        56.13
+      ]
+    },
+    "ADH": {
+      "name": "Abu Dhabi, the Grand Mosque",
+      "icon": "🕌",
+      "blurb": "The capital's white marble Sheikh Zayed Grand Mosque.",
+      "at": [
+        24.4128,
+        54.475
+      ]
+    },
+    "LAB": {
+      "name": "Louvre Abu Dhabi",
+      "icon": "🖼️",
+      "blurb": "A museum under a vast latticed dome on Saadiyat Island.",
+      "at": [
+        24.5337,
+        54.3983
+      ]
+    },
+    "SHJ": {
+      "name": "Sharjah museums and the Blue Souk",
+      "icon": "🏛️",
+      "blurb": "The emirate of culture, with museums and a tiled souk.",
+      "at": [
+        25.3463,
+        55.4209
+      ]
+    },
+    "MSD": {
+      "name": "Musandam fjords by dhow",
+      "icon": "🐬",
+      "blurb": "Fjords in Oman, explored by dhow with dolphins.",
+      "at": [
+        26.19,
+        56.25
+      ]
+    },
+    "FUJ": {
+      "name": "Fujairah and the east coast",
+      "icon": "🏖️",
+      "blurb": "Beaches and snorkeling on the Gulf of Oman.",
+      "at": [
+        25.1288,
+        56.3265
+      ]
+    },
+    "DXB": {
+      "name": "Dubai International Airport",
+      "icon": "✈️",
+      "blurb": "The world's busiest airport for international passengers.",
+      "at": [
+        25.2532,
+        55.3657
+      ]
+    },
+    "$MET": {
+      "name": "Dubai Metro",
+      "icon": "🚇",
+      "blurb": "A driverless metro along Sheikh Zayed Road."
+    },
+    "$TRM": {
+      "name": "Dubai Tram",
+      "icon": "🚋",
+      "blurb": "A tram through the Marina."
+    },
+    "$TAX": {
+      "name": "Water taxi",
+      "icon": "🚤",
+      "blurb": "Water taxis on the creek and canals."
+    },
+    "$BUS": {
+      "name": "Intercity bus to Abu Dhabi",
+      "icon": "🚌",
+      "blurb": "Buses between Dubai and Abu Dhabi."
+    }
+  }
+}

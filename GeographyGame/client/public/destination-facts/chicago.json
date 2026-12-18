@@ -1,0 +1,535 @@
+{
+  "deck": "chicago",
+  "title": "Chicago",
+  "tiles": {
+    "BEA": {
+      "name": "Cloud Gate (the Bean)",
+      "icon": "🫘",
+      "blurb": "Anish Kapoor's mirrored steel sculpture reflecting the skyline.",
+      "at": [
+        41.8827,
+        -87.6233
+      ]
+    },
+    "MIL": {
+      "name": "Millennium Park",
+      "icon": "🌳",
+      "blurb": "A park built over railroad tracks, with gardens, art and concerts.",
+      "at": [
+        41.8826,
+        -87.6226
+      ]
+    },
+    "CRF": {
+      "name": "Crown Fountain",
+      "icon": "⛲",
+      "blurb": "Two glass towers showing faces of Chicagoans that spout water.",
+      "at": [
+        41.8814,
+        -87.6237
+      ]
+    },
+    "PRI": {
+      "name": "Pritzker Pavilion concert",
+      "icon": "🎶",
+      "blurb": "Frank Gehry's steel band shell, with free summer concerts on the lawn.",
+      "at": [
+        41.883,
+        -87.6217
+      ]
+    },
+    "AIC": {
+      "name": "Art Institute of Chicago",
+      "icon": "🖼️",
+      "blurb": "One of the world's great art museums, with American Gothic and Nighthawks.",
+      "at": [
+        41.8796,
+        -87.6237
+      ]
+    },
+    "SKY": {
+      "name": "Skydeck at Willis Tower",
+      "icon": "🏙️",
+      "blurb": "Glass boxes jutting from the 103rd floor of the Willis Tower.",
+      "at": [
+        41.8789,
+        -87.6359
+      ]
+    },
+    "ROO": {
+      "name": "The Rookery",
+      "icon": "🏛️",
+      "blurb": "An 1888 office building with a light court remodeled by Frank Lloyd Wright.",
+      "at": [
+        41.879,
+        -87.632
+      ]
+    },
+    "CHT": {
+      "name": "Chicago Theatre",
+      "icon": "🎭",
+      "blurb": "A 1921 movie palace with a famous marquee on State Street.",
+      "at": [
+        41.8855,
+        -87.6274
+      ]
+    },
+    "CHC": {
+      "name": "Chicago Cultural Center dome",
+      "icon": "💠",
+      "blurb": "The world's largest Tiffany stained-glass dome, in the former library.",
+      "at": [
+        41.8837,
+        -87.6249
+      ]
+    },
+    "PIC": {
+      "name": "Picasso sculpture at Daley Plaza",
+      "icon": "🗿",
+      "blurb": "Picasso's untitled steel sculpture, a gift to the city in 1967.",
+      "at": [
+        41.884,
+        -87.6302
+      ]
+    },
+    "LYR": {
+      "name": "Lyric Opera",
+      "icon": "🎭",
+      "blurb": "Opera in an art deco hall in the 'throne' building by the river.",
+      "at": [
+        41.8826,
+        -87.6375
+      ]
+    },
+    "ARC": {
+      "name": "Architecture river cruise",
+      "icon": "🛥️",
+      "blurb": "A boat tour on the Chicago River past a century of skyscrapers.",
+      "at": [
+        41.888,
+        -87.624
+      ]
+    },
+    "RWK": {
+      "name": "Riverwalk",
+      "icon": "🚶",
+      "blurb": "A riverside promenade of cafés, kayak rental and wine bars.",
+      "at": [
+        41.8875,
+        -87.627
+      ]
+    },
+    "MAG": {
+      "name": "Magnificent Mile",
+      "icon": "🛍️",
+      "blurb": "Michigan Avenue's shopping stretch north of the river.",
+      "at": [
+        41.895,
+        -87.624
+      ]
+    },
+    "WRI": {
+      "name": "Wrigley Building and Tribune Tower",
+      "icon": "🏛️",
+      "blurb": "A white terracotta clock tower and a Gothic tower studded with stones from around the world.",
+      "at": [
+        41.89,
+        -87.624
+      ]
+    },
+    "HAN": {
+      "name": "360 Chicago at the Hancock",
+      "icon": "🔭",
+      "blurb": "An observatory with a tilting window ledge over the Magnificent Mile.",
+      "at": [
+        41.8988,
+        -87.6229
+      ]
+    },
+    "WAT": {
+      "name": "Water Tower",
+      "icon": "🗼",
+      "blurb": "A Gothic water tower that survived the Great Fire of 1871.",
+      "at": [
+        41.8971,
+        -87.6244
+      ]
+    },
+    "MCA": {
+      "name": "Museum of Contemporary Art",
+      "icon": "🎨",
+      "blurb": "One of the largest museums of contemporary art in the US.",
+      "at": [
+        41.8972,
+        -87.6211
+      ]
+    },
+    "NAV": {
+      "name": "Navy Pier",
+      "icon": "🎡",
+      "blurb": "A pier of rides, restaurants and boat tours on the lake.",
+      "at": [
+        41.8917,
+        -87.6086
+      ]
+    },
+    "FIR": {
+      "name": "Navy Pier fireworks",
+      "icon": "🎆",
+      "blurb": "Summer fireworks over the lake from Navy Pier.",
+      "at": [
+        41.892,
+        -87.605
+      ]
+    },
+    "FIE": {
+      "name": "Field Museum",
+      "icon": "🦖",
+      "blurb": "A natural history museum home to Sue, the largest T. rex skeleton.",
+      "at": [
+        41.8663,
+        -87.617
+      ]
+    },
+    "SHE": {
+      "name": "Shedd Aquarium",
+      "icon": "🐬",
+      "blurb": "A big aquarium on the lake with beluga whales and a coral reef.",
+      "at": [
+        41.8676,
+        -87.614
+      ]
+    },
+    "ADL": {
+      "name": "Adler Planetarium",
+      "icon": "🔭",
+      "blurb": "America's first planetarium, on a peninsula with skyline views.",
+      "at": [
+        41.8663,
+        -87.6068
+      ]
+    },
+    "BUC": {
+      "name": "Buckingham Fountain",
+      "icon": "⛲",
+      "blurb": "A huge Rococo fountain in Grant Park, lit up at night.",
+      "at": [
+        41.8758,
+        -87.6189
+      ]
+    },
+    "SOL": {
+      "name": "Soldier Field",
+      "icon": "🏈",
+      "blurb": "The Bears' lakefront stadium, its colonnades wrapped around a modern bowl.",
+      "at": [
+        41.8623,
+        -87.6167
+      ]
+    },
+    "SCI": {
+      "name": "Museum of Science and Industry",
+      "icon": "🔬",
+      "blurb": "A science museum with a coal mine, a U-boat and a model railroad.",
+      "at": [
+        41.7906,
+        -87.5831
+      ]
+    },
+    "DEE": {
+      "name": "Deep-dish pizza",
+      "icon": "🍕",
+      "blurb": "Chicago's tall pizza, with cheese under a chunky tomato sauce.",
+      "at": [
+        41.892,
+        -87.627
+      ]
+    },
+    "ITB": {
+      "name": "Italian beef",
+      "icon": "🥪",
+      "blurb": "Thin-sliced roast beef soaked in jus, with hot giardiniera.",
+      "at": [
+        41.893,
+        -87.63
+      ]
+    },
+    "HOT": {
+      "name": "Chicago-style hot dog",
+      "icon": "🌭",
+      "blurb": "A beef hot dog dragged through the garden, never with ketchup.",
+      "at": [
+        41.896,
+        -87.635
+      ]
+    },
+    "GAR": {
+      "name": "Garrett popcorn",
+      "icon": "🍿",
+      "blurb": "The Chicago Mix: caramel and cheese popcorn in one bag.",
+      "at": [
+        41.885,
+        -87.626
+      ]
+    },
+    "FUL": {
+      "name": "Fulton Market dinner",
+      "icon": "🍽️",
+      "blurb": "A former meatpacking district now full of top restaurants.",
+      "at": [
+        41.8867,
+        -87.65
+      ]
+    },
+    "RAN": {
+      "name": "Randolph Street restaurants",
+      "icon": "🍷",
+      "blurb": "Restaurant row in the West Loop.",
+      "at": [
+        41.884,
+        -87.648
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown",
+      "icon": "🥟",
+      "blurb": "Chinatown's dim sum halls and bakeries.",
+      "at": [
+        41.8525,
+        -87.632
+      ]
+    },
+    "PIL": {
+      "name": "Pilsen murals and tacos",
+      "icon": "🌮",
+      "blurb": "A Mexican neighborhood of street murals and taquerías.",
+      "at": [
+        41.857,
+        -87.66
+      ]
+    },
+    "WRG": {
+      "name": "Wrigley Field Cubs game",
+      "icon": "⚾",
+      "blurb": "The ivy-covered home of the Cubs since 1914.",
+      "at": [
+        41.9484,
+        -87.6553
+      ]
+    },
+    "LIN": {
+      "name": "Lincoln Park Zoo",
+      "icon": "🦁",
+      "blurb": "A free zoo in a lakeside park, one of the oldest in the country.",
+      "at": [
+        41.9211,
+        -87.634
+      ]
+    },
+    "CON": {
+      "name": "Lincoln Park Conservatory",
+      "icon": "🌴",
+      "blurb": "A Victorian glasshouse of palms and ferns.",
+      "at": [
+        41.9246,
+        -87.6357
+      ]
+    },
+    "GRE": {
+      "name": "Green Mill jazz",
+      "icon": "🎷",
+      "blurb": "A jazz bar from 1907, once frequented by Al Capone.",
+      "at": [
+        41.969,
+        -87.6597
+      ]
+    },
+    "IMP": {
+      "name": "Improv at Second City",
+      "icon": "🎤",
+      "blurb": "The improv theater that launched many famous comedians.",
+      "at": [
+        41.9112,
+        -87.6354
+      ]
+    },
+    "BLU": {
+      "name": "Blues club",
+      "icon": "🎸",
+      "blurb": "Chicago blues played live in a smoky club.",
+      "at": [
+        41.925,
+        -87.649
+      ]
+    },
+    "WIC": {
+      "name": "Wicker Park",
+      "icon": "🛍️",
+      "blurb": "A neighborhood of vintage shops, bars and music venues.",
+      "at": [
+        41.908,
+        -87.678
+      ]
+    },
+    "THE": {
+      "name": "The 606 trail",
+      "icon": "🚲",
+      "blurb": "A rail line turned elevated park and trail across the northwest side.",
+      "at": [
+        41.914,
+        -87.69
+      ]
+    },
+    "NBC": {
+      "name": "North Avenue Beach",
+      "icon": "🏐",
+      "blurb": "Chicago's busiest beach, with volleyball and skyline views.",
+      "at": [
+        41.914,
+        -87.625
+      ]
+    },
+    "OAK": {
+      "name": "Oak Street Beach",
+      "icon": "🏖️",
+      "blurb": "A small beach at the end of the Magnificent Mile.",
+      "at": [
+        41.903,
+        -87.624
+      ]
+    },
+    "HPK": {
+      "name": "Hyde Park and the Robie House",
+      "icon": "🏠",
+      "blurb": "The university neighborhood with Frank Lloyd Wright's Prairie-style Robie House.",
+      "at": [
+        41.7897,
+        -87.596
+      ]
+    },
+    "OBA": {
+      "name": "Obama Presidential Center",
+      "icon": "🏛️",
+      "blurb": "The presidential center for Barack Obama in Jackson Park.",
+      "at": [
+        41.783,
+        -87.587
+      ]
+    },
+    "GUA": {
+      "name": "White Sox game",
+      "icon": "⚾",
+      "blurb": "A White Sox game on the South Side.",
+      "at": [
+        41.83,
+        -87.6338
+      ]
+    },
+    "JAC": {
+      "name": "Jackson Park and the Garden of the Phoenix",
+      "icon": "🏯",
+      "blurb": "A Japanese garden on the site of the 1893 World's Fair.",
+      "at": [
+        41.784,
+        -87.581
+      ]
+    },
+    "OPK": {
+      "name": "Oak Park and Frank Lloyd Wright",
+      "icon": "🏠",
+      "blurb": "A suburb with Wright's home and studio and dozens of his houses.",
+      "at": [
+        41.885,
+        -87.796
+      ]
+    },
+    "BOT": {
+      "name": "Chicago Botanic Garden",
+      "icon": "🌸",
+      "blurb": "Gardens on islands in a lake, north of the city.",
+      "at": [
+        42.15,
+        -87.79
+      ]
+    },
+    "BAH": {
+      "name": "Bahá'í House of Worship",
+      "icon": "🕌",
+      "blurb": "A domed temple of lacelike concrete, one of the world's few Bahá'í temples.",
+      "at": [
+        42.074,
+        -87.684
+      ]
+    },
+    "IND": {
+      "name": "Indiana Dunes",
+      "icon": "🏖️",
+      "blurb": "Sand dunes and beaches on Lake Michigan's southern shore.",
+      "at": [
+        41.6533,
+        -87.0524
+      ]
+    },
+    "MIW": {
+      "name": "Milwaukee",
+      "icon": "🍺",
+      "blurb": "A brewing city on the lake, with the Harley-Davidson Museum.",
+      "at": [
+        43.0389,
+        -87.9065
+      ]
+    },
+    "STA": {
+      "name": "Starved Rock",
+      "icon": "🏞️",
+      "blurb": "Sandstone canyons and waterfalls above the Illinois River.",
+      "at": [
+        41.319,
+        -88.985
+      ]
+    },
+    "GAL": {
+      "name": "Galena",
+      "icon": "🏘️",
+      "blurb": "A 19th-century river town of brick storefronts, Ulysses Grant's home.",
+      "at": [
+        42.4167,
+        -90.429
+      ]
+    },
+    "ORD": {
+      "name": "O'Hare Airport",
+      "icon": "✈️",
+      "blurb": "One of the world's busiest airports.",
+      "at": [
+        41.9742,
+        -87.9073
+      ]
+    },
+    "$ELL": {
+      "name": "The 'L'",
+      "icon": "🚇",
+      "blurb": "Elevated trains roaring around the Loop and out to the neighborhoods."
+    },
+    "$WTX": {
+      "name": "Water taxi",
+      "icon": "🚤",
+      "blurb": "Water taxis on the Chicago River."
+    },
+    "$DIV": {
+      "name": "Divvy bike",
+      "icon": "🚲",
+      "blurb": "The city's bike share, with docks everywhere."
+    },
+    "$MET": {
+      "name": "Metra",
+      "icon": "🚆",
+      "blurb": "Commuter trains to the suburbs."
+    },
+    "$AMT": {
+      "name": "Amtrak from Union Station",
+      "icon": "🚆",
+      "blurb": "Trains to Milwaukee and beyond from the grand Union Station."
+    }
+  }
+}

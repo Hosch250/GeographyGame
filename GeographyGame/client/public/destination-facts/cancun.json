@@ -1,0 +1,476 @@
+{
+  "deck": "cancun",
+  "title": "Cancún",
+  "tiles": {
+    "PDE": {
+      "name": "Playa Delfines",
+      "icon": "🏖️",
+      "blurb": "Cancún's wildest public beach, with the colorful Cancún sign and big waves.",
+      "at": [
+        21.061,
+        -86.78
+      ]
+    },
+    "PLA": {
+      "name": "Playa Langosta",
+      "icon": "🏝️",
+      "blurb": "A calm beach on the bay side, good for families.",
+      "at": [
+        21.142,
+        -86.796
+      ]
+    },
+    "MUS": {
+      "name": "Underwater Museum (MUSA) snorkel",
+      "icon": "🗿",
+      "blurb": "Hundreds of life-size sculptures on the sea floor, becoming an artificial reef.",
+      "at": [
+        21.2,
+        -86.73
+      ]
+    },
+    "MAY": {
+      "name": "Maya Museum and San Miguelito",
+      "icon": "🏛️",
+      "blurb": "A museum of Maya artifacts beside the ruins of San Miguelito.",
+      "at": [
+        21.073,
+        -86.781
+      ]
+    },
+    "REY": {
+      "name": "El Rey ruins",
+      "icon": "🦎",
+      "blurb": "Small Maya ruins in the hotel zone, crawling with iguanas.",
+      "at": [
+        21.062,
+        -86.781
+      ]
+    },
+    "COC": {
+      "name": "Coco Bongo show",
+      "icon": "🎉",
+      "blurb": "A nightclub with acrobats, impersonators and confetti cannons.",
+      "at": [
+        21.136,
+        -86.748
+      ]
+    },
+    "LAG": {
+      "name": "Nichupté lagoon jet ski",
+      "icon": "🚤",
+      "blurb": "Jet skis and speedboats through the mangroves of the lagoon.",
+      "at": [
+        21.12,
+        -86.77
+      ]
+    },
+    "SCE": {
+      "name": "Scenic Tower",
+      "icon": "🗼",
+      "blurb": "A rotating observation tower with views over the hotel zone.",
+      "at": [
+        21.142,
+        -86.788
+      ]
+    },
+    "MAN": {
+      "name": "Mangrove kayak",
+      "icon": "🛶",
+      "blurb": "Paddle through the mangrove channels of the lagoon.",
+      "at": [
+        21.1,
+        -86.77
+      ]
+    },
+    "PAR": {
+      "name": "Parque de las Palapas street food",
+      "icon": "🌮",
+      "blurb": "Downtown's main square, where families gather for street food.",
+      "at": [
+        21.161,
+        -86.826
+      ]
+    },
+    "MVT": {
+      "name": "Mercado 28",
+      "icon": "🛍️",
+      "blurb": "A downtown market of crafts, hammocks and local restaurants.",
+      "at": [
+        21.164,
+        -86.834
+      ]
+    },
+    "MAR": {
+      "name": "Puerto Juárez seafood",
+      "icon": "🦐",
+      "blurb": "Fresh ceviche and fish at the ferry port's seafood spots.",
+      "at": [
+        21.184,
+        -86.804
+      ]
+    },
+    "NOR": {
+      "name": "Playa Norte",
+      "icon": "🏖️",
+      "blurb": "Isla Mujeres' calm, shallow beach of fine white sand.",
+      "at": [
+        21.26,
+        -86.75
+      ]
+    },
+    "PUN": {
+      "name": "Punta Sur",
+      "icon": "🌅",
+      "blurb": "The island's southern tip and Mexico's easternmost point, where the sun first rises.",
+      "at": [
+        21.2,
+        -86.713
+      ]
+    },
+    "TUR": {
+      "name": "Turtle farm",
+      "icon": "🐢",
+      "blurb": "A sanctuary where sea turtles hatch and are released.",
+      "at": [
+        21.221,
+        -86.73
+      ]
+    },
+    "GOL": {
+      "name": "Golf cart round the island",
+      "icon": "🛺",
+      "blurb": "Circle the island by golf cart, the main way to get around.",
+      "at": [
+        21.23,
+        -86.73
+      ]
+    },
+    "WHA": {
+      "name": "Whale shark swim",
+      "icon": "🦈",
+      "blurb": "Swim beside the world's largest fish in summer off Isla Mujeres.",
+      "at": [
+        21.6,
+        -86.7
+      ]
+    },
+    "PDC": {
+      "name": "Playa del Carmen's Fifth Avenue",
+      "icon": "🛍️",
+      "blurb": "A pedestrian street of shops, bars and restaurants in Playa del Carmen.",
+      "at": [
+        20.6296,
+        -87.0739
+      ]
+    },
+    "XCA": {
+      "name": "Xcaret park",
+      "icon": "🦜",
+      "blurb": "An eco-park of underground rivers, Maya villages and an evening show.",
+      "at": [
+        20.58,
+        -87.12
+      ]
+    },
+    "XEL": {
+      "name": "Xel-Há",
+      "icon": "🐠",
+      "blurb": "A natural aquarium where river meets sea, perfect for snorkeling.",
+      "at": [
+        20.318,
+        -87.357
+      ]
+    },
+    "XPL": {
+      "name": "Xplor zip lines",
+      "icon": "🪢",
+      "blurb": "Zip lines over the jungle, amphibious vehicles and underground rivers.",
+      "at": [
+        20.585,
+        -87.125
+      ]
+    },
+    "PUE": {
+      "name": "Puerto Morelos reef",
+      "icon": "🐠",
+      "blurb": "A fishing village with a protected reef close to shore.",
+      "at": [
+        20.848,
+        -86.875
+      ]
+    },
+    "AKU": {
+      "name": "Akumal turtles",
+      "icon": "🐢",
+      "blurb": "A bay where green sea turtles graze on seagrass in the shallows.",
+      "at": [
+        20.396,
+        -87.314
+      ]
+    },
+    "TUL": {
+      "name": "Tulum ruins",
+      "icon": "🏛️",
+      "blurb": "A walled Maya port on a cliff above the turquoise sea.",
+      "at": [
+        20.214,
+        -87.429
+      ]
+    },
+    "TUB": {
+      "name": "Tulum beach clubs",
+      "icon": "🍹",
+      "blurb": "Boho-chic beach clubs among palms on Tulum's coast.",
+      "at": [
+        20.17,
+        -87.45
+      ]
+    },
+    "SIA": {
+      "name": "Sian Ka'an Biosphere",
+      "icon": "🦩",
+      "blurb": "A UNESCO biosphere of lagoons, mangroves and Maya canals.",
+      "at": [
+        19.8,
+        -87.55
+      ]
+    },
+    "COZ": {
+      "name": "Cozumel diving",
+      "icon": "🤿",
+      "blurb": "World-class drift diving along walls of coral.",
+      "at": [
+        20.423,
+        -86.922
+      ]
+    },
+    "DOS": {
+      "name": "Dos Ojos",
+      "icon": "💧",
+      "blurb": "Two connected cenotes with crystal water and cave diving.",
+      "at": [
+        20.325,
+        -87.391
+      ]
+    },
+    "GRC": {
+      "name": "Gran Cenote",
+      "icon": "🐢",
+      "blurb": "A cenote of clear water, caves and small turtles.",
+      "at": [
+        20.246,
+        -87.465
+      ]
+    },
+    "IKK": {
+      "name": "Ik Kil",
+      "icon": "🌿",
+      "blurb": "A deep round cenote with vines hanging into the water.",
+      "at": [
+        20.661,
+        -88.551
+      ]
+    },
+    "SUY": {
+      "name": "Suytun",
+      "icon": "☀️",
+      "blurb": "A cave cenote where a beam of light falls on a stone platform.",
+      "at": [
+        20.703,
+        -88.156
+      ]
+    },
+    "RUT": {
+      "name": "Ruta de los Cenotes",
+      "icon": "🛣️",
+      "blurb": "A jungle road of cenotes near Puerto Morelos.",
+      "at": [
+        20.85,
+        -86.95
+      ]
+    },
+    "CAL": {
+      "name": "Calavera cenote",
+      "icon": "💀",
+      "blurb": "A cenote entered by jumping through holes in the rock.",
+      "at": [
+        20.199,
+        -87.498
+      ]
+    },
+    "CHI": {
+      "name": "Chichén Itzá",
+      "icon": "🔺",
+      "blurb": "The great Maya city, crowned by the pyramid of Kukulcán.",
+      "at": [
+        20.6843,
+        -88.5678
+      ]
+    },
+    "COB": {
+      "name": "Cobá",
+      "icon": "🚲",
+      "blurb": "Maya ruins in the jungle, explored by bicycle.",
+      "at": [
+        20.495,
+        -87.736
+      ]
+    },
+    "EKB": {
+      "name": "Ek Balam",
+      "icon": "🏛️",
+      "blurb": "A Maya city with a remarkably preserved stucco frieze.",
+      "at": [
+        20.891,
+        -88.136
+      ]
+    },
+    "UXM": {
+      "name": "Uxmal",
+      "icon": "🔺",
+      "blurb": "A Puuc-style Maya city with an oval Pyramid of the Magician.",
+      "at": [
+        20.3594,
+        -89.7714
+      ]
+    },
+    "MUY": {
+      "name": "Muyil",
+      "icon": "🛶",
+      "blurb": "Quiet ruins and canals dug by the Maya through the biosphere.",
+      "at": [
+        20.078,
+        -87.608
+      ]
+    },
+    "VAL": {
+      "name": "Valladolid",
+      "icon": "⛪",
+      "blurb": "A colonial town of pastel streets and a cenote in the center.",
+      "at": [
+        20.689,
+        -88.201
+      ]
+    },
+    "IZA": {
+      "name": "Izamal, the Yellow City",
+      "icon": "💛",
+      "blurb": "A town painted entirely yellow around a huge convent.",
+      "at": [
+        20.931,
+        -89.018
+      ]
+    },
+    "MER": {
+      "name": "Mérida",
+      "icon": "🏛️",
+      "blurb": "The Yucatán's capital, with colonial mansions and plazas.",
+      "at": [
+        20.9674,
+        -89.5926
+      ]
+    },
+    "BAC": {
+      "name": "Bacalar Lagoon of Seven Colors",
+      "icon": "💙",
+      "blurb": "A freshwater lagoon in seven shades of blue.",
+      "at": [
+        18.68,
+        -88.39
+      ]
+    },
+    "HOL": {
+      "name": "Holbox flamingos",
+      "icon": "🦩",
+      "blurb": "A car-free island with flamingos and whale sharks.",
+      "at": [
+        21.52,
+        -87.38
+      ]
+    },
+    "LCO": {
+      "name": "Las Coloradas pink lakes",
+      "icon": "🩷",
+      "blurb": "Pink salt ponds tinted by algae and brine shrimp.",
+      "at": [
+        21.58,
+        -87.99
+      ]
+    },
+    "RIO": {
+      "name": "Río Lagartos",
+      "icon": "🦩",
+      "blurb": "A reserve of mangroves where thousands of flamingos feed.",
+      "at": [
+        21.6,
+        -88.16
+      ]
+    },
+    "COS": {
+      "name": "Cochinita pibil",
+      "icon": "🌮",
+      "blurb": "The Yucatán's slow-roasted pork in achiote and sour orange.",
+      "at": [
+        21.16,
+        -86.83
+      ]
+    },
+    "TEQ": {
+      "name": "Tequila tasting",
+      "icon": "🥃",
+      "blurb": "Learn the difference between blanco, reposado and añejo.",
+      "at": [
+        21.134,
+        -86.748
+      ]
+    },
+    "SUN": {
+      "name": "Sunset catamaran",
+      "icon": "⛵",
+      "blurb": "A catamaran cruise in the Caribbean as the sun goes down.",
+      "at": [
+        21.14,
+        -86.77
+      ]
+    },
+    "TEM": {
+      "name": "Temazcal ceremony",
+      "icon": "🔥",
+      "blurb": "A Maya sweat lodge ceremony with herbs and chanting.",
+      "at": [
+        20.84,
+        -86.88
+      ]
+    },
+    "CUN": {
+      "name": "Cancún Airport",
+      "icon": "✈️",
+      "blurb": "Mexico's second-busiest airport, gateway to the Caribbean coast.",
+      "at": [
+        21.0365,
+        -86.8771
+      ]
+    },
+    "$FER": {
+      "name": "Ultramar ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to Isla Mujeres and Cozumel."
+    },
+    "$ADO": {
+      "name": "ADO bus",
+      "icon": "🚌",
+      "blurb": "Comfortable long-distance buses throughout the Yucatán."
+    },
+    "$COL": {
+      "name": "Colectivo van",
+      "icon": "🚐",
+      "blurb": "Shared vans along the Riviera Maya highway."
+    },
+    "$TRM": {
+      "name": "Tren Maya",
+      "icon": "🚆",
+      "blurb": "The new train circling the Yucatán Peninsula."
+    }
+  }
+}

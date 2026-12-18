@@ -1,0 +1,467 @@
+{
+  "deck": "mombasa",
+  "title": "Mombasa",
+  "tiles": {
+    "FTJ": {
+      "name": "Fort Jesus",
+      "icon": "🏰",
+      "blurb": "A Portuguese fort of 1593, fought over by Omanis and the British, now a UNESCO site.",
+      "at": [
+        -4.063,
+        39.6795
+      ]
+    },
+    "OLD": {
+      "name": "Old Town lanes",
+      "icon": "🏘️",
+      "blurb": "Narrow lanes of carved Swahili doors and balconies.",
+      "at": [
+        -4.061,
+        39.677
+      ]
+    },
+    "OPO": {
+      "name": "Old Port and the dhows",
+      "icon": "⛵",
+      "blurb": "The old harbour where dhows once sailed from Arabia.",
+      "at": [
+        -4.059,
+        39.678
+      ]
+    },
+    "MAN": {
+      "name": "Mandhry Mosque",
+      "icon": "🕌",
+      "blurb": "Mombasa's oldest mosque, from the 1570s.",
+      "at": [
+        -4.0605,
+        39.679
+      ]
+    },
+    "SPI": {
+      "name": "Spice market",
+      "icon": "🌶️",
+      "blurb": "Stalls of cardamom, cloves and pilau masala.",
+      "at": [
+        -4.062,
+        39.674
+      ]
+    },
+    "MAR": {
+      "name": "Marikiti market",
+      "icon": "🥭",
+      "blurb": "Mombasa's busy produce market.",
+      "at": [
+        -4.059,
+        39.672
+      ]
+    },
+    "TUS": {
+      "name": "Moi Avenue tusks",
+      "icon": "🐘",
+      "blurb": "Giant aluminum tusks over the road, built for Princess Elizabeth's visit.",
+      "at": [
+        -4.067,
+        39.665
+      ]
+    },
+    "LEV": {
+      "name": "Leven Steps",
+      "icon": "🪜",
+      "blurb": "Steps leading down to the water near Old Town.",
+      "at": [
+        -4.0585,
+        39.68
+      ]
+    },
+    "CAT": {
+      "name": "Holy Ghost Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral built in 1918.",
+      "at": [
+        -4.064,
+        39.668
+      ]
+    },
+    "HIN": {
+      "name": "Jain and Hindu temples",
+      "icon": "🛕",
+      "blurb": "Ornate temples of Mombasa's Indian community.",
+      "at": [
+        -4.06,
+        39.67
+      ]
+    },
+    "BIR": {
+      "name": "Biryani",
+      "icon": "🍛",
+      "blurb": "Swahili biryani, rich with spices.",
+      "at": [
+        -4.0615,
+        39.676
+      ]
+    },
+    "MAH": {
+      "name": "Mahamri and chai",
+      "icon": "🥯",
+      "blurb": "Cardamom doughnuts dipped in spiced tea.",
+      "at": [
+        -4.0625,
+        39.6765
+      ]
+    },
+    "MSK": {
+      "name": "Mishkaki at night",
+      "icon": "🍢",
+      "blurb": "Grilled meat skewers at night stalls.",
+      "at": [
+        -4.058,
+        39.675
+      ]
+    },
+    "TAA": {
+      "name": "Taarab music",
+      "icon": "🎶",
+      "blurb": "Swahili music of oud and poetry.",
+      "at": [
+        -4.0595,
+        39.6765
+      ]
+    },
+    "MBA": {
+      "name": "Moi Airport, Mombasa",
+      "icon": "✈️",
+      "blurb": "Mombasa's airport.",
+      "at": [
+        -4.0348,
+        39.5942
+      ]
+    },
+    "NYA": {
+      "name": "Nyali Beach",
+      "icon": "🏖️",
+      "blurb": "A palm-lined beach north of the city.",
+      "at": [
+        -4.04,
+        39.72
+      ]
+    },
+    "BAM": {
+      "name": "Bamburi Beach",
+      "icon": "🏖️",
+      "blurb": "A beach of resorts and a coral reef.",
+      "at": [
+        -3.987,
+        39.729
+      ]
+    },
+    "HAL": {
+      "name": "Haller Park",
+      "icon": "🦒",
+      "blurb": "A nature park created from a cement quarry.",
+      "at": [
+        -3.995,
+        39.725
+      ]
+    },
+    "MAM": {
+      "name": "Mamba Village",
+      "icon": "🐊",
+      "blurb": "A crocodile farm.",
+      "at": [
+        -4.027,
+        39.715
+      ]
+    },
+    "TAM": {
+      "name": "Tamarind dhow dinner",
+      "icon": "⛵",
+      "blurb": "Dinner aboard a dhow in the harbour.",
+      "at": [
+        -4.045,
+        39.69
+      ]
+    },
+    "SHA": {
+      "name": "Shanzu beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach north of the city.",
+      "at": [
+        -3.95,
+        39.75
+      ]
+    },
+    "MTW": {
+      "name": "Mtwapa creek",
+      "icon": "🍹",
+      "blurb": "A creek of bars and nightlife.",
+      "at": [
+        -3.94,
+        39.76
+      ]
+    },
+    "JUM": {
+      "name": "Jumba la Mtwana ruins",
+      "icon": "🏛️",
+      "blurb": "Ruins of a Swahili town in the forest.",
+      "at": [
+        -3.93,
+        39.77
+      ]
+    },
+    "KIL": {
+      "name": "Kilifi",
+      "icon": "🌴",
+      "blurb": "A creek town of backpackers and dhows.",
+      "at": [
+        -3.63,
+        39.85
+      ]
+    },
+    "WAT": {
+      "name": "Watamu",
+      "icon": "🐢",
+      "blurb": "A marine park with turtles.",
+      "at": [
+        -3.353,
+        40.02
+      ]
+    },
+    "GED": {
+      "name": "Gede ruins",
+      "icon": "🏛️",
+      "blurb": "The ruins of a Swahili town in the forest.",
+      "at": [
+        -3.31,
+        40.017
+      ]
+    },
+    "ARA": {
+      "name": "Arabuko-Sokoke Forest",
+      "icon": "🦋",
+      "blurb": "The largest coastal forest in East Africa.",
+      "at": [
+        -3.3,
+        39.9
+      ]
+    },
+    "MAL": {
+      "name": "Malindi",
+      "icon": "🏖️",
+      "blurb": "An old trading town where Vasco da Gama landed.",
+      "at": [
+        -3.2192,
+        40.1169
+      ]
+    },
+    "MHK": {
+      "name": "Marafa Hell's Kitchen",
+      "icon": "🏜️",
+      "blurb": "A canyon of colored sandstone.",
+      "at": [
+        -3.04,
+        40.05
+      ]
+    },
+    "DIA": {
+      "name": "Diani Beach",
+      "icon": "🏖️",
+      "blurb": "A long beach of white sand south of the city.",
+      "at": [
+        -4.315,
+        39.58
+      ]
+    },
+    "COL": {
+      "name": "Colobus Conservation",
+      "icon": "🐒",
+      "blurb": "A project protecting colobus monkeys.",
+      "at": [
+        -4.29,
+        39.59
+      ]
+    },
+    "KAY": {
+      "name": "Kaya Kinondo forest",
+      "icon": "🌳",
+      "blurb": "A sacred forest of the Digo people.",
+      "at": [
+        -4.38,
+        39.56
+      ]
+    },
+    "SKY": {
+      "name": "Skydive Diani",
+      "icon": "🪂",
+      "blurb": "A tandem skydive over the beach.",
+      "at": [
+        -4.3,
+        39.57
+      ]
+    },
+    "KIT": {
+      "name": "Kitesurfing",
+      "icon": "🪁",
+      "blurb": "Kitesurfing in the steady trade winds.",
+      "at": [
+        -4.34,
+        39.575
+      ]
+    },
+    "TIW": {
+      "name": "Tiwi beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach.",
+      "at": [
+        -4.24,
+        39.6
+      ]
+    },
+    "GAL": {
+      "name": "Galu beach",
+      "icon": "🏖️",
+      "blurb": "A beach south of Diani.",
+      "at": [
+        -4.36,
+        39.57
+      ]
+    },
+    "CHA": {
+      "name": "Chale Island",
+      "icon": "🏝️",
+      "blurb": "A small island resort.",
+      "at": [
+        -4.45,
+        39.55
+      ]
+    },
+    "SHI": {
+      "name": "Shimba Hills",
+      "icon": "🐘",
+      "blurb": "A reserve with sable antelope.",
+      "at": [
+        -4.22,
+        39.42
+      ]
+    },
+    "SHE": {
+      "name": "Sheldrick Falls",
+      "icon": "💦",
+      "blurb": "A waterfall in the forest.",
+      "at": [
+        -4.25,
+        39.42
+      ]
+    },
+    "WAS": {
+      "name": "Wasini Island",
+      "icon": "🏝️",
+      "blurb": "An island of seafood and coral gardens.",
+      "at": [
+        -4.66,
+        39.37
+      ]
+    },
+    "KIS": {
+      "name": "Kisite dolphins",
+      "icon": "🐬",
+      "blurb": "Dolphins in the marine park.",
+      "at": [
+        -4.7,
+        39.37
+      ]
+    },
+    "FUN": {
+      "name": "Funzi Island",
+      "icon": "🏝️",
+      "blurb": "An island of mangroves.",
+      "at": [
+        -4.58,
+        39.44
+      ]
+    },
+    "TSE": {
+      "name": "Tsavo East",
+      "icon": "🐘",
+      "blurb": "A vast park of red elephants.",
+      "at": [
+        -3.37,
+        38.59
+      ]
+    },
+    "TSW": {
+      "name": "Tsavo West",
+      "icon": "🦁",
+      "blurb": "A park of volcanic hills and springs.",
+      "at": [
+        -3,
+        38
+      ]
+    },
+    "TAI": {
+      "name": "Taita Hills",
+      "icon": "⛰️",
+      "blurb": "Hills of cloud forest.",
+      "at": [
+        -3.4,
+        38.35
+      ]
+    },
+    "LUM": {
+      "name": "Lumo sanctuary",
+      "icon": "🦓",
+      "blurb": "A community wildlife sanctuary.",
+      "at": [
+        -3.54,
+        38.2
+      ]
+    },
+    "AMB": {
+      "name": "Amboseli",
+      "icon": "🗻",
+      "blurb": "Elephants beneath Kilimanjaro.",
+      "at": [
+        -2.6527,
+        37.2606
+      ]
+    },
+    "LAM": {
+      "name": "Lamu",
+      "icon": "🫏",
+      "blurb": "A car-free Swahili town, a UNESCO site.",
+      "at": [
+        -2.2717,
+        40.902
+      ]
+    },
+    "MAD": {
+      "name": "Manda Island",
+      "icon": "🏝️",
+      "blurb": "An island of beaches across from Lamu.",
+      "at": [
+        -2.27,
+        40.95
+      ]
+    },
+    "$SGR": {
+      "name": "Madaraka Express to Nairobi",
+      "icon": "🚄",
+      "blurb": "A train to Nairobi past wildlife."
+    },
+    "$FER": {
+      "name": "Likoni Ferry",
+      "icon": "⛴️",
+      "blurb": "A ferry to the south coast."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk",
+      "icon": "🛺",
+      "blurb": "Tuk-tuks for short trips."
+    },
+    "$MAT": {
+      "name": "Matatu",
+      "icon": "🚐",
+      "blurb": "Kenya's shared minibuses."
+    }
+  }
+}

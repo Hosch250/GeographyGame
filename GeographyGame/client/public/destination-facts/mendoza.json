@@ -1,0 +1,440 @@
+{
+  "deck": "mendoza",
+  "title": "Mendoza",
+  "tiles": {
+    "PIN": {
+      "name": "Plaza Independencia",
+      "icon": "⛲",
+      "blurb": "The central square, with fountains and a craft fair.",
+      "at": [
+        -32.8895,
+        -68.8458
+      ]
+    },
+    "PES": {
+      "name": "Plaza España tiles",
+      "icon": "🔷",
+      "blurb": "A square of Andalusian tiles.",
+      "at": [
+        -32.892,
+        -68.841
+      ]
+    },
+    "SMP": {
+      "name": "Parque General San Martín",
+      "icon": "🌳",
+      "blurb": "A huge park with a lake.",
+      "at": [
+        -32.89,
+        -68.87
+      ]
+    },
+    "CDG": {
+      "name": "Cerro de la Gloria",
+      "icon": "🗿",
+      "blurb": "A monument to the Army of the Andes.",
+      "at": [
+        -32.892,
+        -68.885
+      ]
+    },
+    "ARI": {
+      "name": "Avenida Arístides bars",
+      "icon": "🍺",
+      "blurb": "A street of bars.",
+      "at": [
+        -32.888,
+        -68.855
+      ]
+    },
+    "ACE": {
+      "name": "Acequias and plane trees",
+      "icon": "🌳",
+      "blurb": "Irrigation channels lined with trees.",
+      "at": [
+        -32.889,
+        -68.845
+      ]
+    },
+    "CEN": {
+      "name": "Mercado Central",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        -32.887,
+        -68.84
+      ]
+    },
+    "FUN": {
+      "name": "Área Fundacional ruins",
+      "icon": "🏚️",
+      "blurb": "Ruins of the old city.",
+      "at": [
+        -32.88,
+        -68.835
+      ]
+    },
+    "MOD": {
+      "name": "MMAMM modern art museum",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        -32.8895,
+        -68.8455
+      ]
+    },
+    "ASA": {
+      "name": "Asado dinner",
+      "icon": "🥩",
+      "blurb": "Argentine barbecue.",
+      "at": [
+        -32.89,
+        -68.85
+      ]
+    },
+    "VEN": {
+      "name": "Vendimia harvest festival",
+      "icon": "🍇",
+      "blurb": "Harvest festival.",
+      "at": [
+        -32.895,
+        -68.875
+      ]
+    },
+    "MEN": {
+      "name": "Mendoza Airport",
+      "icon": "✈️",
+      "blurb": "Mendoza's airport.",
+      "at": [
+        -32.8317,
+        -68.7929
+      ]
+    },
+    "CAT": {
+      "name": "Catena Zapata pyramid winery",
+      "icon": "🔺",
+      "blurb": "A Mayan-style winery.",
+      "at": [
+        -33.005,
+        -68.865
+      ]
+    },
+    "NOR": {
+      "name": "Norton winery",
+      "icon": "🍷",
+      "blurb": "A historic winery.",
+      "at": [
+        -33.07,
+        -68.95
+      ]
+    },
+    "CHA": {
+      "name": "Chandon sparkling cellars",
+      "icon": "🍾",
+      "blurb": "Sparkling wine.",
+      "at": [
+        -33.02,
+        -68.87
+      ]
+    },
+    "LUJ": {
+      "name": "Luján de Cuyo winery lunch",
+      "icon": "🍽️",
+      "blurb": "Lunch among vines.",
+      "at": [
+        -33.04,
+        -68.88
+      ]
+    },
+    "BIK": {
+      "name": "Wine tour by bike",
+      "icon": "🚲",
+      "blurb": "Cycle between wineries.",
+      "at": [
+        -32.98,
+        -68.79
+      ]
+    },
+    "OLI": {
+      "name": "Olive oil farm",
+      "icon": "🫒",
+      "blurb": "Olive oil.",
+      "at": [
+        -32.985,
+        -68.8
+      ]
+    },
+    "CAC": {
+      "name": "Cacheuta hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -33.03,
+        -69.11
+      ]
+    },
+    "MAI": {
+      "name": "Maipú bodegas",
+      "icon": "🍷",
+      "blurb": "Wineries.",
+      "at": [
+        -32.98,
+        -68.78
+      ]
+    },
+    "MUS": {
+      "name": "Wine museum",
+      "icon": "🏛️",
+      "blurb": "Wine history.",
+      "at": [
+        -32.97,
+        -68.78
+      ]
+    },
+    "BEE": {
+      "name": "Beer garden at a microbrewery",
+      "icon": "🍺",
+      "blurb": "Craft beer.",
+      "at": [
+        -33.01,
+        -68.85
+      ]
+    },
+    "UCO": {
+      "name": "Uco Valley",
+      "icon": "🏔️",
+      "blurb": "High-altitude vineyards.",
+      "at": [
+        -33.6,
+        -69.2
+      ]
+    },
+    "ZUC": {
+      "name": "Zuccardi Valle de Uco",
+      "icon": "🍷",
+      "blurb": "A stone winery.",
+      "at": [
+        -33.64,
+        -69.24
+      ]
+    },
+    "SAL": {
+      "name": "Salentein and its gallery",
+      "icon": "🖼️",
+      "blurb": "Winery and art.",
+      "at": [
+        -33.34,
+        -69.16
+      ]
+    },
+    "TUP": {
+      "name": "Tupungato",
+      "icon": "🏔️",
+      "blurb": "A valley town.",
+      "at": [
+        -33.37,
+        -69.15
+      ]
+    },
+    "MAN": {
+      "name": "Manzano Histórico",
+      "icon": "🏞️",
+      "blurb": "A historic spot.",
+      "at": [
+        -33.6,
+        -69.37
+      ]
+    },
+    "LAG": {
+      "name": "Laguna del Diamante",
+      "icon": "🏔️",
+      "blurb": "A lake under a volcano.",
+      "at": [
+        -34.16,
+        -69.7
+      ]
+    },
+    "POT": {
+      "name": "Potrerillos dam",
+      "icon": "🌊",
+      "blurb": "A reservoir.",
+      "at": [
+        -32.96,
+        -69.2
+      ]
+    },
+    "RAF": {
+      "name": "Mendoza River rafting",
+      "icon": "🚣",
+      "blurb": "Whitewater.",
+      "at": [
+        -32.97,
+        -69.23
+      ]
+    },
+    "ZIP": {
+      "name": "Zip line",
+      "icon": "🪢",
+      "blurb": "Zip line.",
+      "at": [
+        -32.965,
+        -69.21
+      ]
+    },
+    "HOR": {
+      "name": "Horseback ride with gauchos",
+      "icon": "🐎",
+      "blurb": "Ride with gauchos.",
+      "at": [
+        -32.95,
+        -69.18
+      ]
+    },
+    "PDI": {
+      "name": "Puente del Inca",
+      "icon": "🌉",
+      "blurb": "A natural bridge.",
+      "at": [
+        -32.823,
+        -69.91
+      ]
+    },
+    "ACO": {
+      "name": "Aconcagua Park and Plaza Francia",
+      "icon": "🏔️",
+      "blurb": "The highest peak outside Asia.",
+      "at": [
+        -32.6532,
+        -70.0109
+      ]
+    },
+    "CRI": {
+      "name": "Christ the Redeemer of the Andes",
+      "icon": "✝️",
+      "blurb": "A statue on the border.",
+      "at": [
+        -32.82,
+        -70.07
+      ]
+    },
+    "USP": {
+      "name": "Uspallata",
+      "icon": "🏜️",
+      "blurb": "A valley town.",
+      "at": [
+        -32.59,
+        -69.35
+      ]
+    },
+    "PEN": {
+      "name": "Penitentes",
+      "icon": "⛷️",
+      "blurb": "A ski area.",
+      "at": [
+        -32.84,
+        -69.85
+      ]
+    },
+    "LAS": {
+      "name": "Las Leñas skiing",
+      "icon": "⛷️",
+      "blurb": "A ski resort.",
+      "at": [
+        -35.16,
+        -70.08
+      ]
+    },
+    "VAL": {
+      "name": "Villavicencio",
+      "icon": "🏨",
+      "blurb": "A historic spa.",
+      "at": [
+        -32.52,
+        -68.92
+      ]
+    },
+    "CAR": {
+      "name": "Caracoles road",
+      "icon": "🛣️",
+      "blurb": "A switchback road.",
+      "at": [
+        -32.5,
+        -69
+      ]
+    },
+    "PAR": {
+      "name": "Paragliding at Cerro Arco",
+      "icon": "🪂",
+      "blurb": "Paragliding.",
+      "at": [
+        -32.9,
+        -68.95
+      ]
+    },
+    "SRF": {
+      "name": "San Rafael",
+      "icon": "🍷",
+      "blurb": "A southern wine town.",
+      "at": [
+        -34.6177,
+        -68.3301
+      ]
+    },
+    "ATU": {
+      "name": "Atuel Canyon",
+      "icon": "🏞️",
+      "blurb": "A canyon.",
+      "at": [
+        -34.85,
+        -68.55
+      ]
+    },
+    "PAY": {
+      "name": "La Payunia volcanoes",
+      "icon": "🌋",
+      "blurb": "Volcano fields.",
+      "at": [
+        -36.4,
+        -69.2
+      ]
+    },
+    "MAL": {
+      "name": "Malargüe planetarium",
+      "icon": "🌌",
+      "blurb": "A planetarium.",
+      "at": [
+        -35.47,
+        -69.58
+      ]
+    },
+    "CBR": {
+      "name": "Caverna de las Brujas",
+      "icon": "🕳️",
+      "blurb": "Witches' Cave.",
+      "at": [
+        -35.8,
+        -69.82
+      ]
+    },
+    "$MET": {
+      "name": "Metrotranvía",
+      "icon": "🚋",
+      "blurb": "Light rail."
+    },
+    "$BUS": {
+      "name": "Andesmar bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$BAN": {
+      "name": "Bus over the Andes to Santiago",
+      "icon": "🚌",
+      "blurb": "Bus to Chile."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Rental car."
+    }
+  }
+}

@@ -1,0 +1,571 @@
+{
+  "deck": "australia",
+  "title": "Australia",
+  "tiles": {
+    "SYD": {
+      "name": "Sydney Airport",
+      "icon": "✈️",
+      "blurb": "Kingsford Smith, Australia's busiest airport, on the shore of Botany Bay.",
+      "at": [
+        -33.9399,
+        151.1753
+      ]
+    },
+    "OPH": {
+      "name": "Sydney Opera House",
+      "icon": "🎭",
+      "blurb": "Jørn Utzon's sail-roofed opera house on Bennelong Point, a UNESCO site.",
+      "at": [
+        -33.8568,
+        151.2153
+      ]
+    },
+    "HBC": {
+      "name": "Harbour Bridge climb",
+      "icon": "🌉",
+      "blurb": "Climb the arch of the 'Coathanger' to 134 meters above the harbour.",
+      "at": [
+        -33.8523,
+        151.2108
+      ]
+    },
+    "BON": {
+      "name": "Bondi to Coogee walk",
+      "icon": "🏄",
+      "blurb": "A clifftop walk from Bondi past ocean pools and coves to Coogee.",
+      "at": [
+        -33.8915,
+        151.2767
+      ]
+    },
+    "MAN": {
+      "name": "Manly ferry and beach",
+      "icon": "⛴️",
+      "blurb": "A ferry ride across the harbour to a surf beach lined with Norfolk pines.",
+      "at": [
+        -33.7969,
+        151.2878
+      ]
+    },
+    "ROC": {
+      "name": "The Rocks",
+      "icon": "🍺",
+      "blurb": "The site of the first convict settlement, with sandstone lanes, pubs and weekend markets.",
+      "at": [
+        -33.8599,
+        151.209
+      ]
+    },
+    "TAR": {
+      "name": "Taronga Zoo",
+      "icon": "🦒",
+      "blurb": "A zoo on the harbour's north shore where giraffes look out over the city skyline.",
+      "at": [
+        -33.8436,
+        151.2411
+      ]
+    },
+    "BMT": {
+      "name": "Blue Mountains",
+      "icon": "⛰️",
+      "blurb": "Sandstone cliffs and eucalyptus valleys that look blue from oil haze, with the Three Sisters.",
+      "at": [
+        -33.732,
+        150.312
+      ]
+    },
+    "HUN": {
+      "name": "Hunter Valley wine",
+      "icon": "🍷",
+      "blurb": "Australia's oldest wine region, known for Semillon and Shiraz.",
+      "at": [
+        -32.79,
+        151.29
+      ]
+    },
+    "BYR": {
+      "name": "Byron Bay",
+      "icon": "🌊",
+      "blurb": "A surf town and the mainland's most easterly point, with a lighthouse and laid-back vibe.",
+      "at": [
+        -28.6474,
+        153.602
+      ]
+    },
+    "JER": {
+      "name": "Jervis Bay",
+      "icon": "🐬",
+      "blurb": "A bay of famously white sand and clear water, visited by dolphins.",
+      "at": [
+        -35.05,
+        150.7
+      ]
+    },
+    "CBR": {
+      "name": "Canberra",
+      "icon": "🏛️",
+      "blurb": "The planned capital, with Parliament House and the Australian War Memorial.",
+      "at": [
+        -35.2809,
+        149.13
+      ]
+    },
+    "SNW": {
+      "name": "Snowy Mountains",
+      "icon": "🏔️",
+      "blurb": "Australia's highest peaks, with ski resorts and Mount Kosciuszko.",
+      "at": [
+        -36.456,
+        148.263
+      ]
+    },
+    "MEL": {
+      "name": "Melbourne Airport",
+      "icon": "✈️",
+      "blurb": "Melbourne's main airport at Tullamarine.",
+      "at": [
+        -37.669,
+        144.841
+      ]
+    },
+    "LAN": {
+      "name": "Melbourne laneways",
+      "icon": "☕",
+      "blurb": "Graffiti-covered lanes full of tiny cafés and bars, the heart of Melbourne's coffee culture.",
+      "at": [
+        -37.816,
+        144.969
+      ]
+    },
+    "MCG": {
+      "name": "Footy at the MCG",
+      "icon": "🏉",
+      "blurb": "Australian Rules football at the 100,000-seat Melbourne Cricket Ground.",
+      "at": [
+        -37.82,
+        144.9834
+      ]
+    },
+    "QVM": {
+      "name": "Queen Victoria Market",
+      "icon": "🧺",
+      "blurb": "A huge open-air market in business since 1878, with night markets in summer.",
+      "at": [
+        -37.8076,
+        144.9568
+      ]
+    },
+    "GOR": {
+      "name": "Great Ocean Road",
+      "icon": "🛣️",
+      "blurb": "A 240-kilometer coastal road built by returned soldiers, past surf beaches and rainforest.",
+      "at": [
+        -38.68,
+        143.39
+      ]
+    },
+    "APO": {
+      "name": "Twelve Apostles",
+      "icon": "🪨",
+      "blurb": "Limestone stacks rising from the Southern Ocean, golden at sunset.",
+      "at": [
+        -38.6662,
+        143.105
+      ]
+    },
+    "PHI": {
+      "name": "Phillip Island penguins",
+      "icon": "🐧",
+      "blurb": "Each evening little penguins waddle ashore in a parade to their burrows.",
+      "at": [
+        -38.51,
+        145.15
+      ]
+    },
+    "YAR": {
+      "name": "Yarra Valley",
+      "icon": "🍇",
+      "blurb": "Cool-climate wineries and chocolate makers an hour east of Melbourne.",
+      "at": [
+        -37.65,
+        145.45
+      ]
+    },
+    "GRA": {
+      "name": "The Grampians",
+      "icon": "⛰️",
+      "blurb": "Sandstone ranges with rock art, waterfalls and plenty of kangaroos.",
+      "at": [
+        -37.15,
+        142.5
+      ]
+    },
+    "WIL": {
+      "name": "Wilsons Promontory",
+      "icon": "🏖️",
+      "blurb": "The southernmost tip of the mainland, with granite headlands and squeaky sand beaches.",
+      "at": [
+        -39.03,
+        146.32
+      ]
+    },
+    "BNE": {
+      "name": "Brisbane Airport",
+      "icon": "✈️",
+      "blurb": "Brisbane's airport, gateway to Queensland.",
+      "at": [
+        -27.3842,
+        153.1175
+      ]
+    },
+    "LPK": {
+      "name": "Lone Pine Koala Sanctuary",
+      "icon": "🐨",
+      "blurb": "The world's first and largest koala sanctuary, founded in 1927.",
+      "at": [
+        -27.534,
+        152.969
+      ]
+    },
+    "GCO": {
+      "name": "Gold Coast",
+      "icon": "🏄",
+      "blurb": "A strip of high-rises, surf beaches and theme parks at Surfers Paradise.",
+      "at": [
+        -28.0023,
+        153.4145
+      ]
+    },
+    "AUZ": {
+      "name": "Australia Zoo",
+      "icon": "🐊",
+      "blurb": "The zoo made famous by Steve Irwin, with crocodile shows.",
+      "at": [
+        -26.837,
+        152.963
+      ]
+    },
+    "NOO": {
+      "name": "Noosa",
+      "icon": "🌴",
+      "blurb": "A stylish beach town beside a national park where koalas sit in the trees.",
+      "at": [
+        -26.392,
+        153.09
+      ]
+    },
+    "KGA": {
+      "name": "K'gari (Fraser Island)",
+      "icon": "🚙",
+      "blurb": "The world's largest sand island, with rainforest, freshwater lakes and dingoes.",
+      "at": [
+        -25.25,
+        153.15
+      ]
+    },
+    "WHT": {
+      "name": "Whitsundays and Whitehaven Beach",
+      "icon": "🏝️",
+      "blurb": "Seventy-four islands in turquoise water, with dazzling white silica sand at Whitehaven.",
+      "at": [
+        -20.283,
+        149.04
+      ]
+    },
+    "HEA": {
+      "name": "Heart Reef flight",
+      "icon": "❤️",
+      "blurb": "A scenic flight over a coral reef shaped like a heart.",
+      "at": [
+        -19.847,
+        149.188
+      ]
+    },
+    "CNS": {
+      "name": "Cairns Airport",
+      "icon": "✈️",
+      "blurb": "Cairns' airport, the gateway to the reef and rainforest.",
+      "at": [
+        -16.8858,
+        145.755
+      ]
+    },
+    "GBR": {
+      "name": "Great Barrier Reef snorkel",
+      "icon": "🐠",
+      "blurb": "The world's largest coral reef system, snorkeled among turtles and clownfish.",
+      "at": [
+        -16.7,
+        146.1
+      ]
+    },
+    "DAI": {
+      "name": "Daintree Rainforest",
+      "icon": "🌿",
+      "blurb": "The world's oldest tropical rainforest, home of the cassowary.",
+      "at": [
+        -16.25,
+        145.4
+      ]
+    },
+    "CAP": {
+      "name": "Cape Tribulation",
+      "icon": "🏖️",
+      "blurb": "Where the rainforest meets the reef, on beaches backed by jungle.",
+      "at": [
+        -16.088,
+        145.463
+      ]
+    },
+    "KUR": {
+      "name": "Kuranda Scenic Railway",
+      "icon": "🚂",
+      "blurb": "A historic railway climbing past waterfalls through rainforest to the village of Kuranda.",
+      "at": [
+        -16.818,
+        145.638
+      ]
+    },
+    "LIZ": {
+      "name": "Lizard Island",
+      "icon": "🏝️",
+      "blurb": "A remote island resort on the outer reef, reached by small plane.",
+      "at": [
+        -14.668,
+        145.46
+      ]
+    },
+    "ULU": {
+      "name": "Uluru at sunset",
+      "icon": "🌇",
+      "blurb": "The great sandstone monolith sacred to the Anangu, glowing red at sunset.",
+      "at": [
+        -25.3444,
+        131.0369
+      ]
+    },
+    "UFS": {
+      "name": "Uluru Field of Light",
+      "icon": "💡",
+      "blurb": "Bruce Munro's field of 50,000 glowing lights spread across the desert.",
+      "at": [
+        -25.26,
+        131.03
+      ]
+    },
+    "KAT": {
+      "name": "Kata Tjuta",
+      "icon": "⛰️",
+      "blurb": "Thirty-six red domes west of Uluru, explored on the Valley of the Winds walk.",
+      "at": [
+        -25.3,
+        130.73
+      ]
+    },
+    "KIN": {
+      "name": "Kings Canyon",
+      "icon": "🏜️",
+      "blurb": "A canyon with 100-meter sandstone walls and a palm-fringed waterhole.",
+      "at": [
+        -24.255,
+        131.57
+      ]
+    },
+    "ALI": {
+      "name": "Alice Springs",
+      "icon": "🏘️",
+      "blurb": "The outback town in the middle of the continent, with the Royal Flying Doctor base.",
+      "at": [
+        -23.698,
+        133.8807
+      ]
+    },
+    "DRW": {
+      "name": "Darwin",
+      "icon": "🌅",
+      "blurb": "The tropical capital of the Top End, with sunset markets and crocodile cruises.",
+      "at": [
+        -12.4634,
+        130.8456
+      ]
+    },
+    "KAK": {
+      "name": "Kakadu",
+      "icon": "🐊",
+      "blurb": "A huge park of wetlands, escarpments and Aboriginal rock art thousands of years old.",
+      "at": [
+        -12.67,
+        132.83
+      ]
+    },
+    "LIT": {
+      "name": "Litchfield",
+      "icon": "💦",
+      "blurb": "Waterfalls and swimming holes, and termite mounds aligned north to south.",
+      "at": [
+        -13.17,
+        130.78
+      ]
+    },
+    "KIM": {
+      "name": "The Kimberley",
+      "icon": "🏞️",
+      "blurb": "A remote region of gorges, beehive domes and huge tides in the far northwest.",
+      "at": [
+        -17.5,
+        126
+      ]
+    },
+    "BRM": {
+      "name": "Broome's Cable Beach",
+      "icon": "🐪",
+      "blurb": "Camel rides along 22 kilometers of white sand at sunset.",
+      "at": [
+        -17.933,
+        122.21
+      ]
+    },
+    "ADL": {
+      "name": "Adelaide",
+      "icon": "⛪",
+      "blurb": "A gracious city of churches and parklands on the Gulf St Vincent.",
+      "at": [
+        -34.9285,
+        138.6007
+      ]
+    },
+    "BAR": {
+      "name": "Barossa Valley",
+      "icon": "🍷",
+      "blurb": "A valley famous for its Shiraz, settled by German Lutherans in the 1840s.",
+      "at": [
+        -34.53,
+        138.95
+      ]
+    },
+    "KAN": {
+      "name": "Kangaroo Island",
+      "icon": "🦘",
+      "blurb": "An island zoo without fences, with sea lions, koalas and wildlife-rich wilderness.",
+      "at": [
+        -35.8,
+        137.2
+      ]
+    },
+    "PER": {
+      "name": "Perth",
+      "icon": "🏙️",
+      "blurb": "The sunny, remote capital of Western Australia on the Swan River.",
+      "at": [
+        -31.9505,
+        115.8605
+      ]
+    },
+    "ROT": {
+      "name": "Rottnest Island quokkas",
+      "icon": "🤳",
+      "blurb": "A car-free island off Perth, home to smiling quokkas.",
+      "at": [
+        -32,
+        115.51
+      ]
+    },
+    "PIN": {
+      "name": "The Pinnacles",
+      "icon": "🗿",
+      "blurb": "Thousands of limestone pillars rising from yellow sand in Nambung National Park.",
+      "at": [
+        -30.606,
+        115.158
+      ]
+    },
+    "MAR": {
+      "name": "Margaret River",
+      "icon": "🍇",
+      "blurb": "Surf breaks, caves and world-class Cabernet in the southwest.",
+      "at": [
+        -33.953,
+        115.073
+      ]
+    },
+    "NIN": {
+      "name": "Ningaloo Reef whale sharks",
+      "icon": "🦈",
+      "blurb": "A fringing reef where you can swim beside whale sharks from March to July.",
+      "at": [
+        -22.69,
+        113.68
+      ]
+    },
+    "MON": {
+      "name": "Monkey Mia",
+      "icon": "🐬",
+      "blurb": "Wild bottlenose dolphins come into the shallows of Shark Bay each morning.",
+      "at": [
+        -25.79,
+        113.72
+      ]
+    },
+    "HBA": {
+      "name": "Hobart's MONA",
+      "icon": "🖼️",
+      "blurb": "Hobart's subversive underground art museum, reached by ferry up the Derwent River.",
+      "at": [
+        -42.813,
+        147.261
+      ]
+    },
+    "CRA": {
+      "name": "Cradle Mountain",
+      "icon": "🏔️",
+      "blurb": "A jagged peak above a glacial lake, start of the Overland Track.",
+      "at": [
+        -41.65,
+        145.95
+      ]
+    },
+    "WIN": {
+      "name": "Wineglass Bay",
+      "icon": "🏖️",
+      "blurb": "A perfect curve of white sand on the Freycinet Peninsula, seen from a lookout.",
+      "at": [
+        -42.15,
+        148.3
+      ]
+    },
+    "PAR": {
+      "name": "Port Arthur",
+      "icon": "⛓️",
+      "blurb": "The ruins of a 19th-century convict penal settlement, a UNESCO site.",
+      "at": [
+        -43.147,
+        147.851
+      ]
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights connect cities thousands of kilometers apart."
+    },
+    "$GHN": {
+      "name": "The Ghan",
+      "icon": "🚂",
+      "blurb": "The legendary train between Adelaide and Darwin, through the Red Centre."
+    },
+    "$CMV": {
+      "name": "Campervan",
+      "icon": "🚐",
+      "blurb": "A campervan for the open road, with campsites under the stars."
+    },
+    "$FER": {
+      "name": "Ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries to the islands and across Sydney Harbour."
+    },
+    "$SPT": {
+      "name": "Spirit of Tasmania",
+      "icon": "🛳️",
+      "blurb": "The overnight car ferry across Bass Strait from Melbourne to Tasmania."
+    }
+  }
+}

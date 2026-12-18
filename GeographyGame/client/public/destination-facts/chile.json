@@ -1,0 +1,580 @@
+{
+  "deck": "chile",
+  "title": "Chile",
+  "tiles": {
+    "SCL": {
+      "name": "Santiago Airport",
+      "icon": "✈️",
+      "blurb": "Santiago's airport, Chile's main gateway.",
+      "at": [
+        -33.393,
+        -70.7858
+      ]
+    },
+    "PDA": {
+      "name": "Santiago's Plaza de Armas",
+      "icon": "⛪",
+      "blurb": "Santiago's founding square, with the cathedral and street performers.",
+      "at": [
+        -33.4378,
+        -70.6505
+      ]
+    },
+    "SCR": {
+      "name": "Cerro San Cristóbal",
+      "icon": "🚡",
+      "blurb": "A hill topped by a statue of the Virgin, reached by funicular.",
+      "at": [
+        -33.425,
+        -70.633
+      ]
+    },
+    "CHA": {
+      "name": "La Chascona",
+      "icon": "🏠",
+      "blurb": "Pablo Neruda's quirky Santiago house, built for his lover.",
+      "at": [
+        -33.431,
+        -70.6345
+      ]
+    },
+    "MER": {
+      "name": "Mercado Central",
+      "icon": "🐟",
+      "blurb": "A cast-iron market hall serving seafood stews and ceviche.",
+      "at": [
+        -33.433,
+        -70.651
+      ]
+    },
+    "COS": {
+      "name": "Sky Costanera",
+      "icon": "🏙️",
+      "blurb": "An observation deck atop South America's tallest building.",
+      "at": [
+        -33.417,
+        -70.606
+      ]
+    },
+    "MAI": {
+      "name": "Maipo Valley wine",
+      "icon": "🍷",
+      "blurb": "Cabernet wineries at Santiago's edge, at the foot of the Andes.",
+      "at": [
+        -33.65,
+        -70.58
+      ]
+    },
+    "COL": {
+      "name": "Colchagua Valley",
+      "icon": "🍇",
+      "blurb": "Chile's red wine heartland, known for Carménère.",
+      "at": [
+        -34.64,
+        -71.35
+      ]
+    },
+    "CDM": {
+      "name": "Cajón del Maipo",
+      "icon": "🏔️",
+      "blurb": "A canyon of rafting, hot springs and glaciers near Santiago.",
+      "at": [
+        -33.75,
+        -70.2
+      ]
+    },
+    "VAL": {
+      "name": "Valle Nevado skiing",
+      "icon": "⛷️",
+      "blurb": "A large ski resort an hour above Santiago.",
+      "at": [
+        -33.357,
+        -70.247
+      ]
+    },
+    "POR": {
+      "name": "Portillo",
+      "icon": "🎿",
+      "blurb": "A historic ski resort beside a lake on the Argentine border.",
+      "at": [
+        -32.835,
+        -70.13
+      ]
+    },
+    "VAP": {
+      "name": "Valparaíso",
+      "icon": "🎨",
+      "blurb": "A port city of colorful hillside houses, murals and old funiculars.",
+      "at": [
+        -33.0472,
+        -71.6127
+      ]
+    },
+    "VIN": {
+      "name": "Viña del Mar",
+      "icon": "🏖️",
+      "blurb": "A beach resort with gardens, a flower clock and a casino.",
+      "at": [
+        -33.0245,
+        -71.5518
+      ]
+    },
+    "ISN": {
+      "name": "Isla Negra",
+      "icon": "⚓",
+      "blurb": "Neruda's seaside house, full of ships' figureheads.",
+      "at": [
+        -33.443,
+        -71.683
+      ]
+    },
+    "PIC": {
+      "name": "Pichilemu surf",
+      "icon": "🏄",
+      "blurb": "Chile's surf capital, with the big waves of Punta de Lobos.",
+      "at": [
+        -34.387,
+        -72.004
+      ]
+    },
+    "ATA": {
+      "name": "San Pedro de Atacama",
+      "icon": "🏜️",
+      "blurb": "An adobe oasis village in the world's driest non-polar desert.",
+      "at": [
+        -22.9087,
+        -68.1997
+      ]
+    },
+    "MOO": {
+      "name": "Valle de la Luna",
+      "icon": "🌙",
+      "blurb": "Salt-crusted ridges and dunes that turn pink at sunset.",
+      "at": [
+        -22.92,
+        -68.29
+      ]
+    },
+    "GEY": {
+      "name": "El Tatio geysers at dawn",
+      "icon": "♨️",
+      "blurb": "Dozens of geysers steaming in the freezing dawn at 4,300 meters.",
+      "at": [
+        -22.333,
+        -68.01
+      ]
+    },
+    "PIE": {
+      "name": "Piedras Rojas and the altiplano lagoons",
+      "icon": "🏞️",
+      "blurb": "Red rocks beside turquoise high-altitude lagoons.",
+      "at": [
+        -23.64,
+        -67.87
+      ]
+    },
+    "CHX": {
+      "name": "Chaxa flamingos",
+      "icon": "🦩",
+      "blurb": "Flamingos feeding in a lagoon of the Atacama salt flat.",
+      "at": [
+        -23.29,
+        -68.18
+      ]
+    },
+    "CEJ": {
+      "name": "Laguna Cejar float",
+      "icon": "🏊",
+      "blurb": "A lagoon so salty you float like in the Dead Sea.",
+      "at": [
+        -23.06,
+        -68.21
+      ]
+    },
+    "STA": {
+      "name": "Atacama stargazing",
+      "icon": "🌌",
+      "blurb": "Some of the clearest night skies on Earth.",
+      "at": [
+        -22.95,
+        -68.18
+      ]
+    },
+    "ALM": {
+      "name": "ALMA observatory",
+      "icon": "📡",
+      "blurb": "A field of 66 radio antennas at 5,000 meters.",
+      "at": [
+        -23.029,
+        -67.755
+      ]
+    },
+    "PAR": {
+      "name": "Paranal observatory",
+      "icon": "🔭",
+      "blurb": "The Very Large Telescope, on a mountaintop in the desert.",
+      "at": [
+        -24.627,
+        -70.404
+      ]
+    },
+    "HAN": {
+      "name": "Hand of the Desert",
+      "icon": "✋",
+      "blurb": "A giant concrete hand rising from the desert sand.",
+      "at": [
+        -24.158,
+        -70.156
+      ]
+    },
+    "HUM": {
+      "name": "Humberstone ghost town",
+      "icon": "🏚️",
+      "blurb": "An abandoned saltpeter mining town, a UNESCO site.",
+      "at": [
+        -20.206,
+        -69.795
+      ]
+    },
+    "LAU": {
+      "name": "Lauca National Park",
+      "icon": "🦙",
+      "blurb": "Volcanoes, vicuñas and Lake Chungará at 4,500 meters.",
+      "at": [
+        -18.24,
+        -69.2
+      ]
+    },
+    "ELQ": {
+      "name": "Elqui Valley pisco",
+      "icon": "🍇",
+      "blurb": "A valley of pisco distilleries and observatories.",
+      "at": [
+        -30.05,
+        -70.49
+      ]
+    },
+    "LSE": {
+      "name": "La Serena",
+      "icon": "⛪",
+      "blurb": "Chile's second-oldest city, with churches and long beaches.",
+      "at": [
+        -29.9045,
+        -71.2489
+      ]
+    },
+    "PUC": {
+      "name": "Pucón",
+      "icon": "🌋",
+      "blurb": "A lakeside adventure town beneath a smoking volcano.",
+      "at": [
+        -39.282,
+        -71.954
+      ]
+    },
+    "VIL": {
+      "name": "Villarrica volcano",
+      "icon": "🔥",
+      "blurb": "Climb an active volcano to peer into its lava crater.",
+      "at": [
+        -39.42,
+        -71.94
+      ]
+    },
+    "TER": {
+      "name": "Termas Geométricas",
+      "icon": "♨️",
+      "blurb": "Hot springs linked by red wooden walkways in a fern-filled ravine.",
+      "at": [
+        -39.5,
+        -71.87
+      ]
+    },
+    "HUE": {
+      "name": "Huerquehue",
+      "icon": "🌲",
+      "blurb": "A park of lakes and ancient monkey puzzle trees.",
+      "at": [
+        -39.15,
+        -71.72
+      ]
+    },
+    "PVR": {
+      "name": "Puerto Varas",
+      "icon": "🏘️",
+      "blurb": "A lakeside town with German-style houses and volcano views.",
+      "at": [
+        -41.3195,
+        -72.9854
+      ]
+    },
+    "OSO": {
+      "name": "Osorno volcano",
+      "icon": "🗻",
+      "blurb": "A perfect snow-capped volcanic cone above Lake Llanquihue.",
+      "at": [
+        -41.1,
+        -72.49
+      ]
+    },
+    "PET": {
+      "name": "Petrohué waterfalls",
+      "icon": "💦",
+      "blurb": "Turquoise rapids over black volcanic rock.",
+      "at": [
+        -41.14,
+        -72.4
+      ]
+    },
+    "LLA": {
+      "name": "Llanquihue German towns",
+      "icon": "🍰",
+      "blurb": "Lakeside towns of German settlers, known for kuchen.",
+      "at": [
+        -41.257,
+        -73.006
+      ]
+    },
+    "VDV": {
+      "name": "Valdivia",
+      "icon": "🦭",
+      "blurb": "A river city with sea lions at the fish market and Spanish forts.",
+      "at": [
+        -39.8142,
+        -73.2459
+      ]
+    },
+    "CHI": {
+      "name": "Chiloé wooden churches",
+      "icon": "⛪",
+      "blurb": "Wooden churches built by Jesuit missions, a UNESCO site.",
+      "at": [
+        -42.48,
+        -73.76
+      ]
+    },
+    "CAS": {
+      "name": "Castro palafitos",
+      "icon": "🏘️",
+      "blurb": "Colorful houses on stilts over the water in Castro.",
+      "at": [
+        -42.48,
+        -73.762
+      ]
+    },
+    "PEN": {
+      "name": "Chiloé penguins",
+      "icon": "🐧",
+      "blurb": "Islets where Humboldt and Magellanic penguins nest together.",
+      "at": [
+        -41.88,
+        -74.03
+      ]
+    },
+    "PUM": {
+      "name": "Pumalín",
+      "icon": "🌲",
+      "blurb": "A vast park of temperate rainforest and alerce trees.",
+      "at": [
+        -42.6,
+        -72.4
+      ]
+    },
+    "MAR": {
+      "name": "Marble Caves",
+      "icon": "💙",
+      "blurb": "Caves of swirling marble on a glacial lake, visited by boat.",
+      "at": [
+        -46.65,
+        -72.62
+      ]
+    },
+    "QUE": {
+      "name": "Queulat hanging glacier",
+      "icon": "🧊",
+      "blurb": "A glacier hanging over a cliff, feeding waterfalls.",
+      "at": [
+        -44.46,
+        -72.54
+      ]
+    },
+    "CAR": {
+      "name": "Carretera Austral",
+      "icon": "🛣️",
+      "blurb": "A largely gravel road through Patagonia's fjords and forests.",
+      "at": [
+        -45.57,
+        -72.07
+      ]
+    },
+    "SRL": {
+      "name": "San Rafael Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier calving into a lagoon, reached by boat.",
+      "at": [
+        -46.68,
+        -73.85
+      ]
+    },
+    "PNT": {
+      "name": "Puerto Natales",
+      "icon": "⚓",
+      "blurb": "A fjordside town, the base for Torres del Paine.",
+      "at": [
+        -51.7236,
+        -72.4875
+      ]
+    },
+    "TOR": {
+      "name": "Torres del Paine",
+      "icon": "🏔️",
+      "blurb": "Three granite towers rising above glaciers and lakes.",
+      "at": [
+        -50.9423,
+        -73.4068
+      ]
+    },
+    "GRE": {
+      "name": "Grey Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier with blue icebergs floating in its lake.",
+      "at": [
+        -51,
+        -73.2
+      ]
+    },
+    "PUQ": {
+      "name": "Punta Arenas",
+      "icon": "🌊",
+      "blurb": "A city on the Strait of Magellan.",
+      "at": [
+        -53.1638,
+        -70.9171
+      ]
+    },
+    "MAG": {
+      "name": "Magdalena Island penguins",
+      "icon": "🐧",
+      "blurb": "An island with tens of thousands of Magellanic penguins.",
+      "at": [
+        -52.92,
+        -70.57
+      ]
+    },
+    "HOR": {
+      "name": "Cape Horn",
+      "icon": "🌊",
+      "blurb": "The southern tip of the Americas, where oceans collide.",
+      "at": [
+        -55.98,
+        -67.27
+      ]
+    },
+    "IPC": {
+      "name": "Easter Island moai",
+      "icon": "🗿",
+      "blurb": "Nearly 1,000 giant stone heads carved by the Rapa Nui people.",
+      "at": [
+        -27.1127,
+        -109.3497
+      ]
+    },
+    "TON": {
+      "name": "Ahu Tongariki sunrise",
+      "icon": "🌅",
+      "blurb": "Fifteen moai standing in a row as the sun rises behind them.",
+      "at": [
+        -27.1258,
+        -109.2768
+      ]
+    },
+    "RAN": {
+      "name": "Rano Raraku quarry",
+      "icon": "⛰️",
+      "blurb": "The volcanic quarry where moai were carved, many still on its slopes.",
+      "at": [
+        -27.122,
+        -109.288
+      ]
+    },
+    "ANA": {
+      "name": "Anakena beach",
+      "icon": "🏝️",
+      "blurb": "A white sand beach with palms and restored moai.",
+      "at": [
+        -27.073,
+        -109.322
+      ]
+    },
+    "ORO": {
+      "name": "Orongo",
+      "icon": "🦅",
+      "blurb": "A ceremonial village on a crater rim, site of the birdman cult.",
+      "at": [
+        -27.19,
+        -109.44
+      ]
+    },
+    "JFE": {
+      "name": "Juan Fernández Islands",
+      "icon": "🏝️",
+      "blurb": "The islands where a castaway inspired Robinson Crusoe.",
+      "at": [
+        -33.64,
+        -78.83
+      ]
+    },
+    "PIS": {
+      "name": "Pisco sour",
+      "icon": "🍸",
+      "blurb": "Grape brandy with lime and egg white, also claimed by Peru.",
+      "at": [
+        -33.44,
+        -70.64
+      ]
+    },
+    "EMP": {
+      "name": "Empanadas",
+      "icon": "🥟",
+      "blurb": "Baked empanadas de pino, filled with beef, onion, egg and olive.",
+      "at": [
+        -33.435,
+        -70.645
+      ]
+    },
+    "CUR": {
+      "name": "Curanto",
+      "icon": "🦪",
+      "blurb": "Shellfish, meat and potatoes cooked in a pit with hot stones in Chiloé.",
+      "at": [
+        -42.475,
+        -73.765
+      ]
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Flights span Chile's 4,300-kilometer length."
+    },
+    "$BUS": {
+      "name": "Overnight bus",
+      "icon": "🚌",
+      "blurb": "Comfortable overnight buses along the Pan-American Highway."
+    },
+    "$FER": {
+      "name": "Navimag ferry",
+      "icon": "⛴️",
+      "blurb": "A ferry through the fjords of Patagonia."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "Self-drive the Carretera Austral and the desert."
+    },
+    "$TRN": {
+      "name": "EFE train",
+      "icon": "🚆",
+      "blurb": "Trains south from Santiago."
+    }
+  }
+}

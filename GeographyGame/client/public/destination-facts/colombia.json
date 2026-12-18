@@ -1,0 +1,544 @@
+{
+  "deck": "colombia",
+  "title": "Colombia",
+  "tiles": {
+    "BOG": {
+      "name": "Bogotá Airport",
+      "icon": "✈️",
+      "blurb": "El Dorado, Bogotá's airport, one of Latin America's busiest.",
+      "at": [
+        4.7016,
+        -74.1469
+      ]
+    },
+    "CAN": {
+      "name": "La Candelaria",
+      "icon": "🏘️",
+      "blurb": "Bogotá's colonial heart of colorful houses and street art.",
+      "at": [
+        4.597,
+        -74.073
+      ]
+    },
+    "GOL": {
+      "name": "Gold Museum",
+      "icon": "🥇",
+      "blurb": "Over 34,000 pre-Columbian gold pieces, including the Muisca raft.",
+      "at": [
+        4.6019,
+        -74.072
+      ]
+    },
+    "BOT": {
+      "name": "Botero Museum",
+      "icon": "🎨",
+      "blurb": "Fernando Botero's donated collection of his own rounded figures and European masters.",
+      "at": [
+        4.5966,
+        -74.0731
+      ]
+    },
+    "MON": {
+      "name": "Monserrate",
+      "icon": "⛰️",
+      "blurb": "A mountain topped by a church, reached by cable car, above the city.",
+      "at": [
+        4.6058,
+        -74.056
+      ]
+    },
+    "BOL": {
+      "name": "Plaza de Bolívar",
+      "icon": "🏛️",
+      "blurb": "Bogotá's main square, ringed by the cathedral and congress.",
+      "at": [
+        4.5981,
+        -74.0761
+      ]
+    },
+    "GRA": {
+      "name": "Graffiti tour",
+      "icon": "🎨",
+      "blurb": "A tour of Bogotá's vibrant murals and political street art.",
+      "at": [
+        4.6,
+        -74.07
+      ]
+    },
+    "USA": {
+      "name": "Usaquén flea market",
+      "icon": "🛍️",
+      "blurb": "A Sunday flea market in a former colonial village.",
+      "at": [
+        4.695,
+        -74.031
+      ]
+    },
+    "PLO": {
+      "name": "Paloquemao market",
+      "icon": "🍍",
+      "blurb": "Bogotá's biggest market, with exotic fruit and flower stalls.",
+      "at": [
+        4.615,
+        -74.087
+      ]
+    },
+    "AJI": {
+      "name": "Ajiaco",
+      "icon": "🍲",
+      "blurb": "Bogotá's chicken and potato soup with corn, capers and cream.",
+      "at": [
+        4.599,
+        -74.074
+      ]
+    },
+    "ZIP": {
+      "name": "Zipaquirá Salt Cathedral",
+      "icon": "⛪",
+      "blurb": "A church carved 180 meters underground in a salt mine.",
+      "at": [
+        5.019,
+        -74.012
+      ]
+    },
+    "GUA": {
+      "name": "Guatavita lagoon",
+      "icon": "🏞️",
+      "blurb": "The sacred crater lake of the El Dorado legend.",
+      "at": [
+        4.978,
+        -73.777
+      ]
+    },
+    "VDL": {
+      "name": "Villa de Leyva",
+      "icon": "🏘️",
+      "blurb": "A whitewashed colonial town with one of South America's largest squares.",
+      "at": [
+        5.634,
+        -73.525
+      ]
+    },
+    "MDE": {
+      "name": "Medellín Airport",
+      "icon": "✈️",
+      "blurb": "Medellín's airport, in the mountains above the city.",
+      "at": [
+        6.1645,
+        -75.4231
+      ]
+    },
+    "COM": {
+      "name": "Comuna 13",
+      "icon": "🎨",
+      "blurb": "A once violent neighborhood transformed with escalators and murals.",
+      "at": [
+        6.256,
+        -75.62
+      ]
+    },
+    "PLA": {
+      "name": "Plaza Botero",
+      "icon": "🗿",
+      "blurb": "A square of 23 bronze sculptures by Botero.",
+      "at": [
+        6.252,
+        -75.569
+      ]
+    },
+    "POB": {
+      "name": "El Poblado nights",
+      "icon": "🍸",
+      "blurb": "Medellín's leafy district of bars and clubs.",
+      "at": [
+        6.209,
+        -75.568
+      ]
+    },
+    "GTP": {
+      "name": "Guatapé and El Peñol",
+      "icon": "🪨",
+      "blurb": "A colorful town and a giant rock with 740 steps to the top.",
+      "at": [
+        6.221,
+        -75.179
+      ]
+    },
+    "JAR": {
+      "name": "Jardín",
+      "icon": "☕",
+      "blurb": "A coffee town with a colorful square and a basilica.",
+      "at": [
+        5.598,
+        -75.819
+      ]
+    },
+    "SFA": {
+      "name": "Santa Fe de Antioquia",
+      "icon": "🏘️",
+      "blurb": "A colonial town of white houses near a suspension bridge.",
+      "at": [
+        6.557,
+        -75.827
+      ]
+    },
+    "FLO": {
+      "name": "Flower festival",
+      "icon": "🌺",
+      "blurb": "Each August flower growers parade with huge floral displays on their backs.",
+      "at": [
+        6.244,
+        -75.581
+      ]
+    },
+    "SAL": {
+      "name": "Salento",
+      "icon": "🏘️",
+      "blurb": "A colorful coffee town near the Cocora Valley.",
+      "at": [
+        4.637,
+        -75.57
+      ]
+    },
+    "COC": {
+      "name": "Cocora Valley wax palms",
+      "icon": "🌴",
+      "blurb": "Wax palms, the world's tallest palms, in a misty valley.",
+      "at": [
+        4.637,
+        -75.487
+      ]
+    },
+    "FIN": {
+      "name": "Coffee finca tour",
+      "icon": "☕",
+      "blurb": "A coffee farm tour, from picking to roasting.",
+      "at": [
+        4.6,
+        -75.65
+      ]
+    },
+    "FIL": {
+      "name": "Filandia",
+      "icon": "🏘️",
+      "blurb": "A colorful hill town with a wooden lookout tower.",
+      "at": [
+        4.675,
+        -75.658
+      ]
+    },
+    "TER": {
+      "name": "Santa Rosa hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs under a waterfall in the Andes.",
+      "at": [
+        4.88,
+        -75.56
+      ]
+    },
+    "PAR": {
+      "name": "Los Nevados",
+      "icon": "🏔️",
+      "blurb": "Snowy volcanoes and páramo in the central Andes.",
+      "at": [
+        4.9,
+        -75.32
+      ]
+    },
+    "MAN": {
+      "name": "Manizales",
+      "icon": "⛪",
+      "blurb": "A university city on a mountain ridge with a tall cathedral.",
+      "at": [
+        5.0703,
+        -75.5138
+      ]
+    },
+    "CTG": {
+      "name": "Cartagena Airport",
+      "icon": "✈️",
+      "blurb": "Cartagena's airport, close to the old city.",
+      "at": [
+        10.4424,
+        -75.513
+      ]
+    },
+    "WAL": {
+      "name": "Cartagena walled city",
+      "icon": "🏰",
+      "blurb": "A colonial port inside thick walls, with bougainvillea balconies.",
+      "at": [
+        10.4236,
+        -75.551
+      ]
+    },
+    "GET": {
+      "name": "Getsemaní",
+      "icon": "🎨",
+      "blurb": "A colorful neighborhood of street art and nightlife.",
+      "at": [
+        10.42,
+        -75.547
+      ]
+    },
+    "ROS": {
+      "name": "Rosario Islands",
+      "icon": "🏝️",
+      "blurb": "Coral islands of white sand off Cartagena.",
+      "at": [
+        10.18,
+        -75.75
+      ]
+    },
+    "BAR": {
+      "name": "Playa Blanca",
+      "icon": "🏖️",
+      "blurb": "A white sand beach on the Barú peninsula.",
+      "at": [
+        10.24,
+        -75.61
+      ]
+    },
+    "MOM": {
+      "name": "Mompox",
+      "icon": "🏘️",
+      "blurb": "A colonial river town that inspired García Márquez.",
+      "at": [
+        9.242,
+        -74.426
+      ]
+    },
+    "SMA": {
+      "name": "Santa Marta",
+      "icon": "🌊",
+      "blurb": "South America's oldest surviving Spanish city.",
+      "at": [
+        11.2408,
+        -74.199
+      ]
+    },
+    "TAY": {
+      "name": "Tayrona National Park",
+      "icon": "🏝️",
+      "blurb": "Jungle beaches between the mountains and the sea.",
+      "at": [
+        11.31,
+        -74.03
+      ]
+    },
+    "MIN": {
+      "name": "Minca",
+      "icon": "☕",
+      "blurb": "A mountain village of coffee farms and waterfalls.",
+      "at": [
+        11.14,
+        -74.12
+      ]
+    },
+    "CIU": {
+      "name": "Ciudad Perdida",
+      "icon": "🏛️",
+      "blurb": "The Lost City of the Tayrona, reached by a four-day jungle trek.",
+      "at": [
+        11.038,
+        -73.925
+      ]
+    },
+    "PAL": {
+      "name": "Palomino",
+      "icon": "🛶",
+      "blurb": "A beach village where you can tube down a river to the sea.",
+      "at": [
+        11.247,
+        -73.56
+      ]
+    },
+    "GUJ": {
+      "name": "La Guajira's Cabo de la Vela",
+      "icon": "🏜️",
+      "blurb": "A desert peninsula of Wayuu people and kitesurfing.",
+      "at": [
+        12.21,
+        -72.15
+      ]
+    },
+    "PDG": {
+      "name": "Punta Gallinas",
+      "icon": "🏜️",
+      "blurb": "The northernmost point of South America, with huge dunes.",
+      "at": [
+        12.46,
+        -71.67
+      ]
+    },
+    "BAQ": {
+      "name": "Barranquilla Carnival",
+      "icon": "🎭",
+      "blurb": "One of the world's biggest carnivals, a UNESCO heritage.",
+      "at": [
+        10.9685,
+        -74.7813
+      ]
+    },
+    "SAN": {
+      "name": "San Andrés",
+      "icon": "🏝️",
+      "blurb": "A Caribbean island known for its sea of seven colors.",
+      "at": [
+        12.5847,
+        -81.7006
+      ]
+    },
+    "PRO": {
+      "name": "Providencia",
+      "icon": "🏝️",
+      "blurb": "A remote, quiet island of reefs and English-speaking islanders.",
+      "at": [
+        13.35,
+        -81.37
+      ]
+    },
+    "CAL": {
+      "name": "Cali salsa",
+      "icon": "💃",
+      "blurb": "The world capital of salsa.",
+      "at": [
+        3.4516,
+        -76.532
+      ]
+    },
+    "POP": {
+      "name": "Popayán",
+      "icon": "⛪",
+      "blurb": "The 'White City' of colonial churches and Easter processions.",
+      "at": [
+        2.4448,
+        -76.6147
+      ]
+    },
+    "SAG": {
+      "name": "San Agustín statues",
+      "icon": "🗿",
+      "blurb": "Hundreds of ancient stone statues guarding tombs.",
+      "at": [
+        1.88,
+        -76.27
+      ]
+    },
+    "TIE": {
+      "name": "Tierradentro tombs",
+      "icon": "⚱️",
+      "blurb": "Painted underground tombs carved into the hillsides.",
+      "at": [
+        2.59,
+        -76.03
+      ]
+    },
+    "TAT": {
+      "name": "Tatacoa Desert",
+      "icon": "🏜️",
+      "blurb": "A red and grey desert with an observatory.",
+      "at": [
+        3.23,
+        -75.17
+      ]
+    },
+    "CNC": {
+      "name": "Caño Cristales",
+      "icon": "🌈",
+      "blurb": "A river colored red, yellow, green and blue by plants.",
+      "at": [
+        2.27,
+        -73.79
+      ]
+    },
+    "PAC": {
+      "name": "Pacific coast humpback whales",
+      "icon": "🐋",
+      "blurb": "Humpback whales breach along the jungle-backed Pacific coast.",
+      "at": [
+        5.71,
+        -77.27
+      ]
+    },
+    "SBR": {
+      "name": "San Gil rafting",
+      "icon": "🚣",
+      "blurb": "Colombia's adventure capital for rafting and paragliding.",
+      "at": [
+        6.555,
+        -73.134
+      ]
+    },
+    "BAI": {
+      "name": "Barichara",
+      "icon": "🏘️",
+      "blurb": "A stone colonial town, perhaps Colombia's prettiest.",
+      "at": [
+        6.636,
+        -73.223
+      ]
+    },
+    "CHI": {
+      "name": "Chicamocha Canyon",
+      "icon": "🚠",
+      "blurb": "A canyon crossed by a cable car.",
+      "at": [
+        6.8,
+        -73
+      ]
+    },
+    "LET": {
+      "name": "Leticia",
+      "icon": "🌳",
+      "blurb": "Colombia's Amazon port on the border with Brazil and Peru.",
+      "at": [
+        -4.215,
+        -69.9406
+      ]
+    },
+    "PUE": {
+      "name": "Puerto Nariño",
+      "icon": "🐬",
+      "blurb": "A car-free Amazon village with pink river dolphins.",
+      "at": [
+        -3.77,
+        -70.36
+      ]
+    },
+    "AMA": {
+      "name": "Amacayacu",
+      "icon": "🌿",
+      "blurb": "A national park of Amazon rainforest.",
+      "at": [
+        -3.75,
+        -70.25
+      ]
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights save hours on mountain roads."
+    },
+    "$BUS": {
+      "name": "Overnight bus",
+      "icon": "🚌",
+      "blurb": "Overnight buses across the Andes."
+    },
+    "$CAB": {
+      "name": "Metrocable",
+      "icon": "🚡",
+      "blurb": "Cable cars linking Medellín's hillside neighborhoods."
+    },
+    "$CHI": {
+      "name": "Chiva bus",
+      "icon": "🚌",
+      "blurb": "Colorful open-sided buses, used for countryside trips and parties."
+    },
+    "$BOA": {
+      "name": "Boat",
+      "icon": "🚤",
+      "blurb": "Boats to the islands and along the rivers."
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "deck": "anchorage",
+  "title": "Anchorage",
+  "tiles": {
+    "ANH": {
+      "name": "Anchorage Museum",
+      "icon": "🏛️",
+      "blurb": "Alaska's largest museum, on art, history and science, with Smithsonian Arctic collections lent by Alaska Native peoples.",
+      "at": [
+        61.2165,
+        -149.884
+      ]
+    },
+    "NHC": {
+      "name": "Alaska Native Heritage Center",
+      "icon": "🛖",
+      "blurb": "A center where Alaska Native peoples share dance, games and life-size traditional dwellings.",
+      "at": [
+        61.232,
+        -149.716
+      ]
+    },
+    "TKC": {
+      "name": "Tony Knowles Coastal Trail",
+      "icon": "🚴",
+      "blurb": "Eighteen kilometers of trail along Cook Inlet, where moose wander and Denali appears on clear days.",
+      "at": [
+        61.21,
+        -149.93
+      ]
+    },
+    "EAR": {
+      "name": "Earthquake Park",
+      "icon": "🌋",
+      "blurb": "A park on land that slid into the inlet during the 1964 quake, the second-strongest ever recorded.",
+      "at": [
+        61.195,
+        -149.975
+      ]
+    },
+    "SHP": {
+      "name": "Ship Creek salmon",
+      "icon": "🎣",
+      "blurb": "Anglers cast for king and silver salmon right in downtown Anchorage.",
+      "at": [
+        61.224,
+        -149.887
+      ]
+    },
+    "MKT": {
+      "name": "Saturday market",
+      "icon": "🧺",
+      "blurb": "Summer weekend market of Alaskan crafts, smoked salmon and food stalls.",
+      "at": [
+        61.217,
+        -149.895
+      ]
+    },
+    "REI": {
+      "name": "Reindeer sausage",
+      "icon": "🌭",
+      "blurb": "A grilled reindeer hot dog from a downtown cart, an Anchorage staple.",
+      "at": [
+        61.218,
+        -149.89
+      ]
+    },
+    "KCB": {
+      "name": "King crab dinner",
+      "icon": "🦀",
+      "blurb": "Alaskan king crab legs, boiled and served with melted butter.",
+      "at": [
+        61.219,
+        -149.896
+      ]
+    },
+    "BRE": {
+      "name": "Brewery tour",
+      "icon": "🍺",
+      "blurb": "Local breweries pour ales brewed with glacier water and spruce tips.",
+      "at": [
+        61.19,
+        -149.87
+      ]
+    },
+    "FUR": {
+      "name": "Fur Rendezvous",
+      "icon": "❄️",
+      "blurb": "A winter festival since 1935, with sled dog races, outhouse races and the Running of the Reindeer.",
+      "at": [
+        61.2175,
+        -149.888
+      ]
+    },
+    "IDI": {
+      "name": "Iditarod start",
+      "icon": "🐕",
+      "blurb": "The ceremonial start of the 1,600-kilometer sled dog race to Nome, run on Fourth Avenue in March.",
+      "at": [
+        61.218,
+        -149.888
+      ]
+    },
+    "FLA": {
+      "name": "Flattop Mountain",
+      "icon": "⛰️",
+      "blurb": "Alaska's most climbed peak, a short steep hike above the city with views to Denali.",
+      "at": [
+        61.095,
+        -149.683
+      ]
+    },
+    "LAK": {
+      "name": "Lake Hood floatplane base",
+      "icon": "🛩️",
+      "blurb": "The world's busiest seaplane base, a lake crowded with floatplanes.",
+      "at": [
+        61.18,
+        -149.96
+      ]
+    },
+    "AVM": {
+      "name": "Alaska Aviation Museum",
+      "icon": "✈️",
+      "blurb": "A museum of bush planes and the pilots who opened up Alaska.",
+      "at": [
+        61.179,
+        -149.967
+      ]
+    },
+    "ANC": {
+      "name": "Ted Stevens Airport",
+      "icon": "✈️",
+      "blurb": "Anchorage's airport, one of the world's busiest cargo hubs.",
+      "at": [
+        61.1743,
+        -149.9983
+      ]
+    },
+    "CHU": {
+      "name": "Chugach State Park",
+      "icon": "🏔️",
+      "blurb": "Nearly 2,000 square kilometers of mountains, glaciers and wildlife right at the city's edge.",
+      "at": [
+        61.1,
+        -149.4
+      ]
+    },
+    "EAG": {
+      "name": "Eagle River nature centre",
+      "icon": "🦅",
+      "blurb": "A nature center in a glacial valley with trails, salmon streams and beaver ponds.",
+      "at": [
+        61.235,
+        -149.265
+      ]
+    },
+    "THU": {
+      "name": "Thunderbird Falls",
+      "icon": "💧",
+      "blurb": "A short forest walk to a waterfall in a narrow gorge.",
+      "at": [
+        61.45,
+        -149.37
+      ]
+    },
+    "ALY": {
+      "name": "Alyeska Resort tram",
+      "icon": "🚡",
+      "blurb": "Alaska's largest ski resort, with an aerial tram above hanging glaciers and Turnagain Arm.",
+      "at": [
+        60.97,
+        -149.098
+      ]
+    },
+    "HEL": {
+      "name": "Heli-skiing",
+      "icon": "🚁",
+      "blurb": "Helicopters drop skiers on untouched peaks in the Chugach Mountains.",
+      "at": [
+        60.95,
+        -148.9
+      ]
+    },
+    "SEW": {
+      "name": "Seward Highway drive",
+      "icon": "🛣️",
+      "blurb": "A scenic highway squeezed between mountains and the tidal waters of Turnagain Arm.",
+      "at": [
+        61,
+        -149.6
+      ]
+    },
+    "BEL": {
+      "name": "Beluga Point",
+      "icon": "🐋",
+      "blurb": "A pullout on Turnagain Arm where white beluga whales chase salmon in summer.",
+      "at": [
+        61.0108,
+        -149.6851
+      ]
+    },
+    "BOR": {
+      "name": "Bore tide surfing",
+      "icon": "🏄",
+      "blurb": "A tidal wave up to two meters high rolls up Turnagain Arm, and surfers ride it for miles.",
+      "at": [
+        60.93,
+        -149.35
+      ]
+    },
+    "WIL": {
+      "name": "Alaska Wildlife Conservation Center",
+      "icon": "🦌",
+      "blurb": "A sanctuary for orphaned and injured wildlife: bears, moose, wood bison and musk oxen.",
+      "at": [
+        60.821,
+        -148.98
+      ]
+    },
+    "POR": {
+      "name": "Portage Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier at the head of a lake, reached by boat past floating icebergs.",
+      "at": [
+        60.786,
+        -148.843
+      ]
+    },
+    "BYR": {
+      "name": "Byron Glacier",
+      "icon": "🥾",
+      "blurb": "An easy walk to a glacier and lingering snowfields where ice worms live.",
+      "at": [
+        60.762,
+        -148.868
+      ]
+    },
+    "GIR": {
+      "name": "Girdwood",
+      "icon": "🌲",
+      "blurb": "A small mountain town in a rainforest valley, home to the Alyeska resort.",
+      "at": [
+        60.942,
+        -149.166
+      ]
+    },
+    "KFJ": {
+      "name": "Kenai Fjords cruise",
+      "icon": "🛳️",
+      "blurb": "Cruise out of Seward past tidewater glaciers, humpbacks, orcas and puffins.",
+      "at": [
+        60.104,
+        -149.442
+      ]
+    },
+    "EXI": {
+      "name": "Exit Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier you can walk to, with signs marking how far it has retreated since 1815.",
+      "at": [
+        60.188,
+        -149.631
+      ]
+    },
+    "SEA": {
+      "name": "SeaLife Center",
+      "icon": "🦭",
+      "blurb": "Seward's aquarium and marine rescue center, with sea lions, puffins and octopus.",
+      "at": [
+        60.099,
+        -149.439
+      ]
+    },
+    "HOM": {
+      "name": "Homer Spit",
+      "icon": "⚓",
+      "blurb": "A gravel spit reaching into Kachemak Bay, lined with fishing boats, shops and seafood shacks.",
+      "at": [
+        59.602,
+        -151.418
+      ]
+    },
+    "HAL": {
+      "name": "Halibut fishing",
+      "icon": "🐟",
+      "blurb": "Homer calls itself the halibut capital of the world; charters chase fish weighing over 100 kilograms.",
+      "at": [
+        59.605,
+        -151.415
+      ]
+    },
+    "KEN": {
+      "name": "Kenai River salmon",
+      "icon": "🎣",
+      "blurb": "A turquoise river famous for record king salmon and summer sockeye runs.",
+      "at": [
+        60.487,
+        -151.06
+      ]
+    },
+    "COO": {
+      "name": "Cooper Landing rafting",
+      "icon": "🚣",
+      "blurb": "Rafting down the Kenai River through Kenai canyon, watching for eagles and bears.",
+      "at": [
+        60.487,
+        -149.834
+      ]
+    },
+    "KAT": {
+      "name": "Katmai bears at Brooks Falls",
+      "icon": "🐻",
+      "blurb": "Brown bears stand at the lip of a waterfall catching leaping salmon, reached by floatplane.",
+      "at": [
+        58.555,
+        -155.777
+      ]
+    },
+    "WHI": {
+      "name": "Whittier",
+      "icon": "🚇",
+      "blurb": "A port town reached through a single-lane tunnel shared by cars and trains, where most residents live in one building.",
+      "at": [
+        60.773,
+        -148.684
+      ]
+    },
+    "GLA": {
+      "name": "26 Glacier Cruise",
+      "icon": "🛳️",
+      "blurb": "A day cruise through Prince William Sound past 26 glaciers calving into the sea.",
+      "at": [
+        60.9,
+        -148.1
+      ]
+    },
+    "KAY": {
+      "name": "Sea kayaking",
+      "icon": "🛶",
+      "blurb": "Paddle among sea otters, seals and icebergs in the fjords near Whittier.",
+      "at": [
+        60.78,
+        -148.6
+      ]
+    },
+    "VAL": {
+      "name": "Valdez",
+      "icon": "🏔️",
+      "blurb": "A fishing port ringed by the snowiest mountains in Alaska, where the oil pipeline ends.",
+      "at": [
+        61.1308,
+        -146.3483
+      ]
+    },
+    "MAT": {
+      "name": "Matanuska Glacier walk",
+      "icon": "🧊",
+      "blurb": "A glacier you can walk onto from the highway, with a guide and crampons.",
+      "at": [
+        61.78,
+        -147.79
+      ]
+    },
+    "HAT": {
+      "name": "Hatcher Pass",
+      "icon": "⛏️",
+      "blurb": "An alpine pass with a historic gold mine, tundra trails and lakes.",
+      "at": [
+        61.774,
+        -149.256
+      ]
+    },
+    "MUS": {
+      "name": "Musk Ox Farm",
+      "icon": "🐂",
+      "blurb": "A farm where musk oxen are raised for qiviut, a wool softer than cashmere.",
+      "at": [
+        61.645,
+        -149.043
+      ]
+    },
+    "TAL": {
+      "name": "Talkeetna",
+      "icon": "🏔️",
+      "blurb": "A quirky frontier village where climbers set out for Denali.",
+      "at": [
+        62.324,
+        -150.109
+      ]
+    },
+    "DFL": {
+      "name": "Denali flightseeing",
+      "icon": "🛩️",
+      "blurb": "Flightseeing around Denali, North America's highest peak, often with a glacier landing.",
+      "at": [
+        63.0692,
+        -151.007
+      ]
+    },
+    "DEN": {
+      "name": "Denali National Park",
+      "icon": "🐻",
+      "blurb": "Six million acres of wilderness, toured by bus for grizzlies, caribou, moose and wolves.",
+      "at": [
+        63.73,
+        -148.92
+      ]
+    },
+    "DOG": {
+      "name": "Dog sledding",
+      "icon": "🐕",
+      "blurb": "Mushers' kennels offer rides behind a team of eager huskies.",
+      "at": [
+        61.747,
+        -150.037
+      ]
+    },
+    "AUR": {
+      "name": "Northern lights",
+      "icon": "🌌",
+      "blurb": "From late August to April, the aurora borealis lights up dark Alaskan skies.",
+      "at": [
+        61.5,
+        -149
+      ]
+    },
+    "FAI": {
+      "name": "Fairbanks and Chena Hot Springs",
+      "icon": "♨️",
+      "blurb": "Interior Alaska's hub, with a natural hot spring and an ice museum nearby.",
+      "at": [
+        64.8378,
+        -147.7164
+      ]
+    },
+    "$ARR": {
+      "name": "Alaska Railroad",
+      "icon": "🚂",
+      "blurb": "The railroad runs from Seward through Anchorage to Denali and Fairbanks."
+    },
+    "$FLP": {
+      "name": "Floatplane",
+      "icon": "🛩️",
+      "blurb": "Floatplanes are Alaska's taxis, landing on lakes and rivers beyond the roads."
+    },
+    "$FER": {
+      "name": "Alaska Marine Highway",
+      "icon": "⛴️",
+      "blurb": "State ferries link coastal towns, including Whittier and Valdez."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "A rental car opens up the Seward, Glenn and Parks highways."
+    }
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "deck": "bolivia",
+  "title": "Bolivia",
+  "tiles": {
+    "LPB": {
+      "name": "El Alto Airport",
+      "icon": "✈️",
+      "blurb": "One of the world's highest international airports, at 4,061 meters above La Paz.",
+      "at": [
+        -16.5133,
+        -68.1923
+      ]
+    },
+    "WIT": {
+      "name": "Witches' Market",
+      "icon": "🔮",
+      "blurb": "Stalls selling dried llama fetuses, potions and amulets for Aymara rituals.",
+      "at": [
+        -16.498,
+        -68.138
+      ]
+    },
+    "TEL": {
+      "name": "Mi Teleférico",
+      "icon": "🚡",
+      "blurb": "The world's longest urban cable car network, gliding over La Paz and El Alto.",
+      "at": [
+        -16.5,
+        -68.13
+      ]
+    },
+    "CHO": {
+      "name": "Cholita wrestling",
+      "icon": "🤼",
+      "blurb": "Wrestlers in bowler hats and layered skirts fighting in the ring in El Alto.",
+      "at": [
+        -16.513,
+        -68.17
+      ]
+    },
+    "PMU": {
+      "name": "Plaza Murillo",
+      "icon": "🏛️",
+      "blurb": "The main square of La Paz, with the cathedral, presidential palace and congress.",
+      "at": [
+        -16.4958,
+        -68.1336
+      ]
+    },
+    "MOO": {
+      "name": "Valle de la Luna",
+      "icon": "🌙",
+      "blurb": "A maze of eroded clay spires on the edge of La Paz.",
+      "at": [
+        -16.568,
+        -68.093
+      ]
+    },
+    "DEA": {
+      "name": "Death Road by bike",
+      "icon": "🚵",
+      "blurb": "Mountain biking the once deadly road dropping 3,600 meters from the Andes to the jungle.",
+      "at": [
+        -16.31,
+        -67.8
+      ]
+    },
+    "CHA": {
+      "name": "Chacaltaya",
+      "icon": "🏔️",
+      "blurb": "A peak of 5,400 meters that once held the world's highest ski run, before its glacier melted.",
+      "at": [
+        -16.35,
+        -68.131
+      ]
+    },
+    "HUA": {
+      "name": "Huayna Potosí",
+      "icon": "🧗",
+      "blurb": "A 6,088-meter peak considered one of the easiest 6,000ers to climb.",
+      "at": [
+        -16.27,
+        -68.15
+      ]
+    },
+    "TIW": {
+      "name": "Tiwanaku",
+      "icon": "🗿",
+      "blurb": "The capital of a pre-Inca civilization, with the Gate of the Sun and huge stone heads.",
+      "at": [
+        -16.555,
+        -68.673
+      ]
+    },
+    "COR": {
+      "name": "Coroico",
+      "icon": "🌴",
+      "blurb": "A warm hillside town of coffee and citrus at the end of the Death Road.",
+      "at": [
+        -16.189,
+        -67.727
+      ]
+    },
+    "COP": {
+      "name": "Copacabana",
+      "icon": "⛪",
+      "blurb": "A lakeside town on Titicaca with a Moorish basilica holding a revered Virgin.",
+      "at": [
+        -16.166,
+        -69.086
+      ]
+    },
+    "SOL": {
+      "name": "Isla del Sol",
+      "icon": "☀️",
+      "blurb": "The island where Inca legend says the sun was born, with terraces and ruins.",
+      "at": [
+        -16.02,
+        -69.17
+      ]
+    },
+    "LUN": {
+      "name": "Isla de la Luna",
+      "icon": "🌙",
+      "blurb": "A small island with the ruins of a temple to the moon goddess.",
+      "at": [
+        -16.05,
+        -69.07
+      ]
+    },
+    "SOR": {
+      "name": "Sorata",
+      "icon": "🥾",
+      "blurb": "A valley town at the foot of snowy Illampu, a base for trekking.",
+      "at": [
+        -15.77,
+        -68.65
+      ]
+    },
+    "UYU": {
+      "name": "Salar de Uyuni",
+      "icon": "🧂",
+      "blurb": "The world's largest salt flat, over 10,000 square kilometers of blinding white.",
+      "at": [
+        -20.25,
+        -67.5
+      ]
+    },
+    "MIR": {
+      "name": "Salt flat mirror at sunset",
+      "icon": "🪞",
+      "blurb": "After rain the flat becomes a giant mirror, reflecting the sunset sky.",
+      "at": [
+        -20.3,
+        -67.4
+      ]
+    },
+    "TRA": {
+      "name": "Train cemetery",
+      "icon": "🚂",
+      "blurb": "Rusting steam locomotives abandoned in the desert outside Uyuni.",
+      "at": [
+        -20.48,
+        -66.83
+      ]
+    },
+    "INC": {
+      "name": "Isla Incahuasi cacti",
+      "icon": "🌵",
+      "blurb": "A rocky island of giant cacti in the middle of the salt flat.",
+      "at": [
+        -20.242,
+        -67.627
+      ]
+    },
+    "COL": {
+      "name": "Laguna Colorada flamingos",
+      "icon": "🦩",
+      "blurb": "A red lake colored by algae, home to thousands of flamingos.",
+      "at": [
+        -22.2,
+        -67.78
+      ]
+    },
+    "VER": {
+      "name": "Laguna Verde",
+      "icon": "💚",
+      "blurb": "A green mineral lake at the foot of the Licancabur volcano.",
+      "at": [
+        -22.79,
+        -67.83
+      ]
+    },
+    "SDM": {
+      "name": "Sol de Mañana geysers",
+      "icon": "🌋",
+      "blurb": "Boiling mud pools and steaming fumaroles at almost 5,000 meters.",
+      "at": [
+        -22.433,
+        -67.758
+      ]
+    },
+    "ARB": {
+      "name": "Árbol de Piedra",
+      "icon": "🪨",
+      "blurb": "A rock sculpted by wind into the shape of a tree.",
+      "at": [
+        -22.05,
+        -67.88
+      ]
+    },
+    "DAL": {
+      "name": "Salvador Dalí Desert",
+      "icon": "🎨",
+      "blurb": "A surreal desert of colored sand and rocks, resembling Dalí's paintings.",
+      "at": [
+        -22.63,
+        -67.7
+      ]
+    },
+    "POL": {
+      "name": "Polques hot springs",
+      "icon": "♨️",
+      "blurb": "Natural hot springs beside a lagoon, perfect at dawn in the cold.",
+      "at": [
+        -22.53,
+        -67.65
+      ]
+    },
+    "TUP": {
+      "name": "Tupiza canyons on horseback",
+      "icon": "🐎",
+      "blurb": "Horseback rides through red canyons where Butch Cassidy met his end.",
+      "at": [
+        -21.447,
+        -65.718
+      ]
+    },
+    "SAL": {
+      "name": "Salt hotel night",
+      "icon": "🏨",
+      "blurb": "A hotel built of salt blocks on the edge of the flat.",
+      "at": [
+        -20.3,
+        -66.94
+      ]
+    },
+    "POT": {
+      "name": "Potosí silver mines",
+      "icon": "⛏️",
+      "blurb": "Miners still work the Cerro Rico, which made Potosí one of the world's richest cities.",
+      "at": [
+        -19.618,
+        -65.753
+      ]
+    },
+    "CDM": {
+      "name": "Casa de la Moneda",
+      "icon": "🪙",
+      "blurb": "The Spanish royal mint, where silver from Cerro Rico was struck into coins.",
+      "at": [
+        -19.589,
+        -65.753
+      ]
+    },
+    "SUC": {
+      "name": "Sucre's white city",
+      "icon": "🏛️",
+      "blurb": "Bolivia's whitewashed constitutional capital, where independence was declared.",
+      "at": [
+        -19.0478,
+        -65.2596
+      ]
+    },
+    "REC": {
+      "name": "Recoleta viewpoint",
+      "icon": "🌇",
+      "blurb": "A colonnaded viewpoint above Sucre's white rooftops.",
+      "at": [
+        -19.053,
+        -65.25
+      ]
+    },
+    "DIN": {
+      "name": "Dinosaur footprints",
+      "icon": "🦕",
+      "blurb": "A quarry wall with over 5,000 dinosaur footprints.",
+      "at": [
+        -19.005,
+        -65.29
+      ]
+    },
+    "TAR": {
+      "name": "Tarabuco market",
+      "icon": "🧶",
+      "blurb": "A Sunday market of weavings and indigenous costume.",
+      "at": [
+        -19.283,
+        -64.95
+      ]
+    },
+    "MAR": {
+      "name": "Maragua crater",
+      "icon": "🏞️",
+      "blurb": "A red crater of folded rocks and dinosaur tracks, explored on foot.",
+      "at": [
+        -19,
+        -65.45
+      ]
+    },
+    "CBB": {
+      "name": "Cochabamba Cristo de la Concordia",
+      "icon": "✝️",
+      "blurb": "A statue of Christ above Cochabamba, taller than Rio's.",
+      "at": [
+        -17.384,
+        -66.135
+      ]
+    },
+    "TOR": {
+      "name": "Torotoro dinosaur canyons",
+      "icon": "🦖",
+      "blurb": "Canyons, caves and dinosaur tracks in Bolivia's smallest national park.",
+      "at": [
+        -18.13,
+        -65.76
+      ]
+    },
+    "INA": {
+      "name": "Incallajta",
+      "icon": "🏛️",
+      "blurb": "An Inca fortress on the empire's eastern frontier.",
+      "at": [
+        -17.58,
+        -65.436
+      ]
+    },
+    "ORU": {
+      "name": "Oruro Carnival",
+      "icon": "🎭",
+      "blurb": "A UNESCO-listed carnival of devil dancers and brass bands.",
+      "at": [
+        -17.97,
+        -67.11
+      ]
+    },
+    "SAJ": {
+      "name": "Sajama",
+      "icon": "🌋",
+      "blurb": "Bolivia's highest peak, rising above hot springs and pre-Columbian tombs.",
+      "at": [
+        -18.11,
+        -68.88
+      ]
+    },
+    "SCZ": {
+      "name": "Santa Cruz",
+      "icon": "🌴",
+      "blurb": "Bolivia's largest and fastest-growing city, in the tropical lowlands.",
+      "at": [
+        -17.7833,
+        -63.1821
+      ]
+    },
+    "SAM": {
+      "name": "Samaipata and El Fuerte",
+      "icon": "🗿",
+      "blurb": "A village beneath a carved rock sanctuary, a UNESCO site.",
+      "at": [
+        -18.178,
+        -63.82
+      ]
+    },
+    "AMB": {
+      "name": "Amboró cloud forest",
+      "icon": "🌿",
+      "blurb": "Cloud forest of giant ferns, waterfalls and hundreds of bird species.",
+      "at": [
+        -17.7,
+        -63.8
+      ]
+    },
+    "JES": {
+      "name": "Jesuit missions of Chiquitos",
+      "icon": "⛪",
+      "blurb": "Wooden mission churches still used by Chiquitano communities, where baroque music lives on.",
+      "at": [
+        -16.37,
+        -62
+      ]
+    },
+    "RUR": {
+      "name": "Rurrenabaque",
+      "icon": "🛶",
+      "blurb": "A river town gateway to the Amazon jungle and pampas.",
+      "at": [
+        -14.442,
+        -67.528
+      ]
+    },
+    "MAD": {
+      "name": "Madidi jungle",
+      "icon": "🐆",
+      "blurb": "One of the world's most biodiverse parks, explored from jungle lodges.",
+      "at": [
+        -14,
+        -68.2
+      ]
+    },
+    "PAM": {
+      "name": "Pampas wildlife tour",
+      "icon": "🐊",
+      "blurb": "Boat tours on wetland rivers past caimans, capybaras and pink river dolphins.",
+      "at": [
+        -14.17,
+        -66.9
+      ]
+    },
+    "NKM": {
+      "name": "Noel Kempff Mercado",
+      "icon": "💦",
+      "blurb": "A remote park of table mountains and waterfalls on the Brazil border.",
+      "at": [
+        -14.5,
+        -60.8
+      ]
+    },
+    "TJA": {
+      "name": "Tarija wine",
+      "icon": "🍇",
+      "blurb": "Some of the world's highest vineyards, in the southern valley of Tarija.",
+      "at": [
+        -21.5355,
+        -64.7296
+      ]
+    },
+    "SIN": {
+      "name": "Singani tasting",
+      "icon": "🥃",
+      "blurb": "Bolivia's grape brandy, tasted at a Tarija distillery.",
+      "at": [
+        -21.55,
+        -64.7
+      ]
+    },
+    "SLT": {
+      "name": "Salteñas",
+      "icon": "🥟",
+      "blurb": "Juicy baked empanadas, Bolivia's mid-morning snack.",
+      "at": [
+        -16.499,
+        -68.132
+      ]
+    },
+    "API": {
+      "name": "Api morado",
+      "icon": "🥤",
+      "blurb": "A thick hot purple corn drink served with fried pastries.",
+      "at": [
+        -16.496,
+        -68.135
+      ]
+    },
+    "$FLT": {
+      "name": "BoA domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights save long overland journeys."
+    },
+    "$BUS": {
+      "name": "Overnight bus",
+      "icon": "🚌",
+      "blurb": "Night buses connect the cities on mountain roads."
+    },
+    "$JEE": {
+      "name": "Salt flat 4x4",
+      "icon": "🚙",
+      "blurb": "A guided four-wheel drive tour across the salt flat and high lagoons."
+    },
+    "$CAB": {
+      "name": "Teleférico",
+      "icon": "🚡",
+      "blurb": "La Paz's cable cars are its metro."
+    },
+    "$TRN": {
+      "name": "Uyuni train",
+      "icon": "🚂",
+      "blurb": "Trains link Oruro with Uyuni and the Argentine border."
+    }
+  }
+}

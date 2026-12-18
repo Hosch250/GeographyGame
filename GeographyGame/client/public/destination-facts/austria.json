@@ -1,0 +1,607 @@
+{
+  "deck": "austria",
+  "title": "Austria",
+  "tiles": {
+    "VIE": {
+      "name": "Vienna Airport",
+      "icon": "✈️",
+      "blurb": "Vienna's airport at Schwechat, Austria's main hub.",
+      "at": [
+        48.1103,
+        16.5697
+      ]
+    },
+    "STE": {
+      "name": "St Stephen's Cathedral",
+      "icon": "⛪",
+      "blurb": "Vienna's Gothic cathedral, with a roof of glazed tiles in a zigzag pattern.",
+      "at": [
+        48.2085,
+        16.3731
+      ]
+    },
+    "HOF": {
+      "name": "Hofburg",
+      "icon": "👑",
+      "blurb": "The Habsburgs' winter palace, home of the Sisi Museum and the imperial treasury.",
+      "at": [
+        48.2066,
+        16.3654
+      ]
+    },
+    "SCH": {
+      "name": "Schönbrunn",
+      "icon": "🏰",
+      "blurb": "The Habsburgs' 1,441-room summer palace, with formal gardens and the Gloriette.",
+      "at": [
+        48.1845,
+        16.3122
+      ]
+    },
+    "BEL": {
+      "name": "Belvedere and The Kiss",
+      "icon": "🖼️",
+      "blurb": "A Baroque palace housing the world's largest Klimt collection, including The Kiss.",
+      "at": [
+        48.1915,
+        16.3809
+      ]
+    },
+    "OPE": {
+      "name": "Vienna State Opera",
+      "icon": "🎭",
+      "blurb": "One of the world's leading opera houses, with standing tickets for a few euros.",
+      "at": [
+        48.203,
+        16.369
+      ]
+    },
+    "SRS": {
+      "name": "Spanish Riding School",
+      "icon": "🐎",
+      "blurb": "White Lipizzaner stallions performing classical dressage in a Baroque hall.",
+      "at": [
+        48.2075,
+        16.3664
+      ]
+    },
+    "KHM": {
+      "name": "Kunsthistorisches Museum",
+      "icon": "🖼️",
+      "blurb": "A grand museum of the Habsburg collections, with the most Bruegels in the world.",
+      "at": [
+        48.2039,
+        16.3618
+      ]
+    },
+    "NAS": {
+      "name": "Naschmarkt",
+      "icon": "🧆",
+      "blurb": "Vienna's best-known market, a mile of food stalls and restaurants.",
+      "at": [
+        48.1985,
+        16.363
+      ]
+    },
+    "PRA": {
+      "name": "Prater and the Riesenrad",
+      "icon": "🎡",
+      "blurb": "An amusement park with a giant Ferris wheel from 1897, famous from The Third Man.",
+      "at": [
+        48.2166,
+        16.3961
+      ]
+    },
+    "SAC": {
+      "name": "Sachertorte",
+      "icon": "🍰",
+      "blurb": "The original chocolate cake with apricot jam, served at the Hotel Sacher.",
+      "at": [
+        48.204,
+        16.3693
+      ]
+    },
+    "HEU": {
+      "name": "Heuriger",
+      "icon": "🍷",
+      "blurb": "Vineyard taverns on the edge of Vienna pouring the winemaker's young wine.",
+      "at": [
+        48.258,
+        16.34
+      ]
+    },
+    "WAC": {
+      "name": "Wachau Valley",
+      "icon": "🍇",
+      "blurb": "A Danube valley of terraced vineyards, apricot orchards and castles.",
+      "at": [
+        48.37,
+        15.45
+      ]
+    },
+    "MEL": {
+      "name": "Melk Abbey",
+      "icon": "⛪",
+      "blurb": "A golden Baroque Benedictine abbey on a cliff above the Danube.",
+      "at": [
+        48.228,
+        15.333
+      ]
+    },
+    "DUR": {
+      "name": "Dürnstein",
+      "icon": "🏰",
+      "blurb": "A village below the castle ruin where Richard the Lionheart was held prisoner.",
+      "at": [
+        48.395,
+        15.52
+      ]
+    },
+    "KRE": {
+      "name": "Krems",
+      "icon": "🏘️",
+      "blurb": "A thousand-year-old wine town at the east end of the Wachau.",
+      "at": [
+        48.41,
+        15.6
+      ]
+    },
+    "SEM": {
+      "name": "Semmering Railway",
+      "icon": "🚂",
+      "blurb": "The world's first mountain railway, crossing viaducts and tunnels since 1854.",
+      "at": [
+        47.638,
+        15.829
+      ]
+    },
+    "BAD": {
+      "name": "Baden",
+      "icon": "♨️",
+      "blurb": "A spa town of sulfur springs and Biedermeier villas where Beethoven summered.",
+      "at": [
+        48.007,
+        16.231
+      ]
+    },
+    "SCB": {
+      "name": "Schneeberg",
+      "icon": "🚂",
+      "blurb": "A rack railway climbs to the summit of Lower Austria's highest mountain.",
+      "at": [
+        47.767,
+        15.807
+      ]
+    },
+    "NEU": {
+      "name": "Lake Neusiedl",
+      "icon": "⛵",
+      "blurb": "A large shallow steppe lake on the Hungarian border, loved by sailors and birds.",
+      "at": [
+        47.83,
+        16.76
+      ]
+    },
+    "RUS": {
+      "name": "Rust storks",
+      "icon": "🪺",
+      "blurb": "A wine village where storks nest on almost every chimney.",
+      "at": [
+        47.803,
+        16.672
+      ]
+    },
+    "GRZ": {
+      "name": "Graz",
+      "icon": "🏙️",
+      "blurb": "Austria's second city, with a red-roofed old town and the futuristic Kunsthaus.",
+      "at": [
+        47.0707,
+        15.4395
+      ]
+    },
+    "SCL": {
+      "name": "Schlossberg, Graz",
+      "icon": "🕰️",
+      "blurb": "A hill in the city center topped by the Clock Tower, Graz's landmark.",
+      "at": [
+        47.076,
+        15.437
+      ]
+    },
+    "EGG": {
+      "name": "Eggenberg Palace",
+      "icon": "🏰",
+      "blurb": "A palace built around the calendar, with 365 windows and peacocks in the park.",
+      "at": [
+        47.074,
+        15.39
+      ]
+    },
+    "RIE": {
+      "name": "Riegersburg Castle",
+      "icon": "🏯",
+      "blurb": "A fortress on a volcanic crag, never taken by force.",
+      "at": [
+        47.004,
+        15.932
+      ]
+    },
+    "ERZ": {
+      "name": "Erzberg",
+      "icon": "⛏️",
+      "blurb": "A mountain mined in giant terraces for iron ore, toured in a huge truck.",
+      "at": [
+        47.525,
+        14.915
+      ]
+    },
+    "SWR": {
+      "name": "Styrian wine road",
+      "icon": "🍷",
+      "blurb": "Rolling hills of vineyards and Buschenschank taverns near the Slovenian border.",
+      "at": [
+        46.69,
+        15.53
+      ]
+    },
+    "LNZ": {
+      "name": "Linz's Ars Electronica",
+      "icon": "💡",
+      "blurb": "A museum of the future whose facade glows with LED light on the Danube.",
+      "at": [
+        48.3097,
+        14.284
+      ]
+    },
+    "HAL": {
+      "name": "Hallstatt",
+      "icon": "🏘️",
+      "blurb": "A lakeside village of wooden houses below steep mountains and an ancient salt mine.",
+      "at": [
+        47.5622,
+        13.6493
+      ]
+    },
+    "DAC": {
+      "name": "Dachstein ice caves",
+      "icon": "🧊",
+      "blurb": "Giant caves of ice formations reached by cable car high in the Dachstein.",
+      "at": [
+        47.528,
+        13.695
+      ]
+    },
+    "FIV": {
+      "name": "Five Fingers viewpoint",
+      "icon": "✋",
+      "blurb": "A hand-shaped viewing platform jutting out 400 meters above Hallstatt.",
+      "at": [
+        47.523,
+        13.697
+      ]
+    },
+    "GMU": {
+      "name": "Gmunden ceramics",
+      "icon": "🏺",
+      "blurb": "A lakeside town famous for green-edged pottery and a castle on the water.",
+      "at": [
+        47.918,
+        13.799
+      ]
+    },
+    "STW": {
+      "name": "St Wolfgang",
+      "icon": "⛵",
+      "blurb": "A lakeside pilgrimage town, with a rack railway up the Schafberg.",
+      "at": [
+        47.74,
+        13.448
+      ]
+    },
+    "MAU": {
+      "name": "Mauthausen Memorial",
+      "icon": "🕯️",
+      "blurb": "The former Nazi concentration camp, now a memorial and museum.",
+      "at": [
+        48.257,
+        14.501
+      ]
+    },
+    "SZG": {
+      "name": "Salzburg Airport",
+      "icon": "✈️",
+      "blurb": "Salzburg's airport, named for Mozart.",
+      "at": [
+        47.7933,
+        13.0043
+      ]
+    },
+    "SAL": {
+      "name": "Salzburg's old town",
+      "icon": "⛪",
+      "blurb": "A UNESCO old town of Baroque churches and squares beneath the fortress.",
+      "at": [
+        47.7981,
+        13.0465
+      ]
+    },
+    "MOZ": {
+      "name": "Mozart's birthplace",
+      "icon": "🎼",
+      "blurb": "The yellow house on Getreidegasse where Mozart was born in 1756.",
+      "at": [
+        47.8,
+        13.0433
+      ]
+    },
+    "HSF": {
+      "name": "Hohensalzburg Fortress",
+      "icon": "🏰",
+      "blurb": "One of Europe's largest medieval castles, reached by funicular.",
+      "at": [
+        47.7949,
+        13.0475
+      ]
+    },
+    "MIR": {
+      "name": "Mirabell Gardens",
+      "icon": "🌷",
+      "blurb": "Formal Baroque gardens where Maria and the children sang 'Do-Re-Mi'.",
+      "at": [
+        47.8058,
+        13.0417
+      ]
+    },
+    "SOM": {
+      "name": "Sound of Music tour",
+      "icon": "🎶",
+      "blurb": "A tour of the film's locations, from the gazebo to the lake.",
+      "at": [
+        47.79,
+        13.05
+      ]
+    },
+    "HEL": {
+      "name": "Hellbrunn trick fountains",
+      "icon": "⛲",
+      "blurb": "A prince-archbishop's palace with trick fountains that soak unsuspecting guests.",
+      "at": [
+        47.763,
+        13.061
+      ]
+    },
+    "UNT": {
+      "name": "Untersberg",
+      "icon": "🚡",
+      "blurb": "A cable car climbs this legendary mountain on the German border.",
+      "at": [
+        47.723,
+        13.009
+      ]
+    },
+    "HSM": {
+      "name": "Hallein salt mine",
+      "icon": "🧂",
+      "blurb": "Slide down miners' chutes and cross an underground lake in a salt mine.",
+      "at": [
+        47.665,
+        13.088
+      ]
+    },
+    "WER": {
+      "name": "Werfen ice cave",
+      "icon": "🧊",
+      "blurb": "The world's largest ice cave, explored by lantern.",
+      "at": [
+        47.507,
+        13.19
+      ]
+    },
+    "KRI": {
+      "name": "Krimml Waterfalls",
+      "icon": "💧",
+      "blurb": "Austria's highest waterfalls, cascading 380 meters in three tiers.",
+      "at": [
+        47.207,
+        12.173
+      ]
+    },
+    "GRO": {
+      "name": "Grossglockner High Alpine Road",
+      "icon": "🏔️",
+      "blurb": "A spectacular toll road climbing hairpins to views of Austria's highest peak.",
+      "at": [
+        47.084,
+        12.842
+      ]
+    },
+    "ZEL": {
+      "name": "Zell am See",
+      "icon": "⛵",
+      "blurb": "A lake town beneath mountains, a resort in summer and winter.",
+      "at": [
+        47.325,
+        12.796
+      ]
+    },
+    "KAP": {
+      "name": "Kaprun glacier",
+      "icon": "⛷️",
+      "blurb": "A glacier ski area reached by lifts to 3,000 meters on the Kitzsteinhorn.",
+      "at": [
+        47.205,
+        12.689
+      ]
+    },
+    "GAS": {
+      "name": "Bad Gastein",
+      "icon": "♨️",
+      "blurb": "A Belle Époque spa town built over a waterfall, with radon healing galleries.",
+      "at": [
+        47.115,
+        13.134
+      ]
+    },
+    "INN": {
+      "name": "Innsbruck Airport",
+      "icon": "✈️",
+      "blurb": "Innsbruck's airport, with a dramatic approach between the mountains.",
+      "at": [
+        47.2602,
+        11.3439
+      ]
+    },
+    "GOL": {
+      "name": "Golden Roof",
+      "icon": "🏠",
+      "blurb": "A balcony covered in 2,657 gilded copper tiles, built for Emperor Maximilian I.",
+      "at": [
+        47.2686,
+        11.3933
+      ]
+    },
+    "NOR": {
+      "name": "Nordkette",
+      "icon": "🚡",
+      "blurb": "Zaha Hadid's funicular stations lead to cable cars climbing from the city to 2,300 meters.",
+      "at": [
+        47.307,
+        11.38
+      ]
+    },
+    "SWA": {
+      "name": "Swarovski Crystal Worlds",
+      "icon": "💎",
+      "blurb": "A crystal fantasy world beneath a grass-covered giant's head.",
+      "at": [
+        47.295,
+        11.603
+      ]
+    },
+    "AMB": {
+      "name": "Ambras Castle",
+      "icon": "🏰",
+      "blurb": "A Renaissance castle with a chamber of art and curiosities.",
+      "at": [
+        47.256,
+        11.434
+      ]
+    },
+    "KIT": {
+      "name": "Kitzbühel",
+      "icon": "⛷️",
+      "blurb": "A medieval town and ski resort, host of the Hahnenkamm downhill race.",
+      "at": [
+        47.4467,
+        12.3926
+      ]
+    },
+    "STA": {
+      "name": "St Anton",
+      "icon": "🎿",
+      "blurb": "The birthplace of alpine skiing, known for deep powder and lively après-ski.",
+      "at": [
+        47.129,
+        10.268
+      ]
+    },
+    "ISC": {
+      "name": "Ischgl",
+      "icon": "🎉",
+      "blurb": "A ski resort famous for its parties and big concerts on the mountain.",
+      "at": [
+        46.969,
+        10.288
+      ]
+    },
+    "ZIL": {
+      "name": "Zillertal",
+      "icon": "🏔️",
+      "blurb": "A valley of ski areas and Alpine villages ending at the Hintertux Glacier.",
+      "at": [
+        47.23,
+        11.88
+      ]
+    },
+    "ACH": {
+      "name": "Achensee",
+      "icon": "🏞️",
+      "blurb": "Tyrol's largest lake, turquoise and cold, reached by a steam cog railway.",
+      "at": [
+        47.46,
+        11.71
+      ]
+    },
+    "STU": {
+      "name": "Stubai Glacier",
+      "icon": "🧊",
+      "blurb": "Austria's largest glacier ski area, with a platform over the abyss.",
+      "at": [
+        46.996,
+        11.117
+      ]
+    },
+    "BRE": {
+      "name": "Bregenz lake stage",
+      "icon": "🎭",
+      "blurb": "Opera performed on a giant floating stage on Lake Constance.",
+      "at": [
+        47.505,
+        9.737
+      ]
+    },
+    "WOR": {
+      "name": "Wörthersee",
+      "icon": "🏖️",
+      "blurb": "A warm alpine lake in Carinthia lined with villas and bathing piers.",
+      "at": [
+        46.62,
+        14.15
+      ]
+    },
+    "PYR": {
+      "name": "Pyramidenkogel tower",
+      "icon": "🗼",
+      "blurb": "The world's tallest wooden observation tower, with a slide back down.",
+      "at": [
+        46.605,
+        14.153
+      ]
+    },
+    "HOH": {
+      "name": "Hochosterwitz Castle",
+      "icon": "🏰",
+      "blurb": "A hilltop castle reached through 14 fortified gates.",
+      "at": [
+        46.754,
+        14.451
+      ]
+    },
+    "$RJX": {
+      "name": "Railjet",
+      "icon": "🚄",
+      "blurb": "Austria's fast trains, linking Vienna, Salzburg and Innsbruck."
+    },
+    "$PSB": {
+      "name": "Postbus",
+      "icon": "🚌",
+      "blurb": "Yellow Postbuses reach mountain villages the trains don't."
+    },
+    "$CAB": {
+      "name": "Cable car",
+      "icon": "🚡",
+      "blurb": "Cable cars carry visitors high into the Alps."
+    },
+    "$DBO": {
+      "name": "Danube boat",
+      "icon": "🛳️",
+      "blurb": "Boats cruise the Danube through the Wachau valley."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "A car with a toll vignette for the mountain roads."
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "deck": "france",
+  "title": "France",
+  "tiles": {
+    "CDG": {
+      "name": "Paris Charles de Gaulle Airport",
+      "icon": "✈️",
+      "blurb": "Paris's main airport, one of Europe's busiest.",
+      "at": [
+        49.0097,
+        2.5479
+      ]
+    },
+    "EIF": {
+      "name": "Eiffel Tower",
+      "icon": "🗼",
+      "blurb": "Gustave Eiffel's iron tower, built for the 1889 World's Fair and sparkling every hour at night.",
+      "at": [
+        48.8584,
+        2.2945
+      ]
+    },
+    "LOU": {
+      "name": "The Louvre",
+      "icon": "🖼️",
+      "blurb": "The world's most visited museum, home of the Mona Lisa, entered by a glass pyramid.",
+      "at": [
+        48.8606,
+        2.3376
+      ]
+    },
+    "ORS": {
+      "name": "Musée d'Orsay",
+      "icon": "🕰️",
+      "blurb": "Impressionist masterpieces in a former railway station.",
+      "at": [
+        48.86,
+        2.3266
+      ]
+    },
+    "NDM": {
+      "name": "Notre-Dame and Île de la Cité",
+      "icon": "⛪",
+      "blurb": "The Gothic cathedral on its island, reopened in 2024 after the fire.",
+      "at": [
+        48.853,
+        2.3499
+      ]
+    },
+    "MON": {
+      "name": "Montmartre and Sacré-Cœur",
+      "icon": "🎨",
+      "blurb": "The hilltop artists' village crowned by the white Sacré-Cœur basilica.",
+      "at": [
+        48.8867,
+        2.3431
+      ]
+    },
+    "MAR": {
+      "name": "Le Marais",
+      "icon": "🥐",
+      "blurb": "Medieval lanes of mansions, galleries, falafel and the Place des Vosges.",
+      "at": [
+        48.859,
+        2.362
+      ]
+    },
+    "SEI": {
+      "name": "Seine cruise",
+      "icon": "🛥️",
+      "blurb": "A boat on the Seine past the Louvre, Notre-Dame and the Eiffel Tower.",
+      "at": [
+        48.857,
+        2.34
+      ]
+    },
+    "VER": {
+      "name": "Versailles",
+      "icon": "👑",
+      "blurb": "Louis XIV's palace, with the Hall of Mirrors and vast formal gardens.",
+      "at": [
+        48.8049,
+        2.1204
+      ]
+    },
+    "DIS": {
+      "name": "Disneyland Paris",
+      "icon": "🏰",
+      "blurb": "Europe's most visited theme park, east of Paris.",
+      "at": [
+        48.8722,
+        2.7758
+      ]
+    },
+    "GIV": {
+      "name": "Giverny",
+      "icon": "🪷",
+      "blurb": "Monet's house and the water lily pond he painted.",
+      "at": [
+        49.0753,
+        1.5336
+      ]
+    },
+    "MSM": {
+      "name": "Mont-Saint-Michel",
+      "icon": "🏰",
+      "blurb": "An abbey on a tidal island, cut off by the sea at high tide.",
+      "at": [
+        48.6361,
+        -1.5115
+      ]
+    },
+    "DDY": {
+      "name": "D-Day beaches",
+      "icon": "🎖️",
+      "blurb": "The Normandy beaches of the 1944 landings, with cemeteries and museums.",
+      "at": [
+        49.37,
+        -0.88
+      ]
+    },
+    "ETR": {
+      "name": "Étretat cliffs",
+      "icon": "🌊",
+      "blurb": "White chalk cliffs and arches above a pebble beach.",
+      "at": [
+        49.707,
+        0.203
+      ]
+    },
+    "ROU": {
+      "name": "Rouen",
+      "icon": "⛪",
+      "blurb": "A half-timbered city where Joan of Arc was burned, with the cathedral Monet painted.",
+      "at": [
+        49.4431,
+        1.0993
+      ]
+    },
+    "REI": {
+      "name": "Reims Champagne cellars",
+      "icon": "🍾",
+      "blurb": "Champagne houses with chalk cellars beneath the coronation city.",
+      "at": [
+        49.2583,
+        4.0317
+      ]
+    },
+    "LIL": {
+      "name": "Lille",
+      "icon": "🏛️",
+      "blurb": "A Flemish-flavored city of grand squares and waffles.",
+      "at": [
+        50.6292,
+        3.0573
+      ]
+    },
+    "SML": {
+      "name": "Saint-Malo",
+      "icon": "🏰",
+      "blurb": "A walled corsair city on the Brittany coast.",
+      "at": [
+        48.6493,
+        -2.0257
+      ]
+    },
+    "CAR": {
+      "name": "Carnac standing stones",
+      "icon": "🪨",
+      "blurb": "Over 3,000 prehistoric standing stones in long rows.",
+      "at": [
+        47.584,
+        -3.077
+      ]
+    },
+    "CHM": {
+      "name": "Chambord",
+      "icon": "🏰",
+      "blurb": "The largest Loire château, with a double-helix staircase.",
+      "at": [
+        47.6161,
+        1.517
+      ]
+    },
+    "CHE": {
+      "name": "Chenonceau",
+      "icon": "🏰",
+      "blurb": "A château built in arches across the river Cher.",
+      "at": [
+        47.3249,
+        1.0703
+      ]
+    },
+    "AMB": {
+      "name": "Amboise and Clos Lucé",
+      "icon": "🎨",
+      "blurb": "A royal château and the house where Leonardo da Vinci spent his last years.",
+      "at": [
+        47.413,
+        0.983
+      ]
+    },
+    "STR": {
+      "name": "Strasbourg",
+      "icon": "⛪",
+      "blurb": "A cathedral city of canals and half-timbered houses.",
+      "at": [
+        48.5734,
+        7.7521
+      ]
+    },
+    "COL": {
+      "name": "Colmar and the Alsace wine route",
+      "icon": "🍷",
+      "blurb": "Canals and painted houses on the Alsace wine route.",
+      "at": [
+        48.0794,
+        7.3585
+      ]
+    },
+    "BEA": {
+      "name": "Beaune and Burgundy wine",
+      "icon": "🍇",
+      "blurb": "Burgundy's wine capital, with the tiled roofs of the Hospices.",
+      "at": [
+        47.026,
+        4.84
+      ]
+    },
+    "LYO": {
+      "name": "Lyon's old town",
+      "icon": "🏘️",
+      "blurb": "Renaissance lanes and hidden passageways beneath Fourvière hill.",
+      "at": [
+        45.762,
+        4.827
+      ]
+    },
+    "BOU": {
+      "name": "Lyon bouchon dinner",
+      "icon": "🍽️",
+      "blurb": "A cozy bistro serving hearty Lyonnais dishes.",
+      "at": [
+        45.764,
+        4.833
+      ]
+    },
+    "LYS": {
+      "name": "Lyon Airport",
+      "icon": "✈️",
+      "blurb": "Lyon's airport, named for Saint-Exupéry.",
+      "at": [
+        45.7256,
+        5.0811
+      ]
+    },
+    "CHA": {
+      "name": "Chamonix and the Aiguille du Midi",
+      "icon": "🏔️",
+      "blurb": "A cable car up to 3,842 meters beside Mont Blanc.",
+      "at": [
+        45.8786,
+        6.8873
+      ]
+    },
+    "ANN": {
+      "name": "Annecy",
+      "icon": "🛶",
+      "blurb": "A canal-laced old town on a clear Alpine lake.",
+      "at": [
+        45.8992,
+        6.1294
+      ]
+    },
+    "VAL": {
+      "name": "Val d'Isère skiing",
+      "icon": "⛷️",
+      "blurb": "A high-altitude ski resort of the Espace Killy.",
+      "at": [
+        45.448,
+        6.98
+      ]
+    },
+    "AVI": {
+      "name": "Avignon's Palais des Papes",
+      "icon": "🏰",
+      "blurb": "The Gothic palace of the popes and the famous broken bridge.",
+      "at": [
+        43.9509,
+        4.8075
+      ]
+    },
+    "PDG": {
+      "name": "Pont du Gard",
+      "icon": "🌉",
+      "blurb": "A three-tiered Roman aqueduct over the Gardon.",
+      "at": [
+        43.9475,
+        4.535
+      ]
+    },
+    "ARL": {
+      "name": "Arles",
+      "icon": "🏟️",
+      "blurb": "A Roman arena and the town Van Gogh painted.",
+      "at": [
+        43.6767,
+        4.6278
+      ]
+    },
+    "LUB": {
+      "name": "Luberon hill villages",
+      "icon": "🏘️",
+      "blurb": "Perched stone villages like Gordes and Roussillon.",
+      "at": [
+        43.911,
+        5.2
+      ]
+    },
+    "LAV": {
+      "name": "Lavender fields of Valensole",
+      "icon": "💜",
+      "blurb": "Fields of lavender in bloom in July.",
+      "at": [
+        43.84,
+        6
+      ]
+    },
+    "GDV": {
+      "name": "Gorges du Verdon",
+      "icon": "🏞️",
+      "blurb": "Europe's deepest canyon, with a turquoise river.",
+      "at": [
+        43.76,
+        6.35
+      ]
+    },
+    "AIX": {
+      "name": "Aix-en-Provence market",
+      "icon": "🧺",
+      "blurb": "Markets and fountains in Cézanne's city.",
+      "at": [
+        43.5297,
+        5.4474
+      ]
+    },
+    "MRS": {
+      "name": "Marseille's Vieux-Port",
+      "icon": "⚓",
+      "blurb": "France's oldest city, around its old harbour.",
+      "at": [
+        43.2951,
+        5.374
+      ]
+    },
+    "CAL": {
+      "name": "Calanques boat",
+      "icon": "🛥️",
+      "blurb": "White limestone cliffs and turquoise coves.",
+      "at": [
+        43.21,
+        5.45
+      ]
+    },
+    "CAM": {
+      "name": "The Camargue",
+      "icon": "🦩",
+      "blurb": "Wetlands of flamingos, white horses and black bulls.",
+      "at": [
+        43.53,
+        4.43
+      ]
+    },
+    "NCE": {
+      "name": "Nice",
+      "icon": "🏖️",
+      "blurb": "The Riviera's capital and its Promenade des Anglais.",
+      "at": [
+        43.696,
+        7.27
+      ]
+    },
+    "NCA": {
+      "name": "Nice Côte d'Azur Airport",
+      "icon": "✈️",
+      "blurb": "The airport for Nice and the Riviera.",
+      "at": [
+        43.6584,
+        7.2159
+      ]
+    },
+    "EZE": {
+      "name": "Èze",
+      "icon": "🏘️",
+      "blurb": "A medieval village perched above the sea.",
+      "at": [
+        43.728,
+        7.362
+      ]
+    },
+    "MCO": {
+      "name": "Monaco",
+      "icon": "🎰",
+      "blurb": "A tiny principality of yachts, a casino and a Grand Prix.",
+      "at": [
+        43.7384,
+        7.4246
+      ]
+    },
+    "CAN": {
+      "name": "Cannes",
+      "icon": "🎬",
+      "blurb": "The film festival town on the Croisette.",
+      "at": [
+        43.5513,
+        7.0128
+      ]
+    },
+    "STT": {
+      "name": "Saint-Tropez",
+      "icon": "⛵",
+      "blurb": "A fishing village turned jet-set resort.",
+      "at": [
+        43.2727,
+        6.6406
+      ]
+    },
+    "STP": {
+      "name": "Saint-Paul-de-Vence",
+      "icon": "🎨",
+      "blurb": "A walled hilltop village of artists' galleries.",
+      "at": [
+        43.697,
+        7.122
+      ]
+    },
+    "CCS": {
+      "name": "Carcassonne",
+      "icon": "🏰",
+      "blurb": "A medieval fortress city with 52 towers.",
+      "at": [
+        43.206,
+        2.364
+      ]
+    },
+    "TLS": {
+      "name": "Toulouse",
+      "icon": "🚀",
+      "blurb": "The pink city of brick and aerospace.",
+      "at": [
+        43.6047,
+        1.4442
+      ]
+    },
+    "BDX": {
+      "name": "Bordeaux",
+      "icon": "🍷",
+      "blurb": "An elegant port city and wine capital.",
+      "at": [
+        44.8378,
+        -0.5792
+      ]
+    },
+    "SEM": {
+      "name": "Saint-Émilion",
+      "icon": "🍇",
+      "blurb": "A medieval wine village with an underground church.",
+      "at": [
+        44.894,
+        -0.155
+      ]
+    },
+    "DUN": {
+      "name": "Dune du Pilat",
+      "icon": "🏜️",
+      "blurb": "Europe's tallest sand dune, over 100 meters.",
+      "at": [
+        44.589,
+        -1.213
+      ]
+    },
+    "BIA": {
+      "name": "Biarritz",
+      "icon": "🏄",
+      "blurb": "A Basque surf resort and former royal retreat.",
+      "at": [
+        43.4832,
+        -1.5586
+      ]
+    },
+    "LOR": {
+      "name": "Lourdes",
+      "icon": "🕯️",
+      "blurb": "A pilgrimage town of Marian apparitions.",
+      "at": [
+        43.095,
+        -0.046
+      ]
+    },
+    "DOR": {
+      "name": "Dordogne and Lascaux",
+      "icon": "🐂",
+      "blurb": "Prehistoric cave paintings and riverside castles.",
+      "at": [
+        45.054,
+        1.168
+      ]
+    },
+    "ROC": {
+      "name": "Rocamadour",
+      "icon": "⛪",
+      "blurb": "A pilgrimage village stacked on a cliff.",
+      "at": [
+        44.799,
+        1.618
+      ]
+    },
+    "COR": {
+      "name": "Corsica's Calanques de Piana",
+      "icon": "🪨",
+      "blurb": "Red granite cliffs above the sea.",
+      "at": [
+        42.24,
+        8.64
+      ]
+    },
+    "BON": {
+      "name": "Bonifacio",
+      "icon": "🏘️",
+      "blurb": "A citadel town on white cliffs.",
+      "at": [
+        41.387,
+        9.159
+      ]
+    },
+    "$TGV": {
+      "name": "TGV",
+      "icon": "🚄",
+      "blurb": "France's high-speed trains, up to 320 km/h."
+    },
+    "$TER": {
+      "name": "TER regional train",
+      "icon": "🚆",
+      "blurb": "Regional trains to smaller towns."
+    },
+    "$CAR": {
+      "name": "Rental car",
+      "icon": "🚗",
+      "blurb": "A car for the countryside."
+    },
+    "$FER": {
+      "name": "Ferry to Corsica",
+      "icon": "⛴️",
+      "blurb": "Ferries from Marseille and Nice to Corsica."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Domestic flights."
+    }
+  }
+}

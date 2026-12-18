@@ -1,0 +1,539 @@
+{
+  "deck": "banff",
+  "title": "Banff",
+  "tiles": {
+    "BAV": {
+      "name": "Banff Avenue",
+      "icon": "🏔️",
+      "blurb": "Banff's main street, framed at the end by the bulk of Cascade Mountain.",
+      "at": [
+        51.177,
+        -115.57
+      ]
+    },
+    "CAS": {
+      "name": "Cascade Gardens",
+      "icon": "🌸",
+      "blurb": "Terraced gardens and a stone administration building at the end of Banff Avenue.",
+      "at": [
+        51.172,
+        -115.57
+      ]
+    },
+    "WHY": {
+      "name": "Whyte Museum",
+      "icon": "🖼️",
+      "blurb": "A museum of Rockies art and history, founded by two artists, with heritage log homes.",
+      "at": [
+        51.1755,
+        -115.573
+      ]
+    },
+    "CAV": {
+      "name": "Cave and Basin",
+      "icon": "♨️",
+      "blurb": "The warm springs found by railway workers in 1883 that led to Canada's first national park.",
+      "at": [
+        51.17,
+        -115.589
+      ]
+    },
+    "HOT": {
+      "name": "Banff Upper Hot Springs",
+      "icon": "🛁",
+      "blurb": "A steaming outdoor pool fed by natural springs, high on Sulphur Mountain.",
+      "at": [
+        51.152,
+        -115.561
+      ]
+    },
+    "FAI": {
+      "name": "Fairmont Banff Springs",
+      "icon": "🏰",
+      "blurb": "The 'Castle in the Rockies', a baronial railway hotel built in 1888.",
+      "at": [
+        51.1644,
+        -115.562
+      ]
+    },
+    "BOW": {
+      "name": "Bow Falls",
+      "icon": "💧",
+      "blurb": "A short, wide waterfall on the Bow River below the Banff Springs Hotel.",
+      "at": [
+        51.17,
+        -115.563
+      ]
+    },
+    "HOO": {
+      "name": "Hoodoos trail",
+      "icon": "🗿",
+      "blurb": "Strange pillars of eroded rock along the Bow River, with views to Mount Rundle.",
+      "at": [
+        51.185,
+        -115.53
+      ]
+    },
+    "SUR": {
+      "name": "Surprise Corner view",
+      "icon": "📸",
+      "blurb": "A lookout with the classic view of the Banff Springs Hotel against the mountains.",
+      "at": [
+        51.173,
+        -115.555
+      ]
+    },
+    "TUN": {
+      "name": "Tunnel Mountain",
+      "icon": "🥾",
+      "blurb": "A short hike up a small mountain right in town, with views over the Bow Valley.",
+      "at": [
+        51.183,
+        -115.55
+      ]
+    },
+    "FEN": {
+      "name": "Fenland Trail",
+      "icon": "🌲",
+      "blurb": "A flat forest loop beside the river, popular for spotting elk and beavers.",
+      "at": [
+        51.186,
+        -115.585
+      ]
+    },
+    "ELK": {
+      "name": "Elk in town",
+      "icon": "🦌",
+      "blurb": "Elk wander the lawns and streets of Banff, especially during the autumn rut.",
+      "at": [
+        51.18,
+        -115.565
+      ]
+    },
+    "PUB": {
+      "name": "Mountain pub night",
+      "icon": "🍺",
+      "blurb": "A night out in a cozy mountain pub with Alberta beef and local beer.",
+      "at": [
+        51.178,
+        -115.571
+      ]
+    },
+    "GON": {
+      "name": "Banff Gondola",
+      "icon": "🚡",
+      "blurb": "A gondola climbs 700 meters up Sulphur Mountain in eight minutes.",
+      "at": [
+        51.149,
+        -115.56
+      ]
+    },
+    "SUL": {
+      "name": "Sulphur Mountain boardwalk",
+      "icon": "🌄",
+      "blurb": "A boardwalk along the summit ridge to an old weather observatory.",
+      "at": [
+        51.144,
+        -115.573
+      ]
+    },
+    "VER": {
+      "name": "Vermilion Lakes sunrise",
+      "icon": "🌅",
+      "blurb": "Shallow lakes that reflect Mount Rundle in pink morning light.",
+      "at": [
+        51.183,
+        -115.608
+      ]
+    },
+    "MIN": {
+      "name": "Lake Minnewanka cruise",
+      "icon": "🛥️",
+      "blurb": "A boat tour on the park's largest lake, which hides a drowned village below.",
+      "at": [
+        51.248,
+        -115.495
+      ]
+    },
+    "TWO": {
+      "name": "Two Jack Lake",
+      "icon": "🏕️",
+      "blurb": "A calm lake with a classic view of Mount Rundle, popular with paddlers.",
+      "at": [
+        51.23,
+        -115.5
+      ]
+    },
+    "JOH": {
+      "name": "Johnston Canyon",
+      "icon": "🏞️",
+      "blurb": "Catwalks bolted to canyon walls lead to the Lower and Upper Falls.",
+      "at": [
+        51.245,
+        -115.839
+      ]
+    },
+    "INK": {
+      "name": "Ink Pots",
+      "icon": "🔵",
+      "blurb": "Colorful bubbling spring pools in a meadow above Johnston Canyon.",
+      "at": [
+        51.28,
+        -115.81
+      ]
+    },
+    "NOR": {
+      "name": "Mount Norquay via ferrata",
+      "icon": "🧗",
+      "blurb": "A guided climb up the cliffs of Mount Norquay on cables and ladders.",
+      "at": [
+        51.2,
+        -115.6
+      ]
+    },
+    "LLO": {
+      "name": "Lake Louise",
+      "icon": "💎",
+      "blurb": "A turquoise lake below the Victoria Glacier, its color from rock flour.",
+      "at": [
+        51.4168,
+        -116.2165
+      ]
+    },
+    "CAN": {
+      "name": "Canoe on Lake Louise",
+      "icon": "🛶",
+      "blurb": "Rent a red canoe and paddle out on the milky blue water.",
+      "at": [
+        51.417,
+        -116.219
+      ]
+    },
+    "TEA": {
+      "name": "Lake Agnes Tea House",
+      "icon": "🍵",
+      "blurb": "A log tea house beside a hanging lake, reached by a hike from Lake Louise since 1905.",
+      "at": [
+        51.416,
+        -116.244
+      ]
+    },
+    "PLA": {
+      "name": "Plain of Six Glaciers",
+      "icon": "🧊",
+      "blurb": "A trail to a tea house beneath glaciers and crashing avalanches.",
+      "at": [
+        51.4,
+        -116.265
+      ]
+    },
+    "MOR": {
+      "name": "Moraine Lake",
+      "icon": "🏞️",
+      "blurb": "A brilliant blue lake ringed by the Valley of the Ten Peaks.",
+      "at": [
+        51.3217,
+        -116.186
+      ]
+    },
+    "LAR": {
+      "name": "Larch Valley",
+      "icon": "🍂",
+      "blurb": "A hike to meadows where larch trees turn gold in late September.",
+      "at": [
+        51.315,
+        -116.2
+      ]
+    },
+    "LLG": {
+      "name": "Lake Louise gondola",
+      "icon": "🐻",
+      "blurb": "A gondola over slopes where grizzly bears are often seen foraging.",
+      "at": [
+        51.441,
+        -116.159
+      ]
+    },
+    "CHT": {
+      "name": "Fairmont Château Lake Louise",
+      "icon": "🏨",
+      "blurb": "The grand hotel on the shore of Lake Louise, with afternoon tea.",
+      "at": [
+        51.4175,
+        -116.216
+      ]
+    },
+    "BVP": {
+      "name": "Bow Valley Parkway wildlife drive",
+      "icon": "🦌",
+      "blurb": "A slow road along the Bow River, good for spotting elk, bears and wolves.",
+      "at": [
+        51.26,
+        -115.9
+      ]
+    },
+    "CAT": {
+      "name": "Castle Mountain",
+      "icon": "🏰",
+      "blurb": "A massive mountain of layered cliffs that looks like a fortress.",
+      "at": [
+        51.265,
+        -115.92
+      ]
+    },
+    "EMR": {
+      "name": "Emerald Lake",
+      "icon": "💚",
+      "blurb": "A green lake in Yoho National Park, with a lodge and canoes.",
+      "at": [
+        51.443,
+        -116.532
+      ]
+    },
+    "TAK": {
+      "name": "Takakkaw Falls",
+      "icon": "💦",
+      "blurb": "One of Canada's highest waterfalls, dropping 373 meters.",
+      "at": [
+        51.499,
+        -116.473
+      ]
+    },
+    "SPT": {
+      "name": "Spiral Tunnels",
+      "icon": "🚂",
+      "blurb": "Railway tunnels that loop through mountains, where long trains pass over themselves.",
+      "at": [
+        51.454,
+        -116.382
+      ]
+    },
+    "NBR": {
+      "name": "Natural Bridge",
+      "icon": "🌉",
+      "blurb": "A rock arch carved by the Kicking Horse River.",
+      "at": [
+        51.396,
+        -116.529
+      ]
+    },
+    "OHA": {
+      "name": "Lake O'Hara",
+      "icon": "🏔️",
+      "blurb": "A lake reached only by a limited-access bus, with alpine trails above.",
+      "at": [
+        51.355,
+        -116.337
+      ]
+    },
+    "ICE": {
+      "name": "Icefields Parkway drive",
+      "icon": "🛣️",
+      "blurb": "A 232-km highway past glaciers, lakes and peaks from Lake Louise to Jasper.",
+      "at": [
+        51.7,
+        -116.5
+      ]
+    },
+    "PEY": {
+      "name": "Peyto Lake",
+      "icon": "🐺",
+      "blurb": "A vivid blue lake in the shape of a wolf's head, seen from a lookout.",
+      "at": [
+        51.717,
+        -116.51
+      ]
+    },
+    "BOL": {
+      "name": "Bow Lake",
+      "icon": "🏞️",
+      "blurb": "A lake at the foot of the Crowfoot Glacier, with a red-roofed lodge.",
+      "at": [
+        51.674,
+        -116.462
+      ]
+    },
+    "COL": {
+      "name": "Columbia Icefield",
+      "icon": "🧊",
+      "blurb": "The largest icefield in the Rockies, explored in giant all-terrain buses.",
+      "at": [
+        52.22,
+        -117.226
+      ]
+    },
+    "SKY": {
+      "name": "Glacier Skywalk",
+      "icon": "🌉",
+      "blurb": "A glass-floored walkway jutting out 280 meters above the Sunwapta Valley.",
+      "at": [
+        52.224,
+        -117.142
+      ]
+    },
+    "ATH": {
+      "name": "Athabasca Falls",
+      "icon": "💧",
+      "blurb": "A powerful waterfall forcing through a narrow gorge.",
+      "at": [
+        52.664,
+        -117.884
+      ]
+    },
+    "SUN": {
+      "name": "Sunwapta Falls",
+      "icon": "💦",
+      "blurb": "A waterfall that splits around a small island in Jasper National Park.",
+      "at": [
+        52.532,
+        -117.645
+      ]
+    },
+    "MIS": {
+      "name": "Mistaya Canyon",
+      "icon": "🏞️",
+      "blurb": "A short walk to a narrow, twisting canyon carved by the Mistaya River.",
+      "at": [
+        51.853,
+        -116.688
+      ]
+    },
+    "SKI": {
+      "name": "Sunshine Village skiing",
+      "icon": "⛷️",
+      "blurb": "A high ski resort on the Continental Divide with long snowy seasons.",
+      "at": [
+        51.079,
+        -115.763
+      ]
+    },
+    "DOG": {
+      "name": "Dog sledding",
+      "icon": "🐕",
+      "blurb": "A sled ride behind a team of huskies through snowy forest.",
+      "at": [
+        51.09,
+        -115.36
+      ]
+    },
+    "ICW": {
+      "name": "Johnston Canyon ice walk",
+      "icon": "🧊",
+      "blurb": "In winter the canyon's waterfalls freeze, and guided walks lead in with crampons.",
+      "at": [
+        51.246,
+        -115.84
+      ]
+    },
+    "HEL": {
+      "name": "Helicopter over the Rockies",
+      "icon": "🚁",
+      "blurb": "A helicopter tour over peaks, glaciers and alpine lakes.",
+      "at": [
+        51.07,
+        -115.32
+      ]
+    },
+    "RAF": {
+      "name": "Kicking Horse rafting",
+      "icon": "🚣",
+      "blurb": "Whitewater rafting through the Kicking Horse River's canyon near Golden.",
+      "at": [
+        51.3,
+        -116.96
+      ]
+    },
+    "HOR": {
+      "name": "Horseback ride",
+      "icon": "🐎",
+      "blurb": "A trail ride along the Spray River and through the woods.",
+      "at": [
+        51.173,
+        -115.565
+      ]
+    },
+    "CAM": {
+      "name": "Canmore",
+      "icon": "🏘️",
+      "blurb": "A former coal town just outside the park, beneath the Three Sisters peaks.",
+      "at": [
+        51.089,
+        -115.359
+      ]
+    },
+    "GRA": {
+      "name": "Grassi Lakes",
+      "icon": "💧",
+      "blurb": "Two clear green ponds above Canmore, with ancient pictographs nearby.",
+      "at": [
+        51.073,
+        -115.388
+      ]
+    },
+    "KAN": {
+      "name": "Kananaskis Nordic Spa",
+      "icon": "♨️",
+      "blurb": "A Nordic spa of outdoor pools and saunas in the Kananaskis mountains.",
+      "at": [
+        51.03,
+        -115.03
+      ]
+    },
+    "JAS": {
+      "name": "Jasper",
+      "icon": "🦌",
+      "blurb": "A quieter mountain town to the north, with dark skies and elk on the streets.",
+      "at": [
+        52.8737,
+        -118.0814
+      ]
+    },
+    "RAD": {
+      "name": "Radium Hot Springs",
+      "icon": "♨️",
+      "blurb": "Hot pools set beneath red canyon walls in Kootenay National Park.",
+      "at": [
+        50.633,
+        -116.041
+      ]
+    },
+    "CAL": {
+      "name": "Calgary",
+      "icon": "🤠",
+      "blurb": "Alberta's largest city, home of the Calgary Stampede.",
+      "at": [
+        51.0447,
+        -114.0719
+      ]
+    },
+    "YYC": {
+      "name": "Calgary Airport",
+      "icon": "✈️",
+      "blurb": "Calgary's airport, the gateway to Banff, 90 minutes away.",
+      "at": [
+        51.1315,
+        -114.0106
+      ]
+    },
+    "$ROA": {
+      "name": "Roam Transit",
+      "icon": "🚌",
+      "blurb": "Banff's local buses run around town, to Canmore and to Lake Louise."
+    },
+    "$PCS": {
+      "name": "Parks Canada shuttle",
+      "icon": "🚐",
+      "blurb": "Park shuttles take visitors to Lake Louise and Moraine Lake."
+    },
+    "$RMR": {
+      "name": "Rocky Mountaineer",
+      "icon": "🚂",
+      "blurb": "A luxury train with glass-domed cars through the Rockies."
+    },
+    "$BRE": {
+      "name": "Brewster coach",
+      "icon": "🚌",
+      "blurb": "Coaches link Calgary airport with Banff, Lake Louise and Jasper."
+    }
+  }
+}
