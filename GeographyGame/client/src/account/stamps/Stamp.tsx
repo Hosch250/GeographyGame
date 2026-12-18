@@ -18,13 +18,21 @@ type Props = {
   tier?: AchievementDef;
 };
 
-/** One deck's stamp: round for a border chain, square for a trip, dashed until earned. */
+/** The stamp's shape, as on the Grand Tour tree: round for a border chain, square for a trip, arched for a trail, ringed for a journey. */
+function shapeOf(deck: Deck): string {
+  if (deck.kind === "chain") return "";
+  if (deck.destination.kind === "Trail") return " sq trail";
+  if (deck.destination.kind === "Journey") return " sq journey";
+  return " sq";
+}
+
+/** One deck's stamp, in its kind's shape, dashed until earned. */
 export function Stamp({ deck, stamp, tier }: Props) {
   const deckLabel = deckName(deck);
   const label = shortName(deckLabel);
   return (
     <li
-      className={`stamp${deck.kind === "trip" ? " sq" : ""}${stamp ? "" : " off"}`}
+      className={`stamp${shapeOf(deck)}${stamp ? "" : " off"}`}
       style={labelStyle(label, deckColor(deck))}
       title={
         stamp
