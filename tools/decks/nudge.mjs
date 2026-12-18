@@ -1,16 +1,44 @@
-// Tries copy counts near the tuned ones at more games: top-k half days (by links) and top-kf full days get 3 copies.
-//   node nudge.mjs --lib --deck tokyo --full 2 --k 6,8 [--kf 0] [--games 2000]
-const arg = (name, def) => (process.argv.includes(`--${name}`) ? process.argv[process.argv.indexOf(`--${name}`) + 1] : def);
-process.argv.push('--deal', 'aside-first');
-const { stats, report } = await import('./simulate.mjs');
-const { buildDeck } = await import(`./${arg('deck', 'peru')}.mjs`);
-const rank = (size) => buildDeck().filter((t) => t.size === size).sort((a, b) => b.borders.size - a.borders.size || a.code.localeCompare(b.code));
-for (const k of arg('k', '0').split(',').map(Number)) {
-  for (const kf of arg('kf', '0').split(',').map(Number)) {
-    const counts = Object.fromEntries(buildDeck().map((t) => [t.code, 2]));
-    rank(0.5).slice(0, k).forEach((t) => (counts[t.code] = 3));
-    rank(1).slice(0, kf).forEach((t) => (counts[t.code] = 3));
-    process.stdout.write(`k=${k} kf=${kf} `);
-    report(stats(Number(arg('full', 3)), counts));
+// Checks ladder levels near a tuned one at more games and keeps the closest to the target (autotune.mjs explains
+// the ladder). Few games are noisy; this settles between neighbouring levels.
+//   node nudge.mjs --deck tokyo --full 2 --levels 10,11,12,13 [--days 8] [--target 4] [--games 2000] [--seed 11]
+//
+// As a library: nudge({ sim, buildDeck, full, levels, target, days, players }) returns every level's stats,
+// closest to the target first.
+import { countsAt, miss, rank } from './autotune.mjs';
+import { isMain, loadDeck, parseArgs } from './lib.mjs';
+import { createSimulator } from './simulate.mjs';
+
+export function nudge({ sim, buildDeck, full, levels, target = 4, days = 8, players = 4, log = () => {} }) {
+  const tiles = buildDeck();
+  const ladder = rank(tiles);
+  const out = [];
+  for (const level of [...new Set(levels)]) {
+    const counts = countsAt(tiles, ladder, level, { days, full, players });
+    if (!counts) {
+      log(level, null);
+      continue;
+    }
+    const s = { ...sim.stats(full, counts), counts };
+    log(level, s);
+    out.push({ level, counts, s });
   }
+  return out.sort((a, b) => miss(a.s, target) - miss(b.s, target) || Math.abs(a.level) - Math.abs(b.level));
+}
+
+if (isMain(import.meta.url)) {
+  const args = parseArgs();
+  const { buildDeck, meta } = await loadDeck(args.deck ?? 'peru');
+  const days = Number(args.days ?? meta?.tripDays ?? 8);
+  const sim = createSimulator({ buildDeck, days, games: Number(args.games ?? 2000), seed: Number(args.seed ?? 11) });
+  const levels = String(args.levels ?? '0').split(',').map(Number);
+  const full = Number(args.full ?? meta?.templateFullDays ?? 3);
+  const results = nudge({
+    sim, buildDeck, full, levels, target: Number(args.target ?? 4), days,
+    log: (level, s) => {
+      process.stdout.write(`level ${level} `);
+      if (s) sim.report(s);
+      else console.log('breaks the sizing rules');
+    },
+  });
+  if (results.length) console.log(`closest: level ${results[0].level} ${JSON.stringify(results[0].counts)}`);
 }

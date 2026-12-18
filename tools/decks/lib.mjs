@@ -9,6 +9,8 @@
 //
 // Every place links to the rest of its neighbourhood (except in the `transport` group). Codes starting with "$" are
 // transport: they link places but cannot start or end a route.
+import { basename, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export function makeDeck(areas, links, counts = {}) {
   const tiles = new Map();
@@ -48,4 +50,52 @@ export function templates(days, full) {
     out.push([...set].sort((a, b) => a - b));
   }
   return out;
+}
+
+/** --name value pairs from the command line; a flag with no value is true. Bare words land in `_`. */
+export function parseArgs(argv = process.argv.slice(2)) {
+  const out = { _: [] };
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (!a.startsWith('--')) out._.push(a);
+    else if (argv[i + 1] !== undefined && !argv[i + 1].startsWith('--')) out[a.slice(2)] = argv[++i];
+    else out[a.slice(2)] = true;
+  }
+  return out;
+}
+
+/** Whether the module at `url` is the script node was started with. */
+export function isMain(url) {
+  return process.argv[1] !== undefined && pathToFileURL(resolve(process.argv[1])).href === url;
+}
+
+/** A deck module's file: a bare name ("berlin") is tools/decks/berlin.mjs; anything else is a path. */
+export function deckFile(nameOrPath) {
+  if (/^[\w-]+$/.test(nameOrPath)) return fileURLToPath(new URL(`./${nameOrPath}.mjs`, import.meta.url));
+  return resolve(nameOrPath);
+}
+
+/** Imports a deck module by name or path; `name` is its file name without .mjs. */
+export async function loadDeck(nameOrPath) {
+  const file = deckFile(nameOrPath);
+  const mod = await import(`${pathToFileURL(file).href}?t=${Date.now()}`);
+  return { ...mod, file, name: basename(file, '.mjs') };
+}
+
+/**
+ * The sizing rules GeographyGame.Games.Tests/DestinationDeckTests.cs checks for 4 players (design/half-day-rules.md).
+ * Returns the broken ones as text; empty when the deck fits.
+ */
+export function sizingProblems(tiles, days, full, players = 4) {
+  const sum = (f) => tiles.filter(f).reduce((a, t) => a + t.count, 0);
+  const halfSlots = 2 * (days - full);
+  const problems = [];
+  const fullTiles = sum((t) => t.size === 1), halfTiles = sum((t) => t.size === 0.5);
+  if (fullTiles < 2 * players * full) problems.push(`${fullTiles} full tiles, need ${2 * players * full}`);
+  if (halfTiles - players * halfSlots < (players * halfSlots) / 2) problems.push(`${halfTiles} half tiles, need ${players * halfSlots * 1.5}`);
+  for (const slot of ['am', 'pm']) {
+    const n = sum((t) => t.only === slot);
+    if (n > players * (days - full)) problems.push(`${n} ${slot.toUpperCase()}-only tiles, at most ${players * (days - full)}`);
+  }
+  return problems;
 }
