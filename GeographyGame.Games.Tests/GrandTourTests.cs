@@ -65,12 +65,13 @@ public class GrandTourTests
     }
 
     [Fact]
-    public void A_city_under_a_planned_country_keeps_the_visa_the_country_would_need()
+    public void A_city_under_a_built_country_needs_a_win_on_that_country()
     {
-        Assert.True(Deck("usa").Planned);
+        Assert.False(Deck("usa").Planned);
         Assert.Equal(["usa"], Deck("losangeles").Parents);
-        Assert.True(GrandTour.HasVisa(Deck("losangeles"), WonOn(TileSet.NorthAmerica)));
-        Assert.Equal("Win a game on North America to get a visa for Los Angeles.", GrandTour.VisaNeeded(TileSet.LosAngeles, WonOn()));
+        Assert.False(GrandTour.HasVisa(Deck("losangeles"), WonOn(TileSet.NorthAmerica)));
+        Assert.True(GrandTour.HasVisa(Deck("losangeles"), WonOn(TileSet.USA)));
+        Assert.Equal("Win a game on USA to get a visa for Los Angeles.", GrandTour.VisaNeeded(TileSet.LosAngeles, WonOn(TileSet.NorthAmerica)));
     }
 
     [Fact]
