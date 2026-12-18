@@ -6,8 +6,8 @@ export const meta = {
   className: 'GermanyDeck',
   title: 'Germany',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -20,12 +20,12 @@ export const areas = {
     ['MUS', 'Museum Island', 0.5, 2],
     ['HOL', 'Holocaust Memorial', 0.5, 2],
     ['CHE', 'Checkpoint Charlie', 0.5, 2],
-    ['TEC', 'Berlin techno club', 0.5, 2, 'pm'],
+    ['TEC', 'Berlin techno club', 0.5, 1, 'pm'],
     ['POT', 'Potsdam\'s Sanssouci', 1, 2],
   ],
   north: [
     ['HAM', 'Hamburg\'s Speicherstadt', 1, 2],
-    ['ELB', 'Elbphilharmonie concert', 0.5, 2, 'pm'],
+    ['ELB', 'Elbphilharmonie concert', 0.5, 1, 'pm'],
     ['MIN', 'Miniatur Wunderland', 0.5, 2],
     ['LUB', 'Lübeck', 1, 2],
     ['RUG', 'Rügen chalk cliffs', 1, 2],
@@ -82,15 +82,15 @@ export const areas = {
     ['REG', 'Regensburg', 1, 2],
   ],
   experiences: [
-    ['XMA', 'Christmas market', 0.5, 2, 'pm'],
-    ['BGT', 'Beer garden', 0.5, 2],
+    ['XMA', 'Christmas market', 0.5, 1, 'pm'],
+    ['BGT', 'Beer garden', 0.5, 1],
   ],
   transport: [
     ['$ICE', 'ICE train', 0.5, 2],
     ['$REG', 'Regional train', 0.5, 2],
     ['$AUT', 'Autobahn rental car', 0.5, 2],
-    ['$RHB', 'Rhine boat', 0.5, 2],
-    ['$UBN', 'U-Bahn', 0.5, 2],
+    ['$RHB', 'Rhine boat', 0.5, 1],
+    ['$UBN', 'U-Bahn', 0.5, 1],
   ],
 };
 

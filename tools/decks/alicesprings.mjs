@@ -6,8 +6,8 @@ export const meta = {
   className: 'AlicespringsDeck',
   title: 'Alice Springs',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -42,10 +42,10 @@ export const areas = {
   ],
   eastMacdonnellRanges: [
     ['EMI', 'Emily and Jessie Gaps', 0.5, 2],
-    ['COR', 'Corroboree Rock', 0.5, 2],
+    ['COR', 'Corroboree Rock', 0.5, 1],
     ['TRE', 'Trephina Gorge', 1, 2],
-    ['NDH', 'N\'Dhala Gorge petroglyphs', 1, 2],
-    ['ARL', 'Arltunga gold town', 1, 2],
+    ['NDH', 'N\'Dhala Gorge petroglyphs', 1, 1],
+    ['ARL', 'Arltunga gold town', 1, 1],
   ],
   south: [
     ['RAI', 'Rainbow Valley', 1, 2],
@@ -57,26 +57,26 @@ export const areas = {
   ],
   uluruAndKataTjuta: [
     ['ULU', 'Uluru base walk', 1, 2],
-    ['ULS', 'Uluru at sunset', 0.5, 2, 'pm'],
-    ['ULR', 'Uluru at sunrise', 0.5, 2, 'am'],
-    ['FOL', 'Field of Light', 0.5, 2, 'pm'],
+    ['ULS', 'Uluru at sunset', 0.5, 1, 'pm'],
+    ['ULR', 'Uluru at sunrise', 0.5, 1, 'am'],
+    ['FOL', 'Field of Light', 0.5, 1, 'pm'],
     ['CUL', 'Cultural Centre', 0.5, 2],
     ['KAT', 'Kata Tjuta, Valley of the Winds', 1, 2],
-    ['SDD', 'Sounds of Silence dinner', 0.5, 2, 'pm'],
+    ['SDD', 'Sounds of Silence dinner', 0.5, 1, 'pm'],
     ['HEL', 'Helicopter over Uluru', 0.5, 2],
     ['KCN', 'Kings Canyon Rim Walk', 1, 2],
     ['GAR', 'Garden of Eden', 0.5, 2],
   ],
   north: [
-    ['DEV', 'Devils Marbles', 1, 2],
-    ['TEN', 'Tennant Creek', 1, 2],
+    ['DEV', 'Devils Marbles', 1, 1],
+    ['TEN', 'Tennant Creek', 1, 1],
     ['AYR', 'Ayers Rock Airport', 0.5, 2],
   ],
   transport: [
-    ['$GHN', 'The Ghan', 0.5, 2],
+    ['$GHN', 'The Ghan', 0.5, 1],
     ['$CAR', '4x4 rental', 0.5, 2],
-    ['$COA', 'Coach to Uluru', 0.5, 2],
-    ['$FLT', 'Scenic flight', 0.5, 2],
+    ['$COA', 'Coach to Uluru', 0.5, 1],
+    ['$FLT', 'Scenic flight', 0.5, 1],
   ],
 };
 

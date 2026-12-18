@@ -6,8 +6,8 @@ export const meta = {
   className: 'ArgentinaDeck',
   title: 'Argentina',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 5,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -47,8 +47,8 @@ export const areas = {
   ],
   cordoba: [
     ['COR', 'Córdoba\'s Jesuit Block', 1, 2],
-    ['ALT', 'Alta Gracia', 1, 2],
-    ['CHE', 'Che Guevara museum', 0.5, 2],
+    ['ALT', 'Alta Gracia', 1, 1],
+    ['CHE', 'Che Guevara museum', 0.5, 1],
   ],
   cuyo: [
     ['MDZ', 'Mendoza Airport', 0.5, 2],
@@ -88,14 +88,14 @@ export const areas = {
     ['HAR', 'Martillo Island penguins', 1, 2],
   ],
   experiences: [
-    ['ASA', 'Asado', 0.5, 2, 'pm'],
-    ['MAT', 'Mate', 0.5, 2],
+    ['ASA', 'Asado', 0.5, 1, 'pm'],
+    ['MAT', 'Mate', 0.5, 1],
   ],
   transport: [
     ['$FLT', 'Domestic flight', 0.5, 2],
     ['$BUS', 'Overnight bus', 0.5, 2],
-    ['$END', 'End of the World Train', 0.5, 2],
-    ['$FER', 'Buquebus', 0.5, 2],
+    ['$END', 'End of the World Train', 0.5, 1],
+    ['$FER', 'Buquebus', 0.5, 1],
     ['$CAR', 'Rental car', 0.5, 2],
   ],
 };

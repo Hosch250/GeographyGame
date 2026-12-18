@@ -6,8 +6,8 @@ export const meta = {
   className: 'CambodiaDeck',
   title: 'Cambodia',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 0.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -54,7 +54,7 @@ export const areas = {
     ['SHV', 'Sihanoukville', 1, 2],
     ['RON', 'Koh Rong', 1, 2],
     ['RSM', 'Koh Rong Samloem', 1, 2],
-    ['BIO', 'Bioluminescent plankton', 0.5, 2, 'pm'],
+    ['BIO', 'Bioluminescent plankton', 0.5, 1, 'pm'],
     ['REA', 'Ream National Park', 1, 2],
     ['KAP', 'Kampot', 1, 2],
     ['PEP', 'Kampot pepper farm', 0.5, 2],
@@ -68,7 +68,7 @@ export const areas = {
   northAndEast: [
     ['BAT', 'Battambang', 1, 2],
     ['BAM', 'Bamboo train', 0.5, 2],
-    ['BAS', 'Phnom Sampeau bat cave', 0.5, 2, 'pm'],
+    ['BAS', 'Phnom Sampeau bat cave', 0.5, 1, 'pm'],
     ['KCH', 'Kampong Cham', 1, 2],
     ['KRA', 'Kratie dolphins', 1, 2],
     ['MON', 'Mondulkiri', 1, 2],
@@ -79,11 +79,11 @@ export const areas = {
     ['SAM', 'Sambor Prei Kuk', 1, 2],
   ],
   transport: [
-    ['$TUK', 'Tuk-tuk', 0.5, 2],
-    ['$REM', 'Remork', 0.5, 2],
+    ['$TUK', 'Tuk-tuk', 0.5, 1],
+    ['$REM', 'Remork', 0.5, 1],
     ['$BUS', 'Giant Ibis bus', 1, 2],
-    ['$BOT', 'Siem Reap–Battambang boat', 1, 2],
-    ['$TRN', 'Royal Railway', 1, 2],
+    ['$BOT', 'Siem Reap–Battambang boat', 1, 1],
+    ['$TRN', 'Royal Railway', 1, 1],
   ],
 };
 

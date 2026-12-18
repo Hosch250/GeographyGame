@@ -6,14 +6,14 @@ export const meta = {
   className: 'BoliviaDeck',
   title: 'Bolivia',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   laPaz: [
-    ['LPB', 'El Alto Airport', 0.5, 2],
-    ['WIT', 'Witches\' Market', 0.5, 2],
+    ['LPB', 'El Alto Airport', 0.5, 3],
+    ['WIT', 'Witches\' Market', 0.5, 3],
     ['TEL', 'Mi Teleférico', 0.5, 2],
     ['CHO', 'Cholita wrestling', 0.5, 2, 'pm'],
     ['PMU', 'Plaza Murillo', 0.5, 2],
@@ -31,17 +31,17 @@ export const areas = {
     ['SOR', 'Sorata', 1, 2],
   ],
   uyuniAndTheSouthwest: [
-    ['UYU', 'Salar de Uyuni', 1, 2],
+    ['UYU', 'Salar de Uyuni', 1, 3],
     ['MIR', 'Salt flat mirror at sunset', 0.5, 2, 'pm'],
     ['TRA', 'Train cemetery', 0.5, 2],
     ['INC', 'Isla Incahuasi cacti', 0.5, 2],
-    ['COL', 'Laguna Colorada flamingos', 1, 2],
-    ['VER', 'Laguna Verde', 1, 2],
-    ['SDM', 'Sol de Mañana geysers', 1, 2],
+    ['COL', 'Laguna Colorada flamingos', 1, 3],
+    ['VER', 'Laguna Verde', 1, 3],
+    ['SDM', 'Sol de Mañana geysers', 1, 3],
     ['ARB', 'Árbol de Piedra', 0.5, 2],
     ['DAL', 'Salvador Dalí Desert', 1, 2],
     ['POL', 'Polques hot springs', 0.5, 2],
-    ['TUP', 'Tupiza canyons on horseback', 1, 2],
+    ['TUP', 'Tupiza canyons on horseback', 1, 3],
     ['SAL', 'Salt hotel night', 0.5, 2, 'pm'],
   ],
   potosiAndSucre: [
