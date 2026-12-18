@@ -149,7 +149,8 @@ public class AchievementTests
         Assert.Contains(new AchievementProgress("globe", 3, 6), book.Progress);
         Assert.Contains(new AchievementProgress("regular", 3, 7), book.Progress);
         Assert.Contains(new AchievementProgress("host", 3, 5), book.Progress);
-        Assert.Contains(new AchievementProgress("full", 3, 25), book.Progress);
+        // every destination deck and every continent: the count grows as decks are registered
+        Assert.Contains(new AchievementProgress("full", 3, DestinationDecks.All.Count + GrandTour.Continents.Count), book.Progress);
     }
 
     [Fact]
