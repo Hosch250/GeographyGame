@@ -1,6 +1,7 @@
 import type { Page } from "@playwright/test";
 import { utc } from "./fakeApi";
 import { expect, test } from "./fixtures";
+import { TOUR_TREE } from "./tourTree";
 
 const tour = (page: Page) => page.locator("section.tour");
 const panel = (page: Page) => page.getByRole("complementary", { name: "Deck details" });
@@ -11,12 +12,14 @@ const minutesAgo = (m: number) => utc(new Date(Date.now() - m * 60_000));
 const node = (page: Page, name: string) => stage(page).getByRole("button", { name: new RegExp(`^${name}\\b`) });
 
 test.describe("Grand Tour", () => {
-  test("opens to the tree, where a new traveller holds the six continents' visas", async ({ page }) => {
+  test("opens to the tree, where a new traveller holds no visas but can play the six continents", async ({ page }) => {
     await page.goto("/");
 
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("The Grand Tour.");
     await expect(page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Grand Tour/ })).toHaveAttribute("aria-pressed", "true");
-    await expect(tour(page).locator(".meter")).toContainText("Visas 6 of 25");
+    // continents need no visa, so they don't count among the visas
+    const needVisa = TOUR_TREE.filter(([, , kind, , tileSet]) => kind !== 0 && tileSet !== null).length;
+    await expect(tour(page).locator(".meter")).toContainText(`Visas 0 of ${needVisa}`);
     await expect(stage(page).locator(".node.open")).toHaveCount(6);
   });
 
@@ -56,15 +59,23 @@ test.describe("Grand Tour", () => {
   });
 
   test("a planned deck is coming later, and its cities keep the visa it would need", async ({ page }) => {
-    await page.goto("/");
+    // every deck is built now, so this test plans the USA again (the fake API reads TOUR_TREE on each request)
+    const usa = TOUR_TREE.find(([id]) => id === "usa")!;
+    const built = usa[4];
+    usa[4] = null;
+    try {
+      await page.goto("/");
 
-    await node(page, "North America").click();
-    await node(page, "USA").click();
-    await expect(panel(page)).toContainText("Planned");
-    await expect(panel(page).getByRole("button", { name: "Coming later" })).toBeDisabled();
+      await node(page, "North America").click();
+      await node(page, "USA").click();
+      await expect(panel(page)).toContainText("Planned");
+      await expect(panel(page).getByRole("button", { name: "Coming later" })).toBeDisabled();
 
-    await node(page, "Los Angeles").click();
-    await expect(panel(page).getByRole("listitem")).toHaveText(["Win a game on North America (until USA is built)"]);
+      await node(page, "Los Angeles").click();
+      await expect(panel(page).getByRole("listitem")).toHaveText(["Win a game on North America (until USA is built)"]);
+    } finally {
+      usa[4] = built;
+    }
   });
 
   test("Free play opens every deck and starts Free play games", async ({ page, fake, playAs }) => {
@@ -193,7 +204,7 @@ test.describe("starting and joining games", () => {
   test("an error starting a game is shown", async ({ page, fake, playAs }) => {
     fake.fail("POST", /^api\/games\/create\//, 500, "Out of tiles");
     await playAs(fake.guest("Rowan"));
-    await page.goto("/");
+    await page.goto("/?at=eu");
 
     await panel(page).getByRole("button", { name: "Play Europe" }).click();
 

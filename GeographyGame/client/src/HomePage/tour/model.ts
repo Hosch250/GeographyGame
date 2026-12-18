@@ -68,7 +68,7 @@ export type Tour = {
   pathTo(id: string): TourNode[];
   /** Counts over every deck inside `id` (each once, though Istanbul sits in two continents). */
   summary(id: string, mode: TourMode): { built: number; stamped: number; planned: number; toPlay: number };
-  /** Visas held (or decks already played), stamped decks, built decks and planned decks across the tree. */
+  /** Visas held (or decks already played) out of the built decks that need one (every deck but the continents), stamped decks and planned decks across the tree. */
   counts(): { visas: number; stamped: number; total: number; planned: number };
 };
 
@@ -163,10 +163,12 @@ export function buildTour(views: TourDeckView[]): Tour {
 
   const counts = () => {
     const built = nodes.filter((n) => !n.planned);
+    // continents are open to everyone: they need no visa, so they don't count towards the visas
+    const needVisa = built.filter((n) => n.kind !== "continent");
     return {
-      visas: built.filter((n) => n.visa || n.played > 0).length,
+      visas: needVisa.filter((n) => n.visa || n.played > 0).length,
       stamped: built.filter((n) => n.played > 0).length,
-      total: built.length,
+      total: needVisa.length,
       planned: nodes.length - built.length,
     };
   };

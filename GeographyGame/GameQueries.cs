@@ -170,10 +170,18 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameRe
     private static readonly int[] StartedEventTypes =
         [(int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile];
 
-    /// <summary>Open games the player may join: every Free play game, and Grand Tour games on decks they have a visa for.</summary>
+    /// <summary>A game no one has touched in this long before it started is dropped from the open games.</summary>
+    public static readonly TimeSpan OpenGameMaxIdle = TimeSpan.FromHours(1);
+
+    /// <summary>
+    /// Open games the player may join: every Free play game, and Grand Tour games on decks they have a visa for. A game
+    /// that hasn't started and has been idle for over <see cref="OpenGameMaxIdle"/> isn't offered.
+    /// </summary>
     public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync(Guid playerId)
     {
+        var idleSince = DateTime.UtcNow - OpenGameMaxIdle;
         var games = await sqlContext.Games
+            .Where(w => w.LastActiveOn >= idleSince)
             .Where(w => !w.Events.Any(e => StartedEventTypes.Contains(e.EventType)))
             .Select(s => new
             {

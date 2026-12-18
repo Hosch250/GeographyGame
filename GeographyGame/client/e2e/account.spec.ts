@@ -111,9 +111,13 @@ test.describe("a member's account page", () => {
     await expect(stat(page, "Win rate")).toHaveText("50%");
     await expect(stat(page, "Stamps collected")).toContainText("2");
 
+    // the stamp book opens at the first continent with a stamp; its tabs turn to the others
     const stamps = page.locator(".stamps .stamp:not(.off)");
-    await expect(stamps).toHaveCount(2);
+    await expect(stamps).toHaveCount(1);
     await expect(page.locator('.stamp[title="Europe: 1 played, 1 won"]').getByLabel("won")).toBeVisible();
+    await page.getByRole("navigation", { name: "Continents" }).getByRole("button", { name: /^Asia/ }).click();
+    await expect(stamps).toHaveCount(1);
+    await expect(page.locator('.stamp[title="Asia: 1 played, 0 won"]')).toBeVisible();
     await expect(page.locator('.stamp[title="Asia: 1 played, 0 won"]').getByLabel("won")).toHaveCount(0);
 
     const rows = page.locator(".grows .grow");

@@ -1,8 +1,12 @@
 import type { CSSProperties } from "react";
+import { Link } from "react-router-dom";
 import { destinationFor } from "../destinations";
 import { regionFor } from "../regions";
 import { KIND_NAME, type Tour, type TourMode } from "./model";
 import { CONTINENT_LOOKS, PLAN_WAVES } from "./tourDecks";
+
+/** The atlas deck (public/atlas/decks.json) for each continent's TileSet: the continent's details page. */
+const ATLAS_DECKS = ["NorthAmerica", "SouthAmerica", "Europe", "Africa", "Asia", "Oceania"];
 
 const list = (names: string[]) =>
   names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : (names[0] ?? "");
@@ -67,6 +71,13 @@ export default function TourPanel({
         {d.played} game{d.played > 1 ? "s" : ""} played{d.won ? `, ${d.won} won ★` : ", none won yet"}.{next}
       </div>
     );
+  } else if (st === "open" && d.kind === "continent") {
+    status = (
+      <div className="p-status open">
+        <h4>🌍 Open to everyone</h4>
+        Continents need no visa. Playing stamps your passport{kids.length ? "; winning earns the next visas" : ""}.
+      </div>
+    );
   } else if (st === "open") {
     status = (
       <div className="p-status open">
@@ -103,6 +114,11 @@ export default function TourPanel({
         <div className="p-kicker">{kicker}</div>
         <h2 className="p-name">{d.name}</h2>
         <p className="p-blurb">{d.blurb}</p>
+        {continent && (
+          <Link className="p-details" to={`/atlas?deck=${ATLAS_DECKS[continent.tileSet]}`}>
+            See {d.name} on the atlas →
+          </Link>
+        )}
       </div>
       {status}
       {kids.length > 0 && (

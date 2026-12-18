@@ -2,6 +2,7 @@ import type { Page } from "@playwright/test";
 import type { Destination, PlayerHand, Tile } from "../src/api/types";
 import { utc, type FakeApi, type FakeGame, type FakeUser } from "./fakeApi";
 import { expect, test } from "./fixtures";
+import { TOUR_TREE } from "./tourTree";
 
 const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
 
@@ -357,13 +358,15 @@ test.describe("visa granted", () => {
     await playAs(rowan);
     await page.goto(`/${game.id}`);
 
+    // the built decks whose only visa is Europe's (Istanbul needs Asia too)
+    const opened = TOUR_TREE.filter(([, , , parents, tileSet]) => tileSet !== null && parents.length === 1 && parents[0] === "eu");
     const card = page.getByRole("dialog", { name: "Visa granted" });
     await expect(card).toContainText("Europe is in your passport.");
-    await expect(card.locator(".vstamp b")).toHaveText(["Spain", "Iceland", "Berlin", "Rome"]);
+    await expect(card.locator(".vstamp b")).toHaveText(opened.map(([, name]) => name));
     await card.getByRole("button", { name: "See the tour" }).click();
 
-    await expect(page).toHaveURL("/?at=eu&fresh=spain,iceland,berlin,rome");
-    await expect(page.locator(".stage .node.fresh")).toHaveCount(4);
+    await expect(page).toHaveURL(`/?at=eu&fresh=${opened.map(([id]) => id).join(",")}`);
+    await expect(page.locator(".stage .node.fresh")).toHaveCount(opened.length);
   });
 
   test("a later win, or a Free play win, shows no card", async ({ page, fake, playAs }) => {

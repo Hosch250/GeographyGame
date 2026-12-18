@@ -181,7 +181,8 @@
   color: var(--ink);
   font-size: 13.5px;
 }
-.acct-visa .pbtn {
+.acct-visa .pbtn,
+.acct .stamp-turn .pbtn {
   border: 0;
   background: var(--ink);
   color: #fff;
@@ -192,7 +193,8 @@
   font-size: 12.5px;
   cursor: pointer;
 }
-.acct-visa .pbtn.alt {
+.acct-visa .pbtn.alt,
+.acct .stamp-turn .pbtn.alt {
   background: var(--paper-ink);
 }
 .acct-forget {
@@ -249,7 +251,69 @@
   align-items: start;
 }
 
-/* stamps */
+/* stamps: a book of pages, one continent at a time, with a bookmark tab per continent */
+.acct .stamp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.acct .stamp-tab {
+  --c: #4f7fd1;
+  border: 1.5px solid var(--c);
+  background: transparent;
+  color: var(--c);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 6px;
+  align-items: baseline;
+}
+.acct .stamp-tab small {
+  font-weight: 700;
+  opacity: 0.75;
+}
+.acct .stamp-tab.on {
+  background: var(--c);
+  color: var(--paper);
+}
+.acct .stamp-page {
+  border: 1px dashed rgba(29, 36, 51, 0.18);
+  border-radius: 10px;
+  padding: 12px 12px 10px;
+}
+.acct .stamp-page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--paper-ink);
+}
+.acct .stamp-page-head b {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.acct .stamp-blank {
+  aspect-ratio: 1;
+}
+.acct .stamp-turn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--paper-ink);
+}
+.acct .stamp-turn .pbtn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
 .acct .stamps {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -260,6 +324,8 @@
 }
 .acct .stamp {
   --c: #4f7fd1;
+  --len: 5;
+  container-type: inline-size;
   aspect-ratio: 1;
   border-radius: 50%;
   border: 2.5px solid var(--c);
@@ -273,6 +339,7 @@
 }
 .acct .stamp.sq {
   border-radius: 10px;
+  --room: 118cqi;
 }
 .acct .stamp::before {
   content: "";
@@ -282,9 +349,15 @@
   border: 1px solid var(--c);
   opacity: 0.6;
 }
+.acct .stamp > div {
+  max-width: 100%;
+  min-width: 0;
+}
+/* the longest word fills the stamp's inner width (--room: less in a circle than a square), capped at 10px */
 .acct .stamp b {
   display: block;
-  font-size: 10px;
+  font-size: min(10px, calc(var(--room, 96cqi) / var(--len)));
+  overflow-wrap: anywhere;
   font-weight: 850;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -556,7 +629,7 @@
     padding: 3px;
   }
   .acct .stamp b {
-    font-size: 8px;
+    font-size: min(8px, calc(var(--room, 96cqi) / var(--len)));
   }
   .acct .stamp small {
     display: none;

@@ -10,6 +10,7 @@ import useLobbyActions from "./hooks/useLobbyActions";
 import type { TourMode } from "./tour/model";
 import TourBar from "./tour/TourBar";
 import TourPanel from "./tour/TourPanel";
+import { CONTINENT_LOOKS } from "./tour/tourDecks";
 import TourView from "./tour/TourView";
 import useTour from "./tour/useTour";
 import "./lobby.css";
@@ -56,7 +57,12 @@ export default function HomePage() {
   const [params] = useSearchParams();
   const [mode, setMode] = useState<TourMode>("tour");
   const [at, setAt] = useState(() => params.get("at") ?? "world");
-  const [selected, setSelected] = useState(() => params.get("at") ?? "eu");
+  // with no deck in the address, the tour opens on a continent picked at random
+  const [home] = useState(() => {
+    const continents = Object.keys(CONTINENT_LOOKS);
+    return continents[Math.floor(Math.random() * continents.length)];
+  });
+  const [selected, setSelected] = useState(() => params.get("at") ?? home);
   const [fresh, setFresh] = useState(() => new Set((params.get("fresh") ?? "").split(",").filter(Boolean)));
   const onAt = useCallback((next: string) => {
     setAt(next);
@@ -65,7 +71,7 @@ export default function HomePage() {
 
   // a level or deck from the address that the tree doesn't have falls back to the world
   const level = tour && at !== "world" && !tour.byId[at] ? "world" : at;
-  const pick = tour?.byId[selected] ? selected : "eu";
+  const pick = tour?.byId[selected] ? selected : home;
   const node = tour?.byId[pick];
   const gameMode = mode === "free" ? GameMode.FreePlay : GameMode.GrandTour;
   const tileSet = node?.tileSet ?? undefined;

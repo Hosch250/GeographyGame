@@ -6,6 +6,7 @@ import { tierOn } from "../achievements/model";
 import { accountApi, ACCOUNT_COLORS, type Account, type AccountGame } from "../api/account";
 import { ALL_DECKS, deckColor, deckName, deckTileSet, type Deck } from "../HomePage/decks";
 import { destinationFor, gameRegionFor } from "../HomePage/destinations";
+import { REGIONS } from "../HomePage/regions";
 import { activeAgo } from "../HomePage/utils/format";
 import NameDialog from "../SiteHeader/NameDialog";
 import { useUser } from "../user/userContext";
@@ -26,6 +27,16 @@ const RESULT_LABELS: Record<AccountGame["result"], string> = {
 
 const shortName = (name: string) =>
   name.replace("North ", "N. ").replace("South ", "S. ").replace("New Zealand", "N. Zealand");
+
+/** Stamps on one page of the stamp book: 4 rows of 5. */
+const STAMPS_PER_PAGE = 20;
+
+/** The continent a deck's stamp is filed under: its own for a continent, the one it sits in otherwise. */
+const continentOf = (tileSet: number) => destinationFor(tileSet)?.region ?? tileSet;
+
+/** Label letters scale to the longest word, so "Continental Divide Trail" fits its stamp as well as "Peru" does. */
+const labelStyle = (label: string, color: string) =>
+  ({ "--c": color, "--len": Math.max(5, ...label.split(/\s+/).map((w) => w.length)) }) as CSSProperties;
 
 const sinceText = (since: Date) =>
   Date.now() - since.getTime() < 86_400_000
@@ -58,6 +69,8 @@ export default function AccountPage() {
   const [error, setError] = useState<string>();
   const [filter, setFilter] = useState<Filter>("all");
   const [dialog, setDialog] = useState<Dialog>();
+  /** The passport page open in the stamp book; until one is picked, the first page with a stamp. */
+  const [page, setPage] = useState<number | null>(null);
   const [toast, setToast] = useState<string>();
   // bumped to load the account again: signing up keeps the player id, so `api` alone wouldn't change
   const [loads, setLoads] = useState(0);
@@ -138,6 +151,23 @@ export default function AccountPage() {
   const stampDecks: Deck[] = [...ALL_DECKS.filter((d) => d.kind === "chain"), ...ALL_DECKS.filter((d) => d.kind === "trip")];
   const stampOf = (tileSet: number) => account.stamps.find((s) => s.tileSet === tileSet);
   const collected = account.stamps.length;
+  // the stamp book: each continent's stamps, collected first, on pages of STAMPS_PER_PAGE
+  const pages = REGIONS.flatMap((region) => {
+    const decks = stampDecks.filter((d) => continentOf(deckTileSet(d)) === region.tileSet);
+    const got = decks.filter((d) => stampOf(deckTileSet(d))).length;
+    const sorted = [...decks.filter((d) => stampOf(deckTileSet(d))), ...decks.filter((d) => !stampOf(deckTileSet(d)))];
+    const count = Math.ceil(sorted.length / STAMPS_PER_PAGE);
+    return Array.from({ length: count }, (_, i) => ({
+      region,
+      got,
+      total: decks.length,
+      part: i + 1,
+      parts: count,
+      decks: sorted.slice(i * STAMPS_PER_PAGE, (i + 1) * STAMPS_PER_PAGE),
+    }));
+  });
+  const at = Math.min(page ?? Math.max(0, pages.findIndex((p) => p.got > 0)), pages.length - 1);
+  const open = pages[at];
   const winRate = account.played ? `${Math.round((100 * account.won) / account.played)}%` : "–";
   const games = account.games.filter(
     (g) => filter === "all" || (filter === "trip") === !!destinationFor(g.tileSet),
@@ -269,41 +299,93 @@ export default function AccountPage() {
               <span>Stamps</span>
               <span>{collected ? `${collected} of ${stampDecks.length}` : "Finish any game to earn one"}</span>
             </h2>
-            <ul className="stamps">
-              {stampDecks.map((deck) => {
-                const tileSet = deckTileSet(deck);
-                const stamp = stampOf(tileSet);
-                const deckLabel = deckName(deck);
-                const tier = stamp ? tierOn(account.achievements, tileSet) : undefined;
+            <nav className="stamp-tabs" aria-label="Continents">
+              {REGIONS.map((region) => {
+                const first = pages.findIndex((p) => p.region.tileSet === region.tileSet);
+                if (first < 0) return null;
+                const { got, total } = pages[first];
                 return (
-                  <li
-                    key={tileSet}
-                    className={`stamp${deck.kind === "trip" ? " sq" : ""}${stamp ? "" : " off"}`}
-                    style={{ "--c": deckColor(deck) } as CSSProperties}
-                    title={
-                      stamp
-                        ? `${deckLabel}: ${stamp.played} played, ${stamp.won} won${tier ? `, ${tier.name} (${tier.need} in a row)` : ""}`
-                        : `${deckLabel}: not finished yet`
-                    }
+                  <button
+                    key={region.tileSet}
+                    type="button"
+                    className={`stamp-tab${open.region.tileSet === region.tileSet ? " on" : ""}`}
+                    style={{ "--c": region.color } as CSSProperties}
+                    aria-current={open.region.tileSet === region.tileSet ? "page" : undefined}
+                    onClick={() => setPage(first)}
                   >
-                    <div>
-                      <b>{shortName(deckLabel)}</b>
-                      <small>{stamp ? `×${stamp.played}` : "—"}</small>
-                    </div>
-                    {tier && (
-                      <span className="tier-mark" aria-label={tier.name}>
-                        {tier.icon}
-                      </span>
-                    )}
-                    {stamp && stamp.won > 0 && (
-                      <span className="star" aria-label="won">
-                        ★
-                      </span>
-                    )}
-                  </li>
+                    {region.name}
+                    <small>
+                      {got}/{total}
+                    </small>
+                  </button>
                 );
               })}
-            </ul>
+            </nav>
+            <div className="stamp-page">
+              <div className="stamp-page-head">
+                <b>{open.region.name}</b>
+                <span>
+                  {open.got} of {open.total} collected{open.parts > 1 ? ` · page ${open.part} of ${open.parts}` : ""}
+                </span>
+              </div>
+              <ul className="stamps">
+                {open.decks.map((deck) => {
+                  const tileSet = deckTileSet(deck);
+                  const stamp = stampOf(tileSet);
+                  const deckLabel = deckName(deck);
+                  const label = shortName(deckLabel);
+                  const tier = stamp ? tierOn(account.achievements, tileSet) : undefined;
+                  return (
+                    <li
+                      key={tileSet}
+                      className={`stamp${deck.kind === "trip" ? " sq" : ""}${stamp ? "" : " off"}`}
+                      style={labelStyle(label, deckColor(deck))}
+                      title={
+                        stamp
+                          ? `${deckLabel}: ${stamp.played} played, ${stamp.won} won${tier ? `, ${tier.name} (${tier.need} in a row)` : ""}`
+                          : `${deckLabel}: not finished yet`
+                      }
+                    >
+                      <div>
+                        <b>{label}</b>
+                        <small>{stamp ? `×${stamp.played}` : "—"}</small>
+                      </div>
+                      {tier && (
+                        <span className="tier-mark" aria-label={tier.name}>
+                          {tier.icon}
+                        </span>
+                      )}
+                      {stamp && stamp.won > 0 && (
+                        <span className="star" aria-label="won">
+                          ★
+                        </span>
+                      )}
+                    </li>
+                  );
+                })}
+                {/* empty slots keep every page the same height */}
+                {Array.from({ length: STAMPS_PER_PAGE - open.decks.length }, (_, i) => (
+                  <li key={`blank-${i}`} className="stamp-blank" aria-hidden="true" />
+                ))}
+              </ul>
+              <div className="stamp-turn">
+                <button type="button" className="pbtn alt" disabled={at === 0} onClick={() => setPage(at - 1)} aria-label="Previous page">
+                  ‹ Back
+                </button>
+                <span>
+                  Page {at + 1} of {pages.length}
+                </span>
+                <button
+                  type="button"
+                  className="pbtn alt"
+                  disabled={at === pages.length - 1}
+                  onClick={() => setPage(at + 1)}
+                  aria-label="Next page"
+                >
+                  Next ›
+                </button>
+              </div>
+            </div>
             <div className="stamp-key">
               <span>○ Border chain</span>
               <span>□ Trip</span>

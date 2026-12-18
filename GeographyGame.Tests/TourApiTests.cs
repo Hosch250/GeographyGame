@@ -124,6 +124,23 @@ public class TourApiTests(ApiFactory api) : IClassFixture<ApiFactory>
     }
 
     [Fact]
+    public async Task Unstarted_games_idle_for_over_an_hour_are_not_offered()
+    {
+        var host = Guid.NewGuid();
+        var fresh = GameSeeder.Joined(TileSet.Africa, GameSeeder.Fillers("A", 30), host);
+        var idle = GameSeeder.Joined(TileSet.Asia, GameSeeder.Fillers("S", 30), host);
+        fresh.LastActive(DateTime.UtcNow.AddMinutes(-50));
+        idle.LastActive(DateTime.UtcNow.AddMinutes(-70));
+        await Store(fresh, idle);
+
+        var response = await api.Client(Guid.NewGuid()).GetAsync("/api/games/joinable", Ct);
+        var ids = (await Read<JoinableGame[]>(response)).Select(g => g.Id).ToList();
+
+        Assert.Contains(fresh.Stored.FriendlyId, ids);
+        Assert.DoesNotContain(idle.Stored.FriendlyId, ids);
+    }
+
+    [Fact]
     public async Task Joining_a_Grand_Tour_game_needs_a_visa_too()
     {
         var me = Guid.NewGuid();
