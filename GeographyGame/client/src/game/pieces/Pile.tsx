@@ -58,6 +58,8 @@ export function Pile({ source, width, short, tapToPreview }: Props) {
   const enabled = canTake || canDrop;
   const name = `Discard ${index + 1}`;
   const peeked = !!top && peek?.pile === index && peek.tile.iso === top.iso;
+  // trails and journeys: a top that only fits the day the weather has locked can't be taken until it clears
+  const blocked = !!(top && turn.myTurn && !turn.hand && turn.me?.blockedPiles?.[index]);
 
   const take = () => {
     setPeek(null);
@@ -77,7 +79,9 @@ export function Pile({ source, width, short, tapToPreview }: Props) {
       ? `Take ${top!.name} from ${name}`
       : canDrop
         ? `Discard ${turn.hand!.name} to ${name}`
-        : name;
+        : blocked
+          ? `${top!.name} only fits day ${turn.weather?.day}, which the weather has locked`
+          : name;
 
   // with a mouse, hovering or focusing a discard previews its top tile in the hand details and on the route;
   // touch screens preview on tap instead (the emulated hover of a tap would clear the preview on the next tap)
@@ -97,7 +101,7 @@ export function Pile({ source, width, short, tapToPreview }: Props) {
         <Tile
           tile={top}
           width={width}
-          states={[enabled && "can", pile.length > 1 && "stacked", peeked && "peek"]}
+          states={[enabled && "can", pile.length > 1 && "stacked", peeked && "peek", blocked && "locked"]}
           title={title}
           onClick={onClick}
         />

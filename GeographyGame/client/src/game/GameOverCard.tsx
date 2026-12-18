@@ -54,12 +54,11 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
   };
   const winner = game.players[game.winningPlayerIndex!];
   const won = winner?.isMe === true;
-  const trip = game.destination !== null;
-  const title = won
-    ? trip
-      ? "Trip planned. You win!"
-      : "Route complete. You win!"
-    : `${winner?.name ?? "Someone"} ${trip ? "planned their trip" : "completed their route"} and wins!`;
+  const trip = game.destination != null;
+  const route = game.route ?? null;
+  const done = route ? (route.kind === 0 ? "Trail complete" : "Journey complete") : trip ? "Trip planned" : "Route complete";
+  const finished = route ? (route.kind === 0 ? "finished the trail" : "finished the journey") : trip ? "planned their trip" : "completed their route";
+  const title = won ? `${done}. You win!` : `${winner?.name ?? "Someone"} ${finished} and wins!`;
   const nearly = result.nearly && ACHIEVEMENT_BY_ID[result.nearly.id];
 
   const playAgain = async () => {

@@ -150,5 +150,8 @@ export function GameBackdrop() {
   if (game.destination) {
     return <GameMap tileSet={game.tileSet} route={route} country={game.destination.country} />;
   }
+  if (game.route) {
+    return <GameMap tileSet={game.tileSet} route={route} country={game.route.countries[0]} />;
+  }
   return <GameMap tileSet={game.tileSet} route={route} />;
 }

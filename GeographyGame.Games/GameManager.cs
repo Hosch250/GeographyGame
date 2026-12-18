@@ -19,6 +19,7 @@ public enum GameEventType
     ChangeName = 7,
     StartGame = 8,
     ChooseTemplate = 9,
+    ReturnTile = 10,
 }
 
 public class GameManager(ISqlContext sqlContext)
@@ -37,7 +38,7 @@ public class GameManager(ISqlContext sqlContext)
             TileSet.Africa => AfricaDeck.Tiles,
             TileSet.Asia => AsiaDeck.Tiles,
             TileSet.Oceania => OceaniaDeck.Tiles,
-            _ => DestinationDecks.For(tileSet)?.NewDeck() ?? throw new GameRuleException($"Unknown tile set '{tileSet}'")
+            _ => DestinationDecks.For(tileSet)?.NewDeck() ?? RouteDecks.For(tileSet)?.NewDeck() ?? throw new GameRuleException($"Unknown tile set '{tileSet}'")
         };
 
         var game = new Game(Guid.NewGuid());
@@ -158,14 +159,19 @@ public class GameManager(ISqlContext sqlContext)
                     };
                     gameEvent = gameEvent with { Data = draw.ToJsonDocument() };
                 }
+                var drawer = game.CurrentPlayer;
                 game.Handle(draw);
 
-                var drawer = game.CurrentPlayer;
                 if (reshuffling)
                 {
                     Log(ActivityType.DeckReshuffled, null, null);
                 }
-                if (draw.DrawFrom == DrawFromEnum.Deck)
+                if (draw.DrawFrom == DrawFromEnum.Deck && drawer.TileInHand is null && game.Weather is { } weather)
+                {
+                    // route games: the draw was a weather tile, played at once
+                    Log(ActivityType.WeatherStruck, drawer.Id, drawer.Name, tile: weather, stop: game.LockedDay);
+                }
+                else if (draw.DrawFrom == DrawFromEnum.Deck)
                 {
                     Log(ActivityType.DrewFromDeck, drawer.Id, drawer.Name, tile: drawer.TileInHand);
                 }
@@ -195,6 +201,13 @@ public class GameManager(ISqlContext sqlContext)
                 var discarded = discarder.TileInHand;
                 game.Handle(discard);
                 Log(ActivityType.Discarded, discarder.Id, discarder.Name, pile: (int)discard.DiscardTo, tile: discarded);
+                break;
+            case GameEventType.ReturnTile:
+                var giveBack = data.FromJsonDocument<ReturnTileEvent>();
+                var returner = game.CurrentPlayer;
+                var returned = returner.Tiles.ElementAtOrDefault(giveBack.AtIndex);
+                game.Handle(giveBack);
+                Log(ActivityType.ReturnedTile, returner.Id, returner.Name, pile: (int)giveBack.DiscardTo, tile: returned, stop: giveBack.AtIndex);
                 break;
             case GameEventType.ChangeName:
                 var oldName = NameOf(actorId);

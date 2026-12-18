@@ -15,6 +15,10 @@ public enum ActivityType
     DiscardsRevealed = 11,
     Won = 12,
     ChoseTemplate = 13,
+    /// <summary>Route games: a weather tile was drawn and locked a day (<see cref="GameActivity.Stop"/> holds the day).</summary>
+    WeatherStruck = 14,
+    /// <summary>Route games: a player whose route could no longer be finished put a placed tile back on a discard pile.</summary>
+    ReturnedTile = 15,
 }
 
 /// <summary>
@@ -28,7 +32,7 @@ public enum ActivityType
 /// <param name="Pile">Discard pile index (0-2) for takes and discards.</param>
 /// <param name="Tile">The tile drawn, taken, placed or discarded.</param>
 /// <param name="SwappedOut">The tile a placement moved from the route into the hand.</param>
-/// <param name="Stop">Route index (0-9) for placements.</param>
+/// <param name="Stop">Route index for placements and put-backs; for weather, the day it locked.</param>
 /// <param name="PreviousName">For renames, the old name.</param>
 /// <param name="Region">For creation, the tile set.</param>
 /// <param name="Template">For a template choice, the template picked (0-2).</param>
@@ -62,6 +66,7 @@ public sealed record GameActivity(
         {
             ActivityType.DrewFromDeck => this with { Tile = null },
             ActivityType.PlacedTile => this with { Tile = null, SwappedOut = null, Stop = null },
+            ActivityType.ReturnedTile => this with { Stop = null },
             _ => this,
         };
     }

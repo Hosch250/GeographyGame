@@ -9,7 +9,7 @@ import { Locator } from "../geo/Locator";
 import { useGame } from "../hooks/GameSessionContext";
 import { useHoverIso } from "../hooks/useHoverIso";
 
-export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit";
+export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit" | "locked";
 
 const STATE_CLASS: Record<TileState, string> = {
   can: "can",
@@ -19,6 +19,7 @@ const STATE_CLASS: Record<TileState, string> = {
   borders: "borders",
   peek: "peek",
   misfit: "misfit",
+  locked: "locked",
 };
 
 type Props = {
@@ -105,7 +106,7 @@ export function Tile({ tile, width, index, variant, states = [], label, title, t
           <Locator tile={tile} />
         </div>
         <div className="t-name">{info.name}</div>
-        <div className="t-foot">{info.transport ? `Links ${info.borders} ${info.borders === 1 ? "country" : "countries"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
+        <div className="t-foot">{game.route ? `Links ${info.borders} ${info.borders === 1 ? "place" : "places"}` : info.transport ? `Links ${info.borders} ${info.borders === 1 ? "country" : "countries"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
         {hasInfo && openDetails && <InfoButton name={info.name} onOpen={openDetails} />}
       </>
     );

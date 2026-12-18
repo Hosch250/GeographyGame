@@ -15,8 +15,8 @@ public class DeckTests
         _ => throw new ArgumentOutOfRangeException(nameof(tileSet)),
     };
 
-    /// <summary>The continent decks; destination decks are checked in DestinationDeckTests.</summary>
-    public static TheoryData<TileSet> AllTileSets => [.. Enum.GetValues<TileSet>().Where(t => DestinationDecks.For(t) is null)];
+    /// <summary>The continent decks; destination decks are checked in DestinationDeckTests, route decks in RouteDeckTests.</summary>
+    public static TheoryData<TileSet> AllTileSets => [.. Enum.GetValues<TileSet>().Where(t => DestinationDecks.For(t) is null && RouteDecks.For(t) is null)];
 
     [Theory]
     [MemberData(nameof(AllTileSets))]

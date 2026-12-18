@@ -29,7 +29,9 @@ export const deckBlurb = (deck: Deck) =>
 export const deckSummary = (deck: Deck) =>
   deck.kind === "chain"
     ? `Border chain · ${deck.region.countries} countries`
-    : `${deck.destination.kind} trip · ${deck.destination.places} places`;
+    : deck.destination.kind === "Trail" || deck.destination.kind === "Journey"
+      ? `${deck.destination.kind} · ${deck.destination.days} days · ${deck.destination.places} places`
+      : `${deck.destination.kind} trip · ${deck.destination.places} places`;
 
 /** Every deck, grouped by continent: its border chain first, then the trips in it. */
 export const DECK_GROUPS: { region: Region; decks: Deck[] }[] = REGIONS.map(

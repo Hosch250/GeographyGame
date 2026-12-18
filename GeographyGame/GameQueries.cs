@@ -16,7 +16,9 @@ public enum GameState
 }
 
 /// <param name="Slots">Destination games, once the routes are dealt: the slot type of each route position.</param>
-public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes, DaySlot[]? Slots);
+/// <param name="OpenSlots">Route games: the empty slots the tile in hand can go in now (null with no tile in hand).</param>
+/// <param name="BlockedPiles">Route games: discard piles whose top tile can't be taken while the weather lasts.</param>
+public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes, DaySlot[]? Slots, int[]? OpenSlots = null, bool[]? BlockedPiles = null);
 public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand, DaySlot[]? Slots);
 
 /// <param name="Template">Destination games: the itinerary template (0-2) the player picked, or null if they haven't yet.</param>
@@ -43,6 +45,25 @@ public record NetworkDestination(string Title, string Country, int TripDays, int
             deck.AmOnlyCodes.Contains(t.ISO) ? DaySlot.Am : deck.PmOnlyCodes.Contains(t.ISO) ? DaySlot.Pm : null,
             t.CountInDeck))]) { }
 }
+/// <summary>A place in a trail or journey: the slot kinds it fits, its stage or leg, and whether it is a gateway.</summary>
+public record NetworkRoutePlace(string Code, string Name, RouteSlotKind[] Fits, int? Section, bool Gateway, int? WeatherDay, int Copies);
+
+/// <summary>A trail or journey's rules: its slots, stage or leg names and every place.</summary>
+public record NetworkRoute(string Title, RouteDeckKind Kind, string[] Countries, string[] Sections, int TripDays, RouteSlot[] Slots, NetworkRoutePlace[] Places)
+{
+    public NetworkRoute(RouteDeck deck) : this(
+        deck.Title,
+        deck.Kind,
+        [.. deck.Countries],
+        [.. deck.Sections],
+        deck.TripDays,
+        [.. deck.Slots],
+        [.. deck.Places.Select(p => new NetworkRoutePlace(p.Tile.ISO, p.Tile.Name, p.Fits, p.Section, p.Gateway, p.WeatherDay, p.Tile.CountInDeck))]) { }
+}
+
+/// <summary>Route games: the weather in play, the day it locks and the seat of the player who drew it.</summary>
+public record NetworkWeather(Tile Tile, int Day, int Player);
+
 /// <summary>
 /// One activity entry as a player sees it (see <see cref="GameActivity.ForViewer"/>).
 /// <paramref name="Player"/> is the actor's current seat, or null for game events and players who have left;
@@ -53,7 +74,9 @@ public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Pla
 /// <param name="Destination">The destination deck's rules, or null for a continent game.</param>
 /// <param name="RouteLength">Stops in every route: 10 for a continent, the trip's slots for a destination.</param>
 /// <param name="Mode">Grand Tour or Free play: only a Grand Tour win earns visas.</param>
-public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength, GameMode Mode)
+/// <param name="Route">The trail or journey's rules, or null unless the game is played on one.</param>
+/// <param name="Weather">Route games: the weather in play, or null.</param>
+public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength, GameMode Mode, NetworkRoute? Route = null, NetworkWeather? Weather = null)
 {
     /// <summary>Only the latest entries are sent; the feed shows fewer than this.</summary>
     public const int MaxActivity = 100;
@@ -73,7 +96,9 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         GetActivity(game, me),
         game.Destination is { } destination ? new NetworkDestination(destination) : null,
         game.RouteLength,
-        game.Mode) { }
+        game.Mode,
+        game.Route is { } route ? new NetworkRoute(route) : null,
+        game.Weather is { } weather && game.LockedDay is int day && game.WeatherBy is int by ? new NetworkWeather(weather, day, by) : null) { }
 
     private static NetworkActivity[] GetActivity(Game game, Guid me) =>
         game.Activity
@@ -115,6 +140,12 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         if (player is null)
         {
             return null;
+        }
+
+        if (game.Route is not null && game.IsStarted)
+        {
+            int[]? open = player.TileInHand is { } hand ? game.OpenSlots(player, hand) : null;
+            return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, open, game.BlockedPiles(player));
         }
 
         return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots);

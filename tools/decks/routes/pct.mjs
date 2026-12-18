@@ -1,0 +1,119 @@
+// Pacific Crest Trail trail deck (Grand Tour plan, design/deck-tiles/pct.md). Opens with a win on Los Angeles.
+// Mexico to Canada over the Sierra Nevada and the Cascades. Part of the Triple Crown.
+import { makeTrail } from './routelib.mjs';
+
+export const meta = {
+  className: 'PacificCrestTrailDeck',
+  title: 'Pacific Crest Trail',
+  kind: 'trail',
+  country: 'USA',
+  tileSet: 'PacificCrestTrail',
+  region: 0,
+  summary: 'not balanced yet',
+};
+
+export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
+
+export const stages = [
+  ['Southern California desert', [
+    ['CAM', 'Campo southern terminus', 'start', 2],
+    ['LAK', 'Lake Morena', 'camp', 2],
+    ['MLG', 'Mount Laguna', 'walk', 2],
+    ['WAR', 'Warner Springs', 'camp', 2],
+    ['IDY', 'Idyllwild', 'camp', 2],
+    ['SJP', 'San Jacinto Peak', 'walk', 2],
+    ['BIG', 'Big Bear', 'camp', 2],
+    ['DEE', 'Deep Creek hot springs', 'walk', 2],
+    ['CAJ', 'Cajon Pass McDonald\'s', 'walk', 2],
+    ['WRI', 'Wrightwood', 'camp', 2],
+    ['BAD', 'Mount Baden-Powell', 'walk', 2],
+    ['AGU', 'Agua Dulce', 'camp', 2],
+    ['VAS', 'Vasquez Rocks', 'walk', 2],
+    ['HKS', 'Hiker Town', 'camp', 2],
+    ['AQD', 'LA Aqueduct night walk', 'walk', 2],
+    ['TEH', 'Tehachapi', 'camp', 2],
+    ['KEN', 'Kennedy Meadows', 'camp', 2],
+  ]],
+  ['High Sierra', [
+    ['CHI', 'Chicken Spring Lake', 'walk', 2],
+    ['WHI', 'Mount Whitney side trip', 'walk', 2],
+    ['FOR', 'Forester Pass', 'walk', 2],
+    ['RAE', 'Rae Lakes', 'walk', 2],
+    ['MUI', 'Muir Pass and hut', 'walk', 2],
+    ['EVO', 'Evolution Basin', 'walk', 2],
+    ['VVR', 'Vermilion Valley Resort', 'camp', 2],
+    ['MAM', 'Mammoth Lakes', 'camp', 2],
+    ['RED', 'Red\'s Meadow', 'camp', 2],
+    ['THO', 'Thousand Island Lake', 'walk', 2],
+    ['TUO', 'Tuolumne Meadows', 'camp', 2],
+    ['SON', 'Sonora Pass', 'walk', 2],
+  ]],
+  ['Northern California', [
+    ['TAH', 'South Lake Tahoe', 'camp', 2],
+    ['DES', 'Desolation Wilderness', 'walk', 2],
+    ['SIE', 'Sierra City', 'camp', 2],
+    ['HAL', 'Halfway point', 'walk', 2],
+    ['CHE', 'Chester', 'camp', 2],
+    ['LAS', 'Lassen', 'walk', 2],
+    ['BUR', 'Burney Falls', 'walk', 2],
+    ['CAS', 'Castle Crags', 'walk', 2],
+    ['DUN', 'Dunsmuir', 'camp', 2],
+    ['SHA', 'Mount Shasta views', 'walk', 2],
+    ['SEI', 'Seiad Valley', 'camp', 2],
+  ]],
+  ['Oregon', [
+    ['ASH', 'Ashland', 'camp', 2],
+    ['CRL', 'Crater Lake rim', 'walk', 2],
+    ['MAZ', 'Mazama Village', 'camp', 2],
+    ['SIS', 'Three Sisters', 'walk', 2],
+    ['OBS', 'Obsidian Falls', 'walk', 2],
+    ['TIM', 'Timberline Lodge buffet', 'camp', 2],
+    ['EAG', 'Eagle Creek alternate', 'walk', 2],
+    ['TUN', 'Tunnel Falls', 'walk', 2],
+  ]],
+  ['Washington', [
+    ['BOG', 'Bridge of the Gods', 'walk', 2],
+    ['CAC', 'Cascade Locks', 'camp', 2],
+    ['GOA', 'Goat Rocks Knife\'s Edge', 'walk', 2],
+    ['WAN', 'White Pass', 'camp', 2],
+    ['SNO', 'Snoqualmie Pass', 'camp', 2],
+    ['STE', 'Stevens Pass', 'camp', 2],
+    ['GLA', 'Glacier Peak wilderness', 'walk', 2],
+    ['STH', 'Stehekin bakery', 'camp', 2],
+    ['RAI', 'Rainy Pass', 'walk', 2],
+    ['HAR', 'Hart\'s Pass', 'walk', 2],
+    ['MON', 'Monument 78', 'finish', 2],
+    ['MAN', 'Manning Park', 'finish', 2],
+  ]],
+];
+
+export const transport = [
+  ['$HIT', 'Hitch to town', 2],
+  ['$SHU', 'Trail angel ride', 2],
+  ['$FER', 'Stehekin shuttle bus', 2],
+  ['$BUS', 'YARTS bus to Tuolumne', 2],
+];
+
+export const weather = [
+  ['~HEA', 'Desert heat wave', 1],   // Stage 1
+  ['~SNO', 'High snow year in the Sierra', 2],   // Stage 2
+  ['~FIR', 'Wildfire closure', 3],   // Stage 3 or 4
+  ['~RAI', 'Washington rain', 5],   // Stage 5
+];
+
+export const links = [];
+
+export const icons = {
+  CAM: '⛺', LAK: '💧', MLG: '🏔️', WAR: '⛺', IDY: '⛺', SJP: '🏔️', BIG: '🐾', DEE: '♨️', CAJ: '🏔️', WRI: '⛺',
+  BAD: '🏔️', AGU: '⛺', VAS: '🥾', HKS: '🏘️', AQD: '🥾', TEH: '⛺', KEN: '⛺', CHI: '💧', WHI: '🏔️', FOR: '🏔️',
+  RAE: '💧', MUI: '🏔️', EVO: '🥾', VVR: '🏞️', MAM: '💧', RED: '⛺', THO: '💧', TUO: '⛺', SON: '🏔️', TAH: '💧',
+  DES: '🥾', SIE: '🏘️', HAL: '🥾', CHE: '⛺', LAS: '🥾', BUR: '💦', CAS: '🏰', DUN: '⛺', SHA: '🏔️', SEI: '🏞️',
+  ASH: '⛺', CRL: '🌋', MAZ: '🏘️', SIS: '🥾', OBS: '💦', TIM: '🛖', EAG: '🏞️', TUN: '💦', BOG: '🌉', CAC: '💦',
+  GOA: '🥾', WAN: '🏔️', SNO: '🏔️', STE: '🏔️', GLA: '🧊', STH: '⛺', RAI: '🏔️', HAR: '🏔️', MON: '🏁', MAN: '🏁',
+  $HIT: '🏘️', $SHU: '🥾', $FER: '🚌', $BUS: '🚌', '~HEA': '🥵', '~SNO': '🌨️', '~FIR': '🔥', '~RAI': '🌧️',
+};
+
+// Copies balance.mjs settled on; they override the counts in the rows above.
+export const copies = {};
+
+export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

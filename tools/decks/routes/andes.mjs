@@ -1,0 +1,106 @@
+// Spine of the Andes journey deck (Grand Tour plan, design/deck-tiles/andes.md). Needs wins on Quito, Cusco, La Paz and Patagonia.
+// Quito → Cusco → La Paz → Puerto Natales. 19 slots over 13 days.
+import { makeJourney } from './routelib.mjs';
+
+export const meta = {
+  className: 'SpineOfTheAndesDeck',
+  title: 'Spine of the Andes',
+  kind: 'journey',
+  countries: ['ECU', 'PER', 'BOL', 'CHL'],
+  tileSet: 'SpineOfTheAndes',
+  region: 1,
+  summary: 'not balanced yet',
+};
+
+export const legs = [
+  {
+    name: 'Quito', days: 2, full: [0], places: [
+      ['OLD', 'Old Town', 0.5, 2],
+      ['BAS', 'Basílica del Voto Nacional', 0.5, 2],
+      ['COM', 'La Compañía church', 0.5, 2],
+      ['TEL', 'TelefériQo', 0.5, 2, 'am'],
+      ['MIT', 'Mitad del Mundo', 0.5, 2],
+      ['OTA', 'Otavalo market', 1, 2],
+      ['COT', 'Cotopaxi', 1, 2],
+      ['QUI', 'Quilotoa crater lake', 1, 2],
+      ['MIN', 'Mindo cloud forest', 1, 2],
+      ['UIO', 'Mariscal Sucre Airport', 0.5, 2, null, true],
+      ['QBT', 'Quitumbe bus terminal', 0.5, 2, null, true],
+    ],
+  },
+  {
+    name: 'Cusco and the Sacred Valley', days: 3, full: [1], places: [
+      ['PLA', 'Plaza de Armas', 0.5, 2],
+      ['QOR', 'Qorikancha', 0.5, 2],
+      ['SAC', 'Sacsayhuamán', 0.5, 2],
+      ['SPM', 'San Pedro Market', 0.5, 2],
+      ['SVA', 'Sacred Valley', 1, 2],
+      ['PIS', 'Pisac market', 0.5, 2],
+      ['OLL', 'Ollantaytambo', 0.5, 2],
+      ['MAC', 'Machu Picchu', 1, 2],
+      ['RAI', 'Rainbow Mountain', 1, 2],
+      ['CUZ', 'Cusco Airport', 0.5, 2, null, true],
+      ['WAN', 'Wanchaq Station', 0.5, 2, null, true],
+    ],
+  },
+  {
+    name: 'La Paz and Lake Titicaca', days: 3, full: [1], places: [
+      ['MTE', 'Mi Teleférico', 0.5, 2],
+      ['WIT', 'Witches\' Market', 0.5, 2],
+      ['VAL', 'Valle de la Luna', 0.5, 2],
+      ['CHO', 'Cholita wrestling', 0.5, 2, 'pm'],
+      ['DEA', 'Death Road by bike', 1, 2],
+      ['TIW', 'Tiwanaku', 1, 2],
+      ['COP', 'Copacabana', 0.5, 2],
+      ['ISL', 'Isla del Sol', 1, 2],
+      ['UYU', 'Salar de Uyuni', 1, 2],
+      ['LPB', 'El Alto Airport', 0.5, 2, null, true],
+      ['LPT', 'La Paz bus terminal', 0.5, 2, null, true],
+    ],
+  },
+  {
+    name: 'Patagonia', days: 2, full: [1], places: [
+      ['PNT', 'Puerto Natales', 0.5, 2],
+      ['TOR', 'Torres del Paine', 1, 2],
+      ['GRY', 'Grey Glacier', 1, 2],
+      ['MIL', 'Milodon Cave', 0.5, 2],
+      ['CAL', 'El Calafate', 0.5, 2],
+      ['PER', 'Perito Moreno Glacier', 1, 2],
+      ['FIT', 'El Chaltén and Fitz Roy', 1, 2],
+      ['LAM', 'Lamb asado', 0.5, 2, 'pm'],
+      ['PNA', 'Puerto Natales Airport', 0.5, 2, null, true],
+      ['PUQ', 'Punta Arenas', 0.5, 2, null, true],
+    ],
+  },
+];
+
+export const travel = [
+  ['$PER', 'PeruRail Andean Explorer', 'WAN', 'LPT', 2],
+  ['$TIT', 'Titicaca crossing by bus and boat', 'WAN', 'LPT', 2],
+  ['$BUS', 'Overland bus via Lima', 'QBT', 'WAN', 2],
+  ['$FLY', 'Flight via Lima', 'UIO', 'CUZ', 2],
+  ['$SAN', 'Flight via Santiago', 'LPB', 'PUQ', 2],
+  ['$CAR', 'Carretera Austral', 'LPT', 'PNA', 2],
+];
+
+// days count the travel days: Quito 1-2, travel, Cusco and the Sacred Valley 4-6, travel, La Paz and Lake Titicaca 8-10, travel, Patagonia 12-13
+export const weather = [
+  ['~SOR', 'Soroche (altitude sickness)', 5],   // Leg 2 or 3
+  ['~SNO', 'Snow on the Altiplano', 3],   // a travel day
+  ['~WND', 'Patagonian wind', 12],   // Leg 4
+  ['~RAI', 'Rainy season landslide', 1],   // Leg 1 or 2
+];
+
+export const icons = {
+  OLD: '🏘️', BAS: '📍', COM: '⛪', TEL: '📍', MIT: '📍', OTA: '🛍️', COT: '🗺️', QUI: '🌋', MIN: '🌲', UIO: '✈️',
+  QBT: '🚉', PLA: '🏙️', QOR: '📍', SAC: '📍', SPM: '🛍️', SVA: '🏞️', PIS: '🛍️', OLL: '📍', MAC: '🗺️', RAI: '🏔️',
+  CUZ: '✈️', WAN: '🚉', MTE: '📍', WIT: '🛍️', VAL: '📍', CHO: '📍', DEA: '🚗', TIW: '🗺️', COP: '📍', ISL: '🗺️',
+  UYU: '🗺️', LPB: '✈️', LPT: '🚉', PNT: '📍', TOR: '🗺️', GRY: '🧊', MIL: '📍', CAL: '📍', PER: '🧊', FIT: '🗺️',
+  LAM: '📍', PNA: '✈️', PUQ: '✈️', $PER: '🚆', $TIT: '⛴️', $BUS: '🚌', $FLY: '✈️', $SAN: '✈️', $CAR: '🚆',
+  '~SOR': '🤕', '~SNO': '🌨️', '~WND': '🌬️', '~RAI': '🌧️',
+};
+
+// Copies balance.mjs settled on; they override the counts in the rows above.
+export const copies = {};
+
+export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

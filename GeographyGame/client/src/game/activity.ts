@@ -1,6 +1,7 @@
 import { ActivityType, type Game, type GameActivity } from "../api/types";
 import { gameRegionFor } from "../HomePage/destinations";
 import { mySlots, slotLabel, templateLetter } from "./destination";
+import { isTrail, tripLabel } from "./trip";
 
 /** One line of the activity feed. `player` is the player index, or null for game events and players who left. */
 export type ActivityEvent = { id: number; text: string; player: number | null; at: Date | null };
@@ -24,11 +25,13 @@ function describe(game: Game, entry: GameActivity): string {
   const destination = game.destination;
   // only your own placements carry a stop, and those are on your route
   const slots = mySlots(game);
-  const stop = (i: number) => (slots ? slotLabel(slots, i).toLowerCase() : `stop ${i + 1}`);
+  const trip = game.route ?? null;
+  const stop = (i: number) =>
+    trip ? tripLabel(trip, i).toLowerCase() : slots ? slotLabel(slots, i).toLowerCase() : `stop ${i + 1}`;
 
   switch (entry.type) {
     case ActivityType.Created:
-      return `${who} created a ${destination ? destination.title : gameRegionFor(entry.region ?? 0).name} game.`;
+      return `${who} created a ${trip ? trip.title : destination ? destination.title : gameRegionFor(entry.region ?? 0).name} game.`;
     case ActivityType.Joined:
       return entry.template == null ? `${who} joined.` : `${who} joined with template ${templateLetter(entry.template)}.`;
     case ActivityType.Left:
@@ -36,6 +39,11 @@ function describe(game: Game, entry: GameActivity): string {
     case ActivityType.Renamed:
       return isMe ? `You changed your name to ${entry.name}.` : `${entry.previousName} is now ${entry.name}.`;
     case ActivityType.Started:
+      if (trip) {
+        return isTrail(trip)
+          ? `${who} started the game. Routes start empty: place each tile you draw in a slot it fits, linked to its neighbours and going forward along the trail. Tiles stay put; the first to fill all ${game.routeLength} slots wins.`
+          : `${who} started the game. Routes start empty: place each tile you draw in a slot it fits, linked to its neighbours, with a gateway either side of each travel day. Tiles stay put; the first to fill all ${game.routeLength} slots wins.`;
+      }
       return destination
         ? `${who} started the game. Take turns filling your route, placing each tile in a stop it fits, then link all ${game.routeLength} stops of your ${destination.tripDays}-day trip.`
         : `${who} started the game. Fill your route, then link 10 places that border each other.`;
@@ -57,7 +65,11 @@ function describe(game: Game, entry: GameActivity): string {
     case ActivityType.DeckReshuffled:
       return "The deck ran out. The discard piles were shuffled into a new deck.";
     case ActivityType.DiscardsRevealed:
-      return destination ? "The discard piles are revealed." : "Every route is full. The discard piles are revealed.";
+      return destination || trip ? "The discard piles are revealed." : "Every route is full. The discard piles are revealed.";
+    case ActivityType.WeatherStruck:
+      return `${who} drew ${tile ?? "bad weather"}: day ${entry.stop ?? "?"} is locked for everyone until ${isMe ? "your" : "their"} next turn.`;
+    case ActivityType.ReturnedTile:
+      return `${who} couldn't finish ${isMe ? "your" : "their"} route and put ${tile ?? "a tile"} back on ${pile}.`;
     case ActivityType.Won:
       return isMe ? "Route complete. You win!" : `${who} completed their route and wins!`;
     default:

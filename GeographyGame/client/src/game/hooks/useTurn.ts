@@ -24,7 +24,9 @@ export function useTurn() {
   /** Whether `tile` may go at route position `index`: always in a continent game. */
   const fitsAt = (tile: Tile, index: number) => !destination || !slots || fits(destination, tile, slots[index]);
   const hand = me?.tileInHand ?? null;
-  const seeding = route.some((t) => t === null);
+  /** The trail or journey, or null unless the game is played on one: routes fill as it goes, with no seeding. */
+  const trip = game.route ?? null;
+  const seeding = !trip && route.some((t) => t === null);
   const finished = game.gameState === GameState.Finished;
   const meIndex = game.players.findIndex((p) => p.isMe);
   const myTurn = !finished && meIndex !== -1 && game.currentPlayerIndex === meIndex;
@@ -37,8 +39,16 @@ export function useTurn() {
   // The server makes you refill an empty discard pile, leftmost first, before stacking on the others.
   const firstEmptyPile = game.discards.findIndex((p) => p.length === 0);
   const canDiscardTo = (pile: number) => canDiscard && (firstEmptyPile === -1 || firstEmptyPile === pile);
-  const canDrawFrom = (pile: number) => canDraw && game.discards[pile].length > 0;
-  const canPlaceAt = (index: number) => canPlace && (!seeding || route[index] === null) && (!hand || fitsAt(hand, index));
+  const canDrawFrom = (pile: number) =>
+    canDraw && game.discards[pile].length > 0 && !(me?.blockedPiles?.[pile] ?? false);
+  /** Route games: the slots the tile in hand can go in, as the server worked them out. */
+  const openSlots = trip ? (me?.openSlots ?? []) : null;
+  const canPlaceAt = (index: number) =>
+    openSlots
+      ? canPlace && openSlots.includes(index)
+      : canPlace && (!seeding || route[index] === null) && (!hand || fitsAt(hand, index));
+  /** Route games: the route can no longer be finished, so a placed tile may go back on a pile in place of a draw. */
+  const canPutBack = actions.includes(ActionType.ReturnTile);
 
   return {
     me,
@@ -59,6 +69,10 @@ export function useTurn() {
     canDiscardTo,
     canDrawFrom,
     canPlaceAt,
+    trip,
+    openSlots,
+    canPutBack,
+    weather: game.weather ?? null,
     discardTarget: (firstEmptyPile === -1 ? null : `Discard${firstEmptyPile + 1}`) as DiscardTo | null,
   };
 }

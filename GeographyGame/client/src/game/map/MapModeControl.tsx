@@ -116,7 +116,7 @@ function Key({ mode, month, setMonth }: { mode: FillMode; month: number; setMont
  */
 export function MapModeControl() {
   const game = useGame();
-  const destination = !!game.destination;
+  const destination = !!game.destination || !!game.route;
   const city = destinationFor(game.tileSet)?.kind === "City";
   const { mode: saved, month, setMode, setMonth } = useMapMode();
   const [open, setOpen] = useState(false);

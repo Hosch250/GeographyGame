@@ -1,6 +1,7 @@
 import { ActivityType, type DrawFrom, type Tile } from "../../api/types";
 import { usePlaceParam } from "../../details/usePlaceParam";
 import { fitsWhere, slotShort } from "../destination";
+import { tripKind, tripShort } from "../trip";
 import { gamePlaceInfo, gamePlaceName } from "../geo/geo";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
 import { useGameActions } from "../hooks/useGameActions";
@@ -15,8 +16,22 @@ function instruction(turn: ReturnType<typeof useTurn>, compact: boolean): string
   if (!turn.myTurn) {
     return compact ? "Waiting…" : "Wait for your turn.";
   }
+  if (!turn.hand && turn.canPutBack) {
+    return compact
+      ? "Route can't be finished: draw, or tap a placed tile to put it back"
+      : "Your route can no longer be finished. Draw as usual, or click one of your placed tiles to put it back on a pile in place of your turn.";
+  }
   if (!turn.hand) {
     return compact ? "Draw from the deck, or tap a discard to look" : "Draw a tile to start your turn.";
+  }
+  if (turn.trip) {
+    return turn.openSlots?.length
+      ? compact
+        ? "Tap a lit slot (it stays put) or a discard"
+        : "Place it in a lit slot, where it stays for good, or discard it onto a pile."
+      : compact
+        ? "Fits no open slot: discard it"
+        : "It fits none of your open slots now. Discard it to end your turn.";
   }
   if (turn.seeding) {
     return compact ? "Tap an empty stop" : "Place it in an empty stop.";
@@ -29,6 +44,32 @@ function instruction(turn: ReturnType<typeof useTurn>, compact: boolean): string
     return compact ? "Tap a lit slot or a discard" : "Swap it into a lit slot, or discard it onto a pile.";
   }
   return compact ? "Tap a stop to swap" : "Swap into a stop, or discard.";
+}
+
+/** What kind of slot a tile takes: the day kind in a city or country game, the slot kind and stage or leg on a trip. */
+function kindOf(turn: ReturnType<typeof useTurn>, tile: Tile): string | null {
+  if (turn.trip) {
+    return tripKind(turn.trip, tile);
+  }
+  return turn.destination ? fitsWhere(turn.destination, tile) : null;
+}
+
+/** Trails and journeys: the weather in play, and when it clears. */
+function WeatherNote({ compact }: { compact?: boolean }) {
+  const game = useGame();
+  const { weather } = useTurn();
+  if (!weather) {
+    return null;
+  }
+  const who = game.players[weather.player];
+  const until = who?.isMe ? "your next turn" : `${who?.name ?? "its drawer"}'s next turn`;
+  return compact ? (
+    <span className="hint-weather">⛈ Day {weather.day} locked · </span>
+  ) : (
+    <div className="hd-warn hd-weather">
+      ⛈ {weather.tile.name}: day {weather.day} is locked for everyone until {until}.
+    </div>
+  );
 }
 
 /** Where the tile in hand came from, read from the latest of your own draws in the activity. */
@@ -47,13 +88,16 @@ function useHandSource(): string {
 /** Name, subregion and every neighbour of a tile; neighbours already on your route show their stop number. */
 function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string; instruction?: string }) {
   const game = useGame();
-  const { route, slots, destination } = useTurn();
+  const turn = useTurn();
+  const { route, slots, destination, trip } = turn;
   const [, openPlace] = usePlaceParam();
   const info = gamePlaceInfo(game, tile);
   const stops = new Map(route.flatMap((t, i) => (t ? [[t.iso, i] as const] : [])));
   const onRoute = tile.bordersISOs.filter((iso) => stops.has(iso)).length;
-  const stopName = (i: number) => (slots ? `day ${slotShort(slots, i)}` : `stop ${i + 1}`);
-  const noun = destination ? "links" : "borders";
+  const stopName = (i: number) =>
+    trip ? `day ${tripShort(trip, i)}` : slots ? `day ${slotShort(slots, i)}` : `stop ${i + 1}`;
+  const noun = destination || trip ? "links" : "borders";
+  const kind = kindOf(turn, tile);
 
   return (
     <div className="hand-details">
@@ -65,9 +109,10 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
         </button>
       </h3>
       <div className="hd-sub">
-        {destination ? (
+        {kind ? (
           <span className="hd-kind" style={{ color: info.subregion.color }}>
-            {info.subregion.name}, {fitsWhere(destination, tile)}
+            {info.subregion.name ? `${info.subregion.name}, ` : ""}
+            {kind}
           </span>
         ) : (
           info.subregion.name
@@ -75,8 +120,9 @@ function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker: string
         {info.subregion.name && " · "}
         {onRoute ? `${noun} ${onRoute} of your stops` : `${noun} none of your stops`}
       </div>
-      {info.transport && <div className="hd-warn">A transport link can't be your first or last stop.</div>}
-      <ul className="hd-chips" aria-label={info.transport || destination ? "Places it links" : "Borders"}>
+      {info.transport && !trip && <div className="hd-warn">A transport link can't be your first or last stop.</div>}
+      <WeatherNote />
+      <ul className="hd-chips" aria-label={info.transport || destination || trip ? "Places it links" : "Borders"}>
         {tile.bordersISOs.map((iso) => {
           const stop = stops.get(iso);
           return (
@@ -120,7 +166,7 @@ export function HandHint({ variant, onOpenLinks }: { variant: "full" | "compact"
             </button>
           </span>
           <b>{gamePlaceInfo(game, peek.tile).name}</b>
-          {turn.destination && <span className="hint-kind">{fitsWhere(turn.destination, peek.tile)}</span>}
+          {kindOf(turn, peek.tile) && <span className="hint-kind">{kindOf(turn, peek.tile)}</span>}
           <span className="hint-acts">
             <button
               type="button"
@@ -149,7 +195,8 @@ export function HandHint({ variant, onOpenLinks }: { variant: "full" | "compact"
         {/* holding a tile, the whole hint opens its links: a bigger target than the link alone */}
         <div className={`hint ${hand ? "tappable" : ""}`} onClick={hand ? onOpenLinks : undefined}>
           <b>{hand ? gamePlaceInfo(game, hand).name : "Empty hand"}</b>
-          {hand && turn.destination && <span className="hint-kind">{fitsWhere(turn.destination, hand)}</span>}
+          {hand && kindOf(turn, hand) && <span className="hint-kind">{kindOf(turn, hand)}</span>}
+          <WeatherNote compact />
           {instruction(turn, true)}
           {hand && (
             <>
@@ -174,10 +221,13 @@ export function HandHint({ variant, onOpenLinks }: { variant: "full" | "compact"
   return (
     <div className="hand-details">
       <div className="hd-kicker">In hand</div>
+      <WeatherNote />
       <p className="hd-next">{instruction(turn, false)}</p>
       {turn.canDraw && (
         <p className="hd-tip">
-          {turn.destination
+          {turn.trip
+            ? "Hover a discard pile to see what it links to and which of your open slots it could take before you take it."
+            : turn.destination
             ? "Hover a discard pile to see what it links to and which of your slots it fits before you take it."
             : "Hover a discard pile to see what it borders before you take it."}
         </p>

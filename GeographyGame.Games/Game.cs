@@ -18,7 +18,10 @@ public sealed record Player(Guid Id, string Name, Tile?[] Tiles)
     /// <summary>Destination games: the slot type of each route position, set when the routes are dealt.</summary>
     public DaySlot[]? Slots { get; set; }
 
-    public bool IsSeeding { get => Tiles.Any(a => a is null); }
+    /// <summary>Route games (trails and journeys): the route starts empty and fills as the game goes, so it is never seeding.</summary>
+    public bool FillsAsItGoes { get; init; }
+
+    public bool IsSeeding { get => !FillsAsItGoes && Tiles.Any(a => a is null); }
 }
 
 /// <summary>
@@ -243,6 +246,34 @@ public enum TileSet
     Uganda = 213,
     Ulaanbaatar = 214,
     Varanasi = 215,
+    IncaTrail = 216,
+    WTrek = 217,
+    AppalachianTrail = 218,
+    PacificCrestTrail = 219,
+    ContinentalDivideTrail = 220,
+    RimToRim = 221,
+    Camino = 222,
+    TourDuMontBlanc = 223,
+    Laugavegur = 224,
+    Kilimanjaro = 225,
+    EverestBaseCamp = 226,
+    KumanoKodo = 227,
+    MilfordTrack = 228,
+    OverlandTrack = 229,
+    SilkRoad = 230,
+    TransSiberian = 231,
+    OrientExpress = 232,
+    GrandTourOfEurope = 233,
+    CapeToCairo = 234,
+    SpiceRoute = 235,
+    SpineOfTheAndes = 236,
+    PanAmerican = 237,
+    Route66 = 238,
+    WesternParks = 239,
+    Reunification = 240,
+    GoldenTriangle = 241,
+    EastCoastAustralia = 242,
+    PacificHop = 243,
 }
 /// <summary>
 /// How a game was started. Grand Tour games need a visa for the deck (<see cref="GrandTour"/>) and count towards the
@@ -282,6 +313,12 @@ public record PlayTileEvent(int AtIndex, List<Tile>? DeckAfterSeeding = null);
 public enum DiscardToEnum { Discard1, Discard2, Discard3 }
 public record DiscardTileEvent(DiscardToEnum DiscardTo);
 
+/// <summary>
+/// Route games: a player whose route can no longer be finished (every copy of a place it needs is placed in some
+/// route) puts the tile at <paramref name="AtIndex"/> back on a discard pile in place of their turn.
+/// </summary>
+public record ReturnTileEvent(int AtIndex, DiscardToEnum DiscardTo);
+
 public record ChangeNameEvent(Guid Id, string NewName);
 
 public record StartGameEvent(Guid Id = default);
@@ -310,8 +347,20 @@ public class Game(Guid id)
     /// <summary>The destination deck's rules (templates, full days, AM/PM-only places), or null for a continent game.</summary>
     public DestinationDeck? Destination { get; private set; }
 
-    /// <summary>Stops in each player's route: 10 in a continent game, the trip's slots in a destination game.</summary>
-    public int RouteLength => Destination?.RouteLength ?? HandSize;
+    /// <summary>The trail or journey's rules, or null unless the game is played on one (a route game).</summary>
+    public RouteDeck? Route { get; private set; }
+
+    /// <summary>Route games: the day a weather tile has locked for everyone, until <see cref="WeatherBy"/>'s next turn.</summary>
+    public int? LockedDay { get; private set; }
+
+    /// <summary>Route games: the weather tile in play, if any.</summary>
+    public Tile? Weather { get; private set; }
+
+    /// <summary>Route games: the seat of the player who drew the weather in play.</summary>
+    public int? WeatherBy { get; private set; }
+
+    /// <summary>Stops in each player's route: 10 in a continent game, the trip's slots in a destination or route game.</summary>
+    public int RouteLength => Route?.RouteLength ?? Destination?.RouteLength ?? HandSize;
 
     public bool IsStarted { get; private set; }
 
@@ -352,6 +401,32 @@ public class Game(Guid id)
 
     private static bool IsWinningHand(Player player) => !player.IsSeeding && IsWinningRoute(player.Tiles);
 
+    /// <summary>Route games: places whose every copy is already placed in some route.</summary>
+    public IReadOnlySet<string> Gone()
+    {
+        var placed = Players.SelectMany(p => p.Tiles).OfType<Tile>().GroupBy(t => t.ISO);
+        return placed.Where(g => g.Count() >= g.First().CountInDeck).Select(g => g.Key).ToHashSet();
+    }
+
+    /// <summary>Route games: the slots the tile can go in for the player now.</summary>
+    public int[] OpenSlots(Player player, Tile tile) => Route?.OpenSlots(player.Tiles, tile, LockedDay, Gone()) ?? [];
+
+    /// <summary>Route games: discard piles whose top tile the player can't take while the weather lasts.</summary>
+    public bool[] BlockedPiles(Player player)
+    {
+        if (Route is null || LockedDay is null)
+        {
+            return [false, false, false];
+        }
+
+        var gone = Gone();
+        return [.. Discards.Select(pile => pile.Count > 0 && Route.Blocked(player.Tiles, pile[^1], LockedDay, gone))];
+    }
+
+    /// <summary>Route games: the player's route has tiles but can no longer be finished, so they may put one back.</summary>
+    public bool IsStuck(Player player) =>
+        Route is not null && player.Tiles.Any(t => t is not null) && !Route.Completable(player.Tiles, Gone());
+
     /// <summary>A full route where each stop borders the next, starting and ending on a place rather than a transport link.</summary>
     internal static bool IsWinningRoute(IReadOnlyList<Tile?> route) =>
         route.All(t => t is not null) && !IsTransportation(route[0]!) && !IsTransportation(route[^1]!) && Links(route) == route.Count - 1;
@@ -362,7 +437,9 @@ public class Game(Guid id)
 
     /// <summary>Whether putting <paramref name="tile"/> in one of the player's stops (one it fits, in a trip) would complete their route.</summary>
     internal bool WouldComplete(Player player, Tile tile) =>
-        !player.IsSeeding && Enumerable.Range(0, player.Tiles.Length).Any(i =>
+        Route is not null
+            ? player.Tiles.Count(t => t is null) == 1 && OpenSlots(player, tile).Length > 0
+            : !player.IsSeeding && Enumerable.Range(0, player.Tiles.Length).Any(i =>
         {
             if (Destination is not null && player.Slots is { } slots && !Destination.FitsSlot(tile, slots[i]))
             {
@@ -398,7 +475,17 @@ public class Game(Guid id)
 
         if (CurrentPlayer.TileInHand is null)
         {
-            return [GameEventType.DrawTile];
+            return Route is not null && IsStuck(CurrentPlayer)
+                ? [GameEventType.DrawTile, GameEventType.ReturnTile]
+                : [GameEventType.DrawTile];
+        }
+
+        // route games: a drawn tile is placed in an empty slot it fits, or discarded
+        if (Route is not null)
+        {
+            return OpenSlots(CurrentPlayer, CurrentPlayer.TileInHand).Length > 0
+                ? [GameEventType.PlayTile, GameEventType.DiscardTile]
+                : [GameEventType.DiscardTile];
         }
 
         if (CurrentPlayer.IsSeeding)
@@ -430,6 +517,7 @@ public class Game(Guid id)
         TileSet = ev.TileSet;
         Mode = ev.Mode;
         Destination = DestinationDecks.For(ev.TileSet);
+        Route = RouteDecks.For(ev.TileSet);
         Deck.AddRange(ev.Deck);
     }
 
@@ -462,7 +550,7 @@ public class Game(Guid id)
         }
 
         var name = string.IsNullOrWhiteSpace(ev.Name) ? $"<Player {Players.Count + 1}>" : ev.Name;
-        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]) { Template = ev.Template });
+        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]) { Template = ev.Template, FillsAsItGoes = Route is not null });
     }
 
     internal void Handle(PlayerLeaveEvent ev)
@@ -500,8 +588,21 @@ public class Game(Guid id)
                 Reshuffle(ev.ReshuffledDeck);
             }
 
-            CurrentPlayer.TileInHand = Deck[0];
+            var drawn = Deck[0];
             Deck.RemoveAt(0);
+
+            // a weather tile is played at once: it locks its day for everyone until the drawer's next turn and leaves
+            // the game, and the drawer draws again
+            if (Route is not null && Route.IsWeather(drawn))
+            {
+                Weather = drawn;
+                LockedDay = Route.PlaceOf(drawn).WeatherDay;
+                WeatherBy = CurrentPlayerIndex;
+            }
+            else
+            {
+                CurrentPlayer.TileInHand = drawn;
+            }
         }
         else
         {
@@ -517,6 +618,11 @@ public class Game(Guid id)
             if (pile.Count == 0)
             {
                 throw new GameRuleException("That discard pile is empty");
+            }
+
+            if (BlockedPiles(CurrentPlayer)[discardIndex])
+            {
+                throw new GameRuleException($"{pile[^1].Name} only fits the day the weather has locked; it can't be taken until the weather clears");
             }
 
             CurrentPlayer.TileInHand = pile[^1];
@@ -571,6 +677,12 @@ public class Game(Guid id)
             throw new GameRuleException("You already have a tile there");
         }
 
+        if (Route is not null)
+        {
+            PlayOnRoute(ev.AtIndex);
+            return;
+        }
+
         if (Destination is not null && CurrentPlayer.Slots is { } slots && !Destination.FitsSlot(CurrentPlayer.TileInHand, slots[ev.AtIndex]))
         {
             throw new GameRuleException(WhyItDoesNotFit(CurrentPlayer.TileInHand, slots[ev.AtIndex]));
@@ -610,12 +722,110 @@ public class Game(Guid id)
             throw new GameRuleException("Place your tile in an empty slot");
         }
 
-        var discardIndex = ev.DiscardTo switch
+        var discardIndex = DiscardIndex(ev.DiscardTo);
+        Discards[discardIndex].Add(CurrentPlayer.TileInHand);
+        CurrentPlayer.TileInHand = null;
+
+        // discarding a tile ends a player's turn
+        EndTurn();
+    }
+
+    /// <summary>Route games: the tile goes in an empty slot it fits for good, and the turn ends.</summary>
+    private void PlayOnRoute(int index)
+    {
+        var player = CurrentPlayer;
+        var tile = player.TileInHand!;
+        if (player.Tiles[index] is not null)
+        {
+            throw new GameRuleException("You already have a tile there; tiles on a trail or journey stay put");
+        }
+
+        if (Route!.Slots[index].Day == LockedDay)
+        {
+            throw new GameRuleException($"Day {LockedDay} is locked by {Weather?.Name ?? "the weather"} until it clears");
+        }
+
+        if (!Route.Fits(player.Tiles, tile, index, LockedDay, Gone()))
+        {
+            throw new GameRuleException(WhyItDoesNotFitRoute(player, tile, index));
+        }
+
+        player.Tiles[index] = tile;
+        player.TileInHand = null;
+        EndTurn();
+    }
+
+    private string WhyItDoesNotFitRoute(Player player, Tile tile, int index)
+    {
+        var route = Route!;
+        var place = route.PlaceOf(tile);
+        var slot = route.Slots[index];
+        if (!route.KindFits(place, slot))
+        {
+            if (slot.Gateway && !place.Gateway && place.Fits.Contains(slot.Kind))
+            {
+                return "This slot hands over to a travel day, so it needs a gateway: an airport, station or port";
+            }
+
+            if (slot.Leg is int leg && place.Section != leg && place.Fits.Contains(slot.Kind))
+            {
+                return $"{tile.Name} belongs to {route.Sections[(place.Section ?? 1) - 1]}, not {route.Sections[leg - 1]}";
+            }
+
+            return $"{tile.Name} doesn't fit a {slot.Kind.ToString().ToLowerInvariant()} slot";
+        }
+
+        foreach (var j in new[] { index - 1, index + 1 })
+        {
+            if (j >= 0 && j < player.Tiles.Length && player.Tiles[j] is { } neighbour && !tile.BordersISOs.Contains(neighbour.ISO))
+            {
+                return $"{tile.Name} doesn't link to {neighbour.Name}, and placed tiles stay put";
+            }
+        }
+
+        return route.Kind == RouteDeckKind.Trail && place.Section is not null
+            ? $"{tile.Name} would leave the trail going backwards or impossible to finish"
+            : $"With {tile.Name} there your route couldn't be finished";
+    }
+
+    internal void Handle(ReturnTileEvent ev)
+    {
+        EnsureInProgress();
+
+        if (Route is null)
+        {
+            throw new GameRuleException("Only trails and journeys let you put a tile back");
+        }
+
+        if (CurrentPlayer.TileInHand is not null)
+        {
+            throw new GameRuleException("Place or discard the tile you drew first");
+        }
+
+        if (!IsStuck(CurrentPlayer))
+        {
+            throw new GameRuleException("You can only put a tile back when your route can no longer be finished");
+        }
+
+        if (ev.AtIndex < 0 || ev.AtIndex >= CurrentPlayer.Tiles.Length || CurrentPlayer.Tiles[ev.AtIndex] is not { } tile)
+        {
+            throw new GameRuleException("Pick one of your placed tiles");
+        }
+
+        var discardIndex = DiscardIndex(ev.DiscardTo);
+        Discards[discardIndex].Add(tile);
+        CurrentPlayer.Tiles[ev.AtIndex] = null;
+        EndTurn();
+    }
+
+    private int DiscardIndex(DiscardToEnum discardTo)
+    {
+        var discardIndex = discardTo switch
         {
             DiscardToEnum.Discard1 => 0,
             DiscardToEnum.Discard2 => 1,
             DiscardToEnum.Discard3 => 2,
-            _ => throw new GameRuleException($"Unknown pile '{ev.DiscardTo}'"),
+            _ => throw new GameRuleException($"Unknown pile '{discardTo}'"),
         };
 
         // empty discard piles must be refilled first
@@ -625,11 +835,7 @@ public class Game(Guid id)
             throw new GameRuleException("Invalid discard pile");
         }
 
-        Discards[discardIndex].Add(CurrentPlayer.TileInHand);
-        CurrentPlayer.TileInHand = null;
-
-        // discarding a tile ends a player's turn
-        EndTurn();
+        return discardIndex;
     }
 
     internal void Handle(ChangeNameEvent ev)
@@ -648,7 +854,7 @@ public class Game(Guid id)
     {
         if (Destination is null)
         {
-            throw new GameRuleException("Only destination games have itinerary templates");
+            throw new GameRuleException("Only city and country games have itinerary templates");
         }
 
         if (IsStarted)
@@ -780,6 +986,13 @@ public class Game(Guid id)
 
         foreach (var pile in Discards)
         {
+            // route games: a weather tile isn't revealed; it goes to the bottom of the deck
+            for (var k = 0; Route is not null && Route.IsWeather(Deck[0]) && k < Deck.Count; k++)
+            {
+                Deck.Add(Deck[0]);
+                Deck.RemoveAt(0);
+            }
+
             pile.Add(Deck[0]);
             Deck.RemoveAt(0);
         }
@@ -802,5 +1015,13 @@ public class Game(Guid id)
     {
         HasPlayedThisTurn = false;
         CurrentPlayerIndex = (CurrentPlayerIndex + 1) % Players.Count;
+
+        // the weather clears when the player who drew it starts their next turn
+        if (WeatherBy == CurrentPlayerIndex)
+        {
+            Weather = null;
+            LockedDay = null;
+            WeatherBy = null;
+        }
     }
 }

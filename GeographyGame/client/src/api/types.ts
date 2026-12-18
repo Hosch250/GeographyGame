@@ -59,6 +59,65 @@ export type Destination = {
   places: DestinationPlace[];
 };
 
+/** A trail or journey slot's kind (the API's RouteSlotKind). Trails: start, walk, camp, finish; journeys: full, am, pm, travel. */
+export const RouteSlotKind = {
+  Start: 0,
+  Walk: 1,
+  Camp: 2,
+  Finish: 3,
+  Full: 4,
+  Am: 5,
+  Pm: 6,
+  Travel: 7,
+} as const;
+export type RouteSlotKind = (typeof RouteSlotKind)[keyof typeof RouteSlotKind];
+
+export const RouteDeckKind = { Trail: 0, Journey: 1 } as const;
+export type RouteDeckKind = (typeof RouteDeckKind)[keyof typeof RouteDeckKind];
+
+/** One slot of a trail or journey: its 1-based day (travel days count), kind, journey leg (1-based) and gateway need. */
+export type RouteSlot = {
+  day: number;
+  kind: RouteSlotKind;
+  leg: number | null;
+  /** Journeys: the slot hands over to a travel day, so it needs a gateway (airport, station or port). */
+  gateway: boolean;
+};
+
+/**
+ * A place in a trail or journey deck: the slot kinds it fits, its stage or leg (1-based; null for transport that
+ * fits any stage), and, for a weather tile, the day it locks.
+ */
+export type RoutePlace = {
+  code: string;
+  name: string;
+  fits: RouteSlotKind[];
+  section: number | null;
+  gateway: boolean;
+  weatherDay: number | null;
+  copies: number;
+};
+
+/** A trail or journey's rules. Routes start empty and fill as the game goes; placed tiles stay put. */
+export type Route = {
+  title: string;
+  kind: RouteDeckKind;
+  /** ISO alpha-3 codes of the countries crossed, in order. */
+  countries: string[];
+  /** Stage names (trails) or leg names (journeys), in order. */
+  sections: string[];
+  tripDays: number;
+  slots: RouteSlot[];
+  places: RoutePlace[];
+};
+
+/** Weather in play: it locks `day` for everyone until `player` (a seat) starts their next turn. */
+export type Weather = {
+  tile: Tile;
+  day: number;
+  player: number;
+};
+
 export type Tile = {
   name: string;
   iso: string;
@@ -74,6 +133,10 @@ export type PlayerHand = {
   nextActionTypes: number[];
   /** Destination games, once the game starts: the slot type of each route position. */
   slots: DaySlot[] | null;
+  /** Route games, with a tile in hand: the slots it can go in now. */
+  openSlots?: number[] | null;
+  /** Route games: discard piles whose top only fits the day the weather has locked, so can't be taken. */
+  blockedPiles?: boolean[] | null;
 };
 
 export type Game = {
@@ -97,6 +160,10 @@ export type Game = {
   routeLength: number;
   /** Grand Tour or Free play: only a Grand Tour win earns visas. */
   mode: GameMode;
+  /** The trail or journey's rules, or null unless the game is played on one. */
+  route?: Route | null;
+  /** Route games: the weather in play, if any. */
+  weather?: Weather | null;
 };
 
 export const ActivityType = {
@@ -113,6 +180,10 @@ export const ActivityType = {
   DiscardsRevealed: 11,
   Won: 12,
   ChoseTemplate: 13,
+  /** Route games: drew weather from the deck; `stop` is the day it locked. */
+  WeatherStruck: 14,
+  /** Route games: put a placed tile back on a discard pile; `stop` is the slot it left. */
+  ReturnedTile: 15,
 } as const;
 
 /**
@@ -153,6 +224,7 @@ export const ActionType = {
   ChangeName: 7,
   StartGame: 8,
   ChooseTemplate: 9,
+  ReturnTile: 10,
 } as const;
 
 export const GameState = {

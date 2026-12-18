@@ -53,7 +53,8 @@ function usePlayers(): PlayerView[] {
  */
 export function PlayerList({ style, column }: { style: "cards" | "stack" | "avatars"; column?: boolean }) {
   const players = usePlayers();
-  const unit = useGame().destination ? "links" : "borders";
+  const game = useGame();
+  const unit = game.destination || game.route ? "links" : "borders";
 
   if (style === "cards") {
     return (

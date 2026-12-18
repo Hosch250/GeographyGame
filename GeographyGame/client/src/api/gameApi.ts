@@ -17,6 +17,9 @@ export function gameApi(userId: string) {
     drawTile: (gameId: string, drawFrom: DrawFrom) => act(gameId, ActionType.DrawTile, { drawFrom }),
     playTile: (gameId: string, atIndex: number) => act(gameId, ActionType.PlayTile, { atIndex }),
     discardTile: (gameId: string, discardTo: DiscardTo) => act(gameId, ActionType.DiscardTile, { discardTo }),
+    /** Route games: put the placed tile at `atIndex` back on a discard pile, in place of a draw. */
+    returnTile: (gameId: string, atIndex: number, discardTo: DiscardTo) =>
+      act(gameId, ActionType.ReturnTile, { atIndex, discardTo }),
   };
 }
 

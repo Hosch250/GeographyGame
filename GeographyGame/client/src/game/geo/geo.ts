@@ -1,5 +1,7 @@
 import type { Game, Tile } from "../../api/types";
 import { dayKind, placeOf } from "../destination";
+import { isTrail, tripPlace } from "../trip";
+import { RouteSlotKind } from "../../api/types";
 import { DECK_GEO, LINK_SUBREGION, type DeckGeo, type LonLat, type Subregion } from "./deckGeo";
 
 /** Transport tiles ("$" codes) link countries but cannot start or end a winning route. */
@@ -33,7 +35,42 @@ const DAY_COLORS: Record<string, string> = {
  * `placeInfo` for any game. A destination deck has no map data, so its "subregion" band says what kind of day the
  * place takes (full, half, morning or afternoon only), and it counts every link.
  */
+/** Band colours for trail and journey tiles, by the kind of slot they take. */
+const TRIP_COLORS: Partial<Record<RouteSlotKind, string>> = {
+  [RouteSlotKind.Start]: "#3f9a8a",
+  [RouteSlotKind.Walk]: "#6b8f3a",
+  [RouteSlotKind.Camp]: "#d9892a",
+  [RouteSlotKind.Finish]: "#c0504d",
+  [RouteSlotKind.Full]: "#c0504d",
+  [RouteSlotKind.Am]: "#3f9a8a",
+  [RouteSlotKind.Travel]: "#6b7fd6",
+};
+
+/** `gamePlaceInfo` for a trail or journey: the band names the stage or city, coloured by the slot kind. */
+function tripPlaceInfo(game: Game, tile: Tile) {
+  const route = game.route!;
+  const place = tripPlace(route, tile.iso);
+  const transport = isTransport(tile.iso);
+  const kind = place?.fits[0];
+  const name = !place
+    ? ""
+    : place.weatherDay != null
+      ? "Weather"
+      : place.section != null
+        ? route.sections[place.section - 1]
+        : transport
+          ? isTrail(route) ? "Transport · any stage" : "Travel day"
+          : "";
+  const subregion: Subregion = transport
+    ? { ...LINK_SUBREGION, name }
+    : { name, color: (kind != null && TRIP_COLORS[kind]) || UNKNOWN_SUBREGION.color };
+  return { name: tile.name, subregion, transport, borders: tile.bordersISOs.length };
+}
+
 export function gamePlaceInfo(game: Game, tile: Tile) {
+  if (game.route) {
+    return tripPlaceInfo(game, tile);
+  }
   const destination = game.destination;
   if (!destination) {
     return placeInfo(game.tileSet, tile);
@@ -49,7 +86,9 @@ export function gamePlaceInfo(game: Game, tile: Tile) {
 
 /** `placeName` for any game. */
 export const gamePlaceName = (game: Game, iso: string) =>
-  game.destination ? (placeOf(game.destination, iso)?.name ?? iso) : placeName(game.tileSet, iso);
+  game.route
+    ? (tripPlace(game.route, iso)?.name ?? iso)
+    : game.destination ? (placeOf(game.destination, iso)?.name ?? iso) : placeName(game.tileSet, iso);
 
 /* ---------- locator maps ---------- */
 

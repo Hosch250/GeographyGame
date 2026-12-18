@@ -340,6 +340,18 @@
 .gg .db-cell { display: flex; justify-content: center; align-self: stretch; align-items: center; min-height: 0; }
 .gg .db-link { align-self: stretch; display: flex; align-items: center; }
 .gg .db-mid { display: flex; justify-content: center; align-self: stretch; }
+/* trails and journeys: a column per day; the day the weather locks is shaded */
+.gg .trip-board .tile { aspect-ratio: 1; }
+.gg .trip-board .db-day { padding: 0 2px 6px; overflow: hidden; text-overflow: ellipsis; }
+.gg .db-day.travel { color: #9aa8ea; }
+.gg .db-day.locked { color: #ec8a87; }
+.gg .db-locked { z-index: 2; pointer-events: none; border-radius: 8px; margin: -3px;
+  background: repeating-linear-gradient(135deg, rgba(120, 150, 200, .22) 0 6px, rgba(120, 150, 200, .08) 6px 12px);
+  outline: 1.5px dashed rgba(154, 168, 234, .6); }
+.gg .tile.locked { filter: saturate(.6) brightness(.85); }
+.gg .day-heading.travel { color: #9aa8ea; }
+.gg .day-heading.locked { color: #ec8a87; }
+.gg .day-heading .locked-note { margin-left: .5em; font-weight: 700; }
 .gg .link.vs { width: 4px; height: 100%; border-radius: 2px; background: var(--lc); }
 .gg .link.vs:not(.ok) { border-radius: 0; background: repeating-linear-gradient(180deg, var(--lc) 0 3px, transparent 3px 6px); }
 
