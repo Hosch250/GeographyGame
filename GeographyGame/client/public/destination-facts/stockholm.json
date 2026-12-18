@@ -1,0 +1,494 @@
+{
+  "deck": "stockholm",
+  "title": "Stockholm",
+  "tiles": {
+    "GAM": {
+      "name": "Gamla Stan lanes",
+      "icon": "🏘️",
+      "blurb": "Ochre and saffron houses packed onto Stockholm's medieval island.",
+      "at": [
+        59.3251,
+        18.0711
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace",
+      "icon": "🏰",
+      "blurb": "A baroque palace of over 600 rooms.",
+      "at": [
+        59.3268,
+        18.0717
+      ]
+    },
+    "GUA": {
+      "name": "Royal Guard change",
+      "icon": "💂",
+      "blurb": "Changing of the guard.",
+      "at": [
+        59.3262,
+        18.072
+      ]
+    },
+    "STO": {
+      "name": "Stortorget square",
+      "icon": "🏘️",
+      "blurb": "The old town square.",
+      "at": [
+        59.325,
+        18.0706
+      ]
+    },
+    "NOB": {
+      "name": "Nobel Prize Museum",
+      "icon": "🏅",
+      "blurb": "Nobel Prize museum.",
+      "at": [
+        59.3252,
+        18.0708
+      ]
+    },
+    "CAT": {
+      "name": "Storkyrkan cathedral",
+      "icon": "⛪",
+      "blurb": "Old cathedral.",
+      "at": [
+        59.3258,
+        18.0703
+      ]
+    },
+    "RID": {
+      "name": "Riddarholmen Church",
+      "icon": "⛪",
+      "blurb": "Royal burial church.",
+      "at": [
+        59.3247,
+        18.0645
+      ]
+    },
+    "MAR": {
+      "name": "Mårten Trotzigs Gränd, the narrowest lane",
+      "icon": "↔️",
+      "blurb": "The narrowest lane.",
+      "at": [
+        59.3238,
+        18.0725
+      ]
+    },
+    "FIK": {
+      "name": "Fika with a cinnamon bun",
+      "icon": "☕",
+      "blurb": "Coffee and buns.",
+      "at": [
+        59.3245,
+        18.07
+      ]
+    },
+    "VAS": {
+      "name": "Vasa Museum",
+      "icon": "⛵",
+      "blurb": "A salvaged 1628 warship.",
+      "at": [
+        59.328,
+        18.0914
+      ]
+    },
+    "ABB": {
+      "name": "ABBA The Museum",
+      "icon": "🎤",
+      "blurb": "ABBA museum.",
+      "at": [
+        59.3253,
+        18.0965
+      ]
+    },
+    "SKA": {
+      "name": "Skansen open-air museum",
+      "icon": "🏡",
+      "blurb": "Open-air museum.",
+      "at": [
+        59.3262,
+        18.1036
+      ]
+    },
+    "NOR": {
+      "name": "Nordiska museet",
+      "icon": "🏛️",
+      "blurb": "Nordic culture.",
+      "at": [
+        59.3292,
+        18.093
+      ]
+    },
+    "GRO": {
+      "name": "Gröna Lund",
+      "icon": "🎢",
+      "blurb": "Amusement park.",
+      "at": [
+        59.3233,
+        18.0965
+      ]
+    },
+    "ROS": {
+      "name": "Rosendal Garden café",
+      "icon": "🌸",
+      "blurb": "Garden café.",
+      "at": [
+        59.327,
+        18.113
+      ]
+    },
+    "JUN": {
+      "name": "Junibacken",
+      "icon": "📚",
+      "blurb": "Children's stories.",
+      "at": [
+        59.329,
+        18.089
+      ]
+    },
+    "THI": {
+      "name": "Thielska Galleriet",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        59.3225,
+        18.15
+      ]
+    },
+    "CHT": {
+      "name": "City Hall tower",
+      "icon": "🗼",
+      "blurb": "City Hall tower.",
+      "at": [
+        59.3275,
+        18.0543
+      ]
+    },
+    "BLU": {
+      "name": "Blue Hall at City Hall",
+      "icon": "🏛️",
+      "blurb": "Nobel banquet hall.",
+      "at": [
+        59.3273,
+        18.0547
+      ]
+    },
+    "NAT": {
+      "name": "Nationalmuseum",
+      "icon": "🖼️",
+      "blurb": "National museum.",
+      "at": [
+        59.3283,
+        18.0782
+      ]
+    },
+    "OPE": {
+      "name": "Royal Swedish Opera",
+      "icon": "🎭",
+      "blurb": "Opera.",
+      "at": [
+        59.3297,
+        18.0705
+      ]
+    },
+    "KUN": {
+      "name": "Kungsträdgården",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        59.331,
+        18.0715
+      ]
+    },
+    "OSH": {
+      "name": "Östermalm Food Hall",
+      "icon": "🧺",
+      "blurb": "Food hall.",
+      "at": [
+        59.3355,
+        18.079
+      ]
+    },
+    "HIS": {
+      "name": "Swedish History Museum",
+      "icon": "⚔️",
+      "blurb": "Viking gold.",
+      "at": [
+        59.3352,
+        18.091
+      ]
+    },
+    "HAL": {
+      "name": "Hallwyl Museum",
+      "icon": "🏠",
+      "blurb": "A mansion museum.",
+      "at": [
+        59.334,
+        18.075
+      ]
+    },
+    "FOT": {
+      "name": "Fotografiska",
+      "icon": "📷",
+      "blurb": "Photography.",
+      "at": [
+        59.3177,
+        18.0855
+      ]
+    },
+    "DRA": {
+      "name": "Royal Dramatic Theatre",
+      "icon": "🎭",
+      "blurb": "Theatre.",
+      "at": [
+        59.3325,
+        18.077
+      ]
+    },
+    "MON": {
+      "name": "Monteliusvägen view",
+      "icon": "🌇",
+      "blurb": "Clifftop view.",
+      "at": [
+        59.3195,
+        18.062
+      ]
+    },
+    "SKI": {
+      "name": "Skinnarviksberget at sunset",
+      "icon": "🌅",
+      "blurb": "Sunset rocks.",
+      "at": [
+        59.3205,
+        18.048
+      ]
+    },
+    "SOF": {
+      "name": "SoFo vintage shops",
+      "icon": "🛍️",
+      "blurb": "Vintage shops.",
+      "at": [
+        59.314,
+        18.076
+      ]
+    },
+    "MEA": {
+      "name": "Swedish meatballs",
+      "icon": "🍖",
+      "blurb": "Meatballs.",
+      "at": [
+        59.317,
+        18.071
+      ]
+    },
+    "KAT": {
+      "name": "Katarina lift viewpoint",
+      "icon": "🛗",
+      "blurb": "Viewpoint.",
+      "at": [
+        59.32,
+        18.073
+      ]
+    },
+    "MOD": {
+      "name": "Moderna Museet",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        59.326,
+        18.0845
+      ]
+    },
+    "ARC": {
+      "name": "ArkDes",
+      "icon": "📐",
+      "blurb": "Architecture.",
+      "at": [
+        59.3255,
+        18.085
+      ]
+    },
+    "AFH": {
+      "name": "af Chapman ship",
+      "icon": "⛵",
+      "blurb": "Ship hostel.",
+      "at": [
+        59.327,
+        18.0815
+      ]
+    },
+    "DRO": {
+      "name": "Drottningholm Palace",
+      "icon": "🏰",
+      "blurb": "Royal residence.",
+      "at": [
+        59.3217,
+        17.8862
+      ]
+    },
+    "HAG": {
+      "name": "Haga Park",
+      "icon": "🌳",
+      "blurb": "Park.",
+      "at": [
+        59.36,
+        18.04
+      ]
+    },
+    "MIL": {
+      "name": "Millesgården",
+      "icon": "🗿",
+      "blurb": "Sculpture garden.",
+      "at": [
+        59.359,
+        18.12
+      ]
+    },
+    "SKO": {
+      "name": "Skogskyrkogården",
+      "icon": "🌲",
+      "blurb": "Woodland cemetery.",
+      "at": [
+        59.275,
+        18.1
+      ]
+    },
+    "GLO": {
+      "name": "Avicii Arena SkyView",
+      "icon": "🌐",
+      "blurb": "Sphere ride.",
+      "at": [
+        59.2936,
+        18.0833
+      ]
+    },
+    "KAY": {
+      "name": "Kayaking the city waterways",
+      "icon": "🛶",
+      "blurb": "Kayaking.",
+      "at": [
+        59.324,
+        18.1
+      ]
+    },
+    "VAX": {
+      "name": "Vaxholm",
+      "icon": "🏰",
+      "blurb": "Fortress town.",
+      "at": [
+        59.403,
+        18.35
+      ]
+    },
+    "GRI": {
+      "name": "Grinda",
+      "icon": "🏝️",
+      "blurb": "Island.",
+      "at": [
+        59.413,
+        18.56
+      ]
+    },
+    "SAN": {
+      "name": "Sandhamn",
+      "icon": "⛵",
+      "blurb": "Sailing island.",
+      "at": [
+        59.288,
+        18.915
+      ]
+    },
+    "FJA": {
+      "name": "Fjäderholmarna",
+      "icon": "🏝️",
+      "blurb": "Islets.",
+      "at": [
+        59.322,
+        18.17
+      ]
+    },
+    "UPP": {
+      "name": "Uppsala",
+      "icon": "🎓",
+      "blurb": "University town.",
+      "at": [
+        59.8586,
+        17.6389
+      ]
+    },
+    "SIG": {
+      "name": "Sigtuna",
+      "icon": "🏘️",
+      "blurb": "Oldest town.",
+      "at": [
+        59.617,
+        17.724
+      ]
+    },
+    "BIR": {
+      "name": "Birka Viking town",
+      "icon": "⚔️",
+      "blurb": "Viking town.",
+      "at": [
+        59.335,
+        17.544
+      ]
+    },
+    "GRP": {
+      "name": "Gripsholm Castle",
+      "icon": "🏰",
+      "blurb": "A castle.",
+      "at": [
+        59.256,
+        17.219
+      ]
+    },
+    "TYR": {
+      "name": "Tyresta National Park",
+      "icon": "🌲",
+      "blurb": "Forest park.",
+      "at": [
+        59.17,
+        18.28
+      ]
+    },
+    "ICE": {
+      "name": "Ice skating on a frozen lake",
+      "icon": "⛸️",
+      "blurb": "Lake skating.",
+      "at": [
+        59.3,
+        18.2
+      ]
+    },
+    "ARN": {
+      "name": "Arlanda Airport",
+      "icon": "✈️",
+      "blurb": "Stockholm's airport.",
+      "at": [
+        59.6519,
+        17.9186
+      ]
+    },
+    "$TUN": {
+      "name": "Tunnelbana art stations",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$FER": {
+      "name": "Djurgården ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$WAX": {
+      "name": "Waxholmsbolaget archipelago boat",
+      "icon": "⛴️",
+      "blurb": "Archipelago boat."
+    },
+    "$ARX": {
+      "name": "Arlanda Express",
+      "icon": "🚄",
+      "blurb": "Airport train."
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "deck": "tbilisi",
+  "title": "Tbilisi",
+  "tiles": {
+    "ABA": {
+      "name": "Abanotubani sulphur baths",
+      "icon": "♨️",
+      "blurb": "Brick-domed sulphur baths in the old town.",
+      "at": [
+        41.688,
+        44.8105
+      ]
+    },
+    "WAT": {
+      "name": "Leghvtakhevi waterfall",
+      "icon": "💦",
+      "blurb": "A waterfall hidden in a gorge behind the baths.",
+      "at": [
+        41.6862,
+        44.809
+      ]
+    },
+    "NAR": {
+      "name": "Narikala Fortress",
+      "icon": "🏰",
+      "blurb": "An ancient fortress over the city.",
+      "at": [
+        41.688,
+        44.8085
+      ]
+    },
+    "MOT": {
+      "name": "Mother of Georgia statue",
+      "icon": "🗽",
+      "blurb": "Statue with sword and wine.",
+      "at": [
+        41.689,
+        44.804
+      ]
+    },
+    "BOT": {
+      "name": "National Botanical Garden",
+      "icon": "🌳",
+      "blurb": "Gardens.",
+      "at": [
+        41.685,
+        44.805
+      ]
+    },
+    "SIO": {
+      "name": "Sioni Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        41.6915,
+        44.8075
+      ]
+    },
+    "ANC": {
+      "name": "Anchiskhati Basilica",
+      "icon": "⛪",
+      "blurb": "Oldest church.",
+      "at": [
+        41.695,
+        44.807
+      ]
+    },
+    "CLO": {
+      "name": "Gabriadze clock tower",
+      "icon": "🕰️",
+      "blurb": "Crooked clock tower.",
+      "at": [
+        41.6955,
+        44.8065
+      ]
+    },
+    "PUP": {
+      "name": "Gabriadze puppet theatre",
+      "icon": "🎭",
+      "blurb": "Puppet theatre.",
+      "at": [
+        41.6953,
+        44.8063
+      ]
+    },
+    "SHA": {
+      "name": "Shardeni Street",
+      "icon": "🍷",
+      "blurb": "Café street.",
+      "at": [
+        41.6915,
+        44.809
+      ]
+    },
+    "MET": {
+      "name": "Metekhi Church",
+      "icon": "⛪",
+      "blurb": "Cliff church.",
+      "at": [
+        41.69,
+        44.812
+      ]
+    },
+    "PEA": {
+      "name": "Bridge of Peace",
+      "icon": "🌉",
+      "blurb": "Glass bridge.",
+      "at": [
+        41.693,
+        44.8085
+      ]
+    },
+    "RIK": {
+      "name": "Rike Park",
+      "icon": "🌳",
+      "blurb": "Riverside park.",
+      "at": [
+        41.6925,
+        44.8115
+      ]
+    },
+    "BET": {
+      "name": "Betlemi stairs",
+      "icon": "🪜",
+      "blurb": "Old stairs.",
+      "at": [
+        41.689,
+        44.806
+      ]
+    },
+    "RUS": {
+      "name": "Rustaveli Avenue",
+      "icon": "🏛️",
+      "blurb": "Main avenue.",
+      "at": [
+        41.699,
+        44.798
+      ]
+    },
+    "NAT": {
+      "name": "Georgian National Museum",
+      "icon": "🏺",
+      "blurb": "Gold treasures.",
+      "at": [
+        41.696,
+        44.801
+      ]
+    },
+    "OPE": {
+      "name": "Opera and Ballet Theatre",
+      "icon": "🎭",
+      "blurb": "Opera.",
+      "at": [
+        41.702,
+        44.796
+      ]
+    },
+    "PAR": {
+      "name": "Parliament",
+      "icon": "🏛️",
+      "blurb": "Parliament.",
+      "at": [
+        41.698,
+        44.799
+      ]
+    },
+    "SOL": {
+      "name": "Sololaki house entrances",
+      "icon": "🚪",
+      "blurb": "Painted entrances.",
+      "at": [
+        41.692,
+        44.8
+      ]
+    },
+    "ART": {
+      "name": "Art Museum of Georgia",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        41.6945,
+        44.8025
+      ]
+    },
+    "FAB": {
+      "name": "Fabrika",
+      "icon": "🎨",
+      "blurb": "Factory hostel.",
+      "at": [
+        41.709,
+        44.803
+      ]
+    },
+    "MAR": {
+      "name": "Marjanishvili",
+      "icon": "🏘️",
+      "blurb": "Old quarter.",
+      "at": [
+        41.71,
+        44.797
+      ]
+    },
+    "DRY": {
+      "name": "Dry Bridge flea market",
+      "icon": "🧺",
+      "blurb": "Flea market.",
+      "at": [
+        41.7,
+        44.807
+      ]
+    },
+    "SAM": {
+      "name": "Holy Trinity Cathedral (Sameba)",
+      "icon": "⛪",
+      "blurb": "Huge cathedral.",
+      "at": [
+        41.6975,
+        44.817
+      ]
+    },
+    "CHR": {
+      "name": "Chronicles of Georgia",
+      "icon": "🗿",
+      "blurb": "Giant pillars.",
+      "at": [
+        41.77,
+        44.81
+      ]
+    },
+    "MTA": {
+      "name": "Mtatsminda Park",
+      "icon": "🎡",
+      "blurb": "Hilltop park.",
+      "at": [
+        41.695,
+        44.786
+      ]
+    },
+    "TUR": {
+      "name": "Turtle Lake",
+      "icon": "🏞️",
+      "blurb": "A lake.",
+      "at": [
+        41.702,
+        44.757
+      ]
+    },
+    "ETH": {
+      "name": "Open-air ethnographic museum",
+      "icon": "🏡",
+      "blurb": "Open-air museum.",
+      "at": [
+        41.705,
+        44.756
+      ]
+    },
+    "DEZ": {
+      "name": "Dezerter Bazaar",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        41.723,
+        44.794
+      ]
+    },
+    "BAS": {
+      "name": "Bassiani techno",
+      "icon": "🎧",
+      "blurb": "Techno club.",
+      "at": [
+        41.723,
+        44.788
+      ]
+    },
+    "KHA": {
+      "name": "Khachapuri",
+      "icon": "🧀",
+      "blurb": "Cheese bread.",
+      "at": [
+        41.693,
+        44.806
+      ]
+    },
+    "KHI": {
+      "name": "Khinkali",
+      "icon": "🥟",
+      "blurb": "Dumplings.",
+      "at": [
+        41.694,
+        44.805
+      ]
+    },
+    "SUP": {
+      "name": "Supra feast",
+      "icon": "🍷",
+      "blurb": "Feast.",
+      "at": [
+        41.691,
+        44.802
+      ]
+    },
+    "WIN": {
+      "name": "Natural wine bar",
+      "icon": "🍷",
+      "blurb": "Wine bar.",
+      "at": [
+        41.6918,
+        44.803
+      ]
+    },
+    "CHA": {
+      "name": "Chacha tasting",
+      "icon": "🥃",
+      "blurb": "Grape brandy.",
+      "at": [
+        41.6912,
+        44.8085
+      ]
+    },
+    "CHU": {
+      "name": "Churchkhela",
+      "icon": "🍬",
+      "blurb": "Walnut candy.",
+      "at": [
+        41.693,
+        44.8075
+      ]
+    },
+    "POL": {
+      "name": "Polyphonic singing",
+      "icon": "🎶",
+      "blurb": "Polyphony.",
+      "at": [
+        41.6948,
+        44.8068
+      ]
+    },
+    "MTS": {
+      "name": "Mtskheta's Jvari Monastery",
+      "icon": "⛪",
+      "blurb": "Hilltop monastery.",
+      "at": [
+        41.838,
+        44.733
+      ]
+    },
+    "SVE": {
+      "name": "Svetitskhoveli Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        41.842,
+        44.721
+      ]
+    },
+    "KAZ": {
+      "name": "Kazbegi and Gergeti Trinity Church",
+      "icon": "⛪",
+      "blurb": "Mountain church.",
+      "at": [
+        42.662,
+        44.62
+      ]
+    },
+    "ANA": {
+      "name": "Ananuri fortress",
+      "icon": "🏰",
+      "blurb": "Lakeside fortress.",
+      "at": [
+        42.164,
+        44.703
+      ]
+    },
+    "GUD": {
+      "name": "Gudauri paragliding",
+      "icon": "🪂",
+      "blurb": "Paragliding.",
+      "at": [
+        42.477,
+        44.478
+      ]
+    },
+    "SIG": {
+      "name": "Sighnaghi",
+      "icon": "🏘️",
+      "blurb": "Walled town.",
+      "at": [
+        41.62,
+        45.922
+      ]
+    },
+    "KAK": {
+      "name": "Kakheti wineries",
+      "icon": "🍇",
+      "blurb": "Wine region.",
+      "at": [
+        41.92,
+        45.48
+      ]
+    },
+    "DAV": {
+      "name": "David Gareja",
+      "icon": "⛪",
+      "blurb": "Desert monastery.",
+      "at": [
+        41.447,
+        45.376
+      ]
+    },
+    "UPL": {
+      "name": "Uplistsikhe cave town",
+      "icon": "🕳️",
+      "blurb": "Cave town.",
+      "at": [
+        41.967,
+        44.208
+      ]
+    },
+    "GOR": {
+      "name": "Gori",
+      "icon": "🏛️",
+      "blurb": "Stalin's birthplace.",
+      "at": [
+        41.985,
+        44.113
+      ]
+    },
+    "BOR": {
+      "name": "Borjomi",
+      "icon": "💧",
+      "blurb": "Mineral spa.",
+      "at": [
+        41.84,
+        43.38
+      ]
+    },
+    "VAR": {
+      "name": "Vardzia cave monastery",
+      "icon": "🕳️",
+      "blurb": "Cave monastery.",
+      "at": [
+        41.381,
+        43.284
+      ]
+    },
+    "KUT": {
+      "name": "Kutaisi and Prometheus Cave",
+      "icon": "🕳️",
+      "blurb": "Caves.",
+      "at": [
+        42.27,
+        42.7
+      ]
+    },
+    "MES": {
+      "name": "Mestia, Svaneti",
+      "icon": "🗼",
+      "blurb": "Tower village.",
+      "at": [
+        43.045,
+        42.727
+      ]
+    },
+    "BAT": {
+      "name": "Batumi",
+      "icon": "🏖️",
+      "blurb": "Seaside city.",
+      "at": [
+        41.6168,
+        41.6367
+      ]
+    },
+    "TBS": {
+      "name": "Tbilisi Airport",
+      "icon": "✈️",
+      "blurb": "Tbilisi's airport.",
+      "at": [
+        41.6692,
+        44.9547
+      ]
+    },
+    "$CAB": {
+      "name": "Narikala cable car",
+      "icon": "🚡",
+      "blurb": "Cable car."
+    },
+    "$FUN": {
+      "name": "Mtatsminda funicular",
+      "icon": "🚞",
+      "blurb": "Funicular."
+    },
+    "$MET": {
+      "name": "Tbilisi Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$MAR": {
+      "name": "Marshrutka",
+      "icon": "🚐",
+      "blurb": "Minibus."
+    }
+  }
+}

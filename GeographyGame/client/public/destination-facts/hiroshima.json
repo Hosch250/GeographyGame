@@ -1,0 +1,472 @@
+{
+  "deck": "hiroshima",
+  "title": "Hiroshima",
+  "tiles": {
+    "DOM": {
+      "name": "Atomic Bomb Dome",
+      "icon": "🏚️",
+      "blurb": "The skeleton of an exhibition hall left standing near the 1945 hypocenter.",
+      "at": [
+        34.3955,
+        132.4536
+      ]
+    },
+    "PMM": {
+      "name": "Peace Memorial Museum",
+      "icon": "🕊️",
+      "blurb": "The museum of the atomic bombing and its victims.",
+      "at": [
+        34.3915,
+        132.452
+      ]
+    },
+    "CEN": {
+      "name": "Cenotaph and the eternal flame",
+      "icon": "🔥",
+      "blurb": "An arched memorial framing the dome and a flame that burns until nuclear weapons are gone.",
+      "at": [
+        34.393,
+        132.4525
+      ]
+    },
+    "CHI": {
+      "name": "Children's Peace Monument",
+      "icon": "🕊️",
+      "blurb": "Sadako's statue, hung with chains of paper cranes.",
+      "at": [
+        34.3945,
+        132.452
+      ]
+    },
+    "BEL": {
+      "name": "Peace Bell",
+      "icon": "🔔",
+      "blurb": "A bell anyone may ring for peace.",
+      "at": [
+        34.3945,
+        132.4535
+      ]
+    },
+    "HAL": {
+      "name": "National Peace Memorial Hall",
+      "icon": "🕯️",
+      "blurb": "A hall of remembrance for the victims.",
+      "at": [
+        34.392,
+        132.453
+      ]
+    },
+    "LAN": {
+      "name": "Lantern floating on 6 August",
+      "icon": "🏮",
+      "blurb": "Paper lanterns floated on the anniversary.",
+      "at": [
+        34.395,
+        132.453
+      ]
+    },
+    "RIV": {
+      "name": "Motoyasu riverside",
+      "icon": "🌸",
+      "blurb": "Riverside paths lined with cherry trees.",
+      "at": [
+        34.396,
+        132.4525
+      ]
+    },
+    "ORI": {
+      "name": "Orizuru Tower",
+      "icon": "🗼",
+      "blurb": "A rooftop deck over the dome.",
+      "at": [
+        34.3962,
+        132.4545
+      ]
+    },
+    "CAS": {
+      "name": "Hiroshima Castle",
+      "icon": "🏯",
+      "blurb": "The rebuilt Carp Castle and its moat.",
+      "at": [
+        34.4027,
+        132.4592
+      ]
+    },
+    "SHU": {
+      "name": "Shukkeien Garden",
+      "icon": "🌳",
+      "blurb": "A miniature landscape garden from 1620.",
+      "at": [
+        34.4005,
+        132.4675
+      ]
+    },
+    "HMA": {
+      "name": "Hiroshima Museum of Art",
+      "icon": "🖼️",
+      "blurb": "French Impressionists.",
+      "at": [
+        34.399,
+        132.458
+      ]
+    },
+    "HON": {
+      "name": "Hondori shopping arcade",
+      "icon": "🛍️",
+      "blurb": "A covered shopping street.",
+      "at": [
+        34.3935,
+        132.458
+      ]
+    },
+    "OKO": {
+      "name": "Okonomimura okonomiyaki",
+      "icon": "🥞",
+      "blurb": "A building of okonomiyaki counters.",
+      "at": [
+        34.392,
+        132.461
+      ]
+    },
+    "TSU": {
+      "name": "Tsukemen lunch",
+      "icon": "🍜",
+      "blurb": "Spicy dipping noodles.",
+      "at": [
+        34.393,
+        132.463
+      ]
+    },
+    "NAG": {
+      "name": "Nagarekawa nightlife",
+      "icon": "🍸",
+      "blurb": "Bars and izakayas.",
+      "at": [
+        34.3925,
+        132.4645
+      ]
+    },
+    "CAR": {
+      "name": "Carp baseball game",
+      "icon": "⚾",
+      "blurb": "The Carp's red-clad fans.",
+      "at": [
+        34.3919,
+        132.4844
+      ]
+    },
+    "MAZ": {
+      "name": "Mazda Museum",
+      "icon": "🚗",
+      "blurb": "A car factory tour.",
+      "at": [
+        34.377,
+        132.495
+      ]
+    },
+    "MOC": {
+      "name": "Museum of Contemporary Art",
+      "icon": "🖼️",
+      "blurb": "Contemporary art on a hill.",
+      "at": [
+        34.382,
+        132.478
+      ]
+    },
+    "HIJ": {
+      "name": "Hijiyama Park",
+      "icon": "🌸",
+      "blurb": "A hill park.",
+      "at": [
+        34.383,
+        132.477
+      ]
+    },
+    "MIT": {
+      "name": "Mitaki-dera",
+      "icon": "🛕",
+      "blurb": "A forest temple of waterfalls.",
+      "at": [
+        34.415,
+        132.433
+      ]
+    },
+    "SAK": {
+      "name": "Sake tasting",
+      "icon": "🍶",
+      "blurb": "Saijō's sake brewery district.",
+      "at": [
+        34.43,
+        132.74
+      ]
+    },
+    "TOR": {
+      "name": "Itsukushima floating torii",
+      "icon": "⛩️",
+      "blurb": "A vermilion gate that seems to float.",
+      "at": [
+        34.296,
+        132.319
+      ]
+    },
+    "TRH": {
+      "name": "The torii at high tide",
+      "icon": "🌊",
+      "blurb": "The gate in the water.",
+      "at": [
+        34.2961,
+        132.3192
+      ]
+    },
+    "TRL": {
+      "name": "Walk to the torii at low tide",
+      "icon": "🦶",
+      "blurb": "Walk out to the gate.",
+      "at": [
+        34.2958,
+        132.3188
+      ]
+    },
+    "ITS": {
+      "name": "Itsukushima Shrine",
+      "icon": "⛩️",
+      "blurb": "A shrine built over the water.",
+      "at": [
+        34.2959,
+        132.3198
+      ]
+    },
+    "MIS": {
+      "name": "Mount Misen",
+      "icon": "⛰️",
+      "blurb": "The island's sacred peak.",
+      "at": [
+        34.279,
+        132.32
+      ]
+    },
+    "DAI": {
+      "name": "Daishō-in",
+      "icon": "🛕",
+      "blurb": "A temple of statues.",
+      "at": [
+        34.293,
+        132.32
+      ]
+    },
+    "DEE": {
+      "name": "Miyajima deer",
+      "icon": "🦌",
+      "blurb": "Deer wander the streets.",
+      "at": [
+        34.298,
+        132.321
+      ]
+    },
+    "OYS": {
+      "name": "Grilled oysters",
+      "icon": "🦪",
+      "blurb": "Hiroshima oysters.",
+      "at": [
+        34.2985,
+        132.3215
+      ]
+    },
+    "MOM": {
+      "name": "Momiji manjū",
+      "icon": "🍁",
+      "blurb": "Maple-leaf cakes.",
+      "at": [
+        34.2975,
+        132.3205
+      ]
+    },
+    "SEN": {
+      "name": "Senjōkaku",
+      "icon": "🛕",
+      "blurb": "A hall of a thousand mats.",
+      "at": [
+        34.2968,
+        132.3203
+      ]
+    },
+    "AQU": {
+      "name": "Miyajima Aquarium",
+      "icon": "🐟",
+      "blurb": "Finless porpoises.",
+      "at": [
+        34.2935,
+        132.315
+      ]
+    },
+    "KUR": {
+      "name": "Kure and the Yamato Museum",
+      "icon": "🚢",
+      "blurb": "A model battleship.",
+      "at": [
+        34.242,
+        132.556
+      ]
+    },
+    "TAK": {
+      "name": "Takehara, Little Kyoto",
+      "icon": "🏘️",
+      "blurb": "An old merchant town.",
+      "at": [
+        34.34,
+        132.91
+      ]
+    },
+    "OKU": {
+      "name": "Ōkunoshima, Rabbit Island",
+      "icon": "🐇",
+      "blurb": "An island of rabbits.",
+      "at": [
+        34.308,
+        132.993
+      ]
+    },
+    "ONO": {
+      "name": "Onomichi temple walk",
+      "icon": "🐈",
+      "blurb": "Temples on a hillside.",
+      "at": [
+        34.409,
+        133.205
+      ]
+    },
+    "SHI": {
+      "name": "Shimanami Kaidō by bike",
+      "icon": "🚲",
+      "blurb": "Cycle bridges over islands.",
+      "at": [
+        34.25,
+        133.15
+      ]
+    },
+    "SAN": {
+      "name": "Sandankyō Gorge",
+      "icon": "🏞️",
+      "blurb": "A gorge walk.",
+      "at": [
+        34.61,
+        132.19
+      ]
+    },
+    "IWA": {
+      "name": "Iwakuni's Kintai Bridge",
+      "icon": "🌉",
+      "blurb": "A five-arched wooden bridge.",
+      "at": [
+        34.168,
+        132.178
+      ]
+    },
+    "TOM": {
+      "name": "Tomonoura",
+      "icon": "⛵",
+      "blurb": "An old port town.",
+      "at": [
+        34.383,
+        133.383
+      ]
+    },
+    "IKU": {
+      "name": "Ikuchijima and Kōsan-ji",
+      "icon": "🛕",
+      "blurb": "A colorful temple and marble garden.",
+      "at": [
+        34.297,
+        133.095
+      ]
+    },
+    "HIM": {
+      "name": "Himeji Castle",
+      "icon": "🏯",
+      "blurb": "Japan's finest castle.",
+      "at": [
+        34.8394,
+        134.6939
+      ]
+    },
+    "OKY": {
+      "name": "Okayama and Kōraku-en",
+      "icon": "🌳",
+      "blurb": "A great landscape garden.",
+      "at": [
+        34.667,
+        133.935
+      ]
+    },
+    "KCQ": {
+      "name": "Kurashiki canal quarter",
+      "icon": "🛶",
+      "blurb": "Willow-lined canals.",
+      "at": [
+        34.595,
+        133.772
+      ]
+    },
+    "MAT": {
+      "name": "Matsuyama and Dōgo Onsen",
+      "icon": "♨️",
+      "blurb": "An ancient hot spring.",
+      "at": [
+        33.852,
+        132.786
+      ]
+    },
+    "NAO": {
+      "name": "Naoshima art island",
+      "icon": "🎃",
+      "blurb": "Art museums on an island.",
+      "at": [
+        34.46,
+        133.995
+      ]
+    },
+    "IZU": {
+      "name": "Izumo Taisha",
+      "icon": "⛩️",
+      "blurb": "Japan's oldest shrine.",
+      "at": [
+        35.402,
+        132.6855
+      ]
+    },
+    "HIR": {
+      "name": "Hiroshima Airport",
+      "icon": "✈️",
+      "blurb": "Hiroshima's airport.",
+      "at": [
+        34.4361,
+        132.9194
+      ]
+    },
+    "$TRM": {
+      "name": "Hiroden streetcar",
+      "icon": "🚋",
+      "blurb": "Streetcars."
+    },
+    "$FER": {
+      "name": "Miyajima ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry to the island."
+    },
+    "$RWY": {
+      "name": "Miyajima ropeway",
+      "icon": "🚡",
+      "blurb": "Ropeway up Misen."
+    },
+    "$SHI": {
+      "name": "Shinkansen",
+      "icon": "🚄",
+      "blurb": "Bullet trains."
+    },
+    "$CRU": {
+      "name": "Aqua Net river cruise",
+      "icon": "🛥️",
+      "blurb": "River boats."
+    }
+  }
+}

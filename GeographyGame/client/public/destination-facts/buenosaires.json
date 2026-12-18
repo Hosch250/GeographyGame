@@ -1,0 +1,535 @@
+{
+  "deck": "buenosaires",
+  "title": "Buenos Aires",
+  "tiles": {
+    "PDM": {
+      "name": "Plaza de Mayo",
+      "icon": "🏛️",
+      "blurb": "The square at the heart of Argentine history, where the Mothers of the Disappeared still march.",
+      "at": [
+        -34.6083,
+        -58.3712
+      ]
+    },
+    "CAS": {
+      "name": "Casa Rosada",
+      "icon": "🩷",
+      "blurb": "The pink presidential palace, from whose balcony Evita addressed the crowds.",
+      "at": [
+        -34.608,
+        -58.3703
+      ]
+    },
+    "CAB": {
+      "name": "Cabildo",
+      "icon": "🏛️",
+      "blurb": "The colonial town hall where the May Revolution of 1810 began.",
+      "at": [
+        -34.6087,
+        -58.374
+      ]
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "The neoclassical cathedral holding the tomb of General San Martín.",
+      "at": [
+        -34.6075,
+        -58.373
+      ]
+    },
+    "OBE": {
+      "name": "Obelisco and Avenida 9 de Julio",
+      "icon": "🗼",
+      "blurb": "The white obelisk on one of the world's widest avenues.",
+      "at": [
+        -34.6037,
+        -58.3816
+      ]
+    },
+    "COL": {
+      "name": "Teatro Colón",
+      "icon": "🎭",
+      "blurb": "One of the world's great opera houses, famed for its acoustics.",
+      "at": [
+        -34.6011,
+        -58.3833
+      ]
+    },
+    "TOR": {
+      "name": "Café Tortoni",
+      "icon": "☕",
+      "blurb": "The city's oldest café, opened in 1858, where Borges was a regular.",
+      "at": [
+        -34.6088,
+        -58.3786
+      ]
+    },
+    "FLO": {
+      "name": "Florida Street",
+      "icon": "🛍️",
+      "blurb": "A busy pedestrian shopping street of money changers and street performers.",
+      "at": [
+        -34.602,
+        -58.375
+      ]
+    },
+    "GAL": {
+      "name": "Galerías Pacífico",
+      "icon": "🎨",
+      "blurb": "A shopping arcade under a dome painted with murals.",
+      "at": [
+        -34.599,
+        -58.375
+      ]
+    },
+    "PAL": {
+      "name": "Palacio Barolo",
+      "icon": "🏢",
+      "blurb": "An office tower designed around Dante's Divine Comedy, with a lighthouse on top.",
+      "at": [
+        -34.6096,
+        -58.3856
+      ]
+    },
+    "CON": {
+      "name": "Congress",
+      "icon": "🏛️",
+      "blurb": "The domed Congress at the end of Avenida de Mayo.",
+      "at": [
+        -34.6097,
+        -58.3925
+      ]
+    },
+    "SAN": {
+      "name": "San Telmo Sunday fair",
+      "icon": "🧳",
+      "blurb": "A Sunday antiques fair along the cobbled streets of the oldest barrio.",
+      "at": [
+        -34.621,
+        -58.373
+      ]
+    },
+    "DOR": {
+      "name": "Plaza Dorrego tango",
+      "icon": "💃",
+      "blurb": "Couples dance tango in the square on Sunday evenings.",
+      "at": [
+        -34.6205,
+        -58.372
+      ]
+    },
+    "MER": {
+      "name": "San Telmo Market",
+      "icon": "🧺",
+      "blurb": "A 19th-century iron market hall of antiques and food stalls.",
+      "at": [
+        -34.6195,
+        -58.3715
+      ]
+    },
+    "ZAN": {
+      "name": "El Zanjón de Granados",
+      "icon": "🕳️",
+      "blurb": "Tunnels and cisterns beneath a restored colonial mansion.",
+      "at": [
+        -34.6185,
+        -58.37
+      ]
+    },
+    "MOD": {
+      "name": "Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Argentine modern art in a former tobacco warehouse.",
+      "at": [
+        -34.622,
+        -58.37
+      ]
+    },
+    "LEZ": {
+      "name": "Parque Lezama",
+      "icon": "🌳",
+      "blurb": "A park on the bluff where the city may first have been founded.",
+      "at": [
+        -34.628,
+        -58.369
+      ]
+    },
+    "CAM": {
+      "name": "Caminito",
+      "icon": "🎨",
+      "blurb": "A street of brightly painted tin houses in La Boca.",
+      "at": [
+        -34.6393,
+        -58.3626
+      ]
+    },
+    "BOM": {
+      "name": "La Bombonera tour",
+      "icon": "🏟️",
+      "blurb": "The Boca Juniors stadium and museum.",
+      "at": [
+        -34.6356,
+        -58.3647
+      ]
+    },
+    "BOC": {
+      "name": "Boca Juniors match",
+      "icon": "⚽",
+      "blurb": "A match in the stadium whose stands shake with fans.",
+      "at": [
+        -34.6353,
+        -58.365
+      ]
+    },
+    "PRO": {
+      "name": "Fundación Proa",
+      "icon": "🎨",
+      "blurb": "A contemporary art center in La Boca.",
+      "at": [
+        -34.638,
+        -58.362
+      ]
+    },
+    "QMA": {
+      "name": "Quinquela Martín Museum",
+      "icon": "🖼️",
+      "blurb": "The painter of La Boca's port, in his former school.",
+      "at": [
+        -34.637,
+        -58.36
+      ]
+    },
+    "PMA": {
+      "name": "Puerto Madero docks",
+      "icon": "🏙️",
+      "blurb": "Old docks turned into restaurants and towers.",
+      "at": [
+        -34.61,
+        -58.364
+      ]
+    },
+    "MUJ": {
+      "name": "Puente de la Mujer",
+      "icon": "🌉",
+      "blurb": "Calatrava's swing bridge, said to evoke a couple dancing tango.",
+      "at": [
+        -34.608,
+        -58.365
+      ]
+    },
+    "FRA": {
+      "name": "Fragata Sarmiento",
+      "icon": "⛵",
+      "blurb": "A 19th-century naval training ship turned museum.",
+      "at": [
+        -34.607,
+        -58.366
+      ]
+    },
+    "ECO": {
+      "name": "Costanera Sur Ecological Reserve",
+      "icon": "🦆",
+      "blurb": "Wetlands of birds on land reclaimed from the river.",
+      "at": [
+        -34.614,
+        -58.353
+      ]
+    },
+    "REC": {
+      "name": "Recoleta Cemetery and Evita's tomb",
+      "icon": "⚰️",
+      "blurb": "A city of marble mausoleums where Eva Perón is buried.",
+      "at": [
+        -34.5875,
+        -58.3933
+      ]
+    },
+    "MNB": {
+      "name": "National Museum of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "Argentina's national collection of art.",
+      "at": [
+        -34.5838,
+        -58.3929
+      ]
+    },
+    "FLR": {
+      "name": "Floralis Genérica",
+      "icon": "🌸",
+      "blurb": "A giant steel flower whose petals open and close.",
+      "at": [
+        -34.5814,
+        -58.3937
+      ]
+    },
+    "ATE": {
+      "name": "El Ateneo Grand Splendid bookshop",
+      "icon": "📚",
+      "blurb": "A grand theater turned bookshop.",
+      "at": [
+        -34.596,
+        -58.394
+      ]
+    },
+    "PDP": {
+      "name": "Palais de Glace",
+      "icon": "🏛️",
+      "blurb": "A former ice palace turned exhibition hall.",
+      "at": [
+        -34.588,
+        -58.39
+      ]
+    },
+    "PSO": {
+      "name": "Palermo Soho",
+      "icon": "🛍️",
+      "blurb": "Boutiques, bars and street art in Palermo.",
+      "at": [
+        -34.588,
+        -58.43
+      ]
+    },
+    "PHO": {
+      "name": "Palermo Hollywood dinner",
+      "icon": "🍷",
+      "blurb": "Restaurants and closed-door dining in Palermo Hollywood.",
+      "at": [
+        -34.582,
+        -58.438
+      ]
+    },
+    "MAL": {
+      "name": "MALBA",
+      "icon": "🖼️",
+      "blurb": "Latin American art, including Frida Kahlo.",
+      "at": [
+        -34.5771,
+        -58.4037
+      ]
+    },
+    "JAP": {
+      "name": "Japanese Garden",
+      "icon": "🏯",
+      "blurb": "A Japanese garden of koi ponds and bridges.",
+      "at": [
+        -34.576,
+        -58.409
+      ]
+    },
+    "ROS": {
+      "name": "Rose garden in the Bosques de Palermo",
+      "icon": "🌹",
+      "blurb": "A rose garden by the lakes of Palermo's parks.",
+      "at": [
+        -34.571,
+        -58.417
+      ]
+    },
+    "ECP": {
+      "name": "Ecoparque",
+      "icon": "🦒",
+      "blurb": "The old zoo, now an ecopark.",
+      "at": [
+        -34.578,
+        -58.415
+      ]
+    },
+    "EVI": {
+      "name": "Museo Evita",
+      "icon": "👗",
+      "blurb": "Eva Perón's life and dresses in a mansion.",
+      "at": [
+        -34.5776,
+        -58.4196
+      ]
+    },
+    "PLA": {
+      "name": "Planetarium",
+      "icon": "🔭",
+      "blurb": "A planetarium shaped like a flying saucer.",
+      "at": [
+        -34.5697,
+        -58.4116
+      ]
+    },
+    "POL": {
+      "name": "Polo at Palermo",
+      "icon": "🐎",
+      "blurb": "The Argentine Open at the 'Cathedral of Polo'.",
+      "at": [
+        -34.565,
+        -58.428
+      ]
+    },
+    "MIL": {
+      "name": "Milonga",
+      "icon": "👠",
+      "blurb": "A dance hall where porteños dance tango late.",
+      "at": [
+        -34.59,
+        -58.425
+      ]
+    },
+    "TSH": {
+      "name": "Tango show with dinner",
+      "icon": "💃",
+      "blurb": "A tango dinner show.",
+      "at": [
+        -34.615,
+        -58.375
+      ]
+    },
+    "TLE": {
+      "name": "Tango lesson",
+      "icon": "👞",
+      "blurb": "Learn the basic steps of tango.",
+      "at": [
+        -34.6,
+        -58.41
+      ]
+    },
+    "ASA": {
+      "name": "Asado at a parrilla",
+      "icon": "🥩",
+      "blurb": "Beef and sausages grilled over coals.",
+      "at": [
+        -34.585,
+        -58.43
+      ]
+    },
+    "EMP": {
+      "name": "Empanadas and choripán",
+      "icon": "🥟",
+      "blurb": "Empanadas and chorizo sandwiches.",
+      "at": [
+        -34.59,
+        -58.4
+      ]
+    },
+    "HEL": {
+      "name": "Helado",
+      "icon": "🍦",
+      "blurb": "Italian-style ice cream with dulce de leche.",
+      "at": [
+        -34.588,
+        -58.41
+      ]
+    },
+    "MAT": {
+      "name": "Mate and medialunas",
+      "icon": "🧉",
+      "blurb": "Mate and sweet croissants.",
+      "at": [
+        -34.6,
+        -58.38
+      ]
+    },
+    "SPE": {
+      "name": "Speakeasy bar",
+      "icon": "🍸",
+      "blurb": "Hidden bars behind secret doors.",
+      "at": [
+        -34.585,
+        -58.432
+      ]
+    },
+    "FZB": {
+      "name": "Fuerza Bruta show",
+      "icon": "🎪",
+      "blurb": "An immersive show of acrobatics and water.",
+      "at": [
+        -34.588,
+        -58.392
+      ]
+    },
+    "TIG": {
+      "name": "Tigre Delta boats",
+      "icon": "🛶",
+      "blurb": "Boats through the channels of the Paraná Delta.",
+      "at": [
+        -34.426,
+        -58.5796
+      ]
+    },
+    "SIS": {
+      "name": "San Isidro",
+      "icon": "⛪",
+      "blurb": "A riverside suburb with a cathedral.",
+      "at": [
+        -34.472,
+        -58.513
+      ]
+    },
+    "EST": {
+      "name": "Estancia gaucho day",
+      "icon": "🐎",
+      "blurb": "A day on a ranch with gauchos and asado.",
+      "at": [
+        -34.4,
+        -59.2
+      ]
+    },
+    "ANT": {
+      "name": "San Antonio de Areco",
+      "icon": "🤠",
+      "blurb": "Argentina's gaucho capital.",
+      "at": [
+        -34.246,
+        -59.474
+      ]
+    },
+    "CDS": {
+      "name": "Colonia del Sacramento, Uruguay",
+      "icon": "🏘️",
+      "blurb": "A cobbled colonial town across the river.",
+      "at": [
+        -34.471,
+        -57.844
+      ]
+    },
+    "LPL": {
+      "name": "La Plata",
+      "icon": "⛪",
+      "blurb": "A planned city with a huge Gothic cathedral.",
+      "at": [
+        -34.9214,
+        -57.9544
+      ]
+    },
+    "EZE": {
+      "name": "Ezeiza Airport",
+      "icon": "✈️",
+      "blurb": "Buenos Aires' international airport.",
+      "at": [
+        -34.8222,
+        -58.5358
+      ]
+    },
+    "$SUB": {
+      "name": "Subte",
+      "icon": "🚇",
+      "blurb": "Latin America's oldest subway."
+    },
+    "$COL": {
+      "name": "Colectivo bus",
+      "icon": "🚌",
+      "blurb": "City buses."
+    },
+    "$ECO": {
+      "name": "EcoBici",
+      "icon": "🚲",
+      "blurb": "The free bike share."
+    },
+    "$BUQ": {
+      "name": "Buquebus to Uruguay",
+      "icon": "⛴️",
+      "blurb": "Ferries across the river to Uruguay."
+    },
+    "$TRN": {
+      "name": "Tren de la Costa",
+      "icon": "🚆",
+      "blurb": "A riverside train to Tigre."
+    }
+  }
+}

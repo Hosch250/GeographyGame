@@ -1,0 +1,521 @@
+{
+  "deck": "delhi",
+  "title": "Delhi",
+  "tiles": {
+    "RED": {
+      "name": "Red Fort",
+      "icon": "🏰",
+      "blurb": "Shah Jahan's red sandstone fortress, where India's flag is raised each Independence Day.",
+      "at": [
+        28.6562,
+        77.241
+      ]
+    },
+    "JAM": {
+      "name": "Jama Masjid",
+      "icon": "🕌",
+      "blurb": "India's largest mosque, with a courtyard for 25,000 worshippers.",
+      "at": [
+        28.6507,
+        77.2334
+      ]
+    },
+    "CHC": {
+      "name": "Chandni Chowk",
+      "icon": "🛺",
+      "blurb": "Old Delhi's chaotic 17th-century bazaar of silver, saris and sweets.",
+      "at": [
+        28.6506,
+        77.2303
+      ]
+    },
+    "PAR": {
+      "name": "Paranthe Wali Gali",
+      "icon": "🫓",
+      "blurb": "A lane frying stuffed flatbreads since the 1870s.",
+      "at": [
+        28.656,
+        77.23
+      ]
+    },
+    "KHA": {
+      "name": "Khari Baoli spice market",
+      "icon": "🌶️",
+      "blurb": "Asia's largest spice market, thick with chili dust.",
+      "at": [
+        28.658,
+        77.22
+      ]
+    },
+    "SIS": {
+      "name": "Gurudwara Sis Ganj",
+      "icon": "🛕",
+      "blurb": "A Sikh shrine where the ninth guru was martyred.",
+      "at": [
+        28.656,
+        77.233
+      ]
+    },
+    "RAJ": {
+      "name": "Raj Ghat",
+      "icon": "🕯️",
+      "blurb": "A black marble platform where Gandhi was cremated.",
+      "at": [
+        28.6406,
+        77.2495
+      ]
+    },
+    "KAR": {
+      "name": "Karim's kebabs",
+      "icon": "🍖",
+      "blurb": "Mughlai mutton and kebabs since 1913.",
+      "at": [
+        28.6496,
+        77.2337
+      ]
+    },
+    "CYC": {
+      "name": "Old Delhi cycle-rickshaw",
+      "icon": "🚲",
+      "blurb": "Weave through narrow lanes on a pedal rickshaw.",
+      "at": [
+        28.654,
+        77.231
+      ]
+    },
+    "IGA": {
+      "name": "India Gate at dusk",
+      "icon": "🏛️",
+      "blurb": "A war memorial arch lit up at dusk.",
+      "at": [
+        28.6129,
+        77.2295
+      ]
+    },
+    "KTP": {
+      "name": "Kartavya Path",
+      "icon": "🛣️",
+      "blurb": "The ceremonial boulevard of the Republic Day parade.",
+      "at": [
+        28.614,
+        77.216
+      ]
+    },
+    "RAS": {
+      "name": "Rashtrapati Bhavan",
+      "icon": "🏛️",
+      "blurb": "The president's domed palace by Lutyens.",
+      "at": [
+        28.6143,
+        77.1994
+      ]
+    },
+    "CON": {
+      "name": "Connaught Place",
+      "icon": "🛍️",
+      "blurb": "A Georgian ring of colonnaded shops.",
+      "at": [
+        28.6315,
+        77.2167
+      ]
+    },
+    "JAN": {
+      "name": "Jantar Mantar",
+      "icon": "☀️",
+      "blurb": "An 18th-century open-air observatory of giant instruments.",
+      "at": [
+        28.6271,
+        77.2166
+      ]
+    },
+    "AGR": {
+      "name": "Agrasen ki Baoli",
+      "icon": "🪜",
+      "blurb": "A stepwell hidden among office blocks.",
+      "at": [
+        28.6262,
+        77.225
+      ]
+    },
+    "BAN": {
+      "name": "Gurudwara Bangla Sahib langar",
+      "icon": "🍛",
+      "blurb": "A Sikh temple kitchen serving free meals to thousands.",
+      "at": [
+        28.6264,
+        77.2091
+      ]
+    },
+    "NMU": {
+      "name": "National Museum",
+      "icon": "🏺",
+      "blurb": "5,000 years of Indian art.",
+      "at": [
+        28.6118,
+        77.2194
+      ]
+    },
+    "GMG": {
+      "name": "Gandhi Smriti",
+      "icon": "🕊️",
+      "blurb": "The house where Gandhi spent his last days.",
+      "at": [
+        28.6017,
+        77.2141
+      ]
+    },
+    "NGA": {
+      "name": "National Gallery of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Modern Indian art in a former palace.",
+      "at": [
+        28.6105,
+        77.2343
+      ]
+    },
+    "WAR": {
+      "name": "National War Memorial",
+      "icon": "🎖️",
+      "blurb": "Concentric rings honoring fallen soldiers.",
+      "at": [
+        28.6127,
+        77.233
+      ]
+    },
+    "HUM": {
+      "name": "Humayun's Tomb",
+      "icon": "🕌",
+      "blurb": "A Mughal garden tomb that inspired the Taj Mahal.",
+      "at": [
+        28.5933,
+        77.2507
+      ]
+    },
+    "LOD": {
+      "name": "Lodi Garden",
+      "icon": "🌳",
+      "blurb": "A park of 15th-century tombs.",
+      "at": [
+        28.5931,
+        77.2197
+      ]
+    },
+    "NIZ": {
+      "name": "Nizamuddin qawwali",
+      "icon": "🎶",
+      "blurb": "Sufi devotional songs at a saint's shrine.",
+      "at": [
+        28.5913,
+        77.2419
+      ]
+    },
+    "SUN": {
+      "name": "Sunder Nursery",
+      "icon": "🌺",
+      "blurb": "A restored Mughal garden of tombs.",
+      "at": [
+        28.5936,
+        77.245
+      ]
+    },
+    "KHN": {
+      "name": "Khan Market",
+      "icon": "🛍️",
+      "blurb": "An upscale market of bookstores and cafés.",
+      "at": [
+        28.6003,
+        77.227
+      ]
+    },
+    "IHC": {
+      "name": "India Habitat Centre",
+      "icon": "🎭",
+      "blurb": "A cultural center of talks and shows.",
+      "at": [
+        28.5893,
+        77.2253
+      ]
+    },
+    "QUT": {
+      "name": "Qutub Minar",
+      "icon": "🗼",
+      "blurb": "A 73-meter victory tower from 1193.",
+      "at": [
+        28.5245,
+        77.1855
+      ]
+    },
+    "MEH": {
+      "name": "Mehrauli Archaeological Park",
+      "icon": "🏚️",
+      "blurb": "Ruins of tombs and mosques in a forest.",
+      "at": [
+        28.52,
+        77.188
+      ]
+    },
+    "HKV": {
+      "name": "Hauz Khas Village",
+      "icon": "🍸",
+      "blurb": "Bars overlooking a medieval reservoir.",
+      "at": [
+        28.553,
+        77.194
+      ]
+    },
+    "LOT": {
+      "name": "Lotus Temple",
+      "icon": "🪷",
+      "blurb": "A Bahá'í temple shaped like a lotus.",
+      "at": [
+        28.5535,
+        77.2588
+      ]
+    },
+    "AKS": {
+      "name": "Akshardham",
+      "icon": "🛕",
+      "blurb": "A vast carved pink sandstone temple.",
+      "at": [
+        28.6127,
+        77.2773
+      ]
+    },
+    "AKW": {
+      "name": "Akshardham water show",
+      "icon": "⛲",
+      "blurb": "A fountain and light show at night.",
+      "at": [
+        28.612,
+        77.278
+      ]
+    },
+    "DIL": {
+      "name": "Dilli Haat",
+      "icon": "🧺",
+      "blurb": "Crafts and food stalls from every state.",
+      "at": [
+        28.573,
+        77.208
+      ]
+    },
+    "SAR": {
+      "name": "Sarojini Nagar market",
+      "icon": "👗",
+      "blurb": "Bargain clothes market.",
+      "at": [
+        28.576,
+        77.196
+      ]
+    },
+    "TUG": {
+      "name": "Tughlaqabad Fort",
+      "icon": "🏰",
+      "blurb": "A ruined 14th-century fort.",
+      "at": [
+        28.515,
+        77.261
+      ]
+    },
+    "SHA": {
+      "name": "Shahpur Jat",
+      "icon": "🎨",
+      "blurb": "An urban village of street art and boutiques.",
+      "at": [
+        28.549,
+        77.218
+      ]
+    },
+    "STF": {
+      "name": "Street food walk",
+      "icon": "🥟",
+      "blurb": "Samosas, jalebis and kulfi.",
+      "at": [
+        28.652,
+        77.23
+      ]
+    },
+    "CHT": {
+      "name": "Chaat tasting",
+      "icon": "🥗",
+      "blurb": "Tangy street snacks.",
+      "at": [
+        28.655,
+        77.229
+      ]
+    },
+    "COO": {
+      "name": "Indian cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn to cook curries.",
+      "at": [
+        28.57,
+        77.24
+      ]
+    },
+    "DAN": {
+      "name": "Kathak dance show",
+      "icon": "💃",
+      "blurb": "A classical dance show.",
+      "at": [
+        28.625,
+        77.23
+      ]
+    },
+    "KIN": {
+      "name": "Kingdom of Dreams show",
+      "icon": "🎭",
+      "blurb": "Bollywood-style musicals.",
+      "at": [
+        28.468,
+        77.07
+      ]
+    },
+    "CRA": {
+      "name": "Crafts Museum",
+      "icon": "🧶",
+      "blurb": "Folk crafts and village huts.",
+      "at": [
+        28.613,
+        77.242
+      ]
+    },
+    "MAJ": {
+      "name": "Majnu ka Tilla",
+      "icon": "🙏",
+      "blurb": "Delhi's Tibetan colony.",
+      "at": [
+        28.7,
+        77.228
+      ]
+    },
+    "DLF": {
+      "name": "Gurgaon's Cyber Hub",
+      "icon": "🏙️",
+      "blurb": "Gurgaon's dining and nightlife hub.",
+      "at": [
+        28.495,
+        77.089
+      ]
+    },
+    "SUL": {
+      "name": "Sultanpur bird sanctuary",
+      "icon": "🦢",
+      "blurb": "Migratory birds in winter.",
+      "at": [
+        28.459,
+        76.891
+      ]
+    },
+    "NEH": {
+      "name": "Nehru Planetarium",
+      "icon": "🔭",
+      "blurb": "A planetarium.",
+      "at": [
+        28.602,
+        77.199
+      ]
+    },
+    "TAJ": {
+      "name": "Taj Mahal",
+      "icon": "🕌",
+      "blurb": "The white marble tomb at Agra.",
+      "at": [
+        27.1751,
+        78.0421
+      ]
+    },
+    "FAT": {
+      "name": "Fatehpur Sikri",
+      "icon": "🏛️",
+      "blurb": "Akbar's abandoned red city.",
+      "at": [
+        27.094,
+        77.661
+      ]
+    },
+    "JAI": {
+      "name": "Jaipur",
+      "icon": "🏰",
+      "blurb": "The Pink City.",
+      "at": [
+        26.9124,
+        75.7873
+      ]
+    },
+    "RIS": {
+      "name": "Rishikesh",
+      "icon": "🧘",
+      "blurb": "Yoga capital on the Ganges.",
+      "at": [
+        30.0869,
+        78.2676
+      ]
+    },
+    "HAR": {
+      "name": "Haridwar Ganga aarti",
+      "icon": "🪔",
+      "blurb": "Fire ceremony on the Ganges.",
+      "at": [
+        29.956,
+        78.17
+      ]
+    },
+    "NEE": {
+      "name": "Neemrana Fort",
+      "icon": "🏰",
+      "blurb": "A hilltop fort hotel.",
+      "at": [
+        27.987,
+        76.385
+      ]
+    },
+    "VRI": {
+      "name": "Vrindavan and Mathura",
+      "icon": "🛕",
+      "blurb": "Krishna's birthplace.",
+      "at": [
+        27.58,
+        77.7
+      ]
+    },
+    "AMR": {
+      "name": "Amritsar's Golden Temple",
+      "icon": "🛕",
+      "blurb": "Sikhism's holiest shrine.",
+      "at": [
+        31.62,
+        74.8765
+      ]
+    },
+    "DEL": {
+      "name": "Indira Gandhi Airport",
+      "icon": "✈️",
+      "blurb": "Delhi's airport.",
+      "at": [
+        28.5562,
+        77.1
+      ]
+    },
+    "$MET": {
+      "name": "Delhi Metro",
+      "icon": "🚇",
+      "blurb": "A vast metro."
+    },
+    "$AUT": {
+      "name": "Auto-rickshaw",
+      "icon": "🛺",
+      "blurb": "Three-wheelers."
+    },
+    "$GTE": {
+      "name": "Gatimaan Express to Agra",
+      "icon": "🚄",
+      "blurb": "India's fast train."
+    },
+    "$SHA": {
+      "name": "Shatabdi Express",
+      "icon": "🚆",
+      "blurb": "Express trains."
+    }
+  }
+}

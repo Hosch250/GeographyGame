@@ -1,0 +1,481 @@
+{
+  "deck": "hanoi",
+  "title": "Hanoi",
+  "tiles": {
+    "OQS": {
+      "name": "Old Quarter's 36 streets",
+      "icon": "🏘️",
+      "blurb": "Narrow tube houses on streets named for the goods once sold on them.",
+      "at": [
+        21.035,
+        105.85
+      ]
+    },
+    "TRA": {
+      "name": "Train Street",
+      "icon": "🚂",
+      "blurb": "Trains squeeze past cafés with inches to spare.",
+      "at": [
+        21.029,
+        105.844
+      ]
+    },
+    "BEE": {
+      "name": "Bia hơi corner",
+      "icon": "🍺",
+      "blurb": "Cheap fresh beer on tiny plastic stools.",
+      "at": [
+        21.0345,
+        105.852
+      ]
+    },
+    "NIG": {
+      "name": "Weekend night market",
+      "icon": "🏮",
+      "blurb": "Stalls along the Old Quarter on weekends.",
+      "at": [
+        21.036,
+        105.8505
+      ]
+    },
+    "DON": {
+      "name": "Đồng Xuân Market",
+      "icon": "🧺",
+      "blurb": "Hanoi's largest covered market.",
+      "at": [
+        21.0383,
+        105.8495
+      ]
+    },
+    "BAC": {
+      "name": "Bạch Mã Temple",
+      "icon": "🛕",
+      "blurb": "The Old Quarter's oldest temple.",
+      "at": [
+        21.036,
+        105.852
+      ]
+    },
+    "HMA": {
+      "name": "Heritage House at 87 Mã Mây",
+      "icon": "🏠",
+      "blurb": "A restored merchant's house.",
+      "at": [
+        21.035,
+        105.853
+      ]
+    },
+    "EGG": {
+      "name": "Egg coffee",
+      "icon": "☕",
+      "blurb": "Coffee topped with whipped egg yolk.",
+      "at": [
+        21.033,
+        105.853
+      ]
+    },
+    "PHO": {
+      "name": "Phở breakfast",
+      "icon": "🍜",
+      "blurb": "Beef noodle soup, Hanoi's breakfast.",
+      "at": [
+        21.032,
+        105.848
+      ]
+    },
+    "BUN": {
+      "name": "Bún chả lunch",
+      "icon": "🥢",
+      "blurb": "Grilled pork with noodles.",
+      "at": [
+        21.025,
+        105.85
+      ]
+    },
+    "STF": {
+      "name": "Street food tour",
+      "icon": "🥢",
+      "blurb": "Banh cuon, nem and more.",
+      "at": [
+        21.034,
+        105.849
+      ]
+    },
+    "HKL": {
+      "name": "Hoàn Kiếm Lake at dawn",
+      "icon": "🐢",
+      "blurb": "The lake of the returned sword.",
+      "at": [
+        21.0288,
+        105.8525
+      ]
+    },
+    "NGO": {
+      "name": "Ngọc Sơn Temple and the Huc Bridge",
+      "icon": "🌉",
+      "blurb": "A red bridge to an island temple.",
+      "at": [
+        21.0307,
+        105.8524
+      ]
+    },
+    "WAT": {
+      "name": "Water puppet show",
+      "icon": "🎭",
+      "blurb": "Puppets dancing on water.",
+      "at": [
+        21.0318,
+        105.8532
+      ]
+    },
+    "CAT": {
+      "name": "St Joseph's Cathedral",
+      "icon": "⛪",
+      "blurb": "A neo-Gothic cathedral.",
+      "at": [
+        21.0287,
+        105.849
+      ]
+    },
+    "OPE": {
+      "name": "Hanoi Opera House",
+      "icon": "🎭",
+      "blurb": "A French colonial opera house.",
+      "at": [
+        21.0242,
+        105.8576
+      ]
+    },
+    "HOA": {
+      "name": "Hỏa Lò Prison",
+      "icon": "⛓️",
+      "blurb": "The Hanoi Hilton prison.",
+      "at": [
+        21.0253,
+        105.8466
+      ]
+    },
+    "WWS": {
+      "name": "Weekend walking streets",
+      "icon": "🚶",
+      "blurb": "Car-free streets around the lake.",
+      "at": [
+        21.029,
+        105.853
+      ]
+    },
+    "WOM": {
+      "name": "Vietnamese Women's Museum",
+      "icon": "👩",
+      "blurb": "Women in Vietnamese history.",
+      "at": [
+        21.025,
+        105.853
+      ]
+    },
+    "MAU": {
+      "name": "Ho Chi Minh Mausoleum",
+      "icon": "🏛️",
+      "blurb": "The leader's embalmed body.",
+      "at": [
+        21.0368,
+        105.8346
+      ]
+    },
+    "STI": {
+      "name": "Ho Chi Minh's stilt house",
+      "icon": "🏠",
+      "blurb": "Ho Chi Minh's simple home.",
+      "at": [
+        21.039,
+        105.833
+      ]
+    },
+    "OPP": {
+      "name": "One Pillar Pagoda",
+      "icon": "🪷",
+      "blurb": "A pagoda on a single pillar.",
+      "at": [
+        21.0358,
+        105.8336
+      ]
+    },
+    "TOL": {
+      "name": "Temple of Literature",
+      "icon": "📜",
+      "blurb": "Vietnam's first university.",
+      "at": [
+        21.0293,
+        105.8355
+      ]
+    },
+    "ICT": {
+      "name": "Imperial Citadel of Thăng Long",
+      "icon": "🏯",
+      "blurb": "The imperial citadel.",
+      "at": [
+        21.034,
+        105.84
+      ]
+    },
+    "MHI": {
+      "name": "Military History Museum",
+      "icon": "🪖",
+      "blurb": "Military history.",
+      "at": [
+        21.032,
+        105.839
+      ]
+    },
+    "FIN": {
+      "name": "Fine Arts Museum",
+      "icon": "🖼️",
+      "blurb": "Vietnamese art.",
+      "at": [
+        21.031,
+        105.837
+      ]
+    },
+    "WLA": {
+      "name": "West Lake by bike",
+      "icon": "🚲",
+      "blurb": "Ride around the lake.",
+      "at": [
+        21.056,
+        105.823
+      ]
+    },
+    "TQU": {
+      "name": "Trấn Quốc Pagoda",
+      "icon": "🛕",
+      "blurb": "The oldest pagoda in Hanoi.",
+      "at": [
+        21.048,
+        105.837
+      ]
+    },
+    "QTH": {
+      "name": "Quán Thánh Temple",
+      "icon": "🛕",
+      "blurb": "A Taoist temple.",
+      "at": [
+        21.043,
+        105.837
+      ]
+    },
+    "LOT": {
+      "name": "Lotus tea making",
+      "icon": "🪷",
+      "blurb": "Tea scented with lotus.",
+      "at": [
+        21.06,
+        105.825
+      ]
+    },
+    "SUN": {
+      "name": "West Lake sunset drinks",
+      "icon": "🌅",
+      "blurb": "Drinks at dusk.",
+      "at": [
+        21.05,
+        105.828
+      ]
+    },
+    "ETH": {
+      "name": "Museum of Ethnology",
+      "icon": "🛖",
+      "blurb": "Houses of 54 ethnic groups.",
+      "at": [
+        21.04,
+        105.799
+      ]
+    },
+    "LON": {
+      "name": "Long Biên Bridge",
+      "icon": "🌉",
+      "blurb": "A French-built steel bridge.",
+      "at": [
+        21.043,
+        105.859
+      ]
+    },
+    "BAN": {
+      "name": "Banana Island",
+      "icon": "🍌",
+      "blurb": "An island in the Red River.",
+      "at": [
+        21.045,
+        105.865
+      ]
+    },
+    "CER": {
+      "name": "Ceramic Mosaic Mural",
+      "icon": "🎨",
+      "blurb": "A 4-kilometer mosaic.",
+      "at": [
+        21.04,
+        105.856
+      ]
+    },
+    "COO": {
+      "name": "Vietnamese cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn to cook.",
+      "at": [
+        21.033,
+        105.85
+      ]
+    },
+    "FLO": {
+      "name": "Quảng Bá flower market",
+      "icon": "🌸",
+      "blurb": "A night flower market.",
+      "at": [
+        21.07,
+        105.822
+      ]
+    },
+    "BAT": {
+      "name": "Bát Tràng pottery village",
+      "icon": "🏺",
+      "blurb": "A pottery village.",
+      "at": [
+        20.975,
+        105.913
+      ]
+    },
+    "HLB": {
+      "name": "Hạ Long Bay overnight cruise",
+      "icon": "🛳️",
+      "blurb": "A cruise among limestone towers.",
+      "at": [
+        20.91,
+        107.1839
+      ]
+    },
+    "LHB": {
+      "name": "Lan Hạ Bay kayaking",
+      "icon": "🛶",
+      "blurb": "Kayak quieter bays.",
+      "at": [
+        20.77,
+        107.07
+      ]
+    },
+    "NIN": {
+      "name": "Ninh Bình and Tràng An boats",
+      "icon": "🛶",
+      "blurb": "Rowed boats through caves.",
+      "at": [
+        20.25,
+        105.9
+      ]
+    },
+    "TAM": {
+      "name": "Tam Cốc",
+      "icon": "🌾",
+      "blurb": "Rice fields among karst.",
+      "at": [
+        20.215,
+        105.93
+      ]
+    },
+    "MUA": {
+      "name": "Hang Múa viewpoint",
+      "icon": "🐉",
+      "blurb": "A dragon staircase viewpoint.",
+      "at": [
+        20.23,
+        105.94
+      ]
+    },
+    "PFP": {
+      "name": "Perfume Pagoda",
+      "icon": "🛕",
+      "blurb": "A cave pagoda.",
+      "at": [
+        20.617,
+        105.747
+      ]
+    },
+    "DUO": {
+      "name": "Đường Lâm ancient village",
+      "icon": "🏘️",
+      "blurb": "A laterite village.",
+      "at": [
+        21.15,
+        105.47
+      ]
+    },
+    "MCH": {
+      "name": "Mai Châu valley",
+      "icon": "🌾",
+      "blurb": "A valley of stilt houses.",
+      "at": [
+        20.66,
+        105.08
+      ]
+    },
+    "SAP": {
+      "name": "Sa Pa rice terraces",
+      "icon": "🌾",
+      "blurb": "Terraced rice fields.",
+      "at": [
+        22.3364,
+        103.8438
+      ]
+    },
+    "CBI": {
+      "name": "Cát Bà Island",
+      "icon": "🏝️",
+      "blurb": "A jungle island.",
+      "at": [
+        20.727,
+        107.048
+      ]
+    },
+    "HAG": {
+      "name": "Hà Giang loop",
+      "icon": "🏍️",
+      "blurb": "A mountain motorbike loop.",
+      "at": [
+        22.8233,
+        104.9836
+      ]
+    },
+    "HAN": {
+      "name": "Nội Bài Airport",
+      "icon": "✈️",
+      "blurb": "Hanoi's airport.",
+      "at": [
+        21.2187,
+        105.8042
+      ]
+    },
+    "$CYC": {
+      "name": "Cyclo",
+      "icon": "🚲",
+      "blurb": "Pedal rickshaws."
+    },
+    "$GRB": {
+      "name": "Grab motorbike",
+      "icon": "🛵",
+      "blurb": "Motorbike taxis."
+    },
+    "$MET": {
+      "name": "Hanoi Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$SLP": {
+      "name": "Sleeper train to Sa Pa",
+      "icon": "🚂",
+      "blurb": "Night train."
+    },
+    "$BUS": {
+      "name": "Limousine van to Hạ Long",
+      "icon": "🚐",
+      "blurb": "Minivans."
+    }
+  }
+}

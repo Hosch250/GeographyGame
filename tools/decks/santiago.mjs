@@ -7,7 +7,7 @@ export const meta = {
   title: 'Santiago',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -65,7 +65,7 @@ export const areas = {
     ['ISN', 'Isla Negra', 1, 3],
     ['ZAP', 'Zapallar', 1, 3],
     ['POM', 'Pomaire pottery', 0.5, 3],
-    ['SCL', 'Santiago Airport', 0.5, 3],
+    ['SCL', 'Santiago Airport', 0.5, 4],
   ],
   football: [
     ['COO', 'Colo-Colo match', 0.5, 2, 'pm'],

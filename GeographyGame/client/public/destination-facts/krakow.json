@@ -1,0 +1,476 @@
+{
+  "deck": "krakow",
+  "title": "Kraków",
+  "tiles": {
+    "RYN": {
+      "name": "Main Market Square",
+      "icon": "🏛️",
+      "blurb": "Europe's largest medieval market square.",
+      "at": [
+        50.0617,
+        19.9373
+      ]
+    },
+    "CLO": {
+      "name": "Cloth Hall",
+      "icon": "🛍️",
+      "blurb": "A Renaissance cloth hall of amber and lace stalls.",
+      "at": [
+        50.0616,
+        19.9373
+      ]
+    },
+    "UND": {
+      "name": "Rynek Underground",
+      "icon": "🏺",
+      "blurb": "The medieval city beneath the square.",
+      "at": [
+        50.0618,
+        19.937
+      ]
+    },
+    "MAR": {
+      "name": "St Mary's Basilica",
+      "icon": "⛪",
+      "blurb": "Twin Gothic towers and a carved altarpiece.",
+      "at": [
+        50.0616,
+        19.9394
+      ]
+    },
+    "HEJ": {
+      "name": "Hejnał trumpet call",
+      "icon": "🎺",
+      "blurb": "A trumpet call broken off mid-note every hour.",
+      "at": [
+        50.0617,
+        19.9395
+      ]
+    },
+    "TOW": {
+      "name": "Town Hall Tower",
+      "icon": "🗼",
+      "blurb": "The surviving tower of the old town hall.",
+      "at": [
+        50.0613,
+        19.9365
+      ]
+    },
+    "FLO": {
+      "name": "St Florian's Gate and the Barbican",
+      "icon": "🏰",
+      "blurb": "A gate and round fortress.",
+      "at": [
+        50.0653,
+        19.9415
+      ]
+    },
+    "PLA": {
+      "name": "Planty park",
+      "icon": "🌳",
+      "blurb": "A park ring on the old walls.",
+      "at": [
+        50.064,
+        19.933
+      ]
+    },
+    "COL": {
+      "name": "Collegium Maius",
+      "icon": "🎓",
+      "blurb": "Where Copernicus studied.",
+      "at": [
+        50.0615,
+        19.9335
+      ]
+    },
+    "CZA": {
+      "name": "Czartoryski Museum and Lady with an Ermine",
+      "icon": "🖼️",
+      "blurb": "Leonardo's portrait.",
+      "at": [
+        50.0645,
+        19.9405
+      ]
+    },
+    "PIE": {
+      "name": "Pierogi",
+      "icon": "🥟",
+      "blurb": "Dumplings.",
+      "at": [
+        50.062,
+        19.938
+      ]
+    },
+    "OBW": {
+      "name": "Obwarzanek pretzel",
+      "icon": "🥨",
+      "blurb": "Ring-shaped bread from carts.",
+      "at": [
+        50.061,
+        19.938
+      ]
+    },
+    "VOD": {
+      "name": "Vodka tasting",
+      "icon": "🥃",
+      "blurb": "Polish vodkas.",
+      "at": [
+        50.06,
+        19.939
+      ]
+    },
+    "JAZ": {
+      "name": "Jazz cellar",
+      "icon": "🎷",
+      "blurb": "Jazz in brick cellars.",
+      "at": [
+        50.062,
+        19.936
+      ]
+    },
+    "CHO": {
+      "name": "Chopin concert",
+      "icon": "🎹",
+      "blurb": "Chopin recital.",
+      "at": [
+        50.0625,
+        19.9385
+      ]
+    },
+    "WAW": {
+      "name": "Wawel Castle",
+      "icon": "🏰",
+      "blurb": "The royal castle on a hill.",
+      "at": [
+        50.054,
+        19.9354
+      ]
+    },
+    "WCA": {
+      "name": "Wawel Cathedral",
+      "icon": "⛪",
+      "blurb": "Coronations and royal tombs.",
+      "at": [
+        50.0545,
+        19.935
+      ]
+    },
+    "DRG": {
+      "name": "Dragon's Den",
+      "icon": "🐉",
+      "blurb": "A cave under the castle.",
+      "at": [
+        50.0533,
+        19.9335
+      ]
+    },
+    "DRA": {
+      "name": "Fire-breathing dragon statue",
+      "icon": "🔥",
+      "blurb": "A statue that breathes fire.",
+      "at": [
+        50.053,
+        19.933
+      ]
+    },
+    "VIS": {
+      "name": "Vistula boulevards",
+      "icon": "🌊",
+      "blurb": "Riverbanks.",
+      "at": [
+        50.052,
+        19.935
+      ]
+    },
+    "KAZ": {
+      "name": "Kazimierz",
+      "icon": "🕍",
+      "blurb": "The old Jewish quarter.",
+      "at": [
+        50.051,
+        19.945
+      ]
+    },
+    "SYN": {
+      "name": "Old Synagogue",
+      "icon": "🕍",
+      "blurb": "Poland's oldest synagogue.",
+      "at": [
+        50.0515,
+        19.949
+      ]
+    },
+    "REM": {
+      "name": "Remuh Synagogue and cemetery",
+      "icon": "🪦",
+      "blurb": "A synagogue and old cemetery.",
+      "at": [
+        50.053,
+        19.948
+      ]
+    },
+    "ZAP": {
+      "name": "Zapiekanka at Plac Nowy",
+      "icon": "🍕",
+      "blurb": "Toasted baguette.",
+      "at": [
+        50.0505,
+        19.9455
+      ]
+    },
+    "BAR": {
+      "name": "Kazimierz bars",
+      "icon": "🍺",
+      "blurb": "Bohemian bars.",
+      "at": [
+        50.051,
+        19.946
+      ]
+    },
+    "KLZ": {
+      "name": "Klezmer concert",
+      "icon": "🎻",
+      "blurb": "Jewish folk music.",
+      "at": [
+        50.0515,
+        19.947
+      ]
+    },
+    "GAL": {
+      "name": "Galicia Jewish Museum",
+      "icon": "📷",
+      "blurb": "Jewish life in Galicia.",
+      "at": [
+        50.0505,
+        19.95
+      ]
+    },
+    "CCC": {
+      "name": "Corpus Christi Church",
+      "icon": "⛪",
+      "blurb": "A Gothic church.",
+      "at": [
+        50.049,
+        19.943
+      ]
+    },
+    "SCH": {
+      "name": "Schindler's Factory",
+      "icon": "🏭",
+      "blurb": "Kraków under occupation.",
+      "at": [
+        50.0475,
+        19.9615
+      ]
+    },
+    "MOC": {
+      "name": "MOCAK",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        50.0475,
+        19.961
+      ]
+    },
+    "GHE": {
+      "name": "Ghetto Heroes Square",
+      "icon": "🪑",
+      "blurb": "Memorial chairs.",
+      "at": [
+        50.0465,
+        19.9545
+      ]
+    },
+    "FBR": {
+      "name": "Father Bernatek Footbridge",
+      "icon": "🌉",
+      "blurb": "A footbridge with acrobat statues.",
+      "at": [
+        50.048,
+        19.95
+      ]
+    },
+    "KRA": {
+      "name": "Krakus Mound",
+      "icon": "⛰️",
+      "blurb": "A prehistoric mound.",
+      "at": [
+        50.038,
+        19.958
+      ]
+    },
+    "LIB": {
+      "name": "Liban quarry",
+      "icon": "🪨",
+      "blurb": "A flooded quarry.",
+      "at": [
+        50.038,
+        19.95
+      ]
+    },
+    "NOW": {
+      "name": "Nowa Huta",
+      "icon": "🏭",
+      "blurb": "A socialist planned town.",
+      "at": [
+        50.072,
+        20.038
+      ]
+    },
+    "KOS": {
+      "name": "Kościuszko Mound",
+      "icon": "⛰️",
+      "blurb": "A memorial mound.",
+      "at": [
+        50.055,
+        19.893
+      ]
+    },
+    "TYN": {
+      "name": "Tyniec Abbey",
+      "icon": "⛪",
+      "blurb": "A Benedictine abbey.",
+      "at": [
+        50.02,
+        19.82
+      ]
+    },
+    "ZOO": {
+      "name": "Kraków Zoo",
+      "icon": "🐘",
+      "blurb": "A forest zoo.",
+      "at": [
+        50.054,
+        19.85
+      ]
+    },
+    "BIE": {
+      "name": "Bielany Monastery",
+      "icon": "⛪",
+      "blurb": "A hilltop monastery.",
+      "at": [
+        50.045,
+        19.839
+      ]
+    },
+    "AUS": {
+      "name": "Auschwitz-Birkenau",
+      "icon": "🕯️",
+      "blurb": "The Nazi death camp memorial.",
+      "at": [
+        50.0343,
+        19.1784
+      ]
+    },
+    "WIE": {
+      "name": "Wieliczka Salt Mine",
+      "icon": "🧂",
+      "blurb": "Chapels carved from salt.",
+      "at": [
+        49.9833,
+        20.055
+      ]
+    },
+    "ZAK": {
+      "name": "Zakopane",
+      "icon": "🏔️",
+      "blurb": "A mountain resort.",
+      "at": [
+        49.2992,
+        19.9496
+      ]
+    },
+    "MOR": {
+      "name": "Morskie Oko",
+      "icon": "🏞️",
+      "blurb": "A mountain lake.",
+      "at": [
+        49.201,
+        20.071
+      ]
+    },
+    "KAS": {
+      "name": "Kasprowy Wierch",
+      "icon": "🚡",
+      "blurb": "A cable car peak.",
+      "at": [
+        49.232,
+        19.982
+      ]
+    },
+    "DUN": {
+      "name": "Dunajec rafting",
+      "icon": "🛶",
+      "blurb": "A river gorge raft.",
+      "at": [
+        49.41,
+        20.42
+      ]
+    },
+    "OJC": {
+      "name": "Ojców National Park",
+      "icon": "🪨",
+      "blurb": "Limestone valleys.",
+      "at": [
+        50.21,
+        19.83
+      ]
+    },
+    "WAD": {
+      "name": "Wadowice",
+      "icon": "⛪",
+      "blurb": "John Paul II's birthplace.",
+      "at": [
+        49.883,
+        19.493
+      ]
+    },
+    "CZE": {
+      "name": "Częstochowa",
+      "icon": "⛪",
+      "blurb": "The Black Madonna.",
+      "at": [
+        50.812,
+        19.097
+      ]
+    },
+    "ZAL": {
+      "name": "Zalipie painted village",
+      "icon": "🌸",
+      "blurb": "Flower-painted houses.",
+      "at": [
+        50.19,
+        20.85
+      ]
+    },
+    "KRK": {
+      "name": "Kraków Airport",
+      "icon": "✈️",
+      "blurb": "Kraków's airport.",
+      "at": [
+        50.0777,
+        19.7848
+      ]
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    },
+    "$GOL": {
+      "name": "Golf cart tour",
+      "icon": "🛺",
+      "blurb": "Electric carts."
+    },
+    "$TRN": {
+      "name": "PKP Intercity",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$BUS": {
+      "name": "Bus to Zakopane",
+      "icon": "🚌",
+      "blurb": "Buses."
+    }
+  }
+}

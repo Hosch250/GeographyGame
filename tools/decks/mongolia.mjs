@@ -7,7 +7,7 @@ export const meta = {
   title: 'Mongolia',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -77,11 +77,11 @@ export const areas = {
   ],
   nomadLife: [
     ['GER', 'Ger homestay', 1, 2],
-    ['NAA', 'Naadam festival', 1, 2],
+    ['NAA', 'Naadam festival', 1, 1],
     ['WRE', 'Wrestling', 0.5, 2],
     ['ARC', 'Archery', 0.5, 2],
     ['HRA', 'Horse racing', 0.5, 2],
-    ['TSG', 'Tsagaan Sar', 1, 2],
+    ['TSG', 'Tsagaan Sar', 1, 1],
     ['HRS', 'Horse trek', 1, 2],
   ],
   transport: [

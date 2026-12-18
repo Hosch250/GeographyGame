@@ -7,7 +7,7 @@ export const meta = {
   title: 'Papua New Guinea',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -78,13 +78,13 @@ export const areas = {
     ['TAV', 'Tavurvur volcano', 1, 1],
     ['HOT', 'Rabaul hot springs', 0.5, 1],
     ['TUN', 'Japanese tunnels', 0.5, 1],
-    ['KIM', 'Kimbe Bay reefs', 1, 2],
+    ['KIM', 'Kimbe Bay reefs', 1, 1],
     ['WAL', 'Walindi', 1, 1],
     ['NIU', 'New Ireland', 1, 1],
     ['KAV', 'Kavieng', 1, 1],
     ['SHA', 'Shark callers', 1, 1],
     ['MAL', 'Malagan carving', 0.5, 1],
-    ['TRO', 'Trobriand Islands', 1, 2],
+    ['TRO', 'Trobriand Islands', 1, 1],
     ['KUL', 'Kula ring', 0.5, 1],
     ['YAM', 'Yam festival', 1, 1],
     ['MAN', 'Manus', 1, 1],
@@ -116,7 +116,7 @@ export const links = [
   ['MAD', 'WRE'], ['MAD', 'KRA'], ['LAE', 'RAI'], ['LAE', 'GKA'], ['MAD', 'LAE'], ['MAD', 'WEW'], ['MIL', 'ALO'],
   ['ALO', 'CAN'],
   // the islands
-  ['POM', 'LAE'], ['LAE', 'KIM'], ['KIM', 'RAB'], ['RAB', 'KAV'], ['POM', 'ALO'], ['ALO', 'TRO'], ['RAB', 'TAV'],
+  ['KIM', 'RAB'], ['RAB', 'KAV'], ['ALO', 'TRO'], ['RAB', 'TAV'],
   ['TAV', 'HOT'], ['RAB', 'TUN'], ['KIM', 'WAL'], ['NIU', 'KAV'], ['KAV', 'SHA'], ['SHA', 'MAL'], ['TRO', 'KUL'],
   ['KUL', 'YAM'],
   // transport

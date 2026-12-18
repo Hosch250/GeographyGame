@@ -7,21 +7,21 @@ export const meta = {
   title: 'Johannesburg',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 6.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   innerCity: [
     ['CAR', 'Carlton Centre Top of Africa', 0.5, 3],
     ['MAB', 'Maboneng', 0.5, 3],
-    ['ARC', 'Arts on Main Sunday market', 0.5, 2, 'am'],
+    ['ARC', 'Arts on Main Sunday market', 0.5, 3, 'am'],
     ['CON', 'Constitution Hill', 0.5, 2],
     ['NEW', 'Newtown and the Market Theatre', 0.5, 2, 'pm'],
     ['MAR', 'Mary Fitzgerald Square', 0.5, 3],
-    ['BRA', 'Braamfontein\'s Neighbourgoods Market', 0.5, 2, 'am'],
+    ['BRA', 'Braamfontein\'s Neighbourgoods Market', 0.5, 3, 'am'],
     ['NEL', 'Nelson Mandela Bridge', 0.5, 2],
     ['GAN', 'Gandhi Square', 0.5, 3],
-    ['STR', 'Street art walk', 0.5, 2],
+    ['STR', 'Street art walk', 0.5, 3],
     ['JAG', 'Johannesburg Art Gallery', 0.5, 2],
   ],
   soweto: [
@@ -67,7 +67,7 @@ export const areas = {
   dayTrips: [
     ['CRA', 'Cradle of Humankind', 1, 3],
     ['STE', 'Sterkfontein Caves', 0.5, 3],
-    ['MAG', 'Magaliesberg balloon', 0.5, 2, 'am'],
+    ['MAG', 'Magaliesberg balloon', 0.5, 3, 'am'],
     ['HAR', 'Hartbeespoort cableway', 0.5, 3],
     ['PIL', 'Pilanesberg', 1, 3],
     ['SUN', 'Sun City', 1, 2],

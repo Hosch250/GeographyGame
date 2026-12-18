@@ -1,0 +1,503 @@
+{
+  "deck": "varanasi",
+  "title": "Varanasi",
+  "tiles": {
+    "DAS": {
+      "name": "Dashashwamedh Ghat",
+      "icon": "🛕",
+      "blurb": "The busiest ghat, stepping down into the Ganges.",
+      "at": [
+        25.3068,
+        83.0104
+      ]
+    },
+    "AAR": {
+      "name": "Ganga aarti",
+      "icon": "🔥",
+      "blurb": "Priests swinging fire lamps at dusk.",
+      "at": [
+        25.3066,
+        83.0106
+      ]
+    },
+    "SUN": {
+      "name": "Sunrise boat ride",
+      "icon": "🌅",
+      "blurb": "Dawn on the river.",
+      "at": [
+        25.304,
+        83.012
+      ]
+    },
+    "MAN": {
+      "name": "Manikarnika burning ghat",
+      "icon": "🔥",
+      "blurb": "Burning ghat.",
+      "at": [
+        25.3109,
+        83.014
+      ]
+    },
+    "HAR": {
+      "name": "Harishchandra Ghat",
+      "icon": "🔥",
+      "blurb": "Cremation ghat.",
+      "at": [
+        25.297,
+        83.007
+      ]
+    },
+    "ASI": {
+      "name": "Assi Ghat",
+      "icon": "🛕",
+      "blurb": "Southern ghat.",
+      "at": [
+        25.289,
+        83.006
+      ]
+    },
+    "SUB": {
+      "name": "Subah-e-Banaras at Assi",
+      "icon": "🎶",
+      "blurb": "Dawn ceremony.",
+      "at": [
+        25.2892,
+        83.0062
+      ]
+    },
+    "KED": {
+      "name": "Kedar Ghat",
+      "icon": "🛕",
+      "blurb": "Bright ghat.",
+      "at": [
+        25.299,
+        83.008
+      ]
+    },
+    "DAR": {
+      "name": "Darbhanga Ghat",
+      "icon": "🏰",
+      "blurb": "Palace ghat.",
+      "at": [
+        25.3075,
+        83.011
+      ]
+    },
+    "PAN": {
+      "name": "Panchganga Ghat",
+      "icon": "🛕",
+      "blurb": "Confluence ghat.",
+      "at": [
+        25.317,
+        83.02
+      ]
+    },
+    "MMG": {
+      "name": "Man Mandir Ghat observatory",
+      "icon": "🔭",
+      "blurb": "Observatory.",
+      "at": [
+        25.3072,
+        83.0108
+      ]
+    },
+    "CHE": {
+      "name": "Chet Singh Ghat",
+      "icon": "🏰",
+      "blurb": "Fort ghat.",
+      "at": [
+        25.293,
+        83.007
+      ]
+    },
+    "TUL": {
+      "name": "Tulsi Ghat",
+      "icon": "🛕",
+      "blurb": "Poet's ghat.",
+      "at": [
+        25.291,
+        83.0065
+      ]
+    },
+    "WAL": {
+      "name": "Ghat walk end to end",
+      "icon": "🚶",
+      "blurb": "Ghat walk.",
+      "at": [
+        25.3,
+        83.009
+      ]
+    },
+    "DIY": {
+      "name": "Floating a diya",
+      "icon": "🪔",
+      "blurb": "Floating lamp.",
+      "at": [
+        25.3065,
+        83.0108
+      ]
+    },
+    "KVT": {
+      "name": "Kashi Vishwanath Temple",
+      "icon": "🛕",
+      "blurb": "Golden temple.",
+      "at": [
+        25.3109,
+        83.0107
+      ]
+    },
+    "COR": {
+      "name": "Kashi Vishwanath Corridor",
+      "icon": "🛕",
+      "blurb": "Temple corridor.",
+      "at": [
+        25.311,
+        83.012
+      ]
+    },
+    "GAL": {
+      "name": "Old city galis",
+      "icon": "🏘️",
+      "blurb": "Narrow lanes.",
+      "at": [
+        25.309,
+        83.01
+      ]
+    },
+    "BLU": {
+      "name": "Blue Lassi",
+      "icon": "🥤",
+      "blurb": "Lassi.",
+      "at": [
+        25.31,
+        83.011
+      ]
+    },
+    "KAC": {
+      "name": "Kachori sabzi breakfast",
+      "icon": "🥟",
+      "blurb": "Breakfast.",
+      "at": [
+        25.308,
+        83.008
+      ]
+    },
+    "PAA": {
+      "name": "Banarasi paan",
+      "icon": "🍃",
+      "blurb": "Betel leaf.",
+      "at": [
+        25.3085,
+        83.007
+      ]
+    },
+    "THA": {
+      "name": "Thandai",
+      "icon": "🥛",
+      "blurb": "Spiced milk.",
+      "at": [
+        25.307,
+        83.006
+      ]
+    },
+    "CHT": {
+      "name": "Kashi chaat",
+      "icon": "🍲",
+      "blurb": "Chaat.",
+      "at": [
+        25.306,
+        83.005
+      ]
+    },
+    "SIL": {
+      "name": "Silk weavers",
+      "icon": "🧵",
+      "blurb": "Silk weaving.",
+      "at": [
+        25.33,
+        83
+      ]
+    },
+    "MUS": {
+      "name": "Classical music concert",
+      "icon": "🎶",
+      "blurb": "Concert.",
+      "at": [
+        25.295,
+        83.005
+      ]
+    },
+    "YOG": {
+      "name": "Yoga on the ghats",
+      "icon": "🧘",
+      "blurb": "Yoga.",
+      "at": [
+        25.2895,
+        83.0065
+      ]
+    },
+    "AYU": {
+      "name": "Ayurvedic massage",
+      "icon": "💆",
+      "blurb": "Massage.",
+      "at": [
+        25.29,
+        83.004
+      ]
+    },
+    "AST": {
+      "name": "Astrologer",
+      "icon": "🔮",
+      "blurb": "Astrologer.",
+      "at": [
+        25.305,
+        83.01
+      ]
+    },
+    "DUR": {
+      "name": "Durga Temple",
+      "icon": "🛕",
+      "blurb": "Red temple.",
+      "at": [
+        25.289,
+        83
+      ]
+    },
+    "SAN": {
+      "name": "Sankat Mochan Hanuman Temple",
+      "icon": "🛕",
+      "blurb": "Hanuman temple.",
+      "at": [
+        25.283,
+        82.999
+      ]
+    },
+    "TUM": {
+      "name": "Tulsi Manas Temple",
+      "icon": "🛕",
+      "blurb": "Marble temple.",
+      "at": [
+        25.286,
+        83
+      ]
+    },
+    "BHI": {
+      "name": "Bharat Mata Temple",
+      "icon": "🗺️",
+      "blurb": "Map temple.",
+      "at": [
+        25.319,
+        82.99
+      ]
+    },
+    "KAL": {
+      "name": "Kaal Bhairav Temple",
+      "icon": "🛕",
+      "blurb": "Guardian temple.",
+      "at": [
+        25.32,
+        83.01
+      ]
+    },
+    "NEP": {
+      "name": "Nepali Temple",
+      "icon": "🛕",
+      "blurb": "Wooden temple.",
+      "at": [
+        25.31,
+        83.0135
+      ]
+    },
+    "ALM": {
+      "name": "Alamgir Mosque",
+      "icon": "🕌",
+      "blurb": "Riverside mosque.",
+      "at": [
+        25.316,
+        83.019
+      ]
+    },
+    "BHU": {
+      "name": "BHU campus",
+      "icon": "🎓",
+      "blurb": "University.",
+      "at": [
+        25.2677,
+        82.9913
+      ]
+    },
+    "VTM": {
+      "name": "New Vishwanath Temple at BHU",
+      "icon": "🛕",
+      "blurb": "Campus temple.",
+      "at": [
+        25.266,
+        82.988
+      ]
+    },
+    "BKB": {
+      "name": "Bharat Kala Bhavan",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        25.269,
+        82.992
+      ]
+    },
+    "RAM": {
+      "name": "Ramnagar Fort",
+      "icon": "🏰",
+      "blurb": "Fort palace.",
+      "at": [
+        25.27,
+        83.026
+      ]
+    },
+    "SAD": {
+      "name": "Sand bank camel ride",
+      "icon": "🐪",
+      "blurb": "Camel ride.",
+      "at": [
+        25.3,
+        83.02
+      ]
+    },
+    "KTE": {
+      "name": "Kite flying on the sands",
+      "icon": "🪁",
+      "blurb": "Kite flying.",
+      "at": [
+        25.305,
+        83.022
+      ]
+    },
+    "SAR": {
+      "name": "Dhamek Stupa, Sarnath",
+      "icon": "🛕",
+      "blurb": "Buddha's first sermon.",
+      "at": [
+        25.38,
+        83.024
+      ]
+    },
+    "SAM": {
+      "name": "Sarnath Museum and the Lion Capital",
+      "icon": "🦁",
+      "blurb": "Lion Capital.",
+      "at": [
+        25.377,
+        83.025
+      ]
+    },
+    "MGK": {
+      "name": "Mulagandha Kuti Vihar",
+      "icon": "🛕",
+      "blurb": "Temple.",
+      "at": [
+        25.379,
+        83.026
+      ]
+    },
+    "DEE": {
+      "name": "Deer park",
+      "icon": "🦌",
+      "blurb": "Deer park.",
+      "at": [
+        25.381,
+        83.023
+      ]
+    },
+    "THI": {
+      "name": "Thai temple and the standing Buddha",
+      "icon": "🗿",
+      "blurb": "Standing Buddha.",
+      "at": [
+        25.375,
+        83.027
+      ]
+    },
+    "CHU": {
+      "name": "Chunar Fort",
+      "icon": "🏰",
+      "blurb": "A fort.",
+      "at": [
+        25.126,
+        82.877
+      ]
+    },
+    "BOD": {
+      "name": "Bodh Gaya",
+      "icon": "🌳",
+      "blurb": "Enlightenment.",
+      "at": [
+        24.6959,
+        84.9914
+      ]
+    },
+    "PRA": {
+      "name": "Prayagraj Sangam",
+      "icon": "🌊",
+      "blurb": "Sacred confluence.",
+      "at": [
+        25.4246,
+        81.885
+      ]
+    },
+    "KHA": {
+      "name": "Khajuraho",
+      "icon": "🛕",
+      "blurb": "Carved temples.",
+      "at": [
+        24.8318,
+        79.9199
+      ]
+    },
+    "VIN": {
+      "name": "Vindhyachal",
+      "icon": "🛕",
+      "blurb": "Goddess temple.",
+      "at": [
+        25.164,
+        82.506
+      ]
+    },
+    "RAJ": {
+      "name": "Rajdari and Devdari waterfalls",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        24.98,
+        83.25
+      ]
+    },
+    "VNS": {
+      "name": "Varanasi Airport",
+      "icon": "✈️",
+      "blurb": "Varanasi's airport.",
+      "at": [
+        25.4524,
+        82.8593
+      ]
+    },
+    "$BOA": {
+      "name": "Rowing boat on the Ganges",
+      "icon": "🛶",
+      "blurb": "Rowing boat."
+    },
+    "$CYC": {
+      "name": "Cycle-rickshaw",
+      "icon": "🚲",
+      "blurb": "Rickshaw."
+    },
+    "$ETK": {
+      "name": "E-rickshaw",
+      "icon": "🛺",
+      "blurb": "E-rickshaw."
+    },
+    "$VBE": {
+      "name": "Vande Bharat Express",
+      "icon": "🚄",
+      "blurb": "Express train."
+    }
+  }
+}

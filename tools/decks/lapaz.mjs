@@ -7,7 +7,7 @@ export const meta = {
   title: 'La Paz',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -66,7 +66,7 @@ export const areas = {
     ['POT', 'Potosí silver mines', 1, 3],
     ['SUC', 'Sucre', 1, 3],
     ['ORU', 'Oruro Carnival', 1, 3],
-    ['LPB', 'El Alto Airport', 0.5, 3],
+    ['LPB', 'El Alto Airport', 0.5, 4],
   ],
   transport: [
     ['$CAB', 'Teleférico', 0.5, 3],

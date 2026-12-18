@@ -1,0 +1,440 @@
+{
+  "deck": "chengdu",
+  "title": "Chengdu",
+  "tiles": {
+    "PAN": {
+      "name": "Giant Panda Breeding Base",
+      "icon": "🐼",
+      "blurb": "A breeding center where giant pandas munch bamboo, best seen in the morning.",
+      "at": [
+        30.733,
+        104.146
+      ]
+    },
+    "CUB": {
+      "name": "Panda nursery",
+      "icon": "🍼",
+      "blurb": "Baby pandas tumbling in the nursery.",
+      "at": [
+        30.735,
+        104.148
+      ]
+    },
+    "DUJ": {
+      "name": "Dujiangyan Panda Valley volunteering",
+      "icon": "🧹",
+      "blurb": "Volunteer to clean enclosures and feed pandas.",
+      "at": [
+        31,
+        103.6
+      ]
+    },
+    "RED": {
+      "name": "Red pandas",
+      "icon": "🦊",
+      "blurb": "Red pandas roaming among the trees.",
+      "at": [
+        30.731,
+        104.145
+      ]
+    },
+    "TIA": {
+      "name": "Tianfu Square",
+      "icon": "🗿",
+      "blurb": "The city's main square, with a Mao statue.",
+      "at": [
+        30.657,
+        104.066
+      ]
+    },
+    "CHU": {
+      "name": "Chunxi Road",
+      "icon": "🛍️",
+      "blurb": "Chengdu's main shopping street.",
+      "at": [
+        30.655,
+        104.081
+      ]
+    },
+    "TAI": {
+      "name": "Taikoo Li",
+      "icon": "🛍️",
+      "blurb": "An open-air mall around an old temple.",
+      "at": [
+        30.654,
+        104.083
+      ]
+    },
+    "DAC": {
+      "name": "Daci Temple",
+      "icon": "🛕",
+      "blurb": "A Tang-dynasty temple among the malls.",
+      "at": [
+        30.6535,
+        104.085
+      ]
+    },
+    "IFS": {
+      "name": "IFS panda climbing the wall",
+      "icon": "🐼",
+      "blurb": "A giant panda sculpture climbing a mall.",
+      "at": [
+        30.656,
+        104.08
+      ]
+    },
+    "JIN": {
+      "name": "Jinli Ancient Street",
+      "icon": "🏮",
+      "blurb": "A lantern-lit old street of snacks.",
+      "at": [
+        30.646,
+        104.049
+      ]
+    },
+    "WUH": {
+      "name": "Wuhou Shrine",
+      "icon": "⛩️",
+      "blurb": "A shrine to the strategist Zhuge Liang.",
+      "at": [
+        30.646,
+        104.047
+      ]
+    },
+    "KUA": {
+      "name": "Kuanzhai Alley",
+      "icon": "🏘️",
+      "blurb": "Restored Qing-dynasty alleys.",
+      "at": [
+        30.664,
+        104.056
+      ]
+    },
+    "PEO": {
+      "name": "People's Park teahouse",
+      "icon": "🍵",
+      "blurb": "A teahouse where locals play cards and chat.",
+      "at": [
+        30.659,
+        104.058
+      ]
+    },
+    "EAR": {
+      "name": "Ear cleaning in the teahouse",
+      "icon": "👂",
+      "blurb": "Ear cleaners with long tools in the teahouse.",
+      "at": [
+        30.6585,
+        104.0575
+      ]
+    },
+    "MAH": {
+      "name": "Mahjong in a park",
+      "icon": "🀄",
+      "blurb": "Mahjong in the park.",
+      "at": [
+        30.661,
+        104.059
+      ]
+    },
+    "WEN": {
+      "name": "Wenshu Monastery",
+      "icon": "🛕",
+      "blurb": "The city's largest Buddhist monastery.",
+      "at": [
+        30.675,
+        104.073
+      ]
+    },
+    "WEV": {
+      "name": "Wenshu vegetarian lunch",
+      "icon": "🥢",
+      "blurb": "Vegetarian lunch at the monastery.",
+      "at": [
+        30.6755,
+        104.0735
+      ]
+    },
+    "QIN": {
+      "name": "Qingyang Taoist Temple",
+      "icon": "☯️",
+      "blurb": "A Taoist temple.",
+      "at": [
+        30.662,
+        104.043
+      ]
+    },
+    "DUF": {
+      "name": "Du Fu Thatched Cottage",
+      "icon": "📜",
+      "blurb": "The cottage of the Tang poet.",
+      "at": [
+        30.66,
+        104.029
+      ]
+    },
+    "JSM": {
+      "name": "Jinsha Site Museum",
+      "icon": "🌞",
+      "blurb": "Ancient Shu gold and ivory.",
+      "at": [
+        30.682,
+        104.011
+      ]
+    },
+    "SMU": {
+      "name": "Sichuan Museum",
+      "icon": "🏛️",
+      "blurb": "The provincial museum.",
+      "at": [
+        30.658,
+        104.03
+      ]
+    },
+    "LIU": {
+      "name": "Liuyin Street",
+      "icon": "🌳",
+      "blurb": "A riverside street of bars.",
+      "at": [
+        30.65,
+        104.07
+      ]
+    },
+    "HOT": {
+      "name": "Sichuan hot pot",
+      "icon": "🌶️",
+      "blurb": "A bubbling pot of chilies and Sichuan pepper.",
+      "at": [
+        30.655,
+        104.075
+      ]
+    },
+    "MPT": {
+      "name": "Mapo tofu at Chen Mapo",
+      "icon": "🍲",
+      "blurb": "Spicy tofu at the restaurant that invented it.",
+      "at": [
+        30.67,
+        104.07
+      ]
+    },
+    "DAN": {
+      "name": "Dandan noodles",
+      "icon": "🍜",
+      "blurb": "Spicy noodles with pork and peanuts.",
+      "at": [
+        30.66,
+        104.07
+      ]
+    },
+    "CHA": {
+      "name": "Chuanchuan skewers",
+      "icon": "🍢",
+      "blurb": "Skewers cooked in spicy broth.",
+      "at": [
+        30.65,
+        104.08
+      ]
+    },
+    "RAB": {
+      "name": "Rabbit head",
+      "icon": "🐇",
+      "blurb": "A spicy local delicacy.",
+      "at": [
+        30.645,
+        104.06
+      ]
+    },
+    "COO": {
+      "name": "Sichuan cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn kung pao chicken and dumplings.",
+      "at": [
+        30.64,
+        104.07
+      ]
+    },
+    "SPI": {
+      "name": "Pixian bean paste factory",
+      "icon": "🫙",
+      "blurb": "The fermented bean paste at the soul of Sichuan cooking.",
+      "at": [
+        30.81,
+        103.89
+      ]
+    },
+    "OPE": {
+      "name": "Sichuan opera face-changing",
+      "icon": "🎭",
+      "blurb": "Performers change masks in an instant.",
+      "at": [
+        30.664,
+        104.058
+      ]
+    },
+    "SHU": {
+      "name": "Shu brocade museum",
+      "icon": "🧵",
+      "blurb": "Silk brocade weaving.",
+      "at": [
+        30.64,
+        104.02
+      ]
+    },
+    "ANR": {
+      "name": "Anren ancient town",
+      "icon": "🏘️",
+      "blurb": "A town of landlord mansions and museums.",
+      "at": [
+        30.53,
+        103.62
+      ]
+    },
+    "LUO": {
+      "name": "Luodai Hakka town",
+      "icon": "🏘️",
+      "blurb": "A Hakka town of old guild halls.",
+      "at": [
+        30.64,
+        104.33
+      ]
+    },
+    "HLX": {
+      "name": "Huanglongxi water town",
+      "icon": "🛶",
+      "blurb": "A riverside water town.",
+      "at": [
+        30.32,
+        103.97
+      ]
+    },
+    "LSB": {
+      "name": "Leshan Giant Buddha",
+      "icon": "🗿",
+      "blurb": "The world's largest stone Buddha.",
+      "at": [
+        29.545,
+        103.77
+      ]
+    },
+    "EMS": {
+      "name": "Mount Emei",
+      "icon": "⛰️",
+      "blurb": "A sacred Buddhist mountain of temples.",
+      "at": [
+        29.52,
+        103.33
+      ]
+    },
+    "EMM": {
+      "name": "Emei monkeys",
+      "icon": "🐒",
+      "blurb": "Bold macaques on the trail.",
+      "at": [
+        29.56,
+        103.37
+      ]
+    },
+    "QCS": {
+      "name": "Mount Qingcheng",
+      "icon": "☯️",
+      "blurb": "A mountain of Taoist temples.",
+      "at": [
+        30.9,
+        103.57
+      ]
+    },
+    "DJY": {
+      "name": "Dujiangyan irrigation system",
+      "icon": "💧",
+      "blurb": "A 2,200-year-old irrigation system still in use.",
+      "at": [
+        31.002,
+        103.608
+      ]
+    },
+    "SIG": {
+      "name": "Siguniang Mountains",
+      "icon": "🏔️",
+      "blurb": "The Four Sisters peaks.",
+      "at": [
+        31.07,
+        102.9
+      ]
+    },
+    "JZG": {
+      "name": "Jiuzhaigou",
+      "icon": "💎",
+      "blurb": "Turquoise lakes and waterfalls.",
+      "at": [
+        33.26,
+        103.92
+      ]
+    },
+    "HUA": {
+      "name": "Huanglong pools",
+      "icon": "🏞️",
+      "blurb": "Terraced travertine pools.",
+      "at": [
+        32.74,
+        103.83
+      ]
+    },
+    "DAG": {
+      "name": "Dagu Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier reached by cable car.",
+      "at": [
+        32.23,
+        102.8
+      ]
+    },
+    "ZIG": {
+      "name": "Zigong lanterns and dinosaurs",
+      "icon": "🏮",
+      "blurb": "A lantern festival and dinosaur museum.",
+      "at": [
+        29.34,
+        104.78
+      ]
+    },
+    "SAN": {
+      "name": "Sanxingdui bronzes",
+      "icon": "🗿",
+      "blurb": "Strange bronze masks of a lost civilization.",
+      "at": [
+        30.99,
+        104.2
+      ]
+    },
+    "CTU": {
+      "name": "Tianfu Airport",
+      "icon": "✈️",
+      "blurb": "Chengdu's new airport.",
+      "at": [
+        30.312,
+        104.444
+      ]
+    },
+    "$MET": {
+      "name": "Chengdu Metro",
+      "icon": "🚇",
+      "blurb": "Chengdu's metro."
+    },
+    "$BIK": {
+      "name": "Shared bike",
+      "icon": "🚲",
+      "blurb": "Shared bikes."
+    },
+    "$CRH": {
+      "name": "High-speed rail",
+      "icon": "🚄",
+      "blurb": "High-speed trains."
+    },
+    "$BUS": {
+      "name": "Bus to the mountains",
+      "icon": "🚌",
+      "blurb": "Buses into the mountains."
+    }
+  }
+}

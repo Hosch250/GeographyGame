@@ -46,7 +46,8 @@ const PLAYERS = 4;
 /** The continents' tour ids and TileSet values. */
 const CONTINENTS = { na: 0, sa: 1, eu: 2, af: 3, as: 4, oc: 5 };
 
-/** ISO 3166 alpha-3 codes of the Grand Tour's country decks, by tour id. */
+/** ISO 3166 alpha-3 codes of the Grand Tour's country decks, by tour id. A city-state deck (Singapore) is listed too: it
+ * counts as its own country. */
 const COUNTRY_ISO = {
   argentina: 'ARG', australia: 'AUS', austria: 'AUT', bahamas: 'BHS', bolivia: 'BOL', botswana: 'BWA', brazil: 'BRA',
   cambodia: 'KHM', cameroon: 'CMR', canada: 'CAN', chile: 'CHL', china: 'CHN', colombia: 'COL', costarica: 'CRI',
@@ -57,7 +58,7 @@ const COUNTRY_ISO = {
   mauritius: 'MUS', mexico: 'MEX', mongolia: 'MNG', morocco: 'MAR', namibia: 'NAM', nepal: 'NPL', netherlands: 'NLD',
   newzealand: 'NZL', nigeria: 'NGA', northindia: 'IND', norway: 'NOR', oman: 'OMN', panama: 'PAN',
   papuanewguinea: 'PNG', peru: 'PER', philippines: 'PHL', poland: 'POL', portugal: 'PRT', russia: 'RUS', rwanda: 'RWA',
-  samoa: 'WSM', senegal: 'SEN', southafrica: 'ZAF', southindia: 'IND', southkorea: 'KOR', spain: 'ESP',
+  samoa: 'WSM', senegal: 'SEN', singapore: 'SGP', southafrica: 'ZAF', southindia: 'IND', southkorea: 'KOR', spain: 'ESP',
   srilanka: 'LKA', sweden: 'SWE', switzerland: 'CHE', taiwan: 'TWN', tanzania: 'TZA', thailand: 'THA', tonga: 'TON',
   tunisia: 'TUN', uae: 'ARE', uganda: 'UGA', uk: 'GBR', uruguay: 'URY', usa: 'USA', uzbekistan: 'UZB', vanuatu: 'VUT',
   vietnam: 'VNM', zimbabwe: 'ZWE',
@@ -184,7 +185,7 @@ if (isMain(import.meta.url)) {
     const why = problemsWith(mod, target);
     if (!deck) why.push(`no Grand Tour entry with id "${name}" in GrandTour.cs`);
     const continent = deck && ancestor(tree, name, (id) => id in CONTINENTS);
-    const country = deck && ancestor(tree, name, (id, d) => d.kind === 'Country' && id in COUNTRY_ISO);
+    const country = deck && ancestor(tree, name, (id, d) => (d.kind === 'Country' || id === name) && id in COUNTRY_ISO);
     if (deck && continent === null) why.push('no continent above it in the tree');
     if (deck && country === null) why.push('no country with a known ISO code above it in the tree (add it to COUNTRY_ISO)');
     const lookLine = new RegExp(`^  ${name}: \\{ name: "[^"]*", icon: "([^"]*)", blurb: "((?:[^"\\\\]|\\\\.)*)"(, planned: "\\w+")?.*$`, 'm').exec(files.looks.text);

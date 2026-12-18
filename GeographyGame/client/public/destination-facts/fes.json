@@ -1,0 +1,467 @@
+{
+  "deck": "fes",
+  "title": "Fes",
+  "tiles": {
+    "BLU": {
+      "name": "Bab Boujloud, the Blue Gate",
+      "icon": "🚪",
+      "blurb": "The medina's main gate, tiled blue outside and green inside.",
+      "at": [
+        34.0617,
+        -4.9837
+      ]
+    },
+    "TAL": {
+      "name": "Talaa Kebira",
+      "icon": "🛍️",
+      "blurb": "The medina's main lane of stalls.",
+      "at": [
+        34.063,
+        -4.98
+      ]
+    },
+    "BOU": {
+      "name": "Bou Inania Madrasa",
+      "icon": "🕌",
+      "blurb": "A 14th-century madrasa of carved cedar and stucco.",
+      "at": [
+        34.062,
+        -4.983
+      ]
+    },
+    "ATT": {
+      "name": "Al-Attarine Madrasa",
+      "icon": "🕌",
+      "blurb": "A small madrasa of fine zellige tilework.",
+      "at": [
+        34.0652,
+        -4.9737
+      ]
+    },
+    "QAR": {
+      "name": "Al-Qarawiyyin",
+      "icon": "🕌",
+      "blurb": "Founded in 859, called the world's oldest university.",
+      "at": [
+        34.0646,
+        -4.9733
+      ]
+    },
+    "QLI": {
+      "name": "Al-Qarawiyyin library",
+      "icon": "📚",
+      "blurb": "One of the oldest libraries.",
+      "at": [
+        34.0643,
+        -4.973
+      ]
+    },
+    "MOU": {
+      "name": "Zaouia Moulay Idriss II",
+      "icon": "🕌",
+      "blurb": "The shrine of the city's founder.",
+      "at": [
+        34.065,
+        -4.975
+      ]
+    },
+    "NEJ": {
+      "name": "Nejjarine woodwork museum",
+      "icon": "🪵",
+      "blurb": "A woodworking museum in a caravanserai.",
+      "at": [
+        34.0655,
+        -4.975
+      ]
+    },
+    "SEF": {
+      "name": "Seffarine metalworkers' square",
+      "icon": "🔨",
+      "blurb": "The ringing square of coppersmiths.",
+      "at": [
+        34.064,
+        -4.9725
+      ]
+    },
+    "CHO": {
+      "name": "Chouara tannery",
+      "icon": "🎨",
+      "blurb": "Stone vats of dye in the oldest tannery.",
+      "at": [
+        34.066,
+        -4.971
+      ]
+    },
+    "HEN": {
+      "name": "Henna souk",
+      "icon": "🌿",
+      "blurb": "A small square of henna and cosmetics.",
+      "at": [
+        34.064,
+        -4.976
+      ]
+    },
+    "DYE": {
+      "name": "Dyers' street",
+      "icon": "🧶",
+      "blurb": "Skeins of wool dyed by the river.",
+      "at": [
+        34.0635,
+        -4.974
+      ]
+    },
+    "KAI": {
+      "name": "Kissariat silk souk",
+      "icon": "🧣",
+      "blurb": "Silk and fabrics.",
+      "at": [
+        34.0648,
+        -4.9742
+      ]
+    },
+    "RIA": {
+      "name": "Riad dinner",
+      "icon": "🍲",
+      "blurb": "Dinner in a courtyard house.",
+      "at": [
+        34.0625,
+        -4.979
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop sunset over the medina",
+      "icon": "🌅",
+      "blurb": "Minarets at sunset.",
+      "at": [
+        34.063,
+        -4.978
+      ]
+    },
+    "HAM": {
+      "name": "Hammam",
+      "icon": "🧖",
+      "blurb": "A steam bath and scrub.",
+      "at": [
+        34.0632,
+        -4.979
+      ]
+    },
+    "COO": {
+      "name": "Cooking class",
+      "icon": "🥘",
+      "blurb": "Learn to make tagine and pastilla.",
+      "at": [
+        34.062,
+        -4.98
+      ]
+    },
+    "CAM": {
+      "name": "Camel burger",
+      "icon": "🍔",
+      "blurb": "A medina specialty.",
+      "at": [
+        34.0625,
+        -4.9815
+      ]
+    },
+    "AND": {
+      "name": "Andalusian Mosque",
+      "icon": "🕌",
+      "blurb": "A mosque across the river.",
+      "at": [
+        34.0625,
+        -4.968
+      ]
+    },
+    "SAH": {
+      "name": "Sahrij Madrasa",
+      "icon": "🕌",
+      "blurb": "A madrasa with a pool.",
+      "at": [
+        34.062,
+        -4.9675
+      ]
+    },
+    "POT": {
+      "name": "Pottery cooperative",
+      "icon": "🏺",
+      "blurb": "Blue Fes pottery made by hand.",
+      "at": [
+        34.058,
+        -4.962
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace gates",
+      "icon": "🚪",
+      "blurb": "Giant brass doors.",
+      "at": [
+        34.0546,
+        -4.993
+      ]
+    },
+    "MEL": {
+      "name": "Mellah, the Jewish quarter",
+      "icon": "🏘️",
+      "blurb": "Houses with wooden balconies.",
+      "at": [
+        34.054,
+        -4.99
+      ]
+    },
+    "SYN": {
+      "name": "Ibn Danan Synagogue",
+      "icon": "🕍",
+      "blurb": "A 17th-century synagogue.",
+      "at": [
+        34.0535,
+        -4.9895
+      ]
+    },
+    "CEM": {
+      "name": "Jewish cemetery",
+      "icon": "🪦",
+      "blurb": "Whitewashed tombs.",
+      "at": [
+        34.0528,
+        -4.988
+      ]
+    },
+    "BAT": {
+      "name": "Batha Museum",
+      "icon": "🏺",
+      "blurb": "A palace museum.",
+      "at": [
+        34.06,
+        -4.985
+      ]
+    },
+    "JNA": {
+      "name": "Jnan Sbil garden",
+      "icon": "🌳",
+      "blurb": "A royal garden.",
+      "at": [
+        34.059,
+        -4.988
+      ]
+    },
+    "MER": {
+      "name": "Merenid Tombs at sunset",
+      "icon": "🌅",
+      "blurb": "Ruined tombs above the medina.",
+      "at": [
+        34.068,
+        -4.98
+      ]
+    },
+    "BOR": {
+      "name": "Borj Nord arms museum",
+      "icon": "🏰",
+      "blurb": "A fortress of weapons.",
+      "at": [
+        34.067,
+        -4.982
+      ]
+    },
+    "BSU": {
+      "name": "Borj Sud",
+      "icon": "🏰",
+      "blurb": "A fortress on the south hill.",
+      "at": [
+        34.056,
+        -4.975
+      ]
+    },
+    "VNV": {
+      "name": "Ville Nouvelle cafés",
+      "icon": "☕",
+      "blurb": "The French-built new town.",
+      "at": [
+        34.033,
+        -5
+      ]
+    },
+    "SAC": {
+      "name": "Sacred Music Festival",
+      "icon": "🎶",
+      "blurb": "World sacred music.",
+      "at": [
+        34.058,
+        -4.988
+      ]
+    },
+    "SUF": {
+      "name": "Sufi music night",
+      "icon": "🎶",
+      "blurb": "Sufi chanting.",
+      "at": [
+        34.061,
+        -4.979
+      ]
+    },
+    "ZEL": {
+      "name": "Zellige workshop",
+      "icon": "🔶",
+      "blurb": "Cutting mosaic tiles.",
+      "at": [
+        34.0585,
+        -4.9625
+      ]
+    },
+    "CAL": {
+      "name": "Calligraphy class",
+      "icon": "✒️",
+      "blurb": "Arabic script.",
+      "at": [
+        34.064,
+        -4.977
+      ]
+    },
+    "VOL": {
+      "name": "Volubilis",
+      "icon": "🏛️",
+      "blurb": "Roman ruins with mosaics.",
+      "at": [
+        34.0739,
+        -5.5545
+      ]
+    },
+    "MLI": {
+      "name": "Moulay Idriss",
+      "icon": "🕌",
+      "blurb": "A holy hill town.",
+      "at": [
+        34.056,
+        -5.522
+      ]
+    },
+    "MEK": {
+      "name": "Meknes",
+      "icon": "🏰",
+      "blurb": "An imperial city.",
+      "at": [
+        33.895,
+        -5.5547
+      ]
+    },
+    "BMA": {
+      "name": "Bab Mansour in Meknes",
+      "icon": "🚪",
+      "blurb": "A grand imperial gate.",
+      "at": [
+        33.893,
+        -5.566
+      ]
+    },
+    "CHE": {
+      "name": "Chefchaouen",
+      "icon": "💙",
+      "blurb": "A blue mountain town.",
+      "at": [
+        35.1688,
+        -5.2636
+      ]
+    },
+    "IFR": {
+      "name": "Ifrane",
+      "icon": "🏔️",
+      "blurb": "Morocco's Little Switzerland.",
+      "at": [
+        33.533,
+        -5.11
+      ]
+    },
+    "AZR": {
+      "name": "Azrou cedar forest and Barbary apes",
+      "icon": "🐒",
+      "blurb": "Macaques in cedars.",
+      "at": [
+        33.43,
+        -5.17
+      ]
+    },
+    "SER": {
+      "name": "Sefrou",
+      "icon": "🍒",
+      "blurb": "A cherry town.",
+      "at": [
+        33.83,
+        -4.84
+      ]
+    },
+    "BHA": {
+      "name": "Bhalil cave houses",
+      "icon": "🏠",
+      "blurb": "Houses built into caves.",
+      "at": [
+        33.855,
+        -4.87
+      ]
+    },
+    "ITB": {
+      "name": "Imouzzer waterfalls",
+      "icon": "💦",
+      "blurb": "Waterfalls in the hills.",
+      "at": [
+        33.73,
+        -5.01
+      ]
+    },
+    "TAZ": {
+      "name": "Tazekka National Park",
+      "icon": "🌲",
+      "blurb": "A mountain park.",
+      "at": [
+        34.1,
+        -4.15
+      ]
+    },
+    "MEZ": {
+      "name": "Merzouga dunes",
+      "icon": "🏜️",
+      "blurb": "Sahara dunes.",
+      "at": [
+        31.08,
+        -4.01
+      ]
+    },
+    "SID": {
+      "name": "Sidi Harazem springs",
+      "icon": "💧",
+      "blurb": "Spring water spa.",
+      "at": [
+        34.03,
+        -4.88
+      ]
+    },
+    "FEZ": {
+      "name": "Fès-Saïss Airport",
+      "icon": "✈️",
+      "blurb": "Fes's airport.",
+      "at": [
+        33.9273,
+        -4.9779
+      ]
+    },
+    "$PTX": {
+      "name": "Petit taxi",
+      "icon": "🚕",
+      "blurb": "Red taxis."
+    },
+    "$DON": {
+      "name": "Donkey cart in the medina",
+      "icon": "🫏",
+      "blurb": "Donkeys in the car-free medina."
+    },
+    "$ONC": {
+      "name": "ONCF train",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$CTM": {
+      "name": "CTM bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    }
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "deck": "brisbane",
+  "title": "Brisbane",
+  "tiles": {
+    "SBP": {
+      "name": "South Bank Parklands",
+      "icon": "🌴",
+      "blurb": "Riverside parklands built on the site of Expo 88, with rainforest walks and a bougainvillea arbour.",
+      "at": [
+        -27.479,
+        153.023
+      ]
+    },
+    "STR": {
+      "name": "Streets Beach",
+      "icon": "🏖️",
+      "blurb": "A free lagoon beach with sand and lifeguards in the middle of the city.",
+      "at": [
+        -27.4776,
+        153.0236
+      ]
+    },
+    "QAG": {
+      "name": "QAGOMA",
+      "icon": "🖼️",
+      "blurb": "The Queensland Art Gallery and Gallery of Modern Art beside the river.",
+      "at": [
+        -27.471,
+        153.017
+      ]
+    },
+    "QMU": {
+      "name": "Queensland Museum",
+      "icon": "🦕",
+      "blurb": "Natural history and science, from dinosaurs to the reef.",
+      "at": [
+        -27.473,
+        153.019
+      ]
+    },
+    "WHE": {
+      "name": "Wheel of Brisbane",
+      "icon": "🎡",
+      "blurb": "A 60-meter observation wheel at South Bank.",
+      "at": [
+        -27.475,
+        153.021
+      ]
+    },
+    "QPA": {
+      "name": "QPAC performance",
+      "icon": "🎭",
+      "blurb": "Queensland's performing arts center of theaters and concerts.",
+      "at": [
+        -27.474,
+        153.02
+      ]
+    },
+    "MAR": {
+      "name": "Collective Markets",
+      "icon": "🧺",
+      "blurb": "A weekend market of crafts and food at South Bank.",
+      "at": [
+        -27.48,
+        153.024
+      ]
+    },
+    "CIT": {
+      "name": "City Hall and the Museum of Brisbane",
+      "icon": "🕰️",
+      "blurb": "A sandstone city hall with a clock tower and city museum.",
+      "at": [
+        -27.469,
+        153.023
+      ]
+    },
+    "CBG": {
+      "name": "City Botanic Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens on a river bend, with water dragons sunning on paths.",
+      "at": [
+        -27.475,
+        153.03
+      ]
+    },
+    "QUE": {
+      "name": "Queen Street Mall",
+      "icon": "🛍️",
+      "blurb": "The pedestrian shopping heart of the city.",
+      "at": [
+        -27.47,
+        153.025
+      ]
+    },
+    "TRE": {
+      "name": "Treasury",
+      "icon": "🏛️",
+      "blurb": "A former treasury building, now a casino and hotel.",
+      "at": [
+        -27.472,
+        153.025
+      ]
+    },
+    "ANZ": {
+      "name": "Anzac Square",
+      "icon": "🕯️",
+      "blurb": "A war memorial with an eternal flame in a Greek-style shrine.",
+      "at": [
+        -27.467,
+        153.026
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar",
+      "icon": "🍹",
+      "blurb": "Cocktails above the river and Story Bridge.",
+      "at": [
+        -27.468,
+        153.028
+      ]
+    },
+    "HOW": {
+      "name": "Howard Smith Wharves",
+      "icon": "🍺",
+      "blurb": "Restaurants and a brewery under the Story Bridge.",
+      "at": [
+        -27.463,
+        153.035
+      ]
+    },
+    "STO": {
+      "name": "Story Bridge climb",
+      "icon": "🌉",
+      "blurb": "Climb the steel cantilever bridge for city views.",
+      "at": [
+        -27.464,
+        153.036
+      ]
+    },
+    "KAN": {
+      "name": "Kangaroo Point Cliffs",
+      "icon": "🧗",
+      "blurb": "Floodlit cliffs across from the city, popular for climbing.",
+      "at": [
+        -27.473,
+        153.035
+      ]
+    },
+    "ABS": {
+      "name": "Kangaroo Point abseiling",
+      "icon": "🪢",
+      "blurb": "Abseil down the cliffs at Kangaroo Point.",
+      "at": [
+        -27.474,
+        153.0345
+      ]
+    },
+    "KAY": {
+      "name": "River kayak at night",
+      "icon": "🛶",
+      "blurb": "Paddle under the city's lights at night.",
+      "at": [
+        -27.476,
+        153.033
+      ]
+    },
+    "RIV": {
+      "name": "Riverwalk",
+      "icon": "🚴",
+      "blurb": "A floating boardwalk along the river.",
+      "at": [
+        -27.468,
+        153.033
+      ]
+    },
+    "FTV": {
+      "name": "Fortitude Valley nightlife",
+      "icon": "🎶",
+      "blurb": "The Valley's bars, clubs and live music.",
+      "at": [
+        -27.457,
+        153.035
+      ]
+    },
+    "JAM": {
+      "name": "James Street",
+      "icon": "🛍️",
+      "blurb": "A leafy street of boutiques and restaurants.",
+      "at": [
+        -27.456,
+        153.04
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown",
+      "icon": "🏮",
+      "blurb": "Brisbane's Chinatown mall.",
+      "at": [
+        -27.458,
+        153.033
+      ]
+    },
+    "NEW": {
+      "name": "New Farm Park",
+      "icon": "🌸",
+      "blurb": "A riverside park of jacarandas and rose gardens.",
+      "at": [
+        -27.469,
+        153.053
+      ]
+    },
+    "POW": {
+      "name": "Brisbane Powerhouse",
+      "icon": "🏭",
+      "blurb": "An old power station turned arts center.",
+      "at": [
+        -27.466,
+        153.054
+      ]
+    },
+    "WES": {
+      "name": "West End",
+      "icon": "☕",
+      "blurb": "A bohemian neighborhood of cafés and markets.",
+      "at": [
+        -27.481,
+        153.01
+      ]
+    },
+    "PAD": {
+      "name": "Paddington antiques",
+      "icon": "🏚️",
+      "blurb": "Old Queenslander houses of antique shops.",
+      "at": [
+        -27.46,
+        153
+      ]
+    },
+    "SUN": {
+      "name": "Suncorp Stadium rugby league",
+      "icon": "🏉",
+      "blurb": "Rugby league at Lang Park.",
+      "at": [
+        -27.4648,
+        153.0095
+      ]
+    },
+    "GAB": {
+      "name": "The Gabba cricket",
+      "icon": "🏏",
+      "blurb": "Cricket at the Gabba.",
+      "at": [
+        -27.4858,
+        153.0381
+      ]
+    },
+    "EAT": {
+      "name": "Eat Street Northshore",
+      "icon": "🍜",
+      "blurb": "A street food market in shipping containers.",
+      "at": [
+        -27.441,
+        153.073
+      ]
+    },
+    "COO": {
+      "name": "Mount Coot-tha lookout",
+      "icon": "🌄",
+      "blurb": "A lookout over the city to Moreton Bay.",
+      "at": [
+        -27.484,
+        152.958
+      ]
+    },
+    "CBO": {
+      "name": "Coot-tha Botanic Gardens",
+      "icon": "🌺",
+      "blurb": "Gardens with a dome and a Japanese garden.",
+      "at": [
+        -27.475,
+        152.976
+      ]
+    },
+    "LON": {
+      "name": "Lone Pine Koala Sanctuary",
+      "icon": "🐨",
+      "blurb": "The world's first and largest koala sanctuary.",
+      "at": [
+        -27.534,
+        152.969
+      ]
+    },
+    "DAI": {
+      "name": "Daisy Hill koalas",
+      "icon": "🐨",
+      "blurb": "A forest where wild koalas live.",
+      "at": [
+        -27.625,
+        153.155
+      ]
+    },
+    "MOR": {
+      "name": "Moreton Island wrecks",
+      "icon": "🚢",
+      "blurb": "Sunken ships to snorkel off a sand island.",
+      "at": [
+        -27.164,
+        153.369
+      ]
+    },
+    "TAN": {
+      "name": "Tangalooma dolphins",
+      "icon": "🐬",
+      "blurb": "Feed wild dolphins at dusk.",
+      "at": [
+        -27.18,
+        153.373
+      ]
+    },
+    "NSI": {
+      "name": "North Stradbroke Island",
+      "icon": "🏖️",
+      "blurb": "Straddie, an island of surf beaches.",
+      "at": [
+        -27.43,
+        153.51
+      ]
+    },
+    "GOR": {
+      "name": "Gorge walk and whales",
+      "icon": "🐋",
+      "blurb": "A headland walk with whales passing in winter.",
+      "at": [
+        -27.417,
+        153.548
+      ]
+    },
+    "COC": {
+      "name": "Coochiemudlo",
+      "icon": "🏝️",
+      "blurb": "A small island in Moreton Bay.",
+      "at": [
+        -27.565,
+        153.33
+      ]
+    },
+    "GOL": {
+      "name": "Gold Coast",
+      "icon": "🏄",
+      "blurb": "A coastline of surf beaches.",
+      "at": [
+        -28.0167,
+        153.4
+      ]
+    },
+    "SUR": {
+      "name": "Surfers Paradise",
+      "icon": "🏙️",
+      "blurb": "Surf beach and high-rises.",
+      "at": [
+        -28.0023,
+        153.4145
+      ]
+    },
+    "THE": {
+      "name": "Theme parks",
+      "icon": "🎢",
+      "blurb": "Dreamworld, Sea World and Movie World.",
+      "at": [
+        -27.91,
+        153.315
+      ]
+    },
+    "SPR": {
+      "name": "Springbrook natural bridge glowworms",
+      "icon": "✨",
+      "blurb": "A cave arch lit by glowworms.",
+      "at": [
+        -28.23,
+        153.27
+      ]
+    },
+    "LAM": {
+      "name": "Lamington O'Reilly's",
+      "icon": "🌿",
+      "blurb": "Rainforest treetop walks and parrots.",
+      "at": [
+        -28.23,
+        153.135
+      ]
+    },
+    "TAM": {
+      "name": "Tamborine Mountain",
+      "icon": "🍷",
+      "blurb": "A mountain of wineries and rainforest.",
+      "at": [
+        -27.93,
+        153.19
+      ]
+    },
+    "GLA": {
+      "name": "Glass House Mountains",
+      "icon": "⛰️",
+      "blurb": "Volcanic peaks rising from the plain.",
+      "at": [
+        -26.9,
+        152.92
+      ]
+    },
+    "AUS": {
+      "name": "Australia Zoo",
+      "icon": "🐊",
+      "blurb": "Steve Irwin's zoo.",
+      "at": [
+        -26.837,
+        152.963
+      ]
+    },
+    "NOO": {
+      "name": "Noosa",
+      "icon": "🌴",
+      "blurb": "A stylish beach town.",
+      "at": [
+        -26.392,
+        153.09
+      ]
+    },
+    "EUM": {
+      "name": "Eumundi markets",
+      "icon": "🧺",
+      "blurb": "A big craft market in the hinterland.",
+      "at": [
+        -26.479,
+        152.953
+      ]
+    },
+    "BYR": {
+      "name": "Byron Bay",
+      "icon": "🌊",
+      "blurb": "A surf town and the mainland's most easterly point.",
+      "at": [
+        -28.6474,
+        153.602
+      ]
+    },
+    "BNE": {
+      "name": "Brisbane Airport",
+      "icon": "✈️",
+      "blurb": "Brisbane's airport.",
+      "at": [
+        -27.3842,
+        153.1175
+      ]
+    },
+    "$CYC": {
+      "name": "CityCat ferry",
+      "icon": "⛴️",
+      "blurb": "Fast catamarans on the river."
+    },
+    "$TRN": {
+      "name": "Citytrain",
+      "icon": "🚆",
+      "blurb": "Suburban trains."
+    },
+    "$GLI": {
+      "name": "G:link tram",
+      "icon": "🚋",
+      "blurb": "The Gold Coast tram."
+    },
+    "$FER": {
+      "name": "Ferry to the islands",
+      "icon": "⛴️",
+      "blurb": "Ferries to the bay islands."
+    }
+  }
+}

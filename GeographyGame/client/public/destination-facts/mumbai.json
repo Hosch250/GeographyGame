@@ -1,0 +1,535 @@
+{
+  "deck": "mumbai",
+  "title": "Mumbai",
+  "tiles": {
+    "GOI": {
+      "name": "Gateway of India",
+      "icon": "🏛️",
+      "blurb": "A basalt arch on the harbour, built for King George V's 1911 visit.",
+      "at": [
+        18.922,
+        72.8347
+      ]
+    },
+    "TAJ": {
+      "name": "Taj Mahal Palace",
+      "icon": "🏨",
+      "blurb": "A domed 1903 palace hotel facing the Gateway.",
+      "at": [
+        18.9217,
+        72.8332
+      ]
+    },
+    "COL": {
+      "name": "Colaba Causeway",
+      "icon": "🛍️",
+      "blurb": "A busy street of stalls.",
+      "at": [
+        18.915,
+        72.827
+      ]
+    },
+    "LEO": {
+      "name": "Leopold Café",
+      "icon": "🍺",
+      "blurb": "A café from 1871.",
+      "at": [
+        18.9228,
+        72.8316
+      ]
+    },
+    "CSM": {
+      "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "icon": "🏺",
+      "blurb": "Indian art and history.",
+      "at": [
+        18.9269,
+        72.8326
+      ]
+    },
+    "NGM": {
+      "name": "National Gallery of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Modern Indian art.",
+      "at": [
+        18.9264,
+        72.8317
+      ]
+    },
+    "KAL": {
+      "name": "Kala Ghoda",
+      "icon": "🎨",
+      "blurb": "An art district.",
+      "at": [
+        18.9285,
+        72.832
+      ]
+    },
+    "KGF": {
+      "name": "Kala Ghoda Arts Festival",
+      "icon": "🎭",
+      "blurb": "An arts festival.",
+      "at": [
+        18.928,
+        72.8325
+      ]
+    },
+    "CST": {
+      "name": "Chhatrapati Shivaji Terminus",
+      "icon": "🚉",
+      "blurb": "A Victorian Gothic station.",
+      "at": [
+        18.9398,
+        72.8355
+      ]
+    },
+    "UNI": {
+      "name": "University of Mumbai clock tower",
+      "icon": "🕰️",
+      "blurb": "Rajabai clock tower.",
+      "at": [
+        18.929,
+        72.831
+      ]
+    },
+    "FLO": {
+      "name": "Flora Fountain",
+      "icon": "⛲",
+      "blurb": "A carved fountain.",
+      "at": [
+        18.932,
+        72.832
+      ]
+    },
+    "HOR": {
+      "name": "Horniman Circle",
+      "icon": "🌳",
+      "blurb": "A colonial garden.",
+      "at": [
+        18.933,
+        72.835
+      ]
+    },
+    "MAR": {
+      "name": "Marine Drive at sunset",
+      "icon": "🌅",
+      "blurb": "The Queen's Necklace at dusk.",
+      "at": [
+        18.944,
+        72.823
+      ]
+    },
+    "CHO": {
+      "name": "Chowpatty Beach bhel puri",
+      "icon": "🥗",
+      "blurb": "Bhel puri on the beach.",
+      "at": [
+        18.955,
+        72.814
+      ]
+    },
+    "MAL": {
+      "name": "Malabar Hill and the Hanging Gardens",
+      "icon": "🌳",
+      "blurb": "Hilltop gardens.",
+      "at": [
+        18.956,
+        72.805
+      ]
+    },
+    "BAN": {
+      "name": "Banganga Tank",
+      "icon": "🛕",
+      "blurb": "An ancient water tank.",
+      "at": [
+        18.945,
+        72.794
+      ]
+    },
+    "HAJ": {
+      "name": "Haji Ali Dargah",
+      "icon": "🕌",
+      "blurb": "A mosque on a causeway.",
+      "at": [
+        18.9827,
+        72.8089
+      ]
+    },
+    "MAH": {
+      "name": "Mahalaxmi Temple",
+      "icon": "🛕",
+      "blurb": "A goddess temple.",
+      "at": [
+        18.977,
+        72.806
+      ]
+    },
+    "DHO": {
+      "name": "Dhobi Ghat",
+      "icon": "👕",
+      "blurb": "An open-air laundry.",
+      "at": [
+        18.983,
+        72.825
+      ]
+    },
+    "MAN": {
+      "name": "Mani Bhavan, Gandhi's house",
+      "icon": "🕊️",
+      "blurb": "Gandhi's house.",
+      "at": [
+        18.96,
+        72.811
+      ]
+    },
+    "CRA": {
+      "name": "Crawford Market",
+      "icon": "🧺",
+      "blurb": "A colonial market.",
+      "at": [
+        18.947,
+        72.834
+      ]
+    },
+    "CHB": {
+      "name": "Chor Bazaar",
+      "icon": "🛍️",
+      "blurb": "Thieves' market.",
+      "at": [
+        18.96,
+        72.828
+      ]
+    },
+    "MOH": {
+      "name": "Mohammed Ali Road iftar food",
+      "icon": "🍢",
+      "blurb": "Ramadan food street.",
+      "at": [
+        18.957,
+        72.833
+      ]
+    },
+    "ZAV": {
+      "name": "Zaveri Bazaar",
+      "icon": "💍",
+      "blurb": "Jewelry market.",
+      "at": [
+        18.95,
+        72.832
+      ]
+    },
+    "DHA": {
+      "name": "Dharavi tour",
+      "icon": "🏘️",
+      "blurb": "A vast slum industry.",
+      "at": [
+        19.04,
+        72.855
+      ]
+    },
+    "SID": {
+      "name": "Siddhivinayak Temple",
+      "icon": "🛕",
+      "blurb": "A Ganesh temple.",
+      "at": [
+        19.017,
+        72.83
+      ]
+    },
+    "WOR": {
+      "name": "Worli Sea Face",
+      "icon": "🌊",
+      "blurb": "A sea promenade.",
+      "at": [
+        19.01,
+        72.815
+      ]
+    },
+    "SEA": {
+      "name": "Bandra-Worli Sea Link",
+      "icon": "🌉",
+      "blurb": "A cable-stayed bridge.",
+      "at": [
+        19.038,
+        72.818
+      ]
+    },
+    "BSA": {
+      "name": "Bandra street art",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        19.055,
+        72.833
+      ]
+    },
+    "BAD": {
+      "name": "Bandstand and Mannat",
+      "icon": "⭐",
+      "blurb": "Shah Rukh Khan's house.",
+      "at": [
+        19.046,
+        72.82
+      ]
+    },
+    "MTM": {
+      "name": "Mount Mary Church",
+      "icon": "⛪",
+      "blurb": "A hilltop church.",
+      "at": [
+        19.047,
+        72.822
+      ]
+    },
+    "JUH": {
+      "name": "Juhu Beach",
+      "icon": "🏖️",
+      "blurb": "A busy beach.",
+      "at": [
+        19.099,
+        72.827
+      ]
+    },
+    "BOL": {
+      "name": "Bollywood studio tour",
+      "icon": "🎬",
+      "blurb": "Film City.",
+      "at": [
+        19.16,
+        72.88
+      ]
+    },
+    "FIL": {
+      "name": "Bollywood film in a single-screen cinema",
+      "icon": "🍿",
+      "blurb": "A Bollywood movie.",
+      "at": [
+        18.955,
+        72.82
+      ]
+    },
+    "PRI": {
+      "name": "Prithvi Theatre",
+      "icon": "🎭",
+      "blurb": "A theater.",
+      "at": [
+        19.105,
+        72.827
+      ]
+    },
+    "ISK": {
+      "name": "ISKCON Juhu",
+      "icon": "🛕",
+      "blurb": "A Krishna temple.",
+      "at": [
+        19.113,
+        72.827
+      ]
+    },
+    "SGN": {
+      "name": "Sanjay Gandhi National Park",
+      "icon": "🐆",
+      "blurb": "Leopards in the city.",
+      "at": [
+        19.23,
+        72.87
+      ]
+    },
+    "KAN": {
+      "name": "Kanheri Caves",
+      "icon": "🕳️",
+      "blurb": "Buddhist caves.",
+      "at": [
+        19.206,
+        72.907
+      ]
+    },
+    "GLO": {
+      "name": "Global Vipassana Pagoda",
+      "icon": "🛕",
+      "blurb": "A golden pagoda.",
+      "at": [
+        19.228,
+        72.807
+      ]
+    },
+    "VAD": {
+      "name": "Vada pav",
+      "icon": "🍔",
+      "blurb": "Potato fritter bun.",
+      "at": [
+        18.94,
+        72.835
+      ]
+    },
+    "PAV": {
+      "name": "Pav bhaji",
+      "icon": "🍞",
+      "blurb": "Vegetable curry with buns.",
+      "at": [
+        18.955,
+        72.815
+      ]
+    },
+    "IRA": {
+      "name": "Irani café",
+      "icon": "☕",
+      "blurb": "Bun maska and chai.",
+      "at": [
+        18.935,
+        72.833
+      ]
+    },
+    "DAB": {
+      "name": "Dabbawalas at lunchtime",
+      "icon": "🍱",
+      "blurb": "Lunchbox couriers.",
+      "at": [
+        18.939,
+        72.835
+      ]
+    },
+    "CRI": {
+      "name": "Cricket at Wankhede",
+      "icon": "🏏",
+      "blurb": "Cricket.",
+      "at": [
+        18.9389,
+        72.8258
+      ]
+    },
+    "GAN": {
+      "name": "Ganesh Chaturthi",
+      "icon": "🐘",
+      "blurb": "Ganesh festival.",
+      "at": [
+        18.956,
+        72.815
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar",
+      "icon": "🍸",
+      "blurb": "Rooftop bars.",
+      "at": [
+        19,
+        72.825
+      ]
+    },
+    "ELE": {
+      "name": "Elephanta Caves",
+      "icon": "🗿",
+      "blurb": "Shiva cave temples.",
+      "at": [
+        18.9633,
+        72.9315
+      ]
+    },
+    "LON": {
+      "name": "Lonavala",
+      "icon": "⛰️",
+      "blurb": "A hill station.",
+      "at": [
+        18.75,
+        73.41
+      ]
+    },
+    "KAR": {
+      "name": "Karla Caves",
+      "icon": "🕳️",
+      "blurb": "Buddhist caves.",
+      "at": [
+        18.783,
+        73.471
+      ]
+    },
+    "MAT": {
+      "name": "Matheran toy train",
+      "icon": "🚂",
+      "blurb": "A toy train hill station.",
+      "at": [
+        18.987,
+        73.27
+      ]
+    },
+    "ALI": {
+      "name": "Alibaug",
+      "icon": "🏖️",
+      "blurb": "A beach town.",
+      "at": [
+        18.641,
+        72.872
+      ]
+    },
+    "MUR": {
+      "name": "Murud-Janjira fort",
+      "icon": "🏰",
+      "blurb": "A sea fort.",
+      "at": [
+        18.3,
+        72.964
+      ]
+    },
+    "NAS": {
+      "name": "Nashik wineries",
+      "icon": "🍷",
+      "blurb": "Vineyards.",
+      "at": [
+        20,
+        73.79
+      ]
+    },
+    "AJA": {
+      "name": "Ajanta Caves",
+      "icon": "🎨",
+      "blurb": "Painted caves.",
+      "at": [
+        20.5519,
+        75.7033
+      ]
+    },
+    "ELL": {
+      "name": "Ellora Caves",
+      "icon": "🛕",
+      "blurb": "Rock-cut temples.",
+      "at": [
+        20.0268,
+        75.1771
+      ]
+    },
+    "BOM": {
+      "name": "Mumbai Airport",
+      "icon": "✈️",
+      "blurb": "Mumbai's airport.",
+      "at": [
+        19.0896,
+        72.8656
+      ]
+    },
+    "$LOC": {
+      "name": "Local train",
+      "icon": "🚆",
+      "blurb": "Local trains."
+    },
+    "$FER": {
+      "name": "Ferry from the Gateway",
+      "icon": "⛴️",
+      "blurb": "Ferries."
+    },
+    "$MET": {
+      "name": "Mumbai Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$KAA": {
+      "name": "Kaali-peeli taxi",
+      "icon": "🚕",
+      "blurb": "Black-and-yellow taxis."
+    },
+    "$RIC": {
+      "name": "Auto-rickshaw",
+      "icon": "🛺",
+      "blurb": "Three-wheelers."
+    }
+  }
+}

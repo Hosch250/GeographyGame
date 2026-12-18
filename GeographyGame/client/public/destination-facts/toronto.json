@@ -1,0 +1,517 @@
+{
+  "deck": "toronto",
+  "title": "Toronto",
+  "tiles": {
+    "CNT": {
+      "name": "CN Tower",
+      "icon": "🗼",
+      "blurb": "A 553-meter tower with a glass floor over Lake Ontario.",
+      "at": [
+        43.6426,
+        -79.3871
+      ]
+    },
+    "EDG": {
+      "name": "CN Tower EdgeWalk",
+      "icon": "🧗",
+      "blurb": "A harnessed walk around the tower's outer ledge.",
+      "at": [
+        43.6427,
+        -79.387
+      ]
+    },
+    "RIP": {
+      "name": "Ripley's Aquarium",
+      "icon": "🦈",
+      "blurb": "Aquarium with a shark tunnel.",
+      "at": [
+        43.6424,
+        -79.386
+      ]
+    },
+    "ROG": {
+      "name": "Rogers Centre Blue Jays game",
+      "icon": "⚾",
+      "blurb": "Baseball.",
+      "at": [
+        43.6414,
+        -79.3894
+      ]
+    },
+    "HFC": {
+      "name": "Harbourfront Centre",
+      "icon": "🎭",
+      "blurb": "Lakefront arts.",
+      "at": [
+        43.6387,
+        -79.3817
+      ]
+    },
+    "SUG": {
+      "name": "Sugar Beach",
+      "icon": "🏖️",
+      "blurb": "Pink umbrellas.",
+      "at": [
+        43.643,
+        -79.366
+      ]
+    },
+    "ISL": {
+      "name": "Toronto Islands",
+      "icon": "🏝️",
+      "blurb": "Islands.",
+      "at": [
+        43.6205,
+        -79.378
+      ]
+    },
+    "CEN": {
+      "name": "Centre Island bikes and Centreville",
+      "icon": "🚲",
+      "blurb": "Bikes and rides.",
+      "at": [
+        43.62,
+        -79.375
+      ]
+    },
+    "SKY": {
+      "name": "Skyline view from Ward's Island",
+      "icon": "🌃",
+      "blurb": "Skyline view.",
+      "at": [
+        43.63,
+        -79.354
+      ]
+    },
+    "STL": {
+      "name": "St Lawrence Market",
+      "icon": "🧺",
+      "blurb": "Food market.",
+      "at": [
+        43.6487,
+        -79.3716
+      ]
+    },
+    "DIS": {
+      "name": "Distillery District",
+      "icon": "🏭",
+      "blurb": "Victorian district.",
+      "at": [
+        43.6503,
+        -79.3596
+      ]
+    },
+    "HOC": {
+      "name": "Hockey Hall of Fame",
+      "icon": "🏒",
+      "blurb": "Hockey hall.",
+      "at": [
+        43.6473,
+        -79.3772
+      ]
+    },
+    "LEA": {
+      "name": "Maple Leafs game",
+      "icon": "🏒",
+      "blurb": "Hockey game.",
+      "at": [
+        43.6435,
+        -79.3791
+      ]
+    },
+    "RAP": {
+      "name": "Raptors game",
+      "icon": "🏀",
+      "blurb": "Basketball.",
+      "at": [
+        43.6436,
+        -79.379
+      ]
+    },
+    "CIT": {
+      "name": "Nathan Phillips Square and City Hall",
+      "icon": "🏛️",
+      "blurb": "City Hall.",
+      "at": [
+        43.6525,
+        -79.3839
+      ]
+    },
+    "PAT": {
+      "name": "PATH underground",
+      "icon": "🚶",
+      "blurb": "Underground walkways.",
+      "at": [
+        43.648,
+        -79.381
+      ]
+    },
+    "EAT": {
+      "name": "Eaton Centre",
+      "icon": "🛍️",
+      "blurb": "Mall.",
+      "at": [
+        43.6544,
+        -79.3807
+      ]
+    },
+    "ROY": {
+      "name": "Roy Thomson Hall concert",
+      "icon": "🎻",
+      "blurb": "Concert hall.",
+      "at": [
+        43.6466,
+        -79.3863
+      ]
+    },
+    "MIR": {
+      "name": "Mirvish theatre show",
+      "icon": "🎭",
+      "blurb": "Theatre.",
+      "at": [
+        43.647,
+        -79.389
+      ]
+    },
+    "GRF": {
+      "name": "Graffiti Alley",
+      "icon": "🎨",
+      "blurb": "Graffiti alley.",
+      "at": [
+        43.648,
+        -79.4
+      ]
+    },
+    "ROM": {
+      "name": "Royal Ontario Museum",
+      "icon": "🦕",
+      "blurb": "Museum.",
+      "at": [
+        43.6677,
+        -79.3948
+      ]
+    },
+    "AGO": {
+      "name": "Art Gallery of Ontario",
+      "icon": "🖼️",
+      "blurb": "Art gallery.",
+      "at": [
+        43.6536,
+        -79.3925
+      ]
+    },
+    "BAT": {
+      "name": "Bata Shoe Museum",
+      "icon": "👞",
+      "blurb": "Shoe museum.",
+      "at": [
+        43.6672,
+        -79.4
+      ]
+    },
+    "GAR": {
+      "name": "Gardiner Museum",
+      "icon": "🏺",
+      "blurb": "Ceramics.",
+      "at": [
+        43.668,
+        -79.3935
+      ]
+    },
+    "ALI": {
+      "name": "Aga Khan Museum",
+      "icon": "🕌",
+      "blurb": "Islamic art.",
+      "at": [
+        43.7253,
+        -79.332
+      ]
+    },
+    "ONT": {
+      "name": "Ontario Science Centre",
+      "icon": "🔬",
+      "blurb": "Science centre.",
+      "at": [
+        43.7165,
+        -79.339
+      ]
+    },
+    "KEN": {
+      "name": "Kensington Market",
+      "icon": "🧺",
+      "blurb": "Bohemian market.",
+      "at": [
+        43.6547,
+        -79.4005
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown on Spadina",
+      "icon": "🏮",
+      "blurb": "Chinatown.",
+      "at": [
+        43.653,
+        -79.398
+      ]
+    },
+    "QWW": {
+      "name": "Queen West",
+      "icon": "🛍️",
+      "blurb": "Hip strip.",
+      "at": [
+        43.647,
+        -79.41
+      ]
+    },
+    "OSS": {
+      "name": "Ossington bars",
+      "icon": "🍸",
+      "blurb": "Bars.",
+      "at": [
+        43.648,
+        -79.42
+      ]
+    },
+    "YRK": {
+      "name": "Yorkville",
+      "icon": "🛍️",
+      "blurb": "Luxury shops.",
+      "at": [
+        43.671,
+        -79.393
+      ]
+    },
+    "LIT": {
+      "name": "Little Italy",
+      "icon": "🍝",
+      "blurb": "Little Italy.",
+      "at": [
+        43.655,
+        -79.415
+      ]
+    },
+    "GRK": {
+      "name": "Greektown on the Danforth",
+      "icon": "🥙",
+      "blurb": "Greektown.",
+      "at": [
+        43.678,
+        -79.35
+      ]
+    },
+    "LES": {
+      "name": "Leslieville brunch",
+      "icon": "🥞",
+      "blurb": "Brunch.",
+      "at": [
+        43.662,
+        -79.333
+      ]
+    },
+    "CHU": {
+      "name": "Church-Wellesley Village",
+      "icon": "🏳️‍🌈",
+      "blurb": "The Village.",
+      "at": [
+        43.665,
+        -79.381
+      ]
+    },
+    "PEA": {
+      "name": "Peameal bacon sandwich",
+      "icon": "🥪",
+      "blurb": "Bacon sandwich.",
+      "at": [
+        43.6488,
+        -79.3718
+      ]
+    },
+    "CAS": {
+      "name": "Casa Loma",
+      "icon": "🏰",
+      "blurb": "A castle.",
+      "at": [
+        43.678,
+        -79.4094
+      ]
+    },
+    "SPA": {
+      "name": "Spadina House",
+      "icon": "🏠",
+      "blurb": "Historic house.",
+      "at": [
+        43.679,
+        -79.408
+      ]
+    },
+    "HIP": {
+      "name": "High Park cherry blossoms",
+      "icon": "🌸",
+      "blurb": "Cherry blossoms.",
+      "at": [
+        43.6465,
+        -79.4637
+      ]
+    },
+    "BLU": {
+      "name": "Scarborough Bluffs",
+      "icon": "🌊",
+      "blurb": "White cliffs.",
+      "at": [
+        43.706,
+        -79.233
+      ]
+    },
+    "BRK": {
+      "name": "Evergreen Brick Works",
+      "icon": "🧱",
+      "blurb": "Brickworks park.",
+      "at": [
+        43.685,
+        -79.365
+      ]
+    },
+    "BCH": {
+      "name": "The Beaches boardwalk",
+      "icon": "🏖️",
+      "blurb": "Boardwalk.",
+      "at": [
+        43.668,
+        -79.297
+      ]
+    },
+    "ZOO": {
+      "name": "Toronto Zoo",
+      "icon": "🦒",
+      "blurb": "Zoo.",
+      "at": [
+        43.8177,
+        -79.1859
+      ]
+    },
+    "TMR": {
+      "name": "Toronto Music Garden",
+      "icon": "🎶",
+      "blurb": "Music garden.",
+      "at": [
+        43.637,
+        -79.394
+      ]
+    },
+    "NIA": {
+      "name": "Niagara Falls",
+      "icon": "💦",
+      "blurb": "The falls.",
+      "at": [
+        43.0828,
+        -79.0742
+      ]
+    },
+    "HOR": {
+      "name": "Hornblower boat to the falls",
+      "icon": "🛳️",
+      "blurb": "Falls boat.",
+      "at": [
+        43.09,
+        -79.071
+      ]
+    },
+    "NOL": {
+      "name": "Niagara-on-the-Lake wineries",
+      "icon": "🍷",
+      "blurb": "Wineries.",
+      "at": [
+        43.255,
+        -79.071
+      ]
+    },
+    "JOU": {
+      "name": "Journey Behind the Falls",
+      "icon": "💦",
+      "blurb": "Behind the falls.",
+      "at": [
+        43.079,
+        -79.079
+      ]
+    },
+    "STR": {
+      "name": "Stratford Festival",
+      "icon": "🎭",
+      "blurb": "Theatre festival.",
+      "at": [
+        43.37,
+        -80.982
+      ]
+    },
+    "ELO": {
+      "name": "Elora Gorge",
+      "icon": "🏞️",
+      "blurb": "A gorge.",
+      "at": [
+        43.683,
+        -80.44
+      ]
+    },
+    "ALG": {
+      "name": "Algonquin Park",
+      "icon": "🛶",
+      "blurb": "Canoe park.",
+      "at": [
+        45.55,
+        -78.5
+      ]
+    },
+    "PEC": {
+      "name": "Prince Edward County",
+      "icon": "🍷",
+      "blurb": "Wine and dunes.",
+      "at": [
+        43.98,
+        -77.2
+      ]
+    },
+    "WON": {
+      "name": "Canada's Wonderland",
+      "icon": "🎢",
+      "blurb": "Theme park.",
+      "at": [
+        43.843,
+        -79.539
+      ]
+    },
+    "YYZ": {
+      "name": "Pearson Airport",
+      "icon": "✈️",
+      "blurb": "Toronto's airport.",
+      "at": [
+        43.6777,
+        -79.6248
+      ]
+    },
+    "$TTC": {
+      "name": "TTC subway",
+      "icon": "🚇",
+      "blurb": "Subway."
+    },
+    "$STC": {
+      "name": "Streetcar",
+      "icon": "🚋",
+      "blurb": "Streetcar."
+    },
+    "$FER": {
+      "name": "Island ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$UPX": {
+      "name": "UP Express",
+      "icon": "🚆",
+      "blurb": "Airport train."
+    },
+    "$GOT": {
+      "name": "GO Train",
+      "icon": "🚆",
+      "blurb": "GO Train."
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "deck": "budapest",
+  "title": "Budapest",
+  "tiles": {
+    "CAS": {
+      "name": "Buda Castle",
+      "icon": "🏰",
+      "blurb": "The royal palace on Castle Hill, rebuilt after every war since the Middle Ages.",
+      "at": [
+        47.4962,
+        19.0399
+      ]
+    },
+    "NGH": {
+      "name": "Hungarian National Gallery",
+      "icon": "🖼️",
+      "blurb": "Hungarian art from medieval altars to the 20th century, in the palace.",
+      "at": [
+        47.4958,
+        19.0405
+      ]
+    },
+    "FIS": {
+      "name": "Fisherman's Bastion",
+      "icon": "🏰",
+      "blurb": "Fairytale turrets and terraces with the best view of Parliament.",
+      "at": [
+        47.5022,
+        19.0348
+      ]
+    },
+    "MAT": {
+      "name": "Matthias Church",
+      "icon": "⛪",
+      "blurb": "A Gothic church with a roof of colorful Zsolnay tiles, where kings were crowned.",
+      "at": [
+        47.5019,
+        19.0342
+      ]
+    },
+    "LAB": {
+      "name": "Labyrinth under the castle",
+      "icon": "🕳️",
+      "blurb": "Caves and cellars beneath the castle district.",
+      "at": [
+        47.499,
+        19.034
+      ]
+    },
+    "HRC": {
+      "name": "Hospital in the Rock",
+      "icon": "🏥",
+      "blurb": "A secret hospital and nuclear bunker in the caves.",
+      "at": [
+        47.499,
+        19.032
+      ]
+    },
+    "SAN": {
+      "name": "Sándor Palace guard change",
+      "icon": "💂",
+      "blurb": "The changing of the guard at the president's palace.",
+      "at": [
+        47.4975,
+        19.0395
+      ]
+    },
+    "RUS": {
+      "name": "Ruszwurm cake",
+      "icon": "🍰",
+      "blurb": "A café selling cakes since 1827.",
+      "at": [
+        47.503,
+        19.033
+      ]
+    },
+    "CIT": {
+      "name": "Citadella and Liberty Statue",
+      "icon": "🗽",
+      "blurb": "A fortress and the Liberty Statue on Gellért Hill.",
+      "at": [
+        47.4867,
+        19.0475
+      ]
+    },
+    "GEL": {
+      "name": "Gellért Baths",
+      "icon": "♨️",
+      "blurb": "Art Nouveau thermal baths of mosaics and columns.",
+      "at": [
+        47.4837,
+        19.052
+      ]
+    },
+    "RUD": {
+      "name": "Rudas Baths rooftop pool",
+      "icon": "🛁",
+      "blurb": "Ottoman baths of 1550 with a rooftop pool.",
+      "at": [
+        47.4895,
+        19.05
+      ]
+    },
+    "CAV": {
+      "name": "Gellért Hill Cave Church",
+      "icon": "⛪",
+      "blurb": "A church inside a cave in Gellért Hill.",
+      "at": [
+        47.4845,
+        19.0505
+      ]
+    },
+    "KIR": {
+      "name": "Király Baths",
+      "icon": "🕌",
+      "blurb": "Turkish baths under an Ottoman dome.",
+      "at": [
+        47.512,
+        19.038
+      ]
+    },
+    "PAR": {
+      "name": "Parliament tour",
+      "icon": "🏛️",
+      "blurb": "The Gothic Revival parliament on the Danube, guarding the Holy Crown.",
+      "at": [
+        47.507,
+        19.0457
+      ]
+    },
+    "SHO": {
+      "name": "Shoes on the Danube Bank",
+      "icon": "👞",
+      "blurb": "Iron shoes remembering Jews shot into the river in 1944–45.",
+      "at": [
+        47.504,
+        19.045
+      ]
+    },
+    "BAS": {
+      "name": "St Stephen's Basilica",
+      "icon": "⛪",
+      "blurb": "Budapest's largest church, holding the mummified hand of St Stephen.",
+      "at": [
+        47.5009,
+        19.0539
+      ]
+    },
+    "BDM": {
+      "name": "Basilica dome",
+      "icon": "🌄",
+      "blurb": "Climb to the dome for views over the city.",
+      "at": [
+        47.501,
+        19.0541
+      ]
+    },
+    "LIB": {
+      "name": "Liberty Square",
+      "icon": "🏛️",
+      "blurb": "A square of grand banks and a Soviet war memorial.",
+      "at": [
+        47.504,
+        19.05
+      ]
+    },
+    "GRE": {
+      "name": "Gresham Palace",
+      "icon": "🏨",
+      "blurb": "An Art Nouveau palace facing the Chain Bridge.",
+      "at": [
+        47.499,
+        19.047
+      ]
+    },
+    "GMH": {
+      "name": "Great Market Hall",
+      "icon": "🌶️",
+      "blurb": "A grand market hall of paprika, salami and lángos.",
+      "at": [
+        47.487,
+        19.058
+      ]
+    },
+    "VAC": {
+      "name": "Váci utca",
+      "icon": "🛍️",
+      "blurb": "The main pedestrian shopping street.",
+      "at": [
+        47.493,
+        19.054
+      ]
+    },
+    "VOR": {
+      "name": "Vörösmarty Square and Gerbeaud",
+      "icon": "🍰",
+      "blurb": "A square with the famous Gerbeaud café.",
+      "at": [
+        47.497,
+        19.051
+      ]
+    },
+    "INN": {
+      "name": "Inner City Parish Church",
+      "icon": "⛪",
+      "blurb": "Pest's oldest church.",
+      "at": [
+        47.492,
+        19.053
+      ]
+    },
+    "DOH": {
+      "name": "Dohány Street Synagogue",
+      "icon": "🕍",
+      "blurb": "Europe's largest synagogue, with a weeping willow memorial.",
+      "at": [
+        47.4958,
+        19.0606
+      ]
+    },
+    "RUI": {
+      "name": "Szimpla Kert ruin bar",
+      "icon": "🍻",
+      "blurb": "The original ruin bar, in a crumbling apartment building.",
+      "at": [
+        47.4968,
+        19.0632
+      ]
+    },
+    "GOZ": {
+      "name": "Gozsdu Courtyard",
+      "icon": "🍸",
+      "blurb": "A passage of bars and restaurants.",
+      "at": [
+        47.498,
+        19.059
+      ]
+    },
+    "KAZ": {
+      "name": "Kazinczy Street street food",
+      "icon": "🌭",
+      "blurb": "Street food courtyards in the Jewish quarter.",
+      "at": [
+        47.4975,
+        19.062
+      ]
+    },
+    "STR": {
+      "name": "Street art walk",
+      "icon": "🎨",
+      "blurb": "Murals on the walls of the seventh district.",
+      "at": [
+        47.499,
+        19.064
+      ]
+    },
+    "AND": {
+      "name": "Andrássy Avenue",
+      "icon": "🌳",
+      "blurb": "A grand avenue of mansions, a UNESCO site.",
+      "at": [
+        47.505,
+        19.063
+      ]
+    },
+    "OPE": {
+      "name": "Hungarian State Opera",
+      "icon": "🎭",
+      "blurb": "A neo-Renaissance opera house.",
+      "at": [
+        47.5026,
+        19.0583
+      ]
+    },
+    "TER": {
+      "name": "House of Terror",
+      "icon": "🕯️",
+      "blurb": "A museum in the former secret police headquarters.",
+      "at": [
+        47.5068,
+        19.0646
+      ]
+    },
+    "HER": {
+      "name": "Heroes' Square",
+      "icon": "🗿",
+      "blurb": "Statues of the chieftains who founded Hungary.",
+      "at": [
+        47.5148,
+        19.0778
+      ]
+    },
+    "SZE": {
+      "name": "Széchenyi Baths",
+      "icon": "♨️",
+      "blurb": "Europe's largest medicinal baths, with chess players in the pool.",
+      "at": [
+        47.5186,
+        19.0815
+      ]
+    },
+    "SPA": {
+      "name": "Széchenyi night sparty",
+      "icon": "🎉",
+      "blurb": "A late-night party in the thermal pools.",
+      "at": [
+        47.5188,
+        19.0818
+      ]
+    },
+    "VAJ": {
+      "name": "Vajdahunyad Castle",
+      "icon": "🏰",
+      "blurb": "A castle combining Hungary's architectural styles.",
+      "at": [
+        47.515,
+        19.082
+      ]
+    },
+    "FIN": {
+      "name": "Museum of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "European masters in a neoclassical museum.",
+      "at": [
+        47.5157,
+        19.0763
+      ]
+    },
+    "ZOO": {
+      "name": "Budapest Zoo",
+      "icon": "🐘",
+      "blurb": "One of the oldest zoos, with Art Nouveau buildings.",
+      "at": [
+        47.518,
+        19.078
+      ]
+    },
+    "ICE": {
+      "name": "City Park ice rink",
+      "icon": "⛸️",
+      "blurb": "A large outdoor ice rink in winter.",
+      "at": [
+        47.514,
+        19.081
+      ]
+    },
+    "HOM": {
+      "name": "House of Music",
+      "icon": "🎶",
+      "blurb": "A museum of music under a leafy roof.",
+      "at": [
+        47.516,
+        19.075
+      ]
+    },
+    "CRU": {
+      "name": "Danube night cruise",
+      "icon": "🛳️",
+      "blurb": "The lit Parliament and bridges from the river.",
+      "at": [
+        47.499,
+        19.045
+      ]
+    },
+    "MAR": {
+      "name": "Margaret Island",
+      "icon": "🌳",
+      "blurb": "A car-free island park in the Danube.",
+      "at": [
+        47.527,
+        19.047
+      ]
+    },
+    "PAL": {
+      "name": "Palatinus Baths",
+      "icon": "🏊",
+      "blurb": "An outdoor thermal pool on Margaret Island.",
+      "at": [
+        47.53,
+        19.047
+      ]
+    },
+    "CHB": {
+      "name": "Chain Bridge",
+      "icon": "🌉",
+      "blurb": "The first permanent bridge between Buda and Pest.",
+      "at": [
+        47.499,
+        19.044
+      ]
+    },
+    "AQU": {
+      "name": "Óbuda and Aquincum ruins",
+      "icon": "🏛️",
+      "blurb": "Ruins of a Roman city.",
+      "at": [
+        47.564,
+        19.049
+      ]
+    },
+    "GOU": {
+      "name": "Goulash and lángos",
+      "icon": "🍲",
+      "blurb": "Paprika soup and fried dough with sour cream.",
+      "at": [
+        47.498,
+        19.058
+      ]
+    },
+    "TOK": {
+      "name": "Tokaji wine tasting",
+      "icon": "🍷",
+      "blurb": "Sweet golden wine of Tokaj.",
+      "at": [
+        47.497,
+        19.056
+      ]
+    },
+    "PAP": {
+      "name": "Paprika and Unicum",
+      "icon": "🌶️",
+      "blurb": "Paprika and a bitter herbal liqueur.",
+      "at": [
+        47.487,
+        19.06
+      ]
+    },
+    "NYG": {
+      "name": "New York Café",
+      "icon": "☕",
+      "blurb": "One of the world's most beautiful cafés.",
+      "at": [
+        47.4985,
+        19.07
+      ]
+    },
+    "CHR": {
+      "name": "Children's Railway",
+      "icon": "🚂",
+      "blurb": "A forest railway run by children.",
+      "at": [
+        47.515,
+        18.98
+      ]
+    },
+    "ELI": {
+      "name": "Elizabeth Lookout",
+      "icon": "🗼",
+      "blurb": "A lookout tower on the city's highest hill.",
+      "at": [
+        47.518,
+        18.96
+      ]
+    },
+    "MEM": {
+      "name": "Memento Park",
+      "icon": "🗿",
+      "blurb": "A park of Communist-era statues.",
+      "at": [
+        47.426,
+        18.998
+      ]
+    },
+    "SZT": {
+      "name": "Szentendre",
+      "icon": "🎨",
+      "blurb": "An artists' town of Serbian churches.",
+      "at": [
+        47.669,
+        19.075
+      ]
+    },
+    "VIS": {
+      "name": "Visegrád",
+      "icon": "🏰",
+      "blurb": "A castle above the Danube Bend.",
+      "at": [
+        47.792,
+        18.982
+      ]
+    },
+    "ESZ": {
+      "name": "Esztergom Basilica",
+      "icon": "⛪",
+      "blurb": "Hungary's largest church.",
+      "at": [
+        47.798,
+        18.74
+      ]
+    },
+    "GOD": {
+      "name": "Gödöllő Palace",
+      "icon": "👑",
+      "blurb": "Empress Sisi's favorite palace.",
+      "at": [
+        47.596,
+        19.357
+      ]
+    },
+    "BAL": {
+      "name": "Lake Balaton",
+      "icon": "⛵",
+      "blurb": "Central Europe's largest lake.",
+      "at": [
+        46.91,
+        17.89
+      ]
+    },
+    "EGE": {
+      "name": "Eger",
+      "icon": "🍷",
+      "blurb": "A Baroque town of Bull's Blood wine.",
+      "at": [
+        47.9025,
+        20.3772
+      ]
+    },
+    "HEV": {
+      "name": "Lake Hévíz thermal lake",
+      "icon": "♨️",
+      "blurb": "The world's largest swimmable thermal lake.",
+      "at": [
+        46.79,
+        17.19
+      ]
+    },
+    "BUD": {
+      "name": "Budapest Airport",
+      "icon": "✈️",
+      "blurb": "Budapest's airport.",
+      "at": [
+        47.4369,
+        19.2556
+      ]
+    },
+    "$MET": {
+      "name": "Metro Line 1",
+      "icon": "🚇",
+      "blurb": "Continental Europe's oldest underground line."
+    },
+    "$TRM": {
+      "name": "Tram 2",
+      "icon": "🚋",
+      "blurb": "A tram along the Danube."
+    },
+    "$FUN": {
+      "name": "Castle Hill funicular",
+      "icon": "🚞",
+      "blurb": "A funicular up to the castle."
+    },
+    "$BOA": {
+      "name": "BKK river boat",
+      "icon": "🛥️",
+      "blurb": "River boats."
+    },
+    "$HEV": {
+      "name": "HÉV suburban train",
+      "icon": "🚆",
+      "blurb": "Suburban trains to Szentendre."
+    }
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "deck": "cartagena",
+  "title": "Cartagena",
+  "tiles": {
+    "WAL": {
+      "name": "Sunset on the city walls",
+      "icon": "🌅",
+      "blurb": "Eleven kilometers of colonial stone walls, walked at sunset as the sea breeze picks up.",
+      "at": [
+        10.426,
+        -75.55
+      ]
+    },
+    "CLO": {
+      "name": "Clock Tower",
+      "icon": "🕰️",
+      "blurb": "The yellow clock tower gate, the main entrance to the walled city.",
+      "at": [
+        10.4228,
+        -75.5497
+      ]
+    },
+    "COC": {
+      "name": "Plaza de los Coches",
+      "icon": "🏛️",
+      "blurb": "The former slave market square, now lined with sweet stalls.",
+      "at": [
+        10.4232,
+        -75.5502
+      ]
+    },
+    "SDO": {
+      "name": "Plaza Santo Domingo and the Botero",
+      "icon": "🗿",
+      "blurb": "A lively square with Botero's reclining woman.",
+      "at": [
+        10.4247,
+        -75.5527
+      ]
+    },
+    "CAT": {
+      "name": "Cartagena Cathedral",
+      "icon": "⛪",
+      "blurb": "A 16th-century cathedral, damaged by Francis Drake's cannons.",
+      "at": [
+        10.4255,
+        -75.5513
+      ]
+    },
+    "SPC": {
+      "name": "San Pedro Claver church",
+      "icon": "⛪",
+      "blurb": "The church of the Jesuit who ministered to enslaved Africans.",
+      "at": [
+        10.422,
+        -75.552
+      ]
+    },
+    "INQ": {
+      "name": "Palace of the Inquisition",
+      "icon": "⚖️",
+      "blurb": "A baroque palace where the Spanish Inquisition held trials.",
+      "at": [
+        10.4233,
+        -75.5517
+      ]
+    },
+    "GOL": {
+      "name": "Gold Museum",
+      "icon": "🥇",
+      "blurb": "A free museum of Zenú gold work.",
+      "at": [
+        10.4236,
+        -75.5512
+      ]
+    },
+    "BOL": {
+      "name": "Plaza Bolívar",
+      "icon": "🌳",
+      "blurb": "A shady square of palenqueras and street dancers.",
+      "at": [
+        10.4239,
+        -75.5515
+      ]
+    },
+    "NAV": {
+      "name": "Naval Museum",
+      "icon": "⚓",
+      "blurb": "The city's naval history and its pirate sieges.",
+      "at": [
+        10.4215,
+        -75.5515
+      ]
+    },
+    "CAF": {
+      "name": "Café del Mar on the walls",
+      "icon": "🍹",
+      "blurb": "A bar on the bastion for sunset cocktails.",
+      "at": [
+        10.4248,
+        -75.5545
+      ]
+    },
+    "PAL": {
+      "name": "Palenquera fruit sellers",
+      "icon": "🍉",
+      "blurb": "Women in bright dresses selling fruit from bowls on their heads.",
+      "at": [
+        10.4245,
+        -75.5505
+      ]
+    },
+    "COD": {
+      "name": "Las Bóvedas",
+      "icon": "🛍️",
+      "blurb": "Old dungeons in the walls, now craft shops.",
+      "at": [
+        10.429,
+        -75.547
+      ]
+    },
+    "SDG": {
+      "name": "San Diego neighborhood",
+      "icon": "🏘️",
+      "blurb": "A quiet quarter of bougainvillea balconies.",
+      "at": [
+        10.428,
+        -75.549
+      ]
+    },
+    "GGM": {
+      "name": "Gabriel García Márquez's house",
+      "icon": "📚",
+      "blurb": "The writer's house by the walls.",
+      "at": [
+        10.427,
+        -75.548
+      ]
+    },
+    "CAR": {
+      "name": "Horse carriage at night",
+      "icon": "🐴",
+      "blurb": "A horse-drawn carriage through the old town at night.",
+      "at": [
+        10.424,
+        -75.549
+      ]
+    },
+    "EMR": {
+      "name": "Emerald shop",
+      "icon": "💎",
+      "blurb": "Colombia's famous emeralds.",
+      "at": [
+        10.425,
+        -75.552
+      ]
+    },
+    "GET": {
+      "name": "Getsemaní street art",
+      "icon": "🎨",
+      "blurb": "A neighborhood of murals, umbrellas and flags.",
+      "at": [
+        10.42,
+        -75.547
+      ]
+    },
+    "TRI": {
+      "name": "Plaza de la Trinidad at night",
+      "icon": "⛪",
+      "blurb": "A church square that fills with street food and music at night.",
+      "at": [
+        10.4195,
+        -75.5465
+      ]
+    },
+    "SAL": {
+      "name": "Salsa at Café Havana",
+      "icon": "💃",
+      "blurb": "A Cuban-style bar of live salsa bands.",
+      "at": [
+        10.421,
+        -75.5455
+      ]
+    },
+    "CAL": {
+      "name": "Callejón Angosto",
+      "icon": "🏮",
+      "blurb": "A narrow alley of umbrellas and street art.",
+      "at": [
+        10.4205,
+        -75.5475
+      ]
+    },
+    "STR": {
+      "name": "Street food tour",
+      "icon": "🍢",
+      "blurb": "Arepas, patacones and fresh juices on the street.",
+      "at": [
+        10.4215,
+        -75.548
+      ]
+    },
+    "SFE": {
+      "name": "Castillo San Felipe",
+      "icon": "🏰",
+      "blurb": "The largest Spanish fortress in the Americas.",
+      "at": [
+        10.4227,
+        -75.5394
+      ]
+    },
+    "POP": {
+      "name": "La Popa monastery",
+      "icon": "⛪",
+      "blurb": "A monastery on the city's highest hill.",
+      "at": [
+        10.417,
+        -75.525
+      ]
+    },
+    "TUN": {
+      "name": "San Felipe tunnels",
+      "icon": "🕳️",
+      "blurb": "Tunnels beneath the fortress.",
+      "at": [
+        10.4225,
+        -75.539
+      ]
+    },
+    "BOC": {
+      "name": "Bocagrande",
+      "icon": "🏙️",
+      "blurb": "A peninsula of high-rises and beaches.",
+      "at": [
+        10.4,
+        -75.553
+      ]
+    },
+    "MAN": {
+      "name": "Manga mansions",
+      "icon": "🏡",
+      "blurb": "An island neighborhood of early 20th-century mansions.",
+      "at": [
+        10.413,
+        -75.535
+      ]
+    },
+    "BAZ": {
+      "name": "Bazurto Market",
+      "icon": "🐟",
+      "blurb": "A chaotic local market of fish and fruit.",
+      "at": [
+        10.41,
+        -75.52
+      ]
+    },
+    "CEV": {
+      "name": "Ceviche and arepas de huevo",
+      "icon": "🦐",
+      "blurb": "Coastal ceviche and fried egg-stuffed arepas.",
+      "at": [
+        10.423,
+        -75.548
+      ]
+    },
+    "RUM": {
+      "name": "Rum tasting",
+      "icon": "🥃",
+      "blurb": "A tasting of Colombian rum.",
+      "at": [
+        10.425,
+        -75.55
+      ]
+    },
+    "COO": {
+      "name": "Colombian cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn coastal Colombian cooking.",
+      "at": [
+        10.421,
+        -75.546
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate workshop",
+      "icon": "🍫",
+      "blurb": "Make chocolate from Colombian cacao.",
+      "at": [
+        10.4245,
+        -75.553
+      ]
+    },
+    "COF": {
+      "name": "Coffee tasting",
+      "icon": "☕",
+      "blurb": "A tasting of Colombian coffee.",
+      "at": [
+        10.426,
+        -75.551
+      ]
+    },
+    "ROS": {
+      "name": "Rosario Islands",
+      "icon": "🏝️",
+      "blurb": "Coral islands of a national park.",
+      "at": [
+        10.18,
+        -75.75
+      ]
+    },
+    "BAR": {
+      "name": "Playa Blanca, Barú",
+      "icon": "🏖️",
+      "blurb": "A white sand beach on the Barú peninsula.",
+      "at": [
+        10.24,
+        -75.61
+      ]
+    },
+    "CHL": {
+      "name": "Cholón party boat",
+      "icon": "🎉",
+      "blurb": "A party of boats in a lagoon.",
+      "at": [
+        10.2,
+        -75.62
+      ]
+    },
+    "TIE": {
+      "name": "Tierra Bomba",
+      "icon": "🏝️",
+      "blurb": "An island beach across the bay.",
+      "at": [
+        10.36,
+        -75.58
+      ]
+    },
+    "PLA": {
+      "name": "Bioluminescent plankton",
+      "icon": "✨",
+      "blurb": "A night swim in glowing plankton.",
+      "at": [
+        10.19,
+        -75.74
+      ]
+    },
+    "SBR": {
+      "name": "San Bernardo Islands",
+      "icon": "🏝️",
+      "blurb": "Remote islands with the world's most crowded island.",
+      "at": [
+        9.77,
+        -75.85
+      ]
+    },
+    "ISP": {
+      "name": "Isla del Pirata",
+      "icon": "🏴‍☠️",
+      "blurb": "A tiny island of hammocks.",
+      "at": [
+        10.17,
+        -75.76
+      ]
+    },
+    "TOT": {
+      "name": "Totumo mud volcano",
+      "icon": "🌋",
+      "blurb": "Float in a warm mud volcano.",
+      "at": [
+        10.74,
+        -75.24
+      ]
+    },
+    "LAB": {
+      "name": "La Boquilla mangroves",
+      "icon": "🛶",
+      "blurb": "A canoe through the mangroves.",
+      "at": [
+        10.46,
+        -75.49
+      ]
+    },
+    "SAP": {
+      "name": "San Basilio de Palenque",
+      "icon": "🥁",
+      "blurb": "The first free African town in the Americas.",
+      "at": [
+        10.1,
+        -75.2
+      ]
+    },
+    "AVI": {
+      "name": "Aviary National Park",
+      "icon": "🦜",
+      "blurb": "An aviary of Colombian birds on Barú.",
+      "at": [
+        10.23,
+        -75.6
+      ]
+    },
+    "MOM": {
+      "name": "Mompox",
+      "icon": "🏘️",
+      "blurb": "A colonial river town.",
+      "at": [
+        9.242,
+        -74.426
+      ]
+    },
+    "BAQ": {
+      "name": "Barranquilla",
+      "icon": "🎭",
+      "blurb": "The carnival city.",
+      "at": [
+        10.9685,
+        -74.7813
+      ]
+    },
+    "SMA": {
+      "name": "Santa Marta",
+      "icon": "🌊",
+      "blurb": "South America's oldest surviving Spanish city.",
+      "at": [
+        11.2408,
+        -74.199
+      ]
+    },
+    "TAY": {
+      "name": "Tayrona National Park",
+      "icon": "🏝️",
+      "blurb": "Jungle beaches between mountains and sea.",
+      "at": [
+        11.31,
+        -74.03
+      ]
+    },
+    "CTG": {
+      "name": "Rafael Núñez Airport",
+      "icon": "✈️",
+      "blurb": "Cartagena's airport.",
+      "at": [
+        10.4424,
+        -75.513
+      ]
+    },
+    "$CHI": {
+      "name": "Chiva party bus",
+      "icon": "🚌",
+      "blurb": "Open-sided party buses with music."
+    },
+    "$LAN": {
+      "name": "Lancha speedboat",
+      "icon": "🚤",
+      "blurb": "Speedboats to the islands."
+    },
+    "$TRC": {
+      "name": "TransCaribe bus",
+      "icon": "🚌",
+      "blurb": "The city's rapid bus."
+    },
+    "$BER": {
+      "name": "Berlinas shuttle to Santa Marta",
+      "icon": "🚐",
+      "blurb": "Shuttle vans along the coast."
+    }
+  }
+}

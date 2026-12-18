@@ -6,8 +6,8 @@ export const meta = {
   className: 'EdinburghDeck',
   title: 'Edinburgh',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -56,17 +56,17 @@ export const areas = {
   ],
   stockbridgeAndTheNorth: [
     ['STO', 'Stockbridge Sunday market', 0.5, 2, 'am'],
-    ['CIR', 'Circus Lane', 0.5, 2],
+    ['CIR', 'Circus Lane', 0.5, 1],
   ],
   leith: [
-    ['BRI', 'Royal Yacht Britannia', 0.5, 2],
+    ['BRI', 'Royal Yacht Britannia', 0.5, 1],
     ['SHO', 'The Shore seafood', 0.5, 2, 'pm'],
-    ['LEI', 'Leith distillery', 0.5, 2],
+    ['LEI', 'Leith distillery', 0.5, 1],
   ],
   foodAndDrink: [
-    ['HAG', 'Haggis, neeps and tatties', 0.5, 2, 'pm'],
-    ['CEI', 'Ceilidh dance', 0.5, 2, 'pm'],
-    ['PUB', 'Folk music pub', 0.5, 2, 'pm'],
+    ['HAG', 'Haggis, neeps and tatties', 0.5, 1, 'pm'],
+    ['CEI', 'Ceilidh dance', 0.5, 1, 'pm'],
+    ['PUB', 'Folk music pub', 0.5, 1, 'pm'],
   ],
   coastAndHills: [
     ['POR', 'Portobello beach', 0.5, 2],

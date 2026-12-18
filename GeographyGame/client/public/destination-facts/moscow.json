@@ -1,0 +1,494 @@
+{
+  "deck": "moscow",
+  "title": "Moscow",
+  "tiles": {
+    "RSQ": {
+      "name": "Red Square",
+      "icon": "🏛️",
+      "blurb": "The cobbled square between the Kremlin walls and GUM.",
+      "at": [
+        55.7539,
+        37.6208
+      ]
+    },
+    "BAS": {
+      "name": "St Basil's Cathedral",
+      "icon": "⛪",
+      "blurb": "Onion domes swirled in candy colors, built for Ivan the Terrible.",
+      "at": [
+        55.7525,
+        37.6231
+      ]
+    },
+    "KRE": {
+      "name": "The Kremlin",
+      "icon": "🏰",
+      "blurb": "The red-walled fortress at the heart of Russian power.",
+      "at": [
+        55.752,
+        37.6175
+      ]
+    },
+    "ARM": {
+      "name": "Kremlin Armoury",
+      "icon": "👑",
+      "blurb": "Fabergé eggs, crowns and carriages.",
+      "at": [
+        55.7495,
+        37.613
+      ]
+    },
+    "DIA": {
+      "name": "Diamond Fund",
+      "icon": "💎",
+      "blurb": "Crown jewels.",
+      "at": [
+        55.7497,
+        37.6135
+      ]
+    },
+    "CAT": {
+      "name": "Cathedral Square",
+      "icon": "⛪",
+      "blurb": "Golden-domed cathedrals.",
+      "at": [
+        55.751,
+        37.617
+      ]
+    },
+    "LEN": {
+      "name": "Lenin's Mausoleum",
+      "icon": "⚰️",
+      "blurb": "Lenin's embalmed body.",
+      "at": [
+        55.7537,
+        37.6198
+      ]
+    },
+    "GUM": {
+      "name": "GUM department store",
+      "icon": "🛍️",
+      "blurb": "A glass-roofed arcade.",
+      "at": [
+        55.7546,
+        37.6215
+      ]
+    },
+    "HIS": {
+      "name": "State Historical Museum",
+      "icon": "🏛️",
+      "blurb": "A red museum.",
+      "at": [
+        55.7553,
+        37.6178
+      ]
+    },
+    "TOM": {
+      "name": "Tomb of the Unknown Soldier",
+      "icon": "🔥",
+      "blurb": "An eternal flame.",
+      "at": [
+        55.7546,
+        37.6159
+      ]
+    },
+    "ZAR": {
+      "name": "Zaryadye Park and its floating bridge",
+      "icon": "🌉",
+      "blurb": "A park with a cantilevered bridge.",
+      "at": [
+        55.751,
+        37.628
+      ]
+    },
+    "KAZ": {
+      "name": "Kazan Cathedral",
+      "icon": "⛪",
+      "blurb": "A rebuilt cathedral.",
+      "at": [
+        55.7555,
+        37.6195
+      ]
+    },
+    "BOL": {
+      "name": "Bolshoi Theatre ballet",
+      "icon": "🩰",
+      "blurb": "World-famous ballet.",
+      "at": [
+        55.7601,
+        37.6186
+      ]
+    },
+    "TVE": {
+      "name": "Tverskaya Street",
+      "icon": "🛍️",
+      "blurb": "The main street.",
+      "at": [
+        55.764,
+        37.606
+      ]
+    },
+    "ELI": {
+      "name": "Eliseyev Grocery",
+      "icon": "🛒",
+      "blurb": "An opulent grocery.",
+      "at": [
+        55.764,
+        37.605
+      ]
+    },
+    "ARB": {
+      "name": "Arbat Street",
+      "icon": "🚶",
+      "blurb": "A pedestrian street.",
+      "at": [
+        55.75,
+        37.592
+      ]
+    },
+    "PUS": {
+      "name": "Pushkin Museum of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "European art.",
+      "at": [
+        55.7475,
+        37.605
+      ]
+    },
+    "CHR": {
+      "name": "Cathedral of Christ the Saviour",
+      "icon": "⛪",
+      "blurb": "A rebuilt golden cathedral.",
+      "at": [
+        55.7446,
+        37.6055
+      ]
+    },
+    "TRE": {
+      "name": "Tretyakov Gallery",
+      "icon": "🖼️",
+      "blurb": "Russian art.",
+      "at": [
+        55.7414,
+        37.6208
+      ]
+    },
+    "NTG": {
+      "name": "New Tretyakov and Muzeon park",
+      "icon": "🗿",
+      "blurb": "Soviet statue park.",
+      "at": [
+        55.735,
+        37.607
+      ]
+    },
+    "GOR": {
+      "name": "Gorky Park",
+      "icon": "🌳",
+      "blurb": "A riverside park.",
+      "at": [
+        55.7298,
+        37.601
+      ]
+    },
+    "GAR": {
+      "name": "Garage Museum",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        55.7275,
+        37.601
+      ]
+    },
+    "RCT": {
+      "name": "Red October chocolate factory district",
+      "icon": "🍫",
+      "blurb": "Bars in a chocolate factory.",
+      "at": [
+        55.741,
+        37.609
+      ]
+    },
+    "PAT": {
+      "name": "Patriarch's Ponds",
+      "icon": "🦢",
+      "blurb": "Master and Margarita's pond.",
+      "at": [
+        55.7635,
+        37.5925
+      ]
+    },
+    "BUL": {
+      "name": "Bulgakov House",
+      "icon": "🐈‍⬛",
+      "blurb": "Bulgakov's apartment.",
+      "at": [
+        55.7665,
+        37.5935
+      ]
+    },
+    "CHI": {
+      "name": "Chistye Prudy",
+      "icon": "🛶",
+      "blurb": "Clean Ponds.",
+      "at": [
+        55.762,
+        37.645
+      ]
+    },
+    "MET": {
+      "name": "Metro station tour",
+      "icon": "🚇",
+      "blurb": "Palaces underground.",
+      "at": [
+        55.757,
+        37.615
+      ]
+    },
+    "KOM": {
+      "name": "Komsomolskaya station",
+      "icon": "🚇",
+      "blurb": "A baroque station.",
+      "at": [
+        55.776,
+        37.655
+      ]
+    },
+    "PLR": {
+      "name": "Ploshchad Revolyutsii station",
+      "icon": "🐕",
+      "blurb": "Rub the dog's nose for luck.",
+      "at": [
+        55.7567,
+        37.622
+      ]
+    },
+    "SPA": {
+      "name": "Sparrow Hills and Moscow State University",
+      "icon": "🌄",
+      "blurb": "A Stalinist skyscraper.",
+      "at": [
+        55.7031,
+        37.5302
+      ]
+    },
+    "NOV": {
+      "name": "Novodevichy Convent",
+      "icon": "⛪",
+      "blurb": "A convent.",
+      "at": [
+        55.7262,
+        37.5562
+      ]
+    },
+    "VDN": {
+      "name": "VDNKh",
+      "icon": "🚀",
+      "blurb": "Soviet exhibition park.",
+      "at": [
+        55.8264,
+        37.6377
+      ]
+    },
+    "COS": {
+      "name": "Cosmonautics Museum",
+      "icon": "🚀",
+      "blurb": "Space museum.",
+      "at": [
+        55.8225,
+        37.64
+      ]
+    },
+    "OST": {
+      "name": "Ostankino Tower",
+      "icon": "🗼",
+      "blurb": "A TV tower.",
+      "at": [
+        55.8197,
+        37.6117
+      ]
+    },
+    "IZM": {
+      "name": "Izmailovo Kremlin market",
+      "icon": "🪆",
+      "blurb": "Souvenir market.",
+      "at": [
+        55.7945,
+        37.749
+      ]
+    },
+    "KOL": {
+      "name": "Kolomenskoye",
+      "icon": "⛪",
+      "blurb": "A royal estate.",
+      "at": [
+        55.6676,
+        37.6708
+      ]
+    },
+    "TSA": {
+      "name": "Tsaritsyno",
+      "icon": "🏰",
+      "blurb": "A Gothic palace.",
+      "at": [
+        55.6156,
+        37.682
+      ]
+    },
+    "KUS": {
+      "name": "Kuskovo",
+      "icon": "🏰",
+      "blurb": "An estate.",
+      "at": [
+        55.735,
+        37.809
+      ]
+    },
+    "MCI": {
+      "name": "Moscow City skyscrapers",
+      "icon": "🏙️",
+      "blurb": "Glass towers.",
+      "at": [
+        55.749,
+        37.539
+      ]
+    },
+    "SAN": {
+      "name": "Sanduny banya",
+      "icon": "🧖",
+      "blurb": "A grand bathhouse.",
+      "at": [
+        55.765,
+        37.625
+      ]
+    },
+    "BLI": {
+      "name": "Blini",
+      "icon": "🥞",
+      "blurb": "Pancakes.",
+      "at": [
+        55.758,
+        37.62
+      ]
+    },
+    "PEL": {
+      "name": "Pelmeni",
+      "icon": "🥟",
+      "blurb": "Dumplings.",
+      "at": [
+        55.76,
+        37.618
+      ]
+    },
+    "VOD": {
+      "name": "Vodka tasting",
+      "icon": "🥃",
+      "blurb": "Vodka.",
+      "at": [
+        55.759,
+        37.616
+      ]
+    },
+    "CIR": {
+      "name": "Moscow Circus",
+      "icon": "🎪",
+      "blurb": "Circus.",
+      "at": [
+        55.77,
+        37.638
+      ]
+    },
+    "SER": {
+      "name": "Sergiev Posad",
+      "icon": "⛪",
+      "blurb": "A monastery.",
+      "at": [
+        56.31,
+        38.13
+      ]
+    },
+    "VLA": {
+      "name": "Vladimir",
+      "icon": "⛪",
+      "blurb": "A white cathedral.",
+      "at": [
+        56.129,
+        40.407
+      ]
+    },
+    "SUZ": {
+      "name": "Suzdal",
+      "icon": "⛪",
+      "blurb": "A town of churches.",
+      "at": [
+        56.428,
+        40.449
+      ]
+    },
+    "ROS": {
+      "name": "Rostov Veliky",
+      "icon": "🏰",
+      "blurb": "A lakeside kremlin.",
+      "at": [
+        57.185,
+        39.415
+      ]
+    },
+    "KLN": {
+      "name": "Klin, Tchaikovsky's house",
+      "icon": "🎹",
+      "blurb": "Tchaikovsky's house.",
+      "at": [
+        56.33,
+        36.72
+      ]
+    },
+    "BOR": {
+      "name": "Borodino",
+      "icon": "⚔️",
+      "blurb": "The 1812 battlefield.",
+      "at": [
+        55.52,
+        35.82
+      ]
+    },
+    "YAS": {
+      "name": "Yasnaya Polyana, Tolstoy's estate",
+      "icon": "📖",
+      "blurb": "Tolstoy's estate.",
+      "at": [
+        54.071,
+        37.526
+      ]
+    },
+    "SVO": {
+      "name": "Sheremetyevo Airport",
+      "icon": "✈️",
+      "blurb": "Moscow's airport.",
+      "at": [
+        55.9726,
+        37.4146
+      ]
+    },
+    "$MET": {
+      "name": "Moscow Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$SAP": {
+      "name": "Sapsan to St Petersburg",
+      "icon": "🚄",
+      "blurb": "Fast train."
+    },
+    "$BOA": {
+      "name": "Moskva River boat",
+      "icon": "🛥️",
+      "blurb": "River boats."
+    },
+    "$TSB": {
+      "name": "Trans-Siberian from Yaroslavsky Station",
+      "icon": "🚂",
+      "blurb": "Trans-Siberian."
+    }
+  }
+}

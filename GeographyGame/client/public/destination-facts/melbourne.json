@@ -1,0 +1,508 @@
+{
+  "deck": "melbourne",
+  "title": "Melbourne",
+  "tiles": {
+    "FED": {
+      "name": "Federation Square",
+      "icon": "🏛️",
+      "blurb": "Melbourne's angular civic square.",
+      "at": [
+        -37.818,
+        144.9691
+      ]
+    },
+    "FLI": {
+      "name": "Flinders Street Station",
+      "icon": "🚉",
+      "blurb": "A yellow station with clocks.",
+      "at": [
+        -37.8183,
+        144.9671
+      ]
+    },
+    "HOS": {
+      "name": "Hosier Lane street art",
+      "icon": "🎨",
+      "blurb": "A laneway covered in graffiti.",
+      "at": [
+        -37.8163,
+        144.9693
+      ]
+    },
+    "DEG": {
+      "name": "Degraves Street coffee",
+      "icon": "☕",
+      "blurb": "A lane of espresso bars.",
+      "at": [
+        -37.817,
+        144.966
+      ]
+    },
+    "LAN": {
+      "name": "Laneways and arcades walk",
+      "icon": "🚶",
+      "blurb": "Hidden lanes and arcades.",
+      "at": [
+        -37.815,
+        144.965
+      ]
+    },
+    "ROY": {
+      "name": "Royal Arcade",
+      "icon": "🛍️",
+      "blurb": "Australia's oldest arcade.",
+      "at": [
+        -37.8143,
+        144.9643
+      ]
+    },
+    "SLV": {
+      "name": "State Library Victoria",
+      "icon": "📚",
+      "blurb": "A domed reading room.",
+      "at": [
+        -37.8098,
+        144.9652
+      ]
+    },
+    "OGL": {
+      "name": "Old Melbourne Gaol",
+      "icon": "⛓️",
+      "blurb": "Where Ned Kelly was hanged.",
+      "at": [
+        -37.8078,
+        144.9653
+      ]
+    },
+    "QVM": {
+      "name": "Queen Victoria Market",
+      "icon": "🧺",
+      "blurb": "A huge open-air market.",
+      "at": [
+        -37.8076,
+        144.9568
+      ]
+    },
+    "QVN": {
+      "name": "Queen Victoria night market",
+      "icon": "🌙",
+      "blurb": "Summer night market.",
+      "at": [
+        -37.807,
+        144.957
+      ]
+    },
+    "CHI": {
+      "name": "Chinatown dumplings",
+      "icon": "🥟",
+      "blurb": "Dumplings.",
+      "at": [
+        -37.8115,
+        144.968
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar",
+      "icon": "🍸",
+      "blurb": "Rooftop bars.",
+      "at": [
+        -37.813,
+        144.966
+      ]
+    },
+    "ACM": {
+      "name": "ACMI screen museum",
+      "icon": "🎬",
+      "blurb": "Screen culture.",
+      "at": [
+        -37.8176,
+        144.969
+      ]
+    },
+    "EUR": {
+      "name": "Melbourne Skydeck",
+      "icon": "🏙️",
+      "blurb": "A glass box sky deck.",
+      "at": [
+        -37.8215,
+        144.9645
+      ]
+    },
+    "NGV": {
+      "name": "NGV International",
+      "icon": "🖼️",
+      "blurb": "A gallery with a water wall.",
+      "at": [
+        -37.8226,
+        144.9689
+      ]
+    },
+    "ART": {
+      "name": "Arts Centre performance",
+      "icon": "🎭",
+      "blurb": "A spire theater.",
+      "at": [
+        -37.821,
+        144.9685
+      ]
+    },
+    "CRN": {
+      "name": "Crown casino fire show",
+      "icon": "🔥",
+      "blurb": "Fireballs on the river.",
+      "at": [
+        -37.823,
+        144.958
+      ]
+    },
+    "YAR": {
+      "name": "Yarra River cruise",
+      "icon": "🛥️",
+      "blurb": "River cruise.",
+      "at": [
+        -37.82,
+        144.965
+      ]
+    },
+    "MCG": {
+      "name": "MCG and the sports museum",
+      "icon": "🏟️",
+      "blurb": "Australia's sporting cathedral.",
+      "at": [
+        -37.82,
+        144.9834
+      ]
+    },
+    "AFL": {
+      "name": "AFL footy at the MCG",
+      "icon": "🏉",
+      "blurb": "Aussie rules.",
+      "at": [
+        -37.8198,
+        144.983
+      ]
+    },
+    "TEN": {
+      "name": "Rod Laver Arena tennis",
+      "icon": "🎾",
+      "blurb": "Australian Open.",
+      "at": [
+        -37.8216,
+        144.9785
+      ]
+    },
+    "BOT": {
+      "name": "Royal Botanic Gardens",
+      "icon": "🌺",
+      "blurb": "Botanic gardens.",
+      "at": [
+        -37.8304,
+        144.9796
+      ]
+    },
+    "SHR": {
+      "name": "Shrine of Remembrance",
+      "icon": "🏛️",
+      "blurb": "A war memorial.",
+      "at": [
+        -37.8305,
+        144.9734
+      ]
+    },
+    "FIT": {
+      "name": "Fitzroy Gardens and Cooks' Cottage",
+      "icon": "🏡",
+      "blurb": "Captain Cook's parents' cottage.",
+      "at": [
+        -37.8145,
+        144.9795
+      ]
+    },
+    "ALB": {
+      "name": "Albert Park lake",
+      "icon": "🏎️",
+      "blurb": "Grand Prix lake.",
+      "at": [
+        -37.8497,
+        144.969
+      ]
+    },
+    "ZOO": {
+      "name": "Melbourne Zoo",
+      "icon": "🦘",
+      "blurb": "A zoo.",
+      "at": [
+        -37.784,
+        144.9515
+      ]
+    },
+    "FTZ": {
+      "name": "Fitzroy's Brunswick Street",
+      "icon": "🎸",
+      "blurb": "Bohemian street.",
+      "at": [
+        -37.798,
+        144.978
+      ]
+    },
+    "COL": {
+      "name": "Collingwood bars",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        -37.803,
+        144.988
+      ]
+    },
+    "CAR": {
+      "name": "Carlton's Lygon Street",
+      "icon": "🍝",
+      "blurb": "Little Italy.",
+      "at": [
+        -37.799,
+        144.967
+      ]
+    },
+    "MUS": {
+      "name": "Melbourne Museum",
+      "icon": "🦕",
+      "blurb": "Melbourne Museum.",
+      "at": [
+        -37.8033,
+        144.9717
+      ]
+    },
+    "REB": {
+      "name": "Royal Exhibition Building",
+      "icon": "🏛️",
+      "blurb": "A UNESCO hall.",
+      "at": [
+        -37.8047,
+        144.9717
+      ]
+    },
+    "RIC": {
+      "name": "Richmond's Victoria Street pho",
+      "icon": "🍜",
+      "blurb": "Vietnamese strip.",
+      "at": [
+        -37.811,
+        145
+      ]
+    },
+    "PRA": {
+      "name": "Prahran Market",
+      "icon": "🧀",
+      "blurb": "Gourmet market.",
+      "at": [
+        -37.846,
+        144.993
+      ]
+    },
+    "CHA": {
+      "name": "Chapel Street",
+      "icon": "🛍️",
+      "blurb": "Fashion street.",
+      "at": [
+        -37.844,
+        144.993
+      ]
+    },
+    "BRU": {
+      "name": "Brunch in Fitzroy",
+      "icon": "🥑",
+      "blurb": "Brunch.",
+      "at": [
+        -37.799,
+        144.979
+      ]
+    },
+    "STK": {
+      "name": "St Kilda pier penguins",
+      "icon": "🐧",
+      "blurb": "Little penguins at dusk.",
+      "at": [
+        -37.868,
+        144.97
+      ]
+    },
+    "LUN": {
+      "name": "Luna Park",
+      "icon": "🎢",
+      "blurb": "A 1912 amusement park.",
+      "at": [
+        -37.8677,
+        144.9766
+      ]
+    },
+    "ACL": {
+      "name": "Acland Street cake shops",
+      "icon": "🍰",
+      "blurb": "Cake shops.",
+      "at": [
+        -37.867,
+        144.979
+      ]
+    },
+    "BRI": {
+      "name": "Brighton bathing boxes",
+      "icon": "🏖️",
+      "blurb": "Colorful huts.",
+      "at": [
+        -37.918,
+        144.987
+      ]
+    },
+    "WIL": {
+      "name": "Williamstown",
+      "icon": "⛵",
+      "blurb": "A seaport village.",
+      "at": [
+        -37.864,
+        144.903
+      ]
+    },
+    "GOR": {
+      "name": "Great Ocean Road",
+      "icon": "🛣️",
+      "blurb": "A coastal drive.",
+      "at": [
+        -38.68,
+        143.39
+      ]
+    },
+    "APO": {
+      "name": "Twelve Apostles",
+      "icon": "🪨",
+      "blurb": "Limestone stacks.",
+      "at": [
+        -38.6662,
+        143.1044
+      ]
+    },
+    "PHI": {
+      "name": "Phillip Island penguin parade",
+      "icon": "🐧",
+      "blurb": "Penguins come ashore.",
+      "at": [
+        -38.51,
+        145.15
+      ]
+    },
+    "YVA": {
+      "name": "Yarra Valley wineries",
+      "icon": "🍷",
+      "blurb": "Wineries.",
+      "at": [
+        -37.66,
+        145.44
+      ]
+    },
+    "HEA": {
+      "name": "Healesville Sanctuary",
+      "icon": "🦘",
+      "blurb": "Native wildlife.",
+      "at": [
+        -37.68,
+        145.53
+      ]
+    },
+    "DAN": {
+      "name": "Dandenong Ranges",
+      "icon": "🌲",
+      "blurb": "Ferny ranges.",
+      "at": [
+        -37.85,
+        145.35
+      ]
+    },
+    "PUF": {
+      "name": "Puffing Billy steam train",
+      "icon": "🚂",
+      "blurb": "A steam train.",
+      "at": [
+        -37.91,
+        145.37
+      ]
+    },
+    "MOR": {
+      "name": "Mornington Peninsula hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        -38.41,
+        144.88
+      ]
+    },
+    "WIS": {
+      "name": "Wilsons Promontory",
+      "icon": "🏖️",
+      "blurb": "Wild coast.",
+      "at": [
+        -39.03,
+        146.32
+      ]
+    },
+    "GRM": {
+      "name": "The Grampians",
+      "icon": "⛰️",
+      "blurb": "Sandstone ranges.",
+      "at": [
+        -37.2,
+        142.4
+      ]
+    },
+    "BAL": {
+      "name": "Ballarat's Sovereign Hill",
+      "icon": "⛏️",
+      "blurb": "A gold rush town.",
+      "at": [
+        -37.576,
+        143.837
+      ]
+    },
+    "HAN": {
+      "name": "Hanging Rock",
+      "icon": "🪨",
+      "blurb": "A mysterious rock.",
+      "at": [
+        -37.414,
+        144.59
+      ]
+    },
+    "MEL": {
+      "name": "Tullamarine Airport",
+      "icon": "✈️",
+      "blurb": "Melbourne's airport.",
+      "at": [
+        -37.669,
+        144.841
+      ]
+    },
+    "$TRM": {
+      "name": "Free tram zone",
+      "icon": "🚋",
+      "blurb": "Free trams."
+    },
+    "$CCT": {
+      "name": "City Circle tram",
+      "icon": "🚋",
+      "blurb": "Heritage tram."
+    },
+    "$VLN": {
+      "name": "V/Line train",
+      "icon": "🚆",
+      "blurb": "Regional trains."
+    },
+    "$FER": {
+      "name": "Ferry to Williamstown",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$SKB": {
+      "name": "SkyBus",
+      "icon": "🚌",
+      "blurb": "Airport bus."
+    }
+  }
+}

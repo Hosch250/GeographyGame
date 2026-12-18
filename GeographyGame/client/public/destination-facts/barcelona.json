@@ -1,0 +1,526 @@
+{
+  "deck": "barcelona",
+  "title": "Barcelona",
+  "tiles": {
+    "SAG": {
+      "name": "Sagrada Família",
+      "icon": "⛪",
+      "blurb": "Gaudí's unfinished basilica, under construction since 1882, its forest of columns lit by stained glass.",
+      "at": [
+        41.4036,
+        2.1744
+      ]
+    },
+    "BAT": {
+      "name": "Casa Batlló",
+      "icon": "🐉",
+      "blurb": "Gaudí's house of bone-like balconies and a roof shaped like a dragon's back.",
+      "at": [
+        41.3916,
+        2.1649
+      ]
+    },
+    "PED": {
+      "name": "La Pedrera (Casa Milà)",
+      "icon": "🌊",
+      "blurb": "Gaudí's wavy stone apartment block, without a single straight wall.",
+      "at": [
+        41.3954,
+        2.1619
+      ]
+    },
+    "ROO": {
+      "name": "La Pedrera rooftop at night",
+      "icon": "🌙",
+      "blurb": "Evening visits among La Pedrera's warrior-like chimneys.",
+      "at": [
+        41.3953,
+        2.162
+      ]
+    },
+    "PDG": {
+      "name": "Passeig de Gràcia shopping",
+      "icon": "🛍️",
+      "blurb": "Barcelona's grand boulevard of Modernista buildings and designer shops.",
+      "at": [
+        41.393,
+        2.164
+      ]
+    },
+    "SPA": {
+      "name": "Sant Pau Art Nouveau site",
+      "icon": "🏥",
+      "blurb": "A hospital complex of tiled pavilions by Domènech i Montaner.",
+      "at": [
+        41.4113,
+        2.1744
+      ]
+    },
+    "AMA": {
+      "name": "Casa Amatller",
+      "icon": "🍫",
+      "blurb": "A chocolatier's house with a stepped Flemish gable, next to Casa Batlló.",
+      "at": [
+        41.3918,
+        2.1647
+      ]
+    },
+    "VIC": {
+      "name": "Casa Vicens",
+      "icon": "🌼",
+      "blurb": "Gaudí's first house, tiled with marigolds.",
+      "at": [
+        41.4035,
+        2.1508
+      ]
+    },
+    "GUE": {
+      "name": "Park Güell",
+      "icon": "🦎",
+      "blurb": "Gaudí's hillside park of mosaic benches, gingerbread houses and a tiled lizard.",
+      "at": [
+        41.4145,
+        2.1527
+      ]
+    },
+    "GRA": {
+      "name": "Gràcia squares",
+      "icon": "☕",
+      "blurb": "A former village of small squares full of bars and terraces.",
+      "at": [
+        41.403,
+        2.157
+      ]
+    },
+    "BUN": {
+      "name": "Bunkers del Carmel at sunset",
+      "icon": "🌅",
+      "blurb": "Civil War anti-aircraft batteries with a 360-degree view of the city.",
+      "at": [
+        41.4192,
+        2.1617
+      ]
+    },
+    "TIB": {
+      "name": "Tibidabo amusement park",
+      "icon": "🎡",
+      "blurb": "A century-old amusement park on the city's highest hill.",
+      "at": [
+        41.4218,
+        2.1188
+      ]
+    },
+    "COL": {
+      "name": "Collserola tower",
+      "icon": "🗼",
+      "blurb": "Norman Foster's telecom tower with an observation deck.",
+      "at": [
+        41.4174,
+        2.1144
+      ]
+    },
+    "CAT": {
+      "name": "Barcelona Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral with a cloister where 13 geese live.",
+      "at": [
+        41.384,
+        2.1762
+      ]
+    },
+    "PSJ": {
+      "name": "Plaça Sant Jaume",
+      "icon": "🏛️",
+      "blurb": "The square of the city hall and the Catalan government.",
+      "at": [
+        41.3826,
+        2.177
+      ]
+    },
+    "MHC": {
+      "name": "Museu d'Història (Roman ruins)",
+      "icon": "🏺",
+      "blurb": "Walk among the excavated streets of Roman Barcino beneath the city.",
+      "at": [
+        41.3842,
+        2.1776
+      ]
+    },
+    "PRE": {
+      "name": "Plaça Reial",
+      "icon": "🌴",
+      "blurb": "An arcaded square of palm trees and lampposts designed by young Gaudí.",
+      "at": [
+        41.38,
+        2.1753
+      ]
+    },
+    "PIC": {
+      "name": "Picasso Museum",
+      "icon": "🎨",
+      "blurb": "Picasso's early work in five medieval palaces.",
+      "at": [
+        41.3852,
+        2.181
+      ]
+    },
+    "SMM": {
+      "name": "Santa Maria del Mar",
+      "icon": "⛪",
+      "blurb": "A soaring Catalan Gothic church built by the city's sailors.",
+      "at": [
+        41.3838,
+        2.182
+      ]
+    },
+    "BOR": {
+      "name": "El Born Cultural Centre",
+      "icon": "🏛️",
+      "blurb": "Excavated streets of 1714 inside an iron market hall.",
+      "at": [
+        41.3856,
+        2.184
+      ]
+    },
+    "PAL": {
+      "name": "Palau de la Música Catalana",
+      "icon": "🎶",
+      "blurb": "A concert hall of stained glass and mosaics, a Modernista jewel.",
+      "at": [
+        41.3875,
+        2.1753
+      ]
+    },
+    "CIU": {
+      "name": "Parc de la Ciutadella",
+      "icon": "⛲",
+      "blurb": "The city's central park, with a monumental fountain and a boating lake.",
+      "at": [
+        41.3881,
+        2.1873
+      ]
+    },
+    "ARC": {
+      "name": "Arc de Triomf",
+      "icon": "🏛️",
+      "blurb": "A red brick arch built for the 1888 World's Fair.",
+      "at": [
+        41.391,
+        2.1806
+      ]
+    },
+    "TAP": {
+      "name": "Tapas crawl",
+      "icon": "🍤",
+      "blurb": "Patatas bravas, croquetas and pan con tomate from bar to bar.",
+      "at": [
+        41.383,
+        2.18
+      ]
+    },
+    "RAM": {
+      "name": "La Rambla",
+      "icon": "🚶",
+      "blurb": "The famous tree-lined promenade from Plaça de Catalunya to the sea.",
+      "at": [
+        41.38,
+        2.173
+      ]
+    },
+    "BOQ": {
+      "name": "La Boqueria market",
+      "icon": "🍓",
+      "blurb": "A market hall of fruit, jamón and seafood counters.",
+      "at": [
+        41.3817,
+        2.1716
+      ]
+    },
+    "MAC": {
+      "name": "MACBA and the skaters",
+      "icon": "🛹",
+      "blurb": "A white modern art museum whose plaza is a skateboarding mecca.",
+      "at": [
+        41.3833,
+        2.1667
+      ]
+    },
+    "LIC": {
+      "name": "Gran Teatre del Liceu",
+      "icon": "🎭",
+      "blurb": "Barcelona's opera house, rebuilt after a fire in 1994.",
+      "at": [
+        41.3806,
+        2.1735
+      ]
+    },
+    "GUP": {
+      "name": "Palau Güell",
+      "icon": "🏰",
+      "blurb": "Gaudí's early mansion for his patron, with a rooftop of colorful chimneys.",
+      "at": [
+        41.3789,
+        2.1742
+      ]
+    },
+    "ABS": {
+      "name": "Absinthe at Bar Marsella",
+      "icon": "🍸",
+      "blurb": "A bar unchanged since 1820, known for its absinthe.",
+      "at": [
+        41.378,
+        2.172
+      ]
+    },
+    "MNA": {
+      "name": "Museu Nacional d'Art de Catalunya",
+      "icon": "🖼️",
+      "blurb": "Romanesque frescoes and Catalan art in a palace on Montjuïc.",
+      "at": [
+        41.3685,
+        2.153
+      ]
+    },
+    "MAG": {
+      "name": "Magic Fountain",
+      "icon": "⛲",
+      "blurb": "A fountain show of light, water and music below the national museum.",
+      "at": [
+        41.3712,
+        2.1517
+      ]
+    },
+    "MIR": {
+      "name": "Fundació Joan Miró",
+      "icon": "🎨",
+      "blurb": "Joan Miró's own foundation of paintings and sculpture.",
+      "at": [
+        41.3685,
+        2.16
+      ]
+    },
+    "CAS": {
+      "name": "Montjuïc Castle",
+      "icon": "🏰",
+      "blurb": "A fortress on Montjuïc with views over the port.",
+      "at": [
+        41.3634,
+        2.166
+      ]
+    },
+    "POB": {
+      "name": "Poble Espanyol",
+      "icon": "🏘️",
+      "blurb": "A village of copies of buildings from all over Spain, built for 1929.",
+      "at": [
+        41.3687,
+        2.1471
+      ]
+    },
+    "OLY": {
+      "name": "Olympic Stadium",
+      "icon": "🏟️",
+      "blurb": "The stadium of the 1992 Olympic Games.",
+      "at": [
+        41.3648,
+        2.1557
+      ]
+    },
+    "CXF": {
+      "name": "CaixaForum",
+      "icon": "🏭",
+      "blurb": "An art center in a Modernista textile factory.",
+      "at": [
+        41.3712,
+        2.1494
+      ]
+    },
+    "BAR": {
+      "name": "Barceloneta beach",
+      "icon": "🏖️",
+      "blurb": "The old fishermen's quarter and its city beach.",
+      "at": [
+        41.3784,
+        2.1925
+      ]
+    },
+    "PAE": {
+      "name": "Paella by the sea",
+      "icon": "🥘",
+      "blurb": "Seafood paella at a beachside restaurant.",
+      "at": [
+        41.38,
+        2.189
+      ]
+    },
+    "AQU": {
+      "name": "Barcelona Aquarium",
+      "icon": "🦈",
+      "blurb": "An aquarium with an 80-meter shark tunnel.",
+      "at": [
+        41.3768,
+        2.1838
+      ]
+    },
+    "CMN": {
+      "name": "Columbus Monument",
+      "icon": "🗽",
+      "blurb": "A column topped by Columbus pointing out to sea.",
+      "at": [
+        41.3758,
+        2.1778
+      ]
+    },
+    "BOG": {
+      "name": "Bogatell beach",
+      "icon": "🏐",
+      "blurb": "A quieter beach of volleyball nets and chiringuitos.",
+      "at": [
+        41.395,
+        2.207
+      ]
+    },
+    "SAI": {
+      "name": "Sailing at sunset",
+      "icon": "⛵",
+      "blurb": "A sailing boat along the coast at sunset.",
+      "at": [
+        41.385,
+        2.2
+      ]
+    },
+    "PNU": {
+      "name": "Poblenou and Rambla del Poblenou",
+      "icon": "🏭",
+      "blurb": "An old industrial district turned tech hub, with a local rambla.",
+      "at": [
+        41.402,
+        2.201
+      ]
+    },
+    "FCB": {
+      "name": "Camp Nou tour",
+      "icon": "⚽",
+      "blurb": "Tour of FC Barcelona's stadium and museum.",
+      "at": [
+        41.3809,
+        2.1228
+      ]
+    },
+    "MAT": {
+      "name": "FC Barcelona match",
+      "icon": "🏟️",
+      "blurb": "A match with Barça's fans.",
+      "at": [
+        41.3805,
+        2.1235
+      ]
+    },
+    "PDB": {
+      "name": "Pedralbes Monastery",
+      "icon": "⛪",
+      "blurb": "A peaceful Gothic monastery with a three-level cloister.",
+      "at": [
+        41.3955,
+        2.1121
+      ]
+    },
+    "MON": {
+      "name": "Montserrat",
+      "icon": "⛰️",
+      "blurb": "A monastery among serrated mountains, home of the Black Madonna.",
+      "at": [
+        41.5933,
+        1.8375
+      ]
+    },
+    "SIT": {
+      "name": "Sitges",
+      "icon": "🏖️",
+      "blurb": "A seaside town of beaches and festivals.",
+      "at": [
+        41.2351,
+        1.811
+      ]
+    },
+    "GIR": {
+      "name": "Girona",
+      "icon": "🏘️",
+      "blurb": "A medieval city of colorful riverside houses.",
+      "at": [
+        41.9794,
+        2.8214
+      ]
+    },
+    "FIG": {
+      "name": "Figueres, the Dalí Museum",
+      "icon": "🥚",
+      "blurb": "Dalí's theater-museum, topped with giant eggs.",
+      "at": [
+        42.268,
+        2.959
+      ]
+    },
+    "PEN": {
+      "name": "Penedès cava cellars",
+      "icon": "🍾",
+      "blurb": "The home of cava, Spain's sparkling wine.",
+      "at": [
+        41.35,
+        1.7
+      ]
+    },
+    "TAR": {
+      "name": "Tarragona Roman ruins",
+      "icon": "🏟️",
+      "blurb": "A Roman amphitheater by the sea.",
+      "at": [
+        41.1189,
+        1.2445
+      ]
+    },
+    "COS": {
+      "name": "Costa Brava coves",
+      "icon": "🏝️",
+      "blurb": "Rocky coves and fishing villages.",
+      "at": [
+        41.85,
+        3.15
+      ]
+    },
+    "BCN": {
+      "name": "El Prat Airport",
+      "icon": "✈️",
+      "blurb": "Barcelona's airport.",
+      "at": [
+        41.2974,
+        2.0833
+      ]
+    },
+    "$MET": {
+      "name": "Metro",
+      "icon": "🚇",
+      "blurb": "Barcelona's metro."
+    },
+    "$FGC": {
+      "name": "FGC train",
+      "icon": "🚆",
+      "blurb": "Catalan trains to Montserrat and the hills."
+    },
+    "$CAB": {
+      "name": "Port cable car",
+      "icon": "🚡",
+      "blurb": "A cable car over the port to Montjuïc."
+    },
+    "$AVE": {
+      "name": "AVE high-speed train from Sants",
+      "icon": "🚄",
+      "blurb": "High-speed trains to Madrid and France."
+    },
+    "$BIC": {
+      "name": "Bicing bike",
+      "icon": "🚲",
+      "blurb": "The city's bike share."
+    }
+  }
+}

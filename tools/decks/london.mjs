@@ -6,13 +6,13 @@ export const meta = {
   className: 'LondonDeck',
   title: 'London',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   westminster: [
-    ['BIG', 'Big Ben and the Houses of Parliament', 0.5, 2],
+    ['BIG', 'Big Ben and the Houses of Parliament', 0.5, 3],
     ['WAB', 'Westminster Abbey', 0.5, 2],
     ['CWR', 'Churchill War Rooms', 0.5, 2],
     ['BUC', 'Buckingham Palace', 0.5, 2],
@@ -27,7 +27,7 @@ export const areas = {
     ['SHO', 'West End show', 0.5, 2, 'pm'],
     ['SOH', 'Soho dinner', 0.5, 2, 'pm'],
     ['CHI', 'Chinatown', 0.5, 2],
-    ['PIC', 'Piccadilly Circus and Fortnum & Mason', 0.5, 2],
+    ['PIC', 'Piccadilly Circus and Fortnum & Mason', 0.5, 3],
     ['TEA', 'Afternoon tea', 0.5, 2, 'pm'],
   ],
   bloomsburyAndKingSCross: [
@@ -45,7 +45,7 @@ export const areas = {
     ['IWM', 'Imperial War Museum', 0.5, 2],
   ],
   theCityAndTheTower: [
-    ['TOW', 'Tower of London and the Crown Jewels', 0.5, 2],
+    ['TOW', 'Tower of London and the Crown Jewels', 0.5, 3],
     ['TBR', 'Tower Bridge walkway', 0.5, 2],
     ['SPC', 'St Paul\'s Cathedral', 0.5, 2],
     ['SKY', 'Sky Garden', 0.5, 2],
@@ -78,17 +78,17 @@ export const areas = {
     ['HCP', 'Hampton Court Palace', 0.5, 2],
   ],
   dayTrips: [
-    ['WIN', 'Windsor Castle', 0.5, 2],
+    ['WIN', 'Windsor Castle', 0.5, 3],
     ['STO', 'Stonehenge', 1, 2],
-    ['BAT', 'Bath', 1, 2],
-    ['OXF', 'Oxford', 1, 2],
+    ['BAT', 'Bath', 1, 3],
+    ['OXF', 'Oxford', 1, 3],
     ['CAB', 'Cambridge', 1, 2],
     ['WBS', 'Warner Bros. Studio Tour', 0.5, 2],
     ['CTS', 'Cotswolds villages', 1, 2],
-    ['LHR', 'Heathrow Airport', 0.5, 2],
+    ['LHR', 'Heathrow Airport', 0.5, 3],
   ],
   transport: [
-    ['$TUB', 'The Tube', 0.5, 2],
+    ['$TUB', 'The Tube', 0.5, 3],
     ['$BUS', 'Red double-decker bus', 0.5, 2],
     ['$CLI', 'Thames Clipper', 0.5, 2],
     ['$GWR', 'Great Western train from Paddington', 0.5, 2],

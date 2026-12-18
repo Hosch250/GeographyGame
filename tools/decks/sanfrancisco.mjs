@@ -6,8 +6,8 @@ export const meta = {
   className: 'SanfranciscoDeck',
   title: 'San Francisco',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -28,7 +28,7 @@ export const areas = {
     ['CAS', 'California Academy of Sciences', 0.5, 2],
     ['JTG', 'Japanese Tea Garden', 0.5, 2],
     ['CON', 'Conservatory of Flowers', 0.5, 2],
-    ['OCB', 'Ocean Beach at sunset', 0.5, 2, 'pm'],
+    ['OCB', 'Ocean Beach at sunset', 0.5, 1, 'pm'],
   ],
   waterfront: [
     ['ALC', 'Alcatraz', 0.5, 2],
@@ -55,9 +55,9 @@ export const areas = {
     ['USQ', 'Union Square', 0.5, 2],
     ['SFM', 'SFMOMA', 0.5, 2],
     ['YBG', 'Yerba Buena Gardens', 0.5, 2],
-    ['ORA', 'Oracle Park game', 0.5, 2, 'pm'],
+    ['ORA', 'Oracle Park game', 0.5, 1, 'pm'],
     ['CVC', 'City Hall', 0.5, 2],
-    ['OPE', 'SF Opera', 0.5, 2, 'pm'],
+    ['OPE', 'SF Opera', 0.5, 1, 'pm'],
   ],
   missionAndCastro: [
     ['MIS', 'Mission Dolores', 0.5, 2],
@@ -68,8 +68,8 @@ export const areas = {
   ],
   haightAndTheHills: [
     ['HAI', 'Haight-Ashbury', 0.5, 2],
-    ['PAI', 'Painted Ladies', 0.5, 2],
-    ['TWP', 'Twin Peaks', 0.5, 2, 'pm'],
+    ['PAI', 'Painted Ladies', 0.5, 1],
+    ['TWP', 'Twin Peaks', 0.5, 1, 'pm'],
   ],
   dayTrips: [
     ['MUI', 'Muir Woods', 0.5, 2, 'am'],
@@ -90,7 +90,7 @@ export const areas = {
     ['$MUN', 'Muni streetcar', 0.5, 2],
     ['$BAR', 'BART', 0.5, 2],
     ['$FER', 'Ferry from the Ferry Building', 0.5, 2],
-    ['$CAL', 'Caltrain', 0.5, 2],
+    ['$CAL', 'Caltrain', 0.5, 1],
   ],
 };
 

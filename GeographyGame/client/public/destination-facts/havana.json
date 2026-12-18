@@ -1,0 +1,503 @@
+{
+  "deck": "havana",
+  "title": "Havana",
+  "tiles": {
+    "CAT": {
+      "name": "Plaza de la Catedral",
+      "icon": "⛪",
+      "blurb": "A baroque cathedral of coral stone.",
+      "at": [
+        23.1415,
+        -82.3517
+      ]
+    },
+    "ARM": {
+      "name": "Plaza de Armas book market",
+      "icon": "📚",
+      "blurb": "Havana's oldest square, with secondhand book stalls.",
+      "at": [
+        23.14,
+        -82.35
+      ]
+    },
+    "VIE": {
+      "name": "Plaza Vieja",
+      "icon": "🏛️",
+      "blurb": "A restored colonial square of cafés.",
+      "at": [
+        23.136,
+        -82.3505
+      ]
+    },
+    "SFA": {
+      "name": "Plaza de San Francisco",
+      "icon": "⛪",
+      "blurb": "A square by the harbour and a basilica.",
+      "at": [
+        23.1385,
+        -82.349
+      ]
+    },
+    "OBI": {
+      "name": "Calle Obispo",
+      "icon": "🛍️",
+      "blurb": "A pedestrian street of shops and bars.",
+      "at": [
+        23.1385,
+        -82.354
+      ]
+    },
+    "BOD": {
+      "name": "La Bodeguita del Medio mojito",
+      "icon": "🍹",
+      "blurb": "The bar that claims the mojito.",
+      "at": [
+        23.141,
+        -82.351
+      ]
+    },
+    "FLO": {
+      "name": "El Floridita daiquiri",
+      "icon": "🍸",
+      "blurb": "Hemingway's daiquiri bar.",
+      "at": [
+        23.1368,
+        -82.3563
+      ]
+    },
+    "MUN": {
+      "name": "Hemingway's room at Ambos Mundos",
+      "icon": "🏨",
+      "blurb": "The hotel room where Hemingway wrote.",
+      "at": [
+        23.1395,
+        -82.351
+      ]
+    },
+    "CAP": {
+      "name": "Palacio de los Capitanes Generales",
+      "icon": "🏛️",
+      "blurb": "The governors' palace, now the city museum.",
+      "at": [
+        23.1405,
+        -82.3505
+      ]
+    },
+    "FUE": {
+      "name": "Castillo de la Real Fuerza",
+      "icon": "🏰",
+      "blurb": "One of the Americas' oldest forts.",
+      "at": [
+        23.142,
+        -82.35
+      ]
+    },
+    "CHO": {
+      "name": "Chocolate museum",
+      "icon": "🍫",
+      "blurb": "Hot chocolate in a museum.",
+      "at": [
+        23.1375,
+        -82.35
+      ]
+    },
+    "CAM": {
+      "name": "Camera obscura",
+      "icon": "🔭",
+      "blurb": "A camera obscura over the square.",
+      "at": [
+        23.136,
+        -82.351
+      ]
+    },
+    "RUM": {
+      "name": "Havana Club Rum Museum",
+      "icon": "🥃",
+      "blurb": "The story of Cuban rum.",
+      "at": [
+        23.1365,
+        -82.348
+      ]
+    },
+    "ELC": {
+      "name": "El Capitolio",
+      "icon": "🏛️",
+      "blurb": "A domed capitol.",
+      "at": [
+        23.1352,
+        -82.3594
+      ]
+    },
+    "GTH": {
+      "name": "Gran Teatro de La Habana ballet",
+      "icon": "🩰",
+      "blurb": "Ballet in an ornate theater.",
+      "at": [
+        23.137,
+        -82.359
+      ]
+    },
+    "PAR": {
+      "name": "Parque Central",
+      "icon": "🌴",
+      "blurb": "A palm-shaded square.",
+      "at": [
+        23.138,
+        -82.3585
+      ]
+    },
+    "PRA": {
+      "name": "Paseo del Prado",
+      "icon": "🦁",
+      "blurb": "A promenade with bronze lions.",
+      "at": [
+        23.14,
+        -82.36
+      ]
+    },
+    "REV": {
+      "name": "Museum of the Revolution",
+      "icon": "⭐",
+      "blurb": "In Batista's former palace.",
+      "at": [
+        23.142,
+        -82.357
+      ]
+    },
+    "BEL": {
+      "name": "Bellas Artes",
+      "icon": "🖼️",
+      "blurb": "Cuban art.",
+      "at": [
+        23.141,
+        -82.358
+      ]
+    },
+    "CHI": {
+      "name": "Barrio Chino",
+      "icon": "🏮",
+      "blurb": "Havana's Chinatown.",
+      "at": [
+        23.135,
+        -82.364
+      ]
+    },
+    "HAM": {
+      "name": "Callejón de Hamel rumba",
+      "icon": "🥁",
+      "blurb": "An alley of murals and rumba.",
+      "at": [
+        23.135,
+        -82.381
+      ]
+    },
+    "PCS": {
+      "name": "Partagás cigar shop",
+      "icon": "🚬",
+      "blurb": "A cigar shop.",
+      "at": [
+        23.1375,
+        -82.36
+      ]
+    },
+    "MAL": {
+      "name": "Malecón at sunset",
+      "icon": "🌅",
+      "blurb": "The seafront wall at sunset.",
+      "at": [
+        23.144,
+        -82.37
+      ]
+    },
+    "NAC": {
+      "name": "Hotel Nacional terrace",
+      "icon": "🏨",
+      "blurb": "A 1930 hotel with a garden over the sea.",
+      "at": [
+        23.143,
+        -82.381
+      ]
+    },
+    "MAN": {
+      "name": "Monumento al Maine",
+      "icon": "⚓",
+      "blurb": "A monument to the battleship.",
+      "at": [
+        23.1425,
+        -82.385
+      ]
+    },
+    "UNI": {
+      "name": "University of Havana",
+      "icon": "🎓",
+      "blurb": "A hilltop university.",
+      "at": [
+        23.135,
+        -82.382
+      ]
+    },
+    "COP": {
+      "name": "Coppelia ice cream",
+      "icon": "🍨",
+      "blurb": "A famous ice cream park.",
+      "at": [
+        23.139,
+        -82.383
+      ]
+    },
+    "PDL": {
+      "name": "Plaza de la Revolución",
+      "icon": "⭐",
+      "blurb": "Che's face on a ministry.",
+      "at": [
+        23.123,
+        -82.386
+      ]
+    },
+    "COL": {
+      "name": "Colón Cemetery",
+      "icon": "🪦",
+      "blurb": "A grand cemetery.",
+      "at": [
+        23.122,
+        -82.4
+      ]
+    },
+    "JZZ": {
+      "name": "Jazz club in Vedado",
+      "icon": "🎷",
+      "blurb": "Live Cuban jazz.",
+      "at": [
+        23.14,
+        -82.388
+      ]
+    },
+    "FAB": {
+      "name": "Fábrica de Arte Cubano",
+      "icon": "🎨",
+      "blurb": "An art club in an oil factory.",
+      "at": [
+        23.13,
+        -82.405
+      ]
+    },
+    "JOH": {
+      "name": "John Lennon Park",
+      "icon": "🎸",
+      "blurb": "A bronze Lennon on a bench.",
+      "at": [
+        23.131,
+        -82.4
+      ]
+    },
+    "FUS": {
+      "name": "Fusterlandia",
+      "icon": "🎨",
+      "blurb": "Mosaic art.",
+      "at": [
+        23.105,
+        -82.47
+      ]
+    },
+    "QUI": {
+      "name": "Quinta Avenida mansions",
+      "icon": "🏡",
+      "blurb": "Grand mansions.",
+      "at": [
+        23.115,
+        -82.425
+      ]
+    },
+    "TRO": {
+      "name": "Tropicana cabaret",
+      "icon": "💃",
+      "blurb": "An open-air cabaret.",
+      "at": [
+        23.105,
+        -82.42
+      ]
+    },
+    "ALM": {
+      "name": "Almendares Park",
+      "icon": "🌳",
+      "blurb": "A riverside forest park.",
+      "at": [
+        23.11,
+        -82.41
+      ]
+    },
+    "MOR": {
+      "name": "El Morro fortress",
+      "icon": "🏰",
+      "blurb": "The fortress guarding the harbour.",
+      "at": [
+        23.15,
+        -82.356
+      ]
+    },
+    "CAN": {
+      "name": "Cañonazo ceremony at La Cabaña",
+      "icon": "💥",
+      "blurb": "A cannon at 9 pm.",
+      "at": [
+        23.147,
+        -82.35
+      ]
+    },
+    "CRI": {
+      "name": "Christ of Havana",
+      "icon": "✝️",
+      "blurb": "A statue overlooking the bay.",
+      "at": [
+        23.145,
+        -82.343
+      ]
+    },
+    "REG": {
+      "name": "Regla and Casablanca",
+      "icon": "⛴️",
+      "blurb": "Towns across the bay.",
+      "at": [
+        23.13,
+        -82.335
+      ]
+    },
+    "PAL": {
+      "name": "Paladar dinner",
+      "icon": "🍽️",
+      "blurb": "A private restaurant.",
+      "at": [
+        23.138,
+        -82.353
+      ]
+    },
+    "SAL": {
+      "name": "Salsa lesson",
+      "icon": "💃",
+      "blurb": "Learn salsa.",
+      "at": [
+        23.135,
+        -82.355
+      ]
+    },
+    "CLA": {
+      "name": "Classic car ride",
+      "icon": "🚗",
+      "blurb": "A 1950s convertible.",
+      "at": [
+        23.138,
+        -82.357
+      ]
+    },
+    "CIG": {
+      "name": "Cigar rolling demonstration",
+      "icon": "🚬",
+      "blurb": "Cigar rolling.",
+      "at": [
+        23.134,
+        -82.361
+      ]
+    },
+    "BUE": {
+      "name": "Buena Vista Social Club show",
+      "icon": "🎶",
+      "blurb": "Classic Cuban son.",
+      "at": [
+        23.137,
+        -82.355
+      ]
+    },
+    "HEM": {
+      "name": "Finca Vigía, Hemingway's home",
+      "icon": "🏡",
+      "blurb": "Hemingway's hilltop home.",
+      "at": [
+        23.068,
+        -82.296
+      ]
+    },
+    "COJ": {
+      "name": "Cojímar",
+      "icon": "⛵",
+      "blurb": "A fishing village of The Old Man and the Sea.",
+      "at": [
+        23.163,
+        -82.295
+      ]
+    },
+    "PLE": {
+      "name": "Playas del Este",
+      "icon": "🏖️",
+      "blurb": "Havana's beaches.",
+      "at": [
+        23.17,
+        -82.15
+      ]
+    },
+    "VIN": {
+      "name": "Viñales Valley",
+      "icon": "⛰️",
+      "blurb": "Tobacco valley.",
+      "at": [
+        22.619,
+        -83.707
+      ]
+    },
+    "LST": {
+      "name": "Las Terrazas",
+      "icon": "🌳",
+      "blurb": "An eco-village.",
+      "at": [
+        22.835,
+        -82.95
+      ]
+    },
+    "MAT": {
+      "name": "Matanzas",
+      "icon": "🌉",
+      "blurb": "A city of bridges.",
+      "at": [
+        23.041,
+        -81.577
+      ]
+    },
+    "VAR": {
+      "name": "Varadero",
+      "icon": "🏖️",
+      "blurb": "Long beach.",
+      "at": [
+        23.154,
+        -81.25
+      ]
+    },
+    "HAV": {
+      "name": "José Martí Airport",
+      "icon": "✈️",
+      "blurb": "Havana's airport.",
+      "at": [
+        22.9892,
+        -82.4091
+      ]
+    },
+    "$CCO": {
+      "name": "Coco taxi",
+      "icon": "🛺",
+      "blurb": "Egg-shaped taxis."
+    },
+    "$FER": {
+      "name": "Lancha ferry across the bay",
+      "icon": "⛴️",
+      "blurb": "Ferries across the bay."
+    },
+    "$HSB": {
+      "name": "Hop-on bus",
+      "icon": "🚌",
+      "blurb": "Tourist buses."
+    },
+    "$VIA": {
+      "name": "Víazul bus",
+      "icon": "🚌",
+      "blurb": "Intercity buses."
+    }
+  }
+}

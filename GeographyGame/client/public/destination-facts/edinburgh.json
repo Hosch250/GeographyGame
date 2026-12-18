@@ -1,0 +1,539 @@
+{
+  "deck": "edinburgh",
+  "title": "Edinburgh",
+  "tiles": {
+    "CAS": {
+      "name": "Edinburgh Castle",
+      "icon": "🏰",
+      "blurb": "A fortress on an extinct volcano, holding the Honours of Scotland and the Stone of Destiny.",
+      "at": [
+        55.9486,
+        -3.1999
+      ]
+    },
+    "GUN": {
+      "name": "One o'clock gun",
+      "icon": "💥",
+      "blurb": "A cannon fired from the castle every day except Sunday.",
+      "at": [
+        55.9488,
+        -3.2003
+      ]
+    },
+    "CAM": {
+      "name": "Camera Obscura",
+      "icon": "🔭",
+      "blurb": "A Victorian camera projecting the city onto a table.",
+      "at": [
+        55.949,
+        -3.1958
+      ]
+    },
+    "WHI": {
+      "name": "Scotch Whisky Experience",
+      "icon": "🥃",
+      "blurb": "The world's largest Scotch collection.",
+      "at": [
+        55.9489,
+        -3.1955
+      ]
+    },
+    "GIL": {
+      "name": "St Giles' Cathedral",
+      "icon": "⛪",
+      "blurb": "A crown-spired church on the Royal Mile.",
+      "at": [
+        55.9495,
+        -3.1909
+      ]
+    },
+    "CLO": {
+      "name": "Real Mary King's Close",
+      "icon": "🕯️",
+      "blurb": "Hidden 17th-century streets beneath the City Chambers.",
+      "at": [
+        55.95,
+        -3.1905
+      ]
+    },
+    "WRI": {
+      "name": "Writers' Museum",
+      "icon": "📖",
+      "blurb": "Burns, Scott and Stevenson.",
+      "at": [
+        55.9493,
+        -3.194
+      ]
+    },
+    "CHI": {
+      "name": "Museum of Childhood",
+      "icon": "🧸",
+      "blurb": "Toys through the ages.",
+      "at": [
+        55.9502,
+        -3.1857
+      ]
+    },
+    "JKH": {
+      "name": "John Knox House",
+      "icon": "🏠",
+      "blurb": "A 15th-century house.",
+      "at": [
+        55.9504,
+        -3.186
+      ]
+    },
+    "CAN": {
+      "name": "Canongate Kirk",
+      "icon": "⛪",
+      "blurb": "The royal family's parish church.",
+      "at": [
+        55.9515,
+        -3.18
+      ]
+    },
+    "HOL": {
+      "name": "Palace of Holyroodhouse",
+      "icon": "🏰",
+      "blurb": "The monarch's official residence in Scotland.",
+      "at": [
+        55.9527,
+        -3.1722
+      ]
+    },
+    "ABB": {
+      "name": "Holyrood Abbey ruins",
+      "icon": "⛪",
+      "blurb": "Ruins of a 12th-century abbey.",
+      "at": [
+        55.953,
+        -3.1715
+      ]
+    },
+    "PAR": {
+      "name": "Scottish Parliament",
+      "icon": "🏛️",
+      "blurb": "A building of upturned boats.",
+      "at": [
+        55.9519,
+        -3.1752
+      ]
+    },
+    "DYN": {
+      "name": "Dynamic Earth",
+      "icon": "🌋",
+      "blurb": "Earth's story.",
+      "at": [
+        55.9505,
+        -3.1745
+      ]
+    },
+    "ART": {
+      "name": "Arthur's Seat",
+      "icon": "⛰️",
+      "blurb": "An extinct volcano in the city.",
+      "at": [
+        55.9441,
+        -3.1618
+      ]
+    },
+    "SAL": {
+      "name": "Salisbury Crags",
+      "icon": "🧗",
+      "blurb": "Cliffs above the city.",
+      "at": [
+        55.947,
+        -3.168
+      ]
+    },
+    "GRA": {
+      "name": "Grassmarket",
+      "icon": "🍺",
+      "blurb": "A square of pubs below the castle.",
+      "at": [
+        55.9475,
+        -3.196
+      ]
+    },
+    "VIC": {
+      "name": "Victoria Street",
+      "icon": "🏘️",
+      "blurb": "A curving street of colorful shops.",
+      "at": [
+        55.9485,
+        -3.1935
+      ]
+    },
+    "GRE": {
+      "name": "Greyfriars Kirkyard and Bobby",
+      "icon": "🐕",
+      "blurb": "A churchyard and a loyal terrier.",
+      "at": [
+        55.9466,
+        -3.192
+      ]
+    },
+    "NMS": {
+      "name": "National Museum of Scotland",
+      "icon": "🦕",
+      "blurb": "Dolly the sheep and more.",
+      "at": [
+        55.9469,
+        -3.1893
+      ]
+    },
+    "GHO": {
+      "name": "Ghost tour in the vaults",
+      "icon": "👻",
+      "blurb": "Vaults under South Bridge.",
+      "at": [
+        55.949,
+        -3.187
+      ]
+    },
+    "ELE": {
+      "name": "The Elephant House",
+      "icon": "☕",
+      "blurb": "A café of literary fame.",
+      "at": [
+        55.9472,
+        -3.1915
+      ]
+    },
+    "FIN": {
+      "name": "Fringe show",
+      "icon": "🎭",
+      "blurb": "The world's biggest arts festival.",
+      "at": [
+        55.95,
+        -3.188
+      ]
+    },
+    "TAT": {
+      "name": "Military Tattoo",
+      "icon": "🥁",
+      "blurb": "Pipes and drums at the castle.",
+      "at": [
+        55.9493,
+        -3.198
+      ]
+    },
+    "SUR": {
+      "name": "Surgeons' Hall Museums",
+      "icon": "🩺",
+      "blurb": "Medical history.",
+      "at": [
+        55.9468,
+        -3.184
+      ]
+    },
+    "PRS": {
+      "name": "Princes Street Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens below the castle.",
+      "at": [
+        55.951,
+        -3.2
+      ]
+    },
+    "SCM": {
+      "name": "Scott Monument",
+      "icon": "🗼",
+      "blurb": "A Gothic monument to Walter Scott.",
+      "at": [
+        55.9524,
+        -3.1933
+      ]
+    },
+    "NGS": {
+      "name": "Scottish National Gallery",
+      "icon": "🖼️",
+      "blurb": "Scotland's national gallery.",
+      "at": [
+        55.9509,
+        -3.1959
+      ]
+    },
+    "CAL": {
+      "name": "Calton Hill at sunset",
+      "icon": "🌅",
+      "blurb": "A hill of monuments.",
+      "at": [
+        55.9553,
+        -3.1827
+      ]
+    },
+    "GEO": {
+      "name": "The Georgian House",
+      "icon": "🏛️",
+      "blurb": "A New Town townhouse.",
+      "at": [
+        55.9525,
+        -3.2075
+      ]
+    },
+    "DEA": {
+      "name": "Dean Village",
+      "icon": "🏘️",
+      "blurb": "A mill village in the city.",
+      "at": [
+        55.9525,
+        -3.215
+      ]
+    },
+    "WOL": {
+      "name": "Water of Leith walk",
+      "icon": "🚶",
+      "blurb": "A riverside path.",
+      "at": [
+        55.955,
+        -3.21
+      ]
+    },
+    "MOD": {
+      "name": "Scottish National Gallery of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        55.9507,
+        -3.228
+      ]
+    },
+    "RBG": {
+      "name": "Royal Botanic Garden",
+      "icon": "🌺",
+      "blurb": "A garden with glasshouses.",
+      "at": [
+        55.965,
+        -3.209
+      ]
+    },
+    "SPG": {
+      "name": "Scottish National Portrait Gallery",
+      "icon": "🖼️",
+      "blurb": "A red sandstone portrait gallery.",
+      "at": [
+        55.9553,
+        -3.1934
+      ]
+    },
+    "STO": {
+      "name": "Stockbridge Sunday market",
+      "icon": "🧺",
+      "blurb": "A village market.",
+      "at": [
+        55.958,
+        -3.208
+      ]
+    },
+    "CIR": {
+      "name": "Circus Lane",
+      "icon": "🌺",
+      "blurb": "A cobbled mews lane.",
+      "at": [
+        55.9575,
+        -3.205
+      ]
+    },
+    "BRI": {
+      "name": "Royal Yacht Britannia",
+      "icon": "🚢",
+      "blurb": "The Queen's former yacht.",
+      "at": [
+        55.9822,
+        -3.1772
+      ]
+    },
+    "SHO": {
+      "name": "The Shore seafood",
+      "icon": "🦞",
+      "blurb": "Waterfront seafood.",
+      "at": [
+        55.976,
+        -3.17
+      ]
+    },
+    "LEI": {
+      "name": "Leith distillery",
+      "icon": "🥃",
+      "blurb": "Port of Leith distillery.",
+      "at": [
+        55.979,
+        -3.172
+      ]
+    },
+    "HAG": {
+      "name": "Haggis, neeps and tatties",
+      "icon": "🍽️",
+      "blurb": "Scotland's national dish.",
+      "at": [
+        55.95,
+        -3.19
+      ]
+    },
+    "CEI": {
+      "name": "Ceilidh dance",
+      "icon": "💃",
+      "blurb": "A night of Scottish dancing.",
+      "at": [
+        55.948,
+        -3.188
+      ]
+    },
+    "PUB": {
+      "name": "Folk music pub",
+      "icon": "🎻",
+      "blurb": "Folk music.",
+      "at": [
+        55.949,
+        -3.185
+      ]
+    },
+    "POR": {
+      "name": "Portobello beach",
+      "icon": "🏖️",
+      "blurb": "A seaside promenade.",
+      "at": [
+        55.953,
+        -3.11
+      ]
+    },
+    "CRA": {
+      "name": "Cramond Island at low tide",
+      "icon": "🏝️",
+      "blurb": "A tidal island.",
+      "at": [
+        55.997,
+        -3.297
+      ]
+    },
+    "PEN": {
+      "name": "Pentland Hills",
+      "icon": "⛰️",
+      "blurb": "Hills for walking.",
+      "at": [
+        55.87,
+        -3.27
+      ]
+    },
+    "CRG": {
+      "name": "Craigmillar Castle",
+      "icon": "🏰",
+      "blurb": "A ruined castle.",
+      "at": [
+        55.926,
+        -3.14
+      ]
+    },
+    "ROS": {
+      "name": "Rosslyn Chapel",
+      "icon": "⛪",
+      "blurb": "A carved chapel.",
+      "at": [
+        55.8555,
+        -3.16
+      ]
+    },
+    "BRD": {
+      "name": "Forth Bridges and South Queensferry",
+      "icon": "🌉",
+      "blurb": "Three bridges over the Forth.",
+      "at": [
+        55.99,
+        -3.39
+      ]
+    },
+    "STI": {
+      "name": "Stirling Castle",
+      "icon": "🏰",
+      "blurb": "A royal castle.",
+      "at": [
+        56.1238,
+        -3.9474
+      ]
+    },
+    "KEL": {
+      "name": "The Kelpies",
+      "icon": "🐴",
+      "blurb": "Giant steel horse heads.",
+      "at": [
+        56.019,
+        -3.755
+      ]
+    },
+    "STA": {
+      "name": "St Andrews",
+      "icon": "⛳",
+      "blurb": "The home of golf.",
+      "at": [
+        56.3398,
+        -2.7967
+      ]
+    },
+    "LOM": {
+      "name": "Loch Lomond",
+      "icon": "🏞️",
+      "blurb": "A loch.",
+      "at": [
+        56.08,
+        -4.61
+      ]
+    },
+    "GLC": {
+      "name": "Glencoe",
+      "icon": "⛰️",
+      "blurb": "A dramatic glen.",
+      "at": [
+        56.6826,
+        -5.1023
+      ]
+    },
+    "LNS": {
+      "name": "Loch Ness",
+      "icon": "🦕",
+      "blurb": "Home of Nessie.",
+      "at": [
+        57.3229,
+        -4.4244
+      ]
+    },
+    "NBW": {
+      "name": "North Berwick and Bass Rock",
+      "icon": "🐦",
+      "blurb": "A seaside town facing a gannet rock.",
+      "at": [
+        56.058,
+        -2.719
+      ]
+    },
+    "EDI": {
+      "name": "Edinburgh Airport",
+      "icon": "✈️",
+      "blurb": "Edinburgh's airport.",
+      "at": [
+        55.95,
+        -3.3725
+      ]
+    },
+    "$TRM": {
+      "name": "Edinburgh Trams",
+      "icon": "🚋",
+      "blurb": "Trams."
+    },
+    "$LOT": {
+      "name": "Lothian bus",
+      "icon": "🚌",
+      "blurb": "Buses."
+    },
+    "$SCR": {
+      "name": "ScotRail from Waverley",
+      "icon": "🚆",
+      "blurb": "Trains in Scotland."
+    },
+    "$LNE": {
+      "name": "LNER to the south",
+      "icon": "🚄",
+      "blurb": "Trains to London."
+    }
+  }
+}

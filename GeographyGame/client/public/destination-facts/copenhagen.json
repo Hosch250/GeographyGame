@@ -1,0 +1,490 @@
+{
+  "deck": "copenhagen",
+  "title": "Copenhagen",
+  "tiles": {
+    "NYH": {
+      "name": "Nyhavn",
+      "icon": "⛵",
+      "blurb": "A 17th-century canal of painted townhouses and old wooden ships, where Hans Christian Andersen lived.",
+      "at": [
+        55.6798,
+        12.5907
+      ]
+    },
+    "AMA": {
+      "name": "Amalienborg changing of the guard",
+      "icon": "💂",
+      "blurb": "The queen's guards in bearskins march to the royal palace each noon.",
+      "at": [
+        55.684,
+        12.593
+      ]
+    },
+    "MAR": {
+      "name": "Marble Church dome",
+      "icon": "⛪",
+      "blurb": "Frederik's Church, with one of Scandinavia's largest domes.",
+      "at": [
+        55.6849,
+        12.589
+      ]
+    },
+    "MER": {
+      "name": "The Little Mermaid",
+      "icon": "🧜‍♀️",
+      "blurb": "Edvard Eriksen's small bronze of Andersen's heroine, on a rock by the harbour.",
+      "at": [
+        55.6929,
+        12.5993
+      ]
+    },
+    "KAS": {
+      "name": "Kastellet",
+      "icon": "⭐",
+      "blurb": "A star-shaped fortress with ramparts and red barracks.",
+      "at": [
+        55.691,
+        12.595
+      ]
+    },
+    "DES": {
+      "name": "Designmuseum Danmark",
+      "icon": "🪑",
+      "blurb": "Danish design from chairs to Lego.",
+      "at": [
+        55.687,
+        12.596
+      ]
+    },
+    "OPE": {
+      "name": "Royal Danish Opera",
+      "icon": "🎭",
+      "blurb": "A modern opera house facing the palace across the harbour.",
+      "at": [
+        55.682,
+        12.601
+      ]
+    },
+    "PLA": {
+      "name": "Royal Danish Playhouse",
+      "icon": "🎭",
+      "blurb": "A dark brick theater with a waterfront promenade.",
+      "at": [
+        55.681,
+        12.595
+      ]
+    },
+    "STR": {
+      "name": "Strøget",
+      "icon": "🛍️",
+      "blurb": "One of Europe's longest pedestrian shopping streets.",
+      "at": [
+        55.678,
+        12.575
+      ]
+    },
+    "ROU": {
+      "name": "Round Tower",
+      "icon": "🗼",
+      "blurb": "A 17th-century observatory climbed by a spiral ramp, not stairs.",
+      "at": [
+        55.6813,
+        12.5759
+      ]
+    },
+    "ROS": {
+      "name": "Rosenborg Castle and the Crown Jewels",
+      "icon": "👑",
+      "blurb": "A Renaissance castle holding the Danish crown jewels.",
+      "at": [
+        55.6858,
+        12.5773
+      ]
+    },
+    "KHA": {
+      "name": "King's Garden",
+      "icon": "🌳",
+      "blurb": "The city's oldest royal garden.",
+      "at": [
+        55.685,
+        12.579
+      ]
+    },
+    "CHB": {
+      "name": "Christiansborg Palace",
+      "icon": "🏛️",
+      "blurb": "The palace housing parliament, the supreme court and royal reception rooms.",
+      "at": [
+        55.676,
+        12.58
+      ]
+    },
+    "TOW": {
+      "name": "Christiansborg tower",
+      "icon": "🗼",
+      "blurb": "The city's tallest tower, free to climb.",
+      "at": [
+        55.6765,
+        12.5805
+      ]
+    },
+    "GLY": {
+      "name": "Ny Carlsberg Glyptotek",
+      "icon": "🗿",
+      "blurb": "A brewer's collection of sculpture under a palm-filled winter garden.",
+      "at": [
+        55.6727,
+        12.5719
+      ]
+    },
+    "NAT": {
+      "name": "National Museum",
+      "icon": "🏺",
+      "blurb": "Danish history from Vikings to the present.",
+      "at": [
+        55.6748,
+        12.575
+      ]
+    },
+    "SMK": {
+      "name": "SMK, the National Gallery",
+      "icon": "🖼️",
+      "blurb": "Denmark's national gallery of art.",
+      "at": [
+        55.6887,
+        12.5784
+      ]
+    },
+    "LIB": {
+      "name": "The Black Diamond library",
+      "icon": "📚",
+      "blurb": "A glossy black granite extension of the Royal Library on the water.",
+      "at": [
+        55.6733,
+        12.5826
+      ]
+    },
+    "TOR": {
+      "name": "Torvehallerne food market",
+      "icon": "🧺",
+      "blurb": "Glass market halls of Danish produce.",
+      "at": [
+        55.6838,
+        12.5699
+      ]
+    },
+    "SMO": {
+      "name": "Smørrebrød lunch",
+      "icon": "🥪",
+      "blurb": "Open sandwiches of rye bread with herring or roast beef.",
+      "at": [
+        55.68,
+        12.58
+      ]
+    },
+    "TIV": {
+      "name": "Tivoli Gardens",
+      "icon": "🎢",
+      "blurb": "One of the world's oldest amusement parks, open since 1843.",
+      "at": [
+        55.6737,
+        12.5681
+      ]
+    },
+    "TIN": {
+      "name": "Tivoli at night",
+      "icon": "✨",
+      "blurb": "Tivoli's gardens lit by thousands of lamps.",
+      "at": [
+        55.6735,
+        12.5685
+      ]
+    },
+    "CIT": {
+      "name": "City Hall tower",
+      "icon": "🕰️",
+      "blurb": "Climb the City Hall tower.",
+      "at": [
+        55.6761,
+        12.5683
+      ]
+    },
+    "CHR": {
+      "name": "Christiania",
+      "icon": "🌈",
+      "blurb": "A self-governing commune in old army barracks since 1971.",
+      "at": [
+        55.6736,
+        12.599
+      ]
+    },
+    "SAV": {
+      "name": "Church of Our Saviour spire",
+      "icon": "🌀",
+      "blurb": "A church with an outside spiral staircase to the top.",
+      "at": [
+        55.6727,
+        12.5945
+      ]
+    },
+    "CPL": {
+      "name": "CopenHill ski slope",
+      "icon": "⛷️",
+      "blurb": "A power plant with a ski slope on its roof.",
+      "at": [
+        55.6826,
+        12.621
+      ]
+    },
+    "REF": {
+      "name": "Reffen street food",
+      "icon": "🍜",
+      "blurb": "Street food stalls in an old shipyard.",
+      "at": [
+        55.6935,
+        12.61
+      ]
+    },
+    "HAR": {
+      "name": "Harbour swim at Islands Brygge",
+      "icon": "🏊",
+      "blurb": "Swim in the clean harbour.",
+      "at": [
+        55.664,
+        12.578
+      ]
+    },
+    "NOM": {
+      "name": "New Nordic tasting menu",
+      "icon": "🍽️",
+      "blurb": "Copenhagen's famed seasonal Nordic cuisine.",
+      "at": [
+        55.683,
+        12.61
+      ]
+    },
+    "MEA": {
+      "name": "Meatpacking District",
+      "icon": "🍸",
+      "blurb": "Former slaughterhouses turned bars and restaurants.",
+      "at": [
+        55.667,
+        12.559
+      ]
+    },
+    "CAR": {
+      "name": "Carlsberg brewery",
+      "icon": "🍺",
+      "blurb": "The historic brewery and its Elephant Gate.",
+      "at": [
+        55.666,
+        12.531
+      ]
+    },
+    "ASS": {
+      "name": "Assistens Cemetery",
+      "icon": "🪦",
+      "blurb": "A cemetery park where Andersen and Kierkegaard rest.",
+      "at": [
+        55.691,
+        12.55
+      ]
+    },
+    "SUP": {
+      "name": "Superkilen park",
+      "icon": "🎨",
+      "blurb": "A park of objects from 60 countries.",
+      "at": [
+        55.7,
+        12.542
+      ]
+    },
+    "JAE": {
+      "name": "Jægersborggade",
+      "icon": "☕",
+      "blurb": "A street of small shops and cafés.",
+      "at": [
+        55.696,
+        12.545
+      ]
+    },
+    "LAK": {
+      "name": "The Lakes",
+      "icon": "🦢",
+      "blurb": "Three lakes for jogging and swans.",
+      "at": [
+        55.685,
+        12.56
+      ]
+    },
+    "ZOO": {
+      "name": "Copenhagen Zoo",
+      "icon": "🐘",
+      "blurb": "A zoo with an elephant house by Norman Foster.",
+      "at": [
+        55.6725,
+        12.5215
+      ]
+    },
+    "FRB": {
+      "name": "Frederiksberg Gardens",
+      "icon": "🌳",
+      "blurb": "A romantic royal garden.",
+      "at": [
+        55.676,
+        12.526
+      ]
+    },
+    "ESP": {
+      "name": "Experimentarium",
+      "icon": "🔬",
+      "blurb": "A hands-on science center.",
+      "at": [
+        55.728,
+        12.558
+      ]
+    },
+    "BAK": {
+      "name": "Bakken amusement park",
+      "icon": "🎡",
+      "blurb": "The world's oldest amusement park, from 1583.",
+      "at": [
+        55.774,
+        12.58
+      ]
+    },
+    "DYR": {
+      "name": "Dyrehavsbakken deer park",
+      "icon": "🦌",
+      "blurb": "A forest park of deer herds.",
+      "at": [
+        55.79,
+        12.56
+      ]
+    },
+    "LOU": {
+      "name": "Louisiana Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "A modern art museum by the sea.",
+      "at": [
+        55.969,
+        12.543
+      ]
+    },
+    "KRO": {
+      "name": "Kronborg, Hamlet's castle",
+      "icon": "🏰",
+      "blurb": "Hamlet's castle at Elsinore.",
+      "at": [
+        56.039,
+        12.621
+      ]
+    },
+    "FRE": {
+      "name": "Frederiksborg Castle",
+      "icon": "🏰",
+      "blurb": "A Renaissance castle on a lake.",
+      "at": [
+        55.934,
+        12.301
+      ]
+    },
+    "RVS": {
+      "name": "Roskilde Viking Ship Museum",
+      "icon": "🛶",
+      "blurb": "Five Viking ships raised from the fjord.",
+      "at": [
+        55.651,
+        12.079
+      ]
+    },
+    "MAL": {
+      "name": "Malmö, Sweden",
+      "icon": "🇸🇪",
+      "blurb": "A Swedish city across the Øresund Bridge.",
+      "at": [
+        55.605,
+        13.0038
+      ]
+    },
+    "DRA": {
+      "name": "Dragør",
+      "icon": "🏘️",
+      "blurb": "A fishing village of yellow houses.",
+      "at": [
+        55.594,
+        12.672
+      ]
+    },
+    "ARK": {
+      "name": "Arken",
+      "icon": "🖼️",
+      "blurb": "A modern art museum on the beach.",
+      "at": [
+        55.606,
+        12.443
+      ]
+    },
+    "STE": {
+      "name": "Stevns Klint chalk cliffs",
+      "icon": "🪨",
+      "blurb": "Chalk cliffs and a church on the edge.",
+      "at": [
+        55.3,
+        12.45
+      ]
+    },
+    "MON": {
+      "name": "Møns Klint",
+      "icon": "🪨",
+      "blurb": "White chalk cliffs above the Baltic.",
+      "at": [
+        54.96,
+        12.547
+      ]
+    },
+    "LEG": {
+      "name": "Legoland Billund",
+      "icon": "🧱",
+      "blurb": "The first Legoland, near where Lego began.",
+      "at": [
+        55.735,
+        9.128
+      ]
+    },
+    "CPH": {
+      "name": "Kastrup Airport",
+      "icon": "✈️",
+      "blurb": "Copenhagen's airport.",
+      "at": [
+        55.618,
+        12.6508
+      ]
+    },
+    "$MET": {
+      "name": "Copenhagen Metro",
+      "icon": "🚇",
+      "blurb": "A driverless metro."
+    },
+    "$BIK": {
+      "name": "City bike",
+      "icon": "🚲",
+      "blurb": "The world's most bike-friendly city."
+    },
+    "$HBB": {
+      "name": "Harbour bus",
+      "icon": "⛴️",
+      "blurb": "Harbour buses."
+    },
+    "$GOB": {
+      "name": "GoBoat electric boat",
+      "icon": "🛥️",
+      "blurb": "Self-drive electric picnic boats."
+    },
+    "$OBR": {
+      "name": "Øresund train",
+      "icon": "🚆",
+      "blurb": "Trains across the bridge to Sweden."
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "deck": "prague",
+  "title": "Prague",
+  "tiles": {
+    "CAS": {
+      "name": "Prague Castle",
+      "icon": "🏰",
+      "blurb": "The world's largest ancient castle complex, over the Vltava.",
+      "at": [
+        50.0911,
+        14.4016
+      ]
+    },
+    "VIT": {
+      "name": "St Vitus Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral with a Mucha window.",
+      "at": [
+        50.0909,
+        14.4005
+      ]
+    },
+    "GOL": {
+      "name": "Golden Lane",
+      "icon": "🏘️",
+      "blurb": "Tiny houses along the castle wall.",
+      "at": [
+        50.0925,
+        14.404
+      ]
+    },
+    "GUA": {
+      "name": "Castle changing of the guard",
+      "icon": "💂",
+      "blurb": "The guard change at noon.",
+      "at": [
+        50.0903,
+        14.3985
+      ]
+    },
+    "STR": {
+      "name": "Strahov Monastery library",
+      "icon": "📚",
+      "blurb": "Frescoed library halls.",
+      "at": [
+        50.0862,
+        14.3912
+      ]
+    },
+    "LOR": {
+      "name": "Loreta",
+      "icon": "⛪",
+      "blurb": "A pilgrimage shrine with a carillon.",
+      "at": [
+        50.089,
+        14.392
+      ]
+    },
+    "NOV": {
+      "name": "Nový Svět lane",
+      "icon": "🏘️",
+      "blurb": "A quiet lane.",
+      "at": [
+        50.09,
+        14.39
+      ]
+    },
+    "ROY": {
+      "name": "Royal Garden",
+      "icon": "🌳",
+      "blurb": "Castle gardens.",
+      "at": [
+        50.094,
+        14.4
+      ]
+    },
+    "CHB": {
+      "name": "Charles Bridge at dawn",
+      "icon": "🌉",
+      "blurb": "Baroque saints at sunrise.",
+      "at": [
+        50.0865,
+        14.4114
+      ]
+    },
+    "NIC": {
+      "name": "St Nicholas Church",
+      "icon": "⛪",
+      "blurb": "A baroque dome.",
+      "at": [
+        50.088,
+        14.4035
+      ]
+    },
+    "KAM": {
+      "name": "Kampa Island",
+      "icon": "🏝️",
+      "blurb": "An island park.",
+      "at": [
+        50.085,
+        14.408
+      ]
+    },
+    "LEN": {
+      "name": "Lennon Wall",
+      "icon": "🎨",
+      "blurb": "Graffiti wall.",
+      "at": [
+        50.0862,
+        14.4067
+      ]
+    },
+    "WAL": {
+      "name": "Wallenstein Garden",
+      "icon": "🦚",
+      "blurb": "A palace garden.",
+      "at": [
+        50.09,
+        14.406
+      ]
+    },
+    "PET": {
+      "name": "Petřín Hill and tower",
+      "icon": "🗼",
+      "blurb": "A mini Eiffel tower.",
+      "at": [
+        50.0836,
+        14.3951
+      ]
+    },
+    "KAF": {
+      "name": "Kafka Museum",
+      "icon": "📖",
+      "blurb": "Kafka's world.",
+      "at": [
+        50.0885,
+        14.41
+      ]
+    },
+    "VRT": {
+      "name": "Vrtba Garden",
+      "icon": "🌳",
+      "blurb": "A terraced garden.",
+      "at": [
+        50.086,
+        14.402
+      ]
+    },
+    "OTS": {
+      "name": "Old Town Square",
+      "icon": "🏛️",
+      "blurb": "The old square.",
+      "at": [
+        50.0875,
+        14.4213
+      ]
+    },
+    "AST": {
+      "name": "The Astronomical Clock",
+      "icon": "🕰️",
+      "blurb": "Apostles parade hourly.",
+      "at": [
+        50.087,
+        14.4207
+      ]
+    },
+    "TYN": {
+      "name": "Týn Church",
+      "icon": "⛪",
+      "blurb": "Spiky Gothic towers.",
+      "at": [
+        50.0878,
+        14.4225
+      ]
+    },
+    "OTH": {
+      "name": "Old Town Hall tower",
+      "icon": "🗼",
+      "blurb": "Climb the tower.",
+      "at": [
+        50.0871,
+        14.4206
+      ]
+    },
+    "KLE": {
+      "name": "Klementinum library",
+      "icon": "📚",
+      "blurb": "A baroque library.",
+      "at": [
+        50.0865,
+        14.416
+      ]
+    },
+    "HAV": {
+      "name": "Havelská market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        50.0855,
+        14.4205
+      ]
+    },
+    "BET": {
+      "name": "Bethlehem Chapel",
+      "icon": "⛪",
+      "blurb": "Jan Hus's chapel.",
+      "at": [
+        50.0845,
+        14.418
+      ]
+    },
+    "CON": {
+      "name": "Classical concert in a church",
+      "icon": "🎻",
+      "blurb": "Classical music.",
+      "at": [
+        50.088,
+        14.418
+      ]
+    },
+    "BLK": {
+      "name": "Black light theatre",
+      "icon": "🖤",
+      "blurb": "Black light theater.",
+      "at": [
+        50.085,
+        14.418
+      ]
+    },
+    "JEW": {
+      "name": "Jewish Quarter synagogues",
+      "icon": "🕍",
+      "blurb": "Synagogues.",
+      "at": [
+        50.09,
+        14.418
+      ]
+    },
+    "CEM": {
+      "name": "Old Jewish Cemetery",
+      "icon": "🪦",
+      "blurb": "Layered tombstones.",
+      "at": [
+        50.0903,
+        14.417
+      ]
+    },
+    "SPA": {
+      "name": "Spanish Synagogue",
+      "icon": "🕍",
+      "blurb": "A Moorish synagogue.",
+      "at": [
+        50.09,
+        14.42
+      ]
+    },
+    "RUD": {
+      "name": "Rudolfinum",
+      "icon": "🎶",
+      "blurb": "A concert hall.",
+      "at": [
+        50.09,
+        14.415
+      ]
+    },
+    "WEN": {
+      "name": "Wenceslas Square",
+      "icon": "🐎",
+      "blurb": "A boulevard square.",
+      "at": [
+        50.081,
+        14.428
+      ]
+    },
+    "MUS": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "National Museum.",
+      "at": [
+        50.079,
+        14.431
+      ]
+    },
+    "MUC": {
+      "name": "Mucha Museum",
+      "icon": "🖼️",
+      "blurb": "Art Nouveau posters.",
+      "at": [
+        50.084,
+        14.426
+      ]
+    },
+    "DAN": {
+      "name": "Dancing House",
+      "icon": "💃",
+      "blurb": "Fred and Ginger.",
+      "at": [
+        50.0755,
+        14.414
+      ]
+    },
+    "NTH": {
+      "name": "National Theatre opera",
+      "icon": "🎭",
+      "blurb": "A golden-roofed theater.",
+      "at": [
+        50.081,
+        14.4135
+      ]
+    },
+    "COM": {
+      "name": "Museum of Communism",
+      "icon": "☭",
+      "blurb": "Communist era.",
+      "at": [
+        50.0835,
+        14.429
+      ]
+    },
+    "MUN": {
+      "name": "Municipal House",
+      "icon": "🏛️",
+      "blurb": "Art Nouveau hall.",
+      "at": [
+        50.0875,
+        14.428
+      ]
+    },
+    "LUC": {
+      "name": "Lucerna Passage",
+      "icon": "🐴",
+      "blurb": "An upside-down horse.",
+      "at": [
+        50.0815,
+        14.4255
+      ]
+    },
+    "BEE": {
+      "name": "Beer hall crawl",
+      "icon": "🍺",
+      "blurb": "Pilsner pubs.",
+      "at": [
+        50.082,
+        14.42
+      ]
+    },
+    "TRD": {
+      "name": "Trdelník and svíčková",
+      "icon": "🥐",
+      "blurb": "Pastry and dumplings.",
+      "at": [
+        50.086,
+        14.41
+      ]
+    },
+    "NAP": {
+      "name": "Náplavka farmers' market",
+      "icon": "🧺",
+      "blurb": "Riverside market.",
+      "at": [
+        50.072,
+        14.414
+      ]
+    },
+    "BRW": {
+      "name": "U Fleků brewery",
+      "icon": "🍺",
+      "blurb": "A 500-year-old brewery.",
+      "at": [
+        50.0785,
+        14.417
+      ]
+    },
+    "VYS": {
+      "name": "Vyšehrad",
+      "icon": "🏯",
+      "blurb": "A hilltop fortress.",
+      "at": [
+        50.0644,
+        14.418
+      ]
+    },
+    "ZIZ": {
+      "name": "Žižkov TV Tower",
+      "icon": "👶",
+      "blurb": "Crawling babies.",
+      "at": [
+        50.081,
+        14.451
+      ]
+    },
+    "LET": {
+      "name": "Letná beer garden",
+      "icon": "🍺",
+      "blurb": "A beer garden with views.",
+      "at": [
+        50.096,
+        14.417
+      ]
+    },
+    "DOX": {
+      "name": "DOX contemporary art",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        50.106,
+        14.449
+      ]
+    },
+    "TRO": {
+      "name": "Troja Palace and the zoo",
+      "icon": "🦒",
+      "blurb": "Palace and zoo.",
+      "at": [
+        50.116,
+        14.411
+      ]
+    },
+    "VIN": {
+      "name": "Vinohrady wine bars",
+      "icon": "🍷",
+      "blurb": "Wine bars.",
+      "at": [
+        50.075,
+        14.442
+      ]
+    },
+    "KUT": {
+      "name": "Kutná Hora's bone church",
+      "icon": "💀",
+      "blurb": "Bone chapel.",
+      "at": [
+        49.962,
+        15.2885
+      ]
+    },
+    "KRU": {
+      "name": "Český Krumlov",
+      "icon": "🏘️",
+      "blurb": "A river-loop town.",
+      "at": [
+        48.811,
+        14.315
+      ]
+    },
+    "KAR": {
+      "name": "Karlštejn Castle",
+      "icon": "🏰",
+      "blurb": "A Gothic castle.",
+      "at": [
+        49.939,
+        14.188
+      ]
+    },
+    "TER": {
+      "name": "Terezín",
+      "icon": "🕯️",
+      "blurb": "Ghetto memorial.",
+      "at": [
+        50.511,
+        14.15
+      ]
+    },
+    "PIL": {
+      "name": "Pilsner Urquell brewery",
+      "icon": "🍺",
+      "blurb": "Pilsner's birthplace.",
+      "at": [
+        49.7475,
+        13.386
+      ]
+    },
+    "KVA": {
+      "name": "Karlovy Vary spa town",
+      "icon": "♨️",
+      "blurb": "A spa town.",
+      "at": [
+        50.231,
+        12.871
+      ]
+    },
+    "BOH": {
+      "name": "Bohemian Switzerland",
+      "icon": "🪨",
+      "blurb": "Sandstone arch.",
+      "at": [
+        50.883,
+        14.281
+      ]
+    },
+    "PRG": {
+      "name": "Václav Havel Airport",
+      "icon": "✈️",
+      "blurb": "Prague's airport.",
+      "at": [
+        50.1008,
+        14.26
+      ]
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Trams."
+    },
+    "$MET": {
+      "name": "Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$FUN": {
+      "name": "Petřín funicular",
+      "icon": "🚞",
+      "blurb": "Funicular."
+    },
+    "$BOA": {
+      "name": "Vltava river boat",
+      "icon": "🛥️",
+      "blurb": "River boat."
+    }
+  }
+}

@@ -7,7 +7,7 @@ export const meta = {
   title: 'Alice Springs',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -87,7 +87,7 @@ export const links = [
   ['SIM', 'STD'], ['STD', 'ELL'], ['ELL', 'SER'], ['SER', 'OCH'], ['OCH', 'ORM'], ['ORM', 'GLE'], ['GLE', 'RED'],
   ['RED', 'MTS'], ['LAR', 'TEL'],
   // the East MacDonnells
-  ['EMI', 'ANZ'], ['EMI', 'COR'], ['COR', 'TRE'], ['TRE', 'NDH'], ['NDH', 'ARL'],
+  ['EMI', 'ANZ'], ['EMI', 'COR'], ['COR', 'TRE'], ['TRE', 'NDH'], ['NDH', 'ARL'], ['ARL', 'ASP'], ['NDH', 'ASP'],
   // the south
   ['RAI', 'ASP'], ['HER', 'GLE'], ['HER', 'PAL'], ['PAL', 'FIN'], ['FIN', 'HER'], ['CHA', 'RAI'], ['HEN', 'KCN'],
   // Uluru and Kata Tjuta

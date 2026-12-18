@@ -6,8 +6,8 @@ export const meta = {
   className: 'SevilleDeck',
   title: 'Seville',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -42,15 +42,15 @@ export const areas = {
   arenalAndTheRiver: [
     ['MAE', 'Maestranza bullring', 0.5, 2],
     ['TOR', 'Torre del Oro', 0.5, 2],
-    ['CRU', 'Guadalquivir cruise', 0.5, 2, 'pm'],
-    ['CAR', 'Hospital de la Caridad', 0.5, 2],
+    ['CRU', 'Guadalquivir cruise', 0.5, 1, 'pm'],
+    ['CAR', 'Hospital de la Caridad', 0.5, 1],
   ],
   triana: [
     ['TRI', 'Triana', 0.5, 2],
-    ['TRM', 'Triana market', 0.5, 2, 'am'],
+    ['TRM', 'Triana market', 0.5, 1, 'am'],
     ['CER', 'Ceramics workshops', 0.5, 2],
     ['CAS', 'Castillo de San Jorge', 0.5, 2],
-    ['BET', 'Calle Betis riverside bars', 0.5, 2, 'pm'],
+    ['BET', 'Calle Betis riverside bars', 0.5, 1, 'pm'],
   ],
   flamencoAndFood: [
     ['FLA', 'Flamenco tablao', 0.5, 2, 'pm'],

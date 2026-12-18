@@ -1,0 +1,521 @@
+{
+  "deck": "neworleans",
+  "title": "New Orleans",
+  "tiles": {
+    "JAC": {
+      "name": "Jackson Square",
+      "icon": "🎺",
+      "blurb": "The French Quarter's square of artists and brass bands, facing the cathedral.",
+      "at": [
+        29.9574,
+        -90.0629
+      ]
+    },
+    "CAT": {
+      "name": "St Louis Cathedral",
+      "icon": "⛪",
+      "blurb": "America's oldest continuously active cathedral, with three white spires.",
+      "at": [
+        29.958,
+        -90.0637
+      ]
+    },
+    "CDM": {
+      "name": "Café du Monde beignets",
+      "icon": "🍩",
+      "blurb": "Powdered beignets and chicory coffee since 1862.",
+      "at": [
+        29.9574,
+        -90.0618
+      ]
+    },
+    "BOU": {
+      "name": "Bourbon Street",
+      "icon": "🍹",
+      "blurb": "Neon bars and balconies.",
+      "at": [
+        29.959,
+        -90.065
+      ]
+    },
+    "ROY": {
+      "name": "Royal Street galleries",
+      "icon": "🖼️",
+      "blurb": "Antiques and street musicians.",
+      "at": [
+        29.958,
+        -90.066
+      ]
+    },
+    "FMK": {
+      "name": "French Market",
+      "icon": "🧺",
+      "blurb": "A riverside market.",
+      "at": [
+        29.959,
+        -90.0595
+      ]
+    },
+    "PRE": {
+      "name": "Preservation Hall",
+      "icon": "🎷",
+      "blurb": "Traditional jazz in a tiny hall.",
+      "at": [
+        29.9584,
+        -90.0654
+      ]
+    },
+    "CAB": {
+      "name": "The Cabildo",
+      "icon": "🏛️",
+      "blurb": "Where the Louisiana Purchase was signed.",
+      "at": [
+        29.9575,
+        -90.064
+      ]
+    },
+    "HNO": {
+      "name": "Historic New Orleans Collection",
+      "icon": "🏛️",
+      "blurb": "City history.",
+      "at": [
+        29.956,
+        -90.066
+      ]
+    },
+    "GHO": {
+      "name": "Ghost tour",
+      "icon": "👻",
+      "blurb": "Haunted French Quarter.",
+      "at": [
+        29.96,
+        -90.064
+      ]
+    },
+    "VOO": {
+      "name": "Voodoo museum",
+      "icon": "🪆",
+      "blurb": "Voodoo history.",
+      "at": [
+        29.9595,
+        -90.063
+      ]
+    },
+    "PAT": {
+      "name": "Pat O'Brien's hurricane",
+      "icon": "🍹",
+      "blurb": "The hurricane cocktail.",
+      "at": [
+        29.9578,
+        -90.0645
+      ]
+    },
+    "MUF": {
+      "name": "Muffuletta at Central Grocery",
+      "icon": "🥪",
+      "blurb": "Olive salad sandwiches.",
+      "at": [
+        29.9585,
+        -90.0612
+      ]
+    },
+    "LAF": {
+      "name": "Lafitte's Blacksmith Shop bar",
+      "icon": "🍺",
+      "blurb": "A candlelit old bar.",
+      "at": [
+        29.961,
+        -90.062
+      ]
+    },
+    "FRE": {
+      "name": "Frenchmen Street jazz",
+      "icon": "🎺",
+      "blurb": "Live music clubs.",
+      "at": [
+        29.964,
+        -90.0575
+      ]
+    },
+    "SPO": {
+      "name": "Spotted Cat Music Club",
+      "icon": "🎷",
+      "blurb": "A small jazz club.",
+      "at": [
+        29.9643,
+        -90.0573
+      ]
+    },
+    "ART": {
+      "name": "Frenchmen Art Market",
+      "icon": "🎨",
+      "blurb": "A night art market.",
+      "at": [
+        29.9645,
+        -90.057
+      ]
+    },
+    "BYW": {
+      "name": "Bywater murals",
+      "icon": "🎨",
+      "blurb": "Murals.",
+      "at": [
+        29.965,
+        -90.045
+      ]
+    },
+    "CRE": {
+      "name": "Crescent Park",
+      "icon": "🌳",
+      "blurb": "A riverside park.",
+      "at": [
+        29.962,
+        -90.048
+      ]
+    },
+    "GAR": {
+      "name": "Garden District mansions",
+      "icon": "🏡",
+      "blurb": "Antebellum mansions.",
+      "at": [
+        29.927,
+        -90.085
+      ]
+    },
+    "LCN": {
+      "name": "Lafayette Cemetery No. 1",
+      "icon": "🪦",
+      "blurb": "Above-ground tombs.",
+      "at": [
+        29.929,
+        -90.085
+      ]
+    },
+    "COM": {
+      "name": "Commander's Palace jazz brunch",
+      "icon": "🍽️",
+      "blurb": "Jazz brunch.",
+      "at": [
+        29.9285,
+        -90.0845
+      ]
+    },
+    "MAG": {
+      "name": "Magazine Street",
+      "icon": "🛍️",
+      "blurb": "Shops.",
+      "at": [
+        29.925,
+        -90.09
+      ]
+    },
+    "AUD": {
+      "name": "Audubon Zoo",
+      "icon": "🐊",
+      "blurb": "A zoo.",
+      "at": [
+        29.9235,
+        -90.131
+      ]
+    },
+    "AUP": {
+      "name": "Audubon Park",
+      "icon": "🌳",
+      "blurb": "Live oaks.",
+      "at": [
+        29.93,
+        -90.125
+      ]
+    },
+    "TUL": {
+      "name": "Tulane and Loyola",
+      "icon": "🎓",
+      "blurb": "Universities.",
+      "at": [
+        29.94,
+        -90.12
+      ]
+    },
+    "OAK": {
+      "name": "Oak Street po'boys",
+      "icon": "🥖",
+      "blurb": "Po'boys.",
+      "at": [
+        29.947,
+        -90.132
+      ]
+    },
+    "TIP": {
+      "name": "Tipitina's",
+      "icon": "🎸",
+      "blurb": "A music venue.",
+      "at": [
+        29.9175,
+        -90.105
+      ]
+    },
+    "CIT": {
+      "name": "City Park",
+      "icon": "🌳",
+      "blurb": "A large park.",
+      "at": [
+        29.993,
+        -90.098
+      ]
+    },
+    "NOM": {
+      "name": "New Orleans Museum of Art",
+      "icon": "🖼️",
+      "blurb": "Art museum.",
+      "at": [
+        29.9865,
+        -90.0935
+      ]
+    },
+    "SCU": {
+      "name": "Besthoff Sculpture Garden",
+      "icon": "🗿",
+      "blurb": "Sculpture garden.",
+      "at": [
+        29.987,
+        -90.094
+      ]
+    },
+    "CEM": {
+      "name": "St Louis Cemetery No. 1",
+      "icon": "🪦",
+      "blurb": "Marie Laveau's tomb.",
+      "at": [
+        29.9595,
+        -90.0715
+      ]
+    },
+    "TRE": {
+      "name": "Tremé and Congo Square",
+      "icon": "🥁",
+      "blurb": "The birthplace of jazz.",
+      "at": [
+        29.963,
+        -90.071
+      ]
+    },
+    "MAR": {
+      "name": "Mardi Gras World",
+      "icon": "🎭",
+      "blurb": "Parade float warehouse.",
+      "at": [
+        29.937,
+        -90.059
+      ]
+    },
+    "BAC": {
+      "name": "Backstreet Cultural Museum",
+      "icon": "🪶",
+      "blurb": "Mardi Gras Indian suits.",
+      "at": [
+        29.965,
+        -90.072
+      ]
+    },
+    "NWM": {
+      "name": "National WWII Museum",
+      "icon": "🪖",
+      "blurb": "WWII museum.",
+      "at": [
+        29.943,
+        -90.0705
+      ]
+    },
+    "OGD": {
+      "name": "Ogden Museum of Southern Art",
+      "icon": "🖼️",
+      "blurb": "Southern art.",
+      "at": [
+        29.944,
+        -90.07
+      ]
+    },
+    "CAC": {
+      "name": "Contemporary Arts Center",
+      "icon": "🎨",
+      "blurb": "Contemporary arts.",
+      "at": [
+        29.945,
+        -90.069
+      ]
+    },
+    "AQU": {
+      "name": "Aquarium of the Americas",
+      "icon": "🐠",
+      "blurb": "An aquarium.",
+      "at": [
+        29.9505,
+        -90.063
+      ]
+    },
+    "SUP": {
+      "name": "Caesars Superdome Saints game",
+      "icon": "🏈",
+      "blurb": "Saints football.",
+      "at": [
+        29.9511,
+        -90.0812
+      ]
+    },
+    "RIV": {
+      "name": "Riverwalk",
+      "icon": "🌊",
+      "blurb": "Mississippi riverfront.",
+      "at": [
+        29.948,
+        -90.063
+      ]
+    },
+    "GUM": {
+      "name": "Gumbo and jambalaya",
+      "icon": "🍲",
+      "blurb": "Creole stews.",
+      "at": [
+        29.957,
+        -90.066
+      ]
+    },
+    "CRA": {
+      "name": "Crawfish boil",
+      "icon": "🦞",
+      "blurb": "Spicy crawfish.",
+      "at": [
+        29.97,
+        -90.08
+      ]
+    },
+    "SAZ": {
+      "name": "Sazerac at the Roosevelt",
+      "icon": "🥃",
+      "blurb": "The city's cocktail.",
+      "at": [
+        29.955,
+        -90.071
+      ]
+    },
+    "COO": {
+      "name": "Creole cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Creole cooking.",
+      "at": [
+        29.957,
+        -90.064
+      ]
+    },
+    "SNO": {
+      "name": "Snoballs",
+      "icon": "🍧",
+      "blurb": "Shaved ice.",
+      "at": [
+        29.923,
+        -90.1
+      ]
+    },
+    "SWA": {
+      "name": "Swamp tour",
+      "icon": "🐊",
+      "blurb": "Bayou alligators.",
+      "at": [
+        29.8,
+        -90.15
+      ]
+    },
+    "AIR": {
+      "name": "Airboat ride",
+      "icon": "💨",
+      "blurb": "Airboats.",
+      "at": [
+        29.82,
+        -90.08
+      ]
+    },
+    "OAP": {
+      "name": "Oak Alley Plantation",
+      "icon": "🌳",
+      "blurb": "An oak alley.",
+      "at": [
+        30.004,
+        -90.775
+      ]
+    },
+    "WHI": {
+      "name": "Whitney Plantation",
+      "icon": "🕯️",
+      "blurb": "Slavery museum.",
+      "at": [
+        30.04,
+        -90.65
+      ]
+    },
+    "LAU": {
+      "name": "Laura Plantation",
+      "icon": "🏡",
+      "blurb": "A Creole plantation.",
+      "at": [
+        30.006,
+        -90.723
+      ]
+    },
+    "BAT": {
+      "name": "Baton Rouge",
+      "icon": "🏛️",
+      "blurb": "The state capital.",
+      "at": [
+        30.4515,
+        -91.1871
+      ]
+    },
+    "LAC": {
+      "name": "Lafayette and Cajun country",
+      "icon": "🪗",
+      "blurb": "Cajun music.",
+      "at": [
+        30.2241,
+        -92.0198
+      ]
+    },
+    "BAR": {
+      "name": "Barataria Preserve",
+      "icon": "🐊",
+      "blurb": "Wetland trails.",
+      "at": [
+        29.79,
+        -90.11
+      ]
+    },
+    "MSY": {
+      "name": "Louis Armstrong Airport",
+      "icon": "✈️",
+      "blurb": "New Orleans's airport.",
+      "at": [
+        29.9934,
+        -90.258
+      ]
+    },
+    "$STC": {
+      "name": "St Charles streetcar",
+      "icon": "🚋",
+      "blurb": "Streetcar."
+    },
+    "$FER": {
+      "name": "Algiers ferry",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$PAD": {
+      "name": "Steamboat Natchez",
+      "icon": "🛳️",
+      "blurb": "Steamboat."
+    },
+    "$MUL": {
+      "name": "Mule-drawn carriage",
+      "icon": "🐴",
+      "blurb": "Carriage."
+    }
+  }
+}

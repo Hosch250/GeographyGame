@@ -7,7 +7,7 @@ export const meta = {
   title: 'Kyoto',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -40,11 +40,11 @@ export const areas = {
   centralKyoto: [
     ['NIS', 'Nishiki Market', 0.5, 2],
     ['PON', 'Pontochō dinner', 0.5, 2, 'pm'],
-    ['NIJ', 'Nijō Castle', 0.5, 3],
+    ['NIJ', 'Nijō Castle', 0.5, 2],
     ['IMP', 'Kyoto Imperial Palace', 0.5, 2],
     ['MAN', 'Kyoto International Manga Museum', 0.5, 2],
     ['TER', 'Teramachi arcade', 0.5, 2],
-    ['KAM', 'Kamogawa riverbank', 0.5, 3],
+    ['KAM', 'Kamogawa riverbank', 0.5, 2],
   ],
   stationArea: [
     ['FUS', 'Fushimi Inari\'s torii gates', 0.5, 2, 'am'],

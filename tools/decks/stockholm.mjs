@@ -6,8 +6,8 @@ export const meta = {
   className: 'StockholmDeck',
   title: 'Stockholm',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'not balanced yet',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 5.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -45,15 +45,15 @@ export const areas = {
     ['DRA', 'Royal Dramatic Theatre', 0.5, 2, 'pm'],
   ],
   sodermalm: [
-    ['MON', 'Monteliusvägen view', 0.5, 2, 'pm'],
-    ['SKI', 'Skinnarviksberget at sunset', 0.5, 2, 'pm'],
+    ['MON', 'Monteliusvägen view', 0.5, 1, 'pm'],
+    ['SKI', 'Skinnarviksberget at sunset', 0.5, 1, 'pm'],
     ['SOF', 'SoFo vintage shops', 0.5, 2],
     ['MEA', 'Swedish meatballs', 0.5, 2],
     ['KAT', 'Katarina lift viewpoint', 0.5, 2],
   ],
   skeppsholmen: [
-    ['MOD', 'Moderna Museet', 0.5, 2],
-    ['ARC', 'ArkDes', 0.5, 2],
+    ['MOD', 'Moderna Museet', 0.5, 1],
+    ['ARC', 'ArkDes', 0.5, 1],
     ['AFH', 'af Chapman ship', 0.5, 2],
   ],
   northAndWest: [
@@ -81,7 +81,7 @@ export const areas = {
     ['$TUN', 'Tunnelbana art stations', 0.5, 2],
     ['$FER', 'Djurgården ferry', 0.5, 2],
     ['$WAX', 'Waxholmsbolaget archipelago boat', 0.5, 2],
-    ['$ARX', 'Arlanda Express', 0.5, 2],
+    ['$ARX', 'Arlanda Express', 0.5, 1],
   ],
 };
 

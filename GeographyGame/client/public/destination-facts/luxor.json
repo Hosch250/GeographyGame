@@ -1,0 +1,467 @@
+{
+  "deck": "luxor",
+  "title": "Luxor",
+  "tiles": {
+    "KAR": {
+      "name": "Karnak Temple",
+      "icon": "🏛️",
+      "blurb": "The largest temple complex of the ancient world, built over 2,000 years.",
+      "at": [
+        25.7188,
+        32.6573
+      ]
+    },
+    "HYP": {
+      "name": "Hypostyle Hall",
+      "icon": "🏛️",
+      "blurb": "134 giant carved columns in a forest of stone.",
+      "at": [
+        25.7186,
+        32.658
+      ]
+    },
+    "KSL": {
+      "name": "Karnak sound and light",
+      "icon": "🌙",
+      "blurb": "A night show through the Karnak ruins.",
+      "at": [
+        25.719,
+        32.6585
+      ]
+    },
+    "LUX": {
+      "name": "Luxor Temple",
+      "icon": "🏛️",
+      "blurb": "A riverside temple of Amenhotep III and Ramesses II.",
+      "at": [
+        25.6995,
+        32.6391
+      ]
+    },
+    "LTN": {
+      "name": "Luxor Temple at night",
+      "icon": "🌙",
+      "blurb": "Floodlit colossi after dark.",
+      "at": [
+        25.6998,
+        32.6393
+      ]
+    },
+    "AVE": {
+      "name": "Avenue of Sphinxes",
+      "icon": "🦁",
+      "blurb": "A 3-kilometer road of sphinxes between the temples.",
+      "at": [
+        25.709,
+        32.648
+      ]
+    },
+    "LMU": {
+      "name": "Luxor Museum",
+      "icon": "🏺",
+      "blurb": "A small museum of fine statues.",
+      "at": [
+        25.7075,
+        32.644
+      ]
+    },
+    "MUM": {
+      "name": "Mummification Museum",
+      "icon": "⚱️",
+      "blurb": "How the Egyptians made mummies.",
+      "at": [
+        25.702,
+        32.641
+      ]
+    },
+    "SOU": {
+      "name": "Luxor souk",
+      "icon": "🧺",
+      "blurb": "Spices and scarves.",
+      "at": [
+        25.697,
+        32.642
+      ]
+    },
+    "COR": {
+      "name": "Corniche felucca at sunset",
+      "icon": "⛵",
+      "blurb": "A sailboat at sunset.",
+      "at": [
+        25.699,
+        32.637
+      ]
+    },
+    "WIN": {
+      "name": "Winter Palace terrace",
+      "icon": "🏨",
+      "blurb": "A grand 1886 hotel.",
+      "at": [
+        25.697,
+        32.638
+      ]
+    },
+    "KOS": {
+      "name": "Koshari and falafel",
+      "icon": "🧆",
+      "blurb": "Egyptian street food.",
+      "at": [
+        25.698,
+        32.643
+      ]
+    },
+    "VOK": {
+      "name": "Valley of the Kings",
+      "icon": "⚰️",
+      "blurb": "Royal tombs cut into the hills.",
+      "at": [
+        25.7402,
+        32.6014
+      ]
+    },
+    "TUT": {
+      "name": "Tutankhamun's tomb",
+      "icon": "👑",
+      "blurb": "The boy king's tomb, still holding his mummy.",
+      "at": [
+        25.7405,
+        32.6014
+      ]
+    },
+    "SET": {
+      "name": "Tomb of Seti I",
+      "icon": "⚰️",
+      "blurb": "The longest and finest-painted tomb.",
+      "at": [
+        25.741,
+        32.602
+      ]
+    },
+    "RAM": {
+      "name": "Tomb of Ramesses VI",
+      "icon": "⚰️",
+      "blurb": "An astronomical ceiling.",
+      "at": [
+        25.7403,
+        32.6017
+      ]
+    },
+    "TOT": {
+      "name": "Tomb of the sons of Ramesses II",
+      "icon": "⚰️",
+      "blurb": "A huge family tomb.",
+      "at": [
+        25.74,
+        32.601
+      ]
+    },
+    "HAT": {
+      "name": "Temple of Hatshepsut",
+      "icon": "🏛️",
+      "blurb": "A terraced temple.",
+      "at": [
+        25.7383,
+        32.6065
+      ]
+    },
+    "MED": {
+      "name": "Medinet Habu",
+      "icon": "🏛️",
+      "blurb": "Deep carvings.",
+      "at": [
+        25.7195,
+        32.601
+      ]
+    },
+    "THE": {
+      "name": "The Ramesseum",
+      "icon": "🗿",
+      "blurb": "Ramesses II's mortuary temple.",
+      "at": [
+        25.728,
+        32.6105
+      ]
+    },
+    "COL": {
+      "name": "Colossi of Memnon",
+      "icon": "🗿",
+      "blurb": "Two giant seated statues.",
+      "at": [
+        25.7206,
+        32.6104
+      ]
+    },
+    "VOQ": {
+      "name": "Valley of the Queens",
+      "icon": "⚰️",
+      "blurb": "Queens' tombs.",
+      "at": [
+        25.728,
+        32.593
+      ]
+    },
+    "NEF": {
+      "name": "Tomb of Nefertari",
+      "icon": "🎨",
+      "blurb": "Egypt's most beautiful tomb.",
+      "at": [
+        25.7275,
+        32.5925
+      ]
+    },
+    "NOB": {
+      "name": "Tombs of the Nobles",
+      "icon": "🎨",
+      "blurb": "Scenes of daily life.",
+      "at": [
+        25.731,
+        32.609
+      ]
+    },
+    "DEM": {
+      "name": "Deir el-Medina workers' village",
+      "icon": "🏘️",
+      "blurb": "The tomb builders' village.",
+      "at": [
+        25.728,
+        32.6015
+      ]
+    },
+    "HOW": {
+      "name": "Howard Carter's house",
+      "icon": "🏠",
+      "blurb": "Carter's house.",
+      "at": [
+        25.733,
+        32.617
+      ]
+    },
+    "CAR": {
+      "name": "Carter's dig house",
+      "icon": "🔦",
+      "blurb": "His dig house.",
+      "at": [
+        25.7335,
+        32.6175
+      ]
+    },
+    "BAN": {
+      "name": "Banana island",
+      "icon": "🍌",
+      "blurb": "An island plantation.",
+      "at": [
+        25.68,
+        32.62
+      ]
+    },
+    "BAL": {
+      "name": "Hot-air balloon at dawn",
+      "icon": "🎈",
+      "blurb": "A balloon at sunrise.",
+      "at": [
+        25.72,
+        32.61
+      ]
+    },
+    "DON": {
+      "name": "Donkey ride over the hills",
+      "icon": "🫏",
+      "blurb": "Ride over the hills.",
+      "at": [
+        25.735,
+        32.61
+      ]
+    },
+    "ALA": {
+      "name": "Alabaster workshop",
+      "icon": "🏺",
+      "blurb": "Stone carving.",
+      "at": [
+        25.723,
+        32.613
+      ]
+    },
+    "VIL": {
+      "name": "Nubian village dinner",
+      "icon": "🏘️",
+      "blurb": "Nubian dinner.",
+      "at": [
+        25.71,
+        32.625
+      ]
+    },
+    "HIK": {
+      "name": "Hike over the Theban hills",
+      "icon": "🥾",
+      "blurb": "A hike between sites.",
+      "at": [
+        25.737,
+        32.604
+      ]
+    },
+    "GUR": {
+      "name": "Qurna mudbrick villages",
+      "icon": "🏘️",
+      "blurb": "Mudbrick villages.",
+      "at": [
+        25.732,
+        32.612
+      ]
+    },
+    "HOR": {
+      "name": "Horse ride on the West Bank",
+      "icon": "🐎",
+      "blurb": "Ride the fields.",
+      "at": [
+        25.715,
+        32.62
+      ]
+    },
+    "CRU": {
+      "name": "Nile cruise to Aswan",
+      "icon": "🛳️",
+      "blurb": "A river cruise.",
+      "at": [
+        25.4,
+        32.55
+      ]
+    },
+    "EDF": {
+      "name": "Edfu Temple",
+      "icon": "🦅",
+      "blurb": "A temple of Horus.",
+      "at": [
+        24.978,
+        32.873
+      ]
+    },
+    "KOM": {
+      "name": "Kom Ombo crocodile temple",
+      "icon": "🐊",
+      "blurb": "Crocodile mummies.",
+      "at": [
+        24.452,
+        32.928
+      ]
+    },
+    "ESN": {
+      "name": "Esna lock and temple",
+      "icon": "🏛️",
+      "blurb": "A lock and temple.",
+      "at": [
+        25.293,
+        32.556
+      ]
+    },
+    "DAH": {
+      "name": "Dahabiya sailing day",
+      "icon": "⛵",
+      "blurb": "A sailing boat.",
+      "at": [
+        25.1,
+        32.6
+      ]
+    },
+    "DEN": {
+      "name": "Dendera Temple",
+      "icon": "🏛️",
+      "blurb": "A temple of Hathor.",
+      "at": [
+        26.142,
+        32.67
+      ]
+    },
+    "ABY": {
+      "name": "Abydos",
+      "icon": "🏛️",
+      "blurb": "Seti I's temple.",
+      "at": [
+        26.185,
+        31.919
+      ]
+    },
+    "ASW": {
+      "name": "Aswan",
+      "icon": "⛵",
+      "blurb": "A southern city.",
+      "at": [
+        24.0889,
+        32.8998
+      ]
+    },
+    "PHI": {
+      "name": "Philae Temple",
+      "icon": "🏛️",
+      "blurb": "An island temple.",
+      "at": [
+        24.025,
+        32.884
+      ]
+    },
+    "ABU": {
+      "name": "Abu Simbel",
+      "icon": "🗿",
+      "blurb": "Colossal temples.",
+      "at": [
+        22.3372,
+        31.6258
+      ]
+    },
+    "HUR": {
+      "name": "Hurghada and the Red Sea",
+      "icon": "🏖️",
+      "blurb": "Red Sea beaches.",
+      "at": [
+        27.2579,
+        33.8116
+      ]
+    },
+    "ELK": {
+      "name": "El Kab",
+      "icon": "⚰️",
+      "blurb": "Rock tombs.",
+      "at": [
+        25.12,
+        32.8
+      ]
+    },
+    "KHA": {
+      "name": "Kharga Oasis",
+      "icon": "🌴",
+      "blurb": "A desert oasis.",
+      "at": [
+        25.45,
+        30.55
+      ]
+    },
+    "LXR": {
+      "name": "Luxor Airport",
+      "icon": "✈️",
+      "blurb": "Luxor's airport.",
+      "at": [
+        25.671,
+        32.7066
+      ]
+    },
+    "$CAL": {
+      "name": "Calèche carriage",
+      "icon": "🐎",
+      "blurb": "Horse carriages."
+    },
+    "$FEL": {
+      "name": "Felucca",
+      "icon": "⛵",
+      "blurb": "Sailboats."
+    },
+    "$FER": {
+      "name": "Local ferry across the Nile",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$SLP": {
+      "name": "Sleeper train to Cairo",
+      "icon": "🚂",
+      "blurb": "Night train."
+    }
+  }
+}

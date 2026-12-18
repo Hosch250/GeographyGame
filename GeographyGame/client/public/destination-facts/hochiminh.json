@@ -1,0 +1,490 @@
+{
+  "deck": "hochiminh",
+  "title": "Ho Chi Minh City",
+  "tiles": {
+    "BTM": {
+      "name": "Bến Thành Market",
+      "icon": "🧺",
+      "blurb": "Saigon's landmark market under a clock tower.",
+      "at": [
+        10.7725,
+        106.698
+      ]
+    },
+    "BTN": {
+      "name": "Bến Thành night market",
+      "icon": "🏮",
+      "blurb": "Street food stalls around the market at night.",
+      "at": [
+        10.772,
+        106.699
+      ]
+    },
+    "NOT": {
+      "name": "Notre-Dame Cathedral Basilica",
+      "icon": "⛪",
+      "blurb": "A red-brick cathedral built of French materials.",
+      "at": [
+        10.7798,
+        106.699
+      ]
+    },
+    "CPO": {
+      "name": "Central Post Office",
+      "icon": "📮",
+      "blurb": "A French colonial post office with an iron roof.",
+      "at": [
+        10.78,
+        106.7
+      ]
+    },
+    "IND": {
+      "name": "Independence Palace",
+      "icon": "🏛️",
+      "blurb": "The palace where tanks crashed the gates in 1975.",
+      "at": [
+        10.777,
+        106.6953
+      ]
+    },
+    "WAR": {
+      "name": "War Remnants Museum",
+      "icon": "🪖",
+      "blurb": "The Vietnam War from the Vietnamese side.",
+      "at": [
+        10.7795,
+        106.692
+      ]
+    },
+    "OPE": {
+      "name": "Saigon Opera House",
+      "icon": "🎭",
+      "blurb": "A colonial opera house.",
+      "at": [
+        10.7765,
+        106.7032
+      ]
+    },
+    "NGU": {
+      "name": "Nguyễn Huệ walking street",
+      "icon": "🚶",
+      "blurb": "A pedestrian boulevard.",
+      "at": [
+        10.774,
+        106.7035
+      ]
+    },
+    "BIT": {
+      "name": "Bitexco Sky Deck",
+      "icon": "🏙️",
+      "blurb": "A tower deck with a helipad.",
+      "at": [
+        10.7717,
+        106.7044
+      ]
+    },
+    "CAF": {
+      "name": "Café Apartments",
+      "icon": "☕",
+      "blurb": "A block of cafés.",
+      "at": [
+        10.7735,
+        106.704
+      ]
+    },
+    "BOO": {
+      "name": "Book Street",
+      "icon": "📚",
+      "blurb": "A street of bookstores.",
+      "at": [
+        10.7805,
+        106.6995
+      ]
+    },
+    "CIT": {
+      "name": "City Hall",
+      "icon": "🏛️",
+      "blurb": "A French Hôtel de Ville.",
+      "at": [
+        10.7765,
+        106.701
+      ]
+    },
+    "FAM": {
+      "name": "Fine Arts Museum",
+      "icon": "🖼️",
+      "blurb": "Art in a yellow mansion.",
+      "at": [
+        10.77,
+        106.699
+      ]
+    },
+    "HCM": {
+      "name": "Ho Chi Minh City Museum",
+      "icon": "🏛️",
+      "blurb": "City history in a palace.",
+      "at": [
+        10.776,
+        106.7
+      ]
+    },
+    "BUI": {
+      "name": "Bùi Viện backpacker street",
+      "icon": "🍺",
+      "blurb": "A street of bars.",
+      "at": [
+        10.767,
+        106.693
+      ]
+    },
+    "JAD": {
+      "name": "Jade Emperor Pagoda",
+      "icon": "🛕",
+      "blurb": "A Taoist pagoda of incense.",
+      "at": [
+        10.792,
+        106.698
+      ]
+    },
+    "TDI": {
+      "name": "Tân Định pink church",
+      "icon": "⛪",
+      "blurb": "A bright pink church.",
+      "at": [
+        10.7885,
+        106.6905
+      ]
+    },
+    "XAL": {
+      "name": "Xá Lợi Pagoda",
+      "icon": "🛕",
+      "blurb": "A pagoda of protest.",
+      "at": [
+        10.779,
+        106.688
+      ]
+    },
+    "VTR": {
+      "name": "Vĩnh Nghiêm Pagoda",
+      "icon": "🛕",
+      "blurb": "A large pagoda.",
+      "at": [
+        10.79,
+        106.683
+      ]
+    },
+    "BIN": {
+      "name": "Bình Tây Market",
+      "icon": "🧺",
+      "blurb": "Cholon's wholesale market.",
+      "at": [
+        10.75,
+        106.651
+      ]
+    },
+    "THI": {
+      "name": "Thiên Hậu Temple",
+      "icon": "🛕",
+      "blurb": "A temple of hanging incense coils.",
+      "at": [
+        10.753,
+        106.661
+      ]
+    },
+    "QAH": {
+      "name": "Quan Âm Pagoda",
+      "icon": "🛕",
+      "blurb": "A Chinese temple.",
+      "at": [
+        10.754,
+        106.66
+      ]
+    },
+    "CHT": {
+      "name": "Cha Tam Church",
+      "icon": "⛪",
+      "blurb": "A church in Chinatown.",
+      "at": [
+        10.752,
+        106.652
+      ]
+    },
+    "RCR": {
+      "name": "Saigon River dinner cruise",
+      "icon": "🛳️",
+      "blurb": "Dinner on the river.",
+      "at": [
+        10.77,
+        106.707
+      ]
+    },
+    "THU": {
+      "name": "Thủ Thiêm view",
+      "icon": "🌆",
+      "blurb": "The skyline across the river.",
+      "at": [
+        10.774,
+        106.712
+      ]
+    },
+    "LAN": {
+      "name": "Landmark 81 SkyView",
+      "icon": "🏙️",
+      "blurb": "Vietnam's tallest building.",
+      "at": [
+        10.795,
+        106.722
+      ]
+    },
+    "TDH": {
+      "name": "Thảo Điền cafés",
+      "icon": "☕",
+      "blurb": "Expat cafés.",
+      "at": [
+        10.803,
+        106.735
+      ]
+    },
+    "COM": {
+      "name": "Cơm tấm breakfast",
+      "icon": "🍚",
+      "blurb": "Broken rice with pork.",
+      "at": [
+        10.775,
+        106.69
+      ]
+    },
+    "BMI": {
+      "name": "Bánh mì Huỳnh Hoa",
+      "icon": "🥖",
+      "blurb": "A famous banh mi.",
+      "at": [
+        10.77,
+        106.692
+      ]
+    },
+    "SNL": {
+      "name": "Snail street in District 4",
+      "icon": "🐌",
+      "blurb": "Shellfish stalls.",
+      "at": [
+        10.759,
+        106.703
+      ]
+    },
+    "MOT": {
+      "name": "Motorbike street food tour",
+      "icon": "🛵",
+      "blurb": "Eat by motorbike.",
+      "at": [
+        10.76,
+        106.69
+      ]
+    },
+    "COF": {
+      "name": "Vietnamese coffee workshop",
+      "icon": "☕",
+      "blurb": "Learn Vietnamese coffee.",
+      "at": [
+        10.775,
+        106.7
+      ]
+    },
+    "ROF": {
+      "name": "Rooftop bar",
+      "icon": "🍸",
+      "blurb": "Drinks above the city.",
+      "at": [
+        10.776,
+        106.704
+      ]
+    },
+    "COO": {
+      "name": "Cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn to cook.",
+      "at": [
+        10.778,
+        106.695
+      ]
+    },
+    "GDP": {
+      "name": "Golden Dragon water puppets",
+      "icon": "🎭",
+      "blurb": "Water puppets.",
+      "at": [
+        10.777,
+        106.695
+      ]
+    },
+    "AOS": {
+      "name": "À Ố Show at the Opera House",
+      "icon": "🎪",
+      "blurb": "Bamboo circus.",
+      "at": [
+        10.7766,
+        106.703
+      ]
+    },
+    "TAO": {
+      "name": "Tao Đàn Park birds",
+      "icon": "🐦",
+      "blurb": "Songbird cages in a park.",
+      "at": [
+        10.774,
+        106.693
+      ]
+    },
+    "ZOO": {
+      "name": "Saigon Zoo and Botanical Garden",
+      "icon": "🐘",
+      "blurb": "An old zoo.",
+      "at": [
+        10.7875,
+        106.705
+      ]
+    },
+    "DAM": {
+      "name": "Đầm Sen park",
+      "icon": "🎢",
+      "blurb": "An amusement park.",
+      "at": [
+        10.768,
+        106.637
+      ]
+    },
+    "CCT": {
+      "name": "Củ Chi Tunnels",
+      "icon": "🕳️",
+      "blurb": "Viet Cong tunnels.",
+      "at": [
+        11.142,
+        106.462
+      ]
+    },
+    "CAO": {
+      "name": "Cao Đài Temple, Tây Ninh",
+      "icon": "🛕",
+      "blurb": "A colorful syncretic temple.",
+      "at": [
+        11.3,
+        106.13
+      ]
+    },
+    "BAD": {
+      "name": "Bà Đen Mountain cable car",
+      "icon": "🚡",
+      "blurb": "A holy mountain.",
+      "at": [
+        11.37,
+        106.17
+      ]
+    },
+    "MKD": {
+      "name": "Mekong Delta boats",
+      "icon": "🛶",
+      "blurb": "River channels.",
+      "at": [
+        10.36,
+        106.36
+      ]
+    },
+    "CAI": {
+      "name": "Cái Răng floating market",
+      "icon": "🛶",
+      "blurb": "A floating market.",
+      "at": [
+        10,
+        105.75
+      ]
+    },
+    "BTR": {
+      "name": "Bến Tre coconut village",
+      "icon": "🥥",
+      "blurb": "A coconut village.",
+      "at": [
+        10.24,
+        106.375
+      ]
+    },
+    "CGI": {
+      "name": "Cần Giờ mangroves",
+      "icon": "🐒",
+      "blurb": "Mangroves and monkeys.",
+      "at": [
+        10.41,
+        106.95
+      ]
+    },
+    "VUN": {
+      "name": "Vũng Tàu",
+      "icon": "🏖️",
+      "blurb": "A beach city.",
+      "at": [
+        10.346,
+        107.084
+      ]
+    },
+    "MUI": {
+      "name": "Mũi Né sand dunes",
+      "icon": "🏜️",
+      "blurb": "Red and white dunes.",
+      "at": [
+        10.95,
+        108.28
+      ]
+    },
+    "PQC": {
+      "name": "Phú Quốc",
+      "icon": "🏝️",
+      "blurb": "An island of beaches.",
+      "at": [
+        10.227,
+        103.968
+      ]
+    },
+    "CDA": {
+      "name": "Côn Đảo",
+      "icon": "🐢",
+      "blurb": "Remote islands.",
+      "at": [
+        8.68,
+        106.61
+      ]
+    },
+    "SGN": {
+      "name": "Tân Sơn Nhất Airport",
+      "icon": "✈️",
+      "blurb": "Saigon's airport.",
+      "at": [
+        10.8188,
+        106.6519
+      ]
+    },
+    "$BUS": {
+      "name": "Saigon Waterbus",
+      "icon": "🛥️",
+      "blurb": "River buses."
+    },
+    "$MET": {
+      "name": "Metro Line 1",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$GRB": {
+      "name": "Grab motorbike",
+      "icon": "🛵",
+      "blurb": "Motorbike taxis."
+    },
+    "$CYC": {
+      "name": "Cyclo",
+      "icon": "🚲",
+      "blurb": "Pedal rickshaws."
+    },
+    "$FER": {
+      "name": "Ferry to Vũng Tàu",
+      "icon": "⛴️",
+      "blurb": "Ferry to the coast."
+    }
+  }
+}

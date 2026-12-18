@@ -1,0 +1,508 @@
+{
+  "deck": "kualalumpur",
+  "title": "Kuala Lumpur",
+  "tiles": {
+    "PET": {
+      "name": "Petronas Towers skybridge",
+      "icon": "🏙️",
+      "blurb": "The twin towers and the bridge linking them on floor 41.",
+      "at": [
+        3.1579,
+        101.7116
+      ]
+    },
+    "KLP": {
+      "name": "KLCC Park fountain show",
+      "icon": "⛲",
+      "blurb": "A park with a musical fountain show.",
+      "at": [
+        3.1545,
+        101.714
+      ]
+    },
+    "AQU": {
+      "name": "Aquaria KLCC",
+      "icon": "🦈",
+      "blurb": "An aquarium tunnel of sharks.",
+      "at": [
+        3.1535,
+        101.7135
+      ]
+    },
+    "SUR": {
+      "name": "Suria KLCC",
+      "icon": "🛍️",
+      "blurb": "A mall below the towers.",
+      "at": [
+        3.1575,
+        101.712
+      ]
+    },
+    "HEL": {
+      "name": "Heli Lounge rooftop",
+      "icon": "🍸",
+      "blurb": "A helipad turned bar.",
+      "at": [
+        3.149,
+        101.709
+      ]
+    },
+    "TRX": {
+      "name": "TRX and Exchange 106",
+      "icon": "🏙️",
+      "blurb": "A new financial district.",
+      "at": [
+        3.142,
+        101.718
+      ]
+    },
+    "JAL": {
+      "name": "Jalan Alor night food",
+      "icon": "🍢",
+      "blurb": "Street food every night.",
+      "at": [
+        3.1455,
+        101.7085
+      ]
+    },
+    "PAV": {
+      "name": "Pavilion KL",
+      "icon": "🛍️",
+      "blurb": "A luxury mall.",
+      "at": [
+        3.149,
+        101.713
+      ]
+    },
+    "CAN": {
+      "name": "Changkat bars",
+      "icon": "🍺",
+      "blurb": "A street of bars.",
+      "at": [
+        3.1475,
+        101.705
+      ]
+    },
+    "REF": {
+      "name": "Reflexology on Bintang Walk",
+      "icon": "🦶",
+      "blurb": "Foot massage.",
+      "at": [
+        3.1465,
+        101.711
+      ]
+    },
+    "KLT": {
+      "name": "KL Tower and the sky box",
+      "icon": "🗼",
+      "blurb": "A glass box on a tower.",
+      "at": [
+        3.1528,
+        101.7039
+      ]
+    },
+    "ECO": {
+      "name": "KL Forest Eco Park",
+      "icon": "🌳",
+      "blurb": "Rainforest canopy walk.",
+      "at": [
+        3.152,
+        101.701
+      ]
+    },
+    "MER": {
+      "name": "Merdeka Square",
+      "icon": "🇲🇾",
+      "blurb": "Where independence was declared.",
+      "at": [
+        3.1478,
+        101.6936
+      ]
+    },
+    "SAB": {
+      "name": "Sultan Abdul Samad Building",
+      "icon": "🕰️",
+      "blurb": "A Moorish clock tower.",
+      "at": [
+        3.1485,
+        101.6945
+      ]
+    },
+    "MJM": {
+      "name": "Masjid Jamek",
+      "icon": "🕌",
+      "blurb": "A mosque at the river confluence.",
+      "at": [
+        3.149,
+        101.696
+      ]
+    },
+    "RIV": {
+      "name": "River of Life at night",
+      "icon": "💙",
+      "blurb": "Blue mist lights at night.",
+      "at": [
+        3.1485,
+        101.6955
+      ]
+    },
+    "CMK": {
+      "name": "Central Market",
+      "icon": "🎨",
+      "blurb": "Art Deco crafts market.",
+      "at": [
+        3.1455,
+        101.6955
+      ]
+    },
+    "KAS": {
+      "name": "Kasturi Walk",
+      "icon": "🛍️",
+      "blurb": "A covered street.",
+      "at": [
+        3.145,
+        101.696
+      ]
+    },
+    "TEX": {
+      "name": "Textile Museum",
+      "icon": "🧵",
+      "blurb": "Batik and songket.",
+      "at": [
+        3.147,
+        101.695
+      ]
+    },
+    "MOE": {
+      "name": "Merdeka 118",
+      "icon": "🏙️",
+      "blurb": "The world's second-tallest building.",
+      "at": [
+        3.141,
+        101.7
+      ]
+    },
+    "PTS": {
+      "name": "Petaling Street",
+      "icon": "🏮",
+      "blurb": "Chinatown market.",
+      "at": [
+        3.144,
+        101.698
+      ]
+    },
+    "SRI": {
+      "name": "Sri Mahamariamman Temple",
+      "icon": "🛕",
+      "blurb": "KL's oldest Hindu temple.",
+      "at": [
+        3.143,
+        101.697
+      ]
+    },
+    "GUA": {
+      "name": "Guan Di Temple",
+      "icon": "🛕",
+      "blurb": "A Taoist temple.",
+      "at": [
+        3.1435,
+        101.6975
+      ]
+    },
+    "KWA": {
+      "name": "Kwai Chai Hong lanes",
+      "icon": "🏘️",
+      "blurb": "Restored back lanes.",
+      "at": [
+        3.145,
+        101.6985
+      ]
+    },
+    "ZIC": {
+      "name": "Chinatown dim sum",
+      "icon": "🥟",
+      "blurb": "Dim sum.",
+      "at": [
+        3.1445,
+        101.699
+      ]
+    },
+    "LIN": {
+      "name": "Little India",
+      "icon": "🌺",
+      "blurb": "Brickfields' Little India.",
+      "at": [
+        3.131,
+        101.685
+      ]
+    },
+    "THE": {
+      "name": "Thean Hou Temple",
+      "icon": "🏮",
+      "blurb": "A hilltop Chinese temple.",
+      "at": [
+        3.122,
+        101.687
+      ]
+    },
+    "NMU": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Malaysian history.",
+      "at": [
+        3.1375,
+        101.6875
+      ]
+    },
+    "MAB": {
+      "name": "Mid Valley Megamall",
+      "icon": "🛍️",
+      "blurb": "A mall.",
+      "at": [
+        3.118,
+        101.677
+      ]
+    },
+    "PER": {
+      "name": "Perdana Botanical Garden",
+      "icon": "🌳",
+      "blurb": "Lake gardens.",
+      "at": [
+        3.143,
+        101.685
+      ]
+    },
+    "BIR": {
+      "name": "KL Bird Park",
+      "icon": "🦜",
+      "blurb": "A walk-in aviary.",
+      "at": [
+        3.1425,
+        101.688
+      ]
+    },
+    "BUT": {
+      "name": "Butterfly Park",
+      "icon": "🦋",
+      "blurb": "Butterflies.",
+      "at": [
+        3.144,
+        101.689
+      ]
+    },
+    "IAM": {
+      "name": "Islamic Arts Museum",
+      "icon": "🕌",
+      "blurb": "Islamic art.",
+      "at": [
+        3.1415,
+        101.69
+      ]
+    },
+    "NMQ": {
+      "name": "National Mosque",
+      "icon": "🕌",
+      "blurb": "A modern mosque.",
+      "at": [
+        3.142,
+        101.6915
+      ]
+    },
+    "TUG": {
+      "name": "National Monument",
+      "icon": "🗿",
+      "blurb": "A bronze war memorial.",
+      "at": [
+        3.1505,
+        101.685
+      ]
+    },
+    "OLD": {
+      "name": "Old KL railway station",
+      "icon": "🚉",
+      "blurb": "A Moorish station.",
+      "at": [
+        3.1395,
+        101.6935
+      ]
+    },
+    "KBA": {
+      "name": "Kampung Baru nasi lemak",
+      "icon": "🍛",
+      "blurb": "Coconut rice.",
+      "at": [
+        3.165,
+        101.7
+      ]
+    },
+    "CHK": {
+      "name": "Chow Kit market",
+      "icon": "🧺",
+      "blurb": "A wet market.",
+      "at": [
+        3.165,
+        101.698
+      ]
+    },
+    "PNA": {
+      "name": "Saloma Link bridge at night",
+      "icon": "🌉",
+      "blurb": "A lit bridge.",
+      "at": [
+        3.161,
+        101.706
+      ]
+    },
+    "ROT": {
+      "name": "Roti canai and teh tarik",
+      "icon": "🫓",
+      "blurb": "Flatbread and pulled tea.",
+      "at": [
+        3.15,
+        101.7
+      ]
+    },
+    "SAT": {
+      "name": "Satay at Kajang",
+      "icon": "🍢",
+      "blurb": "Famous satay.",
+      "at": [
+        2.993,
+        101.788
+      ]
+    },
+    "COO": {
+      "name": "Malaysian cooking class",
+      "icon": "👩‍🍳",
+      "blurb": "Learn rendang.",
+      "at": [
+        3.15,
+        101.71
+      ]
+    },
+    "BAT": {
+      "name": "Batu Caves",
+      "icon": "🛕",
+      "blurb": "Rainbow steps to a cave temple.",
+      "at": [
+        3.2379,
+        101.684
+      ]
+    },
+    "PUT": {
+      "name": "Putrajaya",
+      "icon": "🕌",
+      "blurb": "A planned capital.",
+      "at": [
+        2.9264,
+        101.6964
+      ]
+    },
+    "GEN": {
+      "name": "Genting Highlands",
+      "icon": "🎰",
+      "blurb": "A hill resort.",
+      "at": [
+        3.4236,
+        101.7934
+      ]
+    },
+    "FRA": {
+      "name": "Fraser's Hill",
+      "icon": "🏡",
+      "blurb": "A colonial hill station.",
+      "at": [
+        3.712,
+        101.736
+      ]
+    },
+    "CAM": {
+      "name": "Cameron Highlands tea",
+      "icon": "🍵",
+      "blurb": "Tea plantations.",
+      "at": [
+        4.471,
+        101.377
+      ]
+    },
+    "MEL": {
+      "name": "Melaka",
+      "icon": "🏛️",
+      "blurb": "A colonial port town.",
+      "at": [
+        2.1896,
+        102.2501
+      ]
+    },
+    "FIR": {
+      "name": "Kuala Selangor fireflies",
+      "icon": "✨",
+      "blurb": "Fireflies on a river.",
+      "at": [
+        3.36,
+        101.26
+      ]
+    },
+    "SKY": {
+      "name": "Sky Mirror at Kuala Selangor",
+      "icon": "🪞",
+      "blurb": "A reflective sandbar.",
+      "at": [
+        3.34,
+        101.22
+      ]
+    },
+    "KAN": {
+      "name": "Kanching waterfalls",
+      "icon": "💦",
+      "blurb": "Waterfalls.",
+      "at": [
+        3.3,
+        101.62
+      ]
+    },
+    "IPO": {
+      "name": "Ipoh",
+      "icon": "🏘️",
+      "blurb": "A tin-mining town.",
+      "at": [
+        4.5975,
+        101.0901
+      ]
+    },
+    "KUL": {
+      "name": "KLIA Airport",
+      "icon": "✈️",
+      "blurb": "KL's airport.",
+      "at": [
+        2.7456,
+        101.7099
+      ]
+    },
+    "$LRT": {
+      "name": "LRT and MRT",
+      "icon": "🚇",
+      "blurb": "Rail."
+    },
+    "$MON": {
+      "name": "KL Monorail",
+      "icon": "🚝",
+      "blurb": "Monorail."
+    },
+    "$GOK": {
+      "name": "Go KL free bus",
+      "icon": "🚌",
+      "blurb": "Free buses."
+    },
+    "$KLX": {
+      "name": "KLIA Ekspres",
+      "icon": "🚄",
+      "blurb": "Airport train."
+    },
+    "$ETS": {
+      "name": "ETS train",
+      "icon": "🚆",
+      "blurb": "Intercity train."
+    }
+  }
+}

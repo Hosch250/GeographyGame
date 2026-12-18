@@ -1,0 +1,553 @@
+{
+  "deck": "sanfrancisco",
+  "title": "San Francisco",
+  "tiles": {
+    "GGB": {
+      "name": "Walk the Golden Gate Bridge",
+      "icon": "🌉",
+      "blurb": "A walk across the orange span over the Golden Gate strait.",
+      "at": [
+        37.8199,
+        -122.4783
+      ]
+    },
+    "VIS": {
+      "name": "Golden Gate Bridge Welcome Center",
+      "icon": "🌉",
+      "blurb": "The bridge's welcome center and plaza.",
+      "at": [
+        37.8078,
+        -122.475
+      ]
+    },
+    "BAT": {
+      "name": "Battery Spencer view",
+      "icon": "📷",
+      "blurb": "The classic bridge photo.",
+      "at": [
+        37.8293,
+        -122.4826
+      ]
+    },
+    "CRF": {
+      "name": "Crissy Field",
+      "icon": "🏖️",
+      "blurb": "A bayfront park.",
+      "at": [
+        37.804,
+        -122.465
+      ]
+    },
+    "PFA": {
+      "name": "Palace of Fine Arts",
+      "icon": "🏛️",
+      "blurb": "A rotunda by a lagoon.",
+      "at": [
+        37.8029,
+        -122.4484
+      ]
+    },
+    "PRE": {
+      "name": "The Presidio and the Tunnel Tops",
+      "icon": "🌲",
+      "blurb": "Parkland.",
+      "at": [
+        37.801,
+        -122.456
+      ]
+    },
+    "BAK": {
+      "name": "Baker Beach",
+      "icon": "🏖️",
+      "blurb": "A beach.",
+      "at": [
+        37.7936,
+        -122.4836
+      ]
+    },
+    "LEG": {
+      "name": "Legion of Honor",
+      "icon": "🖼️",
+      "blurb": "An art museum.",
+      "at": [
+        37.7845,
+        -122.5008
+      ]
+    },
+    "LAN": {
+      "name": "Lands End trail",
+      "icon": "🥾",
+      "blurb": "A coastal trail.",
+      "at": [
+        37.787,
+        -122.505
+      ]
+    },
+    "SUT": {
+      "name": "Sutro Baths ruins",
+      "icon": "🏚️",
+      "blurb": "Ruins.",
+      "at": [
+        37.7804,
+        -122.5137
+      ]
+    },
+    "DEY": {
+      "name": "de Young Museum",
+      "icon": "🖼️",
+      "blurb": "An art museum.",
+      "at": [
+        37.7715,
+        -122.4687
+      ]
+    },
+    "CAS": {
+      "name": "California Academy of Sciences",
+      "icon": "🐧",
+      "blurb": "Science museum.",
+      "at": [
+        37.7699,
+        -122.4661
+      ]
+    },
+    "JTG": {
+      "name": "Japanese Tea Garden",
+      "icon": "🍵",
+      "blurb": "Tea garden.",
+      "at": [
+        37.7702,
+        -122.4703
+      ]
+    },
+    "CON": {
+      "name": "Conservatory of Flowers",
+      "icon": "🌺",
+      "blurb": "A glasshouse.",
+      "at": [
+        37.7726,
+        -122.4602
+      ]
+    },
+    "OCB": {
+      "name": "Ocean Beach at sunset",
+      "icon": "🌅",
+      "blurb": "Sunset.",
+      "at": [
+        37.7594,
+        -122.5107
+      ]
+    },
+    "ALC": {
+      "name": "Alcatraz",
+      "icon": "🏝️",
+      "blurb": "The former prison island.",
+      "at": [
+        37.8267,
+        -122.423
+      ]
+    },
+    "ANT": {
+      "name": "Alcatraz night tour",
+      "icon": "🌙",
+      "blurb": "Night tour.",
+      "at": [
+        37.827,
+        -122.4225
+      ]
+    },
+    "PNN": {
+      "name": "Pier 39 sea lions",
+      "icon": "🦭",
+      "blurb": "Sea lions.",
+      "at": [
+        37.8087,
+        -122.4098
+      ]
+    },
+    "FWH": {
+      "name": "Fisherman's Wharf chowder",
+      "icon": "🍲",
+      "blurb": "Chowder in sourdough.",
+      "at": [
+        37.808,
+        -122.4177
+      ]
+    },
+    "GHI": {
+      "name": "Ghirardelli Square",
+      "icon": "🍫",
+      "blurb": "Chocolate.",
+      "at": [
+        37.8058,
+        -122.4229
+      ]
+    },
+    "EXP": {
+      "name": "Exploratorium",
+      "icon": "🔬",
+      "blurb": "Science museum.",
+      "at": [
+        37.8017,
+        -122.3973
+      ]
+    },
+    "FBM": {
+      "name": "Ferry Building Marketplace",
+      "icon": "🧺",
+      "blurb": "Food hall.",
+      "at": [
+        37.7955,
+        -122.3937
+      ]
+    },
+    "MAR": {
+      "name": "Maritime park and Hyde Street Pier",
+      "icon": "⛵",
+      "blurb": "Historic ships.",
+      "at": [
+        37.8066,
+        -122.4216
+      ]
+    },
+    "CHN": {
+      "name": "Chinatown",
+      "icon": "🏮",
+      "blurb": "Chinatown.",
+      "at": [
+        37.7941,
+        -122.4078
+      ]
+    },
+    "DIM": {
+      "name": "Dim sum",
+      "icon": "🥟",
+      "blurb": "Dim sum.",
+      "at": [
+        37.795,
+        -122.4065
+      ]
+    },
+    "NOB": {
+      "name": "North Beach cafés",
+      "icon": "☕",
+      "blurb": "Cafés.",
+      "at": [
+        37.7998,
+        -122.4085
+      ]
+    },
+    "CLI": {
+      "name": "City Lights Bookstore",
+      "icon": "📚",
+      "blurb": "Beat bookstore.",
+      "at": [
+        37.7976,
+        -122.4065
+      ]
+    },
+    "COI": {
+      "name": "Coit Tower",
+      "icon": "🗼",
+      "blurb": "A tower.",
+      "at": [
+        37.8024,
+        -122.4058
+      ]
+    },
+    "TEL": {
+      "name": "Telegraph Hill parrots",
+      "icon": "🦜",
+      "blurb": "Wild parrots.",
+      "at": [
+        37.801,
+        -122.404
+      ]
+    },
+    "LOM": {
+      "name": "Lombard Street",
+      "icon": "🌸",
+      "blurb": "Crooked street.",
+      "at": [
+        37.8021,
+        -122.4187
+      ]
+    },
+    "GRC": {
+      "name": "Grace Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral.",
+      "at": [
+        37.7919,
+        -122.413
+      ]
+    },
+    "CCM": {
+      "name": "Cable Car Museum",
+      "icon": "🚋",
+      "blurb": "Cable car museum.",
+      "at": [
+        37.7946,
+        -122.4115
+      ]
+    },
+    "USQ": {
+      "name": "Union Square",
+      "icon": "🛍️",
+      "blurb": "Shopping.",
+      "at": [
+        37.788,
+        -122.4075
+      ]
+    },
+    "SFM": {
+      "name": "SFMOMA",
+      "icon": "🖼️",
+      "blurb": "Modern art.",
+      "at": [
+        37.7857,
+        -122.4011
+      ]
+    },
+    "YBG": {
+      "name": "Yerba Buena Gardens",
+      "icon": "🌳",
+      "blurb": "Gardens.",
+      "at": [
+        37.785,
+        -122.402
+      ]
+    },
+    "ORA": {
+      "name": "Oracle Park game",
+      "icon": "⚾",
+      "blurb": "Baseball.",
+      "at": [
+        37.7786,
+        -122.3893
+      ]
+    },
+    "CVC": {
+      "name": "City Hall",
+      "icon": "🏛️",
+      "blurb": "City Hall.",
+      "at": [
+        37.7793,
+        -122.4193
+      ]
+    },
+    "OPE": {
+      "name": "SF Opera",
+      "icon": "🎭",
+      "blurb": "Opera.",
+      "at": [
+        37.7782,
+        -122.421
+      ]
+    },
+    "MIS": {
+      "name": "Mission Dolores",
+      "icon": "⛪",
+      "blurb": "A mission.",
+      "at": [
+        37.7643,
+        -122.4269
+      ]
+    },
+    "DOL": {
+      "name": "Dolores Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        37.7596,
+        -122.4269
+      ]
+    },
+    "CLA": {
+      "name": "Clarion Alley murals",
+      "icon": "🎨",
+      "blurb": "Murals.",
+      "at": [
+        37.763,
+        -122.421
+      ]
+    },
+    "BUR": {
+      "name": "Mission burrito",
+      "icon": "🌯",
+      "blurb": "Burrito.",
+      "at": [
+        37.761,
+        -122.419
+      ]
+    },
+    "CAT": {
+      "name": "Castro",
+      "icon": "🏳️‍🌈",
+      "blurb": "Castro.",
+      "at": [
+        37.7609,
+        -122.435
+      ]
+    },
+    "HAI": {
+      "name": "Haight-Ashbury",
+      "icon": "🌼",
+      "blurb": "Hippie district.",
+      "at": [
+        37.7692,
+        -122.4481
+      ]
+    },
+    "PAI": {
+      "name": "Painted Ladies",
+      "icon": "🏠",
+      "blurb": "Victorian houses.",
+      "at": [
+        37.7763,
+        -122.4328
+      ]
+    },
+    "TWP": {
+      "name": "Twin Peaks",
+      "icon": "⛰️",
+      "blurb": "A view.",
+      "at": [
+        37.7544,
+        -122.4477
+      ]
+    },
+    "MUI": {
+      "name": "Muir Woods",
+      "icon": "🌲",
+      "blurb": "Redwoods.",
+      "at": [
+        37.897,
+        -122.5811
+      ]
+    },
+    "SAU": {
+      "name": "Sausalito",
+      "icon": "⛵",
+      "blurb": "Bayside town.",
+      "at": [
+        37.8591,
+        -122.4853
+      ]
+    },
+    "ANG": {
+      "name": "Angel Island",
+      "icon": "🏝️",
+      "blurb": "An island.",
+      "at": [
+        37.8609,
+        -122.4326
+      ]
+    },
+    "NAP": {
+      "name": "Napa Valley",
+      "icon": "🍷",
+      "blurb": "Wine.",
+      "at": [
+        38.5025,
+        -122.2654
+      ]
+    },
+    "SON": {
+      "name": "Sonoma",
+      "icon": "🍷",
+      "blurb": "Wine.",
+      "at": [
+        38.2919,
+        -122.458
+      ]
+    },
+    "BER": {
+      "name": "Berkeley",
+      "icon": "🎓",
+      "blurb": "University town.",
+      "at": [
+        37.8716,
+        -122.2727
+      ]
+    },
+    "HMC": {
+      "name": "Half Moon Bay",
+      "icon": "🌊",
+      "blurb": "Coast.",
+      "at": [
+        37.4636,
+        -122.4286
+      ]
+    },
+    "STA": {
+      "name": "Stanford and Silicon Valley",
+      "icon": "🎓",
+      "blurb": "Tech valley.",
+      "at": [
+        37.4275,
+        -122.1697
+      ]
+    },
+    "MON": {
+      "name": "Monterey and Carmel",
+      "icon": "🐋",
+      "blurb": "Aquarium and coast.",
+      "at": [
+        36.6002,
+        -121.8947
+      ]
+    },
+    "PTR": {
+      "name": "Point Reyes",
+      "icon": "🌊",
+      "blurb": "Seashore.",
+      "at": [
+        38.04,
+        -122.8
+      ]
+    },
+    "YOS": {
+      "name": "Yosemite",
+      "icon": "🏔️",
+      "blurb": "Granite valley.",
+      "at": [
+        37.7456,
+        -119.5936
+      ]
+    },
+    "SFO": {
+      "name": "SFO Airport",
+      "icon": "✈️",
+      "blurb": "San Francisco's airport.",
+      "at": [
+        37.6213,
+        -122.379
+      ]
+    },
+    "$CCR": {
+      "name": "Cable car",
+      "icon": "🚋",
+      "blurb": "Cable car."
+    },
+    "$MUN": {
+      "name": "Muni streetcar",
+      "icon": "🚋",
+      "blurb": "Streetcar."
+    },
+    "$BAR": {
+      "name": "BART",
+      "icon": "🚇",
+      "blurb": "BART."
+    },
+    "$FER": {
+      "name": "Ferry from the Ferry Building",
+      "icon": "⛴️",
+      "blurb": "Ferry."
+    },
+    "$CAL": {
+      "name": "Caltrain",
+      "icon": "🚆",
+      "blurb": "Caltrain."
+    }
+  }
+}

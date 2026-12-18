@@ -1,0 +1,494 @@
+{
+  "deck": "jaipur",
+  "title": "Jaipur",
+  "tiles": {
+    "HAW": {
+      "name": "Hawa Mahal at sunrise",
+      "icon": "🏯",
+      "blurb": "The Palace of Winds, a pink honeycomb of 953 windows.",
+      "at": [
+        26.9239,
+        75.8267
+      ]
+    },
+    "CTP": {
+      "name": "City Palace",
+      "icon": "🏰",
+      "blurb": "The royal family's palace, with peacock gates.",
+      "at": [
+        26.9258,
+        75.8237
+      ]
+    },
+    "JAN": {
+      "name": "Jantar Mantar",
+      "icon": "☀️",
+      "blurb": "Giant stone astronomical instruments, including the world's largest sundial.",
+      "at": [
+        26.9248,
+        75.8246
+      ]
+    },
+    "GOV": {
+      "name": "Govind Dev Ji Temple aarti",
+      "icon": "🛕",
+      "blurb": "A Krishna temple with crowds at prayer time.",
+      "at": [
+        26.929,
+        75.824
+      ]
+    },
+    "BAP": {
+      "name": "Bapu Bazaar",
+      "icon": "🛍️",
+      "blurb": "Textiles and juttis.",
+      "at": [
+        26.917,
+        75.818
+      ]
+    },
+    "JOH": {
+      "name": "Johari Bazaar jewellery",
+      "icon": "💍",
+      "blurb": "Jewelers' bazaar.",
+      "at": [
+        26.92,
+        75.827
+      ]
+    },
+    "TRI": {
+      "name": "Tripolia Bazaar",
+      "icon": "🛍️",
+      "blurb": "Brass and lac bangles.",
+      "at": [
+        26.923,
+        75.822
+      ]
+    },
+    "ISA": {
+      "name": "Isarlat tower",
+      "icon": "🗼",
+      "blurb": "A victory tower over the bazaar.",
+      "at": [
+        26.923,
+        75.82
+      ]
+    },
+    "TAT": {
+      "name": "Tattoo Café facing Hawa Mahal",
+      "icon": "☕",
+      "blurb": "Rooftop views.",
+      "at": [
+        26.9235,
+        75.8272
+      ]
+    },
+    "LMC": {
+      "name": "Lassiwala and pyaaz kachori",
+      "icon": "🥛",
+      "blurb": "Yogurt drinks and onion pastries.",
+      "at": [
+        26.919,
+        75.811
+      ]
+    },
+    "AMB": {
+      "name": "Amber Fort",
+      "icon": "🏰",
+      "blurb": "A honey-colored hilltop fort palace.",
+      "at": [
+        26.9855,
+        75.8513
+      ]
+    },
+    "SHE": {
+      "name": "Sheesh Mahal",
+      "icon": "🪞",
+      "blurb": "A hall of mirrors.",
+      "at": [
+        26.986,
+        75.851
+      ]
+    },
+    "JAI": {
+      "name": "Jaigarh Fort",
+      "icon": "💣",
+      "blurb": "A fort with a giant cannon.",
+      "at": [
+        26.985,
+        75.845
+      ]
+    },
+    "PAN": {
+      "name": "Panna Meena ka Kund stepwell",
+      "icon": "🪜",
+      "blurb": "A geometric stepwell.",
+      "at": [
+        26.989,
+        75.858
+      ]
+    },
+    "ANO": {
+      "name": "Anokhi Museum of Hand Printing",
+      "icon": "🎨",
+      "blurb": "Block-printing museum.",
+      "at": [
+        26.988,
+        75.856
+      ]
+    },
+    "AMS": {
+      "name": "Amber light and sound show",
+      "icon": "🌙",
+      "blurb": "A light show at the fort.",
+      "at": [
+        26.985,
+        75.852
+      ]
+    },
+    "ELE": {
+      "name": "Elephant sanctuary",
+      "icon": "🐘",
+      "blurb": "Rescued elephants.",
+      "at": [
+        26.97,
+        75.87
+      ]
+    },
+    "NAH": {
+      "name": "Nahargarh Fort at sunset",
+      "icon": "🌅",
+      "blurb": "A ridge fort over the city.",
+      "at": [
+        26.937,
+        75.815
+      ]
+    },
+    "JAL": {
+      "name": "Jal Mahal",
+      "icon": "🏯",
+      "blurb": "A palace in a lake.",
+      "at": [
+        26.9534,
+        75.8461
+      ]
+    },
+    "GAL": {
+      "name": "Galtaji monkey temple",
+      "icon": "🐒",
+      "blurb": "Temples and bathing pools.",
+      "at": [
+        26.917,
+        75.86
+      ]
+    },
+    "SUN": {
+      "name": "Sun Temple",
+      "icon": "☀️",
+      "blurb": "A hilltop temple.",
+      "at": [
+        26.92,
+        75.855
+      ]
+    },
+    "GAI": {
+      "name": "Gaitore cenotaphs",
+      "icon": "⚰️",
+      "blurb": "Royal memorials.",
+      "at": [
+        26.945,
+        75.83
+      ]
+    },
+    "SIS": {
+      "name": "Sisodia Rani garden",
+      "icon": "🌺",
+      "blurb": "Terraced gardens.",
+      "at": [
+        26.897,
+        75.882
+      ]
+    },
+    "ALB": {
+      "name": "Albert Hall Museum",
+      "icon": "🏛️",
+      "blurb": "An Indo-Saracenic museum.",
+      "at": [
+        26.9118,
+        75.8195
+      ]
+    },
+    "ALN": {
+      "name": "Albert Hall lit at night",
+      "icon": "🌙",
+      "blurb": "Lit at night.",
+      "at": [
+        26.9115,
+        75.8195
+      ]
+    },
+    "BIR": {
+      "name": "Birla Mandir",
+      "icon": "🛕",
+      "blurb": "A white marble temple.",
+      "at": [
+        26.892,
+        75.815
+      ]
+    },
+    "PAT": {
+      "name": "Patrika Gate",
+      "icon": "🚪",
+      "blurb": "A painted gate.",
+      "at": [
+        26.842,
+        75.804
+      ]
+    },
+    "RAJ": {
+      "name": "Raj Mandir cinema",
+      "icon": "🎬",
+      "blurb": "A meringue-like cinema.",
+      "at": [
+        26.916,
+        75.81
+      ]
+    },
+    "CHK": {
+      "name": "Chokhi Dhani village dinner",
+      "icon": "🍛",
+      "blurb": "Rajasthani food and folk dance.",
+      "at": [
+        26.77,
+        75.835
+      ]
+    },
+    "MAS": {
+      "name": "Masala Chowk",
+      "icon": "🥘",
+      "blurb": "Street food court.",
+      "at": [
+        26.911,
+        75.819
+      ]
+    },
+    "WOR": {
+      "name": "World Trade Park",
+      "icon": "🛍️",
+      "blurb": "A mall.",
+      "at": [
+        26.853,
+        75.805
+      ]
+    },
+    "MAP": {
+      "name": "Rambagh Palace tea",
+      "icon": "🫖",
+      "blurb": "Tea at a palace hotel.",
+      "at": [
+        26.898,
+        75.808
+      ]
+    },
+    "RJV": {
+      "name": "Jawahar Kala Kendra",
+      "icon": "🎨",
+      "blurb": "Arts center.",
+      "at": [
+        26.894,
+        75.813
+      ]
+    },
+    "BLO": {
+      "name": "Block printing in Sanganer",
+      "icon": "🖨️",
+      "blurb": "Printing fabric.",
+      "at": [
+        26.82,
+        75.79
+      ]
+    },
+    "BLU": {
+      "name": "Blue pottery workshop",
+      "icon": "🏺",
+      "blurb": "Blue pottery.",
+      "at": [
+        26.91,
+        75.8
+      ]
+    },
+    "GEM": {
+      "name": "Gem cutting",
+      "icon": "💎",
+      "blurb": "Gem cutting.",
+      "at": [
+        26.918,
+        75.826
+      ]
+    },
+    "KIT": {
+      "name": "Kite flying (Makar Sankranti)",
+      "icon": "🪁",
+      "blurb": "Kite festival.",
+      "at": [
+        26.922,
+        75.824
+      ]
+    },
+    "PUP": {
+      "name": "Puppet show",
+      "icon": "🎎",
+      "blurb": "Puppet show.",
+      "at": [
+        26.924,
+        75.823
+      ]
+    },
+    "TUR": {
+      "name": "Turban tying",
+      "icon": "👳",
+      "blurb": "Turban tying.",
+      "at": [
+        26.925,
+        75.825
+      ]
+    },
+    "JHA": {
+      "name": "Jhalana leopard safari",
+      "icon": "🐆",
+      "blurb": "Leopards near the city.",
+      "at": [
+        26.86,
+        75.84
+      ]
+    },
+    "RAN": {
+      "name": "Ranthambore tiger safari",
+      "icon": "🐅",
+      "blurb": "Tigers in a fort park.",
+      "at": [
+        26.0173,
+        76.5026
+      ]
+    },
+    "SAM": {
+      "name": "Sambhar Salt Lake",
+      "icon": "🦩",
+      "blurb": "A salt lake.",
+      "at": [
+        26.92,
+        75.1
+      ]
+    },
+    "ABH": {
+      "name": "Chand Baori stepwell, Abhaneri",
+      "icon": "🪜",
+      "blurb": "A vast stepwell.",
+      "at": [
+        27.007,
+        76.607
+      ]
+    },
+    "PUS": {
+      "name": "Pushkar",
+      "icon": "🐪",
+      "blurb": "A holy lake and camel fair.",
+      "at": [
+        26.49,
+        74.55
+      ]
+    },
+    "AJM": {
+      "name": "Ajmer Sharif Dargah",
+      "icon": "🕌",
+      "blurb": "A Sufi shrine.",
+      "at": [
+        26.456,
+        74.628
+      ]
+    },
+    "SMD": {
+      "name": "Samode Palace",
+      "icon": "🏰",
+      "blurb": "A palace hotel.",
+      "at": [
+        27.23,
+        75.8
+      ]
+    },
+    "BHA": {
+      "name": "Bhangarh, the haunted fort",
+      "icon": "👻",
+      "blurb": "A haunted ruin.",
+      "at": [
+        27.096,
+        76.29
+      ]
+    },
+    "SHK": {
+      "name": "Shekhawati painted havelis",
+      "icon": "🎨",
+      "blurb": "Painted mansions.",
+      "at": [
+        28,
+        75
+      ]
+    },
+    "UDA": {
+      "name": "Udaipur",
+      "icon": "🏰",
+      "blurb": "The city of lakes.",
+      "at": [
+        24.5854,
+        73.7125
+      ]
+    },
+    "JOD": {
+      "name": "Jodhpur",
+      "icon": "💙",
+      "blurb": "The Blue City.",
+      "at": [
+        26.2389,
+        73.0243
+      ]
+    },
+    "BUN": {
+      "name": "Bundi",
+      "icon": "🏰",
+      "blurb": "Stepwells and a palace.",
+      "at": [
+        25.438,
+        75.638
+      ]
+    },
+    "JAA": {
+      "name": "Jaipur Airport",
+      "icon": "✈️",
+      "blurb": "Jaipur's airport.",
+      "at": [
+        26.8242,
+        75.8122
+      ]
+    },
+    "$MET": {
+      "name": "Jaipur Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$AUT": {
+      "name": "Auto-rickshaw",
+      "icon": "🛺",
+      "blurb": "Three-wheelers."
+    },
+    "$CAM": {
+      "name": "Camel cart",
+      "icon": "🐪",
+      "blurb": "Camel carts."
+    },
+    "$SHA": {
+      "name": "Shatabdi Express",
+      "icon": "🚆",
+      "blurb": "Express trains."
+    }
+  }
+}

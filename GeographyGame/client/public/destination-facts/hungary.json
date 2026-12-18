@@ -1,0 +1,593 @@
+{
+  "deck": "hungary",
+  "title": "Hungary",
+  "tiles": {
+    "BUD": {
+      "name": "Budapest Airport",
+      "icon": "✈️",
+      "blurb": "Budapest Ferenc Liszt International Airport.",
+      "at": [
+        47.4369,
+        19.2556
+      ]
+    },
+    "PAR": {
+      "name": "Parliament",
+      "icon": "🏛️",
+      "blurb": "A Gothic Revival parliament on the Danube, holding the Holy Crown.",
+      "at": [
+        47.507,
+        19.0457
+      ]
+    },
+    "FIS": {
+      "name": "Fisherman's Bastion",
+      "icon": "🏰",
+      "blurb": "Fairy-tale turrets over the Danube.",
+      "at": [
+        47.502,
+        19.0347
+      ]
+    },
+    "CAS": {
+      "name": "Buda Castle",
+      "icon": "🏰",
+      "blurb": "The royal palace on Castle Hill.",
+      "at": [
+        47.4962,
+        19.0396
+      ]
+    },
+    "MAT": {
+      "name": "Matthias Church",
+      "icon": "⛪",
+      "blurb": "A church of colorful roof tiles.",
+      "at": [
+        47.5019,
+        19.0342
+      ]
+    },
+    "SZE": {
+      "name": "Széchenyi Baths",
+      "icon": "♨️",
+      "blurb": "Yellow baths where men play chess in hot pools.",
+      "at": [
+        47.5186,
+        19.0818
+      ]
+    },
+    "GEL": {
+      "name": "Gellért Baths",
+      "icon": "♨️",
+      "blurb": "Art Nouveau baths.",
+      "at": [
+        47.4837,
+        19.051
+      ]
+    },
+    "RUD": {
+      "name": "Rudas Baths",
+      "icon": "♨️",
+      "blurb": "Ottoman baths with a rooftop pool.",
+      "at": [
+        47.4891,
+        19.048
+      ]
+    },
+    "RUI": {
+      "name": "Ruin bar",
+      "icon": "🍺",
+      "blurb": "Bars in derelict buildings.",
+      "at": [
+        47.497,
+        19.0635
+      ]
+    },
+    "DOH": {
+      "name": "Dohány Street Synagogue",
+      "icon": "🕍",
+      "blurb": "Europe's largest synagogue.",
+      "at": [
+        47.4958,
+        19.0603
+      ]
+    },
+    "SHO": {
+      "name": "Shoes on the Danube Bank",
+      "icon": "👞",
+      "blurb": "A memorial of iron shoes.",
+      "at": [
+        47.504,
+        19.045
+      ]
+    },
+    "GMH": {
+      "name": "Great Market Hall",
+      "icon": "🌶️",
+      "blurb": "A grand market of paprika.",
+      "at": [
+        47.487,
+        19.0585
+      ]
+    },
+    "CRU": {
+      "name": "Danube night cruise",
+      "icon": "🛳️",
+      "blurb": "The lit-up city from the river.",
+      "at": [
+        47.5,
+        19.048
+      ]
+    },
+    "OPE": {
+      "name": "Hungarian State Opera",
+      "icon": "🎭",
+      "blurb": "A neo-Renaissance opera house.",
+      "at": [
+        47.5027,
+        19.0587
+      ]
+    },
+    "TER": {
+      "name": "House of Terror",
+      "icon": "⛓️",
+      "blurb": "Fascist and communist terror.",
+      "at": [
+        47.5069,
+        19.065
+      ]
+    },
+    "HER": {
+      "name": "Heroes' Square",
+      "icon": "🗿",
+      "blurb": "A square of chieftains.",
+      "at": [
+        47.515,
+        19.0778
+      ]
+    },
+    "CIT": {
+      "name": "Citadella",
+      "icon": "🏰",
+      "blurb": "A fortress on Gellért Hill.",
+      "at": [
+        47.4866,
+        19.0469
+      ]
+    },
+    "MAR": {
+      "name": "Margaret Island",
+      "icon": "🌳",
+      "blurb": "A park island.",
+      "at": [
+        47.5265,
+        19.049
+      ]
+    },
+    "NYC": {
+      "name": "New York Café",
+      "icon": "☕",
+      "blurb": "The world's most beautiful café.",
+      "at": [
+        47.4985,
+        19.0705
+      ]
+    },
+    "MEM": {
+      "name": "Memento Park",
+      "icon": "🗿",
+      "blurb": "Communist statues.",
+      "at": [
+        47.426,
+        18.998
+      ]
+    },
+    "SZT": {
+      "name": "Szentendre",
+      "icon": "🎨",
+      "blurb": "An artists' town.",
+      "at": [
+        47.669,
+        19.075
+      ]
+    },
+    "VIS": {
+      "name": "Visegrád",
+      "icon": "🏰",
+      "blurb": "A castle on the Danube Bend.",
+      "at": [
+        47.793,
+        18.97
+      ]
+    },
+    "ESZ": {
+      "name": "Esztergom Basilica",
+      "icon": "⛪",
+      "blurb": "Hungary's largest church.",
+      "at": [
+        47.798,
+        18.736
+      ]
+    },
+    "VAC": {
+      "name": "Vác",
+      "icon": "⚰️",
+      "blurb": "A crypt of mummies.",
+      "at": [
+        47.777,
+        19.135
+      ]
+    },
+    "GOD": {
+      "name": "Gödöllő Palace",
+      "icon": "🏰",
+      "blurb": "Sisi's palace.",
+      "at": [
+        47.596,
+        19.356
+      ]
+    },
+    "BAL": {
+      "name": "Lake Balaton beach",
+      "icon": "🏖️",
+      "blurb": "Central Europe's largest lake.",
+      "at": [
+        46.85,
+        17.75
+      ]
+    },
+    "TIH": {
+      "name": "Tihany Abbey",
+      "icon": "⛪",
+      "blurb": "An abbey on a peninsula.",
+      "at": [
+        46.914,
+        17.889
+      ]
+    },
+    "LAV": {
+      "name": "Tihany lavender",
+      "icon": "💜",
+      "blurb": "Lavender fields.",
+      "at": [
+        46.915,
+        17.87
+      ]
+    },
+    "BAD": {
+      "name": "Badacsony wine",
+      "icon": "🍷",
+      "blurb": "Volcanic hill wine.",
+      "at": [
+        46.79,
+        17.51
+      ]
+    },
+    "KES": {
+      "name": "Keszthely's Festetics Palace",
+      "icon": "🏰",
+      "blurb": "A baroque palace.",
+      "at": [
+        46.77,
+        17.248
+      ]
+    },
+    "HEV": {
+      "name": "Lake Hévíz",
+      "icon": "♨️",
+      "blurb": "A thermal lake.",
+      "at": [
+        46.79,
+        17.185
+      ]
+    },
+    "SIO": {
+      "name": "Siófok",
+      "icon": "🎉",
+      "blurb": "A party town.",
+      "at": [
+        46.905,
+        18.058
+      ]
+    },
+    "BAF": {
+      "name": "Balatonfüred",
+      "icon": "⛵",
+      "blurb": "A spa town.",
+      "at": [
+        46.958,
+        17.89
+      ]
+    },
+    "PAN": {
+      "name": "Pannonhalma Abbey",
+      "icon": "⛪",
+      "blurb": "A thousand-year-old abbey.",
+      "at": [
+        47.553,
+        17.756
+      ]
+    },
+    "GYR": {
+      "name": "Győr",
+      "icon": "🏘️",
+      "blurb": "A baroque town.",
+      "at": [
+        47.687,
+        17.635
+      ]
+    },
+    "SOP": {
+      "name": "Sopron",
+      "icon": "🗼",
+      "blurb": "A town with a fire tower.",
+      "at": [
+        47.685,
+        16.59
+      ]
+    },
+    "FER": {
+      "name": "Fertőd's Esterházy Palace",
+      "icon": "🏰",
+      "blurb": "The Hungarian Versailles.",
+      "at": [
+        47.619,
+        16.871
+      ]
+    },
+    "SZO": {
+      "name": "Szombathely",
+      "icon": "🏛️",
+      "blurb": "Roman ruins.",
+      "at": [
+        47.23,
+        16.62
+      ]
+    },
+    "ORS": {
+      "name": "Őrség",
+      "icon": "🌲",
+      "blurb": "A rural region.",
+      "at": [
+        46.87,
+        16.32
+      ]
+    },
+    "PEC": {
+      "name": "Pécs",
+      "icon": "🕌",
+      "blurb": "A mosque turned church.",
+      "at": [
+        46.0727,
+        18.2323
+      ]
+    },
+    "PEN": {
+      "name": "Pécs early Christian necropolis",
+      "icon": "⚱️",
+      "blurb": "Painted burial chambers.",
+      "at": [
+        46.077,
+        18.228
+      ]
+    },
+    "VIL": {
+      "name": "Villány wine",
+      "icon": "🍷",
+      "blurb": "Red wine region.",
+      "at": [
+        45.87,
+        18.45
+      ]
+    },
+    "MOH": {
+      "name": "Mohács",
+      "icon": "👹",
+      "blurb": "Busójárás carnival masks.",
+      "at": [
+        45.993,
+        18.683
+      ]
+    },
+    "HAR": {
+      "name": "Harkány baths",
+      "icon": "♨️",
+      "blurb": "Thermal baths.",
+      "at": [
+        45.85,
+        18.235
+      ]
+    },
+    "SZG": {
+      "name": "Szeged",
+      "icon": "⛪",
+      "blurb": "A city of Art Nouveau.",
+      "at": [
+        46.253,
+        20.1414
+      ]
+    },
+    "KAL": {
+      "name": "Kalocsa paprika",
+      "icon": "🌶️",
+      "blurb": "Paprika fields.",
+      "at": [
+        46.53,
+        18.98
+      ]
+    },
+    "KEC": {
+      "name": "Kecskemét",
+      "icon": "🏛️",
+      "blurb": "Art Nouveau town.",
+      "at": [
+        46.906,
+        19.691
+      ]
+    },
+    "BUG": {
+      "name": "Bugac Puszta horse show",
+      "icon": "🐎",
+      "blurb": "Csikós horsemen.",
+      "at": [
+        46.69,
+        19.6
+      ]
+    },
+    "HOD": {
+      "name": "Hódmezővásárhely",
+      "icon": "🏺",
+      "blurb": "Folk pottery.",
+      "at": [
+        46.418,
+        20.33
+      ]
+    },
+    "EGR": {
+      "name": "Eger castle and Bull's Blood",
+      "icon": "🍷",
+      "blurb": "A castle and red wine.",
+      "at": [
+        47.9025,
+        20.3772
+      ]
+    },
+    "SZV": {
+      "name": "Valley of the Beautiful Women",
+      "icon": "🍷",
+      "blurb": "Wine cellars in a valley.",
+      "at": [
+        47.893,
+        20.36
+      ]
+    },
+    "TOK": {
+      "name": "Tokaj",
+      "icon": "🍯",
+      "blurb": "Sweet wine of kings.",
+      "at": [
+        48.117,
+        21.41
+      ]
+    },
+    "MIS": {
+      "name": "Miskolctapolca cave bath",
+      "icon": "♨️",
+      "blurb": "A bath in a cave.",
+      "at": [
+        48.06,
+        20.75
+      ]
+    },
+    "LIL": {
+      "name": "Lillafüred",
+      "icon": "🏰",
+      "blurb": "A palace hotel.",
+      "at": [
+        48.1,
+        20.62
+      ]
+    },
+    "AGG": {
+      "name": "Aggtelek caves",
+      "icon": "🕳️",
+      "blurb": "A cave system.",
+      "at": [
+        48.47,
+        20.5
+      ]
+    },
+    "HOL": {
+      "name": "Hollókő",
+      "icon": "🏘️",
+      "blurb": "A preserved village.",
+      "at": [
+        47.997,
+        19.593
+      ]
+    },
+    "HOR": {
+      "name": "Hortobágy",
+      "icon": "🐂",
+      "blurb": "The great plain.",
+      "at": [
+        47.58,
+        21.15
+      ]
+    },
+    "DEB": {
+      "name": "Debrecen",
+      "icon": "⛪",
+      "blurb": "A Calvinist city.",
+      "at": [
+        47.5316,
+        21.6273
+      ]
+    },
+    "NYI": {
+      "name": "Nyíregyháza",
+      "icon": "🦁",
+      "blurb": "A zoo.",
+      "at": [
+        47.955,
+        21.717
+      ]
+    },
+    "MAK": {
+      "name": "Makó thermal bath",
+      "icon": "♨️",
+      "blurb": "A Makovecz bath.",
+      "at": [
+        46.215,
+        20.48
+      ]
+    },
+    "GOU": {
+      "name": "Goulash",
+      "icon": "🍲",
+      "blurb": "Beef and paprika soup.",
+      "at": [
+        47.4975,
+        19.055
+      ]
+    },
+    "LAN": {
+      "name": "Lángos",
+      "icon": "🫓",
+      "blurb": "Fried dough.",
+      "at": [
+        47.487,
+        19.058
+      ]
+    },
+    "KUR": {
+      "name": "Chimney cake",
+      "icon": "🍩",
+      "blurb": "Kürtőskalács.",
+      "at": [
+        47.498,
+        19.052
+      ]
+    },
+    "$MAV": {
+      "name": "MÁV train",
+      "icon": "🚆",
+      "blurb": "Trains."
+    },
+    "$FER": {
+      "name": "Balaton ferry",
+      "icon": "⛴️",
+      "blurb": "Lake ferries."
+    },
+    "$TRM": {
+      "name": "Tram 2",
+      "icon": "🚋",
+      "blurb": "Riverside tram."
+    },
+    "$HYD": {
+      "name": "Danube hydrofoil",
+      "icon": "🛥️",
+      "blurb": "River boats."
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "deck": "seville",
+  "title": "Seville",
+  "tiles": {
+    "ALC": {
+      "name": "Real Alcázar",
+      "icon": "🏰",
+      "blurb": "A royal palace of Mudéjar arches and tilework, still used by the king.",
+      "at": [
+        37.3831,
+        -5.9902
+      ]
+    },
+    "ALG": {
+      "name": "Alcázar gardens",
+      "icon": "🌳",
+      "blurb": "Palace gardens with peacocks and fountains.",
+      "at": [
+        37.3815,
+        -5.99
+      ]
+    },
+    "CAT": {
+      "name": "Seville Cathedral",
+      "icon": "⛪",
+      "blurb": "The largest Gothic cathedral, with Columbus's tomb.",
+      "at": [
+        37.3858,
+        -5.9931
+      ]
+    },
+    "GIR": {
+      "name": "La Giralda",
+      "icon": "🗼",
+      "blurb": "A minaret-turned-bell tower.",
+      "at": [
+        37.3862,
+        -5.9926
+      ]
+    },
+    "ROO": {
+      "name": "Cathedral rooftop tour",
+      "icon": "⛪",
+      "blurb": "Rooftop tour.",
+      "at": [
+        37.3857,
+        -5.9935
+      ]
+    },
+    "IND": {
+      "name": "Archive of the Indies",
+      "icon": "📜",
+      "blurb": "Colonial archive.",
+      "at": [
+        37.3843,
+        -5.9933
+      ]
+    },
+    "BAR": {
+      "name": "Barrio Santa Cruz lanes",
+      "icon": "🏘️",
+      "blurb": "Old Jewish quarter.",
+      "at": [
+        37.385,
+        -5.989
+      ]
+    },
+    "PIL": {
+      "name": "Casa de Pilatos",
+      "icon": "🏛️",
+      "blurb": "A palace.",
+      "at": [
+        37.3903,
+        -5.9862
+      ]
+    },
+    "HOS": {
+      "name": "Hospital de los Venerables",
+      "icon": "🖼️",
+      "blurb": "Baroque hospital.",
+      "at": [
+        37.3855,
+        -5.9895
+      ]
+    },
+    "SET": {
+      "name": "Las Setas (Metropol Parasol) at sunset",
+      "icon": "🍄",
+      "blurb": "A wooden canopy.",
+      "at": [
+        37.3933,
+        -5.9917
+      ]
+    },
+    "ENC": {
+      "name": "Mercado de la Encarnación",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        37.393,
+        -5.9915
+      ]
+    },
+    "DUE": {
+      "name": "Palacio de las Dueñas",
+      "icon": "🏛️",
+      "blurb": "A palace.",
+      "at": [
+        37.3955,
+        -5.989
+      ]
+    },
+    "LEB": {
+      "name": "Palacio de Lebrija",
+      "icon": "🏛️",
+      "blurb": "Roman mosaics.",
+      "at": [
+        37.392,
+        -5.994
+      ]
+    },
+    "SAL": {
+      "name": "El Salvador church",
+      "icon": "⛪",
+      "blurb": "A church.",
+      "at": [
+        37.3895,
+        -5.9925
+      ]
+    },
+    "SIE": {
+      "name": "Calle Sierpes",
+      "icon": "🛍️",
+      "blurb": "Shopping street.",
+      "at": [
+        37.391,
+        -5.9945
+      ]
+    },
+    "BEL": {
+      "name": "Museo de Bellas Artes",
+      "icon": "🖼️",
+      "blurb": "Fine arts.",
+      "at": [
+        37.393,
+        -6.001
+      ]
+    },
+    "ALM": {
+      "name": "Alameda de Hércules",
+      "icon": "🍺",
+      "blurb": "Nightlife.",
+      "at": [
+        37.4,
+        -5.994
+      ]
+    },
+    "PES": {
+      "name": "Plaza de España",
+      "icon": "🏛️",
+      "blurb": "A grand plaza.",
+      "at": [
+        37.3772,
+        -5.9869
+      ]
+    },
+    "BOA": {
+      "name": "Rowing on the Plaza de España canal",
+      "icon": "🚣",
+      "blurb": "Rowing.",
+      "at": [
+        37.3768,
+        -5.9875
+      ]
+    },
+    "MLU": {
+      "name": "María Luisa Park",
+      "icon": "🌳",
+      "blurb": "A park.",
+      "at": [
+        37.374,
+        -5.988
+      ]
+    },
+    "ARQ": {
+      "name": "Archaeological Museum",
+      "icon": "🏺",
+      "blurb": "Archaeology.",
+      "at": [
+        37.37,
+        -5.987
+      ]
+    },
+    "TOB": {
+      "name": "Royal Tobacco Factory",
+      "icon": "🏭",
+      "blurb": "Carmen's factory.",
+      "at": [
+        37.3806,
+        -5.9917
+      ]
+    },
+    "MAE": {
+      "name": "Maestranza bullring",
+      "icon": "🐂",
+      "blurb": "Bullring.",
+      "at": [
+        37.386,
+        -5.999
+      ]
+    },
+    "TOR": {
+      "name": "Torre del Oro",
+      "icon": "🗼",
+      "blurb": "A river tower.",
+      "at": [
+        37.3823,
+        -5.9963
+      ]
+    },
+    "CRU": {
+      "name": "Guadalquivir cruise",
+      "icon": "🛥️",
+      "blurb": "River cruise.",
+      "at": [
+        37.3825,
+        -5.997
+      ]
+    },
+    "CAR": {
+      "name": "Hospital de la Caridad",
+      "icon": "🖼️",
+      "blurb": "Baroque paintings.",
+      "at": [
+        37.384,
+        -5.996
+      ]
+    },
+    "TRI": {
+      "name": "Triana",
+      "icon": "🏘️",
+      "blurb": "Across the river.",
+      "at": [
+        37.385,
+        -6.005
+      ]
+    },
+    "TRM": {
+      "name": "Triana market",
+      "icon": "🧺",
+      "blurb": "Market.",
+      "at": [
+        37.3865,
+        -6.003
+      ]
+    },
+    "CER": {
+      "name": "Ceramics workshops",
+      "icon": "🏺",
+      "blurb": "Ceramics.",
+      "at": [
+        37.384,
+        -6.006
+      ]
+    },
+    "CAS": {
+      "name": "Castillo de San Jorge",
+      "icon": "🏰",
+      "blurb": "Inquisition castle.",
+      "at": [
+        37.3868,
+        -6.003
+      ]
+    },
+    "BET": {
+      "name": "Calle Betis riverside bars",
+      "icon": "🍷",
+      "blurb": "Riverside bars.",
+      "at": [
+        37.383,
+        -6.001
+      ]
+    },
+    "FLA": {
+      "name": "Flamenco tablao",
+      "icon": "💃",
+      "blurb": "Flamenco.",
+      "at": [
+        37.386,
+        -5.988
+      ]
+    },
+    "FMU": {
+      "name": "Flamenco Dance Museum",
+      "icon": "💃",
+      "blurb": "Flamenco museum.",
+      "at": [
+        37.39,
+        -5.991
+      ]
+    },
+    "PEN": {
+      "name": "Peña flamenca",
+      "icon": "🎸",
+      "blurb": "Flamenco club.",
+      "at": [
+        37.384,
+        -6.007
+      ]
+    },
+    "TAP": {
+      "name": "Tapas crawl",
+      "icon": "🍤",
+      "blurb": "Tapas.",
+      "at": [
+        37.388,
+        -5.994
+      ]
+    },
+    "JAM": {
+      "name": "Jamón ibérico tasting",
+      "icon": "🍖",
+      "blurb": "Ham.",
+      "at": [
+        37.387,
+        -5.995
+      ]
+    },
+    "SHE": {
+      "name": "Sherry bodega bar",
+      "icon": "🍷",
+      "blurb": "Sherry.",
+      "at": [
+        37.3875,
+        -5.992
+      ]
+    },
+    "ARA": {
+      "name": "Arab baths",
+      "icon": "♨️",
+      "blurb": "Baths.",
+      "at": [
+        37.387,
+        -5.988
+      ]
+    },
+    "CHU": {
+      "name": "Churros breakfast",
+      "icon": "🍩",
+      "blurb": "Churros.",
+      "at": [
+        37.39,
+        -5.996
+      ]
+    },
+    "ISL": {
+      "name": "Isla Mágica",
+      "icon": "🎢",
+      "blurb": "Theme park.",
+      "at": [
+        37.407,
+        -6.004
+      ]
+    },
+    "CRT": {
+      "name": "Cartuja monastery",
+      "icon": "⛪",
+      "blurb": "A monastery.",
+      "at": [
+        37.404,
+        -6.005
+      ]
+    },
+    "MAC": {
+      "name": "Macarena basilica",
+      "icon": "⛪",
+      "blurb": "Basilica.",
+      "at": [
+        37.403,
+        -5.989
+      ]
+    },
+    "ITA": {
+      "name": "Itálica Roman ruins",
+      "icon": "🏛️",
+      "blurb": "Roman ruins.",
+      "at": [
+        37.444,
+        -6.046
+      ]
+    },
+    "COR": {
+      "name": "Córdoba's Mezquita",
+      "icon": "🕌",
+      "blurb": "Mosque-cathedral.",
+      "at": [
+        37.8789,
+        -4.7794
+      ]
+    },
+    "GRA": {
+      "name": "Granada's Alhambra",
+      "icon": "🏰",
+      "blurb": "The Alhambra.",
+      "at": [
+        37.1761,
+        -3.5881
+      ]
+    },
+    "CAD": {
+      "name": "Cádiz",
+      "icon": "🏖️",
+      "blurb": "A seaside city.",
+      "at": [
+        36.5271,
+        -6.2886
+      ]
+    },
+    "JER": {
+      "name": "Jerez sherry and horses",
+      "icon": "🐎",
+      "blurb": "Sherry and horses.",
+      "at": [
+        36.685,
+        -6.126
+      ]
+    },
+    "RON": {
+      "name": "Ronda",
+      "icon": "🌉",
+      "blurb": "A gorge town.",
+      "at": [
+        36.742,
+        -5.167
+      ]
+    },
+    "CMO": {
+      "name": "Carmona",
+      "icon": "🏰",
+      "blurb": "A hilltop town.",
+      "at": [
+        37.471,
+        -5.646
+      ]
+    },
+    "PWT": {
+      "name": "Pueblos blancos",
+      "icon": "🏘️",
+      "blurb": "White villages.",
+      "at": [
+        36.79,
+        -5.4
+      ]
+    },
+    "DON": {
+      "name": "Doñana National Park",
+      "icon": "🦩",
+      "blurb": "Wetlands.",
+      "at": [
+        37,
+        -6.45
+      ]
+    },
+    "OSU": {
+      "name": "Osuna",
+      "icon": "🏛️",
+      "blurb": "A ducal town.",
+      "at": [
+        37.237,
+        -5.103
+      ]
+    },
+    "SVQ": {
+      "name": "Seville Airport",
+      "icon": "✈️",
+      "blurb": "Seville's airport.",
+      "at": [
+        37.418,
+        -5.8931
+      ]
+    },
+    "$TRM": {
+      "name": "Metrocentro tram",
+      "icon": "🚋",
+      "blurb": "Tram."
+    },
+    "$MET": {
+      "name": "Seville Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$CAR": {
+      "name": "Horse carriage",
+      "icon": "🐴",
+      "blurb": "Carriage."
+    },
+    "$AVE": {
+      "name": "AVE from Santa Justa",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$BIK": {
+      "name": "Sevici bike",
+      "icon": "🚲",
+      "blurb": "Bike."
+    }
+  }
+}

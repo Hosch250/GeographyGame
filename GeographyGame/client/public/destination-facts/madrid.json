@@ -1,0 +1,512 @@
+{
+  "deck": "madrid",
+  "title": "Madrid",
+  "tiles": {
+    "PRA": {
+      "name": "The Prado",
+      "icon": "🖼️",
+      "blurb": "Velázquez, Goya and El Greco in one of the world's great galleries.",
+      "at": [
+        40.4138,
+        -3.6921
+      ]
+    },
+    "REI": {
+      "name": "Reina Sofía and Guernica",
+      "icon": "🖼️",
+      "blurb": "Picasso's Guernica.",
+      "at": [
+        40.408,
+        -3.6945
+      ]
+    },
+    "THY": {
+      "name": "Thyssen-Bornemisza",
+      "icon": "🖼️",
+      "blurb": "Seven centuries of art.",
+      "at": [
+        40.416,
+        -3.6948
+      ]
+    },
+    "CXF": {
+      "name": "CaixaForum vertical garden",
+      "icon": "🌿",
+      "blurb": "A wall of plants.",
+      "at": [
+        40.411,
+        -3.6935
+      ]
+    },
+    "RET": {
+      "name": "Retiro Park",
+      "icon": "🌳",
+      "blurb": "Madrid's grand park.",
+      "at": [
+        40.4153,
+        -3.6844
+      ]
+    },
+    "CRY": {
+      "name": "Crystal Palace in the Retiro",
+      "icon": "🏛️",
+      "blurb": "A glass pavilion.",
+      "at": [
+        40.4136,
+        -3.6818
+      ]
+    },
+    "ROW": {
+      "name": "Rowing on the Retiro lake",
+      "icon": "🚣",
+      "blurb": "Row by the monument.",
+      "at": [
+        40.418,
+        -3.683
+      ]
+    },
+    "ATO": {
+      "name": "Atocha station garden",
+      "icon": "🌴",
+      "blurb": "A tropical garden in a station.",
+      "at": [
+        40.407,
+        -3.691
+      ]
+    },
+    "BOT": {
+      "name": "Royal Botanical Garden",
+      "icon": "🌺",
+      "blurb": "A botanical garden.",
+      "at": [
+        40.411,
+        -3.691
+      ]
+    },
+    "PLM": {
+      "name": "Plaza Mayor",
+      "icon": "🏛️",
+      "blurb": "A grand arcaded square.",
+      "at": [
+        40.4155,
+        -3.7074
+      ]
+    },
+    "SMI": {
+      "name": "Mercado de San Miguel",
+      "icon": "🍤",
+      "blurb": "A glass market of tapas.",
+      "at": [
+        40.4154,
+        -3.709
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace",
+      "icon": "🏰",
+      "blurb": "Western Europe's largest palace.",
+      "at": [
+        40.4179,
+        -3.7143
+      ]
+    },
+    "ALM": {
+      "name": "Almudena Cathedral",
+      "icon": "⛪",
+      "blurb": "The cathedral.",
+      "at": [
+        40.4157,
+        -3.7146
+      ]
+    },
+    "SAB": {
+      "name": "Sabatini Gardens",
+      "icon": "🌳",
+      "blurb": "Formal gardens.",
+      "at": [
+        40.421,
+        -3.714
+      ]
+    },
+    "ORI": {
+      "name": "Plaza de Oriente",
+      "icon": "🗿",
+      "blurb": "A square of statues.",
+      "at": [
+        40.4185,
+        -3.712
+      ]
+    },
+    "TEM": {
+      "name": "Temple of Debod at sunset",
+      "icon": "🌅",
+      "blurb": "An Egyptian temple.",
+      "at": [
+        40.424,
+        -3.7178
+      ]
+    },
+    "DES": {
+      "name": "Descalzas Reales",
+      "icon": "⛪",
+      "blurb": "A royal convent.",
+      "at": [
+        40.4185,
+        -3.7055
+      ]
+    },
+    "SBT": {
+      "name": "Sobrino de Botín",
+      "icon": "🍖",
+      "blurb": "The world's oldest restaurant.",
+      "at": [
+        40.414,
+        -3.708
+      ]
+    },
+    "VIL": {
+      "name": "Plaza de la Villa",
+      "icon": "🏛️",
+      "blurb": "A medieval square.",
+      "at": [
+        40.4155,
+        -3.7105
+      ]
+    },
+    "SOL": {
+      "name": "Puerta del Sol",
+      "icon": "🐻",
+      "blurb": "Kilometer zero.",
+      "at": [
+        40.4168,
+        -3.7038
+      ]
+    },
+    "HUE": {
+      "name": "Huertas tapas",
+      "icon": "🍷",
+      "blurb": "Tapas bars.",
+      "at": [
+        40.414,
+        -3.699
+      ]
+    },
+    "CHU": {
+      "name": "Chocolate con churros at San Ginés",
+      "icon": "🍫",
+      "blurb": "Chocolate and churros.",
+      "at": [
+        40.417,
+        -3.7065
+      ]
+    },
+    "FLA": {
+      "name": "Flamenco show",
+      "icon": "💃",
+      "blurb": "Flamenco.",
+      "at": [
+        40.415,
+        -3.71
+      ]
+    },
+    "ZAR": {
+      "name": "Zarzuela theatre",
+      "icon": "🎭",
+      "blurb": "Spanish operetta.",
+      "at": [
+        40.418,
+        -3.698
+      ]
+    },
+    "CIR": {
+      "name": "Círculo de Bellas Artes rooftop",
+      "icon": "🌇",
+      "blurb": "Rooftop views.",
+      "at": [
+        40.4187,
+        -3.6966
+      ]
+    },
+    "RAS": {
+      "name": "El Rastro flea market",
+      "icon": "🧺",
+      "blurb": "Sunday flea market.",
+      "at": [
+        40.409,
+        -3.707
+      ]
+    },
+    "LAT": {
+      "name": "La Latina vermouth",
+      "icon": "🍸",
+      "blurb": "Vermouth.",
+      "at": [
+        40.411,
+        -3.71
+      ]
+    },
+    "CAV": {
+      "name": "Cava Baja",
+      "icon": "🍷",
+      "blurb": "Old taverns.",
+      "at": [
+        40.4125,
+        -3.7085
+      ]
+    },
+    "LAV": {
+      "name": "Lavapiés",
+      "icon": "🎨",
+      "blurb": "A multicultural district.",
+      "at": [
+        40.4085,
+        -3.701
+      ]
+    },
+    "MAT": {
+      "name": "Matadero",
+      "icon": "🏭",
+      "blurb": "A slaughterhouse arts center.",
+      "at": [
+        40.392,
+        -3.698
+      ]
+    },
+    "GRV": {
+      "name": "Gran Vía",
+      "icon": "🛍️",
+      "blurb": "Madrid's Broadway.",
+      "at": [
+        40.42,
+        -3.705
+      ]
+    },
+    "MET": {
+      "name": "Metropolis Building",
+      "icon": "🏛️",
+      "blurb": "A domed landmark.",
+      "at": [
+        40.4189,
+        -3.6979
+      ]
+    },
+    "CIB": {
+      "name": "Cibeles Palace view",
+      "icon": "🏛️",
+      "blurb": "A palace viewpoint.",
+      "at": [
+        40.419,
+        -3.692
+      ]
+    },
+    "MAL": {
+      "name": "Malasaña",
+      "icon": "🎸",
+      "blurb": "A bohemian district.",
+      "at": [
+        40.426,
+        -3.704
+      ]
+    },
+    "CHC": {
+      "name": "Chueca",
+      "icon": "🏳️‍🌈",
+      "blurb": "A lively district.",
+      "at": [
+        40.423,
+        -3.697
+      ]
+    },
+    "SAL": {
+      "name": "Salamanca shopping",
+      "icon": "🛍️",
+      "blurb": "Upscale shopping.",
+      "at": [
+        40.428,
+        -3.683
+      ]
+    },
+    "SOR": {
+      "name": "Sorolla Museum",
+      "icon": "🖼️",
+      "blurb": "The painter's home.",
+      "at": [
+        40.4355,
+        -3.6925
+      ]
+    },
+    "LAZ": {
+      "name": "Lázaro Galdiano Museum",
+      "icon": "🖼️",
+      "blurb": "A collector's mansion.",
+      "at": [
+        40.439,
+        -3.686
+      ]
+    },
+    "BER": {
+      "name": "Bernabéu tour",
+      "icon": "🏟️",
+      "blurb": "Real Madrid's stadium.",
+      "at": [
+        40.4531,
+        -3.6883
+      ]
+    },
+    "MCH": {
+      "name": "Real Madrid match",
+      "icon": "⚽",
+      "blurb": "A match.",
+      "at": [
+        40.453,
+        -3.688
+      ]
+    },
+    "WMS": {
+      "name": "Metropolitano stadium",
+      "icon": "⚽",
+      "blurb": "Atlético's stadium.",
+      "at": [
+        40.4362,
+        -3.5995
+      ]
+    },
+    "RIO": {
+      "name": "Madrid Río",
+      "icon": "🌳",
+      "blurb": "A riverside park.",
+      "at": [
+        40.405,
+        -3.72
+      ]
+    },
+    "CAM": {
+      "name": "Casa de Campo cable car",
+      "icon": "🚡",
+      "blurb": "Cable car over a park.",
+      "at": [
+        40.422,
+        -3.725
+      ]
+    },
+    "VEN": {
+      "name": "Las Ventas bullring",
+      "icon": "🏟️",
+      "blurb": "A neo-Mudéjar bullring.",
+      "at": [
+        40.432,
+        -3.663
+      ]
+    },
+    "TOL": {
+      "name": "Toledo",
+      "icon": "🏰",
+      "blurb": "The city of three cultures.",
+      "at": [
+        39.8628,
+        -4.0273
+      ]
+    },
+    "SEG": {
+      "name": "Segovia's aqueduct",
+      "icon": "🏛️",
+      "blurb": "A Roman aqueduct.",
+      "at": [
+        40.948,
+        -4.118
+      ]
+    },
+    "ESC": {
+      "name": "El Escorial",
+      "icon": "🏰",
+      "blurb": "A monastery palace.",
+      "at": [
+        40.589,
+        -4.148
+      ]
+    },
+    "AVI": {
+      "name": "Ávila's walls",
+      "icon": "🧱",
+      "blurb": "Medieval walls.",
+      "at": [
+        40.656,
+        -4.7
+      ]
+    },
+    "ALC": {
+      "name": "Alcalá de Henares",
+      "icon": "📚",
+      "blurb": "Cervantes' birthplace.",
+      "at": [
+        40.482,
+        -3.364
+      ]
+    },
+    "ARA": {
+      "name": "Aranjuez",
+      "icon": "🌳",
+      "blurb": "A royal palace.",
+      "at": [
+        40.036,
+        -3.608
+      ]
+    },
+    "CHN": {
+      "name": "Chinchón",
+      "icon": "🏛️",
+      "blurb": "A balconied square.",
+      "at": [
+        40.14,
+        -3.422
+      ]
+    },
+    "CUE": {
+      "name": "Cuenca's hanging houses",
+      "icon": "🏠",
+      "blurb": "Houses on cliffs.",
+      "at": [
+        40.078,
+        -2.129
+      ]
+    },
+    "SLM": {
+      "name": "Salamanca",
+      "icon": "🎓",
+      "blurb": "A golden university city.",
+      "at": [
+        40.965,
+        -5.664
+      ]
+    },
+    "MAD": {
+      "name": "Barajas Airport",
+      "icon": "✈️",
+      "blurb": "Madrid's airport.",
+      "at": [
+        40.4983,
+        -3.5676
+      ]
+    },
+    "$MET": {
+      "name": "Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$CER": {
+      "name": "Cercanías train",
+      "icon": "🚆",
+      "blurb": "Commuter trains."
+    },
+    "$AVE": {
+      "name": "AVE from Atocha",
+      "icon": "🚄",
+      "blurb": "High-speed trains."
+    },
+    "$BIC": {
+      "name": "BiciMAD",
+      "icon": "🚲",
+      "blurb": "E-bikes."
+    }
+  }
+}

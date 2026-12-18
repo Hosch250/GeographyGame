@@ -1,0 +1,517 @@
+{
+  "deck": "manila",
+  "title": "Manila",
+  "tiles": {
+    "INT": {
+      "name": "Intramuros walls",
+      "icon": "🏰",
+      "blurb": "The walled Spanish city built in the 16th century.",
+      "at": [
+        14.5896,
+        120.9747
+      ]
+    },
+    "FTS": {
+      "name": "Fort Santiago",
+      "icon": "🏰",
+      "blurb": "A citadel where national hero José Rizal was imprisoned.",
+      "at": [
+        14.595,
+        120.97
+      ]
+    },
+    "SAN": {
+      "name": "San Agustin Church",
+      "icon": "⛪",
+      "blurb": "The Philippines' oldest stone church, from 1607.",
+      "at": [
+        14.5888,
+        120.9752
+      ]
+    },
+    "CAT": {
+      "name": "Manila Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral rebuilt eight times.",
+      "at": [
+        14.5916,
+        120.9733
+      ]
+    },
+    "CAS": {
+      "name": "Casa Manila",
+      "icon": "🏠",
+      "blurb": "A replica colonial mansion.",
+      "at": [
+        14.589,
+        120.9755
+      ]
+    },
+    "BAM": {
+      "name": "Bambike tour",
+      "icon": "🚲",
+      "blurb": "Bamboo bikes.",
+      "at": [
+        14.59,
+        120.974
+      ]
+    },
+    "KAL": {
+      "name": "Kalesa ride",
+      "icon": "🐎",
+      "blurb": "Horse-drawn carriage.",
+      "at": [
+        14.5905,
+        120.9745
+      ]
+    },
+    "ILU": {
+      "name": "Intramuros light and sound",
+      "icon": "🌙",
+      "blurb": "A light show.",
+      "at": [
+        14.5945,
+        120.9705
+      ]
+    },
+    "RIZ": {
+      "name": "Rizal Park",
+      "icon": "🌳",
+      "blurb": "A park around Rizal's monument.",
+      "at": [
+        14.5831,
+        120.9794
+      ]
+    },
+    "NMF": {
+      "name": "National Museum of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "The Spoliarium.",
+      "at": [
+        14.587,
+        120.981
+      ]
+    },
+    "NMA": {
+      "name": "National Museum of Anthropology",
+      "icon": "🏺",
+      "blurb": "Anthropology.",
+      "at": [
+        14.586,
+        120.982
+      ]
+    },
+    "NMN": {
+      "name": "National Museum of Natural History",
+      "icon": "🦕",
+      "blurb": "A tree of life atrium.",
+      "at": [
+        14.5835,
+        120.982
+      ]
+    },
+    "MOA": {
+      "name": "Manila Ocean Park",
+      "icon": "🐠",
+      "blurb": "An oceanarium.",
+      "at": [
+        14.579,
+        120.973
+      ]
+    },
+    "BAY": {
+      "name": "Manila Bay sunset",
+      "icon": "🌅",
+      "blurb": "Famous sunsets.",
+      "at": [
+        14.57,
+        120.98
+      ]
+    },
+    "MAL": {
+      "name": "Malate nightlife",
+      "icon": "🍸",
+      "blurb": "Bars.",
+      "at": [
+        14.57,
+        120.99
+      ]
+    },
+    "BIN": {
+      "name": "Binondo, the oldest Chinatown",
+      "icon": "🏮",
+      "blurb": "The world's oldest Chinatown.",
+      "at": [
+        14.6,
+        120.975
+      ]
+    },
+    "BFW": {
+      "name": "Binondo food walk",
+      "icon": "🥟",
+      "blurb": "Dumplings and hopia.",
+      "at": [
+        14.6005,
+        120.976
+      ]
+    },
+    "QUI": {
+      "name": "Quiapo Church",
+      "icon": "⛪",
+      "blurb": "The Black Nazarene.",
+      "at": [
+        14.599,
+        120.984
+      ]
+    },
+    "QMK": {
+      "name": "Quiapo market",
+      "icon": "🧺",
+      "blurb": "Herbs and amulets.",
+      "at": [
+        14.5985,
+        120.9845
+      ]
+    },
+    "DIV": {
+      "name": "Divisoria",
+      "icon": "🛍️",
+      "blurb": "A wholesale market.",
+      "at": [
+        14.604,
+        120.972
+      ]
+    },
+    "SEB": {
+      "name": "San Sebastian Basilica",
+      "icon": "⛪",
+      "blurb": "An all-steel church.",
+      "at": [
+        14.599,
+        120.99
+      ]
+    },
+    "CHC": {
+      "name": "Chinese Cemetery",
+      "icon": "🪦",
+      "blurb": "Mausoleums with kitchens.",
+      "at": [
+        14.63,
+        120.984
+      ]
+    },
+    "AYA": {
+      "name": "Ayala Museum",
+      "icon": "🏛️",
+      "blurb": "Gold treasures.",
+      "at": [
+        14.553,
+        121.023
+      ]
+    },
+    "GRE": {
+      "name": "Greenbelt",
+      "icon": "🛍️",
+      "blurb": "A garden mall.",
+      "at": [
+        14.552,
+        121.021
+      ]
+    },
+    "POB": {
+      "name": "Poblacion bars",
+      "icon": "🍺",
+      "blurb": "Bars.",
+      "at": [
+        14.565,
+        121.03
+      ]
+    },
+    "LEG": {
+      "name": "Legazpi Sunday Market",
+      "icon": "🧺",
+      "blurb": "Sunday food market.",
+      "at": [
+        14.554,
+        121.017
+      ]
+    },
+    "BGC": {
+      "name": "Bonifacio Global City murals",
+      "icon": "🎨",
+      "blurb": "Murals in a new district.",
+      "at": [
+        14.55,
+        121.05
+      ]
+    },
+    "MIN": {
+      "name": "Mind Museum",
+      "icon": "🔬",
+      "blurb": "A science museum.",
+      "at": [
+        14.552,
+        121.045
+      ]
+    },
+    "VEN": {
+      "name": "Venice Grand Canal Mall",
+      "icon": "🛶",
+      "blurb": "A mall with gondolas.",
+      "at": [
+        14.535,
+        121.05
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar",
+      "icon": "🍸",
+      "blurb": "Rooftop drinks.",
+      "at": [
+        14.556,
+        121.024
+      ]
+    },
+    "SMO": {
+      "name": "SM Mall of Asia",
+      "icon": "🛍️",
+      "blurb": "A giant mall.",
+      "at": [
+        14.535,
+        120.982
+      ]
+    },
+    "SEA": {
+      "name": "Mall of Asia seaside",
+      "icon": "🎡",
+      "blurb": "A bayside wheel.",
+      "at": [
+        14.533,
+        120.979
+      ]
+    },
+    "COC": {
+      "name": "Cultural Center of the Philippines",
+      "icon": "🎭",
+      "blurb": "Cultural Center.",
+      "at": [
+        14.556,
+        120.983
+      ]
+    },
+    "QCM": {
+      "name": "Quezon Memorial Circle",
+      "icon": "🗼",
+      "blurb": "A memorial park.",
+      "at": [
+        14.651,
+        121.049
+      ]
+    },
+    "UPD": {
+      "name": "UP Diliman",
+      "icon": "🎓",
+      "blurb": "A campus.",
+      "at": [
+        14.654,
+        121.064
+      ]
+    },
+    "MAR": {
+      "name": "Maginhawa food street",
+      "icon": "🍜",
+      "blurb": "A food street.",
+      "at": [
+        14.646,
+        121.059
+      ]
+    },
+    "ADO": {
+      "name": "Adobo",
+      "icon": "🍗",
+      "blurb": "Vinegar-braised chicken.",
+      "at": [
+        14.56,
+        121.025
+      ]
+    },
+    "LEC": {
+      "name": "Lechon",
+      "icon": "🐖",
+      "blurb": "Roast pig.",
+      "at": [
+        14.61,
+        121.02
+      ]
+    },
+    "HAL": {
+      "name": "Halo-halo",
+      "icon": "🍧",
+      "blurb": "Shaved ice dessert.",
+      "at": [
+        14.555,
+        121.02
+      ]
+    },
+    "JOL": {
+      "name": "Jollibee",
+      "icon": "🍗",
+      "blurb": "Fried chicken.",
+      "at": [
+        14.565,
+        121.01
+      ]
+    },
+    "BAL": {
+      "name": "Balut",
+      "icon": "🥚",
+      "blurb": "Fertilized duck egg.",
+      "at": [
+        14.572,
+        120.99
+      ]
+    },
+    "KAR": {
+      "name": "Karaoke night",
+      "icon": "🎤",
+      "blurb": "Videoke.",
+      "at": [
+        14.56,
+        121.03
+      ]
+    },
+    "TAA": {
+      "name": "Taal Volcano",
+      "icon": "🌋",
+      "blurb": "A volcano in a lake.",
+      "at": [
+        14.01,
+        120.998
+      ]
+    },
+    "TAG": {
+      "name": "Tagaytay",
+      "icon": "🌄",
+      "blurb": "A ridge overlooking Taal.",
+      "at": [
+        14.1,
+        120.94
+      ]
+    },
+    "PAG": {
+      "name": "Pagsanjan Falls",
+      "icon": "💦",
+      "blurb": "A canoe to the falls.",
+      "at": [
+        14.27,
+        121.47
+      ]
+    },
+    "COR": {
+      "name": "Corregidor",
+      "icon": "🪖",
+      "blurb": "A WWII island fortress.",
+      "at": [
+        14.386,
+        120.573
+      ]
+    },
+    "LBA": {
+      "name": "Los Baños hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs.",
+      "at": [
+        14.17,
+        121.24
+      ]
+    },
+    "PIN": {
+      "name": "Pinatubo crater lake",
+      "icon": "🌋",
+      "blurb": "A crater lake.",
+      "at": [
+        15.14,
+        120.35
+      ]
+    },
+    "MAS": {
+      "name": "Masungi Georeserve",
+      "icon": "🪨",
+      "blurb": "A karst trail.",
+      "at": [
+        14.61,
+        121.32
+      ]
+    },
+    "ANI": {
+      "name": "Anilao diving",
+      "icon": "🤿",
+      "blurb": "Muck diving.",
+      "at": [
+        13.77,
+        120.89
+      ]
+    },
+    "PUE": {
+      "name": "Puerto Galera",
+      "icon": "🏖️",
+      "blurb": "A dive town.",
+      "at": [
+        13.5,
+        120.95
+      ]
+    },
+    "BOR": {
+      "name": "Boracay",
+      "icon": "🏖️",
+      "blurb": "White beach.",
+      "at": [
+        11.9674,
+        121.9248
+      ]
+    },
+    "PAL": {
+      "name": "Palawan's El Nido",
+      "icon": "🏝️",
+      "blurb": "Limestone lagoons.",
+      "at": [
+        11.195,
+        119.4
+      ]
+    },
+    "MNL": {
+      "name": "Ninoy Aquino Airport",
+      "icon": "✈️",
+      "blurb": "Manila's airport.",
+      "at": [
+        14.5086,
+        121.0198
+      ]
+    },
+    "$JEE": {
+      "name": "Jeepney",
+      "icon": "🚙",
+      "blurb": "Jeepneys."
+    },
+    "$LRT": {
+      "name": "LRT",
+      "icon": "🚈",
+      "blurb": "Rail."
+    },
+    "$PAS": {
+      "name": "Pasig River ferry",
+      "icon": "⛴️",
+      "blurb": "River ferry."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights."
+    },
+    "$TRI": {
+      "name": "Tricycle",
+      "icon": "🛺",
+      "blurb": "Tricycles."
+    }
+  }
+}

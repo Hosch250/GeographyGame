@@ -1,0 +1,494 @@
+{
+  "deck": "stpetersburg",
+  "title": "St Petersburg",
+  "tiles": {
+    "HER": {
+      "name": "Hermitage",
+      "icon": "🖼️",
+      "blurb": "Three million works across the tsars' riverside palaces.",
+      "at": [
+        59.9398,
+        30.3146
+      ]
+    },
+    "WIN": {
+      "name": "Winter Palace",
+      "icon": "🏰",
+      "blurb": "The green-and-white baroque home of the tsars.",
+      "at": [
+        59.9405,
+        30.3135
+      ]
+    },
+    "GEN": {
+      "name": "General Staff Building",
+      "icon": "🖼️",
+      "blurb": "Impressionists in a curved arch building.",
+      "at": [
+        59.939,
+        30.318
+      ]
+    },
+    "PSQ": {
+      "name": "Palace Square",
+      "icon": "🏛️",
+      "blurb": "The grand square.",
+      "at": [
+        59.939,
+        30.3158
+      ]
+    },
+    "ALC": {
+      "name": "Alexander Column",
+      "icon": "🗼",
+      "blurb": "A granite column.",
+      "at": [
+        59.9391,
+        30.3159
+      ]
+    },
+    "ATL": {
+      "name": "Atlantes of the New Hermitage",
+      "icon": "🗿",
+      "blurb": "Granite giants.",
+      "at": [
+        59.941,
+        30.318
+      ]
+    },
+    "NEV": {
+      "name": "Nevsky Prospekt",
+      "icon": "🚶",
+      "blurb": "Main avenue.",
+      "at": [
+        59.9343,
+        30.3351
+      ]
+    },
+    "KAZ": {
+      "name": "Kazan Cathedral",
+      "icon": "⛪",
+      "blurb": "Colonnaded cathedral.",
+      "at": [
+        59.9342,
+        30.3245
+      ]
+    },
+    "SPB": {
+      "name": "Church of the Savior on Spilled Blood",
+      "icon": "⛪",
+      "blurb": "Mosaic church.",
+      "at": [
+        59.94,
+        30.3288
+      ]
+    },
+    "SIN": {
+      "name": "Singer House bookshop",
+      "icon": "📚",
+      "blurb": "Bookshop.",
+      "at": [
+        59.9355,
+        30.3255
+      ]
+    },
+    "ELI": {
+      "name": "Eliseyev Emporium",
+      "icon": "🛍️",
+      "blurb": "Art Nouveau food hall.",
+      "at": [
+        59.934,
+        30.34
+      ]
+    },
+    "GOS": {
+      "name": "Gostiny Dvor",
+      "icon": "🛍️",
+      "blurb": "Arcade.",
+      "at": [
+        59.934,
+        30.333
+      ]
+    },
+    "RUS": {
+      "name": "Russian Museum",
+      "icon": "🖼️",
+      "blurb": "Russian art.",
+      "at": [
+        59.9386,
+        30.3323
+      ]
+    },
+    "FAB": {
+      "name": "Fabergé Museum",
+      "icon": "🥚",
+      "blurb": "Jeweled eggs.",
+      "at": [
+        59.933,
+        30.343
+      ]
+    },
+    "ANI": {
+      "name": "Anichkov Bridge horses",
+      "icon": "🐎",
+      "blurb": "Horse statues.",
+      "at": [
+        59.933,
+        30.344
+      ]
+    },
+    "ALS": {
+      "name": "Alexander Nevsky Lavra",
+      "icon": "⛪",
+      "blurb": "A monastery.",
+      "at": [
+        59.921,
+        30.388
+      ]
+    },
+    "ISA": {
+      "name": "St Isaac's Cathedral colonnade",
+      "icon": "⛪",
+      "blurb": "Golden dome.",
+      "at": [
+        59.9341,
+        30.3061
+      ]
+    },
+    "BRH": {
+      "name": "Bronze Horseman",
+      "icon": "🐎",
+      "blurb": "Peter the Great.",
+      "at": [
+        59.9364,
+        30.3022
+      ]
+    },
+    "ADM": {
+      "name": "Admiralty",
+      "icon": "🗼",
+      "blurb": "Golden spire.",
+      "at": [
+        59.9375,
+        30.3086
+      ]
+    },
+    "YUS": {
+      "name": "Yusupov Palace",
+      "icon": "🏰",
+      "blurb": "Rasputin's murder site.",
+      "at": [
+        59.9295,
+        30.299
+      ]
+    },
+    "MAR": {
+      "name": "Mariinsky ballet",
+      "icon": "🩰",
+      "blurb": "Ballet.",
+      "at": [
+        59.9256,
+        30.296
+      ]
+    },
+    "NHO": {
+      "name": "New Holland Island",
+      "icon": "🏝️",
+      "blurb": "Island park.",
+      "at": [
+        59.9295,
+        30.289
+      ]
+    },
+    "PPF": {
+      "name": "Peter and Paul Fortress",
+      "icon": "🏰",
+      "blurb": "The founding fortress.",
+      "at": [
+        59.95,
+        30.3167
+      ]
+    },
+    "NOO": {
+      "name": "Noon cannon",
+      "icon": "💥",
+      "blurb": "Noon cannon.",
+      "at": [
+        59.9495,
+        30.316
+      ]
+    },
+    "AUR": {
+      "name": "Cruiser Aurora",
+      "icon": "⚓",
+      "blurb": "Revolution cruiser.",
+      "at": [
+        59.9554,
+        30.3378
+      ]
+    },
+    "MOS": {
+      "name": "Mosque",
+      "icon": "🕌",
+      "blurb": "Blue-domed mosque.",
+      "at": [
+        59.955,
+        30.324
+      ]
+    },
+    "KAM": {
+      "name": "Kamenny Island",
+      "icon": "🌳",
+      "blurb": "Island of dachas.",
+      "at": [
+        59.98,
+        30.29
+      ]
+    },
+    "SPI": {
+      "name": "Strelka and the Rostral Columns",
+      "icon": "🗼",
+      "blurb": "River point.",
+      "at": [
+        59.944,
+        30.306
+      ]
+    },
+    "KUN": {
+      "name": "Kunstkamera",
+      "icon": "🧪",
+      "blurb": "Curiosities.",
+      "at": [
+        59.9415,
+        30.3045
+      ]
+    },
+    "ERA": {
+      "name": "Erarta Museum",
+      "icon": "🖼️",
+      "blurb": "Contemporary art.",
+      "at": [
+        59.932,
+        30.251
+      ]
+    },
+    "MEN": {
+      "name": "Menshikov Palace",
+      "icon": "🏛️",
+      "blurb": "A palace.",
+      "at": [
+        59.939,
+        30.297
+      ]
+    },
+    "CAN": {
+      "name": "Canal cruise",
+      "icon": "🛶",
+      "blurb": "Canal cruise.",
+      "at": [
+        59.936,
+        30.33
+      ]
+    },
+    "BRI": {
+      "name": "Bridges opening at night",
+      "icon": "🌉",
+      "blurb": "Bridges open.",
+      "at": [
+        59.941,
+        30.308
+      ]
+    },
+    "WHN": {
+      "name": "White Nights",
+      "icon": "🌅",
+      "blurb": "Midnight light.",
+      "at": [
+        59.939,
+        30.32
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop tour",
+      "icon": "🏙️",
+      "blurb": "Rooftops.",
+      "at": [
+        59.932,
+        30.35
+      ]
+    },
+    "SMO": {
+      "name": "Smolny Cathedral",
+      "icon": "⛪",
+      "blurb": "Blue cathedral.",
+      "at": [
+        59.949,
+        30.395
+      ]
+    },
+    "SUM": {
+      "name": "Summer Garden",
+      "icon": "🌳",
+      "blurb": "Garden.",
+      "at": [
+        59.945,
+        30.336
+      ]
+    },
+    "DOS": {
+      "name": "Dostoevsky Museum",
+      "icon": "📚",
+      "blurb": "Writer's flat.",
+      "at": [
+        59.927,
+        30.35
+      ]
+    },
+    "LOF": {
+      "name": "Loft Project Etagi",
+      "icon": "🎨",
+      "blurb": "Art loft.",
+      "at": [
+        59.92,
+        30.355
+      ]
+    },
+    "BAN": {
+      "name": "Banya",
+      "icon": "♨️",
+      "blurb": "Bathhouse.",
+      "at": [
+        59.925,
+        30.34
+      ]
+    },
+    "BOR": {
+      "name": "Borscht and pirozhki",
+      "icon": "🍲",
+      "blurb": "Borscht.",
+      "at": [
+        59.933,
+        30.33
+      ]
+    },
+    "CAV": {
+      "name": "Caviar tasting",
+      "icon": "🐟",
+      "blurb": "Caviar.",
+      "at": [
+        59.9345,
+        30.339
+      ]
+    },
+    "PET": {
+      "name": "Peterhof fountains",
+      "icon": "⛲",
+      "blurb": "Fountains.",
+      "at": [
+        59.885,
+        29.9086
+      ]
+    },
+    "CAT": {
+      "name": "Catherine Palace and the Amber Room",
+      "icon": "🏰",
+      "blurb": "Amber Room.",
+      "at": [
+        59.7163,
+        30.3956
+      ]
+    },
+    "PAV": {
+      "name": "Pavlovsk",
+      "icon": "🌳",
+      "blurb": "A palace park.",
+      "at": [
+        59.686,
+        30.452
+      ]
+    },
+    "GAT": {
+      "name": "Gatchina",
+      "icon": "🏰",
+      "blurb": "A palace.",
+      "at": [
+        59.563,
+        30.108
+      ]
+    },
+    "KRO": {
+      "name": "Kronstadt",
+      "icon": "⚓",
+      "blurb": "Naval island.",
+      "at": [
+        59.993,
+        29.767
+      ]
+    },
+    "VYB": {
+      "name": "Vyborg",
+      "icon": "🏰",
+      "blurb": "A castle town.",
+      "at": [
+        60.709,
+        28.744
+      ]
+    },
+    "NOV": {
+      "name": "Veliky Novgorod",
+      "icon": "🏰",
+      "blurb": "An ancient city.",
+      "at": [
+        58.521,
+        31.275
+      ]
+    },
+    "VAL": {
+      "name": "Valaam Monastery",
+      "icon": "⛪",
+      "blurb": "Island monastery.",
+      "at": [
+        61.383,
+        30.947
+      ]
+    },
+    "KIZ": {
+      "name": "Kizhi wooden churches",
+      "icon": "⛪",
+      "blurb": "Wooden churches.",
+      "at": [
+        62.067,
+        35.224
+      ]
+    },
+    "LED": {
+      "name": "Pulkovo Airport",
+      "icon": "✈️",
+      "blurb": "St. Petersburg's airport.",
+      "at": [
+        59.8003,
+        30.2625
+      ]
+    },
+    "$MET": {
+      "name": "Metro",
+      "icon": "🚇",
+      "blurb": "Metro."
+    },
+    "$HYD": {
+      "name": "Hydrofoil to Peterhof",
+      "icon": "🚤",
+      "blurb": "Hydrofoil."
+    },
+    "$SAP": {
+      "name": "Sapsan to Moscow",
+      "icon": "🚄",
+      "blurb": "High-speed train."
+    },
+    "$TRM": {
+      "name": "Tram",
+      "icon": "🚋",
+      "blurb": "Tram."
+    }
+  }
+}

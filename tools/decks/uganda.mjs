@@ -7,7 +7,7 @@ export const meta = {
   title: 'Uganda',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -72,7 +72,7 @@ export const areas = {
     ['BWI', 'Bwindi', 1, 2],
     ['GOR', 'Gorilla trek', 1, 2],
     ['GOI', 'Gorilla habituation', 1, 2],
-    ['BAT', 'Batwa trail', 0.5, 2],
+    ['BAT', 'Batwa trail', 0.5, 1],
     ['BUN', 'Lake Bunyonyi', 1, 2],
     ['MGA', 'Mgahinga golden monkeys', 1, 2],
     ['MUH', 'Mount Muhabura', 1, 2],

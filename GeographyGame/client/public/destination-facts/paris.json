@@ -1,0 +1,508 @@
+{
+  "deck": "paris",
+  "title": "Paris",
+  "tiles": {
+    "NDM": {
+      "name": "Notre-Dame",
+      "icon": "⛪",
+      "blurb": "The Gothic cathedral on the Île de la Cité, reopened after the 2019 fire.",
+      "at": [
+        48.853,
+        2.3499
+      ]
+    },
+    "SCH": {
+      "name": "Sainte-Chapelle",
+      "icon": "🌈",
+      "blurb": "A chapel of soaring 13th-century stained glass.",
+      "at": [
+        48.8554,
+        2.345
+      ]
+    },
+    "CON": {
+      "name": "Conciergerie",
+      "icon": "⛓️",
+      "blurb": "Marie Antoinette's prison.",
+      "at": [
+        48.856,
+        2.3455
+      ]
+    },
+    "ISL": {
+      "name": "Île Saint-Louis ice cream at Berthillon",
+      "icon": "🍨",
+      "blurb": "Famous ice cream on the island.",
+      "at": [
+        48.8517,
+        2.3567
+      ]
+    },
+    "LOU": {
+      "name": "The Louvre",
+      "icon": "🖼️",
+      "blurb": "The Mona Lisa under a glass pyramid.",
+      "at": [
+        48.8606,
+        2.3376
+      ]
+    },
+    "TUI": {
+      "name": "Tuileries Garden",
+      "icon": "🌳",
+      "blurb": "Formal gardens.",
+      "at": [
+        48.8635,
+        2.3275
+      ]
+    },
+    "ORA": {
+      "name": "Musée de l'Orangerie (Monet's Water Lilies)",
+      "icon": "🪷",
+      "blurb": "Monet's Water Lilies.",
+      "at": [
+        48.8638,
+        2.3226
+      ]
+    },
+    "PRO": {
+      "name": "Palais-Royal and its columns",
+      "icon": "🏛️",
+      "blurb": "Striped columns.",
+      "at": [
+        48.8635,
+        2.337
+      ]
+    },
+    "GAL": {
+      "name": "Galeries Lafayette rooftop",
+      "icon": "🛍️",
+      "blurb": "A domed store with a rooftop view.",
+      "at": [
+        48.8738,
+        2.332
+      ]
+    },
+    "ORS": {
+      "name": "Musée d'Orsay",
+      "icon": "🕰️",
+      "blurb": "Impressionists in a station.",
+      "at": [
+        48.86,
+        2.3266
+      ]
+    },
+    "SGP": {
+      "name": "Saint-Germain-des-Prés cafés",
+      "icon": "☕",
+      "blurb": "Literary cafés.",
+      "at": [
+        48.854,
+        2.333
+      ]
+    },
+    "LUX": {
+      "name": "Luxembourg Gardens",
+      "icon": "⛵",
+      "blurb": "Gardens and toy boats.",
+      "at": [
+        48.8462,
+        2.3372
+      ]
+    },
+    "PAN": {
+      "name": "Panthéon",
+      "icon": "🏛️",
+      "blurb": "A domed mausoleum.",
+      "at": [
+        48.8462,
+        2.3464
+      ]
+    },
+    "SHA": {
+      "name": "Shakespeare and Company",
+      "icon": "📚",
+      "blurb": "An English bookshop.",
+      "at": [
+        48.8526,
+        2.3471
+      ]
+    },
+    "LAT": {
+      "name": "Latin Quarter dinner",
+      "icon": "🍷",
+      "blurb": "Bistros.",
+      "at": [
+        48.85,
+        2.345
+      ]
+    },
+    "CLU": {
+      "name": "Musée de Cluny",
+      "icon": "🦄",
+      "blurb": "Medieval tapestries.",
+      "at": [
+        48.8505,
+        2.344
+      ]
+    },
+    "EIF": {
+      "name": "Eiffel Tower summit",
+      "icon": "🗼",
+      "blurb": "The Iron Lady.",
+      "at": [
+        48.8584,
+        2.2945
+      ]
+    },
+    "TRO": {
+      "name": "Trocadéro at sunrise",
+      "icon": "🌅",
+      "blurb": "The tower view.",
+      "at": [
+        48.8616,
+        2.2893
+      ]
+    },
+    "SPK": {
+      "name": "Eiffel Tower sparkle from Champ de Mars",
+      "icon": "✨",
+      "blurb": "Hourly sparkle.",
+      "at": [
+        48.8556,
+        2.2986
+      ]
+    },
+    "QBR": {
+      "name": "Musée du Quai Branly",
+      "icon": "🗿",
+      "blurb": "World art.",
+      "at": [
+        48.8609,
+        2.2978
+      ]
+    },
+    "INV": {
+      "name": "Les Invalides and Napoleon's tomb",
+      "icon": "⚰️",
+      "blurb": "Napoleon's tomb.",
+      "at": [
+        48.855,
+        2.3125
+      ]
+    },
+    "ROD": {
+      "name": "Musée Rodin",
+      "icon": "🗿",
+      "blurb": "The Thinker.",
+      "at": [
+        48.8553,
+        2.3159
+      ]
+    },
+    "ARC": {
+      "name": "Arc de Triomphe rooftop",
+      "icon": "🏛️",
+      "blurb": "A triumphal arch.",
+      "at": [
+        48.8738,
+        2.295
+      ]
+    },
+    "CHE": {
+      "name": "Champs-Élysées stroll",
+      "icon": "🛍️",
+      "blurb": "The grand avenue.",
+      "at": [
+        48.8698,
+        2.3078
+      ]
+    },
+    "OPE": {
+      "name": "Palais Garnier opera house",
+      "icon": "🎭",
+      "blurb": "A gilded opera.",
+      "at": [
+        48.872,
+        2.3316
+      ]
+    },
+    "MAD": {
+      "name": "La Madeleine and Place de la Concorde",
+      "icon": "🏛️",
+      "blurb": "A temple church.",
+      "at": [
+        48.87,
+        2.3245
+      ]
+    },
+    "MAR": {
+      "name": "Marais and Place des Vosges",
+      "icon": "🏘️",
+      "blurb": "A historic quarter.",
+      "at": [
+        48.8556,
+        2.3655
+      ]
+    },
+    "PIC": {
+      "name": "Musée Picasso",
+      "icon": "🖼️",
+      "blurb": "Picasso.",
+      "at": [
+        48.8598,
+        2.3624
+      ]
+    },
+    "POM": {
+      "name": "Centre Pompidou",
+      "icon": "🏗️",
+      "blurb": "Inside-out museum.",
+      "at": [
+        48.8607,
+        2.3522
+      ]
+    },
+    "FAL": {
+      "name": "Falafel on Rue des Rosiers",
+      "icon": "🥙",
+      "blurb": "Famous falafel.",
+      "at": [
+        48.8572,
+        2.359
+      ]
+    },
+    "SAC": {
+      "name": "Sacré-Cœur",
+      "icon": "⛪",
+      "blurb": "A white basilica.",
+      "at": [
+        48.8867,
+        2.3431
+      ]
+    },
+    "TER": {
+      "name": "Place du Tertre painters",
+      "icon": "🎨",
+      "blurb": "Painters' square.",
+      "at": [
+        48.8865,
+        2.3408
+      ]
+    },
+    "MRO": {
+      "name": "Moulin Rouge show",
+      "icon": "💃",
+      "blurb": "Cabaret.",
+      "at": [
+        48.8841,
+        2.3322
+      ]
+    },
+    "MMU": {
+      "name": "Musée de Montmartre",
+      "icon": "🖼️",
+      "blurb": "Montmartre history.",
+      "at": [
+        48.888,
+        2.3405
+      ]
+    },
+    "PLC": {
+      "name": "Père Lachaise Cemetery",
+      "icon": "🪦",
+      "blurb": "Famous graves.",
+      "at": [
+        48.8614,
+        2.3933
+      ]
+    },
+    "CSM": {
+      "name": "Canal Saint-Martin picnic",
+      "icon": "🧺",
+      "blurb": "Canal picnic.",
+      "at": [
+        48.871,
+        2.365
+      ]
+    },
+    "BUT": {
+      "name": "Buttes-Chaumont park",
+      "icon": "🌳",
+      "blurb": "A hilly park.",
+      "at": [
+        48.8809,
+        2.3828
+      ]
+    },
+    "BEL": {
+      "name": "Belleville street art",
+      "icon": "🎨",
+      "blurb": "Street art.",
+      "at": [
+        48.872,
+        2.385
+      ]
+    },
+    "CRU": {
+      "name": "Seine river cruise",
+      "icon": "🛥️",
+      "blurb": "River cruise.",
+      "at": [
+        48.859,
+        2.34
+      ]
+    },
+    "BOU": {
+      "name": "Bouquinistes along the Seine",
+      "icon": "📚",
+      "blurb": "Riverside booksellers.",
+      "at": [
+        48.8545,
+        2.347
+      ]
+    },
+    "CAT": {
+      "name": "The Catacombs",
+      "icon": "💀",
+      "blurb": "Bone-lined tunnels.",
+      "at": [
+        48.8338,
+        2.3324
+      ]
+    },
+    "MAX": {
+      "name": "Marché d'Aligre morning market",
+      "icon": "🧺",
+      "blurb": "A market.",
+      "at": [
+        48.849,
+        2.378
+      ]
+    },
+    "VER": {
+      "name": "Versailles",
+      "icon": "🏰",
+      "blurb": "The Sun King's palace.",
+      "at": [
+        48.8049,
+        2.1204
+      ]
+    },
+    "GIV": {
+      "name": "Giverny, Monet's garden",
+      "icon": "🌸",
+      "blurb": "Monet's garden.",
+      "at": [
+        49.0755,
+        1.534
+      ]
+    },
+    "FON": {
+      "name": "Fontainebleau",
+      "icon": "🏰",
+      "blurb": "A royal château.",
+      "at": [
+        48.402,
+        2.7
+      ]
+    },
+    "CHA": {
+      "name": "Chantilly château",
+      "icon": "🏰",
+      "blurb": "A château and stables.",
+      "at": [
+        49.194,
+        2.485
+      ]
+    },
+    "DIS": {
+      "name": "Disneyland Paris",
+      "icon": "🏰",
+      "blurb": "Theme park.",
+      "at": [
+        48.8722,
+        2.7758
+      ]
+    },
+    "MSM": {
+      "name": "Mont-Saint-Michel",
+      "icon": "🏰",
+      "blurb": "An abbey on a tidal island.",
+      "at": [
+        48.6361,
+        -1.5115
+      ]
+    },
+    "REI": {
+      "name": "Reims Champagne houses",
+      "icon": "🍾",
+      "blurb": "Champagne cellars.",
+      "at": [
+        49.2583,
+        4.0317
+      ]
+    },
+    "LOI": {
+      "name": "Loire Valley châteaux",
+      "icon": "🏰",
+      "blurb": "Châteaux.",
+      "at": [
+        47.41,
+        1.07
+      ]
+    },
+    "VAU": {
+      "name": "Vaux-le-Vicomte by candlelight",
+      "icon": "🕯️",
+      "blurb": "A château by candlelight.",
+      "at": [
+        48.565,
+        2.714
+      ]
+    },
+    "AUV": {
+      "name": "Auvers-sur-Oise, Van Gogh's last town",
+      "icon": "🌻",
+      "blurb": "Van Gogh's last town.",
+      "at": [
+        49.072,
+        2.17
+      ]
+    },
+    "CDG": {
+      "name": "Charles de Gaulle Airport",
+      "icon": "✈️",
+      "blurb": "Paris's airport.",
+      "at": [
+        49.0097,
+        2.5479
+      ]
+    },
+    "$MET": {
+      "name": "Métro",
+      "icon": "🚇",
+      "blurb": "Métro."
+    },
+    "$RER": {
+      "name": "RER train",
+      "icon": "🚆",
+      "blurb": "Regional rail."
+    },
+    "$TGV": {
+      "name": "TGV from Gare de Lyon or Gare de l'Est",
+      "icon": "🚄",
+      "blurb": "High-speed trains."
+    },
+    "$VEL": {
+      "name": "Vélib' bike",
+      "icon": "🚲",
+      "blurb": "Bike share."
+    },
+    "$BAT": {
+      "name": "Batobus river shuttle",
+      "icon": "🛥️",
+      "blurb": "River shuttle."
+    }
+  }
+}
