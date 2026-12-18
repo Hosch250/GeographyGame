@@ -47,6 +47,20 @@ A deck takes about 4 minutes. It prints a `WARNING:` line for anything the C# te
 
 For a quick look, run `node balance.mjs bangkok --dry-run --coarse 150 --games 500`.
 
+## Build every deck that has no C# yet
+
+```sh
+node build-missing.mjs [--list] [--no-balance] [balance options]
+```
+
+This finds every deck module in this folder, meaning any `.mjs` file that exports `meta.className` and `buildDeck`. For each one with no `GeographyGame.Games/Decks/<className>.cs`, it runs `balance.mjs`, which balances the module and writes the `.cs`. Decks that already have a `.cs` are skipped.
+
+- `--list` only prints which decks would be built.
+- `--no-balance` exports each module's current counts without tuning them.
+- Other options, such as `--target` and `--games`, are passed to `balance.mjs`.
+
+Each deck takes about 4 minutes, so a batch can run for a while.
+
 ## Write a deck module
 
 Copy `berlin.mjs` and change it. `lib.mjs` explains the format at its top. In short:
