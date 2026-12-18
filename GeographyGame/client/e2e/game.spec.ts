@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 import type { Destination, PlayerHand, Tile } from "../src/api/types";
-import type { FakeApi, FakeGame, FakeUser } from "./fakeApi";
+import { utc, type FakeApi, type FakeGame, type FakeUser } from "./fakeApi";
 import { expect, test } from "./fixtures";
 
 const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
@@ -292,6 +292,61 @@ test.describe("playing", () => {
     await page.goto(`/${game.id}`);
 
     await expect(status(page)).toHaveText("Route complete. You win!");
+  });
+});
+
+test.describe("game over", () => {
+  test("a Grand Tour game's end shows what it earned, then the visas it opened", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan", { stamps: [{ tileSet: 2, played: 1, won: 1 }] });
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 0 });
+    rowan.achievements.earned = [
+      { id: "first", gameId: game.id, on: utc(new Date()), why: null, deck: null },
+      { id: "big", gameId: game.id, on: utc(new Date()), why: "Germany has 9 borders", deck: null },
+      { id: "local", gameId: "older", on: utc(new Date()), why: "3 Peru games in a row", deck: 6 },
+    ];
+    rowan.achievements.progress = [{ id: "globe", have: 1, need: 6, deck: null, done: null }];
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    const card = page.getByRole("dialog", { name: "Route complete. You win!" });
+    await expect(card).toContainText("2 new");
+    await expect(card.locator(".earned-item b")).toHaveText(["First stampNEW", "CrossroadsNEW"]);
+    await expect(card.locator(".earned-item small").nth(1)).toHaveText("Germany has 9 borders");
+    await expect(card.locator(".nearly")).toHaveText(/Globetrotter: 1 of 6/);
+    await expect(page.getByRole("dialog", { name: "Visa granted" })).toHaveCount(0);
+
+    await card.getByRole("button", { name: "Close" }).click();
+    await expect(page.getByRole("dialog", { name: "Visa granted" })).toBeVisible();
+
+    await page.reload();
+    await expect(status(page)).toHaveText("Route complete. You win!");
+    await expect(page.getByRole("dialog", { name: /You win/ })).toHaveCount(0);
+  });
+
+  test("a loss says who won, and Play again starts a game on the same deck", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 1 });
+    rowan.achievements.earned = [{ id: "first", gameId: game.id, on: utc(new Date()), why: null, deck: null }];
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    const card = page.getByRole("dialog", { name: "Ash completed their route and wins!" });
+    await expect(card).toContainText("Losing still counts");
+    await card.getByRole("button", { name: "Play again" }).click();
+
+    await expect(page.getByRole("heading", { name: "Waiting for players" })).toBeVisible();
+    expect(fake.callsTo("POST", "api/games/create/2")).toHaveLength(1);
+  });
+
+  test("a Free play game's end shows no card", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 0, mode: 1 });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(status(page)).toHaveText("Route complete. You win!");
+    expect(fake.callsTo("GET", /achievements$/)).toHaveLength(0);
+    await expect(page.getByRole("dialog")).toHaveCount(0);
   });
 });
 

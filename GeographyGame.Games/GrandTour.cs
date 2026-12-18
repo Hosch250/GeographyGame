@@ -280,6 +280,9 @@ public static class GrandTour
     private static readonly Dictionary<string, TourDeck> byId = Decks.ToDictionary(d => d.Id);
     private static readonly Dictionary<TileSet, TourDeck> byTileSet = Decks.Where(d => d.TileSet is not null).ToDictionary(d => d.TileSet!.Value);
 
+    /// <summary>The six continents, always open.</summary>
+    public static IReadOnlyList<TourDeck> Continents { get; } = [.. Decks.Where(d => d.Kind == TourDeckKind.Continent)];
+
     public static TourDeck? For(TileSet tileSet) => byTileSet.GetValueOrDefault(tileSet);
 
     public static TourDeck? For(string id) => byId.GetValueOrDefault(id);

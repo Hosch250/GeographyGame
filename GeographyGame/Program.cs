@@ -142,6 +142,7 @@ games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventTy
 app.MapFeedback();
 app.MapAccount();
 app.MapTour();
+app.MapAchievements();
 
 app.MapFallbackToFile("/index.html", new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
 

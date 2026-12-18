@@ -105,7 +105,7 @@ public class Game(Guid id)
     public const int HandSize = 10;
 
     /// <summary>Transport tiles ("$" codes: seas, rivers, cruises, roads, railways, flights) link countries but cannot start or end a winning route.</summary>
-    private static bool IsTransportation(Tile tile) => tile.ISO.StartsWith('$');
+    public static bool IsTransportation(Tile tile) => tile.ISO.StartsWith('$');
 
     private bool isCreated;
 
@@ -159,28 +159,29 @@ public class Game(Guid id)
 
     public Player? WinningPlayer => WinningPlayerIndex is int index ? Players[index] : null;
 
-    private static bool IsWinningHand(Player player)
-    {
-        if (player.IsSeeding)
-        {
-            return false;
-        }
+    private static bool IsWinningHand(Player player) => !player.IsSeeding && IsWinningRoute(player.Tiles);
 
-        if (IsTransportation(player.Tiles[0]!) || IsTransportation(player.Tiles[^1]!))
-        {
-            return false;
-        }
+    /// <summary>A full route where each stop borders the next, starting and ending on a place rather than a transport link.</summary>
+    internal static bool IsWinningRoute(IReadOnlyList<Tile?> route) =>
+        route.All(t => t is not null) && !IsTransportation(route[0]!) && !IsTransportation(route[^1]!) && Links(route) == route.Count - 1;
 
-        for (int i = 1; i < player.Tiles.Length; i++)
+    /// <summary>Neighbouring stops in a route that border each other; a winning route has one fewer than its stops.</summary>
+    public static int Links(IReadOnlyList<Tile?> route) =>
+        Enumerable.Range(1, Math.Max(0, route.Count - 1)).Count(i => route[i - 1] is { } a && route[i] is { } b && a.BordersISOs.Contains(b.ISO));
+
+    /// <summary>Whether putting <paramref name="tile"/> in one of the player's stops (one it fits, in a trip) would complete their route.</summary>
+    internal bool WouldComplete(Player player, Tile tile) =>
+        !player.IsSeeding && Enumerable.Range(0, player.Tiles.Length).Any(i =>
         {
-            if (!player.Tiles[i - 1]!.BordersISOs.Contains(player.Tiles[i]!.ISO))
+            if (Destination is not null && player.Slots is { } slots && !Destination.FitsSlot(tile, slots[i]))
             {
                 return false;
             }
-        }
 
-        return true;
-    }
+            var route = player.Tiles.ToArray();
+            route[i] = tile;
+            return IsWinningRoute(route);
+        });
 
     public GameEventType[] AvailableActions(Guid playerId)
     {

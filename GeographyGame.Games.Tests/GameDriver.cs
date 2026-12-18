@@ -14,12 +14,13 @@ internal sealed class GameDriver
     /// Destination games: the template each player after the host joins with (they must pick one); template A when
     /// not given.
     /// </param>
-    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica, int[]? joinTemplates = null)
+    /// <param name="playerIds">The players, host first; new ones when not given.</param>
+    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica, int[]? joinTemplates = null, Guid[]? playerIds = null, GameMode mode = GameMode.GrandTour)
     {
         Game = new Game(Guid.NewGuid());
-        PlayerIds = Enumerable.Range(0, playerCount).Select(_ => Guid.NewGuid()).ToArray();
+        PlayerIds = playerIds ?? Enumerable.Range(0, playerCount).Select(_ => Guid.NewGuid()).ToArray();
 
-        Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck));
+        Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode));
         for (var i = 0; i < PlayerIds.Length; i++)
         {
             int? template = Game.Destination is null || i == 0 ? null : joinTemplates?[i - 1] ?? 0;

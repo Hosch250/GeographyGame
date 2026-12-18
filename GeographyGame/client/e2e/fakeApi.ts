@@ -1,6 +1,7 @@
 import type { BrowserContext, Route } from "@playwright/test";
 import { FAKE_API } from "../playwright.config";
 import type { AccountGame, AccountStamp } from "../src/api/account";
+import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
 import type { Destination, Game, GameActivity, GameMode, PlayerHand, Tile } from "../src/api/types";
 import { TOUR_TREE } from "./tourTree";
@@ -22,6 +23,15 @@ export type FakeUser = {
   won: number;
   stamps: AccountStamp[];
   games: (Omit<AccountGame, "lastActiveOn"> & { lastActiveOn: string })[];
+  /** As AchievementEndpoints sends them: earned in order, progress on the rest. */
+  achievements: RawAchievements;
+};
+
+/** Where the trip achievements can be earned: a small stand-in for the deck data. */
+export const FAKE_HINTS = {
+  earlyBird: [24, 10],
+  nightOwl: [24],
+  dawnToDusk: [{ tileSet: 24, morning: "Lion's Head sunrise hike", evening: "Signal Hill at sunset" }],
 };
 
 export type Seat = { userId: string; name: string; template: number | null };
@@ -82,6 +92,7 @@ export class FakeApi {
       won: 0,
       stamps: [],
       games: [],
+      achievements: { earned: [], progress: [], hints: FAKE_HINTS },
       ...extra,
     };
     this.users.set(user.userId, user);
@@ -242,6 +253,13 @@ export class FakeApi {
       return ok(this.view(game, userId));
     }
 
+    const earned = path.match(/^api\/games\/([^/]+)\/achievements$/);
+    if (method === "GET" && earned) {
+      const { earned: all, progress } = user.achievements;
+      const nearly = progress.filter((p) => p.have > 0 && p.have < p.need).sort((a, b) => b.have / b.need - a.have / a.need)[0] ?? null;
+      return ok({ earned: all.filter((e) => e.gameId === earned[1]), nearly });
+    }
+
     const read = path.match(/^api\/games\/([^/]+)$/);
     if (method === "GET" && read) {
       const game = this.games.get(read[1]);
@@ -333,6 +351,7 @@ export class FakeApi {
         won: user.won,
         stamps: user.stamps,
         games: user.games,
+        achievements: user.achievements,
       });
     }
 

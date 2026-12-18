@@ -223,3 +223,70 @@ test("the account page fits a phone @phone", async ({ page, fake, playAs }) => {
   await expect(page.getByRole("region", { name: "Sign up" }).getByRole("button", { name: "Create account" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
+
+test.describe("achievements", () => {
+  const section = (page: Page) => page.getByRole("region", { name: "Achievements" });
+  const group = (page: Page, name: string) => section(page).getByRole("region", { name });
+
+  test("lists every achievement by category, earned or not, with how to get each", async ({ page, fake, playAs }) => {
+    await playAs(
+      fake.guest("Rowan", {
+        stamps: [{ tileSet: 21, played: 5, won: 2 }],
+        achievements: {
+          earned: [
+            { id: "first", gameId: "g1", on: "2026-03-12T10:00:00", why: null, deck: null },
+            { id: "local", gameId: "g3", on: "2026-04-02T10:00:00", why: "3 Rome games in a row", deck: 21 },
+            { id: "local", gameId: "g6", on: "2026-05-02T10:00:00", why: "3 Europe games in a row", deck: 2 },
+            { id: "resident", gameId: "g5", on: "2026-04-20T10:00:00", why: "5 Rome games in a row", deck: 21 },
+          ],
+          progress: [
+            { id: "native", have: 7, need: 10, deck: 21, done: null },
+            { id: "globe", have: 4, need: 6, deck: null, done: null },
+          ],
+          hints: { earlyBird: [24], nightOwl: [24], dawnToDusk: [{ tileSet: 24, morning: "Sunrise hike", evening: "Sunset" }] },
+        },
+      }),
+    );
+    await page.goto("/account");
+
+    await expect(stat(page, "Achievements")).toHaveText("3 / 31");
+    await expect(section(page)).toContainText("3 of 31 earned");
+    await expect(page.locator(".stamp", { hasText: "Rome" }).locator(".tier-mark")).toHaveAttribute("aria-label", "Resident");
+
+    // a tier earned on two decks, newest first; one under way shows the run
+    const local = group(page, "Home turf").getByRole("button", { name: /^Local/ });
+    await expect(local).toContainText("×2");
+    await expect(local).toContainText("Europe, Rome");
+    await expect(group(page, "Home turf").getByRole("button", { name: /^Native/ })).toContainText("Rome: 7 / 10");
+    await expect(group(page, "Passport").getByRole("button", { name: /^Globetrotter/ })).toContainText("4 / 6");
+
+    // secrets stay hidden until earned
+    await expect(group(page, "Secret").getByRole("button")).toHaveText(["?SecretKeep playing to find it", "?SecretKeep playing to find it"]);
+
+    await local.click();
+    const detail = page.getByRole("dialog", { name: "Local" });
+    // dates follow the browser's locale
+    await expect(detail).toContainText(/Earned (2 Apr|Apr 2),? 2026/);
+    await expect(detail.locator(".rung.got")).toHaveCount(2);
+    await expect(detail.locator(".chips span")).toHaveText([/^Europe · (2 May|May 2),? 2026$/, /^Rome · (2 Apr|Apr 2),? 2026$/]);
+    await detail.getByRole("button", { name: "Close" }).click();
+    await expect(detail).toHaveCount(0);
+
+    await group(page, "Trips").getByRole("button", { name: /^Dawn to dusk/ }).click();
+    await expect(page.getByRole("dialog", { name: "Dawn to dusk" }).locator(".chips")).toHaveText("Cape Town · Sunrise hike → Sunset");
+    await page.keyboard.press("Escape");
+
+    await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Earned" }).click();
+    await expect(section(page).locator(".ach")).toHaveCount(3);
+    await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Not yet" }).click();
+    await expect(section(page).locator(".ach")).toHaveCount(28);
+  });
+
+  test("a new player has none yet", async ({ page, fake, playAs }) => {
+    await playAs(fake.guest("Rowan"));
+    await page.goto("/account");
+
+    await expect(stat(page, "Achievements")).toHaveText("0 / 31");
+    await expect(section(page).getByRole("button", { name: /^First stamp/ })).toContainText("Finish a game");
+  });
+});

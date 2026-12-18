@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import AchievementsSection from "../achievements/AchievementsSection";
+import { ACHIEVEMENTS } from "../achievements/catalog";
+import { tierOn } from "../achievements/model";
 import { accountApi, ACCOUNT_COLORS, type Account, type AccountGame } from "../api/account";
 import { ALL_DECKS, deckColor, deckName, deckTileSet, type Deck } from "../HomePage/decks";
 import { destinationFor, gameRegionFor } from "../HomePage/destinations";
@@ -58,6 +61,7 @@ export default function AccountPage() {
   const [toast, setToast] = useState<string>();
   // bumped to load the account again: signing up keeps the player id, so `api` alone wouldn't change
   const [loads, setLoads] = useState(0);
+  const { hash } = useLocation();
 
   useEffect(() => {
     if (!api) return;
@@ -91,6 +95,12 @@ export default function AccountPage() {
       switchTo({ ...me, username: account.username ?? undefined });
     }
   }, [api, account, me, switchTo]);
+
+  // the end-of-game card links to #achievements, which only exists once the account has loaded
+  const loaded = !!account;
+  useEffect(() => {
+    if (loaded && hash === "#achievements") document.getElementById("achievements")?.scrollIntoView({ block: "start" });
+  }, [loaded, hash]);
 
   useEffect(() => {
     if (!toast) return;
@@ -245,6 +255,13 @@ export default function AccountPage() {
             </b>
             <span>Stamps collected</span>
           </div>
+          <div className="stat">
+            <b>
+              {new Set(account.achievements.earned.map((e) => e.id)).size}
+              <span className="of"> / {ACHIEVEMENTS.length}</span>
+            </b>
+            <span>Achievements</span>
+          </div>
         </div>
         <div className="acct-cols">
           <section className="paper acct-stamps" aria-labelledby="stamps-title">
@@ -257,6 +274,7 @@ export default function AccountPage() {
                 const tileSet = deckTileSet(deck);
                 const stamp = stampOf(tileSet);
                 const deckLabel = deckName(deck);
+                const tier = stamp ? tierOn(account.achievements, tileSet) : undefined;
                 return (
                   <li
                     key={tileSet}
@@ -264,7 +282,7 @@ export default function AccountPage() {
                     style={{ "--c": deckColor(deck) } as CSSProperties}
                     title={
                       stamp
-                        ? `${deckLabel}: ${stamp.played} played, ${stamp.won} won`
+                        ? `${deckLabel}: ${stamp.played} played, ${stamp.won} won${tier ? `, ${tier.name} (${tier.need} in a row)` : ""}`
                         : `${deckLabel}: not finished yet`
                     }
                   >
@@ -272,6 +290,11 @@ export default function AccountPage() {
                       <b>{shortName(deckLabel)}</b>
                       <small>{stamp ? `×${stamp.played}` : "—"}</small>
                     </div>
+                    {tier && (
+                      <span className="tier-mark" aria-label={tier.name}>
+                        {tier.icon}
+                      </span>
+                    )}
                     {stamp && stamp.won > 0 && (
                       <span className="star" aria-label="won">
                         ★
@@ -286,6 +309,7 @@ export default function AccountPage() {
               <span>□ Trip</span>
               <span>★ Won there</span>
               <span>Dashed: not finished yet</span>
+              <span>🏡 🗝️ 🏛️ Local, Resident, Native: 3, 5 or 10 in a row</span>
             </div>
           </section>
 
@@ -337,6 +361,7 @@ export default function AccountPage() {
             )}
           </section>
         </div>
+        <AchievementsSection achievements={account.achievements} />
       </div>
 
       <section className="paper acct-id mob-only" aria-label={account.username ? "Signed in" : "Sign up"}>

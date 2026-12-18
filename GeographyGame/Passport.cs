@@ -1,5 +1,6 @@
 using GeographyGame.Database;
 using GeographyGame.Games;
+using GeographyGame.Games.Achievements;
 using Microsoft.EntityFrameworkCore;
 
 namespace GeographyGame;
@@ -18,9 +19,10 @@ public sealed class Passport
 
     private readonly Dictionary<TileSet, AccountStamp> stamps;
 
-    private Passport(List<PlayedGame> games, DateTime? firstEvent)
+    private Passport(List<PlayedGame> games, List<GameReview> reviews, DateTime? firstEvent)
     {
         Games = games;
+        Reviews = reviews;
         FirstEvent = firstEvent;
         Finished = games.Where(g => g.Mode == GameMode.GrandTour && g.Result is GameResult.Won or GameResult.Lost).ToList();
         stamps = Finished
@@ -30,6 +32,9 @@ public sealed class Passport
 
     /// <summary>Every game the player joined, newest activity first, either mode.</summary>
     public IReadOnlyList<PlayedGame> Games { get; }
+
+    /// <summary>The same games replayed event by event, for the achievements.</summary>
+    public IReadOnlyList<GameReview> Reviews { get; }
 
     /// <summary>Finished Grand Tour games the player was still in at the end: the passport's games.</summary>
     public IReadOnlyList<PlayedGame> Finished { get; }
@@ -69,19 +74,18 @@ public sealed class Passport
             .AsNoTracking()
             .ToListAsync();
 
-        var games = joined.Select(PlayedGame? (dbGame) =>
+        var reviews = new List<GameReview>();
+        var games = new List<PlayedGame>();
+        foreach (var dbGame in joined)
         {
-            Game game;
-            try
+            // a game stored under older rules that no longer replays is left out rather than failing
+            if (GameReview.Of(dbGame) is not { } review)
             {
-                game = GameManager.Replay(dbGame);
-            }
-            catch (GameRuleException)
-            {
-                // a game stored under older rules that no longer replays: leave it out rather than fail
-                return null;
+                continue;
             }
 
+            reviews.Add(review);
+            var game = review.Game;
             var inGame = game.Players.Any(p => p.Id == userId);
             var winner = game.WinningPlayer;
             var result = winner is not null
@@ -89,10 +93,10 @@ public sealed class Passport
                 : !inGame ? GameResult.Left : game.IsStarted ? GameResult.Playing : GameResult.Waiting;
             var players = game.Activity.Where(a => a.Type == ActivityType.Joined).Select(a => a.PlayerId).Distinct().Count();
             var turns = dbGame.Events.Count(e => e.Actor == userId && e.EventType == (int)GameEventType.DrawTile);
-            return new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, DateTime.SpecifyKind(dbGame.LastActiveOn, DateTimeKind.Utc));
-        }).OfType<PlayedGame>().ToList();
+            games.Add(new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, DateTime.SpecifyKind(dbGame.LastActiveOn, DateTimeKind.Utc)));
+        }
 
         var firstEvent = joined.SelectMany(g => g.Events).Where(e => e.Actor == userId).Select(e => (DateTime?)e.CreatedOn).Min();
-        return new Passport(games, firstEvent);
+        return new Passport(games, reviews, firstEvent);
     }
 }

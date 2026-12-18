@@ -215,7 +215,7 @@
 /* stats */
 .acct-stats {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
 }
 .acct-stats .stat {
@@ -327,6 +327,20 @@
   display: grid;
   place-items: center;
   font-weight: 800;
+}
+/* the highest Home turf tier earned on the deck: Local, Resident or Native */
+.acct .stamp .tier-mark {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: 0 0 0 1.5px #b8860b;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
 }
 .acct .stamp-key {
   margin-top: 12px;
@@ -522,6 +536,9 @@
   .acct-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+  }
+  .acct-stats .stat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
   .acct-stats .stat > b {
     font-size: 24px;

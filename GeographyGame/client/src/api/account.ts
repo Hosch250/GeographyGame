@@ -1,3 +1,4 @@
+import { parseEarned, type Achievements, type RawAchievements } from "./achievements";
 import { request } from "./http";
 import type { Me } from "./types";
 
@@ -29,6 +30,8 @@ export type Account = {
   won: number;
   stamps: AccountStamp[];
   games: AccountGame[];
+  /** Earned from the same games as the stamps. */
+  achievements: Achievements;
 };
 
 /** The colours the server accepts, as in AccountEndpoints.Colors; the first is the default. */
@@ -47,8 +50,9 @@ export type SignedIn = Me & { username: string; color: string };
 export function accountApi(userId: string) {
   return {
     async get(): Promise<Account> {
-      type Raw = Omit<Account, "since" | "games"> & {
+      type Raw = Omit<Account, "since" | "games" | "achievements"> & {
         since: string;
+        achievements: RawAchievements;
         games: (Omit<AccountGame, "lastActiveOn"> & { lastActiveOn: string })[];
       };
       const raw = await request<Raw>("GET", "api/account", userId);
@@ -56,6 +60,7 @@ export function accountApi(userId: string) {
         ...raw,
         since: parseUtc(raw.since),
         games: raw.games.map((g) => ({ ...g, lastActiveOn: parseUtc(g.lastActiveOn) })),
+        achievements: { ...raw.achievements, earned: parseEarned(raw.achievements.earned) },
       };
     },
     saveProfile: (profile: { name?: string; color?: string }) =>

@@ -32,6 +32,7 @@ public record AccountStamp(TileSet TileSet, int Played, int Won);
 
 /// <param name="Username">The login name, or null for a guest who hasn't signed up.</param>
 /// <param name="Played">Finished Grand Tour games the player was still in at the end (wins and losses).</param>
+/// <param name="Achievements">Earned from the same games as the stamps.</param>
 public record AccountView(
     string Name,
     string Color,
@@ -40,7 +41,8 @@ public record AccountView(
     int Played,
     int Won,
     AccountStamp[] Stamps,
-    AccountGame[] Games);
+    AccountGame[] Games,
+    AchievementsView Achievements);
 
 public record AccountProfileRequest(string? Name, string? Color);
 public record AccountCredentials(string? Username, string? Password);
@@ -277,6 +279,7 @@ public static partial class AccountEndpoints
             passport.Finished.Count,
             passport.Finished.Count(g => g.Result == GameResult.Won),
             [.. passport.Stamps],
-            [.. passport.Games.Take(RecentGames).Select(g => new AccountGame(g.Id.ToTinyUuid(), g.TileSet, g.Result, g.Players, g.Turns, g.LastActiveOn, g.Mode))]);
+            [.. passport.Games.Take(RecentGames).Select(g => new AccountGame(g.Id.ToTinyUuid(), g.TileSet, g.Result, g.Players, g.Turns, g.LastActiveOn, g.Mode))],
+            AchievementEndpoints.View(await AchievementEndpoints.LoadAsync(db, passport, row.Id)));
     }
 }
