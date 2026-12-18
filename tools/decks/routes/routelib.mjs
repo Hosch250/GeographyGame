@@ -302,10 +302,25 @@ export function routeFile(nameOrPath) {
   return resolve(nameOrPath);
 }
 
+/** The tiles with the links between each pair in `cuts` taken out. */
+export function withCuts(tiles, cuts) {
+  if (!cuts.length) return tiles;
+  const byCode = new Map(tiles.map((t) => [t.code, { ...t, borders: new Set(t.borders) }]));
+  for (const [a, b] of cuts) {
+    if (!byCode.has(a) || !byCode.has(b)) throw new Error(`Unknown code in cut ${a}–${b}`);
+    byCode.get(a).borders.delete(b);
+    byCode.get(b).borders.delete(a);
+  }
+  return [...byCode.values()];
+}
+
 export async function loadRoute(nameOrPath) {
   const file = routeFile(nameOrPath);
   const mod = await import(`${pathToFileURL(file).href}?t=${Date.now()}`);
-  return { ...mod, file, name: basename(file, '.mjs') };
+  // a module's `cuts` export (pairs of codes, written by balance.mjs) takes those links out of every deck it builds
+  const cuts = mod.cuts ?? [];
+  const buildDeck = (counts) => withCuts(mod.buildDeck(counts), cuts);
+  return { ...mod, buildDeck, cuts, file, name: basename(file, '.mjs') };
 }
 
 export { isMain, parseArgs } from '../lib.mjs';

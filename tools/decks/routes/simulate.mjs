@@ -1,5 +1,5 @@
 // Plays bot games with a route deck (a trail or journey, routelib.mjs) and reports how long they take.
-//   node simulate.mjs incatrail [--players 4] [--games 1000] [--seed 1] [--cap 80]
+//   node simulate.mjs incatrail [--players 4] [--games 1000] [--seed 1] [--cap 400]
 //
 // The rules are the game's (Game.cs): routes start empty; a turn is a draw (the deck, or the top of a discard pile
 // that isn't blocked by weather) and then a placement in an empty slot the tile fits, or a discard. A weather tile
@@ -136,17 +136,21 @@ export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, se
     const xs = results.map((x) => x.rounds);
     const mean = xs.reduce((a, b) => a + b, 0) / xs.length;
     const sd = Math.sqrt(xs.reduce((a, b) => a + (b - mean) ** 2, 0) / xs.length);
-    return {
+    const stats = {
       games: n, mean, sd, meanPlusSd: mean + sd,
       stalled: results.filter((x) => x.stalled).length,
       reshuffles: results.reduce((a, x) => a + x.reshuffles, 0) / n,
+      // mean + 1 SD of reshuffles before a win: what balance.mjs tunes to, as the city and country balancer does
+      reshufflesSd: Math.sqrt(results.reduce((a, x) => a + x.reshuffles ** 2, 0) / n - (results.reduce((a, x) => a + x.reshuffles, 0) / n) ** 2),
       lifts: results.reduce((a, x) => a + (x.lifts ?? 0), 0) / n,
       total: tiles.reduce((a, t) => a + t.count, 0),
     };
+    stats.shuffles = stats.reshuffles + stats.reshufflesSd;
+    return stats;
   }
 
   const report = (s) =>
-    console.log(`rounds mean ${s.mean.toFixed(2)} sd ${s.sd.toFixed(2)} mean+sd ${s.meanPlusSd.toFixed(2)} | stalled ${s.stalled} of ${s.games} | reshuffles ${s.reshuffles.toFixed(2)} | tiles put back ${s.lifts.toFixed(2)} a game | ${s.total} tiles`);
+    console.log(`rounds mean ${s.mean.toFixed(2)} sd ${s.sd.toFixed(2)} mean+sd ${s.meanPlusSd.toFixed(2)} | stalled ${s.stalled} of ${s.games} | reshuffles ${s.reshuffles.toFixed(2)} (mean+sd ${s.shuffles.toFixed(2)}) | tiles put back ${s.lifts.toFixed(2)} a game | ${s.total} tiles`);
 
   return { stats, report, games };
 }
@@ -155,7 +159,7 @@ if (isMain(import.meta.url)) {
   const args = parseArgs();
   const mod = await loadRoute(args._[0] ?? 'incatrail');
   const slots = slotsOf(mod);
-  const sim = createRouteSim({ buildDeck: mod.buildDeck, slots, players: Number(args.players ?? 4), games: Number(args.games ?? 1000), seed: Number(args.seed ?? 1), cap: Number(args.cap ?? 80) });
+  const sim = createRouteSim({ buildDeck: mod.buildDeck, slots, players: Number(args.players ?? 4), games: Number(args.games ?? 1000), seed: Number(args.seed ?? 1), cap: Number(args.cap ?? 400) });
   const t0 = Date.now();
   sim.report(sim.stats());
   console.log(`${((Date.now() - t0) / 1000).toFixed(1)} s`);

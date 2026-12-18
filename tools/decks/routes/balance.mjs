@@ -1,87 +1,155 @@
 // Balances route decks (trails and journeys) and writes their C# decks.
-//   node balance.mjs incatrail [silkroad ...] [--putbacks 1] [--cap 150] [--games 1000] [--coarse 300] [--seed 11]
+//   node balance.mjs incatrail [silkroad ...] [--target 6.5] [--cap 400] [--games 1000] [--coarse 200] [--seed 11]
 //                    [--dry-run]
 //
-// A route deck's length comes from its route: copies hardly move the average game (about 30 rounds for a 13-slot
-// trail; rounds are turns per player, and a city game averages 35-55). What too few copies do is strand routes: a
-// route whose places' copies are all placed elsewhere can't be finished, and its player has to put a tile back
-// (Game.cs, ReturnTile). So the balance point is the fewest copies, the tightest game, at which a game averages no
-// more than --putbacks of those (1, among all the players) and none is still going after --cap rounds.
+// The target is the city and country decks' measure (../balance.mjs), set a little harder: mean + 1 SD of reshuffles
+// before a win with 4 players is 6-7 (--target 6.5, within 0.5; city decks aim at 5). A game still going after --cap
+// rounds counts as stalled; a balanced deck has none.
 //
-// Places are ranked by how many links they have (more links, more useful), and the copy counts move along a ladder
-// from the counts in the module: level k > 0 gives the top k places one more copy (then a second more, up to 4);
-// level k < 0 takes the bottom |k| down by one (not below 1). The finishes always have one copy per player between
-// them. k is binary-searched at --coarse games for the lowest level within the stall limit, then checked at --games
-// games (stepping up a level while it fails). Weather copies don't move.
+// 1. Copies. Places are ranked by how many links they have, and copy counts move along a ladder from the counts in
+//    the module: level k > 0 gives the top k places one more copy (then a second more, up to 4); level k < 0 takes the
+//    bottom |k| down by one (not below 1). The finishes always have one copy per player between them. Fewer copies
+//    make a smaller deck and a scarcer route, so more reshuffles. Weather copies don't move.
+// 2. Cuts. If the deck is still too easy at the hardest copies that never stall, links are cut, densest first (the
+//    pair whose two places have the most links between them), a batch at a time, never one that leaves a place
+//    unplayable or the empty route unfinishable, until the deck at its module copies reaches the target; then step 1
+//    runs again on the cut deck.
 //
-// The result's copies go in the module's `copies` export and its summary in meta; then export-cs.mjs writes
-// GeographyGame.Games/Decks/<ClassName>.cs.
+// The copies go in the module's `copies` export, the cuts in its `cuts` export (routelib.loadRoute applies them),
+// and the summary in meta; then export-cs.mjs writes GeographyGame.Games/Decks/<ClassName>.cs.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { exportRoute } from './export-cs.mjs';
 import { createRouteSim } from './simulate.mjs';
-import { deckProblems, isMain, isTrail, loadRoute, parseArgs, slotsOf } from './routelib.mjs';
+import { deckProblems, isMain, loadRoute, parseArgs, slotsOf, withCuts } from './routelib.mjs';
 
 const PLAYERS = 4;
 
-export async function balanceRoute(name, { putbacks = 1, cap = 150, games = 1000, coarse = 300, seed = 11, log = console.log } = {}) {
+export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000, coarse = 200, seed = 11, log = console.log } = {}) {
   const mod = await loadRoute(name);
   const slots = slotsOf(mod);
+  // cuts already in the module are applied by mod.buildDeck; `added` are the ones made here
+  const added = [];
+  const build = (counts) => withCuts(mod.buildDeck(counts), added);
   const base = mod.buildDeck();
-  const ladder = base.filter((t) => !t.weatherDay).sort((a, b) => b.borders.size - a.borders.size || a.code.localeCompare(b.code));
-  const n = ladder.length;
+  const own = new Map(base.map((t) => [t.code, t.count]));
+  const n = base.filter((t) => !t.weatherDay).length;
+
   const countsAt = (level) => {
+    const ranked = build().filter((t) => !t.weatherDay).sort((a, b) => b.borders.size - a.borders.size || a.code.localeCompare(b.code));
     const counts = {};
-    ladder.forEach((t, i) => {
-      let c = t.count;
+    ranked.forEach((t, i) => {
+      let c = own.get(t.code);
       if (level > i) c += Math.ceil((level - i) / n);
       if (level < 0 && i >= n + level) c -= 1;
       counts[t.code] = Math.max(1, Math.min(4, c));
     });
-    // every player needs a finish: the finishes together have at least one copy per player
-    const finishes = ladder.filter((t) => t.kinds.includes('finish'));
+    const finishes = ranked.filter((t) => t.kinds.includes('finish'));
     for (let k = 0; finishes.length && finishes.reduce((a, t) => a + counts[t.code], 0) < PLAYERS; k++) counts[finishes[k % finishes.length].code]++;
     return counts;
   };
-  const sim = createRouteSim({ buildDeck: mod.buildDeck, slots, games, seed, cap });
-  const tried = new Map();
-  const at = (level, g) => {
-    const key = `${level}@${g}`;
-    if (!tried.has(key)) {
-      const s = sim.stats(countsAt(level), g);
-      tried.set(key, s);
-      log(`  level ${level} at ${g}: mean ${s.mean.toFixed(1)} rounds, sd ${s.sd.toFixed(1)}, ${s.lifts.toFixed(2)} put back a game, stalled ${s.stalled}`);
+
+  const run = (counts, g) => createRouteSim({ buildDeck: build, slots, games: g, seed, cap }).stats(counts, g);
+  const say = (what, s) => log(`  ${name} ${what}: shuffles ${s.shuffles.toFixed(2)} (mean ${s.reshuffles.toFixed(2)}), ${s.mean.toFixed(0)} rounds, ${s.lifts.toFixed(1)} put back, stalled ${s.stalled}/${s.games}`);
+  const miss = (s) => Math.abs(s.shuffles - target);
+
+  /** The level nearest the target that never stalls, at `g` games: { level, s }. */
+  const tune = (g) => {
+    const tried = new Map();
+    const at = (level) => {
+      if (!tried.has(level)) {
+        const s = run(countsAt(level), g);
+        tried.set(level, s);
+        say(`level ${level}`, s);
+      }
+      return tried.get(level);
+    };
+    // the hardest level that never stalls: stalling falls as copies rise
+    let lo = -n, hi = 3 * n, hardest = 3 * n;
+    while (lo <= hi) {
+      const mid = Math.floor((lo + hi) / 2);
+      if (at(mid).stalled === 0) {
+        hardest = mid;
+        hi = mid - 1;
+      } else lo = mid + 1;
     }
-    return tried.get(key);
+    if (at(hardest).shuffles <= target) return { level: hardest, s: at(hardest) };
+    // shuffles fall as copies rise: the lowest level at or under the target, or the one before it if that is nearer
+    lo = hardest;
+    hi = 3 * n;
+    let under = 3 * n;
+    while (lo <= hi) {
+      const mid = Math.floor((lo + hi) / 2);
+      if (at(mid).shuffles <= target) {
+        under = mid;
+        hi = mid - 1;
+      } else lo = mid + 1;
+    }
+    const pick = [under, under - 1].filter((l) => l >= hardest).sort((a, b) => miss(at(a)) - miss(at(b)))[0];
+    return { level: pick, s: at(pick) };
   };
-  const ok = (s) => s.lifts <= putbacks && s.stalled === 0;
-  let lo = -n, hi = 3 * n, best = 3 * n;
-  while (lo <= hi) {
-    const mid = Math.floor((lo + hi) / 2);
-    if (ok(at(mid, coarse))) {
-      best = mid;
-      hi = mid - 1;
-    } else lo = mid + 1;
+
+  let r = tune(coarse);
+  if (r.s.shuffles < target - 0.5) {
+    log(`  ${name}: too easy at every copy count that never stalls (shuffles ${r.s.shuffles.toFixed(2)}); cutting links`);
+    const sound = (extra) => !deckProblems(withCuts(build(), extra), slots).length;
+    for (let step = 0; step < 80; step++) {
+      const tiles = build();
+      const byCode = new Map(tiles.map((t) => [t.code, t]));
+      const pairs = [];
+      for (const t of tiles) for (const b of t.borders) if (t.code < b) pairs.push([t.code, b, t.borders.size + byCode.get(b).borders.size]);
+      pairs.sort((x, y) => y[2] - x[2] || x[0].localeCompare(y[0]) || x[1].localeCompare(y[1]));
+      const batch = Math.max(2, Math.round(pairs.length * 0.05));
+      const chosen = [];
+      for (const [a, b] of pairs) {
+        if (chosen.length >= batch) break;
+        if (sound([...chosen, [a, b]])) chosen.push([a, b]);
+      }
+      if (!chosen.length) {
+        log(`  ${name}: no link can be cut without breaking the deck`);
+        break;
+      }
+      added.push(...chosen);
+      const s = run(countsAt(0), coarse);
+      say(`${added.length} cuts`, s);
+      if (s.shuffles >= target - 0.25) break;
+    }
+    r = tune(coarse);
   }
-  let level = best;
-  while (level < 3 * n && !ok(at(level, games))) level++;
-  const s = at(level, games);
+
+  // check at full size; a level that stalls there steps up until it doesn't
+  let level = r.level;
+  let s = run(countsAt(level), games);
+  say(`level ${level} at ${games}`, s);
+  while (s.stalled > 0 && level < 3 * n) {
+    level++;
+    s = run(countsAt(level), games);
+    say(`level ${level} at ${games}`, s);
+  }
   const counts = countsAt(level);
-  const problems = deckProblems(mod.buildDeck(counts), slots);
-  if (!ok(s)) problems.push(`even at the most copies a game has ${s.lifts.toFixed(2)} put-backs and ${s.stalled} of ${games} stall`);
-  const summary = `a game averages ${s.mean.toFixed(1)} rounds to a win (sd ${s.sd.toFixed(1)}) and ${s.lifts.toFixed(2)} tiles put back (${games.toLocaleString('en-US')} games, seed ${seed}, 4 players)`;
-  log(`${name}: level ${level}, ${summary}${problems.length ? ` PROBLEMS ${problems.join('; ')}` : ''}`);
-  return { mod, counts, summary, s, problems };
+  const cuts = [...mod.cuts, ...added];
+  const problems = deckProblems(build(counts), slots);
+  if (miss(s) > 0.5) problems.push(`shuffles ${s.shuffles.toFixed(2)} is more than 0.5 from ${target}`);
+  if (s.stalled) problems.push(`${s.stalled} of ${games} games stall`);
+  const summary = `mean + 1 SD of reshuffles before a win is ${s.shuffles.toFixed(1)}; a game averages ${s.mean.toFixed(0)} rounds and ${s.lifts.toFixed(1)} tiles put back (${games.toLocaleString('en-US')} games, seed ${seed}, 4 players)`;
+  log(`${name}: level ${level}, ${added.length} new cuts, ${summary}${problems.length ? ` PROBLEMS ${problems.join('; ')}` : ''}`);
+  return { mod, counts, cuts, summary, s, problems };
 }
 
-/** Writes the copies and summary into the route module. */
-export function saveCopies(file, counts, summary) {
+/** Writes the copies, cuts and summary into the route module. */
+export function saveBalance(file, counts, cuts, summary) {
   let src = readFileSync(file, 'utf8');
+  const nl = src.includes('\r\n') ? '\r\n' : '\n';
   const rows = Object.entries(counts).map(([c, n]) => `'${c}': ${n}`);
   const lines = [];
   for (let i = 0; i < rows.length; i += 10) lines.push('  ' + rows.slice(i, i + 10).join(', ') + ',');
-  const block = `// Copies balance.mjs settled on; they override the counts in the rows above.\nexport const copies = {\n${lines.join('\n')}\n};\n`;
-  const existing = /(?:\/\/ Copies balance\.mjs[^\n]*\n)?export const copies = \{[\s\S]*?\};\n/;
-  src = existing.test(src) ? src.replace(existing, () => block) : src.replace(/^export const buildDeck\b/m, () => `${block}\nexport const buildDeck`);
+  const copyBlock = `// Copies balance.mjs settled on; they override the counts in the rows above.${nl}export const copies = {${nl}${lines.join(nl)}${nl}};${nl}`;
+  const cutRows = [];
+  for (let i = 0; i < cuts.length; i += 8) cutRows.push('  ' + cuts.slice(i, i + 8).map(([a, b]) => `['${a}', '${b}']`).join(', ') + ',');
+  const cutBlock = `// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).${nl}export const cuts = [${cuts.length ? `${nl}${cutRows.join(nl)}${nl}` : ''}];${nl}`;
+  const existingCopies = /(?:\/\/ Copies balance\.mjs[^\r\n]*\r?\n)?export const copies = \{[\s\S]*?\};\r?\n/;
+  const existingCuts = /(?:\/\/ Links balance\.mjs[^\r\n]*\r?\n)?export const cuts = \[[\s\S]*?\];\r?\n/;
+  src = existingCopies.test(src) ? src.replace(existingCopies, () => copyBlock) : src.replace(/^export const buildDeck\b/m, () => `${copyBlock}${nl}export const buildDeck`);
+  src = existingCuts.test(src) ? src.replace(existingCuts, () => cutBlock) : src.replace(/^export const buildDeck\b/m, () => `${cutBlock}${nl}export const buildDeck`);
   src = src.replace(/summary: '[^']*'/, () => `summary: '${summary.replaceAll("'", "\\'")}'`);
   writeFileSync(file, src);
 }
@@ -90,15 +158,15 @@ if (isMain(import.meta.url)) {
   const args = parseArgs();
   for (const name of args._) {
     const r = await balanceRoute(name, {
-      putbacks: Number(args.putbacks ?? 1), cap: Number(args.cap ?? 150),
-      games: Number(args.games ?? 1000), coarse: Number(args.coarse ?? 300), seed: Number(args.seed ?? 11),
+      target: Number(args.target ?? 6.5), cap: Number(args.cap ?? 400),
+      games: Number(args.games ?? 1000), coarse: Number(args.coarse ?? 200), seed: Number(args.seed ?? 11),
     });
     if (args['dry-run']) continue;
     if (r.problems.length) {
       console.log(`${name}: not saved (${r.problems.join('; ')})`);
       continue;
     }
-    saveCopies(r.mod.file, r.counts, r.summary);
+    saveBalance(r.mod.file, r.counts, r.cuts, r.summary);
     await exportRoute(name);
   }
 }
