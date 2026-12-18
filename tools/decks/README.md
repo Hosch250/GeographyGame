@@ -36,7 +36,7 @@ A deck takes about 4 minutes. It prints a `WARNING:` line for anything the C# te
 | Option | Default | Meaning |
 | --- | --- | --- |
 | `--days` | 8 | Trip length |
-| `--target` | 4 | Mean + 1 SD of reshuffles before a win |
+| `--target` | 5 | Mean + 1 SD of reshuffles before a win |
 | `--full` | auto | Full days per template; `auto` picks from `--candidates` |
 | `--candidates` | 2,3 | Full-day counts `auto` tries |
 | `--games` | 2000 | Games per level in the final pass |
@@ -116,7 +116,7 @@ Then run the tests.
 | Script | What it does |
 | --- | --- |
 | `simulate.mjs --deck berlin --full 2 --deal aside-first [--games 1000] [--sweep]` | Plays bot games and prints the reshuffle stats for the module's current counts. `--sweep` tries every number of full days |
-| `autotune.mjs --deck berlin [--days-full 2,3] [--target 4] [--games 300]` | The coarse search: prints the best ladder level and its copy counts for each number of full days |
+| `autotune.mjs --deck berlin [--days-full 2,3] [--target 5] [--games 300]` | The coarse search: prints the best ladder level and its copy counts for each number of full days |
 | `nudge.mjs --deck berlin --full 2 --levels 36,37,38 [--games 2000]` | Replays the given ladder levels at more games and prints the closest |
 | `export-cs.mjs [berlin ...]` | Writes the C# (and the facts file) from the modules as they are. With no names, it does every deck in `decks.mjs` |
 

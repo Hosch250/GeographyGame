@@ -1,5 +1,5 @@
-// Finds copy counts that put mean + 1 SD of reshuffles-at-win near a target (default 4) for one deck.
-//   node autotune.mjs --deck spain [--days-full 2,3] [--days 8] [--target 4] [--games 300] [--seed 11]
+// Finds copy counts that put mean + 1 SD of reshuffles-at-win near a target (default 5) for one deck.
+//   node autotune.mjs --deck spain [--days-full 2,3] [--days 8] [--target 5] [--games 300] [--seed 11]
 //
 // Every place starts at 2 copies. Places are ranked by how useful a copy is (rank below), and the copy counts move
 // along a ladder: level k > 0 gives the top k places a third copy, then (past every place) a fourth; level k < 0
@@ -59,7 +59,7 @@ export const miss = (s, target) => (s && Number.isFinite(s.meanPlusSd) ? Math.ab
  * Binary-searches the ladder level for one number of full days. Returns { level, counts, s, tried } for the level
  * closest to the target; `tried` maps every level looked at to its stats (null when the level does not fit).
  */
-export function tune({ sim, buildDeck, full, target = 4, days = 8, players = 4, log = () => {} }) {
+export function tune({ sim, buildDeck, full, target = 5, days = 8, players = 4, log = () => {} }) {
   const tiles = buildDeck();
   const ladder = rank(tiles);
   const n = ladder.length;
@@ -89,7 +89,7 @@ if (isMain(import.meta.url)) {
   const args = parseArgs();
   const { buildDeck, meta } = await loadDeck(args.deck ?? 'peru');
   const days = Number(args.days ?? meta?.tripDays ?? 8);
-  const target = Number(args.target ?? 4);
+  const target = Number(args.target ?? 5);
   const sim = createSimulator({ buildDeck, days, games: Number(args.games ?? 300), seed: Number(args.seed ?? 11) });
   for (const full of String(args['days-full'] ?? '2,3').split(',').map(Number)) {
     const r = tune({ sim, buildDeck, full, target, days, log: console.log });
