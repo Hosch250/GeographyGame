@@ -1,10 +1,11 @@
 // Balances destination deck modules (berlin.mjs and the like) and writes their C# decks, offline.
 //
-//   node balance.mjs berlin [tokyo ./path/to/deck.mjs ...] [--days 8] [--target 5] [--full auto|2|3]
-//                   [--candidates 2,3] [--games 2000] [--coarse 300] [--seed 11] [--dry-run] [--no-export]
+//   node balance.mjs berlin [tokyo ./path/to/deck.mjs ...] [--days 8] [--target 5] [--full auto|2..6]
+//                   [--candidates 2,3,4,5,6] [--games 2000] [--coarse 300] [--seed 11] [--dry-run] [--no-export]
 //
 // For each deck:
-//   1. For each number of full days per template (--full, or every one of --candidates), autotune.mjs binary-searches
+//   1. For each number of full days per template (--full, or every one of --candidates: up to 6, as many as the
+//      deck has full-day tiles for), autotune.mjs binary-searches
 //      copy counts at --coarse games until mean + 1 SD of reshuffles before a win (4 players) is near --target.
 //   2. With --full auto, it keeps the number of full days whose counts moved least from 2 copies each, among those
 //      that reached the target (within 0.5); that is the trip shape the deck's places suit best.
@@ -92,7 +93,7 @@ export function rewriteModule(src, counts, meta) {
 }
 
 export async function balanceDeck(nameOrPath, opts = {}) {
-  const { days = 8, target = 5, full = 'auto', candidates = [2, 3], games = 2000, coarse = 300, seed = 11 } = opts;
+  const { days = 8, target = 5, full = 'auto', candidates = [2, 3, 4, 5, 6], games = 2000, coarse = 300, seed = 11 } = opts;
   const { dryRun = false, noExport = false, log = console.log } = opts;
   const { buildDeck, meta, name } = await loadDeck(nameOrPath);
   if (!meta) throw new Error(`${name}: the module exports no meta`);
@@ -129,7 +130,7 @@ export async function balanceDeck(nameOrPath, opts = {}) {
   const counts = best.counts;
   const final = buildDeck(counts);
   log(`  chosen: ${fullDays} full days, level ${best.level}`);
-  sim.report(best.s);
+  sim.report(best.s, log);
 
   // 4. The checks the C# tests make.
   const problems = [...sizingProblems(final, days, fullDays, PLAYERS)];
@@ -148,15 +149,18 @@ export async function balanceDeck(nameOrPath, opts = {}) {
   const changed = final.filter((t) => t.count !== tiles.find((x) => x.code === t.code).count);
   log(`  copies: ${changed.length ? changed.map((t) => `${t.code} ${tiles.find((x) => x.code === t.code).count}→${t.count}`).join(', ') : 'unchanged'}`);
   log(`  templates: ${tpls.map((t) => `[${t}]`).join(' ')}`);
-  if (dryRun) return { name, fullDays, counts, s: best.s, problems };
+  const result = { name, days, fullDays, counts, summary, s: best.s, problems };
+  if (!dryRun) await saveBalance(nameOrPath, result, { noExport, log });
+  return result;
+}
 
-  // 5. Write back, then export.
+/** 5. Writes a balanceDeck result back into the deck module, then exports the C# deck unless noExport. */
+export async function saveBalance(nameOrPath, { days, fullDays, counts, summary }, { noExport = false, log = console.log } = {}) {
   const file = deckFile(nameOrPath);
   const src = readFileSync(file, 'utf8');
   writeFileSync(file, rewriteModule(src, counts, { tripDays: days, templateFullDays: fullDays, summary }));
   log(`  wrote ${file}`);
   if (!noExport) await exportDeck(nameOrPath);
-  return { name, fullDays, counts, s: best.s, problems };
 }
 
 if (isMain(import.meta.url)) {
@@ -172,7 +176,7 @@ if (isMain(import.meta.url)) {
         days: Number(args.days ?? 8),
         target: Number(args.target ?? 5),
         full: args.full ?? 'auto',
-        candidates: String(args.candidates ?? '2,3').split(',').map(Number),
+        candidates: String(args.candidates ?? '2,3,4,5,6').split(',').map(Number),
         games: Number(args.games ?? 2000),
         coarse: Number(args.coarse ?? 300),
         seed: Number(args.seed ?? 11),

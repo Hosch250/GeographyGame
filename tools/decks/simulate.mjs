@@ -226,9 +226,9 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
     };
   }
   
-  function report(s) {
+  function report(s, log = console.log) {
     const slots = 2 * days - s.full;
-    console.log(
+    log(
       `full ${s.full} (${slots} slots) | deck ${s.total}, ${s.fullTiles} full (${Math.round((100 * s.fullTiles) / s.total)}%)` +
         ` | reshuffles mean ${s.mean.toFixed(2)} sd ${s.sd.toFixed(2)} mean+sd ${s.meanPlusSd.toFixed(2)}` +
         ` median ${s.p50} p84 ${s.p84} | won by 5: ${(100 * s.within5).toFixed(0)}% | turns ${s.turns.toFixed(0)}` +
