@@ -8,8 +8,8 @@ export function InfoButton({ name, onOpen }: { name: string; onOpen: () => void 
     <button
       type="button"
       className="pd-info"
-      title={`Details about ${name}`}
-      aria-label={`Details about ${name}`}
+      title={`${name} in the guidebook`}
+      aria-label={`${name} in the guidebook`}
       onPointerDown={stop}
       onClick={(e) => {
         e.stopPropagation();

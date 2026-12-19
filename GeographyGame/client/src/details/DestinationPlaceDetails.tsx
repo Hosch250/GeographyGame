@@ -61,7 +61,7 @@ export function DestinationPlaceDetails({
   }, [code]);
 
   return (
-    <article className="pd-sheet" style={{ "--band": color } as CSSProperties} aria-label={`Details about ${title}`}>
+    <article className="pd-sheet" style={{ "--band": color } as CSSProperties} aria-label={`Guidebook: ${title}`}>
       <header className="pd-head">
         <div className={`pd-outline pd-icon ${transport ? "link" : ""}`} aria-hidden="true">
           {emblem}
@@ -73,7 +73,7 @@ export function DestinationPlaceDetails({
             {deckTitle} deck · {code.replace("$", "")}
           </div>
         </div>
-        <button type="button" className="pd-close" aria-label="Close details" title="Close" onClick={onClose}>
+        <button type="button" className="pd-close" aria-label="Close the guidebook" title="Close" onClick={onClose}>
           ✕
         </button>
       </header>

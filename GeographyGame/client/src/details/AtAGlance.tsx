@@ -40,7 +40,7 @@ function SimilarArea({ place, first, onSelectPlace }: SimilarProps) {
     <>
       {first ? "About" : "about"} the size of{" "}
       {onSelectPlace ? (
-        <button type="button" className="pd-link" title={`Details about ${place.name}`} onClick={() => onSelectPlace(place.code)}>
+        <button type="button" className="pd-link" title={`${place.name} in the guidebook`} onClick={() => onSelectPlace(place.code)}>
           {place.name}
         </button>
       ) : (

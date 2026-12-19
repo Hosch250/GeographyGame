@@ -29,7 +29,7 @@ export function PlaceHeader({ code, facts, name, kicker, deckLabel, onClose }: P
           {deckLabel} deck · {code.replace("$", "")}
         </div>
       </div>
-      <button type="button" className="pd-close" aria-label="Close details" title="Close" onClick={onClose}>
+      <button type="button" className="pd-close" aria-label="Close the guidebook" title="Close" onClick={onClose}>
         ✕
       </button>
     </header>

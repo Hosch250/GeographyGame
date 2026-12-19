@@ -237,7 +237,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
         />
 
         <button type="button" className="glass pshow" onClick={() => setPclosed(false)}>
-          ‹ Details
+          ‹ Guidebook
         </button>
         <Legend
           atlas={atlas}

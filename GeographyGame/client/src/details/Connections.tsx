@@ -36,7 +36,7 @@ export function ConnectionsSection({ heading, connections, routeIsos, nameOf, on
                 key={iso}
                 type="button"
                 className={className}
-                title={on ? `${nameOf(iso)} is in your route` : `Details about ${nameOf(iso)}`}
+                title={on ? `${nameOf(iso)} is in your route` : `${nameOf(iso)} in the guidebook`}
                 onClick={() => onSelectPlace(iso)}
               >
                 {label}

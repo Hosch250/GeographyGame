@@ -28,7 +28,7 @@ export function TileDetails({ tile, kicker, instruction }: { tile: Tile; kicker:
       <h3>
         {info.name}{" "}
         <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.iso)}>
-          Details
+          Guidebook
         </button>
       </h3>
       <div className="hd-sub">

@@ -71,7 +71,7 @@ export function PlaceDetails({ deck, code, routeIsos, onClose, header, onSelectP
   }, [code]);
 
   return (
-    <article className="pd-sheet" style={{ "--band": sub.color } as CSSProperties} aria-label={`Details about ${name}`}>
+    <article className="pd-sheet" style={{ "--band": sub.color } as CSSProperties} aria-label={`Guidebook: ${name}`}>
       {header && <div className="pd-header-slot">{header}</div>}
       <PlaceHeader
         code={code}
