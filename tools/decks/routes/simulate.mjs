@@ -1,14 +1,14 @@
 // Plays bot games with a route deck (a trail or journey, routelib.mjs) and reports how long they take.
 //   node simulate.mjs incatrail [--players 4] [--games 1000] [--seed 1] [--cap 400]
 //
-// The rules are the game's (Game.cs): routes start empty; a turn is a draw (the deck, or the top of a discard pile
+// The rules are the game's (Game.Turns.cs): routes start empty; a turn is a draw (the deck, or the top of a discard pile
 // that isn't blocked by weather) and then a placement in an empty slot the tile fits, or a discard. A weather tile
 // drawn from the deck locks its day for everyone until the drawer's next turn, leaves the game, and the drawer draws
 // again. When the deck runs out the discard piles (all but their top tiles) are shuffled back in. The first full
 // route wins.
 //
 // A route that can no longer be finished (the copies of a place it needs are all placed in routes) puts one of its
-// tiles back on a discard pile in place of its turn (Game.cs, ReturnTile).
+// tiles back on a discard pile in place of its turn (Game.Turns.cs, ReturnTile).
 //
 // The bots take a discard tile when it fits their route, and place a tile where it leaves the most options open:
 // the sum over empty slots of log(1 + places that could still go there). A game still going after --cap rounds

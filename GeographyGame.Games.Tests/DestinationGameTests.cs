@@ -95,7 +95,7 @@ public class DestinationGameTests
         var stored = new GameEvent(Guid.NewGuid(), GameEventType.PlayerJoin, new PlayerJoinEvent(default, "Old").ToJsonDocument());
 
         var game = driver.Replay();
-        GameManager.Apply(game, stored, isReplay: true);
+        EventApplier.Apply(game, stored, isReplay: true);
 
         Assert.Equal(2, game.Players.Count);
         Assert.Null(game.Players[1].Template);

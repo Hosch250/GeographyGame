@@ -97,7 +97,7 @@ export async function loadDeck(nameOrPath) {
 
 /**
  * The numbers of full days per template worth tuning, to save balance.mjs coarse runs that won't be kept. The
- * registered decks (DestinationDeck.cs), tuned near the target, settled on about one full day per 2·P full-day places
+ * registered decks (DestinationDecks.cs), tuned near the target, settled on about one full day per 2·P full-day places
  * (Berlin 12 → 2, Spain 25 → 3, Germany 38 → 4, France 45 → 5), so only the counts within 1.5 of that are tried,
  * from 2 up to 6 and below the trip length, among those the sizing rules allow with every place at `maxCopies`.
  * A deck too small for 2 gets 1, which still gives three distinct templates.

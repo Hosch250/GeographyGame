@@ -104,7 +104,7 @@ The tool doesn't register the deck in the game. To make a new deck playable, add
 
 - `tools/decks/decks.mjs`
 - `TileSet`
-- `DestinationDecks.All` in `GeographyGame.Games/Decks/DestinationDeck.cs`
+- `DestinationDecks.All` in `GeographyGame.Games/Decks/DestinationDecks.cs`
 - the deck list in `GeographyGame.Games.Tests/DestinationDeckTests.cs`
 
 Then run the tests.

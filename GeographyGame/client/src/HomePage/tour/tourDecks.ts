@@ -1,6 +1,6 @@
 /**
  * How each Grand Tour deck looks: name, icon, blurb, and where its pin goes on the map ([lon, lat]). The tree itself
- * (kinds, parents, stamps, visas) comes from /api/tour (GeographyGame.Games/GrandTour.cs); these are keyed by its ids.
+ * (kinds, parents, stamps, visas) comes from /api/tour (GeographyGame.Games/GrandTourTree.cs); these are keyed by its ids.
  * `planned` says which wave a deck that isn't built yet belongs to. Taken from design/grand-tour-mockup.html.
  */
 export type TourDeckLook = {

@@ -1,5 +1,5 @@
 /**
- * The Grand Tour tree as GeographyGame.Games/GrandTour.cs has it: [id, name, kind, parents, tileSet or null when
+ * The Grand Tour tree as GeographyGame.Games/GrandTourTree.cs has it: [id, name, kind, parents, tileSet or null when
  * planned]. The fake API serves it from /api/tour and checks visas against it as the server does.
  */
 export const TOUR_TREE: [id: string, name: string, kind: number, parents: string[], tileSet: number | null][] = [

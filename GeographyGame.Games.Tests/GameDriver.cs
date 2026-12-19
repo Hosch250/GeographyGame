@@ -1,7 +1,7 @@
 namespace GeographyGame.Games.Tests;
 
 /// <summary>
-/// Drives a game through <see cref="GameManager.Apply"/> exactly as the server does (events round-trip through JSON),
+/// Drives a game through <see cref="EventApplier.Apply"/> exactly as the server does (events round-trip through JSON),
 /// and keeps the events as they would be stored so the game can be replayed.
 /// </summary>
 internal sealed class GameDriver
@@ -62,14 +62,14 @@ internal sealed class GameDriver
         var game = new Game(Game.Id);
         foreach (var ev in Stored)
         {
-            GameManager.Apply(game, ev, isReplay: true);
+            EventApplier.Apply(game, ev, isReplay: true);
         }
 
         return game;
     }
 
     private void Record(Guid playerId, GameEventType type, object data) =>
-        Stored.Add(GameManager.Apply(Game, new GameEvent(playerId, type, data.ToJsonDocument()), isReplay: false));
+        Stored.Add(EventApplier.Apply(Game, new GameEvent(playerId, type, data.ToJsonDocument()), isReplay: false));
 
     public static Tile Filler(string iso) => new(iso, iso, 1, []);
 

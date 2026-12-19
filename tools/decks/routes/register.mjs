@@ -4,11 +4,11 @@
 //
 // It:
 //   1. writes GeographyGame.Games/Decks/RouteDecks.cs, the list of playable route decks (RouteDecks.All);
-//   2. gives the deck's Grand Tour entry in GeographyGame.Games/GrandTour.cs its TileSet;
+//   2. gives the deck's Grand Tour entry in GeographyGame.Games/GrandTourTree.cs its TileSet;
 //   3. gives it its TileSet in the e2e copy of the tree, GeographyGame/client/e2e/tourTree.ts;
 //   4. adds it to DESTINATIONS in GeographyGame/client/src/HomePage/destinations.ts (blurb and icon from tourDecks.ts,
 //      region from meta.region, highlights from the module's icons) and drops its `planned` mark in tourDecks.ts.
-//   5. adds its TileSet to the enum in GeographyGame.Games/Game.cs, with the value TILE_SETS sets aside for it.
+//   5. adds its TileSet to the enum in GeographyGame.Games/TileSet.cs, with the value TILE_SETS sets aside for it.
 // Runs again safely: a deck already registered is left as it is.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -17,9 +17,9 @@ import { isMain, isTrail, loadRoute, parseArgs, slotsOf } from './routelib.mjs';
 const here = new URL('./', import.meta.url);
 const repo = (path) => fileURLToPath(new URL(`../../../${path}`, import.meta.url));
 const FILES = {
-  game: repo('GeographyGame.Games/Game.cs'),
+  game: repo('GeographyGame.Games/TileSet.cs'),
   registry: repo('GeographyGame.Games/Decks/RouteDecks.cs'),
-  tour: repo('GeographyGame.Games/GrandTour.cs'),
+  tour: repo('GeographyGame.Games/GrandTourTree.cs'),
   tree: repo('GeographyGame/client/e2e/tourTree.ts'),
   destinations: repo('GeographyGame/client/src/HomePage/destinations.ts'),
   looks: repo('GeographyGame/client/src/HomePage/tour/tourDecks.ts'),
@@ -39,7 +39,7 @@ export async function routeDecks() {
   return out;
 }
 
-/** The TileSet value set aside for each planned route deck: a deck's value goes into Game.cs when it is registered. */
+/** The TileSet value set aside for each planned route deck: a deck's value goes into TileSet.cs when it is registered. */
 export const TILE_SETS = {
   IncaTrail: 216, WTrek: 217, AppalachianTrail: 218, PacificCrestTrail: 219, ContinentalDivideTrail: 220, RimToRim: 221,
   Camino: 222, TourDuMontBlanc: 223, Laugavegur: 224, Kilimanjaro: 225, EverestBaseCamp: 226, KumanoKodo: 227,
@@ -48,13 +48,13 @@ export const TILE_SETS = {
   Reunification: 240, GoldenTriangle: 241, EastCoastAustralia: 242, PacificHop: 243,
 };
 
-/** Game.cs with TileSet.<name> in it, in value order, and its value. */
+/** TileSet.cs with TileSet.<name> in it, in value order, and its value. */
 export function withTileSet(gameCs, name) {
   const value = TILE_SETS[name];
   if (value === undefined) throw new Error(`no TileSet value set aside for ${name}: add it to TILE_SETS`);
   const have = new RegExp(`^\\s*${name} = (\\d+),`, 'm').exec(gameCs);
   if (have) {
-    if (Number(have[1]) !== value) throw new Error(`TileSet.${name} is ${have[1]} in Game.cs, not ${value}`);
+    if (Number(have[1]) !== value) throw new Error(`TileSet.${name} is ${have[1]} in TileSet.cs, not ${value}`);
     return { gameCs, value };
   }
   const start = gameCs.indexOf('public enum TileSet');
@@ -62,7 +62,7 @@ export function withTileSet(gameCs, name) {
   const body = gameCs.slice(start, end);
   const rows = [...body.matchAll(/^(\s*)\w+ = (\d+),\r?$/gm)];
   const after = rows.filter((r) => Number(r[2]) < value).at(-1);
-  if (rows.some((r) => Number(r[2]) === value)) throw new Error(`TileSet value ${value} is taken in Game.cs`);
+  if (rows.some((r) => Number(r[2]) === value)) throw new Error(`TileSet value ${value} is taken in TileSet.cs`);
   const nl = gameCs.includes('\r\n') ? '\r\n' : '\n';
   const at = start + after.index + after[0].length;
   return { gameCs: `${gameCs.slice(0, at)}${nl}${after[1].replace(/^\r?\n/, '')}${name} = ${value},${gameCs.slice(at)}`, value };
@@ -102,7 +102,7 @@ ${rows.join('\n')}
     // 2. Grand Tour entry
     const tourLine = new RegExp(`(new\\("${name}", "[^"]*", TourDeckKind\\.(?:Trail|Journey), \\[[^\\]]*\\], )null\\)`);
     if (tourLine.test(out.tour)) out.tour = out.tour.replace(tourLine, `$1TileSet.${meta.tileSet})`);
-    else if (!out.tour.includes(`TileSet.${meta.tileSet})`)) throw new Error(`${name}: no Grand Tour entry in GrandTour.cs`);
+    else if (!out.tour.includes(`TileSet.${meta.tileSet})`)) throw new Error(`${name}: no Grand Tour entry in GrandTourTree.cs`);
     // 3. e2e tree
     const treeLine = new RegExp(`(\\["${name}", "[^"]*", \\d, \\[[^\\]]*\\], )null\\]`);
     out.tree = out.tree.replace(treeLine, `$1${value}]`);

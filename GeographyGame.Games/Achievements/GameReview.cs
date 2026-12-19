@@ -85,7 +85,7 @@ public sealed record GameReview(
                 }
 
                 var seen = game.Activity.Count;
-                GameManager.Apply(game, ev, isReplay: true, at);
+                EventApplier.Apply(game, ev, isReplay: true, at);
 
                 foreach (var entry in game.Activity.Skip(seen))
                 {

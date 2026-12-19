@@ -5,10 +5,10 @@
 //   node register.mjs [deck names ...] [--dry-run] [--target 5]
 //
 // For each deck it:
-//   1. adds a TileSet value (the next free number, named from the deck's title) in GeographyGame.Games/Game.cs;
-//   2. adds it to DestinationDecks.All in GeographyGame.Games/Decks/DestinationDeck.cs, with the ISO 3166 alpha-3
+//   1. adds a TileSet value (the next free number, named from the deck's title) in GeographyGame.Games/TileSet.cs;
+//   2. adds it to DestinationDecks.All in GeographyGame.Games/Decks/DestinationDecks.cs, with the ISO 3166 alpha-3
 //      code of its country (found by walking up the Grand Tour tree to a country deck; see COUNTRY_ISO);
-//   3. gives its Grand Tour entry in GeographyGame.Games/GrandTour.cs its TileSet, moving the line from the planned
+//   3. gives its Grand Tour entry in GeographyGame.Games/GrandTourTree.cs its TileSet, moving the line from the planned
 //      decks to the end of the built ones;
 //   4. adds a row to GeographyGame.Games.Tests/DestinationDeckTests.cs;
 //   5. adds it to DESTINATIONS in GeographyGame/client/src/HomePage/destinations.ts (blurb from tourDecks.ts, region
@@ -33,9 +33,9 @@ import { isMain, loadDeck, parseArgs, sizingProblems, templates } from './lib.mj
 
 const repo = (path) => new URL(`../../${path}`, import.meta.url);
 const FILES = {
-  game: 'GeographyGame.Games/Game.cs',
-  decks: 'GeographyGame.Games/Decks/DestinationDeck.cs',
-  tour: 'GeographyGame.Games/GrandTour.cs',
+  game: 'GeographyGame.Games/TileSet.cs',
+  decks: 'GeographyGame.Games/Decks/DestinationDecks.cs',
+  tour: 'GeographyGame.Games/GrandTourTree.cs',
   tests: 'GeographyGame.Games.Tests/DestinationDeckTests.cs',
   destinations: 'GeographyGame/client/src/HomePage/destinations.ts',
   looks: 'GeographyGame/client/src/HomePage/tour/tourDecks.ts',
@@ -99,7 +99,7 @@ export const memberName = (title) =>
     .join('');
 const lineEnding = (text) => (text.includes('\r\n') ? '\r\n' : '\n');
 
-/** The Grand Tour tree from GrandTour.cs: id → { name, kind, parents, tileSet, line }. */
+/** The Grand Tour tree from GrandTourTree.cs: id → { name, kind, parents, tileSet, line }. */
 function readTree(text) {
   const tree = new Map();
   for (const m of text.matchAll(/^ *new\("(\w+)", "([^"]*)", TourDeckKind\.(\w+), \[([^\]]*)\], (null|TileSet\.\w+)\),\r?$/gm)) {
@@ -183,7 +183,7 @@ if (isMain(import.meta.url)) {
     if (taken.has(member) || tree.get(name)?.tileSet) continue;
     const deck = tree.get(name);
     const why = problemsWith(mod, target);
-    if (!deck) why.push(`no Grand Tour entry with id "${name}" in GrandTour.cs`);
+    if (!deck) why.push(`no Grand Tour entry with id "${name}" in GrandTourTree.cs`);
     const continent = deck && ancestor(tree, name, (id) => id in CONTINENTS);
     const country = deck && ancestor(tree, name, (id, d) => (d.kind === 'Country' || id === name) && id in COUNTRY_ISO);
     if (deck && continent === null) why.push('no continent above it in the tree');
@@ -204,7 +204,7 @@ if (isMain(import.meta.url)) {
     const { highlights, hasIcons } = highlightsFor(mod, name, tourIcon);
     if (!hasIcons) needDetails.push(name);
 
-    // 1. Game.cs: the TileSet value, after the last one
+    // 1. TileSet.cs: the TileSet value, after the last one
     const game = files.game;
     const enumEnd = game.text.indexOf('}', game.text.indexOf('public enum TileSet'));
     const nl = lineEnding(game.text);
@@ -212,14 +212,14 @@ if (isMain(import.meta.url)) {
     game.changed = true;
     taken.add(member);
 
-    // 2. DestinationDeck.cs: after the last deck in All
+    // 2. DestinationDecks.cs: after the last deck in All
     const all = files.decks;
     const allClose = all.text.indexOf('    ];', all.text.indexOf('public static IReadOnlyList<DestinationDeck> All'));
     const c = className;
     all.text = `${all.text.slice(0, allClose)}        new(TileSet.${member}, ${csString(title)}, "${iso}", ${c}.TripDays, ${c}.Templates, ${c}.DistinctTiles, ${c}.FullDayCodes, ${c}.AmOnlyCodes, ${c}.PmOnlyCodes),${lineEnding(all.text)}${all.text.slice(allClose)}`;
     all.changed = true;
 
-    // 3. GrandTour.cs: the entry gets its TileSet and moves to the end of the built decks
+    // 3. GrandTourTree.cs: the entry gets its TileSet and moves to the end of the built decks
     const tour = files.tour;
     const builtLine = deck.line.replace(/null\),$/, `TileSet.${member}),`);
     tour.replace(deck.line + lineEnding(tour.text), '');

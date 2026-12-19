@@ -57,7 +57,7 @@ internal sealed class GameSeeder
 
     public GameSeeder Record(Guid actor, GameEventType type, object data)
     {
-        var applied = GameManager.Apply(game, new GameEvent(actor, type, data.ToJsonDocument()), isReplay: false);
+        var applied = EventApplier.Apply(game, new GameEvent(actor, type, data.ToJsonDocument()), isReplay: false);
         return Store(actor, type, applied.Data);
     }
 

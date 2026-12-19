@@ -185,7 +185,7 @@ export function kindFits(tile, slot) {
 }
 
 /**
- * The rules engine for one deck, shared by the simulator and the checks (the game's C# port is Game.cs RouteRules):
+ * The rules engine for one deck, shared by the simulator and the checks (the game's C# port is RouteDeck.cs and Game.Rules.cs):
  * fits(route, tile, i, lockedDay) and completable(route), where route is an array of tiles or null.
  */
 export function rules(tiles, slots) {

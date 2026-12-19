@@ -9,7 +9,7 @@ export type Destination = {
   tileSet: number;
   name: string;
   kind: "Country" | "City" | "Trail" | "Journey";
-  /** City and country decks: ISO 3166 alpha-3 code of the country the deck is in (DestinationDeck.cs). */
+  /** City and country decks: ISO 3166 alpha-3 code of the country the deck is in (DestinationDecks.cs). */
   country?: string;
   region: number;
   blurb: string;
