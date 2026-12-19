@@ -3,6 +3,7 @@ import type { Atlas } from "../data";
 import { arcPath, smoothPath } from "../geo";
 import type { FillMode, RoutePath } from "../MapView";
 import type { Target } from "../target";
+import { holidaysIn } from "../holidays/catalog";
 import { fillFor, fillStyle } from "./fills";
 import { TLine } from "./layers/TLine";
 import { NameTag } from "./NameTag";
@@ -43,7 +44,8 @@ export function highlights({ atlas, deckId, mode, month, uid, hover, selected, r
   };
   if (themeHi) {
     for (const p of Object.values(atlas.places)) {
-      if ((mode === "zone" ? p.climate?.z === themeHi : p.themes.includes(themeHi)) && (!deckId || p.decks.some((x) => x.d.id === deckId)) && (deckId || p.decks.length)) add(p.code, "theme-hi");
+      const lit = mode === "zone" ? p.climate?.z === themeHi : mode === "holiday" ? holidaysIn(p.holidays, month).some((h) => h.k === themeHi) : p.themes.includes(themeHi);
+      if (lit && (!deckId || p.decks.some((x) => x.d.id === deckId)) && (deckId || p.decks.length)) add(p.code, "theme-hi");
     }
   }
   for (const c of rset) add(c, "rt");

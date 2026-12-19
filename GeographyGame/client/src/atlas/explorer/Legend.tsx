@@ -1,5 +1,6 @@
 import { ALT_STOPS, placeHeight } from "../altitude";
-import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidaysIn, MONTH_RAIN_STOPS, MONTHS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../climate";
+import { barPos, gradient, MONTH_RAIN_STOPS, MONTHS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../climate";
+import { HOLIDAY_OFF, holidayCounts, holidayKeyOf } from "../holidays/catalog";
 import type { Atlas, Deck } from "../data";
 import type { FillMode } from "../MapView";
 import { ThemeSwatch } from "../ThemeSwatch";
@@ -65,7 +66,6 @@ export function Legend({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: P
   const { month } = months;
   const hoverPlace = hoverCode ? atlas.places[hoverCode] : null;
   const shownPlaces = Object.values(atlas.places).filter((p) => (deck ? p.decks.some((x) => x.d === deck) : p.decks.length));
-  const holidayCount = shownPlaces.filter((p) => holidaysIn(p.holidays, month).length).length;
 
   let key;
   switch (mode) {
@@ -117,12 +117,21 @@ export function Legend({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: P
     case "holiday":
       key = (
         <>
-          <h5>National holidays · {MONTHS[month]}</h5>
-          <div className="items">
-            <span className="it"><span className="sw" style={{ background: HOLIDAY_ON }} />A national day this month ({holidayCount})</span>
-            <span className="it"><span className="sw" style={{ background: HOLIDAY_OFF }} />Not this month</span>
+          <h5>Festivals &amp; holidays · {MONTHS[month]}</h5>
+          <div className="items scroll" onMouseLeave={() => onThemeHi(null)}>
+            {holidayCounts(shownPlaces, month).map(([k, n]) => {
+              const h = holidayKeyOf(k);
+              return (
+                <span key={k} className="it" onMouseEnter={() => onThemeHi(k)}>
+                  <span className="sw" style={{ background: h.color }} />
+                  {h.name} ({n})
+                </span>
+              );
+            })}
+            <span className="it"><span className="sw" style={{ background: HOLIDAY_OFF }} />None this month</span>
           </div>
           <MonthBar {...months} />
+          <p className="lnote">Each place's two biggest festivals and its national day, dated for {new Date().getFullYear()}. Hover one in the key to find its places.</p>
         </>
       );
       break;

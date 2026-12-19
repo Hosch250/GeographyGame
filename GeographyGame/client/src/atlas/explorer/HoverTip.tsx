@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { fmtM, placeHeight } from "../altitude";
-import { holidayDate, holidaysIn, MONTHS, MONTHS_SHORT, yearRain, ZONES } from "../climate";
+import { MONTHS, MONTHS_SHORT, yearRain, ZONES } from "../climate";
+import { holidayDate, holidaysIn } from "../holidays/catalog";
 import type { Atlas } from "../data";
 import type { FillMode } from "../MapView";
 import type { Target } from "../target";
@@ -61,17 +62,28 @@ export function HoverTip({ atlas, target: t, deckId, mode, month }: Props) {
     const m = placeHeight(t.c);
     line = m != null ? <>Typical height <b>{fmtM(m)}</b></> : "No height data";
   } else if (mode === "holiday") {
-    const now = holidaysIn(p.holidays, month);
-    line = now.length ? (
-      now.map((h, i) => (
-        <span key={i} style={{ display: "block" }}>
-          <b>{h.n}</b>, {holidayDate(h)}
-        </span>
-      ))
-    ) : p.holidays?.length ? (
-      <>No national holiday in {MONTHS[month]} · {p.holidays.map((h) => `${h.n}, ${holidayDate(h)}`).join("; ")}</>
+    const all = p.holidays ?? [];
+    const now = holidaysIn(all, month);
+    const rest = all.filter((h) => h.m !== month);
+    line = all.length ? (
+      <>
+        {now.length ? (
+          now.map((h) => (
+            <span key={h.k} style={{ display: "block" }}>
+              <b>{h.name}</b>, {holidayDate(h)}
+            </span>
+          ))
+        ) : (
+          <span style={{ display: "block" }}>Nothing big in {MONTHS[month]}</span>
+        )}
+        {rest.length > 0 && (
+          <span style={{ display: "block" }}>
+            {now.length ? "Also" : "Its holidays"}: {rest.map((h) => `${h.name}, ${holidayDate(h)}`).join("; ")}
+          </span>
+        )}
+      </>
     ) : (
-      "No single national holiday"
+      "No holidays listed"
     );
   }
   return (

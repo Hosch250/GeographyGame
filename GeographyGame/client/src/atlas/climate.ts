@@ -1,12 +1,10 @@
 /**
- * The climate and holiday fills: this month's temperature, yearly rain, climate zone, and national holidays by month.
+ * The climate fills: this month's temperature and rain, and the climate zone. The holidays are in holidays/.
  * The numbers come from public/atlas/decks.json, which tools/atlas-map/build-data.mjs builds from the country facts.
  */
 
 /** 1991–2020 monthly normals, January first: °C and mm. `z` is a ZONES key. */
 export type PlaceClimate = { t: number[]; r: number[]; z: ZoneKey };
-/** A national holiday: `m` is the month (0 = January); `d` is null when the date moves ("the first Monday in July"). */
-export type Holiday = { n: string; m: number; d: number | null };
 
 /** Fill modes drawn as flat colours from the climate, holiday and height data, which always show their key. */
 /** The modes that show one month at a time, picked with the month slider. */
@@ -88,10 +86,4 @@ export function barPos(stops: Stop[], v: number, log = false): number {
   return Math.max(0, Math.min(100, ((pos(v) - a) / (b - a)) * 100));
 }
 
-/** Holidays that fall in a month. */
-export const holidaysIn = (hs: Holiday[] | undefined, m: number) => (hs ?? []).filter((h) => h.m === m);
-export const holidayDate = (h: Holiday) => (h.d ? `${h.d} ${MONTHS[h.m]}` : `a ${MONTHS[h.m]} date that moves`);
-
-export const HOLIDAY_ON = "#f2b84b";
-export const HOLIDAY_OFF = "#3b4c66";
 export const NO_DATA = "#4a5568";

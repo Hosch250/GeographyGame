@@ -12,6 +12,8 @@ import { TradeSection } from "./Trade";
 import type { CountryFacts, DeckFacts, TransportFacts } from "./types";
 
 type Props = {
+  /** The tile's code, as in the deck. */
+  code: string;
   facts: CountryFacts | TransportFacts;
   deckFacts: DeckFacts;
   routeIsos?: string[];
@@ -42,7 +44,7 @@ function Blurb({ facts }: { facts: CountryFacts | TransportFacts }) {
 }
 
 /** A country's sections: at a glance, people, trade, land, climate, history and culture. */
-function CountryBody({ facts, onSelectPlace }: { facts: CountryFacts; onSelectPlace?: (code: string) => void }) {
+function CountryBody({ code, facts, onSelectPlace }: { code: string; facts: CountryFacts; onSelectPlace?: (code: string) => void }) {
   const { profile } = facts;
   return (
     <>
@@ -51,19 +53,19 @@ function CountryBody({ facts, onSelectPlace }: { facts: CountryFacts; onSelectPl
       <TradeSection facts={facts} />
       {profile && <LandSection facts={facts} profile={profile} />}
       <ClimateSection climate={facts.climate} name={facts.name} sources={facts.sources} />
-      {profile && <HistorySection facts={facts} profile={profile} />}
+      {profile && <HistorySection code={code} facts={facts} profile={profile} />}
       <CultureSection facts={facts} hasBlurb={!!facts.blurb} />
     </>
   );
 }
 
 /** Everything under the sheet's header, once the facts have loaded. */
-export function PlaceBody({ facts, deckFacts, routeIsos, onSelectPlace, connections, connectionsNote }: Props) {
+export function PlaceBody({ code, facts, deckFacts, routeIsos, onSelectPlace, connections, connectionsNote }: Props) {
   const nameOf = (iso: string) => deckFacts.tiles[iso]?.name ?? iso;
   return (
     <>
       <Blurb facts={facts} />
-      {!facts.transport && <CountryBody facts={facts} onSelectPlace={onSelectPlace} />}
+      {!facts.transport && <CountryBody code={code} facts={facts} onSelectPlace={onSelectPlace} />}
       {facts.transport && facts.article && (
         <section className="pd-sec">
           <h4>Read more</h4>

@@ -84,6 +84,7 @@ export function PlaceDetails({ deck, code, routeIsos, onClose, header, onSelectP
       <div className="pd-body" ref={bodyRef}>
         {facts && deckFacts ? (
           <PlaceBody
+            code={code}
             facts={facts}
             deckFacts={deckFacts}
             routeIsos={routeIsos}

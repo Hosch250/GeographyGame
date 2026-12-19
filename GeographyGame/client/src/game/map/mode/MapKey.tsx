@@ -1,13 +1,14 @@
-import { HOLIDAY_OFF, HOLIDAY_ON, MONTH_RAIN_STOPS, MONTHS, MONTHS_SHORT, TEMP_STOPS, ZONE_KEYS, ZONES } from "../../../atlas/climate";
+import { MONTH_RAIN_STOPS, MONTHS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../../../atlas/climate";
 import { ALT_STOPS } from "../../../atlas/altitude";
 import type { FillMode } from "../../../atlas/MapView";
 import { ThemeSwatch } from "../../../atlas/ThemeSwatch";
 import { THEME_KEYS, themeOf } from "../../../atlas/themes";
 import { ColorScale } from "./ColorScale";
+import { HolidayKey } from "./HolidayKey";
 import { MonthSlider } from "./MonthSlider";
 
 /** What the colours mean in the current mode. */
-export function MapKey({ mode, month, setMonth }: { mode: FillMode; month: number; setMonth: (m: number) => void }) {
+export function MapKey({ mode, month, setMonth, tileSet }: { mode: FillMode; month: number; setMonth: (m: number) => void; tileSet: number }) {
   switch (mode) {
     case "land":
       return (
@@ -57,19 +58,6 @@ export function MapKey({ mode, month, setMonth }: { mode: FillMode; month: numbe
         </div>
       );
     case "holiday":
-      return (
-        <>
-          <div className="mm-items">
-            <span className="mm-it">
-              <i className="mm-sw" style={{ background: HOLIDAY_ON }} />A national day in {MONTHS_SHORT[month]}
-            </span>
-            <span className="mm-it">
-              <i className="mm-sw" style={{ background: HOLIDAY_OFF }} />
-              None
-            </span>
-          </div>
-          <MonthSlider month={month} setMonth={setMonth} />
-        </>
-      );
+      return <HolidayKey tileSet={tileSet} month={month} setMonth={setMonth} />;
   }
 }

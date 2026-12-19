@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { DECK_GEO, type DeckGeo, type Subregion } from "../game/geo/deckGeo";
 import { boxOf, centroid, projLL, ringBoxes, smoothPath, unwrapAround, W, type Box, type Pt } from "./geo";
-import type { Holiday, PlaceClimate } from "./climate";
+import type { PlaceClimate } from "./climate";
+import { placeHolidays, type NationalDay, type PlaceHoliday } from "./holidays/catalog";
 import { linkKind, type LinkKind } from "./themes";
 
 /* ---------- files in public/atlas (tools/atlas-map/build-data.mjs) ---------- */
@@ -12,7 +13,8 @@ type TransportGeo = { area?: Pt[]; at?: Pt; lines?: Pt[][]; hub?: Pt; from?: Pt;
 type DeckFile = { id: string; name: string; tileSet: number; facts: string; tiles: { c: string; n: string; k: number }[]; edges: [string, string][] };
 type DecksFile = { generatedAt: string; decks: DeckFile[]; transport: Record<string, TransportGeo>; themes: Record<string, string[]>;
   climate: Record<string, PlaceClimate>;
-  holidays: Record<string, Holiday[]>;
+  /** National days, from the Factbook. */
+  holidays: Record<string, NationalDay[]>;
 };
 
 /* ---------- the index the map works from ---------- */
@@ -41,7 +43,7 @@ export type Deck = Omit<DeckFile, "tiles"> & {
 };
 
 export type PlaceInDeck = { d: Deck; sub: string; copies: number };
-export type Place = { code: string; name: string; decks: PlaceInDeck[]; themes: string[]; climate?: PlaceClimate; holidays?: Holiday[] };
+export type Place = { code: string; name: string; decks: PlaceInDeck[]; themes: string[]; climate?: PlaceClimate; holidays?: PlaceHoliday[] };
 export type Link = { d: Deck; c: string; g: TGeo; key: string };
 
 export type Atlas = {
@@ -141,9 +143,11 @@ function buildAtlas(o: OutlinesFile, f: DecksFile): Atlas {
     }
   }
   for (const c of Object.keys(o.shapes)) places[c] ??= { code: c, name: o.names[c] ?? c, decks: [], themes: f.themes[c] ?? ["temperate"] };
+  // this year's dates: the moving holidays are worked out each time the atlas loads
+  const year = new Date().getFullYear();
   for (const p of Object.values(places)) {
     p.climate = f.climate?.[p.code];
-    p.holidays = f.holidays?.[p.code];
+    p.holidays = placeHolidays(p.code, year, f.holidays?.[p.code]);
   }
 
   const mainBoxes = new Map<string, ReturnType<Atlas["mainBox"]>>();

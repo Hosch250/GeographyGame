@@ -44,7 +44,7 @@ export function MapModeControl() {
               </button>
             ))}
           </div>
-          <MapKey mode={mode} month={month} setMonth={setMonth} />
+          <MapKey mode={mode} month={month} setMonth={setMonth} tileSet={game.tileSet} />
         </div>
       )}
     </div>

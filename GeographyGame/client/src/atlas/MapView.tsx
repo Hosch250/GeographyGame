@@ -86,7 +86,7 @@ export function MapView(props: MapViewProps) {
     latest.current = props;
   });
 
-  const defs = useMemo(() => patternDefs(atlas, deckId, mode, uid), [atlas, deckId, mode, uid]);
+  const defs = useMemo(() => patternDefs(atlas, deckId, mode, uid, month), [atlas, deckId, mode, uid, month]);
   const { cam, applyCam, zoomWork, refreshPatterns } = useMapCamera(svgRef, camRef, atlas, latest, ref);
   useMapPointer(svgRef, cam, applyCam, latest);
 

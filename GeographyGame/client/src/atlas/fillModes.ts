@@ -8,7 +8,7 @@ export const FILL_MODES: { k: FillMode; label: string; title: string }[] = [
   { k: "temp", label: "Temperature", title: "Average temperature in a month you pick" },
   { k: "rain", label: "Rainfall", title: "Average rain in a month you pick" },
   { k: "zone", label: "Climate zones", title: "Climate zone from the monthly temperature and rain" },
-  { k: "holiday", label: "Holidays", title: "National holidays in a month you pick" },
+  { k: "holiday", label: "Holidays", title: "Each place's biggest festivals and its national day, in a month you pick" },
 ];
 
 export const isFillMode = (k: unknown): k is FillMode => FILL_MODES.some((m) => m.k === k);
