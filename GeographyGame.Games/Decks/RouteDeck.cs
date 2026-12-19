@@ -123,51 +123,62 @@ public sealed record RouteDeck(
         for (var i = 0; i < Slots.Count; i++)
         {
             List<RoutePlace> options = route[i] is { } filled ? [PlaceOf(filled)] : [.. playable.Where(p => KindFits(p, Slots[i]) && gone?.Contains(p.Tile.ISO) != true)];
-            var cap = int.MaxValue;
-            if (Kind == RouteDeckKind.Trail)
-            {
-                for (var j = i + 1; j < Slots.Count; j++)
-                {
-                    if (route[j] is { } t && PlaceOf(t).Section is int s)
-                    {
-                        cap = s;
-                        break;
-                    }
-                }
-            }
-
-            var next = new HashSet<(RoutePlace? Place, int Stage)>();
-            foreach (var (prev, stage) in states)
-            {
-                foreach (var place in options)
-                {
-                    if (prev is not null && !Linked(prev, place))
-                    {
-                        continue;
-                    }
-
-                    var placeStage = Kind == RouteDeckKind.Trail ? place.Section : null;
-                    if (placeStage < stage)
-                    {
-                        continue;
-                    }
-
-                    var reached = placeStage ?? stage;
-                    if (reached <= cap)
-                    {
-                        next.Add((place, reached));
-                    }
-                }
-            }
-
-            if (next.Count == 0)
+            states = Step(states, options, StageCap(route, i));
+            if (states.Count == 0)
             {
                 return false;
             }
-
-            states = [.. next];
         }
 
         return true;
+    }
+
+    /// <summary>Trails: the stage of the next filled slot after <paramref name="index"/>, which no place before it can pass.</summary>
+    private int StageCap(IReadOnlyList<Tile?> route, int index)
+    {
+        if (Kind != RouteDeckKind.Trail)
+        {
+            return int.MaxValue;
+        }
+
+        for (var j = index + 1; j < Slots.Count; j++)
+        {
+            if (route[j] is { } t && PlaceOf(t).Section is int s)
+            {
+                return s;
+            }
+        }
+
+        return int.MaxValue;
+    }
+
+    /// <summary>The (place, latest stage) pairs that can follow <paramref name="states"/> with one of <paramref name="options"/>.</summary>
+    private List<(RoutePlace? Place, int Stage)> Step(List<(RoutePlace? Place, int Stage)> states, List<RoutePlace> options, int cap)
+    {
+        var next = new HashSet<(RoutePlace? Place, int Stage)>();
+        foreach (var (prev, stage) in states)
+        {
+            foreach (var place in options)
+            {
+                if (prev is not null && !Linked(prev, place))
+                {
+                    continue;
+                }
+
+                var placeStage = Kind == RouteDeckKind.Trail ? place.Section : null;
+                if (placeStage < stage)
+                {
+                    continue;
+                }
+
+                var reached = placeStage ?? stage;
+                if (reached <= cap)
+                {
+                    next.Add((place, reached));
+                }
+            }
+        }
+
+        return [.. next];
     }
 }

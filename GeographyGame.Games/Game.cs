@@ -106,27 +106,34 @@ public partial class Game(Guid id)
     {
         if (!IsStarted)
         {
-            if (Players.All(a => a.Id != playerId))
-            {
-                return [];
-            }
-
-            GameEventType[] always = Destination is null
-                ? [GameEventType.PlayerLeave, GameEventType.ChangeName]
-                : [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate];
-            return Players.Count >= MinPlayers && Players[0].Id == playerId
-                ? [.. always, GameEventType.StartGame]
-                : always;
+            return LobbyActions(playerId);
         }
 
-        if (Players.Count == 0 || CurrentPlayer.Id != playerId || WinningPlayer is not null)
+        return Players.Count == 0 || CurrentPlayer.Id != playerId || WinningPlayer is not null ? [] : TurnActions(CurrentPlayer);
+    }
+
+    /// <summary>Before the start: players can leave, rename and (in a trip) pick a template; the host can start once enough have joined.</summary>
+    private GameEventType[] LobbyActions(Guid playerId)
+    {
+        if (Players.All(a => a.Id != playerId))
         {
             return [];
         }
 
-        if (CurrentPlayer.TileInHand is null)
+        GameEventType[] always = Destination is null
+            ? [GameEventType.PlayerLeave, GameEventType.ChangeName]
+            : [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate];
+        return Players.Count >= MinPlayers && Players[0].Id == playerId
+            ? [.. always, GameEventType.StartGame]
+            : always;
+    }
+
+    /// <summary>What the player whose turn it is can do next.</summary>
+    private GameEventType[] TurnActions(Player player)
+    {
+        if (player.TileInHand is null)
         {
-            return Route is not null && IsStuck(CurrentPlayer)
+            return Route is not null && IsStuck(player)
                 ? [GameEventType.DrawTile, GameEventType.ReturnTile]
                 : [GameEventType.DrawTile];
         }
@@ -134,12 +141,12 @@ public partial class Game(Guid id)
         // route games: a drawn tile is placed in an empty slot it fits, or discarded
         if (Route is not null)
         {
-            return OpenSlots(CurrentPlayer, CurrentPlayer.TileInHand).Length > 0
+            return OpenSlots(player, player.TileInHand).Length > 0
                 ? [GameEventType.PlayTile, GameEventType.DiscardTile]
                 : [GameEventType.DiscardTile];
         }
 
-        if (CurrentPlayer.IsSeeding)
+        if (player.IsSeeding)
         {
             return [GameEventType.PlayTile];
         }

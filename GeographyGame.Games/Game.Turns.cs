@@ -20,57 +20,67 @@ public partial class Game
             throw new GameRuleException("Current player has already drawn a tile");
         }
 
-        if (ev.DrawFrom == DrawFromEnum.Deck && IsDestinationSeeding)
+        if (ev.DrawFrom != DrawFromEnum.Deck)
+        {
+            TakeFromDiscard(ev.DrawFrom);
+        }
+        else if (IsDestinationSeeding)
         {
             DrawForSeeding();
         }
-        else if (ev.DrawFrom == DrawFromEnum.Deck)
+        else
         {
-            if (Deck.Count == 0)
-            {
-                Reshuffle(ev.ReshuffledDeck);
-            }
+            DrawFromDeck(ev.ReshuffledDeck);
+        }
+    }
 
-            var drawn = Deck[0];
-            Deck.RemoveAt(0);
+    private void DrawFromDeck(List<Tile>? reshuffledDeck)
+    {
+        if (Deck.Count == 0)
+        {
+            Reshuffle(reshuffledDeck);
+        }
 
-            // a weather tile is played at once: it locks its day for everyone until the drawer's next turn and leaves
-            // the game, and the drawer draws again
-            if (Route is not null && Route.IsWeather(drawn))
-            {
-                Weather = drawn;
-                LockedDay = Route.PlaceOf(drawn).WeatherDay;
-                WeatherBy = CurrentPlayerIndex;
-            }
-            else
-            {
-                CurrentPlayer.TileInHand = drawn;
-            }
+        var drawn = Deck[0];
+        Deck.RemoveAt(0);
+
+        // a weather tile is played at once: it locks its day for everyone until the drawer's next turn and leaves
+        // the game, and the drawer draws again
+        if (Route is not null && Route.IsWeather(drawn))
+        {
+            Weather = drawn;
+            LockedDay = Route.PlaceOf(drawn).WeatherDay;
+            WeatherBy = CurrentPlayerIndex;
         }
         else
         {
-            var discardIndex = ev.DrawFrom switch
-            {
-                DrawFromEnum.Discard1 => 0,
-                DrawFromEnum.Discard2 => 1,
-                DrawFromEnum.Discard3 => 2,
-                _ => throw new GameRuleException($"Unknown pile '{ev.DrawFrom}'"),
-            };
-
-            var pile = Discards[discardIndex];
-            if (pile.Count == 0)
-            {
-                throw new GameRuleException("That discard pile is empty");
-            }
-
-            if (BlockedPiles(CurrentPlayer)[discardIndex])
-            {
-                throw new GameRuleException($"{pile[^1].Name} only fits the day the weather has locked; it can't be taken until the weather clears");
-            }
-
-            CurrentPlayer.TileInHand = pile[^1];
-            pile.RemoveAt(pile.Count - 1);
+            CurrentPlayer.TileInHand = drawn;
         }
+    }
+
+    private void TakeFromDiscard(DrawFromEnum drawFrom)
+    {
+        var discardIndex = drawFrom switch
+        {
+            DrawFromEnum.Discard1 => 0,
+            DrawFromEnum.Discard2 => 1,
+            DrawFromEnum.Discard3 => 2,
+            _ => throw new GameRuleException($"Unknown pile '{drawFrom}'"),
+        };
+
+        var pile = Discards[discardIndex];
+        if (pile.Count == 0)
+        {
+            throw new GameRuleException("That discard pile is empty");
+        }
+
+        if (BlockedPiles(CurrentPlayer)[discardIndex])
+        {
+            throw new GameRuleException($"{pile[^1].Name} only fits the day the weather has locked; it can't be taken until the weather clears");
+        }
+
+        CurrentPlayer.TileInHand = pile[^1];
+        pile.RemoveAt(pile.Count - 1);
     }
 
     private void Reshuffle(List<Tile>? reshuffledDeck)
@@ -99,8 +109,21 @@ public partial class Game
     internal void Handle(PlayTileEvent ev)
     {
         EnsureInProgress();
+        EnsureCanPlayAt(ev.AtIndex);
 
-        if (ev.AtIndex < 0 || ev.AtIndex >= CurrentPlayer.Tiles.Length)
+        if (Route is not null)
+        {
+            PlayOnRoute(ev.AtIndex);
+        }
+        else
+        {
+            SwapIntoRoute(ev.AtIndex, ev.DeckAfterSeeding);
+        }
+    }
+
+    private void EnsureCanPlayAt(int index)
+    {
+        if (index < 0 || index >= CurrentPlayer.Tiles.Length)
         {
             throw new GameRuleException("Invalid index");
         }
@@ -115,33 +138,32 @@ public partial class Game
             throw new GameRuleException("You have already played a tile this turn; discard to end your turn");
         }
 
-        if (CurrentPlayer.IsSeeding && CurrentPlayer.Tiles[ev.AtIndex] is not null)
+        if (CurrentPlayer.IsSeeding && CurrentPlayer.Tiles[index] is not null)
         {
             throw new GameRuleException("You already have a tile there");
         }
+    }
 
-        if (Route is not null)
+    /// <summary>Border chains and trips: the tile in hand takes the stop's place, and the tile that was there is discarded next.</summary>
+    private void SwapIntoRoute(int index, List<Tile>? deckAfterSeeding)
+    {
+        var player = CurrentPlayer;
+        if (Destination is not null && player.Slots is { } slots && !Destination.FitsSlot(player.TileInHand!, slots[index]))
         {
-            PlayOnRoute(ev.AtIndex);
-            return;
-        }
-
-        if (Destination is not null && CurrentPlayer.Slots is { } slots && !Destination.FitsSlot(CurrentPlayer.TileInHand, slots[ev.AtIndex]))
-        {
-            throw new GameRuleException(WhyItDoesNotFit(CurrentPlayer.TileInHand, slots[ev.AtIndex]));
+            throw new GameRuleException(WhyItDoesNotFit(player.TileInHand!, slots[index]));
         }
 
         var endsSeeding = PlayEndsSeeding();
-        (CurrentPlayer.TileInHand, CurrentPlayer.Tiles[ev.AtIndex]) = (CurrentPlayer.Tiles[ev.AtIndex], CurrentPlayer.TileInHand);
+        (player.TileInHand, player.Tiles[index]) = (player.Tiles[index], player.TileInHand);
 
         if (endsSeeding)
         {
-            ReturnSetAside(ev.DeckAfterSeeding);
+            ReturnSetAside(deckAfterSeeding);
         }
 
         // if the player does not have a tile to discard after playing, their turn is over
         // this case handles while the users are seeding their tiles at the game start
-        if (CurrentPlayer.TileInHand is null)
+        if (player.TileInHand is null)
         {
             EndTurn();
         }

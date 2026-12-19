@@ -1,4 +1,4 @@
-using GeographyGame.Games.Decks;
+﻿using GeographyGame.Games.Decks;
 using DbGame = GeographyGame.Database.Models.Game;
 
 namespace GeographyGame.Games.Achievements;
@@ -56,12 +56,7 @@ public sealed record GameReview(
     public static GameReview? Of(Guid id, IEnumerable<(GameEvent Event, DateTime At)> events)
     {
         var game = new Game(id);
-        var host = Guid.Empty;
-        DateTime? finishedOn = null;
-        var takes = new Dictionary<Guid, int>();
-        var fullTurns = new Dictionary<Guid, int>();
-        var behind = new Dictionary<Guid, int>();
-        var discardedWinner = new Dictionary<Guid, Tile>();
+        var tally = new ReviewTally();
 
         try
         {
@@ -70,42 +65,10 @@ public sealed record GameReview(
                 var playing = game.IsStarted && game.Players.Count > 0 && game.WinningPlayer is null;
                 var actor = playing ? game.CurrentPlayer : null;
 
-                if (ev.Type == GameEventType.CreateGame)
-                {
-                    host = ev.PlayerId;
-                }
-                else if (actor is not null && ev.Type == GameEventType.DrawTile && !actor.IsSeeding)
-                {
-                    fullTurns[actor.Id] = fullTurns.GetValueOrDefault(actor.Id) + 1;
-                }
-                else if (actor is not null && ev.Type == GameEventType.DiscardTile && !game.HasPlayedThisTurn
-                    && actor.TileInHand is { } tile && !discardedWinner.ContainsKey(actor.Id) && game.WouldComplete(actor, tile))
-                {
-                    discardedWinner[actor.Id] = tile;
-                }
-
+                tally.Before(game, ev, actor);
                 var seen = game.Activity.Count;
                 EventApplier.Apply(game, ev, isReplay: true, at);
-
-                foreach (var entry in game.Activity.Skip(seen))
-                {
-                    if (entry.Type == ActivityType.TookFromDiscard && entry.PlayerId is { } taker)
-                    {
-                        takes[taker] = takes.GetValueOrDefault(taker) + 1;
-                    }
-                    else if (entry.Type == ActivityType.Won)
-                    {
-                        finishedOn = at;
-                    }
-                }
-
-                // after each turn once every route is full: how far the player who just moved trails the leader
-                var turnEnded = ev.Type == GameEventType.DiscardTile || (ev.Type == GameEventType.PlayTile && !game.HasPlayedThisTurn);
-                if (actor is not null && turnEnded && game.WinningPlayer is null && game.Players.All(p => !p.IsSeeding))
-                {
-                    var gap = game.Players.Max(p => Game.Links(p.Tiles)) - Game.Links(actor.Tiles);
-                    behind[actor.Id] = Math.Max(behind.GetValueOrDefault(actor.Id), gap);
-                }
+                tally.After(game, ev, actor, game.Activity.Skip(seen), at);
             }
         }
         catch (GameRuleException)
@@ -114,15 +77,6 @@ public sealed record GameReview(
             return null;
         }
 
-        return new GameReview(game, host, finishedOn, [.. game.Players.Select(p => new PlayerReview(
-            p.Id,
-            p.Name,
-            p.Template,
-            p.Tiles.ToArray(),
-            p.Slots,
-            takes.GetValueOrDefault(p.Id),
-            fullTurns.GetValueOrDefault(p.Id),
-            behind.GetValueOrDefault(p.Id),
-            discardedWinner.GetValueOrDefault(p.Id)))]);
+        return new GameReview(game, tally.Host, tally.FinishedOn, [.. game.Players.Select(tally.ReviewOf)]);
     }
 }
