@@ -3,35 +3,8 @@ using GeographyGame.Database.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
-using System.Security.Cryptography;
-using System.Text;
-using System.Text.Json.Serialization;
 
 namespace GeographyGame;
-
-/// <summary>What the feedback form sends. Optional fields say where it was sent from.</summary>
-public record FeedbackRequest(
-    [property: JsonConverter(typeof(JsonStringEnumConverter<FeedbackKind>))] FeedbackKind Kind,
-    string Message,
-    string? Name,
-    string? Page,
-    string? Deck,
-    string? Place,
-    string? PlaceName);
-
-/// <summary>A piece of feedback as the review page shows it.</summary>
-public record FeedbackItem(
-    int Id,
-    DateTime CreatedOn,
-    Guid UserId,
-    string Name,
-    [property: JsonConverter(typeof(JsonStringEnumConverter<FeedbackKind>))] FeedbackKind Kind,
-    string Message,
-    string? Page,
-    string? Deck,
-    string? Place,
-    string? PlaceName,
-    DateTime? ResolvedOn);
 
 /// <summary>
 /// Players send feedback from the site; the owner reads it at /feedback. Reviewing needs the key in configuration
@@ -63,7 +36,7 @@ public static class FeedbackEndpoints
                 return Problem("Unknown kind of feedback.");
             }
 
-            var userId = Guid.Parse(user.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            var userId = user.UserId();
             var now = DateTime.UtcNow;
             var recent = await db.Feedback.CountAsync(f => f.UserId == userId && f.CreatedOn > now.AddHours(-1));
             if (recent >= MaxPerHour)
@@ -89,19 +62,7 @@ public static class FeedbackEndpoints
             return Results.Ok(new { feedback.Id });
         }).RequireAuthorization();
 
-        var review = app.MapGroup("/api/feedback/review").AddEndpointFilter(async (context, next) =>
-        {
-            var configured = context.HttpContext.RequestServices.GetRequiredService<IConfiguration>()["Feedback:ReviewKey"];
-            if (string.IsNullOrWhiteSpace(configured))
-            {
-                return Results.NotFound();
-            }
-
-            var sent = context.HttpContext.Request.Headers[ReviewKeyHeader].ToString();
-            return KeysMatch(sent, configured)
-                ? await next(context)
-                : Results.Problem("That review key isn't right.", statusCode: StatusCodes.Status401Unauthorized);
-        });
+        var review = app.MapGroup("/api/feedback/review").AddEndpointFilter<FeedbackReviewKeyFilter>();
 
         review.MapGet("/", async ([FromQuery] string? status, [FromServices] ISqlContext db) =>
         {
@@ -161,10 +122,4 @@ public static class FeedbackEndpoints
         var trimmed = value?.Trim();
         return string.IsNullOrEmpty(trimmed) ? null : trimmed.Length > max ? trimmed[..max] : trimmed;
     }
-
-    /// <summary>Compares in constant time, so the key can't be guessed one character at a time from response times.</summary>
-    private static bool KeysMatch(string sent, string configured) =>
-        CryptographicOperations.FixedTimeEquals(
-            SHA256.HashData(Encoding.UTF8.GetBytes(sent)),
-            SHA256.HashData(Encoding.UTF8.GetBytes(configured)));
 }

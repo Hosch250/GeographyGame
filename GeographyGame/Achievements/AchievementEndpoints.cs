@@ -30,7 +30,7 @@ public static class AchievementEndpoints
                 throw new GameNotFoundException(gameId);
             }
 
-            var userId = Guid.Parse(user.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            var userId = user.UserId();
             var book = await LoadAsync(db, await Passport.LoadAsync(db, reviews, userId), userId);
             return Results.Ok(new GameAchievementsView(
                 [.. book.Earned.Where(e => e.GameId == id).Select(View)],

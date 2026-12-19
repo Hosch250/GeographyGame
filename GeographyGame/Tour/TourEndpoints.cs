@@ -20,7 +20,7 @@ public static class TourEndpoints
         // the whole tree with the player's stamps and visas; Free play shows the same tree with everything open
         app.MapGet("/api/tour", async (ClaimsPrincipal user, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews) =>
         {
-            var passport = await Passport.LoadAsync(db, reviews, Guid.Parse(user.FindFirstValue(ClaimTypes.NameIdentifier)!));
+            var passport = await Passport.LoadAsync(db, reviews, user.UserId());
             return Results.Ok(new TourView([.. GrandTour.Decks.Select(deck =>
             {
                 var stamp = deck.TileSet is { } tileSet ? passport.StampFor(tileSet) : null;

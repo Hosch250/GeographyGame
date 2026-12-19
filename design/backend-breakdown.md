@@ -79,8 +79,8 @@ Files move into feature folders: **Accounts/**, **Games/**, **Feedback/**, **Tou
 ### GameQueries.cs
 
 - **GameContracts.cs**: `NetworkGame`, `Me`, the other `Network…` records, `JoinableGame`, `GameState`.
-- **GameViewMapper.cs**: `GetMe`, `GetActivity`, `GetGameState`, `GetWinningPlayer`, and the destination and route view
-  builders.
+- **GameView.cs**: `Mine`, `Activity`, `State` and `Winner`, which `NetworkGame` is built from. The destination and
+  route views stay as constructors on their records in GameContracts.cs.
 - **GameQueries** keeps its two queries.
 
 ### FeedbackEndpoints.cs
@@ -91,7 +91,14 @@ Files move into feature folders: **Accounts/**, **Games/**, **Feedback/**, **Tou
 ### Other files
 
 - **Passport.cs**: `PlayedGame` moves to its own file.
-- **Infrastructure/**: BasicAuthHandler, StaticCaching, GameExceptionHandler, GameReviewCache.
+- **Accounts/**: Passport sits with the account code; the tour, games and achievements read it too.
+- **Auth/**: BasicAuthHandler and UserCookie, plus **ClaimsPrincipalExtensions.cs** (`user.UserId()`, which five
+  files each wrote out for themselves).
+- **Infrastructure/**: StaticCaching, GameExceptionHandler, GameReviewCache.
+- **`Passport.NeedsVisa(mode, tileSet)`**: the "Grand Tour game on a deck that isn't a continent" check, written out
+  three times before (create, join, open games).
+
+**Done** (Web): everything above.
 
 ## Order and checks
 

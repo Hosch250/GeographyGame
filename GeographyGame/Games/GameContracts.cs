@@ -1,7 +1,6 @@
 using GeographyGame.Database;
 using GeographyGame.Games;
 using GeographyGame.Games.Decks;
-using Microsoft.EntityFrameworkCore;
 
 namespace GeographyGame;
 
@@ -86,133 +85,17 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         game.TileSet,
         Game.MinPlayers,
         Game.MaxPlayers,
-        GetGameState(game),
+        GameView.State(game),
         game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me, s.Template)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
-        GetMe(game, me),
-        GetWinningPlayer(game),
+        GameView.Mine(game, me),
+        GameView.Winner(game),
         game.WinningPlayerIndex,
-        GetActivity(game, me),
+        GameView.Activity(game, me, MaxActivity),
         game.Destination is { } destination ? new NetworkDestination(destination) : null,
         game.RouteLength,
         game.Mode,
         game.Route is { } route ? new NetworkRoute(route) : null,
         game.Weather is { } weather && game.LockedDay is int day && game.WeatherBy is int by ? new NetworkWeather(weather, day, by) : null) { }
-
-    private static NetworkActivity[] GetActivity(Game game, Guid me) =>
-        game.Activity
-            .TakeLast(MaxActivity)
-            .Select(entry => entry.ForViewer(me))
-            .Select(entry => new NetworkActivity(
-                entry.Seq,
-                entry.At,
-                entry.Type,
-                entry.PlayerId is Guid id && game.Players.FindIndex(p => p.Id == id) is var seat and >= 0 ? seat : null,
-                entry.PlayerName,
-                entry.Pile,
-                entry.Tile,
-                entry.SwappedOut,
-                entry.Stop,
-                entry.PreviousName,
-                entry.Region,
-                entry.Template))
-            .ToArray();
-
-    private static GameState GetGameState(Game game)
-    {
-        if (!game.IsStarted)
-        {
-            return GameState.NotStarted;
-        }
-
-        if (game.WinningPlayer is not null)
-        {
-            return GameState.Finished;
-        }
-
-        return GameState.InProgress;
-    }
-
-    private static Me? GetMe(Game game, Guid me)
-    {
-        var player = game.Players.SingleOrDefault(s => s.Id == me);
-        if (player is null)
-        {
-            return null;
-        }
-
-        if (game.Route is not null && game.IsStarted)
-        {
-            int[]? open = player.TileInHand is { } hand ? game.OpenSlots(player, hand) : null;
-            return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, open, game.BlockedPiles(player));
-        }
-
-        return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots);
-    }
-
-    private static WinningPlayer? GetWinningPlayer(Game game)
-    {
-        if (game.WinningPlayer is null)
-        {
-            return null;
-        }
-
-        return new WinningPlayer(
-            game.WinningPlayer.Tiles,
-            game.WinningPlayer.TileInHand,
-            game.WinningPlayer.Slots);
-    }
-}
-
-public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameReviewCache reviews)
-{
-    private static readonly int[] StartedEventTypes =
-        [(int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile];
-
-    /// <summary>A game no one has touched in this long before it started is dropped from the open games.</summary>
-    public static readonly TimeSpan OpenGameMaxIdle = TimeSpan.FromHours(1);
-
-    /// <summary>
-    /// Open games the player may join: every Free play game, and Grand Tour games on decks they have a visa for. A game
-    /// that hasn't started and has been idle for over <see cref="OpenGameMaxIdle"/> isn't offered.
-    /// </summary>
-    public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync(Guid playerId)
-    {
-        var idleSince = DateTime.UtcNow - OpenGameMaxIdle;
-        var games = await sqlContext.Games
-            .Where(w => w.LastActiveOn >= idleSince)
-            .Where(w => !w.Events.Any(e => StartedEventTypes.Contains(e.EventType)))
-            .Select(s => new
-            {
-                s.Id,
-                s.LastActiveOn,
-                PlayerCount = s.Events.Count(e => e.EventType == (int)GameEventType.PlayerJoin) - s.Events.Count(e => e.EventType == (int)GameEventType.PlayerLeave),
-                CreateEventData = s.Events.Where(e => e.EventType == (int)GameEventType.CreateGame).Select(e => e.EventData).FirstOrDefault()
-            })
-            .Where(w => w.PlayerCount > 0 && w.PlayerCount < Game.MaxPlayers)
-            .OrderByDescending(o => o.LastActiveOn)
-            .ToListAsync();
-
-        var open = games
-            .Where(w => w.CreateEventData is not null)
-            .Select(s => (Game: s, Create: s.CreateEventData!.FromJsonDocument<CreateGameEvent>()))
-            .ToList();
-
-        // continents are open to everyone, so the passport is only replayed when a Grand Tour game needs a visa
-        bool NeedsVisa(CreateGameEvent create) => create.Mode == GameMode.GrandTour && GrandTour.For(create.TileSet)?.Kind != TourDeckKind.Continent;
-        var passport = open.Any(o => NeedsVisa(o.Create)) ? await Passport.LoadAsync(sqlContext, reviews, playerId) : null;
-
-        return open
-            .Where(o => !NeedsVisa(o.Create) || passport!.CanPlay(o.Create.TileSet))
-            .Select(o => new JoinableGame(o.Game.Id.ToTinyUuid(), o.Create.TileSet, o.Game.PlayerCount, o.Game.LastActiveOn, o.Create.Mode))
-            .ToList();
-    }
-
-    public async ValueTask<NetworkGame> GetGameAsync(Guid gameId, Guid playerId)
-    {
-        var (_, game) = await gameManager.LoadGameAsync(gameId);
-
-        return new NetworkGame(game, playerId);
-    }
 }

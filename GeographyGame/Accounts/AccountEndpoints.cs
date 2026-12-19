@@ -3,53 +3,9 @@ using GeographyGame.Database.Models;
 using GeographyGame.Games;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.EntityFrameworkCore;
-using System.Security.Claims;
-using System.Text.Json.Serialization;
-using System.Text.RegularExpressions;
-using System.Threading.RateLimiting;
 
 namespace GeographyGame;
-
-public enum GameResult
-{
-    /// <summary>Not started yet: waiting for players.</summary>
-    Waiting,
-    Playing,
-    Won,
-    Lost,
-    /// <summary>The player left before the game ended.</summary>
-    Left,
-}
-
-/// <param name="Turns">Tiles the player drew: their turns in that game.</param>
-/// <param name="Mode">Grand Tour or Free play; only Grand Tour games count towards the stats and stamps.</param>
-public record AccountGame(string Id, TileSet TileSet, [property: JsonConverter(typeof(JsonStringEnumConverter<GameResult>))] GameResult Result, int Players, int Turns, DateTime LastActiveOn, GameMode Mode);
-
-/// <summary>Finished Grand Tour games and wins on one deck: its stamp in the passport.</summary>
-public record AccountStamp(TileSet TileSet, int Played, int Won);
-
-/// <param name="Username">The login name, or null for a guest who hasn't signed up.</param>
-/// <param name="Played">Finished Grand Tour games the player was still in at the end (wins and losses).</param>
-/// <param name="Achievements">Earned from the same games as the stamps.</param>
-public record AccountView(
-    string Name,
-    string Color,
-    DateTime Since,
-    string? Username,
-    int Played,
-    int Won,
-    AccountStamp[] Stamps,
-    AccountGame[] Games,
-    AchievementsView Achievements);
-
-public record AccountProfileRequest(string? Name, string? Color);
-public record AccountCredentials(string? Username, string? Password);
-public record AccountPasswordChange(string? Current, string? Password);
-
-/// <summary>The player a browser plays as after signing up or logging in: the same shape as /api/me, plus the username.</summary>
-public record SignedInAccount(Guid UserId, string Name, string Color, string Username);
 
 /// <summary>
 /// The account page's data and sign-in. Every player already has an account in all but name: their user id. A row
@@ -57,15 +13,11 @@ public record SignedInAccount(Guid UserId, string Name, string Color, string Use
 /// playing without ever signing up works as it always has. Signing up puts a username and password on the user id
 /// the browser already has, so its games come along; logging in elsewhere hands that browser the same user id.
 /// </summary>
-public static partial class AccountEndpoints
+public static class AccountEndpoints
 {
     /// <summary>The avatar colours a player can pick; the first is the default.</summary>
     public static readonly string[] Colors = ["#f5b13d", "#34c18a", "#4f7fd1", "#d65a5a", "#8a6bd1", "#e8823a"];
 
-    /// <summary>Games listed as recent.</summary>
-    private const int RecentGames = 30;
-
-    private const string AuthPolicy = "account-auth";
     private const string WrongLogin = "Wrong username or password.";
 
     private static readonly PasswordHasher<Account> Hasher = new();
@@ -76,35 +28,15 @@ public static partial class AccountEndpoints
     /// </summary>
     private static readonly string DummyHash = Hasher.HashPassword(new Account(), Guid.NewGuid().ToString());
 
-    [GeneratedRegex("^[A-Za-z0-9_.-]+$")]
-    private static partial Regex UsernamePattern();
-
-    /// <summary>Logging in, signing up and changing a password are limited per address, so passwords can't be guessed by brute force.</summary>
-    public static IServiceCollection AddAccountRateLimits(this IServiceCollection services) =>
-        services.AddRateLimiter(options =>
-        {
-            options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
-            options.OnRejected = async (context, token) =>
-            {
-                context.HttpContext.Response.ContentType = "application/problem+json";
-                await context.HttpContext.Response.WriteAsJsonAsync(
-                    new { title = "Too many tries", detail = "Too many tries. Wait a few minutes and try again." },
-                    token);
-            };
-            options.AddPolicy(AuthPolicy, context => RateLimitPartition.GetFixedWindowLimiter(
-                context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
-                _ => new FixedWindowRateLimiterOptions { PermitLimit = 20, Window = TimeSpan.FromMinutes(10) }));
-        });
-
     public static void MapAccount(this WebApplication app)
     {
         var account = app.MapGroup("/api/account").RequireAuthorization();
 
         account.MapGet("/", async (HttpContext context, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews) =>
         {
-            var userId = UserId(context.User);
-            var row = await EnsureAccountAsync(db, userId, UserCookie.Name(context));
-            return Results.Ok(await BuildViewAsync(db, reviews, row));
+            var userId = context.User.UserId();
+            var row = await AccountService.EnsureAccountAsync(db, userId, UserCookie.Name(context));
+            return Results.Ok(await AccountService.BuildViewAsync(db, reviews, row));
         });
 
         account.MapPost("/profile", async ([FromBody] AccountProfileRequest request, HttpContext context, [FromServices] ISqlContext db) =>
@@ -114,7 +46,7 @@ public static partial class AccountEndpoints
                 throw new GameRuleException("Pick one of the offered colours");
             }
 
-            var row = await EnsureAccountAsync(db, UserId(context.User), UserCookie.Name(context));
+            var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
             if (request.Name is not null)
             {
                 var name = request.Name.Trim();
@@ -134,16 +66,16 @@ public static partial class AccountEndpoints
         {
             var username = (request.Username ?? string.Empty).Trim();
             var password = request.Password ?? string.Empty;
-            if (UsernameProblem(username) is { } usernameProblem)
+            if (AccountValidation.UsernameProblem(username) is { } usernameProblem)
             {
                 return Problem(usernameProblem, StatusCodes.Status400BadRequest);
             }
-            if (PasswordProblem(password) is { } passwordProblem)
+            if (AccountValidation.PasswordProblem(password) is { } passwordProblem)
             {
                 return Problem(passwordProblem, StatusCodes.Status400BadRequest);
             }
 
-            var row = await EnsureAccountAsync(db, UserId(context.User), UserCookie.Name(context));
+            var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
             if (row.Username is not null)
             {
                 return Problem($"You're already signed up as {row.Username}.", StatusCodes.Status409Conflict);
@@ -174,7 +106,7 @@ public static partial class AccountEndpoints
             }
 
             return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, username));
-        }).RequireRateLimiting(AuthPolicy);
+        }).RequireRateLimiting(AccountRateLimits.Policy);
 
         // the browser then plays as the account's user id; games it played as a guest stay with that guest
         account.MapPost("/login", async ([FromBody] AccountCredentials request, [FromServices] ISqlContext db) =>
@@ -200,11 +132,11 @@ public static partial class AccountEndpoints
             }
 
             return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, row.Username!));
-        }).AllowAnonymous().RequireRateLimiting(AuthPolicy);
+        }).AllowAnonymous().RequireRateLimiting(AccountRateLimits.Policy);
 
         account.MapPost("/password", async ([FromBody] AccountPasswordChange request, HttpContext context, [FromServices] ISqlContext db) =>
         {
-            var row = await db.Accounts.FindAsync(UserId(context.User));
+            var row = await db.Accounts.FindAsync(context.User.UserId());
             if (row?.PasswordHash is null)
             {
                 return Problem("Sign up first to set a password.", StatusCodes.Status400BadRequest);
@@ -215,7 +147,7 @@ public static partial class AccountEndpoints
             }
 
             var password = request.Password ?? string.Empty;
-            if (PasswordProblem(password) is { } passwordProblem)
+            if (AccountValidation.PasswordProblem(password) is { } passwordProblem)
             {
                 return Problem(passwordProblem, StatusCodes.Status400BadRequest);
             }
@@ -223,63 +155,8 @@ public static partial class AccountEndpoints
             row.PasswordHash = Hasher.HashPassword(row, password);
             await db.SaveChangesAsync();
             return Results.Ok(new { });
-        }).RequireRateLimiting(AuthPolicy);
+        }).RequireRateLimiting(AccountRateLimits.Policy);
     }
 
     private static IResult Problem(string detail, int status) => Results.Problem(detail, statusCode: status);
-
-    private static string? UsernameProblem(string username) =>
-        username.Length < Account.UsernameMinLength || username.Length > Account.UsernameMaxLength
-            ? $"Usernames are {Account.UsernameMinLength} to {Account.UsernameMaxLength} characters."
-            : !UsernamePattern().IsMatch(username)
-                ? "Usernames can use letters, numbers, dots, dashes and underscores."
-                : null;
-
-    private static string? PasswordProblem(string password) =>
-        password.Length < Account.PasswordMinLength
-            ? $"Passwords need at least {Account.PasswordMinLength} characters."
-            : password.Length > Account.PasswordMaxLength
-                ? $"Passwords can be at most {Account.PasswordMaxLength} characters."
-                : null;
-
-    private static Guid UserId(ClaimsPrincipal user) => Guid.Parse(user.FindFirstValue(ClaimTypes.NameIdentifier)!);
-
-    private static async Task<Account> EnsureAccountAsync(ISqlContext db, Guid userId, string cookieName)
-    {
-        var row = await db.Accounts.FindAsync(userId);
-        if (row is not null)
-        {
-            return row;
-        }
-
-        row = new Account
-        {
-            Id = userId,
-            Name = cookieName.Length > 40 ? cookieName[..40] : cookieName,
-            Color = Colors[0],
-            CreatedOn = DateTime.UtcNow,
-        };
-        db.Accounts.Add(row);
-        await db.SaveChangesAsync();
-        return row;
-    }
-
-    private static async Task<AccountView> BuildViewAsync(ISqlContext db, GameReviewCache reviews, Account row)
-    {
-        var passport = await Passport.LoadAsync(db, reviews, row.Id);
-
-        // a player who played before opening their account has been playing since their first game
-        var since = passport.FirstEvent is { } first && first < row.CreatedOn ? first : row.CreatedOn;
-
-        return new AccountView(
-            row.Name,
-            row.Color,
-            DateTime.SpecifyKind(since, DateTimeKind.Utc),
-            row.Username,
-            passport.Finished.Count,
-            passport.Finished.Count(g => g.Result == GameResult.Won),
-            [.. passport.Stamps],
-            [.. passport.Games.Take(RecentGames).Select(g => new AccountGame(g.Id.ToTinyUuid(), g.TileSet, g.Result, g.Players, g.Turns, g.LastActiveOn, g.Mode))],
-            AchievementEndpoints.View(await AchievementEndpoints.LoadAsync(db, passport, row.Id)));
-    }
 }

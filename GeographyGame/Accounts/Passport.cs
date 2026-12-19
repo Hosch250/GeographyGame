@@ -4,15 +4,16 @@ using GeographyGame.Games.Achievements;
 
 namespace GeographyGame;
 
-/// <summary>One game a player joined, as the account page and the Grand Tour see it.</summary>
-public sealed record PlayedGame(Guid Id, TileSet TileSet, GameMode Mode, GameResult Result, int Players, int Turns, DateTime LastActiveOn);
-
 /// <summary>
 /// A player's games, replayed from their events: the account page's stats and the Grand Tour's stamps and visas.
 /// Only finished Grand Tour games count towards stamps and visas; Free play games are listed but earn nothing.
 /// </summary>
 public sealed class Passport
 {
+    /// <summary>Whether starting or joining a game needs a visa: a Grand Tour game on any deck but a continent.</summary>
+    public static bool NeedsVisa(GameMode mode, TileSet tileSet) =>
+        mode == GameMode.GrandTour && GrandTour.For(tileSet)?.Kind != TourDeckKind.Continent;
+
     /// <summary>Games replayed, newest first. Older games aren't counted.</summary>
     public const int MaxGames = 300;
 
