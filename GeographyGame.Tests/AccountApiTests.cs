@@ -329,6 +329,32 @@ public class AccountApiTests(ApiFactory api) : IClassFixture<ApiFactory>
         Assert.Equal(AccountEndpoints.Colors[4], account.Color);
     }
 
+    [Theory]
+    [InlineData("")]
+    [InlineData("   ")]
+    public async Task The_profile_refuses_an_empty_name_and_keeps_the_old_one(string name)
+    {
+        var client = api.Client(Guid.NewGuid());
+        await client.PostAsJsonAsync("/api/account/profile", new { name = "Rowan" }, Ct);
+
+        var response = await client.PostAsJsonAsync("/api/account/profile", new { name }, Ct);
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.Equal("Rowan", (await GetAccount(client)).Name);
+    }
+
+    [Fact]
+    public async Task A_colour_only_save_keeps_the_name()
+    {
+        var client = api.Client(Guid.NewGuid());
+        await client.PostAsJsonAsync("/api/account/profile", new { name = "Rowan" }, Ct);
+
+        var response = await client.PostAsJsonAsync("/api/account/profile", new { color = AccountEndpoints.Colors[1] }, Ct);
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Equal("Rowan", (await GetAccount(client)).Name);
+    }
+
     [Fact]
     public async Task The_profile_refuses_other_colours()
     {

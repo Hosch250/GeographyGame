@@ -60,8 +60,14 @@ public static class AccountEndpoints
         }
 
         var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
+        // no name sent: a colour-only save, so the name stays as it is
         if (request.Name is not null)
         {
+            if (string.IsNullOrWhiteSpace(request.Name))
+            {
+                throw new GameRuleException("Your name can't be empty");
+            }
+
             var name = request.Name.Trim();
             row.Name = name.Length > 40 ? name[..40] : name;
         }

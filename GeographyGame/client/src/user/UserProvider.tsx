@@ -74,7 +74,14 @@ export default function UserProvider({ children }: { children: ReactNode }) {
     [me],
   );
 
-  const setName = useCallback((name: string) => update({ name }), [update]);
+  // a name can't be blank: the account refuses one, so the cookie mustn't take it either
+  const setName = useCallback(
+    (name: string) => {
+      const trimmed = name.trim();
+      if (trimmed) update({ name: trimmed });
+    },
+    [update],
+  );
   const setColor = useCallback((color: string) => update({ color }), [update]);
 
   const switchTo = useCallback((account: Me) => {
