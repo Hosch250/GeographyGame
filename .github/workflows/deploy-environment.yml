@@ -1,4 +1,8 @@
 # Deploys one built image to one environment: applies the database migrations, then rolls out the image.
+# The migration steps run only when GeographyGame/Migrations has changed since they last succeeded in this
+# environment: a cache entry keyed by the environment and the folder's hash records that. If the entry is evicted
+# (GitHub drops caches unused for 7 days) the migrations simply run again, which changes nothing. To force a run,
+# delete the environment's migrations-applied-* entry under Actions → Caches.
 # Called by deploy.yml. Each GitHub environment (development, production) holds its own Azure login and resource
 # names, so the two never share a database. No step uses a password: the Azure login also signs in to SQL.
 name: Deploy to an environment
@@ -24,7 +28,15 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+      - name: Check whether these migrations are already applied here
+        id: applied
+        uses: actions/cache/restore@v4
+        with:
+          path: .migrations-applied
+          key: migrations-applied-${{ inputs.environment }}-${{ hashFiles('GeographyGame/Migrations/**') }}
+          lookup-only: true
       - uses: actions/setup-dotnet@v4
+        if: steps.applied.outputs.cache-hit != 'true'
         with:
           dotnet-version: 10.0.x
       - uses: azure/login@v2
@@ -34,6 +46,7 @@ jobs:
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
       - name: Build the migration bundle
+        if: steps.applied.outputs.cache-hit != 'true'
         # dotnet ef reads the project before it builds it, so a fresh checkout needs its packages restored first
         run: |
           dotnet tool restore
@@ -42,11 +55,13 @@ jobs:
 
       # The database only accepts Azure services; open it to this runner for the migration, then close it again
       - name: Open the database firewall to this runner
+        if: steps.applied.outputs.cache-hit != 'true'
         run: |
           ip=$(curl -fsS https://api.ipify.org)
           az sql server firewall-rule create -g "${{ vars.AZURE_RESOURCE_GROUP }}" -s "${{ vars.AZURE_SQL_SERVER }}" \
             -n "github-${{ github.run_id }}" --start-ip-address "$ip" --end-ip-address "$ip" -o none
       - name: Apply migrations
+        if: steps.applied.outputs.cache-hit != 'true'
         # No password: "Active Directory Default" signs in with the Azure CLI login above, as the deploy identity,
         # which has db_owner in the database. The free database may be paused; the bundle's connection retries
         # give it time to resume.
@@ -57,10 +72,20 @@ jobs:
             Authentication=Active Directory Default;Encrypt=True;Connect Timeout=60;
         run: ./efbundle --connection "$CONNECTION"
       - name: Close the database firewall
-        if: always()
+        if: always() && steps.applied.outputs.cache-hit != 'true'
         run: |
           az sql server firewall-rule delete -g "${{ vars.AZURE_RESOURCE_GROUP }}" -s "${{ vars.AZURE_SQL_SERVER }}" \
             -n "github-${{ github.run_id }}" -o none || true
+      - name: Note the commit these migrations were applied from
+        if: steps.applied.outputs.cache-hit != 'true'
+        run: mkdir -p .migrations-applied && echo "${{ github.sha }}" > .migrations-applied/commit
+      - name: Remember that these migrations are applied here
+        # saved only once they applied: a failed migration runs again next time
+        if: steps.applied.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .migrations-applied
+          key: ${{ steps.applied.outputs.cache-primary-key }}
 
       - name: Roll out the new image
         run: |
