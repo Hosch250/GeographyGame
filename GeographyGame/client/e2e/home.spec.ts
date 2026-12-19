@@ -234,7 +234,10 @@ test("a phone shows the tour as one list, with a deck's details in a sheet @phon
   await expect(sheet.getByRole("heading", { name: "Cusco" })).toBeVisible();
   await expect(sheet).toContainText("Win a game on Peru");
 
-  await sheet.getByRole("button", { name: "Close" }).click();
+  // the handle fills the screen with the sheet, and Escape closes it
+  await sheet.getByRole("button", { name: "Expand the details" }).click();
+  await expect(sheet).toHaveClass(/\bfull\b/);
+  await page.keyboard.press("Escape");
   await expect(sheet).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });

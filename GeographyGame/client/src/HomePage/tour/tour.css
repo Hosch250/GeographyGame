@@ -173,7 +173,11 @@
 .tour .m-row .chev { color: var(--text); opacity: 0.75; font-size: 22px; }
 .tour .m-sheet-scrim { position: fixed; inset: 0; background: rgba(5, 10, 18, 0.5); z-index: 30; }
 .tour .m-sheet { position: fixed; left: 0; right: 0; bottom: 0; max-height: 82vh; overflow-y: auto; background: var(--surface); border-radius: 18px 18px 0 0; border-top: 1px solid var(--line); z-index: 31; }
-.tour .m-sheet .grab { display: block; width: 44px; height: 5px; padding: 0; border: 0; border-radius: 3px; background: var(--line); margin: 9px auto 0; }
+.tour .m-sheet { transition: height .2s ease-out; }
+.tour .m-sheet.full { height: 100dvh; max-height: none; border-radius: 0; }
+.tour .m-sheet.dragging { transition: none; }
+.tour .m-sheet .grab { position: sticky; top: 0; z-index: 1; display: block; padding: 9px 0 6px; background: var(--surface); cursor: grab; touch-action: none; }
+.tour .m-sheet .grab::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto; }
 @media (max-width: 599.98px) {
   .tour-bar { padding: 12px 14px; }
   .tour-bar .modes { display: flex; width: 100%; }

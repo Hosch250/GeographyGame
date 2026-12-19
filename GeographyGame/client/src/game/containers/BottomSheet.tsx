@@ -1,4 +1,5 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
+import { draggedHeight, useSheetDrag } from "../../ui/useSheetDrag";
 import type { SheetTab } from "../hooks/useLayoutPrefs";
 import { CollapseToggle } from "../primitives/CollapseToggle";
 import { SegmentedControl } from "../primitives/SegmentedControl";
@@ -11,11 +12,30 @@ type Props = {
   children: ReactNode;
 };
 
-/** Mobile sheet with Itinerary/Activity tabs. It expands upward, so its toggle collapses down. */
+/**
+ * Mobile sheet with Itinerary/Activity tabs. It expands upward, so its toggle collapses down. Its grab bar drags it
+ * between collapsed, open (below the status bar) and the full screen; a tap moves it up a step, or back from full.
+ */
 export function BottomSheet({ open, onToggle, tab, onTab, children }: Props) {
+  const [full, setFull] = useState(false);
+  if (!open && full) setFull(false);
+  const stop = !open ? "collapsed" : full ? "full" : "open";
+  const goTo = (s: typeof stop) => {
+    if ((s === "collapsed") === open) onToggle();
+    setFull(s === "full");
+  };
+  const { offset, dragging, handle } = useSheetDrag({
+    stops: ["collapsed", "open", "full"] as const,
+    stop,
+    onStop: goTo,
+    onTap: () => goTo(stop === "open" ? "full" : "open"),
+    label: stop === "open" ? "Fill the screen with the sheet" : stop === "full" ? "Shrink the sheet" : "Expand sheet",
+  });
+  const resting = { collapsed: "258px", open: "calc(100% - 72px)", full: "100%" }[stop];
+
   return (
-    <section className={`sheet ${open ? "open" : ""}`}>
-      <button type="button" className="grab" onClick={onToggle} aria-label={open ? "Collapse sheet" : "Expand sheet"} />
+    <section className={`sheet ${open ? "open" : ""}${full ? " full" : ""}${dragging ? " dragging" : ""}`} style={dragging ? { height: draggedHeight(resting, offset) } : undefined}>
+      <div className="grab" {...handle} />
       <div className="sheet-head">
         <SegmentedControl
           value={tab}

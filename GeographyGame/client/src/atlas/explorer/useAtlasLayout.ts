@@ -1,14 +1,14 @@
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
 
 const MOBILE_W = 700;
-/** The height of the closed panel on a phone, and the share of the screen it takes open. */
+/** The height of the closed panel on a phone, and the share of the screen it takes half open. */
 const CLOSED_SHEET = 58;
 const OPEN_SHEET = 0.52;
 
 /**
  * Whether the atlas is phone-sized, and how much of the map the panel covers: a side panel on a wide screen, a bottom
- * sheet on a phone. `insets` is measured on the spot, so the map fits its first view before this state has caught up.
- * Put `root` on the atlas's outer element.
+ * sheet on a phone, closed, half open or filling the screen. `insets` is measured on the spot, so the map fits its first view before this state has caught up.
+ * Put `root` on the atlas's outer element. A full-screen sheet hides the map, so the map still fits around a half one.
  */
 export function useAtlasLayout(panelClosed: boolean) {
   const root = useRef<HTMLDivElement>(null);
@@ -38,6 +38,6 @@ export function useAtlasLayout(panelClosed: boolean) {
     return { t: m ? 56 : 60, r: !m && !L.panelClosed ? 360 : 0, b: m ? sh : 0, l: 0 };
   }, []);
 
-  const sheet = panelClosed ? CLOSED_SHEET : Math.round(vh * OPEN_SHEET);
-  return { root, mobile, sheet, insets };
+  const heights = { closed: CLOSED_SHEET, half: Math.round(vh * OPEN_SHEET), full: vh };
+  return { root, mobile, heights, insets };
 }

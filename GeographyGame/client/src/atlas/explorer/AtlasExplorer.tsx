@@ -14,6 +14,7 @@ import { Legend } from "./Legend";
 import { RouteFinder } from "./RouteFinder";
 import { isLink, type Tab } from "./shared";
 import { TransportList } from "./TransportList";
+import { draggedHeight, useSheetDrag } from "../../ui/useSheetDrag";
 import { useAtlasLayout } from "./useAtlasLayout";
 import { useMonthPlayer } from "./useMonthPlayer";
 import { useRouteEnds } from "./useRouteEnds";
@@ -42,6 +43,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   const [showKey, setShowKey] = useState(false);
   const [layersOpen, setLayersOpen] = useState(false);
   const [pclosed, setPclosed] = useState(false);
+  const [pfull, setPfull] = useState(false);
   const [themeHi, setThemeHi] = useState<string | null>(null);
   const [hover, setHover] = useState<Target | null>(null);
   const [route, setRoute] = useState<RoutePath | { err: string } | null>(null);
@@ -49,7 +51,20 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
 
   const tipRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapHandle>(null);
-  const { root: rootRef, mobile, sheet, insets } = useAtlasLayout(pclosed);
+  const { root: rootRef, mobile, heights, insets } = useAtlasLayout(pclosed);
+  const sheetStop = pclosed ? "closed" : pfull ? "full" : "half";
+  const setSheetStop = (s: typeof sheetStop) => {
+    setPclosed(s === "closed");
+    setPfull(s === "full");
+  };
+  const { offset, dragging, handle } = useSheetDrag({
+    stops: ["closed", "half", "full"] as const,
+    stop: sheetStop,
+    onStop: setSheetStop,
+    onTap: () => setSheetStop(sheetStop === "half" ? "full" : "half"),
+    label: sheetStop === "full" ? "Shrink the panel" : "Expand the panel",
+  });
+  const sheet = heights[sheetStop];
 
   /* ----- url ----- */
   const setUrl = useCallback(
@@ -187,8 +202,8 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   }
 
   // the colour modes mean nothing without their key, so it shows whatever the toggle says
-  const cls = ["atlas", mobile && "mobile", pclosed && "pclosed", (showKey || isFlatMode(mode)) && "key"].filter(Boolean).join(" ");
-  const style = { "--sheet": `${sheet}px`, "--pr": `${!mobile && !pclosed ? 360 : 0}px`, "--pb": `${mobile ? sheet : 0}px` } as CSSProperties;
+  const cls = ["atlas", mobile && "mobile", pclosed && "pclosed", mobile && pfull && !pclosed && "pfull", dragging && "dragging", (showKey || isFlatMode(mode)) && "key"].filter(Boolean).join(" ");
+  const style = { "--sheet": dragging ? draggedHeight(`${sheet}px`, offset) : `${sheet}px`, "--pr": `${!mobile && !pclosed ? 360 : 0}px`, "--pb": `${mobile ? Math.min(sheet, heights.half) : 0}px` } as CSSProperties;
 
   return (
     <div className="atlas-page">
@@ -256,7 +271,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
         </div>
 
         <aside className="glass panel">
-          <div className="grab" onClick={() => setPclosed((c) => !c)} />
+          {mobile && <div className="grab" {...handle} />}
           <div className="tabs" role="tablist">
             {(["place", "transport", "route"] as const).map((t) => (
               <button
@@ -272,7 +287,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
                 {TAB_NAMES[t]}
               </button>
             ))}
-            <button type="button" className="pcollapse" aria-label={pclosed ? "Show panel" : "Hide panel"} title={pclosed ? "Show panel" : "Hide panel"} onClick={() => setPclosed((c) => !c)}>
+            <button type="button" className="pcollapse" aria-label={pclosed ? "Show panel" : "Hide panel"} title={pclosed ? "Show panel" : "Hide panel"} onClick={() => setSheetStop(pclosed ? "half" : "closed")}>
               <Caret dir={mobile ? (pclosed ? "up" : "down") : "right"} />
             </button>
           </div>

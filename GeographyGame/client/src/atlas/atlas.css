@@ -217,7 +217,10 @@
   .atlas .deck-sel { display: block; }
   .atlas .search input { width: 72px; } .atlas .search input:focus { width: 120px; }
   .atlas .panel { top: auto; left: 0; right: 0; bottom: 0; width: auto; height: var(--sheet); border-radius: 18px 18px 0 0; border-bottom: 0; }
-  .atlas .grab { display: block; width: 40px; height: 4px; border-radius: 2px; background: rgba(143,163,189,.45); margin: 7px auto 0; flex: none; cursor: pointer; }
+  .atlas .grab { display: block; flex: none; padding: 8px 0 6px; cursor: grab; touch-action: none; }
+  .atlas .grab::before { content: ""; display: block; width: 40px; height: 4px; border-radius: 2px; background: rgba(143,163,189,.45); margin: 0 auto; }
+  .atlas.pfull .panel { border-radius: 0; z-index: 8; background: var(--surface); backdrop-filter: none; }
+  .atlas.dragging .panel { transition: none; }
   .atlas .tabs button { padding: 9px 6px; }
   .atlas .tip { display: none !important; }
   .atlas .menu { right: -8px; }

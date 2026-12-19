@@ -281,7 +281,10 @@
 .gg .mob-top .status { padding: 7px 12px; border-radius: 20px; font-size: 12px; max-width: 210px; }
 .gg .sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 258px; z-index: 3; background: var(--surface); border-radius: 22px 22px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; transition: height .3s ease; box-shadow: 0 -10px 30px rgba(0, 0, 0, .35); }
 .gg .sheet.open { height: calc(100% - 72px); }
-.gg .grab { display: block; border: 0; padding: 0; cursor: pointer; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 9px auto 4px; flex: none; }
+.gg .sheet.full { height: 100%; border-radius: 0; }
+.gg .sheet.dragging { transition: none; }
+.gg .grab { display: block; flex: none; padding: 9px 0 4px; cursor: grab; touch-action: none; }
+.gg .grab::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto; }
 .gg .sheet-head { display: flex; justify-content: space-between; align-items: center; padding: 4px 16px 10px; }
 .gg .sheet-body { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; padding: 0 12px 110px; }
 .gg .sheet-body .strip { padding: 4px 4px 10px; }
