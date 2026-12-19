@@ -42,6 +42,13 @@ export function tripDayGroups(route: Route): TripDayGroup[] {
   return days;
 }
 
+/** A journey day's city, "Travel day", or nothing for a trail day. */
+export function tripDayName(route: Route, day: TripDayGroup): string {
+  if (day.travel) return "Travel day";
+  if (!isTrail(route) && day.leg) return route.sections[day.leg - 1];
+  return "";
+}
+
 const KIND_NAME: Record<RouteSlotKind, string> = {
   [RouteSlotKind.Start]: "Start",
   [RouteSlotKind.Walk]: "Walk",

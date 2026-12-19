@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { useGame } from "../hooks/GameSessionContext";
 import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
-import { HandHint, MobileTileSheet } from "../pieces/HandHint";
+import { HandHint } from "../pieces/HandHint";
+import { MobileTileSheet } from "../pieces/hint/MobileTileSheet";
 import { Piles } from "../pieces/Piles";
 import { GlassPanel } from "../primitives/GlassPanel";
 

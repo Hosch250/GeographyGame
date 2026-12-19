@@ -4,14 +4,14 @@ import { ATLAS_DECK_IDS } from "../../atlas/data";
 import { DECK_LABELS, deckForTileSet } from "../../details/decks";
 import { GamePlaceSheet } from "../../details/GamePlaceSheet";
 import { useUser } from "../../user/userContext";
-import { templateLetter } from "../destination";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
 import { useViewState } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
-import { Avatar } from "../primitives/Avatar";
 import { Brand } from "../primitives/Brand";
 import { GlassPanel } from "../primitives/GlassPanel";
 import { TemplatePicker } from "./TemplatePicker";
+import { InviteLinkButton } from "./waiting/InviteLinkButton";
+import { SeatList } from "./waiting/SeatList";
 
 /**
  * Before the game starts: seats, join or leave, change your name, and (host only) start. In a destination game each
@@ -33,7 +33,6 @@ export function WaitingRoom() {
   const canStart = isHost && game.players.length >= game.minPlayers;
 
   const [draftName, setDraftName] = useState(user?.name ?? "");
-  const [copied, setCopied] = useState(false);
   const currentName = inGame ? game.players[meIndex].name : (user?.name ?? "");
   const nameChanged = draftName.trim() !== currentName && draftName.trim() !== "";
 
@@ -61,17 +60,6 @@ export function WaitingRoom() {
     }
   };
 
-  const copyLink = async () => {
-    try {
-      await navigator.clipboard.writeText(window.location.href);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // clipboard blocked: the address bar still has the link
-    }
-  };
-
-  const seats = Array.from({ length: game.maxPlayers }, (_, i) => game.players[i]);
   const { destination } = game;
 
   return (
@@ -87,29 +75,7 @@ export function WaitingRoom() {
           </p>
         </div>
 
-        <ul className="seats">
-          {seats.map((player, i) =>
-            player ? (
-              <li key={i} className="seat">
-                <Avatar name={player.name} index={i} />
-                <span>
-                  {player.name}
-                  {player.isMe && " (you)"}
-                </span>
-                {destination && (
-                  <span className={`tag tpl-tag ${player.template == null ? "none" : ""}`}>
-                    {player.template == null ? "No template yet" : `Template ${templateLetter(player.template)}`}
-                  </span>
-                )}
-                {i === 0 && <span className={`tag ${destination ? "host" : ""}`}>Host</span>}
-              </li>
-            ) : (
-              <li key={i} className="seat open">
-                Open seat
-              </li>
-            ),
-          )}
-        </ul>
+        <SeatList game={game} />
 
         {destination && (
           <TemplatePicker
@@ -155,9 +121,7 @@ export function WaitingRoom() {
             </button>
           )}
           {inGame && !isHost && <p>Waiting for the host to start…</p>}
-          <button type="button" className="btn" onClick={copyLink}>
-            {copied ? "Link copied" : "Copy invite link"}
-          </button>
+          <InviteLinkButton />
           {inGame && (
             <button type="button" className="btn" disabled={busy} onClick={leave}>
               Leave
