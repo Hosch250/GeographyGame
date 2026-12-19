@@ -40,10 +40,6 @@ export const ACCOUNT_COLORS = ["#f5b13d", "#34c18a", "#4f7fd1", "#d65a5a", "#8a6
 /** The server sends UTC timestamps without an offset; without a "Z" the browser would read them as local time. */
 const parseUtc = (value: string) => new Date(/(Z|[+-]\d\d:\d\d)$/.test(value) ? value : `${value}Z`);
 
-/** As the server checks them in AccountEndpoints; checked here too so the form can say so before sending. */
-export const USERNAME_LENGTH = { min: 3, max: 20 };
-export const PASSWORD_MIN_LENGTH = 8;
-
 /** The player to play as after signing up or logging in. */
 export type SignedIn = Me & { username: string; color: string };
 

@@ -1,5 +1,6 @@
 import { useId, useState, type FormEvent, type InputHTMLAttributes } from "react";
-import { accountApi, PASSWORD_MIN_LENGTH, USERNAME_LENGTH, type SignedIn } from "../api/account";
+import { accountApi, type SignedIn } from "../api/account";
+import { PASSWORD_MIN_LENGTH, passwordProblem, USERNAME_LENGTH } from "./credentialRules";
 import { Dialog } from "../ui/Dialog";
 import { useUser } from "../user/userContext";
 import "./dialog.css";
@@ -81,11 +82,10 @@ export default function AuthDialog({
 
   const name = username.trim();
   const nameProblem = mode === "register" && name ? usernameProblem(name) : undefined;
-  const passwordShort = mode !== "login" && password.length > 0 && password.length < PASSWORD_MIN_LENGTH;
+  // a new password, when signing up or changing it: the server's rules, but for its list of common passwords
+  const newProblem = mode !== "login" && password ? passwordProblem(password, mode === "register" ? name : me?.username) : undefined;
   const ready =
-    mode === "password"
-      ? !!current && password.length >= PASSWORD_MIN_LENGTH
-      : !!name && !!password && !nameProblem && !passwordShort;
+    mode === "password" ? !!current && !!password && !newProblem : !!name && !!password && !nameProblem && !newProblem;
 
   const switchMode = (next: AuthMode) => {
     setMode(next);
@@ -167,8 +167,8 @@ export default function AuthDialog({
           value={password}
           autoComplete={mode === "login" ? "current-password" : "new-password"}
           onChange={(ev) => setPassword(ev.target.value)}
-          hint={mode === "login" ? undefined : `${PASSWORD_MIN_LENGTH} characters or more`}
-          alert={passwordShort}
+          hint={mode === "login" ? undefined : (newProblem ?? `${PASSWORD_MIN_LENGTH} characters or more. A few unrelated words work well.`)}
+          alert={!!newProblem}
         />
         <label className="auth-show">
           <input type="checkbox" checked={show} onChange={(ev) => setShow(ev.target.checked)} />

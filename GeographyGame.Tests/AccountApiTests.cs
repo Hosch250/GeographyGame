@@ -166,7 +166,46 @@ public class AccountApiTests(ApiFactory api) : IClassFixture<ApiFactory>
         var response = await Register(api.Client(Guid.NewGuid()), NewUsername(), password);
 
         Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
-        Assert.Equal("Passwords need at least 8 characters.", await DetailOf(response));
+        Assert.Equal("Passwords need at least 10 characters.", await DetailOf(response));
+    }
+
+    [Theory]
+    [InlineData("aaaaabbbbb", "Use at least 5 different characters.")]
+    [InlineData("1234567890", "Avoid simple runs like 123456 or abcdef.")]
+    [InlineData("zyxwvutsrq", "Avoid simple runs like 123456 or abcdef.")]
+    [InlineData("0987654321", "Avoid simple runs like 123456 or abcdef.")]
+    [InlineData("Password123!", "That password is too common. A few unrelated words together work well.")]
+    [InlineData("P@ssw0rd2024", "That password is too common. A few unrelated words together work well.")]
+    [InlineData("!!Football99", "That password is too common. A few unrelated words together work well.")]
+    [InlineData("qwertyuiop1", "That password is too common. A few unrelated words together work well.")]
+    public async Task Guessable_passwords_are_refused(string password, string problem)
+    {
+        var response = await Register(api.Client(Guid.NewGuid()), NewUsername(), password);
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.Equal(problem, await DetailOf(response));
+    }
+
+    [Fact]
+    public async Task A_password_holding_the_username_is_refused()
+    {
+        var username = NewUsername();
+
+        var response = await Register(api.Client(Guid.NewGuid()), username, $"my {username.ToUpperInvariant()} pass");
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.Equal("Your password can't contain your username.", await DetailOf(response));
+    }
+
+    [Fact]
+    public async Task A_new_password_holding_the_username_is_refused()
+    {
+        var (_, username, client) = await SignedUp();
+
+        var response = await ChangePassword(client, Password, $"{username} forever");
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.Equal("Your password can't contain your username.", await DetailOf(response));
     }
 
     [Fact]
@@ -269,7 +308,7 @@ public class AccountApiTests(ApiFactory api) : IClassFixture<ApiFactory>
         var response = await ChangePassword(client, Password, "short");
 
         Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
-        Assert.Equal("Passwords need at least 8 characters.", await DetailOf(response));
+        Assert.Equal("Passwords need at least 10 characters.", await DetailOf(response));
     }
 
     [Fact]

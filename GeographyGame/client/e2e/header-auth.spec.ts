@@ -115,6 +115,31 @@ test.describe("signing up", () => {
     expect(fake.callsTo("POST", "api/account/register")).toHaveLength(0);
   });
 
+  test("says what's wrong with a guessable password as it's typed, and shows the server's answer to a common one", async ({ page, fake }) => {
+    await page.goto("/");
+    await header(page).getByRole("button", { name: "Sign up" }).click();
+    const dialog = page.getByRole("dialog", { name: "Create an account" });
+    const password = dialog.getByLabel("Password", { exact: true });
+    const submit = dialog.getByRole("button", { name: "Create account" });
+    await dialog.getByLabel("Username").fill("rowan");
+
+    await expect(password).toHaveAccessibleDescription("10 characters or more. A few unrelated words work well.");
+    for (const [typed, problem] of [
+      ["abcdefghij", "Avoid simple runs like 123456 or abcdef."],
+      ["aaaaabbbbb", "Use at least 5 different characters."],
+      ["rowan rocks!", "Your password can't contain your username."],
+    ]) {
+      await password.fill(typed);
+      await expect(password).toHaveAccessibleDescription(problem);
+      await expect(submit).toBeDisabled();
+    }
+
+    await password.fill("Password123!");
+    await submit.click();
+    await expect(dialog.getByRole("alert")).toHaveText("That password is too common. A few unrelated words together work well.");
+    expect(fake.callsTo("POST", "api/account/register")).toHaveLength(1);
+  });
+
   test("shows and hides the password", async ({ page }) => {
     await page.goto("/");
     await header(page).getByRole("button", { name: "Sign up" }).click();

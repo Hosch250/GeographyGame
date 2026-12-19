@@ -84,7 +84,7 @@ public static class AccountEndpoints
     {
         var username = (request.Username ?? string.Empty).Trim();
         var password = request.Password ?? string.Empty;
-        if ((AccountValidation.UsernameProblem(username) ?? AccountValidation.PasswordProblem(password)) is { } problem)
+        if ((AccountValidation.UsernameProblem(username) ?? AccountValidation.PasswordProblem(password, username)) is { } problem)
         {
             return Problem(problem, StatusCodes.Status400BadRequest);
         }
@@ -167,7 +167,7 @@ public static class AccountEndpoints
         }
 
         var password = request.Password ?? string.Empty;
-        if (AccountValidation.PasswordProblem(password) is { } passwordProblem)
+        if (AccountValidation.PasswordProblem(password, row.Username) is { } passwordProblem)
         {
             return Problem(passwordProblem, StatusCodes.Status400BadRequest);
         }

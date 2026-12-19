@@ -11,7 +11,7 @@ public class Account
 {
     public const int UsernameMinLength = 3;
     public const int UsernameMaxLength = 20;
-    public const int PasswordMinLength = 8;
+    public const int PasswordMinLength = 10;
     public const int PasswordMaxLength = 128;
 
     /// <summary>The user id the player's browsers send as their credential.</summary>

@@ -4,6 +4,7 @@ import type { AccountGame, AccountStamp } from "../src/api/account";
 import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
 import type { Destination, Game, GameActivity, GameMode, PlayerHand, Tile } from "../src/api/types";
+import { passwordProblem } from "../src/account/credentialRules";
 import { TOUR_TREE } from "./tourTree";
 
 /**
@@ -338,8 +339,10 @@ export class FakeApi {
   private account(method: string, path: string, user: FakeUser, body: Record<string, unknown>): Reply {
     const signedIn = (u: FakeUser) => ({ userId: u.userId, name: u.name, color: u.color, username: u.username });
     const password = typeof body.password === "string" ? body.password : "";
-    const passwordProblem = (p: string) =>
-      p.length < 8 ? "Passwords need at least 8 characters." : p.length > 128 ? "Passwords can be at most 128 characters." : null;
+    // the server's rules; of its common passwords, only "password" itself and its decorations
+    const newPasswordProblem = (p: string, username: string | undefined) =>
+      passwordProblem(p, username) ??
+      (/^[^a-z]*p[a@]ssw[o0]rd[^a-z]*$/i.test(p) ? "That password is too common. A few unrelated words together work well." : null);
 
     if (method === "GET" && path === "api/account") {
       return ok({
@@ -368,7 +371,7 @@ export class FakeApi {
       const username = String(body.username ?? "").trim();
       if (username.length < 3 || username.length > 20) return problem(400, "Usernames are 3 to 20 characters.");
       if (!USERNAME.test(username)) return problem(400, "Usernames can use letters, numbers, dots, dashes and underscores.");
-      const weak = passwordProblem(password);
+      const weak = newPasswordProblem(password, username);
       if (weak) return problem(400, weak);
       if (user.username) return problem(409, `You're already signed up as ${user.username}.`);
       if (this.byUsername(username)) return problem(409, "That username is taken. Try another.");
@@ -387,7 +390,7 @@ export class FakeApi {
     if (method === "POST" && path === "api/account/password") {
       if (!user.username) return problem(400, "Sign up first to set a password.");
       if (body.current !== user.password) return problem(400, "Your current password isn't right.");
-      const weak = passwordProblem(password);
+      const weak = newPasswordProblem(password, user.username);
       if (weak) return problem(400, weak);
       user.password = password;
       return ok({});
