@@ -21,15 +21,14 @@ type Args = {
   route: RoutePath | null;
   /** Places to ring in gold, space-separated. */
   ringKey: string;
-  net: boolean;
   themeHi: string | null;
 };
 
 /**
  * The small highlight layers drawn over the dimmed map: the focus and its neighbours, a theme hovered in the key, a
- * found route with numbered stops, lit transport, and every connection when `net` is on. Only these redraw on hover.
+ * found route with numbered stops, lit transport. Only these redraw on hover.
  */
-export function highlights({ atlas, deckId, mode, month, uid, hover, selected, route, ringKey, net, themeHi }: Args) {
+export function highlights({ atlas, deckId, mode, month, uid, hover, selected, route, ringKey, themeHi }: Args) {
   const f = hover ?? selected;
   const rel = related(atlas, f, deckId);
   const routeOn = route && atlas.deckById[route.deck] ? route : null;
@@ -71,12 +70,6 @@ export function highlights({ atlas, deckId, mode, month, uid, hover, selected, r
   if (routeOn) for (const c of routeOn.path) if (isLink(c)) named.push([routeOn.deck, c]);
   const water: ReactNode[] = [], lines: ReactNode[] = [], ovl: ReactNode[] = [];
 
-  const dk = deckId ? atlas.deckById[deckId] : null;
-  if (dk && net) {
-    for (const [a, b] of dk.edges) {
-      if (dk.pts[a] && dk.pts[b]) ovl.push(<path key={`n${a}${b}`} className={`arc net${isLink(a) || isLink(b) ? " link-arc" : ""}`} d={arcPath(dk.pts[a], dk.pts[b])} />);
-    }
-  }
   if (!routeOn) rel.arcs.forEach(([a, b], i) => ovl.push(<path key={`a${i}`} className="arc land-arc" d={arcPath(a, b)} />));
   if (routeOn) {
     const d = atlas.deckById[routeOn.deck];

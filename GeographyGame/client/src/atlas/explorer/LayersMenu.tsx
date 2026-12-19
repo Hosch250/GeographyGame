@@ -8,16 +8,12 @@ type Props = {
   onOpen(open: boolean): void;
   mode: FillMode;
   onMode(mode: FillMode): void;
-  /** Whether a deck is shown: only then can all its links be drawn. */
-  hasDeck: boolean;
-  net: boolean;
-  onNet(net: boolean): void;
   showKey: boolean;
   onShowKey(show: boolean): void;
 };
 
-/** The Layers menu: how places are filled, and whether to draw every link and the key. */
-export function LayersMenu({ open, onOpen, mode, onMode, hasDeck, net, onNet, showKey, onShowKey }: Props) {
+/** The Layers menu: how places are filled, and whether to show the key. */
+export function LayersMenu({ open, onOpen, mode, onMode, showKey, onShowKey }: Props) {
   return (
     <div className={`layers${open ? " open" : ""}`}>
       <button type="button" className="iconbtn" aria-haspopup="true" aria-expanded={open} onClick={() => onOpen(!open)}>
@@ -35,13 +31,9 @@ export function LayersMenu({ open, onOpen, mode, onMode, hasDeck, net, onNet, sh
                 </button>
               ))}
             </div>
-            <button type="button" className="tog" aria-pressed={net && hasDeck} disabled={!hasDeck} onClick={() => onNet(!net)}>
-              All links in the deck <i />
-            </button>
             <button type="button" className="tog" aria-pressed={showKey || isFlatMode(mode)} disabled={isFlatMode(mode)} onClick={() => onShowKey(!showKey)}>
               Show key <i />
             </button>
-            {!hasDeck && <p className="hint">Pick a deck to draw all its links.</p>}
           </div>
         </>
       )}

@@ -50,7 +50,6 @@ export type MapViewProps = {
   /** Places to ring in gold without dimming the rest (the viewer's route in a game). */
   rings?: string[];
   /** Draw every connection in the deck. */
-  net?: boolean;
   /** Light up the places with this theme (a climate zone in the zone mode). */
   themeHi?: string | null;
   /** The month the temperature and holiday modes show, 0 = January. */
@@ -74,7 +73,7 @@ export type MapViewProps = {
 const NO_PIN_STATE: PinState = {};
 
 export function MapView(props: MapViewProps) {
-  const { atlas, deck, mode = "land", hover = null, selected = null, route = null, rings, net = false, themeHi = null, month: monthProp = 0, className, ref, pins, pinState } = props;
+  const { atlas, deck, mode = "land", hover = null, selected = null, route = null, rings, themeHi = null, month: monthProp = 0, className, ref, pins, pinState } = props;
   // the month only changes the fill in the modes that use it, so the outlines don't redraw for nothing
   const month = mode === "temp" || mode === "holiday" ? monthProp : 0;
   const deckId = deck?.id ?? null;
@@ -97,8 +96,8 @@ export function MapView(props: MapViewProps) {
 
   const ringKey = rings?.join(" ") ?? "";
   const hl = useMemo(
-    () => highlights({ atlas, deckId, mode, month, uid, hover, selected, route, ringKey, net, themeHi }),
-    [atlas, deckId, mode, month, uid, hover, selected, route, ringKey, net, themeHi],
+    () => highlights({ atlas, deckId, mode, month, uid, hover, selected, route, ringKey, themeHi }),
+    [atlas, deckId, mode, month, uid, hover, selected, route, ringKey, themeHi],
   );
 
   const statics = useMemo(

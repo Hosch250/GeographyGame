@@ -33,8 +33,6 @@
 .atlas-svg .arc { fill: none; stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; pointer-events: none; }
 .atlas-svg .arc.land-arc { stroke: #ffd27a; stroke-width: 1.4px; opacity: .45; }
 .atlas-svg .arc.link-arc { stroke: var(--link); stroke-dasharray: 5 4; }
-.atlas-svg .arc.net { stroke: rgba(232,238,247,.22); stroke-width: 1px; }
-.atlas-svg .arc.net.link-arc { stroke: rgba(111,163,220,.28); }
 .atlas-svg .arc.route { stroke: var(--accent); stroke-width: 4px; }
 /* transport: seas as texture under the land, routes as lines over it; names only on focus */
 .atlas-svg .water path { fill: var(--water); opacity: .6; transition: opacity .15s; cursor: pointer; pointer-events: all; }

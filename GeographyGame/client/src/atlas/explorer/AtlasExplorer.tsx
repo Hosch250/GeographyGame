@@ -39,7 +39,6 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   const [tab, setTab] = useState<Tab>(() => (params.get("tab") === "route" ? "route" : params.get("tab") === "transport" ? "transport" : "place"));
   const [mode, setMode] = useState<FillMode>("land");
   const { month, setMonth, playing, setPlaying } = useMonthPlayer(mode === "temp" || mode === "holiday");
-  const [net, setNet] = useState(false);
   const [showKey, setShowKey] = useState(false);
   const [layersOpen, setLayersOpen] = useState(false);
   const [pclosed, setPclosed] = useState(false);
@@ -216,7 +215,6 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
           hover={hover}
           selected={tab === "route" ? null : sel}
           route={tab === "route" ? routePath : null}
-          net={net && !!deck}
           themeHi={themeHi}
           month={month}
           insets={insets}
@@ -242,9 +240,6 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
                 setThemeHi(null);
                 setPlaying(false);
               }}
-              hasDeck={!!deck}
-              net={net}
-              onNet={setNet}
               showKey={showKey}
               onShowKey={setShowKey}
             />
