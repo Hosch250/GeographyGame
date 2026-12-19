@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import { altColor, placeHeight } from "../altitude";
-import { HOLIDAY_OFF, HOLIDAY_ON, holidaysIn, isFlatMode, NO_DATA, rainColor, tempColor, yearRain, ZONES } from "../climate";
+import { HOLIDAY_OFF, HOLIDAY_ON, holidaysIn, isFlatMode, monthRainColor, NO_DATA, tempColor, ZONES } from "../climate";
 import type { Atlas } from "../data";
 import type { FillMode } from "../MapView";
 import { patternMarkup, themeOf } from "../themes";
@@ -15,7 +15,7 @@ function flatColor(p: Atlas["places"][string], mode: FillMode, month: number): s
   if (mode === "holiday") return holidaysIn(p.holidays, month).length ? HOLIDAY_ON : HOLIDAY_OFF;
   if (!cl) return NO_DATA;
   if (mode === "temp") return tempColor(cl.t[month]);
-  if (mode === "rain") return rainColor(yearRain(cl));
+  if (mode === "rain") return monthRainColor(cl.r[month]);
   return ZONES[cl.z]?.color ?? NO_DATA;
 }
 

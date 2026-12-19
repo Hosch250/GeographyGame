@@ -1,4 +1,4 @@
-import { HOLIDAY_OFF, HOLIDAY_ON, MONTHS, MONTHS_SHORT, RAIN_STOPS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../../../atlas/climate";
+import { HOLIDAY_OFF, HOLIDAY_ON, MONTH_RAIN_STOPS, MONTHS, MONTHS_SHORT, TEMP_STOPS, ZONE_KEYS, ZONES } from "../../../atlas/climate";
 import { ALT_STOPS } from "../../../atlas/altitude";
 import type { FillMode } from "../../../atlas/MapView";
 import { ThemeSwatch } from "../../../atlas/ThemeSwatch";
@@ -40,8 +40,9 @@ export function MapKey({ mode, month, setMonth }: { mode: FillMode; month: numbe
     case "rain":
       return (
         <>
-          <ColorScale stops={RAIN_STOPS} log ticks={[[50, "50"], [600, "600"], [3500, "3,500 mm"]]} />
-          <p className="mm-note">Rain in an average year, 1991–2020.</p>
+          <ColorScale stops={MONTH_RAIN_STOPS} log ticks={[[4, "4"], [50, "50"], [300, "300 mm"]]} />
+          <MonthSlider month={month} setMonth={setMonth} />
+          <p className="mm-note">Average rain in {MONTHS[month]}, 1991–2020.</p>
         </>
       );
     case "zone":

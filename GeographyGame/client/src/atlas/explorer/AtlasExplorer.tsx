@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { usePlaceParam } from "../../details";
-import { isFlatMode } from "../climate";
+import { isFlatMode, isMonthlyMode } from "../climate";
 import { findRoute, type Atlas } from "../data";
 import { MapView, type FillMode, type MapHandle, type RoutePath } from "../MapView";
 import { sameTarget, type Target } from "../target";
@@ -38,7 +38,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
 
   const [tab, setTab] = useState<Tab>(() => (params.get("tab") === "route" ? "route" : params.get("tab") === "transport" ? "transport" : "place"));
   const [mode, setMode] = useState<FillMode>("land");
-  const { month, setMonth, playing, setPlaying } = useMonthPlayer(mode === "temp" || mode === "holiday");
+  const { month, setMonth, playing, setPlaying } = useMonthPlayer(isMonthlyMode(mode));
   const [showKey, setShowKey] = useState(false);
   const [layersOpen, setLayersOpen] = useState(false);
   const [pclosed, setPclosed] = useState(false);

@@ -6,7 +6,7 @@ export const FILL_MODES: { k: FillMode; label: string; title: string }[] = [
   { k: "alt", label: "Altitude", title: "Height of the land, shaded by its slopes" },
   { k: "region", label: "Tile colours", title: "Fill by deck subregion, as on the tiles" },
   { k: "temp", label: "Temperature", title: "Average temperature in a month you pick" },
-  { k: "rain", label: "Rainfall", title: "Rain in an average year" },
+  { k: "rain", label: "Rainfall", title: "Average rain in a month you pick" },
   { k: "zone", label: "Climate zones", title: "Climate zone from the monthly temperature and rain" },
   { k: "holiday", label: "Holidays", title: "National holidays in a month you pick" },
 ];

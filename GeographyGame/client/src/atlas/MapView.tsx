@@ -1,4 +1,5 @@
 import { useId, useLayoutEffect, useMemo, useRef, type CSSProperties, type Ref } from "react";
+import { isMonthlyMode } from "./climate";
 import type { Atlas, Deck } from "./data";
 import { W, type Box } from "./geo";
 import { patternDefs } from "./map/fills";
@@ -52,7 +53,7 @@ export type MapViewProps = {
   /** Draw every connection in the deck. */
   /** Light up the places with this theme (a climate zone in the zone mode). */
   themeHi?: string | null;
-  /** The month the temperature and holiday modes show, 0 = January. */
+  /** The month the temperature, rain and holiday modes show, 0 = January. */
   month?: number;
   /** How much of the map the surrounding panels cover, for fitting things into the visible part. */
   insets?: () => Insets;
@@ -75,7 +76,7 @@ const NO_PIN_STATE: PinState = {};
 export function MapView(props: MapViewProps) {
   const { atlas, deck, mode = "land", hover = null, selected = null, route = null, rings, themeHi = null, month: monthProp = 0, className, ref, pins, pinState } = props;
   // the month only changes the fill in the modes that use it, so the outlines don't redraw for nothing
-  const month = mode === "temp" || mode === "holiday" ? monthProp : 0;
+  const month = isMonthlyMode(mode) ? monthProp : 0;
   const deckId = deck?.id ?? null;
   const uid = "m" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const svgRef = useRef<SVGSVGElement>(null);

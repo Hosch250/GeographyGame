@@ -1,6 +1,6 @@
 import { MONTHS } from "../../../atlas/climate";
 
-/** Picks the month the temperature and holiday modes show. */
+/** Picks the month the temperature, rain and holiday modes show. */
 export function MonthSlider({ month, setMonth }: { month: number; setMonth: (m: number) => void }) {
   return (
     <label className="mm-month">

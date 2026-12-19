@@ -9,6 +9,8 @@ export type PlaceClimate = { t: number[]; r: number[]; z: ZoneKey };
 export type Holiday = { n: string; m: number; d: number | null };
 
 /** Fill modes drawn as flat colours from the climate, holiday and height data, which always show their key. */
+/** The modes that show one month at a time, picked with the month slider. */
+export const isMonthlyMode = (mode: string) => mode === "temp" || mode === "rain" || mode === "holiday";
 export const isFlatMode = (mode: string) => mode === "temp" || mode === "rain" || mode === "zone" || mode === "holiday" || mode === "alt";
 
 export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -57,20 +59,20 @@ export const TEMP_STOPS: Stop[] = [
   [30, "#d1502f"],
   [36, "#8a1c22"],
 ];
-/** Yearly rain on a log scale: sand to deep blue. */
-export const RAIN_STOPS: Stop[] = [
-  [50, "#efe0b4"],
-  [250, "#d9c27c"],
-  [600, "#9cc27a"],
-  [1200, "#4fa38a"],
-  [2000, "#2f7aa8"],
-  [3500, "#253f8a"],
+/** Rain in one month on a log scale: sand to deep blue. */
+export const MONTH_RAIN_STOPS: Stop[] = [
+  [4, "#efe0b4"],
+  [20, "#d9c27c"],
+  [50, "#9cc27a"],
+  [100, "#4fa38a"],
+  [170, "#2f7aa8"],
+  [300, "#253f8a"],
 ];
 const logStops = (s: Stop[]): Stop[] => s.map(([v, c]) => [Math.log(v), c]);
-const RAIN_LOG = logStops(RAIN_STOPS);
+const MONTH_RAIN_LOG = logStops(MONTH_RAIN_STOPS);
 
 export const tempColor = (c: number) => scale(TEMP_STOPS, c);
-export const rainColor = (mm: number) => scale(RAIN_LOG, Math.log(Math.max(mm, 1)));
+export const monthRainColor = (mm: number) => scale(MONTH_RAIN_LOG, Math.log(Math.max(mm, 1)));
 export const yearRain = (cl: PlaceClimate) => cl.r.reduce((a, b) => a + b, 0);
 
 /** CSS gradient for a legend bar; log-spaced stops are placed by their log position. */

@@ -1,5 +1,5 @@
 import { ALT_STOPS, placeHeight } from "../altitude";
-import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidaysIn, MONTHS, RAIN_STOPS, TEMP_STOPS, yearRain, ZONE_KEYS, ZONES } from "../climate";
+import { barPos, gradient, HOLIDAY_OFF, HOLIDAY_ON, holidaysIn, MONTH_RAIN_STOPS, MONTHS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../climate";
 import type { Atlas, Deck } from "../data";
 import type { FillMode } from "../MapView";
 import { ThemeSwatch } from "../ThemeSwatch";
@@ -82,9 +82,10 @@ export function Legend({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: P
     case "rain":
       key = (
         <>
-          <h5>Rain in an average year</h5>
-          <ScaleBar stops={RAIN_STOPS} log ticks={[[50, "50"], [250, "250"], [600, "600"], [1200, "1,200"], [3500, "3,500 mm"]]} mark={hoverPlace?.climate ? yearRain(hoverPlace.climate) : null} />
-          <p className="lnote">1991–2020 averages. Hover a place for its wettest and driest months.</p>
+          <h5>Average rain · {MONTHS[month]}</h5>
+          <ScaleBar stops={MONTH_RAIN_STOPS} log ticks={[[4, "4"], [20, "20"], [50, "50"], [100, "100"], [300, "300 mm"]]} mark={hoverPlace?.climate ? hoverPlace.climate.r[month] : null} />
+          <MonthBar {...months} />
+          <p className="lnote">1991–2020 averages. Hover a place for its yearly total and its wettest and driest months.</p>
         </>
       );
       break;

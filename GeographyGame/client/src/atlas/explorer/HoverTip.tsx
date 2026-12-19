@@ -48,7 +48,7 @@ export function HoverTip({ atlas, target: t, deckId, mode, month }: Props) {
   } else if (mode === "rain") {
     line = cl ? (
       <>
-        <b>{fmtMm(yearRain(cl))}</b> a year · wettest {MONTHS[argMax(cl.r)]} ({fmtMm(Math.max(...cl.r))}), driest {MONTHS[argMin(cl.r)]} ({fmtMm(Math.min(...cl.r))})
+        {MONTHS[month]}: <b>{fmtMm(cl.r[month])}</b> · {fmtMm(yearRain(cl))} a year · wettest {MONTHS[argMax(cl.r)]} ({fmtMm(Math.max(...cl.r))}), driest {MONTHS[argMin(cl.r)]} ({fmtMm(Math.min(...cl.r))})
       </>
     ) : "No climate data";
   } else if (mode === "zone") {
