@@ -52,24 +52,30 @@ public sealed class GameReviewCache : IDisposable
 
         if (stale.Count > 0)
         {
-            var loaded = await db.Games
-                .Include(g => g.Events)
-                .Where(g => stale.Contains(g.Id))
-                .AsNoTracking()
-                .ToListAsync();
-            foreach (var game in loaded)
-            {
-                var review = GameReview.Of(game);
-                cache.Set(game.Id, new Entry(game.LastActiveOn, review), new MemoryCacheEntryOptions
-                {
-                    Size = 1,
-                    SlidingExpiration = TimeSpan.FromHours(1),
-                });
-                reviews[game.Id] = review;
-            }
+            await ReplayAsync(db, stale, reviews);
         }
 
         return [.. heads.Select(h => new ReviewedGame(h.Id, DateTime.SpecifyKind(h.LastActiveOn, DateTimeKind.Utc), reviews.GetValueOrDefault(h.Id)))];
+    }
+
+    /// <summary>Loads and replays the games the cache doesn't hold as they are now, and keeps them.</summary>
+    private async Task ReplayAsync(ISqlContext db, List<Guid> ids, Dictionary<Guid, GameReview?> reviews)
+    {
+        var loaded = await db.Games
+            .Include(g => g.Events)
+            .Where(g => ids.Contains(g.Id))
+            .AsNoTracking()
+            .ToListAsync();
+        foreach (var game in loaded)
+        {
+            var review = GameReview.Of(game);
+            cache.Set(game.Id, new Entry(game.LastActiveOn, review), new MemoryCacheEntryOptions
+            {
+                Size = 1,
+                SlidingExpiration = TimeSpan.FromHours(1),
+            });
+            reviews[game.Id] = review;
+        }
     }
 
     public void Dispose() => cache.Dispose();

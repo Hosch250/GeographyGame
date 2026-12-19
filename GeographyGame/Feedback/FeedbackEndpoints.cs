@@ -20,86 +20,90 @@ public static class FeedbackEndpoints
 
     public static void MapFeedback(this WebApplication app)
     {
-        app.MapPost("/api/feedback", async ([FromBody] FeedbackRequest request, ClaimsPrincipal user, [FromServices] ISqlContext db) =>
-        {
-            var message = request.Message?.Trim() ?? string.Empty;
-            if (message.Length == 0)
-            {
-                return Problem("Write a message first.");
-            }
-            if (message.Length > Feedback.MaxMessageLength)
-            {
-                return Problem($"Keep it under {Feedback.MaxMessageLength} characters.");
-            }
-            if (!Enum.IsDefined(request.Kind))
-            {
-                return Problem("Unknown kind of feedback.");
-            }
-
-            var userId = user.UserId();
-            var now = DateTime.UtcNow;
-            var recent = await db.Feedback.CountAsync(f => f.UserId == userId && f.CreatedOn > now.AddHours(-1));
-            if (recent >= MaxPerHour)
-            {
-                return Results.Problem("That's a lot of feedback for one hour. Please try again later.", statusCode: StatusCodes.Status429TooManyRequests);
-            }
-
-            var feedback = new Feedback
-            {
-                CreatedOn = now,
-                UserId = userId,
-                Name = Clip(request.Name, 100) ?? string.Empty,
-                Kind = request.Kind,
-                Message = message,
-                Page = Clip(request.Page, 300),
-                Deck = Clip(request.Deck, 40),
-                Place = Clip(request.Place, 20),
-                PlaceName = Clip(request.PlaceName, 100),
-            };
-            db.Feedback.Add(feedback);
-            await db.SaveChangesAsync();
-
-            return Results.Ok(new { feedback.Id });
-        }).RequireAuthorization();
+        app.MapPost("/api/feedback", SendAsync).RequireAuthorization();
 
         var review = app.MapGroup("/api/feedback/review").AddEndpointFilter<FeedbackReviewKeyFilter>();
 
-        review.MapGet("/", async ([FromQuery] string? status, [FromServices] ISqlContext db) =>
-        {
-            var query = db.Feedback.AsNoTracking();
-            query = status switch
-            {
-                "open" => query.Where(f => f.ResolvedOn == null),
-                "resolved" => query.Where(f => f.ResolvedOn != null),
-                _ => query,
-            };
-
-            var items = await query
-                .OrderByDescending(f => f.CreatedOn)
-                .Take(500)
-                .Select(f => new FeedbackItem(f.Id, f.CreatedOn, f.UserId, f.Name, f.Kind, f.Message, f.Page, f.Deck, f.Place, f.PlaceName, f.ResolvedOn))
-                .ToListAsync();
-            var open = await db.Feedback.CountAsync(f => f.ResolvedOn == null);
-            var total = await db.Feedback.CountAsync();
-
-            return Results.Ok(new { items, open, resolved = total - open });
-        });
+        review.MapGet("/", ListAsync);
 
         review.MapPost("/{id:int}/resolve", (int id, [FromServices] ISqlContext db) => SetResolved(db, id, DateTime.UtcNow));
         review.MapPost("/{id:int}/reopen", (int id, [FromServices] ISqlContext db) => SetResolved(db, id, null));
 
-        review.MapPost("/{id:int}/delete", async (int id, [FromServices] ISqlContext db) =>
-        {
-            var feedback = await db.Feedback.FindAsync(id);
-            if (feedback is null)
-            {
-                return Results.NotFound();
-            }
+        review.MapPost("/{id:int}/delete", DeleteAsync);
+    }
 
-            db.Feedback.Remove(feedback);
-            await db.SaveChangesAsync();
-            return Results.Ok(new { id });
-        });
+    private static async Task<IResult> SendAsync([FromBody] FeedbackRequest request, ClaimsPrincipal user, [FromServices] ISqlContext db)
+    {
+        var message = request.Message?.Trim() ?? string.Empty;
+        if (RequestProblem(request, message) is { } problem)
+        {
+            return Problem(problem);
+        }
+
+        var userId = user.UserId();
+        var now = DateTime.UtcNow;
+        var recent = await db.Feedback.CountAsync(f => f.UserId == userId && f.CreatedOn > now.AddHours(-1));
+        if (recent >= MaxPerHour)
+        {
+            return Results.Problem("That's a lot of feedback for one hour. Please try again later.", statusCode: StatusCodes.Status429TooManyRequests);
+        }
+
+        var feedback = new Feedback
+        {
+            CreatedOn = now,
+            UserId = userId,
+            Name = Clip(request.Name, 100) ?? string.Empty,
+            Kind = request.Kind,
+            Message = message,
+            Page = Clip(request.Page, 300),
+            Deck = Clip(request.Deck, 40),
+            Place = Clip(request.Place, 20),
+            PlaceName = Clip(request.PlaceName, 100),
+        };
+        db.Feedback.Add(feedback);
+        await db.SaveChangesAsync();
+
+        return Results.Ok(new { feedback.Id });
+    }
+
+    private static string? RequestProblem(FeedbackRequest request, string message) =>
+        message.Length == 0 ? "Write a message first."
+        : message.Length > Feedback.MaxMessageLength ? $"Keep it under {Feedback.MaxMessageLength} characters."
+        : !Enum.IsDefined(request.Kind) ? "Unknown kind of feedback."
+        : null;
+
+    private static async Task<IResult> ListAsync([FromQuery] string? status, [FromServices] ISqlContext db)
+    {
+        var query = db.Feedback.AsNoTracking();
+        query = status switch
+        {
+            "open" => query.Where(f => f.ResolvedOn == null),
+            "resolved" => query.Where(f => f.ResolvedOn != null),
+            _ => query,
+        };
+
+        var items = await query
+            .OrderByDescending(f => f.CreatedOn)
+            .Take(500)
+            .Select(f => new FeedbackItem(f.Id, f.CreatedOn, f.UserId, f.Name, f.Kind, f.Message, f.Page, f.Deck, f.Place, f.PlaceName, f.ResolvedOn))
+            .ToListAsync();
+        var open = await db.Feedback.CountAsync(f => f.ResolvedOn == null);
+        var total = await db.Feedback.CountAsync();
+
+        return Results.Ok(new { items, open, resolved = total - open });
+    }
+
+    private static async Task<IResult> DeleteAsync(int id, [FromServices] ISqlContext db)
+    {
+        var feedback = await db.Feedback.FindAsync(id);
+        if (feedback is null)
+        {
+            return Results.NotFound();
+        }
+
+        db.Feedback.Remove(feedback);
+        await db.SaveChangesAsync();
+        return Results.Ok(new { id });
     }
 
     private static async Task<IResult> SetResolved(ISqlContext db, int id, DateTime? resolvedOn)

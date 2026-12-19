@@ -32,130 +32,143 @@ public static class AccountEndpoints
     {
         var account = app.MapGroup("/api/account").RequireAuthorization();
 
-        account.MapGet("/", async (HttpContext context, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews) =>
-        {
-            var userId = context.User.UserId();
-            var row = await AccountService.EnsureAccountAsync(db, userId, UserCookie.Name(context));
-            return Results.Ok(await AccountService.BuildViewAsync(db, reviews, row));
-        });
+        account.MapGet("/", GetAccountAsync);
 
-        account.MapPost("/profile", async ([FromBody] AccountProfileRequest request, HttpContext context, [FromServices] ISqlContext db) =>
-        {
-            if (request.Color is not null && !Colors.Contains(request.Color))
-            {
-                throw new GameRuleException("Pick one of the offered colours");
-            }
-
-            var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
-            if (request.Name is not null)
-            {
-                var name = request.Name.Trim();
-                row.Name = name.Length > 40 ? name[..40] : name;
-            }
-            if (request.Color is not null)
-            {
-                row.Color = request.Color;
-            }
-            await db.SaveChangesAsync();
-
-            return Results.Ok(new { row.Name, row.Color });
-        });
+        account.MapPost("/profile", UpdateProfileAsync);
 
         // the guest this browser plays as becomes the account, games and all
-        account.MapPost("/register", async ([FromBody] AccountCredentials request, HttpContext context, [FromServices] ISqlContext db) =>
-        {
-            var username = (request.Username ?? string.Empty).Trim();
-            var password = request.Password ?? string.Empty;
-            if (AccountValidation.UsernameProblem(username) is { } usernameProblem)
-            {
-                return Problem(usernameProblem, StatusCodes.Status400BadRequest);
-            }
-            if (AccountValidation.PasswordProblem(password) is { } passwordProblem)
-            {
-                return Problem(passwordProblem, StatusCodes.Status400BadRequest);
-            }
-
-            var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
-            if (row.Username is not null)
-            {
-                return Problem($"You're already signed up as {row.Username}.", StatusCodes.Status409Conflict);
-            }
-
-            var normalized = username.ToUpperInvariant();
-            if (await db.Accounts.AnyAsync(a => a.NormalizedUsername == normalized))
-            {
-                return Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
-            }
-
-            row.Username = username;
-            row.NormalizedUsername = normalized;
-            row.PasswordHash = Hasher.HashPassword(row, password);
-            if (string.IsNullOrWhiteSpace(row.Name))
-            {
-                row.Name = username;
-            }
-
-            try
-            {
-                await db.SaveChangesAsync();
-            }
-            catch (DbUpdateException)
-            {
-                // someone took the name between the check and the save: the unique index caught it
-                return Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
-            }
-
-            return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, username));
-        }).RequireRateLimiting(AccountRateLimits.Policy);
+        account.MapPost("/register", RegisterAsync).RequireRateLimiting(AccountRateLimits.Policy);
 
         // the browser then plays as the account's user id; games it played as a guest stay with that guest
-        account.MapPost("/login", async ([FromBody] AccountCredentials request, [FromServices] ISqlContext db) =>
+        account.MapPost("/login", LoginAsync).AllowAnonymous().RequireRateLimiting(AccountRateLimits.Policy);
+
+        account.MapPost("/password", ChangePasswordAsync).RequireRateLimiting(AccountRateLimits.Policy);
+    }
+
+    private static async Task<IResult> GetAccountAsync(HttpContext context, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews)
+    {
+        var userId = context.User.UserId();
+        var row = await AccountService.EnsureAccountAsync(db, userId, UserCookie.Name(context));
+        return Results.Ok(await AccountService.BuildViewAsync(db, reviews, row));
+    }
+
+    private static async Task<IResult> UpdateProfileAsync([FromBody] AccountProfileRequest request, HttpContext context, [FromServices] ISqlContext db)
+    {
+        if (request.Color is not null && !Colors.Contains(request.Color))
         {
-            var normalized = (request.Username ?? string.Empty).Trim().ToUpperInvariant();
-            var password = request.Password ?? string.Empty;
-            var row = normalized.Length == 0 ? null : await db.Accounts.FirstOrDefaultAsync(a => a.NormalizedUsername == normalized);
-            if (row?.PasswordHash is null)
-            {
-                Hasher.VerifyHashedPassword(new Account(), DummyHash, password);
-                return Problem(WrongLogin, StatusCodes.Status401Unauthorized);
-            }
+            throw new GameRuleException("Pick one of the offered colours");
+        }
 
-            var verified = Hasher.VerifyHashedPassword(row, row.PasswordHash, password);
-            if (verified == PasswordVerificationResult.Failed)
-            {
-                return Problem(WrongLogin, StatusCodes.Status401Unauthorized);
-            }
-            if (verified == PasswordVerificationResult.SuccessRehashNeeded)
-            {
-                row.PasswordHash = Hasher.HashPassword(row, password);
-                await db.SaveChangesAsync();
-            }
-
-            return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, row.Username!));
-        }).AllowAnonymous().RequireRateLimiting(AccountRateLimits.Policy);
-
-        account.MapPost("/password", async ([FromBody] AccountPasswordChange request, HttpContext context, [FromServices] ISqlContext db) =>
+        var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
+        if (request.Name is not null)
         {
-            var row = await db.Accounts.FindAsync(context.User.UserId());
-            if (row?.PasswordHash is null)
-            {
-                return Problem("Sign up first to set a password.", StatusCodes.Status400BadRequest);
-            }
-            if (Hasher.VerifyHashedPassword(row, row.PasswordHash, request.Current ?? string.Empty) == PasswordVerificationResult.Failed)
-            {
-                return Problem("Your current password isn't right.", StatusCodes.Status400BadRequest);
-            }
+            var name = request.Name.Trim();
+            row.Name = name.Length > 40 ? name[..40] : name;
+        }
+        if (request.Color is not null)
+        {
+            row.Color = request.Color;
+        }
+        await db.SaveChangesAsync();
 
-            var password = request.Password ?? string.Empty;
-            if (AccountValidation.PasswordProblem(password) is { } passwordProblem)
-            {
-                return Problem(passwordProblem, StatusCodes.Status400BadRequest);
-            }
+        return Results.Ok(new { row.Name, row.Color });
+    }
 
+    private static async Task<IResult> RegisterAsync([FromBody] AccountCredentials request, HttpContext context, [FromServices] ISqlContext db)
+    {
+        var username = (request.Username ?? string.Empty).Trim();
+        var password = request.Password ?? string.Empty;
+        if ((AccountValidation.UsernameProblem(username) ?? AccountValidation.PasswordProblem(password)) is { } problem)
+        {
+            return Problem(problem, StatusCodes.Status400BadRequest);
+        }
+
+        var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
+        if (row.Username is not null)
+        {
+            return Problem($"You're already signed up as {row.Username}.", StatusCodes.Status409Conflict);
+        }
+
+        var normalized = username.ToUpperInvariant();
+        if (await db.Accounts.AnyAsync(a => a.NormalizedUsername == normalized))
+        {
+            return Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
+        }
+
+        return await SignUpAsync(db, row, username, normalized, password)
+            ? Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, username))
+            : Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
+    }
+
+    /// <summary>Puts the username and password on the account; false if someone took the name in the meantime.</summary>
+    private static async Task<bool> SignUpAsync(ISqlContext db, Account row, string username, string normalized, string password)
+    {
+        row.Username = username;
+        row.NormalizedUsername = normalized;
+        row.PasswordHash = Hasher.HashPassword(row, password);
+        if (string.IsNullOrWhiteSpace(row.Name))
+        {
+            row.Name = username;
+        }
+
+        try
+        {
+            await db.SaveChangesAsync();
+            return true;
+        }
+        catch (DbUpdateException)
+        {
+            // someone took the name between the check and the save: the unique index caught it
+            return false;
+        }
+    }
+
+    private static async Task<IResult> LoginAsync([FromBody] AccountCredentials request, [FromServices] ISqlContext db)
+    {
+        var normalized = (request.Username ?? string.Empty).Trim().ToUpperInvariant();
+        var password = request.Password ?? string.Empty;
+        var row = normalized.Length == 0 ? null : await db.Accounts.FirstOrDefaultAsync(a => a.NormalizedUsername == normalized);
+        if (row?.PasswordHash is null)
+        {
+            Hasher.VerifyHashedPassword(new Account(), DummyHash, password);
+            return Problem(WrongLogin, StatusCodes.Status401Unauthorized);
+        }
+
+        var verified = Hasher.VerifyHashedPassword(row, row.PasswordHash, password);
+        if (verified == PasswordVerificationResult.Failed)
+        {
+            return Problem(WrongLogin, StatusCodes.Status401Unauthorized);
+        }
+        if (verified == PasswordVerificationResult.SuccessRehashNeeded)
+        {
             row.PasswordHash = Hasher.HashPassword(row, password);
             await db.SaveChangesAsync();
-            return Results.Ok(new { });
-        }).RequireRateLimiting(AccountRateLimits.Policy);
+        }
+
+        return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, row.Username!));
+    }
+
+    private static async Task<IResult> ChangePasswordAsync([FromBody] AccountPasswordChange request, HttpContext context, [FromServices] ISqlContext db)
+    {
+        var row = await db.Accounts.FindAsync(context.User.UserId());
+        if (row?.PasswordHash is null)
+        {
+            return Problem("Sign up first to set a password.", StatusCodes.Status400BadRequest);
+        }
+        if (Hasher.VerifyHashedPassword(row, row.PasswordHash, request.Current ?? string.Empty) == PasswordVerificationResult.Failed)
+        {
+            return Problem("Your current password isn't right.", StatusCodes.Status400BadRequest);
+        }
+
+        var password = request.Password ?? string.Empty;
+        if (AccountValidation.PasswordProblem(password) is { } passwordProblem)
+        {
+            return Problem(passwordProblem, StatusCodes.Status400BadRequest);
+        }
+
+        row.PasswordHash = Hasher.HashPassword(row, password);
+        await db.SaveChangesAsync();
+        return Results.Ok(new { });
     }
 
     private static IResult Problem(string detail, int status) => Results.Problem(detail, statusCode: status);

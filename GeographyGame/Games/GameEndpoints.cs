@@ -22,50 +22,54 @@ public static class GameEndpoints
             Results.Ok(await queries.GetJoinableGamesAsync(user.UserId())));
 
         // ?mode=1 starts a Free play game; a Grand Tour game (the default) needs a visa for the deck
-        games.MapPost("/create/{tileSet:int}", async (TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour) =>
+        games.MapPost("/create/{tileSet:int}", CreateAsync);
+
+        games.MapPost("/{gameId}/act/{eventType:int}", ActAsync);
+    }
+
+    private static async Task<IResult> CreateAsync(TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour)
+    {
+        if (!Enum.IsDefined(tileSet))
         {
-            if (!Enum.IsDefined(tileSet))
-            {
-                throw new GameRuleException($"Unknown tile set '{(int)tileSet}'");
-            }
-            if (!Enum.IsDefined(mode))
-            {
-                throw new GameRuleException($"Unknown game mode '{(int)mode}'");
-            }
-
-            var userId = context.User.UserId();
-            if (Passport.NeedsVisa(mode, tileSet))
-            {
-                (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(tileSet);
-            }
-            var game = await gameManager.CreateGameAsync(tileSet, userId, UserCookie.Name(context), mode);
-
-            return Results.Ok(new NetworkGame(game, userId));
-        });
-
-        games.MapPost("/{gameId}/act/{eventType:int}", async (string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromServices] IHubContext<GameHub> gameHub) =>
+            throw new GameRuleException($"Unknown tile set '{(int)tileSet}'");
+        }
+        if (!Enum.IsDefined(mode))
         {
-            if (!Enum.IsDefined(eventType))
+            throw new GameRuleException($"Unknown game mode '{(int)mode}'");
+        }
+
+        var userId = context.User.UserId();
+        if (Passport.NeedsVisa(mode, tileSet))
+        {
+            (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(tileSet);
+        }
+        var game = await gameManager.CreateGameAsync(tileSet, userId, UserCookie.Name(context), mode);
+
+        return Results.Ok(new NetworkGame(game, userId));
+    }
+
+    private static async Task<IResult> ActAsync(string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromServices] IHubContext<GameHub> gameHub)
+    {
+        if (!Enum.IsDefined(eventType))
+        {
+            throw new GameRuleException($"Unknown event type '{(int)eventType}'");
+        }
+
+        var userId = user.UserId();
+        // joining a Grand Tour game needs a visa for its deck, as starting one does
+        Func<Game, Task>? check = eventType != GameEventType.PlayerJoin ? null : async game =>
+        {
+            if (Passport.NeedsVisa(game.Mode, game.TileSet) && !game.Players.Any(p => p.Id == userId))
             {
-                throw new GameRuleException($"Unknown event type '{(int)eventType}'");
+                (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(game.TileSet);
             }
+        };
+        var game = await gameManager.HandleEventAsync(ParseGameId(gameId), new GameEvent(userId, eventType, body), check);
 
-            var userId = user.UserId();
-            // joining a Grand Tour game needs a visa for its deck, as starting one does
-            Func<Game, Task>? check = eventType != GameEventType.PlayerJoin ? null : async game =>
-            {
-                if (Passport.NeedsVisa(game.Mode, game.TileSet) && !game.Players.Any(p => p.Id == userId))
-                {
-                    (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(game.TileSet);
-                }
-            };
-            var game = await gameManager.HandleEventAsync(ParseGameId(gameId), new GameEvent(userId, eventType, body), check);
+        var friendlyId = game.Id.ToTinyUuid();
+        await gameHub.Clients.Group(friendlyId).SendAsync("UpdateGame", friendlyId);
 
-            var friendlyId = game.Id.ToTinyUuid();
-            await gameHub.Clients.Group(friendlyId).SendAsync("UpdateGame", friendlyId);
-
-            return Results.Ok(new NetworkGame(game, userId));
-        });
+        return Results.Ok(new NetworkGame(game, userId));
     }
 
     private static Guid ParseGameId(string gameId) =>

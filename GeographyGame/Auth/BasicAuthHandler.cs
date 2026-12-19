@@ -11,46 +11,43 @@ public class BasicAuthenticationHandler(
     ILoggerFactory logger,
     UrlEncoder encoder) : AuthenticationHandler<AuthenticationSchemeOptions>(options, logger, encoder)
 {
-    protected override async Task<AuthenticateResult> HandleAuthenticateAsync()
+    protected override Task<AuthenticateResult> HandleAuthenticateAsync()
     {
         try
         {
-            if (!Request.Headers.ContainsKey("Authorization"))
+            if (ReadUserId(Request.Headers) is not { } id)
             {
-                return AuthenticateResult.Fail("Missing Authorization Header");
+                return Task.FromResult(AuthenticateResult.Fail(Problem(Request.Headers)));
             }
 
-            var authorizationHeader = Request.Headers.Authorization.ToString();
-
-            if (!AuthenticationHeaderValue.TryParse(authorizationHeader, out var headerValue))
-            {
-                return AuthenticateResult.Fail("Invalid Authorization Header");
-            }
-
-            if (!"Basic".Equals(headerValue.Scheme, StringComparison.OrdinalIgnoreCase))
-            {
-                return AuthenticateResult.Fail("Invalid Authorization Scheme");
-            }
-
-            if (!Guid.TryParse(headerValue.Parameter, out var id))
-            {
-                return AuthenticateResult.Fail("Invalid Authorization Header");
-            }
-
-            var claims = new List<Claim>
-            {
-                new(ClaimTypes.NameIdentifier, id.ToString())
-            };
-
-            var claimsIdentity = new ClaimsIdentity(claims, Scheme.Name);
-            var claimsPrincipal = new ClaimsPrincipal(claimsIdentity);
-            var authenticationTicket = new AuthenticationTicket(claimsPrincipal, Scheme.Name);
-
-            return AuthenticateResult.Success(authenticationTicket);
+            var claimsIdentity = new ClaimsIdentity([new Claim(ClaimTypes.NameIdentifier, id.ToString())], Scheme.Name);
+            var authenticationTicket = new AuthenticationTicket(new ClaimsPrincipal(claimsIdentity), Scheme.Name);
+            return Task.FromResult(AuthenticateResult.Success(authenticationTicket));
         }
         catch
         {
-            return AuthenticateResult.Fail("Error occurred during authentication");
+            return Task.FromResult(AuthenticateResult.Fail("Error occurred during authentication"));
         }
+    }
+
+    /// <summary>The user id in a <c>Basic</c> Authorization header, or null when there isn't one.</summary>
+    private static Guid? ReadUserId(IHeaderDictionary headers) =>
+        AuthenticationHeaderValue.TryParse(headers.Authorization.ToString(), out var header)
+            && "Basic".Equals(header.Scheme, StringComparison.OrdinalIgnoreCase)
+            && Guid.TryParse(header.Parameter, out var id)
+            ? id
+            : null;
+
+    /// <summary>Why the request's Authorization header holds no user id.</summary>
+    private static string Problem(IHeaderDictionary headers)
+    {
+        if (!headers.ContainsKey("Authorization"))
+        {
+            return "Missing Authorization Header";
+        }
+
+        return AuthenticationHeaderValue.TryParse(headers.Authorization.ToString(), out var header) && !"Basic".Equals(header.Scheme, StringComparison.OrdinalIgnoreCase)
+            ? "Invalid Authorization Scheme"
+            : "Invalid Authorization Header";
     }
 }
