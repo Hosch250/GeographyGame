@@ -407,6 +407,8 @@
 .gg .mm { position: relative; flex: none; }
 .gg .mm-btn { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-weight: 700; font-size: 12px; white-space: nowrap; }
 .gg .mm-btn:hover, .gg .mm.open .mm-btn { border-color: var(--accent); }
+.gg .guide-btn { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; flex: none; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-weight: 800; font-size: 14px; text-decoration: none; }
+.gg .guide-btn:hover { border-color: var(--accent); }
 .gg .mm-btn svg { width: 15px; height: 15px; flex: none; color: var(--muted); }
 .gg .mm-btn svg.caret { width: 16px; height: 16px; color: var(--text); }
 /* a glass panel inside another one gets no blur of its own, so the menu is nearly opaque instead */

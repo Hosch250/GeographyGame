@@ -10,6 +10,7 @@ const AtlasPage = lazy(() => import("./atlas/AtlasPage"));
 // the owner reads player feedback here; nothing links to it
 const FeedbackReviewPage = lazy(() => import("./feedback/FeedbackReviewPage"));
 const AccountPage = lazy(() => import("./account/AccountPage"));
+const GuidePage = lazy(() => import("./guide/GuidePage"));
 
 function Layout() {
   return (
@@ -31,6 +32,14 @@ const router = createBrowserRouter([
         element: (
           <Suspense fallback={null}>
             <AccountPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "guide",
+        element: (
+          <Suspense fallback={null}>
+            <GuidePage />
           </Suspense>
         ),
       },

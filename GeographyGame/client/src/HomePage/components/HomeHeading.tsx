@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import FeedbackLink from "../../feedback/FeedbackLink";
 import type { TourMode } from "../tour/model";
+import NewPlayerNudge from "./NewPlayerNudge";
 
 const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
   tour: {
@@ -13,13 +14,16 @@ const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
   },
 };
 
-/** The home page's title and lead for the mode, with links to the atlas and to send feedback. */
+/** The home page's title and lead for the mode, with links to the guide, the atlas and to send feedback. */
 export default function HomeHeading({ mode }: { mode: TourMode }) {
   return (
     <>
       <div className="start-head">
         <h1>{HEADINGS[mode].title}</h1>
         <div className="start-links">
+          <Link to="/guide" className="atlas-link" title="How to play: the goal, a turn and the kinds of deck.">
+            📖 How to play
+          </Link>
           <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
             🧭 Atlas
           </Link>
@@ -27,6 +31,7 @@ export default function HomeHeading({ mode }: { mode: TourMode }) {
         </div>
       </div>
       <p className="lead">{HEADINGS[mode].lead}</p>
+      <NewPlayerNudge />
     </>
   );
 }
