@@ -18,6 +18,7 @@ import { useAtlasLayout } from "./useAtlasLayout";
 import { useMonthPlayer } from "./useMonthPlayer";
 import { useRouteEnds } from "./useRouteEnds";
 import { ZoomControls } from "./ZoomControls";
+import { Caret } from "../../ui/Caret";
 
 const TAB_NAMES: Record<Tab, string> = { place: "Place", transport: "Transport", route: "Route" };
 
@@ -272,7 +273,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
               </button>
             ))}
             <button type="button" className="pcollapse" aria-label={pclosed ? "Show panel" : "Hide panel"} title={pclosed ? "Show panel" : "Hide panel"} onClick={() => setPclosed((c) => !c)}>
-              {mobile ? (pclosed ? "▴" : "▾") : "›"}
+              <Caret dir={mobile ? (pclosed ? "up" : "down") : "right"} />
             </button>
           </div>
           <div className={`pbody${tab === "place" && sel ? " details" : ""}`}>{body}</div>

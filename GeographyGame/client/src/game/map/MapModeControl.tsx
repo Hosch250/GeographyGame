@@ -5,6 +5,7 @@ import { useGame } from "../hooks/GameSessionContext";
 import { modesFor, shownMode, useMapMode } from "../hooks/useMapMode";
 import { MapKey } from "./mode/MapKey";
 import { useCloseOnOutside } from "./mode/useCloseOnOutside";
+import { Caret } from "../../ui/Caret";
 
 /**
  * The Map button: picks how the game map fills places, and shows the key for the pick. Every mode fills the world
@@ -30,7 +31,8 @@ export function MapModeControl() {
         <svg viewBox="0 0 16 16" aria-hidden="true">
           <path d="M1.5 3.5l4-1.5 5 1.5 4-1.5v10.5l-4 1.5-5-1.5-4 1.5z M5.5 2v10.5 M10.5 3.5V14" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
         </svg>
-        <span className="mm-lbl">{label}</span>▾
+        <span className="mm-lbl">{label}</span>
+        <Caret />
       </button>
       {open && (
         <div className="glass mm-menu" role="dialog" aria-label="Map colours">

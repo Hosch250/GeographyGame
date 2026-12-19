@@ -97,7 +97,7 @@ export default function HomePage() {
             />
           ) : (
             <p className="tour-error" role={tourError ? "alert" : undefined}>
-              {tourError ? `Couldn't load the Grand Tour: ${tourError}` : "Loading the Grand Tour…"}
+              {tourError ? `Couldn't load the game: ${tourError}` : "Loading the game…"}
             </p>
           )}
         </section>

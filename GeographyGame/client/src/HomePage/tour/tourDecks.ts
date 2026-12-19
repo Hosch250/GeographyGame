@@ -23,7 +23,7 @@ export const PLAN_WAVES: Record<PlanWave, string> = {
 
 /** The continents, by tour id, in the order the tree shows them (Europe next to Asia, with Istanbul between). */
 export const CONTINENT_LOOKS: Record<string, { tileSet: number; icon: string }> = {
-  na: { tileSet: 0, icon: "🗽" },
+  na: { tileSet: 0, icon: "🦬" },
   sa: { tileSet: 1, icon: "🦙" },
   af: { tileSet: 3, icon: "🦁" },
   eu: { tileSet: 2, icon: "🏰" },

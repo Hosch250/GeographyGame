@@ -152,8 +152,8 @@
 .atlas.pclosed:not(.mobile) .panel { display: none; }
 .atlas .pshow { position: absolute; top: 12px; right: 12px; display: none; border: 0; color: var(--text); padding: 9px 12px; font-weight: 700; font-size: 13px; z-index: 3; }
 .atlas.pclosed:not(.mobile) .pshow { display: block; }
-.atlas .pcollapse { flex: none; width: 40px !important; border: 0; background: none; color: var(--muted); font-size: 16px; }
-.atlas .pcollapse:hover { color: var(--text); }
+.atlas .pcollapse { flex: none; display: grid; place-items: center; width: 44px !important; border: 0; background: none; color: var(--text); font-size: 24px; }
+.atlas .pcollapse:hover { color: var(--accent); }
 .atlas .grab { display: none; }
 .atlas .tabs { display: flex; border-bottom: 1px solid rgba(143,163,189,.2); flex: none; }
 .atlas .tabs button { flex: 1; border: 0; background: none; color: var(--muted); padding: 11px 8px; font-weight: 700; font-size: 13px; border-bottom: 2px solid transparent; }

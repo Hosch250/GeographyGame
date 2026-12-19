@@ -85,3 +85,6 @@ button:disabled {
   opacity: 0.55;
 }
 
+
+/* the chevron on menus and panels that open and close */
+.caret { display: inline-block; flex: none; width: 1.1em; height: 1.1em; vertical-align: -0.2em; }

@@ -1,6 +1,7 @@
 import { isFlatMode } from "../climate";
 import { FILL_MODES } from "../fillModes";
 import type { FillMode } from "../MapView";
+import { Caret } from "../../ui/Caret";
 
 type Props = {
   open: boolean;
@@ -20,7 +21,7 @@ export function LayersMenu({ open, onOpen, mode, onMode, hasDeck, net, onNet, sh
   return (
     <div className={`layers${open ? " open" : ""}`}>
       <button type="button" className="iconbtn" aria-haspopup="true" aria-expanded={open} onClick={() => onOpen(!open)}>
-        Layers ▾
+        Layers <Caret />
       </button>
       {open && (
         <>

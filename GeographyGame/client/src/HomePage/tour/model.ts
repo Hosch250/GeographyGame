@@ -137,7 +137,7 @@ export function buildTour(views: TourDeckView[]): Tour {
     if (st === "planned") return "Planned";
     if (st === "free") return KIND_NAME[n.kind];
     if (st === "stamped") return `${n.played} game${n.played > 1 ? "s" : ""}${n.won ? ` · ${n.won} won` : ""}`;
-    if (st === "open") return "Visa · play";
+    if (st === "open") return n.kind === "continent" ? "Open · play" : "Visa · play";
     const missing = requirement(id).filter((r) => !r.done).map((r) => r.text.replace("Win a game on ", "").replace(/ \(until .*\)$/, ""));
     return `Win ${[...new Set(missing)].join(" + ")}`;
   };

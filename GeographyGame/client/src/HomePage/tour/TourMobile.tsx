@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import DeckFace from "./DeckFace";
 import type { Tour, TourMode, TourNode } from "./model";
+import { Caret } from "../../ui/Caret";
 
 const DEPTH_CLASS = ["cont", "child", "grand", "deep"];
 
@@ -35,9 +36,7 @@ export default function TourMobile({
           <b>{d.name}</b>
           <span>{tour.subText(d.id, mode)}</span>
         </span>
-        <span className="chev" aria-hidden="true">
-          ›
-        </span>
+        <Caret dir="right" className="chev" />
       </button>
     );
   };

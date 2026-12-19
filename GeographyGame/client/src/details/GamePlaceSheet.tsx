@@ -35,10 +35,12 @@ function connectionsFor(game: Game, code: string): { codes: string[]; partial: b
 }
 
 const CLOSE_DRAG = 90;
+const SNAP_DRAG = 60;
 
 /**
  * The details sheet in a game, opened by `?place=<code>`: a side panel on desktop that leaves the game playable, a
- * bottom sheet (78% tall) on a phone that closes when dragged down or when the scrim is tapped.
+ * bottom sheet (78% tall) on a phone that drags up to fill the screen, and closes when dragged down or when the scrim
+ * is tapped.
  */
 export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }) {
   const game = useGame();
@@ -58,27 +60,36 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
     return () => window.removeEventListener("keydown", onKey);
   }, [place, setPlace]);
 
-  // drag the grab bar down to close the bottom sheet
+  // drag the grab bar up to fill the screen, down to shrink back, or further down to close
   const [drag, setDrag] = useState(0);
+  const [full, setFull] = useState(false);
+  // a closed sheet opens at its resting height again
+  if (!place && full) setFull(false);
   const dragStart = useRef<number | null>(null);
+  const endDrag = () => {
+    dragStart.current = null;
+    setDrag(0);
+  };
   const grabProps = {
     onPointerDown: (e: PointerEvent<HTMLDivElement>) => {
       dragStart.current = e.clientY;
       e.currentTarget.setPointerCapture(e.pointerId);
     },
     onPointerMove: (e: PointerEvent) => {
-      if (dragStart.current != null) setDrag(Math.max(0, e.clientY - dragStart.current));
+      if (dragStart.current != null) setDrag(e.clientY - dragStart.current);
     },
     onPointerUp: () => {
-      if (dragStart.current != null && drag > CLOSE_DRAG) setPlace(null);
-      dragStart.current = null;
-      setDrag(0);
+      if (dragStart.current == null) return;
+      if (drag < -SNAP_DRAG) setFull(true);
+      else if (full && drag > CLOSE_DRAG * 3) setPlace(null);
+      else if (full && drag > SNAP_DRAG) setFull(false);
+      else if (!full && drag > CLOSE_DRAG) setPlace(null);
+      endDrag();
     },
-    onPointerCancel: () => {
-      dragStart.current = null;
-      setDrag(0);
-    },
+    onPointerCancel: endDrag,
   };
+  // above the sheet's resting height it grows; below it slides down
+  const sheetStyle = drag < 0 ? { height: `min(100%, calc(${full ? "100%" : "78%"} + ${-drag}px))` } : drag > 0 ? { transform: `translateY(${drag}px)` } : undefined;
 
   const destinationDeck = game.destination ? destinationDeckForTileSet(game.tileSet) : undefined;
   if (!place || !connections || (!deck && !destinationDeck)) {
@@ -130,8 +141,8 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
   return (
     <>
       <div className="pd-scrim" onClick={() => setPlace(null)} />
-      <aside className={`pd-bottom ${drag ? "dragging" : ""}`} style={{ transform: drag ? `translateY(${drag}px)` : undefined }}>
-        <div className="pd-grab" {...grabProps} aria-hidden="true">
+      <aside className={`pd-bottom${full ? " full" : ""}${drag ? " dragging" : ""}`} style={sheetStyle}>
+        <div className="pd-grab" {...grabProps} onDoubleClick={() => setFull(!full)} aria-hidden="true">
           <i />
         </div>
         {details}

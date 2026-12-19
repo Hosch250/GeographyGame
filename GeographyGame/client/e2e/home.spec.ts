@@ -222,7 +222,7 @@ test.describe("starting and joining games", () => {
     fake.fail("GET", /^api\/tour$/, 503, "Service Unavailable");
     await page.goto("/");
 
-    await expect(tour(page).getByRole("alert")).toHaveText("Couldn't load the Grand Tour: Service Unavailable");
+    await expect(tour(page).getByRole("alert")).toHaveText("Couldn't load the game: Service Unavailable");
   });
 });
 
