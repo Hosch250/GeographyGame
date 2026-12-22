@@ -11,6 +11,8 @@ export type LayoutPrefs = {
   dockOpen: boolean;
   colOpen: boolean;
   feedOpen: boolean;
+  /** Desktop and half desktop: the goal panel shows the whole card. */
+  goalOpen: boolean;
   sheetOpen: boolean;
   sheetTab: SheetTab;
   feedTab: FeedTab;
@@ -21,6 +23,7 @@ const DEFAULTS: LayoutPrefs = {
   dockOpen: true,
   colOpen: true,
   feedOpen: false,
+  goalOpen: true,
   sheetOpen: false,
   sheetTab: "route",
   feedTab: "hand",

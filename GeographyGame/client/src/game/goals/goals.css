@@ -52,18 +52,20 @@
 .gg .tile.hl.goal-hl { box-shadow: 0 0 0 3px var(--fam, var(--accent)), 0 10px 20px rgba(0, 0, 0, .35); }
 .gg .tile .gdot { position: absolute; bottom: .4em; right: .4em; width: .62em; height: .62em; border-radius: 50%; background: var(--fam, var(--accent)); box-shadow: 0 0 0 .14em #fff; z-index: 2; }
 
-/* the panel: desktop's right stack, half desktop's popover, the phone's Goal tab */
-.gg .d-goal { padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
-.gg .g-head { font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+/* the panel: desktop's right stack, half desktop's right stack, the phone's Goal tab */
+/* desktop and half desktop: a glass panel that collapses to one line, like Activity */
+.gg .d-goal, .gg .h-goal { background: rgba(14, 26, 43, .9); padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.gg .h-goal { width: 300px; max-width: 100%; }
+.gg .d-goal .fp-title, .gg .h-goal .fp-title { margin: 0; }
+.gg .g-toggle { margin-left: auto; flex: none; }
+.gg .g-sum { --fam: #ff7a6b; display: flex; align-items: center; gap: 7px; min-width: 0; flex: 1; color: var(--text); font-weight: 700; }
+.gg .g-sum::before { content: ""; flex: none; width: 4px; height: 14px; border-radius: 2px; background: var(--fam); }
+.gg .g-sum .g-sum-prog { flex: none; color: var(--muted); white-space: nowrap; }
+.gg .g-sum.amber .g-sum-prog { color: #ffd58a; }
 .gg .g-panel { display: flex; flex-direction: column; gap: 8px; }
 .gg .g-ready { display: flex; gap: 8px; flex-wrap: wrap; font-size: 12.5px; font-weight: 700; padding: 7px 10px; border-radius: 10px; background: rgba(255, 255, 255, .04); border: 1px solid var(--line); }
 .gg .g-ready.amber { background: rgba(245, 158, 11, .14); border-color: rgba(245, 158, 11, .55); color: #ffd58a; }
 .gg .g-none { margin: 0; font-size: 13px; color: var(--muted); }
-.gg .h-goal { position: relative; padding: 6px 8px; }
-.gg .g-chip-btn { display: flex; align-items: center; gap: 8px; border: 0; background: none; color: var(--text); font-weight: 700; font-size: 12.5px; padding: 2px; max-width: 280px; }
-.gg .g-chip-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.gg .g-amber-note { color: #ffd58a; font-size: 11.5px; white-space: nowrap; }
-.gg .g-pop { position: absolute; top: calc(100% + 6px); right: 0; width: 300px; padding: 12px 14px; z-index: 20; background: rgba(14, 26, 43, .96); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45); }
 .gg .mob-peek { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .gg .mob-peek > :first-child { flex: 1; min-width: 0; }
 

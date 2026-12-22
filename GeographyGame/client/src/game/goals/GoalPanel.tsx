@@ -1,32 +1,26 @@
-import { useState, type CSSProperties } from "react";
+import type { CSSProperties } from "react";
 import { GameState, type Game, type Goal, type Player } from "../../api/types";
 import { useGame } from "../hooks/GameSessionContext";
 import { countLinks, useTurn } from "../hooks/useTurn";
+import { CollapseToggle } from "../primitives/CollapseToggle";
 import { GoalCard, GoalProgressView } from "./GoalCard";
-import { FAMILY_COLOR, countingNames, progressShape, progressText } from "./goals";
+import { FAMILY_COLOR, countingNames, progressText } from "./goals";
 
-/** "Route 7 of 9 links · Goal 2 of 3", amber once the route is complete but the goal isn't. Announced as it changes. */
+/** "Route 7 of 9 links · Goal 2 of 3" in every layout, amber once the route is complete but the goal isn't. Announced as it changes. */
 function Readiness({ goal }: { goal: Goal }) {
   const game = useGame();
   const turn = useTurn();
   const total = (game.routeLength ?? 10) - 1;
   const links = countLinks(turn.route);
   const progress = goal.progress;
-  const goalText = progress ? (progressShape(progress) === "check" ? (progress.met ? "met" : "not met") : progressText(progress)) : "";
 
   return (
     <div className={`g-ready${goal.routeComplete ? " amber" : ""}`} role="status" aria-live="polite">
-      {goal.routeComplete ? (
-        <span>Route complete, goal not met</span>
-      ) : (
-        <>
-          <span>
-            Route {links} of {total} links
-          </span>
-          <span aria-hidden="true">·</span>
-          <span>Goal {progress?.met ? "met" : goalText}</span>
-        </>
-      )}
+      <span>
+        Route {links} of {total} links
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>Goal {progress ? progressText(progress) : ""}</span>
     </div>
   );
 }
@@ -102,48 +96,50 @@ export function GoalPanelBody({ noLookIn }: { noLookIn?: boolean }) {
   );
 }
 
-/** Desktop: the Goal glass panel in the right stack. */
-export function GoalPanel() {
+/** Collapsed: the goal on one line, with its progress in words ("2 of 3"). */
+function GoalSummary() {
   const game = useGame();
-  if (!game.goalsOn) return null;
+  const goal = game.me?.goal;
+  if (game.gameState === GameState.Finished) return <span className="fp-txt">Everyone's goals</span>;
+  if (!goal) return <span className="fp-txt">🎒 Pack your guidebook</span>;
+  const progress = goal.progress;
   return (
-    <section className="glass d-goal" aria-labelledby="goal-panel-title">
-      <h3 id="goal-panel-title" className="g-head">
-        {game.gameState === GameState.Finished ? "Goals" : "Your goal"}
-      </h3>
-      <GoalPanelBody />
-    </section>
+    <span className={`g-sum${goal.routeComplete ? " amber" : ""}`} style={{ "--fam": FAMILY_COLOR[goal.family] } as CSSProperties}>
+      <span aria-hidden="true">{goal.icon}</span>
+      <span className="fp-txt">{goal.title}</span>
+      {progress && <span className="g-sum-prog">{progressText(progress)}</span>}
+    </span>
   );
 }
 
-/** Half desktop: the goal as a chip under the piles, opening the compact card in a popover. */
-export function GoalChipPanel() {
-  const game = useGame();
-  const [open, setOpen] = useState(false);
-  const goal = game.me?.goal;
-  if (!game.goalsOn) return null;
+type PanelProps = {
+  open: boolean;
+  onToggle(): void;
+  /** `d-goal` in desktop's right stack, `h-goal` in half desktop's. */
+  className: string;
+};
 
+/** Desktop and half desktop: the Goal glass panel, collapsible like Activity. Expands downward, so it collapses up. */
+export function GoalPanel({ open, onToggle, className }: PanelProps) {
+  const game = useGame();
+  if (!game.goalsOn) return null;
   const finished = game.gameState === GameState.Finished;
   return (
-    <section className="glass h-goal">
-      <button type="button" className="g-chip-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {finished ? (
-          <span>🎯 Everyone's goals</span>
-        ) : goal ? (
-          <>
-            <GoalCard goal={goal} variant="chip" />
-            <span className="g-chip-title">{goal.title}</span>
-            {goal.routeComplete && <span className="g-amber-note">route complete, goal not met</span>}
-          </>
-        ) : (
-          <span>🎒 Pack your guidebook</span>
+    <section className={`glass ${className}${open ? " open" : ""}`} aria-labelledby={`${className}-title`}>
+      <div className="fp-head" onClick={onToggle}>
+        <h3 id={`${className}-title`} className="fp-title">
+          {finished ? "Goals" : "Your goal"}
+        </h3>
+        {!open && (
+          <span className="fp-last">
+            <GoalSummary />
+          </span>
         )}
-      </button>
-      {open && (
-        <div className="g-pop">
-          <GoalPanelBody noLookIn={false} />
-        </div>
-      )}
+        <span className="g-toggle">
+          <CollapseToggle open={open} direction="up" onToggle={onToggle} label="goal" size="sm" />
+        </span>
+      </div>
+      {open && <GoalPanelBody />}
     </section>
   );
 }

@@ -61,7 +61,7 @@ export function DesktopGameLayout() {
               <HandHint variant="full" />
             </div>
           </GlassPanel>
-          <GoalPanel />
+          <GoalPanel className="d-goal" open={prefs.goalOpen} onToggle={() => setPref("goalOpen", !prefs.goalOpen)} />
           <GlassPanel className="d-activity">
             <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} />
           </GlassPanel>

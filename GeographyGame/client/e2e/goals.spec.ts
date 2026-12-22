@@ -34,7 +34,13 @@ const CARS = goal("cars", "Trade", "🚗", "Motor Show", "5 places exporting car
 const POCKET = goal("pocket", "Land", "🔍", "Small Wonders", "2 places under 30,000 km²", 42, "Land → Area");
 const OFFER = [CITY, CARS, POCKET];
 
-const hand = (extra: Partial<PlayerHand>): PlayerHand => ({ tileSet: Array(10).fill(null), tileInHand: null, nextActionTypes: [], slots: null, ...extra });
+const hand = (extra: Partial<PlayerHand>): PlayerHand => ({
+  tileSet: Array(10).fill(null),
+  tileInHand: null,
+  nextActionTypes: [],
+  slots: null,
+  ...extra,
+});
 
 /** A Europe game with goal cards, in play: this browser's player in the first seat, Ash in the second. */
 function goalGame(fake: FakeApi, me: FakeUser, mine: Partial<PlayerHand>, ash: Partial<PlayerHand> = {}) {
@@ -121,7 +127,9 @@ test.describe("goal cards", () => {
     await playAs(rowan);
     await page.goto(`/${game.id}`);
 
-    await expect(page.locator(".d-goal").getByRole("status")).toHaveText("Route complete, goal not met");
+    const goalStatus = page.locator(".d-goal").getByRole("status");
+    await expect(goalStatus).toHaveText("Route 9 of 9 links·Goal 2 of 3");
+    await expect(goalStatus).toHaveClass(/amber/);
     await expect(status(page)).toHaveText("Your route is complete, but it doesn't meet your goal yet. Draw, and keep working on it.");
     await expect(page.locator(".tile .gdot")).toHaveCount(2);
     await expect(page.locator(".d-goal")).toContainText("Belgium, Netherlands");
@@ -130,6 +138,15 @@ test.describe("goal cards", () => {
     await page.locator(".d-goal .g-compact").hover();
     await expect(page.locator(".tile.goal-hl")).toHaveCount(2);
     await shot(page, "in-game-desktop");
+
+    // it collapses to one line, like Activity, and stays that way
+    await page.getByRole("button", { name: "Collapse goal" }).click();
+    await expect(page.locator(".d-goal .g-compact")).toBeHidden();
+    await expect(page.locator(".d-goal .g-sum")).toContainText("City Lights");
+    await expect(page.locator(".d-goal .g-sum")).toContainText("2 of 3");
+    await shot(page, "in-game-desktop-collapsed");
+    await page.reload();
+    await expect(page.locator(".d-goal .g-sum")).toBeVisible();
   });
 
   test("once the game is won, everyone's goals are shown", async ({ page, fake, playAs }) => {
@@ -157,7 +174,7 @@ test.describe("goal cards", () => {
     await shot(page, "game-over-desktop");
   });
 
-  test("half desktop shows the goal as a chip that opens the card", async ({ page, fake, playAs }) => {
+  test("half desktop shows the goal in a panel that collapses to one line", async ({ page, fake, playAs }) => {
     await page.setViewportSize({ width: 960, height: 760 });
     const rowan = fake.guest("Rowan");
     const kept: Goal = { ...CITY, progress: { met: false, have: 2, need: 3, counting: ["BEL", "NLD"] } };
@@ -165,11 +182,18 @@ test.describe("goal cards", () => {
     await playAs(rowan);
     await page.goto(`/${game.id}`);
 
-    const chip = page.locator(".h-goal .g-chip-btn");
-    await expect(chip).toContainText("City Lights");
-    await chip.click();
-    await expect(page.locator(".g-pop")).toContainText("3 places over 80% urban");
+    const panel = page.locator(".h-goal");
+    await expect(panel).toContainText("3 places over 80% urban");
+    await expect(panel.getByRole("status")).toHaveText("Route 9 of 9 links·Goal 2 of 3");
+    // the card's title shows once: in the card, not again above it
+    await expect(panel.getByText("City Lights")).toHaveCount(1);
     await shot(page, "in-game-half");
+
+    await page.getByRole("button", { name: "Collapse goal" }).click();
+    await expect(panel.locator(".g-compact")).toBeHidden();
+    await expect(panel.locator(".g-sum")).toContainText("City Lights");
+    await expect(panel.locator(".g-sum")).toContainText("2 of 3");
+    await shot(page, "in-game-half-collapsed");
   });
 
   test("half desktop picker @half", async ({ page, fake, playAs }) => {
@@ -201,7 +225,10 @@ test.describe("goal cards on a phone @phone", () => {
     // the closed sheet's peek ends with the goal chip; the Goal tab holds the card
     await expect(page.locator(".mob-peek .g-chip")).toBeVisible();
     await page.getByRole("button", { name: "Goal" }).click();
-    await page.getByRole("button", { name: /Expand sheet/ }).first().click();
+    await page
+      .getByRole("button", { name: /Expand sheet/ })
+      .first()
+      .click();
     await expect(page.locator(".sheet")).toContainText("3 places over 80% urban");
     await expect(page.locator(".sheet [role=status]").last()).toHaveText("Route 9 of 9 links·Goal 2 of 3");
     await shot(page, "in-game-phone");

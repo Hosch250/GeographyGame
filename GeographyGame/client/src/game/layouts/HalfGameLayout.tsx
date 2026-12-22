@@ -6,7 +6,7 @@ import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
 import { MapModeControl } from "../map/MapModeControl";
 import { GuideLink } from "../primitives/GuideLink";
-import { GoalChipPanel } from "../goals/GoalPanel";
+import { GoalPanel } from "../goals/GoalPanel";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
 import { PlayerList } from "../players/PlayerList";
@@ -57,7 +57,7 @@ export function HalfGameLayout() {
               <div className="pile-lbl">In hand</div>
             </div>
           </GlassPanel>
-          <GoalChipPanel />
+          <GoalPanel className="h-goal" open={prefs.goalOpen} onToggle={() => setPref("goalOpen", !prefs.goalOpen)} />
           {prefs.routePos === "left" && feed}
         </div>
 
