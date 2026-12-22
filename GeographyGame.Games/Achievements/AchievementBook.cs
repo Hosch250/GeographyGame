@@ -41,15 +41,13 @@ public sealed partial class AchievementBook
     public const int DebatedNeed = 3;
 
     /// <summary>
-    /// Places whose location is debated, by Grand Tour id and tile code, for Where exactly?. Hannibal's come from the
-    /// <c>debated</c> notes in tools/decks/routes/hannibal.mjs; the Ten Thousand's are the stops Xenophon names that
-    /// have never been pinned down.
+    /// Places whose location is debated, by Grand Tour id and tile code, for Where exactly?: the routes with at least
+    /// <see cref="DebatedNeed"/> of them. They come from the <c>where: true</c> entries in each route module's
+    /// <c>history</c> (tools/decks/routes/export-debated.mjs writes AchievementBook.Debated.cs).
     /// </summary>
-    public static readonly IReadOnlyDictionary<string, IReadOnlySet<string>> Debated = new Dictionary<string, IReadOnlySet<string>>
-    {
-        ["hannibal"] = new HashSet<string> { "SIL", "EBR", "HAN", "PYR", "RHO", "ISL", "AMB", "WHI", "TOP", "TAU", "TIC" },
-        ["tenthousand"] = new HashSet<string> { "TYR", "THP", "CUN", "TAO", "GYM", "THE" },
-    };
+    public static readonly IReadOnlyDictionary<string, IReadOnlySet<string>> Debated = AllDebated()
+        .Where(e => e.Value.Count >= DebatedNeed)
+        .ToDictionary(e => e.Key, e => (IReadOnlySet<string>)e.Value);
 
     private readonly List<AchievementEarned> earned = [];
     private readonly Dictionary<string, AchievementProgress> progress = [];

@@ -29,7 +29,7 @@ export const provinces = [
   ['ARC', 'Arcadia', 2, 'Tegea and Mantinea', 'Arcadia'],
   ['AGS', 'Argolis', 1, 'Argos', 'Argolis'],
   ['LAC', 'Laconia', 2, 'Sparta', 'Laconia'],
-  ['MES', 'Messenia', 1, '', 'Messenia, ruled by Sparta'],
+  ['MES', 'Messenia', 1, '', 'Messenia, ruled by Sparta', 'Its people, the helots, farmed the land for Spartan masters and revolted whenever they could.'],
   ['AIG', 'Aegina', 1, 'Aegina', 'Aegina'],
   ['CRC', 'Corcyra', 1, 'Corcyra', 'Corfu'],
   ['CYC', 'The Cyclades', 2, 'Delos', 'the Cyclades'],

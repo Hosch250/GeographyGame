@@ -64,6 +64,67 @@ export const weather = [
   ['~AVA', 'Avalanche in the Tian Shan', 6],
 ];
 
+export const icons = {
+  DXS: '🛕', WMK: '🧺', ZQM: '🚪', BAN: '🚫', SUT: '📜', DRM: '⛰️', PGD: '🛕', EST: '🧺', KGG: '🚪', LZH: '🛣️',
+  KNG: '👑', LEC: '🗣️', HNG: '🍚', GFT: '🎁', BZK: '🛕', FLM: '🔥', KRZ: '💧', GRP: '🍇', YMN: '🚧', KCH: '🛣️',
+  KHG: '👑', FRE: '🔥', SGD: '🐫', AFR: '🏰', PPR: '📜', RLC: '🛕', IRG: '🌳', IRN: '🚪', TRM: '⛴️', BLK: '🏛️',
+  SLB: '🙏', LBR: '📚', TMP: '🛕', DBT: '🗣️', BDG: '🌳', RJG: '⛰️', PTL: '🧱', HRS: '👑', GNG: '🌊', KNJ: '🛣️',
+  $GBI: '🏜️', $HXI: '🛣️', $TSH: '🏔️', $ISK: '🌊', $HKS: '🏔️', $GND: '🛕', '~SAN': '🌪️', '~AVA': '🏔️',
+};
+
+// For the Guidebook. The monk Xuanzang left China in 629 against an imperial ban and came back in 645 with 657
+// scriptures. His Records of the Western Regions and his disciple Huili's Life of Xuanzang tell the story.
+export const history = {
+  DXS: { now: 'Xi\'an, China', src: 'Huili, Life of Xuanzang', text: 'Chang\'an\'s great Buddhist monasteries, where Xuanzang studied and grew dissatisfied with the translations he had.' },
+  WMK: { now: 'Xi\'an, China', src: 'Xiong, Sui-Tang Chang\'an', text: 'The market where caravans from the west arrived.' },
+  ZQM: { now: 'Xi\'an, China', src: 'Xiong, Sui-Tang Chang\'an', text: 'The main southern gate of the imperial city.' },
+  BAN: { now: 'Xi\'an, China', src: 'Huili, Life of Xuanzang', text: 'The new Tang dynasty forbade travel abroad. Xuanzang\'s request was refused, so he left in secret.' },
+  SUT: { now: 'Xi\'an, China', src: 'Huili, Life of Xuanzang', text: 'He wanted the full texts of the Yogacara teachings from India.' },
+  DRM: { now: 'Xi\'an, China', src: 'Huili, Life of Xuanzang', text: 'He dreamt of crossing a great sea on stone lotus flowers to the world mountain, Sumeru.' },
+  PGD: { now: 'Xi\'an, China', src: 'Huili, Life of Xuanzang', text: 'The pagoda was built in 652 to hold the scriptures he brought back.' },
+  EST: { now: 'Xi\'an, China', src: 'Xiong, Sui-Tang Chang\'an', text: 'The East Market.' },
+  KGG: { now: 'Xi\'an, China', src: 'Xiong, Sui-Tang Chang\'an', text: 'The city gate to the western road.' },
+  LZH: { now: 'Wuwei, China', src: 'Huili, Life of Xuanzang', text: 'Liangzhou\'s governor ordered him back; friends smuggled him on.' },
+  KNG: { now: 'Gaochang ruins, Turpan, China', src: 'Huili, Life of Xuanzang', text: 'King Qu Wentai of Gaochang, a devout Buddhist, wanted Xuanzang to stay as his teacher.' },
+  LEC: { now: 'Gaochang ruins, Turpan, China', src: 'Huili, Life of Xuanzang', text: 'He agreed to lecture for a month before going on.' },
+  HNG: { now: 'Gaochang ruins, Turpan, China', src: 'Huili, Life of Xuanzang', text: 'When the king would not let him go, Xuanzang refused food for three days until he relented.' },
+  GFT: { now: 'Gaochang ruins, Turpan, China', src: 'Huili, Life of Xuanzang', text: 'The king gave him gold, silk, horses, servants and letters to 24 kings on the road.' },
+  BZK: { now: 'Turpan, China', src: 'Hansen, The Silk Road', text: 'Buddhist caves in a gorge near Gaochang.' },
+  FLM: { now: 'Turpan, China', src: 'Hansen, The Silk Road', text: 'Red sandstone hills shimmering in the heat, later famous from the novel Journey to the West.' },
+  KRZ: { now: 'Turpan, China', src: 'Hansen, The Silk Road', text: 'Underground channels carried water from the mountains.', debated: 'When the karez wells were first dug is debated.' },
+  GRP: { now: 'Turpan, China', src: 'Hansen, The Silk Road', text: 'Turpan\'s grapes and raisins were famous.' },
+  YMN: { now: 'Near Guazhou, China', src: 'Huili, Life of Xuanzang', text: 'He slipped past five watchtowers at night, almost shot by an archer at the first.' },
+  KCH: { now: 'Kuqa, China', src: 'Records of the Western Regions, book 1', text: 'A Buddhist kingdom famous for music.' },
+  KHG: { now: 'Near Tokmok, Kyrgyzstan', src: 'Huili, Life of Xuanzang', text: 'The khagan of the Western Turks received him in a tent of gold brocade near Lake Issyk Kul and gave him safe conduct.' },
+  FRE: { now: 'Samarkand, Uzbekistan', src: 'Records of the Western Regions, book 1', text: 'The people of Samarkand worshipped fire.' },
+  SGD: { now: 'Samarkand, Uzbekistan', src: 'de la Vaissière, Sogdian Traders', text: 'Sogdian merchants ran the trade of the Silk Road.' },
+  AFR: { now: 'Samarkand, Uzbekistan', src: 'de la Vaissière, Sogdian Traders', text: 'The hill of old Samarkand.' },
+  PPR: { now: 'Samarkand, Uzbekistan', src: 'de la Vaissière, Sogdian Traders', text: 'Chinese silk and paper passed west through Sogdiana.' },
+  RLC: { now: 'Samarkand, Uzbekistan', src: 'Huili, Life of Xuanzang', text: 'Two Buddhist halls stood empty. Locals chased Xuanzang\'s novices away with fire, until he won the king over.' },
+  IRG: { now: 'Zarafshan valley, Uzbekistan', src: 'Records of the Western Regions, book 1', text: 'A fertile land of trees and gardens.' },
+  IRN: { now: 'Derbent pass, Uzbekistan', src: 'Records of the Western Regions, book 1', text: 'A narrow pass between cliffs, once closed with iron-clad gates.' },
+  TRM: { now: 'Termez, Uzbekistan', src: 'Records of the Western Regions, book 1', text: 'A Buddhist city on the Oxus.' },
+  BLK: { now: 'Balkh, Afghanistan', src: 'Records of the Western Regions, book 1', text: 'The "little Rajagriha", with the great Nava Vihara monastery.' },
+  SLB: { now: 'Nalanda, India', src: 'Huili, Life of Xuanzang', text: 'The aged abbot Shilabhadra, who had waited, he said, for a monk from China, taught him for years.' },
+  LBR: { now: 'Nalanda, India', src: 'Huili, Life of Xuanzang', text: 'Thousands of monks studied at the greatest Buddhist university in India.' },
+  TMP: { now: 'Nalanda, India', src: 'Huili, Life of Xuanzang', text: 'Towers rose into the morning mist.' },
+  DBT: { now: 'Kannauj, India', src: 'Huili, Life of Xuanzang', text: 'At a great assembly at Kanauj in 643, no one could refute Xuanzang in 18 days of debate.' },
+  BDG: { now: 'Bodh Gaya, India', src: 'Records of the Western Regions, book 8', text: 'The tree where the Buddha found enlightenment. Xuanzang wept.' },
+  RJG: { now: 'Rajgir, India', src: 'Records of the Western Regions, book 9', text: 'The hill where the Buddha preached.' },
+  PTL: { now: 'Patna, India', src: 'Records of the Western Regions, book 8', text: 'The old Mauryan capital, now ruins.' },
+  HRS: { now: 'Kannauj, India', src: 'Huili, Life of Xuanzang', text: 'King Harsha, ruler of northern India, honoured Xuanzang.' },
+  GNG: { now: 'The Ganges, India', src: 'Huili, Life of Xuanzang', text: 'River pirates seized Xuanzang to sacrifice him; a sudden storm frightened them into letting him go.' },
+  KNJ: { now: 'Kannauj, India', src: 'Records of the Western Regions, book 5', text: 'Harsha\'s capital.' },
+  $GBI: { src: 'Huili, Life of Xuanzang', text: 'Alone in the desert he spilled his water bag and went four nights and five days without water before his horse found a spring.' },
+  $HXI: { src: 'Huili, Life of Xuanzang', text: 'West along the corridor between the mountains and the desert.' },
+  $TSH: { src: 'Huili, Life of Xuanzang', text: 'Crossing the icy pass took seven days; many of his party froze to death.' },
+  $ISK: { src: 'Records of the Western Regions, book 1', text: 'The "hot sea", a great lake that never freezes.' },
+  $HKS: { src: 'Records of the Western Regions, book 1', text: 'Over the mountains past the giant Buddhas of Bamiyan.' },
+  $GND: { src: 'Records of the Western Regions, books 2–3', text: 'Through Gandhara, where Buddhism was fading, to Kashmir, where he studied for two years.' },
+  '~SAN': { src: 'Huili, Life of Xuanzang', text: 'Sand storms in the desert, with spirits, he wrote. It locks day 3 until the next turn of whoever drew it.' },
+  '~AVA': { src: 'Huili, Life of Xuanzang', text: 'Ice and avalanches in the Tian Shan. It locks day 6 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

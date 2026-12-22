@@ -84,6 +84,63 @@ export const weather = [
 
 export const links = [];
 
+export const icons = {
+  FKG: '🛖', SNJ: '👋', KUS: '🏘️', MRO: '⛩️', NIK: '⛩️', URA: '💧', KRB: '🏘️', SSS: '🪨', UNG: '🛕', SRK: '🚧',
+  SKG: '🌾', SNB: '🪨', SND: '🏯', TSB: '🪨', SHG: '⛩️', MTS: '🏝️', ISH: '⚓', HRZ: '🏯', TKD: '🌾',
+  SHT: '🚧', OBN: '🌸', RSS: '🛕', CCD: '🦗', MGM: '🌊', HAG: '⛰️', GSN: '🏔️', SKT: '⚓', KSK: '🏝️',
+  SDO: '🌌', ICH: '🌙', KNZ: '🏯', KMT: '🪖', YMN: '♨️', EIH: '🛕', TRG: '🌕', OGK: '🏘️', ISE: '⛩️',
+  HKU: '📝', INN: '🛏️', RNG: '📜', $HRS: '🐎', $BOT: '🛶', '~RNY': '🌧️', '~HEA': '☀️',
+};
+
+// For the Guidebook. In 1689 the poet Matsuo Bashō and his companion Sora walked for five months through northern
+// Honshu. Poems are given in plain English versions.
+export const history = {
+  FKG: { now: 'Kōtō, Tokyo, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Bashō sold his hut by the river before setting out.' },
+  SNJ: { now: 'Senju, Tokyo, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Friends saw him off by boat to Senju in spring 1689. He wrote of birds crying and fish with tears in their eyes.' },
+  KUS: { now: 'Sōka, Saitama, Japan', src: 'Bashō, Oku no Hosomichi', text: 'The first night, already burdened by gifts he could not throw away.' },
+  MRO: { now: 'Tochigi, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A shrine famous in poetry for its smoke.' },
+  NIK: { now: 'Nikkō, Japan', src: 'Bashō, Oku no Hosomichi', text: '"How awe-inspiring: on the green leaves, the young leaves, the light of the sun."' },
+  URA: { now: 'Nikkō, Japan', src: 'Bashō, Oku no Hosomichi', text: 'The "see from behind" falls, where you can walk behind the water.' },
+  KRB: { now: 'Ōtawara, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Bashō stayed nearly two weeks with friends here.' },
+  SSS: { now: 'Nasu, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A rock said to be a fox spirit, giving off poison so strong dead bees and butterflies covered the sand.' },
+  UNG: { now: 'Ōtawara, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A mountain temple where Bashō\'s Zen teacher Butchō had lived as a hermit.' },
+  SRK: { now: 'Shirakawa, Japan', src: 'Bashō, Oku no Hosomichi', text: 'The old barrier into the north, long gone, famous in poetry.' },
+  SKG: { now: 'Sukagawa, Japan', src: 'Bashō, Oku no Hosomichi', text: '"The beginning of poetry: a rice-planting song in the deep north."' },
+  SNB: { now: 'Fukushima, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A stone once used to dye cloth, half buried. Villagers had pushed it over.' },
+  SND: { now: 'Sendai, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A painter gave Bashō straw sandals with blue cords.' },
+  TSB: { now: 'Tagajō, Japan', src: 'Bashō, Oku no Hosomichi', text: 'An 8th-century stone carved with the distances to the capital. Bashō wept to see it.' },
+  SHG: { now: 'Shiogama, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A shrine by the bay.' },
+  MTS: { now: 'Matsushima, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Pine-covered islands in a bay. Bashō found it so beautiful he wrote no poem there.' },
+  ISH: { now: 'Ishinomaki, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Bashō got lost and ended up at this busy port.' },
+  HRZ: { now: 'Hiraizumi, Japan', src: 'Bashō, Oku no Hosomichi', text: 'The capital of the Fujiwara lords, destroyed 500 years before. Only the golden hall survived.' },
+  TKD: { now: 'Hiraizumi, Japan', src: 'Bashō, Oku no Hosomichi', text: '"Summer grasses: all that remains of warriors\' dreams."' },
+  SHT: { now: 'Ōsaki, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A guardhouse where Bashō spent three rainy days: "Fleas, lice, a horse pissing by my pillow."' },
+  OBN: { now: 'Obanazawa, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A rich safflower merchant, Seifū, made Bashō welcome.' },
+  RSS: { now: 'Yamadera, Yamagata, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A temple of halls on a crag.' },
+  CCD: { now: 'Yamadera, Yamagata, Japan', src: 'Bashō, Oku no Hosomichi', text: '"Stillness: seeping into the rocks, the voice of the cicadas."' },
+  MGM: { now: 'Yamagata, Japan', src: 'Bashō, Oku no Hosomichi', text: '"Gathering the rains of May: how swift it is, the Mogami river."' },
+  HAG: { now: 'Tsuruoka, Japan', src: 'Bashō, Oku no Hosomichi', text: 'One of the three holy mountains of Dewa, home of mountain ascetics.' },
+  GSN: { now: 'Yamagata, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Bashō climbed through cloud and snow to the summit.' },
+  SKT: { now: 'Sakata, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A port at the Mogami\'s mouth.' },
+  KSK: { now: 'Nikaho, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A lagoon of islands, Bashō wrote, like Matsushima but sad. An earthquake raised it into land in 1804.' },
+  SDO: { now: 'Izumozaki, Japan', src: 'Bashō, Oku no Hosomichi', text: '"Rough sea: stretching out toward Sado, the River of Heaven."' },
+  ICH: { now: 'Itoigawa, Japan', src: 'Bashō, Oku no Hosomichi', text: '"Under one roof, courtesans too were sleeping: bush clover and the moon."' },
+  KNZ: { now: 'Kanazawa, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Bashō came to meet a young poet and found he had died the winter before.' },
+  KMT: { now: 'Komatsu, Japan', src: 'Bashō, Oku no Hosomichi', text: 'A shrine kept the helmet of Sanemori, an old warrior who dyed his hair black to fight: "How pitiful: beneath the helmet, a cricket."' },
+  YMN: { now: 'Kaga, Japan', src: 'Bashō, Oku no Hosomichi', text: 'At this hot spring Sora fell ill and went on ahead, leaving Bashō alone.' },
+  EIH: { now: 'Eiheiji, Fukui, Japan', src: 'Bashō, Oku no Hosomichi', text: 'The great Zen temple founded by Dōgen.' },
+  TRG: { now: 'Tsuruga, Japan', src: 'Bashō, Oku no Hosomichi', text: 'Bashō hoped for the harvest moon. It rained.' },
+  OGK: { now: 'Ōgaki, Japan', src: 'Bashō, Oku no Hosomichi', text: 'The journey ended here among friends, five months and some 2,400 km after it began.' },
+  ISE: { now: 'Ise, Japan', src: 'Bashō, Oku no Hosomichi', text: 'He set off again at once, by boat, to see the Ise shrine\'s rebuilding.' },
+  HKU: { src: 'Bashō, Oku no Hosomichi', text: 'Bashō\'s travel diary mixes prose with short poems.' },
+  INN: { src: 'Bashō, Oku no Hosomichi', text: 'Many nights were spent in poor inns or farmhouses.' },
+  RNG: { src: 'Bashō, Oku no Hosomichi', text: 'Poets met to compose linked verse, taking turns.' },
+  $HRS: { src: 'Bashō, Oku no Hosomichi', text: 'On the Nasu moor a farmer lent Bashō a horse; two children ran after it.' },
+  $BOT: { src: 'Bashō, Oku no Hosomichi', text: 'Bashō rode a boat down the Mogami.' },
+  '~RNY': { src: 'Bashō, Oku no Hosomichi', text: 'The rains of early summer. It locks day 2 until the next turn of whoever drew it.' },
+  '~HEA': { src: 'Bashō, Oku no Hosomichi', text: 'Midsummer heat on the Japan Sea coast. It locks day 5 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

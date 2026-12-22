@@ -65,6 +65,67 @@ export const weather = [
   ['~SNO', 'Snow on the Alps', 6],
 ];
 
+export const icons = {
+  BCH: '🟠', NET: '🎣', AES: '🏘️', LAG: '🌊', TRD: '🪙', FIR: '🔥', SAC: '🌳', SPT: '🏖️', VIS: '🌊', CMP: '⛺',
+  LGN: '🏰', AMP: '🏟️', BAT: '♨️', MRK: '🧺', GOV: '🏛️', TMP: '🛕', TAV: '🍷', FLT: '🚢', DNB: '⚓', GTE: '🚪',
+  WRK: '💍', FOR: '🏛️', RPT: '⚓', GLS: '🫙', HRB: '📦', VIL: '🏡', THR: '🎭', NEC: '🪦', VPO: '🛣️', PRT: '⚓',
+  FRM: '🏛️', PAL: '👑', CIR: '🏇', GMS: '⚔️', SPS: '🛍️', BTH: '♨️', BAN: '🍷', PAN: '🛕', OST: '⚓', FLM: '🚪',
+  $AMB: '🛣️', $MOR: '⛰️', $NOR: '🏔️', $EMO: '🛣️', $ADR: '⛵', $FLA: '🛣️', '~STM': '🌊', '~SNO': '❄️',
+};
+
+// For the Guidebook. Pliny tells how, under Nero, a Roman knight went to the Baltic for amber; Tacitus describes the
+// people who gathered it.
+export const history = {
+  BCH: { now: 'Sambia, Kaliningrad, Russia', src: 'Tacitus, Germania 45', text: 'The Aestii gathered amber, which they called glaesum, in the shallows and on the shore.' },
+  NET: { now: 'Sambia, Kaliningrad, Russia', src: 'Tacitus, Germania 45; Pliny, Natural History 37.42', text: 'Storms threw amber up on the beach; it was also scooped from the surf.' },
+  AES: { now: 'Kaliningrad region, Russia', src: 'Tacitus, Germania 45', text: 'A people who farmed more patiently than other Germans, Tacitus says, and wore boar emblems.' },
+  LAG: { now: 'Vistula Lagoon, Poland–Russia', src: 'Pliny, Natural History 37', text: 'A coastal lagoon behind the amber shore.' },
+  TRD: { now: 'Kaliningrad region, Russia', src: 'Tacitus, Germania 45', text: 'They sold it raw and were amazed at the price they got. Roman coins and bronzes turn up in local graves.' },
+  FIR: { now: 'Kaliningrad region, Russia', src: 'Tacitus, Germania 45', text: 'Amber burns like a torch with a smoky, scented flame.' },
+  SAC: { now: 'Kaliningrad region, Russia', src: 'Tacitus, Germania 45', text: 'The Aestii worshipped the mother of the gods.' },
+  SPT: { now: 'Vistula Spit, Poland–Russia', src: 'Pliny, Natural History 4', text: 'A long spit of dunes along the coast.' },
+  VIS: { now: 'Vistula delta, Poland', src: 'Pliny, Natural History 4', text: 'The Vistula, which Pliny names as a boundary of Germania.' },
+  CMP: { now: 'Northern Poland', src: 'Pliny, Natural History 37.45', text: 'The knight toured the markets and the coast, buying.' },
+  LGN: { now: 'Petronell-Carnuntum, Austria', src: 'Pliny, Natural History 37.45', text: 'A legionary fortress on the Danube, about 600 Roman miles from the amber coast, Pliny says.' },
+  AMP: { now: 'Petronell-Carnuntum, Austria', src: 'Jobst, Carnuntum', text: 'An arena for the legion. Its stone form came later.' },
+  BAT: { now: 'Petronell-Carnuntum, Austria', src: 'Jobst, Carnuntum', text: 'Baths, rebuilt grandly as the town grew.' },
+  MRK: { now: 'Petronell-Carnuntum, Austria', src: 'Pliny, Natural History 37.45', text: 'Amber reached the Danube here on its way south.' },
+  GOV: { now: 'Petronell-Carnuntum, Austria', src: 'Jobst, Carnuntum', text: 'Carnuntum would become a provincial capital in the 100s. In 60 it was a camp.' },
+  TMP: { now: 'Petronell-Carnuntum, Austria', src: 'Jobst, Carnuntum', text: 'A temple to Jupiter, rebuilt on a hill later.' },
+  TAV: { now: 'Petronell-Carnuntum, Austria', src: 'Jobst, Carnuntum', text: 'Soldiers\' wine shops outside the camp.' },
+  FLT: { now: 'Danube, Austria', src: 'Tacitus, Histories 2.83', text: 'Roman river fleets patrolled the Danube frontier.' },
+  DNB: { now: 'Petronell-Carnuntum, Austria', src: 'Pliny, Natural History 37.45', text: 'The quay on the Danube.' },
+  GTE: { now: 'Petronell-Carnuntum, Austria', src: 'Jobst, Carnuntum', text: 'The road south to Italy.' },
+  WRK: { now: 'Aquileia, Italy', src: 'Pliny, Natural History 37.44', text: 'Aquileia\'s workshops carved amber into rings, flasks and figures sold across the empire.' },
+  FOR: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'A great city and market at the head of the Adriatic.' },
+  RPT: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'A river port reached by ships from the sea.' },
+  GLS: { now: 'Aquileia, Italy', src: 'Pliny, Natural History 36', text: 'Glassmakers blew glass, still a fairly new craft.' },
+  HRB: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'Warehouses for goods going north and south.' },
+  VIL: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'Rich merchants\' houses with mosaics.' },
+  THR: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'A theatre.' },
+  NEC: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'Tombs lined the roads out of town.' },
+  VPO: { now: 'Northern Italy', src: 'Strabo 5.1', text: 'A road across northern Italy.' },
+  PRT: { now: 'Aquileia, Italy', src: 'Strabo 5.1.8', text: 'The sea harbour.' },
+  FRM: { now: 'Rome, Italy', src: 'Suetonius, Nero', text: 'The heart of Rome under Nero.' },
+  PAL: { now: 'Rome, Italy', src: 'Suetonius, Nero 31', text: 'The emperors\' hill. Nero\'s Golden House came after the fire of 64.' },
+  CIR: { now: 'Rome, Italy', src: 'Pliny, Natural History 36', text: 'The great racetrack.' },
+  GMS: { now: 'Rome, Italy', src: 'Pliny, Natural History 37.45', text: 'The knight brought back 13,000 pounds of amber. It studded the nets that guarded the arena, and the weapons and biers for a day of games.' },
+  SPS: { now: 'Rome, Italy', src: 'Martial 9.59', text: 'A colonnade of luxury shops on the Campus Martius.' },
+  BTH: { now: 'Rome, Italy', src: 'Suetonius, Nero 12', text: 'Nero\'s new public baths, dedicated around 62.' },
+  BAN: { now: 'Rome, Italy', src: 'Pliny, Natural History 37', text: 'A small amber figure, Pliny says, cost more than a healthy slave.' },
+  PAN: { now: 'Rome, Italy', src: 'Cassius Dio 53.27', text: 'Agrippa\'s first Pantheon. The dome seen today came under Hadrian.' },
+  OST: { now: 'Ostia, Italy', src: 'Suetonius, Claudius 20', text: 'Rome\'s port at the Tiber mouth.' },
+  FLM: { now: 'Rome, Italy', src: 'Strabo 5.1.11', text: 'The gate where the road from the north entered Rome.' },
+  $AMB: { src: 'Pliny, Natural History 37.45', text: 'The overland route south from the Baltic to the Danube.' },
+  $MOR: { src: 'Pliny, Natural History 37.45', text: 'A low pass through the hills between the Oder and Danube basins.' },
+  $NOR: { src: 'Strabo 5.1.8', text: 'Over the eastern Alps through Noricum.' },
+  $EMO: { src: 'Pliny, Natural History 3', text: 'By the Roman towns on the road to Aquileia.' },
+  $ADR: { src: 'Strabo 5.1.8', text: 'By ship down the Adriatic.' },
+  $FLA: { src: 'Strabo 5.1.11', text: 'The road across the Apennines to Rome.' },
+  '~STM': { src: 'Tacitus, Germania 45', text: 'The storms that threw amber ashore also kept boats in. It locks day 1 until the next turn of whoever drew it.' },
+  '~SNO': { src: 'Strabo 4.6', text: 'Snow on the Alpine roads. It locks day 6 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

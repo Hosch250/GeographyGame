@@ -88,6 +88,65 @@ export const weather = [
 
 export const links = [];
 
+export const icons = {
+  CNT: '⛪', BLS: '🙏', DOV: '⚓', SUM: '🏘️', GSN: '🏘️', TRW: '⛪', ARR: '⛪',
+  LAO: '⛰️', RHM: '⛪', CHA: '⛪', BAR: '🏘️', LNG: '🏰', BES: '⛪', PON: '🏘️',
+  LAU: '⛪', VEV: '🌊', SMA: '⛪', BSB: '🏔️', HSP: '🏠', AOS: '🏛️', IVR: '🏘️',
+  VCL: '⛪', PAV: '👑', PCZ: '🏘️', FID: '⛪', MBR: '⛰️', PTR: '🏘️', LUN: '🏛️',
+  LUC: '✝️', SGM: '🏘️', SIE: '🏘️', SQR: '⛪', BOL: '🌊', VIT: '🏘️', SUT: '🏛️', MGD: '⛰️', SPT: '⛪', PAL: '🧣',
+  HOS: '🏠', ABB: '⛪', REL: '🦴', $CHN: '⛵', $HRS: '🐎', '~SNW': '❄️', '~FLD': '🌊',
+};
+
+// For the Guidebook. In 990 Archbishop Sigeric of Canterbury went to Rome for his pallium and a clerk wrote down the
+// 79 stages of his journey home. The deck walks it the other way, out to Rome.
+export const history = {
+  CNT: { now: 'Canterbury, England', src: 'Sigeric\'s itinerary (British Library, Cotton Tiberius B V)', text: 'Sigeric became archbishop of Canterbury in 990 and set out for Rome.' },
+  BLS: { now: 'Canterbury, England', src: 'Anglo-Saxon Chronicle, 990', text: 'Archbishops travelled to Rome to receive the pallium in person from the pope.' },
+  DOV: { now: 'Dover, England', src: 'Sigeric\'s itinerary', text: 'The crossing to the Continent.' },
+  SUM: { now: 'Wissant area, France', src: 'Sigeric\'s itinerary', text: 'Sumeran, the last stage of the list, on the French coast.', debated: 'Usually placed at Sombre, near Wissant.', where: true },
+  GSN: { now: 'Guînes, France', src: 'Sigeric\'s itinerary', text: 'Gisne, a stage near the coast.' },
+  TRW: { now: 'Thérouanne, France', src: 'Sigeric\'s itinerary', text: 'Teranburh, a bishop\'s city, destroyed in 1553.' },
+  ARR: { now: 'Arras, France', src: 'Sigeric\'s itinerary', text: 'Atherats, a city with the abbey of Saint-Vaast.' },
+  LAO: { now: 'Laon, France', src: 'Sigeric\'s itinerary', text: 'Mundlothuin, a hilltop city, still a seat of the last Carolingian kings.' },
+  RHM: { now: 'Reims, France', src: 'Sigeric\'s itinerary', text: 'Rems, where the kings of France were crowned. Today\'s Gothic cathedral came later.' },
+  CHA: { now: 'Châlons-en-Champagne, France', src: 'Sigeric\'s itinerary', text: 'Chateluns.' },
+  BAR: { now: 'Bar-sur-Aube, France', src: 'Sigeric\'s itinerary', text: 'Bar, a market town of Champagne.' },
+  LNG: { now: 'Langres, France', src: 'Sigeric\'s itinerary', text: 'Langres, a walled city on a ridge.' },
+  BES: { now: 'Besançon, France', src: 'Sigeric\'s itinerary', text: 'Bysiceon, a city in a loop of the Doubs.' },
+  PON: { now: 'Pontarlier, France', src: 'Sigeric\'s itinerary', text: 'Punterlin, below the Jura passes.' },
+  LAU: { now: 'Lausanne, Switzerland', src: 'Sigeric\'s itinerary', text: 'Losanna, a bishop\'s city above Lake Geneva.' },
+  VEV: { now: 'Vevey, Switzerland', src: 'Sigeric\'s itinerary', text: 'Vivaec, on the lake shore.' },
+  SMA: { now: 'Saint-Maurice, Switzerland', src: 'Sigeric\'s itinerary', text: 'Sancte Maurici, an abbey founded in 515 at the shrine of the martyr Maurice.' },
+  BSB: { now: 'Great St Bernard Pass, Switzerland–Italy', src: 'Sigeric\'s itinerary', text: 'Sancte Remei, the stage below the pass the Romans called the Summus Poeninus.' },
+  HSP: { now: 'Great St Bernard Pass, Switzerland–Italy', src: 'Sigeric\'s itinerary', text: 'Travellers sheltered where they could. The famous hospice was founded about 60 years later.' },
+  AOS: { now: 'Aosta, Italy', src: 'Sigeric\'s itinerary', text: 'Agusta, a Roman town with its arch and gates.' },
+  IVR: { now: 'Ivrea, Italy', src: 'Sigeric\'s itinerary', text: 'Everi, where the valley opens on the plain.' },
+  VCL: { now: 'Vercelli, Italy', src: 'Sigeric\'s itinerary', text: 'Vercel, a bishop\'s city.' },
+  PAV: { now: 'Pavia, Italy', src: 'Sigeric\'s itinerary', text: 'Pamphica, the old capital of the kings of Italy.' },
+  PCZ: { now: 'Piacenza, Italy', src: 'Sigeric\'s itinerary', text: 'Placentia, where the road crossed the Po.' },
+  FID: { now: 'Fidenza, Italy', src: 'Sigeric\'s itinerary', text: 'Sancte Domnine, the shrine of a martyr.' },
+  MBR: { now: 'Cisa Pass, Italy', src: 'Sigeric\'s itinerary', text: 'The pass over the Apennines, then called Mons Bardonis.' },
+  PTR: { now: 'Pontremoli, Italy', src: 'Sigeric\'s itinerary', text: 'Puntremel, at the foot of the pass.' },
+  LUN: { now: 'Luni, Italy', src: 'Sigeric\'s itinerary', text: 'Luna, a Roman port city slowly emptying.' },
+  LUC: { now: 'Lucca, Italy', src: 'Sigeric\'s itinerary', text: 'Luca, where pilgrims venerated the Volto Santo, a carved crucifix.' },
+  SGM: { now: 'San Gimignano, Italy', src: 'Sigeric\'s itinerary', text: 'Sce Gemiane, a hill village. Its towers came later.' },
+  SIE: { now: 'Siena, Italy', src: 'Sigeric\'s itinerary', text: 'Seocine, a small hill town.' },
+  SQR: { now: 'San Quirico d\'Orcia, Italy', src: 'Sigeric\'s itinerary', text: 'Sce Quiric.' },
+  BOL: { now: 'Bolsena, Italy', src: 'Sigeric\'s itinerary', text: 'Sancte Cristine, by the volcanic lake.' },
+  VIT: { now: 'Viterbo, Italy', src: 'Sigeric\'s itinerary', text: 'Furcari, near Viterbo.' },
+  SUT: { now: 'Sutri, Italy', src: 'Sigeric\'s itinerary', text: 'Suteria, an Etruscan town on its rock.' },
+  MGD: { now: 'Monte Mario, Rome, Italy', src: 'Sigeric\'s itinerary', text: 'From the hill pilgrims first saw Rome, and called it the Mount of Joy.' },
+  SPT: { now: 'Vatican City', src: 'Sigeric\'s itinerary (the list of Roman churches)', text: 'Sigeric visited 23 churches in two days, starting with the old basilica of Saint Peter.' },
+  PAL: { now: 'Vatican City', src: 'Sigeric\'s itinerary', text: 'Pope John XV gave Sigeric the pallium, a woollen band, and he dined with him.' },
+  HOS: { src: 'Ohler, Medieval Travellers', text: 'Hostels along the road gave pilgrims a bed and food.' },
+  ABB: { src: 'Rule of Saint Benedict, ch. 53', text: 'Monasteries had to receive guests as Christ himself.' },
+  REL: { src: 'Ohler, Medieval Travellers', text: 'Pilgrims prayed at saints\' shrines along the way.' },
+  $CHN: { src: 'Sigeric\'s itinerary', text: 'A ship across the Channel.' },
+  $HRS: { src: 'Ohler, Medieval Travellers', text: 'An archbishop rode, with a retinue.' },
+  '~SNW': { src: 'Ohler, Medieval Travellers', text: 'Snow could close the pass for months. It locks day 4 until the next turn of whoever drew it.' },
+  '~FLD': { src: 'Ohler, Medieval Travellers', text: 'The Po and its tributaries flooded the plain. It locks day 5 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

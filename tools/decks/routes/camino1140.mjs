@@ -81,6 +81,59 @@ export const weather = [
 
 export const links = [];
 
+export const icons = {
+  OST: '🔀', SJP: '🏘️', SOM: '⛰️', CIS: '🏔️', RLD: '✝️', RNC: '🏠', PAM: '🏰', PRN: '🌉', EST: '🍞',
+  SLD: '☠️', LOG: '🌉', NAJ: '👑', SDC: '🐓', OCA: '🌲', BUR: '🏰', HSP: '🏠',
+  FRO: '⛪', CAR: '🏘️', SAH: '⛪', LEO: '👑', ORB: '🌉', AST: '🧱', RAB: '🏘️', FER: '✝️',
+  PON: '🌉', VFR: '⛪', CEB: '🏔️', TRI: '🪨', PTM: '🌉', PAL: '🏘️', LAV: '💧', MGD: '⛰️', SCO: '⛪', PDG: '🗿',
+  HOS: '🏠', SCL: '🐚', BRG: '🌉', $MUL: '🫏', $FRY: '⛴️', '~SNW': '❄️', '~RAN': '🌧️',
+};
+
+// For the Guidebook. Around 1140 the fifth book of the Codex Calixtinus, a guide for pilgrims, described this road.
+export const history = {
+  OST: { now: 'Ostabat-Asme, France', src: 'Codex Calixtinus, book V, ch. 1', text: 'Three of the four French pilgrim roads met near Ostabat before crossing the Pyrenees.' },
+  SJP: { now: 'Saint-Jean-Pied-de-Port, France', src: 'Codex Calixtinus, book V', text: 'The town at the foot of the Cize pass.' },
+  SOM: { now: 'Somport pass, France–Spain', src: 'Codex Calixtinus, book V, ch. 1, 4', text: 'The fourth road crossed by the Somport, past the hospice of Santa Cristina, and joined the rest at Puente la Reina.' },
+  CIS: { now: 'Puerto de Ibañeta, Spain', src: 'Codex Calixtinus, book V, ch. 7', text: 'A climb so high, the guide says, that one seems able to touch the sky.' },
+  RLD: { now: 'Puerto de Ibañeta, Spain', src: 'Codex Calixtinus, book V, ch. 7', text: 'Pilgrims planted crosses where Charlemagne was said to have raised one, and prayed toward Santiago.' },
+  RNC: { now: 'Roncesvalles, Spain', src: 'Codex Calixtinus, book V; Song of Roland', text: 'A hospital for pilgrims founded around 1127, near the pass where legend placed Roland\'s death.' },
+  PAM: { now: 'Pamplona, Spain', src: 'Codex Calixtinus, book V', text: 'The capital of Navarre.' },
+  PRN: { now: 'Puente la Reina, Spain', src: 'Codex Calixtinus, book V, ch. 1', text: 'Where all the roads became one, at a bridge built for pilgrims by a queen.' },
+  EST: { now: 'Estella-Lizarra, Spain', src: 'Codex Calixtinus, book V', text: 'The guide praises it for good bread, excellent wine, meat and fish.' },
+  SLD: { now: 'Near Lorca, Navarre, Spain', src: 'Codex Calixtinus, book V, ch. 6', text: 'The guide warns not to let a horse drink from the Salado: locals waited with knives to skin the dead animals.' },
+  LOG: { now: 'Logroño, Spain', src: 'Codex Calixtinus, book V', text: 'A town at a bridge over the Ebro.' },
+  NAJ: { now: 'Nájera, Spain', src: 'Codex Calixtinus, book V', text: 'An old royal seat of Navarre with a great monastery.' },
+  SDC: { now: 'Santo Domingo de la Calzada, Spain', src: 'Codex Calixtinus, book V, ch. 5', text: 'The hermit Domingo built a road and bridge here for pilgrims. The legend of a roast cock that crowed came later.' },
+  OCA: { now: 'Montes de Oca, Spain', src: 'Codex Calixtinus, book V', text: 'Wooded hills feared for robbers.' },
+  BUR: { now: 'Burgos, Spain', src: 'Codex Calixtinus, book V', text: 'A royal city of Castile. Its Gothic cathedral came a century later.' },
+  HSP: { now: 'Burgos, Spain', src: 'Codex Calixtinus, book V', text: 'Burgos had pilgrims\' hospitals. The great Hospital del Rey was founded in 1195.' },
+  FRO: { now: 'Frómista, Spain', src: 'Codex Calixtinus, book V', text: 'A town with the Romanesque church of San Martín, built in 1066.' },
+  CAR: { now: 'Carrión de los Condes, Spain', src: 'Codex Calixtinus, book V', text: 'A busy town, the guide says, rich in bread, wine and meat.' },
+  SAH: { now: 'Sahagún, Spain', src: 'Codex Calixtinus, book V', text: 'A rich town with a powerful Cluniac abbey.' },
+  LEO: { now: 'León, Spain', src: 'Codex Calixtinus, book V, ch. 8', text: 'The royal city, where pilgrims visited Saint Isidore\'s relics.' },
+  ORB: { now: 'Hospital de Órbigo, Spain', src: 'Codex Calixtinus, book V', text: 'A long bridge across the river Órbigo.' },
+  AST: { now: 'Astorga, Spain', src: 'Codex Calixtinus, book V', text: 'A Roman walled town on the edge of the mountains.' },
+  RAB: { now: 'Rabanal del Camino, Spain', src: 'Codex Calixtinus, book V, ch. 2', text: 'The guide ends a stage at Rabanal, "the captive".' },
+  FER: { now: 'Foncebadón, Spain', src: 'Tradition', text: 'Pilgrims leave a stone at the foot of an iron cross on a pole.', debated: 'How old the custom is is unknown.' },
+  PON: { now: 'Ponferrada, Spain', src: 'Codex Calixtinus, book V', text: 'Named for an iron-reinforced bridge built for pilgrims at the end of the 1000s.' },
+  VFR: { now: 'Villafranca del Bierzo, Spain', src: 'Codex Calixtinus, book V', text: 'A town of French settlers.' },
+  CEB: { now: 'O Cebreiro, Spain', src: 'Codex Calixtinus, book V', text: 'A hospice at the top of the pass into Galicia.' },
+  TRI: { now: 'Triacastela, Spain', src: 'Codex Calixtinus, book V, ch. 6', text: 'Pilgrims took a stone of limestone here and carried it to the kilns at Castañeda, to make lime for the cathedral.' },
+  PTM: { now: 'Portomarín, Spain', src: 'Codex Calixtinus, book V', text: 'A bridge over the Miño.' },
+  PAL: { now: 'Palas de Rei, Spain', src: 'Codex Calixtinus, book V, ch. 2', text: 'A stage town in Galicia.' },
+  LAV: { now: 'Lavacolla, Spain', src: 'Codex Calixtinus, book V, ch. 6', text: 'Pilgrims washed in the stream here before reaching Santiago, out of love for the apostle.' },
+  MGD: { now: 'Monte do Gozo, Santiago, Spain', src: 'Codex Calixtinus, book V', text: 'The hill from which pilgrims first saw the cathedral.' },
+  SCO: { now: 'Santiago de Compostela, Spain', src: 'Codex Calixtinus, book V, ch. 9', text: 'The Romanesque cathedral over the apostle James\'s tomb, still being built.' },
+  PDG: { now: 'Santiago de Compostela, Spain', src: 'Inscription on the lintel, 1188', text: 'The carved west portal of Master Mateo, begun nearly 30 years later, in 1168.' },
+  HOS: { src: 'Codex Calixtinus, book V, ch. 4', text: 'The guide names three great hospices: Jerusalem, Mont-Joux and Santa Cristina at Somport.' },
+  SCL: { src: 'Codex Calixtinus, book I, sermon Veneranda dies', text: 'Pilgrims bought scallop shells at Santiago as a sign they had made it.' },
+  BRG: { src: 'Codex Calixtinus, book V, ch. 5', text: 'The guide names the men who built and mended the road, and prays for them.' },
+  $MUL: { src: 'Codex Calixtinus, book V', text: 'Richer pilgrims rode or took a mule for the baggage.' },
+  $FRY: { src: 'Codex Calixtinus, book V, ch. 7', text: 'The guide damns ferrymen who overloaded their boats and robbed pilgrims.' },
+  '~SNW': { src: 'Codex Calixtinus, book V, ch. 7', text: 'Snow could close the Cize pass. It locks day 1 until the next turn of whoever drew it.' },
+  '~RAN': { src: 'Codex Calixtinus, book V, ch. 7', text: 'Galicia: woods, rivers, meadows, apples, and rain. It locks day 6 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

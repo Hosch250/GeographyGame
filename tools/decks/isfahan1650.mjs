@@ -45,7 +45,7 @@ export const areas = {
   ],
   dayTrips: [
     ['KSH', 'Kashan\'s Fin garden', 1, 3], ['NTN', 'Natanz', 1, 3], ['PSR', 'The Shah\'s hunting park', 1, 3], ['QHR', 'Qohrud', 1, 3],
-    ['ABY', 'Abyaneh', 1, 3], ['GVR', 'Gavkhuni marsh', 1, 3], ['ATS', 'The Ateshgah', 1, 3], ['FRH', 'Farahabad', 1, 3],
+    ['ABY', 'Abyaneh', 1, 3], ['GVR', 'Gavkhuni marsh', 1, 3], ['ATS', 'The slopes of Kuh-e Soffeh', 1, 3], ['FRH', 'The Saadatabad gardens', 1, 3],
   ],
   transport: [
     ['$HRS', 'A horse', 0.5, 4], ['$MUL', 'A mule litter', 0.5, 3], ['$CML', 'A camel caravan', 0.5, 3],

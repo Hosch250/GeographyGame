@@ -64,6 +64,67 @@ export const weather = [
   ['~HEA', 'Summer heat', 9],
 ];
 
+export const icons = {
+  PLC: '🏛️', AUD: '👑', GRT: '🗣️', GLD: '🪙', SLV: '🥇', CML: '🐫', MSQ: '🕌', NGR: '🌊', GTE: '🚪', RVR: '⚓',
+  MRK: '🧺', SLT: '🧂', PNT: '🎨', GVR: '👑', WLL: '💧', MDM: '🕌', GDE: '🏃', MSF: '🧭', CRV: '⛺', DUN: '🏜️',
+  NSR: '👑', PRS: '🙏', QRF: '⛺', GFT: '🎁', PRC: '📉', AZH: '🕌', BKS: '📚', PYR: '🔺', BRK: '💧', NIL: '🌊',
+  KBA: '🕋', ARF: '⛰️', ZMZ: '💧', MED: '🕌', SHR: '📖', ALM: '🤲', IHR: '🤍', MNA: '⛺', JDH: '🛣️', HJZ: '🛣️',
+  $SAH: '🐫', $TMB: '🏘️', $TWT: '🌴', $GHT: '🌴', $AQB: '🏜️', $RED: '⛵', '~SAN': '🌪️', '~HEA': '☀️',
+};
+
+// For the Guidebook. Mansa Musa of Mali made the pilgrimage to Mecca in 1324–25. Al-Umari, who wrote in Cairo a few
+// years later from people who had met him, is the main source; later accounts swell the numbers.
+export const history = {
+  PLC: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla (Mali, 1352)', text: 'The capital of the empire of Mali.', debated: 'Where the capital stood is debated; Niani in Guinea is only one candidate.', where: true },
+  AUD: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'The mansa sat under a silk canopy; subjects threw dust on their heads before him.' },
+  GRT: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'Griots sang the history and praise of the kings.' },
+  GLD: { now: 'Mali or Guinea', src: 'Al-Umari, Masalik al-Absar', text: 'Mali controlled the gold fields of West Africa.' },
+  SLV: { now: 'Mali or Guinea', src: 'Al-Umari; later chronicles', text: 'Later accounts tell of hundreds of servants carrying gold staffs.', debated: 'The numbers grew with each retelling.' },
+  CML: { now: 'Mali or Guinea', src: 'Ibn Khaldun, Kitab al-Ibar', text: 'Camels carried gold dust for the journey, 80 loads by one account.', debated: 'Accounts disagree on how much gold he took.' },
+  MSQ: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'The royal mosque.' },
+  NGR: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'The Niger, Mali\'s highway.' },
+  GTE: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'The town gate.' },
+  RVR: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'The river landing.' },
+  MRK: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'The first town of Mali for caravans from the north.' },
+  SLT: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'Salt from the desert mines was traded south for gold.' },
+  PNT: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'Houses whose decorated walls Oualata is still known for.' },
+  GVR: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'The mansa\'s governor received merchants through an interpreter.' },
+  WLL: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'Wells at the desert\'s edge.' },
+  MDM: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'A mosque.' },
+  GDE: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'A scout rode ahead to arrange water and lodgings; if he died, the caravan might be lost.' },
+  MSF: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'Berber guides of the Massufa led the caravans.' },
+  CRV: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'The caravan camp.' },
+  DUN: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'The road across the dunes.' },
+  NSR: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The Mamluk sultan al-Nasir Muhammad received him.' },
+  PRS: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'Musa refused at first to kiss the ground before the sultan, then bowed, saying he bowed to God.' },
+  QRF: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'He camped at the Qarafa, outside the city.' },
+  GFT: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'He gave away gold to officials and to the poor.' },
+  PRC: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'So much gold flooded Cairo that its value was still low twelve years later.' },
+  AZH: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The great mosque and school.' },
+  BKS: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'Musa bought books of Maliki law to take home.' },
+  PYR: { now: 'Giza, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The pyramids across the river.' },
+  BRK: { now: 'Cairo, Egypt', src: 'Raymond, Cairo', text: 'The pond where pilgrims gathered before leaving for Mecca.' },
+  NIL: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The Nile.' },
+  KBA: { now: 'Mecca, Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The goal of the pilgrimage.' },
+  ARF: { now: 'Arafat, Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The plain of Arafat.' },
+  ZMZ: { now: 'Mecca, Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The holy well.' },
+  MED: { now: 'Medina, Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The Prophet\'s city.' },
+  SHR: { now: 'Mecca, Saudi Arabia', src: 'Ibn Khaldun, Kitab al-Ibar', text: 'He brought home scholars and the Andalusian poet al-Sahili, credited with buildings in Mali.' },
+  ALM: { now: 'Mecca, Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'He gave so much that he had to borrow money in Cairo for the way home.' },
+  IHR: { now: 'Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'Pilgrims put on white unsewn cloth.' },
+  MNA: { now: 'Mina, Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The pilgrims\' camp.' },
+  JDH: { now: 'Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The road to the coast.' },
+  HJZ: { now: 'Saudi Arabia', src: 'Al-Umari, Masalik al-Absar', text: 'The road through the Hijaz.' },
+  $SAH: { src: 'Ibn Battuta, Rihla', text: 'Into the desert with the caravans.' },
+  $TMB: { src: 'Tarikh al-Sudan', text: 'By Timbuktu, where he ordered the great mosque built on his return.' },
+  $TWT: { src: 'Ibn Khaldun, Kitab al-Ibar', text: 'By the oases of Tuwat.' },
+  $GHT: { src: 'Ibn Battuta, Rihla', text: 'By Ghat and the Fezzan.' },
+  $AQB: { src: 'Al-Umari, Masalik al-Absar', text: 'With the Egyptian caravan across Sinai.' },
+  $RED: { src: 'Al-Umari, Masalik al-Absar', text: 'Across the Red Sea.' },
+  '~SAN': { src: 'Ibn Battuta, Rihla', text: 'Sandstorms in the desert. It locks day 3 until the next turn of whoever drew it.' },
+  '~HEA': { src: 'Ibn Battuta, Rihla', text: 'Summer heat. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

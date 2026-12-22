@@ -64,6 +64,67 @@ export const weather = [
   ['~PCH', 'Pecheneg ambush', 9],
 ];
 
+export const icons = {
+  MKT: '🧺', HLL: '🏰', GRV: '🪦', SLV: '⚖️', FRS: '🦊', ANS: '⛪', FST: '🍖', ADL: '👑', HRB: '⚓', MLR: '🌊',
+  FRT: '🏰', VLK: '🌊', BSM: '📿', RRK: '⛰️', NVG: '🏘️', WIN: '❄️', SNA: '♨️', PRT: '🪵', LDG: '⚓', LOV: '🌊',
+  PDL: '🧺', HIL: '⛰️', OLG: '👑', PRN: '⚡', POL: '🛷', MON: '🛶', DRZ: '🍺', VYS: '🏰', DNP: '⚓', VTC: '🏰',
+  HSO: '⛪', PAL: '🏛️', HPD: '🏇', MAM: '🏘️', SLK: '🧵', VAR: '🪓', GRF: '✍️', TRT: '📜', BSP: '🌊', GHN: '⚓',
+  $BAL: '⛵', $NEV: '🌊', $PTG: '🪵', $DVN: '🛶', $RAP: '🌊', $BLK: '⛵', '~ICE': '🧊', '~PCH': '🏹',
+};
+
+// For the Guidebook. Constantine VII's De Administrando Imperio, written around 950, describes the Rus' yearly
+// journey down the Dnieper; the Russian Primary Chronicle tells their side.
+export const history = {
+  MKT: { now: 'Björkö, Sweden', src: 'Rimbert, Life of Ansgar; Ambrosiani & Clarke, Birka', text: 'Birka, a trading town on an island in Lake Mälaren, at its height.' },
+  HLL: { now: 'Björkö, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'A hill fort over the town.' },
+  GRV: { now: 'Björkö, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'Some 3,000 graves, some holding silk and Arab coins.' },
+  SLV: { now: 'Björkö, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'Silver dirhams from the Caliphate came north along the rivers, and were weighed, not counted.' },
+  FRS: { now: 'Björkö, Sweden', src: 'Ibn Fadlan, Risala', text: 'Furs and captives were the Rus\' main goods for the south.' },
+  ANS: { now: 'Björkö, Sweden', src: 'Rimbert, Life of Ansgar', text: 'The missionary Ansgar came around 830, and a local convert built a church.' },
+  FST: { now: 'Björkö, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'A feast in the hall.' },
+  ADL: { now: 'Adelsö, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'A royal estate across the water from Birka.' },
+  HRB: { now: 'Björkö, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'The harbour.' },
+  MLR: { now: 'Lake Mälaren, Sweden', src: 'Ambrosiani & Clarke, Birka', text: 'The lake opening to the Baltic.' },
+  FRT: { now: 'Staraya Ladoga, Russia', src: 'Primary Chronicle, 862', text: 'An early Norse and Slav trading town on the Volkhov.' },
+  VLK: { now: 'Volkhov river, Russia', src: 'Primary Chronicle', text: 'The river between Lake Ladoga and Novgorod.' },
+  BSM: { now: 'Staraya Ladoga, Russia', src: 'Franklin & Shepard, The Emergence of Rus', text: 'Workshops made glass beads.' },
+  RRK: { now: 'Staraya Ladoga, Russia', src: 'Primary Chronicle, 862', text: 'A burial mound that tradition links to Rurik, called in to rule in 862.', debated: 'The link is legend.' },
+  NVG: { now: 'Rurikovo Gorodishche, Velikiy Novgorod, Russia', src: 'De Administrando Imperio 9', text: 'Nemogardas, Constantine writes, where the prince\'s son sat.' },
+  WIN: { now: 'Northern Russia', src: 'Franklin & Shepard, The Emergence of Rus', text: 'Trade went on through the winter by sledge.' },
+  SNA: { now: 'Novgorod, Russia', src: 'Primary Chronicle (the tale of Saint Andrew)', text: 'The Chronicle jokes about Novgorodians beating themselves with twigs in steam baths.' },
+  PRT: { now: 'Northern Russia', src: 'De Administrando Imperio 9', text: 'Boats were dragged or carried around rapids and between rivers.' },
+  LDG: { now: 'Lake Ladoga, Russia', src: 'Primary Chronicle', text: 'The lake landing.' },
+  LOV: { now: 'Lovat river, Russia', src: 'Primary Chronicle (the route from the Varangians to the Greeks)', text: 'The river up from Lake Ilmen toward the Dnieper.' },
+  PDL: { now: 'Podil, Kyiv, Ukraine', src: 'Franklin & Shepard, The Emergence of Rus', text: 'The trading quarter by the river.' },
+  HIL: { now: 'Kyiv, Ukraine', src: 'Primary Chronicle, 945', text: 'The princes\' hill above the river.' },
+  OLG: { now: 'Kyiv, Ukraine', src: 'Primary Chronicle, 945–957', text: 'Princess Olga ruled for her son after her husband Igor was killed in 945. She would visit Constantinople and be baptised.' },
+  PRN: { now: 'Kyiv, Ukraine', src: 'Primary Chronicle, 944, 980', text: 'The Rus swore their treaty of 944 by Perun, the thunder god. Vladimir\'s great idol came in 980.' },
+  POL: { now: 'Kyiv region, Ukraine', src: 'De Administrando Imperio 9', text: 'In November the princes rode out to spend the winter collecting tribute.' },
+  MON: { now: 'Kyiv, Ukraine', src: 'De Administrando Imperio 9', text: 'Slavs cut dugout boats in winter and sold them at Kiev to be fitted out.' },
+  DRZ: { now: 'Kyiv, Ukraine', src: 'Primary Chronicle', text: 'The prince\'s retinue feasted with him.' },
+  VYS: { now: 'Vyshhorod, Ukraine', src: 'De Administrando Imperio 9', text: 'Vousegrade, a town up the river.' },
+  DNP: { now: 'Kyiv, Ukraine', src: 'De Administrando Imperio 9', text: 'In June the boats gathered at Kiev and set off down the Dnieper.' },
+  VTC: { now: 'Vytachiv, Ukraine', src: 'De Administrando Imperio 9', text: 'Vitichev, where the fleet waited for all the boats to gather.' },
+  HSO: { now: 'Istanbul, Turkey', src: 'Primary Chronicle, 987', text: 'Envoys later said that in Hagia Sophia they did not know whether they were in heaven or on earth.' },
+  PAL: { now: 'Istanbul, Turkey', src: 'Liudprand of Cremona, Antapodosis 6.5', text: 'The emperor\'s palace, where a visitor in 949 saw mechanical singing birds and roaring lions.' },
+  HPD: { now: 'Istanbul, Turkey', src: 'Constantine VII, Book of Ceremonies', text: 'The racecourse.' },
+  MAM: { now: 'Istanbul, Turkey', src: 'Primary Chronicle, 907', text: 'Rus merchants had to lodge outside the walls, at St Mamas, and enter unarmed.' },
+  SLK: { now: 'Istanbul, Turkey', src: 'Primary Chronicle, 944', text: 'Treaties limited how much silk the Rus could buy.' },
+  VAR: { now: 'Istanbul, Turkey', src: 'Blöndal, The Varangians of Byzantium', text: 'Norsemen served the emperor as mercenaries. The Varangian Guard proper was formed in 988.' },
+  GRF: { now: 'Istanbul, Turkey', src: 'Blöndal, The Varangians of Byzantium', text: 'Someone carved a runic name, Halfdan, into a gallery parapet.', debated: 'Its date is unknown.' },
+  TRT: { now: 'Istanbul, Turkey', src: 'Primary Chronicle, 944', text: 'Igor\'s treaty of 944 set the rules for Rus traders in the city.' },
+  BSP: { now: 'Istanbul, Turkey', src: 'De Administrando Imperio 9', text: 'The strait at the end of the journey.' },
+  GHN: { now: 'Istanbul, Turkey', src: 'Constantine VII, Book of Ceremonies', text: 'The harbour of Constantinople.' },
+  $BAL: { src: 'Rimbert, Life of Ansgar', text: 'Across the Baltic by ship.' },
+  $NEV: { src: 'Primary Chronicle', text: 'Up the Neva to Lake Ladoga.' },
+  $PTG: { src: 'De Administrando Imperio 9', text: 'Boats were hauled overland between the river systems.' },
+  $DVN: { src: 'De Administrando Imperio 9', text: 'Down the Dnieper in fleets of dugouts.' },
+  $RAP: { src: 'De Administrando Imperio 9', text: 'Constantine names the rapids in both Rus and Slavonic; at some the crews carried their boats past.' },
+  $BLK: { src: 'De Administrando Imperio 9', text: 'Along the Black Sea coast past the Danube mouth.' },
+  '~ICE': { src: 'De Administrando Imperio 9', text: 'The river froze in winter; boats waited for the ice to melt. It locks day 4 until the next turn of whoever drew it.' },
+  '~PCH': { src: 'De Administrando Imperio 9', text: 'At the ford of Krarion the Pechenegs lay in wait for the Rus. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

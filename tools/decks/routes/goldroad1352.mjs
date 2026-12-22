@@ -64,6 +64,67 @@ export const weather = [
   ['~RAN', 'The rains', 9],
 ];
 
+export const icons = {
+  DTS: '🌴', MNT: '🪙', WLL: '🧱', ZIZ: '🌴', CML: '🐫', CRV: '🐫', MRK: '🧺', KSR: '🏰', SGT: '🚪', OAS: '🌴',
+  FRB: '👑', MLK: '🥣', WMN: '👩', MSF: '🧭', SLT: '🧂', PNT: '🎨', MSQ: '🕌', HEA: '☀️', CMP: '⛺', SRD: '🛣️',
+  MNS: '👑', AUD: '🏛️', DUS: '🙇', FST: '🎉', GRT: '🗣️', GFT: '🎁', JUS: '⚖️', QRN: '📖', RVR: '🌊', EST: '🛣️',
+  DJG: '🕌', SNK: '📚', SAH: '🪦', BKS: '📚', TGS: '🧂', KBR: '⚓', MSM: '🐫', HIP: '🦛', NGR: '⚓', GAO: '🛣️',
+  $TGZ: '🧂', $TSR: '🏜️', $SAV: '🌾', $BAO: '🌳', $CNO: '🛶', $OVL: '🛣️', '~SAN': '🌪️', '~RAN': '🌧️',
+};
+
+// For the Guidebook. In 1352 Ibn Battuta crossed the Sahara with a salt caravan to visit Mali, the last journey of his
+// travels. His Rihla is the only eyewitness account of Mali at its height.
+export const history = {
+  DTS: { now: 'Rissani, Morocco', src: 'Ibn Battuta, Rihla', text: 'He praised the dates of Sijilmasa as the best anywhere.' },
+  MNT: { now: 'Rissani, Morocco', src: 'Messier & Miller, The Last Civilized Place', text: 'Sijilmasa minted gold coins from West African gold.' },
+  WLL: { now: 'Rissani, Morocco', src: 'Messier & Miller, The Last Civilized Place', text: 'The walls of the great caravan city.' },
+  ZIZ: { now: 'Tafilalt, Morocco', src: 'Ibn Battuta, Rihla', text: 'The river oasis.' },
+  CML: { now: 'Rissani, Morocco', src: 'Ibn Battuta, Rihla', text: 'He bought camels and fed them for four months before setting out.' },
+  CRV: { now: 'Rissani, Morocco', src: 'Ibn Battuta, Rihla', text: 'He left in February 1352 with a caravan of merchants.' },
+  MRK: { now: 'Rissani, Morocco', src: 'Messier & Miller, The Last Civilized Place', text: 'The market at the northern end of the desert road.' },
+  KSR: { now: 'Tafilalt, Morocco', src: 'Messier & Miller, The Last Civilized Place', text: 'Fortified villages along the oasis.' },
+  SGT: { now: 'Rissani, Morocco', src: 'Ibn Battuta, Rihla', text: 'The road south into the desert.' },
+  OAS: { now: 'Tafilalt, Morocco', src: 'Ibn Battuta, Rihla', text: 'The edge of the oasis.' },
+  FRB: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'The mansa\'s governor received the merchants sitting, through an interpreter. Ibn Battuta was offended.' },
+  MLK: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'The welcome meal was millet with honey and sour milk in a gourd. He nearly turned back.' },
+  WMN: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'Women went unveiled and had men friends, which shocked him.' },
+  MSF: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'Among the Massufa, a man\'s heirs were his sister\'s sons, not his own.' },
+  SLT: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'Salt from the north was exchanged for gold from the south.' },
+  PNT: { now: 'Oualata, Mauritania', src: 'Fuglestad, Oualata', text: 'Oualata is known for the painted decoration of its houses.' },
+  MSQ: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'The mosque.' },
+  HEA: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'He stayed about fifty days in the great heat.' },
+  CMP: { now: 'Oualata, Mauritania', src: 'Ibn Battuta, Rihla', text: 'The caravan camp.' },
+  SRD: { now: 'Mauritania–Mali', src: 'Ibn Battuta, Rihla', text: 'The road south to the capital.' },
+  MNS: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'Mansa Sulayman, Musa\'s brother, a stingy king, Ibn Battuta thought.' },
+  AUD: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'The king held audience under a silk-draped pavilion, with musicians and armed guards.' },
+  DUS: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'Subjects humbled themselves by throwing dust on their heads.' },
+  FST: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'At the end of Ramadan the king rode to the prayer ground in great state.' },
+  GRT: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'Dugha the interpreter sang the king\'s praises; masked poets recited his ancestors\' deeds.' },
+  GFT: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'The king\'s welcome gift was three loaves, a piece of fried beef and a gourd of sour milk. Ibn Battuta laughed.' },
+  JUS: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'He praised the safety of the roads: a traveller had nothing to fear from thieves.' },
+  QRN: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'Children who had not memorised the Quran were kept in chains until they did.' },
+  RVR: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'He took the Niger for the Nile.' },
+  EST: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'The road east to Timbuktu.' },
+  DJG: { now: 'Timbuktu, Mali', src: 'Tarikh al-Sudan', text: 'The great mosque built for Mansa Musa after his pilgrimage.' },
+  SNK: { now: 'Timbuktu, Mali', src: 'Saad, Social History of Timbuktu', text: 'The northern quarter, later famous for its scholars.' },
+  SAH: { now: 'Timbuktu, Mali', src: 'Ibn Battuta, Rihla', text: 'Ibn Battuta saw the grave of al-Sahili, the poet Musa brought from Mecca.' },
+  BKS: { now: 'Timbuktu, Mali', src: 'Saad, Social History of Timbuktu', text: 'Timbuktu was becoming a town of scholars.' },
+  TGS: { now: 'Timbuktu, Mali', src: 'Ibn Battuta, Rihla', text: 'Slabs of salt from Taghaza.' },
+  KBR: { now: 'Kabara, Mali', src: 'Ibn Battuta, Rihla', text: 'The river port.' },
+  MSM: { now: 'Timbuktu, Mali', src: 'Ibn Battuta, Rihla', text: 'Most of the people were Massufa, he says.' },
+  HIP: { now: 'Niger River, Mali', src: 'Ibn Battuta, Rihla', text: 'He saw hippos in the river and took them for elephants at first.' },
+  NGR: { now: 'Timbuktu, Mali', src: 'Ibn Battuta, Rihla', text: 'The quay on the Niger.' },
+  GAO: { now: 'Gao, Mali', src: 'Ibn Battuta, Rihla', text: 'He went on by canoe to Gao, a great city.' },
+  $TGZ: { src: 'Ibn Battuta, Rihla', text: 'At Taghaza even the houses and the mosque were built of salt; there was no tree, only sand.' },
+  $TSR: { src: 'Ibn Battuta, Rihla', text: 'Ten days without water across the Tasarahla.' },
+  $SAV: { src: 'Ibn Battuta, Rihla', text: 'Into the grasslands south of the desert.' },
+  $BAO: { src: 'Ibn Battuta, Rihla', text: 'He saw a weaver at work inside a hollow baobab tree.' },
+  $CNO: { src: 'Ibn Battuta, Rihla', text: 'Down the Niger in a canoe cut from a single tree.' },
+  $OVL: { src: 'Ibn Battuta, Rihla', text: 'Overland along the Niger bend.' },
+  '~SAN': { src: 'Ibn Battuta, Rihla', text: 'A sandstorm. A man who strayed from the caravan was never found. It locks day 3 until the next turn of whoever drew it.' },
+  '~RAN': { src: 'Ibn Battuta, Rihla', text: 'The summer rains. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

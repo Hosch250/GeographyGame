@@ -31,7 +31,7 @@ export const provinces = [
   ['FRS', 'Fars', 2, 'Shiraz', 'Fars, Iran'],
   ['KRM', 'Kirman', 1, 'Sirjan', 'Kerman, Iran'],
   ['SIS', 'Sistan', 1, 'Zaranj', 'Sistan, Iran and Afghanistan'],
-  ['MKR', 'Makran', 1, '', 'Makran, Iran and Pakistan'],
+  ['MKR', 'Makran', 1, '', 'Makran, Iran and Pakistan', 'A dry, thinly peopled frontier on the road to India.'],
   ['SND', 'Sind', 1, 'Mansura', 'Sindh, Pakistan'],
   ['KHU', 'Khurasan', 2, 'Nishapur and Merv', 'north-eastern Iran, Turkmenistan and northern Afghanistan'],
   ['TRX', 'Transoxiana', 2, 'Samarkand', 'Uzbekistan and Tajikistan'],

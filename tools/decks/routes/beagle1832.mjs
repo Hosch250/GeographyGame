@@ -64,6 +64,67 @@ export const weather = [
   ['~SEA', 'Seasickness', 3],
 ];
 
+export const icons = {
+  FOR: '🌳', BTL: '🪲', BOT: '🌴', SLV: '⛓️', BTF: '🏠', COR: '⛰️', SUG: '⛰️', FAZ: '🐎', BAY: '🌊', ANC: '⚓',
+  FGN: '🛶', WUL: '🏘️', BGL: '🌊', GLC: '🧊', CAN: '🛶', FST: '🌲', HRN: '🌊', GOO: '⚓', PBC: '🌊', MGL: '🌊',
+  HLS: '🏘️', AND: '🏔️', SHL: '🐚', QLT: '⛰️', MNS: '⛏️', QKE: '🌋', CHL: '🏝️', SNT: '🏘️', PRT: '⚓', CAL: '🛣️',
+  TRT: '🐢', IGU: '🦎', FIN: '🐦', MOC: '🐦', CRA: '🌋', PST: '📮', LAW: '🐢', BCH: '🏖️', CHA: '🏝️', JAM: '🏝️',
+  $PTG: '⛵', $FLK: '⛵', $WST: '⛵', $CHI: '⛵', $LIM: '⛵', $PAC: '⛵', '~GAL': '🌊', '~SEA': '🤢',
+};
+
+// For the Guidebook. HMS Beagle sailed in 1831 to survey South America's coasts, with the young Charles Darwin aboard as
+// naturalist. His Journal of Researches (1839) and his diary tell the story.
+export const history = {
+  FOR: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'Darwin\'s first tropical forest left him in wonder.' },
+  BTL: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'Beetles had been his passion at Cambridge; here he collected them by the hundred.' },
+  BOT: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'The botanical garden.' },
+  SLV: { now: 'Brazil', src: 'Darwin, Journal of Researches, ch. 21', text: 'Darwin was horrified by slavery in Brazil and quarrelled with FitzRoy about it.' },
+  BTF: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Beagle Diary', text: 'He lodged in a cottage at Botafogo for three months.' },
+  COR: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'He climbed the mountain over the city.' },
+  SUG: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'The granite peak at the bay\'s mouth.' },
+  FAZ: { now: 'Rio de Janeiro state, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'He rode inland to a coffee estate.' },
+  BAY: { now: 'Rio de Janeiro, Brazil', src: 'Darwin, Journal of Researches, ch. 2', text: 'The great bay.' },
+  ANC: { now: 'Rio de Janeiro, Brazil', src: 'FitzRoy, Narrative', text: 'The Beagle\'s anchorage.' },
+  FGN: { now: 'Tierra del Fuego, Chile', src: 'Darwin, Journal of Researches, ch. 10', text: 'FitzRoy brought back three Fuegians he had taken to England, among them Jemmy Button.' },
+  WUL: { now: 'Navarino Island, Chile', src: 'Darwin, Journal of Researches, ch. 10', text: 'Jemmy Button was landed here in 1833. A year later he had gone back to his old life, by his own choice.' },
+  BGL: { now: 'Tierra del Fuego, Chile–Argentina', src: 'Darwin, Journal of Researches, ch. 10', text: 'The channel discovered on the first voyage and named after the ship.' },
+  GLC: { now: 'Tierra del Fuego, Chile', src: 'Darwin, Journal of Researches, ch. 10', text: 'A glacier fell into the sea and its wave nearly swept away the boats; Darwin helped save them.' },
+  CAN: { now: 'Tierra del Fuego, Chile', src: 'Darwin, Journal of Researches, ch. 10', text: 'Fuegians lived in bark canoes, a fire burning in each.' },
+  FST: { now: 'Tierra del Fuego, Chile', src: 'Darwin, Journal of Researches, ch. 11', text: 'Dark forests of southern beech.' },
+  HRN: { now: 'Cape Horn, Chile', src: 'Darwin, Journal of Researches, ch. 10', text: 'The Beagle beat off the Horn for weeks against the wind.' },
+  GOO: { now: 'Tierra del Fuego, Argentina', src: 'Darwin, Journal of Researches, ch. 10', text: 'Where Darwin first met the Fuegians, in December 1832.' },
+  PBC: { now: 'Tierra del Fuego, Chile', src: 'Darwin, Journal of Researches, ch. 10', text: 'A sound south of the channel.' },
+  MGL: { now: 'Strait of Magellan, Chile', src: 'Darwin, Journal of Researches, ch. 11', text: 'The strait between the continent and Tierra del Fuego.' },
+  HLS: { now: 'Valparaíso, Chile', src: 'Darwin, Journal of Researches, ch. 12', text: 'A port climbing up steep hills.' },
+  AND: { now: 'Chile–Argentina', src: 'Darwin, Journal of Researches, ch. 15', text: 'In 1835 Darwin crossed the Andes and back by two passes.' },
+  SHL: { now: 'Andes, Chile–Argentina', src: 'Darwin, Journal of Researches, ch. 15', text: 'He found fossil sea shells high in the mountains: the land had risen.' },
+  QLT: { now: 'Chile', src: 'Darwin, Journal of Researches, ch. 12', text: 'He climbed this peak and could see both the Andes and the Pacific.' },
+  MNS: { now: 'Chile', src: 'Darwin, Journal of Researches, ch. 16', text: 'Miners carried 200-pound loads up from the depths, living on beans and bread.' },
+  QKE: { now: 'Concepción, Chile', src: 'Darwin, Journal of Researches, ch. 14', text: 'On 20 February 1835 an earthquake levelled Concepción. Darwin saw the coast had been raised.' },
+  CHL: { now: 'Chiloé, Chile', src: 'Darwin, Journal of Researches, ch. 13', text: 'A rainy, forested island.' },
+  SNT: { now: 'Santiago, Chile', src: 'Darwin, Journal of Researches, ch. 12', text: 'The capital.' },
+  PRT: { now: 'Valparaíso, Chile', src: 'Darwin, Journal of Researches, ch. 12', text: 'The port.' },
+  CAL: { now: 'Callao, Peru', src: 'Darwin, Journal of Researches, ch. 16', text: 'The road north to Lima\'s port.' },
+  TRT: { now: 'Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'Darwin rode on the giant tortoises.' },
+  IGU: { now: 'Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'The only lizards that feed in the sea, "imps of darkness", Darwin called them.' },
+  FIN: { now: 'Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'Darwin collected finches but did not note which island each came from; their meaning came clear later.' },
+  MOC: { now: 'Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'He noticed the mockingbirds differed from island to island, a seed of his theory.' },
+  CRA: { now: 'Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'Islands of volcanic cones.' },
+  PST: { now: 'Floreana, Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'Whalers left letters in a barrel for passing ships to carry home.' },
+  LAW: { now: 'Floreana, Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'The vice-governor said he could tell which island a tortoise came from by its shell.' },
+  BCH: { now: 'Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'Beaches of black lava.' },
+  CHA: { now: 'San Cristóbal, Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'The first island Darwin landed on, in September 1835.' },
+  JAM: { now: 'Santiago, Galápagos, Ecuador', src: 'Darwin, Journal of Researches, ch. 17', text: 'He camped here for a week.' },
+  $PTG: { src: 'Darwin, Journal of Researches', text: 'Down the coast of Patagonia, where Darwin dug up giant fossil mammals.' },
+  $FLK: { src: 'Darwin, Journal of Researches, ch. 9', text: 'By the Falkland Islands, newly taken by Britain.' },
+  $WST: { src: 'Darwin, Journal of Researches, ch. 11', text: 'Through the Strait of Magellan.' },
+  $CHI: { src: 'Darwin, Journal of Researches', text: 'Up the coast of Chile, surveying.' },
+  $LIM: { src: 'Darwin, Journal of Researches, ch. 16', text: 'By Callao and Lima.' },
+  $PAC: { src: 'Darwin, Journal of Researches, ch. 17', text: 'Out into the Pacific.' },
+  '~GAL': { src: 'Darwin, Journal of Researches, ch. 10', text: 'A great sea off the Horn nearly swamped the Beagle in January 1833. It locks day 6 until the next turn of whoever drew it.' },
+  '~SEA': { src: 'Darwin, Beagle Diary', text: 'Darwin was seasick throughout the five-year voyage. It locks day 3 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

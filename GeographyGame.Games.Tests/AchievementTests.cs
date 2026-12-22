@@ -380,6 +380,18 @@ public class AchievementTests
     }
 
     [Fact]
+    public void EveryDebatedRouteCanBeWonWithThreeOfThem()
+    {
+        Assert.Equal(["alexander", "hannibal", "tenthousand"], AchievementBook.Debated.Keys.Order());
+        Assert.All(AchievementBook.Debated, entry =>
+        {
+            var game = WonRoute(GrandTour.ForThen(entry.Key)!.TileSet!.Value, t => entry.Value.Contains(t.ISO));
+            Assert.True(game.Players[0].Route.Count(t => entry.Value.Contains(t!.ISO)) >= AchievementBook.DebatedNeed, entry.Key);
+            Assert.Contains("whereexactly", Ids(Book(Rowan, game)));
+        });
+    }
+
+    [Fact]
     public void TheDebatedPlacesAreOnTheirDecks()
     {
         Assert.All(AchievementBook.Debated, entry =>

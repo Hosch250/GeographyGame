@@ -41,7 +41,7 @@ export const areas = {
   ],
   dayTrips: [
     ['ANG', 'Anegundi', 1, 3], ['ANJ', 'Anjanadri hill', 1, 3], ['KML', 'Kamalapura', 1, 3], ['HSP', 'Hospet\'s new town', 1, 3],
-    ['PTK', 'Pattadakal', 1, 3], ['AIH', 'Aihole', 1, 3], ['BDM', 'Badami', 1, 3], ['TNK', 'The Tungabhadra dam lake', 1, 3],
+    ['PTK', 'Pattadakal', 1, 3], ['AIH', 'Aihole', 1, 3], ['BDM', 'Badami', 1, 3], ['TNK', 'The great tank at Nagalapura', 1, 3],
   ],
   transport: [
     ['$PLQ', 'A palanquin', 0.5, 4], ['$ELE', 'An elephant', 0.5, 3], ['$CRC', 'A coracle', 0.5, 3],

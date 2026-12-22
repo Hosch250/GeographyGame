@@ -76,6 +76,54 @@ export const weather = [
 
 export const links = [];
 
+export const icons = {
+  QIT: '🏰', CRQ: '🏛️', LTC: '🏠', RIO: '🏘️', ING: '🛕', TMP: '🏛️', PCT: '🛣️', HCB: '🏘️',
+  CJM: '⚔️', BNO: '♨️', HMC: '🏛️', HYL: '🏞️', HNP: '🏛️', USN: '🗿', PMP: '🏛️',
+  JNN: '🌊', TRM: '🏘️', JAU: '🏛️', QLQ: '📦', VLC: '🏛️', SUN: '☀️', APR: '🌉',
+  CRB: '🏛️', ABN: '🏘️', LMT: '🏠', SXY: '🏰', CRC: '☀️', HKP: '🏛️',
+  TMB: '🏠', STR: '🪜', APC: '🪨', $CHQ: '🏃', $LLM: '🦙', '~HAI': '🌨️', '~FOG': '🌫️',
+};
+
+// For the Guidebook. The Inca royal road ran over 5,000 km down the Andes. In 1532 the empire was ending a civil war
+// between Atahualpa and Huáscar, and Pizarro landed. Cieza de León, who walked it in the 1540s, describes it.
+export const history = {
+  QIT: { now: 'Quito, Ecuador', src: 'Cieza de León, Crónica del Perú', text: 'The northern capital, Atahualpa\'s base in the civil war.' },
+  CRQ: { now: 'Ibarra, Ecuador', src: 'Cieza de León, Crónica del Perú', text: 'An Inca centre in the far north, near a lake named for a massacre of the Caranqui.' },
+  LTC: { now: 'Latacunga, Ecuador', src: 'Cieza de León, Crónica del Perú', text: 'A royal lodging on the road.' },
+  RIO: { now: 'Riobamba, Ecuador', src: 'Cieza de León, Crónica del Perú', text: 'A town on the road south.' },
+  ING: { now: 'Cañar, Ecuador', src: 'Hyslop, The Inka Road System', text: 'An Inca temple built among the Cañari.' },
+  TMP: { now: 'Cuenca, Ecuador', src: 'Cieza de León, Crónica del Perú', text: 'Huayna Capac\'s great northern city, wrecked in the civil war.' },
+  PCT: { now: 'Ecuador', src: 'Hyslop, The Inka Road System', text: 'A well-preserved stretch of road.' },
+  HCB: { now: 'Huancabamba, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A town on the road.' },
+  CJM: { now: 'Cajamarca, Peru', src: 'Xerez, Verdadera relación', text: 'Here on 16 November 1532 Pizarro\'s men ambushed and captured Atahualpa.' },
+  BNO: { now: 'Baños del Inca, Peru', src: 'Xerez, Verdadera relación', text: 'Atahualpa was staying at the hot springs when the Spanish arrived.' },
+  HMC: { now: 'Huamachuco, Peru', src: 'Betanzos, Suma y narración', text: 'Atahualpa had an oracle\'s priest killed here for predicting his defeat.' },
+  HYL: { now: 'Callejón de Huaylas, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A valley beneath snow peaks.' },
+  HNP: { now: 'Huánuco Pampa, Peru', src: 'Morris & Thompson, Huánuco Pampa', text: 'An Inca administrative city built on an empty plain, with thousands of storehouses.' },
+  USN: { now: 'Huánuco Pampa, Peru', src: 'Morris & Thompson, Huánuco Pampa', text: 'A stepped platform in the plaza, for ceremonies and the ruler.' },
+  PMP: { now: 'Junín, Peru', src: 'Hyslop, The Inka Road System', text: 'An Inca centre by the lake.' },
+  JNN: { now: 'Junín, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A high lake on the puna.' },
+  TRM: { now: 'Tarma, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A town on the road.' },
+  JAU: { now: 'Jauja, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A great Inca centre in the Mantaro valley.' },
+  QLQ: { now: 'Jauja, Peru', src: 'Hyslop, The Inka Road System', text: 'Rows of storehouses held food and cloth for armies and travellers.' },
+  VLC: { now: 'Vilcashuamán, Peru', src: 'Cieza de León, Crónica del Perú', text: 'Said to be the centre of the empire.' },
+  SUN: { now: 'Vilcashuamán, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A temple of the Sun and a stepped platform with a double throne.' },
+  APR: { now: 'Apurímac, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A grass rope bridge over the deep Apurímac gorge.' },
+  CRB: { now: 'Apurímac, Peru', src: 'Hyslop, The Inka Road System', text: 'An Inca site on the road.' },
+  ABN: { now: 'Abancay, Peru', src: 'Cieza de León, Crónica del Perú', text: 'A town on the road.' },
+  LMT: { now: 'Limatambo, Peru', src: 'Hyslop, The Inka Road System', text: 'A royal lodging of fine stonework.' },
+  SXY: { now: 'Cusco, Peru', src: 'Cieza de León, Crónica del Perú', text: 'The great fortress-temple above Cusco.' },
+  CRC: { now: 'Cusco, Peru', src: 'Cieza de León, Crónica del Perú', text: 'The temple of the Sun, its walls covered in gold.' },
+  HKP: { now: 'Cusco, Peru', src: 'Cieza de León, Crónica del Perú', text: 'The great square where the four roads of the empire met.' },
+  TMB: { src: 'Hyslop, The Inka Road System', text: 'Lodgings and storehouses about a day\'s walk apart.' },
+  STR: { src: 'Hyslop, The Inka Road System', text: 'Stone stairways, for people and llamas, not wheels.' },
+  APC: { src: 'Hyslop, The Inka Road System', text: 'Travellers added a stone to cairns at passes as an offering.' },
+  $CHQ: { src: 'Cieza de León, Crónica del Perú', text: 'Relay runners carried messages and fresh fish to Cusco at speed.' },
+  $LLM: { src: 'Hyslop, The Inka Road System', text: 'Llama caravans carried goods.' },
+  '~HAI': { src: 'Cieza de León, Crónica del Perú', text: 'Hail on the high grasslands. It locks day 3 until the next turn of whoever drew it.' },
+  '~FOG': { src: 'Hyslop, The Inka Road System', text: 'Fog in the cloud forest. It locks day 1 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = { TMB: 3, STR: 3, APC: 3 };
 

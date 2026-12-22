@@ -64,6 +64,67 @@ export const weather = [
   ['~MNS', 'Monsoon rains', 10],
 ];
 
+export const icons = {
+  KSB: '🏰', MDN: '🏘️', MSQ: '🕌', FAM: '👋', STR: '🌊', SCH: '📖', SUQ: '🧺', HRC: '🕳️', BAB: '🚪', PRT: '⚓',
+  AZH: '🕌', CTD: '🏰', MRS: '🏥', NIL: '🌊', PYR: '🔺', KHN: '🏬', SFI: '🌀', ALX: '🗼', AYD: '🛣️', DMS: '🛣️',
+  KBA: '🕋', ZMZ: '💧', ARF: '⛰️', MNA: '⛺', SAI: '🚶', MED: '🕌', IHR: '🤍', CRV: '🐫', JDH: '⚓', NJD: '🛣️',
+  SLT: '👑', QTB: '🗼', JDG: '⚖️', GFT: '🎁', JHP: '🏰', HZK: '💧', DBT: '💰', NZM: '🕌', MLT: '🛣️', IND: '🌊',
+  $TLM: '🛣️', $SHP: '⛵', $HAJ: '🐫', $RED: '⛵', $ANT: '🐎', $HKS: '🏔️', '~SIM': '🌪️', '~MNS': '🌧️',
+};
+
+// For the Guidebook. Ibn Battuta left Tangier in 1325 at 21 and travelled for 29 years. His Rihla, dictated to Ibn
+// Juzayy in 1355, is the source; parts were borrowed from earlier writers.
+export const history = {
+  KSB: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The fortress over the town.' },
+  MDN: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The old walled town where Ibn Battuta grew up in a family of judges.' },
+  MSQ: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The town\'s main mosque.' },
+  FAM: { now: 'Tangier, Morocco', src: 'Ibn Battuta, Rihla', text: 'He set out alone on 14 June 1325, leaving his parents in grief, he wrote, as a bird leaves its nest.' },
+  STR: { now: 'Strait of Gibraltar', src: 'Dunn, The Adventures of Ibn Battuta', text: 'Tangier faces Spain across the strait.' },
+  SCH: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'He had trained in Maliki law, which later won him posts as a judge abroad.' },
+  SUQ: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The market.' },
+  HRC: { now: 'Cape Spartel, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'Sea caves west of the town, linked by legend to Hercules.' },
+  BAB: { now: 'Tangier, Morocco', src: 'Ibn Battuta, Rihla', text: 'The road east along North Africa.' },
+  PRT: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The harbour.' },
+  AZH: { now: 'Cairo, Egypt', src: 'Ibn Battuta, Rihla', text: 'The great mosque and school.' },
+  CTD: { now: 'Cairo, Egypt', src: 'Ibn Battuta, Rihla', text: 'Seat of the Mamluk sultan al-Nasir Muhammad.' },
+  MRS: { now: 'Cairo, Egypt', src: 'Ibn Battuta, Rihla', text: 'Qalawun\'s hospital, which Ibn Battuta said was beyond description.' },
+  NIL: { now: 'Cairo, Egypt', src: 'Ibn Battuta, Rihla', text: 'The Nile, he wrote, surpasses all rivers in sweetness and breadth.' },
+  PYR: { now: 'Giza, Egypt', src: 'Ibn Battuta, Rihla', text: 'He described the pyramids as cones of hewn stone without doors.' },
+  KHN: { now: 'Cairo, Egypt', src: 'Raymond, Cairo', text: 'The great market here was built in 1382, after his visit.' },
+  SFI: { now: 'Cairo, Egypt', src: 'Ibn Battuta, Rihla', text: 'He stayed in Sufi lodges, which fed and housed travellers.' },
+  ALX: { now: 'Alexandria, Egypt', src: 'Ibn Battuta, Rihla', text: 'He saw the lighthouse with one side in ruins. When he passed again in 1349 it was a heap.' },
+  AYD: { now: 'Red Sea coast, Sudan', src: 'Ibn Battuta, Rihla', text: 'He went up the Nile to sail from Aydhab, found the port closed by war and turned back.' },
+  DMS: { now: 'Damascus, Syria', src: 'Ibn Battuta, Rihla', text: 'The road to Damascus, where he joined the pilgrim caravan.' },
+  KBA: { now: 'Mecca, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'He made his first pilgrimage in 1326, and returned several times.' },
+  ZMZ: { now: 'Mecca, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The holy well in the mosque.' },
+  ARF: { now: 'Arafat, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Pilgrims stand on the plain of Arafat, the heart of the hajj.' },
+  MNA: { now: 'Mina, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Pilgrims camp and throw stones at the pillars.' },
+  SAI: { now: 'Mecca, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Pilgrims walk seven times between two hills.' },
+  MED: { now: 'Medina, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The caravan from Damascus visited the Prophet\'s tomb on the way.' },
+  IHR: { now: 'Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Pilgrims put on white unsewn cloth.' },
+  CRV: { now: 'Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'After the hajj he joined the caravan going home to Iraq, and kept travelling.' },
+  JDH: { now: 'Jeddah, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Mecca\'s port.' },
+  NJD: { now: 'Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The caravan road across Arabia to Iraq.' },
+  SLT: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'Muhammad bin Tughluq, Ibn Battuta wrote, loved giving gifts and shedding blood above all things.' },
+  QTB: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'A minaret with no equal in the lands of Islam, he said.' },
+  JDG: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'The sultan made him a judge of Delhi.' },
+  GFT: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'Gold, villages and robes, gifts that could turn to danger in a moment.' },
+  JHP: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'A new walled city the sultan built to join older parts of Delhi.' },
+  HZK: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'A great reservoir outside the city.' },
+  DBT: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'Living far above his means, he ran up huge debts, which the sultan paid.' },
+  NZM: { now: 'Delhi, India', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The shrine of the Sufi saint Nizamuddin Auliya, who died in 1325.' },
+  MLT: { now: 'Multan, Pakistan', src: 'Ibn Battuta, Rihla', text: 'The road to Delhi from the west.' },
+  IND: { now: 'Pakistan', src: 'Ibn Battuta, Rihla', text: 'He crossed the Indus in 1333; the sultan\'s spies reported his arrival.' },
+  $TLM: { src: 'Ibn Battuta, Rihla', text: 'East along the coast with caravans.' },
+  $SHP: { src: 'Ibn Battuta, Rihla', text: 'By sea along the coast.' },
+  $HAJ: { src: 'Ibn Battuta, Rihla', text: 'The great caravan from Damascus to Mecca.' },
+  $RED: { src: 'Ibn Battuta, Rihla', text: 'Across the Red Sea.' },
+  $ANT: { src: 'Ibn Battuta, Rihla', text: 'Through Anatolia and across the steppe of the Golden Horde.' },
+  $HKS: { src: 'Ibn Battuta, Rihla', text: 'The mountains were called Hindu Kush, "Hindu killer", he says, for the slaves who died of cold there.' },
+  '~SIM': { src: 'Ibn Battuta, Rihla', text: 'The poison wind of the desert dried up water skins. It locks day 6 until the next turn of whoever drew it.' },
+  '~MNS': { src: 'Ibn Battuta, Rihla', text: 'The monsoon rains. It locks day 10 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

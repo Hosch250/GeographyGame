@@ -64,6 +64,67 @@ export const weather = [
   ['~ICE', 'Pack ice', 9],
 ];
 
+export const icons = {
+  KNG: '👑', NID: '🏘️', FJD: '🏡', BLD: '🔨', THG: '⚖️', STF: '🐟', FST: '🍖', BAP: '✝️', SHT: '⛵', BRG: '🌊',
+  ALT: '⚖️', LAW: '🪨', CNV: '✝️', GYS: '♨️', LHS: '🏠', SAG: '📜', HKL: '🌋', SHE: '🐑', BRF: '🌊', EYR: '⚓',
+  BRT: '🏡', THJ: '⛪', GRD: '🏡', WSE: '🏘️', WAL: '🦭', NRS: '🧊', HLL: '🍖', ICE: '🧊', ESF: '🌊', HRJ: '⚓',
+  LAM: '🏘️', HUT: '🏠', SMT: '🔨', GRP: '🍇', BTN: '🌰', SKR: '🤝', SAL: '🐟', TRE: '🪵', LFB: '🏠', BAY: '🌊',
+  $FAR: '⛵', $OPN: '⛵', $GRN: '⛵', $IRM: '⛵', $HEL: '⛵', $LBR: '⛵', '~FOG': '🌫️', '~ICE': '🧊',
+};
+
+// For the Guidebook. The Saga of the Greenlanders and the Saga of Erik the Red tell this story; L'Anse aux Meadows
+// proves the Norse reached America. Wood cut there has been dated to 1021.
+export const history = {
+  KNG: { now: 'Norway', src: 'Heimskringla, Olaf Tryggvason\'s saga', text: 'King Olaf Tryggvason forced Christianity on Norway and sent missionaries west.' },
+  NID: { now: 'Trondheim, Norway', src: 'Heimskringla, Olaf Tryggvason\'s saga', text: 'The town Olaf founded in 997.' },
+  FJD: { now: 'Western Norway', src: 'Landnámabók', text: 'Too little farmland drove many to settle new lands.' },
+  BLD: { now: 'Western Norway', src: 'Crumlin-Pedersen, Viking-Age Ships', text: 'Ocean-going knarrs carried people, animals and goods.' },
+  THG: { now: 'Gulen, Norway', src: 'Gulathing Law', text: 'The law assembly of western Norway.' },
+  STF: { now: 'Northern Norway', src: 'Egil\'s saga', text: 'Cod dried in the wind kept for years: food for voyages.' },
+  FST: { now: 'Norway', src: 'Heimskringla', text: 'A feast in the longhouse.' },
+  BAP: { now: 'Norway', src: 'Heimskringla, Olaf Tryggvason\'s saga', text: 'Olaf had Leif Eriksson baptised, the sagas say, and sent him to convert Greenland.' },
+  SHT: { now: 'Hernar, Norway', src: 'Landnámabók (Hauksbók)', text: 'Sailing directions say to steer due west from Hernar to reach Greenland.' },
+  BRG: { now: 'Bergen coast, Norway', src: 'Landnámabók', text: 'The coast of western Norway.' },
+  ALT: { now: 'Þingvellir, Iceland', src: 'Íslendingabók', text: 'Iceland\'s assembly, founded around 930, met here each summer.' },
+  LAW: { now: 'Þingvellir, Iceland', src: 'Íslendingabók', text: 'The lawspeaker recited the law from this rock.' },
+  CNV: { now: 'Þingvellir, Iceland', src: 'Íslendingabók 7', text: 'In 999 or 1000 the lawspeaker Thorgeir lay under his cloak for a day and a night, then declared Iceland Christian.' },
+  GYS: { now: 'Haukadalur, Iceland', src: 'Byock, Viking Age Iceland', text: 'Hot springs were used for bathing.' },
+  LHS: { now: 'Iceland', src: 'Byock, Viking Age Iceland', text: 'Houses of turf on stone footings, warm in winter.' },
+  SAG: { now: 'Iceland', src: 'Byock, Viking Age Iceland', text: 'The tales later written down as sagas were told aloud.' },
+  HKL: { now: 'Hekla, Iceland', src: 'Thordarson & Larsen, Volcanism in Iceland', text: 'A volcano later called the gateway to hell. Its great eruption came in 1104.' },
+  SHE: { now: 'Iceland', src: 'Byock, Viking Age Iceland', text: 'Sheep gave wool, the island\'s main export.' },
+  BRF: { now: 'Breiðafjörður, Iceland', src: 'Saga of Erik the Red 2', text: 'Erik the Red sailed from here around 982 to find the land in the west.' },
+  EYR: { now: 'Eyrarbakki, Iceland', src: 'Saga of the Greenlanders 2', text: 'Bjarni Herjólfsson sailed from Eyrar for Greenland, was blown off course and sighted America.' },
+  BRT: { now: 'Qassiarsuk, Greenland', src: 'Saga of Erik the Red 2', text: 'Erik the Red\'s farm.' },
+  THJ: { now: 'Qassiarsuk, Greenland', src: 'Saga of Erik the Red 5', text: 'Erik\'s wife became a Christian and built a small church, refusing to live with him until he converted.' },
+  GRD: { now: 'Igaliku, Greenland', src: 'Saga of Erik the Red', text: 'A great farm, later the bishop\'s seat.' },
+  WSE: { now: 'Near Nuuk, Greenland', src: 'Saga of Erik the Red', text: 'A second, northern settlement.' },
+  WAL: { now: 'Disko Bay, Greenland', src: 'The King\'s Mirror', text: 'Walrus tusks and hides were Greenland\'s great export.' },
+  NRS: { now: 'Disko Bay, Greenland', src: 'Arneborg, Greenland and Europe', text: 'The Norðrsetr, the northern hunting grounds.' },
+  HLL: { now: 'Qassiarsuk, Greenland', src: 'Saga of the Greenlanders', text: 'Erik\'s hall.' },
+  ICE: { now: 'Greenland', src: 'The King\'s Mirror', text: 'Icebergs calved from the glaciers.' },
+  ESF: { now: 'Tunulliarfik fjord, Greenland', src: 'Saga of Erik the Red 2', text: 'The fjord where Erik settled.' },
+  HRJ: { now: 'Ikigait, Greenland', src: 'Saga of the Greenlanders 2', text: 'Herjolf\'s farm near the southern tip, the first landfall from Iceland.' },
+  LAM: { now: 'L\'Anse aux Meadows, Canada', src: 'Ingstad, The Norse Discovery of America; Kuitems et al., Nature 2021', text: 'The only proven Norse site in America, found in 1960. Wood cut there has been dated to 1021.' },
+  HUT: { now: 'L\'Anse aux Meadows, Canada', src: 'Ingstad, The Norse Discovery of America', text: 'Turf halls in the Icelandic style.' },
+  SMT: { now: 'L\'Anse aux Meadows, Canada', src: 'Ingstad, The Norse Discovery of America', text: 'A smithy where bog iron was worked.' },
+  GRP: { now: 'Eastern Canada', src: 'Saga of the Greenlanders 4', text: 'A German in the crew found grapes, and Leif named the land Vinland.', debated: 'Where Vinland lay is argued.', where: true },
+  BTN: { now: 'L\'Anse aux Meadows, Canada', src: 'Ingstad, The Norse Discovery of America', text: 'Butternuts found at the site grow only far to the south: proof of voyages beyond.' },
+  SKR: { now: 'Eastern Canada', src: 'Saga of Erik the Red', text: 'The Norse traded cloth for furs with the people they called Skrælings, then fought them.' },
+  SAL: { now: 'Eastern Canada', src: 'Saga of the Greenlanders', text: 'Salmon bigger than any they had seen.' },
+  TRE: { now: 'Eastern Canada', src: 'Saga of the Greenlanders', text: 'Timber, which Greenland lacked, was loaded for home.' },
+  LFB: { now: 'Eastern Canada', src: 'Saga of the Greenlanders', text: 'Leif\'s booths, the houses he built.', debated: 'Whether L\'Anse aux Meadows is Leifsbúðir is debated.', where: true },
+  BAY: { now: 'L\'Anse aux Meadows, Canada', src: 'Ingstad, The Norse Discovery of America', text: 'The shallow bay by the site.' },
+  $FAR: { src: 'Landnámabók (Hauksbók)', text: 'Past the Faroes, keeping Shetland in sight.' },
+  $OPN: { src: 'Landnámabók', text: 'Days out of sight of land.' },
+  $GRN: { src: 'Saga of Erik the Red 2', text: 'West from Iceland to Greenland.' },
+  $IRM: { src: 'Landnámabók', text: 'Round Greenland\'s southern cape.' },
+  $HEL: { src: 'Saga of the Greenlanders', text: 'Leif named a land of flat stones Helluland and a land of forests Markland.' },
+  $LBR: { src: 'Saga of the Greenlanders', text: 'South along the coast.' },
+  '~FOG': { src: 'Saga of the Greenlanders 2', text: 'Hafvilla: lost in fog with no sense of direction, as Bjarni was. It locks day 6 until the next turn of whoever drew it.' },
+  '~ICE': { src: 'The King\'s Mirror', text: 'Sea ice could trap ships off Greenland. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

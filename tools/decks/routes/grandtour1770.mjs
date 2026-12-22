@@ -64,6 +64,67 @@ export const weather = [
   ['~MAL', 'Malaria season', 9],
 ];
 
+export const icons = {
+  VRS: '👑', LVR: '🖼️', SLN: '🗣️', OPR: '🎭', DNC: '🤺', PRY: '🌳', TLR: '👔', NDM: '⛪', CHR: '🛞', CAL: '🛞',
+  CRN: '🎭', SMK: '⛪', RDT: '🎲', CNL: '🖼️', GND: '🛶', PSP: '💍', OSP: '🎻', MRN: '🫙', LDO: '🏖️', FSN: '⛵',
+  CLS: '🏟️', FRM: '🐄', VAT: '🎶', SPS: '🪜', BTN: '🖌️', PRN: '🖼️', CFC: '☕', CAP: '🗿', PDP: '🚪', APP: '🛣️',
+  VSV: '🌋', PMP: '⛏️', HRC: '🏛️', HAM: '🏺', SCR: '🎭', PSL: '🌊', VRG: '📜', CPR: '🏝️', MOL: '⚓', CHI: '🌳',
+  $MCN: '🏔️', $BRN: '⛰️', $BLG: '🛞', $LRT: '⛪', $PNT: '🦟', $FLC: '⛵', '~SNO': '❄️', '~MAL': '🦟',
+};
+
+// For the Guidebook. Young British gentlemen toured France and Italy to finish their education; 1770 was the
+// Grand Tour's high summer.
+export const history = {
+  VRS: { now: 'Versailles, France', src: 'Black, The British Abroad', text: 'Tourists watched Louis XV dine in public.' },
+  LVR: { now: 'Paris, France', src: 'Crow, Painters and Public Life in Eighteenth-Century Paris', text: 'The Salon, a great art show held at the Louvre every other year.' },
+  SLN: { now: 'Paris, France', src: 'Black, The British Abroad', text: 'Hostesses like Madame Geoffrin gathered writers and philosophers.' },
+  OPR: { now: 'Paris, France', src: 'Black, The British Abroad', text: 'The Opéra reopened in a new hall at the Palais-Royal in 1770.' },
+  DNC: { now: 'Paris, France', src: 'Black, The British Abroad', text: 'Young men took lessons in dancing, fencing and riding.' },
+  PRY: { now: 'Paris, France', src: 'Black, The British Abroad', text: 'The duke of Orléans\'s palace and gardens. Its shopping arcades came in the 1780s.' },
+  TLR: { now: 'Paris, France', src: 'Smollett, Travels through France and Italy', text: 'Smollett grumbled that the first thing an Englishman in Paris had to do was buy French clothes.' },
+  NDM: { now: 'Paris, France', src: 'Black, The British Abroad', text: 'The Gothic cathedral.' },
+  CHR: { now: 'Paris, France', src: 'Black, The British Abroad', text: 'The coach south to Lyon and the Alps.' },
+  CAL: { now: 'Calais, France', src: 'Sterne, A Sentimental Journey', text: 'Travellers from Dover landed at Calais and bought or hired a chaise.' },
+  CRN: { now: 'Venice, Italy', src: 'Black, The British Abroad', text: 'Carnival ran for months, everyone masked.' },
+  SMK: { now: 'Venice, Italy', src: 'Black, The British Abroad', text: 'The basilica and its square, the drawing room of Europe.' },
+  RDT: { now: 'Venice, Italy', src: 'Black, The British Abroad', text: 'The state gaming house, where masked nobles kept the bank. It closed in 1774.' },
+  CNL: { now: 'Venice, Italy', src: 'Links, Canaletto', text: 'Canaletto\'s views were the Grand Tourist\'s favourite souvenir. He had died in 1768; Guardi painted on.' },
+  GND: { now: 'Venice, Italy', src: 'Black, The British Abroad', text: 'The black gondola.' },
+  PSP: { now: 'Venice, Italy', src: 'Black, The British Abroad', text: 'On Ascension Day the doge threw a ring into the sea from his gilded barge.' },
+  OSP: { now: 'Venice, Italy', src: 'Burney, The Present State of Music in France and Italy', text: 'Orphan girls at the Pietà gave famous concerts. Charles Burney heard them in 1770.' },
+  MRN: { now: 'Murano, Venice, Italy', src: 'Black, The British Abroad', text: 'The glassmaking island.' },
+  LDO: { now: 'Lido, Venice, Italy', src: 'Black, The British Abroad', text: 'The sandbar between the lagoon and the sea.' },
+  FSN: { now: 'Fusina, Italy', src: 'Black, The British Abroad', text: 'Boats from Padua along the Brenta ended here.' },
+  CLS: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The Colosseum, overgrown, with Stations of the Cross inside.' },
+  FRM: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The Forum was half buried and used as a cattle market, the "cow field".' },
+  VAT: { now: 'Vatican City', src: 'Leopold Mozart\'s letter of 14 April 1770', text: 'Mozart, aged 14, heard Allegri\'s secret Miserere in the Sistine Chapel in April 1770 and wrote it out from memory.' },
+  SPS: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The square below was the English quarter.' },
+  BTN: { now: 'Rome, Italy', src: 'Bowron, Pompeo Batoni', text: 'Pompeo Batoni painted tourists posed among ruins.' },
+  PRN: { now: 'Rome, Italy', src: 'Wilton-Ely, Piranesi', text: 'Piranesi\'s dramatic etchings of Rome sold to every tourist.' },
+  CFC: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'A café near the Spanish Steps, opened in 1760, haunt of artists.' },
+  CAP: { now: 'Rome, Italy', src: 'Haskell & Penny, Taste and the Antique', text: 'The Capitoline Museum, opened to the public in 1734.' },
+  PDP: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The north gate, where travellers from Florence entered Rome.' },
+  APP: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The road south to Naples, lined with tombs.' },
+  VSV: { now: 'Vesuvius, Italy', src: 'Hamilton, Campi Phlegraei', text: 'The volcano was active. Tourists climbed it with guides.' },
+  PMP: { now: 'Pompei, Italy', src: 'Black, The British Abroad', text: 'Excavated since 1748, but most of the city was still buried.' },
+  HRC: { now: 'Ercolano, Italy', src: 'Black, The British Abroad', text: 'Visitors went down tunnels by torchlight to see a buried theatre.' },
+  HAM: { now: 'Naples, Italy', src: 'Jenkins & Sloan, Vases and Volcanoes', text: 'The British envoy Sir William Hamilton collected Greek vases and studied the volcano.' },
+  SCR: { now: 'Naples, Italy', src: 'Burney, The Present State of Music in France and Italy', text: 'The great opera house of 1737.' },
+  PSL: { now: 'Naples, Italy', src: 'Black, The British Abroad', text: 'The villa-lined hill on the bay.' },
+  VRG: { now: 'Naples, Italy', src: 'Black, The British Abroad', text: 'A Roman tomb visited as the poet Virgil\'s.' },
+  CPR: { now: 'Capri, Italy', src: 'Black, The British Abroad', text: 'The island of the emperor Tiberius.' },
+  MOL: { now: 'Naples, Italy', src: 'Black, The British Abroad', text: 'The harbour mole.' },
+  CHI: { now: 'Naples, Italy', src: 'Black, The British Abroad', text: 'The seafront where society promenaded.' },
+  $MCN: { src: 'Black, The British Abroad', text: 'Porters carried travellers over the pass in chairs, and their dismantled carriages on mules.' },
+  $BRN: { src: 'Black, The British Abroad', text: 'The pass from Germany into Italy.' },
+  $BLG: { src: 'Black, The British Abroad', text: 'By Bologna and over the Apennines to Florence.' },
+  $LRT: { src: 'Black, The British Abroad', text: 'By the shrine of the Holy House at Loreto.' },
+  $PNT: { src: 'Black, The British Abroad', text: 'The road south crossed marshes feared for fever.' },
+  $FLC: { src: 'Black, The British Abroad', text: 'A small sailing boat down the coast.' },
+  '~SNO': { src: 'Black, The British Abroad', text: 'Snow on the Alpine passes. It locks day 3 until the next turn of whoever drew it.' },
+  '~MAL': { src: 'Black, The British Abroad', text: 'Summer fever made Rome and the marshes dangerous. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

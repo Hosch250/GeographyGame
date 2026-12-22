@@ -64,6 +64,67 @@ export const weather = [
   ['~MNS', 'Waiting for the monsoon', 6],
 ];
 
+export const icons = {
+  LJG: '🔨', BAO: '🚢', PRC: '🗼', EMP: '👑', SLK: '🧵', TNF: '⛩️', CRW: '👥', MAH: '📜', LJA: '⚓', CHL: '⚓',
+  SLT: '👑', STK: '🏰', WHS: '📦', TIN: '🪙', MRK: '🧺', PRP: '🤝', JNG: '🌴', RVR: '🌊', STR: '🌊', ANC: '⚓',
+  ZMR: '👑', PEP: '🌶️', TBL: '🪨', BRK: '🖐️', CHT: '🧺', TMP: '🛕', CCN: '🥥', GEM: '💎', HRB: '⚓', BEA: '🏖️',
+  KNG: '👑', PRL: '🦪', HRS: '🐎', LON: '🦁', BZR: '🧺', SMT: '🧂', GRF: '🦒', ENV: '🤝', PRT: '⚓', JRN: '🏝️',
+  $CMP: '⛵', $JAV: '⛵', $CEY: '⛵', $SUM: '⛵', $ARB: '⛵', $MLD: '⛵', '~TYP': '🌀', '~MNS': '🌬️',
+};
+
+// For the Guidebook. Admiral Zheng He's fourth voyage (1413–1415) was the first to sail beyond India to Hormuz. Ma Huan,
+// a Muslim interpreter on board, wrote The Overall Survey of the Ocean's Shores.
+export const history = {
+  LJG: { now: 'Nanjing, China', src: 'Levathes, When China Ruled the Seas', text: 'The shipyards on the Yangtze where the fleet was built.' },
+  BAO: { now: 'Nanjing, China', src: 'Levathes, When China Ruled the Seas', text: 'The largest ships of the fleet, the "treasure ships".', debated: 'Their size is argued: the old figure of 130 metres long seems too large to many historians.' },
+  PRC: { now: 'Nanjing, China', src: 'Levathes, When China Ruled the Seas', text: 'The emperor began a nine-storey porcelain-clad pagoda in 1412.' },
+  EMP: { now: 'Nanjing, China', src: 'Ming Shilu', text: 'The Yongle emperor sent the fleets to show Ming power and bring envoys to court.' },
+  SLK: { now: 'Nanjing, China', src: 'Ma Huan, Overall Survey', text: 'Silk and porcelain went as gifts and trade.' },
+  TNF: { now: 'Nanjing, China', src: 'Changle inscription, 1431', text: 'A temple to the sea goddess Tianfei, protector of sailors.' },
+  CRW: { now: 'Nanjing, China', src: 'Ming Shi', text: 'The fleets carried about 27,000 men.' },
+  MAH: { now: 'Nanjing, China', src: 'Ma Huan, Overall Survey', text: 'Ma Huan, a Muslim who knew Arabic, joined this voyage and wrote it up.' },
+  LJA: { now: 'Taicang, China', src: 'Liujiagang inscription, 1431', text: 'The fleet gathered at the Yangtze mouth.' },
+  CHL: { now: 'Changle, Fujian, China', src: 'Changle inscription, 1431', text: 'The fleet waited here for the northeast monsoon.' },
+  SLT: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'Malacca\'s ruler had been recognised as a king by China and paid visits to the emperor.' },
+  STK: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'The fleet built a walled depot with gates and watchtowers to store goods between voyages.' },
+  WHS: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'Warehouses for the fleet\'s goods.' },
+  TIN: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'Tin cast into blocks was used as money.' },
+  MRK: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'A market for spices from the islands and cloth from India.' },
+  PRP: { now: 'Malacca, Malaysia', src: 'Ming Shilu', text: 'Malacca\'s founder, Parameswara, had visited the Ming court in 1411.' },
+  JNG: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'Tigers sometimes came into the town, Ma Huan says.' },
+  RVR: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'The river through the town, with a bridge.' },
+  STR: { now: 'Strait of Malacca', src: 'Ma Huan, Overall Survey', text: 'The strait between Sumatra and the Malay peninsula.' },
+  ANC: { now: 'Malacca, Malaysia', src: 'Ma Huan, Overall Survey', text: 'The fleet\'s anchorage.' },
+  ZMR: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'The ruler of Calicut, a great port.' },
+  PEP: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Pepper from the hills was the great trade.' },
+  TBL: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Zheng He set up a stone tablet here in 1407 to mark the visit.' },
+  BRK: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Brokers settled prices counting on their fingers and toes, with no mistakes.' },
+  CHT: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Merchant communities handled the trade.' },
+  TMP: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Temples, and mosques for the Muslim merchants.' },
+  CCN: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Ma Huan lists ten uses of the coconut palm.' },
+  GEM: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Precious stones from Ceylon.' },
+  HRB: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Ships anchored off the open beach.' },
+  BEA: { now: 'Kozhikode, India', src: 'Ma Huan, Overall Survey', text: 'Goods came ashore by boat.' },
+  KNG: { now: 'Hormuz, Iran', src: 'Ma Huan, Overall Survey', text: 'The king of Hormuz, rich from trade, sent envoys to China.' },
+  PRL: { now: 'Persian Gulf', src: 'Ma Huan, Overall Survey', text: 'Pearls from the gulf.' },
+  HRS: { now: 'Hormuz, Iran', src: 'Ma Huan, Overall Survey', text: 'Fine horses.' },
+  LON: { now: 'Hormuz, Iran', src: 'Ma Huan, Overall Survey', text: 'Lions, leopards and ostriches went back as tribute.' },
+  BZR: { now: 'Hormuz, Iran', src: 'Ma Huan, Overall Survey', text: 'Merchants from everywhere came to its bazaars, Ma Huan says.' },
+  SMT: { now: 'Hormuz, Iran', src: 'Ma Huan, Overall Survey', text: 'A mountain of salt, red and white, carved into dishes.' },
+  GRF: { now: 'Hormuz, Iran', src: 'Levathes, When China Ruled the Seas', text: 'In 1414 a giraffe reached the emperor from Bengal and was hailed as a qilin, an omen of good rule.' },
+  ENV: { now: 'Hormuz, Iran', src: 'Ming Shilu', text: 'Envoys from many states sailed back with the fleet.' },
+  PRT: { now: 'Hormuz, Iran', src: 'Ma Huan, Overall Survey', text: 'The port on the island.' },
+  JRN: { now: 'Hormuz island, Iran', src: 'Ma Huan, Overall Survey', text: 'The barren island where Hormuz had moved, safe from raids.' },
+  $CMP: { src: 'Ma Huan, Overall Survey', text: 'The first stop, Champa, in today\'s Vietnam.' },
+  $JAV: { src: 'Ma Huan, Overall Survey', text: 'By Java and Palembang, home to Chinese settlers.' },
+  $CEY: { src: 'Ma Huan, Overall Survey', text: 'By Ceylon, where the fleet had fought the local king in 1411.' },
+  $SUM: { src: 'Ma Huan, Overall Survey', text: 'At Samudera on this voyage the fleet captured a rebel, Sekandar, and took him to China.' },
+  $ARB: { src: 'Ma Huan, Overall Survey', text: 'Across the Arabian Sea.' },
+  $MLD: { src: 'Ma Huan, Overall Survey', text: 'By the Maldives, source of cowrie shells.' },
+  '~TYP': { src: 'Levathes, When China Ruled the Seas', text: 'Storms off the China coast. It locks day 3 until the next turn of whoever drew it.' },
+  '~MNS': { src: 'Ma Huan, Overall Survey', text: 'The fleet sailed and returned on the monsoon winds. It locks day 6 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

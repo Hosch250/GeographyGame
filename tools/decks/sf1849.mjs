@@ -24,7 +24,7 @@ export const areas = {
     ['LWF', 'Long Wharf', 0.5, 4], ['AUC', 'Goods auctions', 0.5, 3, 'am'], ['SMP', 'Steamer day', 0.5, 4],
   ],
   streets: [
-    ['MNT', 'Montgomery Street', 0.5, 4], ['MUD', 'Mud in the streets', 0.5, 4], ['LVR', 'Levi\'s dry goods', 0.5, 4],
+    ['MNT', 'Montgomery Street', 0.5, 4], ['MUD', 'Mud in the streets', 0.5, 4], ['LVR', 'A dry goods store', 0.5, 4],
     ['BNK', 'Gold dust bankers', 0.5, 4], ['ASY', 'The assay office', 0.5, 4], ['RST', 'A Chinese restaurant', 0.5, 4],
   ],
   hills: [

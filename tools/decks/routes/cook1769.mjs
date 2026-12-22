@@ -65,6 +65,67 @@ export const weather = [
   ['~SCV', 'Scurvy', 9],
 ];
 
+export const icons = {
+  VNS: '🌅', TRN: '🔭', FRT: '🏰', PRS: '👑', TPA: '🧭', BNK: '🌺', MRA: '🗿', ART: '🖌️', MTV: '⚓', HUA: '🏝️',
+  TUR: '⚓', TLG: '🌊', MRC: '🔭', PAH: '🏰', HAK: '💪', FLX: '🌿', MAP: '🗺️', SND: '🌊', MCB: '🌊', CAP: '🪨',
+  GWE: '👥', SHD: '🛡️', PLT: '🌿', KNG: '🦘', STG: '🐟', WTR: '💧', FLG: '🚩', BKS: '🌼', KRN: '🏖️', CPS: '🪨',
+  REF: '🪸', REP: '🔨', GUG: '👥', GNG: '🦘', TRT: '🐢', GRV: '⛰️', CRL: '🪸', FLY: '🦇', CKT: '⚓', RVM: '🌊',
+  $TSM: '⛵', $TPC: '🧭', $TAS: '⛵', $HKS: '⛵', $BRF: '🪸', $CST: '⛵', '~GAL': '🌊', '~SCV': '🤒',
+};
+
+// For the Guidebook. James Cook sailed in the Endeavour in 1768 to watch the transit of Venus from Tahiti, then, under
+// secret orders, to look for a southern continent. Cook's and Joseph Banks's journals are the sources.
+export const history = {
+  VNS: { now: 'Mahina, Tahiti, French Polynesia', src: 'Cook, Journals (Beaglehole ed.)', text: 'The point where Cook set up his observatory.' },
+  TRN: { now: 'Mahina, Tahiti, French Polynesia', src: 'Cook, Journals', text: 'On 3 June 1769 they timed Venus crossing the sun, to measure the distance to the sun.' },
+  FRT: { now: 'Mahina, Tahiti, French Polynesia', src: 'Cook, Journals', text: 'A small stockade to guard the instruments.' },
+  PRS: { now: 'Tahiti, French Polynesia', src: 'Banks, Endeavour Journal', text: 'A powerful chiefly woman, whom the British took for Tahiti\'s queen.' },
+  TPA: { now: 'Tahiti, French Polynesia', src: 'Banks, Endeavour Journal', text: 'Tupaia, a navigator-priest from Raiatea, sailed with Cook and drew a chart of over 70 islands.' },
+  BNK: { now: 'Tahiti, French Polynesia', src: 'Banks, Endeavour Journal', text: 'The rich young naturalist Joseph Banks collected thousands of plants on the voyage.' },
+  MRA: { now: 'Papara, Tahiti, French Polynesia', src: 'Banks, Endeavour Journal', text: 'Purea\'s great stepped marae, which Banks measured.' },
+  ART: { now: 'Tahiti, French Polynesia', src: 'Banks, Endeavour Journal', text: 'Sydney Parkinson drew plants, animals and people; he died before the voyage ended.' },
+  MTV: { now: 'Tahiti, French Polynesia', src: 'Cook, Journals', text: 'The bay where the Endeavour anchored for three months.' },
+  HUA: { now: 'Huahine, French Polynesia', src: 'Cook, Journals', text: 'Tupaia guided the ship through the islands nearby.' },
+  TUR: { now: 'Gisborne, New Zealand', src: 'Salmond, Two Worlds', text: 'The first landing in New Zealand, in October 1769. Encounters ended with Māori men shot dead.' },
+  TLG: { now: 'Tolaga Bay, New Zealand', src: 'Cook, Journals', text: 'A peaceful stay at Uawa, where Tupaia talked with priests.' },
+  MRC: { now: 'Whitianga, New Zealand', src: 'Cook, Journals', text: 'Cook observed the transit of Mercury here in November 1769.' },
+  PAH: { now: 'New Zealand', src: 'Banks, Endeavour Journal', text: 'Fortified hilltop villages impressed the British.' },
+  HAK: { now: 'New Zealand', src: 'Banks, Endeavour Journal', text: 'Warriors challenged the ship with war dances.' },
+  FLX: { now: 'New Zealand', src: 'Banks, Endeavour Journal', text: 'Māori wove flax into cloaks and nets; Banks saw it as a crop for Britain.' },
+  MAP: { now: 'New Zealand', src: 'Cook, Journals', text: 'Cook sailed round both islands in six months and charted them with remarkable accuracy.' },
+  SND: { now: 'Marlborough Sounds, New Zealand', src: 'Cook, Journals', text: 'A sheltered sound Cook returned to on later voyages.' },
+  MCB: { now: 'Whitianga, New Zealand', src: 'Cook, Journals', text: 'Named for the transit.' },
+  CAP: { now: 'Golden Bay, New Zealand', src: 'Cook, Journals', text: 'The point Cook left from for the west.' },
+  GWE: { now: 'Kurnell, Sydney, Australia', src: 'Cook, Journals', text: 'Two Gweagal men opposed the landing in April 1770; Cook fired at them.' },
+  SHD: { now: 'Kurnell, Sydney, Australia', src: 'Cook, Journals', text: 'A shield was taken from the shore.', debated: 'Whether the shield in the British Museum is the one is disputed.' },
+  PLT: { now: 'Kurnell, Sydney, Australia', src: 'Banks, Endeavour Journal', text: 'Banks and Solander collected so many plants that Cook named the bay for them.' },
+  KNG: { now: 'Sydney, Australia', src: 'Banks, Endeavour Journal', text: 'They glimpsed animals they could not name; the kangaroo was first described further north.' },
+  STG: { now: 'Kurnell, Sydney, Australia', src: 'Cook, Journals', text: 'Cook first called it Stingray Harbour for the huge rays caught there.' },
+  WTR: { now: 'Kurnell, Sydney, Australia', src: 'Cook, Journals', text: 'A stream of fresh water.' },
+  FLG: { now: 'Kurnell, Sydney, Australia', src: 'Cook, Journals', text: 'Where Cook first landed in Australia.' },
+  BKS: { now: 'Sydney, Australia', src: 'Banks, Endeavour Journal', text: 'Flowering shrubs later named Banksia after Banks.' },
+  KRN: { now: 'Kurnell, Sydney, Australia', src: 'Cook, Journals', text: 'The south shore of the bay.' },
+  CPS: { now: 'Sydney, Australia', src: 'Cook, Journals', text: 'A headland named for the botanist Daniel Solander.' },
+  REF: { now: 'Great Barrier Reef, Australia', src: 'Cook, Journals', text: 'On 11 June 1770 the Endeavour struck a reef and nearly sank; guns and ballast were thrown overboard.' },
+  REP: { now: 'Cooktown, Australia', src: 'Cook, Journals', text: 'Seven weeks beached for repairs.' },
+  GUG: { now: 'Cooktown, Australia', src: 'Banks, Endeavour Journal', text: 'The local people, the Guugu Yimithirr, met the crew.' },
+  GNG: { now: 'Cooktown, Australia', src: 'Banks, Endeavour Journal', text: 'The crew learned the Guugu Yimithirr word for a large grey animal: kangaroo.' },
+  TRT: { now: 'Cooktown, Australia', src: 'Cook, Journals', text: 'A quarrel over turtles taken by the crew ended with grass set alight, then a peace made.' },
+  GRV: { now: 'Cooktown, Australia', src: 'Cook, Journals', text: 'Cook climbed the hill to look for a way out through the reef.' },
+  CRL: { now: 'Great Barrier Reef, Australia', src: 'Cook, Journals', text: 'The reef stretched as far as they could see.' },
+  FLY: { now: 'Cooktown, Australia', src: 'Banks, Endeavour Journal', text: 'Fruit bats, which the crew thought looked like the devil.' },
+  CKT: { now: 'Cooktown, Australia', src: 'Cook, Journals', text: 'The site of the repairs, later the town.' },
+  RVM: { now: 'Cooktown, Australia', src: 'Cook, Journals', text: 'Cook named the river for his ship.' },
+  $TSM: { src: 'Cook, Journals', text: 'Secret orders sent Cook south to look for a great southern continent. He found none.' },
+  $TPC: { src: 'Banks, Endeavour Journal', text: 'Tupaia named islands and guided the ship.' },
+  $TAS: { src: 'Cook, Journals', text: 'West across the Tasman Sea.' },
+  $HKS: { src: 'Cook, Journals', text: 'Lieutenant Hicks sighted Australia first, on 19 April 1770.' },
+  $BRF: { src: 'Cook, Journals', text: 'Inside the reef, without knowing it was there.' },
+  $CST: { src: 'Cook, Journals', text: 'Up the east coast, which Cook claimed for Britain.' },
+  '~GAL': { src: 'Cook, Journals', text: 'Gales off New Zealand. It locks day 6 until the next turn of whoever drew it.' },
+  '~SCV': { src: 'Cook, Journals', text: 'Cook fought scurvy with sauerkraut and fresh food; none of his crew died of it. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 

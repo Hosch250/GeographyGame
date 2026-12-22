@@ -59,15 +59,15 @@ export const provinces = [
   ['WAW', 'Wawat', 2, 'Aniba', 'Lower Nubia, flooded by Lake Nasser'],
   ['KSH', 'Kush', 1, 'Napata', 'Upper Nubia, northern Sudan'],
   ['KHA', 'The Southern Oasis', 1, 'Kharga', 'Kharga Oasis'],
-  ['DKH', 'Dakhla Oasis', 1, '', 'Dakhla Oasis'],
-  ['FRF', 'Farafra Oasis', 1, '', 'Farafra Oasis'],
-  ['BAH', 'The Northern Oasis', 1, '', 'Bahariya Oasis'],
-  ['EDS', 'The Eastern Desert', 1, '', 'the Red Sea Hills and the gold mines'],
+  ['DKH', 'Dakhla Oasis', 1, '', 'Dakhla Oasis', 'An oasis in the Western Desert, ruled from the Nile since the Old Kingdom.'],
+  ['FRF', 'Farafra Oasis', 1, '', 'Farafra Oasis', 'The smallest of the Western Desert oases.'],
+  ['BAH', 'The Northern Oasis', 1, '', 'Bahariya Oasis', 'An oasis known for its wine.'],
+  ['EDS', 'The Eastern Desert', 1, '', 'the Red Sea Hills and the gold mines', 'Desert hills with gold mines worked for the pharaohs.'],
   ['SIN', 'Sinai', 1, 'Serabit el-Khadim', 'the Sinai turquoise mines'],
-  ['THN', 'Tjehenu', 1, '', 'the Libyan coast west of the Delta'],
+  ['THN', 'Tjehenu', 1, '', 'the Libyan coast west of the Delta', 'Libyan peoples on the western border; Ramesses II built forts along the coast against them.'],
   ['KNN', 'Canaan', 1, 'Gaza', 'Israel and Palestine'],
   ['UPE', 'Upe', 1, 'Kumidi', 'southern Lebanon and around Damascus'],
-  ['AMR', 'Amurru', 1, '', 'northern Lebanon, held after Kadesh'],
+  ['AMR', 'Amurru', 1, '', 'northern Lebanon and western Syria', 'A kingdom on the Levant coast that went over to Egypt before Kadesh. The Hittites took it back, and the treaty of 1259 BC left it theirs.'],
 ];
 
 export const borders = pairs(`

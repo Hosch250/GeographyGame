@@ -52,19 +52,19 @@ export const provinces = [
   ['CHO', 'Cholula', 1, 'Cholula', 'Cholula, Puebla'],
   ['TZN', 'Tzintzuntzan', 2, 'Tzintzuntzan', 'Michoacán, the Purépecha kingdom'],
   ['MTZ', 'Metztitlan', 1, 'Metztitlan', 'northern Hidalgo'],
-  ['YPZ', 'Yopitzinco', 1, '', 'the coast round Acapulco'],
+  ['YPZ', 'Yopitzinco', 1, '', 'the coast round Acapulco', 'An independent coastal people the Aztecs never conquered.'],
   ['TTP', 'Tututepec', 1, 'Tututepec', 'the Mixtec coast, Oaxaca'],
   ['TEH', 'Tehuantepec', 1, 'Tehuantepec', 'the Zapotec isthmus'],
   ['CTN', 'The Chontal lands', 1, 'Potonchan', 'Tabasco'],
   ['XCL', 'Xicalanco', 1, 'Xicalanco', 'the Laguna de Términos, Campeche'],
   ['MYP', 'Mayapan lands', 1, 'Mani', 'western Yucatán'],
-  ['ECB', 'Chikinchel', 1, '', 'northern Yucatán'],
+  ['ECB', 'Chikinchel', 1, '', 'northern Yucatán', 'A Maya province of northern Yucatán, rich in salt.'],
   ['CHT', 'Chetumal', 1, 'Chetumal', 'southern Quintana Roo'],
   ['ITZ', 'Itza', 1, 'Nojpetén', 'the Petén, Guatemala'],
   ['KCH', 'Kʼicheʼ', 1, 'Qʼumarkaj', 'highland Guatemala'],
   ['KAQ', 'Kaqchikel', 1, 'Iximche', 'highland Guatemala'],
   ['CHI', 'Chiapa', 1, 'Chiapa', 'central Chiapas'],
-  ['CHC', 'Chichimeca lands', 1, '', 'the dry north beyond the frontier'],
+  ['CHC', 'Chichimeca lands', 1, '', 'the dry north beyond the frontier', 'Nomadic peoples of the north, beyond settled Mesoamerica.'],
 ];
 
 export const borders = pairs(`

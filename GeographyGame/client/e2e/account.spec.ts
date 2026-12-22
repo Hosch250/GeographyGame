@@ -247,8 +247,8 @@ test.describe("achievements", () => {
     );
     await page.goto("/account");
 
-    await expect(stat(page, "Achievements")).toHaveText("3 / 31");
-    await expect(section(page)).toContainText("3 of 31 earned");
+    await expect(stat(page, "Achievements")).toHaveText("3 / 35");
+    await expect(section(page)).toContainText("3 of 35 earned");
     await expect(page.locator(".stamp", { hasText: "Rome" }).locator(".tier-mark")).toHaveAttribute("aria-label", "Resident");
 
     // a tier earned on two decks, newest first; one under way shows the run
@@ -259,7 +259,7 @@ test.describe("achievements", () => {
     await expect(group(page, "Passport").getByRole("button", { name: /^Globetrotter/ })).toContainText("4 / 6");
 
     // secrets stay hidden until earned
-    await expect(group(page, "Secret").getByRole("button")).toHaveText(["?SecretKeep playing to find it", "?SecretKeep playing to find it"]);
+    await expect(group(page, "Secret").getByRole("button")).toHaveText(["?SecretKeep playing to find it", "?SecretKeep playing to find it", "?SecretKeep playing to find it"]);
 
     await local.click();
     const detail = page.getByRole("dialog", { name: "Local" });
@@ -277,14 +277,14 @@ test.describe("achievements", () => {
     await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Earned" }).click();
     await expect(section(page).locator(".ach")).toHaveCount(3);
     await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Not yet" }).click();
-    await expect(section(page).locator(".ach")).toHaveCount(28);
+    await expect(section(page).locator(".ach")).toHaveCount(32);
   });
 
   test("a new player has none yet", async ({ page, fake, playAs }) => {
     await playAs(fake.guest("Rowan"));
     await page.goto("/account");
 
-    await expect(stat(page, "Achievements")).toHaveText("0 / 31");
+    await expect(stat(page, "Achievements")).toHaveText("0 / 35");
     await expect(section(page).getByRole("button", { name: /^First stamp/ })).toContainText("Finish a game");
   });
 });

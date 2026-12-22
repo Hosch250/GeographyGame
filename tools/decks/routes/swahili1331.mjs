@@ -64,6 +64,67 @@ export const weather = [
   ['~SQL', 'Squall', 9],
 ];
 
+export const icons = {
+  CST: '💧', CRT: '🌋', IND: '🧺', RSL: '📜', INC: '🌿', MSQ: '🕌', HOT: '☀️', WTR: '💧', HRB: '⚓', ZLA: '⛵',
+  SHK: '👑', FST: '🍚', CLT: '🧵', QDI: '⚖️', FKR: '🕌', CML: '🐫', HMR: '🏘️', BNR: '🏠', RDS: '⚓', BCH: '🏖️',
+  ISL: '🏝️', WDM: '🕌', BAN: '🍌', FSH: '🐟', CRL: '🪸', MNG: '🌳', MLD: '🏘️', PEO: '🙏', OLD: '⚓', KLN: '⚓',
+  HSK: '🏰', GMQ: '🕌', SLT: '🎁', GLD: '🪙', CNS: '🪙', PRC: '🍶', IVR: '🐘', MKB: '🏛️', BAY: '🌊', SGO: '🏘️',
+  $DHW: '⛵', $HRN: '⛵', $BRW: '⛵', $LMU: '⛵', $ZNZ: '⛵', $MFA: '⛵', '~KAS': '🌬️', '~SQL': '⛈️',
+};
+
+// For the Guidebook. In 1331 Ibn Battuta sailed from Aden down the East African coast to Kilwa and back, on the
+// monsoon winds. His Rihla is the source.
+export const history = {
+  CST: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'Rainwater was stored in great cisterns.', debated: 'How old the surviving Tawila tanks are is unknown.' },
+  CRT: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'The town sits inside an old volcanic crater by the sea.' },
+  IND: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'The port of the Indians, he called it, where great ships came from India.' },
+  RSL: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'The Rasulid sultans of Yemen taxed the trade.' },
+  INC: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'Frankincense came from the hills of Dhofar.' },
+  MSQ: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'The town\'s mosque.' },
+  HOT: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'A very hot place, he wrote.' },
+  WTR: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'Aden had no wells or crops; drinking water was sold.' },
+  HRB: { now: 'Aden, Yemen', src: 'Ibn Battuta, Rihla', text: 'The harbour.' },
+  ZLA: { now: 'Zeila, Somalia', src: 'Ibn Battuta, Rihla', text: 'The dirtiest and smelliest town in the world, he said, for its fish and slaughtered camels; he slept on the ship.' },
+  SHK: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'The sultan, whom locals called the shaykh, welcomed the scholar with clothes and food.' },
+  FST: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'Rice in ghee with stews, plantain in milk, pickled mango and ginger.' },
+  CLT: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'Fine cloth woven here was exported to Egypt.' },
+  QDI: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'The sultan sat with his judges and scholars to hear cases.' },
+  FKR: { now: 'Mogadishu, Somalia', src: 'Inscription of 1269', text: 'A coral stone mosque from 1269.' },
+  CML: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'Hundreds of camels were slaughtered every day, he says.' },
+  HMR: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'The old town by the sea.' },
+  BNR: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'Young men rowed out to arriving ships, each claiming a merchant as his guest and handling his trade.' },
+  RDS: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'Ships anchored offshore.' },
+  BCH: { now: 'Mogadishu, Somalia', src: 'Ibn Battuta, Rihla', text: 'The beach landing.' },
+  ISL: { now: 'Mombasa, Kenya', src: 'Ibn Battuta, Rihla', text: 'A large island town, a day\'s sail from the mainland.' },
+  WDM: { now: 'Mombasa, Kenya', src: 'Ibn Battuta, Rihla', text: 'Mosques of wood, finely built.' },
+  BAN: { now: 'Mombasa, Kenya', src: 'Ibn Battuta, Rihla', text: 'Bananas, lemons and citrons grew, but grain came from the mainland.' },
+  FSH: { now: 'Mombasa, Kenya', src: 'Ibn Battuta, Rihla', text: 'People ate fish and bananas.' },
+  CRL: { now: 'Mombasa, Kenya', src: 'Horton, Shanga', text: 'Coral stone buildings spread along the coast in this era.' },
+  MNG: { now: 'Mombasa, Kenya', src: 'Horton & Middleton, The Swahili', text: 'Mangrove poles for roofs, a coastal export.' },
+  MLD: { now: 'Malindi, Kenya', src: 'Horton & Middleton, The Swahili', text: 'A rival port up the coast.' },
+  PEO: { now: 'Mombasa, Kenya', src: 'Ibn Battuta, Rihla', text: 'He found the people religious, chaste and upright.' },
+  OLD: { now: 'Mombasa, Kenya', src: 'Horton & Middleton, The Swahili', text: 'The old harbour on the island\'s east side.' },
+  KLN: { now: 'Mombasa, Kenya', src: 'Horton & Middleton, The Swahili', text: 'The deep-water harbour on the west.' },
+  HSK: { now: 'Kilwa Kisiwani, Tanzania', src: 'Chittick, Kilwa', text: 'The sultan\'s vast cliff-top palace, built in these years.' },
+  GMQ: { now: 'Kilwa Kisiwani, Tanzania', src: 'Chittick, Kilwa', text: 'The great coral stone mosque.' },
+  SLT: { now: 'Kilwa Kisiwani, Tanzania', src: 'Ibn Battuta, Rihla', text: 'Sultan al-Hasan, generous and humble. Ibn Battuta saw him give away his own clothes.' },
+  GLD: { now: 'Kilwa Kisiwani, Tanzania', src: 'Ibn Battuta, Rihla', text: 'Gold from Sofala, far to the south, made Kilwa rich.' },
+  CNS: { now: 'Kilwa Kisiwani, Tanzania', src: 'Chittick, Kilwa', text: 'Kilwa minted its own copper coins.' },
+  PRC: { now: 'Kilwa Kisiwani, Tanzania', src: 'Chittick, Kilwa', text: 'Chinese porcelain found in the ruins.' },
+  IVR: { now: 'Kilwa Kisiwani, Tanzania', src: 'Chittick, Kilwa', text: 'Ivory went to India.' },
+  MKB: { now: 'Kilwa Kisiwani, Tanzania', src: 'Chittick, Kilwa', text: 'The site of a palace built in the 1700s.' },
+  BAY: { now: 'Kilwa Kisiwani, Tanzania', src: 'Ibn Battuta, Rihla', text: 'One of the most beautiful and best-built towns in the world, he wrote.' },
+  SGO: { now: 'Songo Mnara, Tanzania', src: 'Chittick, Kilwa', text: 'A stone town on the next island, built later in the century.' },
+  $DHW: { src: 'Ibn Battuta, Rihla', text: 'Ships sailed south on the northeast monsoon and home on the southwest.' },
+  $HRN: { src: 'Ibn Battuta, Rihla', text: 'Round the Horn of Africa.' },
+  $BRW: { src: 'Horton & Middleton, The Swahili', text: 'By Barawa, a port south of Mogadishu.' },
+  $LMU: { src: 'Horton & Middleton, The Swahili', text: 'By the islands of Lamu and Pate.' },
+  $ZNZ: { src: 'Horton & Middleton, The Swahili', text: 'By the islands of Pemba and Zanzibar.' },
+  $MFA: { src: 'Horton & Middleton, The Swahili', text: 'By Mafia island.' },
+  '~KAS': { src: 'Horton & Middleton, The Swahili', text: 'The northeast monsoon, the kaskazi, failed to blow. It locks day 3 until the next turn of whoever drew it.' },
+  '~SQL': { src: 'Ibn Battuta, Rihla', text: 'A squall at sea. It locks day 9 until the next turn of whoever drew it.' },
+};
+
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {};
 
