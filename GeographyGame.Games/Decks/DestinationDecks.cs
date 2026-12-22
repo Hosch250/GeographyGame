@@ -215,6 +215,7 @@ public static class DestinationDecks
         new(TileSet.Uganda, "Uganda", "UGA", UgandaDeck.TripDays, UgandaDeck.Templates, UgandaDeck.DistinctTiles, UgandaDeck.FullDayCodes, UgandaDeck.AmOnlyCodes, UgandaDeck.PmOnlyCodes),
         new(TileSet.Ulaanbaatar, "Ulaanbaatar", "MNG", UlaanbaatarDeck.TripDays, UlaanbaatarDeck.Templates, UlaanbaatarDeck.DistinctTiles, UlaanbaatarDeck.FullDayCodes, UlaanbaatarDeck.AmOnlyCodes, UlaanbaatarDeck.PmOnlyCodes),
         new(TileSet.Varanasi, "Varanasi", "IND", VaranasiDeck.TripDays, VaranasiDeck.Templates, VaranasiDeck.DistinctTiles, VaranasiDeck.FullDayCodes, VaranasiDeck.AmOnlyCodes, VaranasiDeck.PmOnlyCodes),
+        new(TileSet.Iran, "Iran", "IRN", IranDeck.TripDays, IranDeck.Templates, IranDeck.DistinctTiles, IranDeck.FullDayCodes, IranDeck.AmOnlyCodes, IranDeck.PmOnlyCodes),
     ];
 
     private static readonly Dictionary<TileSet, DestinationDeck> byTileSet = All.ToDictionary(d => d.TileSet);

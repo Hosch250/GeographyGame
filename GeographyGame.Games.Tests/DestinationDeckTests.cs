@@ -232,6 +232,7 @@ public class DestinationDeckTests
         new("Uganda", UgandaDeck.DistinctTiles, UgandaDeck.FullDayCodes, UgandaDeck.TripDays, UgandaDeck.TemplateFullDays, UgandaDeck.Templates, UgandaDeck.AmOnlyCodes, UgandaDeck.PmOnlyCodes, UgandaDeck.FitsSlot),
         new("Ulaanbaatar", UlaanbaatarDeck.DistinctTiles, UlaanbaatarDeck.FullDayCodes, UlaanbaatarDeck.TripDays, UlaanbaatarDeck.TemplateFullDays, UlaanbaatarDeck.Templates, UlaanbaatarDeck.AmOnlyCodes, UlaanbaatarDeck.PmOnlyCodes, UlaanbaatarDeck.FitsSlot),
         new("Varanasi", VaranasiDeck.DistinctTiles, VaranasiDeck.FullDayCodes, VaranasiDeck.TripDays, VaranasiDeck.TemplateFullDays, VaranasiDeck.Templates, VaranasiDeck.AmOnlyCodes, VaranasiDeck.PmOnlyCodes, VaranasiDeck.FitsSlot),
+        new("Iran", IranDeck.DistinctTiles, IranDeck.FullDayCodes, IranDeck.TripDays, IranDeck.TemplateFullDays, IranDeck.Templates, IranDeck.AmOnlyCodes, IranDeck.PmOnlyCodes, IranDeck.FitsSlot),
     ];
 
     public static TheoryData<Deck> AllDecks => [.. decks];

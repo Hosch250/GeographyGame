@@ -212,6 +212,7 @@ export const DECK_LOOKS: Record<string, TourDeckLook> = {
   kazakhstan: { name: "Kazakhstan", icon: "🦅", blurb: "Almaty, Astana and the Charyn Canyon", at: [67, 48] },
   almaty: { name: "Almaty", icon: "🍎", blurb: "The mountains, the bazaar and Big Almaty Lake", at: [76.95, 43.24] },
   uzbekistan: { name: "Uzbekistan", icon: "🕌", blurb: "Samarkand, Bukhara and Khiva on the Silk Road", at: [64.5, 41.4] },
+  iran: { name: "Iran", icon: "🕌", blurb: "Isfahan's great square, the desert city of Yazd and Persepolis", at: [53.7, 32.4], planned: "world" },
   samarkand: { name: "Samarkand", icon: "💠", blurb: "The Registan and the Silk Road domes", at: [66.96, 39.65] },
   philippines: { name: "Philippines", icon: "🏝️", blurb: "Manila, Palawan and the rice terraces", at: [122, 12.5] },
   manila: { name: "Manila", icon: "🚐", blurb: "Intramuros, jeepneys and the bay", at: [120.98, 14.6] },
@@ -270,4 +271,5 @@ export const DECK_LOOKS: Record<string, TourDeckLook> = {
   goldentriangle: { name: "Golden Triangle and the Ganges", icon: "🕌", blurb: "Delhi → Agra → Jaipur → Varanasi" },
   eastcoast: { name: "East Coast Australia", icon: "🐠", blurb: "Sydney → Brisbane → the Whitsundays → Cairns" },
   pacifichop: { name: "Pacific Hop", icon: "🌺", blurb: "Sydney → Fiji → Samoa → Honolulu" },
+  hippietrail: { name: "Hippie Trail", icon: "☮️", blurb: "Istanbul → Tehran → the Khyber Pass → Kathmandu, the 1970s overland route" },
 };

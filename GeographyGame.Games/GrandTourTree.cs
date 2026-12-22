@@ -222,6 +222,7 @@ internal static class GrandTourTree
         new("uganda", "Uganda", TourDeckKind.Country, ["af"], TileSet.Uganda),
         new("ulaanbaatar", "Ulaanbaatar", TourDeckKind.City, ["mongolia"], TileSet.Ulaanbaatar),
         new("varanasi", "Varanasi", TourDeckKind.City, ["northindia"], TileSet.Varanasi),
+        new("iran", "Iran", TourDeckKind.Country, ["as"], TileSet.Iran),
         // planned: the full fix, filling the map, covering the world
         // planned: trails (opened by one deck) and journeys (a win on every city on the route)
         new("incatrail", "Inca Trail", TourDeckKind.Trail, ["cusco"], TileSet.IncaTrail),
@@ -251,6 +252,7 @@ internal static class GrandTourTree
         new("reunification", "Reunification Express", TourDeckKind.Journey, ["hanoi", "hoian", "hochiminh"], TileSet.Reunification),
         new("goldentriangle", "Golden Triangle and the Ganges", TourDeckKind.Journey, ["delhi", "agra", "jaipur", "varanasi"], TileSet.GoldenTriangle),
         new("eastcoast", "East Coast Australia", TourDeckKind.Journey, ["sydney", "brisbane", "cairns"], TileSet.EastCoastAustralia),
-        new("pacifichop", "Pacific Hop", TourDeckKind.Journey, ["sydney", "fiji", "samoa", "honolulu"], TileSet.PacificHop)
+        new("pacifichop", "Pacific Hop", TourDeckKind.Journey, ["sydney", "fiji", "samoa", "honolulu"], TileSet.PacificHop),
+        new("hippietrail", "Hippie Trail", TourDeckKind.Journey, ["istanbul", "iran", "delhi", "kathmandu"], TileSet.HippieTrail)
     ];
 }

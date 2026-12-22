@@ -46,6 +46,7 @@ export const TILE_SETS = {
   MilfordTrack: 228, OverlandTrack: 229, SilkRoad: 230, TransSiberian: 231, OrientExpress: 232, GrandTourOfEurope: 233,
   CapeToCairo: 234, SpiceRoute: 235, SpineOfTheAndes: 236, PanAmerican: 237, Route66: 238, WesternParks: 239,
   Reunification: 240, GoldenTriangle: 241, EastCoastAustralia: 242, PacificHop: 243,
+  HippieTrail: 244,
 };
 
 /** TileSet.cs with TileSet.<name> in it, in value order, and its value. */

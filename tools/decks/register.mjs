@@ -52,7 +52,7 @@ const COUNTRY_ISO = {
   argentina: 'ARG', australia: 'AUS', austria: 'AUT', bahamas: 'BHS', bolivia: 'BOL', botswana: 'BWA', brazil: 'BRA',
   cambodia: 'KHM', cameroon: 'CMR', canada: 'CAN', chile: 'CHL', china: 'CHN', colombia: 'COL', costarica: 'CRI',
   croatia: 'HRV', cuba: 'CUB', czechia: 'CZE', denmark: 'DNK', ecuador: 'ECU', egypt: 'EGY', ethiopia: 'ETH',
-  fiji: 'FJI', finland: 'FIN', france: 'FRA', georgia: 'GEO', germany: 'DEU', ghana: 'GHA', greece: 'GRC',
+  fiji: 'FJI', finland: 'FIN', iran: 'IRN', france: 'FRA', georgia: 'GEO', germany: 'DEU', ghana: 'GHA', greece: 'GRC',
   guatemala: 'GTM', hungary: 'HUN', iceland: 'ISL', indonesia: 'IDN', ireland: 'IRL', italy: 'ITA', jamaica: 'JAM',
   japan: 'JPN', jordan: 'JOR', kazakhstan: 'KAZ', kenya: 'KEN', madagascar: 'MDG', malaysia: 'MYS', maldives: 'MDV',
   mauritius: 'MUS', mexico: 'MEX', mongolia: 'MNG', morocco: 'MAR', namibia: 'NAM', nepal: 'NPL', netherlands: 'NLD',

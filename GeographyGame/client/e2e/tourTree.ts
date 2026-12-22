@@ -190,6 +190,7 @@ export const TOUR_TREE: [id: string, name: string, kind: number, parents: string
   ["almaty", "Almaty", 2, ["kazakhstan"], 29],
   ["uzbekistan", "Uzbekistan", 1, ["as"], 142],
   ["samarkand", "Samarkand", 2, ["uzbekistan"], 121],
+  ["iran", "Iran", 1, ["as"], 245],
   ["philippines", "Philippines", 1, ["as"], 114],
   ["manila", "Manila", 2, ["philippines"], 195],
   ["malaysia", "Malaysia", 1, ["as"], 42],
@@ -247,4 +248,5 @@ export const TOUR_TREE: [id: string, name: string, kind: number, parents: string
   ["goldentriangle", "Golden Triangle and the Ganges", 4, ["delhi", "agra", "jaipur", "varanasi"], 241],
   ["eastcoast", "East Coast Australia", 4, ["sydney", "brisbane", "cairns"], 242],
   ["pacifichop", "Pacific Hop", 4, ["sydney", "fiji", "samoa", "honolulu"], 243],
+  ["hippietrail", "Hippie Trail", 4, ["istanbul", "iran", "delhi", "kathmandu"], 244],
 ];

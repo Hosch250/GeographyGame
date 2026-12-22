@@ -14,6 +14,7 @@ public static partial class RouteDecks
         new(TileSet.EverestBaseCamp, EverestBaseCampDeck.Title, EverestBaseCampDeck.Kind, EverestBaseCampDeck.Countries, EverestBaseCampDeck.Sections, EverestBaseCampDeck.Slots, EverestBaseCampDeck.Places),
         new(TileSet.GoldenTriangle, GoldenTriangleDeck.Title, GoldenTriangleDeck.Kind, GoldenTriangleDeck.Countries, GoldenTriangleDeck.Sections, GoldenTriangleDeck.Slots, GoldenTriangleDeck.Places),
         new(TileSet.GrandTourOfEurope, GrandTourOfEuropeDeck.Title, GrandTourOfEuropeDeck.Kind, GrandTourOfEuropeDeck.Countries, GrandTourOfEuropeDeck.Sections, GrandTourOfEuropeDeck.Slots, GrandTourOfEuropeDeck.Places),
+        new(TileSet.HippieTrail, HippieTrailDeck.Title, HippieTrailDeck.Kind, HippieTrailDeck.Countries, HippieTrailDeck.Sections, HippieTrailDeck.Slots, HippieTrailDeck.Places),
         new(TileSet.IncaTrail, IncaTrailDeck.Title, IncaTrailDeck.Kind, IncaTrailDeck.Countries, IncaTrailDeck.Sections, IncaTrailDeck.Slots, IncaTrailDeck.Places),
         new(TileSet.Kilimanjaro, KilimanjaroDeck.Title, KilimanjaroDeck.Kind, KilimanjaroDeck.Countries, KilimanjaroDeck.Sections, KilimanjaroDeck.Slots, KilimanjaroDeck.Places),
         new(TileSet.KumanoKodo, KumanoKodoDeck.Title, KumanoKodoDeck.Kind, KumanoKodoDeck.Countries, KumanoKodoDeck.Sections, KumanoKodoDeck.Slots, KumanoKodoDeck.Places),

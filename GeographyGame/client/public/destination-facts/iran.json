@@ -1,0 +1,602 @@
+{
+  "deck": "iran",
+  "title": "Iran",
+  "tiles": {
+    "IKA": {
+      "name": "Imam Khomeini Airport",
+      "icon": "✈️",
+      "blurb": "Tehran's international airport, on the road south to Qom and Kashan.",
+      "at": [
+        35.4161,
+        51.1522
+      ]
+    },
+    "GOL": {
+      "name": "Golestan Palace",
+      "icon": "🏰",
+      "blurb": "The Qajar shahs' palace of mirrored halls and tiled courtyards.",
+      "at": [
+        35.68,
+        51.4202
+      ]
+    },
+    "BAZ": {
+      "name": "Tehran Grand Bazaar",
+      "icon": "🛍️",
+      "blurb": "Miles of covered lanes, the old heart of Tehran's trade.",
+      "at": [
+        35.6745,
+        51.4245
+      ]
+    },
+    "JEW": {
+      "name": "National Jewels Museum",
+      "icon": "💎",
+      "blurb": "The crown jewels in a bank vault, open only in the afternoon.",
+      "at": [
+        35.6868,
+        51.4183
+      ]
+    },
+    "NAM": {
+      "name": "National Museum of Iran",
+      "icon": "🏺",
+      "blurb": "Persian history from the Stone Age to the Sasanians.",
+      "at": [
+        35.6869,
+        51.4143
+      ]
+    },
+    "AZD": {
+      "name": "Azadi Tower",
+      "icon": "🗼",
+      "blurb": "The 1971 gateway tower over Tehran's western approach.",
+      "at": [
+        35.6997,
+        51.338
+      ]
+    },
+    "MIL": {
+      "name": "Milad Tower",
+      "icon": "🗼",
+      "blurb": "One of the tallest towers in the world, with views over the city.",
+      "at": [
+        35.7448,
+        51.3753
+      ]
+    },
+    "TAB": {
+      "name": "Tabiat Bridge",
+      "icon": "🌉",
+      "blurb": "A three-level footbridge between two parks, busiest in the evening.",
+      "at": [
+        35.7536,
+        51.4208
+      ]
+    },
+    "DAR": {
+      "name": "Darband teahouses",
+      "icon": "🫖",
+      "blurb": "Teahouses beside a stream at the foot of the Alborz.",
+      "at": [
+        35.8186,
+        51.4247
+      ]
+    },
+    "SAD": {
+      "name": "Sa'dabad Palace",
+      "icon": "🏛️",
+      "blurb": "The last shah's summer palaces in a hillside park.",
+      "at": [
+        35.8217,
+        51.4266
+      ]
+    },
+    "TOC": {
+      "name": "Tochal cable car",
+      "icon": "🚡",
+      "blurb": "A long cable car from north Tehran up the Alborz.",
+      "at": [
+        35.887,
+        51.42
+      ]
+    },
+    "DAM": {
+      "name": "Mount Damavand",
+      "icon": "🌋",
+      "blurb": "Iran's highest peak, a snow-capped volcano.",
+      "at": [
+        35.955,
+        52.11
+      ]
+    },
+    "FIN": {
+      "name": "Fin Garden",
+      "icon": "🌳",
+      "blurb": "A Persian garden of pools and channels fed by a spring.",
+      "at": [
+        33.9366,
+        51.4049
+      ]
+    },
+    "TBT": {
+      "name": "Tabatabaei House",
+      "icon": "🏠",
+      "blurb": "A merchant's mansion with mirrored halls and courtyards.",
+      "at": [
+        33.9771,
+        51.438
+      ]
+    },
+    "BOR": {
+      "name": "Borujerdi House",
+      "icon": "🏠",
+      "blurb": "A carpet merchant's house crowned with windcatchers.",
+      "at": [
+        33.977,
+        51.4394
+      ]
+    },
+    "AGB": {
+      "name": "Agha Bozorg Mosque",
+      "icon": "🕌",
+      "blurb": "A mosque and school with a sunken courtyard.",
+      "at": [
+        33.9792,
+        51.4421
+      ]
+    },
+    "ABY": {
+      "name": "Abyaneh village",
+      "icon": "🏘️",
+      "blurb": "A red mud-brick village in the Karkas mountains.",
+      "at": [
+        33.563,
+        51.604
+      ]
+    },
+    "MRN": {
+      "name": "Maranjab desert",
+      "icon": "🏜️",
+      "blurb": "Dunes, a salt lake and a Safavid caravanserai.",
+      "at": [
+        34.3,
+        51.8
+      ]
+    },
+    "IFN": {
+      "name": "Isfahan Airport",
+      "icon": "✈️",
+      "blurb": "Isfahan's airport, east of the city.",
+      "at": [
+        32.7508,
+        51.8613
+      ]
+    },
+    "NAQ": {
+      "name": "Naqsh-e Jahan Square",
+      "icon": "🕌",
+      "blurb": "One of the largest squares in the world, built by Shah Abbas.",
+      "at": [
+        32.6575,
+        51.6775
+      ]
+    },
+    "SHL": {
+      "name": "Sheikh Lotfollah Mosque",
+      "icon": "🕌",
+      "blurb": "The royal family's private mosque, with a famous tiled dome.",
+      "at": [
+        32.6573,
+        51.679
+      ]
+    },
+    "IMM": {
+      "name": "Shah Mosque",
+      "icon": "🕌",
+      "blurb": "The great blue-tiled mosque on the square's south side.",
+      "at": [
+        32.6547,
+        51.6774
+      ]
+    },
+    "ALI": {
+      "name": "Ali Qapu Palace",
+      "icon": "🏰",
+      "blurb": "A palace with a balcony over the square and a music room.",
+      "at": [
+        32.6574,
+        51.676
+      ]
+    },
+    "CHE": {
+      "name": "Chehel Sotoun",
+      "icon": "🏛️",
+      "blurb": "Forty columns, twenty of them reflected in its pool.",
+      "at": [
+        32.6574,
+        51.6725
+      ]
+    },
+    "QBZ": {
+      "name": "Qeysarieh Bazaar",
+      "icon": "🛍️",
+      "blurb": "The bazaar that runs north from the square.",
+      "at": [
+        32.6609,
+        51.6777
+      ]
+    },
+    "JAM": {
+      "name": "Jameh Mosque of Isfahan",
+      "icon": "🕌",
+      "blurb": "A mosque built over a thousand years, a museum of Persian styles.",
+      "at": [
+        32.6695,
+        51.6853
+      ]
+    },
+    "VNK": {
+      "name": "Vank Cathedral",
+      "icon": "⛪",
+      "blurb": "The Armenian cathedral of New Julfa, painted inside.",
+      "at": [
+        32.6345,
+        51.6555
+      ]
+    },
+    "SIO": {
+      "name": "Si-o-se-pol by night",
+      "icon": "🌉",
+      "blurb": "A 33-arch bridge over the Zayandeh, lit up at night.",
+      "at": [
+        32.6445,
+        51.6673
+      ]
+    },
+    "KHJ": {
+      "name": "Khaju Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge and weir where people meet and sing in the evening.",
+      "at": [
+        32.637,
+        51.679
+      ]
+    },
+    "YZD": {
+      "name": "Yazd Airport",
+      "icon": "✈️",
+      "blurb": "Yazd's airport, west of the old town.",
+      "at": [
+        31.905,
+        54.2765
+      ]
+    },
+    "JMY": {
+      "name": "Jameh Mosque of Yazd",
+      "icon": "🕌",
+      "blurb": "Twin minarets, the tallest in Iran, over the old town.",
+      "at": [
+        31.9017,
+        54.3683
+      ]
+    },
+    "AMC": {
+      "name": "Amir Chakhmaq Complex",
+      "icon": "🏛️",
+      "blurb": "A three-storey facade of arches, lit at night.",
+      "at": [
+        31.8936,
+        54.3713
+      ]
+    },
+    "FIR": {
+      "name": "Fire Temple",
+      "icon": "🔥",
+      "blurb": "A Zoroastrian flame said to have burned since 470.",
+      "at": [
+        31.8889,
+        54.3734
+      ]
+    },
+    "TOW": {
+      "name": "Towers of Silence",
+      "icon": "🪦",
+      "blurb": "Hilltop towers where Zoroastrians once laid out their dead.",
+      "at": [
+        31.849,
+        54.374
+      ]
+    },
+    "DOL": {
+      "name": "Dowlat Abad Garden",
+      "icon": "🌬️",
+      "blurb": "A garden with one of the tallest windcatchers.",
+      "at": [
+        31.901,
+        54.357
+      ]
+    },
+    "ROF": {
+      "name": "Old town rooftops at sunset",
+      "icon": "🌇",
+      "blurb": "Windcatchers and domes from the mud-brick rooftops.",
+      "at": [
+        31.9,
+        54.368
+      ]
+    },
+    "ZUR": {
+      "name": "Zurkhaneh",
+      "icon": "🏋️",
+      "blurb": "Traditional strength training to drums and chanting.",
+      "at": [
+        31.894,
+        54.371
+      ]
+    },
+    "CHK": {
+      "name": "Chak Chak",
+      "icon": "⛰️",
+      "blurb": "A Zoroastrian shrine in a cliff where water drips.",
+      "at": [
+        32.007,
+        53.762
+      ]
+    },
+    "KHR": {
+      "name": "Kharanaq and Meybod",
+      "icon": "🏘️",
+      "blurb": "A crumbling mud-brick village and Meybod's ice house.",
+      "at": [
+        32.335,
+        54.662
+      ]
+    },
+    "SYZ": {
+      "name": "Shiraz Airport",
+      "icon": "✈️",
+      "blurb": "Shiraz's airport, south-east of the city.",
+      "at": [
+        29.5392,
+        52.5898
+      ]
+    },
+    "NAS": {
+      "name": "Nasir al-Mulk Mosque",
+      "icon": "🕌",
+      "blurb": "The Pink Mosque, its stained glass lit by morning sun.",
+      "at": [
+        29.6083,
+        52.5485
+      ]
+    },
+    "ERA": {
+      "name": "Eram Garden",
+      "icon": "🌹",
+      "blurb": "A Persian garden of cypresses, roses and a Qajar palace.",
+      "at": [
+        29.6363,
+        52.5243
+      ]
+    },
+    "HAF": {
+      "name": "Tomb of Hafez",
+      "icon": "📜",
+      "blurb": "The poet Hafez's tomb, crowded with readers at dusk.",
+      "at": [
+        29.6255,
+        52.5583
+      ]
+    },
+    "SAA": {
+      "name": "Tomb of Saadi",
+      "icon": "📜",
+      "blurb": "The tomb of Saadi, Shiraz's other great poet.",
+      "at": [
+        29.622,
+        52.583
+      ]
+    },
+    "KAR": {
+      "name": "Karim Khan Citadel",
+      "icon": "🏯",
+      "blurb": "The Zand dynasty's brick citadel, with a leaning tower.",
+      "at": [
+        29.6168,
+        52.5462
+      ]
+    },
+    "VAK": {
+      "name": "Vakil Bazaar",
+      "icon": "🛍️",
+      "blurb": "A vaulted Zand bazaar of carpets and spices.",
+      "at": [
+        29.6125,
+        52.544
+      ]
+    },
+    "SHC": {
+      "name": "Shah Cheragh",
+      "icon": "✨",
+      "blurb": "A shrine glittering with mirror mosaic.",
+      "at": [
+        29.6094,
+        52.5435
+      ]
+    },
+    "NAR": {
+      "name": "Naqsh-e Rostam",
+      "icon": "🗿",
+      "blurb": "Royal tombs cut into a cliff above Sasanian reliefs.",
+      "at": [
+        29.988,
+        52.874
+      ]
+    },
+    "PSP": {
+      "name": "Persepolis",
+      "icon": "🏛️",
+      "blurb": "The ceremonial capital of the Achaemenid kings.",
+      "at": [
+        29.935,
+        52.891
+      ]
+    },
+    "PAS": {
+      "name": "Pasargadae",
+      "icon": "🏛️",
+      "blurb": "The tomb of Cyrus the Great on an open plain.",
+      "at": [
+        30.194,
+        53.167
+      ]
+    },
+    "TBZ": {
+      "name": "Tabriz Airport",
+      "icon": "✈️",
+      "blurb": "Tabriz's airport, north of the city.",
+      "at": [
+        38.1339,
+        46.235
+      ]
+    },
+    "TBB": {
+      "name": "Tabriz Bazaar",
+      "icon": "🛍️",
+      "blurb": "One of the oldest bazaars in the Middle East.",
+      "at": [
+        38.0806,
+        46.2933
+      ]
+    },
+    "BLM": {
+      "name": "Blue Mosque of Tabriz",
+      "icon": "🕌",
+      "blurb": "A 15th-century mosque known for its blue tiles.",
+      "at": [
+        38.075,
+        46.302
+      ]
+    },
+    "ELG": {
+      "name": "El Goli",
+      "icon": "🌳",
+      "blurb": "A palace on a lake, a favourite evening walk.",
+      "at": [
+        38.023,
+        46.362
+      ]
+    },
+    "KAN": {
+      "name": "Kandovan cliff village",
+      "icon": "🏘️",
+      "blurb": "Homes carved into cone-shaped rocks.",
+      "at": [
+        37.795,
+        46.248
+      ]
+    },
+    "STT": {
+      "name": "Saint Thaddeus Monastery",
+      "icon": "⛪",
+      "blurb": "A remote Armenian monastery near the Turkish border.",
+      "at": [
+        39.0814,
+        44.5464
+      ]
+    },
+    "RAS": {
+      "name": "Rasht market",
+      "icon": "🐟",
+      "blurb": "A busy market of Caspian fish, herbs and olives.",
+      "at": [
+        37.278,
+        49.587
+      ]
+    },
+    "MAS": {
+      "name": "Masuleh",
+      "icon": "🏘️",
+      "blurb": "A hillside village where each roof is the street above.",
+      "at": [
+        37.155,
+        48.987
+      ]
+    },
+    "CAS": {
+      "name": "Caspian coast at Ramsar",
+      "icon": "🏖️",
+      "blurb": "Green mountains meet the Caspian Sea.",
+      "at": [
+        36.92,
+        50.66
+      ]
+    },
+    "BND": {
+      "name": "Bandar Abbas Airport",
+      "icon": "✈️",
+      "blurb": "The Gulf port's airport, for the islands.",
+      "at": [
+        27.2183,
+        56.3778
+      ]
+    },
+    "BBF": {
+      "name": "Bandar Abbas fish market",
+      "icon": "🐟",
+      "blurb": "The morning catch landed from the Gulf.",
+      "at": [
+        27.183,
+        56.273
+      ]
+    },
+    "HRM": {
+      "name": "Hormuz Island",
+      "icon": "🌈",
+      "blurb": "Red, ochre and silver soil on a small island.",
+      "at": [
+        27.064,
+        56.456
+      ]
+    },
+    "QSH": {
+      "name": "Qeshm and the Valley of the Stars",
+      "icon": "🏜️",
+      "blurb": "Canyons carved by wind and rain on the Gulf's biggest island.",
+      "at": [
+        26.87,
+        55.8
+      ]
+    },
+    "HEN": {
+      "name": "Hengam Island dolphins",
+      "icon": "🐬",
+      "blurb": "Boat trips to see dolphins.",
+      "at": [
+        26.65,
+        55.89
+      ]
+    },
+    "$TRN": {
+      "name": "Night train",
+      "icon": "🚂",
+      "blurb": "Sleeper trains link Tehran with the other cities."
+    },
+    "$BUS": {
+      "name": "VIP bus",
+      "icon": "🚌",
+      "blurb": "Comfortable long-distance coaches."
+    },
+    "$SAV": {
+      "name": "Savari shared taxi",
+      "icon": "🚕",
+      "blurb": "Shared taxis that leave when they are full."
+    },
+    "$DOM": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Short hops between the cities."
+    }
+  }
+}

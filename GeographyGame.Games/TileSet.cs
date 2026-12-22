@@ -252,6 +252,8 @@ public enum TileSet
     GoldenTriangle = 241,
     EastCoastAustralia = 242,
     PacificHop = 243,
+    HippieTrail = 244,
+    Iran = 245,
 }
 
 /// <summary>
