@@ -25,7 +25,7 @@ export const placeName = (tileSet: number, iso: string) => DECK_GEO[tileSet]?.pl
 
 /** Band colours for destination tiles, by the kind of day they take (design/half-day-deck-options.html). */
 const DAY_COLORS: Record<string, string> = {
-  "Full day": "#c0504d",
+  "Full day": "#9c4fb8",
   "Half day": "#3f9a8a",
   "Morning only": "#d9892a",
   "Afternoon only": "#6b7fd6",
@@ -41,7 +41,7 @@ const TRIP_COLORS: Partial<Record<RouteSlotKind, string>> = {
   [RouteSlotKind.Walk]: "#6b8f3a",
   [RouteSlotKind.Camp]: "#d9892a",
   [RouteSlotKind.Finish]: "#c0504d",
-  [RouteSlotKind.Full]: "#c0504d",
+  [RouteSlotKind.Full]: "#9c4fb8",
   [RouteSlotKind.Am]: "#3f9a8a",
   [RouteSlotKind.Travel]: "#6b7fd6",
 };

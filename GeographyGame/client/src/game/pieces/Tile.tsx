@@ -27,8 +27,6 @@ const STATE_CLASS: Record<TileState, string> = {
 type Props = {
   tile?: TileType | null;
   width: number;
-  /** Route position (0-based); printed as a 1-based number in the band. */
-  index?: number;
   variant?: "face" | "back" | "empty";
   states?: (TileState | false | null | undefined)[];
   /** Text inside an empty slot. */
@@ -58,7 +56,7 @@ const INFO_MIN_WIDTH = 60;
  * The single tile renderer: a face-up place, the deck's back, or an empty slot. Size classes follow `width`.
  * A face leads with where the place is (a locator map) and its full name; there is no ISO code.
  */
-export function Tile({ tile, width, index, variant, states = [], label, title, tall, onClick }: Props) {
+export function Tile({ tile, width, variant, states = [], label, title, tall, onClick }: Props) {
   const game = useGame();
   const { destination } = game;
   const kind = variant ?? (tile ? "face" : "empty");
@@ -102,7 +100,8 @@ export function Tile({ tile, width, index, variant, states = [], label, title, t
       <>
         <div className="t-band">
           <span>{info.subregion.name}</span>
-          {place ? <b title={place.fullDay ? "Full day" : "Half day"}>{place.fullDay ? "1" : "½"}</b> : index != null && <b>{index + 1}</b>}
+          {/* a stop's place in the route is plain from where it sits: the band only marks a full or half day */}
+          {place && <b title={place.fullDay ? "Full day" : "Half day"}>{place.fullDay ? "1" : "½"}</b>}
         </div>
         <div className="t-map">
           <Locator tile={tile} />

@@ -116,6 +116,7 @@
 .gg .pill.link { background: #e7eef7; }
 .gg .pill.borders { box-shadow: 0 0 0 2px var(--ok); }
 .gg .pill span { font-size: 9.5px; color: #6b7a8f; font-weight: 700; }
+.gg .pill .pill-name { max-width: calc(100% - 6px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 9px; font-style: normal; font-weight: 800; line-height: 1.15; color: var(--ink); }
 .gg .pill.empty { background: transparent; border: 2px dashed rgba(143, 163, 189, .35); color: var(--muted); }
 .gg .pill.empty span { color: var(--muted); }
 .gg .pill.target { cursor: pointer; outline: 2px dashed var(--accent); outline-offset: 2px; }
@@ -133,10 +134,10 @@
 .gg .link.strip:not(.ok) { background: repeating-linear-gradient(90deg, var(--lc) 0 3px, transparent 3px 6px); }
 .gg .vstrip .link.strip { width: 3px; height: 10px; }
 .gg .vstrip .link.strip:not(.ok) { background: repeating-linear-gradient(180deg, var(--lc) 0 3px, transparent 3px 6px); }
-.gg .link.v { height: 18px; display: flex; align-items: center; padding-left: 46px; font-size: 10.5px; color: var(--lc); font-weight: 600; }
-.gg .link.v::before { content: ""; position: absolute; left: 32px; top: -2px; bottom: -2px; width: 4px; border-radius: 2px; background: var(--lc); }
+/* the list's links run down the middle of the rows they join */
+.gg .link.v { height: 18px; align-self: stretch; }
+.gg .link.v::before { content: ""; position: absolute; left: 50%; transform: translateX(-50%); top: -2px; bottom: -2px; width: 4px; border-radius: 2px; background: var(--lc); }
 .gg .link.v:not(.ok)::before { border-radius: 0; background: repeating-linear-gradient(180deg, var(--lc) 0 4px, transparent 4px 7px); }
-.gg .link.v span { opacity: .85; }
 .gg .link.v.compact { height: 14px; }
 
 /* ---------- route ---------- */
@@ -224,6 +225,10 @@
 .gg .hint-pile .pd-hint-link { text-transform: none; letter-spacing: 0; font-weight: 600; }
 .gg .hint-acts { display: flex; gap: 6px; margin-top: 5px; }
 .gg .hint-acts .btn { padding: 5px 10px; font-size: 12px; white-space: nowrap; }
+.gg .over-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.gg .over-acts a.btn { text-decoration: none; display: inline-flex; align-items: center; }
+.gg .over-acts.compact { margin: 0; flex: none; flex-wrap: nowrap; align-items: center; }
+.gg .over-acts.compact .btn { padding: 8px 12px; font-size: 12.5px; white-space: nowrap; }
 /* a previewed discard is outlined in place, at full strength; the hand slot stays empty */
 .gg .pile-wrap .tile.peek { opacity: 1; }
 
@@ -307,6 +312,10 @@
 /* ---------- waiting room & messages ---------- */
 .gg .center-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(440px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow-y: auto; padding: 22px; display: flex; flex-direction: column; gap: 16px; }
 .gg .center-card h2 { margin: 0; font-size: 20px; }
+/* solid, not glass: the map's labels showed through the seats and buttons */
+.gg .center-card.glass { background: rgba(12, 22, 37, .97); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.gg .center-card .deck-chip { margin: 4px 0 2px; }
+.gg .center-card .start-why { margin-top: -8px; font-size: 12.5px; }
 .gg .center-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .gg .seats { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .gg .seat { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-weight: 600; font-size: 14px; }
@@ -317,13 +326,16 @@
 .gg .btn:hover:not(:disabled) { border-color: var(--accent); }
 .gg .btn.primary { background: var(--accent); border-color: var(--accent); color: #1a2433; }
 .gg .btn:disabled { opacity: .5; }
+/* a disabled main button reads as disabled, not as a dim gold one */
+.gg .btn.primary:disabled { opacity: 1; background: var(--surface-2); border-color: transparent; color: var(--muted); }
 .gg .field { flex: 1; min-width: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; color: var(--text); font: inherit; font-size: 14px; }
 .gg .field:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .gg a { color: var(--accent); }
 .gg .game-toast { top: 20px; bottom: auto; cursor: pointer; z-index: 30; }
 
 /* ---------- destination decks (design/half-day-deck-options.html) ---------- */
-.gg { --full-day: #c0504d; --half-day: #3f9a8a; --am-only: #d9892a; --pm-only: #6b7fd6; }
+/* full days are plum, not red: red on the route means a missing border */
+.gg { --full-day: #9c4fb8; --half-day: #3f9a8a; --am-only: #d9892a; --pm-only: #6b7fd6; }
 /* the size badge in a destination tile's band: ½ or 1 */
 .gg .tile.half-day .t-band b, .gg .tile.full-day .t-band b { background: rgba(255, 255, 255, .28); border-radius: .5em; padding: 0 .45em; letter-spacing: 0; }
 /* the day glyph in place of a locator map */
@@ -346,7 +358,7 @@
 .gg .day-board .tile.tall .t-map { flex: 1; height: auto; min-height: 0; padding: .4em .8em; }
 .gg .day-board .tile.tall .t-name { flex: none; min-height: 3.2em; padding-bottom: .5em; }
 .gg .db-day { grid-row: 1; text-align: center; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-bottom: 6px; white-space: nowrap; }
-.gg .db-day.full { color: #ec8a87; }
+.gg .db-day.full { color: #cf9be3; }
 .gg .db-day span { font-weight: 600; }
 .gg .db-slot { grid-column: 1; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--muted); padding-right: 8px; }
 .gg .db-slot.am { color: #f0b061; }
@@ -375,7 +387,7 @@
 /* day headings in the itinerary list */
 .gg .day-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 4px 4px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--text); }
 .gg .day-heading span { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; text-transform: none; color: var(--muted); }
-.gg .day-heading.full span { color: #ec8a87; }
+.gg .day-heading.full span { color: #cf9be3; }
 .gg .route-list > .day-heading:first-child { padding-top: 0; }
 .gg .stop.labelled .stop-n { font-size: 9px; letter-spacing: .02em; }
 

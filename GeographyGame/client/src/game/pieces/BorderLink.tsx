@@ -9,7 +9,7 @@ type Props = {
   orientation: "h" | "v" | "vs" | "strip";
   /** Width of a horizontal link: the gap between two tiles. */
   size?: number;
-  /** Hides the text on a vertical link. */
+  /** A shorter vertical link, for the phone's list. */
   compact?: boolean;
 };
 
@@ -20,13 +20,13 @@ function linkOf(a: Tile | null, b: Tile | null) {
   return {
     state: !known ? "none" : ok ? "ok" : "bad",
     title: !known ? "Empty stop" : `${a!.name} ${ok ? "borders" : "does not border"} ${b!.name}`,
-    text: !known ? "Empty stop" : ok ? "Shares a border" : "No shared border",
   };
 }
 
 /** Solid green when `a` borders `b`, dashed red when it does not, dashed grey while a stop is still empty. */
 export function BorderLink({ a, b, orientation, size = 20, compact }: Props) {
-  const { state, title, text } = linkOf(a, b);
+  // the link's colour and dashes say it; the words are in the tooltip, not printed between the stops
+  const { state, title } = linkOf(a, b);
 
   return (
     <div
@@ -35,9 +35,7 @@ export function BorderLink({ a, b, orientation, size = 20, compact }: Props) {
       title={title}
       role="img"
       aria-label={title}
-    >
-      {orientation === "v" && !compact && <span>{text}</span>}
-    </div>
+    />
   );
 }
 

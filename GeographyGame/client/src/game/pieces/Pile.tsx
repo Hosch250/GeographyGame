@@ -108,10 +108,8 @@ export function Pile({ source, width, short, tapToPreview }: Props) {
       ) : (
         <Tile variant="empty" width={width} states={[enabled && "can"]} label={canDrop ? "Drop" : "Empty"} title={title} onClick={onClick} />
       )}
-      <div className="pile-lbl">
-        {short ? `D${index + 1}` : name}
-        {pile.length > 0 && ` · ${pile.length}`}
-      </div>
+      {/* only the top tile shows: how many lie under it isn't given away */}
+      <div className="pile-lbl">{short ? `D${index + 1}` : name}</div>
     </div>
   );
 }

@@ -20,7 +20,11 @@ type Props = {
   onClick?(): void;
 };
 
-/** Small card used in collapsed route strips: the place's locator map and the stop number. The name is in the tooltip. */
+/**
+ * Small card used in collapsed route strips: the place's locator map and its name (cut to fit). A placed tile shows no
+ * stop number, which its place in the strip already gives; an empty stop keeps it, and a trip's slot label ("3 AM")
+ * stays, since it says more than the position.
+ */
 export function TilePill({ tile, index, target, borders, misfit, label, onClick }: Props) {
   const game = useGame();
   const { highlighted, hoverProps } = useHoverIso(tile?.iso);
@@ -34,7 +38,8 @@ export function TilePill({ tile, index, target, borders, misfit, label, onClick 
   const content = (
     <>
       {tile ? <Locator tile={tile} className="pill-map" /> : <b>—</b>}
-      <span>{number}</span>
+      {tile && info && <em className="pill-name">{info.name}</em>}
+      {(!tile || label) && <span>{number}</span>}
     </>
   );
 

@@ -79,7 +79,7 @@ export function TripBoard({ tileWidth, gap, stop }: Props) {
                     </div>
                   )}
                   <div className="db-cell" style={{ gridColumn: column(d), gridRow: row(k) }}>
-                    <Tile tile={s.tile} width={tileWidth} states={stopStates(s)} label={s.label} title={title(s, i)} onClick={s.onClick} index={i} />
+                    <Tile tile={s.tile} width={tileWidth} states={stopStates(s)} label={s.label} title={title(s, i)} onClick={s.onClick} />
                   </div>
                 </Fragment>
               );

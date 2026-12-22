@@ -52,7 +52,7 @@
   max-height: calc(100vh - 48px);
 }
 
-/* the open games in one row above the tree, on a phone (GamesStrip) */
+/* the open games in one row above the tree (GamesStrip) */
 .games-strip {
   display: flex;
   gap: 10px;
@@ -82,6 +82,14 @@
 
 .games-strip-join:disabled {
   opacity: 0.7;
+}
+
+/* wider screens: Quick join first, then the jump to the list, each at its own width */
+@media (min-width: 700px) {
+  .games-strip { margin: 0 0 18px; }
+  .games-strip button { flex: none; padding: 0 22px; min-height: 46px; font-size: 15px; }
+  .games-strip-join { order: -1; }
+  .games-strip-see { background: none; border: 0; padding: 0 6px; color: var(--accent); font-size: 14px; }
 }
 
 .quick-join {

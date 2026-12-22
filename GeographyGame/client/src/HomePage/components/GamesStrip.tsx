@@ -1,6 +1,6 @@
 /**
- * The open games in one row above the tree, on a phone, where the full list sits below a long tree: how many are open,
- * a jump down to them, and quick join.
+ * The open games in one row above the tree, where the full list sits below a long tree: how many are open, a jump
+ * down to them, and quick join. On a phone the two share the row; wider screens put Quick join first, at its own width.
  */
 export default function GamesStrip({
   openCount,

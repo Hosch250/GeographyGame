@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { getGameAchievements, type GameAchievements } from "../api/achievements";
-import { gamesApi } from "../api/games";
 import { GameMode, GameState, type Game } from "../api/types";
 import { ACHIEVEMENT_BY_ID, categoryOf } from "../achievements/catalog";
 import Medal from "../achievements/Medal";
 import { deckLabel, earnedTitle, progressText } from "../achievements/model";
 import { useUser } from "../user/userContext";
+import { usePlayAgain } from "./hooks/usePlayAgain";
 import "../achievements/achievements.css";
 
 const SEEN_KEY = (gameId: string) => `achievements-seen-${gameId}`;
@@ -17,9 +17,8 @@ const SEEN_KEY = (gameId: string) => `achievements-seen-${gameId}`;
  */
 export default function GameOverCard({ game, onDone }: { game: Game; onDone(): void }) {
   const { me } = useUser();
-  const navigate = useNavigate();
   const [result, setResult] = useState<GameAchievements>();
-  const [starting, setStarting] = useState(false);
+  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode);
   const asked = useRef(false);
 
   const ended = game.gameState === GameState.Finished && game.winningPlayerIndex !== null;
@@ -60,18 +59,6 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
   const finished = route ? (route.kind === 0 ? "finished the trail" : "finished the journey") : trip ? "planned their trip" : "completed their route";
   const title = won ? `${done}. You win!` : `${winner?.name ?? "Someone"} ${finished} and wins!`;
   const nearly = result.nearly && ACHIEVEMENT_BY_ID[result.nearly.id];
-
-  const playAgain = async () => {
-    if (!me || starting) return;
-    setStarting(true);
-    try {
-      const next = await gamesApi(me.userId).createGame(game.tileSet, game.mode);
-      navigate(`/${next.id}`);
-    } catch {
-      // the deck may need a visa this player doesn't hold any more; the lobby says why
-      navigate("/");
-    }
-  };
 
   return (
     <div className="ach-scrim" onClick={(e) => e.target === e.currentTarget && close()}>

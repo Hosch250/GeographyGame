@@ -3,11 +3,13 @@ import { useNavigate } from "react-router-dom";
 import { ATLAS_DECK_IDS } from "../../atlas/data";
 import { DECK_LABELS, deckForTileSet } from "../../details/decks";
 import { GamePlaceSheet } from "../../details/GamePlaceSheet";
+import { gameRegionFor } from "../../HomePage/destinations";
 import { useUser } from "../../user/userContext";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
 import { useViewState } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
 import { Brand } from "../primitives/Brand";
+import { DeckChip } from "../primitives/DeckChip";
 import { GlassPanel } from "../primitives/GlassPanel";
 import { TemplatePicker } from "./TemplatePicker";
 import { InviteLinkButton } from "./waiting/InviteLinkButton";
@@ -61,6 +63,8 @@ export function WaitingRoom() {
   };
 
   const { destination } = game;
+  const deckName = destination?.title ?? gameRegionFor(game.tileSet).name;
+  const missing = game.minPlayers - game.players.length;
 
   return (
     <>
@@ -68,7 +72,8 @@ export function WaitingRoom() {
       <GlassPanel className={`center-card ${destination ? "wide" : ""}`}>
         <Brand />
         <div>
-          <h2>{destination ? `${destination.title}: waiting for players` : "Waiting for players"}</h2>
+          <h2>{deckName}: waiting for players</h2>
+          <DeckChip />
           <p>
             {game.players.length} of {game.maxPlayers} seats taken. The host starts the game once at least {game.minPlayers} players have
             joined{isHost ? ", and can fill any open seat with a bot" : ""}.
@@ -139,6 +144,12 @@ export function WaitingRoom() {
             </button>
           )}
         </div>
+        {isHost && missing > 0 && (
+          <p className="start-why">
+            Start needs {missing === 1 ? "one more player" : `${missing} more players`}. Share the invite link, or add a bot to an open
+            seat.
+          </p>
+        )}
 
         {atlasDeck && (
           <a className="btn explore" href={`/atlas?deck=${atlasDeck}&tab=route`} target="_blank" rel="noopener">

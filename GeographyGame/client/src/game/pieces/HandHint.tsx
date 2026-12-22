@@ -1,3 +1,4 @@
+import { GameOverActions } from "../GameOverActions";
 import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
 import { CompactHint } from "./hint/CompactHint";
@@ -32,6 +33,7 @@ export function HandHint({ variant, onOpenLinks }: { variant: "full" | "compact"
       <div className="hd-kicker">In hand</div>
       <WeatherNote />
       <p className="hd-next">{instruction(turn, false)}</p>
+      {turn.finished && <GameOverActions />}
       {turn.canDraw && (
         <p className="hd-tip">
           {turn.trip

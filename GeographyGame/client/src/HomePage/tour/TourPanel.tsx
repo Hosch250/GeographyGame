@@ -52,6 +52,8 @@ export default function TourPanel({ tour, mode, id, ...actions }: Props) {
           </Link>
         )}
       </div>
+      {/* near the top, so a long list of visas below never pushes it off the screen */}
+      <PanelActions name={d.name} status={status} {...actions} />
       <DeckStatus tour={tour} deck={d} status={status} />
       {kids.length > 0 && (
         <ChipSection title={kidsTitle}>
@@ -77,7 +79,6 @@ export default function TourPanel({ tour, mode, id, ...actions }: Props) {
           ))}
         </ChipSection>
       )}
-      <PanelActions name={d.name} status={status} {...actions} />
     </div>
   );
 }

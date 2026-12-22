@@ -191,11 +191,11 @@ test.describe("starting and joining games", () => {
     await playAs(fake.guest("Rowan"));
     await page.goto("/");
 
-    const quick = page.getByRole("button", { name: /Quick join/ });
+    const quick = openGames(page).getByRole("button", { name: /Quick join/ });
     await expect(quick).toContainText("No open games: starts one with a random deck");
     await quick.click();
 
-    await expect(page.getByRole("heading", { name: /Waiting for players/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /waiting for players/i })).toBeVisible();
     const [call] = fake.callsTo("POST", /^api\/games\/create\/\d+$/);
     // a new traveller holds only the continents' visas
     expect(Number(call.path.split("/").pop())).toBeLessThanOrEqual(5);
@@ -269,8 +269,9 @@ test("a phone shows the open games in a strip above the tree, and jumps down to 
   await expect(page.getByRole("heading", { name: /^Open games/ })).toBeInViewport();
 });
 
-test("the open games strip is only on a phone", async ({ page }) => {
+test("a wide screen shows Quick join at the top too, without scrolling", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: /^Open games/ })).toBeVisible();
-  await expect(page.getByRole("button", { name: /^(\d+ )?open games?$/i })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Quick join", exact: true })).toBeInViewport();
+  await page.getByRole("button", { name: /^(\d+ )?open games?$/i }).click();
+  await expect(page.getByRole("heading", { name: /^Open games/ })).toBeInViewport();
 });

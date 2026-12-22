@@ -36,7 +36,6 @@ export function DayBoard({ tileWidth, gap, stop }: Props) {
         label={s.label}
         title={s.tile ? `${s.label}: ${s.tile.name}` : `${s.label} (empty)`}
         onClick={s.onClick}
-        index={i}
       />
     );
   };

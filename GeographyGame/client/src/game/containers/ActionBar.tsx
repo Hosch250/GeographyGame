@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { GameOverActions } from "../GameOverActions";
 import { useGame } from "../hooks/GameSessionContext";
 import { usePeek } from "../hooks/usePeek";
 import { useTurn } from "../hooks/useTurn";
@@ -8,7 +9,7 @@ import { Piles } from "../pieces/Piles";
 import { GlassPanel } from "../primitives/GlassPanel";
 
 /**
- * Mobile floating bar: your hand with a hint, and the piles. Tapping a discard previews it here first; the hint
+ * Mobile floating bar: your hand with a hint, and the piles (Play again and Lobby once the game is over). Tapping a discard previews it here first; the hint
  * opens the tile's links in a short sheet.
  */
 export function ActionBar() {
@@ -29,7 +30,8 @@ export function ActionBar() {
     <>
       <GlassPanel className="action-bar">
         <HandHint variant="compact" onOpenLinks={() => setLinksOpen(true)} />
-        <Piles width={40} short tapToPreview />
+        {/* once it's over the piles mean nothing: the way on takes their place */}
+        {turn.finished ? <GameOverActions compact /> : <Piles width={40} short tapToPreview />}
       </GlassPanel>
       <MobileTileSheet open={linksOpen} onClose={() => setLinksOpen(false)} />
     </>

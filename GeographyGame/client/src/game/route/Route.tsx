@@ -50,7 +50,6 @@ export function Route(props: Props) {
           <Tile
             tile={s.tile}
             width={props.tileWidth}
-            index={i}
             states={stopStates(s)}
             label={s.label}
             title={s.tile ? `${i + 1}. ${s.tile.name}` : `${s.label} (empty)`}
