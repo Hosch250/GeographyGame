@@ -101,6 +101,15 @@ What it needs:
 - **Guidebook text written from scratch.** None of the current facts (population, exports, holidays, the climate tables) exist for a theme of 1025. Each province needs a short history entry instead. Climate can still be borrowed from where the province lies.
 - **Neutral naming.** Well-documented, settled snapshots keep contested histories manageable.
 
+## Progression: a tree of its own
+
+Historical decks sit in the Grand Tour behind a Now / Then switch (design/historical-geography-mockup.html). The Then tree takes no visas from today's decks:
+
+- **Its continents are only regions.** They group the decks and give no visas. A win on today's Europe opens nothing under Then.
+- **Starting decks are open to everyone.** A deck with no history deck above it is a starting deck, as the continents are today. That covers every empire, and the cities, trails and journeys that sit straight under a region, such as Kaifeng, Great Zimbabwe and Cook's first voyage.
+- **The rest follow today's rules, inside Then.** Empires give the visas for the decks under them, so a win on Japan's old provinces opens Edo and the Tōkaidō. A journey under two empires needs a win on both. A planned empire passes its visa need down, as planned countries do now. A planned starting deck has no need of its own, so the decks under it are open until it's built.
+- **Links to today stay links.** A history deck's "Today" chip and the Guidebook's Today tab point at the modern deck, but they never gate anything.
+
 ## Suggested order
 
 1. One historical journey or trail, such as Hannibal's march or the Oregon Trail. Nearly free, and it tests whether players enjoy the history angle.

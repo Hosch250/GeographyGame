@@ -200,6 +200,8 @@ main { display: grid; place-items: start center; padding: 22px 12px 60px; overfl
 /* empires: a continent-style game, drawn as a shield */
 .tour .node.empire .face { border-radius: 14px 14px 50% 50%; }
 .tour .node.continent .face { font-size: 30px; }
+.tour .node.region .face { border: 2px solid var(--c); background: color-mix(in srgb, var(--c) 12%, var(--bg)); }
+.tour .node.region .sub { color: var(--muted); }
 .tour .node:hover .face { transform: scale(1.06); }
 .tour .node.sel .face { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--accent); }
 .tour .node .name, .tour .node .sub { text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 6px var(--bg); }
@@ -278,6 +280,28 @@ main { display: grid; place-items: start center; padding: 22px 12px 60px; overfl
 .tour .m-twist small { font-size: 11px; font-weight: 800; color: var(--muted); }
 .tour .m-twist-gap { flex: none; width: 40px; margin-left: 6px; }
 .tour .m-row.grand { padding-left: 62px; border-top: 1px solid rgba(42, 63, 95, 0.45); background: rgba(42, 63, 95, 0.18); }
+.tour .m-tv { display: flex; margin: 10px 12px 0; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; flex: none; }
+.tour .m-tv button { flex: 1; border: 0; background: none; color: var(--muted); font-weight: 800; font-size: 13px; padding: 7px 0; }
+.tour .m-tv button[aria-pressed="true"] { background: var(--accent); color: #1d2433; }
+.tour .m-filter { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; }
+.tour .m-filter button { flex: none; display: flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: none; color: var(--muted); font-weight: 700; font-size: 12px; padding: 5px 11px; border-radius: 999px; white-space: nowrap; }
+.tour .m-filter button b { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+.tour .m-filter button i { font-style: normal; opacity: .7; }
+.tour .m-filter button[aria-pressed="true"] { background: var(--surface-2); color: var(--text); border-color: var(--c, var(--accent)); }
+.tour .m-tl { position: relative; }
+.tour .m-tl::before { content: ""; position: absolute; left: 66px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+.tour .m-era { position: relative; margin: 12px 0 6px 52px; padding: 3px 10px; display: inline-block; border-radius: 999px; background: var(--parch); color: var(--rubric); font: italic 700 12px Georgia, serif; }
+.tour .m-tlrow { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; color: inherit; text-align: left; padding: 5px 6px 5px 0; border-radius: 12px; }
+.tour .m-tlrow.sel { background: rgba(245, 177, 61, 0.1); }
+.tour .m-tlrow .yr { width: 52px; flex: none; text-align: right; font: 700 11.5px Georgia, serif; color: var(--muted); }
+.tour .m-tlrow .pin { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; box-shadow: 0 0 0 3px var(--bg); margin-left: 4px; }
+.tour .m-tlrow .node { position: static; transform: none; width: auto; flex: none; }
+.tour .m-tlrow .face { font-size: 16px; }
+.tour .m-tlrow .txt { flex: 1; min-width: 0; }
+.tour .m-tlrow .txt b { display: block; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tour .m-tlrow .txt span { font-size: 11.5px; color: var(--muted); }
+.tour .m-tlrow.open .txt span { color: var(--accent); font-weight: 700; }
+.tour .m-tlrow.planned .txt b { color: #9aaccb; font-weight: 650; }
 .tour .m-sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 200px; overflow: hidden; background: var(--surface); border-radius: 18px 18px 0 0; border-top: 1px solid var(--line); box-shadow: 0 -10px 30px rgba(0,0,0,.4); }
 .tour .m-sheet .grab { display: block; padding: 9px 0 6px; }
 .tour .m-sheet .grab::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto; }
@@ -506,7 +530,7 @@ const DECKS = [
   { key: "empire", label: "Empire · Rome" },
 ];
 const NOTES = {
-  tree: "<b>The Grand Tour, in the past.</b> The same tree as today, with a <b>Now / Then</b> switch. Under <b>Then</b>, each continent opens on its own history: <b>empires</b> stand where countries stand today, and cities as they were, trails and journeys hang under them, so a win on Japan's old provinces gives the visa for Edo and the Tōkaidō. The usual visa rules apply, and a planned empire passes its visa down, as planned countries do now. About a hundred decks, three of them in this mockup. A <b>?</b> badge marks a deck whose sources are thin. Try the <b>Timeline</b> in place of the map.",
+  tree: "<b>The Grand Tour, in the past.</b> A tree of its own behind a <b>Now / Then</b> switch. It takes <b>no visas from today's decks</b>: under <b>Then</b> the continents are only regions that group the decks. Any deck with no history deck above it is a <b>starting deck</b>, open to everyone, as the continents are today. That covers the empires and the cities, trails and journeys that sit straight under a region. <b>Empires</b> stand where countries stand today, with cities as they were, trails and journeys under them, so a win on Japan's old provinces gives the visa for Edo and the Tōkaidō. A planned empire passes its visa down, as planned countries do now. About a hundred decks, three of them in this mockup. A <b>?</b> badge marks a deck whose sources are thin. Try the <b>Timeline</b> in place of the map.",
   journey: "<b>A historical trail on today's map: Hannibal's march, 218 BC.</b> It is an ordinary trail deck: days of walks that end at a camp, from the start at Carthago Nova to the finish at the Trebia, with stages that run in order (a place can't come before one from an earlier stage) and a weather tile. History replaces modern facts. Tiles lead with the ancient name and give today's name underneath. A dashed <b>?</b> marks a place whose location historians debate; on the map it's a dashed ring, with the candidates as small circles. <b>Early snow</b> has locked day 4. The Chronicle tells the story as stages fill. Click any tile or map marker to open its Guidebook entry. Use <b>Then / Now</b> to switch the map labels.",
   city: "<b>A city as it was: Pompeii, AD 79.</b> A destination deck with mornings, afternoons and full days, drawn on a schematic plan of the town. There is no modern basemap for an ancient city; the plan is the map. Places keep the usual AM-only and PM-only rules, here from Roman habits: the market in the morning, the baths in the afternoon. Click a place for its entry.",
   empire: "<b>An empire with its old borders: the Roman Empire, AD 117.</b> A continent-style swap game: ten provinces that border each other, with seas and the Danube as links. The map is drawn like a Roman road map: modern coastlines with the provinces as seats joined by their borders, until vetted province outlines exist. Trajan's last conquests (Armenia, Mesopotamia) carry a note. Click a province for its entry.",
@@ -843,7 +867,9 @@ const HROWS = [
 const HD = {};
 for (const [id, name, kind, year, parents, icon, blurb, x] of HROWS) HD[id] = { id, name, kind, year, parents, icon, blurb, ...x };
 for (const [id, c] of Object.entries(CONT)) HD[id] = { id, name: c.name, kind: "continent", parents: [], icon: c.icon, blurb: "" };
-const PLAYED = { eu: [5, 3], af: [2, 1], as: [3, 2], na: [4, 1], sa: [1, 0], rom117: [3, 1] };
+// Then is its own tree: no visa comes from today's decks. Its continents are only regions that group the decks, and
+// a deck with no history deck above it is a starting deck, open to everyone, as the continents are today.
+const PLAYED = { rom117: [3, 1] };
 const yr = (y) => (y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : `${y}`);
 const KIND = { continent: "Continent", empire: "Empire", city: "City", trail: "Trail", journey: "Journey" };
 const kidsOf = (id) => HROWS.map((r) => HD[r[0]]).filter((d) => d.parents.includes(id));
@@ -852,7 +878,7 @@ const colorOf = (d) => CONT[contOf(d)].c;
 const wonOn = (id) => (PLAYED[id] || [0, 0])[1] > 0;
 const built = (d) => d.kind === "continent" || !!d.built;
 function reqOf(d) {
-  return d.parents.map((p) => {
+  return d.parents.filter((p) => HD[p].kind !== "continent").map((p) => {
     const pd = HD[p];
     if (built(pd)) return { text: `Win a game on ${pd.name}`, done: wonOn(p) };
     const sub = reqOf(pd);
@@ -862,12 +888,15 @@ function reqOf(d) {
 function statusOf(d) {
   if (!built(d)) return "planned";
   if (PLAYED[d.id]) return "stamped";
-  if (d.kind === "continent" || reqOf(d).every((r) => r.done)) return "open";
+  if (d.kind === "continent") return "region";
+  if (reqOf(d).every((r) => r.done)) return "open";
   return "locked";
 }
+const isStart = (d) => d.kind !== "continent" && reqOf(d).length === 0;
 function subOf(d) {
+  if (d.kind === "continent") return `${deepCount(d.id).n} decks`;
   const st = statusOf(d), p = PLAYED[d.id];
-  const s = st === "planned" ? "Planned" : st === "stamped" ? `${p[0]} game${p[0] > 1 ? "s" : ""}${p[1] ? ` · ${p[1]} won` : ""}` : st === "open" ? (d.kind === "continent" ? "Open · play" : "Visa · play") : "Locked";
+  const s = st === "planned" ? "Planned" : st === "stamped" ? `${p[0]} game${p[0] > 1 ? "s" : ""}${p[1] ? ` · ${p[1]} won` : ""}` : st === "open" ? (isStart(d) ? "Open · play" : "Visa · play") : "Locked";
   return d.kind === "continent" ? s : `${yr(d.year)} · ${s}`;
 }
 function deepCount(id, seen = new Set()) {
@@ -913,13 +942,13 @@ function layoutLevel(groups, width) {
   return { parentX: L.MARGIN + W / 2, clouds, height };
 }
 function groupsOf(at) {
-  if (at === "world") return [["Continents", CONT_ORDER.map((c) => HD[c])]];
+  if (at === "world") return [["Regions", CONT_ORDER.map((c) => HD[c])]];
   const k = kidsOf(at);
   return [["Empires", k.filter((d) => d.kind === "empire")], ["Cities as they were", k.filter((d) => d.kind === "city")], ["Trails", k.filter((d) => d.kind === "trail")], ["Journeys", k.filter((d) => d.kind === "journey")]].filter(([, l]) => l.length);
 }
 function nodeHTML(d, x, y, i, top = false) {
   const st = statusOf(d), opens = kidsOf(d.id).length > 0, c = opens ? deepCount(d.id) : null;
-  const sum = c && !top ? `${c.n} deck${c.n > 1 ? "s" : ""} inside${c.planned === c.n ? "" : ` · ${c.planned} planned`}` : "";
+  const sum = c && !top && d.kind !== "continent" ? `${c.n} deck${c.n > 1 ? "s" : ""} inside${c.planned === c.n ? "" : ` · ${c.planned} planned`}` : "";
   return `<button class="node ${d.kind} ${st} ${T.sel === d.id ? "sel" : ""} ${opens && !top ? "opens" : ""} ${top ? "top" : ""}" style="left:${x}px;top:${y}px;--i:${i}" data-pick="${d.id}">
     <span class="face-wrap">${face(d, top ? 72 : d.kind === "continent" ? 64 : 54)}</span>
     <span class="name">${d.name}</span><span class="sub">${subOf(d)}</span>${sum ? `<span class="sum">${sum}</span>` : ""}</button>`;
@@ -973,17 +1002,18 @@ function timelineHTML(width) {
   return s + `</div></div>`;
 }
 function reqList(rs) {
-  return `<ul class="req">${rs.map((r) => `<li class="${r.done ? "done" : ""}">${r.text}${r.until ? ` <span class="until">(until it's built: ${r.until.map((u) => u.text.replace("Win a game on ", "")).join(" + ")}${r.until.every((u) => u.done) ? " ✓" : ""})</span>` : ""}</li>`).join("")}</ul>`;
+  return `<ul class="req">${rs.map((r) => `<li class="${r.done ? "done" : ""}">${r.text}${r.until ? ` <span class="until">(until it's built: ${r.until.length ? r.until.map((u) => u.text.replace("Win a game on ", "")).join(" + ") + (r.until.every((u) => u.done) ? " ✓" : "") : "nothing, it's a starting deck"})</span>` : ""}</li>`).join("")}</ul>`;
 }
 function panelHTML() {
   const d = HD[T.sel], st = statusOf(d), kids = kidsOf(d.id);
   const where = d.kind === "continent" ? "" : [...new Set(d.parents.map((p) => (HD[p].kind === "continent" ? HD[p].name : HD[p].name)))].join(", ");
   let s = `<div class="panel-body"><div class="p-cover" style="--c:${colorOf(d)}">${d.icon}${d.year !== undefined ? `<span class="era">${yr(d.year)}</span>` : ""}</div>`;
-  s += `<div><div class="p-kicker" style="color:${colorOf(d)}">${KIND[d.kind]}${d.kind === "continent" ? " · Then" : ` · inside ${where}`}</div><div class="p-name">${d.name}</div>`;
-  s += `<p class="p-blurb">${d.kind === "continent" ? `${deepCount(d.id).n} decks set in its past: empires with their old borders, cities as they were, and the trails and journeys that crossed it.` : d.blurb}</p></div>`;
-  if (st === "planned") s += `<div class="p-status planned"><h4>Planned</h4>Its visa will need:${reqList(reqOf(d))}</div>`;
+  s += `<div><div class="p-kicker" style="color:${colorOf(d)}">${d.kind === "continent" ? "" : KIND[d.kind]}${d.kind === "continent" ? "Region · Then" : ` · inside ${where}`}</div><div class="p-name">${d.name}</div>`;
+  s += `<p class="p-blurb">${d.kind === "continent" ? `${deepCount(d.id).n} decks set in its past: empires with their old borders, cities as they were, and the trails and journeys that crossed it. Under Then it's a region, not today's ${d.name} deck, so it gives no visas and needs none.` : d.blurb}</p></div>`;
+  if (d.kind === "continent") s += `<div class="p-status"><h4>Starting decks · ${kidsOf(d.id).filter(isStart).length}</h4>The decks here with no history deck above them are open to everyone.</div>`;
+  else if (st === "planned") s += isStart(d) ? `<div class="p-status planned"><h4>Planned · a starting deck</h4>Open to everyone once built.</div>` : `<div class="p-status planned"><h4>Planned</h4>Its visa will need:${reqList(reqOf(d))}</div>`;
   else if (st === "stamped") s += `<div class="p-status ok"><h4>Stamped</h4>${PLAYED[d.id][0]} games, ${PLAYED[d.id][1]} won.${kids.length ? " Its win opens the decks inside." : ""}</div>`;
-  else if (st === "open") s += `<div class="p-status open"><h4>Visa · ready to play</h4>${d.kind === "continent" ? "Open to everyone." : reqList(reqOf(d))}</div>`;
+  else if (st === "open") s += `<div class="p-status open"><h4>Visa · ready to play</h4>${isStart(d) ? "A starting deck: open to everyone." : reqList(reqOf(d))}</div>`;
   if (d.thin) s += `<div class="p-status thin"><h4>Thin sources</h4>${d.thin}</div>`;
   if (kids.length) s += `<div class="p-sec"><h3>Inside · ${kids.length}</h3><div class="chips">${kids.slice(0, 14).map((k) => `<button class="chip ${statusOf(k)}" data-pick="${k.id}">${k.icon} ${k.name}</button>`).join("")}${kids.length > 14 ? `<span class="chip">+${kids.length - 14}</span>` : ""}</div></div>`;
   if (d.today) s += `<div class="p-sec"><h3>Today</h3><div class="chips"><span class="chip now">🧭 ${d.today}</span></div></div>`;
@@ -1002,9 +1032,25 @@ function tourDesktop() {
   const chips = [`<button aria-pressed="${T.at === "world"}" data-at="world">World</button>`, ...CONT_ORDER.map((c) => `<button style="--c:${CONT[c].c}" aria-pressed="${T.cont === c && T.at !== "world"}" data-at="${c}">${CONT[c].name} <i>${deepCount(c).n}</i></button>`)].join("");
   return `<div class="tour desk-tour">${tourBar(false)}<div class="tour-body"><div class="tree-wrap"><div class="focus">${chips}<span class="tv"><button data-tv="tree" aria-pressed="${T.view === "tree"}">Tree</button><button data-tv="timeline" aria-pressed="${T.view === "timeline"}">Timeline</button></span></div>${T.view === "timeline" ? timelineHTML(980) : levelHTML(980)}</div><aside class="panel">${panelHTML()}</aside></div></div>`;
 }
+// the phone's timeline runs down the page: decks by year under era headings, one colour per continent
+const ERAS = [[-9999, "Before 500 BC"], [-500, "500 BC to AD 500"], [500, "500 to 1000"], [1000, "1000 to 1500"], [1500, "1500 to 1750"], [1750, "1750 to 1950"]];
+function phoneTimeline() {
+  const decks = HROWS.map((r) => HD[r[0]]).filter((d) => T.tlc === "all" || contOf(d) === T.tlc).sort((a, b) => a.year - b.year);
+  let s = `<div class="m-filter"><button data-tlc="all" aria-pressed="${T.tlc === "all"}">All <i>${HROWS.length}</i></button>${CONT_ORDER.map((c) => `<button data-tlc="${c}" style="--c:${CONT[c].c}" aria-pressed="${T.tlc === c}"><b></b>${CONT[c].name}</button>`).join("")}</div><div class="m-tl">`;
+  let era = -1;
+  for (const d of decks) {
+    const e = ERAS.findLastIndex(([y]) => d.year >= y);
+    if (e !== era) { era = e; s += `<div class="m-era">${ERAS[e][1]}</div>`; }
+    const c = colorOf(d), st = statusOf(d);
+    s += `<button class="m-tlrow ${st} ${T.sel === d.id ? "sel" : ""}" style="--c:${c}" data-pick="${d.id}"><span class="yr">${yr(d.year)}</span><span class="pin"></span><span class="node ${d.kind} ${st}">${face(d, 32)}</span><span class="txt"><b>${d.name}</b><span>${KIND[d.kind]} · ${CONT[contOf(d)].name} · ${subOf(d).split(" · ").slice(1).join(" · ")}</span></span></button>`;
+  }
+  return s + `</div>`;
+}
 function tourPhone() {
-  let s = `<div class="tour ph-tour">${tourBar(true)}<div class="m-list">`;
-  if (T.era === "now") return s + `<div class="now-note">Today's Grand Tour, as in the game.</div></div></div>`;
+  let s = `<div class="tour ph-tour">${tourBar(true)}`;
+  if (T.era === "now") return s + `<div class="m-list"><div class="now-note">Today's Grand Tour, as in the game.</div></div></div>`;
+  s += `<div class="m-tv"><button data-tv="tree" aria-pressed="${T.view === "tree"}">Tree</button><button data-tv="timeline" aria-pressed="${T.view === "timeline"}">Timeline</button></div><div class="m-list">`;
+  if (T.view === "timeline") return s + phoneTimeline() + `</div><div class="m-sheet"><span class="grab"></span><div class="sheet-in">${panelHTML()}</div></div></div>`;
   for (const c of CONT_ORDER) {
     const cd = HD[c], open = T.cont === c, n = deepCount(c).n;
     s += `<div class="m-sec"><button class="m-row cont ${statusOf(cd)}" data-at="${c}">${`<span class="node continent ${statusOf(cd)}">${face(cd, 40)}</span>`}<span class="txt"><b>${cd.name}</b><span>${n} decks then · ${subOf(cd)}</span></span><span class="chev">${open ? "⌄" : "›"}</span></button>`;
@@ -1020,7 +1066,7 @@ function tourPhone() {
   s += `<div class="m-sheet"><span class="grab"></span><div class="sheet-in">${panelHTML()}</div></div>`;
   return s + `</div>`;
 }
-const T = { era: "then", at: "eu", cont: "eu", sel: "rom117", view: "tree" };
+const T = { era: "then", at: "eu", cont: "eu", sel: "rom117", view: "tree", tlc: "all" };
 
 /* ---------- wiring ---------- */
 function render() {
@@ -1037,8 +1083,9 @@ function render() {
   document.getElementById("flabel").textContent = S.deck === "tree" ? (view === "phone" ? "Home page, phone" : "Home page, desktop") : view === "phone" ? "Phone, 390 wide" : "Desktop, 1280 × 780";
 }
 document.addEventListener("click", (e) => {
-  const el = e.target.closest("[data-deck],[data-view],[data-names],[data-open],[data-close],[data-gb],[data-pick],[data-at],[data-tv],[data-era]");
+  const el = e.target.closest("[data-deck],[data-view],[data-names],[data-open],[data-close],[data-gb],[data-pick],[data-at],[data-tv],[data-era],[data-tlc]");
   if (!el) return;
+  if (el.dataset.tlc) { T.tlc = el.dataset.tlc; render(); return; }
   if (el.dataset.pick) { const d = HD[el.dataset.pick]; T.sel = d.id; if (T.view === "tree" && kidsOf(d.id).length && S.view !== "phone") { T.at = d.id; if (d.kind === "continent") T.cont = d.id; } render(); return; }
   if (el.dataset.at) { T.at = el.dataset.at; T.view = "tree"; if (T.at !== "world") { T.sel = T.at; if (HD[T.at].kind === "continent") T.cont = T.at; } render(); return; }
   if (el.dataset.tv) { T.view = el.dataset.tv; render(); return; }
