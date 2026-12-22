@@ -4,6 +4,7 @@ import { ATLAS_DECK_IDS } from "../../atlas/data";
 import { DECK_LABELS, deckForTileSet } from "../../details/decks";
 import { GamePlaceSheet } from "../../details/GamePlaceSheet";
 import { gameRegionFor } from "../../HomePage/destinations";
+import { ActionType } from "../../api/types";
 import { useUser } from "../../user/userContext";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
 import { useViewState } from "../hooks/useViewState";
@@ -35,6 +36,8 @@ export function WaitingRoom() {
   // the host took this visitor out of the waiting room; the server won't let them join again
   const removed = !inGame && !!game.removedMe;
   const canStart = isHost && game.players.length >= game.minPlayers;
+  // the server offers goal cards on continent decks only
+  const canSetGoals = isHost && !!game.me?.nextActionTypes.includes(ActionType.SetGoals);
 
   const [draftName, setDraftName] = useState(user?.name ?? "");
   const currentName = inGame ? game.players[meIndex].name : (user?.name ?? "");
@@ -109,6 +112,27 @@ export function WaitingRoom() {
               <strong>Private game.</strong> It isn't listed on the home page, so only people you send the invite link to can join.
             </span>
           </label>
+        )}
+
+        {canSetGoals && (
+          <label className="privacy">
+            <input
+              type="checkbox"
+              checked={!!game.goalsOn}
+              disabled={busy}
+              onChange={(e) => run((api) => api.setGoals(game.id, e.target.checked))}
+            />
+            <span>
+              <strong>🎒 Goal cards.</strong> Everyone is dealt three secret goals at the start and keeps one, like "3 places exporting
+              coffee". A finished route only wins if it meets your goal.
+            </span>
+          </label>
+        )}
+        {game.goalsOn && !isHost && (
+          <p className="goals-on">
+            🎒 <strong>Goal cards are on.</strong> You'll keep one of three secret goals at the start, and your route only wins if it
+            meets it.
+          </p>
         )}
 
         {destination && (

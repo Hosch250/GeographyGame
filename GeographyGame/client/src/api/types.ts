@@ -43,6 +43,8 @@ export type Player = {
   bot?: BotKind | null;
   /** A bot's player id, so the host can take it out of its seat. */
   botId?: string | null;
+  /** Goal games, once the game is over: the goal the player kept and how their route did. Never sent before. */
+  goal?: Goal | null;
 };
 
 /** A slot in a destination route (the API's DaySlot): a full day, or the morning or afternoon of a split day. */
@@ -150,6 +152,39 @@ export type PlayerHand = {
   openSlots?: number[] | null;
   /** Route games: discard piles whose top only fits the day the weather has locked, so can't be taken. */
   blockedPiles?: boolean[] | null;
+  /** Goal games: the goal you kept, with your route's progress toward it. */
+  goal?: Goal | null;
+  /** Goal games, until you choose: the three goals you were dealt. */
+  goalOffer?: Goal[] | null;
+};
+
+/** The kinds of goal card. A player's three offered cards come from three different families. */
+export type GoalFamily = "People" | "Trade" | "Land" | "Climate" | "Holidays" | "History" | "Language" | "Transport";
+
+/** How far a route is toward a goal: the count (or total, or span) it has against what it needs, and the codes that count. */
+export type GoalProgress = {
+  met: boolean;
+  have: number;
+  need: number;
+  counting: string[];
+};
+
+/** A goal card as the game's deck deals it (design/guidebook-goal-cards.md). */
+export type Goal = {
+  id: string;
+  family: GoalFamily;
+  icon: string;
+  title: string;
+  /** The rule with its setting filled in: "3 places exporting crude oil". */
+  rule: string;
+  /** The Guidebook section with the facts: "Trade → Exports". */
+  lookIn: string;
+  /** The share of random winning routes on this deck that meet it, in percent. */
+  rate: number;
+  /** With a goal kept: the route's progress toward it. */
+  progress?: GoalProgress | null;
+  /** With a goal kept: the route would win but for the goal. */
+  routeComplete?: boolean;
 };
 
 export type Game = {
@@ -181,6 +216,8 @@ export type Game = {
   isPrivate?: boolean;
   /** The host took you out of the waiting room, so you can't join again. */
   removedMe?: boolean;
+  /** Goal cards are on: each player keeps one of three goals, and a route only wins if it meets it. */
+  goalsOn?: boolean;
 };
 
 export const ActivityType = {
@@ -203,6 +240,8 @@ export const ActivityType = {
   ReturnedTile: 15,
   /** The host took this person out of the waiting room. */
   Removed: 16,
+  /** Goal games: a player kept a goal; `goal` names it in your own entry only. */
+  ChoseGoal: 17,
 } as const;
 
 /**
@@ -227,6 +266,8 @@ export type GameActivity = {
   region: number | null;
   /** For a template choice, the template picked (0-2). */
   template: number | null;
+  /** For your own goal choice, the card kept; never sent for anyone else's. */
+  goal?: string | null;
 };
 
 export const MAX_PLAYERS = 4;
@@ -245,6 +286,8 @@ export const ActionType = {
   ChooseTemplate: 9,
   ReturnTile: 10,
   SetPrivacy: 11,
+  SetGoals: 12,
+  ChooseGoal: 13,
 } as const;
 
 export const GameState = {

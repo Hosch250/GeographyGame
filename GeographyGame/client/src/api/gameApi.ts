@@ -23,6 +23,10 @@ export function gameApi(userId: string) {
       act(gameId, ActionType.PlayerLeave, { id: userId, seat, name }),
     /** Host only, before the start: keep the game off the open games list, or put it back. */
     setPrivate: (gameId: string, isPrivate: boolean) => act(gameId, ActionType.SetPrivacy, { private: isPrivate }),
+    /** Host only, before the start, on a continent deck: turn goal cards on or off. */
+    setGoals: (gameId: string, on: boolean) => act(gameId, ActionType.SetGoals, { on }),
+    /** Goal games: keep one of the three goals you were dealt. Once, before your first draw. */
+    chooseGoal: (gameId: string, goal: string) => act(gameId, ActionType.ChooseGoal, { goal }),
     changeName: (gameId: string, newName: string) => act(gameId, ActionType.ChangeName, { id: userId, newName }),
     startGame: (gameId: string) => act(gameId, ActionType.StartGame),
     chooseTemplate: (gameId: string, template: number) => act(gameId, ActionType.ChooseTemplate, { id: userId, template }),

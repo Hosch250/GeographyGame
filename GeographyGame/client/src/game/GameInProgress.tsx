@@ -1,4 +1,6 @@
 import { GamePlaceSheet } from "../details/GamePlaceSheet";
+import { GoalHoverProvider } from "./goals/GoalHoverProvider";
+import { GoalPicker } from "./goals/GoalPicker";
 import { HoverIsoProvider } from "./hooks/useHoverIso";
 import { PeekProvider } from "./hooks/usePeek";
 import { useViewState } from "./hooks/useViewState";
@@ -12,12 +14,15 @@ export function GameInProgress() {
 
   return (
     <HoverIsoProvider>
-      <PeekProvider>
-      {view === "mobile" && <MobileGameLayout />}
-      {view === "half" && <HalfGameLayout />}
-      {view === "desktop" && <DesktopGameLayout />}
-      <GamePlaceSheet view={view} />
-      </PeekProvider>
+      <GoalHoverProvider>
+        <PeekProvider>
+          {view === "mobile" && <MobileGameLayout />}
+          {view === "half" && <HalfGameLayout />}
+          {view === "desktop" && <DesktopGameLayout />}
+          <GoalPicker view={view} />
+          <GamePlaceSheet view={view} />
+        </PeekProvider>
+      </GoalHoverProvider>
     </HoverIsoProvider>
   );
 }

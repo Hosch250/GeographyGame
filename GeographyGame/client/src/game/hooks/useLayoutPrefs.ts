@@ -2,7 +2,7 @@ import { useCallback, useState } from "react";
 import type { ViewState } from "./useViewState";
 
 export type RoutePos = "bottom" | "left";
-export type SheetTab = "route" | "activity";
+export type SheetTab = "route" | "activity" | "goal";
 /** Half desktop's feed panel: the tile details or the activity feed. */
 export type FeedTab = "hand" | "activity";
 

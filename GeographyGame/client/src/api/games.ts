@@ -19,9 +19,14 @@ export function gamesApi(userId: string) {
       return games.map((game) => ({ ...game, lastActiveOn: parseUtc(game.lastActiveOn) }));
     },
 
-    /** A Grand Tour game needs a visa for the deck; the server refuses it otherwise. A private game isn't listed as open. */
-    createGame: (tileSet: number, mode: GameMode = GameMode.GrandTour, isPrivate = false) => {
-      const query = [mode === GameMode.FreePlay ? `mode=${mode}` : "", isPrivate ? "private=true" : ""].filter(Boolean).join("&");
+    /**
+     * A Grand Tour game needs a visa for the deck; the server refuses it otherwise. A private game isn't listed as open.
+     * Goal cards can only be on for a continent deck.
+     */
+    createGame: (tileSet: number, mode: GameMode = GameMode.GrandTour, isPrivate = false, goals = false) => {
+      const query = [mode === GameMode.FreePlay ? `mode=${mode}` : "", isPrivate ? "private=true" : "", goals ? "goals=true" : ""]
+        .filter(Boolean)
+        .join("&");
       return request<Game>("POST", `api/games/create/${tileSet}${query ? `?${query}` : ""}`, {});
     },
 

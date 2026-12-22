@@ -18,7 +18,7 @@ const SEEN_KEY = (gameId: string) => `achievements-seen-${gameId}`;
 export default function GameOverCard({ game, onDone }: { game: Game; onDone(): void }) {
   const { me } = useUser();
   const [result, setResult] = useState<GameAchievements>();
-  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate);
+  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate, game.goalsOn);
   const asked = useRef(false);
 
   const ended = game.gameState === GameState.Finished && game.winningPlayerIndex !== null;
@@ -72,6 +72,11 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
             <p>
               {deckLabel(game.tileSet)} · {game.players.length} players
             </p>
+            {winner?.goal && (
+              <p className="win-goal">
+                {won ? "Your" : `${winner.name}'s`} route met {winner.goal.icon} {winner.goal.title}.
+              </p>
+            )}
           </div>
         </div>
         <div className="earned-title">

@@ -6,6 +6,7 @@ import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
 import { MapModeControl } from "../map/MapModeControl";
 import { GuideLink } from "../primitives/GuideLink";
+import { GoalPanel } from "../goals/GoalPanel";
 import { HandHint } from "../pieces/HandHint";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
@@ -60,6 +61,7 @@ export function DesktopGameLayout() {
               <HandHint variant="full" />
             </div>
           </GlassPanel>
+          <GoalPanel />
           <GlassPanel className="d-activity">
             <ActivityPanel open={prefs.feedOpen} onToggle={() => setPref("feedOpen", !prefs.feedOpen)} />
           </GlassPanel>

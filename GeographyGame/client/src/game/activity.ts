@@ -49,7 +49,13 @@ export function describe(game: Game, entry: GameActivity): string {
       }
       return destination
         ? `${who} started the game. Take turns filling your route, placing each tile in a stop it fits, then link all ${game.routeLength} stops of your ${destination.tripDays}-day trip.`
-        : `${who} started the game. Fill your route, then link 10 places that border each other.`;
+        : game.goalsOn
+          ? `${who} started the game. Keep one of your three goals, fill your route, then link 10 places that border each other and meet your goal.`
+          : `${who} started the game. Fill your route, then link 10 places that border each other.`;
+    case ActivityType.ChoseGoal: {
+      const kept = isMe && game.me?.goal && game.me.goal.id === entry.goal ? game.me.goal : null;
+      return kept ? `You kept ${kept.icon} ${kept.title} as your goal.` : `${who} packed their guidebook: a goal, kept secret.`;
+    }
     case ActivityType.ChoseTemplate:
       return `${who} picked template ${templateLetter(entry.template ?? 0)}.`;
     case ActivityType.DrewFromDeck:

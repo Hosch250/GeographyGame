@@ -8,9 +8,10 @@ import { gamePlaceInfo } from "../geo/geo";
 import { Locator } from "../geo/Locator";
 import { useGame } from "../hooks/GameSessionContext";
 import { useHoverIso } from "../hooks/useHoverIso";
+import { FAMILY_COLOR, useGoalHover } from "../goals/goals";
 
-/** `moved`: a replay rings the tile the move just placed. */
-export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit" | "locked" | "moved";
+/** `moved`: a replay rings the tile the move just placed. `goal`: the tile counts toward your goal (a dot in its corner). */
+export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit" | "locked" | "moved" | "goal";
 
 const STATE_CLASS: Record<TileState, string> = {
   can: "can",
@@ -22,6 +23,7 @@ const STATE_CLASS: Record<TileState, string> = {
   misfit: "misfit",
   locked: "locked",
   moved: "moved",
+  goal: "goal",
 };
 
 type Props = {
@@ -61,6 +63,11 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
   const { destination } = game;
   const kind = variant ?? (tile ? "face" : "empty");
   const { highlighted, hoverProps } = useHoverIso(kind === "face" ? tile?.iso : null);
+  // a hovered goal card lights up the tiles that count toward it
+  const goalHover = useGoalHover();
+  const goalLit = kind === "face" && !!tile && goalHover.isos.includes(tile.iso);
+  const counts = states.includes("goal");
+  const myGoal = game.me?.goal;
   const [, openPlace] = usePlaceParam();
 
   const info = tile && kind === "face" ? gamePlaceInfo(game, tile) : undefined;
@@ -74,7 +81,8 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
     kind === "face" ? size : kind,
     info?.transport ? "link" : "",
     ...states.filter((s): s is TileState => !!s).map((s) => STATE_CLASS[s]),
-    highlighted ? "hl" : "",
+    highlighted || goalLit ? "hl" : "",
+    goalLit ? "goal-hl" : "",
     hasInfo ? "has-info" : "",
     tall ? "tall" : "",
     place ? (place.fullDay ? "full-day" : "half-day") : "",
@@ -84,6 +92,7 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
     "--w": `${width}px`,
     "--band": info?.subregion.color,
     "--name": info ? `${nameSize(info.name)}em` : undefined,
+    "--fam": goalLit ? (goalHover.color ?? undefined) : myGoal ? FAMILY_COLOR[myGoal.family] : undefined,
   } as CSSProperties;
 
   let content: ReactNode;
@@ -109,6 +118,7 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
         <div className="t-name">{info.name}</div>
         <div className="t-foot">{game.route ? `Links ${info.borders} ${info.borders === 1 ? "place" : "places"}` : info.transport ? `Links ${info.borders} ${info.borders === 1 ? "country" : "countries"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
         {hasInfo && openDetails && <InfoButton name={info.name} onOpen={openDetails} />}
+        {counts && <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" />}
       </>
     );
   }

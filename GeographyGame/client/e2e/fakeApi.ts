@@ -2,7 +2,7 @@ import type { BrowserContext, Route } from "@playwright/test";
 import type { AccountGame, AccountStamp } from "../src/api/account";
 import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
-import type { Destination, Game, GameActivity, GameMode, PlayerHand, Tile } from "../src/api/types";
+import type { Destination, Game, GameActivity, GameMode, Goal, GoalProgress, PlayerHand, Tile } from "../src/api/types";
 import { passwordProblem } from "../src/account/credentialRules";
 import { TOUR_TREE } from "./tourTree";
 
@@ -60,6 +60,12 @@ export type FakeGame = {
   isPrivate?: boolean;
   /** People the host took out of the waiting room; they can't join again. */
   removed?: string[];
+  /** Goal cards are on. A player's offer and kept goal are in their hand (`goalOffer`, `goal`). */
+  goalsOn?: boolean;
+  /** Goal games: the progress a goal shows once kept, by card id (the server works it out from the route). */
+  goalProgress?: Record<string, GoalProgress>;
+  /** Goal games, once won: each player's goal and progress, by user id, sent to everyone. */
+  revealed?: Record<string, Goal>;
   /** Draw, play and discard (action types 4 to 6): the test scripts what each does to the game. */
   onMove?(type: number, body: Record<string, unknown>, userId: string, game: FakeGame): void;
 };
@@ -73,7 +79,7 @@ const ok = (body: unknown): Reply => ({ status: 200, body });
 
 const COLORS = ["#f5b13d", "#34c18a", "#4f7fd1", "#d65a5a", "#8a6bd1", "#e8823a"];
 const USERNAME = /^[A-Za-z0-9_.-]+$/;
-const ActionType = { Join: 2, Leave: 3, Draw: 4, Play: 5, Discard: 6, Rename: 7, Start: 8, Template: 9, SetPrivacy: 11 };
+const ActionType = { Join: 2, Leave: 3, Draw: 4, Play: 5, Discard: 6, Rename: 7, Start: 8, Template: 9, SetPrivacy: 11, SetGoals: 12, ChooseGoal: 13 };
 
 /** The server sends UTC times without an offset. */
 export const utc = (date: Date) => date.toISOString().replace("Z", "");
@@ -161,7 +167,12 @@ export class FakeApi {
       maxPlayers: 4,
       minPlayers: 2,
       gameState: game.gameState,
-      players: game.seats.map((s) => ({ name: s.name, isMe: s.userId === userId, template: s.template })),
+      players: game.seats.map((s) => ({
+        name: s.name,
+        isMe: s.userId === userId,
+        template: s.template,
+        goal: game.gameState === 2 ? (game.revealed?.[s.userId] ?? null) : null,
+      })),
       currentPlayerIndex: game.currentPlayerIndex,
       discards: game.discards,
       me: hand ?? null,
@@ -173,6 +184,7 @@ export class FakeApi {
       mode: game.mode,
       isPrivate: !!game.isPrivate,
       removedMe: !!userId && !!game.removed?.includes(userId),
+      goalsOn: !!game.goalsOn,
     };
   }
 
@@ -361,6 +373,23 @@ export class FakeApi {
         if (seat !== 0) return problem(400, "Only the host can make the game private");
         game.isPrivate = !!body.private;
         return;
+      case ActionType.SetGoals:
+        if (seat !== 0) return problem(400, "Only the host can turn goal cards on or off");
+        game.goalsOn = !!body.on;
+        return;
+      case ActionType.ChooseGoal: {
+        const mine = game.hands[userId];
+        const chosen = mine?.goalOffer?.find((g) => g.id === body.goal);
+        if (!mine || !chosen) return problem(400, "Choose one of the three goals you were dealt");
+        mine.goal = { ...chosen, progress: game.goalProgress?.[chosen.id] ?? { met: false, have: 0, need: 1, counting: [] } };
+        mine.goalOffer = null;
+        mine.nextActionTypes = game.currentPlayerIndex === seat ? [ActionType.Draw] : [];
+        game.activity.push({
+          seq: game.activity.length + 1, at: null, type: 17, player: seat, name: game.seats[seat].name, pile: null, tile: null,
+          swappedOut: null, stop: null, previousName: null, region: null, template: null, goal: chosen.id,
+        });
+        return;
+      }
       case ActionType.Rename:
         game.seats[seat].name = String(body.newName);
         return;

@@ -9,6 +9,8 @@ type Props = {
   onToggle(): void;
   tab: SheetTab;
   onTab(tab: SheetTab): void;
+  /** Goal games: a Goal tab beside the route and the activity. */
+  goals?: boolean;
   children: ReactNode;
 };
 
@@ -16,7 +18,7 @@ type Props = {
  * Mobile sheet with Itinerary/Activity tabs. It expands upward, so its toggle collapses down. Its grab bar drags it
  * between collapsed, open (below the status bar) and the full screen; a tap moves it up a step, or back from full.
  */
-export function BottomSheet({ open, onToggle, tab, onTab, children }: Props) {
+export function BottomSheet({ open, onToggle, tab, onTab, goals, children }: Props) {
   const [full, setFull] = useState(false);
   if (!open && full) setFull(false);
   const stop = !open ? "collapsed" : full ? "full" : "open";
@@ -43,9 +45,10 @@ export function BottomSheet({ open, onToggle, tab, onTab, children }: Props) {
           options={[
             { value: "route", label: "Itinerary" },
             { value: "activity", label: "Activity" },
+            ...(goals ? [{ value: "goal" as const, label: "Goal" }] : []),
           ]}
         />
-        <CollapseToggle open={open} direction="down" onToggle={onToggle} label={tab === "route" ? "itinerary" : "activity"} />
+        <CollapseToggle open={open} direction="down" onToggle={onToggle} label={tab === "route" ? "itinerary" : tab} />
       </div>
       <div className="sheet-body">{children}</div>
     </section>

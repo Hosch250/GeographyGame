@@ -23,6 +23,20 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
     return { text: short ? `${name} wins!` : `${name} ${route ? `finished the ${route}` : "completed their route"} and wins!`, state: "won" };
   }
 
+  if (turn.choosingGoal) {
+    return {
+      text: short ? "Pack first: keep a goal" : "Pack your guidebook: keep one of your three goals before you draw.",
+      state: turn.myTurn ? "mine" : "waiting",
+    };
+  }
+
+  if (turn.myTurn && !hand && game.me?.goal?.routeComplete) {
+    return {
+      text: short ? "Route complete, goal not met" : "Your route is complete, but it doesn't meet your goal yet. Draw, and keep working on it.",
+      state: "mine",
+    };
+  }
+
   if (!turn.myTurn) {
     const current = game.players[game.currentPlayerIndex]?.name ?? "Someone";
     return { text: `${current} is playing…`, state: "waiting" };

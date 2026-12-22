@@ -24,6 +24,8 @@ export type StopView = {
   returnable: boolean;
   /** A replay: the move being shown just placed this tile. */
   moved: boolean;
+  /** Goal games: the tile counts toward your goal. */
+  counts: boolean;
 };
 
 /** A replay: the stop the move being shown just placed a tile in, on the route drawn inside it. */
@@ -37,6 +39,7 @@ export const stopStates = (s: StopView): (TileState | false)[] => [
   s.locked && "locked",
   s.returnable && "can",
   s.moved && "moved",
+  s.counts && "goal",
 ];
 
 /**
@@ -50,6 +53,7 @@ export function useStops(): (i: number) => StopView {
   const { peek } = usePeek();
   const focus = hand ?? peek?.tile ?? null;
   const moved = useContext(MovedStopContext);
+  const counting = turn.goalCounting;
 
   return (i: number) => {
     const tile = route[i];
@@ -73,6 +77,7 @@ export function useStops(): (i: number) => StopView {
       locked: !!(trip && weather && trip.slots[i]?.day === weather.day),
       returnable,
       moved: moved === i,
+      counts: !!(tile && counting?.includes(tile.iso)),
     };
   };
 }

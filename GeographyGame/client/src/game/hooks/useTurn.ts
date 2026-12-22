@@ -49,6 +49,8 @@ export function useTurn() {
       : canPlace && (!seeding || route[index] === null) && (!hand || fitsAt(hand, index));
   /** Route games: the route can no longer be finished, so a placed tile may go back on a pile in place of a draw. */
   const canPutBack = actions.includes(ActionType.ReturnTile);
+  /** Goal games: you still have to keep one of your three goals. */
+  const choosingGoal = !finished && !!me?.goalOffer;
 
   return {
     me,
@@ -72,6 +74,9 @@ export function useTurn() {
     trip,
     openSlots,
     canPutBack,
+    choosingGoal,
+    /** Goal games: the places (and transport tiles) on your route that count toward your goal. */
+    goalCounting: me?.goal?.progress?.counting ?? null,
     weather: game.weather ?? null,
     discardTarget: (firstEmptyPile === -1 ? null : `Discard${firstEmptyPile + 1}`) as DiscardTo | null,
   };
