@@ -86,6 +86,7 @@ app.MapFeedback();
 app.MapAccount();
 app.MapTour();
 app.MapAchievements();
+app.MapDecks();
 
 app.MapFallbackToFile("/index.html", new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
 

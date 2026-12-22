@@ -12,6 +12,7 @@ const FeedbackReviewPage = lazy(() => import("./feedback/FeedbackReviewPage"));
 const AccountPage = lazy(() => import("./account/AccountPage"));
 const GuidePage = lazy(() => import("./guide/GuidePage"));
 const ReplayPage = lazy(() => import("./replay/ReplayPage"));
+const DeckExplorerPage = lazy(() => import("./deck/DeckExplorerPage"));
 
 function Layout() {
   return (
@@ -60,6 +61,15 @@ const router = createBrowserRouter([
     element: (
       <Suspense fallback={null}>
         <AtlasPage />
+      </Suspense>
+    ),
+  },
+  // Every tile in a deck, to learn it before or during a game; no account needed. Static, so it wins over :gameId.
+  {
+    path: "deck/:tileSet",
+    element: (
+      <Suspense fallback={null}>
+        <DeckExplorerPage />
       </Suspense>
     ),
   },

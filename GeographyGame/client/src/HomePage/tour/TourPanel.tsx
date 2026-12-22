@@ -46,11 +46,18 @@ export default function TourPanel({ tour, mode, id, ...actions }: Props) {
         <div className="p-kicker">{kicker}</div>
         <h2 className="p-name">{d.name}</h2>
         <p className="p-blurb">{d.blurb}</p>
-        {atlas && (
-          <Link className="p-details" to={atlas}>
-            See {d.name} on the atlas →
-          </Link>
-        )}
+        <div className="p-links">
+          {d.tileSet !== null && (
+            <Link className="p-details" to={`/deck/${d.tileSet}`}>
+              Explore every tile →
+            </Link>
+          )}
+          {atlas && (
+            <Link className="p-details" to={atlas}>
+              See {d.name} on the atlas →
+            </Link>
+          )}
+        </div>
       </div>
       {/* near the top, so a long list of visas below never pushes it off the screen */}
       <PanelActions name={d.name} status={status} {...actions} />

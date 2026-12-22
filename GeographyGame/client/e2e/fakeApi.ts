@@ -89,6 +89,8 @@ export class FakeApi {
   readonly games = new Map<string, FakeGame>();
   /** Won games' replays, as the given player is sent them. A game without one is still being played. */
   readonly replays = new Map<string, (userId: string | undefined) => unknown>();
+  /** /api/decks/<tileSet>: a deck's tiles and rules, by tile set. A tile set without one is not found. */
+  readonly decks = new Map<number, unknown>();
   joinable: { id: string; region: number; playerCount: number; lastActiveOn: string; mode: GameMode }[] = [];
   readonly feedback: (Omit<FeedbackItem, "createdOn" | "resolvedOn"> & { createdOn: string; resolvedOn: string | null })[] = [];
   /** Every request the page made, oldest first. */
@@ -298,6 +300,12 @@ export class FakeApi {
     }
 
     if (method === "GET" && path === "api/games/joinable") return ok(this.joinable);
+
+    const deck = path.match(/^api\/decks\/(\d+)$/);
+    if (method === "GET" && deck) {
+      const found = this.decks.get(Number(deck[1]));
+      return found ? ok(found) : problem(404, "Not Found");
+    }
 
     if (method === "GET" && path === "api/tour") return ok({ decks: this.tour(user) });
 

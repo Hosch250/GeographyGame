@@ -1,0 +1,44 @@
+/* The deck explorer (/deck/<tileSet>). Builds on game.css: tiles, glass, buttons and fields come from there. */
+.gg.dx-page { overflow-y: auto; background: radial-gradient(1200px 600px at 75% -10%, #1f3a5e 0%, transparent 60%), var(--bg); }
+.gg .dx-head, .gg .dx-main { max-width: 1400px; margin: 0 auto; }
+.gg .dx-head { margin-top: 16px; padding: 14px 18px; display: grid; gap: 8px; }
+.gg .dx-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.gg .dx-head h1 { margin: 4px 0 0; font-size: 22px; }
+.gg .dx-count { margin: 0; color: var(--accent); font-weight: 700; font-size: 13px; }
+.gg .dx-rules { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; max-width: 75ch; }
+.gg .dx-search { max-width: 320px; }
+
+.gg .dx-main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; padding: 16px; }
+.gg .dx-groups { display: grid; gap: 18px; min-width: 0; }
+.gg .dx-group h2 { margin: 0 0 10px; display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--text); }
+.gg .dx-group h2 i { width: 10px; height: 10px; border-radius: 3px; }
+.gg .dx-group h2 small { color: var(--muted); font-weight: 600; letter-spacing: 0; }
+.gg .dx-grid { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.gg .dx-tile { position: relative; }
+.gg .dx-tile .tile { cursor: pointer; }
+.gg .dx-copies { position: absolute; bottom: -7px; right: -7px; min-width: 24px; padding: 2px 6px; border-radius: 99px; background: var(--accent); color: #1a1205; font-size: 11px; font-weight: 800; text-align: center; pointer-events: none; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.gg .dx-none { color: var(--muted); }
+
+.gg .dx-side { position: sticky; top: 16px; padding: 14px 16px; display: grid; gap: 10px; max-height: calc(100vh - 32px); overflow-y: auto; }
+.gg .dx-hint { margin: 0; color: var(--muted); font-size: 14px; }
+.gg .dx-pick-head { display: flex; align-items: start; justify-content: space-between; gap: 10px; }
+.gg .dx-pick-head h2 { margin: 0; font-size: 18px; }
+.gg .dx-close { padding: 2px 9px; }
+.gg .dx-kind { margin: 0; color: var(--muted); font-size: 13px; }
+.gg .dx-side h3 { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.gg .dx-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.gg .dx-links .chip { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font-size: 13px; padding: 4px 10px; border-radius: 99px; }
+.gg .dx-links .chip:hover { border-color: var(--accent); }
+
+/* a phone: one column, with the picked tile in a bar along the bottom */
+@media (max-width: 760px) {
+  .gg .dx-head { margin: 10px 10px 0; padding: 12px 14px; }
+  .gg .dx-head h1 { font-size: 19px; }
+  .gg .dx-search { max-width: none; }
+  .gg .dx-main { grid-template-columns: 1fr; padding: 12px 10px 120px; }
+  .gg .dx-grid { gap: 10px; }
+  /* a tile picked from a link scrolls clear of the bar */
+  .gg .dx-tile { scroll-margin-bottom: 46vh; }
+  .gg .dx-side { position: fixed; left: 8px; right: 8px; bottom: 8px; top: auto; max-height: 42vh; z-index: 5; background: rgba(14, 26, 43, .97); }
+  .gg .dx-side:not(.open) { padding: 10px 14px; }
+}

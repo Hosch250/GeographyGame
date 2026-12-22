@@ -196,9 +196,12 @@ export function WaitingRoom() {
           </p>
         )}
 
+        <a className="btn explore" href={`/deck/${game.tileSet}`} target="_blank" rel="noopener">
+          🧩 See every tile in the deck
+        </a>
         {atlasDeck && (
           <a className="btn explore" href={`/atlas?deck=${atlasDeck}&tab=route`} target="_blank" rel="noopener">
-            🧭 Explore the {factsDeck ? DECK_LABELS[factsDeck] : ""} deck
+            🧭 Explore the {factsDeck ? DECK_LABELS[factsDeck] : ""} deck on the atlas
           </a>
         )}
       </GlassPanel>
