@@ -1,15 +1,19 @@
 import { Fragment, type CSSProperties } from "react";
 import { useTurn } from "../hooks/useTurn";
-import { BorderLink } from "../pieces/BorderLink";
+import { BorderLink, ElbowLink } from "../pieces/BorderLink";
 import { Tile } from "../pieces/Tile";
 import { tripDayGroups, tripDayName, tripLabel } from "../trip";
 import { stopStates, type StopView } from "./useStops";
 
 type Props = { tileWidth: number; gap: number; stop(i: number): StopView };
 
+/** The row between two stops of a day, as the grid below sizes it. */
+const MID = 12;
+
 /**
- * A trail or journey as a board: one column per day, its slots top to bottom. Links run down a day and from the end of
- * one day to the start of the next. The day the weather has locked is shaded.
+ * A trail or journey as a board: one column per day, its slots top to bottom. Links run down a day, and an elbow runs
+ * from the side of a day's last stop to the side of the next day's first, so the route reads as one path. The day the
+ * weather has locked is shaded.
  */
 export function TripBoard({ tileWidth, gap, stop }: Props) {
   const { route, trip: maybeTrip, weather } = useTurn();
@@ -18,10 +22,13 @@ export function TripBoard({ tileWidth, gap, stop }: Props) {
   const rows = Math.max(...days.map((d) => d.last - d.first + 1));
   const column = (d: number) => 1 + 2 * d;
   const row = (k: number) => 2 + 2 * k;
+  // the middle of a day's k-th stop, from the top of the first
+  const middle = (k: number) => k * (tileWidth + MID) + tileWidth / 2;
+  const height = rows * tileWidth + (rows - 1) * MID;
 
   const style = {
     gridTemplateColumns: `${tileWidth}px repeat(${days.length - 1}, ${gap}px ${tileWidth}px)`,
-    gridTemplateRows: `auto repeat(${rows - 1}, var(--db-w) 12px) var(--db-w)`,
+    gridTemplateRows: `auto repeat(${rows - 1}, var(--db-w) ${MID}px) var(--db-w)`,
     "--db-w": `${tileWidth}px`,
   } as CSSProperties;
 
@@ -51,8 +58,15 @@ export function TripBoard({ tileWidth, gap, stop }: Props) {
             </div>
             {locked && <div className="db-locked" style={{ gridColumn: column(d), gridRow: `2 / span ${2 * rows - 1}` }} />}
             {prev && (
-              <div className="db-link" style={{ gridColumn: column(d) - 1, gridRow: 2 }}>
-                <BorderLink a={route[prev.last]} b={route[day.first]} orientation="h" size={gap} />
+              <div className="db-link" style={{ gridColumn: column(d) - 1, gridRow: `2 / span ${2 * rows - 1}` }}>
+                <ElbowLink
+                  a={route[prev.last]}
+                  b={route[day.first]}
+                  width={gap}
+                  height={height}
+                  fromY={middle(prev.last - prev.first)}
+                  toY={middle(0)}
+                />
               </div>
             )}
             {indexes.map((i, k) => {
