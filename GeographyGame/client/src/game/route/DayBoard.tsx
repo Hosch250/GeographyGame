@@ -1,20 +1,29 @@
 import { Fragment, type CSSProperties } from "react";
 import { tripDays } from "../destination";
 import { useTurn } from "../hooks/useTurn";
-import { BorderLink } from "../pieces/BorderLink";
+import { BorderLink, ElbowLink } from "../pieces/BorderLink";
 import { Tile } from "../pieces/Tile";
 import type { StopView } from "./useStops";
 
 type Props = { tileWidth: number; gap: number; stop(i: number): StopView };
 
+/** The row between a morning and an afternoon, as game.css sizes it. */
+const MID = 12;
+
 /**
  * The destination route as a board: one column per day, the morning above the afternoon and a full day as one tall
- * tile. Links run morning → afternoon inside a day, and from the end of one day to the start of the next between them.
+ * tile. Links run morning → afternoon inside a day. Between days, an elbow runs from the side of the day's last tile to
+ * the side of the next day's first, so the route reads as one path down each day and up into the next.
  */
 export function DayBoard({ tileWidth, gap, stop }: Props) {
   const { route, slots } = useTurn();
   const days = tripDays(slots!);
   const column = (d: number) => 2 + 2 * d;
+  // heights within the morning, middle and afternoon rows: a tile's middle, or a full day's
+  const height = 2 * tileWidth + MID;
+  const am = tileWidth / 2;
+  const pm = tileWidth + MID + tileWidth / 2;
+  const full = height / 2;
 
   const tile = (i: number, tall?: boolean) => {
     const s = stop(i);
@@ -51,7 +60,14 @@ export function DayBoard({ tileWidth, gap, stop }: Props) {
             </div>
             {prev && (
               <div className="db-link" style={{ gridColumn: column(d) - 1, gridRow: "2 / span 3" }}>
-                <BorderLink a={route[prev.last]} b={route[day.first]} orientation="h" size={gap} />
+                <ElbowLink
+                  a={route[prev.last]}
+                  b={route[day.first]}
+                  width={gap}
+                  height={height}
+                  fromY={prev.full ? full : pm}
+                  toY={day.full ? full : am}
+                />
               </div>
             )}
             {day.full ? (

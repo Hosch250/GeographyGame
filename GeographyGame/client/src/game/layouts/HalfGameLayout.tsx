@@ -11,6 +11,7 @@ import { Piles } from "../pieces/Piles";
 import { PlayerList } from "../players/PlayerList";
 import { TurnStatus } from "../players/TurnStatus";
 import { Brand } from "../primitives/Brand";
+import { DeckChip } from "../primitives/DeckChip";
 import { GlassPanel } from "../primitives/GlassPanel";
 
 /** Half desktop "Map view": top bar, piles panel, collapsible feed, route as a bottom tray or a left column. */
@@ -36,6 +37,7 @@ export function HalfGameLayout() {
       <div className={`overlay half ${prefs.routePos}`}>
         <GlassPanel className="h-top">
           <Brand />
+          <DeckChip />
           <TurnStatus short />
           <RoutePosControl prefs={prefs} setPref={setPref} />
           <MapModeControl />

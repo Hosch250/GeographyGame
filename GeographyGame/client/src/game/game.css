@@ -21,6 +21,12 @@
 .gg .brand { display: flex; align-items: center; gap: 9px; font-size: 17px; font-weight: 500; letter-spacing: -.01em; white-space: nowrap; color: var(--text); text-decoration: none; }
 .gg .brand b { font-weight: 800; color: var(--accent); }
 .gg .brand svg { width: 28px; height: 28px; flex: none; }
+/* which game this is: deck colour, name and mode */
+.gg .deck-chip { display: inline-flex; align-items: center; gap: 7px; min-width: 0; font-size: 13px; white-space: nowrap; color: var(--text); }
+.gg .deck-chip i { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--c); box-shadow: 0 0 0 2px rgba(255, 255, 255, .12); }
+.gg .deck-chip b { font-weight: 800; overflow: hidden; text-overflow: ellipsis; }
+.gg .deck-chip span { font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.gg .d-brand .deck-chip, .gg .h-top .deck-chip { padding-left: 16px; border-left: 1px solid rgba(143, 163, 189, .25); }
 .gg .icon-btn { flex: none; width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); display: grid; place-items: center; padding: 0; }
 .gg .icon-btn:hover { border-color: var(--accent); }
 .gg .icon-btn.sm { width: 26px; height: 26px; }
@@ -282,6 +288,8 @@
 /* ---------- Mobile: itinerary sheet ---------- */
 .gg .mob-top { position: absolute; top: 12px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; z-index: 2; }
 .gg .mob-top .status { padding: 7px 12px; border-radius: 20px; font-size: 12px; max-width: 210px; }
+.gg .mob-deck { position: absolute; top: 62px; left: 14px; right: 14px; display: flex; z-index: 2; pointer-events: none; }
+.gg .mob-deck .deck-chip { max-width: 100%; padding: 6px 12px; border-radius: 16px; background: rgba(14, 26, 43, .78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(143, 163, 189, .18); }
 .gg .sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 258px; z-index: 3; background: var(--surface); border-radius: 22px 22px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; transition: height .3s ease; box-shadow: 0 -10px 30px rgba(0, 0, 0, .35); }
 .gg .sheet.open { height: calc(100% - 72px); }
 .gg .sheet.full { height: 100%; border-radius: 0; }
@@ -359,6 +367,9 @@
 .gg .day-heading.locked { color: #ec8a87; }
 .gg .day-heading .locked-note { margin-left: .5em; font-weight: 700; }
 .gg .link.vs { width: 4px; height: 100%; border-radius: 2px; background: var(--lc); }
+.gg .link.elbow { display: block; overflow: visible; }
+.gg .link.elbow path { fill: none; stroke: var(--lc); stroke-width: 4; stroke-linejoin: round; }
+.gg .link.elbow:not(.ok) path { stroke-dasharray: 5 4; }
 .gg .link.vs:not(.ok) { border-radius: 0; background: repeating-linear-gradient(180deg, var(--lc) 0 3px, transparent 3px 6px); }
 
 /* day headings in the itinerary list */

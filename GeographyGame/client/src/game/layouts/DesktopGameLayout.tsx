@@ -12,6 +12,7 @@ import { Piles } from "../pieces/Piles";
 import { PlayerList } from "../players/PlayerList";
 import { TurnStatus } from "../players/TurnStatus";
 import { Brand } from "../primitives/Brand";
+import { DeckChip } from "../primitives/DeckChip";
 import { GlassPanel } from "../primitives/GlassPanel";
 
 const DOCK_GAP = 22;
@@ -35,6 +36,7 @@ export function DesktopGameLayout() {
       <div className={`overlay desk ${prefs.routePos}`}>
         <GlassPanel className="d-brand">
           <Brand />
+          <DeckChip />
           <RoutePosControl prefs={prefs} setPref={setPref} />
           <MapModeControl />
           <GuideLink />
