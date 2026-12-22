@@ -16,7 +16,8 @@ export function describeActivity(game: Game): ActivityEvent[] {
   }));
 }
 
-function describe(game: Game, entry: GameActivity): string {
+/** One entry as a feed line. `game.me` says whose route a stop is on (only your own placements carry one). */
+export function describe(game: Game, entry: GameActivity): string {
   const seat = entry.player != null ? game.players[entry.player] : undefined;
   const isMe = !!seat?.isMe;
   const who = isMe ? "You" : (seat?.name ?? entry.name ?? "A player");

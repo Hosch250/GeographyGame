@@ -9,7 +9,8 @@ import { Locator } from "../geo/Locator";
 import { useGame } from "../hooks/GameSessionContext";
 import { useHoverIso } from "../hooks/useHoverIso";
 
-export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit" | "locked";
+/** `moved`: a replay rings the tile the move just placed. */
+export type TileState = "can" | "target" | "inHand" | "stacked" | "borders" | "peek" | "misfit" | "locked" | "moved";
 
 const STATE_CLASS: Record<TileState, string> = {
   can: "can",
@@ -20,6 +21,7 @@ const STATE_CLASS: Record<TileState, string> = {
   peek: "peek",
   misfit: "misfit",
   locked: "locked",
+  moved: "moved",
 };
 
 type Props = {

@@ -129,6 +129,9 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
           <button type="button" className="wbtn gold" onClick={playAgain} disabled={starting} autoFocus>
             Play again
           </button>
+          <Link className="wbtn" to={`/${game.id}/replay`}>
+            ▶ Watch the replay
+          </Link>
           <Link className="wbtn" to="/account#achievements">
             See all achievements
           </Link>

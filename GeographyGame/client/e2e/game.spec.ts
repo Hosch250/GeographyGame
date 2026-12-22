@@ -52,7 +52,7 @@ function europeGame(fake: FakeApi, me: FakeUser, mine: Partial<PlayerHand>, extr
   );
 }
 
-const status = (page: Page) => page.locator(".status-pill");
+const status = (page: Page) => page.locator(".status-pill [role=status]");
 const byTitle = (page: Page, title: string) => page.locator(`[title="${title}"]`);
 
 test.describe("waiting room", () => {
@@ -284,6 +284,7 @@ test.describe("playing", () => {
     await page.goto(`/${game.id}`);
 
     await expect(status(page)).toHaveText("Ash completed their route and wins!");
+    await expect(page.getByRole("link", { name: "▶ Watch the replay" })).toHaveAttribute("href", `/${game.id}/replay`);
   });
 
   test("winning says so", async ({ page, fake, playAs }) => {
@@ -333,6 +334,7 @@ test.describe("game over", () => {
 
     const card = page.getByRole("dialog", { name: "Ash completed their route and wins!" });
     await expect(card).toContainText("Losing still counts");
+    await expect(card.getByRole("link", { name: "▶ Watch the replay" })).toHaveAttribute("href", `/${game.id}/replay`);
     await card.getByRole("button", { name: "Play again" }).click();
 
     await expect(page.getByRole("heading", { name: "Waiting for players" })).toBeVisible();

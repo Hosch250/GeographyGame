@@ -1,3 +1,4 @@
+import { createContext, useContext } from "react";
 import type { Tile } from "../../api/types";
 import type { TileState } from "../pieces/Tile";
 import { slotLabel } from "../destination";
@@ -21,7 +22,12 @@ export type StopView = {
   locked: boolean;
   /** Trails and journeys: the route is stuck and this placed tile can go back on a pile. */
   returnable: boolean;
+  /** A replay: the move being shown just placed this tile. */
+  moved: boolean;
 };
+
+/** A replay: the stop the move being shown just placed a tile in, on the route drawn inside it. */
+export const MovedStopContext = createContext<number | null>(null);
 
 /** The Tile states a stop shows. */
 export const stopStates = (s: StopView): (TileState | false)[] => [
@@ -30,6 +36,7 @@ export const stopStates = (s: StopView): (TileState | false)[] => [
   s.misfit && "misfit",
   s.locked && "locked",
   s.returnable && "can",
+  s.moved && "moved",
 ];
 
 /**
@@ -42,6 +49,7 @@ export function useStops(): (i: number) => StopView {
   const { route, hand, slots, trip, weather } = turn;
   const { peek } = usePeek();
   const focus = hand ?? peek?.tile ?? null;
+  const moved = useContext(MovedStopContext);
 
   return (i: number) => {
     const tile = route[i];
@@ -64,6 +72,7 @@ export function useStops(): (i: number) => StopView {
       label: trip ? (tile ? tripLabel(trip, i) : slotHint(trip, i)) : slots ? slotLabel(slots, i) : `Stop ${i + 1}`,
       locked: !!(trip && weather && trip.slots[i]?.day === weather.day),
       returnable,
+      moved: moved === i,
     };
   };
 }

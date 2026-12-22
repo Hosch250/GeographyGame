@@ -18,6 +18,10 @@ public static class GameEndpoints
         games.MapGet("/{id}", async (string id, ClaimsPrincipal user, [FromServices] GameQueries queries) =>
             Results.Ok(await queries.GetGameAsync(ParseGameId(id), user.UserId())));
 
+        // a won game, event by event, with nothing hidden; refused until the game is won
+        games.MapGet("/{id}/replay", async (string id, ClaimsPrincipal user, [FromServices] GameQueries queries) =>
+            Results.Ok(await queries.GetReplayAsync(ParseGameId(id), user.UserId())));
+
         games.MapGet("/joinable", async (ClaimsPrincipal user, [FromServices] GameQueries queries) =>
             Results.Ok(await queries.GetJoinableGamesAsync(user.UserId())));
 

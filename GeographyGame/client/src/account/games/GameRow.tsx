@@ -44,6 +44,11 @@ export function GameRow({ game }: { game: AccountGame }) {
       <Link to={`/${game.id}`} className={live ? "abtn gold" : "abtn"}>
         {live ? "Resume" : "View"}
       </Link>
+      {(game.result === "Won" || game.result === "Lost") && (
+        <Link to={`/${game.id}/replay`} className="abtn">
+          ▶ Replay
+        </Link>
+      )}
     </li>
   );
 }

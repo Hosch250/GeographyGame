@@ -23,7 +23,7 @@ export function DayBoard({ tileWidth, gap, stop }: Props) {
         tile={s.tile}
         width={tileWidth}
         tall={tall}
-        states={[s.target && "target", s.borders && "borders", s.misfit && "misfit"]}
+        states={[s.target && "target", s.borders && "borders", s.misfit && "misfit", s.moved && "moved"]}
         label={s.label}
         title={s.tile ? `${s.label}: ${s.tile.name}` : `${s.label} (empty)`}
         onClick={s.onClick}
