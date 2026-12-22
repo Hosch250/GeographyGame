@@ -2,42 +2,108 @@
 
 Whether to add games set in the past, such as the Byzantine Empire, and how.
 
-The core mechanic fits history well: a chain of places that border each other. There are two ways to do it, and one costs far less than the other.
+The core mechanic fits history well: a chain of places that border each other. There are three ways to do it, and they cost very different amounts.
 
-## 1. Historical journeys on today's map (start here)
+Two rules apply to every historical deck:
 
-Famous routes as trail or journey decks:
+- **One deck type.** Each deck is a journey, a trail, a city or an empire. "Roman Empire" alone could mean a city deck of Rome or a border chain across the provinces, and those are built very differently.
+- **One fixed year.** Borders and buildings changed within a single reign, so each deck names a year, not a span. "Constantinople in 537", not "527–565".
 
-- The Silk Road.
-- Marco Polo's travels.
-- Ibn Battuta's travels.
-- The pilgrimage to Santiago.
-- The Hanseatic trade cities.
-- The Grand Tour of the 1700s.
+## 1. Historical journeys and trails on today's map (start here)
 
-The stops are real places that exist today (Constantinople/Istanbul, Samarkand, Venice). So these use the current map, the atlas and the Guidebook unchanged. Only the deck data and a little story text are new.
+The stops are real places that exist today (Constantinople/Istanbul, Samarkand, Venice). So these use the current map, the atlas and the Guidebook unchanged. Only the deck data and a little story text are new. They sit naturally in the Grand Tour tree under their region.
 
-They sit naturally in the Grand Tour tree under their region.
+Already built: Silk Road, Spice Route, Grand Tour of Europe, Orient Express, Camino de Santiago, Trans-Siberian, Inca Trail.
 
-## 2. Empire decks with historical borders (an experiment)
+### Journeys
 
-Border chains across an empire's provinces at one moment in time:
+| Deck | Route | Why it works |
+|---|---|---|
+| Hannibal's march | Carthage → Spain → the Alps → Italy | Compact, clear sections, a famous story. |
+| Alexander the Great | Pella → Egypt → Babylon → Persepolis → the Indus | Big sweep with natural sections. Siwa, Gaugamela and Samarkand are strong stops. |
+| The Hanseatic League | Lübeck, Bergen, Visby, Riga, Tallinn, Novgorod, Bruges, London | Mostly sea links, which transport tiles already handle. |
+| The Viking road east | Birka → Novgorod → Kyiv → Constantinople | River route ending at Byzantium; leads into the Byzantine deck. |
+| The Norse Atlantic | Norway → Faroes → Iceland → Greenland → L'Anse aux Meadows | Island hopping like Pacific Hop. |
+| Trans-Saharan gold road | Sijilmasa → Taghaza → Timbuktu → Djenné → Gao | Mali under Mansa Musa (around 1324). Timbuktu's Djinguereber Mosque dates from his reign. Better as a journey than a city deck: the capital, Niani, has an uncertain location. |
+| Venice's trade route | Venice → the Adriatic → Crete → Constantinople | Venice around 1400. A Venice city deck would repeat the modern one, since the same buildings stand. |
+| The Royal Road of Persia | Sardis → Susa → Persepolis | The Achaemenids around 500 BC, which had several capitals and suit a route better than one city. |
+| The Nile of the pharaohs | Memphis → Amarna → Thebes → Abu Simbel | New Kingdom Egypt, around 1250 BC (Ramesses II). Also several capitals. |
+| Marco Polo | Venice → Kashgar → Khanbaliq, back by sea via Quanzhou, Sumatra, Sri Lanka and Hormuz | Only worth it with the sea return; the land leg overlaps the Silk Road. |
+| Ibn Battuta | One leg, such as Tangier → Mecca → Delhi, or his trip to Mali | His whole travels are far too long for one deck. |
+| Lewis and Clark | St. Louis → Fort Clatsop | Well documented; river stages make good sections. |
+| The Incense Route | Oman → Petra (or Bosra) | Short and exotic. End at Petra or Bosra rather than Gaza. |
 
-- The Roman Empire around AD 117, across its provinces.
-- The Byzantine Empire around 1025 (under Basil II), across its themes.
-- The Mongol khanates around 1300.
+### Trails
 
-This plays well: the provinces really did border each other, and seas such as the Aegean and the Black Sea work as transport links, as they do now.
+- **Oregon Trail:** Independence → Chimney Rock → South Pass → Oregon City.
+- **Klondike Gold Rush:** Seattle → Skagway → Chilkoot Pass → Dawson City.
+- **Via Francigena:** Canterbury → the Alps → Rome.
+- **Hadrian's Wall Path:** a real modern trail with Roman stops; nearly free, and a teaser for the Roman empire deck.
+- **Via Appia:** Rome → Brindisi.
+- Smaller: Santa Fe Trail, Natchez Trace, St Olav's Way.
+
+## 2. Historical city decks
+
+A city as it was in one year. These use today's map, drawn at city scale, but each place needs history text instead of modern Guidebook facts.
+
+Many of these cities already have modern decks (Rome, London, Venice, Madrid, Seville, Mexico City, Luxor, Siem Reap, Cusco, Istanbul, Athens). A historical deck must feel clearly different from the modern one, or it is the same deck again.
+
+| Deck | Year | Notes |
+|---|---|---|
+| Pompeii | AD 79 | The strongest pick. Excavated and mapped street by street, and visitable today. |
+| Tenochtitlan | 1519 | The year the Spanish arrived. Drawn over Mexico City. |
+| Babylon | around 575 BC | Under Nebuchadnezzar II. Excavated: the Ishtar Gate, the Processional Way. |
+| London | 1666 | The plague year and the Great Fire, which could be an event tile. Well documented (Pepys, Hollar's maps). The medieval city differs well from modern London. |
+| Athens | 432 BC | Under Pericles, when the Parthenon was finished. |
+| Constantinople | 537 | Under Justinian, when Hagia Sophia was finished. |
+| Angkor | around 1200 | Under Jayavarman VII, which gives both Angkor Wat and Angkor Thom with the Bayon. |
+| Ancient Rome | AD 120 | Late enough for the Colosseum, the Pantheon and Trajan's Forum. Augustus's 14 districts of Rome could make a border chain. |
+| Heian-kyō (Kyoto) | around 1000 | Adds East Asia. |
+| Tang Chang'an (Xi'an) | around 750 | A grid of walled wards that suits the chain mechanic. |
+| Vijayanagara (Hampi) | around 1520 | Large, impressive ruins visitable today. |
+| Great Zimbabwe | around 1400 | Adds southern Africa. |
+| Cahokia | around 1100 | Adds North America. |
+
+Weak as city decks:
+
+- **Abbasid Baghdad:** nothing of the Round City survives, so nearly every place would be a reconstruction.
+- **Carolingian Aachen:** a small city; only the Palatine Chapel survives.
+- **Nineveh and Nimrud:** thin, and much was destroyed in 2015–16.
+- **Spanish Seville or Madrid under Philip II:** the modern Seville and Madrid decks cover the same buildings.
+
+## 3. Empire decks with historical borders (an experiment)
+
+Border chains across an empire's provinces at one moment in time. This plays well: the provinces really did border each other, and seas such as the Aegean and the Black Sea work as transport links, as they do now.
+
+Best fits have around 20–70 units, borders that held steady, good map data, and nothing contested today:
+
+| Deck | Year | Notes |
+|---|---|---|
+| Roman Empire | AD 117 | Its greatest extent. About 45 well-documented provinces. |
+| Japan's old provinces | around 1600 | 68 provinces (Musashi, Yamato, Settsu…) whose borders held for about a thousand years and are mapped precisely. |
+| France's provinces | 1789 | About 35 (Brittany, Burgundy, Provence…), well documented, names still in use. |
+| Ancient Egypt's nomes | around 1250 BC | 42 provinces in a line along the Nile, so the chain follows the river. |
+| Byzantine themes | 1025 | Under Basil II. The themes did not exist yet under Justinian, so not 555. |
+| Austria-Hungary's crown lands | 1914 | |
+| The German Empire's states | 1871 | |
+| The United States | 1850 or 1861 | States plus territories. Uncontested. |
+
+Weak fits:
+
+- **Too coarse for a 10-stop chain:** the Mongol khanates and the Inca suyus (four units each).
+- **Poor border data:** the Carolingian counties, the Abbasid provinces.
+- **Contested or colonial naming:** the Ottoman eyalets, the Mughal subahs, Qing provinces, the Spanish Empire, colonial Africa.
 
 What it needs:
 
 - **Historical outlines.** Everything now is drawn from modern Natural Earth borders. Old borders are less certain and less agreed on. Open datasets exist (historical-basemaps, for example), but their licences and accuracy vary, so each needs checking before use.
-- **One fixed year per deck.** Borders moved constantly, so each deck names its date. The map shows modern coastlines and rivers with the old provinces drawn over them.
+- **Modern coastlines and rivers** with the old provinces drawn over them.
 - **Guidebook text written from scratch.** None of the current facts (population, exports, holidays, the climate tables) exist for a theme of 1025. Each province needs a short history entry instead. Climate can still be borrowed from where the province lies.
-- **Neutral naming.** Some histories are still contested today (Ottoman, colonial or Balkan borders, for example). Well-documented, settled snapshots keep that manageable.
+- **Neutral naming.** Well-documented, settled snapshots keep contested histories manageable.
 
 ## Suggested order
 
-1. One or two historical journeys. They are nearly free and test whether players enjoy the history angle.
-2. One empire deck as an experiment. The Roman Empire in AD 117 fits best: its provinces are well documented, there are about 45 of them, and they suit the 10-stop chain.
-3. If that works, the Byzantine themes next.
+1. One historical journey or trail, such as Hannibal's march or the Oregon Trail. Nearly free, and it tests whether players enjoy the history angle.
+2. One historical city: Pompeii.
+3. One empire deck as an experiment: Japan's old provinces (the cleanest outline data) or the Roman Empire in AD 117.
+4. If that works, the Byzantine themes next.
