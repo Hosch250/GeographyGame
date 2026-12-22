@@ -71,11 +71,22 @@ export function WaitingRoom() {
           <h2>{destination ? `${destination.title}: waiting for players` : "Waiting for players"}</h2>
           <p>
             {game.players.length} of {game.maxPlayers} seats taken. The host starts the game once at least {game.minPlayers} players have
-            joined.
+            joined{isHost ? ", and can fill any open seat with a bot" : ""}.
           </p>
         </div>
 
-        <SeatList game={game} />
+        <SeatList
+          game={game}
+          host={
+            isHost
+              ? {
+                  busy,
+                  onAddBot: (bot) => run((api) => api.addBot(game.id, bot)),
+                  onRemoveBot: (botId) => run((api) => api.removeBot(game.id, botId)),
+                }
+              : undefined
+          }
+        />
 
         {destination && (
           <TemplatePicker

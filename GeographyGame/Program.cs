@@ -54,6 +54,9 @@ builder.Services.AddSingleton<GameReviewCache>();
 builder.Services
     .AddScoped<GameManager>()
     .AddScoped<GameQueries>();
+// plays the bots' moves in the background: see BotRunner
+builder.Services.AddSingleton<BotRunner>();
+builder.Services.AddHostedService(sp => sp.GetRequiredService<BotRunner>());
 
 var app = builder.Build();
 

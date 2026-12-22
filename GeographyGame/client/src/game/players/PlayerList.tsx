@@ -28,7 +28,7 @@ function usePlayers(): PlayerView[] {
     if (turn.finished) {
       state = index === game.winningPlayerIndex ? "Winner" : "Final";
     } else if (isTurn) {
-      state = player.isMe ? "Your turn" : "Playing…";
+      state = player.isMe ? "Your turn" : player.bot != null ? "Thinking…" : "Playing…";
     } else {
       state = index === (game.currentPlayerIndex + 1) % n ? "Up next" : "Waiting";
     }

@@ -1,6 +1,6 @@
 import { gamesApi } from "./games";
 import { request } from "./http";
-import { ActionType, type DiscardTo, type DrawFrom, type Game } from "./types";
+import { ActionType, type BotKind, type DiscardTo, type DrawFrom, type Game } from "./types";
 
 /** Calls for the game page, bound to the current user. Adds the in-game actions to the lobby calls. */
 export function gameApi(userId: string) {
@@ -11,6 +11,10 @@ export function gameApi(userId: string) {
     ...gamesApi(userId),
     getGame: (gameId: string) => request<Game>("GET", `api/games/${gameId}`),
     leaveGame: (gameId: string) => act(gameId, ActionType.PlayerLeave, { id: userId }),
+    /** Host only, before the start: seat a bot. The server names it and, in a trip, picks its template. */
+    addBot: (gameId: string, bot: BotKind) => act(gameId, ActionType.PlayerJoin, { id: userId, name: "", bot }),
+    /** Host only, before the start: take a bot out of its seat. */
+    removeBot: (gameId: string, botId: string) => act(gameId, ActionType.PlayerLeave, { id: botId }),
     changeName: (gameId: string, newName: string) => act(gameId, ActionType.ChangeName, { id: userId, newName }),
     startGame: (gameId: string) => act(gameId, ActionType.StartGame),
     chooseTemplate: (gameId: string, template: number) => act(gameId, ActionType.ChooseTemplate, { id: userId, template }),

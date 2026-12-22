@@ -1,5 +1,6 @@
 using GeographyGame.Database;
 using GeographyGame.Games;
+using GeographyGame.Games.Bots;
 using GeographyGame.Games.Decks;
 
 namespace GeographyGame;
@@ -21,7 +22,9 @@ public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTy
 public record WinningPlayer(Tile?[] TileSet, Tile? TileInHand, DaySlot[]? Slots);
 
 /// <param name="Template">Destination games: the itinerary template (0-2) the player picked, or null if they haven't yet.</param>
-public record NetworkPlayer(string Name, bool IsMe, int? Template);
+/// <param name="Bot">The bot playing this seat, or null for a person.</param>
+/// <param name="BotId">A bot's player id, so the host can take it out of its seat. People's ids are never sent.</param>
+public record NetworkPlayer(string Name, bool IsMe, int? Template, BotKind? Bot = null, Guid? BotId = null);
 
 /// <summary>A place in a destination deck. <paramref name="Only"/> is Am or Pm for a half day that fits only that slot.</summary>
 public record NetworkPlace(string Code, string Name, bool FullDay, DaySlot? Only, int Copies);
@@ -86,7 +89,7 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         Game.MinPlayers,
         Game.MaxPlayers,
         GameView.State(game),
-        game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me, s.Template)).ToArray(),
+        game.Players.Select(s => new NetworkPlayer(s.Name, s.Id == me, s.Template, s.Bot, s.Bot is null ? null : s.Id)).ToArray(),
         game.CurrentPlayerIndex,
         game.Discards,
         GameView.Mine(game, me),

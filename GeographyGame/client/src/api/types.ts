@@ -25,11 +25,24 @@ export type JoinableGame = {
   mode: GameMode;
 };
 
+/** A bot that can take a seat (the API's BotKind). Shown to players only as "Basic bot" and "Advanced bot". */
+export const BotKind = {
+  /** Knows its own tiles and the discard piles. */
+  Basic: 0,
+  /** Also knows the deck's copy counts and remembers the tiles opponents took. */
+  Counting: 1,
+} as const;
+export type BotKind = (typeof BotKind)[keyof typeof BotKind];
+
 export type Player = {
   name: string;
   isMe: boolean;
   /** Destination games: the itinerary template (0-2, shown as A-C) the player picked, or null if they haven't yet. */
   template: number | null;
+  /** The bot playing this seat; absent or null for a person. */
+  bot?: BotKind | null;
+  /** A bot's player id, so the host can take it out of its seat. */
+  botId?: string | null;
 };
 
 /** A slot in a destination route (the API's DaySlot): a full day, or the morning or afternoon of a split day. */

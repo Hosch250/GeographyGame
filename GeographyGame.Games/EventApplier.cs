@@ -53,7 +53,35 @@ internal static class EventApplier
 
     private static GameEvent Join(Game game, GameEvent ev, bool isReplay, ActivityLog log)
     {
-        var join = ev.Data.FromJsonDocument<PlayerJoinEvent>() with { Id = ev.PlayerId };
+        var join = ev.Data.FromJsonDocument<PlayerJoinEvent>();
+        if (join.Bot is { } kind)
+        {
+            if (game.Players.Count == 0 || game.Players[0].Id != ev.PlayerId)
+            {
+                throw new GameRuleException("Only the host can add a bot");
+            }
+
+            if (!Enum.IsDefined(kind))
+            {
+                throw new GameRuleException($"Unknown bot '{(int)kind}'");
+            }
+
+            // the server picks the bot's id, name and template, and stores them so replay seats the same bot
+            if (!isReplay)
+            {
+                join = join with
+                {
+                    Id = Guid.NewGuid(),
+                    Name = BotName(game, kind),
+                    Template = game.Destination is { } destination ? Random.Shared.Next(destination.Templates.Count) : null,
+                };
+                ev = ev with { Data = join.ToJsonDocument() };
+            }
+        }
+        else
+        {
+            join = join with { Id = ev.PlayerId };
+        }
 
         // checked on live events only, so games stored before joining took a template still replay
         if (!isReplay && game.Destination is not null && game.Players.Count > 0 && join.Template is null)
@@ -62,15 +90,45 @@ internal static class EventApplier
         }
 
         game.Handle(join);
-        log.Add(ActivityType.Joined, ev.PlayerId, log.NameOf(ev.PlayerId), template: join.Template);
+        log.Add(ActivityType.Joined, join.Id, log.NameOf(join.Id), template: join.Template);
         return ev;
+    }
+
+    /// <summary>"Basic bot" or "Advanced bot", or "Basic bot 2" when the game already has one. Never a person's name.</summary>
+    private static string BotName(Game game, Bots.BotKind kind)
+    {
+        var name = kind == Bots.BotKind.Counting ? "Advanced bot" : "Basic bot";
+        var taken = game.Players.Select(p => p.Name).ToHashSet();
+        if (!taken.Contains(name))
+        {
+            return name;
+        }
+
+        var n = 2;
+        while (taken.Contains($"{name} {n}")) n++;
+        return $"{name} {n}";
     }
 
     private static GameEvent Leave(Game game, GameEvent ev, ActivityLog log)
     {
-        var leaverName = log.NameOf(ev.PlayerId);
-        game.Handle(ev.Data.FromJsonDocument<PlayerLeaveEvent>() with { Id = ev.PlayerId });
-        log.Add(ActivityType.Left, ev.PlayerId, leaverName);
+        var leave = ev.Data.FromJsonDocument<PlayerLeaveEvent>();
+        var target = game.Players.Find(p => p.Id == leave.Id);
+        if (target?.Bot is not null && leave.Id != ev.PlayerId)
+        {
+            // the host takes a bot out of its seat
+            if (game.Players.Count == 0 || game.Players[0].Id != ev.PlayerId)
+            {
+                throw new GameRuleException("Only the host can remove a bot");
+            }
+        }
+        else
+        {
+            leave = leave with { Id = ev.PlayerId };
+        }
+
+        var leaverName = log.NameOf(leave.Id);
+        game.Handle(leave);
+        log.Add(ActivityType.Left, leave.Id, leaverName);
         return ev;
     }
 

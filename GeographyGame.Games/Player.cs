@@ -15,5 +15,8 @@ public sealed record Player(Guid Id, string Name, Tile?[] Tiles)
     /// <summary>Route games (trails and journeys): the route starts empty and fills as the game goes, so it is never seeding.</summary>
     public bool FillsAsItGoes { get; init; }
 
+    /// <summary>The bot playing this seat, or null for a person.</summary>
+    public Bots.BotKind? Bot { get; init; }
+
     public bool IsSeeding { get => !FillsAsItGoes && Tiles.Any(a => a is null); }
 }

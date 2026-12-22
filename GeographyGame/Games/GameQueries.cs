@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace GeographyGame;
 
-public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameReviewCache reviews)
+public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameReviewCache reviews, BotRunner bots)
 {
     private static readonly int[] StartedEventTypes =
         [(int)GameEventType.StartGame, (int)GameEventType.DrawTile, (int)GameEventType.PlayTile, (int)GameEventType.DiscardTile];
@@ -52,6 +52,8 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameRe
     {
         var (_, game) = await gameManager.LoadGameAsync(gameId);
 
+        // picks up a game left waiting on a bot, after a restart say
+        bots.Kick(game);
         return new NetworkGame(game, playerId);
     }
 }

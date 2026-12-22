@@ -7,8 +7,13 @@ public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = 
 /// Destination games: the itinerary template (0-2) the player joins with. Every player but the host must pick one to
 /// join (GameManager checks it on live events); the host picks theirs in the waiting room.
 /// </param>
-public record PlayerJoinEvent(Guid Id, string Name, int? Template = null);
+/// <param name="Bot">
+/// Set when the host adds a bot to a seat. The server, never the client, then fills in the bot's id, name and
+/// template, and stores them so replay seats the same bot.
+/// </param>
+public record PlayerJoinEvent(Guid Id, string Name, int? Template = null, Bots.BotKind? Bot = null);
 
+/// <param name="Id">The player leaving: yourself, or (host only) a bot to take out of its seat.</param>
 public record PlayerLeaveEvent(Guid Id);
 
 public enum DrawFromEnum { Deck, Discard1, Discard2, Discard3 }

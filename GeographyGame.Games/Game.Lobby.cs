@@ -49,7 +49,7 @@ public partial class Game
         }
 
         var name = SeatName(ev.Name, Players.Count + 1);
-        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]) { Template = ev.Template, FillsAsItGoes = Route is not null });
+        Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]) { Template = ev.Template, FillsAsItGoes = Route is not null, Bot = ev.Bot });
     }
 
     internal void Handle(PlayerLeaveEvent ev)
@@ -65,6 +65,19 @@ public partial class Game
         }
 
         Players.RemoveAll(player => player.Id == ev.Id);
+
+        // bots never host: the first person left takes over, and a game with no people left has no bots either
+        var firstPerson = Players.FindIndex(p => p.Bot is null);
+        if (firstPerson == -1)
+        {
+            Players.Clear();
+        }
+        else if (firstPerson > 0)
+        {
+            var host = Players[firstPerson];
+            Players.RemoveAt(firstPerson);
+            Players.Insert(0, host);
+        }
     }
 
     internal void Handle(ChangeNameEvent ev)

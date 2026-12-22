@@ -50,7 +50,7 @@ public static class GameEndpoints
         return Results.Ok(new NetworkGame(game, userId));
     }
 
-    private static async Task<IResult> ActAsync(string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromServices] IHubContext<GameHub> gameHub)
+    private static async Task<IResult> ActAsync(string gameId, GameEventType eventType, [FromBody] JsonDocument body, ClaimsPrincipal user, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromServices] IHubContext<GameHub> gameHub, [FromServices] BotRunner bots)
     {
         if (!Enum.IsDefined(eventType))
         {
@@ -70,6 +70,7 @@ public static class GameEndpoints
 
         var friendlyId = game.Id.ToTinyUuid();
         await gameHub.Clients.Group(friendlyId).SendAsync("UpdateGame", friendlyId);
+        bots.Kick(game);
 
         return Results.Ok(new NetworkGame(game, userId));
     }

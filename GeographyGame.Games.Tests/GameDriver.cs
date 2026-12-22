@@ -36,6 +36,9 @@ internal sealed class GameDriver
 
     public void Start() => Act(0, GameEventType.StartGame, new StartGameEvent());
 
+    /// <summary>Applies an event built elsewhere, such as a bot's move, as the server would.</summary>
+    public void Apply(GameEvent ev) => Stored.Add(EventApplier.Apply(Game, ev, isReplay: false));
+
     /// <summary>
     /// Every player draws from the deck and fills their next empty slot, in turn order, until no one is seeding
     /// or someone completes a winning hand (which ends the game immediately).
