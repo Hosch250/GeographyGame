@@ -35,9 +35,9 @@ public class GrandTourTests
     }
 
     [Fact]
-    public void Every_tile_set_is_one_built_deck_in_the_tree()
+    public void Every_tile_set_is_one_built_deck_in_one_of_the_trees()
     {
-        Assert.All(Enum.GetValues<TileSet>(), t => Assert.Single(GrandTour.Decks, d => d.TileSet == t));
+        Assert.All(Enum.GetValues<TileSet>(), t => Assert.Single(GrandTour.Decks.Concat(GrandTour.Then), d => d.TileSet == t));
     }
 
     [Fact]

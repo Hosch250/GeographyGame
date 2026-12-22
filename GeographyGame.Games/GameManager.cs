@@ -23,7 +23,7 @@ public class GameManager(ISqlContext sqlContext)
             TileSet.Africa => AfricaDeck.Tiles,
             TileSet.Asia => AsiaDeck.Tiles,
             TileSet.Oceania => OceaniaDeck.Tiles,
-            _ => DestinationDecks.For(tileSet)?.NewDeck() ?? RouteDecks.For(tileSet)?.NewDeck() ?? throw new GameRuleException($"Unknown tile set '{tileSet}'")
+            _ => DestinationDecks.For(tileSet)?.NewDeck() ?? RouteDecks.For(tileSet)?.NewDeck() ?? EmpireDecks.For(tileSet)?.NewDeck() ?? throw new GameRuleException($"Unknown tile set '{tileSet}'")
         };
 
         var game = new Game(Guid.NewGuid());

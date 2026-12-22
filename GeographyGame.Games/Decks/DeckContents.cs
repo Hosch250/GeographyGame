@@ -21,6 +21,6 @@ public static class DeckContents
             return [.. tiles.DistinctBy(t => t.ISO).OrderBy(t => t.Name, StringComparer.Ordinal)];
         }
 
-        return DestinationDecks.For(tileSet)?.DistinctTiles ?? RouteDecks.For(tileSet)?.Places.Select(p => p.Tile).ToList();
+        return DestinationDecks.For(tileSet)?.DistinctTiles ?? RouteDecks.For(tileSet)?.Places.Select(p => p.Tile).ToList() ?? EmpireDecks.For(tileSet)?.DistinctTiles;
     }
 }

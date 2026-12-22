@@ -47,7 +47,7 @@ public sealed class Catalog
             TileSet.Africa => AfricaDeck.DistinctTiles,
             TileSet.Asia => AsiaDeck.DistinctTiles,
             TileSet.Oceania => OceaniaDeck.DistinctTiles,
-            _ => DestinationDecks.For(ts)?.DistinctTiles ?? route?.Places.Select(p => p.Tile)
+            _ => DestinationDecks.For(ts)?.DistinctTiles ?? route?.Places.Select(p => p.Tile) ?? EmpireDecks.For(ts)?.DistinctTiles
                 ?? throw new ArgumentException($"Unknown tile set {ts}"),
         };
         return new Catalog(ts, tiles, route);

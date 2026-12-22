@@ -179,6 +179,8 @@ if (isMain(import.meta.url)) {
   const registered = [], skipped = [], needDetails = [];
   for (const { name, className } of decks) {
     const mod = await loadDeck(name);
+    // the past (meta.era 'then') is registered by then-register.mjs
+    if (mod.meta.era === 'then') continue;
     const member = memberName(mod.meta.title);
     if (taken.has(member) || tree.get(name)?.tileSet) continue;
     const deck = tree.get(name);

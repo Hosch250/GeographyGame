@@ -12,10 +12,10 @@ public class DeckTests
         TileSet.Africa => AfricaDeck.DistinctTiles,
         TileSet.Asia => AsiaDeck.DistinctTiles,
         TileSet.Oceania => OceaniaDeck.DistinctTiles,
-        _ => throw new ArgumentOutOfRangeException(nameof(tileSet)),
+        _ => EmpireDecks.For(tileSet)?.DistinctTiles ?? throw new ArgumentOutOfRangeException(nameof(tileSet)),
     };
 
-    /// <summary>The continent decks; destination decks are checked in DestinationDeckTests, route decks in RouteDeckTests.</summary>
+    /// <summary>The continent and empire decks; destination decks are checked in DestinationDeckTests, route decks in RouteDeckTests.</summary>
     public static TheoryData<TileSet> AllTileSets => [.. Enum.GetValues<TileSet>().Where(t => DestinationDecks.For(t) is null && RouteDecks.For(t) is null)];
 
     [Theory]
@@ -142,7 +142,7 @@ public class DeckTests
             TileSet.Africa => AfricaDeck.Tiles,
             TileSet.Asia => AsiaDeck.Tiles,
             TileSet.Oceania => OceaniaDeck.Tiles,
-            _ => throw new ArgumentOutOfRangeException(nameof(tileSet)),
+            _ => EmpireDecks.For(tileSet)?.NewDeck() ?? throw new ArgumentOutOfRangeException(nameof(tileSet)),
         });
         driver.Start();
         driver.SeedAll();

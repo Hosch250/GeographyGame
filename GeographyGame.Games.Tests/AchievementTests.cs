@@ -169,8 +169,8 @@ public class AchievementTests
         Assert.Contains(new AchievementProgress("globe", 3, 6), book.Progress);
         Assert.Contains(new AchievementProgress("regular", 3, 7), book.Progress);
         Assert.Contains(new AchievementProgress("host", 3, 5), book.Progress);
-        // every destination deck and every continent: the count grows as decks are registered
-        Assert.Contains(new AchievementProgress("full", 3, DestinationDecks.All.Count + GrandTour.Continents.Count), book.Progress);
+        // every destination deck of today and every continent: the count grows as decks are registered
+        Assert.Contains(new AchievementProgress("full", 3, DestinationDecks.All.Count(d => !GrandTour.IsThen(d.TileSet)) + GrandTour.Continents.Count), book.Progress);
     }
 
     [Fact]
@@ -240,5 +240,164 @@ public class AchievementTests
             var pm = deck.DistinctTiles.Single(t => t.Name == pair.Evening);
             Assert.Contains(pm.ISO, am.BordersISOs);
         });
+    }
+
+    /// <summary>
+    /// A two-player route game <see cref="Rowan"/> wins, filling the route slot by slot with the places
+    /// <paramref name="prefer"/> ranks first wherever they fit. With <paramref name="weather"/>, Rowan draws a weather
+    /// tile just before the last place, on a day other than the last slot's.
+    /// </summary>
+    private static GameReview WonRoute(TileSet tileSet, Func<Tile, bool> prefer, bool weather = false)
+    {
+        var deck = RouteDecks.For(tileSet)!;
+        var pool = deck.NewDeck();
+        Tile Take(Tile tile)
+        {
+            pool.Remove(tile);
+            return tile;
+        }
+
+        // a backtracking search over the slots, as the route check doesn't count copies ahead
+        var route = new Tile?[deck.RouteLength];
+        var left = pool.Where(t => !deck.IsWeather(t)).GroupBy(t => t.ISO).ToDictionary(g => g.Key, g => g.Count());
+        var kinds = pool.Where(t => !deck.IsWeather(t)).Distinct().OrderByDescending(prefer).ToList();
+        bool Fill(int i)
+        {
+            if (i == route.Length)
+            {
+                return true;
+            }
+            var gone = left.Where(e => e.Value == 0).Select(e => e.Key).ToHashSet();
+            foreach (var tile in kinds.Where(t => left[t.ISO] > 0 && deck.Fits(route, t, i, gone: gone)))
+            {
+                route[i] = tile;
+                left[tile.ISO]--;
+                if (Fill(i + 1))
+                {
+                    return true;
+                }
+                left[tile.ISO]++;
+                route[i] = null;
+            }
+            return false;
+        }
+        Assert.True(Fill(0), $"{tileSet}: no route can be filled");
+        foreach (var tile in route)
+        {
+            Take(tile!);
+        }
+
+        var storm = weather ? Take(pool.First(t => deck.IsWeather(t) && deck.PlaceOf(t).WeatherDay != deck.Slots[^1].Day)) : null;
+        var fillers = pool.Where(t => !deck.IsWeather(t)).ToList();
+        // three fillers are revealed onto the discard piles; then Rowan draws each place and Ash a filler to discard
+        var order = fillers.Take(3).ToList();
+        for (var i = 0; i < route.Length; i++)
+        {
+            if (storm is not null && i == route.Length - 1)
+            {
+                order.Add(storm);
+            }
+            order.Add(route[i]!);
+            order.Add(fillers[3 + i]);
+        }
+        order.AddRange(fillers.Skip(3 + route.Length));
+
+        var driver = new GameDriver(2, order, tileSet, playerIds: [Rowan, Ash]);
+        driver.Start();
+        for (var i = 0; i < route.Length; i++)
+        {
+            driver.ActAsCurrent(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
+            if (storm is not null && i == route.Length - 1)
+            {
+                driver.ActAsCurrent(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
+            }
+            driver.ActAsCurrent(GameEventType.PlayTile, new PlayTileEvent(i));
+            if (i < route.Length - 1)
+            {
+                driver.ActAsCurrent(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
+                driver.ActAsCurrent(GameEventType.DiscardTile, new DiscardTileEvent((DiscardToEnum)(i % 3)));
+            }
+        }
+        Assert.Equal(Rowan, driver.Game.WinningPlayer?.Id);
+        return Review(driver);
+    }
+
+    /// <summary>
+    /// A game <see cref="Rowan"/> wins on <paramref name="deck"/>: a route for a trail or journey, else a border chain,
+    /// so not a destination deck, which deals a trip.
+    /// </summary>
+    private static GameReview WonOn(TourDeck deck) => RouteDecks.For(deck.TileSet!.Value) is not null
+        ? WonRoute(deck.TileSet.Value, _ => true)
+        : Won([Rowan, Ash], tileSet: deck.TileSet.Value);
+
+    [Fact]
+    public void ThenAndNowIsAHistoryDeckAndTodaysDeckForTheSamePlaceInEitherOrder()
+    {
+        // trails both: the Camino of 1140 and today's
+        var then = GrandTour.ForThen("camino1140")!;
+        var now = GrandTour.For(then.Today!)!;
+        var other = GrandTour.ForThen("rom117")!;
+
+        Assert.DoesNotContain("thenandnow", Ids(Book(Rowan, WonOn(other), WonOn(now))));
+        Assert.Contains("thenandnow", Ids(Book(Rowan, WonOn(then), WonOn(now))));
+        var book = Book(Rowan, WonOn(now), WonOn(then));
+        Assert.Equal($"{then.Name}, after {now.Name}", book.Earned.Single(e => e.Id == "thenandnow").Why);
+        // a loss on either doesn't count
+        Assert.DoesNotContain("thenandnow", Ids(Book(Ash, WonOn(now), WonOn(then))));
+    }
+
+    [Fact]
+    public void TimeTravellerIsAWinInEachEraOfTheTimeline()
+    {
+        Assert.Equal(1, AchievementBook.EraOf(-500));
+        Assert.Equal(0, AchievementBook.EraOf(-501));
+        Assert.Equal(5, AchievementBook.EraOf(1913));
+
+        var oneEach = GrandTour.Then.Where(d => d.Kind == TourDeckKind.Empire)
+            .GroupBy(d => AchievementBook.EraOf(d.Year!.Value)).OrderBy(g => g.Key).Select(g => WonOn(g.First())).ToArray();
+        Assert.Equal(AchievementBook.Eras.Length, oneEach.Length);
+
+        var five = Book(Rowan, oneEach[..^1]);
+        Assert.DoesNotContain("timetraveller", Ids(five));
+        Assert.Equal(5, five.Progress.Single(p => p.Id == "timetraveller").Have);
+        Assert.Contains("timetraveller", Ids(Book(Rowan, oneEach)));
+        // today's decks have no era
+        Assert.DoesNotContain(Book(Rowan, Won([Rowan, Ash])).Progress, p => p.Id == "timetraveller" && p.Have > 0);
+    }
+
+    [Fact]
+    public void WhereExactlyIsAWinWithThreeDebatedPlaces()
+    {
+        var debated = AchievementBook.Debated["hannibal"];
+        var many = WonRoute(TileSet.HannibalsMarch, t => debated.Contains(t.ISO));
+        var none = WonRoute(TileSet.HannibalsMarch, t => !debated.Contains(t.ISO));
+
+        Assert.True(many.Players[0].Route.Count(t => debated.Contains(t!.ISO)) >= AchievementBook.DebatedNeed);
+        Assert.True(none.Players[0].Route.Count(t => debated.Contains(t!.ISO)) < AchievementBook.DebatedNeed);
+        Assert.Contains("whereexactly", Ids(Book(Rowan, many)));
+        Assert.DoesNotContain("whereexactly", Ids(Book(Rowan, none)));
+        Assert.DoesNotContain("whereexactly", Ids(Book(Ash, many)));
+    }
+
+    [Fact]
+    public void TheDebatedPlacesAreOnTheirDecks()
+    {
+        Assert.All(AchievementBook.Debated, entry =>
+        {
+            var deck = RouteDecks.For(GrandTour.ForThen(entry.Key)!.TileSet!.Value)!;
+            Assert.All(entry.Value, code => Assert.Contains(deck.Places, p => p.Tile.ISO == code && !p.IsWeather));
+            Assert.True(entry.Value.Count >= AchievementBook.DebatedNeed);
+        });
+    }
+
+    [Fact]
+    public void SnowedInIsWinningARouteAfterTheWeatherLockedADay()
+    {
+        var stormy = WonRoute(TileSet.IncaTrail, _ => true, weather: true);
+        var calm = WonRoute(TileSet.IncaTrail, _ => true);
+
+        Assert.Contains("snowedin", Ids(Book(Rowan, stormy)));
+        Assert.DoesNotContain("snowedin", Ids(Book(Ash, stormy)));
+        Assert.DoesNotContain("snowedin", Ids(Book(Rowan, calm)));
     }
 }

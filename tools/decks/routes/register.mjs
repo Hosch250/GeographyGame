@@ -9,6 +9,8 @@
 //   4. adds it to DESTINATIONS in GeographyGame/client/src/HomePage/destinations.ts (blurb and icon from tourDecks.ts,
 //      region from meta.region, highlights from the module's icons) and drops its `planned` mark in tourDecks.ts.
 //   5. adds its TileSet to the enum in GeographyGame.Games/TileSet.cs, with the value TILE_SETS sets aside for it.
+// A deck of the past (meta.era 'then') gets only steps 1 and 5: its tree entry is in GeographyGame.Games/HistoryTree.cs,
+// and the client doesn't show the past yet.
 // Runs again safely: a deck already registered is left as it is.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -51,8 +53,9 @@ export const TILE_SETS = {
 
 /** TileSet.cs with TileSet.<name> in it, in value order, and its value. */
 export function withTileSet(gameCs, name) {
-  const value = TILE_SETS[name];
-  if (value === undefined) throw new Error(`no TileSet value set aside for ${name}: add it to TILE_SETS`);
+  // a deck of the past gets its value from ../then-register.mjs, which writes it into TileSet.cs first
+  const value = TILE_SETS[name] ?? Number(new RegExp(`^\\s*${name} = (\\d+),`, 'm').exec(gameCs)?.[1] ?? NaN);
+  if (Number.isNaN(value)) throw new Error(`no TileSet value set aside for ${name}: add it to TILE_SETS`);
   const have = new RegExp(`^\\s*${name} = (\\d+),`, 'm').exec(gameCs);
   if (have) {
     if (Number(have[1]) !== value) throw new Error(`TileSet.${name} is ${have[1]} in TileSet.cs, not ${value}`);
@@ -100,6 +103,11 @@ ${rows.join('\n')}
     const set = withTileSet(out.game, meta.tileSet);
     out.game = set.gameCs;
     const { value } = set;
+    // the past has its own tree (GeographyGame.Games/HistoryTree.cs) and no client yet: only the TileSet and the registry
+    if (meta.era === 'then') {
+      console.log(`${name} → TileSet.${meta.tileSet} = ${value} (the past)`);
+      continue;
+    }
     // 2. Grand Tour entry
     const tourLine = new RegExp(`(new\\("${name}", "[^"]*", TourDeckKind\\.(?:Trail|Journey), \\[[^\\]]*\\], )null\\)`);
     if (tourLine.test(out.tour)) out.tour = out.tour.replace(tourLine, `$1TileSet.${meta.tileSet})`);

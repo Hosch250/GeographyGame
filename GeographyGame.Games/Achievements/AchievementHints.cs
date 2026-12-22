@@ -8,15 +8,17 @@ public sealed record AchievementHints(TileSet[] EarlyBird, TileSet[] NightOwl, D
 
 public sealed partial class AchievementBook
 {
+    private static IEnumerable<DestinationDeck> Today => DestinationDecks.All.Where(d => !GrandTour.IsThen(d.TileSet));
+
     /// <summary>
     /// Where the trip achievements can be earned, from the deck data: decks with two or more morning-only places (Early
     /// bird) or evening-only places (Night owl), and for Dawn to dusk a morning-only place that borders an
-    /// evening-only one in each deck that has such a pair.
+    /// evening-only one in each deck that has such a pair. Today's decks only: the client doesn't show the past yet.
     /// </summary>
     public static AchievementHints Hints { get; } = new(
-        [.. DestinationDecks.All.Where(d => d.AmOnlyCodes.Count >= 2).Select(d => d.TileSet)],
-        [.. DestinationDecks.All.Where(d => d.PmOnlyCodes.Count >= 2).Select(d => d.TileSet)],
-        [.. DestinationDecks.All.SelectMany(d => d.DistinctTiles
+        [.. Today.Where(d => d.AmOnlyCodes.Count >= 2).Select(d => d.TileSet)],
+        [.. Today.Where(d => d.PmOnlyCodes.Count >= 2).Select(d => d.TileSet)],
+        [.. Today.SelectMany(d => d.DistinctTiles
             .Where(am => d.AmOnlyCodes.Contains(am.ISO))
             .SelectMany(am => d.DistinctTiles.Where(pm => d.PmOnlyCodes.Contains(pm.ISO) && am.BordersISOs.Contains(pm.ISO)).Select(pm => new DawnPair(d.TileSet, am.Name, pm.Name)))
             .Take(1))]);

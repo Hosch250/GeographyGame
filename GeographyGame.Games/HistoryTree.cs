@@ -1,0 +1,138 @@
+﻿namespace GeographyGame.Games;
+
+/// <summary>
+/// The Grand Tour's past: every history deck and the parents that give its visa (design/historical-geography.md and
+/// design/historical-geography-mockup.html). The rules are in <see cref="GrandTour"/>. The regions only group the
+/// decks; a deck with no history deck above it is a starting deck. Each deck is set in one year, negative for BC.
+/// </summary>
+internal static class HistoryTree
+{
+    private static TourDeck Region(string id, string name) => new(id, name, TourDeckKind.Region, [], null, TourEra.Then);
+
+    private static TourDeck Deck(string id, string name, TourDeckKind kind, int year, string[] parents, TileSet? tileSet, string? today = null) =>
+        new(id, name, kind, parents, tileSet, TourEra.Then, year, today);
+
+    /// <summary>Every deck in display order: the regions, then each region's empires, cities, trails and journeys.</summary>
+    public static IReadOnlyList<TourDeck> Decks { get; } = [
+        // regions: they group the decks and give no visas
+        Region("na", "North America"),
+        Region("sa", "South America"),
+        Region("eu", "Europe"),
+        Region("af", "Africa"),
+        Region("as", "Asia"),
+        Region("oc", "Oceania"),
+        // Europe
+        Deck("greece431", "Classical Greece", TourDeckKind.Empire, -431, ["eu", "as"], TileSet.ClassicalGreece),
+        Deck("rom117", "Roman Empire", TourDeckKind.Empire, 117, ["eu", "af", "as"], TileSet.RomanEmpire),
+        Deck("byz1025", "Byzantine Empire", TourDeckKind.Empire, 1025, ["eu", "as"], TileSet.ByzantineEmpire),
+        Deck("eu1453", "Europe in 1453", TourDeckKind.Empire, 1453, ["eu"], TileSet.Europe1453),
+        Deck("eu1648", "Europe after Westphalia", TourDeckKind.Empire, 1648, ["eu"], TileSet.Europe1648),
+        Deck("eu1914", "Europe in 1914", TourDeckKind.Empire, 1914, ["eu"], TileSet.Europe1914),
+        Deck("athens430", "Athens", TourDeckKind.City, -430, ["greece431"], TileSet.Athens430BC, today: "athens"),
+        Deck("pompeii", "Pompeii", TourDeckKind.City, 79, ["rom117"], TileSet.Pompeii),
+        Deck("rome117", "Rome", TourDeckKind.City, 117, ["rom117"], TileSet.Rome117, today: "rome"),
+        Deck("londinium", "Londinium", TourDeckKind.City, 120, ["rom117"], TileSet.Londinium, today: "london"),
+        Deck("const537", "Constantinople", TourDeckKind.City, 537, ["byz1025"], TileSet.Constantinople537, today: "istanbul"),
+        Deck("bruges1400", "Bruges", TourDeckKind.City, 1400, ["eu1453"], TileSet.Bruges1400),
+        Deck("florence1490", "Florence", TourDeckKind.City, 1490, ["eu1453"], TileSet.Florence1490),
+        Deck("venice1500", "Venice", TourDeckKind.City, 1500, ["eu1453"], TileSet.Venice1500),
+        Deck("amsterdam1650", "Amsterdam", TourDeckKind.City, 1650, ["eu1648"], TileSet.Amsterdam1650, today: "amsterdam"),
+        Deck("london1666", "London", TourDeckKind.City, 1666, ["eu1648"], TileSet.London1666, today: "london"),
+        Deck("paris1789", "Paris", TourDeckKind.City, 1789, ["eu1648"], TileSet.Paris1789, today: "paris"),
+        Deck("vienna1900", "Vienna", TourDeckKind.City, 1900, ["eu1914"], TileSet.Vienna1900, today: "austria"),
+        Deck("stpete1913", "St Petersburg", TourDeckKind.City, 1913, ["eu1914"], TileSet.StPetersburg1913, today: "stpetersburg"),
+        Deck("tenthousand", "March of the Ten Thousand", TourDeckKind.Trail, -401, ["greece431"], TileSet.MarchOfTheTenThousand),
+        Deck("hadrianswall", "Hadrian's Wall", TourDeckKind.Trail, 122, ["rom117"], TileSet.HadriansWall, today: "london"),
+        Deck("francigena990", "Via Francigena", TourDeckKind.Trail, 990, ["eu"], TileSet.ViaFrancigena990),
+        Deck("camino1140", "The Camino", TourDeckKind.Trail, 1140, ["eu"], TileSet.Camino1140, today: "camino"),
+        Deck("hannibal", "Hannibal's march", TourDeckKind.Trail, -218, ["eu"], TileSet.HannibalsMarch),
+        Deck("amber60", "The Amber Road", TourDeckKind.Journey, 60, ["rom117"], TileSet.AmberRoad),
+        Deck("vikingeast", "The Viking road east", TourDeckKind.Journey, 950, ["byz1025"], TileSet.VikingRoadEast),
+        Deck("norse1000", "The Norse Atlantic", TourDeckKind.Journey, 1000, ["eu", "na"], TileSet.NorseAtlantic),
+        Deck("hanse1400", "The Hanseatic League", TourDeckKind.Journey, 1400, ["eu1453"], TileSet.HanseaticLeague),
+        Deck("grandtour1770", "The Grand Tour", TourDeckKind.Journey, 1770, ["eu1648"], TileSet.GrandTour1770, today: "grandtoureu"),
+        // Asia
+        Deck("persia500", "Achaemenid Persia", TourDeckKind.Empire, -500, ["as"], TileSet.AchaemenidPersia),
+        Deck("tang742", "Tang China", TourDeckKind.Empire, 742, ["as"], TileSet.TangChina),
+        Deck("ming1420", "Ming China", TourDeckKind.Empire, 1420, ["as"], TileSet.MingChina),
+        Deck("japan1600", "Japan's old provinces", TourDeckKind.Empire, 1600, ["as"], TileSet.JapansOldProvinces),
+        Deck("mongol1279", "The Mongol Empire", TourDeckKind.Empire, 1279, ["as", "eu"], TileSet.MongolEmpire),
+        Deck("india1520", "India in 1520", TourDeckKind.Empire, 1520, ["as"], TileSet.India1520),
+        Deck("abbasid850", "The Abbasid Caliphate", TourDeckKind.Empire, 850, ["as", "af"], TileSet.AbbasidCaliphate),
+        Deck("ottoman1683", "The Ottoman Empire", TourDeckKind.Empire, 1683, ["eu", "as", "af"], TileSet.OttomanEmpire),
+        Deck("babylon570", "Babylon", TourDeckKind.City, -570, ["persia500"], TileSet.Babylon570BC),
+        Deck("persepolis480", "Persepolis", TourDeckKind.City, -480, ["persia500"], TileSet.Persepolis480BC, today: "iran"),
+        Deck("changan742", "Chang'an", TourDeckKind.City, 742, ["tang742"], TileSet.Changan742, today: "xian"),
+        Deck("kaifeng1120", "Kaifeng", TourDeckKind.City, 1120, ["as"], TileSet.Kaifeng1120),
+        Deck("beijing1420", "Beijing", TourDeckKind.City, 1420, ["ming1420"], TileSet.Beijing1420, today: "beijing"),
+        Deck("nara752", "Nara", TourDeckKind.City, 752, ["japan1600"], TileSet.Nara752),
+        Deck("heian1000", "Heian-kyō", TourDeckKind.City, 1000, ["japan1600"], TileSet.HeianKyo1000, today: "kyoto"),
+        Deck("edo1850", "Edo", TourDeckKind.City, 1850, ["japan1600"], TileSet.Edo1850, today: "tokyo"),
+        Deck("karakorum1254", "Karakorum", TourDeckKind.City, 1254, ["mongol1279"], TileSet.Karakorum1254),
+        Deck("khanbaliq1290", "Khanbaliq", TourDeckKind.City, 1290, ["mongol1279"], TileSet.Khanbaliq1290, today: "beijing"),
+        Deck("samarkand1404", "Samarkand", TourDeckKind.City, 1404, ["mongol1279"], TileSet.Samarkand1404),
+        Deck("hampi1520", "Vijayanagara", TourDeckKind.City, 1520, ["india1520"], TileSet.Vijayanagara1520),
+        Deck("fatehpur1580", "Fatehpur Sikri", TourDeckKind.City, 1580, ["india1520"], TileSet.FatehpurSikri1580, today: "agra"),
+        Deck("baghdad800", "Baghdad", TourDeckKind.City, 800, ["abbasid850"], TileSet.Baghdad800),
+        Deck("samarra850", "Samarra", TourDeckKind.City, 850, ["abbasid850"], TileSet.Samarra850),
+        Deck("istanbul1683", "Istanbul", TourDeckKind.City, 1683, ["ottoman1683"], TileSet.Istanbul1683, today: "istanbul"),
+        Deck("isfahan1650", "Isfahan", TourDeckKind.City, 1650, ["as"], TileSet.Isfahan1650, today: "iran"),
+        Deck("angkor1296", "Angkor", TourDeckKind.City, 1296, ["as"], TileSet.Angkor1296, today: "cambodia"),
+        Deck("oku1689", "The Narrow Road to the Deep North", TourDeckKind.Trail, 1689, ["japan1600"], TileSet.NarrowRoadToTheDeepNorth),
+        Deck("tokaido1832", "The Tōkaidō", TourDeckKind.Trail, 1832, ["japan1600"], TileSet.Tokaido1832, today: "tokyo"),
+        Deck("royalroad", "The Royal Road", TourDeckKind.Journey, -500, ["persia500"], TileSet.RoyalRoad),
+        Deck("alexander", "Alexander's march", TourDeckKind.Journey, -334, ["greece431", "persia500"], TileSet.AlexandersMarch),
+        Deck("xuanzang629", "Xuanzang's road to India", TourDeckKind.Journey, 629, ["tang742"], TileSet.XuanzangsRoad),
+        Deck("marcopolo1271", "Marco Polo", TourDeckKind.Journey, 1271, ["mongol1279"], TileSet.MarcoPolo),
+        Deck("ibnbattuta1325", "Ibn Battuta", TourDeckKind.Journey, 1325, ["af", "as"], TileSet.IbnBattuta),
+        Deck("zhenghe1413", "Zheng He's fourth voyage", TourDeckKind.Journey, 1413, ["ming1420", "af"], TileSet.ZhengHe),
+        // Africa
+        Deck("egypt1250", "Egypt of the pharaohs", TourDeckKind.Empire, -1250, ["af"], TileSet.EgyptOfThePharaohs),
+        Deck("mali1324", "The Mali Empire", TourDeckKind.Empire, 1324, ["af"], TileSet.MaliEmpire),
+        Deck("amarna1340", "Amarna", TourDeckKind.City, -1340, ["egypt1250"], TileSet.Amarna1340BC),
+        Deck("thebes1250", "Thebes", TourDeckKind.City, -1250, ["egypt1250"], TileSet.Thebes1250BC, today: "luxor"),
+        Deck("alexandria200", "Alexandria", TourDeckKind.City, -200, ["af"], TileSet.Alexandria200BC),
+        Deck("aksum350", "Aksum", TourDeckKind.City, 350, ["af"], TileSet.Aksum350, today: "ethiopia"),
+        Deck("lalibela1200", "Lalibela", TourDeckKind.City, 1200, ["af"], TileSet.Lalibela1200, today: "ethiopia"),
+        Deck("kilwa1331", "Kilwa", TourDeckKind.City, 1331, ["af"], TileSet.Kilwa1331),
+        Deck("cairo1340", "Cairo", TourDeckKind.City, 1340, ["af"], TileSet.Cairo1340, today: "cairo"),
+        Deck("zimbabwe1400", "Great Zimbabwe", TourDeckKind.City, 1400, ["af"], TileSet.GreatZimbabwe1400),
+        Deck("timbuktu1510", "Timbuktu", TourDeckKind.City, 1510, ["mali1324"], TileSet.Timbuktu1510),
+        Deck("benin1668", "Benin City", TourDeckKind.City, 1668, ["af"], TileSet.BeninCity1668),
+        Deck("nile1250", "The Nile of the pharaohs", TourDeckKind.Journey, -1250, ["egypt1250"], TileSet.NileOfThePharaohs),
+        Deck("musa1324", "Mansa Musa's hajj", TourDeckKind.Journey, 1324, ["mali1324"], TileSet.MansaMusasHajj),
+        Deck("swahili1331", "The Swahili coast", TourDeckKind.Journey, 1331, ["af"], TileSet.SwahiliCoast),
+        Deck("goldroad1352", "The Trans-Saharan gold road", TourDeckKind.Journey, 1352, ["mali1324"], TileSet.TransSaharanGoldRoad),
+        // North America
+        Deck("meso1519", "Mesoamerica in 1519", TourDeckKind.Empire, 1519, ["na"], TileSet.Mesoamerica1519),
+        Deck("usa1861", "The United States in 1861", TourDeckKind.Empire, 1861, ["na"], TileSet.UnitedStates1861),
+        Deck("teotihuacan450", "Teotihuacan", TourDeckKind.City, 450, ["meso1519"], TileSet.Teotihuacan450),
+        Deck("tikal750", "Tikal", TourDeckKind.City, 750, ["meso1519"], TileSet.Tikal750),
+        Deck("chichen1000", "Chichén Itzá", TourDeckKind.City, 1000, ["meso1519"], TileSet.ChichenItza1000, today: "cancun"),
+        Deck("tenochtitlan1519", "Tenochtitlan", TourDeckKind.City, 1519, ["meso1519"], TileSet.Tenochtitlan1519, today: "mexicocity"),
+        Deck("cahokia1100", "Cahokia", TourDeckKind.City, 1100, ["na"], TileSet.Cahokia1100),
+        Deck("mesaverde1250", "Mesa Verde", TourDeckKind.City, 1250, ["na"], TileSet.MesaVerde1250),
+        Deck("newamsterdam1660", "New Amsterdam", TourDeckKind.City, 1660, ["na"], TileSet.NewAmsterdam1660, today: "newyork"),
+        Deck("boston1775", "Boston", TourDeckKind.City, 1775, ["usa1861"], TileSet.Boston1775),
+        Deck("philly1776", "Philadelphia", TourDeckKind.City, 1776, ["usa1861"], TileSet.Philadelphia1776),
+        Deck("sf1849", "San Francisco", TourDeckKind.City, 1849, ["usa1861"], TileSet.SanFrancisco1849, today: "sanfrancisco"),
+        Deck("oregon1846", "The Oregon Trail", TourDeckKind.Trail, 1846, ["usa1861"], TileSet.OregonTrail1846),
+        Deck("chilkoot1898", "The Chilkoot Trail", TourDeckKind.Trail, 1898, ["na"], TileSet.ChilkootTrail1898),
+        Deck("lewisclark1804", "Lewis and Clark", TourDeckKind.Journey, 1804, ["usa1861"], TileSet.LewisAndClark),
+        Deck("railroad1869", "The first transcontinental railroad", TourDeckKind.Journey, 1869, ["usa1861"], TileSet.TranscontinentalRailroad),
+        // South America
+        Deck("inca1532", "The Inca Empire", TourDeckKind.Empire, 1532, ["sa"], TileSet.IncaEmpire),
+        Deck("chanchan1450", "Chan Chan", TourDeckKind.City, 1450, ["sa"], TileSet.ChanChan1450),
+        Deck("machupicchu1500", "Machu Picchu", TourDeckKind.City, 1500, ["inca1532"], TileSet.MachuPicchu1500),
+        Deck("cusco1532", "Cusco", TourDeckKind.City, 1532, ["inca1532"], TileSet.Cusco1532, today: "cusco"),
+        Deck("potosi1600", "Potosí", TourDeckKind.City, 1600, ["sa"], TileSet.Potosi1600, today: "bolivia"),
+        Deck("qhapaqnan1532", "The Inca road", TourDeckKind.Trail, 1532, ["inca1532"], TileSet.IncaRoad, today: "incatrail"),
+        Deck("beagle1832", "The Beagle", TourDeckKind.Journey, 1832, ["sa"], TileSet.Beagle),
+        // Oceania
+        Deck("voyaging1200", "Polynesian voyaging", TourDeckKind.Journey, 1200, ["oc"], TileSet.PolynesianVoyaging),
+        Deck("rapanui1722", "Rapa Nui", TourDeckKind.City, 1722, ["oc"], TileSet.RapaNui1722),
+        Deck("cook1769", "Cook's first voyage", TourDeckKind.Journey, 1769, ["oc"], TileSet.CooksFirstVoyage),
+        Deck("sydneycove1788", "Sydney Cove", TourDeckKind.City, 1788, ["oc"], TileSet.SydneyCove1788, today: "sydney"),
+        Deck("honolulu1890", "Honolulu", TourDeckKind.City, 1890, ["oc"], TileSet.Honolulu1890)
+    ];
+}

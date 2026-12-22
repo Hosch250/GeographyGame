@@ -3,7 +3,7 @@
  * (GeographyGame.Games/Achievements/AchievementBook.cs) and sends ids; these must match its ids.
  */
 
-export type CategoryId = "travel" | "turf" | "trails" | "skill" | "trip" | "geo" | "social" | "hidden";
+export type CategoryId = "travel" | "turf" | "trails" | "skill" | "trip" | "geo" | "past" | "social" | "hidden";
 
 export const CATEGORIES: { id: CategoryId; name: string; color: string }[] = [
   { id: "travel", name: "Passport", color: "#4f7fd1" },
@@ -12,6 +12,7 @@ export const CATEGORIES: { id: CategoryId; name: string; color: string }[] = [
   { id: "skill", name: "Winning well", color: "#d65a5a" },
   { id: "trip", name: "Trips", color: "#8a6bd1" },
   { id: "geo", name: "Geography", color: "#34c18a" },
+  { id: "past", name: "The past", color: "#a0703c" },
   { id: "social", name: "Playing together", color: "#e8823a" },
   { id: "hidden", name: "Secret", color: "#6b7a90" },
 ];
@@ -97,11 +98,37 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: "big", cat: "geo", icon: "🧭", name: "Crossroads", short: "Route through a country with 8+ borders", how: "Win a border chain with a country of 8 or more land borders in it, such as Germany or Brazil." },
   { id: "land", cat: "geo", icon: "⛰️", name: "Landlocked", short: "Win without touching the sea", how: "Win a border chain in which every country is landlocked." },
 
+  {
+    id: "thenandnow",
+    cat: "past",
+    icon: "🕰️",
+    name: "Then and now",
+    short: "Win a place then and now",
+    how: "Win a history deck and the deck of today's Grand Tour for the same place, in either order: Edo and Tokyo, Londinium and London, or Tenochtitlan and Mexico City.",
+  },
+  {
+    id: "timetraveller",
+    cat: "past",
+    icon: "⏳",
+    name: "Time traveller",
+    short: "Win a history deck in every era",
+    how: "Win a history deck in each of the timeline's 6 eras, from before 500 BC to 1750–1950.",
+  },
+  {
+    id: "whereexactly",
+    cat: "past",
+    icon: "❓",
+    name: "Where exactly?",
+    short: "Win with 3 places no one can pin down",
+    how: "Win with at least 3 places on your route whose location historians still debate, such as Hannibal's pass over the Alps or the mountain where Xenophon's Greeks first saw the sea.",
+  },
+
   { id: "host", cat: "social", icon: "🎟️", name: "Host", short: "Host 5 games that finish", how: "Start 5 Grand Tour games with at least one other person that are played to the end. Games with only bots don't count." },
   { id: "regular", cat: "social", icon: "📅", name: "Regular", short: "Play on 7 different days", how: "Finish games on 7 different days." },
   { id: "rival", cat: "social", icon: "🤝", name: "Rival", short: "Finish 5 games with the same player", how: "Finish 5 games against the same signed-up player. Guests and bots don't count: a guest's id is never shown." },
 
   { id: "bridge", cat: "hidden", icon: "🌉", name: "Bridge to nowhere", secret: true, short: "Discard the tile that would have won", how: "Discard the one tile that would have completed your route." },
+  { id: "snowedin", cat: "hidden", icon: "❄️", name: "Snowed in", secret: true, short: "Win through the weather", how: "Win a trail or journey in which a weather tile locked a day." },
   { id: "vatican", cat: "hidden", icon: "⛪", name: "Small world", secret: true, short: "Win through San Marino or Vatican City", how: "Win a border chain with San Marino or Vatican City in it." },
 ];
 

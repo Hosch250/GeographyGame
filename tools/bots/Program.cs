@@ -40,6 +40,7 @@ var families = new Dictionary<string, TileSet[]>
     ["continent"] = continents,
     ["destination"] = [.. DestinationDecks.All.Select(d => d.TileSet)],
     ["route"] = [.. RouteDecks.All.Select(d => d.TileSet)],
+    ["empire"] = [.. EmpireDecks.All.Select(d => d.TileSet)],
 };
 
 List<(string Family, TileSet Deck)> decks;

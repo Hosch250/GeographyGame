@@ -1,0 +1,84 @@
+// The Inca Empire (1532) empire deck: a history deck in the Grand Tour's past (design/historical-geography.md). A
+// starting deck under South America; it gives the visas for Cusco and the Qhapaq Ñan.
+// Tawantinsuyu, "the four parts together", the year Pizarro reached Cajamarca: Cusco and the four suyus (Chinchaysuyu,
+// Antisuyu, Collasuyu and Cuntisuyu), each split into the provinces the chroniclers name, mostly the peoples the Incas
+// conquered. Province borders are reconstructed and approximate.
+// Sources: Cieza de León, Crónica del Perú (1553); Guaman Poma (about 1615); the Inca road survey.
+import { pairs } from './empirelib.mjs';
+
+export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire' };
+
+export const provinces = [
+  // Cusco
+  ['CUZ', 'Cusco', 2, 'Cusco', 'Cusco, Peru'],
+  ['SVL', 'The Sacred Valley', 2, 'Ollantaytambo', 'the Urubamba valley, Peru'],
+  // Chinchaysuyu, the north-west
+  ['ABN', 'Abancay', 1, 'Curamba', 'Apurímac, Peru'],
+  ['ADH', 'Andahuaylas', 1, 'Andahuaylas', 'the Chanka lands, Peru'],
+  ['VLC', 'Vilcas', 1, 'Vilcashuamán', 'Ayacucho, Peru'],
+  ['JAU', 'Jauja', 1, 'Hatun Xauxa', 'the Mantaro valley, Peru'],
+  ['TRM', 'Tarma', 1, 'Tarma', 'Junín, Peru'],
+  ['PUM', 'Pumpu', 1, 'Pumpu', 'Lake Junín, Peru'],
+  ['HNU', 'Huánuco', 1, 'Huánuco Pampa', 'Huánuco, Peru'],
+  ['CNC', 'Conchucos', 1, '', 'Áncash, Peru'],
+  ['HYL', 'Huaylas', 1, '', 'the Callejón de Huaylas, Peru'],
+  ['CJM', 'Cajamarca', 2, 'Cajamarca', 'Cajamarca, Peru'],
+  ['CHP', 'Chachapoyas', 1, 'Cochabamba (Chachapoyas)', 'Amazonas, Peru'],
+  ['CHM', 'Chimor', 2, 'Chan Chan', 'the north coast, round Trujillo'],
+  ['LMB', 'Lambayeque', 1, 'Túcume', 'Lambayeque, Peru'],
+  ['TMB', 'Tumbes', 1, 'Tumbes', 'Tumbes, Peru'],
+  ['PCM', 'Pachacamac', 2, 'Pachacamac', 'the central coast, round Lima'],
+  ['CNH', 'Chincha', 1, 'Chincha', 'Chincha, Peru'],
+  ['NZC', 'Nazca', 1, '', 'Ica and Nazca, Peru'],
+  ['TMP', 'Tumipampa', 2, 'Tumipampa', 'Cuenca, Ecuador'],
+  ['QIT', 'Quito', 2, 'Quito', 'Quito, Ecuador'],
+  ['CRA', 'Cañar', 1, 'Ingapirca', 'Cañar, Ecuador'],
+  ['PRH', 'Puruhá', 1, 'Riobamba', 'Chimborazo, Ecuador'],
+  ['CRN', 'Caranqui', 1, 'Caranqui', 'Imbabura, Ecuador'],
+  ['PAS', 'The Pasto frontier', 1, '', 'the far north, Ecuador and Colombia'],
+  ['PNA', 'Puná and the coast', 1, '', 'the Gulf of Guayaquil, Ecuador'],
+  ['PYT', 'Huancabamba', 1, 'Huancabamba', 'Piura highlands, Peru'],
+  // Antisuyu, the north-east
+  ['VLB', 'Vilcabamba', 1, 'Vitcos', 'the forest edge west of Cusco'],
+  ['PCT', 'Paucartambo', 1, 'Paucartambo', 'Paucartambo, Peru'],
+  ['MDD', 'The Madre de Dios forest', 1, '', 'the Amazon lowlands'],
+  // Collasuyu, the south-east
+  ['CNS', 'Canas and Canchis', 1, 'Raqchi', 'southern Cusco region'],
+  ['LUP', 'Lupaca', 1, 'Chucuito', 'the west shore of Lake Titicaca'],
+  ['QLL', 'Colla', 2, 'Hatuncolla', 'the north shore of Lake Titicaca'],
+  ['TWK', 'Tiwanaku', 1, 'Tiwanaku', 'the south shore of Lake Titicaca, Bolivia'],
+  ['PCJ', 'Pacajes', 1, '', 'the altiplano, round La Paz'],
+  ['CHR', 'Charcas', 1, '', 'Chuquisaca, Bolivia'],
+  ['CCB', 'Cochabamba', 1, 'Incallajta', 'Cochabamba, Bolivia'],
+  ['LPZ', 'Chuquiago', 1, '', 'La Paz valley, Bolivia'],
+  ['PRC', 'Porco', 1, 'Porco', 'the silver mines, Potosí'],
+  ['CHC', 'Chichas', 1, '', 'Tupiza, Bolivia'],
+  ['ATC', 'Atacama', 1, 'San Pedro', 'the Atacama, Chile'],
+  ['DGT', 'Diaguita', 1, '', 'Copiapó and Coquimbo, Chile'],
+  ['TCM', 'Tucumán', 1, '', 'north-western Argentina'],
+  ['CLE', 'Chile', 1, '', 'central Chile, to the Maule'],
+  // Cuntisuyu, the south-west
+  ['CND', 'Condesuyos', 1, '', 'Arequipa highlands, Peru'],
+  ['ARQ', 'Arequipa', 1, '', 'Arequipa, Peru'],
+  ['CLC', 'Colcha', 1, '', 'the Colca valley, Peru'],
+  ['ARC', 'Arica and Tarapacá', 1, '', 'the far south coast'],
+  ['AYM', 'Aymaraes', 1, '', 'Apurímac, Peru'],
+];
+
+export const borders = pairs(`
+  CUZ-SVL CUZ-ABN CUZ-PCT CUZ-CNS CUZ-AYM CUZ-VLB SVL-VLB SVL-PCT ABN-ADH ABN-AYM ABN-VLB ADH-VLC ADH-AYM VLC-JAU VLC-NZC
+  VLC-AYM JAU-TRM JAU-PCM JAU-CNH TRM-PUM PUM-HNU PUM-PCM HNU-CNC HNU-HYL CNC-HYL CNC-CJM HYL-CHM HYL-PCM CJM-CHP CJM-CHM
+  CJM-LMB CJM-PYT CHM-LMB LMB-PYT LMB-TMB PYT-TMB PYT-TMP TMB-PNA TMB-TMP PNA-TMP PNA-QIT TMP-CRA CRA-PRH PRH-QIT QIT-CRN
+  CRN-PAS PCM-CNH CNH-NZC NZC-AYM NZC-CND CHP-HNU
+  VLB-MDD PCT-MDD
+  CNS-QLL CNS-CLC CNS-CND QLL-LUP QLL-MDD LUP-TWK LUP-ARC LUP-CLC TWK-PCJ PCJ-LPZ PCJ-CHR PCJ-ARC LPZ-CCB CCB-CHR CHR-PRC
+  PRC-CHC CHC-TCM CHC-ATC ATC-ARC ATC-DGT DGT-CLE DGT-TCM TCM-CLE
+  CND-AYM CND-CLC CND-ARQ ARQ-CLC ARQ-ARC CLC-LUP
+`);
+
+export const links = [
+  ['$QNN', 'The Qhapaq Ñan (highland road)', 1, ['QIT', 'TMP', 'CJM', 'HNU', 'PUM', 'JAU', 'VLC', 'CUZ', 'QLL', 'PCJ', 'CHR', 'TCM']],
+  ['$CST', 'The coast road', 1, ['TMB', 'LMB', 'CHM', 'PCM', 'CNH', 'NZC', 'ARQ', 'ARC', 'ATC', 'DGT', 'CLE']],
+  ['$TTC', 'Lake Titicaca', 1, ['QLL', 'LUP', 'TWK', 'PCJ']],
+  ['$PAC', 'The Pacific balsa route', 1, ['PNA', 'TMB', 'CHM', 'PCM', 'CNH']],
+];

@@ -1,0 +1,58 @@
+// Achaemenid Persia (500 BC) empire deck: a history deck in the Grand Tour's past (design/historical-geography.md). A
+// starting deck under Asia; it gives the visas for Babylon, Persepolis, the Royal Road and Alexander's march.
+// The lands Darius lists at Behistun and in his later inscriptions, from the Aegean to the Indus. Satrapy borders are
+// known only roughly; these follow the usual maps and should be checked against an atlas.
+// Sources: the Behistun inscription; Herodotus 3.89–97.
+import { pairs } from './empirelib.mjs';
+
+export const meta = { className: 'AchaemenidPersiaDeck', title: 'Achaemenid Persia', year: -500, tileSet: 'AchaemenidPersia' };
+
+export const provinces = [
+  ['PRS', 'Persis (Pārsa)', 2, 'Persepolis and Pasargadae', 'Fars, Iran'],
+  ['ELM', 'Elam', 2, 'Susa', 'Khuzestan, Iran'],
+  ['BAB', 'Babylonia', 2, 'Babylon', 'southern and central Iraq'],
+  ['ASY', 'Assyria (Athura)', 2, 'Arbela', 'northern Iraq and Syria'],
+  ['EBR', 'Across the River (Ebir-nari)', 1, 'Damascus', 'Lebanon, Israel, Palestine and western Syria'],
+  ['ARB', 'Arabia', 1, '', 'northern Arabia and Sinai'],
+  ['EGT', 'Egypt (Mudraya)', 2, 'Memphis', 'Egypt'],
+  ['LIB', 'Libya (Putaya)', 1, 'Barca', 'eastern Libya'],
+  ['KUS', 'Kush', 1, '', 'northern Sudan'],
+  ['CIL', 'Cilicia', 1, 'Tarsus', 'south-eastern Turkey'],
+  ['CPD', 'Cappadocia (Katpatuka)', 2, 'Mazaca', 'central Turkey'],
+  ['ARN', 'Armenia (Armina)', 1, 'Tushpa', 'Armenia and eastern Turkey'],
+  ['MED', 'Media (Mada)', 2, 'Ecbatana', 'north-western Iran'],
+  ['SPA', 'Lydia (Sparda)', 2, 'Sardis', 'western Turkey'],
+  ['YAU', 'Ionia (Yauna)', 1, 'Miletus', 'the Aegean coast of Turkey'],
+  ['PHR', 'Hellespontine Phrygia', 1, 'Daskyleion', 'north-western Turkey'],
+  ['SKU', 'Thrace (Skudra)', 1, '', 'Thrace'],
+  ['PTH', 'Parthia', 2, '', 'north-eastern Iran and Turkmenistan'],
+  ['HYR', 'Hyrcania', 1, 'Zadrakarta', 'Golestan and Mazandaran, Iran'],
+  ['ARI', 'Aria (Haraiva)', 2, 'Artacoana', 'Herat, Afghanistan'],
+  ['DRN', 'Drangiana', 1, '', 'Sistan, Iran and Afghanistan'],
+  ['KHW', 'Chorasmia', 1, '', 'Khorezm, Uzbekistan and Turkmenistan'],
+  ['BAC', 'Bactria', 2, 'Bactra', 'northern Afghanistan'],
+  ['SOG', 'Sogdia', 1, 'Maracanda', 'Uzbekistan and Tajikistan'],
+  ['SKA', 'The Saka', 1, '', 'the steppe of Kazakhstan'],
+  ['GAN', 'Gandhara', 1, 'Taxila', 'northern Pakistan'],
+  ['STG', 'Sattagydia', 1, '', 'eastern Afghanistan'],
+  ['ARC', 'Arachosia', 2, 'Kandahar', 'southern Afghanistan'],
+  ['MAK', 'Maka', 1, '', 'Makran, Iran and Pakistan'],
+  ['HIN', 'India (Hindush)', 1, '', 'the Indus valley, Pakistan'],
+];
+
+export const borders = pairs(`
+  PRS-ELM PRS-MED PRS-MAK ELM-BAB ELM-MED BAB-ASY BAB-ARB BAB-MED ASY-MED ASY-ARN ASY-CPD ASY-CIL ASY-EBR ASY-ARB EBR-ARB
+  EBR-EGT EBR-CIL ARB-EGT EGT-LIB EGT-KUS CIL-CPD CIL-SPA CPD-ARN CPD-PHR CPD-SPA ARN-MED MED-PTH MED-HYR SPA-YAU SPA-PHR
+  YAU-PHR PTH-HYR PTH-ARI PTH-KHW HYR-KHW ARI-DRN ARI-BAC ARI-ARC DRN-ARC DRN-MAK KHW-SOG KHW-SKA BAC-SOG BAC-GAN BAC-ARC
+  SOG-SKA GAN-STG GAN-HIN STG-ARC STG-HIN ARC-MAK MAK-HIN PHR-SKU
+`);
+
+export const links = [
+  ['$ROY', 'The Royal Road', 1, ['SPA', 'CPD', 'CIL', 'ARN', 'ASY', 'ELM']],
+  ['$PGF', 'The Persian Gulf', 1, ['PRS', 'ELM', 'BAB', 'ARB', 'MAK']],
+  ['$MED', 'The Mediterranean', 1, ['YAU', 'SPA', 'CIL', 'EBR', 'EGT', 'LIB', 'SKU']],
+  ['$CNL', 'Darius\'s canal to the Red Sea', 1, ['EGT', 'ARB']],
+  ['$OXU', 'The Oxus', 1, ['BAC', 'SOG', 'KHW']],
+  ['$IND', 'The Indus', 1, ['GAN', 'STG', 'HIN']],
+  ['$CAS', 'The Caspian Sea', 1, ['HYR', 'ARN', 'KHW', 'MED']],
+];

@@ -2,9 +2,13 @@
 
 namespace GeographyGame.Games.Achievements;
 
-/// <summary>Passport: first stamp, Frequent flyer, Jet-setter, Full passport, Globetrotter, City break, Country road.</summary>
+/// <summary>
+/// Passport: first stamp, Frequent flyer, Jet-setter, Full passport, Globetrotter, City break, Country road. Jet-setter
+/// and Full passport count today's decks only: the past (<see cref="TourEra.Then"/>) is a tree of its own.
+/// </summary>
 internal sealed class PassportRule : AchievementRule
 {
+    private static readonly int todayTrips = DestinationDecks.All.Count(d => !GrandTour.IsThen(d.TileSet));
     private readonly HashSet<TileSet> continentsWon = [];
     private readonly HashSet<TileSet> tripDecks = [];
     private readonly HashSet<TileSet> decks = [];
@@ -14,21 +18,21 @@ internal sealed class PassportRule : AchievementRule
     {
         var game = g.Game;
         book.Earn(g, "first");
-        decks.Add(game.TileSet);
+        var today = !GrandTour.IsThen(game.TileSet);
+        var newStamp = today && decks.Add(game.TileSet);
         if (game.IsTrip)
         {
             tripsFinished++;
-            tripDecks.Add(game.TileSet);
             if (tripsFinished == 10)
             {
                 book.Earn(g, "flyer", $"Your 10th trip: {g.Deck}");
             }
-            if (tripDecks.Count == DestinationDecks.All.Count)
+            if (today && tripDecks.Add(game.TileSet) && tripDecks.Count == todayTrips)
             {
-                book.Earn(g, "jet", $"{g.Deck} was the last of the {DestinationDecks.All.Count} trips");
+                book.Earn(g, "jet", $"{g.Deck} was the last of the {todayTrips} trips");
             }
         }
-        if (decks.Count == DestinationDecks.All.Count + GrandTour.Continents.Count)
+        if (newStamp && decks.Count == todayTrips + GrandTour.Continents.Count)
         {
             book.Earn(g, "full", $"{g.Deck} was the last of the {decks.Count} stamps");
         }
@@ -50,7 +54,7 @@ internal sealed class PassportRule : AchievementRule
     {
         book.Track("globe", continentsWon.Count, GrandTour.Continents.Count);
         book.Track("flyer", tripsFinished, 10);
-        book.Track("jet", tripDecks.Count, DestinationDecks.All.Count);
-        book.Track("full", decks.Count, DestinationDecks.All.Count + GrandTour.Continents.Count);
+        book.Track("jet", tripDecks.Count, todayTrips);
+        book.Track("full", decks.Count, todayTrips + GrandTour.Continents.Count);
     }
 }

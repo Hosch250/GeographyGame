@@ -27,6 +27,30 @@ public sealed partial class AchievementBook
         "BOL", "PRY",
     };
 
+    /// <summary>The timeline's eras (design/historical-geography-mockup.html), by first year, negative for BC.</summary>
+    public static readonly (int From, string Name)[] Eras =
+    [
+        (int.MinValue, "Before 500 BC"), (-500, "500 BC to AD 500"), (500, "500 to 1000"), (1000, "1000 to 1500"),
+        (1500, "1500 to 1750"), (1750, "1750 to 1950"),
+    ];
+
+    /// <summary>The era a year falls in, as an index into <see cref="Eras"/>.</summary>
+    public static int EraOf(int year) => Array.FindLastIndex(Eras, e => year >= e.From);
+
+    /// <summary>Where exactly?: debated places a winning route needs.</summary>
+    public const int DebatedNeed = 3;
+
+    /// <summary>
+    /// Places whose location is debated, by Grand Tour id and tile code, for Where exactly?. Hannibal's come from the
+    /// <c>debated</c> notes in tools/decks/routes/hannibal.mjs; the Ten Thousand's are the stops Xenophon names that
+    /// have never been pinned down.
+    /// </summary>
+    public static readonly IReadOnlyDictionary<string, IReadOnlySet<string>> Debated = new Dictionary<string, IReadOnlySet<string>>
+    {
+        ["hannibal"] = new HashSet<string> { "SIL", "EBR", "HAN", "PYR", "RHO", "ISL", "AMB", "WHI", "TOP", "TAU", "TIC" },
+        ["tenthousand"] = new HashSet<string> { "TYR", "THP", "CUN", "TAO", "GYM", "THE" },
+    };
+
     private readonly List<AchievementEarned> earned = [];
     private readonly Dictionary<string, AchievementProgress> progress = [];
 
@@ -65,6 +89,7 @@ public sealed partial class AchievementBook
             new WinningWellRule(),
             new TripsRule(),
             new GeographyRule(),
+            new HistoryRule(),
             new PlayingTogetherRule(signedUp),
             new SecretRule(),
         ];
