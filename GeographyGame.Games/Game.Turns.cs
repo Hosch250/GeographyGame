@@ -20,6 +20,8 @@ public partial class Game
             throw new GameRuleException("Current player has already drawn a tile");
         }
 
+        EnsureGoalChosen(CurrentPlayer);
+
         if (ev.DrawFrom != DrawFromEnum.Deck)
         {
             TakeFromDiscard(ev.DrawFrom);

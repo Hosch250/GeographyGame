@@ -12,6 +12,8 @@
     <InternalsVisibleTo Include="GeographyGame.Tests" />
     <!-- tools/bots plays bot games through EventApplier, the way the server does -->
     <InternalsVisibleTo Include="GeographyGame.Bots" />
+    <!-- tools/goals checks its random routes with the game's own win check -->
+    <InternalsVisibleTo Include="GeographyGame.GoalTuner" />
   </ItemGroup>
 
   <ItemGroup>

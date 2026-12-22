@@ -16,6 +16,10 @@ public sealed class SeatView(Game game, int seat)
     public DestinationDeck? Destination => game.Destination;
     public RouteDeck? Route => game.Route;
     public int? LockedDay => game.LockedDay;
+    public TileSet TileSet => game.TileSet;
+
+    /// <summary>Goal games: the goal this seat kept, with its knob set, or null.</summary>
+    public Goals.DeckGoal? Goal => game.GoalOf(Me);
 
     public IEnumerable<GameActivity> Activity => game.Activity.Select(a => a.ForViewer(Me.Id));
 

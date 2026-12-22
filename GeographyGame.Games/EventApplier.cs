@@ -24,9 +24,11 @@ internal static class EventApplier
             GameEventType.DiscardTile => Discard(game, gameEvent, log),
             GameEventType.ReturnTile => Return(game, gameEvent, log),
             GameEventType.ChangeName => Rename(game, gameEvent, log),
-            GameEventType.StartGame => Start(game, gameEvent, log),
+            GameEventType.StartGame => Start(game, gameEvent, isReplay, log),
             GameEventType.ChooseTemplate => ChooseTemplate(game, gameEvent, log),
             GameEventType.SetPrivacy => SetPrivacy(game, gameEvent),
+            GameEventType.SetGoals => SetGoals(game, gameEvent),
+            GameEventType.ChooseGoal => ChooseGoal(game, gameEvent, log),
             _ => throw new GameRuleException($"Unknown event type '{gameEvent.Type}'"),
         };
 
@@ -252,10 +254,32 @@ internal static class EventApplier
         return ev;
     }
 
-    private static GameEvent Start(Game game, GameEvent ev, ActivityLog log)
+    private static GameEvent Start(Game game, GameEvent ev, bool isReplay, ActivityLog log)
     {
-        game.Handle(ev.Data.FromJsonDocument<StartGameEvent>() with { Id = ev.PlayerId });
+        var start = ev.Data.FromJsonDocument<StartGameEvent>() with { Id = ev.PlayerId };
+        if (!isReplay)
+        {
+            // the server deals the goals, and stores the deal so replay hands out the same ones
+            start = start with { Goals = game.DealGoals(Random.Shared) };
+            ev = ev with { Data = start.ToJsonDocument() };
+        }
+
+        game.Handle(start);
         log.Add(ActivityType.Started, ev.PlayerId, log.NameOf(ev.PlayerId));
+        return ev;
+    }
+
+    private static GameEvent SetGoals(Game game, GameEvent ev)
+    {
+        game.Handle(ev.Data.FromJsonDocument<SetGoalsEvent>() with { Id = ev.PlayerId });
+        return ev;
+    }
+
+    private static GameEvent ChooseGoal(Game game, GameEvent ev, ActivityLog log)
+    {
+        var choice = ev.Data.FromJsonDocument<ChooseGoalEvent>() with { Id = ev.PlayerId };
+        game.Handle(choice);
+        log.Add(ActivityType.ChoseGoal, ev.PlayerId, log.NameOf(ev.PlayerId), goal: choice.Goal);
         return ev;
     }
 
@@ -286,7 +310,7 @@ internal static class EventApplier
         public string? NameOf(Guid id) => game.Players.Find(p => p.Id == id)?.Name;
 
         public void Add(ActivityType type, Guid? playerId, string? name, int? pile = null, Tile? tile = null,
-            Tile? swappedOut = null, int? stop = null, string? previousName = null, TileSet? region = null, int? template = null) =>
-            game.Activity.Add(new GameActivity(game.Activity.Count + 1, at, type, playerId, name, pile, tile, swappedOut, stop, previousName, region, template));
+            Tile? swappedOut = null, int? stop = null, string? previousName = null, TileSet? region = null, int? template = null, string? goal = null) =>
+            game.Activity.Add(new GameActivity(game.Activity.Count + 1, at, type, playerId, name, pile, tile, swappedOut, stop, previousName, region, template, goal));
     }
 }

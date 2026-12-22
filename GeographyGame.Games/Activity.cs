@@ -21,6 +21,8 @@ public enum ActivityType
     ReturnedTile = 15,
     /// <summary>The host took a person out of the waiting room.</summary>
     Removed = 16,
+    /// <summary>Goal games: a player kept one of their three goals (<see cref="GameActivity.Goal"/>, hidden from the others until the end).</summary>
+    ChoseGoal = 17,
 }
 
 /// <summary>
@@ -38,6 +40,7 @@ public enum ActivityType
 /// <param name="PreviousName">For renames, the old name.</param>
 /// <param name="Region">For creation, the tile set.</param>
 /// <param name="Template">For a template choice, the template picked (0-2).</param>
+/// <param name="Goal">For a goal choice, the card kept.</param>
 public sealed record GameActivity(
     int Seq,
     DateTime? At,
@@ -50,7 +53,8 @@ public sealed record GameActivity(
     int? Stop = null,
     string? PreviousName = null,
     TileSet? Region = null,
-    int? Template = null)
+    int? Template = null,
+    string? Goal = null)
 {
     /// <summary>
     /// What <paramref name="viewer"/> may see: an opponent's deck draw hides the tile, and an opponent's
@@ -69,6 +73,7 @@ public sealed record GameActivity(
             ActivityType.DrewFromDeck => this with { Tile = null },
             ActivityType.PlacedTile => this with { Tile = null, SwappedOut = null, Stop = null },
             ActivityType.ReturnedTile => this with { Stop = null },
+            ActivityType.ChoseGoal => this with { Goal = null },
             _ => this,
         };
     }

@@ -1,4 +1,5 @@
 ﻿using GeographyGame.Games.Decks;
+using GeographyGame.Games.Goals;
 
 namespace GeographyGame.Games;
 
@@ -116,6 +117,11 @@ public partial class Game(Guid id)
             return LobbyActions(playerId);
         }
 
+        if (GoalsOn && WinningPlayer is null && Players.Find(p => p.Id == playerId) is { Goal: null })
+        {
+            return [GameEventType.ChooseGoal];
+        }
+
         return Players.Count == 0 || CurrentPlayer.Id != playerId || WinningPlayer is not null ? [] : TurnActions(CurrentPlayer);
     }
 
@@ -135,9 +141,10 @@ public partial class Game(Guid id)
             return always;
         }
 
-        return Players.Count >= MinPlayers
-            ? [.. always, GameEventType.SetPrivacy, GameEventType.StartGame]
+        GameEventType[] host = GoalFacts.HasFacts(TileSet)
+            ? [.. always, GameEventType.SetPrivacy, GameEventType.SetGoals]
             : [.. always, GameEventType.SetPrivacy];
+        return Players.Count >= MinPlayers ? [.. host, GameEventType.StartGame] : host;
     }
 
     /// <summary>What the player whose turn it is can do next.</summary>

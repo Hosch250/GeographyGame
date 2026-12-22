@@ -8,7 +8,12 @@ public static class BotMoves
 {
     /// <summary>Whether the game is waiting on a bot.</summary>
     public static bool IsBotTurn(Game game) =>
-        game.IsStarted && game.WinningPlayer is null && game.Players.Count > 0 && game.CurrentPlayer.Bot is not null;
+        game.IsStarted && game.WinningPlayer is null && game.Players.Count > 0
+        && (game.CurrentPlayer.Bot is not null || ChoosingGoal(game, anySeat: false) is not null);
+
+    /// <summary>Goal games: the first seat still to keep a goal that a bot plays (any seat, for tools that play every seat).</summary>
+    private static Player? ChoosingGoal(Game game, bool anySeat) =>
+        game.GoalsOn ? game.Players.Find(p => p.Goal is null && p.GoalOffer is not null && (anySeat || p.Bot is not null)) : null;
 
     /// <summary>
     /// The event the bot whose turn it is plays next, or null if it isn't a bot's turn. With <paramref name="playAs"/>,
@@ -19,6 +24,13 @@ public static class BotMoves
         if (!(playAs is null ? IsBotTurn(game) : game.IsStarted && game.WinningPlayer is null))
         {
             return null;
+        }
+
+        // goals are kept by every seat at the start, whoever's turn it is
+        if (ChoosingGoal(game, anySeat: playAs is not null) is { } chooser)
+        {
+            var choice = Bot.ChooseGoal(game.TileSet, chooser.GoalOffer!);
+            return new GameEvent(chooser.Id, GameEventType.ChooseGoal, new ChooseGoalEvent(choice).ToJsonDocument());
         }
 
         var seat = game.CurrentPlayerIndex;

@@ -8,10 +8,11 @@ using GeographyGame.Games.Decks;
 // Basic bot vs counting bot. Seats alternate between games so neither kind always sits first.
 //
 //   dotnet run -c Release -- [--family continent|destination|route|all] [--decks Europe,Rome,...] [--games 200]
-//                            [--players 2,4] [--sample 0] [--mirror]
+//                            [--players 2,4] [--sample 0] [--mirror] [--goals]
 //
 // --games is games per deck per player count. --sample N plays N randomly chosen decks of each family (0: all).
 // --mirror also plays basic vs basic, to show how much the first seat is worth on its own.
+// --goals turns goal cards on (continent decks only), to see how much longer games run.
 
 var opts = args.Select((a, i) => (a, i)).Where(p => p.a.StartsWith("--")).ToDictionary(
     p => p.a[2..],
@@ -92,7 +93,7 @@ var clock = Stopwatch.StartNew();
 var done = 0;
 Parallel.ForEach(jobs, new ParallelOptions { MaxDegreeOfParallelism = Environment.ProcessorCount }, job =>
 {
-    var result = Match.Play(job.Deck, job.Seats, Random.Shared);
+    var result = Match.Play(job.Deck, job.Seats, Random.Shared, opts.ContainsKey("goals"));
     results.Add((job.Family, job.Deck, job.Players, job.Matchup, job.IsCounting, result));
     var n = Interlocked.Increment(ref done);
     if (n % 2000 == 0) Console.Error.WriteLine($"  {n}/{jobs.Count} ({clock.Elapsed:mm\\:ss})");
@@ -115,6 +116,15 @@ foreach (var group in results.Where(r => r.Matchup == "B-vs-C").GroupBy(r => (r.
     var decided = group.Where(r => r.Result.Winner >= 0).ToList();
     var countingWins = decided.Count(r => r.IsCounting[r.Result.Winner]);
     Console.WriteLine($"{group.Key.Family,-12} {group.Key.Players,7} {group.Count(),6} {group.Count() - decided.Count,8} {Ci(countingWins, decided.Count),18} {decided.DefaultIfEmpty().Average(r => r.Result?.Turns ?? 0),10:F0}");
+}
+
+Console.WriteLine();
+Console.WriteLine("Turns of decided games: median, slowest tenth, slowest game");
+foreach (var group in results.GroupBy(r => (r.Family, r.Players)).OrderBy(g => g.Key.Family).ThenBy(g => g.Key.Players))
+{
+    var turns = group.Where(r => r.Result.Winner >= 0).Select(r => r.Result.Turns).Order().ToArray();
+    if (turns.Length == 0) continue;
+    Console.WriteLine($"  {group.Key.Family,-12} {group.Key.Players}p  median {turns[turns.Length / 2],5}  p90 {turns[(int)(turns.Length * 0.9)],5}  max {turns[^1],5}");
 }
 
 Console.WriteLine();

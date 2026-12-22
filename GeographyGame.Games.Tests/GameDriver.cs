@@ -15,12 +15,13 @@ internal sealed class GameDriver
     /// not given.
     /// </param>
     /// <param name="playerIds">The players, host first; new ones when not given.</param>
-    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica, int[]? joinTemplates = null, Guid[]? playerIds = null, GameMode mode = GameMode.GrandTour)
+    /// <param name="goals">Goal cards on (continent decks only).</param>
+    public GameDriver(int playerCount, List<Tile> deck, TileSet tileSet = TileSet.NorthAmerica, int[]? joinTemplates = null, Guid[]? playerIds = null, GameMode mode = GameMode.GrandTour, bool goals = false)
     {
         Game = new Game(Guid.NewGuid());
         PlayerIds = playerIds ?? Enumerable.Range(0, playerCount).Select(_ => Guid.NewGuid()).ToArray();
 
-        Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode));
+        Record(PlayerIds[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode, Goals: goals));
         for (var i = 0; i < PlayerIds.Length; i++)
         {
             int? template = Game.Destination is null || i == 0 ? null : joinTemplates?[i - 1] ?? 0;
@@ -35,6 +36,13 @@ internal sealed class GameDriver
     public void ActAsCurrent(GameEventType type, object data) => Act(Game.CurrentPlayerIndex, type, data);
 
     public void Start() => Act(0, GameEventType.StartGame, new StartGameEvent());
+
+    /// <summary>Goal games: starts with a deal of the test's choosing, applied as a stored event would be (the server deals on live ones).</summary>
+    public void StartWith(DealtGoal[][] deal)
+    {
+        var ev = new GameEvent(PlayerIds[0], GameEventType.StartGame, new StartGameEvent(Goals: deal).ToJsonDocument());
+        Stored.Add(EventApplier.Apply(Game, ev, isReplay: true));
+    }
 
     /// <summary>Applies an event built elsewhere, such as a bot's move, as the server would.</summary>
     public void Apply(GameEvent ev) => Stored.Add(EventApplier.Apply(Game, ev, isReplay: false));

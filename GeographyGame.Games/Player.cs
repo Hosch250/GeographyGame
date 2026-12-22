@@ -18,5 +18,11 @@ public sealed record Player(Guid Id, string Name, Tile?[] Tiles)
     /// <summary>The bot playing this seat, or null for a person.</summary>
     public Bots.BotKind? Bot { get; init; }
 
+    /// <summary>Goal games: the three goals the player was dealt at the start, to keep one of.</summary>
+    public DealtGoal[]? GoalOffer { get; set; }
+
+    /// <summary>Goal games: the goal the player kept, or null until they choose.</summary>
+    public DealtGoal? Goal { get; set; }
+
     public bool IsSeeding { get => !FillsAsItGoes && Tiles.Any(a => a is null); }
 }

@@ -32,7 +32,7 @@ public static class GameEndpoints
         games.MapPost("/{gameId}/act/{eventType:int}", ActAsync);
     }
 
-    private static async Task<IResult> CreateAsync(TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour, [FromQuery(Name = "private")] bool isPrivate = false)
+    private static async Task<IResult> CreateAsync(TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour, [FromQuery(Name = "private")] bool isPrivate = false, [FromQuery] bool goals = false)
     {
         if (!Enum.IsDefined(tileSet))
         {
@@ -50,7 +50,7 @@ public static class GameEndpoints
         }
         // the host's seat takes their account name; a guest who has never set one gets the default seat name
         var name = (await db.Accounts.FindAsync(userId))?.Name ?? string.Empty;
-        var game = await gameManager.CreateGameAsync(tileSet, userId, name, mode, isPrivate);
+        var game = await gameManager.CreateGameAsync(tileSet, userId, name, mode, isPrivate, goals);
 
         return Results.Ok(new NetworkGame(game, userId));
     }

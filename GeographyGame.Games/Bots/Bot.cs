@@ -1,4 +1,5 @@
 using GeographyGame.Games.Decks;
+using GeographyGame.Games.Goals;
 
 namespace GeographyGame.Games.Bots;
 
@@ -55,6 +56,51 @@ public sealed class Bot(Catalog catalog, bool counting)
 
     // ---- border chains and trips: a drawn tile swaps into the route ----
 
+    /// <summary>
+    /// Goal games: the goal is chosen before a single tile is dealt, so the bot keeps the one the most random winning
+    /// routes meet on this deck.
+    /// </summary>
+    public static string ChooseGoal(TileSet tileSet, IReadOnlyList<DealtGoal> offer) =>
+        offer.MaxBy(g => Game.CardOf(tileSet, g)?.Rate ?? 0)!.Id;
+
+    /// <summary>How much a goal still to meet weighs against the places a route still needs, when the goal is wholly unmet.</summary>
+    public static double GoalWeight { get; set; } = 2.0;
+
+    /// <summary>
+    /// Goal games: what the goal still to meet adds to the route's score, from none (met, or no goal) to
+    /// <see cref="GoalWeight"/> (nothing toward it yet). A winning route that misses the goal so scores above 0 and
+    /// the bot keeps looking.
+    /// </summary>
+    private double GoalGap(SeatView view, int?[] route)
+    {
+        if (view.Goal is not { } goal) return 0;
+        var progress = goal.Judge(GoalRoute.From(view.TileSet, [.. route.Select(i => i is int t ? catalog.Tiles[t] : null)]));
+        if (progress.Met) return 0;
+        // overland counts transport tiles against a need of 0: each one is a step away
+        var short_ = progress.Need > 0 ? Math.Clamp((progress.Need - progress.Have) / progress.Need, 0, 1) : Math.Min(1, progress.Have / 3);
+        return GoalWeight * Math.Max(short_, 0.1);
+    }
+
+    /// <summary>The route's score now, goal included.</summary>
+    private double Now(SeatView view, SwapPlan plan) => plan.Current + GoalGap(view, Current(view));
+
+    /// <summary>The best stop for <paramref name="place"/> among <paramref name="stops"/>, and the route's score with it there, goal included.</summary>
+    private (int Stop, double Score) BestWithGoal(SeatView view, SwapPlan plan, int place, IEnumerable<int> stops)
+    {
+        if (view.Goal is null) return plan.Best(place, stops);
+        var current = Current(view);
+        var best = (Stop: -1, Score: double.PositiveInfinity);
+        foreach (var i in stops)
+        {
+            var route = (int?[])current.Clone();
+            route[i] = place;
+            var score = plan.With(i, place) + GoalGap(view, route);
+            if (score < best.Score) best = (i, score);
+        }
+
+        return best;
+    }
+
     private SwapPlan Plan(SeatView view, Knowledge know, int?[]? current = null)
     {
         var slots = view.Me.Slots;
@@ -74,7 +120,7 @@ public sealed class Bot(Catalog catalog, bool counting)
         var know = Know(view);
         var plan = Plan(view, know);
         var place = catalog.IndexOf(view.Me.TileInHand)!.Value;
-        var best = plan.Best(place, Stops(view, plan, place, emptyOnly: true));
+        var best = BestWithGoal(view, plan, place, Stops(view, plan, place, emptyOnly: true));
         if (best.Stop >= 0) return best.Stop;
 
         // no stop the planner likes; any empty stop the tile fits
@@ -87,14 +133,14 @@ public sealed class Bot(Catalog catalog, bool counting)
     {
         var know = Know(view);
         var plan = Plan(view, know);
-        var current = plan.Current;
+        var current = Now(view, plan);
         var blocked = view.BlockedPiles();
 
         var take = (Pile: -1, Score: double.PositiveInfinity);
         for (var k = 0; k < view.Discards.Count; k++)
         {
             if (blocked[k] || view.Discards[k].Count == 0 || catalog.IndexOf(view.Discards[k][^1]) is not int top) continue;
-            var score = Math.Min(current, plan.Best(top, Stops(view, plan, top, false)).Score);
+            var score = Math.Min(current, BestWithGoal(view, plan, top, Stops(view, plan, top, false)).Score);
             if (score < take.Score) take = (k, score);
         }
 
@@ -109,7 +155,7 @@ public sealed class Bot(Catalog catalog, bool counting)
             for (var t = 0; t < catalog.Count; t++)
             {
                 if (odds[t] <= 0) continue;
-                bar += odds[t] * Math.Min(current, plan.Best(t, Stops(view, plan, t, false)).Score);
+                bar += odds[t] * Math.Min(current, BestWithGoal(view, plan, t, Stops(view, plan, t, false)).Score);
                 rest -= odds[t];
             }
 
@@ -129,15 +175,16 @@ public sealed class Bot(Catalog catalog, bool counting)
         var know = Know(view);
         var plan = Plan(view, know);
         var place = catalog.IndexOf(view.Me.TileInHand)!.Value;
-        var best = plan.Best(place, Stops(view, plan, place, false));
-        return best.Stop >= 0 && best.Score < plan.Current - 1e-9 ? best.Stop : null;
+        var best = BestWithGoal(view, plan, place, Stops(view, plan, place, false));
+        return best.Stop >= 0 && best.Score < Now(view, plan) - 1e-9 ? best.Stop : null;
     }
 
     public DiscardToEnum SwapDiscard(SeatView view)
     {
         var know = Know(view);
         var plan = Plan(view, know);
-        return PileToCover(view, know, top => plan.Current - Math.Min(plan.Current, plan.Best(top, Stops(view, plan, top, false)).Score));
+        var now = Now(view, plan);
+        return PileToCover(view, know, top => now - Math.Min(now, BestWithGoal(view, plan, top, Stops(view, plan, top, false)).Score));
     }
 
     // ---- trails and journeys: a placed tile stays put ----

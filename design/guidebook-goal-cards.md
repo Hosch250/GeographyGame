@@ -60,7 +60,7 @@ A goal can't be swapped or dropped once the game starts. If an opponent sits on 
 
 ## Tuning
 
-Each card is a **template with a knob**: Coffee Run asks for *N* coffee exporters, Peak Bagger for a peak over *N* m. A build step (`tools/goals/tune.mjs`, alongside `tools/decks/simulate.mjs`) picks the knob for each deck:
+Each card is a **template with a knob**: Coffee Run asks for *N* coffee exporters, Peak Bagger for a peak over *N* m. A build step (`tools/goals`: `dotnet run -c Release`) picks the knob for each deck:
 
 1. Generate 20,000 random **winning** routes for the deck: walks of ten linked tiles that start and end on a place and respect copy counts.
 2. For each knob value, measure the share of routes that already meet the card.
@@ -481,7 +481,7 @@ On a phone this is a full sheet, and tapping a row shows that player's route wit
 
 The rules live in the engine, like every other rule, so bots, replays and the win check agree. The client only displays.
 
-- **Facts in the engine.** A generator (`tools/goals/export-cs.mjs`) writes `GoalFacts.Generated.cs`: one compact record per place per continent deck, holding only the fields the cards read (population, capital and biggest city, density, urban share, life expectancy, GDP per head, exports, export and import goods, currencies, highest and lowest point, area, deck ranks, landscapes, monthly climate and zone, festivals, national-day month, independence year, name origin, main languages, capital UTC offset). That is about 300 places, so it stays small.
+- **Facts in the engine.** A generator (`node tools/goals/export-facts.mjs`) writes `GoalFacts.Generated.cs`: one compact record per place per continent deck, holding only the fields the cards read (population, capital and biggest city, density, urban share, life expectancy, GDP per head, exports, export and import goods, currencies, highest and lowest point, area, deck ranks, landscapes, monthly climate and zone, festivals, national-day month, independence year, name origin, main languages, capital UTC offset). That is about 300 places, so it stays small.
 - **Cards.** `GoalCard` records (id, family, fact key, test, knob) in `GeographyGame.Games/Goals/`, with the per-deck knobs from `GoalCards.Generated.cs`.
 - **Winning.** `IsWinningHand` becomes "the route wins, and, with goals on, the player's goal is met". `WouldComplete` and the hand hint follow it, and a new `RouteCompleteGoalUnmet` state drives the amber line.
 - **Events.**

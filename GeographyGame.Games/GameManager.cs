@@ -10,9 +10,10 @@ public class GameManager(ISqlContext sqlContext)
 {
     // these events can be taken by any player without waiting for "their turn"
     // specific validation of all events is handled inside the game class
-    private static readonly GameEventType[] AnyTimeEvents = [GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate, GameEventType.SetPrivacy];
+    private static readonly GameEventType[] AnyTimeEvents = [GameEventType.PlayerJoin, GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate, GameEventType.SetPrivacy, GameEventType.SetGoals, GameEventType.ChooseGoal];
 
-    public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName, GameMode mode = GameMode.GrandTour, bool isPrivate = false)
+    /// <param name="goals">Goal cards on (continent decks only).</param>
+    public async Task<Game> CreateGameAsync(TileSet tileSet, Guid playerId, string playerName, GameMode mode = GameMode.GrandTour, bool isPrivate = false, bool goals = false)
     {
         var deck = tileSet switch
         {
@@ -29,7 +30,7 @@ public class GameManager(ISqlContext sqlContext)
         var dbRecord = new DbGame { Id = game.Id };
 
         var now = DateTime.UtcNow;
-        AppendEvent(dbRecord, EventApplier.Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode, isPrivate).ToJsonDocument()), isReplay: false, now), now);
+        AppendEvent(dbRecord, EventApplier.Apply(game, new GameEvent(playerId, GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, mode, isPrivate, goals).ToJsonDocument()), isReplay: false, now), now);
         AppendEvent(dbRecord, EventApplier.Apply(game, new GameEvent(playerId, GameEventType.PlayerJoin, new PlayerJoinEvent(playerId, playerName).ToJsonDocument()), isReplay: false, now), now);
 
         sqlContext.Games.Add(dbRecord);

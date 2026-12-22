@@ -2,7 +2,8 @@
 
 /// <param name="Mode">Grand Tour unless set: games created before modes existed were all Grand Tour games.</param>
 /// <param name="Private">Kept off the open games list: only people with the invite link can join.</param>
-public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = GameMode.GrandTour, bool Private = false);
+/// <param name="Goals">Goal cards are on: each player keeps one of three dealt goals, and a route only wins if it meets it. Continent decks only.</param>
+public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = GameMode.GrandTour, bool Private = false, bool Goals = false);
 
 /// <param name="Template">
 /// Destination games: the itinerary template (0-2) the player joins with. Every player but the host must pick one to
@@ -47,7 +48,22 @@ public record ReturnTileEvent(int AtIndex, DiscardToEnum DiscardTo);
 
 public record ChangeNameEvent(Guid Id, string NewName);
 
-public record StartGameEvent(Guid Id = default);
+/// <param name="Goals">
+/// Set by the server, never the client, when goal cards are on: the three goals offered to each player, in seat
+/// order, each with the knob it was dealt with. Storing them keeps replays from dealing again or retuning.
+/// </param>
+public record StartGameEvent(Guid Id = default, DealtGoal[][]? Goals = null);
+
+/// <summary>A goal card as dealt: the card and its knob's label on the game's deck.</summary>
+public record DealtGoal(string Id, string Knob);
+
+/// <summary>Host only, before the start: turn goal cards on or off (continent decks only).</summary>
+/// <param name="Id">Set by the server to the player acting.</param>
+public record SetGoalsEvent(bool On, Guid Id = default);
+
+/// <summary>Goal games, once started: keep one of the three goals you were offered. Once per player, before their first draw.</summary>
+/// <param name="Id">Set by the server to the player acting.</param>
+public record ChooseGoalEvent(string Goal, Guid Id = default);
 
 /// <summary>Host only, before the start: keep the game off the open games list, or put it back on.</summary>
 /// <param name="Id">Set by the server to the player acting.</param>

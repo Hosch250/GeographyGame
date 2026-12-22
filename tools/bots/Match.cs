@@ -13,7 +13,8 @@ public static class Match
     public const int MaxTurns = 3000;
 
     /// <summary>Every seat is an ordinary player, played by <see cref="BotMoves"/> as the kind of bot given for it.</summary>
-    public static MatchResult Play(TileSet tileSet, BotKind[] seats, Random rng)
+    /// <param name="goals">Goal cards on (continent decks only): every seat keeps a goal before its first draw.</param>
+    public static MatchResult Play(TileSet tileSet, BotKind[] seats, Random rng, bool goals = false)
     {
         var game = new Game(Guid.NewGuid());
         var ids = seats.Select(_ => Guid.NewGuid()).ToArray();
@@ -22,7 +23,7 @@ public static class Match
 
         var deck = Games.Decks.DestinationDecks.For(tileSet)?.NewDeck() ?? Games.Decks.RouteDecks.For(tileSet)?.NewDeck()
             ?? [.. Catalog.For(tileSet).Tiles.SelectMany(t => Enumerable.Repeat(t, t.CountInDeck)).Shuffle()];
-        Act(ids[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, GameMode.FreePlay));
+        Act(ids[0], GameEventType.CreateGame, new CreateGameEvent(tileSet, deck, GameMode.FreePlay, Goals: goals));
         for (var i = 0; i < ids.Length; i++)
         {
             int? template = game.Destination is null ? null : rng.Next(game.Destination.Templates.Count);

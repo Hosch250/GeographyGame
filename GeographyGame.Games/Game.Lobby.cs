@@ -1,4 +1,5 @@
 ﻿using GeographyGame.Games.Decks;
+using GeographyGame.Games.Goals;
 
 namespace GeographyGame.Games;
 
@@ -16,6 +17,12 @@ public partial class Game
         TileSet = ev.TileSet;
         Mode = ev.Mode;
         IsPrivate = ev.Private;
+        if (ev.Goals && !GoalFacts.HasFacts(ev.TileSet))
+        {
+            throw new GameRuleException("Goal cards are only played on continent decks");
+        }
+
+        GoalsOn = ev.Goals;
         Destination = DestinationDecks.For(ev.TileSet);
         Route = RouteDecks.For(ev.TileSet);
         Deck.AddRange(ev.Deck);
@@ -194,6 +201,7 @@ public partial class Game
             }
         }
 
+        DealGoals(ev.Goals);
         IsStarted = true;
     }
 }

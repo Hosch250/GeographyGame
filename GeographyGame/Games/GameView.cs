@@ -1,4 +1,5 @@
 using GeographyGame.Games;
+using GeographyGame.Games.Goals;
 
 namespace GeographyGame;
 
@@ -22,7 +23,8 @@ internal static class GameView
                 entry.Stop,
                 entry.PreviousName,
                 entry.Region,
-                entry.Template))
+                entry.Template,
+                entry.Goal))
             .ToArray();
 
     public static GameState State(Game game)
@@ -55,8 +57,22 @@ internal static class GameView
             return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, open, game.BlockedPiles(player));
         }
 
-        return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots);
+        return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, Goal: GoalOf(game, player), GoalOffer: Offer(game, player));
     }
+
+    /// <summary>Goal games: the player's kept goal and their route's progress.</summary>
+    private static NetworkGoal? GoalOf(Game game, Player player) =>
+        game.GoalOf(player) is { } goal ? NetworkGoal.Of(goal, game.GoalProgressOf(player), game.RouteCompleteGoalUnmet(player)) : null;
+
+    /// <summary>Goal games, until the player chooses: the three goals they were dealt.</summary>
+    private static NetworkGoal[]? Offer(Game game, Player player) =>
+        game.GoalsOn && player.Goal is null && player.GoalOffer is { } offer
+            ? [.. offer.Select(g => Game.CardOf(game.TileSet, g)).OfType<DeckGoal>().Select(g => NetworkGoal.Of(g))]
+            : null;
+
+    /// <summary>Goal games: every player's goal and progress, once the game is won. Opponents' goals are never sent before.</summary>
+    public static NetworkGoal? RevealedGoal(Game game, Player player) =>
+        game.WinningPlayer is not null ? GoalOf(game, player) : null;
 
     /// <summary>The winner's route, shown to everyone once the game is won.</summary>
     public static WinningPlayer? Winner(Game game)

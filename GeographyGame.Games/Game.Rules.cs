@@ -5,7 +5,8 @@ namespace GeographyGame.Games;
 /// <summary>Whether a route wins, and why a tile doesn't fit where it was played.</summary>
 public partial class Game
 {
-    private static bool IsWinningHand(Player player) => !player.IsSeeding && IsWinningRoute(player.Tiles);
+    /// <summary>A finished route that wins and, in a goal game, meets the player's goal.</summary>
+    private bool IsWinningHand(Player player) => !player.IsSeeding && IsWinningRoute(player.Tiles) && GoalMet(player, player.Tiles);
 
     /// <summary>A full route where each stop borders the next, starting and ending on a place rather than a transport link.</summary>
     internal static bool IsWinningRoute(IReadOnlyList<Tile?> route) =>
@@ -28,7 +29,7 @@ public partial class Game
 
             var route = player.Tiles.ToArray();
             route[i] = tile;
-            return IsWinningRoute(route);
+            return IsWinningRoute(route) && GoalMet(player, route);
         });
 
     private bool FitsAnEmptySlot(Player player, Tile tile) =>
