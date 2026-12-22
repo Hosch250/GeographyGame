@@ -20,8 +20,8 @@ export default {
   ],
   squares: [
     // the East and West Markets
-    '34.2635,108.9660 34.2635,108.9775 34.2545,108.9775 34.2545,108.9660',
-    '34.2635,108.9010 34.2635,108.9125 34.2545,108.9125 34.2545,108.9010',
+    '34.2585,108.9660 34.2585,108.9775 34.2495,108.9775 34.2495,108.9660',
+    '34.2585,108.9010 34.2585,108.9125 34.2495,108.9125 34.2495,108.9010',
   ],
   buildings: [
     // the Palace City (the Taiji palace), the Imperial City of the ministries below it, the Daming Palace outside the north-east
@@ -46,8 +46,8 @@ export default {
   ],
   labels: [
     [34.2440, 108.9395, 'Vermilion Bird Avenue', 'street', -90],
-    [34.2590, 108.9718, 'East Market', 'place'],
-    [34.2590, 108.9068, 'West Market', 'place'],
+    [34.2540, 108.9718, 'East Market', 'place'],
+    [34.2540, 108.9068, 'West Market', 'place'],
     [34.2788, 108.9395, 'Palace City', 'place'],
     [34.2680, 108.9395, 'Imperial City', 'place'],
     [34.2930, 108.9570, 'Daming Palace', 'place'],
