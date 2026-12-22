@@ -7,8 +7,28 @@ namespace GeographyGame.Games.Tests;
 
 public class GameReplayTests
 {
-    /// <summary>A person and three bots play a game through, the person's turns played as a bot would.</summary>
+    /// <summary>
+    /// A person and three bots play a game through, the person's turns played as a bot would. Bots sometimes stall on
+    /// a deck (about one 4-player Tokyo game in six never finishes), and these tests are about the replay, not the bots,
+    /// so a game that hasn't finished in <see cref="MovesPerGame"/> moves is dropped for a new one.
+    /// </summary>
     private static GameDriver Played(TileSet tileSet)
+    {
+        for (var attempt = 0; attempt < 10; attempt++)
+        {
+            if (TryPlay(tileSet) is { } finished)
+            {
+                return finished;
+            }
+        }
+        Assert.Fail($"No {tileSet} bot game finished in 10 tries");
+        return null!;
+    }
+
+    /// <summary>Far past the slowest finished game the bot tool has seen (about 1,000 turns of 2 or 3 moves).</summary>
+    private const int MovesPerGame = 5_000;
+
+    private static GameDriver? TryPlay(TileSet tileSet)
     {
         var deck = tileSet switch
         {
@@ -23,12 +43,11 @@ public class GameReplayTests
         driver.Start();
 
         var game = driver.Game;
-        for (var moves = 0; game.WinningPlayer is null && moves < 20_000; moves++)
+        for (var moves = 0; game.WinningPlayer is null && moves < MovesPerGame; moves++)
         {
             driver.Apply(BotMoves.Next(game) ?? BotMoves.Next(game, playAs: BotKind.Counting)!);
         }
-        Assert.NotNull(game.WinningPlayer);
-        return driver;
+        return game.WinningPlayer is null ? null : driver;
     }
 
     private static DbGame Stored(GameDriver driver)
