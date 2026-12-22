@@ -1,0 +1,52 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import type { Replay } from "../api/replay";
+import { ActivityType, GameMode } from "../api/types";
+import { Brand } from "../game/primitives/Brand";
+import { titleOf, type Mark, type Move, type View } from "./model";
+
+const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+/** The replay's title bar: the deck, who won and how, a link to this move and view, and the way back. */
+export function ReplayHeader({ replay, moves, marks, at, view }: { replay: Replay; moves: Move[]; marks: Mark[]; at: number; view: View }) {
+  const [copied, setCopied] = useState(false);
+  const winner = replay.players[replay.winningPlayerIndex];
+  // a round is a turn for everyone, so it matches the turns each player counts on their account page
+  const rounds = Math.ceil(replay.turns / replay.players.length);
+  const reshuffles = marks.filter((m) => m.icon === "↻").length;
+  const taken = moves.filter((m) => m.entry.type === ActivityType.TookFromDiscard).length;
+  const summary = [count(rounds, "round", "rounds"), count(reshuffles, "reshuffle", "reshuffles"), `${count(taken, "discard", "discards")} taken`].join(" · ");
+
+  const copyLink = async () => {
+    const url = `${window.location.origin}/${replay.id}/replay#move=${at + 1}&view=${view}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      window.prompt("Copy the replay link", url);
+    }
+  };
+
+  return (
+    <header className="glass rpl-head">
+      <Brand />
+      <span className="rpl-pill">Replay</span>
+      <div className="rpl-title">
+        <strong>
+          {titleOf(replay)} · {replay.mode === GameMode.FreePlay ? "Free play" : "Grand Tour"}
+        </strong>
+        <span>
+          {winner?.isMe ? "You won" : `Won by ${winner?.name}`} in {summary}
+        </span>
+      </div>
+      <div className="rpl-spacer" />
+      <button type="button" className="rpl-btn" onClick={copyLink}>
+        {copied ? "Copied" : "Copy replay link"}
+      </button>
+      <Link className="rpl-btn" to={`/${replay.id}`}>
+        Back to results
+      </Link>
+    </header>
+  );
+}
