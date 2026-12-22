@@ -144,24 +144,140 @@ main { display: grid; place-items: start center; padding: 22px 12px 60px; overfl
 .feed li.story { background: var(--parch); color: var(--ink); border-radius: 10px; padding: 8px 10px; font: italic 13px/1.4 Georgia, serif; }
 .feed li.story b { color: var(--rubric); font-style: normal; }
 
-/* shelf */
-.shelf { position: absolute; inset: 0; overflow: auto; padding: 26px 34px; background: radial-gradient(ellipse at top, #16314f, var(--bg) 70%); }
-.shelf h2 { margin: 0 0 4px; font-size: 26px; }
-.shelf .lead { color: var(--muted); margin: 0 0 20px; max-width: 760px; line-height: 1.5; font-size: 14px; }
-.row-h { display: flex; align-items: baseline; gap: 12px; margin: 22px 0 10px; }
-.row-h h3 { margin: 0; font-size: 17px; }
-.row-h span { color: var(--muted); font-size: 13px; }
-.cards { display: flex; gap: 14px; flex-wrap: wrap; }
-.dcard { width: 214px; border-radius: 14px; overflow: hidden; background: var(--parch); color: var(--ink); border: 0; padding: 0; text-align: left; box-shadow: 0 8px 22px rgba(0,0,0,.35); position: relative; }
-.dcard .art { height: 92px; display: grid; place-items: center; font-size: 40px; background: linear-gradient(135deg, var(--a1), var(--a2)); position: relative; }
-.dcard .art .era { position: absolute; left: 10px; bottom: 8px; }
-.dcard .bd2 { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; }
-.dcard h4 { margin: 0; font: italic 700 17px Georgia, serif; }
-.dcard p { margin: 0; font-size: 12px; color: var(--sepia); line-height: 1.35; }
-.dcard .meta { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-size: 11px; font-weight: 700; color: var(--sepia-2); }
-.dcard.planned { opacity: .62; }
-.dcard.here { box-shadow: 0 0 0 3px var(--accent), 0 8px 22px rgba(0,0,0,.35); }
-.dcard .flag { position: absolute; right: 8px; top: 8px; font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 6px; background: rgba(0,0,0,.45); color: #fff; }
+/* the Grand Tour tree, Then: rules copied from client/src/HomePage/tour/tour.css */
+.tour { position: absolute; inset: 0; display: flex; flex-direction: column; background: radial-gradient(ellipse at top, #13283f, var(--bg) 70%); }
+.tour-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: rgba(21, 36, 58, 0.7); }
+.tour-bar .spacer { flex: 1; }
+.modes { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.modes button { border: 0; background: none; color: var(--muted); font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
+.modes button[aria-pressed="true"] { background: var(--accent); color: #1d2433; }
+.modes.era-sw button[aria-pressed="true"] { background: var(--parch); color: var(--rubric); font-family: Georgia, serif; }
+.meter { display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+.meter .track { width: 120px; height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.meter .fill { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), #ffd27a); border-radius: 4px; }
+.meter b { color: var(--text); }
+.tour-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 300px; }
+.tree-wrap { overflow: auto; padding: 8px 0 18px; border-right: 1px solid var(--line); min-width: 0; }
+.tour .panel { padding: 18px 18px 22px; overflow: auto; }
+.tour .panel-body { display: flex; flex-direction: column; gap: 14px; min-height: 100%; }
+.tour .focus { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 16px 0; }
+.tour .focus > button { border: 1px solid var(--line); background: none; color: var(--muted); font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 999px; }
+.tour .focus > button[aria-pressed="true"] { background: var(--surface-2); color: var(--text); border-color: var(--c, var(--accent)); }
+.tour .focus button i { font-style: normal; opacity: 0.7; margin-left: 4px; font-weight: 600; }
+.tour .focus .tv { margin-left: auto; display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.tour .focus .tv button { border: 0; background: none; color: var(--muted); font-weight: 700; font-size: 12px; padding: 4px 10px; }
+.tour .focus .tv button[aria-pressed="true"] { background: var(--accent); color: #1d2433; }
+.tour .lvl { padding: 6px 18px 22px; animation: tour-zoom-in 0.34s cubic-bezier(0.2, 0.8, 0.3, 1); }
+@keyframes tour-zoom-in { from { transform: scale(0.7); opacity: 0; } to { transform: none; opacity: 1; } }
+.tour .lvl-top { display: flex; align-items: center; gap: 12px; margin-top: 10px; min-height: 30px; }
+.tour .back { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 999px; padding: 5px 13px; font-weight: 800; font-size: 13px; }
+.tour .crumbs-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); }
+.tour .crumbs-nav button { border: 0; background: none; color: var(--muted); font-weight: 700; padding: 3px 6px; border-radius: 6px; }
+.tour .crumbs-nav button:hover { color: var(--text); background: var(--surface-2); }
+.tour .crumbs-nav b { color: var(--text); padding: 3px 6px; }
+.tour .crumbs-nav .sep { opacity: 0.5; }
+.tour .lvl-lead { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+.tour .stage { position: relative; margin-top: 4px; }
+.tour .stage svg.lines { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+.tour .cloud-label { font-size: 10.5px; font-weight: 800; letter-spacing: 0.12em; fill: #5d7290; }
+.tour .node { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 6px; background: none; border: 0; padding: 0; color: inherit; width: 96px; }
+.tour .stage .node { animation: tour-pop 0.28s ease-out both; animation-delay: calc(var(--i, 0) * 12ms); }
+.tour .stage .node.top, .tour .stage .node.globe { animation: none; }
+.tour .stage .node.globe .face { border: 2px solid var(--parch); background: color-mix(in srgb, var(--parch) 14%, var(--bg)); font-size: 34px; }
+.tour .stage .node .sum { font-size: 10px; color: #6f86a6; text-align: center; line-height: 1.2; margin-top: -3px; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg); }
+.tour .stage .node.opens .face::after { content: "›"; position: absolute; bottom: -5px; left: 50%; translate: -50% 0; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-2); color: var(--accent); font-size: 13px; font-weight: 900; line-height: 15px; text-align: center; box-shadow: 0 0 0 1.5px var(--line); }
+.tour .face-wrap { position: relative; display: inline-block; }
+@keyframes tour-pop { from { opacity: 0; scale: 0.7; } to { opacity: 1; scale: 1; } }
+.tour .face { --c: #4f7fd1; position: relative; display: grid; place-items: center; border-radius: 50%; font-size: 24px; transition: transform 0.15s, box-shadow 0.15s; flex: none; }
+.tour .node.city .face { border-radius: 14px; }
+.tour .node.trail .face { border-radius: 50% 50% 14px 14px; }
+.tour .node.journey .face { border-radius: 8px; outline: 2px dashed color-mix(in srgb, var(--c) 60%, transparent); outline-offset: 3px; }
+/* empires: a continent-style game, drawn as a shield */
+.tour .node.empire .face { border-radius: 14px 14px 50% 50%; }
+.tour .node.continent .face { font-size: 30px; }
+.tour .node:hover .face { transform: scale(1.06); }
+.tour .node.sel .face { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--accent); }
+.tour .node .name, .tour .node .sub { text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 6px var(--bg); }
+.tour .node .name { font-size: 11.5px; font-weight: 700; line-height: 1.15; text-align: center; }
+.tour .node .sub { font-size: 10.5px; color: var(--muted); text-align: center; line-height: 1.2; margin-top: -3px; }
+.tour .node.stamped .face { border: 2.5px solid var(--c); color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--bg)); }
+.tour .node.stamped .face::before { content: ""; position: absolute; inset: 3px; border-radius: inherit; border: 1px solid var(--c); opacity: 0.6; }
+.tour .won { position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #1d2433; font-size: 11px; display: grid; place-items: center; font-weight: 900; font-style: normal; box-shadow: 0 0 0 2px var(--bg); }
+.tour .thinb { position: absolute; top: -6px; left: -6px; width: 17px; height: 17px; border-radius: 50%; background: var(--parch); color: var(--rubric); font: 800 11px/17px system-ui; text-align: center; font-style: normal; box-shadow: 0 0 0 2px var(--bg); filter: none; opacity: 1; }
+.tour .node.open .face { border: 2px solid var(--accent); background: var(--surface-2); animation: tour-glow 2.2s infinite; }
+.tour .node.open .sub { color: var(--accent); font-weight: 700; }
+@keyframes tour-glow { 0% { box-shadow: 0 0 0 0 rgba(245, 177, 61, 0.45); } 70% { box-shadow: 0 0 0 12px rgba(245, 177, 61, 0); } 100% { box-shadow: 0 0 0 0 rgba(245, 177, 61, 0); } }
+.tour .node.planned .face { border: 2px dotted #4a5f7e; background: #111e31; }
+.tour .node.planned .face { opacity: 0.75; filter: grayscale(0.6); }
+.tour .node.planned .name { color: #9aaccb; font-weight: 600; }
+.tour .node.planned .sub { color: #6f84a3; font-style: italic; }
+.tour .node.planned.sel .face { opacity: 1; filter: none; box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px #7d91ad; }
+/* timeline */
+.tour .tl-lane { font-size: 12px; font-weight: 800; }
+.tour .tdot { width: auto; flex-direction: row; gap: 6px; }
+.tour .tdot .face { font-size: 13px; }
+.tour .tdot.journey .face { outline-offset: 1px; outline-width: 1.5px; }
+.tour .tdot .tname { position: absolute; left: 30px; top: 50%; translate: 0 -50%; white-space: nowrap; font-size: 11px; font-weight: 800; background: var(--parch); color: var(--ink); border-radius: 6px; padding: 2px 7px; font-family: Georgia, serif; font-style: italic; z-index: 2; }
+.tour .tdot.sel { z-index: 3; }
+/* details panel */
+.tour .p-cover { --c: #4f7fd1; height: 96px; border-radius: 12px; background: linear-gradient(135deg, color-mix(in srgb, var(--c) 40%, var(--surface-2)), var(--surface-2)); display: grid; place-items: center; font-size: 46px; position: relative; flex: none; }
+.tour .p-cover .era { position: absolute; left: 10px; bottom: 8px; }
+.tour .p-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.tour .p-name { font-size: 22px; font-weight: 800; margin: 2px 0; font-family: Georgia, serif; font-style: italic; }
+.tour .p-blurb { color: var(--muted); font-size: 13px; line-height: 1.45; margin: 0; }
+.tour .p-status { border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.45; background: var(--surface); border: 1px solid var(--line); }
+.tour .p-status.ok { border-color: color-mix(in srgb, var(--ok) 50%, var(--line)); }
+.tour .p-status.open { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
+.tour .p-status.planned { border-style: dotted; }
+.tour .p-status.thin { background: var(--parch); color: var(--ink); border: 1px dashed var(--rubric); }
+.tour .p-status.thin h4 { color: var(--rubric); }
+.tour .p-status h4 { margin: 0 0 4px; font-size: 13px; }
+.tour .req { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
+.tour .req li::before { content: "○ "; color: var(--muted); }
+.tour .req li.done::before { content: "✓ "; color: var(--ok); font-weight: 800; }
+.tour .req .until { color: var(--muted); font-size: 12px; }
+.tour .p-sec h3 { margin: 0 0 6px; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.tour .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.tour .chip { font-size: 12px; padding: 3px 9px; border-radius: 20px; background: rgba(143, 163, 189, 0.14); border: 0; }
+.tour .chip.open { background: rgba(245, 177, 61, 0.16); color: #ffd58a; }
+.tour .chip.stamped { background: rgba(52, 193, 138, 0.16); color: #8ff0c6; }
+.tour .chip.planned { opacity: 0.7; border: 1px dotted #7d91ad; }
+.tour .chip.now { background: rgba(79, 127, 209, 0.18); color: #a9c4f5; }
+.tour .p-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+.tour .btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 10px; padding: 9px 16px; font-weight: 700; font-size: 14px; }
+.tour .btn.primary { background: var(--accent); border-color: var(--accent); color: #1d2433; }
+.tour .btn:disabled { opacity: 0.45; }
+.tour .now-note { margin: 40px auto; max-width: 520px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.5; }
+/* phone */
+.ph-tour .tour-bar { padding: 12px 14px; }
+.ph-tour .tour-bar .modes { display: flex; flex: 1; }
+.ph-tour .tour-bar .modes button { flex: 1; padding: 6px 8px; font-size: 12px; white-space: nowrap; }
+.ph-tour .meter { width: 100%; font-size: 11.5px; }
+.ph-tour .meter .track { flex: 1; width: auto; }
+.tour .m-list { flex: 1; overflow: auto; padding: 8px 12px 210px; }
+.tour .m-sec { border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; background: rgba(21, 36, 58, 0.55); overflow: hidden; }
+.tour .m-row { display: flex; align-items: center; gap: 10px; width: 100%; background: none; border: 0; color: inherit; text-align: left; padding: 8px 12px; }
+.tour .m-row .node { position: static; transform: none; width: auto; flex: none; }
+.tour .m-row .face { font-size: 17px; }
+.tour .m-row.cont .face { font-size: 22px; }
+.tour .m-row .txt { flex: 1; min-width: 0; }
+.tour .m-row .txt b { display: block; font-size: 14px; }
+.tour .m-row .txt span { font-size: 12px; color: var(--muted); }
+.tour .m-row.open .txt span { color: var(--accent); font-weight: 700; }
+.tour .m-row.planned .txt b { color: #9aaccb; font-weight: 650; }
+.tour .m-row .chev { color: var(--text); opacity: 0.75; font-size: 20px; }
+.tour .m-line { display: flex; align-items: center; border-top: 1px solid rgba(42, 63, 95, 0.6); }
+.tour .m-line .m-row { flex: 1; min-width: 0; padding-left: 4px; }
+.tour .m-twist { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 40px; min-height: 44px; margin-left: 6px; padding: 0; border: 0; border-radius: 10px; background: none; color: var(--text); }
+.tour .m-twist .caret { font-size: 16px; line-height: 1; }
+.tour .m-twist small { font-size: 11px; font-weight: 800; color: var(--muted); }
+.tour .m-twist-gap { flex: none; width: 40px; margin-left: 6px; }
+.tour .m-row.grand { padding-left: 62px; border-top: 1px solid rgba(42, 63, 95, 0.45); background: rgba(42, 63, 95, 0.18); }
+.tour .m-sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 200px; overflow: hidden; background: var(--surface); border-radius: 18px 18px 0 0; border-top: 1px solid var(--line); box-shadow: 0 -10px 30px rgba(0,0,0,.4); }
+.tour .m-sheet .grab { display: block; padding: 9px 0 6px; }
+.tour .m-sheet .grab::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto; }
+.tour .m-sheet .sheet-in { padding: 0 16px; }
+.tour .m-sheet .p-cover { display: none; }
 
 /* desktop game chrome */
 .desk .d-brand { position: absolute; left: 16px; top: 16px; padding: 10px 14px; display: flex; align-items: center; gap: 12px; z-index: 5; }
@@ -374,18 +490,18 @@ const linkedE = (a, b) => { const sa = SEAS[a], sb = SEAS[b]; if (sa) return sa[
 
 /* ---------- screens ---------- */
 const DECKS = [
-  { key: "shelf", label: "The shelf" },
+  { key: "tree", label: "Grand Tour · Then" },
   { key: "journey", label: "Journey · Hannibal's march" },
   { key: "city", label: "City · Pompeii" },
   { key: "empire", label: "Empire · Rome" },
 ];
 const NOTES = {
-  shelf: "<b>Where historical decks live.</b> They join the deck list as their own shelf, split by the three kinds in the design: journeys and trails on today's map, cities as they were, and empires with their old borders. Every card carries an <b>era stamp</b> with one year, because each deck is a snapshot. Click a highlighted card to open its mockup.",
+  tree: "<b>The Grand Tour, in the past.</b> The same tree as today, with a <b>Now / Then</b> switch. Under <b>Then</b>, each continent opens on its own history: <b>empires</b> stand where countries stand today, and cities as they were, trails and journeys hang under them, so a win on Japan's old provinces gives the visa for Edo and the Tōkaidō. The usual visa rules apply, and a planned empire passes its visa down, as planned countries do now. About a hundred decks, three of them in this mockup. A <b>?</b> badge marks a deck whose sources are thin. Try the <b>Timeline</b> in place of the map.",
   journey: "<b>A historical journey on today's map: Hannibal's march, 218 BC.</b> It is an ordinary journey deck (legs of days joined by travel days, plus a weather tile), with history in place of modern facts. Tiles lead with the ancient name and give today's name underneath. A dashed <b>?</b> marks a place whose location historians debate; on the map it's a dashed ring, with the candidates as small circles. <b>Early snow</b> has locked day 8. The Chronicle tells the story as legs fill. Click any tile or map marker to open its Guidebook entry. Use <b>Then / Now</b> to switch the map labels.",
   city: "<b>A city as it was: Pompeii, AD 79.</b> A destination deck with mornings, afternoons and full days, drawn on a schematic plan of the town. There is no modern basemap for an ancient city; the plan is the map. Places keep the usual AM-only and PM-only rules, here from Roman habits: the market in the morning, the baths in the afternoon. Click a place for its entry.",
   empire: "<b>An empire with its old borders: the Roman Empire, AD 117.</b> A continent-style swap game: ten provinces that border each other, with seas and the Danube as links. The map is drawn like a Roman road map: modern coastlines with the provinces as seats joined by their borders, until vetted province outlines exist. Trajan's last conquests (Armenia, Mesopotamia) carry a note. Click a province for its entry.",
 };
-const S = { deck: "journey", view: "desktop", names: "then", open: null, gbTab: "then" };
+const S = { deck: "tree", view: "desktop", names: "then", open: null, gbTab: "then" };
 
 function tileHTML(id, w, o = {}) {
   const t = H[id] || PO[id];
@@ -595,52 +711,336 @@ function phoneEmpire() {
   return phoneLayout(empireMap("982 300 172 344", 370), "Roman Empire", "AD 117", list, `<div class="hint" style="flex:2;font-size:11.5px">In hand: <b>Pannonia Superior</b>.</div><button class="btn">Stop 7</button>`);
 }
 
-/* ---------- shelf ---------- */
-function shelf() {
-  const card = (o) => `<button class="dcard ${o.planned ? "planned" : ""} ${o.go ? "here" : ""}" ${o.go ? `data-deck="${o.go}"` : ""} style="--a1:${o.a1};--a2:${o.a2}">
-    <div class="art">${o.icon}<span class="era">${o.era}</span>${o.go ? `<span class="flag">In this mockup</span>` : o.planned ? `<span class="flag">Planned</span>` : ""}</div>
-    <div class="bd2"><h4>${o.name}</h4><p>${o.p}</p><div class="meta"><span>${o.kind}</span><span>${o.where}</span></div></div></button>`;
-  return `<div class="shelf">
-    <h2>History <span class="era" style="vertical-align:middle;margin-left:8px">One year each</span></h2>
-    <p class="lead">Decks set in the past. Each one is a single kind of deck and a single year, so its places, borders and buildings all belong to the same moment.</p>
-    <div class="row-h"><h3>Journeys and trails</h3><span>On today's map · nearly free to build</span></div>
-    <div class="cards">${[
-      { name: "Hannibal's march", era: "218 BC", icon: "🐘", p: "Carthago Nova over the Pyrenees and the Alps to the Trebia.", kind: "Journey", where: "Europe", a1: "#b5651d", a2: "#4f6f99", go: "journey" },
-      { name: "The Oregon Trail", era: "1846", icon: "🐂", p: "Independence to Oregon City, by Chimney Rock and South Pass.", kind: "Trail", where: "North America", a1: "#9a7b4f", a2: "#6b8e23", planned: true },
-      { name: "The Hanseatic League", era: "1400", icon: "⚓", p: "Lübeck, Bergen, Visby, Novgorod, Bruges and London by sea.", kind: "Journey", where: "Europe", a1: "#36597a", a2: "#7a8f9e", planned: true },
-      { name: "The Trans-Saharan gold road", era: "1324", icon: "🐪", p: "Sijilmasa to Timbuktu and Gao, in the time of Mansa Musa.", kind: "Journey", where: "Africa", a1: "#c08a3e", a2: "#8a5a2b", planned: true },
-    ].map(card).join("")}</div>
-    <div class="row-h"><h3>Cities as they were</h3><span>Drawn on a plan of the old city</span></div>
-    <div class="cards">${[
-      { name: "Pompeii", era: "AD 79", icon: "🏺", p: "The Forum, the baths, the theatres and the amphitheatre.", kind: "City", where: "Italy", a1: "#a0522d", a2: "#d2a26b", go: "city" },
-      { name: "Tenochtitlan", era: "1519", icon: "🛶", p: "The island city in the year the Spanish arrived.", kind: "City", where: "Mexico", a1: "#2e7d6b", a2: "#c9a04a", planned: true },
-      { name: "London", era: "1666", icon: "🔥", p: "The plague year and the Great Fire.", kind: "City", where: "England", a1: "#5b4a3a", a2: "#b5651d", planned: true },
-    ].map(card).join("")}</div>
-    <div class="row-h"><h3>Empires</h3><span>Old borders · an experiment</span></div>
-    <div class="cards">${[
-      { name: "The Roman Empire", era: "AD 117", icon: "🦅", p: "Its greatest extent under Trajan: about 45 provinces.", kind: "Empire", where: "Mediterranean", a1: "#7a3b2e", a2: "#c9a04a", go: "empire" },
-      { name: "Japan's old provinces", era: "1600", icon: "⛩️", p: "68 provinces whose borders held for a thousand years.", kind: "Empire", where: "Japan", a1: "#8c2f39", a2: "#d9a5a0", planned: true },
-      { name: "Byzantine themes", era: "1025", icon: "☦️", p: "The themes under Basil II.", kind: "Empire", where: "Mediterranean", a1: "#5a3d7a", a2: "#c9a04a", planned: true },
-    ].map(card).join("")}</div></div>`;
+/* ---------- the Grand Tour, Then ---------- */
+const CONT = {
+  na: { name: "North America", icon: "🦬", c: "#e8823a" },
+  sa: { name: "South America", icon: "🦙", c: "#2f9e72" },
+  eu: { name: "Europe", icon: "🏰", c: "#4f7fd1" },
+  af: { name: "Africa", icon: "🦁", c: "#c99a2e" },
+  as: { name: "Asia", icon: "🏯", c: "#d65a5a" },
+  oc: { name: "Oceania", icon: "🦘", c: "#8a6bd1" },
+};
+const CONT_ORDER = ["na", "sa", "eu", "af", "as", "oc"];
+// [id, name, kind, year, parents, icon, blurb, extra]
+// extra: { built: screen key, thin: why the facts are thin, today: today's deck, src: where the facts come from }
+const HROWS = [
+  // ---- Europe
+  ["greece431", "Classical Greece", "empire", -431, ["eu", "as"], "🏛️", "The city-states and leagues on the eve of the Peloponnesian War, from Sicily to Ionia.", { src: "Thucydides; the Athenian tribute lists" }],
+  ["rom117", "Roman Empire", "empire", 117, ["eu", "af", "as"], "🦅", "Its widest extent under Trajan: about 45 provinces from Britannia to Mesopotamia.", { built: "empire", src: "Pleiades gazetteer; the Barrington Atlas" }],
+  ["byz1025", "Byzantine Empire", "empire", 1025, ["eu", "as"], "☦️", "The themes at the death of Basil II, the empire's medieval high point.", {}],
+  ["eu1453", "Europe in 1453", "empire", 1453, ["eu"], "👑", "The kingdoms in the year Constantinople fell and the Hundred Years' War ended.", {}],
+  ["eu1648", "Europe after Westphalia", "empire", 1648, ["eu"], "🕊️", "The map the Peace of Westphalia drew: the Dutch Republic and the Swiss go free, the Empire splits into hundreds of states.", { thin: "Hundreds of tiny states. Tiles would have to group them, by Imperial Circle for example." }],
+  ["eu1914", "Europe in 1914", "empire", 1914, ["eu"], "🎩", "The empires on the eve of the First World War: Austria-Hungary, Russia, Germany and the Ottomans.", {}],
+  ["athens430", "Athens", "city", -430, ["greece431"], "🦉", "Pericles' city: the new Parthenon, the Agora, the Pnyx and the Long Walls to Piraeus.", { today: "Athens" }],
+  ["pompeii", "Pompeii", "city", 79, ["rom117"], "🏺", "The Forum, the baths, the theatres and the amphitheatre, the year Vesuvius buried them.", { built: "city", src: "Excavation plans" }],
+  ["rome117", "Rome", "city", 117, ["rom117"], "🏟️", "Trajan's Forum just finished, the Colosseum, the Circus Maximus and the baths.", { today: "Rome" }],
+  ["londinium", "Londinium", "city", 120, ["rom117"], "🛡️", "The Roman city rebuilt after Boudica's fire: the forum, the bridge and the Cripplegate fort.", { today: "London" }],
+  ["const537", "Constantinople", "city", 537, ["byz1025"], "⛪", "Hagia Sophia is dedicated; the Hippodrome, the Great Palace and the Theodosian Walls.", { today: "Istanbul" }],
+  ["bruges1400", "Bruges", "city", 1400, ["eu1453"], "🧵", "The Hanse's market at the Waterhalle, the Belfry and the Zwin inlet to the sea.", {}],
+  ["florence1490", "Florence", "city", 1490, ["eu1453"], "🎨", "Lorenzo de' Medici's city: Brunelleschi's dome, the Medici palace and the workshops.", {}],
+  ["venice1500", "Venice", "city", 1500, ["eu1453"], "🚣", "Jacopo de' Barbari's bird's-eye view: the whole city in one woodcut, the same year.", {}],
+  ["amsterdam1650", "Amsterdam", "city", 1650, ["eu1648"], "🌷", "The Golden Age canal ring, the new Town Hall and the VOC's wharves.", { today: "Amsterdam" }],
+  ["london1666", "London", "city", 1666, ["eu1648"], "🔥", "The plague year and the Great Fire, street by street.", { today: "London" }],
+  ["paris1789", "Paris", "city", 1789, ["eu1648"], "⚜️", "The Bastille, the Palais-Royal and the new customs wall of the Farmers-General.", { today: "Paris" }],
+  ["vienna1900", "Vienna", "city", 1900, ["eu1914"], "🎻", "The Ringstrasse, the Secession and the coffee houses.", { today: "Austria" }],
+  ["stpete1913", "St Petersburg", "city", 1913, ["eu1914"], "🛷", "The capital at the Romanovs' three-hundredth anniversary.", { today: "St Petersburg" }],
+  ["tenthousand", "March of the Ten Thousand", "trail", -401, ["greece431"], "🗡️", "Xenophon's Greeks fight their way home from Babylon to the Black Sea.", { src: "Xenophon, Anabasis" }],
+  ["hadrianswall", "Hadrian's Wall", "trail", 122, ["rom117"], "🧱", "Coast to coast along the new frontier, fort by fort and milecastle by milecastle.", { today: "London" }],
+  ["francigena990", "Via Francigena", "trail", 990, ["eu"], "🥾", "Archbishop Sigeric's 80 stops on his walk home from Rome to Canterbury.", { src: "Sigeric's itinerary" }],
+  ["camino1140", "The Camino", "trail", 1140, ["eu"], "🐚", "The pilgrims' guide in the Codex Calixtinus, the first guidebook, with its warnings about bad water and worse innkeepers.", { today: "Camino de Santiago", src: "Codex Calixtinus, book 5" }],
+  ["hannibal", "Hannibal's march", "journey", -218, ["eu"], "🐘", "Carthago Nova over the Pyrenees and the Alps to the Trebia.", { built: "journey", src: "Polybius; Livy" }],
+  ["amber60", "The Amber Road", "journey", 60, ["rom117"], "🟠", "Pliny's knight, sent from Carnuntum to the Baltic to buy amber for Nero's games.", { src: "Pliny, Natural History 37" }],
+  ["vikingeast", "The Viking road east", "journey", 950, ["byz1025"], "🪓", "Birka to Novgorod and Kyiv, then down the Dnieper to Constantinople.", {}],
+  ["norse1000", "The Norse Atlantic", "journey", 1000, ["eu", "na"], "⛵", "Norway, the Faroes, Iceland, Greenland and Vinland.", {}],
+  ["hanse1400", "The Hanseatic League", "journey", 1400, ["eu1453"], "⚓", "Lübeck, Bergen, Visby, Novgorod, Bruges and London by sea.", {}],
+  ["grandtour1770", "The Grand Tour", "journey", 1770, ["eu1648"], "🎒", "The original: a young lord's year from London and Paris over the Alps to Rome and Naples.", { today: "Grand Tour of Europe" }],
+  // ---- Asia
+  ["persia500", "Achaemenid Persia", "empire", -500, ["as"], "🏹", "The satrapies Darius lists at Behistun, from the Aegean to the Indus.", { src: "The Behistun inscription; Herodotus" }],
+  ["tang742", "Tang China", "empire", 742, ["as"], "🐉", "The prefectures of the census of 742, at the dynasty's height.", { src: "China Historical GIS" }],
+  ["ming1420", "Ming China", "empire", 1420, ["as"], "🏮", "The provinces in the year Beijing became the capital.", { src: "China Historical GIS" }],
+  ["japan1600", "Japan's old provinces", "empire", 1600, ["as"], "⛩️", "68 provinces whose borders held for a thousand years, the year of Sekigahara.", {}],
+  ["mongol1279", "The Mongol Empire", "empire", 1279, ["as", "eu"], "🐎", "The largest land empire there has been, the year the Song fell.", { thin: "Only four khanates at the top. A swap game needs about 40 linked pieces, so it would have to use the smaller appanages, which are poorly mapped." }],
+  ["india1520", "India in 1520", "empire", 1520, ["as"], "🐅", "Vijayanagara, the Delhi Sultanate, the Deccan sultanates and the Rajput kingdoms, six years before the Mughals.", {}],
+  ["abbasid850", "The Abbasid Caliphate", "empire", 850, ["as", "af"], "🌙", "The provinces from Ifriqiya to Khurasan, ruled from Samarra.", {}],
+  ["ottoman1683", "The Ottoman Empire", "empire", 1683, ["eu", "as", "af"], "🕌", "The eyalets at their widest, the year of the second siege of Vienna.", {}],
+  ["babylon570", "Babylon", "city", -570, ["persia500"], "🧿", "Nebuchadnezzar's city: the Ishtar Gate, the Processional Way and the ziggurat Etemenanki.", {}],
+  ["persepolis480", "Persepolis", "city", -480, ["persia500"], "🗿", "The Apadana's stairways of tribute bearers and the Gate of All Nations.", { today: "Iran" }],
+  ["changan742", "Chang'an", "city", 742, ["tang742"], "🏯", "The world's largest city: 108 walled wards, the East and West Markets, the Great Wild Goose Pagoda.", { today: "Xi'an" }],
+  ["kaifeng1120", "Kaifeng", "city", 1120, ["as"], "📜", "The Song capital, painted scroll-length in Along the River During the Qingming Festival.", {}],
+  ["beijing1420", "Beijing", "city", 1420, ["ming1420"], "🐲", "The Forbidden City finished, the Temple of Heaven and the new walls.", { today: "Beijing" }],
+  ["nara752", "Nara", "city", 752, ["japan1600"], "🦌", "The eye-opening of the Great Buddha at Tōdai-ji.", {}],
+  ["heian1000", "Heian-kyō", "city", 1000, ["japan1600"], "🌸", "Kyoto in the time of The Tale of Genji and The Pillow Book.", { today: "Kyoto" }],
+  ["edo1850", "Edo", "city", 1850, ["japan1600"], "🎎", "The shogun's castle town: Nihonbashi, the kabuki theatres and the Yoshiwara.", { today: "Tokyo" }],
+  ["karakorum1254", "Karakorum", "city", 1254, ["mongol1279"], "⛺", "William of Rubruck's visit: the silver tree fountain, the two quarters and the twelve temples.", { src: "William of Rubruck" }],
+  ["khanbaliq1290", "Khanbaliq", "city", 1290, ["mongol1279"], "🐫", "Kublai Khan's capital, as Marco Polo described it.", { today: "Beijing" }],
+  ["samarkand1404", "Samarkand", "city", 1404, ["mongol1279"], "💠", "Timur's city as the envoy Clavijo saw it, with the Bibi-Khanym mosque going up.", { src: "Ruy González de Clavijo" }],
+  ["hampi1520", "Vijayanagara", "city", 1520, ["india1520"], "🛕", "Domingo Paes found it \"as large as Rome\": the bazaars, the Vittala temple and the elephant stables.", { src: "Domingo Paes" }],
+  ["fatehpur1580", "Fatehpur Sikri", "city", 1580, ["india1520"], "🧱", "Akbar's red sandstone capital, lived in for only fourteen years.", { today: "Agra" }],
+  ["baghdad800", "Baghdad", "city", 800, ["abbasid850"], "📚", "Harun al-Rashid's Round City and the House of Wisdom.", { thin: "Nothing of the Round City survives and its exact site is lost under the modern city, so the plan would come from written sources alone." }],
+  ["samarra850", "Samarra", "city", 850, ["abbasid850"], "🌀", "The caliphs' capital for fifty years: the spiral minaret, the palaces and the racecourses.", {}],
+  ["istanbul1683", "Istanbul", "city", 1683, ["ottoman1683"], "🕌", "The Süleymaniye, Topkapı Palace and the Grand Bazaar.", { today: "Istanbul" }],
+  ["isfahan1650", "Isfahan", "city", 1650, ["as"], "💙", "Shah Abbas's \"half the world\": the great square, the bridges and the bazaar.", { today: "Iran" }],
+  ["angkor1296", "Angkor", "city", 1296, ["as"], "🪷", "Zhou Daguan's year-long stay: the Bayon, Angkor Wat and the great reservoirs.", { today: "Cambodia", src: "Zhou Daguan" }],
+  ["oku1689", "The Narrow Road to the Deep North", "trail", 1689, ["japan1600"], "🐸", "Bashō's walk north from Edo, with a haiku at the stops.", { src: "Matsuo Bashō" }],
+  ["tokaido1832", "The Tōkaidō", "trail", 1832, ["japan1600"], "🗻", "Hiroshige's fifty-three stations from Edo to Kyoto.", { today: "Tokyo" }],
+  ["royalroad", "The Royal Road", "journey", -500, ["persia500"], "🏇", "Sardis to Susa by the king's relay posts: Herodotus counts 111 stations.", { src: "Herodotus 5.52" }],
+  ["alexander", "Alexander's march", "journey", -334, ["greece431", "persia500"], "⚔️", "Pella to Egypt, Babylon, Persepolis and the Indus.", {}],
+  ["xuanzang629", "Xuanzang's road to India", "journey", 629, ["tang742"], "📿", "A monk slips out of Chang'an and crosses the deserts and the Hindu Kush to Nalanda.", { src: "Great Tang Records on the Western Regions" }],
+  ["marcopolo1271", "Marco Polo", "journey", 1271, ["mongol1279"], "🧭", "Venice to Kublai Khan's court and home by sea.", { thin: "Some of his stops are hard to place, and a few historians doubt parts of the story." }],
+  ["ibnbattuta1325", "Ibn Battuta", "journey", 1325, ["af", "as"], "🧳", "Tangier to Mecca, Delhi and China: thirty years on the road.", { src: "The Rihla" }],
+  ["zhenghe1413", "Zheng He's fourth voyage", "journey", 1413, ["ming1420", "af"], "🚢", "The treasure fleet from Nanjing to Hormuz, with a giraffe on the way home.", {}],
+  // ---- Africa
+  ["egypt1250", "Egypt of the pharaohs", "empire", -1250, ["af"], "🐊", "The 42 nomes of Upper and Lower Egypt under Ramesses II.", {}],
+  ["mali1324", "The Mali Empire", "empire", 1324, ["af"], "🪙", "Mansa Musa's empire, from the Atlantic to the Niger bend.", { thin: "Its provinces are poorly recorded and the capital's site is unknown. Written sources are mostly Arabic travellers' accounts; the rest is oral tradition." }],
+  ["amarna1340", "Amarna", "city", -1340, ["egypt1250"], "☀️", "Akhenaten's city of the sun, built and abandoned within twenty years: an ancient city with a single date.", {}],
+  ["thebes1250", "Thebes", "city", -1250, ["egypt1250"], "🐏", "Karnak, Luxor and the Ramesseum, with the Valley of the Kings across the river.", { today: "Luxor" }],
+  ["alexandria200", "Alexandria", "city", -200, ["af"], "🗼", "The Pharos, the Library and the Museum.", { thin: "Much of the ancient city is under the modern one or under the harbour." }],
+  ["aksum350", "Aksum", "city", 350, ["af"], "🪨", "The stelae field and King Ezana's coins, the years Aksum turned Christian.", { today: "Ethiopia" }],
+  ["lalibela1200", "Lalibela", "city", 1200, ["af"], "✝️", "Eleven churches carved down into the rock.", { today: "Ethiopia" }],
+  ["kilwa1331", "Kilwa", "city", 1331, ["af"], "🌊", "Ibn Battuta's \"one of the most beautiful cities in the world\": the Great Mosque and the Husuni Kubwa palace.", {}],
+  ["cairo1340", "Cairo", "city", 1340, ["af"], "🏙️", "Mamluk Cairo, the largest city west of China: the Citadel, the madrasas and the markets.", { today: "Cairo" }],
+  ["zimbabwe1400", "Great Zimbabwe", "city", 1400, ["af"], "🏰", "The Great Enclosure and the Hill Complex.", { thin: "Known from archaeology only: no writing tells us what its people called its buildings." }],
+  ["timbuktu1510", "Timbuktu", "city", 1510, ["mali1324"], "🏜️", "Leo Africanus's visit: the Djinguereber and Sankore mosques and the book trade.", { src: "Leo Africanus" }],
+  ["benin1668", "Benin City", "city", 1668, ["af"], "🗡️", "The great walls and the palace with its bronze plaques, as Dapper's book described them.", {}],
+  ["nile1250", "The Nile of the pharaohs", "journey", -1250, ["egypt1250"], "🌾", "Memphis to Thebes and Abu Simbel by river.", {}],
+  ["musa1324", "Mansa Musa's hajj", "journey", 1324, ["mali1324"], "💰", "To Cairo and Mecca with so much gold that its price fell for years.", { thin: "Its starting point, the capital, has never been found." }],
+  ["swahili1331", "The Swahili coast", "journey", 1331, ["af"], "⛵", "Mogadishu, Mombasa and Kilwa by dhow.", { src: "The Rihla" }],
+  ["goldroad1352", "The Trans-Saharan gold road", "journey", 1352, ["mali1324"], "🐪", "Ibn Battuta's crossing from Sijilmasa by the salt mines of Taghaza to Walata and the Niger.", { src: "The Rihla" }],
+  // ---- North America
+  ["meso1519", "Mesoamerica in 1519", "empire", 1519, ["na"], "🐆", "The Aztec tribute provinces of the Codex Mendoza, and the states that stayed free: Tlaxcala, the Tarascans and the Maya.", { src: "Codex Mendoza" }],
+  ["usa1861", "The United States in 1861", "empire", 1861, ["na"], "⭐", "The states and territories the year the Civil War began.", {}],
+  ["teotihuacan450", "Teotihuacan", "city", 450, ["meso1519"], "🔺", "The Avenue of the Dead and the pyramids, at the city's height.", { thin: "Its own names are lost. Its streets and pyramids carry the names the Aztecs gave them centuries later." }],
+  ["tikal750", "Tikal", "city", 750, ["meso1519"], "🐒", "Mutal, a Maya city at its height: the temples of the Great Plaza.", {}],
+  ["chichen1000", "Chichén Itzá", "city", 1000, ["meso1519"], "🐍", "El Castillo, the ball court and the sacred cenote.", { today: "Cancún" }],
+  ["tenochtitlan1519", "Tenochtitlan", "city", 1519, ["meso1519"], "🛶", "The island city in the year the Spanish arrived.", { today: "Mexico City" }],
+  ["cahokia1100", "Cahokia", "city", 1100, ["na"], "🌽", "Monks Mound, Woodhenge and the Grand Plaza.", { thin: "Known from archaeology only, so its places would carry archaeologists' names." }],
+  ["mesaverde1250", "Mesa Verde", "city", 1250, ["na"], "🏠", "Cliff Palace and Spruce Tree House, a generation before they were left.", {}],
+  ["newamsterdam1660", "New Amsterdam", "city", 1660, ["na"], "🏘️", "The Castello Plan: every house in town, drawn the same year.", { today: "New York" }],
+  ["boston1775", "Boston", "city", 1775, ["usa1861"], "🫖", "The year of Lexington and Bunker Hill.", {}],
+  ["philly1776", "Philadelphia", "city", 1776, ["usa1861"], "🔔", "Independence Hall, the City Tavern and Franklin's print shop.", {}],
+  ["sf1849", "San Francisco", "city", 1849, ["usa1861"], "⛏️", "The Gold Rush town of tents and abandoned ships.", { today: "San Francisco" }],
+  ["oregon1846", "The Oregon Trail", "trail", 1846, ["usa1861"], "🐂", "Independence to Oregon City by Chimney Rock and South Pass.", {}],
+  ["chilkoot1898", "The Chilkoot Trail", "trail", 1898, ["na"], "🏔️", "The Klondike stampeders' climb from Dyea, each with a ton of goods.", {}],
+  ["lewisclark1804", "Lewis and Clark", "journey", 1804, ["usa1861"], "🗺️", "Up the Missouri, over the Rockies and down the Columbia to the Pacific.", { src: "The expedition's journals" }],
+  ["railroad1869", "The first transcontinental railroad", "journey", 1869, ["usa1861"], "🚂", "Omaha to Promontory Summit to Sacramento, the year the golden spike went in.", {}],
+  // ---- South America
+  ["inca1532", "The Inca Empire", "empire", 1532, ["sa"], "🌞", "The four quarters of Tawantinsuyu and their provinces, the year Pizarro landed.", {}],
+  ["chanchan1450", "Chan Chan", "city", 1450, ["sa"], "🐟", "The Chimú capital of mud-brick palaces, just before the Inca conquest.", {}],
+  ["machupicchu1500", "Machu Picchu", "city", 1500, ["inca1532"], "☁️", "Pachacuti's estate on the ridge.", { thin: "Its Inca name is uncertain: it may have been called Huayna Picchu." }],
+  ["cusco1532", "Cusco", "city", 1532, ["inca1532"], "🐆", "Qorikancha's gold-lined walls, Saksaywaman and the great square.", { today: "Cusco" }],
+  ["potosi1600", "Potosí", "city", 1600, ["sa"], "🥈", "The silver city under the Cerro Rico, then one of the largest cities in the world.", { today: "Bolivia" }],
+  ["qhapaqnan1532", "The Inca road", "trail", 1532, ["inca1532"], "🪢", "Cusco to Quito along the Qhapaq Ñan, from one tambo to the next.", { today: "Inca Trail" }],
+  ["beagle1832", "The Beagle", "journey", 1832, ["sa"], "🐢", "Darwin's voyage: Bahia, Tierra del Fuego and the Galápagos.", { src: "Darwin's journal" }],
+  // ---- Oceania
+  ["voyaging1200", "Polynesian voyaging", "journey", 1200, ["oc"], "🌟", "Canoes steered by stars and swells from Tonga and Samoa to Hawaiʻi, Rapa Nui and Aotearoa.", { thin: "Settlement dates are still argued over, so the deck's year is approximate." }],
+  ["rapanui1722", "Rapa Nui", "city", 1722, ["oc"], "🗿", "The island on the day Roggeveen arrived, with the moai still standing.", {}],
+  ["cook1769", "Cook's first voyage", "journey", 1769, ["oc"], "🔭", "Tahiti for the transit of Venus, then New Zealand and Australia's east coast.", { src: "Cook's and Banks's journals" }],
+  ["sydneycove1788", "Sydney Cove", "city", 1788, ["oc"], "⚓", "The First Fleet's camp, set down in Gadigal country.", { today: "Sydney" }],
+  ["honolulu1890", "Honolulu", "city", 1890, ["oc"], "🌺", "ʻIolani Palace in the last years of the Hawaiian Kingdom.", {}],
+];
+const HD = {};
+for (const [id, name, kind, year, parents, icon, blurb, x] of HROWS) HD[id] = { id, name, kind, year, parents, icon, blurb, ...x };
+for (const [id, c] of Object.entries(CONT)) HD[id] = { id, name: c.name, kind: "continent", parents: [], icon: c.icon, blurb: "" };
+const PLAYED = { eu: [5, 3], af: [2, 1], as: [3, 2], na: [4, 1], sa: [1, 0], rom117: [3, 1] };
+const yr = (y) => (y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : `${y}`);
+const KIND = { continent: "Continent", empire: "Empire", city: "City", trail: "Trail", journey: "Journey" };
+const kidsOf = (id) => HROWS.map((r) => HD[r[0]]).filter((d) => d.parents.includes(id));
+const contOf = (d) => (d.kind === "continent" ? d.id : contOf(HD[d.parents[0]]));
+const colorOf = (d) => CONT[contOf(d)].c;
+const wonOn = (id) => (PLAYED[id] || [0, 0])[1] > 0;
+const built = (d) => d.kind === "continent" || !!d.built;
+function reqOf(d) {
+  return d.parents.map((p) => {
+    const pd = HD[p];
+    if (built(pd)) return { text: `Win a game on ${pd.name}`, done: wonOn(p) };
+    const sub = reqOf(pd);
+    return { text: `Win a game on ${pd.name}`, until: sub, done: sub.every((r) => r.done) };
+  });
 }
+function statusOf(d) {
+  if (!built(d)) return "planned";
+  if (PLAYED[d.id]) return "stamped";
+  if (d.kind === "continent" || reqOf(d).every((r) => r.done)) return "open";
+  return "locked";
+}
+function subOf(d) {
+  const st = statusOf(d), p = PLAYED[d.id];
+  const s = st === "planned" ? "Planned" : st === "stamped" ? `${p[0]} game${p[0] > 1 ? "s" : ""}${p[1] ? ` · ${p[1]} won` : ""}` : st === "open" ? (d.kind === "continent" ? "Open · play" : "Visa · play") : "Locked";
+  return d.kind === "continent" ? s : `${yr(d.year)} · ${s}`;
+}
+function deepCount(id, seen = new Set()) {
+  let n = 0, planned = 0;
+  for (const k of kidsOf(id)) { if (seen.has(k.id)) continue; seen.add(k.id); n++; if (!built(k)) planned++; const s = deepCount(k.id, seen); n += s.n; planned += s.planned; }
+  return { n, planned };
+}
+const face = (d, size, badges = true) => `<span class="face" style="--c:${colorOf(d)};width:${size}px;height:${size}px">${d.icon}${badges && wonOn(d.id) ? `<i class="won">★</i>` : ""}${badges && d.thin ? `<i class="thinb" title="Thin sources">?</i>` : ""}</span>`;
+
+// the real tree's layout (levelLayout.ts), ported
+const L = { CX: 100, RY: 124, TOP_Y: 58, CLOUD_TOP: 196, FIRST_ROW: 86, GAP: 24, MARGIN: 18 };
+L.MIN_CLOUD = L.CX + 34;
+function cloudPoints(n, width) {
+  const per = Math.max(1, Math.floor((width - 30) / L.CX)), pts = [];
+  let row = 0;
+  for (let i = 0; i < n; row++) {
+    const inRow = Math.min(row % 2 ? Math.max(1, per - 1) : per, n - i);
+    for (let c = 0; c < inRow; c++, i++) pts.push({ x: (c - (inRow - 1) / 2) * L.CX + (((i * 53) % 5) - 2) * 4, y: row * L.RY + (((i * 37) % 3) - 1) * 9 });
+  }
+  return { pts, rows: row, used: Math.min(per, n) * L.CX + 34 };
+}
+function cloudWidths(groups, W) {
+  if (groups.length < 2) return groups.map(() => W);
+  const rest = groups.slice(1);
+  const share = rest.map(([, l]) => Math.min(W * 0.4, Math.max(L.MIN_CLOUD, Math.ceil(Math.sqrt(l.length * 1.6)) * L.CX + 34)));
+  // unlike the live layout, the first cloud keeps at least half the stage, since empires can outnumber the rest
+  const need = share.reduce((a, b) => a + b, 0) + L.GAP * rest.length, room = W * 0.5;
+  if (need > room) for (let i = 0; i < share.length; i++) share[i] = Math.max(L.MIN_CLOUD, share[i] * (room - L.GAP * rest.length) / (need - L.GAP * rest.length));
+  const first = Math.max(L.MIN_CLOUD, W - share.reduce((a, b) => a + b, 0) - L.GAP * rest.length);
+  return [first, ...share.map((s) => (first === L.MIN_CLOUD ? (W - first - L.GAP * rest.length) / rest.length : s))];
+}
+function layoutLevel(groups, width) {
+  const W = Math.max(520, width - 2 * L.MARGIN), widths = cloudWidths(groups, W);
+  let x0 = L.MARGIN, height = 0;
+  const clouds = groups.map(([title, decks], g) => {
+    const { pts, rows, used } = cloudPoints(decks.length, widths[g]);
+    const cx = x0 + widths[g] / 2, w = Math.min(widths[g], used + (rows > 1 ? L.CX / 2 : 0));
+    const h = L.FIRST_ROW + (rows - 1) * L.RY + (decks.some((d) => kidsOf(d.id).length) ? 98 : 72);
+    height = Math.max(height, L.CLOUD_TOP + h + 20);
+    x0 += widths[g] + L.GAP;
+    return { title, decks, cx, w, h, points: pts.map((p) => ({ x: cx + p.x, y: L.CLOUD_TOP + L.FIRST_ROW + p.y })) };
+  });
+  return { parentX: L.MARGIN + W / 2, clouds, height };
+}
+function groupsOf(at) {
+  if (at === "world") return [["Continents", CONT_ORDER.map((c) => HD[c])]];
+  const k = kidsOf(at);
+  return [["Empires", k.filter((d) => d.kind === "empire")], ["Cities as they were", k.filter((d) => d.kind === "city")], ["Trails", k.filter((d) => d.kind === "trail")], ["Journeys", k.filter((d) => d.kind === "journey")]].filter(([, l]) => l.length);
+}
+function nodeHTML(d, x, y, i, top = false) {
+  const st = statusOf(d), opens = kidsOf(d.id).length > 0, c = opens ? deepCount(d.id) : null;
+  const sum = c && !top ? `${c.n} deck${c.n > 1 ? "s" : ""} inside${c.planned === c.n ? "" : ` · ${c.planned} planned`}` : "";
+  return `<button class="node ${d.kind} ${st} ${T.sel === d.id ? "sel" : ""} ${opens && !top ? "opens" : ""} ${top ? "top" : ""}" style="left:${x}px;top:${y}px;--i:${i}" data-pick="${d.id}">
+    <span class="face-wrap">${face(d, top ? 72 : d.kind === "continent" ? 64 : 54)}</span>
+    <span class="name">${d.name}</span><span class="sub">${subOf(d)}</span>${sum ? `<span class="sum">${sum}</span>` : ""}</button>`;
+}
+function levelHTML(width) {
+  const top = T.at === "world" ? null : HD[T.at];
+  const { parentX, clouds, height } = layoutLevel(groupsOf(T.at), width);
+  const path = [];
+  for (let d = top; d; d = d.parents.length ? HD[d.parents.includes(T.cont) ? T.cont : d.parents[0]] : null) path.unshift(d);
+  const crumbs = [`<button data-at="world">World</button>`, ...path.map((d, i) => (i === path.length - 1 ? `<b>${d.name}</b>` : `<button data-at="${d.id}">${d.name}</button>`))].join(`<span class="sep">›</span>`);
+  const c = top ? deepCount(top.id) : null;
+  let s = `<div class="lvl"><div class="lvl-top">${top ? `<button class="back" data-at="${path.length > 1 ? path[path.length - 2].id : "world"}">‹ Back</button>` : ""}<nav class="crumbs-nav">${crumbs}</nav></div>`;
+  s += `<p class="lvl-lead">${top ? `${c.n} decks set in the past inside ${top.name} · ${c.n - c.planned} built` : `${HROWS.length} decks set in the past, one year each · ${HROWS.filter((r) => r[7].built).length} built`}</p>`;
+  s += `<div class="stage" style="height:${height}px"><svg class="lines" width="100%" height="${height}">`;
+  for (const cl of clouds) {
+    const live = cl.decks.some((d) => built(d) && statusOf(d) !== "locked");
+    const color = live ? (top ? colorOf(top) : "#4f7fd1") : "#3a4f6e", dash = live ? "" : `stroke-dasharray="4 5"`;
+    const y1 = L.TOP_Y + 74, y2 = L.CLOUD_TOP;
+    s += `<rect x="${cl.cx - cl.w / 2}" y="${L.CLOUD_TOP}" width="${cl.w}" height="${cl.h}" rx="${Math.min(60, cl.w / 2)}" fill="${color}" fill-opacity="${live ? 0.07 : 0.04}" stroke="${color}" stroke-opacity="${live ? 0.4 : 0.55}" ${dash}/>`;
+    s += `<path d="M${parentX},${y1} C${parentX},${(y1 + y2) / 2} ${cl.cx},${(y1 + y2) / 2} ${cl.cx},${y2}" fill="none" stroke="${color}" stroke-width="${live ? 2.5 : 1.5}" ${dash} opacity=".8"/>`;
+    s += `<text x="${cl.cx - cl.w / 2 + 24}" y="${L.CLOUD_TOP - 10}" class="cloud-label">${cl.title.toUpperCase()} · ${cl.decks.length}</text>`;
+  }
+  s += `</svg>`;
+  s += top ? nodeHTML(top, parentX, L.TOP_Y, 0, true) : `<div class="node top globe" style="left:${parentX}px;top:${L.TOP_Y}px"><span class="face" style="width:72px;height:72px">⏳</span><span class="name">Then</span><span class="sub">The world in the past</span></div>`;
+  let i = 1;
+  for (const cl of clouds) cl.decks.forEach((d, k) => (s += nodeHTML(d, cl.points[k].x, cl.points[k].y, i++)));
+  return s + `</div></div>`;
+}
+// a timeline in place of the map: one lane per continent, years on a stretched scale
+const KNOTS = [[-1500, 0], [-500, 0.13], [1, 0.23], [500, 0.35], [1000, 0.49], [1500, 0.69], [1750, 0.84], [1950, 1]];
+function tx(y) { for (let i = 1; i < KNOTS.length; i++) if (y <= KNOTS[i][0]) { const [a, fa] = KNOTS[i - 1], [b, fb] = KNOTS[i]; return fa + ((y - a) / (b - a)) * (fb - fa); } return 1; }
+function timelineHTML(width) {
+  const W = width - 36, x0 = 118, iw = W - x0 - 24, lane = 92, top = 34;
+  let s = `<div class="lvl"><div class="lvl-top"><nav class="crumbs-nav"><b>Timeline</b></nav></div><p class="lvl-lead">Every deck at its year, one lane per continent. The scale stretches where the decks crowd.</p>`;
+  s += `<div class="stage tl" style="height:${top + lane * 6 + 30}px"><svg class="lines" width="100%" height="${top + lane * 6 + 30}">`;
+  for (const [y] of KNOTS) { const x = 18 + x0 + tx(y) * iw; s += `<line x1="${x}" x2="${x}" y1="${top - 8}" y2="${top + lane * 6}" stroke="#22344f"/><text x="${x}" y="${top - 14}" class="cloud-label" text-anchor="middle">${y === 1 ? "AD 1" : yr(y).toUpperCase()}</text>`; }
+  CONT_ORDER.forEach((c, li) => { const y = top + li * lane; s += `<rect x="18" y="${y + 4}" width="${W}" height="${lane - 8}" rx="16" fill="${CONT[c].c}" fill-opacity=".06" stroke="${CONT[c].c}" stroke-opacity=".3"/><text x="34" y="${y + lane / 2 + 4}" class="tl-lane" fill="${CONT[c].c}">${CONT[c].name}</text>`; });
+  s += `</svg>`;
+  CONT_ORDER.forEach((c, li) => {
+    const rows = [];
+    HROWS.map((r) => HD[r[0]]).filter((d) => contOf(d) === c).sort((a, b) => a.year - b.year).forEach((d) => {
+      const x = 18 + x0 + tx(d.year) * iw;
+      let r = rows.findIndex((last) => x - last > 30);
+      if (r < 0 || r > 2) r = rows.length < 3 ? rows.length : rows.indexOf(Math.min(...rows));
+      rows[r] = x;
+      const y = top + li * lane + 20 + r * 26;
+      const label = T.sel === d.id || d.built;
+      s += `<button class="tdot node ${d.kind} ${statusOf(d)} ${T.sel === d.id ? "sel" : ""}" style="left:${x}px;top:${y}px" data-pick="${d.id}" title="${d.name}, ${yr(d.year)}">${face(d, 24, false)}${label ? `<span class="tname">${d.name} · ${yr(d.year)}</span>` : ""}</button>`;
+    });
+  });
+  return s + `</div></div>`;
+}
+function reqList(rs) {
+  return `<ul class="req">${rs.map((r) => `<li class="${r.done ? "done" : ""}">${r.text}${r.until ? ` <span class="until">(until it's built: ${r.until.map((u) => u.text.replace("Win a game on ", "")).join(" + ")}${r.until.every((u) => u.done) ? " ✓" : ""})</span>` : ""}</li>`).join("")}</ul>`;
+}
+function panelHTML() {
+  const d = HD[T.sel], st = statusOf(d), kids = kidsOf(d.id);
+  const where = d.kind === "continent" ? "" : [...new Set(d.parents.map((p) => (HD[p].kind === "continent" ? HD[p].name : HD[p].name)))].join(", ");
+  let s = `<div class="panel-body"><div class="p-cover" style="--c:${colorOf(d)}">${d.icon}${d.year !== undefined ? `<span class="era">${yr(d.year)}</span>` : ""}</div>`;
+  s += `<div><div class="p-kicker" style="color:${colorOf(d)}">${KIND[d.kind]}${d.kind === "continent" ? " · Then" : ` · inside ${where}`}</div><div class="p-name">${d.name}</div>`;
+  s += `<p class="p-blurb">${d.kind === "continent" ? `${deepCount(d.id).n} decks set in its past: empires with their old borders, cities as they were, and the trails and journeys that crossed it.` : d.blurb}</p></div>`;
+  if (st === "planned") s += `<div class="p-status planned"><h4>Planned</h4>Its visa will need:${reqList(reqOf(d))}</div>`;
+  else if (st === "stamped") s += `<div class="p-status ok"><h4>Stamped</h4>${PLAYED[d.id][0]} games, ${PLAYED[d.id][1]} won.${kids.length ? " Its win opens the decks inside." : ""}</div>`;
+  else if (st === "open") s += `<div class="p-status open"><h4>Visa · ready to play</h4>${d.kind === "continent" ? "Open to everyone." : reqList(reqOf(d))}</div>`;
+  if (d.thin) s += `<div class="p-status thin"><h4>Thin sources</h4>${d.thin}</div>`;
+  if (kids.length) s += `<div class="p-sec"><h3>Inside · ${kids.length}</h3><div class="chips">${kids.slice(0, 14).map((k) => `<button class="chip ${statusOf(k)}" data-pick="${k.id}">${k.icon} ${k.name}</button>`).join("")}${kids.length > 14 ? `<span class="chip">+${kids.length - 14}</span>` : ""}</div></div>`;
+  if (d.today) s += `<div class="p-sec"><h3>Today</h3><div class="chips"><span class="chip now">🧭 ${d.today}</span></div></div>`;
+  if (d.src) s += `<div class="p-sec"><h3>Sources</h3><p class="p-blurb">${d.src}</p></div>`;
+  s += `<div class="p-actions">${d.built ? `<button class="btn primary" data-deck="${d.built}">Open its mockup</button>` : ""}${kids.length && T.at !== d.id && T.view === "tree" ? `<button class="btn" data-at="${d.id}">Inside ›</button>` : ""}${st === "planned" ? `<button class="btn" disabled>Not built yet</button>` : ""}</div></div>`;
+  return s;
+}
+function tourBar(phone) {
+  const built = HROWS.filter((r) => r[7].built).length, stamped = Object.keys(PLAYED).filter((k) => HD[k].kind !== "continent").length;
+  return `<div class="tour-bar"><div class="modes"><button aria-pressed="true">Grand Tour</button><button>Free play</button></div>
+    <div class="modes era-sw"><button data-era="now" aria-pressed="${T.era === "now"}">Now</button><button data-era="then" aria-pressed="${T.era === "then"}">⏳ Then</button></div>
+    ${phone ? "" : `<span class="spacer"></span>`}<div class="meter">Then: <b>${stamped}</b> of ${built} built decks stamped <span class="track"><span class="fill" style="width:${(stamped / built) * 100}%"></span></span> ${HROWS.length - built} planned</div></div>`;
+}
+function tourDesktop() {
+  if (T.era === "now") return `<div class="tour desk-tour">${tourBar(false)}<div class="now-note"><b>Now</b> is today's Grand Tour, as it is in the game. Switch to <b>⏳ Then</b> for the same tree in the past.</div></div>`;
+  const chips = [`<button aria-pressed="${T.at === "world"}" data-at="world">World</button>`, ...CONT_ORDER.map((c) => `<button style="--c:${CONT[c].c}" aria-pressed="${T.cont === c && T.at !== "world"}" data-at="${c}">${CONT[c].name} <i>${deepCount(c).n}</i></button>`)].join("");
+  return `<div class="tour desk-tour">${tourBar(false)}<div class="tour-body"><div class="tree-wrap"><div class="focus">${chips}<span class="tv"><button data-tv="tree" aria-pressed="${T.view === "tree"}">Tree</button><button data-tv="timeline" aria-pressed="${T.view === "timeline"}">Timeline</button></span></div>${T.view === "timeline" ? timelineHTML(980) : levelHTML(980)}</div><aside class="panel">${panelHTML()}</aside></div></div>`;
+}
+function tourPhone() {
+  let s = `<div class="tour ph-tour">${tourBar(true)}<div class="m-list">`;
+  if (T.era === "now") return s + `<div class="now-note">Today's Grand Tour, as in the game.</div></div></div>`;
+  for (const c of CONT_ORDER) {
+    const cd = HD[c], open = T.cont === c, n = deepCount(c).n;
+    s += `<div class="m-sec"><button class="m-row cont ${statusOf(cd)}" data-at="${c}">${`<span class="node continent ${statusOf(cd)}">${face(cd, 40)}</span>`}<span class="txt"><b>${cd.name}</b><span>${n} decks then · ${subOf(cd)}</span></span><span class="chev">${open ? "⌄" : "›"}</span></button>`;
+    if (open) for (const k of kidsOf(c)) {
+      const kk = kidsOf(k.id), fold = T.at === k.id;
+      s += `<div class="m-line">${kk.length ? `<button class="m-twist" data-at="${fold ? c : k.id}"><span class="caret">${fold ? "⌄" : "›"}</span><small>${kk.length}</small></button>` : `<span class="m-twist-gap"></span>`}<button class="m-row ${statusOf(k)}" data-pick="${k.id}"><span class="node ${k.kind} ${statusOf(k)}">${face(k, 34)}</span><span class="txt"><b>${k.name}</b><span>${KIND[k.kind]} · ${subOf(k)}</span></span></button></div>`;
+      if (fold) for (const g of kk) s += `<button class="m-row grand ${statusOf(g)}" data-pick="${g.id}"><span class="node ${g.kind} ${statusOf(g)}">${face(g, 30)}</span><span class="txt"><b>${g.name}</b><span>${KIND[g.kind]} · ${subOf(g)}</span></span></button>`;
+    }
+    s += `</div>`;
+  }
+  s += `</div>`;
+  const d = HD[T.sel];
+  s += `<div class="m-sheet"><span class="grab"></span><div class="sheet-in">${panelHTML()}</div></div>`;
+  return s + `</div>`;
+}
+const T = { era: "then", at: "eu", cont: "eu", sel: "rom117", view: "tree" };
 
 /* ---------- wiring ---------- */
 function render() {
   const f = document.getElementById("frame");
-  const view = S.deck === "shelf" ? "desktop" : S.view;
+  const view = S.view;
   f.className = "frame " + view;
-  f.innerHTML = S.deck === "shelf" ? shelf()
+  f.innerHTML = S.deck === "tree" ? (view === "phone" ? tourPhone() : tourDesktop())
     : view === "phone" ? { journey: phoneJourney, city: phoneCity, empire: phoneEmpire }[S.deck]()
     : { journey: desktopJourney, city: desktopCity, empire: desktopEmpire }[S.deck]();
   document.getElementById("decks").innerHTML = DECKS.map((d) => `<button class="${S.deck === d.key ? "on" : ""}" data-deck="${d.key}">${d.label}</button>`).join("");
-  document.getElementById("views").innerHTML = ["desktop", "phone"].map((v) => `<button class="${S.view === v ? "on" : ""}" data-view="${v}" ${S.deck === "shelf" ? "disabled" : ""}>${v === "desktop" ? "Desktop" : "Phone"}</button>`).join("");
+  document.getElementById("views").innerHTML = ["desktop", "phone"].map((v) => `<button class="${S.view === v ? "on" : ""}" data-view="${v}" >${v === "desktop" ? "Desktop" : "Phone"}</button>`).join("");
   document.getElementById("names").innerHTML = ["then", "now"].map((v) => `<button class="${S.names === v ? "on" : ""}" data-names="${v}">${v === "then" ? "Then" : "Now"}</button>`).join("");
   document.getElementById("note").innerHTML = NOTES[S.deck];
-  document.getElementById("flabel").textContent = S.deck === "shelf" ? "Deck list, desktop" : view === "phone" ? "Phone, 390 wide" : "Desktop, 1280 × 780";
+  document.getElementById("flabel").textContent = S.deck === "tree" ? (view === "phone" ? "Home page, phone" : "Home page, desktop") : view === "phone" ? "Phone, 390 wide" : "Desktop, 1280 × 780";
 }
 document.addEventListener("click", (e) => {
-  const el = e.target.closest("[data-deck],[data-view],[data-names],[data-open],[data-close],[data-gb]");
+  const el = e.target.closest("[data-deck],[data-view],[data-names],[data-open],[data-close],[data-gb],[data-pick],[data-at],[data-tv],[data-era]");
   if (!el) return;
+  if (el.dataset.pick) { const d = HD[el.dataset.pick]; T.sel = d.id; if (T.view === "tree" && kidsOf(d.id).length && S.view !== "phone") { T.at = d.id; if (d.kind === "continent") T.cont = d.id; } render(); return; }
+  if (el.dataset.at) { T.at = el.dataset.at; T.view = "tree"; if (T.at !== "world") { T.sel = T.at; if (HD[T.at].kind === "continent") T.cont = T.at; } render(); return; }
+  if (el.dataset.tv) { T.view = el.dataset.tv; render(); return; }
+  if (el.dataset.era) { T.era = el.dataset.era; render(); return; }
   if (el.dataset.deck) { S.deck = el.dataset.deck; S.open = null; }
   else if (el.dataset.view) S.view = el.dataset.view;
   else if (el.dataset.names) S.names = el.dataset.names;
@@ -650,8 +1050,10 @@ document.addEventListener("click", (e) => {
   render();
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { S.open = null; render(); } });
-const m = location.hash.match(/^#(shelf|journey|city|empire)(?:-(desktop|phone))?(?:-(\w+))?/);
-if (m) { S.deck = m[1]; if (m[2]) S.view = m[2]; if (m[3]) S.open = m[3]; }
+const m = location.hash.match(/^#(tree|journey|city|empire)(?:-(desktop|phone))?(?:-(\w+))?(?:-(\w+))?/);
+if (m) { S.deck = m[1]; if (m[2]) S.view = m[2];
+  if (m[1] === "tree") { if (m[3] === "timeline") T.view = "timeline"; else if (m[3]) { T.at = m[3]; if (HD[m[3]] && HD[m[3]].kind === "continent") T.cont = m[3]; else if (m[3] !== "world") T.cont = contOf(HD[m[3]]); } if (m[4]) T.sel = m[4]; else if (m[3] && HD[m[3]]) T.sel = m[3]; }
+  else if (m[3]) S.open = m[3]; }
 render();
 </script>
 </body>
