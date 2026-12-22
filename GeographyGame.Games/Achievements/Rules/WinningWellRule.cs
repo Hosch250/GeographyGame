@@ -32,9 +32,10 @@ internal sealed class WinningWellRule : AchievementRule
             {
                 book.Earn(g, "photo", $"{close.Name} needed one more link");
             }
-            if (game.Players.Count == Game.MaxPlayers)
+            // bots fill seats at will, so only people make a full house
+            if (game.Players.Count(p => p.IsPerson) == Game.MaxPlayers)
             {
-                book.Earn(g, "house", $"Won a game with {Game.MaxPlayers} players");
+                book.Earn(g, "house", $"Won a game with {Game.MaxPlayers} people");
             }
         }
         winsInARow = g.Won ? winsInARow + 1 : 0;

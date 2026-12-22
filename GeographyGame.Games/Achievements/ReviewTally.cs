@@ -64,5 +64,6 @@ internal sealed class ReviewTally
         takes.GetValueOrDefault(p.Id),
         fullTurns.GetValueOrDefault(p.Id),
         behind.GetValueOrDefault(p.Id),
-        discardedWinner.GetValueOrDefault(p.Id));
+        discardedWinner.GetValueOrDefault(p.Id),
+        p.Bot);
 }

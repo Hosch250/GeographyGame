@@ -52,6 +52,26 @@ public class AchievementTests
         return Review(driver);
     }
 
+    /// <summary>A game <paramref name="people"/>[0] hosts and wins while seeding, with <paramref name="bots"/> Basic bots in the seats after the people.</summary>
+    private static GameReview WonWithBots(Guid[] people, int bots)
+    {
+        var driver = new GameDriver(people.Length, DealsChain(Chain("C"), people.Length + bots), TileSet.Europe, playerIds: people);
+        for (var i = 0; i < bots; i++)
+        {
+            driver.Act(0, GameEventType.PlayerJoin, new PlayerJoinEvent(Guid.Empty, "", null, Bots.BotKind.Basic));
+        }
+        driver.Start();
+        // as SeedAll, acting for whoever's turn it is: the driver only knows the people's ids
+        void Act(GameEventType type, object data) => driver.Apply(new GameEvent(driver.Game.CurrentPlayer.Id, type, data.ToJsonDocument()));
+        while (driver.Game.Players.Any(p => p.IsSeeding) && driver.Game.WinningPlayer is null)
+        {
+            Act(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
+            Act(GameEventType.PlayTile, new PlayTileEvent(driver.FirstEmptySlotForHand()));
+        }
+        Assert.Equal(people[0], driver.Game.WinningPlayer?.Id);
+        return Review(driver);
+    }
+
     private static AchievementBook Book(Guid player, params GameReview[] games) => AchievementBook.For(player, games, _ => false);
 
     private static string[] Ids(AchievementBook book) => [.. book.Earned.Select(e => e.Deck is { } deck ? $"{e.Id}:{deck}" : e.Id)];
@@ -177,6 +197,22 @@ public class AchievementTests
 
         Assert.Contains(book.Earned, e => e.Id == "island" && e.Why == "Place $A, Place $B and Place $C");
         Assert.DoesNotContain("land", Ids(book));
+    }
+
+    [Fact]
+    public void BotsDoNotFillAFullHouseOrMakeAHostOrARival()
+    {
+        var full = WonWithBots([Rowan], bots: 3);
+        Assert.Equal([null, Bots.BotKind.Basic, Bots.BotKind.Basic, Bots.BotKind.Basic], full.Players.Select(p => p.Bot));
+        Assert.DoesNotContain("house", Ids(Book(Rowan, full)));
+        Assert.Contains("house", Ids(Book(Rowan, Won([Rowan, Ash, Bea, Cy]))));
+
+        // five hosted games against bots alone count for nothing; one person makes a game hosted
+        var games = Enumerable.Range(0, 5).Select(_ => WonWithBots([Rowan], bots: 1)).ToArray();
+        var book = AchievementBook.For(Rowan, games, _ => true); // even if a bot's id were signed up
+        Assert.DoesNotContain("host", Ids(book));
+        Assert.DoesNotContain("rival", Ids(book));
+        Assert.Contains(new AchievementProgress("host", 1, 5), Book(Rowan, [.. games, WonWithBots([Rowan, Ash], bots: 1)]).Progress);
     }
 
     [Fact]

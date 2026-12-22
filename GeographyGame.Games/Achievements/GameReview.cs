@@ -12,6 +12,7 @@ namespace GeographyGame.Games.Achievements;
 /// The most links they trailed the leader by, checked after each of their turns once every route was full.
 /// </param>
 /// <param name="DiscardedWinner">The first tile they discarded that would have completed their route, if any.</param>
+/// <param name="Bot">The bot in this seat, or null for a person.</param>
 public sealed record PlayerReview(
     Guid Id,
     string Name,
@@ -21,9 +22,12 @@ public sealed record PlayerReview(
     int Takes,
     int TurnsWithFullRoute,
     int MostBehind,
-    Tile? DiscardedWinner)
+    Tile? DiscardedWinner,
+    Bots.BotKind? Bot = null)
 {
     public int Links => Game.Links(Route);
+
+    public bool IsPerson => Bot is null;
 }
 
 /// <summary>

@@ -85,7 +85,7 @@ export const ACHIEVEMENTS: AchievementDef[] = [
     how: "Win after trailing the leader by at least a third of a full route: 3 links in a border chain, 4 or 5 in a trip. Checked after each of your turns once every route is full.",
   },
   { id: "photo", cat: "skill", icon: "📸", name: "Photo finish", short: "Win when a rival was 1 link away", how: "Win while another player needed just one more link." },
-  { id: "house", cat: "skill", icon: "🏠", name: "Full house", short: "Win a 4-player game", how: "Win a game with 4 players." },
+  { id: "house", cat: "skill", icon: "🏠", name: "Full house", short: "Win a game with 4 people", how: "Win a game with 4 people in it. Bots don't count." },
   { id: "roll", cat: "skill", icon: "🔥", name: "On a roll", short: "Win 3 games in a row", how: "Win 3 finished games in a row. Games you left don't break the run." },
 
   { id: "early", cat: "trip", icon: "🌅", name: "Early bird", sq: true, short: "Win with 2 morning-only places", how: "Win a trip with at least 2 places that fit only a morning, like a dawn market or a sunrise hike." },
@@ -97,9 +97,9 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: "big", cat: "geo", icon: "🧭", name: "Crossroads", short: "Route through a country with 8+ borders", how: "Win a border chain with a country of 8 or more land borders in it, such as Germany or Brazil." },
   { id: "land", cat: "geo", icon: "⛰️", name: "Landlocked", short: "Win without touching the sea", how: "Win a border chain in which every country is landlocked." },
 
-  { id: "host", cat: "social", icon: "🎟️", name: "Host", short: "Host 5 games that finish", how: "Start 5 Grand Tour games that are played to the end." },
+  { id: "host", cat: "social", icon: "🎟️", name: "Host", short: "Host 5 games that finish", how: "Start 5 Grand Tour games with at least one other person that are played to the end. Games with only bots don't count." },
   { id: "regular", cat: "social", icon: "📅", name: "Regular", short: "Play on 7 different days", how: "Finish games on 7 different days." },
-  { id: "rival", cat: "social", icon: "🤝", name: "Rival", short: "Finish 5 games with the same player", how: "Finish 5 games against the same signed-up player. Guests don't count: their ids are never shown." },
+  { id: "rival", cat: "social", icon: "🤝", name: "Rival", short: "Finish 5 games with the same player", how: "Finish 5 games against the same signed-up player. Guests and bots don't count: a guest's id is never shown." },
 
   { id: "bridge", cat: "hidden", icon: "🌉", name: "Bridge to nowhere", secret: true, short: "Discard the tile that would have won", how: "Discard the one tile that would have completed your route." },
   { id: "vatican", cat: "hidden", icon: "⛪", name: "Small world", secret: true, short: "Win through San Marino or Vatican City", how: "Win a border chain with San Marino or Vatican City in it." },
