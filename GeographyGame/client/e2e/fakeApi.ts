@@ -56,6 +56,10 @@ export type FakeGame = {
   routeLength: number;
   /** 0 Grand Tour, 1 Free play. */
   mode: GameMode;
+  /** Kept off the open games list. */
+  isPrivate?: boolean;
+  /** People the host took out of the waiting room; they can't join again. */
+  removed?: string[];
   /** Draw, play and discard (action types 4 to 6): the test scripts what each does to the game. */
   onMove?(type: number, body: Record<string, unknown>, userId: string, game: FakeGame): void;
 };
@@ -69,7 +73,7 @@ const ok = (body: unknown): Reply => ({ status: 200, body });
 
 const COLORS = ["#f5b13d", "#34c18a", "#4f7fd1", "#d65a5a", "#8a6bd1", "#e8823a"];
 const USERNAME = /^[A-Za-z0-9_.-]+$/;
-const ActionType = { Join: 2, Leave: 3, Draw: 4, Play: 5, Discard: 6, Rename: 7, Start: 8, Template: 9 };
+const ActionType = { Join: 2, Leave: 3, Draw: 4, Play: 5, Discard: 6, Rename: 7, Start: 8, Template: 9, SetPrivacy: 11 };
 
 /** The server sends UTC times without an offset. */
 export const utc = (date: Date) => date.toISOString().replace("Z", "");
@@ -167,6 +171,8 @@ export class FakeApi {
       destination: game.destination,
       routeLength: game.routeLength,
       mode: game.mode,
+      isPrivate: !!game.isPrivate,
+      removedMe: !!userId && !!game.removed?.includes(userId),
     };
   }
 
@@ -289,7 +295,8 @@ export class FakeApi {
       const mode = Number(query.get("mode") ?? 0) as GameMode;
       const closed = mode === 0 ? this.visaNeeded(user, tileSet) : null;
       if (closed) return problem(400, closed);
-      const game = this.waitingGame(tileSet, [{ userId, name: user.name, template: null }], { mode });
+      const isPrivate = query.get("private") === "true";
+      const game = this.waitingGame(tileSet, [{ userId, name: user.name, template: null }], { mode, isPrivate });
       return ok(this.view(game, userId));
     }
 
@@ -329,6 +336,7 @@ export class FakeApi {
     switch (type) {
       case ActionType.Join: {
         if (seat !== -1) return problem(400, "You are already in the game");
+        if (game.removed?.includes(userId)) return problem(400, "The host removed you from this game");
         const closed = game.mode === 0 ? this.visaNeeded(this.users.get(userId)!, game.tileSet) : null;
         if (closed) return problem(400, closed);
         if (game.seats.length >= 4) return problem(400, "Player limit hit");
@@ -336,8 +344,22 @@ export class FakeApi {
         game.seats.push({ userId, name: String(body.name ?? ""), template: (body.template as number) ?? null });
         return;
       }
-      case ActionType.Leave:
-        game.seats.splice(seat, 1);
+      case ActionType.Leave: {
+        if (typeof body.seat !== "number") {
+          game.seats.splice(seat, 1);
+          return;
+        }
+        // the host removes someone by the seat and name they saw, as the server does
+        if (seat !== 0) return problem(400, "Only the host can remove players");
+        const target = game.seats[body.seat];
+        if (body.seat === 0 || target?.name !== body.name) return problem(400, "The seats changed; look again before removing anyone");
+        game.seats.splice(body.seat, 1);
+        game.removed = [...(game.removed ?? []), target.userId];
+        return;
+      }
+      case ActionType.SetPrivacy:
+        if (seat !== 0) return problem(400, "Only the host can make the game private");
+        game.isPrivate = !!body.private;
         return;
       case ActionType.Rename:
         game.seats[seat].name = String(body.newName);

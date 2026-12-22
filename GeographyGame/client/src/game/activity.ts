@@ -37,6 +37,8 @@ export function describe(game: Game, entry: GameActivity): string {
       return entry.template == null ? `${who} joined.` : `${who} joined with template ${templateLetter(entry.template)}.`;
     case ActivityType.Left:
       return `${entry.name ?? "A player"} left.`;
+    case ActivityType.Removed:
+      return `The host removed ${entry.name ?? "a player"}.`;
     case ActivityType.Renamed:
       return isMe ? `You changed your name to ${entry.name}.` : `${entry.previousName} is now ${entry.name}.`;
     case ActivityType.Started:

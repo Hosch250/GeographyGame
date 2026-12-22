@@ -15,6 +15,14 @@ export function gameApi(userId: string) {
     addBot: (gameId: string, bot: BotKind) => act(gameId, ActionType.PlayerJoin, { id: userId, name: "", bot }),
     /** Host only, before the start: take a bot out of its seat. */
     removeBot: (gameId: string, botId: string) => act(gameId, ActionType.PlayerLeave, { id: botId }),
+    /**
+     * Host only, before the start: take a person out of the waiting room. People's ids are never sent, so it names the
+     * seat and the name the host saw there; the server refuses it if the seats have changed. They can't join again.
+     */
+    removePlayer: (gameId: string, seat: number, name: string) =>
+      act(gameId, ActionType.PlayerLeave, { id: userId, seat, name }),
+    /** Host only, before the start: keep the game off the open games list, or put it back. */
+    setPrivate: (gameId: string, isPrivate: boolean) => act(gameId, ActionType.SetPrivacy, { private: isPrivate }),
     changeName: (gameId: string, newName: string) => act(gameId, ActionType.ChangeName, { id: userId, newName }),
     startGame: (gameId: string) => act(gameId, ActionType.StartGame),
     chooseTemplate: (gameId: string, template: number) => act(gameId, ActionType.ChooseTemplate, { id: userId, template }),

@@ -25,13 +25,14 @@ public static class GameEndpoints
         games.MapGet("/joinable", async (ClaimsPrincipal user, [FromServices] GameQueries queries) =>
             Results.Ok(await queries.GetJoinableGamesAsync(user.UserId())));
 
-        // ?mode=1 starts a Free play game; a Grand Tour game (the default) needs a visa for the deck
+        // ?mode=1 starts a Free play game; a Grand Tour game (the default) needs a visa for the deck.
+        // ?private=true keeps it off the open games list
         games.MapPost("/create/{tileSet:int}", CreateAsync).RequireRateLimiting(RateLimits.CreateGame);
 
         games.MapPost("/{gameId}/act/{eventType:int}", ActAsync);
     }
 
-    private static async Task<IResult> CreateAsync(TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour)
+    private static async Task<IResult> CreateAsync(TileSet tileSet, HttpContext context, [FromServices] GameManager gameManager, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews, [FromQuery] GameMode mode = GameMode.GrandTour, [FromQuery(Name = "private")] bool isPrivate = false)
     {
         if (!Enum.IsDefined(tileSet))
         {
@@ -49,7 +50,7 @@ public static class GameEndpoints
         }
         // the host's seat takes their account name; a guest who has never set one gets the default seat name
         var name = (await db.Accounts.FindAsync(userId))?.Name ?? string.Empty;
-        var game = await gameManager.CreateGameAsync(tileSet, userId, name, mode);
+        var game = await gameManager.CreateGameAsync(tileSet, userId, name, mode, isPrivate);
 
         return Results.Ok(new NetworkGame(game, userId));
     }

@@ -17,4 +17,5 @@ public enum GameEventType
     StartGame = 8,
     ChooseTemplate = 9,
     ReturnTile = 10,
+    SetPrivacy = 11,
 }

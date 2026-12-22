@@ -1,7 +1,8 @@
 ﻿namespace GeographyGame.Games;
 
 /// <param name="Mode">Grand Tour unless set: games created before modes existed were all Grand Tour games.</param>
-public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = GameMode.GrandTour);
+/// <param name="Private">Kept off the open games list: only people with the invite link can join.</param>
+public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = GameMode.GrandTour, bool Private = false);
 
 /// <param name="Template">
 /// Destination games: the itinerary template (0-2) the player joins with. Every player but the host must pick one to
@@ -14,7 +15,12 @@ public record CreateGameEvent(TileSet TileSet, List<Tile> Deck, GameMode Mode = 
 public record PlayerJoinEvent(Guid Id, string Name, int? Template = null, Bots.BotKind? Bot = null);
 
 /// <param name="Id">The player leaving: yourself, or (host only) a bot to take out of its seat.</param>
-public record PlayerLeaveEvent(Guid Id);
+/// <param name="Seat">
+/// Set when the host removes someone from the waiting room, since people's ids are never sent: the seat to empty.
+/// The server then stores the player's id with it, so replay removes the same player.
+/// </param>
+/// <param name="Name">With <paramref name="Seat"/>: the name the host saw in that seat. A different name there refuses the removal.</param>
+public record PlayerLeaveEvent(Guid Id, int? Seat = null, string? Name = null);
 
 public enum DrawFromEnum { Deck, Discard1, Discard2, Discard3 }
 
@@ -42,6 +48,10 @@ public record ReturnTileEvent(int AtIndex, DiscardToEnum DiscardTo);
 public record ChangeNameEvent(Guid Id, string NewName);
 
 public record StartGameEvent(Guid Id = default);
+
+/// <summary>Host only, before the start: keep the game off the open games list, or put it back on.</summary>
+/// <param name="Id">Set by the server to the player acting.</param>
+public record SetPrivacyEvent(bool Private, Guid Id = default);
 
 /// <summary>Destination games, before the start: pick itinerary template 0, 1 or 2 (A, B or C).</summary>
 public record ChooseTemplateEvent(Guid Id, int Template);

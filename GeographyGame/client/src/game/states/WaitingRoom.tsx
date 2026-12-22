@@ -32,6 +32,8 @@ export function WaitingRoom() {
   const inGame = meIndex !== -1;
   const isHost = meIndex === 0;
   const full = game.players.length >= game.maxPlayers;
+  // the host took this visitor out of the waiting room; the server won't let them join again
+  const removed = !inGame && !!game.removedMe;
   const canStart = isHost && game.players.length >= game.minPlayers;
 
   const [draftName, setDraftName] = useState(user?.name ?? "");
@@ -77,6 +79,7 @@ export function WaitingRoom() {
           <p>
             {game.players.length} of {game.maxPlayers} seats taken. The host starts the game once at least {game.minPlayers} players have
             joined{isHost ? ", and can fill any open seat with a bot" : ""}.
+            {game.isPrivate && !isHost && " This game is private: it isn't listed on the home page."}
           </p>
         </div>
 
@@ -88,10 +91,25 @@ export function WaitingRoom() {
                   busy,
                   onAddBot: (bot) => run((api) => api.addBot(game.id, bot)),
                   onRemoveBot: (botId) => run((api) => api.removeBot(game.id, botId)),
+                  onRemovePlayer: (seat, name) => run((api) => api.removePlayer(game.id, seat, name)),
                 }
               : undefined
           }
         />
+
+        {isHost && (
+          <label className="privacy">
+            <input
+              type="checkbox"
+              checked={!!game.isPrivate}
+              disabled={busy}
+              onChange={(e) => run((api) => api.setPrivate(game.id, e.target.checked))}
+            />
+            <span>
+              <strong>Private game.</strong> It isn't listed on the home page, so only people you send the invite link to can join.
+            </span>
+          </label>
+        )}
 
         {destination && (
           <TemplatePicker
@@ -101,32 +119,35 @@ export function WaitingRoom() {
             onPick={
               inGame
                 ? (template) => run((api) => api.chooseTemplate(game.id, template))
-                : full || !user
+                : full || !user || removed
                   ? null
                   : setJoinTemplate
             }
-            joining={inGame || full ? undefined : { template: joinTemplate }}
+            joining={inGame || full || removed ? undefined : { template: joinTemplate }}
           />
         )}
 
-        <label className="row">
-          <input
-            className="field"
-            value={draftName}
-            maxLength={40}
-            placeholder="Your name"
-            aria-label="Your name"
-            onChange={(e) => setDraftName(e.target.value)}
-          />
-          {inGame && (
-            <button type="button" className="btn" disabled={busy || !nameChanged} onClick={rename}>
-              Rename
-            </button>
-          )}
-        </label>
+        {!removed && (
+          <label className="row">
+            <input
+              className="field"
+              value={draftName}
+              maxLength={40}
+              placeholder="Your name"
+              aria-label="Your name"
+              onChange={(e) => setDraftName(e.target.value)}
+            />
+            {inGame && (
+              <button type="button" className="btn" disabled={busy || !nameChanged} onClick={rename}>
+                Rename
+              </button>
+            )}
+          </label>
+        )}
 
         <div className="row">
-          {!inGame && (
+          {removed && <p>The host removed you from this game.</p>}
+          {!inGame && !removed && (
             <button type="button" className="btn primary" disabled={busy || full || !user || needsTemplate} onClick={join}>
               {full ? "Game is full" : needsTemplate ? "Pick a template to join" : "Join game"}
             </button>
@@ -137,7 +158,7 @@ export function WaitingRoom() {
             </button>
           )}
           {inGame && !isHost && <p>Waiting for the host to start…</p>}
-          <InviteLinkButton />
+          {!removed && <InviteLinkButton />}
           {inGame && (
             <button type="button" className="btn" disabled={busy} onClick={leave}>
               Leave

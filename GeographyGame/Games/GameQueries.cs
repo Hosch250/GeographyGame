@@ -14,7 +14,8 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameRe
 
     /// <summary>
     /// Open games the player may join: every Free play game, and Grand Tour games on decks they have a visa for. A game
-    /// that hasn't started and has been idle for over <see cref="OpenGameMaxIdle"/> isn't offered.
+    /// that hasn't started and has been idle for over <see cref="OpenGameMaxIdle"/> isn't offered, and neither is a
+    /// private one or one the host removed the player from.
     /// </summary>
     public async ValueTask<List<JoinableGame>> GetJoinableGamesAsync(Guid playerId)
     {
@@ -27,7 +28,11 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameRe
                 s.Id,
                 s.LastActiveOn,
                 PlayerCount = s.Events.Count(e => e.EventType == (int)GameEventType.PlayerJoin) - s.Events.Count(e => e.EventType == (int)GameEventType.PlayerLeave),
-                CreateEventData = s.Events.Where(e => e.EventType == (int)GameEventType.CreateGame).Select(e => e.EventData).FirstOrDefault()
+                CreateEventData = s.Events.Where(e => e.EventType == (int)GameEventType.CreateGame).Select(e => e.EventData).FirstOrDefault(),
+                // the latest privacy change, if the host made one since creating the game
+                PrivacyEventData = s.Events.Where(e => e.EventType == (int)GameEventType.SetPrivacy).OrderByDescending(e => e.Id).Select(e => e.EventData).FirstOrDefault(),
+                // the host's removals; stored with the removed player's id and seat
+                RemovalData = s.Events.Where(e => e.EventType == (int)GameEventType.PlayerLeave && e.Actor != playerId).Select(e => e.EventData).ToList(),
             })
             .Where(w => w.PlayerCount > 0 && w.PlayerCount < Game.MaxPlayers)
             .OrderByDescending(o => o.LastActiveOn)
@@ -36,6 +41,8 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameRe
         var open = games
             .Where(w => w.CreateEventData is not null)
             .Select(s => (Game: s, Create: s.CreateEventData!.FromJsonDocument<CreateGameEvent>()))
+            .Where(o => !(o.Game.PrivacyEventData?.FromJsonDocument<SetPrivacyEvent>().Private ?? o.Create.Private))
+            .Where(o => !o.Game.RemovalData.Any(d => d is not null && d.FromJsonDocument<PlayerLeaveEvent>() is { Seat: not null } leave && leave.Id == playerId))
             .ToList();
 
         // continents are open to everyone, so the passport is only replayed when a Grand Tour game needs a visa

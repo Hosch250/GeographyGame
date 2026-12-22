@@ -193,7 +193,7 @@ public class GameTests
     {
         var driver = new GameDriver(2, Fillers("T", 30));
 
-        Assert.Equal([GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.StartGame], driver.Game.AvailableActions(driver.PlayerIds[0]));
+        Assert.Equal([GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.SetPrivacy, GameEventType.StartGame], driver.Game.AvailableActions(driver.PlayerIds[0]));
         Assert.Equal([GameEventType.PlayerLeave, GameEventType.ChangeName], driver.Game.AvailableActions(driver.PlayerIds[1]));
     }
 

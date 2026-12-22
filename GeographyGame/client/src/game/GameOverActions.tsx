@@ -5,7 +5,7 @@ import { usePlayAgain } from "./hooks/usePlayAgain";
 /** The final board's way on: a new game on the same deck, or back to the lobby. */
 export function GameOverActions({ compact }: { compact?: boolean }) {
   const game = useGame();
-  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode);
+  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate);
   const inGame = game.players.some((p) => p.isMe);
   return (
     <div className={`over-acts ${compact ? "compact" : ""}`}>

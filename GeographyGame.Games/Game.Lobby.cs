@@ -15,6 +15,7 @@ public partial class Game
         isCreated = true;
         TileSet = ev.TileSet;
         Mode = ev.Mode;
+        IsPrivate = ev.Private;
         Destination = DestinationDecks.For(ev.TileSet);
         Route = RouteDecks.For(ev.TileSet);
         Deck.AddRange(ev.Deck);
@@ -35,6 +36,11 @@ public partial class Game
         if (Players.Any(a => a.Id == ev.Id))
         {
             throw new GameRuleException("You are already in the game");
+        }
+
+        if (removed.Contains(ev.Id))
+        {
+            throw new GameRuleException("The host removed you from this game");
         }
 
         if (ev.Template is int template)
@@ -78,6 +84,42 @@ public partial class Game
             Players.RemoveAt(firstPerson);
             Players.Insert(0, host);
         }
+    }
+
+    /// <summary>The host takes someone else out of the waiting room; a person removed this way can't join again.</summary>
+    internal void Remove(Guid hostId, Guid playerId)
+    {
+        if (Players.Count == 0 || Players[0].Id != hostId)
+        {
+            throw new GameRuleException("Only the host can remove players");
+        }
+
+        if (playerId == hostId)
+        {
+            throw new GameRuleException("Leave the game to give up your seat");
+        }
+
+        var person = Players.Find(p => p.Id == playerId) is { Bot: null };
+        Handle(new PlayerLeaveEvent(playerId));
+        if (person)
+        {
+            removed.Add(playerId);
+        }
+    }
+
+    internal void Handle(SetPrivacyEvent ev)
+    {
+        if (IsStarted)
+        {
+            throw new GameRuleException("Game has already started");
+        }
+
+        if (Players.Count == 0 || Players[0].Id != ev.Id)
+        {
+            throw new GameRuleException("Only the host can make the game private");
+        }
+
+        IsPrivate = ev.Private;
     }
 
     internal void Handle(ChangeNameEvent ev)

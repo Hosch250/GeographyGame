@@ -18,7 +18,7 @@ const SEEN_KEY = (gameId: string) => `achievements-seen-${gameId}`;
 export default function GameOverCard({ game, onDone }: { game: Game; onDone(): void }) {
   const { me } = useUser();
   const [result, setResult] = useState<GameAchievements>();
-  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode);
+  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate);
   const asked = useRef(false);
 
   const ended = game.gameState === GameState.Finished && game.winningPlayerIndex !== null;

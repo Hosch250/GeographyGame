@@ -78,7 +78,9 @@ public record NetworkActivity(int Seq, DateTime? At, ActivityType Type, int? Pla
 /// <param name="Mode">Grand Tour or Free play: only a Grand Tour win earns visas.</param>
 /// <param name="Route">The trail or journey's rules, or null unless the game is played on one.</param>
 /// <param name="Weather">Route games: the weather in play, or null.</param>
-public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength, GameMode Mode, NetworkRoute? Route = null, NetworkWeather? Weather = null)
+/// <param name="IsPrivate">Kept off the open games list: only people with the invite link can join.</param>
+/// <param name="RemovedMe">The host took the viewer out of the waiting room, so they can't join again.</param>
+public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPlayers, GameState GameState, NetworkPlayer[] Players, int CurrentPlayerIndex, List<Tile>[] Discards, Me? Me, WinningPlayer? WinningPlayer, int? WinningPlayerIndex, NetworkActivity[] Activity, NetworkDestination? Destination, int RouteLength, GameMode Mode, NetworkRoute? Route = null, NetworkWeather? Weather = null, bool IsPrivate = false, bool RemovedMe = false)
 {
     /// <summary>Only the latest entries are sent; the feed shows fewer than this.</summary>
     public const int MaxActivity = 100;
@@ -100,5 +102,7 @@ public record NetworkGame(string Id, TileSet TileSet, int MinPlayers, int MaxPla
         game.RouteLength,
         game.Mode,
         game.Route is { } route ? new NetworkRoute(route) : null,
-        game.Weather is { } weather && game.LockedDay is int day && game.WeatherBy is int by ? new NetworkWeather(weather, day, by) : null) { }
+        game.Weather is { } weather && game.LockedDay is int day && game.WeatherBy is int by ? new NetworkWeather(weather, day, by) : null,
+        game.IsPrivate,
+        game.Removed.Contains(me)) { }
 }

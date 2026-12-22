@@ -10,13 +10,19 @@ const BOT_LABELS: Record<BotKind, string> = {
 
 type Props = {
   game: Game;
-  /** The host can seat a bot in an open seat and take one out again. */
-  host?: { busy: boolean; onAddBot: (bot: BotKind) => void; onRemoveBot: (botId: string) => void };
+  /** The host can seat a bot in an open seat and take anyone else out of theirs. */
+  host?: {
+    busy: boolean;
+    onAddBot: (bot: BotKind) => void;
+    onRemoveBot: (botId: string) => void;
+    /** A person, by the seat and name the host sees. */
+    onRemovePlayer: (seat: number, name: string) => void;
+  };
 };
 
 /**
  * Every seat: who sits there, with their template in a destination game and the host marked, or open. The host can
- * put a bot in any open seat; the bot then plays that seat's turns.
+ * put a bot in any open seat (the bot then plays that seat's turns) and take anyone else out of theirs.
  */
 export function SeatList({ game, host }: Props) {
   const seats = Array.from({ length: game.maxPlayers }, (_, i) => game.players[i]);
@@ -40,13 +46,13 @@ export function SeatList({ game, host }: Props) {
               </span>
             )}
             {i === 0 && <span className={`tag ${destination ? "host" : ""}`}>Host</span>}
-            {host && player.bot != null && player.botId && (
+            {host && i > 0 && (
               <button
                 type="button"
                 className="btn seat-remove"
                 disabled={host.busy}
                 aria-label={`Remove ${player.name}`}
-                onClick={() => host.onRemoveBot(player.botId!)}
+                onClick={() => (player.botId ? host.onRemoveBot(player.botId) : host.onRemovePlayer(i, player.name))}
               >
                 Remove
               </button>

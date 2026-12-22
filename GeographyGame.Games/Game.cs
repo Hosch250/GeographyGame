@@ -21,6 +21,13 @@ public partial class Game(Guid id)
 
     public GameMode Mode { get; private set; }
 
+    /// <summary>Kept off the open games list: only people with the invite link can join.</summary>
+    public bool IsPrivate { get; private set; }
+
+    /// <summary>People the host removed from the waiting room. They can't join again.</summary>
+    public IReadOnlySet<Guid> Removed => removed;
+    private readonly HashSet<Guid> removed = [];
+
     /// <summary>The destination deck's rules (templates, full days, AM/PM-only places), or null for a continent game.</summary>
     public DestinationDeck? Destination { get; private set; }
 
@@ -112,7 +119,7 @@ public partial class Game(Guid id)
         return Players.Count == 0 || CurrentPlayer.Id != playerId || WinningPlayer is not null ? [] : TurnActions(CurrentPlayer);
     }
 
-    /// <summary>Before the start: players can leave, rename and (in a trip) pick a template; the host can start once enough have joined.</summary>
+    /// <summary>Before the start: players can leave, rename and (in a trip) pick a template; the host can make the game private, and start once enough have joined.</summary>
     private GameEventType[] LobbyActions(Guid playerId)
     {
         if (Players.All(a => a.Id != playerId))
@@ -123,9 +130,14 @@ public partial class Game(Guid id)
         GameEventType[] always = Destination is null
             ? [GameEventType.PlayerLeave, GameEventType.ChangeName]
             : [GameEventType.PlayerLeave, GameEventType.ChangeName, GameEventType.ChooseTemplate];
-        return Players.Count >= MinPlayers && Players[0].Id == playerId
-            ? [.. always, GameEventType.StartGame]
-            : always;
+        if (Players[0].Id != playerId)
+        {
+            return always;
+        }
+
+        return Players.Count >= MinPlayers
+            ? [.. always, GameEventType.SetPrivacy, GameEventType.StartGame]
+            : [.. always, GameEventType.SetPrivacy];
     }
 
     /// <summary>What the player whose turn it is can do next.</summary>

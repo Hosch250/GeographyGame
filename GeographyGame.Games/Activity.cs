@@ -19,6 +19,8 @@ public enum ActivityType
     WeatherStruck = 14,
     /// <summary>Route games: a player whose route could no longer be finished put a placed tile back on a discard pile.</summary>
     ReturnedTile = 15,
+    /// <summary>The host took a person out of the waiting room.</summary>
+    Removed = 16,
 }
 
 /// <summary>

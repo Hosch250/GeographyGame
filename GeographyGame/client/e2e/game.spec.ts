@@ -139,6 +139,62 @@ test.describe("waiting room", () => {
     expect(game.seats.map((s) => s.name)).toEqual(["Ash"]);
   });
 
+  test("the host makes the game private, and guests are told", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = fake.waitingGame(2, [{ userId: rowan.userId, name: "Rowan", template: null }]);
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    const toggle = page.getByRole("checkbox", { name: /Private game/ });
+    await expect(toggle).not.toBeChecked();
+    // the box follows the game, so it ticks once the server has made the game private
+    await toggle.click();
+    await expect(toggle).toBeChecked();
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/11`)[0].body).toEqual({ private: true });
+    expect(game.isPrivate).toBe(true);
+
+    await playAs(fake.guest("Ash"));
+    await page.reload();
+    await expect(page.getByText("This game is private: it isn't listed on the home page.")).toBeVisible();
+    await expect(page.getByRole("checkbox", { name: /Private game/ })).toHaveCount(0);
+  });
+
+  test("the host removes a guest, who can't join again", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const ash = fake.guest("Ash");
+    const game = fake.waitingGame(2, [
+      { userId: rowan.userId, name: "Rowan", template: null },
+      { userId: ash.userId, name: "Ash", template: null },
+    ]);
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByRole("button", { name: "Remove Rowan" })).toHaveCount(0);
+    await page.getByRole("button", { name: "Remove Ash" }).click();
+
+    await expect(page.getByText("1 of 4 seats taken.")).toBeVisible();
+    expect(fake.callsTo("POST", `api/games/${game.id}/act/3`)[0].body).toEqual({ id: rowan.userId, seat: 1, name: "Ash" });
+
+    await playAs(ash);
+    await page.reload();
+    await expect(page.getByText("The host removed you from this game.")).toBeVisible();
+    await expect(page.getByRole("button", { name: "Join game" })).toHaveCount(0);
+  });
+
+  test("a guest gets no Remove buttons", async ({ page, fake, playAs }) => {
+    const ash = fake.guest("Ash");
+    const rowan = fake.guest("Rowan");
+    const game = fake.waitingGame(2, [
+      { userId: ash.userId, name: "Ash", template: null },
+      { userId: rowan.userId, name: "Rowan", template: null },
+    ]);
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await expect(page.getByText("2 of 4 seats taken.")).toBeVisible();
+    await expect(page.getByRole("button", { name: /^Remove / })).toHaveCount(0);
+  });
+
   test("a trip is joined with the template the visitor picks", async ({ page, fake, playAs }) => {
     const ash = fake.guest("Ash");
     const game = fake.waitingGame(6, [{ userId: ash.userId, name: "Ash", template: 0 }], { destination: PERU, routeLength: 13, mode: 1 });
@@ -339,6 +395,19 @@ test.describe("game over", () => {
 
     await expect(page.getByRole("heading", { name: "Waiting for players" })).toBeVisible();
     expect(fake.callsTo("POST", "api/games/create/2")).toHaveLength(1);
+  });
+
+  test("Play again after a private game starts another private one", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE] }, { gameState: 2, winningPlayerIndex: 1, isPrivate: true });
+    rowan.achievements.earned = [{ id: "first", gameId: game.id, on: utc(new Date()), why: null, deck: null }];
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await page.getByRole("dialog", { name: "Ash completed their route and wins!" }).getByRole("button", { name: "Play again" }).click();
+
+    await expect(page.getByRole("checkbox", { name: /Private game/ })).toBeChecked();
+    expect([...fake.games.values()].filter((g) => g.id !== game.id).map((g) => g.isPrivate)).toEqual([true]);
   });
 
   test("a Free play game's end shows no card", async ({ page, fake, playAs }) => {

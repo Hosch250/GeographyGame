@@ -18,7 +18,7 @@ internal static class EventApplier
         {
             GameEventType.CreateGame => Create(game, gameEvent, log),
             GameEventType.PlayerJoin => Join(game, gameEvent, isReplay, log),
-            GameEventType.PlayerLeave => Leave(game, gameEvent, log),
+            GameEventType.PlayerLeave => Leave(game, gameEvent, isReplay, log),
             GameEventType.DrawTile => Draw(game, gameEvent, isReplay, log),
             GameEventType.PlayTile => Play(game, gameEvent, isReplay, log),
             GameEventType.DiscardTile => Discard(game, gameEvent, log),
@@ -26,6 +26,7 @@ internal static class EventApplier
             GameEventType.ChangeName => Rename(game, gameEvent, log),
             GameEventType.StartGame => Start(game, gameEvent, log),
             GameEventType.ChooseTemplate => ChooseTemplate(game, gameEvent, log),
+            GameEventType.SetPrivacy => SetPrivacy(game, gameEvent),
             _ => throw new GameRuleException($"Unknown event type '{gameEvent.Type}'"),
         };
 
@@ -109,9 +110,14 @@ internal static class EventApplier
         return $"{name} {n}";
     }
 
-    private static GameEvent Leave(Game game, GameEvent ev, ActivityLog log)
+    private static GameEvent Leave(Game game, GameEvent ev, bool isReplay, ActivityLog log)
     {
         var leave = ev.Data.FromJsonDocument<PlayerLeaveEvent>();
+        if (leave.Seat is int seat)
+        {
+            return Remove(game, ev, leave, seat, isReplay, log);
+        }
+
         var target = game.Players.Find(p => p.Id == leave.Id);
         if (target?.Bot is not null && leave.Id != ev.PlayerId)
         {
@@ -129,6 +135,39 @@ internal static class EventApplier
         var leaverName = log.NameOf(leave.Id);
         game.Handle(leave);
         log.Add(ActivityType.Left, leave.Id, leaverName);
+        return ev;
+    }
+
+    /// <summary>The host takes someone out of the seat they saw them in. The stored event names the player, so replay removes the same one.</summary>
+    private static GameEvent Remove(Game game, GameEvent ev, PlayerLeaveEvent leave, int seat, bool isReplay, ActivityLog log)
+    {
+        if (!isReplay)
+        {
+            if (game.IsStarted)
+            {
+                throw new GameRuleException("Game has already started");
+            }
+
+            if (seat < 0 || seat >= game.Players.Count || game.Players[seat].Name != leave.Name)
+            {
+                throw new GameRuleException("The seats changed; look again before removing anyone");
+            }
+
+            var target = game.Players[seat];
+            leave = new PlayerLeaveEvent(target.Id, seat, target.Name);
+            ev = ev with { Data = leave.ToJsonDocument() };
+        }
+
+        var name = log.NameOf(leave.Id);
+        var person = game.Players.Find(p => p.Id == leave.Id) is { Bot: null };
+        game.Remove(ev.PlayerId, leave.Id);
+        log.Add(person ? ActivityType.Removed : ActivityType.Left, leave.Id, name);
+        return ev;
+    }
+
+    private static GameEvent SetPrivacy(Game game, GameEvent ev)
+    {
+        game.Handle(ev.Data.FromJsonDocument<SetPrivacyEvent>() with { Id = ev.PlayerId });
         return ev;
     }
 

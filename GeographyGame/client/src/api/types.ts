@@ -177,6 +177,10 @@ export type Game = {
   route?: Route | null;
   /** Route games: the weather in play, if any. */
   weather?: Weather | null;
+  /** Kept off the open games list: only people with the invite link can join. */
+  isPrivate?: boolean;
+  /** The host took you out of the waiting room, so you can't join again. */
+  removedMe?: boolean;
 };
 
 export const ActivityType = {
@@ -197,6 +201,8 @@ export const ActivityType = {
   WeatherStruck: 14,
   /** Route games: put a placed tile back on a discard pile; `stop` is the slot it left. */
   ReturnedTile: 15,
+  /** The host took this person out of the waiting room. */
+  Removed: 16,
 } as const;
 
 /**
@@ -238,6 +244,7 @@ export const ActionType = {
   StartGame: 8,
   ChooseTemplate: 9,
   ReturnTile: 10,
+  SetPrivacy: 11,
 } as const;
 
 export const GameState = {

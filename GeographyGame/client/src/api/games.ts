@@ -19,9 +19,11 @@ export function gamesApi(userId: string) {
       return games.map((game) => ({ ...game, lastActiveOn: parseUtc(game.lastActiveOn) }));
     },
 
-    /** A Grand Tour game needs a visa for the deck; the server refuses it otherwise. */
-    createGame: (tileSet: number, mode: GameMode = GameMode.GrandTour) =>
-      request<Game>("POST", `api/games/create/${tileSet}${mode === GameMode.FreePlay ? `?mode=${mode}` : ""}`, {}),
+    /** A Grand Tour game needs a visa for the deck; the server refuses it otherwise. A private game isn't listed as open. */
+    createGame: (tileSet: number, mode: GameMode = GameMode.GrandTour, isPrivate = false) => {
+      const query = [mode === GameMode.FreePlay ? `mode=${mode}` : "", isPrivate ? "private=true" : ""].filter(Boolean).join("&");
+      return request<Game>("POST", `api/games/create/${tileSet}${query ? `?${query}` : ""}`, {});
+    },
 
     /** `template` is required for a destination game (0-2), and must be left out of a continent game. */
     joinGame: (gameId: string, playerName: string, template?: number) =>
