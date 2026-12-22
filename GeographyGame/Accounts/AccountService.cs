@@ -9,8 +9,8 @@ internal static class AccountService
     /// <summary>Games listed as recent.</summary>
     private const int RecentGames = 30;
 
-    /// <summary>The player's account row, saved with their cookie name and the default colour if they have none yet.</summary>
-    public static async Task<Account> EnsureAccountAsync(ISqlContext db, Guid userId, string cookieName)
+    /// <summary>The player's account row, saved with no name and the default colour if they have none yet.</summary>
+    public static async Task<Account> EnsureAccountAsync(ISqlContext db, Guid userId)
     {
         var row = await db.Accounts.FindAsync(userId);
         if (row is not null)
@@ -21,7 +21,6 @@ internal static class AccountService
         row = new Account
         {
             Id = userId,
-            Name = cookieName.Length > 40 ? cookieName[..40] : cookieName,
             Color = AccountEndpoints.Colors[0],
             CreatedOn = DateTime.UtcNow,
         };

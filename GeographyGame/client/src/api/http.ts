@@ -21,20 +21,23 @@ async function toApiError(response: Response) {
   return new ApiError(response.status, message);
 }
 
+/**
+ * A call to the API. The browser signs it in with its session cookie, which is HttpOnly so no script here can read
+ * it; the page and the API share an origin (in development through Vite's proxy), so the cookie goes along.
+ */
 export async function request<T>(
   method: "GET" | "POST",
   path: string,
-  userId?: string,
   body?: object,
   extraHeaders?: Record<string, string>,
 ): Promise<T> {
   const headers: Record<string, string> = { ...extraHeaders };
-  if (userId) headers.Authorization = `Basic ${userId}`;
   if (body) headers["Content-Type"] = "application/json";
 
   const response = await fetch(`${apiServer}/${path}`, {
     method,
     headers,
+    credentials: "same-origin",
     body: body ? JSON.stringify(body) : undefined,
   });
 

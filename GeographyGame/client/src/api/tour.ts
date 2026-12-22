@@ -25,4 +25,4 @@ export type TourDeckView = {
   visa: boolean;
 };
 
-export const getTour = (userId: string) => request<{ decks: TourDeckView[] }>("GET", "api/tour", userId);
+export const getTour = () => request<{ decks: TourDeckView[] }>("GET", "api/tour");

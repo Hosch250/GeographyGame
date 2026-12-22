@@ -35,7 +35,7 @@ export default function useTour(userId: string | undefined) {
     if (!userId) return;
     const id = ++requestId.current;
     try {
-      const { decks } = await getTour(userId);
+      const { decks } = await getTour();
       if (id !== requestId.current) return;
       setViews(decks);
       setError(undefined);

@@ -26,10 +26,10 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
 COPY --from=server /app ./
 COPY --from=client /src/client/dist ./wwwroot
-# Container Apps ends HTTPS at its ingress: trust its X-Forwarded-Proto and X-Forwarded-For, so the HTTPS redirect
-# sees the original scheme and the account rate limits see each player's own address
-ENV ASPNETCORE_FORWARDEDHEADERS_ENABLED=true \
-    ASPNETCORE_HTTP_PORTS=8080
+# Container Apps ends HTTPS at its ingress: Program.cs trusts its X-Forwarded-Proto and the last X-Forwarded-For hop.
+# Don't set ASPNETCORE_FORWARDEDHEADERS_ENABLED as well: that adds a second pass, which would trust the hops a client
+# wrote itself and let it pick the address the rate limits count.
+ENV ASPNETCORE_HTTP_PORTS=8080
 EXPOSE 8080
 USER app
 ENTRYPOINT ["dotnet", "GeographyGame.dll"]

@@ -3,13 +3,14 @@ import { accountApi, type Account } from "../api/account";
 import { useUser } from "../user/userContext";
 
 /**
- * Loads the player's account and keeps it in step with this browser: an older browser's name is saved to the account,
- * and a browser signed up before it remembered usernames learns its own.
+ * Loads the player's account and keeps it in step with this browser: a name whose save didn't reach the account is saved,
+ * and the page learns the account's username if it doesn't have it yet.
  */
 export function useAccount() {
   const { me, switchTo } = useUser();
   const userId = me?.userId;
-  const api = useMemo(() => (userId ? accountApi(userId) : undefined), [userId]);
+  // a new api object for each player, so switching player loads the account again
+  const api = useMemo(() => (userId ? accountApi() : undefined), [userId]);
   const [account, setAccount] = useState<Account>();
   const [error, setError] = useState<string>();
   // bumped to load the account again: signing up keeps the player id, so `api` alone wouldn't change
@@ -31,7 +32,7 @@ export function useAccount() {
     };
   }, [api, loads]);
 
-  // names were once kept only in the browser: give the account this browser's name, once per load
+  // a name set here whose save failed: give it to the account, once per load
   const synced = useRef<Account>(undefined);
   useEffect(() => {
     if (!api || !account || !me || synced.current === account) return;

@@ -11,7 +11,8 @@ namespace GeographyGame;
 /// The account page's data and sign-in. Every player already has an account in all but name: their user id. A row
 /// is saved only when they open the page or change their profile, and stats come from the games they joined, so
 /// playing without ever signing up works as it always has. Signing up puts a username and password on the user id
-/// the browser already has, so its games come along; logging in elsewhere hands that browser the same user id.
+/// the browser already has, so its games come along; logging in elsewhere signs that browser in as the same user id.
+/// Signing up and logging in give the browser a new session (<see cref="Sessions"/>); logging out ends it.
 /// </summary>
 public static class AccountEndpoints
 {
@@ -37,18 +38,26 @@ public static class AccountEndpoints
         account.MapPost("/profile", UpdateProfileAsync);
 
         // the guest this browser plays as becomes the account, games and all
-        account.MapPost("/register", RegisterAsync).RequireRateLimiting(AccountRateLimits.Policy);
+        account.MapPost("/register", RegisterAsync).RequireRateLimiting(RateLimits.SignIn);
 
         // the browser then plays as the account's user id; games it played as a guest stay with that guest
-        account.MapPost("/login", LoginAsync).AllowAnonymous().RequireRateLimiting(AccountRateLimits.Policy);
+        account.MapPost("/login", LoginAsync).AllowAnonymous().RequireRateLimiting(RateLimits.SignIn);
 
-        account.MapPost("/password", ChangePasswordAsync).RequireRateLimiting(AccountRateLimits.Policy);
+        // signs other browsers out
+        account.MapPost("/password", ChangePasswordAsync).RequireRateLimiting(RateLimits.SignIn);
+
+        // the browser starts over as a new guest at its next /api/me
+        account.MapPost("/logout", async (HttpContext context, [FromServices] ISqlContext db) =>
+        {
+            await Sessions.EndAsync(context, db);
+            return Results.Ok(new { });
+        }).AllowAnonymous();
     }
 
     private static async Task<IResult> GetAccountAsync(HttpContext context, [FromServices] ISqlContext db, [FromServices] GameReviewCache reviews)
     {
         var userId = context.User.UserId();
-        var row = await AccountService.EnsureAccountAsync(db, userId, UserCookie.Name(context));
+        var row = await AccountService.EnsureAccountAsync(db, userId);
         return Results.Ok(await AccountService.BuildViewAsync(db, reviews, row));
     }
 
@@ -59,7 +68,7 @@ public static class AccountEndpoints
             throw new GameRuleException("Pick one of the offered colours");
         }
 
-        var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
+        var row = await AccountService.EnsureAccountAsync(db, context.User.UserId());
         // no name sent: a colour-only save, so the name stays as it is
         if (request.Name is not null)
         {
@@ -89,7 +98,7 @@ public static class AccountEndpoints
             return Problem(problem, StatusCodes.Status400BadRequest);
         }
 
-        var row = await AccountService.EnsureAccountAsync(db, context.User.UserId(), UserCookie.Name(context));
+        var row = await AccountService.EnsureAccountAsync(db, context.User.UserId());
         if (row.Username is not null)
         {
             return Problem($"You're already signed up as {row.Username}.", StatusCodes.Status409Conflict);
@@ -101,9 +110,13 @@ public static class AccountEndpoints
             return Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
         }
 
-        return await SignUpAsync(db, row, username, normalized, password)
-            ? Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, username))
-            : Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
+        if (!await SignUpAsync(db, row, username, normalized, password))
+        {
+            return Problem("That username is taken. Try another.", StatusCodes.Status409Conflict);
+        }
+
+        await Sessions.SwitchAsync(context, db, row.Id);
+        return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, username));
     }
 
     /// <summary>Puts the username and password on the account; false if someone took the name in the meantime.</summary>
@@ -129,7 +142,7 @@ public static class AccountEndpoints
         }
     }
 
-    private static async Task<IResult> LoginAsync([FromBody] AccountCredentials request, [FromServices] ISqlContext db)
+    private static async Task<IResult> LoginAsync([FromBody] AccountCredentials request, HttpContext context, [FromServices] ISqlContext db)
     {
         var normalized = (request.Username ?? string.Empty).Trim().ToUpperInvariant();
         var password = request.Password ?? string.Empty;
@@ -151,6 +164,7 @@ public static class AccountEndpoints
             await db.SaveChangesAsync();
         }
 
+        await Sessions.SwitchAsync(context, db, row.Id);
         return Results.Ok(new SignedInAccount(row.Id, row.Name, row.Color, row.Username!));
     }
 
@@ -174,6 +188,7 @@ public static class AccountEndpoints
 
         row.PasswordHash = Hasher.HashPassword(row, password);
         await db.SaveChangesAsync();
+        await Sessions.EndOthersAsync(context, db, row.Id);
         return Results.Ok(new { });
     }
 

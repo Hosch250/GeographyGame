@@ -201,16 +201,6 @@ test.describe("a member's account page", () => {
   });
 });
 
-test("a browser that signed up elsewhere learns its username", async ({ page, fake, playAs, cookieUser }) => {
-  // the cookie predates usernames: the account page brings it up to date
-  const marlo = fake.member("marlo", "correct horse 1");
-  await playAs({ ...marlo, username: undefined });
-  await page.goto("/account");
-
-  await expect(passport(page)).toContainText("Signed in as marlo");
-  await expect.poll(async () => (await cookieUser())?.username).toBe("marlo");
-});
-
 test("says so when the account can't be loaded", async ({ page, fake, playAs }) => {
   await playAs(fake.guest("Rowan"));
   fake.fail("GET", /^api\/account$/, 500, "The database is having a nap.");

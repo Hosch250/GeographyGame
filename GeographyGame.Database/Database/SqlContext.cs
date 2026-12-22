@@ -9,6 +9,7 @@ public interface ISqlContext
     DbSet<Game> Games { get; set; }
     DbSet<Feedback> Feedback { get; set; }
     DbSet<Account> Accounts { get; set; }
+    DbSet<Session> Sessions { get; set; }
 
     Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade Database { get; }
     Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
@@ -19,6 +20,7 @@ public class SqlContext(DbContextOptions<SqlContext> options) : DbContext(option
     public DbSet<Game> Games { get; set; }
     public DbSet<Feedback> Feedback { get; set; }
     public DbSet<Account> Accounts { get; set; }
+    public DbSet<Session> Sessions { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -38,6 +40,9 @@ public class SqlContext(DbContextOptions<SqlContext> options) : DbContext(option
         });
 
         modelBuilder.Entity<Account>(e => e.HasIndex(a => a.NormalizedUsername).IsUnique());
+
+        // a player's sessions, to end them all when the password changes
+        modelBuilder.Entity<Session>(e => e.HasIndex(s => s.UserId));
 
         modelBuilder.Entity<Feedback>(e =>
         {

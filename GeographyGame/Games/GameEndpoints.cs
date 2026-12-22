@@ -22,7 +22,7 @@ public static class GameEndpoints
             Results.Ok(await queries.GetJoinableGamesAsync(user.UserId())));
 
         // ?mode=1 starts a Free play game; a Grand Tour game (the default) needs a visa for the deck
-        games.MapPost("/create/{tileSet:int}", CreateAsync);
+        games.MapPost("/create/{tileSet:int}", CreateAsync).RequireRateLimiting(RateLimits.CreateGame);
 
         games.MapPost("/{gameId}/act/{eventType:int}", ActAsync);
     }
@@ -43,7 +43,9 @@ public static class GameEndpoints
         {
             (await Passport.LoadAsync(db, reviews, userId)).EnsureCanPlay(tileSet);
         }
-        var game = await gameManager.CreateGameAsync(tileSet, userId, UserCookie.Name(context), mode);
+        // the host's seat takes their account name; a guest who has never set one gets the default seat name
+        var name = (await db.Accounts.FindAsync(userId))?.Name ?? string.Empty;
+        var game = await gameManager.CreateGameAsync(tileSet, userId, name, mode);
 
         return Results.Ok(new NetworkGame(game, userId));
     }

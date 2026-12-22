@@ -1,5 +1,4 @@
 import type { BrowserContext, Route } from "@playwright/test";
-import { FAKE_API } from "../playwright.config";
 import type { AccountGame, AccountStamp } from "../src/api/account";
 import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
@@ -11,7 +10,11 @@ import { TOUR_TREE } from "./tourTree";
  * A stand-in for the GeographyGame API, answering the client's requests inside the browser. It keeps just enough state
  * for the pages under test, and answers with the shapes and messages of the real endpoints (AccountEndpoints.cs,
  * FeedbackEndpoints.cs, Program.cs). Tests seed it, drive the page, then check what it was sent through `calls`.
+ *
+ * Like the real API it answers on the page's own origin and knows the player by the `session` cookie (Sessions.cs): a
+ * random token it keeps in `sessions`, set by /api/me for a new guest and by signing up or in, and cleared on logging out.
  */
+export const SESSION_COOKIE = "session";
 
 export type FakeUser = {
   userId: string;
@@ -78,6 +81,10 @@ export class FakeApi {
   readonly feedback: (Omit<FeedbackItem, "createdOn" | "resolvedOn"> & { createdOn: string; resolvedOn: string | null })[] = [];
   /** Every request the page made, oldest first. */
   readonly calls: Call[] = [];
+  /** Session token to player id, as the Sessions table keeps them (hashed there). */
+  readonly sessions = new Map<string, string>();
+  private context?: BrowserContext;
+  private origin = "";
   reviewKey = "review-key";
   private failures: { method: string; path: RegExp; reply: Reply }[] = [];
   private nextFeedbackId = 1;
@@ -161,56 +168,86 @@ export class FakeApi {
     };
   }
 
-  /** Answers every request to the fake API host, and refuses every other outside host so nothing leaves the machine. */
-  async attach(context: BrowserContext) {
+  /**
+   * Answers the API paths of the page's own origin (`baseURL`), and refuses every other outside host so nothing leaves
+   * the machine.
+   */
+  async attach(context: BrowserContext, baseURL: string) {
+    this.context = context;
+    this.origin = new URL(baseURL).origin;
     await context.route(
-      (url) => url.hostname !== "127.0.0.1" && url.origin !== FAKE_API,
+      (url) => url.hostname !== "127.0.0.1",
       (route) => route.abort(),
     );
-    await context.route(`${FAKE_API}/**`, (route) => this.handle(route));
+    await context.route(
+      (url) => url.origin === this.origin && (url.pathname.startsWith("/api/") || url.pathname.startsWith("/gameHub")),
+      (route) => this.handle(route),
+    );
+  }
+
+  /** Signs this browser in as `user`, as if it had been here before: a session of theirs in the cookie. */
+  async signIn(user: FakeUser) {
+    const token = crypto.randomUUID();
+    this.sessions.set(token, user.userId);
+    await this.context!.addCookies([{ name: SESSION_COOKIE, value: token, url: this.origin, httpOnly: true, sameSite: "Strict" }]);
+  }
+
+  /** The player this browser's session cookie belongs to, if it has a live one. */
+  async signedIn(): Promise<FakeUser | undefined> {
+    const cookie = (await this.context!.cookies(this.origin)).find((c) => c.name === SESSION_COOKIE);
+    const userId = cookie && this.sessions.get(cookie.value);
+    return userId ? this.users.get(userId) : undefined;
+  }
+
+  private async signOut(token: string | undefined) {
+    if (token) this.sessions.delete(token);
+    await this.context!.clearCookies({ name: SESSION_COOKIE });
   }
 
   private async handle(route: Route) {
     const request = route.request();
-    const headers = {
-      "Access-Control-Allow-Origin": request.headers()["origin"] ?? "*",
-      "Access-Control-Allow-Headers": "Authorization, Content-Type, X-Review-Key",
-      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-      "Access-Control-Allow-Credentials": "true",
-    };
-    if (request.method() === "OPTIONS") {
-      await route.fulfill({ status: 204, headers });
-      return;
-    }
-
     const url = new URL(request.url());
     const path = url.pathname.slice(1);
-    const auth = request.headers()["authorization"];
-    const userId = auth?.startsWith("Basic ") ? auth.slice(6) : undefined;
+    const headers = await request.allHeaders();
+    const token = headers["cookie"]
+      ?.split(";")
+      .map((c) => c.trim().split("="))
+      .find(([name]) => name === SESSION_COOKIE)?.[1];
+    const userId = token ? this.sessions.get(token) : undefined;
     const body = request.postData() ? (JSON.parse(request.postData()!) as Record<string, unknown>) : undefined;
     this.calls.push({ method: request.method(), path, userId, body });
 
     const failure = this.failures.find((f) => f.method === request.method() && f.path.test(path));
-    const reply =
-      failure?.reply ??
-      this.answer(request.method(), path, url.searchParams, userId, body ?? {}, request.headers()["x-review-key"]);
-    await route.fulfill({ status: reply.status, headers, contentType: "application/json", body: JSON.stringify(reply.body) });
+    const reply = failure?.reply ?? (await this.answer(request.method(), path, url.searchParams, token, userId, body ?? {}, headers["x-review-key"]));
+    await route.fulfill({ status: reply.status, contentType: "application/json", body: JSON.stringify(reply.body) });
   }
 
-  private answer(
+  private async answer(
     method: string,
     path: string,
     query: URLSearchParams,
+    token: string | undefined,
     userId: string | undefined,
     body: Record<string, unknown>,
     reviewKey: string | undefined,
-  ): Reply {
+  ): Promise<Reply> {
     // the SignalR hub isn't faked: the page falls back to its own requests
     if (path.startsWith("gameHub")) return problem(404, "Not found");
 
+    // a cookie whose session has ended is refused, as SessionAuthenticationHandler does
+    if (token && !userId && path !== "api/me" && path !== "api/account/logout") return problem(401, "Unauthorized");
+
     if (method === "GET" && path === "api/me") {
+      const known = userId ? this.users.get(userId) : undefined;
+      if (known) return ok({ userId: known.userId, name: known.name, color: known.color, ...(known.username ? { username: known.username } : {}) });
       const user = this.guest();
-      return ok({ userId: user.userId, name: user.name });
+      await this.signIn(user);
+      return ok({ userId: user.userId, name: "" });
+    }
+
+    if (method === "POST" && path === "api/account/logout") {
+      await this.signOut(token);
+      return ok({});
     }
 
     if (path.startsWith("api/feedback/review")) return this.review(method, path, query, reviewKey);
@@ -220,7 +257,7 @@ export class FakeApi {
     const user = this.users.get(userId) ?? this.guest("", { userId });
     this.users.set(userId, user);
 
-    if (path.startsWith("api/account")) return this.account(method, path, user, body);
+    if (path.startsWith("api/account")) return this.account(method, path, token, user, body);
 
     if (method === "POST" && path === "api/feedback") {
       const id = this.nextFeedbackId++;
@@ -336,7 +373,7 @@ export class FakeApi {
     return `Win a game on ${names} to get a visa for ${deck.name}.`;
   }
 
-  private account(method: string, path: string, user: FakeUser, body: Record<string, unknown>): Reply {
+  private async account(method: string, path: string, token: string | undefined, user: FakeUser, body: Record<string, unknown>): Promise<Reply> {
     const signedIn = (u: FakeUser) => ({ userId: u.userId, name: u.name, color: u.color, username: u.username });
     const password = typeof body.password === "string" ? body.password : "";
     // the server's rules; of its common passwords, only "password" itself and its decorations
@@ -378,12 +415,17 @@ export class FakeApi {
       user.username = username;
       user.password = password;
       if (!user.name) user.name = username;
+      // a new session for the same player, as Sessions.SwitchAsync does
+      await this.signOut(token);
+      await this.signIn(user);
       return ok(signedIn(user));
     }
 
     if (method === "POST" && path === "api/account/login") {
       const account = this.byUsername(String(body.username ?? "").trim());
       if (!account || account.password !== password) return problem(401, "Wrong username or password.");
+      await this.signOut(token);
+      await this.signIn(account);
       return ok(signedIn(account));
     }
 
@@ -393,6 +435,8 @@ export class FakeApi {
       const weak = newPasswordProblem(password, user.username);
       if (weak) return problem(400, weak);
       user.password = password;
+      // other browsers' sessions end
+      for (const [other, id] of this.sessions) if (id === user.userId && other !== token) this.sessions.delete(other);
       return ok({});
     }
 

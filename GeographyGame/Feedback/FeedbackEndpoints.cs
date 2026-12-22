@@ -20,9 +20,9 @@ public static class FeedbackEndpoints
 
     public static void MapFeedback(this WebApplication app)
     {
-        app.MapPost("/api/feedback", SendAsync).RequireAuthorization();
+        app.MapPost("/api/feedback", SendAsync).RequireAuthorization().RequireRateLimiting(RateLimits.Feedback);
 
-        var review = app.MapGroup("/api/feedback/review").AddEndpointFilter<FeedbackReviewKeyFilter>();
+        var review = app.MapGroup("/api/feedback/review").AddEndpointFilter<FeedbackReviewKeyFilter>().RequireRateLimiting(RateLimits.Review);
 
         review.MapGet("/", ListAsync);
 

@@ -14,7 +14,7 @@ public class Account
     public const int PasswordMinLength = 10;
     public const int PasswordMaxLength = 128;
 
-    /// <summary>The user id the player's browsers send as their credential.</summary>
+    /// <summary>The player's user id: an identifier only; browsers sign in with a <see cref="Session"/>.</summary>
     public Guid Id { get; set; }
 
     [MaxLength(40)]

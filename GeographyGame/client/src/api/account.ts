@@ -43,7 +43,8 @@ const parseUtc = (value: string) => new Date(/(Z|[+-]\d\d:\d\d)$/.test(value) ? 
 /** The player to play as after signing up or logging in. */
 export type SignedIn = Me & { username: string; color: string };
 
-export function accountApi(userId: string) {
+/** The signed-in player's account calls; the session cookie says who that is. */
+export function accountApi() {
   return {
     async get(): Promise<Account> {
       type Raw = Omit<Account, "since" | "games" | "achievements"> & {
@@ -51,7 +52,7 @@ export function accountApi(userId: string) {
         achievements: RawAchievements;
         games: (Omit<AccountGame, "lastActiveOn"> & { lastActiveOn: string })[];
       };
-      const raw = await request<Raw>("GET", "api/account", userId);
+      const raw = await request<Raw>("GET", "api/account");
       return {
         ...raw,
         since: parseUtc(raw.since),
@@ -60,14 +61,16 @@ export function accountApi(userId: string) {
       };
     },
     saveProfile: (profile: { name?: string; color?: string }) =>
-      request<{ name: string; color: string }>("POST", "api/account/profile", userId, profile),
+      request<{ name: string; color: string }>("POST", "api/account/profile", profile),
     /** Puts a username and password on the guest this browser plays as, keeping its games. */
     register: (username: string, password: string) =>
-      request<SignedIn>("POST", "api/account/register", userId, { username, password }),
+      request<SignedIn>("POST", "api/account/register", { username, password }),
     /** The account those details open; this browser then plays as it. */
     login: (username: string, password: string) =>
-      request<SignedIn>("POST", "api/account/login", userId, { username, password }),
+      request<SignedIn>("POST", "api/account/login", { username, password }),
+    /** Ends this browser's session: it starts over as a new guest. */
+    logout: () => request<object>("POST", "api/account/logout", {}),
     changePassword: (current: string, password: string) =>
-      request<object>("POST", "api/account/password", userId, { current, password }),
+      request<object>("POST", "api/account/password", { current, password }),
   };
 }

@@ -20,7 +20,9 @@ test.describe("site header", () => {
     await page.goto("/");
 
     await expect(header(page).getByRole("link", { name: /Rowan/ })).toBeVisible();
-    expect(fake.callsTo("GET", "api/me")).toHaveLength(0);
+    // the session cookie names the player: no new guest is made
+    expect(fake.callsTo("GET", "api/me").map((c) => c.userId)).toContain(rowan.userId);
+    expect(fake.users.size).toBe(1);
     expect(fake.callsTo("GET", "api/games/joinable")[0].userId).toBe(rowan.userId);
   });
 

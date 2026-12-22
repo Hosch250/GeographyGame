@@ -30,11 +30,7 @@ export const parseEarned = (raw: RawEarned[]): AchievementEarned[] => raw.map((e
 
 export type RawAchievements = Omit<Achievements, "earned"> & { earned: RawEarned[] };
 
-export async function getGameAchievements(userId: string, gameId: string): Promise<GameAchievements> {
-  const raw = await request<{ earned: RawEarned[]; nearly: AchievementProgress | null }>(
-    "GET",
-    `api/games/${gameId}/achievements`,
-    userId,
-  );
+export async function getGameAchievements(gameId: string): Promise<GameAchievements> {
+  const raw = await request<{ earned: RawEarned[]; nearly: AchievementProgress | null }>("GET", `api/games/${gameId}/achievements`);
   return { earned: parseEarned(raw.earned), nearly: raw.nearly };
 }

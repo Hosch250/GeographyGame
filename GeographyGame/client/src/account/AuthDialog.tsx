@@ -99,13 +99,13 @@ export default function AuthDialog({
   const submit = async (ev: FormEvent) => {
     ev.preventDefault();
     if (busy || !ready || !me) return;
-    const api = accountApi(me.userId);
+    const api = accountApi();
     setBusy(true);
     setError(undefined);
     try {
       if (mode === "register") {
         const signed = await api.register(name, password);
-        // the server can't read this browser's name, so it falls back to the username: keep the name played under
+        // with no name on the account (its save never got there), the server falls back to the username: keep the name played under
         const kept = me.name.trim();
         if (kept && kept !== signed.name) {
           api.saveProfile({ name: kept }).catch(() => {

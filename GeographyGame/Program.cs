@@ -4,6 +4,7 @@ using GeographyGame.Database.Extensions;
 using GeographyGame.Games;
 using GeographyGame.SignalR;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.HttpOverrides;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -18,19 +19,32 @@ builder.Services.AddCors(options =>
             policy.WithOrigins(builder.Configuration.GetSection("Cors:Origins").Get<string[]>() ?? []);
             // X-Requested-With and X-SignalR-User-Agent are sent by the SignalR client during negotiation
             // X-Review-Key carries the feedback review key (FeedbackEndpoints)
-            policy.WithHeaders("Content-Type", "Authorization", "Content-Length", "X-Requested-With", "X-SignalR-User-Agent", FeedbackEndpoints.ReviewKeyHeader);
+            policy.WithHeaders("Content-Type", "Content-Length", "X-Requested-With", "X-SignalR-User-Agent", FeedbackEndpoints.ReviewKeyHeader);
             policy.WithMethods("OPTIONS", "GET", "POST", "PUT", "DELETE");
             policy.AllowCredentials();
         }
     );
 });
 
-builder.Services.AddAuthentication("BasicAuthentication")
-    .AddScheme<AuthenticationSchemeOptions, BasicAuthenticationHandler>("BasicAuthentication", options => { });
+// a browser signs in with its session cookie: see Sessions
+builder.Services.AddAuthentication(Sessions.Scheme)
+    .AddScheme<AuthenticationSchemeOptions, SessionAuthenticationHandler>(Sessions.Scheme, options => { });
 builder.Services.AddAuthorization();
 
+// Azure Container Apps' ingress is the only way in. It passes on the client's address and scheme in X-Forwarded-For
+// and X-Forwarded-Proto, so the rate limits count real clients, not the proxy. Its addresses aren't fixed, so no proxy
+// is listed as known; taking only the last hop means a client's own X-Forwarded-For is ignored, as the ingress adds the
+// real address after it.
+builder.Services.Configure<ForwardedHeadersOptions>(options =>
+{
+    options.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
+    options.KnownIPNetworks.Clear();
+    options.KnownProxies.Clear();
+    options.ForwardLimit = 1;
+});
+
 builder.Services.AddProblemDetails();
-builder.Services.AddAccountRateLimits();
+builder.Services.AddRateLimits();
 builder.Services.AddExceptionHandler<GameExceptionHandler>();
 
 builder.Services.AddDatabase(builder.Configuration);
@@ -43,6 +57,8 @@ builder.Services
 
 var app = builder.Build();
 
+app.UseForwardedHeaders();
+app.UseSecurityHeaders();
 app.UseExceptionHandler();
 
 if (!app.Environment.IsDevelopment())

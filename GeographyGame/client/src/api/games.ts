@@ -15,18 +15,17 @@ export function gamesApi(userId: string) {
       const games = await request<(Omit<JoinableGame, "lastActiveOn"> & { lastActiveOn: string })[]>(
         "GET",
         "api/games/joinable",
-        userId,
       );
       return games.map((game) => ({ ...game, lastActiveOn: parseUtc(game.lastActiveOn) }));
     },
 
     /** A Grand Tour game needs a visa for the deck; the server refuses it otherwise. */
     createGame: (tileSet: number, mode: GameMode = GameMode.GrandTour) =>
-      request<Game>("POST", `api/games/create/${tileSet}${mode === GameMode.FreePlay ? `?mode=${mode}` : ""}`, userId, {}),
+      request<Game>("POST", `api/games/create/${tileSet}${mode === GameMode.FreePlay ? `?mode=${mode}` : ""}`, {}),
 
     /** `template` is required for a destination game (0-2), and must be left out of a continent game. */
     joinGame: (gameId: string, playerName: string, template?: number) =>
-      request<Game>("POST", `api/games/${gameId}/act/${ActionTypes.PlayerJoin}`, userId, {
+      request<Game>("POST", `api/games/${gameId}/act/${ActionTypes.PlayerJoin}`, {
         id: userId,
         name: playerName,
         template: template ?? null,

@@ -5,11 +5,11 @@ import { ActionType, type DiscardTo, type DrawFrom, type Game } from "./types";
 /** Calls for the game page, bound to the current user. Adds the in-game actions to the lobby calls. */
 export function gameApi(userId: string) {
   const act = (gameId: string, type: number, body: object = {}) =>
-    request<Game>("POST", `api/games/${gameId}/act/${type}`, userId, body);
+    request<Game>("POST", `api/games/${gameId}/act/${type}`, body);
 
   return {
     ...gamesApi(userId),
-    getGame: (gameId: string) => request<Game>("GET", `api/games/${gameId}`, userId),
+    getGame: (gameId: string) => request<Game>("GET", `api/games/${gameId}`),
     leaveGame: (gameId: string) => act(gameId, ActionType.PlayerLeave, { id: userId }),
     changeName: (gameId: string, newName: string) => act(gameId, ActionType.ChangeName, { id: userId, newName }),
     startGame: (gameId: string) => act(gameId, ActionType.StartGame),

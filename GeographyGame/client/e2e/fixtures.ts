@@ -5,34 +5,31 @@ import { FakeApi, type FakeUser } from "./fakeApi";
 type Fixtures = {
   /** The fake API this test's browser talks to. */
   fake: FakeApi;
-  /** Plays as `user` in this browser, as if it had been here before (the `user` cookie). */
+  /** Plays as `user` in this browser, as if it had been here before (a session of theirs in the cookie). */
   playAs(user: FakeUser): Promise<void>;
-  /** Who the browser plays as now, from its cookie. */
+  /** Who the browser plays as now, by its session cookie, as the API would answer /api/me. */
   cookieUser(): Promise<Me | null>;
 };
 
 export const test = base.extend<Fixtures>({
   // every test gets one, used or not, so no page ever reaches a real server
   fake: [
-    async ({ context }, use) => {
+    async ({ context, baseURL }, use) => {
       const fake = new FakeApi();
-      await fake.attach(context);
+      await fake.attach(context, baseURL!);
       await use(fake);
     },
     { auto: true },
   ],
 
-  playAs: async ({ context, baseURL }, use) => {
-    await use(async (user) => {
-      const me: Me = { userId: user.userId, name: user.name, ...(user.username ? { username: user.username, color: user.color } : {}) };
-      await context.addCookies([{ name: "user", value: encodeURIComponent(JSON.stringify(me)), url: baseURL! }]);
-    });
+  playAs: async ({ fake }, use) => {
+    await use((user) => fake.signIn(user));
   },
 
-  cookieUser: async ({ context, baseURL }, use) => {
+  cookieUser: async ({ fake }, use) => {
     await use(async () => {
-      const cookie = (await context.cookies(baseURL)).find((c) => c.name === "user");
-      return cookie ? (JSON.parse(decodeURIComponent(cookie.value)) as Me) : null;
+      const user = await fake.signedIn();
+      return user ? { userId: user.userId, name: user.name, color: user.color, ...(user.username ? { username: user.username } : {}) } : null;
     });
   },
 

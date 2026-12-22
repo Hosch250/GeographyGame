@@ -27,7 +27,7 @@ export default function VisaOnWin({ game }: { game: Game }) {
   useEffect(() => {
     if (!won || !me || asked.current || localStorage.getItem(SEEN_KEY(game.id))) return;
     asked.current = true;
-    getTour(me.userId).then(
+    getTour().then(
       ({ decks }) => {
         localStorage.setItem(SEEN_KEY(game.id), "1");
         const tour = buildTour(decks);

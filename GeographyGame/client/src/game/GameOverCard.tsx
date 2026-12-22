@@ -34,7 +34,7 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
       return;
     }
     asked.current = true;
-    getGameAchievements(me.userId, game.id).then(
+    getGameAchievements(game.id).then(
       (loaded) => {
         localStorage.setItem(SEEN_KEY(game.id), "1");
         // nothing earned and nothing under way: no card

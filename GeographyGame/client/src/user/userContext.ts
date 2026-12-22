@@ -2,7 +2,7 @@ import { createContext, useContext } from "react";
 import type { Me } from "../api/types";
 
 export type UserContextValue = {
-  /** Undefined until the user has been loaded from the cookie or `/api/me`. */
+  /** Undefined until the user has been loaded from `/api/me`. */
   me: Me | undefined;
   setName(newName: string): void;
   setColor(color: string): void;

@@ -139,6 +139,28 @@ namespace GeographyGame.Migrations
                     b.ToTable("Games");
                 });
 
+            modelBuilder.Entity("GeographyGame.Database.Models.Session", b =>
+                {
+                    b.Property<string>("TokenHash")
+                        .HasMaxLength(64)
+                        .HasColumnType("nvarchar(64)");
+
+                    b.Property<DateTime>("CreatedOn")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime>("ExpiresOn")
+                        .HasColumnType("datetime2");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.HasKey("TokenHash");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("Sessions");
+                });
+
             modelBuilder.Entity("GeographyGame.Database.Models.Game", b =>
                 {
                     b.OwnsMany("GeographyGame.Database.Models.Event", "Events", b1 =>

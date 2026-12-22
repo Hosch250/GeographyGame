@@ -2,13 +2,13 @@ using GeographyGame.Database;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.AspNetCore.Mvc.Testing.Handlers;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using System.Net;
-using System.Net.Http.Headers;
 
 namespace GeographyGame.Tests;
 
@@ -42,19 +42,51 @@ public sealed class ApiFactory : WebApplicationFactory<Program>
         });
     }
 
+    /// <summary>The address test clients call: HTTPS, as the session cookie is only sent over it.</summary>
+    public static readonly Uri BaseAddress = new("https://localhost");
+
     /// <summary>
-    /// A client that plays as <paramref name="userId"/> (or sends no credential), from an address no other client
-    /// has used: the sign-in rate limit counts per address, so tests don't use up each other's tries.
+    /// A client that plays as <paramref name="userId"/> (or has no session), from an address no other client has
+    /// used: the sign-in rate limit counts per address, so tests don't use up each other's tries. It keeps the cookies
+    /// the API sets, as a browser would, so signing up or logging in switches its session.
     /// </summary>
-    public HttpClient Client(Guid? userId, string? address = null)
+    public HttpClient Client(Guid? userId, string? address = null) => ClientWithCookies(userId, address).Client;
+
+    /// <summary><see cref="Client"/>, with the cookies it holds, to look at its session token.</summary>
+    public (HttpClient Client, CookieContainer Cookies) ClientWithCookies(Guid? userId, string? address = null)
     {
-        var client = CreateClient();
+        var cookies = new CookieContainer();
         if (userId is { } id)
         {
-            client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Basic", id.ToString());
+            cookies.Add(BaseAddress, new Cookie(Sessions.CookieName, StartSession(id)) { Secure = true, HttpOnly = true });
         }
+        var client = CreateDefaultClient(BaseAddress, new CookieContainerHandler(cookies));
+        client.DefaultRequestHeaders.Add(ClientIpHeader, address ?? NewAddress());
+        return (client, cookies);
+    }
+
+    /// <summary>The session token in <paramref name="cookies"/>, or null.</summary>
+    public static string? SessionToken(CookieContainer cookies) => cookies.GetCookies(BaseAddress)[Sessions.CookieName]?.Value;
+
+    /// <summary>A client that keeps no cookies, so a test can read the Set-Cookie headers the API sends.</summary>
+    public HttpClient RawClient(string? address = null)
+    {
+        var client = CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = BaseAddress, HandleCookies = false });
         client.DefaultRequestHeaders.Add(ClientIpHeader, address ?? NewAddress());
         return client;
+    }
+
+    /// <summary>A session for <paramref name="userId"/>, as signing in would make: its token.</summary>
+    public string StartSession(Guid userId)
+    {
+        var token = Convert.ToHexString(System.Security.Cryptography.RandomNumberGenerator.GetBytes(32));
+        WithDatabase(async db =>
+        {
+            var now = DateTime.UtcNow;
+            db.Sessions.Add(new GeographyGame.Database.Models.Session { TokenHash = Sessions.Hash(token), UserId = userId, CreatedOn = now, ExpiresOn = now + Sessions.Lifetime });
+            await db.SaveChangesAsync();
+        }).GetAwaiter().GetResult();
+        return token;
     }
 
     public string NewAddress()

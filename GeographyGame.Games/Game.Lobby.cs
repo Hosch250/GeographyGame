@@ -48,7 +48,7 @@ public partial class Game
             Destination.SlotsFor(template);
         }
 
-        var name = string.IsNullOrWhiteSpace(ev.Name) ? $"<Player {Players.Count + 1}>" : ev.Name;
+        var name = SeatName(ev.Name, Players.Count + 1);
         Players.Add(new Player(ev.Id, name, new Tile?[RouteLength]) { Template = ev.Template, FillsAsItGoes = Route is not null });
     }
 
@@ -75,8 +75,22 @@ public partial class Game
             throw new GameRuleException("You are not in the game");
         }
 
-        var name = string.IsNullOrWhiteSpace(ev.NewName) ? $"<Player {index + 1}>" : ev.NewName;
-        Players[index] = Players[index] with { Name = name };
+        Players[index] = Players[index] with { Name = SeatName(ev.NewName, index + 1) };
+    }
+
+    /// <summary>The most characters a player's name in a game can have, as for account names.</summary>
+    public const int MaxNameLength = 40;
+
+    /// <summary>The name a seat shows: the one given, trimmed and cut to <see cref="MaxNameLength"/>, or "&lt;Player n&gt;".</summary>
+    private static string SeatName(string? name, int seat)
+    {
+        var trimmed = name?.Trim() ?? string.Empty;
+        if (trimmed.Length == 0)
+        {
+            return $"<Player {seat}>";
+        }
+
+        return trimmed.Length > MaxNameLength ? trimmed[..MaxNameLength] : trimmed;
     }
 
     internal void Handle(ChooseTemplateEvent ev)

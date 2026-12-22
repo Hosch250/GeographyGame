@@ -51,7 +51,7 @@ export default function FeedbackDialog({
     setSending("sending");
     setError(undefined);
     try {
-      await sendFeedback(me.userId, {
+      await sendFeedback({
         kind,
         message: message.trim(),
         name: me.name,

@@ -29,16 +29,14 @@ export type FeedbackStatus = "open" | "resolved" | "all";
 /** The server sends UTC timestamps without an offset; without a "Z" the browser would read them as local time. */
 const parseUtc = (value: string) => new Date(/(Z|[+-]\d\d:\d\d)$/.test(value) ? value : `${value}Z`);
 
-export const sendFeedback = (
-  userId: string,
-  note: { kind: FeedbackKind; message: string; name: string; page: string } & FeedbackContext,
-) => request<{ id: number }>("POST", "api/feedback", userId, note);
+export const sendFeedback = (note: { kind: FeedbackKind; message: string; name: string; page: string } & FeedbackContext) =>
+  request<{ id: number }>("POST", "api/feedback", note);
 
 /** The review calls, authorised by the review key (Feedback:ReviewKey on the server). */
 export function feedbackReviewApi(key: string) {
   const headers = { "X-Review-Key": key };
   const act = (id: number, action: "resolve" | "reopen" | "delete") =>
-    request<object>("POST", `api/feedback/review/${id}/${action}`, undefined, {}, headers);
+    request<object>("POST", `api/feedback/review/${id}/${action}`, {}, headers);
 
   return {
     async list(status: FeedbackStatus) {
@@ -46,7 +44,6 @@ export function feedbackReviewApi(key: string) {
       const result = await request<{ items: Raw[]; open: number; resolved: number }>(
         "GET",
         `api/feedback/review?status=${status}`,
-        undefined,
         undefined,
         headers,
       );

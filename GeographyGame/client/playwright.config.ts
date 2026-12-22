@@ -2,8 +2,6 @@ import { defineConfig, devices } from "@playwright/test";
 
 /** Its own port, so the tests never reuse a dev server that talks to the real API. */
 const PORT = 5310;
-/** The API the client is built against in the tests: e2e/fakeApi.ts answers every request to it in the browser. */
-export const FAKE_API = "http://api.test";
 
 export default defineConfig({
   testDir: "e2e",
@@ -28,7 +26,8 @@ export default defineConfig({
     url: `http://127.0.0.1:${PORT}`,
     reuseExistingServer: false,
     timeout: 120_000,
-    // environment variables win over .env files, so the client calls the fake API, never a real one
-    env: { VITE_API_SERVER: FAKE_API, VITE_MAPS_KEY: "" },
+    // environment variables win over .env files: the client calls its own origin, where e2e/fakeApi.ts answers in the
+    // browser, and the dev server passes nothing on to a real API
+    env: { VITE_API_SERVER: "", VITE_API_PROXY: "", VITE_MAPS_KEY: "" },
   },
 });
