@@ -19,7 +19,6 @@ Already built: Silk Road, Spice Route, Grand Tour of Europe, Orient Express, Cam
 
 | Deck | Route | Why it works |
 |---|---|---|
-| Hannibal's march | Carthage → Spain → the Alps → Italy | Compact, clear sections, a famous story. |
 | Alexander the Great | Pella → Egypt → Babylon → Persepolis → the Indus | Big sweep with natural sections. Siwa, Gaugamela and Samarkand are strong stops. |
 | The Hanseatic League | Lübeck, Bergen, Visby, Riga, Tallinn, Novgorod, Bruges, London | Mostly sea links, which transport tiles already handle. |
 | The Viking road east | Birka → Novgorod → Kyiv → Constantinople | River route ending at Byzantium; leads into the Byzantine deck. |
@@ -35,6 +34,7 @@ Already built: Silk Road, Spice Route, Grand Tour of Europe, Orient Express, Cam
 
 ### Trails
 
+- **Hannibal's march (218 BC):** Carthago Nova → the Pyrenees → the Rhône → the Alps → the Trebia. An army on foot that camped each night, so a trail, not a journey: its stages (Iberia, Gaul, the Alps, Italy) run in order, and the summit is a camp, where the army rested for two days.
 - **Oregon Trail:** Independence → Chimney Rock → South Pass → Oregon City.
 - **Klondike Gold Rush:** Seattle → Skagway → Chilkoot Pass → Dawson City.
 - **Via Francigena:** Canterbury → the Alps → Rome.

@@ -96,7 +96,12 @@ main { display: grid; place-items: start center; padding: 22px 12px 60px; overfl
 .lk { flex: none; height: 4px; border-radius: 2px; background: var(--ok); align-self: center; }
 .lk.no { background: repeating-linear-gradient(90deg, var(--bad) 0 4px, transparent 4px 8px); opacity: .7; }
 
-/* journey board: legs of days, joined by travel days */
+/* trail board: days of walks ending at a camp, tiles banded by stage */
+.tboard { display: flex; flex-direction: column; gap: 8px; }
+.stages { display: flex; gap: 14px; align-items: center; font: italic 700 13px Georgia, serif; color: var(--parch); }
+.stages span { display: flex; align-items: center; gap: 6px; }
+.stages i { width: 10px; height: 10px; border-radius: 3px; background: var(--lc); }
+.stages em { margin-left: auto; font: 600 11px "Segoe UI", system-ui, sans-serif; color: var(--muted); font-style: normal; }
 .board { display: flex; gap: 10px; align-items: flex-end; }
 .leg { display: flex; flex-direction: column; gap: 6px; }
 .leg-h { font: italic 700 13px Georgia, serif; color: var(--parch); display: flex; align-items: center; gap: 6px; white-space: nowrap; }
@@ -297,7 +302,7 @@ main { display: grid; place-items: start center; padding: 22px 12px 60px; overfl
 .btn { border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 800; font-size: 13px; background: var(--accent); color: #1b1405; }
 .btn.ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
 .mstop { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 10px; background: rgba(255,255,255,.03); font-size: 13.5px; }
-.mstop .n { color: var(--muted); width: 34px; font-size: 10.5px; font-weight: 800; }
+.mstop .n { color: var(--muted); width: 44px; font-size: 10.5px; font-weight: 800; }
 .mstop .nm { font: italic 700 14px Georgia, serif; }
 .mstop .md { color: var(--muted); font-size: 11.5px; margin-left: 4px; }
 .mstop .r { margin-left: auto; font-size: 11px; color: var(--muted); }
@@ -325,7 +330,7 @@ const MY0 = (-1.25 * Math.log(Math.tan(Math.PI / 4 + (0.4 * 84 * Math.PI) / 180)
 const P = ([lat, lon]) => [((lon + 180) / 360) * W, (-1.25 * Math.log(Math.tan(Math.PI / 4 + (0.4 * lat * Math.PI) / 180)) * W) / (2 * Math.PI) - MY0];
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
-/* ---------- deck 1: a journey on today's map ---------- */
+/* ---------- deck 1: a trail on today's map; LEGS are its stages ---------- */
 const LEGS = [
   { name: "Iberia", c: "#b5651d" },
   { name: "Gaul", c: "#6b8e23" },
@@ -333,75 +338,80 @@ const LEGS = [
   { name: "Italy", c: "#9b2d20" },
 ];
 const H = {
-  cn: { then: "Carthago Nova", now: "Cartagena, Spain", icon: "🏛️", at: [37.60, -0.99], leg: 0, gate: true,
+  cn: { then: "Carthago Nova", now: "Cartagena, Spain", icon: "🏛️", at: [37.60, -0.99], fit: "Start", leg: 0,
     text: "Founded by Hasdrubal around 227 BC as Carthage's capital in Iberia. Hannibal set out from here in late spring 218 BC with, by Polybius's count, about 90,000 foot and 12,000 horse, and some three dozen elephants.",
     src: "Polybius, Histories 3.35; Livy 21.21–23", today: "Spain" },
-  sil: { then: "The silver mines", now: "Near Cartagena, Spain", icon: "⛏️", at: [37.62, -0.85], leg: 0,
+  sil: { then: "The silver mines", now: "Near Cartagena, Spain", icon: "⛏️", at: [37.62, -0.85], fit: "Walk", leg: 0,
     text: "Iberian silver paid for the war. Pliny says one mine, Baebelo, yielded Hannibal 300 pounds of silver a day.",
     debated: ["Somewhere in the hills around Carthago Nova; Baebelo itself has not been identified for certain."], src: "Pliny, Natural History 33.97", today: "Spain" },
-  sag: { then: "Saguntum", now: "Sagunto, Spain", icon: "🏰", at: [39.68, -0.27], leg: 0,
+  sag: { then: "Saguntum", now: "Sagunto, Spain", icon: "🏰", at: [39.68, -0.27], fit: "Walk", leg: 0,
     text: "A city allied to Rome. Hannibal took it in 219 BC after an eight-month siege, and Rome treated its fall as the cause of the war. In 218 BC the army marched past its ruins on the way north.",
     src: "Livy 21.7–15", today: "Spain" },
-  ebr: { then: "Crossing the Iberus", now: "The Ebro, Spain", icon: "🌊", at: [40.81, 0.52], leg: 0, gate: true,
+  ebr: { then: "Crossing the Iberus", now: "The Ebro, Spain", icon: "🌊", at: [40.81, 0.52], fit: "Walk", leg: 0,
     text: "In 226 BC Carthage had agreed not to cross the Iberus (the Ebro) in arms. Hannibal crossed it in 218 BC and was at war with Rome.",
     debated: ["The crossing point is unknown. Near Tortosa, close to the mouth, is a common guess."], src: "Polybius 3.27, 3.35", today: "Spain" },
-  pyr: { then: "Over the Pyrenees", now: "Pyrenees, Spain–France", icon: "🥾", at: [42.47, 2.86], travel: true, leg: 0,
+  han: { then: "Hanno's camp", now: "Catalonia, Spain", icon: "⛺", at: [41.75, 1.6], fit: "Camp", leg: 0,
+    text: "North of the Ebro the army fought its way through the hill tribes. Hannibal left Hanno here with 10,000 foot and 1,000 horse to hold the country, along with the heavy baggage.",
+    debated: ["Polybius names the region, between the Ebro and the Pyrenees, but not the camp."], src: "Polybius 3.35", today: "Spain" },
+  pyr: { then: "Over the Pyrenees", now: "Pyrenees, Spain–France", icon: "🥾", at: [42.47, 2.86], fit: "Walk", leg: 0,
     text: "Hannibal left part of his army behind to hold Iberia and crossed the Pyrenees.",
     debated: ["The pass is unknown; the Col du Perthus, on the coast road, is the usual guess."], src: "Polybius 3.35; Livy 21.23", today: "France" },
-  rus: { then: "Ruscino", now: "Near Perpignan, France", icon: "⛺", at: [42.72, 2.93], leg: 1, gate: true,
-    text: "Gallic chiefs gathered at Ruscino, armed, ready to bar the way. Hannibal met them, gave gifts, and they let the army through in peace.",
+  ili: { then: "Iliberris", now: "Elne, France", icon: "⛺", at: [42.6, 2.97], fit: "Camp", leg: 1,
+    text: "Over the mountains the army camped at Iliberris, a few miles from Ruscino, where the Gauls had gathered in arms.",
     src: "Livy 21.24", today: "France" },
-  rho: { then: "Crossing the Rhodanus", now: "The Rhône, France", icon: "🐘", at: [43.95, 4.75], leg: 1,
+  rus: { then: "Ruscino", now: "Near Perpignan, France", icon: "🤝", at: [42.72, 2.93], fit: "Walk", leg: 1,
+    text: "Gallic chiefs gathered at Ruscino, armed, ready to bar the way. Hannibal, camped at Iliberris, asked to meet them, gave gifts, and they let the army through in peace.",
+    src: "Livy 21.24", today: "France" },
+  rho: { then: "Crossing the Rhodanus", now: "The Rhône, France", icon: "🐘", at: [43.95, 4.75], fit: "Walk", leg: 1,
     text: "The army crossed the Rhône in boats and dugouts while Volcae warriors waited on the far bank. The elephants went over on rafts covered with earth, so they would think they were still on land.",
     debated: ["Polybius puts the crossing about four days' march from the sea.", "Candidates run from Fourques, near Arles, to Roquemaure, above Avignon."],
     cands: [[43.69, 4.61], [44.05, 4.78]], src: "Polybius 3.42–46; Livy 21.26–28", today: "France" },
-  isl: { then: "The Island", now: "Rhône–Isère, France", icon: "🏞️", at: [45.0, 4.87], leg: 1, gate: true,
+  isl: { then: "The Island", now: "Rhône–Isère, France", icon: "🏞️", at: [45.0, 4.87], fit: "Camp", leg: 1,
     text: "Polybius's 'Island' was the land between the Rhône and a river joining it, most likely the Isère. Hannibal settled a quarrel between two brothers here and was given food, arms and warm clothing for the climb.",
     debated: ["Most identify the river as the Isère; some prefer the Aygues."], src: "Polybius 3.49", today: "France" },
-  asc: { then: "Into the mountains", now: "French Alps", icon: "⛰️", at: [45.2, 6.0], travel: true, leg: 1,
+  asc: { then: "Into the mountains", now: "French Alps", icon: "⛰️", at: [45.2, 6.0], fit: "Walk", leg: 1,
     text: "Up a river valley into the Alps. Which valley depends on which pass you believe.", src: "Polybius 3.50", today: "France" },
-  amb: { then: "Ambush in the gorge", now: "French Alps", icon: "⚔️", at: [45.3, 6.4], leg: 2,
+  amb: { then: "Ambush in the gorge", now: "French Alps", icon: "⚔️", at: [45.3, 6.4], fit: "Walk", leg: 2,
     text: "The Allobroges held the heights above a narrow pass and attacked the column. Pack animals and men fell from the path before Hannibal cleared the ridge.",
     debated: ["The gorge depends on the route: the Arc, the Isère and the Durance valleys all have backers."], src: "Polybius 3.50–51", today: "France" },
-  top: { then: "The summit", now: "Alpine pass, France–Italy", icon: "🏔️", at: [45.1, 6.95], leg: 2,
-    text: "Hannibal reached the top on the ninth day and rested his army for two. Snow was already lying on the pass. He showed his men the plains of the Po below to give them heart.",
+  top: { then: "The summit", now: "Alpine pass, France–Italy", icon: "🏔️", at: [45.1, 6.95], fit: "Camp", leg: 2,
+    text: "Hannibal reached the top on the ninth day and camped there for two days to rest the army. Snow was already lying on the pass. He showed his men the plains of the Po below to give them heart.",
     debated: ["Which pass it was is one of history's oldest arguments.", "Col de la Traversette, Col du Clapier, Mont Cenis and the Little St Bernard all have backers."],
     cands: [[44.70, 7.05], [45.23, 6.93], [45.25, 6.90], [45.68, 6.88]], src: "Polybius 3.53–54; Livy 21.35", today: "France" },
-  roc: { then: "Splitting the rock", now: "Italian side of the Alps", icon: "🔥", at: [45.0, 7.15], leg: 2, gate: true,
+  roc: { then: "Splitting the rock", now: "Italian side of the Alps", icon: "🔥", at: [45.0, 7.15], fit: "Walk", leg: 2,
     text: "On the way down a landslip had swept away the path. Livy says the men lit fires against the rock and split it with vinegar. Polybius says only that they cut a new path along the cliff.",
     debated: ["Located by whichever pass is right."], src: "Livy 21.37; Polybius 3.54–55", today: "Italy" },
   snow: { then: "Early snow", now: "", icon: "❄️", weather: true,
-    text: "Weather tile. Snow had already settled on the pass when the army arrived, near the setting of the Pleiades in late autumn. It locks day 8 for everyone until the next turn of whoever drew it.", src: "Polybius 3.54" },
-  dwn: { then: "Down to the Po", now: "Piedmont, Italy", icon: "🥾", at: [45.0, 7.45], travel: true, leg: 2,
+    text: "Weather tile. Snow had already settled on the pass when the army arrived, near the setting of the Pleiades in late autumn. It locks day 4 for everyone until the next turn of whoever drew it.", src: "Polybius 3.54" },
+  dwn: { then: "Down to the Po", now: "Piedmont, Italy", icon: "🥾", at: [45.0, 7.45], fit: "Walk", leg: 2,
     text: "The army that came down was, by Polybius's count, 12,000 African and 8,000 Iberian foot and 6,000 horse: a fraction of what had left Carthago Nova.", src: "Polybius 3.56", today: "Italy" },
-  tau: { then: "Taurasia", now: "Turin, Italy", icon: "🏰", at: [45.07, 7.69], leg: 3, gate: true,
+  tau: { then: "Taurasia", now: "Turin, Italy", icon: "🏰", at: [45.07, 7.69], fit: "Camp", leg: 3,
     text: "The chief town of the Taurini. They would not ally with Hannibal, and he took the town after a three-day siege.",
     debated: ["Usually placed at or near Turin."], src: "Polybius 3.60; Livy 21.39", today: "Italy" },
-  tic: { then: "The Ticinus", now: "The Ticino, near Pavia", icon: "🐎", at: [45.18, 8.97], leg: 3,
+  tic: { then: "The Ticinus", now: "The Ticino, near Pavia", icon: "🐎", at: [45.18, 8.97], fit: "Walk", leg: 3,
     text: "The first battle in Italy, late in 218 BC: a cavalry clash near the Ticino. The consul Publius Scipio was wounded; tradition says his son, the future Scipio Africanus, saved him.",
     debated: ["The battlefield is not known exactly; it was west of the Ticino, near its meeting with the Po."], src: "Polybius 3.64–65; Livy 21.46", today: "Italy" },
-  tre: { then: "The Trebia", now: "The Trebbia, near Piacenza", icon: "❄️", at: [45.03, 9.58], leg: 3,
+  tre: { then: "The Trebia", now: "The Trebbia, near Piacenza", icon: "❄️", at: [45.03, 9.58], fit: "Finish", leg: 3,
     text: "In December 218 BC, around the winter solstice, Hannibal lured the Romans across the icy, swollen Trebia on a snowy morning and beat them. About 10,000 legionaries broke through and escaped to Placentia.",
     src: "Polybius 3.70–74; Livy 21.52–56", today: "Italy" },
-  pla: { then: "Placentia", now: "Piacenza, Italy", icon: "🧱", at: [45.05, 9.69], leg: 3,
+  pla: { then: "Placentia", now: "Piacenza, Italy", icon: "🧱", at: [45.05, 9.69], fit: "Walk", leg: 3,
     text: "A Roman colony founded that same year, 218 BC, on the Po. The survivors of the Trebia sheltered behind its walls.",
     src: "Polybius 3.40, 3.74", today: "Italy" },
 };
-/* the journey's slots: each leg has a split day and a full day; travel days join the legs */
+/* the trail's slots: each day walks and ends at a camp; a place can't come before one from an earlier stage */
 const JSLOTS = [
-  { day: 1, k: "Full", leg: 0, t: "cn" }, { day: 2, k: "Am", leg: 0, t: "sag" }, { day: 2, k: "Pm", leg: 0, t: "ebr" },
-  { day: 3, k: "Travel", leg: 0, t: "pyr" },
-  { day: 4, k: "Am", leg: 1, t: "rus" }, { day: 4, k: "Pm", leg: 1, t: "rho" }, { day: 5, k: "Full", leg: 1, t: "isl" },
-  { day: 6, k: "Travel", leg: 1, t: "asc" },
-  { day: 7, k: "Am", leg: 2, t: "amb" }, { day: 7, k: "Pm", leg: 2, t: null }, { day: 8, k: "Full", leg: 2, t: null, snow: true },
-  { day: 9, k: "Travel", leg: 2, t: null },
-  { day: 10, k: "Am", leg: 3, t: null }, { day: 10, k: "Pm", leg: 3, t: "tic" }, { day: 11, k: "Full", leg: 3, t: null },
+  { day: 1, k: "Start", t: "cn" }, { day: 1, k: "Walk", t: "sag" }, { day: 1, k: "Walk", t: "ebr" }, { day: 1, k: "Camp", t: "han" },
+  { day: 2, k: "Walk", t: "pyr" }, { day: 2, k: "Camp", t: "ili" },
+  { day: 3, k: "Walk", t: "rus" }, { day: 3, k: "Walk", t: "rho" }, { day: 3, k: "Camp", t: "isl" },
+  { day: 4, k: "Walk", t: "asc" }, { day: 4, k: "Walk", t: "amb" }, { day: 4, k: "Camp", t: null, snow: true },
+  { day: 5, k: "Walk", t: null }, { day: 5, k: "Walk", t: null }, { day: 5, k: "Camp", t: null },
+  { day: 6, k: "Walk", t: "tic" }, { day: 6, k: "Finish", t: null },
 ];
 
 /* ---------- deck 2: a city as it was ---------- */
 /* schematic plan coordinates (0–100 across, 0–64 down), not a survey */
 const PO = {
-  mar: { then: "Porta Marina", now: "The sea gate", icon: "🚪", xy: [8, 38], kind: "AM only", gate: true,
+  mar: { then: "Porta Marina", now: "The sea gate", icon: "🚪", xy: [8, 38], kind: "AM only",
     text: "The steep western gate, facing the sea and the harbour. Visitors still enter Pompeii here.", src: "" },
   for: { then: "The Forum", now: "Excavated", icon: "🏛️", xy: [19, 45], kind: "Full day",
     text: "The civic heart: temples, the basilica, the market hall and the voting hall around a long paved square. In AD 79 parts of it were still being repaired after the earthquake of 62.", src: "" },
@@ -491,13 +501,13 @@ const linkedE = (a, b) => { const sa = SEAS[a], sb = SEAS[b]; if (sa) return sa[
 /* ---------- screens ---------- */
 const DECKS = [
   { key: "tree", label: "Grand Tour · Then" },
-  { key: "journey", label: "Journey · Hannibal's march" },
+  { key: "journey", label: "Trail · Hannibal's march" },
   { key: "city", label: "City · Pompeii" },
   { key: "empire", label: "Empire · Rome" },
 ];
 const NOTES = {
   tree: "<b>The Grand Tour, in the past.</b> The same tree as today, with a <b>Now / Then</b> switch. Under <b>Then</b>, each continent opens on its own history: <b>empires</b> stand where countries stand today, and cities as they were, trails and journeys hang under them, so a win on Japan's old provinces gives the visa for Edo and the Tōkaidō. The usual visa rules apply, and a planned empire passes its visa down, as planned countries do now. About a hundred decks, three of them in this mockup. A <b>?</b> badge marks a deck whose sources are thin. Try the <b>Timeline</b> in place of the map.",
-  journey: "<b>A historical journey on today's map: Hannibal's march, 218 BC.</b> It is an ordinary journey deck (legs of days joined by travel days, plus a weather tile), with history in place of modern facts. Tiles lead with the ancient name and give today's name underneath. A dashed <b>?</b> marks a place whose location historians debate; on the map it's a dashed ring, with the candidates as small circles. <b>Early snow</b> has locked day 8. The Chronicle tells the story as legs fill. Click any tile or map marker to open its Guidebook entry. Use <b>Then / Now</b> to switch the map labels.",
+  journey: "<b>A historical trail on today's map: Hannibal's march, 218 BC.</b> It is an ordinary trail deck: days of walks that end at a camp, from the start at Carthago Nova to the finish at the Trebia, with stages that run in order (a place can't come before one from an earlier stage) and a weather tile. History replaces modern facts. Tiles lead with the ancient name and give today's name underneath. A dashed <b>?</b> marks a place whose location historians debate; on the map it's a dashed ring, with the candidates as small circles. <b>Early snow</b> has locked day 4. The Chronicle tells the story as stages fill. Click any tile or map marker to open its Guidebook entry. Use <b>Then / Now</b> to switch the map labels.",
   city: "<b>A city as it was: Pompeii, AD 79.</b> A destination deck with mornings, afternoons and full days, drawn on a schematic plan of the town. There is no modern basemap for an ancient city; the plan is the map. Places keep the usual AM-only and PM-only rules, here from Roman habits: the market in the morning, the baths in the afternoon. Click a place for its entry.",
   empire: "<b>An empire with its old borders: the Roman Empire, AD 117.</b> A continent-style swap game: ten provinces that border each other, with seas and the Danube as links. The map is drawn like a Roman road map: modern coastlines with the provinces as seats joined by their borders, until vetted province outlines exist. Trajan's last conquests (Armenia, Mesopotamia) carry a note. Click a province for its entry.",
 };
@@ -531,7 +541,7 @@ function landPaths(cls = "land") { return Object.values(SHAPES).map((d) => `<pat
 function journeyMap(vb, pxw) {
   const u = +vb.split(" ")[2] / pxw;
   const placed = JSLOTS.filter((s) => s.t).map((s) => s.t);
-  const order = ["cn", "sag", "ebr", "pyr", "rus", "rho", "isl", "asc", "amb", "top", "roc", "dwn", "tau", "tic", "tre", "pla"];
+  const order = ["cn", "sag", "ebr", "han", "pyr", "ili", "rus", "rho", "isl", "asc", "amb", "top", "roc", "dwn", "tau", "tic", "tre"];
   const pts = order.map((k) => P(H[k].at));
   const done = order.slice(0, order.indexOf("amb") + 1).map((k) => P(H[k].at));
   let s = `<svg class="map old" viewBox="${vb}" preserveAspectRatio="xMidYMid slice"><rect class="sea" x="0" y="0" width="2000" height="1002"/>${landPaths()}`;
@@ -543,10 +553,10 @@ function journeyMap(vb, pxw) {
     s += `<g class="mk ${isPlaced ? "placed" : ""} ${hand ? "hand" : ""}" data-open="${k}">`;
     if (t.debated) s += `<circle class="deb" cx="${x}" cy="${y}" r="${(t.cands ? 16 : 11) * u}"/>`;
     for (const c of t.cands || []) { const [cx, cy] = P(c); s += `<circle class="cand" cx="${cx}" cy="${cy}" r="${3 * u}"/>`; }
-    s += `<circle class="dot" cx="${x}" cy="${y}" r="${(t.travel ? 3.5 : 5.5) * u}"/>`;
+    s += `<circle class="dot" cx="${x}" cy="${y}" r="${(t.fit === "Walk" ? 4 : 5.5) * u}"/>`;
     const fs = (S.view === "phone" ? 10 : 12.5) * u;
-    const left = k === "isl", below = k === "top" || k === "pla";
-    if (!t.travel && (isPlaced || hand || k === "pla")) s += `<text x="${x + (left ? -8 : 8) * u}" y="${y + (below ? 16 : -6) * u}" text-anchor="${left ? "end" : "start"}" style="font-size:${fs}px;stroke-width:${fs * 0.28}px">${esc(lbl)}</text>`;
+    const left = k === "isl" || k === "ili", below = k === "top" || k === "tre";
+    if ((t.fit !== "Walk" || k === "sag" || k === "rho" || k === "amb" || k === "tic") && (isPlaced || hand || k === "tre")) s += `<text x="${x + (left ? -8 : 8) * u}" y="${y + (below ? 16 : -6) * u}" text-anchor="${left ? "end" : "start"}" style="font-size:${fs}px;stroke-width:${fs * 0.28}px">${esc(lbl)}</text>`;
     s += `</g>`;
   }
   return s + `</svg>`;
@@ -588,22 +598,15 @@ function cityMap(vb = "-14 -8 150 91.4", pxw = 1280) {
 
 /* ---------- boards ---------- */
 function journeyBoard(w) {
-  let s = `<div class="board">`;
-  LEGS.forEach((leg, li) => {
-    const slots = JSLOTS.filter((x) => x.leg === li && x.k !== "Travel");
-    const days = [...new Set(slots.map((x) => x.day))];
-    s += `<div class="leg" style="--lc:${leg.c}"><div class="leg-h"><i></i>${leg.name}</div><div class="days">`;
-    for (const d of days) {
-      const ds = slots.filter((x) => x.day === d), snow = ds.some((x) => x.snow);
-      s += `<div class="day ${snow ? "snow" : ""}"><span class="dn">${snow ? "❄ " : ""}DAY ${d}</span><div class="halves">`;
-      for (const x of ds) s += x.t ? tileHTML(x.t, x.k === "Full" ? w : w * 0.82, { n: x.k === "Full" ? "" : x.k.toUpperCase() }) : tileHTML(null, x.k === "Full" ? w : w * 0.82, { label: snow ? "❄<br>Snowed in" : x.k === "Full" ? "Full day" : x.k === "Am" ? "Morning" : "Afternoon", cls: snow ? "locked" : x.leg === 2 && x.k === "Pm" ? "target" : "" });
-      s += `</div></div>`;
-    }
+  const days = [...new Set(JSLOTS.map((x) => x.day))];
+  let s = `<div class="tboard"><div class="stages">${LEGS.map((l) => `<span style="--lc:${l.c}"><i></i>${l.name}</span>`).join("")}<em>Stages run in order: no place before one from an earlier stage</em></div><div class="board">`;
+  for (const d of days) {
+    const ds = JSLOTS.filter((x) => x.day === d), snow = ds.some((x) => x.snow);
+    s += `<div class="day ${snow ? "snow" : ""}"><span class="dn">${snow ? "❄ " : ""}DAY ${d}</span><div class="halves">`;
+    for (const x of ds) s += x.t ? tileHTML(x.t, x.k === "Camp" ? w : w * 0.86, { n: x.k.toUpperCase() }) : tileHTML(null, x.k === "Camp" ? w : w * 0.86, { label: snow ? "❄<br>Snowed in" : x.k, cls: snow ? "locked" : "" });
     s += `</div></div>`;
-    const tr = JSLOTS.find((x) => x.leg === li && x.k === "Travel");
-    if (tr) s += `<div class="leg"><div class="leg-h" style="color:var(--muted);font-size:11px">day ${tr.day}</div>${tr.t ? tileHTML(tr.t, w * 0.82, { n: "" }) : tileHTML(null, w * 0.82, { label: "Travel day" })}</div>`;
-  });
-  return s + `</div>`;
+  }
+  return s + `</div></div>`;
 }
 function cityBoard(w) {
   return `<div class="cboard">${CDAYS.map((d) => `<div class="cday"><span class="dn">DAY ${d.d}</span><div class="halves" style="display:flex;gap:4px">${d.slots.map((x) => x.t ? tileHTML(x.t, x.k === "Full" ? w * 1.2 : w, { n: x.k === "Full" ? "FULL" : x.k.toUpperCase(), band: "Pompeii", foot: PO[x.t].kind }) : tileHTML(null, x.k === "Full" ? w * 1.2 : w, { label: x.k === "Full" ? "Full day" : x.k === "Am" ? "Morning" : "Afternoon", cls: d.d === 3 && x.k === "Pm" ? "target" : "" })).join("")}</div></div>`).join("")}</div>`;
@@ -618,7 +621,7 @@ function empireRow(w) {
 function guidebook(view) {
   const id = S.open; if (!id) return "";
   let title, now, then, deb = null, src = "", facts = [], today = null;
-  if (H[id]) { const t = H[id]; title = t.then; now = t.now ? `Now: ${t.now}` : "A weather tile"; then = t.text; deb = t.debated; src = t.src; today = t.today; facts = [["Year", "218 BC"], ["Leg", t.leg != null ? LEGS[t.leg].name : "Any"], ["Kind", t.travel ? "Travel day" : t.weather ? "Weather" : t.gate ? "Gateway" : "Stop"]]; }
+  if (H[id]) { const t = H[id]; title = t.then; now = t.now ? `Now: ${t.now}` : "A weather tile"; then = t.text; deb = t.debated; src = t.src; today = t.today; facts = [["Year", "218 BC"], ["Stage", t.leg != null ? LEGS[t.leg].name : "Any"], ["Kind", t.weather ? "Weather" : t.fit]]; }
   else if (PO[id]) { const t = PO[id]; title = t.then; now = "Pompeii, AD 79"; then = t.text; src = t.src; facts = [["Year", "AD 79"], ["Fits", t.kind]]; today = "Italy"; }
   else if (SEAS[id]) { const t = SEAS[id]; title = t[0]; now = "A link tile"; then = `Links ${t[1].map((c) => PR[c][0]).join(", ")}.`; facts = [["Year", "AD 117"]]; }
   else { const p = PR[id]; title = p[0]; now = `Now: ${p[3]}`; then = `${p[4] ? p[4] + ". " : ""}History entry to be written: the province in AD 117, who governed it, its legions and its roads.`; facts = [["Year", "AD 117"], ["Seat", p[2] || "Unsettled"], ["Borders", BORDERS.filter((b) => b.includes(id)).map((b) => PR[b[0] === id ? b[1] : b[0]][0]).join(", ")]]; if (p[4]) deb = [p[4]]; today = p[3].split(/,| and /)[0]; }
@@ -640,17 +643,17 @@ function chrome(title, era, kind) {
     <div class="seg"><button class="${S.names === "then" ? "on" : ""}" data-names="then">Then</button><button class="${S.names === "now" ? "on" : ""}" data-names="now">Now</button></div><span class="icon-btn">📖</span></div>`;
 }
 function desktopJourney() {
-  return `<div class="desk">${journeyMap("970 352 160 97.5", 1280)}${chrome("Hannibal's march", "218 BC", "Journey")}
+  return `<div class="desk">${journeyMap("970 352 160 97.5", 1280)}${chrome("Hannibal's march", "218 BC", "Trail")}
     <div class="d-status"><span class="pill turn">Your turn · place or discard</span></div>
     <div class="d-right">
       <div class="glass"><div class="panel-h">Draw <span style="display:flex;gap:4px">${players(0)}</span></div><div class="piles">${tileHTML(null, 50, { cls: "back" }).replace("tile empty", "tile back")}${tileHTML("tre", 50)}${tileHTML("sil", 50)}${tileHTML("snow", 50)}</div>
-        <div class="hand-row">${tileHTML("top", 78, { cls: "in-hand" })}<div class="hint">In hand: <b>The summit</b>. It fits day 8, but <b>Early snow</b> has locked day 8 until Ben's next turn. Hold it in the afternoon of day 7? No: the summit is a full day. Discard, or wait out the snow by discarding something else.</div></div></div>
+        <div class="hand-row">${tileHTML("top", 78, { cls: "in-hand" })}<div class="hint">In hand: <b>The summit</b>, a camp. It fits day 4's camp after the ambush, but <b>Early snow</b> has locked day 4 until Ben's next turn. Keep it and discard something else to wait out the snow.</div></div></div>
       <div class="glass"><div class="panel-h">Chronicle</div><ul class="feed">
-        <li class="story"><b>Gaul is done.</b> “The elephants went over on rafts covered with earth…” You crossed the Rhône and reached the Island.</li>
-        <li><i class="av" style="--pc:#4fd1c5">B</i><span><b>Ben</b> drew <b>Early snow</b>: day 8 is locked</span></li>
+        <li class="story"><b>Gaul is done.</b> “The elephants went over on rafts covered with earth…” You crossed the Rhône and camped on the Island.</li>
+        <li><i class="av" style="--pc:#4fd1c5">B</i><span><b>Ben</b> drew <b>Early snow</b>: day 4 is locked</span></li>
         <li><i class="av" style="--pc:#f687b3">C</i><span><b>Chloe</b> took Saguntum from a pile</span></li></ul></div>
     </div>
-    <div class="glass d-dock">${journeyBoard(56)}</div>
+    <div class="glass d-dock">${journeyBoard(48)}</div>
     <div class="map-note" style="left:16px;top:128px;max-width:250px">Dashed rings: debated locations, with the candidate sites as small circles. Click one.</div>
     ${guidebook("desktop")}</div>`;
 }
@@ -691,16 +694,15 @@ function phoneLayout(mapSvg, title, era, listHTML, action) {
     <div class="abar">${action}</div>${guidebook("phone")}</div>`;
 }
 function phoneJourney() {
-  let list = "";
-  LEGS.forEach((leg, li) => {
-    list += `<div class="mleg" style="--lc:${leg.c}"><i></i>${leg.name}</div>`;
-    for (const x of JSLOTS.filter((s) => s.leg === li)) {
-      const t = x.t ? H[x.t] : null, lab = x.k === "Travel" ? "TRAVEL" : `D${x.day} ${x.k.toUpperCase()}`;
-      list += t ? `<div class="mstop" data-open="${x.t}"><span class="n">${lab}</span><span class="nm">${esc(t.then)}</span><span class="md">${esc(t.now.split(",")[0])}</span>${t.debated ? `<span class="r" style="color:var(--rubric);background:var(--parch);border-radius:6px;padding:1px 6px">?</span>` : ""}</div>`
-        : `<div class="mstop empty ${x.snow ? "snow" : ""}"><span class="n">${lab}</span><span class="nm">${x.snow ? "❄ Snowed in" : "Empty"}</span></div>`;
-    }
-  });
-  return phoneLayout(journeyMap("990 352 69 146", 370), "Hannibal's march", "218 BC", list, `<div class="hint" style="flex:2;font-size:11.5px">In hand: <b>The summit</b>. Day 8 is snowed in.</div><button class="btn ghost">Discard</button>`);
+  let list = "", stage = -1;
+  for (const x of JSLOTS) {
+    const t = x.t ? H[x.t] : null;
+    if (t && t.leg !== stage) { stage = t.leg; list += `<div class="mleg" style="--lc:${LEGS[stage].c}"><i></i>${LEGS[stage].name}</div>`; }
+    const lab = `D${x.day} ${x.k.toUpperCase()}`;
+    list += t ? `<div class="mstop" data-open="${x.t}"><span class="n">${lab}</span><span class="nm">${esc(t.then)}</span><span class="md">${esc(t.now.split(",")[0])}</span>${t.debated ? `<span class="r" style="color:var(--rubric);background:var(--parch);border-radius:6px;padding:1px 6px">?</span>` : ""}</div>`
+      : `<div class="mstop empty ${x.snow ? "snow" : ""}"><span class="n">${lab}</span><span class="nm">${x.snow ? "❄ Snowed in" : "Empty"}</span></div>`;
+  }
+  return phoneLayout(journeyMap("990 352 69 146", 370), "Hannibal's march", "218 BC", list, `<div class="hint" style="flex:2;font-size:11.5px">In hand: <b>The summit</b>. Day 4 is snowed in.</div><button class="btn ghost">Discard</button>`);
 }
 function phoneCity() {
   const list = CDAYS.map((d) => d.slots.map((x) => x.t ? `<div class="mstop" data-open="${x.t}"><span class="n">D${d.d} ${x.k.toUpperCase()}</span><span class="nm">${esc(PO[x.t].then)}</span><span class="r">${PO[x.t].kind}</span></div>` : `<div class="mstop empty"><span class="n">D${d.d} ${x.k.toUpperCase()}</span><span class="nm">Empty</span></div>`).join("")).join("");
@@ -748,7 +750,7 @@ const HROWS = [
   ["hadrianswall", "Hadrian's Wall", "trail", 122, ["rom117"], "🧱", "Coast to coast along the new frontier, fort by fort and milecastle by milecastle.", { today: "London" }],
   ["francigena990", "Via Francigena", "trail", 990, ["eu"], "🥾", "Archbishop Sigeric's 80 stops on his walk home from Rome to Canterbury.", { src: "Sigeric's itinerary" }],
   ["camino1140", "The Camino", "trail", 1140, ["eu"], "🐚", "The pilgrims' guide in the Codex Calixtinus, the first guidebook, with its warnings about bad water and worse innkeepers.", { today: "Camino de Santiago", src: "Codex Calixtinus, book 5" }],
-  ["hannibal", "Hannibal's march", "journey", -218, ["eu"], "🐘", "Carthago Nova over the Pyrenees and the Alps to the Trebia.", { built: "journey", src: "Polybius; Livy" }],
+  ["hannibal", "Hannibal's march", "trail", -218, ["eu"], "🐘", "Carthago Nova over the Pyrenees and the Alps to the Trebia.", { built: "journey", src: "Polybius; Livy" }],
   ["amber60", "The Amber Road", "journey", 60, ["rom117"], "🟠", "Pliny's knight, sent from Carnuntum to the Baltic to buy amber for Nero's games.", { src: "Pliny, Natural History 37" }],
   ["vikingeast", "The Viking road east", "journey", 950, ["byz1025"], "🪓", "Birka to Novgorod and Kyiv, then down the Dnieper to Constantinople.", {}],
   ["norse1000", "The Norse Atlantic", "journey", 1000, ["eu", "na"], "⛵", "Norway, the Faroes, Iceland, Greenland and Vinland.", {}],
