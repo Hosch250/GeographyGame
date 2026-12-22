@@ -4,6 +4,7 @@ import { gamesApi } from "../api/games";
 import { GameMode } from "../api/types";
 import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
+import GamesStrip from "./components/GamesStrip";
 import HomeHeading from "./components/HomeHeading";
 import OpenGamesPanel from "./components/OpenGamesPanel";
 import useJoinableGames from "./hooks/useJoinableGames";
@@ -13,6 +14,7 @@ import TourBar from "./tour/TourBar";
 import TourPanel from "./tour/TourPanel";
 import { CONTINENT_LOOKS } from "./tour/tourDecks";
 import TourView from "./tour/TourView";
+import { useIsPhone } from "./tour/useIsPhone";
 import useTour from "./tour/useTour";
 import "./lobby.css";
 import "./tour/tour.css";
@@ -37,6 +39,7 @@ export default function HomePage() {
 
   // nothing can be done until we know who the player is, and only one action runs at a time
   const disabled = !me || !!pending;
+  const phone = useIsPhone();
 
   const [params] = useSearchParams();
   const [mode, setMode] = useState<TourMode>("tour");
@@ -65,11 +68,21 @@ export default function HomePage() {
   const playable = tour
     ? tour.nodes.filter((n) => n.tileSet !== null && (mode === "free" || n.visa || n.played > 0)).map((n) => n.tileSet!)
     : [];
+  const quickJoinAny = () => quickJoin(games, playable, gameMode);
 
   return (
     <main className="lobby lobby-tour">
       <div className="lobby-main">
         <HomeHeading mode={mode} />
+        {phone && (
+          <GamesStrip
+            openCount={games.length}
+            loading={loading}
+            disabled={disabled || !tour || (loading && !games.length)}
+            pending={pending?.kind === "quick" && pending.tileSet === undefined}
+            onQuickJoin={quickJoinAny}
+          />
+        )}
         <section className="tour" aria-label={mode === "tour" ? "Grand Tour" : "Free play"}>
           <TourBar tour={tour} mode={mode} onMode={setMode} />
           {tour && node ? (
@@ -110,7 +123,7 @@ export default function HomePage() {
         pending={pending}
         onRefresh={refresh}
         onJoin={join}
-        onQuickJoin={() => quickJoin(games, playable, gameMode)}
+        onQuickJoin={quickJoinAny}
       />
       <Toast message={error} onDismiss={dismissError} tone="error" ms={TOAST_MS} />
     </main>

@@ -227,7 +227,22 @@ test.describe("starting and joining games", () => {
 });
 
 test("a phone shows the tour as one list, with a deck's details in a sheet @phone", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/?at=peru");
+
+  // only the picked deck's continent is unfolded
+  const southAmerica = tour(page).getByRole("region", { name: "South America" });
+  const europe = tour(page).getByRole("region", { name: "Europe" });
+  await expect(southAmerica.getByRole("button", { name: "Hide South America's decks" })).toHaveAttribute("aria-expanded", "true");
+  await expect(europe.getByRole("button", { name: /^Show \d+ decks/ })).toHaveAttribute("aria-expanded", "false");
+  await expect(europe.getByRole("button", { name: /^Paris\b/ })).toHaveCount(0);
+  await europe.getByRole("button", { name: /^Show \d+ decks/ }).click();
+  // its countries are folded too: France opens to show Paris
+  await expect(europe.getByRole("button", { name: /^France\b/ })).toBeVisible();
+  await expect(europe.getByRole("button", { name: /^Paris\b/ })).toHaveCount(0);
+  await europe.getByRole("button", { name: /^Show France's \d+ decks/ }).click();
+  await expect(europe.getByRole("button", { name: /^Paris\b/ })).toBeVisible();
+  // Peru, the picked deck, started unfolded
+  await expect(southAmerica.getByRole("button", { name: "Hide Peru's decks" })).toHaveAttribute("aria-expanded", "true");
 
   await tour(page).getByRole("button", { name: /^Cusco\b/ }).click();
   const sheet = page.getByRole("dialog", { name: "Deck details" });
@@ -240,4 +255,22 @@ test("a phone shows the tour as one list, with a deck's details in a sheet @phon
   await page.keyboard.press("Escape");
   await expect(sheet).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+});
+
+test("a phone shows the open games in a strip above the tree, and jumps down to them @phone", async ({ page }) => {
+  await page.goto("/");
+
+  // with no deck picked every continent starts folded
+  await expect(tour(page).locator(".m-fold[aria-expanded=true]")).toHaveCount(0);
+  const strip = page.getByRole("button", { name: /^(\d+ )?open games?$/i });
+  await expect(strip).toBeVisible();
+  await expect(page.getByRole("button", { name: "Quick join", exact: true })).toBeVisible();
+  await strip.click();
+  await expect(page.getByRole("heading", { name: /^Open games/ })).toBeInViewport();
+});
+
+test("the open games strip is only on a phone", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { name: /^Open games/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^(\d+ )?open games?$/i })).toHaveCount(0);
 });

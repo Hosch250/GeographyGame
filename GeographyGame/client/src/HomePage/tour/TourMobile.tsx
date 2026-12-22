@@ -8,8 +8,10 @@ const DEPTH_CLASS = ["cont", "child", "grand", "deep"];
 
 /**
  * The tree as one list on a phone: each continent's card with its decks indented beneath it. Istanbul, with two
- * continents, is listed under its first. Picking a row opens its details in a bottom sheet, which drags up to fill the
- * screen and down to close.
+ * continents, is listed under its first. The continents start folded, and so do the countries in them, all but the
+ * ones a picked deck sits in, so the open games below are a short scroll away. Cities don't fold: the few decks under
+ * them are trails and journeys. Picking a row opens its details in a bottom sheet, which drags up to fill the screen
+ * and down to close.
  */
 export default function TourMobile({
   tour,
@@ -28,6 +30,18 @@ export default function TourMobile({
   onCloseSheet(): void;
 }) {
   const [full, setFull] = useState(false);
+  // the continents and countries whose decks are showing: at first only those the picked deck sits in, when it's inside
+  // one (a visa card's "See the tour"); the home page's own pick is a continent, and then all start folded
+  const [unfolded, setUnfolded] = useState(() => {
+    const picked = tour.byId[selected];
+    return new Set(picked && picked.kind !== "continent" ? tour.pathTo(picked.id).map((n) => n.id) : []);
+  });
+  const toggle = (id: string) =>
+    setUnfolded((was) => {
+      const next = new Set(was);
+      if (!next.delete(id)) next.add(id);
+      return next;
+    });
   // a closed sheet opens at its usual height again
   if (!sheet && full) setFull(false);
   const stop = full ? "full" : "open";
@@ -68,15 +82,72 @@ export default function TourMobile({
       .filter((k) => k.parents[0] === d.id)
       .flatMap((k) => [row(k, depth), ...below(k, depth + 1)]);
 
+  /** A continent's own decks: its countries (and the odd city right under it), each folding the decks beneath it. */
+  const top = (c: TourNode): ReactNode[] =>
+    tour.childrenOf(c.id)
+      .filter((k) => k.parents[0] === c.id)
+      .flatMap((k) => {
+        const decks = below(k, 2);
+        // a space where the fold would be, so the faces line up
+        if (!decks.length)
+          return [
+            <div key={`line-${k.id}`} className="m-line">
+              <span className="m-twist-gap" />
+              {row(k, 1)}
+            </div>,
+          ];
+        const open = unfolded.has(k.id);
+        const toPlay = tour.summary(k.id, mode).toPlay;
+        return [
+          // the fold is at the left end and the details chevron at the right, so one isn't tapped for the other
+          <div key={`line-${k.id}`} className="m-line">
+            <button
+              type="button"
+              className={`m-twist${!open && toPlay > 0 ? " toplay" : ""}`}
+              aria-expanded={open}
+              aria-controls={`m-decks-${k.id}`}
+              aria-label={open ? `Hide ${k.name}'s decks` : `Show ${k.name}'s ${decks.length} decks${toPlay > 0 ? `, ${toPlay} to play` : ""}`}
+              onClick={() => toggle(k.id)}
+            >
+              <Caret dir={open ? "down" : "right"} />
+              <small aria-hidden="true">{!open && toPlay > 0 ? `✈${toPlay}` : decks.length}</small>
+            </button>
+            {row(k, 1)}
+          </div>,
+          <div key={`decks-${k.id}`} id={`m-decks-${k.id}`} hidden={!open}>
+            {open && decks}
+          </div>,
+        ];
+      });
+
   return (
     <div className="m-tour">
       <div className="m-list">
-        {tour.continents.map((c) => (
-          <section key={c.id} className="m-sec" aria-label={c.name}>
-            {row(c, 0)}
-            {below(c, 1)}
-          </section>
-        ))}
+        {tour.continents.map((c) => {
+          const decks = top(c);
+          const count = below(c, 1).length;
+          const open = unfolded.has(c.id);
+          const toPlay = tour.summary(c.id, mode).toPlay;
+          return (
+            <section key={c.id} className="m-sec" aria-label={c.name}>
+              {row(c, 0)}
+              <button
+                type="button"
+                className="m-fold"
+                aria-expanded={open}
+                aria-controls={`m-decks-${c.id}`}
+                onClick={() => toggle(c.id)}
+              >
+                <span>{open ? `Hide ${c.name}'s decks` : `Show ${count} decks`}</span>
+                {!open && toPlay > 0 && <span className="m-toplay">✈ {toPlay} to play</span>}
+                <Caret dir={open ? "up" : "down"} />
+              </button>
+              <div id={`m-decks-${c.id}`} hidden={!open}>
+                {open && decks}
+              </div>
+            </section>
+          );
+        })}
       </div>
       {sheet && (
         <>

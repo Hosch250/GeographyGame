@@ -171,6 +171,23 @@
 .tour .m-row.open .txt span { color: var(--accent); font-weight: 700; }
 .tour .m-row.locked .txt b { color: var(--muted); }
 .tour .m-row .chev { color: var(--text); opacity: 0.75; font-size: 22px; }
+.tour .m-sec > div > .m-row, .tour .m-sec > div > .m-line, .tour .m-sec > div > div > .m-row { border-top: 1px solid rgba(42, 63, 95, 0.6); }
+.tour .m-line { display: flex; align-items: center; }
+.tour .m-line .m-row { flex: 1; min-width: 0; padding-left: 4px; }
+/* a country's fold, at the left end of its row: a caret over the number of decks inside */
+.tour .m-twist { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 44px; min-height: 48px; margin-left: 8px; padding: 0; border: 0; border-radius: 10px; background: none; color: var(--text); }
+.tour .m-twist:active { background: rgba(42, 63, 95, 0.5); }
+.tour .m-twist .caret { width: 18px; height: 18px; }
+.tour .m-twist small { font-size: 11px; font-weight: 800; color: var(--muted); }
+.tour .m-twist.toplay small { color: var(--accent); }
+.tour .m-twist-gap { flex: none; width: 44px; margin-left: 8px; }
+/* the decks inside a country sit under its face, past the fold */
+.tour .m-row.grand { padding-left: 70px; }
+.tour .m-row.deep { padding-left: 88px; }
+.tour .m-fold { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 8px 14px 8px 70px; background: rgba(42, 63, 95, 0.25); border: 0; border-top: 1px solid rgba(42, 63, 95, 0.6); color: var(--muted); font-size: 13px; font-weight: 700; text-align: left; }
+.tour .m-fold > span:first-child { flex: 1; }
+.tour .m-fold .m-toplay { color: var(--accent); }
+.tour .m-fold .caret { width: 16px; height: 16px; color: var(--text); opacity: 0.75; }
 .tour .m-sheet-scrim { position: fixed; inset: 0; background: rgba(5, 10, 18, 0.5); z-index: 30; }
 .tour .m-sheet { position: fixed; left: 0; right: 0; bottom: 0; max-height: 82vh; overflow-y: auto; background: var(--surface); border-radius: 18px 18px 0 0; border-top: 1px solid var(--line); z-index: 31; }
 .tour .m-sheet { transition: height .2s ease-out; }

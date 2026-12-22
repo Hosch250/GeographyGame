@@ -28,7 +28,7 @@ export default function OpenGamesPanel({
   const sorted = [...games].sort((a, b) => a.mode - b.mode);
 
   return (
-    <section className="open-games" aria-labelledby="open-games-title">
+    <section id="open-games" className="open-games" aria-labelledby="open-games-title">
       <QuickJoinButton
         tourFirst={games.some((game) => game.mode === GameMode.GrandTour)}
         openCount={games.length}
