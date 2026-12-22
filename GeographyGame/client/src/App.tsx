@@ -11,6 +11,7 @@ const AtlasPage = lazy(() => import("./atlas/AtlasPage"));
 const FeedbackReviewPage = lazy(() => import("./feedback/FeedbackReviewPage"));
 const AccountPage = lazy(() => import("./account/AccountPage"));
 const GuidePage = lazy(() => import("./guide/GuidePage"));
+const ReplayPage = lazy(() => import("./replay/ReplayPage"));
 
 function Layout() {
   return (
@@ -64,6 +65,15 @@ const router = createBrowserRouter([
   },
   // The game screen is full-bleed with the brand on its own floating panels, so it has no site header.
   { path: ":gameId", element: <GamePage /> },
+  // A won game, move by move with nothing hidden; full-bleed like the game it replays.
+  {
+    path: ":gameId/replay",
+    element: (
+      <Suspense fallback={null}>
+        <ReplayPage />
+      </Suspense>
+    ),
+  },
 ]);
 
 export default function App() {

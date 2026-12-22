@@ -128,6 +128,10 @@ test.describe("a member's account page", () => {
     await expect(rows.nth(1)).toContainText("Won");
     await expect(rows.nth(1)).toContainText("3 players · 5 h ago · 14 turns");
     await expect(rows.nth(1).getByRole("link", { name: "View" })).toHaveAttribute("href", "/europe-game");
+    // a finished game, won or lost, can be replayed; one still waiting can't
+    await expect(rows.nth(1).getByRole("link", { name: "▶ Replay" })).toHaveAttribute("href", "/europe-game/replay");
+    await expect(rows.nth(2).getByRole("link", { name: "▶ Replay" })).toHaveAttribute("href", "/asia-game/replay");
+    await expect(rows.nth(0).getByRole("link", { name: "▶ Replay" })).toHaveCount(0);
     await expect(rows.nth(2)).toContainText("1 turn");
 
     // the game-type filter

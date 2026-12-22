@@ -77,6 +77,8 @@ export const utc = (date: Date) => date.toISOString().replace("Z", "");
 export class FakeApi {
   readonly users = new Map<string, FakeUser>();
   readonly games = new Map<string, FakeGame>();
+  /** Won games' replays, as the given player is sent them. A game without one is still being played. */
+  readonly replays = new Map<string, (userId: string | undefined) => unknown>();
   joinable: { id: string; region: number; playerCount: number; lastActiveOn: string; mode: GameMode }[] = [];
   readonly feedback: (Omit<FeedbackItem, "createdOn" | "resolvedOn"> & { createdOn: string; resolvedOn: string | null })[] = [];
   /** Every request the page made, oldest first. */
@@ -296,6 +298,13 @@ export class FakeApi {
       const { earned: all, progress } = user.achievements;
       const nearly = progress.filter((p) => p.have > 0 && p.have < p.need).sort((a, b) => b.have / b.need - a.have / a.need)[0] ?? null;
       return ok({ earned: all.filter((e) => e.gameId === earned[1]), nearly });
+    }
+
+    const replay = path.match(/^api\/games\/([^/]+)\/replay$/);
+    if (method === "GET" && replay) {
+      const won = this.replays.get(replay[1]);
+      if (won) return ok(won(userId));
+      return this.games.has(replay[1]) ? problem(400, "The replay opens once the game is won") : problem(404, "Game not found");
     }
 
     const read = path.match(/^api\/games\/([^/]+)$/);

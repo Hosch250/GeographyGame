@@ -56,4 +56,20 @@ public class GameQueries(ISqlContext sqlContext, GameManager gameManager, GameRe
         bots.Kick(game);
         return new NetworkGame(game, playerId);
     }
+
+    /// <summary>
+    /// A won game, event by event, with nothing hidden. Anyone who can open the game can open its replay, but only
+    /// once it is won: until then it would give away the routes and the deck.
+    /// </summary>
+    public async ValueTask<NetworkReplay> GetReplayAsync(Guid gameId, Guid playerId)
+    {
+        var (dbRecord, _) = await gameManager.LoadGameAsync(gameId);
+        var (game, steps) = GameReplay.Build(dbRecord);
+        if (game.WinningPlayer is null)
+        {
+            throw new GameRuleException("The replay opens once the game is won");
+        }
+
+        return NetworkReplay.From(game, steps, playerId);
+    }
 }
