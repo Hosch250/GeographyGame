@@ -1,0 +1,272 @@
+{
+  "deck": "oregon1846",
+  "title": "The Oregon Trail",
+  "tiles": {
+    "IND": {
+      "name": "Independence",
+      "icon": "🏘️",
+      "blurb": "The town where most emigrants bought supplies and set out each spring.",
+      "today": "Independence, Missouri, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "WST": {
+      "name": "Westport",
+      "icon": "🏘️",
+      "blurb": "A rival jumping-off town on the Missouri border.",
+      "today": "Kansas City, Missouri, USA",
+      "src": "Parkman, The Oregon Trail"
+    },
+    "OUT": {
+      "name": "Outfitting the wagon",
+      "icon": "🛒",
+      "blurb": "Guidebooks advised about 200 pounds of flour per adult, plus bacon, coffee and sugar.",
+      "today": "Independence, Missouri, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "ELM": {
+      "name": "Elm Grove",
+      "icon": "🌳",
+      "blurb": "The first camp, where companies formed and elected captains.",
+      "today": "Kansas, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "KAN": {
+      "name": "The Kansas River ferry",
+      "icon": "⛴️",
+      "blurb": "Ferries carried wagons across the Kansas River for a fee.",
+      "today": "Topeka, Kansas, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "ALC": {
+      "name": "Alcove Spring",
+      "icon": "💧",
+      "blurb": "A spring by a waterfall. In May 1846 the Donner party camped here and buried Sarah Keyes.",
+      "today": "Near Blue Rapids, Kansas, USA",
+      "src": "Bryant, What I Saw in California"
+    },
+    "BLU": {
+      "name": "The Big Blue",
+      "icon": "🌊",
+      "blurb": "A river often too high to ford.",
+      "today": "Kansas, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "PLT": {
+      "name": "The Platte",
+      "icon": "🌊",
+      "blurb": "A mile wide and an inch deep, people said; the trail followed it for weeks.",
+      "today": "Nebraska, USA",
+      "src": "Parkman, The Oregon Trail"
+    },
+    "KRN": {
+      "name": "Fort Kearny",
+      "icon": "🏰",
+      "blurb": "An army fort for emigrants, built here in 1848.",
+      "today": "Kearney, Nebraska, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "BUF": {
+      "name": "Buffalo country",
+      "icon": "🦬",
+      "blurb": "Great buffalo herds still covered the plains.",
+      "today": "Nebraska, USA",
+      "src": "Parkman, The Oregon Trail"
+    },
+    "ASH": {
+      "name": "Ash Hollow",
+      "icon": "🌳",
+      "blurb": "Wagons were let down a steep hill into a shady valley with good water.",
+      "today": "Lewellen, Nebraska, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "CTH": {
+      "name": "Courthouse Rock",
+      "icon": "🪨",
+      "blurb": "A rock shaped like a courthouse.",
+      "today": "Bridgeport, Nebraska, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "CHM": {
+      "name": "Chimney Rock",
+      "icon": "🪨",
+      "blurb": "The trail's most famous landmark.",
+      "today": "Bayard, Nebraska, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "SCB": {
+      "name": "Scotts Bluff",
+      "icon": "🪨",
+      "blurb": "Great bluffs, named for a fur trader left to die there.",
+      "today": "Gering, Nebraska, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "LAR": {
+      "name": "Fort Laramie",
+      "icon": "🏰",
+      "blurb": "An adobe fur-trading post, where Parkman stayed among Lakota people.",
+      "today": "Fort Laramie, Wyoming, USA",
+      "src": "Parkman, The Oregon Trail"
+    },
+    "REG": {
+      "name": "Register Cliff",
+      "icon": "✍️",
+      "blurb": "Emigrants carved their names in the soft cliff.",
+      "today": "Guernsey, Wyoming, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "IRK": {
+      "name": "Independence Rock",
+      "icon": "🪨",
+      "blurb": "The aim was to reach it by the Fourth of July; thousands painted or carved their names on it.",
+      "today": "Wyoming, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "DVG": {
+      "name": "Devil's Gate",
+      "icon": "⛰️",
+      "blurb": "A narrow gorge the Sweetwater cuts through the rock.",
+      "today": "Wyoming, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "SWT": {
+      "name": "The Sweetwater",
+      "icon": "🌊",
+      "blurb": "The river led up to the pass.",
+      "today": "Wyoming, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "SPS": {
+      "name": "South Pass",
+      "icon": "⛰️",
+      "blurb": "A wide, gentle saddle over the Continental Divide, so easy many did not notice it.",
+      "today": "Wyoming, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "BRD": {
+      "name": "Fort Bridger",
+      "icon": "🏰",
+      "blurb": "Jim Bridger's trading post, opened in 1843.",
+      "today": "Fort Bridger, Wyoming, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "SOD": {
+      "name": "Soda Springs",
+      "icon": "💧",
+      "blurb": "Bubbling springs whose water emigrants mixed with sugar.",
+      "today": "Soda Springs, Idaho, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "HAL": {
+      "name": "Fort Hall",
+      "icon": "🏰",
+      "blurb": "A Hudson's Bay Company post where the California road split off.",
+      "today": "Near Pocatello, Idaho, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "TIC": {
+      "name": "Three Island Crossing",
+      "icon": "🌊",
+      "blurb": "A dangerous crossing of the Snake River by islands.",
+      "today": "Glenns Ferry, Idaho, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "BOI": {
+      "name": "Fort Boise",
+      "icon": "🏰",
+      "blurb": "A Hudson's Bay Company post.",
+      "today": "Near Parma, Idaho, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "BLM": {
+      "name": "The Blue Mountains",
+      "icon": "🌲",
+      "blurb": "Forested mountains where wagons cut their way through.",
+      "today": "Oregon, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "WHT": {
+      "name": "The Whitman Mission",
+      "icon": "⛪",
+      "blurb": "A Presbyterian mission. In 1847 a measles epidemic led Cayuse men to kill the Whitmans and others.",
+      "today": "Walla Walla, Washington, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "DLS": {
+      "name": "The Dalles",
+      "icon": "🌊",
+      "blurb": "Until 1846 the trail ended here; wagons went down the Columbia on rafts.",
+      "today": "The Dalles, Oregon, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "BRL": {
+      "name": "The Barlow Road",
+      "icon": "🛣️",
+      "blurb": "Sam Barlow's toll road around Mount Hood opened in 1846, its first season.",
+      "today": "Oregon, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "LAU": {
+      "name": "Laurel Hill chute",
+      "icon": "⛰️",
+      "blurb": "Wagons were let down a steep slope with ropes wrapped round trees.",
+      "today": "Oregon, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "ORC": {
+      "name": "Oregon City",
+      "icon": "🏘️",
+      "blurb": "The end of the trail and the territory's main town.",
+      "today": "Oregon City, Oregon, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "WIL": {
+      "name": "The Willamette valley",
+      "icon": "🌾",
+      "blurb": "The fertile valley the emigrants had come for.",
+      "today": "Oregon, USA",
+      "src": "Unruh, The Plains Across"
+    },
+    "CIR": {
+      "name": "The wagon circle",
+      "icon": "⭕",
+      "blurb": "Wagons formed a corral at night for the animals.",
+      "src": "Unruh, The Plains Across"
+    },
+    "GRV": {
+      "name": "A trailside grave",
+      "icon": "🪦",
+      "blurb": "Disease and accidents killed far more emigrants than attacks did.",
+      "src": "Unruh, The Plains Across"
+    },
+    "FDG": {
+      "name": "Fording a river",
+      "icon": "🌊",
+      "blurb": "Rivers were the trail's greatest danger.",
+      "src": "Unruh, The Plains Across"
+    },
+    "$OXN": {
+      "name": "Ox team",
+      "icon": "🐂",
+      "blurb": "Oxen were slower than mules, but cheaper and hardier.",
+      "src": "Unruh, The Plains Across"
+    },
+    "$GDE": {
+      "name": "Hired guide",
+      "icon": "🧭",
+      "blurb": "Mountain men hired out as guides.",
+      "src": "Parkman, The Oregon Trail"
+    },
+    "~THU": {
+      "name": "Prairie thunderstorm",
+      "icon": "⛈️",
+      "blurb": "Violent thunderstorms on the plains. It locks day 2 until the next turn of whoever drew it.",
+      "src": "Parkman, The Oregon Trail"
+    },
+    "~SNO": {
+      "name": "Early snow on the Cascades",
+      "icon": "❄️",
+      "blurb": "That winter the Donner party was trapped by snow in the Sierra Nevada. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Unruh, The Plains Across"
+    }
+  }
+}

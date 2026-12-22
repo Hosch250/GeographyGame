@@ -1,0 +1,334 @@
+{
+  "deck": "amber60",
+  "title": "The Amber Road",
+  "tiles": {
+    "BCH": {
+      "name": "Gathering amber on the beach",
+      "icon": "🟠",
+      "blurb": "The Aestii gathered amber, which they called glaesum, in the shallows and on the shore.",
+      "today": "Sambia, Kaliningrad, Russia",
+      "src": "Tacitus, Germania 45"
+    },
+    "NET": {
+      "name": "Fishing amber from the surf",
+      "icon": "🎣",
+      "blurb": "Storms threw amber up on the beach; it was also scooped from the surf.",
+      "today": "Sambia, Kaliningrad, Russia",
+      "src": "Tacitus, Germania 45; Pliny, Natural History 37.42"
+    },
+    "AES": {
+      "name": "The Aestii villages",
+      "icon": "🏘️",
+      "blurb": "A people who farmed more patiently than other Germans, Tacitus says, and wore boar emblems.",
+      "today": "Kaliningrad region, Russia",
+      "src": "Tacitus, Germania 45"
+    },
+    "LAG": {
+      "name": "The lagoon",
+      "icon": "🌊",
+      "blurb": "A coastal lagoon behind the amber shore.",
+      "today": "Vistula Lagoon, Poland–Russia",
+      "src": "Pliny, Natural History 37"
+    },
+    "TRD": {
+      "name": "Trading with Roman bronze",
+      "icon": "🪙",
+      "blurb": "They sold it raw and were amazed at the price they got. Roman coins and bronzes turn up in local graves.",
+      "today": "Kaliningrad region, Russia",
+      "src": "Tacitus, Germania 45"
+    },
+    "FIR": {
+      "name": "Burning amber by the fire",
+      "icon": "🔥",
+      "blurb": "Amber burns like a torch with a smoky, scented flame.",
+      "today": "Kaliningrad region, Russia",
+      "src": "Tacitus, Germania 45"
+    },
+    "SAC": {
+      "name": "The sacred grove",
+      "icon": "🌳",
+      "blurb": "The Aestii worshipped the mother of the gods.",
+      "today": "Kaliningrad region, Russia",
+      "src": "Tacitus, Germania 45"
+    },
+    "SPT": {
+      "name": "The Vistula spit",
+      "icon": "🏖️",
+      "blurb": "A long spit of dunes along the coast.",
+      "today": "Vistula Spit, Poland–Russia",
+      "src": "Pliny, Natural History 4"
+    },
+    "VIS": {
+      "name": "The Vistula mouth",
+      "icon": "🌊",
+      "blurb": "The Vistula, which Pliny names as a boundary of Germania.",
+      "today": "Vistula delta, Poland",
+      "src": "Pliny, Natural History 4"
+    },
+    "CMP": {
+      "name": "The traders' camp",
+      "icon": "⛺",
+      "blurb": "The knight toured the markets and the coast, buying.",
+      "today": "Northern Poland",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "LGN": {
+      "name": "The legionary fortress",
+      "icon": "🏰",
+      "blurb": "A legionary fortress on the Danube, about 600 Roman miles from the amber coast, Pliny says.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "AMP": {
+      "name": "The amphitheatre",
+      "icon": "🏟️",
+      "blurb": "An arena for the legion. Its stone form came later.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Jobst, Carnuntum"
+    },
+    "BAT": {
+      "name": "The baths",
+      "icon": "♨️",
+      "blurb": "Baths, rebuilt grandly as the town grew.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Jobst, Carnuntum"
+    },
+    "MRK": {
+      "name": "The amber market",
+      "icon": "🧺",
+      "blurb": "Amber reached the Danube here on its way south.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "GOV": {
+      "name": "The governor's palace",
+      "icon": "🏛️",
+      "blurb": "Carnuntum would become a provincial capital in the 100s. In 60 it was a camp.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Jobst, Carnuntum"
+    },
+    "TMP": {
+      "name": "The temple of Jupiter",
+      "icon": "🛕",
+      "blurb": "A temple to Jupiter, rebuilt on a hill later.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Jobst, Carnuntum"
+    },
+    "TAV": {
+      "name": "A wine shop",
+      "icon": "🍷",
+      "blurb": "Soldiers' wine shops outside the camp.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Jobst, Carnuntum"
+    },
+    "FLT": {
+      "name": "The Danube fleet",
+      "icon": "🚢",
+      "blurb": "Roman river fleets patrolled the Danube frontier.",
+      "today": "Danube, Austria",
+      "src": "Tacitus, Histories 2.83"
+    },
+    "DNB": {
+      "name": "The Danube quay",
+      "icon": "⚓",
+      "blurb": "The quay on the Danube.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "GTE": {
+      "name": "The south gate",
+      "icon": "🚪",
+      "blurb": "The road south to Italy.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Jobst, Carnuntum"
+    },
+    "WRK": {
+      "name": "The amber carvers' workshops",
+      "icon": "💍",
+      "blurb": "Aquileia's workshops carved amber into rings, flasks and figures sold across the empire.",
+      "today": "Aquileia, Italy",
+      "src": "Pliny, Natural History 37.44"
+    },
+    "FOR": {
+      "name": "The forum",
+      "icon": "🏛️",
+      "blurb": "A great city and market at the head of the Adriatic.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "RPT": {
+      "name": "The river port",
+      "icon": "⚓",
+      "blurb": "A river port reached by ships from the sea.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "GLS": {
+      "name": "The glassmakers",
+      "icon": "🫙",
+      "blurb": "Glassmakers blew glass, still a fairly new craft.",
+      "today": "Aquileia, Italy",
+      "src": "Pliny, Natural History 36"
+    },
+    "HRB": {
+      "name": "The harbour warehouses",
+      "icon": "📦",
+      "blurb": "Warehouses for goods going north and south.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "VIL": {
+      "name": "A merchant's villa",
+      "icon": "🏡",
+      "blurb": "Rich merchants' houses with mosaics.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "THR": {
+      "name": "The theatre",
+      "icon": "🎭",
+      "blurb": "A theatre.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "NEC": {
+      "name": "The cemetery road",
+      "icon": "🪦",
+      "blurb": "Tombs lined the roads out of town.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "VPO": {
+      "name": "The Via Postumia",
+      "icon": "🛣️",
+      "blurb": "A road across northern Italy.",
+      "today": "Northern Italy",
+      "src": "Strabo 5.1"
+    },
+    "PRT": {
+      "name": "The sea port",
+      "icon": "⚓",
+      "blurb": "The sea harbour.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo 5.1.8"
+    },
+    "FRM": {
+      "name": "The Forum Romanum",
+      "icon": "🏛️",
+      "blurb": "The heart of Rome under Nero.",
+      "today": "Rome, Italy",
+      "src": "Suetonius, Nero"
+    },
+    "PAL": {
+      "name": "The Palatine",
+      "icon": "👑",
+      "blurb": "The emperors' hill. Nero's Golden House came after the fire of 64.",
+      "today": "Rome, Italy",
+      "src": "Suetonius, Nero 31"
+    },
+    "CIR": {
+      "name": "The Circus Maximus",
+      "icon": "🏇",
+      "blurb": "The great racetrack.",
+      "today": "Rome, Italy",
+      "src": "Pliny, Natural History 36"
+    },
+    "GMS": {
+      "name": "Nero's games hung with amber",
+      "icon": "⚔️",
+      "blurb": "The knight brought back 13,000 pounds of amber. It studded the nets that guarded the arena, and the weapons and biers for a day of games.",
+      "today": "Rome, Italy",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "SPS": {
+      "name": "The Saepta shops",
+      "icon": "🛍️",
+      "blurb": "A colonnade of luxury shops on the Campus Martius.",
+      "today": "Rome, Italy",
+      "src": "Martial 9.59"
+    },
+    "BTH": {
+      "name": "The baths of Nero",
+      "icon": "♨️",
+      "blurb": "Nero's new public baths, dedicated around 62.",
+      "today": "Rome, Italy",
+      "src": "Suetonius, Nero 12"
+    },
+    "BAN": {
+      "name": "A banquet",
+      "icon": "🍷",
+      "blurb": "A small amber figure, Pliny says, cost more than a healthy slave.",
+      "today": "Rome, Italy",
+      "src": "Pliny, Natural History 37"
+    },
+    "PAN": {
+      "name": "The Pantheon of Agrippa",
+      "icon": "🛕",
+      "blurb": "Agrippa's first Pantheon. The dome seen today came under Hadrian.",
+      "today": "Rome, Italy",
+      "src": "Cassius Dio 53.27"
+    },
+    "OST": {
+      "name": "Ostia",
+      "icon": "⚓",
+      "blurb": "Rome's port at the Tiber mouth.",
+      "today": "Ostia, Italy",
+      "src": "Suetonius, Claudius 20"
+    },
+    "FLM": {
+      "name": "The Via Flaminia gate",
+      "icon": "🚪",
+      "blurb": "The gate where the road from the north entered Rome.",
+      "today": "Rome, Italy",
+      "src": "Strabo 5.1.11"
+    },
+    "$AMB": {
+      "name": "The amber road south",
+      "icon": "🛣️",
+      "blurb": "The overland route south from the Baltic to the Danube.",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "$MOR": {
+      "name": "Through the Moravian gate",
+      "icon": "⛰️",
+      "blurb": "A low pass through the hills between the Oder and Danube basins.",
+      "src": "Pliny, Natural History 37.45"
+    },
+    "$NOR": {
+      "name": "Over Noricum",
+      "icon": "🏔️",
+      "blurb": "Over the eastern Alps through Noricum.",
+      "src": "Strabo 5.1.8"
+    },
+    "$EMO": {
+      "name": "By Emona and Poetovio",
+      "icon": "🛣️",
+      "blurb": "By the Roman towns on the road to Aquileia.",
+      "src": "Pliny, Natural History 3"
+    },
+    "$ADR": {
+      "name": "By sea down the Adriatic",
+      "icon": "⛵",
+      "blurb": "By ship down the Adriatic.",
+      "src": "Strabo 5.1.8"
+    },
+    "$FLA": {
+      "name": "The Via Flaminia",
+      "icon": "🛣️",
+      "blurb": "The road across the Apennines to Rome.",
+      "src": "Strabo 5.1.11"
+    },
+    "~STM": {
+      "name": "Baltic storm",
+      "icon": "🌊",
+      "blurb": "The storms that threw amber ashore also kept boats in. It locks day 1 until the next turn of whoever drew it.",
+      "src": "Tacitus, Germania 45"
+    },
+    "~SNO": {
+      "name": "Snow on the Alps",
+      "icon": "❄️",
+      "blurb": "Snow on the Alpine roads. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Strabo 4.6"
+    }
+  }
+}

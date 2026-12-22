@@ -1,0 +1,390 @@
+{
+  "deck": "kilwa1331",
+  "title": "Kilwa",
+  "tiles": {
+    "GMQ": {
+      "name": "The Great Mosque",
+      "icon": "🕌",
+      "blurb": "The largest mosque on the coast, built of coral stone from the 1000s on.",
+      "at": [
+        8.9573,
+        39.5079
+      ]
+    },
+    "DOM": {
+      "name": "The domed extension",
+      "icon": "🕌",
+      "blurb": "Sultan al-Hasan added a hall of domes and vaults.",
+      "at": [
+        8.9574,
+        39.508
+      ]
+    },
+    "FRY": {
+      "name": "Friday prayers",
+      "icon": "🙏",
+      "blurb": "Ibn Battuta prayed here with the sultan in 1331.",
+      "at": [
+        8.9572,
+        39.5078
+      ]
+    },
+    "QDI": {
+      "name": "The qadi's court",
+      "icon": "⚖️",
+      "blurb": "Islamic law under a qadi, the judge.",
+      "at": [
+        8.957,
+        39.5082
+      ]
+    },
+    "SCH": {
+      "name": "Quran school",
+      "icon": "📖",
+      "blurb": "Children learned the Quran.",
+      "at": [
+        8.9575,
+        39.5076
+      ]
+    },
+    "HSK": {
+      "name": "Husuni Kubwa",
+      "icon": "🏰",
+      "blurb": "The sultan's vast cliff-top palace of over 100 rooms, the largest building in sub-Saharan Africa then. It was never finished.",
+      "at": [
+        8.9505,
+        39.521
+      ]
+    },
+    "POL": {
+      "name": "The octagonal pool",
+      "icon": "💧",
+      "blurb": "An eight-sided pool in the palace.",
+      "at": [
+        8.9506,
+        39.5211
+      ]
+    },
+    "AUD": {
+      "name": "The sultan's audience court",
+      "icon": "👑",
+      "blurb": "A sunken court where the sultan received.",
+      "at": [
+        8.9504,
+        39.5209
+      ]
+    },
+    "SLT": {
+      "name": "Sultan al-Hasan, \"father of gifts\"",
+      "icon": "🎁",
+      "blurb": "Ibn Battuta called Sultan al-Hasan humble and very generous.",
+      "at": [
+        8.9505,
+        39.5208
+      ]
+    },
+    "WRH": {
+      "name": "Husuni Ndogo warehouses",
+      "icon": "📦",
+      "blurb": "A walled building beside the palace, perhaps a warehouse or mosque. Its date is uncertain.",
+      "at": [
+        8.951,
+        39.52
+      ]
+    },
+    "HSE": {
+      "name": "Coral stone houses",
+      "icon": "🏠",
+      "blurb": "Houses of coral rag and lime.",
+      "at": [
+        8.9578,
+        39.507
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "Ibn Battuta called Kilwa one of the most beautiful and best built towns in the world.",
+      "at": [
+        8.957,
+        39.509
+      ]
+    },
+    "MNT": {
+      "name": "Kilwa's copper coins",
+      "icon": "🪙",
+      "blurb": "Kilwa struck copper coins; one was found in Australia.",
+      "at": [
+        8.9571,
+        39.5085
+      ]
+    },
+    "SMM": {
+      "name": "The small domed mosque",
+      "icon": "🕌",
+      "blurb": "A small mosque with nine domes, built a century later.",
+      "at": [
+        8.958,
+        39.506
+      ]
+    },
+    "FST": {
+      "name": "A feast of rice and coconut",
+      "icon": "🍚",
+      "blurb": "Rice, coconut and fish.",
+      "at": [
+        8.9575,
+        39.5088
+      ]
+    },
+    "POE": {
+      "name": "Swahili poetry",
+      "icon": "📜",
+      "blurb": "Swahili, a Bantu language rich in Arabic words.",
+      "at": [
+        8.9576,
+        39.5084
+      ]
+    },
+    "DHW": {
+      "name": "Dhows in the harbour",
+      "icon": "⛵",
+      "blurb": "Ships sailed on the monsoon winds from Arabia and India.",
+      "at": [
+        8.956,
+        39.51
+      ]
+    },
+    "GLD": {
+      "name": "Gold from Sofala",
+      "icon": "🪙",
+      "blurb": "Kilwa controlled the gold trade from Sofala, mined near Great Zimbabwe.",
+      "at": [
+        8.9562,
+        39.5105
+      ]
+    },
+    "IVR": {
+      "name": "Ivory for India",
+      "icon": "🐘",
+      "blurb": "Ivory shipped to India.",
+      "at": [
+        8.9561,
+        39.5102
+      ]
+    },
+    "PRC": {
+      "name": "Chinese porcelain",
+      "icon": "🍶",
+      "blurb": "Chinese porcelain was set into walls and ceilings.",
+      "at": [
+        8.9563,
+        39.5098
+      ]
+    },
+    "BDS": {
+      "name": "Glass beads from Gujarat",
+      "icon": "📿",
+      "blurb": "Glass beads from India.",
+      "at": [
+        8.9559,
+        39.5104
+      ]
+    },
+    "CST": {
+      "name": "The customs post",
+      "icon": "📜",
+      "blurb": "Sofala's gold paid duty here.",
+      "at": [
+        8.9561,
+        39.5099
+      ]
+    },
+    "MNG": {
+      "name": "Mangrove poles",
+      "icon": "🌳",
+      "blurb": "Mangrove poles for roof beams, shipped to Arabia.",
+      "at": [
+        8.96,
+        39.5
+      ]
+    },
+    "FSH": {
+      "name": "Fishermen",
+      "icon": "🎣",
+      "blurb": "Fishermen.",
+      "at": [
+        8.959,
+        39.505
+      ]
+    },
+    "CRL": {
+      "name": "Coral quarrying",
+      "icon": "🪸",
+      "blurb": "Coral cut from the reef for building.",
+      "at": [
+        8.954,
+        39.515
+      ]
+    },
+    "LIM": {
+      "name": "Lime kilns",
+      "icon": "🔥",
+      "blurb": "Coral burned into lime for mortar and plaster.",
+      "at": [
+        8.955,
+        39.513
+      ]
+    },
+    "TID": {
+      "name": "Walking the low tide",
+      "icon": "🌊",
+      "blurb": "At low tide the reef flats lie bare.",
+      "at": [
+        8.953,
+        39.518
+      ]
+    },
+    "MLN": {
+      "name": "Mainland farms",
+      "icon": "🌾",
+      "blurb": "Farms on the mainland across the channel.",
+      "at": [
+        8.93,
+        39.48
+      ]
+    },
+    "MLT": {
+      "name": "Millet and sorghum",
+      "icon": "🌾",
+      "blurb": "Millet and sorghum.",
+      "at": [
+        8.935,
+        39.485
+      ]
+    },
+    "WEL": {
+      "name": "The wells",
+      "icon": "💧",
+      "blurb": "Wells.",
+      "at": [
+        8.958,
+        39.5065
+      ]
+    },
+    "CMT": {
+      "name": "The cemetery",
+      "icon": "🪦",
+      "blurb": "Tombs of sultans near the Great Mosque.",
+      "at": [
+        8.9578,
+        39.5072
+      ]
+    },
+    "MKS": {
+      "name": "Makutani",
+      "icon": "🏛️",
+      "blurb": "The site of the later Makutani palace, built in the 1700s.",
+      "at": [
+        8.9575,
+        39.506
+      ]
+    },
+    "GRZ": {
+      "name": "The Gereza site",
+      "icon": "🏰",
+      "blurb": "Where the Portuguese would build a fort in 1505.",
+      "at": [
+        8.956,
+        39.5095
+      ]
+    },
+    "SGM": {
+      "name": "Songo Mnara",
+      "icon": "🏘️",
+      "blurb": "A stone town on the next island, built later in the 1300s.",
+      "at": [
+        9.079,
+        39.55
+      ]
+    },
+    "SNJ": {
+      "name": "Sanje ya Kati",
+      "icon": "🏘️",
+      "blurb": "An older town on an island to the south, with ruins of houses.",
+      "at": [
+        9.005,
+        39.53
+      ]
+    },
+    "MFA": {
+      "name": "Mafia island",
+      "icon": "🏝️",
+      "blurb": "Mafia island to the north.",
+      "at": [
+        7.85,
+        39.75
+      ]
+    },
+    "KVJ": {
+      "name": "Kilwa Kivinje",
+      "icon": "🏘️",
+      "blurb": "A mainland harbour that grew into a town much later.",
+      "at": [
+        8.75,
+        39.4
+      ]
+    },
+    "RFJ": {
+      "name": "The Rufiji delta",
+      "icon": "🌳",
+      "blurb": "The mangroves of the Rufiji delta, source of building poles.",
+      "at": [
+        7.85,
+        39.3
+      ]
+    },
+    "KSK": {
+      "name": "Kisikimto",
+      "icon": "🏝️",
+      "blurb": "A small place in the bay.",
+      "at": [
+        9.05,
+        39.55
+      ]
+    },
+    "DLP": {
+      "name": "Dolphins in the channel",
+      "icon": "🐬",
+      "blurb": "Dolphins in the channel.",
+      "at": [
+        8.97,
+        39.53
+      ]
+    },
+    "MKD": {
+      "name": "Mikindani",
+      "icon": "⚓",
+      "blurb": "A harbour far down the coast.",
+      "at": [
+        10.28,
+        40.12
+      ]
+    },
+    "$DHW": {
+      "name": "A dhow",
+      "icon": "⛵",
+      "blurb": "A dhow."
+    },
+    "$MTP": {
+      "name": "A mtepe sewn boat",
+      "icon": "⛵",
+      "blurb": "A mtepe, its planks sewn with coir."
+    },
+    "$CNO": {
+      "name": "A dugout canoe",
+      "icon": "🛶",
+      "blurb": "A dugout canoe."
+    }
+  }
+}

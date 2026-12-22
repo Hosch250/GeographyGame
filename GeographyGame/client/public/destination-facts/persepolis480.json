@@ -1,0 +1,390 @@
+{
+  "deck": "persepolis480",
+  "title": "Persepolis",
+  "tiles": {
+    "STR": {
+      "name": "The great stairway",
+      "icon": "🪜",
+      "blurb": "A double stairway of shallow steps, said to be climbable on horseback.",
+      "at": [
+        29.9345,
+        52.8895
+      ]
+    },
+    "GTE": {
+      "name": "The Gate of All Nations",
+      "icon": "🚪",
+      "blurb": "Xerxes' gateway hall, its inscription in Old Persian, Elamite and Babylonian.",
+      "at": [
+        29.9357,
+        52.8898
+      ]
+    },
+    "LMS": {
+      "name": "The lamassu",
+      "icon": "🐂",
+      "blurb": "Huge winged bulls with human heads guard the gate.",
+      "at": [
+        29.9358,
+        52.8897
+      ]
+    },
+    "TRC": {
+      "name": "The terrace walls",
+      "icon": "🧱",
+      "blurb": "The platform of cut stone, about 450 by 300 metres, built against the mountain.",
+      "at": [
+        29.934,
+        52.889
+      ]
+    },
+    "CIS": {
+      "name": "The cisterns and drains",
+      "icon": "💧",
+      "blurb": "Drains cut into the rock carried rain and mountain water away.",
+      "at": [
+        29.9355,
+        52.8935
+      ]
+    },
+    "APD": {
+      "name": "The Apadana",
+      "icon": "🏛️",
+      "blurb": "The great audience hall begun by Darius, its roof held up by 72 columns about 20 metres tall.",
+      "at": [
+        29.9352,
+        52.891
+      ]
+    },
+    "TRB": {
+      "name": "The tribute reliefs",
+      "icon": "🎁",
+      "blurb": "Reliefs of 23 peoples bringing gifts, from Ethiopians with an okapi to Indians with gold dust.",
+      "at": [
+        29.9348,
+        52.8913
+      ]
+    },
+    "COL": {
+      "name": "The bull-headed columns",
+      "icon": "🐂",
+      "blurb": "The columns ended in pairs of bulls, back to back, holding the roof beams.",
+      "at": [
+        29.9353,
+        52.8908
+      ]
+    },
+    "NWR": {
+      "name": "Nowruz tribute",
+      "icon": "🌸",
+      "blurb": "Many think the tribute was brought at Nowruz, the spring New Year. It's an idea, not a recorded fact.",
+      "at": [
+        29.935,
+        52.8912
+      ]
+    },
+    "AUD": {
+      "name": "The audience relief",
+      "icon": "🤴",
+      "blurb": "A relief of the enthroned king receiving an official, with his heir behind him.",
+      "at": [
+        29.933,
+        52.893
+      ]
+    },
+    "FND": {
+      "name": "The foundation tablets",
+      "icon": "🪙",
+      "blurb": "Gold and silver tablets buried under the Apadana's corners, naming Darius's empire from India to Ethiopia.",
+      "at": [
+        29.9354,
+        52.8906
+      ]
+    },
+    "TCH": {
+      "name": "The Tachara of Darius",
+      "icon": "🏛️",
+      "blurb": "Darius's smaller private palace, its doorways carved with the king fighting monsters.",
+      "at": [
+        29.9345,
+        52.8915
+      ]
+    },
+    "HAD": {
+      "name": "Xerxes's Hadish",
+      "icon": "🏛️",
+      "blurb": "Xerxes' palace on the highest part of the terrace.",
+      "at": [
+        29.9335,
+        52.892
+      ]
+    },
+    "HRM": {
+      "name": "The harem",
+      "icon": "🏠",
+      "blurb": "A wing of rooms traditionally called the harem; its real use is not known.",
+      "at": [
+        29.933,
+        52.8925
+      ]
+    },
+    "HND": {
+      "name": "The Hall of a Hundred Columns going up",
+      "icon": "🏗️",
+      "blurb": "The Throne Hall, begun by Xerxes and finished by his son, the largest hall on the terrace.",
+      "at": [
+        29.9358,
+        52.8925
+      ]
+    },
+    "TRP": {
+      "name": "The Tripylon",
+      "icon": "🚪",
+      "blurb": "The central three-doored hall linking the palaces.",
+      "at": [
+        29.9343,
+        52.8922
+      ]
+    },
+    "BNQ": {
+      "name": "A royal banquet",
+      "icon": "🍷",
+      "blurb": "The king dined with up to 15,000 guests, wrote a Greek; most ate in the courtyards.",
+      "at": [
+        29.9338,
+        52.8918
+      ]
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💰",
+      "blurb": "The treasury that Alexander emptied in 330 BC, said to need thousands of camels.",
+      "at": [
+        29.9328,
+        52.8935
+      ]
+    },
+    "TAB": {
+      "name": "The fortification tablets",
+      "icon": "📜",
+      "blurb": "Thousands of clay tablets in Elamite record rations and travel from 509 to 493 BC.",
+      "at": [
+        29.9365,
+        52.8935
+      ]
+    },
+    "ARC": {
+      "name": "The archive",
+      "icon": "🗄️",
+      "blurb": "The treasury's own tablets record payments to craftsmen, some of them women.",
+      "at": [
+        29.933,
+        52.8938
+      ]
+    },
+    "RAT": {
+      "name": "Workers' rations",
+      "icon": "🌾",
+      "blurb": "Workers from across the empire were paid in grain, wine and beer. Women got maternity rations.",
+      "at": [
+        29.9362,
+        52.893
+      ]
+    },
+    "ARM": {
+      "name": "The armoury",
+      "icon": "🏹",
+      "blurb": "Weapons stored near the treasury.",
+      "at": [
+        29.9325,
+        52.894
+      ]
+    },
+    "TWN": {
+      "name": "The lower town",
+      "icon": "🏘️",
+      "blurb": "Houses and halls on the plain below the terrace.",
+      "at": [
+        29.938,
+        52.886
+      ]
+    },
+    "WKS": {
+      "name": "Stonecutters' workshops",
+      "icon": "🔨",
+      "blurb": "Masons from Ionia, Lydia, Egypt and Babylon worked the stone.",
+      "at": [
+        29.937,
+        52.888
+      ]
+    },
+    "IMM": {
+      "name": "The Immortals' camp",
+      "icon": "🛡️",
+      "blurb": "The king's guard of 10,000, called the Immortals by Herodotus because every fallen man was replaced.",
+      "at": [
+        29.939,
+        52.89
+      ]
+    },
+    "PRD": {
+      "name": "A paradise garden",
+      "icon": "🌳",
+      "blurb": "A walled park of trees and water, a pairidaeza, the origin of our word paradise.",
+      "at": [
+        29.94,
+        52.885
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "Traders supplying the court and the workers.",
+      "at": [
+        29.9385,
+        52.887
+      ]
+    },
+    "FIR": {
+      "name": "A fire altar",
+      "icon": "🔥",
+      "blurb": "Fire was sacred to the Persians, who worshipped Ahura Mazda.",
+      "at": [
+        29.9375,
+        52.885
+      ]
+    },
+    "KTM": {
+      "name": "Kuh-e Rahmat",
+      "icon": "⛰️",
+      "blurb": "The Mountain of Mercy behind the terrace.",
+      "at": [
+        29.937,
+        52.905
+      ]
+    },
+    "TMB": {
+      "name": "The royal tomb above the terrace",
+      "icon": "⚰️",
+      "blurb": "Later kings cut their tombs into this mountainside. In 480 the royal tomb was Darius's, at Naqsh-e Rostam.",
+      "at": [
+        29.934,
+        52.896
+      ]
+    },
+    "QRY": {
+      "name": "The quarries",
+      "icon": "🪨",
+      "blurb": "The grey limestone for the terrace came from nearby quarries.",
+      "at": [
+        29.94,
+        52.9
+      ]
+    },
+    "VWS": {
+      "name": "The view over the plain",
+      "icon": "👁️",
+      "blurb": "The terrace looks west over the Marvdasht plain.",
+      "at": [
+        29.936,
+        52.897
+      ]
+    },
+    "FTF": {
+      "name": "The fortifications",
+      "icon": "🧱",
+      "blurb": "Mudbrick walls and towers ran up the mountain behind.",
+      "at": [
+        29.936,
+        52.895
+      ]
+    },
+    "PSG": {
+      "name": "Pasargadae",
+      "icon": "🏛️",
+      "blurb": "Cyrus the Great's capital, with its palaces and gardens.",
+      "at": [
+        30.199,
+        53.179
+      ]
+    },
+    "CYR": {
+      "name": "Cyrus's tomb",
+      "icon": "⚰️",
+      "blurb": "Cyrus's stone tomb on its stepped base.",
+      "at": [
+        30.194,
+        53.167
+      ]
+    },
+    "NQR": {
+      "name": "Naqsh-e Rostam",
+      "icon": "⚰️",
+      "blurb": "Darius's rock-cut tomb, high on the cliff. Xerxes' would follow.",
+      "at": [
+        29.989,
+        52.874
+      ]
+    },
+    "ISK": {
+      "name": "Istakhr",
+      "icon": "🏘️",
+      "blurb": "The town near Persepolis that outlived it.",
+      "at": [
+        29.98,
+        52.909
+      ]
+    },
+    "PUL": {
+      "name": "The Pulvar valley",
+      "icon": "🏞️",
+      "blurb": "The river valley between Persepolis and Pasargadae.",
+      "at": [
+        30.1,
+        53.05
+      ]
+    },
+    "NQJ": {
+      "name": "Naqsh-e Rajab",
+      "icon": "🪨",
+      "blurb": "A rock niche north of the terrace. Its carvings are Sasanian, 700 years later.",
+      "at": [
+        29.97,
+        52.889
+      ]
+    },
+    "SHR": {
+      "name": "The road to Shiraz",
+      "icon": "🛣️",
+      "blurb": "The road south-west towards the Persian Gulf.",
+      "at": [
+        29.7,
+        52.6
+      ]
+    },
+    "MRV": {
+      "name": "The Marvdasht hunt",
+      "icon": "🦌",
+      "blurb": "Persian kings hunted lions and deer on horseback.",
+      "at": [
+        29.87,
+        52.8
+      ]
+    },
+    "$ANG": {
+      "name": "A royal relay rider",
+      "icon": "🏇",
+      "blurb": "Relay riders on the royal roads: 'neither snow nor rain stays these couriers', wrote Herodotus."
+    },
+    "$HRS": {
+      "name": "A Nisaean horse",
+      "icon": "🐎",
+      "blurb": "The great Nisaean horses were bred for the king's cavalry."
+    },
+    "$CRT": {
+      "name": "An ox cart",
+      "icon": "🐂",
+      "blurb": "Ox carts hauled stone and supplies."
+    }
+  }
+}

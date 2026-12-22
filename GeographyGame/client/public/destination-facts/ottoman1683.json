@@ -1,0 +1,317 @@
+{
+  "deck": "ottoman1683",
+  "title": "The Ottoman Empire",
+  "tiles": {
+    "RUM": {
+      "name": "Rumelia",
+      "icon": "",
+      "blurb": "Capital: Sofia.",
+      "today": "Bulgaria, North Macedonia, Albania and northern Greece"
+    },
+    "BSA": {
+      "name": "Bosnia",
+      "icon": "",
+      "blurb": "Capital: Sarajevo.",
+      "today": "Bosnia and Herzegovina"
+    },
+    "TMS": {
+      "name": "Temeşvar",
+      "icon": "",
+      "blurb": "Capital: Temeşvar.",
+      "today": "The Banat, Romania and Serbia"
+    },
+    "BUD": {
+      "name": "Buda",
+      "icon": "",
+      "blurb": "Capital: Buda.",
+      "today": "Central Hungary"
+    },
+    "EGR": {
+      "name": "Eğri",
+      "icon": "",
+      "blurb": "Capital: Eğri.",
+      "today": "North-eastern Hungary"
+    },
+    "KNZ": {
+      "name": "Kanizsa",
+      "icon": "",
+      "blurb": "Capital: Kanizsa.",
+      "today": "South-western Hungary"
+    },
+    "UYV": {
+      "name": "Uyvar",
+      "icon": "",
+      "blurb": "Capital: Uyvar.",
+      "today": "South-western Slovakia"
+    },
+    "VRD": {
+      "name": "Varad",
+      "icon": "",
+      "blurb": "Capital: Varad.",
+      "today": "Oradea and Crișana, Romania"
+    },
+    "SLS": {
+      "name": "Silistra",
+      "icon": "",
+      "blurb": "Capital: Silistra.",
+      "today": "North-eastern Bulgaria, Dobruja and the Black Sea steppe"
+    },
+    "KFE": {
+      "name": "Kefe",
+      "icon": "",
+      "blurb": "Capital: Kefe.",
+      "today": "The south coast of Crimea"
+    },
+    "CEZ": {
+      "name": "The Archipelago",
+      "icon": "",
+      "blurb": "Capital: Gallipoli.",
+      "today": "The Aegean islands and the Dardanelles"
+    },
+    "MRA": {
+      "name": "Morea",
+      "icon": "",
+      "blurb": "Capital: Mistra.",
+      "today": "The Peloponnese"
+    },
+    "KND": {
+      "name": "Crete",
+      "icon": "",
+      "blurb": "Capital: Kandiye.",
+      "today": "Crete, taken in 1669"
+    },
+    "CPS": {
+      "name": "Cyprus",
+      "icon": "",
+      "blurb": "Capital: Nicosia.",
+      "today": "Cyprus"
+    },
+    "CRK": {
+      "name": "Crimean Khanate",
+      "icon": "",
+      "blurb": "Capital: Bakhchysarai.",
+      "today": "Crimea and the steppe to the north"
+    },
+    "MLD": {
+      "name": "Moldavia",
+      "icon": "",
+      "blurb": "Capital: Iași.",
+      "today": "Moldova and eastern Romania"
+    },
+    "WLC": {
+      "name": "Wallachia",
+      "icon": "",
+      "blurb": "Capital: Bucharest.",
+      "today": "Southern Romania"
+    },
+    "TRS": {
+      "name": "Transylvania",
+      "icon": "",
+      "blurb": "Capital: Gyulafehérvár.",
+      "today": "Transylvania"
+    },
+    "RGS": {
+      "name": "Ragusa",
+      "icon": "",
+      "blurb": "Capital: Ragusa.",
+      "today": "Dubrovnik"
+    },
+    "ANA": {
+      "name": "Anatolia",
+      "icon": "",
+      "blurb": "Capital: Kütahya.",
+      "today": "Western and northern Turkey"
+    },
+    "KRM": {
+      "name": "Karaman",
+      "icon": "",
+      "blurb": "Capital: Konya.",
+      "today": "South-central Turkey"
+    },
+    "SVS": {
+      "name": "Sivas",
+      "icon": "",
+      "blurb": "Capital: Sivas.",
+      "today": "North-central Turkey"
+    },
+    "ADN": {
+      "name": "Adana",
+      "icon": "",
+      "blurb": "Capital: Adana.",
+      "today": "Cilicia"
+    },
+    "DLK": {
+      "name": "Maraş",
+      "icon": "",
+      "blurb": "Capital: Maraş.",
+      "today": "Kahramanmaraş and Malatya"
+    },
+    "TRB": {
+      "name": "Trebizond",
+      "icon": "",
+      "blurb": "Capital: Trebizond.",
+      "today": "The eastern Black Sea coast"
+    },
+    "ERZ": {
+      "name": "Erzurum",
+      "icon": "",
+      "blurb": "Capital: Erzurum.",
+      "today": "Erzurum"
+    },
+    "KRS": {
+      "name": "Kars",
+      "icon": "",
+      "blurb": "Capital: Kars.",
+      "today": "Kars"
+    },
+    "CLD": {
+      "name": "Çıldır",
+      "icon": "",
+      "blurb": "Capital: Ahıska.",
+      "today": "South-western Georgia and Ardahan"
+    },
+    "VAN": {
+      "name": "Van",
+      "icon": "",
+      "blurb": "Capital: Van.",
+      "today": "Van and Hakkari"
+    },
+    "DYB": {
+      "name": "Diyarbekir",
+      "icon": "",
+      "blurb": "Capital: Diyarbekir.",
+      "today": "South-eastern Turkey"
+    },
+    "RAQ": {
+      "name": "Raqqa",
+      "icon": "",
+      "blurb": "Capital: Urfa.",
+      "today": "Urfa and the Syrian Jazira"
+    },
+    "MSL": {
+      "name": "Mosul",
+      "icon": "",
+      "blurb": "Capital: Mosul.",
+      "today": "Northern Iraq"
+    },
+    "SHZ": {
+      "name": "Shahrizor",
+      "icon": "",
+      "blurb": "Capital: Kirkuk.",
+      "today": "Kirkuk and Sulaymaniyah"
+    },
+    "BAG": {
+      "name": "Baghdad",
+      "icon": "",
+      "blurb": "Capital: Baghdad.",
+      "today": "Central Iraq"
+    },
+    "BSR": {
+      "name": "Basra",
+      "icon": "",
+      "blurb": "Capital: Basra.",
+      "today": "Southern Iraq"
+    },
+    "LHS": {
+      "name": "Lahsa",
+      "icon": "",
+      "blurb": "Capital: Hofuf.",
+      "today": "Al-Ahsa, Saudi Arabia"
+    },
+    "ALP": {
+      "name": "Aleppo",
+      "icon": "",
+      "blurb": "Capital: Aleppo.",
+      "today": "Northern Syria"
+    },
+    "TRP": {
+      "name": "Tripoli",
+      "icon": "",
+      "blurb": "Capital: Tripoli.",
+      "today": "Northern Lebanon and coastal Syria"
+    },
+    "SID": {
+      "name": "Sidon",
+      "icon": "",
+      "blurb": "Capital: Sidon.",
+      "today": "Southern Lebanon and Galilee"
+    },
+    "DMS": {
+      "name": "Damascus",
+      "icon": "",
+      "blurb": "Capital: Damascus.",
+      "today": "Southern Syria, Jordan and Palestine"
+    },
+    "MIS": {
+      "name": "Egypt",
+      "icon": "",
+      "blurb": "Capital: Cairo.",
+      "today": "Egypt"
+    },
+    "HJZ": {
+      "name": "Hejaz",
+      "icon": "",
+      "blurb": "Capital: Mecca.",
+      "today": "The Hejaz, Saudi Arabia"
+    },
+    "HBS": {
+      "name": "Habesh",
+      "icon": "",
+      "blurb": "Capital: Massawa.",
+      "today": "The Red Sea coast of Eritrea and Sudan"
+    },
+    "TRL": {
+      "name": "Tripolitania",
+      "icon": "",
+      "blurb": "Capital: Tripoli.",
+      "today": "Libya"
+    },
+    "TNS": {
+      "name": "Tunis",
+      "icon": "",
+      "blurb": "Capital: Tunis.",
+      "today": "Tunisia"
+    },
+    "ALG": {
+      "name": "Algiers",
+      "icon": "",
+      "blurb": "Capital: Algiers.",
+      "today": "Northern Algeria"
+    },
+    "$MED": {
+      "name": "Mediterranean Sea",
+      "icon": "",
+      "blurb": "Links 13 places."
+    },
+    "$BLK": {
+      "name": "Black Sea",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$DAN": {
+      "name": "Danube",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$RED": {
+      "name": "Red Sea",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$TIG": {
+      "name": "Tigris and Euphrates",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$PGF": {
+      "name": "Persian Gulf",
+      "icon": "",
+      "blurb": "Links 2 places."
+    },
+    "$HAJ": {
+      "name": "The pilgrim caravan",
+      "icon": "",
+      "blurb": "Links 4 places."
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "deck": "francigena990",
+  "title": "Via Francigena",
+  "tiles": {
+    "CNT": {
+      "name": "Canterbury",
+      "icon": "⛪",
+      "blurb": "Sigeric became archbishop of Canterbury in 990 and set out for Rome.",
+      "today": "Canterbury, England",
+      "src": "Sigeric's itinerary (British Library, Cotton Tiberius B V)"
+    },
+    "BLS": {
+      "name": "The archbishop's blessing",
+      "icon": "🙏",
+      "blurb": "Archbishops travelled to Rome to receive the pallium in person from the pope.",
+      "today": "Canterbury, England",
+      "src": "Anglo-Saxon Chronicle, 990"
+    },
+    "DOV": {
+      "name": "Dover",
+      "icon": "⚓",
+      "blurb": "The crossing to the Continent.",
+      "today": "Dover, England",
+      "src": "Sigeric's itinerary"
+    },
+    "SUM": {
+      "name": "Sumeran",
+      "icon": "🏘️",
+      "blurb": "Sumeran, the last stage of the list, on the French coast.",
+      "today": "Wissant area, France",
+      "src": "Sigeric's itinerary",
+      "debated": "Usually placed at Sombre, near Wissant."
+    },
+    "GSN": {
+      "name": "Guînes",
+      "icon": "🏘️",
+      "blurb": "Gisne, a stage near the coast.",
+      "today": "Guînes, France",
+      "src": "Sigeric's itinerary"
+    },
+    "TRW": {
+      "name": "Thérouanne",
+      "icon": "⛪",
+      "blurb": "Teranburh, a bishop's city, destroyed in 1553.",
+      "today": "Thérouanne, France",
+      "src": "Sigeric's itinerary"
+    },
+    "ARR": {
+      "name": "Arras",
+      "icon": "⛪",
+      "blurb": "Atherats, a city with the abbey of Saint-Vaast.",
+      "today": "Arras, France",
+      "src": "Sigeric's itinerary"
+    },
+    "LAO": {
+      "name": "Laon",
+      "icon": "⛰️",
+      "blurb": "Mundlothuin, a hilltop city, still a seat of the last Carolingian kings.",
+      "today": "Laon, France",
+      "src": "Sigeric's itinerary"
+    },
+    "RHM": {
+      "name": "Reims cathedral",
+      "icon": "⛪",
+      "blurb": "Rems, where the kings of France were crowned. Today's Gothic cathedral came later.",
+      "today": "Reims, France",
+      "src": "Sigeric's itinerary"
+    },
+    "CHA": {
+      "name": "Châlons",
+      "icon": "⛪",
+      "blurb": "Chateluns.",
+      "today": "Châlons-en-Champagne, France",
+      "src": "Sigeric's itinerary"
+    },
+    "BAR": {
+      "name": "Bar-sur-Aube",
+      "icon": "🏘️",
+      "blurb": "Bar, a market town of Champagne.",
+      "today": "Bar-sur-Aube, France",
+      "src": "Sigeric's itinerary"
+    },
+    "LNG": {
+      "name": "Langres",
+      "icon": "🏰",
+      "blurb": "Langres, a walled city on a ridge.",
+      "today": "Langres, France",
+      "src": "Sigeric's itinerary"
+    },
+    "BES": {
+      "name": "Besançon",
+      "icon": "⛪",
+      "blurb": "Bysiceon, a city in a loop of the Doubs.",
+      "today": "Besançon, France",
+      "src": "Sigeric's itinerary"
+    },
+    "PON": {
+      "name": "Pontarlier",
+      "icon": "🏘️",
+      "blurb": "Punterlin, below the Jura passes.",
+      "today": "Pontarlier, France",
+      "src": "Sigeric's itinerary"
+    },
+    "LAU": {
+      "name": "Lausanne",
+      "icon": "⛪",
+      "blurb": "Losanna, a bishop's city above Lake Geneva.",
+      "today": "Lausanne, Switzerland",
+      "src": "Sigeric's itinerary"
+    },
+    "VEV": {
+      "name": "Vevey",
+      "icon": "🌊",
+      "blurb": "Vivaec, on the lake shore.",
+      "today": "Vevey, Switzerland",
+      "src": "Sigeric's itinerary"
+    },
+    "SMA": {
+      "name": "Saint-Maurice abbey",
+      "icon": "⛪",
+      "blurb": "Sancte Maurici, an abbey founded in 515 at the shrine of the martyr Maurice.",
+      "today": "Saint-Maurice, Switzerland",
+      "src": "Sigeric's itinerary"
+    },
+    "BSB": {
+      "name": "The Great St Bernard",
+      "icon": "🏔️",
+      "blurb": "Sancte Remei, the stage below the pass the Romans called the Summus Poeninus.",
+      "today": "Great St Bernard Pass, Switzerland–Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "HSP": {
+      "name": "The pass hospice",
+      "icon": "🏠",
+      "blurb": "Travellers sheltered where they could. The famous hospice was founded about 60 years later.",
+      "today": "Great St Bernard Pass, Switzerland–Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "AOS": {
+      "name": "Aosta",
+      "icon": "🏛️",
+      "blurb": "Agusta, a Roman town with its arch and gates.",
+      "today": "Aosta, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "IVR": {
+      "name": "Ivrea",
+      "icon": "🏘️",
+      "blurb": "Everi, where the valley opens on the plain.",
+      "today": "Ivrea, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "VCL": {
+      "name": "Vercelli",
+      "icon": "⛪",
+      "blurb": "Vercel, a bishop's city.",
+      "today": "Vercelli, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "PAV": {
+      "name": "Pavia",
+      "icon": "👑",
+      "blurb": "Pamphica, the old capital of the kings of Italy.",
+      "today": "Pavia, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "PCZ": {
+      "name": "Piacenza",
+      "icon": "🏘️",
+      "blurb": "Placentia, where the road crossed the Po.",
+      "today": "Piacenza, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "FID": {
+      "name": "Fidenza",
+      "icon": "⛪",
+      "blurb": "Sancte Domnine, the shrine of a martyr.",
+      "today": "Fidenza, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "MBR": {
+      "name": "Mons Bardonis",
+      "icon": "⛰️",
+      "blurb": "The pass over the Apennines, then called Mons Bardonis.",
+      "today": "Cisa Pass, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "PTR": {
+      "name": "Pontremoli",
+      "icon": "🏘️",
+      "blurb": "Puntremel, at the foot of the pass.",
+      "today": "Pontremoli, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "LUN": {
+      "name": "Luni",
+      "icon": "🏛️",
+      "blurb": "Luna, a Roman port city slowly emptying.",
+      "today": "Luni, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "LUC": {
+      "name": "Lucca and the Volto Santo",
+      "icon": "✝️",
+      "blurb": "Luca, where pilgrims venerated the Volto Santo, a carved crucifix.",
+      "today": "Lucca, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "SGM": {
+      "name": "San Gimignano",
+      "icon": "🏘️",
+      "blurb": "Sce Gemiane, a hill village. Its towers came later.",
+      "today": "San Gimignano, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "SIE": {
+      "name": "Siena",
+      "icon": "🏘️",
+      "blurb": "Seocine, a small hill town.",
+      "today": "Siena, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "SQR": {
+      "name": "San Quirico",
+      "icon": "⛪",
+      "blurb": "Sce Quiric.",
+      "today": "San Quirico d'Orcia, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "BOL": {
+      "name": "Bolsena",
+      "icon": "🌊",
+      "blurb": "Sancte Cristine, by the volcanic lake.",
+      "today": "Bolsena, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "VIT": {
+      "name": "Viterbo",
+      "icon": "🏘️",
+      "blurb": "Furcari, near Viterbo.",
+      "today": "Viterbo, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "SUT": {
+      "name": "Sutri",
+      "icon": "🏛️",
+      "blurb": "Suteria, an Etruscan town on its rock.",
+      "today": "Sutri, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "MGD": {
+      "name": "Monte Mario, the Mount of Joy",
+      "icon": "⛰️",
+      "blurb": "From the hill pilgrims first saw Rome, and called it the Mount of Joy.",
+      "today": "Monte Mario, Rome, Italy",
+      "src": "Sigeric's itinerary"
+    },
+    "SPT": {
+      "name": "Saint Peter's",
+      "icon": "⛪",
+      "blurb": "Sigeric visited 23 churches in two days, starting with the old basilica of Saint Peter.",
+      "today": "Vatican City",
+      "src": "Sigeric's itinerary (the list of Roman churches)"
+    },
+    "PAL": {
+      "name": "The pallium from the pope",
+      "icon": "🧣",
+      "blurb": "Pope John XV gave Sigeric the pallium, a woollen band, and he dined with him.",
+      "today": "Vatican City",
+      "src": "Sigeric's itinerary"
+    },
+    "HOS": {
+      "name": "A pilgrims' hostel",
+      "icon": "🏠",
+      "blurb": "Hostels along the road gave pilgrims a bed and food.",
+      "src": "Ohler, Medieval Travellers"
+    },
+    "ABB": {
+      "name": "Monastery guesthouse",
+      "icon": "⛪",
+      "blurb": "Monasteries had to receive guests as Christ himself.",
+      "src": "Rule of Saint Benedict, ch. 53"
+    },
+    "REL": {
+      "name": "Relics on the way",
+      "icon": "🦴",
+      "blurb": "Pilgrims prayed at saints' shrines along the way.",
+      "src": "Ohler, Medieval Travellers"
+    },
+    "$CHN": {
+      "name": "Crossing the Channel",
+      "icon": "⛵",
+      "blurb": "A ship across the Channel.",
+      "src": "Sigeric's itinerary"
+    },
+    "$HRS": {
+      "name": "A borrowed horse",
+      "icon": "🐎",
+      "blurb": "An archbishop rode, with a retinue.",
+      "src": "Ohler, Medieval Travellers"
+    },
+    "~SNW": {
+      "name": "Snow on the pass",
+      "icon": "❄️",
+      "blurb": "Snow could close the pass for months. It locks day 4 until the next turn of whoever drew it.",
+      "src": "Ohler, Medieval Travellers"
+    },
+    "~FLD": {
+      "name": "The Po in flood",
+      "icon": "🌊",
+      "blurb": "The Po and its tributaries flooded the plain. It locks day 5 until the next turn of whoever drew it.",
+      "src": "Ohler, Medieval Travellers"
+    }
+  }
+}

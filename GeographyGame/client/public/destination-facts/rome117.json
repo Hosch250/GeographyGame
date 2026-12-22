@@ -1,0 +1,399 @@
+{
+  "deck": "rome117",
+  "title": "Rome",
+  "tiles": {
+    "FOR": {
+      "name": "The Forum Romanum",
+      "icon": "🏛️",
+      "blurb": "The old heart of Rome, crowded with temples, basilicas and statues of eight centuries.",
+      "at": [
+        41.8925,
+        12.4853
+      ]
+    },
+    "ROS": {
+      "name": "The Rostra",
+      "icon": "🗣️",
+      "blurb": "The speakers' platform, decorated with the bronze rams of captured warships.",
+      "at": [
+        41.8927,
+        12.4844
+      ]
+    },
+    "CUR": {
+      "name": "The Senate house",
+      "icon": "🪑",
+      "blurb": "The Curia, where the Senate met. Under the emperors it advised far more than it ruled.",
+      "at": [
+        41.8933,
+        12.4847
+      ]
+    },
+    "VES": {
+      "name": "The House of the Vestals",
+      "icon": "🔥",
+      "blurb": "Home of the Vestal Virgins, who kept the sacred fire of Rome burning in the round temple next door.",
+      "at": [
+        41.8917,
+        12.4865
+      ]
+    },
+    "TRF": {
+      "name": "Trajan's Forum",
+      "icon": "🏛️",
+      "blurb": "The newest and largest forum, paid for with the spoils of Dacia and opened in 112.",
+      "at": [
+        41.895,
+        12.4848
+      ]
+    },
+    "COL": {
+      "name": "Trajan's Column",
+      "icon": "🗼",
+      "blurb": "The 30-metre column carved in a spiral with the Dacian wars. Trajan's ashes were placed in its base in 117.",
+      "at": [
+        41.8958,
+        12.4843
+      ]
+    },
+    "MKT": {
+      "name": "Trajan's Market",
+      "icon": "🛍️",
+      "blurb": "Terraces of shops and offices cut into the Quirinal hill behind Trajan's Forum.",
+      "at": [
+        41.8958,
+        12.4862
+      ]
+    },
+    "DOM": {
+      "name": "The Domus Augustana",
+      "icon": "👑",
+      "blurb": "Domitian's palace on the Palatine, still the emperors' home. Our word palace comes from the hill.",
+      "at": [
+        41.888,
+        12.487
+      ]
+    },
+    "CRC": {
+      "name": "The Circus Maximus races",
+      "icon": "🏇",
+      "blurb": "Chariot racing for some 150,000 spectators, the four colours cheered by rival factions.",
+      "at": [
+        41.8861,
+        12.4851
+      ]
+    },
+    "HUT": {
+      "name": "The Hut of Romulus",
+      "icon": "🛖",
+      "blurb": "A thatched hut kept on the Palatine as the home of Romulus, carefully rebuilt whenever it burned.",
+      "at": [
+        41.8893,
+        12.484
+      ]
+    },
+    "STA": {
+      "name": "The palace stadium",
+      "icon": "🌳",
+      "blurb": "The sunken garden in the shape of a racetrack, part of the imperial palace.",
+      "at": [
+        41.8877,
+        12.4877
+      ]
+    },
+    "SAL": {
+      "name": "Morning call on a patron",
+      "icon": "🤝",
+      "blurb": "The salutatio: at dawn, clients in togas queued at their patron's door to greet him and hope for a gift.",
+      "at": [
+        41.8905,
+        12.4875
+      ]
+    },
+    "AMP": {
+      "name": "Games in the Colosseum",
+      "icon": "⚔️",
+      "blurb": "The Flavian Amphitheatre, opened in 80, where gladiators and wild beasts fought before 50,000.",
+      "at": [
+        41.8902,
+        12.4922
+      ]
+    },
+    "LUD": {
+      "name": "The Ludus Magnus",
+      "icon": "🛡️",
+      "blurb": "The main gladiator school beside the amphitheatre, with its own small training arena.",
+      "at": [
+        41.8899,
+        12.4955
+      ]
+    },
+    "COS": {
+      "name": "The Colossus of Nero",
+      "icon": "🗿",
+      "blurb": "Nero's 30-metre bronze statue, turned into the Sun god after his death. It later gave the Colosseum its name.",
+      "at": [
+        41.8905,
+        12.4908
+      ]
+    },
+    "ARC": {
+      "name": "The Arch of Titus",
+      "icon": "🎖️",
+      "blurb": "The arch celebrating Titus's capture of Jerusalem in 70, with the temple menorah carved in its passage.",
+      "at": [
+        41.8907,
+        12.4886
+      ]
+    },
+    "TTB": {
+      "name": "The Baths of Titus",
+      "icon": "🛁",
+      "blurb": "Public baths built quickly for the opening of the amphitheatre.",
+      "at": [
+        41.8925,
+        12.4945
+      ]
+    },
+    "PAN": {
+      "name": "Building the new Pantheon",
+      "icon": "🏗️",
+      "blurb": "The Pantheon was being rebuilt in these years under Trajan and Hadrian, with its great concrete dome.",
+      "at": [
+        41.8986,
+        12.4769
+      ]
+    },
+    "AGR": {
+      "name": "The Baths of Agrippa",
+      "icon": "🛁",
+      "blurb": "Rome's first great public baths, built by Augustus's general Agrippa.",
+      "at": [
+        41.898,
+        12.4757
+      ]
+    },
+    "ARA": {
+      "name": "The Ara Pacis",
+      "icon": "🕊️",
+      "blurb": "The Altar of Augustan Peace, carved with the imperial family in procession.",
+      "at": [
+        41.9062,
+        12.4755
+      ]
+    },
+    "MAU": {
+      "name": "The Mausoleum of Augustus",
+      "icon": "⚱️",
+      "blurb": "The huge round tomb of Augustus and his family by the Tiber. Trajan's ashes went instead to his column.",
+      "at": [
+        41.906,
+        12.4764
+      ]
+    },
+    "THE": {
+      "name": "The Theatre of Pompey",
+      "icon": "🎭",
+      "blurb": "Rome's first stone theatre, built by Pompey. Caesar was murdered in its attached hall.",
+      "at": [
+        41.8955,
+        12.4737
+      ]
+    },
+    "DST": {
+      "name": "Domitian's stadium",
+      "icon": "🏃",
+      "blurb": "Domitian's stadium for Greek-style athletics. Its outline survives as Piazza Navona.",
+      "at": [
+        41.8992,
+        12.4731
+      ]
+    },
+    "JUP": {
+      "name": "Temple of Jupiter",
+      "icon": "⚡",
+      "blurb": "The great temple of Jupiter Best and Greatest on the Capitol, where triumphs ended.",
+      "at": [
+        41.8925,
+        12.4818
+      ]
+    },
+    "TAB": {
+      "name": "The Tabularium",
+      "icon": "📜",
+      "blurb": "The state record office on the Capitol's slope above the Forum.",
+      "at": [
+        41.8929,
+        12.4832
+      ]
+    },
+    "TAR": {
+      "name": "The Tarpeian Rock",
+      "icon": "🪨",
+      "blurb": "The cliff from which traitors and murderers were once thrown.",
+      "at": [
+        41.8918,
+        12.4818
+      ]
+    },
+    "MAR": {
+      "name": "The Theatre of Marcellus",
+      "icon": "🎭",
+      "blurb": "The theatre Augustus dedicated to his nephew Marcellus, by the river.",
+      "at": [
+        41.8919,
+        12.4797
+      ]
+    },
+    "BOA": {
+      "name": "The cattle market",
+      "icon": "🐂",
+      "blurb": "The Forum Boarium, Rome's old cattle market by the Tiber harbour.",
+      "at": [
+        41.8888,
+        12.4815
+      ]
+    },
+    "SUB": {
+      "name": "The Subura",
+      "icon": "🏘️",
+      "blurb": "The noisy, crowded valley of shops and tenements behind the fora, where Julius Caesar grew up.",
+      "at": [
+        41.8955,
+        12.4908
+      ]
+    },
+    "INS": {
+      "name": "A six-storey insula",
+      "icon": "🏢",
+      "blurb": "Most Romans rented flats in tall apartment blocks. Trajan limited their height to about 18 metres after fires.",
+      "at": [
+        41.896,
+        12.492
+      ]
+    },
+    "TAV": {
+      "name": "A thermopolium",
+      "icon": "🍲",
+      "blurb": "A street counter selling hot food and wine, for the many Romans with no kitchen at home.",
+      "at": [
+        41.8952,
+        12.49
+      ]
+    },
+    "TRJ": {
+      "name": "The Baths of Trajan",
+      "icon": "🛁",
+      "blurb": "Trajan's vast new baths on the Oppian hill, opened in 109, the model for later imperial baths.",
+      "at": [
+        41.8935,
+        12.497
+      ]
+    },
+    "ESQ": {
+      "name": "Gardens of Maecenas",
+      "icon": "🌷",
+      "blurb": "Gardens on the Esquiline left to Augustus by his friend Maecenas, patron of Virgil and Horace.",
+      "at": [
+        41.895,
+        12.504
+      ]
+    },
+    "CEN": {
+      "name": "A banquet",
+      "icon": "🍇",
+      "blurb": "Dinner reclining on couches, from eggs to apples, as the poet Martial describes it.",
+      "at": [
+        41.8945,
+        12.499
+      ]
+    },
+    "OST": {
+      "name": "Ostia",
+      "icon": "⚓",
+      "blurb": "Rome's port at the mouth of the Tiber, full of warehouses, guild halls and apartment blocks.",
+      "at": [
+        41.7556,
+        12.2918
+      ]
+    },
+    "POR": {
+      "name": "Trajan's harbour at Portus",
+      "icon": "⛴️",
+      "blurb": "Trajan's new hexagonal harbour basin north of Ostia, finished around 112, safe for the grain ships from Egypt.",
+      "at": [
+        41.779,
+        12.26
+      ]
+    },
+    "TIB": {
+      "name": "Tibur and Hadrian's villa site",
+      "icon": "🏞️",
+      "blurb": "The hill town of Tibur, with its waterfalls. Hadrian, emperor from this year, would build his great villa below it.",
+      "at": [
+        41.942,
+        12.774
+      ]
+    },
+    "APP": {
+      "name": "The Via Appia tombs",
+      "icon": "🛣️",
+      "blurb": "The Queen of Roads ran south lined with tombs, since burial inside the city was forbidden.",
+      "at": [
+        41.858,
+        12.522
+      ]
+    },
+    "ALB": {
+      "name": "The Alban Hills",
+      "icon": "⛰️",
+      "blurb": "Volcanic hills and lakes south-east of Rome, dotted with villas, including Domitian's.",
+      "at": [
+        41.747,
+        12.65
+      ]
+    },
+    "PRA": {
+      "name": "Praeneste's oracle",
+      "icon": "🔮",
+      "blurb": "The great terraced sanctuary of Fortuna at Praeneste, where the goddess's lots were drawn.",
+      "at": [
+        41.841,
+        12.892
+      ]
+    },
+    "AQU": {
+      "name": "The aqueducts on the Campagna",
+      "icon": "🌉",
+      "blurb": "The arches striding across the countryside, bringing Rome about a million cubic metres of water a day.",
+      "at": [
+        41.85,
+        12.56
+      ]
+    },
+    "VEI": {
+      "name": "The ruins of Veii",
+      "icon": "🏚️",
+      "blurb": "The Etruscan city Rome besieged and destroyed in 396 BC, by now a small town among ruins.",
+      "at": [
+        42.023,
+        12.402
+      ]
+    },
+    "$LIT": {
+      "name": "A litter",
+      "icon": "🪑",
+      "blurb": "Carried through the crowded streets by slaves; wheeled traffic was banned in daylight."
+    },
+    "$BRG": {
+      "name": "A Tiber barge",
+      "icon": "⛵",
+      "blurb": "Barges were towed up the Tiber from the coast by oxen and men."
+    },
+    "$CAR": {
+      "name": "A hired carriage, outside the walls",
+      "icon": "🐎",
+      "blurb": "Carriages could not enter the city by day, so journeys began at the gates."
+    }
+  }
+}

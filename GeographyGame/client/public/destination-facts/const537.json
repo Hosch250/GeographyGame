@@ -1,0 +1,435 @@
+{
+  "deck": "const537",
+  "title": "Constantinople",
+  "tiles": {
+    "HSO": {
+      "name": "Hagia Sophia's dedication",
+      "icon": "⛪",
+      "blurb": "Justinian's new Hagia Sophia was dedicated on 27 December 537, built in under six years after the Nika riots burned the old church.",
+      "at": [
+        41.0086,
+        28.9802
+      ]
+    },
+    "DOM": {
+      "name": "Under the great dome",
+      "icon": "✨",
+      "blurb": "The dome seemed to float on a ring of windows, 'as if hung from heaven by a golden chain', wrote Procopius. It fell in an earthquake in 558 and was rebuilt higher.",
+      "at": [
+        41.0085,
+        28.98
+      ]
+    },
+    "AUG": {
+      "name": "The Augustaeum square",
+      "icon": "🏛️",
+      "blurb": "The paved square between Hagia Sophia, the palace and the Senate house.",
+      "at": [
+        41.0078,
+        28.979
+      ]
+    },
+    "MIL": {
+      "name": "The Milion",
+      "icon": "📏",
+      "blurb": "The monument from which every road distance in the empire was measured.",
+      "at": [
+        41.0083,
+        28.9773
+      ]
+    },
+    "HIR": {
+      "name": "Hagia Irene",
+      "icon": "⛪",
+      "blurb": "The Church of Holy Peace beside Hagia Sophia, also burned in 532 and rebuilt by Justinian.",
+      "at": [
+        41.0095,
+        28.9812
+      ]
+    },
+    "STE": {
+      "name": "Justinian's statue",
+      "icon": "🗿",
+      "blurb": "Justinian's bronze statue on horseback, raised on a column in the square a few years later.",
+      "at": [
+        41.0079,
+        28.9793
+      ]
+    },
+    "CHA": {
+      "name": "The Chalke gate",
+      "icon": "🚪",
+      "blurb": "The bronze-roofed entrance hall of the Great Palace, rebuilt by Justinian after the riots.",
+      "at": [
+        41.0068,
+        28.9785
+      ]
+    },
+    "PAL": {
+      "name": "The Great Palace",
+      "icon": "👑",
+      "blurb": "A sprawl of halls, churches and gardens running down the hill to the sea, home of the emperors for 700 years.",
+      "at": [
+        41.005,
+        28.977
+      ]
+    },
+    "MOS": {
+      "name": "The palace mosaics",
+      "icon": "🖼️",
+      "blurb": "Floor mosaics of hunters, animals and country life, laid in a palace courtyard in the 500s.",
+      "at": [
+        41.0053,
+        28.9768
+      ]
+    },
+    "AUD": {
+      "name": "An audience with Justinian and Theodora",
+      "icon": "🤴",
+      "blurb": "Visitors lay face down before the emperor and empress. Theodora, once an actress, stood beside him as an equal.",
+      "at": [
+        41.0055,
+        28.978
+      ]
+    },
+    "SER": {
+      "name": "Sergius and Bacchus",
+      "icon": "⛪",
+      "blurb": "The domed church Justinian and Theodora built by the palace, finished around 536. Later called Little Hagia Sophia.",
+      "at": [
+        41.003,
+        28.9715
+      ]
+    },
+    "BUK": {
+      "name": "The Boukoleon harbour",
+      "icon": "⚓",
+      "blurb": "The palace's private harbour on the Sea of Marmara.",
+      "at": [
+        41.0027,
+        28.979
+      ]
+    },
+    "HIP": {
+      "name": "Chariot races",
+      "icon": "🏇",
+      "blurb": "Four-horse chariots raced around the spina before up to 100,000 people.",
+      "at": [
+        41.006,
+        28.975
+      ]
+    },
+    "BLU": {
+      "name": "The Blues",
+      "icon": "🔵",
+      "blurb": "The Blue racing faction, part sports club and part political party. Justinian favoured them.",
+      "at": [
+        41.0063,
+        28.9748
+      ]
+    },
+    "GRN": {
+      "name": "The Greens",
+      "icon": "🟢",
+      "blurb": "The Greens, the Blues' rivals. In 532 the two joined in the Nika riots and nearly toppled Justinian.",
+      "at": [
+        41.0057,
+        28.9746
+      ]
+    },
+    "SPN": {
+      "name": "The serpent column",
+      "icon": "🐍",
+      "blurb": "The bronze column of three twisted snakes, brought from Delphi, where it celebrated the victory over Persia in 479 BC.",
+      "at": [
+        41.0058,
+        28.9752
+      ]
+    },
+    "OBE": {
+      "name": "The obelisk of Theodosius",
+      "icon": "🗼",
+      "blurb": "An Egyptian obelisk of Thutmose III, set up on a carved base by Theodosius in 390.",
+      "at": [
+        41.0062,
+        28.9754
+      ]
+    },
+    "KAT": {
+      "name": "The imperial box",
+      "icon": "🪑",
+      "blurb": "The Kathisma, the emperor's box, joined directly to the palace. In 532 30,000 rioters were killed in the arena below it.",
+      "at": [
+        41.0058,
+        28.9762
+      ]
+    },
+    "MES": {
+      "name": "The Mese",
+      "icon": "🛣️",
+      "blurb": "Middle Street, the colonnaded main avenue running west from the Milion through the forums.",
+      "at": [
+        41.0085,
+        28.975
+      ]
+    },
+    "CON": {
+      "name": "The Forum of Constantine",
+      "icon": "🏛️",
+      "blurb": "Constantine's round forum, with his statue on a porphyry column that still stands.",
+      "at": [
+        41.0086,
+        28.9713
+      ]
+    },
+    "SLK": {
+      "name": "The silk workshops",
+      "icon": "🧵",
+      "blurb": "Imperial workshops wove silk from raw thread bought through Persia. Silkworms were smuggled in around 552.",
+      "at": [
+        41.0078,
+        28.974
+      ]
+    },
+    "TAU": {
+      "name": "The Forum of Theodosius",
+      "icon": "🏛️",
+      "blurb": "The largest forum, with a triumphal arch and Theodosius's column.",
+      "at": [
+        41.0105,
+        28.964
+      ]
+    },
+    "BAZ": {
+      "name": "The Artopoleia bakers",
+      "icon": "🍞",
+      "blurb": "The bakers' stretch of the Mese. Bread was handed out free to many citizens.",
+      "at": [
+        41.0095,
+        28.969
+      ]
+    },
+    "ZEU": {
+      "name": "The Baths of Zeuxippus",
+      "icon": "🛁",
+      "blurb": "The great public baths by the hippodrome, full of classical statues. Burned in 532 and rebuilt.",
+      "at": [
+        41.007,
+        28.9775
+      ]
+    },
+    "BAS": {
+      "name": "The Basilica Cistern",
+      "icon": "💧",
+      "blurb": "Justinian's underground cistern, its roof held up by 336 columns, many taken from older buildings.",
+      "at": [
+        41.0084,
+        28.9779
+      ]
+    },
+    "PHI": {
+      "name": "The cistern of Philoxenos",
+      "icon": "💧",
+      "blurb": "An older covered cistern, the Binbirdirek, with 224 columns.",
+      "at": [
+        41.0068,
+        28.973
+      ]
+    },
+    "VAL": {
+      "name": "The Aqueduct of Valens",
+      "icon": "🌉",
+      "blurb": "The aqueduct that carried water across the valley between two of the city's hills, finished in 368.",
+      "at": [
+        41.016,
+        28.9555
+      ]
+    },
+    "APO": {
+      "name": "The Holy Apostles",
+      "icon": "⛪",
+      "blurb": "The church where the emperors were buried, being rebuilt by Justinian in these years.",
+      "at": [
+        41.0195,
+        28.9497
+      ]
+    },
+    "HOS": {
+      "name": "The hospital of Sampson",
+      "icon": "⚕️",
+      "blurb": "The hospital of Saint Sampson between Hagia Sophia and Hagia Irene, burned in 532 and rebuilt by Justinian.",
+      "at": [
+        41.0092,
+        28.9806
+      ]
+    },
+    "HRN": {
+      "name": "The Golden Horn quays",
+      "icon": "⛵",
+      "blurb": "The deep, sheltered inlet north of the city, lined with quays and warehouses.",
+      "at": [
+        41.017,
+        28.97
+      ]
+    },
+    "VEN": {
+      "name": "Foreign merchants",
+      "icon": "🌍",
+      "blurb": "Traders from Egypt, Syria, Italy and the steppes did business along the Golden Horn.",
+      "at": [
+        41.0165,
+        28.968
+      ]
+    },
+    "NEO": {
+      "name": "The Neorion dockyard",
+      "icon": "🛠️",
+      "blurb": "The old naval dockyard near the mouth of the Horn.",
+      "at": [
+        41.015,
+        28.977
+      ]
+    },
+    "CHN": {
+      "name": "The harbour chain",
+      "icon": "⛓️",
+      "blurb": "In wartime a great iron chain could be drawn across the Golden Horn to keep enemy fleets out.",
+      "at": [
+        41.016,
+        28.98
+      ]
+    },
+    "FSH": {
+      "name": "The fish market",
+      "icon": "🐟",
+      "blurb": "Tuna and mackerel swam through the Bosphorus in vast shoals and were landed on the Horn.",
+      "at": [
+        41.016,
+        28.973
+      ]
+    },
+    "GLD": {
+      "name": "The Golden Gate",
+      "icon": "🚪",
+      "blurb": "The ceremonial gate at the south end of the land walls, through which emperors entered in triumph.",
+      "at": [
+        40.9935,
+        28.9225
+      ]
+    },
+    "LND": {
+      "name": "The land walls",
+      "icon": "🧱",
+      "blurb": "The triple line of walls and moat built under Theodosius II, unbroken until 1204.",
+      "at": [
+        41.02,
+        28.925
+      ]
+    },
+    "STD": {
+      "name": "The monastery of Stoudios",
+      "icon": "📚",
+      "blurb": "The monastery of Saint John Stoudios, founded in 462 near the Golden Gate.",
+      "at": [
+        40.996,
+        28.9285
+      ]
+    },
+    "BLA": {
+      "name": "Blachernae",
+      "icon": "⛪",
+      "blurb": "The shrine of the Virgin at Blachernae by the Horn, keeper of her robe.",
+      "at": [
+        41.0365,
+        28.939
+      ]
+    },
+    "BOS": {
+      "name": "Up the Bosphorus",
+      "icon": "🌊",
+      "blurb": "The strait between Europe and Asia, lined with villas and churches.",
+      "at": [
+        41.085,
+        29.055
+      ]
+    },
+    "CHL": {
+      "name": "Chalcedon",
+      "icon": "🏘️",
+      "blurb": "The town across the water in Asia, where the great church council met in 451.",
+      "at": [
+        40.99,
+        29.025
+      ]
+    },
+    "PRI": {
+      "name": "The Princes' Islands",
+      "icon": "🏝️",
+      "blurb": "Islands in the Sea of Marmara, later a favourite place to exile fallen emperors.",
+      "at": [
+        40.858,
+        29.12
+      ]
+    },
+    "HEB": {
+      "name": "The Hebdomon parade ground",
+      "icon": "🎖️",
+      "blurb": "The army's parade ground and palace at the seventh milestone, where emperors were often acclaimed.",
+      "at": [
+        40.978,
+        28.872
+      ]
+    },
+    "NIC": {
+      "name": "Nicomedia",
+      "icon": "🏛️",
+      "blurb": "Diocletian's old capital at the head of the gulf, badly damaged by earthquakes.",
+      "at": [
+        40.765,
+        29.94
+      ]
+    },
+    "BLK": {
+      "name": "To the Black Sea mouth",
+      "icon": "🌊",
+      "blurb": "Where the Bosphorus opens into the Black Sea, guarded by forts.",
+      "at": [
+        41.22,
+        29.11
+      ]
+    },
+    "SEL": {
+      "name": "Selymbria",
+      "icon": "🏘️",
+      "blurb": "A walled town on the Marmara coast, on the road west.",
+      "at": [
+        41.073,
+        28.246
+      ]
+    },
+    "ANA": {
+      "name": "Hunting in Bithynia",
+      "icon": "🦌",
+      "blurb": "Hunting in the hills of Bithynia across the water.",
+      "at": [
+        40.6,
+        29.5
+      ]
+    },
+    "$FRY": {
+      "name": "A Bosphorus ferry",
+      "icon": "⛴️",
+      "blurb": "Boats across the strait to Chalcedon and up the Bosphorus."
+    },
+    "$LIT": {
+      "name": "A litter",
+      "icon": "🪑",
+      "blurb": "Carried by bearers through the city's streets."
+    },
+    "$HRS": {
+      "name": "A horse along the Via Egnatia",
+      "icon": "🐎",
+      "blurb": "The Via Egnatia ran west from the Golden Gate all the way to the Adriatic."
+    }
+  }
+}

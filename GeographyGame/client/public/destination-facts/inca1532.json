@@ -1,0 +1,320 @@
+{
+  "deck": "inca1532",
+  "title": "The Inca Empire",
+  "tiles": {
+    "CUZ": {
+      "name": "Cusco",
+      "icon": "",
+      "blurb": "Capital: Cusco.",
+      "today": "Cusco, Peru"
+    },
+    "SVL": {
+      "name": "The Sacred Valley",
+      "icon": "",
+      "blurb": "Capital: Ollantaytambo.",
+      "today": "The Urubamba valley, Peru"
+    },
+    "ABN": {
+      "name": "Abancay",
+      "icon": "",
+      "blurb": "Capital: Curamba.",
+      "today": "Apurímac, Peru"
+    },
+    "ADH": {
+      "name": "Andahuaylas",
+      "icon": "",
+      "blurb": "Capital: Andahuaylas.",
+      "today": "The Chanka lands, Peru"
+    },
+    "VLC": {
+      "name": "Vilcas",
+      "icon": "",
+      "blurb": "Capital: Vilcashuamán.",
+      "today": "Ayacucho, Peru"
+    },
+    "JAU": {
+      "name": "Jauja",
+      "icon": "",
+      "blurb": "Capital: Hatun Xauxa.",
+      "today": "The Mantaro valley, Peru"
+    },
+    "TRM": {
+      "name": "Tarma",
+      "icon": "",
+      "blurb": "Capital: Tarma.",
+      "today": "Junín, Peru"
+    },
+    "PUM": {
+      "name": "Pumpu",
+      "icon": "",
+      "blurb": "Capital: Pumpu.",
+      "today": "Lake Junín, Peru"
+    },
+    "HNU": {
+      "name": "Huánuco",
+      "icon": "",
+      "blurb": "Capital: Huánuco Pampa.",
+      "today": "Huánuco, Peru"
+    },
+    "CNC": {
+      "name": "Conchucos",
+      "icon": "",
+      "blurb": "Highland valleys east of the Cordillera Blanca.",
+      "today": "Áncash, Peru"
+    },
+    "HYL": {
+      "name": "Huaylas",
+      "icon": "",
+      "blurb": "The valley below the Cordillera Blanca, Peru's highest peaks.",
+      "today": "The Callejón de Huaylas, Peru"
+    },
+    "CJM": {
+      "name": "Cajamarca",
+      "icon": "",
+      "blurb": "Capital: Cajamarca.",
+      "today": "Cajamarca, Peru"
+    },
+    "CHP": {
+      "name": "Chachapoyas",
+      "icon": "",
+      "blurb": "Capital: Cochabamba (Chachapoyas).",
+      "today": "Amazonas, Peru"
+    },
+    "CHM": {
+      "name": "Chimor",
+      "icon": "",
+      "blurb": "Capital: Chan Chan.",
+      "today": "The north coast, round Trujillo"
+    },
+    "LMB": {
+      "name": "Lambayeque",
+      "icon": "",
+      "blurb": "Capital: Túcume.",
+      "today": "Lambayeque, Peru"
+    },
+    "TMB": {
+      "name": "Tumbes",
+      "icon": "",
+      "blurb": "Capital: Tumbes.",
+      "today": "Tumbes, Peru"
+    },
+    "PCM": {
+      "name": "Pachacamac",
+      "icon": "",
+      "blurb": "Capital: Pachacamac.",
+      "today": "The central coast, round Lima"
+    },
+    "CNH": {
+      "name": "Chincha",
+      "icon": "",
+      "blurb": "Capital: Chincha.",
+      "today": "Chincha, Peru"
+    },
+    "NZC": {
+      "name": "Nazca",
+      "icon": "",
+      "blurb": "The desert coast where the Nazca lines had been drawn over a thousand years before.",
+      "today": "Ica and Nazca, Peru"
+    },
+    "TMP": {
+      "name": "Tumipampa",
+      "icon": "",
+      "blurb": "Capital: Tumipampa.",
+      "today": "Cuenca, Ecuador"
+    },
+    "QIT": {
+      "name": "Quito",
+      "icon": "",
+      "blurb": "Capital: Quito.",
+      "today": "Quito, Ecuador"
+    },
+    "CRA": {
+      "name": "Cañar",
+      "icon": "",
+      "blurb": "Capital: Ingapirca.",
+      "today": "Cañar, Ecuador"
+    },
+    "PRH": {
+      "name": "Puruhá",
+      "icon": "",
+      "blurb": "Capital: Riobamba.",
+      "today": "Chimborazo, Ecuador"
+    },
+    "CRN": {
+      "name": "Caranqui",
+      "icon": "",
+      "blurb": "Capital: Caranqui.",
+      "today": "Imbabura, Ecuador"
+    },
+    "PAS": {
+      "name": "The Pasto frontier",
+      "icon": "",
+      "blurb": "The northern frontier, where Huayna Capac's conquests stopped.",
+      "today": "The far north, Ecuador and Colombia"
+    },
+    "PNA": {
+      "name": "Puná and the coast",
+      "icon": "",
+      "blurb": "The island of Puná, whose people fought the Inca and then the Spanish.",
+      "today": "The Gulf of Guayaquil, Ecuador"
+    },
+    "PYT": {
+      "name": "Huancabamba",
+      "icon": "",
+      "blurb": "Capital: Huancabamba.",
+      "today": "Piura highlands, Peru"
+    },
+    "VLB": {
+      "name": "Vilcabamba",
+      "icon": "",
+      "blurb": "Capital: Vitcos.",
+      "today": "The forest edge west of Cusco"
+    },
+    "PCT": {
+      "name": "Paucartambo",
+      "icon": "",
+      "blurb": "Capital: Paucartambo.",
+      "today": "Paucartambo, Peru"
+    },
+    "MDD": {
+      "name": "The Madre de Dios forest",
+      "icon": "",
+      "blurb": "Amazon forest the Inca never truly conquered.",
+      "today": "The Amazon lowlands"
+    },
+    "CNS": {
+      "name": "Canas and Canchis",
+      "icon": "",
+      "blurb": "Capital: Raqchi.",
+      "today": "Southern Cusco region"
+    },
+    "LUP": {
+      "name": "Lupaca",
+      "icon": "",
+      "blurb": "Capital: Chucuito.",
+      "today": "The west shore of Lake Titicaca"
+    },
+    "QLL": {
+      "name": "Colla",
+      "icon": "",
+      "blurb": "Capital: Hatuncolla.",
+      "today": "The north shore of Lake Titicaca"
+    },
+    "TWK": {
+      "name": "Tiwanaku",
+      "icon": "",
+      "blurb": "Capital: Tiwanaku.",
+      "today": "The south shore of Lake Titicaca, Bolivia"
+    },
+    "PCJ": {
+      "name": "Pacajes",
+      "icon": "",
+      "blurb": "Aymara lands on the high plateau south of Lake Titicaca.",
+      "today": "The altiplano, round La Paz"
+    },
+    "CHR": {
+      "name": "Charcas",
+      "icon": "",
+      "blurb": "A southern province, rich later from Potosí's silver.",
+      "today": "Chuquisaca, Bolivia"
+    },
+    "CCB": {
+      "name": "Cochabamba",
+      "icon": "",
+      "blurb": "Capital: Incallajta.",
+      "today": "Cochabamba, Bolivia"
+    },
+    "LPZ": {
+      "name": "Chuquiago",
+      "icon": "",
+      "blurb": "A gold-bearing valley, later the site of La Paz.",
+      "today": "La Paz valley, Bolivia"
+    },
+    "PRC": {
+      "name": "Porco",
+      "icon": "",
+      "blurb": "Capital: Porco.",
+      "today": "The silver mines, Potosí"
+    },
+    "CHC": {
+      "name": "Chichas",
+      "icon": "",
+      "blurb": "A southern highland province on the road to Tucumán.",
+      "today": "Tupiza, Bolivia"
+    },
+    "ATC": {
+      "name": "Atacama",
+      "icon": "",
+      "blurb": "Capital: San Pedro.",
+      "today": "The Atacama, Chile"
+    },
+    "DGT": {
+      "name": "Diaguita",
+      "icon": "",
+      "blurb": "Desert valleys of northern Chile.",
+      "today": "Copiapó and Coquimbo, Chile"
+    },
+    "TCM": {
+      "name": "Tucumán",
+      "icon": "",
+      "blurb": "The empire's south-eastern frontier.",
+      "today": "North-western Argentina"
+    },
+    "CLE": {
+      "name": "Chile",
+      "icon": "",
+      "blurb": "The empire's southern limit at the Maule river, where the Mapuche held the Inca back.",
+      "today": "Central Chile, to the Maule"
+    },
+    "CND": {
+      "name": "Condesuyos",
+      "icon": "",
+      "blurb": "Highlands of Cuntisuyu, the south-western quarter of the empire.",
+      "today": "Arequipa highlands, Peru"
+    },
+    "ARQ": {
+      "name": "Arequipa",
+      "icon": "",
+      "blurb": "Valleys below the volcano Misti.",
+      "today": "Arequipa, Peru"
+    },
+    "CLC": {
+      "name": "Colcha",
+      "icon": "",
+      "blurb": "A deep canyon lined with terraces.",
+      "today": "The Colca valley, Peru"
+    },
+    "ARC": {
+      "name": "Arica and Tarapacá",
+      "icon": "",
+      "blurb": "Desert valleys and guano islands on the far south coast.",
+      "today": "The far south coast"
+    },
+    "AYM": {
+      "name": "Aymaraes",
+      "icon": "",
+      "blurb": "Highland valleys of Apurímac.",
+      "today": "Apurímac, Peru"
+    },
+    "$QNN": {
+      "name": "The Qhapaq Ñan (highland road)",
+      "icon": "",
+      "blurb": "Links 12 places."
+    },
+    "$CST": {
+      "name": "The coast road",
+      "icon": "",
+      "blurb": "Links 11 places."
+    },
+    "$TTC": {
+      "name": "Lake Titicaca",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$PAC": {
+      "name": "The Pacific balsa route",
+      "icon": "",
+      "blurb": "Links 5 places."
+    }
+  }
+}

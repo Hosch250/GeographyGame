@@ -1,0 +1,335 @@
+{
+  "deck": "swahili1331",
+  "title": "The Swahili coast",
+  "tiles": {
+    "CST": {
+      "name": "The cisterns",
+      "icon": "💧",
+      "blurb": "Rainwater was stored in great cisterns.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla",
+      "debated": "How old the surviving Tawila tanks are is unknown."
+    },
+    "CRT": {
+      "name": "The crater town",
+      "icon": "🌋",
+      "blurb": "The town sits inside an old volcanic crater by the sea.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "IND": {
+      "name": "Indian merchants",
+      "icon": "🧺",
+      "blurb": "The port of the Indians, he called it, where great ships came from India.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "RSL": {
+      "name": "The Rasulid customs house",
+      "icon": "📜",
+      "blurb": "The Rasulid sultans of Yemen taxed the trade.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "INC": {
+      "name": "Incense from Dhofar",
+      "icon": "🌿",
+      "blurb": "Frankincense came from the hills of Dhofar.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MSQ": {
+      "name": "The great mosque",
+      "icon": "🕌",
+      "blurb": "The town's mosque.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HOT": {
+      "name": "The heat",
+      "icon": "☀️",
+      "blurb": "A very hot place, he wrote.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "WTR": {
+      "name": "Buying rainwater",
+      "icon": "💧",
+      "blurb": "Aden had no wells or crops; drinking water was sold.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HRB": {
+      "name": "The harbour",
+      "icon": "⚓",
+      "blurb": "The harbour.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ZLA": {
+      "name": "The Zeila crossing",
+      "icon": "⛵",
+      "blurb": "The dirtiest and smelliest town in the world, he said, for its fish and slaughtered camels; he slept on the ship.",
+      "today": "Zeila, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SHK": {
+      "name": "The sultan's welcome",
+      "icon": "👑",
+      "blurb": "The sultan, whom locals called the shaykh, welcomed the scholar with clothes and food.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FST": {
+      "name": "A feast of rice and mango",
+      "icon": "🍚",
+      "blurb": "Rice in ghee with stews, plantain in milk, pickled mango and ginger.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CLT": {
+      "name": "Mogadishu cloth",
+      "icon": "🧵",
+      "blurb": "Fine cloth woven here was exported to Egypt.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "QDI": {
+      "name": "The qadi's court",
+      "icon": "⚖️",
+      "blurb": "The sultan sat with his judges and scholars to hear cases.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FKR": {
+      "name": "The Fakr ad-Din mosque",
+      "icon": "🕌",
+      "blurb": "A coral stone mosque from 1269.",
+      "today": "Mogadishu, Somalia",
+      "src": "Inscription of 1269"
+    },
+    "CML": {
+      "name": "Camel butchers",
+      "icon": "🐫",
+      "blurb": "Hundreds of camels were slaughtered every day, he says.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HMR": {
+      "name": "Hamar Weyne",
+      "icon": "🏘️",
+      "blurb": "The old town by the sea.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "BNR": {
+      "name": "Hosted by a merchant",
+      "icon": "🏠",
+      "blurb": "Young men rowed out to arriving ships, each claiming a merchant as his guest and handling his trade.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "RDS": {
+      "name": "The roadstead",
+      "icon": "⚓",
+      "blurb": "Ships anchored offshore.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "BCH": {
+      "name": "The beach",
+      "icon": "🏖️",
+      "blurb": "The beach landing.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ISL": {
+      "name": "The island town",
+      "icon": "🏝️",
+      "blurb": "A large island town, a day's sail from the mainland.",
+      "today": "Mombasa, Kenya",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "WDM": {
+      "name": "The wooden mosques",
+      "icon": "🕌",
+      "blurb": "Mosques of wood, finely built.",
+      "today": "Mombasa, Kenya",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "BAN": {
+      "name": "Bananas and lemons",
+      "icon": "🍌",
+      "blurb": "Bananas, lemons and citrons grew, but grain came from the mainland.",
+      "today": "Mombasa, Kenya",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FSH": {
+      "name": "Fish markets",
+      "icon": "🐟",
+      "blurb": "People ate fish and bananas.",
+      "today": "Mombasa, Kenya",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CRL": {
+      "name": "Coral stone houses",
+      "icon": "🪸",
+      "blurb": "Coral stone buildings spread along the coast in this era.",
+      "today": "Mombasa, Kenya",
+      "src": "Horton, Shanga"
+    },
+    "MNG": {
+      "name": "Mangrove poles",
+      "icon": "🌳",
+      "blurb": "Mangrove poles for roofs, a coastal export.",
+      "today": "Mombasa, Kenya",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "MLD": {
+      "name": "Malindi nearby",
+      "icon": "🏘️",
+      "blurb": "A rival port up the coast.",
+      "today": "Malindi, Kenya",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "PEO": {
+      "name": "The pious townspeople",
+      "icon": "🙏",
+      "blurb": "He found the people religious, chaste and upright.",
+      "today": "Mombasa, Kenya",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "OLD": {
+      "name": "The old harbour",
+      "icon": "⚓",
+      "blurb": "The old harbour on the island's east side.",
+      "today": "Mombasa, Kenya",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "KLN": {
+      "name": "Kilindini",
+      "icon": "⚓",
+      "blurb": "The deep-water harbour on the west.",
+      "today": "Mombasa, Kenya",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "HSK": {
+      "name": "Husuni Kubwa palace",
+      "icon": "🏰",
+      "blurb": "The sultan's vast cliff-top palace, built in these years.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "GMQ": {
+      "name": "The Great Mosque",
+      "icon": "🕌",
+      "blurb": "The great coral stone mosque.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "SLT": {
+      "name": "Sultan al-Hasan, \"father of gifts\"",
+      "icon": "🎁",
+      "blurb": "Sultan al-Hasan, generous and humble. Ibn Battuta saw him give away his own clothes.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GLD": {
+      "name": "Sofala gold",
+      "icon": "🪙",
+      "blurb": "Gold from Sofala, far to the south, made Kilwa rich.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CNS": {
+      "name": "Kilwa's copper coins",
+      "icon": "🪙",
+      "blurb": "Kilwa minted its own copper coins.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "PRC": {
+      "name": "Chinese porcelain",
+      "icon": "🍶",
+      "blurb": "Chinese porcelain found in the ruins.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "IVR": {
+      "name": "Ivory",
+      "icon": "🐘",
+      "blurb": "Ivory went to India.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "MKB": {
+      "name": "Makutani",
+      "icon": "🏛️",
+      "blurb": "The site of a palace built in the 1700s.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "BAY": {
+      "name": "The bay",
+      "icon": "🌊",
+      "blurb": "One of the most beautiful and best-built towns in the world, he wrote.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SGO": {
+      "name": "Songo Mnara",
+      "icon": "🏘️",
+      "blurb": "A stone town on the next island, built later in the century.",
+      "today": "Songo Mnara, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "$DHW": {
+      "name": "A dhow on the monsoon",
+      "icon": "⛵",
+      "blurb": "Ships sailed south on the northeast monsoon and home on the southwest.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$HRN": {
+      "name": "Round the Horn of Africa",
+      "icon": "⛵",
+      "blurb": "Round the Horn of Africa.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$BRW": {
+      "name": "By Barawa",
+      "icon": "⛵",
+      "blurb": "By Barawa, a port south of Mogadishu.",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "$LMU": {
+      "name": "By Lamu and Pate",
+      "icon": "⛵",
+      "blurb": "By the islands of Lamu and Pate.",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "$ZNZ": {
+      "name": "By Pemba and Zanzibar",
+      "icon": "⛵",
+      "blurb": "By the islands of Pemba and Zanzibar.",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "$MFA": {
+      "name": "By Mafia island",
+      "icon": "⛵",
+      "blurb": "By Mafia island.",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "~KAS": {
+      "name": "The kaskazi wind fails",
+      "icon": "🌬️",
+      "blurb": "The northeast monsoon, the kaskazi, failed to blow. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Horton & Middleton, The Swahili"
+    },
+    "~SQL": {
+      "name": "Squall",
+      "icon": "⛈️",
+      "blurb": "A squall at sea. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "deck": "beijing1420",
+  "title": "Beijing",
+  "tiles": {
+    "WMN": {
+      "name": "The Meridian Gate",
+      "icon": "🚪",
+      "blurb": "The great southern gate of the new Forbidden City, finished in 1420 after fourteen years of work.",
+      "at": [
+        39.9134,
+        116.3972
+      ]
+    },
+    "FTD": {
+      "name": "The Hall of Supreme Harmony",
+      "icon": "🏯",
+      "blurb": "The main throne hall, then called the Hall of Worshipping Heaven. Lightning burned it within months, in 1421.",
+      "at": [
+        39.9163,
+        116.3972
+      ]
+    },
+    "AUD": {
+      "name": "The New Year audience",
+      "icon": "👑",
+      "blurb": "On New Year's Day 1421 the Yongle Emperor formally moved his capital from Nanjing and received envoys from across Asia.",
+      "at": [
+        39.916,
+        116.3972
+      ]
+    },
+    "INN": {
+      "name": "The inner court",
+      "icon": "🏯",
+      "blurb": "The emperor's private palaces in the northern half of the Forbidden City.",
+      "at": [
+        39.919,
+        116.3972
+      ]
+    },
+    "IGD": {
+      "name": "The imperial garden",
+      "icon": "🌳",
+      "blurb": "Ancient trees and rockeries behind the inner court.",
+      "at": [
+        39.9215,
+        116.3972
+      ]
+    },
+    "EUN": {
+      "name": "The eunuchs' offices",
+      "icon": "🏠",
+      "blurb": "Thousands of eunuchs ran the palace, and Yongle trusted them with fleets and spies.",
+      "at": [
+        39.92,
+        116.3935
+      ]
+    },
+    "TAM": {
+      "name": "Chengtian gate",
+      "icon": "🚪",
+      "blurb": "The gate of the Imperial City, rebuilt in the 1600s as Tiananmen.",
+      "at": [
+        39.9087,
+        116.3975
+      ]
+    },
+    "ANC": {
+      "name": "The Ancestral Temple",
+      "icon": "⛩️",
+      "blurb": "The temple of the emperor's ancestors, east of the main gate.",
+      "at": [
+        39.91,
+        116.4005
+      ]
+    },
+    "SOL": {
+      "name": "The Altar of Land and Grain",
+      "icon": "🌾",
+      "blurb": "The altar of five coloured earths, west of the main gate.",
+      "at": [
+        39.91,
+        116.3945
+      ]
+    },
+    "LAK": {
+      "name": "The Western Lakes",
+      "icon": "🌊",
+      "blurb": "The palace lakes west of the Forbidden City.",
+      "at": [
+        39.923,
+        116.388
+      ]
+    },
+    "COA": {
+      "name": "Coal Hill",
+      "icon": "⛰️",
+      "blurb": "A hill heaped up from the soil dug for the moat, guarding the palace from the north.",
+      "at": [
+        39.9255,
+        116.397
+      ]
+    },
+    "MIN": {
+      "name": "The ministries",
+      "icon": "🏛️",
+      "blurb": "The Six Ministries lined the avenue south of the palace.",
+      "at": [
+        39.903,
+        116.3975
+      ]
+    },
+    "TOH": {
+      "name": "The Temple of Heaven",
+      "icon": "⛩️",
+      "blurb": "The Altar of Heaven and Earth, built in 1420, where the emperor prayed for the harvest.",
+      "at": [
+        39.8822,
+        116.4066
+      ]
+    },
+    "SAC": {
+      "name": "The winter sacrifice",
+      "icon": "🔥",
+      "blurb": "At the winter solstice the emperor, the Son of Heaven, made the year's greatest sacrifice.",
+      "at": [
+        39.878,
+        116.406
+      ]
+    },
+    "AGR": {
+      "name": "The Altar of Agriculture",
+      "icon": "🌱",
+      "blurb": "The altar to the god of farming, also built in 1420.",
+      "at": [
+        39.877,
+        116.392
+      ]
+    },
+    "PLW": {
+      "name": "The emperor's ploughing",
+      "icon": "🐂",
+      "blurb": "Each spring the emperor ploughed a furrow to open the farming year.",
+      "at": [
+        39.8775,
+        116.3925
+      ]
+    },
+    "QMN": {
+      "name": "The Zhengyang gate",
+      "icon": "🚪",
+      "blurb": "The main southern gate of the city wall, built in 1419.",
+      "at": [
+        39.8994,
+        116.3976
+      ]
+    },
+    "DSM": {
+      "name": "The Drum Tower",
+      "icon": "🥁",
+      "blurb": "Drums marked the night watches and the closing of the gates.",
+      "at": [
+        39.9406,
+        116.3924
+      ]
+    },
+    "BEL": {
+      "name": "The Bell Tower",
+      "icon": "🔔",
+      "blurb": "The bell that told the city the time, paired with the Drum Tower.",
+      "at": [
+        39.9422,
+        116.3924
+      ]
+    },
+    "JSH": {
+      "name": "Jishuitan harbour",
+      "icon": "⚓",
+      "blurb": "The lake harbour where Grand Canal barges had ended their journey under the Mongols.",
+      "at": [
+        39.944,
+        116.378
+      ]
+    },
+    "MKT": {
+      "name": "The Dongsi market",
+      "icon": "🧺",
+      "blurb": "A busy market at the crossroads of the eastern city.",
+      "at": [
+        39.931,
+        116.417
+      ]
+    },
+    "TBT": {
+      "name": "Tribute envoys' hostel",
+      "icon": "📜",
+      "blurb": "The Huitong guesthouse lodged tribute missions from Korea to Samarkand.",
+      "at": [
+        39.903,
+        116.405
+      ]
+    },
+    "GRF": {
+      "name": "The giraffe from Bengal",
+      "icon": "🦒",
+      "blurb": "A giraffe sent from Bengal reached the court in 1414 and was hailed as a qilin, a lucky beast.",
+      "at": [
+        39.9235,
+        116.39
+      ]
+    },
+    "WTS": {
+      "name": "The White Dagoba",
+      "icon": "🛕",
+      "blurb": "The white Tibetan-style stupa built under Kublai Khan in 1279.",
+      "at": [
+        39.923,
+        116.36
+      ]
+    },
+    "CFX": {
+      "name": "The Confucius temple",
+      "icon": "📚",
+      "blurb": "The temple to Confucius, with stone tablets naming every successful examination candidate.",
+      "at": [
+        39.947,
+        116.413
+      ]
+    },
+    "GZJ": {
+      "name": "The Imperial Academy",
+      "icon": "🎓",
+      "blurb": "The Imperial Academy, the highest school in the empire.",
+      "at": [
+        39.9465,
+        116.411
+      ]
+    },
+    "NJM": {
+      "name": "The Niujie mosque",
+      "icon": "🕌",
+      "blurb": "Beijing's oldest mosque, built in Chinese style.",
+      "at": [
+        39.885,
+        116.36
+      ]
+    },
+    "FYT": {
+      "name": "Fayuan temple",
+      "icon": "🛕",
+      "blurb": "An ancient Buddhist temple founded in the 600s.",
+      "at": [
+        39.882,
+        116.364
+      ]
+    },
+    "DYG": {
+      "name": "The Dongyue temple",
+      "icon": "☯️",
+      "blurb": "The Daoist temple of the god of Mount Tai, with halls of judges of the underworld.",
+      "at": [
+        39.925,
+        116.435
+      ]
+    },
+    "HUT": {
+      "name": "The hutongs",
+      "icon": "🏘️",
+      "blurb": "The narrow lanes between courtyard houses, laid out under the Mongols.",
+      "at": [
+        39.938,
+        116.399
+      ]
+    },
+    "SQY": {
+      "name": "A courtyard house",
+      "icon": "🏠",
+      "blurb": "Houses built around a courtyard, closed to the street.",
+      "at": [
+        39.937,
+        116.401
+      ]
+    },
+    "TEA": {
+      "name": "A teahouse",
+      "icon": "🍵",
+      "blurb": "A teahouse.",
+      "at": [
+        39.9,
+        116.395
+      ]
+    },
+    "OPR": {
+      "name": "A southern opera troupe",
+      "icon": "🎭",
+      "blurb": "Troupes from the south played opera for the officials who came north with the court.",
+      "at": [
+        39.896,
+        116.39
+      ]
+    },
+    "DMP": {
+      "name": "Dumplings at a street stall",
+      "icon": "🥟",
+      "blurb": "Dumplings and noodles from a street stall.",
+      "at": [
+        39.905,
+        116.4
+      ]
+    },
+    "LNT": {
+      "name": "The Lantern Festival",
+      "icon": "🏮",
+      "blurb": "Yongle extended the Lantern Festival to ten days.",
+      "at": [
+        39.914,
+        116.412
+      ]
+    },
+    "MTB": {
+      "name": "The Ming tombs site",
+      "icon": "⚱️",
+      "blurb": "The valley Yongle chose for his tomb in 1409, the first of thirteen Ming imperial tombs.",
+      "at": [
+        40.293,
+        116.242
+      ]
+    },
+    "JYG": {
+      "name": "Juyong Pass",
+      "icon": "🏰",
+      "blurb": "The fortified pass north of the city, with its carved Cloud Platform of 1345.",
+      "at": [
+        40.289,
+        116.068
+      ]
+    },
+    "WAL": {
+      "name": "The Great Wall",
+      "icon": "🧱",
+      "blurb": "The walls against the Mongols. Most of the brick wall seen today was built after 1550.",
+      "at": [
+        40.359,
+        116.02
+      ]
+    },
+    "TGZ": {
+      "name": "Tongzhou canal port",
+      "icon": "⚓",
+      "blurb": "The northern end of the Grand Canal, which Yongle restored to feed the new capital.",
+      "at": [
+        39.903,
+        116.66
+      ]
+    },
+    "LGQ": {
+      "name": "The Lugou bridge",
+      "icon": "🌉",
+      "blurb": "The stone bridge with hundreds of carved lions that Marco Polo described.",
+      "at": [
+        39.849,
+        116.213
+      ]
+    },
+    "XSH": {
+      "name": "The Fragrant Hills",
+      "icon": "🍁",
+      "blurb": "The wooded hills west of the city.",
+      "at": [
+        39.995,
+        116.188
+      ]
+    },
+    "TNZ": {
+      "name": "Tanzhe temple",
+      "icon": "🛕",
+      "blurb": "A Buddhist temple older than Beijing itself.",
+      "at": [
+        39.903,
+        116.027
+      ]
+    },
+    "YQS": {
+      "name": "Jade Spring Hill",
+      "icon": "💧",
+      "blurb": "The spring whose water was reserved for the palace.",
+      "at": [
+        39.996,
+        116.244
+      ]
+    },
+    "$SDN": {
+      "name": "A sedan chair",
+      "icon": "🪑",
+      "blurb": "A sedan chair."
+    },
+    "$CML": {
+      "name": "A camel train",
+      "icon": "🐫",
+      "blurb": "Camel trains carried coal and goods from the western hills."
+    },
+    "$CNL": {
+      "name": "A Grand Canal boat",
+      "icon": "⛵",
+      "blurb": "A boat on the Grand Canal."
+    }
+  }
+}

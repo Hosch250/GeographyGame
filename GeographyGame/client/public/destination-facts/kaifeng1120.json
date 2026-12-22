@@ -1,0 +1,399 @@
+{
+  "deck": "kaifeng1120",
+  "title": "Kaifeng",
+  "tiles": {
+    "PAL": {
+      "name": "The palace city",
+      "icon": "🏯",
+      "blurb": "The walled palace at the centre of Bianjing, the Northern Song capital, then perhaps the largest city on earth.",
+      "at": [
+        34.807,
+        114.348
+      ]
+    },
+    "XHM": {
+      "name": "The Xuande gate",
+      "icon": "🚪",
+      "blurb": "The palace's great southern gate, opening onto the Imperial Way.",
+      "at": [
+        34.803,
+        114.348
+      ]
+    },
+    "ACA": {
+      "name": "Huizong's painting academy",
+      "icon": "🖌️",
+      "blurb": "Emperor Huizong, himself a fine painter and calligrapher, set exams for court painters and ran their academy.",
+      "at": [
+        34.8075,
+        114.347
+      ]
+    },
+    "GEN": {
+      "name": "The Genyue garden",
+      "icon": "⛰️",
+      "blurb": "Huizong's artificial mountain garden, built from 1117, crowded with rare plants, animals and stones.",
+      "at": [
+        34.812,
+        114.36
+      ]
+    },
+    "RCK": {
+      "name": "Taihu rocks for the emperor",
+      "icon": "🪨",
+      "blurb": "The 'flower and rock network' hauled giant eroded stones from Lake Tai to the capital, ruining families along the way.",
+      "at": [
+        34.8115,
+        114.359
+      ]
+    },
+    "AUD": {
+      "name": "A morning audience",
+      "icon": "🤴",
+      "blurb": "Officials gathered before dawn for the emperor's audience.",
+      "at": [
+        34.8065,
+        114.3485
+      ]
+    },
+    "IWY": {
+      "name": "The Imperial Way",
+      "icon": "🛣️",
+      "blurb": "The broad avenue south from the palace, lined with covered walkways for traders.",
+      "at": [
+        34.795,
+        114.348
+      ]
+    },
+    "XGS": {
+      "name": "Xiangguo temple market",
+      "icon": "🛕",
+      "blurb": "The great Xiangguo temple held a market five times a month, selling everything from pets to antiques.",
+      "at": [
+        34.793,
+        114.354
+      ]
+    },
+    "ZHU": {
+      "name": "The Zhou bridge",
+      "icon": "🌉",
+      "blurb": "The stone bridge where the Imperial Way crossed the Bian river.",
+      "at": [
+        34.798,
+        114.348
+      ]
+    },
+    "TXL": {
+      "name": "The Taixue academy",
+      "icon": "🎓",
+      "blurb": "The national university, which under Huizong had thousands of students.",
+      "at": [
+        34.788,
+        114.346
+      ]
+    },
+    "EXM": {
+      "name": "The exam halls",
+      "icon": "📝",
+      "blurb": "Song China chose most officials by written examination.",
+      "at": [
+        34.79,
+        114.344
+      ]
+    },
+    "HRB": {
+      "name": "The Rainbow bridge",
+      "icon": "🌉",
+      "blurb": "The arched timber bridge over the Bian, the crowded centre of Zhang Zeduan's scroll Along the River During the Qingming Festival.",
+      "at": [
+        34.793,
+        114.38
+      ]
+    },
+    "GRN": {
+      "name": "Grain barges on the Bian",
+      "icon": "⛵",
+      "blurb": "Barges brought millions of bushels of rice up the canal from the south every year.",
+      "at": [
+        34.793,
+        114.37
+      ]
+    },
+    "QMF": {
+      "name": "The Qingming festival",
+      "icon": "🌿",
+      "blurb": "The spring festival for sweeping ancestors' graves, when the city emptied into the countryside.",
+      "at": [
+        34.794,
+        114.385
+      ]
+    },
+    "TEA": {
+      "name": "A teahouse by the bridge",
+      "icon": "🍵",
+      "blurb": "Teahouses where customers whisked powdered tea.",
+      "at": [
+        34.7932,
+        114.379
+      ]
+    },
+    "WIN": {
+      "name": "The wine shops",
+      "icon": "🍶",
+      "blurb": "Wine shops under coloured banners.",
+      "at": [
+        34.7938,
+        114.376
+      ]
+    },
+    "CRT": {
+      "name": "Camel trains at the gate",
+      "icon": "🐫",
+      "blurb": "Camel trains from the north-west at the city gates.",
+      "at": [
+        34.795,
+        114.39
+      ]
+    },
+    "WAZ": {
+      "name": "The Sangjia wazi",
+      "icon": "🎪",
+      "blurb": "Entertainment grounds with dozens of covered stages, open day and night.",
+      "at": [
+        34.796,
+        114.36
+      ]
+    },
+    "PUP": {
+      "name": "Puppet shows",
+      "icon": "🎎",
+      "blurb": "String, rod and shadow puppets.",
+      "at": [
+        34.7962,
+        114.3605
+      ]
+    },
+    "STY": {
+      "name": "Storytellers",
+      "icon": "🗣️",
+      "blurb": "Professional storytellers, each with a speciality: history, love, ghosts.",
+      "at": [
+        34.7958,
+        114.3598
+      ]
+    },
+    "ACR": {
+      "name": "Acrobats",
+      "icon": "🤸",
+      "blurb": "Tumblers, jugglers and pole climbers.",
+      "at": [
+        34.7965,
+        114.361
+      ]
+    },
+    "NGT": {
+      "name": "The night market",
+      "icon": "🏮",
+      "blurb": "Food stalls stayed open until the small hours, a novelty in a world of curfews.",
+      "at": [
+        34.7975,
+        114.3485
+      ]
+    },
+    "FAN": {
+      "name": "Fanlou restaurant",
+      "icon": "🥢",
+      "blurb": "The city's grandest restaurant, three storeys high.",
+      "at": [
+        34.8,
+        114.353
+      ]
+    },
+    "IRP": {
+      "name": "The Iron Pagoda",
+      "icon": "🗼",
+      "blurb": "A 13-storey pagoda of brown glazed brick, built in 1049.",
+      "at": [
+        34.816,
+        114.36
+      ]
+    },
+    "FTA": {
+      "name": "Fanta pagoda",
+      "icon": "🗼",
+      "blurb": "An older hexagonal pagoda covered in moulded Buddha tiles.",
+      "at": [
+        34.785,
+        114.37
+      ]
+    },
+    "YQG": {
+      "name": "Yanqing Daoist temple",
+      "icon": "☯️",
+      "blurb": "Huizong was a devoted Daoist who styled himself its emperor-lord. A later Daoist temple stands here.",
+      "at": [
+        34.796,
+        114.336
+      ]
+    },
+    "SYN": {
+      "name": "The Kaifeng Jews' quarter",
+      "icon": "🕍",
+      "blurb": "Jewish merchants settled in Kaifeng under the Song and built a synagogue in 1163.",
+      "at": [
+        34.801,
+        114.353
+      ]
+    },
+    "DCS": {
+      "name": "Daxiangguo's thousand-armed Guanyin",
+      "icon": "🛕",
+      "blurb": "Xiangguo was the empire's chief temple. Its famous thousand-armed Guanyin is a later carving.",
+      "at": [
+        34.7932,
+        114.3545
+      ]
+    },
+    "PRT": {
+      "name": "Movable type printers",
+      "icon": "🔠",
+      "blurb": "Bi Sheng invented movable type of baked clay in the 1040s, though most printing still used woodblocks.",
+      "at": [
+        34.797,
+        114.35
+      ]
+    },
+    "PPR": {
+      "name": "Paper money office",
+      "icon": "💴",
+      "blurb": "The Song state issued paper money, the world's first, and printed too much of it.",
+      "at": [
+        34.801,
+        114.348
+      ]
+    },
+    "CER": {
+      "name": "Ru ware ceramics",
+      "icon": "🏺",
+      "blurb": "Ru ware, the pale blue-green porcelain made for Huizong's court, now among the rarest ceramics.",
+      "at": [
+        34.799,
+        114.355
+      ]
+    },
+    "SLK": {
+      "name": "The silk shops",
+      "icon": "🧵",
+      "blurb": "Silk shops along the main streets.",
+      "at": [
+        34.7972,
+        114.352
+      ]
+    },
+    "MED": {
+      "name": "The imperial pharmacy",
+      "icon": "⚕️",
+      "blurb": "Government pharmacies sold medicines at fixed prices.",
+      "at": [
+        34.8,
+        114.346
+      ]
+    },
+    "ICE": {
+      "name": "Ice drinks sellers",
+      "icon": "🧊",
+      "blurb": "In summer, sellers offered drinks cooled with ice stored since winter.",
+      "at": [
+        34.7976,
+        114.349
+      ]
+    },
+    "JML": {
+      "name": "Jinming Pool regatta",
+      "icon": "🚣",
+      "blurb": "The Jinming Pool west of the city, where the emperor watched dragon boat races each spring.",
+      "at": [
+        34.795,
+        114.305
+      ]
+    },
+    "YLR": {
+      "name": "The Yellow River dikes",
+      "icon": "🌊",
+      "blurb": "The Yellow River ran just north, held back by dikes. A flood buried the city in 1642.",
+      "at": [
+        34.9,
+        114.35
+      ]
+    },
+    "GNG": {
+      "name": "Gongyi's Song tombs",
+      "icon": "⚱️",
+      "blurb": "The tombs of the Northern Song emperors, lined with stone animals and officials.",
+      "at": [
+        34.73,
+        112.99
+      ]
+    },
+    "SHL": {
+      "name": "Shaolin monastery",
+      "icon": "🥋",
+      "blurb": "The Buddhist monastery on Mount Song, home of Chan Buddhism and later of kung fu.",
+      "at": [
+        34.508,
+        112.935
+      ]
+    },
+    "LYG": {
+      "name": "Luoyang's peonies",
+      "icon": "🌸",
+      "blurb": "The western capital, famous for its peony festival.",
+      "at": [
+        34.619,
+        112.454
+      ]
+    },
+    "LMN": {
+      "name": "The Longmen grottoes",
+      "icon": "🗿",
+      "blurb": "Tens of thousands of Buddhas carved into the cliffs by the Yi river.",
+      "at": [
+        34.556,
+        112.47
+      ]
+    },
+    "SGQ": {
+      "name": "Shangqiu",
+      "icon": "🏘️",
+      "blurb": "The southern capital, where the dynasty had begun.",
+      "at": [
+        34.415,
+        115.656
+      ]
+    },
+    "QML": {
+      "name": "The Qingming fields",
+      "icon": "🌾",
+      "blurb": "Farmland and graves outside the walls.",
+      "at": [
+        34.77,
+        114.39
+      ]
+    },
+    "$BRG": {
+      "name": "A canal barge",
+      "icon": "⛵",
+      "blurb": "A barge on the Bian canal."
+    },
+    "$SDN": {
+      "name": "A sedan chair",
+      "icon": "🪑",
+      "blurb": "A sedan chair."
+    },
+    "$DNK": {
+      "name": "A hired donkey",
+      "icon": "🫏",
+      "blurb": "Donkeys could be hired at the street corners, like taxis."
+    }
+  }
+}

@@ -33,13 +33,14 @@ export const deckSummary = (deck: Deck) =>
       ? `${deck.destination.kind} · ${deck.destination.days} days · ${deck.destination.places} places`
       : `${deck.destination.kind} trip · ${deck.destination.places} places`;
 
-/** Every deck, grouped by continent: its border chain first, then the trips in it. */
+/** Every deck of today, grouped by continent: its border chain first, then the trips in it. History decks live in the
+ * Grand Tour's past (tour/), not here. */
 export const DECK_GROUPS: { region: Region; decks: Deck[] }[] = REGIONS.map(
   (region) => ({
     region,
     decks: [
       { kind: "chain", region },
-      ...DESTINATIONS.filter((d) => d.region === region.tileSet).map(
+      ...DESTINATIONS.filter((d) => d.region === region.tileSet && d.year == null).map(
         (destination): Deck => ({ kind: "trip", destination }),
       ),
     ],

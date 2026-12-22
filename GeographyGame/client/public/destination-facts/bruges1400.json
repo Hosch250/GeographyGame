@@ -1,0 +1,399 @@
+{
+  "deck": "bruges1400",
+  "title": "Bruges",
+  "tiles": {
+    "MKT": {
+      "name": "The Markt",
+      "icon": "🧺",
+      "blurb": "The great market square, at the heart of the richest trading city in northern Europe.",
+      "at": [
+        51.2089,
+        3.2242
+      ]
+    },
+    "BEL": {
+      "name": "The belfry",
+      "icon": "🔔",
+      "blurb": "The belfry over the cloth hall, which kept the town's charters and rang its working hours.",
+      "at": [
+        51.2085,
+        3.2248
+      ]
+    },
+    "CLH": {
+      "name": "The cloth hall",
+      "icon": "🧶",
+      "blurb": "The halls under the belfry where Flemish cloth was inspected and sold.",
+      "at": [
+        51.2083,
+        3.2245
+      ]
+    },
+    "WTR": {
+      "name": "The Waterhalle",
+      "icon": "🛶",
+      "blurb": "A covered hall over the canal on the Markt's east side, where boats unloaded straight into the market.",
+      "at": [
+        51.2092,
+        3.2252
+      ]
+    },
+    "CRY": {
+      "name": "The town crier",
+      "icon": "📣",
+      "blurb": "Laws and news were read out from the hall steps.",
+      "at": [
+        51.2088,
+        3.224
+      ]
+    },
+    "JST": {
+      "name": "A tournament in the square",
+      "icon": "🏇",
+      "blurb": "Knights and burghers held jousts in the Markt, the Burgundian dukes' favourite show.",
+      "at": [
+        51.209,
+        3.2237
+      ]
+    },
+    "STH": {
+      "name": "The new town hall",
+      "icon": "🏛️",
+      "blurb": "The Gothic town hall on the Burg, begun in 1376 and one of the oldest in the Low Countries.",
+      "at": [
+        51.2077,
+        3.2268
+      ]
+    },
+    "BLD": {
+      "name": "The Basilica of the Holy Blood",
+      "icon": "🩸",
+      "blurb": "The chapel keeping a relic said to be Christ's blood, brought back from the Holy Land.",
+      "at": [
+        51.2079,
+        3.2275
+      ]
+    },
+    "DON": {
+      "name": "St Donatian's",
+      "icon": "⛪",
+      "blurb": "The cathedral of Saint Donatian on the Burg, torn down after the French Revolution.",
+      "at": [
+        51.2085,
+        3.2268
+      ]
+    },
+    "PRV": {
+      "name": "The Proosdij",
+      "icon": "🏠",
+      "blurb": "The provost's residence beside St Donatian's.",
+      "at": [
+        51.2083,
+        3.2264
+      ]
+    },
+    "PRC": {
+      "name": "The Holy Blood procession",
+      "icon": "✝️",
+      "blurb": "Every May the relic of the Holy Blood was carried around the town, as it still is.",
+      "at": [
+        51.208,
+        3.227
+      ]
+    },
+    "BRS": {
+      "name": "The Ter Beurse inn",
+      "icon": "💱",
+      "blurb": "The inn of the Van der Beurse family, where merchants met to trade. It gave its name to stock exchanges.",
+      "at": [
+        51.2095,
+        3.2235
+      ]
+    },
+    "GEN": {
+      "name": "The Genoese lodge",
+      "icon": "🏠",
+      "blurb": "The Genoese merchants' lodge on the square in front of the Beurse.",
+      "at": [
+        51.2097,
+        3.224
+      ]
+    },
+    "FLO": {
+      "name": "The Florentine lodge",
+      "icon": "🏠",
+      "blurb": "The Florentines' lodge. The Medici opened a Bruges branch of their bank in the 1430s.",
+      "at": [
+        51.2093,
+        3.223
+      ]
+    },
+    "VEN": {
+      "name": "The Venetian consuls",
+      "icon": "🏠",
+      "blurb": "The Venetian consuls, whose galleys came each year with spices and silk.",
+      "at": [
+        51.2095,
+        3.2232
+      ]
+    },
+    "BNK": {
+      "name": "A money changer",
+      "icon": "🪙",
+      "blurb": "Changers weighed and swapped the dozens of currencies in circulation, and kept accounts for merchants.",
+      "at": [
+        51.2094,
+        3.2238
+      ]
+    },
+    "HNS": {
+      "name": "The Hanse kontor",
+      "icon": "🏛️",
+      "blurb": "The Hanseatic League's office, one of its four great kontors, trading in furs, wax, grain and timber.",
+      "at": [
+        51.2117,
+        3.2272
+      ]
+    },
+    "RYE": {
+      "name": "The Rozenhoedkaai",
+      "icon": "🌹",
+      "blurb": "The Rosary quay, where amber beads for rosaries were sold.",
+      "at": [
+        51.2066,
+        3.2271
+      ]
+    },
+    "DYV": {
+      "name": "The Dijver",
+      "icon": "🌳",
+      "blurb": "The tree-lined canal south of the Burg.",
+      "at": [
+        51.2058,
+        3.2263
+      ]
+    },
+    "CRN": {
+      "name": "The great crane",
+      "icon": "🏗️",
+      "blurb": "A wooden crane, worked by men walking in a treadwheel, unloaded ships at the Kraanplein.",
+      "at": [
+        51.21,
+        3.224
+      ]
+    },
+    "SPN": {
+      "name": "The Spanish quay",
+      "icon": "🇪🇸",
+      "blurb": "Castilian merchants traded Spanish wool for Flemish cloth.",
+      "at": [
+        51.2112,
+        3.225
+      ]
+    },
+    "EST": {
+      "name": "The Easterlings' house",
+      "icon": "⚓",
+      "blurb": "The house of the Easterlings, as the Hanse merchants were called.",
+      "at": [
+        51.2117,
+        3.2275
+      ]
+    },
+    "BRT": {
+      "name": "A canal boat",
+      "icon": "🚣",
+      "blurb": "Goods moved through the town by canal boat.",
+      "at": [
+        51.207,
+        3.228
+      ]
+    },
+    "OLV": {
+      "name": "Church of Our Lady",
+      "icon": "⛪",
+      "blurb": "The Church of Our Lady, whose brick tower was rising to become one of the tallest in Europe.",
+      "at": [
+        51.2046,
+        3.2242
+      ]
+    },
+    "STJ": {
+      "name": "St John's Hospital",
+      "icon": "⚕️",
+      "blurb": "One of Europe's oldest hospitals, run by brothers and sisters since the 1100s.",
+      "at": [
+        51.204,
+        3.2232
+      ]
+    },
+    "BEG": {
+      "name": "The Beguinage",
+      "icon": "🏘️",
+      "blurb": "The walled court of the beguines, laywomen who lived in community without taking vows.",
+      "at": [
+        51.2005,
+        3.2245
+      ]
+    },
+    "MIN": {
+      "name": "The Minnewater",
+      "icon": "🦢",
+      "blurb": "The inner harbour where barges from Ghent tied up.",
+      "at": [
+        51.2,
+        3.2268
+      ]
+    },
+    "PRK": {
+      "name": "The Prinsenhof",
+      "icon": "🏰",
+      "blurb": "The dukes of Burgundy's palace in Bruges.",
+      "at": [
+        51.2075,
+        3.2195
+      ]
+    },
+    "WEA": {
+      "name": "The weavers' quarter",
+      "icon": "🧵",
+      "blurb": "Weavers worked English wool into cloth, but their craft was already losing ground to the countryside.",
+      "at": [
+        51.214,
+        3.227
+      ]
+    },
+    "ILL": {
+      "name": "Manuscript illuminators",
+      "icon": "🎨",
+      "blurb": "Bruges was a centre of book painting. Jan van Eyck would settle here in the 1430s.",
+      "at": [
+        51.208,
+        3.222
+      ]
+    },
+    "GUI": {
+      "name": "A guild feast",
+      "icon": "🍗",
+      "blurb": "The craft guilds held feasts on their patron saints' days.",
+      "at": [
+        51.2088,
+        3.2232
+      ]
+    },
+    "TAV": {
+      "name": "A tavern on the square",
+      "icon": "🍺",
+      "blurb": "Beer and Rhine wine in the inns around the square.",
+      "at": [
+        51.2087,
+        3.2238
+      ]
+    },
+    "MIL": {
+      "name": "The windmills on the ramparts",
+      "icon": "🌬️",
+      "blurb": "Windmills stood on the earth ramparts.",
+      "at": [
+        51.214,
+        3.237
+      ]
+    },
+    "GTS": {
+      "name": "The town gates",
+      "icon": "🏰",
+      "blurb": "Stone gates in the second town wall, built in the 1300s.",
+      "at": [
+        51.2105,
+        3.2365
+      ]
+    },
+    "DAM": {
+      "name": "Damme",
+      "icon": "⚓",
+      "blurb": "The outer port on the Zwin, where big ships unloaded for Bruges.",
+      "at": [
+        51.251,
+        3.281
+      ]
+    },
+    "SLU": {
+      "name": "Sluis harbour",
+      "icon": "⛵",
+      "blurb": "The harbour at the Zwin's mouth, where the French fleet was destroyed in 1340.",
+      "at": [
+        51.308,
+        3.386
+      ]
+    },
+    "ZWN": {
+      "name": "The Zwin channel",
+      "icon": "🌊",
+      "blurb": "The tidal inlet that gave Bruges its sea access. It was already silting up.",
+      "at": [
+        51.36,
+        3.36
+      ]
+    },
+    "GNT": {
+      "name": "Ghent",
+      "icon": "🏰",
+      "blurb": "Flanders' largest city, and Bruges' great rival.",
+      "at": [
+        51.0543,
+        3.7174
+      ]
+    },
+    "YPR": {
+      "name": "Ypres cloth hall",
+      "icon": "🧶",
+      "blurb": "The third great cloth town of Flanders, with its vast cloth hall.",
+      "at": [
+        50.851,
+        2.885
+      ]
+    },
+    "TER": {
+      "name": "Ter Doest abbey",
+      "icon": "🌾",
+      "blurb": "The Cistercian abbey near Lissewege, with its great tithe barn.",
+      "at": [
+        51.297,
+        3.201
+      ]
+    },
+    "OST": {
+      "name": "Ostend fishing village",
+      "icon": "🐟",
+      "blurb": "A fishing village on the coast.",
+      "at": [
+        51.23,
+        2.92
+      ]
+    },
+    "ARD": {
+      "name": "Ardenburg",
+      "icon": "🏘️",
+      "blurb": "Aardenburg, a small town on the trade roads east of Bruges.",
+      "at": [
+        51.273,
+        3.447
+      ]
+    },
+    "$BOT": {
+      "name": "A barge on the canal",
+      "icon": "🛶",
+      "blurb": "A barge through the canals and out to Damme."
+    },
+    "$CRT": {
+      "name": "A carter",
+      "icon": "🐴",
+      "blurb": "Carters hauled goods along the roads of Flanders."
+    },
+    "$HRS": {
+      "name": "A hired horse",
+      "icon": "🐎",
+      "blurb": "A hired horse."
+    }
+  }
+}

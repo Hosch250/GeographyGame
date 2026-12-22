@@ -1,0 +1,426 @@
+{
+  "deck": "isfahan1650",
+  "title": "Isfahan",
+  "tiles": {
+    "NQJ": {
+      "name": "The Naqsh-e Jahan square",
+      "icon": "🏛️",
+      "blurb": "Shah Abbas I's vast square, 'the image of the world', laid out from 1598, surrounded by a two-storey arcade.",
+      "at": [
+        32.6575,
+        51.6775
+      ]
+    },
+    "PLO": {
+      "name": "Polo on the square",
+      "icon": "🏇",
+      "blurb": "Stone goalposts at each end of the square for royal polo matches.",
+      "at": [
+        32.658,
+        51.6775
+      ]
+    },
+    "SHM": {
+      "name": "The Shah mosque",
+      "icon": "🕌",
+      "blurb": "The royal mosque on the square's south side, sheathed in blue tiles, finished around 1630.",
+      "at": [
+        32.6546,
+        51.6774
+      ]
+    },
+    "LTF": {
+      "name": "The Sheikh Lotfollah mosque",
+      "icon": "🕌",
+      "blurb": "A private mosque for the royal household, with no minarets and a cream-coloured dome.",
+      "at": [
+        32.6572,
+        51.6788
+      ]
+    },
+    "ALQ": {
+      "name": "The Ali Qapu palace",
+      "icon": "🏰",
+      "blurb": "The palace gateway with a high terrace from which the shah watched the square.",
+      "at": [
+        32.6573,
+        51.6762
+      ]
+    },
+    "MSC": {
+      "name": "The music room",
+      "icon": "🎵",
+      "blurb": "The top-floor room whose walls are cut with niches in the shape of vessels, to improve the sound.",
+      "at": [
+        32.6574,
+        51.6761
+      ]
+    },
+    "QSR": {
+      "name": "The Qeysariyeh gate",
+      "icon": "🚪",
+      "blurb": "The gate to the bazaar on the square's north side.",
+      "at": [
+        32.6605,
+        51.6775
+      ]
+    },
+    "BZR": {
+      "name": "The grand bazaar",
+      "icon": "🧺",
+      "blurb": "Kilometres of vaulted market streets running to the old city.",
+      "at": [
+        32.663,
+        51.6785
+      ]
+    },
+    "CRP": {
+      "name": "Carpet weavers",
+      "icon": "🧶",
+      "blurb": "The royal workshops wove silk carpets for the court and for export.",
+      "at": [
+        32.662,
+        51.678
+      ]
+    },
+    "CPR": {
+      "name": "The coppersmiths",
+      "icon": "🔨",
+      "blurb": "The din of the coppersmiths' row.",
+      "at": [
+        32.661,
+        51.679
+      ]
+    },
+    "CRV": {
+      "name": "Caravanserais",
+      "icon": "🐫",
+      "blurb": "Inns where caravans from India and the Ottoman lands unloaded.",
+      "at": [
+        32.66,
+        51.68
+      ]
+    },
+    "PRT": {
+      "name": "Block printers of textiles",
+      "icon": "🎨",
+      "blurb": "Cloth printed with carved wooden blocks.",
+      "at": [
+        32.6625,
+        51.679
+      ]
+    },
+    "CHS": {
+      "name": "The Chehel Sotun",
+      "icon": "🏛️",
+      "blurb": "The Palace of Forty Columns, finished in 1647: twenty wooden pillars reflected in its long pool.",
+      "at": [
+        32.6574,
+        51.672
+      ]
+    },
+    "AUD": {
+      "name": "An audience with Shah Abbas II",
+      "icon": "🤴",
+      "blurb": "Shah Abbas II, on the throne since he was nine, received envoys under painted ceilings.",
+      "at": [
+        32.6575,
+        51.6722
+      ]
+    },
+    "HST": {
+      "name": "The Hasht Behesht",
+      "icon": "🏯",
+      "blurb": "The pavilion of the Eight Paradises would be built here in 1669.",
+      "at": [
+        32.653,
+        51.671
+      ]
+    },
+    "GRD": {
+      "name": "The Bagh-e Bolbol",
+      "icon": "🐦",
+      "blurb": "The Garden of the Nightingale beside the Chahar Bagh.",
+      "at": [
+        32.6528,
+        51.6708
+      ]
+    },
+    "FST": {
+      "name": "A royal banquet",
+      "icon": "🍷",
+      "blurb": "The Chehel Sotun's murals show the shahs feasting foreign kings.",
+      "at": [
+        32.6573,
+        51.6718
+      ]
+    },
+    "CHB": {
+      "name": "The Chahar Bagh avenue",
+      "icon": "🌳",
+      "blurb": "The grand avenue of plane trees, water channels and garden palaces running to the river.",
+      "at": [
+        32.645,
+        51.67
+      ]
+    },
+    "COF": {
+      "name": "A coffeehouse",
+      "icon": "☕",
+      "blurb": "Isfahan's coffeehouses were famous for poets, storytellers and dancing boys.",
+      "at": [
+        32.648,
+        51.6705
+      ]
+    },
+    "MDR": {
+      "name": "The madrasa gardens",
+      "icon": "🎓",
+      "blurb": "Religious schools along the avenue.",
+      "at": [
+        32.651,
+        51.6695
+      ]
+    },
+    "POE": {
+      "name": "Poets in the gardens",
+      "icon": "📜",
+      "blurb": "The poet Saib Tabrizi was poet laureate at court.",
+      "at": [
+        32.647,
+        51.6705
+      ]
+    },
+    "PGN": {
+      "name": "The pigeon towers",
+      "icon": "🕊️",
+      "blurb": "Tall towers where thousands of pigeons left dung to fertilise the melon fields.",
+      "at": [
+        32.62,
+        51.68
+      ]
+    },
+    "SSP": {
+      "name": "The Si-o-se Pol",
+      "icon": "🌉",
+      "blurb": "The bridge of 33 arches, built in 1602, joining the Chahar Bagh to the south bank.",
+      "at": [
+        32.6443,
+        51.667
+      ]
+    },
+    "KHJ": {
+      "name": "The Khaju bridge",
+      "icon": "🌉",
+      "blurb": "Shah Abbas II's new bridge and dam, with a pavilion in the middle for the shah.",
+      "at": [
+        32.6366,
+        51.682
+      ]
+    },
+    "ZYR": {
+      "name": "The Zayanderud",
+      "icon": "🏞️",
+      "blurb": "The river that gives the city life.",
+      "at": [
+        32.64,
+        51.675
+      ]
+    },
+    "ABP": {
+      "name": "The water festival",
+      "icon": "💦",
+      "blurb": "The Armenian water-splashing festival, held by the bridge, which the shah came to watch.",
+      "at": [
+        32.644,
+        51.6672
+      ]
+    },
+    "TEA": {
+      "name": "Tea under the arches",
+      "icon": "🍵",
+      "blurb": "A traveller of the 1630s found tea houses in Isfahan.",
+      "at": [
+        32.6367,
+        51.6818
+      ]
+    },
+    "JMQ": {
+      "name": "The Friday mosque",
+      "icon": "🕌",
+      "blurb": "The old Friday mosque, built over 800 years, a museum of Persian architecture.",
+      "at": [
+        32.6699,
+        51.6855
+      ]
+    },
+    "OLD": {
+      "name": "The old maydan",
+      "icon": "🏛️",
+      "blurb": "The Seljuk-era square, eclipsed by the new one.",
+      "at": [
+        32.669,
+        51.686
+      ]
+    },
+    "HMM": {
+      "name": "A hammam",
+      "icon": "♨️",
+      "blurb": "A domed bathhouse.",
+      "at": [
+        32.668,
+        51.684
+      ]
+    },
+    "MNR": {
+      "name": "The shaking minarets",
+      "icon": "🗼",
+      "blurb": "A tomb whose two minarets sway together when one is shaken.",
+      "at": [
+        32.648,
+        51.597
+      ]
+    },
+    "ZRT": {
+      "name": "The fire temple hill",
+      "icon": "🔥",
+      "blurb": "A hilltop ruin of a Sasanian fire temple west of the city.",
+      "at": [
+        32.661,
+        51.578
+      ]
+    },
+    "JLF": {
+      "name": "New Julfa",
+      "icon": "✝️",
+      "blurb": "The Armenian suburb Shah Abbas I founded with merchants moved from Julfa in 1605.",
+      "at": [
+        32.634,
+        51.656
+      ]
+    },
+    "VNK": {
+      "name": "The Vank cathedral",
+      "icon": "⛪",
+      "blurb": "The Armenian cathedral, rebuilt in 1655 with a Persian dome and painted walls.",
+      "at": [
+        32.6341,
+        51.6556
+      ]
+    },
+    "ARM": {
+      "name": "Armenian silk merchants",
+      "icon": "🧵",
+      "blurb": "Armenian merchants controlled Persia's silk exports, from London to Manila.",
+      "at": [
+        32.6345,
+        51.6565
+      ]
+    },
+    "EUR": {
+      "name": "European traders",
+      "icon": "⛵",
+      "blurb": "Dutch and English East India Company agents bought silk.",
+      "at": [
+        32.656,
+        51.676
+      ]
+    },
+    "WIN": {
+      "name": "Julfa wine",
+      "icon": "🍷",
+      "blurb": "Armenians made wine, which the court drank freely.",
+      "at": [
+        32.6335,
+        51.657
+      ]
+    },
+    "KSH": {
+      "name": "Kashan's Fin garden",
+      "icon": "🌳",
+      "blurb": "The Fin garden at Kashan, with spring-fed channels.",
+      "at": [
+        33.942,
+        51.38
+      ]
+    },
+    "NTN": {
+      "name": "Natanz",
+      "icon": "🕌",
+      "blurb": "A small town with a Sufi shrine.",
+      "at": [
+        33.513,
+        51.915
+      ]
+    },
+    "PSR": {
+      "name": "The Shah's hunting park",
+      "icon": "🦌",
+      "blurb": "A royal hunting park.",
+      "at": [
+        32.6,
+        51.65
+      ]
+    },
+    "QHR": {
+      "name": "Qohrud",
+      "icon": "🏔️",
+      "blurb": "A mountain village with orchards.",
+      "at": [
+        33.67,
+        51.33
+      ]
+    },
+    "ABY": {
+      "name": "Abyaneh",
+      "icon": "🏘️",
+      "blurb": "A red village in the mountains.",
+      "at": [
+        33.577,
+        51.603
+      ]
+    },
+    "GVR": {
+      "name": "Gavkhuni marsh",
+      "icon": "🦢",
+      "blurb": "The salt marsh where the river ends.",
+      "at": [
+        32.25,
+        52.85
+      ]
+    },
+    "ATS": {
+      "name": "The slopes of Kuh-e Soffeh",
+      "icon": "⛰️",
+      "blurb": "The mountain south of the city, with royal hunting grounds.",
+      "at": [
+        32.59,
+        51.66
+      ]
+    },
+    "FRH": {
+      "name": "The Saadatabad gardens",
+      "icon": "🌳",
+      "blurb": "Shah Abbas II's palace gardens upriver by the Khaju bridge.",
+      "at": [
+        32.638,
+        51.686
+      ]
+    },
+    "$HRS": {
+      "name": "A horse",
+      "icon": "🐎",
+      "blurb": "A horse."
+    },
+    "$MUL": {
+      "name": "A mule litter",
+      "icon": "🫏",
+      "blurb": "A litter slung between mules."
+    },
+    "$CML": {
+      "name": "A camel caravan",
+      "icon": "🐫",
+      "blurb": "A camel caravan."
+    }
+  }
+}

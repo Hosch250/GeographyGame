@@ -1,0 +1,408 @@
+{
+  "deck": "edo1850",
+  "title": "Edo",
+  "tiles": {
+    "CST": {
+      "name": "Edo Castle",
+      "icon": "🏯",
+      "blurb": "The shōgun's castle, the largest in the world, at the centre of a city of over a million.",
+      "at": [
+        35.6852,
+        139.7528
+      ]
+    },
+    "OTE": {
+      "name": "The Ōte gate",
+      "icon": "🚪",
+      "blurb": "The castle's main gate, where daimyō dismounted.",
+      "at": [
+        35.6865,
+        139.762
+      ]
+    },
+    "DMY": {
+      "name": "Daimyō mansions",
+      "icon": "🏯",
+      "blurb": "Each lord kept mansions in Edo, and their families had to live there as hostages.",
+      "at": [
+        35.681,
+        139.764
+      ]
+    },
+    "SNK": {
+      "name": "Sankin-kōtai processions",
+      "icon": "🚶",
+      "blurb": "Lords marched to Edo with hundreds of retainers every other year, under the alternate attendance system.",
+      "at": [
+        35.68,
+        139.768
+      ]
+    },
+    "MOT": {
+      "name": "The moats",
+      "icon": "🌊",
+      "blurb": "A spiral of moats wound out from the castle.",
+      "at": [
+        35.687,
+        139.755
+      ]
+    },
+    "SKR": {
+      "name": "The Sakurada gate",
+      "icon": "🚪",
+      "blurb": "The castle gate where the chief minister Ii Naosuke would be assassinated in the snow in 1860.",
+      "at": [
+        35.6775,
+        139.754
+      ]
+    },
+    "NHB": {
+      "name": "The Nihonbashi bridge",
+      "icon": "🌉",
+      "blurb": "The bridge from which every road distance in Japan was measured, start of the Tōkaidō.",
+      "at": [
+        35.684,
+        139.7745
+      ]
+    },
+    "FSH": {
+      "name": "The fish market",
+      "icon": "🐟",
+      "blurb": "The fish market by the bridge, Edo's kitchen.",
+      "at": [
+        35.6855,
+        139.774
+      ]
+    },
+    "MTS": {
+      "name": "Mitsui's dry goods store",
+      "icon": "👘",
+      "blurb": "The Echigoya kimono store, which sold for cash at fixed prices, ancestor of Mitsukoshi.",
+      "at": [
+        35.6865,
+        139.7735
+      ]
+    },
+    "KRS": {
+      "name": "Rice brokers",
+      "icon": "🌾",
+      "blurb": "Samurai were paid in rice, which brokers turned into cash for a cut.",
+      "at": [
+        35.7,
+        139.792
+      ]
+    },
+    "BKS": {
+      "name": "Woodblock print sellers",
+      "icon": "🖼️",
+      "blurb": "Ukiyo-e prints sold for the price of a bowl of noodles: actors, beauties and Hiroshige's landscapes.",
+      "at": [
+        35.685,
+        139.772
+      ]
+    },
+    "SSH": {
+      "name": "A sushi stall",
+      "icon": "🍣",
+      "blurb": "Nigiri sushi, a quick snack invented in Edo in the 1820s, sold from street stalls.",
+      "at": [
+        35.6845,
+        139.776
+      ]
+    },
+    "SNS": {
+      "name": "Sensō-ji",
+      "icon": "⛩️",
+      "blurb": "The temple of Kannon, Edo's oldest, always crowded with pilgrims and pleasure-seekers.",
+      "at": [
+        35.7148,
+        139.7967
+      ]
+    },
+    "NKM": {
+      "name": "Nakamise shops",
+      "icon": "🛍️",
+      "blurb": "Shops lining the approach to the temple.",
+      "at": [
+        35.712,
+        139.7963
+      ]
+    },
+    "KBK": {
+      "name": "Kabuki at Saruwaka-chō",
+      "icon": "🎭",
+      "blurb": "The three kabuki theatres were moved to Saruwaka-chō in 1841.",
+      "at": [
+        35.717,
+        139.799
+      ]
+    },
+    "MSM": {
+      "name": "Misemono sideshows",
+      "icon": "🎪",
+      "blurb": "Sideshows behind the temple: giant puppets, acrobats and exotic animals.",
+      "at": [
+        35.7155,
+        139.795
+      ]
+    },
+    "YSH": {
+      "name": "The Yoshiwara",
+      "icon": "🏮",
+      "blurb": "The walled pleasure quarter, with its courtesans, teahouses and its own rules of fashion.",
+      "at": [
+        35.723,
+        139.793
+      ]
+    },
+    "HKS": {
+      "name": "Hokusai's neighbourhood",
+      "icon": "🌊",
+      "blurb": "Hokusai, artist of The Great Wave, died in 1849 at 88, having moved house over ninety times.",
+      "at": [
+        35.697,
+        139.798
+      ]
+    },
+    "RYG": {
+      "name": "Ryōgoku bridge",
+      "icon": "🌉",
+      "blurb": "The bridge across the Sumida, with a busy entertainment district at its end.",
+      "at": [
+        35.694,
+        139.788
+      ]
+    },
+    "HNB": {
+      "name": "The fireworks at Ryōgoku",
+      "icon": "🎆",
+      "blurb": "Summer fireworks over the river at Ryōgoku.",
+      "at": [
+        35.695,
+        139.79
+      ]
+    },
+    "SMO": {
+      "name": "Sumo at Ekōin",
+      "icon": "🤼",
+      "blurb": "Sumo tournaments were held in the grounds of the Ekō-in temple.",
+      "at": [
+        35.6935,
+        139.793
+      ]
+    },
+    "YKT": {
+      "name": "A yakatabune pleasure boat",
+      "icon": "🚤",
+      "blurb": "Roofed pleasure boats on the river for dinner and music.",
+      "at": [
+        35.692,
+        139.787
+      ]
+    },
+    "FKG": {
+      "name": "Fukagawa",
+      "icon": "🏘️",
+      "blurb": "The district of canals, timber yards and geisha east of the river.",
+      "at": [
+        35.672,
+        139.799
+      ]
+    },
+    "TMK": {
+      "name": "Tomioka Hachiman",
+      "icon": "⛩️",
+      "blurb": "Fukagawa's shrine, where sumo was born in Edo.",
+      "at": [
+        35.6719,
+        139.7994
+      ]
+    },
+    "KNE": {
+      "name": "Kan'ei-ji",
+      "icon": "🛕",
+      "blurb": "The Tokugawa family temple on Ueno hill, burned in the fighting of 1868.",
+      "at": [
+        35.718,
+        139.774
+      ]
+    },
+    "SHN": {
+      "name": "Shinobazu pond",
+      "icon": "🪷",
+      "blurb": "The lotus pond below Ueno, with its island shrine to Benten.",
+      "at": [
+        35.712,
+        139.77
+      ]
+    },
+    "CHR": {
+      "name": "Cherry blossoms at Ueno",
+      "icon": "🌸",
+      "blurb": "Ueno's cherry trees drew crowds for blossom viewing.",
+      "at": [
+        35.715,
+        139.773
+      ]
+    },
+    "YSM": {
+      "name": "Yushima Seidō",
+      "icon": "📚",
+      "blurb": "The shogunate's Confucian academy.",
+      "at": [
+        35.701,
+        139.768
+      ]
+    },
+    "KND": {
+      "name": "Kanda Myōjin",
+      "icon": "⛩️",
+      "blurb": "The shrine of Edo's townspeople, with one of its great festivals.",
+      "at": [
+        35.702,
+        139.768
+      ]
+    },
+    "ZJJ": {
+      "name": "Zōjō-ji",
+      "icon": "🛕",
+      "blurb": "The second Tokugawa family temple, with six shōguns' tombs.",
+      "at": [
+        35.6575,
+        139.748
+      ]
+    },
+    "ATG": {
+      "name": "Atago hill",
+      "icon": "⛰️",
+      "blurb": "The hill with the best view over Edo Bay.",
+      "at": [
+        35.665,
+        139.749
+      ]
+    },
+    "SNG": {
+      "name": "Sengaku-ji, the 47 rōnin",
+      "icon": "⚔️",
+      "blurb": "The graves of the 47 rōnin, who avenged their lord in 1703 and were ordered to kill themselves.",
+      "at": [
+        35.638,
+        139.739
+      ]
+    },
+    "TKN": {
+      "name": "The Takanawa gate",
+      "icon": "🚪",
+      "blurb": "The gate where the Tōkaidō entered the city.",
+      "at": [
+        35.64,
+        139.741
+      ]
+    },
+    "BTH": {
+      "name": "A public bathhouse",
+      "icon": "♨️",
+      "blurb": "Public bathhouses were the townspeople's social club.",
+      "at": [
+        35.685,
+        139.77
+      ]
+    },
+    "TEA": {
+      "name": "A teahouse",
+      "icon": "🍵",
+      "blurb": "Roadside teahouses served tea, sweets and gossip.",
+      "at": [
+        35.66,
+        139.75
+      ]
+    },
+    "SHG": {
+      "name": "Shinagawa",
+      "icon": "🏘️",
+      "blurb": "The first post station on the Tōkaidō, by the bay.",
+      "at": [
+        35.62,
+        139.74
+      ]
+    },
+    "MGR": {
+      "name": "Meguro Fudō",
+      "icon": "🛕",
+      "blurb": "A popular temple outing, with famous grilled sweet fish nearby.",
+      "at": [
+        35.628,
+        139.708
+      ]
+    },
+    "OJI": {
+      "name": "Ōji's maple valley",
+      "icon": "🍁",
+      "blurb": "A valley famous for autumn maples, and for foxes at New Year in Hiroshige's print.",
+      "at": [
+        35.753,
+        139.736
+      ]
+    },
+    "KMK": {
+      "name": "Kamakura",
+      "icon": "🗿",
+      "blurb": "The old shōguns' capital, with its Great Buddha.",
+      "at": [
+        35.317,
+        139.536
+      ]
+    },
+    "ENS": {
+      "name": "Enoshima",
+      "icon": "🏝️",
+      "blurb": "A tidal island with a shrine to Benten, a favourite pilgrimage.",
+      "at": [
+        35.299,
+        139.48
+      ]
+    },
+    "KWS": {
+      "name": "Kawasaki Daishi",
+      "icon": "🛕",
+      "blurb": "A temple said to ward off bad luck.",
+      "at": [
+        35.534,
+        139.729
+      ]
+    },
+    "NKT": {
+      "name": "Nikkō",
+      "icon": "⛩️",
+      "blurb": "The gilded shrine of Tokugawa Ieyasu in the mountains.",
+      "at": [
+        36.758,
+        139.599
+      ]
+    },
+    "NRT": {
+      "name": "Narita-san",
+      "icon": "🛕",
+      "blurb": "The temple of Fudō, patron of the kabuki actor Ichikawa Danjūrō.",
+      "at": [
+        35.786,
+        140.318
+      ]
+    },
+    "$KAG": {
+      "name": "A kago",
+      "icon": "🪑",
+      "blurb": "A basket litter carried by two bearers."
+    },
+    "$CHK": {
+      "name": "A chokibune river boat",
+      "icon": "🛶",
+      "blurb": "A fast little river boat, often heading for the Yoshiwara."
+    },
+    "$TKD": {
+      "name": "The Tōkaidō",
+      "icon": "🛣️",
+      "blurb": "The Eastern Sea Road to Kyoto, with its 53 stations."
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "deck": "boston1775",
+  "title": "Boston",
+  "tiles": {
+    "OSH": {
+      "name": "The Town House",
+      "icon": "🏛️",
+      "blurb": "The seat of the colony's government, with the lion and unicorn on its gable.",
+      "at": [
+        42.3587,
+        -71.0575
+      ]
+    },
+    "MAS": {
+      "name": "The site of the Massacre",
+      "icon": "🪦",
+      "blurb": "Where soldiers fired into a crowd in 1770, killing five.",
+      "at": [
+        42.3586,
+        -71.0573
+      ]
+    },
+    "FAN": {
+      "name": "Faneuil Hall",
+      "icon": "🏛️",
+      "blurb": "A market with a meeting hall above, the 'cradle of liberty'.",
+      "at": [
+        42.36,
+        -71.056
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "The market under Faneuil Hall.",
+      "at": [
+        42.3599,
+        -71.0558
+      ]
+    },
+    "GRN": {
+      "name": "The Green Dragon Tavern",
+      "icon": "🍺",
+      "blurb": "A tavern where patriots met and planned.",
+      "at": [
+        42.362,
+        -71.057
+      ]
+    },
+    "PRT": {
+      "name": "Edes and Gill, printers",
+      "icon": "📰",
+      "blurb": "Printers of the Boston Gazette, the patriots' newspaper.",
+      "at": [
+        42.3592,
+        -71.059
+      ]
+    },
+    "ONC": {
+      "name": "The Old North Church",
+      "icon": "⛪",
+      "blurb": "Christ Church, the tallest steeple in Boston.",
+      "at": [
+        42.3663,
+        -71.0545
+      ]
+    },
+    "LNT": {
+      "name": "Two lanterns in the steeple",
+      "icon": "🏮",
+      "blurb": "'One if by land, two if by sea': on 18 April two lanterns signalled the troops crossing by water.",
+      "at": [
+        42.3664,
+        -71.0545
+      ]
+    },
+    "REV": {
+      "name": "Paul Revere's house",
+      "icon": "🏠",
+      "blurb": "Paul Revere's wooden house, already a century old.",
+      "at": [
+        42.3637,
+        -71.0537
+      ]
+    },
+    "SLV": {
+      "name": "Revere's silver shop",
+      "icon": "🥄",
+      "blurb": "Revere was a silversmith and engraver.",
+      "at": [
+        42.3638,
+        -71.0538
+      ]
+    },
+    "CPH": {
+      "name": "Copp's Hill",
+      "icon": "🪦",
+      "blurb": "A burial hill where the British placed guns to fire on Charlestown.",
+      "at": [
+        42.3671,
+        -71.056
+      ]
+    },
+    "LWF": {
+      "name": "Long Wharf",
+      "icon": "⚓",
+      "blurb": "A wharf reaching half a mile into the harbour, lined with warehouses.",
+      "at": [
+        42.36,
+        -71.05
+      ]
+    },
+    "GRF": {
+      "name": "Griffin's Wharf",
+      "icon": "⚓",
+      "blurb": "The wharf where the tea ships were moored.",
+      "at": [
+        42.354,
+        -71.053
+      ]
+    },
+    "TEA": {
+      "name": "Where the tea was dumped",
+      "icon": "🍵",
+      "blurb": "In December 1773, men dressed as Mohawks dumped 342 chests of tea.",
+      "at": [
+        42.3541,
+        -71.0525
+      ]
+    },
+    "RPW": {
+      "name": "The ropewalks",
+      "icon": "🪢",
+      "blurb": "Long sheds for making rope, where brawls with soldiers began in 1770.",
+      "at": [
+        42.3545,
+        -71.07
+      ]
+    },
+    "WAR": {
+      "name": "British warships",
+      "icon": "⚓",
+      "blurb": "Royal Navy ships closed the port after the Tea Party.",
+      "at": [
+        42.358,
+        -71.04
+      ]
+    },
+    "CMN": {
+      "name": "Boston Common",
+      "icon": "🌳",
+      "blurb": "A common pasture, now a camp for British regulars.",
+      "at": [
+        42.355,
+        -71.0656
+      ]
+    },
+    "RDC": {
+      "name": "Redcoat camp",
+      "icon": "⛺",
+      "blurb": "Thousands of British troops occupied the town.",
+      "at": [
+        42.3545,
+        -71.0665
+      ]
+    },
+    "GRY": {
+      "name": "The Granary Burying Ground",
+      "icon": "🪦",
+      "blurb": "Burial ground of the Massacre victims.",
+      "at": [
+        42.3573,
+        -71.0615
+      ]
+    },
+    "KCH": {
+      "name": "King's Chapel",
+      "icon": "⛪",
+      "blurb": "The Anglican church of the royal governors.",
+      "at": [
+        42.3581,
+        -71.0603
+      ]
+    },
+    "OSM": {
+      "name": "Old South Meeting House",
+      "icon": "⛪",
+      "blurb": "The largest hall in town, where the Tea Party meeting was held.",
+      "at": [
+        42.3571,
+        -71.0585
+      ]
+    },
+    "LTR": {
+      "name": "The Liberty Tree",
+      "icon": "🌳",
+      "blurb": "An elm where protesters hanged effigies in 1765.",
+      "at": [
+        42.3524,
+        -71.0625
+      ]
+    },
+    "HAN": {
+      "name": "John Hancock's house",
+      "icon": "🏠",
+      "blurb": "The stone mansion of John Hancock, the richest patriot.",
+      "at": [
+        42.3584,
+        -71.064
+      ]
+    },
+    "BCN": {
+      "name": "The beacon",
+      "icon": "🔥",
+      "blurb": "A warning beacon on top of the hill.",
+      "at": [
+        42.3587,
+        -71.0638
+      ]
+    },
+    "MLL": {
+      "name": "The Mill Pond",
+      "icon": "💧",
+      "blurb": "A tidal pond powering mills, later filled in.",
+      "at": [
+        42.365,
+        -71.06
+      ]
+    },
+    "WSC": {
+      "name": "The West Church",
+      "icon": "⛪",
+      "blurb": "A church whose steeple was torn down by the British as a signal tower.",
+      "at": [
+        42.3612,
+        -71.0665
+      ]
+    },
+    "NCK": {
+      "name": "Boston Neck fortifications",
+      "icon": "🧱",
+      "blurb": "The narrow neck of land, the only road in, fortified by the British.",
+      "at": [
+        42.343,
+        -71.068
+      ]
+    },
+    "SAD": {
+      "name": "Samuel Adams",
+      "icon": "🗣️",
+      "blurb": "Samuel Adams, organiser of resistance.",
+      "at": [
+        42.3585,
+        -71.058
+      ]
+    },
+    "JWR": {
+      "name": "Dr Joseph Warren",
+      "icon": "🩺",
+      "blurb": "Joseph Warren, a doctor, who sent Revere riding and would die at Bunker Hill.",
+      "at": [
+        42.359,
+        -71.0585
+      ]
+    },
+    "PHW": {
+      "name": "Phillis Wheatley's poems",
+      "icon": "📖",
+      "blurb": "Phillis Wheatley, brought from Africa as a child, published her poems in 1773.",
+      "at": [
+        42.359,
+        -71.0595
+      ]
+    },
+    "SOL": {
+      "name": "Sons of Liberty meeting",
+      "icon": "✊",
+      "blurb": "The Sons of Liberty.",
+      "at": [
+        42.3618,
+        -71.057
+      ]
+    },
+    "CRR": {
+      "name": "A Committee of Correspondence letter",
+      "icon": "✉️",
+      "blurb": "Committees wrote to each other to coordinate the colonies.",
+      "at": [
+        42.3588,
+        -71.0577
+      ]
+    },
+    "DAW": {
+      "name": "William Dawes",
+      "icon": "🐎",
+      "blurb": "The second rider, who left by the Neck.",
+      "at": [
+        42.3435,
+        -71.068
+      ]
+    },
+    "LEX": {
+      "name": "Lexington Green",
+      "icon": "🌳",
+      "blurb": "Where the first shots were fired at dawn on 19 April 1775.",
+      "at": [
+        42.4494,
+        -71.2306
+      ]
+    },
+    "CON": {
+      "name": "Concord's North Bridge",
+      "icon": "🌉",
+      "blurb": "The bridge where the militia fired 'the shot heard round the world'.",
+      "at": [
+        42.4686,
+        -71.351
+      ]
+    },
+    "BNK": {
+      "name": "Bunker Hill",
+      "icon": "⛰️",
+      "blurb": "In June 1775 the battle was fought mostly on Breed's Hill.",
+      "at": [
+        42.3763,
+        -71.0608
+      ]
+    },
+    "CAM": {
+      "name": "Cambridge and Harvard",
+      "icon": "🎓",
+      "blurb": "Harvard College, where the rebel army camped.",
+      "at": [
+        42.3744,
+        -71.1182
+      ]
+    },
+    "CHL": {
+      "name": "Charlestown",
+      "icon": "🏘️",
+      "blurb": "The town burned by the British during Bunker Hill.",
+      "at": [
+        42.378,
+        -71.062
+      ]
+    },
+    "DOR": {
+      "name": "Dorchester Heights",
+      "icon": "⛰️",
+      "blurb": "Heights where cannon placed in March 1776 drove the British out.",
+      "at": [
+        42.333,
+        -71.045
+      ]
+    },
+    "MDF": {
+      "name": "Medford",
+      "icon": "🏘️",
+      "blurb": "A town on Revere's ride.",
+      "at": [
+        42.4184,
+        -71.1062
+      ]
+    },
+    "SLM": {
+      "name": "Salem",
+      "icon": "⚓",
+      "blurb": "A port up the coast.",
+      "at": [
+        42.5195,
+        -70.8967
+      ]
+    },
+    "$ROW": {
+      "name": "A rowboat across the Charles",
+      "icon": "🚣",
+      "blurb": "A rowboat across the Charles."
+    },
+    "$HRS": {
+      "name": "A horse",
+      "icon": "🐎",
+      "blurb": "A horse."
+    },
+    "$STG": {
+      "name": "A stagecoach",
+      "icon": "🛞",
+      "blurb": "A stagecoach."
+    }
+  }
+}

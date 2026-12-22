@@ -1,0 +1,334 @@
+{
+  "deck": "hanse1400",
+  "title": "The Hanseatic League",
+  "tiles": {
+    "KNT": {
+      "name": "The Hanse kontor",
+      "icon": "🏢",
+      "blurb": "The German merchants' kontor at Bruges, the Hanse's gateway to the cloth and goods of the west.",
+      "today": "Bruges, Belgium",
+      "src": "Dollinger, The German Hansa"
+    },
+    "BRS": {
+      "name": "The Bourse inn",
+      "icon": "🏨",
+      "blurb": "An inn of the Van der Beurse family where merchants met to trade. It gave its name to the word \"bourse\".",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "CLH": {
+      "name": "The cloth hall",
+      "icon": "🧵",
+      "blurb": "Flemish woollen cloth, made from English wool, was the great export.",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "BLF": {
+      "name": "The belfry",
+      "icon": "🔔",
+      "blurb": "The belfry over the market halls.",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "CRN": {
+      "name": "The great crane",
+      "icon": "🏗️",
+      "blurb": "A treadwheel crane unloaded wine barrels on the canal.",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "ITL": {
+      "name": "Italian bankers",
+      "icon": "🏦",
+      "blurb": "Genoese, Florentine and Venetian merchants and bankers had houses here.",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "TAV": {
+      "name": "A Flemish tavern",
+      "icon": "🍺",
+      "blurb": "A tavern.",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "BEG": {
+      "name": "The beguinage",
+      "icon": "⛪",
+      "blurb": "A walled court of beguines, lay religious women, founded in 1245.",
+      "today": "Bruges, Belgium",
+      "src": "Murray, Bruges, Cradle of Capitalism"
+    },
+    "DAM": {
+      "name": "Damme",
+      "icon": "⚓",
+      "blurb": "Bruges's outport on the silting Zwin.",
+      "today": "Damme, Belgium",
+      "src": "Dollinger, The German Hansa"
+    },
+    "SLS": {
+      "name": "Sluis",
+      "icon": "⚓",
+      "blurb": "The port at the mouth of the Zwin, where big ships anchored.",
+      "today": "Sluis, Netherlands",
+      "src": "Dollinger, The German Hansa"
+    },
+    "HLT": {
+      "name": "The Holsten gate",
+      "icon": "🚪",
+      "blurb": "The road west entered through the Holsten gate. The famous towered gate was built in the 1460s.",
+      "today": "Lübeck, Germany",
+      "src": "Hammel-Kiesow, Die Hanse"
+    },
+    "RTH": {
+      "name": "The town hall",
+      "icon": "🏛️",
+      "blurb": "The brick town hall, seat of the council that led the Hanse.",
+      "today": "Lübeck, Germany",
+      "src": "Hammel-Kiesow, Die Hanse"
+    },
+    "MAR": {
+      "name": "St Mary's",
+      "icon": "⛪",
+      "blurb": "The merchants' church, the model for brick Gothic churches around the Baltic.",
+      "today": "Lübeck, Germany",
+      "src": "Hammel-Kiesow, Die Hanse"
+    },
+    "DIE": {
+      "name": "The Hansetag",
+      "icon": "⚖️",
+      "blurb": "The diet of Hanse towns met mostly in Lübeck, first in 1356.",
+      "today": "Lübeck, Germany",
+      "src": "Dollinger, The German Hansa"
+    },
+    "SLT": {
+      "name": "The salt warehouses",
+      "icon": "🧂",
+      "blurb": "Salt from Lüneburg, for salting herring, came by a new canal opened in 1398. The brick salt warehouses seen today are later.",
+      "today": "Lübeck, Germany",
+      "src": "Dollinger, The German Hansa"
+    },
+    "HSP": {
+      "name": "The Holy Spirit hospital",
+      "icon": "🏥",
+      "blurb": "A hospital for the old and poor, from the 1280s.",
+      "today": "Lübeck, Germany",
+      "src": "Hammel-Kiesow, Die Hanse"
+    },
+    "SCH": {
+      "name": "The Schiffergesellschaft",
+      "icon": "🍺",
+      "blurb": "A brotherhood of skippers, founded in 1401. Its famous guild house came in 1535.",
+      "today": "Lübeck, Germany",
+      "src": "Hammel-Kiesow, Die Hanse"
+    },
+    "CGH": {
+      "name": "A cog on the slip",
+      "icon": "⛵",
+      "blurb": "The cog, a broad, single-masted ship, carried the Hanse's trade.",
+      "today": "Lübeck, Germany",
+      "src": "Dollinger, The German Hansa"
+    },
+    "TRV": {
+      "name": "The Trave quay",
+      "icon": "⚓",
+      "blurb": "Ships unloaded at the quays on the Trave.",
+      "today": "Lübeck, Germany",
+      "src": "Dollinger, The German Hansa"
+    },
+    "HMB": {
+      "name": "The road to Hamburg",
+      "icon": "🛣️",
+      "blurb": "A short road linked the Baltic to the North Sea, avoiding the voyage round Denmark.",
+      "today": "Between Lübeck and Hamburg, Germany",
+      "src": "Dollinger, The German Hansa"
+    },
+    "WLL": {
+      "name": "The ring wall",
+      "icon": "🧱",
+      "blurb": "A stone wall over three kilometres round, built in the late 1200s.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "KRT": {
+      "name": "The Kruttornet",
+      "icon": "🗼",
+      "blurb": "An old tower guarding the harbour, later used for gunpowder.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "STM": {
+      "name": "St Mary's of the Germans",
+      "icon": "⛪",
+      "blurb": "The German merchants' church, consecrated in 1225, now the cathedral.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "WRH": {
+      "name": "Stone warehouses",
+      "icon": "📦",
+      "blurb": "Tall stone merchant houses with storerooms in their gables.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "GTL": {
+      "name": "Gotland farmers' market",
+      "icon": "🧺",
+      "blurb": "Gotland's farmers had once traded far and wide themselves.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "LAW": {
+      "name": "The Visby sea law",
+      "icon": "📜",
+      "blurb": "A code of sea law known by Visby's name.",
+      "today": "Visby, Sweden",
+      "src": "Dollinger, The German Hansa"
+    },
+    "VTL": {
+      "name": "The Victual Brothers",
+      "icon": "🏴‍☠️",
+      "blurb": "Privateers turned pirates held Visby from 1394 until the Teutonic Order drove them out in 1398.",
+      "today": "Visby, Sweden",
+      "src": "Dollinger, The German Hansa"
+    },
+    "RUN": {
+      "name": "Church ruins",
+      "icon": "⛪",
+      "blurb": "Visby had over a dozen churches, all in use in 1400. Most fell to ruin after the 1500s.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "HAV": {
+      "name": "The harbour",
+      "icon": "⚓",
+      "blurb": "The harbour.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "ALM": {
+      "name": "Almedalen",
+      "icon": "🌳",
+      "blurb": "The old harbour basin, later a park.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby"
+    },
+    "PTH": {
+      "name": "The Peterhof",
+      "icon": "🏢",
+      "blurb": "The court of St Peter, the Hanse's walled kontor, where merchants lived under strict rules.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Dollinger, The German Hansa"
+    },
+    "STP": {
+      "name": "St Peter's church storehouse",
+      "icon": "⛪",
+      "blurb": "The kontor's stone church doubled as its warehouse and strongroom.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Dollinger, The German Hansa"
+    },
+    "KRM": {
+      "name": "The Kremlin",
+      "icon": "🏰",
+      "blurb": "The walled citadel by the river.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Birnbaum, Lord Novgorod the Great"
+    },
+    "SOF": {
+      "name": "St Sophia",
+      "icon": "⛪",
+      "blurb": "The cathedral of Holy Wisdom, built in the 1040s.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Birnbaum, Lord Novgorod the Great"
+    },
+    "VCH": {
+      "name": "The veche bell",
+      "icon": "🔔",
+      "blurb": "The bell that called Novgorod's citizens' assembly. Moscow carried it off in 1478.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Birnbaum, Lord Novgorod the Great"
+    },
+    "FUR": {
+      "name": "Fur and wax market",
+      "icon": "🦊",
+      "blurb": "Furs and wax went west; cloth, salt and silver came east.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Dollinger, The German Hansa"
+    },
+    "BRB": {
+      "name": "Birch-bark letters",
+      "icon": "📜",
+      "blurb": "Townspeople wrote notes on birch bark. Over a thousand have been dug up since 1951.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Yanin, Novgorod birch-bark letters"
+    },
+    "YRS": {
+      "name": "Yaroslav's court",
+      "icon": "🏛️",
+      "blurb": "The market side of the city, across the river from the citadel.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Birnbaum, Lord Novgorod the Great"
+    },
+    "VLK": {
+      "name": "The Volkhov wharf",
+      "icon": "⚓",
+      "blurb": "Goods came up the Volkhov in river boats.",
+      "today": "Velikiy Novgorod, Russia",
+      "src": "Dollinger, The German Hansa"
+    },
+    "NVA": {
+      "name": "The Neva mouth",
+      "icon": "🌊",
+      "blurb": "Ships transferred cargo at the mouth of the Neva.",
+      "today": "Saint Petersburg, Russia",
+      "src": "Dollinger, The German Hansa"
+    },
+    "$ZND": {
+      "name": "Round Skagen",
+      "icon": "⛵",
+      "blurb": "The long sea route round the tip of Denmark.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "$OVR": {
+      "name": "Overland by Hamburg",
+      "icon": "🛞",
+      "blurb": "Goods crossed by road between Hamburg and Lübeck.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "$COG": {
+      "name": "A cog to Gotland",
+      "icon": "⛵",
+      "blurb": "A cog across to Gotland.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "$BAL": {
+      "name": "Along the Baltic coast",
+      "icon": "⛵",
+      "blurb": "Ships kept close to the Baltic coast.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "$GLF": {
+      "name": "Up the Gulf of Finland",
+      "icon": "⛵",
+      "blurb": "Up the Gulf of Finland in convoys.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "$LDG": {
+      "name": "Up the Volkhov by Ladoga",
+      "icon": "🛶",
+      "blurb": "Up the Volkhov from Lake Ladoga in hired river boats.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "~STM": {
+      "name": "North Sea storm",
+      "icon": "🌊",
+      "blurb": "Ships wintered in port; storms sank many that did not. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Dollinger, The German Hansa"
+    },
+    "~PIR": {
+      "name": "Pirates in the Baltic",
+      "icon": "🏴‍☠️",
+      "blurb": "Pirates like Klaus Störtebeker, executed in Hamburg in 1401, preyed on the cogs. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Dollinger, The German Hansa"
+    }
+  }
+}

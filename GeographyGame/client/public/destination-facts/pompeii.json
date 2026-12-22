@@ -1,0 +1,525 @@
+{
+  "deck": "pompeii",
+  "title": "Pompeii",
+  "tiles": {
+    "MAR": {
+      "name": "Porta Marina",
+      "icon": "🚪",
+      "blurb": "The steep western gate, facing the sea and the harbour, with separate passages for carts and walkers.",
+      "at": [
+        40.7484,
+        14.4826
+      ]
+    },
+    "FOR": {
+      "name": "The Forum",
+      "icon": "🏛️",
+      "blurb": "The civic heart: a long paved square ringed by temples and halls. In AD 79 parts of it were still being repaired after the earthquake of 62.",
+      "at": [
+        40.7488,
+        14.4848
+      ]
+    },
+    "BAS": {
+      "name": "The Basilica",
+      "icon": "⚖️",
+      "blurb": "The law court and business hall, one of the oldest basilicas in the Roman world, built around 120 BC.",
+      "at": [
+        40.7483,
+        14.4842
+      ]
+    },
+    "APO": {
+      "name": "Temple of Apollo",
+      "icon": "☀️",
+      "blurb": "One of the city's oldest sanctuaries, on the Forum's west side, with bronze statues of Apollo and Diana.",
+      "at": [
+        40.749,
+        14.4842
+      ]
+    },
+    "JUP": {
+      "name": "Temple of Jupiter",
+      "icon": "⚡",
+      "blurb": "The Capitolium at the Forum's north end, with Vesuvius rising behind it. Still damaged from the earthquake of 62.",
+      "at": [
+        40.7494,
+        14.4848
+      ]
+    },
+    "MAC": {
+      "name": "The Macellum",
+      "icon": "🐟",
+      "blurb": "The covered food market on the Forum's north-east corner, with fish scales still found in its drains. Mornings were for buying.",
+      "at": [
+        40.7495,
+        14.4853
+      ]
+    },
+    "EUM": {
+      "name": "Building of Eumachia",
+      "icon": "🧶",
+      "blurb": "A grand hall given by the priestess Eumachia in her own and her son's name. The fullers set up her statue; what the hall was for is still argued over.",
+      "at": [
+        40.7485,
+        14.4855
+      ]
+    },
+    "MEN": {
+      "name": "The official weights",
+      "icon": "⚖️",
+      "blurb": "The mensa ponderaria: a stone table of standard measures by the Temple of Apollo, where buyers checked a trader's grain and oil.",
+      "at": [
+        40.7491,
+        14.4845
+      ]
+    },
+    "FBA": {
+      "name": "Forum Baths",
+      "icon": "♨️",
+      "blurb": "Small baths just north of the Forum. Romans bathed in the afternoon, after the day's business.",
+      "at": [
+        40.75,
+        14.4848
+      ]
+    },
+    "LAR": {
+      "name": "Sanctuary of the Public Lares",
+      "icon": "🏺",
+      "blurb": "A shrine on the Forum's east side, probably to the city's guardian spirits, perhaps rebuilt after the earthquake of 62.",
+      "at": [
+        40.7491,
+        14.4855
+      ]
+    },
+    "VEN": {
+      "name": "Temple of Venus",
+      "icon": "🌹",
+      "blurb": "Venus was the colony's patron goddess. Her temple above the sea gate was being rebuilt in AD 79.",
+      "at": [
+        40.7481,
+        14.4836
+      ]
+    },
+    "GAR": {
+      "name": "House of Umbricius Scaurus, the garum maker",
+      "icon": "🫙",
+      "blurb": "The house of Pompeii's best-known maker of garum, the fish sauce Romans put on everything. Its floor shows his labelled jars in mosaic.",
+      "at": [
+        40.7478,
+        14.484
+      ]
+    },
+    "FAU": {
+      "name": "House of the Faun",
+      "icon": "🐐",
+      "blurb": "One of the grandest houses in the city, filling a whole block. Its floor held the Alexander Mosaic, now in Naples.",
+      "at": [
+        40.7513,
+        14.4846
+      ]
+    },
+    "VET": {
+      "name": "House of the Vettii",
+      "icon": "🎨",
+      "blurb": "The house of two freedmen brothers who grew rich in trade, famous for its wall paintings.",
+      "at": [
+        40.7521,
+        14.4851
+      ]
+    },
+    "TRA": {
+      "name": "House of the Tragic Poet",
+      "icon": "🐕",
+      "blurb": "A small house with fine paintings of Greek myths, and a mosaic dog at the door: cave canem, beware of the dog.",
+      "at": [
+        40.7505,
+        14.4843
+      ]
+    },
+    "SUR": {
+      "name": "House of the Surgeon",
+      "icon": "🩺",
+      "blurb": "One of the oldest houses in town, named for the surgical instruments found in it.",
+      "at": [
+        40.752,
+        14.4834
+      ]
+    },
+    "SAL": {
+      "name": "Morning call on a patron",
+      "icon": "🤝",
+      "blurb": "The salutatio: at dawn a rich man's clients called at his house to greet him, ask favours and walk with him to the Forum.",
+      "at": [
+        40.751,
+        14.485
+      ]
+    },
+    "ARR": {
+      "name": "Insula Arriana Polliana",
+      "icon": "🔑",
+      "blurb": "A whole block owned by Gnaeus Alleius Nigidius Maius. A notice painted on its wall offers shops and upstairs flats to let.",
+      "at": [
+        40.7509,
+        14.4839
+      ]
+    },
+    "ERC": {
+      "name": "Porta Ercolano",
+      "icon": "🚪",
+      "blurb": "The Herculaneum Gate, where the road north leaves the city between rows of tombs.",
+      "at": [
+        40.7535,
+        14.4817
+      ]
+    },
+    "CAS": {
+      "name": "The water tower",
+      "icon": "💧",
+      "blurb": "The castellum aquae by the Vesuvius Gate, where the aqueduct's water was split three ways to feed the city's fountains, baths and houses.",
+      "at": [
+        40.7534,
+        14.4876
+      ]
+    },
+    "STB": {
+      "name": "Stabian Baths",
+      "icon": "♨️",
+      "blurb": "The oldest baths in Pompeii, where Via Stabiana meets Via dell'Abbondanza, with an exercise yard and a pool.",
+      "at": [
+        40.7493,
+        14.4877
+      ]
+    },
+    "CEN": {
+      "name": "Central Baths building site",
+      "icon": "🏗️",
+      "blurb": "New baths going up after the earthquake, with big windows to let in the sun. Still unfinished in AD 79.",
+      "at": [
+        40.7505,
+        14.4885
+      ]
+    },
+    "BAK": {
+      "name": "Bakery of Modestus",
+      "icon": "🍞",
+      "blurb": "A bakery with its own millstones and oven. Eighty-one loaves were found in the oven, baked hard by the eruption.",
+      "at": [
+        40.7502,
+        14.4857
+      ]
+    },
+    "HOL": {
+      "name": "Holconius crossroads",
+      "icon": "🗿",
+      "blurb": "The city's busiest crossroads, named for the statue of Marcus Holconius Rufus, the town's leading citizen under Augustus.",
+      "at": [
+        40.7491,
+        14.488
+      ]
+    },
+    "STE": {
+      "name": "Stepping stones",
+      "icon": "🪨",
+      "blurb": "Raised stones let walkers cross streets that ran with water and worse. Cart wheels wore deep ruts on either side.",
+      "at": [
+        40.7499,
+        14.4879
+      ]
+    },
+    "ELE": {
+      "name": "Painted election notices",
+      "icon": "🗳️",
+      "blurb": "Walls painted with notices urging votes for candidates in the coming elections, from neighbours, guilds and fans.",
+      "at": [
+        40.7489,
+        14.49
+      ]
+    },
+    "THE": {
+      "name": "The Large Theatre",
+      "icon": "🎭",
+      "blurb": "A Greek-style theatre cut into the slope, for about 5,000, rebuilt in marble by the Holconius family.",
+      "at": [
+        40.748,
+        14.4887
+      ]
+    },
+    "ODE": {
+      "name": "The Odeon",
+      "icon": "🎵",
+      "blurb": "The small roofed theatre for music and recitals, built by the same two men who built the amphitheatre.",
+      "at": [
+        40.7478,
+        14.4893
+      ]
+    },
+    "TRI": {
+      "name": "Triangular Forum and the Doric Temple",
+      "icon": "🏛️",
+      "blurb": "A colonnaded square on the edge of the old town around the Doric Temple, Pompeii's oldest, from the 6th century BC.",
+      "at": [
+        40.7474,
+        14.4878
+      ]
+    },
+    "GLA": {
+      "name": "Gladiators' barracks",
+      "icon": "🛡️",
+      "blurb": "The colonnaded yard behind the theatre became the gladiators' barracks after the earthquake. Their helmets and armour were found here.",
+      "at": [
+        40.747,
+        14.489
+      ]
+    },
+    "ISI": {
+      "name": "Temple of Isis",
+      "icon": "🌙",
+      "blurb": "Rebuilt after the earthquake of 62 by a freedman in his young son's name, which won the boy a seat on the town council.",
+      "at": [
+        40.7484,
+        14.4884
+      ]
+    },
+    "PST": {
+      "name": "Porta Stabia",
+      "icon": "🚪",
+      "blurb": "The southern gate, on the road down to Stabiae and the river.",
+      "at": [
+        40.7466,
+        14.4887
+      ]
+    },
+    "THM": {
+      "name": "Thermopolium of Vetutius Placidus",
+      "icon": "🍲",
+      "blurb": "A street counter for hot food and drink on the main street, its jars set into the counter and a shrine painted on the wall behind.",
+      "at": [
+        40.7489,
+        14.4917
+      ]
+    },
+    "FUL": {
+      "name": "Fullery of Stephanus",
+      "icon": "🧺",
+      "blurb": "A laundry and cloth works on the main street, with treading vats behind the shopfront.",
+      "at": [
+        40.749,
+        14.4905
+      ]
+    },
+    "MND": {
+      "name": "House of Menander",
+      "icon": "🥈",
+      "blurb": "A great house named for its painting of the poet Menander. A chest of 118 pieces of silver tableware was found in its cellar.",
+      "at": [
+        40.7481,
+        14.4907
+      ]
+    },
+    "JUL": {
+      "name": "Estate of Julia Felix",
+      "icon": "🏡",
+      "blurb": "Julia Felix's estate by the amphitheatre. After the earthquake she let out its baths, shops and rooms, and painted a notice saying so.",
+      "at": [
+        40.7508,
+        14.4937
+      ]
+    },
+    "OCT": {
+      "name": "House of Octavius Quartio",
+      "icon": "⛲",
+      "blurb": "A house with a long garden laid out around water channels, fountains and shaded dining couches.",
+      "at": [
+        40.75,
+        14.493
+      ]
+    },
+    "DIN": {
+      "name": "Dinner in a garden dining room",
+      "icon": "🍷",
+      "blurb": "The cena: the evening meal, eaten lying on couches in a garden dining room, with wine from the slopes of Vesuvius.",
+      "at": [
+        40.7497,
+        14.4925
+      ]
+    },
+    "AMP": {
+      "name": "Games at the Amphitheatre",
+      "icon": "🏟️",
+      "blurb": "The oldest surviving stone amphitheatre, built around 70 BC. After a riot with the people of Nuceria in AD 59, the Senate banned games here for ten years.",
+      "at": [
+        40.7509,
+        14.4953
+      ]
+    },
+    "PAL": {
+      "name": "The Great Palaestra",
+      "icon": "🤸",
+      "blurb": "A huge exercise ground with a swimming pool, ringed by plane trees, beside the amphitheatre.",
+      "at": [
+        40.7502,
+        14.4945
+      ]
+    },
+    "VIN": {
+      "name": "The vineyard by the amphitheatre",
+      "icon": "🍇",
+      "blurb": "A walled vineyard inside the city, its vine roots and stakes found where they stood, with a press for the wine.",
+      "at": [
+        40.7516,
+        14.4945
+      ]
+    },
+    "NOC": {
+      "name": "Porta Nocera tombs",
+      "icon": "🪦",
+      "blurb": "Tombs line the road out of the Nuceria Gate, where the townspeople buried their dead and wrote their names in stone.",
+      "at": [
+        40.748,
+        14.495
+      ]
+    },
+    "MYS": {
+      "name": "Villa of the Mysteries",
+      "icon": "🍇",
+      "blurb": "A villa just outside the Herculaneum Gate, with a working wine press and a room of painted life-size figures.",
+      "at": [
+        40.7535,
+        14.4775
+      ]
+    },
+    "DIO": {
+      "name": "Villa of Diomedes",
+      "icon": "🏛️",
+      "blurb": "One of the biggest villas outside the walls, on the Street of Tombs, with a garden and a long cellar under its colonnade.",
+      "at": [
+        40.7538,
+        14.4795
+      ]
+    },
+    "TOM": {
+      "name": "Street of Tombs",
+      "icon": "🪦",
+      "blurb": "The road to Herculaneum, lined with the tombs of leading families, with benches for passers-by.",
+      "at": [
+        40.7537,
+        14.4807
+      ]
+    },
+    "POR": {
+      "name": "River port on the Sarnus",
+      "icon": "⚓",
+      "blurb": "Strabo calls Pompeii the port for Nola, Nuceria and Acerrae, on the Sarnus. Where the harbour was is still argued over.",
+      "at": [
+        40.743,
+        14.485
+      ]
+    },
+    "VES": {
+      "name": "Up Vesuvius",
+      "icon": "⛰️",
+      "blurb": "A green mountain covered in vineyards. Strabo saw its flat, ashy top and guessed it had once burned; Spartacus had camped on it in 73 BC.",
+      "at": [
+        40.8213,
+        14.4261
+      ]
+    },
+    "HER": {
+      "name": "Herculaneum",
+      "icon": "🏘️",
+      "blurb": "A smaller, richer town on the coast road, with the Villa of the Papyri and its library.",
+      "at": [
+        40.8059,
+        14.3481
+      ]
+    },
+    "OPL": {
+      "name": "Oplontis",
+      "icon": "🏛️",
+      "blurb": "A vast seaside villa, perhaps owned by Nero's wife Poppaea Sabina, with painted walls and a long pool.",
+      "at": [
+        40.7572,
+        14.4527
+      ]
+    },
+    "NEA": {
+      "name": "Neapolis",
+      "icon": "🏺",
+      "blurb": "Naples: a Greek city still, where Greek was spoken in the streets and games were held in the Greek way.",
+      "at": [
+        40.85,
+        14.259
+      ]
+    },
+    "PUT": {
+      "name": "Puteoli",
+      "icon": "⚓",
+      "blurb": "Pozzuoli: the great port where grain ships from Egypt unloaded for Rome.",
+      "at": [
+        40.823,
+        14.122
+      ]
+    },
+    "BAI": {
+      "name": "Baiae",
+      "icon": "♨️",
+      "blurb": "The smart seaside resort of the Roman rich, built around its hot springs.",
+      "at": [
+        40.819,
+        14.073
+      ]
+    },
+    "MIS": {
+      "name": "Misenum and the fleet",
+      "icon": "⛵",
+      "blurb": "The base of the western fleet. In AD 79 its admiral was Pliny the Elder.",
+      "at": [
+        40.784,
+        14.087
+      ]
+    },
+    "CAP": {
+      "name": "Capreae",
+      "icon": "🏝️",
+      "blurb": "Capri: the island where the emperor Tiberius had ruled from his clifftop villas.",
+      "at": [
+        40.556,
+        14.237
+      ]
+    },
+    "STA": {
+      "name": "Stabiae",
+      "icon": "🏛️",
+      "blurb": "A string of luxury villas on the cliffs south of Pompeii, where Pliny the Elder would die during the eruption.",
+      "at": [
+        40.703,
+        14.492
+      ]
+    },
+    "NUC": {
+      "name": "Nuceria",
+      "icon": "⚔️",
+      "blurb": "Nocera: Pompeii's inland neighbour and rival. Their fans fought in the amphitheatre in AD 59.",
+      "at": [
+        40.744,
+        14.647
+      ]
+    },
+    "$LIT": {
+      "name": "Litter bearers",
+      "icon": "🪑",
+      "blurb": "Carried through the streets in a litter, as the well-off were."
+    },
+    "$RAE": {
+      "name": "Hired carriage",
+      "icon": "🐴",
+      "blurb": "A hired carriage for the roads out of town; carts were barred from some of the city's streets."
+    },
+    "$BOA": {
+      "name": "Boat from the river port",
+      "icon": "🚣",
+      "blurb": "Boats from the Sarnus ran round the bay to Herculaneum, Neapolis, Puteoli and Misenum."
+    }
+  }
+}

@@ -1,12 +1,23 @@
 import { TourDeckKind, type TourDeckView } from "../../api/tour";
-import { destinationFor } from "../destinations";
+import { destinationFor, yearText } from "../destinations";
 import { regionFor } from "../regions";
+import { THEN_LOOKS, THEN_REGIONS } from "./thenDecks";
 import { CONTINENT_LOOKS, DECK_LOOKS, type PlanWave } from "./tourDecks";
 
 /** Grand Tour (visas, stamps) or Free play (every deck open, nothing earned). The same tree serves both. */
 export type TourMode = "tour" | "free";
 
-export type NodeKind = "continent" | "country" | "city" | "trail" | "journey";
+/** Today's world, or the past (design/historical-geography.md): two trees that never give each other visas. */
+export type Era = "now" | "then";
+
+/** `region` groups the past's decks as a continent does today's, but gives no visa; `empire` stands where a country does. */
+export type NodeKind = "continent" | "country" | "city" | "trail" | "journey" | "empire" | "region";
+
+/** The tops of a tree: today's continents, the past's regions. */
+export const isTop = (kind: NodeKind) => kind === "continent" || kind === "region";
+
+/** A year as the past's decks show it: "218 BC", "AD 79", "1666". */
+export { yearText };
 
 /**
  * How a deck shows: stamped (played), open (a visa, not played yet), locked (no visa), planned (not built), or free
@@ -28,6 +39,14 @@ export type TourNode = {
   planned?: PlanWave;
   /** Where its pin goes on the map, [lon, lat]. */
   at?: [number, number];
+  /** The past: the year the deck is set in, negative for BC. */
+  year?: number;
+  /** The past: where the deck's facts come from. */
+  src?: string;
+  /** The past: why the deck's facts are thin. */
+  thin?: string;
+  /** The past: today's deck on the same place, by name. */
+  today?: string;
 };
 
 const KINDS: Record<TourDeckKind, NodeKind> = {
@@ -36,6 +55,8 @@ const KINDS: Record<TourDeckKind, NodeKind> = {
   [TourDeckKind.City]: "city",
   [TourDeckKind.Trail]: "trail",
   [TourDeckKind.Journey]: "journey",
+  [TourDeckKind.Empire]: "empire",
+  [TourDeckKind.Region]: "region",
 };
 
 export const KIND_NAME: Record<NodeKind, string> = {
@@ -44,17 +65,23 @@ export const KIND_NAME: Record<NodeKind, string> = {
   city: "City",
   trail: "Trail",
   journey: "Journey",
+  empire: "Empire",
+  region: "Region",
 };
 
 export type Requirement = { text: string; done: boolean };
 
 /** The tree, indexed, with the questions the screens ask of it. */
 export type Tour = {
+  era: Era;
   nodes: TourNode[];
   byId: Record<string, TourNode>;
+  /** The tree's tops: today's continents, or the past's regions. */
   continents: TourNode[];
-  /** Every deck below the continents. */
+  /** Every deck below the tops. */
   decks: TourNode[];
+  /** A deck that needs no visa: a continent, or one of the past's starting decks (no history deck above it). */
+  isStart(id: string): boolean;
   childrenOf(id: string): TourNode[];
   continentOf(node: TourNode): TourNode;
   colorOf(node: TourNode): string;
@@ -69,11 +96,35 @@ export type Tour = {
   /** Counts over every deck inside `id` (each once, though Istanbul sits in two continents). */
   summary(id: string, mode: TourMode): { built: number; stamped: number; planned: number; toPlay: number };
   /** Visas held (or decks already played) out of the built decks that need one (every deck but the continents), stamped decks and planned decks across the tree. */
-  counts(): { visas: number; stamped: number; total: number; planned: number };
+  counts(): { visas: number; stamped: number; total: number; built: number; planned: number };
 };
 
-export function buildTour(views: TourDeckView[]): Tour {
-  const nodes: TourNode[] = views.map((v) => {
+/** A deck of the past: its look comes from thenDecks.ts, its name, year and parents from the API. */
+function thenNode(v: TourDeckView): TourNode {
+  const kind = KINDS[v.kind] ?? "city";
+  const look = THEN_LOOKS[v.id];
+  return {
+    id: v.id,
+    name: v.name,
+    kind,
+    parents: v.parents,
+    tileSet: v.tileSet,
+    played: v.played,
+    won: v.won,
+    visa: v.visa,
+    icon: kind === "region" ? (THEN_REGIONS[v.id]?.icon ?? "🌍") : (look?.icon ?? "⏳"),
+    blurb: look?.blurb ?? "",
+    // a region is never built: it only groups decks
+    planned: v.tileSet === null && kind !== "region" ? "past" : undefined,
+    year: v.year ?? undefined,
+    src: look?.src,
+    thin: look?.thin,
+    today: look?.today,
+  };
+}
+
+export function buildTour(views: TourDeckView[], era: Era = "now"): Tour {
+  const nodes: TourNode[] = era === "then" ? views.map(thenNode) : views.map((v) => {
     const kind = KINDS[v.kind] ?? "city";
     const look = DECK_LOOKS[v.id];
     const continent = CONTINENT_LOOKS[v.id];
@@ -100,11 +151,14 @@ export function buildTour(views: TourDeckView[]): Tour {
   const childrenOf = (id: string) => children.get(id) ?? [];
 
   const continentOf = (node: TourNode): TourNode =>
-    node.kind === "continent" || !node.parents.length ? node : continentOf(byId[node.parents[0]]);
+    isTop(node.kind) || !node.parents.length ? node : continentOf(byId[node.parents[0]]);
   const colorOf = (node: TourNode) => {
     const c = continentOf(node);
+    if (era === "then") return THEN_REGIONS[c.id]?.color ?? "#4f7fd1";
     return CONTINENT_LOOKS[c.id] ? regionFor(CONTINENT_LOOKS[c.id].tileSet).color : "#4f7fd1";
   };
+  // the past's regions only group decks: they give no visa, so they never count as a parent to win
+  const gates = (n: TourNode) => n.parents.filter((p) => byId[p].kind !== "region");
 
   const status = (id: string, mode: TourMode): Status => {
     const n = byId[id];
@@ -116,8 +170,8 @@ export function buildTour(views: TourDeckView[]): Tour {
 
   const requirement = (id: string): Requirement[] => {
     const n = byId[id];
-    if (n.kind === "continent") return [];
-    return n.parents.flatMap((p) => {
+    if (isTop(n.kind)) return [];
+    return gates(n).flatMap((p) => {
       const parent = byId[p];
       return parent.planned
         ? requirement(p).map((r) => ({ ...r, text: `${r.text} (until ${parent.name} is built)` }))
@@ -127,19 +181,27 @@ export function buildTour(views: TourDeckView[]): Tour {
 
   const requirementDecks = (id: string): TourNode[] => {
     const n = byId[id];
-    if (n.kind === "continent") return [];
-    return [...new Set(n.parents.flatMap((p) => (byId[p].planned ? requirementDecks(p) : [byId[p]])))];
+    if (isTop(n.kind)) return [];
+    return [...new Set(gates(n).flatMap((p) => (byId[p].planned ? requirementDecks(p) : [byId[p]])))];
   };
 
-  const subText = (id: string, mode: TourMode) => {
+  const isStart = (id: string) => byId[id].kind === "continent" || (byId[id].kind !== "region" && gates(byId[id]).length === 0);
+
+  const plainSubText = (id: string, mode: TourMode) => {
     const n = byId[id];
+    if (n.kind === "region") return `${new Set(descendants(id).map((d) => d.id)).size} decks`;
     const st = status(id, mode);
     if (st === "planned") return "Planned";
     if (st === "free") return KIND_NAME[n.kind];
     if (st === "stamped") return `${n.played} game${n.played > 1 ? "s" : ""}${n.won ? ` · ${n.won} won` : ""}`;
-    if (st === "open") return n.kind === "continent" ? "Open · play" : "Visa · play";
+    if (st === "open") return isStart(id) ? "Open · play" : "Visa · play";
     const missing = requirement(id).filter((r) => !r.done).map((r) => r.text.replace("Win a game on ", "").replace(/ \(until .*\)$/, ""));
     return `Win ${[...new Set(missing)].join(" + ")}`;
+  };
+  // a deck of the past leads with its year
+  const subText = (id: string, mode: TourMode) => {
+    const year = byId[id].year;
+    return year == null ? plainSubText(id, mode) : `${yearText(year)} · ${plainSubText(id, mode)}`;
   };
 
   const pathTo = (id: string) => {
@@ -162,22 +224,25 @@ export function buildTour(views: TourDeckView[]): Tour {
   };
 
   const counts = () => {
-    const built = nodes.filter((n) => !n.planned);
-    // continents are open to everyone: they need no visa, so they don't count towards the visas
-    const needVisa = built.filter((n) => n.kind !== "continent");
+    const built = nodes.filter((n) => !n.planned && n.kind !== "region");
+    // continents and the past's starting decks are open to everyone: they need no visa, so they don't count towards the visas
+    const needVisa = built.filter((n) => !isStart(n.id));
     return {
       visas: needVisa.filter((n) => n.visa || n.played > 0).length,
       stamped: built.filter((n) => n.played > 0).length,
       total: needVisa.length,
-      planned: nodes.length - built.length,
+      built: built.length,
+      planned: nodes.filter((n) => n.planned && n.kind !== "region").length,
     };
   };
 
   return {
+    era,
     nodes,
     byId,
-    continents: nodes.filter((n) => n.kind === "continent"),
-    decks: nodes.filter((n) => n.kind !== "continent"),
+    continents: nodes.filter((n) => isTop(n.kind)),
+    decks: nodes.filter((n) => !isTop(n.kind)),
+    isStart,
     childrenOf,
     continentOf,
     colorOf,

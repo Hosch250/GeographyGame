@@ -1,0 +1,341 @@
+{
+  "deck": "alexander",
+  "title": "Alexander's march",
+  "tiles": {
+    "PAL": {
+      "name": "The palace",
+      "icon": "🏛️",
+      "blurb": "The Macedonian royal palace, where Alexander became king at 20 in 336 BC.",
+      "today": "Pella, Greece",
+      "src": "Arrian, Anabasis 1.1"
+    },
+    "ART": {
+      "name": "Aristotle's lessons at Mieza",
+      "icon": "📜",
+      "blurb": "Philip hired Aristotle to teach his son at the Nymphs' sanctuary at Mieza.",
+      "today": "Naousa, Greece",
+      "src": "Plutarch, Alexander 7"
+    },
+    "BUC": {
+      "name": "Taming Bucephalus",
+      "icon": "🐎",
+      "blurb": "As a boy Alexander tamed a horse no one could ride, by turning it to face the sun so it could not see its shadow.",
+      "today": "Pella, Greece",
+      "src": "Plutarch, Alexander 6"
+    },
+    "AGR": {
+      "name": "The agora",
+      "icon": "🏛️",
+      "blurb": "The great market square of Pella.",
+      "today": "Pella, Greece",
+      "src": "Arrian, Anabasis 1.1"
+    },
+    "PHL": {
+      "name": "Philip's tomb at Aegae",
+      "icon": "⚰️",
+      "blurb": "Philip II was murdered at Aegae in 336 BC and buried there.",
+      "today": "Vergina, Greece",
+      "src": "Andronikos, Vergina",
+      "debated": "Whether Tomb II at Vergina is Philip's is still argued."
+    },
+    "SAR": {
+      "name": "The sarissa phalanx",
+      "icon": "🛡️",
+      "blurb": "Pikemen with 5-metre spears formed the core of the army.",
+      "today": "Macedonia, Greece",
+      "src": "Arrian, Anabasis 1.6"
+    },
+    "SYM": {
+      "name": "A symposium",
+      "icon": "🍷",
+      "blurb": "Drinking parties of the king and his companions.",
+      "today": "Pella, Greece",
+      "src": "Plutarch, Alexander 9"
+    },
+    "ANT": {
+      "name": "Antipater left as regent",
+      "icon": "👑",
+      "blurb": "Antipater was left to hold Macedonia and Greece.",
+      "today": "Pella, Greece",
+      "src": "Arrian, Anabasis 1.11"
+    },
+    "AMP": {
+      "name": "Amphipolis",
+      "icon": "🏘️",
+      "blurb": "A city on the road east to the Hellespont.",
+      "today": "Amfipoli, Greece",
+      "src": "Arrian, Anabasis 1.11"
+    },
+    "SES": {
+      "name": "Sestos",
+      "icon": "⛵",
+      "blurb": "The army crossed the Hellespont into Asia here in spring 334 BC.",
+      "today": "Near Eceabat, Turkey",
+      "src": "Arrian, Anabasis 1.11"
+    },
+    "MEM": {
+      "name": "Crowned at Memphis",
+      "icon": "👑",
+      "blurb": "Egypt surrendered without a fight in 332 BC.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Arrian, Anabasis 3.1",
+      "debated": "Only the late Alexander Romance says he was crowned pharaoh."
+    },
+    "APS": {
+      "name": "The Apis bull",
+      "icon": "🐂",
+      "blurb": "Alexander sacrificed to the Apis bull, unlike the Persian Cambyses, said to have killed one.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Arrian, Anabasis 3.1"
+    },
+    "SIW": {
+      "name": "The oracle at Siwa",
+      "icon": "🔮",
+      "blurb": "Alexander consulted the oracle of Ammon alone. He said only that he had heard what he wished.",
+      "today": "Siwa Oasis, Egypt",
+      "src": "Arrian, Anabasis 3.4; Plutarch, Alexander 27"
+    },
+    "FND": {
+      "name": "Founding Alexandria",
+      "icon": "📐",
+      "blurb": "He marked out the new city with barley meal when chalk ran out. Birds ate it, a good omen, the seers said.",
+      "today": "Alexandria, Egypt",
+      "src": "Arrian, Anabasis 3.1–2; Plutarch, Alexander 26"
+    },
+    "PHR": {
+      "name": "Pharos island",
+      "icon": "🏝️",
+      "blurb": "A dream of Homer's lines about Pharos chose the site, Plutarch says.",
+      "today": "Alexandria, Egypt",
+      "src": "Plutarch, Alexander 26"
+    },
+    "DST": {
+      "name": "The desert crossing to Siwa",
+      "icon": "🏜️",
+      "blurb": "The march to Siwa ran out of water until rain fell.",
+      "today": "Western Desert, Egypt",
+      "src": "Arrian, Anabasis 3.3"
+    },
+    "CRW": {
+      "name": "Ravens show the way",
+      "icon": "🐦‍⬛",
+      "blurb": "Lost in the sand, the army followed two ravens, says Aristobulus. Ptolemy says two talking snakes.",
+      "today": "Western Desert, Egypt",
+      "src": "Arrian, Anabasis 3.3"
+    },
+    "GMS": {
+      "name": "Games at Memphis",
+      "icon": "🏃",
+      "blurb": "Athletic and musical contests at Memphis.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Arrian, Anabasis 3.1, 3.5"
+    },
+    "PLS": {
+      "name": "Pelusium",
+      "icon": "🏰",
+      "blurb": "The fortress guarding Egypt's eastern border.",
+      "today": "Tell el-Farama, Egypt",
+      "src": "Arrian, Anabasis 3.1"
+    },
+    "THS": {
+      "name": "Thapsacus road",
+      "icon": "🛣️",
+      "blurb": "The army crossed the Euphrates at Thapsacus on two bridges in 331 BC.",
+      "today": "Syria",
+      "src": "Arrian, Anabasis 3.7",
+      "debated": "Thapsacus has not been located for certain."
+    },
+    "GAU": {
+      "name": "Gaugamela",
+      "icon": "⚔️",
+      "blurb": "On 1 October 331 BC Alexander broke Darius's much larger army.",
+      "today": "Near Mosul, Iraq",
+      "src": "Arrian, Anabasis 3.8–15",
+      "debated": "The battlefield's exact spot is unknown."
+    },
+    "ARB": {
+      "name": "Darius flees from Arbela",
+      "icon": "🏇",
+      "blurb": "Darius fled east; Alexander took his treasure and chariot at Arbela.",
+      "today": "Erbil, Iraq",
+      "src": "Arrian, Anabasis 3.15"
+    },
+    "ISH": {
+      "name": "The Ishtar Gate",
+      "icon": "🚪",
+      "blurb": "Nebuchadnezzar's blue glazed gate of lions and dragons.",
+      "today": "Babylon, Iraq",
+      "src": "Koldewey, The Excavations at Babylon"
+    },
+    "ESG": {
+      "name": "Esagila",
+      "icon": "🛕",
+      "blurb": "Alexander ordered the temples the Persians had damaged rebuilt.",
+      "today": "Babylon, Iraq",
+      "src": "Arrian, Anabasis 3.16"
+    },
+    "ETM": {
+      "name": "The ziggurat",
+      "icon": "🔺",
+      "blurb": "The ziggurat of Marduk. Alexander set men to clear it for rebuilding.",
+      "today": "Babylon, Iraq",
+      "src": "Strabo 16.1.5"
+    },
+    "HNG": {
+      "name": "The hanging gardens",
+      "icon": "🌳",
+      "blurb": "Gardens on terraces, one of the Seven Wonders.",
+      "today": "Babylon, Iraq",
+      "src": "Diodorus 2.10; Strabo 16.1.5",
+      "debated": "No trace has been found; some think they stood at Nineveh."
+    },
+    "CHL": {
+      "name": "The Chaldean astronomers",
+      "icon": "🌟",
+      "blurb": "Babylon's astronomer-priests. In 323 they warned Alexander not to enter the city.",
+      "today": "Babylon, Iraq",
+      "src": "Arrian, Anabasis 7.16"
+    },
+    "MZS": {
+      "name": "Mazaeus surrenders the city",
+      "icon": "🤝",
+      "blurb": "The Persian commander Mazaeus handed over Babylon and was made its governor.",
+      "today": "Babylon, Iraq",
+      "src": "Arrian, Anabasis 3.16; Curtius 5.1"
+    },
+    "EUP": {
+      "name": "The Euphrates",
+      "icon": "🌊",
+      "blurb": "The river through Babylon.",
+      "today": "The Euphrates, Iraq",
+      "src": "Arrian, Anabasis 3.16"
+    },
+    "SUS": {
+      "name": "The road to Susa",
+      "icon": "🛣️",
+      "blurb": "The road east to Susa and its treasure.",
+      "today": "Iran",
+      "src": "Arrian, Anabasis 3.16"
+    },
+    "PRG": {
+      "name": "The Persian Gates",
+      "icon": "⛰️",
+      "blurb": "The satrap Ariobarzanes blocked a narrow pass; Alexander turned it by a mountain path.",
+      "today": "Zagros mountains, Iran",
+      "src": "Arrian, Anabasis 3.18",
+      "debated": "Which pass it was is argued; the Tang-e Meyran gorge is the usual choice."
+    },
+    "APD": {
+      "name": "The Apadana",
+      "icon": "🏛️",
+      "blurb": "The great columned audience hall of Darius.",
+      "today": "Persepolis, Iran",
+      "src": "Arrian, Anabasis 3.18"
+    },
+    "HND": {
+      "name": "The Hall of a Hundred Columns",
+      "icon": "🏛️",
+      "blurb": "A throne hall with a forest of a hundred columns.",
+      "today": "Persepolis, Iran",
+      "src": "Schmidt, Persepolis"
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💰",
+      "blurb": "Diodorus says the treasury held 120,000 talents, carried off on thousands of animals.",
+      "today": "Persepolis, Iran",
+      "src": "Diodorus 17.71"
+    },
+    "GTE": {
+      "name": "The Gate of All Nations",
+      "icon": "🚪",
+      "blurb": "Xerxes's gatehouse with winged bulls.",
+      "today": "Persepolis, Iran",
+      "src": "Schmidt, Persepolis"
+    },
+    "FIR": {
+      "name": "The burning of the palace",
+      "icon": "🔥",
+      "blurb": "The palace burned in 330 BC.",
+      "today": "Persepolis, Iran",
+      "src": "Arrian, Anabasis 3.18; Plutarch, Alexander 38",
+      "debated": "Arrian calls it revenge for Xerxes burning Athens; Plutarch blames a drunken party urged on by Thaïs."
+    },
+    "PSG": {
+      "name": "Cyrus's tomb at Pasargadae",
+      "icon": "⚰️",
+      "blurb": "The tomb of Cyrus the Great. Alexander found it robbed and had it restored.",
+      "today": "Pasargadae, Iran",
+      "src": "Arrian, Anabasis 6.29"
+    },
+    "NRS": {
+      "name": "Naqsh-e Rostam",
+      "icon": "🪨",
+      "blurb": "The rock tombs of Darius and his successors.",
+      "today": "Naqsh-e Rostam, Iran",
+      "src": "Schmidt, Persepolis"
+    },
+    "MRV": {
+      "name": "The Marvdasht plain",
+      "icon": "🌾",
+      "blurb": "The plain below Persepolis.",
+      "today": "Marvdasht, Iran",
+      "src": "Diodorus 17.69"
+    },
+    "PLV": {
+      "name": "The Pulvar",
+      "icon": "🌊",
+      "blurb": "The river past Persepolis.",
+      "today": "The Pulvar, Iran",
+      "src": "Diodorus 17.69"
+    },
+    "$GRN": {
+      "name": "Across Asia Minor by the Granicus",
+      "icon": "⚔️",
+      "blurb": "Alexander's first victory, crossing the Granicus river in 334 BC.",
+      "src": "Arrian, Anabasis 1.13–16"
+    },
+    "$ISS": {
+      "name": "Down the coast by Issus and Tyre",
+      "icon": "⚔️",
+      "blurb": "At Issus in 333 BC Darius fled, leaving his family behind.",
+      "src": "Arrian, Anabasis 2.6–11"
+    },
+    "$TYR": {
+      "name": "Back up the coast to the Euphrates",
+      "icon": "🏰",
+      "blurb": "The island city of Tyre fell after seven months, to a causeway built out to it.",
+      "src": "Arrian, Anabasis 2.15–24"
+    },
+    "$SIN": {
+      "name": "Across Sinai to Syria",
+      "icon": "🏜️",
+      "blurb": "After a two-month siege of Gaza, to Egypt.",
+      "src": "Arrian, Anabasis 2.26–3.1"
+    },
+    "$SUS": {
+      "name": "Through Susa",
+      "icon": "🛣️",
+      "blurb": "Susa surrendered with its treasury.",
+      "src": "Arrian, Anabasis 3.16"
+    },
+    "$ZAG": {
+      "name": "Over the Zagros in winter",
+      "icon": "🏔️",
+      "blurb": "The army forced its way over the mountains in midwinter.",
+      "src": "Arrian, Anabasis 3.17"
+    },
+    "~SAN": {
+      "name": "Sandstorm on the way to Siwa",
+      "icon": "🌪️",
+      "blurb": "A south wind on the way to Siwa piled the sand and wiped out the road. It locks day 4 until the next turn of whoever drew it.",
+      "src": "Arrian, Anabasis 3.3"
+    },
+    "~SNO": {
+      "name": "Snow in the Zagros",
+      "icon": "❄️",
+      "blurb": "Snow in the Zagros passes. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Curtius 5"
+    }
+  }
+}

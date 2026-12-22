@@ -24,10 +24,11 @@ type Props = {
 
 /** A level's decks by kind, one cloud each; the world has just the continents. */
 function groupsOf(tour: Tour, top: TourNode | null): [string, TourNode[]][] {
-  if (!top) return [["Continents", tour.continents]];
+  if (!top) return [[tour.era === "then" ? "Regions" : "Continents", tour.continents]];
   const items = tour.childrenOf(top.id);
   return (
     [
+      ["Empires", items.filter((d) => d.kind === "empire")],
       ["Countries", items.filter((d) => d.kind === "country")],
       ["Cities", items.filter((d) => d.kind === "city")],
       ["Trails", items.filter((d) => d.kind === "trail")],

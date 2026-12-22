@@ -1,0 +1,399 @@
+{
+  "deck": "heian1000",
+  "title": "Heian-kyō",
+  "tiles": {
+    "DAI": {
+      "name": "The Greater Palace",
+      "icon": "🏯",
+      "blurb": "The walled palace enclosure in the north of the capital, holding the emperor's residence and the government offices.",
+      "at": [
+        35.023,
+        135.743
+      ]
+    },
+    "SSD": {
+      "name": "The Shishinden",
+      "icon": "🏯",
+      "blurb": "The hall of state ceremonies, with a cherry tree and an orange tree before its steps.",
+      "at": [
+        35.022,
+        135.744
+      ]
+    },
+    "SRY": {
+      "name": "The Seiryōden",
+      "icon": "🏠",
+      "blurb": "The emperor's daily residence, where courtiers waited on Emperor Ichijō.",
+      "at": [
+        35.0225,
+        135.7435
+      ]
+    },
+    "EMP": {
+      "name": "Empress Teishi's court",
+      "icon": "🌸",
+      "blurb": "Empress Teishi's lively court, where Sei Shōnagon served. Teishi died in childbirth at the end of 1000.",
+      "at": [
+        35.023,
+        135.7445
+      ]
+    },
+    "SHO": {
+      "name": "Empress Shōshi's court",
+      "icon": "🌺",
+      "blurb": "Michinaga's daughter Shōshi was made a second empress in 1000. Murasaki Shikibu later joined her court.",
+      "at": [
+        35.0235,
+        135.744
+      ]
+    },
+    "RSM": {
+      "name": "The Rashōmon",
+      "icon": "🚪",
+      "blurb": "The great southern gate of the city, falling into ruin; it blew down in 980 and was not rebuilt.",
+      "at": [
+        34.979,
+        135.743
+      ]
+    },
+    "TSC": {
+      "name": "Michinaga's Tsuchimikado mansion",
+      "icon": "🏡",
+      "blurb": "The mansion of Fujiwara no Michinaga, the most powerful man at court, father-in-law of emperors.",
+      "at": [
+        35.025,
+        135.762
+      ]
+    },
+    "MUR": {
+      "name": "Murasaki writing Genji",
+      "icon": "📖",
+      "blurb": "Murasaki Shikibu began The Tale of Genji in these years, perhaps after her husband died in 1001.",
+      "at": [
+        35.024,
+        135.768
+      ]
+    },
+    "SEI": {
+      "name": "Sei Shōnagon's lists",
+      "icon": "📝",
+      "blurb": "Sei Shōnagon's Pillow Book of witty lists: 'Things that make the heart beat faster', 'Hateful things'.",
+      "at": [
+        35.0228,
+        135.745
+      ]
+    },
+    "POE": {
+      "name": "A poetry contest",
+      "icon": "🎴",
+      "blurb": "Teams of courtiers competed with poems on set themes before a judge.",
+      "at": [
+        35.0222,
+        135.7442
+      ]
+    },
+    "INC": {
+      "name": "An incense match",
+      "icon": "🌫️",
+      "blurb": "Courtiers blended their own incense and scented their robes; guessing blends was a game.",
+      "at": [
+        35.0255,
+        135.7615
+      ]
+    },
+    "KMR": {
+      "name": "Kemari football",
+      "icon": "⚽",
+      "blurb": "A circle of courtiers keeping a deerskin ball in the air with their feet.",
+      "at": [
+        35.0248,
+        135.7625
+      ]
+    },
+    "TOJ": {
+      "name": "Tō-ji",
+      "icon": "🛕",
+      "blurb": "The East Temple by the Rashōmon, given to the monk Kūkai in 823.",
+      "at": [
+        34.9806,
+        135.7478
+      ]
+    },
+    "SAI": {
+      "name": "Sai-ji",
+      "icon": "🛕",
+      "blurb": "The West Temple, the East Temple's twin, already in decline.",
+      "at": [
+        34.981,
+        135.738
+      ]
+    },
+    "ROK": {
+      "name": "Rokkaku-dō",
+      "icon": "🛕",
+      "blurb": "The hexagonal hall, said to mark the city's centre, founded by Prince Shōtoku.",
+      "at": [
+        35.008,
+        135.7605
+      ]
+    },
+    "KMZ": {
+      "name": "Kamo shrines",
+      "icon": "⛩️",
+      "blurb": "The shrines guarding the city from the north-east, honoured at the Aoi festival.",
+      "at": [
+        35.039,
+        135.773
+      ]
+    },
+    "YSK": {
+      "name": "Yasaka shrine",
+      "icon": "⛩️",
+      "blurb": "The Gion shrine, home of the god who could cause or cure plague.",
+      "at": [
+        35.0037,
+        135.7785
+      ]
+    },
+    "KYM": {
+      "name": "Kiyomizu-dera",
+      "icon": "🛕",
+      "blurb": "The temple of Kannon on the eastern hills, with its wooden stage over the slope.",
+      "at": [
+        34.9949,
+        135.785
+      ]
+    },
+    "AOI": {
+      "name": "The Aoi festival procession",
+      "icon": "🍃",
+      "blurb": "The Kamo festival in spring, when courtiers in carriages decked with hollyhock leaves crowded to watch the procession.",
+      "at": [
+        35.03,
+        135.768
+      ]
+    },
+    "GIO": {
+      "name": "The Gion goryōe",
+      "icon": "🏮",
+      "blurb": "A festival to calm angry spirits and ward off epidemics, ancestor of today's Gion Matsuri.",
+      "at": [
+        35.004,
+        135.778
+      ]
+    },
+    "MOO": {
+      "name": "Moon-viewing",
+      "icon": "🌕",
+      "blurb": "Courtiers wrote poems by the full moon of the eighth month.",
+      "at": [
+        35.02,
+        135.747
+      ]
+    },
+    "TNB": {
+      "name": "Tanabata",
+      "icon": "⭐",
+      "blurb": "The star festival of the seventh night, when the weaver and herdsman stars meet.",
+      "at": [
+        35.0215,
+        135.744
+      ]
+    },
+    "CHR": {
+      "name": "Cherry blossom viewing",
+      "icon": "🌸",
+      "blurb": "Blossom viewing was a court ritual, the cherry a symbol of fleeting beauty.",
+      "at": [
+        35.018,
+        135.75
+      ]
+    },
+    "SNO": {
+      "name": "Snow-viewing",
+      "icon": "❄️",
+      "blurb": "In The Pillow Book, Teishi asks about the snow on Kōro Peak and Sei raises the blind.",
+      "at": [
+        35.0232,
+        135.7443
+      ]
+    },
+    "SZK": {
+      "name": "Suzaku avenue",
+      "icon": "🛣️",
+      "blurb": "The 85-metre-wide avenue dividing the city, copied from Chang'an. The western half was emptying.",
+      "at": [
+        35,
+        135.743
+      ]
+    },
+    "EMK": {
+      "name": "The East Market",
+      "icon": "🧺",
+      "blurb": "The official East Market.",
+      "at": [
+        34.987,
+        135.752
+      ]
+    },
+    "SNS": {
+      "name": "Shinsen-en garden",
+      "icon": "🌊",
+      "blurb": "The emperor's pond garden south of the palace, where rain rituals were held.",
+      "at": [
+        35.012,
+        135.748
+      ]
+    },
+    "KMG": {
+      "name": "The Kamo river banks",
+      "icon": "🏞️",
+      "blurb": "The river along the city's east side, where purification rites were held.",
+      "at": [
+        35.01,
+        135.771
+      ]
+    },
+    "OXC": {
+      "name": "An ox carriage traffic jam",
+      "icon": "🐂",
+      "blurb": "At festivals, rivals' ox carriages fought for viewing spots, as in Genji's famous carriage quarrel.",
+      "at": [
+        35.015,
+        135.755
+      ]
+    },
+    "SCR": {
+      "name": "Painting an emaki scroll",
+      "icon": "🎨",
+      "blurb": "Illustrated handscrolls telling stories in pictures and text.",
+      "at": [
+        35.024,
+        135.76
+      ]
+    },
+    "CAL": {
+      "name": "Kana calligraphy",
+      "icon": "✍️",
+      "blurb": "Women wrote in kana, the new Japanese syllables, the script of Genji.",
+      "at": [
+        35.0226,
+        135.7438
+      ]
+    },
+    "KOT": {
+      "name": "Playing the koto",
+      "icon": "🎵",
+      "blurb": "Court ladies played the koto behind screens.",
+      "at": [
+        35.0232,
+        135.7446
+      ]
+    },
+    "ROB": {
+      "name": "Twelve-layer robes",
+      "icon": "👘",
+      "blurb": "Layered robes whose colour combinations at sleeve and hem showed a woman's taste.",
+      "at": [
+        35.0236,
+        135.7442
+      ]
+    },
+    "FAN": {
+      "name": "Fan papers",
+      "icon": "🪭",
+      "blurb": "Painted folding fans, a Japanese invention.",
+      "at": [
+        35.009,
+        135.76
+      ]
+    },
+    "UJI": {
+      "name": "Uji",
+      "icon": "🏞️",
+      "blurb": "The river town of noble villas, setting of Genji's last chapters. Michinaga had a villa here.",
+      "at": [
+        34.889,
+        135.807
+      ]
+    },
+    "HIE": {
+      "name": "Mount Hiei",
+      "icon": "⛰️",
+      "blurb": "The mountain of Enryaku-ji, the great Tendai monastery, whose warrior monks raided the capital.",
+      "at": [
+        35.07,
+        135.841
+      ]
+    },
+    "ISH": {
+      "name": "Ishiyama-dera",
+      "icon": "🛕",
+      "blurb": "The temple above Lake Biwa where, legend says, Murasaki began Genji under the moon.",
+      "at": [
+        34.96,
+        135.906
+      ]
+    },
+    "KRM": {
+      "name": "Kurama",
+      "icon": "🌲",
+      "blurb": "The forested mountain temple north of the city.",
+      "at": [
+        35.117,
+        135.771
+      ]
+    },
+    "SAG": {
+      "name": "Sagano",
+      "icon": "🎋",
+      "blurb": "Fields and hermitages west of the city.",
+      "at": [
+        35.018,
+        135.673
+      ]
+    },
+    "ARA": {
+      "name": "Arashiyama",
+      "icon": "🍁",
+      "blurb": "The hills above the Ōi river, where courtiers went boating to see the autumn leaves.",
+      "at": [
+        35.013,
+        135.677
+      ]
+    },
+    "OHR": {
+      "name": "Ōharano shrine",
+      "icon": "⛩️",
+      "blurb": "The Fujiwara's shrine in the western hills.",
+      "at": [
+        34.944,
+        135.655
+      ]
+    },
+    "BIW": {
+      "name": "Lake Biwa",
+      "icon": "🌊",
+      "blurb": "Japan's largest lake, just over the hills to the east.",
+      "at": [
+        35.1,
+        135.95
+      ]
+    },
+    "$OXC": {
+      "name": "An ox carriage",
+      "icon": "🐂",
+      "blurb": "An ox carriage, the courtier's way to travel."
+    },
+    "$PAL": {
+      "name": "A palanquin",
+      "icon": "🪑",
+      "blurb": "A palanquin."
+    },
+    "$HRS": {
+      "name": "A horse",
+      "icon": "🐎",
+      "blurb": "A horse."
+    }
+  }
+}

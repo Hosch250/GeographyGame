@@ -7,6 +7,10 @@ export const TourDeckKind = {
   City: 2,
   Trail: 3,
   Journey: 4,
+  /** A history deck of provinces as they were, played like a continent. The past only. */
+  Empire: 5,
+  /** A group of history decks, such as Europe in the past. Not a deck, and gives no visa. */
+  Region: 6,
 } as const;
 export type TourDeckKind = (typeof TourDeckKind)[keyof typeof TourDeckKind];
 
@@ -23,6 +27,9 @@ export type TourDeckView = {
   played: number;
   won: number;
   visa: boolean;
+  /** A deck of the past is set in one year, negative for BC. */
+  year?: number | null;
 };
 
-export const getTour = () => request<{ decks: TourDeckView[] }>("GET", "api/tour");
+/** `decks` is today's tree; `then` the past's, which gives today's decks no visas and takes none from them. */
+export const getTour = () => request<{ decks: TourDeckView[]; then?: TourDeckView[] }>("GET", "api/tour");

@@ -1,0 +1,381 @@
+{
+  "deck": "aksum350",
+  "title": "Aksum",
+  "tiles": {
+    "GST": {
+      "name": "The Great Stele",
+      "icon": "🗿",
+      "blurb": "The largest stele ever attempted, 33 metres of granite carved as a tower of thirteen storeys.",
+      "at": [
+        14.1324,
+        38.7196
+      ]
+    },
+    "KEZ": {
+      "name": "King Ezana's stele",
+      "icon": "🗿",
+      "blurb": "A 24-metre stele carved with false doors and windows, still standing, named after King Ezana.",
+      "at": [
+        14.1326,
+        38.7197
+      ]
+    },
+    "FLS": {
+      "name": "The fallen giant",
+      "icon": "🪨",
+      "blurb": "The Great Stele fell and broke, perhaps as it was raised. It still lies where it fell.",
+      "at": [
+        14.1323,
+        38.7194
+      ]
+    },
+    "TMB": {
+      "name": "The tomb of the false door",
+      "icon": "⚰️",
+      "blurb": "An underground tomb with a carved stone false door.",
+      "at": [
+        14.1335,
+        38.718
+      ]
+    },
+    "NEC": {
+      "name": "The royal necropolis",
+      "icon": "⚰️",
+      "blurb": "Galleries of royal tombs beneath the stelae field.",
+      "at": [
+        14.1325,
+        38.7193
+      ]
+    },
+    "DNG": {
+      "name": "Dungur palace",
+      "icon": "🏛️",
+      "blurb": "A great mansion of stone and timber, built two centuries or more after Ezana.",
+      "at": [
+        14.127,
+        38.708
+      ]
+    },
+    "TAK": {
+      "name": "Ta'akha Maryam palace",
+      "icon": "🏰",
+      "blurb": "A huge palace complex in the west of the town, now almost gone.",
+      "at": [
+        14.13,
+        38.713
+      ]
+    },
+    "THR": {
+      "name": "The stone thrones",
+      "icon": "🪑",
+      "blurb": "Stone thrones lined the roads, carrying inscriptions of victories.",
+      "at": [
+        14.1315,
+        38.7205
+      ]
+    },
+    "AUD": {
+      "name": "An audience with Ezana",
+      "icon": "👑",
+      "blurb": "Ezana called himself king of Aksum, Himyar, Saba, Ethiopia and more.",
+      "at": [
+        14.13,
+        38.7135
+      ]
+    },
+    "FST": {
+      "name": "A royal feast",
+      "icon": "🍖",
+      "blurb": "Kings fed the court and soldiers with feasts of meat and beer.",
+      "at": [
+        14.1302,
+        38.7132
+      ]
+    },
+    "FRM": {
+      "name": "Frumentius, the first bishop",
+      "icon": "✝️",
+      "blurb": "Frumentius, a Syrian shipwreck survivor who tutored the young Ezana, consecrated bishop in Alexandria.",
+      "at": [
+        14.13,
+        38.719
+      ]
+    },
+    "CRS": {
+      "name": "The cross on the coins",
+      "icon": "🪙",
+      "blurb": "Ezana replaced the crescent and disc on his coins with the cross, among the first rulers anywhere to do so.",
+      "at": [
+        14.1305,
+        38.72
+      ]
+    },
+    "INS": {
+      "name": "The Ezana inscription",
+      "icon": "📜",
+      "blurb": "A stone inscribed in Ge'ez, Sabaean and Greek, in which Ezana thanks 'the Lord of Heaven'.",
+      "at": [
+        14.1335,
+        38.721
+      ]
+    },
+    "CHR": {
+      "name": "The first church",
+      "icon": "⛪",
+      "blurb": "Tradition says Ezana built the first church of Mary of Zion here. The present churches are much later.",
+      "at": [
+        14.1303,
+        38.7193
+      ]
+    },
+    "BAP": {
+      "name": "A baptism",
+      "icon": "💧",
+      "blurb": "Christianity spread from the court outward over the following centuries.",
+      "at": [
+        14.1306,
+        38.7195
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "Aksum was one of the great trading kingdoms of the world, linking Rome and India.",
+      "at": [
+        14.131,
+        38.72
+      ]
+    },
+    "MNT": {
+      "name": "The gold coin mint",
+      "icon": "🪙",
+      "blurb": "Aksum minted its own gold, silver and bronze coins, rare in Africa then.",
+      "at": [
+        14.1312,
+        38.7202
+      ]
+    },
+    "IVR": {
+      "name": "Ivory from the interior",
+      "icon": "🐘",
+      "blurb": "Ivory from the interior, the kingdom's great export.",
+      "at": [
+        14.131,
+        38.7205
+      ]
+    },
+    "INC": {
+      "name": "Incense and myrrh",
+      "icon": "🌿",
+      "blurb": "Frankincense and myrrh from the Horn.",
+      "at": [
+        14.1308,
+        38.7203
+      ]
+    },
+    "ROM": {
+      "name": "Roman glass and wine",
+      "icon": "🍷",
+      "blurb": "Roman glass, metalware and wine came in through Adulis.",
+      "at": [
+        14.1309,
+        38.7201
+      ]
+    },
+    "IND": {
+      "name": "Indian cotton",
+      "icon": "🧵",
+      "blurb": "Cotton cloth from India.",
+      "at": [
+        14.1311,
+        38.7199
+      ]
+    },
+    "MAY": {
+      "name": "The Mai Shum reservoir",
+      "icon": "💧",
+      "blurb": "A reservoir cut in the rock, called the Queen of Sheba's bath. Its date is unknown.",
+      "at": [
+        14.134,
+        38.724
+      ]
+    },
+    "ELE": {
+      "name": "Elephants for the army",
+      "icon": "🐘",
+      "blurb": "Aksum tamed African elephants, as a 6th-century visitor saw.",
+      "at": [
+        14.129,
+        38.725
+      ]
+    },
+    "PTT": {
+      "name": "Potters",
+      "icon": "🏺",
+      "blurb": "Potters made red and black wares.",
+      "at": [
+        14.129,
+        38.718
+      ]
+    },
+    "GEZ": {
+      "name": "Ge'ez scribes",
+      "icon": "✍️",
+      "blurb": "Ge'ez, the language of Aksum, now gained vowels in its script.",
+      "at": [
+        14.1305,
+        38.7185
+      ]
+    },
+    "TEJ": {
+      "name": "Tella beer",
+      "icon": "🍺",
+      "blurb": "Beer made from grain.",
+      "at": [
+        14.1295,
+        38.719
+      ]
+    },
+    "HSE": {
+      "name": "Monkey-head beam houses",
+      "icon": "🏠",
+      "blurb": "Walls of stone layers braced by projecting wooden beam ends, the 'monkey heads' the stelae copy.",
+      "at": [
+        14.129,
+        38.717
+      ]
+    },
+    "BTA": {
+      "name": "Beta Giyorgis hill",
+      "icon": "⛰️",
+      "blurb": "A hill over the town with elite tombs and stelae from before Ezana.",
+      "at": [
+        14.142,
+        38.71
+      ]
+    },
+    "GBS": {
+      "name": "Gobedra quarry",
+      "icon": "🪨",
+      "blurb": "The granite quarry where the stelae were cut, 4 km away.",
+      "at": [
+        14.118,
+        38.693
+      ]
+    },
+    "LNS": {
+      "name": "The lioness carving",
+      "icon": "🦁",
+      "blurb": "A lioness carved on a boulder at the quarry.",
+      "at": [
+        14.1182,
+        38.6932
+      ]
+    },
+    "TRC": {
+      "name": "Terraced fields",
+      "icon": "🌾",
+      "blurb": "Terraces of wheat, barley and teff.",
+      "at": [
+        14.125,
+        38.73
+      ]
+    },
+    "VEW": {
+      "name": "The view over the plain",
+      "icon": "🏔️",
+      "blurb": "The Tigray highlands, over 2,100 metres above the sea.",
+      "at": [
+        14.145,
+        38.715
+      ]
+    },
+    "ADL": {
+      "name": "Adulis on the Red Sea",
+      "icon": "⚓",
+      "blurb": "Adulis, the kingdom's Red Sea port.",
+      "at": [
+        15.264,
+        39.662
+      ]
+    },
+    "YEH": {
+      "name": "Yeha temple",
+      "icon": "🛕",
+      "blurb": "A stone temple from about 700 BC, a thousand years older than Ezana.",
+      "at": [
+        14.288,
+        39.019
+      ]
+    },
+    "MTR": {
+      "name": "Matara",
+      "icon": "🏛️",
+      "blurb": "A town on the road to the coast, with its own stele.",
+      "at": [
+        14.673,
+        39.45
+      ]
+    },
+    "QHT": {
+      "name": "Qohaito",
+      "icon": "🏛️",
+      "blurb": "A town on the high plateau above the coast, with a dam.",
+      "at": [
+        14.933,
+        39.45
+      ]
+    },
+    "DBD": {
+      "name": "Debre Damo",
+      "icon": "⛪",
+      "blurb": "A mountaintop reached only by rope. The monastery came in the 500s.",
+      "at": [
+        14.373,
+        39.29
+      ]
+    },
+    "TKZ": {
+      "name": "The Tekezé gorge",
+      "icon": "🏞️",
+      "blurb": "A deep gorge on the road south.",
+      "at": [
+        13.75,
+        38.55
+      ]
+    },
+    "SMN": {
+      "name": "The Simien mountains",
+      "icon": "🏔️",
+      "blurb": "Ethiopia's highest mountains, home of the gelada baboon.",
+      "at": [
+        13.235,
+        38.07
+      ]
+    },
+    "ADW": {
+      "name": "Adwa's peaks",
+      "icon": "⛰️",
+      "blurb": "Volcanic plugs rising from the plain east of Aksum.",
+      "at": [
+        14.164,
+        38.896
+      ]
+    },
+    "$CRV": {
+      "name": "A caravan",
+      "icon": "🐫",
+      "blurb": "A caravan."
+    },
+    "$MUL": {
+      "name": "A mule",
+      "icon": "🫏",
+      "blurb": "A mule."
+    },
+    "$ELE": {
+      "name": "A war elephant",
+      "icon": "🐘",
+      "blurb": "A war elephant."
+    }
+  }
+}

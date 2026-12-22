@@ -1,0 +1,381 @@
+{
+  "deck": "cusco1532",
+  "title": "Cusco",
+  "tiles": {
+    "CRC": {
+      "name": "The Coricancha",
+      "icon": "☀️",
+      "blurb": "The temple of the Sun, the holiest place of the Inca empire.",
+      "at": [
+        -13.52,
+        -71.975
+      ]
+    },
+    "GLD": {
+      "name": "Gold-covered walls",
+      "icon": "🪙",
+      "blurb": "Its walls were covered with sheets of gold, soon stripped for Atahualpa's ransom.",
+      "at": [
+        -13.5201,
+        -71.9751
+      ]
+    },
+    "GGD": {
+      "name": "The golden garden",
+      "icon": "🌽",
+      "blurb": "Spanish witnesses described life-size maize, llamas and shepherds of gold.",
+      "at": [
+        -13.5202,
+        -71.9749
+      ]
+    },
+    "MOO": {
+      "name": "The Moon chapel",
+      "icon": "🌙",
+      "blurb": "A room covered with silver for the moon.",
+      "at": [
+        -13.5199,
+        -71.9752
+      ]
+    },
+    "PRS": {
+      "name": "The high priest",
+      "icon": "🙏",
+      "blurb": "The high priest, a close kinsman of the emperor.",
+      "at": [
+        -13.52,
+        -71.9748
+      ]
+    },
+    "HKP": {
+      "name": "Huacaypata",
+      "icon": "🏛️",
+      "blurb": "The great plaza, its ground covered with sand from the coast.",
+      "at": [
+        -13.5165,
+        -71.9785
+      ]
+    },
+    "CSP": {
+      "name": "Cusipata",
+      "icon": "🏛️",
+      "blurb": "The plaza across the stream.",
+      "at": [
+        -13.517,
+        -71.98
+      ]
+    },
+    "USN": {
+      "name": "The ushnu",
+      "icon": "🗿",
+      "blurb": "A platform in the plaza where offerings of chicha were poured.",
+      "at": [
+        -13.5166,
+        -71.9786
+      ]
+    },
+    "INR": {
+      "name": "Inti Raymi",
+      "icon": "🌞",
+      "blurb": "The festival of the sun at the June solstice.",
+      "at": [
+        -13.5164,
+        -71.9784
+      ]
+    },
+    "MMY": {
+      "name": "Royal mummies on parade",
+      "icon": "⚰️",
+      "blurb": "Dead emperors kept their palaces and servants and were carried out for festivals.",
+      "at": [
+        -13.5167,
+        -71.9783
+      ]
+    },
+    "CHC": {
+      "name": "Chicha for the ancestors",
+      "icon": "🍺",
+      "blurb": "Chicha shared with the ancestors.",
+      "at": [
+        -13.5165,
+        -71.9787
+      ]
+    },
+    "CSN": {
+      "name": "Casana, Huayna Capac's palace",
+      "icon": "🏛️",
+      "blurb": "The palace of Huayna Capac, whose death set his sons at war.",
+      "at": [
+        -13.516,
+        -71.9792
+      ]
+    },
+    "AMR": {
+      "name": "Amarucancha",
+      "icon": "🐍",
+      "blurb": "The 'serpent enclosure' palace of Huayna Capac's predecessor.",
+      "at": [
+        -13.5175,
+        -71.978
+      ]
+    },
+    "HTR": {
+      "name": "Hatunrumiyoc's twelve-angled stone",
+      "icon": "🪨",
+      "blurb": "A stone with twelve angles fitted perfectly into a palace wall.",
+      "at": [
+        -13.5155,
+        -71.976
+      ]
+    },
+    "ACW": {
+      "name": "The Acllawasi",
+      "icon": "🧶",
+      "blurb": "The house of the chosen women who wove fine cloth and brewed chicha.",
+      "at": [
+        -13.517,
+        -71.9765
+      ]
+    },
+    "QPC": {
+      "name": "The quipu keepers",
+      "icon": "🪢",
+      "blurb": "Keepers of knotted cords that recorded numbers and perhaps stories.",
+      "at": [
+        -13.5162,
+        -71.979
+      ]
+    },
+    "SXY": {
+      "name": "Saqsaywaman",
+      "icon": "🏰",
+      "blurb": "The great fortress-temple above the city.",
+      "at": [
+        -13.5094,
+        -71.9819
+      ]
+    },
+    "ZZG": {
+      "name": "The zigzag walls",
+      "icon": "🧱",
+      "blurb": "Three tiers of zigzag walls of blocks weighing up to 100 tonnes.",
+      "at": [
+        -13.5096,
+        -71.9817
+      ]
+    },
+    "MYC": {
+      "name": "Muyuqmarka tower",
+      "icon": "🗼",
+      "blurb": "A round tower, with channels for water.",
+      "at": [
+        -13.509,
+        -71.9822
+      ]
+    },
+    "THR": {
+      "name": "The Inca throne",
+      "icon": "🪑",
+      "blurb": "Seats carved in the rock facing the walls.",
+      "at": [
+        -13.5085,
+        -71.9815
+      ]
+    },
+    "VEW": {
+      "name": "The view over Cusco",
+      "icon": "🏞️",
+      "blurb": "Cusco was laid out in the shape of a puma, it is said, with the fortress as its head.",
+      "at": [
+        -13.5093,
+        -71.982
+      ]
+    },
+    "HRN": {
+      "name": "Hanan Cusco",
+      "icon": "🏘️",
+      "blurb": "The upper half of the city.",
+      "at": [
+        -13.515,
+        -71.978
+      ]
+    },
+    "HUR": {
+      "name": "Hurin Cusco",
+      "icon": "🏘️",
+      "blurb": "The lower half of the city.",
+      "at": [
+        -13.519,
+        -71.977
+      ]
+    },
+    "STR": {
+      "name": "Stone streets and water channels",
+      "icon": "🛣️",
+      "blurb": "Narrow stone streets with water channels down the middle.",
+      "at": [
+        -13.516,
+        -71.9775
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "There was little trade; the state stored and gave out goods.",
+      "at": [
+        -13.5172,
+        -71.979
+      ]
+    },
+    "ATH": {
+      "name": "Atahualpa's generals",
+      "icon": "⚔️",
+      "blurb": "In 1532 Atahualpa's generals took Cusco and killed Huáscar's family.",
+      "at": [
+        -13.5165,
+        -71.9795
+      ]
+    },
+    "HSC": {
+      "name": "Huáscar's supporters",
+      "icon": "⛓️",
+      "blurb": "Huáscar, the defeated emperor, was a prisoner.",
+      "at": [
+        -13.5168,
+        -71.9792
+      ]
+    },
+    "QNK": {
+      "name": "Q'enqo",
+      "icon": "🪨",
+      "blurb": "A limestone outcrop carved with channels and a cave altar.",
+      "at": [
+        -13.5105,
+        -71.971
+      ]
+    },
+    "TMB": {
+      "name": "Tambomachay",
+      "icon": "💧",
+      "blurb": "A shrine of water, with fountains fed by springs.",
+      "at": [
+        -13.48,
+        -71.966
+      ]
+    },
+    "PKP": {
+      "name": "Puka Pukara",
+      "icon": "🏰",
+      "blurb": "A 'red fort', perhaps a lodge on the road.",
+      "at": [
+        -13.482,
+        -71.964
+      ]
+    },
+    "CQS": {
+      "name": "The ceque lines",
+      "icon": "📏",
+      "blurb": "Lines radiating from the Coricancha linked over 300 shrines.",
+      "at": [
+        -13.5198,
+        -71.9745
+      ]
+    },
+    "HCA": {
+      "name": "A huaca offering",
+      "icon": "🕯️",
+      "blurb": "Offerings to a huaca, a sacred rock or spring.",
+      "at": [
+        -13.511,
+        -71.9715
+      ]
+    },
+    "PSC": {
+      "name": "Písac",
+      "icon": "🌱",
+      "blurb": "Terraces and temples above the Sacred Valley.",
+      "at": [
+        -13.42,
+        -71.846
+      ]
+    },
+    "OLL": {
+      "name": "Ollantaytambo",
+      "icon": "🏰",
+      "blurb": "A royal estate and temple of huge stones.",
+      "at": [
+        -13.258,
+        -72.263
+      ]
+    },
+    "MRY": {
+      "name": "Moray",
+      "icon": "⭕",
+      "blurb": "Circular terraces in deep hollows, perhaps for testing crops.",
+      "at": [
+        -13.329,
+        -72.197
+      ]
+    },
+    "MRS": {
+      "name": "The Maras salt pans",
+      "icon": "🧂",
+      "blurb": "Salt pans fed by a salty spring.",
+      "at": [
+        -13.304,
+        -72.156
+      ]
+    },
+    "TPN": {
+      "name": "Tipón",
+      "icon": "💧",
+      "blurb": "A royal estate of terraces and water channels.",
+      "at": [
+        -13.571,
+        -71.783
+      ]
+    },
+    "PKL": {
+      "name": "Pikillacta",
+      "icon": "🏘️",
+      "blurb": "A grid city of the Wari, 600 years older.",
+      "at": [
+        -13.616,
+        -71.711
+      ]
+    },
+    "CHN": {
+      "name": "Chinchero",
+      "icon": "🏛️",
+      "blurb": "The estate of the emperor Topa Inca.",
+      "at": [
+        -13.392,
+        -72.048
+      ]
+    },
+    "QSW": {
+      "name": "Q'eswachaka bridge",
+      "icon": "🌉",
+      "blurb": "A grass rope bridge, rewoven every year.",
+      "at": [
+        -14.381,
+        -71.484
+      ]
+    },
+    "$QNN": {
+      "name": "The Qhapaq Ñan",
+      "icon": "🛣️",
+      "blurb": "The Qhapaq Ñan, the royal road."
+    },
+    "$CHQ": {
+      "name": "A chasqui runner",
+      "icon": "🏃",
+      "blurb": "A chasqui."
+    },
+    "$LTR": {
+      "name": "A litter",
+      "icon": "🪑",
+      "blurb": "A litter."
+    }
+  }
+}

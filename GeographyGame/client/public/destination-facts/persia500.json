@@ -1,0 +1,221 @@
+{
+  "deck": "persia500",
+  "title": "Achaemenid Persia",
+  "tiles": {
+    "PRS": {
+      "name": "Persis (Pārsa)",
+      "icon": "",
+      "blurb": "Capital: Persepolis and Pasargadae.",
+      "today": "Fars, Iran"
+    },
+    "ELM": {
+      "name": "Elam",
+      "icon": "",
+      "blurb": "Capital: Susa.",
+      "today": "Khuzestan, Iran"
+    },
+    "BAB": {
+      "name": "Babylonia",
+      "icon": "",
+      "blurb": "Capital: Babylon.",
+      "today": "Southern and central Iraq"
+    },
+    "ASY": {
+      "name": "Assyria (Athura)",
+      "icon": "",
+      "blurb": "Capital: Arbela.",
+      "today": "Northern Iraq and Syria"
+    },
+    "EBR": {
+      "name": "Across the River (Ebir-nari)",
+      "icon": "",
+      "blurb": "Capital: Damascus.",
+      "today": "Lebanon, Israel, Palestine and western Syria"
+    },
+    "ARB": {
+      "name": "Arabia",
+      "icon": "",
+      "blurb": "Arabs helped Cambyses cross the desert to Egypt and gave frankincense as a gift, not tribute, Herodotus says.",
+      "today": "Northern Arabia and Sinai"
+    },
+    "EGT": {
+      "name": "Egypt (Mudraya)",
+      "icon": "",
+      "blurb": "Capital: Memphis.",
+      "today": "Egypt"
+    },
+    "LIB": {
+      "name": "Libya (Putaya)",
+      "icon": "",
+      "blurb": "Capital: Barca.",
+      "today": "Eastern Libya"
+    },
+    "KUS": {
+      "name": "Kush",
+      "icon": "",
+      "blurb": "The Kushites south of Egypt sent gifts of gold, ebony and ivory every other year.",
+      "today": "Northern Sudan"
+    },
+    "CIL": {
+      "name": "Cilicia",
+      "icon": "",
+      "blurb": "Capital: Tarsus.",
+      "today": "South-eastern Turkey"
+    },
+    "CPD": {
+      "name": "Cappadocia (Katpatuka)",
+      "icon": "",
+      "blurb": "Capital: Mazaca.",
+      "today": "Central Turkey"
+    },
+    "ARN": {
+      "name": "Armenia (Armina)",
+      "icon": "",
+      "blurb": "Capital: Tushpa.",
+      "today": "Armenia and eastern Turkey"
+    },
+    "MED": {
+      "name": "Media (Mada)",
+      "icon": "",
+      "blurb": "Capital: Ecbatana.",
+      "today": "North-western Iran"
+    },
+    "SPA": {
+      "name": "Lydia (Sparda)",
+      "icon": "",
+      "blurb": "Capital: Sardis.",
+      "today": "Western Turkey"
+    },
+    "YAU": {
+      "name": "Ionia (Yauna)",
+      "icon": "",
+      "blurb": "Capital: Miletus.",
+      "today": "The Aegean coast of Turkey"
+    },
+    "PHR": {
+      "name": "Hellespontine Phrygia",
+      "icon": "",
+      "blurb": "Capital: Daskyleion.",
+      "today": "North-western Turkey"
+    },
+    "SKU": {
+      "name": "Thrace (Skudra)",
+      "icon": "",
+      "blurb": "Persia's foothold in Europe, won by Darius around 513 BC.",
+      "today": "Thrace"
+    },
+    "PTH": {
+      "name": "Parthia",
+      "icon": "",
+      "blurb": "A province of the north-eastern frontier, later home of the Parthian empire.",
+      "today": "North-eastern Iran and Turkmenistan"
+    },
+    "HYR": {
+      "name": "Hyrcania",
+      "icon": "",
+      "blurb": "Capital: Zadrakarta.",
+      "today": "Golestan and Mazandaran, Iran"
+    },
+    "ARI": {
+      "name": "Aria (Haraiva)",
+      "icon": "",
+      "blurb": "Capital: Artacoana.",
+      "today": "Herat, Afghanistan"
+    },
+    "DRN": {
+      "name": "Drangiana",
+      "icon": "",
+      "blurb": "The lands round the Helmand river and its lakes.",
+      "today": "Sistan, Iran and Afghanistan"
+    },
+    "KHW": {
+      "name": "Chorasmia",
+      "icon": "",
+      "blurb": "An oasis land on the lower Oxus.",
+      "today": "Khorezm, Uzbekistan and Turkmenistan"
+    },
+    "BAC": {
+      "name": "Bactria",
+      "icon": "",
+      "blurb": "Capital: Bactra.",
+      "today": "Northern Afghanistan"
+    },
+    "SOG": {
+      "name": "Sogdia",
+      "icon": "",
+      "blurb": "Capital: Maracanda.",
+      "today": "Uzbekistan and Tajikistan"
+    },
+    "SKA": {
+      "name": "The Saka",
+      "icon": "",
+      "blurb": "Iranian-speaking nomads of the steppe. Cyrus the Great died fighting a steppe people in 530 BC.",
+      "today": "The steppe of Kazakhstan"
+    },
+    "GAN": {
+      "name": "Gandhara",
+      "icon": "",
+      "blurb": "Capital: Taxila.",
+      "today": "Northern Pakistan"
+    },
+    "STG": {
+      "name": "Sattagydia",
+      "icon": "",
+      "blurb": "A land of the far east of the empire, named in Darius's inscriptions.",
+      "today": "Eastern Afghanistan"
+    },
+    "ARC": {
+      "name": "Arachosia",
+      "icon": "",
+      "blurb": "Capital: Kandahar.",
+      "today": "Southern Afghanistan"
+    },
+    "MAK": {
+      "name": "Maka",
+      "icon": "",
+      "blurb": "The dry coast of the Gulf of Oman.",
+      "today": "Makran, Iran and Pakistan"
+    },
+    "HIN": {
+      "name": "India (Hindush)",
+      "icon": "",
+      "blurb": "The richest province, paying 360 talents of gold dust a year, Herodotus says.",
+      "today": "The Indus valley, Pakistan"
+    },
+    "$ROY": {
+      "name": "The Royal Road",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$PGF": {
+      "name": "The Persian Gulf",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$MED": {
+      "name": "The Mediterranean",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$CNL": {
+      "name": "Darius's canal to the Red Sea",
+      "icon": "",
+      "blurb": "Links 2 places."
+    },
+    "$OXU": {
+      "name": "The Oxus",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$IND": {
+      "name": "The Indus",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$CAS": {
+      "name": "The Caspian Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    }
+  }
+}

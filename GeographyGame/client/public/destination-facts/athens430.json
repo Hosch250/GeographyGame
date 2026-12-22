@@ -1,0 +1,390 @@
+{
+  "deck": "athens430",
+  "title": "Athens",
+  "tiles": {
+    "PAR": {
+      "name": "The Parthenon",
+      "icon": "🏛️",
+      "blurb": "Athena's great temple, finished in 432 BC after fifteen years of work and paid for partly from the allies' tribute.",
+      "at": [
+        37.9715,
+        23.7267
+      ]
+    },
+    "ATH": {
+      "name": "Athena Parthenos by Phidias",
+      "icon": "🛡️",
+      "blurb": "Phidias's gold and ivory statue of Athena inside the Parthenon, about 12 metres tall. Its gold could be removed and weighed in an emergency.",
+      "at": [
+        37.9715,
+        23.7264
+      ]
+    },
+    "PRO": {
+      "name": "The Propylaea",
+      "icon": "🚪",
+      "blurb": "The monumental gateway to the Acropolis, begun in 437 BC. Work stopped when the war began and it was never finished.",
+      "at": [
+        37.9716,
+        23.7248
+      ]
+    },
+    "NIK": {
+      "name": "Temple of Athena Nike",
+      "icon": "🕊️",
+      "blurb": "The little bastion temple of Athena Nike, Victory, beside the gateway. It was planned by now but built in the 420s.",
+      "at": [
+        37.9715,
+        23.7245
+      ]
+    },
+    "ERE": {
+      "name": "Site of the Erechtheion",
+      "icon": "🫒",
+      "blurb": "Where Athena's sacred olive tree and Poseidon's salt spring were shown. The Erechtheion itself was not begun until about 421 BC.",
+      "at": [
+        37.972,
+        23.7265
+      ]
+    },
+    "PRM": {
+      "name": "Athena Promachos",
+      "icon": "⚔️",
+      "blurb": "Phidias's bronze Athena the Champion, so tall that sailors rounding Sounion were said to see the glint of her spear.",
+      "at": [
+        37.9717,
+        23.7255
+      ]
+    },
+    "AGO": {
+      "name": "The Agora market",
+      "icon": "🧺",
+      "blurb": "The open square below the Acropolis, the city's market, law courts and meeting place all at once.",
+      "at": [
+        37.9747,
+        23.7224
+      ]
+    },
+    "STO": {
+      "name": "The Painted Stoa",
+      "icon": "🖼️",
+      "blurb": "The Stoa Poikile, hung with paintings of Marathon and Troy. Later the Stoic philosophers took their name from it.",
+      "at": [
+        37.9765,
+        23.7238
+      ]
+    },
+    "SOC": {
+      "name": "Arguing with Socrates",
+      "icon": "🗣️",
+      "blurb": "Socrates, about forty, spent his days questioning anyone in the Agora who claimed to know what justice or courage was.",
+      "at": [
+        37.9752,
+        23.723
+      ]
+    },
+    "HEP": {
+      "name": "Temple of Hephaestus",
+      "icon": "🔨",
+      "blurb": "The temple of Hephaestus and Athena on the hill above the Agora, the god of the smiths who worked all around it.",
+      "at": [
+        37.9756,
+        23.7215
+      ]
+    },
+    "THO": {
+      "name": "The Tholos",
+      "icon": "⭕",
+      "blurb": "The round building where the council's standing committee ate and slept, so some of them were always on duty.",
+      "at": [
+        37.9744,
+        23.7219
+      ]
+    },
+    "BOU": {
+      "name": "The Bouleuterion",
+      "icon": "🏛️",
+      "blurb": "The Council of Five Hundred's chamber, where business was prepared for the Assembly.",
+      "at": [
+        37.9746,
+        23.7217
+      ]
+    },
+    "MNT": {
+      "name": "The mint",
+      "icon": "🪙",
+      "blurb": "Where Laurion's silver was struck into the owl coins that paid the fleet and travelled the whole Mediterranean.",
+      "at": [
+        37.9737,
+        23.724
+      ]
+    },
+    "PNX": {
+      "name": "The Assembly on the Pnyx",
+      "icon": "✋",
+      "blurb": "The hill where every citizen could speak and vote in the Assembly, which met about forty times a year.",
+      "at": [
+        37.9716,
+        23.7193
+      ]
+    },
+    "PER": {
+      "name": "Pericles' funeral oration",
+      "icon": "📜",
+      "blurb": "In the winter of 431 BC Pericles praised the war's first dead at the state cemetery, in the speech Thucydides gives as the funeral oration.",
+      "at": [
+        37.98,
+        23.714
+      ]
+    },
+    "ARE": {
+      "name": "The Areopagus",
+      "icon": "⚖️",
+      "blurb": "The Hill of Ares, seat of the ancient council that by now tried mainly murder cases.",
+      "at": [
+        37.9724,
+        23.7236
+      ]
+    },
+    "NYM": {
+      "name": "Hill of the Nymphs",
+      "icon": "🌳",
+      "blurb": "The wooded hill west of the Pnyx, with shrines cut into the rock.",
+      "at": [
+        37.9712,
+        23.7175
+      ]
+    },
+    "OST": {
+      "name": "Voting with ostraka",
+      "icon": "🏺",
+      "blurb": "Each year the Assembly could vote to exile one man for ten years, writing his name on a broken potsherd, an ostrakon.",
+      "at": [
+        37.975,
+        23.7226
+      ]
+    },
+    "DIO": {
+      "name": "Theatre of Dionysus",
+      "icon": "🎭",
+      "blurb": "The open-air theatre on the Acropolis's south slope, where the tragedies and comedies of the Dionysia were staged each spring.",
+      "at": [
+        37.9703,
+        23.7278
+      ]
+    },
+    "SOP": {
+      "name": "A tragedy by Sophocles",
+      "icon": "😢",
+      "blurb": "Sophocles was at the height of his fame. Oedipus the King is often dated to these plague years.",
+      "at": [
+        37.9703,
+        23.7275
+      ]
+    },
+    "ODE": {
+      "name": "The Odeon of Pericles",
+      "icon": "🎵",
+      "blurb": "Pericles' roofed music hall beside the theatre, its pointed roof said to copy the Persian king's tent.",
+      "at": [
+        37.9707,
+        23.729
+      ]
+    },
+    "ASK": {
+      "name": "The healing shrine",
+      "icon": "⚕️",
+      "blurb": "The Asklepieion, the healing god's shrine, was founded here in 420 BC, after the plague.",
+      "at": [
+        37.9708,
+        23.7267
+      ]
+    },
+    "DST": {
+      "name": "Sanctuary of Dionysus",
+      "icon": "🍇",
+      "blurb": "The old sanctuary of Dionysus Eleuthereus below the theatre, with his temple and altar.",
+      "at": [
+        37.97,
+        23.7282
+      ]
+    },
+    "KER": {
+      "name": "The potters' quarter",
+      "icon": "🏺",
+      "blurb": "The potters' quarter, where Athens' black and red figure vases were made and sold across the Greek world.",
+      "at": [
+        37.9781,
+        23.7186
+      ]
+    },
+    "DIP": {
+      "name": "The Dipylon gate",
+      "icon": "🚪",
+      "blurb": "The double gate in the city wall, the main road out to Eleusis and the Academy.",
+      "at": [
+        37.978,
+        23.718
+      ]
+    },
+    "CEM": {
+      "name": "The state cemetery",
+      "icon": "🪦",
+      "blurb": "The public burial ground outside the walls, where the city buried its war dead together each year.",
+      "at": [
+        37.98,
+        23.714
+      ]
+    },
+    "SYM": {
+      "name": "A symposium",
+      "icon": "🍷",
+      "blurb": "A drinking party for men: wine mixed with water, songs, riddles and argument, as in Plato's Symposium.",
+      "at": [
+        37.9735,
+        23.7205
+      ]
+    },
+    "PAN": {
+      "name": "Start of the Panathenaic Way",
+      "icon": "🛤️",
+      "blurb": "The sacred road ran from the Dipylon across the Agora to the Acropolis, the route of the great Panathenaic procession.",
+      "at": [
+        37.9776,
+        23.7195
+      ]
+    },
+    "ACA": {
+      "name": "The Academy's olive groves",
+      "icon": "🫒",
+      "blurb": "The shady grove and gymnasium of the hero Akademos. Plato would found his school here about forty years later.",
+      "at": [
+        37.992,
+        23.708
+      ]
+    },
+    "LYK": {
+      "name": "The Lyceum",
+      "icon": "🏃",
+      "blurb": "The gymnasium east of the city, used for military training. Aristotle taught here a century later.",
+      "at": [
+        37.975,
+        23.746
+      ]
+    },
+    "KYN": {
+      "name": "Kynosarges gymnasium",
+      "icon": "🐕",
+      "blurb": "The gymnasium of Heracles south of the city, open to those not born of two Athenian parents.",
+      "at": [
+        37.965,
+        23.733
+      ]
+    },
+    "ILI": {
+      "name": "Bathing in the Ilissos",
+      "icon": "💧",
+      "blurb": "The little river south of the walls, where Socrates and Phaedrus cooled their feet in Plato's dialogue.",
+      "at": [
+        37.967,
+        23.738
+      ]
+    },
+    "OLY": {
+      "name": "Unfinished Olympieion",
+      "icon": "🏗️",
+      "blurb": "The vast temple of Olympian Zeus, abandoned by the tyrants' fall in 510 BC. It would not be finished until Hadrian.",
+      "at": [
+        37.9693,
+        23.7331
+      ]
+    },
+    "PIR": {
+      "name": "Piraeus and the triremes",
+      "icon": "⚓",
+      "blurb": "The war harbour, home of some 300 triremes, laid out on a grid by Hippodamus. The plague came ashore here in 430 BC.",
+      "at": [
+        37.942,
+        23.646
+      ]
+    },
+    "ELE": {
+      "name": "Eleusis and the Mysteries",
+      "icon": "🌾",
+      "blurb": "The sanctuary of Demeter and Persephone, where initiates of the Mysteries were promised a better life after death.",
+      "at": [
+        38.041,
+        23.538
+      ]
+    },
+    "SOU": {
+      "name": "Sounion",
+      "icon": "🌊",
+      "blurb": "The new temple of Poseidon on the cape at Attica's tip, a landmark for every ship coming home.",
+      "at": [
+        37.6502,
+        24.0246
+      ]
+    },
+    "MAR": {
+      "name": "Marathon",
+      "icon": "🏃",
+      "blurb": "The plain where Athens beat the Persians in 490 BC. The 192 Athenian dead lie under the burial mound.",
+      "at": [
+        38.1186,
+        23.978
+      ]
+    },
+    "LAU": {
+      "name": "The silver mines of Laurion",
+      "icon": "⛏️",
+      "blurb": "The silver mines in southern Attica, worked by thousands of slaves. Their silver built the fleet that won at Salamis.",
+      "at": [
+        37.714,
+        24.056
+      ]
+    },
+    "SAL": {
+      "name": "Salamis",
+      "icon": "🚢",
+      "blurb": "The island in whose straits the Greek fleet destroyed Xerxes' navy in 480 BC.",
+      "at": [
+        37.942,
+        23.565
+      ]
+    },
+    "AEG": {
+      "name": "Aegina",
+      "icon": "🏝️",
+      "blurb": "Athens' old rival across the gulf. In 431 BC the Athenians expelled the islanders and settled their own colonists.",
+      "at": [
+        37.754,
+        23.533
+      ]
+    },
+    "PEN": {
+      "name": "Marble quarries of Pentelikon",
+      "icon": "🪨",
+      "blurb": "The mountain whose fine white marble built the Parthenon, hauled down to the city on sledges.",
+      "at": [
+        38.07,
+        23.87
+      ]
+    },
+    "$LWL": {
+      "name": "The Long Walls",
+      "icon": "🧱",
+      "blurb": "The walled corridor joining the city to Piraeus, so Athens could be fed by sea while Spartans burned the fields."
+    },
+    "$CRT": {
+      "name": "A mule cart",
+      "icon": "🐴",
+      "blurb": "A mule cart along Attica's dusty roads."
+    },
+    "$TRI": {
+      "name": "A trireme",
+      "icon": "🚣",
+      "blurb": "A warship rowed by 170 oarsmen, mostly poorer citizens: the backbone of Athenian power."
+    }
+  }
+}

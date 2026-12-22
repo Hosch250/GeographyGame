@@ -1,0 +1,399 @@
+{
+  "deck": "fatehpur1580",
+  "title": "Fatehpur Sikri",
+  "tiles": {
+    "DIA": {
+      "name": "The Diwan-i-Am",
+      "icon": "🏛️",
+      "blurb": "The hall of public audience, where Akbar heard petitions and gave justice from a raised seat.",
+      "at": [
+        27.094,
+        77.663
+      ]
+    },
+    "JHR": {
+      "name": "The jharokha darshan",
+      "icon": "🪟",
+      "blurb": "Each morning Akbar showed himself at a window to the crowd, who believed seeing him brought blessing.",
+      "at": [
+        27.0941,
+        77.6628
+      ]
+    },
+    "DIK": {
+      "name": "The Diwan-i-Khas",
+      "icon": "🏛️",
+      "blurb": "The hall of private audience, a single room with a central pillar.",
+      "at": [
+        27.0948,
+        77.664
+      ]
+    },
+    "PIL": {
+      "name": "The lotus pillar",
+      "icon": "🌸",
+      "blurb": "A carved central column branching into walkways, where Akbar may have sat above his ministers.",
+      "at": [
+        27.0948,
+        77.6641
+      ]
+    },
+    "NRT": {
+      "name": "The nine jewels of the court",
+      "icon": "💎",
+      "blurb": "The nine jewels of Akbar's court: the historian Abu'l-Fazl, the poet Faizi, the singer Tansen, the minister Todar Mal and others.",
+      "at": [
+        27.0946,
+        77.6638
+      ]
+    },
+    "BRB": {
+      "name": "Birbal's wit",
+      "icon": "😄",
+      "blurb": "Raja Birbal, Akbar's minister and companion, hero of countless later folk tales of wit.",
+      "at": [
+        27.095,
+        77.6615
+      ]
+    },
+    "PNC": {
+      "name": "The Panch Mahal",
+      "icon": "🏯",
+      "blurb": "A five-storey open pavilion, each storey smaller, catching the breeze.",
+      "at": [
+        27.095,
+        77.663
+      ]
+    },
+    "JDB": {
+      "name": "Jodha Bai's palace",
+      "icon": "🏰",
+      "blurb": "The largest palace in the women's quarter, traditionally named for Akbar's Rajput wife.",
+      "at": [
+        27.0957,
+        77.6625
+      ]
+    },
+    "BRH": {
+      "name": "Birbal's house",
+      "icon": "🏠",
+      "blurb": "A richly carved house traditionally called Birbal's, though it may have been for Akbar's queens.",
+      "at": [
+        27.096,
+        77.661
+      ]
+    },
+    "MRM": {
+      "name": "Maryam's house",
+      "icon": "🏠",
+      "blurb": "A house with faded paintings, named for Akbar's mother.",
+      "at": [
+        27.0955,
+        77.6635
+      ]
+    },
+    "TRK": {
+      "name": "The Turkish Sultana's house",
+      "icon": "🏠",
+      "blurb": "A small pavilion covered in carving, its occupant unknown.",
+      "at": [
+        27.0945,
+        77.6645
+      ]
+    },
+    "KHW": {
+      "name": "Akbar's sleeping chamber",
+      "icon": "🛏️",
+      "blurb": "The Khwabgah, the House of Dreams, Akbar's private rooms.",
+      "at": [
+        27.0942,
+        77.6645
+      ]
+    },
+    "PCH": {
+      "name": "Human pachisi in the courtyard",
+      "icon": "🎲",
+      "blurb": "A courtyard laid out as a board for pachisi. Legend says Akbar used slave girls as the pieces.",
+      "at": [
+        27.0947,
+        77.6633
+      ]
+    },
+    "ANP": {
+      "name": "The Anup Talao pool",
+      "icon": "💧",
+      "blurb": "A square pool with a platform in the middle, reached by narrow bridges.",
+      "at": [
+        27.0944,
+        77.664
+      ]
+    },
+    "TNS": {
+      "name": "Tansen singing",
+      "icon": "🎶",
+      "blurb": "Tansen, the greatest musician of the age, was said to light lamps by singing.",
+      "at": [
+        27.0944,
+        77.6641
+      ]
+    },
+    "ANK": {
+      "name": "The Ankh Michauli",
+      "icon": "🙈",
+      "blurb": "A building named 'Blind Man's Buff', probably a treasury.",
+      "at": [
+        27.0951,
+        77.6642
+      ]
+    },
+    "HKM": {
+      "name": "The hakims' house",
+      "icon": "⚕️",
+      "blurb": "The house of the court physicians.",
+      "at": [
+        27.0938,
+        77.665
+      ]
+    },
+    "IBK": {
+      "name": "The Ibadat Khana",
+      "icon": "🗣️",
+      "blurb": "The House of Worship, built in 1575 for debates on religion. Where it stood is still debated.",
+      "at": [
+        27.093,
+        77.665
+      ]
+    },
+    "JES": {
+      "name": "The Jesuit fathers",
+      "icon": "✝️",
+      "blurb": "In 1580 Akbar received Jesuit priests from Goa, who hoped in vain to convert him.",
+      "at": [
+        27.0931,
+        77.6652
+      ]
+    },
+    "ULM": {
+      "name": "The ulema",
+      "icon": "📖",
+      "blurb": "Muslim scholars, who argued fiercely with one another before the emperor.",
+      "at": [
+        27.0929,
+        77.6649
+      ]
+    },
+    "JNS": {
+      "name": "Jain monks",
+      "icon": "🕉️",
+      "blurb": "The Jain teacher Hiravijaya would come in 1582 and persuade Akbar to protect animals on holy days.",
+      "at": [
+        27.0932,
+        77.6648
+      ]
+    },
+    "ZRS": {
+      "name": "Zoroastrian priests",
+      "icon": "🔥",
+      "blurb": "Parsi priests from Gujarat explained the faith of Zoroaster.",
+      "at": [
+        27.0928,
+        77.6651
+      ]
+    },
+    "DBT": {
+      "name": "A night debate",
+      "icon": "🕯️",
+      "blurb": "Debates went on through Thursday nights. In 1582 Akbar announced his own Divine Faith.",
+      "at": [
+        27.093,
+        77.665
+      ]
+    },
+    "JAM": {
+      "name": "The Jama Masjid",
+      "icon": "🕌",
+      "blurb": "The great congregational mosque, finished in 1571.",
+      "at": [
+        27.0905,
+        77.661
+      ]
+    },
+    "BLD": {
+      "name": "The Buland Darwaza",
+      "icon": "🚪",
+      "blurb": "The 54-metre Gate of Victory, built around 1575 after Akbar conquered Gujarat.",
+      "at": [
+        27.09,
+        77.6605
+      ]
+    },
+    "SLC": {
+      "name": "Salim Chishti's tomb",
+      "icon": "🕌",
+      "blurb": "The tomb of the Sufi saint who foretold the birth of Akbar's heir; the city was built in his honour.",
+      "at": [
+        27.0908,
+        77.6612
+      ]
+    },
+    "THR": {
+      "name": "Tying a thread for a wish",
+      "icon": "🧵",
+      "blurb": "Women still tie threads to the tomb's screens to wish for a child.",
+      "at": [
+        27.0908,
+        77.6613
+      ]
+    },
+    "FRY": {
+      "name": "Friday prayers",
+      "icon": "🙏",
+      "blurb": "In 1579 Akbar himself read the Friday sermon here.",
+      "at": [
+        27.0906,
+        77.6611
+      ]
+    },
+    "KRK": {
+      "name": "The karkhanas",
+      "icon": "🔨",
+      "blurb": "The royal workshops made everything from carpets to weapons for the court.",
+      "at": [
+        27.0935,
+        77.662
+      ]
+    },
+    "PNT": {
+      "name": "The painting studio",
+      "icon": "🎨",
+      "blurb": "Persian and Indian painters worked side by side, creating the Mughal style.",
+      "at": [
+        27.0937,
+        77.6622
+      ]
+    },
+    "HMZ": {
+      "name": "The Hamzanama paintings",
+      "icon": "📜",
+      "blurb": "Some 1,400 large paintings of the adventures of Amir Hamza, finished around 1577.",
+      "at": [
+        27.0938,
+        77.6623
+      ]
+    },
+    "TRL": {
+      "name": "The translation bureau",
+      "icon": "📚",
+      "blurb": "Scholars were about to translate the Mahabharata into Persian for Akbar, who could not read.",
+      "at": [
+        27.0936,
+        77.6618
+      ]
+    },
+    "MNT": {
+      "name": "The mint",
+      "icon": "🪙",
+      "blurb": "The mint, striking Akbar's coins.",
+      "at": [
+        27.092,
+        77.666
+      ]
+    },
+    "CRV": {
+      "name": "The caravanserai",
+      "icon": "🐫",
+      "blurb": "An inn for travelling merchants.",
+      "at": [
+        27.0975,
+        77.665
+      ]
+    },
+    "AGR": {
+      "name": "Agra Fort",
+      "icon": "🏰",
+      "blurb": "The red sandstone fort Akbar rebuilt at Agra in the 1560s.",
+      "at": [
+        27.1795,
+        78.0211
+      ]
+    },
+    "HRN": {
+      "name": "The Hiran Minar hunt",
+      "icon": "🦌",
+      "blurb": "A tower studded with stone elephant tusks, perhaps over the grave of Akbar's favourite elephant.",
+      "at": [
+        27.0985,
+        77.666
+      ]
+    },
+    "LAK": {
+      "name": "The great lake",
+      "icon": "🌊",
+      "blurb": "The artificial lake that supplied the city. It burst its dam in 1582.",
+      "at": [
+        27.105,
+        77.67
+      ]
+    },
+    "BHR": {
+      "name": "Bharatpur marshes",
+      "icon": "🦢",
+      "blurb": "Marshes full of waterbirds, later a hunting reserve.",
+      "at": [
+        27.159,
+        77.522
+      ]
+    },
+    "MTH": {
+      "name": "Mathura",
+      "icon": "🛕",
+      "blurb": "The birthplace of Krishna.",
+      "at": [
+        27.4924,
+        77.6737
+      ]
+    },
+    "VRN": {
+      "name": "Vrindavan",
+      "icon": "🛕",
+      "blurb": "Krishna's childhood forest, where Akbar's Rajput nobles built temples.",
+      "at": [
+        27.565,
+        77.6593
+      ]
+    },
+    "SKD": {
+      "name": "Sikandra",
+      "icon": "🌳",
+      "blurb": "The garden village where Akbar would be buried in 1605.",
+      "at": [
+        27.22,
+        77.95
+      ]
+    },
+    "RFT": {
+      "name": "Rupbas sandstone quarries",
+      "icon": "🪨",
+      "blurb": "The red sandstone of the city came from these quarries.",
+      "at": [
+        27.025,
+        77.59
+      ]
+    },
+    "$ELE": {
+      "name": "A royal elephant",
+      "icon": "🐘",
+      "blurb": "A royal elephant."
+    },
+    "$PLQ": {
+      "name": "A palanquin",
+      "icon": "🪑",
+      "blurb": "A palanquin."
+    },
+    "$CML": {
+      "name": "A camel",
+      "icon": "🐫",
+      "blurb": "A camel."
+    }
+  }
+}

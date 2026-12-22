@@ -1,0 +1,399 @@
+{
+  "deck": "alexandria200",
+  "title": "Alexandria",
+  "tiles": {
+    "PHR": {
+      "name": "The Pharos lighthouse",
+      "icon": "🗼",
+      "blurb": "The lighthouse, about 100 metres tall, one of the Seven Wonders, finished around 280 BC.",
+      "at": [
+        31.214,
+        29.8856
+      ]
+    },
+    "FIR": {
+      "name": "The beacon at night",
+      "icon": "🔥",
+      "blurb": "A fire burned on top at night, perhaps reflected by a mirror.",
+      "at": [
+        31.2141,
+        29.8857
+      ]
+    },
+    "HPT": {
+      "name": "The Heptastadion causeway",
+      "icon": "🛣️",
+      "blurb": "A causeway seven stadia long joined the island to the city, splitting the harbours.",
+      "at": [
+        31.204,
+        29.895
+      ]
+    },
+    "ISL": {
+      "name": "Pharos island",
+      "icon": "🏝️",
+      "blurb": "The island Homer mentions in the Odyssey.",
+      "at": [
+        31.21,
+        29.88
+      ]
+    },
+    "ISS": {
+      "name": "The temple of Isis Pharia",
+      "icon": "⛩️",
+      "blurb": "Isis of the Pharos, protector of sailors.",
+      "at": [
+        31.2135,
+        29.885
+      ]
+    },
+    "GRH": {
+      "name": "The Great Harbour",
+      "icon": "⚓",
+      "blurb": "The eastern harbour by the palaces.",
+      "at": [
+        31.205,
+        29.9
+      ]
+    },
+    "EUN": {
+      "name": "The Eunostos harbour",
+      "icon": "⛵",
+      "blurb": "The 'Harbour of Happy Return' to the west.",
+      "at": [
+        31.195,
+        29.88
+      ]
+    },
+    "GRN": {
+      "name": "Grain ships for Rome and Rhodes",
+      "icon": "🌾",
+      "blurb": "Egypt's grain was the Ptolemies' wealth, shipped across the Mediterranean.",
+      "at": [
+        31.2,
+        29.885
+      ]
+    },
+    "EMP": {
+      "name": "The Emporion",
+      "icon": "🧺",
+      "blurb": "The trading quarter by the harbour.",
+      "at": [
+        31.201,
+        29.901
+      ]
+    },
+    "ANT": {
+      "name": "Antirhodos island palace",
+      "icon": "🏝️",
+      "blurb": "A small island palace in the harbour, now under the sea.",
+      "at": [
+        31.207,
+        29.91
+      ]
+    },
+    "CUS": {
+      "name": "Customs searching for books",
+      "icon": "📜",
+      "blurb": "Ships were searched for books, which were copied for the Library. The owners got the copies.",
+      "at": [
+        31.203,
+        29.902
+      ]
+    },
+    "LIB": {
+      "name": "The Library",
+      "icon": "📚",
+      "blurb": "The Library, with perhaps hundreds of thousands of scrolls, the greatest collection of the ancient world.",
+      "at": [
+        31.209,
+        29.91
+      ]
+    },
+    "MUS": {
+      "name": "The Museum",
+      "icon": "🏛️",
+      "blurb": "The shrine of the Muses, where scholars lived, ate together and studied at the king's expense.",
+      "at": [
+        31.2085,
+        29.9105
+      ]
+    },
+    "ERA": {
+      "name": "Eratosthenes, the librarian",
+      "icon": "🌍",
+      "blurb": "Eratosthenes, the aged chief librarian, who measured the Earth's circumference from the angle of the sun.",
+      "at": [
+        31.2088,
+        29.9102
+      ]
+    },
+    "SCR": {
+      "name": "Scrolls copied for the shelves",
+      "icon": "✍️",
+      "blurb": "Scholars edited Homer and catalogued every book.",
+      "at": [
+        31.2087,
+        29.9098
+      ]
+    },
+    "PAL": {
+      "name": "The royal palaces",
+      "icon": "👑",
+      "blurb": "The Ptolemies' palaces covered a quarter of the city. Ptolemy V was a boy king in 200 BC.",
+      "at": [
+        31.21,
+        29.913
+      ]
+    },
+    "ZOO": {
+      "name": "The royal zoo",
+      "icon": "🦒",
+      "blurb": "Exotic animals paraded in royal processions.",
+      "at": [
+        31.2095,
+        29.914
+      ]
+    },
+    "SMA": {
+      "name": "The tomb of Alexander",
+      "icon": "⚰️",
+      "blurb": "Alexander's body, hijacked on the way to Macedonia, lay in a glass coffin.",
+      "at": [
+        31.199,
+        29.906
+      ]
+    },
+    "CNP": {
+      "name": "The Canopic Way",
+      "icon": "🛣️",
+      "blurb": "The main colonnaded avenue running east to west.",
+      "at": [
+        31.198,
+        29.91
+      ]
+    },
+    "GYM": {
+      "name": "The gymnasium",
+      "icon": "🏃",
+      "blurb": "The gymnasium, centre of Greek education and citizen life.",
+      "at": [
+        31.1985,
+        29.908
+      ]
+    },
+    "THE": {
+      "name": "The theatre",
+      "icon": "🎭",
+      "blurb": "The theatre facing the harbour.",
+      "at": [
+        31.1945,
+        29.9045
+      ]
+    },
+    "AGR": {
+      "name": "The agora",
+      "icon": "🏛️",
+      "blurb": "The main square.",
+      "at": [
+        31.1975,
+        29.903
+      ]
+    },
+    "PNM": {
+      "name": "The Paneum hill",
+      "icon": "⛰️",
+      "blurb": "An artificial hill shaped like a pine cone, with a spiral path to the top.",
+      "at": [
+        31.195,
+        29.905
+      ]
+    },
+    "SRP": {
+      "name": "The Serapeum",
+      "icon": "🛕",
+      "blurb": "The temple of Serapis, the god the Ptolemies created for Greeks and Egyptians alike.",
+      "at": [
+        31.1825,
+        29.8965
+      ]
+    },
+    "SRD": {
+      "name": "The statue of Serapis",
+      "icon": "🗿",
+      "blurb": "The god's huge statue, of wood covered with gold, ivory and precious stones.",
+      "at": [
+        31.1826,
+        29.8966
+      ]
+    },
+    "DTL": {
+      "name": "The daughter library",
+      "icon": "📚",
+      "blurb": "A second library in the Serapeum, open to the public.",
+      "at": [
+        31.1824,
+        29.8964
+      ]
+    },
+    "EGY": {
+      "name": "The Egyptian quarter",
+      "icon": "🏘️",
+      "blurb": "Rhakotis, the old Egyptian village the city was built over.",
+      "at": [
+        31.185,
+        29.89
+      ]
+    },
+    "NEC": {
+      "name": "The western necropolis",
+      "icon": "⚰️",
+      "blurb": "Underground tombs mixing Greek and Egyptian styles.",
+      "at": [
+        31.19,
+        29.86
+      ]
+    },
+    "JEW": {
+      "name": "The Jewish quarter",
+      "icon": "🕍",
+      "blurb": "Alexandria had the largest Jewish community outside Judea.",
+      "at": [
+        31.21,
+        29.925
+      ]
+    },
+    "SPT": {
+      "name": "Translating the Septuagint",
+      "icon": "📜",
+      "blurb": "The Hebrew Bible was translated into Greek here, starting in the 200s BC. Legend says by 72 scholars on Pharos.",
+      "at": [
+        31.211,
+        29.882
+      ]
+    },
+    "HPD": {
+      "name": "The hippodrome",
+      "icon": "🏇",
+      "blurb": "The racecourse east of the city.",
+      "at": [
+        31.205,
+        29.93
+      ]
+    },
+    "MRT": {
+      "name": "Lake Mareotis harbour",
+      "icon": "⚓",
+      "blurb": "The lake harbour behind the city, where Nile boats arrived.",
+      "at": [
+        31.18,
+        29.9
+      ]
+    },
+    "PPY": {
+      "name": "Papyrus workshops",
+      "icon": "📄",
+      "blurb": "Egypt had a monopoly on papyrus, the paper of the ancient world.",
+      "at": [
+        31.19,
+        29.92
+      ]
+    },
+    "GLS": {
+      "name": "Glassmakers",
+      "icon": "🫙",
+      "blurb": "Alexandria's glassmakers were famous.",
+      "at": [
+        31.192,
+        29.915
+      ]
+    },
+    "CNO": {
+      "name": "Canopus",
+      "icon": "🍷",
+      "blurb": "A resort town of pleasure and the temple of Serapis, reached by canal.",
+      "at": [
+        31.31,
+        30.06
+      ]
+    },
+    "ABQ": {
+      "name": "Abukir",
+      "icon": "🌊",
+      "blurb": "The bay east of the city.",
+      "at": [
+        31.32,
+        30.07
+      ]
+    },
+    "TPS": {
+      "name": "Taposiris Magna",
+      "icon": "🏛️",
+      "blurb": "A temple town west of the city, with a lighthouse tower copying the Pharos.",
+      "at": [
+        30.945,
+        29.518
+      ]
+    },
+    "NCR": {
+      "name": "Naukratis",
+      "icon": "🏺",
+      "blurb": "The old Greek trading town in the Delta.",
+      "at": [
+        30.899,
+        30.592
+      ]
+    },
+    "SAI": {
+      "name": "Sais",
+      "icon": "🛕",
+      "blurb": "The city of the goddess Neith.",
+      "at": [
+        30.965,
+        30.768
+      ]
+    },
+    "MEM": {
+      "name": "Memphis",
+      "icon": "🛕",
+      "blurb": "The ancient capital, where Ptolemy V was crowned pharaoh in 196 BC, as the Rosetta Stone records.",
+      "at": [
+        29.845,
+        31.251
+      ]
+    },
+    "WNT": {
+      "name": "Wine estates of Mareotis",
+      "icon": "🍇",
+      "blurb": "Vineyards around Lake Mareotis.",
+      "at": [
+        31.05,
+        29.8
+      ]
+    },
+    "ELU": {
+      "name": "Eleusis by the sea",
+      "icon": "🌊",
+      "blurb": "A seaside suburb east of the city.",
+      "at": [
+        31.23,
+        29.97
+      ]
+    },
+    "$CNL": {
+      "name": "The canal to Canopus",
+      "icon": "⛵",
+      "blurb": "The canal east to Canopus."
+    },
+    "$SHP": {
+      "name": "A Nile ship",
+      "icon": "⛵",
+      "blurb": "A Nile ship."
+    },
+    "$CRT": {
+      "name": "A cart",
+      "icon": "🛞",
+      "blurb": "A cart."
+    }
+  }
+}

@@ -99,7 +99,21 @@ export type DestinationFacts = {
   deck: string;
   title: string;
   /** `at` is [latitude, longitude], where the place's pin goes on the destination map; transport has none. */
-  tiles: Record<string, { name: string; icon: string; blurb: string; at?: [number, number] }>;
+  tiles: Record<string, DestinationPlaceFacts>;
+};
+
+/**
+ * A place in a destination facts file. History decks (tools/decks/then-facts.mjs) also say where the place is today,
+ * where its story comes from, and what is still argued over.
+ */
+export type DestinationPlaceFacts = {
+  name: string;
+  icon: string;
+  blurb: string;
+  at?: [number, number];
+  today?: string;
+  src?: string;
+  debated?: string;
 };
 
 export type DeckFacts = {

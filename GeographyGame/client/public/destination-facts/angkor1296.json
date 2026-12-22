@@ -1,0 +1,399 @@
+{
+  "deck": "angkor1296",
+  "title": "Angkor",
+  "tiles": {
+    "BYN": {
+      "name": "The Bayon",
+      "icon": "🛕",
+      "blurb": "Jayavarman VII's temple at the centre of Angkor Thom, built around 1200.",
+      "at": [
+        13.4412,
+        103.859
+      ]
+    },
+    "FCE": {
+      "name": "The stone faces",
+      "icon": "🗿",
+      "blurb": "Over 200 giant smiling faces on its towers, perhaps the bodhisattva Lokeshvara, perhaps the king.",
+      "at": [
+        13.4413,
+        103.8592
+      ]
+    },
+    "SGT": {
+      "name": "The south gate",
+      "icon": "🚪",
+      "blurb": "A gate topped with faces, reached by a causeway lined with gods and demons pulling a serpent.",
+      "at": [
+        13.4277,
+        103.859
+      ]
+    },
+    "BPH": {
+      "name": "The Baphuon",
+      "icon": "🛕",
+      "blurb": "A towering temple-mountain of the 1000s, near the palace.",
+      "at": [
+        13.443,
+        103.8565
+      ]
+    },
+    "MOA": {
+      "name": "The moat",
+      "icon": "🌊",
+      "blurb": "A moat about 100 metres wide around the walled city.",
+      "at": [
+        13.435,
+        103.848
+      ]
+    },
+    "GLD": {
+      "name": "The golden tower",
+      "icon": "✨",
+      "blurb": "Zhou Daguan saw a golden tower at the city's centre: the Bayon, then gilded.",
+      "at": [
+        13.4411,
+        103.8591
+      ]
+    },
+    "PAL": {
+      "name": "The royal palace",
+      "icon": "🏯",
+      "blurb": "The king's wooden palace with tiled roofs, long since rotted away.",
+      "at": [
+        13.4465,
+        103.857
+      ]
+    },
+    "PMK": {
+      "name": "The Phimeanakas",
+      "icon": "🛕",
+      "blurb": "The temple in the palace, where, Zhou heard, the king slept with a serpent spirit each night.",
+      "at": [
+        13.4462,
+        103.8567
+      ]
+    },
+    "ELT": {
+      "name": "The Elephant Terrace",
+      "icon": "🐘",
+      "blurb": "A 300-metre terrace carved with elephants, a stand for watching parades.",
+      "at": [
+        13.444,
+        103.859
+      ]
+    },
+    "LEP": {
+      "name": "The Leper King Terrace",
+      "icon": "🗿",
+      "blurb": "A terrace with a statue later called the Leper King, possibly of Yama, god of death.",
+      "at": [
+        13.447,
+        103.859
+      ]
+    },
+    "PRC": {
+      "name": "A royal procession",
+      "icon": "🏮",
+      "blurb": "Zhou describes the king riding an elephant with a gold sword, surrounded by hundreds of palace women.",
+      "at": [
+        13.445,
+        103.8595
+      ]
+    },
+    "AUD": {
+      "name": "The king's audience",
+      "icon": "👑",
+      "blurb": "King Indravarman III held audience at a golden window.",
+      "at": [
+        13.4448,
+        103.8588
+      ]
+    },
+    "AWT": {
+      "name": "Angkor Wat",
+      "icon": "🛕",
+      "blurb": "Suryavarman II's temple to Vishnu, built in the 1100s, the largest religious monument in the world.",
+      "at": [
+        13.4125,
+        103.867
+      ]
+    },
+    "SNR": {
+      "name": "Sunrise over the towers",
+      "icon": "🌅",
+      "blurb": "The sun rises behind the five towers at the equinox.",
+      "at": [
+        13.413,
+        103.864
+      ]
+    },
+    "CHM": {
+      "name": "The Churning of the Ocean relief",
+      "icon": "🐍",
+      "blurb": "A 49-metre relief of gods and demons churning the ocean of milk with a serpent.",
+      "at": [
+        13.412,
+        103.869
+      ]
+    },
+    "APS": {
+      "name": "The apsaras",
+      "icon": "💃",
+      "blurb": "Nearly 2,000 carved celestial dancers, each with different jewellery and hair.",
+      "at": [
+        13.4126,
+        103.8672
+      ]
+    },
+    "CWY": {
+      "name": "The causeway",
+      "icon": "🛣️",
+      "blurb": "The 350-metre stone causeway across the moat.",
+      "at": [
+        13.4125,
+        103.863
+      ]
+    },
+    "MKT": {
+      "name": "The women's market",
+      "icon": "🧺",
+      "blurb": "Women ran the market, laying goods on mats, says Zhou.",
+      "at": [
+        13.44,
+        103.865
+      ]
+    },
+    "CHN": {
+      "name": "Chinese traders",
+      "icon": "⛵",
+      "blurb": "Chinese merchants settled here and often married local women for their trading skill.",
+      "at": [
+        13.4405,
+        103.866
+      ]
+    },
+    "RCE": {
+      "name": "Rice from three harvests",
+      "icon": "🌾",
+      "blurb": "Zhou says three or four rice harvests a year were possible.",
+      "at": [
+        13.43,
+        103.88
+      ]
+    },
+    "SLK": {
+      "name": "Silk and porcelain",
+      "icon": "🏺",
+      "blurb": "Chinese silk, porcelain, mercury and umbrellas were the most wanted imports.",
+      "at": [
+        13.4402,
+        103.8655
+      ]
+    },
+    "IVR": {
+      "name": "Ivory and kingfisher feathers",
+      "icon": "🪶",
+      "blurb": "Exports included ivory, rhinoceros horn and kingfisher feathers for Chinese jewellery.",
+      "at": [
+        13.4398,
+        103.8652
+      ]
+    },
+    "HSE": {
+      "name": "Stilt houses",
+      "icon": "🛖",
+      "blurb": "Ordinary people lived in thatched wooden houses on stilts.",
+      "at": [
+        13.438,
+        103.87
+      ]
+    },
+    "TPR": {
+      "name": "Ta Prohm",
+      "icon": "🌳",
+      "blurb": "Jayavarman VII's temple for his mother, with an inscription listing 12,640 people who served it.",
+      "at": [
+        13.435,
+        103.889
+      ]
+    },
+    "PRK": {
+      "name": "Preah Khan",
+      "icon": "🛕",
+      "blurb": "The temple for his father, also a Buddhist university.",
+      "at": [
+        13.4625,
+        103.8714
+      ]
+    },
+    "BKG": {
+      "name": "Phnom Bakheng",
+      "icon": "⛰️",
+      "blurb": "The temple on a hill, centre of the first Angkor around 900.",
+      "at": [
+        13.4244,
+        103.8562
+      ]
+    },
+    "BTS": {
+      "name": "Banteay Kdei",
+      "icon": "🛕",
+      "blurb": "A Buddhist monastery temple.",
+      "at": [
+        13.43,
+        103.899
+      ]
+    },
+    "TKV": {
+      "name": "Ta Keo",
+      "icon": "🛕",
+      "blurb": "An unfinished temple-mountain of bare sandstone.",
+      "at": [
+        13.444,
+        103.876
+      ]
+    },
+    "NPN": {
+      "name": "Neak Pean",
+      "icon": "🪷",
+      "blurb": "A shrine on an island in a pool, whose waters were thought to heal.",
+      "at": [
+        13.462,
+        103.895
+      ]
+    },
+    "WBR": {
+      "name": "The West Baray",
+      "icon": "🌊",
+      "blurb": "A reservoir 8 kilometres long, dug in the 1000s.",
+      "at": [
+        13.444,
+        103.79
+      ]
+    },
+    "EBR": {
+      "name": "The East Baray",
+      "icon": "🌊",
+      "blurb": "The East Baray, already drying out.",
+      "at": [
+        13.445,
+        103.91
+      ]
+    },
+    "WMB": {
+      "name": "The West Mebon",
+      "icon": "🗿",
+      "blurb": "The island temple in the West Baray, where Zhou saw a bronze figure with water flowing from its navel.",
+      "at": [
+        13.445,
+        103.779
+      ]
+    },
+    "BTH": {
+      "name": "Bathing in the baray",
+      "icon": "🏊",
+      "blurb": "Everyone bathed in the pools several times a day, says Zhou, men and women together.",
+      "at": [
+        13.444,
+        103.8
+      ]
+    },
+    "SRS": {
+      "name": "Srah Srang",
+      "icon": "💧",
+      "blurb": "The Royal Bath, a pool with a stone landing.",
+      "at": [
+        13.431,
+        103.907
+      ]
+    },
+    "TSP": {
+      "name": "The Tonle Sap",
+      "icon": "🐟",
+      "blurb": "The great lake, swelling five times its size in the monsoon, full of fish.",
+      "at": [
+        13.2,
+        103.85
+      ]
+    },
+    "BSR": {
+      "name": "Banteay Srei",
+      "icon": "🌸",
+      "blurb": "A small temple of pink sandstone with the finest carvings at Angkor.",
+      "at": [
+        13.599,
+        103.963
+      ]
+    },
+    "KBS": {
+      "name": "Kbal Spean",
+      "icon": "💧",
+      "blurb": "A river with a thousand lingas carved into its bed.",
+      "at": [
+        13.677,
+        104.02
+      ]
+    },
+    "KLN": {
+      "name": "Phnom Kulen",
+      "icon": "⛰️",
+      "blurb": "The sacred mountain where Jayavarman II declared himself king of kings in 802.",
+      "at": [
+        13.55,
+        104.1
+      ]
+    },
+    "RLS": {
+      "name": "Roluos",
+      "icon": "🛕",
+      "blurb": "The first capital, with temples of the late 800s.",
+      "at": [
+        13.345,
+        103.973
+      ]
+    },
+    "BML": {
+      "name": "Beng Mealea",
+      "icon": "🌿",
+      "blurb": "A huge temple in the forest east of Angkor.",
+      "at": [
+        13.476,
+        104.239
+      ]
+    },
+    "FSH": {
+      "name": "The fishing villages",
+      "icon": "🛶",
+      "blurb": "Villages on the lake shore.",
+      "at": [
+        13.27,
+        103.85
+      ]
+    },
+    "PHN": {
+      "name": "Phnom Krom",
+      "icon": "⛰️",
+      "blurb": "A hilltop temple by the lake, where Zhou's boat arrived.",
+      "at": [
+        13.29,
+        103.81
+      ]
+    },
+    "$ELE": {
+      "name": "An elephant",
+      "icon": "🐘",
+      "blurb": "An elephant."
+    },
+    "$BOT": {
+      "name": "A boat",
+      "icon": "🛶",
+      "blurb": "A boat."
+    },
+    "$PLQ": {
+      "name": "A palanquin",
+      "icon": "🪑",
+      "blurb": "A palanquin."
+    }
+  }
+}

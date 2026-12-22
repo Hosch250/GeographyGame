@@ -12,6 +12,15 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
   const nextVisas = kids.length ? "; winning earns the next visas" : "";
   const parentNames = d.parents.map((q) => tour.byId[q].name);
 
+  if (d.kind === "region") {
+    return (
+      <div className="p-status open">
+        <h4>🗺️ A region</h4>
+        It groups the decks of the past set in its lands, and gives no visa. Every empire inside is open to start.
+      </div>
+    );
+  }
+
   switch (status) {
     case "planned": {
       const built = kids.filter((k) => !k.planned);
@@ -46,6 +55,11 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
         <div className="p-status open">
           <h4>🌍 Open to everyone</h4>
           Continents need no visa. Playing stamps your passport{nextVisas}.
+        </div>
+      ) : tour.isStart(d.id) ? (
+        <div className="p-status open">
+          <h4>⏳ Open to everyone</h4>
+          No deck of the past sits above it, so it needs no visa. Playing stamps your passport{nextVisas}.
         </div>
       ) : (
         <div className="p-status open">

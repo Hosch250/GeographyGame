@@ -1,0 +1,399 @@
+{
+  "deck": "babylon570",
+  "title": "Babylon",
+  "tiles": {
+    "ISH": {
+      "name": "The Ishtar Gate",
+      "icon": "🐉",
+      "blurb": "The double gate of blue glazed brick with rows of dragons and bulls, built by Nebuchadnezzar II.",
+      "at": [
+        32.5434,
+        44.4211
+      ]
+    },
+    "PRO": {
+      "name": "The Processional Way",
+      "icon": "🛣️",
+      "blurb": "The paved sacred road through the Ishtar Gate, walled with brick.",
+      "at": [
+        32.5425,
+        44.4214
+      ]
+    },
+    "LIO": {
+      "name": "The lion reliefs",
+      "icon": "🦁",
+      "blurb": "Some 120 glazed lions, the beast of Ishtar, lined the walls of the Processional Way.",
+      "at": [
+        32.543,
+        44.4215
+      ]
+    },
+    "AKT": {
+      "name": "The Akitu festival",
+      "icon": "🎉",
+      "blurb": "At the New Year the statue of Marduk was carried out along the Processional Way to the festival house, and the king's rule was renewed.",
+      "at": [
+        32.552,
+        44.425
+      ]
+    },
+    "NIN": {
+      "name": "Temple of Ninmakh",
+      "icon": "⛩️",
+      "blurb": "The mudbrick temple of the mother goddess Ninmakh, near the Ishtar Gate.",
+      "at": [
+        32.5415,
+        44.4222
+      ]
+    },
+    "SPL": {
+      "name": "The Southern Palace",
+      "icon": "🏰",
+      "blurb": "Nebuchadnezzar's main palace, a maze of courtyards by the Ishtar Gate.",
+      "at": [
+        32.543,
+        44.4195
+      ]
+    },
+    "THR": {
+      "name": "The throne room",
+      "icon": "👑",
+      "blurb": "The throne room's walls were glazed with palm trees and lions.",
+      "at": [
+        32.5425,
+        44.4195
+      ]
+    },
+    "NPL": {
+      "name": "The Northern Palace",
+      "icon": "🏰",
+      "blurb": "A second palace built just outside the inner wall.",
+      "at": [
+        32.545,
+        44.4195
+      ]
+    },
+    "HNG": {
+      "name": "The hanging gardens?",
+      "icon": "🌿",
+      "blurb": "Greek writers describe terraced gardens here. No Babylonian text mentions them; some think they were really at Nineveh.",
+      "at": [
+        32.5435,
+        44.4205
+      ]
+    },
+    "MUS": {
+      "name": "The palace museum of old statues",
+      "icon": "🗿",
+      "blurb": "Old statues and inscriptions from earlier kings were kept in the palace, perhaps the first museum.",
+      "at": [
+        32.5452,
+        44.419
+      ]
+    },
+    "AUD": {
+      "name": "An audience with Nebuchadnezzar",
+      "icon": "🤴",
+      "blurb": "Nebuchadnezzar II, who took Jerusalem in 587 BC, ruled for 43 years.",
+      "at": [
+        32.5426,
+        44.4197
+      ]
+    },
+    "ESG": {
+      "name": "The Esagila",
+      "icon": "⛩️",
+      "blurb": "The temple of Marduk, Babylon's god, 'the house whose top is lofty'.",
+      "at": [
+        32.5365,
+        44.421
+      ]
+    },
+    "MRD": {
+      "name": "The statue of Marduk",
+      "icon": "🗿",
+      "blurb": "Marduk's gold statue in his shrine. Herodotus heard it used over 20 tonnes of gold.",
+      "at": [
+        32.5366,
+        44.4211
+      ]
+    },
+    "ETM": {
+      "name": "Etemenanki, the ziggurat",
+      "icon": "🔺",
+      "blurb": "The seven-stage ziggurat, about 90 metres tall, remembered in the Bible as the Tower of Babel.",
+      "at": [
+        32.539,
+        44.4205
+      ]
+    },
+    "PRS": {
+      "name": "The priests' offerings",
+      "icon": "🍞",
+      "blurb": "Priests fed the gods twice a day with bread, beer, meat and fruit.",
+      "at": [
+        32.5363,
+        44.4213
+      ]
+    },
+    "STR": {
+      "name": "The astronomers' diaries",
+      "icon": "🌙",
+      "blurb": "Scholars recorded the night sky, weather, river levels and prices in diaries kept for centuries.",
+      "at": [
+        32.5368,
+        44.4215
+      ]
+    },
+    "DIV": {
+      "name": "A diviner reading omens",
+      "icon": "🐑",
+      "blurb": "Diviners read the future in a sheep's liver or the stars.",
+      "at": [
+        32.537,
+        44.4218
+      ]
+    },
+    "BRG": {
+      "name": "The Euphrates bridge",
+      "icon": "🌉",
+      "blurb": "A bridge on brick piers joined the two halves of the city across the river.",
+      "at": [
+        32.539,
+        44.4175
+      ]
+    },
+    "QAY": {
+      "name": "The river quays",
+      "icon": "⚓",
+      "blurb": "Boats unloaded grain, dates and timber along the river walls.",
+      "at": [
+        32.5375,
+        44.418
+      ]
+    },
+    "KAR": {
+      "name": "The karum market",
+      "icon": "🧺",
+      "blurb": "The karum, the quay market where merchants met.",
+      "at": [
+        32.538,
+        44.4185
+      ]
+    },
+    "BOT": {
+      "name": "Round reed boats",
+      "icon": "🛶",
+      "blurb": "Round boats of reed and hide, 'like a shield', floated goods downriver, says Herodotus.",
+      "at": [
+        32.537,
+        44.4175
+      ]
+    },
+    "EGB": {
+      "name": "The Egibi family bank",
+      "icon": "📜",
+      "blurb": "The Egibi family, Babylon's great business house, left thousands of tablets of loans, leases and sales.",
+      "at": [
+        32.54,
+        44.423
+      ]
+    },
+    "WAL": {
+      "name": "The river walls",
+      "icon": "🧱",
+      "blurb": "Walls of baked brick along both banks.",
+      "at": [
+        32.541,
+        44.418
+      ]
+    },
+    "MRK": {
+      "name": "The Merkes houses",
+      "icon": "🏘️",
+      "blurb": "The Merkes quarter of courtyard houses, the best-excavated part of the city.",
+      "at": [
+        32.54,
+        44.4235
+      ]
+    },
+    "SCR": {
+      "name": "A scribal school",
+      "icon": "✍️",
+      "blurb": "Boys learned cuneiform by copying signs and old texts on clay.",
+      "at": [
+        32.5395,
+        44.424
+      ]
+    },
+    "TAV": {
+      "name": "A beer house",
+      "icon": "🍺",
+      "blurb": "Beer was drunk through straws from a shared jar.",
+      "at": [
+        32.5405,
+        44.424
+      ]
+    },
+    "JUD": {
+      "name": "The Judean exiles",
+      "icon": "📜",
+      "blurb": "Exiles from Judah lived in and around Babylon. Ration tablets name their captive king Jehoiachin.",
+      "at": [
+        32.541,
+        44.4245
+      ]
+    },
+    "AKD": {
+      "name": "The Ishtar temple of Akkad",
+      "icon": "⛩️",
+      "blurb": "A temple to Ishtar of Akkad in the Merkes quarter.",
+      "at": [
+        32.541,
+        44.423
+      ]
+    },
+    "BRK": {
+      "name": "Brickmakers stamping the king's name",
+      "icon": "🧱",
+      "blurb": "Millions of bricks were stamped with Nebuchadnezzar's name and titles.",
+      "at": [
+        32.538,
+        44.426
+      ]
+    },
+    "INW": {
+      "name": "The inner walls",
+      "icon": "🧱",
+      "blurb": "The double inner wall around the old city.",
+      "at": [
+        32.545,
+        44.425
+      ]
+    },
+    "OTW": {
+      "name": "The outer walls",
+      "icon": "🧱",
+      "blurb": "Nebuchadnezzar's outer wall on the east bank, wide enough for chariots on top, said the Greeks.",
+      "at": [
+        32.555,
+        44.435
+      ]
+    },
+    "MOA": {
+      "name": "The moat",
+      "icon": "💧",
+      "blurb": "A moat fed by the Euphrates ran outside the walls.",
+      "at": [
+        32.546,
+        44.426
+      ]
+    },
+    "SUM": {
+      "name": "The summer palace",
+      "icon": "🏰",
+      "blurb": "A palace at the northern tip of the outer walls, the mound of Babil today.",
+      "at": [
+        32.556,
+        44.429
+      ]
+    },
+    "GTE": {
+      "name": "The Enlil gate",
+      "icon": "🚪",
+      "blurb": "One of the eight gates of the inner city.",
+      "at": [
+        32.535,
+        44.426
+      ]
+    },
+    "BOR": {
+      "name": "Borsippa's ziggurat",
+      "icon": "🔺",
+      "blurb": "Babylon's sister city, with the temple of Nabu, god of writing, and its own ziggurat.",
+      "at": [
+        32.392,
+        44.341
+      ]
+    },
+    "KSH": {
+      "name": "Kish",
+      "icon": "🏛️",
+      "blurb": "One of Mesopotamia's oldest cities, where kingship first came down from heaven.",
+      "at": [
+        32.54,
+        44.6
+      ]
+    },
+    "SIP": {
+      "name": "Sippar",
+      "icon": "☀️",
+      "blurb": "The city of the sun god Shamash, with a temple library.",
+      "at": [
+        33.058,
+        44.252
+      ]
+    },
+    "NIP": {
+      "name": "Nippur",
+      "icon": "⛩️",
+      "blurb": "The holy city of Enlil, chief of the gods.",
+      "at": [
+        32.127,
+        45.234
+      ]
+    },
+    "CUT": {
+      "name": "Kutha",
+      "icon": "🏛️",
+      "blurb": "The city of Nergal, god of the underworld.",
+      "at": [
+        32.755,
+        44.612
+      ]
+    },
+    "MED": {
+      "name": "The Median Wall",
+      "icon": "🧱",
+      "blurb": "Nebuchadnezzar's wall between the rivers, against attack from the north.",
+      "at": [
+        33.2,
+        44.05
+      ]
+    },
+    "CNL": {
+      "name": "The royal canal",
+      "icon": "🌊",
+      "blurb": "Canals joined the Euphrates and Tigris and watered the fields.",
+      "at": [
+        32.8,
+        44.3
+      ]
+    },
+    "DTE": {
+      "name": "The date groves",
+      "icon": "🌴",
+      "blurb": "Date palms grew everywhere, giving fruit, syrup, wood and fibre.",
+      "at": [
+        32.5,
+        44.4
+      ]
+    },
+    "$BOT": {
+      "name": "A river boat",
+      "icon": "⛵",
+      "blurb": "A boat on the Euphrates or the canals."
+    },
+    "$DNK": {
+      "name": "A donkey",
+      "icon": "🫏",
+      "blurb": "Donkeys carried most loads on land."
+    },
+    "$CHR": {
+      "name": "A chariot",
+      "icon": "🏹",
+      "blurb": "A two-wheeled war chariot."
+    }
+  }
+}

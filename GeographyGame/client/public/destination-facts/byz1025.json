@@ -1,0 +1,282 @@
+{
+  "deck": "byz1025",
+  "title": "Byzantine Empire",
+  "tiles": {
+    "TRK": {
+      "name": "Thrace",
+      "icon": "",
+      "blurb": "Capital: Constantinople.",
+      "today": "European Turkey"
+    },
+    "MKE": {
+      "name": "Macedonia",
+      "icon": "",
+      "blurb": "Capital: Adrianople.",
+      "today": "South-eastern Bulgaria and Edirne"
+    },
+    "STR": {
+      "name": "Strymon",
+      "icon": "",
+      "blurb": "Capital: Serres.",
+      "today": "Eastern Greek Macedonia"
+    },
+    "TSA": {
+      "name": "Thessalonica",
+      "icon": "",
+      "blurb": "Capital: Thessalonica.",
+      "today": "Central Greek Macedonia"
+    },
+    "BUL": {
+      "name": "Bulgaria",
+      "icon": "",
+      "blurb": "Capital: Skopje.",
+      "today": "North Macedonia, western Bulgaria and southern Serbia"
+    },
+    "PRS": {
+      "name": "Paristrion",
+      "icon": "",
+      "blurb": "Capital: Dorostolon.",
+      "today": "North-eastern Bulgaria and Dobruja"
+    },
+    "SIR": {
+      "name": "Sirmium",
+      "icon": "",
+      "blurb": "Capital: Sirmium.",
+      "today": "Northern Serbia"
+    },
+    "DRA": {
+      "name": "Dyrrhachium",
+      "icon": "",
+      "blurb": "Capital: Dyrrhachium.",
+      "today": "Central Albania"
+    },
+    "NIK": {
+      "name": "Nikopolis",
+      "icon": "",
+      "blurb": "Capital: Naupaktos.",
+      "today": "Epirus and Aetolia"
+    },
+    "HLL": {
+      "name": "Hellas",
+      "icon": "",
+      "blurb": "Capital: Thebes.",
+      "today": "Central Greece and Thessaly"
+    },
+    "PEL": {
+      "name": "Peloponnese",
+      "icon": "",
+      "blurb": "Capital: Corinth.",
+      "today": "The Peloponnese"
+    },
+    "KEF": {
+      "name": "Kephallenia",
+      "icon": "",
+      "blurb": "Capital: Kephallenia.",
+      "today": "The Ionian Islands"
+    },
+    "DLM": {
+      "name": "Dalmatia",
+      "icon": "",
+      "blurb": "Capital: Zara.",
+      "today": "The Dalmatian coast towns, Croatia"
+    },
+    "CHS": {
+      "name": "Cherson",
+      "icon": "",
+      "blurb": "Capital: Cherson.",
+      "today": "South-western Crimea"
+    },
+    "LGB": {
+      "name": "Longobardia",
+      "icon": "",
+      "blurb": "Capital: Bari.",
+      "today": "Apulia"
+    },
+    "CLB": {
+      "name": "Calabria",
+      "icon": "",
+      "blurb": "Capital: Reggio.",
+      "today": "Calabria"
+    },
+    "CRT": {
+      "name": "Crete",
+      "icon": "",
+      "blurb": "Capital: Chandax.",
+      "today": "Crete"
+    },
+    "CPS": {
+      "name": "Cyprus",
+      "icon": "",
+      "blurb": "Capital: Nicosia.",
+      "today": "Cyprus"
+    },
+    "SAM": {
+      "name": "Samos",
+      "icon": "",
+      "blurb": "Capital: Smyrna.",
+      "today": "Samos and the coast round İzmir"
+    },
+    "AGE": {
+      "name": "Aegean Sea",
+      "icon": "",
+      "blurb": "Capital: Mytilene.",
+      "today": "Lesbos, Chios, Lemnos and the Dardanelles"
+    },
+    "OPT": {
+      "name": "Optimatoi",
+      "icon": "",
+      "blurb": "Capital: Nicomedia.",
+      "today": "İzmit and Kocaeli"
+    },
+    "OPS": {
+      "name": "Opsikion",
+      "icon": "",
+      "blurb": "Capital: Nicaea.",
+      "today": "Bursa and İznik"
+    },
+    "BUK": {
+      "name": "Boukellarion",
+      "icon": "",
+      "blurb": "Capital: Ancyra.",
+      "today": "Ankara and Bolu"
+    },
+    "PAP": {
+      "name": "Paphlagonia",
+      "icon": "",
+      "blurb": "Capital: Gangra.",
+      "today": "Kastamonu and Sinop"
+    },
+    "ARK": {
+      "name": "Armeniakon",
+      "icon": "",
+      "blurb": "Capital: Amaseia.",
+      "today": "Amasya and Samsun"
+    },
+    "CLD": {
+      "name": "Chaldia",
+      "icon": "",
+      "blurb": "Capital: Trebizond.",
+      "today": "Trabzon"
+    },
+    "KOL": {
+      "name": "Koloneia",
+      "icon": "",
+      "blurb": "Capital: Koloneia.",
+      "today": "Şebinkarahisar"
+    },
+    "CHR": {
+      "name": "Charsianon",
+      "icon": "",
+      "blurb": "Capital: Caesarea.",
+      "today": "Kayseri and Yozgat"
+    },
+    "CPD": {
+      "name": "Cappadocia",
+      "icon": "",
+      "blurb": "Capital: Koron.",
+      "today": "Niğde and Aksaray"
+    },
+    "ANT": {
+      "name": "Anatolikon",
+      "icon": "",
+      "blurb": "Capital: Amorion.",
+      "today": "Afyon and Konya"
+    },
+    "THK": {
+      "name": "Thrakesion",
+      "icon": "",
+      "blurb": "Capital: Ephesus.",
+      "today": "Western Turkey"
+    },
+    "KIB": {
+      "name": "Kibyrrhaiotai",
+      "icon": "",
+      "blurb": "Capital: Attaleia.",
+      "today": "Antalya"
+    },
+    "SEL": {
+      "name": "Seleukeia",
+      "icon": "",
+      "blurb": "Capital: Seleukeia.",
+      "today": "Silifke"
+    },
+    "TAR": {
+      "name": "Tarsus",
+      "icon": "",
+      "blurb": "Capital: Tarsus.",
+      "today": "Cilicia, round Adana"
+    },
+    "ANC": {
+      "name": "Antioch",
+      "icon": "",
+      "blurb": "Capital: Antioch.",
+      "today": "Hatay"
+    },
+    "LYK": {
+      "name": "Lykandos",
+      "icon": "",
+      "blurb": "Capital: Lykandos.",
+      "today": "Elbistan"
+    },
+    "MLN": {
+      "name": "Melitene",
+      "icon": "",
+      "blurb": "Capital: Melitene.",
+      "today": "Malatya"
+    },
+    "MSP": {
+      "name": "Mesopotamia",
+      "icon": "",
+      "blurb": "Capital: Kamacha.",
+      "today": "Erzincan"
+    },
+    "TRN": {
+      "name": "Taron",
+      "icon": "",
+      "blurb": "Capital: Mush.",
+      "today": "Muş"
+    },
+    "IBR": {
+      "name": "Iberia",
+      "icon": "",
+      "blurb": "Capital: Theodosiopolis.",
+      "today": "Erzurum and Tao"
+    },
+    "VAS": {
+      "name": "Vaspurakan",
+      "icon": "",
+      "blurb": "Capital: Van.",
+      "today": "Van, annexed in 1021"
+    },
+    "$AEG": {
+      "name": "Aegean Sea",
+      "icon": "",
+      "blurb": "Links 10 places."
+    },
+    "$MED": {
+      "name": "Mediterranean Sea",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$ION": {
+      "name": "Ionian and Adriatic",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$BLK": {
+      "name": "Black Sea",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$DAN": {
+      "name": "Danube",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$EGN": {
+      "name": "Via Egnatia",
+      "icon": "",
+      "blurb": "Links 6 places."
+    }
+  }
+}

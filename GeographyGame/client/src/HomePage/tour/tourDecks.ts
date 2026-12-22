@@ -12,13 +12,14 @@ export type TourDeckLook = {
 };
 
 /** The planned waves: the full fix, filling the map, covering the world, and the trails and journeys. */
-export type PlanWave = "full" | "more" | "world" | "deep";
+export type PlanWave = "full" | "more" | "world" | "deep" | "past";
 
 export const PLAN_WAVES: Record<PlanWave, string> = {
   full: "the full fix",
   more: "filling the map",
   world: "covering the world",
   deep: "trails and journeys",
+  past: "the history decks",
 };
 
 /** The continents, by tour id, in the order the tree shows them (Europe next to Asia, with Istanbul between). */

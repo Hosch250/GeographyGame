@@ -1,0 +1,334 @@
+{
+  "deck": "grandtour1770",
+  "title": "The Grand Tour",
+  "tiles": {
+    "VRS": {
+      "name": "Versailles",
+      "icon": "👑",
+      "blurb": "Tourists watched Louis XV dine in public.",
+      "today": "Versailles, France",
+      "src": "Black, The British Abroad"
+    },
+    "LVR": {
+      "name": "The Louvre salons",
+      "icon": "🖼️",
+      "blurb": "The Salon, a great art show held at the Louvre every other year.",
+      "today": "Paris, France",
+      "src": "Crow, Painters and Public Life in Eighteenth-Century Paris"
+    },
+    "SLN": {
+      "name": "A literary salon",
+      "icon": "🗣️",
+      "blurb": "Hostesses like Madame Geoffrin gathered writers and philosophers.",
+      "today": "Paris, France",
+      "src": "Black, The British Abroad"
+    },
+    "OPR": {
+      "name": "The Opéra",
+      "icon": "🎭",
+      "blurb": "The Opéra reopened in a new hall at the Palais-Royal in 1770.",
+      "today": "Paris, France",
+      "src": "Black, The British Abroad"
+    },
+    "DNC": {
+      "name": "Dancing and fencing lessons",
+      "icon": "🤺",
+      "blurb": "Young men took lessons in dancing, fencing and riding.",
+      "today": "Paris, France",
+      "src": "Black, The British Abroad"
+    },
+    "PRY": {
+      "name": "The Palais-Royal",
+      "icon": "🌳",
+      "blurb": "The duke of Orléans's palace and gardens. Its shopping arcades came in the 1780s.",
+      "today": "Paris, France",
+      "src": "Black, The British Abroad"
+    },
+    "TLR": {
+      "name": "A new suit from the tailor",
+      "icon": "👔",
+      "blurb": "Smollett grumbled that the first thing an Englishman in Paris had to do was buy French clothes.",
+      "today": "Paris, France",
+      "src": "Smollett, Travels through France and Italy"
+    },
+    "NDM": {
+      "name": "Notre-Dame",
+      "icon": "⛪",
+      "blurb": "The Gothic cathedral.",
+      "today": "Paris, France",
+      "src": "Black, The British Abroad"
+    },
+    "CHR": {
+      "name": "The Lyon diligence",
+      "icon": "🛞",
+      "blurb": "The coach south to Lyon and the Alps.",
+      "today": "Paris, France",
+      "src": "Black, The British Abroad"
+    },
+    "CAL": {
+      "name": "The Calais coach",
+      "icon": "🛞",
+      "blurb": "Travellers from Dover landed at Calais and bought or hired a chaise.",
+      "today": "Calais, France",
+      "src": "Sterne, A Sentimental Journey"
+    },
+    "CRN": {
+      "name": "Carnival masks",
+      "icon": "🎭",
+      "blurb": "Carnival ran for months, everyone masked.",
+      "today": "Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "SMK": {
+      "name": "St Mark's",
+      "icon": "⛪",
+      "blurb": "The basilica and its square, the drawing room of Europe.",
+      "today": "Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "RDT": {
+      "name": "The Ridotto gaming house",
+      "icon": "🎲",
+      "blurb": "The state gaming house, where masked nobles kept the bank. It closed in 1774.",
+      "today": "Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "CNL": {
+      "name": "Canaletto's studio",
+      "icon": "🖼️",
+      "blurb": "Canaletto's views were the Grand Tourist's favourite souvenir. He had died in 1768; Guardi painted on.",
+      "today": "Venice, Italy",
+      "src": "Links, Canaletto"
+    },
+    "GND": {
+      "name": "A gondola",
+      "icon": "🛶",
+      "blurb": "The black gondola.",
+      "today": "Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "PSP": {
+      "name": "The Doge marries the sea",
+      "icon": "💍",
+      "blurb": "On Ascension Day the doge threw a ring into the sea from his gilded barge.",
+      "today": "Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "OSP": {
+      "name": "The Pietà orphan musicians",
+      "icon": "🎻",
+      "blurb": "Orphan girls at the Pietà gave famous concerts. Charles Burney heard them in 1770.",
+      "today": "Venice, Italy",
+      "src": "Burney, The Present State of Music in France and Italy"
+    },
+    "MRN": {
+      "name": "Murano glass",
+      "icon": "🫙",
+      "blurb": "The glassmaking island.",
+      "today": "Murano, Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "LDO": {
+      "name": "The Lido",
+      "icon": "🏖️",
+      "blurb": "The sandbar between the lagoon and the sea.",
+      "today": "Lido, Venice, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "FSN": {
+      "name": "Fusina",
+      "icon": "⛵",
+      "blurb": "Boats from Padua along the Brenta ended here.",
+      "today": "Fusina, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "CLS": {
+      "name": "The Colosseum",
+      "icon": "🏟️",
+      "blurb": "The Colosseum, overgrown, with Stations of the Cross inside.",
+      "today": "Rome, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "FRM": {
+      "name": "The Forum, the Campo Vaccino",
+      "icon": "🐄",
+      "blurb": "The Forum was half buried and used as a cattle market, the \"cow field\".",
+      "today": "Rome, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "VAT": {
+      "name": "The Vatican",
+      "icon": "🎶",
+      "blurb": "Mozart, aged 14, heard Allegri's secret Miserere in the Sistine Chapel in April 1770 and wrote it out from memory.",
+      "today": "Vatican City",
+      "src": "Leopold Mozart's letter of 14 April 1770"
+    },
+    "SPS": {
+      "name": "The Spanish Steps",
+      "icon": "🪜",
+      "blurb": "The square below was the English quarter.",
+      "today": "Rome, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "BTN": {
+      "name": "Sitting for Batoni",
+      "icon": "🖌️",
+      "blurb": "Pompeo Batoni painted tourists posed among ruins.",
+      "today": "Rome, Italy",
+      "src": "Bowron, Pompeo Batoni"
+    },
+    "PRN": {
+      "name": "Piranesi's prints",
+      "icon": "🖼️",
+      "blurb": "Piranesi's dramatic etchings of Rome sold to every tourist.",
+      "today": "Rome, Italy",
+      "src": "Wilton-Ely, Piranesi"
+    },
+    "CFC": {
+      "name": "The Caffè Greco",
+      "icon": "☕",
+      "blurb": "A café near the Spanish Steps, opened in 1760, haunt of artists.",
+      "today": "Rome, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "CAP": {
+      "name": "The Capitoline statues",
+      "icon": "🗿",
+      "blurb": "The Capitoline Museum, opened to the public in 1734.",
+      "today": "Rome, Italy",
+      "src": "Haskell & Penny, Taste and the Antique"
+    },
+    "PDP": {
+      "name": "Porta del Popolo",
+      "icon": "🚪",
+      "blurb": "The north gate, where travellers from Florence entered Rome.",
+      "today": "Rome, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "APP": {
+      "name": "The Via Appia",
+      "icon": "🛣️",
+      "blurb": "The road south to Naples, lined with tombs.",
+      "today": "Rome, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "VSV": {
+      "name": "Climbing Vesuvius",
+      "icon": "🌋",
+      "blurb": "The volcano was active. Tourists climbed it with guides.",
+      "today": "Vesuvius, Italy",
+      "src": "Hamilton, Campi Phlegraei"
+    },
+    "PMP": {
+      "name": "The Pompeii digs",
+      "icon": "⛏️",
+      "blurb": "Excavated since 1748, but most of the city was still buried.",
+      "today": "Pompei, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "HRC": {
+      "name": "Herculaneum",
+      "icon": "🏛️",
+      "blurb": "Visitors went down tunnels by torchlight to see a buried theatre.",
+      "today": "Ercolano, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "HAM": {
+      "name": "Sir William Hamilton's collection",
+      "icon": "🏺",
+      "blurb": "The British envoy Sir William Hamilton collected Greek vases and studied the volcano.",
+      "today": "Naples, Italy",
+      "src": "Jenkins & Sloan, Vases and Volcanoes"
+    },
+    "SCR": {
+      "name": "The San Carlo opera",
+      "icon": "🎭",
+      "blurb": "The great opera house of 1737.",
+      "today": "Naples, Italy",
+      "src": "Burney, The Present State of Music in France and Italy"
+    },
+    "PSL": {
+      "name": "Posillipo",
+      "icon": "🌊",
+      "blurb": "The villa-lined hill on the bay.",
+      "today": "Naples, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "VRG": {
+      "name": "Virgil's tomb",
+      "icon": "📜",
+      "blurb": "A Roman tomb visited as the poet Virgil's.",
+      "today": "Naples, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "CPR": {
+      "name": "Capri",
+      "icon": "🏝️",
+      "blurb": "The island of the emperor Tiberius.",
+      "today": "Capri, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "MOL": {
+      "name": "The Molo",
+      "icon": "⚓",
+      "blurb": "The harbour mole.",
+      "today": "Naples, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "CHI": {
+      "name": "Chiaia",
+      "icon": "🌳",
+      "blurb": "The seafront where society promenaded.",
+      "today": "Naples, Italy",
+      "src": "Black, The British Abroad"
+    },
+    "$MCN": {
+      "name": "Carried over Mont Cenis",
+      "icon": "🏔️",
+      "blurb": "Porters carried travellers over the pass in chairs, and their dismantled carriages on mules.",
+      "src": "Black, The British Abroad"
+    },
+    "$BRN": {
+      "name": "Over the Brenner",
+      "icon": "⛰️",
+      "blurb": "The pass from Germany into Italy.",
+      "src": "Black, The British Abroad"
+    },
+    "$BLG": {
+      "name": "By Bologna and Florence",
+      "icon": "🛞",
+      "blurb": "By Bologna and over the Apennines to Florence.",
+      "src": "Black, The British Abroad"
+    },
+    "$LRT": {
+      "name": "By Loreto",
+      "icon": "⛪",
+      "blurb": "By the shrine of the Holy House at Loreto.",
+      "src": "Black, The British Abroad"
+    },
+    "$PNT": {
+      "name": "Across the Pontine Marshes",
+      "icon": "🦟",
+      "blurb": "The road south crossed marshes feared for fever.",
+      "src": "Black, The British Abroad"
+    },
+    "$FLC": {
+      "name": "A felucca down the coast",
+      "icon": "⛵",
+      "blurb": "A small sailing boat down the coast.",
+      "src": "Black, The British Abroad"
+    },
+    "~SNO": {
+      "name": "Snow on the pass",
+      "icon": "❄️",
+      "blurb": "Snow on the Alpine passes. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Black, The British Abroad"
+    },
+    "~MAL": {
+      "name": "Malaria season",
+      "icon": "🦟",
+      "blurb": "Summer fever made Rome and the marshes dangerous. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Black, The British Abroad"
+    }
+  }
+}

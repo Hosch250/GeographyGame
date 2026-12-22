@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import FeedbackLink from "../../feedback/FeedbackLink";
-import type { TourMode } from "../tour/model";
+import type { Era, TourMode } from "../tour/model";
 import NewPlayerNudge from "./NewPlayerNudge";
 
 const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
@@ -14,12 +14,25 @@ const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
   },
 };
 
+/** The past (design/historical-geography.md): its own tree, which takes no visas from today's decks. */
+const THEN_HEADINGS: Record<TourMode, { title: string; lead: string }> = {
+  tour: {
+    title: "The Grand Tour, in the past.",
+    lead: "Decks set in one year of the past: empires as they were, old cities, trails and journeys. Today's visas don't count here. Every empire, and every deck with no empire above it, is open to start; a win on an empire opens the decks inside it.",
+  },
+  free: {
+    title: "Free play, in the past.",
+    lead: "Every deck of the past is open and anyone can join. Free play games don't earn passport stamps, visas or achievements. 2 to 4 players.",
+  },
+};
+
 /** The home page's title and lead for the mode, with links to the guide, the atlas and to send feedback. */
-export default function HomeHeading({ mode }: { mode: TourMode }) {
+export default function HomeHeading({ mode, era = "now" }: { mode: TourMode; era?: Era }) {
+  const heading = (era === "then" ? THEN_HEADINGS : HEADINGS)[mode];
   return (
     <>
       <div className="start-head">
-        <h1>{HEADINGS[mode].title}</h1>
+        <h1>{heading.title}</h1>
         <div className="start-links">
           <Link to="/guide" className="atlas-link" title="How to play: the goal, a turn and the kinds of deck.">
             📖 How to play
@@ -30,7 +43,7 @@ export default function HomeHeading({ mode }: { mode: TourMode }) {
           <FeedbackLink className="atlas-link" />
         </div>
       </div>
-      <p className="lead">{HEADINGS[mode].lead}</p>
+      <p className="lead">{heading.lead}</p>
       <NewPlayerNudge />
     </>
   );

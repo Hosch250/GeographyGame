@@ -1,0 +1,399 @@
+{
+  "deck": "istanbul1683",
+  "title": "Istanbul",
+  "tiles": {
+    "TOP": {
+      "name": "Topkapı Palace",
+      "icon": "🏰",
+      "blurb": "The sultans' palace on the point above the Bosphorus, a maze of courts, kiosks and gardens.",
+      "at": [
+        41.0115,
+        28.9833
+      ]
+    },
+    "DVN": {
+      "name": "The Imperial Council",
+      "icon": "🏛️",
+      "blurb": "The council chamber where the grand vizier met ministers, while the sultan could listen unseen behind a grille.",
+      "at": [
+        41.011,
+        28.9835
+      ]
+    },
+    "HRM": {
+      "name": "The harem",
+      "icon": "🔒",
+      "blurb": "The sultan's private household, ruled by his mother, the valide sultan.",
+      "at": [
+        41.012,
+        28.984
+      ]
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💎",
+      "blurb": "Jewelled thrones, daggers and gifts from ambassadors.",
+      "at": [
+        41.0112,
+        28.9845
+      ]
+    },
+    "KTC": {
+      "name": "The palace kitchens",
+      "icon": "🍲",
+      "blurb": "Ten great kitchens fed thousands every day, with a famous collection of Chinese porcelain.",
+      "at": [
+        41.0108,
+        28.9845
+      ]
+    },
+    "JAN": {
+      "name": "Janissary pay day",
+      "icon": "💰",
+      "blurb": "On pay day the Janissaries rushed for their pilaf. Overturning the pots signalled revolt.",
+      "at": [
+        41.0105,
+        28.9828
+      ]
+    },
+    "HAS": {
+      "name": "Hagia Sophia mosque",
+      "icon": "🕌",
+      "blurb": "Justinian's church, a mosque since 1453, with minarets added by Sinan.",
+      "at": [
+        41.0086,
+        28.9802
+      ]
+    },
+    "BLU": {
+      "name": "The Blue Mosque",
+      "icon": "🕌",
+      "blurb": "Sultan Ahmed's mosque of 1616, with six minarets and blue Iznik tiles inside.",
+      "at": [
+        41.0054,
+        28.9768
+      ]
+    },
+    "HIP": {
+      "name": "The At Meydanı",
+      "icon": "🏇",
+      "blurb": "The old hippodrome, now the Horse Square, for festivals and executions.",
+      "at": [
+        41.006,
+        28.975
+      ]
+    },
+    "CIS": {
+      "name": "The Basilica Cistern",
+      "icon": "💧",
+      "blurb": "Justinian's cistern, forgotten until a Frenchman heard of people fishing through their floors in 1545.",
+      "at": [
+        41.0084,
+        28.9779
+      ]
+    },
+    "IBP": {
+      "name": "Ibrahim Pasha's palace",
+      "icon": "🏰",
+      "blurb": "The palace of Süleyman's grand vizier Ibrahim, executed in 1536.",
+      "at": [
+        41.0063,
+        28.9745
+      ]
+    },
+    "GBZ": {
+      "name": "The Grand Bazaar",
+      "icon": "🧺",
+      "blurb": "Thousands of shops under domed streets.",
+      "at": [
+        41.0107,
+        28.9681
+      ]
+    },
+    "SPB": {
+      "name": "The Spice Bazaar",
+      "icon": "🌶️",
+      "blurb": "The Egyptian Bazaar, finished in 1664, its rent paying for the New Mosque.",
+      "at": [
+        41.0165,
+        28.9707
+      ]
+    },
+    "BDS": {
+      "name": "The Bedesten",
+      "icon": "🔐",
+      "blurb": "The locked hall at the bazaar's heart where jewels and fine goods were stored.",
+      "at": [
+        41.0103,
+        28.9685
+      ]
+    },
+    "HAN": {
+      "name": "The Büyük Valide Han",
+      "icon": "🏨",
+      "blurb": "The great merchants' inn built in 1651 by the sultan's mother.",
+      "at": [
+        41.013,
+        28.969
+      ]
+    },
+    "SLV": {
+      "name": "The slave market",
+      "icon": "⛓️",
+      "blurb": "Captives from war and raids were sold here.",
+      "at": [
+        41.01,
+        28.97
+      ]
+    },
+    "GLD": {
+      "name": "Goldsmiths",
+      "icon": "💍",
+      "blurb": "The goldsmiths' street in the bazaar.",
+      "at": [
+        41.0108,
+        28.9678
+      ]
+    },
+    "SLM": {
+      "name": "The Süleymaniye",
+      "icon": "🕌",
+      "blurb": "Sinan's mosque for Süleyman the Magnificent, crowning the city's third hill.",
+      "at": [
+        41.0162,
+        28.9639
+      ]
+    },
+    "RUS": {
+      "name": "Rüstem Pasha's tiles",
+      "icon": "🎨",
+      "blurb": "A small mosque above the market, covered inside with Iznik tiles of tulips and carnations.",
+      "at": [
+        41.0175,
+        28.9692
+      ]
+    },
+    "SHZ": {
+      "name": "The Şehzade mosque",
+      "icon": "🕌",
+      "blurb": "Sinan's first great mosque, for Süleyman's dead son.",
+      "at": [
+        41.0137,
+        28.957
+      ]
+    },
+    "FTH": {
+      "name": "The Fatih mosque",
+      "icon": "🕌",
+      "blurb": "The mosque of the conqueror Mehmed II, on the site of the Holy Apostles.",
+      "at": [
+        41.0195,
+        28.9497
+      ]
+    },
+    "MDR": {
+      "name": "A madrasa",
+      "icon": "🎓",
+      "blurb": "Schools of Islamic law around the great mosques.",
+      "at": [
+        41.0158,
+        28.963
+      ]
+    },
+    "IMR": {
+      "name": "An imaret soup kitchen",
+      "icon": "🥣",
+      "blurb": "Mosque kitchens gave free soup and bread to students and the poor.",
+      "at": [
+        41.0165,
+        28.9645
+      ]
+    },
+    "COF": {
+      "name": "A coffeehouse",
+      "icon": "☕",
+      "blurb": "Coffeehouses, banned on and off by worried sultans, were where the city talked.",
+      "at": [
+        41.011,
+        28.97
+      ]
+    },
+    "KRG": {
+      "name": "Karagöz shadow puppets",
+      "icon": "🎭",
+      "blurb": "Shadow plays of the clown Karagöz and his friend Hacivat.",
+      "at": [
+        41.012,
+        28.96
+      ]
+    },
+    "HMM": {
+      "name": "A hammam",
+      "icon": "♨️",
+      "blurb": "Sinan's bathhouse at Çemberlitaş, built in 1584.",
+      "at": [
+        41.0083,
+        28.9718
+      ]
+    },
+    "WHR": {
+      "name": "Whirling dervishes at Galata",
+      "icon": "🌀",
+      "blurb": "The Mevlevi dervishes' lodge in Galata, where they turned to music.",
+      "at": [
+        41.028,
+        28.974
+      ]
+    },
+    "MHT": {
+      "name": "The mehter band",
+      "icon": "🥁",
+      "blurb": "The Janissary military band of drums, cymbals and shrill pipes.",
+      "at": [
+        41.01,
+        28.975
+      ]
+    },
+    "TUL": {
+      "name": "A tulip garden",
+      "icon": "🌷",
+      "blurb": "Tulips, a passion of the Ottoman court long before the Dutch.",
+      "at": [
+        41.013,
+        28.983
+      ]
+    },
+    "GLT": {
+      "name": "The Galata Tower",
+      "icon": "🗼",
+      "blurb": "The old Genoese tower, now a fire lookout.",
+      "at": [
+        41.0256,
+        28.9741
+      ]
+    },
+    "PER": {
+      "name": "The ambassadors' Pera",
+      "icon": "🏛️",
+      "blurb": "The hill above Galata where foreign ambassadors lived.",
+      "at": [
+        41.033,
+        28.977
+      ]
+    },
+    "TPH": {
+      "name": "The Tophane cannon foundry",
+      "icon": "💣",
+      "blurb": "The cannon foundry, which cast the guns that went to Vienna.",
+      "at": [
+        41.0265,
+        28.982
+      ]
+    },
+    "ARS": {
+      "name": "The arsenal",
+      "icon": "⚓",
+      "blurb": "The imperial naval dockyard on the Golden Horn.",
+      "at": [
+        41.031,
+        28.964
+      ]
+    },
+    "HRN": {
+      "name": "The Golden Horn",
+      "icon": "⛵",
+      "blurb": "The harbour, crowded with caïques and galleys.",
+      "at": [
+        41.025,
+        28.96
+      ]
+    },
+    "USK": {
+      "name": "Üsküdar",
+      "icon": "🕌",
+      "blurb": "The Asian shore, starting point of the caravans and the army's march east.",
+      "at": [
+        41.026,
+        29.015
+      ]
+    },
+    "EYP": {
+      "name": "Eyüp",
+      "icon": "🕌",
+      "blurb": "The shrine of the Prophet's companion Ayyub, where new sultans were girded with a sword.",
+      "at": [
+        41.048,
+        28.934
+      ]
+    },
+    "RUM": {
+      "name": "Rumeli Hisarı",
+      "icon": "🏰",
+      "blurb": "Mehmed II's fortress on the Bosphorus, built in 1452 to choke the city.",
+      "at": [
+        41.0847,
+        29.0567
+      ]
+    },
+    "BLG": {
+      "name": "The Belgrade forest",
+      "icon": "🌲",
+      "blurb": "The forest of reservoirs that fed the city's aqueducts.",
+      "at": [
+        41.18,
+        28.97
+      ]
+    },
+    "PRN": {
+      "name": "The Princes' Islands",
+      "icon": "🏝️",
+      "blurb": "Islands with Greek monasteries.",
+      "at": [
+        40.858,
+        29.12
+      ]
+    },
+    "SWT": {
+      "name": "The Sweet Waters of Asia",
+      "icon": "🏞️",
+      "blurb": "A meadow by a stream on the Asian shore, for picnics.",
+      "at": [
+        41.084,
+        29.065
+      ]
+    },
+    "EDR": {
+      "name": "Edirne",
+      "icon": "🕌",
+      "blurb": "The old capital, where Sultan Mehmed IV preferred to live and hunt. Sinan's masterpiece stands there.",
+      "at": [
+        41.677,
+        26.556
+      ]
+    },
+    "YDK": {
+      "name": "Yedikule",
+      "icon": "🏰",
+      "blurb": "The fortress of Seven Towers at the Golden Gate, a state prison.",
+      "at": [
+        40.9935,
+        28.9225
+      ]
+    },
+    "$CQE": {
+      "name": "A caïque",
+      "icon": "🚣",
+      "blurb": "A slim rowing boat, the city's taxi."
+    },
+    "$ARB": {
+      "name": "An araba",
+      "icon": "🐂",
+      "blurb": "An ox-drawn carriage."
+    },
+    "$HRS": {
+      "name": "A horse",
+      "icon": "🐎",
+      "blurb": "A horse."
+    }
+  }
+}

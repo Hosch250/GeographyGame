@@ -1,0 +1,399 @@
+{
+  "deck": "samarra850",
+  "title": "Samarra",
+  "tiles": {
+    "GMQ": {
+      "name": "The Great Mosque",
+      "icon": "🕌",
+      "blurb": "Caliph al-Mutawakkil's Great Mosque, begun in 848, then the largest in the world.",
+      "at": [
+        34.2058,
+        43.8797
+      ]
+    },
+    "MLW": {
+      "name": "Climbing the Malwiya",
+      "icon": "🌀",
+      "blurb": "The 52-metre spiral minaret, climbed by a ramp winding round the outside.",
+      "at": [
+        34.2075,
+        43.8797
+      ]
+    },
+    "FRY": {
+      "name": "Friday prayers",
+      "icon": "🙏",
+      "blurb": "Friday prayers for an army-sized congregation.",
+      "at": [
+        34.2057,
+        43.8796
+      ]
+    },
+    "WAL": {
+      "name": "The mosque's brick walls",
+      "icon": "🧱",
+      "blurb": "Fired brick walls with 44 round towers.",
+      "at": [
+        34.2055,
+        43.879
+      ]
+    },
+    "ZYD": {
+      "name": "The ziyada courtyard",
+      "icon": "🏛️",
+      "blurb": "An outer enclosure around the mosque, keeping the city's noise away.",
+      "at": [
+        34.206,
+        43.8805
+      ]
+    },
+    "DAR": {
+      "name": "The Dar al-Khilafa",
+      "icon": "🏰",
+      "blurb": "The caliph's vast palace by the Tigris, founded by al-Mu'tasim when he moved the capital here in 836.",
+      "at": [
+        34.214,
+        43.862
+      ]
+    },
+    "BAB": {
+      "name": "The Bab al-Amma",
+      "icon": "🚪",
+      "blurb": "The palace's triple-arched public gate, where the caliph sat in judgment.",
+      "at": [
+        34.2142,
+        43.864
+      ]
+    },
+    "AUD": {
+      "name": "The caliph's audience",
+      "icon": "🤴",
+      "blurb": "Al-Mutawakkil, caliph from 847, cruel and extravagant, was murdered by his Turkish guards in 861.",
+      "at": [
+        34.2141,
+        43.8625
+      ]
+    },
+    "STU": {
+      "name": "Carved stucco walls",
+      "icon": "🎨",
+      "blurb": "Walls covered in moulded stucco with a new slanted, abstract style.",
+      "at": [
+        34.2138,
+        43.8618
+      ]
+    },
+    "HRM": {
+      "name": "The harem frescoes",
+      "icon": "🖼️",
+      "blurb": "Wall paintings of dancing girls and animals in the private rooms.",
+      "at": [
+        34.2135,
+        43.8615
+      ]
+    },
+    "PLO": {
+      "name": "The polo ground",
+      "icon": "🏇",
+      "blurb": "A polo ground inside the palace.",
+      "at": [
+        34.216,
+        43.86
+      ]
+    },
+    "SHR": {
+      "name": "The Great Avenue",
+      "icon": "🛣️",
+      "blurb": "The main avenue running the length of the city along the river.",
+      "at": [
+        34.2,
+        43.88
+      ]
+    },
+    "MKT": {
+      "name": "The markets",
+      "icon": "🧺",
+      "blurb": "Markets along the avenue, each trade in its own row.",
+      "at": [
+        34.198,
+        43.878
+      ]
+    },
+    "GLS": {
+      "name": "Glassmakers",
+      "icon": "🫙",
+      "blurb": "Glassmakers made cut and coloured glass.",
+      "at": [
+        34.197,
+        43.879
+      ]
+    },
+    "CRM": {
+      "name": "Lustreware potters",
+      "icon": "🏺",
+      "blurb": "Lustreware, pottery with a metallic sheen, was a new invention of these years.",
+      "at": [
+        34.196,
+        43.8795
+      ]
+    },
+    "TXT": {
+      "name": "Weavers",
+      "icon": "🧵",
+      "blurb": "Weavers of silk and linen.",
+      "at": [
+        34.1965,
+        43.877
+      ]
+    },
+    "BKS": {
+      "name": "Booksellers",
+      "icon": "📖",
+      "blurb": "Booksellers and copyists.",
+      "at": [
+        34.1975,
+        43.8785
+      ]
+    },
+    "TRK": {
+      "name": "The Turkish cantonments",
+      "icon": "🏹",
+      "blurb": "The caliphs moved to Samarra to house their Turkish slave soldiers away from Baghdad's people.",
+      "at": [
+        34.26,
+        43.85
+      ]
+    },
+    "KRK": {
+      "name": "Karkh Fairuz",
+      "icon": "🏘️",
+      "blurb": "The northern military town.",
+      "at": [
+        34.255,
+        43.848
+      ]
+    },
+    "GRD": {
+      "name": "The guards' parade",
+      "icon": "🛡️",
+      "blurb": "The guards drilled on parade grounds by the palace.",
+      "at": [
+        34.22,
+        43.86
+      ]
+    },
+    "STB": {
+      "name": "The stables",
+      "icon": "🐎",
+      "blurb": "Huge stables for the cavalry.",
+      "at": [
+        34.217,
+        43.858
+      ]
+    },
+    "ARC": {
+      "name": "Mounted archers",
+      "icon": "🏹",
+      "blurb": "Turkish mounted archers from Central Asia.",
+      "at": [
+        34.223,
+        43.855
+      ]
+    },
+    "RCE": {
+      "name": "The cloverleaf racecourse",
+      "icon": "🏇",
+      "blurb": "Racecourses laid out in a cloverleaf, still visible from the air.",
+      "at": [
+        34.205,
+        43.92
+      ]
+    },
+    "HNT": {
+      "name": "The hunting park",
+      "icon": "🦌",
+      "blurb": "Walled hunting reserves east of the city.",
+      "at": [
+        34.22,
+        43.91
+      ]
+    },
+    "WIN": {
+      "name": "Wine and poetry",
+      "icon": "🍷",
+      "blurb": "Court poets like al-Buhturi praised the caliph's palaces and parties.",
+      "at": [
+        34.213,
+        43.861
+      ]
+    },
+    "MSC": {
+      "name": "Singing girls",
+      "icon": "🎶",
+      "blurb": "Enslaved singing girls, highly trained, entertained the court.",
+      "at": [
+        34.2136,
+        43.8612
+      ]
+    },
+    "PAV": {
+      "name": "The lake pavilion",
+      "icon": "🌊",
+      "blurb": "Pavilions by the palace lake and gardens.",
+      "at": [
+        34.2125,
+        43.8605
+      ]
+    },
+    "ZOO": {
+      "name": "The menagerie",
+      "icon": "🦁",
+      "blurb": "A park of wild animals.",
+      "at": [
+        34.218,
+        43.87
+      ]
+    },
+    "TGR": {
+      "name": "The Tigris landing",
+      "icon": "⚓",
+      "blurb": "The palace's landing stage, with grand steps down to the Tigris.",
+      "at": [
+        34.212,
+        43.858
+      ]
+    },
+    "QYD": {
+      "name": "The Qubbat al-Sulaybiyya",
+      "icon": "🕌",
+      "blurb": "An octagonal domed building across the river, perhaps a caliph's tomb.",
+      "at": [
+        34.21,
+        43.845
+      ]
+    },
+    "ASK": {
+      "name": "The Askari shrine",
+      "icon": "🕌",
+      "blurb": "Imam Ali al-Hadi was brought to Samarra in 848 and kept under watch. His tomb became a great Shia shrine.",
+      "at": [
+        34.1985,
+        43.8738
+      ]
+    },
+    "BLK": {
+      "name": "The Balkuwara palace",
+      "icon": "🏰",
+      "blurb": "A huge palace south of the city, built for al-Mutawakkil's son.",
+      "at": [
+        34.16,
+        43.9
+      ]
+    },
+    "ISN": {
+      "name": "Istabulat",
+      "icon": "🏚️",
+      "blurb": "A walled town and palace further south.",
+      "at": [
+        34.14,
+        43.88
+      ]
+    },
+    "CNL": {
+      "name": "The Qatul canal",
+      "icon": "🌊",
+      "blurb": "The Qatul canals east of the city.",
+      "at": [
+        34.18,
+        43.93
+      ]
+    },
+    "JAF": {
+      "name": "The new city of al-Mutawakkiliyya",
+      "icon": "🏗️",
+      "blurb": "The new city al-Mutawakkil would build to the north from 859, abandoned after his murder.",
+      "at": [
+        34.29,
+        43.85
+      ]
+    },
+    "ABD": {
+      "name": "The Abu Dulaf mosque",
+      "icon": "🕌",
+      "blurb": "The second great mosque, in the new northern city.",
+      "at": [
+        34.296,
+        43.854
+      ]
+    },
+    "BGD": {
+      "name": "Baghdad",
+      "icon": "🏙️",
+      "blurb": "The old capital, 125 kilometres downriver.",
+      "at": [
+        33.34,
+        44.37
+      ]
+    },
+    "TKR": {
+      "name": "Tikrit",
+      "icon": "🏰",
+      "blurb": "The river town upstream.",
+      "at": [
+        34.6,
+        43.68
+      ]
+    },
+    "ASR": {
+      "name": "Ashur's ruins",
+      "icon": "🏚️",
+      "blurb": "The ruins of the first Assyrian capital.",
+      "at": [
+        35.456,
+        43.262
+      ]
+    },
+    "QDS": {
+      "name": "Qadisiyya",
+      "icon": "🏚️",
+      "blurb": "An unfinished octagonal city south of Samarra.",
+      "at": [
+        34.1,
+        43.89
+      ]
+    },
+    "DST": {
+      "name": "The desert hunt",
+      "icon": "🐆",
+      "blurb": "Hunting gazelle with cheetahs in the desert.",
+      "at": [
+        34.25,
+        43.95
+      ]
+    },
+    "NHR": {
+      "name": "The Nahrawan",
+      "icon": "🌊",
+      "blurb": "The great canal, which left the Tigris near here.",
+      "at": [
+        34,
+        44
+      ]
+    },
+    "$BOT": {
+      "name": "A Tigris boat",
+      "icon": "⛵",
+      "blurb": "A boat on the Tigris."
+    },
+    "$HRS": {
+      "name": "A horse",
+      "icon": "🐎",
+      "blurb": "A horse."
+    },
+    "$MUL": {
+      "name": "A mule",
+      "icon": "🫏",
+      "blurb": "A mule."
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "deck": "mongol1279",
+  "title": "The Mongol Empire",
+  "tiles": {
+    "KRK": {
+      "name": "Orkhon valley",
+      "icon": "",
+      "blurb": "Capital: Karakorum.",
+      "today": "Central Mongolia"
+    },
+    "KNT": {
+      "name": "Khentii",
+      "icon": "",
+      "blurb": "Capital: Avarga.",
+      "today": "Eastern Mongolia, Chinggis Khan's homeland"
+    },
+    "ALT": {
+      "name": "Altai",
+      "icon": "",
+      "blurb": "Mountains on the western edge of the Mongol homeland.",
+      "today": "Western Mongolia"
+    },
+    "TVA": {
+      "name": "Upper Yenisei",
+      "icon": "",
+      "blurb": "Forest and steppe at the head of the Yenisei, whose forest peoples submitted in 1207.",
+      "today": "Tuva, Russia"
+    },
+    "BKL": {
+      "name": "Lake Baikal",
+      "icon": "",
+      "blurb": "Forest peoples round the lake, brought under Mongol rule by Jochi in 1207.",
+      "today": "Buryatia, Russia"
+    },
+    "ZHL": {
+      "name": "Zhongshu (the capital province)",
+      "icon": "",
+      "blurb": "Capital: Khanbaliq.",
+      "today": "Beijing, Hebei, Shanxi and Shandong"
+    },
+    "SHD": {
+      "name": "Shangdu",
+      "icon": "",
+      "blurb": "Capital: Xanadu.",
+      "today": "Inner Mongolia"
+    },
+    "LYG": {
+      "name": "Liaoyang",
+      "icon": "",
+      "blurb": "Capital: Liaoyang.",
+      "today": "Manchuria"
+    },
+    "HNN": {
+      "name": "Henan Jiangbei",
+      "icon": "",
+      "blurb": "Capital: Bianliang.",
+      "today": "Henan, Anhui and Hubei"
+    },
+    "SXI": {
+      "name": "Shaanxi",
+      "icon": "",
+      "blurb": "Capital: Fengyuan.",
+      "today": "Shaanxi"
+    },
+    "GNS": {
+      "name": "Gansu",
+      "icon": "",
+      "blurb": "Capital: Ganzhou.",
+      "today": "Gansu and Ningxia"
+    },
+    "SCN": {
+      "name": "Sichuan",
+      "icon": "",
+      "blurb": "Capital: Chengdu.",
+      "today": "Sichuan"
+    },
+    "YUN": {
+      "name": "Yunnan",
+      "icon": "",
+      "blurb": "Capital: Zhongqing.",
+      "today": "Yunnan"
+    },
+    "JZH": {
+      "name": "Jiangzhe",
+      "icon": "",
+      "blurb": "Capital: Hangzhou.",
+      "today": "Jiangsu, Zhejiang and Fujian"
+    },
+    "JXI": {
+      "name": "Jiangxi",
+      "icon": "",
+      "blurb": "Capital: Longxing.",
+      "today": "Jiangxi and Guangdong"
+    },
+    "HGG": {
+      "name": "Huguang",
+      "icon": "",
+      "blurb": "Capital: Wuchang.",
+      "today": "Hunan, Hubei and Guangxi"
+    },
+    "TBT": {
+      "name": "Tibet",
+      "icon": "",
+      "blurb": "Capital: Sakya.",
+      "today": "Tibet, ruled through the Sakya lamas"
+    },
+    "GRY": {
+      "name": "Goryeo",
+      "icon": "",
+      "blurb": "Capital: Gaegyeong.",
+      "today": "Korea, a vassal kingdom"
+    },
+    "UYG": {
+      "name": "Uighuristan",
+      "icon": "",
+      "blurb": "Capital: Qocho.",
+      "today": "Turpan, Xinjiang"
+    },
+    "KSH": {
+      "name": "Kashgaria",
+      "icon": "",
+      "blurb": "Capital: Kashgar.",
+      "today": "Western Xinjiang"
+    },
+    "ALM": {
+      "name": "Almaliq",
+      "icon": "",
+      "blurb": "Capital: Almaliq.",
+      "today": "The Ili valley, Xinjiang and Kazakhstan"
+    },
+    "ZTS": {
+      "name": "Zhetysu",
+      "icon": "",
+      "blurb": "Capital: Balasagun.",
+      "today": "Kyrgyzstan and south-eastern Kazakhstan"
+    },
+    "MWN": {
+      "name": "Mawarannahr",
+      "icon": "",
+      "blurb": "Capital: Samarkand and Bukhara.",
+      "today": "Uzbekistan and Tajikistan"
+    },
+    "FRG": {
+      "name": "Ferghana",
+      "icon": "",
+      "blurb": "Capital: Andijan.",
+      "today": "The Ferghana valley"
+    },
+    "BLK": {
+      "name": "Balkh",
+      "icon": "",
+      "blurb": "Capital: Balkh.",
+      "today": "Northern Afghanistan"
+    },
+    "KHR": {
+      "name": "Khurasan",
+      "icon": "",
+      "blurb": "Capital: Nishapur and Herat.",
+      "today": "North-eastern Iran and western Afghanistan"
+    },
+    "AZB": {
+      "name": "Azerbaijan",
+      "icon": "",
+      "blurb": "Capital: Tabriz and Maragheh.",
+      "today": "North-western Iran"
+    },
+    "IRJ": {
+      "name": "Iraq-i Ajam",
+      "icon": "",
+      "blurb": "Capital: Isfahan.",
+      "today": "Central Iran"
+    },
+    "IRA": {
+      "name": "Iraq-i Arab",
+      "icon": "",
+      "blurb": "Capital: Baghdad.",
+      "today": "Iraq"
+    },
+    "FRS": {
+      "name": "Fars",
+      "icon": "",
+      "blurb": "Capital: Shiraz.",
+      "today": "Fars, Iran"
+    },
+    "KRN": {
+      "name": "Kerman",
+      "icon": "",
+      "blurb": "Capital: Kerman.",
+      "today": "Kerman, Iran"
+    },
+    "DYB": {
+      "name": "Diyar Bakr",
+      "icon": "",
+      "blurb": "Capital: Mardin.",
+      "today": "South-eastern Turkey and northern Syria"
+    },
+    "RUM": {
+      "name": "Rum",
+      "icon": "",
+      "blurb": "Capital: Konya.",
+      "today": "Central Turkey, the Seljuks of Rum as vassals"
+    },
+    "GRG": {
+      "name": "Georgia",
+      "icon": "",
+      "blurb": "Capital: Tiflis.",
+      "today": "Georgia, a vassal kingdom"
+    },
+    "ARN": {
+      "name": "Greater Armenia",
+      "icon": "",
+      "blurb": "Capital: Ani.",
+      "today": "Armenia and eastern Turkey"
+    },
+    "MZN": {
+      "name": "Mazandaran",
+      "icon": "",
+      "blurb": "Capital: Amol.",
+      "today": "Northern Iran"
+    },
+    "SRY": {
+      "name": "Lower Volga",
+      "icon": "",
+      "blurb": "Capital: Sarai.",
+      "today": "Astrakhan and Volgograd, Russia"
+    },
+    "BLG": {
+      "name": "Volga Bulgaria",
+      "icon": "",
+      "blurb": "Capital: Bolghar.",
+      "today": "Tatarstan, Russia"
+    },
+    "CRM": {
+      "name": "Crimea",
+      "icon": "",
+      "blurb": "Capital: Solkhat.",
+      "today": "Crimea"
+    },
+    "DSK": {
+      "name": "Pontic steppe",
+      "icon": "",
+      "blurb": "Grazing lands of the Golden Horde, the Mongols of the west.",
+      "today": "Southern Ukraine"
+    },
+    "KHZ": {
+      "name": "Khwarazm",
+      "icon": "",
+      "blurb": "Capital: Urgench.",
+      "today": "Khorezm, Uzbekistan"
+    },
+    "WHH": {
+      "name": "White Horde",
+      "icon": "",
+      "blurb": "Capital: Sighnaq.",
+      "today": "Kazakhstan"
+    },
+    "SBR": {
+      "name": "Siberian steppe",
+      "icon": "",
+      "blurb": "Steppe and forest under the Golden Horde.",
+      "today": "South-western Siberia"
+    },
+    "VLD": {
+      "name": "Vladimir",
+      "icon": "",
+      "blurb": "Capital: Vladimir.",
+      "today": "Central Russia, a tributary principality"
+    },
+    "NVG": {
+      "name": "Novgorod",
+      "icon": "",
+      "blurb": "Capital: Novgorod.",
+      "today": "North-western Russia, a tributary republic"
+    },
+    "KYV": {
+      "name": "Kiev",
+      "icon": "",
+      "blurb": "Capital: Kiev.",
+      "today": "Central Ukraine, a tributary principality"
+    },
+    "RYZ": {
+      "name": "Ryazan",
+      "icon": "",
+      "blurb": "Capital: Ryazan.",
+      "today": "Ryazan, Russia"
+    },
+    "DRB": {
+      "name": "Derbent and the Caucasus",
+      "icon": "",
+      "blurb": "Capital: Derbent.",
+      "today": "Dagestan, Russia"
+    },
+    "$YAM": {
+      "name": "The Yam relay road",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$SLK": {
+      "name": "The Silk Road",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$CAS": {
+      "name": "Caspian Sea",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$BLS": {
+      "name": "Black Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$VLG": {
+      "name": "The Volga",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$GCN": {
+      "name": "The Grand Canal",
+      "icon": "",
+      "blurb": "Links 3 places."
+    }
+  }
+}

@@ -9,7 +9,7 @@ import HomeHeading from "./components/HomeHeading";
 import OpenGamesPanel from "./components/OpenGamesPanel";
 import useJoinableGames from "./hooks/useJoinableGames";
 import useLobbyActions from "./hooks/useLobbyActions";
-import type { TourMode } from "./tour/model";
+import type { Era, TourMode } from "./tour/model";
 import TourBar from "./tour/TourBar";
 import TourPanel from "./tour/TourPanel";
 import { CONTINENT_LOOKS } from "./tour/tourDecks";
@@ -22,14 +22,15 @@ const TOAST_MS = 5000;
 
 /**
  * The home page: the Grand Tour tree, every time. Free play is one tap away and uses the same tree with every deck
- * open. A visa card's "See the tour" lands here with ?at=<level>&fresh=<decks>, and the new decks pulse.
+ * open, and Then swaps today's tree for the past's. A visa card's "See the tour" lands here with
+ * ?at=<level>&fresh=<decks> (and &era=then for the past), and the new decks pulse.
  */
 export default function HomePage() {
   const { me } = useUser();
   const userId = me?.userId;
   const api = useMemo(() => (userId ? gamesApi(userId) : undefined), [userId]);
   const { games, loading, error: listError, refresh } = useJoinableGames(api);
-  const { tour, error: tourError, refresh: refreshTour } = useTour(userId);
+  const { tour: nowTour, thenTour, error: tourError, refresh: refreshTour } = useTour(userId);
   const onListStale = useCallback(() => {
     void refresh();
     void refreshTour();
@@ -41,6 +42,9 @@ export default function HomePage() {
 
   const [params] = useSearchParams();
   const [mode, setMode] = useState<TourMode>("tour");
+  const [era, setEra] = useState<Era>(() => (params.get("era") === "then" ? "then" : "now"));
+  // the past shows once the server sends it; until then the page stays on today's tree
+  const tour = era === "then" && thenTour ? thenTour : nowTour;
   const [at, setAt] = useState(() => params.get("at") ?? "world");
   // with no deck in the address, the tour opens on a continent picked at random
   const [home] = useState(() => {
@@ -53,10 +57,21 @@ export default function HomePage() {
     setAt(next);
     setFresh(new Set());
   }, []);
+  // each era opens on its world, with one of its tops picked
+  const onEra = useCallback(
+    (next: Era) => {
+      setEra(next);
+      setAt("world");
+      setFresh(new Set());
+      const tops = (next === "then" ? thenTour : nowTour)?.continents ?? [];
+      setSelected(next === "now" ? home : (tops[Math.floor(Math.random() * tops.length)]?.id ?? home));
+    },
+    [thenTour, nowTour, home],
+  );
 
   // a level or deck from the address that the tree doesn't have falls back to the world
   const level = tour && at !== "world" && !tour.byId[at] ? "world" : at;
-  const pick = tour?.byId[selected] ? selected : home;
+  const pick = tour?.byId[selected] ? selected : (tour?.byId[home] ? home : (tour?.continents[0]?.id ?? home));
   const node = tour?.byId[pick];
   const gameMode = mode === "free" ? GameMode.FreePlay : GameMode.GrandTour;
   const tileSet = node?.tileSet ?? undefined;
@@ -71,7 +86,7 @@ export default function HomePage() {
   return (
     <main className="lobby lobby-tour">
       <div className="lobby-main">
-        <HomeHeading mode={mode} />
+        <HomeHeading mode={mode} era={tour?.era} />
         <GamesStrip
           openCount={games.length}
           loading={loading}
@@ -80,9 +95,10 @@ export default function HomePage() {
           onQuickJoin={quickJoinAny}
         />
         <section className="tour" aria-label={mode === "tour" ? "Grand Tour" : "Free play"}>
-          <TourBar tour={tour} mode={mode} onMode={setMode} />
+          <TourBar tour={tour} mode={mode} onMode={setMode} era={tour?.era ?? "now"} onEra={thenTour ? onEra : undefined} />
           {tour && node ? (
             <TourView
+              key={tour.era}
               tour={tour}
               mode={mode}
               at={level}

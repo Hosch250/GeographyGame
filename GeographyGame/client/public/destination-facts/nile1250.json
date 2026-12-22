@@ -1,0 +1,335 @@
+{
+  "deck": "nile1250",
+  "title": "The Nile of the pharaohs",
+  "tiles": {
+    "PTH": {
+      "name": "The temple of Ptah",
+      "icon": "🛕",
+      "blurb": "The great temple of Ptah, god of craftsmen, at the old capital.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "COL": {
+      "name": "The colossus of Ramesses",
+      "icon": "🗿",
+      "blurb": "A colossal limestone statue of Ramesses, now lying in a museum on the site.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "SQR": {
+      "name": "The step pyramid at Saqqara",
+      "icon": "🔺",
+      "blurb": "Djoser's step pyramid, already 1,400 years old.",
+      "today": "Saqqara, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "GZA": {
+      "name": "The pyramids of Giza",
+      "icon": "🔺",
+      "blurb": "The pyramids, as old to Ramesses as Ramesses is to us, almost.",
+      "today": "Giza, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "SPX": {
+      "name": "The Sphinx",
+      "icon": "🦁",
+      "blurb": "The Sphinx, freed from sand by Thutmose IV after a dream.",
+      "today": "Giza, Egypt",
+      "src": "The Dream Stela of Thutmose IV"
+    },
+    "SRP": {
+      "name": "The Apis burials",
+      "icon": "🐂",
+      "blurb": "Prince Khaemwaset began a gallery of tombs for the sacred Apis bulls.",
+      "today": "Saqqara, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "PRN": {
+      "name": "Prince Khaemwaset restoring the pyramids",
+      "icon": "🔨",
+      "blurb": "Khaemwaset, Ramesses's son, restored old pyramids and labelled them: an early Egyptologist.",
+      "today": "Saqqara, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "WSH": {
+      "name": "The royal workshops",
+      "icon": "🔨",
+      "blurb": "Workshops of craftsmen under Ptah's protection.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "PRU": {
+      "name": "Peru-nefer harbour",
+      "icon": "⚓",
+      "blurb": "Peru-nefer, a naval base and harbour.",
+      "today": "Near Memphis, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant",
+      "debated": "Some place it at Avaris in the Delta instead."
+    },
+    "QAY": {
+      "name": "The quay of Ptah",
+      "icon": "⚓",
+      "blurb": "The river quay.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "SET": {
+      "name": "The temple of Seti I",
+      "icon": "🛕",
+      "blurb": "The temple of Ramesses's father, with some of Egypt's finest reliefs, finished by Ramesses.",
+      "today": "Abydos, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "LST": {
+      "name": "The king list",
+      "icon": "📜",
+      "blurb": "A list of 76 kings carved on the temple wall, leaving out ones like Akhenaten.",
+      "today": "Abydos, Egypt",
+      "src": "Kitchen, Ramesside Inscriptions"
+    },
+    "OSR": {
+      "name": "The tomb of Osiris",
+      "icon": "⚰️",
+      "blurb": "An early king's tomb was believed to be the tomb of Osiris.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "OSI": {
+      "name": "The Osireion",
+      "icon": "🏛️",
+      "blurb": "An underground cenotaph for Osiris behind Seti's temple.",
+      "today": "Abydos, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "RMT": {
+      "name": "Ramesses II's temple",
+      "icon": "🛕",
+      "blurb": "Ramesses's own smaller temple nearby.",
+      "today": "Abydos, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "MYS": {
+      "name": "The mysteries of Osiris",
+      "icon": "🎭",
+      "blurb": "Each year a play of Osiris's death and rebirth was staged in procession.",
+      "today": "Abydos, Egypt",
+      "src": "The stela of Ikhernofret"
+    },
+    "STL": {
+      "name": "Pilgrims' stelae",
+      "icon": "🪨",
+      "blurb": "Pilgrims set up stone memorials to share in the festival forever.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "UMQ": {
+      "name": "The first kings' tombs",
+      "icon": "⚰️",
+      "blurb": "The tombs of Egypt's first kings, already 1,700 years old.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "LND": {
+      "name": "The landing",
+      "icon": "⚓",
+      "blurb": "The landing.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "CNL": {
+      "name": "The canal",
+      "icon": "🌊",
+      "blurb": "A canal to the temple.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "KRN": {
+      "name": "Karnak",
+      "icon": "🛕",
+      "blurb": "The great temple of Amun.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "HYP": {
+      "name": "The hypostyle hall",
+      "icon": "🏛️",
+      "blurb": "A hall of 134 columns, finished by Ramesses.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "LXR": {
+      "name": "Luxor temple",
+      "icon": "🛕",
+      "blurb": "Ramesses added a gateway and a court.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "OPT": {
+      "name": "The Opet festival",
+      "icon": "🚣",
+      "blurb": "Amun's statue sailed from Karnak to Luxor each year.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "RMS": {
+      "name": "The Ramesseum",
+      "icon": "🏛️",
+      "blurb": "Ramesses's memorial temple.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "VLK": {
+      "name": "The Valley of the Kings",
+      "icon": "⚰️",
+      "blurb": "The valley of royal tombs.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "NFR": {
+      "name": "The tomb of Nefertari",
+      "icon": "👑",
+      "blurb": "Nefertari, Ramesses's great wife, buried in a richly painted tomb.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "DLM": {
+      "name": "The workmen's village",
+      "icon": "🏘️",
+      "blurb": "The tomb builders' village, Deir el-Medina.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "EST": {
+      "name": "The east bank",
+      "icon": "🌅",
+      "blurb": "The city of the living on the east bank.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "WST": {
+      "name": "The west bank ferry",
+      "icon": "⛴️",
+      "blurb": "The ferry to the city of the dead.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "GRT": {
+      "name": "The great temple",
+      "icon": "🛕",
+      "blurb": "A temple cut into a cliff in Nubia, proclaiming Ramesses's power. It was moved up the cliff in the 1960s to escape Lake Nasser.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "CLS": {
+      "name": "The four colossi",
+      "icon": "🗿",
+      "blurb": "Four seated statues of Ramesses, 20 metres high.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "SMT": {
+      "name": "The small temple of Nefertari",
+      "icon": "👑",
+      "blurb": "A second temple for Nefertari and Hathor, with queen and king shown the same size.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "SUN": {
+      "name": "The sun reaches the sanctuary",
+      "icon": "🌅",
+      "blurb": "Twice a year the rising sun lights the statues at the back of the sanctuary.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "KDS": {
+      "name": "The Kadesh reliefs",
+      "icon": "⚔️",
+      "blurb": "Reliefs of the Battle of Kadesh against the Hittites in 1274 BC, shown as a great victory.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Ramesside Inscriptions"
+    },
+    "NBN": {
+      "name": "Nubian gold",
+      "icon": "🪙",
+      "blurb": "Nubia's gold mines made Egypt rich.",
+      "today": "Nubia, Egypt–Sudan",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "VCR": {
+      "name": "The viceroy of Kush",
+      "icon": "👑",
+      "blurb": "The king's son of Kush governed Nubia.",
+      "today": "Nubia, Egypt–Sudan",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "CLF": {
+      "name": "The sandstone cliff",
+      "icon": "🪨",
+      "blurb": "The sandstone cliff over the river.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "ANC": {
+      "name": "The mooring",
+      "icon": "⚓",
+      "blurb": "The mooring.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "QRY": {
+      "name": "The quarry landing",
+      "icon": "🪨",
+      "blurb": "Workers landed here to cut the temples.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "$BRG": {
+      "name": "The royal barge",
+      "icon": "🚣",
+      "blurb": "The royal barge.",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "$SAL": {
+      "name": "Under sail against the current",
+      "icon": "⛵",
+      "blurb": "The north wind let boats sail upstream; the current carried them back.",
+      "src": "Herodotus 2"
+    },
+    "$DND": {
+      "name": "By Dendera",
+      "icon": "🛕",
+      "blurb": "By Dendera, the town of Hathor.",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "$RWS": {
+      "name": "Rowing upriver",
+      "icon": "🚣",
+      "blurb": "Rowing when the wind failed.",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "$CAT": {
+      "name": "Hauled past the First Cataract",
+      "icon": "🌊",
+      "blurb": "Boats were hauled by ropes past the rocks of the cataract.",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "$ASW": {
+      "name": "By Aswan and Elephantine",
+      "icon": "🏝️",
+      "blurb": "By the island of Elephantine at Egypt's southern border.",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "~KHM": {
+      "name": "The khamsin",
+      "icon": "🌪️",
+      "blurb": "The hot sandy wind of spring. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "~LOW": {
+      "name": "Low water",
+      "icon": "🏜️",
+      "blurb": "Before the flood the river ran low and boats ran aground. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Herodotus 2"
+    }
+  }
+}

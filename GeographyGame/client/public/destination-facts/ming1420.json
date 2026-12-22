@@ -1,0 +1,355 @@
+{
+  "deck": "ming1420",
+  "title": "Ming China",
+  "tiles": {
+    "SHT": {
+      "name": "Shuntian",
+      "icon": "",
+      "blurb": "Capital: Beijing.",
+      "today": "Beijing"
+    },
+    "BDF": {
+      "name": "Baoding",
+      "icon": "",
+      "blurb": "Capital: Baoding.",
+      "today": "Baoding, Hebei"
+    },
+    "ZDF": {
+      "name": "Zhending",
+      "icon": "",
+      "blurb": "Capital: Zhending.",
+      "today": "Zhengding, Hebei"
+    },
+    "HJF": {
+      "name": "Hejian",
+      "icon": "",
+      "blurb": "Capital: Hejian.",
+      "today": "Hejian and Tianjin"
+    },
+    "YPF": {
+      "name": "Yongping",
+      "icon": "",
+      "blurb": "Capital: Yongping.",
+      "today": "Lulong, Hebei"
+    },
+    "DMF": {
+      "name": "Daming",
+      "icon": "",
+      "blurb": "Capital: Daming.",
+      "today": "Daming, Hebei"
+    },
+    "YTF": {
+      "name": "Yingtian",
+      "icon": "",
+      "blurb": "Capital: Nanjing.",
+      "today": "Nanjing, Jiangsu"
+    },
+    "SZF": {
+      "name": "Suzhou",
+      "icon": "",
+      "blurb": "Capital: Suzhou.",
+      "today": "Suzhou, Jiangsu"
+    },
+    "YZF": {
+      "name": "Yangzhou",
+      "icon": "",
+      "blurb": "Capital: Yangzhou.",
+      "today": "Yangzhou, Jiangsu"
+    },
+    "HAF": {
+      "name": "Huai'an",
+      "icon": "",
+      "blurb": "Capital: Huai'an.",
+      "today": "Huai'an, Jiangsu"
+    },
+    "FYF": {
+      "name": "Fengyang",
+      "icon": "",
+      "blurb": "Capital: Fengyang.",
+      "today": "Fengyang, Anhui"
+    },
+    "ANQ": {
+      "name": "Anqing",
+      "icon": "",
+      "blurb": "Capital: Anqing.",
+      "today": "Anqing, Anhui"
+    },
+    "HZF": {
+      "name": "Huizhou",
+      "icon": "",
+      "blurb": "Capital: Huizhou.",
+      "today": "Shexian, Anhui"
+    },
+    "JNF": {
+      "name": "Jinan",
+      "icon": "",
+      "blurb": "Capital: Jinan.",
+      "today": "Jinan, Shandong"
+    },
+    "YNF": {
+      "name": "Yanzhou",
+      "icon": "",
+      "blurb": "Capital: Yanzhou.",
+      "today": "Yanzhou, Shandong"
+    },
+    "DZF": {
+      "name": "Dengzhou",
+      "icon": "",
+      "blurb": "Capital: Dengzhou.",
+      "today": "Penglai, Shandong"
+    },
+    "TYF": {
+      "name": "Taiyuan",
+      "icon": "",
+      "blurb": "Capital: Taiyuan.",
+      "today": "Taiyuan, Shanxi"
+    },
+    "DTF": {
+      "name": "Datong",
+      "icon": "",
+      "blurb": "Capital: Datong.",
+      "today": "Datong, Shanxi"
+    },
+    "PNY": {
+      "name": "Pingyang",
+      "icon": "",
+      "blurb": "Capital: Pingyang.",
+      "today": "Linfen, Shanxi"
+    },
+    "KFF": {
+      "name": "Kaifeng",
+      "icon": "",
+      "blurb": "Capital: Kaifeng.",
+      "today": "Kaifeng, Henan"
+    },
+    "HNF": {
+      "name": "Henan",
+      "icon": "",
+      "blurb": "Capital: Luoyang.",
+      "today": "Luoyang, Henan"
+    },
+    "NYF": {
+      "name": "Nanyang",
+      "icon": "",
+      "blurb": "Capital: Nanyang.",
+      "today": "Nanyang, Henan"
+    },
+    "XAF": {
+      "name": "Xi'an",
+      "icon": "",
+      "blurb": "Capital: Xi'an.",
+      "today": "Xi'an, Shaanxi"
+    },
+    "YAF": {
+      "name": "Yan'an",
+      "icon": "",
+      "blurb": "Capital: Yan'an.",
+      "today": "Yan'an, Shaanxi"
+    },
+    "HZH": {
+      "name": "Hanzhong",
+      "icon": "",
+      "blurb": "Capital: Hanzhong.",
+      "today": "Hanzhong, Shaanxi"
+    },
+    "PLF": {
+      "name": "Pingliang",
+      "icon": "",
+      "blurb": "Capital: Pingliang.",
+      "today": "Pingliang, Gansu"
+    },
+    "LZW": {
+      "name": "Lanzhou",
+      "icon": "",
+      "blurb": "Capital: Lanzhou.",
+      "today": "Lanzhou, Gansu"
+    },
+    "GZW": {
+      "name": "Ganzhou garrison",
+      "icon": "",
+      "blurb": "Capital: Zhangye.",
+      "today": "The Hexi corridor, Gansu"
+    },
+    "WCF": {
+      "name": "Wuchang",
+      "icon": "",
+      "blurb": "Capital: Wuchang.",
+      "today": "Wuhan, Hubei"
+    },
+    "XYF": {
+      "name": "Xiangyang",
+      "icon": "",
+      "blurb": "Capital: Xiangyang.",
+      "today": "Xiangyang, Hubei"
+    },
+    "JZF": {
+      "name": "Jingzhou",
+      "icon": "",
+      "blurb": "Capital: Jingzhou.",
+      "today": "Jingzhou, Hubei"
+    },
+    "CSF": {
+      "name": "Changsha",
+      "icon": "",
+      "blurb": "Capital: Changsha.",
+      "today": "Changsha, Hunan"
+    },
+    "HYF": {
+      "name": "Hengzhou",
+      "icon": "",
+      "blurb": "Capital: Hengzhou.",
+      "today": "Hengyang, Hunan"
+    },
+    "NCF": {
+      "name": "Nanchang",
+      "icon": "",
+      "blurb": "Capital: Nanchang.",
+      "today": "Nanchang, Jiangxi"
+    },
+    "GNF": {
+      "name": "Ganzhou",
+      "icon": "",
+      "blurb": "Capital: Ganzhou.",
+      "today": "Ganzhou, Jiangxi"
+    },
+    "RZF": {
+      "name": "Raozhou",
+      "icon": "",
+      "blurb": "Capital: Raozhou.",
+      "today": "Poyang and Jingdezhen, Jiangxi"
+    },
+    "HGF": {
+      "name": "Hangzhou",
+      "icon": "",
+      "blurb": "Capital: Hangzhou.",
+      "today": "Hangzhou, Zhejiang"
+    },
+    "NBF": {
+      "name": "Ningbo",
+      "icon": "",
+      "blurb": "Capital: Ningbo.",
+      "today": "Ningbo, Zhejiang"
+    },
+    "WZF": {
+      "name": "Wenzhou",
+      "icon": "",
+      "blurb": "Capital: Wenzhou.",
+      "today": "Wenzhou, Zhejiang"
+    },
+    "FZF": {
+      "name": "Fuzhou",
+      "icon": "",
+      "blurb": "Capital: Fuzhou.",
+      "today": "Fuzhou, Fujian"
+    },
+    "QZF": {
+      "name": "Quanzhou",
+      "icon": "",
+      "blurb": "Capital: Quanzhou.",
+      "today": "Quanzhou, Fujian"
+    },
+    "GZF": {
+      "name": "Guangzhou",
+      "icon": "",
+      "blurb": "Capital: Guangzhou.",
+      "today": "Guangzhou, Guangdong"
+    },
+    "CZF": {
+      "name": "Chaozhou",
+      "icon": "",
+      "blurb": "Capital: Chaozhou.",
+      "today": "Chaozhou, Guangdong"
+    },
+    "QZH": {
+      "name": "Qiongzhou",
+      "icon": "",
+      "blurb": "Capital: Qiongzhou.",
+      "today": "Hainan"
+    },
+    "GLF": {
+      "name": "Guilin",
+      "icon": "",
+      "blurb": "Capital: Guilin.",
+      "today": "Guilin, Guangxi"
+    },
+    "NNF": {
+      "name": "Nanning",
+      "icon": "",
+      "blurb": "Capital: Nanning.",
+      "today": "Nanning, Guangxi"
+    },
+    "CDF": {
+      "name": "Chengdu",
+      "icon": "",
+      "blurb": "Capital: Chengdu.",
+      "today": "Chengdu, Sichuan"
+    },
+    "CQF": {
+      "name": "Chongqing",
+      "icon": "",
+      "blurb": "Capital: Chongqing.",
+      "today": "Chongqing"
+    },
+    "BNF": {
+      "name": "Baoning",
+      "icon": "",
+      "blurb": "Capital: Baoning.",
+      "today": "Langzhong, Sichuan"
+    },
+    "YNN": {
+      "name": "Yunnan",
+      "icon": "",
+      "blurb": "Capital: Kunming.",
+      "today": "Kunming, Yunnan"
+    },
+    "DLF": {
+      "name": "Dali",
+      "icon": "",
+      "blurb": "Capital: Dali.",
+      "today": "Dali, Yunnan"
+    },
+    "GYF": {
+      "name": "Guizhou",
+      "icon": "",
+      "blurb": "Capital: Guiyang.",
+      "today": "Guizhou, made a province in 1413"
+    },
+    "JZH": {
+      "name": "Jiaozhi",
+      "icon": "",
+      "blurb": "Capital: Dongguan.",
+      "today": "Northern Vietnam, occupied 1407–27"
+    },
+    "LDS": {
+      "name": "Liaodong",
+      "icon": "",
+      "blurb": "Capital: Liaoyang.",
+      "today": "Liaoning"
+    },
+    "$GCN": {
+      "name": "The Grand Canal",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$YGR": {
+      "name": "The Yangzi",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$ECS": {
+      "name": "The East China Sea",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$SCS": {
+      "name": "The South China Sea",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$WAL": {
+      "name": "The Great Wall",
+      "icon": "",
+      "blurb": "Links 8 places."
+    }
+  }
+}

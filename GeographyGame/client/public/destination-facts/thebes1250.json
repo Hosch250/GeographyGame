@@ -1,0 +1,399 @@
+{
+  "deck": "thebes1250",
+  "title": "Thebes",
+  "tiles": {
+    "KRN": {
+      "name": "Karnak",
+      "icon": "🛕",
+      "blurb": "The vast temple of Amun-Ra, added to by pharaohs for 2,000 years.",
+      "at": [
+        25.7188,
+        32.6573
+      ]
+    },
+    "HYP": {
+      "name": "The hypostyle hall",
+      "icon": "🏛️",
+      "blurb": "A forest of 134 columns, finished by Ramesses II, the tallest 21 metres high.",
+      "at": [
+        25.7185,
+        32.6585
+      ]
+    },
+    "LAK": {
+      "name": "The sacred lake",
+      "icon": "💧",
+      "blurb": "The sacred lake where priests purified themselves.",
+      "at": [
+        25.718,
+        32.66
+      ]
+    },
+    "OBL": {
+      "name": "Hatshepsut's obelisks",
+      "icon": "🗼",
+      "blurb": "Queen Hatshepsut's granite obelisks, tipped with electrum.",
+      "at": [
+        25.7187,
+        32.659
+      ]
+    },
+    "MUT": {
+      "name": "The temple of Mut",
+      "icon": "🦁",
+      "blurb": "The temple of Amun's wife, ringed by hundreds of lion-headed statues of Sekhmet.",
+      "at": [
+        25.712,
+        32.659
+      ]
+    },
+    "PRS": {
+      "name": "Priests at dawn",
+      "icon": "🙏",
+      "blurb": "At dawn priests woke the god, washed and dressed his statue and fed him.",
+      "at": [
+        25.7182,
+        32.6598
+      ]
+    },
+    "LXR": {
+      "name": "Luxor temple",
+      "icon": "🛕",
+      "blurb": "The temple where the king's divine power was renewed each year.",
+      "at": [
+        25.6995,
+        32.639
+      ]
+    },
+    "PYL": {
+      "name": "Ramesses II's pylon",
+      "icon": "🏛️",
+      "blurb": "Ramesses II's new gateway, carved with his 'victory' at Kadesh.",
+      "at": [
+        25.7,
+        32.6395
+      ]
+    },
+    "SPH": {
+      "name": "The avenue of sphinxes",
+      "icon": "🦁",
+      "blurb": "A processional way joined Karnak and Luxor. The sphinxes seen today came 900 years later.",
+      "at": [
+        25.705,
+        32.644
+      ]
+    },
+    "OPT": {
+      "name": "The Opet festival",
+      "icon": "🚣",
+      "blurb": "Each year Amun's statue sailed from Karnak to Luxor in a great flood-season festival.",
+      "at": [
+        25.705,
+        32.645
+      ]
+    },
+    "COL": {
+      "name": "The colossi of the king",
+      "icon": "🗿",
+      "blurb": "Seated colossi of Ramesses before his pylon.",
+      "at": [
+        25.7002,
+        32.6392
+      ]
+    },
+    "QAY": {
+      "name": "The east bank quays",
+      "icon": "⚓",
+      "blurb": "Boats unloaded grain, stone and gifts for the temples.",
+      "at": [
+        25.71,
+        32.64
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "Without coins, people bartered by weights of copper.",
+      "at": [
+        25.708,
+        32.642
+      ]
+    },
+    "HSE": {
+      "name": "Mudbrick houses",
+      "icon": "🏠",
+      "blurb": "Houses of mudbrick, built close together.",
+      "at": [
+        25.707,
+        32.643
+      ]
+    },
+    "BRW": {
+      "name": "A brewery",
+      "icon": "🍺",
+      "blurb": "Beer was everyone's daily drink and part of their wages.",
+      "at": [
+        25.706,
+        32.644
+      ]
+    },
+    "SCB": {
+      "name": "A scribe's school",
+      "icon": "✍️",
+      "blurb": "Boys training as scribes copied texts praising the scribe's life over every other trade.",
+      "at": [
+        25.715,
+        32.655
+      ]
+    },
+    "BNQ": {
+      "name": "A banquet with lotus flowers",
+      "icon": "🪷",
+      "blurb": "Guests wore lotus flowers and cones of scented fat on their heads.",
+      "at": [
+        25.704,
+        32.642
+      ]
+    },
+    "RMS": {
+      "name": "The Ramesseum",
+      "icon": "🏛️",
+      "blurb": "Ramesses II's mortuary temple, with a fallen colossus that inspired Shelley's Ozymandias.",
+      "at": [
+        25.7279,
+        32.6107
+      ]
+    },
+    "DBH": {
+      "name": "Deir el-Bahari",
+      "icon": "🏛️",
+      "blurb": "Hatshepsut's terraced temple under the cliffs.",
+      "at": [
+        25.7383,
+        32.6065
+      ]
+    },
+    "MDH": {
+      "name": "Medinet Habu's old temple",
+      "icon": "🛕",
+      "blurb": "A small temple of Amun. Ramesses III's great temple would come about 80 years later.",
+      "at": [
+        25.7196,
+        32.6007
+      ]
+    },
+    "MEM": {
+      "name": "The Colossi of Memnon",
+      "icon": "🗿",
+      "blurb": "Two giant statues of Amenhotep III, guarding his vanished temple.",
+      "at": [
+        25.7206,
+        32.6104
+      ]
+    },
+    "QRN": {
+      "name": "Gurna",
+      "icon": "⚰️",
+      "blurb": "Hills full of nobles' tombs painted with scenes of daily life.",
+      "at": [
+        25.733,
+        32.611
+      ]
+    },
+    "VAL": {
+      "name": "The Beautiful Festival of the Valley",
+      "icon": "🎉",
+      "blurb": "Amun's statue crossed to the west bank to visit the dead, and families feasted at their tombs.",
+      "at": [
+        25.7385,
+        32.607
+      ]
+    },
+    "VKG": {
+      "name": "The Valley of the Kings",
+      "icon": "⚰️",
+      "blurb": "The hidden valley of royal tombs, cut deep into the rock.",
+      "at": [
+        25.7402,
+        32.6014
+      ]
+    },
+    "SET": {
+      "name": "The tomb of Seti I",
+      "icon": "⚰️",
+      "blurb": "The longest and most finely painted tomb, of Ramesses's father.",
+      "at": [
+        25.74,
+        32.6008
+      ]
+    },
+    "KVS": {
+      "name": "The tomb for Ramesses's sons",
+      "icon": "⚰️",
+      "blurb": "A vast tomb with over 120 rooms for Ramesses's many sons.",
+      "at": [
+        25.7404,
+        32.6018
+      ]
+    },
+    "VQN": {
+      "name": "The Valley of the Queens",
+      "icon": "⚰️",
+      "blurb": "The valley of tombs for queens and princes.",
+      "at": [
+        25.7287,
+        32.593
+      ]
+    },
+    "NFR": {
+      "name": "The tomb of Nefertari",
+      "icon": "👑",
+      "blurb": "The richly painted tomb of Ramesses's beloved great wife Nefertari.",
+      "at": [
+        25.7285,
+        32.5925
+      ]
+    },
+    "PEK": {
+      "name": "The Peak, al-Qurn",
+      "icon": "⛰️",
+      "blurb": "The pyramid-shaped mountain over the Valley of the Kings, home of the cobra goddess Meretseger.",
+      "at": [
+        25.73,
+        32.6
+      ]
+    },
+    "DMV": {
+      "name": "The workmen's village",
+      "icon": "🏘️",
+      "blurb": "The village of the royal tomb builders, their lives known in astonishing detail.",
+      "at": [
+        25.728,
+        32.601
+      ]
+    },
+    "OST": {
+      "name": "Ostraca notes and drawings",
+      "icon": "🪨",
+      "blurb": "Thousands of notes on limestone flakes: laundry lists, absences 'because of drinking', sketches.",
+      "at": [
+        25.7282,
+        32.6012
+      ]
+    },
+    "TMB": {
+      "name": "The workmen's painted tombs",
+      "icon": "🎨",
+      "blurb": "The workmen painted their own small tombs as finely as any noble's.",
+      "at": [
+        25.7284,
+        32.6008
+      ]
+    },
+    "STR": {
+      "name": "A dispute at the village court",
+      "icon": "⚖️",
+      "blurb": "The village had its own court for theft and quarrels.",
+      "at": [
+        25.7279,
+        32.6011
+      ]
+    },
+    "HTH": {
+      "name": "The Hathor shrine",
+      "icon": "🐄",
+      "blurb": "A shrine to Hathor, goddess of the western mountain.",
+      "at": [
+        25.7286,
+        32.6015
+      ]
+    },
+    "DND": {
+      "name": "Dendera",
+      "icon": "🛕",
+      "blurb": "The cult centre of Hathor. Its standing temple is Ptolemaic, much later.",
+      "at": [
+        26.142,
+        32.67
+      ]
+    },
+    "ABY": {
+      "name": "Abydos",
+      "icon": "🛕",
+      "blurb": "The holy city of Osiris, with Seti I's temple and its list of kings.",
+      "at": [
+        26.185,
+        31.919
+      ]
+    },
+    "ESN": {
+      "name": "Esna",
+      "icon": "🛕",
+      "blurb": "The town of the ram god Khnum.",
+      "at": [
+        25.293,
+        32.554
+      ]
+    },
+    "EDF": {
+      "name": "Edfu",
+      "icon": "🦅",
+      "blurb": "The town of Horus.",
+      "at": [
+        24.978,
+        32.873
+      ]
+    },
+    "KPT": {
+      "name": "Coptos",
+      "icon": "🏘️",
+      "blurb": "The town where the desert road to the Red Sea began.",
+      "at": [
+        26,
+        32.816
+      ]
+    },
+    "WHM": {
+      "name": "The Wadi Hammamat quarries",
+      "icon": "🪨",
+      "blurb": "The desert valley quarried for dark greywacke stone.",
+      "at": [
+        25.975,
+        33.5
+      ]
+    },
+    "ARM": {
+      "name": "Armant",
+      "icon": "🐂",
+      "blurb": "The town of the war god Montu and the sacred Buchis bull.",
+      "at": [
+        25.617,
+        32.54
+      ]
+    },
+    "GBL": {
+      "name": "Gebelein",
+      "icon": "⛰️",
+      "blurb": "Two hills by the river with ancient shrines.",
+      "at": [
+        25.49,
+        32.48
+      ]
+    },
+    "$FRY": {
+      "name": "The west bank ferry",
+      "icon": "⛴️",
+      "blurb": "The ferry across to the city of the dead."
+    },
+    "$BRG": {
+      "name": "A Nile barge",
+      "icon": "⛵",
+      "blurb": "A barge on the Nile."
+    },
+    "$DNK": {
+      "name": "A donkey",
+      "icon": "🫏",
+      "blurb": "A donkey."
+    }
+  }
+}

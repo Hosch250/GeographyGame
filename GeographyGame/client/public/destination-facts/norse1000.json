@@ -1,0 +1,336 @@
+{
+  "deck": "norse1000",
+  "title": "The Norse Atlantic",
+  "tiles": {
+    "KNG": {
+      "name": "King Olaf Tryggvason's court",
+      "icon": "👑",
+      "blurb": "King Olaf Tryggvason forced Christianity on Norway and sent missionaries west.",
+      "today": "Norway",
+      "src": "Heimskringla, Olaf Tryggvason's saga"
+    },
+    "NID": {
+      "name": "Nidaros",
+      "icon": "🏘️",
+      "blurb": "The town Olaf founded in 997.",
+      "today": "Trondheim, Norway",
+      "src": "Heimskringla, Olaf Tryggvason's saga"
+    },
+    "FJD": {
+      "name": "The fjord farms",
+      "icon": "🏡",
+      "blurb": "Too little farmland drove many to settle new lands.",
+      "today": "Western Norway",
+      "src": "Landnámabók"
+    },
+    "BLD": {
+      "name": "The boatbuilders",
+      "icon": "🔨",
+      "blurb": "Ocean-going knarrs carried people, animals and goods.",
+      "today": "Western Norway",
+      "src": "Crumlin-Pedersen, Viking-Age Ships"
+    },
+    "THG": {
+      "name": "The Gulating assembly",
+      "icon": "⚖️",
+      "blurb": "The law assembly of western Norway.",
+      "today": "Gulen, Norway",
+      "src": "Gulathing Law"
+    },
+    "STF": {
+      "name": "Stockfish drying racks",
+      "icon": "🐟",
+      "blurb": "Cod dried in the wind kept for years: food for voyages.",
+      "today": "Northern Norway",
+      "src": "Egil's saga"
+    },
+    "FST": {
+      "name": "A feast in the longhouse",
+      "icon": "🍖",
+      "blurb": "A feast in the longhouse.",
+      "today": "Norway",
+      "src": "Heimskringla"
+    },
+    "BAP": {
+      "name": "A Christian baptism",
+      "icon": "✝️",
+      "blurb": "Olaf had Leif Eriksson baptised, the sagas say, and sent him to convert Greenland.",
+      "today": "Norway",
+      "src": "Heimskringla, Olaf Tryggvason's saga"
+    },
+    "SHT": {
+      "name": "Hernar, the setting-out point",
+      "icon": "⛵",
+      "blurb": "Sailing directions say to steer due west from Hernar to reach Greenland.",
+      "today": "Hernar, Norway",
+      "src": "Landnámabók (Hauksbók)"
+    },
+    "BRG": {
+      "name": "The Bergen coast",
+      "icon": "🌊",
+      "blurb": "The coast of western Norway.",
+      "today": "Bergen coast, Norway",
+      "src": "Landnámabók"
+    },
+    "ALT": {
+      "name": "The Althing at Thingvellir",
+      "icon": "⚖️",
+      "blurb": "Iceland's assembly, founded around 930, met here each summer.",
+      "today": "Þingvellir, Iceland",
+      "src": "Íslendingabók"
+    },
+    "LAW": {
+      "name": "The law rock",
+      "icon": "🪨",
+      "blurb": "The lawspeaker recited the law from this rock.",
+      "today": "Þingvellir, Iceland",
+      "src": "Íslendingabók"
+    },
+    "CNV": {
+      "name": "Iceland turns Christian",
+      "icon": "✝️",
+      "blurb": "In 999 or 1000 the lawspeaker Thorgeir lay under his cloak for a day and a night, then declared Iceland Christian.",
+      "today": "Þingvellir, Iceland",
+      "src": "Íslendingabók 7"
+    },
+    "GYS": {
+      "name": "The hot springs",
+      "icon": "♨️",
+      "blurb": "Hot springs were used for bathing.",
+      "today": "Haukadalur, Iceland",
+      "src": "Byock, Viking Age Iceland"
+    },
+    "LHS": {
+      "name": "A turf longhouse",
+      "icon": "🏠",
+      "blurb": "Houses of turf on stone footings, warm in winter.",
+      "today": "Iceland",
+      "src": "Byock, Viking Age Iceland"
+    },
+    "SAG": {
+      "name": "Saga telling",
+      "icon": "📜",
+      "blurb": "The tales later written down as sagas were told aloud.",
+      "today": "Iceland",
+      "src": "Byock, Viking Age Iceland"
+    },
+    "HKL": {
+      "name": "Hekla",
+      "icon": "🌋",
+      "blurb": "A volcano later called the gateway to hell. Its great eruption came in 1104.",
+      "today": "Hekla, Iceland",
+      "src": "Thordarson & Larsen, Volcanism in Iceland"
+    },
+    "SHE": {
+      "name": "Sheep on the hills",
+      "icon": "🐑",
+      "blurb": "Sheep gave wool, the island's main export.",
+      "today": "Iceland",
+      "src": "Byock, Viking Age Iceland"
+    },
+    "BRF": {
+      "name": "Breiðafjörður",
+      "icon": "🌊",
+      "blurb": "Erik the Red sailed from here around 982 to find the land in the west.",
+      "today": "Breiðafjörður, Iceland",
+      "src": "Saga of Erik the Red 2"
+    },
+    "EYR": {
+      "name": "Eyrar harbour",
+      "icon": "⚓",
+      "blurb": "Bjarni Herjólfsson sailed from Eyrar for Greenland, was blown off course and sighted America.",
+      "today": "Eyrarbakki, Iceland",
+      "src": "Saga of the Greenlanders 2"
+    },
+    "BRT": {
+      "name": "Brattahlíð, Erik's farm",
+      "icon": "🏡",
+      "blurb": "Erik the Red's farm.",
+      "today": "Qassiarsuk, Greenland",
+      "src": "Saga of Erik the Red 2"
+    },
+    "THJ": {
+      "name": "Thjodhild's church",
+      "icon": "⛪",
+      "blurb": "Erik's wife became a Christian and built a small church, refusing to live with him until he converted.",
+      "today": "Qassiarsuk, Greenland",
+      "src": "Saga of Erik the Red 5"
+    },
+    "GRD": {
+      "name": "Garðar",
+      "icon": "🏡",
+      "blurb": "A great farm, later the bishop's seat.",
+      "today": "Igaliku, Greenland",
+      "src": "Saga of Erik the Red"
+    },
+    "WSE": {
+      "name": "The Western Settlement",
+      "icon": "🏘️",
+      "blurb": "A second, northern settlement.",
+      "today": "Near Nuuk, Greenland",
+      "src": "Saga of Erik the Red"
+    },
+    "WAL": {
+      "name": "Walrus ivory hunt",
+      "icon": "🦭",
+      "blurb": "Walrus tusks and hides were Greenland's great export.",
+      "today": "Disko Bay, Greenland",
+      "src": "The King's Mirror"
+    },
+    "NRS": {
+      "name": "The northern hunting grounds",
+      "icon": "🧊",
+      "blurb": "The Norðrsetr, the northern hunting grounds.",
+      "today": "Disko Bay, Greenland",
+      "src": "Arneborg, Greenland and Europe"
+    },
+    "HLL": {
+      "name": "Erik's hall",
+      "icon": "🍖",
+      "blurb": "Erik's hall.",
+      "today": "Qassiarsuk, Greenland",
+      "src": "Saga of the Greenlanders"
+    },
+    "ICE": {
+      "name": "The ice fjord",
+      "icon": "🧊",
+      "blurb": "Icebergs calved from the glaciers.",
+      "today": "Greenland",
+      "src": "The King's Mirror"
+    },
+    "ESF": {
+      "name": "Eiriksfjord",
+      "icon": "🌊",
+      "blurb": "The fjord where Erik settled.",
+      "today": "Tunulliarfik fjord, Greenland",
+      "src": "Saga of Erik the Red 2"
+    },
+    "HRJ": {
+      "name": "Herjolfsnes",
+      "icon": "⚓",
+      "blurb": "Herjolf's farm near the southern tip, the first landfall from Iceland.",
+      "today": "Ikigait, Greenland",
+      "src": "Saga of the Greenlanders 2"
+    },
+    "LAM": {
+      "name": "L'Anse aux Meadows",
+      "icon": "🏘️",
+      "blurb": "The only proven Norse site in America, found in 1960. Wood cut there has been dated to 1021.",
+      "today": "L'Anse aux Meadows, Canada",
+      "src": "Ingstad, The Norse Discovery of America; Kuitems et al., Nature 2021"
+    },
+    "HUT": {
+      "name": "The turf halls",
+      "icon": "🏠",
+      "blurb": "Turf halls in the Icelandic style.",
+      "today": "L'Anse aux Meadows, Canada",
+      "src": "Ingstad, The Norse Discovery of America"
+    },
+    "SMT": {
+      "name": "The smithy",
+      "icon": "🔨",
+      "blurb": "A smithy where bog iron was worked.",
+      "today": "L'Anse aux Meadows, Canada",
+      "src": "Ingstad, The Norse Discovery of America"
+    },
+    "GRP": {
+      "name": "Wild grapes",
+      "icon": "🍇",
+      "blurb": "A German in the crew found grapes, and Leif named the land Vinland.",
+      "today": "Eastern Canada",
+      "src": "Saga of the Greenlanders 4",
+      "debated": "Where Vinland lay is argued."
+    },
+    "BTN": {
+      "name": "Butternuts from the south",
+      "icon": "🌰",
+      "blurb": "Butternuts found at the site grow only far to the south: proof of voyages beyond.",
+      "today": "L'Anse aux Meadows, Canada",
+      "src": "Ingstad, The Norse Discovery of America"
+    },
+    "SKR": {
+      "name": "Meeting the Skrælings",
+      "icon": "🤝",
+      "blurb": "The Norse traded cloth for furs with the people they called Skrælings, then fought them.",
+      "today": "Eastern Canada",
+      "src": "Saga of Erik the Red"
+    },
+    "SAL": {
+      "name": "Salmon in the river",
+      "icon": "🐟",
+      "blurb": "Salmon bigger than any they had seen.",
+      "today": "Eastern Canada",
+      "src": "Saga of the Greenlanders"
+    },
+    "TRE": {
+      "name": "Timber for Greenland",
+      "icon": "🪵",
+      "blurb": "Timber, which Greenland lacked, was loaded for home.",
+      "today": "Eastern Canada",
+      "src": "Saga of the Greenlanders"
+    },
+    "LFB": {
+      "name": "Leifsbúðir",
+      "icon": "🏠",
+      "blurb": "Leif's booths, the houses he built.",
+      "today": "Eastern Canada",
+      "src": "Saga of the Greenlanders",
+      "debated": "Whether L'Anse aux Meadows is Leifsbúðir is debated."
+    },
+    "BAY": {
+      "name": "Épaves Bay",
+      "icon": "🌊",
+      "blurb": "The shallow bay by the site.",
+      "today": "L'Anse aux Meadows, Canada",
+      "src": "Ingstad, The Norse Discovery of America"
+    },
+    "$FAR": {
+      "name": "By the Faroes",
+      "icon": "⛵",
+      "blurb": "Past the Faroes, keeping Shetland in sight.",
+      "src": "Landnámabók (Hauksbók)"
+    },
+    "$OPN": {
+      "name": "Across open sea",
+      "icon": "⛵",
+      "blurb": "Days out of sight of land.",
+      "src": "Landnámabók"
+    },
+    "$GRN": {
+      "name": "West to Greenland",
+      "icon": "⛵",
+      "blurb": "West from Iceland to Greenland.",
+      "src": "Saga of Erik the Red 2"
+    },
+    "$IRM": {
+      "name": "Round Cape Farewell",
+      "icon": "⛵",
+      "blurb": "Round Greenland's southern cape.",
+      "src": "Landnámabók"
+    },
+    "$HEL": {
+      "name": "By Helluland and Markland",
+      "icon": "⛵",
+      "blurb": "Leif named a land of flat stones Helluland and a land of forests Markland.",
+      "src": "Saga of the Greenlanders"
+    },
+    "$LBR": {
+      "name": "Down the Labrador coast",
+      "icon": "⛵",
+      "blurb": "South along the coast.",
+      "src": "Saga of the Greenlanders"
+    },
+    "~FOG": {
+      "name": "Hafvilla, the sea fog",
+      "icon": "🌫️",
+      "blurb": "Hafvilla: lost in fog with no sense of direction, as Bjarni was. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Saga of the Greenlanders 2"
+    },
+    "~ICE": {
+      "name": "Pack ice",
+      "icon": "🧊",
+      "blurb": "Sea ice could trap ships off Greenland. It locks day 9 until the next turn of whoever drew it.",
+      "src": "The King's Mirror"
+    }
+  }
+}

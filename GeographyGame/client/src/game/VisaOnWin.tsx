@@ -10,7 +10,7 @@ const SEEN_KEY = (gameId: string) => `visa-seen-${gameId}`;
 
 /**
  * When the player wins a Grand Tour game that opens new decks, shows the Visa granted card, once per game. "See the
- * tour" goes home to the level the new decks are on, where they pulse.
+ * tour" goes home to the level the new decks are on, where they pulse; for a history deck, in the past's tree.
  */
 export default function VisaOnWin({ game }: { game: Game }) {
   const { me } = useUser();
@@ -28,9 +28,11 @@ export default function VisaOnWin({ game }: { game: Game }) {
     if (!won || !me || asked.current || localStorage.getItem(SEEN_KEY(game.id))) return;
     asked.current = true;
     getTour().then(
-      ({ decks }) => {
+      ({ decks, then }) => {
         localStorage.setItem(SEEN_KEY(game.id), "1");
-        const tour = buildTour(decks);
+        // a history deck's win opens decks in the past's tree
+        const past = !!then?.some((d) => d.tileSet === game.tileSet);
+        const tour = past ? buildTour(then!, "then") : buildTour(decks);
         const from = tour.nodes.find((n) => n.tileSet === game.tileSet);
         const granted = visasFromWin(tour, game.tileSet);
         if (from && granted.length) setCard({ tour, from, decks: granted });
@@ -50,7 +52,7 @@ export default function VisaOnWin({ game }: { game: Game }) {
       from={from}
       decks={decks}
       onClose={() => setCard(undefined)}
-      onSeeTour={() => navigate(`/?at=${encodeURIComponent(level)}&fresh=${decks.map((d) => encodeURIComponent(d.id)).join(",")}`)}
+      onSeeTour={() => navigate(`/?at=${encodeURIComponent(level)}&fresh=${decks.map((d) => encodeURIComponent(d.id)).join(",")}${tour.era === "then" ? "&era=then" : ""}`)}
     />
   );
 }

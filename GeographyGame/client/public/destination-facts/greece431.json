@@ -1,0 +1,242 @@
+{
+  "deck": "greece431",
+  "title": "Classical Greece",
+  "tiles": {
+    "ATT": {
+      "name": "Attica",
+      "icon": "",
+      "blurb": "Capital: Athens.",
+      "today": "Attica"
+    },
+    "MEG": {
+      "name": "Megaris",
+      "icon": "",
+      "blurb": "Capital: Megara.",
+      "today": "West Attica"
+    },
+    "BOE": {
+      "name": "Boeotia",
+      "icon": "",
+      "blurb": "Capital: Thebes.",
+      "today": "Boeotia"
+    },
+    "PHO": {
+      "name": "Phocis",
+      "icon": "",
+      "blurb": "Capital: Delphi.",
+      "today": "Phocis"
+    },
+    "LOC": {
+      "name": "Locris",
+      "icon": "",
+      "blurb": "Capital: Opus and Amphissa.",
+      "today": "Phthiotis and Phocis"
+    },
+    "EUB": {
+      "name": "Euboea",
+      "icon": "",
+      "blurb": "Capital: Chalcis and Eretria.",
+      "today": "Euboea"
+    },
+    "AET": {
+      "name": "Aetolia",
+      "icon": "",
+      "blurb": "Capital: Thermon.",
+      "today": "Aetolia"
+    },
+    "ACA": {
+      "name": "Acarnania",
+      "icon": "",
+      "blurb": "Capital: Stratos.",
+      "today": "Acarnania"
+    },
+    "EPI": {
+      "name": "Epirus",
+      "icon": "",
+      "blurb": "Capital: Dodona.",
+      "today": "Epirus, Greece and southern Albania"
+    },
+    "TSL": {
+      "name": "Thessaly",
+      "icon": "",
+      "blurb": "Capital: Larissa and Pharsalus.",
+      "today": "Thessaly"
+    },
+    "MCN": {
+      "name": "Macedon",
+      "icon": "",
+      "blurb": "Capital: Aigai and Pella.",
+      "today": "Greek Macedonia"
+    },
+    "CHA": {
+      "name": "Chalcidice",
+      "icon": "",
+      "blurb": "Capital: Olynthus and Potidaea.",
+      "today": "Chalkidiki"
+    },
+    "THR": {
+      "name": "Thrace",
+      "icon": "",
+      "blurb": "Capital: Abdera.",
+      "today": "Thrace"
+    },
+    "HEL": {
+      "name": "The Hellespont",
+      "icon": "",
+      "blurb": "Capital: Byzantium.",
+      "today": "The Dardanelles and the Bosporus"
+    },
+    "CRN": {
+      "name": "Corinthia",
+      "icon": "",
+      "blurb": "Capital: Corinth.",
+      "today": "Corinthia"
+    },
+    "SCY": {
+      "name": "Sicyon",
+      "icon": "",
+      "blurb": "Capital: Sicyon.",
+      "today": "Western Corinthia"
+    },
+    "ACH": {
+      "name": "Achaea",
+      "icon": "",
+      "blurb": "Capital: Patrae.",
+      "today": "Achaea"
+    },
+    "ELI": {
+      "name": "Elis",
+      "icon": "",
+      "blurb": "Capital: Elis and Olympia.",
+      "today": "Elis"
+    },
+    "ARC": {
+      "name": "Arcadia",
+      "icon": "",
+      "blurb": "Capital: Tegea and Mantinea.",
+      "today": "Arcadia"
+    },
+    "AGS": {
+      "name": "Argolis",
+      "icon": "",
+      "blurb": "Capital: Argos.",
+      "today": "Argolis"
+    },
+    "LAC": {
+      "name": "Laconia",
+      "icon": "",
+      "blurb": "Capital: Sparta.",
+      "today": "Laconia"
+    },
+    "MES": {
+      "name": "Messenia",
+      "icon": "",
+      "blurb": "Its people, the helots, farmed the land for Spartan masters and revolted whenever they could.",
+      "today": "Messenia, ruled by Sparta"
+    },
+    "AIG": {
+      "name": "Aegina",
+      "icon": "",
+      "blurb": "Capital: Aegina.",
+      "today": "Aegina"
+    },
+    "CRC": {
+      "name": "Corcyra",
+      "icon": "",
+      "blurb": "Capital: Corcyra.",
+      "today": "Corfu"
+    },
+    "CYC": {
+      "name": "The Cyclades",
+      "icon": "",
+      "blurb": "Capital: Delos.",
+      "today": "The Cyclades"
+    },
+    "CRE": {
+      "name": "Crete",
+      "icon": "",
+      "blurb": "Capital: Gortyn and Knossos.",
+      "today": "Crete"
+    },
+    "RHO": {
+      "name": "Rhodes",
+      "icon": "",
+      "blurb": "Capital: Lindos and Ialysos.",
+      "today": "Rhodes"
+    },
+    "LES": {
+      "name": "Lesbos",
+      "icon": "",
+      "blurb": "Capital: Mytilene.",
+      "today": "Lesbos"
+    },
+    "CHI": {
+      "name": "Chios",
+      "icon": "",
+      "blurb": "Capital: Chios.",
+      "today": "Chios"
+    },
+    "SAM": {
+      "name": "Samos",
+      "icon": "",
+      "blurb": "Capital: Samos.",
+      "today": "Samos"
+    },
+    "AEO": {
+      "name": "Aeolis",
+      "icon": "",
+      "blurb": "Capital: Cyme.",
+      "today": "The coast round İzmir's gulf, Turkey"
+    },
+    "ION": {
+      "name": "Ionia",
+      "icon": "",
+      "blurb": "Capital: Miletus and Ephesus.",
+      "today": "The coast south of İzmir, Turkey"
+    },
+    "CAR": {
+      "name": "Caria",
+      "icon": "",
+      "blurb": "Capital: Halicarnassus.",
+      "today": "The Bodrum peninsula, Turkey"
+    },
+    "LYD": {
+      "name": "Lydia",
+      "icon": "",
+      "blurb": "Capital: Sardis.",
+      "today": "Western Turkey, a Persian satrapy"
+    },
+    "SRC": {
+      "name": "Syracuse",
+      "icon": "",
+      "blurb": "Capital: Syracuse.",
+      "today": "Eastern Sicily"
+    },
+    "MGR": {
+      "name": "Magna Graecia",
+      "icon": "",
+      "blurb": "Capital: Taras.",
+      "today": "Southern Italy"
+    },
+    "$AEG": {
+      "name": "Aegean Sea",
+      "icon": "",
+      "blurb": "Links 18 places."
+    },
+    "$SAR": {
+      "name": "Saronic Gulf",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$GCO": {
+      "name": "Gulf of Corinth",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$IOS": {
+      "name": "Ionian Sea",
+      "icon": "",
+      "blurb": "Links 7 places."
+    }
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "deck": "hampi1520",
+  "title": "Vijayanagara",
+  "tiles": {
+    "MHN": {
+      "name": "The Mahanavami platform",
+      "icon": "🏛️",
+      "blurb": "The stone platform from which the king watched the great autumn festival, its sides carved with hunts and dancers.",
+      "at": [
+        15.318,
+        76.472
+      ]
+    },
+    "FST": {
+      "name": "The Mahanavami festival",
+      "icon": "🎉",
+      "blurb": "Nine days of parades, sacrifices and reviews of troops, described in wonder by the Portuguese Domingo Paes.",
+      "at": [
+        15.3182,
+        76.4722
+      ]
+    },
+    "STP": {
+      "name": "The stepped tank",
+      "icon": "💧",
+      "blurb": "A square tank of stepped black stone, fed by an aqueduct.",
+      "at": [
+        15.3172,
+        76.4718
+      ]
+    },
+    "QBT": {
+      "name": "The queen's bath",
+      "icon": "🛁",
+      "blurb": "An arcaded pool, perhaps for the king and his women.",
+      "at": [
+        15.316,
+        76.474
+      ]
+    },
+    "AUD": {
+      "name": "The king's audience hall",
+      "icon": "👑",
+      "blurb": "The hundred-pillared hall where the king received envoys.",
+      "at": [
+        15.3178,
+        76.4715
+      ]
+    },
+    "KDR": {
+      "name": "Krishnadevaraya's court",
+      "icon": "🤴",
+      "blurb": "Krishnadevaraya, the empire's greatest king, poet and patron, who took Raichur from Bijapur in 1520.",
+      "at": [
+        15.3176,
+        76.4718
+      ]
+    },
+    "LTS": {
+      "name": "The Lotus Mahal",
+      "icon": "🪷",
+      "blurb": "A two-storey pavilion with lobed arches in the women's quarter.",
+      "at": [
+        15.322,
+        76.472
+      ]
+    },
+    "ELS": {
+      "name": "The elephant stables",
+      "icon": "🐘",
+      "blurb": "Domed stables for the royal elephants.",
+      "at": [
+        15.3225,
+        76.474
+      ]
+    },
+    "WCH": {
+      "name": "The watchtowers",
+      "icon": "🗼",
+      "blurb": "Towers on the walls of the women's quarter.",
+      "at": [
+        15.3215,
+        76.4725
+      ]
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💰",
+      "blurb": "The royal treasury.",
+      "at": [
+        15.321,
+        76.4715
+      ]
+    },
+    "HZR": {
+      "name": "The Hazara Rama temple",
+      "icon": "🛕",
+      "blurb": "The king's own temple, its walls carved with the story of the Ramayana.",
+      "at": [
+        15.32,
+        76.472
+      ]
+    },
+    "VRP": {
+      "name": "The Virupaksha temple",
+      "icon": "🛕",
+      "blurb": "The temple of Shiva as Virupaksha, older than the city; Krishnadevaraya added its gate tower.",
+      "at": [
+        15.335,
+        76.46
+      ]
+    },
+    "BZR": {
+      "name": "The Virupaksha bazaar",
+      "icon": "🧺",
+      "blurb": "A colonnaded street of shops running from the temple.",
+      "at": [
+        15.3355,
+        76.463
+      ]
+    },
+    "HMK": {
+      "name": "Hemakuta hill",
+      "icon": "⛰️",
+      "blurb": "A rocky hill covered with small early temples.",
+      "at": [
+        15.3335,
+        76.4585
+      ]
+    },
+    "GNS": {
+      "name": "The giant Ganesha",
+      "icon": "🐘",
+      "blurb": "Giant statues of Ganesha carved from boulders.",
+      "at": [
+        15.3315,
+        76.459
+      ]
+    },
+    "NRS": {
+      "name": "The Lakshmi Narasimha",
+      "icon": "🦁",
+      "blurb": "A monolith of Vishnu as the man-lion, made in 1528.",
+      "at": [
+        15.33,
+        76.4585
+      ]
+    },
+    "DVD": {
+      "name": "Temple dancers",
+      "icon": "💃",
+      "blurb": "Temple dancers were rich and honoured, wrote the Portuguese.",
+      "at": [
+        15.3348,
+        76.4602
+      ]
+    },
+    "KRT": {
+      "name": "The Krishna temple",
+      "icon": "🛕",
+      "blurb": "Krishnadevaraya built this temple in 1515 for an image of Krishna taken in war.",
+      "at": [
+        15.3305,
+        76.461
+      ]
+    },
+    "KBZ": {
+      "name": "The Krishna bazaar",
+      "icon": "🧺",
+      "blurb": "The market street before the Krishna temple.",
+      "at": [
+        15.331,
+        76.463
+      ]
+    },
+    "HRS": {
+      "name": "Horse traders from Arabia",
+      "icon": "🐎",
+      "blurb": "Warhorses from Arabia and Persia, shipped via Goa, were the empire's costliest import.",
+      "at": [
+        15.3312,
+        76.4625
+      ]
+    },
+    "GEM": {
+      "name": "Gems sold by the measure",
+      "icon": "💎",
+      "blurb": "Paes says diamonds and rubies were sold in the bazaar by the heap.",
+      "at": [
+        15.3308,
+        76.4635
+      ]
+    },
+    "PTG": {
+      "name": "Portuguese merchants",
+      "icon": "⛵",
+      "blurb": "Portuguese traders and horse dealers, allies against Bijapur.",
+      "at": [
+        15.3315,
+        76.464
+      ]
+    },
+    "VTL": {
+      "name": "The Vitthala temple",
+      "icon": "🛕",
+      "blurb": "The richly carved temple of Vishnu as Vitthala, being enlarged in these years.",
+      "at": [
+        15.342,
+        76.474
+      ]
+    },
+    "CHR": {
+      "name": "The stone chariot",
+      "icon": "🛞",
+      "blurb": "A shrine to Garuda carved as a stone temple chariot.",
+      "at": [
+        15.3418,
+        76.4738
+      ]
+    },
+    "MSP": {
+      "name": "The musical pillars",
+      "icon": "🎵",
+      "blurb": "Clusters of thin stone pillars that ring when tapped.",
+      "at": [
+        15.3421,
+        76.4742
+      ]
+    },
+    "TNG": {
+      "name": "The Tungabhadra",
+      "icon": "🏞️",
+      "blurb": "The rocky river along the city's north side.",
+      "at": [
+        15.34,
+        76.465
+      ]
+    },
+    "CRC": {
+      "name": "Coracle crossing",
+      "icon": "🛶",
+      "blurb": "Round boats of woven bamboo and hide, still used today.",
+      "at": [
+        15.339,
+        76.468
+      ]
+    },
+    "KDN": {
+      "name": "The king's balance",
+      "icon": "⚖️",
+      "blurb": "A stone frame where kings were weighed against gold and jewels to give to priests.",
+      "at": [
+        15.34,
+        76.471
+      ]
+    },
+    "MTG": {
+      "name": "Matanga hill",
+      "icon": "⛰️",
+      "blurb": "The highest hill, with views over the whole city.",
+      "at": [
+        15.334,
+        76.465
+      ]
+    },
+    "ACH": {
+      "name": "Achyutaraya site",
+      "icon": "🛕",
+      "blurb": "Where King Achyutaraya would build his temple in 1534.",
+      "at": [
+        15.336,
+        76.468
+      ]
+    },
+    "BLD": {
+      "name": "The boulder fields",
+      "icon": "🪨",
+      "blurb": "Fields of giant granite boulders surround the city.",
+      "at": [
+        15.33,
+        76.47
+      ]
+    },
+    "AQU": {
+      "name": "The aqueducts",
+      "icon": "🌊",
+      "blurb": "Stone channels carried river water to the royal centre.",
+      "at": [
+        15.32,
+        76.47
+      ]
+    },
+    "WAL": {
+      "name": "The seven rings of walls",
+      "icon": "🧱",
+      "blurb": "Abdur Razzaq, a Persian envoy in 1443, counted seven rings of walls.",
+      "at": [
+        15.31,
+        76.46
+      ]
+    },
+    "SNS": {
+      "name": "Sunset over the boulders",
+      "icon": "🌅",
+      "blurb": "Sunset over the boulders from Hemakuta.",
+      "at": [
+        15.333,
+        76.459
+      ]
+    },
+    "ANG": {
+      "name": "Anegundi",
+      "icon": "🏰",
+      "blurb": "The older fortress town across the river.",
+      "at": [
+        15.35,
+        76.49
+      ]
+    },
+    "ANJ": {
+      "name": "Anjanadri hill",
+      "icon": "🐒",
+      "blurb": "The hill held to be the birthplace of the monkey god Hanuman.",
+      "at": [
+        15.353,
+        76.488
+      ]
+    },
+    "KML": {
+      "name": "Kamalapura",
+      "icon": "🏘️",
+      "blurb": "A town south of the royal centre, with its own great tank.",
+      "at": [
+        15.305,
+        76.47
+      ]
+    },
+    "HSP": {
+      "name": "Hospet's new town",
+      "icon": "🏘️",
+      "blurb": "Nagalapura, the new town Krishnadevaraya built for his mother.",
+      "at": [
+        15.27,
+        76.39
+      ]
+    },
+    "PTK": {
+      "name": "Pattadakal",
+      "icon": "🛕",
+      "blurb": "Chalukya temples of the 700s, two days' ride north.",
+      "at": [
+        15.948,
+        75.816
+      ]
+    },
+    "AIH": {
+      "name": "Aihole",
+      "icon": "🛕",
+      "blurb": "Over a hundred early temples, an experiment in stone.",
+      "at": [
+        16.021,
+        75.882
+      ]
+    },
+    "BDM": {
+      "name": "Badami",
+      "icon": "🗿",
+      "blurb": "Cave temples cut into red sandstone cliffs.",
+      "at": [
+        15.918,
+        75.676
+      ]
+    },
+    "TNK": {
+      "name": "The great tank at Nagalapura",
+      "icon": "🌊",
+      "blurb": "Paes watched thousands of men building a great reservoir near Nagalapura, with help from a Portuguese engineer.",
+      "at": [
+        15.25,
+        76.37
+      ]
+    },
+    "$PLQ": {
+      "name": "A palanquin",
+      "icon": "🪑",
+      "blurb": "A palanquin."
+    },
+    "$ELE": {
+      "name": "An elephant",
+      "icon": "🐘",
+      "blurb": "An elephant."
+    },
+    "$CRC": {
+      "name": "A coracle",
+      "icon": "🛶",
+      "blurb": "A coracle across the river."
+    }
+  }
+}

@@ -4,6 +4,7 @@ import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
 import type { Destination, Game, GameActivity, GameMode, Goal, GoalProgress, PlayerHand, Tile } from "../src/api/types";
 import { passwordProblem } from "../src/account/credentialRules";
+import { HISTORY_TREE } from "./historyTree";
 import { TOUR_TREE } from "./tourTree";
 
 /**
@@ -307,7 +308,7 @@ export class FakeApi {
       return found ? ok(found) : problem(404, "Not Found");
     }
 
-    if (method === "GET" && path === "api/tour") return ok({ decks: this.tour(user) });
+    if (method === "GET" && path === "api/tour") return ok({ decks: this.tour(user), then: this.history(user) });
 
     const create = path.match(/^api\/games\/create\/(\d+)$/);
     if (method === "POST" && create) {
@@ -426,6 +427,23 @@ export class FakeApi {
     return TOUR_TREE.map(([id, name, kind, parents, tileSet]) => {
       const stamp = user.stamps.find((s) => s.tileSet === tileSet);
       return { id, name, kind, parents, tileSet, played: stamp?.played ?? 0, won: stamp?.won ?? 0, visa: visa(id) };
+    });
+  }
+
+  /**
+   * The past's tree for `user`, as GrandTour.cs works it out: regions give no visa, a deck with no history deck above it
+   * is open to everyone, and the rest need a win on each parent (a planned parent passes on its own need).
+   */
+  history(user: FakeUser) {
+    const won = (tileSet: number | null) => tileSet !== null && (user.stamps.find((s) => s.tileSet === tileSet)?.won ?? 0) > 0;
+    const byId = new Map(HISTORY_TREE.map((row) => [row[0], row]));
+    const visa = (id: string): boolean => {
+      const [, , kind, parents] = byId.get(id)!;
+      return kind === 6 || parents.filter((p) => byId.get(p)![2] !== 6).every((p) => (byId.get(p)![4] === null ? visa(p) : won(byId.get(p)![4])));
+    };
+    return HISTORY_TREE.map(([id, name, kind, parents, tileSet, year]) => {
+      const stamp = user.stamps.find((s) => s.tileSet === tileSet);
+      return { id, name, kind, parents, tileSet, played: stamp?.played ?? 0, won: stamp?.won ?? 0, visa: visa(id), year };
     });
   }
 

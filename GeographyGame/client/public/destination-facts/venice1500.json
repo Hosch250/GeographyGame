@@ -1,0 +1,399 @@
+{
+  "deck": "venice1500",
+  "title": "Venice",
+  "tiles": {
+    "SMK": {
+      "name": "St Mark's",
+      "icon": "⛪",
+      "blurb": "The doge's own chapel, glittering with mosaics and treasure taken from Constantinople in 1204.",
+      "at": [
+        45.4345,
+        12.3397
+      ]
+    },
+    "DOG": {
+      "name": "The Doge's palace",
+      "icon": "🏰",
+      "blurb": "The pink and white Gothic palace of the doge and the councils that really governed the Republic.",
+      "at": [
+        45.4337,
+        12.3404
+      ]
+    },
+    "GRC": {
+      "name": "The Great Council",
+      "icon": "🗳️",
+      "blurb": "Every noble over 25, some 2,000 men, sat in the Great Council, which elected the doge and the magistrates.",
+      "at": [
+        45.4335,
+        12.3402
+      ]
+    },
+    "CLK": {
+      "name": "The new clock tower",
+      "icon": "🕰️",
+      "blurb": "The Torre dell'Orologio, finished in 1499, with bronze Moors who strike the hours.",
+      "at": [
+        45.4344,
+        12.3391
+      ]
+    },
+    "PIA": {
+      "name": "The Piazza",
+      "icon": "🕊️",
+      "blurb": "The great square before St Mark's, the city's stage for processions.",
+      "at": [
+        45.4341,
+        12.3385
+      ]
+    },
+    "HRS": {
+      "name": "The bronze horses",
+      "icon": "🐎",
+      "blurb": "Four gilded bronze horses from ancient Constantinople, set over the basilica's doors.",
+      "at": [
+        45.4346,
+        12.3394
+      ]
+    },
+    "RIA": {
+      "name": "The wooden Rialto bridge",
+      "icon": "🌉",
+      "blurb": "The only bridge across the Grand Canal: a wooden drawbridge lined with shops. It collapsed in 1524.",
+      "at": [
+        45.438,
+        12.3359
+      ]
+    },
+    "MKT": {
+      "name": "The Rialto market",
+      "icon": "🧺",
+      "blurb": "Fruit, vegetables and goods from three continents, sold every morning by the bridge.",
+      "at": [
+        45.4392,
+        12.3348
+      ]
+    },
+    "BNK": {
+      "name": "The bankers' benches",
+      "icon": "🪙",
+      "blurb": "Bankers sat at benches (banchi) under the porticoes, moving money by writing in their books.",
+      "at": [
+        45.4386,
+        12.3355
+      ]
+    },
+    "FON": {
+      "name": "The Fondaco dei Tedeschi",
+      "icon": "🏛️",
+      "blurb": "The German merchants' warehouse and lodging on the canal. It burned in 1505 and was rebuilt with frescoes by Giorgione and Titian.",
+      "at": [
+        45.4385,
+        12.3367
+      ]
+    },
+    "SPC": {
+      "name": "The spice warehouses",
+      "icon": "🌶️",
+      "blurb": "Pepper, cloves and nutmeg from the Indies, bought in Alexandria and Beirut. Portugal's new sea route threatened the trade.",
+      "at": [
+        45.439,
+        12.3352
+      ]
+    },
+    "FSH": {
+      "name": "The fish market",
+      "icon": "🐟",
+      "blurb": "The lagoon's catch, sold at dawn by the Grand Canal.",
+      "at": [
+        45.4397,
+        12.334
+      ]
+    },
+    "ARS": {
+      "name": "The Arsenal",
+      "icon": "⚓",
+      "blurb": "The state shipyard, the largest industrial site in Europe, with some 2,000 workers.",
+      "at": [
+        45.435,
+        12.35
+      ]
+    },
+    "GAL": {
+      "name": "A galley built in a day",
+      "icon": "🚢",
+      "blurb": "Ships were built on a production line; in 1574 a galley was assembled while the French king dined.",
+      "at": [
+        45.4355,
+        12.351
+      ]
+    },
+    "ROP": {
+      "name": "The rope walk",
+      "icon": "🪢",
+      "blurb": "The Tana, a hall over 300 metres long where the fleet's rope was twisted.",
+      "at": [
+        45.4342,
+        12.352
+      ]
+    },
+    "BUC": {
+      "name": "The Bucintoro",
+      "icon": "🛶",
+      "blurb": "The doge's gilded state barge, rowed out each Ascension Day for the marriage of Venice to the sea.",
+      "at": [
+        45.4348,
+        12.3495
+      ]
+    },
+    "SPZ": {
+      "name": "San Pietro di Castello",
+      "icon": "⛪",
+      "blurb": "Venice's cathedral, far from St Mark's on an island at the city's eastern edge.",
+      "at": [
+        45.4343,
+        12.3605
+      ]
+    },
+    "ALD": {
+      "name": "Aldus Manutius's press",
+      "icon": "📚",
+      "blurb": "Aldus Manutius printed Greek classics and small, cheap books in italic type, the first paperbacks.",
+      "at": [
+        45.4385,
+        12.329
+      ]
+    },
+    "BKS": {
+      "name": "The booksellers of the Merceria",
+      "icon": "📖",
+      "blurb": "Venice was Europe's printing capital, with over 100 presses; books were sold along the Merceria.",
+      "at": [
+        45.436,
+        12.338
+      ]
+    },
+    "SCU": {
+      "name": "The Scuola di San Marco",
+      "icon": "🦁",
+      "blurb": "The great confraternity of St Mark, its marble front just rebuilt.",
+      "at": [
+        45.4398,
+        12.3415
+      ]
+    },
+    "FRA": {
+      "name": "The Frari",
+      "icon": "⛪",
+      "blurb": "The Franciscans' brick church, with Giovanni Bellini's altarpiece of 1488.",
+      "at": [
+        45.4369,
+        12.3264
+      ]
+    },
+    "BEL": {
+      "name": "Giovanni Bellini's studio",
+      "icon": "🎨",
+      "blurb": "Giovanni Bellini, the Republic's official painter, taught Giorgione and Titian.",
+      "at": [
+        45.4385,
+        12.3375
+      ]
+    },
+    "SRO": {
+      "name": "San Rocco",
+      "icon": "⛪",
+      "blurb": "The confraternity of St Roch, protector against plague, whose church was finished around 1500.",
+      "at": [
+        45.4364,
+        12.3255
+      ]
+    },
+    "GCN": {
+      "name": "The Grand Canal",
+      "icon": "🌊",
+      "blurb": "The S-shaped main street of the city, lined with merchant palaces.",
+      "at": [
+        45.4325,
+        12.329
+      ]
+    },
+    "GON": {
+      "name": "A gondola",
+      "icon": "🚣",
+      "blurb": "Gondolas were brightly painted; the law requiring them to be black came in the 1560s.",
+      "at": [
+        45.436,
+        12.333
+      ]
+    },
+    "CDO": {
+      "name": "The Ca' d'Oro",
+      "icon": "🏛️",
+      "blurb": "The House of Gold on the Grand Canal, its Gothic front once gilded.",
+      "at": [
+        45.4407,
+        12.3343
+      ]
+    },
+    "TRA": {
+      "name": "A regatta",
+      "icon": "🚣",
+      "blurb": "Races of rowing boats along the Grand Canal.",
+      "at": [
+        45.433,
+        12.327
+      ]
+    },
+    "GHE": {
+      "name": "The Ghetto foundries",
+      "icon": "🔥",
+      "blurb": "The copper foundry, the getto, in Cannaregio. In 1516 the Jews were confined here, and the word ghetto was born.",
+      "at": [
+        45.4448,
+        12.3265
+      ]
+    },
+    "CRT": {
+      "name": "A courtesan's salon",
+      "icon": "🎭",
+      "blurb": "Venice's educated courtesans were famous across Europe.",
+      "at": [
+        45.437,
+        12.333
+      ]
+    },
+    "MUR": {
+      "name": "Murano glass",
+      "icon": "🫙",
+      "blurb": "The glassmakers' island; the furnaces were moved here in 1291. Crystal-clear glass was a new invention.",
+      "at": [
+        45.458,
+        12.353
+      ]
+    },
+    "BUR": {
+      "name": "Burano lace",
+      "icon": "🧵",
+      "blurb": "The fishing island with brightly painted houses, where lace making grew in the 1500s.",
+      "at": [
+        45.485,
+        12.417
+      ]
+    },
+    "TOR": {
+      "name": "Torcello",
+      "icon": "⛪",
+      "blurb": "The lagoon's first settlement, with its ancient cathedral, by now half deserted by malaria.",
+      "at": [
+        45.498,
+        12.418
+      ]
+    },
+    "LDO": {
+      "name": "The Lido",
+      "icon": "🏖️",
+      "blurb": "The long sandbar between lagoon and sea, where the doge married the Adriatic.",
+      "at": [
+        45.4,
+        12.37
+      ]
+    },
+    "SGM": {
+      "name": "San Giorgio Maggiore",
+      "icon": "⛪",
+      "blurb": "The Benedictine monastery island facing St Mark's. Palladio's church came later in the century.",
+      "at": [
+        45.429,
+        12.343
+      ]
+    },
+    "PAD": {
+      "name": "Padua",
+      "icon": "🎓",
+      "blurb": "Venice's university city, where Copernicus studied medicine from 1501.",
+      "at": [
+        45.4064,
+        11.8768
+      ]
+    },
+    "TRV": {
+      "name": "Treviso",
+      "icon": "🏘️",
+      "blurb": "A walled town on the mainland, crossed by canals.",
+      "at": [
+        45.6669,
+        12.243
+      ]
+    },
+    "BRE": {
+      "name": "The Brenta",
+      "icon": "🏞️",
+      "blurb": "The river between Padua and the lagoon, later lined with Venetian villas.",
+      "at": [
+        45.41,
+        12.02
+      ]
+    },
+    "CHI": {
+      "name": "Chioggia",
+      "icon": "🐟",
+      "blurb": "The fishing town at the lagoon's south end.",
+      "at": [
+        45.219,
+        12.279
+      ]
+    },
+    "ASO": {
+      "name": "Asolo, Caterina Cornaro's court",
+      "icon": "👑",
+      "blurb": "Caterina Cornaro, former queen of Cyprus, kept a court of poets here from 1489.",
+      "at": [
+        45.8,
+        11.915
+      ]
+    },
+    "VIC": {
+      "name": "Vicenza",
+      "icon": "🏛️",
+      "blurb": "A mainland city under Venetian rule, where Palladio would later build.",
+      "at": [
+        45.5455,
+        11.5354
+      ]
+    },
+    "FUS": {
+      "name": "Fusina",
+      "icon": "⚓",
+      "blurb": "Where boats from the Brenta met the lagoon for the crossing to Venice.",
+      "at": [
+        45.418,
+        12.255
+      ]
+    },
+    "PEL": {
+      "name": "Pellestrina",
+      "icon": "🏝️",
+      "blurb": "A thin island of fishermen's villages on the lagoon's sea wall.",
+      "at": [
+        45.28,
+        12.303
+      ]
+    },
+    "$GON": {
+      "name": "A hired gondola",
+      "icon": "🚣",
+      "blurb": "A hired gondola through the canals."
+    },
+    "$BUR": {
+      "name": "A burchiello on the Brenta",
+      "icon": "⛵",
+      "blurb": "A burchiello, the passenger boat towed up the Brenta to Padua."
+    },
+    "$TRG": {
+      "name": "A traghetto",
+      "icon": "🛶",
+      "blurb": "A ferry gondola across the Grand Canal."
+    }
+  }
+}

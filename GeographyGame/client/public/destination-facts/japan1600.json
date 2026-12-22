@@ -1,0 +1,439 @@
+{
+  "deck": "japan1600",
+  "title": "Japan's old provinces",
+  "tiles": {
+    "YMS": {
+      "name": "Yamashiro",
+      "icon": "",
+      "blurb": "Capital: Kyoto.",
+      "today": "Southern Kyoto prefecture"
+    },
+    "YMT": {
+      "name": "Yamato",
+      "icon": "",
+      "blurb": "Capital: Nara.",
+      "today": "Nara prefecture"
+    },
+    "KWC": {
+      "name": "Kawachi",
+      "icon": "",
+      "blurb": "Home of great keyhole-shaped burial mounds of early rulers.",
+      "today": "Eastern Osaka prefecture"
+    },
+    "IZM": {
+      "name": "Izumi",
+      "icon": "",
+      "blurb": "Capital: Sakai.",
+      "today": "South-western Osaka prefecture"
+    },
+    "STU": {
+      "name": "Settsu",
+      "icon": "",
+      "blurb": "Capital: Osaka.",
+      "today": "Northern Osaka and south-eastern Hyōgo"
+    },
+    "IGA": {
+      "name": "Iga",
+      "icon": "",
+      "blurb": "Hill country, later famed for its ninja.",
+      "today": "Western Mie prefecture"
+    },
+    "ISE": {
+      "name": "Ise",
+      "icon": "",
+      "blurb": "Capital: Tsu.",
+      "today": "Most of Mie prefecture"
+    },
+    "SHM": {
+      "name": "Shima",
+      "icon": "",
+      "blurb": "Capital: Toba.",
+      "today": "The Shima peninsula, Mie"
+    },
+    "OWR": {
+      "name": "Owari",
+      "icon": "",
+      "blurb": "Capital: Kiyosu.",
+      "today": "Western Aichi prefecture"
+    },
+    "MKW": {
+      "name": "Mikawa",
+      "icon": "",
+      "blurb": "Capital: Okazaki.",
+      "today": "Eastern Aichi prefecture"
+    },
+    "TTM": {
+      "name": "Tōtōmi",
+      "icon": "",
+      "blurb": "Capital: Hamamatsu.",
+      "today": "Western Shizuoka prefecture"
+    },
+    "SRG": {
+      "name": "Suruga",
+      "icon": "",
+      "blurb": "Capital: Sunpu.",
+      "today": "Central Shizuoka prefecture"
+    },
+    "IZU": {
+      "name": "Izu",
+      "icon": "",
+      "blurb": "A place of exile: Minamoto no Yoritomo was banished here before he founded the first shogunate.",
+      "today": "The Izu peninsula, Shizuoka"
+    },
+    "KAI": {
+      "name": "Kai",
+      "icon": "",
+      "blurb": "Capital: Kōfu.",
+      "today": "Yamanashi prefecture"
+    },
+    "SGM": {
+      "name": "Sagami",
+      "icon": "",
+      "blurb": "Capital: Odawara.",
+      "today": "Most of Kanagawa prefecture"
+    },
+    "MSS": {
+      "name": "Musashi",
+      "icon": "",
+      "blurb": "Capital: Edo.",
+      "today": "Tokyo, Saitama and eastern Kanagawa"
+    },
+    "AWB": {
+      "name": "Awa (Bōsō)",
+      "icon": "",
+      "blurb": "The tip of the Bōsō peninsula, held by the Satomi clan.",
+      "today": "Southern Chiba prefecture"
+    },
+    "KZS": {
+      "name": "Kazusa",
+      "icon": "",
+      "blurb": "One of three provinces whose governor was, in name, always a prince.",
+      "today": "Central Chiba prefecture"
+    },
+    "SMS": {
+      "name": "Shimōsa",
+      "icon": "",
+      "blurb": "Flat country along the Tone river east of Edo.",
+      "today": "Northern Chiba and south-western Ibaraki"
+    },
+    "HTC": {
+      "name": "Hitachi",
+      "icon": "",
+      "blurb": "Capital: Mito.",
+      "today": "Most of Ibaraki prefecture"
+    },
+    "OMI": {
+      "name": "Ōmi",
+      "icon": "",
+      "blurb": "Capital: Ōtsu.",
+      "today": "Shiga prefecture"
+    },
+    "MNO": {
+      "name": "Mino",
+      "icon": "",
+      "blurb": "Capital: Gifu.",
+      "today": "Southern Gifu prefecture"
+    },
+    "HDA": {
+      "name": "Hida",
+      "icon": "",
+      "blurb": "Capital: Takayama.",
+      "today": "Northern Gifu prefecture"
+    },
+    "SNN": {
+      "name": "Shinano",
+      "icon": "",
+      "blurb": "Capital: Matsumoto.",
+      "today": "Nagano prefecture"
+    },
+    "KZK": {
+      "name": "Kōzuke",
+      "icon": "",
+      "blurb": "Mountain country on the north edge of the Kantō plain.",
+      "today": "Gunma prefecture"
+    },
+    "SMT": {
+      "name": "Shimotsuke",
+      "icon": "",
+      "blurb": "Capital: Utsunomiya.",
+      "today": "Tochigi prefecture"
+    },
+    "MTU": {
+      "name": "Mutsu",
+      "icon": "",
+      "blurb": "The largest province, covering the far north of Honshu.",
+      "today": "Fukushima, Miyagi, Iwate and Aomori"
+    },
+    "DEW": {
+      "name": "Dewa",
+      "icon": "",
+      "blurb": "The Japan Sea side of the north.",
+      "today": "Yamagata and Akita prefectures"
+    },
+    "WKS": {
+      "name": "Wakasa",
+      "icon": "",
+      "blurb": "Capital: Obama.",
+      "today": "South-western Fukui prefecture"
+    },
+    "ECZ": {
+      "name": "Echizen",
+      "icon": "",
+      "blurb": "Capital: Kitanoshō.",
+      "today": "Most of Fukui prefecture"
+    },
+    "KGA": {
+      "name": "Kaga",
+      "icon": "",
+      "blurb": "Capital: Kanazawa.",
+      "today": "Southern Ishikawa prefecture"
+    },
+    "NOT": {
+      "name": "Noto",
+      "icon": "",
+      "blurb": "A peninsula reaching into the Japan Sea.",
+      "today": "The Noto peninsula, Ishikawa"
+    },
+    "ETC": {
+      "name": "Etchū",
+      "icon": "",
+      "blurb": "Capital: Toyama.",
+      "today": "Toyama prefecture"
+    },
+    "ECG": {
+      "name": "Echigo",
+      "icon": "",
+      "blurb": "Capital: Kasugayama.",
+      "today": "Niigata prefecture"
+    },
+    "SAD": {
+      "name": "Sado",
+      "icon": "",
+      "blurb": "An island of exiles, among them the emperor Juntoku and the playwright Zeami. Its gold mine opened in 1601.",
+      "today": "Sado Island, Niigata"
+    },
+    "TNB": {
+      "name": "Tanba",
+      "icon": "",
+      "blurb": "Capital: Kameyama.",
+      "today": "Central Kyoto and eastern Hyōgo"
+    },
+    "TNG": {
+      "name": "Tango",
+      "icon": "",
+      "blurb": "A province on the Japan Sea, with the pine-covered sandbar of Amanohashidate.",
+      "today": "Northern Kyoto prefecture"
+    },
+    "TJM": {
+      "name": "Tajima",
+      "icon": "",
+      "blurb": "Capital: Izushi.",
+      "today": "Northern Hyōgo prefecture"
+    },
+    "INB": {
+      "name": "Inaba",
+      "icon": "",
+      "blurb": "Capital: Tottori.",
+      "today": "Eastern Tottori prefecture"
+    },
+    "HOK": {
+      "name": "Hōki",
+      "icon": "",
+      "blurb": "Capital: Yonago.",
+      "today": "Western Tottori prefecture"
+    },
+    "IZO": {
+      "name": "Izumo",
+      "icon": "",
+      "blurb": "Capital: Matsue.",
+      "today": "Eastern Shimane prefecture"
+    },
+    "IWM": {
+      "name": "Iwami",
+      "icon": "",
+      "blurb": "Home of the Iwami Ginzan silver mine, then one of the largest in the world.",
+      "today": "Western Shimane prefecture"
+    },
+    "OKI": {
+      "name": "Oki",
+      "icon": "",
+      "blurb": "Islands of exile; the emperor Go-Daigo escaped from here in 1333.",
+      "today": "The Oki Islands, Shimane"
+    },
+    "HRM": {
+      "name": "Harima",
+      "icon": "",
+      "blurb": "Capital: Himeji.",
+      "today": "South-western Hyōgo prefecture"
+    },
+    "MMS": {
+      "name": "Mimasaka",
+      "icon": "",
+      "blurb": "Capital: Tsuyama.",
+      "today": "Northern Okayama prefecture"
+    },
+    "BZN": {
+      "name": "Bizen",
+      "icon": "",
+      "blurb": "Capital: Okayama.",
+      "today": "South-eastern Okayama prefecture"
+    },
+    "BTC": {
+      "name": "Bitchū",
+      "icon": "",
+      "blurb": "A province on the Inland Sea.",
+      "today": "Western Okayama prefecture"
+    },
+    "BNG": {
+      "name": "Bingo",
+      "icon": "",
+      "blurb": "A province on the Inland Sea.",
+      "today": "Eastern Hiroshima prefecture"
+    },
+    "AKI": {
+      "name": "Aki",
+      "icon": "",
+      "blurb": "Capital: Hiroshima.",
+      "today": "Western Hiroshima prefecture"
+    },
+    "SUO": {
+      "name": "Suō",
+      "icon": "",
+      "blurb": "Capital: Yamaguchi.",
+      "today": "Eastern Yamaguchi prefecture"
+    },
+    "NGT": {
+      "name": "Nagato",
+      "icon": "",
+      "blurb": "Capital: Hagi.",
+      "today": "Western Yamaguchi prefecture"
+    },
+    "KII": {
+      "name": "Kii",
+      "icon": "",
+      "blurb": "Capital: Wakayama.",
+      "today": "Wakayama and southern Mie"
+    },
+    "AWJ": {
+      "name": "Awaji",
+      "icon": "",
+      "blurb": "The island myth says the gods made first.",
+      "today": "Awaji Island, Hyōgo"
+    },
+    "AWS": {
+      "name": "Awa (Shikoku)",
+      "icon": "",
+      "blurb": "Capital: Tokushima.",
+      "today": "Tokushima prefecture"
+    },
+    "SNK": {
+      "name": "Sanuki",
+      "icon": "",
+      "blurb": "Capital: Takamatsu.",
+      "today": "Kagawa prefecture"
+    },
+    "IYO": {
+      "name": "Iyo",
+      "icon": "",
+      "blurb": "Capital: Matsuyama.",
+      "today": "Ehime prefecture"
+    },
+    "TSA": {
+      "name": "Tosa",
+      "icon": "",
+      "blurb": "Capital: Kōchi.",
+      "today": "Kōchi prefecture"
+    },
+    "CKZ": {
+      "name": "Chikuzen",
+      "icon": "",
+      "blurb": "Capital: Hakata.",
+      "today": "Western Fukuoka prefecture"
+    },
+    "CKG": {
+      "name": "Chikugo",
+      "icon": "",
+      "blurb": "Capital: Kurume.",
+      "today": "Southern Fukuoka prefecture"
+    },
+    "BZE": {
+      "name": "Buzen",
+      "icon": "",
+      "blurb": "Capital: Kokura.",
+      "today": "Eastern Fukuoka and northern Ōita"
+    },
+    "BGO": {
+      "name": "Bungo",
+      "icon": "",
+      "blurb": "Capital: Funai.",
+      "today": "Most of Ōita prefecture"
+    },
+    "HZN": {
+      "name": "Hizen",
+      "icon": "",
+      "blurb": "Capital: Saga.",
+      "today": "Saga and Nagasaki prefectures"
+    },
+    "HGO": {
+      "name": "Higo",
+      "icon": "",
+      "blurb": "Capital: Kumamoto.",
+      "today": "Kumamoto prefecture"
+    },
+    "HYG": {
+      "name": "Hyūga",
+      "icon": "",
+      "blurb": "Where myth says the first emperor, Jimmu, set out to conquer Yamato.",
+      "today": "Miyazaki prefecture"
+    },
+    "OSM": {
+      "name": "Ōsumi",
+      "icon": "",
+      "blurb": "The southern tip of Kyushu, held by the Shimazu.",
+      "today": "Eastern Kagoshima prefecture"
+    },
+    "STM": {
+      "name": "Satsuma",
+      "icon": "",
+      "blurb": "Capital: Kagoshima.",
+      "today": "Western Kagoshima prefecture"
+    },
+    "IKI": {
+      "name": "Iki",
+      "icon": "",
+      "blurb": "An island between Kyushu and Korea, ravaged by the Mongol invasions of 1274 and 1281.",
+      "today": "Iki Island, Nagasaki"
+    },
+    "TSU": {
+      "name": "Tsushima",
+      "icon": "",
+      "blurb": "Islands facing Korea, whose Sō lords handled Japan's dealings with Korea.",
+      "today": "Tsushima, Nagasaki"
+    },
+    "$SET": {
+      "name": "The Inland Sea",
+      "icon": "",
+      "blurb": "Links 15 places."
+    },
+    "$JPS": {
+      "name": "The Sea of Japan",
+      "icon": "",
+      "blurb": "Links 20 places."
+    },
+    "$PAC": {
+      "name": "The Pacific coast",
+      "icon": "",
+      "blurb": "Links 20 places."
+    },
+    "$TKD": {
+      "name": "The Tōkaidō",
+      "icon": "",
+      "blurb": "Links 9 places."
+    },
+    "$NKS": {
+      "name": "The Nakasendō",
+      "icon": "",
+      "blurb": "Links 6 places."
+    }
+  }
+}

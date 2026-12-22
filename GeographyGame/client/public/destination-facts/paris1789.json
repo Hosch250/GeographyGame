@@ -1,0 +1,399 @@
+{
+  "deck": "paris1789",
+  "title": "Paris",
+  "tiles": {
+    "PRY": {
+      "name": "The Palais-Royal",
+      "icon": "🏛️",
+      "blurb": "The Duke of Orléans' palace, its arcades rented out to cafés, shops and gambling dens. The police could not enter, so it became the Revolution's forum.",
+      "at": [
+        48.8638,
+        2.3375
+      ]
+    },
+    "DES": {
+      "name": "Desmoulins on a café table",
+      "icon": "📣",
+      "blurb": "On 12 July 1789 the journalist Camille Desmoulins jumped on a table and called Paris to arms after the king dismissed Necker.",
+      "at": [
+        48.865,
+        2.338
+      ]
+    },
+    "CFF": {
+      "name": "Café de Foy",
+      "icon": "☕",
+      "blurb": "The café in the Palais-Royal arcades where Desmoulins made his speech.",
+      "at": [
+        48.8649,
+        2.3378
+      ]
+    },
+    "BKS": {
+      "name": "Pamphlet sellers",
+      "icon": "📄",
+      "blurb": "Hundreds of pamphlets a week poured from the presses, like Sieyès's What Is the Third Estate?",
+      "at": [
+        48.8642,
+        2.3372
+      ]
+    },
+    "CMD": {
+      "name": "The Comédie-Française",
+      "icon": "🎭",
+      "blurb": "The national theatre, since 1782 in its new house on the Left Bank, now the Odéon. Its actors split over the Revolution.",
+      "at": [
+        48.8497,
+        2.3388
+      ]
+    },
+    "NDM": {
+      "name": "Notre-Dame",
+      "icon": "⛪",
+      "blurb": "The Gothic cathedral on the island, soon to be turned into a Temple of Reason.",
+      "at": [
+        48.853,
+        2.3499
+      ]
+    },
+    "STC": {
+      "name": "The Sainte-Chapelle",
+      "icon": "🪟",
+      "blurb": "Saint Louis's chapel of stained glass inside the old royal palace, now the law courts.",
+      "at": [
+        48.8554,
+        2.345
+      ]
+    },
+    "CON": {
+      "name": "The Conciergerie",
+      "icon": "⛓️",
+      "blurb": "The prison in the old palace. In the Terror, Marie Antoinette waited here for the guillotine.",
+      "at": [
+        48.856,
+        2.3458
+      ]
+    },
+    "PNF": {
+      "name": "The Pont Neuf",
+      "icon": "🌉",
+      "blurb": "The oldest bridge in Paris, crowded with street sellers, singers and pickpockets.",
+      "at": [
+        48.8572,
+        2.3413
+      ]
+    },
+    "HDV": {
+      "name": "The Hôtel de Ville",
+      "icon": "🏛️",
+      "blurb": "The city hall, where the new city government and the National Guard were set up on 15 July.",
+      "at": [
+        48.8566,
+        2.3522
+      ]
+    },
+    "GRV": {
+      "name": "The Place de Grève",
+      "icon": "⚖️",
+      "blurb": "The square by the river where executions were held, and workers gathered looking for jobs.",
+      "at": [
+        48.8563,
+        2.3515
+      ]
+    },
+    "BST": {
+      "name": "The Bastille",
+      "icon": "🏰",
+      "blurb": "The royal fortress-prison stormed on 14 July for its gunpowder. It held just seven prisoners. Demolition began the next day.",
+      "at": [
+        48.8532,
+        2.3692
+      ]
+    },
+    "STA": {
+      "name": "The Faubourg Saint-Antoine",
+      "icon": "🔨",
+      "blurb": "The working-class district of furniture makers east of the Bastille, the Revolution's muscle.",
+      "at": [
+        48.8515,
+        2.377
+      ]
+    },
+    "RVL": {
+      "name": "The Réveillon wallpaper works",
+      "icon": "🔥",
+      "blurb": "In April 1789 a rumour that the owner wanted to cut wages led a crowd to sack the wallpaper works; dozens were killed.",
+      "at": [
+        48.851,
+        2.386
+      ]
+    },
+    "BRD": {
+      "name": "A bread queue",
+      "icon": "🍞",
+      "blurb": "After the hailstorms of 1788 bread cost more than half a worker's wage, and queues formed before dawn.",
+      "at": [
+        48.854,
+        2.36
+      ]
+    },
+    "MRS": {
+      "name": "The Marais mansions",
+      "icon": "🏠",
+      "blurb": "The old aristocratic quarter of grand town houses.",
+      "at": [
+        48.859,
+        2.361
+      ]
+    },
+    "VOS": {
+      "name": "The Place Royale",
+      "icon": "🌳",
+      "blurb": "The arcaded square of Henri IV, today's Place des Vosges.",
+      "at": [
+        48.8556,
+        2.3655
+      ]
+    },
+    "SOR": {
+      "name": "The Sorbonne",
+      "icon": "🎓",
+      "blurb": "The theology faculty of the University of Paris.",
+      "at": [
+        48.8487,
+        2.343
+      ]
+    },
+    "LUX": {
+      "name": "The Luxembourg garden",
+      "icon": "🌳",
+      "blurb": "The palace gardens of the king's brother, open to the public.",
+      "at": [
+        48.8462,
+        2.3372
+      ]
+    },
+    "COR": {
+      "name": "The Cordeliers club",
+      "icon": "🗣️",
+      "blurb": "Danton's Left Bank district, whose political club was founded in 1790.",
+      "at": [
+        48.851,
+        2.341
+      ]
+    },
+    "PRC": {
+      "name": "The Café Procope",
+      "icon": "☕",
+      "blurb": "The city's oldest café, where Voltaire and Diderot once argued.",
+      "at": [
+        48.853,
+        2.339
+      ]
+    },
+    "STG": {
+      "name": "The new Sainte-Geneviève",
+      "icon": "🏗️",
+      "blurb": "Soufflot's huge new domed church, nearly finished. In 1791 it became the Panthéon.",
+      "at": [
+        48.8462,
+        2.3464
+      ]
+    },
+    "INV": {
+      "name": "The Invalides armoury",
+      "icon": "🔫",
+      "blurb": "On the morning of 14 July crowds seized some 30,000 muskets from the soldiers' hospital.",
+      "at": [
+        48.8566,
+        2.3125
+      ]
+    },
+    "TUI": {
+      "name": "The Tuileries garden",
+      "icon": "🌳",
+      "blurb": "The palace garden where German cavalry charged a crowd on 12 July.",
+      "at": [
+        48.8635,
+        2.3275
+      ]
+    },
+    "LVR": {
+      "name": "The Louvre Salon",
+      "icon": "🖼️",
+      "blurb": "The Salon, the Academy's painting exhibition. In 1789 David showed his Brutus.",
+      "at": [
+        48.8606,
+        2.3376
+      ]
+    },
+    "LXV": {
+      "name": "The Place Louis XV",
+      "icon": "🗿",
+      "blurb": "The square with the king's statue, later Place de la Concorde, where the guillotine would stand.",
+      "at": [
+        48.8656,
+        2.3212
+      ]
+    },
+    "CHE": {
+      "name": "The Champs-Élysées",
+      "icon": "🌳",
+      "blurb": "A tree-lined avenue running out into open country.",
+      "at": [
+        48.8698,
+        2.3076
+      ]
+    },
+    "ACD": {
+      "name": "The Académie",
+      "icon": "📚",
+      "blurb": "The Académie française, keeper of the language, which met in the Louvre.",
+      "at": [
+        48.8603,
+        2.338
+      ]
+    },
+    "HAL": {
+      "name": "Les Halles",
+      "icon": "🧺",
+      "blurb": "The city's great central food market.",
+      "at": [
+        48.862,
+        2.345
+      ]
+    },
+    "STE": {
+      "name": "Saint-Eustache",
+      "icon": "⛪",
+      "blurb": "The huge market church beside Les Halles.",
+      "at": [
+        48.8634,
+        2.345
+      ]
+    },
+    "INN": {
+      "name": "The Cemetery of the Innocents",
+      "icon": "💀",
+      "blurb": "The old cemetery, closed in 1780. Its bones were moved to the catacombs until 1788.",
+      "at": [
+        48.8605,
+        2.3485
+      ]
+    },
+    "SLN": {
+      "name": "Madame Geoffrin's old salon",
+      "icon": "🗣️",
+      "blurb": "Madame Geoffrin's salon, where philosophers met before her death in 1777.",
+      "at": [
+        48.8655,
+        2.331
+      ]
+    },
+    "OPR": {
+      "name": "The Opéra",
+      "icon": "🎶",
+      "blurb": "The Opéra, at the Porte Saint-Martin since a fire in 1781.",
+      "at": [
+        48.8697,
+        2.358
+      ]
+    },
+    "BLV": {
+      "name": "The boulevards",
+      "icon": "🚶",
+      "blurb": "The wide promenades on the line of the old walls, full of theatres and fairground shows.",
+      "at": [
+        48.871,
+        2.345
+      ]
+    },
+    "VER": {
+      "name": "The Estates-General at Versailles",
+      "icon": "👑",
+      "blurb": "On 5 May 1789 the Estates-General opened at Versailles, the first since 1614.",
+      "at": [
+        48.8049,
+        2.1204
+      ]
+    },
+    "TEN": {
+      "name": "The Tennis Court Oath",
+      "icon": "✋",
+      "blurb": "On 20 June the Third Estate, locked out of its hall, swore in a tennis court never to part until France had a constitution.",
+      "at": [
+        48.8012,
+        2.126
+      ]
+    },
+    "STD": {
+      "name": "Saint-Denis",
+      "icon": "⛪",
+      "blurb": "The abbey church where the kings of France were buried.",
+      "at": [
+        48.9356,
+        2.3597
+      ]
+    },
+    "MON": {
+      "name": "The Montmartre windmills",
+      "icon": "🌬️",
+      "blurb": "A village on the hill north of the city, covered in windmills and vineyards.",
+      "at": [
+        48.8867,
+        2.34
+      ]
+    },
+    "SCL": {
+      "name": "Saint-Cloud",
+      "icon": "🏰",
+      "blurb": "The palace Louis XVI bought for Marie Antoinette, west of Paris.",
+      "at": [
+        48.844,
+        2.218
+      ]
+    },
+    "FON": {
+      "name": "Fontainebleau",
+      "icon": "🏰",
+      "blurb": "The royal hunting palace in its great forest.",
+      "at": [
+        48.402,
+        2.7
+      ]
+    },
+    "SEV": {
+      "name": "The Sèvres porcelain works",
+      "icon": "🏺",
+      "blurb": "The royal porcelain factory.",
+      "at": [
+        48.827,
+        2.223
+      ]
+    },
+    "VIN": {
+      "name": "Vincennes",
+      "icon": "🏰",
+      "blurb": "The medieval keep east of Paris, a prison. Mirabeau and Sade were held there.",
+      "at": [
+        48.8427,
+        2.4359
+      ]
+    },
+    "$FCR": {
+      "name": "A fiacre",
+      "icon": "🐎",
+      "blurb": "A hired carriage for the city streets."
+    },
+    "$COC": {
+      "name": "The coche d'eau",
+      "icon": "⛵",
+      "blurb": "The water coach, a passenger boat on the Seine."
+    },
+    "$CAR": {
+      "name": "The Versailles carabas",
+      "icon": "🐴",
+      "blurb": "The slow, cheap coach out to Versailles."
+    }
+  }
+}

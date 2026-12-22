@@ -79,7 +79,24 @@ export function DestinationPlaceDetails({
       </header>
       <div className="pd-body" ref={bodyRef}>
         {place ? (
-          <p className="pd-blurb">{place.blurb}</p>
+          <>
+            <p className="pd-blurb">{place.blurb}</p>
+            {place.today && (
+              <p className="pd-hist">
+                <b>Today</b> {place.today}
+              </p>
+            )}
+            {place.debated && (
+              <p className="pd-hist">
+                <b>Still argued over</b> {place.debated}
+              </p>
+            )}
+            {place.src && (
+              <p className="pd-hist src">
+                <b>Sources</b> {place.src}
+              </p>
+            )}
+          </>
         ) : error ? (
           <div className="pd-missing">Couldn't load the details for the {deckTitle} deck. Check your connection and try again.</div>
         ) : deckFacts ? (

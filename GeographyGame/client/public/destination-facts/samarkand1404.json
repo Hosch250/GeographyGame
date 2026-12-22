@@ -1,0 +1,390 @@
+{
+  "deck": "samarkand1404",
+  "title": "Samarkand",
+  "tiles": {
+    "KSK": {
+      "name": "The Kök Saray",
+      "icon": "🏰",
+      "blurb": "Timur's four-storey blue palace in the citadel, also his treasury and prison.",
+      "at": [
+        39.649,
+        66.956
+      ]
+    },
+    "BST": {
+      "name": "The Bustan Saray",
+      "icon": "🌳",
+      "blurb": "A palace and garden by the citadel.",
+      "at": [
+        39.65,
+        66.954
+      ]
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💎",
+      "blurb": "The loot of Delhi, Baghdad and Damascus.",
+      "at": [
+        39.6492,
+        66.9565
+      ]
+    },
+    "AUD": {
+      "name": "An audience with Timur",
+      "icon": "🤴",
+      "blurb": "Timur, 68 and nearly blind, received envoys in his garden pavilions before setting out to conquer China.",
+      "at": [
+        39.6488,
+        66.9558
+      ]
+    },
+    "ARM": {
+      "name": "The armourers",
+      "icon": "⚔️",
+      "blurb": "Craftsmen carried off from Damascus made armour and weapons.",
+      "at": [
+        39.6485,
+        66.957
+      ]
+    },
+    "BBK": {
+      "name": "The Bibi-Khanym mosque",
+      "icon": "🕌",
+      "blurb": "Timur's vast congregational mosque, built from 1399 with the spoils of India. It began crumbling within years.",
+      "at": [
+        39.6609,
+        66.9792
+      ]
+    },
+    "ELE": {
+      "name": "Elephants hauling stone",
+      "icon": "🐘",
+      "blurb": "Ninety-five elephants brought from India hauled the stone.",
+      "at": [
+        39.6605,
+        66.9785
+      ]
+    },
+    "DOM": {
+      "name": "The great blue dome",
+      "icon": "🔵",
+      "blurb": "The turquoise dome over the prayer hall, about 40 metres high.",
+      "at": [
+        39.661,
+        66.9793
+      ]
+    },
+    "QRN": {
+      "name": "The giant Quran stand",
+      "icon": "📖",
+      "blurb": "The courtyard's giant marble lectern was made later, for Timur's grandson Ulugh Beg.",
+      "at": [
+        39.6608,
+        66.979
+      ]
+    },
+    "MDR": {
+      "name": "The madrasa of Bibi-Khanym",
+      "icon": "🎓",
+      "blurb": "The religious school across the street, named for Timur's chief wife.",
+      "at": [
+        39.66,
+        66.98
+      ]
+    },
+    "SYB": {
+      "name": "The Siyob bazaar",
+      "icon": "🧺",
+      "blurb": "The great bazaar by the Siyob stream.",
+      "at": [
+        39.6625,
+        66.9815
+      ]
+    },
+    "TIM": {
+      "name": "The new covered market street",
+      "icon": "🛍️",
+      "blurb": "Clavijo watched Timur have a covered market street built through the city in about 20 days.",
+      "at": [
+        39.658,
+        66.976
+      ]
+    },
+    "PPR": {
+      "name": "Samarkand paper",
+      "icon": "📜",
+      "blurb": "Samarkand had made paper since the 700s; it was famous across the Islamic world.",
+      "at": [
+        39.665,
+        66.985
+      ]
+    },
+    "SLK": {
+      "name": "The silk weavers",
+      "icon": "🧵",
+      "blurb": "Weavers made silk and velvet.",
+      "at": [
+        39.657,
+        66.974
+      ]
+    },
+    "MLN": {
+      "name": "Melons and grapes",
+      "icon": "🍈",
+      "blurb": "Melons and grapes so plentiful, says Clavijo, they were dried and sent far away.",
+      "at": [
+        39.662,
+        66.981
+      ]
+    },
+    "CRV": {
+      "name": "A caravanserai",
+      "icon": "🐫",
+      "blurb": "An inn for caravans on the Silk Road.",
+      "at": [
+        39.656,
+        66.978
+      ]
+    },
+    "SHZ": {
+      "name": "The Shah-i-Zinda tombs",
+      "icon": "🕌",
+      "blurb": "A street of tiled tombs climbing the hill, many for Timur's family.",
+      "at": [
+        39.663,
+        66.988
+      ]
+    },
+    "QSM": {
+      "name": "The shrine of Qusam ibn Abbas",
+      "icon": "🕌",
+      "blurb": "The shrine of the Prophet's cousin, the Living King, at the top of the street.",
+      "at": [
+        39.664,
+        66.9895
+      ]
+    },
+    "GUR": {
+      "name": "The Gur-e Amir",
+      "icon": "⚰️",
+      "blurb": "The ribbed-dome tomb begun in 1403 for Timur's grandson. Timur himself was buried here in 1405.",
+      "at": [
+        39.6487,
+        66.969
+      ]
+    },
+    "TIL": {
+      "name": "Tilework workshops",
+      "icon": "🎨",
+      "blurb": "Craftsmen from Persia made the glazed tiles and mosaics.",
+      "at": [
+        39.655,
+        66.97
+      ]
+    },
+    "AFR": {
+      "name": "Afrasiab's old city",
+      "icon": "🏚️",
+      "blurb": "The mound of the old city sacked by Genghis Khan in 1220.",
+      "at": [
+        39.67,
+        66.99
+      ]
+    },
+    "DLK": {
+      "name": "The Dilkusha garden",
+      "icon": "🌳",
+      "blurb": "The Heart's Delight garden, built for Timur's marriage to a Chinese princess.",
+      "at": [
+        39.66,
+        67.02
+      ]
+    },
+    "BAG": {
+      "name": "The Garden of Paradise",
+      "icon": "🌺",
+      "blurb": "One of a ring of gardens around the city, with pavilions and pools.",
+      "at": [
+        39.64,
+        66.95
+      ]
+    },
+    "NQS": {
+      "name": "The Bagh-i Naqsh-i Jahan",
+      "icon": "🌳",
+      "blurb": "The Garden of the World's Picture.",
+      "at": [
+        39.635,
+        66.96
+      ]
+    },
+    "TNT": {
+      "name": "A feast in Timur's tents",
+      "icon": "⛺",
+      "blurb": "Timur preferred silk tents to palaces, and feasted in them for days.",
+      "at": [
+        39.63,
+        66.99
+      ]
+    },
+    "WIN": {
+      "name": "Wine from gold cups",
+      "icon": "🍷",
+      "blurb": "Clavijo describes the guests drinking wine until they fell.",
+      "at": [
+        39.6305,
+        66.9905
+      ]
+    },
+    "CLV": {
+      "name": "Clavijo's embassy",
+      "icon": "📜",
+      "blurb": "Ruy González de Clavijo, ambassador of Castile, arrived in September 1404 and wrote the fullest account.",
+      "at": [
+        39.645,
+        66.96
+      ]
+    },
+    "KNG": {
+      "name": "The Kan-i Gil meadow",
+      "icon": "🌾",
+      "blurb": "The meadow east of the city where the court camped for weeks of celebration.",
+      "at": [
+        39.635,
+        67
+      ]
+    },
+    "WED": {
+      "name": "A royal wedding",
+      "icon": "💍",
+      "blurb": "In autumn 1404 Timur married off six of his grandsons in one festival.",
+      "at": [
+        39.6352,
+        67.0005
+      ]
+    },
+    "PLO": {
+      "name": "A polo match",
+      "icon": "🏇",
+      "blurb": "Polo on the meadow.",
+      "at": [
+        39.634,
+        67.001
+      ]
+    },
+    "JUG": {
+      "name": "Jugglers and acrobats",
+      "icon": "🤹",
+      "blurb": "Each guild put on a show.",
+      "at": [
+        39.6345,
+        66.9995
+      ]
+    },
+    "HRS": {
+      "name": "Horse races",
+      "icon": "🐎",
+      "blurb": "Horse races.",
+      "at": [
+        39.633,
+        67.002
+      ]
+    },
+    "ENV": {
+      "name": "Envoys from Ming China",
+      "icon": "📜",
+      "blurb": "Timur seated the Ming envoys below Clavijo to insult their emperor, whom he planned to attack.",
+      "at": [
+        39.6489,
+        66.9562
+      ]
+    },
+    "SHR": {
+      "name": "Shahrisabz",
+      "icon": "🏘️",
+      "blurb": "Timur's birthplace, the Green City, over the mountains to the south.",
+      "at": [
+        39.056,
+        66.833
+      ]
+    },
+    "AKS": {
+      "name": "The Ak-Saray palace",
+      "icon": "🏰",
+      "blurb": "His White Palace at Shahrisabz, its gate arch about 50 metres high.",
+      "at": [
+        39.059,
+        66.829
+      ]
+    },
+    "BKH": {
+      "name": "Bukhara",
+      "icon": "🕌",
+      "blurb": "The old holy city to the west.",
+      "at": [
+        39.7747,
+        64.4286
+      ]
+    },
+    "ZRF": {
+      "name": "The Zarafshan valley",
+      "icon": "🏞️",
+      "blurb": "The river that waters Samarkand's oasis.",
+      "at": [
+        39.55,
+        67.2
+      ]
+    },
+    "URG": {
+      "name": "Urgut's plane trees",
+      "icon": "🌳",
+      "blurb": "Ancient plane trees in the foothills.",
+      "at": [
+        39.402,
+        67.243
+      ]
+    },
+    "PNJ": {
+      "name": "Panjakent",
+      "icon": "🏚️",
+      "blurb": "The ruins of a Sogdian city with painted walls.",
+      "at": [
+        39.487,
+        67.609
+      ]
+    },
+    "CHP": {
+      "name": "Chupan-Ata hill",
+      "icon": "⛰️",
+      "blurb": "A hill shrine north of the city.",
+      "at": [
+        39.68,
+        67
+      ]
+    },
+    "DRG": {
+      "name": "The Dargom canal",
+      "icon": "🌊",
+      "blurb": "The canal feeding the southern gardens.",
+      "at": [
+        39.6,
+        66.98
+      ]
+    },
+    "$HRS": {
+      "name": "A Turkmen horse",
+      "icon": "🐎",
+      "blurb": "A Turkmen horse."
+    },
+    "$CML": {
+      "name": "A Bactrian camel",
+      "icon": "🐫",
+      "blurb": "A two-humped Bactrian camel."
+    },
+    "$ARB": {
+      "name": "An arba cart",
+      "icon": "🛞",
+      "blurb": "A cart with huge wheels."
+    }
+  }
+}

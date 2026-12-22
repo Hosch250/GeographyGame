@@ -1,0 +1,366 @@
+{
+  "deck": "egypt1250",
+  "title": "Egypt of the Pharaohs",
+  "tiles": {
+    "U01": {
+      "name": "Ta-Seti, the Land of the Bow",
+      "icon": "",
+      "blurb": "Capital: Elephantine.",
+      "today": "Aswan"
+    },
+    "U02": {
+      "name": "Throne of Horus",
+      "icon": "",
+      "blurb": "Capital: Edfu.",
+      "today": "Edfu"
+    },
+    "U03": {
+      "name": "The Shrine",
+      "icon": "",
+      "blurb": "Capital: Nekhen.",
+      "today": "Esna and el-Kab"
+    },
+    "U04": {
+      "name": "Waset, the Sceptre",
+      "icon": "",
+      "blurb": "Capital: Thebes.",
+      "today": "Luxor"
+    },
+    "U05": {
+      "name": "The Two Falcons",
+      "icon": "",
+      "blurb": "Capital: Coptos.",
+      "today": "Qift"
+    },
+    "U06": {
+      "name": "The Crocodile",
+      "icon": "",
+      "blurb": "Capital: Dendera.",
+      "today": "Dendera"
+    },
+    "U07": {
+      "name": "The Sistrum",
+      "icon": "",
+      "blurb": "Capital: Hu.",
+      "today": "Hu, near Nag Hammadi"
+    },
+    "U08": {
+      "name": "The Great Land",
+      "icon": "",
+      "blurb": "Capital: Thinis and Abydos.",
+      "today": "Sohag and Abydos"
+    },
+    "U09": {
+      "name": "Min",
+      "icon": "",
+      "blurb": "Capital: Akhmim.",
+      "today": "Akhmim"
+    },
+    "U10": {
+      "name": "The Cobra",
+      "icon": "",
+      "blurb": "Capital: Tjebu.",
+      "today": "Qaw el-Kebir"
+    },
+    "U11": {
+      "name": "The Set Animal",
+      "icon": "",
+      "blurb": "Capital: Shashotep.",
+      "today": "Shutb"
+    },
+    "U12": {
+      "name": "The Viper Mountain",
+      "icon": "",
+      "blurb": "Capital: Per-Nemty.",
+      "today": "Deir el-Gabrawi"
+    },
+    "U13": {
+      "name": "Upper Sycamore",
+      "icon": "",
+      "blurb": "Capital: Asyut.",
+      "today": "Asyut"
+    },
+    "U14": {
+      "name": "Lower Sycamore",
+      "icon": "",
+      "blurb": "Capital: Cusae.",
+      "today": "El-Qusiya and Meir"
+    },
+    "U15": {
+      "name": "The Hare",
+      "icon": "",
+      "blurb": "Capital: Hermopolis.",
+      "today": "El-Ashmunein and Amarna"
+    },
+    "U16": {
+      "name": "The Oryx",
+      "icon": "",
+      "blurb": "Capital: Hebenu.",
+      "today": "Beni Hasan and Minya"
+    },
+    "U17": {
+      "name": "The Jackal",
+      "icon": "",
+      "blurb": "Capital: Hardai.",
+      "today": "El-Qeis"
+    },
+    "U18": {
+      "name": "Nemty",
+      "icon": "",
+      "blurb": "Capital: Hut-nesut.",
+      "today": "El-Hiba"
+    },
+    "U19": {
+      "name": "The Two Sceptres",
+      "icon": "",
+      "blurb": "Capital: Per-Medjed.",
+      "today": "El-Bahnasa"
+    },
+    "U20": {
+      "name": "Upper Oleander",
+      "icon": "",
+      "blurb": "Capital: Herakleopolis.",
+      "today": "Ihnasya"
+    },
+    "U21": {
+      "name": "Lower Oleander",
+      "icon": "",
+      "blurb": "Capital: Meidum.",
+      "today": "Meidum and Beni Suef"
+    },
+    "U22": {
+      "name": "The Knife",
+      "icon": "",
+      "blurb": "Capital: Tepihu.",
+      "today": "Atfih"
+    },
+    "L01": {
+      "name": "The White Walls",
+      "icon": "",
+      "blurb": "Capital: Memphis.",
+      "today": "Mit Rahina and Saqqara"
+    },
+    "L02": {
+      "name": "The Foreleg",
+      "icon": "",
+      "blurb": "Capital: Letopolis.",
+      "today": "Ausim"
+    },
+    "L03": {
+      "name": "The West",
+      "icon": "",
+      "blurb": "Capital: Hermopolis Parva.",
+      "today": "Damanhur"
+    },
+    "L04": {
+      "name": "Southern Shield",
+      "icon": "",
+      "blurb": "Capital: Ka-heseb.",
+      "today": "Tanta area"
+    },
+    "L05": {
+      "name": "Northern Shield",
+      "icon": "",
+      "blurb": "Capital: Sais.",
+      "today": "Sa el-Hagar"
+    },
+    "L06": {
+      "name": "The Mountain Bull",
+      "icon": "",
+      "blurb": "Capital: Xois.",
+      "today": "Sakha"
+    },
+    "L07": {
+      "name": "West Harpoon",
+      "icon": "",
+      "blurb": "Capital: Metelis.",
+      "today": "Fuwa and Rosetta"
+    },
+    "L08": {
+      "name": "East Harpoon",
+      "icon": "",
+      "blurb": "Capital: Tjeku.",
+      "today": "Wadi Tumilat"
+    },
+    "L09": {
+      "name": "Andjety",
+      "icon": "",
+      "blurb": "Capital: Busiris.",
+      "today": "Abusir Bana"
+    },
+    "L10": {
+      "name": "The Black Bull",
+      "icon": "",
+      "blurb": "Capital: Athribis.",
+      "today": "Benha"
+    },
+    "L11": {
+      "name": "The Heseb Bull",
+      "icon": "",
+      "blurb": "Capital: Taremu.",
+      "today": "Tell el-Muqdam"
+    },
+    "L12": {
+      "name": "The Calf and Cow",
+      "icon": "",
+      "blurb": "Capital: Sebennytos.",
+      "today": "Samannud"
+    },
+    "L13": {
+      "name": "The Prospering Sceptre",
+      "icon": "",
+      "blurb": "Capital: Heliopolis.",
+      "today": "Cairo"
+    },
+    "L14": {
+      "name": "The Foremost of the East",
+      "icon": "",
+      "blurb": "Capital: Tjaru.",
+      "today": "Tell Hebua, near Qantara"
+    },
+    "L15": {
+      "name": "The Ibis",
+      "icon": "",
+      "blurb": "Capital: Ba'h.",
+      "today": "Tell el-Baqliya"
+    },
+    "L16": {
+      "name": "The Fish",
+      "icon": "",
+      "blurb": "Capital: Mendes.",
+      "today": "Tell el-Rub'a"
+    },
+    "L17": {
+      "name": "Behdet",
+      "icon": "",
+      "blurb": "Capital: Sma-Behdet.",
+      "today": "Tell el-Balamun"
+    },
+    "L18": {
+      "name": "Prince of the South",
+      "icon": "",
+      "blurb": "Capital: Bubastis.",
+      "today": "Zagazig"
+    },
+    "L19": {
+      "name": "Prince of the North",
+      "icon": "",
+      "blurb": "Capital: Pi-Ramesses.",
+      "today": "Qantir, Ramesses II's capital"
+    },
+    "L20": {
+      "name": "Sopdu",
+      "icon": "",
+      "blurb": "Capital: Per-Sopdu.",
+      "today": "Saft el-Hinna"
+    },
+    "FAY": {
+      "name": "The Faiyum",
+      "icon": "",
+      "blurb": "Capital: Shedet.",
+      "today": "The Faiyum"
+    },
+    "WAW": {
+      "name": "Wawat",
+      "icon": "",
+      "blurb": "Capital: Aniba.",
+      "today": "Lower Nubia, flooded by Lake Nasser"
+    },
+    "KSH": {
+      "name": "Kush",
+      "icon": "",
+      "blurb": "Capital: Napata.",
+      "today": "Upper Nubia, northern Sudan"
+    },
+    "KHA": {
+      "name": "The Southern Oasis",
+      "icon": "",
+      "blurb": "Capital: Kharga.",
+      "today": "Kharga Oasis"
+    },
+    "DKH": {
+      "name": "Dakhla Oasis",
+      "icon": "",
+      "blurb": "An oasis in the Western Desert, ruled from the Nile since the Old Kingdom.",
+      "today": "Dakhla Oasis"
+    },
+    "FRF": {
+      "name": "Farafra Oasis",
+      "icon": "",
+      "blurb": "The smallest of the Western Desert oases.",
+      "today": "Farafra Oasis"
+    },
+    "BAH": {
+      "name": "The Northern Oasis",
+      "icon": "",
+      "blurb": "An oasis known for its wine.",
+      "today": "Bahariya Oasis"
+    },
+    "EDS": {
+      "name": "The Eastern Desert",
+      "icon": "",
+      "blurb": "Desert hills with gold mines worked for the pharaohs.",
+      "today": "The Red Sea Hills and the gold mines"
+    },
+    "SIN": {
+      "name": "Sinai",
+      "icon": "",
+      "blurb": "Capital: Serabit el-Khadim.",
+      "today": "The Sinai turquoise mines"
+    },
+    "THN": {
+      "name": "Tjehenu",
+      "icon": "",
+      "blurb": "Libyan peoples on the western border; Ramesses II built forts along the coast against them.",
+      "today": "The Libyan coast west of the Delta"
+    },
+    "KNN": {
+      "name": "Canaan",
+      "icon": "",
+      "blurb": "Capital: Gaza.",
+      "today": "Israel and Palestine"
+    },
+    "UPE": {
+      "name": "Upe",
+      "icon": "",
+      "blurb": "Capital: Kumidi.",
+      "today": "Southern Lebanon and around Damascus"
+    },
+    "AMR": {
+      "name": "Amurru",
+      "icon": "",
+      "blurb": "A kingdom on the Levant coast that went over to Egypt before Kadesh. The Hittites took it back, and the treaty of 1259 BC left it theirs.",
+      "today": "Northern Lebanon and western Syria"
+    },
+    "$NUP": {
+      "name": "The Nile in Upper Egypt",
+      "icon": "",
+      "blurb": "Links 9 places."
+    },
+    "$NMD": {
+      "name": "The Nile in Middle Egypt",
+      "icon": "",
+      "blurb": "Links 9 places."
+    },
+    "$DLT": {
+      "name": "The Delta branches",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$MED": {
+      "name": "Mediterranean Sea",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$WHR": {
+      "name": "The Ways of Horus",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$RED": {
+      "name": "Red Sea",
+      "icon": "",
+      "blurb": "Links 3 places."
+    }
+  }
+}

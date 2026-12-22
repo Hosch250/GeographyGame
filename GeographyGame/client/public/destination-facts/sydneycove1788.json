@@ -1,0 +1,381 @@
+{
+  "deck": "sydneycove1788",
+  "title": "Sydney Cove",
+  "tiles": {
+    "CVE": {
+      "name": "Warrane, Sydney Cove",
+      "icon": "⚓",
+      "blurb": "The cove, Warrane to the Gadigal, chosen for its fresh water and deep anchorage.",
+      "at": [
+        -33.859,
+        151.21
+      ]
+    },
+    "TNK": {
+      "name": "The Tank Stream",
+      "icon": "💧",
+      "blurb": "The stream that gave the colony water, soon fouled.",
+      "at": [
+        -33.864,
+        151.2085
+      ]
+    },
+    "LND": {
+      "name": "The First Fleet landing",
+      "icon": "⛵",
+      "blurb": "The First Fleet's eleven ships arrived on 26 January 1788.",
+      "at": [
+        -33.8595,
+        151.2095
+      ]
+    },
+    "FLG": {
+      "name": "The flag raising",
+      "icon": "🚩",
+      "blurb": "Arthur Phillip raised the British flag and drank the king's health.",
+      "at": [
+        -33.86,
+        151.21
+      ]
+    },
+    "SHP": {
+      "name": "The ships at anchor",
+      "icon": "⛵",
+      "blurb": "The ships lay in the cove until they sailed home.",
+      "at": [
+        -33.858,
+        151.2105
+      ]
+    },
+    "GVH": {
+      "name": "Governor Phillip's canvas house",
+      "icon": "⛺",
+      "blurb": "Governor Phillip's portable canvas house.",
+      "at": [
+        -33.8637,
+        151.2117
+      ]
+    },
+    "GVG": {
+      "name": "The governor's garden",
+      "icon": "🥬",
+      "blurb": "Gardens that struggled in the sandy soil.",
+      "at": [
+        -33.863,
+        151.2125
+      ]
+    },
+    "STR": {
+      "name": "The stores",
+      "icon": "📦",
+      "blurb": "The stores held the food everyone depended on.",
+      "at": [
+        -33.861,
+        151.211
+      ]
+    },
+    "HSP": {
+      "name": "The hospital",
+      "icon": "🏥",
+      "blurb": "A tent hospital on the west side for scurvy and dysentery.",
+      "at": [
+        -33.8605,
+        151.2075
+      ]
+    },
+    "CRT": {
+      "name": "The court",
+      "icon": "⚖️",
+      "blurb": "The criminal court; theft of food could mean hanging.",
+      "at": [
+        -33.862,
+        151.2105
+      ]
+    },
+    "RCK": {
+      "name": "The Rocks",
+      "icon": "🪨",
+      "blurb": "The rocky west side of the cove where convicts camped.",
+      "at": [
+        -33.859,
+        151.207
+      ]
+    },
+    "CNV": {
+      "name": "Convict huts",
+      "icon": "🛖",
+      "blurb": "Huts of cabbage-tree palm and mud.",
+      "at": [
+        -33.8595,
+        151.2072
+      ]
+    },
+    "WRK": {
+      "name": "Work gangs",
+      "icon": "🪓",
+      "blurb": "Gangs of convicts cleared trees and built.",
+      "at": [
+        -33.86,
+        151.208
+      ]
+    },
+    "BRK": {
+      "name": "Brickmaking",
+      "icon": "🧱",
+      "blurb": "Clay at Brickfield Hill made the first bricks.",
+      "at": [
+        -33.878,
+        151.207
+      ]
+    },
+    "DWS": {
+      "name": "Dawes Point observatory",
+      "icon": "🔭",
+      "blurb": "Lieutenant William Dawes's observatory, where he also recorded the Sydney language.",
+      "at": [
+        -33.855,
+        151.208
+      ]
+    },
+    "GDG": {
+      "name": "The Gadigal",
+      "icon": "🔥",
+      "blurb": "The Gadigal people of the Eora, whose land this was.",
+      "at": [
+        -33.858,
+        151.215
+      ]
+    },
+    "BNL": {
+      "name": "Bennelong",
+      "icon": "👤",
+      "blurb": "A Wangal man who would be captured in 1789 and become a go-between.",
+      "at": [
+        -33.857,
+        151.215
+      ]
+    },
+    "FSH": {
+      "name": "Women fishing from nawi canoes",
+      "icon": "🛶",
+      "blurb": "Women fished from bark canoes with shell hooks, a fire burning on board.",
+      "at": [
+        -33.856,
+        151.22
+      ]
+    },
+    "ENG": {
+      "name": "Rock engravings",
+      "icon": "🪨",
+      "blurb": "Figures carved into sandstone around the harbour.",
+      "at": [
+        -33.845,
+        151.23
+      ]
+    },
+    "FIR": {
+      "name": "Fires along the shore",
+      "icon": "🔥",
+      "blurb": "Campfires along the shores at night.",
+      "at": [
+        -33.852,
+        151.225
+      ]
+    },
+    "SMP": {
+      "name": "Smallpox",
+      "icon": "⚠️",
+      "blurb": "In 1789 smallpox would kill a great part of the Eora.",
+      "at": [
+        -33.8565,
+        151.216
+      ]
+    },
+    "BNG": {
+      "name": "Bennelong Point",
+      "icon": "🪨",
+      "blurb": "The point east of the cove, where the Opera House now stands.",
+      "at": [
+        -33.8568,
+        151.2153
+      ]
+    },
+    "GRD": {
+      "name": "Garden Island",
+      "icon": "🥬",
+      "blurb": "An island where sailors of HMS Sirius grew vegetables.",
+      "at": [
+        -33.861,
+        151.227
+      ]
+    },
+    "FRM": {
+      "name": "Farm Cove",
+      "icon": "🌾",
+      "blurb": "The first farm, in the next cove east.",
+      "at": [
+        -33.86,
+        151.22
+      ]
+    },
+    "PNP": {
+      "name": "Pinchgut island",
+      "icon": "🏝️",
+      "blurb": "A rock island where convicts were left on bread and water.",
+      "at": [
+        -33.855,
+        151.226
+      ]
+    },
+    "HRB": {
+      "name": "The harbour",
+      "icon": "🌊",
+      "blurb": "Phillip called it the finest harbour in the world.",
+      "at": [
+        -33.85,
+        151.24
+      ]
+    },
+    "MRN": {
+      "name": "The marines' camp",
+      "icon": "⛺",
+      "blurb": "The marines camped on the east side.",
+      "at": [
+        -33.8615,
+        151.2115
+      ]
+    },
+    "DRL": {
+      "name": "Drill",
+      "icon": "🥁",
+      "blurb": "Marines drilled to the drum.",
+      "at": [
+        -33.8616,
+        151.2116
+      ]
+    },
+    "HNG": {
+      "name": "Hunger rations",
+      "icon": "🍞",
+      "blurb": "Crops failed and rations were cut again and again.",
+      "at": [
+        -33.8612,
+        151.2112
+      ]
+    },
+    "TNC": {
+      "name": "Watkin Tench's journal",
+      "icon": "📖",
+      "blurb": "Captain Watkin Tench wrote a vivid account of the settlement.",
+      "at": [
+        -33.8617,
+        151.2118
+      ]
+    },
+    "SNG": {
+      "name": "Songs in the evening",
+      "icon": "🎶",
+      "blurb": "Songs in the evening.",
+      "at": [
+        -33.8598,
+        151.2078
+      ]
+    },
+    "THF": {
+      "name": "Thieves in the stores",
+      "icon": "🔒",
+      "blurb": "Marines were hanged for robbing the stores.",
+      "at": [
+        -33.8611,
+        151.2109
+      ]
+    },
+    "BTB": {
+      "name": "Botany Bay",
+      "icon": "🌊",
+      "blurb": "Where the fleet first anchored, found unfit for a settlement.",
+      "at": [
+        -33.98,
+        151.2
+      ]
+    },
+    "RSH": {
+      "name": "Rose Hill farm",
+      "icon": "🌾",
+      "blurb": "Better soil upriver, settled in November 1788.",
+      "at": [
+        -33.815,
+        151.003
+      ]
+    },
+    "MNL": {
+      "name": "Manly",
+      "icon": "🏖️",
+      "blurb": "Named by Phillip for the 'manly' bearing of the men he met there.",
+      "at": [
+        -33.797,
+        151.287
+      ]
+    },
+    "BKB": {
+      "name": "Broken Bay",
+      "icon": "🌊",
+      "blurb": "A wide bay to the north, explored in March 1788.",
+      "at": [
+        -33.57,
+        151.32
+      ]
+    },
+    "PRR": {
+      "name": "The Parramatta river",
+      "icon": "🌊",
+      "blurb": "The river west into the country.",
+      "at": [
+        -33.83,
+        151.1
+      ]
+    },
+    "NRF": {
+      "name": "Norfolk Island ship",
+      "icon": "⛵",
+      "blurb": "A ship sent in February 1788 to settle a Pacific island.",
+      "at": [
+        -33.845,
+        151.27
+      ]
+    },
+    "BLM": {
+      "name": "The Blue Mountains seen from afar",
+      "icon": "🏔️",
+      "blurb": "The mountains on the western horizon, not crossed by settlers until 1813.",
+      "at": [
+        -33.7,
+        150.3
+      ]
+    },
+    "LPR": {
+      "name": "La Pérouse's camp",
+      "icon": "⛺",
+      "blurb": "French ships under La Pérouse camped at Botany Bay, then vanished at sea.",
+      "at": [
+        -33.988,
+        151.231
+      ]
+    },
+    "$ROW": {
+      "name": "A rowing boat",
+      "icon": "🚣",
+      "blurb": "A rowing boat."
+    },
+    "$WLK": {
+      "name": "A bush track",
+      "icon": "🚶",
+      "blurb": "A bush track."
+    },
+    "$NAW": {
+      "name": "A nawi canoe",
+      "icon": "🛶",
+      "blurb": "A nawi, a bark canoe."
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "deck": "goldroad1352",
+  "title": "The Trans-Saharan gold road",
+  "tiles": {
+    "DTS": {
+      "name": "The finest dates",
+      "icon": "🌴",
+      "blurb": "He praised the dates of Sijilmasa as the best anywhere.",
+      "today": "Rissani, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MNT": {
+      "name": "The gold mint",
+      "icon": "🪙",
+      "blurb": "Sijilmasa minted gold coins from West African gold.",
+      "today": "Rissani, Morocco",
+      "src": "Messier & Miller, The Last Civilized Place"
+    },
+    "WLL": {
+      "name": "The town walls",
+      "icon": "🧱",
+      "blurb": "The walls of the great caravan city.",
+      "today": "Rissani, Morocco",
+      "src": "Messier & Miller, The Last Civilized Place"
+    },
+    "ZIZ": {
+      "name": "The Ziz oasis",
+      "icon": "🌴",
+      "blurb": "The river oasis.",
+      "today": "Tafilalt, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CML": {
+      "name": "Buying camels",
+      "icon": "🐫",
+      "blurb": "He bought camels and fed them for four months before setting out.",
+      "today": "Rissani, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CRV": {
+      "name": "Joining the caravan",
+      "icon": "🐫",
+      "blurb": "He left in February 1352 with a caravan of merchants.",
+      "today": "Rissani, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MRK": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "The market at the northern end of the desert road.",
+      "today": "Rissani, Morocco",
+      "src": "Messier & Miller, The Last Civilized Place"
+    },
+    "KSR": {
+      "name": "The ksour",
+      "icon": "🏰",
+      "blurb": "Fortified villages along the oasis.",
+      "today": "Tafilalt, Morocco",
+      "src": "Messier & Miller, The Last Civilized Place"
+    },
+    "SGT": {
+      "name": "The south gate",
+      "icon": "🚪",
+      "blurb": "The road south into the desert.",
+      "today": "Rissani, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "OAS": {
+      "name": "The oasis edge",
+      "icon": "🌴",
+      "blurb": "The edge of the oasis.",
+      "today": "Tafilalt, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FRB": {
+      "name": "The farba's welcome",
+      "icon": "👑",
+      "blurb": "The mansa's governor received the merchants sitting, through an interpreter. Ibn Battuta was offended.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MLK": {
+      "name": "Millet in a gourd",
+      "icon": "🥣",
+      "blurb": "The welcome meal was millet with honey and sour milk in a gourd. He nearly turned back.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "WMN": {
+      "name": "The women of Walata",
+      "icon": "👩",
+      "blurb": "Women went unveiled and had men friends, which shocked him.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MSF": {
+      "name": "The Massufa",
+      "icon": "🧭",
+      "blurb": "Among the Massufa, a man's heirs were his sister's sons, not his own.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SLT": {
+      "name": "Salt for gold",
+      "icon": "🧂",
+      "blurb": "Salt from the north was exchanged for gold from the south.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "PNT": {
+      "name": "Painted walls",
+      "icon": "🎨",
+      "blurb": "Oualata is known for the painted decoration of its houses.",
+      "today": "Oualata, Mauritania",
+      "src": "Fuglestad, Oualata"
+    },
+    "MSQ": {
+      "name": "The mosque",
+      "icon": "🕌",
+      "blurb": "The mosque.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HEA": {
+      "name": "Waiting out the heat",
+      "icon": "☀️",
+      "blurb": "He stayed about fifty days in the great heat.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CMP": {
+      "name": "The caravan camp",
+      "icon": "⛺",
+      "blurb": "The caravan camp.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SRD": {
+      "name": "The south road",
+      "icon": "🛣️",
+      "blurb": "The road south to the capital.",
+      "today": "Mauritania–Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MNS": {
+      "name": "Mansa Sulayman",
+      "icon": "👑",
+      "blurb": "Mansa Sulayman, Musa's brother, a stingy king, Ibn Battuta thought.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "AUD": {
+      "name": "The audience pavilion",
+      "icon": "🏛️",
+      "blurb": "The king held audience under a silk-draped pavilion, with musicians and armed guards.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "DUS": {
+      "name": "Dust on the head",
+      "icon": "🙇",
+      "blurb": "Subjects humbled themselves by throwing dust on their heads.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FST": {
+      "name": "The festival of the Breaking of the Fast",
+      "icon": "🎉",
+      "blurb": "At the end of Ramadan the king rode to the prayer ground in great state.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GRT": {
+      "name": "The griot Dugha",
+      "icon": "🗣️",
+      "blurb": "Dugha the interpreter sang the king's praises; masked poets recited his ancestors' deeds.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GFT": {
+      "name": "A disappointing gift",
+      "icon": "🎁",
+      "blurb": "The king's welcome gift was three loaves, a piece of fried beef and a gourd of sour milk. Ibn Battuta laughed.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "JUS": {
+      "name": "Safety on the roads",
+      "icon": "⚖️",
+      "blurb": "He praised the safety of the roads: a traveller had nothing to fear from thieves.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "QRN": {
+      "name": "Children chained to learn the Quran",
+      "icon": "📖",
+      "blurb": "Children who had not memorised the Quran were kept in chains until they did.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "RVR": {
+      "name": "The Niger crossing",
+      "icon": "🌊",
+      "blurb": "He took the Niger for the Nile.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "EST": {
+      "name": "The east road",
+      "icon": "🛣️",
+      "blurb": "The road east to Timbuktu.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "DJG": {
+      "name": "The Djinguereber mosque",
+      "icon": "🕌",
+      "blurb": "The great mosque built for Mansa Musa after his pilgrimage.",
+      "today": "Timbuktu, Mali",
+      "src": "Tarikh al-Sudan"
+    },
+    "SNK": {
+      "name": "The Sankore quarter",
+      "icon": "📚",
+      "blurb": "The northern quarter, later famous for its scholars.",
+      "today": "Timbuktu, Mali",
+      "src": "Saad, Social History of Timbuktu"
+    },
+    "SAH": {
+      "name": "Abu Ishaq al-Sahili's tomb",
+      "icon": "🪦",
+      "blurb": "Ibn Battuta saw the grave of al-Sahili, the poet Musa brought from Mecca.",
+      "today": "Timbuktu, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "BKS": {
+      "name": "Scholars and books",
+      "icon": "📚",
+      "blurb": "Timbuktu was becoming a town of scholars.",
+      "today": "Timbuktu, Mali",
+      "src": "Saad, Social History of Timbuktu"
+    },
+    "TGS": {
+      "name": "Salt slabs from Taghaza",
+      "icon": "🧂",
+      "blurb": "Slabs of salt from Taghaza.",
+      "today": "Timbuktu, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "KBR": {
+      "name": "Kabara port",
+      "icon": "⚓",
+      "blurb": "The river port.",
+      "today": "Kabara, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MSM": {
+      "name": "Massufa merchants",
+      "icon": "🐫",
+      "blurb": "Most of the people were Massufa, he says.",
+      "today": "Timbuktu, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HIP": {
+      "name": "Hippos in the river",
+      "icon": "🦛",
+      "blurb": "He saw hippos in the river and took them for elephants at first.",
+      "today": "Niger River, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "NGR": {
+      "name": "The Niger quay",
+      "icon": "⚓",
+      "blurb": "The quay on the Niger.",
+      "today": "Timbuktu, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GAO": {
+      "name": "The Gao road",
+      "icon": "🛣️",
+      "blurb": "He went on by canoe to Gao, a great city.",
+      "today": "Gao, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$TGZ": {
+      "name": "By the salt mines of Taghaza",
+      "icon": "🧂",
+      "blurb": "At Taghaza even the houses and the mosque were built of salt; there was no tree, only sand.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$TSR": {
+      "name": "Across the waterless Tasarahla",
+      "icon": "🏜️",
+      "blurb": "Ten days without water across the Tasarahla.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$SAV": {
+      "name": "Through the savanna",
+      "icon": "🌾",
+      "blurb": "Into the grasslands south of the desert.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$BAO": {
+      "name": "Past the baobabs",
+      "icon": "🌳",
+      "blurb": "He saw a weaver at work inside a hollow baobab tree.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$CNO": {
+      "name": "By canoe down the Niger",
+      "icon": "🛶",
+      "blurb": "Down the Niger in a canoe cut from a single tree.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$OVL": {
+      "name": "Overland by the Niger bend",
+      "icon": "🛣️",
+      "blurb": "Overland along the Niger bend.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "~SAN": {
+      "name": "Sandstorm",
+      "icon": "🌪️",
+      "blurb": "A sandstorm. A man who strayed from the caravan was never found. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "~RAN": {
+      "name": "The rains",
+      "icon": "🌧️",
+      "blurb": "The summer rains. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    }
+  }
+}

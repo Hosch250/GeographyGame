@@ -1,0 +1,293 @@
+{
+  "deck": "tokaido1832",
+  "title": "The Tōkaidō",
+  "tiles": {
+    "NHB": {
+      "name": "Nihonbashi",
+      "icon": "🌉",
+      "blurb": "The bridge in Edo from which all the highways' distances were measured.",
+      "today": "Nihonbashi, Tokyo, Japan",
+      "src": "Hiroshige, Fifty-three Stations of the Tōkaidō"
+    },
+    "DMY": {
+      "name": "Daimyō procession leaving Edo",
+      "icon": "🚩",
+      "blurb": "Lords had to spend alternate years in Edo and travelled in great processions.",
+      "today": "Tokyo, Japan",
+      "src": "Vaporis, Tour of Duty"
+    },
+    "SHN": {
+      "name": "Shinagawa",
+      "icon": "🏘️",
+      "blurb": "The first station, by the bay.",
+      "today": "Shinagawa, Tokyo, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "KWS": {
+      "name": "Kawasaki ferry",
+      "icon": "⛴️",
+      "blurb": "A ferry crossed the Rokugō river.",
+      "today": "Kawasaki, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "TTK": {
+      "name": "Totsuka",
+      "icon": "🏘️",
+      "blurb": "A station town.",
+      "today": "Yokohama, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "FJS": {
+      "name": "Fujisawa",
+      "icon": "⛩️",
+      "blurb": "A temple town on the way to Enoshima.",
+      "today": "Fujisawa, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "ODW": {
+      "name": "Odawara",
+      "icon": "🏯",
+      "blurb": "A castle town at the foot of the mountains.",
+      "today": "Odawara, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "HKN": {
+      "name": "The Hakone pass",
+      "icon": "⛰️",
+      "blurb": "The hardest climb on the road, over the mountains by the lake.",
+      "today": "Hakone, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "SKI": {
+      "name": "The Hakone barrier",
+      "icon": "🚧",
+      "blurb": "A checkpoint watched for \"guns coming in and women going out\" of Edo.",
+      "today": "Hakone, Japan",
+      "src": "Vaporis, Breaking Barriers"
+    },
+    "MSM": {
+      "name": "Mishima",
+      "icon": "🌫️",
+      "blurb": "Hiroshige drew travellers in morning mist.",
+      "today": "Mishima, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "HAR": {
+      "name": "Hara and Mount Fuji",
+      "icon": "🗻",
+      "blurb": "Mount Fuji rising so high it breaks the print's frame.",
+      "today": "Numazu, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "YOS": {
+      "name": "Yoshiwara",
+      "icon": "🗻",
+      "blurb": "The road bends here so Fuji appears on the left.",
+      "today": "Fuji, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "YUI": {
+      "name": "The Satta pass",
+      "icon": "🌊",
+      "blurb": "A cliff path over the sea with a view of Fuji.",
+      "today": "Shizuoka, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "FCH": {
+      "name": "Fuchū",
+      "icon": "🏯",
+      "blurb": "The castle town of Sunpu, where Tokugawa Ieyasu retired.",
+      "today": "Shizuoka, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "MRK": {
+      "name": "Mariko's yam soup",
+      "icon": "🍲",
+      "blurb": "A teahouse famous for grated yam soup.",
+      "today": "Shizuoka, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "OKB": {
+      "name": "Okabe",
+      "icon": "🏘️",
+      "blurb": "A narrow mountain pass.",
+      "today": "Fujieda, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "SMD": {
+      "name": "Shimada",
+      "icon": "🌊",
+      "blurb": "Travellers waited here for the Ōi river to fall.",
+      "today": "Shimada, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "OIG": {
+      "name": "Fording the Ōi river",
+      "icon": "🌊",
+      "blurb": "No bridges were allowed. Porters carried travellers across on shoulders or platforms.",
+      "today": "Shimada, Japan",
+      "src": "Vaporis, Breaking Barriers"
+    },
+    "NSK": {
+      "name": "The Sayo no Nakayama pass",
+      "icon": "🪨",
+      "blurb": "A pass with a stone said to weep at night for a murdered woman.",
+      "today": "Kakegawa, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "KKG": {
+      "name": "Kakegawa",
+      "icon": "🌉",
+      "blurb": "A castle town with a bridge.",
+      "today": "Kakegawa, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "HMM": {
+      "name": "Hamamatsu",
+      "icon": "🔥",
+      "blurb": "Hiroshige drew porters warming themselves by a fire in winter.",
+      "today": "Hamamatsu, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "ARI": {
+      "name": "The Arai barrier",
+      "icon": "🚧",
+      "blurb": "A second checkpoint, reached by ferry across a lake inlet.",
+      "today": "Kosai, Japan",
+      "src": "Vaporis, Breaking Barriers"
+    },
+    "YSD": {
+      "name": "Yoshida",
+      "icon": "🌉",
+      "blurb": "A castle town on a river.",
+      "today": "Toyohashi, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "AKS": {
+      "name": "Akasaka inn",
+      "icon": "🏨",
+      "blurb": "An inn where travellers bathed and serving women prepared for the evening.",
+      "today": "Toyokawa, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "OKZ": {
+      "name": "Okazaki's Yahagi bridge",
+      "icon": "🌉",
+      "blurb": "The longest bridge on the road.",
+      "today": "Okazaki, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "MIY": {
+      "name": "Miya and the seven-ri ferry",
+      "icon": "⛴️",
+      "blurb": "A ferry crossed seven ri of sea to Kuwana.",
+      "today": "Nagoya, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "KWN": {
+      "name": "Kuwana",
+      "icon": "🏯",
+      "blurb": "A castle town where the ferry landed.",
+      "today": "Kuwana, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "YKK": {
+      "name": "Yokkaichi",
+      "icon": "💨",
+      "blurb": "A man chasing his hat in a gale.",
+      "today": "Yokkaichi, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "SHO": {
+      "name": "Shōno in the rain",
+      "icon": "🌧️",
+      "blurb": "Travellers running through driving rain, one of Hiroshige's most famous prints.",
+      "today": "Suzuka, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "SKJ": {
+      "name": "Seki",
+      "icon": "🏘️",
+      "blurb": "A station town of well-kept inns.",
+      "today": "Kameyama, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "TSY": {
+      "name": "Tsuchiyama",
+      "icon": "🌧️",
+      "blurb": "A procession in the rain.",
+      "today": "Kōka, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "KST": {
+      "name": "Kusatsu",
+      "icon": "🍡",
+      "blurb": "A teahouse famous for rice cakes.",
+      "today": "Kusatsu, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "OTS": {
+      "name": "Ōtsu and Lake Biwa",
+      "icon": "🌊",
+      "blurb": "On the shore of Lake Biwa.",
+      "today": "Ōtsu, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "SNJ": {
+      "name": "The Sanjō bridge",
+      "icon": "🌉",
+      "blurb": "The bridge at the end of the road.",
+      "today": "Kyoto, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "KYT": {
+      "name": "Kyoto",
+      "icon": "🏯",
+      "blurb": "The emperor's capital.",
+      "today": "Kyoto, Japan",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "HTG": {
+      "name": "A post-station inn",
+      "icon": "🏨",
+      "blurb": "Inn touts pulled travellers in, as in the comic novel of two bumbling travellers.",
+      "src": "Jippensha Ikku, Tōkaidōchū Hizakurige"
+    },
+    "TEA": {
+      "name": "A teahouse",
+      "icon": "🍵",
+      "blurb": "Teahouses lined the road.",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "PIL": {
+      "name": "Pilgrims bound for Ise",
+      "icon": "⛩️",
+      "blurb": "In 1830 millions joined a mass pilgrimage to Ise.",
+      "src": "Vaporis, Breaking Barriers"
+    },
+    "$KAG": {
+      "name": "Kago palanquin",
+      "icon": "🪑",
+      "blurb": "A basket chair carried on a pole.",
+      "src": "Vaporis, Breaking Barriers"
+    },
+    "$PKH": {
+      "name": "Packhorse",
+      "icon": "🐎",
+      "blurb": "Each station kept horses and porters for hire.",
+      "src": "Vaporis, Breaking Barriers"
+    },
+    "~SNO": {
+      "name": "Snow at Kanbara",
+      "icon": "❄️",
+      "blurb": "Hiroshige drew Kanbara under deep snow, which hardly ever falls there. It locks day 2 until the next turn of whoever drew it.",
+      "src": "Hiroshige, Fifty-three Stations"
+    },
+    "~SHW": {
+      "name": "A sudden shower",
+      "icon": "🌧️",
+      "blurb": "A sudden shower. It locks day 5 until the next turn of whoever drew it.",
+      "src": "Hiroshige, Fifty-three Stations"
+    }
+  }
+}

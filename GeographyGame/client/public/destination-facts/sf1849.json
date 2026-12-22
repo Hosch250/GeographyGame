@@ -1,0 +1,390 @@
+{
+  "deck": "sf1849",
+  "title": "San Francisco",
+  "tiles": {
+    "PSQ": {
+      "name": "Portsmouth Square",
+      "icon": "🏛️",
+      "blurb": "The old Mexican plaza, now ringed by gambling halls.",
+      "at": [
+        37.7948,
+        -122.4056
+      ]
+    },
+    "ELD": {
+      "name": "The El Dorado gambling hall",
+      "icon": "🎰",
+      "blurb": "A gambling saloon in a tent, then a building, where fortunes changed hands nightly.",
+      "at": [
+        37.7946,
+        -122.4053
+      ]
+    },
+    "PKR": {
+      "name": "The Parker House",
+      "icon": "🏨",
+      "blurb": "A hotel whose rooms rented for a fortune, with gambling below.",
+      "at": [
+        37.7949,
+        -122.4053
+      ]
+    },
+    "ALC": {
+      "name": "The alcalde's office",
+      "icon": "⚖️",
+      "blurb": "The town was still run by an alcalde, the Mexican-era mayor.",
+      "at": [
+        37.795,
+        -122.4058
+      ]
+    },
+    "EXP": {
+      "name": "Express office for gold",
+      "icon": "📦",
+      "blurb": "Express companies carried gold dust east and letters west.",
+      "at": [
+        37.7945,
+        -122.4045
+      ]
+    },
+    "NWS": {
+      "name": "The Alta California newspaper",
+      "icon": "📰",
+      "blurb": "The Alta California, the town's newspaper, founded in January 1849.",
+      "at": [
+        37.7951,
+        -122.4055
+      ]
+    },
+    "YBC": {
+      "name": "Yerba Buena Cove",
+      "icon": "🌊",
+      "blurb": "The shallow cove at the foot of the town, later filled in.",
+      "at": [
+        37.795,
+        -122.399
+      ]
+    },
+    "SHP": {
+      "name": "Abandoned ships",
+      "icon": "⛵",
+      "blurb": "Hundreds of ships lay abandoned as their crews ran off to the diggings.",
+      "at": [
+        37.796,
+        -122.397
+      ]
+    },
+    "NIA": {
+      "name": "The Niantic storeship",
+      "icon": "🚢",
+      "blurb": "A whaling ship beached and used as a warehouse.",
+      "at": [
+        37.795,
+        -122.401
+      ]
+    },
+    "LWF": {
+      "name": "Long Wharf",
+      "icon": "⚓",
+      "blurb": "A wharf built out over the mud to deep water.",
+      "at": [
+        37.7945,
+        -122.3975
+      ]
+    },
+    "AUC": {
+      "name": "Goods auctions",
+      "icon": "🔨",
+      "blurb": "Shiploads of goods auctioned on the beach, prices swinging wildly.",
+      "at": [
+        37.7942,
+        -122.3995
+      ]
+    },
+    "SMP": {
+      "name": "Steamer day",
+      "icon": "🚢",
+      "blurb": "The day the mail steamer came from Panama, with letters from home.",
+      "at": [
+        37.7948,
+        -122.398
+      ]
+    },
+    "MNT": {
+      "name": "Montgomery Street",
+      "icon": "🛣️",
+      "blurb": "The street along the old shoreline, becoming the business street.",
+      "at": [
+        37.793,
+        -122.4025
+      ]
+    },
+    "MUD": {
+      "name": "Mud in the streets",
+      "icon": "🟫",
+      "blurb": "Winter rains made streets so muddy that mules were said to drown in them.",
+      "at": [
+        37.7935,
+        -122.404
+      ]
+    },
+    "LVR": {
+      "name": "A dry goods store",
+      "icon": "👖",
+      "blurb": "Merchants grew richer supplying miners than most miners did digging.",
+      "at": [
+        37.7932,
+        -122.4022
+      ]
+    },
+    "BNK": {
+      "name": "Gold dust bankers",
+      "icon": "🏦",
+      "blurb": "Bankers bought gold dust by weight.",
+      "at": [
+        37.7938,
+        -122.4028
+      ]
+    },
+    "ASY": {
+      "name": "The assay office",
+      "icon": "⚖️",
+      "blurb": "Private assayers tested gold and struck coins. The US assay office came in 1854.",
+      "at": [
+        37.7936,
+        -122.403
+      ]
+    },
+    "RST": {
+      "name": "A Chinese restaurant",
+      "icon": "🍜",
+      "blurb": "Chinese restaurants, among the first arrivals from Guangdong.",
+      "at": [
+        37.7945,
+        -122.406
+      ]
+    },
+    "TEL": {
+      "name": "Telegraph Hill signal",
+      "icon": "🚩",
+      "blurb": "A signal on the hill showed when a ship was coming through the Gate.",
+      "at": [
+        37.8024,
+        -122.4058
+      ]
+    },
+    "HPV": {
+      "name": "Happy Valley tents",
+      "icon": "⛺",
+      "blurb": "A valley of tents south of the town.",
+      "at": [
+        37.788,
+        -122.399
+      ]
+    },
+    "CHL": {
+      "name": "Little Chile",
+      "icon": "⛺",
+      "blurb": "A camp of Chilean miners.",
+      "at": [
+        37.7965,
+        -122.4045
+      ]
+    },
+    "SYD": {
+      "name": "Sydney-Town",
+      "icon": "🍺",
+      "blurb": "A rough quarter of Australians, some of them ex-convicts.",
+      "at": [
+        37.798,
+        -122.403
+      ]
+    },
+    "RHL": {
+      "name": "Rincon Hill",
+      "icon": "⛰️",
+      "blurb": "A hill south of the cove.",
+      "at": [
+        37.786,
+        -122.392
+      ]
+    },
+    "MSS": {
+      "name": "Mission Dolores",
+      "icon": "⛪",
+      "blurb": "The adobe mission church of 1791.",
+      "at": [
+        37.7642,
+        -122.427
+      ]
+    },
+    "PLK": {
+      "name": "The plank road",
+      "icon": "🛣️",
+      "blurb": "A toll road of planks to the Mission, laid in 1850-51.",
+      "at": [
+        37.78,
+        -122.415
+      ]
+    },
+    "BUL": {
+      "name": "Bull and bear fights",
+      "icon": "🐂",
+      "blurb": "Bulls fought bears at the Mission for crowds.",
+      "at": [
+        37.7645,
+        -122.4265
+      ]
+    },
+    "RNC": {
+      "name": "Rancho lands",
+      "icon": "🐄",
+      "blurb": "Californio ranchos, their land soon lost to newcomers.",
+      "at": [
+        37.75,
+        -122.43
+      ]
+    },
+    "WSH": {
+      "name": "Washerwoman's Lagoon",
+      "icon": "🧺",
+      "blurb": "A lagoon where laundry was washed.",
+      "at": [
+        37.799,
+        -122.433
+      ]
+    },
+    "PRS": {
+      "name": "The Presidio",
+      "icon": "🏰",
+      "blurb": "The old Spanish garrison, now held by the US Army.",
+      "at": [
+        37.7989,
+        -122.4662
+      ]
+    },
+    "GGT": {
+      "name": "The Golden Gate",
+      "icon": "🌊",
+      "blurb": "The strait, named Golden Gate by John Frémont in 1846.",
+      "at": [
+        37.81,
+        -122.477
+      ]
+    },
+    "FRT": {
+      "name": "Fort Point's old castillo",
+      "icon": "🏰",
+      "blurb": "The crumbling Spanish fort guarding the strait.",
+      "at": [
+        37.8106,
+        -122.4771
+      ]
+    },
+    "BCH": {
+      "name": "Ocean beach",
+      "icon": "🏖️",
+      "blurb": "The wide Pacific beach beyond the dunes.",
+      "at": [
+        37.769,
+        -122.51
+      ]
+    },
+    "SNH": {
+      "name": "The sand hills",
+      "icon": "🏜️",
+      "blurb": "Sand dunes covered the west of the peninsula.",
+      "at": [
+        37.78,
+        -122.44
+      ]
+    },
+    "SAC": {
+      "name": "Sacramento",
+      "icon": "🏘️",
+      "blurb": "The boom town at the gate to the diggings.",
+      "at": [
+        38.5816,
+        -121.4944
+      ]
+    },
+    "STK": {
+      "name": "Stockton",
+      "icon": "🏘️",
+      "blurb": "The supply town for the southern mines.",
+      "at": [
+        37.9577,
+        -121.2908
+      ]
+    },
+    "SMT": {
+      "name": "Sutter's Mill",
+      "icon": "🪙",
+      "blurb": "Where James Marshall found gold in January 1848.",
+      "at": [
+        38.804,
+        -120.893
+      ]
+    },
+    "ALZ": {
+      "name": "Alcatraz island",
+      "icon": "🏝️",
+      "blurb": "A rocky island of pelicans, not yet a fort.",
+      "at": [
+        37.8267,
+        -122.423
+      ]
+    },
+    "SAU": {
+      "name": "Sausalito water",
+      "icon": "💧",
+      "blurb": "Fresh water was shipped across the bay from Sausalito.",
+      "at": [
+        37.859,
+        -122.485
+      ]
+    },
+    "MTD": {
+      "name": "Mount Diablo",
+      "icon": "⛰️",
+      "blurb": "The peak east of the bay.",
+      "at": [
+        37.8816,
+        -121.9142
+      ]
+    },
+    "SJS": {
+      "name": "San Jose",
+      "icon": "🏘️",
+      "blurb": "The pueblo chosen as the first state capital in 1849.",
+      "at": [
+        37.3382,
+        -121.8863
+      ]
+    },
+    "OAK": {
+      "name": "The oak groves across the bay",
+      "icon": "🌳",
+      "blurb": "Oak groves across the bay, soon to be Oakland.",
+      "at": [
+        37.8044,
+        -122.2712
+      ]
+    },
+    "$RVB": {
+      "name": "A Sacramento riverboat",
+      "icon": "🚢",
+      "blurb": "A riverboat to Sacramento."
+    },
+    "$WHL": {
+      "name": "A whaleboat",
+      "icon": "🚣",
+      "blurb": "A whaleboat."
+    },
+    "$MUL": {
+      "name": "A mule",
+      "icon": "🫏",
+      "blurb": "A mule."
+    }
+  }
+}

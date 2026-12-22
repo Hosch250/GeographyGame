@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Game, Tile } from "../api/types";
 import { placeOf } from "../game/destination";
-import { gamePlaceInfo } from "../game/geo/geo";
+import { gamePlaceInfo, gamePlaceName } from "../game/geo/geo";
+import { destinationFor } from "../HomePage/destinations";
 import { useGame } from "../game/hooks/GameSessionContext";
 import { deckForTileSet, destinationDeckForTileSet } from "./decks";
 import { DestinationPlaceDetails } from "./DestinationPlaceDetails";
@@ -71,22 +72,24 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
     label: full ? "Shrink the guidebook" : "Expand the guidebook",
   });
 
-  const destinationDeck = game.destination ? destinationDeckForTileSet(game.tileSet) : undefined;
+  // a history deck's trail or empire has history entries in a facts file too (tools/decks/then-facts.mjs)
+  const history = destinationFor(game.tileSet)?.year != null;
+  const destinationDeck = game.destination || history ? destinationDeckForTileSet(game.tileSet) : undefined;
   if (!place || !connections || (!deck && !destinationDeck)) {
     return null;
   }
 
   let details;
-  if (game.destination && destinationDeck) {
+  if (destinationDeck) {
     const destination = game.destination;
-    const nameOf = (code: string) => placeOf(destination, code)?.name ?? code;
+    const nameOf = (code: string) => (destination ? (placeOf(destination, code)?.name ?? code) : gamePlaceName(game, code));
     const seen = seenTiles(game).find((t) => t.iso === place);
     const tile: Tile = seen ?? { name: nameOf(place), iso: place, countInDeck: 0, bordersISOs: connections.codes };
     const info = gamePlaceInfo(game, tile);
     details = (
       <DestinationPlaceDetails
         deck={destinationDeck}
-        deckTitle={destination.title}
+        deckTitle={destination?.title ?? game.route?.title ?? destinationFor(game.tileSet)!.name}
         code={place}
         name={info.name}
         kicker={info.transport ? "Transport link" : info.subregion.name}

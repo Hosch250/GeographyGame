@@ -1,0 +1,287 @@
+{
+  "deck": "camino1140",
+  "title": "The Camino",
+  "tiles": {
+    "OST": {
+      "name": "Ostabat, where the French roads meet",
+      "icon": "🔀",
+      "blurb": "Three of the four French pilgrim roads met near Ostabat before crossing the Pyrenees.",
+      "today": "Ostabat-Asme, France",
+      "src": "Codex Calixtinus, book V, ch. 1"
+    },
+    "SJP": {
+      "name": "Saint-Jean-Pied-de-Port",
+      "icon": "🏘️",
+      "blurb": "The town at the foot of the Cize pass.",
+      "today": "Saint-Jean-Pied-de-Port, France",
+      "src": "Codex Calixtinus, book V"
+    },
+    "SOM": {
+      "name": "The Somport road",
+      "icon": "⛰️",
+      "blurb": "The fourth road crossed by the Somport, past the hospice of Santa Cristina, and joined the rest at Puente la Reina.",
+      "today": "Somport pass, France–Spain",
+      "src": "Codex Calixtinus, book V, ch. 1, 4"
+    },
+    "CIS": {
+      "name": "The Cize pass",
+      "icon": "🏔️",
+      "blurb": "A climb so high, the guide says, that one seems able to touch the sky.",
+      "today": "Puerto de Ibañeta, Spain",
+      "src": "Codex Calixtinus, book V, ch. 7"
+    },
+    "RLD": {
+      "name": "Roland's Cross",
+      "icon": "✝️",
+      "blurb": "Pilgrims planted crosses where Charlemagne was said to have raised one, and prayed toward Santiago.",
+      "today": "Puerto de Ibañeta, Spain",
+      "src": "Codex Calixtinus, book V, ch. 7"
+    },
+    "RNC": {
+      "name": "Roncesvalles hospital",
+      "icon": "🏠",
+      "blurb": "A hospital for pilgrims founded around 1127, near the pass where legend placed Roland's death.",
+      "today": "Roncesvalles, Spain",
+      "src": "Codex Calixtinus, book V; Song of Roland"
+    },
+    "PAM": {
+      "name": "Pamplona",
+      "icon": "🏰",
+      "blurb": "The capital of Navarre.",
+      "today": "Pamplona, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "PRN": {
+      "name": "Puente la Reina",
+      "icon": "🌉",
+      "blurb": "Where all the roads became one, at a bridge built for pilgrims by a queen.",
+      "today": "Puente la Reina, Spain",
+      "src": "Codex Calixtinus, book V, ch. 1"
+    },
+    "EST": {
+      "name": "Estella",
+      "icon": "🍞",
+      "blurb": "The guide praises it for good bread, excellent wine, meat and fish.",
+      "today": "Estella-Lizarra, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "SLD": {
+      "name": "The poisoned Salado",
+      "icon": "☠️",
+      "blurb": "The guide warns not to let a horse drink from the Salado: locals waited with knives to skin the dead animals.",
+      "today": "Near Lorca, Navarre, Spain",
+      "src": "Codex Calixtinus, book V, ch. 6"
+    },
+    "LOG": {
+      "name": "Logroño",
+      "icon": "🌉",
+      "blurb": "A town at a bridge over the Ebro.",
+      "today": "Logroño, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "NAJ": {
+      "name": "Nájera",
+      "icon": "👑",
+      "blurb": "An old royal seat of Navarre with a great monastery.",
+      "today": "Nájera, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "SDC": {
+      "name": "Santo Domingo de la Calzada",
+      "icon": "🐓",
+      "blurb": "The hermit Domingo built a road and bridge here for pilgrims. The legend of a roast cock that crowed came later.",
+      "today": "Santo Domingo de la Calzada, Spain",
+      "src": "Codex Calixtinus, book V, ch. 5"
+    },
+    "OCA": {
+      "name": "The Montes de Oca",
+      "icon": "🌲",
+      "blurb": "Wooded hills feared for robbers.",
+      "today": "Montes de Oca, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "BUR": {
+      "name": "Burgos",
+      "icon": "🏰",
+      "blurb": "A royal city of Castile. Its Gothic cathedral came a century later.",
+      "today": "Burgos, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "HSP": {
+      "name": "Hospital del Rey",
+      "icon": "🏠",
+      "blurb": "Burgos had pilgrims' hospitals. The great Hospital del Rey was founded in 1195.",
+      "today": "Burgos, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "FRO": {
+      "name": "Frómista",
+      "icon": "⛪",
+      "blurb": "A town with the Romanesque church of San Martín, built in 1066.",
+      "today": "Frómista, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "CAR": {
+      "name": "Carrión",
+      "icon": "🏘️",
+      "blurb": "A busy town, the guide says, rich in bread, wine and meat.",
+      "today": "Carrión de los Condes, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "SAH": {
+      "name": "Sahagún",
+      "icon": "⛪",
+      "blurb": "A rich town with a powerful Cluniac abbey.",
+      "today": "Sahagún, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "LEO": {
+      "name": "León and San Isidoro",
+      "icon": "👑",
+      "blurb": "The royal city, where pilgrims visited Saint Isidore's relics.",
+      "today": "León, Spain",
+      "src": "Codex Calixtinus, book V, ch. 8"
+    },
+    "ORB": {
+      "name": "The bridge at Órbigo",
+      "icon": "🌉",
+      "blurb": "A long bridge across the river Órbigo.",
+      "today": "Hospital de Órbigo, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "AST": {
+      "name": "Astorga",
+      "icon": "🧱",
+      "blurb": "A Roman walled town on the edge of the mountains.",
+      "today": "Astorga, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "RAB": {
+      "name": "Rabanal",
+      "icon": "🏘️",
+      "blurb": "The guide ends a stage at Rabanal, \"the captive\".",
+      "today": "Rabanal del Camino, Spain",
+      "src": "Codex Calixtinus, book V, ch. 2"
+    },
+    "FER": {
+      "name": "The iron cross",
+      "icon": "✝️",
+      "blurb": "Pilgrims leave a stone at the foot of an iron cross on a pole.",
+      "today": "Foncebadón, Spain",
+      "src": "Tradition",
+      "debated": "How old the custom is is unknown."
+    },
+    "PON": {
+      "name": "Ponferrada",
+      "icon": "🌉",
+      "blurb": "Named for an iron-reinforced bridge built for pilgrims at the end of the 1000s.",
+      "today": "Ponferrada, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "VFR": {
+      "name": "Villafranca del Bierzo",
+      "icon": "⛪",
+      "blurb": "A town of French settlers.",
+      "today": "Villafranca del Bierzo, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "CEB": {
+      "name": "O Cebreiro",
+      "icon": "🏔️",
+      "blurb": "A hospice at the top of the pass into Galicia.",
+      "today": "O Cebreiro, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "TRI": {
+      "name": "Triacastela's limestone",
+      "icon": "🪨",
+      "blurb": "Pilgrims took a stone of limestone here and carried it to the kilns at Castañeda, to make lime for the cathedral.",
+      "today": "Triacastela, Spain",
+      "src": "Codex Calixtinus, book V, ch. 6"
+    },
+    "PTM": {
+      "name": "Portomarín",
+      "icon": "🌉",
+      "blurb": "A bridge over the Miño.",
+      "today": "Portomarín, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "PAL": {
+      "name": "Palas de Rei",
+      "icon": "🏘️",
+      "blurb": "A stage town in Galicia.",
+      "today": "Palas de Rei, Spain",
+      "src": "Codex Calixtinus, book V, ch. 2"
+    },
+    "LAV": {
+      "name": "Washing at Lavacolla",
+      "icon": "💧",
+      "blurb": "Pilgrims washed in the stream here before reaching Santiago, out of love for the apostle.",
+      "today": "Lavacolla, Spain",
+      "src": "Codex Calixtinus, book V, ch. 6"
+    },
+    "MGD": {
+      "name": "Monte del Gozo",
+      "icon": "⛰️",
+      "blurb": "The hill from which pilgrims first saw the cathedral.",
+      "today": "Monte do Gozo, Santiago, Spain",
+      "src": "Codex Calixtinus, book V"
+    },
+    "SCO": {
+      "name": "Santiago cathedral",
+      "icon": "⛪",
+      "blurb": "The Romanesque cathedral over the apostle James's tomb, still being built.",
+      "today": "Santiago de Compostela, Spain",
+      "src": "Codex Calixtinus, book V, ch. 9"
+    },
+    "PDG": {
+      "name": "The Pórtico de la Gloria",
+      "icon": "🗿",
+      "blurb": "The carved west portal of Master Mateo, begun nearly 30 years later, in 1168.",
+      "today": "Santiago de Compostela, Spain",
+      "src": "Inscription on the lintel, 1188"
+    },
+    "HOS": {
+      "name": "Pilgrims' hospital",
+      "icon": "🏠",
+      "blurb": "The guide names three great hospices: Jerusalem, Mont-Joux and Santa Cristina at Somport.",
+      "src": "Codex Calixtinus, book V, ch. 4"
+    },
+    "SCL": {
+      "name": "The scallop shell",
+      "icon": "🐚",
+      "blurb": "Pilgrims bought scallop shells at Santiago as a sign they had made it.",
+      "src": "Codex Calixtinus, book I, sermon Veneranda dies"
+    },
+    "BRG": {
+      "name": "A bridge built for pilgrims",
+      "icon": "🌉",
+      "blurb": "The guide names the men who built and mended the road, and prays for them.",
+      "src": "Codex Calixtinus, book V, ch. 5"
+    },
+    "$MUL": {
+      "name": "A mule for the baggage",
+      "icon": "🫏",
+      "blurb": "Richer pilgrims rode or took a mule for the baggage.",
+      "src": "Codex Calixtinus, book V"
+    },
+    "$FRY": {
+      "name": "A ferryman",
+      "icon": "⛴️",
+      "blurb": "The guide damns ferrymen who overloaded their boats and robbed pilgrims.",
+      "src": "Codex Calixtinus, book V, ch. 7"
+    },
+    "~SNW": {
+      "name": "Snow on the Cize pass",
+      "icon": "❄️",
+      "blurb": "Snow could close the Cize pass. It locks day 1 until the next turn of whoever drew it.",
+      "src": "Codex Calixtinus, book V, ch. 7"
+    },
+    "~RAN": {
+      "name": "Galician rain",
+      "icon": "🌧️",
+      "blurb": "Galicia: woods, rivers, meadows, apples, and rain. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Codex Calixtinus, book V, ch. 7"
+    }
+  }
+}

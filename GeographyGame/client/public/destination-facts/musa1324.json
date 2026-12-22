@@ -1,0 +1,337 @@
+{
+  "deck": "musa1324",
+  "title": "Mansa Musa's hajj",
+  "tiles": {
+    "PLC": {
+      "name": "The royal palace",
+      "icon": "🏛️",
+      "blurb": "The capital of the empire of Mali.",
+      "today": "Mali or Guinea",
+      "src": "Ibn Battuta, Rihla (Mali, 1352)",
+      "debated": "Where the capital stood is debated; Niani in Guinea is only one candidate."
+    },
+    "AUD": {
+      "name": "The mansa's audience",
+      "icon": "👑",
+      "blurb": "The mansa sat under a silk canopy; subjects threw dust on their heads before him.",
+      "today": "Mali or Guinea",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GRT": {
+      "name": "The griots",
+      "icon": "🗣️",
+      "blurb": "Griots sang the history and praise of the kings.",
+      "today": "Mali or Guinea",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GLD": {
+      "name": "Loading the gold",
+      "icon": "🪙",
+      "blurb": "Mali controlled the gold fields of West Africa.",
+      "today": "Mali or Guinea",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "SLV": {
+      "name": "Five hundred servants with gold staffs",
+      "icon": "🥇",
+      "blurb": "Later accounts tell of hundreds of servants carrying gold staffs.",
+      "today": "Mali or Guinea",
+      "src": "Al-Umari; later chronicles",
+      "debated": "The numbers grew with each retelling."
+    },
+    "CML": {
+      "name": "Eighty camels",
+      "icon": "🐫",
+      "blurb": "Camels carried gold dust for the journey, 80 loads by one account.",
+      "today": "Mali or Guinea",
+      "src": "Ibn Khaldun, Kitab al-Ibar",
+      "debated": "Accounts disagree on how much gold he took."
+    },
+    "MSQ": {
+      "name": "The mosque",
+      "icon": "🕌",
+      "blurb": "The royal mosque.",
+      "today": "Mali or Guinea",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "NGR": {
+      "name": "The Niger",
+      "icon": "🌊",
+      "blurb": "The Niger, Mali's highway.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GTE": {
+      "name": "The town gate",
+      "icon": "🚪",
+      "blurb": "The town gate.",
+      "today": "Mali or Guinea",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "RVR": {
+      "name": "The river landing",
+      "icon": "⚓",
+      "blurb": "The river landing.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MRK": {
+      "name": "The desert market",
+      "icon": "🧺",
+      "blurb": "The first town of Mali for caravans from the north.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SLT": {
+      "name": "Salt slabs",
+      "icon": "🧂",
+      "blurb": "Salt from the desert mines was traded south for gold.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "PNT": {
+      "name": "Painted houses",
+      "icon": "🎨",
+      "blurb": "Houses whose decorated walls Oualata is still known for.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GVR": {
+      "name": "The mansa's governor",
+      "icon": "👑",
+      "blurb": "The mansa's governor received merchants through an interpreter.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "WLL": {
+      "name": "The wells",
+      "icon": "💧",
+      "blurb": "Wells at the desert's edge.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MDM": {
+      "name": "The mud mosque",
+      "icon": "🕌",
+      "blurb": "A mosque.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GDE": {
+      "name": "Hiring a takshif scout",
+      "icon": "🏃",
+      "blurb": "A scout rode ahead to arrange water and lodgings; if he died, the caravan might be lost.",
+      "today": "Sahara",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MSF": {
+      "name": "The Massufa guides",
+      "icon": "🧭",
+      "blurb": "Berber guides of the Massufa led the caravans.",
+      "today": "Sahara",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CRV": {
+      "name": "The caravan camp",
+      "icon": "⛺",
+      "blurb": "The caravan camp.",
+      "today": "Sahara",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "DUN": {
+      "name": "The dunes road",
+      "icon": "🏜️",
+      "blurb": "The road across the dunes.",
+      "today": "Sahara",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "NSR": {
+      "name": "Sultan al-Nasir Muhammad",
+      "icon": "👑",
+      "blurb": "The Mamluk sultan al-Nasir Muhammad received him.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "PRS": {
+      "name": "Refusing to kiss the ground",
+      "icon": "🙏",
+      "blurb": "Musa refused at first to kiss the ground before the sultan, then bowed, saying he bowed to God.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "QRF": {
+      "name": "Camped at Qarafa",
+      "icon": "⛺",
+      "blurb": "He camped at the Qarafa, outside the city.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "GFT": {
+      "name": "Gifts of gold",
+      "icon": "🎁",
+      "blurb": "He gave away gold to officials and to the poor.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "PRC": {
+      "name": "The price of gold falls",
+      "icon": "📉",
+      "blurb": "So much gold flooded Cairo that its value was still low twelve years later.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "AZH": {
+      "name": "Al-Azhar",
+      "icon": "🕌",
+      "blurb": "The great mosque and school.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "BKS": {
+      "name": "Buying books",
+      "icon": "📚",
+      "blurb": "Musa bought books of Maliki law to take home.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "PYR": {
+      "name": "The pyramids",
+      "icon": "🔺",
+      "blurb": "The pyramids across the river.",
+      "today": "Giza, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "BRK": {
+      "name": "Birkat al-Hajj",
+      "icon": "💧",
+      "blurb": "The pond where pilgrims gathered before leaving for Mecca.",
+      "today": "Cairo, Egypt",
+      "src": "Raymond, Cairo"
+    },
+    "NIL": {
+      "name": "The Nile quay",
+      "icon": "🌊",
+      "blurb": "The Nile.",
+      "today": "Cairo, Egypt",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "KBA": {
+      "name": "The Kaaba",
+      "icon": "🕋",
+      "blurb": "The goal of the pilgrimage.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "ARF": {
+      "name": "Mount Arafat",
+      "icon": "⛰️",
+      "blurb": "The plain of Arafat.",
+      "today": "Arafat, Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "ZMZ": {
+      "name": "Zamzam",
+      "icon": "💧",
+      "blurb": "The holy well.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "MED": {
+      "name": "Medina",
+      "icon": "🕌",
+      "blurb": "The Prophet's city.",
+      "today": "Medina, Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "SHR": {
+      "name": "Finding scholars to take home",
+      "icon": "📖",
+      "blurb": "He brought home scholars and the Andalusian poet al-Sahili, credited with buildings in Mali.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Khaldun, Kitab al-Ibar"
+    },
+    "ALM": {
+      "name": "Alms to the poor",
+      "icon": "🤲",
+      "blurb": "He gave so much that he had to borrow money in Cairo for the way home.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "IHR": {
+      "name": "The ihram",
+      "icon": "🤍",
+      "blurb": "Pilgrims put on white unsewn cloth.",
+      "today": "Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "MNA": {
+      "name": "Mina",
+      "icon": "⛺",
+      "blurb": "The pilgrims' camp.",
+      "today": "Mina, Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "JDH": {
+      "name": "The Jeddah road",
+      "icon": "🛣️",
+      "blurb": "The road to the coast.",
+      "today": "Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "HJZ": {
+      "name": "The Hijaz road",
+      "icon": "🛣️",
+      "blurb": "The road through the Hijaz.",
+      "today": "Saudi Arabia",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "$SAH": {
+      "name": "Into the Sahara",
+      "icon": "🐫",
+      "blurb": "Into the desert with the caravans.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$TMB": {
+      "name": "By Timbuktu",
+      "icon": "🏘️",
+      "blurb": "By Timbuktu, where he ordered the great mosque built on his return.",
+      "src": "Tarikh al-Sudan"
+    },
+    "$TWT": {
+      "name": "By the Tuwat oases",
+      "icon": "🌴",
+      "blurb": "By the oases of Tuwat.",
+      "src": "Ibn Khaldun, Kitab al-Ibar"
+    },
+    "$GHT": {
+      "name": "By Ghat and Fezzan",
+      "icon": "🌴",
+      "blurb": "By Ghat and the Fezzan.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$AQB": {
+      "name": "Across Sinai by Aqaba",
+      "icon": "🏜️",
+      "blurb": "With the Egyptian caravan across Sinai.",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "$RED": {
+      "name": "Across the Red Sea",
+      "icon": "⛵",
+      "blurb": "Across the Red Sea.",
+      "src": "Al-Umari, Masalik al-Absar"
+    },
+    "~SAN": {
+      "name": "Sandstorm",
+      "icon": "🌪️",
+      "blurb": "Sandstorms in the desert. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "~HEA": {
+      "name": "Summer heat",
+      "icon": "☀️",
+      "blurb": "Summer heat. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "deck": "philly1776",
+  "title": "Philadelphia",
+  "tiles": {
+    "STH": {
+      "name": "The State House",
+      "icon": "🏛️",
+      "blurb": "Pennsylvania's State House, where the Continental Congress met.",
+      "at": [
+        39.9489,
+        -75.15
+      ]
+    },
+    "CNG": {
+      "name": "Congress in session",
+      "icon": "🗣️",
+      "blurb": "On 2 July 1776 Congress voted for independence.",
+      "at": [
+        39.9488,
+        -75.15
+      ]
+    },
+    "DEC": {
+      "name": "Reading the Declaration",
+      "icon": "📜",
+      "blurb": "The Declaration was read in public in the yard on 8 July.",
+      "at": [
+        39.9485,
+        -75.15
+      ]
+    },
+    "BEL": {
+      "name": "The State House bell",
+      "icon": "🔔",
+      "blurb": "The bell in the steeple, later called the Liberty Bell.",
+      "at": [
+        39.949,
+        -75.15
+      ]
+    },
+    "YRD": {
+      "name": "The State House yard",
+      "icon": "🌳",
+      "blurb": "The yard behind the State House.",
+      "at": [
+        39.9484,
+        -75.1501
+      ]
+    },
+    "FRK": {
+      "name": "Franklin Court",
+      "icon": "🏠",
+      "blurb": "Benjamin Franklin's house, set back from the street.",
+      "at": [
+        39.9496,
+        -75.1468
+      ]
+    },
+    "LIB": {
+      "name": "The Library Company",
+      "icon": "📚",
+      "blurb": "The subscription library Franklin founded in 1731.",
+      "at": [
+        39.9481,
+        -75.1471
+      ]
+    },
+    "APS": {
+      "name": "The American Philosophical Society",
+      "icon": "🔬",
+      "blurb": "The learned society Franklin founded in 1743. Its hall came in 1789.",
+      "at": [
+        39.9488,
+        -75.149
+      ]
+    },
+    "PST": {
+      "name": "The post office",
+      "icon": "✉️",
+      "blurb": "Franklin was made postmaster general by Congress in 1775.",
+      "at": [
+        39.95,
+        -75.146
+      ]
+    },
+    "FIR": {
+      "name": "The Union Fire Company",
+      "icon": "🚒",
+      "blurb": "Franklin's volunteer fire company of 1736.",
+      "at": [
+        39.9502,
+        -75.145
+      ]
+    },
+    "ALM": {
+      "name": "Poor Richard's Almanack",
+      "icon": "📖",
+      "blurb": "Franklin's almanac of sayings, published under a pen name.",
+      "at": [
+        39.9497,
+        -75.1465
+      ]
+    },
+    "CTY": {
+      "name": "City Tavern",
+      "icon": "🍺",
+      "blurb": "The finest tavern in America, where delegates dined.",
+      "at": [
+        39.9474,
+        -75.1446
+      ]
+    },
+    "IND": {
+      "name": "The Indian King tavern",
+      "icon": "🍺",
+      "blurb": "A tavern on Market Street.",
+      "at": [
+        39.9505,
+        -75.144
+      ]
+    },
+    "GRF": {
+      "name": "Graff House, Jefferson's lodgings",
+      "icon": "🏠",
+      "blurb": "Where Thomas Jefferson rented rooms and drafted the Declaration.",
+      "at": [
+        39.9508,
+        -75.1528
+      ]
+    },
+    "CRP": {
+      "name": "Carpenters' Hall",
+      "icon": "🏛️",
+      "blurb": "The guild hall where the First Continental Congress met in 1774.",
+      "at": [
+        39.9481,
+        -75.1472
+      ]
+    },
+    "COF": {
+      "name": "The London Coffee House",
+      "icon": "☕",
+      "blurb": "Merchants traded and read news here.",
+      "at": [
+        39.9502,
+        -75.1427
+      ]
+    },
+    "CHC": {
+      "name": "Christ Church",
+      "icon": "⛪",
+      "blurb": "Its steeple was the tallest building in the colonies.",
+      "at": [
+        39.9505,
+        -75.1438
+      ]
+    },
+    "MTG": {
+      "name": "The Friends Meeting House",
+      "icon": "🏛️",
+      "blurb": "Quakers founded the city and met in silence.",
+      "at": [
+        39.95,
+        -75.1442
+      ]
+    },
+    "STP": {
+      "name": "St Peter's",
+      "icon": "⛪",
+      "blurb": "An Anglican church in Society Hill.",
+      "at": [
+        39.9431,
+        -75.1475
+      ]
+    },
+    "MKV": {
+      "name": "Mikveh Israel",
+      "icon": "🕍",
+      "blurb": "A Jewish congregation since 1740. Its synagogue came in 1782.",
+      "at": [
+        39.9455,
+        -75.152
+      ]
+    },
+    "BUR": {
+      "name": "Christ Church burial ground",
+      "icon": "🪦",
+      "blurb": "Where Franklin would be buried.",
+      "at": [
+        39.9525,
+        -75.1475
+      ]
+    },
+    "BTS": {
+      "name": "Betsy Ross's upholstery",
+      "icon": "🇺🇸",
+      "blurb": "Betsy Ross, upholsterer. The story that she sewed the first flag is a later family legend.",
+      "at": [
+        39.9524,
+        -75.1445
+      ]
+    },
+    "WHF": {
+      "name": "The Delaware wharves",
+      "icon": "⚓",
+      "blurb": "Wharves on the Delaware made this the busiest port in America.",
+      "at": [
+        39.949,
+        -75.1405
+      ]
+    },
+    "MKT": {
+      "name": "The High Street market",
+      "icon": "🧺",
+      "blurb": "Long market sheds down the middle of High Street.",
+      "at": [
+        39.9503,
+        -75.145
+      ]
+    },
+    "ELF": {
+      "name": "Elfreth's Alley",
+      "icon": "🏠",
+      "blurb": "A lane of artisans' houses.",
+      "at": [
+        39.9527,
+        -75.1424
+      ]
+    },
+    "SHP": {
+      "name": "Shipyards",
+      "icon": "⚓",
+      "blurb": "Shipyards upriver building ships for the new navy.",
+      "at": [
+        39.965,
+        -75.13
+      ]
+    },
+    "FRY": {
+      "name": "The Camden ferry",
+      "icon": "⛴️",
+      "blurb": "The ferry to New Jersey.",
+      "at": [
+        39.95,
+        -75.14
+      ]
+    },
+    "FLR": {
+      "name": "Flour for export",
+      "icon": "🌾",
+      "blurb": "Flour and grain shipped to the Caribbean.",
+      "at": [
+        39.9495,
+        -75.141
+      ]
+    },
+    "WSQ": {
+      "name": "Southeast Square",
+      "icon": "🪦",
+      "blurb": "A potter's field, where soldiers would be buried.",
+      "at": [
+        39.947,
+        -75.1525
+      ]
+    },
+    "HSP": {
+      "name": "Pennsylvania Hospital",
+      "icon": "🏥",
+      "blurb": "The first hospital in the colonies, founded by Franklin and Dr Thomas Bond.",
+      "at": [
+        39.9446,
+        -75.1557
+      ]
+    },
+    "WAL": {
+      "name": "The Walnut Street jail",
+      "icon": "🔒",
+      "blurb": "A new jail, just finished.",
+      "at": [
+        39.948,
+        -75.152
+      ]
+    },
+    "PRS": {
+      "name": "The printers' row",
+      "icon": "📰",
+      "blurb": "Printers produced pamphlets like Paine's Common Sense in January 1776.",
+      "at": [
+        39.9505,
+        -75.146
+      ]
+    },
+    "CLG": {
+      "name": "The College of Philadelphia",
+      "icon": "🎓",
+      "blurb": "The college, later the University of Pennsylvania.",
+      "at": [
+        39.9525,
+        -75.146
+      ]
+    },
+    "GER": {
+      "name": "Germantown",
+      "icon": "🏘️",
+      "blurb": "A German village north of the city.",
+      "at": [
+        40.035,
+        -75.175
+      ]
+    },
+    "VFG": {
+      "name": "Valley Forge",
+      "icon": "⛺",
+      "blurb": "Where the army would winter in 1777.",
+      "at": [
+        40.099,
+        -75.44
+      ]
+    },
+    "BRT": {
+      "name": "Bartram's Garden",
+      "icon": "🌳",
+      "blurb": "The botanic garden of John Bartram.",
+      "at": [
+        39.933,
+        -75.213
+      ]
+    },
+    "FTM": {
+      "name": "Fort Mifflin",
+      "icon": "🏰",
+      "blurb": "A fort on the river below the city.",
+      "at": [
+        39.875,
+        -75.212
+      ]
+    },
+    "SCH": {
+      "name": "The Schuylkill falls",
+      "icon": "🌊",
+      "blurb": "Falls on the Schuylkill.",
+      "at": [
+        40.008,
+        -75.195
+      ]
+    },
+    "BRL": {
+      "name": "Burlington",
+      "icon": "🏘️",
+      "blurb": "A town up the river in New Jersey.",
+      "at": [
+        40.078,
+        -74.864
+      ]
+    },
+    "TRT": {
+      "name": "Trenton",
+      "icon": "⛵",
+      "blurb": "Where Washington would cross the Delaware on Christmas night.",
+      "at": [
+        40.2206,
+        -74.7597
+      ]
+    },
+    "NCS": {
+      "name": "New Castle",
+      "icon": "🏘️",
+      "blurb": "An old town down the river.",
+      "at": [
+        39.662,
+        -75.566
+      ]
+    },
+    "$FRY": {
+      "name": "A Delaware ferry",
+      "icon": "⛴️",
+      "blurb": "A Delaware ferry."
+    },
+    "$CRG": {
+      "name": "A chaise",
+      "icon": "🛞",
+      "blurb": "A chaise."
+    },
+    "$STG": {
+      "name": "The stage wagon",
+      "icon": "🛞",
+      "blurb": "The stage wagon."
+    }
+  }
+}

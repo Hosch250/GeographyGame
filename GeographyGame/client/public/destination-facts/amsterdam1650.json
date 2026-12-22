@@ -1,0 +1,399 @@
+{
+  "deck": "amsterdam1650",
+  "title": "Amsterdam",
+  "tiles": {
+    "DAM": {
+      "name": "The Dam",
+      "icon": "🏛️",
+      "blurb": "The square at the dam on the Amstel that gave the city its name.",
+      "at": [
+        52.3731,
+        4.8926
+      ]
+    },
+    "STH": {
+      "name": "The new town hall going up",
+      "icon": "🏗️",
+      "blurb": "Jacob van Campen's new town hall, begun in 1648 on 13,659 wooden piles. It is the Royal Palace today.",
+      "at": [
+        52.3732,
+        4.8913
+      ]
+    },
+    "WAG": {
+      "name": "The weigh house",
+      "icon": "⚖️",
+      "blurb": "The weigh house on the Dam, where every cargo was weighed and taxed. It was pulled down in 1808.",
+      "at": [
+        52.3729,
+        4.8935
+      ]
+    },
+    "NKK": {
+      "name": "The Nieuwe Kerk",
+      "icon": "⛪",
+      "blurb": "The New Church beside the town hall, rebuilt after a fire in 1645.",
+      "at": [
+        52.3742,
+        4.8912
+      ]
+    },
+    "FSH": {
+      "name": "The fish market",
+      "icon": "🐟",
+      "blurb": "Herring, the fish that made the Dutch rich, was sold on the Dam.",
+      "at": [
+        52.3727,
+        4.893
+      ]
+    },
+    "BRS": {
+      "name": "The Exchange",
+      "icon": "💱",
+      "blurb": "Hendrick de Keyser's Exchange over the Rokin, where shares of the East India Company were traded.",
+      "at": [
+        52.3713,
+        4.893
+      ]
+    },
+    "WIS": {
+      "name": "The Wisselbank",
+      "icon": "🏦",
+      "blurb": "The Exchange Bank, founded in 1609, made Amsterdam the centre of world finance.",
+      "at": [
+        52.3733,
+        4.892
+      ]
+    },
+    "TUL": {
+      "name": "Tulip prices",
+      "icon": "🌷",
+      "blurb": "Tulip bulbs had sold for the price of a house before the crash of 1637. Collectors still paid well.",
+      "at": [
+        52.3718,
+        4.8925
+      ]
+    },
+    "NWS": {
+      "name": "The newsletters",
+      "icon": "📰",
+      "blurb": "Amsterdam printed some of the first newspapers, full of shipping news.",
+      "at": [
+        52.3722,
+        4.8905
+      ]
+    },
+    "COF": {
+      "name": "A tavern with the merchants",
+      "icon": "🍺",
+      "blurb": "Merchants did business in taverns near the Exchange.",
+      "at": [
+        52.3715,
+        4.8938
+      ]
+    },
+    "VOC": {
+      "name": "The East India House",
+      "icon": "🏢",
+      "blurb": "The headquarters of the Dutch East India Company, the world's first big joint-stock company.",
+      "at": [
+        52.371,
+        4.9
+      ]
+    },
+    "WIC": {
+      "name": "The West India warehouse",
+      "icon": "🏚️",
+      "blurb": "The West India Company's warehouse, built in 1642. The company traded in sugar, furs and enslaved Africans.",
+      "at": [
+        52.3745,
+        4.9065
+      ]
+    },
+    "YHB": {
+      "name": "The IJ harbour",
+      "icon": "⛵",
+      "blurb": "Hundreds of ships lay in the IJ in front of the city.",
+      "at": [
+        52.379,
+        4.9
+      ]
+    },
+    "SCH": {
+      "name": "The Schreierstoren",
+      "icon": "🗼",
+      "blurb": "The 'weeping tower' on the harbour, where sailors' wives watched the ships leave.",
+      "at": [
+        52.3765,
+        4.901
+      ]
+    },
+    "OUD": {
+      "name": "The Oude Kerk",
+      "icon": "⛪",
+      "blurb": "The city's oldest church. Rembrandt's wife Saskia was buried here in 1642.",
+      "at": [
+        52.3742,
+        4.898
+      ]
+    },
+    "SPC": {
+      "name": "Spice auctions",
+      "icon": "🌶️",
+      "blurb": "The company auctioned nutmeg, cloves and pepper from the Indies.",
+      "at": [
+        52.3712,
+        4.9003
+      ]
+    },
+    "HRG": {
+      "name": "The Herengracht",
+      "icon": "🏠",
+      "blurb": "The Gentlemen's Canal, where the richest merchants built.",
+      "at": [
+        52.3695,
+        4.889
+      ]
+    },
+    "KZG": {
+      "name": "The Keizersgracht",
+      "icon": "🏠",
+      "blurb": "The Emperor's Canal, part of the canal ring dug from 1613.",
+      "at": [
+        52.37,
+        4.884
+      ]
+    },
+    "WST": {
+      "name": "The Westerkerk",
+      "icon": "⛪",
+      "blurb": "The Western Church, finished in 1631. Rembrandt would be buried here in 1669.",
+      "at": [
+        52.3745,
+        4.884
+      ]
+    },
+    "TRP": {
+      "name": "The Trippenhuis",
+      "icon": "💰",
+      "blurb": "The Trip brothers grew rich on cannon and iron; their palace on the Kloveniersburgwal followed in 1660.",
+      "at": [
+        52.3713,
+        4.899
+      ]
+    },
+    "JOR": {
+      "name": "The Jordaan",
+      "icon": "🏘️",
+      "blurb": "The crowded workers' quarter outside the canal ring.",
+      "at": [
+        52.376,
+        4.881
+      ]
+    },
+    "PRN": {
+      "name": "A canal house garden",
+      "icon": "🌳",
+      "blurb": "Long, hidden gardens behind the canal houses.",
+      "at": [
+        52.368,
+        4.89
+      ]
+    },
+    "REM": {
+      "name": "Rembrandt's house",
+      "icon": "🎨",
+      "blurb": "The house on the Breestraat that Rembrandt bought in 1639 and lost to bankruptcy in 1656.",
+      "at": [
+        52.3694,
+        4.9012
+      ]
+    },
+    "NGT": {
+      "name": "The Night Watch at the guild hall",
+      "icon": "🖼️",
+      "blurb": "Rembrandt's militia company portrait of 1642 hung in the musketeers' hall.",
+      "at": [
+        52.368,
+        4.8975
+      ]
+    },
+    "SYN": {
+      "name": "The Portuguese synagogue",
+      "icon": "🕍",
+      "blurb": "Sephardic Jews from Portugal worshipped freely here. Their great synagogue came in 1675.",
+      "at": [
+        52.368,
+        4.903
+      ]
+    },
+    "ANA": {
+      "name": "An anatomy lesson",
+      "icon": "🔬",
+      "blurb": "The surgeons' guild held public dissections, as in Rembrandt's Anatomy Lesson of Dr Tulp.",
+      "at": [
+        52.3727,
+        4.9003
+      ]
+    },
+    "PRT": {
+      "name": "The printers and map makers",
+      "icon": "🖨️",
+      "blurb": "Amsterdam printed books banned elsewhere, in many languages.",
+      "at": [
+        52.3725,
+        4.8895
+      ]
+    },
+    "BLA": {
+      "name": "Blaeu's atlas workshop",
+      "icon": "🗺️",
+      "blurb": "Joan Blaeu's press printed the great Atlas Maior.",
+      "at": [
+        52.3745,
+        4.881
+      ]
+    },
+    "ORP": {
+      "name": "The Burgerweeshuis",
+      "icon": "🏫",
+      "blurb": "The city orphanage, whose children wore red and black.",
+      "at": [
+        52.37,
+        4.8905
+      ]
+    },
+    "BEG": {
+      "name": "The Begijnhof",
+      "icon": "🏘️",
+      "blurb": "A hidden courtyard of houses for single Catholic women.",
+      "at": [
+        52.3692,
+        4.89
+      ]
+    },
+    "THE": {
+      "name": "The Schouwburg theatre",
+      "icon": "🎭",
+      "blurb": "The city's first public theatre, opened in 1638.",
+      "at": [
+        52.3706,
+        4.884
+      ]
+    },
+    "RSP": {
+      "name": "The Rasphuis",
+      "icon": "⛓️",
+      "blurb": "The men's prison, where inmates rasped brazilwood into powder for dye.",
+      "at": [
+        52.3685,
+        4.8915
+      ]
+    },
+    "MNT": {
+      "name": "The Munttoren",
+      "icon": "🗼",
+      "blurb": "The tower of an old city gate, used as a mint in 1672.",
+      "at": [
+        52.367,
+        4.8935
+      ]
+    },
+    "ICE": {
+      "name": "Skating on the canals",
+      "icon": "⛸️",
+      "blurb": "In the cold winters of the Little Ice Age everyone skated on the frozen canals.",
+      "at": [
+        52.368,
+        4.885
+      ]
+    },
+    "HAA": {
+      "name": "Haarlem and Frans Hals",
+      "icon": "🎨",
+      "blurb": "The town of the painter Frans Hals and of bleaching fields for linen.",
+      "at": [
+        52.381,
+        4.637
+      ]
+    },
+    "ZAA": {
+      "name": "Zaandam shipyards",
+      "icon": "🚢",
+      "blurb": "Shipyards and wind-powered sawmills; Peter the Great worked here in 1697.",
+      "at": [
+        52.439,
+        4.827
+      ]
+    },
+    "LEI": {
+      "name": "Leiden",
+      "icon": "🎓",
+      "blurb": "The university town, Rembrandt's birthplace.",
+      "at": [
+        52.16,
+        4.497
+      ]
+    },
+    "UTR": {
+      "name": "Utrecht",
+      "icon": "⛪",
+      "blurb": "The old bishop's city with its great cathedral tower.",
+      "at": [
+        52.0907,
+        5.1214
+      ]
+    },
+    "MKN": {
+      "name": "The Marken fishermen",
+      "icon": "🐟",
+      "blurb": "A fishing island in the Zuiderzee.",
+      "at": [
+        52.459,
+        5.103
+      ]
+    },
+    "TEX": {
+      "name": "Texel, where the fleets wait",
+      "icon": "⚓",
+      "blurb": "The roadstead where East India fleets waited for a fair wind.",
+      "at": [
+        53.055,
+        4.797
+      ]
+    },
+    "DEL": {
+      "name": "Delft",
+      "icon": "🏺",
+      "blurb": "Blue and white pottery, and soon the painter Vermeer.",
+      "at": [
+        52.0116,
+        4.3571
+      ]
+    },
+    "BEE": {
+      "name": "The Beemster polder",
+      "icon": "🌬️",
+      "blurb": "A lake drained by windmills in 1612 and turned into farmland.",
+      "at": [
+        52.55,
+        4.92
+      ]
+    },
+    "$TRK": {
+      "name": "A trekschuit barge",
+      "icon": "🛶",
+      "blurb": "A horse-drawn passenger barge on a timetable between the towns."
+    },
+    "$SLD": {
+      "name": "A sled on the ice",
+      "icon": "🛷",
+      "blurb": "A sled across the ice."
+    },
+    "$FRY": {
+      "name": "The IJ ferry",
+      "icon": "⛴️",
+      "blurb": "The ferry across the IJ."
+    }
+  }
+}

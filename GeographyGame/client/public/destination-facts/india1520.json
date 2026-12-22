@@ -1,0 +1,342 @@
+{
+  "deck": "india1520",
+  "title": "India in 1520",
+  "tiles": {
+    "DLH": {
+      "name": "Delhi",
+      "icon": "",
+      "blurb": "Capital: Delhi.",
+      "today": "Delhi and Haryana"
+    },
+    "AGR": {
+      "name": "Agra",
+      "icon": "",
+      "blurb": "Capital: Agra.",
+      "today": "Agra, Uttar Pradesh"
+    },
+    "DOA": {
+      "name": "The Doab",
+      "icon": "",
+      "blurb": "Capital: Kanauj.",
+      "today": "Western Uttar Pradesh"
+    },
+    "JNP": {
+      "name": "Jaunpur",
+      "icon": "",
+      "blurb": "Capital: Jaunpur.",
+      "today": "Eastern Uttar Pradesh"
+    },
+    "AWD": {
+      "name": "Awadh",
+      "icon": "",
+      "blurb": "Capital: Ayodhya.",
+      "today": "Central Uttar Pradesh"
+    },
+    "BHA": {
+      "name": "Bihar",
+      "icon": "",
+      "blurb": "Capital: Patna.",
+      "today": "Bihar"
+    },
+    "LHR": {
+      "name": "Lahore",
+      "icon": "",
+      "blurb": "Capital: Lahore.",
+      "today": "Punjab"
+    },
+    "MUL": {
+      "name": "Multan",
+      "icon": "",
+      "blurb": "Capital: Multan.",
+      "today": "Southern Punjab, Pakistan"
+    },
+    "SND": {
+      "name": "Sindh",
+      "icon": "",
+      "blurb": "Capital: Thatta.",
+      "today": "Sindh, Pakistan"
+    },
+    "KSM": {
+      "name": "Kashmir",
+      "icon": "",
+      "blurb": "Capital: Srinagar.",
+      "today": "Kashmir"
+    },
+    "KBL": {
+      "name": "Kabul",
+      "icon": "",
+      "blurb": "Capital: Kabul.",
+      "today": "Eastern Afghanistan, held by Babur"
+    },
+    "KMN": {
+      "name": "Kumaon",
+      "icon": "",
+      "blurb": "Capital: Champawat.",
+      "today": "Uttarakhand"
+    },
+    "MEW": {
+      "name": "Mewar",
+      "icon": "",
+      "blurb": "Capital: Chittor.",
+      "today": "Southern Rajasthan"
+    },
+    "MRW": {
+      "name": "Marwar",
+      "icon": "",
+      "blurb": "Capital: Jodhpur.",
+      "today": "Western Rajasthan"
+    },
+    "AMB": {
+      "name": "Amber",
+      "icon": "",
+      "blurb": "Capital: Amber.",
+      "today": "Jaipur, Rajasthan"
+    },
+    "JSL": {
+      "name": "Jaisalmer",
+      "icon": "",
+      "blurb": "Capital: Jaisalmer.",
+      "today": "Jaisalmer, Rajasthan"
+    },
+    "GWL": {
+      "name": "Gwalior",
+      "icon": "",
+      "blurb": "Capital: Gwalior.",
+      "today": "Gwalior, Madhya Pradesh"
+    },
+    "GUJ": {
+      "name": "Gujarat",
+      "icon": "",
+      "blurb": "Capital: Ahmedabad.",
+      "today": "Gujarat"
+    },
+    "KTH": {
+      "name": "Kathiawar",
+      "icon": "",
+      "blurb": "Capital: Junagadh.",
+      "today": "Saurashtra, Gujarat"
+    },
+    "MLW": {
+      "name": "Malwa",
+      "icon": "",
+      "blurb": "Capital: Mandu.",
+      "today": "Western Madhya Pradesh"
+    },
+    "KND": {
+      "name": "Khandesh",
+      "icon": "",
+      "blurb": "Capital: Burhanpur.",
+      "today": "Northern Maharashtra"
+    },
+    "GDW": {
+      "name": "Gondwana",
+      "icon": "",
+      "blurb": "Capital: Garha.",
+      "today": "Eastern Madhya Pradesh"
+    },
+    "BND": {
+      "name": "Bundelkhand",
+      "icon": "",
+      "blurb": "Capital: Orchha.",
+      "today": "Bundelkhand"
+    },
+    "BNG": {
+      "name": "Bengal",
+      "icon": "",
+      "blurb": "Capital: Gaur.",
+      "today": "West Bengal and Bangladesh"
+    },
+    "SNG": {
+      "name": "Sonargaon",
+      "icon": "",
+      "blurb": "Capital: Sonargaon.",
+      "today": "Eastern Bangladesh"
+    },
+    "KMR": {
+      "name": "Kamarupa",
+      "icon": "",
+      "blurb": "Capital: Kamata.",
+      "today": "Assam"
+    },
+    "AHM": {
+      "name": "Ahom kingdom",
+      "icon": "",
+      "blurb": "Capital: Charaideo.",
+      "today": "Upper Assam"
+    },
+    "ODS": {
+      "name": "Odisha",
+      "icon": "",
+      "blurb": "Capital: Cuttack.",
+      "today": "Odisha, under the Gajapatis"
+    },
+    "TRP": {
+      "name": "Tripura",
+      "icon": "",
+      "blurb": "Capital: Udaipur.",
+      "today": "Tripura"
+    },
+    "AHN": {
+      "name": "Ahmadnagar",
+      "icon": "",
+      "blurb": "Capital: Ahmadnagar.",
+      "today": "Western Maharashtra"
+    },
+    "BRR": {
+      "name": "Berar",
+      "icon": "",
+      "blurb": "Capital: Ellichpur.",
+      "today": "Vidarbha, Maharashtra"
+    },
+    "BDR": {
+      "name": "Bidar",
+      "icon": "",
+      "blurb": "Capital: Bidar.",
+      "today": "Bidar, Karnataka"
+    },
+    "BJP": {
+      "name": "Bijapur",
+      "icon": "",
+      "blurb": "Capital: Bijapur.",
+      "today": "Northern Karnataka"
+    },
+    "GLK": {
+      "name": "Golconda",
+      "icon": "",
+      "blurb": "Capital: Golconda.",
+      "today": "Telangana"
+    },
+    "KNK": {
+      "name": "Konkan",
+      "icon": "",
+      "blurb": "Capital: Dabhol.",
+      "today": "The Konkan coast"
+    },
+    "GOA": {
+      "name": "Goa",
+      "icon": "",
+      "blurb": "Capital: Velha Goa.",
+      "today": "Goa, Portuguese from 1510"
+    },
+    "VJN": {
+      "name": "Vijayanagara",
+      "icon": "",
+      "blurb": "Capital: Hampi.",
+      "today": "Central Karnataka"
+    },
+    "RCR": {
+      "name": "Raichur Doab",
+      "icon": "",
+      "blurb": "Capital: Raichur.",
+      "today": "Raichur, taken from Bijapur in 1520"
+    },
+    "ANT": {
+      "name": "Andhra coast",
+      "icon": "",
+      "blurb": "Capital: Kondavidu.",
+      "today": "Coastal Andhra Pradesh"
+    },
+    "PNK": {
+      "name": "Penukonda",
+      "icon": "",
+      "blurb": "Capital: Penukonda.",
+      "today": "Rayalaseema, Andhra Pradesh"
+    },
+    "CDR": {
+      "name": "Chandragiri",
+      "icon": "",
+      "blurb": "Capital: Chandragiri.",
+      "today": "Tirupati and Chittoor"
+    },
+    "TND": {
+      "name": "Tondaimandalam",
+      "icon": "",
+      "blurb": "Capital: Kanchipuram.",
+      "today": "Northern Tamil Nadu"
+    },
+    "TNJ": {
+      "name": "Thanjavur",
+      "icon": "",
+      "blurb": "Capital: Thanjavur.",
+      "today": "The Kaveri delta, Tamil Nadu"
+    },
+    "MDR": {
+      "name": "Madurai",
+      "icon": "",
+      "blurb": "Capital: Madurai.",
+      "today": "Southern Tamil Nadu"
+    },
+    "MSU": {
+      "name": "Mysore",
+      "icon": "",
+      "blurb": "Capital: Srirangapatna.",
+      "today": "Southern Karnataka"
+    },
+    "TLV": {
+      "name": "Tulu Nadu",
+      "icon": "",
+      "blurb": "Capital: Barkur.",
+      "today": "Coastal Karnataka"
+    },
+    "CLC": {
+      "name": "Calicut",
+      "icon": "",
+      "blurb": "Capital: Calicut.",
+      "today": "Northern Kerala, under the Zamorin"
+    },
+    "CCH": {
+      "name": "Cochin",
+      "icon": "",
+      "blurb": "Capital: Cochin.",
+      "today": "Central Kerala, Portuguese ally"
+    },
+    "VND": {
+      "name": "Venad",
+      "icon": "",
+      "blurb": "Capital: Kollam.",
+      "today": "Southern Kerala"
+    },
+    "KTE": {
+      "name": "Kotte",
+      "icon": "",
+      "blurb": "Capital: Kotte.",
+      "today": "Western Sri Lanka"
+    },
+    "JFN": {
+      "name": "Jaffna",
+      "icon": "",
+      "blurb": "Capital: Nallur.",
+      "today": "Northern Sri Lanka"
+    },
+    "$GNG": {
+      "name": "The Ganges",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$IDS": {
+      "name": "The Indus",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$ARB": {
+      "name": "Arabian Sea",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$BOB": {
+      "name": "Bay of Bengal",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$PLK": {
+      "name": "Palk Strait",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$GTR": {
+      "name": "The Grand Trunk Road",
+      "icon": "",
+      "blurb": "Links 7 places."
+    }
+  }
+}

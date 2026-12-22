@@ -1,0 +1,335 @@
+{
+  "deck": "marcopolo1271",
+  "title": "Marco Polo",
+  "tiles": {
+    "SMK": {
+      "name": "St Mark's",
+      "icon": "⛪",
+      "blurb": "The basilica of Venice's patron saint.",
+      "today": "Venice, Italy",
+      "src": "Polo, The Description of the World"
+    },
+    "RLT": {
+      "name": "The Rialto",
+      "icon": "🌉",
+      "blurb": "The market at the heart of Venice, crossed then by a wooden bridge.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "ARS": {
+      "name": "The Arsenal",
+      "icon": "⚓",
+      "blurb": "The state shipyard, building galleys.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "POL": {
+      "name": "The Polo house",
+      "icon": "🏠",
+      "blurb": "The Polo family's house, near San Giovanni Crisostomo.",
+      "today": "Venice, Italy",
+      "src": "Polo, The Description of the World"
+    },
+    "LTR": {
+      "name": "The pope's letters",
+      "icon": "📜",
+      "blurb": "The new pope, Gregory X, gave the Polos letters for Kublai and two friars, who soon turned back.",
+      "today": "Venice, Italy",
+      "src": "Polo, The Description of the World"
+    },
+    "OIL": {
+      "name": "Oil from the Holy Sepulchre",
+      "icon": "🪔",
+      "blurb": "Kublai had asked for oil from the lamp at Christ's tomb, which the Polos fetched from Jerusalem.",
+      "today": "Jerusalem",
+      "src": "Polo, The Description of the World"
+    },
+    "DOG": {
+      "name": "The Doge's palace",
+      "icon": "🏛️",
+      "blurb": "The doge's palace. The Gothic palace seen today was begun in 1340.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "GLS": {
+      "name": "Glassmakers",
+      "icon": "🫙",
+      "blurb": "Glassmakers worked in the city until moved to Murano in 1291.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "LDO": {
+      "name": "The Lido",
+      "icon": "🏖️",
+      "blurb": "The passage to the open sea.",
+      "today": "Lido, Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "ACR": {
+      "name": "The galley to Acre",
+      "icon": "⛵",
+      "blurb": "The Polos sailed to Acre, the last crusader port.",
+      "today": "Akko, Israel",
+      "src": "Polo, The Description of the World"
+    },
+    "PRT": {
+      "name": "The port of Hormuz",
+      "icon": "⚓",
+      "blurb": "A port where merchants came from India with spices, pearls, silk and ivory.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "HRS": {
+      "name": "Horses for India",
+      "icon": "🐎",
+      "blurb": "Horses were shipped from Persia to India, where they did not breed well.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "SPC": {
+      "name": "Spices and pearls",
+      "icon": "🌶️",
+      "blurb": "Spices and pearls from India.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "SHP": {
+      "name": "Stitched ships with no nails",
+      "icon": "⛵",
+      "blurb": "Ships sewn with coconut fibre, no iron nails, which Polo thought dangerous. The Polos turned back and went overland.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "DTS": {
+      "name": "Date wine",
+      "icon": "🌴",
+      "blurb": "Wine made from dates and spices.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "HEA": {
+      "name": "The burning wind",
+      "icon": "🔥",
+      "blurb": "In summer people lived in gardens by the water to escape the heat.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "KRM": {
+      "name": "Kerman turquoise",
+      "icon": "💎",
+      "blurb": "Turquoise was mined in the mountains.",
+      "today": "Kerman, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "MRK": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "The market.",
+      "today": "Hormuz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "TBZ": {
+      "name": "The road from Tabriz",
+      "icon": "🛣️",
+      "blurb": "A great trading city.",
+      "today": "Tabriz, Iran",
+      "src": "Polo, The Description of the World"
+    },
+    "BLK": {
+      "name": "The road to Balkh",
+      "icon": "🛣️",
+      "blurb": "A great city, ruined by the Mongols.",
+      "today": "Balkh, Afghanistan",
+      "src": "Polo, The Description of the World"
+    },
+    "BZR": {
+      "name": "The bazaar",
+      "icon": "🧺",
+      "blurb": "Merchants travelled the world from here, Polo says.",
+      "today": "Kashgar, China",
+      "src": "Polo, The Description of the World"
+    },
+    "CTN": {
+      "name": "Cotton fields",
+      "icon": "🌱",
+      "blurb": "Cotton, flax and hemp.",
+      "today": "Kashgar, China",
+      "src": "Polo, The Description of the World"
+    },
+    "NST": {
+      "name": "Nestorian Christians",
+      "icon": "✝️",
+      "blurb": "Nestorian Christians had their own churches.",
+      "today": "Kashgar, China",
+      "src": "Polo, The Description of the World"
+    },
+    "YRK": {
+      "name": "Yarkand",
+      "icon": "🏘️",
+      "blurb": "Many people had swollen legs and goitre, Polo says, from the water.",
+      "today": "Yarkant, China",
+      "src": "Polo, The Description of the World"
+    },
+    "KHT": {
+      "name": "Khotan jade",
+      "icon": "💚",
+      "blurb": "Jade found in the rivers.",
+      "today": "Hotan, China",
+      "src": "Polo, The Description of the World"
+    },
+    "OVS": {
+      "name": "Marco Polo sheep",
+      "icon": "🐏",
+      "blurb": "Wild sheep with horns six palms long, now named after Polo.",
+      "today": "Pamirs, Tajikistan",
+      "src": "Polo, The Description of the World"
+    },
+    "GRD": {
+      "name": "Gardens and vineyards",
+      "icon": "🍇",
+      "blurb": "Gardens, orchards and vineyards.",
+      "today": "Kashgar, China",
+      "src": "Polo, The Description of the World"
+    },
+    "LOP": {
+      "name": "Lop Nur",
+      "icon": "🏜️",
+      "blurb": "A desert that took a month to cross.",
+      "today": "Lop Nur, China",
+      "src": "Polo, The Description of the World"
+    },
+    "PMR": {
+      "name": "The Pamir road",
+      "icon": "🏔️",
+      "blurb": "The road over the high plateau.",
+      "today": "Pamirs, Tajikistan",
+      "src": "Polo, The Description of the World"
+    },
+    "DNH": {
+      "name": "The road to Dunhuang",
+      "icon": "🛣️",
+      "blurb": "The town at the end of the desert crossing.",
+      "today": "Dunhuang, China",
+      "src": "Polo, The Description of the World"
+    },
+    "PLC": {
+      "name": "The khan's palace",
+      "icon": "🏯",
+      "blurb": "The khan's palace in his new capital, Dadu.",
+      "today": "Beijing, China",
+      "src": "Polo, The Description of the World",
+      "debated": "Some historians doubt Polo reached China; most accept that he did."
+    },
+    "XND": {
+      "name": "Shangdu, the summer capital",
+      "icon": "🏯",
+      "blurb": "The summer capital, with a cane palace that could be taken down.",
+      "today": "Shangdu ruins, Inner Mongolia, China",
+      "src": "Polo, The Description of the World"
+    },
+    "PPR": {
+      "name": "Paper money",
+      "icon": "💵",
+      "blurb": "Paper money made from mulberry bark, which Polo marvelled at.",
+      "today": "Beijing, China",
+      "src": "Polo, The Description of the World"
+    },
+    "YAM": {
+      "name": "The relay stations",
+      "icon": "🐎",
+      "blurb": "Post stations with horses every 25 miles carried the khan's messengers.",
+      "today": "China",
+      "src": "Polo, The Description of the World"
+    },
+    "FST": {
+      "name": "The White Feast",
+      "icon": "🐘",
+      "blurb": "At the New Year feast everyone wore white, and the khan received gifts of white horses.",
+      "today": "Beijing, China",
+      "src": "Polo, The Description of the World"
+    },
+    "COL": {
+      "name": "Black stones that burn",
+      "icon": "🪨",
+      "blurb": "Black stones dug from the mountains burned like logs: coal.",
+      "today": "China",
+      "src": "Polo, The Description of the World"
+    },
+    "LGC": {
+      "name": "Lugou bridge",
+      "icon": "🌉",
+      "blurb": "A stone bridge with lions on its posts, now called the Marco Polo Bridge.",
+      "today": "Beijing, China",
+      "src": "Polo, The Description of the World"
+    },
+    "HNT": {
+      "name": "The khan's hunt",
+      "icon": "🦅",
+      "blurb": "The khan hunted with leopards, lynxes and eagles.",
+      "today": "Hebei, China",
+      "src": "Polo, The Description of the World"
+    },
+    "NGT": {
+      "name": "The north gate",
+      "icon": "🚪",
+      "blurb": "A city gate.",
+      "today": "Beijing, China",
+      "src": "Polo, The Description of the World"
+    },
+    "WGT": {
+      "name": "The west gate",
+      "icon": "🚪",
+      "blurb": "A city gate.",
+      "today": "Beijing, China",
+      "src": "Polo, The Description of the World"
+    },
+    "$ARM": {
+      "name": "Through Lesser Armenia",
+      "icon": "🛣️",
+      "blurb": "Through Lesser Armenia, from the port of Ayas.",
+      "src": "Polo, The Description of the World"
+    },
+    "$PRS": {
+      "name": "Across Persia",
+      "icon": "🐫",
+      "blurb": "Across Persia.",
+      "src": "Polo, The Description of the World"
+    },
+    "$BDK": {
+      "name": "Through Badakhshan",
+      "icon": "💎",
+      "blurb": "Through Badakhshan, land of rubies, where Marco recovered from an illness for a year.",
+      "src": "Polo, The Description of the World"
+    },
+    "$PMR": {
+      "name": "Over the Pamirs, the roof of the world",
+      "icon": "🏔️",
+      "blurb": "So high, Polo says, no birds fly and fire burns weakly.",
+      "src": "Polo, The Description of the World"
+    },
+    "$TKL": {
+      "name": "Across the Taklamakan",
+      "icon": "🏜️",
+      "blurb": "Across the desert.",
+      "src": "Polo, The Description of the World"
+    },
+    "$HXI": {
+      "name": "Through Tangut",
+      "icon": "🛣️",
+      "blurb": "Through the land of the Tangut.",
+      "src": "Polo, The Description of the World"
+    },
+    "~SAN": {
+      "name": "Desert voices of the Lop",
+      "icon": "🌪️",
+      "blurb": "Spirits in the desert called travellers by name and led them astray. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Polo, The Description of the World"
+    },
+    "~HEA": {
+      "name": "The burning wind of Hormuz",
+      "icon": "🔥",
+      "blurb": "A scorching wind at Hormuz, when people sat in water to their necks. It locks day 4 until the next turn of whoever drew it.",
+      "src": "Polo, The Description of the World"
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "deck": "karakorum1254",
+  "title": "Karakorum",
+  "tiles": {
+    "PAL": {
+      "name": "The khan's palace",
+      "icon": "🏯",
+      "blurb": "Ögedei's palace hall in the south-west of the city, used by the great khan for feasts.",
+      "at": [
+        47.196,
+        102.842
+      ]
+    },
+    "TRE": {
+      "name": "The silver fountain tree",
+      "icon": "🌳",
+      "blurb": "A silver tree with four pipes pouring wine, mare's milk, mead and rice beer, an angel trumpeting on top.",
+      "at": [
+        47.1961,
+        102.8421
+      ]
+    },
+    "MNG": {
+      "name": "An audience with Möngke",
+      "icon": "🤴",
+      "blurb": "Möngke Khan, grandson of Genghis, received William of Rubruck in January 1254.",
+      "at": [
+        47.1962,
+        102.8419
+      ]
+    },
+    "FST": {
+      "name": "A drinking feast",
+      "icon": "🍶",
+      "blurb": "Feasts went on for days, with drinking to music. Rubruck was appalled.",
+      "at": [
+        47.1959,
+        102.8422
+      ]
+    },
+    "DBT": {
+      "name": "The debate of religions",
+      "icon": "🗣️",
+      "blurb": "In May 1254 Möngke had Christians, Muslims and Buddhists debate before him. They ended up drinking together.",
+      "at": [
+        47.1963,
+        102.8423
+      ]
+    },
+    "BOU": {
+      "name": "Guillaume Boucher, the Paris goldsmith",
+      "icon": "🛠️",
+      "blurb": "Guillaume Boucher, a goldsmith from Paris captured in Hungary, built the silver tree.",
+      "at": [
+        47.1958,
+        102.8418
+      ]
+    },
+    "MSQ": {
+      "name": "The mosques",
+      "icon": "🕌",
+      "blurb": "Rubruck counted two mosques in the city.",
+      "at": [
+        47.2035,
+        102.8405
+      ]
+    },
+    "BZR": {
+      "name": "The bazaar",
+      "icon": "🧺",
+      "blurb": "The Saracens' quarter held the markets, says Rubruck.",
+      "at": [
+        47.203,
+        102.8415
+      ]
+    },
+    "MRC": {
+      "name": "Merchants from Persia",
+      "icon": "🐫",
+      "blurb": "Merchants from Persia and Central Asia supplied the court.",
+      "at": [
+        47.2028,
+        102.8412
+      ]
+    },
+    "PPR": {
+      "name": "Paper money",
+      "icon": "💴",
+      "blurb": "The Mongols issued paper money; Möngke set up a bureau for it in 1253.",
+      "at": [
+        47.2025,
+        102.842
+      ]
+    },
+    "KMS": {
+      "name": "Kumis sellers",
+      "icon": "🥛",
+      "blurb": "Fermented mare's milk, the Mongols' everyday drink.",
+      "at": [
+        47.2032,
+        102.8418
+      ]
+    },
+    "CRF": {
+      "name": "Chinese craftsmen",
+      "icon": "🔨",
+      "blurb": "Craftsmen captured in China, Persia and Europe worked in the city.",
+      "at": [
+        47.201,
+        102.846
+      ]
+    },
+    "KLN": {
+      "name": "The kilns",
+      "icon": "🔥",
+      "blurb": "Archaeologists found kilns, metal workshops and Chinese coins.",
+      "at": [
+        47.2015,
+        102.847
+      ]
+    },
+    "BUD": {
+      "name": "The Buddhist temples",
+      "icon": "🛕",
+      "blurb": "Rubruck counted twelve temples of different peoples.",
+      "at": [
+        47.2005,
+        102.845
+      ]
+    },
+    "TAO": {
+      "name": "A Daoist hall",
+      "icon": "☯️",
+      "blurb": "Daoist masters enjoyed Mongol favour since Genghis met Changchun in 1222.",
+      "at": [
+        47.2012,
+        102.8455
+      ]
+    },
+    "GRN": {
+      "name": "The granaries",
+      "icon": "🌾",
+      "blurb": "Grain had to be hauled in by cart from far away.",
+      "at": [
+        47.2,
+        102.8465
+      ]
+    },
+    "MLT": {
+      "name": "The millet market gate",
+      "icon": "🚪",
+      "blurb": "Millet and grain were sold at the east gate.",
+      "at": [
+        47.201,
+        102.849
+      ]
+    },
+    "SHP": {
+      "name": "The sheep and goat gate",
+      "icon": "🐑",
+      "blurb": "Sheep and goats at the west gate.",
+      "at": [
+        47.201,
+        102.838
+      ]
+    },
+    "OXG": {
+      "name": "The ox and cart gate",
+      "icon": "🐂",
+      "blurb": "Oxen and carts at the south gate.",
+      "at": [
+        47.194,
+        102.8435
+      ]
+    },
+    "HRG": {
+      "name": "The horse gate",
+      "icon": "🐎",
+      "blurb": "Horses at the north gate.",
+      "at": [
+        47.208,
+        102.8435
+      ]
+    },
+    "TRT": {
+      "name": "The stone turtles",
+      "icon": "🐢",
+      "blurb": "Stone turtles that once held up inscribed tablets; one survives by Erdene Zuu.",
+      "at": [
+        47.1975,
+        102.8395
+      ]
+    },
+    "ORD": {
+      "name": "The court ordo",
+      "icon": "⛺",
+      "blurb": "The khan lived mostly in his moving camp, visiting the city a few times a year.",
+      "at": [
+        47.18,
+        102.83
+      ]
+    },
+    "GER": {
+      "name": "A great ger on a cart",
+      "icon": "🛖",
+      "blurb": "Great felt tents carried on carts pulled by over twenty oxen.",
+      "at": [
+        47.181,
+        102.831
+      ]
+    },
+    "SRM": {
+      "name": "A shaman",
+      "icon": "🥁",
+      "blurb": "Shamans read omens from burnt sheep bones.",
+      "at": [
+        47.182,
+        102.829
+      ]
+    },
+    "NST": {
+      "name": "The Nestorian church",
+      "icon": "✝️",
+      "blurb": "The one church, of the Church of the East, many of whose members were in the khan's household.",
+      "at": [
+        47.202,
+        102.844
+      ]
+    },
+    "ENV": {
+      "name": "Foreign envoys' camp",
+      "icon": "📜",
+      "blurb": "Envoys from Korea, the caliph, Russian princes and the king of France waited for audiences.",
+      "at": [
+        47.183,
+        102.832
+      ]
+    },
+    "ARC": {
+      "name": "Archery contest",
+      "icon": "🏹",
+      "blurb": "Archery from horseback, the skill that won the empire.",
+      "at": [
+        47.179,
+        102.835
+      ]
+    },
+    "ORK": {
+      "name": "The Orkhon river",
+      "icon": "🏞️",
+      "blurb": "The river valley that was the heart of every steppe empire.",
+      "at": [
+        47.2,
+        102.8
+      ]
+    },
+    "HRD": {
+      "name": "The horse herds",
+      "icon": "🐎",
+      "blurb": "Each warrior had several horses.",
+      "at": [
+        47.22,
+        102.75
+      ]
+    },
+    "WRS": {
+      "name": "Wrestling",
+      "icon": "🤼",
+      "blurb": "Mongol wrestling, one of the three manly games.",
+      "at": [
+        47.185,
+        102.82
+      ]
+    },
+    "EGL": {
+      "name": "Eagle hunters",
+      "icon": "🦅",
+      "blurb": "Hunting with eagles and falcons.",
+      "at": [
+        47.23,
+        102.8
+      ]
+    },
+    "YAM": {
+      "name": "A yam relay station",
+      "icon": "🏇",
+      "blurb": "Relay stations with fresh horses let messengers cross the empire at great speed.",
+      "at": [
+        47.25,
+        102.9
+      ]
+    },
+    "NGT": {
+      "name": "Throat singing under the stars",
+      "icon": "🎶",
+      "blurb": "Herders sang in overtone songs on the open steppe.",
+      "at": [
+        47.19,
+        102.81
+      ]
+    },
+    "ORB": {
+      "name": "Ordu-Baliq ruins",
+      "icon": "🏚️",
+      "blurb": "The ruins of the Uyghur capital of the 700s, upriver.",
+      "at": [
+        47.431,
+        102.661
+      ]
+    },
+    "KHS": {
+      "name": "The Khöshöö Tsaidam stones",
+      "icon": "🪨",
+      "blurb": "The inscribed stones of the Turkic khans, from the 730s, the oldest Turkic writing.",
+      "at": [
+        47.56,
+        102.83
+      ]
+    },
+    "ORF": {
+      "name": "The Orkhon falls",
+      "icon": "💧",
+      "blurb": "A waterfall on the upper Orkhon.",
+      "at": [
+        46.788,
+        101.96
+      ]
+    },
+    "KHA": {
+      "name": "The Khangai mountains",
+      "icon": "🏔️",
+      "blurb": "The mountains to the west, summer pastures.",
+      "at": [
+        47,
+        101
+      ]
+    },
+    "TVK": {
+      "name": "Tövkhön hermitage",
+      "icon": "⛰️",
+      "blurb": "A mountain-top retreat; the monastery there was founded in 1648.",
+      "at": [
+        47.013,
+        102.255
+      ]
+    },
+    "HNT": {
+      "name": "A great ring hunt",
+      "icon": "🐺",
+      "blurb": "Huge ring hunts in which an army drove game into a closing circle: training for war.",
+      "at": [
+        47.3,
+        102.5
+      ]
+    },
+    "NAD": {
+      "name": "A summer naadam",
+      "icon": "🎉",
+      "blurb": "Summer gatherings with wrestling, racing and archery.",
+      "at": [
+        47.17,
+        102.8
+      ]
+    },
+    "SPC": {
+      "name": "Möngke's spring camp",
+      "icon": "⛺",
+      "blurb": "The khan's seasonal camps moved through the year.",
+      "at": [
+        47.35,
+        103
+      ]
+    },
+    "$HRS": {
+      "name": "A Mongol horse",
+      "icon": "🐎",
+      "blurb": "A tough little Mongol horse."
+    },
+    "$CRT": {
+      "name": "An ox cart",
+      "icon": "🐂",
+      "blurb": "An ox cart."
+    },
+    "$PZA": {
+      "name": "A paiza pass",
+      "icon": "🪪",
+      "blurb": "A metal tablet from the khan that ordered every relay station to give the bearer horses and food."
+    }
+  }
+}

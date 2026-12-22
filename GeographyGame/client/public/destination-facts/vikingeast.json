@@ -1,0 +1,336 @@
+{
+  "deck": "vikingeast",
+  "title": "The Viking road east",
+  "tiles": {
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "Birka, a trading town on an island in Lake Mälaren, at its height.",
+      "today": "Björkö, Sweden",
+      "src": "Rimbert, Life of Ansgar; Ambrosiani & Clarke, Birka"
+    },
+    "HLL": {
+      "name": "The hill fort",
+      "icon": "🏰",
+      "blurb": "A hill fort over the town.",
+      "today": "Björkö, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "GRV": {
+      "name": "The grave fields",
+      "icon": "🪦",
+      "blurb": "Some 3,000 graves, some holding silk and Arab coins.",
+      "today": "Björkö, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "SLV": {
+      "name": "Weighing Arab silver",
+      "icon": "⚖️",
+      "blurb": "Silver dirhams from the Caliphate came north along the rivers, and were weighed, not counted.",
+      "today": "Björkö, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "FRS": {
+      "name": "Furs and slaves for sale",
+      "icon": "🦊",
+      "blurb": "Furs and captives were the Rus' main goods for the south.",
+      "today": "Björkö, Sweden",
+      "src": "Ibn Fadlan, Risala"
+    },
+    "ANS": {
+      "name": "Ansgar's church",
+      "icon": "⛪",
+      "blurb": "The missionary Ansgar came around 830, and a local convert built a church.",
+      "today": "Björkö, Sweden",
+      "src": "Rimbert, Life of Ansgar"
+    },
+    "FST": {
+      "name": "A feast in the hall",
+      "icon": "🍖",
+      "blurb": "A feast in the hall.",
+      "today": "Björkö, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "ADL": {
+      "name": "Adelsö royal estate",
+      "icon": "👑",
+      "blurb": "A royal estate across the water from Birka.",
+      "today": "Adelsö, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "HRB": {
+      "name": "The harbour",
+      "icon": "⚓",
+      "blurb": "The harbour.",
+      "today": "Björkö, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "MLR": {
+      "name": "Lake Mälaren",
+      "icon": "🌊",
+      "blurb": "The lake opening to the Baltic.",
+      "today": "Lake Mälaren, Sweden",
+      "src": "Ambrosiani & Clarke, Birka"
+    },
+    "FRT": {
+      "name": "The fortress",
+      "icon": "🏰",
+      "blurb": "An early Norse and Slav trading town on the Volkhov.",
+      "today": "Staraya Ladoga, Russia",
+      "src": "Primary Chronicle, 862"
+    },
+    "VLK": {
+      "name": "The Volkhov",
+      "icon": "🌊",
+      "blurb": "The river between Lake Ladoga and Novgorod.",
+      "today": "Volkhov river, Russia",
+      "src": "Primary Chronicle"
+    },
+    "BSM": {
+      "name": "The bead makers",
+      "icon": "📿",
+      "blurb": "Workshops made glass beads.",
+      "today": "Staraya Ladoga, Russia",
+      "src": "Franklin & Shepard, The Emergence of Rus"
+    },
+    "RRK": {
+      "name": "Rurik's mound",
+      "icon": "⛰️",
+      "blurb": "A burial mound that tradition links to Rurik, called in to rule in 862.",
+      "today": "Staraya Ladoga, Russia",
+      "src": "Primary Chronicle, 862",
+      "debated": "The link is legend."
+    },
+    "NVG": {
+      "name": "Novgorod's Gorodishche",
+      "icon": "🏘️",
+      "blurb": "Nemogardas, Constantine writes, where the prince's son sat.",
+      "today": "Rurikovo Gorodishche, Velikiy Novgorod, Russia",
+      "src": "De Administrando Imperio 9"
+    },
+    "WIN": {
+      "name": "The winter market",
+      "icon": "❄️",
+      "blurb": "Trade went on through the winter by sledge.",
+      "today": "Northern Russia",
+      "src": "Franklin & Shepard, The Emergence of Rus"
+    },
+    "SNA": {
+      "name": "A bathhouse",
+      "icon": "♨️",
+      "blurb": "The Chronicle jokes about Novgorodians beating themselves with twigs in steam baths.",
+      "today": "Novgorod, Russia",
+      "src": "Primary Chronicle (the tale of Saint Andrew)"
+    },
+    "PRT": {
+      "name": "Portage rollers",
+      "icon": "🪵",
+      "blurb": "Boats were dragged or carried around rapids and between rivers.",
+      "today": "Northern Russia",
+      "src": "De Administrando Imperio 9"
+    },
+    "LDG": {
+      "name": "The Ladoga landing",
+      "icon": "⚓",
+      "blurb": "The lake landing.",
+      "today": "Lake Ladoga, Russia",
+      "src": "Primary Chronicle"
+    },
+    "LOV": {
+      "name": "The Lovat",
+      "icon": "🌊",
+      "blurb": "The river up from Lake Ilmen toward the Dnieper.",
+      "today": "Lovat river, Russia",
+      "src": "Primary Chronicle (the route from the Varangians to the Greeks)"
+    },
+    "PDL": {
+      "name": "The Podil traders",
+      "icon": "🧺",
+      "blurb": "The trading quarter by the river.",
+      "today": "Podil, Kyiv, Ukraine",
+      "src": "Franklin & Shepard, The Emergence of Rus"
+    },
+    "HIL": {
+      "name": "Olga's hill",
+      "icon": "⛰️",
+      "blurb": "The princes' hill above the river.",
+      "today": "Kyiv, Ukraine",
+      "src": "Primary Chronicle, 945"
+    },
+    "OLG": {
+      "name": "Princess Olga's court",
+      "icon": "👑",
+      "blurb": "Princess Olga ruled for her son after her husband Igor was killed in 945. She would visit Constantinople and be baptised.",
+      "today": "Kyiv, Ukraine",
+      "src": "Primary Chronicle, 945–957"
+    },
+    "PRN": {
+      "name": "The idol of Perun",
+      "icon": "⚡",
+      "blurb": "The Rus swore their treaty of 944 by Perun, the thunder god. Vladimir's great idol came in 980.",
+      "today": "Kyiv, Ukraine",
+      "src": "Primary Chronicle, 944, 980"
+    },
+    "POL": {
+      "name": "The polyudie tribute round",
+      "icon": "🛷",
+      "blurb": "In November the princes rode out to spend the winter collecting tribute.",
+      "today": "Kyiv region, Ukraine",
+      "src": "De Administrando Imperio 9"
+    },
+    "MON": {
+      "name": "Building the monoxyla",
+      "icon": "🛶",
+      "blurb": "Slavs cut dugout boats in winter and sold them at Kiev to be fitted out.",
+      "today": "Kyiv, Ukraine",
+      "src": "De Administrando Imperio 9"
+    },
+    "DRZ": {
+      "name": "A feast with the druzhina",
+      "icon": "🍺",
+      "blurb": "The prince's retinue feasted with him.",
+      "today": "Kyiv, Ukraine",
+      "src": "Primary Chronicle"
+    },
+    "VYS": {
+      "name": "Vyshgorod",
+      "icon": "🏰",
+      "blurb": "Vousegrade, a town up the river.",
+      "today": "Vyshhorod, Ukraine",
+      "src": "De Administrando Imperio 9"
+    },
+    "DNP": {
+      "name": "The Dnieper wharf",
+      "icon": "⚓",
+      "blurb": "In June the boats gathered at Kiev and set off down the Dnieper.",
+      "today": "Kyiv, Ukraine",
+      "src": "De Administrando Imperio 9"
+    },
+    "VTC": {
+      "name": "Vitichev",
+      "icon": "🏰",
+      "blurb": "Vitichev, where the fleet waited for all the boats to gather.",
+      "today": "Vytachiv, Ukraine",
+      "src": "De Administrando Imperio 9"
+    },
+    "HSO": {
+      "name": "Hagia Sophia",
+      "icon": "⛪",
+      "blurb": "Envoys later said that in Hagia Sophia they did not know whether they were in heaven or on earth.",
+      "today": "Istanbul, Turkey",
+      "src": "Primary Chronicle, 987"
+    },
+    "PAL": {
+      "name": "The Great Palace",
+      "icon": "🏛️",
+      "blurb": "The emperor's palace, where a visitor in 949 saw mechanical singing birds and roaring lions.",
+      "today": "Istanbul, Turkey",
+      "src": "Liudprand of Cremona, Antapodosis 6.5"
+    },
+    "HPD": {
+      "name": "The Hippodrome",
+      "icon": "🏇",
+      "blurb": "The racecourse.",
+      "today": "Istanbul, Turkey",
+      "src": "Constantine VII, Book of Ceremonies"
+    },
+    "MAM": {
+      "name": "The quarter of St Mamas",
+      "icon": "🏘️",
+      "blurb": "Rus merchants had to lodge outside the walls, at St Mamas, and enter unarmed.",
+      "today": "Istanbul, Turkey",
+      "src": "Primary Chronicle, 907"
+    },
+    "SLK": {
+      "name": "The silk market",
+      "icon": "🧵",
+      "blurb": "Treaties limited how much silk the Rus could buy.",
+      "today": "Istanbul, Turkey",
+      "src": "Primary Chronicle, 944"
+    },
+    "VAR": {
+      "name": "The Varangian Guard",
+      "icon": "🪓",
+      "blurb": "Norsemen served the emperor as mercenaries. The Varangian Guard proper was formed in 988.",
+      "today": "Istanbul, Turkey",
+      "src": "Blöndal, The Varangians of Byzantium"
+    },
+    "GRF": {
+      "name": "Runes carved in Hagia Sophia",
+      "icon": "✍️",
+      "blurb": "Someone carved a runic name, Halfdan, into a gallery parapet.",
+      "today": "Istanbul, Turkey",
+      "src": "Blöndal, The Varangians of Byzantium",
+      "debated": "Its date is unknown."
+    },
+    "TRT": {
+      "name": "The trade treaty",
+      "icon": "📜",
+      "blurb": "Igor's treaty of 944 set the rules for Rus traders in the city.",
+      "today": "Istanbul, Turkey",
+      "src": "Primary Chronicle, 944"
+    },
+    "BSP": {
+      "name": "The Bosphorus",
+      "icon": "🌊",
+      "blurb": "The strait at the end of the journey.",
+      "today": "Istanbul, Turkey",
+      "src": "De Administrando Imperio 9"
+    },
+    "GHN": {
+      "name": "The Golden Horn",
+      "icon": "⚓",
+      "blurb": "The harbour of Constantinople.",
+      "today": "Istanbul, Turkey",
+      "src": "Constantine VII, Book of Ceremonies"
+    },
+    "$BAL": {
+      "name": "Across the Baltic",
+      "icon": "⛵",
+      "blurb": "Across the Baltic by ship.",
+      "src": "Rimbert, Life of Ansgar"
+    },
+    "$NEV": {
+      "name": "Up the Neva",
+      "icon": "🌊",
+      "blurb": "Up the Neva to Lake Ladoga.",
+      "src": "Primary Chronicle"
+    },
+    "$PTG": {
+      "name": "Portage to the Dnieper",
+      "icon": "🪵",
+      "blurb": "Boats were hauled overland between the river systems.",
+      "src": "De Administrando Imperio 9"
+    },
+    "$DVN": {
+      "name": "Down the Dnieper",
+      "icon": "🛶",
+      "blurb": "Down the Dnieper in fleets of dugouts.",
+      "src": "De Administrando Imperio 9"
+    },
+    "$RAP": {
+      "name": "Past the Dnieper rapids",
+      "icon": "🌊",
+      "blurb": "Constantine names the rapids in both Rus and Slavonic; at some the crews carried their boats past.",
+      "src": "De Administrando Imperio 9"
+    },
+    "$BLK": {
+      "name": "Along the Black Sea coast",
+      "icon": "⛵",
+      "blurb": "Along the Black Sea coast past the Danube mouth.",
+      "src": "De Administrando Imperio 9"
+    },
+    "~ICE": {
+      "name": "River ice",
+      "icon": "🧊",
+      "blurb": "The river froze in winter; boats waited for the ice to melt. It locks day 4 until the next turn of whoever drew it.",
+      "src": "De Administrando Imperio 9"
+    },
+    "~PCH": {
+      "name": "Pecheneg ambush",
+      "icon": "🏹",
+      "blurb": "At the ford of Krarion the Pechenegs lay in wait for the Rus. It locks day 9 until the next turn of whoever drew it.",
+      "src": "De Administrando Imperio 9"
+    }
+  }
+}

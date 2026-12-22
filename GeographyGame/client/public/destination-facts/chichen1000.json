@@ -1,0 +1,381 @@
+{
+  "deck": "chichen1000",
+  "title": "Chichén Itzá",
+  "tiles": {
+    "CAS": {
+      "name": "El Castillo",
+      "icon": "🔺",
+      "blurb": "The pyramid of Kukulcán, with 91 steps on each side, 365 with the top.",
+      "at": [
+        20.6829,
+        -88.5686
+      ]
+    },
+    "SRP": {
+      "name": "The serpent of light",
+      "icon": "🐍",
+      "blurb": "At the equinoxes, shadows form a serpent sliding down the stairs.",
+      "at": [
+        20.6828,
+        -88.5685
+      ]
+    },
+    "CHO": {
+      "name": "The chirping echo",
+      "icon": "🐦",
+      "blurb": "A clap at the stair's foot echoes like a quetzal's chirp.",
+      "at": [
+        20.6827,
+        -88.5687
+      ]
+    },
+    "INR": {
+      "name": "The jaguar throne inside",
+      "icon": "🐆",
+      "blurb": "An older pyramid inside holds a red jaguar throne.",
+      "at": [
+        20.6829,
+        -88.5687
+      ]
+    },
+    "VNS": {
+      "name": "Venus platform",
+      "icon": "⭐",
+      "blurb": "A platform carved with symbols of Venus.",
+      "at": [
+        20.6838,
+        -88.5685
+      ]
+    },
+    "BLC": {
+      "name": "The Great Ballcourt",
+      "icon": "⚽",
+      "blurb": "The largest ballcourt in Mesoamerica, 168 metres long.",
+      "at": [
+        20.684,
+        -88.5728
+      ]
+    },
+    "GME": {
+      "name": "A ball game",
+      "icon": "⚽",
+      "blurb": "Players hit a rubber ball with their hips.",
+      "at": [
+        20.6841,
+        -88.5727
+      ]
+    },
+    "RNG": {
+      "name": "The stone rings",
+      "icon": "⭕",
+      "blurb": "Stone rings set high in the walls.",
+      "at": [
+        20.684,
+        -88.5726
+      ]
+    },
+    "JGT": {
+      "name": "The Temple of the Jaguars",
+      "icon": "🐆",
+      "blurb": "A temple on the ballcourt wall, painted with battles.",
+      "at": [
+        20.6838,
+        -88.572
+      ]
+    },
+    "TZP": {
+      "name": "The skull rack",
+      "icon": "💀",
+      "blurb": "A platform carved with rows of skulls.",
+      "at": [
+        20.6842,
+        -88.5705
+      ]
+    },
+    "WRR": {
+      "name": "The Temple of the Warriors",
+      "icon": "🛡️",
+      "blurb": "A temple on a pyramid, entered past rows of carved warrior columns.",
+      "at": [
+        20.6845,
+        -88.5662
+      ]
+    },
+    "CHM": {
+      "name": "The chacmool",
+      "icon": "🗿",
+      "blurb": "A reclining figure holding a bowl for offerings.",
+      "at": [
+        20.6846,
+        -88.5663
+      ]
+    },
+    "THC": {
+      "name": "The Thousand Columns",
+      "icon": "🏛️",
+      "blurb": "Colonnades that once held roofs.",
+      "at": [
+        20.683,
+        -88.565
+      ]
+    },
+    "MKT": {
+      "name": "The market hall",
+      "icon": "🧺",
+      "blurb": "A colonnaded hall, perhaps a market.",
+      "at": [
+        20.681,
+        -88.565
+      ]
+    },
+    "STB": {
+      "name": "The steam bath",
+      "icon": "♨️",
+      "blurb": "A stone sweat bath.",
+      "at": [
+        20.682,
+        -88.5665
+      ]
+    },
+    "CNT": {
+      "name": "The Sacred Cenote",
+      "icon": "💧",
+      "blurb": "A natural well 60 metres across, sacred to the rain god.",
+      "at": [
+        20.688,
+        -88.5683
+      ]
+    },
+    "OFR": {
+      "name": "Offerings of jade and gold",
+      "icon": "💚",
+      "blurb": "Jade, gold, copal and people were thrown into the well.",
+      "at": [
+        20.6879,
+        -88.5682
+      ]
+    },
+    "SCB": {
+      "name": "The sacbe to the cenote",
+      "icon": "🛣️",
+      "blurb": "A raised road leads from the pyramid to the well.",
+      "at": [
+        20.686,
+        -88.5684
+      ]
+    },
+    "XTL": {
+      "name": "Cenote Xtoloc",
+      "icon": "💧",
+      "blurb": "A second well, for drinking water.",
+      "at": [
+        20.68,
+        -88.57
+      ]
+    },
+    "PRY": {
+      "name": "Praying for rain to Chaac",
+      "icon": "🌧️",
+      "blurb": "Prayers to Chaac, the rain god.",
+      "at": [
+        20.6878,
+        -88.5684
+      ]
+    },
+    "CRC": {
+      "name": "The Caracol observatory",
+      "icon": "🔭",
+      "blurb": "A round tower with windows aligned on Venus.",
+      "at": [
+        20.679,
+        -88.57
+      ]
+    },
+    "STR": {
+      "name": "Watching Venus rise",
+      "icon": "⭐",
+      "blurb": "The Maya tracked Venus's 584-day cycle closely.",
+      "at": [
+        20.6791,
+        -88.5701
+      ]
+    },
+    "NNS": {
+      "name": "The Nunnery",
+      "icon": "🏛️",
+      "blurb": "An older palace, named by the Spanish.",
+      "at": [
+        20.677,
+        -88.57
+      ]
+    },
+    "IGL": {
+      "name": "La Iglesia's Chaac masks",
+      "icon": "👺",
+      "blurb": "Its façade covered with masks of Chaac.",
+      "at": [
+        20.6772,
+        -88.5698
+      ]
+    },
+    "ACK": {
+      "name": "Akab Dzib",
+      "icon": "📜",
+      "blurb": "A building named for its 'dark writing'.",
+      "at": [
+        20.6775,
+        -88.5675
+      ]
+    },
+    "OSR": {
+      "name": "The Ossuary",
+      "icon": "🔺",
+      "blurb": "A smaller pyramid over a cave of burials. Its date may be a little later.",
+      "at": [
+        20.6805,
+        -88.569
+      ]
+    },
+    "HSE": {
+      "name": "Thatched houses",
+      "icon": "🛖",
+      "blurb": "Thatched oval houses.",
+      "at": [
+        20.68,
+        -88.56
+      ]
+    },
+    "SLT": {
+      "name": "Salt traders",
+      "icon": "🧂",
+      "blurb": "Salt from the north coast was a great export.",
+      "at": [
+        20.6805,
+        -88.564
+      ]
+    },
+    "CCO": {
+      "name": "Cacao",
+      "icon": "🍫",
+      "blurb": "Cacao beans traded from the south.",
+      "at": [
+        20.6808,
+        -88.5645
+      ]
+    },
+    "HNY": {
+      "name": "Stingless bee honey",
+      "icon": "🍯",
+      "blurb": "Honey from stingless bees.",
+      "at": [
+        20.6802,
+        -88.561
+      ]
+    },
+    "WEV": {
+      "name": "Cotton weavers",
+      "icon": "🧶",
+      "blurb": "Cotton cloth.",
+      "at": [
+        20.6803,
+        -88.5615
+      ]
+    },
+    "FST": {
+      "name": "A feast",
+      "icon": "🦃",
+      "blurb": "Turkey and deer.",
+      "at": [
+        20.6801,
+        -88.562
+      ]
+    },
+    "BLK": {
+      "name": "The Balankanche cave",
+      "icon": "🕳️",
+      "blurb": "A cave full of incense burners for the rain god.",
+      "at": [
+        20.665,
+        -88.528
+      ]
+    },
+    "IKK": {
+      "name": "Cenote Ik Kil",
+      "icon": "💧",
+      "blurb": "A round open well with hanging roots.",
+      "at": [
+        20.661,
+        -88.551
+      ]
+    },
+    "EKB": {
+      "name": "Ek' Balam",
+      "icon": "🏛️",
+      "blurb": "A city with a stucco jaguar-mouth doorway.",
+      "at": [
+        20.891,
+        -88.136
+      ]
+    },
+    "ISC": {
+      "name": "Isla Cerritos port",
+      "icon": "⚓",
+      "blurb": "Chichén's island port on the north coast.",
+      "at": [
+        21.57,
+        -88.23
+      ]
+    },
+    "YXN": {
+      "name": "Yaxuná",
+      "icon": "🏛️",
+      "blurb": "An old city joined to Cobá by a 100 km causeway.",
+      "at": [
+        20.54,
+        -88.67
+      ]
+    },
+    "UXM": {
+      "name": "Uxmal",
+      "icon": "🏛️",
+      "blurb": "A Puuc city with the Pyramid of the Magician.",
+      "at": [
+        20.3594,
+        -89.7713
+      ]
+    },
+    "COB": {
+      "name": "Cobá",
+      "icon": "🏛️",
+      "blurb": "A rival city by lakes, hub of causeways.",
+      "at": [
+        20.495,
+        -87.736
+      ]
+    },
+    "SLP": {
+      "name": "The salt flats",
+      "icon": "🧂",
+      "blurb": "Salt pans on the coast.",
+      "at": [
+        21.5,
+        -88
+      ]
+    },
+    "$SAC": {
+      "name": "A sacbe",
+      "icon": "🛣️",
+      "blurb": "A sacbe."
+    },
+    "$CNO": {
+      "name": "A trading canoe",
+      "icon": "🛶",
+      "blurb": "A trading canoe."
+    },
+    "$LTR": {
+      "name": "A litter",
+      "icon": "🪑",
+      "blurb": "A litter."
+    }
+  }
+}

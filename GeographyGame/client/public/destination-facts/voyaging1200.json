@@ -1,0 +1,335 @@
+{
+  "deck": "voyaging1200",
+  "title": "Polynesian voyaging",
+  "tiles": {
+    "FLE": {
+      "name": "A fale meeting house",
+      "icon": "🛖",
+      "blurb": "An open house with a thatched roof on posts, where chiefs met.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "KVA": {
+      "name": "The kava ceremony",
+      "icon": "🥥",
+      "blurb": "A drink made from the kava root, shared in ceremony.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TAP": {
+      "name": "Beating tapa cloth",
+      "icon": "🧵",
+      "blurb": "Cloth beaten from the inner bark of the paper mulberry.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TRO": {
+      "name": "Taro gardens",
+      "icon": "🌱",
+      "blurb": "Taro, yams, breadfruit and bananas, carried by canoe to every new island.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "PLM": {
+      "name": "Star mounds",
+      "icon": "⛰️",
+      "blurb": "Star-shaped stone mounds, used by chiefs for snaring pigeons.",
+      "today": "Samoa",
+      "src": "Herdrich, Journal of the Polynesian Society 1991"
+    },
+    "CHF": {
+      "name": "The chiefs' council",
+      "icon": "👑",
+      "blurb": "Councils of chiefs governed the villages.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "ADZ": {
+      "name": "Basalt adzes",
+      "icon": "🪓",
+      "blurb": "Adzes of Samoan basalt were carried thousands of kilometres across the Pacific.",
+      "today": "Samoa",
+      "src": "Weisler, Science 1997"
+    },
+    "LGN": {
+      "name": "The lagoon",
+      "icon": "🌊",
+      "blurb": "A lagoon inside the reef.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "PSS": {
+      "name": "The reef pass",
+      "icon": "🌊",
+      "blurb": "A gap in the reef to the open sea.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "BCH": {
+      "name": "The launching beach",
+      "icon": "🏖️",
+      "blurb": "The beach where canoes were launched.",
+      "today": "Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TPT": {
+      "name": "Taputapuātea marae",
+      "icon": "🗿",
+      "blurb": "The most sacred marae of eastern Polynesia, a centre for voyagers. Most of the stone structures seen today are later than 1200.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "ARI": {
+      "name": "The ʻarioi",
+      "icon": "💃",
+      "blurb": "A society of performers who travelled between islands, devoted to the god ʻOro.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds",
+      "debated": "How old it is is unknown."
+    },
+    "PRS": {
+      "name": "The priests",
+      "icon": "🙏",
+      "blurb": "Priests kept the genealogies and rituals.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "NAV": {
+      "name": "Navigators' school",
+      "icon": "⭐",
+      "blurb": "Navigators memorised the rising and setting points of stars, passed down by teaching.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "STN": {
+      "name": "Stones carried to new marae",
+      "icon": "🪨",
+      "blurb": "Tradition says a stone from here founded new marae on other islands.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "VAA": {
+      "name": "Building a voyaging canoe",
+      "icon": "🛶",
+      "blurb": "Double-hulled canoes, lashed with coconut fibre, could carry families, plants and animals.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "BRD": {
+      "name": "Feather girdles",
+      "icon": "🪶",
+      "blurb": "Red feather girdles were symbols of the highest chiefs.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "MTN": {
+      "name": "Mount Temehani",
+      "icon": "⛰️",
+      "blurb": "A sacred mountain, where souls were said to depart.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "AVA": {
+      "name": "The sacred Te Ava Moa pass",
+      "icon": "🌊",
+      "blurb": "The reef pass facing the great marae.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "OPA": {
+      "name": "Opoa",
+      "icon": "🏘️",
+      "blurb": "The district of the great marae.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TKI": {
+      "name": "Stone tiki",
+      "icon": "🗿",
+      "blurb": "Stone figures of ancestors.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TOH": {
+      "name": "Tohua ceremonial grounds",
+      "icon": "🏛️",
+      "blurb": "Stone terraces for feasts and dances.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TTU": {
+      "name": "Tattooing",
+      "icon": "🖋️",
+      "blurb": "Marquesans covered their bodies in tattoos.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "BRF": {
+      "name": "Breadfruit pits",
+      "icon": "🍈",
+      "blurb": "Breadfruit paste stored in pits kept for years against famine.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "VLY": {
+      "name": "Deep valleys",
+      "icon": "🏞️",
+      "blurb": "Steep valleys divided the islands into rival tribes.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "PIG": {
+      "name": "Pigs and dogs",
+      "icon": "🐖",
+      "blurb": "Pigs, dogs and chickens travelled in the canoes.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "FSH": {
+      "name": "Shell fishhooks",
+      "icon": "🪝",
+      "blurb": "Fishhooks carved from pearl shell.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "CLF": {
+      "name": "Sea cliffs",
+      "icon": "🪨",
+      "blurb": "Islands without reefs, rising steeply from the sea.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "BAY": {
+      "name": "The anchorage bay",
+      "icon": "⚓",
+      "blurb": "A sheltered bay.",
+      "today": "Marquesas, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "NKH": {
+      "name": "Nuku Hiva's harbour",
+      "icon": "⚓",
+      "blurb": "The largest of the islands.",
+      "today": "Nuku Hiva, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "HEI": {
+      "name": "A heiau",
+      "icon": "🛕",
+      "blurb": "Stone temples.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "VOL": {
+      "name": "Kīlauea",
+      "icon": "🌋",
+      "blurb": "The home of Pele, goddess of volcanoes.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "FPD": {
+      "name": "Fishponds",
+      "icon": "🐟",
+      "blurb": "Walled ponds where fish were raised, most built in later centuries.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "KPA": {
+      "name": "Kapa making",
+      "icon": "🧵",
+      "blurb": "Hawaiian bark cloth.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "HLU": {
+      "name": "Surfing",
+      "icon": "🏄",
+      "blurb": "Surfing, the sport of chiefs.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "KPU": {
+      "name": "The kapu system",
+      "icon": "🚫",
+      "blurb": "Strict sacred rules governed what people could eat and touch.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "AHU": {
+      "name": "Ahupuaʻa lands",
+      "icon": "🏞️",
+      "blurb": "Land divisions running from mountain to sea, developed in later centuries.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "PUN": {
+      "name": "Ka Lae, the landfall",
+      "icon": "🏝️",
+      "blurb": "The southern tip of Hawaiʻi, among the first places settled.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "KLK": {
+      "name": "Kealakekua Bay",
+      "icon": "🌊",
+      "blurb": "A sacred bay on the west coast.",
+      "today": "Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "HIL": {
+      "name": "Hilo Bay",
+      "icon": "🌊",
+      "blurb": "A bay on the wet east coast.",
+      "today": "Hilo, Hawaiʻi, USA",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "$STR": {
+      "name": "Steering by the star compass",
+      "icon": "⭐",
+      "blurb": "Navigators steered by where stars rose and set on the horizon.",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "$SWL": {
+      "name": "Reading the swells",
+      "icon": "🌊",
+      "blurb": "They read the ocean swells, felt through the hull.",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "$TUA": {
+      "name": "Through the Tuamotus",
+      "icon": "🏝️",
+      "blurb": "Through the low coral atolls of the Tuamotus.",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "$BRD": {
+      "name": "Following the terns",
+      "icon": "🐦",
+      "blurb": "Land birds that fish at sea fly home at dusk, pointing to land.",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "$NTH": {
+      "name": "North under Hōkūleʻa",
+      "icon": "⭐",
+      "blurb": "Arcturus, Hōkūleʻa, passes straight overhead at Hawaiʻi's latitude.",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "$DLD": {
+      "name": "The doldrums crossing",
+      "icon": "🌊",
+      "blurb": "A belt of calms and squalls near the equator.",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "~CAL": {
+      "name": "Becalmed",
+      "icon": "😶",
+      "blurb": "No wind. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Finney, Voyage of Rediscovery"
+    },
+    "~STM": {
+      "name": "Squall line",
+      "icon": "⛈️",
+      "blurb": "A line of squalls. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Finney, Voyage of Rediscovery"
+    }
+  }
+}

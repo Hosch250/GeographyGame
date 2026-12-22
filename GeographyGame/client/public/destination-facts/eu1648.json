@@ -1,0 +1,329 @@
+{
+  "deck": "eu1648",
+  "title": "Europe after Westphalia",
+  "tiles": {
+    "ENG": {
+      "name": "England",
+      "icon": "",
+      "blurb": "Capital: London.",
+      "today": "England and Wales"
+    },
+    "SCO": {
+      "name": "Scotland",
+      "icon": "",
+      "blurb": "Capital: Edinburgh.",
+      "today": "Scotland"
+    },
+    "IRE": {
+      "name": "Ireland",
+      "icon": "",
+      "blurb": "Capital: Kilkenny and Dublin.",
+      "today": "Ireland"
+    },
+    "FRC": {
+      "name": "France",
+      "icon": "",
+      "blurb": "Capital: Paris.",
+      "today": "France, with Alsace newly won"
+    },
+    "SPN": {
+      "name": "Spain",
+      "icon": "",
+      "blurb": "Capital: Madrid.",
+      "today": "Spain"
+    },
+    "PTG": {
+      "name": "Portugal",
+      "icon": "",
+      "blurb": "Capital: Lisbon.",
+      "today": "Portugal, independent again since 1640"
+    },
+    "SNL": {
+      "name": "Spanish Netherlands",
+      "icon": "",
+      "blurb": "Capital: Brussels.",
+      "today": "Belgium and Luxembourg"
+    },
+    "DUT": {
+      "name": "Dutch Republic",
+      "icon": "",
+      "blurb": "Capital: The Hague.",
+      "today": "The Netherlands, its independence recognized in 1648"
+    },
+    "FCH": {
+      "name": "Franche-Comté",
+      "icon": "",
+      "blurb": "Capital: Dole.",
+      "today": "Franche-Comté"
+    },
+    "LOR": {
+      "name": "Lorraine",
+      "icon": "",
+      "blurb": "Capital: Nancy.",
+      "today": "Lorraine"
+    },
+    "SWI": {
+      "name": "Swiss Confederacy",
+      "icon": "",
+      "blurb": "Capital: Bern and Zürich.",
+      "today": "Switzerland, independent of the Empire from 1648"
+    },
+    "SAV": {
+      "name": "Savoy",
+      "icon": "",
+      "blurb": "Capital: Turin.",
+      "today": "Savoy, Piedmont and Nice"
+    },
+    "MIL": {
+      "name": "Milan",
+      "icon": "",
+      "blurb": "Capital: Milan.",
+      "today": "Lombardy, ruled by Spain"
+    },
+    "GEN": {
+      "name": "Genoa",
+      "icon": "",
+      "blurb": "Capital: Genoa.",
+      "today": "Liguria and Corsica"
+    },
+    "VNC": {
+      "name": "Venice",
+      "icon": "",
+      "blurb": "Capital: Venice.",
+      "today": "The Veneto, Friuli, Dalmatia and Crete"
+    },
+    "TUS": {
+      "name": "Tuscany",
+      "icon": "",
+      "blurb": "Capital: Florence.",
+      "today": "Tuscany"
+    },
+    "PAP": {
+      "name": "Papal States",
+      "icon": "",
+      "blurb": "Capital: Rome.",
+      "today": "Central Italy"
+    },
+    "NAP": {
+      "name": "Naples",
+      "icon": "",
+      "blurb": "Capital: Naples.",
+      "today": "Southern Italy, ruled by Spain"
+    },
+    "SCL": {
+      "name": "Sicily",
+      "icon": "",
+      "blurb": "Capital: Palermo.",
+      "today": "Sicily, ruled by Spain"
+    },
+    "SAR": {
+      "name": "Sardinia",
+      "icon": "",
+      "blurb": "Capital: Cagliari.",
+      "today": "Sardinia, ruled by Spain"
+    },
+    "ATR": {
+      "name": "Austria",
+      "icon": "",
+      "blurb": "Capital: Vienna.",
+      "today": "Austria, Tyrol and Slovenia"
+    },
+    "BOH": {
+      "name": "Bohemia",
+      "icon": "",
+      "blurb": "Capital: Prague.",
+      "today": "Czechia and Silesia"
+    },
+    "BAV": {
+      "name": "Bavaria",
+      "icon": "",
+      "blurb": "Capital: Munich.",
+      "today": "Bavaria and the Upper Palatinate"
+    },
+    "FRK": {
+      "name": "Franconia",
+      "icon": "",
+      "blurb": "Capital: Würzburg and Nuremberg.",
+      "today": "Northern Bavaria"
+    },
+    "SWB": {
+      "name": "Swabia",
+      "icon": "",
+      "blurb": "Capital: Stuttgart.",
+      "today": "Württemberg and Baden"
+    },
+    "PAL": {
+      "name": "Electoral Palatinate",
+      "icon": "",
+      "blurb": "Capital: Heidelberg.",
+      "today": "The Palatinate"
+    },
+    "RHI": {
+      "name": "The Rhine electorates",
+      "icon": "",
+      "blurb": "Capital: Cologne, Mainz and Trier.",
+      "today": "The Rhineland and Westphalia"
+    },
+    "HES": {
+      "name": "Hesse",
+      "icon": "",
+      "blurb": "Capital: Kassel.",
+      "today": "Hesse"
+    },
+    "SAX": {
+      "name": "Saxony",
+      "icon": "",
+      "blurb": "Capital: Dresden.",
+      "today": "Saxony, Thuringia and Lusatia"
+    },
+    "BRU": {
+      "name": "Brunswick-Lüneburg",
+      "icon": "",
+      "blurb": "Capital: Celle.",
+      "today": "Lower Saxony"
+    },
+    "BRD": {
+      "name": "Brandenburg",
+      "icon": "",
+      "blurb": "Capital: Berlin.",
+      "today": "Brandenburg and Further Pomerania"
+    },
+    "MEC": {
+      "name": "Mecklenburg",
+      "icon": "",
+      "blurb": "Capital: Schwerin.",
+      "today": "Mecklenburg"
+    },
+    "SPO": {
+      "name": "Swedish Pomerania",
+      "icon": "",
+      "blurb": "Capital: Stettin.",
+      "today": "Western Pomerania, with Bremen and Verden"
+    },
+    "DPR": {
+      "name": "Ducal Prussia",
+      "icon": "",
+      "blurb": "Capital: Königsberg.",
+      "today": "Kaliningrad and north-eastern Poland"
+    },
+    "DEN": {
+      "name": "Denmark",
+      "icon": "",
+      "blurb": "Capital: Copenhagen.",
+      "today": "Denmark, Schleswig-Holstein and Scania"
+    },
+    "NRW": {
+      "name": "Norway",
+      "icon": "",
+      "blurb": "Capital: Christiania.",
+      "today": "Norway"
+    },
+    "SWD": {
+      "name": "Sweden",
+      "icon": "",
+      "blurb": "Capital: Stockholm.",
+      "today": "Sweden, Finland, Estonia and Livonia"
+    },
+    "PLN": {
+      "name": "Poland",
+      "icon": "",
+      "blurb": "Capital: Warsaw.",
+      "today": "Poland and western Ukraine"
+    },
+    "LIT": {
+      "name": "Lithuania",
+      "icon": "",
+      "blurb": "Capital: Vilnius.",
+      "today": "Lithuania and Belarus"
+    },
+    "CRL": {
+      "name": "Courland",
+      "icon": "",
+      "blurb": "Capital: Mitau.",
+      "today": "Western Latvia"
+    },
+    "MSC": {
+      "name": "Tsardom of Russia",
+      "icon": "",
+      "blurb": "Capital: Moscow.",
+      "today": "Russia"
+    },
+    "CRM": {
+      "name": "Crimean Khanate",
+      "icon": "",
+      "blurb": "Capital: Bakhchysarai.",
+      "today": "Crimea and the steppe north of it"
+    },
+    "OTT": {
+      "name": "Ottoman Empire",
+      "icon": "",
+      "blurb": "Capital: Constantinople.",
+      "today": "The Balkans, Turkey and central Hungary"
+    },
+    "HNG": {
+      "name": "Royal Hungary",
+      "icon": "",
+      "blurb": "Capital: Pressburg.",
+      "today": "Slovakia, western Hungary and Croatia"
+    },
+    "TRA": {
+      "name": "Transylvania",
+      "icon": "",
+      "blurb": "Capital: Gyulafehérvár.",
+      "today": "Transylvania"
+    },
+    "MOL": {
+      "name": "Moldavia",
+      "icon": "",
+      "blurb": "Capital: Iași.",
+      "today": "Moldova and eastern Romania"
+    },
+    "WAL": {
+      "name": "Wallachia",
+      "icon": "",
+      "blurb": "Capital: Târgoviște.",
+      "today": "Southern Romania"
+    },
+    "RAG": {
+      "name": "Ragusa",
+      "icon": "",
+      "blurb": "Capital: Ragusa.",
+      "today": "Dubrovnik"
+    },
+    "$ATL": {
+      "name": "Atlantic Ocean",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$NSE": {
+      "name": "North Sea",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$BAL": {
+      "name": "Baltic Sea",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$MED": {
+      "name": "Mediterranean Sea",
+      "icon": "",
+      "blurb": "Links 12 places."
+    },
+    "$BLK": {
+      "name": "Black Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$DAN": {
+      "name": "Danube",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$RHN": {
+      "name": "Rhine",
+      "icon": "",
+      "blurb": "Links 6 places."
+    }
+  }
+}

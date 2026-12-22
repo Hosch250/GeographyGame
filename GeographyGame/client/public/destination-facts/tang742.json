@@ -1,0 +1,343 @@
+{
+  "deck": "tang742",
+  "title": "Tang China",
+  "tiles": {
+    "JZF": {
+      "name": "Jingzhao",
+      "icon": "",
+      "blurb": "Capital: Chang'an.",
+      "today": "Xi'an, Shaanxi"
+    },
+    "FXZ": {
+      "name": "Fengxiang",
+      "icon": "",
+      "blurb": "Capital: Fengxiang.",
+      "today": "Baoji, Shaanxi"
+    },
+    "FZH": {
+      "name": "Fuzhou (Guannei)",
+      "icon": "",
+      "blurb": "Capital: Fuzhou.",
+      "today": "Yan'an, Shaanxi"
+    },
+    "LGZ": {
+      "name": "Lingzhou",
+      "icon": "",
+      "blurb": "Capital: Lingzhou.",
+      "today": "Ningxia"
+    },
+    "XIA": {
+      "name": "Xiazhou",
+      "icon": "",
+      "blurb": "Capital: Shuofang.",
+      "today": "Ordos, Inner Mongolia"
+    },
+    "FGZ": {
+      "name": "Fengzhou",
+      "icon": "",
+      "blurb": "Capital: Jiuyuan.",
+      "today": "Hetao, Inner Mongolia"
+    },
+    "QNZ": {
+      "name": "Qinzhou",
+      "icon": "",
+      "blurb": "Capital: Tianshui.",
+      "today": "Tianshui, Gansu"
+    },
+    "LAN": {
+      "name": "Lanzhou",
+      "icon": "",
+      "blurb": "Capital: Jincheng.",
+      "today": "Lanzhou, Gansu"
+    },
+    "SHZ": {
+      "name": "Shanzhou",
+      "icon": "",
+      "blurb": "Capital: Xiping.",
+      "today": "Xining, Qinghai"
+    },
+    "WWZ": {
+      "name": "Liangzhou",
+      "icon": "",
+      "blurb": "Capital: Wuwei.",
+      "today": "Wuwei, Gansu"
+    },
+    "GNZ": {
+      "name": "Ganzhou",
+      "icon": "",
+      "blurb": "Capital: Zhangye.",
+      "today": "Zhangye, Gansu"
+    },
+    "SUZ": {
+      "name": "Suzhou (Hexi)",
+      "icon": "",
+      "blurb": "Capital: Jiuquan.",
+      "today": "Jiuquan, Gansu"
+    },
+    "SHA": {
+      "name": "Shazhou",
+      "icon": "",
+      "blurb": "Capital: Dunhuang.",
+      "today": "Dunhuang, Gansu"
+    },
+    "XIZ": {
+      "name": "Xizhou",
+      "icon": "",
+      "blurb": "Capital: Gaochang.",
+      "today": "Turpan, Xinjiang"
+    },
+    "ANX": {
+      "name": "Anxi (Kucha)",
+      "icon": "",
+      "blurb": "Capital: Kucha.",
+      "today": "Kucha, Xinjiang"
+    },
+    "BTG": {
+      "name": "Beiting",
+      "icon": "",
+      "blurb": "Capital: Beiting.",
+      "today": "Jimsar, Xinjiang"
+    },
+    "TAI": {
+      "name": "Taiyuan",
+      "icon": "",
+      "blurb": "Capital: Taiyuan.",
+      "today": "Taiyuan, Shanxi"
+    },
+    "PUZ": {
+      "name": "Puzhou",
+      "icon": "",
+      "blurb": "Capital: Hedong.",
+      "today": "Yongji, Shanxi"
+    },
+    "DAI": {
+      "name": "Daizhou",
+      "icon": "",
+      "blurb": "Capital: Yanmen.",
+      "today": "Daixian, Shanxi"
+    },
+    "YUN": {
+      "name": "Yunzhou",
+      "icon": "",
+      "blurb": "Capital: Yunzhong.",
+      "today": "Datong, Shanxi"
+    },
+    "YOU": {
+      "name": "Youzhou",
+      "icon": "",
+      "blurb": "Capital: Fanyang.",
+      "today": "Beijing"
+    },
+    "YNG": {
+      "name": "Yingzhou",
+      "icon": "",
+      "blurb": "Capital: Liucheng.",
+      "today": "Chaoyang, Liaoning"
+    },
+    "HNZ": {
+      "name": "Hengzhou",
+      "icon": "",
+      "blurb": "Capital: Zhending.",
+      "today": "Zhengding, Hebei"
+    },
+    "WEI": {
+      "name": "Weizhou",
+      "icon": "",
+      "blurb": "Capital: Weizhou.",
+      "today": "Daming, Hebei"
+    },
+    "CNZ": {
+      "name": "Cangzhou",
+      "icon": "",
+      "blurb": "Capital: Cangzhou.",
+      "today": "Cangzhou, Hebei"
+    },
+    "HNF": {
+      "name": "Henan",
+      "icon": "",
+      "blurb": "Capital: Luoyang.",
+      "today": "Luoyang, Henan"
+    },
+    "BNZ": {
+      "name": "Bianzhou",
+      "icon": "",
+      "blurb": "Capital: Chenliu.",
+      "today": "Kaifeng, Henan"
+    },
+    "XUZ": {
+      "name": "Xuzhou",
+      "icon": "",
+      "blurb": "Capital: Pengcheng.",
+      "today": "Xuzhou, Jiangsu"
+    },
+    "YNZ": {
+      "name": "Yanzhou",
+      "icon": "",
+      "blurb": "Capital: Lu.",
+      "today": "Qufu, Shandong"
+    },
+    "QIZ": {
+      "name": "Qingzhou",
+      "icon": "",
+      "blurb": "Capital: Beihai.",
+      "today": "Qingzhou, Shandong"
+    },
+    "DNZ": {
+      "name": "Dengzhou",
+      "icon": "",
+      "blurb": "Capital: Donglai.",
+      "today": "Penglai, Shandong"
+    },
+    "CAI": {
+      "name": "Caizhou",
+      "icon": "",
+      "blurb": "Capital: Runan.",
+      "today": "Runan, Henan"
+    },
+    "XGZ": {
+      "name": "Xiangzhou",
+      "icon": "",
+      "blurb": "Capital: Xiangyang.",
+      "today": "Xiangyang, Hubei"
+    },
+    "JGL": {
+      "name": "Jiangling",
+      "icon": "",
+      "blurb": "Capital: Jiangling.",
+      "today": "Jingzhou, Hubei"
+    },
+    "HZG": {
+      "name": "Liangzhou (Hanzhong)",
+      "icon": "",
+      "blurb": "Capital: Hanzhong.",
+      "today": "Hanzhong, Shaanxi"
+    },
+    "YZH": {
+      "name": "Yangzhou",
+      "icon": "",
+      "blurb": "Capital: Guangling.",
+      "today": "Yangzhou, Jiangsu"
+    },
+    "SZJ": {
+      "name": "Suzhou (Jiangnan)",
+      "icon": "",
+      "blurb": "Capital: Wu.",
+      "today": "Suzhou, Jiangsu"
+    },
+    "HGZ": {
+      "name": "Hangzhou",
+      "icon": "",
+      "blurb": "Capital: Yuhang.",
+      "today": "Hangzhou, Zhejiang"
+    },
+    "YUE": {
+      "name": "Yuezhou",
+      "icon": "",
+      "blurb": "Capital: Kuaiji.",
+      "today": "Shaoxing, Zhejiang"
+    },
+    "FUZ": {
+      "name": "Fuzhou (Fujian)",
+      "icon": "",
+      "blurb": "Capital: Changle.",
+      "today": "Fuzhou, Fujian"
+    },
+    "HOZ": {
+      "name": "Hongzhou",
+      "icon": "",
+      "blurb": "Capital: Yuzhang.",
+      "today": "Nanchang, Jiangxi"
+    },
+    "EZH": {
+      "name": "Ezhou",
+      "icon": "",
+      "blurb": "Capital: Jiangxia.",
+      "today": "Wuhan, Hubei"
+    },
+    "TAN": {
+      "name": "Tanzhou",
+      "icon": "",
+      "blurb": "Capital: Changsha.",
+      "today": "Changsha, Hunan"
+    },
+    "QZH": {
+      "name": "Qianzhou",
+      "icon": "",
+      "blurb": "Capital: Qianzhong.",
+      "today": "Pengshui, Chongqing"
+    },
+    "YIZ": {
+      "name": "Yizhou",
+      "icon": "",
+      "blurb": "Capital: Chengdu.",
+      "today": "Chengdu, Sichuan"
+    },
+    "ZZH": {
+      "name": "Zizhou",
+      "icon": "",
+      "blurb": "Capital: Zitong.",
+      "today": "Santai, Sichuan"
+    },
+    "YUZ": {
+      "name": "Yuzhou",
+      "icon": "",
+      "blurb": "Capital: Ba.",
+      "today": "Chongqing"
+    },
+    "SUI": {
+      "name": "Suizhou (Jiannan)",
+      "icon": "",
+      "blurb": "Capital: Yuexi.",
+      "today": "Xichang, Sichuan"
+    },
+    "GZH": {
+      "name": "Guangzhou",
+      "icon": "",
+      "blurb": "Capital: Nanhai.",
+      "today": "Guangzhou, Guangdong"
+    },
+    "GUI": {
+      "name": "Guizhou (Lingnan)",
+      "icon": "",
+      "blurb": "Capital: Shi'an.",
+      "today": "Guilin, Guangxi"
+    },
+    "YGZ": {
+      "name": "Yongzhou",
+      "icon": "",
+      "blurb": "Capital: Langning.",
+      "today": "Nanning, Guangxi"
+    },
+    "JIA": {
+      "name": "Jiaozhou (Annan)",
+      "icon": "",
+      "blurb": "Capital: Songping.",
+      "today": "Hanoi, Vietnam"
+    },
+    "$GCN": {
+      "name": "The Grand Canal",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$YGR": {
+      "name": "The Yangzi",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$YLR": {
+      "name": "The Yellow River",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$SLK": {
+      "name": "The Silk Road",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$SCS": {
+      "name": "The South China Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    }
+  }
+}

@@ -3,6 +3,7 @@ import type { Tour, TourMode } from "./model";
 import TourLevel, { type LevelMotion } from "./TourLevel";
 import TourMap from "./TourMap";
 import TourMobile from "./TourMobile";
+import { TourTimeline } from "./TourTimeline";
 import { useIsPhone } from "./useIsPhone";
 
 /**
@@ -29,7 +30,9 @@ export default function TourView({
   panel: ReactNode;
 }) {
   const phone = useIsPhone();
-  const [view, setView] = useState<"tree" | "map">("tree");
+  // today's tree has a map; the past's has a timeline in its place
+  const [view, setView] = useState<"tree" | "map" | "timeline">("tree");
+  const then = tour.era === "then";
   const [motion, setMotion] = useState<LevelMotion>({ zoom: null, origin: "50% 0" });
   const [sheet, setSheet] = useState(false);
   const wrap = useRef<HTMLDivElement>(null);
@@ -63,13 +66,20 @@ export default function TourView({
   );
 
   const focus = at === "world" ? "world" : tour.continentOf(tour.byId[at]).id;
-  const inContinent = (c: string) => tour.decks.filter((d) => tour.continentOf(d).id === c).length;
+  // a past deck can sit in several regions (the Roman Empire is in three), so a region counts every deck inside it
+  const inContinent = (c: string) => {
+    if (!then) return tour.decks.filter((d) => tour.continentOf(d).id === c).length;
+    const s = tour.summary(c, mode);
+    return s.built + s.planned;
+  };
 
   if (phone) {
     return (
       <TourMobile
         tour={tour}
         mode={mode}
+        view={then && view === "timeline" ? "timeline" : "tree"}
+        onView={then ? setView : undefined}
         selected={selected}
         sheet={sheet ? panel : null}
         onPick={(id) => {
@@ -86,7 +96,7 @@ export default function TourView({
       <div className="tree-wrap" ref={wrap}>
         <div className="focus">
           <button type="button" aria-pressed={focus === "world"} onClick={() => goTo("world", null)}>
-            🌍 World<i>{tour.nodes.length}</i>
+            {then ? "⏳" : "🌍"} World<i>{tour.decks.length + (then ? 0 : tour.continents.length)}</i>
           </button>
           {tour.continents.map((c) => (
             <button
@@ -100,19 +110,27 @@ export default function TourView({
               }}
             >
               {c.icon} {c.name}
-              <i>{inContinent(c.id) + 1}</i>
+              <i>{inContinent(c.id) + (then ? 0 : 1)}</i>
             </button>
           ))}
           <span className="tv" role="group" aria-label="View">
             <button type="button" aria-pressed={view === "tree"} onClick={() => setView("tree")}>
               🌳 Tree
             </button>
-            <button type="button" aria-pressed={view === "map"} onClick={() => setView("map")}>
-              🗺️ Map
-            </button>
+            {then ? (
+              <button type="button" aria-pressed={view === "timeline"} onClick={() => setView("timeline")}>
+                ⏳ Timeline
+              </button>
+            ) : (
+              <button type="button" aria-pressed={view === "map"} onClick={() => setView("map")}>
+                🗺️ Map
+              </button>
+            )}
           </span>
         </div>
-        {view === "map" ? (
+        {view === "timeline" && then ? (
+          <TourTimeline tour={tour} mode={mode} selected={selected} onPick={onSelect} />
+        ) : view === "map" && !then ? (
           <TourMap tour={tour} mode={mode} focus={focus} selected={selected} onPick={onSelect} />
         ) : (
           <TourLevel

@@ -227,3 +227,58 @@
 .lobby.lobby-tour .lead { max-width: 820px; }
 .lobby.lobby-tour .open-games { position: static; max-height: none; width: 100%; max-width: 640px; }
 .lobby.lobby-tour .open-games-list { overflow: visible; }
+
+/* ---------- the past (design/historical-geography-mockup.html) ---------- */
+/* Then is drawn like an old map: parchment and a serif where the past shows. */
+.tour { --parchment: #f3e7c9; --parchment-ink: #5a3412; --then-serif: Georgia, "Times New Roman", serif; }
+.modes.eras button.then { font-family: var(--then-serif); }
+.modes.eras button.then[aria-pressed="true"] { background: var(--parchment); color: #9a2a12; }
+.tour .node.empire .face { border-radius: 30% 30% 50% 50%; }
+.tour .stage .node.globe.then .face { border-color: #d8c49a; background: color-mix(in srgb, #d8c49a 18%, var(--bg)); }
+.tour .p-cover { position: relative; }
+.tour .p-year { position: absolute; left: 10px; bottom: 8px; font-family: var(--then-serif); font-size: 14px; font-weight: 700; color: #9a2a12; background: var(--parchment); border-radius: 999px; padding: 2px 10px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); }
+.tour .p-thin { border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.45; background: rgba(245, 177, 61, 0.08); border: 1px dashed color-mix(in srgb, var(--accent) 50%, var(--line)); color: var(--muted); }
+.tour .p-thin b { color: var(--text); }
+.tour .p-src { color: var(--muted); font-size: 13px; line-height: 1.45; }
+.tour .chip.now { background: rgba(79, 127, 209, 0.16); color: #a9c3ef; }
+
+/* timeline: one lane per region, decks at their years */
+.tour .tl { --tl-label: 128px; padding: 12px 16px 18px; }
+.tour .tl-head { margin: 2px 0 0; font-size: 14px; font-weight: 800; }
+.tour .tl-lead { margin: 4px 0 10px; color: var(--muted); font-size: 13px; }
+.tour .tl-axis { position: relative; height: 20px; margin-left: var(--tl-label); }
+.tour .tl-axis span { position: absolute; translate: -50% 0; font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: var(--muted); white-space: nowrap; }
+.tour .tl-lanes { position: relative; display: grid; gap: 8px; }
+.tour .tl-grid { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(143, 163, 189, 0.14); pointer-events: none; }
+.tour .tl-lane { position: relative; display: flex; border-radius: 14px; border: 1px solid var(--line); background: color-mix(in srgb, var(--c) 7%, transparent); }
+.tour .tl-region { width: var(--tl-label); flex: none; border: 0; background: none; color: var(--c); font-weight: 800; font-size: 13px; text-align: left; padding: 0 14px; }
+.tour .tl-region[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; }
+.tour .tl-track { position: relative; flex: 1; }
+.tour .tl-dot { position: absolute; transform: none; width: auto; border: 0; background: none; padding: 0; color: inherit; z-index: 1; }
+.tour .tl-dot .face { font-size: 14px; }
+.tour .tl-dot.sel { z-index: 3; }
+.tour .tl-dot:hover, .tour .tl-dot:focus-visible { z-index: 4; }
+.tour .tl-dot:not(.sel, :hover, :focus-visible) .tl-tag { display: none; }
+.tour .tl-tag { position: absolute; left: calc(100% + 4px); top: 50%; translate: 0 -50%; white-space: nowrap; font-family: var(--then-serif); font-style: italic; font-weight: 700; font-size: 12.5px; background: var(--parchment); color: var(--parchment-ink); border-radius: 6px; padding: 2px 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4); }
+.tour .m-views { display: flex; margin: 10px 12px 4px; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.tour .m-views button { flex: 1; border: 0; background: none; color: var(--muted); font-weight: 800; font-size: 13px; padding: 8px; }
+.tour .m-views button[aria-pressed="true"] { background: var(--accent); color: var(--ink); }
+.tour .tl-regions { display: flex; gap: 6px; overflow-x: auto; padding: 10px 12px 8px; scrollbar-width: none; }
+.tour .tl-regions button { flex: none; display: flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: none; color: var(--muted); font-weight: 700; font-size: 12px; padding: 5px 11px; border-radius: 999px; white-space: nowrap; }
+.tour .tl-regions button b { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+.tour .tl-regions button i { font-style: normal; opacity: 0.7; }
+.tour .tl-regions button[aria-pressed="true"] { color: var(--text); border-color: var(--c, var(--accent)); background: var(--surface-2); }
+.tour .tl-spine { position: relative; padding: 0 12px 12px 0; }
+.tour .tl-spine::before { content: ""; position: absolute; left: 66px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+.tour .tl-era { position: relative; display: inline-block; margin: 12px 0 6px 52px; padding: 3px 10px; border-radius: 999px; background: var(--parchment); color: #9a2a12; font: italic 700 12px var(--then-serif); }
+.tour .tl-row { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; color: inherit; text-align: left; padding: 5px 6px 5px 0; border-radius: 12px; }
+.tour .tl-row[aria-pressed="true"] { background: rgba(245, 177, 61, 0.1); }
+.tour .tl-year { width: 52px; flex: none; text-align: right; font: 700 11.5px var(--then-serif); color: var(--muted); }
+.tour .tl-pin { width: 10px; height: 10px; flex: none; margin-left: 4px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px var(--bg); }
+.tour .tl-row .node { position: static; transform: none; width: auto; flex: none; }
+.tour .tl-row .face { font-size: 16px; }
+.tour .tl-row .txt { flex: 1; min-width: 0; }
+.tour .tl-row .txt b { display: block; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tour .tl-row .txt span { font-size: 11.5px; color: var(--muted); }
+.tour .tl-row.open .txt span { color: var(--accent); font-weight: 700; }
+.tour .tl-row.planned .txt b { color: #9aaccb; font-weight: 650; }

@@ -1,0 +1,231 @@
+{
+  "deck": "eu1914",
+  "title": "Europe in 1914",
+  "tiles": {
+    "UKG": {
+      "name": "United Kingdom",
+      "icon": "",
+      "blurb": "Capital: London.",
+      "today": "The United Kingdom and Ireland"
+    },
+    "FRC": {
+      "name": "France",
+      "icon": "",
+      "blurb": "Capital: Paris.",
+      "today": "France"
+    },
+    "SPN": {
+      "name": "Spain",
+      "icon": "",
+      "blurb": "Capital: Madrid.",
+      "today": "Spain"
+    },
+    "PTG": {
+      "name": "Portugal",
+      "icon": "",
+      "blurb": "Capital: Lisbon.",
+      "today": "Portugal"
+    },
+    "ANR": {
+      "name": "Andorra",
+      "icon": "",
+      "blurb": "Capital: Andorra la Vella.",
+      "today": "Andorra"
+    },
+    "MNC": {
+      "name": "Monaco",
+      "icon": "",
+      "blurb": "Capital: Monaco.",
+      "today": "Monaco"
+    },
+    "BLG": {
+      "name": "Belgium",
+      "icon": "",
+      "blurb": "Capital: Brussels.",
+      "today": "Belgium"
+    },
+    "NTH": {
+      "name": "Netherlands",
+      "icon": "",
+      "blurb": "Capital: Amsterdam.",
+      "today": "The Netherlands"
+    },
+    "LXB": {
+      "name": "Luxembourg",
+      "icon": "",
+      "blurb": "Capital: Luxembourg.",
+      "today": "Luxembourg"
+    },
+    "SWI": {
+      "name": "Switzerland",
+      "icon": "",
+      "blurb": "Capital: Bern.",
+      "today": "Switzerland"
+    },
+    "LCH": {
+      "name": "Liechtenstein",
+      "icon": "",
+      "blurb": "Capital: Vaduz.",
+      "today": "Liechtenstein"
+    },
+    "GER": {
+      "name": "German Empire",
+      "icon": "",
+      "blurb": "Capital: Berlin.",
+      "today": "Germany, western Poland, Alsace-Lorraine and Kaliningrad"
+    },
+    "OST": {
+      "name": "Austria (Cisleithania)",
+      "icon": "",
+      "blurb": "Capital: Vienna.",
+      "today": "Austria, Czechia, southern Poland, western Ukraine, Slovenia and Dalmatia"
+    },
+    "HNG": {
+      "name": "Hungary (Transleithania)",
+      "icon": "",
+      "blurb": "Capital: Budapest.",
+      "today": "Hungary, Slovakia, Transylvania and Croatia"
+    },
+    "BSN": {
+      "name": "Bosnia and Herzegovina",
+      "icon": "",
+      "blurb": "Capital: Sarajevo.",
+      "today": "Bosnia and Herzegovina"
+    },
+    "ITY": {
+      "name": "Italy",
+      "icon": "",
+      "blurb": "Capital: Rome.",
+      "today": "Italy"
+    },
+    "SMA": {
+      "name": "San Marino",
+      "icon": "",
+      "blurb": "Capital: San Marino.",
+      "today": "San Marino"
+    },
+    "DNM": {
+      "name": "Denmark",
+      "icon": "",
+      "blurb": "Capital: Copenhagen.",
+      "today": "Denmark"
+    },
+    "NRW": {
+      "name": "Norway",
+      "icon": "",
+      "blurb": "Capital: Kristiania.",
+      "today": "Norway"
+    },
+    "SWD": {
+      "name": "Sweden",
+      "icon": "",
+      "blurb": "Capital: Stockholm.",
+      "today": "Sweden"
+    },
+    "FNL": {
+      "name": "Grand Duchy of Finland",
+      "icon": "",
+      "blurb": "Capital: Helsingfors.",
+      "today": "Finland"
+    },
+    "RSE": {
+      "name": "Russian Empire",
+      "icon": "",
+      "blurb": "Capital: St Petersburg.",
+      "today": "Russia, the Baltic states, Belarus, Ukraine and Moldova"
+    },
+    "CPL": {
+      "name": "Congress Poland",
+      "icon": "",
+      "blurb": "Capital: Warsaw.",
+      "today": "Central and eastern Poland"
+    },
+    "ROM": {
+      "name": "Romania",
+      "icon": "",
+      "blurb": "Capital: Bucharest.",
+      "today": "Wallachia, Moldavia and Dobruja"
+    },
+    "BUL": {
+      "name": "Bulgaria",
+      "icon": "",
+      "blurb": "Capital: Sofia.",
+      "today": "Bulgaria"
+    },
+    "SER": {
+      "name": "Serbia",
+      "icon": "",
+      "blurb": "Capital: Belgrade.",
+      "today": "Serbia, Kosovo and North Macedonia"
+    },
+    "MTG": {
+      "name": "Montenegro",
+      "icon": "",
+      "blurb": "Capital: Cetinje.",
+      "today": "Montenegro"
+    },
+    "ALN": {
+      "name": "Albania",
+      "icon": "",
+      "blurb": "Capital: Durrës.",
+      "today": "Albania"
+    },
+    "GRE": {
+      "name": "Greece",
+      "icon": "",
+      "blurb": "Capital: Athens.",
+      "today": "Greece"
+    },
+    "OTT": {
+      "name": "Ottoman Empire",
+      "icon": "",
+      "blurb": "Capital: Constantinople.",
+      "today": "Turkey and the Middle East"
+    },
+    "$ATL": {
+      "name": "Atlantic Ocean",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$NSE": {
+      "name": "North Sea",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$BAL": {
+      "name": "Baltic Sea",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$MED": {
+      "name": "Mediterranean Sea",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$ADR": {
+      "name": "Adriatic Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$BLK": {
+      "name": "Black Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$DAN": {
+      "name": "Danube",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$ORX": {
+      "name": "Orient Express",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$NRD": {
+      "name": "Nord Express",
+      "icon": "",
+      "blurb": "Links 4 places."
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "deck": "hadrianswall",
+  "title": "Hadrian's Wall",
+  "tiles": {
+    "SEG": {
+      "name": "Segedunum",
+      "icon": "🏰",
+      "blurb": "The fort at the eastern end of the Wall, by the Tyne. The stretch from Newcastle to Wallsend was added a few years after the Wall was begun.",
+      "today": "Wallsend, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "ARB": {
+      "name": "Arbeia supply base",
+      "icon": "📦",
+      "blurb": "A fort at the mouth of the Tyne, later rebuilt as a supply base full of granaries.",
+      "today": "South Shields, England",
+      "src": "Breeze, Handbook to the Roman Wall",
+      "debated": "Its Hadrianic fort is uncertain; the granaries came in the 200s."
+    },
+    "PAE": {
+      "name": "Pons Aelius",
+      "icon": "🌉",
+      "blurb": "A bridge over the Tyne named for Hadrian's family, Aelius. A fort came later.",
+      "today": "Newcastle upon Tyne, England",
+      "src": "RIB 1319–1320"
+    },
+    "CON": {
+      "name": "Condercum",
+      "icon": "🏰",
+      "blurb": "A fort on a hill west of the bridge, with a small temple to a local god, Antenociticus.",
+      "today": "Benwell, Newcastle, England",
+      "src": "RIB 1327–1330"
+    },
+    "VDB": {
+      "name": "Vindobala",
+      "icon": "🏰",
+      "blurb": "A fort on the Wall west of Newcastle.",
+      "today": "Rudchester, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "HDN": {
+      "name": "Haddon's Hill milecastle",
+      "icon": "🧱",
+      "blurb": "Here the Wall's broad stone foundation still stands several courses high.",
+      "today": "Heddon-on-the-Wall, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "ONN": {
+      "name": "Onnum",
+      "icon": "🏰",
+      "blurb": "A cavalry fort where the road north, Dere Street, crossed the Wall.",
+      "today": "Halton Chesters, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "COR": {
+      "name": "Coria supply town",
+      "icon": "🏘️",
+      "blurb": "A base on the Stanegate road behind the Wall, growing into a town of workshops and granaries.",
+      "today": "Corbridge, England",
+      "src": "Bishop & Dore, Corbridge"
+    },
+    "CIL": {
+      "name": "Cilurnum",
+      "icon": "🐎",
+      "blurb": "A cavalry fort by the North Tyne, with a fine bath house.",
+      "today": "Chesters, England",
+      "src": "RIB 1460–1465"
+    },
+    "BRG": {
+      "name": "The bridge abutment",
+      "icon": "🌉",
+      "blurb": "The Wall crossed the North Tyne on a bridge; its stone abutment survives.",
+      "today": "Chesters, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "BRC": {
+      "name": "Brocolitia",
+      "icon": "🏰",
+      "blurb": "A fort added a little later, in the 130s.",
+      "today": "Carrawburgh, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "MIT": {
+      "name": "The temple of Mithras",
+      "icon": "🛕",
+      "blurb": "A small temple of the soldiers' god Mithras, built about a century after the Wall.",
+      "today": "Carrawburgh, England",
+      "src": "Richmond & Gillam, Archaeologia Aeliana 1951"
+    },
+    "COV": {
+      "name": "Coventina's Well",
+      "icon": "💧",
+      "blurb": "A spring sacred to the goddess Coventina. Thousands of coins were thrown in.",
+      "today": "Carrawburgh, England",
+      "src": "RIB 1522–1535"
+    },
+    "LMT": {
+      "name": "Limestone Corner",
+      "icon": "🪨",
+      "blurb": "The builders gave up cutting the ditch through the hard rock here; the boulders still lie where they left them.",
+      "today": "Near Carrawburgh, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "VER": {
+      "name": "Vercovicium",
+      "icon": "🏰",
+      "blurb": "A fort on the crags, the best preserved, with a hospital and flushing latrines.",
+      "today": "Housesteads, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "VND": {
+      "name": "Vindolanda",
+      "icon": "🏘️",
+      "blurb": "A fort on the Stanegate road, older than the Wall, rebuilt many times.",
+      "today": "Chesterholm, England",
+      "src": "Birley, Vindolanda"
+    },
+    "TAB": {
+      "name": "The writing tablets",
+      "icon": "📜",
+      "blurb": "Wooden letters from the fort: a birthday invitation from Claudia Severa, a request for warm socks and a moan about the roads.",
+      "today": "Chesterholm, England",
+      "src": "Tab. Vindol. II 291, 343",
+      "debated": "Most of the tablets date from just before the Wall, about 90–120."
+    },
+    "SYC": {
+      "name": "Sycamore Gap",
+      "icon": "🌳",
+      "blurb": "A dip in the crags. The famous tree there, felled in 2023, grew 1,700 years later.",
+      "today": "Northumberland, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "STL": {
+      "name": "Steel Rigg",
+      "icon": "⛰️",
+      "blurb": "The Wall rides the dolerite cliffs of the Whin Sill.",
+      "today": "Northumberland, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "AES": {
+      "name": "Aesica",
+      "icon": "🏰",
+      "blurb": "A fort fed by a winding aqueduct six miles long.",
+      "today": "Great Chesters, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "MAG": {
+      "name": "Magnis",
+      "icon": "🏰",
+      "blurb": "A fort on the Stanegate just behind the Wall, garrisoned by Syrian archers.",
+      "today": "Carvoran, England",
+      "src": "RIB 1778–1830"
+    },
+    "THR": {
+      "name": "Thirlwall gap",
+      "icon": "🧱",
+      "blurb": "The gap the Wall crosses where the Tipalt burn breaks the crags.",
+      "today": "Thirlwall, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "BAN": {
+      "name": "Banna",
+      "icon": "🏰",
+      "blurb": "A fort on a spur over the Irthing.",
+      "today": "Birdoswald, England",
+      "src": "Wilmott, Birdoswald"
+    },
+    "WLW": {
+      "name": "Willowford bridge",
+      "icon": "🌉",
+      "blurb": "The Wall crossed the Irthing on a bridge, later rebuilt to carry a road.",
+      "today": "Gilsland, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "TRF": {
+      "name": "The turf wall",
+      "icon": "🟩",
+      "blurb": "West of the Irthing the Wall was first built of turf and timber, rebuilt in stone later.",
+      "today": "Cumbria, England",
+      "src": "Breeze & Dobson, Hadrian's Wall"
+    },
+    "CAM": {
+      "name": "Camboglanna",
+      "icon": "🏰",
+      "blurb": "A fort set just behind the Wall.",
+      "today": "Castlesteads, England",
+      "src": "Breeze, Handbook to the Roman Wall",
+      "debated": "The name Camboglanna was long given to Birdoswald; most now put it here."
+    },
+    "UXE": {
+      "name": "Uxelodunum",
+      "icon": "🐎",
+      "blurb": "The largest fort on the Wall, for a cavalry unit of 1,000.",
+      "today": "Stanwix, Carlisle, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "LUG": {
+      "name": "Luguvalium",
+      "icon": "🏘️",
+      "blurb": "A fort and town older than the Wall, at the western end of the Stanegate.",
+      "today": "Carlisle, England",
+      "src": "Tab. Luguval.; Breeze, Handbook to the Roman Wall"
+    },
+    "ABA": {
+      "name": "Aballava",
+      "icon": "🏰",
+      "blurb": "A fort on the marshes of the Solway.",
+      "today": "Burgh by Sands, England",
+      "src": "RIB 2041–2042"
+    },
+    "COG": {
+      "name": "Coggabata",
+      "icon": "🏰",
+      "blurb": "A small fort on the Solway shore.",
+      "today": "Drumburgh, England",
+      "src": "Breeze, Handbook to the Roman Wall",
+      "debated": "The name is uncertain; Congavata is also proposed."
+    },
+    "MAI": {
+      "name": "Maia",
+      "icon": "🏰",
+      "blurb": "The fort at the western end of the Wall.",
+      "today": "Bowness-on-Solway, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "BOW": {
+      "name": "Bowness on the Solway",
+      "icon": "🌊",
+      "blurb": "The Wall ended at the Solway, but towers and fortlets went on down the Cumbrian coast.",
+      "today": "Bowness-on-Solway, England",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "MLC": {
+      "name": "A milecastle",
+      "icon": "🧱",
+      "blurb": "A small fort with a gate through the Wall every Roman mile.",
+      "src": "Breeze & Dobson, Hadrian's Wall"
+    },
+    "TUR": {
+      "name": "A turret",
+      "icon": "🗼",
+      "blurb": "Two towers between each pair of milecastles kept watch.",
+      "src": "Breeze & Dobson, Hadrian's Wall"
+    },
+    "VAL": {
+      "name": "The Vallum",
+      "icon": "🕳️",
+      "blurb": "A great ditch with mounds behind the Wall marked the military zone.",
+      "src": "Breeze & Dobson, Hadrian's Wall"
+    },
+    "$MIL": {
+      "name": "The Military Way",
+      "icon": "🛣️",
+      "blurb": "A road behind the Wall linked the forts, built later in the century. In 122 traffic used the Stanegate.",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "$CRT": {
+      "name": "Supply carts",
+      "icon": "🛞",
+      "blurb": "Carts carried grain and stone. One Vindolanda letter complains the roads were too bad to move goods.",
+      "src": "Tab. Vindol. II 343"
+    },
+    "~FOG": {
+      "name": "Sea fret over the Tyne",
+      "icon": "🌫️",
+      "blurb": "A cold sea fog rolling up the Tyne. It locks day 1 until the next turn of whoever drew it.",
+      "src": "Breeze, Handbook to the Roman Wall"
+    },
+    "~GAL": {
+      "name": "A gale on the crags",
+      "icon": "💨",
+      "blurb": "Wind tearing across the crags of the Whin Sill. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Breeze, Handbook to the Roman Wall"
+    }
+  }
+}

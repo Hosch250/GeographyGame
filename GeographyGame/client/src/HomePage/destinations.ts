@@ -8,7 +8,7 @@ export type Destination = {
   id: string;
   tileSet: number;
   name: string;
-  kind: "Country" | "City" | "Trail" | "Journey";
+  kind: "Country" | "City" | "Trail" | "Journey" | "Empire";
   /** City and country decks: ISO 3166 alpha-3 code of the country the deck is in (DestinationDecks.cs). */
   country?: string;
   region: number;
@@ -20,6 +20,11 @@ export type Destination = {
   days?: number;
   /** Six of its best-known places, icon first, for the lobby's preview; the first icon stands for the deck. */
   highlights: [icon: string, name: string][];
+  /**
+   * History decks (design/historical-geography.md): the year the deck is set in, negative for BC. Their guidebook
+   * entries are history text (tools/decks/then-facts.mjs), and they sit in the Grand Tour's past, not with today's decks.
+   */
+  year?: number;
 };
 
 export const DESTINATIONS: Destination[] = [
@@ -4583,7 +4588,69 @@ export const DESTINATIONS: Destination[] = [
       ["🏰", "Golestan Palace"],
     ],
   },
+  {
+    id: "hannibal",
+    tileSet: 246,
+    name: "Hannibal's march",
+    kind: "Trail",
+    region: 2,
+    blurb: "Carthago Nova over the Pyrenees and the Alps to the Trebia",
+    places: 49,
+    fullDays: 0,
+    days: 6,
+    year: -218,
+    highlights: [
+      ["🐘", "The elephant rafts"],
+      ["🏔️", "The summit"],
+      ["🛶", "Crossing the Rhodanus"],
+      ["⚔️", "Ambush in the gorge"],
+      ["🏰", "Saguntum"],
+      ["❄️", "The Trebia"],
+    ],
+  },
+  {
+    id: "pompeii",
+    tileSet: 247,
+    name: "Pompeii",
+    kind: "City",
+    country: "ITA",
+    region: 2,
+    blurb: "The Forum, the baths, the theatres and the amphitheatre, the year Vesuvius buried them",
+    places: 59,
+    fullDays: 2,
+    year: 79,
+    highlights: [
+      ["🏺", "The Forum"],
+      ["🏟️", "Games at the Amphitheatre"],
+      ["🐐", "House of the Faun"],
+      ["🍇", "Villa of the Mysteries"],
+      ["♨️", "Stabian Baths"],
+      ["⛰️", "Up Vesuvius"],
+    ],
+  },
+  {
+    id: "romanempire",
+    tileSet: 248,
+    name: "Roman Empire",
+    kind: "Empire",
+    region: 2,
+    blurb: "Its widest extent under Trajan: 46 provinces from Britannia to Mesopotamia",
+    places: 53,
+    fullDays: 0,
+    year: 117,
+    highlights: [
+      ["🦅", "Italia"],
+      ["🛡️", "Britannia"],
+      ["🐪", "Aegyptus"],
+      ["⛰️", "Dacia"],
+      ["🏛️", "Achaea"],
+      ["🌊", "Mare Internum"],
+    ],
+  },
 ];
+
+/** A history deck's year: "218 BC", "AD 79", "1453". */
+export const yearText = (year: number) => (year < 0 ? `${-year} BC` : year < 1000 ? `AD ${year}` : `${year}`);
 
 export const destinationColor = (d: Destination) =>
   REGIONS.find((r) => r.tileSet === d.region)?.color ?? "var(--line)";

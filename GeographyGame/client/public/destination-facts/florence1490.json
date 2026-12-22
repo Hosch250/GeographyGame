@@ -1,0 +1,399 @@
+{
+  "deck": "florence1490",
+  "title": "Florence",
+  "tiles": {
+    "DUO": {
+      "name": "Brunelleschi's dome",
+      "icon": "⛪",
+      "blurb": "Brunelleschi's brick dome, finished in 1436, the largest in the world, built without a wooden frame beneath it.",
+      "at": [
+        43.7731,
+        11.256
+      ]
+    },
+    "BAP": {
+      "name": "The Baptistery doors",
+      "icon": "🚪",
+      "blurb": "Ghiberti's gilded bronze doors, which Michelangelo is said to have called the Gates of Paradise.",
+      "at": [
+        43.7731,
+        11.255
+      ]
+    },
+    "CAM": {
+      "name": "Giotto's bell tower",
+      "icon": "🔔",
+      "blurb": "The marble bell tower designed by Giotto, finished in 1359.",
+      "at": [
+        43.7727,
+        11.2555
+      ]
+    },
+    "OPR": {
+      "name": "The cathedral workshop",
+      "icon": "🛠️",
+      "blurb": "The Opera del Duomo, the cathedral's works office. Michelangelo would carve the David in its yard from 1501.",
+      "at": [
+        43.7733,
+        11.2575
+      ]
+    },
+    "SAV": {
+      "name": "Savonarola preaching",
+      "icon": "🔥",
+      "blurb": "The friar Girolamo Savonarola began preaching in Florence in 1490, at San Marco, warning of God's judgment on the city.",
+      "at": [
+        43.7785,
+        11.259
+      ]
+    },
+    "PVE": {
+      "name": "The Palazzo Vecchio",
+      "icon": "🏰",
+      "blurb": "The Palazzo della Signoria, the fortress-like seat of the city government.",
+      "at": [
+        43.7694,
+        11.2563
+      ]
+    },
+    "LOG": {
+      "name": "The Loggia dei Lanzi",
+      "icon": "🏛️",
+      "blurb": "The open arcade beside the palace, built for public ceremonies.",
+      "at": [
+        43.7692,
+        11.2557
+      ]
+    },
+    "SIG": {
+      "name": "The Piazza della Signoria",
+      "icon": "🏛️",
+      "blurb": "The main civic square, where citizens were summoned by the palace bell.",
+      "at": [
+        43.7696,
+        11.2558
+      ]
+    },
+    "ORS": {
+      "name": "Orsanmichele",
+      "icon": "🗽",
+      "blurb": "The guilds' church and grain store, with statues of their patron saints by Donatello, Ghiberti and Verrocchio.",
+      "at": [
+        43.7706,
+        11.2547
+      ]
+    },
+    "MKT": {
+      "name": "The Mercato Vecchio",
+      "icon": "🧺",
+      "blurb": "The old market on the site of the Roman forum, cleared away in the 1800s.",
+      "at": [
+        43.7714,
+        11.2541
+      ]
+    },
+    "WOL": {
+      "name": "The wool guild hall",
+      "icon": "🧶",
+      "blurb": "The hall of the wool guild, the richest in the city, which ran the cathedral works.",
+      "at": [
+        43.7709,
+        11.2543
+      ]
+    },
+    "PMR": {
+      "name": "The Medici palace",
+      "icon": "🏛️",
+      "blurb": "The Medici family palace on the Via Larga, built by Michelozzo for Cosimo.",
+      "at": [
+        43.7752,
+        11.256
+      ]
+    },
+    "LOR": {
+      "name": "Lorenzo's court",
+      "icon": "👑",
+      "blurb": "Lorenzo the Magnificent, ruler of Florence in all but name, gathered poets, scholars and artists around him. He died in 1492.",
+      "at": [
+        43.7753,
+        11.2557
+      ]
+    },
+    "MGI": {
+      "name": "The Magi chapel",
+      "icon": "🐎",
+      "blurb": "Benozzo Gozzoli's fresco of the Magi's procession in the palace chapel, with Medici faces among the riders.",
+      "at": [
+        43.7751,
+        11.2561
+      ]
+    },
+    "SLO": {
+      "name": "San Lorenzo",
+      "icon": "⛪",
+      "blurb": "The Medici parish church, rebuilt by Brunelleschi.",
+      "at": [
+        43.7747,
+        11.254
+      ]
+    },
+    "GDN": {
+      "name": "The sculpture garden at San Marco",
+      "icon": "🗿",
+      "blurb": "Lorenzo's garden of ancient statues near San Marco, where the teenage Michelangelo learned to carve.",
+      "at": [
+        43.778,
+        11.26
+      ]
+    },
+    "SMK": {
+      "name": "Fra Angelico's cells at San Marco",
+      "icon": "🙏",
+      "blurb": "The friars' cells at San Marco, each painted with a fresco by Fra Angelico.",
+      "at": [
+        43.7785,
+        11.2592
+      ]
+    },
+    "VER": {
+      "name": "Verrocchio's workshop",
+      "icon": "🔨",
+      "blurb": "Verrocchio's workshop trained Leonardo da Vinci. Verrocchio died in 1488 and his pupil Lorenzo di Credi carried on.",
+      "at": [
+        43.77,
+        11.262
+      ]
+    },
+    "BOT": {
+      "name": "Botticelli's studio",
+      "icon": "🎨",
+      "blurb": "Botticelli, painter of the Primavera and the Birth of Venus, worked near Ognissanti.",
+      "at": [
+        43.772,
+        11.247
+      ]
+    },
+    "GHR": {
+      "name": "Ghirlandaio's frescoes",
+      "icon": "🖌️",
+      "blurb": "Domenico Ghirlandaio, Michelangelo's first teacher, finished his frescoes in the Tornabuoni chapel in 1490.",
+      "at": [
+        43.7746,
+        11.2493
+      ]
+    },
+    "BRA": {
+      "name": "Brancacci Chapel",
+      "icon": "🖼️",
+      "blurb": "Masaccio's frescoes in the Carmine, which taught a century of painters how to show bodies and space.",
+      "at": [
+        43.768,
+        11.2435
+      ]
+    },
+    "SNV": {
+      "name": "Santa Maria Novella",
+      "icon": "⛪",
+      "blurb": "The Dominicans' great church, with Masaccio's Trinity on its wall.",
+      "at": [
+        43.7745,
+        11.2494
+      ]
+    },
+    "SCR": {
+      "name": "Santa Croce",
+      "icon": "⛪",
+      "blurb": "The Franciscans' church, its chapels painted by Giotto.",
+      "at": [
+        43.7686,
+        11.2622
+      ]
+    },
+    "PVC": {
+      "name": "The Ponte Vecchio butchers",
+      "icon": "🥩",
+      "blurb": "Butchers and tanners kept shops on the bridge. They were replaced by goldsmiths in 1593.",
+      "at": [
+        43.768,
+        11.2531
+      ]
+    },
+    "BNK": {
+      "name": "A Medici bank counter",
+      "icon": "🪙",
+      "blurb": "The Medici bank had branches across Europe, but by 1490 it was in decline.",
+      "at": [
+        43.7712,
+        11.253
+      ]
+    },
+    "STR": {
+      "name": "The Strozzi palace going up",
+      "icon": "🏗️",
+      "blurb": "The banker Filippo Strozzi began his huge palace in 1489, outdoing the Medici's.",
+      "at": [
+        43.7712,
+        11.2519
+      ]
+    },
+    "OLT": {
+      "name": "The Oltrarno",
+      "icon": "🏘️",
+      "blurb": "The quarter across the Arno, home to craftsmen and some of the great families.",
+      "at": [
+        43.766,
+        11.248
+      ]
+    },
+    "PIT": {
+      "name": "The Pitti palace",
+      "icon": "🏛️",
+      "blurb": "Luca Pitti's palace, still a single block. The Medici bought and enlarged it in the 1500s.",
+      "at": [
+        43.7651,
+        11.25
+      ]
+    },
+    "DYE": {
+      "name": "The dyers by the river",
+      "icon": "🧪",
+      "blurb": "Dyers used the river water to colour cloth, on the street still called Corso dei Tintori.",
+      "at": [
+        43.767,
+        11.26
+      ]
+    },
+    "CAL": {
+      "name": "Calcio in Piazza Santa Croce",
+      "icon": "⚽",
+      "blurb": "Calcio, a rough team game of kicking and carrying a ball, played in the city's squares.",
+      "at": [
+        43.7685,
+        11.2615
+      ]
+    },
+    "PAL": {
+      "name": "The palio of San Giovanni",
+      "icon": "🏇",
+      "blurb": "The horse race on the feast of John the Baptist, the city's patron, each June.",
+      "at": [
+        43.772,
+        11.256
+      ]
+    },
+    "CNS": {
+      "name": "Carnival songs",
+      "icon": "🎶",
+      "blurb": "Lorenzo himself wrote songs for the carnival floats: 'How fair is youth, that flies so fast.'",
+      "at": [
+        43.77,
+        11.256
+      ]
+    },
+    "ACA": {
+      "name": "The Platonic Academy",
+      "icon": "📖",
+      "blurb": "Marsilio Ficino and his circle translated and discussed Plato, under Medici patronage.",
+      "at": [
+        43.7754,
+        11.2563
+      ]
+    },
+    "TAV": {
+      "name": "A wine shop",
+      "icon": "🍷",
+      "blurb": "Chianti wine sold through a little window in a palace wall.",
+      "at": [
+        43.7705,
+        11.255
+      ]
+    },
+    "FIE": {
+      "name": "Fiesole",
+      "icon": "⛰️",
+      "blurb": "The Etruscan hill town above Florence, with Medici villas on its slopes.",
+      "at": [
+        43.806,
+        11.293
+      ]
+    },
+    "CAG": {
+      "name": "Careggi villa",
+      "icon": "🏡",
+      "blurb": "The Medici villa at Careggi, where Cosimo and Lorenzo both died.",
+      "at": [
+        43.808,
+        11.249
+      ]
+    },
+    "POG": {
+      "name": "Poggio a Caiano",
+      "icon": "🏡",
+      "blurb": "Lorenzo's new villa at Poggio a Caiano, designed by Giuliano da Sangallo and then being built.",
+      "at": [
+        43.815,
+        11.056
+      ]
+    },
+    "PRA": {
+      "name": "Prato",
+      "icon": "🧵",
+      "blurb": "The wool town of Prato, once home of the merchant Francesco Datini.",
+      "at": [
+        43.88,
+        11.097
+      ]
+    },
+    "SIE": {
+      "name": "Siena",
+      "icon": "🏰",
+      "blurb": "Florence's old rival to the south, with its shell-shaped square and striped cathedral.",
+      "at": [
+        43.3186,
+        11.3306
+      ]
+    },
+    "PIS": {
+      "name": "Pisa",
+      "icon": "🗼",
+      "blurb": "Florence ruled Pisa from 1406, gaining its port and its leaning tower.",
+      "at": [
+        43.723,
+        10.3966
+      ]
+    },
+    "VAL": {
+      "name": "Vallombrosa",
+      "icon": "🌲",
+      "blurb": "The forest abbey of Vallombrosa in the hills east of the city.",
+      "at": [
+        43.733,
+        11.556
+      ]
+    },
+    "CHI": {
+      "name": "The Chianti hills",
+      "icon": "🍇",
+      "blurb": "Vineyards and castles between Florence and Siena.",
+      "at": [
+        43.47,
+        11.32
+      ]
+    },
+    "$MUL": {
+      "name": "A mule",
+      "icon": "🫏",
+      "blurb": "Mules carried goods over the Apennine passes."
+    },
+    "$BRG": {
+      "name": "An Arno barge",
+      "icon": "⛵",
+      "blurb": "Barges took goods down the Arno towards Pisa and the sea."
+    },
+    "$CRG": {
+      "name": "A carriage",
+      "icon": "🐎",
+      "blurb": "A carriage on the roads out of the city gates."
+    }
+  }
+}

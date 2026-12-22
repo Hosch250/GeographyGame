@@ -1,0 +1,390 @@
+{
+  "deck": "amarna1340",
+  "title": "Amarna",
+  "tiles": {
+    "GAT": {
+      "name": "The Great Aten Temple",
+      "icon": "☀️",
+      "blurb": "Akhenaten's great open-air temple to the sun disc, the Aten, about 800 metres long and roofless so the sun could reach the god.",
+      "at": [
+        27.66,
+        30.902
+      ]
+    },
+    "ALT": {
+      "name": "Hundreds of offering tables",
+      "icon": "🍞",
+      "blurb": "Hundreds of mudbrick offering tables were piled with food and flowers.",
+      "at": [
+        27.6602,
+        30.9025
+      ]
+    },
+    "SAT": {
+      "name": "The Small Aten Temple",
+      "icon": "🛕",
+      "blurb": "A smaller temple beside the King's House, aligned on the sunrise.",
+      "at": [
+        27.651,
+        30.901
+      ]
+    },
+    "HYM": {
+      "name": "The Great Hymn to the Aten",
+      "icon": "📜",
+      "blurb": "'How many are your deeds, though hidden from sight, O sole god': the hymn carved in the tomb of the courtier Ay.",
+      "at": [
+        27.6512,
+        30.9012
+      ]
+    },
+    "SUN": {
+      "name": "Worship in the open sun",
+      "icon": "🌞",
+      "blurb": "Only the king and his family could approach the Aten directly; everyone else worshipped them.",
+      "at": [
+        27.6601,
+        30.903
+      ]
+    },
+    "GPL": {
+      "name": "The Great Palace",
+      "icon": "🏛️",
+      "blurb": "The state palace by the river, for ceremonies and receptions.",
+      "at": [
+        27.65,
+        30.898
+      ]
+    },
+    "WAP": {
+      "name": "The Window of Appearance",
+      "icon": "🪟",
+      "blurb": "A balcony from which Akhenaten and Nefertiti threw gold collars to favoured officials.",
+      "at": [
+        27.6505,
+        30.9005
+      ]
+    },
+    "KNG": {
+      "name": "The King's House",
+      "icon": "🏠",
+      "blurb": "The king's working palace, across the road from the Great Palace.",
+      "at": [
+        27.6505,
+        30.9008
+      ]
+    },
+    "BRG": {
+      "name": "The bridge over the royal road",
+      "icon": "🌉",
+      "blurb": "A bridge over the royal road joined the two palaces.",
+      "at": [
+        27.6505,
+        30.8995
+      ]
+    },
+    "PNT": {
+      "name": "Painted floors of marsh birds",
+      "icon": "🦆",
+      "blurb": "Painted floors of pools, fish and birds rising from papyrus.",
+      "at": [
+        27.6498,
+        30.8975
+      ]
+    },
+    "RRD": {
+      "name": "The royal road chariot ride",
+      "icon": "🏹",
+      "blurb": "The royal family rode daily in chariots along the main road, as the tomb paintings show.",
+      "at": [
+        27.655,
+        30.9
+      ]
+    },
+    "LTR": {
+      "name": "The Amarna letters",
+      "icon": "📜",
+      "blurb": "Some 380 clay tablets in Akkadian, letters between Egypt and the kings of Babylon, Mitanni, Hatti and Canaan.",
+      "at": [
+        27.6491,
+        30.9016
+      ]
+    },
+    "ARC": {
+      "name": "The Records Office",
+      "icon": "🗄️",
+      "blurb": "The 'Place of the Letters of Pharaoh', where the tablets were found in 1887.",
+      "at": [
+        27.649,
+        30.9015
+      ]
+    },
+    "SCR": {
+      "name": "Scribes reading cuneiform",
+      "icon": "✍️",
+      "blurb": "Egyptian scribes learned Babylonian cuneiform, the diplomatic language of the age.",
+      "at": [
+        27.6489,
+        30.9014
+      ]
+    },
+    "ENV": {
+      "name": "Envoys from Babylon and Mitanni",
+      "icon": "🤝",
+      "blurb": "The great kings called each other brother and haggled over gold and marriages.",
+      "at": [
+        27.6495,
+        30.901
+      ]
+    },
+    "GFT": {
+      "name": "Tribute from Nubia",
+      "icon": "🎁",
+      "blurb": "In Akhenaten's year 12 foreign peoples brought tribute in a great ceremony.",
+      "at": [
+        27.648,
+        30.902
+      ]
+    },
+    "THT": {
+      "name": "Thutmose's workshop",
+      "icon": "🔨",
+      "blurb": "The workshop of the sculptor Thutmose, found in 1912 full of unfinished heads.",
+      "at": [
+        27.636,
+        30.897
+      ]
+    },
+    "NEF": {
+      "name": "The bust of Nefertiti",
+      "icon": "👑",
+      "blurb": "The painted limestone bust of Queen Nefertiti, a model left behind in the workshop.",
+      "at": [
+        27.6361,
+        30.8971
+      ]
+    },
+    "VLL": {
+      "name": "The villas",
+      "icon": "🏡",
+      "blurb": "Officials' houses with halls, stairs to the roof, granaries and shrines.",
+      "at": [
+        27.638,
+        30.896
+      ]
+    },
+    "GRD": {
+      "name": "Villa gardens and wells",
+      "icon": "🌳",
+      "blurb": "Walled gardens with trees and wells.",
+      "at": [
+        27.6375,
+        30.8965
+      ]
+    },
+    "NKH": {
+      "name": "The vizier Nakht's house",
+      "icon": "🏠",
+      "blurb": "The large house of the vizier Nakht.",
+      "at": [
+        27.639,
+        30.895
+      ]
+    },
+    "GLS": {
+      "name": "Glass and faience works",
+      "icon": "🫙",
+      "blurb": "Workshops made glass and blue faience.",
+      "at": [
+        27.64,
+        30.894
+      ]
+    },
+    "NPL": {
+      "name": "The North Palace",
+      "icon": "🏛️",
+      "blurb": "A palace with a garden court and painted bird room.",
+      "at": [
+        27.678,
+        30.904
+      ]
+    },
+    "NRP": {
+      "name": "The North Riverside Palace",
+      "icon": "🏰",
+      "blurb": "A walled palace at the city's north end, probably where the royal family actually lived.",
+      "at": [
+        27.69,
+        30.9
+      ]
+    },
+    "ZOO": {
+      "name": "The animal courts",
+      "icon": "🐂",
+      "blurb": "Courts with mangers and animal carvings, perhaps for sacred animals.",
+      "at": [
+        27.6782,
+        30.9042
+      ]
+    },
+    "MRT": {
+      "name": "The Maru-Aten",
+      "icon": "🌿",
+      "blurb": "A garden temple with pools south of the city, the 'viewing place of the Aten'.",
+      "at": [
+        27.615,
+        30.895
+      ]
+    },
+    "LAK": {
+      "name": "The pleasure lake",
+      "icon": "🌊",
+      "blurb": "The Maru-Aten's lake, with islands and kiosks.",
+      "at": [
+        27.6152,
+        30.8952
+      ]
+    },
+    "WKV": {
+      "name": "The workmen's village",
+      "icon": "🏘️",
+      "blurb": "A walled village for the men who cut the tombs.",
+      "at": [
+        27.647,
+        30.923
+      ]
+    },
+    "STV": {
+      "name": "The stone village",
+      "icon": "🏘️",
+      "blurb": "A small settlement of stone huts on the road to the tombs.",
+      "at": [
+        27.655,
+        30.93
+      ]
+    },
+    "STL": {
+      "name": "The boundary stelae",
+      "icon": "🪨",
+      "blurb": "Stelae cut into the cliffs marked the city's limits, with Akhenaten's vow never to leave them.",
+      "at": [
+        27.63,
+        30.96
+      ]
+    },
+    "TMB": {
+      "name": "The nobles' tombs",
+      "icon": "⚰️",
+      "blurb": "Tombs cut in the eastern cliffs, painted with the life of the city.",
+      "at": [
+        27.635,
+        30.935
+      ]
+    },
+    "RYT": {
+      "name": "The Royal Tomb wadi",
+      "icon": "⚰️",
+      "blurb": "The royal tomb, deep in a desert valley.",
+      "at": [
+        27.62,
+        31
+      ]
+    },
+    "QRY": {
+      "name": "The talatat quarries",
+      "icon": "🪨",
+      "blurb": "Small standard blocks, talatat, made building fast.",
+      "at": [
+        27.67,
+        30.94
+      ]
+    },
+    "HRM": {
+      "name": "Hermopolis",
+      "icon": "🏛️",
+      "blurb": "The old city of Thoth across the river.",
+      "at": [
+        27.781,
+        30.803
+      ]
+    },
+    "NIL": {
+      "name": "Sailing the Nile",
+      "icon": "⛵",
+      "blurb": "The Nile, the city's road.",
+      "at": [
+        27.65,
+        30.89
+      ]
+    },
+    "HAT": {
+      "name": "The Hatnub alabaster quarries",
+      "icon": "🪨",
+      "blurb": "The alabaster quarries in the desert.",
+      "at": [
+        27.556,
+        31.017
+      ]
+    },
+    "BNH": {
+      "name": "Beni Hasan tombs",
+      "icon": "⚰️",
+      "blurb": "Painted tombs of provincial governors from 600 years before.",
+      "at": [
+        27.933,
+        30.882
+      ]
+    },
+    "DLT": {
+      "name": "The desert patrol road",
+      "icon": "🛡️",
+      "blurb": "Police patrolled desert roads around the city.",
+      "at": [
+        27.66,
+        30.95
+      ]
+    },
+    "TNA": {
+      "name": "Tuna el-Gebel stela",
+      "icon": "🪨",
+      "blurb": "A boundary stela on the west bank.",
+      "at": [
+        27.744,
+        30.739
+      ]
+    },
+    "FLD": {
+      "name": "The west bank fields",
+      "icon": "🌾",
+      "blurb": "Farmland across the river that fed the city.",
+      "at": [
+        27.65,
+        30.85
+      ]
+    },
+    "DSR": {
+      "name": "Desert hunting",
+      "icon": "🦌",
+      "blurb": "Hunting gazelle in the desert.",
+      "at": [
+        27.64,
+        30.98
+      ]
+    },
+    "$CHR": {
+      "name": "A chariot",
+      "icon": "🐎",
+      "blurb": "A chariot."
+    },
+    "$BOT": {
+      "name": "A Nile boat",
+      "icon": "⛵",
+      "blurb": "A Nile boat."
+    },
+    "$DNK": {
+      "name": "A donkey",
+      "icon": "🫏",
+      "blurb": "A donkey."
+    }
+  }
+}

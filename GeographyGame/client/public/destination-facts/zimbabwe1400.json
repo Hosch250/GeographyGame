@@ -1,0 +1,390 @@
+{
+  "deck": "zimbabwe1400",
+  "title": "Great Zimbabwe",
+  "tiles": {
+    "HLL": {
+      "name": "The Hill Complex",
+      "icon": "⛰️",
+      "blurb": "Stone walls built among the boulders on the hilltop, the oldest part of the city.",
+      "at": [
+        -20.273,
+        30.931
+      ]
+    },
+    "WEN": {
+      "name": "The Western Enclosure",
+      "icon": "🧱",
+      "blurb": "The largest walled space on the hill, perhaps where the king lived.",
+      "at": [
+        -20.2728,
+        30.9305
+      ]
+    },
+    "EEN": {
+      "name": "The Eastern Enclosure",
+      "icon": "🗿",
+      "blurb": "A ritual space with monoliths, where the stone birds were found.",
+      "at": [
+        -20.2732,
+        30.9318
+      ]
+    },
+    "BRD": {
+      "name": "The soapstone birds",
+      "icon": "🦅",
+      "blurb": "Soapstone birds on pillars, now the national symbol of Zimbabwe.",
+      "at": [
+        -20.2731,
+        30.9317
+      ]
+    },
+    "ECH": {
+      "name": "The echo cave",
+      "icon": "🕳️",
+      "blurb": "A cave whose echo carries a voice down to the valley.",
+      "at": [
+        -20.2729,
+        30.9312
+      ]
+    },
+    "ASC": {
+      "name": "The ancient ascent",
+      "icon": "🪜",
+      "blurb": "A steep, narrow stair up between boulders.",
+      "at": [
+        -20.2738,
+        30.9312
+      ]
+    },
+    "GEN": {
+      "name": "The Great Enclosure",
+      "icon": "🧱",
+      "blurb": "An oval wall 250 metres round and up to 11 metres high, of granite laid without mortar.",
+      "at": [
+        -20.278,
+        30.934
+      ]
+    },
+    "TWR": {
+      "name": "The conical tower",
+      "icon": "🗼",
+      "blurb": "A solid tower, perhaps like a grain bin, its meaning unknown.",
+      "at": [
+        -20.2782,
+        30.9343
+      ]
+    },
+    "PSG": {
+      "name": "The narrow passage",
+      "icon": "🚶",
+      "blurb": "A narrow passage between two high walls.",
+      "at": [
+        -20.2781,
+        30.9345
+      ]
+    },
+    "CHV": {
+      "name": "Chevron patterned walls",
+      "icon": "〰️",
+      "blurb": "A band of chevrons along the top of the great wall.",
+      "at": [
+        -20.2779,
+        30.9346
+      ]
+    },
+    "ROY": {
+      "name": "The royal wives' homes",
+      "icon": "🏠",
+      "blurb": "Some think the enclosure housed the king's wives; others, rituals.",
+      "at": [
+        -20.278,
+        30.9338
+      ]
+    },
+    "VLY": {
+      "name": "The valley ruins",
+      "icon": "🧱",
+      "blurb": "Smaller walled compounds in the valley below.",
+      "at": [
+        -20.2765,
+        30.933
+      ]
+    },
+    "DAG": {
+      "name": "Daga clay houses",
+      "icon": "🛖",
+      "blurb": "Round houses of daga, clay, with thatched roofs.",
+      "at": [
+        -20.2762,
+        30.9325
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "Up to 18,000 people may have lived here.",
+      "at": [
+        -20.2768,
+        30.9328
+      ]
+    },
+    "GRN": {
+      "name": "Grain bins",
+      "icon": "🌾",
+      "blurb": "Clay bins for millet and sorghum.",
+      "at": [
+        -20.276,
+        30.932
+      ]
+    },
+    "BER": {
+      "name": "Beer for the ancestors",
+      "icon": "🍺",
+      "blurb": "Sorghum beer brewed for the ancestors.",
+      "at": [
+        -20.2763,
+        30.9332
+      ]
+    },
+    "DRM": {
+      "name": "Mbira and drums",
+      "icon": "🥁",
+      "blurb": "Drums and the mbira, plucked iron keys.",
+      "at": [
+        -20.2766,
+        30.9335
+      ]
+    },
+    "GLD": {
+      "name": "Goldsmiths",
+      "icon": "🪙",
+      "blurb": "Gold beads and wire were worked here.",
+      "at": [
+        -20.277,
+        30.9322
+      ]
+    },
+    "IRN": {
+      "name": "Iron smelting",
+      "icon": "🔥",
+      "blurb": "Iron hoes and spears.",
+      "at": [
+        -20.2772,
+        30.9318
+      ]
+    },
+    "CPR": {
+      "name": "Copper wire",
+      "icon": "🧵",
+      "blurb": "Copper drawn into wire for bangles.",
+      "at": [
+        -20.2771,
+        30.932
+      ]
+    },
+    "SPN": {
+      "name": "Spindle whorls",
+      "icon": "🧶",
+      "blurb": "Spindle whorls show cotton was spun here.",
+      "at": [
+        -20.2769,
+        30.9324
+      ]
+    },
+    "STN": {
+      "name": "Dressing granite blocks",
+      "icon": "🪨",
+      "blurb": "Granite splits in sheets after fire; the blocks were dressed by hand.",
+      "at": [
+        -20.2775,
+        30.935
+      ]
+    },
+    "PRC": {
+      "name": "Chinese porcelain",
+      "icon": "🍶",
+      "blurb": "Chinese celadon and Persian pottery, found in the ruins.",
+      "at": [
+        -20.2729,
+        30.9308
+      ]
+    },
+    "BDS": {
+      "name": "Glass beads",
+      "icon": "📿",
+      "blurb": "Glass beads from the Indian Ocean.",
+      "at": [
+        -20.2767,
+        30.9326
+      ]
+    },
+    "CLT": {
+      "name": "Cloth from the coast",
+      "icon": "🧵",
+      "blurb": "Cloth brought up from Sofala on the coast.",
+      "at": [
+        -20.2768,
+        30.933
+      ]
+    },
+    "IVR": {
+      "name": "Ivory",
+      "icon": "🐘",
+      "blurb": "Ivory went down to the coast.",
+      "at": [
+        -20.277,
+        30.933
+      ]
+    },
+    "CTL": {
+      "name": "The king's cattle",
+      "icon": "🐄",
+      "blurb": "Cattle were the true wealth of the kings.",
+      "at": [
+        -20.28,
+        30.93
+      ]
+    },
+    "TRB": {
+      "name": "Tribute from the chiefs",
+      "icon": "🎁",
+      "blurb": "Lesser chiefs over a wide region sent tribute.",
+      "at": [
+        -20.2775,
+        30.9335
+      ]
+    },
+    "SPR": {
+      "name": "Spirit mediums",
+      "icon": "🔮",
+      "blurb": "Mediums spoke for the royal ancestors.",
+      "at": [
+        -20.2733,
+        30.9315
+      ]
+    },
+    "RAN": {
+      "name": "A rain ceremony",
+      "icon": "🌧️",
+      "blurb": "Kings were expected to bring the rain.",
+      "at": [
+        -20.2734,
+        30.9316
+      ]
+    },
+    "ANC": {
+      "name": "The ancestors' shrine",
+      "icon": "🕯️",
+      "blurb": "A shrine to the ancestors.",
+      "at": [
+        -20.2732,
+        30.9314
+      ]
+    },
+    "NGT": {
+      "name": "Night by the fire",
+      "icon": "🔥",
+      "blurb": "Stories by the fire.",
+      "at": [
+        -20.2764,
+        30.9328
+      ]
+    },
+    "VEW": {
+      "name": "The view from the hilltop",
+      "icon": "🏞️",
+      "blurb": "From the hill the king could see the Great Enclosure and valley below.",
+      "at": [
+        -20.273,
+        30.9312
+      ]
+    },
+    "MUT": {
+      "name": "Lake Mutirikwi's valley",
+      "icon": "🏞️",
+      "blurb": "The Mutirikwi river valley, flooded by a dam in 1960.",
+      "at": [
+        -20.23,
+        30.95
+      ]
+    },
+    "KYM": {
+      "name": "The Kyle hills",
+      "icon": "⛰️",
+      "blurb": "Granite hills around the city.",
+      "at": [
+        -20.24,
+        30.9
+      ]
+    },
+    "GMR": {
+      "name": "The goldfields",
+      "icon": "⛏️",
+      "blurb": "Gold was mined from shallow pits on the plateau.",
+      "at": [
+        -19.45,
+        29.8
+      ]
+    },
+    "SVE": {
+      "name": "The Save river",
+      "icon": "🏞️",
+      "blurb": "The river that led toward the coast.",
+      "at": [
+        -20.5,
+        32
+      ]
+    },
+    "MAP": {
+      "name": "Mapungubwe's old hill",
+      "icon": "⛰️",
+      "blurb": "The older kingdom on the Limpopo, abandoned around 1300.",
+      "at": [
+        -22.19,
+        29.24
+      ]
+    },
+    "CTP": {
+      "name": "The cattle posts",
+      "icon": "🐄",
+      "blurb": "Cattle moved between grazing lands with the seasons.",
+      "at": [
+        -20.35,
+        30.9
+      ]
+    },
+    "RCK": {
+      "name": "Rock art shelters",
+      "icon": "🎨",
+      "blurb": "Rock paintings made by San hunter-gatherers long before.",
+      "at": [
+        -20.3,
+        30.85
+      ]
+    },
+    "MTP": {
+      "name": "The Matopos hills",
+      "icon": "⛰️",
+      "blurb": "Balancing granite hills far to the west.",
+      "at": [
+        -20.55,
+        28.5
+      ]
+    },
+    "$PTR": {
+      "name": "A porter",
+      "icon": "🚶",
+      "blurb": "A porter."
+    },
+    "$CTL": {
+      "name": "Ox drovers",
+      "icon": "🐂",
+      "blurb": "Ox drovers."
+    },
+    "$CNO": {
+      "name": "A river canoe",
+      "icon": "🛶",
+      "blurb": "A river canoe."
+    }
+  }
+}

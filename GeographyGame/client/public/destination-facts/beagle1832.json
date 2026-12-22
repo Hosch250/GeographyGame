@@ -1,0 +1,334 @@
+{
+  "deck": "beagle1832",
+  "title": "The Beagle",
+  "tiles": {
+    "FOR": {
+      "name": "The rainforest",
+      "icon": "🌳",
+      "blurb": "Darwin's first tropical forest left him in wonder.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "BTL": {
+      "name": "Beetle collecting",
+      "icon": "🪲",
+      "blurb": "Beetles had been his passion at Cambridge; here he collected them by the hundred.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "BOT": {
+      "name": "The botanical garden",
+      "icon": "🌴",
+      "blurb": "The botanical garden.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "SLV": {
+      "name": "Darwin sees slavery",
+      "icon": "⛓️",
+      "blurb": "Darwin was horrified by slavery in Brazil and quarrelled with FitzRoy about it.",
+      "today": "Brazil",
+      "src": "Darwin, Journal of Researches, ch. 21"
+    },
+    "BTF": {
+      "name": "Botafogo cottage",
+      "icon": "🏠",
+      "blurb": "He lodged in a cottage at Botafogo for three months.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Beagle Diary"
+    },
+    "COR": {
+      "name": "Corcovado",
+      "icon": "⛰️",
+      "blurb": "He climbed the mountain over the city.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "SUG": {
+      "name": "Sugarloaf",
+      "icon": "⛰️",
+      "blurb": "The granite peak at the bay's mouth.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "FAZ": {
+      "name": "A fazenda ride",
+      "icon": "🐎",
+      "blurb": "He rode inland to a coffee estate.",
+      "today": "Rio de Janeiro state, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "BAY": {
+      "name": "Guanabara Bay",
+      "icon": "🌊",
+      "blurb": "The great bay.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Journal of Researches, ch. 2"
+    },
+    "ANC": {
+      "name": "The anchorage",
+      "icon": "⚓",
+      "blurb": "The Beagle's anchorage.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "FitzRoy, Narrative"
+    },
+    "FGN": {
+      "name": "Returning Jemmy Button",
+      "icon": "🛶",
+      "blurb": "FitzRoy brought back three Fuegians he had taken to England, among them Jemmy Button.",
+      "today": "Tierra del Fuego, Chile",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "WUL": {
+      "name": "Wulaia",
+      "icon": "🏘️",
+      "blurb": "Jemmy Button was landed here in 1833. A year later he had gone back to his old life, by his own choice.",
+      "today": "Navarino Island, Chile",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "BGL": {
+      "name": "The Beagle Channel",
+      "icon": "🌊",
+      "blurb": "The channel discovered on the first voyage and named after the ship.",
+      "today": "Tierra del Fuego, Chile–Argentina",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "GLC": {
+      "name": "The glaciers",
+      "icon": "🧊",
+      "blurb": "A glacier fell into the sea and its wave nearly swept away the boats; Darwin helped save them.",
+      "today": "Tierra del Fuego, Chile",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "CAN": {
+      "name": "Fuegian canoes",
+      "icon": "🛶",
+      "blurb": "Fuegians lived in bark canoes, a fire burning in each.",
+      "today": "Tierra del Fuego, Chile",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "FST": {
+      "name": "Beech forests",
+      "icon": "🌲",
+      "blurb": "Dark forests of southern beech.",
+      "today": "Tierra del Fuego, Chile",
+      "src": "Darwin, Journal of Researches, ch. 11"
+    },
+    "HRN": {
+      "name": "Within sight of Cape Horn",
+      "icon": "🌊",
+      "blurb": "The Beagle beat off the Horn for weeks against the wind.",
+      "today": "Cape Horn, Chile",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "GOO": {
+      "name": "Good Success Bay",
+      "icon": "⚓",
+      "blurb": "Where Darwin first met the Fuegians, in December 1832.",
+      "today": "Tierra del Fuego, Argentina",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "PBC": {
+      "name": "Ponsonby Sound",
+      "icon": "🌊",
+      "blurb": "A sound south of the channel.",
+      "today": "Tierra del Fuego, Chile",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "MGL": {
+      "name": "The Strait of Magellan",
+      "icon": "🌊",
+      "blurb": "The strait between the continent and Tierra del Fuego.",
+      "today": "Strait of Magellan, Chile",
+      "src": "Darwin, Journal of Researches, ch. 11"
+    },
+    "HLS": {
+      "name": "The hills of the port",
+      "icon": "🏘️",
+      "blurb": "A port climbing up steep hills.",
+      "today": "Valparaíso, Chile",
+      "src": "Darwin, Journal of Researches, ch. 12"
+    },
+    "AND": {
+      "name": "Crossing the Andes",
+      "icon": "🏔️",
+      "blurb": "In 1835 Darwin crossed the Andes and back by two passes.",
+      "today": "Chile–Argentina",
+      "src": "Darwin, Journal of Researches, ch. 15"
+    },
+    "SHL": {
+      "name": "Fossil shells on the peaks",
+      "icon": "🐚",
+      "blurb": "He found fossil sea shells high in the mountains: the land had risen.",
+      "today": "Andes, Chile–Argentina",
+      "src": "Darwin, Journal of Researches, ch. 15"
+    },
+    "QLT": {
+      "name": "La Campana",
+      "icon": "⛰️",
+      "blurb": "He climbed this peak and could see both the Andes and the Pacific.",
+      "today": "Chile",
+      "src": "Darwin, Journal of Researches, ch. 12"
+    },
+    "MNS": {
+      "name": "The copper mines",
+      "icon": "⛏️",
+      "blurb": "Miners carried 200-pound loads up from the depths, living on beans and bread.",
+      "today": "Chile",
+      "src": "Darwin, Journal of Researches, ch. 16"
+    },
+    "QKE": {
+      "name": "The Concepción earthquake",
+      "icon": "🌋",
+      "blurb": "On 20 February 1835 an earthquake levelled Concepción. Darwin saw the coast had been raised.",
+      "today": "Concepción, Chile",
+      "src": "Darwin, Journal of Researches, ch. 14"
+    },
+    "CHL": {
+      "name": "Chiloé",
+      "icon": "🏝️",
+      "blurb": "A rainy, forested island.",
+      "today": "Chiloé, Chile",
+      "src": "Darwin, Journal of Researches, ch. 13"
+    },
+    "SNT": {
+      "name": "Santiago",
+      "icon": "🏘️",
+      "blurb": "The capital.",
+      "today": "Santiago, Chile",
+      "src": "Darwin, Journal of Researches, ch. 12"
+    },
+    "PRT": {
+      "name": "The port",
+      "icon": "⚓",
+      "blurb": "The port.",
+      "today": "Valparaíso, Chile",
+      "src": "Darwin, Journal of Researches, ch. 12"
+    },
+    "CAL": {
+      "name": "The road to Callao",
+      "icon": "🛣️",
+      "blurb": "The road north to Lima's port.",
+      "today": "Callao, Peru",
+      "src": "Darwin, Journal of Researches, ch. 16"
+    },
+    "TRT": {
+      "name": "Giant tortoises",
+      "icon": "🐢",
+      "blurb": "Darwin rode on the giant tortoises.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "IGU": {
+      "name": "Marine iguanas",
+      "icon": "🦎",
+      "blurb": "The only lizards that feed in the sea, \"imps of darkness\", Darwin called them.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "FIN": {
+      "name": "The finches",
+      "icon": "🐦",
+      "blurb": "Darwin collected finches but did not note which island each came from; their meaning came clear later.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "MOC": {
+      "name": "Mockingbirds island by island",
+      "icon": "🐦",
+      "blurb": "He noticed the mockingbirds differed from island to island, a seed of his theory.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "CRA": {
+      "name": "Volcanic craters",
+      "icon": "🌋",
+      "blurb": "Islands of volcanic cones.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "PST": {
+      "name": "The post-office barrel",
+      "icon": "📮",
+      "blurb": "Whalers left letters in a barrel for passing ships to carry home.",
+      "today": "Floreana, Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "LAW": {
+      "name": "Governor Lawson's tortoises",
+      "icon": "🐢",
+      "blurb": "The vice-governor said he could tell which island a tortoise came from by its shell.",
+      "today": "Floreana, Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "BCH": {
+      "name": "Black lava beaches",
+      "icon": "🏖️",
+      "blurb": "Beaches of black lava.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "CHA": {
+      "name": "Chatham Island",
+      "icon": "🏝️",
+      "blurb": "The first island Darwin landed on, in September 1835.",
+      "today": "San Cristóbal, Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "JAM": {
+      "name": "James Island",
+      "icon": "🏝️",
+      "blurb": "He camped here for a week.",
+      "today": "Santiago, Galápagos, Ecuador",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "$PTG": {
+      "name": "Down the Patagonian coast",
+      "icon": "⛵",
+      "blurb": "Down the coast of Patagonia, where Darwin dug up giant fossil mammals.",
+      "src": "Darwin, Journal of Researches"
+    },
+    "$FLK": {
+      "name": "By the Falklands",
+      "icon": "⛵",
+      "blurb": "By the Falkland Islands, newly taken by Britain.",
+      "src": "Darwin, Journal of Researches, ch. 9"
+    },
+    "$WST": {
+      "name": "Through the Strait of Magellan",
+      "icon": "⛵",
+      "blurb": "Through the Strait of Magellan.",
+      "src": "Darwin, Journal of Researches, ch. 11"
+    },
+    "$CHI": {
+      "name": "Up the Chilean coast",
+      "icon": "⛵",
+      "blurb": "Up the coast of Chile, surveying.",
+      "src": "Darwin, Journal of Researches"
+    },
+    "$LIM": {
+      "name": "By Callao and Lima",
+      "icon": "⛵",
+      "blurb": "By Callao and Lima.",
+      "src": "Darwin, Journal of Researches, ch. 16"
+    },
+    "$PAC": {
+      "name": "Out into the Pacific",
+      "icon": "⛵",
+      "blurb": "Out into the Pacific.",
+      "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "~GAL": {
+      "name": "Gale off Cape Horn",
+      "icon": "🌊",
+      "blurb": "A great sea off the Horn nearly swamped the Beagle in January 1833. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Darwin, Journal of Researches, ch. 10"
+    },
+    "~SEA": {
+      "name": "Seasickness",
+      "icon": "🤢",
+      "blurb": "Darwin was seasick throughout the five-year voyage. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Darwin, Beagle Diary"
+    }
+  }
+}

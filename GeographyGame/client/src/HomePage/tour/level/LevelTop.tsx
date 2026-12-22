@@ -15,13 +15,14 @@ type Props = {
 /** The node the clouds hang from: the level's own deck, or the globe on the world level. */
 export function LevelTop({ tour, mode, top, x, selected, onPick }: Props) {
   if (!top) {
+    const then = tour.era === "then";
     return (
-      <div className="node top globe" style={{ left: x, top: TOP_Y }}>
+      <div className={`node top globe${then ? " then" : ""}`} style={{ left: x, top: TOP_Y }}>
         <span className="face" style={{ width: 72, height: 72 }} aria-hidden="true">
-          🌍
+          {then ? "⏳" : "🌍"}
         </span>
-        <span className="name">World</span>
-        <span className="sub">{tour.continents.length} continents</span>
+        <span className="name">{then ? "Then" : "World"}</span>
+        <span className="sub">{then ? `${tour.continents.length} regions · ${tour.decks.length} decks` : `${tour.continents.length} continents`}</span>
       </div>
     );
   }

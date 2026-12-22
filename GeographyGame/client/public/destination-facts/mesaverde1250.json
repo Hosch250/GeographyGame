@@ -1,0 +1,381 @@
+{
+  "deck": "mesaverde1250",
+  "title": "Mesa Verde",
+  "tiles": {
+    "CLP": {
+      "name": "Cliff Palace",
+      "icon": "🏘️",
+      "blurb": "The largest cliff dwelling in North America, about 150 rooms, newly built in an alcove.",
+      "at": [
+        37.1677,
+        -108.4731
+      ]
+    },
+    "TWR": {
+      "name": "The square tower",
+      "icon": "🗼",
+      "blurb": "A four-storey tower, with paintings inside.",
+      "at": [
+        37.1678,
+        -108.4732
+      ]
+    },
+    "KIV": {
+      "name": "A kiva",
+      "icon": "⭕",
+      "blurb": "Round underground rooms for ceremony and gathering, with a hole in the roof.",
+      "at": [
+        37.1676,
+        -108.473
+      ]
+    },
+    "TOE": {
+      "name": "Toeholds up the cliff",
+      "icon": "🧗",
+      "blurb": "Steps pecked into the cliff for hands and feet.",
+      "at": [
+        37.168,
+        -108.4728
+      ]
+    },
+    "PLZ": {
+      "name": "The alcove plaza",
+      "icon": "🏛️",
+      "blurb": "Open plazas on kiva roofs.",
+      "at": [
+        37.1677,
+        -108.4733
+      ]
+    },
+    "BLC": {
+      "name": "Balcony House",
+      "icon": "🏘️",
+      "blurb": "A cliff dwelling reached only by ladders and tunnels.",
+      "at": [
+        37.1625,
+        -108.464
+      ]
+    },
+    "TNL": {
+      "name": "The crawl tunnel",
+      "icon": "🕳️",
+      "blurb": "A tight tunnel, easy to defend.",
+      "at": [
+        37.1626,
+        -108.4641
+      ]
+    },
+    "LDR": {
+      "name": "The long ladder",
+      "icon": "🪜",
+      "blurb": "A long ladder up the cliff.",
+      "at": [
+        37.1624,
+        -108.4639
+      ]
+    },
+    "SPR": {
+      "name": "The spring at the back",
+      "icon": "💧",
+      "blurb": "A seep spring at the back of the alcove.",
+      "at": [
+        37.1625,
+        -108.4642
+      ]
+    },
+    "VEW": {
+      "name": "Views over Soda Canyon",
+      "icon": "🏞️",
+      "blurb": "The view down Soda Canyon.",
+      "at": [
+        37.1623,
+        -108.4638
+      ]
+    },
+    "SPT": {
+      "name": "Spruce Tree House",
+      "icon": "🏘️",
+      "blurb": "A cliff dwelling of 130 rooms, the best preserved.",
+      "at": [
+        37.184,
+        -108.489
+      ]
+    },
+    "RFK": {
+      "name": "A roofed kiva",
+      "icon": "⭕",
+      "blurb": "A kiva with its roof, entered down a ladder.",
+      "at": [
+        37.1841,
+        -108.4891
+      ]
+    },
+    "GRN": {
+      "name": "Grinding corn",
+      "icon": "🌽",
+      "blurb": "Women ground corn on stone metates for hours a day.",
+      "at": [
+        37.1839,
+        -108.4889
+      ]
+    },
+    "PTT": {
+      "name": "Black-on-white pottery",
+      "icon": "🏺",
+      "blurb": "Pottery painted black on white.",
+      "at": [
+        37.1842,
+        -108.4888
+      ]
+    },
+    "TRK": {
+      "name": "Turkey pens",
+      "icon": "🦃",
+      "blurb": "Turkeys, kept for feathers.",
+      "at": [
+        37.1838,
+        -108.4892
+      ]
+    },
+    "FRM": {
+      "name": "Maize, beans and squash",
+      "icon": "🌽",
+      "blurb": "Fields on the mesa top.",
+      "at": [
+        37.19,
+        -108.48
+      ]
+    },
+    "CHK": {
+      "name": "Check dams",
+      "icon": "🧱",
+      "blurb": "Small dams held soil and water in the gullies.",
+      "at": [
+        37.195,
+        -108.485
+      ]
+    },
+    "RSV": {
+      "name": "Morefield reservoir",
+      "icon": "💧",
+      "blurb": "A reservoir that stored water for centuries.",
+      "at": [
+        37.3,
+        -108.42
+      ]
+    },
+    "SUN": {
+      "name": "Sun Temple",
+      "icon": "☀️",
+      "blurb": "A D-shaped building on the mesa, perhaps a ceremonial place, never finished.",
+      "at": [
+        37.17,
+        -108.478
+      ]
+    },
+    "FPT": {
+      "name": "Far View pueblo",
+      "icon": "🏘️",
+      "blurb": "An older village on the mesa top.",
+      "at": [
+        37.228,
+        -108.49
+      ]
+    },
+    "PTH": {
+      "name": "Mesa-top paths",
+      "icon": "🚶",
+      "blurb": "Paths between villages.",
+      "at": [
+        37.18,
+        -108.48
+      ]
+    },
+    "SQT": {
+      "name": "Square Tower House",
+      "icon": "🗼",
+      "blurb": "A cliff dwelling with the tallest tower in the park.",
+      "at": [
+        37.19,
+        -108.495
+      ]
+    },
+    "LNG": {
+      "name": "Long House",
+      "icon": "🏘️",
+      "blurb": "The second-largest cliff dwelling, on Wetherill Mesa.",
+      "at": [
+        37.181,
+        -108.537
+      ]
+    },
+    "STE": {
+      "name": "Step House",
+      "icon": "🪜",
+      "blurb": "An alcove lived in long before and again now.",
+      "at": [
+        37.196,
+        -108.534
+      ]
+    },
+    "OAK": {
+      "name": "Oak Tree House",
+      "icon": "🏘️",
+      "blurb": "A cliff dwelling across the canyon.",
+      "at": [
+        37.175,
+        -108.485
+      ]
+    },
+    "PTR": {
+      "name": "Petroglyph Point",
+      "icon": "🪨",
+      "blurb": "Figures pecked into a rock wall.",
+      "at": [
+        37.181,
+        -108.487
+      ]
+    },
+    "WEV": {
+      "name": "Weaving turkey-feather blankets",
+      "icon": "🪶",
+      "blurb": "Blankets woven with turkey feathers.",
+      "at": [
+        37.1843,
+        -108.489
+      ]
+    },
+    "YUC": {
+      "name": "Yucca sandals",
+      "icon": "🩴",
+      "blurb": "Sandals woven from yucca.",
+      "at": [
+        37.1844,
+        -108.4891
+      ]
+    },
+    "DNC": {
+      "name": "A kiva ceremony",
+      "icon": "🎶",
+      "blurb": "Ceremonies in the kivas.",
+      "at": [
+        37.1676,
+        -108.4729
+      ]
+    },
+    "STR": {
+      "name": "Stories by the fire",
+      "icon": "🔥",
+      "blurb": "Stories by the fire.",
+      "at": [
+        37.1677,
+        -108.4734
+      ]
+    },
+    "DRT": {
+      "name": "The drought years",
+      "icon": "🏜️",
+      "blurb": "A great drought would begin in 1276; by 1300 everyone had left.",
+      "at": [
+        37.17,
+        -108.47
+      ]
+    },
+    "HNT": {
+      "name": "Deer hunting",
+      "icon": "🦌",
+      "blurb": "Deer and rabbits.",
+      "at": [
+        37.2,
+        -108.47
+      ]
+    },
+    "SND": {
+      "name": "Sand Canyon pueblo",
+      "icon": "🏘️",
+      "blurb": "A walled village of 400 rooms, built in the 1250s.",
+      "at": [
+        37.4,
+        -108.7
+      ]
+    },
+    "YLJ": {
+      "name": "Yellow Jacket",
+      "icon": "🏘️",
+      "blurb": "One of the largest towns in the region.",
+      "at": [
+        37.53,
+        -108.76
+      ]
+    },
+    "HVN": {
+      "name": "Hovenweep towers",
+      "icon": "🗼",
+      "blurb": "Stone towers on canyon rims.",
+      "at": [
+        37.383,
+        -109.075
+      ]
+    },
+    "LWY": {
+      "name": "Lowry pueblo",
+      "icon": "🏘️",
+      "blurb": "An older pueblo with a great kiva, abandoned by now.",
+      "at": [
+        37.584,
+        -108.922
+      ]
+    },
+    "MCN": {
+      "name": "The Montezuma Valley",
+      "icon": "🌽",
+      "blurb": "The farming valley below the mesa, where most people lived.",
+      "at": [
+        37.4,
+        -108.6
+      ]
+    },
+    "UTE": {
+      "name": "Ute Mountain",
+      "icon": "⛰️",
+      "blurb": "The mountain later called Sleeping Ute.",
+      "at": [
+        37.29,
+        -108.77
+      ]
+    },
+    "CHC": {
+      "name": "The road to Chaco",
+      "icon": "🛣️",
+      "blurb": "Chaco Canyon, the great centre of the century before.",
+      "at": [
+        36.06,
+        -107.96
+      ]
+    },
+    "AZT": {
+      "name": "Aztec ruins",
+      "icon": "🏘️",
+      "blurb": "A great house town by the Animas river.",
+      "at": [
+        36.836,
+        -108
+      ]
+    },
+    "$TRL": {
+      "name": "A canyon trail",
+      "icon": "🚶",
+      "blurb": "A canyon trail."
+    },
+    "$LDR": {
+      "name": "Ladders and handholds",
+      "icon": "🪜",
+      "blurb": "Ladders and handholds."
+    },
+    "$RUN": {
+      "name": "A runner",
+      "icon": "🏃",
+      "blurb": "A runner."
+    }
+  }
+}

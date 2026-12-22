@@ -1,0 +1,390 @@
+{
+  "deck": "londinium",
+  "title": "Londinium",
+  "tiles": {
+    "BAS": {
+      "name": "The basilica",
+      "icon": "🏛️",
+      "blurb": "The second basilica, then being built, was the largest Roman building north of the Alps.",
+      "at": [
+        51.513,
+        -0.0858
+      ]
+    },
+    "FOR": {
+      "name": "The forum market",
+      "icon": "🧺",
+      "blurb": "The forum's open square, ringed by shops, on the hill where Leadenhall Market stands today.",
+      "at": [
+        51.5126,
+        -0.0838
+      ]
+    },
+    "CUR": {
+      "name": "The council chamber",
+      "icon": "🪑",
+      "blurb": "The chamber where the town's leading men met, in the basilica.",
+      "at": [
+        51.5131,
+        -0.0852
+      ]
+    },
+    "MER": {
+      "name": "Merchants' offices",
+      "icon": "📦",
+      "blurb": "Traders from Gaul and the Rhineland kept offices near the forum to handle goods from the wharves.",
+      "at": [
+        51.512,
+        -0.087
+      ]
+    },
+    "LET": {
+      "name": "Writing tablets at Bloomberg",
+      "icon": "✍️",
+      "blurb": "Wooden writing tablets found at the Bloomberg site in the Walbrook mud include a contract from AD 57 and the first written mention of Londinium.",
+      "at": [
+        51.5123,
+        -0.0907
+      ]
+    },
+    "JUP": {
+      "name": "Temple of Jupiter",
+      "icon": "⚡",
+      "blurb": "A temple to Rome's chief god served the town's citizens.",
+      "at": [
+        51.5125,
+        -0.088
+      ]
+    },
+    "BRG": {
+      "name": "The London bridge",
+      "icon": "🌉",
+      "blurb": "A timber bridge crossed the Thames just downstream of today's London Bridge. The town grew around it.",
+      "at": [
+        51.5085,
+        -0.0865
+      ]
+    },
+    "WHF": {
+      "name": "The timber wharves",
+      "icon": "🪵",
+      "blurb": "Oak quays along the river front, built out into the Thames again and again.",
+      "at": [
+        51.5095,
+        -0.088
+      ]
+    },
+    "WIN": {
+      "name": "Wine and olive oil unloading",
+      "icon": "🍷",
+      "blurb": "Amphorae of wine from Gaul and olive oil from Spain came ashore here.",
+      "at": [
+        51.5093,
+        -0.0855
+      ]
+    },
+    "WAR": {
+      "name": "The warehouses",
+      "icon": "🏚️",
+      "blurb": "Warehouses behind the quays stored imported pottery, glass and food.",
+      "at": [
+        51.5098,
+        -0.0845
+      ]
+    },
+    "FSH": {
+      "name": "Oysters from the estuary",
+      "icon": "🦪",
+      "blurb": "Oysters from the Thames estuary were eaten in huge numbers; their shells fill Roman rubbish pits.",
+      "at": [
+        51.5097,
+        -0.083
+      ]
+    },
+    "SHP": {
+      "name": "A Rhine barge",
+      "icon": "⛵",
+      "blurb": "Flat-bottomed boats from the Rhine brought goods from Germany.",
+      "at": [
+        51.509,
+        -0.09
+      ]
+    },
+    "CRP": {
+      "name": "The Cripplegate fort",
+      "icon": "🏰",
+      "blurb": "A stone fort for about 1,000 men, built around 120 in the north-west of the town.",
+      "at": [
+        51.518,
+        -0.095
+      ]
+    },
+    "DRL": {
+      "name": "The garrison drill",
+      "icon": "🥁",
+      "blurb": "Soldiers seconded to the governor's staff trained in the fort.",
+      "at": [
+        51.5182,
+        -0.0945
+      ]
+    },
+    "ARM": {
+      "name": "The armoury",
+      "icon": "🗡️",
+      "blurb": "Where the garrison's weapons and armour were kept and mended.",
+      "at": [
+        51.5178,
+        -0.0955
+      ]
+    },
+    "GOV": {
+      "name": "The governor's guard",
+      "icon": "💂",
+      "blurb": "Londinium was the province's capital, and soldiers guarded the governor.",
+      "at": [
+        51.5176,
+        -0.0948
+      ]
+    },
+    "BAR": {
+      "name": "The barracks",
+      "icon": "🛏️",
+      "blurb": "Rows of barrack blocks, eight men to a room.",
+      "at": [
+        51.5185,
+        -0.0952
+      ]
+    },
+    "WBK": {
+      "name": "The Walbrook stream",
+      "icon": "🏞️",
+      "blurb": "The stream that ran through the middle of the town to the Thames, lined with workshops.",
+      "at": [
+        51.5125,
+        -0.0905
+      ]
+    },
+    "WKS": {
+      "name": "Leather and metal workshops",
+      "icon": "🔨",
+      "blurb": "Leather, bronze and iron workers set up along the Walbrook's banks.",
+      "at": [
+        51.5135,
+        -0.0905
+      ]
+    },
+    "SPR": {
+      "name": "Votive offerings in the stream",
+      "icon": "🗿",
+      "blurb": "Hundreds of human skulls and offerings were found in the stream's upper reaches. What they mean is still argued over.",
+      "at": [
+        51.5175,
+        -0.087
+      ]
+    },
+    "TAN": {
+      "name": "A tannery",
+      "icon": "🧪",
+      "blurb": "Tanners soaked hides in pits of lime and dung, so they worked at the edges of town.",
+      "at": [
+        51.5145,
+        -0.09
+      ]
+    },
+    "GLS": {
+      "name": "Glassworks",
+      "icon": "🫙",
+      "blurb": "Glassworkers made bottles and beads in workshops near the Walbrook.",
+      "at": [
+        51.515,
+        -0.0895
+      ]
+    },
+    "AMP": {
+      "name": "Games at the amphitheatre",
+      "icon": "⚔️",
+      "blurb": "The amphitheatre, rebuilt in stone around 120, beside the fort. Its outline is marked in Guildhall Yard today.",
+      "at": [
+        51.5157,
+        -0.0919
+      ]
+    },
+    "BTH": {
+      "name": "The Cheapside baths",
+      "icon": "🛁",
+      "blurb": "Public baths near today's Cheapside.",
+      "at": [
+        51.5143,
+        -0.0935
+      ]
+    },
+    "HUG": {
+      "name": "The Huggin Hill baths",
+      "icon": "♨️",
+      "blurb": "Large public baths on the hillside above the river, near springs.",
+      "at": [
+        51.5105,
+        -0.095
+      ]
+    },
+    "TAV": {
+      "name": "A tavern",
+      "icon": "🍺",
+      "blurb": "Wine and Celtic beer by the cup.",
+      "at": [
+        51.514,
+        -0.088
+      ]
+    },
+    "DIC": {
+      "name": "A dice game",
+      "icon": "🎲",
+      "blurb": "Dice and board games, found all over Roman Britain.",
+      "at": [
+        51.515,
+        -0.0915
+      ]
+    },
+    "SWK": {
+      "name": "Southwark's roadside town",
+      "icon": "🏘️",
+      "blurb": "Across the bridge, a busy suburb on sandy islands in the marshes, where the roads from the south met.",
+      "at": [
+        51.504,
+        -0.0905
+      ]
+    },
+    "MAN": {
+      "name": "The governor's palace",
+      "icon": "🏛️",
+      "blurb": "A grand building traditionally called the governor's palace. Most put it on the north bank at Cannon Street; large buildings also stood in Southwark.",
+      "at": [
+        51.5108,
+        -0.0905
+      ]
+    },
+    "MRS": {
+      "name": "The Thames marshes",
+      "icon": "🌾",
+      "blurb": "Tidal marsh and channels around the Southwark islands.",
+      "at": [
+        51.501,
+        -0.088
+      ]
+    },
+    "TMP": {
+      "name": "The temple quarter",
+      "icon": "⛩️",
+      "blurb": "A cluster of temples in Southwark, known from a marble slab naming worshippers of Mars Camulos.",
+      "at": [
+        51.5035,
+        -0.0915
+      ]
+    },
+    "INN": {
+      "name": "A mansio for travellers",
+      "icon": "🛏️",
+      "blurb": "Official inns along the roads gave lodging and fresh horses to travellers on state business.",
+      "at": [
+        51.5025,
+        -0.092
+      ]
+    },
+    "CEM": {
+      "name": "The roadside cemetery",
+      "icon": "🪦",
+      "blurb": "Romans buried their dead beside the roads outside town.",
+      "at": [
+        51.5,
+        -0.095
+      ]
+    },
+    "VER": {
+      "name": "Verulamium",
+      "icon": "🏛️",
+      "blurb": "The third city of the province, rebuilt after Boudica burned it, with a forum and theatre.",
+      "at": [
+        51.75,
+        -0.36
+      ]
+    },
+    "CAM": {
+      "name": "Camulodunum",
+      "icon": "🏛️",
+      "blurb": "Britain's first Roman city, at Colchester, with the temple of the deified Claudius.",
+      "at": [
+        51.889,
+        0.903
+      ]
+    },
+    "DUR": {
+      "name": "Durovernum",
+      "icon": "🏘️",
+      "blurb": "The tribal capital of the Cantiaci at Canterbury, on the road from the coast.",
+      "at": [
+        51.28,
+        1.08
+      ]
+    },
+    "RUT": {
+      "name": "Rutupiae",
+      "icon": "🏛️",
+      "blurb": "Where the invasion landed in 43, later marked by a huge triumphal arch. Watling Street began here.",
+      "at": [
+        51.293,
+        1.331
+      ]
+    },
+    "FIS": {
+      "name": "Fishbourne palace",
+      "icon": "🌿",
+      "blurb": "A palace with mosaics and formal gardens near Chichester, perhaps built for the client king Togidubnus.",
+      "at": [
+        50.835,
+        -0.81
+      ]
+    },
+    "SIL": {
+      "name": "Calleva Atrebatum",
+      "icon": "🏘️",
+      "blurb": "The walled tribal town of the Atrebates at Silchester, on the road west.",
+      "at": [
+        51.357,
+        -1.082
+      ]
+    },
+    "BOU": {
+      "name": "Where Boudica burned the town",
+      "icon": "🔥",
+      "blurb": "In 60 or 61 Boudica's army burned Londinium. A red layer of ash still marks the town's ground.",
+      "at": [
+        51.5128,
+        -0.088
+      ]
+    },
+    "THM": {
+      "name": "Up the Thames by boat",
+      "icon": "🚣",
+      "blurb": "The river upstream, past villas and farms.",
+      "at": [
+        51.48,
+        -0.3
+      ]
+    },
+    "$WAT": {
+      "name": "Watling Street",
+      "icon": "🛣️",
+      "blurb": "The road from the Kent coast through Londinium to the north-west."
+    },
+    "$ERM": {
+      "name": "Ermine Street",
+      "icon": "🛣️",
+      "blurb": "The road north to Lincoln and York."
+    },
+    "$BOT": {
+      "name": "A Thames boat",
+      "icon": "🚣",
+      "blurb": "A boat on the Thames."
+    }
+  }
+}

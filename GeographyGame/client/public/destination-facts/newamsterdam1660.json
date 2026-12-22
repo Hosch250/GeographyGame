@@ -1,0 +1,390 @@
+{
+  "deck": "newamsterdam1660",
+  "title": "New Amsterdam",
+  "tiles": {
+    "FRT": {
+      "name": "Fort Amsterdam",
+      "icon": "🏰",
+      "blurb": "An earthen fort at the tip of Manhattan, always in poor repair.",
+      "at": [
+        40.7041,
+        -74.0137
+      ]
+    },
+    "CHR": {
+      "name": "St Nicholas church in the fort",
+      "icon": "⛪",
+      "blurb": "The stone church of 1642 inside the fort.",
+      "at": [
+        40.7042,
+        -74.0136
+      ]
+    },
+    "GOV": {
+      "name": "Stuyvesant's house",
+      "icon": "🏠",
+      "blurb": "Director-General Peter Stuyvesant's new house by the water.",
+      "at": [
+        40.7025,
+        -74.0125
+      ]
+    },
+    "WML": {
+      "name": "The windmill",
+      "icon": "🌬️",
+      "blurb": "A windmill by the fort.",
+      "at": [
+        40.7035,
+        -74.0145
+      ]
+    },
+    "BWL": {
+      "name": "The Bowling Green parade ground",
+      "icon": "🌳",
+      "blurb": "The open ground before the fort, used for parades and markets.",
+      "at": [
+        40.705,
+        -74.0135
+      ]
+    },
+    "HGR": {
+      "name": "The Heeren Gracht",
+      "icon": "🛶",
+      "blurb": "A canal dug into the town like those at home, today's Broad Street.",
+      "at": [
+        40.704,
+        -74.011
+      ]
+    },
+    "STH": {
+      "name": "The Stadt Huys",
+      "icon": "🏛️",
+      "blurb": "A former tavern made the city hall in 1653.",
+      "at": [
+        40.7036,
+        -74.0108
+      ]
+    },
+    "TAV": {
+      "name": "A tavern",
+      "icon": "🍺",
+      "blurb": "A quarter of the buildings were said to be taverns.",
+      "at": [
+        40.7045,
+        -74.0115
+      ]
+    },
+    "BRW": {
+      "name": "A brewery",
+      "icon": "🍺",
+      "blurb": "Breweries on Brouwer Straat, the first paved street.",
+      "at": [
+        40.7038,
+        -74.0115
+      ]
+    },
+    "WHS": {
+      "name": "Warehouses on the strand",
+      "icon": "📦",
+      "blurb": "The West India Company's warehouses.",
+      "at": [
+        40.7035,
+        -74.0105
+      ]
+    },
+    "BRG": {
+      "name": "The canal bridge",
+      "icon": "🌉",
+      "blurb": "A bridge over the canal mouth.",
+      "at": [
+        40.7033,
+        -74.011
+      ]
+    },
+    "STR": {
+      "name": "The East River strand",
+      "icon": "🌊",
+      "blurb": "The East River shore, today's Pearl Street.",
+      "at": [
+        40.7045,
+        -74.0095
+      ]
+    },
+    "WHF": {
+      "name": "The wharf",
+      "icon": "⚓",
+      "blurb": "A new wharf for ships.",
+      "at": [
+        40.703,
+        -74.01
+      ]
+    },
+    "FUR": {
+      "name": "Beaver pelts for Amsterdam",
+      "icon": "🦫",
+      "blurb": "Beaver pelts were the colony's reason to exist.",
+      "at": [
+        40.7032,
+        -74.0102
+      ]
+    },
+    "WMP": {
+      "name": "Wampum as money",
+      "icon": "🐚",
+      "blurb": "Shell beads used as money with the Lenape and the Dutch alike.",
+      "at": [
+        40.7034,
+        -74.0098
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "A weekly market by the strand.",
+      "at": [
+        40.704,
+        -74.01
+      ]
+    },
+    "SHP": {
+      "name": "A ship from Holland",
+      "icon": "⛵",
+      "blurb": "Ships from Amsterdam.",
+      "at": [
+        40.7025,
+        -74.0095
+      ]
+    },
+    "WAL": {
+      "name": "The wall",
+      "icon": "🧱",
+      "blurb": "A palisade across the island, built in 1653, the origin of Wall Street.",
+      "at": [
+        40.7065,
+        -74.009
+      ]
+    },
+    "LGT": {
+      "name": "The land gate",
+      "icon": "🚪",
+      "blurb": "The gate on Broadway.",
+      "at": [
+        40.7072,
+        -74.0115
+      ]
+    },
+    "WTG": {
+      "name": "The water gate",
+      "icon": "🚪",
+      "blurb": "The gate by the East River.",
+      "at": [
+        40.7055,
+        -74.0075
+      ]
+    },
+    "BRD": {
+      "name": "The Breede Wegh",
+      "icon": "🛣️",
+      "blurb": "The broad road north, now Broadway.",
+      "at": [
+        40.706,
+        -74.0125
+      ]
+    },
+    "GRD": {
+      "name": "The rattle watch",
+      "icon": "🔔",
+      "blurb": "Night watchmen with rattles, from 1658.",
+      "at": [
+        40.705,
+        -74.011
+      ]
+    },
+    "HSE": {
+      "name": "Step-gabled houses",
+      "icon": "🏠",
+      "blurb": "Brick houses with stepped gables facing the street.",
+      "at": [
+        40.7045,
+        -74.012
+      ]
+    },
+    "GDN": {
+      "name": "Kitchen gardens",
+      "icon": "🥬",
+      "blurb": "Kitchen gardens behind the houses.",
+      "at": [
+        40.7055,
+        -74.012
+      ]
+    },
+    "SCH": {
+      "name": "The Latin school",
+      "icon": "🏫",
+      "blurb": "A Latin school, opened in 1659.",
+      "at": [
+        40.7048,
+        -74.0118
+      ]
+    },
+    "SYN": {
+      "name": "The Jewish community",
+      "icon": "🕍",
+      "blurb": "Jews from Brazil arrived in 1654 and won the right to stay.",
+      "at": [
+        40.7046,
+        -74.0105
+      ]
+    },
+    "MSC": {
+      "name": "Music in the tavern",
+      "icon": "🎻",
+      "blurb": "Music and dancing.",
+      "at": [
+        40.7044,
+        -74.0112
+      ]
+    },
+    "KLV": {
+      "name": "Kolf on the ice",
+      "icon": "🏒",
+      "blurb": "A Dutch stick-and-ball game played on ice.",
+      "at": [
+        40.71,
+        -74.005
+      ]
+    },
+    "BWR": {
+      "name": "Stuyvesant's bouwerij",
+      "icon": "🌾",
+      "blurb": "Stuyvesant's farm, which became the Bowery.",
+      "at": [
+        40.73,
+        -73.987
+      ]
+    },
+    "CLC": {
+      "name": "The Collect Pond",
+      "icon": "💧",
+      "blurb": "A freshwater pond north of town.",
+      "at": [
+        40.716,
+        -74.001
+      ]
+    },
+    "FRS": {
+      "name": "Free Black farms",
+      "icon": "🌾",
+      "blurb": "Formerly enslaved Africans were granted farms north of the town.",
+      "at": [
+        40.73,
+        -73.997
+      ]
+    },
+    "ORC": {
+      "name": "Orchards",
+      "icon": "🍎",
+      "blurb": "Orchards and farms.",
+      "at": [
+        40.72,
+        -74
+      ]
+    },
+    "LNP": {
+      "name": "The Lenape trail",
+      "icon": "🚶",
+      "blurb": "A Lenape trail up the island, now Broadway.",
+      "at": [
+        40.715,
+        -74.006
+      ]
+    },
+    "BRK": {
+      "name": "Breuckelen",
+      "icon": "🏘️",
+      "blurb": "A village across the East River.",
+      "at": [
+        40.693,
+        -73.99
+      ]
+    },
+    "HRL": {
+      "name": "Nieuw Haarlem",
+      "icon": "🏘️",
+      "blurb": "A new village in the north of Manhattan, founded 1658.",
+      "at": [
+        40.81,
+        -73.945
+      ]
+    },
+    "FLT": {
+      "name": "Vlissingen",
+      "icon": "🏘️",
+      "blurb": "A town on Long Island, where English settlers protested for Quakers in 1657.",
+      "at": [
+        40.765,
+        -73.83
+      ]
+    },
+    "STI": {
+      "name": "Staten Island",
+      "icon": "🏝️",
+      "blurb": "Staten Island.",
+      "at": [
+        40.58,
+        -74.15
+      ]
+    },
+    "BGN": {
+      "name": "Bergen across the river",
+      "icon": "🏘️",
+      "blurb": "A village founded across the river in 1660.",
+      "at": [
+        40.72,
+        -74.07
+      ]
+    },
+    "NUT": {
+      "name": "Nutten Island",
+      "icon": "🌰",
+      "blurb": "Nut Island, now Governors Island.",
+      "at": [
+        40.6895,
+        -74.0168
+      ]
+    },
+    "FTO": {
+      "name": "Fort Orange up the river",
+      "icon": "🏰",
+      "blurb": "The fur post up the river, now Albany.",
+      "at": [
+        42.65,
+        -73.75
+      ]
+    },
+    "LIS": {
+      "name": "Long Island oyster beds",
+      "icon": "🦪",
+      "blurb": "Oysters were everywhere in the harbour.",
+      "at": [
+        40.67,
+        -74.01
+      ]
+    },
+    "$FRY": {
+      "name": "The Breuckelen ferry",
+      "icon": "⛴️",
+      "blurb": "The ferry to Breuckelen."
+    },
+    "$SLP": {
+      "name": "A Hudson sloop",
+      "icon": "⛵",
+      "blurb": "A Hudson sloop."
+    },
+    "$CNO": {
+      "name": "A Lenape canoe",
+      "icon": "🛶",
+      "blurb": "A Lenape canoe."
+    }
+  }
+}

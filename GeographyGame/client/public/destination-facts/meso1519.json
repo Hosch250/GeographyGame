@@ -1,0 +1,349 @@
+{
+  "deck": "meso1519",
+  "title": "Mesoamerica in 1519",
+  "tiles": {
+    "TNC": {
+      "name": "Tenochtitlan",
+      "icon": "",
+      "blurb": "Capital: Tenochtitlan.",
+      "today": "Mexico City"
+    },
+    "TXC": {
+      "name": "Texcoco",
+      "icon": "",
+      "blurb": "Capital: Texcoco.",
+      "today": "Texcoco, State of Mexico"
+    },
+    "TLP": {
+      "name": "Tlacopan",
+      "icon": "",
+      "blurb": "Capital: Tlacopan.",
+      "today": "Tacuba, Mexico City"
+    },
+    "CLO": {
+      "name": "Chalco",
+      "icon": "",
+      "blurb": "Capital: Chalco.",
+      "today": "Chalco, State of Mexico"
+    },
+    "XLT": {
+      "name": "Xilotepec",
+      "icon": "",
+      "blurb": "Capital: Xilotepec.",
+      "today": "Northern State of Mexico"
+    },
+    "ACL": {
+      "name": "Acolman",
+      "icon": "",
+      "blurb": "Capital: Acolman.",
+      "today": "Teotihuacan valley"
+    },
+    "ATN": {
+      "name": "Atotonilco",
+      "icon": "",
+      "blurb": "Capital: Atotonilco.",
+      "today": "Hidalgo"
+    },
+    "AXO": {
+      "name": "Axocopan",
+      "icon": "",
+      "blurb": "Capital: Axocopan.",
+      "today": "The Mezquital valley, Hidalgo"
+    },
+    "HXP": {
+      "name": "Hueypochtlan",
+      "icon": "",
+      "blurb": "Capital: Hueypochtlan.",
+      "today": "Northern State of Mexico"
+    },
+    "CQT": {
+      "name": "Cuahuacan",
+      "icon": "",
+      "blurb": "Capital: Cuahuacan.",
+      "today": "Western State of Mexico"
+    },
+    "TLC": {
+      "name": "Toluca",
+      "icon": "",
+      "blurb": "Capital: Tollocan.",
+      "today": "The Toluca valley"
+    },
+    "OCU": {
+      "name": "Ocuilan",
+      "icon": "",
+      "blurb": "Capital: Ocuilan.",
+      "today": "Southern State of Mexico"
+    },
+    "MLN": {
+      "name": "Malinalco",
+      "icon": "",
+      "blurb": "Capital: Malinalco.",
+      "today": "Malinalco"
+    },
+    "TPT": {
+      "name": "Tlachco",
+      "icon": "",
+      "blurb": "Capital: Tlachco.",
+      "today": "Taxco, Guerrero"
+    },
+    "QHN": {
+      "name": "Cuauhnahuac",
+      "icon": "",
+      "blurb": "Capital: Cuauhnahuac.",
+      "today": "Cuernavaca, Morelos"
+    },
+    "HXT": {
+      "name": "Huaxtepec",
+      "icon": "",
+      "blurb": "Capital: Huaxtepec.",
+      "today": "Eastern Morelos"
+    },
+    "TPA": {
+      "name": "Tepequacuilco",
+      "icon": "",
+      "blurb": "Capital: Tepequacuilco.",
+      "today": "Central Guerrero"
+    },
+    "TLA": {
+      "name": "Tlapan",
+      "icon": "",
+      "blurb": "Capital: Tlapan.",
+      "today": "Eastern Guerrero"
+    },
+    "CHP": {
+      "name": "Cihuatlan",
+      "icon": "",
+      "blurb": "Capital: Cihuatlan.",
+      "today": "The Pacific coast of Guerrero"
+    },
+    "TPC": {
+      "name": "Tepeacac",
+      "icon": "",
+      "blurb": "Capital: Tepeacac.",
+      "today": "Tepeaca, Puebla"
+    },
+    "CXT": {
+      "name": "Coixtlahuaca",
+      "icon": "",
+      "blurb": "Capital: Coixtlahuaca.",
+      "today": "The Mixteca Alta, Oaxaca"
+    },
+    "YCT": {
+      "name": "Yoaltepec",
+      "icon": "",
+      "blurb": "Capital: Yoaltepec.",
+      "today": "The Mixteca Baja, Oaxaca"
+    },
+    "COY": {
+      "name": "Coyolapan",
+      "icon": "",
+      "blurb": "Capital: Coyolapan.",
+      "today": "The valley of Oaxaca"
+    },
+    "TCH": {
+      "name": "Tlachquiauhco",
+      "icon": "",
+      "blurb": "Capital: Tlachquiauhco.",
+      "today": "Tlaxiaco, Oaxaca"
+    },
+    "TXT": {
+      "name": "Tochtepec",
+      "icon": "",
+      "blurb": "Capital: Tochtepec.",
+      "today": "The Papaloapan basin, Oaxaca and Veracruz"
+    },
+    "CTL": {
+      "name": "Cuetlaxtlan",
+      "icon": "",
+      "blurb": "Capital: Cuetlaxtlan.",
+      "today": "Central Veracruz"
+    },
+    "QHT": {
+      "name": "Quauhtochco",
+      "icon": "",
+      "blurb": "Capital: Quauhtochco.",
+      "today": "Huatusco, Veracruz"
+    },
+    "TZC": {
+      "name": "Tuxpan",
+      "icon": "",
+      "blurb": "Capital: Tochpan.",
+      "today": "Tuxpan, Veracruz"
+    },
+    "ATL": {
+      "name": "Atlan",
+      "icon": "",
+      "blurb": "Capital: Atlan.",
+      "today": "Northern Puebla"
+    },
+    "TZP": {
+      "name": "Tlatlauhquitepec",
+      "icon": "",
+      "blurb": "Capital: Tlatlauhquitepec.",
+      "today": "The Sierra Norte de Puebla"
+    },
+    "XCP": {
+      "name": "Oxitipan",
+      "icon": "",
+      "blurb": "Capital: Oxitipan.",
+      "today": "The Huasteca, San Luis Potosí"
+    },
+    "XCN": {
+      "name": "Xoconochco",
+      "icon": "",
+      "blurb": "Capital: Xoconochco.",
+      "today": "The Soconusco cacao coast, Chiapas"
+    },
+    "TLL": {
+      "name": "Tlalcozauhtitlan",
+      "icon": "",
+      "blurb": "Capital: Tlalcozauhtitlan.",
+      "today": "The upper Balsas, Guerrero"
+    },
+    "QHC": {
+      "name": "Quiauhteopan",
+      "icon": "",
+      "blurb": "Capital: Quiauhteopan.",
+      "today": "The Balsas, Guerrero and Puebla"
+    },
+    "XLP": {
+      "name": "Xalapa",
+      "icon": "",
+      "blurb": "Capital: Xalapa.",
+      "today": "Xalapa, Veracruz"
+    },
+    "TLX": {
+      "name": "Tlaxcala",
+      "icon": "",
+      "blurb": "Capital: Tlaxcala.",
+      "today": "Tlaxcala, enemy of the Aztecs"
+    },
+    "HXZ": {
+      "name": "Huexotzinco",
+      "icon": "",
+      "blurb": "Capital: Huexotzinco.",
+      "today": "Western Puebla"
+    },
+    "CHO": {
+      "name": "Cholula",
+      "icon": "",
+      "blurb": "Capital: Cholula.",
+      "today": "Cholula, Puebla"
+    },
+    "TZN": {
+      "name": "Tzintzuntzan",
+      "icon": "",
+      "blurb": "Capital: Tzintzuntzan.",
+      "today": "Michoacán, the Purépecha kingdom"
+    },
+    "MTZ": {
+      "name": "Metztitlan",
+      "icon": "",
+      "blurb": "Capital: Metztitlan.",
+      "today": "Northern Hidalgo"
+    },
+    "YPZ": {
+      "name": "Yopitzinco",
+      "icon": "",
+      "blurb": "An independent coastal people the Aztecs never conquered.",
+      "today": "The coast round Acapulco"
+    },
+    "TTP": {
+      "name": "Tututepec",
+      "icon": "",
+      "blurb": "Capital: Tututepec.",
+      "today": "The Mixtec coast, Oaxaca"
+    },
+    "TEH": {
+      "name": "Tehuantepec",
+      "icon": "",
+      "blurb": "Capital: Tehuantepec.",
+      "today": "The Zapotec isthmus"
+    },
+    "CTN": {
+      "name": "The Chontal lands",
+      "icon": "",
+      "blurb": "Capital: Potonchan.",
+      "today": "Tabasco"
+    },
+    "XCL": {
+      "name": "Xicalanco",
+      "icon": "",
+      "blurb": "Capital: Xicalanco.",
+      "today": "The Laguna de Términos, Campeche"
+    },
+    "MYP": {
+      "name": "Mayapan lands",
+      "icon": "",
+      "blurb": "Capital: Mani.",
+      "today": "Western Yucatán"
+    },
+    "ECB": {
+      "name": "Chikinchel",
+      "icon": "",
+      "blurb": "A Maya province of northern Yucatán, rich in salt.",
+      "today": "Northern Yucatán"
+    },
+    "CHT": {
+      "name": "Chetumal",
+      "icon": "",
+      "blurb": "Capital: Chetumal.",
+      "today": "Southern Quintana Roo"
+    },
+    "ITZ": {
+      "name": "Itza",
+      "icon": "",
+      "blurb": "Capital: Nojpetén.",
+      "today": "The Petén, Guatemala"
+    },
+    "KCH": {
+      "name": "Kʼicheʼ",
+      "icon": "",
+      "blurb": "Capital: Qʼumarkaj.",
+      "today": "Highland Guatemala"
+    },
+    "KAQ": {
+      "name": "Kaqchikel",
+      "icon": "",
+      "blurb": "Capital: Iximche.",
+      "today": "Highland Guatemala"
+    },
+    "CHI": {
+      "name": "Chiapa",
+      "icon": "",
+      "blurb": "Capital: Chiapa.",
+      "today": "Central Chiapas"
+    },
+    "CHC": {
+      "name": "Chichimeca lands",
+      "icon": "",
+      "blurb": "Nomadic peoples of the north, beyond settled Mesoamerica.",
+      "today": "The dry north beyond the frontier"
+    },
+    "$TXL": {
+      "name": "Lake Texcoco",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
+    "$GLF": {
+      "name": "Gulf coast",
+      "icon": "",
+      "blurb": "Links 8 places."
+    },
+    "$PAC": {
+      "name": "Pacific coast",
+      "icon": "",
+      "blurb": "Links 6 places."
+    },
+    "$CRB": {
+      "name": "Caribbean canoe route",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$PCH": {
+      "name": "The pochteca road",
+      "icon": "",
+      "blurb": "Links 5 places."
+    }
+  }
+}

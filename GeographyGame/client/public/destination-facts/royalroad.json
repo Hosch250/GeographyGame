@@ -1,0 +1,335 @@
+{
+  "deck": "royalroad",
+  "title": "The Royal Road",
+  "tiles": {
+    "ACR": {
+      "name": "The acropolis",
+      "icon": "🏰",
+      "blurb": "The citadel of the old Lydian kings, taken by Cyrus in 546 BC.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 1.84"
+    },
+    "PCT": {
+      "name": "Panning gold in the Pactolus",
+      "icon": "🪙",
+      "blurb": "The Pactolus river carried gold dust through the market place.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 5.101"
+    },
+    "ART": {
+      "name": "The temple of Artemis",
+      "icon": "🛕",
+      "blurb": "The temple of the goddess Cybebe, burned by Ionian rebels in 499 BC. The great temple of Artemis seen today is later.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 5.102"
+    },
+    "SAT": {
+      "name": "The satrap's palace",
+      "icon": "🏛️",
+      "blurb": "Seat of the Persian governor, Artaphernes, Darius's brother.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 5.25"
+    },
+    "MNT": {
+      "name": "The royal mint",
+      "icon": "🪙",
+      "blurb": "The Lydians, Herodotus says, were the first to strike coins of gold and silver.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 1.94"
+    },
+    "BZR": {
+      "name": "The Lydian market",
+      "icon": "🧺",
+      "blurb": "The market place by the river.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 5.101"
+    },
+    "BIN": {
+      "name": "The royal tombs of Bin Tepe",
+      "icon": "⛰️",
+      "blurb": "Great burial mounds of the Lydian kings; Alyattes's was the largest work in Lydia.",
+      "today": "Near Sart, Turkey",
+      "src": "Herodotus 1.93"
+    },
+    "PRK": {
+      "name": "A Persian paradise garden",
+      "icon": "🌳",
+      "blurb": "Persian nobles laid out walled parks of trees and game, the paradeisos.",
+      "today": "Western Turkey",
+      "src": "Xenophon, Oeconomicus 4.20–25"
+    },
+    "ROD": {
+      "name": "The first royal station",
+      "icon": "🛣️",
+      "blurb": "Royal stations with fine inns stood all along the road.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 5.52"
+    },
+    "HRM": {
+      "name": "The Hermus road",
+      "icon": "🌊",
+      "blurb": "The road east followed the Hermus valley.",
+      "today": "The Gediz valley, Turkey",
+      "src": "Herodotus 5.52"
+    },
+    "HLY": {
+      "name": "The gates of the Halys",
+      "icon": "🚪",
+      "blurb": "At the Halys river were gates that had to be passed, and a strong guard post.",
+      "today": "The Kızılırmak, Turkey",
+      "src": "Herodotus 5.52"
+    },
+    "PTR": {
+      "name": "Pteria",
+      "icon": "🏰",
+      "blurb": "A city where Croesus fought Cyrus, then destroyed.",
+      "today": "Kerkenes Dağ, Turkey",
+      "src": "Herodotus 1.76",
+      "debated": "Its site is debated; Kerkenes Dağ is the leading candidate."
+    },
+    "GDN": {
+      "name": "Gordion",
+      "icon": "🏛️",
+      "blurb": "The old Phrygian capital, home of King Midas.",
+      "today": "Yassıhüyük, Turkey",
+      "src": "Herodotus 1.14"
+    },
+    "HRS": {
+      "name": "Cappadocian horses",
+      "icon": "🐎",
+      "blurb": "Cappadocia paid part of its tribute in horses.",
+      "today": "Cappadocia, Turkey",
+      "src": "Strabo 11.13.8"
+    },
+    "FRT": {
+      "name": "The guard fort",
+      "icon": "🏰",
+      "blurb": "Guard posts watched the road.",
+      "today": "Central Turkey",
+      "src": "Herodotus 5.52"
+    },
+    "CVE": {
+      "name": "Cave dwellings",
+      "icon": "🕳️",
+      "blurb": "People dug homes into the soft volcanic rock. Most of Cappadocia's cave dwellings are much later.",
+      "today": "Cappadocia, Turkey",
+      "src": "Xenophon, Anabasis 4.5.25"
+    },
+    "MZC": {
+      "name": "Mazaca",
+      "icon": "🏘️",
+      "blurb": "The chief town of Cappadocia, under Mount Argaeus.",
+      "today": "Kayseri, Turkey",
+      "src": "Strabo 12.2.7"
+    },
+    "SAL": {
+      "name": "The salt lake",
+      "icon": "🧂",
+      "blurb": "A great salt lake on the plateau.",
+      "today": "Tuz Gölü, Turkey",
+      "src": "Strabo 12.5.4"
+    },
+    "CLG": {
+      "name": "The Cilician gates",
+      "icon": "⛰️",
+      "blurb": "Two gates and two guard posts on the border of Cilicia.",
+      "today": "Gülek pass, Turkey",
+      "src": "Herodotus 5.52"
+    },
+    "EUP": {
+      "name": "The Euphrates crossing",
+      "icon": "⛴️",
+      "blurb": "The road crossed the Euphrates by boat.",
+      "today": "The Euphrates, Turkey",
+      "src": "Herodotus 5.52"
+    },
+    "CTD": {
+      "name": "The citadel",
+      "icon": "🏰",
+      "blurb": "Arbela, an ancient city on its mound, one of the oldest lived-in places in the world.",
+      "today": "Erbil, Iraq",
+      "src": "Arrian, Anabasis 3.15"
+    },
+    "ISH": {
+      "name": "The temple of Ishtar",
+      "icon": "🛕",
+      "blurb": "A famous temple of Ishtar of Arbela.",
+      "today": "Erbil, Iraq",
+      "src": "Assyrian royal inscriptions"
+    },
+    "NNV": {
+      "name": "The ruins of Nineveh",
+      "icon": "🧱",
+      "blurb": "The ruins of the Assyrian capital, sacked in 612 BC.",
+      "today": "Mosul, Iraq",
+      "src": "Xenophon, Anabasis 3.4.10"
+    },
+    "ZAB": {
+      "name": "The two Zab rivers",
+      "icon": "🌊",
+      "blurb": "Rivers that had to be crossed by boat.",
+      "today": "Northern Iraq",
+      "src": "Herodotus 5.52"
+    },
+    "BHS": {
+      "name": "The Behistun inscription",
+      "icon": "🪨",
+      "blurb": "Darius carved his victories in three languages on a cliff around 520 BC, on the road to Ecbatana.",
+      "today": "Bisotun, Iran",
+      "src": "The Behistun inscription"
+    },
+    "ARM": {
+      "name": "Armenian traders",
+      "icon": "🧺",
+      "blurb": "Armenians floated wine down the river in round boats of hide.",
+      "today": "Northern Iraq",
+      "src": "Herodotus 1.194"
+    },
+    "PLM": {
+      "name": "Date palms",
+      "icon": "🌴",
+      "blurb": "Date palms gave bread, wine and honey.",
+      "today": "Iraq",
+      "src": "Herodotus 1.193"
+    },
+    "WHL": {
+      "name": "The royal storehouse",
+      "icon": "📦",
+      "blurb": "Travellers with a royal pass drew rations at storehouses on the road.",
+      "today": "Northern Iraq",
+      "src": "Persepolis Fortification Tablets"
+    },
+    "TGR": {
+      "name": "The Tigris ferry",
+      "icon": "⛴️",
+      "blurb": "The road crossed the Tigris by ferry.",
+      "today": "The Tigris, Iraq",
+      "src": "Herodotus 5.52"
+    },
+    "GYN": {
+      "name": "The Gyndes",
+      "icon": "🌊",
+      "blurb": "When a sacred horse drowned in it, Cyrus punished the river by splitting it into 360 channels.",
+      "today": "The Diyala, Iraq",
+      "src": "Herodotus 1.189"
+    },
+    "APD": {
+      "name": "The Apadana",
+      "icon": "🏛️",
+      "blurb": "Darius's great columned audience hall, built with materials from across the empire.",
+      "today": "Shush, Iran",
+      "src": "Darius's foundation charter (DSf)"
+    },
+    "GTE": {
+      "name": "The gate of Darius",
+      "icon": "🚪",
+      "blurb": "A monumental gatehouse.",
+      "today": "Shush, Iran",
+      "src": "Perrot, The Palace of Darius at Susa"
+    },
+    "STA": {
+      "name": "The statue of Darius",
+      "icon": "🗿",
+      "blurb": "A statue of Darius made in Egypt, found in 1972.",
+      "today": "Shush, Iran",
+      "src": "Perrot, The Palace of Darius at Susa"
+    },
+    "FRZ": {
+      "name": "The archers' frieze",
+      "icon": "🏹",
+      "blurb": "Royal guards in glazed brick, now in the Louvre.",
+      "today": "Shush, Iran",
+      "src": "Perrot, The Palace of Darius at Susa"
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💰",
+      "blurb": "The king melted tribute into jars and broke off pieces as he needed them.",
+      "today": "Shush, Iran",
+      "src": "Herodotus 3.96"
+    },
+    "AUD": {
+      "name": "An audience with the king",
+      "icon": "👑",
+      "blurb": "The road's end, where the king received envoys.",
+      "today": "Shush, Iran",
+      "src": "Herodotus 5.53"
+    },
+    "ELA": {
+      "name": "The Elamite acropolis",
+      "icon": "🏰",
+      "blurb": "Susa had been the capital of Elam for thousands of years.",
+      "today": "Shush, Iran",
+      "src": "Perrot, The Palace of Darius at Susa"
+    },
+    "SHR": {
+      "name": "The Shaur river palace",
+      "icon": "🏛️",
+      "blurb": "A palace by the river, built a century later.",
+      "today": "Shush, Iran",
+      "src": "Perrot, The Palace of Darius at Susa"
+    },
+    "CHO": {
+      "name": "The Choaspes",
+      "icon": "💧",
+      "blurb": "The king drank only water from the Choaspes, carried with him in silver jars.",
+      "today": "The Karkheh, Iran",
+      "src": "Herodotus 1.188"
+    },
+    "KNG": {
+      "name": "The king's gate",
+      "icon": "🚪",
+      "blurb": "The gate of the royal city.",
+      "today": "Shush, Iran",
+      "src": "Herodotus 5.53"
+    },
+    "$ANG": {
+      "name": "The royal relay riders",
+      "icon": "🏇",
+      "blurb": "Relays of riders, one per day's stage, carried the king's messages: neither snow nor rain nor heat nor night stopped them.",
+      "src": "Herodotus 8.98"
+    },
+    "$PHR": {
+      "name": "Through Phrygia",
+      "icon": "🛣️",
+      "blurb": "Through Phrygia, 94 parasangs.",
+      "src": "Herodotus 5.52"
+    },
+    "$ARM": {
+      "name": "Through Armenia",
+      "icon": "🛣️",
+      "blurb": "Through Armenia.",
+      "src": "Herodotus 5.52"
+    },
+    "$MAT": {
+      "name": "Through Matiene",
+      "icon": "🛣️",
+      "blurb": "Through the land of the Matieni.",
+      "src": "Herodotus 5.52"
+    },
+    "$CSS": {
+      "name": "Into Cissia",
+      "icon": "🛣️",
+      "blurb": "Into Cissia, Susa's country.",
+      "src": "Herodotus 5.52"
+    },
+    "$ZGR": {
+      "name": "Along the Zagros foothills",
+      "icon": "⛰️",
+      "blurb": "Along the foot of the mountains.",
+      "src": "Herodotus 5.52"
+    },
+    "~DST": {
+      "name": "Dust storm",
+      "icon": "🌪️",
+      "blurb": "Desert storms could bury whole armies, Herodotus claims. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Herodotus 3.26"
+    },
+    "~FLD": {
+      "name": "Spring flood",
+      "icon": "🌊",
+      "blurb": "Rivers swollen with spring melt. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Herodotus 1.193"
+    }
+  }
+}

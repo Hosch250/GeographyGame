@@ -1,0 +1,399 @@
+{
+  "deck": "baghdad800",
+  "title": "Baghdad",
+  "tiles": {
+    "GDM": {
+      "name": "The Green Dome palace",
+      "icon": "🟢",
+      "blurb": "The caliph's palace at the centre of al-Mansur's Round City, crowned by a green dome with a horseman on top.",
+      "at": [
+        33.34,
+        44.372
+      ]
+    },
+    "MSQ": {
+      "name": "The great mosque of al-Mansur",
+      "icon": "🕌",
+      "blurb": "The great mosque beside the palace.",
+      "at": [
+        33.3402,
+        44.3722
+      ]
+    },
+    "KHR": {
+      "name": "The Khurasan gate",
+      "icon": "🚪",
+      "blurb": "The north-east gate of the Round City, facing Khurasan and the road to Central Asia.",
+      "at": [
+        33.345,
+        44.378
+      ]
+    },
+    "KUF": {
+      "name": "The Kufa gate",
+      "icon": "🚪",
+      "blurb": "The south-west gate, on the road to Kufa and Mecca.",
+      "at": [
+        33.335,
+        44.365
+      ]
+    },
+    "WAL": {
+      "name": "The double walls",
+      "icon": "🧱",
+      "blurb": "The city, founded in 762, was a perfect circle about 2 kilometres across, with double walls and four gates.",
+      "at": [
+        33.344,
+        44.368
+      ]
+    },
+    "AUD": {
+      "name": "An audience with Harun al-Rashid",
+      "icon": "🤴",
+      "blurb": "Harun al-Rashid, caliph from 786, hero of the Arabian Nights. He actually spent much of his reign at Raqqa.",
+      "at": [
+        33.3401,
+        44.3718
+      ]
+    },
+    "KHZ": {
+      "name": "The caliph's library",
+      "icon": "📚",
+      "blurb": "The caliphs' library, which under al-Ma'mun grew into the House of Wisdom.",
+      "at": [
+        33.342,
+        44.374
+      ]
+    },
+    "TRN": {
+      "name": "Translators of Greek",
+      "icon": "📜",
+      "blurb": "Christian and Persian scholars translated Greek medicine, philosophy and astronomy into Arabic.",
+      "at": [
+        33.3418,
+        44.3742
+      ]
+    },
+    "PPR": {
+      "name": "The paper mills",
+      "icon": "📄",
+      "blurb": "Baghdad's first paper mill was set up in 794, and books became cheap.",
+      "at": [
+        33.33,
+        44.36
+      ]
+    },
+    "MTH": {
+      "name": "The astronomers and mathematicians",
+      "icon": "🔭",
+      "blurb": "Astronomers checked Ptolemy's tables. Al-Khwarizmi, whose name gave us algorithm, worked here soon after.",
+      "at": [
+        33.3415,
+        44.3735
+      ]
+    },
+    "WRK": {
+      "name": "The booksellers' street",
+      "icon": "📖",
+      "blurb": "The street of copyists and booksellers, with over a hundred shops.",
+      "at": [
+        33.332,
+        44.37
+      ]
+    },
+    "MED": {
+      "name": "A hospital",
+      "icon": "⚕️",
+      "blurb": "Harun founded Baghdad's first hospital, on a Persian model.",
+      "at": [
+        33.333,
+        44.375
+      ]
+    },
+    "KRK": {
+      "name": "The Karkh market",
+      "icon": "🧺",
+      "blurb": "The great market suburb south of the Round City, where the markets were moved for security.",
+      "at": [
+        33.325,
+        44.37
+      ]
+    },
+    "SPC": {
+      "name": "Spice merchants",
+      "icon": "🌶️",
+      "blurb": "Pepper, cinnamon and camphor from India and the Indies came up from Basra.",
+      "at": [
+        33.3245,
+        44.3705
+      ]
+    },
+    "SLK": {
+      "name": "Silk from China",
+      "icon": "🧵",
+      "blurb": "Al-Mansur chose the site because 'there is no obstacle between us and China'.",
+      "at": [
+        33.3255,
+        44.3695
+      ]
+    },
+    "BNK": {
+      "name": "Money changers",
+      "icon": "🪙",
+      "blurb": "Money changers and the cheque, from the Persian sakk, let merchants move money across the empire.",
+      "at": [
+        33.3252,
+        44.371
+      ]
+    },
+    "PFM": {
+      "name": "Perfumers",
+      "icon": "🌹",
+      "blurb": "Rosewater, musk and ambergris.",
+      "at": [
+        33.3248,
+        44.369
+      ]
+    },
+    "BAK": {
+      "name": "Bakers' ovens",
+      "icon": "🍞",
+      "blurb": "Bread ovens on every street.",
+      "at": [
+        33.3258,
+        44.3685
+      ]
+    },
+    "TGR": {
+      "name": "The Tigris quays",
+      "icon": "⚓",
+      "blurb": "The Tigris quays, lined with boats from all over the world.",
+      "at": [
+        33.34,
+        44.385
+      ]
+    },
+    "BRG": {
+      "name": "The bridge of boats",
+      "icon": "🌉",
+      "blurb": "Bridges of boats joined the two banks.",
+      "at": [
+        33.342,
+        44.386
+      ]
+    },
+    "SHP": {
+      "name": "Ships from Basra",
+      "icon": "⛵",
+      "blurb": "Ships came up from Basra, the port for the Indian Ocean.",
+      "at": [
+        33.335,
+        44.387
+      ]
+    },
+    "RSF": {
+      "name": "Rusafa",
+      "icon": "🏘️",
+      "blurb": "The east-bank quarter built for al-Mansur's son al-Mahdi.",
+      "at": [
+        33.35,
+        44.395
+      ]
+    },
+    "QSR": {
+      "name": "The Khuld palace",
+      "icon": "🏰",
+      "blurb": "The Palace of Eternity on the river, Harun's favourite in Baghdad.",
+      "at": [
+        33.346,
+        44.383
+      ]
+    },
+    "MSC": {
+      "name": "Musicians at court",
+      "icon": "🎵",
+      "blurb": "Ibrahim al-Mawsili and his son Ishaq, the great court musicians.",
+      "at": [
+        33.346,
+        44.3832
+      ]
+    },
+    "POE": {
+      "name": "Abu Nuwas reciting",
+      "icon": "🍷",
+      "blurb": "Abu Nuwas, the court poet of wine and love, whom the Nights made into Harun's companion.",
+      "at": [
+        33.333,
+        44.372
+      ]
+    },
+    "CHS": {
+      "name": "A game of chess",
+      "icon": "♟️",
+      "blurb": "Chess had come from India via Persia; Harun is said to have played.",
+      "at": [
+        33.3405,
+        44.3725
+      ]
+    },
+    "HMM": {
+      "name": "A hammam",
+      "icon": "♨️",
+      "blurb": "Thousands of bathhouses, says a later chronicler.",
+      "at": [
+        33.327,
+        44.372
+      ]
+    },
+    "PLO": {
+      "name": "Polo on the maidan",
+      "icon": "🏇",
+      "blurb": "Polo, a Persian game, played by the caliph and courtiers.",
+      "at": [
+        33.338,
+        44.376
+      ]
+    },
+    "STY": {
+      "name": "Storytellers of the Thousand and One Nights",
+      "icon": "🗣️",
+      "blurb": "Storytellers told tales that later became the Thousand and One Nights, compiled centuries afterwards.",
+      "at": [
+        33.326,
+        44.371
+      ]
+    },
+    "HRB": {
+      "name": "The Harbiyya quarter",
+      "icon": "🏘️",
+      "blurb": "The quarter of the army's commanders, north of the Round City.",
+      "at": [
+        33.36,
+        44.36
+      ]
+    },
+    "QRY": {
+      "name": "The Quraysh cemetery",
+      "icon": "🪦",
+      "blurb": "The cemetery where Imam Musa al-Kazim was buried in 799; Kadhimiya grew around his tomb.",
+      "at": [
+        33.38,
+        44.34
+      ]
+    },
+    "BRM": {
+      "name": "The Barmakid palaces",
+      "icon": "🏰",
+      "blurb": "The palaces of the Barmakids, Harun's all-powerful ministers. In 803 he had them overthrown.",
+      "at": [
+        33.36,
+        44.395
+      ]
+    },
+    "GRD": {
+      "name": "Palace gardens",
+      "icon": "🌴",
+      "blurb": "Walled gardens with pools along the canals.",
+      "at": [
+        33.355,
+        44.39
+      ]
+    },
+    "CNL": {
+      "name": "The Sarat canal",
+      "icon": "🌊",
+      "blurb": "Canals from the Euphrates crossed the city to the Tigris.",
+      "at": [
+        33.33,
+        44.36
+      ]
+    },
+    "CTS": {
+      "name": "Ctesiphon's arch",
+      "icon": "🏛️",
+      "blurb": "The great brick arch of the Sasanian kings' palace, 30 kilometres downriver.",
+      "at": [
+        33.0936,
+        44.5806
+      ]
+    },
+    "KFA": {
+      "name": "Kufa",
+      "icon": "🕌",
+      "blurb": "The garrison city where Ali was buried nearby at Najaf.",
+      "at": [
+        32.03,
+        44.4
+      ]
+    },
+    "RQA": {
+      "name": "Raqqa, the summer court",
+      "icon": "🏰",
+      "blurb": "Harun's capital from 796, on the Euphrates near the Byzantine frontier.",
+      "at": [
+        35.95,
+        39.02
+      ]
+    },
+    "BAB": {
+      "name": "The ruins of Babylon",
+      "icon": "🏚️",
+      "blurb": "The mounds of ancient Babylon, quarried for bricks.",
+      "at": [
+        32.5422,
+        44.421
+      ]
+    },
+    "KRB": {
+      "name": "Karbala",
+      "icon": "🕌",
+      "blurb": "The shrine of Husayn, killed here in 680. Harun had it torn down.",
+      "at": [
+        32.616,
+        44.025
+      ]
+    },
+    "ANB": {
+      "name": "Anbar",
+      "icon": "🏘️",
+      "blurb": "The town on the Euphrates, an early Abbasid capital.",
+      "at": [
+        33.38,
+        43.72
+      ]
+    },
+    "DIR": {
+      "name": "A Christian monastery's wine",
+      "icon": "🍷",
+      "blurb": "Christian monasteries around Baghdad sold wine, and poets sang of their gardens.",
+      "at": [
+        33.4,
+        44.28
+      ]
+    },
+    "NHR": {
+      "name": "The Nahrawan canal",
+      "icon": "🌊",
+      "blurb": "The great irrigation canal east of the Tigris.",
+      "at": [
+        33.5,
+        44.8
+      ]
+    },
+    "$ZAW": {
+      "name": "A zawraq river boat",
+      "icon": "🚣",
+      "blurb": "A small boat on the Tigris."
+    },
+    "$DNK": {
+      "name": "A donkey",
+      "icon": "🫏",
+      "blurb": "A donkey."
+    },
+    "$HRS": {
+      "name": "A barid post horse",
+      "icon": "🐎",
+      "blurb": "A horse of the barid, the caliph's post and intelligence service."
+    }
+  }
+}

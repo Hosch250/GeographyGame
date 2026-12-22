@@ -1,0 +1,399 @@
+{
+  "deck": "changan742",
+  "title": "Chang'an",
+  "tiles": {
+    "DMG": {
+      "name": "The Daming Palace",
+      "icon": "🏯",
+      "blurb": "The Palace of Great Brilliance on a rise north-east of the walls, the emperors' main seat for most of the dynasty.",
+      "at": [
+        34.286,
+        108.959
+      ]
+    },
+    "HYD": {
+      "name": "The Hanyuan Hall audience",
+      "icon": "👑",
+      "blurb": "The Hanyuan Hall, raised high on a terrace, where foreign envoys and officials were received at New Year.",
+      "at": [
+        34.283,
+        108.96
+      ]
+    },
+    "XQG": {
+      "name": "The Xingqing Palace",
+      "icon": "🏯",
+      "blurb": "Emperor Xuanzong's own palace in the east of the city, built on the site of his princely mansion.",
+      "at": [
+        34.262,
+        108.977
+      ]
+    },
+    "PEO": {
+      "name": "The Pear Garden musicians",
+      "icon": "🎶",
+      "blurb": "Xuanzong trained hundreds of musicians and dancers himself; actors in China are still called disciples of the Pear Garden.",
+      "at": [
+        34.288,
+        108.956
+      ]
+    },
+    "YGF": {
+      "name": "Yang Guifei",
+      "icon": "🌺",
+      "blurb": "Yang Yuhuan entered the palace around this time and became Precious Consort in 745. Her family's power helped bring on the An Lushan rebellion.",
+      "at": [
+        34.2625,
+        108.9765
+      ]
+    },
+    "TIC": {
+      "name": "The Taiji Palace",
+      "icon": "🏯",
+      "blurb": "The original palace at the north end of the main axis.",
+      "at": [
+        34.27,
+        108.942
+      ]
+    },
+    "IMP": {
+      "name": "The Imperial City ministries",
+      "icon": "🏛️",
+      "blurb": "The walled government quarter south of the palace.",
+      "at": [
+        34.262,
+        108.942
+      ]
+    },
+    "ZQM": {
+      "name": "The Zhuque gate",
+      "icon": "🚪",
+      "blurb": "The Red Bird gate, the main southern gate of the Imperial City.",
+      "at": [
+        34.258,
+        108.942
+      ]
+    },
+    "ZQA": {
+      "name": "The Zhuque avenue",
+      "icon": "🛣️",
+      "blurb": "The main avenue, about 150 metres wide, running south from the Zhuque gate.",
+      "at": [
+        34.24,
+        108.942
+      ]
+    },
+    "EXM": {
+      "name": "The civil service exams",
+      "icon": "📝",
+      "blurb": "Candidates from across the empire sat the examinations in poetry and classics for posts in government.",
+      "at": [
+        34.261,
+        108.943
+      ]
+    },
+    "HLA": {
+      "name": "The Hanlin Academy",
+      "icon": "🖌️",
+      "blurb": "The emperor's scholars and writers. Li Bai was given a post here in 742.",
+      "at": [
+        34.284,
+        108.958
+      ]
+    },
+    "WMK": {
+      "name": "The West Market",
+      "icon": "🧺",
+      "blurb": "The West Market, end of the Silk Road, full of foreign merchants and goods.",
+      "at": [
+        34.257,
+        108.925
+      ]
+    },
+    "SGD": {
+      "name": "Sogdian merchants",
+      "icon": "🐫",
+      "blurb": "Merchants from Samarkand and Bukhara ran much of the Silk Road trade.",
+      "at": [
+        34.256,
+        108.923
+      ]
+    },
+    "PRS": {
+      "name": "The Persian temple",
+      "icon": "🔥",
+      "blurb": "Fire temples for Zoroastrian traders from Persia and Sogdia.",
+      "at": [
+        34.258,
+        108.922
+      ]
+    },
+    "HUJ": {
+      "name": "A hu girl's wine shop",
+      "icon": "🍷",
+      "blurb": "Central Asian women serving grape wine, a favourite theme of Li Bai's poems.",
+      "at": [
+        34.2565,
+        108.926
+      ]
+    },
+    "NST": {
+      "name": "The Nestorian church",
+      "icon": "✝️",
+      "blurb": "The Church of the East had been allowed to build churches since 635. Its famous stone tablet was set up in 781.",
+      "at": [
+        34.262,
+        108.92
+      ]
+    },
+    "CML": {
+      "name": "Camel caravans arriving",
+      "icon": "🐫",
+      "blurb": "Caravans arriving from the west through the Kaiyuan gate.",
+      "at": [
+        34.2575,
+        108.924
+      ]
+    },
+    "EMK": {
+      "name": "The East Market",
+      "icon": "🧺",
+      "blurb": "The East Market, closer to the noble houses, selling luxury goods.",
+      "at": [
+        34.258,
+        108.97
+      ]
+    },
+    "PRT": {
+      "name": "Woodblock printers",
+      "icon": "📜",
+      "blurb": "Woodblock-printed Buddhist charms and calendars were sold in the city.",
+      "at": [
+        34.2575,
+        108.971
+      ]
+    },
+    "PNG": {
+      "name": "Pingkang ward",
+      "icon": "🏮",
+      "blurb": "The ward of courtesans and entertainers by the East Market, where exam candidates celebrated.",
+      "at": [
+        34.261,
+        108.964
+      ]
+    },
+    "LIB": {
+      "name": "Li Bai drinking",
+      "icon": "🍶",
+      "blurb": "Li Bai, already famous, drank in the city's taverns. Du Fu called him one of the 'eight immortals of the wine cup'.",
+      "at": [
+        34.259,
+        108.969
+      ]
+    },
+    "TEA": {
+      "name": "A teahouse",
+      "icon": "🍵",
+      "blurb": "Tea drinking was spreading. Lu Yu would write The Classic of Tea around 760.",
+      "at": [
+        34.2585,
+        108.968
+      ]
+    },
+    "SLK": {
+      "name": "The silk shops",
+      "icon": "🧵",
+      "blurb": "Silk was also money: officials were paid in bolts of it.",
+      "at": [
+        34.2578,
+        108.9705
+      ]
+    },
+    "DCE": {
+      "name": "Da Ci'en temple and its pagoda",
+      "icon": "🛕",
+      "blurb": "The temple where the pilgrim Xuanzang translated the scriptures he brought from India, with its tall brick pagoda.",
+      "at": [
+        34.2195,
+        108.964
+      ]
+    },
+    "JFS": {
+      "name": "Jianfu temple",
+      "icon": "🛕",
+      "blurb": "The temple of the Small Wild Goose Pagoda, built in 707.",
+      "at": [
+        34.24,
+        108.94
+      ]
+    },
+    "XGS": {
+      "name": "Xingshan temple",
+      "icon": "🛕",
+      "blurb": "A great temple where Indian monks taught esoteric Buddhism.",
+      "at": [
+        34.235,
+        108.942
+      ]
+    },
+    "XMS": {
+      "name": "Ximing temple",
+      "icon": "🛕",
+      "blurb": "The temple whose plan Japanese monks copied for Nara's Daian-ji.",
+      "at": [
+        34.255,
+        108.918
+      ]
+    },
+    "DAO": {
+      "name": "A Daoist abbey",
+      "icon": "☯️",
+      "blurb": "The Tang emperors claimed descent from Laozi and favoured Daoism.",
+      "at": [
+        34.239,
+        108.944
+      ]
+    },
+    "QJS": {
+      "name": "Qinglong temple",
+      "icon": "🛕",
+      "blurb": "The temple where the Japanese monk Kūkai would study in 805.",
+      "at": [
+        34.231,
+        108.984
+      ]
+    },
+    "QJP": {
+      "name": "Qujiang Pool",
+      "icon": "🏞️",
+      "blurb": "The lake park in the south-east corner, where successful exam candidates held a banquet.",
+      "at": [
+        34.205,
+        108.99
+      ]
+    },
+    "FLY": {
+      "name": "The Lantern Festival",
+      "icon": "🏮",
+      "blurb": "On the fifteenth night of the New Year the curfew was lifted and the city filled with lanterns.",
+      "at": [
+        34.26,
+        108.96
+      ]
+    },
+    "GRD": {
+      "name": "The Furong garden",
+      "icon": "🌸",
+      "blurb": "The Lotus Garden, an imperial park by the Qujiang Pool.",
+      "at": [
+        34.207,
+        108.988
+      ]
+    },
+    "XCM": {
+      "name": "Xingqing lake",
+      "icon": "🌊",
+      "blurb": "The lake in the Xingqing Palace grounds.",
+      "at": [
+        34.261,
+        108.978
+      ]
+    },
+    "POL": {
+      "name": "Polo on the palace field",
+      "icon": "🏇",
+      "blurb": "Polo, brought from Persia, was played by emperors and court women alike.",
+      "at": [
+        34.287,
+        108.957
+      ]
+    },
+    "HQC": {
+      "name": "Huaqing hot springs",
+      "icon": "♨️",
+      "blurb": "The hot springs palace where Xuanzong wintered with Yang Guifei.",
+      "at": [
+        34.363,
+        109.212
+      ]
+    },
+    "LSH": {
+      "name": "Mount Li",
+      "icon": "⛰️",
+      "blurb": "The mountain above the hot springs.",
+      "at": [
+        34.35,
+        109.22
+      ]
+    },
+    "QIN": {
+      "name": "The First Emperor's mound",
+      "icon": "⚱️",
+      "blurb": "The great burial mound of Qin Shi Huang. His buried army had not yet been found.",
+      "at": [
+        34.381,
+        109.254
+      ]
+    },
+    "ZNS": {
+      "name": "The Zhongnan mountains",
+      "icon": "🏔️",
+      "blurb": "The mountains south of the city, full of hermits and monasteries.",
+      "at": [
+        33.98,
+        108.9
+      ]
+    },
+    "FMS": {
+      "name": "Famen temple",
+      "icon": "🛕",
+      "blurb": "The temple keeping a finger bone of the Buddha, brought to the capital in grand processions.",
+      "at": [
+        34.438,
+        107.903
+      ]
+    },
+    "QLL": {
+      "name": "The Qianling tomb",
+      "icon": "⚱️",
+      "blurb": "The tomb of Emperor Gaozong and Empress Wu Zetian, the only woman to rule China in her own name.",
+      "at": [
+        34.569,
+        108.219
+      ]
+    },
+    "WEI": {
+      "name": "The Wei river bridge",
+      "icon": "🌉",
+      "blurb": "The bridge over the Wei river on the road west.",
+      "at": [
+        34.38,
+        108.88
+      ]
+    },
+    "BAQ": {
+      "name": "Ba bridge farewells",
+      "icon": "🌿",
+      "blurb": "Travellers leaving the capital were seen off at the Ba bridge with a willow branch.",
+      "at": [
+        34.28,
+        109.08
+      ]
+    },
+    "$HRS": {
+      "name": "A Ferghana horse",
+      "icon": "🐎",
+      "blurb": "The prized 'heavenly horses' from Ferghana."
+    },
+    "$CRT": {
+      "name": "An ox cart",
+      "icon": "🐂",
+      "blurb": "An ox cart."
+    },
+    "$CNL": {
+      "name": "The Guangyun canal boat",
+      "icon": "⛵",
+      "blurb": "The canal along the Wei carried grain to the capital."
+    }
+  }
+}

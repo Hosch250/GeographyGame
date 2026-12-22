@@ -1,0 +1,245 @@
+{
+  "deck": "chilkoot1898",
+  "title": "The Chilkoot Trail",
+  "tiles": {
+    "DYE": {
+      "name": "Dyea",
+      "icon": "🏘️",
+      "blurb": "A boom town at the head of the Taiya inlet, where stampeders landed. It was a ghost town by 1903.",
+      "today": "Dyea, Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "SKG": {
+      "name": "Landing at Skagway",
+      "icon": "⚓",
+      "blurb": "The rival port for the White Pass, run by the con man Soapy Smith until he was shot in July 1898.",
+      "today": "Skagway, Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "OUT": {
+      "name": "A ton of goods",
+      "icon": "📦",
+      "blurb": "The Mounted Police let no one into Canada without a year's supplies, about a ton.",
+      "today": "Dyea, Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "FIN": {
+      "name": "Finnegan's Point",
+      "icon": "⛺",
+      "blurb": "A camp on the trail.",
+      "today": "Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "CNY": {
+      "name": "Canyon City",
+      "icon": "🏘️",
+      "blurb": "A tent town where the trail entered the canyon.",
+      "today": "Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "PLS": {
+      "name": "Pleasant Camp",
+      "icon": "⛺",
+      "blurb": "A camp on the way up.",
+      "today": "Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "SHP": {
+      "name": "Sheep Camp",
+      "icon": "⛺",
+      "blurb": "The last camp below the pass, with hotels and saloons in tents.",
+      "today": "Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "SCL": {
+      "name": "The Scales",
+      "icon": "⚖️",
+      "blurb": "Packers reweighed loads here and charged more for the last climb.",
+      "today": "Alaska, USA",
+      "src": "Berton, Klondike"
+    },
+    "GST": {
+      "name": "The Golden Stairs",
+      "icon": "🧗",
+      "blurb": "About 1,500 steps cut in the ice. Climbers trudged up in a single line, many times over, to carry their ton.",
+      "today": "Alaska, USA–British Columbia",
+      "src": "Berton, Klondike"
+    },
+    "SUM": {
+      "name": "Chilkoot summit",
+      "icon": "🏔️",
+      "blurb": "The top of the pass.",
+      "today": "Alaska, USA–British Columbia",
+      "src": "Berton, Klondike"
+    },
+    "NWM": {
+      "name": "The Mounted Police post",
+      "icon": "🇨🇦",
+      "blurb": "The North-West Mounted Police held the summit, checked supplies and collected duty.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike",
+      "debated": "The border here was disputed until 1903."
+    },
+    "SLD": {
+      "name": "Sliding down the far side",
+      "icon": "🛷",
+      "blurb": "Men slid down the far side on their backsides.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "CRT": {
+      "name": "Crater Lake",
+      "icon": "🌊",
+      "blurb": "A lake below the summit.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "HPY": {
+      "name": "Happy Camp",
+      "icon": "⛺",
+      "blurb": "A camp in the valley.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "DPL": {
+      "name": "Deep Lake",
+      "icon": "🌊",
+      "blurb": "A lake on the way down.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "LND": {
+      "name": "Lindeman City",
+      "icon": "🏘️",
+      "blurb": "A tent city at the head of the lakes, where boats were built.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "WHP": {
+      "name": "Whipsawing lumber",
+      "icon": "🪚",
+      "blurb": "Two men sawed planks by hand, one above, one below; partnerships broke up over it.",
+      "today": "British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "BEN": {
+      "name": "Lake Bennett",
+      "icon": "⛵",
+      "blurb": "About 30,000 people camped here building boats over the winter.",
+      "today": "Bennett, British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "FLT": {
+      "name": "The spring breakup",
+      "icon": "🧊",
+      "blurb": "On 29 May 1898 the ice went out, and some 7,000 homemade boats set off.",
+      "today": "Bennett, British Columbia, Canada",
+      "src": "Berton, Klondike"
+    },
+    "TAG": {
+      "name": "Tagish Post",
+      "icon": "🇨🇦",
+      "blurb": "The Mounted Police numbered and registered every boat.",
+      "today": "Tagish, Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "MLS": {
+      "name": "Miles Canyon",
+      "icon": "🏞️",
+      "blurb": "A narrow canyon of rushing water.",
+      "today": "Whitehorse, Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "WHR": {
+      "name": "Whitehorse Rapids",
+      "icon": "🌊",
+      "blurb": "After many drownings, Sam Steele of the Mounted Police required licensed pilots.",
+      "today": "Whitehorse, Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "LBG": {
+      "name": "Lake Laberge",
+      "icon": "🌊",
+      "blurb": "A long lake, later made famous by Robert Service's poem.",
+      "today": "Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "FFR": {
+      "name": "Five Finger Rapids",
+      "icon": "🌊",
+      "blurb": "Rocks split the river into five channels.",
+      "today": "Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "SLK": {
+      "name": "Fort Selkirk",
+      "icon": "🏰",
+      "blurb": "An old trading post.",
+      "today": "Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "STW": {
+      "name": "The Stewart River",
+      "icon": "🌊",
+      "blurb": "A river joining the Yukon.",
+      "today": "Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "DWS": {
+      "name": "Dawson City",
+      "icon": "🏘️",
+      "blurb": "A boom town of up to 30,000. Most newcomers found the good claims already taken.",
+      "today": "Dawson City, Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "BNZ": {
+      "name": "Bonanza Creek",
+      "icon": "🪙",
+      "blurb": "Where Skookum Jim, Dawson Charlie and George Carmack found gold in August 1896.",
+      "today": "Yukon, Canada",
+      "src": "Berton, Klondike"
+    },
+    "TNT": {
+      "name": "Tent camp",
+      "icon": "⛺",
+      "blurb": "Tents in the snow.",
+      "src": "Berton, Klondike"
+    },
+    "CCH": {
+      "name": "Moving the cache",
+      "icon": "📦",
+      "blurb": "Stampeders moved their goods in stages, a few miles at a time, back and forth.",
+      "src": "Berton, Klondike"
+    },
+    "STM": {
+      "name": "Fellow stampeders",
+      "icon": "👥",
+      "blurb": "Clerks, doctors and teachers, few of whom had ever mined.",
+      "src": "Berton, Klondike"
+    },
+    "$PKR": {
+      "name": "Tlingit packers",
+      "icon": "🎒",
+      "blurb": "Tlingit and other Indigenous packers carried loads over the pass for a fee by the pound.",
+      "src": "Berton, Klondike"
+    },
+    "$TRM": {
+      "name": "The aerial tramway",
+      "icon": "🚡",
+      "blurb": "Aerial tramways hauled goods up the pass for those who could pay.",
+      "src": "Berton, Klondike"
+    },
+    "~AVA": {
+      "name": "Avalanche at the Scales",
+      "icon": "🏔️",
+      "blurb": "On 3 April 1898 an avalanche near the Scales buried about 65 people. It locks day 2 until the next turn of whoever drew it.",
+      "src": "Berton, Klondike"
+    },
+    "~ICE": {
+      "name": "Ice on the lakes",
+      "icon": "🧊",
+      "blurb": "Ice on the lakes until late May. It locks day 4 until the next turn of whoever drew it.",
+      "src": "Berton, Klondike"
+    }
+  }
+}

@@ -3,6 +3,7 @@ import { draggedHeight, useSheetDrag } from "../../ui/useSheetDrag";
 import DeckFace from "./DeckFace";
 import type { Tour, TourMode, TourNode } from "./model";
 import { Caret } from "../../ui/Caret";
+import { TourTimelineList } from "./TourTimeline";
 
 const DEPTH_CLASS = ["cont", "child", "grand", "deep"];
 
@@ -16,6 +17,8 @@ const DEPTH_CLASS = ["cont", "child", "grand", "deep"];
 export default function TourMobile({
   tour,
   mode,
+  view = "tree",
+  onView,
   selected,
   sheet,
   onPick,
@@ -23,6 +26,10 @@ export default function TourMobile({
 }: {
   tour: Tour;
   mode: TourMode;
+  /** The past's tree can show as a timeline instead. */
+  view?: "tree" | "timeline";
+  /** Shows the Tree / Timeline switch. */
+  onView?: (view: "tree" | "timeline") => void;
   selected: string;
   /** The details sheet's content, when it's open. */
   sheet: ReactNode | null;
@@ -34,7 +41,7 @@ export default function TourMobile({
   // one (a visa card's "See the tour"); the home page's own pick is a continent, and then all start folded
   const [unfolded, setUnfolded] = useState(() => {
     const picked = tour.byId[selected];
-    return new Set(picked && picked.kind !== "continent" ? tour.pathTo(picked.id).map((n) => n.id) : []);
+    return new Set(picked && picked.kind !== "continent" && picked.kind !== "region" ? tour.pathTo(picked.id).map((n) => n.id) : []);
   });
   const toggle = (id: string) =>
     setUnfolded((was) => {
@@ -120,8 +127,23 @@ export default function TourMobile({
         ];
       });
 
+  const views = onView && (
+    <div className="m-views" role="group" aria-label="View">
+      <button type="button" aria-pressed={view === "tree"} onClick={() => onView("tree")}>
+        Tree
+      </button>
+      <button type="button" aria-pressed={view === "timeline"} onClick={() => onView("timeline")}>
+        Timeline
+      </button>
+    </div>
+  );
+
   return (
     <div className="m-tour">
+      {views}
+      {view === "timeline" ? (
+        <TourTimelineList tour={tour} mode={mode} selected={selected} onPick={onPick} />
+      ) : (
       <div className="m-list">
         {tour.continents.map((c) => {
           const decks = top(c);
@@ -149,6 +171,7 @@ export default function TourMobile({
           );
         })}
       </div>
+      )}
       {sheet && (
         <>
           <div className="m-sheet-scrim" onClick={onCloseSheet} />

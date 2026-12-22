@@ -1,0 +1,334 @@
+{
+  "deck": "railroad1869",
+  "title": "The first transcontinental railroad",
+  "tiles": {
+    "UPD": {
+      "name": "The Union Pacific depot",
+      "icon": "🚉",
+      "blurb": "The Union Pacific began building west from Omaha in 1865.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "MSR": {
+      "name": "The Missouri ferry",
+      "icon": "⛴️",
+      "blurb": "Passengers from the east crossed the Missouri by ferry until a bridge opened in 1872.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "TKT": {
+      "name": "A ticket west",
+      "icon": "🎫",
+      "blurb": "The trip to California shrank from months to about a week.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "PLM": {
+      "name": "A Pullman sleeper",
+      "icon": "🛏️",
+      "blurb": "Pullman sleeping cars for those who could pay.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "IMM": {
+      "name": "The emigrant car",
+      "icon": "🚃",
+      "blurb": "Emigrants rode in crowded cars with wooden benches, as Robert Louis Stevenson did in 1879.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Stevenson, Across the Plains"
+    },
+    "HTL": {
+      "name": "The Herndon House",
+      "icon": "🏨",
+      "blurb": "A hotel used as Union Pacific offices.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "SHP": {
+      "name": "The railroad shops",
+      "icon": "🔧",
+      "blurb": "The company's workshops.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "TEL": {
+      "name": "The telegraph office",
+      "icon": "📟",
+      "blurb": "The telegraph followed the track.",
+      "today": "Omaha, Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "PLT": {
+      "name": "The Platte line",
+      "icon": "🛤️",
+      "blurb": "The line ran up the Platte valley, the route of the old Oregon Trail.",
+      "today": "Nebraska, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CNB": {
+      "name": "Council Bluffs",
+      "icon": "🏘️",
+      "blurb": "President Lincoln named it the line's eastern end.",
+      "today": "Council Bluffs, Iowa, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "HLT": {
+      "name": "Hell on Wheels town",
+      "icon": "⛺",
+      "blurb": "Tent towns of saloons and gambling moved with the railhead.",
+      "today": "Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "SHR": {
+      "name": "Sherman Summit",
+      "icon": "⛰️",
+      "blurb": "At 8,247 feet, the highest point on the line.",
+      "today": "Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "DLB": {
+      "name": "Dale Creek Bridge",
+      "icon": "🌉",
+      "blurb": "A tall wooden trestle over a deep ravine.",
+      "today": "Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "FRT": {
+      "name": "Fort D. A. Russell",
+      "icon": "🏰",
+      "blurb": "An army post founded in 1867 to guard the line.",
+      "today": "Cheyenne, Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CTL": {
+      "name": "Cattle pens",
+      "icon": "🐄",
+      "blurb": "The railroad would carry cattle to eastern markets.",
+      "today": "Cheyenne, Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "SAL": {
+      "name": "A saloon",
+      "icon": "🍺",
+      "blurb": "A saloon.",
+      "today": "Cheyenne, Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "BUF": {
+      "name": "Buffalo from the train",
+      "icon": "🦬",
+      "blurb": "Passengers shot buffalo from the windows. The herds were nearly wiped out within twenty years.",
+      "today": "Plains, USA",
+      "src": "Isenberg, The Destruction of the Bison"
+    },
+    "LRM": {
+      "name": "Laramie",
+      "icon": "🏘️",
+      "blurb": "A town born with the railroad in 1868.",
+      "today": "Laramie, Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "DEP": {
+      "name": "The Cheyenne depot",
+      "icon": "🚉",
+      "blurb": "Cheyenne grew from nothing in 1867.",
+      "today": "Cheyenne, Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "YRD": {
+      "name": "The rail yard",
+      "icon": "🛤️",
+      "blurb": "The rail yard.",
+      "today": "Cheyenne, Wyoming, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "GSP": {
+      "name": "The golden spike",
+      "icon": "🪙",
+      "blurb": "Leland Stanford tapped in a ceremonial golden spike on 10 May 1869.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "DNE": {
+      "name": "\"DONE\"",
+      "icon": "📟",
+      "blurb": "The telegraph flashed one word to the nation: DONE.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "JUP": {
+      "name": "The Jupiter",
+      "icon": "🚂",
+      "blurb": "The Central Pacific's locomotive at the ceremony.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "ENG": {
+      "name": "Engine No. 119",
+      "icon": "🚂",
+      "blurb": "The Union Pacific's locomotive, which met the Jupiter nose to nose.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "TEN": {
+      "name": "Ten miles of track in a day",
+      "icon": "🛤️",
+      "blurb": "On 28 April 1869 a Central Pacific crew laid just over ten miles of track in a day, a record.",
+      "today": "Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CHN": {
+      "name": "Chinese track crews",
+      "icon": "👷",
+      "blurb": "Most Central Pacific workers were Chinese. They did the hardest work and were left out of the celebration photographs.",
+      "today": "Promontory, Utah, USA",
+      "src": "Chang, Ghosts of Gold Mountain"
+    },
+    "IRS": {
+      "name": "Irish track crews",
+      "icon": "👷",
+      "blurb": "Many Union Pacific workers were Irish immigrants and Civil War veterans.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "OGD": {
+      "name": "Ogden",
+      "icon": "🏘️",
+      "blurb": "Soon to become the junction of the two lines.",
+      "today": "Ogden, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "UPE": {
+      "name": "The Union Pacific end",
+      "icon": "🛤️",
+      "blurb": "The Union Pacific's end of track.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CPE": {
+      "name": "The Central Pacific end",
+      "icon": "🛤️",
+      "blurb": "The Central Pacific's end of track.",
+      "today": "Promontory, Utah, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CPS": {
+      "name": "The Central Pacific station",
+      "icon": "🚉",
+      "blurb": "The Central Pacific began building east from here in 1863.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "BIG": {
+      "name": "The Big Four",
+      "icon": "💰",
+      "blurb": "Stanford, Huntington, Hopkins and Crocker, merchants who became railroad barons.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CAP": {
+      "name": "The state capitol",
+      "icon": "🏛️",
+      "blurb": "The state capitol, still being built, finished in 1874.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "RVR": {
+      "name": "The riverboats to San Francisco",
+      "icon": "🚢",
+      "blurb": "Riverboats carried passengers on to San Francisco.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "OLD": {
+      "name": "Old Sacramento",
+      "icon": "🏘️",
+      "blurb": "The gold-rush town by the river.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "GLD": {
+      "name": "Gold rush stores",
+      "icon": "🏪",
+      "blurb": "Huntington and Hopkins had made their money selling hardware to miners.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "SUT": {
+      "name": "Sutter's Fort",
+      "icon": "🏰",
+      "blurb": "John Sutter's old fort.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "ORC": {
+      "name": "Fruit orchards",
+      "icon": "🍑",
+      "blurb": "Fruit could now reach eastern markets.",
+      "today": "California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "FRN": {
+      "name": "Front Street",
+      "icon": "🛣️",
+      "blurb": "Ground was broken on Front Street in January 1863.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "LVL": {
+      "name": "The levee",
+      "icon": "🌊",
+      "blurb": "The levee along the Sacramento River.",
+      "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "$PLN": {
+      "name": "Across the plains",
+      "icon": "🚂",
+      "blurb": "Across the plains.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "$NBR": {
+      "name": "Along the Platte",
+      "icon": "🚂",
+      "blurb": "Along the Platte.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "$WAS": {
+      "name": "Through the Wasatch",
+      "icon": "⛰️",
+      "blurb": "Through the Wasatch mountains.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "$ECH": {
+      "name": "Down Echo Canyon",
+      "icon": "🏞️",
+      "blurb": "Down a red-rock canyon, where Mormon crews built the grade.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "$SRA": {
+      "name": "Over the Sierra Nevada",
+      "icon": "🏔️",
+      "blurb": "The Central Pacific blasted tunnels through the Sierra granite.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "$SNS": {
+      "name": "Through the snowsheds",
+      "icon": "🚂",
+      "blurb": "Miles of wooden sheds kept snow off the track.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "~SNO": {
+      "name": "Snow on the Sierra",
+      "icon": "❄️",
+      "blurb": "Deep snow in the Sierra. It locks day 9 until the next turn of whoever drew it.",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "~HRD": {
+      "name": "Buffalo on the track",
+      "icon": "🦬",
+      "blurb": "A buffalo herd crossing the line. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Isenberg, The Destruction of the Bison"
+    }
+  }
+}

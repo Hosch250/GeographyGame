@@ -1,0 +1,216 @@
+{
+  "deck": "abbasid850",
+  "title": "The Abbasid Caliphate",
+  "tiles": {
+    "SWD": {
+      "name": "Iraq (the Sawad)",
+      "icon": "",
+      "blurb": "Capital: Samarra and Baghdad.",
+      "today": "Central and southern Iraq"
+    },
+    "JIB": {
+      "name": "Jibal",
+      "icon": "",
+      "blurb": "Capital: Hamadan.",
+      "today": "Western Iran"
+    },
+    "AZR": {
+      "name": "Azerbaijan",
+      "icon": "",
+      "blurb": "Capital: Ardabil.",
+      "today": "North-western Iran"
+    },
+    "ARN": {
+      "name": "Arminiya",
+      "icon": "",
+      "blurb": "Capital: Dvin.",
+      "today": "Armenia and the southern Caucasus"
+    },
+    "JAZ": {
+      "name": "Jazira",
+      "icon": "",
+      "blurb": "Capital: Mosul.",
+      "today": "Northern Iraq, north-eastern Syria and south-eastern Turkey"
+    },
+    "QIN": {
+      "name": "Qinnasrin",
+      "icon": "",
+      "blurb": "Capital: Aleppo.",
+      "today": "Northern Syria"
+    },
+    "THG": {
+      "name": "The Thughur",
+      "icon": "",
+      "blurb": "Capital: Tarsus.",
+      "today": "Cilicia, the frontier with Byzantium"
+    },
+    "HMS": {
+      "name": "Hims",
+      "icon": "",
+      "blurb": "Capital: Hims.",
+      "today": "Central Syria"
+    },
+    "DMS": {
+      "name": "Damascus",
+      "icon": "",
+      "blurb": "Capital: Damascus.",
+      "today": "Southern Syria"
+    },
+    "URD": {
+      "name": "Urdunn",
+      "icon": "",
+      "blurb": "Capital: Tiberias.",
+      "today": "Galilee and Jordan"
+    },
+    "FIL": {
+      "name": "Filastin",
+      "icon": "",
+      "blurb": "Capital: Ramla.",
+      "today": "Palestine and Israel"
+    },
+    "MIS": {
+      "name": "Egypt",
+      "icon": "",
+      "blurb": "Capital: Fustat.",
+      "today": "Egypt"
+    },
+    "BRQ": {
+      "name": "Barqa",
+      "icon": "",
+      "blurb": "Capital: Barqa.",
+      "today": "Cyrenaica, Libya"
+    },
+    "IFR": {
+      "name": "Ifriqiya",
+      "icon": "",
+      "blurb": "Capital: Kairouan.",
+      "today": "Tunisia, under the Aghlabids"
+    },
+    "HJZ": {
+      "name": "Hijaz",
+      "icon": "",
+      "blurb": "Capital: Mecca.",
+      "today": "The Hijaz, Saudi Arabia"
+    },
+    "YMM": {
+      "name": "Yamama",
+      "icon": "",
+      "blurb": "Capital: Hajr.",
+      "today": "Central Arabia"
+    },
+    "YMN": {
+      "name": "Yemen",
+      "icon": "",
+      "blurb": "Capital: Sanaa.",
+      "today": "Yemen"
+    },
+    "BAH": {
+      "name": "Bahrayn",
+      "icon": "",
+      "blurb": "Capital: Hajar.",
+      "today": "Eastern Arabia"
+    },
+    "UMN": {
+      "name": "Oman",
+      "icon": "",
+      "blurb": "Capital: Nizwa.",
+      "today": "Oman"
+    },
+    "KHZ": {
+      "name": "Khuzistan",
+      "icon": "",
+      "blurb": "Capital: Ahwaz.",
+      "today": "Khuzestan, Iran"
+    },
+    "FRS": {
+      "name": "Fars",
+      "icon": "",
+      "blurb": "Capital: Shiraz.",
+      "today": "Fars, Iran"
+    },
+    "KRM": {
+      "name": "Kirman",
+      "icon": "",
+      "blurb": "Capital: Sirjan.",
+      "today": "Kerman, Iran"
+    },
+    "SIS": {
+      "name": "Sistan",
+      "icon": "",
+      "blurb": "Capital: Zaranj.",
+      "today": "Sistan, Iran and Afghanistan"
+    },
+    "MKR": {
+      "name": "Makran",
+      "icon": "",
+      "blurb": "A dry, thinly peopled frontier on the road to India.",
+      "today": "Makran, Iran and Pakistan"
+    },
+    "SND": {
+      "name": "Sind",
+      "icon": "",
+      "blurb": "Capital: Mansura.",
+      "today": "Sindh, Pakistan"
+    },
+    "KHU": {
+      "name": "Khurasan",
+      "icon": "",
+      "blurb": "Capital: Nishapur and Merv.",
+      "today": "North-eastern Iran, Turkmenistan and northern Afghanistan"
+    },
+    "TRX": {
+      "name": "Transoxiana",
+      "icon": "",
+      "blurb": "Capital: Samarkand.",
+      "today": "Uzbekistan and Tajikistan"
+    },
+    "KHW": {
+      "name": "Khwarazm",
+      "icon": "",
+      "blurb": "Capital: Kath.",
+      "today": "Khorezm, Uzbekistan"
+    },
+    "TAB": {
+      "name": "Tabaristan",
+      "icon": "",
+      "blurb": "Capital: Amol.",
+      "today": "Mazandaran, Iran"
+    },
+    "JRJ": {
+      "name": "Jurjan",
+      "icon": "",
+      "blurb": "Capital: Gorgan.",
+      "today": "Golestan, Iran"
+    },
+    "$TIG": {
+      "name": "Tigris and Euphrates",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$PGF": {
+      "name": "Persian Gulf",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$MED": {
+      "name": "Mediterranean Sea",
+      "icon": "",
+      "blurb": "Links 7 places."
+    },
+    "$RED": {
+      "name": "Red Sea",
+      "icon": "",
+      "blurb": "Links 3 places."
+    },
+    "$KHR": {
+      "name": "The Khurasan Road",
+      "icon": "",
+      "blurb": "Links 4 places."
+    },
+    "$CAS": {
+      "name": "Caspian Sea",
+      "icon": "",
+      "blurb": "Links 4 places."
+    }
+  }
+}

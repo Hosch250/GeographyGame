@@ -1,0 +1,335 @@
+{
+  "deck": "zhenghe1413",
+  "title": "Zheng He's fourth voyage",
+  "tiles": {
+    "LJG": {
+      "name": "The Longjiang shipyard",
+      "icon": "🔨",
+      "blurb": "The shipyards on the Yangtze where the fleet was built.",
+      "today": "Nanjing, China",
+      "src": "Levathes, When China Ruled the Seas"
+    },
+    "BAO": {
+      "name": "A treasure ship on the slip",
+      "icon": "🚢",
+      "blurb": "The largest ships of the fleet, the \"treasure ships\".",
+      "today": "Nanjing, China",
+      "src": "Levathes, When China Ruled the Seas",
+      "debated": "Their size is argued: the old figure of 130 metres long seems too large to many historians."
+    },
+    "PRC": {
+      "name": "The porcelain tower site",
+      "icon": "🗼",
+      "blurb": "The emperor began a nine-storey porcelain-clad pagoda in 1412.",
+      "today": "Nanjing, China",
+      "src": "Levathes, When China Ruled the Seas"
+    },
+    "EMP": {
+      "name": "The emperor's orders",
+      "icon": "👑",
+      "blurb": "The Yongle emperor sent the fleets to show Ming power and bring envoys to court.",
+      "today": "Nanjing, China",
+      "src": "Ming Shilu"
+    },
+    "SLK": {
+      "name": "Loading silk and porcelain",
+      "icon": "🧵",
+      "blurb": "Silk and porcelain went as gifts and trade.",
+      "today": "Nanjing, China",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "TNF": {
+      "name": "The Tianfei temple",
+      "icon": "⛩️",
+      "blurb": "A temple to the sea goddess Tianfei, protector of sailors.",
+      "today": "Nanjing, China",
+      "src": "Changle inscription, 1431"
+    },
+    "CRW": {
+      "name": "Mustering 27,000 men",
+      "icon": "👥",
+      "blurb": "The fleets carried about 27,000 men.",
+      "today": "Nanjing, China",
+      "src": "Ming Shi"
+    },
+    "MAH": {
+      "name": "Ma Huan, the interpreter",
+      "icon": "📜",
+      "blurb": "Ma Huan, a Muslim who knew Arabic, joined this voyage and wrote it up.",
+      "today": "Nanjing, China",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "LJA": {
+      "name": "Liujiagang",
+      "icon": "⚓",
+      "blurb": "The fleet gathered at the Yangtze mouth.",
+      "today": "Taicang, China",
+      "src": "Liujiagang inscription, 1431"
+    },
+    "CHL": {
+      "name": "Changle",
+      "icon": "⚓",
+      "blurb": "The fleet waited here for the northeast monsoon.",
+      "today": "Changle, Fujian, China",
+      "src": "Changle inscription, 1431"
+    },
+    "SLT": {
+      "name": "The sultan's court",
+      "icon": "👑",
+      "blurb": "Malacca's ruler had been recognised as a king by China and paid visits to the emperor.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "STK": {
+      "name": "The fleet's stockade",
+      "icon": "🏰",
+      "blurb": "The fleet built a walled depot with gates and watchtowers to store goods between voyages.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "WHS": {
+      "name": "The warehouses",
+      "icon": "📦",
+      "blurb": "Warehouses for the fleet's goods.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "TIN": {
+      "name": "Tin ingots",
+      "icon": "🪙",
+      "blurb": "Tin cast into blocks was used as money.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "MRK": {
+      "name": "The great market",
+      "icon": "🧺",
+      "blurb": "A market for spices from the islands and cloth from India.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "PRP": {
+      "name": "Paramesvara's envoys",
+      "icon": "🤝",
+      "blurb": "Malacca's founder, Parameswara, had visited the Ming court in 1411.",
+      "today": "Malacca, Malaysia",
+      "src": "Ming Shilu"
+    },
+    "JNG": {
+      "name": "The jungle edge",
+      "icon": "🌴",
+      "blurb": "Tigers sometimes came into the town, Ma Huan says.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "RVR": {
+      "name": "The Malacca river",
+      "icon": "🌊",
+      "blurb": "The river through the town, with a bridge.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "STR": {
+      "name": "The strait",
+      "icon": "🌊",
+      "blurb": "The strait between Sumatra and the Malay peninsula.",
+      "today": "Strait of Malacca",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "ANC": {
+      "name": "The anchorage",
+      "icon": "⚓",
+      "blurb": "The fleet's anchorage.",
+      "today": "Malacca, Malaysia",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "ZMR": {
+      "name": "The Zamorin",
+      "icon": "👑",
+      "blurb": "The ruler of Calicut, a great port.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "PEP": {
+      "name": "The pepper market",
+      "icon": "🌶️",
+      "blurb": "Pepper from the hills was the great trade.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "TBL": {
+      "name": "The stone tablet",
+      "icon": "🪨",
+      "blurb": "Zheng He set up a stone tablet here in 1407 to mark the visit.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "BRK": {
+      "name": "Brokers counting on their fingers",
+      "icon": "🖐️",
+      "blurb": "Brokers settled prices counting on their fingers and toes, with no mistakes.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "CHT": {
+      "name": "Chettiar merchants",
+      "icon": "🧺",
+      "blurb": "Merchant communities handled the trade.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "TMP": {
+      "name": "The temple",
+      "icon": "🛕",
+      "blurb": "Temples, and mosques for the Muslim merchants.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "CCN": {
+      "name": "Coconut groves",
+      "icon": "🥥",
+      "blurb": "Ma Huan lists ten uses of the coconut palm.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "GEM": {
+      "name": "Gems from Ceylon",
+      "icon": "💎",
+      "blurb": "Precious stones from Ceylon.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "HRB": {
+      "name": "The roadstead",
+      "icon": "⚓",
+      "blurb": "Ships anchored off the open beach.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "BEA": {
+      "name": "The beach landing",
+      "icon": "🏖️",
+      "blurb": "Goods came ashore by boat.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "KNG": {
+      "name": "The king of Hormuz",
+      "icon": "👑",
+      "blurb": "The king of Hormuz, rich from trade, sent envoys to China.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "PRL": {
+      "name": "Pearls from the gulf",
+      "icon": "🦪",
+      "blurb": "Pearls from the gulf.",
+      "today": "Persian Gulf",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "HRS": {
+      "name": "Arabian horses",
+      "icon": "🐎",
+      "blurb": "Fine horses.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "LON": {
+      "name": "Lions for the emperor",
+      "icon": "🦁",
+      "blurb": "Lions, leopards and ostriches went back as tribute.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "BZR": {
+      "name": "The bazaar",
+      "icon": "🧺",
+      "blurb": "Merchants from everywhere came to its bazaars, Ma Huan says.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "SMT": {
+      "name": "The salt mountain",
+      "icon": "🧂",
+      "blurb": "A mountain of salt, red and white, carved into dishes.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "GRF": {
+      "name": "Word of the giraffe",
+      "icon": "🦒",
+      "blurb": "In 1414 a giraffe reached the emperor from Bengal and was hailed as a qilin, an omen of good rule.",
+      "today": "Hormuz, Iran",
+      "src": "Levathes, When China Ruled the Seas"
+    },
+    "ENV": {
+      "name": "Envoys bound for China",
+      "icon": "🤝",
+      "blurb": "Envoys from many states sailed back with the fleet.",
+      "today": "Hormuz, Iran",
+      "src": "Ming Shilu"
+    },
+    "PRT": {
+      "name": "The port",
+      "icon": "⚓",
+      "blurb": "The port on the island.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "JRN": {
+      "name": "Jarun island",
+      "icon": "🏝️",
+      "blurb": "The barren island where Hormuz had moved, safe from raids.",
+      "today": "Hormuz island, Iran",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "$CMP": {
+      "name": "By Champa",
+      "icon": "⛵",
+      "blurb": "The first stop, Champa, in today's Vietnam.",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "$JAV": {
+      "name": "By Java and Palembang",
+      "icon": "⛵",
+      "blurb": "By Java and Palembang, home to Chinese settlers.",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "$CEY": {
+      "name": "By Ceylon",
+      "icon": "⛵",
+      "blurb": "By Ceylon, where the fleet had fought the local king in 1411.",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "$SUM": {
+      "name": "By Samudera and the Nicobars",
+      "icon": "⛵",
+      "blurb": "At Samudera on this voyage the fleet captured a rebel, Sekandar, and took him to China.",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "$ARB": {
+      "name": "Across the Arabian Sea",
+      "icon": "⛵",
+      "blurb": "Across the Arabian Sea.",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "$MLD": {
+      "name": "By the Maldives",
+      "icon": "⛵",
+      "blurb": "By the Maldives, source of cowrie shells.",
+      "src": "Ma Huan, Overall Survey"
+    },
+    "~TYP": {
+      "name": "Typhoon",
+      "icon": "🌀",
+      "blurb": "Storms off the China coast. It locks day 3 until the next turn of whoever drew it.",
+      "src": "Levathes, When China Ruled the Seas"
+    },
+    "~MNS": {
+      "name": "Waiting for the monsoon",
+      "icon": "🌬️",
+      "blurb": "The fleet sailed and returned on the monsoon winds. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Ma Huan, Overall Survey"
+    }
+  }
+}

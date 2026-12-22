@@ -1,0 +1,399 @@
+{
+  "deck": "london1666",
+  "title": "London",
+  "tiles": {
+    "PAU": {
+      "name": "Old St Paul's",
+      "icon": "⛪",
+      "blurb": "The medieval cathedral with its tall nave, under repair by Christopher Wren. It burned in the Great Fire that September.",
+      "at": [
+        51.5138,
+        -0.0984
+      ]
+    },
+    "PWK": {
+      "name": "Paul's Walk gossip",
+      "icon": "🗣️",
+      "blurb": "The cathedral's nave was a public walk where Londoners met, gossiped and did business.",
+      "at": [
+        51.5137,
+        -0.099
+      ]
+    },
+    "CHE": {
+      "name": "Cheapside",
+      "icon": "🛍️",
+      "blurb": "The City's main market street, lined with goldsmiths' shops.",
+      "at": [
+        51.514,
+        -0.094
+      ]
+    },
+    "GLD": {
+      "name": "The Guildhall",
+      "icon": "🏛️",
+      "blurb": "The City's government hall, damaged in the fire but not destroyed.",
+      "at": [
+        51.5157,
+        -0.0919
+      ]
+    },
+    "RXC": {
+      "name": "The Royal Exchange",
+      "icon": "💱",
+      "blurb": "Thomas Gresham's merchants' exchange on Cornhill.",
+      "at": [
+        51.5133,
+        -0.0886
+      ]
+    },
+    "BKS": {
+      "name": "The booksellers of Paternoster Row",
+      "icon": "📚",
+      "blurb": "The booksellers stored their stock in St Paul's crypt for safety. It all burned.",
+      "at": [
+        51.5145,
+        -0.0985
+      ]
+    },
+    "LBR": {
+      "name": "London Bridge's houses",
+      "icon": "🌉",
+      "blurb": "The only bridge over the Thames in London, crowded with houses and shops.",
+      "at": [
+        51.5085,
+        -0.0865
+      ]
+    },
+    "TRT": {
+      "name": "Traitors' heads on the gate",
+      "icon": "💀",
+      "blurb": "The heads of executed traitors were displayed on spikes over the southern gatehouse.",
+      "at": [
+        51.5065,
+        -0.0875
+      ]
+    },
+    "PDL": {
+      "name": "Pudding Lane bakery",
+      "icon": "🍞",
+      "blurb": "Thomas Farriner's bakery, where the Great Fire began early on 2 September 1666.",
+      "at": [
+        51.5101,
+        -0.085
+      ]
+    },
+    "FSH": {
+      "name": "Billingsgate",
+      "icon": "🐟",
+      "blurb": "The fish market at Billingsgate wharf, famous for its fishwives' language.",
+      "at": [
+        51.509,
+        -0.0835
+      ]
+    },
+    "STM": {
+      "name": "The Steelyard",
+      "icon": "⚓",
+      "blurb": "The walled base of the Hanseatic merchants by the river.",
+      "at": [
+        51.5095,
+        -0.0925
+      ]
+    },
+    "TWR": {
+      "name": "The Tower",
+      "icon": "🏰",
+      "blurb": "The royal fortress, prison and armoury. Its gunpowder was moved out as the fire came close.",
+      "at": [
+        51.5081,
+        -0.0759
+      ]
+    },
+    "MNT": {
+      "name": "The Royal Mint",
+      "icon": "🪙",
+      "blurb": "Coins were struck inside the Tower, now by machine.",
+      "at": [
+        51.5085,
+        -0.0765
+      ]
+    },
+    "NAV": {
+      "name": "Pepys at the Navy Office",
+      "icon": "📓",
+      "blurb": "Samuel Pepys worked at the Navy Office and kept his famous diary, in which he buried his parmesan as the fire approached.",
+      "at": [
+        51.5106,
+        -0.0789
+      ]
+    },
+    "SOL": {
+      "name": "St Olave's",
+      "icon": "⛪",
+      "blurb": "Pepys's parish church, which the fire did not reach.",
+      "at": [
+        51.5112,
+        -0.0795
+      ]
+    },
+    "ALL": {
+      "name": "All Hallows tower",
+      "icon": "🗼",
+      "blurb": "Pepys climbed the church tower to watch the City burn.",
+      "at": [
+        51.5097,
+        -0.0796
+      ]
+    },
+    "COF": {
+      "name": "A coffeehouse",
+      "icon": "☕",
+      "blurb": "London had over 80 coffeehouses, where for a penny anyone could read the news and argue.",
+      "at": [
+        51.513,
+        -0.087
+      ]
+    },
+    "RSC": {
+      "name": "The Royal Society at Gresham",
+      "icon": "🔬",
+      "blurb": "The new Royal Society met at Gresham College to watch experiments; Robert Hooke was its curator.",
+      "at": [
+        51.516,
+        -0.083
+      ]
+    },
+    "TAV": {
+      "name": "The Mitre tavern",
+      "icon": "🍺",
+      "blurb": "A Fleet Street tavern.",
+      "at": [
+        51.514,
+        -0.108
+      ]
+    },
+    "BEA": {
+      "name": "Bear-baiting at Bankside",
+      "icon": "🐻",
+      "blurb": "Bears chained and baited by dogs at Bankside, south of the river.",
+      "at": [
+        51.507,
+        -0.095
+      ]
+    },
+    "THE": {
+      "name": "The King's Theatre",
+      "icon": "🎭",
+      "blurb": "The King's Company at Drury Lane, where women had acted since 1660. Plague kept the theatres shut until late 1666.",
+      "at": [
+        51.5128,
+        -0.1203
+      ]
+    },
+    "DUK": {
+      "name": "The Duke's Theatre",
+      "icon": "🎭",
+      "blurb": "The Duke's Company at Lincoln's Inn Fields, with movable painted scenery.",
+      "at": [
+        51.5155,
+        -0.117
+      ]
+    },
+    "WAB": {
+      "name": "Westminster Abbey",
+      "icon": "⛪",
+      "blurb": "The abbey where England's kings were crowned and buried.",
+      "at": [
+        51.4994,
+        -0.1273
+      ]
+    },
+    "WHL": {
+      "name": "Whitehall Palace",
+      "icon": "👑",
+      "blurb": "Charles II's sprawling palace, the largest in Europe, mostly burned in 1698.",
+      "at": [
+        51.5045,
+        -0.126
+      ]
+    },
+    "BNQ": {
+      "name": "The Banqueting House",
+      "icon": "🖼️",
+      "blurb": "Inigo Jones's hall with Rubens' ceiling. Charles I was beheaded outside it in 1649.",
+      "at": [
+        51.5044,
+        -0.1262
+      ]
+    },
+    "PAR": {
+      "name": "Parliament",
+      "icon": "🏛️",
+      "blurb": "Parliament met in the old palace of Westminster.",
+      "at": [
+        51.4995,
+        -0.1248
+      ]
+    },
+    "STJ": {
+      "name": "Pall Mall in St James's Park",
+      "icon": "🏑",
+      "blurb": "Charles II played pall-mall, a mallet and ball game, along a new alley in the park.",
+      "at": [
+        51.505,
+        -0.135
+      ]
+    },
+    "STR": {
+      "name": "The Strand palaces",
+      "icon": "🏰",
+      "blurb": "Great noble houses lined the Strand between the City and Westminster.",
+      "at": [
+        51.5105,
+        -0.118
+      ]
+    },
+    "SMF": {
+      "name": "Smithfield market",
+      "icon": "🐄",
+      "blurb": "London's livestock market outside the walls.",
+      "at": [
+        51.5185,
+        -0.102
+      ]
+    },
+    "BRT": {
+      "name": "Bartholomew Fair",
+      "icon": "🎪",
+      "blurb": "The great summer fair at Smithfield, with puppets, freaks and roast pork. Cancelled for the plague.",
+      "at": [
+        51.518,
+        -0.1
+      ]
+    },
+    "FLE": {
+      "name": "Fleet Street",
+      "icon": "🖨️",
+      "blurb": "The street of printers and taverns running west from Ludgate.",
+      "at": [
+        51.514,
+        -0.106
+      ]
+    },
+    "TMP": {
+      "name": "The Temple",
+      "icon": "⚖️",
+      "blurb": "The lawyers' inns on the old Knights Templar estate.",
+      "at": [
+        51.513,
+        -0.111
+      ]
+    },
+    "MRF": {
+      "name": "Moorfields",
+      "icon": "⛺",
+      "blurb": "Open fields north of the wall where thousands camped after the fire.",
+      "at": [
+        51.5195,
+        -0.087
+      ]
+    },
+    "BED": {
+      "name": "Bedlam",
+      "icon": "🏥",
+      "blurb": "Bethlem, the hospital for the mad, where visitors paid to gawp.",
+      "at": [
+        51.518,
+        -0.082
+      ]
+    },
+    "GRE": {
+      "name": "Greenwich",
+      "icon": "🏰",
+      "blurb": "The royal palace downriver, where the Queen's House stood finished.",
+      "at": [
+        51.481,
+        -0.005
+      ]
+    },
+    "HMP": {
+      "name": "Hampton Court",
+      "icon": "🏰",
+      "blurb": "Henry VIII's palace up the Thames, where the court fled the plague.",
+      "at": [
+        51.4036,
+        -0.3378
+      ]
+    },
+    "WIN": {
+      "name": "Windsor",
+      "icon": "🏰",
+      "blurb": "The castle of England's kings for 600 years.",
+      "at": [
+        51.4839,
+        -0.6044
+      ]
+    },
+    "DEP": {
+      "name": "Deptford dockyard",
+      "icon": "🚢",
+      "blurb": "The royal dockyard, where the navy's ships were built and repaired.",
+      "at": [
+        51.484,
+        -0.027
+      ]
+    },
+    "RCH": {
+      "name": "Richmond",
+      "icon": "🏞️",
+      "blurb": "The riverside town and royal park upstream.",
+      "at": [
+        51.4613,
+        -0.3037
+      ]
+    },
+    "ISL": {
+      "name": "Islington's spas",
+      "icon": "💧",
+      "blurb": "A village north of town with springs and tea gardens.",
+      "at": [
+        51.536,
+        -0.103
+      ]
+    },
+    "EPS": {
+      "name": "Epsom wells",
+      "icon": "🐎",
+      "blurb": "Epsom's mineral springs, which gave Epsom salts their name.",
+      "at": [
+        51.336,
+        -0.267
+      ]
+    },
+    "WOO": {
+      "name": "Woolwich",
+      "icon": "⚓",
+      "blurb": "The royal dockyard and arsenal downriver.",
+      "at": [
+        51.492,
+        0.064
+      ]
+    },
+    "$WTM": {
+      "name": "A Thames waterman",
+      "icon": "🚣",
+      "blurb": "Watermen rowed passengers across and along the river, London's main road."
+    },
+    "$HCB": {
+      "name": "A hackney coach",
+      "icon": "🐎",
+      "blurb": "Licensed horse-drawn cabs for hire."
+    },
+    "$SDN": {
+      "name": "A sedan chair",
+      "icon": "🪑",
+      "blurb": "A sedan chair carried by two porters."
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "deck": "romanempire",
+  "title": "Roman Empire",
+  "tiles": {
+    "BRI": {
+      "name": "Britannia",
+      "icon": "",
+      "blurb": "A province governed from Londinium.",
+      "today": "England, Wales and southern Scotland"
+    },
+    "GBE": {
+      "name": "Gallia Belgica",
+      "icon": "",
+      "blurb": "A province governed from Durocortorum.",
+      "today": "Belgium, Luxembourg and north-eastern France"
+    },
+    "LUG": {
+      "name": "Gallia Lugdunensis",
+      "icon": "",
+      "blurb": "A province governed from Lugdunum.",
+      "today": "Central and northern France"
+    },
+    "AQU": {
+      "name": "Aquitania",
+      "icon": "",
+      "blurb": "A province governed from Mediolanum Santonum.",
+      "today": "South-western France"
+    },
+    "NAR": {
+      "name": "Gallia Narbonensis",
+      "icon": "",
+      "blurb": "A province governed from Narbo Martius.",
+      "today": "Southern France"
+    },
+    "TAR": {
+      "name": "Hispania Tarraconensis",
+      "icon": "",
+      "blurb": "A province governed from Tarraco.",
+      "today": "Northern, central and eastern Spain"
+    },
+    "LUS": {
+      "name": "Lusitania",
+      "icon": "",
+      "blurb": "A province governed from Emerita Augusta.",
+      "today": "Portugal and western Spain"
+    },
+    "BAE": {
+      "name": "Baetica",
+      "icon": "",
+      "blurb": "A province governed from Corduba.",
+      "today": "Andalusia, Spain"
+    },
+    "GEI": {
+      "name": "Germania Inferior",
+      "icon": "",
+      "blurb": "A province governed from Colonia Agrippinensium.",
+      "today": "The southern Netherlands and the lower Rhineland"
+    },
+    "GES": {
+      "name": "Germania Superior",
+      "icon": "",
+      "blurb": "A province governed from Mogontiacum.",
+      "today": "South-western Germany, Alsace and western Switzerland"
+    },
+    "RAE": {
+      "name": "Raetia",
+      "icon": "",
+      "blurb": "A province governed from Augusta Vindelicum.",
+      "today": "Bavaria, eastern Switzerland and Tyrol"
+    },
+    "NRC": {
+      "name": "Noricum",
+      "icon": "",
+      "blurb": "A province governed from Virunum.",
+      "today": "Austria and Slovenia"
+    },
+    "ITL": {
+      "name": "Italia",
+      "icon": "",
+      "blurb": "Rome's homeland, not a province: the empire was ruled from Roma.",
+      "today": "Italy"
+    },
+    "ALM": {
+      "name": "Alpes Maritimae",
+      "icon": "",
+      "blurb": "A province governed from Cemenelum.",
+      "today": "The Alpes-Maritimes, France"
+    },
+    "ACO": {
+      "name": "Alpes Cottiae",
+      "icon": "",
+      "blurb": "A province governed from Segusio.",
+      "today": "The Susa valley, Italy, and the Hautes-Alpes, France"
+    },
+    "APN": {
+      "name": "Alpes Poeninae",
+      "icon": "",
+      "blurb": "A province governed from Forum Claudii Vallensium.",
+      "today": "The Valais, Switzerland"
+    },
+    "PSU": {
+      "name": "Pannonia Superior",
+      "icon": "",
+      "blurb": "A province governed from Carnuntum.",
+      "today": "Eastern Austria, western Hungary, Slovenia and Croatia"
+    },
+    "PIN": {
+      "name": "Pannonia Inferior",
+      "icon": "",
+      "blurb": "A province governed from Aquincum.",
+      "today": "Eastern Hungary, Croatia and Serbia"
+    },
+    "DAL": {
+      "name": "Dalmatia",
+      "icon": "",
+      "blurb": "A province governed from Salona.",
+      "today": "Croatia, Bosnia, Montenegro and northern Albania"
+    },
+    "MSU": {
+      "name": "Moesia Superior",
+      "icon": "",
+      "blurb": "A province governed from Viminacium.",
+      "today": "Serbia and North Macedonia"
+    },
+    "MIN": {
+      "name": "Moesia Inferior",
+      "icon": "",
+      "blurb": "A province.",
+      "today": "Northern Bulgaria and Dobruja, Romania"
+    },
+    "DAC": {
+      "name": "Dacia",
+      "icon": "",
+      "blurb": "A province governed from Ulpia Traiana Sarmizegetusa. Conquered by Trajan in 106.",
+      "today": "Romania"
+    },
+    "THR": {
+      "name": "Thracia",
+      "icon": "",
+      "blurb": "A province governed from Perinthus.",
+      "today": "Southern Bulgaria, north-eastern Greece and European Turkey"
+    },
+    "MCD": {
+      "name": "Macedonia",
+      "icon": "",
+      "blurb": "A province governed from Thessalonica.",
+      "today": "Northern Greece, North Macedonia and Albania"
+    },
+    "EPI": {
+      "name": "Epirus",
+      "icon": "",
+      "blurb": "A province governed from Nicopolis.",
+      "today": "North-western Greece and southern Albania"
+    },
+    "ACH": {
+      "name": "Achaea",
+      "icon": "",
+      "blurb": "A province governed from Corinthus.",
+      "today": "Central and southern Greece"
+    },
+    "SIC": {
+      "name": "Sicilia",
+      "icon": "",
+      "blurb": "A province governed from Syracusae.",
+      "today": "Sicily"
+    },
+    "SAR": {
+      "name": "Sardinia",
+      "icon": "",
+      "blurb": "A province governed from Carales.",
+      "today": "Sardinia"
+    },
+    "COR": {
+      "name": "Corsica",
+      "icon": "",
+      "blurb": "A province governed from Aleria.",
+      "today": "Corsica"
+    },
+    "MTI": {
+      "name": "Mauretania Tingitana",
+      "icon": "",
+      "blurb": "A province governed from Tingis.",
+      "today": "Northern Morocco"
+    },
+    "MCA": {
+      "name": "Mauretania Caesariensis",
+      "icon": "",
+      "blurb": "A province governed from Caesarea.",
+      "today": "Northern Algeria"
+    },
+    "AFR": {
+      "name": "Africa Proconsularis",
+      "icon": "",
+      "blurb": "A province governed from Carthago.",
+      "today": "Tunisia, eastern Algeria and western Libya"
+    },
+    "CYR": {
+      "name": "Creta et Cyrenaica",
+      "icon": "",
+      "blurb": "A province governed from Gortyn.",
+      "today": "Crete and eastern Libya"
+    },
+    "AEG": {
+      "name": "Aegyptus",
+      "icon": "",
+      "blurb": "A province governed from Alexandria.",
+      "today": "Egypt"
+    },
+    "ASI": {
+      "name": "Asia",
+      "icon": "",
+      "blurb": "A province governed from Ephesus.",
+      "today": "Western Turkey"
+    },
+    "BIT": {
+      "name": "Bithynia et Pontus",
+      "icon": "",
+      "blurb": "A province governed from Nicomedia.",
+      "today": "Northern Turkey"
+    },
+    "GAL": {
+      "name": "Galatia",
+      "icon": "",
+      "blurb": "A province governed from Ancyra.",
+      "today": "Central Turkey"
+    },
+    "LYC": {
+      "name": "Lycia et Pamphylia",
+      "icon": "",
+      "blurb": "A province.",
+      "today": "Southern Turkey"
+    },
+    "CIL": {
+      "name": "Cilicia",
+      "icon": "",
+      "blurb": "A province governed from Tarsus.",
+      "today": "South-eastern Turkey"
+    },
+    "CAP": {
+      "name": "Cappadocia",
+      "icon": "",
+      "blurb": "A province governed from Caesarea.",
+      "today": "Eastern Turkey"
+    },
+    "SYA": {
+      "name": "Syria",
+      "icon": "",
+      "blurb": "A province governed from Antiochia.",
+      "today": "Syria, Lebanon and south-eastern Turkey"
+    },
+    "JUD": {
+      "name": "Iudaea",
+      "icon": "",
+      "blurb": "A province governed from Caesarea Maritima.",
+      "today": "Israel and the Palestinian territories"
+    },
+    "ARA": {
+      "name": "Arabia Petraea",
+      "icon": "",
+      "blurb": "A province governed from Bostra. Annexed by Trajan in 106.",
+      "today": "Jordan, southern Syria and Sinai"
+    },
+    "CPR": {
+      "name": "Cyprus",
+      "icon": "",
+      "blurb": "A province governed from Paphos.",
+      "today": "Cyprus"
+    },
+    "AMN": {
+      "name": "Armenia",
+      "icon": "",
+      "blurb": "A province governed from Artaxata. Trajan's province of 114; Hadrian gave it up within the year.",
+      "today": "Armenia"
+    },
+    "MES": {
+      "name": "Mesopotamia",
+      "icon": "",
+      "blurb": "A province. Trajan's province of 116; Hadrian gave it up within the year.",
+      "today": "Northern Iraq and north-eastern Syria"
+    },
+    "$OCE": {
+      "name": "Oceanus",
+      "icon": "",
+      "blurb": "Links the 9 provinces on it."
+    },
+    "$INT": {
+      "name": "Mare Internum",
+      "icon": "",
+      "blurb": "Links the 19 provinces on it."
+    },
+    "$AGM": {
+      "name": "Mare Aegaeum",
+      "icon": "",
+      "blurb": "Links the 5 provinces on it."
+    },
+    "$ADR": {
+      "name": "Mare Hadriaticum",
+      "icon": "",
+      "blurb": "Links the 4 provinces on it."
+    },
+    "$PON": {
+      "name": "Pontus Euxinus",
+      "icon": "",
+      "blurb": "Links the 4 provinces on it."
+    },
+    "$DAN": {
+      "name": "Danubius",
+      "icon": "",
+      "blurb": "Links the 7 provinces on it."
+    },
+    "$EUP": {
+      "name": "Euphrates",
+      "icon": "",
+      "blurb": "Links the 4 provinces on it."
+    }
+  }
+}

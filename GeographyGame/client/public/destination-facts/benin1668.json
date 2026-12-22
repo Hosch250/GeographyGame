@@ -1,0 +1,390 @@
+{
+  "deck": "benin1668",
+  "title": "Benin City",
+  "tiles": {
+    "PAL": {
+      "name": "The oba's palace",
+      "icon": "🏛️",
+      "blurb": "The oba's palace, a town in itself, with long galleries and many courtyards.",
+      "at": [
+        6.3349,
+        5.6205
+      ]
+    },
+    "PLQ": {
+      "name": "The bronze plaques",
+      "icon": "🛡️",
+      "blurb": "Cast brass plaques showing the court once covered the palace pillars.",
+      "at": [
+        6.335,
+        5.6207
+      ]
+    },
+    "BRD": {
+      "name": "Brass birds on the turrets",
+      "icon": "🐦",
+      "blurb": "Brass birds with spread wings on the palace turrets.",
+      "at": [
+        6.3351,
+        5.6203
+      ]
+    },
+    "AUD": {
+      "name": "An audience with the oba",
+      "icon": "👑",
+      "blurb": "The oba was rarely seen and was treated as divine.",
+      "at": [
+        6.3348,
+        5.6206
+      ]
+    },
+    "SNK": {
+      "name": "The brass python",
+      "icon": "🐍",
+      "blurb": "Brass pythons slid down the turrets.",
+      "at": [
+        6.3352,
+        5.6204
+      ]
+    },
+    "ALT": {
+      "name": "Ancestral altars",
+      "icon": "🕯️",
+      "blurb": "Altars to past obas with brass heads and carved tusks.",
+      "at": [
+        6.3347,
+        5.6208
+      ]
+    },
+    "IGN": {
+      "name": "Igun Street brass casters",
+      "icon": "🔥",
+      "blurb": "The street of the royal brass casters' guild, who worked by lost wax.",
+      "at": [
+        6.334,
+        5.623
+      ]
+    },
+    "IVR": {
+      "name": "Ivory carvers",
+      "icon": "🐘",
+      "blurb": "A guild carving ivory for the oba.",
+      "at": [
+        6.3345,
+        5.622
+      ]
+    },
+    "BDS": {
+      "name": "Coral bead makers",
+      "icon": "📿",
+      "blurb": "Coral beads, worn only with the oba's leave.",
+      "at": [
+        6.3343,
+        5.6215
+      ]
+    },
+    "WEV": {
+      "name": "Weavers",
+      "icon": "🧶",
+      "blurb": "Weavers made cloth, sold to the Dutch.",
+      "at": [
+        6.3338,
+        5.6225
+      ]
+    },
+    "LTH": {
+      "name": "Leather workers",
+      "icon": "👞",
+      "blurb": "Leather workers.",
+      "at": [
+        6.3336,
+        5.6222
+      ]
+    },
+    "AVE": {
+      "name": "The broad avenue",
+      "icon": "🛣️",
+      "blurb": "A Dutch account of 1668 described a main street many times wider than Amsterdam's.",
+      "at": [
+        6.337,
+        5.62
+      ]
+    },
+    "HSE": {
+      "name": "Polished red-earth houses",
+      "icon": "🏠",
+      "blurb": "Houses of red earth, polished to a shine.",
+      "at": [
+        6.3375,
+        5.619
+      ]
+    },
+    "MKT": {
+      "name": "Oba market",
+      "icon": "🧺",
+      "blurb": "The market before the palace.",
+      "at": [
+        6.336,
+        5.621
+      ]
+    },
+    "CWR": {
+      "name": "Cowrie shells",
+      "icon": "🐚",
+      "blurb": "Cowrie shells were money.",
+      "at": [
+        6.3361,
+        5.6212
+      ]
+    },
+    "DUT": {
+      "name": "Dutch traders",
+      "icon": "⛵",
+      "blurb": "Dutch traders came for pepper, cloth and ivory.",
+      "at": [
+        6.3365,
+        5.6215
+      ]
+    },
+    "PEP": {
+      "name": "Benin pepper",
+      "icon": "🌶️",
+      "blurb": "Benin pepper was traded to Europe.",
+      "at": [
+        6.3362,
+        5.6214
+      ]
+    },
+    "IGU": {
+      "name": "The Igue festival",
+      "icon": "🎉",
+      "blurb": "The oba's festival at year's end, to renew his power.",
+      "at": [
+        6.3349,
+        5.6202
+      ]
+    },
+    "UGE": {
+      "name": "The Ugie Oro festival",
+      "icon": "🦅",
+      "blurb": "A festival recalling a war won against the Igala.",
+      "at": [
+        6.3353,
+        5.6201
+      ]
+    },
+    "MSK": {
+      "name": "Masquerade",
+      "icon": "🎭",
+      "blurb": "Masked dancers.",
+      "at": [
+        6.3356,
+        5.6199
+      ]
+    },
+    "DRM": {
+      "name": "Drummers",
+      "icon": "🥁",
+      "blurb": "Drums.",
+      "at": [
+        6.3355,
+        5.62
+      ]
+    },
+    "DNC": {
+      "name": "Court dancers",
+      "icon": "💃",
+      "blurb": "Dancers of the court.",
+      "at": [
+        6.3354,
+        5.6198
+      ]
+    },
+    "IYS": {
+      "name": "The Iyase's compound",
+      "icon": "🏠",
+      "blurb": "The compound of the Iyase, leader of the town chiefs.",
+      "at": [
+        6.339,
+        5.617
+      ]
+    },
+    "QMT": {
+      "name": "The Queen Mother's palace",
+      "icon": "👸",
+      "blurb": "The Queen Mother had her own palace outside the city.",
+      "at": [
+        6.35,
+        5.6
+      ]
+    },
+    "WAR": {
+      "name": "Warrior chiefs",
+      "icon": "⚔️",
+      "blurb": "War chiefs led the oba's armies.",
+      "at": [
+        6.338,
+        5.618
+      ]
+    },
+    "TWN": {
+      "name": "Town chiefs",
+      "icon": "🏛️",
+      "blurb": "Chiefs of the town's wards.",
+      "at": [
+        6.3385,
+        5.6175
+      ]
+    },
+    "PRS": {
+      "name": "Priests of Olokun",
+      "icon": "🌊",
+      "blurb": "Priests of Olokun, god of the sea and wealth.",
+      "at": [
+        6.333,
+        5.624
+      ]
+    },
+    "MOA": {
+      "name": "The city moat",
+      "icon": "🕳️",
+      "blurb": "Deep ditches around the city, part of vast earthworks.",
+      "at": [
+        6.32,
+        5.62
+      ]
+    },
+    "WAL": {
+      "name": "The earth walls",
+      "icon": "🧱",
+      "blurb": "Earth walls dug around the city and its villages.",
+      "at": [
+        6.35,
+        5.64
+      ]
+    },
+    "GTE": {
+      "name": "The city gates",
+      "icon": "🚪",
+      "blurb": "Gates in the city walls.",
+      "at": [
+        6.325,
+        5.615
+      ]
+    },
+    "FRM": {
+      "name": "Farm villages",
+      "icon": "🌾",
+      "blurb": "Villages farming yams.",
+      "at": [
+        6.3,
+        5.6
+      ]
+    },
+    "FOR": {
+      "name": "The forest edge",
+      "icon": "🌳",
+      "blurb": "The forest beyond.",
+      "at": [
+        6.37,
+        5.65
+      ]
+    },
+    "PLM": {
+      "name": "Palm wine tappers",
+      "icon": "🌴",
+      "blurb": "Palm wine tapped from the trees.",
+      "at": [
+        6.31,
+        5.63
+      ]
+    },
+    "UGH": {
+      "name": "Ughoton port",
+      "icon": "⚓",
+      "blurb": "Ughoton, called Gwato by Europeans, Benin's river port.",
+      "at": [
+        6.23,
+        5.48
+      ]
+    },
+    "RVR": {
+      "name": "The Benin river",
+      "icon": "🌊",
+      "blurb": "The Benin river, where European ships anchored.",
+      "at": [
+        5.85,
+        5.3
+      ]
+    },
+    "OLK": {
+      "name": "Olokun shrine",
+      "icon": "🌊",
+      "blurb": "A shrine of Olokun.",
+      "at": [
+        6.29,
+        5.55
+      ]
+    },
+    "ISH": {
+      "name": "Ishan villages",
+      "icon": "🏘️",
+      "blurb": "Esan villages to the north-east.",
+      "at": [
+        6.7,
+        6.15
+      ]
+    },
+    "UDO": {
+      "name": "Udo",
+      "icon": "🏘️",
+      "blurb": "An old town that once rivalled Benin.",
+      "at": [
+        6.4,
+        5.4
+      ]
+    },
+    "FRS": {
+      "name": "The rainforest",
+      "icon": "🌳",
+      "blurb": "The rainforest.",
+      "at": [
+        6.2,
+        5.6
+      ]
+    },
+    "GTN": {
+      "name": "Gwato's Portuguese church ruins",
+      "icon": "⛪",
+      "blurb": "Where Portuguese missionaries built a church early in the 1500s.",
+      "at": [
+        6.231,
+        5.481
+      ]
+    },
+    "OKM": {
+      "name": "Okomu forest",
+      "icon": "🐒",
+      "blurb": "A forest west of the city.",
+      "at": [
+        6.35,
+        5.27
+      ]
+    },
+    "$CNO": {
+      "name": "A canoe",
+      "icon": "🛶",
+      "blurb": "A canoe."
+    },
+    "$HMK": {
+      "name": "Hammock carriers",
+      "icon": "🛏️",
+      "blurb": "Hammock carriers."
+    },
+    "$WLK": {
+      "name": "Forest paths",
+      "icon": "🚶",
+      "blurb": "A forest path."
+    }
+  }
+}

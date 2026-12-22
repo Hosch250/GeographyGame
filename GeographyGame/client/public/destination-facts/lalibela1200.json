@@ -1,0 +1,390 @@
+{
+  "deck": "lalibela1200",
+  "title": "Lalibela",
+  "tiles": {
+    "BMA": {
+      "name": "Bete Medhane Alem",
+      "icon": "⛪",
+      "blurb": "Perhaps the largest church carved from a single rock, ringed by 72 pillars.",
+      "at": [
+        12.0322,
+        39.041
+      ]
+    },
+    "BMR": {
+      "name": "Bete Maryam",
+      "icon": "⛪",
+      "blurb": "Mary's church, perhaps the oldest here, with painted ceilings.",
+      "at": [
+        12.032,
+        39.0414
+      ]
+    },
+    "BMS": {
+      "name": "Bete Meskel",
+      "icon": "⛪",
+      "blurb": "A small church cut into the wall of the courtyard.",
+      "at": [
+        12.0319,
+        39.0415
+      ]
+    },
+    "BDN": {
+      "name": "Bete Danaghel",
+      "icon": "⛪",
+      "blurb": "A chapel for virgin martyrs.",
+      "at": [
+        12.0318,
+        39.0412
+      ]
+    },
+    "GOL": {
+      "name": "Bete Golgotha",
+      "icon": "⛪",
+      "blurb": "Its walls carry life-size saints, and tradition says the king is buried here.",
+      "at": [
+        12.0318,
+        39.0408
+      ]
+    },
+    "SLV": {
+      "name": "The Selassie chapel",
+      "icon": "⛪",
+      "blurb": "A chapel closed to all but priests.",
+      "at": [
+        12.0317,
+        39.0407
+      ]
+    },
+    "BAM": {
+      "name": "Bete Amanuel",
+      "icon": "⛪",
+      "blurb": "Its walls copy Aksumite buildings, with recessed bands like timber.",
+      "at": [
+        12.0305,
+        39.043
+      ]
+    },
+    "BMK": {
+      "name": "Bete Merkorios",
+      "icon": "⛪",
+      "blurb": "Perhaps once a palace or prison, made a church later.",
+      "at": [
+        12.03,
+        39.0428
+      ]
+    },
+    "BAL": {
+      "name": "Bete Abba Libanos",
+      "icon": "⛪",
+      "blurb": "Carved under a rock overhang, said to have been made by the queen in a single night with angels.",
+      "at": [
+        12.0302,
+        39.0434
+      ]
+    },
+    "BGB": {
+      "name": "Bete Gabriel-Rufael",
+      "icon": "⛪",
+      "blurb": "Reached by a bridge over a deep trench. It may first have been a fortified palace.",
+      "at": [
+        12.0308,
+        39.043
+      ]
+    },
+    "TUN": {
+      "name": "The dark tunnel to heaven",
+      "icon": "🕳️",
+      "blurb": "A pitch-dark passage between churches, a symbol of the path from hell to heaven.",
+      "at": [
+        12.0306,
+        39.0432
+      ]
+    },
+    "BGY": {
+      "name": "Bete Giyorgis",
+      "icon": "⛪",
+      "blurb": "The church of St George, carved down twelve metres into the rock. Many scholars date it later than Lalibela.",
+      "at": [
+        12.031,
+        39.0403
+      ]
+    },
+    "CRS": {
+      "name": "The cross-shaped roof",
+      "icon": "✝️",
+      "blurb": "Its roof is a triple cross, level with the ground.",
+      "at": [
+        12.031,
+        39.0404
+      ]
+    },
+    "TRN": {
+      "name": "The trench",
+      "icon": "⛏️",
+      "blurb": "The church stands in a pit with steep walls, reached by a trench.",
+      "at": [
+        12.0311,
+        39.0401
+      ]
+    },
+    "HRM": {
+      "name": "Hermit caves",
+      "icon": "🕳️",
+      "blurb": "Hermits' cells cut into the pit walls.",
+      "at": [
+        12.0309,
+        39.0402
+      ]
+    },
+    "SNR": {
+      "name": "Sunrise on the roof",
+      "icon": "🌅",
+      "blurb": "The sun rises over the cross on the roof.",
+      "at": [
+        12.031,
+        39.0405
+      ]
+    },
+    "CRV": {
+      "name": "Carvers at work",
+      "icon": "⛏️",
+      "blurb": "The churches were cut downward from the top, outside and in, from soft volcanic rock.",
+      "at": [
+        12.0315,
+        39.042
+      ]
+    },
+    "ANG": {
+      "name": "Angels who work by night",
+      "icon": "👼",
+      "blurb": "Legend says angels carried on the work by night.",
+      "at": [
+        12.0316,
+        39.0418
+      ]
+    },
+    "CHS": {
+      "name": "Chisels and picks",
+      "icon": "🔨",
+      "blurb": "Iron picks and chisels did the work.",
+      "at": [
+        12.0314,
+        39.0419
+      ]
+    },
+    "SPL": {
+      "name": "Spoil heaps",
+      "icon": "🪨",
+      "blurb": "The tonnes of rock cut away had to go somewhere.",
+      "at": [
+        12.0313,
+        39.0422
+      ]
+    },
+    "PLN": {
+      "name": "Planning a new church",
+      "icon": "📐",
+      "blurb": "The churches may have been made over a long span; how long is debated.",
+      "at": [
+        12.0315,
+        39.0425
+      ]
+    },
+    "KNG": {
+      "name": "King Lalibela",
+      "icon": "👑",
+      "blurb": "King Lalibela of the Zagwe dynasty, who tradition says built the churches as a new Jerusalem.",
+      "at": [
+        12.032,
+        39.044
+      ]
+    },
+    "AUD": {
+      "name": "The king's audience",
+      "icon": "🏛️",
+      "blurb": "The Zagwe kings ruled the highlands from here, then called Roha.",
+      "at": [
+        12.0322,
+        39.0442
+      ]
+    },
+    "QUE": {
+      "name": "Queen Masqal Kibra",
+      "icon": "👸",
+      "blurb": "Lalibela's queen, honoured as a saint.",
+      "at": [
+        12.0321,
+        39.0438
+      ]
+    },
+    "PRS": {
+      "name": "Priests and deacons",
+      "icon": "🙏",
+      "blurb": "Priests in white served the churches.",
+      "at": [
+        12.0318,
+        39.0416
+      ]
+    },
+    "CHT": {
+      "name": "Chanting in Ge'ez",
+      "icon": "🎶",
+      "blurb": "Services sung in Ge'ez, the language of the church.",
+      "at": [
+        12.0319,
+        39.0411
+      ]
+    },
+    "MSS": {
+      "name": "Illuminated gospels",
+      "icon": "📖",
+      "blurb": "Gospel books written on parchment and painted.",
+      "at": [
+        12.032,
+        39.0413
+      ]
+    },
+    "JRD": {
+      "name": "The river Jordan",
+      "icon": "🏞️",
+      "blurb": "A stream between the church groups, named the Jordan.",
+      "at": [
+        12.0312,
+        39.042
+      ]
+    },
+    "MKT": {
+      "name": "The market",
+      "icon": "🧺",
+      "blurb": "The market.",
+      "at": [
+        12.033,
+        39.045
+      ]
+    },
+    "THT": {
+      "name": "Thatched round houses",
+      "icon": "🛖",
+      "blurb": "Two-storey round houses of stone and thatch.",
+      "at": [
+        12.0335,
+        39.0425
+      ]
+    },
+    "PLG": {
+      "name": "Pilgrims from Jerusalem",
+      "icon": "🚶",
+      "blurb": "Tradition says Lalibela built his Jerusalem after Saladin took the real one in 1187.",
+      "at": [
+        12.0325,
+        39.043
+      ]
+    },
+    "INJ": {
+      "name": "Injera and coffee ceremony",
+      "icon": "🫓",
+      "blurb": "Injera, flatbread of teff. Coffee would not be drunk here for centuries.",
+      "at": [
+        12.0332,
+        39.0445
+      ]
+    },
+    "TEJ": {
+      "name": "Honey wine",
+      "icon": "🍯",
+      "blurb": "Tej, wine made from honey.",
+      "at": [
+        12.0331,
+        39.044
+      ]
+    },
+    "YML": {
+      "name": "Yemrehanna Krestos",
+      "icon": "⛪",
+      "blurb": "A church built of wood and stone inside a cave, from the Zagwe era.",
+      "at": [
+        12.15,
+        39
+      ]
+    },
+    "ASH": {
+      "name": "Asheton Maryam",
+      "icon": "⛪",
+      "blurb": "A monastery on the mountain above the town.",
+      "at": [
+        12.048,
+        39.057
+      ]
+    },
+    "NAK": {
+      "name": "Nakuto Lab",
+      "icon": "⛪",
+      "blurb": "A church in a cave named after Lalibela's successor.",
+      "at": [
+        12.017,
+        39.02
+      ]
+    },
+    "ABN": {
+      "name": "Abuna Yosef",
+      "icon": "🏔️",
+      "blurb": "A 4,000-metre mountain, home of wolves.",
+      "at": [
+        12.13,
+        39.18
+      ]
+    },
+    "BLB": {
+      "name": "Bilbala churches",
+      "icon": "⛪",
+      "blurb": "Rock churches in a village north of Lalibela.",
+      "at": [
+        12.13,
+        39.03
+      ]
+    },
+    "TKZ": {
+      "name": "The Tekezé",
+      "icon": "🏞️",
+      "blurb": "The Tekezé river in its gorge.",
+      "at": [
+        12.4,
+        38.8
+      ]
+    },
+    "GNT": {
+      "name": "Gennete Maryam",
+      "icon": "⛪",
+      "blurb": "A rock church built about 70 years after Lalibela, by the next dynasty.",
+      "at": [
+        12.12,
+        38.93
+      ]
+    },
+    "HGH": {
+      "name": "The highlands",
+      "icon": "🏔️",
+      "blurb": "The Lasta highlands.",
+      "at": [
+        12,
+        39.1
+      ]
+    },
+    "$MUL": {
+      "name": "A mule",
+      "icon": "🫏",
+      "blurb": "A mule."
+    },
+    "$WLK": {
+      "name": "A pilgrim's walk",
+      "icon": "🚶",
+      "blurb": "A pilgrim's walk."
+    },
+    "$HRS": {
+      "name": "A highland horse",
+      "icon": "🐎",
+      "blurb": "A highland horse."
+    }
+  }
+}

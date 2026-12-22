@@ -1,0 +1,334 @@
+{
+  "deck": "ibnbattuta1325",
+  "title": "Ibn Battuta",
+  "tiles": {
+    "KSB": {
+      "name": "The kasbah",
+      "icon": "🏰",
+      "blurb": "The fortress over the town.",
+      "today": "Tangier, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "MDN": {
+      "name": "The medina",
+      "icon": "🏘️",
+      "blurb": "The old walled town where Ibn Battuta grew up in a family of judges.",
+      "today": "Tangier, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "MSQ": {
+      "name": "The Great Mosque",
+      "icon": "🕌",
+      "blurb": "The town's main mosque.",
+      "today": "Tangier, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "FAM": {
+      "name": "Farewell to his parents",
+      "icon": "👋",
+      "blurb": "He set out alone on 14 June 1325, leaving his parents in grief, he wrote, as a bird leaves its nest.",
+      "today": "Tangier, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "STR": {
+      "name": "The Strait",
+      "icon": "🌊",
+      "blurb": "Tangier faces Spain across the strait.",
+      "today": "Strait of Gibraltar",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "SCH": {
+      "name": "Studying law",
+      "icon": "📖",
+      "blurb": "He had trained in Maliki law, which later won him posts as a judge abroad.",
+      "today": "Tangier, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "SUQ": {
+      "name": "The souk",
+      "icon": "🧺",
+      "blurb": "The market.",
+      "today": "Tangier, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "HRC": {
+      "name": "The Caves of Hercules",
+      "icon": "🕳️",
+      "blurb": "Sea caves west of the town, linked by legend to Hercules.",
+      "today": "Cape Spartel, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "BAB": {
+      "name": "The east gate",
+      "icon": "🚪",
+      "blurb": "The road east along North Africa.",
+      "today": "Tangier, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "PRT": {
+      "name": "The port",
+      "icon": "⚓",
+      "blurb": "The harbour.",
+      "today": "Tangier, Morocco",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "AZH": {
+      "name": "Al-Azhar",
+      "icon": "🕌",
+      "blurb": "The great mosque and school.",
+      "today": "Cairo, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CTD": {
+      "name": "The citadel",
+      "icon": "🏰",
+      "blurb": "Seat of the Mamluk sultan al-Nasir Muhammad.",
+      "today": "Cairo, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MRS": {
+      "name": "The Mansuri hospital",
+      "icon": "🏥",
+      "blurb": "Qalawun's hospital, which Ibn Battuta said was beyond description.",
+      "today": "Cairo, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "NIL": {
+      "name": "The Nile",
+      "icon": "🌊",
+      "blurb": "The Nile, he wrote, surpasses all rivers in sweetness and breadth.",
+      "today": "Cairo, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "PYR": {
+      "name": "The pyramids",
+      "icon": "🔺",
+      "blurb": "He described the pyramids as cones of hewn stone without doors.",
+      "today": "Giza, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "KHN": {
+      "name": "Khan el-Khalili",
+      "icon": "🏬",
+      "blurb": "The great market here was built in 1382, after his visit.",
+      "today": "Cairo, Egypt",
+      "src": "Raymond, Cairo"
+    },
+    "SFI": {
+      "name": "A Sufi lodge",
+      "icon": "🌀",
+      "blurb": "He stayed in Sufi lodges, which fed and housed travellers.",
+      "today": "Cairo, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ALX": {
+      "name": "The lighthouse at Alexandria",
+      "icon": "🗼",
+      "blurb": "He saw the lighthouse with one side in ruins. When he passed again in 1349 it was a heap.",
+      "today": "Alexandria, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "AYD": {
+      "name": "The road to Aydhab",
+      "icon": "🛣️",
+      "blurb": "He went up the Nile to sail from Aydhab, found the port closed by war and turned back.",
+      "today": "Red Sea coast, Sudan",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "DMS": {
+      "name": "The road to Damascus",
+      "icon": "🛣️",
+      "blurb": "The road to Damascus, where he joined the pilgrim caravan.",
+      "today": "Damascus, Syria",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "KBA": {
+      "name": "The Kaaba",
+      "icon": "🕋",
+      "blurb": "He made his first pilgrimage in 1326, and returned several times.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ZMZ": {
+      "name": "The well of Zamzam",
+      "icon": "💧",
+      "blurb": "The holy well in the mosque.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ARF": {
+      "name": "Mount Arafat",
+      "icon": "⛰️",
+      "blurb": "Pilgrims stand on the plain of Arafat, the heart of the hajj.",
+      "today": "Arafat, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MNA": {
+      "name": "Mina",
+      "icon": "⛺",
+      "blurb": "Pilgrims camp and throw stones at the pillars.",
+      "today": "Mina, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SAI": {
+      "name": "Between Safa and Marwa",
+      "icon": "🚶",
+      "blurb": "Pilgrims walk seven times between two hills.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MED": {
+      "name": "The Prophet's mosque at Medina",
+      "icon": "🕌",
+      "blurb": "The caravan from Damascus visited the Prophet's tomb on the way.",
+      "today": "Medina, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "IHR": {
+      "name": "Putting on the ihram",
+      "icon": "🤍",
+      "blurb": "Pilgrims put on white unsewn cloth.",
+      "today": "Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CRV": {
+      "name": "The Iraqi caravan",
+      "icon": "🐫",
+      "blurb": "After the hajj he joined the caravan going home to Iraq, and kept travelling.",
+      "today": "Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "JDH": {
+      "name": "Jeddah",
+      "icon": "⚓",
+      "blurb": "Mecca's port.",
+      "today": "Jeddah, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "NJD": {
+      "name": "The Najd road",
+      "icon": "🛣️",
+      "blurb": "The caravan road across Arabia to Iraq.",
+      "today": "Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SLT": {
+      "name": "Sultan Muhammad bin Tughluq",
+      "icon": "👑",
+      "blurb": "Muhammad bin Tughluq, Ibn Battuta wrote, loved giving gifts and shedding blood above all things.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "QTB": {
+      "name": "The Qutb Minar",
+      "icon": "🗼",
+      "blurb": "A minaret with no equal in the lands of Islam, he said.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "JDG": {
+      "name": "Made a judge",
+      "icon": "⚖️",
+      "blurb": "The sultan made him a judge of Delhi.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GFT": {
+      "name": "The sultan's gifts",
+      "icon": "🎁",
+      "blurb": "Gold, villages and robes, gifts that could turn to danger in a moment.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "JHP": {
+      "name": "Jahanpanah",
+      "icon": "🏰",
+      "blurb": "A new walled city the sultan built to join older parts of Delhi.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HZK": {
+      "name": "Hauz Khas",
+      "icon": "💧",
+      "blurb": "A great reservoir outside the city.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "DBT": {
+      "name": "Debts to repay",
+      "icon": "💰",
+      "blurb": "Living far above his means, he ran up huge debts, which the sultan paid.",
+      "today": "Delhi, India",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "NZM": {
+      "name": "Nizamuddin's shrine",
+      "icon": "🕌",
+      "blurb": "The shrine of the Sufi saint Nizamuddin Auliya, who died in 1325.",
+      "today": "Delhi, India",
+      "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "MLT": {
+      "name": "The Multan road",
+      "icon": "🛣️",
+      "blurb": "The road to Delhi from the west.",
+      "today": "Multan, Pakistan",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "IND": {
+      "name": "The Indus crossing",
+      "icon": "🌊",
+      "blurb": "He crossed the Indus in 1333; the sultan's spies reported his arrival.",
+      "today": "Pakistan",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$TLM": {
+      "name": "Along the coast by Tlemcen and Tunis",
+      "icon": "🛣️",
+      "blurb": "East along the coast with caravans.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$SHP": {
+      "name": "By ship to Alexandria",
+      "icon": "⛵",
+      "blurb": "By sea along the coast.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$HAJ": {
+      "name": "The Damascus pilgrim caravan",
+      "icon": "🐫",
+      "blurb": "The great caravan from Damascus to Mecca.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$RED": {
+      "name": "Across the Red Sea",
+      "icon": "⛵",
+      "blurb": "Across the Red Sea.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$ANT": {
+      "name": "By Anatolia and the steppe",
+      "icon": "🐎",
+      "blurb": "Through Anatolia and across the steppe of the Golden Horde.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "$HKS": {
+      "name": "Over the Hindu Kush",
+      "icon": "🏔️",
+      "blurb": "The mountains were called Hindu Kush, \"Hindu killer\", he says, for the slaves who died of cold there.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "~SIM": {
+      "name": "Simoom wind",
+      "icon": "🌪️",
+      "blurb": "The poison wind of the desert dried up water skins. It locks day 6 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "~MNS": {
+      "name": "Monsoon rains",
+      "icon": "🌧️",
+      "blurb": "The monsoon rains. It locks day 10 until the next turn of whoever drew it.",
+      "src": "Ibn Battuta, Rihla"
+    }
+  }
+}

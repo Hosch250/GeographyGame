@@ -1,0 +1,292 @@
+{
+  "deck": "tenthousand",
+  "title": "March of the Ten Thousand",
+  "tiles": {
+    "SRD": {
+      "name": "Sardis",
+      "icon": "🏛️",
+      "blurb": "In 401 BC the Persian prince Cyrus the Younger set out from Sardis with Greek mercenaries, claiming a war on the Pisidians. His real aim was his brother's throne.",
+      "today": "Sart, Turkey",
+      "src": "Xenophon, Anabasis 1.2.1–5"
+    },
+    "MUS": {
+      "name": "Mustering the Greeks",
+      "icon": "🛡️",
+      "blurb": "Cyrus had gathered Greek soldiers in small bands under friends' names, so the King would not notice. About 13,000 came together.",
+      "today": "Western Turkey",
+      "src": "Anabasis 1.1.6–11, 1.2.3"
+    },
+    "CEL": {
+      "name": "Celaenae's park",
+      "icon": "🌳",
+      "blurb": "Cyrus had a palace and a park full of game here, at the springs of the Maeander. The army stayed thirty days.",
+      "today": "Dinar, Turkey",
+      "src": "Anabasis 1.2.7–9"
+    },
+    "TYR": {
+      "name": "Review at Tyriaeum",
+      "icon": "🎺",
+      "blurb": "Cyrus reviewed the army for the Cilician queen. The Greeks charged in play and the market people fled, to Cyrus's delight.",
+      "today": "Near Ilgın, Turkey",
+      "src": "Anabasis 1.2.14–18",
+      "debated": "Its exact site is unknown; most put it near Ilgın."
+    },
+    "CGT": {
+      "name": "The Cilician Gates",
+      "icon": "⛰️",
+      "blurb": "A pass through the Taurus, wide enough for one wagon. Its guards withdrew and the army walked through.",
+      "today": "Gülek pass, Turkey",
+      "src": "Anabasis 1.2.21"
+    },
+    "TRS": {
+      "name": "Tarsus",
+      "icon": "🏘️",
+      "blurb": "Here the Greeks guessed they were marching against the King and refused to go on. Cyrus raised their pay by half.",
+      "today": "Tarsus, Turkey",
+      "src": "Anabasis 1.2.23–1.3.21"
+    },
+    "ISS": {
+      "name": "Issus",
+      "icon": "⚓",
+      "blurb": "A rich city on the sea, where Cyrus's fleet joined him with 700 more hoplites.",
+      "today": "Near İskenderun, Turkey",
+      "src": "Anabasis 1.4.1–3"
+    },
+    "THP": {
+      "name": "Fording the Euphrates at Thapsacus",
+      "icon": "🌊",
+      "blurb": "Told at last that the target was the King, the army forded the Euphrates. The water came no higher than the chest; the locals said it had never been crossed on foot.",
+      "today": "The Euphrates, Syria",
+      "src": "Anabasis 1.4.11–18",
+      "debated": "Thapsacus has not been located for certain."
+    },
+    "DES": {
+      "name": "The Arabian desert",
+      "icon": "🏜️",
+      "blurb": "A plain flat as the sea, full of wormwood, wild asses and ostriches. Pack animals died of hunger.",
+      "today": "The Syrian desert",
+      "src": "Anabasis 1.5.1–8"
+    },
+    "CUN": {
+      "name": "Cunaxa",
+      "icon": "⚔️",
+      "blurb": "The Greeks routed the wing before them, but Cyrus charged at his brother and was killed. The Greeks had won their part of a battle that was lost.",
+      "today": "Near Baghdad, Iraq",
+      "src": "Anabasis 1.8–1.10; Plutarch, Artaxerxes 8–13",
+      "debated": "The battlefield, north of Babylon, is not known exactly."
+    },
+    "TSS": {
+      "name": "The death of the generals",
+      "icon": "🗡️",
+      "blurb": "The Persian satrap Tissaphernes invited the Greek generals to talks and had them seized and later beheaded.",
+      "today": "Northern Iraq",
+      "src": "Anabasis 2.5.31–2.6"
+    },
+    "XEN": {
+      "name": "Xenophon's dream",
+      "icon": "⚡",
+      "blurb": "Xenophon, an Athenian along as a guest, dreamt of lightning striking his father's house. He woke, rallied the officers and was chosen a general.",
+      "today": "Northern Iraq",
+      "src": "Anabasis 3.1.11–14"
+    },
+    "ZAP": {
+      "name": "Crossing the Zapatas",
+      "icon": "🌊",
+      "blurb": "The army crossed the Zapatas river with the Persians harrying them.",
+      "today": "The Great Zab, Iraq",
+      "src": "Anabasis 3.3.6"
+    },
+    "LAR": {
+      "name": "Larisa's empty walls",
+      "icon": "🧱",
+      "blurb": "A great deserted city with walls 25 feet thick. Xenophon heard the Medes once held it. It is the old Assyrian city of Kalhu, which Xenophon did not know by that name.",
+      "today": "Nimrud, Iraq",
+      "src": "Anabasis 3.4.7–9"
+    },
+    "MSP": {
+      "name": "Mespila",
+      "icon": "🧱",
+      "blurb": "Another vast ruined city, its walls of polished shell-stone, which Xenophon was told the Medes once held. This is Nineveh, sacked in 612 BC.",
+      "today": "Nineveh, near Mosul, Iraq",
+      "src": "Anabasis 3.4.10–12"
+    },
+    "SLG": {
+      "name": "The slingers of Rhodes",
+      "icon": "🪨",
+      "blurb": "Rhodians in the army could sling lead bullets twice as far as the Persian slingers. Xenophon formed them into a unit.",
+      "today": "Northern Iraq",
+      "src": "Anabasis 3.3.16–20"
+    },
+    "HLL": {
+      "name": "The running fight in the hills",
+      "icon": "⛰️",
+      "blurb": "Among the hills the Persians attacked from the heights while the Greeks fought their way from crest to crest.",
+      "today": "Northern Iraq",
+      "src": "Anabasis 3.4.24–30"
+    },
+    "VIL": {
+      "name": "The well-stocked villages",
+      "icon": "🌾",
+      "blurb": "Villages full of food, where the army rested three days and cared for its wounded.",
+      "today": "Northern Iraq",
+      "src": "Anabasis 3.4.31"
+    },
+    "CRD": {
+      "name": "Into the Carduchian mountains",
+      "icon": "⛰️",
+      "blurb": "Rather than face the Persians, the Greeks went into the mountains of the Carduchians, who had once destroyed a royal army of 120,000.",
+      "today": "Hakkari mountains, Turkey",
+      "src": "Anabasis 3.5.15–4.1"
+    },
+    "RRG": {
+      "name": "The rearguard on the ridge",
+      "icon": "🛡️",
+      "blurb": "Seven days of fighting. Xenophon commanded the rearguard as the Carduchians rolled boulders down on the column.",
+      "today": "Southeastern Turkey",
+      "src": "Anabasis 4.1.15–4.2"
+    },
+    "CNT": {
+      "name": "Fording the Centrites",
+      "icon": "🌊",
+      "blurb": "With Carduchians behind and Armenians in front, the army found a ford and crossed the Centrites.",
+      "today": "The Botan river, Turkey",
+      "src": "Anabasis 4.3"
+    },
+    "SNW": {
+      "name": "The snows of Armenia",
+      "icon": "❄️",
+      "blurb": "Deep snow fell. Men lost toes and sight; some lay down and would not rise.",
+      "today": "Eastern Turkey",
+      "src": "Anabasis 4.4.8–13, 4.5"
+    },
+    "UND": {
+      "name": "The underground villages",
+      "icon": "🏚️",
+      "blurb": "Houses dug into the ground, with people, cattle and barley wine inside. The wine was drunk through reeds.",
+      "today": "Eastern Turkey",
+      "src": "Anabasis 4.5.25–36"
+    },
+    "EUP": {
+      "name": "The headwaters of the Euphrates",
+      "icon": "🏞️",
+      "blurb": "The army crossed the Euphrates near its springs, the water to the navel.",
+      "today": "Eastern Turkey",
+      "src": "Anabasis 4.5.2"
+    },
+    "TAO": {
+      "name": "The Taochian stronghold",
+      "icon": "🏰",
+      "blurb": "A stronghold holding the Taochians' food. When the Greeks broke in, women threw their children and themselves from the cliff.",
+      "today": "Northeastern Turkey",
+      "src": "Anabasis 4.7.1–14",
+      "debated": "The stronghold has never been found."
+    },
+    "CHL": {
+      "name": "The Chalybes",
+      "icon": "⚒️",
+      "blurb": "The bravest people they met, Xenophon wrote. They lived by iron working.",
+      "today": "Northeastern Turkey",
+      "src": "Anabasis 4.7.15–17"
+    },
+    "GYM": {
+      "name": "Gymnias",
+      "icon": "🏘️",
+      "blurb": "A large town whose ruler gave the army a guide, to lead them through his enemies' land.",
+      "today": "Northeastern Turkey",
+      "src": "Anabasis 4.7.19–20",
+      "debated": "Its site is unknown; Bayburt is one guess."
+    },
+    "THE": {
+      "name": "Mount Theches",
+      "icon": "🏔️",
+      "blurb": "From this mountain the vanguard saw the Black Sea.",
+      "today": "Near Bayburt, Turkey",
+      "src": "Anabasis 4.7.21–24",
+      "debated": "The mountain is unidentified; several peaks have been proposed."
+    },
+    "CAR": {
+      "name": "The cairn of shields",
+      "icon": "🪨",
+      "blurb": "The soldiers piled a great cairn of stones and hung it with captured shields.",
+      "today": "Near Bayburt, Turkey",
+      "src": "Anabasis 4.7.25–26"
+    },
+    "MAC": {
+      "name": "The Macrones",
+      "icon": "🤝",
+      "blurb": "A soldier who had been a slave recognised their language. Spears were exchanged as pledges, and they let the army through.",
+      "today": "Northeastern Turkey",
+      "src": "Anabasis 4.8.1–8"
+    },
+    "COL": {
+      "name": "The Colchian heights",
+      "icon": "⛰️",
+      "blurb": "Colchians held the heights. The Greeks attacked in columns, uphill, and broke them.",
+      "today": "Pontic mountains, Turkey",
+      "src": "Anabasis 4.8.9–19"
+    },
+    "HON": {
+      "name": "The maddening honey",
+      "icon": "🍯",
+      "blurb": "Soldiers who ate honey from the hives went mad, vomited and could not stand. All recovered within days. The honey came from rhododendron nectar, still known as \"mad honey\".",
+      "today": "Pontic mountains, Turkey",
+      "src": "Anabasis 4.8.20–21"
+    },
+    "TRP": {
+      "name": "Trapezus",
+      "icon": "⚓",
+      "blurb": "A Greek city on the sea. The army held games and sacrifices for its safe arrival.",
+      "today": "Trabzon, Turkey",
+      "src": "Anabasis 4.8.22–28"
+    },
+    "THA": {
+      "name": "\"Thalatta! Thalatta!\"",
+      "icon": "🌊",
+      "blurb": "\"The sea! The sea!\" The shout passed back down the column, and the soldiers embraced in tears.",
+      "today": "Near Bayburt, Turkey",
+      "src": "Anabasis 4.7.24"
+    },
+    "HOL": {
+      "name": "The hollow square",
+      "icon": "🛡️",
+      "blurb": "The army marched in a hollow square with the baggage inside, and learned to reshape it at bridges and narrows.",
+      "src": "Anabasis 3.4.19–23"
+    },
+    "BIV": {
+      "name": "Camp in the open",
+      "icon": "⛺",
+      "blurb": "Often there was nothing but open ground and snow. Xenophon got up and split wood to shame the others into following.",
+      "src": "Anabasis 4.4.11–14"
+    },
+    "ASM": {
+      "name": "The army assembly",
+      "icon": "🗳️",
+      "blurb": "With the generals dead the army chose new ones and voted on its decisions, a city on the march.",
+      "src": "Anabasis 3.2"
+    },
+    "$PCK": {
+      "name": "Pack animals",
+      "icon": "🫏",
+      "blurb": "Pack animals, and captives, carried the baggage. At times the generals ordered loads cut to move faster.",
+      "src": "Anabasis 3.3.1, 4.1.12–14"
+    },
+    "$SKN": {
+      "name": "Rafts of stuffed skins",
+      "icon": "🛶",
+      "blurb": "Hides stuffed with hay floated the army across rivers on the way out; on the Tigris a Rhodian offered to build a skin bridge.",
+      "src": "Anabasis 1.5.10, 3.5.8–12"
+    },
+    "~BLZ": {
+      "name": "Blizzard in Armenia",
+      "icon": "🌨️",
+      "blurb": "Snow fell so deep in the night it buried the weapons and men. It locks day 4 until the next turn of whoever drew it.",
+      "src": "Anabasis 4.4.11, 4.5.3–4"
+    },
+    "~NRW": {
+      "name": "The north wind",
+      "icon": "💨",
+      "blurb": "A north wind blew in the soldiers' faces, freezing them. A seer sacrificed to the wind and it eased. It locks day 5 until the next turn of whoever drew it.",
+      "src": "Anabasis 4.5.3–4"
+    }
+  }
+}

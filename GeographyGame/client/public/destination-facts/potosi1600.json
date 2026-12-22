@@ -1,0 +1,390 @@
+{
+  "deck": "potosi1600",
+  "title": "Potosí",
+  "tiles": {
+    "CRR": {
+      "name": "The Cerro Rico",
+      "icon": "⛰️",
+      "blurb": "The 'rich mountain', the largest silver deposit ever found, discovered in 1545.",
+      "at": [
+        -19.619,
+        -65.749
+      ]
+    },
+    "MNE": {
+      "name": "The mine shafts",
+      "icon": "⛏️",
+      "blurb": "Thousands of shafts honeycombed the mountain.",
+      "at": [
+        -19.618,
+        -65.748
+      ]
+    },
+    "MTA": {
+      "name": "Mita workers",
+      "icon": "⛓️",
+      "blurb": "The mita forced one man in seven from a vast region to labour in the mines; many died.",
+      "at": [
+        -19.617,
+        -65.7495
+      ]
+    },
+    "TIO": {
+      "name": "El Tío, lord of the mine",
+      "icon": "👹",
+      "blurb": "Miners left offerings to the lord of the underworld for their safety.",
+      "at": [
+        -19.6182,
+        -65.7485
+      ]
+    },
+    "COC": {
+      "name": "Coca leaves",
+      "icon": "🌿",
+      "blurb": "Miners chewed coca to keep going; it was a big business.",
+      "at": [
+        -19.616,
+        -65.75
+      ]
+    },
+    "LDR": {
+      "name": "Rawhide ladders",
+      "icon": "🪜",
+      "blurb": "Miners climbed rawhide ladders with ore on their backs.",
+      "at": [
+        -19.6181,
+        -65.7482
+      ]
+    },
+    "ING": {
+      "name": "The ingenios mills",
+      "icon": "⚙️",
+      "blurb": "Mills crushed the ore into powder.",
+      "at": [
+        -19.595,
+        -65.745
+      ]
+    },
+    "MRC": {
+      "name": "Mercury amalgamation",
+      "icon": "🧪",
+      "blurb": "Mercury from Huancavelica drew silver out of the ore, and poisoned the workers.",
+      "at": [
+        -19.5952,
+        -65.7452
+      ]
+    },
+    "RVR": {
+      "name": "The Ribera",
+      "icon": "🌊",
+      "blurb": "The stream lined with dozens of mills.",
+      "at": [
+        -19.596,
+        -65.744
+      ]
+    },
+    "LAG": {
+      "name": "The dammed lagoons",
+      "icon": "💧",
+      "blurb": "Dams in the mountains stored water to drive the mills.",
+      "at": [
+        -19.63,
+        -65.7
+      ]
+    },
+    "WHL": {
+      "name": "Water wheels",
+      "icon": "⚙️",
+      "blurb": "Water wheels drove the stamps.",
+      "at": [
+        -19.5955,
+        -65.7448
+      ]
+    },
+    "MNT": {
+      "name": "The royal mint",
+      "icon": "🪙",
+      "blurb": "The royal mint of 1572.",
+      "at": [
+        -19.5885,
+        -65.7545
+      ]
+    },
+    "CBS": {
+      "name": "Silver cobs",
+      "icon": "🪙",
+      "blurb": "Rough-cut silver coins, the 'pieces of eight' that circled the world.",
+      "at": [
+        -19.5886,
+        -65.7546
+      ]
+    },
+    "ROY": {
+      "name": "The royal fifth",
+      "icon": "👑",
+      "blurb": "A fifth of all silver went to the king of Spain.",
+      "at": [
+        -19.5884,
+        -65.7544
+      ]
+    },
+    "TRS": {
+      "name": "The treasury",
+      "icon": "💰",
+      "blurb": "The royal treasury.",
+      "at": [
+        -19.5887,
+        -65.7543
+      ]
+    },
+    "ASY": {
+      "name": "The assayers",
+      "icon": "⚖️",
+      "blurb": "Assayers tested each bar's purity.",
+      "at": [
+        -19.5883,
+        -65.7547
+      ]
+    },
+    "PLZ": {
+      "name": "The main plaza",
+      "icon": "🏛️",
+      "blurb": "With perhaps 150,000 people, Potosí was one of the largest cities in the world.",
+      "at": [
+        -19.589,
+        -65.7535
+      ]
+    },
+    "CAB": {
+      "name": "The cabildo",
+      "icon": "🏛️",
+      "blurb": "The town council.",
+      "at": [
+        -19.5891,
+        -65.7537
+      ]
+    },
+    "CTH": {
+      "name": "The church",
+      "icon": "⛪",
+      "blurb": "The main church on the plaza.",
+      "at": [
+        -19.5889,
+        -65.7533
+      ]
+    },
+    "MKT": {
+      "name": "The Indian market",
+      "icon": "🧺",
+      "blurb": "Indigenous traders sold food and coca.",
+      "at": [
+        -19.5895,
+        -65.753
+      ]
+    },
+    "FST": {
+      "name": "A silver-paved festival",
+      "icon": "🎉",
+      "blurb": "At festivals the rich vied in display, once paving a street with silver bars.",
+      "at": [
+        -19.5892,
+        -65.7538
+      ]
+    },
+    "BLL": {
+      "name": "Bullfights",
+      "icon": "🐂",
+      "blurb": "Bullfights in the plaza.",
+      "at": [
+        -19.5893,
+        -65.7536
+      ]
+    },
+    "PRS": {
+      "name": "The Indian parishes",
+      "icon": "🏘️",
+      "blurb": "Parishes where the mita workers lived.",
+      "at": [
+        -19.585,
+        -65.76
+      ]
+    },
+    "SFR": {
+      "name": "San Francisco church",
+      "icon": "⛪",
+      "blurb": "A Franciscan church and convent.",
+      "at": [
+        -19.59,
+        -65.751
+      ]
+    },
+    "SLR": {
+      "name": "San Lorenzo",
+      "icon": "⛪",
+      "blurb": "A parish church. Its famous carved façade came in the 1700s.",
+      "at": [
+        -19.588,
+        -65.756
+      ]
+    },
+    "TVN": {
+      "name": "Taverns and gambling",
+      "icon": "🎲",
+      "blurb": "Taverns and gambling houses by the hundred.",
+      "at": [
+        -19.5895,
+        -65.755
+      ]
+    },
+    "THR": {
+      "name": "The theatre",
+      "icon": "🎭",
+      "blurb": "Spanish plays were staged.",
+      "at": [
+        -19.5888,
+        -65.754
+      ]
+    },
+    "VIC": {
+      "name": "Vicuña and Vascongado feuds",
+      "icon": "⚔️",
+      "blurb": "Feuds between Basques and other Spaniards would break into open war in the 1620s.",
+      "at": [
+        -19.5894,
+        -65.7541
+      ]
+    },
+    "CTN": {
+      "name": "Cloth from Europe",
+      "icon": "🧵",
+      "blurb": "Fine cloth from Europe sold for a fortune.",
+      "at": [
+        -19.5897,
+        -65.7528
+      ]
+    },
+    "SLK": {
+      "name": "Silk from China via Manila",
+      "icon": "🧶",
+      "blurb": "Chinese silk came via the Manila galleon and Lima.",
+      "at": [
+        -19.5896,
+        -65.7527
+      ]
+    },
+    "LLM": {
+      "name": "Llama trains",
+      "icon": "🦙",
+      "blurb": "Llama trains brought food and fuel up to the city.",
+      "at": [
+        -19.5898,
+        -65.7525
+      ]
+    },
+    "SLT": {
+      "name": "Salt and wine",
+      "icon": "🧂",
+      "blurb": "Salt and wine.",
+      "at": [
+        -19.5899,
+        -65.7526
+      ]
+    },
+    "WOM": {
+      "name": "Women traders",
+      "icon": "👩",
+      "blurb": "Indigenous women ran much of the market trade.",
+      "at": [
+        -19.5894,
+        -65.7529
+      ]
+    },
+    "TRP": {
+      "name": "Tarapaya hot lake",
+      "icon": "♨️",
+      "blurb": "A hot crater lake.",
+      "at": [
+        -19.47,
+        -65.795
+      ]
+    },
+    "CHQ": {
+      "name": "La Plata",
+      "icon": "⛪",
+      "blurb": "The seat of the high court, now Sucre.",
+      "at": [
+        -19.048,
+        -65.26
+      ]
+    },
+    "PRC": {
+      "name": "Porco's old mines",
+      "icon": "⛏️",
+      "blurb": "Mines worked by the Inca before Potosí.",
+      "at": [
+        -19.83,
+        -65.98
+      ]
+    },
+    "UYN": {
+      "name": "The Uyuni salt flat",
+      "icon": "🧂",
+      "blurb": "The largest salt flat in the world.",
+      "at": [
+        -20.13,
+        -67.49
+      ]
+    },
+    "CTC": {
+      "name": "Cantumarca",
+      "icon": "🏘️",
+      "blurb": "An Indigenous village near the city.",
+      "at": [
+        -19.61,
+        -65.77
+      ]
+    },
+    "KMR": {
+      "name": "The Kari Kari lakes",
+      "icon": "💧",
+      "blurb": "Lakes dammed to feed the mills.",
+      "at": [
+        -19.635,
+        -65.69
+      ]
+    },
+    "VLS": {
+      "name": "The valleys of wine",
+      "icon": "🍇",
+      "blurb": "Valleys growing wine for the city.",
+      "at": [
+        -20.8,
+        -64.9
+      ]
+    },
+    "ALT": {
+      "name": "The altiplano",
+      "icon": "🏔️",
+      "blurb": "The high plateau.",
+      "at": [
+        -19.3,
+        -66.5
+      ]
+    },
+    "$LLM": {
+      "name": "A llama caravan",
+      "icon": "🦙",
+      "blurb": "A llama caravan."
+    },
+    "$MUL": {
+      "name": "A mule train",
+      "icon": "🫏",
+      "blurb": "A mule train."
+    },
+    "$HRS": {
+      "name": "A horse",
+      "icon": "🐎",
+      "blurb": "A horse."
+    }
+  }
+}

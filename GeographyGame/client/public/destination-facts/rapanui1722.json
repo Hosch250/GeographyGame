@@ -1,0 +1,381 @@
+{
+  "deck": "rapanui1722",
+  "title": "Rapa Nui",
+  "tiles": {
+    "RRK": {
+      "name": "The Rano Raraku quarry",
+      "icon": "⛰️",
+      "blurb": "The volcano where nearly every moai was carved from the soft tuff.",
+      "at": [
+        -27.122,
+        -109.289
+      ]
+    },
+    "UNF": {
+      "name": "Unfinished moai",
+      "icon": "🗿",
+      "blurb": "Hundreds of moai lie unfinished, one 21 metres long.",
+      "at": [
+        -27.1222,
+        -109.2892
+      ]
+    },
+    "TKT": {
+      "name": "Tukuturi, the kneeling moai",
+      "icon": "🗿",
+      "blurb": "A small kneeling moai, unlike any other.",
+      "at": [
+        -27.1218,
+        -109.2888
+      ]
+    },
+    "CRL": {
+      "name": "The crater lake",
+      "icon": "💧",
+      "blurb": "A reed-filled lake inside the crater.",
+      "at": [
+        -27.1215,
+        -109.288
+      ]
+    },
+    "CRV": {
+      "name": "Carvers' basalt tools",
+      "icon": "🔨",
+      "blurb": "Hand picks of hard basalt, left by the thousand.",
+      "at": [
+        -27.1221,
+        -109.2891
+      ]
+    },
+    "TNG": {
+      "name": "Ahu Tongariki",
+      "icon": "🗿",
+      "blurb": "The largest platform, with fifteen moai.",
+      "at": [
+        -27.1258,
+        -109.2768
+      ]
+    },
+    "SNR": {
+      "name": "Sunrise behind the moai",
+      "icon": "🌅",
+      "blurb": "The moai face inland with their backs to the sea.",
+      "at": [
+        -27.1259,
+        -109.2766
+      ]
+    },
+    "PTR": {
+      "name": "Petroglyphs",
+      "icon": "🪨",
+      "blurb": "Turtles, fish and figures carved in the rock.",
+      "at": [
+        -27.1255,
+        -109.277
+      ]
+    },
+    "PKA": {
+      "name": "Pukao topknots",
+      "icon": "🟥",
+      "blurb": "Red stone cylinders set on the moai's heads.",
+      "at": [
+        -27.1257,
+        -109.2769
+      ]
+    },
+    "PRK": {
+      "name": "Puna Pau quarry",
+      "icon": "⛏️",
+      "blurb": "The small crater where the red topknots were cut.",
+      "at": [
+        -27.132,
+        -109.413
+      ]
+    },
+    "ANK": {
+      "name": "Anakena beach",
+      "icon": "🏖️",
+      "blurb": "A white sand beach.",
+      "at": [
+        -27.073,
+        -109.323
+      ]
+    },
+    "HMT": {
+      "name": "Hotu Matu'a's landing",
+      "icon": "🛶",
+      "blurb": "Where the first king, Hotu Matu'a, is said to have landed.",
+      "at": [
+        -27.0731,
+        -109.3231
+      ]
+    },
+    "NAU": {
+      "name": "Ahu Nau Nau",
+      "icon": "🗿",
+      "blurb": "A platform of finely carved moai with topknots.",
+      "at": [
+        -27.0735,
+        -109.3225
+      ]
+    },
+    "PLM": {
+      "name": "The last palms",
+      "icon": "🌴",
+      "blurb": "Great palms once covered the island. By 1722 they were nearly gone.",
+      "at": [
+        -27.074,
+        -109.322
+      ]
+    },
+    "SWM": {
+      "name": "Swimming",
+      "icon": "🏊",
+      "blurb": "Swimming in the bay.",
+      "at": [
+        -27.0729,
+        -109.3233
+      ]
+    },
+    "ORG": {
+      "name": "The Orongo village",
+      "icon": "🏘️",
+      "blurb": "Stone houses on the rim of Rano Kau, used for the birdman rites.",
+      "at": [
+        -27.19,
+        -109.442
+      ]
+    },
+    "BRD": {
+      "name": "The birdman contest",
+      "icon": "🐦",
+      "blurb": "A yearly race decided which chief would rule as birdman.",
+      "at": [
+        -27.1901,
+        -109.4421
+      ]
+    },
+    "MTN": {
+      "name": "Swimming to Motu Nui",
+      "icon": "🏊",
+      "blurb": "Competitors swam to an islet through shark waters.",
+      "at": [
+        -27.202,
+        -109.452
+      ]
+    },
+    "EGG": {
+      "name": "The first sooty tern egg",
+      "icon": "🥚",
+      "blurb": "The first to bring back a sooty tern egg won.",
+      "at": [
+        -27.2018,
+        -109.4518
+      ]
+    },
+    "KAU": {
+      "name": "Rano Kau crater",
+      "icon": "🌋",
+      "blurb": "A huge crater with a lake.",
+      "at": [
+        -27.186,
+        -109.435
+      ]
+    },
+    "HRE": {
+      "name": "Hare paenga boat houses",
+      "icon": "🏠",
+      "blurb": "Houses shaped like upturned boats on stone foundations.",
+      "at": [
+        -27.13,
+        -109.35
+      ]
+    },
+    "UMU": {
+      "name": "An umu earth oven",
+      "icon": "🔥",
+      "blurb": "Food cooked on hot stones in the ground.",
+      "at": [
+        -27.1301,
+        -109.3502
+      ]
+    },
+    "MNV": {
+      "name": "Manavai stone gardens",
+      "icon": "🌱",
+      "blurb": "Stone-walled pits that shelter plants from the wind.",
+      "at": [
+        -27.1305,
+        -109.351
+      ]
+    },
+    "HNG": {
+      "name": "Hare moa chicken houses",
+      "icon": "🐔",
+      "blurb": "Stone houses for chickens.",
+      "at": [
+        -27.1302,
+        -109.3505
+      ]
+    },
+    "RNG": {
+      "name": "Rongorongo tablets",
+      "icon": "📜",
+      "blurb": "Wooden tablets of glyphs, never deciphered. Whether they predate European contact is debated.",
+      "at": [
+        -27.1303,
+        -109.3503
+      ]
+    },
+    "TPA": {
+      "name": "Tapa cloth",
+      "icon": "🧵",
+      "blurb": "Cloth beaten from mulberry bark.",
+      "at": [
+        -27.1304,
+        -109.3504
+      ]
+    },
+    "VNP": {
+      "name": "Ahu Vinapu",
+      "icon": "🧱",
+      "blurb": "A platform of finely fitted stone, like Inca work.",
+      "at": [
+        -27.176,
+        -109.406
+      ]
+    },
+    "AKV": {
+      "name": "Ahu Akivi",
+      "icon": "🗿",
+      "blurb": "Seven moai inland, facing the sea.",
+      "at": [
+        -27.115,
+        -109.395
+      ]
+    },
+    "TAH": {
+      "name": "Ahu Tahai at sunset",
+      "icon": "🌇",
+      "blurb": "Platforms on the west coast, facing the sunset.",
+      "at": [
+        -27.14,
+        -109.428
+      ]
+    },
+    "CVE": {
+      "name": "Sea caves",
+      "icon": "🕳️",
+      "blurb": "Sea caves in the lava cliffs.",
+      "at": [
+        -27.155,
+        -109.435
+      ]
+    },
+    "FSH": {
+      "name": "Fishing for tuna",
+      "icon": "🐟",
+      "blurb": "Fishing for tuna was hard without big canoes.",
+      "at": [
+        -27.145,
+        -109.43
+      ]
+    },
+    "DTC": {
+      "name": "The Dutch ships",
+      "icon": "⛵",
+      "blurb": "On Easter Sunday 1722 Jacob Roggeveen's Dutch ships arrived, the first Europeans.",
+      "at": [
+        -27.11,
+        -109.3
+      ]
+    },
+    "TRV": {
+      "name": "Terevaka summit",
+      "icon": "⛰️",
+      "blurb": "The island's highest point.",
+      "at": [
+        -27.085,
+        -109.38
+      ]
+    },
+    "POI": {
+      "name": "The Poike peninsula",
+      "icon": "🌋",
+      "blurb": "The eastern peninsula.",
+      "at": [
+        -27.095,
+        -109.245
+      ]
+    },
+    "ANA": {
+      "name": "Ana Kai Tangata cave",
+      "icon": "🕳️",
+      "blurb": "A sea cave painted with birds.",
+      "at": [
+        -27.159,
+        -109.438
+      ]
+    },
+    "TPE": {
+      "name": "Te Pito Kura",
+      "icon": "🪨",
+      "blurb": "A round stone said to be the 'navel of the world'.",
+      "at": [
+        -27.088,
+        -109.28
+      ]
+    },
+    "OVH": {
+      "name": "Ovahe beach",
+      "icon": "🏖️",
+      "blurb": "A small pink sand beach.",
+      "at": [
+        -27.077,
+        -109.314
+      ]
+    },
+    "HNK": {
+      "name": "Hanga Roa bay",
+      "icon": "🌊",
+      "blurb": "The western bay.",
+      "at": [
+        -27.15,
+        -109.43
+      ]
+    },
+    "MTI": {
+      "name": "Motu Iti",
+      "icon": "🏝️",
+      "blurb": "A rock islet off the cliffs.",
+      "at": [
+        -27.201,
+        -109.45
+      ]
+    },
+    "LVA": {
+      "name": "Lava tubes",
+      "icon": "🕳️",
+      "blurb": "Lava tubes used as shelters.",
+      "at": [
+        -27.11,
+        -109.41
+      ]
+    },
+    "$WLK": {
+      "name": "Walking the coast path",
+      "icon": "🚶",
+      "blurb": "The coast path."
+    },
+    "$CNO": {
+      "name": "A reed canoe",
+      "icon": "🛶",
+      "blurb": "A reed canoe."
+    },
+    "$ROD": {
+      "name": "The moai roads",
+      "icon": "🛣️",
+      "blurb": "The roads the moai were 'walked' along, rocked upright with ropes."
+    }
+  }
+}
