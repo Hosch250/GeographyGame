@@ -15,6 +15,29 @@ export type Tier = {
   roads: { motorway: string; trunk: string; primary: string };
 };
 
+/**
+ * A history city's plan as it was (tools/city-maps/plans): each kind of shape as one path in map units, rivers by
+ * width (map units), labels as points.
+ */
+export type CityPlan = {
+  /** Where the plan hides today's water and draws all its own (empty for most: they sit on today's coasts). */
+  extent: string;
+  /** Ground that was dry then and is water now (a silted harbour's reverse: a drowned quay, a moved river). */
+  land?: string;
+  water: string;
+  green: string;
+  built: string;
+  squares: string;
+  buildings: string;
+  rivers: { w: number; d: string }[];
+  canals: string;
+  streets: string;
+  lanes: string;
+  walls: string;
+  labels: { x: number; y: number; t: string; k: "quarter" | "street" | "water" | "place" | "seat"; r?: number }[];
+  sources?: string;
+};
+
 export type CityMapFile = {
   deck: string;
   /** x = (lon - lon0) * kx, y = (lat0 - lat) * ky, in map units of 10 m. */
@@ -26,6 +49,13 @@ export type CityMapFile = {
   tiers: Tier[];
   /** The city's limits as lines, over every tier, less where they follow a shore. */
   limits?: string;
+  /**
+   * The past's cities: "plan" draws `plan` on parchment, over today's land and water only; "parchment" draws today's
+   * map in parchment tones, for a city too little is known about for a plan; "empire" is an empire deck's road map
+   * (tools/city-maps/build.mjs --empires): seats, borders and today's coasts.
+   */
+  style?: "plan" | "parchment" | "empire";
+  plan?: CityPlan;
 };
 
 /** Each map file is fetched once per session. */

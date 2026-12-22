@@ -31,3 +31,51 @@
 .city-map-credit { position: absolute; right: 6px; bottom: 4px; font-size: 10px; z-index: 1; }
 .city-map-credit a { color: rgba(200, 214, 232, .55); text-decoration: none; }
 .city-map-credit a:hover { color: #e3eefb; }
+
+/* The past's cities (tools/city-maps/plans): parchment, with the plan in sepia ink over today's land and water. A city
+ * with no plan ("parchment") keeps today's roads and railways, faintly. */
+/* (beating the game map's night-blue ocean, .gg .atlas-map.game-map .atlas-svg) */
+.city-map.then .city-svg, .gg .atlas-map.game-map.then .atlas-svg { background: #c9b98f; --ink: #5b4426; --ink-2: #8a6a3d; }
+.city-map.then .city-svg .cm-land { fill: #e2d2a6; }
+.city-map.then .city-svg .cm-urban { fill: #d6c495; }
+.city-map.then .city-svg .cm-reserve { fill: rgba(122, 140, 86, .12); }
+.city-map.then .city-svg .cm-park { fill: #cfcb98; }
+.city-map.then .city-svg .cm-water { fill: #a9bfb8; }
+.city-map.then .city-svg .cm-river { stroke: #8eaaa5; opacity: 1; }
+.city-map.then .city-svg .cm-rail { stroke: #a08a63; }
+.city-map.then .city-svg .cm-rail-ties { stroke: #a08a63; }
+.city-map.then .city-svg .cm-road.motorway, .city-map.then .city-svg .cm-road.trunk { stroke: #b59c69; }
+.city-map.then .city-svg .cm-road.primary { stroke: rgba(138, 106, 61, .45); }
+.city-map.then .city-svg .cm-limits { display: none; }
+.city-map.then .city-map-credit a, .city-map.then .city-map-credit span { color: rgba(75, 56, 30, .7); }
+/* the plan's ground is the land's own colour, so the plan has no edge where it meets today's map */
+.city-svg .pl-extent { fill: #e2d2a6; }
+.city-svg .pl-green { fill: rgba(140, 150, 90, .28); }
+.city-svg .pl-built { fill: #dfcd9c; }
+.city-svg .pl-water { fill: #a9bfb8; stroke: #8eaaa5; stroke-width: 1px; }
+.city-svg .pl-river { fill: none; stroke: #a9bfb8; stroke-linecap: round; stroke-linejoin: round; vector-effect: none; }
+.city-svg .pl-canal { fill: none; stroke: #93b0aa; stroke-width: 2px; }
+.city-svg .pl-square { fill: #f3e9cc; stroke: var(--ink-2); stroke-width: .8px; }
+.city-svg .pl-building { fill: #b89a68; stroke: var(--ink); stroke-width: .8px; }
+.city-svg .pl-street, .city-svg .pl-lane, .city-svg .pl-wall, .city-svg .pl-towers { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.city-svg .pl-street { stroke: var(--ink-2); stroke-width: 1.8px; }
+.city-svg .pl-lane { stroke: rgba(138, 106, 61, .6); stroke-width: 1px; }
+.city-svg .pl-wall { stroke: var(--ink); stroke-width: 3px; }
+/* towers: short dashes across the wall */
+.city-svg .pl-towers { stroke: var(--ink); stroke-width: 6px; stroke-dasharray: 2 26; stroke-linecap: butt; }
+.city-svg[data-zoom="far"] .pl-lane, .city-svg[data-zoom="far"] .pl-towers { display: none; }
+.city-svg .pl-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; text-anchor: middle; dominant-baseline: central; pointer-events: none;
+  font-size: calc(12px * var(--inv, 1)); fill: var(--ink); paint-order: stroke; stroke: rgba(236, 223, 184, .85); stroke-width: calc(3px * var(--inv, 1)); }
+.city-svg .pl-label.quarter { font-style: normal; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: calc(10.5px * var(--inv, 1)); fill: rgba(91, 68, 38, .75); }
+.city-svg .pl-label.street { font-size: calc(10.5px * var(--inv, 1)); fill: var(--ink-2); }
+.city-svg .pl-label.water { fill: #4f6f6a; stroke: rgba(169, 191, 184, .8); letter-spacing: .06em; }
+.city-svg .pl-label.place { font-size: calc(11.5px * var(--inv, 1)); }
+.city-svg[data-zoom="far"] .pl-label.street { display: none; }
+
+/* an empire's road map: borders as dotted sepia lines between seats, the seats' names always shown */
+.city-map.empire .city-svg .pl-street { stroke: rgba(91, 68, 38, .55); stroke-width: 1.3px; stroke-dasharray: 3 3; }
+.city-svg .pl-label.seat { font-size: calc(10.5px * var(--inv, 1)); fill: var(--ink); }
+.city-svg .pl-label.water { font-size: calc(11px * var(--inv, 1)); }
+.city-map.then .pins .pin.dot .pin-body { fill: #f3e7c9; stroke: #5b4426; filter: none; }
+.city-map.then .pins .pin.dot.route .pin-body { fill: #9b2d20; stroke: #f3e7c9; }
+.city-map.then .pins .pin.dot.hover .pin-body, .city-map.then .pins .pin.dot.sel .pin-body { fill: #f5b13d; stroke: #5b4426; }

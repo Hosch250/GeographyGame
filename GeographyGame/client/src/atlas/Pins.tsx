@@ -10,15 +10,23 @@ export type PinState = { route?: ReadonlySet<string>; hover?: string | null; sel
 const BODY = "M0 0C-2.6-5.2-9-9.2-9-15.5a9 9 0 1 1 18 0C9-9.2 2.6-5.2 0 0Z";
 
 function Pin({ p, cls, label }: { p: PinSpot; cls: string; label: boolean }) {
+  // a place with no icon (an empire's province) is a seat: a dot on the spot
+  const dot = !p.icon;
   return (
-    <g className={`pin${cls}`} data-pin={p.code} transform={`translate(${p.x} ${p.y})`}>
+    <g className={`pin${cls}${dot ? " dot" : ""}`} data-pin={p.code} transform={`translate(${p.x} ${p.y})`}>
       <g>
-        <path className="pin-body" d={BODY} />
-        <text className="pin-icon" y={-15.5}>
-          {p.icon}
-        </text>
+        {dot ? (
+          <circle className="pin-body" r={5} />
+        ) : (
+          <>
+            <path className="pin-body" d={BODY} />
+            <text className="pin-icon" y={-15.5}>
+              {p.icon}
+            </text>
+          </>
+        )}
         {label && (
-          <g className="pin-tag" transform="translate(13 -16)">
+          <g className="pin-tag" transform={dot ? "translate(9 0)" : "translate(13 -16)"}>
             <rect x={0} y={-11} width={18 + p.name.length * 6.4} height={22} rx={11} />
             <text x={9} y={0.5}>
               {p.name}
@@ -31,7 +39,7 @@ function Pin({ p, cls, label }: { p: PinSpot; cls: string; label: boolean }) {
 }
 
 /**
- * Teardrop pins with each place's icon, a constant size on screen: the map sets `--inv` to 1 / zoom.
+ * Teardrop pins with each place's icon (a dot for a place with none), a constant size on screen: the map sets `--inv` to 1 / zoom.
  * Lower pins are drawn over higher ones, and the route, hovered and open places over the rest.
  */
 export const PinLayer = memo(function PinLayer({ pins, state }: { pins: PinSpot[]; state: PinState }) {

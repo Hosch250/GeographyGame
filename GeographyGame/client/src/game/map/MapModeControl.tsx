@@ -1,6 +1,7 @@
 import { useCallback, useRef, useState } from "react";
 import { FILL_MODES } from "../../atlas/fillModes";
 import { destinationFor } from "../../HomePage/destinations";
+import { EMPIRES } from "../geo/empires";
 import { useGame } from "../hooks/GameSessionContext";
 import { modesFor, shownMode, useMapMode } from "../hooks/useMapMode";
 import { MapKey } from "./mode/MapKey";
@@ -14,7 +15,8 @@ import { Caret } from "../../ui/Caret";
 export function MapModeControl() {
   const game = useGame();
   const destination = !!game.destination || !!game.route;
-  const city = destinationFor(game.tileSet)?.kind === "City";
+  // city and empire maps are their own, not the world map the modes colour
+  const city = destinationFor(game.tileSet)?.kind === "City" || EMPIRES.some((e) => e.tileSet === game.tileSet);
   const { mode: saved, month, setMode, setMonth } = useMapMode();
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);

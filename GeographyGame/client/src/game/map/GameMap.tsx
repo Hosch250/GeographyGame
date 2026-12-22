@@ -10,7 +10,8 @@ import { useHoverIsoState } from "../hooks/useHoverIso";
 import { boxOf, projLL, type Pt } from "../../atlas/geo";
 import type { PinSpot, PinState } from "../../atlas/Pins";
 import { CityMap } from "./CityMap";
-import { useDestinationPins } from "./useDestinationPins";
+import { EMPIRES } from "../geo/empires";
+import { useDestinationPins, type PlacePin } from "./useDestinationPins";
 
 /** The points without far-off outliers (the Canary Islands, seen from Madrid), for framing: they're a pan away. */
 function mainCluster(pts: Pt[]): Pt[] {
@@ -29,7 +30,7 @@ function mainCluster(pts: Pt[]): Pt[] {
  * Without a tile set (the game is still loading) it shows the whole world.
  * A destination game (`country`) shows a pin for each place in the deck instead; hovering a pin lights up its tiles
  * and the other way round, and clicking one opens its details. A country deck frames the pins on the atlas with the
- * country lit up; a city deck has its own street map (CityMap). Destination codes can match country codes ("CAN" is
+ * country lit up; a city deck has its own street map (CityMap), and so does an empire deck (its road map). Destination codes can match country codes ("CAN" is
  * Canberra in Sydney), so they never light up a country.
  */
 export function GameMap({ tileSet, route, country }: { tileSet?: number; route?: string[]; country?: string }) {
@@ -41,6 +42,12 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   const { mode: savedMode, month } = useMapMode();
   const mode = shownMode(savedMode, !!country);
   const { destination, pins } = useDestinationPins(country ? tileSet : undefined);
+  // an empire deck has a road map of its own, with a seat for each province
+  const empire = tileSet != null ? EMPIRES.find((e) => e.tileSet === tileSet) : undefined;
+  const empirePins = useMemo<PlacePin[] | null>(
+    () => (empire ? Object.entries(empire.provinces).map(([code, [name, , lon, lat]]) => ({ code, name, icon: "", lat, lon })) : null),
+    [empire],
+  );
   const spots = useMemo<PinSpot[] | undefined>(
     () => pins?.map((p) => { const [x, y] = projLL([p.lon, p.lat]); return { code: p.code, name: p.name, icon: p.icon, x, y }; }),
     [pins],
@@ -101,6 +108,9 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
 
   if (destination?.kind === "City") {
     return <CityMap className="game-map" deck={destination.id} pins={pins} pinState={pinState} onPin={onPin} />;
+  }
+  if (empire) {
+    return <CityMap className="game-map" deck={empire.id} pins={empirePins} pinState={pinState} onPin={onPin} />;
   }
   if (!atlas) {
     return <div className="game-map-msg" aria-hidden="true" />;

@@ -108,6 +108,7 @@ test("an empire game carries its year, and its guidebook tells each province's h
   await expect(page.locator(".deck-chip").first()).toContainText("Roman Empire⏳ AD 117");
   await page.getByRole("button", { name: "Italia in the guidebook" }).first().click();
   const guide = page.getByRole("article", { name: "Guidebook: Italia" });
+  await expect(guide).toContainText("Italy, the Alps and the islands");
   await expect(guide).toContainText("Rome's homeland, not a province");
   await expect(guide.locator(".pd-hist")).toHaveText([/^Today\s*Italy$/]);
   // neighbours show by their Latin names, not their codes

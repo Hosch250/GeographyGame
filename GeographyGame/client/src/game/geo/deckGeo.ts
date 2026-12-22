@@ -1,3 +1,6 @@
+import { empireDeckGeo } from "./empireGeo";
+import { EMPIRES } from "./empires";
+
 /**
  * Static map data for the tile locators, one entry per backend TileSet. The API's Tile has no location or region,
  * and the same code can sit in two decks (Russia, Turkey, Indonesia, Timor-Leste, Trinidad and Tobago), so places
@@ -291,4 +294,6 @@ export const DECK_GEO: Record<number, DeckGeo> = {
   3: AFRICA,
   4: ASIA,
   5: OCEANIA,
+  // the past's empires, on today's coasts (empireGeo.ts)
+  ...Object.fromEntries(EMPIRES.map((e) => [e.tileSet, empireDeckGeo(e, [NORTH_AMERICA, SOUTH_AMERICA, EUROPE, AFRICA, ASIA, OCEANIA])])),
 };

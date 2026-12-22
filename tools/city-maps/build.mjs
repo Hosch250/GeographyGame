@@ -13,7 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "../..");
@@ -160,6 +160,68 @@ const CITIES = {
   xian: { core: [34.247, 108.955, 7], coreRoads: ["secondary"] },
   yogyakarta: { core: [-7.802, 110.368, 19], limits: "R5616105" },
   zanzibar: { core: [-6.151, 39.193, 7], coreRoads: ["secondary"] },
+  // The Grand Tour's past (design/historical-geography.md): today's map under the city as it was. The centre is the old
+  // city's; no limits, since today's boundaries aren't the old city's. The map reaches as far as the deck's pins, so
+  // check the core again once tools/decks/details/<deck>.json has them; a full run skips a deck that has none yet.
+  // Pompeii: the excavated town at the core, the Bay of Naples (Herculaneum to Capri) round it.
+  pompeii: { core: [40.7495, 14.4875, 1.2], then: true, ringKm: 10, coreRoads: ["secondary", "tertiary", "minor"] },
+  athens430: { core: [37.975, 23.726, 3], then: true, coreRoads: ["secondary"] },
+  rome117: { core: [41.892, 12.486, 4], then: true, coreRoads: ["secondary"] },
+  londinium: { core: [51.512, -0.09, 2.5], then: true, coreRoads: ["secondary"] },
+  const537: { core: [41.008, 28.975, 4], then: true, coreRoads: ["secondary"] },
+  bruges1400: { core: [51.209, 3.225, 2.5], then: true, coreRoads: ["secondary"] },
+  florence1490: { core: [43.771, 11.255, 2.5], then: true, coreRoads: ["secondary"] },
+  venice1500: { core: [45.437, 12.333, 3], then: true, coreRoads: ["secondary"] },
+  amsterdam1650: { core: [52.372, 4.895, 3], then: true, coreRoads: ["secondary"] },
+  london1666: { core: [51.512, -0.1, 4], then: true, coreRoads: ["secondary"] },
+  paris1789: { core: [48.857, 2.345, 5], then: true, coreRoads: ["secondary"] },
+  vienna1900: { core: [48.208, 16.372, 5], then: true, coreRoads: ["secondary"] },
+  stpete1913: { core: [59.937, 30.315, 5], then: true, coreRoads: ["secondary"] },
+  babylon570: { core: [32.542, 44.421, 3], then: true, coreRoads: ["secondary"] },
+  persepolis480: { core: [29.935, 52.891, 3], then: true, coreRoads: ["secondary"] },
+  changan742: { core: [34.26, 108.94, 8], then: true, coreRoads: ["secondary"] },
+  kaifeng1120: { core: [34.797, 114.35, 6], then: true, coreRoads: ["secondary"] },
+  beijing1420: { core: [39.912, 116.397, 7], then: true, coreRoads: ["secondary"] },
+  nara752: { core: [34.685, 135.81, 4], then: true, coreRoads: ["secondary"] },
+  heian1000: { core: [35.015, 135.755, 5], then: true, coreRoads: ["secondary"] },
+  edo1850: { core: [35.685, 139.76, 8], then: true, coreRoads: ["secondary"] },
+  karakorum1254: { core: [47.2, 102.82, 3], then: true, coreRoads: ["secondary"] },
+  khanbaliq1290: { core: [39.93, 116.39, 6], then: true, coreRoads: ["secondary"] },
+  samarkand1404: { core: [39.655, 66.975, 3], then: true, coreRoads: ["secondary"] },
+  hampi1520: { core: [15.335, 76.46, 5], then: true, coreRoads: ["secondary"] },
+  fatehpur1580: { core: [27.094, 77.661, 3], then: true, coreRoads: ["secondary"] },
+  baghdad800: { core: [33.33, 44.39, 6], then: true, coreRoads: ["secondary"] },
+  samarra850: { core: [34.2, 43.875, 8], then: true, coreRoads: ["secondary"] },
+  istanbul1683: { core: [41.01, 28.975, 5], then: true, coreRoads: ["secondary"] },
+  isfahan1650: { core: [32.655, 51.675, 4], then: true, coreRoads: ["secondary"] },
+  angkor1296: { core: [13.43, 103.86, 7], then: true, coreRoads: ["secondary"] },
+  amarna1340: { core: [27.645, 30.9, 5], then: true, coreRoads: ["secondary"] },
+  thebes1250: { core: [25.72, 32.62, 6], then: true, coreRoads: ["secondary"] },
+  alexandria200: { core: [31.2, 29.9, 4], then: true, coreRoads: ["secondary"] },
+  aksum350: { core: [14.13, 38.72, 3], then: true, coreRoads: ["secondary"] },
+  lalibela1200: { core: [12.03, 39.04, 2], then: true, coreRoads: ["secondary"] },
+  kilwa1331: { core: [-8.96, 39.51, 3], then: true, coreRoads: ["secondary"] },
+  cairo1340: { core: [30.045, 31.26, 4], then: true, coreRoads: ["secondary"] },
+  zimbabwe1400: { core: [-20.27, 30.935, 3], then: true, coreRoads: ["secondary"] },
+  timbuktu1510: { core: [16.773, -3.007, 3], then: true, coreRoads: ["secondary"] },
+  benin1668: { core: [6.335, 5.62, 5], then: true, coreRoads: ["secondary"] },
+  teotihuacan450: { core: [19.692, -98.844, 3], then: true, coreRoads: ["secondary"] },
+  tikal750: { core: [17.222, -89.623, 3], then: true, coreRoads: ["secondary"] },
+  chichen1000: { core: [20.683, -88.569, 2.5], then: true, coreRoads: ["secondary"] },
+  tenochtitlan1519: { core: [19.434, -99.133, 6], then: true, coreRoads: ["secondary"] },
+  cahokia1100: { core: [38.655, -90.062, 4], then: true, coreRoads: ["secondary"] },
+  mesaverde1250: { core: [37.184, -108.488, 8], then: true, coreRoads: ["secondary"] },
+  newamsterdam1660: { core: [40.705, -74.012, 2], then: true, coreRoads: ["secondary"] },
+  boston1775: { core: [42.358, -71.06, 4], then: true, coreRoads: ["secondary"] },
+  philly1776: { core: [39.95, -75.15, 3], then: true, coreRoads: ["secondary"] },
+  sf1849: { core: [37.795, -122.405, 4], then: true, coreRoads: ["secondary"] },
+  chanchan1450: { core: [-8.106, -79.075, 4], then: true, coreRoads: ["secondary"] },
+  machupicchu1500: { core: [-13.163, -72.545, 3], then: true, coreRoads: ["secondary"] },
+  cusco1532: { core: [-13.517, -71.978, 4], then: true, coreRoads: ["secondary"] },
+  potosi1600: { core: [-19.589, -65.753, 4], then: true, coreRoads: ["secondary"] },
+  rapanui1722: { core: [-27.12, -109.35, 12], then: true, coreRoads: ["secondary"] },
+  sydneycove1788: { core: [-33.86, 151.21, 3], then: true, coreRoads: ["secondary"] },
+  honolulu1890: { core: [21.307, -157.858, 4], then: true, coreRoads: ["secondary"] },
 };
 
 /* ---------- tiles ---------- */
@@ -545,20 +607,86 @@ async function limitsOf(deck, osmId) {
 const URBAN = new Set(["residential", "suburb", "neighbourhood", "commercial", "retail", "industrial"]);
 const CITY_PARKS = new Set(["park", "garden", "recreation_ground", "village_green"]);
 
-async function buildCity(deck) {
-  const cfg = CITIES[deck];
-  const details = JSON.parse(fs.readFileSync(path.join(DETAILS, `${deck}.json`), "utf8"));
-  const pins = Object.entries(details).filter(([c, v]) => !c.startsWith("$") && v.at).map(([c, v]) => [c, ...v.at]);
+/**
+ * A history city's plan (plans/<deck>.mjs), or null. Its shapes are lat/lon strings, "lat,lon lat,lon …", so pins
+ * and plan share one projection. See plans/README.md.
+ */
+async function planOf(deck) {
+  const file = path.join(HERE, "plans", `${deck}.mjs`);
+  return fs.existsSync(file) ? (await import(pathToFileURL(file).href)).default : null;
+}
+
+const parseLL = (s) => s.trim().split(/\s+/).map((pt) => pt.split(",").map(Number));
+
+/** The plan in map units: each kind of shape as one SVG path, rivers by width, labels as points. */
+function projectPlan(plan, p) {
+  const line = (s) => parseLL(s).map(([la, lo]) => p(la, lo));
+  const ring = (s) => { const l = line(s); return [...l, l[0]]; };
+  const paths = (list = [], close) => pathOf(list.map(close ? ring : line), close);
+  const byWidth = new Map();
+  for (const [s, w] of plan.rivers ?? []) byWidth.set(w, [...(byWidth.get(w) ?? []), s]);
+  return {
+    extent: plan.extent ? paths([plan.extent], true) : "",
+    land: paths(plan.land, true),
+    water: paths(plan.water, true),
+    green: paths(plan.green, true),
+    built: paths(plan.built, true),
+    squares: paths(plan.squares, true),
+    buildings: paths(plan.buildings, true),
+    rivers: [...byWidth].map(([w, list]) => ({ w: w / 10, d: paths(list, false) })),
+    canals: paths(plan.canals, false),
+    streets: paths(plan.streets, false),
+    lanes: paths(plan.lanes, false),
+    walls: paths(plan.walls, false),
+    labels: (plan.labels ?? []).map(([la, lo, t, k = "quarter", r = 0]) => { const [x, y] = p(la, lo); return { x: Math.round(x), y: Math.round(y), t, k, ...(r ? { r } : {}) }; }),
+    sources: plan.sources,
+  };
+}
+
+/**
+ * An empire deck's map, drawn like a Roman road map (design/historical-geography-mockup.html): today's coasts, each
+ * province as a seat with its name, a line for each land border, and the seas and rivers that link provinces named.
+ * The data is tools/empire-maps (seats and groups) with the deck's module (borders and links).
+ */
+async function buildEmpire(e) {
+  const lats = e.provinces.map((q) => q.lat), lons = e.provinces.map((q) => q.lon);
+  const [s, n, w, ea] = [Math.min(...lats), Math.max(...lats), Math.min(...lons), Math.max(...lons)];
+  const clat = (s + n) / 2, clon = (w + ea) / 2;
+  const R = Math.max((n - s) * 110.574, (ea - w) * 111.32 * Math.cos((clat * Math.PI) / 180)) / 2;
+  const at = Object.fromEntries(e.provinces.map((q) => [q.code, `${q.lat},${q.lon}`]));
+  const plan = {
+    extent: "",
+    streets: e.borders.map(([a, b]) => `${at[a]} ${at[b]}`),
+    labels: [
+      ...e.provinces.map((q) => [q.lat, q.lon, q.name, "seat"]),
+      ...e.links.map((l) => [l.lat, l.lon, l.name, "water"]),
+    ],
+    sources: `the ${e.title} deck's provinces and borders (tools/decks/empires/${e.id}.mjs)`,
+  };
+  const pins = e.provinces.map((q) => [q.code, q.lat, q.lon]);
+  await buildCity(e.id, { cfg: { core: [clat, clon, Math.max(R, 50)], ringKm: Math.max(R, 50), margin: 0.3, then: true }, plan, pins, details: {}, empire: true });
+}
+
+async function buildCity(deck, given) {
+  const cfg = given?.cfg ?? CITIES[deck];
+  const detailsFile = path.join(DETAILS, `${deck}.json`);
+  // a history city with a plan builds before its pins exist
+  const details = given?.details ?? (fs.existsSync(detailsFile) ? JSON.parse(fs.readFileSync(detailsFile, "utf8")) : {});
+  const pins = given?.pins ?? Object.entries(details).filter(([c, v]) => !c.startsWith("$") && v.at).map(([c, v]) => [c, ...v.at]);
   const [clat, clon, R] = cfg.core;
   const proj = makeProj(clat, clon);
   const { p } = proj;
+  const plan = given?.plan ?? (await planOf(deck));
 
   // boxes in lat/lon [s, w, n, e]: the core, the middle ring (4 radii), the region (every pin with a margin)
   const llBox = (r) => { const dLat = r / 110.574, dLon = r / (111.32 * Math.cos((clat * Math.PI) / 180)); return [clat - dLat, clon - dLon, clat + dLat, clon + dLon]; };
   const coreLL = llBox(R), midLL = llBox(cfg.ringKm ?? R * 4);
   let [s, w, n, e] = coreLL;
   for (const [, la, lo] of pins) { s = Math.min(s, la); n = Math.max(n, la); w = Math.min(w, lo); e = Math.max(e, lo); }
-  const mLat = Math.max((n - s) * 0.08, 0.05), mLon = Math.max((e - w) * 0.08, 0.05);
+  for (const [la, lo] of plan?.extent ? parseLL(plan.extent) : []) { s = Math.min(s, la); n = Math.max(n, la); w = Math.min(w, lo); e = Math.max(e, lo); }
+  // (an empire's map reaches well past its seats, so the coasts round it show)
+  const margin = cfg.margin ?? 0.08;
+  const mLat = Math.max((n - s) * margin, 0.05), mLon = Math.max((e - w) * margin, 0.05);
   const regionLL = [s - mLat, w - mLon, n + mLat, e + mLon];
   const toBox = ([bs, bw, bn, be]) => { const [x0, y1] = p(bs, bw), [x1, y0] = p(bn, be); return [x0, y0, x1, y1]; };
   const box = toBox(regionLL), coreBox = toBox(coreLL);
@@ -609,10 +737,11 @@ async function buildCity(deck) {
     const tol = Math.max(tb[2] - tb[0], tb[3] - tb[1]) / 1500;
     const layers = { urban: [], water: [], park: [], reserve: [], river: [], motorway: [], trunk: [], primary: [] };
     // low zooms leave railways out (narrow gauge until z10), so a wide tier reads them from finer tiles
-    const railZ = Math.max(z, Math.min(10, zFor((tb[2] - tb[0]) / 100, 24)));
+    // (a plan drops railways, so it reads none)
+    const railZ = plan ? z : Math.max(z, Math.min(10, zFor((tb[2] - tb[0]) / 100, 24)));
     const rail = [];
     await scan(z, t.ll, (x, y, ls) => {
-        if (railZ === z) railOf(z, x, y, ls, rail);
+        if (railZ === z && !plan) railOf(z, x, y, ls, rail);
         const proj1 = (ext) => ([px, py]) => p(y2lat(y + py / ext, z), x2lon(x + px / ext, z));
         const each = (name, fn) => {
           const l = ls[name];
@@ -736,7 +865,13 @@ async function buildCity(deck) {
     tiers: outTiers,
     // the city's limits, a line over every tier
     limits: pathOf(limitLines, false),
+    // the past's cities are drawn on parchment: over a plan of the city as it was, or (where too little is known for
+    // a plan) over today's map
+    ...(cfg.then ? { style: given?.empire ? "empire" : plan ? "plan" : "parchment" } : {}),
+    ...(plan ? { plan: projectPlan(plan, p) } : {}),
   };
+  // around a plan only today's land and water show: no modern roads, railways or suburbs
+  if (plan) for (const t of out.tiers) Object.assign(t, { urban: "", park: "", reserve: "", rail: "", roads: { motorway: "", trunk: "", primary: "" } });
   fs.mkdirSync(OUT, { recursive: true });
   const json = JSON.stringify(out);
   fs.writeFileSync(path.join(OUT, `${deck}.json`), json + "\n");
@@ -745,12 +880,33 @@ async function buildCity(deck) {
   // pins that look wrong: in the water
   for (const [c, la, lo] of pins) {
     const t = inWater(p(la, lo));
-    if (t) console.warn(`  ! ${c} ${details[c].at} is in the water (${t})`);
+    if (t) console.warn(`  ! ${c} ${la},${lo} is in the water (${t})`);
   }
 }
 
+/** Whether a deck's details file has its pins yet (most of the past's cities don't). */
+const hasPins = (deck) => {
+  const file = path.join(DETAILS, `${deck}.json`);
+  return fs.existsSync(file) && Object.entries(JSON.parse(fs.readFileSync(file, "utf8"))).some(([c, v]) => !c.startsWith("$") && v.at);
+};
+
+const hasPlan = (deck) => fs.existsSync(path.join(HERE, "plans", `${deck}.mjs`));
+
 const names = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+// --empires: the empire decks' maps, from tools/empire-maps (all of them, or the ones named)
+if (process.argv.includes("--empires")) {
+  const { loadEmpires } = await import(pathToFileURL(path.join(ROOT, "tools/empire-maps/data.mjs")).href);
+  for (const e of await loadEmpires()) if (!names.length || names.includes(e.id)) await buildEmpire(e);
+  process.exit(0);
+}
+const skipped = [];
 for (const deck of names.length ? names : Object.keys(CITIES)) {
   if (!CITIES[deck]) throw new Error(`not a city deck: ${deck}`);
+  if (!hasPins(deck) && !hasPlan(deck)) {
+    if (names.length) throw new Error(`${deck}: tools/decks/details/${deck}.json has no pins yet, and it has no plan`);
+    skipped.push(deck);
+    continue;
+  }
   await buildCity(deck);
 }
+if (skipped.length) console.log(`skipped, no pins yet: ${skipped.join(" ")}`);

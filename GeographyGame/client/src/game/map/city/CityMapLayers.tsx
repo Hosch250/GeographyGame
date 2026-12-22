@@ -1,5 +1,6 @@
 import { memo } from "react";
 import type { Box, CityMapFile, Tier } from "./cityMapFile";
+import { PlanLayers } from "./PlanLayers";
 
 const rectPath = ([x0, y0, x1, y1]: Box) => `M${x0} ${y0}H${x1}V${y1}H${x0}Z`;
 
@@ -22,7 +23,10 @@ const TierLayers = ({ t }: { t: Tier }) => (
   </>
 );
 
-/** Land under everything, then each tier clipped to its own ring, coarse to fine, then the city's limits. */
+/**
+ * Land under everything, then each tier clipped to its own ring, coarse to fine, then the city's limits. A history city
+ * with a plan draws it over the tiers, which then hold only today's land and water, its fields and quarters under them.
+ */
 export const CityMapLayers = memo(function CityMapLayers({ m, uid }: { m: CityMapFile; uid: string }) {
   const [x0, y0, x1, y1] = m.box;
   return (
@@ -35,12 +39,14 @@ export const CityMapLayers = memo(function CityMapLayers({ m, uid }: { m: CityMa
         ))}
       </defs>
       <rect className="cm-land" x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
+      {m.plan && <PlanLayers plan={m.plan} part="ground" />}
       {m.tiers.map((t, i) => (
         <g key={i} clipPath={`url(#${uid}t${i})`}>
           <TierLayers t={t} />
         </g>
       ))}
       {m.limits && <path className="cm-limits" d={m.limits} />}
+      {m.plan && <PlanLayers plan={m.plan} uid={uid} />}
     </>
   );
 });
