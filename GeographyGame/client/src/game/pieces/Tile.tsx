@@ -116,7 +116,7 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
           <Locator tile={tile} />
         </div>
         <div className="t-name">{info.name}</div>
-        <div className="t-foot">{game.route ? `Links ${info.borders} ${info.borders === 1 ? "place" : "places"}` : info.transport ? `Links ${info.borders} ${info.borders === 1 ? "country" : "countries"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
+        <div className="t-foot">{game.route || info.transport ? `Links ${info.borders} ${info.borders === 1 ? "place" : "places"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
         {hasInfo && openDetails && <InfoButton name={info.name} onOpen={openDetails} />}
         {counts && <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" />}
       </>
