@@ -1,7 +1,7 @@
 namespace GeographyGame.Games.Goals;
 
 /// <summary>
-/// Deals each player three goal cards to choose from (design/guidebook-goal-cards.md, Dealing):
+/// Deals each player three goal cards to choose from:
 /// three different families and three different facts in each offer, no card offered to two players, and at least one
 /// card in each offer that 30% or more of random winning routes meet. The caller stores the deal in the start event,
 /// so replays never deal again.

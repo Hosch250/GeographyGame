@@ -1,8 +1,7 @@
 ﻿namespace GeographyGame.Games;
 
 /// <summary>
-/// The Grand Tour's past: every history deck and the parents that give its visa (design/historical-geography.md and
-/// design/historical-geography-mockup.html). The rules are in <see cref="GrandTour"/>. The regions only group the
+/// The Grand Tour's past: every history deck and the parents that give its visa. The rules are in <see cref="GrandTour"/>. The regions only group the
 /// decks; a deck with no history deck above it is a starting deck. Each deck is set in one year, negative for BC.
 /// </summary>
 internal static class HistoryTree

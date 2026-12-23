@@ -1,5 +1,5 @@
 /**
- * Every achievement as players see it (design/achievements-demo.html). The server works out which are earned
+ * Every achievement as players see it. The server works out which are earned
  * (GeographyGame.Games/Achievements/AchievementBook.cs) and sends ids; these must match its ids.
  */
 

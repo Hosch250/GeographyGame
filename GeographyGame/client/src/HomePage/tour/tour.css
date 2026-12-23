@@ -1,4 +1,4 @@
-/* Grand Tour home page (design/grand-tour-mockup.html). Scoped under .tour; the visa card is shared with the game. */
+/* Grand Tour home page. Scoped under .tour; the visa card is shared with the game. */
 
 .tour {
   background: rgba(14, 26, 43, 0.6);
@@ -228,7 +228,7 @@
 .lobby.lobby-tour .open-games { position: static; max-height: none; width: 100%; max-width: 640px; }
 .lobby.lobby-tour .open-games-list { overflow: visible; }
 
-/* ---------- the past (design/historical-geography-mockup.html) ---------- */
+/* ---------- the past ---------- */
 /* Then is drawn like an old map: parchment and a serif where the past shows. */
 .tour { --parchment: #f3e7c9; --parchment-ink: #5a3412; --then-serif: Georgia, "Times New Roman", serif; }
 .modes.eras button.then { font-family: var(--then-serif); }

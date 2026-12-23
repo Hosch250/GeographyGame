@@ -1,4 +1,4 @@
-/* Goal cards (design/guidebook-goal-cards.md): the card in three sizes, the picker, the panels and the reveal. */
+/* Goal cards: the card in three sizes, the picker, the panels and the reveal. */
 
 /* the full card: a guidebook page with a family band */
 .gg .goal { --fam: #ff7a6b; position: relative; border-radius: 14px; background: var(--paper); color: var(--ink); overflow: hidden; text-align: left; border: 0; padding: 0; display: flex; flex-direction: column; box-shadow: 0 8px 22px rgba(0, 0, 0, .35); font: inherit; }

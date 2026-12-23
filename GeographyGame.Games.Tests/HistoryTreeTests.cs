@@ -3,7 +3,7 @@ using GeographyGame.Games.Decks;
 
 namespace GeographyGame.Games.Tests;
 
-/// <summary>The Grand Tour's past (design/historical-geography.md): a tree of its own that takes no visas from today's.</summary>
+/// <summary>The Grand Tour's past: a tree of its own that takes no visas from today's.</summary>
 public class HistoryTreeTests
 {
     private static TourDeck Deck(string id) => GrandTour.ForThen(id)!;

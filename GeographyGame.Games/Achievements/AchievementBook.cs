@@ -27,7 +27,7 @@ public sealed partial class AchievementBook
         "BOL", "PRY",
     };
 
-    /// <summary>The timeline's eras (design/historical-geography-mockup.html), by first year, negative for BC.</summary>
+    /// <summary>The timeline's eras, by first year, negative for BC.</summary>
     public static readonly (int From, string Name)[] Eras =
     [
         (int.MinValue, "Before 500 BC"), (-500, "500 BC to AD 500"), (500, "500 to 1000"), (1000, "1000 to 1500"),

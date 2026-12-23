@@ -3,8 +3,7 @@ using GeographyGame.Games.Goals;
 namespace GeographyGame.Games;
 
 /// <summary>
-/// Goal cards (design/guidebook-goal-cards.md): each player is dealt three goals at the start, keeps one before their
-/// first draw, and a finished route only wins if it meets the goal kept. Continent decks only.
+/// Goal cards: each player is dealt three goals at the start, keeps one before their first draw, and a finished route only wins if it meets the goal kept. Continent decks only.
 /// </summary>
 public partial class Game
 {

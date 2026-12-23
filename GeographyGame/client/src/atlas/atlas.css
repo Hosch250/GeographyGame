@@ -1,4 +1,4 @@
-/* Atlas map, ported from design/map-options.html (tools/atlas-map/template.html). */
+/* Atlas map, ported from tools/atlas-map/template.html. */
 
 /* ---------- the map (shared by /atlas and the game backdrop) ---------- */
 .atlas-map { position: absolute; inset: 0; overflow: hidden; user-select: none; -webkit-user-select: none;

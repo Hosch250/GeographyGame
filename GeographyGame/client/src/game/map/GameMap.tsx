@@ -59,7 +59,7 @@ function usePinHandler(setPlace: (code: string) => void, setHoverIso: (code: str
 }
 
 /**
- * The atlas map behind the game panels, in place of the old placeholder. It shows the game's deck; the viewer's route
+ * The atlas map behind the game panels. It shows the game's deck; the viewer's route
  * places get gold rings; hovering a tile lights up its country (and hovering a country lights up its tiles); clicking
  * a place opens the same details sheet as the tile ⓘ, through ?place=.
  * Without a tile set (the game is still loading) it shows the whole world.

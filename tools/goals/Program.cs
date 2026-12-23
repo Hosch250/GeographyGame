@@ -4,7 +4,7 @@ using GeographyGame.Games;
 using GeographyGame.Games.Bots;
 using GeographyGame.Games.Goals;
 
-// Tunes every goal card's knob on each continent deck (design/guidebook-goal-cards.md, Tuning): on random winning
+// Tunes every goal card's knob on each continent deck: on random winning
 // routes, keep the setting met by the share nearest the target, within the floor and ceiling, and write
 // GeographyGame.Games/Goals/GoalCards.Generated.cs. Fails if a deck ends up with too few cards.
 //

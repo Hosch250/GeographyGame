@@ -13,7 +13,7 @@ public enum TourDeckKind
     Region = 6,
 }
 
-/// <summary>Which Grand Tour tree a deck is in: today's world, or the past (design/historical-geography.md).</summary>
+/// <summary>Which Grand Tour tree a deck is in: today's world, or the past.</summary>
 public enum TourEra
 {
     Now = 0,

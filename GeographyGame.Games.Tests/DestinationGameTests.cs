@@ -3,7 +3,7 @@ using static GeographyGame.Games.Tests.GameDriver;
 
 namespace GeographyGame.Games.Tests;
 
-/// <summary>Playing a destination deck: templates, the deal and slot-checked swaps (design/half-day-rules.md).</summary>
+/// <summary>Playing a destination deck: templates, the deal and slot-checked swaps.</summary>
 public class DestinationGameTests
 {
     private static readonly DestinationDeck Tokyo = DestinationDecks.For(TileSet.Tokyo)!;

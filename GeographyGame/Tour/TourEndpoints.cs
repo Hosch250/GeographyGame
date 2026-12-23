@@ -13,7 +13,7 @@ namespace GeographyGame;
 public record TourDeckView(string Id, string Name, TourDeckKind Kind, string[] Parents, TileSet? TileSet, int Played, int Won, bool Visa, int? Year = null);
 
 /// <param name="Decks">Today's tree.</param>
-/// <param name="Then">The past's tree (design/historical-geography.md), which gives today's decks no visas and takes none from them.</param>
+/// <param name="Then">The past's tree, which gives today's decks no visas and takes none from them.</param>
 public record TourView(TourDeckView[] Decks, TourDeckView[] Then);
 
 public static class TourEndpoints

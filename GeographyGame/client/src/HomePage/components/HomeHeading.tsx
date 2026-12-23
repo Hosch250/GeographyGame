@@ -14,7 +14,7 @@ const HEADINGS: Record<TourMode, { title: string; lead: string }> = {
   },
 };
 
-/** The past (design/historical-geography.md): its own tree, which takes no visas from today's decks. */
+/** The past: its own tree, which takes no visas from today's decks. */
 const THEN_HEADINGS: Record<TourMode, { title: string; lead: string }> = {
   tour: {
     title: "The Grand Tour, in the past.",

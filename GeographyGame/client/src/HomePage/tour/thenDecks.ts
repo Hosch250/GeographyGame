@@ -1,6 +1,6 @@
 /**
  * How each deck of the Grand Tour's past looks: its icon, a line about it, where its facts come from, why they're thin
- * when they are, and today's deck it links to. Taken from design/historical-geography-mockup.html; the tree itself
+ * when they are, and today's deck it links to. The tree itself
  * (parents, years, built decks) comes from the API (HistoryTree.cs).
  */
 export type ThenLook = {

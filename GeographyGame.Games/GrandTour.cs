@@ -1,8 +1,8 @@
 ﻿namespace GeographyGame.Games;
 
 /// <summary>
-/// The Grand Tour: progression over the decks (design/grand-tour-mockup.html). It has two trees that never give each
-/// other visas: today's world (<see cref="Decks"/>) and the past (<see cref="Then"/>, design/historical-geography.md).
+/// The Grand Tour: progression over the decks. It has two trees that never give each other visas: today's world
+/// (<see cref="Decks"/>) and the past (<see cref="Then"/>).
 /// <para>
 /// Today's six continents are open to everyone. Every other deck needs a visa from each of its parents, and a parent
 /// gives its visa once the player has won a Grand Tour game on it.

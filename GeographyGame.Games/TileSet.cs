@@ -4,7 +4,7 @@ namespace GeographyGame.Games;
 
 /// <summary>
 /// The deck a game is played with: a continent (0-5), or a destination (see <see cref="DestinationDecks"/>), which
-/// is played over a trip of full and split days (design/half-day-rules.md).
+/// is played over a trip of full and split days.
 /// </summary>
 public enum TileSet
 {
@@ -254,7 +254,7 @@ public enum TileSet
     PacificHop = 243,
     HippieTrail = 244,
     Iran = 245,
-    // the past (design/historical-geography.md): not in the client yet
+    // the past
     HannibalsMarch = 246,
     Pompeii = 247,
     RomanEmpire = 248,

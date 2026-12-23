@@ -1,4 +1,4 @@
-/* Game screen styles, ported from design/game-ui-options.html (Desktop B, Half C, Mobile B). Scoped under .gg. */
+/* Game screen styles. Scoped under .gg. */
 /* The shared palette (--bg, --surface, --accent, --paper…) comes from index.css; these are game-only. */
 .gg {
   --bad: #e5484d;
@@ -334,7 +334,7 @@
 .gg a { color: var(--accent); }
 .gg .game-toast { top: 20px; bottom: auto; cursor: pointer; z-index: 30; }
 
-/* ---------- destination decks (design/half-day-deck-options.html) ---------- */
+/* ---------- destination decks ---------- */
 /* full days are plum, not red: red on the route means a missing border */
 .gg { --full-day: #9c4fb8; --half-day: #3f9a8a; --am-only: #d9892a; --pm-only: #6b7fd6; }
 /* the size badge in a destination tile's band: ½ or 1 */

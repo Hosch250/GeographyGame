@@ -23,7 +23,7 @@ export function placeInfo(tileSet: number, tile: Tile) {
 /** A place's name in a deck, for neighbour lists (bordersISOs only carry codes). */
 export const placeName = (tileSet: number, iso: string) => DECK_GEO[tileSet]?.places[iso]?.[0] ?? iso;
 
-/** Band colours for destination tiles, by the kind of day they take (design/half-day-deck-options.html). */
+/** Band colours for destination tiles, by the kind of day they take. */
 const DAY_COLORS: Record<string, string> = {
   "Full day": "#9c4fb8",
   "Half day": "#3f9a8a",

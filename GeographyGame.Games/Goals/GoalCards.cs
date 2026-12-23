@@ -9,7 +9,7 @@ public enum GoalFamily { People, Trade, Land, Climate, Holidays, History, Langua
 public sealed record GoalKnob(string Label, Func<GoalRoute, GoalProgress> Judge);
 
 /// <summary>
-/// A goal card (design/guidebook-goal-cards.md): a template whose knob is tuned per deck, so that about 40% of random
+/// A goal card: a template whose knob is tuned per deck, so that about 40% of random
 /// winning routes meet it. <see cref="Fact"/> groups cards that measure the same fact; an offer holds one per fact.
 /// </summary>
 /// <param name="Rule">The rule, with {N} where the knob's label goes.</param>

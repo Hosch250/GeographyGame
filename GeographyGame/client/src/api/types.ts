@@ -169,7 +169,7 @@ export type GoalProgress = {
   counting: string[];
 };
 
-/** A goal card as the game's deck deals it (design/guidebook-goal-cards.md). */
+/** A goal card as the game's deck deals it. */
 export type Goal = {
   id: string;
   family: GoalFamily;

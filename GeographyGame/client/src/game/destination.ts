@@ -1,7 +1,7 @@
 import { DaySlot, type Destination, type DestinationPlace, type Game, type Tile } from "../api/types";
 
 /**
- * Helpers for destination games (design/half-day-rules.md): a route is a trip of days, each a full day (one slot) or a
+ * Helpers for destination games: a route is a trip of days, each a full day (one slot) or a
  * split day (an AM slot then a PM slot). The server checks every move; these only decide what to light up and say.
  */
 
