@@ -1,6 +1,6 @@
 import type { Game, Tile } from "../../api/types";
 import { dayKind, placeOf } from "../destination";
-import { isTrail, tripPlace } from "../trip";
+import { isTrail, stageColor, tripPlace } from "../trip";
 import { RouteSlotKind } from "../../api/types";
 import { DECK_GEO, LINK_SUBREGION, type DeckGeo, type LonLat, type Subregion } from "./deckGeo";
 
@@ -46,7 +46,10 @@ const TRIP_COLORS: Partial<Record<RouteSlotKind, string>> = {
   [RouteSlotKind.Travel]: "#6b7fd6",
 };
 
-/** `gamePlaceInfo` for a trail or journey: the band names the stage or city, coloured by the slot kind. */
+/**
+ * `gamePlaceInfo` for a trail or journey: the band names the stage or city, in that stage's or city's colour (the slot
+ * kind is in words wherever the tile is described). Places of any stage or city take the slot kind's colour.
+ */
 function tripPlaceInfo(game: Game, tile: Tile) {
   const route = game.route!;
   const place = tripPlace(route, tile.iso);
@@ -57,13 +60,20 @@ function tripPlaceInfo(game: Game, tile: Tile) {
     : place.weatherDay != null
       ? "Weather"
       : place.section != null
-        ? route.sections[place.section - 1]
+        ? // a trail's stages go in order: the band numbers them
+          isTrail(route) && route.sections.length > 1
+          ? `${place.section} · ${route.sections[place.section - 1]}`
+          : route.sections[place.section - 1]
         : transport
           ? isTrail(route) ? "Transport · any stage" : "Travel day"
-          : "";
+          : isTrail(route)
+            ? "Any stage"
+            : "";
   const subregion: Subregion = transport
     ? { ...LINK_SUBREGION, name }
-    : { name, color: (kind != null && TRIP_COLORS[kind]) || UNKNOWN_SUBREGION.color };
+    : place?.section != null && route.sections.length > 1
+      ? { name, color: stageColor(place.section) }
+      : { name, color: (kind != null && TRIP_COLORS[kind]) || UNKNOWN_SUBREGION.color };
   return { name: tile.name, subregion, transport, borders: tile.bordersISOs.length };
 }
 

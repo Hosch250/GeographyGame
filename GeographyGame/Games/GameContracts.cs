@@ -22,7 +22,8 @@ public enum GameState
 /// <param name="BlockedPiles">Route games: discard piles whose top tile can't be taken while the weather lasts.</param>
 /// <param name="Goal">Goal games: the goal the player kept, with their route's progress toward it.</param>
 /// <param name="GoalOffer">Goal games, before choosing: the three goals dealt to the player.</param>
-public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes, DaySlot[]? Slots, int[]? OpenSlots = null, bool[]? BlockedPiles = null, NetworkGoal? Goal = null, NetworkGoal[]? GoalOffer = null);
+/// <param name="PileOpenSlots">Route games: for each discard pile, the empty slots its top tile could go in now.</param>
+public record Me(Tile?[] TileSet, Tile? TileInHand, GameEventType[] NextActionTypes, DaySlot[]? Slots, int[]? OpenSlots = null, bool[]? BlockedPiles = null, NetworkGoal? Goal = null, NetworkGoal[]? GoalOffer = null, int[][]? PileOpenSlots = null);
 
 /// <summary>A goal card as one deck deals it, and (once kept) a route's progress toward it.</summary>
 /// <param name="Rule">The rule with its knob filled in ("3 places exporting crude oil").</param>

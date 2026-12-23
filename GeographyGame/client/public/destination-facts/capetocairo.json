@@ -1,0 +1,186 @@
+{
+  "deck": "capetocairo",
+  "title": "Cape to Cairo",
+  "tiles": {
+    "TAB": {
+      "name": "Table Mountain",
+      "icon": "🏔️",
+      "blurb": "A flat-topped mountain over Cape Town.",
+      "at": [
+        -33.9628,
+        18.4098
+      ]
+    },
+    "ROB": {
+      "name": "Robben Island",
+      "icon": "🏝️",
+      "blurb": "The island prison where Nelson Mandela spent 18 of his 27 years in jail, with tours led by former prisoners.",
+      "at": [
+        -33.807,
+        18.366
+      ]
+    },
+    "BOU": {
+      "name": "Boulders Beach penguins",
+      "icon": "🏝️",
+      "blurb": "A beach of granite boulders where African penguins live.",
+      "at": [
+        -34.1975,
+        18.451
+      ]
+    },
+    "CAP": {
+      "name": "Cape Point",
+      "icon": "🗺️",
+      "blurb": "Cape cliffs.",
+      "at": [
+        -34.357,
+        18.497
+      ]
+    },
+    "BOK": {
+      "name": "Bo-Kaap",
+      "icon": "📍",
+      "blurb": "A neighbourhood of brightly painted houses, home to the Cape Malay community, with cooking classes.",
+      "at": [
+        -33.921,
+        18.415
+      ]
+    },
+    "WAT": {
+      "name": "V&A Waterfront",
+      "icon": "📍",
+      "blurb": "Cape Town's working harbour turned into a waterfront of shops, restaurants and seals, below Table Mountain.",
+      "at": [
+        -33.9036,
+        18.4207
+      ]
+    },
+    "CPT": {
+      "name": "Cape Town Airport",
+      "icon": "✈️",
+      "blurb": "Cape Town's airport.",
+      "at": [
+        -33.9715,
+        18.6021
+      ]
+    },
+    "FAL": {
+      "name": "Victoria Falls rainforest walk",
+      "icon": "💦",
+      "blurb": "A spray-soaked path along the edge of the falls.",
+      "at": [
+        -17.928,
+        25.853
+      ]
+    },
+    "RAF": {
+      "name": "Zambezi rafting",
+      "icon": "🗺️",
+      "blurb": "Rafting.",
+      "at": [
+        -17.95,
+        25.87
+      ]
+    },
+    "SUN": {
+      "name": "Zambezi sunset cruise",
+      "icon": "⛴️",
+      "blurb": "Sunset cruise.",
+      "at": [
+        -17.9,
+        25.82
+      ]
+    },
+    "VFA": {
+      "name": "Victoria Falls Airport",
+      "icon": "✈️",
+      "blurb": "Victoria Falls airport.",
+      "at": [
+        -18.0959,
+        25.839
+      ]
+    },
+    "GIR": {
+      "name": "Giraffe Centre",
+      "icon": "📍",
+      "blurb": "A breeding centre for the endangered Rothschild's giraffe, where visitors feed giraffes from a raised platform.",
+      "at": [
+        -1.376,
+        36.745
+      ]
+    },
+    "KAR": {
+      "name": "Karen Blixen Museum",
+      "icon": "🏛️",
+      "blurb": "The farmhouse of Danish author Karen Blixen, who wrote Out of Africa about her life here.",
+      "at": [
+        -1.353,
+        36.717
+      ]
+    },
+    "NNP": {
+      "name": "Nairobi National Park",
+      "icon": "📍",
+      "blurb": "The only national park in the world bordering a capital city, where lions, giraffes and rhinos roam with skyscrapers on the horizon.",
+      "at": [
+        -1.373,
+        36.858
+      ]
+    },
+    "CAR": {
+      "name": "Carnivore restaurant",
+      "icon": "📍",
+      "blurb": "A famous restaurant where meats are grilled on Maasai swords over a charcoal pit and carved at the table.",
+      "at": [
+        -1.327,
+        36.803
+      ]
+    },
+    "GIZ": {
+      "name": "Pyramids of Giza",
+      "icon": "🏛️",
+      "blurb": "The only one of the Seven Wonders of the Ancient World still standing, built for Khufu, Khafre and Menkaure 4,500 years ago.",
+      "at": [
+        29.9792,
+        31.1342
+      ]
+    },
+    "SPH": {
+      "name": "Sphinx",
+      "icon": "🏛️",
+      "blurb": "A lion with a pharaoh's head, carved from the bedrock of the Giza plateau.",
+      "at": [
+        29.9753,
+        31.1376
+      ]
+    },
+    "GEM": {
+      "name": "Grand Egyptian Museum",
+      "icon": "🏛️",
+      "blurb": "The largest museum in the world devoted to a single civilisation, beside the pyramids, showing Tutankhamun's treasures together for the first time.",
+      "at": [
+        29.9946,
+        31.1196
+      ]
+    },
+    "KHA": {
+      "name": "Khan el-Khalili",
+      "icon": "📍",
+      "blurb": "A 14th-century bazaar of lanterns, spices and coffeehouses.",
+      "at": [
+        30.0477,
+        31.2623
+      ]
+    },
+    "CAI": {
+      "name": "Cairo Airport",
+      "icon": "✈️",
+      "blurb": "Cairo International, Egypt's main gateway.",
+      "at": [
+        30.1219,
+        31.4056
+      ]
+    }
+  }
+}

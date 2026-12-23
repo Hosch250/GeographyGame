@@ -25,7 +25,7 @@ export function HandHint({ variant, onOpenLinks }: { variant: "full" | "compact"
     return <TileDetails tile={hand} kicker={source} instruction={instruction(turn, false)} />;
   }
   if (peek) {
-    return <TileDetails tile={peek.tile} kicker={`Top of Discard ${peek.pile + 1}`} />;
+    return <TileDetails tile={peek.tile} kicker={`Top of Discard ${peek.pile + 1}`} pile={peek.pile} />;
   }
 
   return (

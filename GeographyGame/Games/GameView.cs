@@ -54,7 +54,7 @@ internal static class GameView
         if (game.Route is not null && game.IsStarted)
         {
             int[]? open = player.TileInHand is { } hand ? game.OpenSlots(player, hand) : null;
-            return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, open, game.BlockedPiles(player));
+            return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, open, game.BlockedPiles(player), PileOpenSlots: game.PileOpenSlots(player));
         }
 
         return new Me(player.Tiles, player.TileInHand, game.AvailableActions(me), player.Slots, Goal: GoalOf(game, player), GoalOffer: Offer(game, player));

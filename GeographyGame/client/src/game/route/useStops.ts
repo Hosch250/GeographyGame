@@ -31,6 +31,31 @@ export type StopView = {
 /** A replay: the stop the move being shown just placed a tile in, on the route drawn inside it. */
 export const MovedStopContext = createContext<number | null>(null);
 
+type Turn = ReturnType<typeof useTurn>;
+
+/**
+ * Trails and journeys: the empty slots a tile could go in now, as the server worked them out: the tile in hand's, or a
+ * previewed discard's (by its pile). Null when the server hasn't said (another player's turn, a replay, a continent or
+ * destination game).
+ */
+export function tripOpenSlots(turn: Turn, tile: Tile, pile: number | null): number[] | null {
+  if (!turn.trip) return null;
+  if (pile != null) return turn.pileOpenSlots?.[pile] ?? null;
+  return tile === turn.hand && turn.myTurn ? turn.openSlots : null;
+}
+
+/**
+ * Whether a tile's link to the placed stop at `i` is any use. On a trail or journey a tile only goes in an empty slot,
+ * so the link counts only when one of the empty slots beside the stop is open to it (not filled, of the right kind, in
+ * stage order, and leaving the route finishable). Elsewhere any link counts: tiles swap into filled stops.
+ */
+export function linkCounts(turn: Turn, tile: Tile, i: number, open: number[] | null): boolean {
+  const stop = turn.route[i];
+  if (!stop || !tile.bordersISOs.includes(stop.iso)) return false;
+  if (!turn.trip) return true;
+  return !!open && (open.includes(i - 1) || open.includes(i + 1));
+}
+
 /** The Tile states a stop shows. */
 export const stopStates = (s: StopView): (TileState | false)[] => [
   s.target && "target",
@@ -52,6 +77,7 @@ export function useStops(): (i: number) => StopView {
   const { route, hand, slots, trip, weather } = turn;
   const { peek } = usePeek();
   const focus = hand ?? peek?.tile ?? null;
+  const focusOpen = focus ? tripOpenSlots(turn, focus, hand ? null : (peek?.pile ?? null)) : null;
   const moved = useContext(MovedStopContext);
   const counting = turn.goalCounting;
 
@@ -59,19 +85,14 @@ export function useStops(): (i: number) => StopView {
     const tile = route[i];
     const target = turn.canPlaceAt(i);
     const returnable = !!(tile && turn.canPutBack);
-    // trails and journeys: the tile in hand dims every slot the server says it can't go in; a previewed discard dims
-    // the slots of the wrong kind
-    const tripMisfit = !!(
-      trip &&
-      focus &&
-      !tile &&
-      (hand && turn.openSlots && turn.myTurn ? !turn.openSlots.includes(i) : !tripKindFits(trip, focus, i))
-    );
+    // trails and journeys: the tile in hand or a previewed discard dims every slot the server says it can't go in;
+    // without the server's word, the slots of the wrong kind
+    const tripMisfit = !!(trip && focus && !tile && (focusOpen ? !focusOpen.includes(i) : !tripKindFits(trip, focus, i)));
     return {
       tile,
       target,
       onClick: target ? () => swap(i) : returnable ? () => putBack(i, turn.discardTarget ?? "Discard1") : undefined,
-      borders: !!(focus && tile && focus.bordersISOs.includes(tile.iso)),
+      borders: !!(focus && linkCounts(turn, focus, i, focusOpen)),
       misfit: trip ? tripMisfit : !!(focus && slots && !turn.fitsAt(focus, i)),
       label: trip ? (tile ? tripLabel(trip, i) : slotHint(trip, i)) : slots ? slotLabel(slots, i) : `Stop ${i + 1}`,
       locked: !!(trip && weather && trip.slots[i]?.day === weather.day),

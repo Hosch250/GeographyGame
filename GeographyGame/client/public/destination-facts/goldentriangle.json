@@ -1,0 +1,231 @@
+{
+  "deck": "goldentriangle",
+  "title": "Golden Triangle and the Ganges",
+  "tiles": {
+    "RED": {
+      "name": "Red Fort",
+      "icon": "🏰",
+      "blurb": "Shah Jahan's red sandstone fortress, where India's flag is raised each Independence Day.",
+      "at": [
+        28.6562,
+        77.241
+      ]
+    },
+    "JAM": {
+      "name": "Jama Masjid",
+      "icon": "📍",
+      "blurb": "India's largest mosque, with a courtyard for 25,000 worshippers.",
+      "at": [
+        28.6507,
+        77.2334
+      ]
+    },
+    "PAR": {
+      "name": "Paranthe Wali Gali",
+      "icon": "📍",
+      "blurb": "A lane frying stuffed flatbreads since the 1870s.",
+      "at": [
+        28.656,
+        77.23
+      ]
+    },
+    "HUM": {
+      "name": "Humayun's Tomb",
+      "icon": "🏛️",
+      "blurb": "A Mughal garden tomb that inspired the Taj Mahal.",
+      "at": [
+        28.5933,
+        77.2507
+      ]
+    },
+    "QUT": {
+      "name": "Qutub Minar",
+      "icon": "📍",
+      "blurb": "A 73-meter victory tower from 1193.",
+      "at": [
+        28.5245,
+        77.1855
+      ]
+    },
+    "LOT": {
+      "name": "Lotus Temple",
+      "icon": "🛕",
+      "blurb": "A Bahá'í temple shaped like a lotus.",
+      "at": [
+        28.5535,
+        77.2588
+      ]
+    },
+    "AKS": {
+      "name": "Akshardham",
+      "icon": "📍",
+      "blurb": "A vast carved pink sandstone temple.",
+      "at": [
+        28.6127,
+        77.2773
+      ]
+    },
+    "GUR": {
+      "name": "Gurudwara Bangla Sahib langar",
+      "icon": "📍",
+      "blurb": "A Sikh temple kitchen serving free meals to thousands.",
+      "at": [
+        28.6264,
+        77.2091
+      ]
+    },
+    "DEL": {
+      "name": "Indira Gandhi Airport",
+      "icon": "✈️",
+      "blurb": "Delhi's airport.",
+      "at": [
+        28.5562,
+        77.1
+      ]
+    },
+    "TAJ": {
+      "name": "Taj Mahal at sunrise",
+      "icon": "🌄",
+      "blurb": "Shah Jahan's white marble tomb for his wife Mumtaz Mahal, glowing pink and gold as the sun rises over the Yamuna.",
+      "at": [
+        27.1751,
+        78.0421
+      ]
+    },
+    "AGF": {
+      "name": "Agra Fort",
+      "icon": "🏰",
+      "blurb": "A red sandstone fortress city on the river, seat of the Mughal emperors from Akbar onward.",
+      "at": [
+        27.1795,
+        78.0211
+      ]
+    },
+    "FAT": {
+      "name": "Fatehpur Sikri",
+      "icon": "🗺️",
+      "blurb": "Akbar's abandoned red city.",
+      "at": [
+        27.094,
+        77.661
+      ]
+    },
+    "MAR": {
+      "name": "Marble inlay workshop",
+      "icon": "📍",
+      "blurb": "Craftsmen descended from the Taj's builders inlay marble with semi-precious stones.",
+      "at": [
+        27.168,
+        78.04
+      ]
+    },
+    "AMB": {
+      "name": "Amber Fort",
+      "icon": "🏰",
+      "blurb": "A honey-colored hilltop fort palace.",
+      "at": [
+        26.9855,
+        75.8513
+      ]
+    },
+    "HAW": {
+      "name": "Hawa Mahal",
+      "icon": "📍",
+      "blurb": "The Palace of the Winds, a pink sandstone façade with 953 windows, built so royal women could watch street life unseen.",
+      "at": [
+        26.9239,
+        75.8267
+      ]
+    },
+    "CIT": {
+      "name": "City Palace",
+      "icon": "🏰",
+      "blurb": "The royal family's palace, with peacock gates.",
+      "at": [
+        26.9258,
+        75.8237
+      ]
+    },
+    "JAN": {
+      "name": "Jantar Mantar",
+      "icon": "📍",
+      "blurb": "An 18th-century open-air observatory of giant instruments.",
+      "at": [
+        28.6271,
+        77.2166
+      ]
+    },
+    "JAL": {
+      "name": "Jal Mahal",
+      "icon": "📍",
+      "blurb": "A palace in a lake.",
+      "at": [
+        26.9534,
+        75.8461
+      ]
+    },
+    "BLO": {
+      "name": "Block printing in Sanganer",
+      "icon": "📍",
+      "blurb": "Printing fabric.",
+      "at": [
+        26.82,
+        75.79
+      ]
+    },
+    "JAI": {
+      "name": "Jaipur Airport",
+      "icon": "✈️",
+      "blurb": "Jaipur's airport.",
+      "at": [
+        26.8242,
+        75.8122
+      ]
+    },
+    "ASS": {
+      "name": "Assi Ghat",
+      "icon": "📍",
+      "blurb": "Southern ghat.",
+      "at": [
+        25.289,
+        83.006
+      ]
+    },
+    "LAS": {
+      "name": "Blue Lassi",
+      "icon": "📍",
+      "blurb": "Lassi.",
+      "at": [
+        25.31,
+        83.011
+      ]
+    },
+    "SAR": {
+      "name": "Sarnath",
+      "icon": "📍",
+      "blurb": "The deer park where the Buddha gave his first sermon, with a great stupa and the Lion Capital of Ashoka, India's national emblem.",
+      "at": [
+        25.381,
+        83.024
+      ]
+    },
+    "RAM": {
+      "name": "Ramnagar Fort",
+      "icon": "🏰",
+      "blurb": "Fort palace.",
+      "at": [
+        25.27,
+        83.026
+      ]
+    },
+    "VNS": {
+      "name": "Varanasi Airport",
+      "icon": "✈️",
+      "blurb": "Varanasi's airport.",
+      "at": [
+        25.4524,
+        82.8593
+      ]
+    }
+  }
+}

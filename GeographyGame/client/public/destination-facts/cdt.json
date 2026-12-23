@@ -1,0 +1,42 @@
+{
+  "deck": "cdt",
+  "title": "Continental Divide Trail",
+  "tiles": {
+    "GHO": {
+      "name": "Ghost Ranch",
+      "icon": "🥾",
+      "blurb": "The red cliffs O'Keeffe painted for forty years.",
+      "at": [
+        36.3297,
+        -106.473
+      ]
+    },
+    "RMN": {
+      "name": "Rocky Mountain National Park",
+      "icon": "🏔️",
+      "blurb": "Alpine park.",
+      "at": [
+        40.3428,
+        -105.6836
+      ]
+    },
+    "YEL": {
+      "name": "Yellowstone",
+      "icon": "🥾",
+      "blurb": "Geysers.",
+      "at": [
+        44.4605,
+        -110.8281
+      ]
+    },
+    "GLN": {
+      "name": "Glacier National Park",
+      "icon": "🧊",
+      "blurb": "Glacier park.",
+      "at": [
+        48.7596,
+        -113.787
+      ]
+    }
+  }
+}

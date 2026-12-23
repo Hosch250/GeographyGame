@@ -1,0 +1,236 @@
+{
+  "deck": "orientexpress",
+  "title": "Orient Express",
+  "tiles": {
+    "EIF": {
+      "name": "Eiffel Tower",
+      "icon": "🗼",
+      "blurb": "Gustave Eiffel's iron tower, built for the 1889 World's Fair and sparkling every hour at night.",
+      "at": [
+        48.8584,
+        2.2945
+      ]
+    },
+    "LOU": {
+      "name": "Louvre",
+      "icon": "📍",
+      "blurb": "The Mona Lisa under a glass pyramid.",
+      "at": [
+        48.8606,
+        2.3376
+      ]
+    },
+    "ORS": {
+      "name": "Musée d'Orsay",
+      "icon": "📍",
+      "blurb": "Impressionists in a station.",
+      "at": [
+        48.86,
+        2.3266
+      ]
+    },
+    "NDP": {
+      "name": "Notre-Dame",
+      "icon": "📍",
+      "blurb": "The Gothic cathedral on the Île de la Cité, reopened after the 2019 fire.",
+      "at": [
+        48.853,
+        2.3499
+      ]
+    },
+    "CDG": {
+      "name": "Charles de Gaulle Airport",
+      "icon": "✈️",
+      "blurb": "Paris's airport.",
+      "at": [
+        49.0097,
+        2.5479
+      ]
+    },
+    "SMS": {
+      "name": "St. Mark's Square",
+      "icon": "🏙️",
+      "blurb": "The square of the golden basilica and the campanile.",
+      "at": [
+        45.4341,
+        12.3388
+      ]
+    },
+    "BAS": {
+      "name": "St. Mark's Basilica",
+      "icon": "⛪",
+      "blurb": "Golden mosaics under five Byzantine domes.",
+      "at": [
+        45.4345,
+        12.3397
+      ]
+    },
+    "DOG": {
+      "name": "Doge's Palace",
+      "icon": "🏰",
+      "blurb": "The Gothic seat of the Venetian Republic.",
+      "at": [
+        45.4337,
+        12.3404
+      ]
+    },
+    "GON": {
+      "name": "Gondola ride",
+      "icon": "📍",
+      "blurb": "Gondola.",
+      "at": [
+        45.435,
+        12.337
+      ]
+    },
+    "GCA": {
+      "name": "Grand Canal by vaporetto",
+      "icon": "📍",
+      "blurb": "Grand Canal.",
+      "at": [
+        45.436,
+        12.331
+      ]
+    },
+    "VCE": {
+      "name": "Marco Polo Airport",
+      "icon": "✈️",
+      "blurb": "Venice's airport.",
+      "at": [
+        45.5053,
+        12.3519
+      ]
+    },
+    "SCH": {
+      "name": "Schönbrunn Palace",
+      "icon": "🏰",
+      "blurb": "Summer palace.",
+      "at": [
+        48.1849,
+        16.3122
+      ]
+    },
+    "HOF": {
+      "name": "Hofburg",
+      "icon": "📍",
+      "blurb": "The Habsburgs' winter palace, home of the Sisi Museum and the imperial treasury.",
+      "at": [
+        48.2066,
+        16.3654
+      ]
+    },
+    "STE": {
+      "name": "St. Stephen's Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral with a patterned tile roof.",
+      "at": [
+        48.2085,
+        16.3731
+      ]
+    },
+    "BEL": {
+      "name": "Belvedere and The Kiss",
+      "icon": "📍",
+      "blurb": "Klimt's Kiss.",
+      "at": [
+        48.1915,
+        16.3809
+      ]
+    },
+    "HEU": {
+      "name": "Heuriger wine tavern",
+      "icon": "🍷",
+      "blurb": "Wine tavern.",
+      "at": [
+        48.255,
+        16.355
+      ]
+    },
+    "SRS": {
+      "name": "Spanish Riding School",
+      "icon": "📍",
+      "blurb": "Lipizzaners.",
+      "at": [
+        48.2075,
+        16.367
+      ]
+    },
+    "VIE": {
+      "name": "Vienna Airport",
+      "icon": "✈️",
+      "blurb": "Vienna's airport.",
+      "at": [
+        48.1103,
+        16.5697
+      ]
+    },
+    "HAS": {
+      "name": "Hagia Sophia",
+      "icon": "📍",
+      "blurb": "Built as a cathedral by Justinian in 537, then a mosque, then a museum, and a mosque again since 2020. It was the largest cathedral in the world for nearly a thousand years.",
+      "at": [
+        41.0086,
+        28.9802
+      ]
+    },
+    "TOP": {
+      "name": "Topkapı Palace",
+      "icon": "🏰",
+      "blurb": "The palace of the Ottoman sultans for nearly 400 years, with the harem, treasury and the Topkapı Dagger.",
+      "at": [
+        41.0115,
+        28.9834
+      ]
+    },
+    "BLM": {
+      "name": "Blue Mosque",
+      "icon": "🕌",
+      "blurb": "The Sultan Ahmed Mosque, with six minarets and an interior of 20,000 blue İznik tiles.",
+      "at": [
+        41.0054,
+        28.9768
+      ]
+    },
+    "GBZ": {
+      "name": "Grand Bazaar",
+      "icon": "🛍️",
+      "blurb": "One of the world's oldest and largest covered markets, with about 4,000 shops under painted vaults.",
+      "at": [
+        41.0106,
+        28.9681
+      ]
+    },
+    "CIS": {
+      "name": "Basilica Cistern",
+      "icon": "⛪",
+      "blurb": "A vast Byzantine underground reservoir of 336 columns, with two Medusa heads as column bases.",
+      "at": [
+        41.0084,
+        28.9779
+      ]
+    },
+    "HAM": {
+      "name": "Hammam",
+      "icon": "♨️",
+      "blurb": "A steam bath and scrub.",
+      "at": [
+        34.0632,
+        -4.979
+      ]
+    },
+    "IST": {
+      "name": "Istanbul Airport",
+      "icon": "✈️",
+      "blurb": "One of the world's largest airports, opened in 2018 north of the city.",
+      "at": [
+        41.2753,
+        28.7519
+      ]
+    },
+    "$SEM": {
+      "name": "Semmering Railway",
+      "icon": "🚂",
+      "blurb": "The world's first mountain railway, crossing viaducts and tunnels since 1854."
+    }
+  }
+}

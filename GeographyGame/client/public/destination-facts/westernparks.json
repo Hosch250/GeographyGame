@@ -1,0 +1,51 @@
+{
+  "deck": "westernparks",
+  "title": "Western National Parks",
+  "tiles": {
+    "ARC": {
+      "name": "Arches",
+      "icon": "🗺️",
+      "blurb": "Stone arches.",
+      "at": [
+        38.7331,
+        -109.5925
+      ]
+    },
+    "ANT": {
+      "name": "Antelope Canyon",
+      "icon": "🏞️",
+      "blurb": "Slot canyon.",
+      "at": [
+        36.8619,
+        -111.3743
+      ]
+    },
+    "LAS": {
+      "name": "Las Vegas Airport",
+      "icon": "✈️",
+      "blurb": "Las Vegas's airport.",
+      "at": [
+        36.084,
+        -115.1537
+      ]
+    },
+    "MON": {
+      "name": "Monument Valley",
+      "icon": "🏞️",
+      "blurb": "Sandstone buttes.",
+      "at": [
+        36.998,
+        -110.0985
+      ]
+    },
+    "TET": {
+      "name": "Grand Teton",
+      "icon": "🗺️",
+      "blurb": "Jagged peaks.",
+      "at": [
+        43.7904,
+        -110.6818
+      ]
+    }
+  }
+}

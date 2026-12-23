@@ -43,6 +43,8 @@ export function useTurn() {
     canDraw && game.discards[pile].length > 0 && !(me?.blockedPiles?.[pile] ?? false);
   /** Route games: the slots the tile in hand can go in, as the server worked them out. */
   const openSlots = trip ? (me?.openSlots ?? []) : null;
+  /** Route games: for each discard pile, the slots its top tile could go in now, as the server worked them out. */
+  const pileOpenSlots = trip ? (me?.pileOpenSlots ?? null) : null;
   const canPlaceAt = (index: number) =>
     openSlots
       ? canPlace && openSlots.includes(index)
@@ -73,6 +75,7 @@ export function useTurn() {
     canPlaceAt,
     trip,
     openSlots,
+    pileOpenSlots,
     canPutBack,
     choosingGoal,
     /** Goal games: the places (and transport tiles) on your route that count toward your goal. */

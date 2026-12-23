@@ -1,0 +1,42 @@
+{
+  "deck": "wtrek",
+  "title": "W Trek",
+  "tiles": {
+    "LAA": {
+      "name": "Laguna Amarga",
+      "icon": "💧",
+      "blurb": "Park entrance lagoon.",
+      "at": [
+        -50.97,
+        -72.76
+      ]
+    },
+    "SAL": {
+      "name": "Salto Grande",
+      "icon": "🥾",
+      "blurb": "A powerful waterfall.",
+      "at": [
+        -51.06,
+        -72.99
+      ]
+    },
+    "MIR": {
+      "name": "Mirador Cuernos",
+      "icon": "🌄",
+      "blurb": "A viewpoint.",
+      "at": [
+        -51.05,
+        -72.98
+      ]
+    },
+    "PNT": {
+      "name": "Puerto Natales",
+      "icon": "🏁",
+      "blurb": "A fjordside town, the base for Torres del Paine.",
+      "at": [
+        -51.7236,
+        -72.4875
+      ]
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "deck": "silkroad",
+  "title": "Silk Road",
+  "tiles": {
+    "HAS": {
+      "name": "Hagia Sophia",
+      "icon": "🕌",
+      "blurb": "Built as a cathedral by Justinian in 537, then a mosque, then a museum, and a mosque again since 2020. It was the largest cathedral in the world for nearly a thousand years.",
+      "at": [
+        41.0086,
+        28.9802
+      ]
+    },
+    "BLM": {
+      "name": "Blue Mosque",
+      "icon": "🕌",
+      "blurb": "The Sultan Ahmed Mosque, with six minarets and an interior of 20,000 blue İznik tiles.",
+      "at": [
+        41.0054,
+        28.9768
+      ]
+    },
+    "TOP": {
+      "name": "Topkapı Palace",
+      "icon": "🏰",
+      "blurb": "The palace of the Ottoman sultans for nearly 400 years, with the harem, treasury and the Topkapı Dagger.",
+      "at": [
+        41.0115,
+        28.9834
+      ]
+    },
+    "CIS": {
+      "name": "Basilica Cistern",
+      "icon": "🏛️",
+      "blurb": "A vast Byzantine underground reservoir of 336 columns, with two Medusa heads as column bases.",
+      "at": [
+        41.0084,
+        28.9779
+      ]
+    },
+    "GBZ": {
+      "name": "Grand Bazaar",
+      "icon": "🛍️",
+      "blurb": "One of the world's oldest and largest covered markets, with about 4,000 shops under painted vaults.",
+      "at": [
+        41.0106,
+        28.9681
+      ]
+    },
+    "SPB": {
+      "name": "Spice Bazaar",
+      "icon": "🌶️",
+      "blurb": "The Egyptian Bazaar, selling spices, Turkish delight, dried fruits and teas since 1664.",
+      "at": [
+        41.0166,
+        28.9706
+      ]
+    },
+    "GAL": {
+      "name": "Galata Tower",
+      "icon": "🗼",
+      "blurb": "A medieval Genoese stone tower with panoramic views of the city.",
+      "at": [
+        41.0256,
+        28.9742
+      ]
+    },
+    "HAM": {
+      "name": "Hammam",
+      "icon": "♨️",
+      "blurb": "A steam bath and scrub.",
+      "at": [
+        34.0632,
+        -4.979
+      ]
+    },
+    "SUL": {
+      "name": "Süleymaniye Mosque",
+      "icon": "🕌",
+      "blurb": "Sinan's masterpiece for Suleiman the Magnificent, on a hill above the Golden Horn.",
+      "at": [
+        41.0162,
+        28.964
+      ]
+    },
+    "IST": {
+      "name": "Istanbul Airport",
+      "icon": "✈️",
+      "blurb": "One of the world's largest airports, opened in 2018 north of the city.",
+      "at": [
+        41.2753,
+        28.7519
+      ]
+    },
+    "REG": {
+      "name": "The Registan",
+      "icon": "🕌",
+      "blurb": "Three tiled madrasas framing the heart of Tamerlane's capital.",
+      "at": [
+        39.6547,
+        66.9758
+      ]
+    },
+    "GUR": {
+      "name": "Gur-e-Amir",
+      "icon": "🕌",
+      "blurb": "Timur's tomb.",
+      "at": [
+        39.6484,
+        66.969
+      ]
+    },
+    "BIB": {
+      "name": "Bibi-Khanym Mosque",
+      "icon": "🕌",
+      "blurb": "A giant ruined mosque.",
+      "at": [
+        39.6608,
+        66.9792
+      ]
+    },
+    "SIY": {
+      "name": "Siyob Bazaar",
+      "icon": "🍈",
+      "blurb": "The bazaar.",
+      "at": [
+        39.662,
+        66.981
+      ]
+    },
+    "SHZ": {
+      "name": "Shah-i-Zinda",
+      "icon": "🪦",
+      "blurb": "Tiled necropolis.",
+      "at": [
+        39.6628,
+        66.9878
+      ]
+    },
+    "ULU": {
+      "name": "Ulugh Beg Observatory",
+      "icon": "🔭",
+      "blurb": "A giant sextant.",
+      "at": [
+        39.6748,
+        67.0052
+      ]
+    },
+    "PLO": {
+      "name": "Plov centre",
+      "icon": "🍚",
+      "blurb": "Rice pilaf.",
+      "at": [
+        39.66,
+        66.96
+      ]
+    },
+    "LYA": {
+      "name": "Lyabi-Hauz",
+      "icon": "🌳",
+      "blurb": "A pool square.",
+      "at": [
+        39.7738,
+        64.4206
+      ]
+    },
+    "SKD": {
+      "name": "Samarkand Airport",
+      "icon": "✈️",
+      "blurb": "Samarkand's airport.",
+      "at": [
+        39.7005,
+        66.9838
+      ]
+    },
+    "TER": {
+      "name": "Terracotta Army",
+      "icon": "🗿",
+      "blurb": "Thousands of life-size clay warriors guarding the first emperor's tomb.",
+      "at": [
+        34.3853,
+        109.2785
+      ]
+    },
+    "BWG": {
+      "name": "Big Wild Goose Pagoda",
+      "icon": "🛕",
+      "blurb": "Tang pagoda.",
+      "at": [
+        34.2196,
+        108.964
+      ]
+    },
+    "SHM": {
+      "name": "Shaanxi History Museum",
+      "icon": "🏺",
+      "blurb": "History museum.",
+      "at": [
+        34.224,
+        108.954
+      ]
+    },
+    "GRM": {
+      "name": "Great Mosque",
+      "icon": "🕌",
+      "blurb": "Chinese-style mosque.",
+      "at": [
+        34.265,
+        108.937
+      ]
+    },
+    "BIA": {
+      "name": "Biangbiang noodles",
+      "icon": "🍜",
+      "blurb": "Wide noodles.",
+      "at": [
+        34.263,
+        108.938
+      ]
+    },
+    "XIY": {
+      "name": "Xianyang Airport",
+      "icon": "✈️",
+      "blurb": "Xi'an's airport.",
+      "at": [
+        34.4471,
+        108.7516
+      ]
+    }
+  }
+}

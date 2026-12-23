@@ -1,0 +1,308 @@
+{
+  "deck": "andes",
+  "title": "Spine of the Andes",
+  "tiles": {
+    "BAS": {
+      "name": "Basílica del Voto Nacional",
+      "icon": "📍",
+      "blurb": "A Gothic basilica with gargoyles of tortoises and iguanas.",
+      "at": [
+        -0.2147,
+        -78.5072
+      ]
+    },
+    "COM": {
+      "name": "La Compañía church",
+      "icon": "⛪",
+      "blurb": "A Jesuit church covered in gold leaf.",
+      "at": [
+        -0.2205,
+        -78.5135
+      ]
+    },
+    "TEL": {
+      "name": "TelefériQo",
+      "icon": "📍",
+      "blurb": "A cable car up Pichincha.",
+      "at": [
+        -0.192,
+        -78.518
+      ]
+    },
+    "MIT": {
+      "name": "Mitad del Mundo",
+      "icon": "📍",
+      "blurb": "The equator monument.",
+      "at": [
+        -0.0022,
+        -78.4558
+      ]
+    },
+    "OTA": {
+      "name": "Otavalo market",
+      "icon": "🛍️",
+      "blurb": "Craft market.",
+      "at": [
+        0.234,
+        -78.262
+      ]
+    },
+    "COT": {
+      "name": "Cotopaxi",
+      "icon": "🗺️",
+      "blurb": "A snowy volcano.",
+      "at": [
+        -0.68,
+        -78.438
+      ]
+    },
+    "QUI": {
+      "name": "Quilotoa crater lake",
+      "icon": "🌋",
+      "blurb": "Turquoise crater.",
+      "at": [
+        -0.86,
+        -78.9
+      ]
+    },
+    "MIN": {
+      "name": "Mindo cloud forest",
+      "icon": "🌲",
+      "blurb": "Hummingbirds.",
+      "at": [
+        -0.05,
+        -78.775
+      ]
+    },
+    "UIO": {
+      "name": "Mariscal Sucre Airport",
+      "icon": "✈️",
+      "blurb": "Quito's airport.",
+      "at": [
+        -0.1292,
+        -78.3575
+      ]
+    },
+    "PLA": {
+      "name": "Plaza de Armas",
+      "icon": "🏙️",
+      "blurb": "Cusco's main square was the Inca ceremonial plaza of Huacaypata, and later the place where the Spanish executed the rebel Túpac Amaru II in 1781. Arcades, balconies and two great churches surround it.",
+      "at": [
+        -13.5167,
+        -71.9787
+      ]
+    },
+    "QOR": {
+      "name": "Qorikancha",
+      "icon": "📍",
+      "blurb": "The Inca Empire's most important temple, once sheathed in gold and dedicated to the sun god Inti. The Dominicans built their church and convent directly on its walls.",
+      "at": [
+        -13.5198,
+        -71.9752
+      ]
+    },
+    "SAC": {
+      "name": "Sacsayhuamán",
+      "icon": "📍",
+      "blurb": "A massive Inca complex above the city, with zigzag walls of enormous stones fitted without mortar. Inti Raymi is re-enacted here every June.",
+      "at": [
+        -13.5094,
+        -71.9817
+      ]
+    },
+    "SPM": {
+      "name": "San Pedro Market",
+      "icon": "🛍️",
+      "blurb": "Cusco's central market, where locals shop for potatoes, cheese, flowers and fresh juices, and eat breakfast at long counters.",
+      "at": [
+        -13.5225,
+        -71.9838
+      ]
+    },
+    "OLL": {
+      "name": "Ollantaytambo",
+      "icon": "📍",
+      "blurb": "A living Inca town whose fortress-temple terraces climb above the Urubamba. Manco Inca defeated a Spanish force here in 1537, and trains leave for Machu Picchu from its station.",
+      "at": [
+        -13.2588,
+        -72.265
+      ]
+    },
+    "MAC": {
+      "name": "Machu Picchu",
+      "icon": "🗺️",
+      "blurb": "The Inca citadel built in the 15th century for the emperor Pachacuti, on a ridge above the Urubamba. It is one of the New Seven Wonders of the World.",
+      "at": [
+        -13.1631,
+        -72.545
+      ]
+    },
+    "MTE": {
+      "name": "Mi Teleférico",
+      "icon": "📍",
+      "blurb": "The world's longest urban cable car network, gliding over La Paz and El Alto.",
+      "at": [
+        -16.5,
+        -68.13
+      ]
+    },
+    "WIT": {
+      "name": "Witches' Market",
+      "icon": "🛍️",
+      "blurb": "Dried llama fetuses and potions.",
+      "at": [
+        -16.498,
+        -68.139
+      ]
+    },
+    "VAL": {
+      "name": "Valle de la Luna",
+      "icon": "📍",
+      "blurb": "Eroded clay spires.",
+      "at": [
+        -16.567,
+        -68.093
+      ]
+    },
+    "CHO": {
+      "name": "Cholita wrestling",
+      "icon": "📍",
+      "blurb": "Women wrestling in skirts.",
+      "at": [
+        -16.51,
+        -68.165
+      ]
+    },
+    "DEA": {
+      "name": "Death Road by bike",
+      "icon": "🚗",
+      "blurb": "Ride the world's most dangerous road.",
+      "at": [
+        -16.32,
+        -67.8
+      ]
+    },
+    "TIW": {
+      "name": "Tiwanaku",
+      "icon": "🗺️",
+      "blurb": "Pre-Inca ruins.",
+      "at": [
+        -16.555,
+        -68.673
+      ]
+    },
+    "COP": {
+      "name": "Copacabana",
+      "icon": "📍",
+      "blurb": "A lakeside pilgrimage town.",
+      "at": [
+        -16.166,
+        -69.086
+      ]
+    },
+    "ISL": {
+      "name": "Isla del Sol",
+      "icon": "🗺️",
+      "blurb": "The Inca birthplace.",
+      "at": [
+        -16.02,
+        -69.18
+      ]
+    },
+    "UYU": {
+      "name": "Salar de Uyuni",
+      "icon": "🗺️",
+      "blurb": "The world's largest salt flat, over 10,000 square kilometers of blinding white.",
+      "at": [
+        -20.25,
+        -67.5
+      ]
+    },
+    "LPB": {
+      "name": "El Alto Airport",
+      "icon": "✈️",
+      "blurb": "La Paz's airport.",
+      "at": [
+        -16.5133,
+        -68.1923
+      ]
+    },
+    "PNT": {
+      "name": "Puerto Natales",
+      "icon": "📍",
+      "blurb": "A fjordside town, the base for Torres del Paine.",
+      "at": [
+        -51.7236,
+        -72.4875
+      ]
+    },
+    "TOR": {
+      "name": "Torres del Paine",
+      "icon": "🗺️",
+      "blurb": "Three granite towers rising above glaciers and lakes.",
+      "at": [
+        -50.9423,
+        -73.4068
+      ]
+    },
+    "GRY": {
+      "name": "Grey Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier from the ice field.",
+      "at": [
+        -51,
+        -73.2
+      ]
+    },
+    "CAL": {
+      "name": "El Calafate",
+      "icon": "📍",
+      "blurb": "A glacier town.",
+      "at": [
+        -50.338,
+        -72.265
+      ]
+    },
+    "PER": {
+      "name": "Perito Moreno Glacier",
+      "icon": "🧊",
+      "blurb": "A calving glacier wall.",
+      "at": [
+        -50.4967,
+        -73.1377
+      ]
+    },
+    "LAM": {
+      "name": "Lamb asado",
+      "icon": "📍",
+      "blurb": "Lamb roasted on a cross by the fire.",
+      "at": [
+        -51.73,
+        -72.506
+      ]
+    },
+    "PNA": {
+      "name": "Puerto Natales Airport",
+      "icon": "✈️",
+      "blurb": "Puerto Natales's airport.",
+      "at": [
+        -51.6716,
+        -72.5284
+      ]
+    },
+    "PUQ": {
+      "name": "Punta Arenas",
+      "icon": "✈️",
+      "blurb": "A southern port.",
+      "at": [
+        -53.1638,
+        -70.9171
+      ]
+    },
+    "$CAR": {
+      "name": "Carretera Austral",
+      "icon": "🚆",
+      "blurb": "A largely gravel road through Patagonia's fjords and forests."
+    }
+  }
+}

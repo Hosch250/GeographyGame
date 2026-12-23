@@ -2,7 +2,7 @@ import type { BrowserContext, Route } from "@playwright/test";
 import type { AccountGame, AccountStamp } from "../src/api/account";
 import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
-import type { Destination, Game, GameActivity, GameMode, Goal, GoalProgress, PlayerHand, Tile } from "../src/api/types";
+import type { Destination, Game, GameActivity, GameMode, Goal, GoalProgress, PlayerHand, Route as TripRoute, Tile, Weather } from "../src/api/types";
 import { passwordProblem } from "../src/account/credentialRules";
 import { HISTORY_TREE } from "./historyTree";
 import { TOUR_TREE } from "./tourTree";
@@ -55,6 +55,10 @@ export type FakeGame = {
   activity: GameActivity[];
   destination: Destination | null;
   routeLength: number;
+  /** Trails and journeys: the route's rules. */
+  route?: TripRoute | null;
+  /** Trails and journeys: the weather in play. */
+  weather?: Weather | null;
   /** 0 Grand Tour, 1 Free play. */
   mode: GameMode;
   /** Kept off the open games list. */
@@ -188,6 +192,8 @@ export class FakeApi {
       isPrivate: !!game.isPrivate,
       removedMe: !!userId && !!game.removed?.includes(userId),
       goalsOn: !!game.goalsOn,
+      route: game.route ?? null,
+      weather: game.weather ?? null,
     };
   }
 

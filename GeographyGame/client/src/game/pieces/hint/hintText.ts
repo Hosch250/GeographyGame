@@ -18,6 +18,13 @@ export function instruction(turn: Turn, compact: boolean): string {
       ? "Route can't be finished: draw, or tap a placed tile to put it back"
       : "Your route can no longer be finished. Draw as usual, or click one of your placed tiles to put it back on a pile in place of your turn.";
   }
+  if (!turn.hand && turn.canDraw && turn.weather && turn.weather.player === turn.meIndex) {
+    // weather is played the moment it's drawn, so the hand is still empty: say so, or the draw looks lost
+    const { tile, day } = turn.weather;
+    return compact
+      ? `You drew ${tile.name}: day ${day} locked. Draw again`
+      : `You drew ${tile.name}: it locks day ${day} for everyone until your next turn. Draw again.`;
+  }
   if (!turn.hand) {
     return compact ? "Draw from the deck, or tap a discard to look" : "Draw a tile to start your turn.";
   }

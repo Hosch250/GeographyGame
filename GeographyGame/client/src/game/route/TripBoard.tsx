@@ -2,7 +2,7 @@ import { Fragment, type CSSProperties } from "react";
 import { useTurn } from "../hooks/useTurn";
 import { BorderLink, ElbowLink } from "../pieces/BorderLink";
 import { Tile } from "../pieces/Tile";
-import { tripDayGroups, tripDayName, tripLabel } from "../trip";
+import { isTrail, stageColor, trailStageBounds, tripDayGroups, tripDayName, tripLabel } from "../trip";
 import { stopStates, type StopView } from "./useStops";
 
 type Props = { tileWidth: number; gap: number; stop(i: number): StopView };
@@ -19,6 +19,7 @@ export function TripBoard({ tileWidth, gap, stop }: Props) {
   const { route, trip: maybeTrip, weather } = useTurn();
   const trip = maybeTrip!;
   const days = tripDayGroups(trip);
+  const bounds = trailStageBounds(trip, route);
   const rows = Math.max(...days.map((d) => d.last - d.first + 1));
   const column = (d: number) => 1 + 2 * d;
   const row = (k: number) => 2 + 2 * k;
@@ -44,7 +45,9 @@ export function TripBoard({ tileWidth, gap, stop }: Props) {
       {days.map((day, d) => {
         const prev = d > 0 ? days[d - 1] : null;
         const locked = weather?.day === day.day;
-        const name = tripDayName(trip, day);
+        const name = tripDayName(trip, day, bounds);
+        // a journey's day is in one city: a bar in its colour matches the bands of the places there
+        const city = !isTrail(trip) && !day.travel && day.leg && trip.sections.length > 1 ? day.leg : null;
         const indexes = Array.from({ length: day.last - day.first + 1 }, (_, k) => day.first + k);
         return (
           <Fragment key={day.day}>
@@ -54,7 +57,15 @@ export function TripBoard({ tileWidth, gap, stop }: Props) {
               title={locked ? "Locked by the weather until it clears" : undefined}
             >
               {locked ? "⛈ " : ""}Day {day.day}
-              {name && <span> · {name}</span>}
+              {name && (
+                <span
+                  className={`db-stage ${city ? "city" : ""}`}
+                  style={city ? ({ "--stage": stageColor(city) } as CSSProperties) : undefined}
+                  title={name}
+                >
+                  {name}
+                </span>
+              )}
             </div>
             {locked && <div className="db-locked" style={{ gridColumn: column(d), gridRow: `2 / span ${2 * rows - 1}` }} />}
             {prev && (

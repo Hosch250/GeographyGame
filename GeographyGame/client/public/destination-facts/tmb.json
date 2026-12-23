@@ -1,0 +1,51 @@
+{
+  "deck": "tmb",
+  "title": "Tour du Mont Blanc",
+  "tiles": {
+    "HOU": {
+      "name": "Les Houches",
+      "icon": "🎒",
+      "blurb": "A village at the foot of the valley with family ski runs.",
+      "at": [
+        45.89,
+        6.8
+      ]
+    },
+    "LAC": {
+      "name": "Lac Blanc",
+      "icon": "⛺",
+      "blurb": "A lake at 2,352 meters reflecting Mont Blanc, reached by a popular hike.",
+      "at": [
+        45.98,
+        6.89
+      ]
+    },
+    "CHE": {
+      "name": "Lacs des Chéserys",
+      "icon": "🥾",
+      "blurb": "Small alpine lakes below Lac Blanc, with views of the Aiguilles.",
+      "at": [
+        45.975,
+        6.9
+      ]
+    },
+    "FLE": {
+      "name": "La Flégère",
+      "icon": "🥾",
+      "blurb": "A ski and hiking area on the sunny side of the valley.",
+      "at": [
+        45.958,
+        6.884
+      ]
+    },
+    "BRE": {
+      "name": "Le Brévent",
+      "icon": "🥾",
+      "blurb": "A cable car to a peak facing Mont Blanc across the valley.",
+      "at": [
+        45.933,
+        6.838
+      ]
+    }
+  }
+}

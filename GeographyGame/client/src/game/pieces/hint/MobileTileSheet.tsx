@@ -29,7 +29,7 @@ export function MobileTileSheet({ open, onClose }: { open: boolean; onClose(): v
         <button type="button" className="tile-sheet-x" onClick={onClose} aria-label="Close">
           ×
         </button>
-        <TileDetails tile={tile} kicker={kicker} instruction={next} />
+        <TileDetails tile={tile} kicker={kicker} instruction={next} pile={turn.hand ? undefined : peek!.pile} />
       </section>
     </>
   );

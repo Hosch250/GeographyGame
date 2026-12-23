@@ -1,0 +1,42 @@
+{
+  "deck": "route66",
+  "title": "Route 66",
+  "tiles": {
+    "ORD": {
+      "name": "O'Hare Airport",
+      "icon": "✈️",
+      "blurb": "One of the world's busiest airports.",
+      "at": [
+        41.9742,
+        -87.9073
+      ]
+    },
+    "UNI": {
+      "name": "Union Station",
+      "icon": "🚉",
+      "blurb": "Grand station.",
+      "at": [
+        38.8973,
+        -77.0063
+      ]
+    },
+    "ABA": {
+      "name": "Albuquerque Sunport",
+      "icon": "✈️",
+      "blurb": "The state's main airport.",
+      "at": [
+        35.0402,
+        -106.6091
+      ]
+    },
+    "LAX": {
+      "name": "Los Angeles Airport",
+      "icon": "✈️",
+      "blurb": "Los Angeles's airport.",
+      "at": [
+        33.9416,
+        -118.4085
+      ]
+    }
+  }
+}

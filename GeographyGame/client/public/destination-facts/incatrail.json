@@ -1,0 +1,60 @@
+{
+  "deck": "incatrail",
+  "title": "Inca Trail",
+  "tiles": {
+    "LAR": {
+      "name": "Lares hot springs",
+      "icon": "♨️",
+      "blurb": "Natural hot springs in a remote Andean valley, popular after a trek.",
+      "at": [
+        -13.106,
+        -72.046
+      ]
+    },
+    "HUM": {
+      "name": "Humantay Lake",
+      "icon": "💧",
+      "blurb": "A turquoise glacial lake beneath snowy Humantay mountain, sacred to local communities, reached by a steep day hike.",
+      "at": [
+        -13.389,
+        -72.586
+      ]
+    },
+    "OLL": {
+      "name": "Ollantaytambo",
+      "icon": "🏘️",
+      "blurb": "A living Inca town whose fortress-temple terraces climb above the Urubamba. Manco Inca defeated a Spanish force here in 1537, and trains leave for Machu Picchu from its station.",
+      "at": [
+        -13.2588,
+        -72.265
+      ]
+    },
+    "AGU": {
+      "name": "Aguas Calientes",
+      "icon": "🏘️",
+      "blurb": "The town at the foot of Machu Picchu, crowded with hotels and restaurants, with hot springs that give it its name.",
+      "at": [
+        -13.155,
+        -72.525
+      ]
+    },
+    "MPM": {
+      "name": "Machu Picchu Mountain",
+      "icon": "⛰️",
+      "blurb": "A taller, longer climb than Huayna Picchu, with views over the citadel and the river canyon far below.",
+      "at": [
+        -13.172,
+        -72.548
+      ]
+    },
+    "MAC": {
+      "name": "Machu Picchu",
+      "icon": "🏛️",
+      "blurb": "The Inca citadel built in the 15th century for the emperor Pachacuti, on a ridge above the Urubamba. It is one of the New Seven Wonders of the World.",
+      "at": [
+        -13.1631,
+        -72.545
+      ]
+    }
+  }
+}

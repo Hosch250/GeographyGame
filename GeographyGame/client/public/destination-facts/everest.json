@@ -1,0 +1,51 @@
+{
+  "deck": "everest",
+  "title": "Everest Base Camp",
+  "tiles": {
+    "LUK": {
+      "name": "Lukla",
+      "icon": "🎒",
+      "blurb": "A steep mountain airstrip, start of the Everest trek.",
+      "at": [
+        27.6869,
+        86.7316
+      ]
+    },
+    "NAM": {
+      "name": "Namche Bazaar",
+      "icon": "🛍️",
+      "blurb": "The Sherpa capital, in a natural amphitheater.",
+      "at": [
+        27.805,
+        86.714
+      ]
+    },
+    "TBO": {
+      "name": "Tengboche Monastery",
+      "icon": "🛕",
+      "blurb": "A monastery with a view of Everest.",
+      "at": [
+        27.836,
+        86.764
+      ]
+    },
+    "GOK": {
+      "name": "Gokyo Lakes",
+      "icon": "💧",
+      "blurb": "Turquoise glacial lakes.",
+      "at": [
+        27.96,
+        86.68
+      ]
+    },
+    "EBC": {
+      "name": "Everest Base Camp",
+      "icon": "🏁",
+      "blurb": "The base camp of the world's highest mountain.",
+      "at": [
+        28.002,
+        86.853
+      ]
+    }
+  }
+}

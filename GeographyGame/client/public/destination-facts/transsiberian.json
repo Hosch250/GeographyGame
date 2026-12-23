@@ -1,0 +1,303 @@
+{
+  "deck": "transsiberian",
+  "title": "Trans-Siberian",
+  "tiles": {
+    "RED": {
+      "name": "Red Square",
+      "icon": "🏙️",
+      "blurb": "The cobbled square between the Kremlin walls and GUM.",
+      "at": [
+        55.7539,
+        37.6208
+      ]
+    },
+    "BAS": {
+      "name": "St. Basil's Cathedral",
+      "icon": "⛪",
+      "blurb": "Onion domes swirled in candy colors, built for Ivan the Terrible.",
+      "at": [
+        55.7525,
+        37.6231
+      ]
+    },
+    "KRE": {
+      "name": "Kremlin and Armoury",
+      "icon": "🏰",
+      "blurb": "Cathedrals, palaces and the tsars' treasures inside red walls.",
+      "at": [
+        55.752,
+        37.6175
+      ]
+    },
+    "MET": {
+      "name": "Metro station tour",
+      "icon": "🚂",
+      "blurb": "Palaces underground.",
+      "at": [
+        55.757,
+        37.615
+      ]
+    },
+    "BOL": {
+      "name": "Bolshoi Theatre",
+      "icon": "🎭",
+      "blurb": "Ballet and opera in a columned theater.",
+      "at": [
+        55.7601,
+        37.6186
+      ]
+    },
+    "TRE": {
+      "name": "Tretyakov Gallery",
+      "icon": "🏛️",
+      "blurb": "Russian art.",
+      "at": [
+        55.7414,
+        37.6208
+      ]
+    },
+    "ARB": {
+      "name": "Arbat",
+      "icon": "📍",
+      "blurb": "A pedestrian street of buskers and artists.",
+      "at": [
+        43.256,
+        76.942
+      ]
+    },
+    "SVO": {
+      "name": "Sheremetyevo Airport",
+      "icon": "✈️",
+      "blurb": "Moscow's airport.",
+      "at": [
+        55.9726,
+        37.4146
+      ]
+    },
+    "ANG": {
+      "name": "Angara embankment",
+      "icon": "📍",
+      "blurb": "A riverside promenade.",
+      "at": [
+        52.287,
+        104.277
+      ]
+    },
+    "CEN": {
+      "name": "Central Market",
+      "icon": "🛍️",
+      "blurb": "Central market.",
+      "at": [
+        52.277,
+        104.29
+      ]
+    },
+    "LIS": {
+      "name": "Listvyanka",
+      "icon": "🗺️",
+      "blurb": "A lakeside village.",
+      "at": [
+        51.853,
+        104.87
+      ]
+    },
+    "OMU": {
+      "name": "Smoked omul",
+      "icon": "📍",
+      "blurb": "A Baikal fish.",
+      "at": [
+        52.2775,
+        104.2895
+      ]
+    },
+    "OLK": {
+      "name": "Olkhon Island",
+      "icon": "🏝️",
+      "blurb": "The lake's largest island.",
+      "at": [
+        53.15,
+        107.4
+      ]
+    },
+    "SHA": {
+      "name": "Shaman Rock",
+      "icon": "📍",
+      "blurb": "A sacred rock.",
+      "at": [
+        53.205,
+        107.34
+      ]
+    },
+    "CBR": {
+      "name": "Circum-Baikal Railway",
+      "icon": "🚂",
+      "blurb": "A lakeshore railway.",
+      "at": [
+        51.75,
+        104.3
+      ]
+    },
+    "IKT": {
+      "name": "Irkutsk Airport",
+      "icon": "✈️",
+      "blurb": "Irkutsk's airport.",
+      "at": [
+        52.268,
+        104.389
+      ]
+    },
+    "SUK": {
+      "name": "Sükhbaatar Square",
+      "icon": "🏙️",
+      "blurb": "The central square, watched over by a seated Chinggis Khaan.",
+      "at": [
+        47.9188,
+        106.9176
+      ]
+    },
+    "GAN": {
+      "name": "Gandan Monastery",
+      "icon": "🛕",
+      "blurb": "Mongolia's main monastery and its towering Buddha.",
+      "at": [
+        47.921,
+        106.895
+      ]
+    },
+    "NMM": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Ghana's national museum of archaeology, ethnography and art.",
+      "at": [
+        5.559,
+        -0.205
+      ]
+    },
+    "ZAI": {
+      "name": "Zaisan Memorial",
+      "icon": "🗿",
+      "blurb": "Hilltop memorial.",
+      "at": [
+        47.885,
+        106.918
+      ]
+    },
+    "CHG": {
+      "name": "Chinggis Khaan statue",
+      "icon": "🗿",
+      "blurb": "A giant steel horseman.",
+      "at": [
+        47.808,
+        107.53
+      ]
+    },
+    "HUS": {
+      "name": "Hustai wild horses",
+      "icon": "🐎",
+      "blurb": "Takhi wild horses.",
+      "at": [
+        47.75,
+        105.88
+      ]
+    },
+    "NAA": {
+      "name": "Naadam festival",
+      "icon": "🎭",
+      "blurb": "The three manly sports.",
+      "at": [
+        47.905,
+        106.928
+      ]
+    },
+    "UBN": {
+      "name": "Chinggis Khaan Airport",
+      "icon": "✈️",
+      "blurb": "Ulaanbaatar's airport.",
+      "at": [
+        47.6469,
+        106.8197
+      ]
+    },
+    "FOR": {
+      "name": "Forbidden City",
+      "icon": "🏘️",
+      "blurb": "The palace of 24 emperors, a walled city of 980 buildings.",
+      "at": [
+        39.9163,
+        116.3972
+      ]
+    },
+    "TIA": {
+      "name": "Tiananmen Square",
+      "icon": "🏙️",
+      "blurb": "One of the world's largest public squares, faced by Mao's portrait on Tiananmen Gate.",
+      "at": [
+        39.9055,
+        116.3976
+      ]
+    },
+    "TOH": {
+      "name": "Temple of Heaven",
+      "icon": "🛕",
+      "blurb": "The round Hall of Prayer for Good Harvests, where emperors prayed each year.",
+      "at": [
+        39.8822,
+        116.4066
+      ]
+    },
+    "HUT": {
+      "name": "Hutong rickshaw",
+      "icon": "🛖",
+      "blurb": "A pedicab ride through old courtyard alleys around Houhai Lake.",
+      "at": [
+        39.94,
+        116.39
+      ]
+    },
+    "DUC": {
+      "name": "Peking duck",
+      "icon": "🍽️",
+      "blurb": "Crisp roast duck carved at the table and wrapped in thin pancakes.",
+      "at": [
+        39.9,
+        116.41
+      ]
+    },
+    "SUM": {
+      "name": "Summer Palace",
+      "icon": "🏰",
+      "blurb": "An imperial garden of lakes, pavilions and a long painted corridor.",
+      "at": [
+        39.9999,
+        116.2755
+      ]
+    },
+    "GWM": {
+      "name": "Great Wall at Mutianyu",
+      "icon": "🏔️",
+      "blurb": "A restored, forested stretch of the Great Wall with a cable car and toboggan.",
+      "at": [
+        40.4319,
+        116.5704
+      ]
+    },
+    "LAM": {
+      "name": "Lama Temple",
+      "icon": "🛕",
+      "blurb": "A Tibetan Buddhist temple with an 18-meter sandalwood Buddha.",
+      "at": [
+        39.947,
+        116.417
+      ]
+    },
+    "PEK": {
+      "name": "Beijing Capital Airport",
+      "icon": "✈️",
+      "blurb": "Beijing's main airport.",
+      "at": [
+        40.0799,
+        116.6031
+      ]
+    }
+  }
+}

@@ -152,6 +152,8 @@ export type PlayerHand = {
   openSlots?: number[] | null;
   /** Route games: discard piles whose top only fits the day the weather has locked, so can't be taken. */
   blockedPiles?: boolean[] | null;
+  /** Route games: for each discard pile, the empty slots its top tile could go in now. */
+  pileOpenSlots?: number[][] | null;
   /** Goal games: the goal you kept, with your route's progress toward it. */
   goal?: Goal | null;
   /** Goal games, until you choose: the three goals you were dealt. */

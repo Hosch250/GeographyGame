@@ -72,9 +72,10 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
     label: full ? "Shrink the guidebook" : "Expand the guidebook",
   });
 
-  // a history deck's trail or empire has history entries in a facts file too (tools/decks/then-facts.mjs)
+  // a history deck's trail or empire has history entries in a facts file too (tools/decks/then-facts.mjs), and so do
+  // today's trails and journeys (tools/decks/routes/route-facts.mjs)
   const history = destinationFor(game.tileSet)?.year != null;
-  const destinationDeck = game.destination || history ? destinationDeckForTileSet(game.tileSet) : undefined;
+  const destinationDeck = game.destination || game.route || history ? destinationDeckForTileSet(game.tileSet) : undefined;
   if (!place || !connections || (!deck && !destinationDeck)) {
     return null;
   }

@@ -1,0 +1,240 @@
+{
+  "deck": "hippietrail",
+  "title": "Hippie Trail",
+  "tiles": {
+    "HAS": {
+      "name": "Hagia Sophia",
+      "icon": "🕌",
+      "blurb": "Built as a cathedral by Justinian in 537, then a mosque, then a museum, and a mosque again since 2020. It was the largest cathedral in the world for nearly a thousand years.",
+      "at": [
+        41.0086,
+        28.9802
+      ]
+    },
+    "BLM": {
+      "name": "Blue Mosque",
+      "icon": "🕌",
+      "blurb": "The Sultan Ahmed Mosque, with six minarets and an interior of 20,000 blue İznik tiles.",
+      "at": [
+        41.0054,
+        28.9768
+      ]
+    },
+    "TOP": {
+      "name": "Topkapı Palace",
+      "icon": "🏰",
+      "blurb": "The palace of the Ottoman sultans for nearly 400 years, with the harem, treasury and the Topkapı Dagger.",
+      "at": [
+        41.0115,
+        28.9834
+      ]
+    },
+    "GBZ": {
+      "name": "Grand Bazaar",
+      "icon": "🛍️",
+      "blurb": "One of the world's oldest and largest covered markets, with about 4,000 shops under painted vaults.",
+      "at": [
+        41.0106,
+        28.9681
+      ]
+    },
+    "CIS": {
+      "name": "Basilica Cistern",
+      "icon": "🏛️",
+      "blurb": "A vast Byzantine underground reservoir of 336 columns, with two Medusa heads as column bases.",
+      "at": [
+        41.0084,
+        28.9779
+      ]
+    },
+    "HAM": {
+      "name": "Çemberlitaş Hammam",
+      "icon": "♨️",
+      "blurb": "A Turkish bath designed by Sinan in 1584, still in use, with marble and steam.",
+      "at": [
+        41.0083,
+        28.9716
+      ]
+    },
+    "GOL": {
+      "name": "Golestan Palace",
+      "icon": "🏰",
+      "blurb": "The Qajar shahs' palace of mirrored halls and tiled courtyards.",
+      "at": [
+        35.68,
+        51.4202
+      ]
+    },
+    "BAZ": {
+      "name": "Tehran Grand Bazaar",
+      "icon": "🛍️",
+      "blurb": "Miles of covered lanes, the old heart of Tehran's trade.",
+      "at": [
+        35.6745,
+        51.4245
+      ]
+    },
+    "JEW": {
+      "name": "National Jewels Museum",
+      "icon": "💎",
+      "blurb": "The crown jewels in a bank vault, open only in the afternoon.",
+      "at": [
+        35.6868,
+        51.4183
+      ]
+    },
+    "DAR": {
+      "name": "Darband teahouses",
+      "icon": "🫖",
+      "blurb": "Teahouses beside a stream at the foot of the Alborz.",
+      "at": [
+        35.8186,
+        51.4247
+      ]
+    },
+    "NAQ": {
+      "name": "Naqsh-e Jahan Square",
+      "icon": "🕌",
+      "blurb": "One of the largest squares in the world, built by Shah Abbas.",
+      "at": [
+        32.6575,
+        51.6775
+      ]
+    },
+    "SHL": {
+      "name": "Sheikh Lotfollah Mosque",
+      "icon": "🕌",
+      "blurb": "The royal family's private mosque, with a famous tiled dome.",
+      "at": [
+        32.6573,
+        51.679
+      ]
+    },
+    "SIO": {
+      "name": "Si-o-se-pol by night",
+      "icon": "🌉",
+      "blurb": "A 33-arch bridge over the Zayandeh, lit up at night.",
+      "at": [
+        32.6445,
+        51.6673
+      ]
+    },
+    "VNK": {
+      "name": "Vank Cathedral",
+      "icon": "⛪",
+      "blurb": "The Armenian cathedral of New Julfa, painted inside.",
+      "at": [
+        32.6345,
+        51.6555
+      ]
+    },
+    "ABY": {
+      "name": "Abyaneh village",
+      "icon": "🏘️",
+      "blurb": "A red mud-brick village in the Karkas mountains.",
+      "at": [
+        33.563,
+        51.604
+      ]
+    },
+    "WAG": {
+      "name": "Wagah border ceremony",
+      "icon": "🎺",
+      "blurb": "Soldiers high-kick and stamp as the flags come down at the India border.",
+      "at": [
+        31.6047,
+        74.5734
+      ]
+    },
+    "CHC": {
+      "name": "Chandni Chowk",
+      "icon": "🛺",
+      "blurb": "Old Delhi's chaotic 17th-century bazaar of silver, saris and sweets.",
+      "at": [
+        28.6506,
+        77.2303
+      ]
+    },
+    "RED": {
+      "name": "Red Fort",
+      "icon": "🏯",
+      "blurb": "Shah Jahan's red sandstone fortress, where India's flag is raised each Independence Day.",
+      "at": [
+        28.6562,
+        77.241
+      ]
+    },
+    "JAM": {
+      "name": "Jama Masjid",
+      "icon": "🕌",
+      "blurb": "India's largest mosque, with a courtyard for 25,000 worshippers.",
+      "at": [
+        28.6507,
+        77.2334
+      ]
+    },
+    "HUM": {
+      "name": "Humayun's Tomb",
+      "icon": "🕌",
+      "blurb": "A Mughal garden tomb that inspired the Taj Mahal.",
+      "at": [
+        28.5933,
+        77.2507
+      ]
+    },
+    "FRK": {
+      "name": "Freak Street",
+      "icon": "☮️",
+      "blurb": "The 1970s hippie trail's end, now quiet cafés.",
+      "at": [
+        27.703,
+        85.308
+      ]
+    },
+    "SWY": {
+      "name": "Swayambhunath",
+      "icon": "🐒",
+      "blurb": "A hilltop stupa known as the Monkey Temple.",
+      "at": [
+        27.7149,
+        85.2904
+      ]
+    },
+    "BOD": {
+      "name": "Boudhanath",
+      "icon": "☸️",
+      "blurb": "One of the world's largest stupas.",
+      "at": [
+        27.7215,
+        85.362
+      ]
+    },
+    "PAS": {
+      "name": "Pashupatinath",
+      "icon": "🛕",
+      "blurb": "Nepal's holiest Hindu temple, with cremations on the riverbank.",
+      "at": [
+        27.7104,
+        85.3488
+      ]
+    },
+    "BHK": {
+      "name": "Bhaktapur",
+      "icon": "🏯",
+      "blurb": "A medieval city of temples and pottery.",
+      "at": [
+        27.6721,
+        85.4282
+      ]
+    },
+    "KTM": {
+      "name": "Tribhuvan Airport",
+      "icon": "✈️",
+      "blurb": "Nepal's only international airport for years.",
+      "at": [
+        27.6966,
+        85.3591
+      ]
+    }
+  }
+}

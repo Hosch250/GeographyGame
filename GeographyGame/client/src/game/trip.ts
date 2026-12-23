@@ -8,6 +8,13 @@ import { RouteDeckKind, RouteSlotKind, type Route, type RoutePlace, type Tile } 
 
 export const isTrail = (route: Route) => route.kind === RouteDeckKind.Trail;
 
+/**
+ * A trail stage's colour, by its 1-based number: tile bands and the stage list share it, so a stage reads the same
+ * everywhere. Dark enough for the bands' white text; they repeat past eight stages.
+ */
+const STAGE_COLORS = ["#2f6fa8", "#2e7d6b", "#5d7a2a", "#a35f1a", "#a8443a", "#7a4ea3", "#4a5f80", "#92406e"];
+export const stageColor = (stage: number) => STAGE_COLORS[(stage - 1) % STAGE_COLORS.length];
+
 const placesByRoute = new WeakMap<Route, Map<string, RoutePlace>>();
 
 /** A place in the trail or journey by code, or undefined. */
@@ -42,11 +49,46 @@ export function tripDayGroups(route: Route): TripDayGroup[] {
   return days;
 }
 
-/** A journey day's city, "Travel day", or nothing for a trail day. */
-export function tripDayName(route: Route, day: TripDayGroup): string {
+/**
+ * Trails: the stages each slot can still hold, [first, last] (1-based), as the placed tiles bound it. A trail goes
+ * forward only, so a slot comes no earlier than the stage of the last staged tile before it and no later than that of
+ * the first after it; a filled slot holds its own tile's stage. Tiles of any stage (and transport) bound nothing.
+ */
+export function trailStageBounds(route: Route, tiles: (Tile | null)[]): [number, number][] {
+  const stageAt = (i: number) => (tiles[i] ? (tripPlace(route, tiles[i]!.iso)?.section ?? null) : null);
+  const last = route.sections.length;
+  const bounds: [number, number][] = [];
+  let lo = 1;
+  for (let i = 0; i < route.slots.length; i++) {
+    const s = stageAt(i);
+    if (s != null) lo = s;
+    bounds.push([lo, last]);
+  }
+  let hi = last;
+  for (let i = route.slots.length - 1; i >= 0; i--) {
+    const s = stageAt(i);
+    if (s != null) hi = s;
+    bounds[i] = s != null ? [s, s] : [bounds[i][0], Math.min(hi, last)];
+  }
+  return bounds;
+}
+
+/** "Stage 2" for one stage, "Stages 2–3" for a span; `named` adds the stage's name: "Stage 2 · Up through Texas". */
+export function stageSpan(route: Route, first: number, last: number, named = false): string {
+  if (first !== last) return `Stages ${first}–${last}`;
+  return named ? `Stage ${first} · ${route.sections[first - 1]}` : `Stage ${first}`;
+}
+
+/**
+ * A journey day's city, "Travel day", or a trail day's stages: those its slots can still hold, given the tiles placed
+ * (`bounds` from trailStageBounds), so the stage boundaries show as the route fills.
+ */
+export function tripDayName(route: Route, day: TripDayGroup, bounds?: [number, number][]): string {
   if (day.travel) return "Travel day";
-  if (!isTrail(route) && day.leg) return route.sections[day.leg - 1];
-  return "";
+  if (!isTrail(route)) return day.leg ? route.sections[day.leg - 1] : "";
+  if (!bounds || route.sections.length < 2) return "";
+  const span = bounds.slice(day.first, day.last + 1);
+  return stageSpan(route, Math.min(...span.map((b) => b[0])), Math.max(...span.map((b) => b[1])));
 }
 
 const KIND_NAME: Record<RouteSlotKind, string> = {
@@ -132,7 +174,14 @@ export function tripKind(route: Route, tile: Tile): string {
   const kinds = place.fits.includes(RouteSlotKind.Am) && place.fits.includes(RouteSlotKind.Pm)
     ? "Half day"
     : place.fits.map((k) => KIND_NAME[k]).join(" or ");
-  const section = place.section != null ? route.sections[place.section - 1] : isTrail(route) ? "any stage" : "";
+  const section =
+    place.section != null
+      ? isTrail(route) && route.sections.length > 1
+        ? `stage ${place.section}, ${route.sections[place.section - 1]}`
+        : route.sections[place.section - 1]
+      : isTrail(route)
+        ? "any stage"
+        : "";
   const gateway = place.gateway ? " · gateway" : "";
   return section ? `${kinds} · ${section}${gateway}` : `${kinds}${gateway}`;
 }

@@ -1,0 +1,204 @@
+{
+  "deck": "panamerican",
+  "title": "Pan-American Highway",
+  "tiles": {
+    "ANM": {
+      "name": "Anchorage Museum",
+      "icon": "🏛️",
+      "blurb": "Alaska's largest museum, on art, history and science, with Smithsonian Arctic collections lent by Alaska Native peoples.",
+      "at": [
+        61.2165,
+        -149.884
+      ]
+    },
+    "COA": {
+      "name": "Tony Knowles Coastal Trail",
+      "icon": "🏝️",
+      "blurb": "Eighteen kilometers of trail along Cook Inlet, where moose wander and Denali appears on clear days.",
+      "at": [
+        61.21,
+        -149.93
+      ]
+    },
+    "ALN": {
+      "name": "Alaska Native Heritage Center",
+      "icon": "📍",
+      "blurb": "A center where Alaska Native peoples share dance, games and life-size traditional dwellings.",
+      "at": [
+        61.232,
+        -149.716
+      ]
+    },
+    "DEN": {
+      "name": "Denali",
+      "icon": "🗺️",
+      "blurb": "Highest peak.",
+      "at": [
+        63.0692,
+        -151.007
+      ]
+    },
+    "ZOC": {
+      "name": "Zócalo",
+      "icon": "📍",
+      "blurb": "One of the largest city squares in the world, on the site of the Aztec capital Tenochtitlan, flying a giant flag.",
+      "at": [
+        19.4326,
+        -99.1335
+      ]
+    },
+    "TEM": {
+      "name": "Templo Mayor",
+      "icon": "📍",
+      "blurb": "The excavated ruins of the Aztec Great Temple, uncovered in 1978 when workers found a giant stone of the moon goddess.",
+      "at": [
+        19.4352,
+        -99.1314
+      ]
+    },
+    "ANT": {
+      "name": "National Museum of Anthropology",
+      "icon": "🏛️",
+      "blurb": "Mexico's greatest museum, with the Aztec Sun Stone and treasures of the Maya and Olmec.",
+      "at": [
+        19.426,
+        -99.1863
+      ]
+    },
+    "TEO": {
+      "name": "Teotihuacan",
+      "icon": "🗺️",
+      "blurb": "A vast ancient city with the Pyramids of the Sun and Moon along the Avenue of the Dead.",
+      "at": [
+        19.6925,
+        -98.8438
+      ]
+    },
+    "LUC": {
+      "name": "Lucha libre",
+      "icon": "📍",
+      "blurb": "Masked wrestlers.",
+      "at": [
+        19.424,
+        -99.152
+      ]
+    },
+    "TAC": {
+      "name": "Tacos al pastor",
+      "icon": "📍",
+      "blurb": "Spit-roasted pork.",
+      "at": [
+        19.43,
+        -99.14
+      ]
+    },
+    "CAS": {
+      "name": "Casco Viejo",
+      "icon": "📍",
+      "blurb": "The restored colonial quarter on a peninsula.",
+      "at": [
+        8.952,
+        -79.535
+      ]
+    },
+    "BIO": {
+      "name": "Biomuseo",
+      "icon": "📍",
+      "blurb": "Gehry's colorful museum.",
+      "at": [
+        8.932,
+        -79.546
+      ]
+    },
+    "CIN": {
+      "name": "Cinta Costera",
+      "icon": "📍",
+      "blurb": "A bayfront promenade.",
+      "at": [
+        8.97,
+        -79.525
+      ]
+    },
+    "MET": {
+      "name": "Metropolitan Natural Park",
+      "icon": "📍",
+      "blurb": "Rainforest in the city.",
+      "at": [
+        8.995,
+        -79.542
+      ]
+    },
+    "SBL": {
+      "name": "San Blas Islands",
+      "icon": "🏝️",
+      "blurb": "Palm islands.",
+      "at": [
+        9.56,
+        -78.95
+      ]
+    },
+    "PTY": {
+      "name": "Tocumen Airport",
+      "icon": "✈️",
+      "blurb": "Panama City's airport.",
+      "at": [
+        9.0714,
+        -79.3835
+      ]
+    },
+    "TDF": {
+      "name": "Tierra del Fuego National Park",
+      "icon": "🗺️",
+      "blurb": "National park.",
+      "at": [
+        -54.83,
+        -68.55
+      ]
+    },
+    "BEA": {
+      "name": "Beagle Channel cruise",
+      "icon": "⛴️",
+      "blurb": "Channel cruise.",
+      "at": [
+        -54.85,
+        -68.2
+      ]
+    },
+    "MAR": {
+      "name": "Martial Glacier",
+      "icon": "🧊",
+      "blurb": "Glacier above town.",
+      "at": [
+        -54.785,
+        -68.4
+      ]
+    },
+    "LAG": {
+      "name": "Laguna Esmeralda",
+      "icon": "💧",
+      "blurb": "Emerald lake.",
+      "at": [
+        -54.675,
+        -68.13
+      ]
+    },
+    "KCD": {
+      "name": "King crab dinner",
+      "icon": "🍽️",
+      "blurb": "Alaskan king crab legs, boiled and served with melted butter.",
+      "at": [
+        61.219,
+        -149.896
+      ]
+    },
+    "USH": {
+      "name": "Ushuaia Airport",
+      "icon": "✈️",
+      "blurb": "Ushuaia's airport.",
+      "at": [
+        -54.8433,
+        -68.2958
+      ]
+    }
+  }
+}

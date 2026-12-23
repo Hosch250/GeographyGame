@@ -1,0 +1,267 @@
+{
+  "deck": "pacifichop",
+  "title": "Pacific Hop",
+  "tiles": {
+    "HAR": {
+      "name": "Harbour Bridge climb",
+      "icon": "⛴️",
+      "blurb": "Climb the arch of the Harbour Bridge for views of the Waitematā.",
+      "at": [
+        -36.83,
+        174.746
+      ]
+    },
+    "ROC": {
+      "name": "The Rocks",
+      "icon": "📍",
+      "blurb": "The site of the first convict settlement, with sandstone lanes, pubs and weekend markets.",
+      "at": [
+        -33.8599,
+        151.209
+      ]
+    },
+    "BON": {
+      "name": "Bondi Beach",
+      "icon": "🏝️",
+      "blurb": "Australia's most famous beach, a crescent of sand and surf, with lifeguards since 1907.",
+      "at": [
+        -33.8908,
+        151.2743
+      ]
+    },
+    "BLU": {
+      "name": "Blue Mountains",
+      "icon": "🏔️",
+      "blurb": "Sandstone cliffs and eucalyptus valleys that look blue from oil haze, with the Three Sisters.",
+      "at": [
+        -33.732,
+        150.312
+      ]
+    },
+    "SYD": {
+      "name": "Sydney Airport",
+      "icon": "✈️",
+      "blurb": "Sydney's airport, on Botany Bay, one of the oldest continuously operating in the world.",
+      "at": [
+        -33.9399,
+        151.1753
+      ]
+    },
+    "DEN": {
+      "name": "Denarau",
+      "icon": "📍",
+      "blurb": "An island of resorts and a marina near Nadi.",
+      "at": [
+        -17.772,
+        177.38
+      ]
+    },
+    "KAV": {
+      "name": "Kava ceremony",
+      "icon": "📍",
+      "blurb": "Drink kava from a coconut shell in a ceremony of welcome.",
+      "at": [
+        -17.78,
+        177.43
+      ]
+    },
+    "LOV": {
+      "name": "Lovo feast",
+      "icon": "📍",
+      "blurb": "A feast cooked in an earth oven of hot stones.",
+      "at": [
+        -17.775,
+        177.385
+      ]
+    },
+    "CLO": {
+      "name": "Cloud 9 floating bar",
+      "icon": "🍷",
+      "blurb": "A two-story floating bar on a reef.",
+      "at": [
+        -17.73,
+        177.14
+      ]
+    },
+    "YAS": {
+      "name": "Yasawa Islands",
+      "icon": "🏝️",
+      "blurb": "A chain of volcanic islands of beaches and villages.",
+      "at": [
+        -16.9,
+        177.4
+      ]
+    },
+    "SAB": {
+      "name": "Sabeto mud pools",
+      "icon": "📍",
+      "blurb": "Warm mud pools and hot springs in the Sabeto valley.",
+      "at": [
+        -17.737,
+        177.475
+      ]
+    },
+    "NAN": {
+      "name": "Nadi Airport",
+      "icon": "✈️",
+      "blurb": "Fiji's international airport, on the dry western side of Viti Levu.",
+      "at": [
+        -17.7554,
+        177.4434
+      ]
+    },
+    "TOS": {
+      "name": "To Sua Ocean Trench",
+      "icon": "🗺️",
+      "blurb": "A swimming hole.",
+      "at": [
+        -14.03,
+        -171.57
+      ]
+    },
+    "FIA": {
+      "name": "Fiafia night",
+      "icon": "📍",
+      "blurb": "Fire dancing.",
+      "at": [
+        -13.828,
+        -171.755
+      ]
+    },
+    "UMU": {
+      "name": "Umu Sunday feast",
+      "icon": "📍",
+      "blurb": "Earth oven feast.",
+      "at": [
+        -13.84,
+        -171.77
+      ]
+    },
+    "PIP": {
+      "name": "Piula Cave Pool",
+      "icon": "📍",
+      "blurb": "Cave pool.",
+      "at": [
+        -13.85,
+        -171.6
+      ]
+    },
+    "STE": {
+      "name": "Robert Louis Stevenson Museum",
+      "icon": "🏛️",
+      "blurb": "Stevenson's home.",
+      "at": [
+        -13.855,
+        -171.765
+      ]
+    },
+    "SAV": {
+      "name": "Savai'i",
+      "icon": "🗺️",
+      "blurb": "The big island.",
+      "at": [
+        -13.6,
+        -172.45
+      ]
+    },
+    "ALO": {
+      "name": "Alofaaga Blowholes",
+      "icon": "📍",
+      "blurb": "Blowholes.",
+      "at": [
+        -13.8,
+        -172.64
+      ]
+    },
+    "PAP": {
+      "name": "Papase'ea Sliding Rocks",
+      "icon": "📍",
+      "blurb": "Natural rock slides.",
+      "at": [
+        -13.88,
+        -171.8
+      ]
+    },
+    "APW": {
+      "name": "Faleolo Airport",
+      "icon": "✈️",
+      "blurb": "Samoa's airport on Upolu's west coast.",
+      "at": [
+        -13.83,
+        -172.0083
+      ]
+    },
+    "WAI": {
+      "name": "Waikiki Beach",
+      "icon": "🏝️",
+      "blurb": "Honolulu's famous beach, with Diamond Head behind.",
+      "at": [
+        21.276,
+        -157.827
+      ]
+    },
+    "SUR": {
+      "name": "Surf lesson",
+      "icon": "📍",
+      "blurb": "Gentle Waikiki waves for first-timers.",
+      "at": [
+        21.275,
+        -157.826
+      ]
+    },
+    "LUA": {
+      "name": "Luau",
+      "icon": "📍",
+      "blurb": "Kalua pig and fire dancing.",
+      "at": [
+        21.278,
+        -157.83
+      ]
+    },
+    "POK": {
+      "name": "Poke and shave ice",
+      "icon": "🧊",
+      "blurb": "Raw fish and shave ice.",
+      "at": [
+        21.295,
+        -157.845
+      ]
+    },
+    "IOL": {
+      "name": "Iolani Palace",
+      "icon": "🏰",
+      "blurb": "America's only royal palace.",
+      "at": [
+        21.3068,
+        -157.859
+      ]
+    },
+    "KUA": {
+      "name": "Kualoa Ranch",
+      "icon": "🗺️",
+      "blurb": "A movie valley ranch.",
+      "at": [
+        21.52,
+        -157.837
+      ]
+    },
+    "HNL": {
+      "name": "Honolulu Airport",
+      "icon": "✈️",
+      "blurb": "Honolulu's airport.",
+      "at": [
+        21.3187,
+        -157.9225
+      ]
+    },
+    "ALT": {
+      "name": "Aloha Tower",
+      "icon": "⚓",
+      "blurb": "A 1926 harbour tower.",
+      "at": [
+        21.307,
+        -157.865
+      ]
+    }
+  }
+}

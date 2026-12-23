@@ -106,6 +106,13 @@ public partial class Game(Guid id)
         return [.. Discards.Select(pile => pile.Count > 0 && Route.Blocked(player.Tiles, pile[^1], LockedDay, gone))];
     }
 
+    /// <summary>
+    /// Route games: for each discard pile, the empty slots of the player's route its top tile could go in now (none for
+    /// an empty pile), so a previewed discard lights the same slots it would in hand.
+    /// </summary>
+    public int[][] PileOpenSlots(Player player) =>
+        Route is null ? [[], [], []] : [.. Discards.Select(pile => pile.Count > 0 ? OpenSlots(player, pile[^1]) : [])];
+
     /// <summary>Route games: the player's route has tiles but can no longer be finished, so they may put one back.</summary>
     public bool IsStuck(Player player) =>
         Route is not null && player.Tiles.Any(t => t is not null) && !Route.Completable(player.Tiles, Gone());

@@ -5,10 +5,11 @@ import { useTurn } from "../hooks/useTurn";
 import { BorderLink } from "../pieces/BorderLink";
 import { Tile } from "../pieces/Tile";
 import { TilePill } from "../pieces/TilePill";
-import { kindName, tripDayGroups, tripDayName, tripShort } from "../trip";
+import { kindName, trailStageBounds, tripDayGroups, tripDayName, tripShort } from "../trip";
 import { DayBoard } from "./DayBoard";
 import { DayHeading, TripDayHeading } from "./DayHeadings";
 import { RouteStop } from "./RouteStop";
+import { TrailStages } from "./TrailStages";
 import { TripBoard } from "./TripBoard";
 import { stopStates, useStops } from "./useStops";
 
@@ -27,7 +28,12 @@ export function Route(props: Props) {
   const stop = useStops();
 
   if (props.variant === "row" && trip) {
-    return <TripBoard tileWidth={props.tileWidth} gap={props.gap} stop={stop} />;
+    return (
+      <>
+        <TrailStages trip={trip} />
+        <TripBoard tileWidth={props.tileWidth} gap={props.gap} stop={stop} />
+      </>
+    );
   }
 
   if (props.variant === "row" && slots) {
@@ -35,6 +41,7 @@ export function Route(props: Props) {
   }
 
   const days = slots ? tripDays(slots) : null;
+  const bounds = trip ? trailStageBounds(trip, route) : undefined;
 
   const items = route.map((_, i) => {
     const s = stop(i);
@@ -78,7 +85,7 @@ export function Route(props: Props) {
         if (day) {
           heading = <DayHeading day={day} />;
         } else if (trip && tripDay) {
-          heading = <TripDayHeading day={tripDay} name={tripDayName(trip, tripDay)} locked={weather?.day === tripDay.day} />;
+          heading = <TripDayHeading day={tripDay} name={tripDayName(trip, tripDay, bounds)} locked={weather?.day === tripDay.day} />;
         }
         item = (
           <RouteStop
@@ -127,6 +134,11 @@ export function Route(props: Props) {
         <div className="strip">{items}</div>
       );
     case "list":
-      return <div className={`route-list ${props.compact ? "compact" : ""}`}>{items}</div>;
+      return (
+        <>
+          {trip && !props.compact && <TrailStages trip={trip} />}
+          <div className={`route-list ${props.compact ? "compact" : ""}`}>{items}</div>
+        </>
+      );
   }
 }

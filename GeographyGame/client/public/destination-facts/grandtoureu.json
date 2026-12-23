@@ -1,0 +1,276 @@
+{
+  "deck": "grandtoureu",
+  "title": "Grand Tour of Europe",
+  "tiles": {
+    "BRM": {
+      "name": "British Museum",
+      "icon": "🏛️",
+      "blurb": "The Rosetta Stone and more.",
+      "at": [
+        51.5194,
+        -0.127
+      ]
+    },
+    "WAB": {
+      "name": "Westminster Abbey",
+      "icon": "⛪",
+      "blurb": "The coronation church since 1066.",
+      "at": [
+        51.4993,
+        -0.1273
+      ]
+    },
+    "TOL": {
+      "name": "Tower of London",
+      "icon": "🗼",
+      "blurb": "A Norman fortress guarding the Crown Jewels.",
+      "at": [
+        51.5081,
+        -0.0759
+      ]
+    },
+    "NGA": {
+      "name": "National Gallery",
+      "icon": "🏛️",
+      "blurb": "Old masters on Trafalgar Square.",
+      "at": [
+        51.5089,
+        -0.1283
+      ]
+    },
+    "STP": {
+      "name": "St. Paul's Cathedral",
+      "icon": "⛪",
+      "blurb": "Wren's domed cathedral.",
+      "at": [
+        51.5138,
+        -0.0984
+      ]
+    },
+    "TEA": {
+      "name": "Afternoon tea",
+      "icon": "☕",
+      "blurb": "Scones and sandwiches.",
+      "at": [
+        51.507,
+        -0.14
+      ]
+    },
+    "GRE": {
+      "name": "Greenwich",
+      "icon": "📍",
+      "blurb": "Prime meridian.",
+      "at": [
+        51.4769,
+        -0.0005
+      ]
+    },
+    "LHR": {
+      "name": "Heathrow Airport",
+      "icon": "✈️",
+      "blurb": "Heathrow.",
+      "at": [
+        51.47,
+        -0.4543
+      ]
+    },
+    "LOU": {
+      "name": "Louvre",
+      "icon": "📍",
+      "blurb": "The Mona Lisa under a glass pyramid.",
+      "at": [
+        48.8606,
+        2.3376
+      ]
+    },
+    "VER": {
+      "name": "Versailles",
+      "icon": "🗺️",
+      "blurb": "The Sun King's palace.",
+      "at": [
+        48.8049,
+        2.1204
+      ]
+    },
+    "NDP": {
+      "name": "Notre-Dame",
+      "icon": "📍",
+      "blurb": "The Gothic cathedral on the Île de la Cité, reopened after the 2019 fire.",
+      "at": [
+        48.853,
+        2.3499
+      ]
+    },
+    "PAN": {
+      "name": "Panthéon",
+      "icon": "📍",
+      "blurb": "A domed mausoleum.",
+      "at": [
+        48.8462,
+        2.3464
+      ]
+    },
+    "LUX": {
+      "name": "Luxembourg Gardens",
+      "icon": "📍",
+      "blurb": "Gardens and toy boats.",
+      "at": [
+        48.8462,
+        2.3372
+      ]
+    },
+    "ORS": {
+      "name": "Musée d'Orsay",
+      "icon": "📍",
+      "blurb": "Impressionists in a station.",
+      "at": [
+        48.86,
+        2.3266
+      ]
+    },
+    "CDG": {
+      "name": "Charles de Gaulle Airport",
+      "icon": "✈️",
+      "blurb": "Paris's airport.",
+      "at": [
+        49.0097,
+        2.5479
+      ]
+    },
+    "COL": {
+      "name": "Colosseum",
+      "icon": "🏛️",
+      "blurb": "The largest amphitheatre ever built, opened in 80 AD, where gladiators fought before 50,000 spectators.",
+      "at": [
+        41.8902,
+        12.4922
+      ]
+    },
+    "PNT": {
+      "name": "Pantheon",
+      "icon": "📍",
+      "blurb": "A domed mausoleum.",
+      "at": [
+        48.8462,
+        2.3464
+      ]
+    },
+    "VAT": {
+      "name": "Vatican Museums and the Sistine Chapel",
+      "icon": "⛪",
+      "blurb": "The popes' collections, ending under Michelangelo's Sistine ceiling.",
+      "at": [
+        41.9065,
+        12.4536
+      ]
+    },
+    "SPE": {
+      "name": "St. Peter's Basilica",
+      "icon": "⛪",
+      "blurb": "One of the largest churches in the world, built over the tomb of Saint Peter, with Michelangelo's dome and Pietà.",
+      "at": [
+        41.9022,
+        12.4539
+      ]
+    },
+    "TRV": {
+      "name": "Trevi Fountain",
+      "icon": "📍",
+      "blurb": "Rome's largest baroque fountain. Toss a coin over your shoulder to make sure you return to Rome.",
+      "at": [
+        41.9009,
+        12.4833
+      ]
+    },
+    "BOR": {
+      "name": "Borghese Gallery",
+      "icon": "🏛️",
+      "blurb": "A villa holding Bernini's sculptures and Caravaggio's paintings, booked in timed slots.",
+      "at": [
+        41.9142,
+        12.4921
+      ]
+    },
+    "FCO": {
+      "name": "Fiumicino Airport",
+      "icon": "✈️",
+      "blurb": "Rome's main airport, named after Leonardo da Vinci, near the sea.",
+      "at": [
+        41.8003,
+        12.2389
+      ]
+    },
+    "ACR": {
+      "name": "Acropolis",
+      "icon": "🏛️",
+      "blurb": "The Parthenon and temples on Athens's sacred rock, built in the 5th century BC.",
+      "at": [
+        37.9715,
+        23.7257
+      ]
+    },
+    "AMU": {
+      "name": "Acropolis Museum",
+      "icon": "🏛️",
+      "blurb": "A glass museum at the foot of the rock, its top floor aligned with the Parthenon and showing its frieze.",
+      "at": [
+        37.9685,
+        23.7286
+      ]
+    },
+    "AGO": {
+      "name": "Ancient Agora",
+      "icon": "🏛️",
+      "blurb": "Athens's marketplace, with a nearly intact temple.",
+      "at": [
+        37.975,
+        23.722
+      ]
+    },
+    "NAM": {
+      "name": "National Archaeological Museum",
+      "icon": "🏛️",
+      "blurb": "Greece's greatest museum of antiquity, with the gold Mask of Agamemnon and the Antikythera mechanism.",
+      "at": [
+        37.9891,
+        23.7323
+      ]
+    },
+    "TEM": {
+      "name": "Temple of Olympian Zeus",
+      "icon": "🛕",
+      "blurb": "The giant temple to Zeus, begun in the 6th century BC and finished by Hadrian; 15 columns still stand.",
+      "at": [
+        37.9693,
+        23.7331
+      ]
+    },
+    "DEL": {
+      "name": "Delphi",
+      "icon": "🗺️",
+      "blurb": "The sanctuary of Apollo on Mount Parnassus, where the oracle answered the ancient world.",
+      "at": [
+        38.4824,
+        22.501
+      ]
+    },
+    "ATH": {
+      "name": "Athens Airport",
+      "icon": "✈️",
+      "blurb": "Eleftherios Venizelos, Athens' international airport east of the city.",
+      "at": [
+        37.9364,
+        23.9445
+      ]
+    },
+    "PIR": {
+      "name": "Piraeus port",
+      "icon": "⚓",
+      "blurb": "Europe's busiest passenger port, where ferries leave for the Greek islands.",
+      "at": [
+        37.942,
+        23.646
+      ]
+    }
+  }
+}
