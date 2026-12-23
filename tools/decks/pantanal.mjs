@@ -9,7 +9,7 @@ export const meta = {
   tripDays: 8,
   templateFullDays: 2,
   highlights: ['JAG', 'RDP', 'GRA', 'TPN', 'HYA', 'BRS'],
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75, 0.0% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -26,7 +26,7 @@ export const areas = {
     ['GLG', 'Gruta do Lago Azul', 0.5, 2],
     ['ABS', 'Abismo Anhumas', 0.5, 2, 'am'],
     ['BNA', 'Buraco das Araras', 0.5, 2],
-    ['BNT', 'Bonito town', 0.5, 2],
+    ['BNT', 'Bonito town', 0.5, 3],
     ['BPC', 'Balneário Municipal', 0.5, 2],
     ['ESF', 'Estância Mimosa waterfalls', 0.5, 2],
     ['BOT', 'Boca da Onça', 0.5, 2],

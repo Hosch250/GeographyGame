@@ -9,12 +9,12 @@ export const meta = {
   tripDays: 8,
   templateFullDays: 2,
   highlights: ['STF', 'ERH', 'LJO', 'TLG', 'SGM', 'YYT'],
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.76, 0.0% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   kunming: [
-    ['KMG', 'Kunming Airport', 0.5, 2],
+    ['KMG', 'Kunming Airport', 0.5, 3],
     ['GRL', 'Green Lake Park', 0.5, 2],
     ['DNG', 'Dianchi Lake and the Western Hills', 0.5, 2],
     ['YTJ', 'Yuantong Temple', 0.5, 2],
@@ -23,7 +23,7 @@ export const areas = {
     ['MNM', 'Yunnan Nationalities Village', 0.5, 2],
   ],
   dali: [
-    ['DGC', 'Dali Old Town', 0.5, 2],
+    ['DGC', 'Dali Old Town', 0.5, 3],
     ['STF', 'Three Pagodas', 0.5, 2],
     ['ERH', 'Erhai Lake', 0.5, 2],
     ['CSM', 'Cangshan cable car', 0.5, 2],
@@ -32,7 +32,7 @@ export const areas = {
     ['BAI', 'Bai three-course tea', 0.5, 2, 'pm'],
   ],
   lijiang: [
-    ['LJO', 'Lijiang Old Town', 0.5, 2],
+    ['LJO', 'Lijiang Old Town', 0.5, 3],
     ['BLP', 'Black Dragon Pool', 0.5, 2],
     ['MUF', 'Mu Family Mansion', 0.5, 2],
     ['SHH', 'Shuhe', 0.5, 2],
@@ -57,15 +57,15 @@ export const areas = {
     ['PER', 'Pu\'er tea gardens', 0.5, 2],
   ],
   dayTrips: [
-    ['TLG', 'Tiger Leaping Gorge', 1, 2],
-    ['JDS', 'Jade Dragon Snow Mountain', 1, 2],
+    ['TLG', 'Tiger Leaping Gorge', 1, 3],
+    ['JDS', 'Jade Dragon Snow Mountain', 1, 3],
     ['YYT', 'Yuanyang rice terraces', 1, 2],
     ['XSB', 'Xishuangbanna rainforest', 1, 2],
-    ['PDC', 'Pudacuo National Park', 1, 2],
+    ['PDC', 'Pudacuo National Park', 1, 3],
     ['MLS', 'Meili Snow Mountain', 1, 2],
-    ['LGU', 'Lugu Lake', 1, 2],
+    ['LGU', 'Lugu Lake', 1, 3],
     ['SHX', 'Shaxi', 1, 2],
-    ['DWT', 'Dongchuan red land', 1, 2],
+    ['DWT', 'Dongchuan red land', 1, 3],
   ],
   transport: [
     ['$HSR', 'High-speed train', 0.5, 2],

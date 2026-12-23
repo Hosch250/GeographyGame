@@ -7,9 +7,9 @@ export const meta = {
   className: 'MiamiDeck',
   title: 'Miami',
   tripDays: 8,
-  templateFullDays: 2,
+  templateFullDays: 1,
   highlights: ['ARD', 'CAL', 'WYW', 'VIZ', 'EVG', 'KWS'],
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.72, 0.0% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -29,12 +29,12 @@ export const areas = {
     ['PAM', 'Pérez Art Museum Miami', 0.5, 2],
     ['FRO', 'Frost Science Museum', 0.5, 2],
     ['KCC', 'A Heat game', 0.5, 2, 'pm'],
-    ['BRI', 'Brickell', 0.5, 2],
+    ['BRI', 'Brickell', 0.5, 3],
     ['FTH', 'Freedom Tower', 0.5, 2],
     ['PTM', 'PortMiami', 0.5, 2],
   ],
   littleHavana: [
-    ['CAL', 'Calle Ocho', 0.5, 2],
+    ['CAL', 'Calle Ocho', 0.5, 3],
     ['DOM', 'Domino Park', 0.5, 2],
     ['CAF', 'Cafecito at a ventanita', 0.5, 2, 'am'],
     ['VER', 'Versailles restaurant', 0.5, 2],
@@ -64,17 +64,17 @@ export const areas = {
     ['ZOO', 'Zoo Miami', 0.5, 2],
     ['CCA', 'Coral Castle', 0.5, 2],
     ['RIH', 'Robert Is Here', 0.5, 2],
-    ['MIA', 'Miami Airport', 0.5, 2],
+    ['MIA', 'Miami Airport', 0.5, 3],
     ['DOL', 'A Dolphins game', 0.5, 2, 'pm'],
   ],
   dayTrips: [
-    ['EVG', 'Everglades airboat ride', 1, 2],
+    ['EVG', 'Everglades airboat ride', 1, 3],
     ['SHV', 'Shark Valley', 1, 2],
     ['KLA', 'Key Largo', 1, 2],
     ['ISL', 'Islamorada', 1, 2],
     ['KWS', 'Key West', 1, 2],
     ['BIS', 'Biscayne National Park', 1, 2],
-    ['FTL', 'Fort Lauderdale', 1, 2],
+    ['FTL', 'Fort Lauderdale', 1, 3],
     ['PBH', 'Palm Beach', 1, 2],
   ],
   transport: [

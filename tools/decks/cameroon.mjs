@@ -7,7 +7,7 @@ export const meta = {
   title: 'Cameroon',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.70, 0.3% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -59,15 +59,15 @@ export const areas = {
   grassfields: [
     ['BAF', 'Bafoussam', 1, 2],
     ['FOU', 'Foumban', 1, 2],
-    ['SUL', 'Sultan\'s Palace', 0.5, 1],
-    ['ART', 'Artisans\' Street', 0.5, 1],
+    ['SUL', 'Sultan\'s Palace', 0.5, 2],
+    ['ART', 'Artisans\' Street', 0.5, 2],
     ['BAN', 'Bandjoun chiefdom', 1, 2],
     ['BAM', 'Bamenda', 1, 2],
     ['RIN', 'Ring Road', 1, 1],
     ['BAU', 'Bafut Palace', 1, 2],
     ['NYO', 'Lake Nyos', 1, 2],
     ['OKU', 'Lake Oku', 1, 2],
-    ['DSC', 'Dschang', 1, 1],
+    ['DSC', 'Dschang', 1, 2],
     ['NGU', 'Ngondo festival', 1, 2],
   ],
   north: [
@@ -79,12 +79,12 @@ export const areas = {
     ['MAD', 'Mandara Mountains', 1, 1],
     ['KAP', 'Kapsiki peaks', 1, 1],
     ['MAO', 'Maroua', 1, 1],
-    ['WAZ', 'Waza', 1, 2],
+    ['WAZ', 'Waza', 1, 1],
   ],
   transport: [
     ['$BUS', 'Agency bus', 1, 1],
     ['$MOT', 'Moto-taxi', 0.5, 1],
-    ['$CAM', 'Camrail sleeper', 1, 1],
+    ['$CAM', 'Camrail sleeper', 1, 2],
     ['$DOM', 'Domestic flight', 0.5, 1],
   ],
 };

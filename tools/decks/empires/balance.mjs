@@ -43,7 +43,7 @@ export async function balanceEmpire(name, { games = 2000, coarse = 300, seed = 1
   const quick = createSimulator({ buildDeck, days: 5, games: coarse, seed });
   const sim = createSimulator({ buildDeck, days: 5, games, seed });
   const rate = (s) => s.stalled / s.games;
-  const tooHard = (s) => rate(s) > TARGET.stall || s.mean > TARGET.mean;
+  const tooHard = (s) => rate(s) >= TARGET.stall || s.mean > TARGET.mean;
   const fmt = (s) => `mean ${s.mean.toFixed(2)}, mean+sd ${s.meanPlusSd.toFixed(2)}, stalled ${s.stalled}/${s.games}, deck ${s.total}`;
 
   const tried = new Map();
@@ -66,7 +66,7 @@ export async function balanceEmpire(name, { games = 2000, coarse = 300, seed = 1
   }
   const { s, level } = best;
   const counts = countsAt(level);
-  const ok = rate(s) <= TARGET.stall && Math.abs(s.mean - TARGET.mean) <= 0.15;
+  const ok = rate(s) < TARGET.stall && Math.abs(s.mean - TARGET.mean) <= 0.15;
   const summary = `mean + 1 SD of reshuffles before a win is ${s.meanPlusSd.toFixed(1)} (mean ${s.mean.toFixed(2)}), ${s.stalled} of ${s.games} stalled (continent measure: 5 days, no full days, seed ${seed}, 4 players)`;
   return { file, counts, summary, ok, level, s };
 }

@@ -7,16 +7,16 @@ export const meta = {
   title: 'Kyoto',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.72, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   higashiyama: [
     ['KIY', 'Kiyomizu-dera', 0.5, 2, 'am'],
-    ['SAN', 'Sannenzaka and Ninenzaka lanes', 0.5, 2],
+    ['SAN', 'Sannenzaka and Ninenzaka lanes', 0.5, 3],
     ['KOD', 'Kōdai-ji', 0.5, 3],
     ['YAS', 'Yasaka Shrine', 0.5, 3],
-    ['MAR', 'Maruyama Park', 0.5, 2],
+    ['MAR', 'Maruyama Park', 0.5, 3],
     ['CHI', 'Chion-in', 0.5, 3],
     ['SHO', 'Shōren-in', 0.5, 3],
     ['SAJ', 'Sanjūsangen-dō', 0.5, 3],
@@ -31,7 +31,7 @@ export const areas = {
     ['TEA', 'Tea ceremony', 0.5, 2],
   ],
   northernHigashiyama: [
-    ['GIN', 'Ginkaku-ji, the Silver Pavilion', 0.5, 2],
+    ['GIN', 'Ginkaku-ji, the Silver Pavilion', 0.5, 3],
     ['PHI', 'Philosopher\'s Path', 0.5, 2],
     ['NAN', 'Nanzen-ji and the aqueduct', 0.5, 2],
     ['EIK', 'Eikan-dō', 0.5, 2],
@@ -40,11 +40,11 @@ export const areas = {
   centralKyoto: [
     ['NIS', 'Nishiki Market', 0.5, 2],
     ['PON', 'Pontochō dinner', 0.5, 2, 'pm'],
-    ['NIJ', 'Nijō Castle', 0.5, 2],
-    ['IMP', 'Kyoto Imperial Palace', 0.5, 2],
+    ['NIJ', 'Nijō Castle', 0.5, 3],
+    ['IMP', 'Kyoto Imperial Palace', 0.5, 3],
     ['MAN', 'Kyoto International Manga Museum', 0.5, 2],
     ['TER', 'Teramachi arcade', 0.5, 2],
-    ['KAM', 'Kamogawa riverbank', 0.5, 2],
+    ['KAM', 'Kamogawa riverbank', 0.5, 3],
   ],
   stationArea: [
     ['FUS', 'Fushimi Inari\'s torii gates', 0.5, 2, 'am'],
@@ -62,12 +62,12 @@ export const areas = {
     ['KIT', 'Kitano Tenmangū', 0.5, 2],
   ],
   arashiyama: [
-    ['BAM', 'Arashiyama Bamboo Grove', 0.5, 2, 'am'],
+    ['BAM', 'Arashiyama Bamboo Grove', 0.5, 1, 'am'],
     ['TEN', 'Tenryū-ji', 0.5, 2],
     ['MON', 'Iwatayama Monkey Park', 0.5, 2],
-    ['TOG', 'Togetsukyō Bridge', 0.5, 2],
+    ['TOG', 'Togetsukyō Bridge', 0.5, 3],
     ['OKO', 'Ōkōchi Sansō villa', 0.5, 2],
-    ['HOZ', 'Hozugawa river boat', 0.5, 2],
+    ['HOZ', 'Hozugawa river boat', 0.5, 3],
   ],
   northernMountains: [
     ['KUR', 'Kurama to Kibune hike', 1, 2],
@@ -76,13 +76,13 @@ export const areas = {
     ['KOK', 'Kokedera, the Moss Temple', 0.5, 2],
   ],
   dayTrips: [
-    ['NAR', 'Nara\'s deer and Tōdai-ji', 1, 2],
-    ['UJI', 'Uji, green tea and Byōdō-in', 0.5, 2],
-    ['OSA', 'Osaka\'s Dōtonbori', 1, 2],
-    ['HIM', 'Himeji Castle', 1, 2],
-    ['AMA', 'Amanohashidate', 1, 2],
-    ['MIH', 'Miho Museum', 1, 2],
-    ['KIX', 'Kansai Airport', 0.5, 2],
+    ['NAR', 'Nara\'s deer and Tōdai-ji', 1, 3],
+    ['UJI', 'Uji, green tea and Byōdō-in', 0.5, 3],
+    ['OSA', 'Osaka\'s Dōtonbori', 1, 3],
+    ['HIM', 'Himeji Castle', 1, 3],
+    ['AMA', 'Amanohashidate', 1, 3],
+    ['MIH', 'Miho Museum', 1, 3],
+    ['KIX', 'Kansai Airport', 0.5, 3],
   ],
   transport: [
     ['$BUS', 'City bus', 0.5, 2],

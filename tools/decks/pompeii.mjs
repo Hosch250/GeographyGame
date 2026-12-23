@@ -11,8 +11,8 @@ export const meta = {
   className: 'PompeiiDeck',
   title: 'Pompeii',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.75, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 79,
 };
@@ -24,7 +24,7 @@ export const areas = {
     ['BAS', 'The Basilica', 0.5, 2],
     ['APO', 'Temple of Apollo', 0.5, 2],
     ['JUP', 'Temple of Jupiter', 0.5, 2],
-    ['MAC', 'The Macellum', 0.5, 2, 'am'],
+    ['MAC', 'The Macellum', 0.5, 1, 'am'],
     ['EUM', 'Building of Eumachia', 0.5, 2],
     ['MEN', 'The official weights', 0.5, 1, 'am'],
     ['FBA', 'Forum Baths', 0.5, 2, 'pm'],
@@ -67,7 +67,7 @@ export const areas = {
     ['DIN', 'Dinner in a garden dining room', 0.5, 1, 'pm'],
   ],
   amphitheatre: [
-    ['AMP', 'Games at the Amphitheatre', 1, 2],
+    ['AMP', 'Games at the Amphitheatre', 1, 1],
     ['PAL', 'The Great Palaestra', 0.5, 1],
     ['VIN', 'The vineyard by the amphitheatre', 0.5, 1],
     ['NOC', 'Porta Nocera tombs', 0.5, 2],

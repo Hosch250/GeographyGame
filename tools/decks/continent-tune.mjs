@@ -20,7 +20,7 @@ const DAYS = 5, PLAYERS = 4;
 const FLOOR = PLAYERS * 10 + 3 + 6;
 const small = (tiles) => tiles.reduce((a, t) => a + t.count, 0) < FLOOR;
 const rate = (s) => s.stalled / s.games;
-const tooHard = (s) => !s || rate(s) > TARGET.stall || s.mean > TARGET.mean;
+const tooHard = (s) => !s || rate(s) >= TARGET.stall || s.mean > TARGET.mean;
 const fmt = (s) => `mean ${s.mean.toFixed(2)}, mean+sd ${s.meanPlusSd.toFixed(2)}, stalled ${(100 * rate(s)).toFixed(1)}%`;
 const file = (name) => new URL(`../../GeographyGame.Games/Decks/${name}Deck.cs`, import.meta.url);
 
@@ -110,7 +110,7 @@ export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, dro
     if (!moved) break;
   }
   const s = best.s;
-  const ok = rate(s) <= TARGET.stall && Math.abs(s.mean - TARGET.mean) <= 0.15;
+  const ok = rate(s) < TARGET.stall && Math.abs(s.mean - TARGET.mean) <= 0.15;
   log(`  chosen level ${best.level}: ${fmt(s)}${ok ? '' : '  (OFF TARGET)'}`);
   if (!dryRun) {
     const src = readFileSync(file(name), 'utf8');
