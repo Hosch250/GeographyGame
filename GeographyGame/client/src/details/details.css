@@ -8,6 +8,8 @@
   border-radius: 50%; border: 1.5px solid #fff; background: #14243a; color: #fff; box-shadow: 0 0 0 1px rgba(20, 36, 58, .45);
   font: italic 800 14px/1 Georgia, "Times New Roman", serif; display: grid; place-items: center; cursor: pointer;
 }
+/* the game and the atlas set every button to font: inherit; the ⓘ keeps its own size, whatever the tile's */
+.gg .pd-info, .atlas .pd-info { font: italic 800 14px/1 Georgia, "Times New Roman", serif; }
 .pd-info:hover, .pd-info:focus-visible { background: var(--accent); border-color: var(--accent); color: var(--bg); outline: none; }
 .gg .tile.has-info .t-band { padding-right: 3.3em; }
 .gg .tile.sm.has-info .t-band { padding-right: 2.2em; }
