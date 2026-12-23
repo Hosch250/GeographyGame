@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'LewisAndClark',
   era: 'then',
   year: 1804,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.8; a game averages 29 rounds and 18.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.8 (mean 0.29); a game averages 29 rounds and 18.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

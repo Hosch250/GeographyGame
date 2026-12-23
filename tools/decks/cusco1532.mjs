@@ -9,7 +9,7 @@ export const meta = {
   title: 'Cusco',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.21, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1532,
 };
@@ -17,7 +17,7 @@ export const meta = {
 export const areas = {
   coricancha: [
     ['CRC', 'The Coricancha', 0.5, 4], ['GLD', 'Gold-covered walls', 0.5, 4], ['GGD', 'The golden garden', 0.5, 4],
-    ['MOO', 'The Moon chapel', 0.5, 4], ['PRS', 'The high priest', 0.5, 3, 'am'],
+    ['MOO', 'The Moon chapel', 0.5, 3], ['PRS', 'The high priest', 0.5, 3, 'am'],
   ],
   plaza: [
     ['HKP', 'Huacaypata', 0.5, 4], ['CSP', 'Cusipata', 0.5, 4], ['USN', 'The ushnu', 0.5, 4],
@@ -33,18 +33,18 @@ export const areas = {
   ],
   neighbourhoods: [
     ['HRN', 'Hanan Cusco', 0.5, 4], ['HUR', 'Hurin Cusco', 0.5, 4], ['STR', 'Stone streets and water channels', 0.5, 4],
-    ['MKT', 'The market', 0.5, 3, 'am'], ['ATH', 'Atahualpa\'s generals', 0.5, 4], ['HSC', 'Huáscar\'s supporters', 0.5, 4],
+    ['MKT', 'The market', 0.5, 4, 'am'], ['ATH', 'Atahualpa\'s generals', 0.5, 4], ['HSC', 'Huáscar\'s supporters', 0.5, 4],
   ],
   shrines: [
-    ['QNK', 'Q\'enqo', 0.5, 3], ['TMB', 'Tambomachay', 0.5, 3], ['PKP', 'Puka Pukara', 0.5, 3],
-    ['CQS', 'The ceque lines', 0.5, 3], ['HCA', 'A huaca offering', 0.5, 3],
+    ['QNK', 'Q\'enqo', 0.5, 4], ['TMB', 'Tambomachay', 0.5, 4], ['PKP', 'Puka Pukara', 0.5, 4],
+    ['CQS', 'The ceque lines', 0.5, 4], ['HCA', 'A huaca offering', 0.5, 4],
   ],
   dayTrips: [
-    ['PSC', 'Písac', 1, 3], ['OLL', 'Ollantaytambo', 1, 3], ['MRY', 'Moray', 1, 3], ['MRS', 'The Maras salt pans', 1, 3],
-    ['TPN', 'Tipón', 1, 3], ['PKL', 'Pikillacta', 1, 3], ['CHN', 'Chinchero', 1, 3], ['QSW', 'Q\'eswachaka bridge', 1, 3],
+    ['PSC', 'Písac', 1, 4], ['OLL', 'Ollantaytambo', 1, 4], ['MRY', 'Moray', 1, 4], ['MRS', 'The Maras salt pans', 1, 4],
+    ['TPN', 'Tipón', 1, 3], ['PKL', 'Pikillacta', 1, 2], ['CHN', 'Chinchero', 1, 4], ['QSW', 'Q\'eswachaka bridge', 1, 3],
   ],
   transport: [
-    ['$QNN', 'The Qhapaq Ñan', 0.5, 3], ['$CHQ', 'A chasqui runner', 0.5, 3], ['$LTR', 'A litter', 0.5, 4],
+    ['$QNN', 'The Qhapaq Ñan', 0.5, 4], ['$CHQ', 'A chasqui runner', 0.5, 4], ['$LTR', 'A litter', 0.5, 4],
   ],
 };
 

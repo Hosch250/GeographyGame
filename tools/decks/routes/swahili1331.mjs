@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'SwahiliCoast',
   era: 'then',
   year: 1331,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.9; a game averages 30 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.9 (mean 0.32); a game averages 30 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

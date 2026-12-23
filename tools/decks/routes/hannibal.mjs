@@ -15,7 +15,7 @@ export const meta = {
   // the past: register.mjs gives it its TileSet and registry row but leaves the Grand Tour tree and the client alone
   era: 'then',
   year: -218,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.3; a game averages 21 rounds and 6.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.3 (mean 0.05); a game averages 21 rounds and 6.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 // the army camps every night; the summit camp is on day 4, the finish at the Trebia on day 6

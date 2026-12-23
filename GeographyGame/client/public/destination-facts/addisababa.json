@@ -272,15 +272,6 @@
         38.855
       ]
     },
-    "WEN": {
-      "name": "Wenchi crater lake",
-      "icon": "🏞️",
-      "blurb": "A crater lake surrounded by forest, explored by horseback and rowing boat to an island monastery.",
-      "at": [
-        8.78,
-        37.91
-      ]
-    },
     "MEN": {
       "name": "Menagesha forest",
       "icon": "🌳",
@@ -288,6 +279,15 @@
       "at": [
         8.96,
         38.56
+      ]
+    },
+    "WEN": {
+      "name": "Wenchi crater lake",
+      "icon": "🏞️",
+      "blurb": "A crater lake surrounded by forest, explored by horseback and rowing boat to an island monastery.",
+      "at": [
+        8.78,
+        37.91
       ]
     },
     "TIY": {
@@ -471,6 +471,11 @@
       "name": "Domestic flight",
       "icon": "🛫",
       "blurb": "Ethiopian Airlines' domestic network links the capital to the historic north in an hour."
+    },
+    "$CAR": {
+      "name": "Car and driver from Addis",
+      "icon": "🚙",
+      "blurb": "A hired car and driver from the hotel, the usual way to the monasteries, crater lakes and parks within a few hours of Addis."
     }
   }
 }

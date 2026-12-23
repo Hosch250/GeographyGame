@@ -9,7 +9,7 @@ export const meta = {
   title: 'Boston',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.18, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1775,
 };
@@ -21,14 +21,14 @@ export const areas = {
   ],
   northEnd: [
     ['ONC', 'The Old North Church', 0.5, 4], ['LNT', 'Two lanterns in the steeple', 0.5, 4, 'pm'], ['REV', 'Paul Revere\'s house', 0.5, 4],
-    ['SLV', 'Revere\'s silver shop', 0.5, 4], ['CPH', 'Copp\'s Hill', 0.5, 4],
+    ['SLV', 'Revere\'s silver shop', 0.5, 4], ['CPH', 'Copp\'s Hill', 0.5, 3],
   ],
   wharves: [
     ['LWF', 'Long Wharf', 0.5, 4], ['GRF', 'Griffin\'s Wharf', 0.5, 4], ['TEA', 'Where the tea was dumped', 0.5, 4],
     ['RPW', 'The ropewalks', 0.5, 4], ['WAR', 'British warships', 0.5, 4],
   ],
   common: [
-    ['CMN', 'Boston Common', 0.5, 4], ['RDC', 'Redcoat camp', 0.5, 3, 'am'], ['GRY', 'The Granary Burying Ground', 0.5, 4],
+    ['CMN', 'Boston Common', 0.5, 4], ['RDC', 'Redcoat camp', 0.5, 4, 'am'], ['GRY', 'The Granary Burying Ground', 0.5, 4],
     ['KCH', 'King\'s Chapel', 0.5, 4], ['OSM', 'Old South Meeting House', 0.5, 4], ['LTR', 'The Liberty Tree', 0.5, 4],
   ],
   beaconHill: [
@@ -37,14 +37,14 @@ export const areas = {
   ],
   people: [
     ['SAD', 'Samuel Adams', 0.5, 4], ['JWR', 'Dr Joseph Warren', 0.5, 4], ['PHW', 'Phillis Wheatley\'s poems', 0.5, 4],
-    ['SOL', 'Sons of Liberty meeting', 0.5, 3, 'pm'], ['CRR', 'A Committee of Correspondence letter', 0.5, 4], ['DAW', 'William Dawes', 0.5, 4],
+    ['SOL', 'Sons of Liberty meeting', 0.5, 4, 'pm'], ['CRR', 'A Committee of Correspondence letter', 0.5, 4], ['DAW', 'William Dawes', 0.5, 4],
   ],
   dayTrips: [
-    ['LEX', 'Lexington Green', 1, 3], ['CON', 'Concord\'s North Bridge', 1, 3], ['BNK', 'Bunker Hill', 1, 3], ['CAM', 'Cambridge and Harvard', 1, 3],
-    ['CHL', 'Charlestown', 1, 3], ['DOR', 'Dorchester Heights', 1, 3], ['MDF', 'Medford', 1, 3], ['SLM', 'Salem', 1, 3],
+    ['LEX', 'Lexington Green', 1, 4], ['CON', 'Concord\'s North Bridge', 1, 4], ['BNK', 'Bunker Hill', 1, 4], ['CAM', 'Cambridge and Harvard', 1, 4],
+    ['CHL', 'Charlestown', 1, 4], ['DOR', 'Dorchester Heights', 1, 4], ['MDF', 'Medford', 1, 2], ['SLM', 'Salem', 1, 4],
   ],
   transport: [
-    ['$ROW', 'A rowboat across the Charles', 0.5, 3], ['$HRS', 'A horse', 0.5, 4], ['$STG', 'A stagecoach', 0.5, 3],
+    ['$ROW', 'A rowboat across the Charles', 0.5, 4], ['$HRS', 'A horse', 0.5, 4], ['$STG', 'A stagecoach', 0.5, 4],
   ],
 };
 

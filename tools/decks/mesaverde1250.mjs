@@ -10,8 +10,8 @@ export const meta = {
   className: 'MesaVerde1250Deck',
   title: 'Mesa Verde',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.19, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1250,
 };
@@ -19,19 +19,19 @@ export const meta = {
 export const areas = {
   cliffPalace: [
     ['CLP', 'Cliff Palace', 0.5, 3], ['TWR', 'The square tower', 0.5, 3], ['KIV', 'A kiva', 0.5, 3],
-    ['TOE', 'Toeholds up the cliff', 0.5, 3, 'am'], ['PLZ', 'The alcove plaza', 0.5, 3],
+    ['TOE', 'Toeholds up the cliff', 0.5, 2, 'am'], ['PLZ', 'The alcove plaza', 0.5, 3],
   ],
   balcony: [
     ['BLC', 'Balcony House', 0.5, 3], ['TNL', 'The crawl tunnel', 0.5, 3], ['LDR', 'The long ladder', 0.5, 3],
-    ['SPR', 'The spring at the back', 0.5, 3], ['VEW', 'Views over Soda Canyon', 0.5, 3, 'pm'],
+    ['SPR', 'The spring at the back', 0.5, 3], ['VEW', 'Views over Soda Canyon', 0.5, 2, 'pm'],
   ],
   spruceTree: [
-    ['SPT', 'Spruce Tree House', 0.5, 3], ['RFK', 'A roofed kiva', 0.5, 3], ['GRN', 'Grinding corn', 0.5, 3, 'am'],
+    ['SPT', 'Spruce Tree House', 0.5, 3], ['RFK', 'A roofed kiva', 0.5, 3], ['GRN', 'Grinding corn', 0.5, 2, 'am'],
     ['PTT', 'Black-on-white pottery', 0.5, 3], ['TRK', 'Turkey pens', 0.5, 3],
   ],
   mesaTop: [
     ['FRM', 'Maize, beans and squash', 0.5, 3], ['CHK', 'Check dams', 0.5, 3], ['RSV', 'Morefield reservoir', 0.5, 3],
-    ['SUN', 'Sun Temple', 0.5, 3], ['FPT', 'Far View pueblo', 0.5, 3], ['PTH', 'Mesa-top paths', 0.5, 3],
+    ['SUN', 'Sun Temple', 0.5, 3], ['FPT', 'Far View pueblo', 0.5, 1], ['PTH', 'Mesa-top paths', 0.5, 2],
   ],
   canyons: [
     ['SQT', 'Square Tower House', 0.5, 3], ['LNG', 'Long House', 0.5, 3], ['STE', 'Step House', 0.5, 3],
@@ -39,14 +39,14 @@ export const areas = {
   ],
   life: [
     ['WEV', 'Weaving turkey-feather blankets', 0.5, 3], ['YUC', 'Yucca sandals', 0.5, 3], ['DNC', 'A kiva ceremony', 0.5, 2, 'pm'],
-    ['STR', 'Stories by the fire', 0.5, 2, 'pm'], ['DRT', 'The drought years', 0.5, 3], ['HNT', 'Deer hunting', 0.5, 2, 'am'],
+    ['STR', 'Stories by the fire', 0.5, 4, 'pm'], ['DRT', 'The drought years', 0.5, 3], ['HNT', 'Deer hunting', 0.5, 3, 'am'],
   ],
   dayTrips: [
-    ['SND', 'Sand Canyon pueblo', 1, 3], ['YLJ', 'Yellow Jacket', 1, 3], ['HVN', 'Hovenweep towers', 1, 3], ['LWY', 'Lowry pueblo', 1, 3],
-    ['MCN', 'The Montezuma Valley', 1, 3], ['UTE', 'Ute Mountain', 1, 3], ['CHC', 'The road to Chaco', 1, 3], ['AZT', 'Aztec ruins', 1, 3],
+    ['SND', 'Sand Canyon pueblo', 1, 2], ['YLJ', 'Yellow Jacket', 1, 1], ['HVN', 'Hovenweep towers', 1, 2], ['LWY', 'Lowry pueblo', 1, 2],
+    ['MCN', 'The Montezuma Valley', 1, 2], ['UTE', 'Ute Mountain', 1, 2], ['CHC', 'The road to Chaco', 1, 2], ['AZT', 'Aztec ruins', 1, 2],
   ],
   transport: [
-    ['$TRL', 'A canyon trail', 0.5, 3], ['$LDR', 'Ladders and handholds', 0.5, 3], ['$RUN', 'A runner', 0.5, 3],
+    ['$TRL', 'A canyon trail', 0.5, 2], ['$LDR', 'Ladders and handholds', 0.5, 3], ['$RUN', 'A runner', 0.5, 3],
   ],
 };
 

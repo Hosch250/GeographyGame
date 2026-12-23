@@ -9,19 +9,19 @@ export const meta = {
   title: 'Alexandria',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.23, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: -200,
 };
 
 export const areas = {
   pharos: [
-    ['PHR', 'The Pharos lighthouse', 0.5, 3], ['FIR', 'The beacon at night', 0.5, 3, 'pm'], ['HPT', 'The Heptastadion causeway', 0.5, 3],
-    ['ISL', 'Pharos island', 0.5, 3], ['ISS', 'The temple of Isis Pharia', 0.5, 3],
+    ['PHR', 'The Pharos lighthouse', 0.5, 4], ['FIR', 'The beacon at night', 0.5, 4, 'pm'], ['HPT', 'The Heptastadion causeway', 0.5, 4],
+    ['ISL', 'Pharos island', 0.5, 4], ['ISS', 'The temple of Isis Pharia', 0.5, 4],
   ],
   harbours: [
-    ['GRH', 'The Great Harbour', 0.5, 4], ['EUN', 'The Eunostos harbour', 0.5, 4], ['GRN', 'Grain ships for Rome and Rhodes', 0.5, 3, 'am'],
-    ['EMP', 'The Emporion', 0.5, 3, 'am'], ['ANT', 'Antirhodos island palace', 0.5, 4], ['CUS', 'Customs searching for books', 0.5, 4],
+    ['GRH', 'The Great Harbour', 0.5, 4], ['EUN', 'The Eunostos harbour', 0.5, 4], ['GRN', 'Grain ships for Rome and Rhodes', 0.5, 4, 'am'],
+    ['EMP', 'The Emporion', 0.5, 4, 'am'], ['ANT', 'Antirhodos island palace', 0.5, 3], ['CUS', 'Customs searching for books', 0.5, 4],
   ],
   brucheion: [
     ['LIB', 'The Library', 0.5, 4], ['MUS', 'The Museum', 0.5, 4], ['ERA', 'Eratosthenes, the librarian', 0.5, 4],
@@ -40,11 +40,11 @@ export const areas = {
     ['MRT', 'Lake Mareotis harbour', 0.5, 4], ['PPY', 'Papyrus workshops', 0.5, 4], ['GLS', 'Glassmakers', 0.5, 4],
   ],
   dayTrips: [
-    ['CNO', 'Canopus', 1, 3], ['ABQ', 'Abukir', 1, 3], ['TPS', 'Taposiris Magna', 1, 3], ['NCR', 'Naukratis', 1, 3],
-    ['SAI', 'Sais', 1, 3], ['MEM', 'Memphis', 1, 3], ['WNT', 'Wine estates of Mareotis', 1, 3], ['ELU', 'Eleusis by the sea', 1, 3],
+    ['CNO', 'Canopus', 1, 4], ['ABQ', 'Abukir', 1, 4], ['TPS', 'Taposiris Magna', 1, 4], ['NCR', 'Naukratis', 1, 3],
+    ['SAI', 'Sais', 1, 4], ['MEM', 'Memphis', 1, 4], ['WNT', 'Wine estates of Mareotis', 1, 3], ['ELU', 'Eleusis by the sea', 1, 4],
   ],
   transport: [
-    ['$CNL', 'The canal to Canopus', 0.5, 3], ['$SHP', 'A Nile ship', 0.5, 3], ['$CRT', 'A cart', 0.5, 4],
+    ['$CNL', 'The canal to Canopus', 0.5, 4], ['$SHP', 'A Nile ship', 0.5, 4], ['$CRT', 'A cart', 0.5, 4],
   ],
 };
 

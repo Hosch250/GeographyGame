@@ -7,35 +7,35 @@ export const meta = {
   title: 'Melbourne',
   tripDays: 8,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.58, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   cbd: [
-    ['FED', 'Federation Square', 0.5, 2],
-    ['FLI', 'Flinders Street Station', 0.5, 2],
+    ['FED', 'Federation Square', 0.5, 3],
+    ['FLI', 'Flinders Street Station', 0.5, 3],
     ['HOS', 'Hosier Lane street art', 0.5, 2],
     ['DEG', 'Degraves Street coffee', 0.5, 2, 'am'],
     ['LAN', 'Laneways and arcades walk', 0.5, 2],
     ['ROY', 'Royal Arcade', 0.5, 2],
     ['SLV', 'State Library Victoria', 0.5, 2],
-    ['OGL', 'Old Melbourne Gaol', 0.5, 2],
+    ['OGL', 'Old Melbourne Gaol', 0.5, 3],
     ['QVM', 'Queen Victoria Market', 0.5, 2, 'am'],
     ['QVN', 'Queen Victoria night market', 0.5, 2, 'pm'],
     ['CHI', 'Chinatown dumplings', 0.5, 2],
-    ['ROO', 'Rooftop bar', 0.5, 2, 'pm'],
+    ['ROO', 'Rooftop bar', 0.5, 3, 'pm'],
     ['ACM', 'ACMI screen museum', 0.5, 2],
-    ['EUR', 'Melbourne Skydeck', 0.5, 2],
+    ['EUR', 'Melbourne Skydeck', 0.5, 3],
   ],
   southbankAndTheArts: [
     ['NGV', 'NGV International', 0.5, 2],
-    ['ART', 'Arts Centre performance', 0.5, 1, 'pm'],
-    ['CRN', 'Crown casino fire show', 0.5, 1, 'pm'],
+    ['ART', 'Arts Centre performance', 0.5, 2, 'pm'],
+    ['CRN', 'Crown casino fire show', 0.5, 2, 'pm'],
     ['YAR', 'Yarra River cruise', 0.5, 2],
   ],
   parksAndSport: [
     ['MCG', 'MCG and the sports museum', 0.5, 2],
-    ['AFL', 'AFL footy at the MCG', 0.5, 1, 'pm'],
+    ['AFL', 'AFL footy at the MCG', 0.5, 2, 'pm'],
     ['TEN', 'Rod Laver Arena tennis', 0.5, 2],
     ['BOT', 'Royal Botanic Gardens', 0.5, 2],
     ['SHR', 'Shrine of Remembrance', 0.5, 2],
@@ -50,38 +50,56 @@ export const areas = {
     ['MUS', 'Melbourne Museum', 0.5, 2],
     ['REB', 'Royal Exhibition Building', 0.5, 2],
     ['RIC', 'Richmond\'s Victoria Street pho', 0.5, 2],
-    ['PRA', 'Prahran Market', 0.5, 1, 'am'],
+    ['PRA', 'Prahran Market', 0.5, 2, 'am'],
     ['CHA', 'Chapel Street', 0.5, 2],
-    ['BRU', 'Brunch in Fitzroy', 0.5, 1, 'am'],
+    ['BRU', 'Brunch in Fitzroy', 0.5, 2, 'am'],
   ],
   bayside: [
     ['STK', 'St Kilda pier penguins', 0.5, 2, 'pm'],
-    ['LUN', 'Luna Park', 0.5, 1],
+    ['LUN', 'Luna Park', 0.5, 2],
     ['ACL', 'Acland Street cake shops', 0.5, 2],
-    ['BRI', 'Brighton bathing boxes', 0.5, 1],
+    ['BRI', 'Brighton bathing boxes', 0.5, 2],
     ['WIL', 'Williamstown', 0.5, 2],
   ],
-  dayTrips: [
-    ['GOR', 'Great Ocean Road', 1, 2],
-    ['APO', 'Twelve Apostles', 1, 2],
-    ['PHI', 'Phillip Island penguin parade', 1, 2],
+  greatOceanRoad: [
+    ['GOR', 'Great Ocean Road', 1, 3],
+    ['APO', 'Twelve Apostles', 1, 3],
+  ],
+  phillipIsland: [
+    ['PHI', 'Phillip Island penguin parade', 1, 3],
+  ],
+  yarraValley: [
     ['YVA', 'Yarra Valley wineries', 1, 2],
     ['HEA', 'Healesville Sanctuary', 1, 2],
-    ['DAN', 'Dandenong Ranges', 1, 2],
-    ['PUF', 'Puffing Billy steam train', 0.5, 2],
-    ['MOR', 'Mornington Peninsula hot springs', 1, 2],
+  ],
+  dandenongs: [
+    ['DAN', 'Dandenong Ranges', 1, 3],
+    ['PUF', 'Puffing Billy steam train', 0.5, 3],
+  ],
+  mornington: [
+    ['MOR', 'Mornington Peninsula hot springs', 1, 3],
+  ],
+  wilsonsProm: [
     ['WIS', 'Wilsons Promontory', 1, 2],
-    ['GRM', 'The Grampians', 1, 2],
-    ['BAL', 'Ballarat\'s Sovereign Hill', 1, 2],
-    ['HAN', 'Hanging Rock', 0.5, 2],
-    ['MEL', 'Tullamarine Airport', 0.5, 2],
+  ],
+  grampians: [
+    ['GRM', 'The Grampians', 1, 3],
+  ],
+  ballarat: [
+    ['BAL', 'Ballarat\'s Sovereign Hill', 1, 3],
+  ],
+  hangingRock: [
+    ['HAN', 'Hanging Rock', 0.5, 3],
+  ],
+  tullamarine: [
+    ['MEL', 'Tullamarine Airport', 0.5, 3],
   ],
   transport: [
     ['$TRM', 'Free tram zone', 0.5, 2],
     ['$CCT', 'City Circle tram', 0.5, 2],
     ['$VLN', 'V/Line train', 0.5, 2],
-    ['$FER', 'Ferry to Williamstown', 0.5, 1],
-    ['$SKB', 'SkyBus', 0.5, 1],
+    ['$FER', 'Ferry to Williamstown', 0.5, 2],
+    ['$SKB', 'SkyBus', 0.5, 2],
   ],
 };
 

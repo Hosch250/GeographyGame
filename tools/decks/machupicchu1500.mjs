@@ -8,43 +8,43 @@ export const meta = {
   className: 'MachuPicchu1500Deck',
   title: 'Machu Picchu',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.6 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.2 (mean 0.18, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1500,
 };
 
 export const areas = {
   sacred: [
-    ['TSN', 'The Temple of the Sun', 0.5, 4], ['SOL', 'The June solstice window', 0.5, 3, 'am'], ['INT', 'The Intihuatana', 0.5, 4],
-    ['TRW', 'The Temple of the Three Windows', 0.5, 4], ['MTP', 'The Main Temple', 0.5, 4], ['CDR', 'The Temple of the Condor', 0.5, 4],
+    ['TSN', 'The Temple of the Sun', 0.5, 3], ['SOL', 'The June solstice window', 0.5, 2, 'am'], ['INT', 'The Intihuatana', 0.5, 3],
+    ['TRW', 'The Temple of the Three Windows', 0.5, 3], ['MTP', 'The Main Temple', 0.5, 3], ['CDR', 'The Temple of the Condor', 0.5, 3],
   ],
   royal: [
-    ['RYL', 'The royal residence', 0.5, 4], ['PCH', 'Pachacuti\'s court', 0.5, 4], ['BTH', 'The royal bath', 0.5, 4],
-    ['FNT', 'The sixteen fountains', 0.5, 4], ['FST', 'A royal feast', 0.5, 4, 'pm'],
+    ['RYL', 'The royal residence', 0.5, 3], ['PCH', 'Pachacuti\'s court', 0.5, 3], ['BTH', 'The royal bath', 0.5, 3],
+    ['FNT', 'The sixteen fountains', 0.5, 3], ['FST', 'A royal feast', 0.5, 3, 'pm'],
   ],
   terraces: [
-    ['AGR', 'The agricultural terraces', 0.5, 4], ['MAZ', 'Maize and potatoes', 0.5, 4], ['STR', 'Storehouses', 0.5, 4],
-    ['GRD', 'The guardhouse', 0.5, 4, 'am'], ['FNR', 'The funerary rock', 0.5, 4],
+    ['AGR', 'The agricultural terraces', 0.5, 3], ['MAZ', 'Maize and potatoes', 0.5, 3], ['STR', 'Storehouses', 0.5, 3],
+    ['GRD', 'The guardhouse', 0.5, 3, 'am'], ['FNR', 'The funerary rock', 0.5, 3],
   ],
   plaza: [
-    ['PLZ', 'The main plaza', 0.5, 4], ['LLM', 'Llamas grazing', 0.5, 4], ['SCR', 'The Sacred Rock', 0.5, 4],
-    ['QYC', 'Quechua music', 0.5, 4, 'pm'], ['CHC', 'Chicha', 0.5, 4, 'pm'],
+    ['PLZ', 'The main plaza', 0.5, 3], ['LLM', 'Llamas grazing', 0.5, 3], ['SCR', 'The Sacred Rock', 0.5, 3],
+    ['QYC', 'Quechua music', 0.5, 3, 'pm'], ['CHC', 'Chicha', 0.5, 3, 'pm'],
   ],
   workers: [
-    ['WKS', 'The workers\' quarter', 0.5, 4], ['QRY', 'The quarry', 0.5, 4], ['MSN', 'Inca stonemasons', 0.5, 4],
-    ['WEV', 'Weavers of the aclla', 0.5, 4], ['MRT', 'Mortars in the stone', 0.5, 4],
+    ['WKS', 'The workers\' quarter', 0.5, 3], ['QRY', 'The quarry', 0.5, 3], ['MSN', 'Inca stonemasons', 0.5, 3],
+    ['WEV', 'Weavers of the aclla', 0.5, 3], ['MRT', 'Mortars in the stone', 0.5, 3],
   ],
   peaks: [
-    ['HNP', 'Huayna Picchu', 0.5, 3, 'am'], ['MOT', 'The Temple of the Moon cave', 0.5, 4], ['MPM', 'Machu Picchu mountain', 0.5, 4],
-    ['INB', 'The Inca bridge', 0.5, 4], ['SNG', 'The Sun Gate', 0.5, 4], ['CLD', 'Clouds over the peaks', 0.5, 3, 'pm'],
+    ['HNP', 'Huayna Picchu', 0.5, 2, 'am'], ['MOT', 'The Temple of the Moon cave', 0.5, 3], ['MPM', 'Machu Picchu mountain', 0.5, 3],
+    ['INB', 'The Inca bridge', 0.5, 3], ['SNG', 'The Sun Gate', 0.5, 3], ['CLD', 'Clouds over the peaks', 0.5, 2, 'pm'],
   ],
   dayTrips: [
     ['URB', 'The Urubamba river', 1, 3], ['WIN', 'Wiñay Wayna', 1, 3], ['LLC', 'Llactapata', 1, 3], ['OLL', 'Ollantaytambo', 1, 3],
     ['VTC', 'Vitcos', 1, 3], ['PTL', 'Patallacta', 1, 3], ['CHQ', 'Choquequirao', 1, 3], ['SLK', 'Salkantay\'s glaciers', 1, 3],
   ],
   transport: [
-    ['$TRL', 'The Inca trail', 0.5, 4], ['$CHQ', 'A chasqui runner', 0.5, 3], ['$LTR', 'The royal litter', 0.5, 3],
+    ['$TRL', 'The Inca trail', 0.5, 3], ['$CHQ', 'A chasqui runner', 0.5, 3], ['$LTR', 'The royal litter', 0.5, 1],
   ],
 };
 

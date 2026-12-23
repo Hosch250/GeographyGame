@@ -9,7 +9,7 @@ export const meta = {
   title: 'Chan Chan',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.27, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1450,
 };
@@ -17,35 +17,35 @@ export const meta = {
 export const areas = {
   tschudi: [
     ['TSC', 'The Nik An compound', 0.5, 4], ['FRZ', 'Fish and bird friezes', 0.5, 4], ['AUD', 'The audience courts', 0.5, 4, 'am'],
-    ['WCH', 'The wachaque sunken pond', 0.5, 4], ['BRL', 'The royal burial platform', 0.5, 4],
+    ['WCH', 'The wachaque sunken pond', 0.5, 4], ['BRL', 'The royal burial platform', 0.5, 2],
   ],
   rivero: [
     ['RVR', 'The Rivero compound', 0.5, 4], ['STR', 'Storerooms', 0.5, 4], ['WAL', 'Nine-metre adobe walls', 0.5, 4],
     ['KNG', 'The Chimú king Minchancaman', 0.5, 4], ['OFR', 'Spondylus shell offerings', 0.5, 4],
   ],
   barrios: [
-    ['BRR', 'Artisans\' barrios', 0.5, 4], ['MTL', 'Metalworkers', 0.5, 4], ['GLD', 'Gold and silver beakers', 0.5, 4],
+    ['BRR', 'Artisans\' barrios', 0.5, 4], ['MTL', 'Metalworkers', 0.5, 4], ['GLD', 'Gold and silver beakers', 0.5, 3],
     ['TXT', 'Cotton weavers', 0.5, 4], ['FTH', 'Featherwork', 0.5, 4], ['PTT', 'Black pottery', 0.5, 4, 'am'],
   ],
   huacas: [
     ['DRG', 'Huaca del Dragón', 0.5, 4], ['ESM', 'Huaca Esmeralda', 0.5, 4], ['RNB', 'The rainbow frieze', 0.5, 4],
-    ['MON', 'Moon worship', 0.5, 3, 'pm'], ['TKY', 'Huaca Takaynamo', 0.5, 4],
+    ['MON', 'Moon worship', 0.5, 4, 'pm'], ['TKY', 'Huaca Takaynamo', 0.5, 4],
   ],
   coast: [
-    ['BCH', 'The beach', 0.5, 4], ['CBL', 'Caballitos de totora reed boats', 0.5, 3, 'am'], ['FSH', 'Fishermen\'s catch', 0.5, 4],
-    ['GUA', 'Guano islands', 0.5, 4], ['SNS', 'Sunset over the Pacific', 0.5, 3, 'pm'], ['TOT', 'Totora reed beds', 0.5, 4],
+    ['BCH', 'The beach', 0.5, 4], ['CBL', 'Caballitos de totora reed boats', 0.5, 4, 'am'], ['FSH', 'Fishermen\'s catch', 0.5, 4],
+    ['GUA', 'Guano islands', 0.5, 4], ['SNS', 'Sunset over the Pacific', 0.5, 4, 'pm'], ['TOT', 'Totora reed beds', 0.5, 4],
   ],
   fields: [
     ['CNL', 'The irrigation canals', 0.5, 4], ['FLD', 'Maize and cotton fields', 0.5, 4], ['WCQ', 'Sunken gardens', 0.5, 4],
-    ['CHC', 'Chicha brewing', 0.5, 3, 'pm'], ['MKT', 'The market', 0.5, 3, 'am'],
+    ['CHC', 'Chicha brewing', 0.5, 4, 'pm'], ['MKT', 'The market', 0.5, 4, 'am'],
   ],
   dayTrips: [
-    ['SOL', 'Huaca del Sol', 1, 3], ['LUN', 'Huaca de la Luna', 1, 3], ['CAO', 'El Brujo', 1, 3], ['LMB', 'Lambayeque\'s pyramids', 1, 3],
-    ['CNT', 'The Intervalley Canal', 1, 3], ['FRT', 'The Paramonga fortress', 1, 3], ['SRR', 'The Moche valley', 1, 3],
-    ['DST', 'The desert road', 1, 3],
+    ['SOL', 'Huaca del Sol', 1, 4], ['LUN', 'Huaca de la Luna', 1, 4], ['CAO', 'El Brujo', 1, 4], ['LMB', 'Lambayeque\'s pyramids', 1, 4],
+    ['CNT', 'The Intervalley Canal', 1, 4], ['FRT', 'The Paramonga fortress', 1, 4], ['SRR', 'The Moche valley', 1, 4],
+    ['DST', 'The desert road', 1, 4],
   ],
   transport: [
-    ['$BLS', 'A balsa raft', 0.5, 3], ['$LLM', 'A llama caravan', 0.5, 3], ['$LTR', 'A litter', 0.5, 4],
+    ['$BLS', 'A balsa raft', 0.5, 4], ['$LLM', 'A llama caravan', 0.5, 4], ['$LTR', 'A litter', 0.5, 4],
   ],
 };
 

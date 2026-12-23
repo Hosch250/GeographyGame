@@ -9,22 +9,22 @@ export const meta = {
   title: 'Baghdad',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.2 (mean 0.18, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 800,
 };
 
 export const areas = {
   roundCity: [
-    ['GDM', 'The Green Dome palace', 0.5, 4], ['MSQ', 'The great mosque of al-Mansur', 0.5, 4], ['KHR', 'The Khurasan gate', 0.5, 3],
-    ['KUF', 'The Kufa gate', 0.5, 4], ['WAL', 'The double walls', 0.5, 4], ['AUD', 'An audience with Harun al-Rashid', 0.5, 4, 'am'],
+    ['GDM', 'The Green Dome palace', 0.5, 2], ['MSQ', 'The great mosque of al-Mansur', 0.5, 4], ['KHR', 'The Khurasan gate', 0.5, 4],
+    ['KUF', 'The Kufa gate', 0.5, 4], ['WAL', 'The double walls', 0.5, 3], ['AUD', 'An audience with Harun al-Rashid', 0.5, 4, 'am'],
   ],
   scholars: [
     ['KHZ', 'The caliph\'s library', 0.5, 4], ['TRN', 'Translators of Greek', 0.5, 4], ['PPR', 'The paper mills', 0.5, 4],
     ['MTH', 'The astronomers and mathematicians', 0.5, 4], ['WRK', 'The booksellers\' street', 0.5, 4], ['MED', 'A hospital', 0.5, 4],
   ],
   karkh: [
-    ['KRK', 'The Karkh market', 0.5, 4, 'am'], ['SPC', 'Spice merchants', 0.5, 4], ['SLK', 'Silk from China', 0.5, 4],
+    ['KRK', 'The Karkh market', 0.5, 3, 'am'], ['SPC', 'Spice merchants', 0.5, 4], ['SLK', 'Silk from China', 0.5, 4],
     ['BNK', 'Money changers', 0.5, 4], ['PFM', 'Perfumers', 0.5, 4], ['BAK', 'Bakers\' ovens', 0.5, 4],
   ],
   tigris: [
@@ -32,19 +32,19 @@ export const areas = {
     ['RSF', 'Rusafa', 0.5, 4], ['QSR', 'The Khuld palace', 0.5, 4],
   ],
   pleasures: [
-    ['MSC', 'Musicians at court', 0.5, 3, 'pm'], ['POE', 'Abu Nuwas reciting', 0.5, 3, 'pm'], ['CHS', 'A game of chess', 0.5, 4],
-    ['HMM', 'A hammam', 0.5, 4], ['PLO', 'Polo on the maidan', 0.5, 4], ['STY', 'Storytellers of the Thousand and One Nights', 0.5, 3, 'pm'],
+    ['MSC', 'Musicians at court', 0.5, 4, 'pm'], ['POE', 'Abu Nuwas reciting', 0.5, 4, 'pm'], ['CHS', 'A game of chess', 0.5, 4],
+    ['HMM', 'A hammam', 0.5, 4], ['PLO', 'Polo on the maidan', 0.5, 4], ['STY', 'Storytellers of the Thousand and One Nights', 0.5, 4, 'pm'],
   ],
   harbiyya: [
     ['HRB', 'The Harbiyya quarter', 0.5, 4], ['QRY', 'The Quraysh cemetery', 0.5, 4], ['BRM', 'The Barmakid palaces', 0.5, 4],
     ['GRD', 'Palace gardens', 0.5, 4], ['CNL', 'The Sarat canal', 0.5, 4],
   ],
   dayTrips: [
-    ['CTS', 'Ctesiphon\'s arch', 1, 3], ['KFA', 'Kufa', 1, 3], ['RQA', 'Raqqa, the summer court', 1, 3], ['BAB', 'The ruins of Babylon', 1, 3],
-    ['KRB', 'Karbala', 1, 3], ['ANB', 'Anbar', 1, 3], ['DIR', 'A Christian monastery\'s wine', 1, 3], ['NHR', 'The Nahrawan canal', 1, 3],
+    ['CTS', 'Ctesiphon\'s arch', 1, 4], ['KFA', 'Kufa', 1, 3], ['RQA', 'Raqqa, the summer court', 1, 3], ['BAB', 'The ruins of Babylon', 1, 4],
+    ['KRB', 'Karbala', 1, 3], ['ANB', 'Anbar', 1, 4], ['DIR', 'A Christian monastery\'s wine', 1, 4], ['NHR', 'The Nahrawan canal', 1, 3],
   ],
   transport: [
-    ['$ZAW', 'A zawraq river boat', 0.5, 3], ['$DNK', 'A donkey', 0.5, 4], ['$HRS', 'A barid post horse', 0.5, 3],
+    ['$ZAW', 'A zawraq river boat', 0.5, 4], ['$DNK', 'A donkey', 0.5, 4], ['$HRS', 'A barid post horse', 0.5, 4],
   ],
 };
 

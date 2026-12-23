@@ -11,7 +11,7 @@ export const meta = {
   countries: ['FRA', 'ITA', 'CHE'],
   tileSet: 'TourDuMontBlanc',
   region: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1 (mean 0.01); a game averages 16 rounds and 8.3 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -105,6 +105,16 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BAG': 1, '$BUS': 1, '$CAB': 1, '$TRN': 1, 'BAL': 1, 'BON': 1, 'CRB': 1, 'GLA': 1, 'NDG': 1, 'ROM': 1,
+  'CHA': 1, 'CHP': 1, 'FER': 1, 'FOU': 1, 'PRA': 1, 'TRI': 1, 'BER': 1, 'COU': 1, 'ELE': 1, 'ELI': 1,
+  'GFE': 1, 'LCO': 1, 'MBL': 1, 'MFB': 1, 'RIF': 1, 'RMV': 1, 'SEI': 1, 'SKY': 1, 'VEN': 1, 'ARP': 1,
+  'BOV': 1, 'FEN': 1, 'FON': 1, 'ARG': 1, 'BRE': 1, 'CDB': 1, 'CHE': 1, 'FLE': 1, 'LAC': 1, 'LAD': 1,
+  'PLA': 1, 'TOU': 1, 'BEL': 1, 'BIO': 1, 'CHX': 1, 'CNT': 1, 'HOU': 1, 'MIA': 1, 'VOZ': 1, 'CHF': 2,
+  'FIN': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

@@ -9,7 +9,7 @@ export const meta = {
   title: 'Bruges',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.28, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1400,
 };
@@ -21,15 +21,15 @@ export const areas = {
   ],
   burg: [
     ['STH', 'The new town hall', 0.5, 3], ['BLD', 'The Basilica of the Holy Blood', 0.5, 3], ['DON', 'St Donatian\'s', 0.5, 3],
-    ['PRV', 'The Proosdij', 0.5, 3], ['PRC', 'The Holy Blood procession', 0.5, 2, 'am'],
+    ['PRV', 'The Proosdij', 0.5, 3], ['PRC', 'The Holy Blood procession', 0.5, 4, 'am'],
   ],
   beurs: [
     ['BRS', 'The Ter Beurse inn', 0.5, 3], ['GEN', 'The Genoese lodge', 0.5, 3], ['FLO', 'The Florentine lodge', 0.5, 3],
     ['VEN', 'The Venetian consuls', 0.5, 3], ['BNK', 'A money changer', 0.5, 2, 'am'], ['HNS', 'The Hanse kontor', 0.5, 3],
   ],
   canals: [
-    ['RYE', 'The Rozenhoedkaai', 0.5, 3], ['DYV', 'The Dijver', 0.5, 3], ['CRN', 'The great crane', 0.5, 3],
-    ['SPN', 'The Spanish quay', 0.5, 3], ['EST', 'The Easterlings\' house', 0.5, 3], ['BRT', 'A canal boat', 0.5, 3],
+    ['RYE', 'The Rozenhoedkaai', 0.5, 2], ['DYV', 'The Dijver', 0.5, 3], ['CRN', 'The great crane', 0.5, 2],
+    ['SPN', 'The Spanish quay', 0.5, 3], ['EST', 'The Easterlings\' house', 0.5, 3], ['BRT', 'A canal boat', 0.5, 1],
   ],
   south: [
     ['OLV', 'Church of Our Lady', 0.5, 3], ['STJ', 'St John\'s Hospital', 0.5, 3], ['BEG', 'The Beguinage', 0.5, 3],
@@ -40,12 +40,12 @@ export const areas = {
     ['TAV', 'A tavern on the square', 0.5, 2, 'pm'], ['MIL', 'The windmills on the ramparts', 0.5, 3], ['GTS', 'The town gates', 0.5, 3],
   ],
   dayTrips: [
-    ['DAM', 'Damme', 1, 3], ['SLU', 'Sluis harbour', 1, 2], ['ZWN', 'The Zwin channel', 1, 2], ['GNT', 'Ghent', 1, 2],
-    ['YPR', 'Ypres cloth hall', 1, 2], ['TER', 'Ter Doest abbey', 1, 2], ['OST', 'Ostend fishing village', 1, 2],
-    ['ARD', 'Ardenburg', 1, 2],
+    ['DAM', 'Damme', 1, 3], ['SLU', 'Sluis harbour', 1, 2], ['ZWN', 'The Zwin channel', 1, 4], ['GNT', 'Ghent', 1, 3],
+    ['YPR', 'Ypres cloth hall', 1, 3], ['TER', 'Ter Doest abbey', 1, 2], ['OST', 'Ostend fishing village', 1, 2],
+    ['ARD', 'Ardenburg', 1, 3],
   ],
   transport: [
-    ['$BOT', 'A barge on the canal', 0.5, 2], ['$CRT', 'A carter', 0.5, 2], ['$HRS', 'A hired horse', 0.5, 2],
+    ['$BOT', 'A barge on the canal', 0.5, 3], ['$CRT', 'A carter', 0.5, 3], ['$HRS', 'A hired horse', 0.5, 2],
   ],
 };
 

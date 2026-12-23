@@ -9,7 +9,7 @@ export const meta = {
   title: 'Babylon',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.17, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: -570,
 };
@@ -17,7 +17,7 @@ export const meta = {
 export const areas = {
   ishtar: [
     ['ISH', 'The Ishtar Gate', 0.5, 4], ['PRO', 'The Processional Way', 0.5, 4], ['LIO', 'The lion reliefs', 0.5, 4],
-    ['AKT', 'The Akitu festival', 0.5, 3, 'am'], ['NIN', 'Temple of Ninmakh', 0.5, 4],
+    ['AKT', 'The Akitu festival', 0.5, 4, 'am'], ['NIN', 'Temple of Ninmakh', 0.5, 4],
   ],
   palaces: [
     ['SPL', 'The Southern Palace', 0.5, 4], ['THR', 'The throne room', 0.5, 4], ['NPL', 'The Northern Palace', 0.5, 4],
@@ -25,26 +25,26 @@ export const areas = {
   ],
   esagila: [
     ['ESG', 'The Esagila', 0.5, 4], ['MRD', 'The statue of Marduk', 0.5, 4], ['ETM', 'Etemenanki, the ziggurat', 0.5, 4],
-    ['PRS', 'The priests\' offerings', 0.5, 3, 'am'], ['STR', 'The astronomers\' diaries', 0.5, 3, 'pm'], ['DIV', 'A diviner reading omens', 0.5, 4],
+    ['PRS', 'The priests\' offerings', 0.5, 4, 'am'], ['STR', 'The astronomers\' diaries', 0.5, 4, 'pm'], ['DIV', 'A diviner reading omens', 0.5, 4],
   ],
   river: [
-    ['BRG', 'The Euphrates bridge', 0.5, 4], ['QAY', 'The river quays', 0.5, 4], ['KAR', 'The karum market', 0.5, 3, 'am'],
+    ['BRG', 'The Euphrates bridge', 0.5, 4], ['QAY', 'The river quays', 0.5, 4], ['KAR', 'The karum market', 0.5, 4, 'am'],
     ['BOT', 'Round reed boats', 0.5, 4], ['EGB', 'The Egibi family bank', 0.5, 4], ['WAL', 'The river walls', 0.5, 4],
   ],
   quarters: [
-    ['MRK', 'The Merkes houses', 0.5, 4], ['SCR', 'A scribal school', 0.5, 4], ['TAV', 'A beer house', 0.5, 3, 'pm'],
+    ['MRK', 'The Merkes houses', 0.5, 4], ['SCR', 'A scribal school', 0.5, 4], ['TAV', 'A beer house', 0.5, 4, 'pm'],
     ['JUD', 'The Judean exiles', 0.5, 4], ['AKD', 'The Ishtar temple of Akkad', 0.5, 4], ['BRK', 'Brickmakers stamping the king\'s name', 0.5, 4],
   ],
   walls: [
     ['INW', 'The inner walls', 0.5, 4], ['OTW', 'The outer walls', 0.5, 4], ['MOA', 'The moat', 0.5, 4],
-    ['SUM', 'The summer palace', 0.5, 4], ['GTE', 'The Enlil gate', 0.5, 4],
+    ['SUM', 'The summer palace', 0.5, 3], ['GTE', 'The Enlil gate', 0.5, 4],
   ],
   dayTrips: [
-    ['BOR', 'Borsippa\'s ziggurat', 1, 3], ['KSH', 'Kish', 1, 3], ['SIP', 'Sippar', 1, 3], ['NIP', 'Nippur', 1, 3],
+    ['BOR', 'Borsippa\'s ziggurat', 1, 3], ['KSH', 'Kish', 1, 4], ['SIP', 'Sippar', 1, 3], ['NIP', 'Nippur', 1, 3],
     ['CUT', 'Kutha', 1, 3], ['MED', 'The Median Wall', 1, 3], ['CNL', 'The royal canal', 1, 3], ['DTE', 'The date groves', 1, 3],
   ],
   transport: [
-    ['$BOT', 'A river boat', 0.5, 3], ['$DNK', 'A donkey', 0.5, 3], ['$CHR', 'A chariot', 0.5, 4],
+    ['$BOT', 'A river boat', 0.5, 4], ['$DNK', 'A donkey', 0.5, 4], ['$CHR', 'A chariot', 0.5, 4],
   ],
 };
 

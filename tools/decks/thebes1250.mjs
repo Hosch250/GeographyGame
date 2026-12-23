@@ -10,42 +10,42 @@ export const meta = {
   title: 'Thebes',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.28, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: -1250,
 };
 
 export const areas = {
   karnak: [
-    ['KRN', 'Karnak', 0.5, 3], ['HYP', 'The hypostyle hall', 0.5, 3], ['LAK', 'The sacred lake', 0.5, 3],
-    ['OBL', 'Hatshepsut\'s obelisks', 0.5, 3], ['MUT', 'The temple of Mut', 0.5, 3], ['PRS', 'Priests at dawn', 0.5, 3, 'am'],
+    ['KRN', 'Karnak', 0.5, 4], ['HYP', 'The hypostyle hall', 0.5, 4], ['LAK', 'The sacred lake', 0.5, 4],
+    ['OBL', 'Hatshepsut\'s obelisks', 0.5, 4], ['MUT', 'The temple of Mut', 0.5, 4], ['PRS', 'Priests at dawn', 0.5, 4, 'am'],
   ],
   luxor: [
-    ['LXR', 'Luxor temple', 0.5, 3], ['PYL', 'Ramesses II\'s pylon', 0.5, 3], ['SPH', 'The avenue of sphinxes', 0.5, 3],
-    ['OPT', 'The Opet festival', 0.5, 3, 'pm'], ['COL', 'The colossi of the king', 0.5, 3],
+    ['LXR', 'Luxor temple', 0.5, 4], ['PYL', 'Ramesses II\'s pylon', 0.5, 4], ['SPH', 'The avenue of sphinxes', 0.5, 4],
+    ['OPT', 'The Opet festival', 0.5, 4, 'pm'], ['COL', 'The colossi of the king', 0.5, 4],
   ],
   eastBank: [
-    ['QAY', 'The east bank quays', 0.5, 3], ['MKT', 'The market', 0.5, 3, 'am'], ['HSE', 'Mudbrick houses', 0.5, 3],
-    ['BRW', 'A brewery', 0.5, 3], ['SCB', 'A scribe\'s school', 0.5, 3], ['BNQ', 'A banquet with lotus flowers', 0.5, 3, 'pm'],
+    ['QAY', 'The east bank quays', 0.5, 4], ['MKT', 'The market', 0.5, 4, 'am'], ['HSE', 'Mudbrick houses', 0.5, 4],
+    ['BRW', 'A brewery', 0.5, 4], ['SCB', 'A scribe\'s school', 0.5, 4], ['BNQ', 'A banquet with lotus flowers', 0.5, 4, 'pm'],
   ],
   westTemples: [
-    ['RMS', 'The Ramesseum', 0.5, 3], ['DBH', 'Deir el-Bahari', 0.5, 3], ['MDH', 'Medinet Habu\'s old temple', 0.5, 4],
-    ['MEM', 'The Colossi of Memnon', 0.5, 3], ['QRN', 'Gurna', 0.5, 3], ['VAL', 'The Beautiful Festival of the Valley', 0.5, 3, 'pm'],
+    ['RMS', 'The Ramesseum', 0.5, 4], ['DBH', 'Deir el-Bahari', 0.5, 3], ['MDH', 'Medinet Habu\'s old temple', 0.5, 3],
+    ['MEM', 'The Colossi of Memnon', 0.5, 4], ['QRN', 'Gurna', 0.5, 4], ['VAL', 'The Beautiful Festival of the Valley', 0.5, 3, 'pm'],
   ],
   valleys: [
-    ['VKG', 'The Valley of the Kings', 0.5, 3], ['SET', 'The tomb of Seti I', 0.5, 3], ['KVS', 'The tomb for Ramesses\'s sons', 0.5, 3],
-    ['VQN', 'The Valley of the Queens', 0.5, 3], ['NFR', 'The tomb of Nefertari', 0.5, 3], ['PEK', 'The Peak, al-Qurn', 0.5, 3, 'am'],
+    ['VKG', 'The Valley of the Kings', 0.5, 4], ['SET', 'The tomb of Seti I', 0.5, 4], ['KVS', 'The tomb for Ramesses\'s sons', 0.5, 4],
+    ['VQN', 'The Valley of the Queens', 0.5, 4], ['NFR', 'The tomb of Nefertari', 0.5, 4], ['PEK', 'The Peak, al-Qurn', 0.5, 4, 'am'],
   ],
   deirElMedina: [
-    ['DMV', 'The workmen\'s village', 0.5, 3], ['OST', 'Ostraca notes and drawings', 0.5, 3], ['TMB', 'The workmen\'s painted tombs', 0.5, 3],
-    ['STR', 'A dispute at the village court', 0.5, 3], ['HTH', 'The Hathor shrine', 0.5, 3],
+    ['DMV', 'The workmen\'s village', 0.5, 2], ['OST', 'Ostraca notes and drawings', 0.5, 4], ['TMB', 'The workmen\'s painted tombs', 0.5, 4],
+    ['STR', 'A dispute at the village court', 0.5, 4], ['HTH', 'The Hathor shrine', 0.5, 2],
   ],
   dayTrips: [
-    ['DND', 'Dendera', 1, 3], ['ABY', 'Abydos', 1, 3], ['ESN', 'Esna', 1, 3], ['EDF', 'Edfu', 1, 3], ['KPT', 'Coptos', 1, 3],
-    ['WHM', 'The Wadi Hammamat quarries', 1, 3], ['ARM', 'Armant', 1, 3], ['GBL', 'Gebelein', 1, 3],
+    ['DND', 'Dendera', 1, 3], ['ABY', 'Abydos', 1, 4], ['ESN', 'Esna', 1, 3], ['EDF', 'Edfu', 1, 3], ['KPT', 'Coptos', 1, 4],
+    ['WHM', 'The Wadi Hammamat quarries', 1, 3], ['ARM', 'Armant', 1, 4], ['GBL', 'Gebelein', 1, 3],
   ],
   transport: [
-    ['$FRY', 'The west bank ferry', 0.5, 3], ['$BRG', 'A Nile barge', 0.5, 3], ['$DNK', 'A donkey', 0.5, 3],
+    ['$FRY', 'The west bank ferry', 0.5, 4], ['$BRG', 'A Nile barge', 0.5, 4], ['$DNK', 'A donkey', 0.5, 4],
   ],
 };
 

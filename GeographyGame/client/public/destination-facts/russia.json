@@ -2,15 +2,6 @@
   "deck": "russia",
   "title": "Russia",
   "tiles": {
-    "SVO": {
-      "name": "Sheremetyevo Airport",
-      "icon": "✈️",
-      "blurb": "Moscow's main international airport, north of the city.",
-      "at": [
-        55.9726,
-        37.4146
-      ]
-    },
     "RED": {
       "name": "Red Square",
       "icon": "🏛️",
@@ -47,6 +38,15 @@
         37.6215
       ]
     },
+    "ZAR": {
+      "name": "Zaryadye Park",
+      "icon": "🌳",
+      "blurb": "A floating bridge over the river.",
+      "at": [
+        55.751,
+        37.628
+      ]
+    },
     "BOL": {
       "name": "Bolshoi Theatre",
       "icon": "🩰",
@@ -56,22 +56,13 @@
         37.6186
       ]
     },
-    "TRE": {
-      "name": "Tretyakov Gallery",
-      "icon": "🖼️",
-      "blurb": "Russian icons and paintings.",
+    "BAN": {
+      "name": "Sanduny banya",
+      "icon": "♨️",
+      "blurb": "A historic bathhouse.",
       "at": [
-        55.7414,
-        37.6208
-      ]
-    },
-    "PUS": {
-      "name": "Pushkin Museum",
-      "icon": "🖼️",
-      "blurb": "European art.",
-      "at": [
-        55.7473,
-        37.6051
+        55.764,
+        37.625
       ]
     },
     "MET": {
@@ -83,6 +74,15 @@
         37.615
       ]
     },
+    "PUS": {
+      "name": "Pushkin Museum",
+      "icon": "🖼️",
+      "blurb": "European art.",
+      "at": [
+        55.7473,
+        37.6051
+      ]
+    },
     "ARB": {
       "name": "Arbat",
       "icon": "🚶",
@@ -92,13 +92,13 @@
         37.592
       ]
     },
-    "ZAR": {
-      "name": "Zaryadye Park",
-      "icon": "🌳",
-      "blurb": "A floating bridge over the river.",
+    "TRE": {
+      "name": "Tretyakov Gallery",
+      "icon": "🖼️",
+      "blurb": "Russian icons and paintings.",
       "at": [
-        55.751,
-        37.628
+        55.7414,
+        37.6208
       ]
     },
     "GOR": {
@@ -110,15 +110,6 @@
         37.6011
       ]
     },
-    "VDN": {
-      "name": "VDNKh",
-      "icon": "🚀",
-      "blurb": "Soviet pavilions.",
-      "at": [
-        55.8264,
-        37.6377
-      ]
-    },
     "NOV": {
       "name": "Novodevichy Convent",
       "icon": "⛪",
@@ -126,6 +117,15 @@
       "at": [
         55.7262,
         37.5565
+      ]
+    },
+    "VDN": {
+      "name": "VDNKh",
+      "icon": "🚀",
+      "blurb": "Soviet pavilions.",
+      "at": [
+        55.8264,
+        37.6377
       ]
     },
     "KOL": {
@@ -146,22 +146,13 @@
         37.749
       ]
     },
-    "BAN": {
-      "name": "Sanduny banya",
-      "icon": "♨️",
-      "blurb": "A historic bathhouse.",
-      "at": [
-        55.764,
-        37.625
-      ]
-    },
-    "LED": {
-      "name": "Pulkovo Airport",
+    "SVO": {
+      "name": "Sheremetyevo Airport",
       "icon": "✈️",
-      "blurb": "St. Petersburg's airport.",
+      "blurb": "Moscow's main international airport, north of the city.",
       "at": [
-        59.8003,
-        30.2625
+        55.9726,
+        37.4146
       ]
     },
     "HER": {
@@ -290,6 +281,15 @@
         29.767
       ]
     },
+    "LED": {
+      "name": "Pulkovo Airport",
+      "icon": "✈️",
+      "blurb": "St. Petersburg's airport.",
+      "at": [
+        59.8003,
+        30.2625
+      ]
+    },
     "SER": {
       "name": "Sergiev Posad",
       "icon": "⛪",
@@ -380,6 +380,15 @@
         30.947
       ]
     },
+    "KAR": {
+      "name": "Karelian lakes",
+      "icon": "🏞️",
+      "blurb": "Lakes and forests.",
+      "at": [
+        61.785,
+        34.35
+      ]
+    },
     "SOL": {
       "name": "Solovetsky Islands",
       "icon": "🏰",
@@ -405,15 +414,6 @@
       "at": [
         69.165,
         35.14
-      ]
-    },
-    "KAR": {
-      "name": "Karelian lakes",
-      "icon": "🏞️",
-      "blurb": "Lakes and forests.",
-      "at": [
-        61.785,
-        34.35
       ]
     },
     "KZN": {

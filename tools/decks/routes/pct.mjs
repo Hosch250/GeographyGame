@@ -9,7 +9,7 @@ export const meta = {
   country: 'USA',
   tileSet: 'PacificCrestTrail',
   region: 0,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.2 (mean 0.03); a game averages 18 rounds and 11.2 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -114,6 +114,17 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BUS': 1, '$FER': 1, '$HIT': 1, '$SHU': 1, 'CHI': 1, 'EVO': 1, 'FOR': 1, 'MAM': 1, 'MUI': 1, 'RAE': 1,
+  'RED': 1, 'SON': 1, 'THO': 1, 'TUO': 1, 'VVR': 1, 'WHI': 1, 'ASH': 1, 'BUR': 1, 'CAS': 1, 'CHE': 1,
+  'CRL': 1, 'DES': 1, 'DUN': 1, 'EAG': 1, 'HAL': 1, 'LAS': 1, 'MAZ': 1, 'OBS': 1, 'SEI': 1, 'SHA': 1,
+  'SIE': 1, 'SIS': 1, 'TAH': 1, 'TIM': 1, 'TUN': 1, 'AGU': 1, 'AQD': 1, 'BAD': 1, 'BIG': 1, 'CAJ': 1,
+  'CAM': 1, 'DEE': 1, 'HKS': 1, 'IDY': 1, 'KEN': 1, 'LAK': 1, 'MLG': 1, 'SJP': 1, 'TEH': 1, 'VAS': 1,
+  'WAR': 1, 'WRI': 1, 'BOG': 1, 'CAC': 1, 'GLA': 1, 'GOA': 1, 'HAR': 1, 'MAN': 2, 'MON': 2, 'RAI': 1,
+  'SNO': 1, 'STE': 1, 'STH': 1, 'WAN': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

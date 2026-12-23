@@ -9,14 +9,14 @@ export const meta = {
   title: 'Sydney Cove',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.18, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1788,
 };
 
 export const areas = {
   cove: [
-    ['CVE', 'Warrane, Sydney Cove', 0.5, 4], ['TNK', 'The Tank Stream', 0.5, 4], ['LND', 'The First Fleet landing', 0.5, 3, 'am'],
+    ['CVE', 'Warrane, Sydney Cove', 0.5, 4], ['TNK', 'The Tank Stream', 0.5, 4], ['LND', 'The First Fleet landing', 0.5, 4, 'am'],
     ['FLG', 'The flag raising', 0.5, 4], ['SHP', 'The ships at anchor', 0.5, 4],
   ],
   government: [
@@ -24,7 +24,7 @@ export const areas = {
     ['HSP', 'The hospital', 0.5, 4], ['CRT', 'The court', 0.5, 4],
   ],
   rocks: [
-    ['RCK', 'The Rocks', 0.5, 4], ['CNV', 'Convict huts', 0.5, 4], ['WRK', 'Work gangs', 0.5, 3, 'am'],
+    ['RCK', 'The Rocks', 0.5, 4], ['CNV', 'Convict huts', 0.5, 4], ['WRK', 'Work gangs', 0.5, 2, 'am'],
     ['BRK', 'Brickmaking', 0.5, 4], ['DWS', 'Dawes Point observatory', 0.5, 4],
   ],
   eora: [
@@ -40,12 +40,12 @@ export const areas = {
     ['TNC', 'Watkin Tench\'s journal', 0.5, 4], ['SNG', 'Songs in the evening', 0.5, 4, 'pm'], ['THF', 'Thieves in the stores', 0.5, 4],
   ],
   dayTrips: [
-    ['BTB', 'Botany Bay', 1, 3], ['RSH', 'Rose Hill farm', 1, 3], ['MNL', 'Manly', 1, 3], ['BKB', 'Broken Bay', 1, 3],
-    ['PRR', 'The Parramatta river', 1, 3], ['NRF', 'Norfolk Island ship', 1, 3], ['BLM', 'The Blue Mountains seen from afar', 1, 3],
-    ['LPR', 'La Pérouse\'s camp', 1, 3],
+    ['BTB', 'Botany Bay', 1, 4], ['RSH', 'Rose Hill farm', 1, 3], ['MNL', 'Manly', 1, 4], ['BKB', 'Broken Bay', 1, 4],
+    ['PRR', 'The Parramatta river', 1, 4], ['NRF', 'Norfolk Island ship', 1, 4], ['BLM', 'The Blue Mountains seen from afar', 1, 4],
+    ['LPR', 'La Pérouse\'s camp', 1, 4],
   ],
   transport: [
-    ['$ROW', 'A rowing boat', 0.5, 3], ['$WLK', 'A bush track', 0.5, 3], ['$NAW', 'A nawi canoe', 0.5, 4],
+    ['$ROW', 'A rowing boat', 0.5, 4], ['$WLK', 'A bush track', 0.5, 4], ['$NAW', 'A nawi canoe', 0.5, 4],
   ],
 };
 

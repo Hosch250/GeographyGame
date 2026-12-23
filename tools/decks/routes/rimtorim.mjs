@@ -11,7 +11,7 @@ export const meta = {
   country: 'USA',
   tileSet: 'RimToRim',
   region: 0,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.1 (mean 0.43); a game averages 27 rounds and 23.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -97,6 +97,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BUS': 2, '$SHU': 2, '$TRN': 2, '$MUL': 2, 'BOX': 2, 'BRC': 2, 'CAN': 2, 'CLR': 2, 'COL': 2, 'MUL': 2,
+  'PHA': 2, 'STE': 1, 'COC': 1, 'COT': 1, 'DEV': 1, 'HAV': 1, 'JAC': 1, 'MAN': 1, 'PIP': 1, 'PLA': 1,
+  'RED': 1, 'RIB': 1, 'ROA': 1, 'SUP': 1, 'SIL': 1, 'BLB': 1, 'DES': 1, 'ELT': 1, 'HER': 1, 'MAT': 1,
+  'YAV': 1, 'CED': 1, 'OOA': 1, 'SKE': 1, 'TIP': 1, 'BAT': 2, 'KOL': 1, 'MLR': 1, 'THM': 1, 'BAN': 1,
+  'CAP': 1, 'GCL': 1, 'IMP': 1, 'NKT': 1, 'UNS': 1, 'SKT': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

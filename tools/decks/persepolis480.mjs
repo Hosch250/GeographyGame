@@ -8,44 +8,44 @@ export const meta = {
   className: 'Persepolis480BCDeck',
   title: 'Persepolis',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.19, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: -480,
 };
 
 export const areas = {
   terrace: [
-    ['STR', 'The great stairway', 0.5, 4], ['GTE', 'The Gate of All Nations', 0.5, 4], ['LMS', 'The lamassu', 0.5, 4],
-    ['TRC', 'The terrace walls', 0.5, 4], ['CIS', 'The cisterns and drains', 0.5, 4],
+    ['STR', 'The great stairway', 0.5, 3], ['GTE', 'The Gate of All Nations', 0.5, 3], ['LMS', 'The lamassu', 0.5, 3],
+    ['TRC', 'The terrace walls', 0.5, 3], ['CIS', 'The cisterns and drains', 0.5, 3],
   ],
   apadana: [
-    ['APD', 'The Apadana', 0.5, 4], ['TRB', 'The tribute reliefs', 0.5, 4], ['COL', 'The bull-headed columns', 0.5, 4],
-    ['NWR', 'Nowruz tribute', 0.5, 4, 'am'], ['AUD', 'The audience relief', 0.5, 4], ['FND', 'The foundation tablets', 0.5, 4],
+    ['APD', 'The Apadana', 0.5, 3], ['TRB', 'The tribute reliefs', 0.5, 3], ['COL', 'The bull-headed columns', 0.5, 3],
+    ['NWR', 'Nowruz tribute', 0.5, 3, 'am'], ['AUD', 'The audience relief', 0.5, 3], ['FND', 'The foundation tablets', 0.5, 3],
   ],
   palaces: [
-    ['TCH', 'The Tachara of Darius', 0.5, 4], ['HAD', 'Xerxes\'s Hadish', 0.5, 4], ['HRM', 'The harem', 0.5, 4],
-    ['HND', 'The Hall of a Hundred Columns going up', 0.5, 4], ['TRP', 'The Tripylon', 0.5, 4], ['BNQ', 'A royal banquet', 0.5, 3, 'pm'],
+    ['TCH', 'The Tachara of Darius', 0.5, 3], ['HAD', 'Xerxes\'s Hadish', 0.5, 3], ['HRM', 'The harem', 0.5, 3],
+    ['HND', 'The Hall of a Hundred Columns going up', 0.5, 3], ['TRP', 'The Tripylon', 0.5, 3], ['BNQ', 'A royal banquet', 0.5, 2, 'pm'],
   ],
   treasury: [
-    ['TRS', 'The treasury', 0.5, 4], ['TAB', 'The fortification tablets', 0.5, 4, 'am'], ['ARC', 'The archive', 0.5, 4],
-    ['RAT', 'Workers\' rations', 0.5, 4], ['ARM', 'The armoury', 0.5, 4],
+    ['TRS', 'The treasury', 0.5, 3], ['TAB', 'The fortification tablets', 0.5, 3, 'am'], ['ARC', 'The archive', 0.5, 3],
+    ['RAT', 'Workers\' rations', 0.5, 3], ['ARM', 'The armoury', 0.5, 3],
   ],
   town: [
-    ['TWN', 'The lower town', 0.5, 4], ['WKS', 'Stonecutters\' workshops', 0.5, 4], ['IMM', 'The Immortals\' camp', 0.5, 4],
-    ['PRD', 'A paradise garden', 0.5, 4], ['MKT', 'The market', 0.5, 3, 'am'], ['FIR', 'A fire altar', 0.5, 4],
+    ['TWN', 'The lower town', 0.5, 3], ['WKS', 'Stonecutters\' workshops', 0.5, 3], ['IMM', 'The Immortals\' camp', 0.5, 3],
+    ['PRD', 'A paradise garden', 0.5, 3], ['MKT', 'The market', 0.5, 2, 'am'], ['FIR', 'A fire altar', 0.5, 3],
   ],
   mountain: [
-    ['KTM', 'Kuh-e Rahmat', 0.5, 4], ['TMB', 'The royal tomb above the terrace', 0.5, 4], ['QRY', 'The quarries', 0.5, 4],
-    ['VWS', 'The view over the plain', 0.5, 3, 'pm'], ['FTF', 'The fortifications', 0.5, 4],
+    ['KTM', 'Kuh-e Rahmat', 0.5, 3], ['TMB', 'The royal tomb above the terrace', 0.5, 3], ['QRY', 'The quarries', 0.5, 3],
+    ['VWS', 'The view over the plain', 0.5, 2, 'pm'], ['FTF', 'The fortifications', 0.5, 3],
   ],
   dayTrips: [
-    ['PSG', 'Pasargadae', 1, 3], ['CYR', 'Cyrus\'s tomb', 1, 3], ['NQR', 'Naqsh-e Rostam', 1, 3], ['ISK', 'Istakhr', 1, 4],
-    ['PUL', 'The Pulvar valley', 1, 3], ['NQJ', 'Naqsh-e Rajab', 1, 3], ['SHR', 'The road to Shiraz', 1, 3],
-    ['MRV', 'The Marvdasht hunt', 1, 3],
+    ['PSG', 'Pasargadae', 1, 2], ['CYR', 'Cyrus\'s tomb', 1, 2], ['NQR', 'Naqsh-e Rostam', 1, 2], ['ISK', 'Istakhr', 1, 3],
+    ['PUL', 'The Pulvar valley', 1, 2], ['NQJ', 'Naqsh-e Rajab', 1, 2], ['SHR', 'The road to Shiraz', 1, 2],
+    ['MRV', 'The Marvdasht hunt', 1, 2],
   ],
   transport: [
-    ['$ANG', 'A royal relay rider', 0.5, 3], ['$HRS', 'A Nisaean horse', 0.5, 4], ['$CRT', 'An ox cart', 0.5, 3],
+    ['$ANG', 'A royal relay rider', 0.5, 2], ['$HRS', 'A Nisaean horse', 0.5, 3], ['$CRT', 'An ox cart', 0.5, 2],
   ],
 };
 

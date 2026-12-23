@@ -52,9 +52,11 @@
   "DHA": { "icon": "🏛️", "blurb": "The seat of government and the Mauritshuis, next to Delft's blue pottery and canals.", "at": [52.0705, 4.3007] },
   "ZAN": { "icon": "🏖️", "blurb": "Amsterdam's nearest beach, with dunes and a racing circuit.", "at": [52.3730, 4.5280] },
   "AMS": { "icon": "✈️", "blurb": "One of Europe's busiest hubs, four meters below sea level on a drained lake.", "at": [52.3105, 4.7683] },
+  "CEN": { "icon": "🚉", "blurb": "The grand 1889 station on the IJ, where trains leave for Haarlem, Utrecht, Rotterdam and The Hague, and buses for Volendam.", "at": [52.3791, 4.9003] },
   "$TRM": { "icon": "🚋", "blurb": "Blue-and-white trams fan out across the city from Centraal Station." },
   "$FER": { "icon": "⛴️", "blurb": "Free ferries cross the IJ day and night from behind Centraal Station." },
   "$BIK": { "icon": "🚲", "blurb": "The city has more bikes than people; red bike paths go everywhere." },
   "$CRU": { "icon": "🚤", "blurb": "Glass-roofed boats tour the UNESCO-listed canal ring." },
-  "$NSI": { "icon": "🚆", "blurb": "Intercity trains from Centraal reach most Dutch cities within an hour or two." }
+  "$NSI": { "icon": "🚆", "blurb": "Intercity trains from Centraal reach most Dutch cities within an hour or two." },
+  "$BUS": { "icon": "🚌", "blurb": "Regional buses leave Centraal for Volendam, Marken and the Zaanse Schans, and in spring for the Keukenhof." }
 }

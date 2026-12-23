@@ -7,28 +7,28 @@ export const meta = {
   title: 'Havana',
   tripDays: 8,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.33, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   oldHavana: [
     ['CAT', 'Plaza de la Catedral', 0.5, 3],
-    ['ARM', 'Plaza de Armas book market', 0.5, 3],
-    ['VIE', 'Plaza Vieja', 0.5, 3],
-    ['SFA', 'Plaza de San Francisco', 0.5, 3],
-    ['OBI', 'Calle Obispo', 0.5, 3],
-    ['BOD', 'La Bodeguita del Medio mojito', 0.5, 2, 'pm'],
-    ['FLO', 'El Floridita daiquiri', 0.5, 2, 'pm'],
+    ['ARM', 'Plaza de Armas book market', 0.5, 4],
+    ['VIE', 'Plaza Vieja', 0.5, 4],
+    ['SFA', 'Plaza de San Francisco', 0.5, 4],
+    ['OBI', 'Calle Obispo', 0.5, 4],
+    ['BOD', 'La Bodeguita del Medio mojito', 0.5, 3, 'pm'],
+    ['FLO', 'El Floridita daiquiri', 0.5, 3, 'pm'],
     ['MUN', 'Hemingway\'s room at Ambos Mundos', 0.5, 3],
-    ['CAP', 'Palacio de los Capitanes Generales', 0.5, 3],
-    ['FUE', 'Castillo de la Real Fuerza', 0.5, 3],
+    ['CAP', 'Palacio de los Capitanes Generales', 0.5, 4],
+    ['FUE', 'Castillo de la Real Fuerza', 0.5, 4],
     ['CHO', 'Chocolate museum', 0.5, 3],
-    ['CAM', 'Camera obscura', 0.5, 3],
+    ['CAM', 'Camera obscura', 0.5, 4],
     ['RUM', 'Havana Club Rum Museum', 0.5, 3],
   ],
   centroHabana: [
     ['ELC', 'El Capitolio', 0.5, 3],
-    ['GTH', 'Gran Teatro de La Habana ballet', 0.5, 2, 'pm'],
+    ['GTH', 'Gran Teatro de La Habana ballet', 0.5, 3, 'pm'],
     ['PAR', 'Parque Central', 0.5, 3],
     ['PRA', 'Paseo del Prado', 0.5, 3],
     ['REV', 'Museum of the Revolution', 0.5, 3],
@@ -40,51 +40,63 @@ export const areas = {
   malecon: [
     ['MAL', 'Malecón at sunset', 0.5, 2, 'pm'],
     ['NAC', 'Hotel Nacional terrace', 0.5, 2, 'pm'],
-    ['MAN', 'Monumento al Maine', 0.5, 2],
+    ['MAN', 'Monumento al Maine', 0.5, 3],
   ],
   vedado: [
-    ['UNI', 'University of Havana', 0.5, 2],
-    ['COP', 'Coppelia ice cream', 0.5, 2],
-    ['PDL', 'Plaza de la Revolución', 0.5, 2],
-    ['COL', 'Colón Cemetery', 0.5, 2],
-    ['JZZ', 'Jazz club in Vedado', 0.5, 2, 'pm'],
-    ['FAB', 'Fábrica de Arte Cubano', 0.5, 2, 'pm'],
-    ['JOH', 'John Lennon Park', 0.5, 2],
+    ['UNI', 'University of Havana', 0.5, 3],
+    ['COP', 'Coppelia ice cream', 0.5, 3],
+    ['PDL', 'Plaza de la Revolución', 0.5, 3],
+    ['COL', 'Colón Cemetery', 0.5, 3],
+    ['JZZ', 'Jazz club in Vedado', 0.5, 3, 'pm'],
+    ['FAB', 'Fábrica de Arte Cubano', 0.5, 3, 'pm'],
+    ['JOH', 'John Lennon Park', 0.5, 3],
   ],
   miramarAndTheWest: [
-    ['FUS', 'Fusterlandia', 0.5, 2],
-    ['QUI', 'Quinta Avenida mansions', 0.5, 2],
+    ['FUS', 'Fusterlandia', 0.5, 3],
+    ['QUI', 'Quinta Avenida mansions', 0.5, 3],
     ['TRO', 'Tropicana cabaret', 0.5, 2, 'pm'],
-    ['ALM', 'Almendares Park', 0.5, 2],
+    ['ALM', 'Almendares Park', 0.5, 3],
   ],
   acrossTheBay: [
-    ['MOR', 'El Morro fortress', 0.5, 2],
+    ['MOR', 'El Morro fortress', 0.5, 3],
     ['CAN', 'Cañonazo ceremony at La Cabaña', 0.5, 2, 'pm'],
-    ['CRI', 'Christ of Havana', 0.5, 2],
-    ['REG', 'Regla and Casablanca', 0.5, 2],
+    ['CRI', 'Christ of Havana', 0.5, 3],
+    ['REG', 'Regla and Casablanca', 0.5, 3],
   ],
   foodAndCulture: [
     ['PAL', 'Paladar dinner', 0.5, 2, 'pm'],
-    ['SAL', 'Salsa lesson', 0.5, 2],
-    ['CLA', 'Classic car ride', 0.5, 2],
-    ['CIG', 'Cigar rolling demonstration', 0.5, 2],
-    ['BUE', 'Buena Vista Social Club show', 0.5, 2, 'pm'],
+    ['SAL', 'Salsa lesson', 0.5, 3],
+    ['CLA', 'Classic car ride', 0.5, 3],
+    ['CIG', 'Cigar rolling demonstration', 0.5, 3],
+    ['BUE', 'Buena Vista Social Club show', 0.5, 3, 'pm'],
   ],
-  dayTrips: [
-    ['HEM', 'Finca Vigía, Hemingway\'s home', 0.5, 2],
+  fincaVigia: [
+    ['HEM', 'Finca Vigía, Hemingway\'s home', 0.5, 3],
+  ],
+  cojimar: [
     ['COJ', 'Cojímar', 0.5, 3],
+  ],
+  playasDelEste: [
     ['PLE', 'Playas del Este', 1, 3],
+  ],
+  vinales: [
     ['VIN', 'Viñales Valley', 1, 3],
-    ['LST', 'Las Terrazas', 1, 2],
+  ],
+  lasTerrazas: [
+    ['LST', 'Las Terrazas', 1, 3],
+  ],
+  matanzasAndVaradero: [
     ['MAT', 'Matanzas', 1, 3],
     ['VAR', 'Varadero', 1, 3],
+  ],
+  joseMartiAirport: [
     ['HAV', 'José Martí Airport', 0.5, 3],
   ],
   transport: [
-    ['$CCO', 'Coco taxi', 0.5, 2],
-    ['$FER', 'Lancha ferry across the bay', 0.5, 2],
-    ['$HSB', 'Hop-on bus', 0.5, 2],
-    ['$VIA', 'Víazul bus', 0.5, 2],
+    ['$CCO', 'Coco taxi', 0.5, 3],
+    ['$FER', 'Lancha ferry across the bay', 0.5, 3],
+    ['$HSB', 'Hop-on bus', 0.5, 3],
+    ['$VIA', 'Víazul bus', 0.5, 3],
   ],
 };
 
@@ -103,7 +115,7 @@ export const links = [
   // food and culture
   ['PAL', 'VIE'], ['SAL', 'VIE'], ['CLA', 'PAR'], ['CIG', 'PCS'], ['BUE', 'PRA'],
   // day trips
-  ['HAV', 'PDL'], ['HAV', 'dayTrips'], ['COJ', 'MOR'], ['COJ', 'HEM'], ['PLE', 'COJ'], ['VIN', 'LST'], ['MAT', 'VAR'],
+  ['HAV', 'PDL'], ['COJ', 'MOR'], ['COJ', 'HEM'], ['PLE', 'COJ'], ['VIN', 'LST'], ['MAT', 'VAR'],
   ['PLE', 'MAT'],
   // transport
   ['$CCO', 'OBI'], ['$CCO', 'ELC'], ['$CCO', 'MAL'], ['$CCO', 'COP'], ['$FER', 'SFA'], ['$FER', 'REG'],

@@ -10,47 +10,47 @@ export const meta = {
   title: 'Constantinople',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.18, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 537,
 };
 
 export const areas = {
   augustaeum: [
-    ['HSO', 'Hagia Sophia\'s dedication', 0.5, 3], ['DOM', 'Under the great dome', 0.5, 3], ['AUG', 'The Augustaeum square', 0.5, 3],
-    ['MIL', 'The Milion', 0.5, 3], ['HIR', 'Hagia Irene', 0.5, 3], ['STE', 'Justinian\'s statue', 0.5, 3],
+    ['HSO', 'Hagia Sophia\'s dedication', 0.5, 4], ['DOM', 'Under the great dome', 0.5, 4], ['AUG', 'The Augustaeum square', 0.5, 4],
+    ['MIL', 'The Milion', 0.5, 4], ['HIR', 'Hagia Irene', 0.5, 4], ['STE', 'Justinian\'s statue', 0.5, 4],
   ],
   palace: [
-    ['CHA', 'The Chalke gate', 0.5, 3], ['PAL', 'The Great Palace', 0.5, 3], ['MOS', 'The palace mosaics', 0.5, 3],
-    ['AUD', 'An audience with Justinian and Theodora', 0.5, 2, 'am'], ['SER', 'Sergius and Bacchus', 0.5, 3], ['BUK', 'The Boukoleon harbour', 0.5, 3],
+    ['CHA', 'The Chalke gate', 0.5, 4], ['PAL', 'The Great Palace', 0.5, 4], ['MOS', 'The palace mosaics', 0.5, 4],
+    ['AUD', 'An audience with Justinian and Theodora', 0.5, 3, 'am'], ['SER', 'Sergius and Bacchus', 0.5, 4], ['BUK', 'The Boukoleon harbour', 0.5, 4],
   ],
   hippodrome: [
-    ['HIP', 'Chariot races', 0.5, 2, 'pm'], ['BLU', 'The Blues', 0.5, 3], ['GRN', 'The Greens', 0.5, 3],
-    ['SPN', 'The serpent column', 0.5, 3], ['OBE', 'The obelisk of Theodosius', 0.5, 3], ['KAT', 'The imperial box', 0.5, 3],
+    ['HIP', 'Chariot races', 0.5, 3, 'pm'], ['BLU', 'The Blues', 0.5, 4], ['GRN', 'The Greens', 0.5, 4],
+    ['SPN', 'The serpent column', 0.5, 4], ['OBE', 'The obelisk of Theodosius', 0.5, 4], ['KAT', 'The imperial box', 0.5, 4],
   ],
   mese: [
-    ['MES', 'The Mese', 0.5, 3], ['CON', 'The Forum of Constantine', 0.5, 3], ['SLK', 'The silk workshops', 0.5, 3, 'am'],
-    ['TAU', 'The Forum of Theodosius', 0.5, 3], ['BAZ', 'The Artopoleia bakers', 0.5, 3, 'am'], ['ZEU', 'The Baths of Zeuxippus', 0.5, 3, 'pm'],
+    ['MES', 'The Mese', 0.5, 4], ['CON', 'The Forum of Constantine', 0.5, 4], ['SLK', 'The silk workshops', 0.5, 4, 'am'],
+    ['TAU', 'The Forum of Theodosius', 0.5, 4], ['BAZ', 'The Artopoleia bakers', 0.5, 4, 'am'], ['ZEU', 'The Baths of Zeuxippus', 0.5, 4, 'pm'],
   ],
   cisterns: [
-    ['BAS', 'The Basilica Cistern', 0.5, 3], ['PHI', 'The cistern of Philoxenos', 0.5, 3], ['VAL', 'The Aqueduct of Valens', 0.5, 3],
-    ['APO', 'The Holy Apostles', 0.5, 3], ['HOS', 'The hospital of Sampson', 0.5, 3],
+    ['BAS', 'The Basilica Cistern', 0.5, 4], ['PHI', 'The cistern of Philoxenos', 0.5, 4], ['VAL', 'The Aqueduct of Valens', 0.5, 4],
+    ['APO', 'The Holy Apostles', 0.5, 4], ['HOS', 'The hospital of Sampson', 0.5, 4],
   ],
   goldenHorn: [
-    ['HRN', 'The Golden Horn quays', 0.5, 3], ['VEN', 'Foreign merchants', 0.5, 3], ['NEO', 'The Neorion dockyard', 0.5, 3],
-    ['CHN', 'The harbour chain', 0.5, 3], ['FSH', 'The fish market', 0.5, 2, 'am'],
+    ['HRN', 'The Golden Horn quays', 0.5, 4], ['VEN', 'Foreign merchants', 0.5, 4], ['NEO', 'The Neorion dockyard', 0.5, 4],
+    ['CHN', 'The harbour chain', 0.5, 4], ['FSH', 'The fish market', 0.5, 3, 'am'],
   ],
   walls: [
-    ['GLD', 'The Golden Gate', 0.5, 3], ['LND', 'The land walls', 0.5, 3], ['STD', 'The monastery of Stoudios', 0.5, 3],
-    ['BLA', 'Blachernae', 0.5, 3],
+    ['GLD', 'The Golden Gate', 0.5, 4], ['LND', 'The land walls', 0.5, 4], ['STD', 'The monastery of Stoudios', 0.5, 4],
+    ['BLA', 'Blachernae', 0.5, 4],
   ],
   dayTrips: [
-    ['BOS', 'Up the Bosphorus', 1, 2], ['CHL', 'Chalcedon', 1, 2], ['PRI', 'The Princes\' Islands', 1, 2],
-    ['HEB', 'The Hebdomon parade ground', 1, 3], ['NIC', 'Nicomedia', 1, 2], ['BLK', 'To the Black Sea mouth', 1, 2],
-    ['SEL', 'Selymbria', 1, 2], ['ANA', 'Hunting in Bithynia', 1, 2],
+    ['BOS', 'Up the Bosphorus', 1, 3], ['CHL', 'Chalcedon', 1, 3], ['PRI', 'The Princes\' Islands', 1, 3],
+    ['HEB', 'The Hebdomon parade ground', 1, 3], ['NIC', 'Nicomedia', 1, 3], ['BLK', 'To the Black Sea mouth', 1, 3],
+    ['SEL', 'Selymbria', 1, 3], ['ANA', 'Hunting in Bithynia', 1, 3],
   ],
   transport: [
-    ['$FRY', 'A Bosphorus ferry', 0.5, 3], ['$LIT', 'A litter', 0.5, 3], ['$HRS', 'A horse along the Via Egnatia', 0.5, 2],
+    ['$FRY', 'A Bosphorus ferry', 0.5, 3], ['$LIT', 'A litter', 0.5, 4], ['$HRS', 'A horse along the Via Egnatia', 0.5, 3],
   ],
 };
 

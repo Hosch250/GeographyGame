@@ -9,7 +9,7 @@ export const meta = {
   title: 'Samarkand',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.22, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1404,
 };
@@ -21,10 +21,10 @@ export const areas = {
   ],
   bibiKhanym: [
     ['BBK', 'The Bibi-Khanym mosque', 0.5, 4], ['ELE', 'Elephants hauling stone', 0.5, 4], ['DOM', 'The great blue dome', 0.5, 4],
-    ['QRN', 'The giant Quran stand', 0.5, 4], ['MDR', 'The madrasa of Bibi-Khanym', 0.5, 4],
+    ['QRN', 'The giant Quran stand', 0.5, 4], ['MDR', 'The madrasa of Bibi-Khanym', 0.5, 3],
   ],
   bazaar: [
-    ['SYB', 'The Siyob bazaar', 0.5, 3, 'am'], ['TIM', 'The new covered market street', 0.5, 4], ['PPR', 'Samarkand paper', 0.5, 4],
+    ['SYB', 'The Siyob bazaar', 0.5, 4, 'am'], ['TIM', 'The new covered market street', 0.5, 4], ['PPR', 'Samarkand paper', 0.5, 4],
     ['SLK', 'The silk weavers', 0.5, 4], ['MLN', 'Melons and grapes', 0.5, 4], ['CRV', 'A caravanserai', 0.5, 4],
   ],
   tombs: [
@@ -32,20 +32,20 @@ export const areas = {
     ['TIL', 'Tilework workshops', 0.5, 4], ['AFR', 'Afrasiab\'s old city', 0.5, 4],
   ],
   gardens: [
-    ['DLK', 'The Dilkusha garden', 0.5, 4], ['BAG', 'The Garden of Paradise', 0.5, 4], ['NQS', 'The Bagh-i Naqsh-i Jahan', 0.5, 4],
+    ['DLK', 'The Dilkusha garden', 0.5, 4], ['BAG', 'The Garden of Paradise', 0.5, 4], ['NQS', 'The Bagh-i Naqsh-i Jahan', 0.5, 3],
     ['TNT', 'A feast in Timur\'s tents', 0.5, 4, 'pm'], ['WIN', 'Wine from gold cups', 0.5, 4, 'pm'], ['CLV', 'Clavijo\'s embassy', 0.5, 4],
   ],
   meadow: [
-    ['KNG', 'The Kan-i Gil meadow', 0.5, 3], ['WED', 'A royal wedding', 0.5, 3, 'pm'], ['PLO', 'A polo match', 0.5, 3],
-    ['JUG', 'Jugglers and acrobats', 0.5, 3], ['HRS', 'Horse races', 0.5, 3], ['ENV', 'Envoys from Ming China', 0.5, 3],
+    ['KNG', 'The Kan-i Gil meadow', 0.5, 4], ['WED', 'A royal wedding', 0.5, 2, 'pm'], ['PLO', 'A polo match', 0.5, 4],
+    ['JUG', 'Jugglers and acrobats', 0.5, 4], ['HRS', 'Horse races', 0.5, 4], ['ENV', 'Envoys from Ming China', 0.5, 4],
   ],
   dayTrips: [
-    ['SHR', 'Shahrisabz', 1, 3], ['AKS', 'The Ak-Saray palace', 1, 3], ['BKH', 'Bukhara', 1, 3], ['ZRF', 'The Zarafshan valley', 1, 3],
-    ['URG', 'Urgut\'s plane trees', 1, 3], ['PNJ', 'Panjakent', 1, 3], ['CHP', 'Chupan-Ata hill', 1, 3],
+    ['SHR', 'Shahrisabz', 1, 3], ['AKS', 'The Ak-Saray palace', 1, 4], ['BKH', 'Bukhara', 1, 3], ['ZRF', 'The Zarafshan valley', 1, 4],
+    ['URG', 'Urgut\'s plane trees', 1, 3], ['PNJ', 'Panjakent', 1, 4], ['CHP', 'Chupan-Ata hill', 1, 3],
     ['DRG', 'The Dargom canal', 1, 3],
   ],
   transport: [
-    ['$HRS', 'A Turkmen horse', 0.5, 3], ['$CML', 'A Bactrian camel', 0.5, 3], ['$ARB', 'An arba cart', 0.5, 4],
+    ['$HRS', 'A Turkmen horse', 0.5, 4], ['$CML', 'A Bactrian camel', 0.5, 4], ['$ARB', 'An arba cart', 0.5, 4],
   ],
 };
 

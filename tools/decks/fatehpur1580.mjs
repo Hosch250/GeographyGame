@@ -9,7 +9,7 @@ export const meta = {
   title: 'Fatehpur Sikri',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.21, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1580,
 };
@@ -24,7 +24,7 @@ export const areas = {
     ['MRM', 'Maryam\'s house', 0.5, 3], ['TRK', 'The Turkish Sultana\'s house', 0.5, 3], ['KHW', 'Akbar\'s sleeping chamber', 0.5, 3],
   ],
   pachisi: [
-    ['PCH', 'Human pachisi in the courtyard', 0.5, 2, 'pm'], ['ANP', 'The Anup Talao pool', 0.5, 3], ['TNS', 'Tansen singing', 0.5, 2, 'pm'],
+    ['PCH', 'Human pachisi in the courtyard', 0.5, 2, 'pm'], ['ANP', 'The Anup Talao pool', 0.5, 3], ['TNS', 'Tansen singing', 0.5, 1, 'pm'],
     ['ANK', 'The Ankh Michauli', 0.5, 3], ['HKM', 'The hakims\' house', 0.5, 3],
   ],
   ibadatKhana: [
@@ -36,15 +36,15 @@ export const areas = {
     ['THR', 'Tying a thread for a wish', 0.5, 3], ['FRY', 'Friday prayers', 0.5, 2, 'am'],
   ],
   workshops: [
-    ['KRK', 'The karkhanas', 0.5, 3], ['PNT', 'The painting studio', 0.5, 3], ['HMZ', 'The Hamzanama paintings', 0.5, 3],
+    ['KRK', 'The karkhanas', 0.5, 3], ['PNT', 'The painting studio', 0.5, 2], ['HMZ', 'The Hamzanama paintings', 0.5, 3],
     ['TRL', 'The translation bureau', 0.5, 3], ['MNT', 'The mint', 0.5, 3], ['CRV', 'The caravanserai', 0.5, 3],
   ],
   dayTrips: [
-    ['AGR', 'Agra Fort', 1, 2], ['HRN', 'The Hiran Minar hunt', 1, 2], ['LAK', 'The great lake', 1, 2], ['BHR', 'Bharatpur marshes', 1, 2],
+    ['AGR', 'Agra Fort', 1, 2], ['HRN', 'The Hiran Minar hunt', 1, 3], ['LAK', 'The great lake', 1, 2], ['BHR', 'Bharatpur marshes', 1, 2],
     ['MTH', 'Mathura', 1, 2], ['VRN', 'Vrindavan', 1, 2], ['SKD', 'Sikandra', 1, 2], ['RFT', 'Rupbas sandstone quarries', 1, 2],
   ],
   transport: [
-    ['$ELE', 'A royal elephant', 0.5, 2], ['$PLQ', 'A palanquin', 0.5, 3], ['$CML', 'A camel', 0.5, 2],
+    ['$ELE', 'A royal elephant', 0.5, 2], ['$PLQ', 'A palanquin', 0.5, 3], ['$CML', 'A camel', 0.5, 3],
   ],
 };
 

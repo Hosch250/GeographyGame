@@ -11,7 +11,7 @@ export const meta = {
   country: 'CHL',
   tileSet: 'WTrek',
   region: 1,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.5 (mean 0.13); a game averages 19 rounds and 13.0 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -104,6 +104,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BUS': 2, '$HOR': 2, '$SHU': 1, '$CTM': 1, 'CUE': 1, 'FRA': 1, 'ITA': 1, 'NOR': 1, 'SKO': 1, 'BRI': 1,
+  'GRE': 1, 'ICE': 1, 'KAY': 1, 'MGR': 1, 'AVA': 1, 'CON': 1, 'GUA': 1, 'MBR': 1, 'MFR': 1, 'PUM': 1,
+  'VFR': 1, 'ATA': 1, 'CHI': 1, 'CHL': 1, 'LEN': 1, 'TOR': 1, 'WIN': 1, 'DIC': 1, 'JOH': 1, 'PAS': 1,
+  'PER': 1, 'LGR': 1, 'PDI': 1, 'SER': 1, 'BAS': 1, 'CAT': 1, 'MIR': 1, 'MOR': 1, 'PGR': 1, 'SAL': 1,
+  'SNR': 1, 'FIN': 2, 'GRY': 1, 'PNT': 2, 'PUD': 1, 'CEN': 1, 'HTL': 1, 'LAA': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

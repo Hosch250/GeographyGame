@@ -9,27 +9,27 @@ export const meta = {
   title: 'Rome',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.27, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 117,
 };
 
 export const areas = {
   fora: [
-    ['FOR', 'The Forum Romanum', 0.5, 3], ['ROS', 'The Rostra', 0.5, 3], ['CUR', 'The Senate house', 0.5, 3],
-    ['VES', 'The House of the Vestals', 0.5, 3], ['TRF', 'Trajan\'s Forum', 0.5, 3], ['COL', 'Trajan\'s Column', 0.5, 3],
+    ['FOR', 'The Forum Romanum', 0.5, 4], ['ROS', 'The Rostra', 0.5, 3], ['CUR', 'The Senate house', 0.5, 4],
+    ['VES', 'The House of the Vestals', 0.5, 4], ['TRF', 'Trajan\'s Forum', 0.5, 4], ['COL', 'Trajan\'s Column', 0.5, 4],
     ['MKT', 'Trajan\'s Market', 0.5, 3, 'am'],
   ],
   palatine: [
     ['DOM', 'The Domus Augustana', 0.5, 3], ['CRC', 'The Circus Maximus races', 0.5, 3, 'pm'],
-    ['HUT', 'The Hut of Romulus', 0.5, 3], ['STA', 'The palace stadium', 0.5, 3], ['SAL', 'Morning call on a patron', 0.5, 2, 'am'],
+    ['HUT', 'The Hut of Romulus', 0.5, 3], ['STA', 'The palace stadium', 0.5, 3], ['SAL', 'Morning call on a patron', 0.5, 4, 'am'],
   ],
   colosseum: [
-    ['AMP', 'Games in the Colosseum', 0.5, 3, 'pm'], ['LUD', 'The Ludus Magnus', 0.5, 3], ['COS', 'The Colossus of Nero', 0.5, 3],
-    ['ARC', 'The Arch of Titus', 0.5, 3], ['TTB', 'The Baths of Titus', 0.5, 3],
+    ['AMP', 'Games in the Colosseum', 0.5, 3, 'pm'], ['LUD', 'The Ludus Magnus', 0.5, 4], ['COS', 'The Colossus of Nero', 0.5, 4],
+    ['ARC', 'The Arch of Titus', 0.5, 4], ['TTB', 'The Baths of Titus', 0.5, 4],
   ],
   campus: [
-    ['PAN', 'Building the new Pantheon', 0.5, 3], ['AGR', 'The Baths of Agrippa', 0.5, 2, 'pm'], ['ARA', 'The Ara Pacis', 0.5, 3],
+    ['PAN', 'Building the new Pantheon', 0.5, 3], ['AGR', 'The Baths of Agrippa', 0.5, 3, 'pm'], ['ARA', 'The Ara Pacis', 0.5, 3],
     ['MAU', 'The Mausoleum of Augustus', 0.5, 3], ['THE', 'The Theatre of Pompey', 0.5, 3], ['DST', 'Domitian\'s stadium', 0.5, 3],
   ],
   capitol: [
@@ -37,16 +37,16 @@ export const areas = {
     ['MAR', 'The Theatre of Marcellus', 0.5, 3], ['BOA', 'The cattle market', 0.5, 3, 'am'],
   ],
   subura: [
-    ['SUB', 'The Subura', 0.5, 3], ['INS', 'A six-storey insula', 0.5, 3], ['TAV', 'A thermopolium', 0.5, 3],
-    ['TRJ', 'The Baths of Trajan', 0.5, 3, 'pm'], ['ESQ', 'Gardens of Maecenas', 0.5, 3], ['CEN', 'A banquet', 0.5, 3, 'pm'],
+    ['SUB', 'The Subura', 0.5, 3], ['INS', 'A six-storey insula', 0.5, 4], ['TAV', 'A thermopolium', 0.5, 3],
+    ['TRJ', 'The Baths of Trajan', 0.5, 3, 'pm'], ['ESQ', 'Gardens of Maecenas', 0.5, 4], ['CEN', 'A banquet', 0.5, 3, 'pm'],
   ],
   dayTrips: [
-    ['OST', 'Ostia', 1, 3], ['POR', 'Trajan\'s harbour at Portus', 1, 2], ['TIB', 'Tibur and Hadrian\'s villa site', 1, 3],
+    ['OST', 'Ostia', 1, 3], ['POR', 'Trajan\'s harbour at Portus', 1, 4], ['TIB', 'Tibur and Hadrian\'s villa site', 1, 3],
     ['APP', 'The Via Appia tombs', 1, 3], ['ALB', 'The Alban Hills', 1, 3], ['PRA', 'Praeneste\'s oracle', 1, 2],
     ['AQU', 'The aqueducts on the Campagna', 1, 3], ['VEI', 'The ruins of Veii', 1, 3],
   ],
   transport: [
-    ['$LIT', 'A litter', 0.5, 3], ['$BRG', 'A Tiber barge', 0.5, 2], ['$CAR', 'A hired carriage, outside the walls', 0.5, 2],
+    ['$LIT', 'A litter', 0.5, 4], ['$BRG', 'A Tiber barge', 0.5, 3], ['$CAR', 'A hired carriage, outside the walls', 0.5, 3],
   ],
 };
 

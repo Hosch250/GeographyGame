@@ -9,7 +9,7 @@ export const meta = {
   title: 'Rapa Nui',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.30, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1722,
 };
@@ -20,16 +20,16 @@ export const areas = {
     ['CRL', 'The crater lake', 0.5, 4], ['CRV', 'Carvers\' basalt tools', 0.5, 4],
   ],
   tongariki: [
-    ['TNG', 'Ahu Tongariki', 0.5, 4], ['SNR', 'Sunrise behind the moai', 0.5, 3, 'am'], ['PTR', 'Petroglyphs', 0.5, 4],
+    ['TNG', 'Ahu Tongariki', 0.5, 3], ['SNR', 'Sunrise behind the moai', 0.5, 4, 'am'], ['PTR', 'Petroglyphs', 0.5, 4],
     ['PKA', 'Pukao topknots', 0.5, 4], ['PRK', 'Puna Pau quarry', 0.5, 4],
   ],
   anakena: [
     ['ANK', 'Anakena beach', 0.5, 4], ['HMT', 'Hotu Matu\'a\'s landing', 0.5, 4], ['NAU', 'Ahu Nau Nau', 0.5, 4],
-    ['PLM', 'The last palms', 0.5, 4], ['SWM', 'Swimming', 0.5, 3, 'pm'],
+    ['PLM', 'The last palms', 0.5, 4], ['SWM', 'Swimming', 0.5, 4, 'pm'],
   ],
   orongo: [
-    ['ORG', 'The Orongo village', 0.5, 3], ['BRD', 'The birdman contest', 0.5, 4], ['MTN', 'Swimming to Motu Nui', 0.5, 3],
-    ['EGG', 'The first sooty tern egg', 0.5, 3, 'am'], ['KAU', 'Rano Kau crater', 0.5, 3],
+    ['ORG', 'The Orongo village', 0.5, 4], ['BRD', 'The birdman contest', 0.5, 4], ['MTN', 'Swimming to Motu Nui', 0.5, 4],
+    ['EGG', 'The first sooty tern egg', 0.5, 3, 'am'], ['KAU', 'Rano Kau crater', 0.5, 4],
   ],
   villages: [
     ['HRE', 'Hare paenga boat houses', 0.5, 4], ['UMU', 'An umu earth oven', 0.5, 4, 'pm'], ['MNV', 'Manavai stone gardens', 0.5, 4],
@@ -40,12 +40,12 @@ export const areas = {
     ['CVE', 'Sea caves', 0.5, 4], ['FSH', 'Fishing for tuna', 0.5, 4, 'am'], ['DTC', 'The Dutch ships', 0.5, 4],
   ],
   dayTrips: [
-    ['TRV', 'Terevaka summit', 1, 3], ['POI', 'The Poike peninsula', 1, 3], ['ANA', 'Ana Kai Tangata cave', 1, 3],
-    ['TPE', 'Te Pito Kura', 1, 3], ['OVH', 'Ovahe beach', 1, 3], ['HNK', 'Hanga Roa bay', 1, 3], ['MTI', 'Motu Iti', 1, 3],
-    ['LVA', 'Lava tubes', 1, 3],
+    ['TRV', 'Terevaka summit', 1, 4], ['POI', 'The Poike peninsula', 1, 4], ['ANA', 'Ana Kai Tangata cave', 1, 4],
+    ['TPE', 'Te Pito Kura', 1, 4], ['OVH', 'Ovahe beach', 1, 4], ['HNK', 'Hanga Roa bay', 1, 4], ['MTI', 'Motu Iti', 1, 2],
+    ['LVA', 'Lava tubes', 1, 4],
   ],
   transport: [
-    ['$WLK', 'Walking the coast path', 0.5, 3], ['$CNO', 'A reed canoe', 0.5, 3], ['$ROD', 'The moai roads', 0.5, 4],
+    ['$WLK', 'Walking the coast path', 0.5, 4], ['$CNO', 'A reed canoe', 0.5, 4], ['$ROD', 'The moai roads', 0.5, 4],
   ],
 };
 

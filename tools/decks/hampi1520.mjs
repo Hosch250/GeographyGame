@@ -8,43 +8,43 @@ export const meta = {
   className: 'Vijayanagara1520Deck',
   title: 'Vijayanagara',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.28, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1520,
 };
 
 export const areas = {
   royalCentre: [
-    ['MHN', 'The Mahanavami platform', 0.5, 4], ['FST', 'The Mahanavami festival', 0.5, 3, 'pm'], ['STP', 'The stepped tank', 0.5, 4],
-    ['QBT', 'The queen\'s bath', 0.5, 4], ['AUD', 'The king\'s audience hall', 0.5, 3, 'am'], ['KDR', 'Krishnadevaraya\'s court', 0.5, 4],
+    ['MHN', 'The Mahanavami platform', 0.5, 3], ['FST', 'The Mahanavami festival', 0.5, 4, 'pm'], ['STP', 'The stepped tank', 0.5, 3],
+    ['QBT', 'The queen\'s bath', 0.5, 3], ['AUD', 'The king\'s audience hall', 0.5, 4, 'am'], ['KDR', 'Krishnadevaraya\'s court', 0.5, 3],
   ],
   zenana: [
-    ['LTS', 'The Lotus Mahal', 0.5, 4], ['ELS', 'The elephant stables', 0.5, 4], ['WCH', 'The watchtowers', 0.5, 4],
-    ['TRS', 'The treasury', 0.5, 4], ['HZR', 'The Hazara Rama temple', 0.5, 4],
+    ['LTS', 'The Lotus Mahal', 0.5, 3], ['ELS', 'The elephant stables', 0.5, 3], ['WCH', 'The watchtowers', 0.5, 3],
+    ['TRS', 'The treasury', 0.5, 3], ['HZR', 'The Hazara Rama temple', 0.5, 3],
   ],
   sacredCentre: [
-    ['VRP', 'The Virupaksha temple', 0.5, 4], ['BZR', 'The Virupaksha bazaar', 0.5, 3, 'am'], ['HMK', 'Hemakuta hill', 0.5, 4],
-    ['GNS', 'The giant Ganesha', 0.5, 4], ['NRS', 'The Lakshmi Narasimha', 0.5, 4], ['DVD', 'Temple dancers', 0.5, 3, 'pm'],
+    ['VRP', 'The Virupaksha temple', 0.5, 3], ['BZR', 'The Virupaksha bazaar', 0.5, 3, 'am'], ['HMK', 'Hemakuta hill', 0.5, 3],
+    ['GNS', 'The giant Ganesha', 0.5, 3], ['NRS', 'The Lakshmi Narasimha', 0.5, 3], ['DVD', 'Temple dancers', 0.5, 2, 'pm'],
   ],
   krishna: [
-    ['KRT', 'The Krishna temple', 0.5, 4], ['KBZ', 'The Krishna bazaar', 0.5, 4], ['HRS', 'Horse traders from Arabia', 0.5, 4],
-    ['GEM', 'Gems sold by the measure', 0.5, 4], ['PTG', 'Portuguese merchants', 0.5, 4],
+    ['KRT', 'The Krishna temple', 0.5, 3], ['KBZ', 'The Krishna bazaar', 0.5, 3], ['HRS', 'Horse traders from Arabia', 0.5, 3],
+    ['GEM', 'Gems sold by the measure', 0.5, 1], ['PTG', 'Portuguese merchants', 0.5, 2],
   ],
   river: [
-    ['VTL', 'The Vitthala temple', 0.5, 4], ['CHR', 'The stone chariot', 0.5, 4], ['MSP', 'The musical pillars', 0.5, 4],
-    ['TNG', 'The Tungabhadra', 0.5, 4], ['CRC', 'Coracle crossing', 0.5, 4], ['KDN', 'The king\'s balance', 0.5, 4],
+    ['VTL', 'The Vitthala temple', 0.5, 3], ['CHR', 'The stone chariot', 0.5, 3], ['MSP', 'The musical pillars', 0.5, 3],
+    ['TNG', 'The Tungabhadra', 0.5, 3], ['CRC', 'Coracle crossing', 0.5, 3], ['KDN', 'The king\'s balance', 0.5, 2],
   ],
   hills: [
-    ['MTG', 'Matanga hill', 0.5, 4, 'am'], ['ACH', 'Achyutaraya site', 0.5, 4], ['BLD', 'The boulder fields', 0.5, 4],
-    ['AQU', 'The aqueducts', 0.5, 4], ['WAL', 'The seven rings of walls', 0.5, 4], ['SNS', 'Sunset over the boulders', 0.5, 3, 'pm'],
+    ['MTG', 'Matanga hill', 0.5, 3, 'am'], ['ACH', 'Achyutaraya site', 0.5, 1], ['BLD', 'The boulder fields', 0.5, 1],
+    ['AQU', 'The aqueducts', 0.5, 2], ['WAL', 'The seven rings of walls', 0.5, 3], ['SNS', 'Sunset over the boulders', 0.5, 3, 'pm'],
   ],
   dayTrips: [
-    ['ANG', 'Anegundi', 1, 3], ['ANJ', 'Anjanadri hill', 1, 3], ['KML', 'Kamalapura', 1, 3], ['HSP', 'Hospet\'s new town', 1, 3],
-    ['PTK', 'Pattadakal', 1, 3], ['AIH', 'Aihole', 1, 3], ['BDM', 'Badami', 1, 3], ['TNK', 'The great tank at Nagalapura', 1, 3],
+    ['ANG', 'Anegundi', 1, 2], ['ANJ', 'Anjanadri hill', 1, 2], ['KML', 'Kamalapura', 1, 2], ['HSP', 'Hospet\'s new town', 1, 2],
+    ['PTK', 'Pattadakal', 1, 4], ['AIH', 'Aihole', 1, 3], ['BDM', 'Badami', 1, 2], ['TNK', 'The great tank at Nagalapura', 1, 2],
   ],
   transport: [
-    ['$PLQ', 'A palanquin', 0.5, 4], ['$ELE', 'An elephant', 0.5, 3], ['$CRC', 'A coracle', 0.5, 3],
+    ['$PLQ', 'A palanquin', 0.5, 3], ['$ELE', 'An elephant', 0.5, 2], ['$CRC', 'A coracle', 0.5, 3],
   ],
 };
 

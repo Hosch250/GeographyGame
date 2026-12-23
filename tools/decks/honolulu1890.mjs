@@ -10,7 +10,7 @@ export const meta = {
   title: 'Honolulu',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.26, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1890,
 };
@@ -33,20 +33,20 @@ export const areas = {
     ['LUA', 'A lūʻau', 0.5, 3, 'pm'], ['UKL', 'The new ukulele', 0.5, 3], ['QNS', 'Queen Kapiʻolani\'s hospital', 0.5, 3],
   ],
   waikiki: [
-    ['WKK', 'Waikīkī beach', 0.5, 2], ['SRF', 'Surfing', 0.5, 2, 'am'], ['KPK', 'Kapiʻolani Park', 0.5, 2],
-    ['AIN', 'ʻĀinahau, Princess Kaʻiulani\'s home', 0.5, 2], ['DMD', 'Lēʻahi, Diamond Head', 0.5, 2],
+    ['WKK', 'Waikīkī beach', 0.5, 3], ['SRF', 'Surfing', 0.5, 2, 'am'], ['KPK', 'Kapiʻolani Park', 0.5, 3],
+    ['AIN', 'ʻĀinahau, Princess Kaʻiulani\'s home', 0.5, 3], ['DMD', 'Lēʻahi, Diamond Head', 0.5, 3],
   ],
   valleys: [
-    ['NUU', 'Nuʻuanu valley', 0.5, 3], ['RYM', 'The Royal Mausoleum', 0.5, 2], ['QEM', 'Queen Emma\'s summer palace', 0.5, 2],
-    ['TRO', 'Taro patches', 0.5, 2], ['MNO', 'Mānoa falls', 0.5, 2],
+    ['NUU', 'Nuʻuanu valley', 0.5, 3], ['RYM', 'The Royal Mausoleum', 0.5, 3], ['QEM', 'Queen Emma\'s summer palace', 0.5, 3],
+    ['TRO', 'Taro patches', 0.5, 3], ['MNO', 'Mānoa falls', 0.5, 2],
   ],
   dayTrips: [
-    ['PLI', 'The Pali lookout', 1, 2], ['PRL', 'Pearl Harbor\'s fishponds', 1, 2], ['KNH', 'Kāneʻohe bay', 1, 2],
-    ['SGP', 'A sugar plantation', 1, 2], ['NSH', 'The North Shore', 1, 2], ['HNM', 'Hanauma Bay', 1, 2], ['WAI', 'Waimea valley', 1, 2],
-    ['MKP', 'Makapuʻu point', 1, 2],
+    ['PLI', 'The Pali lookout', 1, 3], ['PRL', 'Pearl Harbor\'s fishponds', 1, 3], ['KNH', 'Kāneʻohe bay', 1, 3],
+    ['SGP', 'A sugar plantation', 1, 3], ['NSH', 'The North Shore', 1, 3], ['HNM', 'Hanauma Bay', 1, 3], ['WAI', 'Waimea valley', 1, 3],
+    ['MKP', 'Makapuʻu point', 1, 3],
   ],
   transport: [
-    ['$TRM', 'The mule tram', 0.5, 3], ['$ORR', 'The Oahu Railway', 0.5, 2], ['$HRS', 'A horse', 0.5, 2],
+    ['$TRM', 'The mule tram', 0.5, 3], ['$ORR', 'The Oahu Railway', 0.5, 2], ['$HRS', 'A horse', 0.5, 3],
   ],
 };
 

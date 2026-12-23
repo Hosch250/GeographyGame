@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'ViaFrancigena990',
   era: 'then',
   year: 990,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 24 rounds and 12.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1 (mean 0.01); a game averages 24 rounds and 12.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W W C', 'W W C', 'W W C', 'W W C', 'W W C', 'W F'];

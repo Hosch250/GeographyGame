@@ -10,15 +10,15 @@ export const meta = {
   title: 'Kaifeng',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.20, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1120,
 };
 
 export const areas = {
   palace: [
-    ['PAL', 'The palace city', 0.5, 3], ['XHM', 'The Xuande gate', 0.5, 3], ['ACA', 'Huizong\'s painting academy', 0.5, 4],
-    ['GEN', 'The Genyue garden', 0.5, 4], ['RCK', 'Taihu rocks for the emperor', 0.5, 3], ['AUD', 'A morning audience', 0.5, 3, 'am'],
+    ['PAL', 'The palace city', 0.5, 4], ['XHM', 'The Xuande gate', 0.5, 4], ['ACA', 'Huizong\'s painting academy', 0.5, 4],
+    ['GEN', 'The Genyue garden', 0.5, 4], ['RCK', 'Taihu rocks for the emperor', 0.5, 4], ['AUD', 'A morning audience', 0.5, 2, 'am'],
   ],
   imperialWay: [
     ['IWY', 'The Imperial Way', 0.5, 4], ['XGS', 'Xiangguo temple market', 0.5, 4, 'am'], ['ZHU', 'The Zhou bridge', 0.5, 4],
@@ -41,12 +41,12 @@ export const areas = {
     ['SLK', 'The silk shops', 0.5, 4], ['MED', 'The imperial pharmacy', 0.5, 4], ['ICE', 'Ice drinks sellers', 0.5, 4],
   ],
   dayTrips: [
-    ['JML', 'Jinming Pool regatta', 1, 3], ['YLR', 'The Yellow River dikes', 1, 3], ['GNG', 'Gongyi\'s Song tombs', 1, 3],
-    ['SHL', 'Shaolin monastery', 1, 3], ['LYG', 'Luoyang\'s peonies', 1, 3], ['LMN', 'The Longmen grottoes', 1, 3],
+    ['JML', 'Jinming Pool regatta', 1, 4], ['YLR', 'The Yellow River dikes', 1, 3], ['GNG', 'Gongyi\'s Song tombs', 1, 4],
+    ['SHL', 'Shaolin monastery', 1, 3], ['LYG', 'Luoyang\'s peonies', 1, 4], ['LMN', 'The Longmen grottoes', 1, 4],
     ['SGQ', 'Shangqiu', 1, 3], ['QML', 'The Qingming fields', 1, 3],
   ],
   transport: [
-    ['$BRG', 'A canal barge', 0.5, 3], ['$SDN', 'A sedan chair', 0.5, 3], ['$DNK', 'A hired donkey', 0.5, 4],
+    ['$BRG', 'A canal barge', 0.5, 4], ['$SDN', 'A sedan chair', 0.5, 4], ['$DNK', 'A hired donkey', 0.5, 4],
   ],
 };
 

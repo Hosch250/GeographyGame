@@ -9,36 +9,36 @@ export const meta = {
   className: 'Beijing1420Deck',
   title: 'Beijing',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.15, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1420,
 };
 
 export const areas = {
   forbiddenCity: [
-    ['WMN', 'The Meridian Gate', 0.5, 4], ['FTD', 'The Hall of Supreme Harmony', 0.5, 4], ['AUD', 'The New Year audience', 0.5, 3, 'am'],
-    ['INN', 'The inner court', 0.5, 4], ['IGD', 'The imperial garden', 0.5, 3], ['EUN', 'The eunuchs\' offices', 0.5, 4],
+    ['WMN', 'The Meridian Gate', 0.5, 3], ['FTD', 'The Hall of Supreme Harmony', 0.5, 3], ['AUD', 'The New Year audience', 0.5, 3, 'am'],
+    ['INN', 'The inner court', 0.5, 3], ['IGD', 'The imperial garden', 0.5, 3], ['EUN', 'The eunuchs\' offices', 0.5, 3],
   ],
   imperialCity: [
     ['TAM', 'Chengtian gate', 0.5, 4], ['ANC', 'The Ancestral Temple', 0.5, 4], ['SOL', 'The Altar of Land and Grain', 0.5, 4],
-    ['LAK', 'The Western Lakes', 0.5, 4], ['COA', 'Coal Hill', 0.5, 4], ['MIN', 'The ministries', 0.5, 4],
+    ['LAK', 'The Western Lakes', 0.5, 4], ['COA', 'Coal Hill', 0.5, 2], ['MIN', 'The ministries', 0.5, 4],
   ],
   heaven: [
     ['TOH', 'The Temple of Heaven', 0.5, 4], ['SAC', 'The winter sacrifice', 0.5, 3, 'am'], ['AGR', 'The Altar of Agriculture', 0.5, 4],
     ['PLW', 'The emperor\'s ploughing', 0.5, 4], ['QMN', 'The Zhengyang gate', 0.5, 4],
   ],
   markets: [
-    ['DSM', 'The Drum Tower', 0.5, 4], ['BEL', 'The Bell Tower', 0.5, 4], ['JSH', 'Jishuitan harbour', 0.5, 4],
-    ['MKT', 'The Dongsi market', 0.5, 3, 'am'], ['TBT', 'Tribute envoys\' hostel', 0.5, 4], ['GRF', 'The giraffe from Bengal', 0.5, 4],
+    ['DSM', 'The Drum Tower', 0.5, 3], ['BEL', 'The Bell Tower', 0.5, 3], ['JSH', 'Jishuitan harbour', 0.5, 3],
+    ['MKT', 'The Dongsi market', 0.5, 3, 'am'], ['TBT', 'Tribute envoys\' hostel', 0.5, 3], ['GRF', 'The giraffe from Bengal', 0.5, 3],
   ],
   temples: [
-    ['WTS', 'The White Dagoba', 0.5, 4], ['CFX', 'The Confucius temple', 0.5, 4], ['GZJ', 'The Imperial Academy', 0.5, 4],
-    ['NJM', 'The Niujie mosque', 0.5, 4], ['FYT', 'Fayuan temple', 0.5, 4], ['DYG', 'The Dongyue temple', 0.5, 4],
+    ['WTS', 'The White Dagoba', 0.5, 3], ['CFX', 'The Confucius temple', 0.5, 3], ['GZJ', 'The Imperial Academy', 0.5, 3],
+    ['NJM', 'The Niujie mosque', 0.5, 3], ['FYT', 'Fayuan temple', 0.5, 3], ['DYG', 'The Dongyue temple', 0.5, 3],
   ],
   hutongs: [
     ['HUT', 'The hutongs', 0.5, 4], ['SQY', 'A courtyard house', 0.5, 4], ['TEA', 'A teahouse', 0.5, 4],
-    ['OPR', 'A southern opera troupe', 0.5, 4, 'pm'], ['DMP', 'Dumplings at a street stall', 0.5, 4], ['LNT', 'The Lantern Festival', 0.5, 4, 'pm'],
+    ['OPR', 'A southern opera troupe', 0.5, 3, 'pm'], ['DMP', 'Dumplings at a street stall', 0.5, 4], ['LNT', 'The Lantern Festival', 0.5, 2, 'pm'],
   ],
   dayTrips: [
     ['MTB', 'The Ming tombs site', 1, 3], ['JYG', 'Juyong Pass', 1, 3], ['WAL', 'The Great Wall', 1, 3], ['TGZ', 'Tongzhou canal port', 1, 3],
@@ -46,7 +46,7 @@ export const areas = {
     ['YQS', 'Jade Spring Hill', 1, 3],
   ],
   transport: [
-    ['$SDN', 'A sedan chair', 0.5, 4], ['$CML', 'A camel train', 0.5, 4], ['$CNL', 'A Grand Canal boat', 0.5, 3],
+    ['$SDN', 'A sedan chair', 0.5, 4], ['$CML', 'A camel train', 0.5, 3], ['$CNL', 'A Grand Canal boat', 0.5, 2],
   ],
 };
 

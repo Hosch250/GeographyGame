@@ -9,7 +9,7 @@ export const meta = {
   countries: ['USA'],
   tileSet: 'Route66',
   region: 0,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.59); a game averages 42 rounds and 29.6 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const legs = [
@@ -99,6 +99,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'STL': 3, 'ABA': 3, 'LAX': 2, 'ARC': 2, 'BAG': 2, 'BLU': 2, 'CHA': 2, 'CLI': 2, 'GAL': 2, 'GCA': 2,
+  'MER': 2, 'MET': 2, 'OAT': 2, 'OKC': 2, 'ORD': 2, 'PET': 2, 'POP': 2, 'ROY': 2, 'SAN': 2, 'SEL': 2,
+  'STA': 2, 'TED': 2, 'TUL': 2, 'UNI': 2, 'WIG': 2, 'ART': 2, 'BEA': 2, 'BEG': 2, 'COZ': 2, 'GEM': 2,
+  'LOU': 2, 'PON': 2, 'SPR': 2, 'ABQ': 2, 'BIG': 2, 'BLH': 2, 'CAD': 2, 'GRE': 2, 'MID': 2, 'SFE': 2,
+  'TUC': 2, '$CON': 2, '$DRV': 2, '$MOJ': 2, '$MOT': 2, '$OZA': 2, '$SWC': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

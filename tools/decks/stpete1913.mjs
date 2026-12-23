@@ -8,8 +8,8 @@ export const meta = {
   className: 'StPetersburg1913Deck',
   title: 'St Petersburg',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.17, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1913,
 };
@@ -21,15 +21,15 @@ export const areas = {
   ],
   nevsky: [
     ['NEV', 'Nevsky Prospect', 0.5, 4], ['KZN', 'The Kazan Cathedral', 0.5, 4], ['SNG', 'The Singer building', 0.5, 4],
-    ['GST', 'Gostiny Dvor', 0.5, 3, 'am'], ['ELS', 'Eliseyev\'s food hall', 0.5, 4], ['SPB', 'The Church on Spilled Blood', 0.5, 4],
+    ['GST', 'Gostiny Dvor', 0.5, 3, 'am'], ['ELS', 'Eliseyev\'s food hall', 0.5, 3], ['SPB', 'The Church on Spilled Blood', 0.5, 4],
   ],
   theatres: [
     ['MAR', 'The Mariinsky ballet', 0.5, 3, 'pm'], ['ALX', 'The Alexandrinsky', 0.5, 3, 'pm'], ['DOG', 'The Stray Dog cabaret', 0.5, 3, 'pm'],
     ['CNS', 'The Conservatory', 0.5, 3], ['ROM', 'The tercentenary celebrations', 0.5, 3],
   ],
   islands: [
-    ['PPF', 'The Peter and Paul Fortress', 0.5, 4], ['GUN', 'The noon gun', 0.5, 3, 'am'], ['MSQ', 'The new mosque', 0.5, 4],
-    ['SPT', 'The Spit of Vasilievsky Island', 0.5, 4], ['KUN', 'The Kunstkamera', 0.5, 4], ['ACD', 'The Academy of Arts', 0.5, 4],
+    ['PPF', 'The Peter and Paul Fortress', 0.5, 3], ['GUN', 'The noon gun', 0.5, 3, 'am'], ['MSQ', 'The new mosque', 0.5, 3],
+    ['SPT', 'The Spit of Vasilievsky Island', 0.5, 3], ['KUN', 'The Kunstkamera', 0.5, 4], ['ACD', 'The Academy of Arts', 0.5, 4],
   ],
   vyborg: [
     ['PUT', 'The Putilov works', 0.5, 3], ['FIN', 'The Finland Station', 0.5, 3], ['STR', 'A strike meeting', 0.5, 3],
@@ -41,11 +41,11 @@ export const areas = {
   ],
   dayTrips: [
     ['TSK', 'Tsarskoye Selo', 1, 3], ['PTH', 'Peterhof fountains', 1, 3], ['PAV', 'Pavlovsk', 1, 3], ['KRN', 'Kronstadt', 1, 3],
-    ['GAT', 'Gatchina', 1, 3], ['OZK', 'The islands\' dachas', 1, 4], ['TRK', 'The Terijoki seaside', 1, 3],
+    ['GAT', 'Gatchina', 1, 3], ['OZK', 'The islands\' dachas', 1, 3], ['TRK', 'The Terijoki seaside', 1, 4],
     ['SLB', 'Shlisselburg fortress', 1, 3],
   ],
   transport: [
-    ['$TRM', 'The tram', 0.5, 4], ['$DRS', 'A droshky', 0.5, 4], ['$STM', 'A Neva steamer', 0.5, 3],
+    ['$TRM', 'The tram', 0.5, 3], ['$DRS', 'A droshky', 0.5, 4], ['$STM', 'A Neva steamer', 0.5, 2],
   ],
 };
 

@@ -9,15 +9,15 @@ export const meta = {
   title: 'Paris',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.28, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1789,
 };
 
 export const areas = {
   palaisRoyal: [
-    ['PRY', 'The Palais-Royal', 0.5, 2], ['DES', 'Desmoulins on a café table', 0.5, 2], ['CFF', 'Café de Foy', 0.5, 2, 'pm'],
-    ['BKS', 'Pamphlet sellers', 0.5, 2], ['CMD', 'The Comédie-Française', 0.5, 2, 'pm'],
+    ['PRY', 'The Palais-Royal', 0.5, 3], ['DES', 'Desmoulins on a café table', 0.5, 3], ['CFF', 'Café de Foy', 0.5, 2, 'pm'],
+    ['BKS', 'Pamphlet sellers', 0.5, 3], ['CMD', 'The Comédie-Française', 0.5, 2, 'pm'],
   ],
   cite: [
     ['NDM', 'Notre-Dame', 0.5, 3], ['STC', 'The Sainte-Chapelle', 0.5, 3], ['CON', 'The Conciergerie', 0.5, 3],
@@ -28,24 +28,24 @@ export const areas = {
     ['BRD', 'A bread queue', 0.5, 2, 'am'], ['MRS', 'The Marais mansions', 0.5, 3], ['VOS', 'The Place Royale', 0.5, 3],
   ],
   leftBank: [
-    ['SOR', 'The Sorbonne', 0.5, 3], ['LUX', 'The Luxembourg garden', 0.5, 3], ['COR', 'The Cordeliers club', 0.5, 2, 'pm'],
-    ['PRC', 'The Café Procope', 0.5, 3], ['STG', 'The new Sainte-Geneviève', 0.5, 3], ['INV', 'The Invalides armoury', 0.5, 3],
+    ['SOR', 'The Sorbonne', 0.5, 3], ['LUX', 'The Luxembourg garden', 0.5, 3], ['COR', 'The Cordeliers club', 0.5, 3, 'pm'],
+    ['PRC', 'The Café Procope', 0.5, 1], ['STG', 'The new Sainte-Geneviève', 0.5, 3], ['INV', 'The Invalides armoury', 0.5, 3],
   ],
   royal: [
-    ['TUI', 'The Tuileries garden', 0.5, 2], ['LVR', 'The Louvre Salon', 0.5, 2], ['LXV', 'The Place Louis XV', 0.5, 2],
+    ['TUI', 'The Tuileries garden', 0.5, 3], ['LVR', 'The Louvre Salon', 0.5, 3], ['LXV', 'The Place Louis XV', 0.5, 3],
     ['CHE', 'The Champs-Élysées', 0.5, 3], ['ACD', 'The Académie', 0.5, 3],
   ],
   markets: [
-    ['HAL', 'Les Halles', 0.5, 2, 'am'], ['STE', 'Saint-Eustache', 0.5, 3], ['INN', 'The Cemetery of the Innocents', 0.5, 3],
-    ['SLN', 'Madame Geoffrin\'s old salon', 0.5, 2, 'pm'], ['OPR', 'The Opéra', 0.5, 2, 'pm'], ['BLV', 'The boulevards', 0.5, 3],
+    ['HAL', 'Les Halles', 0.5, 3, 'am'], ['STE', 'Saint-Eustache', 0.5, 3], ['INN', 'The Cemetery of the Innocents', 0.5, 3],
+    ['SLN', 'Madame Geoffrin\'s old salon', 0.5, 3, 'pm'], ['OPR', 'The Opéra', 0.5, 3, 'pm'], ['BLV', 'The boulevards', 0.5, 3],
   ],
   dayTrips: [
-    ['VER', 'The Estates-General at Versailles', 1, 2], ['TEN', 'The Tennis Court Oath', 1, 2], ['STD', 'Saint-Denis', 1, 2],
-    ['MON', 'The Montmartre windmills', 1, 2], ['SCL', 'Saint-Cloud', 1, 2], ['FON', 'Fontainebleau', 1, 2],
-    ['SEV', 'The Sèvres porcelain works', 1, 2], ['VIN', 'Vincennes', 1, 2],
+    ['VER', 'The Estates-General at Versailles', 1, 3], ['TEN', 'The Tennis Court Oath', 1, 3], ['STD', 'Saint-Denis', 1, 3],
+    ['MON', 'The Montmartre windmills', 1, 3], ['SCL', 'Saint-Cloud', 1, 3], ['FON', 'Fontainebleau', 1, 3],
+    ['SEV', 'The Sèvres porcelain works', 1, 3], ['VIN', 'Vincennes', 1, 3],
   ],
   transport: [
-    ['$FCR', 'A fiacre', 0.5, 3], ['$COC', 'The coche d\'eau', 0.5, 2], ['$CAR', 'The Versailles carabas', 0.5, 2],
+    ['$FCR', 'A fiacre', 0.5, 3], ['$COC', 'The coche d\'eau', 0.5, 3], ['$CAR', 'The Versailles carabas', 0.5, 3],
   ],
 };
 

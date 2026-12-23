@@ -11,7 +11,7 @@ export const meta = {
   country: 'JPN',
   tileSet: 'KumanoKodo',
   region: 4,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.9 (mean 0.32); a game averages 23 rounds and 18.2 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -109,6 +109,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BAG': 1, '$BOT': 1, '$BUS': 1, '$TRN': 1, 'ECH': 1, 'FUN': 1, 'HYA': 1, 'KOG': 1, 'KOT': 1, 'OGU': 1,
+  'UKE': 1, 'DAI': 1, 'HON': 1, 'KAM': 1, 'KAW': 1, 'KUM': 1, 'OYU': 1, 'SEN': 1, 'TSB': 1, 'WAT': 1,
+  'YUN': 1, 'FUS': 1, 'HOS': 1, 'CHI': 1, 'GYU': 1, 'JUJ': 1, 'MIN': 1, 'NOJ': 1, 'TSU': 1, 'DSS': 1,
+  'HAY': 2, 'KAT': 1, 'NAC': 1, 'NFA': 2, 'SEI': 1, 'SHI': 1, 'KIR': 1, 'TAI': 1, 'TKH': 1, 'TKK': 1,
+  'TOT': 1, 'KOY': 1, 'MIU': 1, 'OBA': 1, 'OKU': 1, 'OMA': 1, 'SHU': 1, 'TAK': 1, 'TAN': 1, 'TCI': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

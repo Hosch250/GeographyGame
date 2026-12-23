@@ -10,7 +10,7 @@ export const meta = {
   countries: ['TUR', 'UZB', 'CHN'],
   tileSet: 'SilkRoad',
   region: 4,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.2 (mean 0.53); a game averages 25 rounds and 14.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const legs = [
@@ -95,6 +95,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'SST': 2, 'IST': 2, 'SIR': 2, 'SKD': 2, 'XNS': 2, 'BLM': 2, 'BOS': 2, 'CAR': 2, 'CIS': 2, 'GAL': 2,
+  'GBZ': 2, 'HAM': 2, 'HAS': 2, 'KAD': 2, 'SPB': 2, 'SUL': 1, 'TOP': 1, 'XIY': 1, 'BEL': 1, 'BIA': 1,
+  'BIB': 1, 'BUK': 1, 'BWG': 1, 'GRM': 1, 'GUR': 1, 'HSH': 1, 'HUA': 1, 'KON': 1, 'LYA': 1, 'MUS': 1,
+  'PLO': 1, 'REG': 1, 'SHA': 1, 'SHM': 1, 'SHZ': 1, 'SIY': 1, 'TAN': 1, 'TER': 1, 'ULU': 1, 'WAL': 1,
+  '$CAS': 1, '$DUN': 1, '$FTA': 1, '$FUR': 1, '$KAS': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

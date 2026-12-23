@@ -12,7 +12,7 @@ export const meta = {
   country: 'TZA',
   tileSet: 'Kilimanjaro',
   region: 3,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.6 (mean 0.20); a game averages 20 rounds and 10.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
 };
 
 // summit night and the walk down share the last day, so the route camps at high camp the night before
@@ -109,6 +109,16 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$CHF': 1, '$JEE': 1, '$POR': 1, '$RES': 1, 'HEA': 1, 'ACC': 1, 'ALP': 1, 'COL': 1, 'RAI': 1, 'BAF': 1,
+  'CRA': 1, 'SCH': 1, 'ASH': 1, 'GLA': 1, 'MID': 1, 'REU': 1, 'SUN': 1, 'UHU': 1, 'BAR': 1, 'BWA': 1,
+  'GRO': 1, 'KAC': 1, 'KAR': 1, 'KIS': 1, 'LAV': 1, 'SHC': 1, 'SHI': 1, 'SHR': 1, 'MOS': 1, 'STE': 1,
+  'MWE': 1, 'GIL': 1, 'KIB': 1, 'MIL': 1, 'MWG': 2, 'HOR': 1, 'MAG': 2, 'MAN': 1, 'MAU': 1, 'MCC': 1,
+  'MTI': 1, 'SAD': 1, 'ZEB': 1, 'KIK': 1, 'MAW': 1, 'SIM': 1, 'MAR': 1, 'UMC': 1, 'LEM': 1, 'MAC': 1,
+  'RON': 1, 'UMB': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });
