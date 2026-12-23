@@ -23,10 +23,23 @@ function storedTree(userId: string | undefined, era: Era): TourDeckView[] | unde
   }
 }
 
+let starter: Promise<Trees | undefined> | undefined;
+
+/**
+ * The trees as a new player sees them, no stamps and only the continents' visas: public/tour-tree.json, the API's own
+ * answer when the client was built (GeographyGame.Tests' StaticFileTests keeps it so). Loaded once, for a first visit.
+ */
+function loadStarter() {
+  return (starter ??= fetch("/tour-tree.json")
+    .then((r) => (r.ok ? (r.json() as Promise<Partial<Trees>>) : undefined))
+    .then((t) => (Array.isArray(t?.decks) ? { decks: t.decks, then: Array.isArray(t.then) ? t.then : [] } : undefined))
+    .catch(() => undefined));
+}
+
 /**
  * The Grand Tour's two trees, today's and the past's, with the player's stamps and visas. The trees this browser last
- * saw show at once while the latest load (the server checks visas whatever the page shows). Refetches when the window
- * regains focus.
+ * saw show at once while the latest load (the server checks visas whatever the page shows); on a first visit, the trees
+ * a new player sees, before the player is even known. Refetches when the window regains focus.
  */
 export default function useTour(userId: string | undefined) {
   const [views, setViews] = useState<Trees | undefined>(() => stored(userId));
@@ -38,6 +51,17 @@ export default function useTour(userId: string | undefined) {
     setViews(stored(userId));
   }
   const requestId = useRef(0);
+
+  // nothing stored: draw the new player's trees until the player's own arrive, never over them
+  const empty = views === undefined;
+  useEffect(() => {
+    if (!empty) return;
+    let live = true;
+    loadStarter().then((trees) => live && trees && setViews((v) => v ?? trees));
+    return () => {
+      live = false;
+    };
+  }, [empty, viewsFor]);
 
   const refresh = useCallback(async () => {
     if (!userId) return;

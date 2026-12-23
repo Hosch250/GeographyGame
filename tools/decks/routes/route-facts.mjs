@@ -4,8 +4,8 @@
 //
 // Names come from the generated C# deck and icons from the route module. A place's blurb and map pin come from the
 // route's own details/<deck>.json ({ CODE: { blurb, at? } }) when it has one, and otherwise from a destination deck
-// with the same place (matched by name, its parent decks in GrandTourTree.cs first): a journey shares most of its
-// sights with the cities on its way. A place with neither is left out, so its sheet says there are no details yet.
+// the route passes through (its parents in GrandTourTree.cs and theirs) with a place of the same name: a journey shares
+// most of its sights with the cities on its way. A place with neither is left out, so its sheet says there are no details yet.
 // Weather tiles are left out too. The past's routes have their own histories
 // (../then-facts.mjs) and are skipped.
 // Runs again safely: each file is rewritten whole.
@@ -63,8 +63,10 @@ for (const file of readdirSync(new URL('./', import.meta.url)).filter((f) => f.e
   if (!/^export const meta\b/m.test(src) || /era: 'then'/.test(src)) continue;
   const mod = await loadRoute(id);
   if (!mod.meta.tileSet || !existsSync(repo(`GeographyGame.Games/Decks/${mod.meta.className}.cs`))) continue;
-  // the decks on the route first, then every other destination deck
-  const order = [...parentsOf(id).filter((p) => places.has(p)), ...[...places.keys()].filter((p) => !parentsOf(id).includes(p))];
+  // only the decks the route passes through, its parents and theirs: a place of the same name anywhere else is another
+  // place (the Overland Track's Acropolis is a Tasmanian mountain, not Athens's)
+  const near = [...new Set([...parentsOf(id), ...parentsOf(id).flatMap(parentsOf)])];
+  const order = near.filter((p) => places.has(p));
   const ownFile = new URL(`details/${id}.json`, import.meta.url);
   const own = existsSync(ownFile) ? JSON.parse(readFileSync(ownFile, 'utf8')) : {};
   const tiles = {};

@@ -1,45 +1,289 @@
 {
-  "BEG": { "blurb": "The brown sign on Adams Street in Chicago marking the start of Route 66.", "at": [41.8794, -87.6244] },
-  "LOU": { "blurb": "A Chicago diner near the start of the road, serving breakfast since 1923.", "at": [41.8792, -87.6409] },
-  "ART": { "blurb": "Chicago's great art museum, guarded by two bronze lions.", "at": [41.8796, -87.6237] },
-  "BEA": { "blurb": "Cloud Gate, the mirrored steel sculpture in Millennium Park.", "at": [41.8827, -87.6233] },
-  "GEM": { "blurb": "A giant fibreglass astronaut holding a rocket outside a diner in Illinois.", "at": [41.3089, -88.1464] },
-  "PON": { "blurb": "A small-town Illinois museum of Route 66 history.", "at": [40.8803, -88.6297] },
-  "SPR": { "blurb": "Illinois's capital, where Abraham Lincoln lived before he became president.", "at": [39.7973, -89.6450] },
-  "COZ": { "blurb": "A Springfield diner that claims to have invented the corn dog on a stick.", "at": [39.7650, -89.6800] },
-  "CHA": { "blurb": "An old bridge over the Mississippi with a famous 22-degree bend in the middle.", "at": [38.7600, -90.1750] },
-  "ARC": { "blurb": "The 630-foot stainless-steel arch in St. Louis, the gateway to the West.", "at": [38.6247, -90.1848] },
-  "TED": { "blurb": "A St. Louis stand serving custard so thick it is handed out upside down.", "at": [38.5875, -90.2850] },
-  "MER": { "blurb": "A Missouri cave billboarded for miles, said to have hidden Jesse James.", "at": [38.2333, -91.0833] },
-  "GAL": { "blurb": "A Kansas mining town on the road's short 13-mile run through the state.", "at": [37.0759, -94.6396] },
-  "BLU": { "blurb": "A smiling blue whale built in a pond in Oklahoma in the 1970s.", "at": [36.1958, -95.7206] },
-  "TUL": { "blurb": "The Oklahoma oil city of Art Deco towers, home of Route 66's founder Cyrus Avery.", "at": [36.1540, -95.9928] },
-  "POP": { "blurb": "A soda stop in Arcadia with a 66-foot bottle sculpture lit up at night.", "at": [35.6595, -97.3270] },
-  "OKC": { "blurb": "The memorial to the 168 people killed in the 1995 Oklahoma City bombing.", "at": [35.4729, -97.5170] },
-  "CLI": { "blurb": "Oklahoma's state museum of Route 66 history.", "at": [35.5153, -98.9670] },
-  "STL": { "blurb": "St. Louis's main airport.", "at": [38.7487, -90.3700] },
-  "CAD": { "blurb": "Ten Cadillacs buried nose-first in a Texas field, covered in spray paint.", "at": [35.1872, -101.9871] },
-  "BIG": { "blurb": "An Amarillo steakhouse where a 72-ounce steak is free if finished in an hour.", "at": [35.1931, -101.7547] },
-  "MID": { "blurb": "A café in Adrian, Texas, at the exact midpoint between Chicago and Los Angeles.", "at": [35.2742, -102.6650] },
-  "TUC": { "blurb": "A New Mexico town of glowing neon motel signs.", "at": [35.1717, -103.7250] },
-  "BLH": { "blurb": "A deep, clear blue spring in Santa Rosa, popular with divers.", "at": [34.9406, -104.6728] },
-  "SFE": { "blurb": "The pre-1937 loop of the road through New Mexico's old adobe capital.", "at": [35.6870, -105.9378] },
-  "ABQ": { "blurb": "The plaza and adobe church at the heart of Albuquerque, founded in 1706.", "at": [35.0962, -106.6698] },
-  "GRE": { "blurb": "New Mexico's favourite burger, topped with roasted green chiles." },
-  "PET": { "blurb": "A park of fossilised logs and colourful badlands, the only national park Route 66 crosses.", "at": [35.0656, -109.7820] },
-  "WIG": { "blurb": "A 1950s motel of concrete teepees in Holbrook, Arizona.", "at": [34.9025, -110.1650] },
-  "STA": { "blurb": "A Winslow street corner made famous by the Eagles song.", "at": [35.0242, -110.6966] },
-  "MET": { "blurb": "A crater almost a mile wide left by a meteorite 50,000 years ago.", "at": [35.0275, -111.0225] },
-  "GCA": { "blurb": "A detour north from Williams to the South Rim of the Grand Canyon.", "at": [36.0544, -112.1401] },
-  "SEL": { "blurb": "An Arizona town that helped save the old road, full of Route 66 shops.", "at": [35.3250, -112.8769] },
-  "OAT": { "blurb": "A gold-rush town in Arizona where wild burros wander the main street.", "at": [35.0264, -114.3833] },
-  "ROY": { "blurb": "A 1938 motel and café in the Mojave with a famous boomerang sign.", "at": [34.5583, -115.7442] },
-  "BAG": { "blurb": "A desert café in Newberry Springs made famous by a 1987 film.", "at": [34.8264, -116.6889] },
-  "SAN": { "blurb": "The pier in Santa Monica where a sign marks the end of the trail.", "at": [34.0092, -118.4975] },
-  "$DRV": { "blurb": "A long, straight drive across the open Great Plains." },
-  "$MOJ": { "blurb": "The road across the Mojave Desert to California." },
-  "$OZA": { "blurb": "The road through the wooded hills of the Missouri Ozarks." },
-  "$SWC": { "blurb": "Amtrak's train from Chicago to Los Angeles, much of it along the old road." },
-  "$CON": { "blurb": "A convertible rented for the classic road trip." },
-  "$MOT": { "blurb": "A motorcycle rented for the ride west." }
+  "BEG": {
+    "blurb": "The brown sign on Adams Street in Chicago marking the start of Route 66.",
+    "at": [
+      41.8794,
+      -87.6244
+    ]
+  },
+  "LOU": {
+    "blurb": "A Chicago diner near the start of the road, serving breakfast since 1923.",
+    "at": [
+      41.8792,
+      -87.6409
+    ]
+  },
+  "ART": {
+    "blurb": "Chicago's great art museum, guarded by two bronze lions.",
+    "at": [
+      41.8796,
+      -87.6237
+    ]
+  },
+  "BEA": {
+    "blurb": "Cloud Gate, the mirrored steel sculpture in Millennium Park.",
+    "at": [
+      41.8827,
+      -87.6233
+    ]
+  },
+  "GEM": {
+    "blurb": "A giant fibreglass astronaut holding a rocket outside a diner in Illinois.",
+    "at": [
+      41.3089,
+      -88.1464
+    ]
+  },
+  "PON": {
+    "blurb": "A small-town Illinois museum of Route 66 history.",
+    "at": [
+      40.8803,
+      -88.6297
+    ]
+  },
+  "SPR": {
+    "blurb": "Illinois's capital, where Abraham Lincoln lived before he became president.",
+    "at": [
+      39.7973,
+      -89.645
+    ]
+  },
+  "COZ": {
+    "blurb": "A Springfield diner that claims to have invented the corn dog on a stick.",
+    "at": [
+      39.765,
+      -89.68
+    ]
+  },
+  "CHA": {
+    "blurb": "An old bridge over the Mississippi with a famous 22-degree bend in the middle.",
+    "at": [
+      38.76,
+      -90.175
+    ]
+  },
+  "ARC": {
+    "blurb": "The 630-foot stainless-steel arch in St. Louis, the gateway to the West.",
+    "at": [
+      38.6247,
+      -90.1848
+    ]
+  },
+  "TED": {
+    "blurb": "A St. Louis stand serving custard so thick it is handed out upside down.",
+    "at": [
+      38.5875,
+      -90.285
+    ]
+  },
+  "MER": {
+    "blurb": "A Missouri cave billboarded for miles, said to have hidden Jesse James.",
+    "at": [
+      38.2333,
+      -91.0833
+    ]
+  },
+  "GAL": {
+    "blurb": "A Kansas mining town on the road's short 13-mile run through the state.",
+    "at": [
+      37.0759,
+      -94.6396
+    ]
+  },
+  "BLU": {
+    "blurb": "A smiling blue whale built in a pond in Oklahoma in the 1970s.",
+    "at": [
+      36.1958,
+      -95.7206
+    ]
+  },
+  "TUL": {
+    "blurb": "The Oklahoma oil city of Art Deco towers, home of Route 66's founder Cyrus Avery.",
+    "at": [
+      36.154,
+      -95.9928
+    ]
+  },
+  "POP": {
+    "blurb": "A soda stop in Arcadia with a 66-foot bottle sculpture lit up at night.",
+    "at": [
+      35.6595,
+      -97.327
+    ]
+  },
+  "OKC": {
+    "blurb": "The memorial to the 168 people killed in the 1995 Oklahoma City bombing.",
+    "at": [
+      35.4729,
+      -97.517
+    ]
+  },
+  "CLI": {
+    "blurb": "Oklahoma's state museum of Route 66 history.",
+    "at": [
+      35.5153,
+      -98.967
+    ]
+  },
+  "STL": {
+    "blurb": "St. Louis's main airport.",
+    "at": [
+      38.7487,
+      -90.37
+    ]
+  },
+  "CAD": {
+    "blurb": "Ten Cadillacs buried nose-first in a Texas field, covered in spray paint.",
+    "at": [
+      35.1872,
+      -101.9871
+    ]
+  },
+  "BIG": {
+    "blurb": "An Amarillo steakhouse where a 72-ounce steak is free if finished in an hour.",
+    "at": [
+      35.1931,
+      -101.7547
+    ]
+  },
+  "MID": {
+    "blurb": "A café in Adrian, Texas, at the exact midpoint between Chicago and Los Angeles.",
+    "at": [
+      35.2742,
+      -102.665
+    ]
+  },
+  "TUC": {
+    "blurb": "A New Mexico town of glowing neon motel signs.",
+    "at": [
+      35.1717,
+      -103.725
+    ]
+  },
+  "BLH": {
+    "blurb": "A deep, clear blue spring in Santa Rosa, popular with divers.",
+    "at": [
+      34.9406,
+      -104.6728
+    ]
+  },
+  "SFE": {
+    "blurb": "The pre-1937 loop of the road through New Mexico's old adobe capital.",
+    "at": [
+      35.687,
+      -105.9378
+    ]
+  },
+  "ABQ": {
+    "blurb": "The plaza and adobe church at the heart of Albuquerque, founded in 1706.",
+    "at": [
+      35.0962,
+      -106.6698
+    ]
+  },
+  "GRE": {
+    "blurb": "New Mexico's favourite burger, topped with roasted green chiles."
+  },
+  "PET": {
+    "blurb": "A park of fossilised logs and colourful badlands, the only national park Route 66 crosses.",
+    "at": [
+      35.0656,
+      -109.782
+    ]
+  },
+  "WIG": {
+    "blurb": "A 1950s motel of concrete teepees in Holbrook, Arizona.",
+    "at": [
+      34.9025,
+      -110.165
+    ]
+  },
+  "STA": {
+    "blurb": "A Winslow street corner made famous by the Eagles song.",
+    "at": [
+      35.0242,
+      -110.6966
+    ]
+  },
+  "MET": {
+    "blurb": "A crater almost a mile wide left by a meteorite 50,000 years ago.",
+    "at": [
+      35.0275,
+      -111.0225
+    ]
+  },
+  "GCA": {
+    "blurb": "A detour north from Williams to the South Rim of the Grand Canyon.",
+    "at": [
+      36.0544,
+      -112.1401
+    ]
+  },
+  "SEL": {
+    "blurb": "An Arizona town that helped save the old road, full of Route 66 shops.",
+    "at": [
+      35.325,
+      -112.8769
+    ]
+  },
+  "OAT": {
+    "blurb": "A gold-rush town in Arizona where wild burros wander the main street.",
+    "at": [
+      35.0264,
+      -114.3833
+    ]
+  },
+  "ROY": {
+    "blurb": "A 1938 motel and café in the Mojave with a famous boomerang sign.",
+    "at": [
+      34.5583,
+      -115.7442
+    ]
+  },
+  "BAG": {
+    "blurb": "A desert café in Newberry Springs made famous by a 1987 film.",
+    "at": [
+      34.8264,
+      -116.6889
+    ]
+  },
+  "SAN": {
+    "blurb": "The pier in Santa Monica where a sign marks the end of the trail.",
+    "at": [
+      34.0092,
+      -118.4975
+    ]
+  },
+  "$DRV": {
+    "blurb": "A long, straight drive across the open Great Plains."
+  },
+  "$MOJ": {
+    "blurb": "The road across the Mojave Desert to California."
+  },
+  "$OZA": {
+    "blurb": "The road through the wooded hills of the Missouri Ozarks."
+  },
+  "$SWC": {
+    "blurb": "Amtrak's train from Chicago to Los Angeles, much of it along the old road."
+  },
+  "$CON": {
+    "blurb": "A convertible rented for the classic road trip."
+  },
+  "$MOT": {
+    "blurb": "A motorcycle rented for the ride west."
+  },
+  "UNI": {
+    "blurb": "Chicago's grand 1925 railway station, a few blocks from the sign where Route 66 begins.",
+    "at": [
+      41.8787,
+      -87.6403
+    ]
+  },
+  "ABA": {
+    "blurb": "Albuquerque's airport, halfway along the road in New Mexico.",
+    "at": [
+      35.0402,
+      -106.609
+    ]
+  }
 }

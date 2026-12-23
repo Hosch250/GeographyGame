@@ -1,0 +1,14 @@
+{
+  "name": "geographygame-site-tools",
+  "private": true,
+  "type": "module",
+  "description": "Build-time tools for the pages and preview pictures links and search engines see",
+  "scripts": {
+    "export": "node export-site.mjs",
+    "images": "node og-images.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "upng-js": "^2.1.0"
+  }
+}

@@ -5,6 +5,9 @@
 .gg .dx-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .gg .dx-head h1 { margin: 4px 0 0; font-size: 22px; }
 .gg .dx-count { margin: 0; color: var(--accent); font-weight: 700; font-size: 13px; }
+.gg .dx-blurb { margin: 0; font-size: 15px; line-height: 1.45; max-width: 75ch; }
+.gg .dx-related { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.gg .dx-related .btn { margin-right: 6px; }
 .gg .dx-rules { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; max-width: 75ch; }
 .gg .dx-search { max-width: 320px; }
 

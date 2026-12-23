@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
 import { ApiError } from "../api/http";
-import { getDeck, type DeckView } from "../api/decks";
+import { findSiteDeck, getDeck, getSiteDecks, playLink, type DeckView, type SiteDeck } from "../api/decks";
 import type { Tile as TileType } from "../api/types";
 import { GamePlaceSheet } from "../details/GamePlaceSheet";
 import { dayKind } from "../game/destination";
@@ -18,13 +18,28 @@ import { deckGame, deckName, deckRules, groupTiles } from "./model";
 import "../game/game.css";
 import "./deck.css";
 
-/** Every tile in a deck, before or during a game on it: `/deck/<tileSet>`. */
+/** Every tile in a deck, before or during a game on it: `/deck/<slug>`, or `/deck/<tileSet>` as games link to it. */
 export default function DeckExplorerPage() {
-  const tileSet = Number(useParams().tileSet);
+  const key = useParams().tileSet ?? "";
+  const [site, setSite] = useState<SiteDeck[] | null>(null);
   const [deck, setDeck] = useState<DeckView | null>(null);
   const [error, setError] = useState<ApiError | Error | null>(null);
 
   useEffect(() => {
+    let live = true;
+    getSiteDecks().then((d) => live && setSite(d));
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  const entry = site ? findSiteDeck(site, key) : undefined;
+  // a number is the tile set itself; a name waits for the deck list
+  const tileSet = /^\d+$/.test(key) ? Number(key) : entry?.tileSet;
+  const unknown = site !== null && tileSet === undefined;
+
+  useEffect(() => {
+    if (tileSet === undefined) return;
     let live = true;
     getDeck(tileSet).then(
       (d) => live && setDeck(d),
@@ -35,23 +50,37 @@ export default function DeckExplorerPage() {
     };
   }, [tileSet]);
 
-  if (!deck) {
-    return (
-      <div className="gg dx-page">
-        <GlassPanel className="center-card">
-          <Brand />
-          <div>
-            <h2>{error ? (error instanceof ApiError && error.status === 404 ? "Deck not found" : "Could not load the deck") : "Loading the deck…"}</h2>
-            {error && <p>{error instanceof ApiError && error.status === 404 ? "Check the link, or pick a deck on the home page." : error.message}</p>}
-          </div>
-        </GlassPanel>
-      </div>
-    );
+  if (unknown) {
+    return <DeckMessage error={new ApiError(404, "Deck not found")} />;
   }
-  return <DeckExplorer deck={deck} />;
+  if (!deck || deck.tileSet !== tileSet) {
+    return <DeckMessage error={error} />;
+  }
+  return <DeckExplorer deck={deck} site={site ?? []} entry={entry} />;
 }
 
-function DeckExplorer({ deck }: { deck: DeckView }) {
+function DeckMessage({ error }: { error: ApiError | Error | null }) {
+  return (
+    <div className="gg dx-page">
+      <GlassPanel className="center-card">
+        <Brand />
+        <div>
+          <h2>{error ? (error instanceof ApiError && error.status === 404 ? "Deck not found" : "Could not load the deck") : "Loading the deck…"}</h2>
+          {error && <p>{error instanceof ApiError && error.status === 404 ? "Check the link, or pick a deck on the home page." : error.message}</p>}
+        </div>
+      </GlassPanel>
+    </div>
+  );
+}
+
+/** The decks a deck sits under and the ones under it, in its era. */
+function related(site: SiteDeck[], entry: SiteDeck) {
+  const up = entry.parents.map((id) => site.find((d) => d.id === id && d.era === entry.era) ?? site.find((d) => d.id === id));
+  const down = site.filter((d) => d.era === entry.era && d.parents.includes(entry.id));
+  return [...up, ...down].filter((d): d is SiteDeck => d !== undefined);
+}
+
+function DeckExplorer({ deck, site, entry }: { deck: DeckView; site: SiteDeck[]; entry: SiteDeck | undefined }) {
   const game = useMemo(() => deckGame(deck), [deck]);
   const view = useViewState();
   const navigate = useNavigate();
@@ -92,7 +121,20 @@ function DeckExplorer({ deck }: { deck: DeckView }) {
             <p className="dx-count">
               {deck.tiles.length} places · {copies} tiles in the deck
             </p>
+            {entry && <p className="dx-blurb">{entry.blurb}.</p>}
             <p className="dx-rules">{deckRules(deck)}</p>
+            {entry && (
+              <nav className="dx-related" aria-label="This deck in the Grand Tour">
+                <Link className="btn primary" to={playLink(entry)}>
+                  Play this deck
+                </Link>
+                {related(site, entry).map((d) => (
+                  <Link key={d.tileSet} className="chip" to={`/deck/${d.slug}`}>
+                    {d.name}
+                  </Link>
+                ))}
+              </nav>
+            )}
             <input
               className="field dx-search"
               type="search"

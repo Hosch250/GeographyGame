@@ -1,52 +1,335 @@
 {
-  "RON": { "blurb": "The northern start of the track, a buttongrass plain below Cradle Mountain.", "at": [-41.6610, 145.9580] },
-  "CRV": { "blurb": "The park visitor centre where walkers check in before the six-day track.", "at": [-41.5940, 145.9300] },
-  "ENC": { "blurb": "A short rainforest walk near the visitor centre, past wombat burrows.", "at": [-41.6000, 145.9400] },
-  "WOM": { "blurb": "Wombats grazing on the plains at Ronny Creek, often at dusk.", "at": [-41.6600, 145.9600] },
-  "CRA": { "blurb": "A waterfall in mossy forest on the climb from Ronny Creek.", "at": [-41.6650, 145.9550] },
-  "CRL": { "blurb": "A dark glacial lake under steep cliffs near the start.", "at": [-41.6700, 145.9500] },
-  "MAR": { "blurb": "A viewpoint over Dove Lake and Cradle Mountain.", "at": [-41.6680, 145.9450] },
-  "DOV": { "blurb": "The lake below Cradle Mountain's jagged peaks.", "at": [-41.6600, 145.9600] },
-  "KIT": { "blurb": "A tiny emergency hut on the plateau at the foot of Cradle Mountain.", "at": [-41.6800, 145.9400] },
-  "CRS": { "blurb": "A boulder scramble to the top of Cradle Mountain.", "at": [-41.6847, 145.9511] },
-  "BAR": { "blurb": "A side climb to a flat-topped dolerite peak.", "at": [-41.7200, 145.9200] },
-  "WAT": { "blurb": "The first night's hut, in a valley of waterfalls below Barn Bluff.", "at": [-41.7100, 145.9500] },
-  "WIL": { "blurb": "A side trip to a quiet lake on the plateau.", "at": [-41.7300, 145.9400] },
-  "BUT": { "blurb": "Open plains of buttongrass tussocks, crossed on boardwalks.", "at": [-41.7500, 145.9700] },
-  "WIN": { "blurb": "The hut beside Lake Windermere.", "at": [-41.7700, 145.9600] },
-  "LAW": { "blurb": "A cold swim in Lake Windermere on a sunny day.", "at": [-41.7700, 145.9600] },
-  "FOR": { "blurb": "A lookout over the deep Forth River gorge.", "at": [-41.7900, 145.9800] },
-  "PEL": { "blurb": "Open grassland below Mount Oakleigh, once grazed by cattle.", "at": [-41.8300, 146.0400] },
-  "NEW": { "blurb": "The largest hut on the track, on the edge of the Pelion Plains.", "at": [-41.8300, 146.0450] },
-  "OLD": { "blurb": "A slab hut built in 1917 by a miner, near a swimming hole.", "at": [-41.8250, 146.0500] },
-  "DOU": { "blurb": "A creek with a swimming hole near Old Pelion Hut.", "at": [-41.8250, 146.0550] },
-  "QUO": { "blurb": "Spotted-tailed quolls, Tasmania's native cats, that raid huts at night.", "at": [-41.8300, 146.0450] },
-  "PEG": { "blurb": "A saddle between peaks, the track's highest point and the way up Mount Ossa.", "at": [-41.8650, 146.0450] },
-  "OSS": { "blurb": "Tasmania's highest mountain at 1,617 metres, climbed as a side trip.", "at": [-41.8714, 146.0336] },
-  "PEE": { "blurb": "A side climb up a dolerite peak with wide views.", "at": [-41.8600, 146.0600] },
-  "KIA": { "blurb": "A hut in a valley under Cathedral Mountain.", "at": [-41.8900, 146.0800] },
-  "DUC": { "blurb": "A historic shingled hut from 1910, once a trapper's home.", "at": [-41.9100, 146.0700] },
-  "PEN": { "blurb": "Ancient conifers found only in Tasmania's high country.", "at": [-41.9000, 146.0700] },
-  "DCF": { "blurb": "A waterfall on a side trail below Du Cane.", "at": [-41.9200, 146.0800] },
-  "FER": { "blurb": "A waterfall in rainforest on a side trail.", "at": [-41.9200, 146.0800] },
-  "HAR": { "blurb": "A waterfall with a swimming hole, a favourite side trip.", "at": [-41.9300, 146.0900] },
-  "MYR": { "blurb": "Cool temperate rainforest of myrtle beech on the descent to Lake St Clair.", "at": [-41.9500, 146.0800] },
-  "BER": { "blurb": "A hut below Du Cane Gap.", "at": [-41.9600, 146.0900] },
-  "DUG": { "blurb": "A low pass between mountains in the track's south.", "at": [-41.9500, 146.0900] },
-  "PIN": { "blurb": "A hut in a side valley under the Acropolis and the Labyrinth.", "at": [-41.9700, 146.0500] },
-  "LAB": { "blurb": "A maze of small lakes and plateaus above Pine Valley.", "at": [-41.9700, 146.0300] },
-  "NAR": { "blurb": "The hut at the north end of Lake St Clair, where the ferry calls.", "at": [-42.0000, 146.0900] },
-  "ECH": { "blurb": "A hut on the shore of Lake St Clair for those walking out.", "at": [-42.0500, 146.1300] },
-  "CUV": { "blurb": "A side valley below Mount Byron.", "at": [-42.0800, 146.1500] },
-  "PLA": { "blurb": "A bay on Lake St Clair where platypus are sometimes seen.", "at": [-42.1100, 146.1700] },
-  "LSC": { "blurb": "The southern end of the track at Australia's deepest lake.", "at": [-42.1170, 146.1720] },
-  "DER": { "blurb": "A small town on the highway near the end of the track.", "at": [-42.1400, 146.2300] },
-  "CAM": { "blurb": "A timber platform for tents beside the huts." },
-  "SNA": { "blurb": "Tiger snakes basking on the warm boardwalk in summer." },
-  "DEV": { "blurb": "Tasmanian devils, heard screeching around the huts at night.", "at": [-41.8000, 146.0000] },
-  "PAD": { "blurb": "Small wallabies that graze around the huts at dusk.", "at": [-41.8300, 146.0400] },
-  "$FER": { "blurb": "The ferry across Lake St Clair from Narcissus Hut to Cynthia Bay." },
-  "$SHU": { "blurb": "The shuttle bus from the Cradle Mountain visitor centre to Ronny Creek." },
-  "$BUS": { "blurb": "The bus that carries walkers to and from the ends of the track." },
-  "$FLY": { "blurb": "The flight to Launceston, the nearest airport to Cradle Mountain." }
+  "RON": {
+    "blurb": "The northern start of the track, a buttongrass plain below Cradle Mountain.",
+    "at": [
+      -41.661,
+      145.958
+    ]
+  },
+  "CRV": {
+    "blurb": "The park visitor centre where walkers check in before the six-day track.",
+    "at": [
+      -41.594,
+      145.93
+    ]
+  },
+  "ENC": {
+    "blurb": "A short rainforest walk near the visitor centre, past wombat burrows.",
+    "at": [
+      -41.6,
+      145.94
+    ]
+  },
+  "WOM": {
+    "blurb": "Wombats grazing on the plains at Ronny Creek, often at dusk.",
+    "at": [
+      -41.66,
+      145.96
+    ]
+  },
+  "CRA": {
+    "blurb": "A waterfall in mossy forest on the climb from Ronny Creek.",
+    "at": [
+      -41.665,
+      145.955
+    ]
+  },
+  "CRL": {
+    "blurb": "A dark glacial lake under steep cliffs near the start.",
+    "at": [
+      -41.67,
+      145.95
+    ]
+  },
+  "MAR": {
+    "blurb": "A viewpoint over Dove Lake and Cradle Mountain.",
+    "at": [
+      -41.668,
+      145.945
+    ]
+  },
+  "DOV": {
+    "blurb": "The lake below Cradle Mountain's jagged peaks.",
+    "at": [
+      -41.66,
+      145.96
+    ]
+  },
+  "KIT": {
+    "blurb": "A tiny emergency hut on the plateau at the foot of Cradle Mountain.",
+    "at": [
+      -41.68,
+      145.94
+    ]
+  },
+  "CRS": {
+    "blurb": "A boulder scramble to the top of Cradle Mountain.",
+    "at": [
+      -41.6847,
+      145.9511
+    ]
+  },
+  "BAR": {
+    "blurb": "A side climb to a flat-topped dolerite peak.",
+    "at": [
+      -41.72,
+      145.92
+    ]
+  },
+  "WAT": {
+    "blurb": "The first night's hut, in a valley of waterfalls below Barn Bluff.",
+    "at": [
+      -41.71,
+      145.95
+    ]
+  },
+  "WIL": {
+    "blurb": "A side trip to a quiet lake on the plateau.",
+    "at": [
+      -41.73,
+      145.94
+    ]
+  },
+  "BUT": {
+    "blurb": "Open plains of buttongrass tussocks, crossed on boardwalks.",
+    "at": [
+      -41.75,
+      145.97
+    ]
+  },
+  "WIN": {
+    "blurb": "The hut beside Lake Windermere.",
+    "at": [
+      -41.77,
+      145.96
+    ]
+  },
+  "LAW": {
+    "blurb": "A cold swim in Lake Windermere on a sunny day.",
+    "at": [
+      -41.77,
+      145.96
+    ]
+  },
+  "FOR": {
+    "blurb": "A lookout over the deep Forth River gorge.",
+    "at": [
+      -41.79,
+      145.98
+    ]
+  },
+  "PEL": {
+    "blurb": "Open grassland below Mount Oakleigh, once grazed by cattle.",
+    "at": [
+      -41.83,
+      146.04
+    ]
+  },
+  "NEW": {
+    "blurb": "The largest hut on the track, on the edge of the Pelion Plains.",
+    "at": [
+      -41.83,
+      146.045
+    ]
+  },
+  "OLD": {
+    "blurb": "A slab hut built in 1917 by a miner, near a swimming hole.",
+    "at": [
+      -41.825,
+      146.05
+    ]
+  },
+  "DOU": {
+    "blurb": "A creek with a swimming hole near Old Pelion Hut.",
+    "at": [
+      -41.825,
+      146.055
+    ]
+  },
+  "QUO": {
+    "blurb": "Spotted-tailed quolls, Tasmania's native cats, that raid huts at night.",
+    "at": [
+      -41.83,
+      146.045
+    ]
+  },
+  "PEG": {
+    "blurb": "A saddle between peaks, the track's highest point and the way up Mount Ossa.",
+    "at": [
+      -41.865,
+      146.045
+    ]
+  },
+  "OSS": {
+    "blurb": "Tasmania's highest mountain at 1,617 metres, climbed as a side trip.",
+    "at": [
+      -41.8714,
+      146.0336
+    ]
+  },
+  "PEE": {
+    "blurb": "A side climb up a dolerite peak with wide views.",
+    "at": [
+      -41.86,
+      146.06
+    ]
+  },
+  "KIA": {
+    "blurb": "A hut in a valley under Cathedral Mountain.",
+    "at": [
+      -41.89,
+      146.08
+    ]
+  },
+  "DUC": {
+    "blurb": "A historic shingled hut from 1910, once a trapper's home.",
+    "at": [
+      -41.91,
+      146.07
+    ]
+  },
+  "PEN": {
+    "blurb": "Ancient conifers found only in Tasmania's high country.",
+    "at": [
+      -41.9,
+      146.07
+    ]
+  },
+  "DCF": {
+    "blurb": "A waterfall on a side trail below Du Cane.",
+    "at": [
+      -41.92,
+      146.08
+    ]
+  },
+  "FER": {
+    "blurb": "A waterfall in rainforest on a side trail.",
+    "at": [
+      -41.92,
+      146.08
+    ]
+  },
+  "HAR": {
+    "blurb": "A waterfall with a swimming hole, a favourite side trip.",
+    "at": [
+      -41.93,
+      146.09
+    ]
+  },
+  "MYR": {
+    "blurb": "Cool temperate rainforest of myrtle beech on the descent to Lake St Clair.",
+    "at": [
+      -41.95,
+      146.08
+    ]
+  },
+  "BER": {
+    "blurb": "A hut below Du Cane Gap.",
+    "at": [
+      -41.96,
+      146.09
+    ]
+  },
+  "DUG": {
+    "blurb": "A low pass between mountains in the track's south.",
+    "at": [
+      -41.95,
+      146.09
+    ]
+  },
+  "PIN": {
+    "blurb": "A hut in a side valley under the Acropolis and the Labyrinth.",
+    "at": [
+      -41.97,
+      146.05
+    ]
+  },
+  "LAB": {
+    "blurb": "A maze of small lakes and plateaus above Pine Valley.",
+    "at": [
+      -41.97,
+      146.03
+    ]
+  },
+  "NAR": {
+    "blurb": "The hut at the north end of Lake St Clair, where the ferry calls.",
+    "at": [
+      -42.0,
+      146.09
+    ]
+  },
+  "ECH": {
+    "blurb": "A hut on the shore of Lake St Clair for those walking out.",
+    "at": [
+      -42.05,
+      146.13
+    ]
+  },
+  "CUV": {
+    "blurb": "A side valley below Mount Byron.",
+    "at": [
+      -42.08,
+      146.15
+    ]
+  },
+  "PLA": {
+    "blurb": "A bay on Lake St Clair where platypus are sometimes seen.",
+    "at": [
+      -42.11,
+      146.17
+    ]
+  },
+  "LSC": {
+    "blurb": "The southern end of the track at Australia's deepest lake.",
+    "at": [
+      -42.117,
+      146.172
+    ]
+  },
+  "DER": {
+    "blurb": "A small town on the highway near the end of the track.",
+    "at": [
+      -42.14,
+      146.23
+    ]
+  },
+  "CAM": {
+    "blurb": "A timber platform for tents beside the huts."
+  },
+  "SNA": {
+    "blurb": "Tiger snakes basking on the warm boardwalk in summer."
+  },
+  "DEV": {
+    "blurb": "Tasmanian devils, heard screeching around the huts at night.",
+    "at": [
+      -41.8,
+      146.0
+    ]
+  },
+  "PAD": {
+    "blurb": "Small wallabies that graze around the huts at dusk.",
+    "at": [
+      -41.83,
+      146.04
+    ]
+  },
+  "$FER": {
+    "blurb": "The ferry across Lake St Clair from Narcissus Hut to Cynthia Bay."
+  },
+  "$SHU": {
+    "blurb": "The shuttle bus from the Cradle Mountain visitor centre to Ronny Creek."
+  },
+  "$BUS": {
+    "blurb": "The bus that carries walkers to and from the ends of the track."
+  },
+  "$FLY": {
+    "blurb": "The flight to Launceston, the nearest airport to Cradle Mountain."
+  },
+  "ACR": {
+    "blurb": "A dolerite mountain above Pine Valley whose columns look like an ancient Greek temple, climbed as a side trip.",
+    "at": [
+      -41.985,
+      146.04
+    ]
+  }
 }

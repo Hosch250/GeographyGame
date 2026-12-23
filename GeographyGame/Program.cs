@@ -57,6 +57,8 @@ builder.Services
 // plays the bots' moves in the background: see BotRunner
 builder.Services.AddSingleton<BotRunner>();
 builder.Services.AddHostedService(sp => sp.GetRequiredService<BotRunner>());
+// the public pages' deck list and guidebook text: see SitePages
+builder.Services.AddSitePages();
 
 var app = builder.Build();
 
@@ -88,6 +90,7 @@ app.MapTour();
 app.MapAchievements();
 app.MapDecks();
 
-app.MapFallbackToFile("/index.html", new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
+// the client's page for every other path, with link previews and the text search engines read: see SitePages
+app.MapSitePages();
 
 app.Run();

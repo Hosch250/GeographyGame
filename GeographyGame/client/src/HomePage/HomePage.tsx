@@ -103,6 +103,12 @@ export default function HomePage() {
         />
         <section className="tour" aria-label={mode === "tour" ? "Grand Tour" : "Free play"}>
           <TourBar tour={tour} mode={mode} onMode={setMode} era={tour?.era ?? "now"} onEra={thenTour ? onEra : undefined} />
+          {/* a tree from earlier (or a new player's) still shows, but its stamps and visas may be out of date */}
+          {tour && node && tourError && (
+            <p className="tour-error" role="alert">
+              Couldn't load the game: {tourError}
+            </p>
+          )}
           {tour && node ? (
             <TourView
               key={tour.era}
