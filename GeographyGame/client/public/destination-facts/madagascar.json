@@ -38,24 +38,6 @@
         47.52
       ]
     },
-    "AMB": {
-      "name": "Ambohimanga",
-      "icon": "👑",
-      "blurb": "A sacred royal hill.",
-      "at": [
-        -18.759,
-        47.563
-      ]
-    },
-    "LEM": {
-      "name": "Lemurs' Park",
-      "icon": "🐒",
-      "blurb": "Rescued lemurs.",
-      "at": [
-        -18.93,
-        47.31
-      ]
-    },
     "TSI": {
       "name": "Tsimbazaza zoo",
       "icon": "🦎",
@@ -81,6 +63,24 @@
       "at": [
         -18.912,
         47.525
+      ]
+    },
+    "AMB": {
+      "name": "Ambohimanga",
+      "icon": "👑",
+      "blurb": "A sacred royal hill.",
+      "at": [
+        -18.759,
+        47.563
+      ]
+    },
+    "LEM": {
+      "name": "Lemurs' Park",
+      "icon": "🐒",
+      "blurb": "Rescued lemurs.",
+      "at": [
+        -18.93,
+        47.31
       ]
     },
     "AND": {
@@ -308,6 +308,15 @@
         47.24
       ]
     },
+    "ZAF": {
+      "name": "Zafimaniry villages",
+      "icon": "🛖",
+      "blurb": "Wooden villages.",
+      "at": [
+        -20.6,
+        47.35
+      ]
+    },
     "RAN": {
       "name": "Ranomafana",
       "icon": "🐒",
@@ -369,15 +378,6 @@
       "at": [
         -22.62,
         45.35
-      ]
-    },
-    "ZAF": {
-      "name": "Zafimaniry villages",
-      "icon": "🛖",
-      "blurb": "Wooden villages.",
-      "at": [
-        -20.6,
-        47.35
       ]
     },
     "MOR": {
@@ -470,6 +470,15 @@
         43.61
       ]
     },
+    "SPI": {
+      "name": "Spiny forest",
+      "icon": "🌵",
+      "blurb": "Octopus trees.",
+      "at": [
+        -23.2,
+        43.7
+      ]
+    },
     "ANS": {
       "name": "Anakao",
       "icon": "🏖️",
@@ -486,15 +495,6 @@
       "at": [
         -23.64,
         43.6
-      ]
-    },
-    "SPI": {
-      "name": "Spiny forest",
-      "icon": "🌵",
-      "blurb": "Octopus trees.",
-      "at": [
-        -23.2,
-        43.7
       ]
     },
     "FOR": {

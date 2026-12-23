@@ -2,15 +2,6 @@
   "deck": "malaysia",
   "title": "Malaysia",
   "tiles": {
-    "KUL": {
-      "name": "KLIA",
-      "icon": "✈️",
-      "blurb": "Kuala Lumpur's international airport, south of the city.",
-      "at": [
-        2.7456,
-        101.7099
-      ]
-    },
     "PET": {
       "name": "Petronas Towers skybridge",
       "icon": "🏙️",
@@ -128,6 +119,15 @@
         101.71
       ]
     },
+    "KUL": {
+      "name": "KLIA",
+      "icon": "✈️",
+      "blurb": "Kuala Lumpur's international airport, south of the city.",
+      "at": [
+        2.7456,
+        101.7099
+      ]
+    },
     "PUT": {
       "name": "Putrajaya",
       "icon": "🕌",
@@ -137,15 +137,6 @@
         101.6964
       ]
     },
-    "KUA": {
-      "name": "Kuala Selangor fireflies",
-      "icon": "✨",
-      "blurb": "Mangrove trees lit up by thousands of fireflies.",
-      "at": [
-        3.35,
-        101.25
-      ]
-    },
     "GEN": {
       "name": "Genting Highlands",
       "icon": "🎰",
@@ -153,6 +144,15 @@
       "at": [
         3.423,
         101.793
+      ]
+    },
+    "KUA": {
+      "name": "Kuala Selangor fireflies",
+      "icon": "✨",
+      "blurb": "Mangrove trees lit up by thousands of fireflies.",
+      "at": [
+        3.35,
+        101.25
       ]
     },
     "PEN": {
@@ -398,6 +398,15 @@
         116.051
       ]
     },
+    "TUN": {
+      "name": "Tunku Abdul Rahman islands",
+      "icon": "🏝️",
+      "blurb": "Islands off Kota Kinabalu.",
+      "at": [
+        5.98,
+        116.02
+      ]
+    },
     "KIN": {
       "name": "Mount Kinabalu",
       "icon": "🏔️",
@@ -470,15 +479,6 @@
         118.631
       ]
     },
-    "TUN": {
-      "name": "Tunku Abdul Rahman islands",
-      "icon": "🏝️",
-      "blurb": "Islands off Kota Kinabalu.",
-      "at": [
-        5.98,
-        116.02
-      ]
-    },
     "KCH": {
       "name": "Kuching",
       "icon": "🐈",
@@ -506,15 +506,6 @@
         110.467
       ]
     },
-    "LON": {
-      "name": "Longhouse stay",
-      "icon": "🛖",
-      "blurb": "A night with an Iban family in a longhouse.",
-      "at": [
-        1.15,
-        111.85
-      ]
-    },
     "RAI": {
       "name": "Rainforest World Music Festival",
       "icon": "🥁",
@@ -522,6 +513,15 @@
       "at": [
         1.75,
         110.317
+      ]
+    },
+    "LON": {
+      "name": "Longhouse stay",
+      "icon": "🛖",
+      "blurb": "A night with an Iban family in a longhouse.",
+      "at": [
+        1.15,
+        111.85
       ]
     },
     "MUL": {

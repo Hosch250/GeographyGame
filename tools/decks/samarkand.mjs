@@ -6,22 +6,22 @@ export const meta = {
   className: 'SamarkandDeck',
   title: 'Samarkand',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.9 (mean 0.68, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   registan: [
     ['REG', 'Registan', 0.5, 3],
-    ['RLN', 'Registan light show', 0.5, 2, 'pm'],
+    ['RLN', 'Registan light show', 0.5, 1, 'pm'],
     ['ULU', 'Ulugh Beg Madrasa', 0.5, 2],
     ['SHE', 'Sher-Dor Madrasa', 0.5, 2],
     ['TIL', 'Tilya-Kori Madrasa', 0.5, 2],
-    ['MIN', 'Climb a Registan minaret', 0.5, 2, 'am'],
+    ['MIN', 'Climb a Registan minaret', 0.5, 3, 'am'],
   ],
   oldCity: [
     ['BIB', 'Bibi-Khanym Mosque', 0.5, 2],
-    ['SIY', 'Siyob Bazaar', 0.5, 2, 'am'],
+    ['SIY', 'Siyob Bazaar', 0.5, 1, 'am'],
     ['BRE', 'Samarkand bread', 0.5, 2],
     ['SHA', 'Shah-i-Zinda necropolis', 0.5, 2],
     ['GUR', 'Gur-e-Amir, Tamerlane\'s tomb', 0.5, 3],
@@ -37,20 +37,20 @@ export const areas = {
     ['IMA', 'Imam al-Bukhari complex', 0.5, 2],
   ],
   craftsAndFood: [
-    ['PAP', 'Meros paper mill at Konigil', 0.5, 2],
+    ['PAP', 'Meros paper mill at Konigil', 0.5, 3],
     ['SIL', 'Silk carpet factory', 0.5, 2],
     ['SUZ', 'Suzani embroidery', 0.5, 2],
-    ['PLO', 'Plov centre', 0.5, 2],
+    ['PLO', 'Plov centre', 0.5, 3],
     ['SAM', 'Samsa', 0.5, 2],
-    ['SHH', 'Shashlik', 0.5, 2, 'pm'],
+    ['SHH', 'Shashlik', 0.5, 1, 'pm'],
     ['TEA', 'Chaikhana', 0.5, 2],
     ['WIN', 'Khovrenko wine tasting', 0.5, 2, 'pm'],
     ['NAT', 'National dress show', 0.5, 2, 'pm'],
     ['ELM', 'El Merosi theatre', 0.5, 2, 'pm'],
-    ['ETE', 'Eternal City reconstructed town', 0.5, 2],
+    ['ETE', 'Eternal City reconstructed town', 0.5, 3],
   ],
   dayTrips: [
-    ['SHS', 'Shahrisabz, Ak-Saray Palace', 1, 3],
+    ['SHS', 'Shahrisabz, Ak-Saray Palace', 1, 1],
     ['URG', 'Urgut bazaar', 1, 3],
     ['AMA', 'Amankutan', 1, 3],
     ['AYD', 'Aydarkul lake yurt camp', 1, 3],
@@ -76,7 +76,7 @@ export const areas = {
     ['$AFR', 'Afrosiyob high-speed train', 0.5, 2],
     ['$SHA', 'Shared taxi', 0.5, 2],
     ['$MIN', 'Marshrutka', 0.5, 2],
-    ['$FLT', 'Flight to Khiva', 0.5, 2],
+    ['$FLT', 'Flight to Khiva', 0.5, 3],
   ],
 };
 

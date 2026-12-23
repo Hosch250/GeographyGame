@@ -7,7 +7,7 @@ export const meta = {
   title: 'France',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.1 (mean 0.76, 0.5% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.76, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -29,7 +29,7 @@ export const areas = {
     ['DDY', 'D-Day beaches', 1, 1],
     ['ETR', 'Étretat cliffs', 1, 1],
     ['ROU', 'Rouen', 1, 1],
-    ['REI', 'Reims Champagne cellars', 1, 2],
+    ['REI', 'Reims Champagne cellars', 1, 1],
     ['LIL', 'Lille', 1, 2],
   ],
   brittanyAndTheLoire: [
@@ -61,7 +61,7 @@ export const areas = {
     ['GDV', 'Gorges du Verdon', 1, 2],
     ['AIX', 'Aix-en-Provence market', 0.5, 1, 'am'],
     ['MRS', 'Marseille\'s Vieux-Port', 1, 2],
-    ['CAL', 'Calanques boat', 1, 2],
+    ['CAL', 'Calanques boat', 1, 1],
     ['CAM', 'The Camargue', 1, 2],
   ],
   riviera: [
@@ -69,7 +69,7 @@ export const areas = {
     ['NCA', 'Nice Côte d\'Azur Airport', 0.5, 2],
     ['EZE', 'Èze', 0.5, 1],
     ['MCO', 'Monaco', 1, 1],
-    ['CAN', 'Cannes', 1, 1],
+    ['CAN', 'Cannes', 1, 2],
     ['STT', 'Saint-Tropez', 1, 1],
     ['STP', 'Saint-Paul-de-Vence', 0.5, 1],
   ],

@@ -6,8 +6,8 @@ export const meta = {
   className: 'VancouverDeck',
   title: 'Vancouver',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.74, 0.2% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -33,7 +33,7 @@ export const areas = {
   ],
   gastownAndChinatown: [
     ['GAS', 'Gastown and the steam clock', 0.5, 2],
-    ['GCO', 'Gastown cocktails', 0.5, 2, 'pm'],
+    ['GCO', 'Gastown cocktails', 0.5, 1, 'pm'],
     ['SUN', 'Dr Sun Yat-Sen Classical Chinese Garden', 0.5, 2],
     ['CHI', 'Chinatown', 0.5, 2],
     ['DIM', 'Dim sum in Richmond', 0.5, 2, 'am'],
@@ -71,22 +71,22 @@ export const areas = {
     ['CYP', 'Cypress Mountain', 1, 2],
   ],
   food: [
-    ['SAL', 'Salmon and sushi', 0.5, 2, 'pm'],
-    ['RNM', 'Richmond Night Market', 0.5, 2, 'pm'],
+    ['SAL', 'Salmon and sushi', 0.5, 1, 'pm'],
+    ['RNM', 'Richmond Night Market', 0.5, 1, 'pm'],
     ['JAP', 'JapaDog', 0.5, 2],
   ],
   dayTrips: [
-    ['WHI', 'Whistler', 1, 3],
-    ['PTP', 'Peak 2 Peak gondola', 0.5, 3],
-    ['SSG', 'Sea to Sky Gondola', 0.5, 3],
+    ['WHI', 'Whistler', 1, 2],
+    ['PTP', 'Peak 2 Peak gondola', 0.5, 2],
+    ['SSG', 'Sea to Sky Gondola', 0.5, 2],
     ['SHA', 'Shannon Falls', 0.5, 2],
-    ['JOF', 'Joffre Lakes', 1, 3],
-    ['VIC', 'Victoria', 1, 3],
-    ['BUT', 'Butchart Gardens', 1, 3],
+    ['JOF', 'Joffre Lakes', 1, 2],
+    ['VIC', 'Victoria', 1, 2],
+    ['BUT', 'Butchart Gardens', 1, 2],
     ['WHW', 'Whale watching', 0.5, 2],
-    ['BOW', 'Bowen Island', 1, 3],
-    ['STE', 'Steveston fishing village', 0.5, 3],
-    ['YVR', 'Vancouver Airport', 0.5, 3],
+    ['BOW', 'Bowen Island', 1, 2],
+    ['STE', 'Steveston fishing village', 0.5, 2],
+    ['YVR', 'Vancouver Airport', 0.5, 2],
   ],
   transport: [
     ['$SKY', 'SkyTrain', 0.5, 2],

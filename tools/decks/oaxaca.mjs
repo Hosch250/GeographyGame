@@ -7,7 +7,7 @@ export const meta = {
   title: 'Oaxaca',
   tripDays: 8,
   templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.73, 0.5% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.72, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -16,7 +16,7 @@ export const areas = {
     ['SDO', 'Santo Domingo church', 0.5, 4],
     ['CUL', 'Museum of Oaxacan Cultures', 0.5, 4],
     ['ETH', 'Ethnobotanical Garden', 0.5, 3, 'am'],
-    ['ALC', 'Andador Macedonio Alcalá', 0.5, 3],
+    ['ALC', 'Andador Macedonio Alcalá', 0.5, 4],
     ['CAT', 'Oaxaca Cathedral', 0.5, 4],
     ['SOL', 'Basílica de la Soledad', 0.5, 4],
     ['MAC', 'MACO contemporary art', 0.5, 4],
@@ -35,7 +35,7 @@ export const areas = {
     ['MDN', 'Mercado 20 de Noviembre smoke alley', 0.5, 3],
     ['ABA', 'Central de Abasto', 0.5, 3, 'am'],
     ['MOL', 'Mole tasting', 0.5, 3],
-    ['TLA', 'Tlayudas at night', 0.5, 4, 'pm'],
+    ['TLA', 'Tlayudas at night', 0.5, 3, 'pm'],
     ['CHO', 'Hot chocolate at Mayordomo', 0.5, 3],
     ['CHA', 'Chapulines', 0.5, 3],
     ['MEZ', 'Mezcal bar', 0.5, 3, 'pm'],
