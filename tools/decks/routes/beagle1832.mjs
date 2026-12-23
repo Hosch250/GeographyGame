@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'Beagle',
   era: 'then',
   year: 1832,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.9; a game averages 30 rounds and 19.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'CAL': 3, 'MGL': 3, 'PBC': 3, 'PRT': 3, 'ANC': 3, 'BAY': 3, 'CHA': 3, 'JAM': 3, 'AND': 3, 'BCH': 3,
+  'BGL': 3, 'BOT': 3, 'BTF': 3, 'BTL': 3, 'CAN': 3, 'CHL': 2, 'COR': 1, 'CRA': 1, 'FAZ': 1, 'FGN': 1,
+  'FIN': 1, 'FOR': 1, 'FST': 1, 'GLC': 1, 'GOO': 1, 'HLS': 1, 'HRN': 1, 'IGU': 1, 'LAW': 1, 'MNS': 1,
+  'MOC': 1, 'PST': 1, 'QKE': 1, 'QLT': 1, 'SHL': 1, 'SLV': 1, 'SNT': 1, 'SUG': 1, 'TRT': 1, 'WUL': 1,
+  '$CHI': 1, '$FLK': 1, '$LIM': 1, '$PAC': 1, '$PTG': 1, '$WST': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

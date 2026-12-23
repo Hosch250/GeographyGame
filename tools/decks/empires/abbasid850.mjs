@@ -5,15 +5,15 @@
 // against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'AbbasidCaliphateDeck', title: 'The Abbasid Caliphate', year: 850, tileSet: 'AbbasidCaliphate' };
+export const meta = { className: 'AbbasidCaliphateDeck', title: 'The Abbasid Caliphate', year: 850, tileSet: 'AbbasidCaliphate', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
-  ['SWD', 'Iraq (the Sawad)', 2, 'Samarra and Baghdad', 'central and southern Iraq'],
-  ['JIB', 'Jibal', 2, 'Hamadan', 'western Iran'],
-  ['AZR', 'Azerbaijan', 2, 'Ardabil', 'north-western Iran'],
+  ['SWD', 'Iraq (the Sawad)', 3, 'Samarra and Baghdad', 'central and southern Iraq'],
+  ['JIB', 'Jibal', 3, 'Hamadan', 'western Iran'],
+  ['AZR', 'Azerbaijan', 3, 'Ardabil', 'north-western Iran'],
   ['ARN', 'Arminiya', 1, 'Dvin', 'Armenia and the southern Caucasus'],
-  ['JAZ', 'Jazira', 2, 'Mosul', 'northern Iraq, north-eastern Syria and south-eastern Turkey'],
-  ['QIN', 'Qinnasrin', 2, 'Aleppo', 'northern Syria'],
+  ['JAZ', 'Jazira', 3, 'Mosul', 'northern Iraq, north-eastern Syria and south-eastern Turkey'],
+  ['QIN', 'Qinnasrin', 3, 'Aleppo', 'northern Syria'],
   ['THG', 'The Thughur', 1, 'Tarsus', 'Cilicia, the frontier with Byzantium'],
   ['HMS', 'Hims', 1, 'Hims', 'central Syria'],
   ['DMS', 'Damascus', 2, 'Damascus', 'southern Syria'],
@@ -22,7 +22,7 @@ export const provinces = [
   ['MIS', 'Egypt', 2, 'Fustat', 'Egypt'],
   ['BRQ', 'Barqa', 1, 'Barqa', 'Cyrenaica, Libya'],
   ['IFR', 'Ifriqiya', 2, 'Kairouan', 'Tunisia, under the Aghlabids'],
-  ['HJZ', 'Hijaz', 2, 'Mecca', 'the Hijaz, Saudi Arabia'],
+  ['HJZ', 'Hijaz', 3, 'Mecca', 'the Hijaz, Saudi Arabia'],
   ['YMM', 'Yamama', 1, 'Hajr', 'central Arabia'],
   ['YMN', 'Yemen', 1, 'Sanaa', 'Yemen'],
   ['BAH', 'Bahrayn', 1, 'Hajar', 'eastern Arabia'],
@@ -33,7 +33,7 @@ export const provinces = [
   ['SIS', 'Sistan', 1, 'Zaranj', 'Sistan, Iran and Afghanistan'],
   ['MKR', 'Makran', 1, '', 'Makran, Iran and Pakistan', 'A dry, thinly peopled frontier on the road to India.'],
   ['SND', 'Sind', 1, 'Mansura', 'Sindh, Pakistan'],
-  ['KHU', 'Khurasan', 2, 'Nishapur and Merv', 'north-eastern Iran, Turkmenistan and northern Afghanistan'],
+  ['KHU', 'Khurasan', 3, 'Nishapur and Merv', 'north-eastern Iran, Turkmenistan and northern Afghanistan'],
   ['TRX', 'Transoxiana', 2, 'Samarkand', 'Uzbekistan and Tajikistan'],
   ['KHW', 'Khwarazm', 1, 'Kath', 'Khorezm, Uzbekistan'],
   ['TAB', 'Tabaristan', 1, 'Amol', 'Mazandaran, Iran'],

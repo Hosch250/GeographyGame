@@ -10,7 +10,7 @@ export const meta = {
   title: 'Beijing',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1420,
 };
@@ -18,7 +18,7 @@ export const meta = {
 export const areas = {
   forbiddenCity: [
     ['WMN', 'The Meridian Gate', 0.5, 4], ['FTD', 'The Hall of Supreme Harmony', 0.5, 4], ['AUD', 'The New Year audience', 0.5, 3, 'am'],
-    ['INN', 'The inner court', 0.5, 4], ['IGD', 'The imperial garden', 0.5, 4], ['EUN', 'The eunuchs\' offices', 0.5, 4],
+    ['INN', 'The inner court', 0.5, 4], ['IGD', 'The imperial garden', 0.5, 3], ['EUN', 'The eunuchs\' offices', 0.5, 4],
   ],
   imperialCity: [
     ['TAM', 'Chengtian gate', 0.5, 4], ['ANC', 'The Ancestral Temple', 0.5, 4], ['SOL', 'The Altar of Land and Grain', 0.5, 4],

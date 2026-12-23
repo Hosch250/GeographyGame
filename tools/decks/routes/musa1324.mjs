@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'MansaMusasHajj',
   era: 'then',
   year: 1324,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4; a game averages 35 rounds and 19.7 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'BRK': 2, 'CRV': 2, 'DUN': 2, 'NIL': 2, 'GTE': 2, 'HJZ': 2, 'JDH': 2, 'RVR': 2, 'ALM': 2, 'ARF': 2,
+  'AUD': 2, 'AZH': 2, 'BKS': 2, 'CML': 2, 'GDE': 2, 'GFT': 2, 'GLD': 2, 'GRT': 2, 'GVR': 2, 'IHR': 2,
+  'KBA': 2, 'MDM': 2, 'MED': 2, 'MNA': 2, 'MRK': 2, 'MSF': 2, 'MSQ': 2, 'NGR': 2, 'NSR': 2, 'PLC': 2,
+  'PNT': 2, 'PRC': 2, 'PRS': 2, 'PYR': 2, 'QRF': 2, 'SHR': 1, 'SLT': 1, 'SLV': 1, 'WLL': 1, 'ZMZ': 1,
+  '$AQB': 1, '$GHT': 1, '$RED': 1, '$SAH': 1, '$TMB': 1, '$TWT': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

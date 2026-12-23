@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'NarrowRoadToTheDeepNorth',
   era: 'then',
   year: 1689,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 19 rounds and 8.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -142,6 +142,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BOT': 3, '$HRS': 3, 'HKU': 2, 'INN': 2, 'RNG': 2, 'HRZ': 2, 'ISH': 2, 'MTS': 2, 'SHG': 2, 'SKG': 2,
+  'SNB': 2, 'SND': 2, 'TKD': 2, 'TSB': 2, 'CCD': 2, 'GSN': 2, 'HAG': 2, 'KSK': 2, 'MGM': 2, 'OBN': 2,
+  'RSS': 2, 'SHT': 2, 'SKT': 2, 'FKG': 1, 'KRB': 1, 'KUS': 1, 'MRO': 1, 'NIK': 1, 'SNJ': 1, 'SRK': 1,
+  'SSS': 1, 'UNG': 1, 'URA': 1, 'EIH': 1, 'ICH': 1, 'ISE': 2, 'KMT': 1, 'KNZ': 1, 'OGK': 2, 'SDO': 1,
+  'TRG': 1, 'YMN': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

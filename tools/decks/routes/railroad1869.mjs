@@ -12,7 +12,7 @@ export const meta = {
   tileSet: 'TranscontinentalRailroad',
   era: 'then',
   year: 1869,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4; a game averages 35 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -125,6 +125,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'CPE': 2, 'DEP': 2, 'UPE': 2, 'YRD': 2, 'CNB': 2, 'FRN': 2, 'LVL': 2, 'PLT': 2, 'BIG': 2, 'BUF': 2,
+  'CAP': 2, 'CHN': 2, 'CPS': 2, 'CTL': 2, 'DLB': 2, 'DNE': 2, 'ENG': 2, 'FRT': 2, 'GLD': 2, 'GSP': 2,
+  'HLT': 2, 'HTL': 2, 'IMM': 2, 'IRS': 2, 'JUP': 2, 'LRM': 2, 'MSR': 2, 'OGD': 2, 'OLD': 2, 'ORC': 2,
+  'PLM': 2, 'RVR': 2, 'SAL': 2, 'SHP': 2, 'SHR': 1, 'SUT': 1, 'TEL': 1, 'TEN': 1, 'TKT': 1, 'UPD': 1,
+  '$ECH': 1, '$NBR': 1, '$PLN': 1, '$SNS': 1, '$SRA': 1, '$WAS': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

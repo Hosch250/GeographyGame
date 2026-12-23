@@ -9,7 +9,7 @@ export const meta = {
   title: 'Amarna',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 6.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: -1340,
 };
@@ -45,7 +45,7 @@ export const areas = {
     ['FLD', 'The west bank fields', 1, 3], ['DSR', 'Desert hunting', 1, 3],
   ],
   transport: [
-    ['$CHR', 'A chariot', 0.5, 4], ['$BOT', 'A Nile boat', 0.5, 3], ['$DNK', 'A donkey', 0.5, 4],
+    ['$CHR', 'A chariot', 0.5, 4], ['$BOT', 'A Nile boat', 0.5, 4], ['$DNK', 'A donkey', 0.5, 4],
   ],
 };
 

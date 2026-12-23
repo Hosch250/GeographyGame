@@ -9,14 +9,14 @@ export const meta = {
   title: 'Aksum',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 350,
 };
 
 export const areas = {
   stelae: [
-    ['GST', 'The Great Stele', 0.5, 4], ['KEZ', 'King Ezana\'s stele', 0.5, 4], ['FLS', 'The fallen giant', 0.5, 4],
+    ['GST', 'The Great Stele', 0.5, 4], ['KEZ', 'King Ezana\'s stele', 0.5, 3], ['FLS', 'The fallen giant', 0.5, 4],
     ['TMB', 'The tomb of the false door', 0.5, 4], ['NEC', 'The royal necropolis', 0.5, 4],
   ],
   palace: [

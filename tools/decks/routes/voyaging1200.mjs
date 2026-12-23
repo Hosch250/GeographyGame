@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'PolynesianVoyaging',
   era: 'then',
   year: 1200,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.8; a game averages 29 rounds and 19.7 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -128,6 +128,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'AVA': 3, 'BAY': 3, 'NKH': 3, 'OPA': 3, 'BCH': 3, 'HIL': 3, 'KLK': 3, 'PSS': 3, 'ADZ': 3, 'AHU': 3,
+  'ARI': 3, 'BRD': 3, 'BRF': 3, 'CHF': 3, 'CLF': 2, 'FLE': 2, 'FPD': 2, 'FSH': 1, 'HEI': 1, 'HLU': 1,
+  'KPA': 1, 'KPU': 1, 'KVA': 1, 'LGN': 1, 'MTN': 1, 'NAV': 1, 'PIG': 1, 'PLM': 1, 'PRS': 1, 'PUN': 1,
+  'STN': 1, 'TAP': 1, 'TKI': 1, 'TOH': 1, 'TPT': 1, 'TRO': 1, 'TTU': 1, 'VAA': 1, 'VLY': 1, 'VOL': 1,
+  '$BRD': 1, '$DLD': 1, '$NTH': 1, '$STR': 1, '$SWL': 1, '$TUA': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

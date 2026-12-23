@@ -4,7 +4,7 @@
 // and a few regions (Franconia, Swabia, the Rhine electorates); the rest of Europe is shown state by state.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1648Deck', title: 'Europe after Westphalia', year: 1648, tileSet: 'Europe1648' };
+export const meta = { className: 'Europe1648Deck', title: 'Europe after Westphalia', year: 1648, tileSet: 'Europe1648', summary: 'mean + 1 SD of reshuffles before a win is 1.2, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   ['ENG', 'England', 2, 'London', 'England and Wales'],

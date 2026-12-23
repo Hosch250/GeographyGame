@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'IbnBattuta',
   era: 'then',
   year: 1325,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6; a game averages 41 rounds and 27.8 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'DMS': 2, 'JDH': 2, 'NJD': 2, 'AYD': 2, 'BAB': 2, 'IND': 2, 'MLT': 2, 'PRT': 2, 'ALX': 2, 'ARF': 2,
+  'AZH': 2, 'CRV': 2, 'CTD': 2, 'DBT': 2, 'FAM': 2, 'GFT': 2, 'HRC': 2, 'HZK': 2, 'IHR': 2, 'JDG': 2,
+  'JHP': 2, 'KBA': 2, 'KHN': 2, 'KSB': 2, 'MDN': 2, 'MED': 2, 'MNA': 2, 'MRS': 2, 'MSQ': 2, 'NIL': 2,
+  'NZM': 2, 'PYR': 2, 'QTB': 2, 'SAI': 2, 'SCH': 2, 'SFI': 2, 'SLT': 2, 'STR': 2, 'SUQ': 2, 'ZMZ': 2,
+  '$ANT': 2, '$HAJ': 1, '$HKS': 1, '$RED': 1, '$SHP': 1, '$TLM': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

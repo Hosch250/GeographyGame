@@ -9,7 +9,7 @@ export const meta = {
   title: 'Philadelphia',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.6 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1776,
 };
@@ -25,7 +25,7 @@ export const areas = {
   ],
   taverns: [
     ['CTY', 'City Tavern', 0.5, 4, 'pm'], ['IND', 'The Indian King tavern', 0.5, 4, 'pm'], ['GRF', 'Graff House, Jefferson\'s lodgings', 0.5, 4],
-    ['CRP', 'Carpenters\' Hall', 0.5, 4], ['COF', 'The London Coffee House', 0.5, 4],
+    ['CRP', 'Carpenters\' Hall', 0.5, 3], ['COF', 'The London Coffee House', 0.5, 4],
   ],
   churches: [
     ['CHC', 'Christ Church', 0.5, 4], ['MTG', 'The Friends Meeting House', 0.5, 4], ['STP', 'St Peter\'s', 0.5, 4],

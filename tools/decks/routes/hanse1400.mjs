@@ -12,7 +12,7 @@ export const meta = {
   tileSet: 'HanseaticLeague',
   era: 'then',
   year: 1400,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3; a game averages 34 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -125,6 +125,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'ALM': 2, 'HAV': 2, 'HMB': 2, 'TRV': 2, 'DAM': 2, 'NVA': 2, 'SLS': 2, 'VLK': 2, 'BEG': 2, 'BLF': 2,
+  'BRB': 2, 'BRS': 2, 'CGH': 2, 'CLH': 2, 'CRN': 2, 'DIE': 2, 'FUR': 2, 'GTL': 2, 'HLT': 2, 'HSP': 2,
+  'ITL': 2, 'KNT': 2, 'KRM': 2, 'KRT': 2, 'LAW': 2, 'MAR': 2, 'PTH': 2, 'RTH': 2, 'RUN': 2, 'SCH': 2,
+  'SLT': 2, 'SOF': 2, 'STM': 2, 'STP': 1, 'TAV': 1, 'VCH': 1, 'VTL': 1, 'WLL': 1, 'WRH': 1, 'YRS': 1,
+  '$BAL': 1, '$COG': 1, '$GLF': 1, '$LDG': 1, '$OVR': 1, '$ZND': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

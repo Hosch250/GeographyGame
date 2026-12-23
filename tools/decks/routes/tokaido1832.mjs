@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'Tokaido1832',
   era: 'then',
   year: 1832,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 20 rounds and 9.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -138,6 +138,14 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$KAG': 2, '$PKH': 2, 'HTG': 2, 'PIL': 2, 'TEA': 2, 'AKS': 2, 'ARI': 2, 'HMM': 2, 'KKG': 2, 'NSK': 2,
+  'OIG': 2, 'OKZ': 2, 'YSD': 2, 'FCH': 2, 'HAR': 2, 'MRK': 2, 'MSM': 2, 'OKB': 2, 'SMD': 2, 'YOS': 2,
+  'YUI': 2, 'KST': 2, 'KWN': 2, 'KYT': 3, 'MIY': 2, 'OTS': 2, 'SHO': 2, 'SKJ': 1, 'SNJ': 2, 'TSY': 1,
+  'YKK': 1, 'DMY': 1, 'FJS': 1, 'HKN': 1, 'KWS': 1, 'NHB': 1, 'ODW': 1, 'SHN': 1, 'SKI': 1, 'TTK': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

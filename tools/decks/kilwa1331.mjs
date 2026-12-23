@@ -9,7 +9,7 @@ export const meta = {
   title: 'Kilwa',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1331,
 };
@@ -24,8 +24,8 @@ export const areas = {
     ['SLT', 'Sultan al-Hasan, "father of gifts"', 0.5, 4], ['WRH', 'Husuni Ndogo warehouses', 0.5, 4],
   ],
   town: [
-    ['HSE', 'Coral stone houses', 0.5, 4], ['MKT', 'The market', 0.5, 4, 'am'], ['MNT', 'Kilwa\'s copper coins', 0.5, 4],
-    ['SMM', 'The small domed mosque', 0.5, 4], ['FST', 'A feast of rice and coconut', 0.5, 4, 'pm'], ['POE', 'Swahili poetry', 0.5, 4, 'pm'],
+    ['HSE', 'Coral stone houses', 0.5, 4], ['MKT', 'The market', 0.5, 3, 'am'], ['MNT', 'Kilwa\'s copper coins', 0.5, 4],
+    ['SMM', 'The small domed mosque', 0.5, 4], ['FST', 'A feast of rice and coconut', 0.5, 3, 'pm'], ['POE', 'Swahili poetry', 0.5, 3, 'pm'],
   ],
   harbour: [
     ['DHW', 'Dhows in the harbour', 0.5, 4], ['GLD', 'Gold from Sofala', 0.5, 4], ['IVR', 'Ivory for India', 0.5, 4],
@@ -41,7 +41,7 @@ export const areas = {
   ],
   dayTrips: [
     ['SGM', 'Songo Mnara', 1, 3], ['SNJ', 'Sanje ya Kati', 1, 3], ['MFA', 'Mafia island', 1, 3], ['KVJ', 'Kilwa Kivinje', 1, 3],
-    ['RFJ', 'The Rufiji delta', 1, 3], ['KSK', 'Kisikimto', 1, 4], ['DLP', 'Dolphins in the channel', 1, 4], ['MKD', 'Mikindani', 1, 3],
+    ['RFJ', 'The Rufiji delta', 1, 3], ['KSK', 'Kisikimto', 1, 3], ['DLP', 'Dolphins in the channel', 1, 3], ['MKD', 'Mikindani', 1, 3],
   ],
   transport: [
     ['$DHW', 'A dhow', 0.5, 4], ['$MTP', 'A mtepe sewn boat', 0.5, 3], ['$CNO', 'A dugout canoe', 0.5, 4],
@@ -49,10 +49,10 @@ export const areas = {
 };
 
 export const links = [
-  ['greatMosque', 'husuni'], ['greatMosque', 'town'], ['town', 'harbour'], ['harbour', 'shore'], ['town', 'mainland'],
+  ['greatMosque', 'husuni'], ['greatMosque', 'town'], ['town', 'harbour'], ['harbour', 'shore'],
   ['husuni', 'harbour'], ['shore', 'mainland'],
   ['$DHW', 'harbour'], ['$DHW', 'MFA'], ['$DHW', 'MKD'], ['$DHW', 'RFJ'], ['$MTP', 'SGM'], ['$MTP', 'SNJ'], ['$MTP', 'KVJ'],
-  ['$MTP', 'shore'], ['$CNO', 'DLP'], ['$CNO', 'KSK'], ['$CNO', 'shore'], ['$CNO', 'mainland'],
+  ['$MTP', 'shore'], ['$CNO', 'DLP'], ['$CNO', 'shore'], ['$CNO', 'mainland'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

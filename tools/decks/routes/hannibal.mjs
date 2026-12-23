@@ -15,7 +15,7 @@ export const meta = {
   // the past: register.mjs gives it its TileSet and registry row but leaves the Grand Tour tree and the client alone
   era: 'then',
   year: -218,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.3; a game averages 21 rounds and 6.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 // the army camps every night; the summit camp is on day 4, the finish at the Trebia on day 6
@@ -156,6 +156,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$GUI': 2, '$PAC': 2, 'BIV': 2, 'ELP': 2, 'FOR': 2, 'COA': 2, 'ELE': 2, 'HBO': 2, 'ILI': 2, 'ISL': 2,
+  'MGL': 2, 'NUM': 2, 'RCA': 2, 'RHO': 2, 'RIV': 2, 'RUS': 2, 'ALL': 2, 'AMB': 2, 'ASC': 2, 'DWN': 2,
+  'GUI': 1, 'LAN': 1, 'ROC': 1, 'TOP': 1, 'VIE': 1, 'WHI': 1, 'CAR': 1, 'CNO': 1, 'CPY': 1, 'DRM': 1,
+  'EBR': 1, 'GAD': 1, 'HAN': 1, 'ILE': 1, 'MUS': 1, 'PYR': 1, 'SAG': 1, 'SIL': 1, 'CLA': 1, 'DES': 1,
+  'INS': 1, 'MAG': 1, 'PLA': 2, 'TAU': 1, 'TCA': 1, 'TIC': 1, 'TRE': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'MarchOfTheTenThousand',
   era: 'then',
   year: -401,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 20 rounds and 9.7 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -136,6 +136,14 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$PCK': 3, '$SKN': 2, 'ASM': 2, 'BIV': 2, 'HOL': 2, 'HLL': 2, 'LAR': 2, 'MSP': 2, 'SLG': 2, 'TSS': 2,
+  'VIL': 2, 'XEN': 2, 'ZAP': 2, 'CHL': 2, 'CNT': 2, 'CRD': 2, 'EUP': 2, 'GYM': 2, 'RRG': 2, 'SNW': 2,
+  'TAO': 2, 'UND': 2, 'CEL': 2, 'CGT': 2, 'CUN': 2, 'DES': 2, 'ISS': 2, 'MUS': 1, 'SRD': 1, 'THP': 1,
+  'TRS': 1, 'TYR': 1, 'CAR': 1, 'COL': 1, 'HON': 1, 'MAC': 1, 'THA': 2, 'THE': 1, 'TRP': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'XuanzangsRoad',
   era: 'then',
   year: 629,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6; a game averages 40 rounds and 26.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'YMN': 2, 'BLK': 2, 'TRM': 2, 'GNG': 2, 'KCH': 2, 'KGG': 2, 'KNJ': 2, 'LZH': 2, 'AFR': 2, 'BAN': 2,
+  'BDG': 2, 'BZK': 2, 'DBT': 2, 'DRM': 2, 'DXS': 2, 'EST': 2, 'FLM': 2, 'FRE': 2, 'GFT': 2, 'GRP': 2,
+  'HNG': 2, 'HRS': 2, 'IRG': 2, 'IRN': 2, 'KHG': 2, 'KNG': 2, 'KRZ': 2, 'LBR': 2, 'LEC': 2, 'PGD': 2,
+  'PPR': 2, 'PTL': 2, 'RJG': 2, 'RLC': 2, 'SGD': 2, 'SLB': 2, 'SUT': 2, 'TMP': 2, 'WMK': 2, 'ZQM': 2,
+  '$GBI': 2, '$GND': 1, '$HKS': 1, '$HXI': 1, '$ISK': 1, '$TSH': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

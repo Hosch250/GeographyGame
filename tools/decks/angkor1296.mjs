@@ -9,7 +9,7 @@ export const meta = {
   title: 'Angkor',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1296,
 };
@@ -41,7 +41,7 @@ export const areas = {
   ],
   dayTrips: [
     ['TSP', 'The Tonle Sap', 1, 3], ['BSR', 'Banteay Srei', 1, 3], ['KBS', 'Kbal Spean', 1, 3], ['KLN', 'Phnom Kulen', 1, 3],
-    ['RLS', 'Roluos', 1, 3], ['BML', 'Beng Mealea', 1, 3], ['FSH', 'The fishing villages', 1, 3], ['PHN', 'Phnom Krom', 1, 3],
+    ['RLS', 'Roluos', 1, 3], ['BML', 'Beng Mealea', 1, 3], ['FSH', 'The fishing villages', 1, 3], ['PHN', 'Phnom Krom', 1, 2],
   ],
   transport: [
     ['$ELE', 'An elephant', 0.5, 3], ['$BOT', 'A boat', 0.5, 3], ['$PLQ', 'A palanquin', 0.5, 4],

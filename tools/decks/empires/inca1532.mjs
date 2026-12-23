@@ -6,11 +6,11 @@
 // Sources: Cieza de León, Crónica del Perú (1553); Guaman Poma (about 1615); the Inca road survey.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire' };
+export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Cusco
-  ['CUZ', 'Cusco', 2, 'Cusco', 'Cusco, Peru'],
+  ['CUZ', 'Cusco', 3, 'Cusco', 'Cusco, Peru'],
   ['SVL', 'The Sacred Valley', 2, 'Ollantaytambo', 'the Urubamba valley, Peru'],
   // Chinchaysuyu, the north-west
   ['ABN', 'Abancay', 1, 'Curamba', 'Apurímac, Peru'],
@@ -22,7 +22,7 @@ export const provinces = [
   ['HNU', 'Huánuco', 1, 'Huánuco Pampa', 'Huánuco, Peru'],
   ['CNC', 'Conchucos', 1, '', 'Áncash, Peru', 'Highland valleys east of the Cordillera Blanca.'],
   ['HYL', 'Huaylas', 1, '', 'the Callejón de Huaylas, Peru', 'The valley below the Cordillera Blanca, Peru\'s highest peaks.'],
-  ['CJM', 'Cajamarca', 2, 'Cajamarca', 'Cajamarca, Peru'],
+  ['CJM', 'Cajamarca', 3, 'Cajamarca', 'Cajamarca, Peru'],
   ['CHP', 'Chachapoyas', 1, 'Cochabamba (Chachapoyas)', 'Amazonas, Peru'],
   ['CHM', 'Chimor', 2, 'Chan Chan', 'the north coast, round Trujillo'],
   ['LMB', 'Lambayeque', 1, 'Túcume', 'Lambayeque, Peru'],
@@ -62,7 +62,7 @@ export const provinces = [
   ['ARQ', 'Arequipa', 1, '', 'Arequipa, Peru', 'Valleys below the volcano Misti.'],
   ['CLC', 'Colcha', 1, '', 'the Colca valley, Peru', 'A deep canyon lined with terraces.'],
   ['ARC', 'Arica and Tarapacá', 1, '', 'the far south coast', 'Desert valleys and guano islands on the far south coast.'],
-  ['AYM', 'Aymaraes', 1, '', 'Apurímac, Peru', 'Highland valleys of Apurímac.'],
+  ['AYM', 'Aymaraes', 2, '', 'Apurímac, Peru', 'Highland valleys of Apurímac.'],
 ];
 
 export const borders = pairs(`

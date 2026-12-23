@@ -9,7 +9,7 @@ export const meta = {
   title: 'Potosí',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1600,
 };
@@ -40,7 +40,7 @@ export const areas = {
     ['SLT', 'Salt and wine', 0.5, 4], ['WOM', 'Women traders', 0.5, 4],
   ],
   dayTrips: [
-    ['TRP', 'Tarapaya hot lake', 1, 3], ['CHQ', 'La Plata', 1, 4], ['PRC', 'Porco\'s old mines', 1, 3], ['UYN', 'The Uyuni salt flat', 1, 3],
+    ['TRP', 'Tarapaya hot lake', 1, 3], ['CHQ', 'La Plata', 1, 3], ['PRC', 'Porco\'s old mines', 1, 3], ['UYN', 'The Uyuni salt flat', 1, 3],
     ['CTC', 'Cantumarca', 1, 3], ['KMR', 'The Kari Kari lakes', 1, 3], ['VLS', 'The valleys of wine', 1, 3], ['ALT', 'The altiplano', 1, 3],
   ],
   transport: [
@@ -52,7 +52,7 @@ export const links = [
   ['cerroRico', 'ingenios'], ['ingenios', 'mint'], ['mint', 'plaza'], ['plaza', 'parishes'], ['plaza', 'market'],
   ['parishes', 'cerroRico'], ['market', 'parishes'], ['ingenios', 'parishes'],
   ['$LLM', 'market'], ['$LLM', 'UYN'], ['$LLM', 'ALT'], ['$LLM', 'PRC'], ['$MUL', 'CHQ'], ['$MUL', 'VLS'], ['$MUL', 'ingenios'],
-  ['$MUL', 'KMR'], ['$HRS', 'TRP'], ['$HRS', 'CTC'], ['$HRS', 'plaza'], ['$HRS', 'CHQ'],
+  ['$MUL', 'KMR'], ['$HRS', 'TRP'], ['$HRS', 'plaza'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

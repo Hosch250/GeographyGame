@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'ChilkootTrail1898',
   era: 'then',
   year: 1898,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.0; a game averages 19 rounds and 3.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -125,6 +125,14 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = { TNT: 3, CCH: 3, STM: 3 };
+export const copies = {
+  '$PKR': 3, '$TRM': 3, 'CCH': 4, 'STM': 4, 'TNT': 4, 'BEN': 3, 'DPL': 3, 'FLT': 3, 'HPY': 3, 'LND': 3,
+  'TAG': 3, 'WHP': 3, 'CRT': 3, 'GST': 3, 'NWM': 2, 'SCL': 2, 'SLD': 2, 'SUM': 1, 'BNZ': 2, 'DWS': 2,
+  'FFR': 1, 'LBG': 1, 'MLS': 1, 'SLK': 1, 'STW': 1, 'WHR': 1, 'CNY': 1, 'DYE': 1, 'FIN': 1, 'OUT': 1,
+  'PLS': 1, 'SHP': 1, 'SKG': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

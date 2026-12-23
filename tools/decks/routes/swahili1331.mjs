@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'SwahiliCoast',
   era: 'then',
   year: 1331,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.9; a game averages 30 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'BCH': 3, 'KLN': 3, 'OLD': 3, 'RDS': 3, 'BAY': 3, 'HRB': 3, 'SGO': 3, 'ZLA': 3, 'BAN': 3, 'BNR': 3,
+  'CLT': 3, 'CML': 3, 'CNS': 3, 'CRL': 3, 'CRT': 3, 'CST': 2, 'FKR': 1, 'FSH': 1, 'FST': 1, 'GLD': 1,
+  'GMQ': 1, 'HMR': 1, 'HOT': 1, 'HSK': 1, 'INC': 1, 'IND': 1, 'ISL': 1, 'IVR': 1, 'MKB': 1, 'MLD': 1,
+  'MNG': 1, 'MSQ': 1, 'PEO': 1, 'PRC': 1, 'QDI': 1, 'RSL': 1, 'SHK': 1, 'SLT': 1, 'WDM': 1, 'WTR': 1,
+  '$BRW': 1, '$DHW': 1, '$HRN': 1, '$LMU': 1, '$MFA': 1, '$ZNZ': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

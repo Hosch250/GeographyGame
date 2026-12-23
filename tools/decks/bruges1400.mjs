@@ -9,7 +9,7 @@ export const meta = {
   title: 'Bruges',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1400,
 };
@@ -40,7 +40,7 @@ export const areas = {
     ['TAV', 'A tavern on the square', 0.5, 2, 'pm'], ['MIL', 'The windmills on the ramparts', 0.5, 3], ['GTS', 'The town gates', 0.5, 3],
   ],
   dayTrips: [
-    ['DAM', 'Damme', 1, 2], ['SLU', 'Sluis harbour', 1, 2], ['ZWN', 'The Zwin channel', 1, 2], ['GNT', 'Ghent', 1, 2],
+    ['DAM', 'Damme', 1, 3], ['SLU', 'Sluis harbour', 1, 2], ['ZWN', 'The Zwin channel', 1, 2], ['GNT', 'Ghent', 1, 2],
     ['YPR', 'Ypres cloth hall', 1, 2], ['TER', 'Ter Doest abbey', 1, 2], ['OST', 'Ostend fishing village', 1, 2],
     ['ARD', 'Ardenburg', 1, 2],
   ],

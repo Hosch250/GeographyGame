@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'MarcoPolo',
   era: 'then',
   year: 1271,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.9; a game averages 43 rounds and 30.7 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -127,6 +127,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'PMR': 2, 'TBZ': 2, 'ACR': 2, 'BLK': 2, 'DNH': 2, 'LDO': 2, 'NGT': 2, 'WGT': 2, 'ARS': 2, 'BZR': 2,
+  'COL': 2, 'CTN': 2, 'DOG': 2, 'DTS': 2, 'FST': 2, 'GLS': 2, 'GRD': 2, 'HEA': 2, 'HNT': 2, 'HRS': 2,
+  'KHT': 2, 'KRM': 2, 'LGC': 2, 'LOP': 2, 'LTR': 2, 'MRK': 2, 'NST': 2, 'OIL': 2, 'OVS': 2, 'PLC': 2,
+  'POL': 2, 'PPR': 2, 'PRT': 2, 'RLT': 2, 'SHP': 2, 'SMK': 2, 'SPC': 2, 'XND': 2, 'YAM': 2, 'YRK': 2,
+  '$ARM': 2, '$BDK': 1, '$HXI': 1, '$PMR': 1, '$PRS': 1, '$TKL': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

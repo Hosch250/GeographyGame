@@ -7,11 +7,11 @@
 // Sources: al-Umari, Masalik al-absar (1330s); Ibn Battuta, Rihla (1350s); the Sunjata epic.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'MaliEmpireDeck', title: 'The Mali Empire', year: 1324, tileSet: 'MaliEmpire' };
+export const meta = { className: 'MaliEmpireDeck', title: 'The Mali Empire', year: 1324, tileSet: 'MaliEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.6, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // The heartland
-  ['MND', 'Manden', 2, 'Niani', 'the Mande heartland, south-western Mali and north-eastern Guinea'],
+  ['MND', 'Manden', 3, 'Niani', 'the Mande heartland, south-western Mali and north-eastern Guinea'],
   ['KNG', 'Kangaba', 1, 'Kangaba', 'Kangaba, Mali'],
   ['SGB', 'Sangaran', 1, '', 'upper Niger, Guinea', 'A land on the upper Niger near the Manden heartland.'],
   ['BMB', 'Bambuk', 2, '', 'the Bambuk goldfields, Senegal and Mali', 'A goldfield between the Senegal and the Falémé, one source of Mali\'s wealth.'],

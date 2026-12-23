@@ -1,6 +1,6 @@
 // From the counts at one ladder level (too hard), tries one extra copy on single places, or one fewer (too easy),
-// at 2,000 games, and saves the closest if it is within 0.5.
-//   node refine.mjs <deck> --full 1 --level 14 [--tries 12] [--no-write]
+// at 2,000 games, and saves the closest if it is within 0.5 (--within).
+//   node refine.mjs <deck> --full 1 --level 14 [--tries 12] [--within 0.5] [--no-write]
 import { readFileSync, writeFileSync } from 'node:fs';
 const base = new URL('./', import.meta.url).href;
 const { loadDeck, parseArgs, sizingProblems, templates, deckFile } = await import(base + 'lib.mjs');
@@ -13,7 +13,7 @@ const args = parseArgs();
 const name = args._[0];
 const mod = await loadDeck(name);
 const { meta, buildDeck } = mod;
-const days = meta.tripDays ?? 8, full = Number(args.full), level = Number(args.level), target = 5;
+const days = meta.tripDays ?? 8, full = Number(args.full), level = Number(args.level), target = 5, within = Number(args.within ?? 0.5);
 const ladder = rank(buildDeck());
 const start = countsAt(buildDeck(), ladder, level, { days, full });
 const sim = createSimulator({ buildDeck, days, games: 2000, seed: 11 });
@@ -38,7 +38,7 @@ for (const t of picks) {
   if (miss(s, target) < miss(best.s, target)) best = { s, counts, code: t.code };
   if (miss(s, target) <= 0.25) break;
 }
-if (miss(best.s, target) > 0.5 || !ok(best.counts)) { console.log(`${name}: FAIL best ${best.s.meanPlusSd.toFixed(2)}`); process.exit(0); }
+if (miss(best.s, target) > within || !ok(best.counts)) { console.log(`${name}: FAIL best ${best.s.meanPlusSd.toFixed(2)}`); process.exit(0); }
 if (args['no-write']) { console.log(`${name}: PASS (not written) ${best.code}`); process.exit(0); }
 const summary = `mean + 1 SD of reshuffles before a win is ${best.s.meanPlusSd.toFixed(1)} (2,000 games, seed 11, set-aside-first deal, AM/PM slots)`;
 const file = deckFile(name);

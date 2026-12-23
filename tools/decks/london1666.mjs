@@ -10,42 +10,42 @@ export const meta = {
   title: 'London',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 10.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1666,
 };
 
 export const areas = {
   city: [
-    ['PAU', 'Old St Paul\'s', 0.5, 4], ['PWK', 'Paul\'s Walk gossip', 0.5, 4, 'am'], ['CHE', 'Cheapside', 0.5, 4],
-    ['GLD', 'The Guildhall', 0.5, 4], ['RXC', 'The Royal Exchange', 0.5, 4, 'am'], ['BKS', 'The booksellers of Paternoster Row', 0.5, 4],
+    ['PAU', 'Old St Paul\'s', 0.5, 3], ['PWK', 'Paul\'s Walk gossip', 0.5, 3, 'am'], ['CHE', 'Cheapside', 0.5, 3],
+    ['GLD', 'The Guildhall', 0.5, 3], ['RXC', 'The Royal Exchange', 0.5, 3, 'am'], ['BKS', 'The booksellers of Paternoster Row', 0.5, 3],
   ],
   bridge: [
-    ['LBR', 'London Bridge\'s houses', 0.5, 4], ['TRT', 'Traitors\' heads on the gate', 0.5, 4], ['PDL', 'Pudding Lane bakery', 0.5, 4],
-    ['FSH', 'Billingsgate', 0.5, 4, 'am'], ['STM', 'The Steelyard', 0.5, 4],
+    ['LBR', 'London Bridge\'s houses', 0.5, 3], ['TRT', 'Traitors\' heads on the gate', 0.5, 3], ['PDL', 'Pudding Lane bakery', 0.5, 3],
+    ['FSH', 'Billingsgate', 0.5, 2, 'am'], ['STM', 'The Steelyard', 0.5, 3],
   ],
   tower: [
-    ['TWR', 'The Tower', 0.5, 4], ['MNT', 'The Royal Mint', 0.5, 4], ['NAV', 'Pepys at the Navy Office', 0.5, 4, 'am'],
-    ['SOL', 'St Olave\'s', 0.5, 4], ['ALL', 'All Hallows tower', 0.5, 4],
+    ['TWR', 'The Tower', 0.5, 3], ['MNT', 'The Royal Mint', 0.5, 3], ['NAV', 'Pepys at the Navy Office', 0.5, 2, 'am'],
+    ['SOL', 'St Olave\'s', 0.5, 3], ['ALL', 'All Hallows tower', 0.5, 3],
   ],
   coffee: [
-    ['COF', 'A coffeehouse', 0.5, 4], ['RSC', 'The Royal Society at Gresham', 0.5, 4], ['TAV', 'The Mitre tavern', 0.5, 4, 'pm'],
-    ['BEA', 'Bear-baiting at Bankside', 0.5, 4, 'pm'], ['THE', 'The King\'s Theatre', 0.5, 4, 'pm'], ['DUK', 'The Duke\'s Theatre', 0.5, 4, 'pm'],
+    ['COF', 'A coffeehouse', 0.5, 3], ['RSC', 'The Royal Society at Gresham', 0.5, 3], ['TAV', 'The Mitre tavern', 0.5, 2, 'pm'],
+    ['BEA', 'Bear-baiting at Bankside', 0.5, 2, 'pm'], ['THE', 'The King\'s Theatre', 0.5, 2, 'pm'], ['DUK', 'The Duke\'s Theatre', 0.5, 2, 'pm'],
   ],
   westminster: [
-    ['WAB', 'Westminster Abbey', 0.5, 4], ['WHL', 'Whitehall Palace', 0.5, 4], ['BNQ', 'The Banqueting House', 0.5, 4],
-    ['PAR', 'Parliament', 0.5, 4], ['STJ', 'Pall Mall in St James\'s Park', 0.5, 4], ['STR', 'The Strand palaces', 0.5, 4],
+    ['WAB', 'Westminster Abbey', 0.5, 3], ['WHL', 'Whitehall Palace', 0.5, 3], ['BNQ', 'The Banqueting House', 0.5, 3],
+    ['PAR', 'Parliament', 0.5, 3], ['STJ', 'Pall Mall in St James\'s Park', 0.5, 3], ['STR', 'The Strand palaces', 0.5, 3],
   ],
   liberties: [
-    ['SMF', 'Smithfield market', 0.5, 4, 'am'], ['BRT', 'Bartholomew Fair', 0.5, 4], ['FLE', 'Fleet Street', 0.5, 4],
-    ['TMP', 'The Temple', 0.5, 4], ['MRF', 'Moorfields', 0.5, 4], ['BED', 'Bedlam', 0.5, 4],
+    ['SMF', 'Smithfield market', 0.5, 3, 'am'], ['BRT', 'Bartholomew Fair', 0.5, 3], ['FLE', 'Fleet Street', 0.5, 3],
+    ['TMP', 'The Temple', 0.5, 3], ['MRF', 'Moorfields', 0.5, 3], ['BED', 'Bedlam', 0.5, 3],
   ],
   dayTrips: [
-    ['GRE', 'Greenwich', 1, 4], ['HMP', 'Hampton Court', 1, 4], ['WIN', 'Windsor', 1, 4], ['DEP', 'Deptford dockyard', 1, 4],
-    ['RCH', 'Richmond', 1, 4], ['ISL', 'Islington\'s spas', 1, 4], ['EPS', 'Epsom wells', 1, 4], ['WOO', 'Woolwich', 1, 4],
+    ['GRE', 'Greenwich', 1, 2], ['HMP', 'Hampton Court', 1, 3], ['WIN', 'Windsor', 1, 2], ['DEP', 'Deptford dockyard', 1, 2],
+    ['RCH', 'Richmond', 1, 2], ['ISL', 'Islington\'s spas', 1, 3], ['EPS', 'Epsom wells', 1, 2], ['WOO', 'Woolwich', 1, 2],
   ],
   transport: [
-    ['$WTM', 'A Thames waterman', 0.5, 4], ['$HCB', 'A hackney coach', 0.5, 4], ['$SDN', 'A sedan chair', 0.5, 4],
+    ['$WTM', 'A Thames waterman', 0.5, 3], ['$HCB', 'A hackney coach', 0.5, 3], ['$SDN', 'A sedan chair', 0.5, 3],
   ],
 };
 
@@ -55,6 +55,8 @@ export const links = [
   ['$WTM', 'bridge'], ['$WTM', 'westminster'], ['$WTM', 'GRE'], ['$WTM', 'DEP'], ['$WTM', 'WOO'], ['$WTM', 'RCH'], ['$WTM', 'HMP'],
   ['$WTM', 'BEA'], ['$HCB', 'WIN'], ['$HCB', 'ISL'], ['$HCB', 'EPS'], ['$HCB', 'liberties'], ['$SDN', 'city'], ['$SDN', 'westminster'],
   ['GRE', 'DEP'], ['DEP', 'WOO'], ['HMP', 'RCH'], ['HMP', 'WIN'],
+  // straight from a half-day place to a day trip, as the balanced decks have
+  ['NAV', 'DEP'], ['NAV', 'WOO'], ['WHL', 'HMP'], ['MRF', 'ISL'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

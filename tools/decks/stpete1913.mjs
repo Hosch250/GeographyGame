@@ -9,7 +9,7 @@ export const meta = {
   title: 'St Petersburg',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 6.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1913,
 };
@@ -41,7 +41,7 @@ export const areas = {
   ],
   dayTrips: [
     ['TSK', 'Tsarskoye Selo', 1, 3], ['PTH', 'Peterhof fountains', 1, 3], ['PAV', 'Pavlovsk', 1, 3], ['KRN', 'Kronstadt', 1, 3],
-    ['GAT', 'Gatchina', 1, 3], ['OZK', 'The islands\' dachas', 1, 3], ['TRK', 'The Terijoki seaside', 1, 3],
+    ['GAT', 'Gatchina', 1, 3], ['OZK', 'The islands\' dachas', 1, 4], ['TRK', 'The Terijoki seaside', 1, 3],
     ['SLB', 'Shlisselburg fortress', 1, 3],
   ],
   transport: [

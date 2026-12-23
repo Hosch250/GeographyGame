@@ -9,14 +9,14 @@ export const meta = {
   title: 'Baghdad',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 800,
 };
 
 export const areas = {
   roundCity: [
-    ['GDM', 'The Green Dome palace', 0.5, 4], ['MSQ', 'The great mosque of al-Mansur', 0.5, 4], ['KHR', 'The Khurasan gate', 0.5, 4],
+    ['GDM', 'The Green Dome palace', 0.5, 4], ['MSQ', 'The great mosque of al-Mansur', 0.5, 4], ['KHR', 'The Khurasan gate', 0.5, 3],
     ['KUF', 'The Kufa gate', 0.5, 4], ['WAL', 'The double walls', 0.5, 4], ['AUD', 'An audience with Harun al-Rashid', 0.5, 4, 'am'],
   ],
   scholars: [

@@ -3,7 +3,7 @@
 // The 68 provinces (kuni) of the Gokishichidō, whose borders held from the 8th century to 1868, the year of
 // Sekigahara. Played like a continent, with the three seas and the Tōkaidō and Nakasendō highways as links.
 // Write the C# with: node export-cs.mjs japan1600
-export const meta = { className: 'JapansOldProvincesDeck', title: 'Japan\'s old provinces', year: 1600, tileSet: 'JapansOldProvinces' };
+export const meta = { className: 'JapansOldProvincesDeck', title: 'Japan\'s old provinces', year: 1600, tileSet: 'JapansOldProvinces', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 // [code, name, copies, capital or seat, today]
 export const provinces = [

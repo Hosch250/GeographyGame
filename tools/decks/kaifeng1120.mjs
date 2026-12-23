@@ -10,7 +10,7 @@ export const meta = {
   title: 'Kaifeng',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1120,
 };
@@ -46,7 +46,7 @@ export const areas = {
     ['SGQ', 'Shangqiu', 1, 3], ['QML', 'The Qingming fields', 1, 3],
   ],
   transport: [
-    ['$BRG', 'A canal barge', 0.5, 3], ['$SDN', 'A sedan chair', 0.5, 4], ['$DNK', 'A hired donkey', 0.5, 4],
+    ['$BRG', 'A canal barge', 0.5, 3], ['$SDN', 'A sedan chair', 0.5, 3], ['$DNK', 'A hired donkey', 0.5, 4],
   ],
 };
 

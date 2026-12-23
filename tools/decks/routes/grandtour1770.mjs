@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'GrandTour1770',
   era: 'then',
   year: 1770,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.8; a game averages 29 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'APP': 3, 'FSN': 3, 'LDO': 3, 'PDP': 3, 'CAL': 3, 'CHI': 3, 'CHR': 3, 'MOL': 3, 'BTN': 2, 'CAP': 2,
+  'CFC': 2, 'CLS': 2, 'CNL': 2, 'CPR': 2, 'CRN': 2, 'DNC': 2, 'FRM': 2, 'GND': 2, 'HAM': 2, 'HRC': 2,
+  'LVR': 2, 'MRN': 2, 'NDM': 2, 'OPR': 1, 'OSP': 1, 'PMP': 1, 'PRN': 1, 'PRY': 1, 'PSL': 1, 'PSP': 1,
+  'RDT': 1, 'SCR': 1, 'SLN': 1, 'SMK': 1, 'SPS': 1, 'TLR': 1, 'VAT': 1, 'VRG': 1, 'VRS': 1, 'VSV': 1,
+  '$BLG': 1, '$BRN': 1, '$FLC': 1, '$LRT': 1, '$MCN': 1, '$PNT': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

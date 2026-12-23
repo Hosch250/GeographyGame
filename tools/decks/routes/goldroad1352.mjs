@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'TransSaharanGoldRoad',
   era: 'then',
   year: 1352,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4; a game averages 40 rounds and 29.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'CMP': 2, 'EST': 2, 'RVR': 2, 'GAO': 2, 'NGR': 2, 'OAS': 2, 'SGT': 2, 'SRD': 2, 'AUD': 2, 'BKS': 2,
+  'CML': 2, 'CRV': 2, 'DJG': 2, 'DTS': 2, 'DUS': 2, 'FRB': 2, 'FST': 2, 'GFT': 2, 'GRT': 2, 'HEA': 2,
+  'HIP': 2, 'JUS': 2, 'KBR': 2, 'KSR': 2, 'MLK': 2, 'MNS': 2, 'MNT': 2, 'MRK': 2, 'MSF': 2, 'MSM': 2,
+  'MSQ': 2, 'PNT': 2, 'QRN': 2, 'SAH': 2, 'SLT': 2, 'SNK': 2, 'TGS': 2, 'WLL': 2, 'WMN': 2, 'ZIZ': 2,
+  '$BAO': 2, '$CNO': 2, '$OVL': 2, '$SAV': 2, '$TGZ': 1, '$TSR': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

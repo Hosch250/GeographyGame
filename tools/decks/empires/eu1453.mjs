@@ -4,7 +4,7 @@
 // shown as its larger states; Poland and Lithuania shared a king but are two tiles.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1453Deck', title: 'Europe in 1453', year: 1453, tileSet: 'Europe1453' };
+export const meta = { className: 'Europe1453Deck', title: 'Europe in 1453', year: 1453, tileSet: 'Europe1453', summary: 'mean + 1 SD of reshuffles before a win is 1.0, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   ['ENG', 'England', 2, 'London', 'England, Wales and Calais'],

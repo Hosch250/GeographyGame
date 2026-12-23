@@ -1,6 +1,6 @@
 // Balances route decks (trails and journeys) and writes their C# decks.
 //   node balance.mjs incatrail [silkroad ...] [--target 6.5] [--cap 400] [--games 1000] [--coarse 200] [--seed 11]
-//                    [--dry-run]
+//                    [--no-cut] [--dry-run]
 //
 // The target is the city and country decks' measure (../balance.mjs), set a little harder: mean + 1 SD of reshuffles
 // before a win with 4 players is 6-7 (--target 6.5, within 0.5; city decks aim at 5). A game still going after --cap
@@ -9,8 +9,9 @@
 // 1. Copies. Places are ranked by how many links they have, and copy counts move along a ladder from the counts in
 //    the module: level k > 0 gives the top k places one more copy (then a second more, up to 4); level k < 0 takes the
 //    bottom |k| down by one (not below 1). The finishes always have one copy per player between them. Fewer copies
-//    make a smaller deck and a scarcer route, so more reshuffles. Weather copies don't move.
-// 2. Cuts. If the deck is still too easy at the hardest copies that never stall, links are cut, densest first (the
+//    make a smaller deck and a scarcer route, so more reshuffles. Weather copies don't move. A deck never drops below
+//    4 routes' worth of tiles and 3 more (RouteDeckTests).
+// 2. Cuts (not with --no-cut, which keeps every link and settles for the hardest copies). If the deck is still too easy at the hardest copies that never stall, links are cut, densest first (the
 //    pair whose two places have the most links between them), a batch at a time, never one that leaves a place
 //    unplayable or the empty route unfinishable, until the deck at its module copies reaches the target; then step 1
 //    runs again on the cut deck.
@@ -24,7 +25,7 @@ import { deckProblems, isMain, loadRoute, parseArgs, slotsOf, withCuts } from '.
 
 const PLAYERS = 4;
 
-export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000, coarse = 200, seed = 11, log = console.log } = {}) {
+export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000, coarse = 200, seed = 11, cut = true, log = console.log } = {}) {
   const mod = await loadRoute(name);
   const slots = slotsOf(mod);
   // cuts already in the module are applied by mod.buildDeck; `added` are the ones made here
@@ -48,6 +49,10 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
     return counts;
   };
 
+  // RouteDeckTests: a deck holds at least 4 routes' worth of tiles and 3 more, so a level under that is never used
+  const floor = PLAYERS * slots.length + 3;
+  const big = (level) => build(countsAt(level)).reduce((a, t) => a + t.count, 0) >= floor;
+
   const run = (counts, g) => createRouteSim({ buildDeck: build, slots, games: g, seed, cap }).stats(counts, g);
   const say = (what, s) => log(`  ${name} ${what}: shuffles ${s.shuffles.toFixed(2)} (mean ${s.reshuffles.toFixed(2)}), ${s.mean.toFixed(0)} rounds, ${s.lifts.toFixed(1)} put back, stalled ${s.stalled}/${s.games}`);
   const miss = (s) => Math.abs(s.shuffles - target);
@@ -63,11 +68,11 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
       }
       return tried.get(level);
     };
-    // the hardest level that never stalls: stalling falls as copies rise
+    // the hardest level that never stalls and keeps the deck big enough: stalling falls as copies rise
     let lo = -n, hi = 3 * n, hardest = 3 * n;
     while (lo <= hi) {
       const mid = Math.floor((lo + hi) / 2);
-      if (at(mid).stalled === 0) {
+      if (big(mid) && at(mid).stalled === 0) {
         hardest = mid;
         hi = mid - 1;
       } else lo = mid + 1;
@@ -89,7 +94,7 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
   };
 
   let r = tune(coarse);
-  if (r.s.shuffles < target - 0.5) {
+  if (cut && r.s.shuffles < target - 0.5) {
     log(`  ${name}: too easy at every copy count that never stalls (shuffles ${r.s.shuffles.toFixed(2)}); cutting links`);
     const sound = (extra) => !deckProblems(withCuts(build(), extra), slots).length;
     for (let step = 0; step < 80; step++) {
@@ -128,9 +133,11 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
   const counts = countsAt(level);
   const cuts = [...mod.cuts, ...added];
   const problems = deckProblems(build(counts), slots);
-  if (miss(s) > 0.5) problems.push(`shuffles ${s.shuffles.toFixed(2)} is more than 0.5 from ${target}`);
+  // without cuts, a deck still too easy at its fewest copies is kept as it is, and its summary says so
+  const quick = !cut && miss(s) > 0.5 && s.shuffles < target;
+  if (miss(s) > 0.5 && !quick) problems.push(`shuffles ${s.shuffles.toFixed(2)} is more than 0.5 from ${target}`);
   if (s.stalled) problems.push(`${s.stalled} of ${games} games stall`);
-  const summary = `mean + 1 SD of reshuffles before a win is ${s.shuffles.toFixed(1)}; a game averages ${s.mean.toFixed(0)} rounds and ${s.lifts.toFixed(1)} tiles put back (${games.toLocaleString('en-US')} games, seed ${seed}, 4 players)`;
+  const summary = `mean + 1 SD of reshuffles before a win is ${s.shuffles.toFixed(1)}; a game averages ${s.mean.toFixed(0)} rounds and ${s.lifts.toFixed(1)} tiles put back (${games.toLocaleString('en-US')} games, seed ${seed}, 4 players)${quick ? `; quicker than the ${target} target even at its fewest copies` : ''}`;
   log(`${name}: level ${level}, ${added.length} new cuts, ${summary}${problems.length ? ` PROBLEMS ${problems.join('; ')}` : ''}`);
   return { mod, counts, cuts, summary, s, problems };
 }
@@ -159,7 +166,7 @@ if (isMain(import.meta.url)) {
   for (const name of args._) {
     const r = await balanceRoute(name, {
       target: Number(args.target ?? 6.5), cap: Number(args.cap ?? 400),
-      games: Number(args.games ?? 1000), coarse: Number(args.coarse ?? 200), seed: Number(args.seed ?? 11),
+      games: Number(args.games ?? 1000), coarse: Number(args.coarse ?? 200), seed: Number(args.seed ?? 11), cut: !args['no-cut'],
     });
     if (args['dry-run']) continue;
     if (r.problems.length) {

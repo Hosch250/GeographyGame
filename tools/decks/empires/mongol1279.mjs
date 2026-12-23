@@ -6,7 +6,7 @@
 // thinner on documented divisions than the others.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'MongolEmpireDeck', title: 'The Mongol Empire', year: 1279, tileSet: 'MongolEmpire' };
+export const meta = { className: 'MongolEmpireDeck', title: 'The Mongol Empire', year: 1279, tileSet: 'MongolEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Mongolia and the Yuan
@@ -49,7 +49,7 @@ export const provinces = [
   ['ARN', 'Greater Armenia', 1, 'Ani', 'Armenia and eastern Turkey'],
   ['MZN', 'Mazandaran', 1, 'Amol', 'northern Iran'],
   // The Golden Horde
-  ['SRY', 'Lower Volga', 2, 'Sarai', 'Astrakhan and Volgograd, Russia'],
+  ['SRY', 'Lower Volga', 3, 'Sarai', 'Astrakhan and Volgograd, Russia'],
   ['BLG', 'Volga Bulgaria', 1, 'Bolghar', 'Tatarstan, Russia'],
   ['CRM', 'Crimea', 1, 'Solkhat', 'Crimea'],
   ['DSK', 'Pontic steppe', 1, '', 'southern Ukraine', 'Grazing lands of the Golden Horde, the Mongols of the west.'],

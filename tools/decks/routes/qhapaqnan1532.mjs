@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'IncaRoad',
   era: 'then',
   year: 1532,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.2; a game averages 20 rounds and 3.0 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -125,6 +125,14 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = { TMB: 3, STR: 3, APC: 3 };
+export const copies = {
+  '$CHQ': 3, '$LLM': 3, 'APC': 4, 'STR': 3, 'TMB': 3, 'BNO': 2, 'CJM': 2, 'HMC': 2, 'HNP': 2, 'HYL': 2,
+  'PMP': 2, 'USN': 2, 'APR': 2, 'JAU': 2, 'JNN': 2, 'QLQ': 2, 'SUN': 2, 'TRM': 2, 'VLC': 2, 'CRQ': 2,
+  'HCB': 2, 'ING': 2, 'LTC': 2, 'PCT': 2, 'QIT': 2, 'RIO': 2, 'TMP': 2, 'ABN': 2, 'CRB': 1, 'CRC': 2,
+  'HKP': 2, 'LMT': 1, 'SXY': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

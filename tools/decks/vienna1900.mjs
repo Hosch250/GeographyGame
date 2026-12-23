@@ -9,7 +9,7 @@ export const meta = {
   title: 'Vienna',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1900,
 };
@@ -40,7 +40,7 @@ export const areas = {
     ['DNB', 'The Danube canal', 0.5, 3], ['BAL', 'A ball', 0.5, 3, 'pm'], ['WLZ', 'A Strauss waltz', 0.5, 3, 'pm'],
   ],
   dayTrips: [
-    ['SCH', 'Schönbrunn', 1, 3], ['BLV', 'The Belvedere', 1, 3], ['WWD', 'The Vienna Woods', 1, 3], ['MYR', 'Mayerling', 1, 3],
+    ['SCH', 'Schönbrunn', 1, 3], ['BLV', 'The Belvedere', 1, 2], ['WWD', 'The Vienna Woods', 1, 3], ['MYR', 'Mayerling', 1, 3],
     ['BAD', 'Baden\'s spa', 1, 3], ['KLB', 'Kahlenberg', 1, 3], ['STN', 'Steinhof sanatorium site', 1, 3],
     ['WCH', 'The Wachau by steamer', 1, 3],
   ],

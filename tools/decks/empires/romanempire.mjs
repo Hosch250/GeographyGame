@@ -10,7 +10,7 @@ export const meta = {
   className: 'RomanEmpireDeck',
   title: 'Roman Empire',
   year: 117,
-  tileSet: 'RomanEmpire',
+  tileSet: 'RomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.1, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)'
 };
 
 // [code, name, copies, capital, today, note?]

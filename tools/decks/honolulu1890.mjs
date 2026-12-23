@@ -10,43 +10,43 @@ export const meta = {
   title: 'Honolulu',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 10.7 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1890,
 };
 
 export const areas = {
   palace: [
-    ['IOL', 'ʻIolani Palace', 0.5, 4], ['LGT', 'Electric lights before the White House', 0.5, 4, 'pm'], ['THR', 'The throne room', 0.5, 4],
-    ['KAL', 'King Kalākaua, the Merrie Monarch', 0.5, 4], ['BND', 'The Royal Hawaiian Band', 0.5, 4, 'pm'], ['BRK', 'The barracks', 0.5, 4],
+    ['IOL', 'ʻIolani Palace', 0.5, 3], ['LGT', 'Electric lights before the White House', 0.5, 2, 'pm'], ['THR', 'The throne room', 0.5, 3],
+    ['KAL', 'King Kalākaua, the Merrie Monarch', 0.5, 3], ['BND', 'The Royal Hawaiian Band', 0.5, 2, 'pm'], ['BRK', 'The barracks', 0.5, 3],
   ],
   downtown: [
-    ['ALH', 'Aliʻiōlani Hale', 0.5, 4], ['KMS', 'The Kamehameha statue', 0.5, 4], ['KWH', 'Kawaiahaʻo Church', 0.5, 4],
-    ['FRT', 'Fort Street shops', 0.5, 4], ['NWS', 'Hawaiian-language newspapers', 0.5, 4], ['CHN', 'Chinatown', 0.5, 4],
+    ['ALH', 'Aliʻiōlani Hale', 0.5, 3], ['KMS', 'The Kamehameha statue', 0.5, 3], ['KWH', 'Kawaiahaʻo Church', 0.5, 3],
+    ['FRT', 'Fort Street shops', 0.5, 3], ['NWS', 'Hawaiian-language newspapers', 0.5, 3], ['CHN', 'Chinatown', 0.5, 3],
   ],
   harbour: [
-    ['HRB', 'Honolulu harbour', 0.5, 4], ['STM', 'Steamer day', 0.5, 4, 'am'], ['SGR', 'Sugar for San Francisco', 0.5, 4],
-    ['LEI', 'Lei sellers', 0.5, 4, 'am'], ['FSH', 'The fish market', 0.5, 4, 'am'],
+    ['HRB', 'Honolulu harbour', 0.5, 3], ['STM', 'Steamer day', 0.5, 2, 'am'], ['SGR', 'Sugar for San Francisco', 0.5, 3],
+    ['LEI', 'Lei sellers', 0.5, 2, 'am'], ['FSH', 'The fish market', 0.5, 2, 'am'],
   ],
   culture: [
-    ['HLA', 'Hula at court', 0.5, 4, 'pm'], ['MLE', 'Mele and chant', 0.5, 4], ['BSP', 'The Bishop Museum\'s first collections', 0.5, 4],
-    ['LUA', 'A lūʻau', 0.5, 4, 'pm'], ['UKL', 'The new ukulele', 0.5, 4], ['QNS', 'Queen Kapiʻolani\'s hospital', 0.5, 4],
+    ['HLA', 'Hula at court', 0.5, 3, 'pm'], ['MLE', 'Mele and chant', 0.5, 3], ['BSP', 'The Bishop Museum\'s first collections', 0.5, 3],
+    ['LUA', 'A lūʻau', 0.5, 3, 'pm'], ['UKL', 'The new ukulele', 0.5, 3], ['QNS', 'Queen Kapiʻolani\'s hospital', 0.5, 3],
   ],
   waikiki: [
-    ['WKK', 'Waikīkī beach', 0.5, 4], ['SRF', 'Surfing', 0.5, 3, 'am'], ['KPK', 'Kapiʻolani Park', 0.5, 4],
-    ['AIN', 'ʻĀinahau, Princess Kaʻiulani\'s home', 0.5, 4], ['DMD', 'Lēʻahi, Diamond Head', 0.5, 4],
+    ['WKK', 'Waikīkī beach', 0.5, 2], ['SRF', 'Surfing', 0.5, 2, 'am'], ['KPK', 'Kapiʻolani Park', 0.5, 2],
+    ['AIN', 'ʻĀinahau, Princess Kaʻiulani\'s home', 0.5, 2], ['DMD', 'Lēʻahi, Diamond Head', 0.5, 2],
   ],
   valleys: [
-    ['NUU', 'Nuʻuanu valley', 0.5, 4], ['RYM', 'The Royal Mausoleum', 0.5, 4], ['QEM', 'Queen Emma\'s summer palace', 0.5, 4],
-    ['TRO', 'Taro patches', 0.5, 4], ['MNO', 'Mānoa falls', 0.5, 4],
+    ['NUU', 'Nuʻuanu valley', 0.5, 3], ['RYM', 'The Royal Mausoleum', 0.5, 2], ['QEM', 'Queen Emma\'s summer palace', 0.5, 2],
+    ['TRO', 'Taro patches', 0.5, 2], ['MNO', 'Mānoa falls', 0.5, 2],
   ],
   dayTrips: [
-    ['PLI', 'The Pali lookout', 1, 4], ['PRL', 'Pearl Harbor\'s fishponds', 1, 4], ['KNH', 'Kāneʻohe bay', 1, 4],
-    ['SGP', 'A sugar plantation', 1, 4], ['NSH', 'The North Shore', 1, 4], ['HNM', 'Hanauma Bay', 1, 4], ['WAI', 'Waimea valley', 1, 4],
-    ['MKP', 'Makapuʻu point', 1, 4],
+    ['PLI', 'The Pali lookout', 1, 2], ['PRL', 'Pearl Harbor\'s fishponds', 1, 2], ['KNH', 'Kāneʻohe bay', 1, 2],
+    ['SGP', 'A sugar plantation', 1, 2], ['NSH', 'The North Shore', 1, 2], ['HNM', 'Hanauma Bay', 1, 2], ['WAI', 'Waimea valley', 1, 2],
+    ['MKP', 'Makapuʻu point', 1, 2],
   ],
   transport: [
-    ['$TRM', 'The mule tram', 0.5, 4], ['$ORR', 'The Oahu Railway', 0.5, 4], ['$HRS', 'A horse', 0.5, 4],
+    ['$TRM', 'The mule tram', 0.5, 3], ['$ORR', 'The Oahu Railway', 0.5, 2], ['$HRS', 'A horse', 0.5, 2],
   ],
 };
 
@@ -56,6 +56,8 @@ export const links = [
   ['$TRM', 'downtown'], ['$TRM', 'waikiki'], ['$TRM', 'valleys'], ['$ORR', 'harbour'], ['$ORR', 'PRL'], ['$ORR', 'SGP'],
   ['$ORR', 'WAI'], ['$HRS', 'PLI'], ['$HRS', 'KNH'], ['$HRS', 'NSH'], ['$HRS', 'HNM'], ['$HRS', 'MKP'], ['$HRS', 'waikiki'],
   ['PLI', 'KNH'], ['HNM', 'MKP'], ['NSH', 'WAI'], ['PRL', 'SGP'],
+  // straight from a half-day place to a day trip, as the balanced decks have
+  ['NUU', 'PLI'], ['DMD', 'HNM'], ['SGR', 'SGP'], ['HRB', 'PRL'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

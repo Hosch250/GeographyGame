@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'CooksFirstVoyage',
   era: 'then',
   year: 1769,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.9; a game averages 30 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -127,6 +127,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'CAP': 3, 'CPS': 3, 'KRN': 3, 'MCB': 3, 'CKT': 3, 'HUA': 3, 'MTV': 3, 'RVM': 3, 'ART': 3, 'BKS': 3,
+  'BNK': 2, 'CRL': 2, 'FLG': 2, 'FLX': 2, 'FLY': 2, 'FRT': 2, 'GNG': 2, 'GRV': 2, 'GUG': 2, 'GWE': 2,
+  'HAK': 2, 'KNG': 1, 'MAP': 1, 'MRA': 1, 'MRC': 1, 'PAH': 1, 'PLT': 1, 'PRS': 1, 'REF': 1, 'REP': 1,
+  'SHD': 1, 'SND': 1, 'STG': 1, 'TLG': 1, 'TPA': 1, 'TRN': 1, 'TRT': 1, 'TUR': 1, 'VNS': 1, 'WTR': 1,
+  '$BRF': 1, '$CST': 1, '$HKS': 1, '$TAS': 1, '$TPC': 1, '$TSM': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

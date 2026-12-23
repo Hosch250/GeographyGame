@@ -9,7 +9,7 @@ export const meta = {
   title: 'Samarra',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.6 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 850,
 };
@@ -32,7 +32,7 @@ export const areas = {
     ['STB', 'The stables', 0.5, 4], ['ARC', 'Mounted archers', 0.5, 4],
   ],
   pleasures: [
-    ['RCE', 'The cloverleaf racecourse', 0.5, 4], ['HNT', 'The hunting park', 0.5, 4], ['WIN', 'Wine and poetry', 0.5, 3, 'pm'],
+    ['RCE', 'The cloverleaf racecourse', 0.5, 4], ['HNT', 'The hunting park', 0.5, 4], ['WIN', 'Wine and poetry', 0.5, 2, 'pm'],
     ['MSC', 'Singing girls', 0.5, 3, 'pm'], ['PAV', 'The lake pavilion', 0.5, 4], ['ZOO', 'The menagerie', 0.5, 4],
   ],
   river: [

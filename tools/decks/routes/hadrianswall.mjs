@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'HadriansWall',
   era: 'then',
   year: 122,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 17 rounds and 7.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -133,6 +133,14 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$CRT': 2, '$MIL': 2, 'MLC': 2, 'TUR': 2, 'VAL': 2, 'AES': 2, 'MAG': 2, 'STL': 2, 'SYC': 2, 'TAB': 2,
+  'THR': 2, 'VER': 2, 'VND': 2, 'BRC': 2, 'BRG': 2, 'CIL': 2, 'COV': 2, 'LMT': 2, 'MIT': 1, 'ABA': 1,
+  'BAN': 1, 'BOW': 2, 'CAM': 1, 'COG': 1, 'LUG': 1, 'MAI': 2, 'TRF': 1, 'UXE': 1, 'WLW': 1, 'ARB': 1,
+  'CON': 1, 'COR': 1, 'HDN': 1, 'ONN': 1, 'PAE': 1, 'SEG': 1, 'VDB': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

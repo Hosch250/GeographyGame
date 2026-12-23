@@ -7,7 +7,7 @@
 // Codes: U01–U22 are the Upper Egyptian nomes, L01–L20 the Lower Egyptian ones.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'EgyptOfThePharaohsDeck', title: 'Egypt of the Pharaohs', year: -1250, tileSet: 'EgyptOfThePharaohs' };
+export const meta = { className: 'EgyptOfThePharaohsDeck', title: 'Egypt of the Pharaohs', year: -1250, tileSet: 'EgyptOfThePharaohs', summary: 'mean + 1 SD of reshuffles before a win is 1.6, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Upper Egypt, south to north
@@ -42,14 +42,14 @@ export const provinces = [
   ['L06', 'The Mountain Bull', 1, 'Xois', 'Sakha'],
   ['L07', 'West Harpoon', 1, 'Metelis', 'Fuwa and Rosetta'],
   ['L08', 'East Harpoon', 1, 'Tjeku', 'Wadi Tumilat'],
-  ['L09', 'Andjety', 1, 'Busiris', 'Abusir Bana'],
-  ['L10', 'The Black Bull', 1, 'Athribis', 'Benha'],
+  ['L09', 'Andjety', 2, 'Busiris', 'Abusir Bana'],
+  ['L10', 'The Black Bull', 2, 'Athribis', 'Benha'],
   ['L11', 'The Heseb Bull', 1, 'Taremu', 'Tell el-Muqdam'],
   ['L12', 'The Calf and Cow', 1, 'Sebennytos', 'Samannud'],
   ['L13', 'The Prospering Sceptre', 2, 'Heliopolis', 'Cairo'],
   ['L14', 'The Foremost of the East', 1, 'Tjaru', 'Tell Hebua, near Qantara'],
   ['L15', 'The Ibis', 1, 'Ba\'h', 'Tell el-Baqliya'],
-  ['L16', 'The Fish', 1, 'Mendes', 'Tell el-Rub\'a'],
+  ['L16', 'The Fish', 2, 'Mendes', 'Tell el-Rub\'a'],
   ['L17', 'Behdet', 1, 'Sma-Behdet', 'Tell el-Balamun'],
   ['L18', 'Prince of the South', 1, 'Bubastis', 'Zagazig'],
   ['L19', 'Prince of the North', 2, 'Pi-Ramesses', 'Qantir, Ramesses II\'s capital'],

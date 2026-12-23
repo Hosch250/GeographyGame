@@ -5,22 +5,22 @@
 // Sources: the Behistun inscription; Herodotus 3.89–97.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'AchaemenidPersiaDeck', title: 'Achaemenid Persia', year: -500, tileSet: 'AchaemenidPersia' };
+export const meta = { className: 'AchaemenidPersiaDeck', title: 'Achaemenid Persia', year: -500, tileSet: 'AchaemenidPersia', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   ['PRS', 'Persis (Pārsa)', 2, 'Persepolis and Pasargadae', 'Fars, Iran'],
   ['ELM', 'Elam', 2, 'Susa', 'Khuzestan, Iran'],
   ['BAB', 'Babylonia', 2, 'Babylon', 'southern and central Iraq'],
-  ['ASY', 'Assyria (Athura)', 2, 'Arbela', 'northern Iraq and Syria'],
+  ['ASY', 'Assyria (Athura)', 3, 'Arbela', 'northern Iraq and Syria'],
   ['EBR', 'Across the River (Ebir-nari)', 1, 'Damascus', 'Lebanon, Israel, Palestine and western Syria'],
-  ['ARB', 'Arabia', 1, '', 'northern Arabia and Sinai', 'Arabs helped Cambyses cross the desert to Egypt and gave frankincense as a gift, not tribute, Herodotus says.'],
+  ['ARB', 'Arabia', 2, '', 'northern Arabia and Sinai', 'Arabs helped Cambyses cross the desert to Egypt and gave frankincense as a gift, not tribute, Herodotus says.'],
   ['EGT', 'Egypt (Mudraya)', 2, 'Memphis', 'Egypt'],
   ['LIB', 'Libya (Putaya)', 1, 'Barca', 'eastern Libya'],
   ['KUS', 'Kush', 1, '', 'northern Sudan', 'The Kushites south of Egypt sent gifts of gold, ebony and ivory every other year.'],
-  ['CIL', 'Cilicia', 1, 'Tarsus', 'south-eastern Turkey'],
-  ['CPD', 'Cappadocia (Katpatuka)', 2, 'Mazaca', 'central Turkey'],
+  ['CIL', 'Cilicia', 2, 'Tarsus', 'south-eastern Turkey'],
+  ['CPD', 'Cappadocia (Katpatuka)', 3, 'Mazaca', 'central Turkey'],
   ['ARN', 'Armenia (Armina)', 1, 'Tushpa', 'Armenia and eastern Turkey'],
-  ['MED', 'Media (Mada)', 2, 'Ecbatana', 'north-western Iran'],
+  ['MED', 'Media (Mada)', 3, 'Ecbatana', 'north-western Iran'],
   ['SPA', 'Lydia (Sparda)', 2, 'Sardis', 'western Turkey'],
   ['YAU', 'Ionia (Yauna)', 1, 'Miletus', 'the Aegean coast of Turkey'],
   ['PHR', 'Hellespontine Phrygia', 1, 'Daskyleion', 'north-western Turkey'],

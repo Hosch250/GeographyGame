@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'LewisAndClark',
   era: 'then',
   year: 1804,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.8; a game averages 29 rounds and 18.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'BRT': 3, 'KBR': 3, 'LLO': 3, 'PIR': 3, 'CAP': 3, 'CLM': 3, 'LND': 3, 'MSR': 3, 'BAP': 3, 'BEA': 2,
+  'BLK': 2, 'BUF': 2, 'CAM': 2, 'CLD': 2, 'CLT': 2, 'CMW': 2, 'DRL': 2, 'DUB': 2, 'ELK': 2, 'FRT': 2,
+  'GRF': 2, 'HDT': 2, 'HRS': 1, 'KEL': 1, 'LMH': 1, 'MAP': 1, 'MND': 1, 'MPS': 1, 'OCN': 1, 'PRS': 1,
+  'RAN': 1, 'SAC': 1, 'SLM': 1, 'SLT': 1, 'STC': 1, 'THR': 1, 'TRN': 1, 'VTE': 1, 'WHL': 1, 'YRK': 1,
+  '$DLS': 1, '$GFL': 1, '$MRA': 1, '$NPC': 1, '$TET': 1, '$UPM': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

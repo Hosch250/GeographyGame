@@ -10,43 +10,43 @@ export const meta = {
   title: 'Venice',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 11.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1500,
 };
 
 export const areas = {
   sanMarco: [
-    ['SMK', 'St Mark\'s', 0.5, 4], ['DOG', 'The Doge\'s palace', 0.5, 4], ['GRC', 'The Great Council', 0.5, 4, 'am'],
-    ['CLK', 'The new clock tower', 0.5, 4], ['PIA', 'The Piazza', 0.5, 4], ['HRS', 'The bronze horses', 0.5, 4],
+    ['SMK', 'St Mark\'s', 0.5, 3], ['DOG', 'The Doge\'s palace', 0.5, 3], ['GRC', 'The Great Council', 0.5, 3, 'am'],
+    ['CLK', 'The new clock tower', 0.5, 3], ['PIA', 'The Piazza', 0.5, 3], ['HRS', 'The bronze horses', 0.5, 3],
   ],
   rialto: [
-    ['RIA', 'The wooden Rialto bridge', 0.5, 4], ['MKT', 'The Rialto market', 0.5, 4, 'am'], ['BNK', 'The bankers\' benches', 0.5, 4, 'am'],
-    ['FON', 'The Fondaco dei Tedeschi', 0.5, 4], ['SPC', 'The spice warehouses', 0.5, 4], ['FSH', 'The fish market', 0.5, 4, 'am'],
+    ['RIA', 'The wooden Rialto bridge', 0.5, 3], ['MKT', 'The Rialto market', 0.5, 3, 'am'], ['BNK', 'The bankers\' benches', 0.5, 3, 'am'],
+    ['FON', 'The Fondaco dei Tedeschi', 0.5, 3], ['SPC', 'The spice warehouses', 0.5, 3], ['FSH', 'The fish market', 0.5, 3, 'am'],
   ],
   arsenal: [
-    ['ARS', 'The Arsenal', 0.5, 4], ['GAL', 'A galley built in a day', 0.5, 4], ['ROP', 'The rope walk', 0.5, 4],
-    ['BUC', 'The Bucintoro', 0.5, 4], ['SPZ', 'San Pietro di Castello', 0.5, 4],
+    ['ARS', 'The Arsenal', 0.5, 3], ['GAL', 'A galley built in a day', 0.5, 3], ['ROP', 'The rope walk', 0.5, 3],
+    ['BUC', 'The Bucintoro', 0.5, 3], ['SPZ', 'San Pietro di Castello', 0.5, 3],
   ],
   printers: [
-    ['ALD', 'Aldus Manutius\'s press', 0.5, 4], ['BKS', 'The booksellers of the Merceria', 0.5, 4], ['SCU', 'The Scuola di San Marco', 0.5, 4],
-    ['FRA', 'The Frari', 0.5, 4], ['BEL', 'Giovanni Bellini\'s studio', 0.5, 4], ['SRO', 'San Rocco', 0.5, 4],
+    ['ALD', 'Aldus Manutius\'s press', 0.5, 3], ['BKS', 'The booksellers of the Merceria', 0.5, 3], ['SCU', 'The Scuola di San Marco', 0.5, 3],
+    ['FRA', 'The Frari', 0.5, 3], ['BEL', 'Giovanni Bellini\'s studio', 0.5, 3], ['SRO', 'San Rocco', 0.5, 3],
   ],
   canal: [
-    ['GCN', 'The Grand Canal', 0.5, 4], ['GON', 'A gondola', 0.5, 4], ['CDO', 'The Ca\' d\'Oro', 0.5, 4],
-    ['TRA', 'A regatta', 0.5, 4, 'pm'], ['GHE', 'The Ghetto foundries', 0.5, 4], ['CRT', 'A courtesan\'s salon', 0.5, 4, 'pm'],
+    ['GCN', 'The Grand Canal', 0.5, 3], ['GON', 'A gondola', 0.5, 3], ['CDO', 'The Ca\' d\'Oro', 0.5, 3],
+    ['TRA', 'A regatta', 0.5, 3, 'pm'], ['GHE', 'The Ghetto foundries', 0.5, 3], ['CRT', 'A courtesan\'s salon', 0.5, 3, 'pm'],
   ],
   lagoon: [
-    ['MUR', 'Murano glass', 0.5, 4], ['BUR', 'Burano lace', 0.5, 4], ['TOR', 'Torcello', 0.5, 4],
-    ['LDO', 'The Lido', 0.5, 4], ['SGM', 'San Giorgio Maggiore', 0.5, 4],
+    ['MUR', 'Murano glass', 0.5, 3], ['BUR', 'Burano lace', 0.5, 3], ['TOR', 'Torcello', 0.5, 3],
+    ['LDO', 'The Lido', 0.5, 3], ['SGM', 'San Giorgio Maggiore', 0.5, 3],
   ],
   dayTrips: [
-    ['PAD', 'Padua', 1, 4], ['TRV', 'Treviso', 1, 4], ['BRE', 'The Brenta', 1, 4], ['CHI', 'Chioggia', 1, 4],
-    ['ASO', 'Asolo, Caterina Cornaro\'s court', 1, 4], ['VIC', 'Vicenza', 1, 3], ['FUS', 'Fusina', 1, 4],
-    ['PEL', 'Pellestrina', 1, 4],
+    ['PAD', 'Padua', 1, 2], ['TRV', 'Treviso', 1, 2], ['BRE', 'The Brenta', 1, 2], ['CHI', 'Chioggia', 1, 2],
+    ['ASO', 'Asolo, Caterina Cornaro\'s court', 1, 2], ['VIC', 'Vicenza', 1, 2], ['FUS', 'Fusina', 1, 2],
+    ['PEL', 'Pellestrina', 1, 2],
   ],
   transport: [
-    ['$GON', 'A hired gondola', 0.5, 4], ['$BUR', 'A burchiello on the Brenta', 0.5, 4], ['$TRG', 'A traghetto', 0.5, 4],
+    ['$GON', 'A hired gondola', 0.5, 3], ['$BUR', 'A burchiello on the Brenta', 0.5, 3], ['$TRG', 'A traghetto', 0.5, 3],
   ],
 };
 
@@ -56,6 +56,8 @@ export const links = [
   ['$GON', 'canal'], ['$GON', 'lagoon'], ['$GON', 'CHI'], ['$GON', 'PEL'], ['$GON', 'FUS'], ['$BUR', 'FUS'], ['$BUR', 'BRE'],
   ['$BUR', 'PAD'], ['$BUR', 'VIC'], ['$BUR', 'TRV'], ['$BUR', 'ASO'], ['$TRG', 'rialto'], ['$TRG', 'printers'], ['$TRG', 'sanMarco'],
   ['$BUR', 'canal'], ['PAD', 'VIC'], ['BRE', 'PAD'], ['CHI', 'PEL'], ['FUS', 'BRE'], ['TRV', 'ASO'],
+  // straight from a half-day place to a day trip, as the balanced decks have
+  ['LDO', 'PEL'], ['FSH', 'CHI'], ['GCN', 'FUS'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

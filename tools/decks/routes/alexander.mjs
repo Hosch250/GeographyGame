@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'AlexandersMarch',
   era: 'then',
   year: -334,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7; a game averages 41 rounds and 30.9 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -126,6 +126,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'EUP': 2, 'PLS': 2, 'AMP': 2, 'MRV': 2, 'PLV': 2, 'SES': 2, 'SUS': 2, 'THS': 2, 'AGR': 2, 'ANT': 2,
+  'APD': 2, 'APS': 2, 'ARB': 2, 'ART': 2, 'BUC': 2, 'CHL': 2, 'CRW': 2, 'DST': 2, 'ESG': 2, 'ETM': 2,
+  'FIR': 2, 'FND': 2, 'GAU': 2, 'GMS': 2, 'GTE': 2, 'HND': 2, 'HNG': 2, 'ISH': 2, 'MEM': 2, 'MZS': 2,
+  'NRS': 2, 'PAL': 2, 'PHL': 2, 'PHR': 2, 'PRG': 2, 'PSG': 2, 'SAR': 2, 'SIW': 2, 'SYM': 2, 'TRS': 2,
+  '$GRN': 2, '$ISS': 2, '$SIN': 2, '$SUS': 2, '$TYR': 1, '$ZAG': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

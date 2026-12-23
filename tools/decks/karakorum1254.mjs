@@ -10,7 +10,7 @@ export const meta = {
   title: 'Karakorum',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1254,
 };
@@ -22,7 +22,7 @@ export const areas = {
   ],
   muslimQuarter: [
     ['MSQ', 'The mosques', 0.5, 4], ['BZR', 'The bazaar', 0.5, 3, 'am'], ['MRC', 'Merchants from Persia', 0.5, 4],
-    ['PPR', 'Paper money', 0.5, 4], ['KMS', 'Kumis sellers', 0.5, 4],
+    ['PPR', 'Paper money', 0.5, 3], ['KMS', 'Kumis sellers', 0.5, 4],
   ],
   chineseQuarter: [
     ['CRF', 'Chinese craftsmen', 0.5, 4], ['KLN', 'The kilns', 0.5, 4], ['BUD', 'The Buddhist temples', 0.5, 4],

@@ -11,42 +11,42 @@ export const meta = {
   title: 'Mesa Verde',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 10.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 5.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1250,
 };
 
 export const areas = {
   cliffPalace: [
-    ['CLP', 'Cliff Palace', 0.5, 4], ['TWR', 'The square tower', 0.5, 4], ['KIV', 'A kiva', 0.5, 4],
-    ['TOE', 'Toeholds up the cliff', 0.5, 4, 'am'], ['PLZ', 'The alcove plaza', 0.5, 4],
+    ['CLP', 'Cliff Palace', 0.5, 3], ['TWR', 'The square tower', 0.5, 3], ['KIV', 'A kiva', 0.5, 3],
+    ['TOE', 'Toeholds up the cliff', 0.5, 3, 'am'], ['PLZ', 'The alcove plaza', 0.5, 3],
   ],
   balcony: [
-    ['BLC', 'Balcony House', 0.5, 4], ['TNL', 'The crawl tunnel', 0.5, 4], ['LDR', 'The long ladder', 0.5, 4],
-    ['SPR', 'The spring at the back', 0.5, 4], ['VEW', 'Views over Soda Canyon', 0.5, 4, 'pm'],
+    ['BLC', 'Balcony House', 0.5, 3], ['TNL', 'The crawl tunnel', 0.5, 3], ['LDR', 'The long ladder', 0.5, 3],
+    ['SPR', 'The spring at the back', 0.5, 3], ['VEW', 'Views over Soda Canyon', 0.5, 3, 'pm'],
   ],
   spruceTree: [
-    ['SPT', 'Spruce Tree House', 0.5, 4], ['RFK', 'A roofed kiva', 0.5, 4], ['GRN', 'Grinding corn', 0.5, 4, 'am'],
-    ['PTT', 'Black-on-white pottery', 0.5, 4], ['TRK', 'Turkey pens', 0.5, 4],
+    ['SPT', 'Spruce Tree House', 0.5, 3], ['RFK', 'A roofed kiva', 0.5, 3], ['GRN', 'Grinding corn', 0.5, 3, 'am'],
+    ['PTT', 'Black-on-white pottery', 0.5, 3], ['TRK', 'Turkey pens', 0.5, 3],
   ],
   mesaTop: [
-    ['FRM', 'Maize, beans and squash', 0.5, 4], ['CHK', 'Check dams', 0.5, 4], ['RSV', 'Morefield reservoir', 0.5, 4],
-    ['SUN', 'Sun Temple', 0.5, 4], ['FPT', 'Far View pueblo', 0.5, 4], ['PTH', 'Mesa-top paths', 0.5, 4],
+    ['FRM', 'Maize, beans and squash', 0.5, 3], ['CHK', 'Check dams', 0.5, 3], ['RSV', 'Morefield reservoir', 0.5, 3],
+    ['SUN', 'Sun Temple', 0.5, 3], ['FPT', 'Far View pueblo', 0.5, 3], ['PTH', 'Mesa-top paths', 0.5, 3],
   ],
   canyons: [
-    ['SQT', 'Square Tower House', 0.5, 4], ['LNG', 'Long House', 0.5, 4], ['STE', 'Step House', 0.5, 4],
-    ['OAK', 'Oak Tree House', 0.5, 4], ['PTR', 'Petroglyph Point', 0.5, 4],
+    ['SQT', 'Square Tower House', 0.5, 3], ['LNG', 'Long House', 0.5, 3], ['STE', 'Step House', 0.5, 3],
+    ['OAK', 'Oak Tree House', 0.5, 3], ['PTR', 'Petroglyph Point', 0.5, 3],
   ],
   life: [
-    ['WEV', 'Weaving turkey-feather blankets', 0.5, 4], ['YUC', 'Yucca sandals', 0.5, 4], ['DNC', 'A kiva ceremony', 0.5, 4, 'pm'],
-    ['STR', 'Stories by the fire', 0.5, 4, 'pm'], ['DRT', 'The drought years', 0.5, 4], ['HNT', 'Deer hunting', 0.5, 4, 'am'],
+    ['WEV', 'Weaving turkey-feather blankets', 0.5, 3], ['YUC', 'Yucca sandals', 0.5, 3], ['DNC', 'A kiva ceremony', 0.5, 2, 'pm'],
+    ['STR', 'Stories by the fire', 0.5, 2, 'pm'], ['DRT', 'The drought years', 0.5, 3], ['HNT', 'Deer hunting', 0.5, 2, 'am'],
   ],
   dayTrips: [
-    ['SND', 'Sand Canyon pueblo', 1, 4], ['YLJ', 'Yellow Jacket', 1, 4], ['HVN', 'Hovenweep towers', 1, 4], ['LWY', 'Lowry pueblo', 1, 4],
-    ['MCN', 'The Montezuma Valley', 1, 4], ['UTE', 'Ute Mountain', 1, 4], ['CHC', 'The road to Chaco', 1, 4], ['AZT', 'Aztec ruins', 1, 4],
+    ['SND', 'Sand Canyon pueblo', 1, 3], ['YLJ', 'Yellow Jacket', 1, 3], ['HVN', 'Hovenweep towers', 1, 3], ['LWY', 'Lowry pueblo', 1, 3],
+    ['MCN', 'The Montezuma Valley', 1, 3], ['UTE', 'Ute Mountain', 1, 3], ['CHC', 'The road to Chaco', 1, 3], ['AZT', 'Aztec ruins', 1, 3],
   ],
   transport: [
-    ['$TRL', 'A canyon trail', 0.5, 4], ['$LDR', 'Ladders and handholds', 0.5, 4], ['$RUN', 'A runner', 0.5, 4],
+    ['$TRL', 'A canyon trail', 0.5, 3], ['$LDR', 'Ladders and handholds', 0.5, 3], ['$RUN', 'A runner', 0.5, 3],
   ],
 };
 
@@ -56,6 +56,8 @@ export const links = [
   ['$TRL', 'canyons'], ['$TRL', 'SND'], ['$TRL', 'MCN'], ['$TRL', 'UTE'], ['$LDR', 'cliffPalace'], ['$LDR', 'balcony'],
   ['$LDR', 'spruceTree'], ['$RUN', 'mesaTop'], ['$RUN', 'YLJ'], ['$RUN', 'HVN'], ['$RUN', 'LWY'], ['$RUN', 'CHC'], ['$RUN', 'AZT'],
   ['SND', 'YLJ'], ['HVN', 'SND'], ['CHC', 'AZT'], ['UTE', 'MCN'],
+  // straight from a half-day place to a day trip, as the balanced decks have
+  ['PTH', 'MCN'], ['FPT', 'MCN'], ['HNT', 'UTE'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

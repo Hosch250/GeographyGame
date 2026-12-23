@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'OregonTrail1846',
   era: 'then',
   year: 1846,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.2; a game averages 21 rounds and 3.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -132,6 +132,14 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$GDE': 2, '$OXN': 2, 'CIR': 2, 'FDG': 2, 'GRV': 2, 'BRD': 2, 'DVG': 2, 'HAL': 2, 'IRK': 2, 'SOD': 2,
+  'SPS': 2, 'SWT': 2, 'ASH': 2, 'BUF': 2, 'CHM': 2, 'CTH': 2, 'KRN': 2, 'LAR': 2, 'REG': 2, 'SCB': 2,
+  'ALC': 2, 'BLM': 2, 'BLU': 2, 'BOI': 2, 'BRL': 2, 'DLS': 2, 'ELM': 2, 'IND': 2, 'KAN': 2, 'LAU': 2,
+  'ORC': 2, 'OUT': 1, 'PLT': 1, 'TIC': 1, 'WHT': 1, 'WIL': 2, 'WST': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

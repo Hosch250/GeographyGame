@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'ViaFrancigena990',
   era: 'then',
   year: 990,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 24 rounds and 12.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
 };
 
 export const days = ['S W C', 'W W C', 'W W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -148,6 +148,15 @@ export const history = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$CHN': 3, '$HRS': 3, 'ABB': 3, 'HOS': 3, 'REL': 3, 'FID': 3, 'LUN': 2, 'MBR': 2, 'PAV': 2, 'PCZ': 2,
+  'PTR': 2, 'VCL': 2, 'AOS': 2, 'BAR': 2, 'BES': 2, 'BSB': 2, 'CHA': 2, 'HSP': 2, 'IVR': 2, 'LAO': 2,
+  'LAU': 2, 'LNG': 2, 'PON': 2, 'RHM': 2, 'SMA': 2, 'VEV': 2, 'BOL': 2, 'LUC': 2, 'MGD': 2, 'PAL': 3,
+  'SGM': 1, 'SIE': 1, 'SPT': 2, 'SQR': 1, 'SUT': 1, 'VIT': 1, 'ARR': 1, 'BLS': 1, 'CNT': 1, 'DOV': 1,
+  'GSN': 1, 'SUM': 1, 'TRW': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });
