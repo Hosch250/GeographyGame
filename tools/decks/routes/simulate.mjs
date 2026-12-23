@@ -4,8 +4,8 @@
 // The rules are the game's (Game.Turns.cs): routes start empty; a turn is a draw (the deck, or the top of a discard pile
 // that isn't blocked by weather) and then a placement in an empty slot the tile fits, or a discard. A weather tile
 // drawn from the deck locks its day for everyone until the drawer's next turn, leaves the game, and the drawer draws
-// again. When the deck runs out the discard piles (all but their top tiles) are shuffled back in. The first full
-// route wins.
+// again. At the end of each turn, a pile the turn emptied is dealt a new top tile from the deck. When the
+// deck runs out the discard piles (all but their top tiles) are shuffled back in. The first full route wins.
 //
 // A route that can no longer be finished (the copies of a place it needs are all placed in routes) puts one of its
 // tiles back on a discard pile in place of its turn (Game.Turns.cs, ReturnTile).
@@ -38,11 +38,17 @@ export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, se
   function play(tiles, r) {
     const deck = shuffle(tiles.flatMap((t) => Array.from({ length: t.count }, () => t)));
     const piles = [[], [], []];
-    // reveal: weather goes to the bottom of the deck
-    for (const pile of piles) {
-      while (deck[0].weatherDay) deck.push(deck.shift());
-      pile.push(deck.shift());
-    }
+    // deal onto every empty pile from the deck, weather going to the bottom (the opening reveal, and the refill at the end
+    // of each turn: Game.Seeding.cs RefillDiscards); a pile waits while the deck has no place left
+    const refill = () => {
+      for (const pile of piles) {
+        if (pile.length) continue;
+        if (!deck.some((t) => !t.weatherDay)) return;
+        while (deck[0].weatherDay) deck.push(deck.shift());
+        pile.push(deck.shift());
+      }
+    };
+    refill();
     const routes = Array.from({ length: players }, () => slots.map(() => null));
     let locked = null, lockedBy = null, reshuffles = 0, lifts = 0;
     // places with every copy already placed in some route
@@ -82,6 +88,7 @@ export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, se
           const empty = piles.findIndex((pile) => !pile.length);
           piles[empty >= 0 ? empty : Math.floor(rand() * 3)].push(t);
           lifts++;
+          refill();
           continue;
         }
         let hand = null;
@@ -122,6 +129,8 @@ export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, se
           const empty = piles.findIndex((pile) => !pile.length);
           piles[empty >= 0 ? empty : Math.floor(rand() * 3)].push(hand);
         }
+        // the turn is over: deal onto the piles it emptied
+        refill();
       }
     }
     return { rounds: cap + 1, reshuffles, stalled: true };

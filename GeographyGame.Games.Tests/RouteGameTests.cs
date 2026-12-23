@@ -1,4 +1,4 @@
-using GeographyGame.Games.Decks;
+﻿using GeographyGame.Games.Decks;
 
 namespace GeographyGame.Games.Tests;
 
@@ -180,6 +180,46 @@ public class RouteGameTests
         d.Start();
 
         Assert.All(d.Game.Discards, pile => Assert.False(Inca.IsWeather(pile[^1])));
+        Assert.Null(d.Game.Weather);
+    }
+
+    [Fact]
+    public void A_pile_emptied_by_a_tile_placed_is_dealt_a_new_top_tile()
+    {
+        var d = NewGame(["KMP", "MIS", "LLA"], "SOR");
+        var deck = d.Game.Deck.Count;
+        Draw(d, DrawFromEnum.Discard1);
+        Play(d, 0);
+
+        Assert.Equal("KMP", d.Game.Players[0].Tiles[0]!.ISO);
+        Assert.Equal(["SOR"], d.Game.Discards[0].Select(t => t.ISO));
+        Assert.Equal(deck - 1, d.Game.Deck.Count);
+    }
+
+    [Fact]
+    public void A_pile_emptied_by_a_take_stays_empty_until_the_turn_is_over()
+    {
+        var d = NewGame(["KMP", "MIS", "LLA"], "SOR");
+        var deck = d.Game.Deck.Count;
+        Draw(d, DrawFromEnum.Discard2);
+
+        // nothing is dealt yet, so the tile taken can only go back where it came from
+        Assert.Empty(d.Game.Discards[1]);
+        Discard(d, DiscardToEnum.Discard2);
+
+        Assert.Equal(["MIS"], d.Game.Discards[1].Select(t => t.ISO));
+        Assert.Equal(deck, d.Game.Deck.Count);
+    }
+
+    [Fact]
+    public void A_refill_skips_weather_and_sends_it_to_the_bottom()
+    {
+        var d = NewGame(["KMP", "MIS", "LLA"], "~RAI", "SOR");
+        Draw(d, DrawFromEnum.Discard1);
+        Play(d, 0);
+
+        Assert.Equal(["SOR"], d.Game.Discards[0].Select(t => t.ISO));
+        Assert.Equal("~RAI", d.Game.Deck[^1].ISO);
         Assert.Null(d.Game.Weather);
     }
 

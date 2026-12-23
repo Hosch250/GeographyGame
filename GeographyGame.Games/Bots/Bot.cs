@@ -262,7 +262,10 @@ public sealed class Bot(Catalog catalog, bool counting)
         return PileToCover(view, know, top => Math.Max(0, plan.Current - plan.Best(top, stops).Score));
     }
 
-    /// <summary>Stuck: the placed tile to put back, the one whose loss leaves the best route.</summary>
+    /// <summary>
+    /// Stuck: the placed tile to put back, the one whose loss leaves the best route, and the pile it goes on: the one
+    /// whose top that route needs least, as with any discard.
+    /// </summary>
     public (int Stop, DiscardToEnum Pile) RouteReturn(SeatView view)
     {
         var know = Know(view);
@@ -278,7 +281,10 @@ public sealed class Bot(Catalog catalog, bool counting)
         }
 
         if (best.Stop < 0) best.Stop = Array.FindIndex(current, c => c is not null);
-        var pile = view.Discards.FirstIndexOf(p => p.Count == 0);
-        return (best.Stop, (DiscardToEnum)(pile >= 0 ? pile : 0));
+        var after = (int?[])current.Clone();
+        after[best.Stop] = null;
+        var plan = RoutePlan(view, know, after);
+        var stops = plan.EmptyStops.ToArray();
+        return (best.Stop, PileToCover(view, know, top => Math.Max(0, plan.Current - plan.Best(top, stops).Score)));
     }
 }

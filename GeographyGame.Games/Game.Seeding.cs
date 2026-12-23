@@ -72,15 +72,37 @@ public partial class Game
 
         foreach (var pile in Discards)
         {
-            // route games: a weather tile isn't revealed; it goes to the bottom of the deck
-            for (var k = 0; Route is not null && Route.IsWeather(Deck[0]) && k < Deck.Count; k++)
+            DealOnto(pile);
+        }
+    }
+
+    /// <summary>
+    /// Route games, at the end of each turn: a pile the turn emptied is dealt a new top tile from the deck, so three
+    /// tiles show at the start of every turn. A pile waits while the deck is empty (or holds only weather).
+    /// </summary>
+    internal void RefillDiscards()
+    {
+        foreach (var pile in Discards.Where(pile => pile.Count == 0))
+        {
+            if (!Deck.Any(t => !Route!.IsWeather(t)))
             {
-                Deck.Add(Deck[0]);
-                Deck.RemoveAt(0);
+                return;
             }
 
-            pile.Add(Deck[0]);
+            DealOnto(pile);
+        }
+    }
+
+    /// <summary>The top of the deck onto the pile; in route games a weather tile isn't dealt but goes to the bottom of the deck.</summary>
+    private void DealOnto(List<Tile> pile)
+    {
+        for (var k = 0; Route is not null && Route.IsWeather(Deck[0]) && k < Deck.Count; k++)
+        {
+            Deck.Add(Deck[0]);
             Deck.RemoveAt(0);
         }
+
+        pile.Add(Deck[0]);
+        Deck.RemoveAt(0);
     }
 }

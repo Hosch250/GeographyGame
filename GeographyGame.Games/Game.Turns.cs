@@ -287,6 +287,13 @@ public partial class Game
 
     private void EndTurn()
     {
+        // route games: the piles this turn emptied are dealt a new top tile only now, so a tile dealt there can't be
+        // buried in the same turn before anyone has had the chance to take it
+        if (Route is not null)
+        {
+            RefillDiscards();
+        }
+
         HasPlayedThisTurn = false;
         CurrentPlayerIndex = (CurrentPlayerIndex + 1) % Players.Count;
 
