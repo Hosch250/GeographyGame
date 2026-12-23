@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'ChilkootTrail1898',
   era: 'then',
   year: 1898,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.0; a game averages 19 rounds and 3.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.73); a game averages 37 rounds and 34.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -126,13 +126,30 @@ export const history = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$PKR': 3, '$TRM': 3, 'CCH': 4, 'STM': 4, 'TNT': 4, 'BEN': 3, 'DPL': 3, 'FLT': 3, 'HPY': 3, 'LND': 3,
-  'TAG': 3, 'WHP': 3, 'CRT': 3, 'GST': 3, 'NWM': 2, 'SCL': 2, 'SLD': 2, 'SUM': 1, 'BNZ': 2, 'DWS': 2,
-  'FFR': 1, 'LBG': 1, 'MLS': 1, 'SLK': 1, 'STW': 1, 'WHR': 1, 'CNY': 1, 'DYE': 1, 'FIN': 1, 'OUT': 1,
-  'PLS': 1, 'SHP': 1, 'SKG': 1,
+  'CCH': 4, 'DYE': 2, 'FIN': 2, 'GST': 4, 'LND': 3, 'MLS': 1, 'OUT': 1, 'PLS': 1, 'SHP': 1, 'SKG': 1,
+  'SLK': 1, 'STW': 1, 'WHR': 1, 'DWS': 2, 'FFR': 1, 'HPY': 3, 'LBG': 1, 'TAG': 3, 'TNT': 4, 'WHP': 3,
+  'DPL': 3, 'STM': 4, 'BEN': 3, 'CRT': 3, 'SUM': 1, 'BNZ': 2, 'CNY': 1, 'NWM': 2, 'SCL': 2, 'SLD': 2,
+  'FLT': 3, '$TRM': 3, '$PKR': 3,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
-export const cuts = [];
+export const cuts = [
+  ['$PKR', '$TRM'], ['$PKR', 'CCH'], ['$PKR', 'STM'], ['$PKR', 'TNT'], ['$TRM', 'CCH'], ['$TRM', 'STM'], ['$TRM', 'TNT'], ['CCH', 'STM'],
+  ['CCH', 'TNT'], ['STM', 'TNT'], ['$PKR', 'BEN'], ['$PKR', 'DPL'], ['$PKR', 'FLT'], ['$PKR', 'HPY'], ['$PKR', 'LND'], ['$PKR', 'TAG'],
+  ['$PKR', 'WHP'], ['$TRM', 'BEN'], ['$TRM', 'DPL'], ['CCH', 'CRT'], ['CCH', 'FLT'], ['CCH', 'GST'], ['CCH', 'HPY'], ['CCH', 'LND'],
+  ['CCH', 'NWM'], ['CCH', 'SCL'], ['CCH', 'SLD'], ['CCH', 'SUM'], ['CCH', 'TAG'], ['CCH', 'WHP'], ['CRT', 'STM'], ['CRT', 'TNT'],
+  ['FLT', 'STM'], ['FLT', 'TNT'], ['GST', 'STM'], ['GST', 'TNT'], ['HPY', 'STM'], ['$TRM', 'LND'], ['$TRM', 'NWM'], ['$TRM', 'SCL'],
+  ['$TRM', 'SLD'], ['$TRM', 'SUM'], ['$TRM', 'TAG'], ['$TRM', 'WHP'], ['$TRM', 'HPY'], ['BEN', 'TNT'], ['DPL', 'TNT'], ['LND', 'TNT'],
+  ['NWM', 'TNT'], ['SCL', 'TNT'], ['SLD', 'TNT'], ['SUM', 'TNT'], ['TAG', 'TNT'], ['TNT', 'WHP'], ['BEN', 'STM'], ['DPL', 'STM'],
+  ['LND', 'STM'], ['NWM', 'STM'], ['SCL', 'STM'], ['SLD', 'STM'], ['STM', 'SUM'], ['STM', 'TAG'], ['STM', 'WHP'], ['BEN', 'DPL'],
+  ['BEN', 'CRT'], ['BEN', 'FLT'], ['BEN', 'GST'], ['BEN', 'HPY'], ['BEN', 'LND'], ['BEN', 'NWM'], ['$PKR', 'CRT'], ['$PKR', 'GST'],
+  ['$PKR', 'SCL'], ['$PKR', 'SLD'], ['$PKR', 'SUM'], ['$PKR', 'BNZ'], ['$PKR', 'DWS'], ['$PKR', 'FFR'], ['$PKR', 'LBG'], ['$PKR', 'MLS'],
+  ['$PKR', 'NWM'], ['$PKR', 'SLK'], ['$PKR', 'STW'], ['$PKR', 'WHR'], ['CRT', 'DPL'], ['FLT', 'HPY'], ['FLT', 'TAG'], ['FLT', 'WHP'],
+  ['HPY', 'TAG'], ['HPY', 'WHP'], ['TAG', 'WHP'], ['DPL', 'FLT'], ['DPL', 'HPY'], ['DPL', 'TAG'], ['DPL', 'WHP'], ['FLT', 'GST'],
+  ['FLT', 'LND'], ['FLT', 'SCL'], ['FLT', 'SLD'], ['FLT', 'SUM'], ['$TRM', 'BNZ'], ['$TRM', 'CRT'], ['$TRM', 'DWS'], ['$TRM', 'FFR'],
+  ['$TRM', 'GST'], ['$TRM', 'LBG'], ['$TRM', 'MLS'], ['$TRM', 'SLK'], ['$TRM', 'STW'], ['$TRM', 'WHR'], ['BNZ', 'DWS'], ['BNZ', 'FFR'],
+  ['BNZ', 'LBG'], ['BNZ', 'LND'], ['NWM', 'SCL'], ['NWM', 'SLD'], ['NWM', 'SUM'], ['SCL', 'SLD'], ['SCL', 'SUM'], ['SLD', 'SUM'],
+  ['CNY', 'NWM'], ['CNY', 'SCL'], ['CNY', 'SLD'], ['CNY', 'SUM'], ['CRT', 'NWM'], ['CRT', 'SCL'], ['CRT', 'SLD'],
+];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });
