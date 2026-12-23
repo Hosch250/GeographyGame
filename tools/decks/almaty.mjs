@@ -7,7 +7,7 @@ export const meta = {
   title: 'Almaty',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.70, 0.5% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.67, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -39,7 +39,7 @@ export const areas = {
     ['BAN', 'Arasan Baths', 0.5, 3],
   ],
   mountainsAboveTown: [
-    ['KOK', 'Kok-Tobe', 0.5, 3, 'pm'],
+    ['KOK', 'Kok-Tobe', 0.5, 4, 'pm'],
     ['MED', 'Medeu skating rink', 0.5, 4],
     ['SHY', 'Shymbulak ski resort', 1, 3],
     ['TAL', 'Talgar Pass', 1, 3],
@@ -55,7 +55,7 @@ export const areas = {
     ['KOL', 'Kolsai Lakes', 1, 4],
     ['KAI', 'Kaindy Lake sunken forest', 1, 4],
     ['ALT', 'Altyn-Emel singing dunes', 1, 4],
-    ['TAM', 'Tamgaly petroglyphs', 1, 4],
+    ['TAM', 'Tamgaly petroglyphs', 1, 3],
     ['ISS', 'Issyk Lake', 1, 4],
     ['TUR', 'Turgen waterfalls', 1, 4],
     ['ASS', 'Assy Plateau', 1, 4],
@@ -67,11 +67,11 @@ export const areas = {
     ['AST', 'Astana', 1, 4],
     ['BAI', 'Baiterek Tower', 0.5, 4],
     ['BAY', 'Baikonur launch viewing', 1, 4],
-    ['ALM', 'Almaty Airport', 0.5, 4],
+    ['ALM', 'Almaty Airport', 0.5, 3],
   ],
   transport: [
     ['$MET', 'Metro', 0.5, 2],
-    ['$GON', 'Kok-Tobe gondola', 0.5, 1],
+    ['$GON', 'Kok-Tobe gondola', 0.5, 2],
     ['$TAL', 'Talgo train to Astana', 0.5, 3],
     ['$MIN', 'Marshrutka', 0.5, 3],
   ],
