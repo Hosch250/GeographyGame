@@ -57,6 +57,8 @@ const byTitle = (page: Page, title: string) => page.locator(`[title="${title}"]`
 
 test.describe("waiting room", () => {
   test("the host starts once a second player is in", async ({ page, fake, playAs }) => {
+    // the game screen loads twice and then starts a game, which takes a while when the suite runs in parallel
+    test.slow();
     const rowan = fake.guest("Rowan");
     const ash = fake.guest("Ash");
     const game = fake.waitingGame(2, [{ userId: rowan.userId, name: "Rowan", template: null }], {

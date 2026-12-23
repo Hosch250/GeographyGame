@@ -100,7 +100,7 @@ public class RouteGameTests
     [Fact]
     public void Placed_tiles_stay_put()
     {
-        var d = NewGame(["CUS", "MIS", "LLA"], "KMP", "KMC", "KMC");
+        var d = NewGame(["CUS", "MIS", "LLA"], "KMP", "KMC", "SOR");
         Draw(d); Play(d, 0);
         Draw(d); Play(d, 0);
         Draw(d);
