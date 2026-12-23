@@ -373,6 +373,7 @@ public enum TileSet
     Texas = 361,
     Yunnan = 362,
     CopperCanyon = 363,
+    Pakistan = 364,
 }
 
 /// <summary>

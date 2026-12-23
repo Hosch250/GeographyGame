@@ -201,6 +201,7 @@ export const DECK_LOOKS: Record<string, TourDeckLook> = {
   almaty: { name: "Almaty", icon: "🍎", blurb: "The mountains, the bazaar and Big Almaty Lake", at: [76.95, 43.24] },
   uzbekistan: { name: "Uzbekistan", icon: "🕌", blurb: "Samarkand, Bukhara and Khiva on the Silk Road", at: [64.5, 41.4] },
   iran: { name: "Iran", icon: "🕌", blurb: "Isfahan's great square, the desert city of Yazd and Persepolis", at: [53.7, 32.4] },
+  pakistan: { name: "Pakistan", icon: "🏔️", blurb: "Mughal Lahore, Mohenjo-daro, Karachi's seafront and the road to Hunza", at: [69.3, 30.4] },
   lahore: { name: "Lahore", icon: "🕌", blurb: "The Badshahi Mosque, the Walled City and the Wagah border", at: [74.34, 31.55] },
   karakoram: { name: "Karakoram Highway", icon: "🗻", blurb: "Up the Indus to Hunza's forts, Attabad Lake and the Khunjerab Pass", at: [74.66, 36.32] },
   yunnan: { name: "Yunnan", icon: "🏮", blurb: "Dali, Lijiang, Tiger Leaping Gorge and Shangri-La", at: [100.23, 26.87] },

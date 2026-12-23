@@ -284,6 +284,7 @@ public static class DestinationDecks
         new(TileSet.SantaFe, "Santa Fe", "USA", SantaFeDeck.TripDays, SantaFeDeck.Templates, SantaFeDeck.DistinctTiles, SantaFeDeck.FullDayCodes, SantaFeDeck.AmOnlyCodes, SantaFeDeck.PmOnlyCodes),
         new(TileSet.Texas, "Texas", "USA", TexasDeck.TripDays, TexasDeck.Templates, TexasDeck.DistinctTiles, TexasDeck.FullDayCodes, TexasDeck.AmOnlyCodes, TexasDeck.PmOnlyCodes),
         new(TileSet.Yunnan, "Yunnan", "CHN", YunnanDeck.TripDays, YunnanDeck.Templates, YunnanDeck.DistinctTiles, YunnanDeck.FullDayCodes, YunnanDeck.AmOnlyCodes, YunnanDeck.PmOnlyCodes),
+        new(TileSet.Pakistan, "Pakistan", "PAK", PakistanDeck.TripDays, PakistanDeck.Templates, PakistanDeck.DistinctTiles, PakistanDeck.FullDayCodes, PakistanDeck.AmOnlyCodes, PakistanDeck.PmOnlyCodes),
     ];
 
     private static readonly Dictionary<TileSet, DestinationDeck> byTileSet = All.ToDictionary(d => d.TileSet);

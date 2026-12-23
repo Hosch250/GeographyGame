@@ -1,0 +1,431 @@
+{
+  "deck": "pakistan",
+  "title": "Pakistan",
+  "tiles": {
+    "ISB": {
+      "name": "Islamabad Airport",
+      "icon": "✈️",
+      "blurb": "Islamabad International, opened in 2018 west of the twin cities.",
+      "at": [
+        33.549,
+        72.825
+      ]
+    },
+    "FSM": {
+      "name": "Faisal Mosque",
+      "icon": "🕌",
+      "blurb": "A tent-shaped mosque of 1986 at the foot of the Margalla Hills.",
+      "at": [
+        33.7295,
+        73.0372
+      ]
+    },
+    "PKM": {
+      "name": "Pakistan Monument",
+      "icon": "🌸",
+      "blurb": "Granite petals for the provinces, on a hill over the capital.",
+      "at": [
+        33.6935,
+        73.0688
+      ]
+    },
+    "DMN": {
+      "name": "Daman-e-Koh",
+      "icon": "🐒",
+      "blurb": "A lookout halfway up the Margalla Hills, with monkeys and the city below.",
+      "at": [
+        33.7383,
+        73.0567
+      ]
+    },
+    "LKV": {
+      "name": "Lok Virsa Museum",
+      "icon": "🪕",
+      "blurb": "Pakistan's heritage museum of crafts, music and costume.",
+      "at": [
+        33.6898,
+        73.0782
+      ]
+    },
+    "SDP": {
+      "name": "Saidpur Village",
+      "icon": "🛕",
+      "blurb": "A restored village below the hills, with a temple, a gurdwara and a mosque side by side.",
+      "at": [
+        33.7415,
+        73.068
+      ]
+    },
+    "SHK": {
+      "name": "Shakarparian",
+      "icon": "🌳",
+      "blurb": "Terraced gardens on a hill between Islamabad and Rawalpindi.",
+      "at": [
+        33.6869,
+        73.0727
+      ]
+    },
+    "RJB": {
+      "name": "Raja Bazaar, Rawalpindi",
+      "icon": "🧺",
+      "blurb": "Rawalpindi's crowded old market of spices, cloth and copperware.",
+      "at": [
+        33.6153,
+        73.0657
+      ]
+    },
+    "MRG": {
+      "name": "Margalla Hills trail at dawn",
+      "icon": "🥾",
+      "blurb": "A dawn walk up Trail 3 to the ridge above Islamabad.",
+      "at": [
+        33.7425,
+        73.0398
+      ]
+    },
+    "CHP": {
+      "name": "Chapli kebabs for dinner",
+      "icon": "🍖",
+      "blurb": "Spiced minced-meat patties fried flat, a Pashtun dish from Peshawar.",
+      "at": [
+        33.71,
+        73.08
+      ]
+    },
+    "LHE": {
+      "name": "Lahore Airport",
+      "icon": "✈️",
+      "blurb": "Allama Iqbal International, east of the city.",
+      "at": [
+        31.5216,
+        74.4036
+      ]
+    },
+    "BAD": {
+      "name": "Badshahi Mosque",
+      "icon": "🕌",
+      "blurb": "Aurangzeb's red sandstone mosque of 1673.",
+      "at": [
+        31.5881,
+        74.31
+      ]
+    },
+    "LFT": {
+      "name": "Lahore Fort",
+      "icon": "🏰",
+      "blurb": "The Mughal citadel of mirrored halls and the Picture Wall.",
+      "at": [
+        31.5883,
+        74.3156
+      ]
+    },
+    "WZK": {
+      "name": "Wazir Khan Mosque",
+      "icon": "🎨",
+      "blurb": "A 17th-century mosque covered in tile mosaics, in the Walled City.",
+      "at": [
+        31.5832,
+        74.3234
+      ]
+    },
+    "SHL": {
+      "name": "Shalimar Gardens",
+      "icon": "⛲",
+      "blurb": "Shah Jahan's terraced garden of 1641, with 410 fountains.",
+      "at": [
+        31.5859,
+        74.382
+      ]
+    },
+    "DTD": {
+      "name": "Data Darbar",
+      "icon": "🌹",
+      "blurb": "The shrine of the 11th-century Sufi saint Ali Hujwiri, crowded day and night.",
+      "at": [
+        31.5793,
+        74.3046
+      ]
+    },
+    "MIN": {
+      "name": "Minar-e-Pakistan",
+      "icon": "🗼",
+      "blurb": "A tower where the 1940 Lahore Resolution called for Pakistan.",
+      "at": [
+        31.5925,
+        74.3095
+      ]
+    },
+    "FFS": {
+      "name": "Fort Road Food Street",
+      "icon": "🍢",
+      "blurb": "Rooftop dinners facing the floodlit Badshahi Mosque.",
+      "at": [
+        31.5867,
+        74.3108
+      ]
+    },
+    "KHI": {
+      "name": "Karachi Airport",
+      "icon": "✈️",
+      "blurb": "Jinnah International, Pakistan's busiest airport.",
+      "at": [
+        24.9065,
+        67.1608
+      ]
+    },
+    "QMZ": {
+      "name": "Mazar-e-Quaid",
+      "icon": "🕋",
+      "blurb": "Jinnah's white marble tomb on a hill in the city centre.",
+      "at": [
+        24.875,
+        67.04
+      ]
+    },
+    "MOH": {
+      "name": "Mohatta Palace",
+      "icon": "🏯",
+      "blurb": "A pink sandstone palace of 1927, now a museum.",
+      "at": [
+        24.8139,
+        67.0336
+      ]
+    },
+    "FRR": {
+      "name": "Frere Hall",
+      "icon": "🏛️",
+      "blurb": "A Venetian Gothic hall of 1865 with a ceiling painted by Sadequain.",
+      "at": [
+        24.8473,
+        67.0329
+      ]
+    },
+    "NMP": {
+      "name": "National Museum of Pakistan",
+      "icon": "🏺",
+      "blurb": "Gandhara Buddhas and the seals of Mohenjo-daro.",
+      "at": [
+        24.8573,
+        67.0163
+      ]
+    },
+    "EMP": {
+      "name": "Empress Market",
+      "icon": "🕰️",
+      "blurb": "A Victorian clock-towered market of spices and dried fruit.",
+      "at": [
+        24.8606,
+        67.0297
+      ]
+    },
+    "CLF": {
+      "name": "Clifton Beach at sunset",
+      "icon": "🐫",
+      "blurb": "Camel rides and kites on the Arabian Sea at Sea View.",
+      "at": [
+        24.7893,
+        67.048
+      ]
+    },
+    "BRN": {
+      "name": "Burns Road food street",
+      "icon": "🍛",
+      "blurb": "Nihari, biryani and rabri in the old city.",
+      "at": [
+        24.859,
+        67.013
+      ]
+    },
+    "PEW": {
+      "name": "Peshawar Airport",
+      "icon": "✈️",
+      "blurb": "Bacha Khan International, by the cantonment.",
+      "at": [
+        33.9939,
+        71.5146
+      ]
+    },
+    "QKB": {
+      "name": "Qissa Khwani Bazaar",
+      "icon": "🫖",
+      "blurb": "The Storytellers' Bazaar, where caravan traders once swapped tales over tea.",
+      "at": [
+        34.0089,
+        71.575
+      ]
+    },
+    "MHB": {
+      "name": "Mahabat Khan Mosque",
+      "icon": "🕌",
+      "blurb": "A 17th-century Mughal mosque with a painted prayer hall.",
+      "at": [
+        34.0094,
+        71.5719
+      ]
+    },
+    "SET": {
+      "name": "Sethi House",
+      "icon": "🪵",
+      "blurb": "A merchant's carved wooden mansion of the 1880s.",
+      "at": [
+        34.0107,
+        71.5822
+      ]
+    },
+    "PSM": {
+      "name": "Peshawar Museum",
+      "icon": "🗿",
+      "blurb": "Gandhara sculpture of the Buddha's life, in a Victorian hall.",
+      "at": [
+        34.0053,
+        71.5448
+      ]
+    },
+    "MLT": {
+      "name": "Shrines of Multan",
+      "icon": "🔷",
+      "blurb": "The blue-tiled tomb of Shah Rukn-e-Alam over the City of Saints.",
+      "at": [
+        30.2016,
+        71.4708
+      ]
+    },
+    "UCH": {
+      "name": "Uch Sharif",
+      "icon": "🧱",
+      "blurb": "Tile-covered tombs of Sufi saints, half fallen to floods.",
+      "at": [
+        29.2365,
+        71.0573
+      ]
+    },
+    "BHW": {
+      "name": "Noor Mahal, Bahawalpur",
+      "icon": "🏰",
+      "blurb": "A white palace of 1875 built for the Nawab of Bahawalpur.",
+      "at": [
+        29.377,
+        71.687
+      ]
+    },
+    "TXL": {
+      "name": "Taxila",
+      "icon": "☸️",
+      "blurb": "Gandhara cities and stupas, a World Heritage Site.",
+      "at": [
+        33.7461,
+        72.8298
+      ]
+    },
+    "MRE": {
+      "name": "Murree and the Galyat",
+      "icon": "🌲",
+      "blurb": "A British hill station in the pines, and the Galyat ridge beyond.",
+      "at": [
+        33.907,
+        73.3943
+      ]
+    },
+    "SWT": {
+      "name": "Swat Valley",
+      "icon": "🏞️",
+      "blurb": "Green valleys, rivers and Buddhist ruins below the Hindu Kush.",
+      "at": [
+        34.7795,
+        72.3602
+      ]
+    },
+    "KHY": {
+      "name": "Khyber Pass",
+      "icon": "⛰️",
+      "blurb": "The pass to Afghanistan through the Spin Ghar, past the Bab-e-Khyber gate.",
+      "at": [
+        34,
+        71.38
+      ]
+    },
+    "HNZ": {
+      "name": "Hunza Valley",
+      "icon": "🏔️",
+      "blurb": "Apricot orchards and old forts under Rakaposhi and Ultar.",
+      "at": [
+        36.3167,
+        74.65
+      ]
+    },
+    "KWR": {
+      "name": "Khewra Salt Mine",
+      "icon": "🧂",
+      "blurb": "Halls of pink salt in one of the world's oldest salt mines.",
+      "at": [
+        32.648,
+        73.009
+      ]
+    },
+    "RHT": {
+      "name": "Rohtas Fort",
+      "icon": "🏰",
+      "blurb": "Sher Shah Suri's huge 16th-century fort, a World Heritage Site.",
+      "at": [
+        32.963,
+        73.576
+      ]
+    },
+    "WAG": {
+      "name": "Wagah border ceremony",
+      "icon": "💂",
+      "blurb": "High-kicking guards close the border with India at sunset.",
+      "at": [
+        31.6047,
+        74.5728
+      ]
+    },
+    "DRW": {
+      "name": "Derawar Fort",
+      "icon": "🏜️",
+      "blurb": "The towering bastions of a desert fort in Cholistan.",
+      "at": [
+        28.768,
+        71.334
+      ]
+    },
+    "MOJ": {
+      "name": "Mohenjo-daro",
+      "icon": "🧱",
+      "blurb": "The brick streets of an Indus city 4,500 years old.",
+      "at": [
+        27.3292,
+        68.1389
+      ]
+    },
+    "MKL": {
+      "name": "Makli Necropolis",
+      "icon": "🪦",
+      "blurb": "Half a million tombs carved in stone on a ridge near Thatta.",
+      "at": [
+        24.7564,
+        67.9046
+      ]
+    },
+    "$PIA": {
+      "name": "PIA flight",
+      "icon": "✈️",
+      "blurb": "Pakistan International Airlines between the cities."
+    },
+    "$TRN": {
+      "name": "Pakistan Railways train",
+      "icon": "🚂",
+      "blurb": "Trains on the British-built line from Karachi to Peshawar."
+    },
+    "$MWY": {
+      "name": "Motorway coach",
+      "icon": "🚌",
+      "blurb": "Express coaches on the M-2 and the other motorways."
+    },
+    "$RKS": {
+      "name": "Rickshaw",
+      "icon": "🛺",
+      "blurb": "Motor rickshaws through the bazaars."
+    }
+  }
+}

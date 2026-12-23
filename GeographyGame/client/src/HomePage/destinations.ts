@@ -4778,6 +4778,25 @@ export const DESTINATIONS: Destination[] = [
       ["🏛️", "Quinta Gameros"],
     ],
   },
+  {
+    id: "pakistan",
+    tileSet: 364,
+    name: "Pakistan",
+    kind: "Country",
+    country: "PAK",
+    region: 4,
+    blurb: "Mughal Lahore, Mohenjo-daro, Karachi's seafront and the road to Hunza",
+    places: 49,
+    fullDays: 2,
+    highlights: [
+      ["🕌", "Badshahi Mosque"],
+      ["🕌", "Faisal Mosque"],
+      ["🧱", "Mohenjo-daro"],
+      ["🏔️", "Hunza Valley"],
+      ["🕋", "Mazar-e-Quaid"],
+      ["💂", "Wagah border ceremony"],
+    ],
+  },
   // ---- the Grand Tour's past: written by tools/decks/then-destinations.mjs
   {
     id: "greece431",

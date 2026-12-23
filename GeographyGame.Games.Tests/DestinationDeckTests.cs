@@ -300,6 +300,7 @@ public class DestinationDeckTests
         new("Santa Fe", SantaFeDeck.DistinctTiles, SantaFeDeck.FullDayCodes, SantaFeDeck.TripDays, SantaFeDeck.TemplateFullDays, SantaFeDeck.Templates, SantaFeDeck.AmOnlyCodes, SantaFeDeck.PmOnlyCodes, SantaFeDeck.FitsSlot),
         new("Texas", TexasDeck.DistinctTiles, TexasDeck.FullDayCodes, TexasDeck.TripDays, TexasDeck.TemplateFullDays, TexasDeck.Templates, TexasDeck.AmOnlyCodes, TexasDeck.PmOnlyCodes, TexasDeck.FitsSlot),
         new("Yunnan", YunnanDeck.DistinctTiles, YunnanDeck.FullDayCodes, YunnanDeck.TripDays, YunnanDeck.TemplateFullDays, YunnanDeck.Templates, YunnanDeck.AmOnlyCodes, YunnanDeck.PmOnlyCodes, YunnanDeck.FitsSlot),
+        new("Pakistan", PakistanDeck.DistinctTiles, PakistanDeck.FullDayCodes, PakistanDeck.TripDays, PakistanDeck.TemplateFullDays, PakistanDeck.Templates, PakistanDeck.AmOnlyCodes, PakistanDeck.PmOnlyCodes, PakistanDeck.FitsSlot),
     ];
 
     public static TheoryData<Deck> AllDecks => [.. decks];

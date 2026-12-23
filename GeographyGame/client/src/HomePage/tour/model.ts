@@ -37,7 +37,7 @@ export type TourNode = {
   visa: boolean;
   icon: string;
   blurb: string;
-  /** The country a deck of today is in, when no deck above it is that country (Lahore sits right under Asia). */
+  /** The country a deck of today is in, when no deck above it is that country (Istanbul sits right under Europe and Asia). */
   country?: string;
   /** Where its pin goes on the map, [lon, lat]. */
   at?: [number, number];
