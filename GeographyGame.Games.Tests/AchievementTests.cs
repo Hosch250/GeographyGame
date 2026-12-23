@@ -122,7 +122,7 @@ public class AchievementTests
     {
         var game = Won([Rowan, Ash, Bea, Cy]);
 
-        Assert.Equal(["first", "clean", "express", "house"], Ids(Book(Rowan, game)));
+        Assert.Equal(["first", "clean", "express", "house", "offbeat:Europe"], Ids(Book(Rowan, game))); // the test chain has one copy of each place
         Assert.Equal(["first"], Ids(Book(Ash, game)));
         Assert.All(Book(Rowan, game).Earned, e => Assert.Equal((game.Id, game.FinishedOn), (e.GameId, (DateTime?)e.On)));
     }
@@ -186,6 +186,33 @@ public class AchievementTests
         Assert.Contains("vatican", Ids(book));
         Assert.Contains(book.Earned, e => e.Id == "big" && e.Why == "Place AUT has 8 borders");
         Assert.DoesNotContain("island", Ids(book));
+    }
+
+    [Fact]
+    public void AWinThroughALoneSingleCopyPlaceIsOffTheBeatenTrackOnceForEachDeck()
+    {
+        // every place has two copies and 4 links, but Place C has one copy and 3 links, and Place E one copy and 2
+        string[] isos = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"];
+        var busy = ChainOf(isos, new() { ["A"] = ["Y", "Z", "W"], ["C"] = ["Z"], ["J"] = ["Y", "Z", "W"] })
+            .Select(t => t with { CountInDeck = 2, BordersISOs = t.BordersISOs.Length < 4 && t.ISO is not ("C" or "E") ? [.. t.BordersISOs, "Y", "Z"] : t.BordersISOs })
+            .Select(t => t.ISO is "C" or "E" ? t with { CountInDeck = 1 } : t)
+            .ToList();
+
+        var book = Book(Rowan, Won([Rowan, Ash], chain: busy), Won([Rowan, Ash], chain: busy), Won([Rowan, Ash], tileSet: TileSet.Asia, chain: busy));
+
+        Assert.Equal(["offbeat:Europe", "offbeat:Asia"], Ids(book).Where(id => id.StartsWith("offbeat")));
+        Assert.Equal("Place E: one copy, 2 links", book.Earned.First(e => e.Id == "offbeat").Why);
+    }
+
+    [Fact]
+    public void PlacesWithTwoCopiesOrFourLinksAreNotOffTheBeatenTrack()
+    {
+        string[] isos = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"];
+        var chain = ChainOf(isos, new() { ["A"] = ["Y", "Z", "W"], ["J"] = ["Y", "Z", "W"] })
+            .Select(t => t.BordersISOs.Length < 4 ? t with { CountInDeck = 2 } : t)
+            .ToList();
+
+        Assert.DoesNotContain(Ids(Book(Rowan, Won([Rowan, Ash], chain: chain))), id => id.StartsWith("offbeat"));
     }
 
     [Fact]

@@ -60,6 +60,17 @@ function HomeTurf({ item, items }: { item: AchievementItem; items: AchievementIt
 function Extra({ item, items, hints }: { item: AchievementItem; items: AchievementItem[]; hints: AchievementHints }) {
   const { def, earned, progress } = item;
   if (def.need) return <HomeTurf item={item} items={items} />;
+  if (def.perDeck && item.decks.length > 0) {
+    return (
+      <NoteChips note="Earned for:">
+        {item.decks.map((e) => (
+          <span key={e.gameId}>
+            <b>{deckLabel(e.deck!)}</b> · {e.why ?? formatDay(e.on)}
+          </span>
+        ))}
+      </NoteChips>
+    );
+  }
   if (def.id === "triple") {
     return (
       <NoteChips note="The three trails:">
@@ -126,7 +137,7 @@ export default function AchievementDetail({
         {earned ? (
           <p className="earned-on">
             ✓ Earned {formatDay(earned.on)}
-            {earned.why && !def.need ? `: ${earned.why}` : ""}
+            {earned.why && !def.need && !def.perDeck ? `: ${earned.why}` : ""}
           </p>
         ) : progress && !def.need ? (
           <p className="earned-on so-far">

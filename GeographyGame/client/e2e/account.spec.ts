@@ -236,6 +236,8 @@ test.describe("achievements", () => {
             { id: "local", gameId: "g3", on: "2026-04-02T10:00:00", why: "3 Rome games in a row", deck: 21 },
             { id: "local", gameId: "g6", on: "2026-05-02T10:00:00", why: "3 Europe games in a row", deck: 2 },
             { id: "resident", gameId: "g5", on: "2026-04-20T10:00:00", why: "5 Rome games in a row", deck: 21 },
+            { id: "offbeat", gameId: "g4", on: "2026-04-10T10:00:00", why: "Iceland: one copy, 1 link", deck: 2 },
+            { id: "offbeat", gameId: "g7", on: "2026-05-10T10:00:00", why: "Appian Way: one copy, 2 links", deck: 21 },
           ],
           progress: [
             { id: "native", have: 7, need: 10, deck: 21, done: null },
@@ -247,8 +249,8 @@ test.describe("achievements", () => {
     );
     await page.goto("/account");
 
-    await expect(stat(page, "Achievements")).toHaveText("3 / 35");
-    await expect(section(page)).toContainText("3 of 35 earned");
+    await expect(stat(page, "Achievements")).toHaveText("4 / 36");
+    await expect(section(page)).toContainText("4 of 36 earned");
     await expect(page.locator(".stamp", { hasText: "Rome" }).locator(".tier-mark")).toHaveAttribute("aria-label", "Resident");
 
     // a tier earned on two decks, newest first; one under way shows the run
@@ -270,12 +272,23 @@ test.describe("achievements", () => {
     await detail.getByRole("button", { name: "Close" }).click();
     await expect(detail).toHaveCount(0);
 
+    // earned once for each deck, in one game: the details say what earned it on each
+    const offbeat = group(page, "Geography").getByRole("button", { name: /^Off the beaten track/ });
+    await expect(offbeat).toContainText("×2");
+    await expect(offbeat).toContainText("Rome, Europe");
+    await offbeat.click();
+    await expect(page.getByRole("dialog", { name: "Off the beaten track" }).locator(".chips span")).toHaveText([
+      "Rome · Appian Way: one copy, 2 links",
+      "Europe · Iceland: one copy, 1 link",
+    ]);
+    await page.keyboard.press("Escape");
+
     await group(page, "Trips").getByRole("button", { name: /^Dawn to dusk/ }).click();
     await expect(page.getByRole("dialog", { name: "Dawn to dusk" }).locator(".chips")).toHaveText("Cape Town · Sunrise hike → Sunset");
     await page.keyboard.press("Escape");
 
     await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Earned" }).click();
-    await expect(section(page).locator(".ach")).toHaveCount(3);
+    await expect(section(page).locator(".ach")).toHaveCount(4);
     await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Not yet" }).click();
     await expect(section(page).locator(".ach")).toHaveCount(32);
   });
@@ -284,7 +297,7 @@ test.describe("achievements", () => {
     await playAs(fake.guest("Rowan"));
     await page.goto("/account");
 
-    await expect(stat(page, "Achievements")).toHaveText("0 / 35");
+    await expect(stat(page, "Achievements")).toHaveText("0 / 36");
     await expect(section(page).getByRole("button", { name: /^First stamp/ })).toContainText("Finish a game");
   });
 });

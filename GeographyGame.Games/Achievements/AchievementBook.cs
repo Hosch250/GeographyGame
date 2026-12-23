@@ -40,6 +40,9 @@ public sealed partial class AchievementBook
     /// <summary>Where exactly?: debated places a winning route needs.</summary>
     public const int DebatedNeed = 3;
 
+    /// <summary>Off the beaten track: the most links a single-copy place can have.</summary>
+    public const int OffbeatLinks = 3;
+
     /// <summary>
     /// Places whose location is debated, by Grand Tour id and tile code, for Where exactly?: the routes with at least
     /// <see cref="DebatedNeed"/> of them. They come from the <c>where: true</c> entries in each route module's
@@ -87,6 +90,7 @@ public sealed partial class AchievementBook
             new WinningWellRule(),
             new TripsRule(),
             new GeographyRule(),
+            new OffTheBeatenTrackRule(),
             new HistoryRule(),
             new PlayingTogetherRule(signedUp),
             new SecretRule(),
@@ -107,12 +111,15 @@ public sealed partial class AchievementBook
         }
     }
 
-    /// <summary>Earns <paramref name="id"/> in <paramref name="game"/>, unless it's already earned (for that deck, for a home turf tier).</summary>
-    internal void Earn(FinishedGame game, string id, string? why = null, TileSet? tierDeck = null)
+    /// <summary>
+    /// Earns <paramref name="id"/> in <paramref name="game"/>, unless it's already earned: for that deck, when it's
+    /// earned once for each deck (home turf tiers, Off the beaten track).
+    /// </summary>
+    internal void Earn(FinishedGame game, string id, string? why = null, TileSet? deck = null)
     {
-        if (tierDeck is null ? !Has(id) : !earned.Any(e => e.Id == id && e.Deck == tierDeck))
+        if (deck is null ? !Has(id) : !earned.Any(e => e.Id == id && e.Deck == deck))
         {
-            earned.Add(new AchievementEarned(id, game.Game.Id, game.On, why, tierDeck));
+            earned.Add(new AchievementEarned(id, game.Game.Id, game.On, why, deck));
         }
     }
 

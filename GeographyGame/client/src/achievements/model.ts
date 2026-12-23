@@ -8,7 +8,7 @@ export type AchievementItem = {
   /** When it was first earned. */
   earned?: AchievementEarned;
   progress?: AchievementProgress;
-  /** Home turf tiers: each deck it was earned for, newest first. */
+  /** Achievements earned once for each deck: each deck it was earned for, newest first. */
   decks: AchievementEarned[];
 };
 
@@ -21,7 +21,7 @@ export function achievementItems(achievements: Achievements): AchievementItem[] 
       def,
       earned: mine[0],
       progress: achievements.progress.find((p) => p.id === def.id),
-      decks: def.need ? [...mine].reverse() : [],
+      decks: def.need || def.perDeck ? [...mine].reverse() : [],
     };
   });
 }
@@ -33,9 +33,9 @@ export function tierOn(achievements: Achievements, tileSet: number): Achievement
 
 export const formatDay = (date: Date) => date.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
 
-/** An earned achievement's title: a tier names its deck, as in "Local · Cape Town". */
+/** An earned achievement's title: one earned for each deck names it, as in "Local · Cape Town". */
 export const earnedTitle = (def: AchievementDef, e: AchievementEarned) =>
-  def.need && e.deck !== null ? `${def.name} · ${deckLabel(e.deck)}` : def.name;
+  (def.need || def.perDeck) && e.deck !== null ? `${def.name} · ${deckLabel(e.deck)}` : def.name;
 
 /** One line on how far along an achievement is, as in "Native: Peru, 5 of 10 in a row". */
 export function progressText(def: AchievementDef, p: AchievementProgress) {

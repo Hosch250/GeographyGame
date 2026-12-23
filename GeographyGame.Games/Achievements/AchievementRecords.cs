@@ -1,8 +1,8 @@
 ﻿namespace GeographyGame.Games.Achievements;
 
 /// <summary>
-/// An achievement earned in one game. Home turf tiers (Local, Resident, Native) are earned once for each deck, so
-/// they carry the <paramref name="Deck"/>; every other achievement is earned once.
+/// An achievement earned in one game. Home turf tiers (Local, Resident, Native) and Off the beaten track are earned
+/// once for each deck, so they carry the <paramref name="Deck"/>; every other achievement is earned once.
 /// </summary>
 /// <param name="Why">What in the game earned it, such as "Germany has 9 borders", or null when the rule says it all.</param>
 public sealed record AchievementEarned(string Id, Guid GameId, DateTime On, string? Why, TileSet? Deck = null);

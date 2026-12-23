@@ -40,7 +40,8 @@ public class AchievementApiTests(ApiFactory api) : IClassFixture<ApiFactory>
 
         var achievements = (await Get<AccountView>(api.Client(rowan), "/api/account")).Achievements;
 
-        Assert.Equal(["first", "clean", "express", "house"], achievements.Earned.Select(e => e.Id));
+        // the seeded chain has one copy of each place, so it's off the beaten track too
+        Assert.Equal(["first", "clean", "express", "house", "offbeat"], achievements.Earned.Select(e => e.Id));
         Assert.All(achievements.Earned, e => Assert.Equal(game.Game.Id.ToTinyUuid(), e.GameId));
         Assert.Contains(achievements.Progress, p => p is { Id: "globe", Have: 1, Need: 6 });
         Assert.Contains(achievements.Progress, p => p is { Id: "local", Have: 1, Need: 3, Deck: (int)TileSet.Europe });
@@ -59,8 +60,8 @@ public class AchievementApiTests(ApiFactory api) : IClassFixture<ApiFactory>
 
         var earned = await Get<GameAchievements>(api.Client(rowan), $"/api/games/{second.Game.Id.ToTinyUuid()}/achievements");
 
-        // the first stamp came from the first game
-        Assert.Equal(["clean", "express"], earned.Earned.Select(e => e.Id));
+        // the first stamp came from the first game; Ash won that one, so this win is Rowan's first off the beaten track
+        Assert.Equal(["clean", "express", "offbeat"], earned.Earned.Select(e => e.Id));
         Assert.Equal(new Progress("local", 2, 3, (int)TileSet.Europe, null), earned.Nearly);
     }
 

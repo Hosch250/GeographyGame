@@ -32,6 +32,8 @@ export type AchievementDef = {
   sq?: boolean;
   /** Home turf tiers: games in a row on one deck. Earned once for each deck. */
   need?: number;
+  /** Earned once for each deck, like a tier, but in one game. */
+  perDeck?: boolean;
 };
 
 const TIER_RULE = (need: number) =>
@@ -97,6 +99,15 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: "island", cat: "geo", icon: "⛴️", name: "Island hopper", short: "Win using 3 sea or transport links", how: "Win a border chain whose route uses at least 3 sea or transport links." },
   { id: "big", cat: "geo", icon: "🧭", name: "Crossroads", short: "Route through a country with 8+ borders", how: "Win a border chain with a country of 8 or more land borders in it, such as Germany or Brazil." },
   { id: "land", cat: "geo", icon: "⛰️", name: "Landlocked", short: "Win without touching the sea", how: "Win a border chain in which every country is landlocked." },
+  {
+    id: "offbeat",
+    cat: "geo",
+    icon: "🛤️",
+    name: "Off the beaten track",
+    perDeck: true,
+    short: "Win through a lone, little-linked place",
+    how: "Win a game, border chain or trip, with a place on your route that has only one copy in the deck and 3 or fewer links. Transport links don't count as places. Earned once for each deck.",
+  },
 
   {
     id: "thenandnow",
