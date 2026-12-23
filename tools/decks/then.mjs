@@ -106,6 +106,7 @@ export const THEN = [
   { id: 'sf1849', kind: 'city', tileSet: 'SanFrancisco1849', country: 'USA' },
   { id: 'oregon1846', kind: 'trail', tileSet: 'OregonTrail1846' },
   { id: 'chilkoot1898', kind: 'trail', tileSet: 'ChilkootTrail1898' },
+  { id: 'chisholm1871', kind: 'trail', tileSet: 'ChisholmTrail1871' },
   { id: 'lewisclark1804', kind: 'journey', tileSet: 'LewisAndClark' },
   { id: 'railroad1869', kind: 'journey', tileSet: 'TranscontinentalRailroad' },
   // ---- South America

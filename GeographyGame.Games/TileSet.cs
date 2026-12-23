@@ -362,6 +362,7 @@ public enum TileSet
     CooksFirstVoyage = 350,
     SydneyCove1788 = 351,
     Honolulu1890 = 352,
+    ChisholmTrail1871 = 353,
 }
 
 /// <summary>

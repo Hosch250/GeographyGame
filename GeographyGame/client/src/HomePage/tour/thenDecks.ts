@@ -118,6 +118,7 @@ export const THEN_LOOKS: Record<string, ThenLook> = {
   sf1849: { icon: "⛏️", blurb: "The Gold Rush town of tents and abandoned ships.", today: "San Francisco" },
   oregon1846: { icon: "🐂", blurb: "Independence to Oregon City by Chimney Rock and South Pass." },
   chilkoot1898: { icon: "🏔️", blurb: "The Klondike stampeders' climb from Dyea, each with a ton of goods." },
+  chisholm1871: { icon: "🐂", blurb: "Longhorns from San Antonio to the Abilene railhead, across the Red River and Indian Territory." },
   lewisclark1804: { icon: "🗺️", blurb: "Up the Missouri, over the Rockies and down the Columbia to the Pacific.", src: "The expedition's journals" },
   railroad1869: { icon: "🚂", blurb: "Omaha to Promontory Summit to Sacramento, the year the golden spike went in." },
   inca1532: { icon: "🌞", blurb: "The four quarters of Tawantinsuyu and their provinces, the year Pizarro landed." },

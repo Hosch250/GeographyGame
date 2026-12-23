@@ -102,6 +102,7 @@ export const HISTORY_TREE: [id: string, name: string, kind: number, parents: str
   ["sf1849", "San Francisco", 2, ["usa1861"], null, 1849],
   ["oregon1846", "The Oregon Trail", 3, ["usa1861"], null, 1846],
   ["chilkoot1898", "The Chilkoot Trail", 3, ["na"], null, 1898],
+  ["chisholm1871", "The Chisholm Trail", 3, ["usa1861"], null, 1871],
   ["lewisclark1804", "Lewis and Clark", 4, ["usa1861"], null, 1804],
   ["railroad1869", "The first transcontinental railroad", 4, ["usa1861"], null, 1869],
   ["inca1532", "The Inca Empire", 5, ["sa"], null, 1532],

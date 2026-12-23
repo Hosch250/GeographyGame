@@ -118,6 +118,7 @@ internal static class HistoryTree
         Deck("sf1849", "San Francisco", TourDeckKind.City, 1849, ["usa1861"], TileSet.SanFrancisco1849, today: "sanfrancisco"),
         Deck("oregon1846", "The Oregon Trail", TourDeckKind.Trail, 1846, ["usa1861"], TileSet.OregonTrail1846),
         Deck("chilkoot1898", "The Chilkoot Trail", TourDeckKind.Trail, 1898, ["na"], TileSet.ChilkootTrail1898),
+        Deck("chisholm1871", "The Chisholm Trail", TourDeckKind.Trail, 1871, ["usa1861"], TileSet.ChisholmTrail1871),
         Deck("lewisclark1804", "Lewis and Clark", TourDeckKind.Journey, 1804, ["usa1861"], TileSet.LewisAndClark),
         Deck("railroad1869", "The first transcontinental railroad", TourDeckKind.Journey, 1869, ["usa1861"], TileSet.TranscontinentalRailroad),
         // South America
