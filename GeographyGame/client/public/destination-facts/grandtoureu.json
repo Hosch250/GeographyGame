@@ -47,6 +47,15 @@
         -0.0984
       ]
     },
+    "THE": {
+      "name": "West End theatre",
+      "icon": "🎭",
+      "blurb": "An evening at one of London's West End theatres, the heart of English drama.",
+      "at": [
+        51.5115,
+        -0.13
+      ]
+    },
     "TEA": {
       "name": "Afternoon tea",
       "icon": "☕",
@@ -54,6 +63,15 @@
       "at": [
         51.507,
         -0.14
+      ]
+    },
+    "SOA": {
+      "name": "Sir John Soane's Museum",
+      "icon": "🏛️",
+      "blurb": "An architect's house packed with antiquities he brought home from his own Grand Tour.",
+      "at": [
+        51.5171,
+        -0.1174
       ]
     },
     "GRE": {
@@ -72,6 +90,15 @@
       "at": [
         51.47,
         -0.4543
+      ]
+    },
+    "STC": {
+      "name": "St Pancras International",
+      "icon": "🚉",
+      "blurb": "The Victorian London station where trains leave under the Channel for Paris.",
+      "at": [
+        51.5318,
+        -0.1263
       ]
     },
     "LOU": {
@@ -128,6 +155,24 @@
         2.3266
       ]
     },
+    "SAL": {
+      "name": "Literary salon in Saint-Germain",
+      "icon": "📍",
+      "blurb": "An evening of talk in a Left Bank salon, where writers and thinkers met.",
+      "at": [
+        48.853,
+        2.333
+      ]
+    },
+    "OPE": {
+      "name": "Palais Garnier",
+      "icon": "📍",
+      "blurb": "The gilded Paris opera house of 1875, the setting for The Phantom of the Opera.",
+      "at": [
+        48.872,
+        2.3316
+      ]
+    },
     "CDG": {
       "name": "Charles de Gaulle Airport",
       "icon": "✈️",
@@ -137,6 +182,24 @@
         2.5479
       ]
     },
+    "GDN": {
+      "name": "Gare du Nord",
+      "icon": "🚉",
+      "blurb": "The Paris station where the Eurostar arrives from London.",
+      "at": [
+        48.8809,
+        2.3553
+      ]
+    },
+    "GDL": {
+      "name": "Gare de Lyon",
+      "icon": "🚉",
+      "blurb": "The Paris station for trains south to Italy.",
+      "at": [
+        48.8443,
+        2.3744
+      ]
+    },
     "COL": {
       "name": "Colosseum",
       "icon": "🏛️",
@@ -144,6 +207,24 @@
       "at": [
         41.8902,
         12.4922
+      ]
+    },
+    "FOR": {
+      "name": "Roman Forum",
+      "icon": "🏛️",
+      "blurb": "The ruins of ancient Rome's political heart, sketched by every Grand Tourist.",
+      "at": [
+        41.8925,
+        12.4853
+      ]
+    },
+    "PAL": {
+      "name": "Palatine Hill",
+      "icon": "📍",
+      "blurb": "The hill above the Forum where Rome's emperors built their palaces.",
+      "at": [
+        41.8894,
+        12.4875
       ]
     },
     "PNT": {
@@ -182,6 +263,15 @@
         12.4833
       ]
     },
+    "SPS": {
+      "name": "Spanish Steps and Keats-Shelley House",
+      "icon": "🐾",
+      "blurb": "The grand stairway in the English quarter of Rome, beside the house where Keats died.",
+      "at": [
+        41.906,
+        12.4828
+      ]
+    },
     "BOR": {
       "name": "Borghese Gallery",
       "icon": "🏛️",
@@ -189,6 +279,24 @@
       "at": [
         41.9142,
         12.4921
+      ]
+    },
+    "APP": {
+      "name": "Appian Way",
+      "icon": "📍",
+      "blurb": "Rome's oldest road, lined with tombs and catacombs.",
+      "at": [
+        41.85,
+        12.515
+      ]
+    },
+    "TIV": {
+      "name": "Tivoli and Hadrian's Villa",
+      "icon": "🗺️",
+      "blurb": "The hill town of Renaissance fountains and the vast villa of the emperor Hadrian.",
+      "at": [
+        41.9428,
+        12.7744
       ]
     },
     "FCO": {
@@ -200,6 +308,15 @@
         12.2389
       ]
     },
+    "TER": {
+      "name": "Roma Termini",
+      "icon": "🚉",
+      "blurb": "Rome's main station, near the Baths of Diocletian.",
+      "at": [
+        41.901,
+        12.5016
+      ]
+    },
     "ACR": {
       "name": "Acropolis",
       "icon": "🏛️",
@@ -207,6 +324,15 @@
       "at": [
         37.9715,
         23.7257
+      ]
+    },
+    "PAR": {
+      "name": "Parthenon at sunrise",
+      "icon": "🌄",
+      "blurb": "The temple of Athena on the Acropolis, lit gold at sunrise.",
+      "at": [
+        37.9715,
+        23.7267
       ]
     },
     "AMU": {
@@ -227,6 +353,15 @@
         23.722
       ]
     },
+    "PLA": {
+      "name": "Plaka",
+      "icon": "📍",
+      "blurb": "Athens's oldest neighbourhood of narrow lanes below the Acropolis.",
+      "at": [
+        37.9725,
+        23.73
+      ]
+    },
     "NAM": {
       "name": "National Archaeological Museum",
       "icon": "🏛️",
@@ -243,6 +378,15 @@
       "at": [
         37.9693,
         23.7331
+      ]
+    },
+    "SOU": {
+      "name": "Cape Sounion sunset",
+      "icon": "🌄",
+      "blurb": "The Temple of Poseidon on a cliff above the sea, where Byron carved his name.",
+      "at": [
+        37.65,
+        24.0244
       ]
     },
     "DEL": {
@@ -271,6 +415,36 @@
         37.942,
         23.646
       ]
+    },
+    "$EUR": {
+      "name": "Eurostar under the Channel",
+      "icon": "🚆",
+      "blurb": "The high-speed train under the Channel from London to Paris."
+    },
+    "$PAC": {
+      "name": "Channel packet boat",
+      "icon": "⛴️",
+      "blurb": "The sailing packet boat across the Channel that Grand Tourists once took."
+    },
+    "$ALP": {
+      "name": "Over the Alps by coach",
+      "icon": "🚌",
+      "blurb": "A coach over the Alps into Italy, the way the old Grand Tour went."
+    },
+    "$FLO": {
+      "name": "Florence stopover",
+      "icon": "🚆",
+      "blurb": "A stop in Florence for the Uffizi and the Renaissance city."
+    },
+    "$BRI": {
+      "name": "Brindisi and the ferry to Patras",
+      "icon": "⛴️",
+      "blurb": "The port at the heel of Italy where ferries cross to Greece."
+    },
+    "$FLY": {
+      "name": "Flight to Athens",
+      "icon": "✈️",
+      "blurb": "A flight from Rome to Athens."
     }
   }
 }

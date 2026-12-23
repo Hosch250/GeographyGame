@@ -2,6 +2,24 @@
   "deck": "reunification",
   "title": "Reunification Express",
   "tiles": {
+    "OLD": {
+      "name": "Old Quarter",
+      "icon": "🏘️",
+      "blurb": "Hanoi's maze of streets once named for the goods each one sold.",
+      "at": [
+        21.034,
+        105.85
+      ]
+    },
+    "HOA": {
+      "name": "Hoan Kiem Lake",
+      "icon": "💧",
+      "blurb": "The lake in Hanoi's heart, with a temple on an island reached by a red bridge.",
+      "at": [
+        21.0288,
+        105.8525
+      ]
+    },
     "HCM": {
       "name": "Ho Chi Minh Mausoleum",
       "icon": "📍",
@@ -74,6 +92,15 @@
         107.184
       ]
     },
+    "NIN": {
+      "name": "Ninh Binh and Tam Coc",
+      "icon": "🗺️",
+      "blurb": "Limestone peaks rising from rice fields, explored by rowing boat through caves.",
+      "at": [
+        20.2167,
+        105.9333
+      ]
+    },
     "HAN": {
       "name": "Noi Bai Airport",
       "icon": "✈️",
@@ -81,6 +108,15 @@
       "at": [
         21.2187,
         105.8042
+      ]
+    },
+    "HNS": {
+      "name": "Hanoi Station",
+      "icon": "🚉",
+      "blurb": "Hanoi's main station, where the Reunification Express begins.",
+      "at": [
+        21.0244,
+        105.8411
       ]
     },
     "HUE": {
@@ -128,6 +164,51 @@
         108.326
       ]
     },
+    "LAN": {
+      "name": "Lantern night on the Thu Bon",
+      "icon": "📍",
+      "blurb": "Hoi An's riverside lit by silk lanterns, with candles floated on the water.",
+      "at": [
+        15.877,
+        108.327
+      ]
+    },
+    "TAI": {
+      "name": "Tailor fitting",
+      "icon": "📍",
+      "blurb": "Hoi An's tailors, who sew clothes to measure in a day or two.",
+      "at": [
+        15.879,
+        108.33
+      ]
+    },
+    "CAO": {
+      "name": "Cao lau noodles",
+      "icon": "🍽️",
+      "blurb": "Hoi An's own noodle dish with pork and greens.",
+      "at": [
+        15.88,
+        108.328
+      ]
+    },
+    "BIK": {
+      "name": "Cycling the rice paddies",
+      "icon": "🚲",
+      "blurb": "A bike ride through the rice paddies and villages around Hoi An.",
+      "at": [
+        15.89,
+        108.35
+      ]
+    },
+    "MYS": {
+      "name": "My Son ruins",
+      "icon": "🏛️",
+      "blurb": "Brick Hindu temples of the Champa kingdom in a jungle valley.",
+      "at": [
+        15.7636,
+        108.1242
+      ]
+    },
     "MAR": {
       "name": "Marble Mountains",
       "icon": "🏔️",
@@ -153,6 +234,15 @@
       "at": [
         16.0544,
         108.2022
+      ]
+    },
+    "DNS": {
+      "name": "Da Nang Station",
+      "icon": "🚉",
+      "blurb": "The station in Da Nang, near the Hai Van Pass.",
+      "at": [
+        16.0717,
+        108.2097
       ]
     },
     "BEN": {
@@ -182,6 +272,15 @@
         106.6953
       ]
     },
+    "NOT": {
+      "name": "Notre-Dame and the Post Office",
+      "icon": "📍",
+      "blurb": "Saigon's red-brick cathedral and the French-era post office beside it.",
+      "at": [
+        10.7798,
+        106.699
+      ]
+    },
     "CUC": {
       "name": "Cu Chi Tunnels",
       "icon": "📍",
@@ -189,6 +288,15 @@
       "at": [
         11.142,
         106.462
+      ]
+    },
+    "MEK": {
+      "name": "Mekong Delta",
+      "icon": "🗺️",
+      "blurb": "A boat trip through the river delta's floating markets and orchards.",
+      "at": [
+        10.0452,
+        105.7469
       ]
     },
     "FLO": {
@@ -200,6 +308,11 @@
         105.75
       ]
     },
+    "BAN": {
+      "name": "Banh mi",
+      "icon": "📍",
+      "blurb": "Vietnam's baguette sandwich, born of French bread and Vietnamese fillings."
+    },
     "SKY": {
       "name": "Rooftop bar",
       "icon": "🍷",
@@ -207,6 +320,15 @@
       "at": [
         10.776,
         106.704
+      ]
+    },
+    "MOT": {
+      "name": "Street food by motorbike",
+      "icon": "🍽️",
+      "blurb": "A night tour of Saigon's street food on the back of a motorbike.",
+      "at": [
+        10.77,
+        106.69
       ]
     },
     "SGN": {
@@ -217,6 +339,45 @@
         10.8188,
         106.6519
       ]
+    },
+    "SGS": {
+      "name": "Saigon Station",
+      "icon": "🚉",
+      "blurb": "Saigon's station, at the southern end of the line.",
+      "at": [
+        10.782,
+        106.677
+      ]
+    },
+    "$SLP": {
+      "name": "Soft sleeper to Hue",
+      "icon": "🚂",
+      "blurb": "A berth in a soft sleeper compartment for the night train to Hue."
+    },
+    "$NHA": {
+      "name": "Nha Trang stopover",
+      "icon": "🚆",
+      "blurb": "A stop in the beach city of Nha Trang."
+    },
+    "$QUY": {
+      "name": "Quy Nhon coast",
+      "icon": "🏝️",
+      "blurb": "A stop on the quiet coast at Quy Nhon."
+    },
+    "$MOT": {
+      "name": "Motorbike down the coast",
+      "icon": "🏝️",
+      "blurb": "A motorbike ride down the coast road."
+    },
+    "$FLY": {
+      "name": "VietJet flight",
+      "icon": "✈️",
+      "blurb": "A budget flight between Vietnam's cities."
+    },
+    "$PNK": {
+      "name": "Phong Nha caves stopover",
+      "icon": "🍽️",
+      "blurb": "A stop to explore the vast caves of Phong Nha."
     }
   }
 }

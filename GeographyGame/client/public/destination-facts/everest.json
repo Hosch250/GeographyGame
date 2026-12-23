@@ -11,6 +11,78 @@
         86.7316
       ]
     },
+    "JIR": {
+      "name": "Jiri walk-in",
+      "icon": "🎒",
+      "blurb": "The old walk-in from Jiri, the route Hillary and Tenzing's 1953 expedition took before Lukla had an airstrip.",
+      "at": [
+        27.6333,
+        86.2333
+      ]
+    },
+    "SAL": {
+      "name": "Salleri jeep road",
+      "icon": "🚗",
+      "blurb": "The district town reached by jeep road, an alternative way in that skips the Lukla flight.",
+      "at": [
+        27.5,
+        86.5833
+      ]
+    },
+    "TEN": {
+      "name": "Tenzing-Hillary Airport",
+      "icon": "✈️",
+      "blurb": "Lukla's short, sloping airstrip on a mountainside, one of the world's most famous runways.",
+      "at": [
+        27.6869,
+        86.7317
+      ]
+    },
+    "PHA": {
+      "name": "Phakding",
+      "icon": "⛺",
+      "blurb": "A riverside village of teahouses, the usual first night out of Lukla.",
+      "at": [
+        27.74,
+        86.713
+      ]
+    },
+    "GHA": {
+      "name": "Ghat mani walls",
+      "icon": "🏔️",
+      "blurb": "Walls of stones carved with Buddhist prayers, passed on the left as custom asks.",
+      "at": [
+        27.71,
+        86.72
+      ]
+    },
+    "HIL": {
+      "name": "Hillary Suspension Bridge",
+      "icon": "🌉",
+      "blurb": "A high steel bridge strung with prayer flags over the Dudh Kosi below Namche.",
+      "at": [
+        27.795,
+        86.715
+      ]
+    },
+    "MON": {
+      "name": "Monjo",
+      "icon": "⛺",
+      "blurb": "A village just before the national park gate.",
+      "at": [
+        27.77,
+        86.72
+      ]
+    },
+    "SAG": {
+      "name": "Sagarmatha park gate",
+      "icon": "🥾",
+      "blurb": "The entrance to Sagarmatha National Park, a UNESCO World Heritage Site.",
+      "at": [
+        27.775,
+        86.72
+      ]
+    },
     "NAM": {
       "name": "Namche Bazaar",
       "icon": "🛍️",
@@ -18,6 +90,69 @@
       "at": [
         27.805,
         86.714
+      ]
+    },
+    "SAT": {
+      "name": "Saturday market in Namche",
+      "icon": "🛍️",
+      "blurb": "Namche Bazaar's weekly market, where traders from the lowlands sell food and goods.",
+      "at": [
+        27.805,
+        86.71
+      ]
+    },
+    "SHE": {
+      "name": "Sherpa Culture Museum",
+      "icon": "🏛️",
+      "blurb": "A small museum in Namche about Sherpa life, with views of Everest.",
+      "at": [
+        27.806,
+        86.714
+      ]
+    },
+    "EVV": {
+      "name": "Everest View Hotel",
+      "icon": "🌄",
+      "blurb": "A hotel on a ridge above Namche with a terrace looking straight at Everest.",
+      "at": [
+        27.816,
+        86.723
+      ]
+    },
+    "KHU": {
+      "name": "Khumjung yeti scalp",
+      "icon": "🥾",
+      "blurb": "A monastery in Khumjung that keeps a scalp said to belong to a yeti.",
+      "at": [
+        27.817,
+        86.718
+      ]
+    },
+    "KUN": {
+      "name": "Kunde Hospital",
+      "icon": "🥾",
+      "blurb": "The hospital Sir Edmund Hillary built for the Sherpa people in 1966.",
+      "at": [
+        27.822,
+        86.71
+      ]
+    },
+    "THM": {
+      "name": "Thame",
+      "icon": "⛺",
+      "blurb": "A quiet village west of Namche, home of Tenzing Norgay's childhood.",
+      "at": [
+        27.8333,
+        86.65
+      ]
+    },
+    "PHU": {
+      "name": "Phunki Tenga",
+      "icon": "🥾",
+      "blurb": "A riverside hamlet in the forest below Tengboche.",
+      "at": [
+        27.83,
+        86.755
       ]
     },
     "TBO": {
@@ -29,6 +164,132 @@
         86.764
       ]
     },
+    "PUJ": {
+      "name": "Monastery puja",
+      "icon": "🛕",
+      "blurb": "A morning prayer ceremony at Tengboche, the largest monastery in the Khumbu.",
+      "at": [
+        27.8361,
+        86.7644
+      ]
+    },
+    "DEB": {
+      "name": "Deboche",
+      "icon": "⛺",
+      "blurb": "A village in the rhododendron forest below Tengboche, with a small nunnery.",
+      "at": [
+        27.831,
+        86.774
+      ]
+    },
+    "PAN": {
+      "name": "Pangboche",
+      "icon": "⛺",
+      "blurb": "The highest year-round village in the valley, with its oldest monastery.",
+      "at": [
+        27.8569,
+        86.7944
+      ]
+    },
+    "AMA": {
+      "name": "Ama Dablam views",
+      "icon": "🌄",
+      "blurb": "The striking peak that towers over the trail between Tengboche and Dingboche.",
+      "at": [
+        27.8617,
+        86.8614
+      ]
+    },
+    "DIN": {
+      "name": "Dingboche",
+      "icon": "⛺",
+      "blurb": "A village of stone-walled fields where trekkers stop two nights to acclimatise.",
+      "at": [
+        27.8931,
+        86.8311
+      ]
+    },
+    "NAN": {
+      "name": "Nangkartshang Peak",
+      "icon": "🏔️",
+      "blurb": "A hill above Dingboche climbed for acclimatisation, with views of Makalu.",
+      "at": [
+        27.9,
+        86.84
+      ]
+    },
+    "CHU": {
+      "name": "Chhukung",
+      "icon": "⛺",
+      "blurb": "A small settlement at the head of the Imja valley under Lhotse's south face.",
+      "at": [
+        27.905,
+        86.87
+      ]
+    },
+    "CHR": {
+      "name": "Chhukung Ri",
+      "icon": "🥾",
+      "blurb": "A rocky summit above Chhukung with views of Lhotse and Island Peak.",
+      "at": [
+        27.915,
+        86.865
+      ]
+    },
+    "PHE": {
+      "name": "Pheriche",
+      "icon": "⛺",
+      "blurb": "A windswept village with a clinic run by the Himalayan Rescue Association.",
+      "at": [
+        27.895,
+        86.82
+      ]
+    },
+    "HRA": {
+      "name": "Himalayan Rescue Association talk",
+      "icon": "🥾",
+      "blurb": "A daily talk at Pheriche about altitude sickness and how to avoid it.",
+      "at": [
+        27.895,
+        86.819
+      ]
+    },
+    "THU": {
+      "name": "Thukla Pass memorials",
+      "icon": "🏔️",
+      "blurb": "A ridge covered with stone memorials to climbers who died on Everest.",
+      "at": [
+        27.93,
+        86.815
+      ]
+    },
+    "LOB": {
+      "name": "Lobuche",
+      "icon": "⛺",
+      "blurb": "A cluster of lodges near the Khumbu Glacier's moraine.",
+      "at": [
+        27.95,
+        86.81
+      ]
+    },
+    "PYR": {
+      "name": "Pyramid research station",
+      "icon": "🚂",
+      "blurb": "A glass pyramid laboratory studying climate and high-altitude science.",
+      "at": [
+        27.959,
+        86.813
+      ]
+    },
+    "MAC": {
+      "name": "Machhermo",
+      "icon": "⛺",
+      "blurb": "A village on the way to Gokyo, with a yeti sighting in local lore.",
+      "at": [
+        27.9,
+        86.7
+      ]
+    },
     "GOK": {
       "name": "Gokyo Lakes",
       "icon": "💧",
@@ -36,6 +297,96 @@
       "at": [
         27.96,
         86.68
+      ]
+    },
+    "GOR": {
+      "name": "Gokyo Ri",
+      "icon": "🥾",
+      "blurb": "A hill above the Gokyo lakes with views of Everest, Lhotse, Makalu and Cho Oyu.",
+      "at": [
+        27.96,
+        86.68
+      ]
+    },
+    "NGO": {
+      "name": "Ngozumpa Glacier",
+      "icon": "🧊",
+      "blurb": "The longest glacier in Nepal, flowing from Cho Oyu past the Gokyo lakes.",
+      "at": [
+        27.95,
+        86.7
+      ]
+    },
+    "CHL": {
+      "name": "Cho La Pass",
+      "icon": "🏔️",
+      "blurb": "A high glacier pass between the Gokyo and Everest valleys.",
+      "at": [
+        27.96,
+        86.75
+      ]
+    },
+    "DZO": {
+      "name": "Dzongla",
+      "icon": "⛺",
+      "blurb": "A small lodge settlement at the foot of the Cho La.",
+      "at": [
+        27.95,
+        86.77
+      ]
+    },
+    "REN": {
+      "name": "Renjo La",
+      "icon": "🥾",
+      "blurb": "A high pass with one of the best views of Everest above the Gokyo lakes.",
+      "at": [
+        27.97,
+        86.64
+      ]
+    },
+    "KON": {
+      "name": "Kongma La",
+      "icon": "🥾",
+      "blurb": "The highest of the Three Passes trek, at 5,535 metres.",
+      "at": [
+        27.93,
+        86.85
+      ]
+    },
+    "GSH": {
+      "name": "Gorak Shep",
+      "icon": "⛺",
+      "blurb": "The last settlement before Base Camp, on a frozen lakebed of sand.",
+      "at": [
+        27.98,
+        86.83
+      ]
+    },
+    "KPA": {
+      "name": "Kala Patthar sunrise",
+      "icon": "🌄",
+      "blurb": "A dark hill above Gorak Shep, the best place to see Everest's summit at dawn.",
+      "at": [
+        27.99,
+        86.83
+      ]
+    },
+    "KHI": {
+      "name": "Khumbu Icefall",
+      "icon": "🧊",
+      "blurb": "A jumble of ice towers and crevasses climbers cross just above Base Camp.",
+      "at": [
+        27.995,
+        86.86
+      ]
+    },
+    "KHG": {
+      "name": "Khumbu Glacier",
+      "icon": "🧊",
+      "blurb": "The glacier flowing from Everest that the trail follows to Base Camp.",
+      "at": [
+        27.97,
+        86.83
       ]
     },
     "EBC": {
@@ -46,6 +397,44 @@
         28.002,
         86.853
       ]
+    },
+    "EBS": {
+      "name": "Expedition season tent city",
+      "icon": "⛺",
+      "blurb": "The spring tent city on the Khumbu Glacier, at about 5,364 metres.",
+      "at": [
+        28.0026,
+        86.8528
+      ]
+    },
+    "LFO": {
+      "name": "Lukla, the flight out",
+      "icon": "🏁",
+      "blurb": "Back at Lukla for the flight out, weather permitting.",
+      "at": [
+        27.6869,
+        86.7317
+      ]
+    },
+    "$POR": {
+      "name": "Porter",
+      "icon": "⛴️",
+      "blurb": "Porters who carry trekkers' bags and supplies up the valley."
+    },
+    "$YAK": {
+      "name": "Yak train",
+      "icon": "🚂",
+      "blurb": "Yak trains carrying supplies to the high villages; walkers stand on the uphill side to let them pass."
+    },
+    "$HEL": {
+      "name": "Helicopter out",
+      "icon": "🥾",
+      "blurb": "A helicopter that flies trekkers back down, or out in an emergency."
+    },
+    "$FLY": {
+      "name": "Twin Otter to Lukla",
+      "icon": "🥾",
+      "blurb": "The small twin-engine plane from Kathmandu to Lukla."
     }
   }
 }

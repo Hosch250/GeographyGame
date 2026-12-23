@@ -2,10 +2,11 @@
 // GeographyGame/client/public/destination-facts/<deck>.json, the file the game's guidebook sheet reads:
 //   node route-facts.mjs [deck ...]
 //
-// Names come from the generated C# deck and icons from the route module. A place gets a blurb and a map pin only where a
-// destination deck already has the same place (matched by name, its parent decks in GrandTourTree.cs first): a journey
-// shares most of its sights with the cities on its way, a trail almost none. A place with no match is left out, so its
-// sheet says there are no details yet. Weather tiles are left out too. The past's routes have their own histories
+// Names come from the generated C# deck and icons from the route module. A place's blurb and map pin come from the
+// route's own details/<deck>.json ({ CODE: { blurb, at? } }) when it has one, and otherwise from a destination deck
+// with the same place (matched by name, its parent decks in GrandTourTree.cs first): a journey shares most of its
+// sights with the cities on its way. A place with neither is left out, so its sheet says there are no details yet.
+// Weather tiles are left out too. The past's routes have their own histories
 // (../then-facts.mjs) and are skipped.
 // Runs again safely: each file is rewritten whole.
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -64,9 +65,16 @@ for (const file of readdirSync(new URL('./', import.meta.url)).filter((f) => f.e
   if (!mod.meta.tileSet || !existsSync(repo(`GeographyGame.Games/Decks/${mod.meta.className}.cs`))) continue;
   // the decks on the route first, then every other destination deck
   const order = [...parentsOf(id).filter((p) => places.has(p)), ...[...places.keys()].filter((p) => !parentsOf(id).includes(p))];
+  const ownFile = new URL(`details/${id}.json`, import.meta.url);
+  const own = existsSync(ownFile) ? JSON.parse(readFileSync(ownFile, 'utf8')) : {};
   const tiles = {};
   for (const [code, name] of Object.entries(namesOf(mod.meta.className))) {
     if (code.startsWith('~')) continue;
+    if (own[code]?.blurb) {
+      const { blurb, at } = own[code];
+      tiles[code] = { name, icon: mod.icons?.[code] ?? '', blurb, ...(at && !code.startsWith('$') ? { at } : {}) };
+      continue;
+    }
     const key = norm(name);
     const deck = order.find((p) => places.get(p).has(key));
     if (!deck) continue;

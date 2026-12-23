@@ -38,6 +38,15 @@
         18.497
       ]
     },
+    "KIR": {
+      "name": "Kirstenbosch",
+      "icon": "📍",
+      "blurb": "A botanical garden of South African plants on the slopes of Table Mountain.",
+      "at": [
+        -33.9875,
+        18.4325
+      ]
+    },
     "BOK": {
       "name": "Bo-Kaap",
       "icon": "📍",
@@ -56,6 +65,15 @@
         18.4207
       ]
     },
+    "WIN": {
+      "name": "Winelands",
+      "icon": "🍷",
+      "blurb": "Cape Dutch wine estates in the valleys of Stellenbosch and Franschhoek.",
+      "at": [
+        -33.9321,
+        18.8602
+      ]
+    },
     "CPT": {
       "name": "Cape Town Airport",
       "icon": "✈️",
@@ -65,6 +83,15 @@
         18.6021
       ]
     },
+    "CTS": {
+      "name": "Cape Town Station",
+      "icon": "🚉",
+      "blurb": "Cape Town's main station, where trains leave north into Africa.",
+      "at": [
+        -33.922,
+        18.4254
+      ]
+    },
     "FAL": {
       "name": "Victoria Falls rainforest walk",
       "icon": "💦",
@@ -72,6 +99,33 @@
       "at": [
         -17.928,
         25.853
+      ]
+    },
+    "DEV": {
+      "name": "Devil's Pool",
+      "icon": "📍",
+      "blurb": "A natural rock pool right on the lip of Victoria Falls, swum in the dry season.",
+      "at": [
+        -17.9244,
+        25.8572
+      ]
+    },
+    "BRI": {
+      "name": "Victoria Falls Bridge bungee",
+      "icon": "💦",
+      "blurb": "The 1905 bridge over the Zambezi gorge, now a famous bungee jump.",
+      "at": [
+        -17.9286,
+        25.8564
+      ]
+    },
+    "HEL": {
+      "name": "Flight of Angels",
+      "icon": "✈️",
+      "blurb": "A helicopter flight over Victoria Falls and the Zambezi.",
+      "at": [
+        -17.93,
+        25.84
       ]
     },
     "RAF": {
@@ -92,6 +146,24 @@
         25.82
       ]
     },
+    "CHO": {
+      "name": "Chobe day trip",
+      "icon": "🗺️",
+      "blurb": "A day trip to Botswana's Chobe National Park, home to huge herds of elephants.",
+      "at": [
+        -17.8,
+        25.15
+      ]
+    },
+    "LIV": {
+      "name": "Livingstone town",
+      "icon": "🏘️",
+      "blurb": "The Zambian town by the falls, named for the explorer David Livingstone.",
+      "at": [
+        -17.8419,
+        25.8543
+      ]
+    },
     "VFA": {
       "name": "Victoria Falls Airport",
       "icon": "✈️",
@@ -101,6 +173,15 @@
         25.839
       ]
     },
+    "VFS": {
+      "name": "Victoria Falls Station",
+      "icon": "🚉",
+      "blurb": "The old railway station of Victoria Falls town, built in 1904.",
+      "at": [
+        -17.93,
+        25.835
+      ]
+    },
     "GIR": {
       "name": "Giraffe Centre",
       "icon": "📍",
@@ -108,6 +189,15 @@
       "at": [
         -1.376,
         36.745
+      ]
+    },
+    "ELE": {
+      "name": "Elephant orphanage",
+      "icon": "🐾",
+      "blurb": "A Nairobi sanctuary raising orphaned baby elephants.",
+      "at": [
+        -1.38,
+        36.78
       ]
     },
     "KAR": {
@@ -135,6 +225,60 @@
       "at": [
         -1.327,
         36.803
+      ]
+    },
+    "MAR": {
+      "name": "Maasai Mara",
+      "icon": "🗺️",
+      "blurb": "Kenya's great savanna reserve, famous for lions and the wildebeest migration.",
+      "at": [
+        -1.49,
+        35.14
+      ]
+    },
+    "MIG": {
+      "name": "Great Migration crossing",
+      "icon": "⛴️",
+      "blurb": "Wildebeest crossing the crocodile-filled Mara River on their yearly migration.",
+      "at": [
+        -1.52,
+        35.03
+      ]
+    },
+    "BAL": {
+      "name": "Balloon over the Mara",
+      "icon": "📍",
+      "blurb": "A hot-air balloon at dawn over the Mara's plains.",
+      "at": [
+        -1.45,
+        35.1
+      ]
+    },
+    "NAI": {
+      "name": "Lake Naivasha",
+      "icon": "💧",
+      "blurb": "A freshwater lake in the Rift Valley with hippos and fish eagles.",
+      "at": [
+        -0.77,
+        36.36
+      ]
+    },
+    "NBO": {
+      "name": "Jomo Kenyatta Airport",
+      "icon": "✈️",
+      "blurb": "Nairobi's international airport.",
+      "at": [
+        -1.3192,
+        36.9278
+      ]
+    },
+    "NRS": {
+      "name": "Nairobi Terminus",
+      "icon": "🚉",
+      "blurb": "Nairobi's station for the Madaraka Express to the coast.",
+      "at": [
+        -1.36,
+        36.9
       ]
     },
     "GIZ": {
@@ -173,6 +317,42 @@
         31.2623
       ]
     },
+    "CIT": {
+      "name": "Citadel and Muhammad Ali Mosque",
+      "icon": "🕌",
+      "blurb": "Saladin's medieval fortress over Cairo, crowned by a domed Ottoman mosque.",
+      "at": [
+        30.0287,
+        31.2599
+      ]
+    },
+    "ISL": {
+      "name": "Islamic Cairo",
+      "icon": "📍",
+      "blurb": "Cairo's old quarter of medieval mosques, minarets and bazaars.",
+      "at": [
+        30.048,
+        31.262
+      ]
+    },
+    "SAQ": {
+      "name": "Saqqara",
+      "icon": "🗺️",
+      "blurb": "The burial ground of Memphis, with the step pyramid of Djoser.",
+      "at": [
+        29.8713,
+        31.2165
+      ]
+    },
+    "FEL": {
+      "name": "Nile felucca",
+      "icon": "📍",
+      "blurb": "A sail on a traditional wooden boat on the Nile at sunset.",
+      "at": [
+        30.045,
+        31.225
+      ]
+    },
     "CAI": {
       "name": "Cairo Airport",
       "icon": "✈️",
@@ -181,6 +361,50 @@
         30.1219,
         31.4056
       ]
+    },
+    "RAM": {
+      "name": "Ramses Station",
+      "icon": "🚉",
+      "blurb": "Cairo's main railway station.",
+      "at": [
+        30.0626,
+        31.2467
+      ]
+    },
+    "$ROV": {
+      "name": "Rovos Rail through the Karoo",
+      "icon": "🚂",
+      "blurb": "A luxury train north from Cape Town through the Karoo desert."
+    },
+    "$TAZ": {
+      "name": "TAZARA railway to Dar es Salaam",
+      "icon": "🚂",
+      "blurb": "The railway Chinese engineers built in the 1970s from Zambia to Dar es Salaam."
+    },
+    "$LUS": {
+      "name": "Lusaka and the Great North Road",
+      "icon": "🚗",
+      "blurb": "The road through Zambia's capital to the north."
+    },
+    "$OVL": {
+      "name": "Overland truck through Ethiopia",
+      "icon": "🚆",
+      "blurb": "An overland truck through the Ethiopian highlands."
+    },
+    "$NIL": {
+      "name": "Lake Nasser ferry and the train from Aswan",
+      "icon": "🚂",
+      "blurb": "The ferry across Lake Nasser from Sudan and the train down the Nile from Aswan."
+    },
+    "$FLY": {
+      "name": "Flight via Addis Ababa",
+      "icon": "✈️",
+      "blurb": "A flight via Ethiopia's capital, Addis Ababa."
+    },
+    "$FJO": {
+      "name": "Flight via Johannesburg",
+      "icon": "✈️",
+      "blurb": "A flight via Johannesburg."
     }
   }
 }

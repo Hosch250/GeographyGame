@@ -29,6 +29,24 @@
         -149.716
       ]
     },
+    "TUR": {
+      "name": "Turnagain Arm",
+      "icon": "📍",
+      "blurb": "A fjord south of Anchorage with one of the world's largest tidal ranges and a tidal bore.",
+      "at": [
+        60.95,
+        -149.5
+      ]
+    },
+    "GLA": {
+      "name": "Glacier cruise from Whittier",
+      "icon": "⛴️",
+      "blurb": "A cruise from Whittier into Prince William Sound to see tidewater glaciers calve.",
+      "at": [
+        60.7739,
+        -148.6839
+      ]
+    },
     "DEN": {
       "name": "Denali",
       "icon": "🗺️",
@@ -36,6 +54,42 @@
       "at": [
         63.0692,
         -151.007
+      ]
+    },
+    "MAT": {
+      "name": "Matanuska Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier beside the Glenn Highway that can be walked on with a guide.",
+      "at": [
+        61.78,
+        -147.75
+      ]
+    },
+    "KEN": {
+      "name": "Kenai Fjords",
+      "icon": "🗺️",
+      "blurb": "A national park of fjords and glaciers where whales and puffins feed.",
+      "at": [
+        59.92,
+        -149.65
+      ]
+    },
+    "ANC": {
+      "name": "Anchorage Airport",
+      "icon": "✈️",
+      "blurb": "Anchorage's airport, the start of the road south.",
+      "at": [
+        61.1743,
+        -149.9963
+      ]
+    },
+    "ANS": {
+      "name": "Anchorage depot",
+      "icon": "🚉",
+      "blurb": "The Alaska Railroad's Anchorage depot.",
+      "at": [
+        61.221,
+        -149.89
       ]
     },
     "ZOC": {
@@ -65,6 +119,24 @@
         -99.1863
       ]
     },
+    "FRI": {
+      "name": "Frida Kahlo Museum",
+      "icon": "🏛️",
+      "blurb": "The Blue House in Coyoacán where Frida Kahlo was born and lived.",
+      "at": [
+        19.3551,
+        -99.1625
+      ]
+    },
+    "XOC": {
+      "name": "Xochimilco trajinera",
+      "icon": "📍",
+      "blurb": "Bright flat-bottomed boats on the Aztec-era canals and floating gardens of Xochimilco.",
+      "at": [
+        19.2575,
+        -99.105
+      ]
+    },
     "TEO": {
       "name": "Teotihuacan",
       "icon": "🗺️",
@@ -90,6 +162,33 @@
       "at": [
         19.43,
         -99.14
+      ]
+    },
+    "MEX": {
+      "name": "Benito Juárez Airport",
+      "icon": "✈️",
+      "blurb": "Mexico City's main airport.",
+      "at": [
+        19.4361,
+        -99.0719
+      ]
+    },
+    "TAN": {
+      "name": "TAPO bus terminal",
+      "icon": "🚉",
+      "blurb": "Mexico City's eastern bus terminal, for buses south and east.",
+      "at": [
+        19.428,
+        -99.106
+      ]
+    },
+    "CAN": {
+      "name": "Panama Canal at Miraflores",
+      "icon": "📍",
+      "blurb": "The locks at Miraflores where ships are lifted between the oceans.",
+      "at": [
+        8.9969,
+        -79.5917
       ]
     },
     "CAS": {
@@ -119,6 +218,15 @@
         -79.525
       ]
     },
+    "AHL": {
+      "name": "Ancón Hill",
+      "icon": "📍",
+      "blurb": "A forested hill in Panama City with views over the canal and the skyline.",
+      "at": [
+        8.9592,
+        -79.5486
+      ]
+    },
     "MET": {
       "name": "Metropolitan Natural Park",
       "icon": "📍",
@@ -137,6 +245,15 @@
         -78.95
       ]
     },
+    "GAM": {
+      "name": "Gamboa rainforest",
+      "icon": "🗺️",
+      "blurb": "Rainforest along the canal, home to sloths, toucans and monkeys.",
+      "at": [
+        9.1167,
+        -79.6967
+      ]
+    },
     "PTY": {
       "name": "Tocumen Airport",
       "icon": "✈️",
@@ -144,6 +261,24 @@
       "at": [
         9.0714,
         -79.3835
+      ]
+    },
+    "ABR": {
+      "name": "Albrook terminal",
+      "icon": "🚉",
+      "blurb": "Panama City's main bus terminal.",
+      "at": [
+        8.9733,
+        -79.55
+      ]
+    },
+    "END": {
+      "name": "End of the World Train",
+      "icon": "🚂",
+      "blurb": "A steam railway near Ushuaia that once carried prisoners to cut wood.",
+      "at": [
+        -54.8383,
+        -68.4867
       ]
     },
     "TDF": {
@@ -173,6 +308,24 @@
         -68.4
       ]
     },
+    "PRI": {
+      "name": "Prison museum",
+      "icon": "🏛️",
+      "blurb": "Ushuaia's old prison, now a museum of the southernmost town's past.",
+      "at": [
+        -54.8094,
+        -68.2964
+      ]
+    },
+    "PEN": {
+      "name": "Penguin colony at Martillo",
+      "icon": "🐾",
+      "blurb": "An island in the Beagle Channel where Magellanic and gentoo penguins nest.",
+      "at": [
+        -54.91,
+        -67.39
+      ]
+    },
     "LAG": {
       "name": "Laguna Esmeralda",
       "icon": "💧",
@@ -199,6 +352,50 @@
         -54.8433,
         -68.2958
       ]
+    },
+    "USP": {
+      "name": "Ushuaia port",
+      "icon": "⚓",
+      "blurb": "Ushuaia's harbour, the end of the road and the gateway to Antarctica.",
+      "at": [
+        -54.81,
+        -68.3
+      ]
+    },
+    "$ALC": {
+      "name": "Alaska Highway",
+      "icon": "🚗",
+      "blurb": "The highway built in 1942 through the wilds of the Yukon and Canada."
+    },
+    "$BCC": {
+      "name": "Through British Columbia",
+      "icon": "🚆",
+      "blurb": "The road south through British Columbia's forests and mountains."
+    },
+    "$CEN": {
+      "name": "Central American border crossings",
+      "icon": "⛴️",
+      "blurb": "The chain of border posts through Central America's small countries."
+    },
+    "$DAR": {
+      "name": "Darién Gap by sailboat via San Blas",
+      "icon": "⛴️",
+      "blurb": "The roadless jungle between Panama and Colombia, crossed by sailing through the San Blas islands."
+    },
+    "$RUT": {
+      "name": "Ruta 40 through Patagonia",
+      "icon": "🚆",
+      "blurb": "Argentina's long road down the Andes through Patagonia."
+    },
+    "$FLY": {
+      "name": "Flight via Houston",
+      "icon": "✈️",
+      "blurb": "A flight via Houston."
+    },
+    "$BOG": {
+      "name": "Flight via Bogotá and Buenos Aires",
+      "icon": "✈️",
+      "blurb": "Flights via Bogotá and Buenos Aires."
     }
   }
 }

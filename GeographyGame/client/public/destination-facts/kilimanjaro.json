@@ -1,5 +1,458 @@
 {
   "deck": "kilimanjaro",
   "title": "Kilimanjaro (Machame)",
-  "tiles": {}
+  "tiles": {
+    "MAC": {
+      "name": "Machame Gate",
+      "icon": "🎒",
+      "blurb": "The start of the Machame route, the 'Whiskey route', in the rainforest on the mountain's south side.",
+      "at": [
+        -3.1747,
+        37.2442
+      ]
+    },
+    "LEM": {
+      "name": "Londorossi Gate (Lemosho)",
+      "icon": "🎒",
+      "blurb": "The western gate where the long Lemosho route begins.",
+      "at": [
+        -3.05,
+        37.1
+      ]
+    },
+    "MAR": {
+      "name": "Marangu Gate",
+      "icon": "🎒",
+      "blurb": "The gate of the Marangu route, the only one with huts to sleep in.",
+      "at": [
+        -3.2367,
+        37.5233
+      ]
+    },
+    "RON": {
+      "name": "Rongai Gate",
+      "icon": "🎒",
+      "blurb": "The gate of the Rongai route, near the Kenyan border on the mountain's dry north side.",
+      "at": [
+        -3.015,
+        37.495
+      ]
+    },
+    "UMB": {
+      "name": "Umbwe Gate",
+      "icon": "🎒",
+      "blurb": "The gate of the Umbwe route, the steepest and most direct.",
+      "at": [
+        -3.2,
+        37.3
+      ]
+    },
+    "MOS": {
+      "name": "Moshi briefing",
+      "icon": "🎒",
+      "blurb": "The town at Kilimanjaro's foot where climbers meet their guides before the climb.",
+      "at": [
+        -3.3349,
+        37.3404
+      ]
+    },
+    "RAI": {
+      "name": "Montane rainforest",
+      "icon": "🥾",
+      "blurb": "The dense, wet forest on the lower slopes, hung with moss.",
+      "at": [
+        -3.15,
+        37.25
+      ]
+    },
+    "COL": {
+      "name": "Colobus monkeys",
+      "icon": "🥾",
+      "blurb": "Black-and-white colobus monkeys that leap through the forest canopy.",
+      "at": [
+        -3.14,
+        37.25
+      ]
+    },
+    "MCC": {
+      "name": "Machame Camp",
+      "icon": "⛺",
+      "blurb": "The first camp on the Machame route, at the edge of the rainforest.",
+      "at": [
+        -3.1167,
+        37.2667
+      ]
+    },
+    "MTI": {
+      "name": "Mti Mkubwa",
+      "icon": "⛺",
+      "blurb": "'Big tree' camp, the first night on the Lemosho route.",
+      "at": [
+        -3.05,
+        37.14
+      ]
+    },
+    "MAN": {
+      "name": "Mandara Huts",
+      "icon": "🛖",
+      "blurb": "A cluster of A-frame huts in the forest, the first stop on the Marangu route.",
+      "at": [
+        -3.2053,
+        37.5
+      ]
+    },
+    "MAU": {
+      "name": "Maundi Crater",
+      "icon": "🌋",
+      "blurb": "A small crater near Mandara with views over the plains.",
+      "at": [
+        -3.2,
+        37.51
+      ]
+    },
+    "SIM": {
+      "name": "Simba Camp",
+      "icon": "⛺",
+      "blurb": "The first camp on the Rongai route.",
+      "at": [
+        -3.03,
+        37.48
+      ]
+    },
+    "UMC": {
+      "name": "Umbwe Cave Camp",
+      "icon": "⛺",
+      "blurb": "A camp on the steep Umbwe ridge, sheltered by a rock overhang.",
+      "at": [
+        -3.15,
+        37.3
+      ]
+    },
+    "HEA": {
+      "name": "Giant heather",
+      "icon": "🥾",
+      "blurb": "Heather that grows into trees on the moorland above the forest.",
+      "at": [
+        -3.1,
+        37.28
+      ]
+    },
+    "SHI": {
+      "name": "Shira Plateau",
+      "icon": "🥾",
+      "blurb": "A high plateau left by the collapse of the mountain's oldest volcano.",
+      "at": [
+        -3.0333,
+        37.2333
+      ]
+    },
+    "SHC": {
+      "name": "Shira Camp",
+      "icon": "⛺",
+      "blurb": "A camp on the Shira Plateau with views of the glaciers of Kibo.",
+      "at": [
+        -3.0833,
+        37.2667
+      ]
+    },
+    "SHR": {
+      "name": "Shira 2 Camp",
+      "icon": "⛺",
+      "blurb": "A camp on the eastern edge of the Shira Plateau, on the Lemosho route.",
+      "at": [
+        -3.05,
+        37.28
+      ]
+    },
+    "HOR": {
+      "name": "Horombo Huts",
+      "icon": "🛖",
+      "blurb": "Huts on the moorland of the Marangu route, where climbers rest to acclimatise.",
+      "at": [
+        -3.1222,
+        37.4486
+      ]
+    },
+    "ZEB": {
+      "name": "Zebra Rocks",
+      "icon": "🥾",
+      "blurb": "Rocks striped black and white by water running over their face.",
+      "at": [
+        -3.11,
+        37.45
+      ]
+    },
+    "KIK": {
+      "name": "Kikelewa Caves",
+      "icon": "⛺",
+      "blurb": "A camp near caves on the Rongai route.",
+      "at": [
+        -3.05,
+        37.45
+      ]
+    },
+    "MAW": {
+      "name": "Mawenzi Tarn",
+      "icon": "💧",
+      "blurb": "A camp beside a small lake under the jagged peaks of Mawenzi.",
+      "at": [
+        -3.0833,
+        37.4667
+      ]
+    },
+    "LAV": {
+      "name": "Lava Tower",
+      "icon": "🌋",
+      "blurb": "A 90-metre volcanic plug at 4,600 metres, climbed to help acclimatise.",
+      "at": [
+        -3.075,
+        37.3167
+      ]
+    },
+    "ALP": {
+      "name": "Alpine desert",
+      "icon": "🏜️",
+      "blurb": "The barren, stony zone above 4,000 metres where little grows.",
+      "at": [
+        -3.08,
+        37.33
+      ]
+    },
+    "GRO": {
+      "name": "Giant groundsels",
+      "icon": "🥾",
+      "blurb": "Giant groundsels, tree-like plants found only on East Africa's high mountains.",
+      "at": [
+        -3.09,
+        37.32
+      ]
+    },
+    "BAR": {
+      "name": "Barranco Camp",
+      "icon": "⛺",
+      "blurb": "A camp in a deep valley at the foot of the Barranco Wall.",
+      "at": [
+        -3.0917,
+        37.335
+      ]
+    },
+    "BWA": {
+      "name": "Barranco Wall",
+      "icon": "🏔️",
+      "blurb": "A 250-metre rock wall climbed with hands and feet, the route's most famous scramble.",
+      "at": [
+        -3.09,
+        37.34
+      ]
+    },
+    "KIS": {
+      "name": "Kissing Rock",
+      "icon": "🥾",
+      "blurb": "A narrow ledge on the Barranco Wall where climbers hug the rock to pass.",
+      "at": [
+        -3.088,
+        37.342
+      ]
+    },
+    "KAR": {
+      "name": "Karanga Valley",
+      "icon": "🏞️",
+      "blurb": "The last water point on the southern circuit, in a valley below the glaciers.",
+      "at": [
+        -3.09,
+        37.36
+      ]
+    },
+    "KAC": {
+      "name": "Karanga Camp",
+      "icon": "⛺",
+      "blurb": "A camp on a ridge above the Karanga Valley.",
+      "at": [
+        -3.095,
+        37.37
+      ]
+    },
+    "SAD": {
+      "name": "The Saddle",
+      "icon": "🥾",
+      "blurb": "A wide alpine desert between the peaks of Kibo and Mawenzi.",
+      "at": [
+        -3.0833,
+        37.4167
+      ]
+    },
+    "BAF": {
+      "name": "Barafu Camp",
+      "icon": "⛺",
+      "blurb": "The high camp at 4,600 metres on a stony ridge, where the summit night begins.",
+      "at": [
+        -3.095,
+        37.385
+      ]
+    },
+    "KIB": {
+      "name": "Kibo Hut",
+      "icon": "🛖",
+      "blurb": "The stone hut at 4,700 metres on the Marangu route, the base for the summit climb.",
+      "at": [
+        -3.0636,
+        37.38
+      ]
+    },
+    "SCH": {
+      "name": "School Hut",
+      "icon": "🛖",
+      "blurb": "A high camp on the northern circuit used for the Rongai summit climb.",
+      "at": [
+        -3.05,
+        37.37
+      ]
+    },
+    "CRA": {
+      "name": "Crater Camp",
+      "icon": "🌋",
+      "blurb": "A camp inside the summit crater near the glaciers, the highest on the mountain.",
+      "at": [
+        -3.07,
+        37.35
+      ]
+    },
+    "ACC": {
+      "name": "Acclimatization walk",
+      "icon": "🥾",
+      "blurb": "A climb high and a return to sleep low, helping the body adjust to thin air.",
+      "at": [
+        -3.09,
+        37.33
+      ]
+    },
+    "MID": {
+      "name": "Midnight start",
+      "icon": "🥾",
+      "blurb": "Climbers set off for the summit around midnight, in the cold and by headlamp.",
+      "at": [
+        -3.09,
+        37.38
+      ]
+    },
+    "GIL": {
+      "name": "Gilman's Point",
+      "icon": "🥾",
+      "blurb": "A point on the crater rim at 5,685 metres, reached from the Marangu route.",
+      "at": [
+        -3.07,
+        37.365
+      ]
+    },
+    "STE": {
+      "name": "Stella Point",
+      "icon": "🥾",
+      "blurb": "A point on the crater rim at 5,756 metres, an hour from the summit.",
+      "at": [
+        -3.075,
+        37.36
+      ]
+    },
+    "SUN": {
+      "name": "Sunrise over Mawenzi",
+      "icon": "🌄",
+      "blurb": "The sun rising behind the jagged peak of Mawenzi during the summit climb.",
+      "at": [
+        -3.075,
+        37.355
+      ]
+    },
+    "GLA": {
+      "name": "Southern icefields",
+      "icon": "🧊",
+      "blurb": "The shrinking walls of ice on the crater's southern rim.",
+      "at": [
+        -3.08,
+        37.35
+      ]
+    },
+    "UHU": {
+      "name": "Uhuru Peak",
+      "icon": "🏔️",
+      "blurb": "The summit of Africa at 5,895 metres, marked by a famous wooden sign.",
+      "at": [
+        -3.0758,
+        37.3533
+      ]
+    },
+    "ASH": {
+      "name": "Ash Pit",
+      "icon": "🥾",
+      "blurb": "A 120-metre-deep pit in the inner crater, still giving off sulphur.",
+      "at": [
+        -3.07,
+        37.352
+      ]
+    },
+    "REU": {
+      "name": "Reusch Crater",
+      "icon": "🌋",
+      "blurb": "The inner crater of Kibo, named for a missionary who explored it.",
+      "at": [
+        -3.068,
+        37.35
+      ]
+    },
+    "MWE": {
+      "name": "Mweka Camp",
+      "icon": "⛺",
+      "blurb": "The forest camp where climbers sleep on the way down.",
+      "at": [
+        -3.15,
+        37.35
+      ]
+    },
+    "MIL": {
+      "name": "Millennium Camp",
+      "icon": "⛺",
+      "blurb": "A camp on the descent route below Barafu.",
+      "at": [
+        -3.1167,
+        37.35
+      ]
+    },
+    "MWG": {
+      "name": "Mweka Gate certificate",
+      "icon": "🏁",
+      "blurb": "The gate at the end of the descent where climbers receive their summit certificates.",
+      "at": [
+        -3.2083,
+        37.3667
+      ]
+    },
+    "MAG": {
+      "name": "Marangu Gate descent",
+      "icon": "🏁",
+      "blurb": "The way down the Marangu route back through the forest to the gate.",
+      "at": [
+        -3.2367,
+        37.5233
+      ]
+    },
+    "$POR": {
+      "name": "Porter team",
+      "icon": "⛴️",
+      "blurb": "The porters who carry tents, food and gear up the mountain, often singing as they go."
+    },
+    "$CHF": {
+      "name": "Cook and the mess tent",
+      "icon": "⛺",
+      "blurb": "The mountain cook who serves hot meals in a mess tent at every camp."
+    },
+    "$JEE": {
+      "name": "Park jeep to the gate",
+      "icon": "🥾",
+      "blurb": "The park jeep that drives climbers between the town and the gates."
+    },
+    "$RES": {
+      "name": "Rescue stretcher down",
+      "icon": "🥾",
+      "blurb": "The stretcher that carries sick climbers down to lower ground fast."
+    }
+  }
 }

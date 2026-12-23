@@ -2,6 +2,159 @@
   "deck": "westernparks",
   "title": "Western National Parks",
   "tiles": {
+    "TUN": {
+      "name": "Tunnel View",
+      "icon": "🌄",
+      "blurb": "The classic first view of Yosemite Valley, with El Capitan, Half Dome and Bridalveil Fall.",
+      "at": [
+        37.7156,
+        -119.6772
+      ]
+    },
+    "ELC": {
+      "name": "El Capitan",
+      "icon": "📍",
+      "blurb": "A 3,000-foot granite wall in Yosemite, the world's most famous big-wall climb.",
+      "at": [
+        37.734,
+        -119.6378
+      ]
+    },
+    "HAL": {
+      "name": "Half Dome",
+      "icon": "🗺️",
+      "blurb": "Yosemite's sheer granite dome, climbed by cables on its back side.",
+      "at": [
+        37.7459,
+        -119.5332
+      ]
+    },
+    "YOS": {
+      "name": "Yosemite Falls",
+      "icon": "💦",
+      "blurb": "One of the tallest waterfalls in North America, at 2,425 feet.",
+      "at": [
+        37.7566,
+        -119.5969
+      ]
+    },
+    "MIS": {
+      "name": "Mist Trail",
+      "icon": "🗺️",
+      "blurb": "A steep granite stairway beside Vernal Fall, drenched in spray in spring.",
+      "at": [
+        37.727,
+        -119.546
+      ]
+    },
+    "GLA": {
+      "name": "Glacier Point sunset",
+      "icon": "🧊",
+      "blurb": "A viewpoint 3,200 feet above Yosemite Valley, best at sunset.",
+      "at": [
+        37.7308,
+        -119.5739
+      ]
+    },
+    "MAR": {
+      "name": "Mariposa Grove sequoias",
+      "icon": "🌲",
+      "blurb": "A grove of more than 500 giant sequoias in Yosemite.",
+      "at": [
+        37.5139,
+        -119.6
+      ]
+    },
+    "TUO": {
+      "name": "Tuolumne Meadows",
+      "icon": "🗺️",
+      "blurb": "A wide subalpine meadow in Yosemite's high country.",
+      "at": [
+        37.8735,
+        -119.358
+      ]
+    },
+    "SFO": {
+      "name": "San Francisco Airport",
+      "icon": "✈️",
+      "blurb": "San Francisco's international airport.",
+      "at": [
+        37.6213,
+        -122.379
+      ]
+    },
+    "MER": {
+      "name": "Merced Station",
+      "icon": "🚉",
+      "blurb": "The Amtrak station where buses leave for Yosemite.",
+      "at": [
+        37.3022,
+        -120.483
+      ]
+    },
+    "ANG": {
+      "name": "Angels Landing",
+      "icon": "🗺️",
+      "blurb": "A narrow sandstone fin in Zion climbed with chains, with drops on both sides.",
+      "at": [
+        37.2694,
+        -112.9481
+      ]
+    },
+    "NAR": {
+      "name": "The Narrows",
+      "icon": "🗺️",
+      "blurb": "A hike up the Virgin River through a slot canyon in Zion, wading most of the way.",
+      "at": [
+        37.31,
+        -112.945
+      ]
+    },
+    "EME": {
+      "name": "Emerald Pools",
+      "icon": "📍",
+      "blurb": "Pools and waterfalls on terraces in Zion Canyon.",
+      "at": [
+        37.257,
+        -112.96
+      ]
+    },
+    "RIV": {
+      "name": "Riverside Walk",
+      "icon": "🏞️",
+      "blurb": "A paved walk along the river at the end of Zion Canyon.",
+      "at": [
+        37.285,
+        -112.947
+      ]
+    },
+    "CAN": {
+      "name": "Canyon Overlook",
+      "icon": "🏞️",
+      "blurb": "A short trail in Zion to a view down the canyon.",
+      "at": [
+        37.2133,
+        -112.9408
+      ]
+    },
+    "BRY": {
+      "name": "Bryce Canyon hoodoos",
+      "icon": "🏞️",
+      "blurb": "An amphitheatre of orange rock spires called hoodoos.",
+      "at": [
+        37.593,
+        -112.1871
+      ]
+    },
+    "SUN": {
+      "name": "Sunrise Point",
+      "icon": "🌄",
+      "blurb": "A viewpoint over Bryce Amphitheater, glowing at dawn.",
+      "at": [
+        37.6283,
+        -112.163
+      ]
+    },
     "ARC": {
       "name": "Arches",
       "icon": "🗺️",
@@ -20,6 +173,15 @@
         -111.3743
       ]
     },
+    "HOR": {
+      "name": "Horseshoe Bend",
+      "icon": "🐎",
+      "blurb": "A horseshoe-shaped bend of the Colorado River 1,000 feet below a cliff.",
+      "at": [
+        36.8791,
+        -111.5103
+      ]
+    },
     "LAS": {
       "name": "Las Vegas Airport",
       "icon": "✈️",
@@ -27,6 +189,69 @@
       "at": [
         36.084,
         -115.1537
+      ]
+    },
+    "MAT": {
+      "name": "Mather Point",
+      "icon": "📍",
+      "blurb": "The Grand Canyon viewpoint most visitors see first.",
+      "at": [
+        36.0617,
+        -112.1077
+      ]
+    },
+    "DES": {
+      "name": "Desert View Watchtower",
+      "icon": "🏜️",
+      "blurb": "A stone watchtower designed by Mary Colter at the Grand Canyon's eastern end.",
+      "at": [
+        36.0442,
+        -111.8261
+      ]
+    },
+    "HER": {
+      "name": "Hermit Road",
+      "icon": "🚗",
+      "blurb": "A road of viewpoints along the South Rim.",
+      "at": [
+        36.07,
+        -112.18
+      ]
+    },
+    "BAT": {
+      "name": "Bright Angel Trail",
+      "icon": "🗺️",
+      "blurb": "The South Rim's most famous trail into the canyon.",
+      "at": [
+        36.0578,
+        -112.1436
+      ]
+    },
+    "NRI": {
+      "name": "North Rim",
+      "icon": "🗺️",
+      "blurb": "The quieter, higher, forested side of the Grand Canyon.",
+      "at": [
+        36.1977,
+        -112.0522
+      ]
+    },
+    "SKY": {
+      "name": "Skywalk",
+      "icon": "📍",
+      "blurb": "A glass walkway out over the canyon on the Hualapai reservation.",
+      "at": [
+        36.0119,
+        -113.8108
+      ]
+    },
+    "MUL": {
+      "name": "Mule ride",
+      "icon": "🫏",
+      "blurb": "A mule ride along the rim or down into the Grand Canyon.",
+      "at": [
+        36.0578,
+        -112.1436
       ]
     },
     "MON": {
@@ -38,6 +263,69 @@
         -110.0985
       ]
     },
+    "FLG": {
+      "name": "Flagstaff",
+      "icon": "🚉",
+      "blurb": "An Arizona mountain town and the gateway to the Grand Canyon.",
+      "at": [
+        35.1983,
+        -111.6513
+      ]
+    },
+    "OLD": {
+      "name": "Old Faithful",
+      "icon": "🏘️",
+      "blurb": "Yellowstone's famous geyser, which erupts roughly every 90 minutes.",
+      "at": [
+        44.4605,
+        -110.8281
+      ]
+    },
+    "GPS": {
+      "name": "Grand Prismatic Spring",
+      "icon": "📍",
+      "blurb": "The largest hot spring in the United States, ringed with rainbow colours.",
+      "at": [
+        44.5251,
+        -110.8382
+      ]
+    },
+    "GCY": {
+      "name": "Grand Canyon of the Yellowstone",
+      "icon": "🏞️",
+      "blurb": "A yellow-walled canyon in Yellowstone with two big waterfalls.",
+      "at": [
+        44.72,
+        -110.48
+      ]
+    },
+    "MAM": {
+      "name": "Mammoth Hot Springs",
+      "icon": "♨️",
+      "blurb": "Terraces of white travertine built by hot springs.",
+      "at": [
+        44.969,
+        -110.703
+      ]
+    },
+    "LAM": {
+      "name": "Lamar Valley wolves",
+      "icon": "🏞️",
+      "blurb": "A valley in Yellowstone where wolves are often seen at dawn.",
+      "at": [
+        44.897,
+        -110.22
+      ]
+    },
+    "HAY": {
+      "name": "Hayden Valley bison",
+      "icon": "🏞️",
+      "blurb": "A broad valley where Yellowstone's bison herds roam.",
+      "at": [
+        44.65,
+        -110.45
+      ]
+    },
     "TET": {
       "name": "Grand Teton",
       "icon": "🗺️",
@@ -46,6 +334,54 @@
         43.7904,
         -110.6818
       ]
+    },
+    "JAC": {
+      "name": "Jackson Hole",
+      "icon": "📍",
+      "blurb": "A valley town under the Grand Tetons, with elk-antler arches on its square.",
+      "at": [
+        43.4799,
+        -110.7624
+      ]
+    },
+    "JAH": {
+      "name": "Jackson Hole Airport",
+      "icon": "✈️",
+      "blurb": "The airport inside Grand Teton National Park.",
+      "at": [
+        43.6073,
+        -110.7377
+      ]
+    },
+    "$DRV": {
+      "name": "Tioga Pass road trip",
+      "icon": "🚗",
+      "blurb": "The high road over Yosemite's Tioga Pass."
+    },
+    "$VEG": {
+      "name": "Las Vegas Strip stopover",
+      "icon": "🚆",
+      "blurb": "A night on the Las Vegas Strip between parks."
+    },
+    "$SCE": {
+      "name": "Scenic Byway 12",
+      "icon": "🚆",
+      "blurb": "A Utah road past canyons and cliffs between Bryce and Capitol Reef."
+    },
+    "$MOA": {
+      "name": "Moab stopover",
+      "icon": "🚆",
+      "blurb": "A stop in Moab, near Arches and Canyonlands."
+    },
+    "$SLC": {
+      "name": "Salt Lake City stopover",
+      "icon": "💧",
+      "blurb": "A stop in Salt Lake City."
+    },
+    "$RVR": {
+      "name": "RV rental",
+      "icon": "🚆",
+      "blurb": "A motorhome rented for the trip between parks."
     }
   }
 }

@@ -1,5 +1,436 @@
 {
   "deck": "kumanokodo",
   "title": "Kumano Kodo",
-  "tiles": {}
+  "tiles": {
+    "TAN": {
+      "name": "Tanabe",
+      "icon": "🎒",
+      "blurb": "The coastal city where the Nakahechi pilgrimage route sets off inland.",
+      "at": [
+        33.7276,
+        135.3772
+      ]
+    },
+    "TAK": {
+      "name": "Takijiri-oji",
+      "icon": "🎒",
+      "blurb": "The shrine marking the entrance to the sacred Kumano mountains, the start of the Nakahechi trail.",
+      "at": [
+        33.7883,
+        135.5194
+      ]
+    },
+    "KOY": {
+      "name": "Kōya-san",
+      "icon": "🎒",
+      "blurb": "A mountaintop temple town, the centre of Shingon Buddhism, at the start of the Kohechi route.",
+      "at": [
+        34.213,
+        135.586
+      ]
+    },
+    "OKU": {
+      "name": "Okunoin cemetery",
+      "icon": "🥾",
+      "blurb": "Japan's largest cemetery, with over 200,000 graves under giant cedars on Kōya-san.",
+      "at": [
+        34.2196,
+        135.6025
+      ]
+    },
+    "SHU": {
+      "name": "Shukubo temple stay",
+      "icon": "🛕",
+      "blurb": "A night in a Kōya-san temple, with vegetarian monks' food and morning prayers.",
+      "at": [
+        34.213,
+        135.585
+      ]
+    },
+    "TCI": {
+      "name": "Tanabe izakaya alley",
+      "icon": "🥾",
+      "blurb": "A lane of small bars in Tanabe where pilgrims share local food and sake.",
+      "at": [
+        33.73,
+        135.378
+      ]
+    },
+    "TAI": {
+      "name": "Tainai-kuguri rock",
+      "icon": "🥾",
+      "blurb": "A narrow cave behind Takijiri-oji that pilgrims squeeze through as a rebirth.",
+      "at": [
+        33.789,
+        135.52
+      ]
+    },
+    "TKH": {
+      "name": "Takahara",
+      "icon": "⛺",
+      "blurb": "A hilltop village known as the 'village in the clouds', with terraced fields.",
+      "at": [
+        33.79,
+        135.53
+      ]
+    },
+    "TKK": {
+      "name": "Takahara Kumano-jinja",
+      "icon": "🥾",
+      "blurb": "A small shrine in Takahara, among the oldest buildings on the route.",
+      "at": [
+        33.791,
+        135.531
+      ]
+    },
+    "KIR": {
+      "name": "Kirime-oji",
+      "icon": "🥾",
+      "blurb": "A roadside shrine where travellers once worshipped with their straw sandals on the way to Kumano.",
+      "at": [
+        33.6,
+        135.4
+      ]
+    },
+    "OMA": {
+      "name": "Omata",
+      "icon": "🥾",
+      "blurb": "A remote mountain settlement on the Kohechi route.",
+      "at": [
+        34.03,
+        135.63
+      ]
+    },
+    "MIU": {
+      "name": "Miura-guchi (Kohechi)",
+      "icon": "⛺",
+      "blurb": "A high pass on the Kohechi, the old route from Kōya-san to Hongū.",
+      "at": [
+        34,
+        135.65
+      ]
+    },
+    "OBA": {
+      "name": "Obako-toge pass (Kohechi)",
+      "icon": "🏔️",
+      "blurb": "The final pass of the Kohechi, with views over the Kumano mountains.",
+      "at": [
+        33.88,
+        135.72
+      ]
+    },
+    "TOT": {
+      "name": "Totsukawa onsen",
+      "icon": "♨️",
+      "blurb": "A hot-spring village in the Totsukawa valley, a rest stop on the Kohechi.",
+      "at": [
+        33.95,
+        135.79
+      ]
+    },
+    "JUJ": {
+      "name": "Jujo-oji",
+      "icon": "🥾",
+      "blurb": "A roadside shrine on the climb from Takahara.",
+      "at": [
+        33.8,
+        135.56
+      ]
+    },
+    "GYU": {
+      "name": "Gyuba-doji statue",
+      "icon": "🗿",
+      "blurb": "A small stone statue of a child on an ox, said to be the retired emperor Kazan.",
+      "at": [
+        33.81,
+        135.59
+      ]
+    },
+    "CHI": {
+      "name": "Chikatsuyu",
+      "icon": "⛺",
+      "blurb": "A village in a river valley, the usual first night on the Nakahechi.",
+      "at": [
+        33.82,
+        135.6
+      ]
+    },
+    "TSU": {
+      "name": "Tsugizakura-oji cedars",
+      "icon": "🥾",
+      "blurb": "Giant cedars beside a small shrine, some said to be over 800 years old.",
+      "at": [
+        33.83,
+        135.64
+      ]
+    },
+    "NOJ": {
+      "name": "Nonaka spring",
+      "icon": "🥾",
+      "blurb": "A sacred spring whose water is said to have been used by emperors.",
+      "at": [
+        33.83,
+        135.65
+      ]
+    },
+    "MIN": {
+      "name": "Minshuku dinner",
+      "icon": "🍽️",
+      "blurb": "A family guesthouse dinner of local fish, vegetables and rice."
+    },
+    "HOS": {
+      "name": "Hosshinmon-oji",
+      "icon": "🥾",
+      "blurb": "The 'gate of awakening', the entrance to the sacred precinct of Hongū.",
+      "at": [
+        33.825,
+        135.75
+      ]
+    },
+    "FUS": {
+      "name": "Fushiogami-oji",
+      "icon": "🥾",
+      "blurb": "The shrine where pilgrims got their first view of Hongū and bowed to the ground.",
+      "at": [
+        33.835,
+        135.765
+      ]
+    },
+    "HON": {
+      "name": "Kumano Hongū Taisha",
+      "icon": "⛩️",
+      "blurb": "The head shrine of the Kumano faith, rebuilt on higher ground after an 1889 flood.",
+      "at": [
+        33.84,
+        135.7733
+      ]
+    },
+    "OYU": {
+      "name": "Ōyunohara giant torii",
+      "icon": "⛩️",
+      "blurb": "The original shrine site on a river island, marked by the world's largest torii gate.",
+      "at": [
+        33.835,
+        135.775
+      ]
+    },
+    "KAM": {
+      "name": "Kumano Hongū Heritage Center",
+      "icon": "🥾",
+      "blurb": "A museum in Hongū about the pilgrimage and the Kumano faith.",
+      "at": [
+        33.839,
+        135.774
+      ]
+    },
+    "KUM": {
+      "name": "Hongū village",
+      "icon": "🏘️",
+      "blurb": "The small village around the grand shrine of Hongū.",
+      "at": [
+        33.838,
+        135.773
+      ]
+    },
+    "YUN": {
+      "name": "Yunomine onsen",
+      "icon": "♨️",
+      "blurb": "One of Japan's oldest hot-spring villages, used for purification before visiting the shrine.",
+      "at": [
+        33.815,
+        135.765
+      ]
+    },
+    "TSB": {
+      "name": "Tsuboyu bath",
+      "icon": "♨️",
+      "blurb": "A tiny bathhouse in a stream, the only World Heritage hot spring that can be bathed in.",
+      "at": [
+        33.815,
+        135.766
+      ]
+    },
+    "KAW": {
+      "name": "Kawayu onsen",
+      "icon": "♨️",
+      "blurb": "A riverside hot spring where guests dig their own bath in the gravel.",
+      "at": [
+        33.8,
+        135.77
+      ]
+    },
+    "SEN": {
+      "name": "Sennin-buro river bath",
+      "icon": "♨️",
+      "blurb": "A huge bath dug into the river at Kawayu each winter.",
+      "at": [
+        33.801,
+        135.771
+      ]
+    },
+    "WAT": {
+      "name": "Watarase onsen",
+      "icon": "♨️",
+      "blurb": "A riverside onsen known for its large outdoor bath.",
+      "at": [
+        33.83,
+        135.78
+      ]
+    },
+    "DAI": {
+      "name": "Dainichi-goe",
+      "icon": "🥾",
+      "blurb": "A mountain trail from Hongū over to the Yunomine hot springs.",
+      "at": [
+        33.825,
+        135.77
+      ]
+    },
+    "UKE": {
+      "name": "Ukegawa",
+      "icon": "🥾",
+      "blurb": "A village by the Akagi river where some pilgrims stop for the night.",
+      "at": [
+        33.79,
+        135.81
+      ]
+    },
+    "KOG": {
+      "name": "Kogumotori-goe",
+      "icon": "🥾",
+      "blurb": "The trail over the forested mountains from Hongū to Koguchi.",
+      "at": [
+        33.8,
+        135.84
+      ]
+    },
+    "HYA": {
+      "name": "Hyakken-gura lookout",
+      "icon": "🌄",
+      "blurb": "A lookout over row upon row of mountains on the Kogumotori-goe.",
+      "at": [
+        33.79,
+        135.83
+      ]
+    },
+    "KOT": {
+      "name": "Koguchi",
+      "icon": "⛺",
+      "blurb": "A riverside hamlet between the two hardest days of the trail.",
+      "at": [
+        33.76,
+        135.87
+      ]
+    },
+    "OGU": {
+      "name": "Ogumotori-goe",
+      "icon": "🥾",
+      "blurb": "The 'climb above the clouds', the steepest and hardest stretch of the Nakahechi.",
+      "at": [
+        33.7,
+        135.89
+      ]
+    },
+    "ECH": {
+      "name": "Echizen-toge pass",
+      "icon": "🏔️",
+      "blurb": "A pass on the Ogumotori-goe climb.",
+      "at": [
+        33.72,
+        135.88
+      ]
+    },
+    "FUN": {
+      "name": "Funami-chaya teahouse ruins",
+      "icon": "🏛️",
+      "blurb": "The site of an old teahouse with a view to the Pacific.",
+      "at": [
+        33.69,
+        135.89
+      ]
+    },
+    "NAC": {
+      "name": "Kumano Nachi Taisha",
+      "icon": "⛩️",
+      "blurb": "A grand shrine on a mountainside above Japan's tallest waterfall.",
+      "at": [
+        33.6683,
+        135.8903
+      ]
+    },
+    "SEI": {
+      "name": "Seiganto-ji pagoda",
+      "icon": "🛕",
+      "blurb": "A three-storey red pagoda framed against Nachi Falls.",
+      "at": [
+        33.668,
+        135.889
+      ]
+    },
+    "NFA": {
+      "name": "Nachi Falls",
+      "icon": "🏁",
+      "blurb": "Japan's tallest single-drop waterfall at 133 metres, worshipped as a god.",
+      "at": [
+        33.675,
+        135.8875
+      ]
+    },
+    "DSS": {
+      "name": "Daimon-zaka stone steps",
+      "icon": "🥾",
+      "blurb": "A mossy stone staircase through cedars up to Nachi Taisha.",
+      "at": [
+        33.662,
+        135.893
+      ]
+    },
+    "HAY": {
+      "name": "Kumano Hayatama Taisha",
+      "icon": "🏁",
+      "blurb": "The grand shrine at the mouth of the Kumano River in Shingū.",
+      "at": [
+        33.7311,
+        135.985
+      ]
+    },
+    "KAT": {
+      "name": "Katsuura tuna market",
+      "icon": "🛍️",
+      "blurb": "A fishing port known for its fresh tuna auctions.",
+      "at": [
+        33.6267,
+        135.9417
+      ]
+    },
+    "SHI": {
+      "name": "Shingu Kamikura shrine",
+      "icon": "⛩️",
+      "blurb": "A shrine on a cliff in Shingū, reached by 538 steep stone steps.",
+      "at": [
+        33.729,
+        135.993
+      ]
+    },
+    "$BUS": {
+      "name": "Ryujin bus",
+      "icon": "🚌",
+      "blurb": "The mountain bus that links the trailheads and hot-spring villages."
+    },
+    "$BOT": {
+      "name": "Kumano River boat",
+      "icon": "⛴️",
+      "blurb": "A traditional boat down the Kumano River, a World Heritage route itself."
+    },
+    "$BAG": {
+      "name": "Luggage transfer",
+      "icon": "🥾",
+      "blurb": "The service that carries luggage ahead to the next inn."
+    },
+    "$TRN": {
+      "name": "Kuroshio express",
+      "icon": "🚂",
+      "blurb": "The limited express train along the Kii Peninsula coast."
+    }
+  }
 }

@@ -1,5 +1,404 @@
 {
   "deck": "rimtorim",
   "title": "Grand Canyon Rim to Rim",
-  "tiles": {}
+  "tiles": {
+    "NKT": {
+      "name": "North Kaibab trailhead",
+      "icon": "🎒",
+      "blurb": "The start of the only maintained trail into the canyon from the North Rim, high in pine and aspen forest.",
+      "at": [
+        36.217,
+        -112.057
+      ]
+    },
+    "GCL": {
+      "name": "Grand Canyon Lodge",
+      "icon": "🏞️",
+      "blurb": "A 1920s stone-and-timber lodge perched on the North Rim's edge.",
+      "at": [
+        36.1977,
+        -112.0522
+      ]
+    },
+    "BAN": {
+      "name": "Bright Angel Point",
+      "icon": "🥾",
+      "blurb": "A narrow paved spur behind the North Rim lodge with sweeping canyon views.",
+      "at": [
+        36.1956,
+        -112.0514
+      ]
+    },
+    "IMP": {
+      "name": "Point Imperial",
+      "icon": "🥾",
+      "blurb": "The highest viewpoint on the North Rim, looking out to the Painted Desert.",
+      "at": [
+        36.2786,
+        -111.9767
+      ]
+    },
+    "CAP": {
+      "name": "Cape Royal",
+      "icon": "🥾",
+      "blurb": "A North Rim viewpoint with a natural arch, Angels Window, framing the Colorado River.",
+      "at": [
+        36.12,
+        -111.95
+      ]
+    },
+    "UNS": {
+      "name": "Uncle Jim Trail",
+      "icon": "🥾",
+      "blurb": "A forest loop on the North Rim to a point over Roaring Springs Canyon.",
+      "at": [
+        36.208,
+        -112.06
+      ]
+    },
+    "COC": {
+      "name": "Coconino Overlook",
+      "icon": "🌄",
+      "blurb": "The first viewpoint down the North Kaibab, looking into Roaring Springs Canyon.",
+      "at": [
+        36.215,
+        -112.055
+      ]
+    },
+    "SUP": {
+      "name": "Supai Tunnel",
+      "icon": "🥾",
+      "blurb": "A short tunnel blasted through red rock on the North Kaibab, with water and toilets.",
+      "at": [
+        36.205,
+        -112.05
+      ]
+    },
+    "RED": {
+      "name": "Redwall Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge over Roaring Springs Creek beneath the towering Redwall limestone.",
+      "at": [
+        36.2,
+        -112.048
+      ]
+    },
+    "ROA": {
+      "name": "Roaring Springs",
+      "icon": "🥾",
+      "blurb": "A spring gushing from the canyon wall that supplies water to both rims.",
+      "at": [
+        36.195,
+        -112.035
+      ]
+    },
+    "MAN": {
+      "name": "Manzanita Rest Area",
+      "icon": "🥾",
+      "blurb": "A shady rest stop on the North Kaibab with a ranger station.",
+      "at": [
+        36.19,
+        -112.03
+      ]
+    },
+    "RIB": {
+      "name": "Ribbon Falls",
+      "icon": "💦",
+      "blurb": "A waterfall pouring over a moss-covered cone, a short detour off the trail.",
+      "at": [
+        36.1508,
+        -112.0144
+      ]
+    },
+    "COT": {
+      "name": "Cottonwood Campground",
+      "icon": "⛺",
+      "blurb": "A creekside camp halfway down the North Kaibab, set among cottonwood trees.",
+      "at": [
+        36.175,
+        -112.025
+      ]
+    },
+    "BOX": {
+      "name": "The Box",
+      "icon": "🥾",
+      "blurb": "A narrow gorge of dark ancient rock where the trail follows Bright Angel Creek.",
+      "at": [
+        36.12,
+        -112.09
+      ]
+    },
+    "PHA": {
+      "name": "Phantom Ranch",
+      "icon": "⛺",
+      "blurb": "The only lodging at the bottom of the canyon, a 1922 ranch of stone cabins by Bright Angel Creek.",
+      "at": [
+        36.105,
+        -112.095
+      ]
+    },
+    "BRC": {
+      "name": "Bright Angel Campground",
+      "icon": "⛺",
+      "blurb": "The campground beside Bright Angel Creek near the Colorado River.",
+      "at": [
+        36.102,
+        -112.094
+      ]
+    },
+    "CAN": {
+      "name": "Phantom Ranch canteen lemonade",
+      "icon": "🥾",
+      "blurb": "The Phantom Ranch canteen, where hikers cool off with lemonade and mail postcards carried out by mule.",
+      "at": [
+        36.1052,
+        -112.0948
+      ]
+    },
+    "STE": {
+      "name": "Steak dinner at Phantom Ranch",
+      "icon": "🍽️",
+      "blurb": "The steak dinner served at Phantom Ranch, booked months ahead.",
+      "at": [
+        36.1051,
+        -112.0946
+      ]
+    },
+    "MUL": {
+      "name": "Mule corral",
+      "icon": "🫏",
+      "blurb": "The corral where mule trains rest after carrying riders and supplies down from the rim.",
+      "at": [
+        36.1045,
+        -112.0955
+      ]
+    },
+    "BLB": {
+      "name": "Black Bridge",
+      "icon": "🌉",
+      "blurb": "The 1928 Kaibab Suspension Bridge carrying the South Kaibab trail over the Colorado.",
+      "at": [
+        36.1,
+        -112.089
+      ]
+    },
+    "SIL": {
+      "name": "Silver Bridge",
+      "icon": "🌉",
+      "blurb": "The Bright Angel suspension bridge over the Colorado, with a water pipeline under its deck.",
+      "at": [
+        36.099,
+        -112.096
+      ]
+    },
+    "COL": {
+      "name": "Colorado River beach",
+      "icon": "🏞️",
+      "blurb": "A sandy beach where hikers dip their feet in the cold green Colorado River.",
+      "at": [
+        36.1,
+        -112.092
+      ]
+    },
+    "CLR": {
+      "name": "Clear Creek Trail",
+      "icon": "🏞️",
+      "blurb": "A trail branching east from Phantom Ranch to cliffside views of the inner canyon.",
+      "at": [
+        36.11,
+        -112.085
+      ]
+    },
+    "PIP": {
+      "name": "Pipe Creek",
+      "icon": "🏞️",
+      "blurb": "A creek where the Bright Angel Trail meets the river trail, with a rest house nearby.",
+      "at": [
+        36.095,
+        -112.11
+      ]
+    },
+    "DEV": {
+      "name": "Devil's Corkscrew",
+      "icon": "🥾",
+      "blurb": "Tight switchbacks on the Bright Angel Trail down through the dark inner gorge.",
+      "at": [
+        36.09,
+        -112.12
+      ]
+    },
+    "HAV": {
+      "name": "Havasupai Gardens",
+      "icon": "⛺",
+      "blurb": "A cottonwood oasis halfway down the Bright Angel Trail, once called Indian Garden.",
+      "at": [
+        36.0786,
+        -112.1272
+      ]
+    },
+    "PLA": {
+      "name": "Plateau Point",
+      "icon": "🥾",
+      "blurb": "A flat point at the edge of the inner gorge with a straight drop to the river.",
+      "at": [
+        36.09,
+        -112.138
+      ]
+    },
+    "JAC": {
+      "name": "Jacob's Ladder",
+      "icon": "🥾",
+      "blurb": "Steep switchbacks on the Bright Angel Trail between the rest houses.",
+      "at": [
+        36.07,
+        -112.135
+      ]
+    },
+    "TIP": {
+      "name": "Tip Off",
+      "icon": "🥾",
+      "blurb": "A rest stop on the South Kaibab where the trail drops into the inner gorge.",
+      "at": [
+        36.087,
+        -112.092
+      ]
+    },
+    "SKE": {
+      "name": "Skeleton Point",
+      "icon": "🥾",
+      "blurb": "A viewpoint on the South Kaibab, the first spot to see the river from that trail.",
+      "at": [
+        36.075,
+        -112.088
+      ]
+    },
+    "OOA": {
+      "name": "Ooh Aah Point",
+      "icon": "🥾",
+      "blurb": "The first big viewpoint down the South Kaibab, named for the reaction it gets.",
+      "at": [
+        36.06,
+        -112.085
+      ]
+    },
+    "CED": {
+      "name": "Cedar Ridge",
+      "icon": "🏔️",
+      "blurb": "A ridge on the South Kaibab with a toilet and long views of the canyon.",
+      "at": [
+        36.065,
+        -112.086
+      ]
+    },
+    "THM": {
+      "name": "Three-Mile Resthouse",
+      "icon": "🥾",
+      "blurb": "A stone rest house three miles down the Bright Angel Trail, with seasonal water.",
+      "at": [
+        36.065,
+        -112.14
+      ]
+    },
+    "MLR": {
+      "name": "Mile-and-a-Half Resthouse",
+      "icon": "🥾",
+      "blurb": "The first rest house down the Bright Angel Trail, a mile and a half below the rim.",
+      "at": [
+        36.06,
+        -112.142
+      ]
+    },
+    "KOL": {
+      "name": "Kolb Studio",
+      "icon": "🥾",
+      "blurb": "A photographers' studio built on the South Rim's edge by the Kolb brothers in 1904.",
+      "at": [
+        36.0575,
+        -112.1406
+      ]
+    },
+    "HER": {
+      "name": "Hermit Road",
+      "icon": "🚗",
+      "blurb": "A South Rim road of viewpoints running west from the village, served by shuttle.",
+      "at": [
+        36.07,
+        -112.18
+      ]
+    },
+    "MAT": {
+      "name": "Mather Point",
+      "icon": "🥾",
+      "blurb": "The South Rim viewpoint most visitors see first, near the main visitor centre.",
+      "at": [
+        36.0617,
+        -112.1077
+      ]
+    },
+    "YAV": {
+      "name": "Yavapai Geology Museum",
+      "icon": "🏛️",
+      "blurb": "A South Rim museum explaining the canyon's rock layers, with big windows on the view.",
+      "at": [
+        36.0656,
+        -112.1172
+      ]
+    },
+    "DES": {
+      "name": "Desert View Watchtower",
+      "icon": "🏜️",
+      "blurb": "A stone watchtower designed by Mary Colter at the eastern end of the South Rim.",
+      "at": [
+        36.0442,
+        -111.8261
+      ]
+    },
+    "ELT": {
+      "name": "El Tovar",
+      "icon": "⛺",
+      "blurb": "A grand 1905 log-and-stone hotel on the South Rim.",
+      "at": [
+        36.0573,
+        -112.1376
+      ]
+    },
+    "BAT": {
+      "name": "Bright Angel trailhead",
+      "icon": "🏁",
+      "blurb": "The trailhead in Grand Canyon Village for the Bright Angel Trail.",
+      "at": [
+        36.0578,
+        -112.1436
+      ]
+    },
+    "SKT": {
+      "name": "South Kaibab trailhead",
+      "icon": "🏁",
+      "blurb": "The trailhead on Yaki Point for the steep, waterless South Kaibab Trail.",
+      "at": [
+        36.0539,
+        -112.0838
+      ]
+    },
+    "$SHU": {
+      "name": "Trans-Canyon Shuttle",
+      "icon": "🚌",
+      "blurb": "The shuttle that drives the four or five hours between the North and South Rims."
+    },
+    "$MUL": {
+      "name": "Mule duffel service",
+      "icon": "🫏",
+      "blurb": "Mules that carry hikers' duffel bags down to Phantom Ranch."
+    },
+    "$BUS": {
+      "name": "South Rim shuttle bus",
+      "icon": "🚌",
+      "blurb": "The free park shuttle along the South Rim to the trailheads."
+    },
+    "$TRN": {
+      "name": "Grand Canyon Railway",
+      "icon": "🚂",
+      "blurb": "The heritage railway from Williams to the South Rim village."
+    }
+  }
 }

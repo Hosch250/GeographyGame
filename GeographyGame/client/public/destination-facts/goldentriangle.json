@@ -20,6 +20,15 @@
         77.2334
       ]
     },
+    "CHA": {
+      "name": "Chandni Chowk rickshaw",
+      "icon": "📍",
+      "blurb": "A cycle-rickshaw ride through Old Delhi's crowded bazaar, laid out by Shah Jahan's daughter.",
+      "at": [
+        28.6506,
+        77.2303
+      ]
+    },
     "PAR": {
       "name": "Paranthe Wali Gali",
       "icon": "📍",
@@ -45,6 +54,15 @@
       "at": [
         28.5245,
         77.1855
+      ]
+    },
+    "IND": {
+      "name": "India Gate",
+      "icon": "📍",
+      "blurb": "A war memorial arch at the end of New Delhi's grand ceremonial avenue.",
+      "at": [
+        28.6129,
+        77.2295
       ]
     },
     "LOT": {
@@ -83,6 +101,15 @@
         77.1
       ]
     },
+    "NDL": {
+      "name": "New Delhi Station",
+      "icon": "🚉",
+      "blurb": "Delhi's busiest station, where trains leave for Agra.",
+      "at": [
+        28.643,
+        77.219
+      ]
+    },
     "TAJ": {
       "name": "Taj Mahal at sunrise",
       "icon": "🌄",
@@ -101,6 +128,24 @@
         78.0211
       ]
     },
+    "MEH": {
+      "name": "Mehtab Bagh sunset",
+      "icon": "🌄",
+      "blurb": "A Mughal garden across the river from the Taj Mahal, best at sunset.",
+      "at": [
+        27.1795,
+        78.0422
+      ]
+    },
+    "BAB": {
+      "name": "Baby Taj",
+      "icon": "📍",
+      "blurb": "The tomb of Itimad-ud-Daulah, an inlaid marble tomb often called the Baby Taj.",
+      "at": [
+        27.1926,
+        78.0312
+      ]
+    },
     "FAT": {
       "name": "Fatehpur Sikri",
       "icon": "🗺️",
@@ -117,6 +162,20 @@
       "at": [
         27.168,
         78.04
+      ]
+    },
+    "PET": {
+      "name": "Agra petha",
+      "icon": "📍",
+      "blurb": "Agra's famous sweet, made from ash gourd."
+    },
+    "AGC": {
+      "name": "Agra Cantt Station",
+      "icon": "🚉",
+      "blurb": "Agra's main station.",
+      "at": [
+        27.159,
+        77.99
       ]
     },
     "AMB": {
@@ -155,6 +214,15 @@
         77.2166
       ]
     },
+    "NAH": {
+      "name": "Nahargarh sunset",
+      "icon": "🌄",
+      "blurb": "A hilltop fort above Jaipur with views over the pink city at sunset.",
+      "at": [
+        26.9372,
+        75.8153
+      ]
+    },
     "JAL": {
       "name": "Jal Mahal",
       "icon": "📍",
@@ -162,6 +230,15 @@
       "at": [
         26.9534,
         75.8461
+      ]
+    },
+    "BAZ": {
+      "name": "Johari Bazaar",
+      "icon": "🛍️",
+      "blurb": "Jaipur's jewellers' market in the old walled city.",
+      "at": [
+        26.92,
+        75.827
       ]
     },
     "BLO": {
@@ -173,6 +250,24 @@
         75.79
       ]
     },
+    "CHO": {
+      "name": "Chokhi Dhani dinner",
+      "icon": "🍽️",
+      "blurb": "A mock Rajasthani village near Jaipur serving a feast with folk dance and music.",
+      "at": [
+        26.768,
+        75.837
+      ]
+    },
+    "RAN": {
+      "name": "Ranthambore tigers",
+      "icon": "🗺️",
+      "blurb": "A national park of old fort ruins where Bengal tigers roam.",
+      "at": [
+        26.0173,
+        76.5026
+      ]
+    },
     "JAI": {
       "name": "Jaipur Airport",
       "icon": "✈️",
@@ -180,6 +275,51 @@
       "at": [
         26.8242,
         75.8122
+      ]
+    },
+    "JPS": {
+      "name": "Jaipur Junction",
+      "icon": "🚉",
+      "blurb": "Jaipur's main railway station.",
+      "at": [
+        26.9196,
+        75.7878
+      ]
+    },
+    "GAN": {
+      "name": "Ganga Aarti at Dashashwamedh",
+      "icon": "📍",
+      "blurb": "The nightly fire ceremony on the Ganges at Varanasi's main ghat.",
+      "at": [
+        25.3065,
+        83.0105
+      ]
+    },
+    "BOA": {
+      "name": "Dawn boat on the Ganges",
+      "icon": "⛴️",
+      "blurb": "A rowing boat along Varanasi's ghats at sunrise, as pilgrims bathe.",
+      "at": [
+        25.31,
+        83.01
+      ]
+    },
+    "MAN": {
+      "name": "Manikarnika Ghat",
+      "icon": "📍",
+      "blurb": "Varanasi's main burning ghat, where cremation fires burn day and night.",
+      "at": [
+        25.3109,
+        83.014
+      ]
+    },
+    "KAS": {
+      "name": "Kashi Vishwanath",
+      "icon": "📍",
+      "blurb": "One of Hinduism's holiest temples, dedicated to Shiva.",
+      "at": [
+        25.3109,
+        83.0107
       ]
     },
     "ASS": {
@@ -198,6 +338,15 @@
       "at": [
         25.31,
         83.011
+      ]
+    },
+    "SIL": {
+      "name": "Banarasi silk weavers",
+      "icon": "📍",
+      "blurb": "Weavers of Varanasi's gold-threaded silk saris.",
+      "at": [
+        25.32,
+        83
       ]
     },
     "SAR": {
@@ -226,6 +375,45 @@
         25.4524,
         82.8593
       ]
+    },
+    "BSB": {
+      "name": "Varanasi Junction",
+      "icon": "🚉",
+      "blurb": "Varanasi's main station.",
+      "at": [
+        25.326,
+        82.987
+      ]
+    },
+    "$GAT": {
+      "name": "Gatimaan Express",
+      "icon": "🚂",
+      "blurb": "India's fast train between Delhi and Agra."
+    },
+    "$YAM": {
+      "name": "Yamuna Expressway",
+      "icon": "🚂",
+      "blurb": "The highway between Delhi and Agra along the Yamuna."
+    },
+    "$SHA": {
+      "name": "Shatabdi Express",
+      "icon": "🚂",
+      "blurb": "A fast day train linking Delhi, Agra and Jaipur."
+    },
+    "$ABH": {
+      "name": "Abhaneri stepwell stopover",
+      "icon": "🚆",
+      "blurb": "A stop at Chand Baori, a deep stepwell with 3,500 steps."
+    },
+    "$SLP": {
+      "name": "Overnight sleeper to Varanasi",
+      "icon": "🚂",
+      "blurb": "An overnight train to Varanasi."
+    },
+    "$FLY": {
+      "name": "IndiGo flight",
+      "icon": "✈️",
+      "blurb": "A budget flight between India's cities."
     }
   }
 }

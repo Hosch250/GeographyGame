@@ -11,6 +11,357 @@
         6.8
       ]
     },
+    "CHX": {
+      "name": "Chamonix",
+      "icon": "🎒",
+      "blurb": "The French mountaineering town under Mont Blanc where most walkers start the loop.",
+      "at": [
+        45.9237,
+        6.8694
+      ]
+    },
+    "BEL": {
+      "name": "Bellevue cable car",
+      "icon": "🚗",
+      "blurb": "The cable car from Les Houches that skips the first long climb.",
+      "at": [
+        45.8883,
+        6.7958
+      ]
+    },
+    "VOZ": {
+      "name": "Col de Voza",
+      "icon": "🏔️",
+      "blurb": "A grassy pass with a stop on the Mont Blanc Tramway.",
+      "at": [
+        45.8753,
+        6.7792
+      ]
+    },
+    "BIO": {
+      "name": "Bionnassay suspension bridge",
+      "icon": "🌉",
+      "blurb": "A swaying bridge over the torrent from the Bionnassay Glacier.",
+      "at": [
+        45.8661,
+        6.7767
+      ]
+    },
+    "MIA": {
+      "name": "Refuge de Miage",
+      "icon": "⛺",
+      "blurb": "A mountain refuge in a meadow under the Miage Glacier.",
+      "at": [
+        45.8506,
+        6.7633
+      ]
+    },
+    "CNT": {
+      "name": "Les Contamines",
+      "icon": "⛺",
+      "blurb": "A mountain village in a green valley on the French side.",
+      "at": [
+        45.8217,
+        6.7278
+      ]
+    },
+    "NDG": {
+      "name": "Notre-Dame de la Gorge",
+      "icon": "🏞️",
+      "blurb": "A baroque chapel at the end of the road, where the climb to the Bonhomme begins.",
+      "at": [
+        45.7958,
+        6.7258
+      ]
+    },
+    "ROM": {
+      "name": "Roman road",
+      "icon": "🚗",
+      "blurb": "Stretches of an old paved road, said to be Roman, on the climb above Notre-Dame de la Gorge.",
+      "at": [
+        45.79,
+        6.723
+      ]
+    },
+    "BAL": {
+      "name": "Chalet de la Balme",
+      "icon": "⛺",
+      "blurb": "A refuge and farm on the way up to the Col du Bonhomme.",
+      "at": [
+        45.7717,
+        6.7181
+      ]
+    },
+    "BON": {
+      "name": "Col du Bonhomme",
+      "icon": "🏔️",
+      "blurb": "A high pass at 2,329 metres, often crossed over late-summer snow.",
+      "at": [
+        45.7419,
+        6.7111
+      ]
+    },
+    "CRB": {
+      "name": "Croix du Bonhomme refuge",
+      "icon": "⛺",
+      "blurb": "A refuge at 2,443 metres, one of the highest nights on the loop.",
+      "at": [
+        45.735,
+        6.7203
+      ]
+    },
+    "FOU": {
+      "name": "Col des Fours",
+      "icon": "🏔️",
+      "blurb": "A rocky high variant above the Croix du Bonhomme, the loop's highest point at 2,665 metres.",
+      "at": [
+        45.73,
+        6.74
+      ]
+    },
+    "CHA": {
+      "name": "Les Chapieux",
+      "icon": "⛺",
+      "blurb": "A hamlet in a remote valley at the foot of the pass into Italy.",
+      "at": [
+        45.6983,
+        6.7378
+      ]
+    },
+    "GLA": {
+      "name": "Refuge des Mottets",
+      "icon": "⛺",
+      "blurb": "A refuge in an old farmhouse at the head of the Vallée des Glaciers.",
+      "at": [
+        45.7136,
+        6.7811
+      ]
+    },
+    "SEI": {
+      "name": "Col de la Seigne",
+      "icon": "🏔️",
+      "blurb": "The pass into Italy, where Mont Blanc's huge south face comes into view.",
+      "at": [
+        45.7342,
+        6.8031
+      ]
+    },
+    "ELI": {
+      "name": "Rifugio Elisabetta",
+      "icon": "⛺",
+      "blurb": "An Italian refuge perched beside the Lée Blanche glacier.",
+      "at": [
+        45.7547,
+        6.8336
+      ]
+    },
+    "VEN": {
+      "name": "Val Veny",
+      "icon": "🥾",
+      "blurb": "The valley along the Italian side of Mont Blanc, lined with glaciers.",
+      "at": [
+        45.78,
+        6.89
+      ]
+    },
+    "LCO": {
+      "name": "Lac Combal",
+      "icon": "🥾",
+      "blurb": "A shallow lake in the Val Veny, blocked by the Miage Glacier's moraine.",
+      "at": [
+        45.7639,
+        6.8475
+      ]
+    },
+    "MFB": {
+      "name": "Mont Favre balcony",
+      "icon": "🥾",
+      "blurb": "A high path along Mont Favre with views straight onto the Miage Glacier.",
+      "at": [
+        45.77,
+        6.87
+      ]
+    },
+    "RMV": {
+      "name": "Rifugio Maison Vieille",
+      "icon": "⛺",
+      "blurb": "A refuge on the grassy slopes above Courmayeur.",
+      "at": [
+        45.7803,
+        6.9417
+      ]
+    },
+    "COU": {
+      "name": "Courmayeur",
+      "icon": "⛺",
+      "blurb": "An Italian resort town at the foot of Mont Blanc, halfway round the loop.",
+      "at": [
+        45.7967,
+        6.9719
+      ]
+    },
+    "SKY": {
+      "name": "Skyway Monte Bianco",
+      "icon": "🥾",
+      "blurb": "A rotating cable car rising from Courmayeur to 3,466 metres on the Mont Blanc massif.",
+      "at": [
+        45.839,
+        6.926
+      ]
+    },
+    "BER": {
+      "name": "Rifugio Bertone",
+      "icon": "⛺",
+      "blurb": "A refuge on a ridge above Courmayeur facing the Grandes Jorasses.",
+      "at": [
+        45.8097,
+        6.9744
+      ]
+    },
+    "MBL": {
+      "name": "Mont de la Saxe balcony",
+      "icon": "🥾",
+      "blurb": "A high balcony walk on Mont de la Saxe facing the Grandes Jorasses.",
+      "at": [
+        45.82,
+        6.99
+      ]
+    },
+    "RIF": {
+      "name": "Rifugio Bonatti",
+      "icon": "⛺",
+      "blurb": "A refuge named for the climber Walter Bonatti, with one of the loop's best views.",
+      "at": [
+        45.8414,
+        7.0228
+      ]
+    },
+    "ELE": {
+      "name": "Rifugio Elena",
+      "icon": "⛺",
+      "blurb": "A refuge at the head of the Val Ferret below the Pré de Bar glacier.",
+      "at": [
+        45.8786,
+        7.0667
+      ]
+    },
+    "GFE": {
+      "name": "Grand Col Ferret",
+      "icon": "🏔️",
+      "blurb": "The pass from Italy into Switzerland at 2,537 metres.",
+      "at": [
+        45.8939,
+        7.0814
+      ]
+    },
+    "FER": {
+      "name": "La Fouly",
+      "icon": "⛺",
+      "blurb": "A Swiss village in the Val Ferret below the peaks of Mont Dolent.",
+      "at": [
+        45.9336,
+        7.0975
+      ]
+    },
+    "PRA": {
+      "name": "Praz-de-Fort",
+      "icon": "🏰",
+      "blurb": "A Swiss hamlet of old wooden chalets in the Val Ferret.",
+      "at": [
+        45.9842,
+        7.1203
+      ]
+    },
+    "CHP": {
+      "name": "Champex-Lac",
+      "icon": "⛺",
+      "blurb": "A Swiss lake village in the woods, a favourite rest on the loop.",
+      "at": [
+        46.0306,
+        7.1197
+      ]
+    },
+    "BOV": {
+      "name": "Bovine route",
+      "icon": "🥾",
+      "blurb": "The lower route from Champex to Trient over alpine pastures.",
+      "at": [
+        46.05,
+        7.08
+      ]
+    },
+    "FEN": {
+      "name": "Fenêtre d'Arpette",
+      "icon": "🥾",
+      "blurb": "A steep, rocky high route between Champex and Trient past the Trient Glacier.",
+      "at": [
+        46.0381,
+        7.0694
+      ]
+    },
+    "ARP": {
+      "name": "Relais d'Arpette",
+      "icon": "⛺",
+      "blurb": "A refuge at the start of the Fenêtre d'Arpette route.",
+      "at": [
+        46.0333,
+        7.0889
+      ]
+    },
+    "TRI": {
+      "name": "Trient",
+      "icon": "⛺",
+      "blurb": "A Swiss hamlet known for its pink church.",
+      "at": [
+        46.0567,
+        6.9964
+      ]
+    },
+    "FON": {
+      "name": "Col de la Forclaz",
+      "icon": "🏔️",
+      "blurb": "A road pass between Trient and Martigny with a small hotel.",
+      "at": [
+        46.0603,
+        7.0153
+      ]
+    },
+    "CDB": {
+      "name": "Col de Balme",
+      "icon": "🏔️",
+      "blurb": "The pass back into France, with views down the Chamonix valley to Mont Blanc.",
+      "at": [
+        46.02,
+        6.97
+      ]
+    },
+    "TOU": {
+      "name": "Tré-le-Champ",
+      "icon": "⛺",
+      "blurb": "A hamlet below the Aiguilles Rouges where the loop returns to France.",
+      "at": [
+        45.9922,
+        6.9278
+      ]
+    },
+    "ARG": {
+      "name": "Argentière",
+      "icon": "⛺",
+      "blurb": "A mountain village at the head of the Chamonix valley.",
+      "at": [
+        45.9822,
+        6.9258
+      ]
+    },
+    "LAD": {
+      "name": "Ladders of the Aiguillette d'Argentière",
+      "icon": "🥾",
+      "blurb": "Steel ladders and rungs bolted to the cliffs on the way up to Lac Blanc.",
+      "at": [
+        45.98,
+        6.9
+      ]
+    },
     "LAC": {
       "name": "Lac Blanc",
       "icon": "⛺",
@@ -46,6 +397,53 @@
         45.933,
         6.838
       ]
+    },
+    "PLA": {
+      "name": "Refuge de Bellachat",
+      "icon": "⛺",
+      "blurb": "A small refuge on a ledge above Les Houches facing Mont Blanc.",
+      "at": [
+        45.915,
+        6.81
+      ]
+    },
+    "FIN": {
+      "name": "Les Houches return",
+      "icon": "🏁",
+      "blurb": "The village at the start and end of the loop, where the circuit closes.",
+      "at": [
+        45.8908,
+        6.7989
+      ]
+    },
+    "CHF": {
+      "name": "Chamonix return",
+      "icon": "🏁",
+      "blurb": "Back in Chamonix after about 170 km and three countries.",
+      "at": [
+        45.9237,
+        6.8694
+      ]
+    },
+    "$BUS": {
+      "name": "Val Ferret bus",
+      "icon": "🚌",
+      "blurb": "The bus up and down the Swiss Val Ferret."
+    },
+    "$CAB": {
+      "name": "Cable car down",
+      "icon": "🚗",
+      "blurb": "A cable car that cuts out a steep descent."
+    },
+    "$TRN": {
+      "name": "Mont Blanc Express",
+      "icon": "🚂",
+      "blurb": "The narrow-gauge train between Martigny and Chamonix."
+    },
+    "$BAG": {
+      "name": "Bag transfer",
+      "icon": "🥾",
+      "blurb": "A service that carries luggage between the loop's villages."
     }
   }
 }

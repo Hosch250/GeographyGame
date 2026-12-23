@@ -65,6 +65,15 @@
         28.9742
       ]
     },
+    "BOS": {
+      "name": "Bosphorus by boat",
+      "icon": "⛴️",
+      "blurb": "A boat up the strait between Europe and Asia, past Ottoman palaces and fortresses.",
+      "at": [
+        41.085,
+        29.05
+      ]
+    },
     "HAM": {
       "name": "Hammam",
       "icon": "♨️",
@@ -72,6 +81,15 @@
       "at": [
         34.0632,
         -4.979
+      ]
+    },
+    "CAR": {
+      "name": "Caravanserai of Büyük Valide Han",
+      "icon": "🐫",
+      "blurb": "The largest of Istanbul's old merchant inns, built in 1645 for traders near the Grand Bazaar.",
+      "at": [
+        41.0119,
+        28.9686
       ]
     },
     "SUL": {
@@ -83,6 +101,15 @@
         28.964
       ]
     },
+    "KAD": {
+      "name": "Kadıköy ferry and fish market",
+      "icon": "🐟",
+      "blurb": "A ferry to Istanbul's Asian side and its bustling fish and produce market.",
+      "at": [
+        40.9906,
+        29.0233
+      ]
+    },
     "IST": {
       "name": "Istanbul Airport",
       "icon": "✈️",
@@ -90,6 +117,15 @@
       "at": [
         41.2753,
         28.7519
+      ]
+    },
+    "SIR": {
+      "name": "Sirkeci Station",
+      "icon": "🚉",
+      "blurb": "Istanbul's old European rail terminus, once the end of the line for the Orient Express.",
+      "at": [
+        41.0151,
+        28.977
       ]
     },
     "REG": {
@@ -146,6 +182,15 @@
         67.0052
       ]
     },
+    "KON": {
+      "name": "Konigil paper mill",
+      "icon": "📜",
+      "blurb": "A workshop outside Samarkand reviving the city's medieval craft of mulberry-bark paper.",
+      "at": [
+        39.67,
+        66.92
+      ]
+    },
     "PLO": {
       "name": "Plov centre",
       "icon": "🍚",
@@ -153,6 +198,15 @@
       "at": [
         39.66,
         66.96
+      ]
+    },
+    "BUK": {
+      "name": "Bukhara day trip",
+      "icon": "🏯",
+      "blurb": "A day trip to the old oasis city of Bukhara, with its mosques, madrasas and covered bazaars.",
+      "at": [
+        39.7747,
+        64.4286
       ]
     },
     "LYA": {
@@ -164,6 +218,15 @@
         64.4206
       ]
     },
+    "SHA": {
+      "name": "Shahrisabz day trip",
+      "icon": "🏰",
+      "blurb": "A day trip to Timur's birthplace, with the ruins of his great White Palace.",
+      "at": [
+        39.0578,
+        66.8342
+      ]
+    },
     "SKD": {
       "name": "Samarkand Airport",
       "icon": "✈️",
@@ -173,6 +236,15 @@
         66.9838
       ]
     },
+    "SST": {
+      "name": "Samarkand Station",
+      "icon": "🚉",
+      "blurb": "The station where high-speed trains arrive from Tashkent and Bukhara.",
+      "at": [
+        39.66,
+        66.93
+      ]
+    },
     "TER": {
       "name": "Terracotta Army",
       "icon": "🗿",
@@ -180,6 +252,33 @@
       "at": [
         34.3853,
         109.2785
+      ]
+    },
+    "WAL": {
+      "name": "City Wall by bike",
+      "icon": "🚲",
+      "blurb": "A bike ride along the top of Xi'an's 14th-century city wall, nearly 14 km around.",
+      "at": [
+        34.2583,
+        108.9417
+      ]
+    },
+    "BEL": {
+      "name": "Bell & Drum Towers",
+      "icon": "🔔",
+      "blurb": "The Ming-era towers at the heart of old Xi'an, once rung to mark the hours.",
+      "at": [
+        34.2611,
+        108.9422
+      ]
+    },
+    "MUS": {
+      "name": "Muslim Quarter",
+      "icon": "🥙",
+      "blurb": "Xi'an's Hui neighbourhood of food stalls and a mosque built like a Chinese temple.",
+      "at": [
+        34.265,
+        108.94
       ]
     },
     "BWG": {
@@ -200,6 +299,15 @@
         108.954
       ]
     },
+    "HUA": {
+      "name": "Huaqing Palace",
+      "icon": "♨️",
+      "blurb": "A palace of hot springs at the foot of Mount Li, a retreat of Tang emperors.",
+      "at": [
+        34.3633,
+        109.2125
+      ]
+    },
     "GRM": {
       "name": "Great Mosque",
       "icon": "🕌",
@@ -207,6 +315,15 @@
       "at": [
         34.265,
         108.937
+      ]
+    },
+    "TAN": {
+      "name": "Tang dynasty show",
+      "icon": "💃",
+      "blurb": "An evening of music and dance recreating the court of the Tang dynasty.",
+      "at": [
+        34.24,
+        108.96
       ]
     },
     "BIA": {
@@ -218,6 +335,15 @@
         108.938
       ]
     },
+    "HSH": {
+      "name": "Mount Huashan",
+      "icon": "⛰️",
+      "blurb": "A sacred granite mountain known for cliffside walkways and steep stone steps.",
+      "at": [
+        34.4833,
+        110.0833
+      ]
+    },
     "XIY": {
       "name": "Xianyang Airport",
       "icon": "✈️",
@@ -226,6 +352,40 @@
         34.4471,
         108.7516
       ]
+    },
+    "XNS": {
+      "name": "Xi'an North Station",
+      "icon": "🚉",
+      "blurb": "Xi'an's high-speed rail station, at the eastern end of the old Silk Road.",
+      "at": [
+        34.3767,
+        108.9375
+      ]
+    },
+    "$FTA": {
+      "name": "Flight via Tashkent",
+      "icon": "✈️",
+      "blurb": "A flight from Istanbul to Uzbekistan via the capital, Tashkent."
+    },
+    "$CAS": {
+      "name": "Caspian ferry and train",
+      "icon": "⛴️",
+      "blurb": "The slow way east: a cargo ferry across the Caspian Sea and trains through the desert."
+    },
+    "$FUR": {
+      "name": "Flight via Ürümqi",
+      "icon": "✈️",
+      "blurb": "A flight from Samarkand to China via Ürümqi in Xinjiang."
+    },
+    "$KAS": {
+      "name": "Kashgar and the Taklamakan by rail",
+      "icon": "🚂",
+      "blurb": "Trains from the Silk Road city of Kashgar around the edge of the Taklamakan Desert."
+    },
+    "$DUN": {
+      "name": "Dunhuang and the Mogao Caves stopover",
+      "icon": "🐫",
+      "blurb": "A stop at the oasis of Dunhuang to see the Buddhist cave temples of Mogao."
     }
   }
 }

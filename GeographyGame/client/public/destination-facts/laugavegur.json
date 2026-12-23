@@ -11,6 +11,384 @@
         -19.06
       ]
     },
+    "HOT": {
+      "name": "Landmannalaugar hot spring",
+      "icon": "♨️",
+      "blurb": "A natural warm river pool beside the Landmannalaugar huts, the perfect soak after a hike.",
+      "at": [
+        63.9917,
+        -19.0603
+      ]
+    },
+    "LAU": {
+      "name": "Laugahraun lava field",
+      "icon": "🌋",
+      "blurb": "A jagged obsidian lava field from an eruption around 1477, right behind the huts.",
+      "at": [
+        63.988,
+        -19.07
+      ]
+    },
+    "BRE": {
+      "name": "Brennisteinsalda",
+      "icon": "🥾",
+      "blurb": "A steaming rhyolite mountain streaked in yellow, red and green.",
+      "at": [
+        63.98,
+        -19.06
+      ]
+    },
+    "BLA": {
+      "name": "Bláhnúkur",
+      "icon": "🥾",
+      "blurb": "A dark blue-black mountain above Landmannalaugar with views of the colourful hills.",
+      "at": [
+        63.975,
+        -19.075
+      ]
+    },
+    "GRA": {
+      "name": "Grænagil gorge",
+      "icon": "🏞️",
+      "blurb": "A green gorge cut through rhyolite near Landmannalaugar.",
+      "at": [
+        63.995,
+        -19.03
+      ]
+    },
+    "LJO": {
+      "name": "Ljótipollur crater",
+      "icon": "🌋",
+      "blurb": "A red explosion crater with a lake, whose name means 'ugly puddle'.",
+      "at": [
+        64.03,
+        -19.12
+      ]
+    },
+    "FRO": {
+      "name": "Frostastaðavatn",
+      "icon": "🥾",
+      "blurb": "A lake on the road into Landmannalaugar, below lava flows.",
+      "at": [
+        64.02,
+        -19.03
+      ]
+    },
+    "STO": {
+      "name": "Stórihver geothermal area",
+      "icon": "♨️",
+      "blurb": "A geothermal area of roaring steam vents and hot springs.",
+      "at": [
+        63.92,
+        -19.09
+      ]
+    },
+    "SNO": {
+      "name": "Snowfields above Hrafntinnusker",
+      "icon": "🧊",
+      "blurb": "Snowfields that linger all summer around Hrafntinnusker, the trail's highest point.",
+      "at": [
+        63.935,
+        -19.15
+      ]
+    },
+    "HRA": {
+      "name": "Hrafntinnusker hut",
+      "icon": "🛖",
+      "blurb": "The highest hut on the trail, at about 1,100 metres among snow and steam.",
+      "at": [
+        63.9333,
+        -19.1667
+      ]
+    },
+    "OBS": {
+      "name": "Obsidian fields",
+      "icon": "🥾",
+      "blurb": "Fields of shiny black volcanic glass, the 'raven-flint' Hrafntinnusker is named for.",
+      "at": [
+        63.93,
+        -19.16
+      ]
+    },
+    "ICE": {
+      "name": "Ice caves of Hrafntinnusker",
+      "icon": "🧊",
+      "blurb": "Caves melted into the glacier by hot springs near Hrafntinnusker.",
+      "at": [
+        63.925,
+        -19.18
+      ]
+    },
+    "SOL": {
+      "name": "Söðull ridge",
+      "icon": "🏔️",
+      "blurb": "A saddle-shaped ridge with views down to Álftavatn lake.",
+      "at": [
+        63.88,
+        -19.2
+      ]
+    },
+    "JOK": {
+      "name": "Jökultungur descent",
+      "icon": "🥾",
+      "blurb": "A steep descent from the highlands toward Álftavatn.",
+      "at": [
+        63.87,
+        -19.21
+      ]
+    },
+    "ALF": {
+      "name": "Álftavatn hut",
+      "icon": "🛖",
+      "blurb": "A hut on the shore of 'swan lake', under green mountains.",
+      "at": [
+        63.8572,
+        -19.2272
+      ]
+    },
+    "GRF": {
+      "name": "Grashagi stream ford",
+      "icon": "🥾",
+      "blurb": "A cold, knee-deep stream crossed in sandals after Álftavatn.",
+      "at": [
+        63.85,
+        -19.23
+      ]
+    },
+    "HVA": {
+      "name": "Hvanngil hut",
+      "icon": "🛖",
+      "blurb": "A small hut and camp in a sheltered green valley.",
+      "at": [
+        63.8333,
+        -19.2167
+      ]
+    },
+    "KAL": {
+      "name": "Kaldaklofskvísl bridge",
+      "icon": "🌉",
+      "blurb": "A footbridge over a rushing glacial river near Hvanngil.",
+      "at": [
+        63.83,
+        -19.21
+      ]
+    },
+    "BRA": {
+      "name": "Bratthálskvísl ford",
+      "icon": "🥾",
+      "blurb": "A glacial river forded on the way to the black desert.",
+      "at": [
+        63.825,
+        -19.2
+      ]
+    },
+    "STR": {
+      "name": "Stórasúla",
+      "icon": "🥾",
+      "blurb": "A green pyramid-shaped mountain standing over the black sands.",
+      "at": [
+        63.81,
+        -19.22
+      ]
+    },
+    "MAE": {
+      "name": "Mælifellssandur",
+      "icon": "🥾",
+      "blurb": "A wide desert of black volcanic sand below Mýrdalsjökull's ice cap.",
+      "at": [
+        63.8,
+        -19.2
+      ]
+    },
+    "BLF": {
+      "name": "Bláfjallakvísl ford",
+      "icon": "🥾",
+      "blurb": "A cold glacial river forded on the black sands.",
+      "at": [
+        63.79,
+        -19.2
+      ]
+    },
+    "INN": {
+      "name": "Innri-Emstruá bridge",
+      "icon": "🌉",
+      "blurb": "A footbridge over a glacial river near the Emstrur huts.",
+      "at": [
+        63.775,
+        -19.35
+      ]
+    },
+    "EMS": {
+      "name": "Emstrur (Botnar) hut",
+      "icon": "🛖",
+      "blurb": "A cluster of huts in a sheltered hollow above a deep canyon.",
+      "at": [
+        63.7639,
+        -19.3753
+      ]
+    },
+    "MAR": {
+      "name": "Markarfljótsgljúfur canyon",
+      "icon": "🏞️",
+      "blurb": "A canyon about 200 metres deep carved by the Markarfljót river.",
+      "at": [
+        63.76,
+        -19.4
+      ]
+    },
+    "ENT": {
+      "name": "Entujökull view",
+      "icon": "🌄",
+      "blurb": "A glacier tongue of Mýrdalsjökull seen from the trail near Emstrur.",
+      "at": [
+        63.75,
+        -19.3
+      ]
+    },
+    "SYD": {
+      "name": "Syðri-Emstruá gorge",
+      "icon": "🏞️",
+      "blurb": "A narrow gorge crossed by a small bridge above a roaring glacial river.",
+      "at": [
+        63.74,
+        -19.4
+      ]
+    },
+    "FAG": {
+      "name": "Fauskheiði",
+      "icon": "🥾",
+      "blurb": "A heath where the trail descends toward the green woods of Þórsmörk.",
+      "at": [
+        63.72,
+        -19.45
+      ]
+    },
+    "BIR": {
+      "name": "Birch woods",
+      "icon": "🌲",
+      "blurb": "The first trees of the trail, birch woods sheltered in Þórsmörk's valleys.",
+      "at": [
+        63.7,
+        -19.5
+      ]
+    },
+    "THR": {
+      "name": "Þröngá river ford",
+      "icon": "🏞️",
+      "blurb": "A wide, braided glacial river forded on the final stretch into Þórsmörk.",
+      "at": [
+        63.71,
+        -19.48
+      ]
+    },
+    "HUS": {
+      "name": "Húsadalur",
+      "icon": "⛺",
+      "blurb": "A hut and camp in a wooded valley at the end of the trail.",
+      "at": [
+        63.695,
+        -19.53
+      ]
+    },
+    "LAN": {
+      "name": "Langidalur",
+      "icon": "⛺",
+      "blurb": "The oldest hut in Þórsmörk, under the Valahnúkur viewpoint.",
+      "at": [
+        63.6833,
+        -19.5167
+      ]
+    },
+    "BAS": {
+      "name": "Básar",
+      "icon": "⛺",
+      "blurb": "A camp and hut in the woods of Goðaland across the Krossá river.",
+      "at": [
+        63.675,
+        -19.4833
+      ]
+    },
+    "VAL": {
+      "name": "Valahnúkur viewpoint",
+      "icon": "🌄",
+      "blurb": "A summit above the huts with views of three glaciers.",
+      "at": [
+        63.69,
+        -19.52
+      ]
+    },
+    "STA": {
+      "name": "Stakkholtsgjá canyon",
+      "icon": "🏞️",
+      "blurb": "A narrow, mossy canyon with a hidden waterfall.",
+      "at": [
+        63.68,
+        -19.5
+      ]
+    },
+    "TIN": {
+      "name": "Tindfjöll view",
+      "icon": "🌄",
+      "blurb": "A view across the valley to the Tindfjöll range.",
+      "at": [
+        63.72,
+        -19.55
+      ]
+    },
+    "KAT": {
+      "name": "Kattahryggir ridge",
+      "icon": "🏔️",
+      "blurb": "A narrow ridge on the climb out of Básar onto Fimmvörðuháls.",
+      "at": [
+        63.66,
+        -19.47
+      ]
+    },
+    "MOD": {
+      "name": "Magni and Móði craters",
+      "icon": "🌋",
+      "blurb": "Two new cinder cones born in the 2010 eruption, still warm in places.",
+      "at": [
+        63.638,
+        -19.43
+      ]
+    },
+    "BAL": {
+      "name": "Baldvinsskáli hut",
+      "icon": "🛖",
+      "blurb": "A small mountain hut on the Fimmvörðuháls pass.",
+      "at": [
+        63.605,
+        -19.46
+      ]
+    },
+    "FIM": {
+      "name": "Fimmvörðuháls pass",
+      "icon": "🏔️",
+      "blurb": "The pass between the Eyjafjallajökull and Mýrdalsjökull glaciers.",
+      "at": [
+        63.62,
+        -19.45
+      ]
+    },
+    "WAT": {
+      "name": "Skógá waterfall trail",
+      "icon": "💦",
+      "blurb": "A trail down the Skógá river past more than twenty waterfalls to Skógafoss.",
+      "at": [
+        63.55,
+        -19.5
+      ]
+    },
+    "THO": {
+      "name": "Þórsmörk bus stop",
+      "icon": "🏁",
+      "blurb": "The highland bus stop where hikers catch the bus back to Reykjavík.",
+      "at": [
+        63.6833,
+        -19.5167
+      ]
+    },
     "SKO": {
       "name": "Skógafoss",
       "icon": "🏁",
@@ -19,6 +397,26 @@
         63.5321,
         -19.5114
       ]
+    },
+    "$BUS": {
+      "name": "Highland bus",
+      "icon": "🚌",
+      "blurb": "The highland bus that fords rivers to reach the huts."
+    },
+    "$SUP": {
+      "name": "Super Jeep",
+      "icon": "🥾",
+      "blurb": "A monster-tyred jeep that crosses rivers too deep for ordinary cars."
+    },
+    "$BAG": {
+      "name": "Bag transfer between huts",
+      "icon": "🛖",
+      "blurb": "A service that carries hikers' bags between the huts by truck."
+    },
+    "$TRK": {
+      "name": "Mountain truck across the Krossá",
+      "icon": "🏔️",
+      "blurb": "A high-clearance truck across the Krossá, a river that has swept away cars."
     }
   }
 }

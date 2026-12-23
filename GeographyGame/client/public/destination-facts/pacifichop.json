@@ -2,6 +2,15 @@
   "deck": "pacifichop",
   "title": "Pacific Hop",
   "tiles": {
+    "OPE": {
+      "name": "Opera House",
+      "icon": "🎭",
+      "blurb": "Sydney's sail-roofed performing arts centre on the harbour, a World Heritage site.",
+      "at": [
+        -33.8568,
+        151.2153
+      ]
+    },
     "HAR": {
       "name": "Harbour Bridge climb",
       "icon": "⛴️",
@@ -29,6 +38,15 @@
         151.2743
       ]
     },
+    "MAN": {
+      "name": "Manly ferry",
+      "icon": "⛴️",
+      "blurb": "The ferry across Sydney Harbour to Manly's surf beach.",
+      "at": [
+        -33.8,
+        151.285
+      ]
+    },
     "BLU": {
       "name": "Blue Mountains",
       "icon": "🏔️",
@@ -45,6 +63,15 @@
       "at": [
         -33.9399,
         151.1753
+      ]
+    },
+    "CIR": {
+      "name": "Circular Quay cruise terminal",
+      "icon": "⚓",
+      "blurb": "Sydney's ferry hub and cruise terminal between the Opera House and the Harbour Bridge.",
+      "at": [
+        -33.861,
+        151.211
       ]
     },
     "DEN": {
@@ -74,6 +101,15 @@
         177.385
       ]
     },
+    "MAM": {
+      "name": "Mamanuca island day",
+      "icon": "🏝️",
+      "blurb": "A day on the small coral islands off Fiji's main island.",
+      "at": [
+        -17.6667,
+        177.1
+      ]
+    },
     "CLO": {
       "name": "Cloud 9 floating bar",
       "icon": "🍷",
@@ -92,6 +128,15 @@
         177.4
       ]
     },
+    "BEQ": {
+      "name": "Beqa shark dive",
+      "icon": "🗺️",
+      "blurb": "A dive in Fiji with bull sharks and tiger sharks.",
+      "at": [
+        -18.4,
+        178.13
+      ]
+    },
     "SAB": {
       "name": "Sabeto mud pools",
       "icon": "📍",
@@ -99,6 +144,15 @@
       "at": [
         -17.737,
         177.475
+      ]
+    },
+    "SIG": {
+      "name": "Sigatoka dunes",
+      "icon": "🏜️",
+      "blurb": "Coastal dunes on Fiji's main island, where ancient pottery has been found.",
+      "at": [
+        -18.16,
+        177.49
       ]
     },
     "NAN": {
@@ -110,6 +164,15 @@
         177.4434
       ]
     },
+    "SUV": {
+      "name": "Suva wharf",
+      "icon": "⚓",
+      "blurb": "The harbour of Fiji's capital.",
+      "at": [
+        -18.1416,
+        178.4415
+      ]
+    },
     "TOS": {
       "name": "To Sua Ocean Trench",
       "icon": "🗺️",
@@ -117,6 +180,15 @@
       "at": [
         -14.03,
         -171.57
+      ]
+    },
+    "LAL": {
+      "name": "Lalomanu Beach fale",
+      "icon": "🏝️",
+      "blurb": "An open-sided beach hut on one of Samoa's most beautiful beaches.",
+      "at": [
+        -14.048,
+        -171.42
       ]
     },
     "FIA": {
@@ -191,6 +263,15 @@
         -172.0083
       ]
     },
+    "API": {
+      "name": "Apia harbour",
+      "icon": "⚓",
+      "blurb": "Samoa's capital and harbour.",
+      "at": [
+        -13.8333,
+        -171.7667
+      ]
+    },
     "WAI": {
       "name": "Waikiki Beach",
       "icon": "🏝️",
@@ -207,6 +288,42 @@
       "at": [
         21.275,
         -157.826
+      ]
+    },
+    "DIA": {
+      "name": "Diamond Head",
+      "icon": "📍",
+      "blurb": "A volcanic crater above Waikīkī with a hike to the rim.",
+      "at": [
+        21.262,
+        -157.806
+      ]
+    },
+    "PEA": {
+      "name": "Pearl Harbor",
+      "icon": "⛴️",
+      "blurb": "The naval base attacked in 1941, with the USS Arizona memorial.",
+      "at": [
+        21.3649,
+        -157.95
+      ]
+    },
+    "HAN": {
+      "name": "Hanauma Bay",
+      "icon": "🏝️",
+      "blurb": "A bay in a volcanic crater on Oʻahu, a protected coral reef for snorkelling.",
+      "at": [
+        21.269,
+        -157.6938
+      ]
+    },
+    "NOR": {
+      "name": "North Shore",
+      "icon": "🗺️",
+      "blurb": "Oʻahu's north coast, famous for huge winter waves.",
+      "at": [
+        21.64,
+        -158.06
       ]
     },
     "LUA": {
@@ -262,6 +379,41 @@
         21.307,
         -157.865
       ]
+    },
+    "$FJI": {
+      "name": "Fiji Airways flight",
+      "icon": "✈️",
+      "blurb": "Fiji's national airline."
+    },
+    "$CRU": {
+      "name": "South Pacific cruise",
+      "icon": "⛴️",
+      "blurb": "A cruise ship across the South Pacific islands."
+    },
+    "$TON": {
+      "name": "Tonga stopover",
+      "icon": "🚆",
+      "blurb": "A stop in the Kingdom of Tonga."
+    },
+    "$SAL": {
+      "name": "Flight via Tonga",
+      "icon": "✈️",
+      "blurb": "A flight via Tonga."
+    },
+    "$DAT": {
+      "name": "Crossing the date line",
+      "icon": "⛴️",
+      "blurb": "Crossing the International Date Line between Samoa and its neighbours."
+    },
+    "$AMS": {
+      "name": "American Samoa stopover",
+      "icon": "🚆",
+      "blurb": "A stop in American Samoa."
+    },
+    "$FRE": {
+      "name": "Freighter passage",
+      "icon": "🚆",
+      "blurb": "A passage on a cargo ship between islands."
     }
   }
 }

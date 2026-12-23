@@ -20,6 +20,15 @@
         39.1885
       ]
     },
+    "SLA": {
+      "name": "Old Slave Market",
+      "icon": "🛍️",
+      "blurb": "The site of East Africa's last open slave market in Stone Town, now a memorial and cathedral.",
+      "at": [
+        -6.165,
+        39.1914
+      ]
+    },
     "SPI": {
       "name": "Spice farm tour",
       "icon": "📍",
@@ -36,6 +45,15 @@
       "at": [
         -6.16,
         39.188
+      ]
+    },
+    "DHO": {
+      "name": "Dhow sunset sail",
+      "icon": "⛴️",
+      "blurb": "A sunset sail on a wooden dhow, the boat that carried the monsoon trade.",
+      "at": [
+        -6.16,
+        39.185
       ]
     },
     "PRI": {
@@ -56,6 +74,15 @@
         39.41
       ]
     },
+    "NUN": {
+      "name": "Nungwi",
+      "icon": "🗺️",
+      "blurb": "A beach village at Zanzibar's northern tip where dhows are still built by hand.",
+      "at": [
+        -5.7267,
+        39.2967
+      ]
+    },
     "MNE": {
       "name": "Mnemba snorkel",
       "icon": "🗺️",
@@ -72,6 +99,15 @@
       "at": [
         -6.222,
         39.2249
+      ]
+    },
+    "ZPT": {
+      "name": "Zanzibar ferry port",
+      "icon": "⚓",
+      "blurb": "Stone Town's harbour, where ferries cross to Dar es Salaam.",
+      "at": [
+        -6.157,
+        39.189
       ]
     },
     "FTK": {
@@ -92,6 +128,15 @@
         76.242
       ]
     },
+    "JEW": {
+      "name": "Jew Town spice market",
+      "icon": "🛍️",
+      "blurb": "Kochi's old Jewish quarter of spice warehouses, antique shops and a 1568 synagogue.",
+      "at": [
+        9.9575,
+        76.26
+      ]
+    },
     "PAR": {
       "name": "Paradesi Synagogue",
       "icon": "📍",
@@ -99,6 +144,15 @@
       "at": [
         9.957,
         76.2595
+      ]
+    },
+    "MAT": {
+      "name": "Mattancherry Palace",
+      "icon": "🏰",
+      "blurb": "A palace the Portuguese gave the Raja of Kochi, with Hindu murals.",
+      "at": [
+        9.9583,
+        76.2592
       ]
     },
     "KAT": {
@@ -110,6 +164,15 @@
         76.246
       ]
     },
+    "PEP": {
+      "name": "Pepper warehouse",
+      "icon": "📍",
+      "blurb": "An old spice warehouse in Kochi, once full of the black pepper that drew traders here.",
+      "at": [
+        9.96,
+        76.258
+      ]
+    },
     "ALL": {
       "name": "Alleppey backwaters",
       "icon": "🗺️",
@@ -117,6 +180,24 @@
       "at": [
         9.4981,
         76.3388
+      ]
+    },
+    "MUN": {
+      "name": "Munnar tea",
+      "icon": "☕",
+      "blurb": "Hills of tea estates in Kerala's Western Ghats.",
+      "at": [
+        10.0889,
+        77.0595
+      ]
+    },
+    "THE": {
+      "name": "Thekkady spice gardens",
+      "icon": "🗺️",
+      "blurb": "Spice farms of cardamom, pepper and cinnamon near Periyar's forest.",
+      "at": [
+        9.6,
+        77.1667
       ]
     },
     "COK": {
@@ -128,6 +209,15 @@
         76.4019
       ]
     },
+    "ERN": {
+      "name": "Ernakulam port",
+      "icon": "⚓",
+      "blurb": "Kochi's busy mainland harbour.",
+      "at": [
+        9.9816,
+        76.2999
+      ]
+    },
     "MEL": {
       "name": "Melaka",
       "icon": "🗺️",
@@ -137,6 +227,15 @@
         102.2501
       ]
     },
+    "JON": {
+      "name": "Jonker Street",
+      "icon": "🏘️",
+      "blurb": "Melaka's street of old shophouses and a weekend night market.",
+      "at": [
+        2.195,
+        102.247
+      ]
+    },
     "STP": {
       "name": "St. Paul's Hill",
       "icon": "📍",
@@ -144,6 +243,24 @@
       "at": [
         2.193,
         102.249
+      ]
+    },
+    "BAB": {
+      "name": "Baba Nyonya Heritage Museum",
+      "icon": "🏛️",
+      "blurb": "A townhouse museum of the Peranakan Chinese, who blended Chinese and Malay ways.",
+      "at": [
+        2.196,
+        102.246
+      ]
+    },
+    "PET": {
+      "name": "Petronas Towers",
+      "icon": "🗼",
+      "blurb": "Kuala Lumpur's twin towers, linked by a skybridge high above the city.",
+      "at": [
+        3.1579,
+        101.7116
       ]
     },
     "BAT": {
@@ -182,6 +299,11 @@
         101.6936
       ]
     },
+    "NAS": {
+      "name": "Nasi lemak",
+      "icon": "📍",
+      "blurb": "Malaysia's national dish: coconut rice with sambal, peanuts and anchovies."
+    },
     "KUL": {
       "name": "KLIA",
       "icon": "✈️",
@@ -190,6 +312,45 @@
         2.7456,
         101.7099
       ]
+    },
+    "PKL": {
+      "name": "Port Klang",
+      "icon": "⚓",
+      "blurb": "Malaysia's busiest port, on the Strait of Malacca.",
+      "at": [
+        3,
+        101.4
+      ]
+    },
+    "$DHW": {
+      "name": "Monsoon dhow",
+      "icon": "🚆",
+      "blurb": "A dhow sailing on the monsoon winds, as Indian Ocean traders did for centuries."
+    },
+    "$FLY": {
+      "name": "Flight via Dubai",
+      "icon": "✈️",
+      "blurb": "A flight via Dubai."
+    },
+    "$FRE": {
+      "name": "Freighter across the Bay of Bengal",
+      "icon": "🏝️",
+      "blurb": "A passage on a cargo ship across the Bay of Bengal."
+    },
+    "$CEY": {
+      "name": "Colombo stopover",
+      "icon": "🚆",
+      "blurb": "A stop in Sri Lanka's port city, an old harbour of the cinnamon trade."
+    },
+    "$CHE": {
+      "name": "Flight via Chennai",
+      "icon": "✈️",
+      "blurb": "A flight via Chennai."
+    },
+    "$MAL": {
+      "name": "Maldives stopover",
+      "icon": "🚆",
+      "blurb": "A stop in the Maldives."
     }
   }
 }

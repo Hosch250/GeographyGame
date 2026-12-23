@@ -2,6 +2,366 @@
   "deck": "milford",
   "title": "Milford Track",
   "tiles": {
+    "TEA": {
+      "name": "Te Anau",
+      "icon": "🎒",
+      "blurb": "The lakeside town that is the gateway to Fiordland and the Milford Track.",
+      "at": [
+        -45.4145,
+        167.718
+      ]
+    },
+    "TDN": {
+      "name": "Te Anau Downs",
+      "icon": "🎒",
+      "blurb": "The wharf on Lake Te Anau where boats leave for the start of the track.",
+      "at": [
+        -45.2069,
+        167.8172
+      ]
+    },
+    "GLA": {
+      "name": "Glade Wharf",
+      "icon": "🎒",
+      "blurb": "The landing at the head of Lake Te Anau where the walk begins.",
+      "at": [
+        -44.935,
+        167.855
+      ]
+    },
+    "GLW": {
+      "name": "Glowworm caves",
+      "icon": "🥾",
+      "blurb": "Caves under Lake Te Anau lit by thousands of glowworms.",
+      "at": [
+        -45.35,
+        167.78
+      ]
+    },
+    "BIR": {
+      "name": "Punanga Manu o Te Anau bird sanctuary",
+      "icon": "🐾",
+      "blurb": "A sanctuary in Te Anau caring for rare native birds such as the takahē.",
+      "at": [
+        -45.42,
+        167.71
+      ]
+    },
+    "GLH": {
+      "name": "Glade House",
+      "icon": "⛺",
+      "blurb": "The first lodge for guided walkers, built in 1895 near the head of the lake.",
+      "at": [
+        -44.935,
+        167.865
+      ]
+    },
+    "SWI": {
+      "name": "Swing bridge over the Clinton",
+      "icon": "🌉",
+      "blurb": "A long swing bridge over the clear Clinton River near the start.",
+      "at": [
+        -44.93,
+        167.865
+      ]
+    },
+    "WET": {
+      "name": "Wetland walk",
+      "icon": "🥾",
+      "blurb": "A boardwalk across a wetland of mosses, sundews and orchids.",
+      "at": [
+        -44.91,
+        167.87
+      ]
+    },
+    "CLI": {
+      "name": "Clinton River",
+      "icon": "🏞️",
+      "blurb": "A crystal-clear river the track follows up its valley for a day.",
+      "at": [
+        -44.9,
+        167.88
+      ]
+    },
+    "TRO": {
+      "name": "Trout in the clear pools",
+      "icon": "🥾",
+      "blurb": "Brown trout visible in the Clinton's clear pools.",
+      "at": [
+        -44.9,
+        167.88
+      ]
+    },
+    "CLH": {
+      "name": "Clinton Hut",
+      "icon": "🛖",
+      "blurb": "The first public hut, in beech forest beside the Clinton River.",
+      "at": [
+        -44.9022,
+        167.8781
+      ]
+    },
+    "BEE": {
+      "name": "Beech forest",
+      "icon": "🌲",
+      "blurb": "Mossy southern beech forest, home to tiny riflemen and fantails.",
+      "at": [
+        -44.88,
+        167.86
+      ]
+    },
+    "HIR": {
+      "name": "Hirere Falls",
+      "icon": "💦",
+      "blurb": "A waterfall a short walk off the track in the Clinton valley.",
+      "at": [
+        -44.85,
+        167.81
+      ]
+    },
+    "PRA": {
+      "name": "Prairie Lake",
+      "icon": "💧",
+      "blurb": "A small lake with a view of the waterfalls in the upper Clinton valley.",
+      "at": [
+        -44.83,
+        167.8
+      ]
+    },
+    "BUS": {
+      "name": "Bus Stop shelter",
+      "icon": "🚌",
+      "blurb": "A small shelter named for the way walkers waited out rain there.",
+      "at": [
+        -44.81,
+        167.79
+      ]
+    },
+    "HID": {
+      "name": "Hidden Lake",
+      "icon": "💧",
+      "blurb": "A small lake below a waterfall near Pompolona.",
+      "at": [
+        -44.82,
+        167.79
+      ]
+    },
+    "POM": {
+      "name": "Pompolona Lodge",
+      "icon": "🛖",
+      "blurb": "The guided walkers' lodge in the upper Clinton valley.",
+      "at": [
+        -44.8,
+        167.78
+      ]
+    },
+    "MIN": {
+      "name": "Mintaro Hut",
+      "icon": "🛖",
+      "blurb": "The public hut at the foot of the climb to Mackinnon Pass.",
+      "at": [
+        -44.795,
+        167.78
+      ]
+    },
+    "WAT": {
+      "name": "Waterfalls after rain",
+      "icon": "💦",
+      "blurb": "Hundreds of waterfalls that pour off the cliffs after Fiordland's heavy rain.",
+      "at": [
+        -44.8,
+        167.77
+      ]
+    },
+    "BLV": {
+      "name": "Black Lake",
+      "icon": "💧",
+      "blurb": "A small lake on the way up to Mackinnon Pass.",
+      "at": [
+        -44.79,
+        167.78
+      ]
+    },
+    "ZIG": {
+      "name": "The zigzags",
+      "icon": "🥾",
+      "blurb": "Eleven switchbacks climbing about 500 metres up to the pass.",
+      "at": [
+        -44.79,
+        167.77
+      ]
+    },
+    "MAC": {
+      "name": "Mackinnon Memorial",
+      "icon": "🗿",
+      "blurb": "A stone cairn on the pass honouring Quintin Mackinnon, who found this route in 1888.",
+      "at": [
+        -44.7983,
+        167.7653
+      ]
+    },
+    "MPA": {
+      "name": "Mackinnon Pass",
+      "icon": "🏔️",
+      "blurb": "The track's high point at 1,154 metres, between two deep glacial valleys.",
+      "at": [
+        -44.7983,
+        167.7653
+      ]
+    },
+    "PAS": {
+      "name": "Pass Hut",
+      "icon": "🏔️",
+      "blurb": "A shelter on the pass where walkers stop for a hot drink.",
+      "at": [
+        -44.799,
+        167.763
+      ]
+    },
+    "KEA": {
+      "name": "Keas at the pass",
+      "icon": "🏔️",
+      "blurb": "The world's only alpine parrot, cheeky and fond of tugging at packs.",
+      "at": [
+        -44.798,
+        167.765
+      ]
+    },
+    "LAK": {
+      "name": "Lake Mintaro view",
+      "icon": "💧",
+      "blurb": "A view from the pass back down to Lake Mintaro.",
+      "at": [
+        -44.798,
+        167.77
+      ]
+    },
+    "TAR": {
+      "name": "Tarns on the pass",
+      "icon": "🏔️",
+      "blurb": "Small alpine pools scattered across Mackinnon Pass.",
+      "at": [
+        -44.798,
+        167.766
+      ]
+    },
+    "ANE": {
+      "name": "Andersons Cascades",
+      "icon": "💦",
+      "blurb": "A waterfall beside the steep descent from the pass.",
+      "at": [
+        -44.78,
+        167.75
+      ]
+    },
+    "ROA": {
+      "name": "Roaring Burn",
+      "icon": "🥾",
+      "blurb": "A gorge of rushing cascades on the descent from the pass.",
+      "at": [
+        -44.77,
+        167.75
+      ]
+    },
+    "QUI": {
+      "name": "Quintin Lodge",
+      "icon": "🛖",
+      "blurb": "The guided walkers' lodge at the foot of the pass.",
+      "at": [
+        -44.765,
+        167.74
+      ]
+    },
+    "SUT": {
+      "name": "Sutherland Falls",
+      "icon": "💦",
+      "blurb": "A 580-metre waterfall, among the tallest in New Zealand, a side trip from Quintin.",
+      "at": [
+        -44.8,
+        167.73
+      ]
+    },
+    "DUM": {
+      "name": "Dumpling Hut",
+      "icon": "🛖",
+      "blurb": "The last public hut, in forest below the pass.",
+      "at": [
+        -44.74,
+        167.75
+      ]
+    },
+    "ARA": {
+      "name": "Arthur River",
+      "icon": "🏞️",
+      "blurb": "A wide river the track follows down to Milford Sound.",
+      "at": [
+        -44.7,
+        167.76
+      ]
+    },
+    "MAK": {
+      "name": "Mackay Falls",
+      "icon": "💦",
+      "blurb": "A waterfall named for one of the track's explorers.",
+      "at": [
+        -44.72,
+        167.76
+      ]
+    },
+    "BEL": {
+      "name": "Bell Rock",
+      "icon": "🥾",
+      "blurb": "A hollow rock shaped like a bell that walkers can crawl inside.",
+      "at": [
+        -44.72,
+        167.76
+      ]
+    },
+    "LAD": {
+      "name": "Lake Ada",
+      "icon": "💧",
+      "blurb": "A long lake beside the track, formed by a landslide.",
+      "at": [
+        -44.7,
+        167.77
+      ]
+    },
+    "GIA": {
+      "name": "Giant Gate Falls",
+      "icon": "💦",
+      "blurb": "A waterfall with a picnic shelter near the end of the track.",
+      "at": [
+        -44.69,
+        167.78
+      ]
+    },
+    "SAN": {
+      "name": "Sandflies at Sandfly Point",
+      "icon": "🏜️",
+      "blurb": "The biting sandflies, Fiordland's most famous pest.",
+      "at": [
+        -44.68,
+        167.8
+      ]
+    },
+    "SFP": {
+      "name": "Sandfly Point",
+      "icon": "🏁",
+      "blurb": "The end of the track, where boats carry walkers across to Milford.",
+      "at": [
+        -44.68,
+        167.81
+      ]
+    },
+    "MIT": {
+      "name": "Mitre Peak Lodge",
+      "icon": "🏔️",
+      "blurb": "The lodge where guided walkers finish, facing Mitre Peak.",
+      "at": [
+        -44.67,
+        167.92
+      ]
+    },
     "MSC": {
       "name": "Milford Sound cruise",
       "icon": "🏁",
@@ -10,6 +370,62 @@
         -44.6414,
         167.8974
       ]
+    },
+    "STI": {
+      "name": "Stirling Falls",
+      "icon": "💦",
+      "blurb": "A waterfall dropping straight into Milford Sound.",
+      "at": [
+        -44.63,
+        167.87
+      ]
+    },
+    "SEA": {
+      "name": "Seals on Seal Rock",
+      "icon": "🥾",
+      "blurb": "New Zealand fur seals basking on rocks in the sound.",
+      "at": [
+        -44.61,
+        167.85
+      ]
+    },
+    "KAY": {
+      "name": "Kayaking the Sound",
+      "icon": "⛴️",
+      "blurb": "Paddling Milford Sound under cliffs and waterfalls.",
+      "at": [
+        -44.64,
+        167.9
+      ]
+    },
+    "UND": {
+      "name": "Underwater Observatory",
+      "icon": "🥾",
+      "blurb": "A floating observatory looking at black coral in Milford Sound.",
+      "at": [
+        -44.65,
+        167.9
+      ]
+    },
+    "$BOA": {
+      "name": "Lake Te Anau boat",
+      "icon": "⛴️",
+      "blurb": "The boat from Te Anau Downs to Glade Wharf at the start of the track."
+    },
+    "$WAT": {
+      "name": "Water taxi from Sandfly Point",
+      "icon": "🏜️",
+      "blurb": "The boat from Sandfly Point across to Milford at the end of the track."
+    },
+    "$COA": {
+      "name": "Coach back to Te Anau",
+      "icon": "🚌",
+      "blurb": "The coach from Milford Sound back to Te Anau through the Homer Tunnel."
+    },
+    "$HEL": {
+      "name": "Helicopter over the flood",
+      "icon": "🥾",
+      "blurb": "A helicopter that lifts walkers over flooded sections in heavy rain."
     }
   }
 }

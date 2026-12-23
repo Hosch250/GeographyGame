@@ -2,6 +2,78 @@
   "deck": "route66",
   "title": "Route 66",
   "tiles": {
+    "BEG": {
+      "name": "Begin Route 66 sign",
+      "icon": "📍",
+      "blurb": "The brown sign on Adams Street in Chicago marking the start of Route 66.",
+      "at": [
+        41.8794,
+        -87.6244
+      ]
+    },
+    "LOU": {
+      "name": "Lou Mitchell's breakfast",
+      "icon": "📍",
+      "blurb": "A Chicago diner near the start of the road, serving breakfast since 1923.",
+      "at": [
+        41.8792,
+        -87.6409
+      ]
+    },
+    "ART": {
+      "name": "Art Institute",
+      "icon": "📍",
+      "blurb": "Chicago's great art museum, guarded by two bronze lions.",
+      "at": [
+        41.8796,
+        -87.6237
+      ]
+    },
+    "BEA": {
+      "name": "The Bean",
+      "icon": "📍",
+      "blurb": "Cloud Gate, the mirrored steel sculpture in Millennium Park.",
+      "at": [
+        41.8827,
+        -87.6233
+      ]
+    },
+    "GEM": {
+      "name": "Gemini Giant, Wilmington",
+      "icon": "📍",
+      "blurb": "A giant fibreglass astronaut holding a rocket outside a diner in Illinois.",
+      "at": [
+        41.3089,
+        -88.1464
+      ]
+    },
+    "PON": {
+      "name": "Pontiac Route 66 museum",
+      "icon": "🏛️",
+      "blurb": "A small-town Illinois museum of Route 66 history.",
+      "at": [
+        40.8803,
+        -88.6297
+      ]
+    },
+    "SPR": {
+      "name": "Springfield and Lincoln's Home",
+      "icon": "🗺️",
+      "blurb": "Illinois's capital, where Abraham Lincoln lived before he became president.",
+      "at": [
+        39.7973,
+        -89.645
+      ]
+    },
+    "COZ": {
+      "name": "Cozy Dog Drive In",
+      "icon": "🚗",
+      "blurb": "A Springfield diner that claims to have invented the corn dog on a stick.",
+      "at": [
+        39.765,
+        -89.68
+      ]
+    },
     "ORD": {
       "name": "O'Hare Airport",
       "icon": "✈️",
@@ -20,6 +92,173 @@
         -77.0063
       ]
     },
+    "CHA": {
+      "name": "Chain of Rocks Bridge",
+      "icon": "🌉",
+      "blurb": "An old bridge over the Mississippi with a famous 22-degree bend in the middle.",
+      "at": [
+        38.76,
+        -90.175
+      ]
+    },
+    "ARC": {
+      "name": "Gateway Arch",
+      "icon": "📍",
+      "blurb": "The 630-foot stainless-steel arch in St. Louis, the gateway to the West.",
+      "at": [
+        38.6247,
+        -90.1848
+      ]
+    },
+    "TED": {
+      "name": "Ted Drewes frozen custard",
+      "icon": "📍",
+      "blurb": "A St. Louis stand serving custard so thick it is handed out upside down.",
+      "at": [
+        38.5875,
+        -90.285
+      ]
+    },
+    "MER": {
+      "name": "Meramec Caverns",
+      "icon": "📍",
+      "blurb": "A Missouri cave billboarded for miles, said to have hidden Jesse James.",
+      "at": [
+        38.2333,
+        -91.0833
+      ]
+    },
+    "GAL": {
+      "name": "Galena, Kansas",
+      "icon": "📍",
+      "blurb": "A Kansas mining town on the road's short 13-mile run through the state.",
+      "at": [
+        37.0759,
+        -94.6396
+      ]
+    },
+    "BLU": {
+      "name": "Blue Whale of Catoosa",
+      "icon": "🐾",
+      "blurb": "A smiling blue whale built in a pond in Oklahoma in the 1970s.",
+      "at": [
+        36.1958,
+        -95.7206
+      ]
+    },
+    "TUL": {
+      "name": "Tulsa Art Deco",
+      "icon": "📍",
+      "blurb": "The Oklahoma oil city of Art Deco towers, home of Route 66's founder Cyrus Avery.",
+      "at": [
+        36.154,
+        -95.9928
+      ]
+    },
+    "POP": {
+      "name": "Pops soda ranch",
+      "icon": "📍",
+      "blurb": "A soda stop in Arcadia with a 66-foot bottle sculpture lit up at night.",
+      "at": [
+        35.6595,
+        -97.327
+      ]
+    },
+    "OKC": {
+      "name": "Oklahoma City memorial",
+      "icon": "🗿",
+      "blurb": "The memorial to the 168 people killed in the 1995 Oklahoma City bombing.",
+      "at": [
+        35.4729,
+        -97.517
+      ]
+    },
+    "CLI": {
+      "name": "Clinton Route 66 museum",
+      "icon": "🏛️",
+      "blurb": "Oklahoma's state museum of Route 66 history.",
+      "at": [
+        35.5153,
+        -98.967
+      ]
+    },
+    "STL": {
+      "name": "St. Louis Lambert Airport",
+      "icon": "✈️",
+      "blurb": "St. Louis's main airport.",
+      "at": [
+        38.7487,
+        -90.37
+      ]
+    },
+    "CAD": {
+      "name": "Cadillac Ranch",
+      "icon": "📍",
+      "blurb": "Ten Cadillacs buried nose-first in a Texas field, covered in spray paint.",
+      "at": [
+        35.1872,
+        -101.9871
+      ]
+    },
+    "BIG": {
+      "name": "Big Texan steak challenge",
+      "icon": "🍽️",
+      "blurb": "An Amarillo steakhouse where a 72-ounce steak is free if finished in an hour.",
+      "at": [
+        35.1931,
+        -101.7547
+      ]
+    },
+    "MID": {
+      "name": "Midpoint Café, Adrian",
+      "icon": "☕",
+      "blurb": "A café in Adrian, Texas, at the exact midpoint between Chicago and Los Angeles.",
+      "at": [
+        35.2742,
+        -102.665
+      ]
+    },
+    "TUC": {
+      "name": "Tucumcari motel neon",
+      "icon": "🚗",
+      "blurb": "A New Mexico town of glowing neon motel signs.",
+      "at": [
+        35.1717,
+        -103.725
+      ]
+    },
+    "BLH": {
+      "name": "Blue Hole, Santa Rosa",
+      "icon": "📍",
+      "blurb": "A deep, clear blue spring in Santa Rosa, popular with divers.",
+      "at": [
+        34.9406,
+        -104.6728
+      ]
+    },
+    "SFE": {
+      "name": "Santa Fe loop",
+      "icon": "🗺️",
+      "blurb": "The pre-1937 loop of the road through New Mexico's old adobe capital.",
+      "at": [
+        35.687,
+        -105.9378
+      ]
+    },
+    "ABQ": {
+      "name": "Albuquerque Old Town",
+      "icon": "🏘️",
+      "blurb": "The plaza and adobe church at the heart of Albuquerque, founded in 1706.",
+      "at": [
+        35.0962,
+        -106.6698
+      ]
+    },
+    "GRE": {
+      "name": "Green chile cheeseburger",
+      "icon": "📍",
+      "blurb": "New Mexico's favourite burger, topped with roasted green chiles."
+    },
     "ABA": {
       "name": "Albuquerque Sunport",
       "icon": "✈️",
@@ -27,6 +266,96 @@
       "at": [
         35.0402,
         -106.6091
+      ]
+    },
+    "PET": {
+      "name": "Petrified Forest and Painted Desert",
+      "icon": "🏜️",
+      "blurb": "A park of fossilised logs and colourful badlands, the only national park Route 66 crosses.",
+      "at": [
+        35.0656,
+        -109.782
+      ]
+    },
+    "WIG": {
+      "name": "Wigwam Motel, Holbrook",
+      "icon": "🚗",
+      "blurb": "A 1950s motel of concrete teepees in Holbrook, Arizona.",
+      "at": [
+        34.9025,
+        -110.165
+      ]
+    },
+    "STA": {
+      "name": "Standin' on the Corner, Winslow",
+      "icon": "📍",
+      "blurb": "A Winslow street corner made famous by the Eagles song.",
+      "at": [
+        35.0242,
+        -110.6966
+      ]
+    },
+    "MET": {
+      "name": "Meteor Crater",
+      "icon": "🌋",
+      "blurb": "A crater almost a mile wide left by a meteorite 50,000 years ago.",
+      "at": [
+        35.0275,
+        -111.0225
+      ]
+    },
+    "GCA": {
+      "name": "Grand Canyon detour",
+      "icon": "🏞️",
+      "blurb": "A detour north from Williams to the South Rim of the Grand Canyon.",
+      "at": [
+        36.0544,
+        -112.1401
+      ]
+    },
+    "SEL": {
+      "name": "Seligman",
+      "icon": "📍",
+      "blurb": "An Arizona town that helped save the old road, full of Route 66 shops.",
+      "at": [
+        35.325,
+        -112.8769
+      ]
+    },
+    "OAT": {
+      "name": "Oatman burros",
+      "icon": "📍",
+      "blurb": "A gold-rush town in Arizona where wild burros wander the main street.",
+      "at": [
+        35.0264,
+        -114.3833
+      ]
+    },
+    "ROY": {
+      "name": "Roy's Motel and Café, Amboy",
+      "icon": "🚗",
+      "blurb": "A 1938 motel and café in the Mojave with a famous boomerang sign.",
+      "at": [
+        34.5583,
+        -115.7442
+      ]
+    },
+    "BAG": {
+      "name": "Bagdad Café",
+      "icon": "☕",
+      "blurb": "A desert café in Newberry Springs made famous by a 1987 film.",
+      "at": [
+        34.8264,
+        -116.6889
+      ]
+    },
+    "SAN": {
+      "name": "Santa Monica Pier, end of the trail",
+      "icon": "🍽️",
+      "blurb": "The pier in Santa Monica where a sign marks the end of the trail.",
+      "at": [
+        34.0092,
+        -118.4975
       ]
     },
     "LAX": {
@@ -37,6 +366,36 @@
         33.9416,
         -118.4085
       ]
+    },
+    "$DRV": {
+      "name": "Long drive across the plains",
+      "icon": "🚗",
+      "blurb": "A long, straight drive across the open Great Plains."
+    },
+    "$MOJ": {
+      "name": "Across the Mojave",
+      "icon": "🚆",
+      "blurb": "The road across the Mojave Desert to California."
+    },
+    "$OZA": {
+      "name": "Through the Ozarks",
+      "icon": "🚆",
+      "blurb": "The road through the wooded hills of the Missouri Ozarks."
+    },
+    "$SWC": {
+      "name": "Southwest Chief train",
+      "icon": "🚂",
+      "blurb": "Amtrak's train from Chicago to Los Angeles, much of it along the old road."
+    },
+    "$CON": {
+      "name": "Convertible rental",
+      "icon": "🚆",
+      "blurb": "A convertible rented for the classic road trip."
+    },
+    "$MOT": {
+      "name": "Harley-Davidson rental",
+      "icon": "🚆",
+      "blurb": "A motorcycle rented for the ride west."
     }
   }
 }

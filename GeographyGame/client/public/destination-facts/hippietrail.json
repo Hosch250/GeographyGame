@@ -2,6 +2,15 @@
   "deck": "hippietrail",
   "title": "Hippie Trail",
   "tiles": {
+    "PUD": {
+      "name": "The Pudding Shop",
+      "icon": "🍮",
+      "blurb": "The Istanbul café where travellers on the 1960s Hippie Trail swapped tips and found rides east.",
+      "at": [
+        41.01,
+        28.977
+      ]
+    },
     "HAS": {
       "name": "Hagia Sophia",
       "icon": "🕌",
@@ -54,6 +63,51 @@
       "at": [
         41.0083,
         28.9716
+      ]
+    },
+    "BOS": {
+      "name": "Bosphorus ferry to Anadolu Kavağı",
+      "icon": "⛴️",
+      "blurb": "The ferry up the Bosphorus to a fishing village near the Black Sea.",
+      "at": [
+        41.175,
+        29.09
+      ]
+    },
+    "PRI": {
+      "name": "Princes' Islands",
+      "icon": "🏝️",
+      "blurb": "Car-free islands off Istanbul where horse-drawn carriages and bikes get around.",
+      "at": [
+        40.86,
+        29.12
+      ]
+    },
+    "BUR": {
+      "name": "Bursa day trip",
+      "icon": "🚌",
+      "blurb": "The first Ottoman capital, known for its mosques, silk and Turkish baths.",
+      "at": [
+        40.1885,
+        29.061
+      ]
+    },
+    "HAY": {
+      "name": "Haydarpaşa Station",
+      "icon": "🚉",
+      "blurb": "Istanbul's old Asian-side station, where trains left for the east.",
+      "at": [
+        40.997,
+        29.019
+      ]
+    },
+    "OTO": {
+      "name": "Topkapı bus station",
+      "icon": "🚌",
+      "blurb": "Istanbul's main bus station, for buses into Asia.",
+      "at": [
+        41.04,
+        28.895
       ]
     },
     "GOL": {
@@ -128,6 +182,15 @@
         51.6555
       ]
     },
+    "KSH": {
+      "name": "Kashan gardens and houses",
+      "icon": "🌹",
+      "blurb": "An Iranian oasis town of Persian gardens and grand merchants' houses.",
+      "at": [
+        33.985,
+        51.41
+      ]
+    },
     "ABY": {
       "name": "Abyaneh village",
       "icon": "🏘️",
@@ -137,6 +200,24 @@
         51.604
       ]
     },
+    "THR": {
+      "name": "Tehran railway station",
+      "icon": "🚉",
+      "blurb": "Tehran's main railway station.",
+      "at": [
+        35.655,
+        51.406
+      ]
+    },
+    "GTM": {
+      "name": "Golden Temple and its langar",
+      "icon": "🛕",
+      "blurb": "The holiest Sikh shrine in Amritsar, whose free kitchen feeds tens of thousands every day.",
+      "at": [
+        31.62,
+        74.8765
+      ]
+    },
     "WAG": {
       "name": "Wagah border ceremony",
       "icon": "🎺",
@@ -144,6 +225,24 @@
       "at": [
         31.6047,
         74.5734
+      ]
+    },
+    "JAL": {
+      "name": "Jallianwala Bagh",
+      "icon": "🕯️",
+      "blurb": "The garden in Amritsar where British troops fired on a crowd in 1919.",
+      "at": [
+        31.6206,
+        74.88
+      ]
+    },
+    "PHG": {
+      "name": "Paharganj",
+      "icon": "🎒",
+      "blurb": "Delhi's backpacker district of cheap hotels near the station.",
+      "at": [
+        28.644,
+        77.212
       ]
     },
     "CHC": {
@@ -182,6 +281,51 @@
         77.2507
       ]
     },
+    "TAJ": {
+      "name": "Taj Mahal day trip",
+      "icon": "🕌",
+      "blurb": "A day trip to the marble tomb in Agra.",
+      "at": [
+        27.1751,
+        78.0421
+      ]
+    },
+    "RSH": {
+      "name": "Rishikesh and the Beatles ashram",
+      "icon": "🧘",
+      "blurb": "The yoga town on the Ganges where the Beatles studied meditation in 1968.",
+      "at": [
+        30.0869,
+        78.2676
+      ]
+    },
+    "ASR": {
+      "name": "Amritsar Junction",
+      "icon": "🚉",
+      "blurb": "Amritsar's main station.",
+      "at": [
+        31.633,
+        74.867
+      ]
+    },
+    "NDL": {
+      "name": "New Delhi Station",
+      "icon": "🚉",
+      "blurb": "Delhi's busiest station.",
+      "at": [
+        28.643,
+        77.219
+      ]
+    },
+    "DEL": {
+      "name": "Palam Airport",
+      "icon": "✈️",
+      "blurb": "Delhi's airport, once called Palam.",
+      "at": [
+        28.5562,
+        77.1
+      ]
+    },
     "FRK": {
       "name": "Freak Street",
       "icon": "☮️",
@@ -189,6 +333,15 @@
       "at": [
         27.703,
         85.308
+      ]
+    },
+    "DUR": {
+      "name": "Durbar Square",
+      "icon": "🛕",
+      "blurb": "The old royal square in Kathmandu, full of pagoda temples.",
+      "at": [
+        27.7042,
+        85.3069
       ]
     },
     "SWY": {
@@ -227,6 +380,24 @@
         85.4282
       ]
     },
+    "NAG": {
+      "name": "Himalayan sunrise at Nagarkot",
+      "icon": "🏔️",
+      "blurb": "A hill village above the Kathmandu Valley with sunrise views of the Himalaya.",
+      "at": [
+        27.7172,
+        85.52
+      ]
+    },
+    "POK": {
+      "name": "Pokhara and Phewa Lake",
+      "icon": "🛶",
+      "blurb": "A lake town under the Annapurna range, the end of many overland journeys.",
+      "at": [
+        28.2096,
+        83.9856
+      ]
+    },
     "KTM": {
       "name": "Tribhuvan Airport",
       "icon": "✈️",
@@ -235,6 +406,40 @@
         27.6966,
         85.3591
       ]
+    },
+    "RAT": {
+      "name": "Ratna Park bus park",
+      "icon": "🚌",
+      "blurb": "Kathmandu's old bus park.",
+      "at": [
+        27.705,
+        85.315
+      ]
+    },
+    "$MAG": {
+      "name": "Magic bus via Erzurum and Tabriz",
+      "icon": "🚌",
+      "blurb": "The overland buses through eastern Turkey and Iran."
+    },
+    "$VAN": {
+      "name": "Train and the Lake Van ferry",
+      "icon": "⛴️",
+      "blurb": "The train and the ferry across Lake Van in eastern Turkey."
+    },
+    "$KHY": {
+      "name": "Herat, Kabul and the Khyber Pass",
+      "icon": "⛰️",
+      "blurb": "The old route through Afghanistan and the Khyber Pass to Pakistan."
+    },
+    "$SUN": {
+      "name": "Bus over the Sunauli border",
+      "icon": "🚌",
+      "blurb": "The bus over the India–Nepal border at Sunauli."
+    },
+    "$FKT": {
+      "name": "Flight to Kathmandu",
+      "icon": "✈️",
+      "blurb": "A flight to Kathmandu."
     }
   }
 }

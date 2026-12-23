@@ -2,6 +2,33 @@
   "deck": "incatrail",
   "title": "Inca Trail",
   "tiles": {
+    "KMP": {
+      "name": "Km 82 Piscacucho",
+      "icon": "🎒",
+      "blurb": "The classic trailhead beside the Urubamba, where permits are checked and the four-day Inca Trail begins.",
+      "at": [
+        -13.2547,
+        -72.3567
+      ]
+    },
+    "SOR": {
+      "name": "Soraypampa",
+      "icon": "🏕️",
+      "blurb": "A high meadow camp below Salkantay's glaciers, the usual first night on the Salkantay route.",
+      "at": [
+        -13.3878,
+        -72.5653
+      ]
+    },
+    "MOL": {
+      "name": "Mollepata",
+      "icon": "🎒",
+      "blurb": "A farming town above the Apurímac valley where Salkantay treks pick up their mules and supplies.",
+      "at": [
+        -13.5089,
+        -72.5322
+      ]
+    },
     "LAR": {
       "name": "Lares hot springs",
       "icon": "♨️",
@@ -9,6 +36,51 @@
       "at": [
         -13.106,
         -72.046
+      ]
+    },
+    "KMC": {
+      "name": "Km 104 Chachabamba",
+      "icon": "🎒",
+      "blurb": "The start of the one-day Inca Trail, a short walk from the train line up to Wiñay Wayna.",
+      "at": [
+        -13.1567,
+        -72.5197
+      ]
+    },
+    "LLA": {
+      "name": "Llactapata",
+      "icon": "🏚️",
+      "blurb": "An Inca site on a ridge facing Machu Picchu, rediscovered by Hiram Bingham in 1912.",
+      "at": [
+        -13.1756,
+        -72.5728
+      ]
+    },
+    "MIS": {
+      "name": "Miskay",
+      "icon": "🌾",
+      "blurb": "A small camp along the Urubamba on the first easy stretch of the classic trail.",
+      "at": [
+        -13.2465,
+        -72.364
+      ]
+    },
+    "PAT": {
+      "name": "Patallacta",
+      "icon": "🧱",
+      "blurb": "Terraced Inca ruins, also called Llactapata, at the mouth of the Cusichaca valley.",
+      "at": [
+        -13.2433,
+        -72.38
+      ]
+    },
+    "CUS": {
+      "name": "Cusichaca valley",
+      "icon": "🏞️",
+      "blurb": "The side valley the trail follows from the Urubamba, dotted with Inca farm terraces.",
+      "at": [
+        -13.255,
+        -72.39
       ]
     },
     "HUM": {
@@ -20,6 +92,240 @@
         -72.586
       ]
     },
+    "SAP": {
+      "name": "Salkantay Pass",
+      "icon": "🏔️",
+      "blurb": "The 4,600-metre pass on the Salkantay trek, right under the sacred mountain's ice.",
+      "at": [
+        -13.3594,
+        -72.5617
+      ]
+    },
+    "HUA": {
+      "name": "Huacahuasi weavers",
+      "icon": "🧶",
+      "blurb": "A Quechua weaving community on the Lares route, known for bright handwoven textiles.",
+      "at": [
+        -13.15,
+        -72.0833
+      ]
+    },
+    "CHB": {
+      "name": "Chachabamba ruins",
+      "icon": "🏛️",
+      "blurb": "A ceremonial Inca site of fountains and baths at the start of the one-day trail.",
+      "at": [
+        -13.1556,
+        -72.5208
+      ]
+    },
+    "WAY": {
+      "name": "Wayllabamba",
+      "icon": "⛺",
+      "blurb": "The last village on the classic trail, where porters and hikers camp before the big climb.",
+      "at": [
+        -13.272,
+        -72.4183
+      ]
+    },
+    "PAU": {
+      "name": "Paucarcancha",
+      "icon": "⛺",
+      "blurb": "An Inca waystation where the trail from Salkantay joins the classic route.",
+      "at": [
+        -13.2853,
+        -72.425
+      ]
+    },
+    "HTS": {
+      "name": "Hatunchaca",
+      "icon": "⛺",
+      "blurb": "A camp on the climb above Wayllabamba, where the forest starts to thin.",
+      "at": [
+        -13.286,
+        -72.44
+      ]
+    },
+    "CHL": {
+      "name": "Chaullay",
+      "icon": "⛺",
+      "blurb": "A cloud-forest camp on the Salkantay route as it drops toward the Santa Teresa valley.",
+      "at": [
+        -13.26,
+        -72.59
+      ]
+    },
+    "CUY": {
+      "name": "Cuncani",
+      "icon": "⛺",
+      "blurb": "A highland village on the Lares trek, with herds of llamas and alpacas.",
+      "at": [
+        -13.15,
+        -72.15
+      ]
+    },
+    "LLU": {
+      "name": "Llulluchapampa",
+      "icon": "⛰️",
+      "blurb": "A grassy meadow camp just below Dead Woman's Pass, often the second night's stop.",
+      "at": [
+        -13.242,
+        -72.463
+      ]
+    },
+    "DWP": {
+      "name": "Dead Woman's Pass",
+      "icon": "🥶",
+      "blurb": "Warmiwañusca, at 4,215 metres the highest point and hardest climb of the classic trail.",
+      "at": [
+        -13.2394,
+        -72.4794
+      ]
+    },
+    "CLF": {
+      "name": "Cloud forest climb",
+      "icon": "🌳",
+      "blurb": "The steep stone path up from Wayllabamba through moss-hung cloud forest.",
+      "at": [
+        -13.26,
+        -72.445
+      ]
+    },
+    "INC": {
+      "name": "Inca staircase",
+      "icon": "🪜",
+      "blurb": "Long flights of original Inca stone steps, worn by centuries of travellers.",
+      "at": [
+        -13.223,
+        -72.52
+      ]
+    },
+    "COL": {
+      "name": "Collpapampa",
+      "icon": "🏞️",
+      "blurb": "A camp in the warm valley below the Salkantay pass, with hot showers in some lodges.",
+      "at": [
+        -13.24,
+        -72.6
+      ]
+    },
+    "IPA": {
+      "name": "Ipsaycocha Pass",
+      "icon": "🏔️",
+      "blurb": "A high pass on the Lares route, past glacial lakes and grazing alpacas.",
+      "at": [
+        -13.18,
+        -72.13
+      ]
+    },
+    "PAC": {
+      "name": "Pacaymayo",
+      "icon": "⛺",
+      "blurb": "The camp in the valley below Dead Woman's Pass, reached after the long descent.",
+      "at": [
+        -13.2353,
+        -72.495
+      ]
+    },
+    "RUK": {
+      "name": "Runkurakay camp",
+      "icon": "⛺",
+      "blurb": "A camp near the round Runkurakay ruins, at the foot of the trail's second pass.",
+      "at": [
+        -13.2297,
+        -72.5022
+      ]
+    },
+    "LLM": {
+      "name": "La Playa",
+      "icon": "⛺",
+      "blurb": "A riverside village on the Salkantay route, among banana and passion-fruit groves.",
+      "at": [
+        -13.19,
+        -72.6
+      ]
+    },
+    "PAA": {
+      "name": "Patacancha",
+      "icon": "⛺",
+      "blurb": "A traditional weaving village above Ollantaytambo on the Lares route.",
+      "at": [
+        -13.17,
+        -72.23
+      ]
+    },
+    "RUN": {
+      "name": "Runkurakay",
+      "icon": "🗿",
+      "blurb": "A small round Inca watchtower or tambo, set on the climb to the second pass.",
+      "at": [
+        -13.23,
+        -72.505
+      ]
+    },
+    "SAY": {
+      "name": "Sayacmarca",
+      "icon": "🏯",
+      "blurb": "An Inca citadel on a rocky spur, its name meaning 'inaccessible town'.",
+      "at": [
+        -13.228,
+        -72.518
+      ]
+    },
+    "QUN": {
+      "name": "Qunchamarca",
+      "icon": "🧱",
+      "blurb": "A small Inca site below Sayacmarca, among the trail's cloud-forest ruins.",
+      "at": [
+        -13.227,
+        -72.523
+      ]
+    },
+    "CHA": {
+      "name": "Chaquicocha",
+      "icon": "⛺",
+      "blurb": "A camp on the ridge between the second and third passes, with wide views of the Vilcabamba range.",
+      "at": [
+        -13.22,
+        -72.525
+      ]
+    },
+    "LLP": {
+      "name": "Llactapata viewpoint",
+      "icon": "🔭",
+      "blurb": "The lookout at Llactapata where Machu Picchu first appears across the valley.",
+      "at": [
+        -13.176,
+        -72.572
+      ]
+    },
+    "HID": {
+      "name": "Hidroeléctrica",
+      "icon": "🚂",
+      "blurb": "The hydroelectric station where Salkantay trekkers walk the railway to Aguas Calientes.",
+      "at": [
+        -13.1725,
+        -72.5703
+      ]
+    },
+    "COF": {
+      "name": "Santa Teresa coffee farm",
+      "icon": "☕",
+      "blurb": "A family farm in the Santa Teresa valley that grows, roasts and brews its own coffee.",
+      "at": [
+        -13.135,
+        -72.59
+      ]
+    },
+    "HOT": {
+      "name": "Cocalmayo hot springs",
+      "icon": "♨️",
+      "blurb": "Riverside thermal pools at Santa Teresa, a favourite soak on the Salkantay route.",
+      "at": [
+        -13.125,
+        -72.588
+      ]
+    },
     "OLL": {
       "name": "Ollantaytambo",
       "icon": "🏘️",
@@ -29,6 +335,51 @@
         -72.265
       ]
     },
+    "PHU": {
+      "name": "Phuyupatamarca",
+      "icon": "☁️",
+      "blurb": "An Inca site of ritual baths high on the ridge, the 'town above the clouds'.",
+      "at": [
+        -13.201,
+        -72.534
+      ]
+    },
+    "INT": {
+      "name": "Intipata terraces",
+      "icon": "🌿",
+      "blurb": "Broad Inca farming terraces on the slope below Phuyupatamarca.",
+      "at": [
+        -13.195,
+        -72.532
+      ]
+    },
+    "TUN": {
+      "name": "Inca tunnel",
+      "icon": "🕳️",
+      "blurb": "A short tunnel the Incas carved through the rock on the way to Phuyupatamarca.",
+      "at": [
+        -13.215,
+        -72.528
+      ]
+    },
+    "ORC": {
+      "name": "Orchid forest",
+      "icon": "🌸",
+      "blurb": "The last wooded stretch before Wiñay Wayna, where hundreds of orchid species grow.",
+      "at": [
+        -13.19,
+        -72.53
+      ]
+    },
+    "WIN": {
+      "name": "Wiñay Wayna",
+      "icon": "⛺",
+      "blurb": "Terraced Inca ruins, 'forever young', set on the steep slope above the Urubamba.",
+      "at": [
+        -13.1925,
+        -72.5306
+      ]
+    },
     "AGU": {
       "name": "Aguas Calientes",
       "icon": "🏘️",
@@ -36,6 +387,33 @@
       "at": [
         -13.155,
         -72.525
+      ]
+    },
+    "SUN": {
+      "name": "Sun Gate (Inti Punku)",
+      "icon": "🌄",
+      "blurb": "Inti Punku, the stone gateway where the trail first looks down on Machu Picchu at dawn.",
+      "at": [
+        -13.1683,
+        -72.5372
+      ]
+    },
+    "INB": {
+      "name": "Inca Bridge",
+      "icon": "🌉",
+      "blurb": "A gap in a cliff path, once crossed by removable logs, guarding Machu Picchu's back door.",
+      "at": [
+        -13.1617,
+        -72.5495
+      ]
+    },
+    "HUP": {
+      "name": "Huayna Picchu",
+      "icon": "⛰️",
+      "blurb": "The steep peak behind Machu Picchu, climbed by stone steps to temples near the top.",
+      "at": [
+        -13.1569,
+        -72.5464
       ]
     },
     "MPM": {
@@ -55,6 +433,26 @@
         -13.1631,
         -72.545
       ]
+    },
+    "$POR": {
+      "name": "Porter",
+      "icon": "🎒",
+      "blurb": "Quechua porters carry the tents, food and stoves, racing ahead to set up camp."
+    },
+    "$MUL": {
+      "name": "Mule train",
+      "icon": "🫏",
+      "blurb": "Mules carry the gear on the Salkantay and Lares routes, where pack animals are allowed."
+    },
+    "$TRN": {
+      "name": "PeruRail to Km 82",
+      "icon": "🚂",
+      "blurb": "The train from Cusco and Ollantaytambo that drops hikers at the Km 82 trailhead."
+    },
+    "$BUS": {
+      "name": "Consettur bus up to the ruins",
+      "icon": "🚌",
+      "blurb": "The switchback bus between Aguas Calientes and the gates of Machu Picchu."
     }
   }
 }

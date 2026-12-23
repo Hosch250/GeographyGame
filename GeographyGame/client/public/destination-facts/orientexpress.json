@@ -38,6 +38,42 @@
         2.3499
       ]
     },
+    "SEI": {
+      "name": "Seine dinner cruise",
+      "icon": "⛴️",
+      "blurb": "Dinner on a boat gliding past Notre-Dame and the Eiffel Tower lit up at night.",
+      "at": [
+        48.86,
+        2.31
+      ]
+    },
+    "MON": {
+      "name": "Montmartre",
+      "icon": "📍",
+      "blurb": "The hilltop artists' quarter of Paris, crowned by the white Sacré-Cœur.",
+      "at": [
+        48.8867,
+        2.3431
+      ]
+    },
+    "CAF": {
+      "name": "Café terrace",
+      "icon": "☕",
+      "blurb": "An afternoon at a Paris café terrace, watching the street go by.",
+      "at": [
+        48.854,
+        2.333
+      ]
+    },
+    "TRA": {
+      "name": "Le Train Bleu restaurant",
+      "icon": "🚂",
+      "blurb": "A gilded Belle Époque restaurant inside the Gare de Lyon, opened in 1901.",
+      "at": [
+        48.8447,
+        2.3739
+      ]
+    },
     "CDG": {
       "name": "Charles de Gaulle Airport",
       "icon": "✈️",
@@ -45,6 +81,24 @@
       "at": [
         49.0097,
         2.5479
+      ]
+    },
+    "GDL": {
+      "name": "Gare de Lyon",
+      "icon": "🚉",
+      "blurb": "The Paris station for trains south to the Alps and Italy.",
+      "at": [
+        48.8443,
+        2.3744
+      ]
+    },
+    "GDE": {
+      "name": "Gare de l'Est",
+      "icon": "🚉",
+      "blurb": "The Paris station where the original Orient Express departed in 1883.",
+      "at": [
+        48.8768,
+        2.3592
       ]
     },
     "SMS": {
@@ -83,6 +137,15 @@
         12.337
       ]
     },
+    "RIA": {
+      "name": "Rialto Bridge and market",
+      "icon": "🛍️",
+      "blurb": "Venice's oldest bridge over the Grand Canal, beside its busy fish and produce market.",
+      "at": [
+        45.438,
+        12.3358
+      ]
+    },
     "GCA": {
       "name": "Grand Canal by vaporetto",
       "icon": "📍",
@@ -92,6 +155,42 @@
         12.331
       ]
     },
+    "MUR": {
+      "name": "Murano glass",
+      "icon": "📍",
+      "blurb": "The island where Venice's glassmakers have worked for over 700 years.",
+      "at": [
+        45.4583,
+        12.3528
+      ]
+    },
+    "BUR": {
+      "name": "Burano",
+      "icon": "📍",
+      "blurb": "A lagoon island of brightly painted fishermen's houses and lacemakers.",
+      "at": [
+        45.4856,
+        12.4175
+      ]
+    },
+    "CIC": {
+      "name": "Cicchetti crawl",
+      "icon": "📍",
+      "blurb": "A crawl through Venice's bacari, small bars serving snacks and wine.",
+      "at": [
+        45.44,
+        12.33
+      ]
+    },
+    "HAR": {
+      "name": "Harry's Bar Bellini",
+      "icon": "🍷",
+      "blurb": "The Venetian bar where the Bellini cocktail was invented.",
+      "at": [
+        45.4325,
+        12.3356
+      ]
+    },
     "VCE": {
       "name": "Marco Polo Airport",
       "icon": "✈️",
@@ -99,6 +198,15 @@
       "at": [
         45.5053,
         12.3519
+      ]
+    },
+    "SLU": {
+      "name": "Santa Lucia Station",
+      "icon": "🚉",
+      "blurb": "Venice's station, opening straight onto the Grand Canal.",
+      "at": [
+        45.4411,
+        12.3211
       ]
     },
     "SCH": {
@@ -137,6 +245,42 @@
         16.3809
       ]
     },
+    "OPE": {
+      "name": "State Opera",
+      "icon": "🎭",
+      "blurb": "Vienna's grand opera house on the Ringstrasse, opened in 1869.",
+      "at": [
+        48.2031,
+        16.3692
+      ]
+    },
+    "SAC": {
+      "name": "Sachertorte at the Hotel Sacher",
+      "icon": "🛖",
+      "blurb": "The famous chocolate cake, eaten at the hotel where it was born.",
+      "at": [
+        48.2039,
+        16.3697
+      ]
+    },
+    "KAF": {
+      "name": "Coffeehouse",
+      "icon": "☕",
+      "blurb": "A long sit in a Viennese coffeehouse, a tradition UNESCO lists as cultural heritage.",
+      "at": [
+        48.21,
+        16.365
+      ]
+    },
+    "RIE": {
+      "name": "Riesenrad",
+      "icon": "📍",
+      "blurb": "The giant Ferris wheel in the Prater, turning since 1897.",
+      "at": [
+        48.2166,
+        16.3958
+      ]
+    },
     "HEU": {
       "name": "Heuriger wine tavern",
       "icon": "🍷",
@@ -162,6 +306,15 @@
       "at": [
         48.1103,
         16.5697
+      ]
+    },
+    "WHB": {
+      "name": "Wien Hauptbahnhof",
+      "icon": "🚉",
+      "blurb": "Vienna's main station, where trains leave for Budapest and the east.",
+      "at": [
+        48.185,
+        16.3778
       ]
     },
     "HAS": {
@@ -209,6 +362,24 @@
         28.9779
       ]
     },
+    "BOS": {
+      "name": "Bosphorus cruise",
+      "icon": "⛴️",
+      "blurb": "A cruise along the strait between Europe and Asia.",
+      "at": [
+        41.085,
+        29.05
+      ]
+    },
+    "PER": {
+      "name": "Pera Palace Hotel",
+      "icon": "🏰",
+      "blurb": "A hotel built in 1892 for Orient Express passengers, where Agatha Christie stayed.",
+      "at": [
+        41.0317,
+        28.9744
+      ]
+    },
     "HAM": {
       "name": "Hammam",
       "icon": "♨️",
@@ -216,6 +387,15 @@
       "at": [
         34.0632,
         -4.979
+      ]
+    },
+    "TUR": {
+      "name": "Turkish delight and tea",
+      "icon": "☕",
+      "blurb": "Lokum and tulip-shaped glasses of tea in an Istanbul sweet shop.",
+      "at": [
+        41.017,
+        28.973
       ]
     },
     "IST": {
@@ -227,10 +407,44 @@
         28.7519
       ]
     },
+    "SIR": {
+      "name": "Sirkeci Station",
+      "icon": "🚉",
+      "blurb": "Istanbul's grand station, the end of the line for the Orient Express.",
+      "at": [
+        41.0151,
+        28.977
+      ]
+    },
+    "$SIM": {
+      "name": "Simplon Tunnel night train",
+      "icon": "🚂",
+      "blurb": "The night train through the Simplon Tunnel under the Alps to Italy."
+    },
+    "$ALP": {
+      "name": "Over the Alps",
+      "icon": "🚆",
+      "blurb": "The rail line over the Alps."
+    },
     "$SEM": {
       "name": "Semmering Railway",
       "icon": "🚂",
       "blurb": "The world's first mountain railway, crossing viaducts and tunnels since 1854."
+    },
+    "$DAN": {
+      "name": "Danube night train via Budapest",
+      "icon": "🚂",
+      "blurb": "A night train along the Danube through Budapest."
+    },
+    "$BUC": {
+      "name": "Bucharest stopover",
+      "icon": "🚆",
+      "blurb": "A stop in Bucharest, Romania's capital, on the way to Istanbul."
+    },
+    "$NJT": {
+      "name": "Nightjet sleeper",
+      "icon": "🚂",
+      "blurb": "The modern Austrian sleeper train."
     }
   }
 }

@@ -2,6 +2,15 @@
   "deck": "wtrek",
   "title": "W Trek",
   "tiles": {
+    "PUD": {
+      "name": "Pudeto catamaran dock",
+      "icon": "⛴️",
+      "blurb": "The dock on Lake Pehoé where the catamaran leaves for Paine Grande, with Salto Grande falls nearby.",
+      "at": [
+        -51.0478,
+        -73.0067
+      ]
+    },
     "LAA": {
       "name": "Laguna Amarga",
       "icon": "💧",
@@ -9,6 +18,51 @@
       "at": [
         -50.97,
         -72.76
+      ]
+    },
+    "CEN": {
+      "name": "Welcome Centre",
+      "icon": "🎒",
+      "blurb": "The park's main welcome centre near Laguna Amarga, where hikers register and catch shuttles.",
+      "at": [
+        -50.9575,
+        -72.8667
+      ]
+    },
+    "HTL": {
+      "name": "Hotel Las Torres",
+      "icon": "🛖",
+      "blurb": "The hotel at the eastern end of the W, a short walk from the trail up to the Towers.",
+      "at": [
+        -50.9531,
+        -72.8806
+      ]
+    },
+    "GRY": {
+      "name": "Hotel Lago Grey",
+      "icon": "🛖",
+      "blurb": "A lakeside hotel facing the icebergs that drift down Lago Grey from the glacier.",
+      "at": [
+        -51.1236,
+        -73.1214
+      ]
+    },
+    "CAT": {
+      "name": "Lake Pehoé crossing",
+      "icon": "⛴️",
+      "blurb": "The boat across turquoise Lake Pehoé, with the Cuernos del Paine rising behind.",
+      "at": [
+        -51.06,
+        -73.03
+      ]
+    },
+    "PGR": {
+      "name": "Paine Grande",
+      "icon": "⛺",
+      "blurb": "The refuge and campsite at the western foot of the massif, where the boat lands.",
+      "at": [
+        -51.0717,
+        -73.0711
       ]
     },
     "SAL": {
@@ -29,6 +83,312 @@
         -72.98
       ]
     },
+    "SER": {
+      "name": "Serón",
+      "icon": "⛺",
+      "blurb": "The first camp on the full O circuit, in open meadows along the Paine River.",
+      "at": [
+        -50.9036,
+        -72.9097
+      ]
+    },
+    "PDI": {
+      "name": "Paso Dickson trail",
+      "icon": "🥾",
+      "blurb": "The back-side trail of the O circuit, through quiet valleys behind the massif.",
+      "at": [
+        -50.86,
+        -73
+      ]
+    },
+    "LGR": {
+      "name": "Lago Grey",
+      "icon": "🥾",
+      "blurb": "A long glacial lake dotted with blue icebergs calved from Grey Glacier.",
+      "at": [
+        -51.07,
+        -73.13
+      ]
+    },
+    "MGR": {
+      "name": "Mirador Grey",
+      "icon": "🌄",
+      "blurb": "The lookout over the Grey Glacier's ice front and the icebergs at its foot.",
+      "at": [
+        -51.0094,
+        -73.1975
+      ]
+    },
+    "GRE": {
+      "name": "Refugio Grey",
+      "icon": "🛖",
+      "blurb": "The refuge near the glacier at the western tip of the W.",
+      "at": [
+        -51.0125,
+        -73.1983
+      ]
+    },
+    "ICE": {
+      "name": "Grey Glacier ice hike",
+      "icon": "🧊",
+      "blurb": "A guided walk with crampons across the crevasses and blue ice of Grey Glacier.",
+      "at": [
+        -51,
+        -73.22
+      ]
+    },
+    "KAY": {
+      "name": "Kayaking among the icebergs",
+      "icon": "⛴️",
+      "blurb": "Paddling Lago Grey's cold water among floating icebergs below the glacier.",
+      "at": [
+        -51.02,
+        -73.19
+      ]
+    },
+    "BRI": {
+      "name": "Suspension bridges",
+      "icon": "🌉",
+      "blurb": "Long swaying bridges over the gorges between Refugio Grey and Paso camp.",
+      "at": [
+        -50.99,
+        -73.2
+      ]
+    },
+    "PAS": {
+      "name": "Paso camp",
+      "icon": "⛺",
+      "blurb": "A wild camp above the glacier at the foot of John Gardner Pass.",
+      "at": [
+        -50.95,
+        -73.2
+      ]
+    },
+    "JOH": {
+      "name": "John Gardner Pass",
+      "icon": "🏔️",
+      "blurb": "The highest and windiest point of the O circuit, looking down on the Southern Patagonian Ice Field.",
+      "at": [
+        -50.9367,
+        -73.1567
+      ]
+    },
+    "PER": {
+      "name": "Los Perros",
+      "icon": "⛺",
+      "blurb": "A sheltered camp beside the Los Perros glacier and its lake.",
+      "at": [
+        -50.9139,
+        -73.1278
+      ]
+    },
+    "DIC": {
+      "name": "Dickson",
+      "icon": "⛺",
+      "blurb": "A remote refuge beside Lake Dickson, at the northern end of the circuit.",
+      "at": [
+        -50.8781,
+        -73.1036
+      ]
+    },
+    "SKO": {
+      "name": "Skottsberg Lake",
+      "icon": "💧",
+      "blurb": "A lake under the Cuernos on the way into the French Valley.",
+      "at": [
+        -51.05,
+        -73
+      ]
+    },
+    "ITA": {
+      "name": "Italiano",
+      "icon": "⛺",
+      "blurb": "The free ranger camp at the mouth of the French Valley, where packs are left for the climb.",
+      "at": [
+        -51.0422,
+        -73.0183
+      ]
+    },
+    "FRA": {
+      "name": "Francés",
+      "icon": "⛺",
+      "blurb": "A camp in the woods near the French Valley, between the Cuernos and Lake Nordenskjöld.",
+      "at": [
+        -51.03,
+        -73
+      ]
+    },
+    "CUE": {
+      "name": "Los Cuernos",
+      "icon": "⛺",
+      "blurb": "The refuge on the lakeshore right under the striped granite of the Cuernos del Paine.",
+      "at": [
+        -51.0186,
+        -72.9661
+      ]
+    },
+    "NOR": {
+      "name": "Nordenskjöld Lake shore",
+      "icon": "💧",
+      "blurb": "The shoreline path along Lake Nordenskjöld, its water a milky turquoise from glacial silt.",
+      "at": [
+        -51.01,
+        -72.94
+      ]
+    },
+    "VFR": {
+      "name": "French Valley",
+      "icon": "🏞️",
+      "blurb": "The valley in the middle of the W, walled by granite towers and hanging glaciers.",
+      "at": [
+        -51,
+        -73.03
+      ]
+    },
+    "MFR": {
+      "name": "Mirador Francés",
+      "icon": "🌄",
+      "blurb": "The lookout over the French Glacier, where avalanches thunder down the Paine Grande wall.",
+      "at": [
+        -51.015,
+        -73.025
+      ]
+    },
+    "MBR": {
+      "name": "Mirador Británico",
+      "icon": "🌄",
+      "blurb": "The lookout at the head of the French Valley, ringed by granite peaks.",
+      "at": [
+        -50.98,
+        -73.03
+      ]
+    },
+    "AVA": {
+      "name": "Avalanches off the hanging glacier",
+      "icon": "🧊",
+      "blurb": "Ice breaking off the French Glacier, heard as thunder long before it is seen.",
+      "at": [
+        -51.01,
+        -73.035
+      ]
+    },
+    "CON": {
+      "name": "Condor overhead",
+      "icon": "🐾",
+      "blurb": "Andean condors riding the winds over the massif, among the world's largest flying birds.",
+      "at": [
+        -50.98,
+        -72.95
+      ]
+    },
+    "GUA": {
+      "name": "Guanaco herd",
+      "icon": "🐾",
+      "blurb": "Herds of guanaco, wild relatives of the llama, grazing the park's eastern steppe.",
+      "at": [
+        -50.96,
+        -72.85
+      ]
+    },
+    "PUM": {
+      "name": "Puma tracks",
+      "icon": "🐾",
+      "blurb": "Paw prints of the pumas that hunt guanaco here, though the cats themselves are rarely seen.",
+      "at": [
+        -50.97,
+        -72.87
+      ]
+    },
+    "ATA": {
+      "name": "Ascencio Valley",
+      "icon": "🏞️",
+      "blurb": "The windy valley the trail climbs from Hotel Las Torres toward the Towers.",
+      "at": [
+        -50.945,
+        -72.895
+      ]
+    },
+    "CHI": {
+      "name": "Chileno",
+      "icon": "⛺",
+      "blurb": "The refuge halfway up the Ascencio Valley, on the way to the Towers.",
+      "at": [
+        -50.9356,
+        -72.9036
+      ]
+    },
+    "TOR": {
+      "name": "Central",
+      "icon": "⛺",
+      "blurb": "The central refuge and camp near the park's eastern entrance.",
+      "at": [
+        -50.9547,
+        -72.8792
+      ]
+    },
+    "WIN": {
+      "name": "Windy Pass",
+      "icon": "🏔️",
+      "blurb": "The gusty saddle above the Ascencio Valley, known for winds that can knock hikers over.",
+      "at": [
+        -50.94,
+        -72.89
+      ]
+    },
+    "LEN": {
+      "name": "Lenga forest",
+      "icon": "🌲",
+      "blurb": "Woods of lenga, the southern beech, whose leaves turn red in autumn.",
+      "at": [
+        -50.93,
+        -72.91
+      ]
+    },
+    "CHL": {
+      "name": "Refugio Chileno lunch",
+      "icon": "🍽️",
+      "blurb": "A hot lunch at Refugio Chileno before the last steep push to the Towers.",
+      "at": [
+        -50.9356,
+        -72.903
+      ]
+    },
+    "MOR": {
+      "name": "Moraine scramble",
+      "icon": "🥾",
+      "blurb": "The final hour over loose boulders to the lake below the Towers.",
+      "at": [
+        -50.945,
+        -72.96
+      ]
+    },
+    "BAS": {
+      "name": "Base of the Towers",
+      "icon": "🗼",
+      "blurb": "The glacial lake under the three granite towers that give the park its name.",
+      "at": [
+        -50.9419,
+        -72.9681
+      ]
+    },
+    "SNR": {
+      "name": "Sunrise on the Towers",
+      "icon": "🌄",
+      "blurb": "The Towers glowing red in the first light, seen by hikers who climb in the dark.",
+      "at": [
+        -50.942,
+        -72.967
+      ]
+    },
+    "FIN": {
+      "name": "Laguna Amarga bus",
+      "icon": "🏁",
+      "blurb": "The park entrance where buses leave for Puerto Natales.",
+      "at": [
+        -50.9733,
+        -72.8217
+      ]
+    },
     "PNT": {
       "name": "Puerto Natales",
       "icon": "🏁",
@@ -37,6 +397,26 @@
         -51.7236,
         -72.4875
       ]
+    },
+    "$CTM": {
+      "name": "Pehoé catamaran",
+      "icon": "⛴️",
+      "blurb": "The catamaran across Lake Pehoé between Pudeto and Paine Grande."
+    },
+    "$SHU": {
+      "name": "Las Torres shuttle",
+      "icon": "🚌",
+      "blurb": "The minibus between Laguna Amarga and Hotel Las Torres."
+    },
+    "$HOR": {
+      "name": "Horse to Chileno",
+      "icon": "🐎",
+      "blurb": "A horse ride up the Ascencio Valley to Refugio Chileno."
+    },
+    "$BUS": {
+      "name": "Bus from Puerto Natales",
+      "icon": "🚌",
+      "blurb": "The two-hour bus from Puerto Natales to the park entrance."
     }
   }
 }

@@ -2,6 +2,15 @@
   "deck": "andes",
   "title": "Spine of the Andes",
   "tiles": {
+    "OLD": {
+      "name": "Old Town",
+      "icon": "🏘️",
+      "blurb": "Quito's colonial centre, one of the first two UNESCO World Heritage Sites.",
+      "at": [
+        -0.22,
+        -78.5125
+      ]
+    },
     "BAS": {
       "name": "Basílica del Voto Nacional",
       "icon": "📍",
@@ -83,6 +92,15 @@
         -78.3575
       ]
     },
+    "QBT": {
+      "name": "Quitumbe bus terminal",
+      "icon": "🚉",
+      "blurb": "Quito's southern bus station, where buses leave down the Andes.",
+      "at": [
+        -0.295,
+        -78.555
+      ]
+    },
     "PLA": {
       "name": "Plaza de Armas",
       "icon": "🏙️",
@@ -119,6 +137,24 @@
         -71.9838
       ]
     },
+    "SVA": {
+      "name": "Sacred Valley",
+      "icon": "🏞️",
+      "blurb": "The valley of the Urubamba below Cusco, lined with Inca towns and terraces.",
+      "at": [
+        -13.33,
+        -72.08
+      ]
+    },
+    "PIS": {
+      "name": "Pisac market",
+      "icon": "🛍️",
+      "blurb": "A market town in the Sacred Valley under hilltop Inca ruins.",
+      "at": [
+        -13.4167,
+        -71.85
+      ]
+    },
     "OLL": {
       "name": "Ollantaytambo",
       "icon": "📍",
@@ -135,6 +171,33 @@
       "at": [
         -13.1631,
         -72.545
+      ]
+    },
+    "RAI": {
+      "name": "Rainbow Mountain",
+      "icon": "🏔️",
+      "blurb": "A mountain striped red, gold and turquoise by minerals, at over 5,000 metres.",
+      "at": [
+        -13.8694,
+        -71.3028
+      ]
+    },
+    "CUZ": {
+      "name": "Cusco Airport",
+      "icon": "✈️",
+      "blurb": "Cusco's airport, high in the Andes.",
+      "at": [
+        -13.5357,
+        -71.9388
+      ]
+    },
+    "WAN": {
+      "name": "Wanchaq Station",
+      "icon": "🚉",
+      "blurb": "Cusco's station for trains to Lake Titicaca.",
+      "at": [
+        -13.527,
+        -71.965
       ]
     },
     "MTE": {
@@ -227,6 +290,15 @@
         -68.1923
       ]
     },
+    "LPT": {
+      "name": "La Paz bus terminal",
+      "icon": "🚉",
+      "blurb": "La Paz's main bus station, where buses leave for Lake Titicaca, the salt flats and Chile.",
+      "at": [
+        -16.49,
+        -68.14
+      ]
+    },
     "PNT": {
       "name": "Puerto Natales",
       "icon": "📍",
@@ -254,6 +326,15 @@
         -73.2
       ]
     },
+    "MIL": {
+      "name": "Milodon Cave",
+      "icon": "📍",
+      "blurb": "A cave in Chilean Patagonia where remains of a giant ground sloth were found.",
+      "at": [
+        -51.5667,
+        -72.6167
+      ]
+    },
     "CAL": {
       "name": "El Calafate",
       "icon": "📍",
@@ -270,6 +351,15 @@
       "at": [
         -50.4967,
         -73.1377
+      ]
+    },
+    "FIT": {
+      "name": "El Chaltén and Fitz Roy",
+      "icon": "🗺️",
+      "blurb": "Argentina's trekking village under the granite spires of Mount Fitz Roy.",
+      "at": [
+        -49.3317,
+        -72.8861
       ]
     },
     "LAM": {
@@ -298,6 +388,31 @@
         -53.1638,
         -70.9171
       ]
+    },
+    "$PER": {
+      "name": "PeruRail Andean Explorer",
+      "icon": "🚆",
+      "blurb": "A luxury train across the high plains from Cusco to Lake Titicaca."
+    },
+    "$TIT": {
+      "name": "Titicaca crossing by bus and boat",
+      "icon": "⛴️",
+      "blurb": "A bus and boat across Lake Titicaca from Peru to Bolivia."
+    },
+    "$BUS": {
+      "name": "Overland bus via Lima",
+      "icon": "🚌",
+      "blurb": "A long-distance bus via Lima."
+    },
+    "$FLY": {
+      "name": "Flight via Lima",
+      "icon": "✈️",
+      "blurb": "A flight via Lima."
+    },
+    "$SAN": {
+      "name": "Flight via Santiago",
+      "icon": "✈️",
+      "blurb": "A flight via Santiago."
     },
     "$CAR": {
       "name": "Carretera Austral",

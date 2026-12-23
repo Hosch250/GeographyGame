@@ -1,5 +1,378 @@
 {
   "deck": "coppercanyon",
   "title": "Copper Canyon",
-  "tiles": {}
+  "tiles": {
+    "CAT": {
+      "name": "Chihuahua Cathedral",
+      "icon": "⛪",
+      "blurb": "A baroque cathedral of pink stone on Chihuahua's main plaza, finished in 1826.",
+      "at": [
+        28.6353,
+        -106.0761
+      ]
+    },
+    "VIL": {
+      "name": "Pancho Villa's house",
+      "icon": "🤠",
+      "blurb": "Pancho Villa's mansion, now a museum of the Mexican Revolution with the car he was shot in.",
+      "at": [
+        28.625,
+        -106.078
+      ]
+    },
+    "PGO": {
+      "name": "Government Palace murals",
+      "icon": "🎨",
+      "blurb": "Chihuahua's Government Palace, with murals of the state's history.",
+      "at": [
+        28.6366,
+        -106.076
+      ]
+    },
+    "QGA": {
+      "name": "Quinta Gameros",
+      "icon": "🏛️",
+      "blurb": "An ornate Art Nouveau mansion in Chihuahua, now a museum.",
+      "at": [
+        28.631,
+        -106.07
+      ]
+    },
+    "NDD": {
+      "name": "Nombre de Dios caves",
+      "icon": "🦇",
+      "blurb": "Caves of stalactites and stalagmites at the edge of Chihuahua.",
+      "at": [
+        28.7,
+        -106.09
+      ]
+    },
+    "STE": {
+      "name": "Santa Eulalia",
+      "icon": "⛏️",
+      "blurb": "An old silver-mining town outside Chihuahua.",
+      "at": [
+        28.59,
+        -105.89
+      ]
+    },
+    "BUR": {
+      "name": "Burritos and machaca",
+      "icon": "🌯",
+      "blurb": "Chihuahua's burritos of dried shredded beef, a northern speciality."
+    },
+    "CTN": {
+      "name": "Cantina night",
+      "icon": "🍺",
+      "blurb": "A night in one of Chihuahua's old cantinas.",
+      "at": [
+        28.635,
+        -106.075
+      ]
+    },
+    "MEN": {
+      "name": "Mennonite farms at Cuauhtémoc",
+      "icon": "🧀",
+      "blurb": "Farms of the Mennonites, who settled here in the 1920s and are known for their cheese.",
+      "at": [
+        28.4,
+        -106.87
+      ]
+    },
+    "PAQ": {
+      "name": "Paquimé",
+      "icon": "🏚️",
+      "blurb": "The ruins of a pre-Hispanic trading city of adobe, a UNESCO site.",
+      "at": [
+        30.3681,
+        -107.9475
+      ]
+    },
+    "CUU": {
+      "name": "Chihuahua Airport",
+      "icon": "✈️",
+      "blurb": "Chihuahua's airport.",
+      "at": [
+        28.7029,
+        -105.9645
+      ]
+    },
+    "CHS": {
+      "name": "Chihuahua station",
+      "icon": "🚉",
+      "blurb": "Chihuahua's station, where the Chepe train leaves for the canyon.",
+      "at": [
+        28.62,
+        -106.1
+      ]
+    },
+    "CRE": {
+      "name": "Creel",
+      "icon": "🏘️",
+      "blurb": "A logging town turned gateway to the Copper Canyon.",
+      "at": [
+        27.7517,
+        -107.635
+      ]
+    },
+    "ARE": {
+      "name": "Lake Arareko",
+      "icon": "🛶",
+      "blurb": "A lake in pine forest near Creel.",
+      "at": [
+        27.7,
+        -107.6
+      ]
+    },
+    "MON": {
+      "name": "Valley of the Monks",
+      "icon": "🗿",
+      "blurb": "A valley of tall rock pillars near Creel.",
+      "at": [
+        27.73,
+        -107.58
+      ]
+    },
+    "SIG": {
+      "name": "San Ignacio mission",
+      "icon": "⛪",
+      "blurb": "A stone mission church in a Rarámuri village near Creel.",
+      "at": [
+        27.71,
+        -107.61
+      ]
+    },
+    "CUS": {
+      "name": "Cusárare waterfall",
+      "icon": "💦",
+      "blurb": "A 30-metre waterfall in the forest south of Creel.",
+      "at": [
+        27.6,
+        -107.58
+      ]
+    },
+    "DIV": {
+      "name": "Divisadero viewpoint",
+      "icon": "🌄",
+      "blurb": "The viewpoint where three canyons meet, the train's most famous stop.",
+      "at": [
+        27.53,
+        -107.82
+      ]
+    },
+    "TEL": {
+      "name": "Barrancas cable car",
+      "icon": "🚡",
+      "blurb": "A cable car across the canyon from Divisadero.",
+      "at": [
+        27.525,
+        -107.83
+      ]
+    },
+    "ZIP": {
+      "name": "Zip lines over the canyon",
+      "icon": "🪂",
+      "blurb": "Zip lines over the canyon from the adventure park at Divisadero.",
+      "at": [
+        27.52,
+        -107.83
+      ]
+    },
+    "RAR": {
+      "name": "Rarámuri baskets",
+      "icon": "🧺",
+      "blurb": "Baskets woven by the Rarámuri, the canyon's people, famous as long-distance runners.",
+      "at": [
+        27.53,
+        -107.82
+      ]
+    },
+    "GOR": {
+      "name": "Gorditas at the station",
+      "icon": "🫓",
+      "blurb": "Stuffed corn cakes sold by Rarámuri women on the station platform.",
+      "at": [
+        27.53,
+        -107.825
+      ]
+    },
+    "BAS": {
+      "name": "Basaseachi Falls",
+      "icon": "🌊",
+      "blurb": "One of Mexico's tallest waterfalls, dropping 246 metres into a canyon.",
+      "at": [
+        28.165,
+        -108.2117
+      ]
+    },
+    "BAT": {
+      "name": "Batopilas",
+      "icon": "🏞️",
+      "blurb": "An old silver town at the bottom of a canyon, down a road of hairpin bends.",
+      "at": [
+        27.0278,
+        -107.7417
+      ]
+    },
+    "URI": {
+      "name": "Urique canyon",
+      "icon": "🏜️",
+      "blurb": "The deepest of the canyons, and the village at its bottom.",
+      "at": [
+        27.215,
+        -107.915
+      ]
+    },
+    "CRS": {
+      "name": "Creel station",
+      "icon": "🚉",
+      "blurb": "The Chepe's stop at Creel.",
+      "at": [
+        27.7517,
+        -107.635
+      ]
+    },
+    "DVS": {
+      "name": "Divisadero station",
+      "icon": "🚉",
+      "blurb": "The Chepe's stop at the canyon rim.",
+      "at": [
+        27.53,
+        -107.82
+      ]
+    },
+    "EFT": {
+      "name": "El Fuerte's fort museum",
+      "icon": "🏰",
+      "blurb": "A fort-style museum in El Fuerte, the old colonial town at the canyon's foot.",
+      "at": [
+        26.4214,
+        -108.6206
+      ]
+    },
+    "EFP": {
+      "name": "El Fuerte plaza",
+      "icon": "🌳",
+      "blurb": "The colonial plaza of El Fuerte, said to be the birthplace of Zorro.",
+      "at": [
+        26.42,
+        -108.62
+      ]
+    },
+    "RIV": {
+      "name": "Birding on the Río Fuerte",
+      "icon": "🦜",
+      "blurb": "A boat on the Río Fuerte to see herons and egrets.",
+      "at": [
+        26.43,
+        -108.63
+      ]
+    },
+    "MAS": {
+      "name": "Cerro de la Máscara petroglyphs",
+      "icon": "🪨",
+      "blurb": "A hill of ancient rock carvings near El Fuerte.",
+      "at": [
+        26.44,
+        -108.62
+      ]
+    },
+    "ZOR": {
+      "name": "The Zorro legend",
+      "icon": "🗡️",
+      "blurb": "El Fuerte claims the masked hero Zorro was born here.",
+      "at": [
+        26.42,
+        -108.62
+      ]
+    },
+    "AGU": {
+      "name": "Aguachile",
+      "icon": "🦐",
+      "blurb": "Raw shrimp in lime juice and chilli, a Sinaloa speciality."
+    },
+    "LMO": {
+      "name": "Los Mochis botanic garden",
+      "icon": "🌵",
+      "blurb": "A botanic garden in the city at the end of the line.",
+      "at": [
+        25.79,
+        -108.99
+      ]
+    },
+    "TOP": {
+      "name": "Dolphins in Topolobampo Bay",
+      "icon": "🐬",
+      "blurb": "A bay near Los Mochis where dolphins swim.",
+      "at": [
+        25.6,
+        -109.05
+      ]
+    },
+    "MAV": {
+      "name": "Maviri beach",
+      "icon": "🏖️",
+      "blurb": "A beach on the Sea of Cortez near Los Mochis.",
+      "at": [
+        25.58,
+        -109.11
+      ]
+    },
+    "LPZ": {
+      "name": "Ferry to La Paz",
+      "icon": "⛴️",
+      "blurb": "The ferry from Topolobampo across the Sea of Cortez to La Paz in Baja California.",
+      "at": [
+        25.6,
+        -109.06
+      ]
+    },
+    "SFB": {
+      "name": "Sea of Cortez fishing",
+      "icon": "🎣",
+      "blurb": "Fishing on the Sea of Cortez.",
+      "at": [
+        25.55,
+        -109.1
+      ]
+    },
+    "EFS": {
+      "name": "El Fuerte station",
+      "icon": "🚉",
+      "blurb": "The Chepe's station at El Fuerte.",
+      "at": [
+        26.41,
+        -108.63
+      ]
+    },
+    "LMM": {
+      "name": "Los Mochis Airport",
+      "icon": "✈️",
+      "blurb": "Los Mochis's airport.",
+      "at": [
+        25.6852,
+        -109.0808
+      ]
+    },
+    "$CHX": {
+      "name": "Chepe Express to Creel",
+      "icon": "🚂",
+      "blurb": "The tourist train from Los Mochis and El Fuerte up to Creel."
+    },
+    "$CUA": {
+      "name": "Bus through Cuauhtémoc",
+      "icon": "🚌",
+      "blurb": "The bus from Chihuahua through Cuauhtémoc to Creel."
+    },
+    "$CHR": {
+      "name": "Chepe Regional down the canyon",
+      "icon": "🚂",
+      "blurb": "The slower regional train down the canyon."
+    },
+    "$TMS": {
+      "name": "Temoris switchbacks",
+      "icon": "🛤️",
+      "blurb": "The line's dramatic loops and tunnels at Temoris."
+    }
+  }
 }

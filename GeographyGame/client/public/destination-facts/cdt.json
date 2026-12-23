@@ -2,6 +2,114 @@
   "deck": "cdt",
   "title": "Continental Divide Trail",
   "tiles": {
+    "CRA": {
+      "name": "Crazy Cook Monument",
+      "icon": "🗿",
+      "blurb": "The southern terminus, a small stone monument in the New Mexico bootheel at the Mexican border.",
+      "at": [
+        31.4967,
+        -108.2083
+      ]
+    },
+    "COL": {
+      "name": "Columbus alternate",
+      "icon": "🎒",
+      "blurb": "An alternate start at the border town of Columbus, raided by Pancho Villa in 1916.",
+      "at": [
+        31.8276,
+        -107.64
+      ]
+    },
+    "LOR": {
+      "name": "Lordsburg",
+      "icon": "⛺",
+      "blurb": "A dusty railroad town, the first resupply after the border.",
+      "at": [
+        32.3504,
+        -108.7087
+      ]
+    },
+    "SIL": {
+      "name": "Silver City",
+      "icon": "🏘️",
+      "blurb": "A historic mining town in southwest New Mexico, gateway to the Gila.",
+      "at": [
+        32.7701,
+        -108.2803
+      ]
+    },
+    "GIL": {
+      "name": "Gila River alternate",
+      "icon": "🏞️",
+      "blurb": "A route that wades the Gila River dozens of times through a canyon of cliffs.",
+      "at": [
+        33.18,
+        -108.2
+      ]
+    },
+    "GCD": {
+      "name": "Gila Cliff Dwellings",
+      "icon": "🥾",
+      "blurb": "Rooms built into cliff caves by the Mogollon people about 700 years ago.",
+      "at": [
+        33.2275,
+        -108.272
+      ]
+    },
+    "DOC": {
+      "name": "Doc Campbell's hot springs",
+      "icon": "♨️",
+      "blurb": "A small store near the Gila with natural hot springs nearby.",
+      "at": [
+        33.18,
+        -108.205
+      ]
+    },
+    "PIE": {
+      "name": "Pie Town Toaster House",
+      "icon": "🍽️",
+      "blurb": "A high-desert village known for pie, and for a hiker house with a toaster-covered gate.",
+      "at": [
+        34.2984,
+        -108.1342
+      ]
+    },
+    "MAL": {
+      "name": "El Malpais lava",
+      "icon": "🌋",
+      "blurb": "Black lava flows, caves and sandstone bluffs south of Grants.",
+      "at": [
+        34.9,
+        -108
+      ]
+    },
+    "GRA": {
+      "name": "Grants",
+      "icon": "⛺",
+      "blurb": "An old uranium-mining town on Route 66, a resupply stop in New Mexico.",
+      "at": [
+        35.1473,
+        -107.8514
+      ]
+    },
+    "TAY": {
+      "name": "Mount Taylor",
+      "icon": "🏔️",
+      "blurb": "A volcano sacred to Navajo, Pueblo and other peoples, climbed by the trail.",
+      "at": [
+        35.239,
+        -107.6087
+      ]
+    },
+    "CUB": {
+      "name": "Cuba",
+      "icon": "⛺",
+      "blurb": "A small New Mexico town at the edge of the San Pedro Parks.",
+      "at": [
+        36.0186,
+        -106.9581
+      ]
+    },
     "GHO": {
       "name": "Ghost Ranch",
       "icon": "🥾",
@@ -9,6 +117,123 @@
       "at": [
         36.3297,
         -106.473
+      ]
+    },
+    "CHA": {
+      "name": "Chama",
+      "icon": "⛺",
+      "blurb": "The last New Mexico town before the climb into Colorado's San Juans.",
+      "at": [
+        36.903,
+        -106.5792
+      ]
+    },
+    "SJM": {
+      "name": "San Juan Mountains",
+      "icon": "🏔️",
+      "blurb": "Colorado's highest and most rugged range, where the trail stays above 12,000 feet for days.",
+      "at": [
+        37.7,
+        -107.3
+      ]
+    },
+    "WEM": {
+      "name": "Weminuche Wilderness",
+      "icon": "🥾",
+      "blurb": "Colorado's largest wilderness, a remote stretch of high basins and passes.",
+      "at": [
+        37.65,
+        -107.35
+      ]
+    },
+    "PAG": {
+      "name": "Pagosa Springs hot springs",
+      "icon": "♨️",
+      "blurb": "A town on the San Juan River with the world's deepest geothermal hot spring.",
+      "at": [
+        37.2694,
+        -107.0098
+      ]
+    },
+    "SIV": {
+      "name": "Silverton",
+      "icon": "⛺",
+      "blurb": "An old mining town in a high valley, reached by a narrow-gauge steam railway.",
+      "at": [
+        37.8119,
+        -107.6645
+      ]
+    },
+    "CRE": {
+      "name": "Creede alternate",
+      "icon": "🥾",
+      "blurb": "A former silver-boom town on an alternate route through the San Juans.",
+      "at": [
+        37.8492,
+        -106.9264
+      ]
+    },
+    "LAK": {
+      "name": "Lake City",
+      "icon": "💧",
+      "blurb": "A tiny mining town surrounded by 14,000-foot peaks.",
+      "at": [
+        38.03,
+        -107.3156
+      ]
+    },
+    "COP": {
+      "name": "Collegiate Peaks",
+      "icon": "🏔️",
+      "blurb": "A cluster of high peaks named for Harvard, Yale, Princeton and other universities.",
+      "at": [
+        38.9,
+        -106.35
+      ]
+    },
+    "ELB": {
+      "name": "Mount Elbert side trip",
+      "icon": "🏔️",
+      "blurb": "The highest peak in the Rockies, at 14,440 feet, climbed as a side trip.",
+      "at": [
+        39.1178,
+        -106.4454
+      ]
+    },
+    "TWI": {
+      "name": "Twin Lakes",
+      "icon": "💧",
+      "blurb": "Two glacial lakes below Mount Elbert, with a small historic village.",
+      "at": [
+        39.082,
+        -106.38
+      ]
+    },
+    "LEA": {
+      "name": "Leadville",
+      "icon": "⛺",
+      "blurb": "At 10,152 feet the highest incorporated city in the United States, born of a silver boom.",
+      "at": [
+        39.2508,
+        -106.2925
+      ]
+    },
+    "GRY": {
+      "name": "Grays Peak",
+      "icon": "🏔️",
+      "blurb": "The highest point on the trail, at 14,278 feet, on the Continental Divide itself.",
+      "at": [
+        39.6339,
+        -105.8176
+      ]
+    },
+    "GRL": {
+      "name": "Grand Lake",
+      "icon": "💧",
+      "blurb": "A lake town at the western gate of Rocky Mountain National Park.",
+      "at": [
+        40.2522,
+        -105.8233
       ]
     },
     "RMN": {
@@ -20,6 +245,96 @@
         -105.6836
       ]
     },
+    "STB": {
+      "name": "Steamboat Springs",
+      "icon": "⛺",
+      "blurb": "A ski town in northern Colorado known for its natural hot springs.",
+      "at": [
+        40.485,
+        -106.8317
+      ]
+    },
+    "BAS": {
+      "name": "Great Divide Basin",
+      "icon": "🥾",
+      "blurb": "A high desert in Wyoming where the Divide splits and water drains nowhere.",
+      "at": [
+        42,
+        -108
+      ]
+    },
+    "ANT": {
+      "name": "Pronghorn on the basin",
+      "icon": "🥾",
+      "blurb": "Herds of pronghorn, North America's fastest land animal, racing across the basin.",
+      "at": [
+        42.1,
+        -107.9
+      ]
+    },
+    "RAW": {
+      "name": "Rawlins",
+      "icon": "⛺",
+      "blurb": "A railroad town on the edge of the basin, once home to a frontier prison.",
+      "at": [
+        41.7911,
+        -107.2387
+      ]
+    },
+    "SOU": {
+      "name": "South Pass City",
+      "icon": "🏔️",
+      "blurb": "A restored gold-mining town near the pass where the Oregon Trail crossed the Divide.",
+      "at": [
+        42.4686,
+        -108.8044
+      ]
+    },
+    "WIN": {
+      "name": "Wind River Range",
+      "icon": "🏞️",
+      "blurb": "A granite range of lakes and glaciers, among the trail's most beautiful stretches.",
+      "at": [
+        43,
+        -109.65
+      ]
+    },
+    "CIR": {
+      "name": "Cirque of the Towers",
+      "icon": "🗼",
+      "blurb": "A ring of sharp granite peaks around an alpine lake, beloved by climbers.",
+      "at": [
+        42.775,
+        -109.22
+      ]
+    },
+    "TIT": {
+      "name": "Titcomb Basin",
+      "icon": "🥾",
+      "blurb": "A high basin of lakes below Fremont Peak, often called the jewel of the Winds.",
+      "at": [
+        43.1,
+        -109.63
+      ]
+    },
+    "PIN": {
+      "name": "Pinedale",
+      "icon": "⛺",
+      "blurb": "A cowboy town at the foot of the Wind River Range.",
+      "at": [
+        42.8666,
+        -109.8607
+      ]
+    },
+    "DUB": {
+      "name": "Dubois",
+      "icon": "⛺",
+      "blurb": "A small Wyoming town in red-rock badlands, on the way to Yellowstone.",
+      "at": [
+        43.5333,
+        -109.6301
+      ]
+    },
     "YEL": {
       "name": "Yellowstone",
       "icon": "🥾",
@@ -27,6 +342,105 @@
       "at": [
         44.4605,
         -110.8281
+      ]
+    },
+    "OLD": {
+      "name": "Old Faithful",
+      "icon": "🏘️",
+      "blurb": "The geyser that erupts roughly every 90 minutes, right beside the trail in Yellowstone.",
+      "at": [
+        44.4605,
+        -110.8281
+      ]
+    },
+    "GEY": {
+      "name": "Geyser basins",
+      "icon": "♨️",
+      "blurb": "Yellowstone's steaming fields of hot springs, pools and fumaroles.",
+      "at": [
+        44.53,
+        -110.83
+      ]
+    },
+    "LIM": {
+      "name": "Lima",
+      "icon": "⛺",
+      "blurb": "A Montana ranching town at a highway exit on the Idaho line.",
+      "at": [
+        44.6377,
+        -112.592
+      ]
+    },
+    "LED": {
+      "name": "Leadore",
+      "icon": "⛺",
+      "blurb": "A tiny Idaho town in the Lemhi Valley.",
+      "at": [
+        44.6774,
+        -113.3611
+      ]
+    },
+    "ANA": {
+      "name": "Anaconda Pintler",
+      "icon": "🥾",
+      "blurb": "A rugged wilderness of peaks and lakes in western Montana.",
+      "at": [
+        45.95,
+        -113.4
+      ]
+    },
+    "BUT": {
+      "name": "Butte",
+      "icon": "⛺",
+      "blurb": "A copper-mining city in Montana with a vast open pit at its edge.",
+      "at": [
+        46.0038,
+        -112.5348
+      ]
+    },
+    "HEL": {
+      "name": "Helena",
+      "icon": "⛺",
+      "blurb": "Montana's capital, founded in a gold rush.",
+      "at": [
+        46.5891,
+        -112.0391
+      ]
+    },
+    "LIN": {
+      "name": "Lincoln",
+      "icon": "⛺",
+      "blurb": "A small town in the woods at the edge of the Scapegoat Wilderness.",
+      "at": [
+        46.9544,
+        -112.6817
+      ]
+    },
+    "BOB": {
+      "name": "Bob Marshall Wilderness",
+      "icon": "🥾",
+      "blurb": "One of the largest wildernesses in the lower 48, home to grizzlies.",
+      "at": [
+        47.5,
+        -113.2
+      ]
+    },
+    "CHI": {
+      "name": "Chinese Wall",
+      "icon": "🏔️",
+      "blurb": "A limestone cliff a thousand feet tall running for miles along the Divide.",
+      "at": [
+        47.4,
+        -112.9
+      ]
+    },
+    "EAS": {
+      "name": "East Glacier",
+      "icon": "🧊",
+      "blurb": "The railway village at Glacier National Park's eastern edge.",
+      "at": [
+        48.4442,
+        -113.2183
       ]
     },
     "GLN": {
@@ -37,6 +451,62 @@
         48.7596,
         -113.787
       ]
+    },
+    "GRI": {
+      "name": "Grinnell Glacier",
+      "icon": "🧊",
+      "blurb": "A shrinking glacier in Glacier National Park, reached by a lakeside trail.",
+      "at": [
+        48.7522,
+        -113.7253
+      ]
+    },
+    "MAN": {
+      "name": "Many Glacier",
+      "icon": "🧊",
+      "blurb": "A valley of lakes and peaks in Glacier, with a grand Swiss-style hotel.",
+      "at": [
+        48.7969,
+        -113.6578
+      ]
+    },
+    "WAT": {
+      "name": "Waterton Lake",
+      "icon": "🏁",
+      "blurb": "A long lake reaching across the Canadian border, the trail's northern end.",
+      "at": [
+        49,
+        -113.9
+      ]
+    },
+    "CHE": {
+      "name": "Chief Mountain",
+      "icon": "🏁",
+      "blurb": "An alternate northern terminus at the border, below a sacred Blackfeet peak.",
+      "at": [
+        48.9979,
+        -113.6564
+      ]
+    },
+    "$HIT": {
+      "name": "Hitch to town",
+      "icon": "🏘️",
+      "blurb": "Thumbing a ride from a remote road into town."
+    },
+    "$SHU": {
+      "name": "Trail angel ride",
+      "icon": "🥾",
+      "blurb": "A trail angel's ride to or from the trail."
+    },
+    "$BOA": {
+      "name": "Waterton boat",
+      "icon": "⛴️",
+      "blurb": "The boat across Waterton Lake from the Canadian border to Waterton village."
+    },
+    "$MAI": {
+      "name": "Resupply box",
+      "icon": "🥾",
+      "blurb": "A box of food mailed ahead to a post office or store along the trail."
     }
   }
 }

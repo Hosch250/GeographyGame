@@ -2,6 +2,195 @@
   "deck": "appalachian",
   "title": "Appalachian Trail",
   "tiles": {
+    "AMI": {
+      "name": "Amicalola Falls approach",
+      "icon": "💦",
+      "blurb": "The 8.5-mile approach trail from Georgia's tallest waterfall up to the southern terminus.",
+      "at": [
+        34.5673,
+        -84.2446
+      ]
+    },
+    "SPR": {
+      "name": "Springer Mountain",
+      "icon": "🏔️",
+      "blurb": "The trail's southern terminus, marked by a bronze plaque of a hiker in a Georgia mountain forest.",
+      "at": [
+        34.6268,
+        -84.1938
+      ]
+    },
+    "BLD": {
+      "name": "Blood Mountain",
+      "icon": "🏔️",
+      "blurb": "The highest point of the trail in Georgia, topped by a stone shelter built in the 1930s.",
+      "at": [
+        34.7398,
+        -83.937
+      ]
+    },
+    "NEE": {
+      "name": "Mountain Crossings at Neel Gap",
+      "icon": "⛴️",
+      "blurb": "An outfitter where the trail passes through a building, famous for shaking down overloaded packs.",
+      "at": [
+        34.7351,
+        -83.9182
+      ]
+    },
+    "HIA": {
+      "name": "Hiawassee resupply",
+      "icon": "⛺",
+      "blurb": "A lakeside town in north Georgia where thru-hikers resupply in the first week.",
+      "at": [
+        34.9473,
+        -83.7577
+      ]
+    },
+    "NOC": {
+      "name": "Nantahala Outdoor Center",
+      "icon": "⛺",
+      "blurb": "A riverside outfitter and restaurant where the trail crosses the Nantahala River.",
+      "at": [
+        35.3313,
+        -83.5925
+      ]
+    },
+    "FON": {
+      "name": "Fontana Dam",
+      "icon": "⛺",
+      "blurb": "The tallest dam in the eastern United States, where the trail enters the Smokies.",
+      "at": [
+        35.4512,
+        -83.8048
+      ]
+    },
+    "CLI": {
+      "name": "Clingmans Dome",
+      "icon": "🥾",
+      "blurb": "The trail's highest point, at 6,643 feet, with an observation tower in the Smokies.",
+      "at": [
+        35.5628,
+        -83.4985
+      ]
+    },
+    "CHA": {
+      "name": "Charlies Bunion",
+      "icon": "🥾",
+      "blurb": "A rocky outcrop in the Smokies with sheer drops and long views.",
+      "at": [
+        35.6357,
+        -83.3799
+      ]
+    },
+    "GAT": {
+      "name": "Gatlinburg town stop",
+      "icon": "🏘️",
+      "blurb": "A busy mountain resort town at the edge of the Smokies, a short hitch from Newfound Gap.",
+      "at": [
+        35.7143,
+        -83.5102
+      ]
+    },
+    "MAX": {
+      "name": "Max Patch",
+      "icon": "🥾",
+      "blurb": "A grassy bald on the North Carolina–Tennessee line with 360-degree mountain views.",
+      "at": [
+        35.7964,
+        -82.9626
+      ]
+    },
+    "HOT": {
+      "name": "Hot Springs",
+      "icon": "♨️",
+      "blurb": "A trail town on the French Broad River, with natural mineral springs to soak in.",
+      "at": [
+        35.8932,
+        -82.8279
+      ]
+    },
+    "ROA": {
+      "name": "Roan Highlands",
+      "icon": "🥾",
+      "blurb": "A chain of open grassy balds above 5,000 feet, among the trail's finest scenery.",
+      "at": [
+        36.1045,
+        -82.1219
+      ]
+    },
+    "DAM": {
+      "name": "Damascus Trail Days",
+      "icon": "⛺",
+      "blurb": "The 'friendliest town on the trail', whose Trail Days festival draws thousands of hikers each May.",
+      "at": [
+        36.6359,
+        -81.784
+      ]
+    },
+    "GRA": {
+      "name": "Grayson Highlands ponies",
+      "icon": "🥾",
+      "blurb": "Open Virginia highlands where wild ponies graze and nuzzle passing hikers.",
+      "at": [
+        36.6289,
+        -81.521
+      ]
+    },
+    "PEA": {
+      "name": "Pearisburg",
+      "icon": "⛺",
+      "blurb": "A small Virginia town on the New River where the trail passes through.",
+      "at": [
+        37.3268,
+        -80.7795
+      ]
+    },
+    "DRA": {
+      "name": "Dragon's Tooth",
+      "icon": "🥾",
+      "blurb": "A jagged rock spire on Cove Mountain, one of Virginia's 'Triple Crown' viewpoints.",
+      "at": [
+        37.3826,
+        -80.1561
+      ]
+    },
+    "MCA": {
+      "name": "McAfee Knob",
+      "icon": "🥾",
+      "blurb": "A rock ledge jutting out over the Catawba Valley, the most photographed spot on the trail.",
+      "at": [
+        37.3803,
+        -80.0897
+      ]
+    },
+    "TIN": {
+      "name": "Tinker Cliffs",
+      "icon": "🥾",
+      "blurb": "Half a mile of cliffs along a ridge, the third of Virginia's Triple Crown.",
+      "at": [
+        37.4112,
+        -80.0369
+      ]
+    },
+    "SHE": {
+      "name": "Shenandoah skyline",
+      "icon": "🥾",
+      "blurb": "The trail's run through Shenandoah National Park, crossing Skyline Drive again and again.",
+      "at": [
+        38.53,
+        -78.44
+      ]
+    },
+    "WAY": {
+      "name": "Waynesboro",
+      "icon": "⛺",
+      "blurb": "The Virginia town at the southern gate of Shenandoah, known for welcoming hikers.",
+      "at": [
+        38.0685,
+        -78.8895
+      ]
+    },
     "HAR": {
       "name": "Harpers Ferry",
       "icon": "⛴️",
@@ -10,6 +199,281 @@
         39.3254,
         -77.7389
       ]
+    },
+    "HAL": {
+      "name": "Halfway point and the half-gallon challenge",
+      "icon": "🥾",
+      "blurb": "Near Pine Grove Furnace, where hikers mark the halfway point by trying to eat half a gallon of ice cream.",
+      "at": [
+        40.0332,
+        -77.3046
+      ]
+    },
+    "PIN": {
+      "name": "Pine Grove Furnace",
+      "icon": "⛺",
+      "blurb": "A Pennsylvania state park on the site of an old iron furnace, home to the Appalachian Trail Museum.",
+      "at": [
+        40.0326,
+        -77.3025
+      ]
+    },
+    "ROC": {
+      "name": "Rocksylvania",
+      "icon": "🥾",
+      "blurb": "Hikers' name for Pennsylvania, whose sharp rocks wear out boots and feet.",
+      "at": [
+        40.6,
+        -76
+      ]
+    },
+    "DWG": {
+      "name": "Delaware Water Gap",
+      "icon": "⛺",
+      "blurb": "The gap the Delaware River cuts through Kittatinny Ridge, between Pennsylvania and New Jersey.",
+      "at": [
+        40.9707,
+        -75.1426
+      ]
+    },
+    "SUN": {
+      "name": "Sunfish Pond",
+      "icon": "💧",
+      "blurb": "A glacial lake on the New Jersey ridge, the first of the trail's northern lakes.",
+      "at": [
+        41.0011,
+        -75.0702
+      ]
+    },
+    "HIG": {
+      "name": "High Point",
+      "icon": "🥾",
+      "blurb": "New Jersey's highest point, crowned by a tall stone monument.",
+      "at": [
+        41.3209,
+        -74.6618
+      ]
+    },
+    "BEA": {
+      "name": "Bear Mountain",
+      "icon": "🏔️",
+      "blurb": "A New York summit above the Hudson, where the very first section of the trail opened in 1923.",
+      "at": [
+        41.3127,
+        -73.9886
+      ]
+    },
+    "KEN": {
+      "name": "Kent",
+      "icon": "⛺",
+      "blurb": "A small Connecticut town in the Housatonic Valley, a favourite hiker stop.",
+      "at": [
+        41.7248,
+        -73.4776
+      ]
+    },
+    "GRE": {
+      "name": "Mount Greylock",
+      "icon": "🏔️",
+      "blurb": "The highest point in Massachusetts, topped by a granite war memorial tower.",
+      "at": [
+        42.6376,
+        -73.1662
+      ]
+    },
+    "DAL": {
+      "name": "Dalton trail angels",
+      "icon": "⛺",
+      "blurb": "A Massachusetts town where the trail runs down the sidewalks and locals help hikers.",
+      "at": [
+        42.4737,
+        -73.1665
+      ]
+    },
+    "LON": {
+      "name": "Long Trail junction",
+      "icon": "🥾",
+      "blurb": "Where the trail shares 100 miles with Vermont's Long Trail, the country's oldest long-distance trail.",
+      "at": [
+        43.6765,
+        -72.82
+      ]
+    },
+    "HAN": {
+      "name": "Hanover",
+      "icon": "⛺",
+      "blurb": "Dartmouth College's town on the Connecticut River, the trail's gateway to New Hampshire.",
+      "at": [
+        43.7022,
+        -72.2896
+      ]
+    },
+    "MOO": {
+      "name": "Mount Moosilauke",
+      "icon": "🏔️",
+      "blurb": "The first peak above treeline northbound, the start of the White Mountains.",
+      "at": [
+        44.0244,
+        -71.8314
+      ]
+    },
+    "FRA": {
+      "name": "Franconia Ridge",
+      "icon": "🏔️",
+      "blurb": "A narrow ridge above treeline linking Lafayette and Lincoln, with drops on both sides.",
+      "at": [
+        44.1409,
+        -71.644
+      ]
+    },
+    "WAS": {
+      "name": "Mount Washington",
+      "icon": "🏔️",
+      "blurb": "The highest peak in the Northeast, with some of the worst weather on Earth.",
+      "at": [
+        44.2706,
+        -71.3033
+      ]
+    },
+    "HUT": {
+      "name": "AMC hut work-for-stay",
+      "icon": "🛖",
+      "blurb": "The Appalachian Mountain Club's mountain huts, where thru-hikers can trade chores for a meal and a floor.",
+      "at": [
+        44.2581,
+        -71.3205
+      ]
+    },
+    "PRE": {
+      "name": "Presidential Range",
+      "icon": "🥾",
+      "blurb": "A dozen miles above treeline over peaks named for American presidents.",
+      "at": [
+        44.32,
+        -71.29
+      ]
+    },
+    "MAH": {
+      "name": "Mahoosuc Notch",
+      "icon": "🥾",
+      "blurb": "A boulder-choked mile in Maine, often called the hardest mile on the trail.",
+      "at": [
+        44.53,
+        -70.96
+      ]
+    },
+    "RAN": {
+      "name": "Rangeley",
+      "icon": "⛺",
+      "blurb": "A lake town in western Maine where hikers resupply before the last big ranges.",
+      "at": [
+        44.9659,
+        -70.6426
+      ]
+    },
+    "BIG": {
+      "name": "Bigelow Range",
+      "icon": "🥾",
+      "blurb": "A high ridge of peaks in Maine with views across Flagstaff Lake.",
+      "at": [
+        45.15,
+        -70.29
+      ]
+    },
+    "KRF": {
+      "name": "Kennebec River ferry",
+      "icon": "⛴️",
+      "blurb": "The wide Kennebec, the only river on the trail crossed by an official canoe ferry.",
+      "at": [
+        45.145,
+        -69.996
+      ]
+    },
+    "MON": {
+      "name": "Monson",
+      "icon": "⛺",
+      "blurb": "The last town before the Hundred-Mile Wilderness, where hikers stock up for a week.",
+      "at": [
+        45.2861,
+        -69.5014
+      ]
+    },
+    "HMW": {
+      "name": "Hundred-Mile Wilderness",
+      "icon": "🥾",
+      "blurb": "The longest roadless stretch of the trail, a hundred miles of Maine woods and lakes.",
+      "at": [
+        45.55,
+        -69.2
+      ]
+    },
+    "ABO": {
+      "name": "Abol Bridge",
+      "icon": "🌉",
+      "blurb": "The bridge over the West Branch of the Penobscot with the first close view of Katahdin.",
+      "at": [
+        45.8361,
+        -68.9655
+      ]
+    },
+    "KAT": {
+      "name": "Katahdin",
+      "icon": "🏁",
+      "blurb": "The northern terminus, a wind-swept granite summit where thru-hikers touch the famous sign.",
+      "at": [
+        45.9044,
+        -68.9213
+      ]
+    },
+    "SHL": {
+      "name": "Lean-to shelter",
+      "icon": "🛖",
+      "blurb": "Three-sided shelters spaced along the trail, each with a logbook for passing hikers."
+    },
+    "TRM": {
+      "name": "Trail magic",
+      "icon": "🥾",
+      "blurb": "Food and drinks left by strangers at road crossings, an unexpected trail gift."
+    },
+    "ZER": {
+      "name": "Zero day in town",
+      "icon": "🏘️",
+      "blurb": "A full day of rest in town with zero miles hiked: laundry, showers and big meals."
+    },
+    "NER": {
+      "name": "Nero day",
+      "icon": "🥾",
+      "blurb": "A day of 'nearly zero' miles, walking into town in the morning to rest."
+    },
+    "HIK": {
+      "name": "Hiker box",
+      "icon": "🥾",
+      "blurb": "A box at hostels and outfitters where hikers leave and take spare food and gear."
+    },
+    "TNM": {
+      "name": "Trail name",
+      "icon": "🥾",
+      "blurb": "The nickname each hiker is given on the trail, usually for something they did."
+    },
+    "$SHU": {
+      "name": "Hiker shuttle",
+      "icon": "🚌",
+      "blurb": "A shuttle driver who ferries hikers between trailheads and towns."
+    },
+    "$HIT": {
+      "name": "Hitch to town",
+      "icon": "🏘️",
+      "blurb": "Thumbing a ride from a road crossing into the nearest town."
+    },
+    "$FER": {
+      "name": "Kennebec canoe ferry",
+      "icon": "⛴️",
+      "blurb": "The free canoe that carries hikers across the Kennebec River in Maine."
+    },
+    "$TRN": {
+      "name": "Metro-North to the Appalachian Trail station",
+      "icon": "🚂",
+      "blurb": "The weekend train from New York City to a platform right on the trail."
     }
   }
 }

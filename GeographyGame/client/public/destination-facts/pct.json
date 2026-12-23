@@ -1,5 +1,566 @@
 {
   "deck": "pct",
   "title": "Pacific Crest Trail",
-  "tiles": {}
+  "tiles": {
+    "CAM": {
+      "name": "Campo southern terminus",
+      "icon": "⛺",
+      "blurb": "The southern terminus at the Mexican border, marked by wooden pillars near the town of Campo.",
+      "at": [
+        32.5898,
+        -116.4669
+      ]
+    },
+    "LAK": {
+      "name": "Lake Morena",
+      "icon": "💧",
+      "blurb": "A reservoir park 20 miles in, where hikers gather each spring for the trail's kickoff.",
+      "at": [
+        32.6847,
+        -116.5197
+      ]
+    },
+    "MLG": {
+      "name": "Mount Laguna",
+      "icon": "🏔️",
+      "blurb": "A pine-forested mountain village above the desert, with a lodge and small store.",
+      "at": [
+        32.8705,
+        -116.4205
+      ]
+    },
+    "WAR": {
+      "name": "Warner Springs",
+      "icon": "⛺",
+      "blurb": "A desert town with a community resource centre that welcomes passing hikers.",
+      "at": [
+        33.2814,
+        -116.6347
+      ]
+    },
+    "IDY": {
+      "name": "Idyllwild",
+      "icon": "⛺",
+      "blurb": "An artsy mountain town in the San Jacinto Mountains, a popular resupply stop.",
+      "at": [
+        33.747,
+        -116.7144
+      ]
+    },
+    "SJP": {
+      "name": "San Jacinto Peak",
+      "icon": "🏔️",
+      "blurb": "A granite summit nearly 11,000 feet up, with views over Palm Springs and the desert.",
+      "at": [
+        33.8147,
+        -116.6794
+      ]
+    },
+    "BIG": {
+      "name": "Big Bear",
+      "icon": "🐾",
+      "blurb": "A mountain resort town on a lake, known for ski slopes and black bears.",
+      "at": [
+        34.2439,
+        -116.9114
+      ]
+    },
+    "DEE": {
+      "name": "Deep Creek hot springs",
+      "icon": "♨️",
+      "blurb": "Natural hot pools beside a desert creek, a famous soak on the trail.",
+      "at": [
+        34.3394,
+        -117.1777
+      ]
+    },
+    "CAJ": {
+      "name": "Cajon Pass McDonald's",
+      "icon": "🏔️",
+      "blurb": "The freeway pass where hikers stop at a fast-food restaurant right beside the trail.",
+      "at": [
+        34.3069,
+        -117.4659
+      ]
+    },
+    "WRI": {
+      "name": "Wrightwood",
+      "icon": "⛺",
+      "blurb": "A small mountain town in the San Gabriels with a strong trail community.",
+      "at": [
+        34.3608,
+        -117.6334
+      ]
+    },
+    "BAD": {
+      "name": "Mount Baden-Powell",
+      "icon": "🏔️",
+      "blurb": "A summit named for the Scouts' founder, with a 1,500-year-old limber pine near the top.",
+      "at": [
+        34.3586,
+        -117.7644
+      ]
+    },
+    "AGU": {
+      "name": "Agua Dulce",
+      "icon": "⛺",
+      "blurb": "A desert town known for the trail-angel home that hosted hikers for decades.",
+      "at": [
+        34.4964,
+        -118.3165
+      ]
+    },
+    "VAS": {
+      "name": "Vasquez Rocks",
+      "icon": "🥾",
+      "blurb": "Tilted sandstone slabs used as a backdrop in countless Westerns and sci-fi shows.",
+      "at": [
+        34.4884,
+        -118.3197
+      ]
+    },
+    "HKS": {
+      "name": "Hiker Town",
+      "icon": "🏘️",
+      "blurb": "A quirky desert stop built like a frontier film set, on the edge of the Mojave.",
+      "at": [
+        34.79,
+        -118.49
+      ]
+    },
+    "AQD": {
+      "name": "LA Aqueduct night walk",
+      "icon": "🥾",
+      "blurb": "Miles of flat walking along the Los Angeles Aqueduct across the Mojave, often done at night to beat the heat.",
+      "at": [
+        34.81,
+        -118.35
+      ]
+    },
+    "TEH": {
+      "name": "Tehachapi",
+      "icon": "⛺",
+      "blurb": "A windy pass town surrounded by wind turbines at the southern tip of the Sierra.",
+      "at": [
+        35.1322,
+        -118.449
+      ]
+    },
+    "KEN": {
+      "name": "Kennedy Meadows",
+      "icon": "⛺",
+      "blurb": "The general store that marks the end of the desert and the start of the High Sierra.",
+      "at": [
+        36.0233,
+        -118.1328
+      ]
+    },
+    "CHI": {
+      "name": "Chicken Spring Lake",
+      "icon": "💧",
+      "blurb": "A granite-ringed alpine lake, the first of the High Sierra's many.",
+      "at": [
+        36.46,
+        -118.23
+      ]
+    },
+    "WHI": {
+      "name": "Mount Whitney side trip",
+      "icon": "🏔️",
+      "blurb": "A side climb to the highest peak in the lower 48 states, at 14,505 feet.",
+      "at": [
+        36.5785,
+        -118.2923
+      ]
+    },
+    "FOR": {
+      "name": "Forester Pass",
+      "icon": "🏔️",
+      "blurb": "At 13,153 feet the trail's highest point, a notch cut into a granite wall.",
+      "at": [
+        36.6942,
+        -118.3717
+      ]
+    },
+    "RAE": {
+      "name": "Rae Lakes",
+      "icon": "💧",
+      "blurb": "A chain of blue lakes under the Painted Lady peak, among the Sierra's most beautiful.",
+      "at": [
+        36.815,
+        -118.4
+      ]
+    },
+    "MUI": {
+      "name": "Muir Pass and hut",
+      "icon": "🏔️",
+      "blurb": "A high pass topped by a round stone hut built in memory of John Muir.",
+      "at": [
+        37.1119,
+        -118.6706
+      ]
+    },
+    "EVO": {
+      "name": "Evolution Basin",
+      "icon": "🥾",
+      "blurb": "A basin of lakes and granite peaks named for evolutionary scientists.",
+      "at": [
+        37.15,
+        -118.7
+      ]
+    },
+    "VVR": {
+      "name": "Vermilion Valley Resort",
+      "icon": "🏞️",
+      "blurb": "A lakeside resort reached by ferry, where hikers get a free first beer.",
+      "at": [
+        37.3747,
+        -118.9842
+      ]
+    },
+    "MAM": {
+      "name": "Mammoth Lakes",
+      "icon": "💧",
+      "blurb": "A mountain resort town reached by bus, a major resupply in the Sierra.",
+      "at": [
+        37.6485,
+        -118.9721
+      ]
+    },
+    "RED": {
+      "name": "Red's Meadow",
+      "icon": "⛺",
+      "blurb": "A small resort near Devils Postpile, with a store, café and hot showers.",
+      "at": [
+        37.6157,
+        -119.0753
+      ]
+    },
+    "THO": {
+      "name": "Thousand Island Lake",
+      "icon": "💧",
+      "blurb": "A lake scattered with small islands below Banner Peak, a favourite of Ansel Adams.",
+      "at": [
+        37.72,
+        -119.18
+      ]
+    },
+    "TUO": {
+      "name": "Tuolumne Meadows",
+      "icon": "⛺",
+      "blurb": "A wide subalpine meadow in Yosemite's high country, with a store and grill.",
+      "at": [
+        37.8735,
+        -119.358
+      ]
+    },
+    "SON": {
+      "name": "Sonora Pass",
+      "icon": "🏔️",
+      "blurb": "A high road pass marking the end of the High Sierra stretch.",
+      "at": [
+        38.3291,
+        -119.6372
+      ]
+    },
+    "TAH": {
+      "name": "South Lake Tahoe",
+      "icon": "💧",
+      "blurb": "The lake town on the California–Nevada line, a big resupply and rest stop.",
+      "at": [
+        38.9399,
+        -119.9772
+      ]
+    },
+    "DES": {
+      "name": "Desolation Wilderness",
+      "icon": "🥾",
+      "blurb": "A granite wilderness of lakes just west of Lake Tahoe.",
+      "at": [
+        38.93,
+        -120.15
+      ]
+    },
+    "SIE": {
+      "name": "Sierra City",
+      "icon": "🏘️",
+      "blurb": "A former gold-rush town on the Yuba River with a famously welcoming store.",
+      "at": [
+        39.566,
+        -120.634
+      ]
+    },
+    "HAL": {
+      "name": "Halfway point",
+      "icon": "🥾",
+      "blurb": "A marker in Lassen National Forest showing 1,325 miles to each border.",
+      "at": [
+        40.18,
+        -121.4
+      ]
+    },
+    "CHE": {
+      "name": "Chester",
+      "icon": "⛺",
+      "blurb": "A small Lassen-area town on Lake Almanor near the halfway point.",
+      "at": [
+        40.3063,
+        -121.2316
+      ]
+    },
+    "LAS": {
+      "name": "Lassen",
+      "icon": "🥾",
+      "blurb": "A volcanic park with boiling mud pots and steam vents beside the trail.",
+      "at": [
+        40.4977,
+        -121.4207
+      ]
+    },
+    "BUR": {
+      "name": "Burney Falls",
+      "icon": "💦",
+      "blurb": "A 129-foot waterfall fed by springs, which Theodore Roosevelt called an eighth wonder of the world.",
+      "at": [
+        41.0119,
+        -121.652
+      ]
+    },
+    "CAS": {
+      "name": "Castle Crags",
+      "icon": "🏰",
+      "blurb": "Jagged granite spires rising over the Sacramento River canyon.",
+      "at": [
+        41.1536,
+        -122.3197
+      ]
+    },
+    "DUN": {
+      "name": "Dunsmuir",
+      "icon": "⛺",
+      "blurb": "An old railroad town in the canyon below Castle Crags.",
+      "at": [
+        41.2082,
+        -122.2717
+      ]
+    },
+    "SHA": {
+      "name": "Mount Shasta views",
+      "icon": "🏔️",
+      "blurb": "The lone volcanic cone that fills the horizon for weeks across northern California.",
+      "at": [
+        41.4092,
+        -122.1949
+      ]
+    },
+    "SEI": {
+      "name": "Seiad Valley",
+      "icon": "🏞️",
+      "blurb": "A riverside hamlet with a café's famous pancake challenge.",
+      "at": [
+        41.8368,
+        -123.1983
+      ]
+    },
+    "ASH": {
+      "name": "Ashland",
+      "icon": "⛺",
+      "blurb": "An Oregon town known for its Shakespeare festival, the first big stop after California.",
+      "at": [
+        42.1946,
+        -122.7095
+      ]
+    },
+    "CRL": {
+      "name": "Crater Lake rim",
+      "icon": "🌋",
+      "blurb": "The deepest lake in the United States, filling the crater of a collapsed volcano.",
+      "at": [
+        42.9446,
+        -122.109
+      ]
+    },
+    "MAZ": {
+      "name": "Mazama Village",
+      "icon": "🏘️",
+      "blurb": "The village at Crater Lake's south entrance, where hikers pick up their resupply boxes.",
+      "at": [
+        42.8667,
+        -122.1667
+      ]
+    },
+    "SIS": {
+      "name": "Three Sisters",
+      "icon": "🥾",
+      "blurb": "Three volcanic peaks in central Oregon, crossed on lava fields and meadows.",
+      "at": [
+        44.15,
+        -121.77
+      ]
+    },
+    "OBS": {
+      "name": "Obsidian Falls",
+      "icon": "💦",
+      "blurb": "A waterfall in fields of black volcanic glass, protected by a special permit area.",
+      "at": [
+        44.18,
+        -121.8
+      ]
+    },
+    "TIM": {
+      "name": "Timberline Lodge buffet",
+      "icon": "🛖",
+      "blurb": "A grand 1930s lodge on Mount Hood whose all-you-can-eat breakfast buffet is a trail legend.",
+      "at": [
+        45.3311,
+        -121.7113
+      ]
+    },
+    "EAG": {
+      "name": "Eagle Creek alternate",
+      "icon": "🏞️",
+      "blurb": "A popular detour down a creek gorge of waterfalls to the Columbia River.",
+      "at": [
+        45.64,
+        -121.92
+      ]
+    },
+    "TUN": {
+      "name": "Tunnel Falls",
+      "icon": "💦",
+      "blurb": "A waterfall the trail passes behind through a tunnel blasted in the cliff.",
+      "at": [
+        45.59,
+        -121.84
+      ]
+    },
+    "BOG": {
+      "name": "Bridge of the Gods",
+      "icon": "🌉",
+      "blurb": "The steel bridge over the Columbia River from Oregon into Washington.",
+      "at": [
+        45.6622,
+        -121.8994
+      ]
+    },
+    "CAC": {
+      "name": "Cascade Locks",
+      "icon": "💦",
+      "blurb": "The river town at the Bridge of the Gods, the trail's lowest point.",
+      "at": [
+        45.6696,
+        -121.8909
+      ]
+    },
+    "GOA": {
+      "name": "Goat Rocks Knife's Edge",
+      "icon": "🥾",
+      "blurb": "A narrow ridge in Washington's Goat Rocks, with glaciers and drops on both sides.",
+      "at": [
+        46.49,
+        -121.46
+      ]
+    },
+    "WAN": {
+      "name": "White Pass",
+      "icon": "🏔️",
+      "blurb": "A Washington highway pass with a small store where hikers pick up packages.",
+      "at": [
+        46.6383,
+        -121.3794
+      ]
+    },
+    "SNO": {
+      "name": "Snoqualmie Pass",
+      "icon": "🏔️",
+      "blurb": "A ski-area pass on Interstate 90, the trail's last stop before the North Cascades.",
+      "at": [
+        47.4245,
+        -121.4137
+      ]
+    },
+    "STE": {
+      "name": "Stevens Pass",
+      "icon": "🏔️",
+      "blurb": "A ski-area pass on Highway 2, where nearby towns host hikers.",
+      "at": [
+        47.7462,
+        -121.0859
+      ]
+    },
+    "GLA": {
+      "name": "Glacier Peak wilderness",
+      "icon": "🧊",
+      "blurb": "Remote glaciated wilderness around Washington's most hidden volcano.",
+      "at": [
+        48.1125,
+        -121.1139
+      ]
+    },
+    "STH": {
+      "name": "Stehekin bakery",
+      "icon": "⛺",
+      "blurb": "A village reached only by boat, plane or trail, famous for its bakery.",
+      "at": [
+        48.3093,
+        -120.6559
+      ]
+    },
+    "RAI": {
+      "name": "Rainy Pass",
+      "icon": "🏔️",
+      "blurb": "The North Cascades Highway pass, the last road crossing for many hikers.",
+      "at": [
+        48.5155,
+        -120.735
+      ]
+    },
+    "HAR": {
+      "name": "Hart's Pass",
+      "icon": "🏔️",
+      "blurb": "A dirt-road pass and the last trailhead before the Canadian border.",
+      "at": [
+        48.7206,
+        -120.6697
+      ]
+    },
+    "MON": {
+      "name": "Monument 78",
+      "icon": "🏁",
+      "blurb": "The northern terminus at the Canadian border, marked by wooden pillars in a clearing.",
+      "at": [
+        49.0002,
+        -120.8022
+      ]
+    },
+    "MAN": {
+      "name": "Manning Park",
+      "icon": "🏁",
+      "blurb": "The Canadian park eight miles past the border, where the walk out ends.",
+      "at": [
+        49.0656,
+        -120.7847
+      ]
+    },
+    "$HIT": {
+      "name": "Hitch to town",
+      "icon": "🏘️",
+      "blurb": "Thumbing a ride from a road crossing into town."
+    },
+    "$SHU": {
+      "name": "Trail angel ride",
+      "icon": "🥾",
+      "blurb": "A volunteer trail angel's ride to or from the trail."
+    },
+    "$FER": {
+      "name": "Stehekin shuttle bus",
+      "icon": "🚌",
+      "blurb": "The shuttle bus that runs hikers between the trail and Stehekin's bakery and post office."
+    },
+    "$BUS": {
+      "name": "YARTS bus to Tuolumne",
+      "icon": "🚌",
+      "blurb": "Yosemite's seasonal bus over Tioga Road to Tuolumne Meadows."
+    }
+  }
 }

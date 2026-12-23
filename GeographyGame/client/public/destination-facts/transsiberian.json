@@ -65,6 +65,15 @@
         76.942
       ]
     },
+    "GUM": {
+      "name": "GUM ice cream",
+      "icon": "🍽️",
+      "blurb": "Ice cream at Moscow's grand glass-roofed department store, a tradition since Soviet times.",
+      "at": [
+        55.7547,
+        37.6215
+      ]
+    },
     "SVO": {
       "name": "Sheremetyevo Airport",
       "icon": "✈️",
@@ -72,6 +81,24 @@
       "at": [
         55.9726,
         37.4146
+      ]
+    },
+    "YAR": {
+      "name": "Yaroslavsky Station",
+      "icon": "🚉",
+      "blurb": "The Moscow station where the Trans-Siberian begins, its kilometre posts counting from here.",
+      "at": [
+        55.7778,
+        37.6578
+      ]
+    },
+    "IRK": {
+      "name": "Irkutsk wooden houses",
+      "icon": "🌲",
+      "blurb": "Irkutsk's old wooden houses, with carved window frames in the Siberian style.",
+      "at": [
+        52.287,
+        104.2806
       ]
     },
     "ANG": {
@@ -92,6 +119,15 @@
         104.29
       ]
     },
+    "TAL": {
+      "name": "Taltsy open-air museum",
+      "icon": "✈️",
+      "blurb": "An open-air museum of Siberian wooden buildings on the Angara River.",
+      "at": [
+        51.95,
+        104.65
+      ]
+    },
     "LIS": {
       "name": "Listvyanka",
       "icon": "🗺️",
@@ -108,6 +144,15 @@
       "at": [
         52.2775,
         104.2895
+      ]
+    },
+    "BAN": {
+      "name": "Lakeside banya",
+      "icon": "♨️",
+      "blurb": "A Russian steam bath by the lake, followed by a plunge into the cold water.",
+      "at": [
+        51.85,
+        104.87
       ]
     },
     "OLK": {
@@ -137,6 +182,15 @@
         104.3
       ]
     },
+    "ICE": {
+      "name": "Baikal ice in winter",
+      "icon": "🧊",
+      "blurb": "Lake Baikal frozen clear in winter, its ice thick enough to drive on.",
+      "at": [
+        51.8,
+        105
+      ]
+    },
     "IKT": {
       "name": "Irkutsk Airport",
       "icon": "✈️",
@@ -144,6 +198,15 @@
       "at": [
         52.268,
         104.389
+      ]
+    },
+    "IRS": {
+      "name": "Irkutsk Station",
+      "icon": "🚉",
+      "blurb": "The Irkutsk station on the Trans-Siberian line near Lake Baikal.",
+      "at": [
+        52.2833,
+        104.265
       ]
     },
     "SUK": {
@@ -182,6 +245,24 @@
         106.918
       ]
     },
+    "TUM": {
+      "name": "Throat singing show",
+      "icon": "🎭",
+      "blurb": "A show of Mongolian throat singing, horsehead fiddles and dance.",
+      "at": [
+        47.92,
+        106.92
+      ]
+    },
+    "TER": {
+      "name": "Gorkhi-Terelj ger stay",
+      "icon": "🗺️",
+      "blurb": "A night in a traditional felt ger in a national park of rocky hills.",
+      "at": [
+        47.9833,
+        107.45
+      ]
+    },
     "CHG": {
       "name": "Chinggis Khaan statue",
       "icon": "🗿",
@@ -216,6 +297,15 @@
       "at": [
         47.6469,
         106.8197
+      ]
+    },
+    "UBS": {
+      "name": "Ulaanbaatar Station",
+      "icon": "🚉",
+      "blurb": "Ulaanbaatar's station on the line between Russia and China.",
+      "at": [
+        47.91,
+        106.88
       ]
     },
     "FOR": {
@@ -298,6 +388,55 @@
         40.0799,
         116.6031
       ]
+    },
+    "BJS": {
+      "name": "Beijing Station",
+      "icon": "🚉",
+      "blurb": "Beijing's main station, the end of the line from Moscow.",
+      "at": [
+        39.9025,
+        116.4272
+      ]
+    },
+    "$ROS": {
+      "name": "Rossiya train",
+      "icon": "🚂",
+      "blurb": "Russia's flagship train, running 9,289 km from Moscow to Vladivostok."
+    },
+    "$URA": {
+      "name": "Crossing the Urals",
+      "icon": "⛴️",
+      "blurb": "The point where the line crosses the Ural Mountains from Europe into Asia."
+    },
+    "$YEK": {
+      "name": "Yekaterinburg stopover",
+      "icon": "🚆",
+      "blurb": "A stop in the Urals city where the last tsar and his family were killed in 1918."
+    },
+    "$NOV": {
+      "name": "Novosibirsk stopover",
+      "icon": "🚆",
+      "blurb": "A stop in Siberia's largest city, on the Ob River."
+    },
+    "$SEL": {
+      "name": "Selenga valley train",
+      "icon": "🚂",
+      "blurb": "The line south along the Selenga River from Lake Baikal to Mongolia."
+    },
+    "$TMG": {
+      "name": "Trans-Mongolian across the Gobi",
+      "icon": "🚆",
+      "blurb": "The Trans-Mongolian branch, crossing the steppe and the Gobi Desert to China."
+    },
+    "$BOG": {
+      "name": "Bogie change at Erlian",
+      "icon": "🚂",
+      "blurb": "At the Chinese border, each carriage is lifted to change its wheels for China's narrower track."
+    },
+    "$FLY": {
+      "name": "S7 flight",
+      "icon": "✈️",
+      "blurb": "A flight that skips part of the long rail journey."
     }
   }
 }

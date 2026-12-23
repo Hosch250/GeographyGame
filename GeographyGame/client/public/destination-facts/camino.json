@@ -2,6 +2,407 @@
   "deck": "camino",
   "title": "Camino de Santiago",
   "tiles": {
+    "SJP": {
+      "name": "Saint-Jean-Pied-de-Port",
+      "icon": "⛴️",
+      "blurb": "A walled Basque town at the foot of the Pyrenees, the traditional start of the Camino Francés.",
+      "at": [
+        43.1632,
+        -1.2376
+      ]
+    },
+    "CRE": {
+      "name": "Pilgrim credential",
+      "icon": "🎒",
+      "blurb": "The pilgrim passport stamped along the way, needed for albergues and the certificate in Santiago."
+    },
+    "ORI": {
+      "name": "Orisson",
+      "icon": "⛺",
+      "blurb": "A refuge high on the Pyrenean climb, where many pilgrims break the first day.",
+      "at": [
+        43.1186,
+        -1.2333
+      ]
+    },
+    "NAP": {
+      "name": "Route Napoléon",
+      "icon": "🥾",
+      "blurb": "The high route over the Pyrenees used by Napoleon's armies, with views across France and Spain.",
+      "at": [
+        43.07,
+        -1.26
+      ]
+    },
+    "VAL": {
+      "name": "Valcarlos route",
+      "icon": "🥾",
+      "blurb": "The lower, sheltered road over the Pyrenees, used when the mountain route is closed.",
+      "at": [
+        43.0917,
+        -1.3014
+      ]
+    },
+    "RON": {
+      "name": "Roncesvalles",
+      "icon": "⛺",
+      "blurb": "A monastery and pilgrims' hospital at the foot of the pass, sheltering walkers since the Middle Ages.",
+      "at": [
+        43.0094,
+        -1.3197
+      ]
+    },
+    "PIL": {
+      "name": "Pilgrims' mass at Roncesvalles",
+      "icon": "🥾",
+      "blurb": "The evening mass at Roncesvalles that blesses pilgrims in many languages.",
+      "at": [
+        43.0093,
+        -1.3195
+      ]
+    },
+    "ZUB": {
+      "name": "Zubiri",
+      "icon": "⛺",
+      "blurb": "A Basque village entered over a medieval bridge across the Arga.",
+      "at": [
+        42.93,
+        -1.5047
+      ]
+    },
+    "PAM": {
+      "name": "Pamplona",
+      "icon": "⛺",
+      "blurb": "The Navarrese capital, famous for the running of the bulls at San Fermín.",
+      "at": [
+        42.8125,
+        -1.6458
+      ]
+    },
+    "PER": {
+      "name": "Alto del Perdón",
+      "icon": "🥾",
+      "blurb": "A windswept ridge topped by iron silhouettes of medieval pilgrims.",
+      "at": [
+        42.7383,
+        -1.7342
+      ]
+    },
+    "EUN": {
+      "name": "Eunate",
+      "icon": "🥾",
+      "blurb": "A small octagonal Romanesque church standing alone in the fields.",
+      "at": [
+        42.6722,
+        -1.7617
+      ]
+    },
+    "PUE": {
+      "name": "Puente la Reina",
+      "icon": "⛺",
+      "blurb": "A town named for its graceful 11th-century bridge, where the Camino's routes join.",
+      "at": [
+        42.6722,
+        -1.8156
+      ]
+    },
+    "EST": {
+      "name": "Estella",
+      "icon": "⛺",
+      "blurb": "A town of Romanesque churches and palaces on the Ega River.",
+      "at": [
+        42.6711,
+        -2.0306
+      ]
+    },
+    "IRA": {
+      "name": "Irache wine fountain",
+      "icon": "🍷",
+      "blurb": "A monastery winery whose fountain pours free wine for passing pilgrims.",
+      "at": [
+        42.6514,
+        -2.0436
+      ]
+    },
+    "LOG": {
+      "name": "Logroño tapas on Calle Laurel",
+      "icon": "🍽️",
+      "blurb": "The capital of La Rioja, whose narrow street of tapas bars fills every evening.",
+      "at": [
+        42.465,
+        -2.4456
+      ]
+    },
+    "NAJ": {
+      "name": "Nájera",
+      "icon": "⛺",
+      "blurb": "A town under red cliffs, once a royal seat of Navarre.",
+      "at": [
+        42.4161,
+        -2.7322
+      ]
+    },
+    "SDC": {
+      "name": "Santo Domingo de la Calzada",
+      "icon": "⛺",
+      "blurb": "A town whose cathedral keeps a live rooster and hen in memory of a miracle.",
+      "at": [
+        42.4408,
+        -2.9536
+      ]
+    },
+    "BUR": {
+      "name": "Burgos",
+      "icon": "⛺",
+      "blurb": "A Castilian city and the home of El Cid, halfway across northern Spain.",
+      "at": [
+        42.3439,
+        -3.6969
+      ]
+    },
+    "CAT": {
+      "name": "Burgos Cathedral",
+      "icon": "⛪",
+      "blurb": "A soaring Gothic cathedral, a UNESCO site, where El Cid is buried.",
+      "at": [
+        42.3405,
+        -3.7044
+      ]
+    },
+    "HON": {
+      "name": "Hontanas",
+      "icon": "⛺",
+      "blurb": "A stone village hidden in a dip of the Meseta, appearing only at the last moment.",
+      "at": [
+        42.3122,
+        -4.0425
+      ]
+    },
+    "SAN": {
+      "name": "San Antón ruins",
+      "icon": "🏛️",
+      "blurb": "The roofless ruins of a medieval convent whose arch the Camino walks straight through.",
+      "at": [
+        42.2961,
+        -4.0889
+      ]
+    },
+    "CAS": {
+      "name": "Castrojeriz",
+      "icon": "⛺",
+      "blurb": "A long village under a hilltop castle on the Meseta.",
+      "at": [
+        42.2889,
+        -4.1392
+      ]
+    },
+    "MOS": {
+      "name": "Alto de Mostelares",
+      "icon": "🥾",
+      "blurb": "A steep climb out of Castrojeriz to a high plateau with views over the Meseta.",
+      "at": [
+        42.2817,
+        -4.17
+      ]
+    },
+    "FRO": {
+      "name": "Frómista",
+      "icon": "⛺",
+      "blurb": "A canal town known for its perfectly proportioned Romanesque church.",
+      "at": [
+        42.2667,
+        -4.4058
+      ]
+    },
+    "CAR": {
+      "name": "Carrión de los Condes",
+      "icon": "⛺",
+      "blurb": "A Meseta town of monasteries and churches, a stop since the Middle Ages.",
+      "at": [
+        42.3381,
+        -4.6031
+      ]
+    },
+    "SAH": {
+      "name": "Sahagún",
+      "icon": "⛺",
+      "blurb": "A town of brick Mudéjar churches, often called the halfway point to Santiago.",
+      "at": [
+        42.3711,
+        -5.0311
+      ]
+    },
+    "LEO": {
+      "name": "León",
+      "icon": "⛺",
+      "blurb": "An old royal city with Roman walls, Gaudí's Casa Botines and lively tapas bars.",
+      "at": [
+        42.5987,
+        -5.5671
+      ]
+    },
+    "LCA": {
+      "name": "León Cathedral glass",
+      "icon": "⛪",
+      "blurb": "León's Gothic cathedral, with nearly 1,800 square metres of medieval stained glass.",
+      "at": [
+        42.5994,
+        -5.5669
+      ]
+    },
+    "HOS": {
+      "name": "Hospital de Órbigo bridge",
+      "icon": "🌉",
+      "blurb": "A long medieval bridge where a knight is said to have fought jousts for love.",
+      "at": [
+        42.4636,
+        -5.8808
+      ]
+    },
+    "AST": {
+      "name": "Astorga",
+      "icon": "⛺",
+      "blurb": "A walled Roman town famous for chocolate and its cathedral.",
+      "at": [
+        42.4581,
+        -6.0564
+      ]
+    },
+    "GAU": {
+      "name": "Gaudí's Episcopal Palace",
+      "icon": "🏰",
+      "blurb": "A fairytale palace designed by Gaudí, now a museum of the Camino.",
+      "at": [
+        42.4578,
+        -6.0572
+      ]
+    },
+    "RAB": {
+      "name": "Rabanal del Camino",
+      "icon": "⛺",
+      "blurb": "A mountain village before the climb to the Cruz de Ferro.",
+      "at": [
+        42.4817,
+        -6.285
+      ]
+    },
+    "CRU": {
+      "name": "Cruz de Ferro",
+      "icon": "🥾",
+      "blurb": "An iron cross on a pole where pilgrims leave a stone brought from home.",
+      "at": [
+        42.4883,
+        -6.3611
+      ]
+    },
+    "MOL": {
+      "name": "Molinaseca",
+      "icon": "⛺",
+      "blurb": "A village reached over a medieval bridge after the steep descent from the mountains.",
+      "at": [
+        42.5383,
+        -6.5197
+      ]
+    },
+    "PON": {
+      "name": "Ponferrada Templar castle",
+      "icon": "🏰",
+      "blurb": "A town crowned by a castle built by the Knights Templar to protect pilgrims.",
+      "at": [
+        42.5454,
+        -6.5934
+      ]
+    },
+    "VIL": {
+      "name": "Villafranca del Bierzo",
+      "icon": "⛺",
+      "blurb": "A town where sick pilgrims could earn their indulgence at the Door of Forgiveness.",
+      "at": [
+        42.6058,
+        -6.8111
+      ]
+    },
+    "CEB": {
+      "name": "O Cebreiro",
+      "icon": "⛺",
+      "blurb": "A mountain village of round stone huts at the gateway to Galicia.",
+      "at": [
+        42.7078,
+        -7.0425
+      ]
+    },
+    "TRI": {
+      "name": "Triacastela",
+      "icon": "⛺",
+      "blurb": "A Galician village in a green valley, where pilgrims once carried limestone for the cathedral.",
+      "at": [
+        42.7558,
+        -7.24
+      ]
+    },
+    "SAM": {
+      "name": "Samos Monastery",
+      "icon": "🛕",
+      "blurb": "One of the oldest monasteries in the West, still home to Benedictine monks.",
+      "at": [
+        42.7311,
+        -7.3264
+      ]
+    },
+    "SAR": {
+      "name": "Sarria",
+      "icon": "🎒",
+      "blurb": "The town where many pilgrims start, the last place to walk the 100 km needed for the certificate.",
+      "at": [
+        42.7806,
+        -7.4142
+      ]
+    },
+    "POR": {
+      "name": "Portomarín",
+      "icon": "⛴️",
+      "blurb": "A town rebuilt stone by stone on a hill when its valley was flooded by a reservoir.",
+      "at": [
+        42.8072,
+        -7.615
+      ]
+    },
+    "PAL": {
+      "name": "Palas de Rei",
+      "icon": "⛺",
+      "blurb": "A Galician town in the middle of the last stretch to Santiago.",
+      "at": [
+        42.8733,
+        -7.8697
+      ]
+    },
+    "MEL": {
+      "name": "Melide octopus",
+      "icon": "⛺",
+      "blurb": "A Galician town famous for boiled octopus served on wooden plates.",
+      "at": [
+        42.9139,
+        -8.0153
+      ]
+    },
+    "ARZ": {
+      "name": "Arzúa",
+      "icon": "⛺",
+      "blurb": "A dairy town known for its soft, creamy cheese.",
+      "at": [
+        42.9269,
+        -8.1636
+      ]
+    },
+    "MON": {
+      "name": "Monte do Gozo",
+      "icon": "🥾",
+      "blurb": "The 'hill of joy', where pilgrims first see the cathedral spires of Santiago.",
+      "at": [
+        42.8836,
+        -8.4936
+      ]
+    },
     "SAT": {
       "name": "Santiago de Compostela",
       "icon": "🏁",
@@ -10,6 +411,82 @@
         42.8805,
         -8.5446
       ]
+    },
+    "CMP": {
+      "name": "Compostela certificate",
+      "icon": "🥾",
+      "blurb": "The Compostela, the Latin certificate given to pilgrims who walked at least the last 100 km.",
+      "at": [
+        42.8803,
+        -8.545
+      ]
+    },
+    "BOT": {
+      "name": "Botafumeiro mass",
+      "icon": "🥾",
+      "blurb": "A giant silver incense burner swung across the cathedral's transept by eight men.",
+      "at": [
+        42.8806,
+        -8.5444
+      ]
+    },
+    "FIN": {
+      "name": "Finisterre",
+      "icon": "🏁",
+      "blurb": "The cape once thought to be the end of the world, where pilgrims watch the sunset.",
+      "at": [
+        42.8822,
+        -9.2717
+      ]
+    },
+    "MUX": {
+      "name": "Muxía",
+      "icon": "🏁",
+      "blurb": "A fishing village on the Costa da Morte with a sanctuary on the rocks.",
+      "at": [
+        43.1053,
+        -9.2178
+      ]
+    },
+    "ALB": {
+      "name": "Albergue",
+      "icon": "🛖",
+      "blurb": "A pilgrims' hostel with bunk rooms, open only to those carrying a credential."
+    },
+    "MEN": {
+      "name": "Pilgrim menu",
+      "icon": "🍽️",
+      "blurb": "The cheap three-course pilgrim dinner served with bread and wine."
+    },
+    "BLI": {
+      "name": "Blister care",
+      "icon": "🥾",
+      "blurb": "Needles, tape and plasters: the evening ritual of caring for blistered feet."
+    },
+    "STA": {
+      "name": "Sello stamp",
+      "icon": "🥾",
+      "blurb": "The ink stamp collected in the credential at albergues, churches and cafés."
+    },
+    "$BAG": {
+      "name": "Bag transfer",
+      "icon": "🥾",
+      "blurb": "A service that carries a pilgrim's pack ahead to the next albergue."
+    },
+    "$BUS": {
+      "name": "Meseta bus skip",
+      "icon": "🚌",
+      "blurb": "A bus across the flat Meseta for pilgrims short on time."
+    },
+    "$TAX": {
+      "name": "Taxi to the albergue",
+      "icon": "🛖",
+      "blurb": "A taxi to the next town when the feet give out."
+    },
+    "$TRN": {
+      "name": "Train to Sarria",
+      "icon": "🚂",
+      "blurb": "The train to Sarria for pilgrims walking only the last 100 km."
     }
   }
 }
