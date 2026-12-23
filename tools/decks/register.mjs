@@ -12,8 +12,8 @@
 //      decks to the end of the built ones;
 //   4. adds a row to GeographyGame.Games.Tests/DestinationDeckTests.cs;
 //   5. adds it to DESTINATIONS in GeographyGame/client/src/HomePage/destinations.ts (blurb from tourDecks.ts, region
-//      from the tree, places and full days from the module, six highlights) and drops its `planned` mark in
-//      client/src/HomePage/tour/tourDecks.ts;
+//      from the tree, its country's name from COUNTRY_NAME, places and full days from the module, six highlights)
+//      and drops its `planned` mark in client/src/HomePage/tour/tourDecks.ts;
 //   6. gives it its TileSet in the e2e copy of the tree, GeographyGame/client/e2e/tourTree.ts.
 //
 // Checks before registering (a deck that fails is skipped and reported): the module has been balanced, its mean + 1 SD
@@ -62,6 +62,25 @@ const COUNTRY_ISO = {
   srilanka: 'LKA', sweden: 'SWE', switzerland: 'CHE', taiwan: 'TWN', tanzania: 'TZA', thailand: 'THA', tonga: 'TON',
   tunisia: 'TUN', uae: 'ARE', uganda: 'UGA', uk: 'GBR', uruguay: 'URY', usa: 'USA', uzbekistan: 'UZB', vanuatu: 'VUT',
   vietnam: 'VNM', zimbabwe: 'ZWE',
+};
+
+/** The name each country code above goes by, as the continent decks give it (DECK_GEO in the client), for the lobby's
+ * labels: a deck with no country deck above it in the tour still names its country. */
+const COUNTRY_NAME = {
+  ARE: 'United Arab Emirates', ARG: 'Argentina', AUS: 'Australia', AUT: 'Austria', BHS: 'Bahamas', BOL: 'Bolivia',
+  BRA: 'Brazil', BWA: 'Botswana', CAN: 'Canada', CHE: 'Switzerland', CHL: 'Chile', CHN: 'China', CMR: 'Cameroon',
+  COL: 'Colombia', CRI: 'Costa Rica', CUB: 'Cuba', CZE: 'Czechia', DEU: 'Germany', DNK: 'Denmark', DZA: 'Algeria',
+  ECU: 'Ecuador', EGY: 'Egypt', ESP: 'Spain', ETH: 'Ethiopia', FIN: 'Finland', FJI: 'Fiji', FRA: 'France',
+  GBR: 'United Kingdom', GEO: 'Georgia', GHA: 'Ghana', GRC: 'Greece', GTM: 'Guatemala', HRV: 'Croatia',
+  HUN: 'Hungary', IDN: 'Indonesia', IND: 'India', IRL: 'Ireland', IRN: 'Iran', ISL: 'Iceland', ITA: 'Italy',
+  JAM: 'Jamaica', JOR: 'Jordan', JPN: 'Japan', KAZ: 'Kazakhstan', KEN: 'Kenya', KHM: 'Cambodia', KOR: 'South Korea',
+  LKA: 'Sri Lanka', MAR: 'Morocco', MDG: 'Madagascar', MDV: 'Maldives', MEX: 'Mexico', MNG: 'Mongolia',
+  MUS: 'Mauritius', MYS: 'Malaysia', NAM: 'Namibia', NGA: 'Nigeria', NLD: 'Netherlands', NOR: 'Norway', NPL: 'Nepal',
+  NZL: 'New Zealand', OMN: 'Oman', PAK: 'Pakistan', PAN: 'Panama', PER: 'Peru', PHL: 'Philippines',
+  PNG: 'Papua New Guinea', POL: 'Poland', PRT: 'Portugal', RUS: 'Russia', RWA: 'Rwanda', SEN: 'Senegal',
+  SGP: 'Singapore', SWE: 'Sweden', THA: 'Thailand', TON: 'Tonga', TUN: 'Tunisia', TUR: 'Turkey', TWN: 'Taiwan',
+  TZA: 'Tanzania', UGA: 'Uganda', URY: 'Uruguay', USA: 'United States of America', UZB: 'Uzbekistan', VNM: 'Vietnam',
+  VUT: 'Vanuatu', WSM: 'Samoa', ZAF: 'South Africa', ZWE: 'Zimbabwe',
 };
 
 /** A text file being edited; `replace` and `insertBefore` throw unless what they expect is there exactly once. */
@@ -190,6 +209,7 @@ if (isMain(import.meta.url)) {
     const country = deck && ancestor(tree, name, (id, d) => (d.kind === 'Country' || id === name) && id in COUNTRY_ISO);
     if (deck && continent === null) why.push('no continent above it in the tree');
     if (deck && country === null) why.push('no country with a known ISO code above it in the tree (add it to COUNTRY_ISO)');
+    else if (deck && !COUNTRY_NAME[COUNTRY_ISO[country]]) why.push(`no name for ${COUNTRY_ISO[country]} (add it to COUNTRY_NAME)`);
     const lookLine = new RegExp(`^  ${name}: \\{ name: "[^"]*", icon: "([^"]*)", blurb: "((?:[^"\\\\]|\\\\.)*)"(, planned: "\\w+")?.*$`, 'm').exec(files.looks.text);
     if (!lookLine) why.push(`no entry for "${name}" in tourDecks.ts`);
     if (why.length) {
@@ -242,6 +262,7 @@ if (isMain(import.meta.url)) {
       `    name: ${q(title)},`,
       `    kind: ${q(deck.kind === 'Country' ? 'Country' : 'City')},`,
       `    country: ${q(iso)},`,
+      `    countryName: ${q(COUNTRY_NAME[iso])},`,
       `    region: ${CONTINENTS[continent]},`,
       `    blurb: "${blurb}",`,
       `    places: ${tiles.length},`,

@@ -1,10 +1,11 @@
 import { lazy, Suspense } from "react";
 import { createBrowserRouter, Outlet, RouterProvider } from "react-router-dom";
-import GamePage from "./game/GamePage";
 import HomePage from "./HomePage/HomePage";
 import SiteHeader from "./SiteHeader/SiteHeader";
 import UserProvider from "./user/UserProvider";
 
+// the game screen and its map code load when a game is opened, so the lobby doesn't wait on them
+const GamePage = lazy(() => import("./game/GamePage"));
 // the atlas is a big page with its own map data, so it loads on demand
 const AtlasPage = lazy(() => import("./atlas/AtlasPage"));
 // the owner reads player feedback here; nothing links to it
@@ -74,7 +75,14 @@ const router = createBrowserRouter([
     ),
   },
   // The game screen is full-bleed with the brand on its own floating panels, so it has no site header.
-  { path: ":gameId", element: <GamePage /> },
+  {
+    path: ":gameId",
+    element: (
+      <Suspense fallback={null}>
+        <GamePage />
+      </Suspense>
+    ),
+  },
   // A won game, move by move with nothing hidden; full-bleed like the game it replays.
   {
     path: ":gameId/replay",

@@ -1,5 +1,4 @@
 import { TourDeckKind, type TourDeckView } from "../../api/tour";
-import { DECK_GEO } from "../../game/geo/deckGeo";
 import { destinationFor, yearText } from "../destinations";
 import { regionFor } from "../regions";
 import { THEN_LOOKS, THEN_REGIONS } from "./thenDecks";
@@ -212,12 +211,6 @@ function rulesOf({ byId, gates, isStart, descendants }: ReturnType<typeof graphO
   return { status, requirement, requirementDecks, subText };
 }
 
-/** A country's name from its ISO code, as the continent decks name it. */
-function countryName(iso: string) {
-  for (const geo of Object.values(DECK_GEO)) if (geo.places[iso]) return geo.places[iso][0];
-  return undefined;
-}
-
 export function buildTour(views: TourDeckView[], era: Era = "now"): Tour {
   const nodes: TourNode[] = views.map(era === "then" ? thenNode : nowNode);
   const graph = graphOf(nodes, era);
@@ -226,8 +219,7 @@ export function buildTour(views: TourDeckView[], era: Era = "now"): Tour {
   if (era === "now") {
     for (const n of nodes) {
       if (n.tileSet === null || isTop(n.kind) || n.kind === "country" || pathTo(n.id).some((p) => p.kind === "country")) continue;
-      const iso = destinationFor(n.tileSet)?.country;
-      const name = iso ? countryName(iso) : undefined;
+      const name = destinationFor(n.tileSet)?.countryName;
       // a city-state (Singapore) is its own country
       if (name !== n.name) n.country = name;
     }
