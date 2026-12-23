@@ -41,7 +41,7 @@ export function LevelNode({ tour, mode, node, x, y, i, selected, fresh, onPick }
           </span>
         )}
       </span>
-      <span className="name">{node.name}</span>
+      <span className="name">{node.country ? `${node.name}, ${node.country}` : node.name}</span>
       {s && s.toPlay > 0 && <span className="visually-hidden">, {s.toPlay} inside to play</span>}
       <span className="sub">{tour.subText(node.id, mode)}</span>
       {sum && <span className="sum">{sum}</span>}

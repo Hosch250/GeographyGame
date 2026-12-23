@@ -1,4 +1,5 @@
 import { TourDeckKind, type TourDeckView } from "../../api/tour";
+import { DECK_GEO } from "../../game/geo/deckGeo";
 import { destinationFor, yearText } from "../destinations";
 import { regionFor } from "../regions";
 import { THEN_LOOKS, THEN_REGIONS } from "./thenDecks";
@@ -7,7 +8,7 @@ import { CONTINENT_LOOKS, DECK_LOOKS } from "./tourDecks";
 /** Grand Tour (visas, stamps) or Free play (every deck open, nothing earned). The same tree serves both. */
 export type TourMode = "tour" | "free";
 
-/** Today's world, or the past (design/historical-geography.md): two trees that never give each other visas. */
+/** Today's world, or the past: two trees that never give each other visas. */
 export type Era = "now" | "then";
 
 /** `region` groups the past's decks as a continent does today's, but gives no visa; `empire` stands where a country does. */
@@ -36,6 +37,8 @@ export type TourNode = {
   visa: boolean;
   icon: string;
   blurb: string;
+  /** The country a deck of today is in, when no deck above it is that country (Lahore sits right under Asia). */
+  country?: string;
   /** Where its pin goes on the map, [lon, lat]. */
   at?: [number, number];
   /** The past: the year the deck is set in, negative for BC. */
@@ -209,10 +212,26 @@ function rulesOf({ byId, gates, isStart, descendants }: ReturnType<typeof graphO
   return { status, requirement, requirementDecks, subText };
 }
 
+/** A country's name from its ISO code, as the continent decks name it. */
+function countryName(iso: string) {
+  for (const geo of Object.values(DECK_GEO)) if (geo.places[iso]) return geo.places[iso][0];
+  return undefined;
+}
+
 export function buildTour(views: TourDeckView[], era: Era = "now"): Tour {
   const nodes: TourNode[] = views.map(era === "then" ? thenNode : nowNode);
   const graph = graphOf(nodes, era);
   const { byId, childrenOf, continentOf, colorOf, isStart, pathTo, descendants } = graph;
+  // a deck under no country deck names its country, so a city right under a continent doesn't read as a country
+  if (era === "now") {
+    for (const n of nodes) {
+      if (n.tileSet === null || isTop(n.kind) || n.kind === "country" || pathTo(n.id).some((p) => p.kind === "country")) continue;
+      const iso = destinationFor(n.tileSet)?.country;
+      const name = iso ? countryName(iso) : undefined;
+      // a city-state (Singapore) is its own country
+      if (name !== n.name) n.country = name;
+    }
+  }
   const { status, requirement, requirementDecks, subText } = rulesOf(graph);
 
   const summary = (id: string, mode: TourMode) => {

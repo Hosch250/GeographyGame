@@ -28,7 +28,7 @@ export function TourMobileList({ tour, mode, selected, onPick, unfolded, onToggl
           <DeckFace tour={tour} node={d} status={st} size={depth === 0 ? 48 : 40} />
         </span>
         <span className="txt">
-          <b>{d.name}</b>
+          <b>{d.country ? `${d.name}, ${d.country}` : d.name}</b>
           <span>{tour.subText(d.id, mode)}</span>
         </span>
         <Caret dir="right" className="chev" />

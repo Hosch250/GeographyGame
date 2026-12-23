@@ -3,7 +3,7 @@
 /// <summary>The Grand Tour tree's data: every deck and the parents that give its visa. The rules are in <see cref="GrandTour"/>.</summary>
 internal static class GrandTourTree
 {
-    /// <summary>Every deck in display order: continents, built decks, planned decks, then trails and journeys.</summary>
+    /// <summary>Every deck in display order: continents, countries and cities, then trails and journeys.</summary>
     public static IReadOnlyList<TourDeck> Decks { get; } = [
         new("na", "North America", TourDeckKind.Continent, [], TileSet.NorthAmerica),
         new("sa", "South America", TourDeckKind.Continent, [], TileSet.SouthAmerica),
@@ -11,7 +11,7 @@ internal static class GrandTourTree
         new("eu", "Europe", TourDeckKind.Continent, [], TileSet.Europe),
         new("as", "Asia", TourDeckKind.Continent, [], TileSet.Asia),
         new("oc", "Oceania", TourDeckKind.Continent, [], TileSet.Oceania),
-        // built decks; today's cities sit under the countries planned for them
+        // countries and cities; a city sits under its country
         new("mexicocity", "Mexico City", TourDeckKind.City, ["mexico"], TileSet.MexicoCity),
         new("losangeles", "Los Angeles", TourDeckKind.City, ["usa"], TileSet.LosAngeles),
         new("peru", "Peru", TourDeckKind.Country, ["sa"], TileSet.Peru),
@@ -225,15 +225,13 @@ internal static class GrandTourTree
         new("iran", "Iran", TourDeckKind.Country, ["as"], TileSet.Iran),
         new("algeria", "Algeria", TourDeckKind.Country, ["af"], TileSet.Algeria),
         new("kamchatka", "Kamchatka", TourDeckKind.City, ["russia"], TileSet.Kamchatka),
-        new("karakoram", "Karakoram Highway", TourDeckKind.City, ["pakistan"], TileSet.KarakoramHighway),
-        new("lahore", "Lahore", TourDeckKind.City, ["pakistan"], TileSet.Lahore),
+        new("karakoram", "Karakoram Highway", TourDeckKind.City, ["as"], TileSet.KarakoramHighway),
+        new("lahore", "Lahore", TourDeckKind.City, ["as"], TileSet.Lahore),
         new("miami", "Miami", TourDeckKind.City, ["usa"], TileSet.Miami),
         new("pantanal", "Pantanal", TourDeckKind.City, ["brazil"], TileSet.Pantanal),
         new("santafe", "Santa Fe", TourDeckKind.City, ["usa"], TileSet.SantaFe),
         new("texas", "Texas", TourDeckKind.City, ["usa"], TileSet.Texas),
         new("yunnan", "Yunnan", TourDeckKind.City, ["china"], TileSet.Yunnan),
-        // not built yet
-        new("pakistan", "Pakistan", TourDeckKind.Country, ["as"], null),
         // trails (opened by one deck) and journeys (a win on every city on the route)
         new("incatrail", "Inca Trail", TourDeckKind.Trail, ["cusco"], TileSet.IncaTrail),
         new("wtrek", "W Trek", TourDeckKind.Trail, ["patagonia"], TileSet.WTrek),

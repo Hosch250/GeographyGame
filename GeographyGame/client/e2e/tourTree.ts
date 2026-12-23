@@ -1,6 +1,5 @@
 /**
- * The Grand Tour tree as GeographyGame.Games/GrandTourTree.cs has it: [id, name, kind, parents, tileSet or null when
- * planned]. The fake API serves it from /api/tour and checks visas against it as the server does.
+ * The Grand Tour tree as GeographyGame.Games/GrandTourTree.cs has it: [id, name, kind, parents, tileSet]. The fake API serves it from /api/tour and checks visas against it as the server does.
  */
 export const TOUR_TREE: [id: string, name: string, kind: number, parents: string[], tileSet: number | null][] = [
   ["na", "North America", 0, [], 0],
@@ -191,9 +190,8 @@ export const TOUR_TREE: [id: string, name: string, kind: number, parents: string
   ["uzbekistan", "Uzbekistan", 1, ["as"], 142],
   ["samarkand", "Samarkand", 2, ["uzbekistan"], 121],
   ["iran", "Iran", 1, ["as"], 245],
-  ["pakistan", "Pakistan", 1, ["as"], null],
-  ["lahore", "Lahore", 2, ["pakistan"], 357],
-  ["karakoram", "Karakoram Highway", 2, ["pakistan"], 356],
+  ["lahore", "Lahore", 2, ["as"], 357],
+  ["karakoram", "Karakoram Highway", 2, ["as"], 356],
   ["yunnan", "Yunnan", 2, ["china"], 362],
   ["kamchatka", "Kamchatka", 2, ["russia"], 355],
   ["algeria", "Algeria", 1, ["af"], 354],

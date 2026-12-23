@@ -35,7 +35,7 @@ export default function TourPanel({ tour, mode, id, ...actions }: Props) {
   const kicker =
     d.kind === "continent" || d.kind === "region"
       ? KIND_NAME[d.kind]
-      : `${KIND_NAME[d.kind]} · ${then ? "inside " : ""}${continents.join(then && continents.length > 2 ? ", " : " and ")}`;
+      : `${KIND_NAME[d.kind]} · ${then ? "inside " : ""}${d.country ? `${d.country}, ` : ""}${continents.join(then && continents.length > 2 ? ", " : " and ")}`;
   // the past's regions share today's continent ids, but they're no deck
   const continent = !then && CONTINENT_LOOKS[d.id] ? regionFor(CONTINENT_LOOKS[d.id].tileSet) : undefined;
   const destination = d.tileSet !== null ? destinationFor(d.tileSet) : undefined;
