@@ -5,11 +5,11 @@
 // maps of 1683 and should be checked against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'OttomanEmpireDeck', title: 'The Ottoman Empire', year: 1683, tileSet: 'OttomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'OttomanEmpireDeck', title: 'The Ottoman Empire', year: 1683, tileSet: 'OttomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 11 of 53 tiles have 2 copies' };
 
 export const provinces = [
   // Europe
-  ['RUM', 'Rumelia', 3, 'Sofia', 'Bulgaria, North Macedonia, Albania and northern Greece'],
+  ['RUM', 'Rumelia', 2, 'Sofia', 'Bulgaria, North Macedonia, Albania and northern Greece'],
   ['BSA', 'Bosnia', 1, 'Sarajevo', 'Bosnia and Herzegovina'],
   ['TMS', 'Temeşvar', 2, 'Temeşvar', 'the Banat, Romania and Serbia'],
   ['BUD', 'Buda', 2, 'Buda', 'central Hungary'],
@@ -33,17 +33,17 @@ export const provinces = [
   ['KRM', 'Karaman', 1, 'Konya', 'south-central Turkey'],
   ['SVS', 'Sivas', 2, 'Sivas', 'north-central Turkey'],
   ['ADN', 'Adana', 1, 'Adana', 'Cilicia'],
-  ['DLK', 'Maraş', 1, 'Maraş', 'Kahramanmaraş and Malatya'],
+  ['DLK', 'Maraş', 2, 'Maraş', 'Kahramanmaraş and Malatya'],
   ['TRB', 'Trebizond', 1, 'Trebizond', 'the eastern Black Sea coast'],
   ['ERZ', 'Erzurum', 1, 'Erzurum', 'Erzurum'],
   ['KRS', 'Kars', 1, 'Kars', 'Kars'],
   ['CLD', 'Çıldır', 1, 'Ahıska', 'south-western Georgia and Ardahan'],
   ['VAN', 'Van', 1, 'Van', 'Van and Hakkari'],
-  ['DYB', 'Diyarbekir', 3, 'Diyarbekir', 'south-eastern Turkey'],
+  ['DYB', 'Diyarbekir', 2, 'Diyarbekir', 'south-eastern Turkey'],
   ['RAQ', 'Raqqa', 1, 'Urfa', 'Urfa and the Syrian Jazira'],
   ['MSL', 'Mosul', 1, 'Mosul', 'northern Iraq'],
   ['SHZ', 'Shahrizor', 1, 'Kirkuk', 'Kirkuk and Sulaymaniyah'],
-  ['BAG', 'Baghdad', 2, 'Baghdad', 'central Iraq'],
+  ['BAG', 'Baghdad', 1, 'Baghdad', 'central Iraq'],
   ['BSR', 'Basra', 1, 'Basra', 'southern Iraq'],
   ['LHS', 'Lahsa', 1, 'Hofuf', 'al-Ahsa, Saudi Arabia'],
   ['ALP', 'Aleppo', 2, 'Aleppo', 'northern Syria'],
@@ -51,7 +51,7 @@ export const provinces = [
   ['SID', 'Sidon', 1, 'Sidon', 'southern Lebanon and Galilee'],
   ['DMS', 'Damascus', 2, 'Damascus', 'southern Syria, Jordan and Palestine'],
   // Africa and Arabia
-  ['MIS', 'Egypt', 2, 'Cairo', 'Egypt'],
+  ['MIS', 'Egypt', 1, 'Cairo', 'Egypt'],
   ['HJZ', 'Hejaz', 1, 'Mecca', 'the Hejaz, Saudi Arabia'],
   ['HBS', 'Habesh', 1, 'Massawa', 'the Red Sea coast of Eritrea and Sudan'],
   ['TRL', 'Tripolitania', 1, 'Tripoli', 'Libya'],
@@ -69,8 +69,8 @@ export const borders = pairs(`
 `);
 
 export const links = [
-  ['$MED', 'Mediterranean Sea', 1, ['RUM', 'MRA', 'CEZ', 'KND', 'CPS', 'ANA', 'ADN', 'TRP', 'SID', 'MIS', 'TRL', 'TNS', 'ALG']],
-  ['$BLK', 'Black Sea', 1, ['RUM', 'SLS', 'CRK', 'KFE', 'ANA', 'SVS', 'TRB']],
+  ['$MED', 'Mediterranean Sea', 2, ['RUM', 'MRA', 'CEZ', 'KND', 'CPS', 'ANA', 'ADN', 'TRP', 'SID', 'MIS', 'TRL', 'TNS', 'ALG']],
+  ['$BLK', 'Black Sea', 2, ['RUM', 'SLS', 'CRK', 'KFE', 'ANA', 'SVS', 'TRB']],
   ['$DAN', 'Danube', 1, ['BUD', 'TMS', 'RUM', 'WLC', 'SLS']],
   ['$RED', 'Red Sea', 1, ['MIS', 'HJZ', 'HBS']],
   ['$TIG', 'Tigris and Euphrates', 1, ['DYB', 'MSL', 'RAQ', 'BAG', 'BSR']],

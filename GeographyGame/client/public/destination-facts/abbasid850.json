@@ -6,7 +6,13 @@
       "name": "Iraq (the Sawad)",
       "icon": "",
       "blurb": "Capital: Samarra and Baghdad.",
-      "today": "Central and southern Iraq"
+      "today": "Central Iraq"
+    },
+    "BSR": {
+      "name": "Basra",
+      "icon": "",
+      "blurb": "Capital: Basra.",
+      "today": "Southern Iraq"
     },
     "JIB": {
       "name": "Jibal",
@@ -24,13 +30,37 @@
       "name": "Arminiya",
       "icon": "",
       "blurb": "Capital: Dvin.",
-      "today": "Armenia and the southern Caucasus"
+      "today": "Armenia"
+    },
+    "ARR": {
+      "name": "Arran",
+      "icon": "",
+      "blurb": "Capital: Barda'a.",
+      "today": "The Republic of Azerbaijan"
+    },
+    "TFL": {
+      "name": "Tiflis",
+      "icon": "",
+      "blurb": "Capital: Tiflis. An emirate on the caliphate's northern edge; the general Bugha burned it in 853 for refusing tribute.",
+      "today": "Eastern Georgia"
     },
     "JAZ": {
       "name": "Jazira",
       "icon": "",
       "blurb": "Capital: Mosul.",
-      "today": "Northern Iraq, north-eastern Syria and south-eastern Turkey"
+      "today": "Northern Iraq"
+    },
+    "DMU": {
+      "name": "Diyar Mudar",
+      "icon": "",
+      "blurb": "Capital: Raqqa.",
+      "today": "North-eastern Syria"
+    },
+    "DBK": {
+      "name": "Diyar Bakr",
+      "icon": "",
+      "blurb": "Capital: Amid.",
+      "today": "South-eastern Turkey"
     },
     "QIN": {
       "name": "Qinnasrin",
@@ -104,6 +134,12 @@
       "blurb": "Capital: Sanaa.",
       "today": "Yemen"
     },
+    "HDR": {
+      "name": "Hadramawt",
+      "icon": "",
+      "blurb": "Capital: Tarim.",
+      "today": "Eastern Yemen"
+    },
     "BAH": {
       "name": "Bahrayn",
       "icon": "",
@@ -156,13 +192,37 @@
       "name": "Khurasan",
       "icon": "",
       "blurb": "Capital: Nishapur and Merv.",
-      "today": "North-eastern Iran, Turkmenistan and northern Afghanistan"
+      "today": "North-eastern Iran and Turkmenistan"
+    },
+    "HRT": {
+      "name": "Herat",
+      "icon": "",
+      "blurb": "Capital: Herat.",
+      "today": "Western Afghanistan"
+    },
+    "TKH": {
+      "name": "Tukharistan",
+      "icon": "",
+      "blurb": "Capital: Balkh.",
+      "today": "Northern Afghanistan"
     },
     "TRX": {
       "name": "Transoxiana",
       "icon": "",
-      "blurb": "Capital: Samarkand.",
-      "today": "Uzbekistan and Tajikistan"
+      "blurb": "Capital: Samarkand and Bukhara.",
+      "today": "Central Uzbekistan and Tajikistan"
+    },
+    "SHS": {
+      "name": "Shash",
+      "icon": "",
+      "blurb": "Capital: Binkath.",
+      "today": "The Tashkent region, Uzbekistan"
+    },
+    "FRG": {
+      "name": "Farghana",
+      "icon": "",
+      "blurb": "Capital: Akhsikath.",
+      "today": "The Fergana Valley"
     },
     "KHW": {
       "name": "Khwarazm",
@@ -182,10 +242,16 @@
       "blurb": "Capital: Gorgan.",
       "today": "Golestan, Iran"
     },
+    "QUM": {
+      "name": "Qumis",
+      "icon": "",
+      "blurb": "Capital: Damghan.",
+      "today": "Semnan, Iran"
+    },
     "$TIG": {
       "name": "Tigris and Euphrates",
       "icon": "",
-      "blurb": "Links 3 places."
+      "blurb": "Links 6 places."
     },
     "$PGF": {
       "name": "Persian Gulf",
@@ -202,15 +268,20 @@
       "icon": "",
       "blurb": "Links 3 places."
     },
+    "$ARS": {
+      "name": "Arabian Sea",
+      "icon": "",
+      "blurb": "Links 5 places."
+    },
     "$KHR": {
       "name": "The Khurasan Road",
       "icon": "",
-      "blurb": "Links 4 places."
+      "blurb": "Links 5 places."
     },
     "$CAS": {
       "name": "Caspian Sea",
       "icon": "",
-      "blurb": "Links 4 places."
+      "blurb": "Links 5 places."
     }
   }
 }

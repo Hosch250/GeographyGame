@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Egypt of the Pharaohs (1250 BC) empire tile set: 55 provinces and 6 seas and rivers, 71 tiles in all. A history
+/// Egypt of the Pharaohs (1250 BC) empire tile set: 55 provinces and 6 seas and rivers, 69 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,10 +18,10 @@ public static class EgyptOfThePharaohsDeck
     public const int Year = -1250;
 
     private static readonly Tile[] tiles = [
-        new("The Nile in Upper Egypt", "$NUP", 1, ["U01", "U02", "U03", "U04", "U05", "U06", "U07", "U08", "WAW"]),
-        new("The Nile in Middle Egypt", "$NMD", 1, ["L01", "U08", "U10", "U13", "U15", "U17", "U19", "U20", "U22"]),
-        new("The Delta branches", "$DLT", 1, ["L01", "L05", "L09", "L10", "L12", "L13", "L16", "L19"]),
-        new("Mediterranean Sea", "$MED", 1, ["AMR", "KNN", "L06", "L07", "L14", "L15", "L17", "THN"]),
+        new("The Nile in Upper Egypt", "$NUP", 2, ["U01", "U02", "U03", "U04", "U05", "U06", "U07", "U08", "WAW"]),
+        new("The Nile in Middle Egypt", "$NMD", 2, ["L01", "U08", "U10", "U13", "U15", "U17", "U19", "U20", "U22"]),
+        new("The Delta branches", "$DLT", 2, ["L01", "L05", "L09", "L10", "L12", "L13", "L16", "L19"]),
+        new("Mediterranean Sea", "$MED", 2, ["AMR", "KNN", "L06", "L07", "L14", "L15", "L17", "THN"]),
         new("The Ways of Horus", "$WHR", 1, ["KNN", "L14", "SIN"]),
         new("Red Sea", "$RED", 1, ["EDS", "SIN", "WAW"]),
         new("Amurru", "AMR", 1, ["$MED", "KNN", "UPE"]),
@@ -37,7 +37,7 @@ public static class EgyptOfThePharaohsDeck
         new("Min", "U09", 1, ["U08", "U10"]),
         new("Nemty", "U18", 1, ["U17", "U19"]),
         new("Northern Shield", "L05", 1, ["$DLT", "L03", "L04", "L06", "L07"]),
-        new("Prince of the North", "L19", 2, ["$DLT", "L11", "L14", "L16", "L18"]),
+        new("Prince of the North", "L19", 1, ["$DLT", "L11", "L14", "L16", "L18"]),
         new("Prince of the South", "L18", 1, ["L11", "L13", "L19", "L20"]),
         new("Sinai", "SIN", 1, ["$RED", "$WHR", "EDS", "KNN", "L14"]),
         new("Sopdu", "L20", 1, ["L08", "L18"]),
@@ -47,13 +47,13 @@ public static class EgyptOfThePharaohsDeck
         new("The Calf and Cow", "L12", 1, ["$DLT", "L06", "L09", "L15", "L16"]),
         new("The Cobra", "U10", 1, ["$NMD", "U09", "U11"]),
         new("The Crocodile", "U06", 1, ["$NUP", "U05", "U07"]),
-        new("The Eastern Desert", "EDS", 1, ["$RED", "SIN", "U02", "U05", "WAW"]),
+        new("The Eastern Desert", "EDS", 2, ["$RED", "SIN", "U02", "U05", "WAW"]),
         new("The Faiyum", "FAY", 1, ["U20", "U21"]),
         new("The Fish", "L16", 2, ["$DLT", "L11", "L12", "L15", "L17", "L19"]),
         new("The Foreleg", "L02", 1, ["L01", "L03", "L04", "L10"]),
         new("The Foremost of the East", "L14", 1, ["$MED", "$WHR", "L08", "L19", "SIN"]),
-        new("The Great Land", "U08", 2, ["$NMD", "$NUP", "KHA", "U07", "U09"]),
-        new("The Hare", "U15", 2, ["$NMD", "U14", "U16"]),
+        new("The Great Land", "U08", 1, ["$NMD", "$NUP", "KHA", "U07", "U09"]),
+        new("The Hare", "U15", 1, ["$NMD", "U14", "U16"]),
         new("The Heseb Bull", "L11", 1, ["L09", "L10", "L16", "L18", "L19"]),
         new("The Ibis", "L15", 1, ["$MED", "L12", "L16", "L17"]),
         new("The Jackal", "U17", 1, ["$NMD", "U16", "U18"]),
@@ -61,7 +61,7 @@ public static class EgyptOfThePharaohsDeck
         new("The Mountain Bull", "L06", 1, ["$MED", "L05", "L07", "L09", "L12"]),
         new("The Northern Oasis", "BAH", 1, ["FRF", "THN", "U19"]),
         new("The Oryx", "U16", 1, ["U15", "U17"]),
-        new("The Prospering Sceptre", "L13", 2, ["$DLT", "L01", "L08", "L10", "L18"]),
+        new("The Prospering Sceptre", "L13", 1, ["$DLT", "L01", "L08", "L10", "L18"]),
         new("The Set Animal", "U11", 1, ["U10", "U12"]),
         new("The Shrine", "U03", 1, ["$NUP", "U02", "U04"]),
         new("The Sistrum", "U07", 1, ["$NUP", "U06", "U08"]),
@@ -70,14 +70,14 @@ public static class EgyptOfThePharaohsDeck
         new("The Two Sceptres", "U19", 1, ["$NMD", "BAH", "U18", "U20"]),
         new("The Viper Mountain", "U12", 1, ["U11", "U13"]),
         new("The West", "L03", 1, ["L02", "L04", "L05", "L07", "THN"]),
-        new("The White Walls", "L01", 2, ["$DLT", "$NMD", "L02", "L13", "U22"]),
+        new("The White Walls", "L01", 1, ["$DLT", "$NMD", "L02", "L13", "U22"]),
         new("Throne of Horus", "U02", 1, ["$NUP", "EDS", "U01", "U03"]),
         new("Tjehenu", "THN", 1, ["$MED", "BAH", "L03"]),
         new("Upe", "UPE", 1, ["AMR", "KNN"]),
         new("Upper Oleander", "U20", 1, ["$NMD", "FAY", "U19", "U21"]),
         new("Upper Sycamore", "U13", 1, ["$NMD", "U12", "U14"]),
-        new("Waset, the Sceptre", "U04", 2, ["$NUP", "KHA", "U03", "U05"]),
-        new("Wawat", "WAW", 2, ["$NUP", "$RED", "EDS", "KSH", "U01"]),
+        new("Waset, the Sceptre", "U04", 1, ["$NUP", "KHA", "U03", "U05"]),
+        new("Wawat", "WAW", 1, ["$NUP", "$RED", "EDS", "KSH", "U01"]),
         new("West Harpoon", "L07", 1, ["$MED", "L03", "L05", "L06"])
     ];
 

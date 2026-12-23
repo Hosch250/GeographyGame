@@ -4,7 +4,7 @@
 // and a few regions (Franconia, Swabia, the Rhine electorates); the rest of Europe is shown state by state.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1648Deck', title: 'Europe after Westphalia', year: 1648, tileSet: 'Europe1648', summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.82), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Europe1648Deck', title: 'Europe after Westphalia', year: 1648, tileSet: 'Europe1648', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 6 of 55 tiles have 2 copies' };
 
 export const provinces = [
   ['ENG', 'England', 1, 'London', 'England and Wales'],
@@ -21,13 +21,13 @@ export const provinces = [
   ['SAV', 'Savoy', 1, 'Turin', 'Savoy, Piedmont and Nice'],
   ['MIL', 'Milan', 1, 'Milan', 'Lombardy, ruled by Spain'],
   ['GEN', 'Genoa', 1, 'Genoa', 'Liguria and Corsica'],
-  ['VNC', 'Venice', 2, 'Venice', 'the Veneto, Friuli, Dalmatia and Crete'],
+  ['VNC', 'Venice', 1, 'Venice', 'the Veneto, Friuli, Dalmatia and Crete'],
   ['TUS', 'Tuscany', 1, 'Florence', 'Tuscany'],
   ['PAP', 'Papal States', 1, 'Rome', 'central Italy'],
   ['NAP', 'Naples', 1, 'Naples', 'southern Italy, ruled by Spain'],
   ['SCL', 'Sicily', 1, 'Palermo', 'Sicily, ruled by Spain'],
   ['SAR', 'Sardinia', 1, 'Cagliari', 'Sardinia, ruled by Spain'],
-  ['ATR', 'Austria', 2, 'Vienna', 'Austria, Tyrol and Slovenia'],
+  ['ATR', 'Austria', 1, 'Vienna', 'Austria, Tyrol and Slovenia'],
   ['BOH', 'Bohemia', 1, 'Prague', 'Czechia and Silesia'],
   ['BAV', 'Bavaria', 1, 'Munich', 'Bavaria and the Upper Palatinate'],
   ['FRK', 'Franconia', 1, 'Würzburg and Nuremberg', 'northern Bavaria'],
@@ -43,7 +43,7 @@ export const provinces = [
   ['DPR', 'Ducal Prussia', 1, 'Königsberg', 'Kaliningrad and north-eastern Poland'],
   ['DEN', 'Denmark', 1, 'Copenhagen', 'Denmark, Schleswig-Holstein and Scania'],
   ['NRW', 'Norway', 1, 'Christiania', 'Norway'],
-  ['SWD', 'Sweden', 2, 'Stockholm', 'Sweden, Finland, Estonia and Livonia'],
+  ['SWD', 'Sweden', 1, 'Stockholm', 'Sweden, Finland, Estonia and Livonia'],
   ['PLN', 'Poland', 2, 'Warsaw', 'Poland and western Ukraine'],
   ['LIT', 'Lithuania', 1, 'Vilnius', 'Lithuania and Belarus'],
   ['CRL', 'Courland', 1, 'Mitau', 'western Latvia'],
@@ -69,9 +69,9 @@ export const borders = pairs(`
 
 export const links = [
   ['$ATL', 'Atlantic Ocean', 1, ['ENG', 'IRE', 'SCO', 'FRC', 'SPN', 'PTG']],
-  ['$NSE', 'North Sea', 1, ['ENG', 'SCO', 'DUT', 'SNL', 'DEN', 'NRW', 'SPO']],
-  ['$BAL', 'Baltic Sea', 1, ['DEN', 'SWD', 'SPO', 'MEC', 'BRD', 'DPR', 'PLN', 'CRL']],
-  ['$MED', 'Mediterranean Sea', 1, ['SPN', 'FRC', 'SAV', 'GEN', 'TUS', 'PAP', 'NAP', 'SCL', 'SAR', 'VNC', 'OTT', 'RAG']],
+  ['$NSE', 'North Sea', 2, ['ENG', 'SCO', 'DUT', 'SNL', 'DEN', 'NRW', 'SPO']],
+  ['$BAL', 'Baltic Sea', 2, ['DEN', 'SWD', 'SPO', 'MEC', 'BRD', 'DPR', 'PLN', 'CRL']],
+  ['$MED', 'Mediterranean Sea', 2, ['SPN', 'FRC', 'SAV', 'GEN', 'TUS', 'PAP', 'NAP', 'SCL', 'SAR', 'VNC', 'OTT', 'RAG']],
   ['$BLK', 'Black Sea', 1, ['OTT', 'CRM', 'MOL', 'WAL']],
   ['$DAN', 'Danube', 1, ['BAV', 'ATR', 'HNG', 'OTT', 'WAL']],
   ['$RHN', 'Rhine', 1, ['SWI', 'FRC', 'SWB', 'PAL', 'RHI', 'DUT']],

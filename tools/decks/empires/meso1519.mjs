@@ -6,14 +6,14 @@
 // Source: the Codex Mendoza (about 1541), tribute section; Berdan and Anawalt's edition and maps.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Mesoamerica1519Deck', title: 'Mesoamerica in 1519', year: 1519, tileSet: 'Mesoamerica1519', summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Mesoamerica1519Deck', title: 'Mesoamerica in 1519', year: 1519, tileSet: 'Mesoamerica1519', summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 6 of 58 tiles have 2 copies' };
 
 export const provinces = [
   // The Valley of Mexico
-  ['TNC', 'Tenochtitlan', 2, 'Tenochtitlan', 'Mexico City'],
-  ['TXC', 'Texcoco', 2, 'Texcoco', 'Texcoco, State of Mexico'],
+  ['TNC', 'Tenochtitlan', 1, 'Tenochtitlan', 'Mexico City'],
+  ['TXC', 'Texcoco', 1, 'Texcoco', 'Texcoco, State of Mexico'],
   ['TLP', 'Tlacopan', 1, 'Tlacopan', 'Tacuba, Mexico City'],
-  ['CLO', 'Chalco', 1, 'Chalco', 'Chalco, State of Mexico'],
+  ['CLO', 'Chalco', 2, 'Chalco', 'Chalco, State of Mexico'],
   ['XLT', 'Xilotepec', 1, 'Xilotepec', 'northern State of Mexico'],
   ['ACL', 'Acolman', 1, 'Acolman', 'Teotihuacan valley'],
   // The Codex Mendoza provinces
@@ -25,10 +25,10 @@ export const provinces = [
   ['OCU', 'Ocuilan', 1, 'Ocuilan', 'southern State of Mexico'],
   ['MLN', 'Malinalco', 1, 'Malinalco', 'Malinalco'],
   ['TPT', 'Tlachco', 1, 'Tlachco', 'Taxco, Guerrero'],
-  ['QHN', 'Cuauhnahuac', 2, 'Cuauhnahuac', 'Cuernavaca, Morelos'],
+  ['QHN', 'Cuauhnahuac', 1, 'Cuauhnahuac', 'Cuernavaca, Morelos'],
   ['HXT', 'Huaxtepec', 1, 'Huaxtepec', 'eastern Morelos'],
   ['TPA', 'Tepequacuilco', 1, 'Tepequacuilco', 'central Guerrero'],
-  ['TLA', 'Tlapan', 1, 'Tlapan', 'eastern Guerrero'],
+  ['TLA', 'Tlapan', 2, 'Tlapan', 'eastern Guerrero'],
   ['CHP', 'Cihuatlan', 1, 'Cihuatlan', 'the Pacific coast of Guerrero'],
   ['TPC', 'Tepeacac', 1, 'Tepeacac', 'Tepeaca, Puebla'],
   ['CXT', 'Coixtlahuaca', 1, 'Coixtlahuaca', 'the Mixteca Alta, Oaxaca'],
@@ -42,19 +42,19 @@ export const provinces = [
   ['ATL', 'Atlan', 1, 'Atlan', 'northern Puebla'],
   ['TZP', 'Tlatlauhquitepec', 1, 'Tlatlauhquitepec', 'the Sierra Norte de Puebla'],
   ['XCP', 'Oxitipan', 1, 'Oxitipan', 'the Huasteca, San Luis Potosí'],
-  ['XCN', 'Xoconochco', 2, 'Xoconochco', 'the Soconusco cacao coast, Chiapas'],
+  ['XCN', 'Xoconochco', 1, 'Xoconochco', 'the Soconusco cacao coast, Chiapas'],
   ['TLL', 'Tlalcozauhtitlan', 1, 'Tlalcozauhtitlan', 'the upper Balsas, Guerrero'],
   ['QHC', 'Quiauhteopan', 1, 'Quiauhteopan', 'the Balsas, Guerrero and Puebla'],
   ['XLP', 'Xalapa', 1, 'Xalapa', 'Xalapa, Veracruz'],
   // Independent states
-  ['TLX', 'Tlaxcala', 2, 'Tlaxcala', 'Tlaxcala, enemy of the Aztecs'],
+  ['TLX', 'Tlaxcala', 1, 'Tlaxcala', 'Tlaxcala, enemy of the Aztecs'],
   ['HXZ', 'Huexotzinco', 1, 'Huexotzinco', 'western Puebla'],
   ['CHO', 'Cholula', 1, 'Cholula', 'Cholula, Puebla'],
-  ['TZN', 'Tzintzuntzan', 2, 'Tzintzuntzan', 'Michoacán, the Purépecha kingdom'],
+  ['TZN', 'Tzintzuntzan', 1, 'Tzintzuntzan', 'Michoacán, the Purépecha kingdom'],
   ['MTZ', 'Metztitlan', 1, 'Metztitlan', 'northern Hidalgo'],
   ['YPZ', 'Yopitzinco', 1, '', 'the coast round Acapulco', 'An independent coastal people the Aztecs never conquered.'],
   ['TTP', 'Tututepec', 1, 'Tututepec', 'the Mixtec coast, Oaxaca'],
-  ['TEH', 'Tehuantepec', 1, 'Tehuantepec', 'the Zapotec isthmus'],
+  ['TEH', 'Tehuantepec', 2, 'Tehuantepec', 'the Zapotec isthmus'],
   ['CTN', 'The Chontal lands', 1, 'Potonchan', 'Tabasco'],
   ['XCL', 'Xicalanco', 1, 'Xicalanco', 'the Laguna de Términos, Campeche'],
   ['MYP', 'Mayapan lands', 1, 'Mani', 'western Yucatán'],
@@ -80,8 +80,8 @@ export const borders = pairs(`
 
 export const links = [
   ['$TXL', 'Lake Texcoco', 1, ['TNC', 'TXC', 'TLP', 'CLO', 'ACL']],
-  ['$GLF', 'Gulf coast', 1, ['XCP', 'TZC', 'XLP', 'CTL', 'TXT', 'CTN', 'XCL', 'MYP']],
-  ['$PAC', 'Pacific coast', 1, ['TZN', 'CHP', 'YPZ', 'TTP', 'TEH', 'XCN']],
+  ['$GLF', 'Gulf coast', 2, ['XCP', 'TZC', 'XLP', 'CTL', 'TXT', 'CTN', 'XCL', 'MYP']],
+  ['$PAC', 'Pacific coast', 2, ['TZN', 'CHP', 'YPZ', 'TTP', 'TEH', 'XCN']],
   ['$CRB', 'Caribbean canoe route', 1, ['ECB', 'CHT', 'ITZ']],
   ['$PCH', 'The pochteca road', 1, ['TNC', 'TXT', 'TEH', 'XCN', 'XCL']],
 ];

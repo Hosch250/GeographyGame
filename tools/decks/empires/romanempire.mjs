@@ -10,7 +10,7 @@ export const meta = {
   className: 'RomanEmpireDeck',
   title: 'Roman Empire',
   year: 117,
-  tileSet: 'RomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)'
+  tileSet: 'RomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 9 of 53 tiles have 2 copies'
 };
 
 // [code, name, copies, capital, today, note?]
@@ -24,7 +24,7 @@ export const provinces = [
   ['LUS', 'Lusitania', 1, 'Emerita Augusta', 'Portugal and western Spain'],
   ['BAE', 'Baetica', 1, 'Corduba', 'Andalusia, Spain'],
   ['GEI', 'Germania Inferior', 1, 'Colonia Agrippinensium', 'the southern Netherlands and the lower Rhineland'],
-  ['GES', 'Germania Superior', 2, 'Mogontiacum', 'south-western Germany, Alsace and western Switzerland'],
+  ['GES', 'Germania Superior', 1, 'Mogontiacum', 'south-western Germany, Alsace and western Switzerland'],
   ['RAE', 'Raetia', 1, 'Augusta Vindelicum', 'Bavaria, eastern Switzerland and Tyrol'],
   ['NRC', 'Noricum', 1, 'Virunum', 'Austria and Slovenia'],
   ['ITL', 'Italia', 2, 'Roma', 'Italy'],
@@ -33,7 +33,7 @@ export const provinces = [
   ['APN', 'Alpes Poeninae', 1, 'Forum Claudii Vallensium', 'the Valais, Switzerland'],
   ['PSU', 'Pannonia Superior', 1, 'Carnuntum', 'eastern Austria, western Hungary, Slovenia and Croatia'],
   ['PIN', 'Pannonia Inferior', 1, 'Aquincum', 'eastern Hungary, Croatia and Serbia'],
-  ['DAL', 'Dalmatia', 2, 'Salona', 'Croatia, Bosnia, Montenegro and northern Albania'],
+  ['DAL', 'Dalmatia', 1, 'Salona', 'Croatia, Bosnia, Montenegro and northern Albania'],
   ['MSU', 'Moesia Superior', 2, 'Viminacium', 'Serbia and North Macedonia'],
   ['MIN', 'Moesia Inferior', 1, '', 'northern Bulgaria and Dobruja, Romania'],
   ['DAC', 'Dacia', 1, 'Ulpia Traiana Sarmizegetusa', 'Romania', 'Conquered by Trajan in 106.'],
@@ -77,11 +77,11 @@ export const borders = `
 
 // [code, name, copies, provinces on it]
 export const links = [
-  ['$OCE', 'Oceanus', 1, ['BRI', 'GBE', 'GEI', 'LUG', 'AQU', 'TAR', 'LUS', 'BAE', 'MTI']],
+  ['$OCE', 'Oceanus', 2, ['BRI', 'GBE', 'GEI', 'LUG', 'AQU', 'TAR', 'LUS', 'BAE', 'MTI']],
   ['$INT', 'Mare Internum', 2, ['TAR', 'NAR', 'BAE', 'MTI', 'MCA', 'AFR', 'SAR', 'COR', 'SIC', 'ITL', 'ALM', 'CYR', 'AEG', 'JUD', 'SYA', 'CIL', 'LYC', 'CPR', 'ACH']],
   ['$AGM', 'Mare Aegaeum', 1, ['ACH', 'MCD', 'THR', 'ASI', 'CYR']],
   ['$ADR', 'Mare Hadriaticum', 1, ['ITL', 'DAL', 'EPI', 'MCD']],
   ['$PON', 'Pontus Euxinus', 1, ['THR', 'MIN', 'BIT', 'CAP']],
-  ['$DAN', 'Danubius', 1, ['RAE', 'NRC', 'PSU', 'PIN', 'MSU', 'MIN', 'DAC']],
+  ['$DAN', 'Danubius', 2, ['RAE', 'NRC', 'PSU', 'PIN', 'MSU', 'MIN', 'DAC']],
   ['$EUP', 'Euphrates', 1, ['CAP', 'SYA', 'MES', 'AMN']],
 ];

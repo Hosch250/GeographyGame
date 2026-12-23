@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Ming China (AD 1420) empire tile set: 54 provinces and 5 seas and rivers, 66 tiles in all. A history
+/// Ming China (AD 1420) empire tile set: 54 provinces and 5 seas and rivers, 65 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,17 +18,17 @@ public static class MingChinaDeck
     public const int Year = 1420;
 
     private static readonly Tile[] tiles = [
-        new("The Grand Canal", "$GCN", 1, ["HAF", "HGF", "HJF", "SHT", "SZF", "YNF", "YZF"]),
-        new("The Yangzi", "$YGR", 1, ["ANQ", "CDF", "CQF", "JZF", "WCF", "YTF", "YZF"]),
+        new("The Grand Canal", "$GCN", 2, ["HAF", "HGF", "HJF", "SHT", "SZF", "YNF", "YZF"]),
+        new("The Yangzi", "$YGR", 2, ["ANQ", "CDF", "CQF", "JZF", "WCF", "YTF", "YZF"]),
         new("The East China Sea", "$ECS", 1, ["DZF", "FZF", "NBF", "QZF", "SZF", "WZF"]),
         new("The South China Sea", "$SCS", 1, ["CZF", "GZF", "JZH", "QZF", "QZH"]),
-        new("The Great Wall", "$WAL", 1, ["DTF", "GZW", "LDS", "LZW", "PLF", "SHT", "YAF", "YPF"]),
+        new("The Great Wall", "$WAL", 2, ["DTF", "GZW", "LDS", "LZW", "PLF", "SHT", "YAF", "YPF"]),
         new("Anqing", "ANQ", 1, ["$YGR", "FYF", "HZF", "NCF", "WCF", "YTF"]),
         new("Baoding", "BDF", 1, ["HJF", "SHT", "ZDF"]),
         new("Baoning", "BNF", 1, ["CDF", "CQF", "HZH", "LZW"]),
         new("Changsha", "CSF", 1, ["HYF", "JZF", "NCF", "WCF"]),
         new("Chaozhou", "CZF", 1, ["$SCS", "GNF", "GZF", "QZF"]),
-        new("Chengdu", "CDF", 2, ["$YGR", "BNF", "CQF", "DLF", "YNN"]),
+        new("Chengdu", "CDF", 1, ["$YGR", "BNF", "CQF", "DLF", "YNN"]),
         new("Chongqing", "CQF", 1, ["$YGR", "BNF", "CDF", "GYF", "JZF"]),
         new("Dali", "DLF", 1, ["CDF", "YNN"]),
         new("Daming", "DMF", 1, ["HJF", "JNF", "KFF", "PNY", "YNF", "ZDF"]),
@@ -38,7 +38,7 @@ public static class MingChinaDeck
         new("Fuzhou", "FZF", 1, ["$ECS", "GNF", "QZF", "WZF"]),
         new("Ganzhou", "GNF", 1, ["CZF", "FZF", "GZF", "HYF", "NCF"]),
         new("Ganzhou garrison", "GZW", 1, ["$WAL", "LZW"]),
-        new("Guangzhou", "GZF", 2, ["$SCS", "CZF", "GLF", "GNF", "HYF", "NNF"]),
+        new("Guangzhou", "GZF", 1, ["$SCS", "CZF", "GLF", "GNF", "HYF", "NNF"]),
         new("Guilin", "GLF", 1, ["GYF", "GZF", "HYF", "NNF"]),
         new("Guizhou", "GYF", 1, ["CQF", "GLF", "HYF", "YNN"]),
         new("Hangzhou", "HGF", 2, ["$GCN", "HZF", "NBF", "RZF", "SZF", "WZF", "YTF"]),
@@ -51,7 +51,7 @@ public static class MingChinaDeck
         new("Jiaozhi", "JZH", 1, ["$SCS", "NNF", "YNN"]),
         new("Jinan", "JNF", 1, ["DMF", "DZF", "HJF", "YNF"]),
         new("Jingzhou", "JZF", 1, ["$YGR", "CQF", "CSF", "WCF", "XYF"]),
-        new("Kaifeng", "KFF", 2, ["DMF", "FYF", "HNF", "NYF", "PNY", "YNF"]),
+        new("Kaifeng", "KFF", 1, ["DMF", "FYF", "HNF", "NYF", "PNY", "YNF"]),
         new("Lanzhou", "LZW", 1, ["$WAL", "BNF", "GZW", "PLF"]),
         new("Liaodong", "LDS", 1, ["$WAL", "YPF"]),
         new("Nanchang", "NCF", 1, ["ANQ", "CSF", "GNF", "RZF", "WCF"]),
@@ -63,12 +63,12 @@ public static class MingChinaDeck
         new("Qiongzhou", "QZH", 1, ["$SCS"]),
         new("Quanzhou", "QZF", 1, ["$ECS", "$SCS", "CZF", "FZF"]),
         new("Raozhou", "RZF", 1, ["HGF", "HZF", "NCF"]),
-        new("Shuntian", "SHT", 2, ["$GCN", "$WAL", "BDF", "DTF", "HJF", "YPF"]),
+        new("Shuntian", "SHT", 1, ["$GCN", "$WAL", "BDF", "DTF", "HJF", "YPF"]),
         new("Suzhou", "SZF", 1, ["$ECS", "$GCN", "HGF", "YTF", "YZF"]),
         new("Taiyuan", "TYF", 1, ["DTF", "PNY", "YAF", "ZDF"]),
         new("Wenzhou", "WZF", 1, ["$ECS", "FZF", "HGF", "NBF"]),
-        new("Wuchang", "WCF", 1, ["$YGR", "ANQ", "CSF", "JZF", "NCF", "NYF", "XYF"]),
-        new("Xi'an", "XAF", 2, ["HNF", "HZH", "PLF", "PNY", "YAF"]),
+        new("Wuchang", "WCF", 2, ["$YGR", "ANQ", "CSF", "JZF", "NCF", "NYF", "XYF"]),
+        new("Xi'an", "XAF", 1, ["HNF", "HZH", "PLF", "PNY", "YAF"]),
         new("Xiangyang", "XYF", 1, ["HZH", "JZF", "NYF", "WCF"]),
         new("Yan'an", "YAF", 1, ["$WAL", "DTF", "PLF", "TYF", "XAF"]),
         new("Yangzhou", "YZF", 1, ["$GCN", "$YGR", "FYF", "HAF", "SZF", "YTF"]),

@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Europe in 1914 (AD 1914) empire tile set: 30 provinces and 9 seas and rivers, 54 tiles in all. A history
+/// Europe in 1914 (AD 1914) empire tile set: 40 provinces and 9 seas and rivers, 57 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,45 +18,55 @@ public static class Europe1914Deck
     public const int Year = 1914;
 
     private static readonly Tile[] tiles = [
-        new("Atlantic Ocean", "$ATL", 1, ["FRC", "NRW", "PTG", "SPN", "UKG"]),
+        new("Atlantic Ocean", "$ATL", 2, ["ERN", "FRC", "GBT", "ICL", "NRW", "PTG", "SPN", "UKG"]),
         new("North Sea", "$NSE", 1, ["BLG", "DNM", "FRC", "GER", "NRW", "NTH", "UKG"]),
-        new("Baltic Sea", "$BAL", 1, ["DNM", "FNL", "GER", "RSE", "SWD"]),
-        new("Mediterranean Sea", "$MED", 1, ["FRC", "GRE", "ITY", "MNC", "OTT", "SPN"]),
-        new("Adriatic Sea", "$ADR", 1, ["ALN", "ITY", "MTG", "OST"]),
+        new("Baltic Sea", "$BAL", 1, ["BLT", "DNM", "FNL", "GER", "RSE", "SWD"]),
+        new("Mediterranean Sea", "$MED", 2, ["FRC", "GBT", "GRE", "ITY", "MLA", "MNC", "OTT", "SPN"]),
+        new("Adriatic Sea", "$ADR", 1, ["ALN", "CRT", "ITY", "MTG", "OST"]),
         new("Black Sea", "$BLK", 1, ["BUL", "OTT", "ROM", "RSE"]),
-        new("Danube", "$DAN", 1, ["BUL", "GER", "HNG", "OST", "ROM", "SER"]),
-        new("Orient Express", "$ORX", 1, ["BUL", "FRC", "GER", "HNG", "OST", "OTT", "SER"]),
+        new("Danube", "$DAN", 1, ["BAV", "BUL", "GER", "HNG", "OST", "ROM", "SER"]),
+        new("Orient Express", "$ORX", 2, ["ALS", "BAV", "BUL", "FRC", "GER", "HNG", "OST", "OTT", "SER"]),
         new("Nord Express", "$NRD", 1, ["BLG", "FRC", "GER", "RSE"]),
         new("Albania", "ALN", 1, ["$ADR", "GRE", "MTG", "SER"]),
+        new("Alsace-Lorraine", "ALS", 1, ["$ORX", "BAV", "FRC", "GER", "LXB", "SWI"]),
         new("Andorra", "ANR", 1, ["FRC", "SPN"]),
-        new("Austria (Cisleithania)", "OST", 3, ["$ADR", "$DAN", "$ORX", "BSN", "CPL", "GER", "HNG", "ITY", "LCH", "MTG", "ROM", "RSE", "SWI"]),
+        new("Austria", "OST", 2, ["$ADR", "$DAN", "$ORX", "BAV", "BHM", "BSN", "CRT", "HNG", "ITY", "LCH", "MTG", "SWI"]),
         new("Belgium", "BLG", 1, ["$NRD", "$NSE", "FRC", "GER", "LXB", "NTH"]),
-        new("Bosnia and Herzegovina", "BSN", 1, ["HNG", "MTG", "OST", "SER"]),
+        new("Bosnia and Herzegovina", "BSN", 1, ["CRT", "MTG", "OST", "SER"]),
         new("Bulgaria", "BUL", 1, ["$BLK", "$DAN", "$ORX", "GRE", "OTT", "ROM", "SER"]),
-        new("Congress Poland", "CPL", 1, ["GER", "OST", "RSE"]),
+        new("Congress Poland", "CPL", 1, ["GAL", "GER", "RSE"]),
+        new("Croatia-Slavonia", "CRT", 1, ["$ADR", "BSN", "HNG", "OST", "SER"]),
         new("Denmark", "DNM", 1, ["$BAL", "$NSE", "GER"]),
-        new("France", "FRC", 3, ["$ATL", "$MED", "$NRD", "$NSE", "$ORX", "ANR", "BLG", "GER", "ITY", "LXB", "MNC", "SPN", "SWI", "UKG"]),
-        new("German Empire", "GER", 3, ["$BAL", "$DAN", "$NRD", "$NSE", "$ORX", "BLG", "CPL", "DNM", "FRC", "LXB", "NTH", "OST", "RSE", "SWI"]),
+        new("France", "FRC", 2, ["$ATL", "$MED", "$NRD", "$NSE", "$ORX", "ALS", "ANR", "BLG", "ITY", "LXB", "MNC", "SPN", "SWI", "UKG"]),
+        new("Galicia and Bukovina", "GAL", 1, ["BHM", "CPL", "GER", "HNG", "ROM", "RSE"]),
+        new("German Empire", "GER", 2, ["$BAL", "$DAN", "$NRD", "$NSE", "$ORX", "ALS", "BAV", "BHM", "BLG", "BLT", "CPL", "DNM", "GAL", "LXB", "NTH", "RSE", "SWI"]),
+        new("Gibraltar", "GBT", 1, ["$ATL", "$MED", "SPN"]),
         new("Grand Duchy of Finland", "FNL", 1, ["$BAL", "NRW", "RSE", "SWD"]),
         new("Greece", "GRE", 1, ["$MED", "ALN", "BUL", "OTT", "SER"]),
-        new("Hungary (Transleithania)", "HNG", 2, ["$DAN", "$ORX", "BSN", "OST", "ROM", "SER"]),
-        new("Italy", "ITY", 2, ["$ADR", "$MED", "FRC", "OST", "SMA", "SWI"]),
+        new("Hungary", "HNG", 1, ["$DAN", "$ORX", "BHM", "CRT", "GAL", "OST", "ROM", "SER"]),
+        new("Iceland", "ICL", 1, ["$ATL"]),
+        new("Ireland", "ERN", 1, ["$ATL", "UKG"]),
+        new("Italy", "ITY", 1, ["$ADR", "$MED", "FRC", "MLA", "OST", "SMA", "SWI"]),
+        new("Kingdom of Bavaria", "BAV", 1, ["$DAN", "$ORX", "ALS", "BHM", "GER", "OST", "SWI"]),
         new("Liechtenstein", "LCH", 1, ["OST", "SWI"]),
-        new("Luxembourg", "LXB", 1, ["BLG", "FRC", "GER"]),
+        new("Luxembourg", "LXB", 1, ["ALS", "BLG", "FRC", "GER"]),
+        new("Malta", "MLA", 1, ["$MED", "ITY"]),
         new("Monaco", "MNC", 1, ["$MED", "FRC"]),
         new("Montenegro", "MTG", 1, ["$ADR", "ALN", "BSN", "OST", "SER"]),
         new("Netherlands", "NTH", 1, ["$NSE", "BLG", "GER"]),
         new("Norway", "NRW", 1, ["$ATL", "$NSE", "FNL", "RSE", "SWD"]),
-        new("Ottoman Empire", "OTT", 2, ["$BLK", "$MED", "$ORX", "BUL", "GRE", "RSE"]),
+        new("Ottoman Empire", "OTT", 1, ["$BLK", "$MED", "$ORX", "BUL", "GRE", "RSE"]),
         new("Portugal", "PTG", 1, ["$ATL", "SPN"]),
-        new("Romania", "ROM", 2, ["$BLK", "$DAN", "BUL", "HNG", "OST", "RSE", "SER"]),
-        new("Russian Empire", "RSE", 3, ["$BAL", "$BLK", "$NRD", "CPL", "FNL", "GER", "NRW", "OST", "OTT", "ROM"]),
+        new("Romania", "ROM", 1, ["$BLK", "$DAN", "BUL", "GAL", "HNG", "RSE", "SER"]),
+        new("Russian Empire", "RSE", 2, ["$BAL", "$BLK", "$NRD", "BLT", "CPL", "FNL", "GAL", "GER", "NRW", "OTT", "ROM"]),
         new("San Marino", "SMA", 1, ["ITY"]),
-        new("Serbia", "SER", 2, ["$DAN", "$ORX", "ALN", "BSN", "BUL", "GRE", "HNG", "MTG", "ROM"]),
-        new("Spain", "SPN", 2, ["$ATL", "$MED", "ANR", "FRC", "PTG"]),
+        new("Serbia", "SER", 2, ["$DAN", "$ORX", "ALN", "BSN", "BUL", "CRT", "GRE", "HNG", "MTG", "ROM"]),
+        new("Spain", "SPN", 1, ["$ATL", "$MED", "ANR", "FRC", "GBT", "PTG"]),
         new("Sweden", "SWD", 1, ["$BAL", "FNL", "NRW"]),
-        new("Switzerland", "SWI", 1, ["FRC", "GER", "ITY", "LCH", "OST"]),
-        new("United Kingdom", "UKG", 2, ["$ATL", "$NSE", "FRC"])
+        new("Switzerland", "SWI", 1, ["ALS", "BAV", "FRC", "GER", "ITY", "LCH", "OST"]),
+        new("The Baltic governorates", "BLT", 1, ["$BAL", "GER", "RSE"]),
+        new("The Bohemian lands", "BHM", 1, ["BAV", "GAL", "GER", "HNG", "OST"]),
+        new("United Kingdom", "UKG", 1, ["$ATL", "$NSE", "ERN", "FRC"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

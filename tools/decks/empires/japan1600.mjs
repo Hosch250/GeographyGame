@@ -3,7 +3,7 @@
 // The 68 provinces (kuni) of the Gokishichidō, whose borders held from the 8th century to 1868, the year of
 // Sekigahara. Played like a continent, with the three seas and the Tōkaidō and Nakasendō highways as links.
 // Write the C# with: node export-cs.mjs japan1600
-export const meta = { className: 'JapansOldProvincesDeck', title: 'Japan\'s old provinces', year: 1600, tileSet: 'JapansOldProvinces', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.73), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'JapansOldProvincesDeck', title: 'Japan\'s old provinces', year: 1600, tileSet: 'JapansOldProvinces', summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.70), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 1 of 73 tiles have 2 copies' };
 
 // [code, name, copies, capital or seat, today]
 export const provinces = [
@@ -33,7 +33,7 @@ export const provinces = [
   ['OMI', 'Ōmi', 1, 'Ōtsu', 'Shiga prefecture'],
   ['MNO', 'Mino', 1, 'Gifu', 'southern Gifu prefecture'],
   ['HDA', 'Hida', 1, 'Takayama', 'northern Gifu prefecture'],
-  ['SNN', 'Shinano', 2, 'Matsumoto', 'Nagano prefecture'],
+  ['SNN', 'Shinano', 1, 'Matsumoto', 'Nagano prefecture'],
   ['KZK', 'Kōzuke', 1, '', 'Gunma prefecture', 'Mountain country on the north edge of the Kantō plain.'],
   ['SMT', 'Shimotsuke', 1, 'Utsunomiya', 'Tochigi prefecture'],
   ['MTU', 'Mutsu', 1, '', 'Fukushima, Miyagi, Iwate and Aomori', 'The largest province, covering the far north of Honshu.'],
@@ -104,7 +104,7 @@ export const borders = `
 // [code, name, copies, provinces on it]
 export const links = [
   ['$SET', 'The Inland Sea', 1, ['STU', 'IZM', 'HRM', 'BZN', 'BTC', 'BNG', 'AKI', 'SUO', 'NGT', 'AWJ', 'AWS', 'SNK', 'IYO', 'BZE', 'BGO']],
-  ['$JPS', 'The Sea of Japan', 1, ['WKS', 'ECZ', 'KGA', 'NOT', 'ETC', 'ECG', 'SAD', 'DEW', 'TNG', 'TJM', 'INB', 'HOK', 'IZO', 'IWM', 'OKI', 'NGT', 'CKZ', 'HZN', 'IKI', 'TSU']],
+  ['$JPS', 'The Sea of Japan', 2, ['WKS', 'ECZ', 'KGA', 'NOT', 'ETC', 'ECG', 'SAD', 'DEW', 'TNG', 'TJM', 'INB', 'HOK', 'IZO', 'IWM', 'OKI', 'NGT', 'CKZ', 'HZN', 'IKI', 'TSU']],
   ['$PAC', 'The Pacific coast', 1, ['KII', 'ISE', 'SHM', 'OWR', 'MKW', 'TTM', 'SRG', 'IZU', 'SGM', 'MSS', 'AWB', 'KZS', 'SMS', 'HTC', 'MTU', 'AWS', 'TSA', 'HYG', 'OSM', 'STM']],
   ['$TKD', 'The Tōkaidō', 1, ['YMS', 'OMI', 'ISE', 'OWR', 'MKW', 'TTM', 'SRG', 'SGM', 'MSS']],
   ['$NKS', 'The Nakasendō', 1, ['YMS', 'OMI', 'MNO', 'SNN', 'KZK', 'MSS']],

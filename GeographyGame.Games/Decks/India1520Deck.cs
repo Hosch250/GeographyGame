@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// India in 1520 (AD 1520) empire tile set: 51 provinces and 6 seas and rivers, 71 tiles in all. A history
+/// India in 1520 (AD 1520) empire tile set: 51 provinces and 6 seas and rivers, 63 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -20,12 +20,12 @@ public static class India1520Deck
     private static readonly Tile[] tiles = [
         new("The Ganges", "$GNG", 1, ["AWD", "BHA", "BNG", "DOA", "JNP"]),
         new("The Indus", "$IDS", 1, ["KBL", "LHR", "MUL", "SND"]),
-        new("Arabian Sea", "$ARB", 1, ["CCH", "CLC", "GOA", "GUJ", "KNK", "KTH", "SND", "TLV"]),
-        new("Bay of Bengal", "$BOB", 1, ["ANT", "BNG", "JFN", "ODS", "SNG", "TND", "TNJ"]),
+        new("Arabian Sea", "$ARB", 2, ["CCH", "CLC", "GOA", "GUJ", "KNK", "KTH", "SND", "TLV"]),
+        new("Bay of Bengal", "$BOB", 2, ["ANT", "BNG", "JFN", "ODS", "SNG", "TND", "TNJ"]),
         new("Palk Strait", "$PLK", 1, ["JFN", "KTE", "MDR", "VND"]),
-        new("The Grand Trunk Road", "$GTR", 1, ["AGR", "BHA", "BNG", "DLH", "JNP", "KBL", "LHR"]),
-        new("Agra", "AGR", 2, ["$GTR", "AMB", "BND", "DLH", "DOA", "GWL"]),
-        new("Ahmadnagar", "AHN", 2, ["BDR", "BJP", "BRR", "GUJ", "KND", "KNK"]),
+        new("The Grand Trunk Road", "$GTR", 2, ["AGR", "BHA", "BNG", "DLH", "JNP", "KBL", "LHR"]),
+        new("Agra", "AGR", 1, ["$GTR", "AMB", "BND", "DLH", "DOA", "GWL"]),
+        new("Ahmadnagar", "AHN", 1, ["BDR", "BJP", "BRR", "GUJ", "KND", "KNK"]),
         new("Ahom kingdom", "AHM", 1, ["KMR"]),
         new("Amber", "AMB", 1, ["AGR", "DLH", "GWL", "MEW", "MRW"]),
         new("Andhra coast", "ANT", 1, ["$BOB", "CDR", "GLK", "ODS", "PNK"]),
@@ -34,14 +34,14 @@ public static class India1520Deck
         new("Berar", "BRR", 1, ["AHN", "BDR", "GDW", "GLK", "KND"]),
         new("Bidar", "BDR", 1, ["AHN", "BJP", "BRR", "GLK"]),
         new("Bihar", "BHA", 1, ["$GNG", "$GTR", "BNG", "GDW", "JNP"]),
-        new("Bijapur", "BJP", 2, ["AHN", "BDR", "GOA", "KNK", "RCR", "VJN"]),
+        new("Bijapur", "BJP", 1, ["AHN", "BDR", "GOA", "KNK", "RCR", "VJN"]),
         new("Bundelkhand", "BND", 1, ["AGR", "GDW", "GWL", "JNP", "MLW"]),
-        new("Calicut", "CLC", 2, ["$ARB", "CCH", "MSU", "TLV"]),
+        new("Calicut", "CLC", 1, ["$ARB", "CCH", "MSU", "TLV"]),
         new("Chandragiri", "CDR", 1, ["ANT", "MSU", "PNK", "TND"]),
         new("Cochin", "CCH", 1, ["$ARB", "CLC", "MDR", "VND"]),
-        new("Delhi", "DLH", 2, ["$GTR", "AGR", "AMB", "DOA", "KMN", "LHR"]),
-        new("Goa", "GOA", 2, ["$ARB", "BJP", "KNK", "TLV", "VJN"]),
-        new("Golconda", "GLK", 2, ["ANT", "BDR", "BRR", "ODS", "PNK", "RCR"]),
+        new("Delhi", "DLH", 1, ["$GTR", "AGR", "AMB", "DOA", "KMN", "LHR"]),
+        new("Goa", "GOA", 1, ["$ARB", "BJP", "KNK", "TLV", "VJN"]),
+        new("Golconda", "GLK", 1, ["ANT", "BDR", "BRR", "ODS", "PNK", "RCR"]),
         new("Gondwana", "GDW", 1, ["BHA", "BND", "BRR", "JNP", "MLW", "ODS"]),
         new("Gujarat", "GUJ", 2, ["$ARB", "AHN", "KND", "KTH", "MEW", "MLW", "MRW"]),
         new("Gwalior", "GWL", 1, ["AGR", "AMB", "BND", "MEW", "MLW"]),
@@ -56,14 +56,14 @@ public static class India1520Deck
         new("Konkan", "KNK", 1, ["$ARB", "AHN", "BJP", "GOA"]),
         new("Kotte", "KTE", 1, ["$PLK"]),
         new("Kumaon", "KMN", 1, ["AWD", "DLH", "DOA"]),
-        new("Lahore", "LHR", 2, ["$GTR", "$IDS", "DLH", "KBL", "KSM", "MUL"]),
+        new("Lahore", "LHR", 1, ["$GTR", "$IDS", "DLH", "KBL", "KSM", "MUL"]),
         new("Madurai", "MDR", 1, ["$PLK", "CCH", "MSU", "TNJ", "VND"]),
-        new("Malwa", "MLW", 2, ["BND", "GDW", "GUJ", "GWL", "KND", "MEW"]),
+        new("Malwa", "MLW", 1, ["BND", "GDW", "GUJ", "GWL", "KND", "MEW"]),
         new("Marwar", "MRW", 1, ["AMB", "GUJ", "JSL", "MEW"]),
-        new("Mewar", "MEW", 2, ["AMB", "GUJ", "GWL", "MLW", "MRW"]),
+        new("Mewar", "MEW", 1, ["AMB", "GUJ", "GWL", "MLW", "MRW"]),
         new("Multan", "MUL", 1, ["$IDS", "JSL", "KBL", "LHR", "SND"]),
-        new("Mysore", "MSU", 1, ["CDR", "CLC", "MDR", "PNK", "TLV", "TND", "TNJ", "VJN"]),
-        new("Odisha", "ODS", 2, ["$BOB", "ANT", "BNG", "GDW", "GLK"]),
+        new("Mysore", "MSU", 2, ["CDR", "CLC", "MDR", "PNK", "TLV", "TND", "TNJ", "VJN"]),
+        new("Odisha", "ODS", 1, ["$BOB", "ANT", "BNG", "GDW", "GLK"]),
         new("Penukonda", "PNK", 1, ["ANT", "CDR", "GLK", "MSU", "RCR", "VJN"]),
         new("Raichur Doab", "RCR", 1, ["BJP", "GLK", "PNK", "VJN"]),
         new("Sindh", "SND", 1, ["$ARB", "$IDS", "JSL", "KTH", "MUL"]),
@@ -74,7 +74,7 @@ public static class India1520Deck
         new("Tripura", "TRP", 1, ["SNG"]),
         new("Tulu Nadu", "TLV", 1, ["$ARB", "CLC", "GOA", "MSU", "VJN"]),
         new("Venad", "VND", 1, ["$PLK", "CCH", "MDR"]),
-        new("Vijayanagara", "VJN", 2, ["BJP", "GOA", "MSU", "PNK", "RCR", "TLV"])
+        new("Vijayanagara", "VJN", 1, ["BJP", "GOA", "MSU", "PNK", "RCR", "TLV"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Abbasid Caliphate (AD 850) empire tile set: 30 provinces and 6 seas and rivers, 56 tiles in all. A history
+/// The Abbasid Caliphate (AD 850) empire tile set: 41 provinces and 7 seas and rivers, 61 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,42 +18,54 @@ public static class AbbasidCaliphateDeck
     public const int Year = 850;
 
     private static readonly Tile[] tiles = [
-        new("Tigris and Euphrates", "$TIG", 1, ["JAZ", "QIN", "SWD"]),
-        new("Persian Gulf", "$PGF", 1, ["BAH", "FRS", "KHZ", "KRM", "MKR", "SWD", "UMN"]),
-        new("Mediterranean Sea", "$MED", 1, ["BRQ", "FIL", "IFR", "MIS", "QIN", "THG", "URD"]),
+        new("Tigris and Euphrates", "$TIG", 2, ["BSR", "DBK", "DMU", "JAZ", "QIN", "SWD"]),
+        new("Persian Gulf", "$PGF", 2, ["BAH", "BSR", "FRS", "KHZ", "KRM", "MKR", "UMN"]),
+        new("Mediterranean Sea", "$MED", 2, ["BRQ", "FIL", "IFR", "MIS", "QIN", "THG", "URD"]),
         new("Red Sea", "$RED", 1, ["HJZ", "MIS", "YMN"]),
-        new("The Khurasan Road", "$KHR", 1, ["JIB", "KHU", "SWD", "TRX"]),
-        new("Caspian Sea", "$CAS", 1, ["AZR", "JRJ", "KHW", "TAB"]),
-        new("Arminiya", "ARN", 1, ["AZR", "JAZ"]),
-        new("Azerbaijan", "AZR", 3, ["$CAS", "ARN", "JAZ", "JIB", "TAB"]),
-        new("Bahrayn", "BAH", 1, ["$PGF", "SWD", "UMN", "YMM"]),
+        new("Arabian Sea", "$ARS", 2, ["HDR", "MKR", "SND", "UMN", "YMN"]),
+        new("The Khurasan Road", "$KHR", 2, ["JIB", "KHU", "QUM", "SWD", "TRX"]),
+        new("Caspian Sea", "$CAS", 2, ["ARR", "AZR", "JRJ", "KHW", "TAB"]),
+        new("Arminiya", "ARN", 1, ["ARR", "AZR", "DBK", "JAZ", "TFL"]),
+        new("Arran", "ARR", 1, ["$CAS", "ARN", "AZR", "TFL"]),
+        new("Azerbaijan", "AZR", 2, ["$CAS", "ARN", "ARR", "JAZ", "JIB", "TAB"]),
+        new("Bahrayn", "BAH", 1, ["$PGF", "BSR", "UMN", "YMM"]),
         new("Barqa", "BRQ", 1, ["$MED", "IFR", "MIS"]),
-        new("Damascus", "DMS", 2, ["HJZ", "HMS", "URD"]),
-        new("Egypt", "MIS", 2, ["$MED", "$RED", "BRQ", "FIL"]),
-        new("Fars", "FRS", 2, ["$PGF", "JIB", "KHZ", "KRM"]),
+        new("Basra", "BSR", 1, ["$PGF", "$TIG", "BAH", "KHZ", "SWD"]),
+        new("Damascus", "DMS", 1, ["HJZ", "HMS", "URD"]),
+        new("Diyar Bakr", "DBK", 1, ["$TIG", "ARN", "DMU", "JAZ", "THG"]),
+        new("Diyar Mudar", "DMU", 2, ["$TIG", "DBK", "JAZ", "QIN", "SWD", "THG"]),
+        new("Egypt", "MIS", 1, ["$MED", "$RED", "BRQ", "FIL"]),
+        new("Farghana", "FRG", 1, ["SHS", "TRX"]),
+        new("Fars", "FRS", 1, ["$PGF", "JIB", "KHZ", "KRM"]),
         new("Filastin", "FIL", 1, ["$MED", "MIS", "URD"]),
-        new("Hijaz", "HJZ", 3, ["$RED", "DMS", "SWD", "YMM", "YMN"]),
+        new("Hadramawt", "HDR", 1, ["$ARS", "UMN", "YMN"]),
+        new("Herat", "HRT", 1, ["KHU", "SIS", "TKH"]),
+        new("Hijaz", "HJZ", 1, ["$RED", "DMS", "SWD", "YMM", "YMN"]),
         new("Hims", "HMS", 1, ["DMS", "QIN"]),
-        new("Ifriqiya", "IFR", 2, ["$MED", "BRQ"]),
-        new("Iraq (the Sawad)", "SWD", 3, ["$KHR", "$PGF", "$TIG", "BAH", "HJZ", "JAZ", "JIB", "KHZ"]),
-        new("Jazira", "JAZ", 3, ["$TIG", "ARN", "AZR", "JIB", "QIN", "SWD", "THG"]),
-        new("Jibal", "JIB", 3, ["$KHR", "AZR", "FRS", "JAZ", "KHU", "KHZ", "SWD", "TAB"]),
-        new("Jurjan", "JRJ", 1, ["$CAS", "KHU", "TAB"]),
-        new("Khurasan", "KHU", 3, ["$KHR", "JIB", "JRJ", "KHW", "SIS", "TRX"]),
-        new("Khuzistan", "KHZ", 2, ["$PGF", "FRS", "JIB", "SWD"]),
+        new("Ifriqiya", "IFR", 1, ["$MED", "BRQ"]),
+        new("Iraq (the Sawad)", "SWD", 2, ["$KHR", "$TIG", "BSR", "DMU", "HJZ", "JAZ", "JIB", "KHZ"]),
+        new("Jazira", "JAZ", 2, ["$TIG", "ARN", "AZR", "DBK", "DMU", "JIB", "SWD"]),
+        new("Jibal", "JIB", 2, ["$KHR", "AZR", "FRS", "JAZ", "KHZ", "QUM", "SWD", "TAB"]),
+        new("Jurjan", "JRJ", 1, ["$CAS", "KHU", "QUM", "TAB"]),
+        new("Khurasan", "KHU", 2, ["$KHR", "HRT", "JRJ", "KHW", "QUM", "SIS", "TKH", "TRX"]),
+        new("Khuzistan", "KHZ", 1, ["$PGF", "BSR", "FRS", "JIB", "SWD"]),
         new("Khwarazm", "KHW", 1, ["$CAS", "KHU", "TRX"]),
         new("Kirman", "KRM", 1, ["$PGF", "FRS", "MKR", "SIS"]),
-        new("Makran", "MKR", 1, ["$PGF", "KRM", "SIS", "SND"]),
-        new("Oman", "UMN", 1, ["$PGF", "BAH", "YMN"]),
-        new("Qinnasrin", "QIN", 3, ["$MED", "$TIG", "HMS", "JAZ", "THG"]),
-        new("Sind", "SND", 1, ["MKR"]),
-        new("Sistan", "SIS", 1, ["KHU", "KRM", "MKR"]),
-        new("Tabaristan", "TAB", 1, ["$CAS", "AZR", "JIB", "JRJ"]),
-        new("The Thughur", "THG", 1, ["$MED", "JAZ", "QIN"]),
-        new("Transoxiana", "TRX", 2, ["$KHR", "KHU", "KHW"]),
+        new("Makran", "MKR", 1, ["$ARS", "$PGF", "KRM", "SIS", "SND"]),
+        new("Oman", "UMN", 1, ["$ARS", "$PGF", "BAH", "HDR"]),
+        new("Qinnasrin", "QIN", 1, ["$MED", "$TIG", "DMU", "HMS", "THG"]),
+        new("Qumis", "QUM", 1, ["$KHR", "JIB", "JRJ", "KHU", "TAB"]),
+        new("Shash", "SHS", 1, ["FRG", "TRX"]),
+        new("Sind", "SND", 1, ["$ARS", "MKR"]),
+        new("Sistan", "SIS", 1, ["HRT", "KHU", "KRM", "MKR"]),
+        new("Tabaristan", "TAB", 1, ["$CAS", "AZR", "JIB", "JRJ", "QUM"]),
+        new("The Thughur", "THG", 1, ["$MED", "DBK", "DMU", "QIN"]),
+        new("Tiflis", "TFL", 1, ["ARN", "ARR"]),
+        new("Transoxiana", "TRX", 2, ["$KHR", "FRG", "KHU", "KHW", "SHS", "TKH"]),
+        new("Tukharistan", "TKH", 1, ["HRT", "KHU", "TRX"]),
         new("Urdunn", "URD", 1, ["$MED", "DMS", "FIL"]),
         new("Yamama", "YMM", 1, ["BAH", "HJZ"]),
-        new("Yemen", "YMN", 1, ["$RED", "HJZ", "UMN"])
+        new("Yemen", "YMN", 1, ["$ARS", "$RED", "HDR", "HJZ"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

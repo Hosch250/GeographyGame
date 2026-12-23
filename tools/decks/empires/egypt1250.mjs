@@ -7,25 +7,25 @@
 // Codes: U01–U22 are the Upper Egyptian nomes, L01–L20 the Lower Egyptian ones.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'EgyptOfThePharaohsDeck', title: 'Egypt of the Pharaohs', year: -1250, tileSet: 'EgyptOfThePharaohs', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.77), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'EgyptOfThePharaohsDeck', title: 'Egypt of the Pharaohs', year: -1250, tileSet: 'EgyptOfThePharaohs', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.79), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 8 of 61 tiles have 2 copies' };
 
 export const provinces = [
   // Upper Egypt, south to north
   ['U01', 'Ta-Seti, the Land of the Bow', 1, 'Elephantine', 'Aswan'],
   ['U02', 'Throne of Horus', 1, 'Edfu', 'Edfu'],
   ['U03', 'The Shrine', 1, 'Nekhen', 'Esna and el-Kab'],
-  ['U04', 'Waset, the Sceptre', 2, 'Thebes', 'Luxor'],
+  ['U04', 'Waset, the Sceptre', 1, 'Thebes', 'Luxor'],
   ['U05', 'The Two Falcons', 1, 'Coptos', 'Qift'],
   ['U06', 'The Crocodile', 1, 'Dendera', 'Dendera'],
   ['U07', 'The Sistrum', 1, 'Hu', 'Hu, near Nag Hammadi'],
-  ['U08', 'The Great Land', 2, 'Thinis and Abydos', 'Sohag and Abydos'],
+  ['U08', 'The Great Land', 1, 'Thinis and Abydos', 'Sohag and Abydos'],
   ['U09', 'Min', 1, 'Akhmim', 'Akhmim'],
   ['U10', 'The Cobra', 1, 'Tjebu', 'Qaw el-Kebir'],
   ['U11', 'The Set Animal', 1, 'Shashotep', 'Shutb'],
   ['U12', 'The Viper Mountain', 1, 'Per-Nemty', 'Deir el-Gabrawi'],
   ['U13', 'Upper Sycamore', 1, 'Asyut', 'Asyut'],
   ['U14', 'Lower Sycamore', 1, 'Cusae', 'el-Qusiya and Meir'],
-  ['U15', 'The Hare', 2, 'Hermopolis', 'el-Ashmunein and Amarna'],
+  ['U15', 'The Hare', 1, 'Hermopolis', 'el-Ashmunein and Amarna'],
   ['U16', 'The Oryx', 1, 'Hebenu', 'Beni Hasan and Minya'],
   ['U17', 'The Jackal', 1, 'Hardai', 'el-Qeis'],
   ['U18', 'Nemty', 1, 'Hut-nesut', 'el-Hiba'],
@@ -34,7 +34,7 @@ export const provinces = [
   ['U21', 'Lower Oleander', 1, 'Meidum', 'Meidum and Beni Suef'],
   ['U22', 'The Knife', 1, 'Tepihu', 'Atfih'],
   // Lower Egypt, from Memphis
-  ['L01', 'The White Walls', 2, 'Memphis', 'Mit Rahina and Saqqara'],
+  ['L01', 'The White Walls', 1, 'Memphis', 'Mit Rahina and Saqqara'],
   ['L02', 'The Foreleg', 1, 'Letopolis', 'Ausim'],
   ['L03', 'The West', 1, 'Hermopolis Parva', 'Damanhur'],
   ['L04', 'Southern Shield', 1, 'Ka-heseb', 'Tanta area'],
@@ -42,27 +42,27 @@ export const provinces = [
   ['L06', 'The Mountain Bull', 1, 'Xois', 'Sakha'],
   ['L07', 'West Harpoon', 1, 'Metelis', 'Fuwa and Rosetta'],
   ['L08', 'East Harpoon', 1, 'Tjeku', 'Wadi Tumilat'],
-  ['L09', 'Andjety', 3, 'Busiris', 'Abusir Bana'],
-  ['L10', 'The Black Bull', 3, 'Athribis', 'Benha'],
+  ['L09', 'Andjety', 2, 'Busiris', 'Abusir Bana'],
+  ['L10', 'The Black Bull', 2, 'Athribis', 'Benha'],
   ['L11', 'The Heseb Bull', 1, 'Taremu', 'Tell el-Muqdam'],
   ['L12', 'The Calf and Cow', 1, 'Sebennytos', 'Samannud'],
-  ['L13', 'The Prospering Sceptre', 2, 'Heliopolis', 'Cairo'],
+  ['L13', 'The Prospering Sceptre', 1, 'Heliopolis', 'Cairo'],
   ['L14', 'The Foremost of the East', 1, 'Tjaru', 'Tell Hebua, near Qantara'],
   ['L15', 'The Ibis', 1, 'Ba\'h', 'Tell el-Baqliya'],
   ['L16', 'The Fish', 2, 'Mendes', 'Tell el-Rub\'a'],
   ['L17', 'Behdet', 1, 'Sma-Behdet', 'Tell el-Balamun'],
   ['L18', 'Prince of the South', 1, 'Bubastis', 'Zagazig'],
-  ['L19', 'Prince of the North', 2, 'Pi-Ramesses', 'Qantir, Ramesses II\'s capital'],
+  ['L19', 'Prince of the North', 1, 'Pi-Ramesses', 'Qantir, Ramesses II\'s capital'],
   ['L20', 'Sopdu', 1, 'Per-Sopdu', 'Saft el-Hinna'],
   // Beyond the valley
   ['FAY', 'The Faiyum', 1, 'Shedet', 'the Faiyum'],
-  ['WAW', 'Wawat', 2, 'Aniba', 'Lower Nubia, flooded by Lake Nasser'],
+  ['WAW', 'Wawat', 1, 'Aniba', 'Lower Nubia, flooded by Lake Nasser'],
   ['KSH', 'Kush', 1, 'Napata', 'Upper Nubia, northern Sudan'],
   ['KHA', 'The Southern Oasis', 1, 'Kharga', 'Kharga Oasis'],
   ['DKH', 'Dakhla Oasis', 1, '', 'Dakhla Oasis', 'An oasis in the Western Desert, ruled from the Nile since the Old Kingdom.'],
   ['FRF', 'Farafra Oasis', 1, '', 'Farafra Oasis', 'The smallest of the Western Desert oases.'],
   ['BAH', 'The Northern Oasis', 1, '', 'Bahariya Oasis', 'An oasis known for its wine.'],
-  ['EDS', 'The Eastern Desert', 1, '', 'the Red Sea Hills and the gold mines', 'Desert hills with gold mines worked for the pharaohs.'],
+  ['EDS', 'The Eastern Desert', 2, '', 'the Red Sea Hills and the gold mines', 'Desert hills with gold mines worked for the pharaohs.'],
   ['SIN', 'Sinai', 1, 'Serabit el-Khadim', 'the Sinai turquoise mines'],
   ['THN', 'Tjehenu', 1, '', 'the Libyan coast west of the Delta', 'Libyan peoples on the western border; Ramesses II built forts along the coast against them.'],
   ['KNN', 'Canaan', 1, 'Gaza', 'Israel and Palestine'],
@@ -81,10 +81,10 @@ export const borders = pairs(`
 `);
 
 export const links = [
-  ['$NUP', 'The Nile in Upper Egypt', 1, ['WAW', 'U01', 'U02', 'U03', 'U04', 'U05', 'U06', 'U07', 'U08']],
-  ['$NMD', 'The Nile in Middle Egypt', 1, ['U08', 'U10', 'U13', 'U15', 'U17', 'U19', 'U20', 'U22', 'L01']],
-  ['$DLT', 'The Delta branches', 1, ['L01', 'L13', 'L10', 'L05', 'L09', 'L12', 'L16', 'L19']],
-  ['$MED', 'Mediterranean Sea', 1, ['L07', 'L06', 'L17', 'L15', 'L14', 'KNN', 'AMR', 'THN']],
+  ['$NUP', 'The Nile in Upper Egypt', 2, ['WAW', 'U01', 'U02', 'U03', 'U04', 'U05', 'U06', 'U07', 'U08']],
+  ['$NMD', 'The Nile in Middle Egypt', 2, ['U08', 'U10', 'U13', 'U15', 'U17', 'U19', 'U20', 'U22', 'L01']],
+  ['$DLT', 'The Delta branches', 2, ['L01', 'L13', 'L10', 'L05', 'L09', 'L12', 'L16', 'L19']],
+  ['$MED', 'Mediterranean Sea', 2, ['L07', 'L06', 'L17', 'L15', 'L14', 'KNN', 'AMR', 'THN']],
   ['$WHR', 'The Ways of Horus', 1, ['L14', 'SIN', 'KNN']],
   ['$RED', 'Red Sea', 1, ['EDS', 'SIN', 'WAW']],
 ];

@@ -6,12 +6,12 @@
 // Sources: Cieza de León, Crónica del Perú (1553); Guaman Poma (about 1615); the Inca road survey.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.79), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.76), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 10 of 53 tiles have 2 copies' };
 
 export const provinces = [
   // Cusco
-  ['CUZ', 'Cusco', 3, 'Cusco', 'Cusco, Peru'],
-  ['SVL', 'The Sacred Valley', 2, 'Ollantaytambo', 'the Urubamba valley, Peru'],
+  ['CUZ', 'Cusco', 2, 'Cusco', 'Cusco, Peru'],
+  ['SVL', 'The Sacred Valley', 1, 'Ollantaytambo', 'the Urubamba valley, Peru'],
   // Chinchaysuyu, the north-west
   ['ABN', 'Abancay', 1, 'Curamba', 'Apurímac, Peru'],
   ['ADH', 'Andahuaylas', 1, 'Andahuaylas', 'the Chanka lands, Peru'],
@@ -22,16 +22,16 @@ export const provinces = [
   ['HNU', 'Huánuco', 1, 'Huánuco Pampa', 'Huánuco, Peru'],
   ['CNC', 'Conchucos', 1, '', 'Áncash, Peru', 'Highland valleys east of the Cordillera Blanca.'],
   ['HYL', 'Huaylas', 1, '', 'the Callejón de Huaylas, Peru', 'The valley below the Cordillera Blanca, Peru\'s highest peaks.'],
-  ['CJM', 'Cajamarca', 3, 'Cajamarca', 'Cajamarca, Peru'],
+  ['CJM', 'Cajamarca', 2, 'Cajamarca', 'Cajamarca, Peru'],
   ['CHP', 'Chachapoyas', 1, 'Cochabamba (Chachapoyas)', 'Amazonas, Peru'],
-  ['CHM', 'Chimor', 2, 'Chan Chan', 'the north coast, round Trujillo'],
+  ['CHM', 'Chimor', 1, 'Chan Chan', 'the north coast, round Trujillo'],
   ['LMB', 'Lambayeque', 1, 'Túcume', 'Lambayeque, Peru'],
-  ['TMB', 'Tumbes', 1, 'Tumbes', 'Tumbes, Peru'],
+  ['TMB', 'Tumbes', 2, 'Tumbes', 'Tumbes, Peru'],
   ['PCM', 'Pachacamac', 2, 'Pachacamac', 'the central coast, round Lima'],
   ['CNH', 'Chincha', 1, 'Chincha', 'Chincha, Peru'],
   ['NZC', 'Nazca', 1, '', 'Ica and Nazca, Peru', 'The desert coast where the Nazca lines had been drawn over a thousand years before.'],
-  ['TMP', 'Tumipampa', 2, 'Tumipampa', 'Cuenca, Ecuador'],
-  ['QIT', 'Quito', 2, 'Quito', 'Quito, Ecuador'],
+  ['TMP', 'Tumipampa', 1, 'Tumipampa', 'Cuenca, Ecuador'],
+  ['QIT', 'Quito', 1, 'Quito', 'Quito, Ecuador'],
   ['CRA', 'Cañar', 1, 'Ingapirca', 'Cañar, Ecuador'],
   ['PRH', 'Puruhá', 1, 'Riobamba', 'Chimborazo, Ecuador'],
   ['CRN', 'Caranqui', 1, 'Caranqui', 'Imbabura, Ecuador'],
@@ -45,9 +45,9 @@ export const provinces = [
   // Collasuyu, the south-east
   ['CNS', 'Canas and Canchis', 1, 'Raqchi', 'southern Cusco region'],
   ['LUP', 'Lupaca', 1, 'Chucuito', 'the west shore of Lake Titicaca'],
-  ['QLL', 'Colla', 2, 'Hatuncolla', 'the north shore of Lake Titicaca'],
+  ['QLL', 'Colla', 1, 'Hatuncolla', 'the north shore of Lake Titicaca'],
   ['TWK', 'Tiwanaku', 1, 'Tiwanaku', 'the south shore of Lake Titicaca, Bolivia'],
-  ['PCJ', 'Pacajes', 1, '', 'the altiplano, round La Paz', 'Aymara lands on the high plateau south of Lake Titicaca.'],
+  ['PCJ', 'Pacajes', 2, '', 'the altiplano, round La Paz', 'Aymara lands on the high plateau south of Lake Titicaca.'],
   ['CHR', 'Charcas', 1, '', 'Chuquisaca, Bolivia', 'A southern province, rich later from Potosí\'s silver.'],
   ['CCB', 'Cochabamba', 1, 'Incallajta', 'Cochabamba, Bolivia'],
   ['LPZ', 'Chuquiago', 1, '', 'La Paz valley, Bolivia', 'A gold-bearing valley, later the site of La Paz.'],
@@ -61,8 +61,8 @@ export const provinces = [
   ['CND', 'Condesuyos', 1, '', 'Arequipa highlands, Peru', 'Highlands of Cuntisuyu, the south-western quarter of the empire.'],
   ['ARQ', 'Arequipa', 1, '', 'Arequipa, Peru', 'Valleys below the volcano Misti.'],
   ['CLC', 'Colcha', 1, '', 'the Colca valley, Peru', 'A deep canyon lined with terraces.'],
-  ['ARC', 'Arica and Tarapacá', 1, '', 'the far south coast', 'Desert valleys and guano islands on the far south coast.'],
-  ['AYM', 'Aymaraes', 3, '', 'Apurímac, Peru', 'Highland valleys of Apurímac.'],
+  ['ARC', 'Arica and Tarapacá', 2, '', 'the far south coast', 'Desert valleys and guano islands on the far south coast.'],
+  ['AYM', 'Aymaraes', 2, '', 'Apurímac, Peru', 'Highland valleys of Apurímac.'],
 ];
 
 export const borders = pairs(`
@@ -77,8 +77,8 @@ export const borders = pairs(`
 `);
 
 export const links = [
-  ['$QNN', 'The Qhapaq Ñan (highland road)', 1, ['QIT', 'TMP', 'CJM', 'HNU', 'PUM', 'JAU', 'VLC', 'CUZ', 'QLL', 'PCJ', 'CHR', 'TCM']],
-  ['$CST', 'The coast road', 1, ['TMB', 'LMB', 'CHM', 'PCM', 'CNH', 'NZC', 'ARQ', 'ARC', 'ATC', 'DGT', 'CLE']],
+  ['$QNN', 'The Qhapaq Ñan (highland road)', 2, ['QIT', 'TMP', 'CJM', 'HNU', 'PUM', 'JAU', 'VLC', 'CUZ', 'QLL', 'PCJ', 'CHR', 'TCM']],
+  ['$CST', 'The coast road', 2, ['TMB', 'LMB', 'CHM', 'PCM', 'CNH', 'NZC', 'ARQ', 'ARC', 'ATC', 'DGT', 'CLE']],
   ['$TTC', 'Lake Titicaca', 1, ['QLL', 'LUP', 'TWK', 'PCJ']],
-  ['$PAC', 'The Pacific balsa route', 1, ['PNA', 'TMB', 'CHM', 'PCM', 'CNH']],
+  ['$PAC', 'The Pacific balsa route', 2, ['PNA', 'TMB', 'CHM', 'PCM', 'CNH']],
 ];

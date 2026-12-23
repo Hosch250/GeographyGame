@@ -1,74 +1,107 @@
-// Gives an empire deck's provinces the copies that make it play like a continent, then writes its C# deck.
-//   node balance.mjs greece431 [byz1025 ...] [--games 2000] [--seed 11] [--dry-run]
+// Gives an empire deck's tiles the copies that make it play like a continent, then writes its C# deck.
+//   node balance.mjs greece431 [byz1025 ...] [--games 2000] [--coarse 300] [--seed 11] [--no-swap] [--level L]
+//                    [--window -1,0,1] [--dry-run]
 //
-// The measure is the continents' own (../continent.mjs, ../simulate.mjs with 5 days and no full days): mean + 1 SD
-// of reshuffles before a win with 4 players. Today's continents sit at 1.0-1.6, with South America and Oceania, the
-// smallest, up to 5. An empire with few provinces and one copy each leaves a 10-place route scarce, so games stall.
+// As ../retune.mjs: a quick pass (--coarse 150 --games 500 --no-swap --dry-run) finds the level, then --level L skips
+// the coarse search and plays --window levels around it at full length. Run several decks at once as separate
+// processes; one process plays one deck at a time.
 //
-// The targets are the city decks' (../retune.mjs): a mean of 0.75 reshuffles, mean + 1 SD near 1.6, under 0.5% of
-// games stalled. Provinces are ranked by how many neighbours they have. Level k > 0 gives the top k one more copy (then
-// a second more, up to 3), level k < 0 takes the bottom |k| down one (not below 1); seas and rivers keep theirs. The
-// level is binary-searched on the mean and stalls, its neighbours played at full length, and the closest one's copies
-// go into the module's province rows; then export-cs.mjs runs.
+// The measure is the continents' own (../continent.mjs, ../simulate.mjs with 5 days and no full days), and the targets
+// the city decks' (../retune.mjs): a mean of 0.75 reshuffles before a win with 4 players, mean + 1 SD near 1.6, under
+// 0.5% of games stalled.
+//
+// As the continents and the country retune (design/country-deck-retune.md): no tile has more than MAX (2) copies,
+// seas and rivers included, and second copies are at most a third of the deck's cards. Every tile starts at one copy; tiles are ranked by their links (../autotune.mjs rank), and
+// level k gives the top k a second copy. The level is binary-searched on the mean and stalls, its neighbours played at
+// full length, then a second copy moves from a hub to a poorly linked tile where that helps. A deck that misses the
+// target at the top level is short of places: give it more provinces (or, for a history deck that can't have them,
+// accept it off target). The copies go into the module's rows; then export-cs.mjs runs.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { rank } from '../autotune.mjs';
 import { createSimulator } from '../simulate.mjs';
 import { makeEmpire } from './empirelib.mjs';
 import { exportEmpire } from './export-cs.mjs';
 import { score, TARGET } from '../retune.mjs';
 
-const MAX = 3;
+export const MAX = 2;
+/** The most tiles of a deck of n that may have a second copy: extra copies at most a third of the deck's cards. */
+export const multiCap = (n) => Math.floor(n / 2);
+// DeckTests.DeckIsBigEnoughForFourPlayers: a full hand each, a tile on each discard pile, and a few to draw
+const FLOOR = 4 * 10 + 3 + 6;
 
-export async function balanceEmpire(name, { games = 2000, coarse = 300, seed = 11, log = console.log } = {}) {
+export async function balanceEmpire(name, { games = 2000, coarse = 300, seed = 11, swap = true, level: given, window = [-2, -1, 0, 1, 2], log = console.log } = {}) {
   const file = fileURLToPath(new URL(`./${name}.mjs`, import.meta.url));
-  const mod = await import(pathToFileURL(file).href);
+  const mod = await import(`${pathToFileURL(file).href}?t=${Date.now()}`);
   const base = makeEmpire(mod);
-  const own = new Map(base.map((t) => [t.code, t.count]));
-  const provinces = new Set(mod.provinces.map(([code]) => code));
-  const ranked = base.filter((t) => provinces.has(t.code)).sort((a, b) => b.borders.size - a.borders.size || a.code.localeCompare(b.code));
-  const n = ranked.length;
+  const ladder = rank(base.map((t) => ({ ...t, count: 1 })));
+  const n = ladder.length;
+  const top = multiCap(n);
 
-  // level k > 0: the top k provinces one copy more (then a second, up to MAX); k < 0: the bottom |k| one fewer (not below 1)
-  const countsAt = (level) => {
-    const counts = Object.fromEntries(own);
-    ranked.forEach((t, i) => {
-      let c = own.get(t.code);
-      if (level > i) c += Math.ceil((level - i) / n);
-      if (level < 0 && i >= n + level) c -= 1;
-      counts[t.code] = Math.max(1, Math.min(MAX, c));
-    });
-    return counts;
-  };
-  const buildDeck = (counts) => base.map((t) => ({ ...t, size: 0.5, count: counts?.[t.code] ?? t.count, borders: new Set(t.borders) }));
+  // level k: the top k tiles have a second copy, the rest one
+  const countsAt = (level) => Object.fromEntries(ladder.map((t, i) => [t.code, i < level ? 2 : 1]));
+  const size = (counts) => Object.values(counts).reduce((a, c) => a + c, 0);
+  const buildDeck = (counts) => base.map((t) => ({ ...t, size: 0.5, count: counts?.[t.code] ?? 1, borders: new Set(t.borders) }));
   const quick = createSimulator({ buildDeck, days: 5, games: coarse, seed });
   const sim = createSimulator({ buildDeck, days: 5, games, seed });
   const rate = (s) => s.stalled / s.games;
-  const tooHard = (s) => rate(s) >= TARGET.stall || s.mean > TARGET.mean;
+  const tooHard = (s) => !s || rate(s) >= TARGET.stall || s.mean > TARGET.mean;
   const fmt = (s) => `mean ${s.mean.toFixed(2)}, mean+sd ${s.meanPlusSd.toFixed(2)}, stalled ${s.stalled}/${s.games}, deck ${s.total}`;
+  const play = (stats, counts) => (size(counts) < FLOOR ? null : stats.stats(0, counts));
 
-  const tried = new Map();
-  const at = (level) => tried.get(level) ?? tried.set(level, quick.stats(0, countsAt(level))).get(level);
-  const top = Math.max(0, ...ranked.map((t) => (MAX - own.get(t.code)) * n));
-  let lo = -n, hi = top;
-  while (lo <= hi) {
-    const mid = Math.floor((lo + hi) / 2);
-    if (tooHard(at(mid))) lo = mid + 1;
-    else hi = mid - 1;
+  let start = given;
+  if (start === undefined) {
+    const tried = new Map();
+    const at = (level) => tried.get(level) ?? tried.set(level, play(quick, countsAt(level))).get(level);
+    let lo = 0, hi = top;
+    while (lo <= hi) {
+      const mid = Math.floor((lo + hi) / 2);
+      if (tooHard(at(mid))) lo = mid + 1;
+      else hi = mid - 1;
+    }
+    start = [...tried].filter(([, s]) => s).sort((a, b) => score(a[1]) - score(b[1]))[0]?.[0] ?? top;
   }
-  const start = [...tried].sort((a, b) => score(a[1]) - score(b[1]))[0][0];
   let best = null;
-  for (const d of [-2, -1, 0, 1, 2]) {
+  for (const d of window) {
     const level = start + d;
-    if (level < -n || level > top) continue;
-    const s = sim.stats(0, countsAt(level));
+    if (level < 0 || level > top) continue;
+    const counts = countsAt(level);
+    const s = play(sim, counts);
+    if (!s) continue;
     log(`  ${name} level ${level}: ${fmt(s)}`);
-    if (!best || score(s) < score(best.s)) best = { level, s };
+    if (!best || score(s) < score(best.s)) best = { level, counts, s };
   }
-  const { s, level } = best;
-  const counts = countsAt(level);
+  if (!best) {
+    const most = size(countsAt(top));
+    log(`  ${name}: ${n} tiles make at most ${most} cards, under the ${FLOOR} four players need`);
+    return { file, ok: false, short: FLOOR - most, n, top };
+  }
+
+  // Swaps: a second copy moves from a hub to a poorly linked tile (fewer stalls, a harder deck), same size.
+  for (let pass = 0; swap && pass < 8 && score(best.s) > 0.1; pass++) {
+    const low = [...ladder].reverse().filter((t) => best.counts[t.code] < MAX).slice(0, 8);
+    const high = ladder.filter((t) => best.counts[t.code] > 1).slice(0, 8);
+    let moved = false;
+    for (const a of low) {
+      for (const b of high) {
+        const counts = { ...best.counts, [a.code]: 2, [b.code]: 1 };
+        const s = sim.stats(0, counts);
+        if (score(s) < score(best.s)) {
+          log(`  ${a.code} +1, ${b.code} -1: ${fmt(s)}`);
+          best = { counts, s, level: `${best.level}+${a.code}-${b.code}` };
+          moved = true;
+          break;
+        }
+      }
+      if (moved) break;
+    }
+    if (!moved) break;
+  }
+  const { s, level, counts } = best;
   const ok = rate(s) < TARGET.stall && Math.abs(s.mean - TARGET.mean) <= 0.15;
-  const summary = `mean + 1 SD of reshuffles before a win is ${s.meanPlusSd.toFixed(1)} (mean ${s.mean.toFixed(2)}), ${s.stalled} of ${s.games} stalled (continent measure: 5 days, no full days, seed ${seed}, 4 players)`;
-  return { file, counts, summary, ok, level, s };
+  const multi = Object.values(counts).filter((c) => c > 1).length;
+  const summary = `mean + 1 SD of reshuffles before a win is ${s.meanPlusSd.toFixed(1)} (mean ${s.mean.toFixed(2)}), ${s.stalled} of ${s.games} stalled (continent measure: 5 days, no full days, seed ${seed}, 4 players); ${multi} of ${n} tiles have 2 copies`;
+  return { file, counts, summary, ok, level, s, n, top, multi };
 }
 
 /** Writes the copies into the province rows ([code, name, copies, ...]) and the summary into meta. */
@@ -91,9 +124,15 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   }
   for (const name of args._) {
     const r = await balanceEmpire(name, {
-      games: Number(args.games ?? 2000), seed: Number(args.seed ?? 11),
+      games: Number(args.games ?? 2000), coarse: Number(args.coarse ?? 300), seed: Number(args.seed ?? 11), swap: !args['no-swap'],
+      level: args.level !== undefined ? Number(args.level) : undefined,
+      window: args.window ? String(args.window).split(',').map(Number) : undefined,
     });
-    console.log(`${name}: level ${r.level}${r.ok ? '' : ' (target not reached)'}: ${r.summary}`);
+    if (!r.counts) {
+      console.log(`${name}: TOO FEW PLACES: ${r.short} cards short with ${r.n} tiles`);
+      continue;
+    }
+    console.log(`${name}: level ${r.level} of ${r.top}${r.ok ? '' : ' (OFF TARGET)'}: ${r.summary}`);
     if (args['dry-run']) continue;
     saveEmpire(r.file, r.counts, r.summary);
     await exportEmpire(name);

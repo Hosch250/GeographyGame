@@ -6,7 +6,7 @@
 // Write the C# with: node export-cs.mjs usa1861
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'UnitedStates1861Deck', title: 'The United States in 1861', year: 1861, tileSet: 'UnitedStates1861', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'UnitedStates1861Deck', title: 'The United States in 1861', year: 1861, tileSet: 'UnitedStates1861', summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.79), 1 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 5 of 51 tiles have 2 copies' };
 
 // [code, name, copies, capital, today]
 export const provinces = [
@@ -16,12 +16,12 @@ export const provinces = [
   ['MA', 'Massachusetts', 1, 'Boston', 'Massachusetts'],
   ['RI', 'Rhode Island', 1, 'Providence and Newport', 'Rhode Island'],
   ['CT', 'Connecticut', 1, 'Hartford and New Haven', 'Connecticut'],
-  ['NY', 'New York', 2, 'Albany', 'New York'],
+  ['NY', 'New York', 1, 'Albany', 'New York'],
   ['NJ', 'New Jersey', 1, 'Trenton', 'New Jersey'],
-  ['PA', 'Pennsylvania', 2, 'Harrisburg', 'Pennsylvania'],
+  ['PA', 'Pennsylvania', 1, 'Harrisburg', 'Pennsylvania'],
   ['DE', 'Delaware', 1, 'Dover', 'Delaware'],
   ['MD', 'Maryland', 1, 'Annapolis', 'Maryland'],
-  ['VA', 'Virginia', 2, 'Richmond', 'Virginia and West Virginia'],
+  ['VA', 'Virginia', 1, 'Richmond', 'Virginia and West Virginia'],
   ['NC', 'North Carolina', 1, 'Raleigh', 'North Carolina'],
   ['SC', 'South Carolina', 1, 'Columbia', 'South Carolina'],
   ['GA', 'Georgia', 1, 'Milledgeville', 'Georgia'],
@@ -29,7 +29,7 @@ export const provinces = [
   ['AL', 'Alabama', 1, 'Montgomery', 'Alabama'],
   ['MS', 'Mississippi', 1, 'Jackson', 'Mississippi'],
   ['LA', 'Louisiana', 1, 'Baton Rouge', 'Louisiana'],
-  ['TX', 'Texas', 2, 'Austin', 'Texas'],
+  ['TX', 'Texas', 1, 'Austin', 'Texas'],
   ['AR', 'Arkansas', 1, 'Little Rock', 'Arkansas'],
   ['TN', 'Tennessee', 2, 'Nashville', 'Tennessee'],
   ['KY', 'Kentucky', 1, 'Frankfort', 'Kentucky'],
@@ -45,7 +45,7 @@ export const provinces = [
   ['CA', 'California', 1, 'Sacramento', 'California'],
   ['OR', 'Oregon', 1, 'Salem', 'Oregon'],
   ['WAT', 'Washington Territory', 1, 'Olympia', 'Washington, Idaho and western Montana and Wyoming'],
-  ['NET', 'Nebraska Territory', 1, 'Omaha', 'Nebraska and most of Wyoming'],
+  ['NET', 'Nebraska Territory', 2, 'Omaha', 'Nebraska and most of Wyoming'],
   ['DKT', 'Dakota Territory', 1, 'Yankton', 'the Dakotas and eastern Montana'],
   ['COT', 'Colorado Territory', 1, 'Colorado City', 'Colorado'],
   ['NVT', 'Nevada Territory', 1, 'Carson City', 'western Nevada'],
@@ -64,9 +64,9 @@ export const borders = pairs(`
 
 // [code, name, copies, provinces on it]
 export const links = [
-  ['$ATL', 'The Atlantic coast', 1, ['ME', 'NH', 'MA', 'RI', 'CT', 'NY', 'NJ', 'DE', 'MD', 'VA', 'NC', 'SC', 'GA', 'FL']],
+  ['$ATL', 'The Atlantic coast', 2, ['ME', 'NH', 'MA', 'RI', 'CT', 'NY', 'NJ', 'DE', 'MD', 'VA', 'NC', 'SC', 'GA', 'FL']],
   ['$GUL', 'The Gulf of Mexico', 1, ['FL', 'AL', 'MS', 'LA', 'TX']],
-  ['$MIS', 'The Mississippi', 1, ['MN', 'WI', 'IA', 'IL', 'MO', 'KY', 'TN', 'AR', 'MS', 'LA']],
+  ['$MIS', 'The Mississippi', 2, ['MN', 'WI', 'IA', 'IL', 'MO', 'KY', 'TN', 'AR', 'MS', 'LA']],
   ['$OHR', 'The Ohio River', 1, ['PA', 'VA', 'OH', 'KY', 'IN', 'IL']],
   ['$GLK', 'The Great Lakes', 1, ['NY', 'PA', 'OH', 'MI', 'IN', 'IL', 'WI', 'MN']],
   ['$PAC', 'The Pacific coast', 1, ['CA', 'OR', 'WAT']],

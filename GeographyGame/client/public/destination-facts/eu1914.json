@@ -6,7 +6,25 @@
       "name": "United Kingdom",
       "icon": "",
       "blurb": "Capital: London.",
-      "today": "The United Kingdom and Ireland"
+      "today": "Great Britain"
+    },
+    "ERN": {
+      "name": "Ireland",
+      "icon": "",
+      "blurb": "Capital: Dublin. Part of the United Kingdom. Home Rule passed in September 1914, then was put off for the war.",
+      "today": "Ireland and Northern Ireland"
+    },
+    "ICL": {
+      "name": "Iceland",
+      "icon": "",
+      "blurb": "Capital: Reykjavík. Ruled from Copenhagen, with home rule since 1904.",
+      "today": "Iceland"
+    },
+    "GBT": {
+      "name": "Gibraltar",
+      "icon": "",
+      "blurb": "Capital: Gibraltar. A British fortress at the mouth of the Mediterranean.",
+      "today": "Gibraltar"
     },
     "FRC": {
       "name": "France",
@@ -72,19 +90,49 @@
       "name": "German Empire",
       "icon": "",
       "blurb": "Capital: Berlin.",
-      "today": "Germany, western Poland, Alsace-Lorraine and Kaliningrad"
+      "today": "Germany, western Poland and Kaliningrad"
+    },
+    "BAV": {
+      "name": "Kingdom of Bavaria",
+      "icon": "",
+      "blurb": "Capital: Munich. A kingdom inside the German Empire, with its own king and, in peacetime, its own army.",
+      "today": "Bavaria and the Palatinate, Germany"
+    },
+    "ALS": {
+      "name": "Alsace-Lorraine",
+      "icon": "",
+      "blurb": "Capital: Strasbourg. Taken from France in 1871 and ruled from Berlin as an imperial territory.",
+      "today": "Alsace and Moselle, France"
     },
     "OST": {
-      "name": "Austria (Cisleithania)",
+      "name": "Austria",
       "icon": "",
       "blurb": "Capital: Vienna.",
-      "today": "Austria, Czechia, southern Poland, western Ukraine, Slovenia and Dalmatia"
+      "today": "Austria, Slovenia, Istria and Dalmatia"
+    },
+    "BHM": {
+      "name": "The Bohemian lands",
+      "icon": "",
+      "blurb": "Capital: Prague. Bohemia, Moravia and Silesia: Austrian crown lands, and the industrial heart of the empire.",
+      "today": "Czechia"
+    },
+    "GAL": {
+      "name": "Galicia and Bukovina",
+      "icon": "",
+      "blurb": "Capital: Lemberg. Austria's frontier with Russia, where the first great battles in the east were fought in 1914.",
+      "today": "Southern Poland and western Ukraine"
     },
     "HNG": {
-      "name": "Hungary (Transleithania)",
+      "name": "Hungary",
       "icon": "",
       "blurb": "Capital: Budapest.",
-      "today": "Hungary, Slovakia, Transylvania and Croatia"
+      "today": "Hungary, Slovakia, Transylvania and Vojvodina"
+    },
+    "CRT": {
+      "name": "Croatia-Slavonia",
+      "icon": "",
+      "blurb": "Capital: Zagreb. A kingdom under the Hungarian crown, with its own diet.",
+      "today": "Croatia"
     },
     "BSN": {
       "name": "Bosnia and Herzegovina",
@@ -97,6 +145,12 @@
       "icon": "",
       "blurb": "Capital: Rome.",
       "today": "Italy"
+    },
+    "MLA": {
+      "name": "Malta",
+      "icon": "",
+      "blurb": "Capital: Valletta. A British colony and the Royal Navy's Mediterranean base.",
+      "today": "Malta"
     },
     "SMA": {
       "name": "San Marino",
@@ -132,7 +186,13 @@
       "name": "Russian Empire",
       "icon": "",
       "blurb": "Capital: St Petersburg.",
-      "today": "Russia, the Baltic states, Belarus, Ukraine and Moldova"
+      "today": "Russia, Lithuania, Belarus, Ukraine and Moldova"
+    },
+    "BLT": {
+      "name": "The Baltic governorates",
+      "icon": "",
+      "blurb": "Capital: Riga. Estland, Livland and Courland: Russian provinces whose landowners were mostly Baltic Germans.",
+      "today": "Estonia and Latvia"
     },
     "CPL": {
       "name": "Congress Poland",
@@ -185,7 +245,7 @@
     "$ATL": {
       "name": "Atlantic Ocean",
       "icon": "",
-      "blurb": "Links 5 places."
+      "blurb": "Links 8 places."
     },
     "$NSE": {
       "name": "North Sea",
@@ -195,17 +255,17 @@
     "$BAL": {
       "name": "Baltic Sea",
       "icon": "",
-      "blurb": "Links 5 places."
+      "blurb": "Links 6 places."
     },
     "$MED": {
       "name": "Mediterranean Sea",
       "icon": "",
-      "blurb": "Links 6 places."
+      "blurb": "Links 8 places."
     },
     "$ADR": {
       "name": "Adriatic Sea",
       "icon": "",
-      "blurb": "Links 4 places."
+      "blurb": "Links 5 places."
     },
     "$BLK": {
       "name": "Black Sea",
@@ -215,12 +275,12 @@
     "$DAN": {
       "name": "Danube",
       "icon": "",
-      "blurb": "Links 6 places."
+      "blurb": "Links 7 places."
     },
     "$ORX": {
       "name": "Orient Express",
       "icon": "",
-      "blurb": "Links 7 places."
+      "blurb": "Links 9 places."
     },
     "$NRD": {
       "name": "Nord Express",

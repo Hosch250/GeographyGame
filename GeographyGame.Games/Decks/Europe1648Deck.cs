@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Europe after Westphalia (AD 1648) empire tile set: 48 provinces and 7 seas and rivers, 65 tiles in all. A history
+/// Europe after Westphalia (AD 1648) empire tile set: 48 provinces and 7 seas and rivers, 61 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -19,13 +19,13 @@ public static class Europe1648Deck
 
     private static readonly Tile[] tiles = [
         new("Atlantic Ocean", "$ATL", 1, ["ENG", "FRC", "IRE", "PTG", "SCO", "SPN"]),
-        new("North Sea", "$NSE", 1, ["DEN", "DUT", "ENG", "NRW", "SCO", "SNL", "SPO"]),
-        new("Baltic Sea", "$BAL", 1, ["BRD", "CRL", "DEN", "DPR", "MEC", "PLN", "SPO", "SWD"]),
-        new("Mediterranean Sea", "$MED", 1, ["FRC", "GEN", "NAP", "OTT", "PAP", "RAG", "SAR", "SAV", "SCL", "SPN", "TUS", "VNC"]),
+        new("North Sea", "$NSE", 2, ["DEN", "DUT", "ENG", "NRW", "SCO", "SNL", "SPO"]),
+        new("Baltic Sea", "$BAL", 2, ["BRD", "CRL", "DEN", "DPR", "MEC", "PLN", "SPO", "SWD"]),
+        new("Mediterranean Sea", "$MED", 2, ["FRC", "GEN", "NAP", "OTT", "PAP", "RAG", "SAR", "SAV", "SCL", "SPN", "TUS", "VNC"]),
         new("Black Sea", "$BLK", 1, ["CRM", "MOL", "OTT", "WAL"]),
         new("Danube", "$DAN", 1, ["ATR", "BAV", "HNG", "OTT", "WAL"]),
         new("Rhine", "$RHN", 1, ["DUT", "FRC", "PAL", "RHI", "SWB", "SWI"]),
-        new("Austria", "ATR", 2, ["$DAN", "BAV", "BOH", "HNG", "SWB", "SWI", "VNC"]),
+        new("Austria", "ATR", 1, ["$DAN", "BAV", "BOH", "HNG", "SWB", "SWI", "VNC"]),
         new("Bavaria", "BAV", 1, ["$DAN", "ATR", "BOH", "FRK", "SWB"]),
         new("Bohemia", "BOH", 1, ["ATR", "BAV", "BRD", "FRK", "HNG", "PLN", "SAX"]),
         new("Brandenburg", "BRD", 1, ["$BAL", "BOH", "BRU", "MEC", "PLN", "SAX", "SPO"]),
@@ -34,9 +34,9 @@ public static class Europe1648Deck
         new("Crimean Khanate", "CRM", 1, ["$BLK", "MOL", "MSC", "PLN"]),
         new("Denmark", "DEN", 1, ["$BAL", "$NSE", "SWD"]),
         new("Ducal Prussia", "DPR", 1, ["$BAL", "LIT", "PLN"]),
-        new("Dutch Republic", "DUT", 2, ["$NSE", "$RHN", "RHI", "SNL"]),
+        new("Dutch Republic", "DUT", 1, ["$NSE", "$RHN", "RHI", "SNL"]),
         new("Electoral Palatinate", "PAL", 1, ["$RHN", "FRC", "FRK", "LOR", "RHI", "SWB"]),
-        new("England", "ENG", 2, ["$ATL", "$NSE", "IRE", "SCO"]),
+        new("England", "ENG", 1, ["$ATL", "$NSE", "IRE", "SCO"]),
         new("France", "FRC", 2, ["$ATL", "$MED", "$RHN", "FCH", "LOR", "PAL", "SAV", "SNL", "SPN", "SWB", "SWI"]),
         new("Franche-Comté", "FCH", 1, ["FRC", "LOR", "SAV", "SWI"]),
         new("Franconia", "FRK", 1, ["BAV", "BOH", "HES", "PAL", "RHI", "SAX", "SWB"]),
@@ -61,17 +61,17 @@ public static class Europe1648Deck
         new("Saxony", "SAX", 1, ["BOH", "BRD", "BRU", "FRK", "HES"]),
         new("Scotland", "SCO", 1, ["$ATL", "$NSE", "ENG"]),
         new("Sicily", "SCL", 1, ["$MED", "NAP"]),
-        new("Spain", "SPN", 2, ["$ATL", "$MED", "FRC", "PTG"]),
+        new("Spain", "SPN", 1, ["$ATL", "$MED", "FRC", "PTG"]),
         new("Spanish Netherlands", "SNL", 1, ["$NSE", "DUT", "FRC", "LOR", "RHI"]),
         new("Swabia", "SWB", 1, ["$RHN", "ATR", "BAV", "FRC", "FRK", "PAL", "SWI"]),
-        new("Sweden", "SWD", 2, ["$BAL", "CRL", "DEN", "LIT", "MSC", "NRW"]),
+        new("Sweden", "SWD", 1, ["$BAL", "CRL", "DEN", "LIT", "MSC", "NRW"]),
         new("Swedish Pomerania", "SPO", 1, ["$BAL", "$NSE", "BRD", "BRU", "MEC"]),
         new("Swiss Confederacy", "SWI", 1, ["$RHN", "ATR", "FCH", "FRC", "MIL", "SAV", "SWB"]),
         new("The Rhine electorates", "RHI", 1, ["$RHN", "DUT", "FRK", "HES", "LOR", "PAL", "SNL"]),
         new("Transylvania", "TRA", 1, ["HNG", "MOL", "OTT", "WAL"]),
-        new("Tsardom of Russia", "MSC", 2, ["CRM", "LIT", "PLN", "SWD"]),
+        new("Tsardom of Russia", "MSC", 1, ["CRM", "LIT", "PLN", "SWD"]),
         new("Tuscany", "TUS", 1, ["$MED", "GEN", "PAP"]),
-        new("Venice", "VNC", 2, ["$MED", "ATR", "HNG", "MIL", "OTT", "PAP"]),
+        new("Venice", "VNC", 1, ["$MED", "ATR", "HNG", "MIL", "OTT", "PAP"]),
         new("Wallachia", "WAL", 1, ["$BLK", "$DAN", "MOL", "OTT", "TRA"])
     ];
 

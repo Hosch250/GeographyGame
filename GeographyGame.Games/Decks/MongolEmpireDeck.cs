@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Mongol Empire (AD 1279) empire tile set: 48 provinces and 6 seas and rivers, 62 tiles in all. A history
+/// The Mongol Empire (AD 1279) empire tile set: 48 provinces and 6 seas and rivers, 63 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,13 +18,13 @@ public static class MongolEmpireDeck
     public const int Year = 1279;
 
     private static readonly Tile[] tiles = [
-        new("The Yam relay road", "$YAM", 1, ["ALM", "AZB", "KHR", "KRK", "MWN", "SHD", "SRY", "ZHL"]),
-        new("The Silk Road", "$SLK", 1, ["FRG", "GNS", "KHR", "KSH", "MWN", "UYG"]),
+        new("The Yam relay road", "$YAM", 2, ["ALM", "AZB", "KHR", "KRK", "MWN", "SHD", "SRY", "ZHL"]),
+        new("The Silk Road", "$SLK", 2, ["FRG", "GNS", "KHR", "KSH", "MWN", "UYG"]),
         new("Caspian Sea", "$CAS", 1, ["AZB", "DRB", "KHZ", "MZN", "SRY"]),
         new("Black Sea", "$BLS", 1, ["CRM", "DSK", "GRG", "RUM"]),
         new("The Volga", "$VLG", 1, ["BLG", "NVG", "SRY", "VLD"]),
         new("The Grand Canal", "$GCN", 1, ["HNN", "JZH", "ZHL"]),
-        new("Almaliq", "ALM", 1, ["$YAM", "ALT", "KSH", "UYG", "WHH", "ZTS"]),
+        new("Almaliq", "ALM", 2, ["$YAM", "ALT", "KSH", "UYG", "WHH", "ZTS"]),
         new("Altai", "ALT", 1, ["ALM", "GNS", "KRK", "SBR", "TVA", "UYG"]),
         new("Azerbaijan", "AZB", 2, ["$CAS", "$YAM", "ARN", "DRB", "GRG", "IRA", "IRJ", "MZN"]),
         new("Balkh", "BLK", 1, ["KHR", "MWN"]),
@@ -33,7 +33,7 @@ public static class MongolEmpireDeck
         new("Diyar Bakr", "DYB", 1, ["ARN", "IRA", "RUM"]),
         new("Fars", "FRS", 1, ["IRJ", "KRN"]),
         new("Ferghana", "FRG", 1, ["$SLK", "KSH", "MWN", "ZTS"]),
-        new("Gansu", "GNS", 1, ["$SLK", "ALT", "KRK", "SCN", "SXI", "TBT", "UYG"]),
+        new("Gansu", "GNS", 2, ["$SLK", "ALT", "KRK", "SCN", "SXI", "TBT", "UYG"]),
         new("Georgia", "GRG", 1, ["$BLS", "ARN", "AZB", "DRB"]),
         new("Goryeo", "GRY", 1, ["LYG"]),
         new("Greater Armenia", "ARN", 1, ["AZB", "DYB", "GRG", "RUM"]),
@@ -42,7 +42,7 @@ public static class MongolEmpireDeck
         new("Iraq-i Ajam", "IRJ", 1, ["AZB", "FRS", "IRA", "KHR", "MZN"]),
         new("Iraq-i Arab", "IRA", 1, ["AZB", "DYB", "IRJ"]),
         new("Jiangxi", "JXI", 1, ["HGG", "JZH"]),
-        new("Jiangzhe", "JZH", 2, ["$GCN", "HGG", "HNN", "JXI"]),
+        new("Jiangzhe", "JZH", 1, ["$GCN", "HGG", "HNN", "JXI"]),
         new("Kashgaria", "KSH", 1, ["$SLK", "ALM", "FRG", "TBT", "UYG"]),
         new("Kerman", "KRN", 1, ["FRS", "KHR"]),
         new("Khentii", "KNT", 1, ["BKL", "KRK", "LYG", "SHD"]),
@@ -51,7 +51,7 @@ public static class MongolEmpireDeck
         new("Kiev", "KYV", 1, ["DSK", "RYZ", "VLD"]),
         new("Lake Baikal", "BKL", 1, ["KNT", "KRK", "TVA"]),
         new("Liaoyang", "LYG", 1, ["GRY", "KNT", "SHD", "ZHL"]),
-        new("Lower Volga", "SRY", 3, ["$CAS", "$VLG", "$YAM", "BLG", "DRB", "DSK", "KHZ", "RYZ", "WHH"]),
+        new("Lower Volga", "SRY", 2, ["$CAS", "$VLG", "$YAM", "BLG", "DRB", "DSK", "KHZ", "RYZ", "WHH"]),
         new("Mawarannahr", "MWN", 2, ["$SLK", "$YAM", "BLK", "FRG", "KHR", "KHZ", "ZTS"]),
         new("Mazandaran", "MZN", 1, ["$CAS", "AZB", "IRJ", "KHR"]),
         new("Novgorod", "NVG", 1, ["$VLG", "VLD"]),
@@ -71,7 +71,7 @@ public static class MongolEmpireDeck
         new("White Horde", "WHH", 1, ["ALM", "KHZ", "SBR", "SRY", "ZTS"]),
         new("Yunnan", "YUN", 1, ["HGG", "SCN", "TBT"]),
         new("Zhetysu", "ZTS", 1, ["ALM", "FRG", "MWN", "WHH"]),
-        new("Zhongshu (the capital province)", "ZHL", 2, ["$GCN", "$YAM", "HNN", "LYG", "SHD", "SXI"])
+        new("Zhongshu (the capital province)", "ZHL", 1, ["$GCN", "$YAM", "HNN", "LYG", "SHD", "SXI"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

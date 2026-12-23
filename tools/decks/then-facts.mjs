@@ -1,6 +1,6 @@
 // Writes the Guidebook's history entries for every history deck in then.mjs (design/historical-geography.md) to
 // GeographyGame/client/public/destination-facts/<deck>.json, the file the game's guidebook sheet reads:
-//   node then-facts.mjs
+//   node then-facts.mjs [greece431 ... | empire]
 //
 // Names come from the generated C# decks, so the entries match the tiles the game deals. The text comes from:
 //   city decks:   details/<deck>.json (icon, blurb and map pin), as export-cs.mjs writes them;
@@ -78,5 +78,7 @@ async function empire(deck) {
   write(deck, meta.title, tiles);
 }
 
+// any arguments name the decks to write, by tree id or by kind (city, trail, journey, empire); none writes them all
+const only = process.argv.slice(2);
 const byKind = { city, trail, journey: trail, empire };
-for (const d of THEN) await byKind[d.kind](moduleOf(d));
+for (const d of THEN) if (!only.length || only.includes(d.id) || only.includes(d.kind)) await byKind[d.kind](moduleOf(d));

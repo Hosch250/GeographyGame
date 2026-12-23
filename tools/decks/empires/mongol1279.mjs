@@ -6,7 +6,7 @@
 // thinner on documented divisions than the others.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'MongolEmpireDeck', title: 'The Mongol Empire', year: 1279, tileSet: 'MongolEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.78), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'MongolEmpireDeck', title: 'The Mongol Empire', year: 1279, tileSet: 'MongolEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 9 of 54 tiles have 2 copies' };
 
 export const provinces = [
   // Mongolia and the Yuan
@@ -15,15 +15,15 @@ export const provinces = [
   ['ALT', 'Altai', 1, '', 'western Mongolia', 'Mountains on the western edge of the Mongol homeland.'],
   ['TVA', 'Upper Yenisei', 1, '', 'Tuva, Russia', 'Forest and steppe at the head of the Yenisei, whose forest peoples submitted in 1207.'],
   ['BKL', 'Lake Baikal', 1, '', 'Buryatia, Russia', 'Forest peoples round the lake, brought under Mongol rule by Jochi in 1207.'],
-  ['ZHL', 'Zhongshu (the capital province)', 2, 'Khanbaliq', 'Beijing, Hebei, Shanxi and Shandong'],
+  ['ZHL', 'Zhongshu (the capital province)', 1, 'Khanbaliq', 'Beijing, Hebei, Shanxi and Shandong'],
   ['SHD', 'Shangdu', 1, 'Xanadu', 'Inner Mongolia'],
   ['LYG', 'Liaoyang', 1, 'Liaoyang', 'Manchuria'],
   ['HNN', 'Henan Jiangbei', 1, 'Bianliang', 'Henan, Anhui and Hubei'],
   ['SXI', 'Shaanxi', 1, 'Fengyuan', 'Shaanxi'],
-  ['GNS', 'Gansu', 1, 'Ganzhou', 'Gansu and Ningxia'],
+  ['GNS', 'Gansu', 2, 'Ganzhou', 'Gansu and Ningxia'],
   ['SCN', 'Sichuan', 1, 'Chengdu', 'Sichuan'],
   ['YUN', 'Yunnan', 1, 'Zhongqing', 'Yunnan'],
-  ['JZH', 'Jiangzhe', 2, 'Hangzhou', 'Jiangsu, Zhejiang and Fujian'],
+  ['JZH', 'Jiangzhe', 1, 'Hangzhou', 'Jiangsu, Zhejiang and Fujian'],
   ['JXI', 'Jiangxi', 1, 'Longxing', 'Jiangxi and Guangdong'],
   ['HGG', 'Huguang', 1, 'Wuchang', 'Hunan, Hubei and Guangxi'],
   ['TBT', 'Tibet', 1, 'Sakya', 'Tibet, ruled through the Sakya lamas'],
@@ -31,14 +31,14 @@ export const provinces = [
   // The Chagatai Khanate
   ['UYG', 'Uighuristan', 1, 'Qocho', 'Turpan, Xinjiang'],
   ['KSH', 'Kashgaria', 1, 'Kashgar', 'western Xinjiang'],
-  ['ALM', 'Almaliq', 1, 'Almaliq', 'the Ili valley, Xinjiang and Kazakhstan'],
+  ['ALM', 'Almaliq', 2, 'Almaliq', 'the Ili valley, Xinjiang and Kazakhstan'],
   ['ZTS', 'Zhetysu', 1, 'Balasagun', 'Kyrgyzstan and south-eastern Kazakhstan'],
   ['MWN', 'Mawarannahr', 2, 'Samarkand and Bukhara', 'Uzbekistan and Tajikistan'],
   ['FRG', 'Ferghana', 1, 'Andijan', 'the Ferghana valley'],
   ['BLK', 'Balkh', 1, 'Balkh', 'northern Afghanistan'],
   // The Ilkhanate
   ['KHR', 'Khurasan', 2, 'Nishapur and Herat', 'north-eastern Iran and western Afghanistan'],
-  ['AZB', 'Azerbaijan', 3, 'Tabriz and Maragheh', 'north-western Iran'],
+  ['AZB', 'Azerbaijan', 2, 'Tabriz and Maragheh', 'north-western Iran'],
   ['IRJ', 'Iraq-i Ajam', 1, 'Isfahan', 'central Iran'],
   ['IRA', 'Iraq-i Arab', 1, 'Baghdad', 'Iraq'],
   ['FRS', 'Fars', 1, 'Shiraz', 'Fars, Iran'],
@@ -49,7 +49,7 @@ export const provinces = [
   ['ARN', 'Greater Armenia', 1, 'Ani', 'Armenia and eastern Turkey'],
   ['MZN', 'Mazandaran', 1, 'Amol', 'northern Iran'],
   // The Golden Horde
-  ['SRY', 'Lower Volga', 3, 'Sarai', 'Astrakhan and Volgograd, Russia'],
+  ['SRY', 'Lower Volga', 2, 'Sarai', 'Astrakhan and Volgograd, Russia'],
   ['BLG', 'Volga Bulgaria', 1, 'Bolghar', 'Tatarstan, Russia'],
   ['CRM', 'Crimea', 1, 'Solkhat', 'Crimea'],
   ['DSK', 'Pontic steppe', 1, '', 'southern Ukraine', 'Grazing lands of the Golden Horde, the Mongols of the west.'],
@@ -75,8 +75,8 @@ export const borders = pairs(`
 `);
 
 export const links = [
-  ['$YAM', 'The Yam relay road', 1, ['ZHL', 'SHD', 'KRK', 'ALM', 'MWN', 'KHR', 'AZB', 'SRY']],
-  ['$SLK', 'The Silk Road', 1, ['GNS', 'UYG', 'KSH', 'FRG', 'MWN', 'KHR']],
+  ['$YAM', 'The Yam relay road', 2, ['ZHL', 'SHD', 'KRK', 'ALM', 'MWN', 'KHR', 'AZB', 'SRY']],
+  ['$SLK', 'The Silk Road', 2, ['GNS', 'UYG', 'KSH', 'FRG', 'MWN', 'KHR']],
   ['$CAS', 'Caspian Sea', 1, ['SRY', 'KHZ', 'MZN', 'AZB', 'DRB']],
   ['$BLS', 'Black Sea', 1, ['CRM', 'DSK', 'RUM', 'GRG']],
   ['$VLG', 'The Volga', 1, ['NVG', 'VLD', 'BLG', 'SRY']],

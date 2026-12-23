@@ -8,6 +8,18 @@
       "blurb": "Capital: Persepolis and Pasargadae.",
       "today": "Fars, Iran"
     },
+    "CRM": {
+      "name": "Carmania",
+      "icon": "",
+      "blurb": "The land east of Persis; Darius had its timber brought to Susa for his palace.",
+      "today": "Kerman, Iran"
+    },
+    "SAG": {
+      "name": "Sagartia",
+      "icon": "",
+      "blurb": "Its horsemen fought with lassos of plaited leather, Herodotus says.",
+      "today": "The central Iranian plateau"
+    },
     "ELM": {
       "name": "Elam",
       "icon": "",
@@ -31,6 +43,12 @@
       "icon": "",
       "blurb": "Capital: Damascus.",
       "today": "Lebanon, Israel, Palestine and western Syria"
+    },
+    "KYP": {
+      "name": "Cyprus",
+      "icon": "",
+      "blurb": "Capital: Salamis.",
+      "today": "Cyprus"
     },
     "ARB": {
       "name": "Arabia",
@@ -68,6 +86,18 @@
       "blurb": "Capital: Mazaca.",
       "today": "Central Turkey"
     },
+    "PAP": {
+      "name": "Paphlagonia",
+      "icon": "",
+      "blurb": "Herodotus counts its people with the Phrygians in the third tax district.",
+      "today": "The Black Sea coast of north-central Turkey"
+    },
+    "CLC": {
+      "name": "Colchis",
+      "icon": "",
+      "blurb": "The Colchians sent a hundred boys and a hundred girls every four years, Herodotus says.",
+      "today": "Western Georgia"
+    },
     "ARN": {
       "name": "Armenia (Armina)",
       "icon": "",
@@ -90,7 +120,19 @@
       "name": "Ionia (Yauna)",
       "icon": "",
       "blurb": "Capital: Miletus.",
-      "today": "The Aegean coast of Turkey"
+      "today": "The Aegean coast round İzmir, Turkey"
+    },
+    "KRA": {
+      "name": "Caria (Karka)",
+      "icon": "",
+      "blurb": "Capital: Mylasa.",
+      "today": "The Bodrum peninsula and its hinterland, Turkey"
+    },
+    "LYC": {
+      "name": "Lycia",
+      "icon": "",
+      "blurb": "Capital: Xanthos.",
+      "today": "The Teke peninsula, south-western Turkey"
     },
     "PHR": {
       "name": "Hellespontine Phrygia",
@@ -103,6 +145,12 @@
       "icon": "",
       "blurb": "Persia's foothold in Europe, won by Darius around 513 BC.",
       "today": "Thrace"
+    },
+    "MRG": {
+      "name": "Margiana",
+      "icon": "",
+      "blurb": "Capital: Merv.",
+      "today": "Mary, Turkmenistan"
     },
     "PTH": {
       "name": "Parthia",
@@ -190,12 +238,12 @@
     "$PGF": {
       "name": "The Persian Gulf",
       "icon": "",
-      "blurb": "Links 5 places."
+      "blurb": "Links 6 places."
     },
     "$MED": {
       "name": "The Mediterranean",
       "icon": "",
-      "blurb": "Links 7 places."
+      "blurb": "Links 9 places."
     },
     "$CNL": {
       "name": "Darius's canal to the Red Sea",
@@ -216,6 +264,11 @@
       "name": "The Caspian Sea",
       "icon": "",
       "blurb": "Links 4 places."
+    },
+    "$BLS": {
+      "name": "The Black Sea",
+      "icon": "",
+      "blurb": "Links 5 places."
     }
   }
 }

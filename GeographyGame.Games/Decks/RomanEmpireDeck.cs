@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Roman Empire (AD 117) empire tile set: 46 provinces and 7 seas and rivers, 67 tiles in all. A history
+/// Roman Empire (AD 117) empire tile set: 46 provinces and 7 seas and rivers, 62 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,23 +18,23 @@ public static class RomanEmpireDeck
     public const int Year = 117;
 
     private static readonly Tile[] tiles = [
-        new("Oceanus", "$OCE", 1, ["AQU", "BAE", "BRI", "GBE", "GEI", "LUG", "LUS", "MTI", "TAR"]),
+        new("Oceanus", "$OCE", 2, ["AQU", "BAE", "BRI", "GBE", "GEI", "LUG", "LUS", "MTI", "TAR"]),
         new("Mare Internum", "$INT", 2, ["ACH", "AEG", "AFR", "ALM", "BAE", "CIL", "COR", "CPR", "CYR", "ITL", "JUD", "LYC", "MCA", "MTI", "NAR", "SAR", "SIC", "SYA", "TAR"]),
         new("Mare Aegaeum", "$AGM", 1, ["ACH", "ASI", "CYR", "MCD", "THR"]),
         new("Mare Hadriaticum", "$ADR", 1, ["DAL", "EPI", "ITL", "MCD"]),
         new("Pontus Euxinus", "$PON", 1, ["BIT", "CAP", "MIN", "THR"]),
-        new("Danubius", "$DAN", 1, ["DAC", "MIN", "MSU", "NRC", "PIN", "PSU", "RAE"]),
+        new("Danubius", "$DAN", 2, ["DAC", "MIN", "MSU", "NRC", "PIN", "PSU", "RAE"]),
         new("Euphrates", "$EUP", 1, ["AMN", "CAP", "MES", "SYA"]),
         new("Achaea", "ACH", 1, ["$AGM", "$INT", "EPI", "MCD"]),
         new("Aegyptus", "AEG", 1, ["$INT", "ARA", "CYR", "JUD"]),
-        new("Africa Proconsularis", "AFR", 2, ["$INT", "CYR", "MCA"]),
+        new("Africa Proconsularis", "AFR", 1, ["$INT", "CYR", "MCA"]),
         new("Alpes Cottiae", "ACO", 1, ["ALM", "APN", "ITL", "NAR"]),
         new("Alpes Maritimae", "ALM", 1, ["$INT", "ACO", "ITL", "NAR"]),
         new("Alpes Poeninae", "APN", 1, ["ACO", "GES", "ITL", "NAR", "RAE"]),
         new("Aquitania", "AQU", 1, ["$OCE", "LUG", "NAR", "TAR"]),
         new("Arabia Petraea", "ARA", 1, ["AEG", "JUD", "SYA"]),
         new("Armenia", "AMN", 1, ["$EUP", "CAP", "MES"]),
-        new("Asia", "ASI", 2, ["$AGM", "BIT", "GAL", "LYC"]),
+        new("Asia", "ASI", 1, ["$AGM", "BIT", "GAL", "LYC"]),
         new("Baetica", "BAE", 1, ["$INT", "$OCE", "LUS", "MTI", "TAR"]),
         new("Bithynia et Pontus", "BIT", 1, ["$PON", "ASI", "CAP", "GAL", "THR"]),
         new("Britannia", "BRI", 1, ["$OCE"]),
@@ -44,15 +44,15 @@ public static class RomanEmpireDeck
         new("Creta et Cyrenaica", "CYR", 1, ["$AGM", "$INT", "AEG", "AFR"]),
         new("Cyprus", "CPR", 1, ["$INT"]),
         new("Dacia", "DAC", 1, ["$DAN", "MIN", "MSU"]),
-        new("Dalmatia", "DAL", 2, ["$ADR", "ITL", "MCD", "MSU", "PIN", "PSU"]),
+        new("Dalmatia", "DAL", 1, ["$ADR", "ITL", "MCD", "MSU", "PIN", "PSU"]),
         new("Epirus", "EPI", 1, ["$ADR", "ACH", "MCD"]),
-        new("Galatia", "GAL", 2, ["ASI", "BIT", "CAP", "CIL"]),
+        new("Galatia", "GAL", 1, ["ASI", "BIT", "CAP", "CIL"]),
         new("Gallia Belgica", "GBE", 1, ["$OCE", "GEI", "GES", "LUG"]),
-        new("Gallia Lugdunensis", "LUG", 2, ["$OCE", "AQU", "GBE", "GES", "NAR"]),
+        new("Gallia Lugdunensis", "LUG", 1, ["$OCE", "AQU", "GBE", "GES", "NAR"]),
         new("Gallia Narbonensis", "NAR", 2, ["$INT", "ACO", "ALM", "APN", "AQU", "GES", "LUG", "TAR"]),
         new("Germania Inferior", "GEI", 1, ["$OCE", "GBE", "GES"]),
-        new("Germania Superior", "GES", 2, ["APN", "GBE", "GEI", "LUG", "NAR", "RAE"]),
-        new("Hispania Tarraconensis", "TAR", 2, ["$INT", "$OCE", "AQU", "BAE", "LUS", "NAR"]),
+        new("Germania Superior", "GES", 1, ["APN", "GBE", "GEI", "LUG", "NAR", "RAE"]),
+        new("Hispania Tarraconensis", "TAR", 1, ["$INT", "$OCE", "AQU", "BAE", "LUS", "NAR"]),
         new("Italia", "ITL", 2, ["$ADR", "$INT", "ACO", "ALM", "APN", "DAL", "NRC", "PSU", "RAE", "SIC"]),
         new("Iudaea", "JUD", 1, ["$INT", "AEG", "ARA", "SYA"]),
         new("Lusitania", "LUS", 1, ["$OCE", "BAE", "TAR"]),

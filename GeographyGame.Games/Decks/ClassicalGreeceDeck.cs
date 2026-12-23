@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Classical Greece (431 BC) empire tile set: 36 provinces and 4 seas and rivers, 60 tiles in all. A history
+/// Classical Greece (431 BC) empire tile set: 44 provinces and 4 seas and rivers, 62 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,46 +18,54 @@ public static class ClassicalGreeceDeck
     public const int Year = -431;
 
     private static readonly Tile[] tiles = [
-        new("Aegean Sea", "$AEG", 1, ["AEO", "AGS", "ATT", "CAR", "CHA", "CHI", "CRE", "CYC", "EUB", "HEL", "ION", "LAC", "LES", "MCN", "RHO", "SAM", "THR", "TSL"]),
-        new("Saronic Gulf", "$SAR", 1, ["AGS", "AIG", "ATT", "CRN", "MEG"]),
-        new("Gulf of Corinth", "$GCO", 1, ["ACH", "AET", "BOE", "CRN", "LOC", "MEG", "PHO", "SCY"]),
-        new("Ionian Sea", "$IOS", 1, ["ACA", "CRC", "ELI", "EPI", "MES", "MGR", "SRC"]),
-        new("Acarnania", "ACA", 1, ["$IOS", "AET", "EPI"]),
+        new("Aegean Sea", "$AEG", 2, ["AEO", "AGS", "AMP", "ATT", "CAR", "CHA", "CHI", "CHS", "CRE", "CYC", "EUB", "HEL", "ION", "KOS", "LAC", "LES", "LMN", "MCN", "MLS", "RHO", "SAM", "THR", "THS", "TSL"]),
+        new("Saronic Gulf", "$SAR", 2, ["AGS", "AIG", "ATT", "CRN", "MEG"]),
+        new("Gulf of Corinth", "$GCO", 2, ["ACH", "AET", "BOE", "CRN", "LOC", "MEG", "PHO", "SCY"]),
+        new("Ionian Sea", "$IOS", 2, ["ACA", "CRC", "ELI", "EPI", "KPH", "MES", "MGR", "SRC"]),
+        new("Acarnania", "ACA", 1, ["$IOS", "AET", "EPI", "KPH"]),
         new("Achaea", "ACH", 1, ["$GCO", "ARC", "ELI", "SCY"]),
         new("Aegina", "AIG", 1, ["$SAR", "ATT"]),
         new("Aeolis", "AEO", 2, ["$AEG", "HEL", "ION", "LES", "LYD"]),
-        new("Aetolia", "AET", 1, ["$GCO", "ACA", "LOC", "PHO"]),
-        new("Arcadia", "ARC", 3, ["ACH", "AGS", "ELI", "LAC", "MES", "SCY"]),
+        new("Aetolia", "AET", 2, ["$GCO", "ACA", "DRS", "LOC", "MLS", "PHO"]),
+        new("Amphipolis", "AMP", 1, ["$AEG", "CHA", "MCN", "THR"]),
+        new("Arcadia", "ARC", 2, ["ACH", "AGS", "ELI", "LAC", "MES", "SCY"]),
         new("Argolis", "AGS", 2, ["$AEG", "$SAR", "ARC", "CRN", "LAC"]),
-        new("Attica", "ATT", 3, ["$AEG", "$SAR", "AIG", "BOE", "EUB", "MEG"]),
-        new("Boeotia", "BOE", 3, ["$GCO", "ATT", "EUB", "LOC", "MEG", "PHO"]),
-        new("Caria", "CAR", 1, ["$AEG", "ION", "LYD", "RHO"]),
-        new("Chalcidice", "CHA", 1, ["$AEG", "MCN", "THR"]),
+        new("Attica", "ATT", 2, ["$AEG", "$SAR", "AIG", "BOE", "EUB", "MEG"]),
+        new("Boeotia", "BOE", 2, ["$GCO", "ATT", "EUB", "LOC", "MEG", "PHO"]),
+        new("Caria", "CAR", 2, ["$AEG", "ION", "KOS", "LYD", "RHO"]),
+        new("Chalcidice", "CHA", 1, ["$AEG", "AMP", "MCN"]),
         new("Chios", "CHI", 1, ["$AEG", "ION"]),
         new("Corcyra", "CRC", 1, ["$IOS", "EPI"]),
-        new("Corinthia", "CRN", 3, ["$GCO", "$SAR", "AGS", "MEG", "SCY"]),
+        new("Corinthia", "CRN", 2, ["$GCO", "$SAR", "AGS", "MEG", "SCY"]),
         new("Crete", "CRE", 1, ["$AEG"]),
-        new("Elis", "ELI", 1, ["$IOS", "ACH", "ARC", "MES"]),
-        new("Epirus", "EPI", 2, ["$IOS", "ACA", "CRC", "MCN", "TSL"]),
+        new("Doris", "DRS", 1, ["AET", "LOC", "MLS", "PHO"]),
+        new("Elis", "ELI", 1, ["$IOS", "ACH", "ARC", "KPH", "MES"]),
+        new("Epirus", "EPI", 1, ["$IOS", "ACA", "CRC", "MCN", "TSL"]),
         new("Euboea", "EUB", 1, ["$AEG", "ATT", "BOE"]),
-        new("Ionia", "ION", 3, ["$AEG", "AEO", "CAR", "CHI", "LYD", "SAM"]),
-        new("Laconia", "LAC", 2, ["$AEG", "AGS", "ARC", "MES"]),
+        new("Ionia", "ION", 2, ["$AEG", "AEO", "CAR", "CHI", "LYD", "SAM"]),
+        new("Kephallenia and Zakynthos", "KPH", 1, ["$IOS", "ACA", "ELI"]),
+        new("Kos", "KOS", 1, ["$AEG", "CAR"]),
+        new("Laconia", "LAC", 1, ["$AEG", "AGS", "ARC", "MES"]),
+        new("Lemnos and Imbros", "LMN", 1, ["$AEG", "CHS"]),
         new("Lesbos", "LES", 1, ["$AEG", "AEO"]),
-        new("Locris", "LOC", 2, ["$GCO", "AET", "BOE", "PHO", "TSL"]),
+        new("Locris", "LOC", 2, ["$GCO", "AET", "BOE", "DRS", "MLS", "PHO", "TSL"]),
         new("Lydia", "LYD", 1, ["AEO", "CAR", "ION"]),
-        new("Macedon", "MCN", 3, ["$AEG", "CHA", "EPI", "THR", "TSL"]),
+        new("Macedon", "MCN", 1, ["$AEG", "AMP", "CHA", "EPI", "TSL"]),
         new("Magna Graecia", "MGR", 1, ["$IOS", "SRC"]),
-        new("Megaris", "MEG", 2, ["$GCO", "$SAR", "ATT", "BOE", "CRN"]),
+        new("Malis", "MLS", 1, ["$AEG", "AET", "DRS", "LOC", "TSL"]),
+        new("Megaris", "MEG", 1, ["$GCO", "$SAR", "ATT", "BOE", "CRN"]),
         new("Messenia", "MES", 1, ["$IOS", "ARC", "ELI", "LAC"]),
-        new("Phocis", "PHO", 1, ["$GCO", "AET", "BOE", "LOC"]),
+        new("Phocis", "PHO", 1, ["$GCO", "AET", "BOE", "DRS", "LOC"]),
         new("Rhodes", "RHO", 1, ["$AEG", "CAR"]),
         new("Samos", "SAM", 1, ["$AEG", "ION"]),
         new("Sicyon", "SCY", 1, ["$GCO", "ACH", "ARC", "CRN"]),
         new("Syracuse", "SRC", 1, ["$IOS", "MGR"]),
-        new("The Cyclades", "CYC", 2, ["$AEG"]),
-        new("The Hellespont", "HEL", 1, ["$AEG", "AEO", "THR"]),
-        new("Thessaly", "TSL", 2, ["$AEG", "EPI", "LOC", "MCN"]),
-        new("Thrace", "THR", 1, ["$AEG", "CHA", "HEL", "MCN"])
+        new("Thasos", "THS", 1, ["$AEG", "THR"]),
+        new("The Chersonese", "CHS", 1, ["$AEG", "HEL", "LMN", "THR"]),
+        new("The Cyclades", "CYC", 1, ["$AEG"]),
+        new("The Hellespont", "HEL", 1, ["$AEG", "AEO", "CHS", "THR"]),
+        new("Thessaly", "TSL", 1, ["$AEG", "EPI", "LOC", "MCN", "MLS"]),
+        new("Thrace", "THR", 1, ["$AEG", "AMP", "CHS", "HEL", "THS"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Japan's old provinces (AD 1600) empire tile set: 68 provinces and 5 seas and rivers, 73 tiles in all. A history
+/// Japan's old provinces (AD 1600) empire tile set: 68 provinces and 5 seas and rivers, 74 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -19,7 +19,7 @@ public static class JapansOldProvincesDeck
 
     private static readonly Tile[] tiles = [
         new("The Inland Sea", "$SET", 1, ["AKI", "AWJ", "AWS", "BGO", "BNG", "BTC", "BZE", "BZN", "HRM", "IYO", "IZM", "NGT", "SNK", "STU", "SUO"]),
-        new("The Sea of Japan", "$JPS", 1, ["CKZ", "DEW", "ECG", "ECZ", "ETC", "HOK", "HZN", "IKI", "INB", "IWM", "IZO", "KGA", "NGT", "NOT", "OKI", "SAD", "TJM", "TNG", "TSU", "WKS"]),
+        new("The Sea of Japan", "$JPS", 2, ["CKZ", "DEW", "ECG", "ECZ", "ETC", "HOK", "HZN", "IKI", "INB", "IWM", "IZO", "KGA", "NGT", "NOT", "OKI", "SAD", "TJM", "TNG", "TSU", "WKS"]),
         new("The Pacific coast", "$PAC", 1, ["AWB", "AWS", "HTC", "HYG", "ISE", "IZU", "KII", "KZS", "MKW", "MSS", "MTU", "OSM", "OWR", "SGM", "SHM", "SMS", "SRG", "STM", "TSA", "TTM"]),
         new("The Tōkaidō", "$TKD", 1, ["ISE", "MKW", "MSS", "OMI", "OWR", "SGM", "SRG", "TTM", "YMS"]),
         new("The Nakasendō", "$NKS", 1, ["KZK", "MNO", "MSS", "OMI", "SNN", "YMS"]),

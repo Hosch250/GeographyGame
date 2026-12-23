@@ -4,7 +4,7 @@
 // shown as its larger states; Poland and Lithuania shared a king but are two tiles.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1453Deck', title: 'Europe in 1453', year: 1453, tileSet: 'Europe1453', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.73), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Europe1453Deck', title: 'Europe in 1453', year: 1453, tileSet: 'Europe1453', summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.71), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 6 of 62 tiles have 2 copies' };
 
 export const provinces = [
   ['ENG', 'England', 1, 'London', 'England, Wales and Calais'],
@@ -21,7 +21,7 @@ export const provinces = [
   ['SAV', 'Savoy', 1, 'Chambéry', 'Savoy, Piedmont and Nice'],
   ['MIL', 'Milan', 1, 'Milan', 'Lombardy'],
   ['GEN', 'Genoa', 1, 'Genoa', 'Liguria and Corsica'],
-  ['VNC', 'Venice', 2, 'Venice', 'the Veneto, Friuli, Dalmatia and Greek islands'],
+  ['VNC', 'Venice', 1, 'Venice', 'the Veneto, Friuli, Dalmatia and Greek islands'],
   ['FLO', 'Florence', 1, 'Florence', 'Tuscany'],
   ['PAP', 'Papal States', 1, 'Rome', 'central Italy'],
   ['NAP', 'Naples', 1, 'Naples', 'southern Italy'],
@@ -78,7 +78,7 @@ export const links = [
   ['$ATL', 'Atlantic Ocean', 1, ['ENG', 'IRE', 'SCO', 'FRC', 'BRE', 'CAS', 'PTG', 'NRW']],
   ['$NSE', 'North Sea', 1, ['ENG', 'SCO', 'BUR', 'DEN', 'NRW']],
   ['$BAL', 'Baltic Sea', 1, ['DEN', 'SWD', 'POM', 'TEU', 'LIV', 'NOV', 'LIT']],
-  ['$MED', 'Mediterranean Sea', 1, ['ARA', 'CAS', 'GRA', 'FRC', 'GEN', 'FLO', 'PAP', 'NAP', 'SCL', 'RHD', 'CYK', 'OTT', 'MOR']],
+  ['$MED', 'Mediterranean Sea', 2, ['ARA', 'CAS', 'GRA', 'FRC', 'GEN', 'FLO', 'PAP', 'NAP', 'SCL', 'RHD', 'CYK', 'OTT', 'MOR']],
   ['$ADR', 'Adriatic Sea', 1, ['VNC', 'PAP', 'NAP', 'LEZ']],
   ['$BLK', 'Black Sea', 1, ['OTT', 'TRE', 'CRM', 'WAL', 'MOL']],
   ['$DAN', 'Danube', 1, ['BAV', 'ATR', 'HNG', 'SER', 'WAL', 'OTT']],

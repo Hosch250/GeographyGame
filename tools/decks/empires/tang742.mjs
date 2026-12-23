@@ -6,11 +6,11 @@
 // Source: the 742 census in the Old Book of Tang (Jiu Tangshu), treatise on geography.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'TangChinaDeck', title: 'Tang China', year: 742, tileSet: 'TangChina', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.73), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'TangChinaDeck', title: 'Tang China', year: 742, tileSet: 'TangChina', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 7 of 57 tiles have 2 copies' };
 
 export const provinces = [
   // Guannei and the capital
-  ['JZF', 'Jingzhao', 2, 'Chang\'an', 'Xi\'an, Shaanxi'],
+  ['JZF', 'Jingzhao', 1, 'Chang\'an', 'Xi\'an, Shaanxi'],
   ['FXZ', 'Fengxiang', 1, 'Fengxiang', 'Baoji, Shaanxi'],
   ['FZH', 'Fuzhou (Guannei)', 1, 'Fuzhou', 'Yan\'an, Shaanxi'],
   ['LGZ', 'Lingzhou', 1, 'Lingzhou', 'Ningxia'],
@@ -28,18 +28,18 @@ export const provinces = [
   ['ANX', 'Anxi (Kucha)', 1, 'Kucha', 'Kucha, Xinjiang'],
   ['BTG', 'Beiting', 1, 'Beiting', 'Jimsar, Xinjiang'],
   // Hedong and Hebei
-  ['TAI', 'Taiyuan', 2, 'Taiyuan', 'Taiyuan, Shanxi'],
+  ['TAI', 'Taiyuan', 1, 'Taiyuan', 'Taiyuan, Shanxi'],
   ['PUZ', 'Puzhou', 1, 'Hedong', 'Yongji, Shanxi'],
   ['DAI', 'Daizhou', 1, 'Yanmen', 'Daixian, Shanxi'],
   ['YUN', 'Yunzhou', 1, 'Yunzhong', 'Datong, Shanxi'],
-  ['YOU', 'Youzhou', 2, 'Fanyang', 'Beijing'],
+  ['YOU', 'Youzhou', 1, 'Fanyang', 'Beijing'],
   ['YNG', 'Yingzhou', 1, 'Liucheng', 'Chaoyang, Liaoning'],
   ['HNZ', 'Hengzhou', 1, 'Zhending', 'Zhengding, Hebei'],
-  ['WEI', 'Weizhou', 1, 'Weizhou', 'Daming, Hebei'],
+  ['WEI', 'Weizhou', 2, 'Weizhou', 'Daming, Hebei'],
   ['CNZ', 'Cangzhou', 1, 'Cangzhou', 'Cangzhou, Hebei'],
   // Henan and the east
-  ['HNF', 'Henan', 3, 'Luoyang', 'Luoyang, Henan'],
-  ['BNZ', 'Bianzhou', 1, 'Chenliu', 'Kaifeng, Henan'],
+  ['HNF', 'Henan', 2, 'Luoyang', 'Luoyang, Henan'],
+  ['BNZ', 'Bianzhou', 2, 'Chenliu', 'Kaifeng, Henan'],
   ['XUZ', 'Xuzhou', 1, 'Pengcheng', 'Xuzhou, Jiangsu'],
   ['YNZ', 'Yanzhou', 1, 'Lu', 'Qufu, Shandong'],
   ['QIZ', 'Qingzhou', 1, 'Beihai', 'Qingzhou, Shandong'],
@@ -49,21 +49,21 @@ export const provinces = [
   ['XGZ', 'Xiangzhou', 1, 'Xiangyang', 'Xiangyang, Hubei'],
   ['JGL', 'Jiangling', 1, 'Jiangling', 'Jingzhou, Hubei'],
   ['HZG', 'Liangzhou (Hanzhong)', 1, 'Hanzhong', 'Hanzhong, Shaanxi'],
-  ['YZH', 'Yangzhou', 2, 'Guangling', 'Yangzhou, Jiangsu'],
+  ['YZH', 'Yangzhou', 1, 'Guangling', 'Yangzhou, Jiangsu'],
   ['SZJ', 'Suzhou (Jiangnan)', 1, 'Wu', 'Suzhou, Jiangsu'],
   ['HGZ', 'Hangzhou', 1, 'Yuhang', 'Hangzhou, Zhejiang'],
   ['YUE', 'Yuezhou', 1, 'Kuaiji', 'Shaoxing, Zhejiang'],
   ['FUZ', 'Fuzhou (Fujian)', 1, 'Changle', 'Fuzhou, Fujian'],
-  ['HOZ', 'Hongzhou', 1, 'Yuzhang', 'Nanchang, Jiangxi'],
-  ['EZH', 'Ezhou', 1, 'Jiangxia', 'Wuhan, Hubei'],
+  ['HOZ', 'Hongzhou', 2, 'Yuzhang', 'Nanchang, Jiangxi'],
+  ['EZH', 'Ezhou', 2, 'Jiangxia', 'Wuhan, Hubei'],
   ['TAN', 'Tanzhou', 1, 'Changsha', 'Changsha, Hunan'],
   ['QZH', 'Qianzhou', 1, 'Qianzhong', 'Pengshui, Chongqing'],
   // Jiannan and Lingnan
-  ['YIZ', 'Yizhou', 2, 'Chengdu', 'Chengdu, Sichuan'],
+  ['YIZ', 'Yizhou', 1, 'Chengdu', 'Chengdu, Sichuan'],
   ['ZZH', 'Zizhou', 1, 'Zitong', 'Santai, Sichuan'],
   ['YUZ', 'Yuzhou', 1, 'Ba', 'Chongqing'],
   ['SUI', 'Suizhou (Jiannan)', 1, 'Yuexi', 'Xichang, Sichuan'],
-  ['GZH', 'Guangzhou', 2, 'Nanhai', 'Guangzhou, Guangdong'],
+  ['GZH', 'Guangzhou', 1, 'Nanhai', 'Guangzhou, Guangdong'],
   ['GUI', 'Guizhou (Lingnan)', 1, 'Shi\'an', 'Guilin, Guangxi'],
   ['YGZ', 'Yongzhou', 1, 'Langning', 'Nanning, Guangxi'],
   ['JIA', 'Jiaozhou (Annan)', 1, 'Songping', 'Hanoi, Vietnam'],
@@ -82,9 +82,9 @@ export const borders = pairs(`
 `);
 
 export const links = [
-  ['$GCN', 'The Grand Canal', 1, ['HNF', 'BNZ', 'XUZ', 'YZH', 'SZJ', 'HGZ', 'WEI', 'YOU']],
+  ['$GCN', 'The Grand Canal', 2, ['HNF', 'BNZ', 'XUZ', 'YZH', 'SZJ', 'HGZ', 'WEI', 'YOU']],
   ['$YGR', 'The Yangzi', 1, ['YIZ', 'YUZ', 'JGL', 'EZH', 'HOZ', 'YZH']],
   ['$YLR', 'The Yellow River', 1, ['LAN', 'LGZ', 'FGZ', 'PUZ', 'HNF', 'BNZ']],
-  ['$SLK', 'The Silk Road', 1, ['JZF', 'QNZ', 'WWZ', 'GNZ', 'SUZ', 'SHA', 'XIZ', 'ANX']],
+  ['$SLK', 'The Silk Road', 2, ['JZF', 'QNZ', 'WWZ', 'GNZ', 'SUZ', 'SHA', 'XIZ', 'ANX']],
   ['$SCS', 'The South China Sea', 1, ['GZH', 'JIA', 'FUZ', 'YUE']],
 ];

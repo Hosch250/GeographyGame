@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Mesoamerica in 1519 (AD 1519) empire tile set: 53 provinces and 5 seas and rivers, 65 tiles in all. A history
+/// Mesoamerica in 1519 (AD 1519) empire tile set: 53 provinces and 5 seas and rivers, 64 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -19,15 +19,15 @@ public static class Mesoamerica1519Deck
 
     private static readonly Tile[] tiles = [
         new("Lake Texcoco", "$TXL", 1, ["ACL", "CLO", "TLP", "TNC", "TXC"]),
-        new("Gulf coast", "$GLF", 1, ["CTL", "CTN", "MYP", "TXT", "TZC", "XCL", "XCP", "XLP"]),
-        new("Pacific coast", "$PAC", 1, ["CHP", "TEH", "TTP", "TZN", "XCN", "YPZ"]),
+        new("Gulf coast", "$GLF", 2, ["CTL", "CTN", "MYP", "TXT", "TZC", "XCL", "XCP", "XLP"]),
+        new("Pacific coast", "$PAC", 2, ["CHP", "TEH", "TTP", "TZN", "XCN", "YPZ"]),
         new("Caribbean canoe route", "$CRB", 1, ["CHT", "ECB", "ITZ"]),
         new("The pochteca road", "$PCH", 1, ["TEH", "TNC", "TXT", "XCL", "XCN"]),
         new("Acolman", "ACL", 1, ["$TXL", "ATN", "HXP", "TNC", "TXC"]),
         new("Atlan", "ATL", 1, ["ATN", "MTZ", "TZC", "TZP"]),
         new("Atotonilco", "ATN", 1, ["ACL", "ATL", "AXO", "MTZ", "TZP"]),
         new("Axocopan", "AXO", 1, ["ATN", "CHC", "HXP", "MTZ", "XLT"]),
-        new("Chalco", "CLO", 1, ["$TXL", "HXT", "HXZ", "QHN", "TNC", "TXC"]),
+        new("Chalco", "CLO", 2, ["$TXL", "HXT", "HXZ", "QHN", "TNC", "TXC"]),
         new("Chetumal", "CHT", 1, ["$CRB", "ECB", "ITZ", "MYP"]),
         new("Chiapa", "CHI", 1, ["CTN", "ITZ", "KCH", "TEH", "XCN"]),
         new("Chichimeca lands", "CHC", 1, ["AXO", "XCP", "XLT"]),
@@ -37,7 +37,7 @@ public static class Mesoamerica1519Deck
         new("Coixtlahuaca", "CXT", 1, ["COY", "TCH", "TPC", "TXT", "YCT"]),
         new("Coyolapan", "COY", 1, ["CXT", "TCH", "TEH", "TTP", "TXT"]),
         new("Cuahuacan", "CQT", 1, ["TLC", "TLP", "TZN", "XLT"]),
-        new("Cuauhnahuac", "QHN", 2, ["CLO", "HXT", "OCU", "TPA", "TPT"]),
+        new("Cuauhnahuac", "QHN", 1, ["CLO", "HXT", "OCU", "TPA", "TPT"]),
         new("Cuetlaxtlan", "CTL", 1, ["$GLF", "QHT", "TXT", "XLP"]),
         new("Huaxtepec", "HXT", 1, ["CHO", "CLO", "QHN", "TLL"]),
         new("Huexotzinco", "HXZ", 1, ["CHO", "CLO", "TLX", "TXC"]),
@@ -52,28 +52,28 @@ public static class Mesoamerica1519Deck
         new("Oxitipan", "XCP", 1, ["$GLF", "CHC", "MTZ", "TZC"]),
         new("Quauhtochco", "QHT", 1, ["CTL", "TPC", "TXT", "XLP"]),
         new("Quiauhteopan", "QHC", 1, ["TLA", "TLL", "TPC", "YCT"]),
-        new("Tehuantepec", "TEH", 1, ["$PAC", "$PCH", "CHI", "COY", "CTN", "TTP", "TXT", "XCN"]),
-        new("Tenochtitlan", "TNC", 2, ["$PCH", "$TXL", "ACL", "CLO", "TLP", "TXC"]),
+        new("Tehuantepec", "TEH", 2, ["$PAC", "$PCH", "CHI", "COY", "CTN", "TTP", "TXT", "XCN"]),
+        new("Tenochtitlan", "TNC", 1, ["$PCH", "$TXL", "ACL", "CLO", "TLP", "TXC"]),
         new("Tepeacac", "TPC", 1, ["CHO", "CXT", "QHC", "QHT", "TLX", "YCT"]),
         new("Tepequacuilco", "TPA", 1, ["CHP", "QHN", "TLA", "TLL", "TPT", "YPZ"]),
-        new("Texcoco", "TXC", 2, ["$TXL", "ACL", "CLO", "HXZ", "TLX", "TNC"]),
+        new("Texcoco", "TXC", 1, ["$TXL", "ACL", "CLO", "HXZ", "TLX", "TNC"]),
         new("The Chontal lands", "CTN", 1, ["$GLF", "CHI", "TEH", "TXT", "XCL"]),
         new("Tlachco", "TPT", 1, ["MLN", "OCU", "QHN", "TPA", "TZN"]),
         new("Tlachquiauhco", "TCH", 1, ["COY", "CXT", "TTP", "YCT"]),
         new("Tlacopan", "TLP", 1, ["$TXL", "CQT", "HXP", "TLC", "TNC", "XLT"]),
         new("Tlalcozauhtitlan", "TLL", 1, ["HXT", "QHC", "TLA", "TPA"]),
-        new("Tlapan", "TLA", 1, ["QHC", "TLL", "TPA", "TTP", "YCT", "YPZ"]),
+        new("Tlapan", "TLA", 2, ["QHC", "TLL", "TPA", "TTP", "YCT", "YPZ"]),
         new("Tlatlauhquitepec", "TZP", 1, ["ATL", "ATN", "TLX", "XLP"]),
-        new("Tlaxcala", "TLX", 2, ["CHO", "HXZ", "TPC", "TXC", "TZP", "XLP"]),
+        new("Tlaxcala", "TLX", 1, ["CHO", "HXZ", "TPC", "TXC", "TZP", "XLP"]),
         new("Tochtepec", "TXT", 2, ["$GLF", "$PCH", "COY", "CTL", "CTN", "CXT", "QHT", "TEH"]),
         new("Toluca", "TLC", 1, ["CQT", "MLN", "OCU", "TLP", "TZN"]),
         new("Tututepec", "TTP", 1, ["$PAC", "COY", "TCH", "TEH", "TLA"]),
         new("Tuxpan", "TZC", 1, ["$GLF", "ATL", "XCP"]),
-        new("Tzintzuntzan", "TZN", 2, ["$PAC", "CHP", "CQT", "TLC", "TPT", "XLT"]),
+        new("Tzintzuntzan", "TZN", 1, ["$PAC", "CHP", "CQT", "TLC", "TPT", "XLT"]),
         new("Xalapa", "XLP", 1, ["$GLF", "CTL", "QHT", "TLX", "TZP"]),
         new("Xicalanco", "XCL", 1, ["$GLF", "$PCH", "CTN", "ITZ", "MYP"]),
         new("Xilotepec", "XLT", 1, ["AXO", "CHC", "CQT", "TLP", "TZN"]),
-        new("Xoconochco", "XCN", 2, ["$PAC", "$PCH", "CHI", "KCH", "TEH"]),
+        new("Xoconochco", "XCN", 1, ["$PAC", "$PCH", "CHI", "KCH", "TEH"]),
         new("Yoaltepec", "YCT", 1, ["CXT", "QHC", "TCH", "TLA", "TPC"]),
         new("Yopitzinco", "YPZ", 1, ["$PAC", "CHP", "TLA", "TPA"])
     ];

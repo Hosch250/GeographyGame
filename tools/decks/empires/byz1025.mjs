@@ -4,20 +4,20 @@
 // only roughly; the borders here follow the usual maps of 1025 and should be checked against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'ByzantineEmpireDeck', title: 'Byzantine Empire', year: 1025, tileSet: 'ByzantineEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.82), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'ByzantineEmpireDeck', title: 'Byzantine Empire', year: 1025, tileSet: 'ByzantineEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.71), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 13 of 47 tiles have 2 copies' };
 
 export const provinces = [
   // Europe
-  ['TRK', 'Thrace', 2, 'Constantinople', 'European Turkey'],
-  ['MKE', 'Macedonia', 2, 'Adrianople', 'south-eastern Bulgaria and Edirne'],
+  ['TRK', 'Thrace', 1, 'Constantinople', 'European Turkey'],
+  ['MKE', 'Macedonia', 1, 'Adrianople', 'south-eastern Bulgaria and Edirne'],
   ['STR', 'Strymon', 1, 'Serres', 'eastern Greek Macedonia'],
   ['TSA', 'Thessalonica', 1, 'Thessalonica', 'central Greek Macedonia'],
-  ['BUL', 'Bulgaria', 3, 'Skopje', 'North Macedonia, western Bulgaria and southern Serbia'],
+  ['BUL', 'Bulgaria', 2, 'Skopje', 'North Macedonia, western Bulgaria and southern Serbia'],
   ['PRS', 'Paristrion', 1, 'Dorostolon', 'north-eastern Bulgaria and Dobruja'],
   ['SIR', 'Sirmium', 1, 'Sirmium', 'northern Serbia'],
   ['DRA', 'Dyrrhachium', 1, 'Dyrrhachium', 'central Albania'],
   ['NIK', 'Nikopolis', 1, 'Naupaktos', 'Epirus and Aetolia'],
-  ['HLL', 'Hellas', 3, 'Thebes', 'central Greece and Thessaly'],
+  ['HLL', 'Hellas', 2, 'Thebes', 'central Greece and Thessaly'],
   ['PEL', 'Peloponnese', 1, 'Corinth', 'the Peloponnese'],
   ['KEF', 'Kephallenia', 1, 'Kephallenia', 'the Ionian Islands'],
   ['DLM', 'Dalmatia', 1, 'Zara', 'the Dalmatian coast towns, Croatia'],
@@ -38,7 +38,7 @@ export const provinces = [
   ['KOL', 'Koloneia', 2, 'Koloneia', 'Şebinkarahisar'],
   ['CHR', 'Charsianon', 2, 'Caesarea', 'Kayseri and Yozgat'],
   ['CPD', 'Cappadocia', 1, 'Koron', 'Niğde and Aksaray'],
-  ['ANT', 'Anatolikon', 3, 'Amorion', 'Afyon and Konya'],
+  ['ANT', 'Anatolikon', 2, 'Amorion', 'Afyon and Konya'],
   ['THK', 'Thrakesion', 2, 'Ephesus', 'western Turkey'],
   ['KIB', 'Kibyrrhaiotai', 1, 'Attaleia', 'Antalya'],
   ['SEL', 'Seleukeia', 1, 'Seleukeia', 'Silifke'],
@@ -61,10 +61,10 @@ export const borders = pairs(`
 `);
 
 export const links = [
-  ['$AEG', 'Aegean Sea', 1, ['TRK', 'STR', 'TSA', 'HLL', 'PEL', 'AGE', 'SAM', 'THK', 'CRT', 'OPS']],
-  ['$MED', 'Mediterranean Sea', 1, ['PEL', 'CRT', 'CPS', 'KIB', 'SEL', 'TAR', 'ANC', 'CLB']],
-  ['$ION', 'Ionian and Adriatic', 1, ['DRA', 'NIK', 'KEF', 'DLM', 'LGB', 'CLB', 'PEL']],
-  ['$BLK', 'Black Sea', 1, ['TRK', 'PRS', 'CHS', 'OPT', 'PAP', 'ARK', 'CLD']],
+  ['$AEG', 'Aegean Sea', 2, ['TRK', 'STR', 'TSA', 'HLL', 'PEL', 'AGE', 'SAM', 'THK', 'CRT', 'OPS']],
+  ['$MED', 'Mediterranean Sea', 2, ['PEL', 'CRT', 'CPS', 'KIB', 'SEL', 'TAR', 'ANC', 'CLB']],
+  ['$ION', 'Ionian and Adriatic', 2, ['DRA', 'NIK', 'KEF', 'DLM', 'LGB', 'CLB', 'PEL']],
+  ['$BLK', 'Black Sea', 2, ['TRK', 'PRS', 'CHS', 'OPT', 'PAP', 'ARK', 'CLD']],
   ['$DAN', 'Danube', 1, ['SIR', 'BUL', 'PRS']],
-  ['$EGN', 'Via Egnatia', 1, ['DRA', 'BUL', 'TSA', 'STR', 'MKE', 'TRK']],
+  ['$EGN', 'Via Egnatia', 2, ['DRA', 'BUL', 'TSA', 'STR', 'MKE', 'TRK']],
 ];

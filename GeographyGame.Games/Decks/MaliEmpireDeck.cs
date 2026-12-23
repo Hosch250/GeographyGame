@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Mali Empire (AD 1324) empire tile set: 45 provinces and 6 seas and rivers, 60 tiles in all. A history
+/// The Mali Empire (AD 1324) empire tile set: 45 provinces and 6 seas and rivers, 61 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,7 +18,7 @@ public static class MaliEmpireDeck
     public const int Year = 1324;
 
     private static readonly Tile[] tiles = [
-        new("The Niger", "$NGR", 1, ["DJN", "DND", "GAO", "KBA", "KNG", "MAS", "MND", "SGB", "SGU", "TMB"]),
+        new("The Niger", "$NGR", 2, ["DJN", "DND", "GAO", "KBA", "KNG", "MAS", "MND", "SGB", "SGU", "TMB"]),
         new("The Senegal", "$SEN", 1, ["BMB", "FAL", "KRB", "TKR"]),
         new("The salt road", "$SAL", 1, ["ARW", "TGZ", "TMB", "TWT"]),
         new("The Walata road", "$WLR", 1, ["ADR", "MND", "TGZ", "WLT"]),
@@ -28,7 +28,7 @@ public static class MaliEmpireDeck
         new("Araouane", "ARW", 1, ["$SAL", "AZW", "TGZ", "TMB"]),
         new("Awdaghust", "AWD", 1, ["ADR", "GHN", "TKR", "WLT"]),
         new("Azawad", "AZW", 1, ["ARW", "GAO", "TDK", "TMB"]),
-        new("Bambuk", "BMB", 2, ["$SEN", "FAL", "FTJ", "KRB", "WNG"]),
+        new("Bambuk", "BMB", 1, ["$SEN", "FAL", "FTJ", "KRB", "WNG"]),
         new("Beledugu", "BLD", 1, ["DOD", "KBA", "KNG", "KRB", "SAH"]),
         new("Bendugu", "BND", 1, ["DJN", "KNK", "SGU", "WAS"]),
         new("Bighu", "BGH", 1, ["$KLA", "KNK"]),
@@ -37,12 +37,12 @@ public static class MaliEmpireDeck
         new("Diara", "DIA", 1, ["GHN", "KRB", "SAH"]),
         new("Dodugu", "DOD", 1, ["BLD", "KBA", "KNG", "WAS"]),
         new("Dogon country", "DGN", 1, ["DJN", "GAO", "MAS", "MSS"]),
-        new("Faleme valley", "FAL", 1, ["$SEN", "BMB", "FTJ", "GMR", "KRB", "TKR"]),
-        new("Futa Jallon", "FTJ", 1, ["BMB", "BUR", "FAL", "KAB", "SGB", "SSO"]),
+        new("Faleme valley", "FAL", 2, ["$SEN", "BMB", "FTJ", "GMR", "KRB", "TKR"]),
+        new("Futa Jallon", "FTJ", 2, ["BMB", "BUR", "FAL", "KAB", "SGB", "SSO"]),
         new("Gao", "GAO", 2, ["$NGR", "AZW", "DGN", "DND", "TDK", "TMB"]),
-        new("Ghana", "GHN", 2, ["AWD", "DIA", "HOD", "SAH", "WLT"]),
+        new("Ghana", "GHN", 1, ["AWD", "DIA", "HOD", "SAH", "WLT"]),
         new("Hodh", "HOD", 1, ["GHN", "MAS", "SAH", "WLT"]),
-        new("Jenne", "DJN", 2, ["$KLA", "$NGR", "BND", "DGN", "MAS"]),
+        new("Jenne", "DJN", 1, ["$KLA", "$NGR", "BND", "DGN", "MAS"]),
         new("Jolof", "JLF", 1, ["$ATL", "SIN", "TKR"]),
         new("Kaabu", "KAB", 1, ["$ATL", "FTJ", "GMR", "SSO"]),
         new("Kaarta", "KRB", 1, ["$SEN", "BLD", "BMB", "DIA", "FAL"]),
@@ -51,10 +51,10 @@ public static class MaliEmpireDeck
         new("Kong", "KNK", 1, ["$KLA", "BGH", "BND", "MSS", "WAS"]),
         new("Koulikoro", "KBA", 1, ["$NGR", "BLD", "DOD", "SGU"]),
         new("Kri", "KRT", 1, ["KSA", "MND", "WAS", "WNG"]),
-        new("Manden", "MND", 3, ["$NGR", "$WLR", "BUR", "KNG", "KRT", "SGB", "WAS"]),
-        new("Masina", "MAS", 1, ["$NGR", "DGN", "DJN", "HOD", "SAH", "TMB"]),
+        new("Manden", "MND", 2, ["$NGR", "$WLR", "BUR", "KNG", "KRT", "SGB", "WAS"]),
+        new("Masina", "MAS", 2, ["$NGR", "DGN", "DJN", "HOD", "SAH", "TMB"]),
         new("Mossi lands", "MSS", 1, ["DGN", "DND", "KNK"]),
-        new("Sahel of Nioro", "SAH", 1, ["BLD", "DIA", "GHN", "HOD", "MAS", "SGU"]),
+        new("Sahel of Nioro", "SAH", 2, ["BLD", "DIA", "GHN", "HOD", "MAS", "SGU"]),
         new("Sangaran", "SGB", 1, ["$NGR", "BUR", "FTJ", "KSA", "MND"]),
         new("Segu", "SGU", 1, ["$NGR", "BND", "KBA", "SAH"]),
         new("Sine-Saloum", "SIN", 1, ["$ATL", "GMR", "JLF"]),
@@ -66,9 +66,9 @@ public static class MaliEmpireDeck
         new("The Gambia river", "GMR", 1, ["$ATL", "FAL", "KAB", "SIN"]),
         new("Timbuktu", "TMB", 2, ["$NGR", "$SAL", "ARW", "AZW", "GAO", "MAS"]),
         new("Tuwat", "TWT", 1, ["$SAL", "TDK", "TGZ"]),
-        new("Walata", "WLT", 2, ["$WLR", "ADR", "AWD", "GHN", "HOD"]),
+        new("Walata", "WLT", 1, ["$WLR", "ADR", "AWD", "GHN", "HOD"]),
         new("Wangara", "WNG", 1, ["BMB", "BUR", "KRT"]),
-        new("Wasulu", "WAS", 1, ["BND", "BUR", "DOD", "KNK", "KRT", "MND"])
+        new("Wasulu", "WAS", 2, ["BND", "BUR", "DOD", "KNK", "KRT", "MND"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

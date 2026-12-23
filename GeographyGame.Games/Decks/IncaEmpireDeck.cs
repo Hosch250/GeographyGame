@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Inca Empire (AD 1532) empire tile set: 49 provinces and 4 seas and rivers, 64 tiles in all. A history
+/// The Inca Empire (AD 1532) empire tile set: 49 provinces and 4 seas and rivers, 63 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,17 +18,17 @@ public static class IncaEmpireDeck
     public const int Year = 1532;
 
     private static readonly Tile[] tiles = [
-        new("The Qhapaq Ñan (highland road)", "$QNN", 1, ["CHR", "CJM", "CUZ", "HNU", "JAU", "PCJ", "PUM", "QIT", "QLL", "TCM", "TMP", "VLC"]),
-        new("The coast road", "$CST", 1, ["ARC", "ARQ", "ATC", "CHM", "CLE", "CNH", "DGT", "LMB", "NZC", "PCM", "TMB"]),
+        new("The Qhapaq Ñan (highland road)", "$QNN", 2, ["CHR", "CJM", "CUZ", "HNU", "JAU", "PCJ", "PUM", "QIT", "QLL", "TCM", "TMP", "VLC"]),
+        new("The coast road", "$CST", 2, ["ARC", "ARQ", "ATC", "CHM", "CLE", "CNH", "DGT", "LMB", "NZC", "PCM", "TMB"]),
         new("Lake Titicaca", "$TTC", 1, ["LUP", "PCJ", "QLL", "TWK"]),
-        new("The Pacific balsa route", "$PAC", 1, ["CHM", "CNH", "PCM", "PNA", "TMB"]),
+        new("The Pacific balsa route", "$PAC", 2, ["CHM", "CNH", "PCM", "PNA", "TMB"]),
         new("Abancay", "ABN", 1, ["ADH", "AYM", "CUZ", "VLB"]),
         new("Andahuaylas", "ADH", 1, ["ABN", "AYM", "VLC"]),
         new("Arequipa", "ARQ", 1, ["$CST", "ARC", "CLC", "CND"]),
-        new("Arica and Tarapacá", "ARC", 1, ["$CST", "ARQ", "ATC", "LUP", "PCJ"]),
+        new("Arica and Tarapacá", "ARC", 2, ["$CST", "ARQ", "ATC", "LUP", "PCJ"]),
         new("Atacama", "ATC", 1, ["$CST", "ARC", "CHC", "DGT"]),
         new("Aymaraes", "AYM", 2, ["ABN", "ADH", "CND", "CUZ", "NZC", "VLC"]),
-        new("Cajamarca", "CJM", 3, ["$QNN", "CHM", "CHP", "CNC", "LMB", "PYT"]),
+        new("Cajamarca", "CJM", 2, ["$QNN", "CHM", "CHP", "CNC", "LMB", "PYT"]),
         new("Cañar", "CRA", 1, ["PRH", "TMP"]),
         new("Canas and Canchis", "CNS", 1, ["CLC", "CND", "CUZ", "QLL"]),
         new("Caranqui", "CRN", 1, ["PAS", "QIT"]),
@@ -36,15 +36,15 @@ public static class IncaEmpireDeck
         new("Charcas", "CHR", 1, ["$QNN", "CCB", "PCJ", "PRC"]),
         new("Chichas", "CHC", 1, ["ATC", "PRC", "TCM"]),
         new("Chile", "CLE", 1, ["$CST", "DGT", "TCM"]),
-        new("Chimor", "CHM", 2, ["$CST", "$PAC", "CJM", "HYL", "LMB"]),
+        new("Chimor", "CHM", 1, ["$CST", "$PAC", "CJM", "HYL", "LMB"]),
         new("Chincha", "CNH", 1, ["$CST", "$PAC", "JAU", "NZC", "PCM"]),
         new("Chuquiago", "LPZ", 1, ["CCB", "PCJ"]),
         new("Cochabamba", "CCB", 1, ["CHR", "LPZ"]),
         new("Colcha", "CLC", 1, ["ARQ", "CND", "CNS", "LUP"]),
-        new("Colla", "QLL", 2, ["$QNN", "$TTC", "CNS", "LUP", "MDD"]),
+        new("Colla", "QLL", 1, ["$QNN", "$TTC", "CNS", "LUP", "MDD"]),
         new("Conchucos", "CNC", 1, ["CJM", "HNU", "HYL"]),
         new("Condesuyos", "CND", 1, ["ARQ", "AYM", "CLC", "CNS", "NZC"]),
-        new("Cusco", "CUZ", 3, ["$QNN", "ABN", "AYM", "CNS", "PCT", "SVL", "VLB"]),
+        new("Cusco", "CUZ", 2, ["$QNN", "ABN", "AYM", "CNS", "PCT", "SVL", "VLB"]),
         new("Diaguita", "DGT", 1, ["$CST", "ATC", "CLE", "TCM"]),
         new("Huancabamba", "PYT", 1, ["CJM", "LMB", "TMB", "TMP"]),
         new("Huánuco", "HNU", 1, ["$QNN", "CHP", "CNC", "HYL", "PUM"]),
@@ -53,22 +53,22 @@ public static class IncaEmpireDeck
         new("Lambayeque", "LMB", 1, ["$CST", "CHM", "CJM", "PYT", "TMB"]),
         new("Lupaca", "LUP", 1, ["$TTC", "ARC", "CLC", "QLL", "TWK"]),
         new("Nazca", "NZC", 1, ["$CST", "AYM", "CND", "CNH", "VLC"]),
-        new("Pacajes", "PCJ", 1, ["$QNN", "$TTC", "ARC", "CHR", "LPZ", "TWK"]),
+        new("Pacajes", "PCJ", 2, ["$QNN", "$TTC", "ARC", "CHR", "LPZ", "TWK"]),
         new("Pachacamac", "PCM", 2, ["$CST", "$PAC", "CNH", "HYL", "JAU", "PUM"]),
         new("Paucartambo", "PCT", 1, ["CUZ", "MDD", "SVL"]),
         new("Porco", "PRC", 1, ["CHC", "CHR"]),
         new("Pumpu", "PUM", 1, ["$QNN", "HNU", "PCM", "TRM"]),
         new("Puná and the coast", "PNA", 1, ["$PAC", "QIT", "TMB", "TMP"]),
         new("Puruhá", "PRH", 1, ["CRA", "QIT"]),
-        new("Quito", "QIT", 2, ["$QNN", "CRN", "PNA", "PRH"]),
+        new("Quito", "QIT", 1, ["$QNN", "CRN", "PNA", "PRH"]),
         new("Tarma", "TRM", 1, ["JAU", "PUM"]),
         new("The Madre de Dios forest", "MDD", 1, ["PCT", "QLL", "VLB"]),
         new("The Pasto frontier", "PAS", 1, ["CRN"]),
-        new("The Sacred Valley", "SVL", 2, ["CUZ", "PCT", "VLB"]),
+        new("The Sacred Valley", "SVL", 1, ["CUZ", "PCT", "VLB"]),
         new("Tiwanaku", "TWK", 1, ["$TTC", "LUP", "PCJ"]),
         new("Tucumán", "TCM", 1, ["$QNN", "CHC", "CLE", "DGT"]),
-        new("Tumbes", "TMB", 1, ["$CST", "$PAC", "LMB", "PNA", "PYT", "TMP"]),
-        new("Tumipampa", "TMP", 2, ["$QNN", "CRA", "PNA", "PYT", "TMB"]),
+        new("Tumbes", "TMB", 2, ["$CST", "$PAC", "LMB", "PNA", "PYT", "TMP"]),
+        new("Tumipampa", "TMP", 1, ["$QNN", "CRA", "PNA", "PYT", "TMB"]),
         new("Vilcabamba", "VLB", 1, ["ABN", "CUZ", "MDD", "SVL"]),
         new("Vilcas", "VLC", 1, ["$QNN", "ADH", "AYM", "JAU", "NZC"])
     ];

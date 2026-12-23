@@ -32,6 +32,18 @@
       "blurb": "Capital: Opus and Amphissa.",
       "today": "Phthiotis and Phocis"
     },
+    "DRS": {
+      "name": "Doris",
+      "icon": "",
+      "blurb": "Capital: Kytinion. The small upland the Spartans honoured as the homeland of the Dorians.",
+      "today": "Dorida, Phocis"
+    },
+    "MLS": {
+      "name": "Malis",
+      "icon": "",
+      "blurb": "Capital: Trachis. Its coast held the pass of Thermopylae.",
+      "today": "The Spercheios valley, Phthiotis"
+    },
     "EUB": {
       "name": "Euboea",
       "icon": "",
@@ -74,6 +86,12 @@
       "blurb": "Capital: Olynthus and Potidaea.",
       "today": "Chalkidiki"
     },
+    "AMP": {
+      "name": "Amphipolis",
+      "icon": "",
+      "blurb": "Capital: Amphipolis. An Athenian colony founded in 437 BC; the historian Thucydides was exiled for losing it in 424 BC.",
+      "today": "The lower Strymon, eastern Macedonia"
+    },
     "THR": {
       "name": "Thrace",
       "icon": "",
@@ -85,6 +103,12 @@
       "icon": "",
       "blurb": "Capital: Byzantium.",
       "today": "The Dardanelles and the Bosporus"
+    },
+    "CHS": {
+      "name": "The Chersonese",
+      "icon": "",
+      "blurb": "Capital: Sestos. Settled by Athenians since Miltiades ruled it in the sixth century BC.",
+      "today": "The Gallipoli peninsula, Turkey"
     },
     "CRN": {
       "name": "Corinthia",
@@ -146,6 +170,12 @@
       "blurb": "Capital: Corcyra.",
       "today": "Corfu"
     },
+    "KPH": {
+      "name": "Kephallenia and Zakynthos",
+      "icon": "",
+      "blurb": "Capital: Same.",
+      "today": "Kefalonia and Zakynthos"
+    },
     "CYC": {
       "name": "The Cyclades",
       "icon": "",
@@ -163,6 +193,24 @@
       "icon": "",
       "blurb": "Capital: Lindos and Ialysos.",
       "today": "Rhodes"
+    },
+    "KOS": {
+      "name": "Kos",
+      "icon": "",
+      "blurb": "Capital: Astypalaia. Home of Hippocrates, who was teaching medicine there at about this time.",
+      "today": "Kos"
+    },
+    "THS": {
+      "name": "Thasos",
+      "icon": "",
+      "blurb": "Capital: Thasos. An island rich in gold mines, which Athens forced back into its league in 463 BC.",
+      "today": "Thasos"
+    },
+    "LMN": {
+      "name": "Lemnos and Imbros",
+      "icon": "",
+      "blurb": "Capital: Myrina. Islands held by Athenian settlers, on the grain route from the Black Sea.",
+      "today": "Lemnos, Greece, and Gökçeada, Turkey"
     },
     "LES": {
       "name": "Lesbos",
@@ -221,7 +269,7 @@
     "$AEG": {
       "name": "Aegean Sea",
       "icon": "",
-      "blurb": "Links 18 places."
+      "blurb": "Links 24 places."
     },
     "$SAR": {
       "name": "Saronic Gulf",
@@ -236,7 +284,7 @@
     "$IOS": {
       "name": "Ionian Sea",
       "icon": "",
-      "blurb": "Links 7 places."
+      "blurb": "Links 8 places."
     }
   }
 }

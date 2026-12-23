@@ -5,12 +5,12 @@
 // historic regions; borders follow the usual maps of 1520 and should be checked against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'India1520Deck', title: 'India in 1520', year: 1520, tileSet: 'India1520', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.78), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'India1520Deck', title: 'India in 1520', year: 1520, tileSet: 'India1520', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.76), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players); 6 of 57 tiles have 2 copies' };
 
 export const provinces = [
   // The Lodi sultanate and the north
-  ['DLH', 'Delhi', 2, 'Delhi', 'Delhi and Haryana'],
-  ['AGR', 'Agra', 2, 'Agra', 'Agra, Uttar Pradesh'],
+  ['DLH', 'Delhi', 1, 'Delhi', 'Delhi and Haryana'],
+  ['AGR', 'Agra', 1, 'Agra', 'Agra, Uttar Pradesh'],
   ['DOA', 'The Doab', 1, 'Kanauj', 'western Uttar Pradesh'],
   ['JNP', 'Jaunpur', 1, 'Jaunpur', 'eastern Uttar Pradesh'],
   ['AWD', 'Awadh', 1, 'Ayodhya', 'central Uttar Pradesh'],
@@ -41,11 +41,11 @@ export const provinces = [
   ['ODS', 'Odisha', 1, 'Cuttack', 'Odisha, under the Gajapatis'],
   ['TRP', 'Tripura', 1, 'Udaipur', 'Tripura'],
   // The Deccan
-  ['AHN', 'Ahmadnagar', 2, 'Ahmadnagar', 'western Maharashtra'],
+  ['AHN', 'Ahmadnagar', 1, 'Ahmadnagar', 'western Maharashtra'],
   ['BRR', 'Berar', 1, 'Ellichpur', 'Vidarbha, Maharashtra'],
   ['BDR', 'Bidar', 1, 'Bidar', 'Bidar, Karnataka'],
-  ['BJP', 'Bijapur', 2, 'Bijapur', 'northern Karnataka'],
-  ['GLK', 'Golconda', 2, 'Golconda', 'Telangana'],
+  ['BJP', 'Bijapur', 1, 'Bijapur', 'northern Karnataka'],
+  ['GLK', 'Golconda', 1, 'Golconda', 'Telangana'],
   ['KNK', 'Konkan', 1, 'Dabhol', 'the Konkan coast'],
   ['GOA', 'Goa', 1, 'Velha Goa', 'Goa, Portuguese from 1510'],
   // Vijayanagara and the south
@@ -57,7 +57,7 @@ export const provinces = [
   ['TND', 'Tondaimandalam', 1, 'Kanchipuram', 'northern Tamil Nadu'],
   ['TNJ', 'Thanjavur', 1, 'Thanjavur', 'the Kaveri delta, Tamil Nadu'],
   ['MDR', 'Madurai', 1, 'Madurai', 'southern Tamil Nadu'],
-  ['MSU', 'Mysore', 1, 'Srirangapatna', 'southern Karnataka'],
+  ['MSU', 'Mysore', 2, 'Srirangapatna', 'southern Karnataka'],
   ['TLV', 'Tulu Nadu', 1, 'Barkur', 'coastal Karnataka'],
   ['CLC', 'Calicut', 1, 'Calicut', 'northern Kerala, under the Zamorin'],
   ['CCH', 'Cochin', 1, 'Cochin', 'central Kerala, Portuguese ally'],
@@ -81,8 +81,8 @@ export const borders = pairs(`
 export const links = [
   ['$GNG', 'The Ganges', 1, ['DOA', 'AWD', 'JNP', 'BHA', 'BNG']],
   ['$IDS', 'The Indus', 1, ['KBL', 'LHR', 'MUL', 'SND']],
-  ['$ARB', 'Arabian Sea', 1, ['SND', 'KTH', 'GUJ', 'KNK', 'GOA', 'TLV', 'CLC', 'CCH']],
-  ['$BOB', 'Bay of Bengal', 1, ['SNG', 'BNG', 'ODS', 'ANT', 'TND', 'TNJ', 'JFN']],
+  ['$ARB', 'Arabian Sea', 2, ['SND', 'KTH', 'GUJ', 'KNK', 'GOA', 'TLV', 'CLC', 'CCH']],
+  ['$BOB', 'Bay of Bengal', 2, ['SNG', 'BNG', 'ODS', 'ANT', 'TND', 'TNJ', 'JFN']],
   ['$PLK', 'Palk Strait', 1, ['MDR', 'JFN', 'KTE', 'VND']],
-  ['$GTR', 'The Grand Trunk Road', 1, ['KBL', 'LHR', 'DLH', 'AGR', 'JNP', 'BHA', 'BNG']],
+  ['$GTR', 'The Grand Trunk Road', 2, ['KBL', 'LHR', 'DLH', 'AGR', 'JNP', 'BHA', 'BNG']],
 ];

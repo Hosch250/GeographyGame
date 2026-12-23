@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Achaemenid Persia (500 BC) empire tile set: 30 provinces and 7 seas and rivers, 54 tiles in all. A history
+/// Achaemenid Persia (500 BC) empire tile set: 38 provinces and 8 seas and rivers, 57 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,43 +18,52 @@ public static class AchaemenidPersiaDeck
     public const int Year = -500;
 
     private static readonly Tile[] tiles = [
-        new("The Royal Road", "$ROY", 1, ["ARN", "ASY", "CIL", "CPD", "ELM", "SPA"]),
-        new("The Persian Gulf", "$PGF", 1, ["ARB", "BAB", "ELM", "MAK", "PRS"]),
-        new("The Mediterranean", "$MED", 1, ["CIL", "EBR", "EGT", "LIB", "SKU", "SPA", "YAU"]),
+        new("The Royal Road", "$ROY", 2, ["ARN", "ASY", "CIL", "CPD", "ELM", "SPA"]),
+        new("The Persian Gulf", "$PGF", 2, ["ARB", "BAB", "CRM", "ELM", "MAK", "PRS"]),
+        new("The Mediterranean", "$MED", 2, ["CIL", "EBR", "EGT", "KRA", "KYP", "LIB", "LYC", "SKU", "YAU"]),
         new("Darius's canal to the Red Sea", "$CNL", 1, ["ARB", "EGT"]),
         new("The Oxus", "$OXU", 1, ["BAC", "KHW", "SOG"]),
         new("The Indus", "$IND", 1, ["GAN", "HIN", "STG"]),
         new("The Caspian Sea", "$CAS", 1, ["ARN", "HYR", "KHW", "MED"]),
-        new("Across the River (Ebir-nari)", "EBR", 1, ["$MED", "ARB", "ASY", "CIL", "EGT"]),
+        new("The Black Sea", "$BLS", 1, ["CLC", "CPD", "PAP", "PHR", "SKU"]),
+        new("Across the River (Ebir-nari)", "EBR", 1, ["$MED", "ARB", "ASY", "CIL", "EGT", "KYP"]),
         new("Arabia", "ARB", 2, ["$CNL", "$PGF", "ASY", "BAB", "EBR", "EGT"]),
-        new("Arachosia", "ARC", 2, ["ARI", "BAC", "DRN", "MAK", "STG"]),
-        new("Aria (Haraiva)", "ARI", 2, ["ARC", "BAC", "DRN", "PTH"]),
-        new("Armenia (Armina)", "ARN", 1, ["$CAS", "$ROY", "ASY", "CPD", "MED"]),
-        new("Assyria (Athura)", "ASY", 3, ["$ROY", "ARB", "ARN", "BAB", "CIL", "CPD", "EBR", "MED"]),
-        new("Babylonia", "BAB", 2, ["$PGF", "ARB", "ASY", "ELM", "MED"]),
-        new("Bactria", "BAC", 2, ["$OXU", "ARC", "ARI", "GAN", "SOG"]),
-        new("Cappadocia (Katpatuka)", "CPD", 3, ["$ROY", "ARN", "ASY", "CIL", "PHR", "SPA"]),
-        new("Chorasmia", "KHW", 1, ["$CAS", "$OXU", "HYR", "PTH", "SKA", "SOG"]),
-        new("Cilicia", "CIL", 2, ["$MED", "$ROY", "ASY", "CPD", "EBR", "SPA"]),
-        new("Drangiana", "DRN", 1, ["ARC", "ARI", "MAK"]),
-        new("Egypt (Mudraya)", "EGT", 2, ["$CNL", "$MED", "ARB", "EBR", "KUS", "LIB"]),
-        new("Elam", "ELM", 2, ["$PGF", "$ROY", "BAB", "MED", "PRS"]),
+        new("Arachosia", "ARC", 1, ["ARI", "BAC", "DRN", "MAK", "STG"]),
+        new("Aria (Haraiva)", "ARI", 1, ["ARC", "BAC", "DRN", "MRG", "PTH"]),
+        new("Armenia (Armina)", "ARN", 2, ["$CAS", "$ROY", "ASY", "CLC", "CPD", "MED"]),
+        new("Assyria (Athura)", "ASY", 2, ["$ROY", "ARB", "ARN", "BAB", "CIL", "CPD", "EBR", "MED"]),
+        new("Babylonia", "BAB", 1, ["$PGF", "ARB", "ASY", "ELM", "MED"]),
+        new("Bactria", "BAC", 1, ["$OXU", "ARC", "ARI", "GAN", "MRG", "SOG"]),
+        new("Cappadocia (Katpatuka)", "CPD", 2, ["$BLS", "$ROY", "ARN", "ASY", "CIL", "CLC", "PAP", "PHR", "SPA"]),
+        new("Caria (Karka)", "KRA", 1, ["$MED", "LYC", "SPA", "YAU"]),
+        new("Carmania", "CRM", 1, ["$PGF", "DRN", "MAK", "PRS", "SAG"]),
+        new("Chorasmia", "KHW", 2, ["$CAS", "$OXU", "HYR", "MRG", "PTH", "SKA", "SOG"]),
+        new("Cilicia", "CIL", 2, ["$MED", "$ROY", "ASY", "CPD", "EBR", "KYP", "LYC", "SPA"]),
+        new("Colchis", "CLC", 1, ["$BLS", "ARN", "CPD"]),
+        new("Cyprus", "KYP", 1, ["$MED", "CIL", "EBR"]),
+        new("Drangiana", "DRN", 1, ["ARC", "ARI", "CRM", "MAK"]),
+        new("Egypt (Mudraya)", "EGT", 1, ["$CNL", "$MED", "ARB", "EBR", "KUS", "LIB"]),
+        new("Elam", "ELM", 1, ["$PGF", "$ROY", "BAB", "MED", "PRS"]),
         new("Gandhara", "GAN", 1, ["$IND", "BAC", "HIN", "STG"]),
-        new("Hellespontine Phrygia", "PHR", 1, ["CPD", "SKU", "SPA", "YAU"]),
+        new("Hellespontine Phrygia", "PHR", 1, ["$BLS", "CPD", "PAP", "SKU", "SPA", "YAU"]),
         new("Hyrcania", "HYR", 1, ["$CAS", "KHW", "MED", "PTH"]),
         new("India (Hindush)", "HIN", 1, ["$IND", "GAN", "MAK", "STG"]),
-        new("Ionia (Yauna)", "YAU", 1, ["$MED", "PHR", "SPA"]),
+        new("Ionia (Yauna)", "YAU", 1, ["$MED", "KRA", "PHR", "SPA"]),
         new("Kush", "KUS", 1, ["EGT"]),
         new("Libya (Putaya)", "LIB", 1, ["$MED", "EGT"]),
-        new("Lydia (Sparda)", "SPA", 2, ["$MED", "$ROY", "CIL", "CPD", "PHR", "YAU"]),
-        new("Maka", "MAK", 1, ["$PGF", "ARC", "DRN", "HIN", "PRS"]),
-        new("Media (Mada)", "MED", 3, ["$CAS", "ARN", "ASY", "BAB", "ELM", "HYR", "PRS", "PTH"]),
-        new("Parthia", "PTH", 2, ["ARI", "HYR", "KHW", "MED"]),
-        new("Persis (Pārsa)", "PRS", 2, ["$PGF", "ELM", "MAK", "MED"]),
+        new("Lycia", "LYC", 1, ["$MED", "CIL", "KRA", "SPA"]),
+        new("Lydia (Sparda)", "SPA", 2, ["$ROY", "CIL", "CPD", "KRA", "LYC", "PHR", "YAU"]),
+        new("Maka", "MAK", 1, ["$PGF", "ARC", "CRM", "DRN", "HIN"]),
+        new("Margiana", "MRG", 1, ["ARI", "BAC", "KHW", "PTH"]),
+        new("Media (Mada)", "MED", 2, ["$CAS", "ARN", "ASY", "BAB", "ELM", "HYR", "PRS", "PTH", "SAG"]),
+        new("Paphlagonia", "PAP", 1, ["$BLS", "CPD", "PHR"]),
+        new("Parthia", "PTH", 1, ["ARI", "HYR", "KHW", "MED", "MRG", "SAG"]),
+        new("Persis (Pārsa)", "PRS", 1, ["$PGF", "CRM", "ELM", "MED", "SAG"]),
+        new("Sagartia", "SAG", 1, ["CRM", "MED", "PRS", "PTH"]),
         new("Sattagydia", "STG", 1, ["$IND", "ARC", "GAN", "HIN"]),
         new("Sogdia", "SOG", 1, ["$OXU", "BAC", "KHW", "SKA"]),
         new("The Saka", "SKA", 1, ["KHW", "SOG"]),
-        new("Thrace (Skudra)", "SKU", 1, ["$MED", "PHR"])
+        new("Thrace (Skudra)", "SKU", 1, ["$BLS", "$MED", "PHR"])
     ];
 
     internal static IReadOnlyList<Tile> DistinctTiles => tiles;

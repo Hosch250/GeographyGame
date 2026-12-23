@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The United States in 1861 (AD 1861) empire tile set: 42 provinces and 9 seas and rivers, 57 tiles in all. A history
+/// The United States in 1861 (AD 1861) empire tile set: 42 provinces and 9 seas and rivers, 56 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -18,9 +18,9 @@ public static class UnitedStates1861Deck
     public const int Year = 1861;
 
     private static readonly Tile[] tiles = [
-        new("The Atlantic coast", "$ATL", 1, ["CT", "DE", "FL", "GA", "MA", "MD", "ME", "NC", "NH", "NJ", "NY", "RI", "SC", "VA"]),
+        new("The Atlantic coast", "$ATL", 2, ["CT", "DE", "FL", "GA", "MA", "MD", "ME", "NC", "NH", "NJ", "NY", "RI", "SC", "VA"]),
         new("The Gulf of Mexico", "$GUL", 1, ["AL", "FL", "LA", "MS", "TX"]),
-        new("The Mississippi", "$MIS", 1, ["AR", "IA", "IL", "KY", "LA", "MN", "MO", "MS", "TN", "WI"]),
+        new("The Mississippi", "$MIS", 2, ["AR", "IA", "IL", "KY", "LA", "MN", "MO", "MS", "TN", "WI"]),
         new("The Ohio River", "$OHR", 1, ["IL", "IN", "KY", "OH", "PA", "VA"]),
         new("The Great Lakes", "$GLK", 1, ["IL", "IN", "MI", "MN", "NY", "OH", "PA", "WI"]),
         new("The Pacific coast", "$PAC", 1, ["CA", "OR", "WAT"]),
@@ -50,23 +50,23 @@ public static class UnitedStates1861Deck
         new("Minnesota", "MN", 1, ["$GLK", "$MIS", "DKT", "IA", "WI"]),
         new("Mississippi", "MS", 1, ["$GUL", "$MIS", "AL", "AR", "LA", "TN"]),
         new("Missouri", "MO", 2, ["$MIS", "$ORT", "$OVL", "$PNY", "AR", "IA", "IL", "INT", "KS", "KY", "NET", "TN"]),
-        new("Nebraska Territory", "NET", 1, ["$ORT", "$PNY", "COT", "DKT", "IA", "KS", "MO", "UTT", "WAT"]),
+        new("Nebraska Territory", "NET", 2, ["$ORT", "$PNY", "COT", "DKT", "IA", "KS", "MO", "UTT", "WAT"]),
         new("Nevada Territory", "NVT", 1, ["$PNY", "CA", "NMT", "OR", "UTT", "WAT"]),
         new("New Hampshire", "NH", 1, ["$ATL", "MA", "ME", "VT"]),
         new("New Jersey", "NJ", 1, ["$ATL", "DE", "NY", "PA"]),
         new("New Mexico Territory", "NMT", 1, ["$OVL", "CA", "COT", "NVT", "TX", "UTT"]),
-        new("New York", "NY", 2, ["$ATL", "$GLK", "CT", "MA", "NJ", "PA", "VT"]),
+        new("New York", "NY", 1, ["$ATL", "$GLK", "CT", "MA", "NJ", "PA", "VT"]),
         new("North Carolina", "NC", 1, ["$ATL", "GA", "SC", "TN", "VA"]),
         new("Ohio", "OH", 1, ["$GLK", "$OHR", "IN", "KY", "MI", "PA", "VA"]),
         new("Oregon", "OR", 1, ["$ORT", "$PAC", "CA", "NVT", "WAT"]),
-        new("Pennsylvania", "PA", 2, ["$GLK", "$OHR", "DE", "MD", "NJ", "NY", "OH", "VA"]),
+        new("Pennsylvania", "PA", 1, ["$GLK", "$OHR", "DE", "MD", "NJ", "NY", "OH", "VA"]),
         new("Rhode Island", "RI", 1, ["$ATL", "CT", "MA"]),
         new("South Carolina", "SC", 1, ["$ATL", "GA", "NC"]),
         new("Tennessee", "TN", 2, ["$MIS", "AL", "AR", "GA", "KY", "MO", "MS", "NC", "VA"]),
-        new("Texas", "TX", 2, ["$GUL", "$OVL", "AR", "INT", "LA", "NMT"]),
+        new("Texas", "TX", 1, ["$GUL", "$OVL", "AR", "INT", "LA", "NMT"]),
         new("Utah Territory", "UTT", 1, ["$PNY", "COT", "NET", "NMT", "NVT", "WAT"]),
         new("Vermont", "VT", 1, ["MA", "NH", "NY"]),
-        new("Virginia", "VA", 2, ["$ATL", "$OHR", "KY", "MD", "NC", "OH", "PA", "TN"]),
+        new("Virginia", "VA", 1, ["$ATL", "$OHR", "KY", "MD", "NC", "OH", "PA", "TN"]),
         new("Washington Territory", "WAT", 1, ["$ORT", "$PAC", "DKT", "NET", "NVT", "OR", "UTT"]),
         new("Wisconsin", "WI", 1, ["$GLK", "$MIS", "IA", "IL", "MI", "MN"])
     ];
