@@ -15,6 +15,40 @@ const KINDS: { id: FeedbackKind; label: string }[] = [
 
 type Sending = "idle" | "sending" | "sent";
 
+const PLACEHOLDER: Partial<Record<FeedbackKind, string>> = {
+  WrongFact: "What's wrong, and what should it say? A source helps.",
+  Bug: "What happened, and what did you expect?",
+};
+
+/** What's shown once it's sent. */
+function Thanks({ onDone }: { onDone(): void }) {
+  return (
+    <div className="feedback-sent">
+      <span aria-hidden="true">🙏</span>
+      <h2 id="feedback-title">Thanks!</h2>
+      <p>Your feedback was sent. It's read by the person who makes Geo.Games.</p>
+      <div className="actions">
+        <button type="button" className="btn-gold" onClick={onDone} autoFocus>
+          Done
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/** Bug, wrong fact, idea or other. */
+function KindPicker({ kind, onKind }: { kind: FeedbackKind; onKind(kind: FeedbackKind): void }) {
+  return (
+    <div className="feedback-kinds" role="radiogroup" aria-label="Kind of feedback">
+      {KINDS.map((k) => (
+        <button key={k.id} type="button" role="radio" aria-checked={kind === k.id} className="feedback-kind" onClick={() => onKind(k.id)}>
+          {k.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 /**
  * A modal form for sending feedback. `context` names the place it's about when opened from a details sheet. Rendered
  * into the body, so it isn't clipped or restyled by the panel that opened it.
@@ -75,16 +109,7 @@ export default function FeedbackDialog({
       onOpen={() => textRef.current?.focus()}
     >
       {sending === "sent" ? (
-        <div className="feedback-sent">
-          <span aria-hidden="true">🙏</span>
-          <h2 id="feedback-title">Thanks!</h2>
-          <p>Your feedback was sent. It's read by the person who makes Geo.Games.</p>
-          <div className="actions">
-            <button type="button" className="btn-gold" onClick={close} autoFocus>
-              Done
-            </button>
-          </div>
-        </div>
+        <Thanks onDone={close} />
       ) : (
         <form onSubmit={submit}>
           <h2 id="feedback-title">Send feedback</h2>
@@ -95,33 +120,14 @@ export default function FeedbackDialog({
           ) : (
             <p>Found a bug, a wrong fact or have an idea? Tell us.</p>
           )}
-          <div className="feedback-kinds" role="radiogroup" aria-label="Kind of feedback">
-            {KINDS.map((k) => (
-              <button
-                key={k.id}
-                type="button"
-                role="radio"
-                aria-checked={kind === k.id}
-                className="feedback-kind"
-                onClick={() => setKind(k.id)}
-              >
-                {k.label}
-              </button>
-            ))}
-          </div>
+          <KindPicker kind={kind} onKind={setKind} />
           <textarea
             ref={textRef}
             aria-label="Your feedback"
             value={message}
             maxLength={MAX_LENGTH}
             rows={6}
-            placeholder={
-              kind === "WrongFact"
-                ? "What's wrong, and what should it say? A source helps."
-                : kind === "Bug"
-                  ? "What happened, and what did you expect?"
-                  : "What's on your mind?"
-            }
+            placeholder={PLACEHOLDER[kind] ?? "What's on your mind?"}
             onChange={(ev) => setMessage(ev.target.value)}
           />
           <div className="feedback-meta">

@@ -34,7 +34,19 @@ public sealed class SwapPlan
         n = current.Length;
         types = catalog.Count;
         this.cost = cost;
-        allowed = new bool[n, types];
+        allowed = Allowed(catalog, current, fits, cost);
+        double Price(int i, int t) => current[i] == t ? 0 : cost[t];
+        pre = Forward(catalog, allowed, Price);
+        suf = Backward(catalog, allowed, Price);
+        (offset, sumBase) = Sums();
+        Current = With(0, current[0]);
+    }
+
+    /// <summary>Whether each place may stand in each stop: it fits, no transport at either end, and it's priced or there already.</summary>
+    private static bool[,] Allowed(Catalog catalog, int?[] current, Func<int, int, bool> fits, double[] cost)
+    {
+        int n = current.Length, types = catalog.Count;
+        var allowed = new bool[n, types];
         for (var i = 0; i < n; i++)
         {
             for (var t = 0; t < types; t++)
@@ -43,9 +55,14 @@ public sealed class SwapPlan
             }
         }
 
-        double Price(int i, int t) => current[i] == t ? 0 : cost[t];
+        return allowed;
+    }
 
-        pre = new double[n, types];
+    /// <summary>Per stop and place: the soft-minimum cost of the stops before it, ending next to that place.</summary>
+    private static double[,] Forward(Catalog catalog, bool[,] allowed, Func<int, int, double> price)
+    {
+        int n = allowed.GetLength(0), types = allowed.GetLength(1);
+        var pre = new double[n, types];
         var f = new double[n, types];
         var buffer = new double[types];
         for (var i = 0; i < n; i++)
@@ -73,11 +90,19 @@ public sealed class SwapPlan
                     pre[i, t] = SoftMin(buffer, k);
                 }
 
-                f[i, t] = pre[i, t] + Price(i, t);
+                f[i, t] = pre[i, t] + price(i, t);
             }
         }
 
-        suf = new double[n, types];
+        return pre;
+    }
+
+    /// <summary>Per stop and place: the soft-minimum cost of the stops after it, starting next to that place.</summary>
+    private static double[,] Backward(Catalog catalog, bool[,] allowed, Func<int, int, double> price)
+    {
+        int n = allowed.GetLength(0), types = allowed.GetLength(1);
+        var suf = new double[n, types];
+        var buffer = new double[types];
         for (var i = n - 1; i >= 0; i--)
         {
             for (var t = 0; t < types; t++)
@@ -97,15 +122,21 @@ public sealed class SwapPlan
                 var k = 0;
                 foreach (var s in catalog.Adj[t])
                 {
-                    if (allowed[i + 1, s]) buffer[k++] = Price(i + 1, s) + suf[i + 1, s];
+                    if (allowed[i + 1, s]) buffer[k++] = price(i + 1, s) + suf[i + 1, s];
                 }
 
                 suf[i, t] = SoftMin(buffer, k);
             }
         }
 
-        offset = new double[n];
-        sumBase = new double[n];
+        return suf;
+    }
+
+    /// <summary>Per stop: the offset that keeps the exponentials in range, and the sum of every place's term at full price.</summary>
+    private (double[] Offset, double[] SumBase) Sums()
+    {
+        var off = new double[n];
+        var sums = new double[n];
         for (var i = 0; i < n; i++)
         {
             var min = double.PositiveInfinity;
@@ -115,17 +146,18 @@ public sealed class SwapPlan
                 min = Math.Min(min, pre[i, t] + suf[i, t]);
             }
 
-            offset[i] = double.IsFinite(min) ? min : 0;
+            off[i] = double.IsFinite(min) ? min : 0;
             var sum = 0.0;
             for (var t = 0; t < types; t++)
             {
-                sum += Term(i, t, cost[t]);
+                var x = pre[i, t] + cost[t] + suf[i, t];
+                sum += double.IsFinite(x) ? Math.Exp(-(x - off[i]) / Tau) : 0;
             }
 
-            sumBase[i] = sum;
+            sums[i] = sum;
         }
 
-        Current = With(0, current[0]);
+        return (off, sums);
     }
 
     private double Term(int i, int t, double price)

@@ -1,9 +1,99 @@
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import type { AchievementHints } from "../api/achievements";
 import { categoryOf, TIERS, TRIPLE_CROWN } from "./catalog";
 import Medal from "./Medal";
 import { deckLabel, formatDay, type AchievementItem } from "./model";
 import { Dialog } from "../ui/Dialog";
+
+/** A note over a row of chips. */
+function NoteChips({ note, children }: { note: string; children: ReactNode }) {
+  return (
+    <>
+      <p className="note">{note}</p>
+      <div className="chips">{children}</div>
+    </>
+  );
+}
+
+/** A Home turf tier: the ladder of tiers, the decks it was earned for, and the current run. */
+function HomeTurf({ item, items }: { item: AchievementItem; items: AchievementItem[] }) {
+  const { def, progress } = item;
+  return (
+    <>
+      <div className="ladder">
+        {TIERS.map((t, i) => {
+          const got = items.find((x) => x.def.id === t.id)?.earned;
+          return (
+            <span key={t.id} className="ladder-step">
+              {i > 0 && (
+                <span className="arrow" aria-hidden="true">
+                  →
+                </span>
+              )}
+              <span className={`rung${got ? " got" : ""}${t.id === def.id ? " here" : ""}`}>
+                {t.icon} {t.name}
+                <small>{t.need} in a row</small>
+              </span>
+            </span>
+          );
+        })}
+      </div>
+      {item.decks.length > 0 && (
+        <NoteChips note="Earned for:">
+          {item.decks.map((e) => (
+            <span key={e.gameId}>
+              <b>{deckLabel(e.deck!)}</b> · {formatDay(e.on)}
+            </span>
+          ))}
+        </NoteChips>
+      )}
+      {progress?.deck != null && (
+        <p className="run">
+          Current run: {deckLabel(progress.deck)}, {progress.have} in a row
+        </p>
+      )}
+    </>
+  );
+}
+
+/** What else there is to know about one achievement, if anything. */
+function Extra({ item, items, hints }: { item: AchievementItem; items: AchievementItem[]; hints: AchievementHints }) {
+  const { def, earned, progress } = item;
+  if (def.need) return <HomeTurf item={item} items={items} />;
+  if (def.id === "triple") {
+    return (
+      <NoteChips note="The three trails:">
+        {TRIPLE_CROWN.map((t) => (
+          <span key={t.id}>
+            {t.icon} <b>{t.name}</b> · {progress?.done?.includes(t.id) || earned ? "won" : "coming later"}
+          </span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.id === "early" || def.id === "owl") {
+    return (
+      <NoteChips note="Possible in these decks:">
+        {(def.id === "early" ? hints.earlyBird : hints.nightOwl).map((t) => (
+          <span key={t}>{deckLabel(t)}</span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.id === "dawn") {
+    return (
+      <NoteChips note="Pairs that border each other:">
+        {hints.dawnToDusk.map((p) => (
+          <span key={p.tileSet}>
+            <b>{deckLabel(p.tileSet)}</b> · {p.morning} → {p.evening}
+          </span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.id === "tmpl" && progress?.done?.length) return <p className="note">Won with template {progress.done.join(" and ")} so far.</p>;
+  return null;
+}
 
 /** How to earn an achievement, when it was earned, and what's done so far, in a dialog. */
 export default function AchievementDetail({
@@ -22,89 +112,6 @@ export default function AchievementDetail({
   const locked = !earned;
   const hidden = def.secret && locked;
   const cat = categoryOf(def);
-
-  let extra = null;
-  if (def.need) {
-    extra = (
-      <>
-        <div className="ladder">
-          {TIERS.map((t, i) => {
-            const got = items.find((x) => x.def.id === t.id)?.earned;
-            return (
-              <span key={t.id} className="ladder-step">
-                {i > 0 && (
-                  <span className="arrow" aria-hidden="true">
-                    →
-                  </span>
-                )}
-                <span className={`rung${got ? " got" : ""}${t.id === def.id ? " here" : ""}`}>
-                  {t.icon} {t.name}
-                  <small>{t.need} in a row</small>
-                </span>
-              </span>
-            );
-          })}
-        </div>
-        {item.decks.length > 0 && (
-          <>
-            <p className="note">Earned for:</p>
-            <div className="chips">
-              {item.decks.map((e) => (
-                <span key={e.gameId}>
-                  <b>{deckLabel(e.deck!)}</b> · {formatDay(e.on)}
-                </span>
-              ))}
-            </div>
-          </>
-        )}
-        {progress?.deck != null && (
-          <p className="run">
-            Current run: {deckLabel(progress.deck)}, {progress.have} in a row
-          </p>
-        )}
-      </>
-    );
-  } else if (def.id === "triple") {
-    extra = (
-      <>
-        <p className="note">The three trails:</p>
-        <div className="chips">
-          {TRIPLE_CROWN.map((t) => (
-            <span key={t.id}>
-              {t.icon} <b>{t.name}</b> · {progress?.done?.includes(t.id) || earned ? "won" : "coming later"}
-            </span>
-          ))}
-        </div>
-      </>
-    );
-  } else if (def.id === "early" || def.id === "owl") {
-    const decks = def.id === "early" ? hints.earlyBird : hints.nightOwl;
-    extra = (
-      <>
-        <p className="note">Possible in these decks:</p>
-        <div className="chips">
-          {decks.map((t) => (
-            <span key={t}>{deckLabel(t)}</span>
-          ))}
-        </div>
-      </>
-    );
-  } else if (def.id === "dawn") {
-    extra = (
-      <>
-        <p className="note">Pairs that border each other:</p>
-        <div className="chips">
-          {hints.dawnToDusk.map((p) => (
-            <span key={p.tileSet}>
-              <b>{deckLabel(p.tileSet)}</b> · {p.morning} → {p.evening}
-            </span>
-          ))}
-        </div>
-      </>
-    );
-  } else if (def.id === "tmpl" && progress?.done?.length) {
-    extra = <p className="note">Won with template {progress.done.join(" and ")} so far.</p>;
-  }
 
   return (
     <Dialog className="ach-detail" aria-labelledby="ach-detail-title" onClose={onClose}>
@@ -129,7 +136,7 @@ export default function AchievementDetail({
         <p className="how">
           {hidden ? "It's a surprise. It turns up when you do something unusual in a game." : def.how}
         </p>
-        {!hidden && extra}
+        {!hidden && <Extra item={item} items={items} hints={hints} />}
         <div className="acts">
           <button type="button" autoFocus onClick={onClose}>
             Close

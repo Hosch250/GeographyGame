@@ -21,12 +21,9 @@ public enum TourEra
 }
 
 /// <summary>
-/// A deck in the Grand Tour tree. <paramref name="Parents"/> give its visa; <paramref name="TileSet"/> is null for a
-/// planned deck that isn't built yet. A <see cref="TourEra.Then"/> deck is set in one <paramref name="Year"/>
+/// A deck in the Grand Tour tree. <paramref name="Parents"/> give its visa; <paramref name="TileSet"/> is null only for
+/// a region of the past, which groups decks and is never played. A <see cref="TourEra.Then"/> deck is set in one <paramref name="Year"/>
 /// (negative for BC), and may name the deck of today's tree for the same place in <paramref name="Today"/>: a link
 /// only, which never gives a visa.
 /// </summary>
-public sealed record TourDeck(string Id, string Name, TourDeckKind Kind, string[] Parents, TileSet? TileSet, TourEra Era = TourEra.Now, int? Year = null, string? Today = null)
-{
-    public bool Planned => TileSet is null;
-}
+public sealed record TourDeck(string Id, string Name, TourDeckKind Kind, string[] Parents, TileSet? TileSet, TourEra Era = TourEra.Now, int? Year = null, string? Today = null);

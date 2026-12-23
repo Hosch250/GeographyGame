@@ -55,6 +55,54 @@ function Field({
   );
 }
 
+type User = ReturnType<typeof useUser>;
+
+/** Signs up, logs in or changes the password, and says how it went for a toast. */
+async function authenticate(
+  mode: AuthMode,
+  { name, current, password }: { name: string; current: string; password: string },
+  me: NonNullable<User["me"]>,
+  switchTo: User["switchTo"],
+) {
+  const api = accountApi();
+  const signIn = (signed: SignedIn) =>
+    switchTo({ userId: signed.userId, name: signed.name, color: signed.color, username: signed.username });
+  if (mode === "register") {
+    const signed = await api.register(name, password);
+    // with no name on the account (its save never got there), the server falls back to the username: keep the name played under
+    const kept = me.name.trim();
+    if (kept && kept !== signed.name) {
+      api.saveProfile({ name: kept }).catch(() => {
+        // the account page saves it the next time it opens
+      });
+    }
+    signIn({ ...signed, name: kept || signed.name, color: me.color ?? signed.color });
+    return `You're signed up as ${signed.username}`;
+  }
+  if (mode === "login") {
+    const signed = await api.login(name, password);
+    signIn(signed);
+    return `Welcome back, ${signed.name || signed.username}`;
+  }
+  await api.changePassword(current, password);
+  return "Password changed";
+}
+
+/** Between logging in and signing up. */
+function ModeSwitch({ mode, onSwitch }: { mode: AuthMode; onSwitch(next: AuthMode): void }) {
+  if (mode === "password") return null;
+  const [ask, next, label]: [string, AuthMode, string] =
+    mode === "login" ? ["New here?", "register", "Create an account"] : ["Already have one?", "login", "Log in"];
+  return (
+    <p className="auth-switch">
+      {ask}{" "}
+      <button type="button" className="linkish" onClick={() => onSwitch(next)}>
+        {label}
+      </button>
+    </p>
+  );
+}
+
 /**
  * Log in, sign up or change the password. Opened from the home page and the account page; the mode can be switched
  * between log in and sign up from inside. Remount it (a new key) to start with empty fields.
@@ -92,36 +140,13 @@ export default function AuthDialog({
     setError(undefined);
   };
 
-  const signIn = (signed: SignedIn) => {
-    switchTo({ userId: signed.userId, name: signed.name, color: signed.color, username: signed.username });
-  };
-
   const submit = async (ev: FormEvent) => {
     ev.preventDefault();
     if (busy || !ready || !me) return;
-    const api = accountApi();
     setBusy(true);
     setError(undefined);
     try {
-      if (mode === "register") {
-        const signed = await api.register(name, password);
-        // with no name on the account (its save never got there), the server falls back to the username: keep the name played under
-        const kept = me.name.trim();
-        if (kept && kept !== signed.name) {
-          api.saveProfile({ name: kept }).catch(() => {
-            // the account page saves it the next time it opens
-          });
-        }
-        signIn({ ...signed, name: kept || signed.name, color: me.color ?? signed.color });
-        onDone(`You're signed up as ${signed.username}`);
-      } else if (mode === "login") {
-        const signed = await api.login(name, password);
-        signIn(signed);
-        onDone(`Welcome back, ${signed.name || signed.username}`);
-      } else {
-        await api.changePassword(current, password);
-        onDone("Password changed");
-      }
+      onDone(await authenticate(mode, { name, current, password }, me, switchTo));
     } catch (e) {
       setError(e instanceof Error ? e.message : "That didn't work");
     } finally {
@@ -187,22 +212,7 @@ export default function AuthDialog({
             {busy ? "…" : text.submit}
           </button>
         </div>
-        {mode === "login" && (
-          <p className="auth-switch">
-            New here?{" "}
-            <button type="button" className="linkish" onClick={() => switchMode("register")}>
-              Create an account
-            </button>
-          </p>
-        )}
-        {mode === "register" && (
-          <p className="auth-switch">
-            Already have one?{" "}
-            <button type="button" className="linkish" onClick={() => switchMode("login")}>
-              Log in
-            </button>
-          </p>
-        )}
+        <ModeSwitch mode={mode} onSwitch={switchMode} />
       </form>
     </Dialog>
   );

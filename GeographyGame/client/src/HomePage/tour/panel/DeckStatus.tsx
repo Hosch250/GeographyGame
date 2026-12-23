@@ -1,16 +1,11 @@
 import type { Status, Tour, TourNode } from "../model";
-import { PLAN_WAVES } from "../tourDecks";
-
-const list = (names: string[]) =>
-  names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : (names[0] ?? "");
 
 type Props = { tour: Tour; deck: TourNode; status: Status };
 
-/** The deck's standing: planned, free play, stamped, open, or the visa it still needs and why. */
+/** The deck's standing: free play, stamped, open, or the visa it still needs and why. */
 export function DeckStatus({ tour, deck: d, status }: Props) {
   const kids = tour.childrenOf(d.id);
   const nextVisas = kids.length ? "; winning earns the next visas" : "";
-  const parentNames = d.parents.map((q) => tour.byId[q].name);
 
   if (d.kind === "region") {
     return (
@@ -22,18 +17,6 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
   }
 
   switch (status) {
-    case "planned": {
-      const built = kids.filter((k) => !k.planned);
-      const deep = d.kind === "trail" || d.kind === "journey";
-      return (
-        <div className="p-status planned">
-          <h4>🛠 Planned</h4>
-          Not built yet, part of {PLAN_WAVES[d.planned ?? "world"]}.{deep && ` It will open with a win on ${list(parentNames)}.`}
-          {built.length > 0 &&
-            ` Until it is, ${built.map((k) => k.name).join(" and ")} keep${built.length > 1 ? "" : "s"} ${parentNames.join(" and ")}'s visa.`}
-        </div>
-      );
-    }
     case "free":
       return (
         <div className="p-status free">

@@ -12,13 +12,12 @@ import "../achievements/achievements.css";
 const SEEN_KEY = (gameId: string) => `achievements-seen-${gameId}`;
 
 /**
- * When a Grand Tour game the player is in ends, says who won and shows the achievements the game earned them, one
- * after another, with the one they're closest to next. Once per game, and only when there's something to show; `onDone` runs when it's closed or not shown.
+ * The achievements a finished Grand Tour game earned the player, fetched once per game; `onDone` runs straight away
+ * when there's nothing to show.
  */
-export default function GameOverCard({ game, onDone }: { game: Game; onDone(): void }) {
+function useGameAchievements(game: Game, onDone: () => void) {
   const { me } = useUser();
   const [result, setResult] = useState<GameAchievements>();
-  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate, game.goalsOn);
   const asked = useRef(false);
 
   const ended = game.gameState === GameState.Finished && game.winningPlayerIndex !== null;
@@ -44,13 +43,11 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
       () => onDone(),
     );
   }, [ended, applies, me, game.id, onDone]);
+  return [result, setResult] as const;
+}
 
-  if (!result) return null;
-
-  const close = () => {
-    setResult(undefined);
-    onDone();
-  };
+/** Who won, the deck, and the goal the winner's route met. */
+function WinHead({ game }: { game: Game }) {
   const winner = game.players[game.winningPlayerIndex!];
   const won = winner?.isMe === true;
   const trip = game.destination != null;
@@ -58,55 +55,80 @@ export default function GameOverCard({ game, onDone }: { game: Game; onDone(): v
   const done = route ? (route.kind === 0 ? "Trail complete" : "Journey complete") : trip ? "Trip planned" : "Route complete";
   const finished = route ? (route.kind === 0 ? "finished the trail" : "finished the journey") : trip ? "planned their trip" : "completed their route";
   const title = won ? `${done}. You win!` : `${winner?.name ?? "Someone"} ${finished} and wins!`;
+  return (
+    <div className="win-head">
+      <div className="trophy" aria-hidden="true">
+        {won ? "🏆" : "🧭"}
+      </div>
+      <div>
+        <h2 id="win-title">{title}</h2>
+        <p>
+          {deckLabel(game.tileSet)} · {game.players.length} players
+        </p>
+        {winner?.goal && (
+          <p className="win-goal">
+            {won ? "Your" : `${winner.name}'s`} route met {winner.goal.icon} {winner.goal.title}.
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** The achievements earned, each turning up after the one before. */
+function EarnedList({ earned }: { earned: GameAchievements["earned"] }) {
+  return (
+    <ul className="earned">
+      {earned.map((e, i) => {
+        const def = ACHIEVEMENT_BY_ID[e.id];
+        if (!def) return null;
+        return (
+          <li
+            key={`${e.id}-${e.deck}`}
+            className="earned-item"
+            style={{ animationDelay: `${0.25 + i * 0.45}s`, "--c": categoryOf(def).color } as CSSProperties}
+          >
+            <Medal def={def} />
+            <div>
+              <b>
+                {earnedTitle(def, e)}
+                <span className="new">NEW</span>
+              </b>
+              <small>{e.why ?? def.how}</small>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/**
+ * When a Grand Tour game the player is in ends, says who won and shows the achievements the game earned them, one
+ * after another, with the one they're closest to next. Once per game, and only when there's something to show; `onDone` runs when it's closed or not shown.
+ */
+export default function GameOverCard({ game, onDone }: { game: Game; onDone(): void }) {
+  const [result, setResult] = useGameAchievements(game, onDone);
+  const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate, game.goalsOn);
+
+  if (!result) return null;
+
+  const close = () => {
+    setResult(undefined);
+    onDone();
+  };
+  const won = game.players[game.winningPlayerIndex!]?.isMe === true;
   const nearly = result.nearly && ACHIEVEMENT_BY_ID[result.nearly.id];
 
   return (
     <div className="ach-scrim" onClick={(e) => e.target === e.currentTarget && close()}>
       <div className="win-card" role="dialog" aria-modal="true" aria-labelledby="win-title">
-        <div className="win-head">
-          <div className="trophy" aria-hidden="true">
-            {won ? "🏆" : "🧭"}
-          </div>
-          <div>
-            <h2 id="win-title">{title}</h2>
-            <p>
-              {deckLabel(game.tileSet)} · {game.players.length} players
-            </p>
-            {winner?.goal && (
-              <p className="win-goal">
-                {won ? "Your" : `${winner.name}'s`} route met {winner.goal.icon} {winner.goal.title}.
-              </p>
-            )}
-          </div>
-        </div>
+        <WinHead game={game} />
         <div className="earned-title">
           <h3>Achievements earned</h3>
           <span>{result.earned.length ? `${result.earned.length} new` : "None new this time"}</span>
         </div>
-        {result.earned.length > 0 && (
-          <ul className="earned">
-            {result.earned.map((e, i) => {
-              const def = ACHIEVEMENT_BY_ID[e.id];
-              if (!def) return null;
-              return (
-                <li
-                  key={`${e.id}-${e.deck}`}
-                  className="earned-item"
-                  style={{ animationDelay: `${0.25 + i * 0.45}s`, "--c": categoryOf(def).color } as CSSProperties}
-                >
-                  <Medal def={def} />
-                  <div>
-                    <b>
-                      {earnedTitle(def, e)}
-                      <span className="new">NEW</span>
-                    </b>
-                    <small>{e.why ?? def.how}</small>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+        {result.earned.length > 0 && <EarnedList earned={result.earned} />}
         {!won && result.earned.length > 0 && <p className="loser-note">Losing still counts: every finished game moves you along.</p>}
         {nearly && result.nearly && (
           <div className="nearly">

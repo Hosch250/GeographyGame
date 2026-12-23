@@ -19,7 +19,7 @@ const BOXES: Record<string, [number, number, number, number]> = {
   oc: [108, -50, 182, 2],
 };
 
-const PIN_FILL: Partial<Record<Status, string>> = { open: "#f5b13d", locked: "#43577a", planned: "#0b1626" };
+const PIN_FILL: Partial<Record<Status, string>> = { open: "#f5b13d", locked: "#43577a" };
 
 /** Cities get a pin, and countries with no city deck under them. */
 const pinDecks = (tour: Tour) => tour.decks.filter((d) => d.at && (d.kind === "city" || (d.kind === "country" && !tour.childrenOf(d.id).length)));
@@ -79,10 +79,7 @@ export default function TourMap({
           const sel = selected === d.id;
           const r = (sel ? 7 : d.kind === "city" ? 5 : 6) * k;
           const fill = PIN_FILL[st] ?? tour.colorOf(d);
-          const ring =
-            st === "planned"
-              ? { stroke: "#7d91ad", strokeDasharray: `${1.6 * k} ${1.2 * k}`, strokeWidth: 1.4 * k }
-              : { stroke: sel ? "#fff" : "#0b1626", strokeWidth: (sel ? 2 : 1.2) * k };
+          const ring = { stroke: sel ? "#fff" : "#0b1626", strokeWidth: (sel ? 2 : 1.2) * k };
           return (
             <g
               key={d.id}
@@ -110,16 +107,12 @@ export default function TourMap({
       <div className="map-key">
         {failed && <span>The map outlines didn't load.</span>}
         {mode === "free" ? (
-          <>
-            <span><i style={{ background: "#4f7fd1" }} />Deck</span>
-            <span><i style={{ border: "1.5px dotted #7d91ad" }} />Planned</span>
-          </>
+          <span><i style={{ background: "#4f7fd1" }} />Deck</span>
         ) : (
           <>
             <span><i style={{ background: "#4f7fd1" }} />Stamped</span>
             <span><i style={{ background: "#f5b13d" }} />Visa · play</span>
             <span><i style={{ background: "#43577a" }} />Locked</span>
-            <span><i style={{ border: "1.5px dotted #7d91ad" }} />Planned</span>
           </>
         )}
         <span>

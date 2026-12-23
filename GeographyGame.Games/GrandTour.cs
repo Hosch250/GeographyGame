@@ -5,9 +5,7 @@
 /// other visas: today's world (<see cref="Decks"/>) and the past (<see cref="Then"/>, design/historical-geography.md).
 /// <para>
 /// Today's six continents are open to everyone. Every other deck needs a visa from each of its parents, and a parent
-/// gives its visa once the player has won a Grand Tour game on it. A planned parent can't be won yet, so until it's
-/// built the decks under it keep the visa it would need itself: Los Angeles sits under the planned USA, so a win on
-/// North America opens it.
+/// gives its visa once the player has won a Grand Tour game on it.
 /// </para>
 /// <para>
 /// The past's continents are only regions: they group the decks and give no visas. A deck with no history deck above
@@ -19,7 +17,7 @@ public static class GrandTour
     private static readonly TourTree now = new(GrandTourTree.Decks);
     private static readonly TourTree then = new(HistoryTree.Decks);
 
-    /// <summary>Today's decks in display order: continents, built decks, planned decks, then trails and journeys.</summary>
+    /// <summary>Today's decks in display order: continents, countries and cities, then trails and journeys.</summary>
     public static IReadOnlyList<TourDeck> Decks => now.Decks;
 
     /// <summary>The past's decks in display order: the regions, then each region's empires, cities, trails and journeys.</summary>
@@ -49,8 +47,8 @@ public static class GrandTour
     public static bool HasVisa(TourDeck deck, Func<TileSet, bool> won) => TreeOf(deck).HasVisa(deck, won);
 
     /// <summary>
-    /// The built decks a player must win on to get the deck's visa, a planned parent standing in for its own
-    /// requirement. Empty for a continent, a region and a starting deck.
+    /// The decks a player must win on to get the deck's visa: its parents but a region. Empty for a continent, a region
+    /// and a starting deck.
     /// </summary>
     public static IReadOnlyList<TourDeck> Requirement(TourDeck deck) => TreeOf(deck).Requirement(deck);
 
@@ -65,7 +63,7 @@ public static class GrandTour
     public static string VisaNeeded(TileSet tileSet, Func<TileSet, bool> won)
     {
         var deck = For(tileSet)!;
-        var missing = Requirement(deck).Where(p => !won(p.TileSet!.Value)).Select(p => p.Name).ToList();
+        var missing = Requirement(deck).Where(p => p.TileSet is not { } t || !won(t)).Select(p => p.Name).ToList();
         var names = missing.Count > 1 ? $"{string.Join(", ", missing[..^1])} and {missing[^1]}" : missing.FirstOrDefault() ?? "its parent deck";
         return $"Win a game on {names} to get a visa for {deck.Name}.";
     }
@@ -84,14 +82,11 @@ public static class GrandTour
             deck.Parents.Select(p => byId[p]).Where(p => p.Kind != TourDeckKind.Region);
 
         public bool HasVisa(TourDeck deck, Func<TileSet, bool> won) =>
-            deck.Kind is TourDeckKind.Continent or TourDeckKind.Region || Gates(deck).All(p => OpensChildren(p, won));
-
-        private bool OpensChildren(TourDeck deck, Func<TileSet, bool> won) =>
-            deck.TileSet is { } tileSet ? won(tileSet) : HasVisa(deck, won);
+            deck.Kind is TourDeckKind.Continent or TourDeckKind.Region || Gates(deck).All(p => p.TileSet is { } tileSet && won(tileSet));
 
         public IReadOnlyList<TourDeck> Requirement(TourDeck deck) =>
             deck.Kind is TourDeckKind.Continent or TourDeckKind.Region
                 ? []
-                : [.. Gates(deck).SelectMany(p => p.Planned ? Requirement(p) : [p]).Distinct()];
+                : [.. Gates(deck)];
     }
 }

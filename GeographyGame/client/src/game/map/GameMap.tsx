@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { deckForTileSet, useAtlas } from "../../atlas/data";
+import { deckForTileSet, useAtlas, type Atlas, type Deck } from "../../atlas/data";
 import { MapView, type MapHandle } from "../../atlas/MapView";
 import { shownMode, useMapMode } from "../hooks/useMapMode";
 import { sameTarget, type Target } from "../../atlas/target";
@@ -23,6 +23,41 @@ function mainCluster(pts: Pt[]): Pt[] {
   return near.length ? near : pts;
 }
 
+/** The place or link a code names, if it's in the atlas (a link only in this deck). */
+function targetIn(atlas: Atlas | null | undefined, deck: Deck | null, code: string | null): Target | null {
+  if (!code || !atlas) return null;
+  if (code.startsWith("$")) return deck?.tile[code] ? { t: "link", d: deck.id, c: code } : null;
+  return atlas.places[code] ? { t: "place", c: code } : null;
+}
+
+/** An empire deck has a road map of its own, with a seat for each province. */
+function useEmpirePins(tileSet: number | undefined) {
+  const empire = tileSet != null ? EMPIRES.find((e) => e.tileSet === tileSet) : undefined;
+  const empirePins = useMemo<PlacePin[] | null>(
+    () => (empire ? Object.entries(empire.provinces).map(([code, [name, , lon, lat]]) => ({ code, name, icon: "", lat, lon })) : null),
+    [empire],
+  );
+  return { empire, empirePins };
+}
+
+/** Hovering a pin lights its tiles; clicking one opens its details. */
+function usePinHandler(setPlace: (code: string) => void, setHoverIso: (code: string | null) => void) {
+  // a pin hover sets the shared hover only when it changes, so moving over the map doesn't clear a tile's
+  const lastPin = useRef<string | null>(null);
+  return useCallback(
+    (code: string | null, select: boolean) => {
+      if (select) {
+        if (code) setPlace(code);
+        return;
+      }
+      if (code === lastPin.current) return;
+      lastPin.current = code;
+      setHoverIso(code);
+    },
+    [setPlace, setHoverIso],
+  );
+}
+
 /**
  * The atlas map behind the game panels, in place of the old placeholder. It shows the game's deck; the viewer's route
  * places get gold rings; hovering a tile lights up its country (and hovering a country lights up its tiles); clicking
@@ -42,12 +77,7 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   const { mode: savedMode, month } = useMapMode();
   const mode = shownMode(savedMode, !!country);
   const { destination, pins } = useDestinationPins(country ? tileSet : undefined);
-  // an empire deck has a road map of its own, with a seat for each province
-  const empire = tileSet != null ? EMPIRES.find((e) => e.tileSet === tileSet) : undefined;
-  const empirePins = useMemo<PlacePin[] | null>(
-    () => (empire ? Object.entries(empire.provinces).map(([code, [name, , lon, lat]]) => ({ code, name, icon: "", lat, lon })) : null),
-    [empire],
-  );
+  const { empire, empirePins } = useEmpirePins(tileSet);
   const spots = useMemo<PinSpot[] | undefined>(
     () => pins?.map((p) => { const [x, y] = projLL([p.lon, p.lat]); return { code: p.code, name: p.name, icon: p.icon, x, y }; }),
     [pins],
@@ -60,30 +90,15 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   }, [atlas, country, destination, spots]);
 
   const deck = atlas && tileSet != null ? deckForTileSet(atlas, tileSet) : null;
-  const ext: Target | null = hoverIso && atlas && (hoverIso.startsWith("$") ? deck?.tile[hoverIso] : atlas.places[hoverIso])
-    ? hoverIso.startsWith("$") ? { t: "link", d: deck!.id, c: hoverIso } : { t: "place", c: hoverIso }
-    : null;
+  const ext = targetIn(atlas, deck, hoverIso);
   // a destination place's code can match a country's ("CAN" is Canberra in Sydney), so it never selects on the map
-  const selected: Target | null = place && atlas && !country ? (place.startsWith("$") ? (deck?.tile[place] ? { t: "link", d: deck.id, c: place } : null) : atlas.places[place] ? { t: "place", c: place } : null) : null;
+  const selected = country ? null : targetIn(atlas, deck, place);
   const rings = useMemo(() => route?.filter((c) => !c.startsWith("$")), [route]);
   const pinState = useMemo<PinState>(
     () => ({ route: new Set(rings), hover: hoverIso, selected: country ? place : null }),
     [rings, hoverIso, country, place],
   );
-  // a pin hover sets the shared hover only when it changes, so moving over the map doesn't clear a tile's
-  const lastPin = useRef<string | null>(null);
-  const onPin = useCallback(
-    (code: string | null, select: boolean) => {
-      if (select) {
-        if (code) setPlace(code);
-        return;
-      }
-      if (code === lastPin.current) return;
-      lastPin.current = code;
-      setHoverIso(code);
-    },
-    [setPlace, setHoverIso],
-  );
+  const onPin = usePinHandler(setPlace, setHoverIso);
 
   const onHover = useCallback(
     (t: Target | null) => {

@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, type RefObject } from "react";
 import { pinAt } from "../../../atlas/Pins";
+import { flyCam, PanZoom } from "../../../ui/panZoom";
 import type { Box, CityMapFile } from "./cityMapFile";
 
 /**
@@ -36,27 +37,8 @@ export function useCityCamera(
       const zoom = C.k < C.homeK * 0.35 ? "far" : C.k > C.homeK * 2.5 ? "near" : "mid";
       if (svg.dataset.zoom !== zoom) svg.dataset.zoom = zoom;
     };
-    const fly = (b: Box, instant: boolean) => {
-      const to = { x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, k: fitK(b, Math.min(40, C.vw / 12)) };
-      cancelAnimationFrame(C.anim);
-      if (instant) {
-        Object.assign(C, to);
-        apply();
-        return;
-      }
-      const from = { x: C.x, y: C.y, k: C.k }, t0 = performance.now();
-      svg.classList.add("panning");
-      const step = (now: number) => {
-        const t = Math.min(1, (now - t0) / 600), e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-        C.k = Math.exp(Math.log(from.k) + (Math.log(to.k) - Math.log(from.k)) * e);
-        C.x = from.x + (to.x - from.x) * e;
-        C.y = from.y + (to.y - from.y) * e;
-        apply();
-        if (t < 1) C.anim = requestAnimationFrame(step);
-        else svg.classList.remove("panning");
-      };
-      C.anim = requestAnimationFrame(step);
-    };
+    const fly = (b: Box, instant: boolean) =>
+      flyCam(svg, C, { x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, k: fitK(b, Math.min(40, C.vw / 12)) }, apply, instant);
 
     const resize = () => {
       const r = svg.getBoundingClientRect();
@@ -75,106 +57,21 @@ export function useCityCamera(
     ro.observe(svg);
     resize();
 
-    /* pointer: drag to pan, wheel and pinch to zoom, hover and tap the pins */
-    const pointers = new Map<number, { x: number; y: number }>();
-    let drag: { x: number; y: number; cx: number; cy: number; moved: boolean } | null = null;
-    let pinch: { d: number; k: number; wx: number; wy: number } | null = null;
-    const rect = () => svg.getBoundingClientRect();
-    const zoomAround = (mx: number, my: number, k: number) => {
-      const wx = C.x + (mx - C.vw / 2) / C.k, wy = C.y + (my - C.vh / 2) / C.k;
-      C.k = k;
-      apply();
-      C.x = wx - (mx - C.vw / 2) / C.k;
-      C.y = wy - (my - C.vh / 2) / C.k;
-      apply();
-    };
-    const pinchInfo = () => {
-      const [a, b] = [...pointers.values()];
-      const r = rect();
-      return { d: Math.hypot(a.x - b.x, a.y - b.y), mx: (a.x + b.x) / 2 - r.left, my: (a.y + b.y) / 2 - r.top };
-    };
-    const down = (e: PointerEvent) => {
-      if (e.button !== 0) return;
-      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      svg.setPointerCapture(e.pointerId);
-      cancelAnimationFrame(C.anim);
-      if (pointers.size === 2) {
-        const { d, mx, my } = pinchInfo();
-        pinch = { d, k: C.k, wx: C.x + (mx - C.vw / 2) / C.k, wy: C.y + (my - C.vh / 2) / C.k };
-        drag = null;
-        svg.classList.add("panning");
-      } else if (pointers.size === 1) {
-        drag = { x: e.clientX, y: e.clientY, cx: C.x, cy: C.y, moved: false };
-      }
-    };
-    const move = (e: PointerEvent) => {
-      if (pointers.has(e.pointerId)) pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      if (pinch && pointers.size >= 2) {
-        const { d, mx, my } = pinchInfo();
-        C.k = (pinch.k * d) / Math.max(pinch.d, 1);
-        apply();
-        C.x = pinch.wx - (mx - C.vw / 2) / C.k;
-        C.y = pinch.wy - (my - C.vh / 2) / C.k;
-        apply();
-        return;
-      }
-      if (drag) {
-        const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
-        if (!drag.moved && Math.hypot(dx, dy) > 4) {
-          drag.moved = true;
-          svg.classList.add("dragging", "panning");
-          onPinRef.current(null, false);
-        }
-        if (drag.moved) {
-          C.x = drag.cx - dx / C.k;
-          C.y = drag.cy - dy / C.k;
-          apply();
-          return;
-        }
-      }
-      if (e.pointerType === "mouse" || e.pointerType === "pen") onPinRef.current(pinAt(svg, e.clientX, e.clientY), false);
-    };
-    const up = (e: PointerEvent) => {
-      const wasPinch = !!pinch;
-      pointers.delete(e.pointerId);
-      if (pointers.size < 2) pinch = null;
-      if (wasPinch) {
-        if (!pointers.size) svg.classList.remove("panning");
-        drag = null;
-        return;
-      }
-      const wasDrag = drag?.moved;
-      drag = null;
-      svg.classList.remove("dragging", "panning");
-      if (!wasDrag && e.type === "pointerup") {
+    const gestures = new PanZoom(svg, C, {
+      clampK: (k) => Math.max(minK(), Math.min(C.homeK * 60, k)),
+      apply,
+      onDragStart: () => onPinRef.current(null, false),
+      onHover: (e) => onPinRef.current(pinAt(svg, e.clientX, e.clientY), false),
+      onTap: (e) => {
         const pin = pinAt(svg, e.clientX, e.clientY);
         if (pin) onPinRef.current(pin, true);
-      }
-    };
-    const leave = () => {
-      if (!drag) onPinRef.current(null, false);
-    };
-    const wheel = (e: WheelEvent) => {
-      e.preventDefault();
-      cancelAnimationFrame(C.anim);
-      const r = rect();
-      zoomAround(e.clientX - r.left, e.clientY - r.top, C.k * Math.exp(-e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0015)));
-    };
-    svg.addEventListener("pointerdown", down);
-    svg.addEventListener("pointermove", move);
-    svg.addEventListener("pointerup", up);
-    svg.addEventListener("pointercancel", up);
-    svg.addEventListener("pointerleave", leave);
-    svg.addEventListener("wheel", wheel, { passive: false });
+      },
+      onLeave: () => onPinRef.current(null, false),
+    });
     return () => {
       ro.disconnect();
       cancelAnimationFrame(C.anim);
-      svg.removeEventListener("pointerdown", down);
-      svg.removeEventListener("pointermove", move);
-      svg.removeEventListener("pointerup", up);
-      svg.removeEventListener("pointercancel", up);
-      svg.removeEventListener("pointerleave", leave);
-      svg.removeEventListener("wheel", wheel);
+      gestures.dispose();
     };
   }, [map, svgRef, camRef]);
 }

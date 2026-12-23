@@ -45,8 +45,8 @@ function groupsOf(tour: Tour, top: TourNode | null): [string, TourNode[]][] {
 export default function TourLevel({ tour, mode, at, selected, fresh, width, motion, onPick, onGo }: Props) {
   const top = at === "world" ? null : tour.byId[at];
   const { parentX, clouds, height } = layoutLevel(groupsOf(tour, top), width, (id) => tour.childrenOf(id).length > 0);
-  const live = (d: TourNode) => !d.planned && (mode === "free" || d.visa || d.played > 0);
-  // a new deck pulses where it sits and on the cards that lead to it, such as a planned country holding a new city
+  const live = (d: TourNode) => mode === "free" || d.visa || d.played > 0;
+  // a new deck pulses where it sits and on the cards that lead to it, such as a country holding a new city
   const holdsFresh = (id: string, seen = new Set<string>()): boolean =>
     fresh.has(id) || (!seen.has(id) && (seen.add(id), tour.childrenOf(id).some((c) => holdsFresh(c.id, seen))));
   const sm = top ? tour.summary(top.id, mode) : null;

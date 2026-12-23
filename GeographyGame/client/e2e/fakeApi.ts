@@ -422,7 +422,7 @@ export class FakeApi {
     const byId = new Map(TOUR_TREE.map((row) => [row[0], row]));
     const visa = (id: string): boolean => {
       const [, , kind, parents] = byId.get(id)!;
-      return kind === 0 || parents.every((p) => (byId.get(p)![4] === null ? visa(p) : won(byId.get(p)![4])));
+      return kind === 0 || parents.every((p) => won(byId.get(p)![4]));
     };
     return TOUR_TREE.map(([id, name, kind, parents, tileSet]) => {
       const stamp = user.stamps.find((s) => s.tileSet === tileSet);
@@ -432,14 +432,14 @@ export class FakeApi {
 
   /**
    * The past's tree for `user`, as GrandTour.cs works it out: regions give no visa, a deck with no history deck above it
-   * is open to everyone, and the rest need a win on each parent (a planned parent passes on its own need).
+   * is open to everyone, and the rest need a win on each parent.
    */
   history(user: FakeUser) {
     const won = (tileSet: number | null) => tileSet !== null && (user.stamps.find((s) => s.tileSet === tileSet)?.won ?? 0) > 0;
     const byId = new Map(HISTORY_TREE.map((row) => [row[0], row]));
     const visa = (id: string): boolean => {
       const [, , kind, parents] = byId.get(id)!;
-      return kind === 6 || parents.filter((p) => byId.get(p)![2] !== 6).every((p) => (byId.get(p)![4] === null ? visa(p) : won(byId.get(p)![4])));
+      return kind === 6 || parents.filter((p) => byId.get(p)![2] !== 6).every((p) => won(byId.get(p)![4]));
     };
     return HISTORY_TREE.map(([id, name, kind, parents, tileSet, year]) => {
       const stamp = user.stamps.find((s) => s.tileSet === tileSet);
@@ -453,8 +453,7 @@ export class FakeApi {
     const deck = decks.find((d) => d.tileSet === tileSet);
     if (!deck || deck.visa || deck.played > 0) return null;
     const byId = new Map(decks.map((d) => [d.id, d]));
-    const needs = (id: string): typeof decks => byId.get(id)!.parents.flatMap((p) => (byId.get(p)!.tileSet === null ? needs(p) : [byId.get(p)!]));
-    const missing = [...new Set(needs(deck.id).filter((d) => d.won === 0).map((d) => d.name))];
+    const missing = deck.parents.map((p) => byId.get(p)!).filter((d) => d.won === 0).map((d) => d.name);
     const names = missing.length > 1 ? `${missing.slice(0, -1).join(", ")} and ${missing[missing.length - 1]}` : missing[0];
     return `Win a game on ${names} to get a visa for ${deck.name}.`;
   }

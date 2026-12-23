@@ -1,4 +1,5 @@
 import { useImperativeHandle, useLayoutEffect, useRef, type Ref, type RefObject } from "react";
+import { flyCam } from "../../ui/panZoom";
 import { ALT_DETAIL_K } from "../altitude";
 import { deckBox, placeBox, type Atlas } from "../data";
 import { boxOf, unwrapAround, W, type Box, type Pt } from "../geo";
@@ -7,6 +8,37 @@ import type { Insets, MapHandle, MapViewProps } from "../MapView";
 const NO_INSETS: Insets = { t: 0, r: 0, b: 0, l: 0 };
 
 export type Camera = { x: number; y: number; k: number; vw: number; vh: number; anim: number; patK: number; zoomPending: boolean; placed: boolean };
+
+type FlyOpts = { pad?: number; maxK?: number; nudge?: boolean };
+
+/** Patterns and labels for the zoom: the work that can wait a frame. */
+function zoomDetail(svg: SVGSVGElement, C: Camera) {
+  // patterns keep a constant on-screen size, in steps so they don't redraw every frame
+  const pk = Math.pow(1.35, Math.round(Math.log(C.k) / Math.log(1.35)));
+  if (pk !== C.patK) {
+    C.patK = pk;
+    const s = 0.9 / pk;
+    svg.querySelectorAll("pattern.pat").forEach((p) => p.setAttribute("patternTransform", `scale(${s})`));
+  }
+  // Altitude: the detail tiles once zoomed in (atlas.css)
+  svg.dataset.altz = C.k >= ALT_DETAIL_K ? "hi" : "lo";
+  svg.querySelectorAll<SVGTextElement>(".labels text").forEach((el) => {
+    el.classList.toggle("show", +el.dataset.w! * C.k > +el.dataset.n! * 6.6 + 10);
+  });
+}
+
+/** The camera that fits `box` in the part of the view the insets leave free, taking the short way round the world. */
+function frame(C: Camera, box: Box, ins: Insets, opts: FlyOpts) {
+  const pad = Math.min(opts.pad ?? 50, C.vw < 700 ? 18 : 99);
+  const uw = Math.max(80, C.vw - ins.l - ins.r - pad * 2), uh = Math.max(80, C.vh - ins.t - ins.b - pad * 2);
+  const fit = Math.min(uw / Math.max(box[2] - box[0], 1), uh / Math.max(box[3] - box[1], 1), opts.maxK ?? 40);
+  // a nudge frames the place with room around it, in or out
+  const k = opts.nudge ? Math.min(fit * 0.7, opts.maxK ?? 40) : fit;
+  const cx = ins.l + (C.vw - ins.l - ins.r) / 2, cy = ins.t + (C.vh - ins.t - ins.b) / 2;
+  const tx = (box[0] + box[2]) / 2 - (cx - C.vw / 2) / k, ty = (box[1] + box[3]) / 2 - (cy - C.vh / 2) / k;
+  const dx = tx - C.x;
+  return { x: C.x + dx - Math.round(dx / W) * W, y: ty, k };
+}
 
 /**
  * The world map's camera: where it looks and how far in, written straight to the DOM outside React. It fits the first
@@ -28,20 +60,7 @@ export function useMapCamera(
     C.zoomPending = true;
     requestAnimationFrame(() => {
       C.zoomPending = false;
-      const svg = svgRef.current;
-      if (!svg) return;
-      // patterns keep a constant on-screen size, in steps so they don't redraw every frame
-      const pk = Math.pow(1.35, Math.round(Math.log(C.k) / Math.log(1.35)));
-      if (pk !== C.patK) {
-        C.patK = pk;
-        const s = 0.9 / pk;
-        svg.querySelectorAll("pattern.pat").forEach((p) => p.setAttribute("patternTransform", `scale(${s})`));
-      }
-      // Altitude: the detail tiles once zoomed in (atlas.css)
-      svg.dataset.altz = C.k >= ALT_DETAIL_K ? "hi" : "lo";
-      svg.querySelectorAll<SVGTextElement>(".labels text").forEach((el) => {
-        el.classList.toggle("show", +el.dataset.w! * C.k > +el.dataset.n! * 6.6 + 10);
-      });
+      if (svgRef.current) zoomDetail(svgRef.current, C);
     });
   };
   const applyCam = () => {
@@ -59,36 +78,9 @@ export function useMapCamera(
     }
     zoomWork();
   };
-  const flyTo = (box: Box, opts: { pad?: number; maxK?: number; nudge?: boolean } = {}, instant = false) => {
+  const flyTo = (box: Box, opts: FlyOpts = {}, instant = false) => {
     const C = cam.current;
-    const ins = latest.current.insets?.() ?? NO_INSETS;
-    const pad = Math.min(opts.pad ?? 50, C.vw < 700 ? 18 : 99);
-    const uw = Math.max(80, C.vw - ins.l - ins.r - pad * 2), uh = Math.max(80, C.vh - ins.t - ins.b - pad * 2);
-    const fit = Math.min(uw / Math.max(box[2] - box[0], 1), uh / Math.max(box[3] - box[1], 1), opts.maxK ?? 40);
-    // a nudge frames the place with room around it, in or out
-    const k = opts.nudge ? Math.min(fit * 0.7, opts.maxK ?? 40) : fit;
-    const cx = ins.l + (C.vw - ins.l - ins.r) / 2, cy = ins.t + (C.vh - ins.t - ins.b) / 2;
-    const tx = (box[0] + box[2]) / 2 - (cx - C.vw / 2) / k, ty = (box[1] + box[3]) / 2 - (cy - C.vh / 2) / k;
-    const dx = tx - C.x;
-    const from = { x: C.x, y: C.y, k: C.k }, to = { x: C.x + dx - Math.round(dx / W) * W, y: ty, k };
-    cancelAnimationFrame(C.anim);
-    if (instant) {
-      Object.assign(C, to);
-      applyCam();
-      return;
-    }
-    const t0 = performance.now(), dur = 600;
-    svgRef.current?.classList.add("panning");
-    const step = (now: number) => {
-      const t = Math.min(1, (now - t0) / dur), e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-      C.k = Math.exp(Math.log(from.k) + (Math.log(to.k) - Math.log(from.k)) * e);
-      C.x = from.x + (to.x - from.x) * e;
-      C.y = from.y + (to.y - from.y) * e;
-      applyCam();
-      if (t < 1) C.anim = requestAnimationFrame(step);
-      else svgRef.current?.classList.remove("panning");
-    };
-    C.anim = requestAnimationFrame(step);
+    flyCam(svgRef.current, C, frame(C, box, latest.current.insets?.() ?? NO_INSETS, opts), applyCam, instant);
   };
   const homeBox = (): Box => {
     const d = latest.current.deck;
@@ -117,19 +109,7 @@ export function useMapCamera(
       if (b) flyTo(b, { nudge: true, maxK: latest.current.placeMaxK ?? 9 });
     },
   };
-  const handleRef = useRef(handle);
-  useLayoutEffect(() => {
-    handleRef.current = handle;
-  });
-  useImperativeHandle(ref, () => ({
-    flyTo: (b, o) => handleRef.current.flyTo(b, o),
-    home: () => handleRef.current.home(),
-    zoomBy: (f) => handleRef.current.zoomBy(f),
-    showPlace: (c) => handleRef.current.showPlace(c),
-    showLink: (d, c) => handleRef.current.showLink(d, c),
-    showRoute: (r) => handleRef.current.showRoute(r),
-    center: (t) => handleRef.current.center(t),
-  }), []);
+  useStableHandle(ref, handle);
 
   // size, and the first view: the deck, or the whole world
   useLayoutEffect(() => {
@@ -166,4 +146,21 @@ export function useMapCamera(
   };
 
   return { cam, applyCam, zoomWork, refreshPatterns };
+}
+
+/** Exposes `handle` through `ref` once, always calling the latest render's functions. */
+function useStableHandle(ref: Ref<MapHandle> | undefined, handle: MapHandle) {
+  const handleRef = useRef(handle);
+  useLayoutEffect(() => {
+    handleRef.current = handle;
+  });
+  useImperativeHandle(ref, () => ({
+    flyTo: (b, o) => handleRef.current.flyTo(b, o),
+    home: () => handleRef.current.home(),
+    zoomBy: (f) => handleRef.current.zoomBy(f),
+    showPlace: (c) => handleRef.current.showPlace(c),
+    showLink: (d, c) => handleRef.current.showLink(d, c),
+    showRoute: (r) => handleRef.current.showRoute(r),
+    center: (t) => handleRef.current.center(t),
+  }), []);
 }

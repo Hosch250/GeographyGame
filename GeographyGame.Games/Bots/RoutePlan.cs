@@ -47,20 +47,24 @@ public sealed class RoutePlan
             }
         }
 
-        double W(int i, int t) => filled[i] ? 1 : weight[t];
+        fwd = Forward(catalog, fits, StageOf);
+        bwd = Backward(catalog, fits, StageOf);
+        Mass = fwd[n - 1].Sum();
+    }
 
-        fwd = new double[n][];
-        bwd = new double[n][];
-        for (var i = 0; i < n; i++)
-        {
-            fwd[i] = new double[types * stages];
-            bwd[i] = new double[types * stages];
-        }
+    /// <summary>A placed tile counts as given; an empty stop costs the weight of the place that would fill it.</summary>
+    private double W(int i, int t) => filled[i] ? 1 : weight[t];
 
+    private double[][] NewStates() => [.. Enumerable.Range(0, n).Select(_ => new double[types * stages])];
+
+    /// <summary>Per stop and state: the total weight of the ways to reach it from the first stop, never going back a stage.</summary>
+    private double[][] Forward(Catalog catalog, bool[,] fits, Func<int, int> stageOf)
+    {
+        var fwd = NewStates();
         for (var t = 0; t < types; t++)
         {
             if (!fits[0, t]) continue;
-            var s = Math.Max(0, StageOf(t));
+            var s = Math.Max(0, stageOf(t));
             fwd[0][t * stages + s] = W(0, t);
         }
 
@@ -75,7 +79,7 @@ public sealed class RoutePlan
                     foreach (var q in catalog.Adj[p])
                     {
                         if (!fits[i, q]) continue;
-                        var qs = StageOf(q);
+                        var qs = stageOf(q);
                         if (qs >= 0 && qs < s) continue;
                         fwd[i][q * stages + Math.Max(s, qs)] += m * W(i, q);
                     }
@@ -83,6 +87,13 @@ public sealed class RoutePlan
             }
         }
 
+        return fwd;
+    }
+
+    /// <summary>Per stop and state: the total weight of the ways on from it to the last stop.</summary>
+    private double[][] Backward(Catalog catalog, bool[,] fits, Func<int, int> stageOf)
+    {
+        var bwd = NewStates();
         for (var x = 0; x < types * stages; x++) bwd[n - 1][x] = 1;
         for (var i = n - 2; i >= 0; i--)
         {
@@ -94,7 +105,7 @@ public sealed class RoutePlan
                     foreach (var q in catalog.Adj[p])
                     {
                         if (!fits[i + 1, q]) continue;
-                        var qs = StageOf(q);
+                        var qs = stageOf(q);
                         if (qs >= 0 && qs < s) continue;
                         sum += W(i + 1, q) * bwd[i + 1][q * stages + Math.Max(s, qs)];
                     }
@@ -104,7 +115,7 @@ public sealed class RoutePlan
             }
         }
 
-        Mass = fwd[n - 1].Sum();
+        return bwd;
     }
 
     /// <summary>The route's score with <paramref name="place"/> added to empty stop <paramref name="i"/>.</summary>

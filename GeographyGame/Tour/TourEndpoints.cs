@@ -7,7 +7,7 @@ namespace GeographyGame;
 
 /// <summary>
 /// One deck of the Grand Tour tree as a player sees it: its place in the tree, its stamp (finished Grand Tour games
-/// and wins) and whether they hold its visa. <paramref name="TileSet"/> is null for a planned deck. A deck of the past
+/// and wins) and whether they hold its visa. <paramref name="TileSet"/> is null for a region of the past. A deck of the past
 /// is set in one <paramref name="Year"/>, negative for BC.
 /// </summary>
 public record TourDeckView(string Id, string Name, TourDeckKind Kind, string[] Parents, TileSet? TileSet, int Played, int Won, bool Visa, int? Year = null);

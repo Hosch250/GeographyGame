@@ -22,9 +22,7 @@ export function LevelNode({ tour, mode, node, x, y, i, selected, fresh, onPick }
   const opens = tour.childrenOf(node.id).length > 0;
   const s = opens ? tour.summary(node.id, mode) : null;
   const sum = s
-    ? [mode === "free" ? `${s.built} deck${s.built === 1 ? "" : "s"} inside` : s.built ? `${s.stamped} of ${s.built} stamped` : "", s.planned ? `${s.planned} planned` : ""]
-        .filter(Boolean)
-        .join(" · ")
+    ? mode === "free" ? `${s.built} deck${s.built === 1 ? "" : "s"} inside` : s.built ? `${s.stamped} of ${s.built} stamped` : ""
     : "";
   return (
     <button

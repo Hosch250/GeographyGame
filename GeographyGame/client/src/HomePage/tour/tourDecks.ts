@@ -1,25 +1,12 @@
 /**
  * How each Grand Tour deck looks: name, icon, blurb, and where its pin goes on the map ([lon, lat]). The tree itself
  * (kinds, parents, stamps, visas) comes from /api/tour (GeographyGame.Games/GrandTourTree.cs); these are keyed by its ids.
- * `planned` says which wave a deck that isn't built yet belongs to. Taken from design/grand-tour-mockup.html.
  */
 export type TourDeckLook = {
   name: string;
   icon: string;
   blurb: string;
-  planned?: PlanWave;
   at?: [lon: number, lat: number];
-};
-
-/** The planned waves: the full fix, filling the map, covering the world, and the trails and journeys. */
-export type PlanWave = "full" | "more" | "world" | "deep" | "past";
-
-export const PLAN_WAVES: Record<PlanWave, string> = {
-  full: "the full fix",
-  more: "filling the map",
-  world: "covering the world",
-  deep: "trails and journeys",
-  past: "the history decks",
 };
 
 /** The continents, by tour id, in the order the tree shows them (Europe next to Asia, with Istanbul between). */
@@ -213,8 +200,8 @@ export const DECK_LOOKS: Record<string, TourDeckLook> = {
   kazakhstan: { name: "Kazakhstan", icon: "🦅", blurb: "Almaty, Astana and the Charyn Canyon", at: [67, 48] },
   almaty: { name: "Almaty", icon: "🍎", blurb: "The mountains, the bazaar and Big Almaty Lake", at: [76.95, 43.24] },
   uzbekistan: { name: "Uzbekistan", icon: "🕌", blurb: "Samarkand, Bukhara and Khiva on the Silk Road", at: [64.5, 41.4] },
-  iran: { name: "Iran", icon: "🕌", blurb: "Isfahan's great square, the desert city of Yazd and Persepolis", at: [53.7, 32.4], planned: "world" },
-  pakistan: { name: "Pakistan", icon: "🏔️", blurb: "Lahore's Mughal monuments and the Karakoram Highway to Hunza", planned: "more", at: [69.3, 30.4] },
+  iran: { name: "Iran", icon: "🕌", blurb: "Isfahan's great square, the desert city of Yazd and Persepolis", at: [53.7, 32.4] },
+  pakistan: { name: "Pakistan", icon: "🏔️", blurb: "Lahore's Mughal monuments and the Karakoram Highway to Hunza", at: [69.3, 30.4] },
   lahore: { name: "Lahore", icon: "🕌", blurb: "The Badshahi Mosque, the Walled City and the Wagah border", at: [74.34, 31.55] },
   karakoram: { name: "Karakoram Highway", icon: "🗻", blurb: "Up the Indus to Hunza's forts, Attabad Lake and the Khunjerab Pass", at: [74.66, 36.32] },
   yunnan: { name: "Yunnan", icon: "🏮", blurb: "Dali, Lijiang, Tiger Leaping Gorge and Shangri-La", at: [100.23, 26.87] },

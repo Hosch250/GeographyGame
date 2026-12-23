@@ -15,7 +15,7 @@ public class HistoryTreeTests
     {
         var linked = GrandTour.Then.Where(d => d.Today is not null).ToList();
         Assert.NotEmpty(linked);
-        Assert.All(linked, d => Assert.False(GrandTour.For(d.Today!)?.Planned ?? true, $"{d.Id} links to {d.Today}, which isn't a built deck"));
+        Assert.All(linked, d => Assert.False(GrandTour.For(d.Today!)?.TileSet is null, $"{d.Id} links to {d.Today}, which isn't a built deck"));
     }
 
     [Fact]
@@ -87,7 +87,7 @@ public class HistoryTreeTests
     [Fact]
     public void Every_deck_is_built_and_a_city_under_an_empire_needs_a_win_on_it()
     {
-        Assert.Empty(GrandTour.Then.Where(d => d.Kind != TourDeckKind.Region && d.Planned).Select(d => d.Id));
+        Assert.Empty(GrandTour.Then.Where(d => d.Kind != TourDeckKind.Region && d.TileSet is null).Select(d => d.Id));
         Assert.False(GrandTour.HasVisa(Deck("athens430"), WonOn()));
         Assert.True(GrandTour.HasVisa(Deck("athens430"), WonOn(Deck("greece431").TileSet!.Value)));
     }

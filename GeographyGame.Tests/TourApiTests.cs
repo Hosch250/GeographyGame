@@ -98,11 +98,6 @@ public class TourApiTests(ApiFactory api) : IClassFixture<ApiFactory>
         Assert.False(decks["istanbul"].Visa);
         Assert.False(decks["peru"].Visa);
         Assert.Equal((int)TileSet.France, decks["france"].TileSet);
-        // a deck still being planned has no TileSet (once every deck is built, there is none left to check)
-        if (GrandTour.Decks.FirstOrDefault(d => d.Planned) is { } planned)
-        {
-            Assert.Null(decks[planned.Id].TileSet);
-        }
         Assert.Equal(["eu", "as"], decks["istanbul"].Parents);
     }
 

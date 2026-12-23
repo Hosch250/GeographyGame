@@ -24,7 +24,7 @@ type Props = {
 
 /**
  * The picked deck: what it is, its visa or stamp, the decks it opens, its highlights, and the buttons to play it. A
- * locked deck says what its visa needs; a planned one says which wave builds it.
+ * locked deck says what its visa needs.
  */
 export default function TourPanel({ tour, mode, id, ...actions }: Props) {
   const d = tour.byId[id];

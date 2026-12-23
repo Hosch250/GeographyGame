@@ -232,9 +232,9 @@ internal static class GrandTourTree
         new("santafe", "Santa Fe", TourDeckKind.City, ["usa"], TileSet.SantaFe),
         new("texas", "Texas", TourDeckKind.City, ["usa"], TileSet.Texas),
         new("yunnan", "Yunnan", TourDeckKind.City, ["china"], TileSet.Yunnan),
-        // planned: the full fix, filling the map, covering the world
+        // not built yet
         new("pakistan", "Pakistan", TourDeckKind.Country, ["as"], null),
-        // planned: trails (opened by one deck) and journeys (a win on every city on the route)
+        // trails (opened by one deck) and journeys (a win on every city on the route)
         new("incatrail", "Inca Trail", TourDeckKind.Trail, ["cusco"], TileSet.IncaTrail),
         new("wtrek", "W Trek", TourDeckKind.Trail, ["patagonia"], TileSet.WTrek),
         new("appalachian", "Appalachian Trail", TourDeckKind.Trail, ["newyork"], TileSet.AppalachianTrail),

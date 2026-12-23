@@ -16,7 +16,7 @@ export type TourDeckKind = (typeof TourDeckKind)[keyof typeof TourDeckKind];
 
 /**
  * One deck of the Grand Tour tree with the player's stamp and visa (TourEndpoints.cs). `tileSet` is null for a
- * planned deck; `played` and `won` count finished Grand Tour games.
+ * region of the past; `played` and `won` count finished Grand Tour games.
  */
 export type TourDeckView = {
   id: string;

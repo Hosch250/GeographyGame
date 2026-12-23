@@ -58,26 +58,6 @@ test.describe("Grand Tour", () => {
     expect([...fake.games.values()][0].mode).toBe(0);
   });
 
-  test("a planned deck is coming later, and its cities keep the visa it would need", async ({ page }) => {
-    // every deck is built now, so this test plans the USA again (the fake API reads TOUR_TREE on each request)
-    const usa = TOUR_TREE.find(([id]) => id === "usa")!;
-    const built = usa[4];
-    usa[4] = null;
-    try {
-      await page.goto("/");
-
-      await node(page, "North America").click();
-      await node(page, "USA").click();
-      await expect(panel(page)).toContainText("Planned");
-      await expect(panel(page).getByRole("button", { name: "Coming later" })).toBeDisabled();
-
-      await node(page, "Los Angeles").click();
-      await expect(panel(page).getByRole("listitem")).toHaveText(["Win a game on North America (until USA is built)"]);
-    } finally {
-      usa[4] = built;
-    }
-  });
-
   test("Free play opens every deck and starts Free play games", async ({ page, fake, playAs }) => {
     await playAs(fake.guest("Rowan"));
     await page.goto("/");

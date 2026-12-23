@@ -42,7 +42,6 @@ export default function TourBar({ tour, mode, onMode, era, onEra }: Props) {
           <div className="track" role="progressbar" aria-label="Decks stamped" aria-valuemin={0} aria-valuemax={c.built} aria-valuenow={c.stamped}>
             <div className="fill" style={{ width: `${c.built ? (100 * c.stamped) / c.built : 0}%` }} />
           </div>
-          Planned <b>{c.planned}</b>
         </div>
       )}
       {mode === "tour" && c && era === "now" && (
@@ -55,11 +54,6 @@ export default function TourBar({ tour, mode, onMode, era, onEra }: Props) {
             <div className="fill" style={{ width: `${(100 * c.visas) / c.total}%` }} />
           </div>
           Stamps <b>{c.stamped}</b>
-          {c.planned > 0 && (
-            <>
-              {" · "}Planned <b>{c.planned}</b>
-            </>
-          )}
         </div>
       )}
     </div>

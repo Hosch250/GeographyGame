@@ -43,7 +43,7 @@ public class GrandTourTests
     [Fact]
     public void A_new_traveller_holds_only_the_continents_visas()
     {
-        var open = GrandTour.Decks.Where(d => !d.Planned && GrandTour.HasVisa(d, WonOn())).Select(d => d.Kind).Distinct();
+        var open = GrandTour.Decks.Where(d => GrandTour.HasVisa(d, WonOn())).Select(d => d.Kind).Distinct();
 
         Assert.Equal([TourDeckKind.Continent], open);
     }
@@ -67,7 +67,6 @@ public class GrandTourTests
     [Fact]
     public void A_city_under_a_built_country_needs_a_win_on_that_country()
     {
-        Assert.False(Deck("usa").Planned);
         Assert.Equal(["usa"], Deck("losangeles").Parents);
         Assert.False(GrandTour.HasVisa(Deck("losangeles"), WonOn(TileSet.NorthAmerica)));
         Assert.True(GrandTour.HasVisa(Deck("losangeles"), WonOn(TileSet.USA)));

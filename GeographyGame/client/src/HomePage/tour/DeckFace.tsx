@@ -6,7 +6,7 @@ export default function DeckFace({ tour, node, status, size }: { tour: Tour; nod
   return (
     <span className="face" style={{ "--c": tour.colorOf(node), width: size, height: size } as CSSProperties} aria-hidden="true">
       {node.icon}
-      {node.won > 0 && status !== "free" && status !== "planned" && (
+      {node.won > 0 && status !== "free" && (
         <i className="won" title="Won">
           ★
         </i>

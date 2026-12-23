@@ -61,16 +61,96 @@ type Props = MonthProps & {
   onThemeHi(key: string | null): void;
 };
 
-/** The key for the colour mode, and the line styles under it. */
-export function Legend({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: Props) {
+type Hi = { onThemeHi(key: string | null): void };
+
+/** The climate zones, each lit on the map while hovered. */
+function ZoneKey({ onThemeHi }: Hi) {
+  return (
+    <>
+      <h5>Climate zones · hover to find them</h5>
+      <div className="items" onMouseLeave={() => onThemeHi(null)}>
+        {ZONE_KEYS.map((k) => (
+          <span key={k} className="it" title={ZONES[k].why} onMouseEnter={() => onThemeHi(k)}>
+            <span className="sw" style={{ background: ZONES[k].color }} />
+            {ZONES[k].name}
+          </span>
+        ))}
+      </div>
+      <p className="lnote">Worked out from each country's average month by month, after Köppen. Mountain climates don't show at country scale.</p>
+    </>
+  );
+}
+
+/** The month's festivals in the places shown, with how many places keep each. */
+function HolidayKey({ places, onThemeHi, ...months }: Hi & MonthProps & { places: Atlas["places"][string][] }) {
+  const { month } = months;
+  return (
+    <>
+      <h5>Festivals &amp; holidays · {MONTHS[month]}</h5>
+      <div className="items scroll" onMouseLeave={() => onThemeHi(null)}>
+        {holidayCounts(places, month).map(([k, n]) => {
+          const h = holidayKeyOf(k);
+          return (
+            <span key={k} className="it" onMouseEnter={() => onThemeHi(k)}>
+              <span className="sw" style={{ background: h.color }} />
+              {h.name} ({n})
+            </span>
+          );
+        })}
+        <span className="it"><span className="sw" style={{ background: HOLIDAY_OFF }} />None this month</span>
+      </div>
+      <MonthBar {...months} />
+      <p className="lnote">Each place's two biggest festivals and its national day, dated for {new Date().getFullYear()}. Hover one in the key to find its places.</p>
+    </>
+  );
+}
+
+/** The landscapes, each lit on the map while hovered. */
+function LandKey({ onThemeHi }: Hi) {
+  return (
+    <>
+      <h5>Landscapes · hover to find them</h5>
+      <div className="items" onMouseLeave={() => onThemeHi(null)}>
+        {THEME_KEYS.map((k) => (
+          <span key={k} className="it" onMouseEnter={() => onThemeHi(k)}>
+            <span className="sw">
+              <ThemeSwatch theme={k} />
+            </span>
+            {themeOf(k).name}
+          </span>
+        ))}
+      </div>
+    </>
+  );
+}
+
+/** The tile colours: the deck's subregions, or every deck's. */
+function SubregionKey({ atlas, deck }: { atlas: Atlas; deck: Deck | null }) {
+  return (
+    <>
+      <h5>Tile colours · deck subregions</h5>
+      <div className={`items${deck ? "" : " scroll"}`}>
+        {(deck ? [deck] : atlas.decks).flatMap((d) =>
+          Object.entries(d.subregions).map(([k, s]) => (
+            <span key={d.id + k} className="it">
+              <span className="sw" style={{ background: s.color }} />
+              {s.name}
+              {!deck && <span className="a-meta"> · {d.name}</span>}
+            </span>
+          )),
+        )}
+      </div>
+    </>
+  );
+}
+
+/** The key for the colour mode. */
+function ModeKey({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: Props) {
   const { month } = months;
   const hoverPlace = hoverCode ? atlas.places[hoverCode] : null;
-  const shownPlaces = Object.values(atlas.places).filter((p) => (deck ? p.decks.some((x) => x.d === deck) : p.decks.length));
-
-  let key;
   switch (mode) {
     case "temp":
-      key = (
+      return (
         <>
           <h5>Average temperature · {MONTHS[month]}</h5>
           <ScaleBar stops={TEMP_STOPS} log={false} ticks={[[-30, "−30°"], [-15, "−15°"], [0, "0°"], [10, "10°"], [20, "20°"], [30, "30 °C"]]} mark={hoverPlace?.climate ? hoverPlace.climate.t[month] : null} />
@@ -78,9 +158,8 @@ export function Legend({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: P
           <p className="lnote">1991–2020 averages over each country, from weather stations where there are any.</p>
         </>
       );
-      break;
     case "rain":
-      key = (
+      return (
         <>
           <h5>Average rain · {MONTHS[month]}</h5>
           <ScaleBar stops={MONTH_RAIN_STOPS} log ticks={[[4, "4"], [20, "20"], [50, "50"], [100, "100"], [300, "300 mm"]]} mark={hoverPlace?.climate ? hoverPlace.climate.r[month] : null} />
@@ -88,92 +167,32 @@ export function Legend({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: P
           <p className="lnote">1991–2020 averages. Hover a place for its yearly total and its wettest and driest months.</p>
         </>
       );
-      break;
     case "zone":
-      key = (
-        <>
-          <h5>Climate zones · hover to find them</h5>
-          <div className="items" onMouseLeave={() => onThemeHi(null)}>
-            {ZONE_KEYS.map((k) => (
-              <span key={k} className="it" title={ZONES[k].why} onMouseEnter={() => onThemeHi(k)}>
-                <span className="sw" style={{ background: ZONES[k].color }} />
-                {ZONES[k].name}
-              </span>
-            ))}
-          </div>
-          <p className="lnote">Worked out from each country's average month by month, after Köppen. Mountain climates don't show at country scale.</p>
-        </>
-      );
-      break;
+      return <ZoneKey onThemeHi={onThemeHi} />;
     case "alt":
-      key = (
+      return (
         <>
           <h5>Altitude</h5>
           <ScaleBar stops={ALT_STOPS} log={false} ticks={[[0, "0"], [1000, "1,000"], [2000, "2,000"], [4000, "4,000"], [6000, "6,000 m"]]} mark={hoverPlace ? (placeHeight(hoverPlace.code) ?? null) : null} />
           <p className="lnote">Height of the land, shaded by its slopes. Hover a place for its typical height. Terrain Tiles (Mapzen): ETOPO1, GMTED2010, SRTM.</p>
         </>
       );
-      break;
-    case "holiday":
-      key = (
-        <>
-          <h5>Festivals &amp; holidays · {MONTHS[month]}</h5>
-          <div className="items scroll" onMouseLeave={() => onThemeHi(null)}>
-            {holidayCounts(shownPlaces, month).map(([k, n]) => {
-              const h = holidayKeyOf(k);
-              return (
-                <span key={k} className="it" onMouseEnter={() => onThemeHi(k)}>
-                  <span className="sw" style={{ background: h.color }} />
-                  {h.name} ({n})
-                </span>
-              );
-            })}
-            <span className="it"><span className="sw" style={{ background: HOLIDAY_OFF }} />None this month</span>
-          </div>
-          <MonthBar {...months} />
-          <p className="lnote">Each place's two biggest festivals and its national day, dated for {new Date().getFullYear()}. Hover one in the key to find its places.</p>
-        </>
-      );
-      break;
+    case "holiday": {
+      const places = Object.values(atlas.places).filter((p) => (deck ? p.decks.some((x) => x.d === deck) : p.decks.length));
+      return <HolidayKey places={places} onThemeHi={onThemeHi} {...months} />;
+    }
     case "land":
-      key = (
-        <>
-          <h5>Landscapes · hover to find them</h5>
-          <div className="items" onMouseLeave={() => onThemeHi(null)}>
-            {THEME_KEYS.map((k) => (
-              <span key={k} className="it" onMouseEnter={() => onThemeHi(k)}>
-                <span className="sw">
-                  <ThemeSwatch theme={k} />
-                </span>
-                {themeOf(k).name}
-              </span>
-            ))}
-          </div>
-        </>
-      );
-      break;
+      return <LandKey onThemeHi={onThemeHi} />;
     default:
-      key = (
-        <>
-          <h5>Tile colours · deck subregions</h5>
-          <div className={`items${deck ? "" : " scroll"}`}>
-            {(deck ? [deck] : atlas.decks).flatMap((d) =>
-              Object.entries(d.subregions).map(([k, s]) => (
-                <span key={d.id + k} className="it">
-                  <span className="sw" style={{ background: s.color }} />
-                  {s.name}
-                  {!deck && <span className="a-meta"> · {d.name}</span>}
-                </span>
-              )),
-            )}
-          </div>
-        </>
-      );
+      return <SubregionKey atlas={atlas} deck={deck} />;
   }
+}
 
+/** The key for the colour mode, and the line styles under it. */
+export function Legend(props: Props) {
   return (
     <div className="glass legend">
-      {key}
+      <ModeKey {...props} />
       <div className="keys">
         <span><i />neighbour</span>
         <span><i className="sea" />sea</span>
