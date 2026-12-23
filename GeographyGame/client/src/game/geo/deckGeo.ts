@@ -280,6 +280,8 @@ const OCEANIA: DeckGeo = {
     PNG: ["Papua New Guinea", "melanesia", 145, -6.5], WSM: ["Samoa", "polynesia", -172.1, -13.75], SLB: ["Solomon Islands", "melanesia", 160, -9.6],
     TLS: ["Timor-Leste", "asia", 125.7, -8.9], TKL: ["Tokelau", "polynesia", -171.85, -9.2], TON: ["Tonga", "polynesia", -175.2, -21.2],
     TUV: ["Tuvalu", "polynesia", 179.2, -8.5], VUT: ["Vanuatu", "melanesia", 167.7, -16], WLF: ["Wallis and Futuna", "polynesia", -176.2, -13.3],
+    MNP: ["Northern Mariana Islands", "micronesia", 145.75, 15.2], NFK: ["Norfolk Island", "aus", 167.95, -29.03], PCN: ["Pitcairn Islands", "polynesia", -130.1, -25.07],
+    CXR: ["Christmas Island", "aus", 105.69, -10.45], CCK: ["Cocos (Keeling) Islands", "aus", 96.87, -12.16],
   },
   waters: {
     $PO: { rings: [[[126, 3], [128, -1], [133, -2], [141, -3.5], [149, -6.5], [156, -7], [165, -10], [165, -28], [172, -30], [175.5, -38.5], [170, -44], [167, -48], [167, -60], [240, -60], [240, 30], [126, 30]]] },

@@ -117,6 +117,9 @@ const CARVE = [
   ["MTQ", "FRA", -61.3, 14.3, -60.7, 15],
   ["BQ-BO", "NLD", -68.5, 11.9, -68.1, 12.4],
   ["TKL", "NZL", -173, -10, -170, -8],
+  // Natural Earth draws Australia's Indian Ocean Territories as one country
+  ["CXR", "IOA", 105, -11, 106, -10],
+  ["CCK", "IOA", 96, -13, 97.5, -11.5],
 ];
 
 const rings = {};
