@@ -96,6 +96,8 @@
 .gg .tile.target:hover { transform: translateY(-6px); outline: 3px solid var(--accent); outline-offset: 3px; }
 .gg .tile.hl { transform: translateY(-6px); box-shadow: 0 0 0 3px var(--accent), 0 10px 20px rgba(0, 0, 0, .35); }
 .gg .tile.in-hand { animation: gg-float 2.4s ease-in-out infinite; box-shadow: 0 0 0 3px var(--accent), 0 14px 30px rgba(0, 0, 0, .45); }
+/* the tile holds still while the pointer is on its ⓘ */
+.gg .tile.in-hand:has(.pd-info:hover) { animation-play-state: paused; }
 .gg .tile.borders { box-shadow: 0 0 0 3px var(--ok), 0 6px 14px rgba(0, 0, 0, .25); }
 .gg .tile.peek { opacity: .92; outline: 2px dashed var(--accent); outline-offset: 3px; }
 .gg .hand-flip { animation: gg-flip .45s ease-out; }

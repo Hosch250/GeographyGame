@@ -24,9 +24,13 @@ export function useLongPress(action: (() => void) | null) {
   };
 
   return {
+    // any new press clears a long press whose release landed elsewhere (on the sheet it opened), so the next click,
+    // the tile's own or its ⓘ's, isn't swallowed; capture, since the ⓘ stops its press from bubbling
+    onPointerDownCapture: () => {
+      fired.current = false;
+    },
     onPointerDown: (e: PointerEvent) => {
       if (e.button !== 0) return;
-      fired.current = false;
       start.current = { x: e.clientX, y: e.clientY };
       window.clearTimeout(timer.current);
       timer.current = window.setTimeout(() => {
