@@ -17,6 +17,7 @@ public static partial class RouteDecks
         new(TileSet.ChilkootTrail1898, ChilkootTrail1898Deck.Title, ChilkootTrail1898Deck.Kind, ChilkootTrail1898Deck.Countries, ChilkootTrail1898Deck.Sections, ChilkootTrail1898Deck.Slots, ChilkootTrail1898Deck.Places),
         new(TileSet.ChisholmTrail1871, ChisholmTrail1871Deck.Title, ChisholmTrail1871Deck.Kind, ChisholmTrail1871Deck.Countries, ChisholmTrail1871Deck.Sections, ChisholmTrail1871Deck.Slots, ChisholmTrail1871Deck.Places),
         new(TileSet.CooksFirstVoyage, CooksFirstVoyageDeck.Title, CooksFirstVoyageDeck.Kind, CooksFirstVoyageDeck.Countries, CooksFirstVoyageDeck.Sections, CooksFirstVoyageDeck.Slots, CooksFirstVoyageDeck.Places),
+        new(TileSet.CopperCanyon, CopperCanyonDeck.Title, CopperCanyonDeck.Kind, CopperCanyonDeck.Countries, CopperCanyonDeck.Sections, CopperCanyonDeck.Slots, CopperCanyonDeck.Places),
         new(TileSet.EastCoastAustralia, EastCoastAustraliaDeck.Title, EastCoastAustraliaDeck.Kind, EastCoastAustraliaDeck.Countries, EastCoastAustraliaDeck.Sections, EastCoastAustraliaDeck.Slots, EastCoastAustraliaDeck.Places),
         new(TileSet.EverestBaseCamp, EverestBaseCampDeck.Title, EverestBaseCampDeck.Kind, EverestBaseCampDeck.Countries, EverestBaseCampDeck.Sections, EverestBaseCampDeck.Slots, EverestBaseCampDeck.Places),
         new(TileSet.ViaFrancigena990, ViaFrancigena990Deck.Title, ViaFrancigena990Deck.Kind, ViaFrancigena990Deck.Countries, ViaFrancigena990Deck.Sections, ViaFrancigena990Deck.Slots, ViaFrancigena990Deck.Places),

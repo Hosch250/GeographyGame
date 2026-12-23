@@ -48,7 +48,7 @@ export const TILE_SETS = {
   MilfordTrack: 228, OverlandTrack: 229, SilkRoad: 230, TransSiberian: 231, OrientExpress: 232, GrandTourOfEurope: 233,
   CapeToCairo: 234, SpiceRoute: 235, SpineOfTheAndes: 236, PanAmerican: 237, Route66: 238, WesternParks: 239,
   Reunification: 240, GoldenTriangle: 241, EastCoastAustralia: 242, PacificHop: 243,
-  HippieTrail: 244,
+  HippieTrail: 244, CopperCanyon: 363,
 };
 
 /** TileSet.cs with TileSet.<name> in it, in value order, and its value. */
@@ -146,7 +146,13 @@ ${highlights}
     ],
   },
 `;
-      out.destinations = out.destinations.replace(/^\];\n\nexport const destinationColor/m, () => `${entry}];\n\nexport const destinationColor`);
+      // today's decks go before the Grand Tour's past (written by ../then-destinations.mjs), or at the end of the
+      // list; destinations.ts may have CRLF line endings, so the entry is written with the file's own
+      const nl = out.destinations.includes('\r\n') ? '\r\n' : '\n';
+      const start = out.destinations.indexOf('export const DESTINATIONS');
+      const past = out.destinations.indexOf("  // ---- the Grand Tour's past", start);
+      const at = past >= 0 ? past : out.destinations.indexOf(`${nl}];`, start) + nl.length;
+      out.destinations = out.destinations.slice(0, at) + entry.replace(/\r?\n/g, nl) + out.destinations.slice(at);
       if (!out.destinations.includes(`id: "${name}",`)) throw new Error('could not add to DESTINATIONS');
     }
     console.log(`${name} → TileSet.${meta.tileSet} = ${value}`);

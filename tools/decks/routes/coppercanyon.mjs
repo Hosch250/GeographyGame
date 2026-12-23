@@ -1,0 +1,98 @@
+// Copper Canyon journey deck (Grand Tour plan). Needs a win on Mexico. Not balanced yet.
+// Chihuahua → Creel and the canyon rim → El Fuerte and Los Mochis on El Chepe, the railway through the Sierra
+// Tarahumara. 17 slots over 11 days, the shape of the Reunification Express.
+import { makeJourney } from './routelib.mjs';
+
+export const meta = {
+  className: 'CopperCanyonDeck',
+  title: 'Copper Canyon',
+  kind: 'journey',
+  countries: ['MEX'],
+  tileSet: 'CopperCanyon',
+  region: 0,
+  summary: 'not balanced yet',
+};
+
+export const legs = [
+  {
+    name: 'Chihuahua', days: 3, full: [1], places: [
+      ['CAT', 'Chihuahua Cathedral', 0.5, 2],
+      ['VIL', 'Pancho Villa\'s house', 0.5, 2],
+      ['PGO', 'Government Palace murals', 0.5, 2],
+      ['QGA', 'Quinta Gameros', 0.5, 2],
+      ['NDD', 'Nombre de Dios caves', 0.5, 2],
+      ['STE', 'Santa Eulalia', 0.5, 2],
+      ['BUR', 'Burritos and machaca', 0.5, 2],
+      ['CTN', 'Cantina night', 0.5, 2, 'pm'],
+      ['MEN', 'Mennonite farms at Cuauhtémoc', 1, 2],
+      ['PAQ', 'Paquimé', 1, 2],
+      ['CUU', 'Chihuahua Airport', 0.5, 2, null, true],
+      ['CHS', 'Chihuahua station', 0.5, 2, null, true],
+    ],
+  },
+  {
+    name: 'Creel and the canyon rim', days: 3, full: [1], places: [
+      ['CRE', 'Creel', 0.5, 2],
+      ['ARE', 'Lake Arareko', 0.5, 2],
+      ['MON', 'Valley of the Monks', 0.5, 2],
+      ['SIG', 'San Ignacio mission', 0.5, 2],
+      ['CUS', 'Cusárare waterfall', 0.5, 2],
+      ['DIV', 'Divisadero viewpoint', 0.5, 2, 'pm'],
+      ['TEL', 'Barrancas cable car', 0.5, 2],
+      ['ZIP', 'Zip lines over the canyon', 0.5, 2, 'am'],
+      ['RAR', 'Rarámuri baskets', 0.5, 2],
+      ['GOR', 'Gorditas at the station', 0.5, 2],
+      ['BAS', 'Basaseachi Falls', 1, 2],
+      ['BAT', 'Batopilas', 1, 2],
+      ['URI', 'Urique canyon', 1, 2],
+      ['CRS', 'Creel station', 0.5, 2, null, true],
+      ['DVS', 'Divisadero station', 0.5, 2, null, true],
+    ],
+  },
+  {
+    name: 'El Fuerte and Los Mochis', days: 3, full: [1], places: [
+      ['EFT', 'El Fuerte\'s fort museum', 0.5, 2],
+      ['EFP', 'El Fuerte plaza', 0.5, 2],
+      ['RIV', 'Birding on the Río Fuerte', 0.5, 2, 'am'],
+      ['MAS', 'Cerro de la Máscara petroglyphs', 0.5, 2],
+      ['ZOR', 'The Zorro legend', 0.5, 2, 'pm'],
+      ['AGU', 'Aguachile', 0.5, 2],
+      ['LMO', 'Los Mochis botanic garden', 0.5, 2],
+      ['TOP', 'Dolphins in Topolobampo Bay', 0.5, 2],
+      ['MAV', 'Maviri beach', 0.5, 2],
+      ['LPZ', 'Ferry to La Paz', 1, 2],
+      ['SFB', 'Sea of Cortez fishing', 1, 2],
+      ['EFS', 'El Fuerte station', 0.5, 2, null, true],
+      ['LMM', 'Los Mochis Airport', 0.5, 2, null, true],
+    ],
+  },
+];
+
+export const travel = [
+  ['$CHX', 'Chepe Express to Creel', 'CHS', 'CRS', 2],
+  ['$CUA', 'Bus through Cuauhtémoc', 'CUU', 'CRS', 2],
+  ['$CHR', 'Chepe Regional down the canyon', 'DVS', 'EFS', 2],
+  ['$TMS', 'Temoris switchbacks', 'DVS', 'EFS', 2],
+];
+
+// days count the travel days: Chihuahua 1-3, travel 4, Creel and the rim 5-7, travel 8, El Fuerte and Los Mochis 9-11
+export const weather = [
+  ['~SNO', 'Snow on the sierra', 6],   // Leg 2
+  ['~SLD', 'Rockslide on the line', 8],   // a travel day
+  ['~MON', 'Summer monsoon storm', 10],   // Leg 3
+  ['~DST', 'Desert dust storm', 2],   // Leg 1
+];
+
+export const icons = {
+  CAT: '⛪', VIL: '🤠', PGO: '🎨', QGA: '🏛️', NDD: '🦇', STE: '⛏️', BUR: '🌯', CTN: '🍺', MEN: '🧀', PAQ: '🏚️',
+  CUU: '✈️', CHS: '🚉', CRE: '🏘️', ARE: '🛶', MON: '🗿', SIG: '⛪', CUS: '💦', DIV: '🌄', TEL: '🚡', ZIP: '🪂',
+  RAR: '🧺', GOR: '🫓', BAS: '🌊', BAT: '🏞️', URI: '🏜️', CRS: '🚉', DVS: '🚉', EFT: '🏰', EFP: '🌳', RIV: '🦜',
+  MAS: '🪨', ZOR: '🗡️', AGU: '🦐', LMO: '🌵', TOP: '🐬', MAV: '🏖️', LPZ: '⛴️', SFB: '🎣', EFS: '🚉', LMM: '✈️',
+  $CHX: '🚂', $CUA: '🚌', $CHR: '🚂', $TMS: '🛤️',
+  '~SNO': '🌨️', '~SLD': '🪨', '~MON': '⛈️', '~DST': '🌪️',
+};
+
+// Copies balance.mjs settled on; they override the counts in the rows above.
+export const copies = {};
+
+export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

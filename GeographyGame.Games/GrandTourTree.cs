@@ -223,7 +223,17 @@ internal static class GrandTourTree
         new("ulaanbaatar", "Ulaanbaatar", TourDeckKind.City, ["mongolia"], TileSet.Ulaanbaatar),
         new("varanasi", "Varanasi", TourDeckKind.City, ["northindia"], TileSet.Varanasi),
         new("iran", "Iran", TourDeckKind.Country, ["as"], TileSet.Iran),
+        new("algeria", "Algeria", TourDeckKind.Country, ["af"], TileSet.Algeria),
+        new("kamchatka", "Kamchatka", TourDeckKind.City, ["russia"], TileSet.Kamchatka),
+        new("karakoram", "Karakoram Highway", TourDeckKind.City, ["pakistan"], TileSet.KarakoramHighway),
+        new("lahore", "Lahore", TourDeckKind.City, ["pakistan"], TileSet.Lahore),
+        new("miami", "Miami", TourDeckKind.City, ["usa"], TileSet.Miami),
+        new("pantanal", "Pantanal", TourDeckKind.City, ["brazil"], TileSet.Pantanal),
+        new("santafe", "Santa Fe", TourDeckKind.City, ["usa"], TileSet.SantaFe),
+        new("texas", "Texas", TourDeckKind.City, ["usa"], TileSet.Texas),
+        new("yunnan", "Yunnan", TourDeckKind.City, ["china"], TileSet.Yunnan),
         // planned: the full fix, filling the map, covering the world
+        new("pakistan", "Pakistan", TourDeckKind.Country, ["as"], null),
         // planned: trails (opened by one deck) and journeys (a win on every city on the route)
         new("incatrail", "Inca Trail", TourDeckKind.Trail, ["cusco"], TileSet.IncaTrail),
         new("wtrek", "W Trek", TourDeckKind.Trail, ["patagonia"], TileSet.WTrek),
@@ -253,6 +263,7 @@ internal static class GrandTourTree
         new("goldentriangle", "Golden Triangle and the Ganges", TourDeckKind.Journey, ["delhi", "agra", "jaipur", "varanasi"], TileSet.GoldenTriangle),
         new("eastcoast", "East Coast Australia", TourDeckKind.Journey, ["sydney", "brisbane", "cairns"], TileSet.EastCoastAustralia),
         new("pacifichop", "Pacific Hop", TourDeckKind.Journey, ["sydney", "fiji", "samoa", "honolulu"], TileSet.PacificHop),
-        new("hippietrail", "Hippie Trail", TourDeckKind.Journey, ["istanbul", "iran", "delhi", "kathmandu"], TileSet.HippieTrail)
+        new("hippietrail", "Hippie Trail", TourDeckKind.Journey, ["istanbul", "iran", "delhi", "kathmandu"], TileSet.HippieTrail),
+        new("coppercanyon", "Copper Canyon", TourDeckKind.Journey, ["mexico"], TileSet.CopperCanyon)
     ];
 }

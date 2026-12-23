@@ -290,7 +290,16 @@ public class DestinationDeckTests
         new("Potosí (1600)", Potosi1600Deck.DistinctTiles, Potosi1600Deck.FullDayCodes, Potosi1600Deck.TripDays, Potosi1600Deck.TemplateFullDays, Potosi1600Deck.Templates, Potosi1600Deck.AmOnlyCodes, Potosi1600Deck.PmOnlyCodes, Potosi1600Deck.FitsSlot),
         new("Rapa Nui (1722)", RapaNui1722Deck.DistinctTiles, RapaNui1722Deck.FullDayCodes, RapaNui1722Deck.TripDays, RapaNui1722Deck.TemplateFullDays, RapaNui1722Deck.Templates, RapaNui1722Deck.AmOnlyCodes, RapaNui1722Deck.PmOnlyCodes, RapaNui1722Deck.FitsSlot),
         new("Sydney Cove (1788)", SydneyCove1788Deck.DistinctTiles, SydneyCove1788Deck.FullDayCodes, SydneyCove1788Deck.TripDays, SydneyCove1788Deck.TemplateFullDays, SydneyCove1788Deck.Templates, SydneyCove1788Deck.AmOnlyCodes, SydneyCove1788Deck.PmOnlyCodes, SydneyCove1788Deck.FitsSlot),
-        new("Honolulu (1890)", Honolulu1890Deck.DistinctTiles, Honolulu1890Deck.FullDayCodes, Honolulu1890Deck.TripDays, Honolulu1890Deck.TemplateFullDays, Honolulu1890Deck.Templates, Honolulu1890Deck.AmOnlyCodes, Honolulu1890Deck.PmOnlyCodes, Honolulu1890Deck.FitsSlot)
+        new("Honolulu (1890)", Honolulu1890Deck.DistinctTiles, Honolulu1890Deck.FullDayCodes, Honolulu1890Deck.TripDays, Honolulu1890Deck.TemplateFullDays, Honolulu1890Deck.Templates, Honolulu1890Deck.AmOnlyCodes, Honolulu1890Deck.PmOnlyCodes, Honolulu1890Deck.FitsSlot),
+        new("Algeria", AlgeriaDeck.DistinctTiles, AlgeriaDeck.FullDayCodes, AlgeriaDeck.TripDays, AlgeriaDeck.TemplateFullDays, AlgeriaDeck.Templates, AlgeriaDeck.AmOnlyCodes, AlgeriaDeck.PmOnlyCodes, AlgeriaDeck.FitsSlot),
+        new("Kamchatka", KamchatkaDeck.DistinctTiles, KamchatkaDeck.FullDayCodes, KamchatkaDeck.TripDays, KamchatkaDeck.TemplateFullDays, KamchatkaDeck.Templates, KamchatkaDeck.AmOnlyCodes, KamchatkaDeck.PmOnlyCodes, KamchatkaDeck.FitsSlot),
+        new("Karakoram Highway", KarakoramDeck.DistinctTiles, KarakoramDeck.FullDayCodes, KarakoramDeck.TripDays, KarakoramDeck.TemplateFullDays, KarakoramDeck.Templates, KarakoramDeck.AmOnlyCodes, KarakoramDeck.PmOnlyCodes, KarakoramDeck.FitsSlot),
+        new("Lahore", LahoreDeck.DistinctTiles, LahoreDeck.FullDayCodes, LahoreDeck.TripDays, LahoreDeck.TemplateFullDays, LahoreDeck.Templates, LahoreDeck.AmOnlyCodes, LahoreDeck.PmOnlyCodes, LahoreDeck.FitsSlot),
+        new("Miami", MiamiDeck.DistinctTiles, MiamiDeck.FullDayCodes, MiamiDeck.TripDays, MiamiDeck.TemplateFullDays, MiamiDeck.Templates, MiamiDeck.AmOnlyCodes, MiamiDeck.PmOnlyCodes, MiamiDeck.FitsSlot),
+        new("Pantanal", PantanalDeck.DistinctTiles, PantanalDeck.FullDayCodes, PantanalDeck.TripDays, PantanalDeck.TemplateFullDays, PantanalDeck.Templates, PantanalDeck.AmOnlyCodes, PantanalDeck.PmOnlyCodes, PantanalDeck.FitsSlot),
+        new("Santa Fe", SantaFeDeck.DistinctTiles, SantaFeDeck.FullDayCodes, SantaFeDeck.TripDays, SantaFeDeck.TemplateFullDays, SantaFeDeck.Templates, SantaFeDeck.AmOnlyCodes, SantaFeDeck.PmOnlyCodes, SantaFeDeck.FitsSlot),
+        new("Texas", TexasDeck.DistinctTiles, TexasDeck.FullDayCodes, TexasDeck.TripDays, TexasDeck.TemplateFullDays, TexasDeck.Templates, TexasDeck.AmOnlyCodes, TexasDeck.PmOnlyCodes, TexasDeck.FitsSlot),
+        new("Yunnan", YunnanDeck.DistinctTiles, YunnanDeck.FullDayCodes, YunnanDeck.TripDays, YunnanDeck.TemplateFullDays, YunnanDeck.Templates, YunnanDeck.AmOnlyCodes, YunnanDeck.PmOnlyCodes, YunnanDeck.FitsSlot),
     ];
 
     public static TheoryData<Deck> AllDecks => [.. decks];

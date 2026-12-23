@@ -274,7 +274,16 @@ public static class DestinationDecks
         new(TileSet.Potosi1600, "Potosí", "BOL", Potosi1600Deck.TripDays, Potosi1600Deck.Templates, Potosi1600Deck.DistinctTiles, Potosi1600Deck.FullDayCodes, Potosi1600Deck.AmOnlyCodes, Potosi1600Deck.PmOnlyCodes),
         new(TileSet.RapaNui1722, "Rapa Nui", "CHL", RapaNui1722Deck.TripDays, RapaNui1722Deck.Templates, RapaNui1722Deck.DistinctTiles, RapaNui1722Deck.FullDayCodes, RapaNui1722Deck.AmOnlyCodes, RapaNui1722Deck.PmOnlyCodes),
         new(TileSet.SydneyCove1788, "Sydney Cove", "AUS", SydneyCove1788Deck.TripDays, SydneyCove1788Deck.Templates, SydneyCove1788Deck.DistinctTiles, SydneyCove1788Deck.FullDayCodes, SydneyCove1788Deck.AmOnlyCodes, SydneyCove1788Deck.PmOnlyCodes),
-        new(TileSet.Honolulu1890, "Honolulu", "USA", Honolulu1890Deck.TripDays, Honolulu1890Deck.Templates, Honolulu1890Deck.DistinctTiles, Honolulu1890Deck.FullDayCodes, Honolulu1890Deck.AmOnlyCodes, Honolulu1890Deck.PmOnlyCodes)
+        new(TileSet.Honolulu1890, "Honolulu", "USA", Honolulu1890Deck.TripDays, Honolulu1890Deck.Templates, Honolulu1890Deck.DistinctTiles, Honolulu1890Deck.FullDayCodes, Honolulu1890Deck.AmOnlyCodes, Honolulu1890Deck.PmOnlyCodes),
+        new(TileSet.Algeria, "Algeria", "DZA", AlgeriaDeck.TripDays, AlgeriaDeck.Templates, AlgeriaDeck.DistinctTiles, AlgeriaDeck.FullDayCodes, AlgeriaDeck.AmOnlyCodes, AlgeriaDeck.PmOnlyCodes),
+        new(TileSet.Kamchatka, "Kamchatka", "RUS", KamchatkaDeck.TripDays, KamchatkaDeck.Templates, KamchatkaDeck.DistinctTiles, KamchatkaDeck.FullDayCodes, KamchatkaDeck.AmOnlyCodes, KamchatkaDeck.PmOnlyCodes),
+        new(TileSet.KarakoramHighway, "Karakoram Highway", "PAK", KarakoramDeck.TripDays, KarakoramDeck.Templates, KarakoramDeck.DistinctTiles, KarakoramDeck.FullDayCodes, KarakoramDeck.AmOnlyCodes, KarakoramDeck.PmOnlyCodes),
+        new(TileSet.Lahore, "Lahore", "PAK", LahoreDeck.TripDays, LahoreDeck.Templates, LahoreDeck.DistinctTiles, LahoreDeck.FullDayCodes, LahoreDeck.AmOnlyCodes, LahoreDeck.PmOnlyCodes),
+        new(TileSet.Miami, "Miami", "USA", MiamiDeck.TripDays, MiamiDeck.Templates, MiamiDeck.DistinctTiles, MiamiDeck.FullDayCodes, MiamiDeck.AmOnlyCodes, MiamiDeck.PmOnlyCodes),
+        new(TileSet.Pantanal, "Pantanal", "BRA", PantanalDeck.TripDays, PantanalDeck.Templates, PantanalDeck.DistinctTiles, PantanalDeck.FullDayCodes, PantanalDeck.AmOnlyCodes, PantanalDeck.PmOnlyCodes),
+        new(TileSet.SantaFe, "Santa Fe", "USA", SantaFeDeck.TripDays, SantaFeDeck.Templates, SantaFeDeck.DistinctTiles, SantaFeDeck.FullDayCodes, SantaFeDeck.AmOnlyCodes, SantaFeDeck.PmOnlyCodes),
+        new(TileSet.Texas, "Texas", "USA", TexasDeck.TripDays, TexasDeck.Templates, TexasDeck.DistinctTiles, TexasDeck.FullDayCodes, TexasDeck.AmOnlyCodes, TexasDeck.PmOnlyCodes),
+        new(TileSet.Yunnan, "Yunnan", "CHN", YunnanDeck.TripDays, YunnanDeck.Templates, YunnanDeck.DistinctTiles, YunnanDeck.FullDayCodes, YunnanDeck.AmOnlyCodes, YunnanDeck.PmOnlyCodes),
     ];
 
     private static readonly Dictionary<TileSet, DestinationDeck> byTileSet = All.ToDictionary(d => d.TileSet);

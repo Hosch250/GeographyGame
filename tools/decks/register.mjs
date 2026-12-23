@@ -49,14 +49,14 @@ const CONTINENTS = { na: 0, sa: 1, eu: 2, af: 3, as: 4, oc: 5 };
 /** ISO 3166 alpha-3 codes of the Grand Tour's country decks, by tour id. A city-state deck (Singapore) is listed too: it
  * counts as its own country. */
 const COUNTRY_ISO = {
-  argentina: 'ARG', australia: 'AUS', austria: 'AUT', bahamas: 'BHS', bolivia: 'BOL', botswana: 'BWA', brazil: 'BRA',
+  algeria: 'DZA', argentina: 'ARG', australia: 'AUS', austria: 'AUT', bahamas: 'BHS', bolivia: 'BOL', botswana: 'BWA', brazil: 'BRA',
   cambodia: 'KHM', cameroon: 'CMR', canada: 'CAN', chile: 'CHL', china: 'CHN', colombia: 'COL', costarica: 'CRI',
   croatia: 'HRV', cuba: 'CUB', czechia: 'CZE', denmark: 'DNK', ecuador: 'ECU', egypt: 'EGY', ethiopia: 'ETH',
   fiji: 'FJI', finland: 'FIN', iran: 'IRN', france: 'FRA', georgia: 'GEO', germany: 'DEU', ghana: 'GHA', greece: 'GRC',
   guatemala: 'GTM', hungary: 'HUN', iceland: 'ISL', indonesia: 'IDN', ireland: 'IRL', italy: 'ITA', jamaica: 'JAM',
   japan: 'JPN', jordan: 'JOR', kazakhstan: 'KAZ', kenya: 'KEN', madagascar: 'MDG', malaysia: 'MYS', maldives: 'MDV',
   mauritius: 'MUS', mexico: 'MEX', mongolia: 'MNG', morocco: 'MAR', namibia: 'NAM', nepal: 'NPL', netherlands: 'NLD',
-  newzealand: 'NZL', nigeria: 'NGA', northindia: 'IND', norway: 'NOR', oman: 'OMN', panama: 'PAN',
+  newzealand: 'NZL', nigeria: 'NGA', northindia: 'IND', norway: 'NOR', oman: 'OMN', pakistan: 'PAK', panama: 'PAN',
   papuanewguinea: 'PNG', peru: 'PER', philippines: 'PHL', poland: 'POL', portugal: 'PRT', russia: 'RUS', rwanda: 'RWA',
   samoa: 'WSM', senegal: 'SEN', singapore: 'SGP', southafrica: 'ZAF', southindia: 'IND', southkorea: 'KOR', spain: 'ESP',
   srilanka: 'LKA', sweden: 'SWE', switzerland: 'CHE', taiwan: 'TWN', tanzania: 'TZA', thailand: 'THA', tonga: 'TON',
@@ -251,7 +251,9 @@ if (isMain(import.meta.url)) {
       '    ],',
       '  },',
     ].join(lineEnding(dest.text)) + lineEnding(dest.text);
-    const destClose = dest.text.indexOf(`${lineEnding(dest.text)}];`, dest.text.indexOf('export const DESTINATIONS')) + lineEnding(dest.text).length;
+    // today's decks go before the Grand Tour's past (written by then-destinations.mjs), or at the end of the list
+    const past = dest.text.indexOf("  // ---- the Grand Tour's past");
+    const destClose = past >= 0 ? past : dest.text.indexOf(`${lineEnding(dest.text)}];`, dest.text.indexOf('export const DESTINATIONS')) + lineEnding(dest.text).length;
     dest.text = dest.text.slice(0, destClose) + entry + dest.text.slice(destClose);
     dest.changed = true;
     if (lookLine[3]) files.looks.replace(lookLine[0], lookLine[0].replace(lookLine[3], ''));

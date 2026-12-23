@@ -363,6 +363,16 @@ public enum TileSet
     SydneyCove1788 = 351,
     Honolulu1890 = 352,
     ChisholmTrail1871 = 353,
+    Algeria = 354,
+    Kamchatka = 355,
+    KarakoramHighway = 356,
+    Lahore = 357,
+    Miami = 358,
+    Pantanal = 359,
+    SantaFe = 360,
+    Texas = 361,
+    Yunnan = 362,
+    CopperCanyon = 363,
 }
 
 /// <summary>

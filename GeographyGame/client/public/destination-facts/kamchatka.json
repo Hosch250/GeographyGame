@@ -1,0 +1,404 @@
+{
+  "deck": "kamchatka",
+  "title": "Kamchatka",
+  "tiles": {
+    "PKC": {
+      "name": "Yelizovo Airport",
+      "icon": "✈️",
+      "blurb": "Kamchatka's airport, under the Koryaksky volcano.",
+      "at": [
+        53.1679,
+        158.4537
+      ]
+    },
+    "AVA": {
+      "name": "Avacha Bay",
+      "icon": "⚓",
+      "blurb": "One of the largest natural harbours in the world, ringed by volcanoes.",
+      "at": [
+        53,
+        158.6
+      ]
+    },
+    "MSH": {
+      "name": "Mishennaya Hill",
+      "icon": "🌋",
+      "blurb": "A lookout over the city and three volcanoes.",
+      "at": [
+        53.03,
+        158.63
+      ]
+    },
+    "KHR": {
+      "name": "Khalaktyrsky Beach",
+      "icon": "🖤",
+      "blurb": "Black volcanic sand on the open Pacific.",
+      "at": [
+        53.05,
+        158.8
+      ]
+    },
+    "FSH": {
+      "name": "Fish market",
+      "icon": "🐟",
+      "blurb": "Red caviar, king crab and smoked salmon.",
+      "at": [
+        53.023,
+        158.645
+      ]
+    },
+    "MUS": {
+      "name": "Kamchatka Regional Museum",
+      "icon": "🏛️",
+      "blurb": "Koryak and Itelmen culture and Bering's voyages.",
+      "at": [
+        53.018,
+        158.65
+      ]
+    },
+    "VIT": {
+      "name": "Vitus Bering monument",
+      "icon": "⛵",
+      "blurb": "For the explorer who founded the city in 1740.",
+      "at": [
+        53.016,
+        158.652
+      ]
+    },
+    "STC": {
+      "name": "Three Brothers rocks",
+      "icon": "🪨",
+      "blurb": "Three sea stacks guarding the mouth of the bay.",
+      "at": [
+        52.95,
+        158.68
+      ]
+    },
+    "CRB": {
+      "name": "King crab dinner",
+      "icon": "🦀",
+      "blurb": "Kamchatka crab legs as long as your arm.",
+      "at": [
+        53.02,
+        158.65
+      ]
+    },
+    "SDS": {
+      "name": "Sled dogs",
+      "icon": "🐕",
+      "blurb": "A kennel of huskies that run the Beringia race.",
+      "at": [
+        53.12,
+        158.4
+      ]
+    },
+    "PAR": {
+      "name": "Paratunka hot springs",
+      "icon": "♨️",
+      "blurb": "Open-air thermal pools in the valley.",
+      "at": [
+        52.96,
+        158.24
+      ]
+    },
+    "VCH": {
+      "name": "Vachkazhets",
+      "icon": "🌸",
+      "blurb": "An old volcano of flower meadows and waterfalls.",
+      "at": [
+        52.83,
+        158.25
+      ]
+    },
+    "MLK": {
+      "name": "Malkinskie springs",
+      "icon": "💧",
+      "blurb": "Hot springs by a salmon river.",
+      "at": [
+        53.33,
+        157.53
+      ]
+    },
+    "FUM": {
+      "name": "Fumaroles of Mutnovsky foothills",
+      "icon": "💨",
+      "blurb": "Steam vents along the road south.",
+      "at": [
+        52.6,
+        158.2
+      ]
+    },
+    "SAL": {
+      "name": "Salmon fishing",
+      "icon": "🎣",
+      "blurb": "Fly fishing for chinook and sockeye.",
+      "at": [
+        53.1,
+        158.1
+      ]
+    },
+    "GDN": {
+      "name": "Dachnye hot springs",
+      "icon": "🫧",
+      "blurb": "Bubbling springs at the foot of Mutnovsky.",
+      "at": [
+        52.5,
+        158.2
+      ]
+    },
+    "NLV": {
+      "name": "Nalychevo valley",
+      "icon": "🐻",
+      "blurb": "A nature park of hot springs and brown bears.",
+      "at": [
+        53.35,
+        158.8
+      ]
+    },
+    "KRY": {
+      "name": "Koryaksky foothills",
+      "icon": "🏔️",
+      "blurb": "A walk beneath a 3, 456 m cone.",
+      "at": [
+        53.32,
+        158.68
+      ]
+    },
+    "AVP": {
+      "name": "Avachinsky base camp",
+      "icon": "⛺",
+      "blurb": "The camp at the foot of the city's climbing volcano.",
+      "at": [
+        53.23,
+        158.79
+      ]
+    },
+    "CML": {
+      "name": "Camel Mountain",
+      "icon": "🐫",
+      "blurb": "A short climb with a view into Avachinsky's crater.",
+      "at": [
+        53.22,
+        158.77
+      ]
+    },
+    "MTH": {
+      "name": "Mountain hut night sky",
+      "icon": "✨",
+      "blurb": "No lights for miles.",
+      "at": [
+        53.23,
+        158.78
+      ]
+    },
+    "ESO": {
+      "name": "Esso",
+      "icon": "🏡",
+      "blurb": "A log village of Even herders, with hot-spring pools.",
+      "at": [
+        55.93,
+        158.7
+      ]
+    },
+    "EVN": {
+      "name": "Even ethnographic museum",
+      "icon": "🦌",
+      "blurb": "Reindeer herders' tents and clothing.",
+      "at": [
+        55.931,
+        158.702
+      ]
+    },
+    "ANV": {
+      "name": "Anavgay",
+      "icon": "🥁",
+      "blurb": "An Even village known for its drum dances.",
+      "at": [
+        55.8,
+        158.9
+      ]
+    },
+    "RND": {
+      "name": "Reindeer camp",
+      "icon": "🦌",
+      "blurb": "A visit to herders in the Sredinny range.",
+      "at": [
+        56,
+        158.5
+      ]
+    },
+    "MLB": {
+      "name": "Milkovo",
+      "icon": "⛪",
+      "blurb": "A Cossack village on the Kamchatka River.",
+      "at": [
+        54.69,
+        158.62
+      ]
+    },
+    "KZV": {
+      "name": "Kozyrevsk",
+      "icon": "🌋",
+      "blurb": "A village facing Klyuchevskaya Sopka.",
+      "at": [
+        56.05,
+        159.87
+      ]
+    },
+    "VLY": {
+      "name": "Whale watching",
+      "icon": "🐋",
+      "blurb": "Orcas and humpbacks off the Pacific coast.",
+      "at": [
+        52.8,
+        158.8
+      ]
+    },
+    "SEA": {
+      "name": "Sea kayaking",
+      "icon": "🛶",
+      "blurb": "Paddling among sea otters and puffins.",
+      "at": [
+        52.9,
+        158.7
+      ]
+    },
+    "STL": {
+      "name": "Starichkov Island",
+      "icon": "🐧",
+      "blurb": "Tufted puffins and Steller sea lions.",
+      "at": [
+        52.77,
+        158.62
+      ]
+    },
+    "RUS": {
+      "name": "Russkaya Bay",
+      "icon": "🏞️",
+      "blurb": "A hidden fjord with waterfalls.",
+      "at": [
+        52.4,
+        158.5
+      ]
+    },
+    "OTR": {
+      "name": "Sea otter rafts",
+      "icon": "🦦",
+      "blurb": "Otters floating on their backs in the kelp.",
+      "at": [
+        52.55,
+        158.58
+      ]
+    },
+    "SFS": {
+      "name": "Sea fishing for halibut",
+      "icon": "🎣",
+      "blurb": "Bottom fishing off the bay's mouth.",
+      "at": [
+        52.93,
+        158.72
+      ]
+    },
+    "VOG": {
+      "name": "Valley of Geysers",
+      "icon": "⛲",
+      "blurb": "Dozens of geysers in a deep valley, reached only by helicopter.",
+      "at": [
+        54.43,
+        160.14
+      ]
+    },
+    "KUR": {
+      "name": "Kurile Lake bears",
+      "icon": "🐻",
+      "blurb": "Dozens of brown bears catching sockeye salmon.",
+      "at": [
+        51.45,
+        157.1
+      ]
+    },
+    "MUT": {
+      "name": "Mutnovsky crater",
+      "icon": "🌋",
+      "blurb": "Walk into an active crater of steam vents and a glacier.",
+      "at": [
+        52.45,
+        158.195
+      ]
+    },
+    "GRV": {
+      "name": "Gorely volcano",
+      "icon": "🔥",
+      "blurb": "A rim walk above acid lakes.",
+      "at": [
+        52.558,
+        158.03
+      ]
+    },
+    "AVC": {
+      "name": "Climb Avachinsky",
+      "icon": "🧗",
+      "blurb": "A long climb to a steaming 2, 741 m summit.",
+      "at": [
+        53.255,
+        158.836
+      ]
+    },
+    "UZN": {
+      "name": "Uzon Caldera",
+      "icon": "🫧",
+      "blurb": "Mud pots and coloured hot lakes.",
+      "at": [
+        54.5,
+        159.97
+      ]
+    },
+    "TLB": {
+      "name": "Tolbachik lava fields",
+      "icon": "🌑",
+      "blurb": "Black lava from the 2012 eruption and a \"dead forest\".",
+      "at": [
+        55.83,
+        160.33
+      ]
+    },
+    "KLY": {
+      "name": "Klyuchevskaya Sopka",
+      "icon": "🗻",
+      "blurb": "The highest active volcano in Eurasia, 4, 750 m.",
+      "at": [
+        56.056,
+        160.638
+      ]
+    },
+    "KDR": {
+      "name": "Khodutka hot springs",
+      "icon": "🏞️",
+      "blurb": "A hot river in the wilderness, by helicopter.",
+      "at": [
+        52.06,
+        157.7
+      ]
+    },
+    "$HEL": {
+      "name": "Mi-8 helicopter",
+      "icon": "🚁",
+      "blurb": "The only way to reach the geysers and the bears."
+    },
+    "$KMZ": {
+      "name": "KAMAZ truck",
+      "icon": "🚛",
+      "blurb": "Six-wheel-drive trucks up volcano tracks."
+    },
+    "$BUS": {
+      "name": "Bus to Esso",
+      "icon": "🚌",
+      "blurb": "Ten hours up the one long road north."
+    },
+    "$BOT": {
+      "name": "Boat from Avacha Bay",
+      "icon": "🚤",
+      "blurb": "Boats out past the Three Brothers."
+    }
+  }
+}

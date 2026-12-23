@@ -1,0 +1,404 @@
+{
+  "deck": "texas",
+  "title": "Texas",
+  "tiles": {
+    "DFW": {
+      "name": "DFW Airport",
+      "icon": "✈️",
+      "blurb": "Dallas/Fort Worth International, one of the busiest airports in the world.",
+      "at": [
+        32.8998,
+        -97.0403
+      ]
+    },
+    "DLY": {
+      "name": "Dealey Plaza",
+      "icon": "🕯️",
+      "blurb": "Where President Kennedy was shot in 1963; the Sixth Floor Museum overlooks it.",
+      "at": [
+        32.7788,
+        -96.8084
+      ]
+    },
+    "DAM": {
+      "name": "Dallas Museum of Art",
+      "icon": "🖼️",
+      "blurb": "A free museum at the heart of the Arts District.",
+      "at": [
+        32.7877,
+        -96.801
+      ]
+    },
+    "KLY": {
+      "name": "Klyde Warren Park",
+      "icon": "🌳",
+      "blurb": "A park built over a sunken freeway, with food trucks.",
+      "at": [
+        32.7893,
+        -96.8016
+      ]
+    },
+    "DGM": {
+      "name": "Deep Ellum",
+      "icon": "🎸",
+      "blurb": "Blues clubs, murals and bars east of downtown.",
+      "at": [
+        32.7844,
+        -96.7826
+      ]
+    },
+    "RNI": {
+      "name": "Reunion Tower",
+      "icon": "🔭",
+      "blurb": "A lit-up ball on a tower, with views over the city.",
+      "at": [
+        32.7755,
+        -96.8089
+      ]
+    },
+    "ATT": {
+      "name": "A Cowboys game",
+      "icon": "🏈",
+      "blurb": "The Dallas Cowboys play at AT&T Stadium in Arlington.",
+      "at": [
+        32.7473,
+        -97.0945
+      ]
+    },
+    "BBQ": {
+      "name": "Texas barbecue",
+      "icon": "🍖",
+      "blurb": "Slow-smoked brisket, sliced and sold by the pound.",
+      "at": [
+        32.783,
+        -96.8
+      ]
+    },
+    "STY": {
+      "name": "Fort Worth Stockyards",
+      "icon": "🐂",
+      "blurb": "Longhorns are driven down Exchange Avenue twice a day.",
+      "at": [
+        32.7889,
+        -97.3467
+      ]
+    },
+    "BBR": {
+      "name": "Billy Bob's Texas",
+      "icon": "🤠",
+      "blurb": "A huge honky-tonk with live bull riding.",
+      "at": [
+        32.7907,
+        -97.3477
+      ]
+    },
+    "KIM": {
+      "name": "Kimbell Art Museum",
+      "icon": "🏛️",
+      "blurb": "Louis Kahn's vaulted galleries in the Cultural District.",
+      "at": [
+        32.7486,
+        -97.365
+      ]
+    },
+    "AMC": {
+      "name": "Amon Carter Museum",
+      "icon": "🐎",
+      "blurb": "Paintings of the American West by Remington and Russell.",
+      "at": [
+        32.748,
+        -97.369
+      ]
+    },
+    "SND": {
+      "name": "Sundance Square",
+      "icon": "🏙️",
+      "blurb": "Downtown Fort Worth's red-brick plaza.",
+      "at": [
+        32.7555,
+        -97.3308
+      ]
+    },
+    "RDO": {
+      "name": "A rodeo",
+      "icon": "🐴",
+      "blurb": "The Stockyards Championship Rodeo every weekend.",
+      "at": [
+        32.7895,
+        -97.3475
+      ]
+    },
+    "CAP": {
+      "name": "Texas State Capitol",
+      "icon": "🏛️",
+      "blurb": "Built of pink granite and taller than the US Capitol.",
+      "at": [
+        30.2747,
+        -97.7404
+      ]
+    },
+    "SIX": {
+      "name": "Sixth Street",
+      "icon": "🎶",
+      "blurb": "Live music in every bar in the \"Live Music Capital of the World\".",
+      "at": [
+        30.2672,
+        -97.739
+      ]
+    },
+    "BAT": {
+      "name": "The Congress Avenue bats",
+      "icon": "🦇",
+      "blurb": "A million and a half bats leave the bridge at dusk.",
+      "at": [
+        30.2614,
+        -97.7451
+      ]
+    },
+    "BAR": {
+      "name": "Barton Springs Pool",
+      "icon": "🏊",
+      "blurb": "A spring-fed pool that stays near 20 °C all year.",
+      "at": [
+        30.264,
+        -97.7713
+      ]
+    },
+    "LBJ": {
+      "name": "LBJ Presidential Library",
+      "icon": "📜",
+      "blurb": "President Johnson's library on the University of Texas campus.",
+      "at": [
+        30.2858,
+        -97.7292
+      ]
+    },
+    "SCO": {
+      "name": "South Congress",
+      "icon": "🛍️",
+      "blurb": "Vintage shops, food trucks and the \"I love you so much\" wall.",
+      "at": [
+        30.25,
+        -97.7495
+      ]
+    },
+    "TAC": {
+      "name": "Breakfast tacos",
+      "icon": "🌮",
+      "blurb": "Egg, potato and chorizo in a flour tortilla.",
+      "at": [
+        30.26,
+        -97.74
+      ]
+    },
+    "ALM": {
+      "name": "The Alamo",
+      "icon": "⛪",
+      "blurb": "The mission where Texan defenders fell in 1836.",
+      "at": [
+        29.426,
+        -98.4861
+      ]
+    },
+    "RVW": {
+      "name": "River Walk",
+      "icon": "🛶",
+      "blurb": "Restaurants along a loop of the San Antonio River below street level.",
+      "at": [
+        29.4241,
+        -98.4888
+      ]
+    },
+    "MSN": {
+      "name": "San Antonio Missions",
+      "icon": "🔔",
+      "blurb": "Four Spanish missions along the river, a World Heritage Site.",
+      "at": [
+        29.361,
+        -98.479
+      ]
+    },
+    "MKT": {
+      "name": "Historic Market Square",
+      "icon": "🪅",
+      "blurb": "The largest Mexican market in the US.",
+      "at": [
+        29.4243,
+        -98.497
+      ]
+    },
+    "PRL": {
+      "name": "The Pearl",
+      "icon": "🍺",
+      "blurb": "An old brewery turned into restaurants and a farmers' market.",
+      "at": [
+        29.443,
+        -98.48
+      ]
+    },
+    "TMX": {
+      "name": "Tex-Mex dinner",
+      "icon": "🌶️",
+      "blurb": "Enchiladas, fajitas and puffy tacos.",
+      "at": [
+        29.425,
+        -98.49
+      ]
+    },
+    "NAS": {
+      "name": "Space Center Houston",
+      "icon": "🚀",
+      "blurb": "Mission Control and a Saturn V rocket at NASA's Johnson Space Center.",
+      "at": [
+        29.5519,
+        -95.0981
+      ]
+    },
+    "MFA": {
+      "name": "Museum of Fine Arts, Houston",
+      "icon": "🖼️",
+      "blurb": "One of the largest art museums in the country.",
+      "at": [
+        29.7256,
+        -95.3905
+      ]
+    },
+    "MNS": {
+      "name": "Houston Museum of Natural Science",
+      "icon": "🦕",
+      "blurb": "Dinosaurs and a gem hall in Hermann Park.",
+      "at": [
+        29.722,
+        -95.3898
+      ]
+    },
+    "RTH": {
+      "name": "Rothko Chapel",
+      "icon": "🕯️",
+      "blurb": "Fourteen dark Rothko paintings in a quiet octagonal chapel.",
+      "at": [
+        29.7376,
+        -95.3962
+      ]
+    },
+    "BUF": {
+      "name": "Buffalo Bayou Park",
+      "icon": "🌉",
+      "blurb": "Trails and a cistern below the downtown skyline.",
+      "at": [
+        29.7622,
+        -95.383
+      ]
+    },
+    "IAH": {
+      "name": "Houston Airport",
+      "icon": "✈️",
+      "blurb": "George Bush Intercontinental, Houston's main airport.",
+      "at": [
+        29.9902,
+        -95.3368
+      ]
+    },
+    "BBD": {
+      "name": "Big Bend National Park",
+      "icon": "🏜️",
+      "blurb": "Desert, mountains and the canyons of the Rio Grande.",
+      "at": [
+        29.2498,
+        -103.2502
+      ]
+    },
+    "MRF": {
+      "name": "Marfa",
+      "icon": "💡",
+      "blurb": "A desert art town of Donald Judd boxes and mysterious lights.",
+      "at": [
+        30.3094,
+        -104.0206
+      ]
+    },
+    "GVT": {
+      "name": "Galveston",
+      "icon": "🏖️",
+      "blurb": "Victorian houses, a seawall and a pier on the Gulf.",
+      "at": [
+        29.3013,
+        -94.7977
+      ]
+    },
+    "FRD": {
+      "name": "Fredericksburg",
+      "icon": "🍑",
+      "blurb": "A German settlers' town with peaches and wineries.",
+      "at": [
+        30.2752,
+        -98.872
+      ]
+    },
+    "ENR": {
+      "name": "Enchanted Rock",
+      "icon": "🪨",
+      "blurb": "A huge pink granite dome to climb.",
+      "at": [
+        30.5064,
+        -98.8197
+      ]
+    },
+    "LCK": {
+      "name": "Lockhart barbecue",
+      "icon": "🔥",
+      "blurb": "The \"barbecue capital of Texas\", with smokehouses from 1900.",
+      "at": [
+        29.8849,
+        -97.67
+      ]
+    },
+    "WAC": {
+      "name": "Waco and the Magnolia Silos",
+      "icon": "🌾",
+      "blurb": "The Dr Pepper museum and a renovated silo market.",
+      "at": [
+        31.5493,
+        -97.1467
+      ]
+    },
+    "SPR": {
+      "name": "Sea Center Texas at Padre",
+      "icon": "🐢",
+      "blurb": "Padre Island's long empty beach and sea turtles.",
+      "at": [
+        27.4252,
+        -97.2989
+      ]
+    },
+    "GRL": {
+      "name": "Gruene and the Guadalupe River",
+      "icon": "🛟",
+      "blurb": "Floating down the river on an inner tube, then a dance hall.",
+      "at": [
+        29.7383,
+        -98.105
+      ]
+    },
+    "$TXE": {
+      "name": "Texas Eagle train",
+      "icon": "🚆",
+      "blurb": "Amtrak's train from Dallas through Austin to San Antonio."
+    },
+    "$SWA": {
+      "name": "Southwest flight",
+      "icon": "🛫",
+      "blurb": "Short hops between Love Field, Hobby and Austin."
+    },
+    "$I35": {
+      "name": "Drive down I-35",
+      "icon": "🚗",
+      "blurb": "The interstate from Dallas through Waco and Austin to San Antonio."
+    },
+    "$TRE": {
+      "name": "Trinity Railway Express",
+      "icon": "🚉",
+      "blurb": "The commuter train between Dallas and Fort Worth."
+    }
+  }
+}

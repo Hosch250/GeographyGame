@@ -1,0 +1,399 @@
+{
+  "deck": "santafe",
+  "title": "Santa Fe",
+  "tiles": {
+    "PLZ": {
+      "name": "Santa Fe Plaza",
+      "icon": "🏜️",
+      "blurb": "The adobe heart of the oldest state capital in the US, founded in 1610.",
+      "at": [
+        35.6874,
+        -105.9381
+      ]
+    },
+    "PGV": {
+      "name": "Palace of the Governors",
+      "icon": "🏛️",
+      "blurb": "Pueblo artists sell jewellery under its portal.",
+      "at": [
+        35.688,
+        -105.938
+      ]
+    },
+    "CNR": {
+      "name": "Canyon Road",
+      "icon": "🖼️",
+      "blurb": "A mile of galleries in old adobe houses.",
+      "at": [
+        35.681,
+        -105.926
+      ]
+    },
+    "OKF": {
+      "name": "Georgia O'Keeffe Museum",
+      "icon": "🌸",
+      "blurb": "The largest collection of her paintings.",
+      "at": [
+        35.689,
+        -105.9414
+      ]
+    },
+    "LOR": {
+      "name": "Loretto Chapel",
+      "icon": "🌀",
+      "blurb": "A spiral staircase with no centre post.",
+      "at": [
+        35.6855,
+        -105.9375
+      ]
+    },
+    "CAT": {
+      "name": "Cathedral of St Francis",
+      "icon": "⛪",
+      "blurb": "Archbishop Lamy's Romanesque cathedral of 1886.",
+      "at": [
+        35.6866,
+        -105.936
+      ]
+    },
+    "MEW": {
+      "name": "Meow Wolf",
+      "icon": "🌈",
+      "blurb": "A walk-through art house where the fridge opens into other worlds.",
+      "at": [
+        35.6545,
+        -105.996
+      ]
+    },
+    "MMH": {
+      "name": "Museum Hill",
+      "icon": "🪆",
+      "blurb": "Museums of folk art and Native American art.",
+      "at": [
+        35.668,
+        -105.926
+      ]
+    },
+    "RLW": {
+      "name": "Railyard",
+      "icon": "🚂",
+      "blurb": "A farmers' market and galleries by the old depot.",
+      "at": [
+        35.682,
+        -105.947
+      ]
+    },
+    "GCH": {
+      "name": "Green chile",
+      "icon": "🌶️",
+      "blurb": "\"Red or green?\" asked of every enchilada.",
+      "at": [
+        35.686,
+        -105.939
+      ]
+    },
+    "OPR": {
+      "name": "Santa Fe Opera",
+      "icon": "🎭",
+      "blurb": "Summer opera in an open-sided theatre with sunset views.",
+      "at": [
+        35.7631,
+        -105.9469
+      ]
+    },
+    "TNH": {
+      "name": "Ten Thousand Waves",
+      "icon": "♨️",
+      "blurb": "Hot tubs in the hills above town.",
+      "at": [
+        35.729,
+        -105.876
+      ]
+    },
+    "SKY": {
+      "name": "Starry desert skies",
+      "icon": "✨",
+      "blurb": "The Milky Way over dark high desert.",
+      "at": [
+        35.7,
+        -105.9
+      ]
+    },
+    "ABQ": {
+      "name": "Albuquerque Sunport",
+      "icon": "✈️",
+      "blurb": "The state's main airport.",
+      "at": [
+        35.0402,
+        -106.6091
+      ]
+    },
+    "OTA": {
+      "name": "Old Town Albuquerque",
+      "icon": "🏘️",
+      "blurb": "The plaza and San Felipe de Neri church of 1793.",
+      "at": [
+        35.096,
+        -106.67
+      ]
+    },
+    "IPC": {
+      "name": "Indian Pueblo Cultural Center",
+      "icon": "🪶",
+      "blurb": "Run by the 19 pueblos of New Mexico.",
+      "at": [
+        35.11,
+        -106.657
+      ]
+    },
+    "TRM": {
+      "name": "Sandia Peak Tramway",
+      "icon": "🚡",
+      "blurb": "A tram up 1, 200 m to the crest of the Sandias.",
+      "at": [
+        35.191,
+        -106.48
+      ]
+    },
+    "PET": {
+      "name": "Petroglyph National Monument",
+      "icon": "🪨",
+      "blurb": "Over 20, 000 images carved into volcanic rock.",
+      "at": [
+        35.16,
+        -106.76
+      ]
+    },
+    "BLN": {
+      "name": "Hot-air balloon ride",
+      "icon": "🎈",
+      "blurb": "Dawn flights over the Rio Grande valley.",
+      "at": [
+        35.196,
+        -106.597
+      ]
+    },
+    "RT6": {
+      "name": "Route 66 on Central Avenue",
+      "icon": "🛣️",
+      "blurb": "Neon motel signs on the old Mother Road.",
+      "at": [
+        35.08,
+        -106.62
+      ]
+    },
+    "TPB": {
+      "name": "Taos Pueblo",
+      "icon": "🏠",
+      "blurb": "Multi-storey adobe houses lived in for about a thousand years.",
+      "at": [
+        36.4392,
+        -105.545
+      ]
+    },
+    "TPZ": {
+      "name": "Taos Plaza",
+      "icon": "🎨",
+      "blurb": "An art colony town of galleries and adobe.",
+      "at": [
+        36.4072,
+        -105.5731
+      ]
+    },
+    "RGG": {
+      "name": "Rio Grande Gorge Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge 200 m above the river.",
+      "at": [
+        36.4767,
+        -105.733
+      ]
+    },
+    "SFR": {
+      "name": "San Francisco de Asís church",
+      "icon": "⛪",
+      "blurb": "The buttressed adobe church Georgia O'Keeffe painted.",
+      "at": [
+        36.3584,
+        -105.6077
+      ]
+    },
+    "EAR": {
+      "name": "Earthships",
+      "icon": "♻️",
+      "blurb": "Houses built of tyres and bottles that run off the grid.",
+      "at": [
+        36.435,
+        -105.8
+      ]
+    },
+    "TSV": {
+      "name": "Taos Ski Valley",
+      "icon": "⛷️",
+      "blurb": "Steep slopes high in the Sangre de Cristo.",
+      "at": [
+        36.596,
+        -105.454
+      ]
+    },
+    "CHM": {
+      "name": "El Santuario de Chimayó",
+      "icon": "🙏",
+      "blurb": "Pilgrims take holy earth from a pit in its chapel.",
+      "at": [
+        35.9924,
+        -105.931
+      ]
+    },
+    "TRS": {
+      "name": "Las Trampas",
+      "icon": "⛪",
+      "blurb": "A mountain village church from 1760.",
+      "at": [
+        36.132,
+        -105.757
+      ]
+    },
+    "TRU": {
+      "name": "Truchas",
+      "icon": "⛰️",
+      "blurb": "A hilltop village looking at the Truchas Peaks.",
+      "at": [
+        36.043,
+        -105.812
+      ]
+    },
+    "WEV": {
+      "name": "Weavers of Chimayó",
+      "icon": "🧶",
+      "blurb": "Families who have woven blankets for eight generations.",
+      "at": [
+        35.996,
+        -105.928
+      ]
+    },
+    "BAN": {
+      "name": "Bandelier",
+      "icon": "🪜",
+      "blurb": "Ladders up to cliff dwellings of the Ancestral Pueblo people.",
+      "at": [
+        35.7787,
+        -106.2709
+      ]
+    },
+    "LAM": {
+      "name": "Los Alamos",
+      "icon": "⚛️",
+      "blurb": "The Bradbury Science Museum, where the atomic bomb was built.",
+      "at": [
+        35.88,
+        -106.303
+      ]
+    },
+    "VCL": {
+      "name": "Valles Caldera",
+      "icon": "🦌",
+      "blurb": "A huge grassy volcanic crater with elk.",
+      "at": [
+        35.858,
+        -106.528
+      ]
+    },
+    "GHR": {
+      "name": "Ghost Ranch",
+      "icon": "🏜️",
+      "blurb": "The red cliffs O'Keeffe painted for forty years.",
+      "at": [
+        36.3297,
+        -106.473
+      ]
+    },
+    "ABI": {
+      "name": "Abiquiu",
+      "icon": "🖌️",
+      "blurb": "O'Keeffe's home and studio, open for tours.",
+      "at": [
+        36.208,
+        -106.319
+      ]
+    },
+    "CHA": {
+      "name": "Chaco Canyon",
+      "icon": "🏛️",
+      "blurb": "Great houses of a culture that peaked around 1050.",
+      "at": [
+        36.053,
+        -107.956
+      ]
+    },
+    "ACM": {
+      "name": "Acoma Sky City",
+      "icon": "🏔️",
+      "blurb": "A pueblo on a mesa top, lived in since about 1150.",
+      "at": [
+        34.897,
+        -107.581
+      ]
+    },
+    "KKT": {
+      "name": "Kasha-Katuwe Tent Rocks",
+      "icon": "⛺",
+      "blurb": "Cone-shaped rocks and a slot canyon.",
+      "at": [
+        35.66,
+        -106.41
+      ]
+    },
+    "OJO": {
+      "name": "Ojo Caliente",
+      "icon": "💧",
+      "blurb": "Hot springs of iron, soda and arsenic waters.",
+      "at": [
+        36.304,
+        -106.053
+      ]
+    },
+    "JMZ": {
+      "name": "Jemez Springs",
+      "icon": "♨️",
+      "blurb": "A canyon of red rock, hot springs and ruins.",
+      "at": [
+        35.77,
+        -106.69
+      ]
+    },
+    "ENC": {
+      "name": "Enchanted Circle drive",
+      "icon": "🚙",
+      "blurb": "A mountain loop through Red River and Angel Fire.",
+      "at": [
+        36.71,
+        -105.4
+      ]
+    },
+    "TRF": {
+      "name": "Rafting the Taos Box",
+      "icon": "🚣",
+      "blurb": "Whitewater through the Rio Grande Gorge.",
+      "at": [
+        36.53,
+        -105.7
+      ]
+    },
+    "$RRX": {
+      "name": "Rail Runner Express",
+      "icon": "🚆",
+      "blurb": "The train from Albuquerque up to Santa Fe."
+    },
+    "$I25": {
+      "name": "Drive up I-25",
+      "icon": "🚗",
+      "blurb": "The interstate over La Bajada hill."
+    },
+    "$LRD": {
+      "name": "The Low Road to Taos",
+      "icon": "🏞️",
+      "blurb": "The highway along the Rio Grande canyon."
+    }
+  }
+}

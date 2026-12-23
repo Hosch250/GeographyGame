@@ -1,0 +1,404 @@
+{
+  "deck": "algeria",
+  "title": "Algeria",
+  "tiles": {
+    "ALG": {
+      "name": "Algiers Airport",
+      "icon": "✈️",
+      "blurb": "Houari Boumediene International, east of the city.",
+      "at": [
+        36.691,
+        3.2154
+      ]
+    },
+    "CSB": {
+      "name": "The Casbah of Algiers",
+      "icon": "🕌",
+      "blurb": "A steep maze of white houses above the bay, a World Heritage Site.",
+      "at": [
+        36.785,
+        3.06
+      ]
+    },
+    "NDA": {
+      "name": "Notre-Dame d'Afrique",
+      "icon": "⛪",
+      "blurb": "A basilica on a cliff over the sea, inscribed \"pray for us and for the Muslims\".",
+      "at": [
+        36.801,
+        3.042
+      ]
+    },
+    "MSH": {
+      "name": "Maqam Echahid",
+      "icon": "🗿",
+      "blurb": "The Martyrs' Memorial, three concrete palm leaves over the city.",
+      "at": [
+        36.7454,
+        3.0699
+      ]
+    },
+    "JKB": {
+      "name": "Ketchaoua Mosque",
+      "icon": "🕋",
+      "blurb": "An Ottoman mosque at the foot of the Casbah.",
+      "at": [
+        36.786,
+        3.063
+      ]
+    },
+    "BRD": {
+      "name": "Bardo Museum",
+      "icon": "🏺",
+      "blurb": "Prehistoric finds in a Moorish villa.",
+      "at": [
+        36.757,
+        3.048
+      ]
+    },
+    "JDE": {
+      "name": "Jardin d'Essai",
+      "icon": "🌴",
+      "blurb": "A botanic garden of avenues of palms and dragon trees.",
+      "at": [
+        36.747,
+        3.075
+      ]
+    },
+    "GPO": {
+      "name": "Grande Poste",
+      "icon": "📮",
+      "blurb": "A post office in neo-Moorish style, from 1910.",
+      "at": [
+        36.772,
+        3.059
+      ]
+    },
+    "DDM": {
+      "name": "Djamaa El Djazaïr",
+      "icon": "🕌",
+      "blurb": "The great mosque of Algiers, with the world's tallest minaret.",
+      "at": [
+        36.735,
+        3.139
+      ]
+    },
+    "COR": {
+      "name": "Couscous and chorba",
+      "icon": "🍲",
+      "blurb": "Friday couscous and a spiced lamb soup.",
+      "at": [
+        36.775,
+        3.058
+      ]
+    },
+    "SEA": {
+      "name": "Seafront promenade at dusk",
+      "icon": "🌇",
+      "blurb": "The arcades of the Boulevard Che Guevara above the port.",
+      "at": [
+        36.779,
+        3.064
+      ]
+    },
+    "CHB": {
+      "name": "Chaabi music café",
+      "icon": "🪕",
+      "blurb": "Algiers' own music on the mandole.",
+      "at": [
+        36.783,
+        3.061
+      ]
+    },
+    "TIP": {
+      "name": "Tipasa",
+      "icon": "🏛️",
+      "blurb": "Roman ruins among pines on the shore, beloved of Albert Camus.",
+      "at": [
+        36.5928,
+        2.4475
+      ]
+    },
+    "TRC": {
+      "name": "Royal Mausoleum of Mauretania",
+      "icon": "⭕",
+      "blurb": "The round tomb of Juba II and Cleopatra Selene.",
+      "at": [
+        36.577,
+        2.553
+      ]
+    },
+    "CHR": {
+      "name": "Cherchell",
+      "icon": "🗿",
+      "blurb": "Roman statues in the museum of the old capital Caesarea.",
+      "at": [
+        36.607,
+        2.19
+      ]
+    },
+    "BJA": {
+      "name": "Béjaïa",
+      "icon": "⚓",
+      "blurb": "A port under Cape Carbon, with Barbary macaques on the cliffs.",
+      "at": [
+        36.752,
+        5.084
+      ]
+    },
+    "TZO": {
+      "name": "Tizi Ouzou and Kabylie villages",
+      "icon": "🏔️",
+      "blurb": "Berber hill villages below the Djurdjura.",
+      "at": [
+        36.711,
+        4.045
+      ]
+    },
+    "CBR": {
+      "name": "Constantine's bridges",
+      "icon": "🌉",
+      "blurb": "Seven bridges across a gorge 200 m deep.",
+      "at": [
+        36.365,
+        6.615
+      ]
+    },
+    "AHB": {
+      "name": "Ahmed Bey Palace",
+      "icon": "🏯",
+      "blurb": "An Ottoman palace of tiles and gardens.",
+      "at": [
+        36.364,
+        6.61
+      ]
+    },
+    "MNM": {
+      "name": "Monument aux Morts",
+      "icon": "🏛️",
+      "blurb": "A triumphal arch on the cliff top over the gorge.",
+      "at": [
+        36.372,
+        6.616
+      ]
+    },
+    "EAQ": {
+      "name": "Emir Abdelkader Mosque",
+      "icon": "🕌",
+      "blurb": "Two minarets 107 m tall.",
+      "at": [
+        36.35,
+        6.62
+      ]
+    },
+    "CZF": {
+      "name": "Constantine medina",
+      "icon": "🧿",
+      "blurb": "Souks of copperware and old houses.",
+      "at": [
+        36.366,
+        6.612
+      ]
+    },
+    "TMR": {
+      "name": "Tiddis",
+      "icon": "🪨",
+      "blurb": "A Roman town built into a red hillside.",
+      "at": [
+        36.463,
+        6.484
+      ]
+    },
+    "CZM": {
+      "name": "Chakhchoukha dinner",
+      "icon": "🥘",
+      "blurb": "Torn flatbread in a spicy tomato stew.",
+      "at": [
+        36.366,
+        6.613
+      ]
+    },
+    "ORN": {
+      "name": "Oran",
+      "icon": "🎶",
+      "blurb": "The city of raï music, by the Mediterranean.",
+      "at": [
+        35.697,
+        -0.633
+      ]
+    },
+    "SDC": {
+      "name": "Santa Cruz Fort",
+      "icon": "🏰",
+      "blurb": "A Spanish fort on the mountain above Oran.",
+      "at": [
+        35.709,
+        -0.656
+      ]
+    },
+    "TLM": {
+      "name": "Tlemcen",
+      "icon": "🕌",
+      "blurb": "Moorish mosques and the Mansourah minaret.",
+      "at": [
+        34.882,
+        -1.311
+      ]
+    },
+    "RAI": {
+      "name": "A raï concert",
+      "icon": "🎤",
+      "blurb": "The music of Khaled and Cheb Hasni.",
+      "at": [
+        35.698,
+        -0.635
+      ]
+    },
+    "GHD": {
+      "name": "Ghardaïa",
+      "icon": "🏘️",
+      "blurb": "Pastel fortress towns of the M'zab valley.",
+      "at": [
+        32.491,
+        3.673
+      ]
+    },
+    "BGN": {
+      "name": "Beni Isguen",
+      "icon": "🧕",
+      "blurb": "The holy town of the M'zab, with a daily auction.",
+      "at": [
+        32.48,
+        3.693
+      ]
+    },
+    "MLK": {
+      "name": "El Atteuf",
+      "icon": "🕌",
+      "blurb": "A mosque whose curves inspired Le Corbusier.",
+      "at": [
+        32.472,
+        3.738
+      ]
+    },
+    "DTE": {
+      "name": "Dates fresh from the palm",
+      "icon": "🌴",
+      "blurb": "Deglet Nour dates, the \"fingers of light\".",
+      "at": [
+        32.49,
+        3.67
+      ]
+    },
+    "TMN": {
+      "name": "Timimoun",
+      "icon": "🧱",
+      "blurb": "The red oasis town of red mud buildings.",
+      "at": [
+        29.263,
+        0.23
+      ]
+    },
+    "DJM": {
+      "name": "Djémila",
+      "icon": "🏛️",
+      "blurb": "A Roman town on a mountain ridge, among the best preserved anywhere.",
+      "at": [
+        36.32,
+        5.736
+      ]
+    },
+    "TMG": {
+      "name": "Timgad",
+      "icon": "🗺️",
+      "blurb": "Trajan's colony, laid out in a perfect Roman grid.",
+      "at": [
+        35.484,
+        6.468
+      ]
+    },
+    "TAS": {
+      "name": "Tassili n'Ajjer",
+      "icon": "🦒",
+      "blurb": "Rock pillars and thousands of prehistoric paintings.",
+      "at": [
+        25.5,
+        9
+      ]
+    },
+    "ASK": {
+      "name": "Assekrem and the Hoggar",
+      "icon": "🌄",
+      "blurb": "Sunrise over volcanic peaks from Charles de Foucauld's hermitage.",
+      "at": [
+        23.27,
+        5.63
+      ]
+    },
+    "ERG": {
+      "name": "Grand Erg Occidental",
+      "icon": "🐪",
+      "blurb": "A night under the stars in the dunes.",
+      "at": [
+        29.5,
+        0.5
+      ]
+    },
+    "GDJ": {
+      "name": "Djurdjura National Park",
+      "icon": "🐒",
+      "blurb": "Cedar forests and macaques in the Kabylie mountains.",
+      "at": [
+        36.45,
+        4.15
+      ]
+    },
+    "GBM": {
+      "name": "Ghoufi Canyon",
+      "icon": "🏜️",
+      "blurb": "Abandoned Berber villages on a canyon wall in the Aurès.",
+      "at": [
+        35.05,
+        6.15
+      ]
+    },
+    "ELO": {
+      "name": "El Oued",
+      "icon": "⛩️",
+      "blurb": "The \"city of a thousand domes\" among the dunes.",
+      "at": [
+        33.368,
+        6.867
+      ]
+    },
+    "HRB": {
+      "name": "Hippo Regius at Annaba",
+      "icon": "✝️",
+      "blurb": "The Roman city where Saint Augustine was bishop.",
+      "at": [
+        36.88,
+        7.75
+      ]
+    },
+    "$SNF": {
+      "name": "SNTF train",
+      "icon": "🚆",
+      "blurb": "Trains along the coast from Oran through Algiers to Constantine."
+    },
+    "$AIR": {
+      "name": "Air Algérie flight",
+      "icon": "🛫",
+      "blurb": "Flights from Algiers to the Sahara."
+    },
+    "$LOU": {
+      "name": "Louage",
+      "icon": "🚐",
+      "blurb": "Shared taxis between towns."
+    },
+    "$MTR": {
+      "name": "Algiers metro and tram",
+      "icon": "🚇",
+      "blurb": "The metro from the Grande Poste and the tram along the bay."
+    }
+  }
+}

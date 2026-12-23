@@ -1,0 +1,404 @@
+{
+  "deck": "yunnan",
+  "title": "Yunnan",
+  "tiles": {
+    "KMG": {
+      "name": "Kunming Airport",
+      "icon": "✈️",
+      "blurb": "Changshui International, the gateway to Yunnan.",
+      "at": [
+        25.1019,
+        102.9292
+      ]
+    },
+    "GRL": {
+      "name": "Green Lake Park",
+      "icon": "🦢",
+      "blurb": "Black-headed gulls from Siberia winter on its lotus ponds.",
+      "at": [
+        25.0469,
+        102.7036
+      ]
+    },
+    "DNG": {
+      "name": "Dianchi Lake and the Western Hills",
+      "icon": "⛰️",
+      "blurb": "The Dragon Gate, cut into the cliff above the lake.",
+      "at": [
+        24.96,
+        102.63
+      ]
+    },
+    "YTJ": {
+      "name": "Yuantong Temple",
+      "icon": "🛕",
+      "blurb": "Kunming's largest Buddhist temple, over 1, 200 years old.",
+      "at": [
+        25.052,
+        102.712
+      ]
+    },
+    "FBM": {
+      "name": "Flower and bird market",
+      "icon": "🌸",
+      "blurb": "Yunnan grows most of China's cut flowers.",
+      "at": [
+        25.039,
+        102.708
+      ]
+    },
+    "GQM": {
+      "name": "Crossing-the-bridge noodles",
+      "icon": "🍜",
+      "blurb": "Raw ingredients cooked at the table in boiling broth.",
+      "at": [
+        25.04,
+        102.71
+      ]
+    },
+    "MNM": {
+      "name": "Yunnan Nationalities Village",
+      "icon": "🏘️",
+      "blurb": "Houses and dances of Yunnan's 25 minority peoples.",
+      "at": [
+        24.97,
+        102.66
+      ]
+    },
+    "DGC": {
+      "name": "Dali Old Town",
+      "icon": "🏯",
+      "blurb": "The stone-paved Bai town between the Cangshan and the lake.",
+      "at": [
+        25.694,
+        100.163
+      ]
+    },
+    "STF": {
+      "name": "Three Pagodas",
+      "icon": "🗼",
+      "blurb": "Three white pagodas, the tallest built in the 800s.",
+      "at": [
+        25.7105,
+        100.147
+      ]
+    },
+    "ERH": {
+      "name": "Erhai Lake",
+      "icon": "🚲",
+      "blurb": "A cycle ride round the ear-shaped lake.",
+      "at": [
+        25.75,
+        100.2
+      ]
+    },
+    "CSM": {
+      "name": "Cangshan cable car",
+      "icon": "🚡",
+      "blurb": "Up into the mountains behind Dali.",
+      "at": [
+        25.68,
+        100.13
+      ]
+    },
+    "XZH": {
+      "name": "Xizhou",
+      "icon": "🫓",
+      "blurb": "A Bai village of courtyard houses and baba bread.",
+      "at": [
+        25.854,
+        100.128
+      ]
+    },
+    "ZYT": {
+      "name": "Zhoucheng tie-dye",
+      "icon": "💙",
+      "blurb": "Indigo cloth dyed by Bai women.",
+      "at": [
+        25.889,
+        100.108
+      ]
+    },
+    "BAI": {
+      "name": "Bai three-course tea",
+      "icon": "🍵",
+      "blurb": "Bitter, sweet and aftertaste: tea with a song.",
+      "at": [
+        25.695,
+        100.164
+      ]
+    },
+    "LJO": {
+      "name": "Lijiang Old Town",
+      "icon": "🏮",
+      "blurb": "The Naxi town of canals and wooden houses, a World Heritage Site.",
+      "at": [
+        26.872,
+        100.234
+      ]
+    },
+    "BLP": {
+      "name": "Black Dragon Pool",
+      "icon": "🐉",
+      "blurb": "A pond that reflects Jade Dragon Snow Mountain.",
+      "at": [
+        26.884,
+        100.231
+      ]
+    },
+    "MUF": {
+      "name": "Mu Family Mansion",
+      "icon": "🏛️",
+      "blurb": "The palace of the Naxi chieftains.",
+      "at": [
+        26.867,
+        100.235
+      ]
+    },
+    "SHH": {
+      "name": "Shuhe",
+      "icon": "💧",
+      "blurb": "A quieter old Naxi village north of town.",
+      "at": [
+        26.92,
+        100.21
+      ]
+    },
+    "BSH": {
+      "name": "Baisha frescoes",
+      "icon": "🎨",
+      "blurb": "Ming murals blending Buddhist, Taoist and Naxi images.",
+      "at": [
+        26.95,
+        100.21
+      ]
+    },
+    "NXM": {
+      "name": "Naxi music concert",
+      "icon": "🎻",
+      "blurb": "An orchestra of old men playing tunes from the Tang and Song.",
+      "at": [
+        26.873,
+        100.236
+      ]
+    },
+    "DBA": {
+      "name": "Dongba script museum",
+      "icon": "📜",
+      "blurb": "The last living pictographic writing in the world.",
+      "at": [
+        26.883,
+        100.232
+      ]
+    },
+    "SGM": {
+      "name": "Songzanlin Monastery",
+      "icon": "🛕",
+      "blurb": "The \"little Potala\", a Tibetan monastery of 1679.",
+      "at": [
+        27.874,
+        99.705
+      ]
+    },
+    "DKZ": {
+      "name": "Dukezong old town",
+      "icon": "☸️",
+      "blurb": "A giant prayer wheel above the Tibetan old town.",
+      "at": [
+        27.82,
+        99.705
+      ]
+    },
+    "NPC": {
+      "name": "Napa Lake",
+      "icon": "🐂",
+      "blurb": "Yaks graze the grassland around a seasonal lake.",
+      "at": [
+        27.893,
+        99.64
+      ]
+    },
+    "YBT": {
+      "name": "Yak butter tea",
+      "icon": "🧈",
+      "blurb": "Salty Tibetan tea churned with butter.",
+      "at": [
+        27.825,
+        99.706
+      ]
+    },
+    "GXD": {
+      "name": "Circle dancing in the square",
+      "icon": "💃",
+      "blurb": "Townspeople dance together in Dukezong's square every evening.",
+      "at": [
+        27.819,
+        99.704
+      ]
+    },
+    "BTH": {
+      "name": "Tibetan hot pot",
+      "icon": "🍲",
+      "blurb": "Yak meat and mushrooms simmered at the table.",
+      "at": [
+        27.823,
+        99.707
+      ]
+    },
+    "SLN": {
+      "name": "Stone Forest",
+      "icon": "🪨",
+      "blurb": "Limestone pillars as tall as houses, home of the Sani people.",
+      "at": [
+        24.82,
+        103.324
+      ]
+    },
+    "JNG": {
+      "name": "Jinghong",
+      "icon": "🐘",
+      "blurb": "Xishuangbanna's riverside capital of Dai temples.",
+      "at": [
+        22.01,
+        100.796
+      ]
+    },
+    "MNP": {
+      "name": "Night market on the Mekong",
+      "icon": "🍢",
+      "blurb": "Grilled fish and pineapple rice on the Lancang river.",
+      "at": [
+        22.008,
+        100.79
+      ]
+    },
+    "JNU": {
+      "name": "Jianshui",
+      "icon": "🐲",
+      "blurb": "A Confucian temple and the Double Dragon Bridge.",
+      "at": [
+        23.622,
+        102.827
+      ]
+    },
+    "TNH": {
+      "name": "Tuanshan village",
+      "icon": "🏡",
+      "blurb": "Courtyard mansions of tin merchants.",
+      "at": [
+        23.637,
+        102.783
+      ]
+    },
+    "PER": {
+      "name": "Pu'er tea gardens",
+      "icon": "🍃",
+      "blurb": "The home of fermented pu'er tea.",
+      "at": [
+        22.786,
+        100.977
+      ]
+    },
+    "TLG": {
+      "name": "Tiger Leaping Gorge",
+      "icon": "🐅",
+      "blurb": "A high trail above one of the world's deepest gorges.",
+      "at": [
+        27.183,
+        100.1
+      ]
+    },
+    "JDS": {
+      "name": "Jade Dragon Snow Mountain",
+      "icon": "🏔️",
+      "blurb": "A cable car to 4, 500 m on a glacier.",
+      "at": [
+        27.1,
+        100.2
+      ]
+    },
+    "YYT": {
+      "name": "Yuanyang rice terraces",
+      "icon": "🌅",
+      "blurb": "Hani terraces down whole mountainsides, flooded silver at sunrise.",
+      "at": [
+        23.12,
+        102.75
+      ]
+    },
+    "XSB": {
+      "name": "Xishuangbanna rainforest",
+      "icon": "🌴",
+      "blurb": "Wild elephants and a botanic garden in the tropics.",
+      "at": [
+        21.93,
+        101.25
+      ]
+    },
+    "PDC": {
+      "name": "Pudacuo National Park",
+      "icon": "🌲",
+      "blurb": "Lakes and forest on the Tibetan plateau.",
+      "at": [
+        27.83,
+        99.96
+      ]
+    },
+    "MLS": {
+      "name": "Meili Snow Mountain",
+      "icon": "❄️",
+      "blurb": "Kawagarbo, a sacred peak that has never been climbed.",
+      "at": [
+        28.44,
+        98.68
+      ]
+    },
+    "LGU": {
+      "name": "Lugu Lake",
+      "icon": "🛶",
+      "blurb": "Home of the matrilineal Mosuo people.",
+      "at": [
+        27.72,
+        100.78
+      ]
+    },
+    "SHX": {
+      "name": "Shaxi",
+      "icon": "🐴",
+      "blurb": "A Tea Horse Road market town with a 1415 theatre.",
+      "at": [
+        26.32,
+        99.85
+      ]
+    },
+    "DWT": {
+      "name": "Dongchuan red land",
+      "icon": "🟥",
+      "blurb": "Fields of red earth and green crops.",
+      "at": [
+        26.1,
+        103.18
+      ]
+    },
+    "$HSR": {
+      "name": "High-speed train",
+      "icon": "🚄",
+      "blurb": "Fast trains from Kunming to Dali, Lijiang and Jinghong."
+    },
+    "$BUS": {
+      "name": "Long-distance bus",
+      "icon": "🚌",
+      "blurb": "Buses up the mountain roads to Shangri-La."
+    },
+    "$FLY": {
+      "name": "Domestic flight",
+      "icon": "🛫",
+      "blurb": "Short flights out of Kunming."
+    },
+    "$TAX": {
+      "name": "Shared minivan",
+      "icon": "🚐",
+      "blurb": "Vans that leave when they fill up."
+    }
+  }
+}
