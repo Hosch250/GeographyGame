@@ -102,6 +102,7 @@ const SOUTH_AMERICA: DeckGeo = {
   },
   places: {
     $AO: ["Atlantic Ocean", "link"], $PO: ["Pacific Ocean", "link"], $CS: ["Caribbean Sea", "link"], $PH: ["Pan-American Highway", "link"],
+    $MG: ["Strait of Magellan", "link"],
     $OH: ["Interoceanic Highway", "link"], $TA: ["Trans-Andean Railway", "link"], $AM: ["Amazon River", "link"],
     ARG: ["Argentina", "cone", -64, -34], BOL: ["Bolivia", "andes", -64.7, -16.3], BRA: ["Brazil", "atlantic", -51.9, -10],
     CHL: ["Chile", "andes", -71, -33], COL: ["Colombia", "andes", -73.3, 4], ECU: ["Ecuador", "andes", -78.2, -1.5],
@@ -113,6 +114,8 @@ const SOUTH_AMERICA: DeckGeo = {
     $AO: { rings: [[[-60, 16], [-62, 8], [-55, 4], [-52, 1], [-46, -4], [-38, -8], [-42, -20], [-50, -28], [-56, -36], [-66, -42], [-70, -52], [-67, -62], [-20, -62], [-20, 16]]] },
     $PO: { rings: [[[-95, 16], [-76, 8], [-77, 4], [-78, 0], [-79, -5], [-74, -14], [-69, -18], [-70, -30], [-72, -40], [-73, -50], [-69, -55], [-67, -62], [-95, -62]]] },
     $CS: { rings: [[[-85, 16], [-85, 9], [-76, 7], [-72, 10], [-66, 9], [-62, 9.5], [-60.5, 10.5], [-61, 16]]] },
+    // the strait between the mainland and Tierra del Fuego, joining the two oceans
+    $MG: { rings: [[[-75, -52.3], [-71, -52.3], [-68.3, -52.2], [-68.3, -53], [-70.5, -54], [-73, -54], [-75, -53.2]]] },
   },
 };
 

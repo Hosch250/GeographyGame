@@ -1,7 +1,7 @@
 // Balances a continent deck (GeographyGame.Games/Decks/<Name>Deck.cs) to the targets of retune.mjs: a mean of 0.75
 // reshuffles before a win, a mean + 1 SD near 1.6, and fewer than 0.5% of games stalled. Continents play 10 half-day
 // slots (5 days, no full days).
-//   node continent-tune.mjs SouthAmerica [Europe ...] [--games 2000] [--drop '$TA,$OH'] [--dry-run]
+//   node continent-tune.mjs SouthAmerica [Europe ...] [--games 2000] [--drop '$TA,$OH'] [--dry-run]  (--max caps copies, 4 by default)
 //
 // Copies move along a ladder from the counts in the C# file: places are ranked by their links (autotune.mjs rank);
 // level k > 0 gives the top k one more copy (then a second, up to 4), level k < 0 takes the bottom |k| down one (not
@@ -24,7 +24,7 @@ const tooHard = (s) => !s || rate(s) >= TARGET.stall || s.mean > TARGET.mean;
 const fmt = (s) => `mean ${s.mean.toFixed(2)}, mean+sd ${s.meanPlusSd.toFixed(2)}, stalled ${(100 * rate(s)).toFixed(1)}%`;
 const file = (name) => new URL(`../../GeographyGame.Games/Decks/${name}Deck.cs`, import.meta.url);
 
-export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, drop = [], dryRun = false, log = console.log } = {}) {
+export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, drop = [], max = 4, dryRun = false, log = console.log } = {}) {
   // --drop removes whole transport tiles (and every border to them) before tuning
   const base = readContinent(null, name).filter((t) => !drop.includes(t.code));
   for (const t of base) for (const d of drop) t.borders.delete(d);
@@ -38,7 +38,7 @@ export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, dro
       let c = own.get(t.code);
       if (level > i) c += Math.ceil((level - i) / n);
       if (level < 0 && i >= n + level) c -= 1;
-      counts[t.code] = Math.max(1, Math.min(4, c));
+      counts[t.code] = Math.max(1, Math.min(max, c));
     });
     return small(buildDeck(counts)) ? null : counts;
   };
@@ -73,7 +73,7 @@ export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, dro
   }
   for (let pass = 0; pass < 4 && score(best.s) > 0.1; pass++) {
     const dir = tooHard(best.s) ? 1 : -1;
-    const pool = [...ladder].reverse().filter((t) => (dir > 0 ? best.counts[t.code] < 4 : best.counts[t.code] > 1));
+    const pool = [...ladder].reverse().filter((t) => (dir > 0 ? best.counts[t.code] < max : best.counts[t.code] > 1));
     let moved = false;
     for (const t of pool.slice(0, 12)) {
       const counts = { ...best.counts, [t.code]: best.counts[t.code] + dir };
@@ -90,7 +90,7 @@ export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, dro
   }
   // Swaps: a copy more on a poorly linked place (fewer stalls) and one fewer on a hub (a harder deck), same size.
   for (let pass = 0; pass < 8 && score(best.s) > 0.1; pass++) {
-    const low = [...ladder].reverse().filter((t) => best.counts[t.code] < 4).slice(0, 8);
+    const low = [...ladder].reverse().filter((t) => best.counts[t.code] < max).slice(0, 8);
     const high = ladder.filter((t) => best.counts[t.code] > 1).slice(0, 8);
     let moved = false;
     for (const a of low) {
@@ -131,5 +131,5 @@ export function tuneContinent(name, { games = 2000, coarse = 300, seed = 11, dro
 if (isMain(import.meta.url)) {
   const args = parseArgs();
   const drop = args.drop ? String(args.drop).split(',') : [];
-  for (const name of args._) tuneContinent(name, { games: Number(args.games ?? 2000), drop, dryRun: Boolean(args['dry-run']) });
+  for (const name of args._) tuneContinent(name, { games: Number(args.games ?? 2000), drop, max: Number(args.max ?? 4), dryRun: Boolean(args['dry-run']) });
 }
