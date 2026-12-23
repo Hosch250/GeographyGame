@@ -9,7 +9,7 @@ export const meta = {
   countries: ['ECU', 'PER', 'BOL', 'CHL'],
   tileSet: 'SpineOfTheAndes',
   region: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.67); a game averages 41 rounds and 30.3 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.75); a game averages 33 rounds and 21.7 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const legs = [
@@ -26,6 +26,9 @@ export const legs = [
       ['MIN', 'Mindo cloud forest', 1, 2],
       ['UIO', 'Mariscal Sucre Airport', 0.5, 2, null, true],
       ['QBT', 'Quitumbe bus terminal', 0.5, 2, null, true],
+      ['PGR', 'Plaza Grande', 0.5, 1],
+      ['SFC', 'San Francisco church and plaza', 0.5, 1],
+      ['PAN', 'El Panecillo', 0.5, 1],
     ],
   },
   {
@@ -41,6 +44,10 @@ export const legs = [
       ['RAI', 'Rainbow Mountain', 1, 2],
       ['CUZ', 'Cusco Airport', 0.5, 2, null, true],
       ['WAN', 'Wanchaq Station', 0.5, 2, null, true],
+      ['TWS', 'Twelve-Angled Stone', 0.5, 1],
+      ['SBL', 'San Blas', 0.5, 1],
+      ['MOR', 'Moray terraces', 0.5, 1],
+      ['MAR', 'Maras salt pans', 0.5, 1],
     ],
   },
   {
@@ -56,6 +63,9 @@ export const legs = [
       ['UYU', 'Salar de Uyuni', 1, 2],
       ['LPB', 'El Alto Airport', 0.5, 2, null, true],
       ['LPT', 'La Paz bus terminal', 0.5, 2, null, true],
+      ['PMU', 'Plaza Murillo', 0.5, 1],
+      ['SAG', 'Calle Sagárnaga', 0.5, 1],
+      ['ALT', 'El Alto 16 de Julio market', 0.5, 1, 'am'],
     ],
   },
   {
@@ -70,6 +80,9 @@ export const legs = [
       ['LAM', 'Lamb asado', 0.5, 2, 'pm'],
       ['PNA', 'Puerto Natales Airport', 0.5, 2, null, true],
       ['PUQ', 'Punta Arenas', 0.5, 2, null, true],
+      ['CUE', 'Cuernos del Paine', 0.5, 1],
+      ['PEH', 'Lake Pehoé', 0.5, 1],
+      ['NAO', 'Nao Victoria replica', 0.5, 1],
     ],
   },
 ];
@@ -81,6 +94,8 @@ export const travel = [
   ['$FLY', 'Flight via Lima', 'UIO', 'CUZ', 2],
   ['$SAN', 'Flight via Santiago', 'LPB', 'PUQ', 2],
   ['$CAR', 'Carretera Austral', 'LPT', 'PNA', 2],
+  ['$CLP', 'Flight from Cusco to La Paz', 'CUZ', 'LPB', 1],
+  ['$NAT', 'Flight via Santiago to Puerto Natales', 'LPB', 'PNA', 1],
 ];
 
 // days count the travel days: Quito 1-2, travel, Cusco and the Sacred Valley 4-6, travel, La Paz and Lake Titicaca 8-10, travel, Patagonia 12-13
@@ -98,15 +113,19 @@ export const icons = {
   UYU: '🗺️', LPB: '✈️', LPT: '🚉', PNT: '📍', TOR: '🗺️', GRY: '🧊', MIL: '📍', CAL: '📍', PER: '🧊', FIT: '🗺️',
   LAM: '📍', PNA: '✈️', PUQ: '✈️', $PER: '🚆', $TIT: '⛴️', $BUS: '🚌', $FLY: '✈️', $SAN: '✈️', $CAR: '🚆',
   '~SOR': '🤕', '~SNO': '🌨️', '~WND': '🌬️', '~RAI': '🌧️',
+  PGR: '🏛️', SFC: '⛪', PAN: '👼', TWS: '🧱', SBL: '🎨', MOR: '🌀', MAR: '🧂', PMU: '🏛️', SAG: '🧶', ALT: '🧺',
+  CUE: '🏔️', PEH: '🏞️', NAO: '⛵', $CLP: '✈️', $NAT: '✈️',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'LPT': 3, 'WAN': 2, 'CUZ': 2, 'LPB': 2, 'QBT': 2, 'UIO': 2, 'BAS': 2, 'CHO': 2, 'COM': 2, 'COP': 2,
-  'COT': 2, 'DEA': 2, 'ISL': 2, 'MAC': 2, 'MIN': 2, 'MIT': 2, 'MTE': 2, 'OLD': 2, 'OLL': 2, 'OTA': 2,
-  'PIS': 2, 'PLA': 2, 'PNA': 2, 'PUQ': 2, 'QOR': 2, 'QUI': 2, 'RAI': 2, 'SAC': 2, 'SPM': 2, 'SVA': 2,
-  'TEL': 2, 'TIW': 2, 'UYU': 2, 'VAL': 2, 'WIT': 2, 'CAL': 2, 'FIT': 2, 'GRY': 2, 'LAM': 2, 'MIL': 2,
-  'PER': 2, 'PNT': 2, 'TOR': 2, '$BUS': 2, '$CAR': 2, '$FLY': 1, '$PER': 1, '$SAN': 1, '$TIT': 1,
+  '$BUS': 1, '$CAR': 1, '$CLP': 1, '$FLY': 1, '$NAT': 1, '$PER': 1, '$SAN': 1, '$TIT': 1, 'WAN': 2, 'CUZ': 2,
+  'LPB': 2, 'LPT': 2, 'PNA': 2, 'QBT': 2, 'UIO': 1, 'PUQ': 1, 'MAC': 2, 'MAR': 1, 'MOR': 1, 'OLL': 2,
+  'PIS': 2, 'PLA': 2, 'QOR': 2, 'RAI': 1, 'SAC': 1, 'SBL': 1, 'SPM': 1, 'SVA': 1, 'TWS': 1, 'ALT': 1,
+  'BAS': 1, 'CHO': 1, 'COM': 1, 'COP': 1, 'COT': 1, 'DEA': 1, 'ISL': 1, 'MIN': 1, 'MIT': 1, 'MTE': 1,
+  'OLD': 1, 'OTA': 1, 'PAN': 1, 'PGR': 1, 'PMU': 1, 'QUI': 1, 'SAG': 1, 'SFC': 1, 'TEL': 1, 'TIW': 1,
+  'UYU': 1, 'VAL': 1, 'WIT': 1, 'CAL': 1, 'CUE': 1, 'FIT': 1, 'GRY': 1, 'LAM': 1, 'MIL': 1, 'NAO': 1,
+  'PEH': 1, 'PER': 1, 'PNT': 1, 'TOR': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

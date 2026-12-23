@@ -9,7 +9,7 @@ export const meta = {
   countries: ['ZAF', 'ZWE', 'ZMB', 'KEN', 'EGY'],
   tileSet: 'CapeToCairo',
   region: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.74); a game averages 40 rounds and 26.2 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.77); a game averages 38 rounds and 22.7 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const legs = [
@@ -25,6 +25,10 @@ export const legs = [
       ['WIN', 'Winelands', 1, 2],
       ['CPT', 'Cape Town Airport', 0.5, 2, null, true],
       ['CTS', 'Cape Town Station', 0.5, 2, null, true],
+      ['CAS', 'Castle of Good Hope', 0.5, 1],
+      ['CAM', 'Camps Bay', 0.5, 1],
+      ['CHP', 'Chapman\'s Peak Drive', 0.5, 1],
+      ['ZMO', 'Zeitz MOCAA', 0.5, 1],
     ],
   },
   {
@@ -39,6 +43,10 @@ export const legs = [
       ['LIV', 'Livingstone town', 0.5, 2],
       ['VFA', 'Victoria Falls Airport', 0.5, 2, null, true],
       ['VFS', 'Victoria Falls Station', 0.5, 2, null, true],
+      ['ZAM', 'Knife-Edge Bridge, Zambian side', 0.5, 1],
+      ['CAN', 'Upper Zambezi canoeing', 0.5, 1],
+      ['RHI', 'Walking with rhinos', 0.5, 1],
+      ['BOM', 'Boma dinner and drum show', 0.5, 1, 'pm'],
     ],
   },
   {
@@ -54,6 +62,10 @@ export const legs = [
       ['NAI', 'Lake Naivasha', 1, 2],
       ['NBO', 'Jomo Kenyatta Airport', 0.5, 2, null, true],
       ['NRS', 'Nairobi Terminus', 0.5, 2, null, true],
+      ['MAS', 'Maasai Market', 0.5, 1],
+      ['NMU', 'Nairobi National Museum', 0.5, 1],
+      ['NGH', 'Ngong Hills hike', 0.5, 1],
+      ['KAZ', 'Kazuri Beads workshop', 0.5, 1],
     ],
   },
   {
@@ -68,6 +80,10 @@ export const legs = [
       ['FEL', 'Nile felucca', 0.5, 2, 'pm'],
       ['CAI', 'Cairo Airport', 0.5, 2, null, true],
       ['RAM', 'Ramses Station', 0.5, 2, null, true],
+      ['EGM', 'Egyptian Museum (Tahrir)', 0.5, 1],
+      ['AZH', 'Al-Azhar Mosque', 0.5, 1],
+      ['COP', 'Coptic Cairo', 0.5, 1],
+      ['NMC', 'Royal mummies at the NMEC', 0.5, 1],
     ],
   },
 ];
@@ -80,6 +96,8 @@ export const travel = [
   ['$NIL', 'Lake Nasser ferry and the train from Aswan', 'NRS', 'RAM', 2],
   ['$FLY', 'Flight via Addis Ababa', 'NBO', 'CAI', 2],
   ['$FJO', 'Flight via Johannesburg', 'CPT', 'VFA', 2],
+  ['$KQV', 'Flight from Victoria Falls to Nairobi', 'VFA', 'NBO', 1],
+  ['$EGY', 'EgyptAir flight to Cairo', 'NBO', 'CAI', 1],
 ];
 
 // days count the travel days: Cape Town 1-3, travel, Victoria Falls 5-7, travel, Nairobi and the Mara 9-11, travel, Cairo 13-14
@@ -97,15 +115,19 @@ export const icons = {
   NRS: '🚉', GIZ: '🏛️', SPH: '🏛️', GEM: '🏛️', KHA: '📍', CIT: '🕌', ISL: '📍', SAQ: '🗺️', FEL: '📍', CAI: '✈️',
   RAM: '🚉', $ROV: '🚂', $TAZ: '🚂', $LUS: '🚗', $OVL: '🚆', $NIL: '🚂', $FLY: '✈️', $FJO: '✈️', '~RAI': '🌧️',
   '~DUS': '🌪️', '~FLO': '🌊', '~HEA': '🥵',
+  CAS: '🏰', CAM: '🏖️', CHP: '🚗', ZMO: '🖼️', ZAM: '🌉', CAN: '🛶', RHI: '🦏', BOM: '🥁', MAS: '🛍️', NMU: '🦴',
+  NGH: '⛰️', KAZ: '📿', EGM: '🏺', AZH: '🕌', COP: '⛪', NMC: '🧟', $KQV: '✈️', $EGY: '✈️',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'NRS': 2, 'VFS': 2, 'NBO': 2, 'RAM': 2, 'BAL': 2, 'CAI': 2, 'CAR': 2, 'CPT': 2, 'CTS': 2, 'ELE': 2,
-  'GIR': 2, 'KAR': 2, 'MAR': 2, 'MIG': 2, 'NAI': 2, 'NNP': 2, 'VFA': 2, 'BOK': 2, 'BOU': 2, 'BRI': 2,
-  'CAP': 2, 'CHO': 2, 'CIT': 2, 'DEV': 2, 'FAL': 2, 'FEL': 2, 'GEM': 2, 'GIZ': 2, 'HEL': 2, 'ISL': 2,
-  'KHA': 2, 'KIR': 2, 'LIV': 2, 'RAF': 2, 'ROB': 2, 'SAQ': 2, 'SPH': 2, 'SUN': 2, 'TAB': 2, 'WAT': 2,
-  'WIN': 2, '$FJO': 2, '$FLY': 2, '$LUS': 1, '$NIL': 1, '$OVL': 1, '$ROV': 1, '$TAZ': 1,
+  '$EGY': 2, '$FJO': 2, '$FLY': 2, '$KQV': 2, '$LUS': 2, '$NIL': 2, '$OVL': 1, '$ROV': 1, '$TAZ': 1, 'NRS': 2,
+  'NBO': 2, 'VFS': 2, 'CAI': 2, 'RAM': 2, 'VFA': 2, 'CPT': 2, 'CTS': 2, 'BAL': 2, 'CAR': 2, 'ELE': 2,
+  'GIR': 2, 'KAR': 2, 'KAZ': 1, 'MAR': 2, 'MAS': 1, 'MIG': 2, 'NAI': 2, 'NGH': 1, 'NMU': 1, 'NNP': 1,
+  'AZH': 1, 'BOK': 1, 'BOM': 1, 'BOU': 1, 'BRI': 1, 'CAM': 1, 'CAN': 1, 'CAP': 1, 'CAS': 1, 'CHO': 1,
+  'CHP': 1, 'CIT': 1, 'COP': 1, 'DEV': 1, 'EGM': 1, 'FAL': 1, 'FEL': 1, 'GEM': 1, 'GIZ': 1, 'HEL': 1,
+  'ISL': 1, 'KHA': 1, 'KIR': 1, 'LIV': 1, 'NMC': 1, 'RAF': 1, 'RHI': 1, 'ROB': 1, 'SAQ': 1, 'SPH': 1,
+  'SUN': 1, 'TAB': 1, 'WAT': 1, 'WIN': 1, 'ZAM': 1, 'ZMO': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

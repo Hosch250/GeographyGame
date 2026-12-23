@@ -10,9 +10,9 @@ public sealed partial class AchievementBook
         ["hadrianswall"] = new HashSet<string> { "CAM", "COG" },
         ["francigena990"] = new HashSet<string> { "SUM" },
         ["hannibal"] = new HashSet<string> { "SIL", "EBR", "HAN", "PYR", "RHO", "ISL", "AMB", "WHI", "TOP", "TAU", "TIC" },
-        ["norse1000"] = new HashSet<string> { "GRP", "LFB" },
+        ["norse1000"] = new HashSet<string> { "GRP", "LFB", "HOP" },
         ["royalroad"] = new HashSet<string> { "PTR" },
-        ["alexander"] = new HashSet<string> { "THS", "GAU", "HNG", "PRG" },
+        ["alexander"] = new HashSet<string> { "SPR", "THS", "HNG" },
         ["nile1250"] = new HashSet<string> { "PRU" },
         ["musa1324"] = new HashSet<string> { "PLC" },
     };

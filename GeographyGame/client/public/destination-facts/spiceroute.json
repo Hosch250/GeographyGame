@@ -110,6 +110,33 @@
         39.189
       ]
     },
+    "OLD": {
+      "name": "Old Fort",
+      "icon": "🏰",
+      "blurb": "An Omani fort turned courtyard arts venue.",
+      "at": [
+        -6.1625,
+        39.188
+      ]
+    },
+    "PAL": {
+      "name": "Palace Museum",
+      "icon": "🏛️",
+      "blurb": "The sultans' seafront palace.",
+      "at": [
+        -6.1605,
+        39.1895
+      ]
+    },
+    "DAR": {
+      "name": "Darajani Market",
+      "icon": "🧺",
+      "blurb": "Main market.",
+      "at": [
+        -6.163,
+        39.1945
+      ]
+    },
     "FTK": {
       "name": "Fort Kochi",
       "icon": "🏰",
@@ -218,6 +245,33 @@
         76.2999
       ]
     },
+    "SFC": {
+      "name": "St Francis Church",
+      "icon": "⛪",
+      "blurb": "India's oldest European church, where Vasco da Gama was first buried.",
+      "at": [
+        9.965,
+        76.243
+      ]
+    },
+    "SCB": {
+      "name": "Santa Cruz Basilica",
+      "icon": "⛪",
+      "blurb": "A white basilica with painted ceilings.",
+      "at": [
+        9.962,
+        76.243
+      ]
+    },
+    "DUT": {
+      "name": "Dutch Cemetery",
+      "icon": "🪦",
+      "blurb": "An 18th-century cemetery.",
+      "at": [
+        9.964,
+        76.24
+      ]
+    },
     "MEL": {
       "name": "Melaka",
       "icon": "🗺️",
@@ -322,6 +376,33 @@
         101.4
       ]
     },
+    "SAB": {
+      "name": "Sultan Abdul Samad Building",
+      "icon": "🕰️",
+      "blurb": "A Moorish clock tower.",
+      "at": [
+        3.1485,
+        101.6945
+      ]
+    },
+    "PTS": {
+      "name": "Petaling Street",
+      "icon": "🏮",
+      "blurb": "Chinatown market.",
+      "at": [
+        3.144,
+        101.698
+      ]
+    },
+    "MJM": {
+      "name": "Masjid Jamek",
+      "icon": "🕌",
+      "blurb": "A mosque at the river confluence.",
+      "at": [
+        3.149,
+        101.696
+      ]
+    },
     "$DHW": {
       "name": "Monsoon dhow",
       "icon": "🚆",
@@ -351,6 +432,11 @@
       "name": "Maldives stopover",
       "icon": "🚆",
       "blurb": "A stop in the Maldives."
+    },
+    "$AAX": {
+      "name": "AirAsia flight to Kuala Lumpur",
+      "icon": "✈️",
+      "blurb": "A direct flight of about four hours across the Bay of Bengal from Kochi to KLIA."
     }
   }
 }

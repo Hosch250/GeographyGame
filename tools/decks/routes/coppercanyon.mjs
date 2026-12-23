@@ -10,7 +10,7 @@ export const meta = {
   countries: ['MEX'],
   tileSet: 'CopperCanyon',
   region: 0,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.72); a game averages 27 rounds and 12.9 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.0 (mean 0.41); a game averages 24 rounds and 11.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const legs = [
@@ -28,6 +28,8 @@ export const legs = [
       ['PAQ', 'Paquimé', 1, 2],
       ['CUU', 'Chihuahua Airport', 0.5, 2, null, true],
       ['CHS', 'Chihuahua station', 0.5, 2, null, true],
+      ['HID', 'Hidalgo\'s cell at Casa Chihuahua', 0.5, 1],
+      ['JUA', 'Casa de Juárez', 0.5, 1],
     ],
   },
   {
@@ -47,6 +49,10 @@ export const legs = [
       ['URI', 'Urique canyon', 1, 2],
       ['CRS', 'Creel station', 0.5, 2, null, true],
       ['DVS', 'Divisadero station', 0.5, 2, null, true],
+      ['ELE', 'Elephant Rock', 0.5, 1],
+      ['CRI', 'Cristo Rey lookout', 0.5, 1],
+      ['REC', 'Recowata hot springs', 0.5, 1],
+      ['SEB', 'A Rarámuri cave home', 0.5, 1],
     ],
   },
   {
@@ -64,6 +70,9 @@ export const legs = [
       ['SFB', 'Sea of Cortez fishing', 1, 2],
       ['EFS', 'El Fuerte station', 0.5, 2, null, true],
       ['LMM', 'Los Mochis Airport', 0.5, 2, null, true],
+      ['SAG', 'Sagrado Corazón church', 0.5, 1],
+      ['PLZ', 'El Fuerte municipal palace', 0.5, 1],
+      ['LMS', 'Los Mochis station', 0.5, 1, null, true],
     ],
   },
 ];
@@ -73,6 +82,7 @@ export const travel = [
   ['$CUA', 'Bus through Cuauhtémoc', 'CUU', 'CRS', 2],
   ['$CHR', 'Chepe Regional down the canyon', 'DVS', 'EFS', 2],
   ['$TMS', 'Temoris switchbacks', 'DVS', 'EFS', 2],
+  ['$CRL', 'Chepe Regional to Los Mochis', 'DVS', 'LMS', 1],
 ];
 
 // days count the travel days: Chihuahua 1-3, travel 4, Creel and the rim 5-7, travel 8, El Fuerte and Los Mochis 9-11
@@ -90,15 +100,17 @@ export const icons = {
   MAS: '🪨', ZOR: '🗡️', AGU: '🦐', LMO: '🌵', TOP: '🐬', MAV: '🏖️', LPZ: '⛴️', SFB: '🎣', EFS: '🚉', LMM: '✈️',
   $CHX: '🚂', $CUA: '🚌', $CHR: '🚂', $TMS: '🛤️',
   '~SNO': '🌨️', '~SLD': '🪨', '~MON': '⛈️', '~DST': '🌪️',
+  HID: '⛓️', JUA: '🏛️', ELE: '🐘', CRI: '✝️', REC: '♨️', SEB: '🛖', SAG: '⛪', PLZ: '🏛️', LMS: '🚉', $CRL: '🚆',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'RAR': 2, 'SIG': 2, 'TEL': 2, 'BAS': 2, 'BAT': 2, 'CHS': 2, 'CUU': 2, 'DVS': 2, 'GOR': 2, 'MON': 2,
-  'ZOR': 1, 'AGU': 2, 'BUR': 1, 'CAT': 1, 'CTN': 1, 'EFP': 2, 'EFT': 2, 'LMM': 2, 'LMO': 2, 'LPZ': 1,
-  'MAS': 1, 'MAV': 1, 'MEN': 1, 'NDD': 1, 'PAQ': 1, 'PGO': 1, 'QGA': 1, 'RIV': 1, 'SFB': 1, 'STE': 1,
-  'TOP': 1, 'VIL': 1, 'ARE': 2, 'CRE': 2, 'CUS': 2, 'URI': 2, 'DIV': 2, 'ZIP': 2, 'CRS': 2, 'EFS': 2,
-  '$CHR': 1, '$CHX': 1, '$CUA': 1, '$TMS': 1,
+  '$CHR': 1, '$CHX': 1, '$CRL': 1, '$CUA': 1, '$TMS': 1, 'DVS': 2, 'LMS': 1, 'CHS': 2, 'CUU': 2, 'LMM': 2,
+  'CRS': 2, 'EFS': 2, 'CRI': 1, 'ELE': 1, 'REC': 1, 'SEB': 1, 'RAR': 2, 'SIG': 2, 'TEL': 2, 'BAS': 2,
+  'BAT': 2, 'GOR': 2, 'MON': 2, 'PLZ': 1, 'SAG': 1, 'ZOR': 1, 'AGU': 1, 'ARE': 1, 'CRE': 1, 'CUS': 1,
+  'EFP': 1, 'EFT': 1, 'LMO': 1, 'LPZ': 1, 'MAS': 1, 'MAV': 1, 'RIV': 1, 'SFB': 1, 'TOP': 1, 'URI': 1,
+  'BUR': 1, 'CAT': 1, 'CTN': 1, 'DIV': 1, 'HID': 1, 'JUA': 1, 'MEN': 1, 'NDD': 1, 'PAQ': 1, 'PGO': 1,
+  'QGA': 1, 'STE': 1, 'VIL': 1, 'ZIP': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

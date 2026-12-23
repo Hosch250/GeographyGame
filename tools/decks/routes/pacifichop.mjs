@@ -9,7 +9,7 @@ export const meta = {
   countries: ['AUS', 'FJI', 'WSM', 'USA'],
   tileSet: 'PacificHop',
   region: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.73); a game averages 42 rounds and 25.2 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.70); a game averages 38 rounds and 24.3 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const legs = [
@@ -23,6 +23,9 @@ export const legs = [
       ['BLU', 'Blue Mountains', 1, 2],
       ['SYD', 'Sydney Airport', 0.5, 2, null, true],
       ['CIR', 'Circular Quay cruise terminal', 0.5, 2, null, true],
+      ['RBG', 'Royal Botanic Garden', 0.5, 1],
+      ['TAR', 'Taronga Zoo', 0.5, 1],
+      ['DAR', 'Darling Harbour', 0.5, 1],
     ],
   },
   {
@@ -38,6 +41,11 @@ export const legs = [
       ['SIG', 'Sigatoka dunes', 0.5, 2],
       ['NAN', 'Nadi Airport', 0.5, 2, null, true],
       ['SUV', 'Suva wharf', 0.5, 2, null, true],
+      ['NAD', 'Nadi market', 0.5, 1],
+      ['GAR', 'Garden of the Sleeping Giant', 0.5, 1],
+      ['FMU', 'Fiji Museum', 0.5, 1],
+      ['FIR', 'Firewalkers of Beqa', 0.5, 1, 'pm'],
+      ['SRI', 'Sri Siva Subramaniya Temple', 0.5, 1],
     ],
   },
   {
@@ -53,6 +61,10 @@ export const legs = [
       ['PAP', 'Papase\'ea Sliding Rocks', 0.5, 2],
       ['APW', 'Faleolo Airport', 0.5, 2, null, true],
       ['API', 'Apia harbour', 0.5, 2, null, true],
+      ['MAR', 'Maketi Fou market', 0.5, 1],
+      ['PDM', 'Palolo Deep Marine Reserve', 0.5, 1],
+      ['VAE', 'Mount Vaea tomb', 0.5, 1, 'am'],
+      ['CUL', 'Samoa Cultural Village', 0.5, 1],
     ],
   },
   {
@@ -69,6 +81,10 @@ export const legs = [
       ['KUA', 'Kualoa Ranch', 1, 2],
       ['HNL', 'Honolulu Airport', 0.5, 2, null, true],
       ['ALT', 'Aloha Tower', 0.5, 2, null, true],
+      ['BIS', 'Bishop Museum', 0.5, 1],
+      ['PAL', 'Nuʻuanu Pali Lookout', 0.5, 1],
+      ['KAI', 'Kailua kayak to the Mokes', 0.5, 1],
+      ['HLW', 'Haleʻiwa town', 0.5, 1],
     ],
   },
 ];
@@ -81,6 +97,9 @@ export const travel = [
   ['$DAT', 'Crossing the date line', 'APW', 'HNL', 2],
   ['$AMS', 'American Samoa stopover', 'API', 'ALT', 2],
   ['$FRE', 'Freighter passage', 'API', 'ALT', 2],
+  ['$QAN', 'Qantas flight to Nadi', 'SYD', 'NAN', 1],
+  ['$FJS', 'Fiji Airways flight to Samoa', 'NAN', 'APW', 1],
+  ['$PPG', 'Flight via Pago Pago', 'APW', 'HNL', 1],
 ];
 
 // days count the travel days: Sydney 1-2, travel, Fiji 4-6, travel, Samoa 8-10, travel, Honolulu and Oahu 12-14
@@ -98,15 +117,19 @@ export const icons = {
   WAI: '🏝️', SUR: '📍', DIA: '📍', PEA: '⛴️', HAN: '🏝️', NOR: '🗺️', LUA: '📍', POK: '🧊', IOL: '🏰', KUA: '🗺️',
   HNL: '✈️', ALT: '⚓', $FJI: '✈️', $CRU: '⛴️', $TON: '🚆', $SAL: '✈️', $DAT: '⛴️', $AMS: '🚆', $FRE: '🚆',
   '~CYC': '🌀', '~SWE': '🌊', '~RAI': '🌧️', '~VOG': '🌫️',
+  RBG: '🌿', TAR: '🦒', DAR: '🎆', NAD: '🥥', GAR: '🌺', FMU: '🛶', FIR: '🔥', SRI: '🛕', MAR: '🧺', PDM: '🐠',
+  VAE: '🪦', CUL: '🛖', BIS: '🏛️', PAL: '🌬️', KAI: '🛶', HLW: '🏄', $QAN: '✈️', $FJS: '✈️', $PPG: '✈️',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'ALT': 2, 'API': 2, 'APW': 2, 'HNL': 2, 'NAN': 2, 'SUV': 2, 'DIA': 2, 'HAN': 2, 'IOL': 2, 'KUA': 2,
-  'LUA': 2, 'NOR': 2, 'PEA': 2, 'POK': 2, 'SUR': 2, 'WAI': 2, 'ALO': 2, 'BEQ': 2, 'CLO': 2, 'DEN': 2,
-  'FIA': 2, 'KAV': 2, 'LAL': 2, 'LOV': 2, 'MAM': 2, 'PAP': 2, 'PIP': 2, 'SAB': 2, 'SAV': 2, 'SIG': 2,
-  'STE': 2, 'TOS': 2, 'UMU': 2, 'YAS': 2, 'CIR': 2, 'SYD': 2, 'BLU': 2, 'BON': 2, 'HAR': 2, 'MAN': 2,
-  'OPE': 2, 'ROC': 2, '$AMS': 2, '$CRU': 1, '$DAT': 1, '$FJI': 1, '$FRE': 1, '$SAL': 1, '$TON': 1,
+  '$AMS': 2, '$CRU': 2, '$DAT': 2, '$FJI': 2, '$FJS': 2, '$FRE': 2, '$PPG': 2, '$QAN': 2, '$SAL': 2, '$TON': 2,
+  'NAN': 2, 'APW': 2, 'ALT': 2, 'API': 2, 'HNL': 2, 'SUV': 2, 'SYD': 2, 'CIR': 2, 'BEQ': 2, 'BIS': 1,
+  'CLO': 2, 'DEN': 2, 'DIA': 2, 'FIR': 1, 'FMU': 1, 'GAR': 1, 'HAN': 1, 'HLW': 1, 'IOL': 1, 'KAI': 1,
+  'KAV': 1, 'KUA': 1, 'LOV': 1, 'LUA': 1, 'MAM': 1, 'NAD': 1, 'NOR': 1, 'PAL': 1, 'PEA': 1, 'POK': 1,
+  'SAB': 1, 'SIG': 1, 'SRI': 1, 'SUR': 1, 'WAI': 1, 'YAS': 1, 'ALO': 1, 'CUL': 1, 'FIA': 1, 'LAL': 1,
+  'MAR': 1, 'PAP': 1, 'PDM': 1, 'PIP': 1, 'SAV': 1, 'STE': 1, 'TOS': 1, 'UMU': 1, 'VAE': 1, 'BLU': 1,
+  'BON': 1, 'DAR': 1, 'HAR': 1, 'MAN': 1, 'OPE': 1, 'RBG': 1, 'ROC': 1, 'TAR': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

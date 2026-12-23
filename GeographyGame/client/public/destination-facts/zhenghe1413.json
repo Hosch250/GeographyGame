@@ -24,12 +24,12 @@
       "today": "Nanjing, China",
       "src": "Levathes, When China Ruled the Seas"
     },
-    "EMP": {
-      "name": "The emperor's orders",
-      "icon": "👑",
-      "blurb": "The Yongle emperor sent the fleets to show Ming power and bring envoys to court.",
+    "IMP": {
+      "name": "The imperial palace",
+      "icon": "🏯",
+      "blurb": "The Ming palace inside the city wall, where the fleet's orders were issued.",
       "today": "Nanjing, China",
-      "src": "Ming Shilu"
+      "src": "Ming Shi"
     },
     "SLK": {
       "name": "Loading silk and porcelain",
@@ -45,15 +45,15 @@
       "today": "Nanjing, China",
       "src": "Changle inscription, 1431"
     },
-    "CRW": {
-      "name": "Mustering 27,000 men",
-      "icon": "👥",
-      "blurb": "The fleets carried about 27,000 men.",
+    "DRT": {
+      "name": "The Drum Tower",
+      "icon": "🥁",
+      "blurb": "The great drum tower at the centre of the city, built in 1382.",
       "today": "Nanjing, China",
       "src": "Ming Shi"
     },
     "MAH": {
-      "name": "Ma Huan, the interpreter",
+      "name": "Hiring Arabic interpreters",
       "icon": "📜",
       "blurb": "Ma Huan, a Muslim who knew Arabic, joined this voyage and wrote it up.",
       "today": "Nanjing, China",
@@ -72,6 +72,27 @@
       "blurb": "The fleet waited here for the northeast monsoon.",
       "today": "Changle, Fujian, China",
       "src": "Changle inscription, 1431"
+    },
+    "WAL": {
+      "name": "The city wall",
+      "icon": "🧱",
+      "blurb": "Nanjing's brick wall, over 30 km round, finished in 1393.",
+      "today": "Nanjing, China",
+      "src": "Ming Shi"
+    },
+    "QHR": {
+      "name": "The Qinhuai river",
+      "icon": "🛶",
+      "blurb": "The canal of the southern city, lined with teahouses and the examination halls.",
+      "today": "Nanjing, China",
+      "src": "Ming Shi"
+    },
+    "MAP": {
+      "name": "The navigation charts",
+      "icon": "🗺️",
+      "blurb": "Strip charts gave compass bearings and star sightings from China to Africa.",
+      "today": "Nanjing, China",
+      "src": "Mao Kun map, in Wubei Zhi (1621)"
     },
     "SLT": {
       "name": "The sultan's court",
@@ -108,12 +129,12 @@
       "today": "Malacca, Malaysia",
       "src": "Ma Huan, Overall Survey"
     },
-    "PRP": {
-      "name": "Paramesvara's envoys",
-      "icon": "🤝",
-      "blurb": "Malacca's founder, Parameswara, had visited the Ming court in 1411.",
-      "today": "Malacca, Malaysia",
-      "src": "Ming Shilu"
+    "BKC": {
+      "name": "Bukit Cina",
+      "icon": "⛰️",
+      "blurb": "The hill behind the town where the Chinese camped.",
+      "today": "Melaka, Malaysia",
+      "src": "Ma Huan, Yingya Shenglan"
     },
     "JNG": {
       "name": "The jungle edge",
@@ -143,10 +164,31 @@
       "today": "Malacca, Malaysia",
       "src": "Ma Huan, Overall Survey"
     },
+    "MSQ": {
+      "name": "Malacca's mosque",
+      "icon": "🕌",
+      "blurb": "Malacca's king and people had become Muslims, and prayed in a timber mosque.",
+      "today": "Melaka, Malaysia",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
+    "STL": {
+      "name": "Houses on stilts",
+      "icon": "🏠",
+      "blurb": "Houses were raised on posts, with floors of split palm strips, and people sat cross-legged on them.",
+      "today": "Melaka, Malaysia",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
+    "SMD": {
+      "name": "Samudera",
+      "icon": "🌶️",
+      "blurb": "The pepper port across the strait, where the fleet called.",
+      "today": "Aceh, Indonesia",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
     "ZMR": {
-      "name": "The Zamorin",
+      "name": "The Zamorin's palace",
       "icon": "👑",
-      "blurb": "The ruler of Calicut, a great port.",
+      "blurb": "The palace of the ruler of Calicut, a great port.",
       "today": "Kozhikode, India",
       "src": "Ma Huan, Overall Survey"
     },
@@ -165,16 +207,16 @@
       "src": "Ma Huan, Overall Survey"
     },
     "BRK": {
-      "name": "Brokers counting on their fingers",
+      "name": "Haggling with the brokers",
       "icon": "🖐️",
       "blurb": "Brokers settled prices counting on their fingers and toes, with no mistakes.",
       "today": "Kozhikode, India",
       "src": "Ma Huan, Overall Survey"
     },
     "CHT": {
-      "name": "Chettiar merchants",
+      "name": "The Chettiar quarter",
       "icon": "🧺",
-      "blurb": "Merchant communities handled the trade.",
+      "blurb": "The quarter of the merchant communities who handled the trade.",
       "today": "Kozhikode, India",
       "src": "Ma Huan, Overall Survey"
     },
@@ -213,10 +255,31 @@
       "today": "Kozhikode, India",
       "src": "Ma Huan, Overall Survey"
     },
+    "MSK": {
+      "name": "The merchant's mosque",
+      "icon": "🕌",
+      "blurb": "Calicut's tall timber mosques, built by Muslim ship owners.",
+      "today": "Kozhikode, India",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
+    "KPD": {
+      "name": "Kappad beach",
+      "icon": "🏖️",
+      "blurb": "The beach north of Calicut where ships anchored off the coast.",
+      "today": "Kappad, India",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
+    "BEY": {
+      "name": "Beypore shipyards",
+      "icon": "🛶",
+      "blurb": "Shipwrights at the river mouth south of Calicut built teak trading ships.",
+      "today": "Beypore, India",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
     "KNG": {
-      "name": "The king of Hormuz",
+      "name": "The king's palace",
       "icon": "👑",
-      "blurb": "The king of Hormuz, rich from trade, sent envoys to China.",
+      "blurb": "The palace of the king of Hormuz, rich from trade.",
       "today": "Hormuz, Iran",
       "src": "Ma Huan, Overall Survey"
     },
@@ -235,7 +298,7 @@
       "src": "Ma Huan, Overall Survey"
     },
     "LON": {
-      "name": "Lions for the emperor",
+      "name": "Buying lions for the emperor",
       "icon": "🦁",
       "blurb": "Lions, leopards and ostriches went back as tribute.",
       "today": "Hormuz, Iran",
@@ -255,19 +318,19 @@
       "today": "Hormuz, Iran",
       "src": "Ma Huan, Overall Survey"
     },
-    "GRF": {
-      "name": "Word of the giraffe",
-      "icon": "🦒",
-      "blurb": "In 1414 a giraffe reached the emperor from Bengal and was hailed as a qilin, an omen of good rule.",
-      "today": "Hormuz, Iran",
-      "src": "Levathes, When China Ruled the Seas"
+    "RDH": {
+      "name": "The red earth hills",
+      "icon": "⛰️",
+      "blurb": "Hills of red and ochre earth on the island, used for paint.",
+      "today": "Hormuz Island, Iran",
+      "src": "Ma Huan, Yingya Shenglan"
     },
-    "ENV": {
-      "name": "Envoys bound for China",
-      "icon": "🤝",
-      "blurb": "Envoys from many states sailed back with the fleet.",
-      "today": "Hormuz, Iran",
-      "src": "Ming Shilu"
+    "MNB": {
+      "name": "The gardens of Minab",
+      "icon": "🌴",
+      "blurb": "The mainland gardens that sent fruit and water across to the island.",
+      "today": "Minab, Iran",
+      "src": "Ma Huan, Yingya Shenglan"
     },
     "PRT": {
       "name": "The port",
@@ -282,6 +345,27 @@
       "blurb": "The barren island where Hormuz had moved, safe from raids.",
       "today": "Hormuz island, Iran",
       "src": "Ma Huan, Overall Survey"
+    },
+    "GOA": {
+      "name": "The climbing goat",
+      "icon": "🐐",
+      "blurb": "Ma Huan watched a trained goat climb a tall pole and balance on its tip.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
+    "CST": {
+      "name": "The cisterns",
+      "icon": "💧",
+      "blurb": "The island had no rivers or rain, and its people kept water in cisterns.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Yingya Shenglan"
+    },
+    "CRP": {
+      "name": "Carpets and fine cloth",
+      "icon": "🧶",
+      "blurb": "Merchants from everywhere brought carpets, brocades and gems to the island's markets.",
+      "today": "Hormuz, Iran",
+      "src": "Ma Huan, Yingya Shenglan"
     },
     "$CMP": {
       "name": "By Champa",

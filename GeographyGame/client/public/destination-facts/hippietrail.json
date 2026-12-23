@@ -110,6 +110,42 @@
         28.895
       ]
     },
+    "SUL": {
+      "name": "Süleymaniye Mosque",
+      "icon": "🕌",
+      "blurb": "Sinan's masterpiece for Suleiman the Magnificent, on a hill above the Golden Horn.",
+      "at": [
+        41.0162,
+        28.964
+      ]
+    },
+    "SPB": {
+      "name": "Spice Bazaar",
+      "icon": "🌶️",
+      "blurb": "The Egyptian Bazaar, selling spices, Turkish delight, dried fruits and teas since 1664.",
+      "at": [
+        41.0166,
+        28.9706
+      ]
+    },
+    "GAL": {
+      "name": "Galata Tower",
+      "icon": "🗼",
+      "blurb": "A medieval Genoese stone tower with panoramic views of the city.",
+      "at": [
+        41.0256,
+        28.9742
+      ]
+    },
+    "YES": {
+      "name": "Yeşilköy Airport",
+      "icon": "✈️",
+      "blurb": "Istanbul's airport on the Sea of Marmara, renamed for Atatürk in 1980, with flights east to Tehran.",
+      "at": [
+        40.9769,
+        28.8146
+      ]
+    },
     "GOL": {
       "name": "Golestan Palace",
       "icon": "🏰",
@@ -207,6 +243,42 @@
       "at": [
         35.655,
         51.406
+      ]
+    },
+    "NAM": {
+      "name": "National Museum of Iran",
+      "icon": "🏺",
+      "blurb": "Persian history from the Stone Age to the Sasanians.",
+      "at": [
+        35.6869,
+        51.4143
+      ]
+    },
+    "CHE": {
+      "name": "Chehel Sotoun",
+      "icon": "🏛️",
+      "blurb": "Forty columns, twenty of them reflected in its pool.",
+      "at": [
+        32.6574,
+        51.6725
+      ]
+    },
+    "KHJ": {
+      "name": "Khaju Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge and weir where people meet and sing in the evening.",
+      "at": [
+        32.637,
+        51.679
+      ]
+    },
+    "MHD": {
+      "name": "Mehrabad Airport",
+      "icon": "✈️",
+      "blurb": "Tehran's airport in the west of the city, the country's main international gateway until 2007.",
+      "at": [
+        35.6892,
+        51.3134
       ]
     },
     "GTM": {
@@ -326,6 +398,33 @@
         77.1
       ]
     },
+    "CON": {
+      "name": "Connaught Place",
+      "icon": "🛍️",
+      "blurb": "A Georgian ring of colonnaded shops.",
+      "at": [
+        28.6315,
+        77.2167
+      ]
+    },
+    "QUT": {
+      "name": "Qutub Minar",
+      "icon": "🗼",
+      "blurb": "A 73-meter victory tower from 1193.",
+      "at": [
+        28.5245,
+        77.1855
+      ]
+    },
+    "JAN": {
+      "name": "Jantar Mantar",
+      "icon": "☀️",
+      "blurb": "An 18th-century open-air observatory of giant instruments.",
+      "at": [
+        28.6271,
+        77.2166
+      ]
+    },
     "FRK": {
       "name": "Freak Street",
       "icon": "☮️",
@@ -416,6 +515,33 @@
         85.315
       ]
     },
+    "PAT": {
+      "name": "Patan Durbar Square",
+      "icon": "🛕",
+      "blurb": "A square of temples in the city of fine arts.",
+      "at": [
+        27.6727,
+        85.3253
+      ]
+    },
+    "THA": {
+      "name": "Thamel",
+      "icon": "🧭",
+      "blurb": "The tourist quarter of trekking shops, bars and guesthouses.",
+      "at": [
+        27.7154,
+        85.3123
+      ]
+    },
+    "KUM": {
+      "name": "Kumari Ghar, the living goddess",
+      "icon": "👧",
+      "blurb": "The house of the Kumari, a girl worshipped as a living goddess.",
+      "at": [
+        27.7037,
+        85.306
+      ]
+    },
     "$MAG": {
       "name": "Magic bus via Erzurum and Tabriz",
       "icon": "🚌",
@@ -440,6 +566,16 @@
       "name": "Flight to Kathmandu",
       "icon": "✈️",
       "blurb": "A flight to Kathmandu."
+    },
+    "$YTH": {
+      "name": "Flight to Tehran",
+      "icon": "✈️",
+      "blurb": "Three hours over the Anatolian plateau and the Zagros, for those who could afford to skip the bus."
+    },
+    "$IRA": {
+      "name": "Iran Air flight to Delhi",
+      "icon": "✈️",
+      "blurb": "Over Afghanistan and the Khyber in a few hours instead of weeks on the road."
     }
   }
 }

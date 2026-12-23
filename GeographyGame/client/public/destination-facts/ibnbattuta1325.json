@@ -23,12 +23,12 @@
       "today": "Tangier, Morocco",
       "src": "Dunn, The Adventures of Ibn Battuta"
     },
-    "FAM": {
-      "name": "Farewell to his parents",
-      "icon": "👋",
-      "blurb": "He set out alone on 14 June 1325, leaving his parents in grief, he wrote, as a bird leaves its nest.",
+    "BCH": {
+      "name": "The beach of Tangier bay",
+      "icon": "🏖️",
+      "blurb": "The long beach curving east from the port.",
       "today": "Tangier, Morocco",
-      "src": "Ibn Battuta, Rihla"
+      "src": "al-Idrisi, Nuzhat al-Mushtaq"
     },
     "STR": {
       "name": "The Strait",
@@ -71,6 +71,27 @@
       "blurb": "The harbour.",
       "today": "Tangier, Morocco",
       "src": "Dunn, The Adventures of Ibn Battuta"
+    },
+    "SPA": {
+      "name": "Cape Spartel",
+      "icon": "🌊",
+      "blurb": "The headland west of Tangier where the Atlantic meets the Strait.",
+      "today": "Cape Spartel, Morocco",
+      "src": "al-Idrisi, Nuzhat al-Mushtaq"
+    },
+    "CEU": {
+      "name": "Ceuta across the bay",
+      "icon": "🏰",
+      "blurb": "The walled port east of Tangier, facing Gibraltar across the strait.",
+      "today": "Ceuta, Spain",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ASL": {
+      "name": "Asilah",
+      "icon": "🌅",
+      "blurb": "A small walled port down the Atlantic coast from Tangier.",
+      "today": "Asilah, Morocco",
+      "src": "al-Idrisi, Nuzhat al-Mushtaq"
     },
     "AZH": {
       "name": "Al-Azhar",
@@ -142,6 +163,27 @@
       "today": "Damascus, Syria",
       "src": "Ibn Battuta, Rihla"
     },
+    "BYQ": {
+      "name": "Bayn al-Qasrayn",
+      "icon": "🛣️",
+      "blurb": "'Between the Two Palaces', the Fatimid heart of the city, lined with Mamluk monuments.",
+      "today": "Cairo, Egypt",
+      "src": "al-Maqrizi, Khitat"
+    },
+    "NLM": {
+      "name": "The Nilometer",
+      "icon": "📏",
+      "blurb": "A column in a well measured the Nile flood, which set the year's taxes.",
+      "today": "Roda Island, Cairo",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "QRF": {
+      "name": "The Qarafa",
+      "icon": "🪦",
+      "blurb": "The great southern cemetery, where Cairenes built domed tombs and spent the night at them.",
+      "today": "Cairo, Egypt",
+      "src": "Ibn Battuta, Rihla"
+    },
     "KBA": {
       "name": "The Kaaba",
       "icon": "🕋",
@@ -192,7 +234,7 @@
       "src": "Ibn Battuta, Rihla"
     },
     "CRV": {
-      "name": "The Iraqi caravan",
+      "name": "Joining the Iraqi caravan",
       "icon": "🐫",
       "blurb": "After the hajj he joined the caravan going home to Iraq, and kept travelling.",
       "today": "Saudi Arabia",
@@ -212,11 +254,32 @@
       "today": "Saudi Arabia",
       "src": "Ibn Battuta, Rihla"
     },
-    "SLT": {
-      "name": "Sultan Muhammad bin Tughluq",
-      "icon": "👑",
-      "blurb": "Muhammad bin Tughluq, Ibn Battuta wrote, loved giving gifts and shedding blood above all things.",
-      "today": "Delhi, India",
+    "KSW": {
+      "name": "The Kiswa",
+      "icon": "🕋",
+      "blurb": "The Kaaba's black silk covering, sent each year from Cairo with the Egyptian caravan.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "KEY": {
+      "name": "Inside the Kaaba",
+      "icon": "🗝️",
+      "blurb": "On Fridays the Banu Shayba opened the Kaaba's door and pilgrims climbed in to pray.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "QBS": {
+      "name": "Jabal Abu Qubays",
+      "icon": "⛰️",
+      "blurb": "The hill overlooking the Haram, with a small mosque on top, which pilgrims climbed for the view.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ALD": {
+      "name": "The Alai Darwaza",
+      "icon": "🕌",
+      "blurb": "The domed red sandstone gate of the great mosque.",
+      "today": "Mehrauli, Delhi",
       "src": "Ibn Battuta, Rihla"
     },
     "QTB": {
@@ -226,17 +289,17 @@
       "today": "Delhi, India",
       "src": "Ibn Battuta, Rihla"
     },
-    "JDG": {
-      "name": "Made a judge",
-      "icon": "⚖️",
-      "blurb": "The sultan made him a judge of Delhi.",
-      "today": "Delhi, India",
+    "QWM": {
+      "name": "The Quwwat al-Islam mosque",
+      "icon": "🕌",
+      "blurb": "Delhi's great mosque beside the Qutb Minar, with its iron pillar.",
+      "today": "Mehrauli, Delhi",
       "src": "Ibn Battuta, Rihla"
     },
-    "GFT": {
-      "name": "The sultan's gifts",
-      "icon": "🎁",
-      "blurb": "Gold, villages and robes, gifts that could turn to danger in a moment.",
+    "SRI": {
+      "name": "Siri",
+      "icon": "🏰",
+      "blurb": "One of the four walled cities that made up Delhi, built by Ala al-Din.",
       "today": "Delhi, India",
       "src": "Ibn Battuta, Rihla"
     },
@@ -254,10 +317,10 @@
       "today": "Delhi, India",
       "src": "Ibn Battuta, Rihla"
     },
-    "DBT": {
-      "name": "Debts to repay",
-      "icon": "💰",
-      "blurb": "Living far above his means, he ran up huge debts, which the sultan paid.",
+    "TGQ": {
+      "name": "Tughlaqabad",
+      "icon": "🏯",
+      "blurb": "The fortress city of the sultan's father, with his tomb by the walls.",
       "today": "Delhi, India",
       "src": "Ibn Battuta, Rihla"
     },
@@ -280,6 +343,27 @@
       "icon": "🌊",
       "blurb": "He crossed the Indus in 1333; the sultan's spies reported his arrival.",
       "today": "Pakistan",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "IRN": {
+      "name": "The iron pillar",
+      "icon": "🗿",
+      "blurb": "In the mosque court stood a pillar of a metal no one could name, which no file could scratch.",
+      "today": "Mehrauli, Delhi",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HZS": {
+      "name": "The Palace of a Thousand Pillars",
+      "icon": "🏛️",
+      "blurb": "The sultan's great hall, where Ibn Battuta was received.",
+      "today": "Jahanpanah, Delhi",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "HSH": {
+      "name": "The Hauz-i Shamsi tank",
+      "icon": "💧",
+      "blurb": "A great reservoir outside the city, its water drunk by all of Delhi.",
+      "today": "Mehrauli, Delhi",
       "src": "Ibn Battuta, Rihla"
     },
     "$TLM": {

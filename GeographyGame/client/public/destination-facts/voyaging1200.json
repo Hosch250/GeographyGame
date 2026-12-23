@@ -37,12 +37,12 @@
       "today": "Samoa",
       "src": "Herdrich, Journal of the Polynesian Society 1991"
     },
-    "CHF": {
-      "name": "The chiefs' council",
-      "icon": "👑",
-      "blurb": "Councils of chiefs governed the villages.",
+    "MAL": {
+      "name": "The malae meeting ground",
+      "icon": "🌿",
+      "blurb": "The open green at the centre of every village.",
       "today": "Samoa",
-      "src": "Kirch, On the Road of the Winds"
+      "src": "Krämer, The Samoa Islands"
     },
     "ADZ": {
       "name": "Basalt adzes",
@@ -72,6 +72,27 @@
       "today": "Samoa",
       "src": "Kirch, On the Road of the Winds"
     },
+    "MUL": {
+      "name": "Mulifanua",
+      "icon": "🏺",
+      "blurb": "A sunken site off Upolu where Samoa's oldest pottery was dredged up.",
+      "today": "Upolu, Samoa",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "PUL": {
+      "name": "The Pulemelei mound",
+      "icon": "⛰️",
+      "blurb": "A great stepped stone platform, the largest ancient structure in Polynesia, raised around these centuries.",
+      "today": "Savaiʻi, Samoa",
+      "src": "Martinsson-Wallin, Pulemelei Mound"
+    },
+    "MAN": {
+      "name": "The Manuʻa islands",
+      "icon": "🏝️",
+      "blurb": "The eastern islands, seat of the Tui Manuʻa, where Samoans say the world began.",
+      "today": "Manuʻa, American Samoa",
+      "src": "Krämer, The Samoa Islands"
+    },
     "TPT": {
       "name": "Taputapuātea marae",
       "icon": "🗿",
@@ -80,7 +101,7 @@
       "src": "Kirch, On the Road of the Winds"
     },
     "ARI": {
-      "name": "The ʻarioi",
+      "name": "Watching the ʻarioi perform",
       "icon": "💃",
       "blurb": "A society of performers who travelled between islands, devoted to the god ʻOro.",
       "today": "Raiatea, French Polynesia",
@@ -88,7 +109,7 @@
       "debated": "How old it is is unknown."
     },
     "PRS": {
-      "name": "The priests",
+      "name": "Learning chants from the priests",
       "icon": "🙏",
       "blurb": "Priests kept the genealogies and rituals.",
       "today": "Raiatea, French Polynesia",
@@ -102,7 +123,7 @@
       "src": "Finney, Voyage of Rediscovery"
     },
     "STN": {
-      "name": "Stones carried to new marae",
+      "name": "Taking a stone for a new marae",
       "icon": "🪨",
       "blurb": "Tradition says a stone from here founded new marae on other islands.",
       "today": "Raiatea, French Polynesia",
@@ -143,6 +164,27 @@
       "today": "Raiatea, French Polynesia",
       "src": "Kirch, On the Road of the Winds"
     },
+    "TAH": {
+      "name": "Tahaʻa",
+      "icon": "🏝️",
+      "blurb": "The sister island inside Raiatea's reef.",
+      "today": "Tahaʻa, French Polynesia",
+      "src": "Henry, Ancient Tahiti"
+    },
+    "FAA": {
+      "name": "The Faaroa river",
+      "icon": "🛶",
+      "blurb": "Polynesia's only navigable river, winding into Raiatea's valleys.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Henry, Ancient Tahiti"
+    },
+    "CRG": {
+      "name": "Loading a canoe",
+      "icon": "🐖",
+      "blurb": "Settlers carried pigs, dogs, chickens and cuttings of taro, breadfruit and banana to plant on a new island.",
+      "today": "Raiatea, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
     "TKI": {
       "name": "Stone tiki",
       "icon": "🗿",
@@ -179,7 +221,7 @@
       "src": "Kirch, On the Road of the Winds"
     },
     "PIG": {
-      "name": "Pigs and dogs",
+      "name": "Loading pigs and dogs",
       "icon": "🐖",
       "blurb": "Pigs, dogs and chickens travelled in the canoes.",
       "today": "Marquesas, French Polynesia",
@@ -211,6 +253,27 @@
       "icon": "⚓",
       "blurb": "The largest of the islands.",
       "today": "Nuku Hiva, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "TAI": {
+      "name": "Taipivai valley",
+      "icon": "🏞️",
+      "blurb": "A deep valley of Nuku Hiva with great stone platforms.",
+      "today": "Nuku Hiva, French Polynesia",
+      "src": "Kirch, On the Road of the Winds"
+    },
+    "HNE": {
+      "name": "The Hane dune site",
+      "icon": "🏖️",
+      "blurb": "A beach settlement dug in the 1960s that showed how early Marquesans fished and made tools.",
+      "today": "Ua Huka, French Polynesia",
+      "src": "Sinoto, Excavations at Hane"
+    },
+    "PAE": {
+      "name": "Paepae platforms",
+      "icon": "🪨",
+      "blurb": "Houses stood on raised stone platforms, laid out along the valley floors.",
+      "today": "Marquesas, French Polynesia",
       "src": "Kirch, On the Road of the Winds"
     },
     "HEI": {
@@ -248,19 +311,19 @@
       "today": "Hawaiʻi, USA",
       "src": "Kirch, On the Road of the Winds"
     },
-    "KPU": {
-      "name": "The kapu system",
-      "icon": "🚫",
-      "blurb": "Strict sacred rules governed what people could eat and touch.",
-      "today": "Hawaiʻi, USA",
-      "src": "Kirch, On the Road of the Winds"
+    "PHN": {
+      "name": "Puʻuhonua o Hōnaunau",
+      "icon": "🛕",
+      "blurb": "A walled place of refuge where anyone could be safe.",
+      "today": "Kona, Hawaiʻi",
+      "src": "Kamakau, Ruling Chiefs of Hawaii"
     },
-    "AHU": {
-      "name": "Ahupuaʻa lands",
-      "icon": "🏞️",
-      "blurb": "Land divisions running from mountain to sea, developed in later centuries.",
-      "today": "Hawaiʻi, USA",
-      "src": "Kirch, On the Road of the Winds"
+    "LPK": {
+      "name": "Lapakahi village",
+      "icon": "🏘️",
+      "blurb": "A fishing village of stone house sites on the dry Kohala coast.",
+      "today": "Kohala, Hawaiʻi",
+      "src": "Kirch, Feathered Gods and Fishhooks"
     },
     "PUN": {
       "name": "Ka Lae, the landfall",
@@ -282,6 +345,27 @@
       "blurb": "A bay on the wet east coast.",
       "today": "Hilo, Hawaiʻi, USA",
       "src": "Kirch, On the Road of the Winds"
+    },
+    "WAH": {
+      "name": "Wahaʻula heiau",
+      "icon": "🛕",
+      "blurb": "A temple in Puna that tradition credits to the priest Paʻao.",
+      "today": "Puna, Hawaiʻi",
+      "src": "Kamakau, Ruling Chiefs of Hawaii"
+    },
+    "MOK": {
+      "name": "Moʻokini heiau",
+      "icon": "🛕",
+      "blurb": "A temple on the northern tip of the island, credited in tradition to Paʻao.",
+      "today": "Kohala, Hawaiʻi",
+      "src": "Kamakau, Ruling Chiefs of Hawaii"
+    },
+    "WAI": {
+      "name": "Waipiʻo valley",
+      "icon": "🏞️",
+      "blurb": "A deep valley of taro fields, the seat of the island's early ruling chiefs.",
+      "today": "Hāmākua, Hawaiʻi",
+      "src": "Kamakau, Ruling Chiefs of Hawaii"
     },
     "$STR": {
       "name": "Steering by the star compass",

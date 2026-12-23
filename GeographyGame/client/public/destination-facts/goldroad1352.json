@@ -72,6 +72,27 @@
       "today": "Tafilalt, Morocco",
       "src": "Ibn Battuta, Rihla"
     },
+    "BSR": {
+      "name": "Lodging with a jurist",
+      "icon": "🏠",
+      "blurb": "He stayed with the jurist al-Bushri, whose brother he had met years before in China.",
+      "today": "Rissani, Morocco",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GMQ": {
+      "name": "The great mosque",
+      "icon": "🕌",
+      "blurb": "Al-Bakri described the town's fine congregational mosque, among houses of mud and gardens watered by canals.",
+      "today": "Rissani, Morocco",
+      "src": "al-Bakri, Kitab al-Masalik wa-l-Mamalik"
+    },
+    "TGZ": {
+      "name": "The salt village of Taghaza",
+      "icon": "🧂",
+      "blurb": "A village built of salt blocks roofed with camel hides, where he drank brackish water for ten days.",
+      "today": "Taghaza, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
     "FRB": {
       "name": "The farba's welcome",
       "icon": "👑",
@@ -86,17 +107,17 @@
       "today": "Oualata, Mauritania",
       "src": "Ibn Battuta, Rihla"
     },
-    "WMN": {
-      "name": "The women of Walata",
-      "icon": "👩",
-      "blurb": "Women went unveiled and had men friends, which shocked him.",
+    "WEL": {
+      "name": "The wells of Walata",
+      "icon": "💧",
+      "blurb": "The wells that made Walata the first stop south of the desert.",
       "today": "Oualata, Mauritania",
       "src": "Ibn Battuta, Rihla"
     },
     "MSF": {
-      "name": "The Massufa",
+      "name": "The Massufa tents",
       "icon": "🧭",
-      "blurb": "Among the Massufa, a man's heirs were his sister's sons, not his own.",
+      "blurb": "Tents of the Massufa, the Berbers who ran the desert caravans.",
       "today": "Oualata, Mauritania",
       "src": "Ibn Battuta, Rihla"
     },
@@ -121,10 +142,10 @@
       "today": "Oualata, Mauritania",
       "src": "Ibn Battuta, Rihla"
     },
-    "HEA": {
-      "name": "Waiting out the heat",
-      "icon": "☀️",
-      "blurb": "He stayed about fifty days in the great heat.",
+    "CVM": {
+      "name": "The caravan market",
+      "icon": "🐪",
+      "blurb": "Where the caravan from Sijilmasa unloaded and sold its goods.",
       "today": "Oualata, Mauritania",
       "src": "Ibn Battuta, Rihla"
     },
@@ -142,10 +163,31 @@
       "today": "Mauritania–Mali",
       "src": "Ibn Battuta, Rihla"
     },
+    "TKS": {
+      "name": "Hiring a takshif scout",
+      "icon": "🐪",
+      "blurb": "Caravans hired a Massufa scout to ride ahead to Walata and send water back.",
+      "today": "Western Sahara",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MLN": {
+      "name": "Melons under the palms",
+      "icon": "🍈",
+      "blurb": "A few palm trees shaded plots where the townspeople grew melons in the sand.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CLT": {
+      "name": "The cloth market",
+      "icon": "🧵",
+      "blurb": "The townspeople dressed in fine Egyptian cloth bought from the caravans.",
+      "today": "Oualata, Mauritania",
+      "src": "Ibn Battuta, Rihla"
+    },
     "MNS": {
-      "name": "Mansa Sulayman",
+      "name": "The mansa's palace",
       "icon": "👑",
-      "blurb": "Mansa Sulayman, Musa's brother, a stingy king, Ibn Battuta thought.",
+      "blurb": "The palace of Mansa Sulayman, Musa's brother, with its domed audience hall.",
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
@@ -156,10 +198,10 @@
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
-    "DUS": {
-      "name": "Dust on the head",
-      "icon": "🙇",
-      "blurb": "Subjects humbled themselves by throwing dust on their heads.",
+    "SHE": {
+      "name": "Shea butter trees",
+      "icon": "🌳",
+      "blurb": "Trees whose nuts give a butter used for cooking, lamps and skin.",
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
@@ -177,24 +219,24 @@
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
-    "GFT": {
-      "name": "A disappointing gift",
-      "icon": "🎁",
-      "blurb": "The king's welcome gift was three loaves, a piece of fried beef and a gourd of sour milk. Ibn Battuta laughed.",
+    "SNS": {
+      "name": "The Sansara ferry",
+      "icon": "⛴️",
+      "blurb": "The river crossing near the capital, guarded by a ferry post.",
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
-    "JUS": {
-      "name": "Safety on the roads",
-      "icon": "⚖️",
-      "blurb": "He praised the safety of the roads: a traveller had nothing to fear from thieves.",
+    "BAB": {
+      "name": "The hollow baobab",
+      "icon": "🌳",
+      "blurb": "A baobab so wide that a weaver had set up his loom inside it.",
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
-    "QRN": {
-      "name": "Children chained to learn the Quran",
-      "icon": "📖",
-      "blurb": "Children who had not memorised the Quran were kept in chains until they did.",
+    "FRI": {
+      "name": "Friday prayer in white",
+      "icon": "🕌",
+      "blurb": "On Fridays the townspeople came to the mosque in clean white clothes, so crowded that some sent servants to save a place.",
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
@@ -209,6 +251,27 @@
       "name": "The east road",
       "icon": "🛣️",
       "blurb": "The road east to Timbuktu.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "QDI": {
+      "name": "The qadi's house",
+      "icon": "⚖️",
+      "blurb": "The house of the qadi of Mali, a Black scholar who welcomed Ibn Battuta.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "WHT": {
+      "name": "The merchants' quarter",
+      "icon": "🏘️",
+      "blurb": "He lodged in the quarter of the white merchants, North Africans and Egyptians, near the cemetery.",
+      "today": "Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "MSK": {
+      "name": "Watching the poets in bird masks",
+      "icon": "🐦",
+      "blurb": "At the festival, poets in feathered costumes with wooden bird heads recited before the sultan.",
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
@@ -255,9 +318,9 @@
       "src": "Ibn Battuta, Rihla"
     },
     "MSM": {
-      "name": "Massufa merchants",
+      "name": "The Massufa merchants' quarter",
       "icon": "🐫",
-      "blurb": "Most of the people were Massufa, he says.",
+      "blurb": "Most of Timbuktu's people were Massufa, he says.",
       "today": "Timbuktu, Mali",
       "src": "Ibn Battuta, Rihla"
     },
@@ -280,6 +343,27 @@
       "icon": "🛣️",
       "blurb": "He went on by canoe to Gao, a great city.",
       "today": "Gao, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "BOT": {
+      "name": "A dugout down the Niger",
+      "icon": "🛶",
+      "blurb": "He left Timbuktu in a small boat cut from a single tree, bound downriver for Gao.",
+      "today": "Niger river, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "GOV": {
+      "name": "The governor's residence",
+      "icon": "🏛️",
+      "blurb": "The house of the Massufa governor who ruled Timbuktu for the mansa.",
+      "today": "Timbuktu, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "CRC": {
+      "name": "Crocodiles at the bank",
+      "icon": "🐊",
+      "blurb": "A local man stood guard between him and the river while he went down to the water, for fear of crocodiles.",
+      "today": "Niger river, Mali",
       "src": "Ibn Battuta, Rihla"
     },
     "$TGZ": {

@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'RoyalRoad',
   era: 'then',
   year: -500,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.66); a game averages 34 rounds and 19.4 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.73); a game averages 32 rounds and 19.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -25,6 +25,7 @@ export const legs = [
       p('ACR', 'The acropolis'), p('PCT', 'Panning gold in the Pactolus'), p('ART', 'The temple of Artemis'),
       p('SAT', 'The satrap\'s palace'), p('MNT', 'The royal mint'), p('BZR', 'The Lydian market'),
       p('BIN', 'The royal tombs of Bin Tepe'), p('PRK', 'A Persian paradise garden'), g('ROD', 'The first royal station'), g('HRM', 'The Hermus road'),
+      p('CYB', 'The temple of Cybebe'), p('GYG', 'The Gygaean Lake'), p('GRF', 'The gold refinery'),
     ],
   },
   {
@@ -32,13 +33,15 @@ export const legs = [
       p('HLY', 'The gates of the Halys'), p('PTR', 'Pteria'), p('GDN', 'Gordion'),
       p('HRS', 'Cappadocian horses'), p('FRT', 'The guard fort'), p('CVE', 'Cave dwellings'),
       p('MZC', 'Mazaca'), p('SAL', 'The salt lake'), g('CLG', 'The Cilician gates'), g('EUP', 'The Euphrates crossing'),
+      p('STN', 'A royal road station'), p('MID', 'Midas City'), p('PRS', 'Persian estates'),
     ],
   },
   {
     name: 'Arbela', days: 2, full: [], places: [
       p('CTD', 'The citadel'), p('ISH', 'The temple of Ishtar'), p('NNV', 'The ruins of Nineveh'),
-      p('ZAB', 'The two Zab rivers'), p('BHS', 'The Behistun inscription'), p('ARM', 'Armenian traders'),
+      p('ZAB', 'The two Zab rivers'), p('BHS', 'The Behistun inscription'), p('ASR', 'The ruins of Assur'),
       p('PLM', 'Date palms'), p('WHL', 'The royal storehouse'), g('TGR', 'The Tigris ferry'), g('GYN', 'The Gyndes'),
+      p('RFT', 'Hide boats down the river'), p('KAL', 'The ruins of Kalhu'), p('JRW', 'Sennacherib\'s aqueduct'),
     ],
   },
   {
@@ -46,6 +49,7 @@ export const legs = [
       p('APD', 'The Apadana'), p('GTE', 'The gate of Darius'), p('STA', 'The statue of Darius'),
       p('FRZ', 'The archers\' frieze'), p('TRS', 'The treasury'), p('AUD', 'An audience with the king', 'pm'),
       p('ELA', 'The Elamite acropolis'), p('SHR', 'The Shaur river palace'), g('CHO', 'The Choaspes'), g('KNG', 'The king\'s gate'),
+      p('OIL', 'The wells of Ardericca'), p('PDS', 'The king\'s paradise garden'), p('CZB', 'Chogha Zanbil'),
     ],
   },
 ];
@@ -67,9 +71,11 @@ export const weather = [
 export const icons = {
   ACR: '🏰', PCT: '🪙', ART: '🛕', SAT: '🏛️', MNT: '🪙', BZR: '🧺', BIN: '⛰️', PRK: '🌳', ROD: '🛣️', HRM: '🌊',
   HLY: '🚪', PTR: '🏰', GDN: '🏛️', HRS: '🐎', FRT: '🏰', CVE: '🕳️', MZC: '🏘️', SAL: '🧂', CLG: '⛰️', EUP: '⛴️',
-  CTD: '🏰', ISH: '🛕', NNV: '🧱', ZAB: '🌊', BHS: '🪨', ARM: '🧺', PLM: '🌴', WHL: '📦', TGR: '⛴️', GYN: '🌊',
+  CTD: '🏰', ISH: '🛕', NNV: '🧱', ZAB: '🌊', BHS: '🪨', ASR: '🏛️', PLM: '🌴', WHL: '📦', TGR: '⛴️', GYN: '🌊',
   APD: '🏛️', GTE: '🚪', STA: '🗿', FRZ: '🏹', TRS: '💰', AUD: '👑', ELA: '🏰', SHR: '🏛️', CHO: '💧', KNG: '🚪',
   $ANG: '🏇', $PHR: '🛣️', $ARM: '🛣️', $MAT: '🛣️', $CSS: '🛣️', $ZGR: '⛰️', '~DST': '🌪️', '~FLD': '🌊',
+  CYB: '🛕', GYG: '🌊', GRF: '🔥', STN: '🏠', MID: '🗿', PRS: '🔥', RFT: '🛶', KAL: '🏚️', JRW: '🌉', OIL: '🛢️',
+  PDS: '🌳', CZB: '🏛️',
 };
 
 // For the Guidebook. Herodotus describes the road Darius kept from Sardis to Susa: 111 stations, about 13,500 stades,
@@ -100,7 +106,7 @@ export const history = {
   NNV: { now: 'Mosul, Iraq', src: 'Xenophon, Anabasis 3.4.10', text: 'The ruins of the Assyrian capital, sacked in 612 BC.' },
   ZAB: { now: 'Northern Iraq', src: 'Herodotus 5.52', text: 'Rivers that had to be crossed by boat.' },
   BHS: { now: 'Bisotun, Iran', src: 'The Behistun inscription', text: 'Darius carved his victories in three languages on a cliff around 520 BC, on the road to Ecbatana.' },
-  ARM: { now: 'Northern Iraq', src: 'Herodotus 1.194', text: 'Armenians floated wine down the river in round boats of hide.' },
+  ASR: { now: 'Qal\'at Sherqat, Iraq', src: 'Xenophon, Anabasis 2.4', text: 'The old Assyrian capital on the Tigris, its temples in ruins.' },
   PLM: { now: 'Iraq', src: 'Herodotus 1.193', text: 'Date palms gave bread, wine and honey.' },
   WHL: { now: 'Northern Iraq', src: 'Persepolis Fortification Tablets', text: 'Travellers with a royal pass drew rations at storehouses on the road.' },
   TGR: { now: 'The Tigris, Iraq', src: 'Herodotus 5.52', text: 'The road crossed the Tigris by ferry.' },
@@ -123,15 +129,28 @@ export const history = {
   $ZGR: { src: 'Herodotus 5.52', text: 'Along the foot of the mountains.' },
   '~DST': { src: 'Herodotus 3.26', text: 'Desert storms could bury whole armies, Herodotus claims. It locks day 9 until the next turn of whoever drew it.' },
   '~FLD': { src: 'Herodotus 1.193', text: 'Rivers swollen with spring melt. It locks day 6 until the next turn of whoever drew it.' },
+  CYB: { now: 'Sart, Turkey', src: 'Herodotus 5.102', text: 'The Lydian mother goddess\'s temple in the lower town.' },
+  GYG: { now: 'Marmara Gölü, Turkey', src: 'Herodotus 1.93', text: 'The lake beside the royal burial mounds, said to be made by the Lydian kings.' },
+  GRF: { now: 'Sart, Turkey', src: 'Ramage and Craddock, King Croesus\' Gold', text: 'Furnaces by the Pactolus where gold was parted from silver.' },
+  STN: { now: 'Central Anatolia, Turkey', src: 'Herodotus 5.52–53', text: 'Herodotus counted 111 stations with fine inns on the road, three months\' walk from Sardis to Susa.' },
+  MID: { now: 'Yazılıkaya, Turkey', src: 'Haspels, The Highlands of Phrygia', text: 'Cliff façades carved by the Phrygians, one inscribed with Midas\'s name.' },
+  PRS: { now: 'Cappadocia, Turkey', src: 'Strabo 15.3.15', text: 'Persian nobles held lands here, and Cappadocia kept their fire rituals for centuries.' },
+  RFT: { now: 'Tigris, Iraq', src: 'Herodotus 1.194', text: 'Round boats of hide on willow frames floated cargo down from Armenia, carrying a donkey to walk home.' },
+  KAL: { now: 'Nimrud, Iraq', src: 'Xenophon, Anabasis 3.4', text: 'Another fallen Assyrian capital on the Tigris, its great walls deserted.' },
+  JRW: { now: 'Jerwan, Iraq', src: 'Jacobsen and Lloyd, Sennacherib\'s Aqueduct at Jerwan', text: 'A stone aqueduct of 690 BC that carried water across a valley to Nineveh.' },
+  OIL: { now: 'Khuzestan, Iran', src: 'Herodotus 6.119', text: 'Near Susa a well gave bitumen, salt and oil, where Darius settled the captured Eretrians.' },
+  PDS: { now: 'Shush, Iran', src: 'Xenophon, Oeconomicus 4.20–21', text: 'A walled park of fruit trees and game, as every Persian palace had.' },
+  CZB: { now: 'Khuzestan, Iran', src: 'Ghirshman, Tchoga Zanbil', text: 'A vast Elamite ziggurat outside Susa, already 700 years old.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'CLG': 2, 'EUP': 2, 'GYN': 2, 'TGR': 2, 'CHO': 2, 'HRM': 2, 'KNG': 2, 'ROD': 2, 'ACR': 2, 'APD': 2,
-  'ARM': 2, 'ART': 2, 'AUD': 2, 'BHS': 2, 'BIN': 2, 'BZR': 2, 'CTD': 2, 'CVE': 2, 'ELA': 2, 'FRT': 2,
-  'FRZ': 2, 'GDN': 2, 'GTE': 2, 'HLY': 2, 'HRS': 2, 'ISH': 2, 'MNT': 2, 'MZC': 2, 'NNV': 2, 'PCT': 2,
-  'PLM': 2, 'PRK': 1, 'PTR': 1, 'SAL': 1, 'SAT': 1, 'SHR': 1, 'STA': 1, 'TRS': 1, 'WHL': 1, 'ZAB': 1,
-  '$ANG': 1, '$ARM': 1, '$CSS': 1, '$MAT': 1, '$PHR': 1, '$ZGR': 1,
+  '$ANG': 1, '$ARM': 1, '$CSS': 1, '$MAT': 1, '$PHR': 1, '$ZGR': 1, 'CLG': 2, 'EUP': 2, 'GYN': 2, 'TGR': 2,
+  'CHO': 2, 'HRM': 2, 'KNG': 2, 'ROD': 2, 'ACR': 2, 'APD': 2, 'ART': 2, 'ASR': 2, 'AUD': 2, 'BHS': 2,
+  'BIN': 2, 'BZR': 2, 'CTD': 2, 'CVE': 1, 'CYB': 2, 'CZB': 1, 'ELA': 1, 'FRT': 1, 'FRZ': 1, 'GDN': 1,
+  'GRF': 2, 'GTE': 1, 'GYG': 1, 'HLY': 1, 'HRS': 1, 'ISH': 1, 'JRW': 1, 'KAL': 1, 'MID': 1, 'MNT': 1,
+  'MZC': 1, 'NNV': 1, 'OIL': 1, 'PCT': 1, 'PDS': 1, 'PLM': 1, 'PRK': 1, 'PRS': 1, 'PTR': 1, 'RFT': 1,
+  'SAL': 1, 'SAT': 1, 'SHR': 1, 'STA': 1, 'STN': 1, 'TRS': 1, 'WHL': 1, 'ZAB': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

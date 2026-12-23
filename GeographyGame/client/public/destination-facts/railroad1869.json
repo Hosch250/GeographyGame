@@ -72,6 +72,27 @@
       "today": "Council Bluffs, Iowa, USA",
       "src": "Ambrose, Nothing Like It in the World"
     },
+    "CZN": {
+      "name": "The Cozzens House",
+      "icon": "🏨",
+      "blurb": "George Francis Train's hotel, built in 1867 for railroad travellers.",
+      "today": "Omaha, Nebraska",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "FTO": {
+      "name": "Sherman Barracks",
+      "icon": "🪖",
+      "blurb": "The army post north of town, set up in 1868 to guard the line.",
+      "today": "Omaha, Nebraska",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "DOD": {
+      "name": "The Dodge house",
+      "icon": "🏠",
+      "blurb": "Grenville Dodge's grand house on the Council Bluffs hillside, finished in 1869.",
+      "today": "Council Bluffs, Iowa",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
     "HLT": {
       "name": "Hell on Wheels town",
       "icon": "⛺",
@@ -142,18 +163,39 @@
       "today": "Cheyenne, Wyoming, USA",
       "src": "Ambrose, Nothing Like It in the World"
     },
+    "MAG": {
+      "name": "The Magic City of the Plains",
+      "icon": "✨",
+      "blurb": "Laid out in July 1867, Cheyenne had thousands of people before the rails arrived that November.",
+      "today": "Cheyenne, Wyoming",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "FSN": {
+      "name": "Fort Sanders",
+      "icon": "🪖",
+      "blurb": "The army post at Laramie that guarded the track crews.",
+      "today": "Laramie, Wyoming",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CSM": {
+      "name": "The Casements' work train",
+      "icon": "🚃",
+      "blurb": "Jack and Dan Casement's trains of bunk, kitchen and supply cars moved with the end of track.",
+      "today": "Wyoming",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
     "GSP": {
-      "name": "The golden spike",
+      "name": "The golden spike ceremony",
       "icon": "🪙",
       "blurb": "Leland Stanford tapped in a ceremonial golden spike on 10 May 1869.",
       "today": "Promontory, Utah, USA",
       "src": "Ambrose, Nothing Like It in the World"
     },
-    "DNE": {
-      "name": "\"DONE\"",
-      "icon": "📟",
-      "blurb": "The telegraph flashed one word to the nation: DONE.",
-      "today": "Promontory, Utah, USA",
+    "GSL": {
+      "name": "The view of the Great Salt Lake",
+      "icon": "🌊",
+      "blurb": "From the summit the lake spreads out to the south.",
+      "today": "Promontory, Utah",
       "src": "Ambrose, Nothing Like It in the World"
     },
     "JUP": {
@@ -171,24 +213,24 @@
       "src": "Ambrose, Nothing Like It in the World"
     },
     "TEN": {
-      "name": "Ten miles of track in a day",
+      "name": "Watching ten miles of track laid in a day",
       "icon": "🛤️",
       "blurb": "On 28 April 1869 a Central Pacific crew laid just over ten miles of track in a day, a record.",
       "today": "Utah, USA",
       "src": "Ambrose, Nothing Like It in the World"
     },
     "CHN": {
-      "name": "Chinese track crews",
+      "name": "The Chinese crews' camp",
       "icon": "👷",
       "blurb": "Most Central Pacific workers were Chinese. They did the hardest work and were left out of the celebration photographs.",
       "today": "Promontory, Utah, USA",
       "src": "Chang, Ghosts of Gold Mountain"
     },
-    "IRS": {
-      "name": "Irish track crews",
-      "icon": "👷",
-      "blurb": "Many Union Pacific workers were Irish immigrants and Civil War veterans.",
-      "today": "Promontory, Utah, USA",
+    "BCT": {
+      "name": "The Big Trestle",
+      "icon": "🌉",
+      "blurb": "The Union Pacific's timber trestle across a ravine east of the summit.",
+      "today": "Blue Creek, Utah",
       "src": "Ambrose, Nothing Like It in the World"
     },
     "OGD": {
@@ -212,6 +254,27 @@
       "today": "Promontory, Utah, USA",
       "src": "Ambrose, Nothing Like It in the World"
     },
+    "CRN": {
+      "name": "Corinne",
+      "icon": "🍺",
+      "blurb": "A rowdy new railroad town on the Bear River, the Gentile city of Utah.",
+      "today": "Corinne, Utah",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "TIE": {
+      "name": "The laurel tie",
+      "icon": "🪵",
+      "blurb": "The last tie was polished California laurel, swapped for an ordinary one after the ceremony.",
+      "today": "Promontory Summit, Utah",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "BFL": {
+      "name": "The Big Fill",
+      "icon": "⛰️",
+      "blurb": "The Central Pacific's great earth fill across a ravine, built by hand.",
+      "today": "Promontory, Utah",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
     "CPS": {
       "name": "The Central Pacific station",
       "icon": "🚉",
@@ -219,11 +282,11 @@
       "today": "Sacramento, California, USA",
       "src": "Ambrose, Nothing Like It in the World"
     },
-    "BIG": {
-      "name": "The Big Four",
-      "icon": "💰",
-      "blurb": "Stanford, Huntington, Hopkins and Crocker, merchants who became railroad barons.",
-      "today": "Sacramento, California, USA",
+    "STN": {
+      "name": "The Stanford mansion",
+      "icon": "🏠",
+      "blurb": "Leland Stanford's house on N Street, also the governor's office.",
+      "today": "Sacramento, California",
       "src": "Ambrose, Nothing Like It in the World"
     },
     "CAP": {
@@ -280,6 +343,27 @@
       "icon": "🌊",
       "blurb": "The levee along the Sacramento River.",
       "today": "Sacramento, California, USA",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "HHS": {
+      "name": "Huntington & Hopkins hardware",
+      "icon": "🔧",
+      "blurb": "The hardware store on K Street where the Central Pacific was planned.",
+      "today": "Sacramento, California",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "CHR": {
+      "name": "The Cape Horn ledge",
+      "icon": "🧗",
+      "blurb": "Chinese crews cut a ledge into a cliff 1,300 feet above the American River in 1865–66.",
+      "today": "Colfax, California",
+      "src": "Ambrose, Nothing Like It in the World"
+    },
+    "SUM": {
+      "name": "The Summit Tunnel",
+      "icon": "🚇",
+      "blurb": "Tunnel No. 6 was blasted through granite at Donner Pass, inches a day, with nitroglycerin.",
+      "today": "Donner Pass, California",
       "src": "Ambrose, Nothing Like It in the World"
     },
     "$PLN": {

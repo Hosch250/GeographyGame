@@ -72,6 +72,27 @@
       "today": "Calais, France",
       "src": "Sterne, A Sentimental Journey"
     },
+    "LUX": {
+      "name": "Rubens at the Luxembourg",
+      "icon": "🖼️",
+      "blurb": "From 1750 the Luxembourg palace opened Rubens's Marie de' Medici cycle to the public.",
+      "today": "Paris, France",
+      "src": "Piganiol de la Force, Description de Paris (1765)"
+    },
+    "GOB": {
+      "name": "The Gobelins works",
+      "icon": "🧵",
+      "blurb": "Visitors toured the royal tapestry works weaving hangings for the king's palaces.",
+      "today": "Paris, France",
+      "src": "Nugent, The Grand Tour (1749)"
+    },
+    "CMF": {
+      "name": "The Comédie-Française at the Tuileries",
+      "icon": "🎭",
+      "blurb": "From 1770 to 1782 the company played in the Tuileries palace while its new theatre was built.",
+      "today": "Paris, France",
+      "src": "Comédie-Française archives"
+    },
     "CRN": {
       "name": "Carnival masks",
       "icon": "🎭",
@@ -142,6 +163,27 @@
       "today": "Fusina, Italy",
       "src": "Black, The British Abroad"
     },
+    "ARS": {
+      "name": "The Arsenal",
+      "icon": "⚓",
+      "blurb": "The state shipyard, where guides boasted a galley had once been built in a day.",
+      "today": "Venice, Italy",
+      "src": "Nugent, The Grand Tour (1749)"
+    },
+    "RLT": {
+      "name": "The Rialto",
+      "icon": "🌉",
+      "blurb": "The stone bridge of shops over the Grand Canal, the city's market heart.",
+      "today": "Venice, Italy",
+      "src": "Nugent, The Grand Tour (1749)"
+    },
+    "BRN": {
+      "name": "Villas of the Brenta",
+      "icon": "🏛️",
+      "blurb": "Travellers came in on the burchiello barge down the Brenta, past Palladio's villas.",
+      "today": "Riviera del Brenta, Italy",
+      "src": "Goethe, Italian Journey (1786)"
+    },
     "CLS": {
       "name": "The Colosseum",
       "icon": "🏟️",
@@ -171,9 +213,9 @@
       "src": "Black, The British Abroad"
     },
     "BTN": {
-      "name": "Sitting for Batoni",
+      "name": "Sitting for a portrait",
       "icon": "🖌️",
-      "blurb": "Pompeo Batoni painted tourists posed among ruins.",
+      "blurb": "Pompeo Batoni painted tourists posed among ruins; a portrait by him was the souvenir of the tour.",
       "today": "Rome, Italy",
       "src": "Bowron, Pompeo Batoni"
     },
@@ -211,6 +253,27 @@
       "blurb": "The road south to Naples, lined with tombs.",
       "today": "Rome, Italy",
       "src": "Black, The British Abroad"
+    },
+    "PNT": {
+      "name": "The Pantheon",
+      "icon": "🏛️",
+      "blurb": "The ancient domed temple, then the church of Santa Maria ad Martyres.",
+      "today": "Rome, Italy",
+      "src": "Nugent, The Grand Tour (1749)"
+    },
+    "TRV": {
+      "name": "The new Trevi Fountain",
+      "icon": "⛲",
+      "blurb": "Salvi's fountain was finished in 1762, a brand-new sight for tourists.",
+      "today": "Rome, Italy",
+      "src": "Pinto, The Trevi Fountain"
+    },
+    "ALB": {
+      "name": "Villa Albani's marbles",
+      "icon": "🗿",
+      "blurb": "Cardinal Albani's villa, its antiquities arranged by Winckelmann, was a stop for every Grand Tourist.",
+      "today": "Rome, Italy",
+      "src": "Winckelmann, History of Ancient Art (1764)"
     },
     "VSV": {
       "name": "Climbing Vesuvius",
@@ -281,6 +344,27 @@
       "blurb": "The seafront where society promenaded.",
       "today": "Naples, Italy",
       "src": "Black, The British Abroad"
+    },
+    "SOL": {
+      "name": "The Solfatara",
+      "icon": "♨️",
+      "blurb": "A steaming crater where guides stamped on the hollow ground to make it boom.",
+      "today": "Pozzuoli, Italy",
+      "src": "Hamilton, Campi Phlegraei (1776)"
+    },
+    "PAE": {
+      "name": "The temples of Paestum",
+      "icon": "🏛️",
+      "blurb": "Three Doric temples south of Naples, newly in fashion with travellers and architects.",
+      "today": "Paestum, Italy",
+      "src": "Major, The Ruins of Paestum (1768)"
+    },
+    "TLD": {
+      "name": "The Via Toledo",
+      "icon": "🛍️",
+      "blurb": "Naples' great street, crowded day and night.",
+      "today": "Naples, Italy",
+      "src": "Goethe, Italian Journey, March 1787"
     },
     "$MCN": {
       "name": "Carried over Mont Cenis",

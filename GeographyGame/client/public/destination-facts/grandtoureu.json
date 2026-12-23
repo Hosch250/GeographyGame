@@ -101,6 +101,42 @@
         -0.1263
       ]
     },
+    "BIG": {
+      "name": "Big Ben and the Houses of Parliament",
+      "icon": "🕰️",
+      "blurb": "The Elizabeth Tower's great bell beside the Gothic Palace of Westminster.",
+      "at": [
+        51.5007,
+        -0.1246
+      ]
+    },
+    "TAT": {
+      "name": "Tate Modern",
+      "icon": "🖼️",
+      "blurb": "Modern art in a power station.",
+      "at": [
+        51.5076,
+        -0.0994
+      ]
+    },
+    "COV": {
+      "name": "Covent Garden",
+      "icon": "🎭",
+      "blurb": "A market hall and street performers.",
+      "at": [
+        51.5117,
+        -0.124
+      ]
+    },
+    "NHM": {
+      "name": "Natural History Museum",
+      "icon": "🦕",
+      "blurb": "Dinosaurs.",
+      "at": [
+        51.4967,
+        -0.1764
+      ]
+    },
     "LOU": {
       "name": "Louvre",
       "icon": "📍",
@@ -198,6 +234,42 @@
       "at": [
         48.8443,
         2.3744
+      ]
+    },
+    "SCH": {
+      "name": "Sainte-Chapelle",
+      "icon": "🌈",
+      "blurb": "A chapel of soaring 13th-century stained glass.",
+      "at": [
+        48.8554,
+        2.345
+      ]
+    },
+    "EIF": {
+      "name": "Eiffel Tower summit",
+      "icon": "🗼",
+      "blurb": "The Iron Lady.",
+      "at": [
+        48.8584,
+        2.2945
+      ]
+    },
+    "SAC": {
+      "name": "Sacré-Cœur",
+      "icon": "⛪",
+      "blurb": "A white basilica.",
+      "at": [
+        48.8867,
+        2.3431
+      ]
+    },
+    "MAR": {
+      "name": "Marais and Place des Vosges",
+      "icon": "🏘️",
+      "blurb": "A historic quarter.",
+      "at": [
+        48.8556,
+        2.3655
       ]
     },
     "COL": {
@@ -317,6 +389,42 @@
         12.5016
       ]
     },
+    "NAV": {
+      "name": "Piazza Navona",
+      "icon": "⛲",
+      "blurb": "A baroque square on the site of a Roman stadium, with Bernini's Fountain of the Four Rivers.",
+      "at": [
+        41.8992,
+        12.4731
+      ]
+    },
+    "CAS": {
+      "name": "Castel Sant'Angelo",
+      "icon": "🏰",
+      "blurb": "Hadrian's mausoleum, turned into a papal fortress linked to the Vatican by a secret passage.",
+      "at": [
+        41.9031,
+        12.4663
+      ]
+    },
+    "TRA": {
+      "name": "Trastevere dinner",
+      "icon": "🍝",
+      "blurb": "Dinner in Rome's medieval neighbourhood, with cacio e pepe and carbonara in cobbled lanes.",
+      "at": [
+        41.889,
+        12.47
+      ]
+    },
+    "CAP": {
+      "name": "Capitoline Museums",
+      "icon": "🐺",
+      "blurb": "The world's oldest public museums, with the Capitoline Wolf and the statue of Marcus Aurelius, on a square by Michelangelo.",
+      "at": [
+        41.8933,
+        12.4828
+      ]
+    },
     "ACR": {
       "name": "Acropolis",
       "icon": "🏛️",
@@ -416,6 +524,42 @@
         23.646
       ]
     },
+    "ARE": {
+      "name": "Areopagus Hill",
+      "icon": "🪨",
+      "blurb": "A polished rock outcrop where the ancient court met and St Paul preached, with views of the Acropolis.",
+      "at": [
+        37.9722,
+        23.7234
+      ]
+    },
+    "LYC": {
+      "name": "Mount Lycabettus at sunset",
+      "icon": "🌇",
+      "blurb": "The highest hill in central Athens, reached by funicular, with a chapel and sunset views to the sea.",
+      "at": [
+        37.9818,
+        23.7431
+      ]
+    },
+    "ANA": {
+      "name": "Anafiotika",
+      "icon": "🏘️",
+      "blurb": "A tiny village of whitewashed houses built by island stonemasons on the Acropolis slope.",
+      "at": [
+        37.9728,
+        23.728
+      ]
+    },
+    "MON": {
+      "name": "Monastiraki flea market",
+      "icon": "🛍️",
+      "blurb": "A bustling square and flea market of antiques, sandals and souvenirs.",
+      "at": [
+        37.9761,
+        23.7253
+      ]
+    },
     "$EUR": {
       "name": "Eurostar under the Channel",
       "icon": "🚆",
@@ -445,6 +589,16 @@
       "name": "Flight to Athens",
       "icon": "✈️",
       "blurb": "A flight from Rome to Athens."
+    },
+    "$LCD": {
+      "name": "Flight from Heathrow to Paris",
+      "icon": "✈️",
+      "blurb": "An hour and a quarter across the Channel, from Heathrow to Charles de Gaulle."
+    },
+    "$CFC": {
+      "name": "Flight from Paris to Rome",
+      "icon": "✈️",
+      "blurb": "Two hours over the Alps from Charles de Gaulle to Fiumicino."
     }
   }
 }

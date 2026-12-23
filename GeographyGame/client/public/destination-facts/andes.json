@@ -101,6 +101,33 @@
         -78.555
       ]
     },
+    "PGR": {
+      "name": "Plaza Grande",
+      "icon": "🏛️",
+      "blurb": "Quito's main square, ringed by the palace and cathedral.",
+      "at": [
+        -0.2201,
+        -78.5123
+      ]
+    },
+    "SFC": {
+      "name": "San Francisco church and plaza",
+      "icon": "⛪",
+      "blurb": "A vast monastery and plaza.",
+      "at": [
+        -0.2203,
+        -78.515
+      ]
+    },
+    "PAN": {
+      "name": "El Panecillo",
+      "icon": "👼",
+      "blurb": "A winged virgin on a hill.",
+      "at": [
+        -0.229,
+        -78.518
+      ]
+    },
     "PLA": {
       "name": "Plaza de Armas",
       "icon": "🏙️",
@@ -198,6 +225,42 @@
       "at": [
         -13.527,
         -71.965
+      ]
+    },
+    "TWS": {
+      "name": "Twelve-Angled Stone",
+      "icon": "🧱",
+      "blurb": "A single stone in an Inca palace wall cut with twelve angles that fit its neighbours perfectly, on the lane of Hatun Rumiyoq.",
+      "at": [
+        -13.515,
+        -71.9756
+      ]
+    },
+    "SBL": {
+      "name": "San Blas",
+      "icon": "🎨",
+      "blurb": "Cusco's artisans' quarter of steep, whitewashed lanes and blue doors, with a church famous for its carved cedar pulpit.",
+      "at": [
+        -13.5138,
+        -71.9745
+      ]
+    },
+    "MOR": {
+      "name": "Moray terraces",
+      "icon": "🌀",
+      "blurb": "Circular terraces sunk into the ground, believed to be an Inca agricultural laboratory where each level had its own microclimate.",
+      "at": [
+        -13.329,
+        -72.197
+      ]
+    },
+    "MAR": {
+      "name": "Maras salt pans",
+      "icon": "🧂",
+      "blurb": "Thousands of salt pans terraced into a hillside, fed by a salty spring and worked by local families since pre-Inca times.",
+      "at": [
+        -13.302,
+        -72.155
       ]
     },
     "MTE": {
@@ -299,6 +362,33 @@
         -68.14
       ]
     },
+    "PMU": {
+      "name": "Plaza Murillo",
+      "icon": "🏛️",
+      "blurb": "The main square of government buildings and pigeons.",
+      "at": [
+        -16.4955,
+        -68.1336
+      ]
+    },
+    "SAG": {
+      "name": "Calle Sagárnaga",
+      "icon": "🧶",
+      "blurb": "A street of alpaca wool and crafts.",
+      "at": [
+        -16.4975,
+        -68.1385
+      ]
+    },
+    "ALT": {
+      "name": "El Alto 16 de Julio market",
+      "icon": "🧺",
+      "blurb": "A vast market.",
+      "at": [
+        -16.495,
+        -68.18
+      ]
+    },
     "PNT": {
       "name": "Puerto Natales",
       "icon": "📍",
@@ -389,6 +479,33 @@
         -70.9171
       ]
     },
+    "CUE": {
+      "name": "Cuernos del Paine",
+      "icon": "🏔️",
+      "blurb": "Two-toned horns.",
+      "at": [
+        -51.03,
+        -73.02
+      ]
+    },
+    "PEH": {
+      "name": "Lake Pehoé",
+      "icon": "🏞️",
+      "blurb": "A turquoise lake.",
+      "at": [
+        -51.08,
+        -73.05
+      ]
+    },
+    "NAO": {
+      "name": "Nao Victoria replica",
+      "icon": "⛵",
+      "blurb": "Magellan's ship replica.",
+      "at": [
+        -53.12,
+        -70.88
+      ]
+    },
     "$PER": {
       "name": "PeruRail Andean Explorer",
       "icon": "🚆",
@@ -418,6 +535,16 @@
       "name": "Carretera Austral",
       "icon": "🚆",
       "blurb": "A largely gravel road through Patagonia's fjords and forests."
+    },
+    "$CLP": {
+      "name": "Flight from Cusco to La Paz",
+      "icon": "✈️",
+      "blurb": "An hour's flight over Lake Titicaca from Cusco to El Alto, the world's highest international airport."
+    },
+    "$NAT": {
+      "name": "Flight via Santiago to Puerto Natales",
+      "icon": "✈️",
+      "blurb": "Down the length of Chile through Santiago to Puerto Natales, on the summer flights that serve Torres del Paine."
     }
   }
 }

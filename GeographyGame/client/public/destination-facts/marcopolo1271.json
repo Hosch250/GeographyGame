@@ -30,19 +30,19 @@
       "today": "Venice, Italy",
       "src": "Polo, The Description of the World"
     },
-    "LTR": {
-      "name": "The pope's letters",
-      "icon": "📜",
-      "blurb": "The new pope, Gregory X, gave the Polos letters for Kublai and two friars, who soon turned back.",
+    "MER": {
+      "name": "The Merceria",
+      "icon": "🛍️",
+      "blurb": "The shopping street from the Rialto to St Mark's.",
       "today": "Venice, Italy",
-      "src": "Polo, The Description of the World"
+      "src": "Lane, Venice: A Maritime Republic"
     },
-    "OIL": {
-      "name": "Oil from the Holy Sepulchre",
-      "icon": "🪔",
-      "blurb": "Kublai had asked for oil from the lamp at Christ's tomb, which the Polos fetched from Jerusalem.",
-      "today": "Jerusalem",
-      "src": "Polo, The Description of the World"
+    "PZT": {
+      "name": "The Piazzetta columns",
+      "icon": "🏛️",
+      "blurb": "Two granite columns by the water, topped by St Mark's lion and St Theodore.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
     },
     "DOG": {
       "name": "The Doge's palace",
@@ -71,6 +71,27 @@
       "blurb": "The Polos sailed to Acre, the last crusader port.",
       "today": "Akko, Israel",
       "src": "Polo, The Description of the World"
+    },
+    "PDO": {
+      "name": "The Pala d'Oro",
+      "icon": "✨",
+      "blurb": "St Mark's golden altarpiece of enamels and gems, enriched with loot from Constantinople.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "QUA": {
+      "name": "The four bronze horses",
+      "icon": "🐎",
+      "blurb": "Gilded bronze horses looted from Constantinople's hippodrome in 1204, set above St Mark's door.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
+    },
+    "FDT": {
+      "name": "The Fondaco dei Tedeschi",
+      "icon": "🏬",
+      "blurb": "The German merchants' warehouse by the Rialto, where they had to lodge and trade under Venetian eyes.",
+      "today": "Venice, Italy",
+      "src": "Lane, Venice: A Maritime Republic"
     },
     "PRT": {
       "name": "The port of Hormuz",
@@ -107,12 +128,12 @@
       "today": "Hormuz, Iran",
       "src": "Polo, The Description of the World"
     },
-    "HEA": {
-      "name": "The burning wind",
-      "icon": "🔥",
-      "blurb": "In summer people lived in gardens by the water to escape the heat.",
-      "today": "Hormuz, Iran",
-      "src": "Polo, The Description of the World"
+    "PLN": {
+      "name": "The plain of Hormuz",
+      "icon": "🌴",
+      "blurb": "A green plain of palms and streams on the mainland behind the port.",
+      "today": "Minab, Iran",
+      "src": "Marco Polo, Description of the World"
     },
     "KRM": {
       "name": "Kerman turquoise",
@@ -142,6 +163,27 @@
       "today": "Balkh, Afghanistan",
       "src": "Polo, The Description of the World"
     },
+    "EMB": {
+      "name": "Kerman embroidery",
+      "icon": "🧵",
+      "blurb": "Kerman's women embroidered silks with birds and beasts, Polo says.",
+      "today": "Kerman, Iran",
+      "src": "Marco Polo, Description of the World"
+    },
+    "CBN": {
+      "name": "Cobinan's tutty kilns",
+      "icon": "🔥",
+      "blurb": "A town making tutty, an eye salve, and mirrors of fine steel.",
+      "today": "Kuhbanan, Iran",
+      "src": "Marco Polo, Description of the World"
+    },
+    "ARB": {
+      "name": "The Dry Tree",
+      "icon": "🌳",
+      "blurb": "A great lone tree on a plain, where Polo says Alexander fought Darius.",
+      "today": "Khorasan, Iran",
+      "src": "Marco Polo, Description of the World"
+    },
     "BZR": {
       "name": "The bazaar",
       "icon": "🧺",
@@ -157,9 +199,9 @@
       "src": "Polo, The Description of the World"
     },
     "NST": {
-      "name": "Nestorian Christians",
+      "name": "The Nestorian church",
       "icon": "✝️",
-      "blurb": "Nestorian Christians had their own churches.",
+      "blurb": "Kashgar's Nestorian Christians had their own churches.",
       "today": "Kashgar, China",
       "src": "Polo, The Description of the World"
     },
@@ -212,6 +254,27 @@
       "today": "Dunhuang, China",
       "src": "Polo, The Description of the World"
     },
+    "BAL": {
+      "name": "Balas rubies",
+      "icon": "💎",
+      "blurb": "The mountain mines of Badakhshan gave the rubies Polo calls balas, mined only for the king.",
+      "today": "Badakhshan, Afghanistan",
+      "src": "Marco Polo, Description of the World"
+    },
+    "ROF": {
+      "name": "The Roof of the World",
+      "icon": "🏔️",
+      "blurb": "A high plain with a great lake, where Polo noticed that fire burned weakly.",
+      "today": "Pamir, Tajikistan",
+      "src": "Marco Polo, Description of the World"
+    },
+    "PEM": {
+      "name": "The jasper river of Pem",
+      "icon": "💎",
+      "blurb": "A town whose river gave jasper and chalcedony for the markets of Cathay.",
+      "today": "Keriya, China",
+      "src": "Marco Polo, Description of the World"
+    },
     "PLC": {
       "name": "The khan's palace",
       "icon": "🏯",
@@ -228,9 +291,9 @@
       "src": "Polo, The Description of the World"
     },
     "PPR": {
-      "name": "Paper money",
+      "name": "Changing silver for paper money",
       "icon": "💵",
-      "blurb": "Paper money made from mulberry bark, which Polo marvelled at.",
+      "blurb": "Merchants had to take the khan's paper money, made from mulberry bark.",
       "today": "Beijing, China",
       "src": "Polo, The Description of the World"
     },
@@ -249,9 +312,9 @@
       "src": "Polo, The Description of the World"
     },
     "COL": {
-      "name": "Black stones that burn",
+      "name": "Baths heated with black stones",
       "icon": "🪨",
-      "blurb": "Black stones dug from the mountains burned like logs: coal.",
+      "blurb": "Black stones dug from the mountains burned like logs, so everyone could bathe three times a week: coal.",
       "today": "China",
       "src": "Polo, The Description of the World"
     },
@@ -282,6 +345,27 @@
       "blurb": "A city gate.",
       "today": "Beijing, China",
       "src": "Polo, The Description of the World"
+    },
+    "GRN": {
+      "name": "The Green Mount",
+      "icon": "🌲",
+      "blurb": "A hill by the palace planted with evergreens, which Polo says were brought whole by elephants.",
+      "today": "Beijing, China",
+      "src": "Marco Polo, Description of the World"
+    },
+    "DRM": {
+      "name": "The drum tower",
+      "icon": "🥁",
+      "blurb": "The drum tower at the city's centre, built in 1272, sounded the hours.",
+      "today": "Beijing, China",
+      "src": "Yuan History"
+    },
+    "CRF": {
+      "name": "The bell tower",
+      "icon": "🔔",
+      "blurb": "A tower whose bell rang the curfew; after the third stroke no one could be out.",
+      "today": "Beijing, China",
+      "src": "Marco Polo, Description of the World"
     },
     "$ARM": {
       "name": "Through Lesser Armenia",

@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'GrandTour1770',
   era: 'then',
   year: 1770,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.8 (mean 0.30); a game averages 29 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.70); a game averages 32 rounds and 18.5 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -25,6 +25,7 @@ export const legs = [
       p('VRS', 'Versailles'), p('LVR', 'The Louvre salons'), p('SLN', 'A literary salon', 'pm'),
       p('OPR', 'The Opéra', 'pm'), p('DNC', 'Dancing and fencing lessons'), p('PRY', 'The Palais-Royal'),
       p('TLR', 'A new suit from the tailor'), p('NDM', 'Notre-Dame'), g('CHR', 'The Lyon diligence'), g('CAL', 'The Calais coach'),
+      p('LUX', 'Rubens at the Luxembourg'), p('GOB', 'The Gobelins works'), p('CMF', 'The Comédie-Française at the Tuileries'),
     ],
   },
   {
@@ -32,13 +33,15 @@ export const legs = [
       p('CRN', 'Carnival masks'), p('SMK', 'St Mark\'s'), p('RDT', 'The Ridotto gaming house', 'pm'),
       p('CNL', 'Canaletto\'s studio'), p('GND', 'A gondola'), p('PSP', 'The Doge marries the sea'),
       p('OSP', 'The Pietà orphan musicians'), p('MRN', 'Murano glass'), g('LDO', 'The Lido'), g('FSN', 'Fusina'),
+      p('ARS', 'The Arsenal'), p('RLT', 'The Rialto'), p('BRN', 'Villas of the Brenta'),
     ],
   },
   {
     name: 'Rome', days: 2, full: [], places: [
       p('CLS', 'The Colosseum'), p('FRM', 'The Forum, the Campo Vaccino'), p('VAT', 'The Vatican'),
-      p('SPS', 'The Spanish Steps'), p('BTN', 'Sitting for Batoni'), p('PRN', 'Piranesi\'s prints'),
+      p('SPS', 'The Spanish Steps'), p('BTN', 'Sitting for a portrait'), p('PRN', 'Piranesi\'s prints'),
       p('CFC', 'The Caffè Greco', 'pm'), p('CAP', 'The Capitoline statues'), g('PDP', 'Porta del Popolo'), g('APP', 'The Via Appia'),
+      p('PNT', 'The Pantheon'), p('TRV', 'The new Trevi Fountain'), p('ALB', 'Villa Albani\'s marbles'),
     ],
   },
   {
@@ -46,6 +49,7 @@ export const legs = [
       p('VSV', 'Climbing Vesuvius'), p('PMP', 'The Pompeii digs'), p('HRC', 'Herculaneum'),
       p('HAM', 'Sir William Hamilton\'s collection'), p('SCR', 'The San Carlo opera', 'pm'), p('PSL', 'Posillipo'),
       p('VRG', 'Virgil\'s tomb'), p('CPR', 'Capri'), g('MOL', 'The Molo'), g('CHI', 'Chiaia'),
+      p('SOL', 'The Solfatara'), p('PAE', 'The temples of Paestum'), p('TLD', 'The Via Toledo'),
     ],
   },
 ];
@@ -70,6 +74,8 @@ export const icons = {
   CLS: '🏟️', FRM: '🐄', VAT: '🎶', SPS: '🪜', BTN: '🖌️', PRN: '🖼️', CFC: '☕', CAP: '🗿', PDP: '🚪', APP: '🛣️',
   VSV: '🌋', PMP: '⛏️', HRC: '🏛️', HAM: '🏺', SCR: '🎭', PSL: '🌊', VRG: '📜', CPR: '🏝️', MOL: '⚓', CHI: '🌳',
   $MCN: '🏔️', $BRN: '⛰️', $BLG: '🛞', $LRT: '⛪', $PNT: '🦟', $FLC: '⛵', '~SNO': '❄️', '~MAL': '🦟',
+  LUX: '🖼️', GOB: '🧵', CMF: '🎭', ARS: '⚓', RLT: '🌉', BRN: '🏛️', PNT: '🏛️', TRV: '⛲', ALB: '🗿', SOL: '♨️',
+  PAE: '🏛️', TLD: '🛍️',
 };
 
 // For the Guidebook. Young British gentlemen toured France and Italy to finish their education; 1770 was the
@@ -99,7 +105,7 @@ export const history = {
   FRM: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The Forum was half buried and used as a cattle market, the "cow field".' },
   VAT: { now: 'Vatican City', src: 'Leopold Mozart\'s letter of 14 April 1770', text: 'Mozart, aged 14, heard Allegri\'s secret Miserere in the Sistine Chapel in April 1770 and wrote it out from memory.' },
   SPS: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'The square below was the English quarter.' },
-  BTN: { now: 'Rome, Italy', src: 'Bowron, Pompeo Batoni', text: 'Pompeo Batoni painted tourists posed among ruins.' },
+  BTN: { now: 'Rome, Italy', src: 'Bowron, Pompeo Batoni', text: 'Pompeo Batoni painted tourists posed among ruins; a portrait by him was the souvenir of the tour.' },
   PRN: { now: 'Rome, Italy', src: 'Wilton-Ely, Piranesi', text: 'Piranesi\'s dramatic etchings of Rome sold to every tourist.' },
   CFC: { now: 'Rome, Italy', src: 'Black, The British Abroad', text: 'A café near the Spanish Steps, opened in 1760, haunt of artists.' },
   CAP: { now: 'Rome, Italy', src: 'Haskell & Penny, Taste and the Antique', text: 'The Capitoline Museum, opened to the public in 1734.' },
@@ -123,15 +129,28 @@ export const history = {
   $FLC: { src: 'Black, The British Abroad', text: 'A small sailing boat down the coast.' },
   '~SNO': { src: 'Black, The British Abroad', text: 'Snow on the Alpine passes. It locks day 3 until the next turn of whoever drew it.' },
   '~MAL': { src: 'Black, The British Abroad', text: 'Summer fever made Rome and the marshes dangerous. It locks day 9 until the next turn of whoever drew it.' },
+  LUX: { now: 'Paris, France', src: 'Piganiol de la Force, Description de Paris (1765)', text: 'From 1750 the Luxembourg palace opened Rubens\'s Marie de\' Medici cycle to the public.' },
+  GOB: { now: 'Paris, France', src: 'Nugent, The Grand Tour (1749)', text: 'Visitors toured the royal tapestry works weaving hangings for the king\'s palaces.' },
+  CMF: { now: 'Paris, France', src: 'Comédie-Française archives', text: 'From 1770 to 1782 the company played in the Tuileries palace while its new theatre was built.' },
+  ARS: { now: 'Venice, Italy', src: 'Nugent, The Grand Tour (1749)', text: 'The state shipyard, where guides boasted a galley had once been built in a day.' },
+  RLT: { now: 'Venice, Italy', src: 'Nugent, The Grand Tour (1749)', text: 'The stone bridge of shops over the Grand Canal, the city\'s market heart.' },
+  BRN: { now: 'Riviera del Brenta, Italy', src: 'Goethe, Italian Journey (1786)', text: 'Travellers came in on the burchiello barge down the Brenta, past Palladio\'s villas.' },
+  PNT: { now: 'Rome, Italy', src: 'Nugent, The Grand Tour (1749)', text: 'The ancient domed temple, then the church of Santa Maria ad Martyres.' },
+  TRV: { now: 'Rome, Italy', src: 'Pinto, The Trevi Fountain', text: 'Salvi\'s fountain was finished in 1762, a brand-new sight for tourists.' },
+  ALB: { now: 'Rome, Italy', src: 'Winckelmann, History of Ancient Art (1764)', text: 'Cardinal Albani\'s villa, its antiquities arranged by Winckelmann, was a stop for every Grand Tourist.' },
+  SOL: { now: 'Pozzuoli, Italy', src: 'Hamilton, Campi Phlegraei (1776)', text: 'A steaming crater where guides stamped on the hollow ground to make it boom.' },
+  PAE: { now: 'Paestum, Italy', src: 'Major, The Ruins of Paestum (1768)', text: 'Three Doric temples south of Naples, newly in fashion with travellers and architects.' },
+  TLD: { now: 'Naples, Italy', src: 'Goethe, Italian Journey, March 1787', text: 'Naples\' great street, crowded day and night.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'APP': 3, 'FSN': 3, 'LDO': 3, 'PDP': 3, 'CAL': 3, 'CHI': 3, 'CHR': 3, 'MOL': 3, 'BTN': 2, 'CAP': 2,
-  'CFC': 2, 'CLS': 2, 'CNL': 2, 'CPR': 2, 'CRN': 2, 'DNC': 2, 'FRM': 2, 'GND': 2, 'HAM': 2, 'HRC': 2,
-  'LVR': 2, 'MRN': 2, 'NDM': 2, 'OPR': 1, 'OSP': 1, 'PMP': 1, 'PRN': 1, 'PRY': 1, 'PSL': 1, 'PSP': 1,
-  'RDT': 1, 'SCR': 1, 'SLN': 1, 'SMK': 1, 'SPS': 1, 'TLR': 1, 'VAT': 1, 'VRG': 1, 'VRS': 1, 'VSV': 1,
-  '$BLG': 1, '$BRN': 1, '$FLC': 1, '$LRT': 1, '$MCN': 1, '$PNT': 1,
+  '$BLG': 1, '$BRN': 1, '$FLC': 1, '$LRT': 1, '$MCN': 1, '$PNT': 1, 'APP': 2, 'FSN': 2, 'LDO': 2, 'PDP': 2,
+  'CAL': 2, 'CHI': 2, 'CHR': 2, 'MOL': 2, 'ALB': 2, 'ARS': 2, 'BRN': 2, 'BTN': 2, 'CAP': 2, 'CFC': 2,
+  'CLS': 2, 'CMF': 2, 'CNL': 2, 'CPR': 2, 'CRN': 2, 'DNC': 1, 'FRM': 1, 'GND': 1, 'GOB': 1, 'HAM': 1,
+  'HRC': 1, 'LUX': 1, 'LVR': 1, 'MRN': 1, 'NDM': 1, 'OPR': 1, 'OSP': 1, 'PAE': 1, 'PMP': 1, 'PNT': 1,
+  'PRN': 1, 'PRY': 1, 'PSL': 1, 'PSP': 1, 'RDT': 1, 'RLT': 1, 'SCR': 1, 'SLN': 1, 'SMK': 1, 'SOL': 1,
+  'SPS': 1, 'TLD': 1, 'TLR': 1, 'TRV': 1, 'VAT': 1, 'VRG': 1, 'VRS': 1, 'VSV': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

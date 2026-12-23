@@ -38,7 +38,7 @@
       "src": "Murray, Bruges, Cradle of Capitalism"
     },
     "ITL": {
-      "name": "Italian bankers",
+      "name": "The Italian loggias",
       "icon": "🏦",
       "blurb": "Genoese, Florentine and Venetian merchants and bankers had houses here.",
       "today": "Bruges, Belgium",
@@ -71,6 +71,27 @@
       "blurb": "The port at the mouth of the Zwin, where big ships anchored.",
       "today": "Sluis, Netherlands",
       "src": "Dollinger, The German Hansa"
+    },
+    "MKT": {
+      "name": "The Markt",
+      "icon": "🧺",
+      "blurb": "The great market square, at the heart of the richest trading city in northern Europe.",
+      "today": "Bruges, Belgium",
+      "src": "Dollinger, The German Hansa"
+    },
+    "STH": {
+      "name": "The new town hall",
+      "icon": "🏛️",
+      "blurb": "The Gothic town hall on the Burg, begun in 1376 and one of the oldest in the Low Countries.",
+      "today": "Bruges, Belgium",
+      "src": "Nicholas, Medieval Flanders"
+    },
+    "BLD": {
+      "name": "The Holy Blood procession",
+      "icon": "✝️",
+      "blurb": "Every May the relic said to be Christ's blood was carried round the town, as it still is.",
+      "today": "Bruges, Belgium",
+      "src": "Nicholas, Medieval Flanders"
     },
     "HLT": {
       "name": "The Holsten gate",
@@ -142,6 +163,27 @@
       "today": "Between Lübeck and Hamburg, Germany",
       "src": "Dollinger, The German Hansa"
     },
+    "BRK": {
+      "name": "The Burgkloster",
+      "icon": "⛪",
+      "blurb": "The Dominican friary at the north gate, built on the site of the old castle.",
+      "today": "Lübeck, Germany",
+      "src": "Dollinger, The German Hansa"
+    },
+    "SCN": {
+      "name": "The Scania herring market",
+      "icon": "🐟",
+      "blurb": "Each autumn the Hanse salted Baltic herring on the Scania beaches with Lüneburg salt shipped from Lübeck.",
+      "today": "Skanör, Sweden",
+      "src": "Dollinger, The German Hansa"
+    },
+    "STK": {
+      "name": "Stockfish from Bergen",
+      "icon": "🐟",
+      "blurb": "Dried cod from the Bergen kontor came south through Lübeck in exchange for grain.",
+      "today": "Bergen, Norway",
+      "src": "Dollinger, The German Hansa"
+    },
     "WLL": {
       "name": "The ring wall",
       "icon": "🧱",
@@ -177,19 +219,19 @@
       "today": "Visby, Sweden",
       "src": "Yrwing, Visby"
     },
-    "LAW": {
-      "name": "The Visby sea law",
-      "icon": "📜",
-      "blurb": "A code of sea law known by Visby's name.",
+    "LRS": {
+      "name": "St Lars and St Drotten",
+      "icon": "⛪",
+      "blurb": "Twin churches of the Gotland farmers in the town, side by side.",
       "today": "Visby, Sweden",
-      "src": "Dollinger, The German Hansa"
+      "src": "Yrwing, Visby: Hansestad på Gotland"
     },
-    "VTL": {
-      "name": "The Victual Brothers",
-      "icon": "🏴‍☠️",
-      "blurb": "Privateers turned pirates held Visby from 1394 until the Teutonic Order drove them out in 1398.",
+    "ALE": {
+      "name": "A harbour alehouse",
+      "icon": "🍺",
+      "blurb": "Sailors and merchants drank by the harbour.",
       "today": "Visby, Sweden",
-      "src": "Dollinger, The German Hansa"
+      "src": "Yrwing, Visby: Hansestad på Gotland"
     },
     "RUN": {
       "name": "Church ruins",
@@ -211,6 +253,27 @@
       "blurb": "The old harbour basin, later a park.",
       "today": "Visby, Sweden",
       "src": "Yrwing, Visby"
+    },
+    "CHU": {
+      "name": "Gotland's country churches",
+      "icon": "⛪",
+      "blurb": "Over 90 stone churches built by Gotland's farmers stand around the island.",
+      "today": "Gotland, Sweden",
+      "src": "Roosval, Die Kirchen Gotlands"
+    },
+    "SPT": {
+      "name": "The sea gate",
+      "icon": "🚪",
+      "blurb": "The harbour gate in the ring wall, through which merchants carried goods from the ships.",
+      "today": "Visby, Sweden",
+      "src": "Yrwing, Visby: Hansestad på Gotland"
+    },
+    "NIC": {
+      "name": "St Nicholas's friary",
+      "icon": "⛪",
+      "blurb": "The Dominicans' great church, founded in 1230, one of the town's many stone churches.",
+      "today": "Visby, Sweden",
+      "src": "Dollinger, The German Hansa"
     },
     "PTH": {
       "name": "The Peterhof",
@@ -241,9 +304,9 @@
       "src": "Birnbaum, Lord Novgorod the Great"
     },
     "VCH": {
-      "name": "The veche bell",
+      "name": "The veche square",
       "icon": "🔔",
-      "blurb": "The bell that called Novgorod's citizens' assembly. Moscow carried it off in 1478.",
+      "blurb": "The square where the bell called Novgorod's citizens to their assembly.",
       "today": "Velikiy Novgorod, Russia",
       "src": "Birnbaum, Lord Novgorod the Great"
     },
@@ -254,12 +317,12 @@
       "today": "Velikiy Novgorod, Russia",
       "src": "Dollinger, The German Hansa"
     },
-    "BRB": {
-      "name": "Birch-bark letters",
-      "icon": "📜",
-      "blurb": "Townspeople wrote notes on birch bark. Over a thousand have been dug up since 1951.",
-      "today": "Velikiy Novgorod, Russia",
-      "src": "Yanin, Novgorod birch-bark letters"
+    "YUR": {
+      "name": "The Yuriev monastery",
+      "icon": "⛪",
+      "blurb": "A princely monastery south of town on the Volkhov.",
+      "today": "Veliky Novgorod, Russia",
+      "src": "Novgorod First Chronicle"
     },
     "YRS": {
       "name": "Yaroslav's court",
@@ -281,6 +344,27 @@
       "blurb": "Ships transferred cargo at the mouth of the Neva.",
       "today": "Saint Petersburg, Russia",
       "src": "Dollinger, The German Hansa"
+    },
+    "GOT": {
+      "name": "The Gotland yard",
+      "icon": "🏬",
+      "blurb": "The Gotlanders' older trading yard, with its church of St Olaf.",
+      "today": "Veliky Novgorod, Russia",
+      "src": "Dollinger, The German Hansa"
+    },
+    "VBR": {
+      "name": "The great bridge",
+      "icon": "🌉",
+      "blurb": "The bridge over the Volkhov joining the Sophia side and the trading side.",
+      "today": "Veliky Novgorod, Russia",
+      "src": "Novgorod First Chronicle"
+    },
+    "NCK": {
+      "name": "St Nicholas at Yaroslav's Court",
+      "icon": "⛪",
+      "blurb": "The prince's cathedral of 1113 on the trading side of the Volkhov, by the market.",
+      "today": "Veliky Novgorod, Russia",
+      "src": "Novgorod First Chronicle"
     },
     "$ZND": {
       "name": "Round Skagen",

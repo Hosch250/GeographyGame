@@ -74,6 +74,33 @@
         151.211
       ]
     },
+    "RBG": {
+      "name": "Royal Botanic Garden",
+      "icon": "🌿",
+      "blurb": "Australia's oldest botanic garden, from 1816, curving round to a sandstone bench carved for a governor's wife, with a classic view of the Opera House and Bridge.",
+      "at": [
+        -33.8642,
+        151.2166
+      ]
+    },
+    "TAR": {
+      "name": "Taronga Zoo",
+      "icon": "🦒",
+      "blurb": "A zoo where giraffes look out over the harbour and the city skyline.",
+      "at": [
+        -33.8433,
+        151.2411
+      ]
+    },
+    "DAR": {
+      "name": "Darling Harbour",
+      "icon": "🎆",
+      "blurb": "A waterfront precinct of restaurants, museums and promenades, built on old railway yards and wharves.",
+      "at": [
+        -33.8748,
+        151.2004
+      ]
+    },
     "DEN": {
       "name": "Denarau",
       "icon": "📍",
@@ -173,6 +200,51 @@
         178.4415
       ]
     },
+    "NAD": {
+      "name": "Nadi market",
+      "icon": "🥥",
+      "blurb": "Nadi's produce market of taro, kava root and tropical fruit.",
+      "at": [
+        -17.8,
+        177.417
+      ]
+    },
+    "GAR": {
+      "name": "Garden of the Sleeping Giant",
+      "icon": "🌺",
+      "blurb": "Orchid gardens at the foot of the Sleeping Giant mountain.",
+      "at": [
+        -17.744,
+        177.466
+      ]
+    },
+    "FMU": {
+      "name": "Fiji Museum",
+      "icon": "🛶",
+      "blurb": "Fiji's history, from canoes to cannibal forks.",
+      "at": [
+        -18.15,
+        178.425
+      ]
+    },
+    "FIR": {
+      "name": "Firewalkers of Beqa",
+      "icon": "🔥",
+      "blurb": "The Sawau people walking barefoot on white-hot stones.",
+      "at": [
+        -18.39,
+        178.13
+      ]
+    },
+    "SRI": {
+      "name": "Sri Siva Subramaniya Temple",
+      "icon": "🛕",
+      "blurb": "The largest Hindu temple in the southern hemisphere, painted in bright colors.",
+      "at": [
+        -17.809,
+        177.418
+      ]
+    },
     "TOS": {
       "name": "To Sua Ocean Trench",
       "icon": "🗺️",
@@ -270,6 +342,42 @@
       "at": [
         -13.8333,
         -171.7667
+      ]
+    },
+    "MAR": {
+      "name": "Maketi Fou market",
+      "icon": "🧺",
+      "blurb": "Apia's central market, open around the clock.",
+      "at": [
+        -13.837,
+        -171.765
+      ]
+    },
+    "PDM": {
+      "name": "Palolo Deep Marine Reserve",
+      "icon": "🐠",
+      "blurb": "Snorkeling.",
+      "at": [
+        -13.825,
+        -171.75
+      ]
+    },
+    "VAE": {
+      "name": "Mount Vaea tomb",
+      "icon": "🪦",
+      "blurb": "Hilltop tomb.",
+      "at": [
+        -13.86,
+        -171.765
+      ]
+    },
+    "CUL": {
+      "name": "Samoa Cultural Village",
+      "icon": "🛖",
+      "blurb": "A cultural village.",
+      "at": [
+        -13.834,
+        -171.764
       ]
     },
     "WAI": {
@@ -380,6 +488,42 @@
         -157.865
       ]
     },
+    "BIS": {
+      "name": "Bishop Museum",
+      "icon": "🏛️",
+      "blurb": "Hawaiian history.",
+      "at": [
+        21.333,
+        -157.871
+      ]
+    },
+    "PAL": {
+      "name": "Nuʻuanu Pali Lookout",
+      "icon": "🌬️",
+      "blurb": "Windy cliffs.",
+      "at": [
+        21.366,
+        -157.793
+      ]
+    },
+    "KAI": {
+      "name": "Kailua kayak to the Mokes",
+      "icon": "🛶",
+      "blurb": "Paddle to the islands.",
+      "at": [
+        21.397,
+        -157.727
+      ]
+    },
+    "HLW": {
+      "name": "Haleʻiwa town",
+      "icon": "🏄",
+      "blurb": "A North Shore surf town.",
+      "at": [
+        21.593,
+        -158.103
+      ]
+    },
     "$FJI": {
       "name": "Fiji Airways flight",
       "icon": "✈️",
@@ -414,6 +558,21 @@
       "name": "Freighter passage",
       "icon": "🚆",
       "blurb": "A passage on a cargo ship between islands."
+    },
+    "$QAN": {
+      "name": "Qantas flight to Nadi",
+      "icon": "✈️",
+      "blurb": "About four hours across the Coral Sea from Sydney to Nadi."
+    },
+    "$FJS": {
+      "name": "Fiji Airways flight to Samoa",
+      "icon": "✈️",
+      "blurb": "A direct flight of under two hours from Nadi to Faleolo, across the date line."
+    },
+    "$PPG": {
+      "name": "Flight via Pago Pago",
+      "icon": "✈️",
+      "blurb": "A short hop to American Samoa, then Hawaiian Airlines north to Honolulu."
     }
   }
 }

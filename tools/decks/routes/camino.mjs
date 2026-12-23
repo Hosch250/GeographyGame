@@ -11,7 +11,7 @@ export const meta = {
   country: 'ESP',
   tileSet: 'Camino',
   region: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.67); a game averages 28 rounds and 23.4 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.67); a game averages 28 rounds and 23.4 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

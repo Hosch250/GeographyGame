@@ -9,7 +9,7 @@ export const meta = {
   country: 'USA',
   tileSet: 'AppalachianTrail',
   region: 0,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.82); a game averages 31 rounds and 21.7 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.82); a game averages 31 rounds and 21.7 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

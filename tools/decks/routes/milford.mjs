@@ -9,7 +9,7 @@ export const meta = {
   country: 'NZL',
   tileSet: 'MilfordTrack',
   region: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.67); a game averages 29 rounds and 31.5 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.71); a game averages 27 rounds and 31.6 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

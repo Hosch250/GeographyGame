@@ -72,6 +72,27 @@
       "today": "Northern Poland",
       "src": "Pliny, Natural History 37.45"
     },
+    "SAM": {
+      "name": "The Sambian shore",
+      "icon": "🏖️",
+      "blurb": "The shore where storms throw up the most amber, gathered by the Aestii.",
+      "today": "Sambia peninsula, Russia",
+      "src": "Tacitus, Germania 45"
+    },
+    "AGR": {
+      "name": "The Aestii's fields",
+      "icon": "🌾",
+      "blurb": "The Aestii grew grain with more patience than other Germans, Tacitus says.",
+      "today": "Baltic coast",
+      "src": "Tacitus, Germania 45"
+    },
+    "MKC": {
+      "name": "The coast markets",
+      "icon": "🧺",
+      "blurb": "Markets along the shore where amber was sold to traders from the south.",
+      "today": "Baltic coast",
+      "src": "Pliny, Natural History 37.45"
+    },
     "LGN": {
       "name": "The legionary fortress",
       "icon": "🏰",
@@ -141,6 +162,27 @@
       "blurb": "The road south to Italy.",
       "today": "Petronell-Carnuntum, Austria",
       "src": "Jobst, Carnuntum"
+    },
+    "CNB": {
+      "name": "The canabae",
+      "icon": "🏘️",
+      "blurb": "The town of traders and soldiers' families that grew up outside the fortress.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Kandler, Carnuntum"
+    },
+    "TMS": {
+      "name": "The soldiers' tombstones",
+      "icon": "🪦",
+      "blurb": "Tombstones lining the roads out of camp, carved with the soldiers' units and home towns.",
+      "today": "Petronell-Carnuntum, Austria",
+      "src": "Kandler, Carnuntum"
+    },
+    "SCB": {
+      "name": "Scarbantia",
+      "icon": "🛤️",
+      "blurb": "A town on the Amber Road south of Carnuntum, through which the amber came.",
+      "today": "Sopron, Hungary",
+      "src": "Pliny, Natural History 3.146"
     },
     "WRK": {
       "name": "The amber carvers' workshops",
@@ -212,6 +254,27 @@
       "today": "Aquileia, Italy",
       "src": "Strabo 5.1.8"
     },
+    "GRA": {
+      "name": "The Grado lagoon",
+      "icon": "🌊",
+      "blurb": "The lagoon at the river mouth where sea ships unloaded for Aquileia.",
+      "today": "Grado, Italy",
+      "src": "Strabo, Geography 5.1.8"
+    },
+    "PHA": {
+      "name": "The Po delta",
+      "icon": "🌊",
+      "blurb": "The marshy mouths of the Po, where Greek poets set the tale of amber as Phaethon's sisters' tears.",
+      "today": "Po delta, Italy",
+      "src": "Pliny, Natural History 37.31–32"
+    },
+    "STR": {
+      "name": "The wine warehouses",
+      "icon": "🍷",
+      "blurb": "Wine in wooden casks waited here to go up the roads to the Illyrians and the Danube.",
+      "today": "Aquileia, Italy",
+      "src": "Strabo, Geography 5.1.8"
+    },
     "FRM": {
       "name": "The Forum Romanum",
       "icon": "🏛️",
@@ -281,6 +344,27 @@
       "blurb": "The gate where the road from the north entered Rome.",
       "today": "Rome, Italy",
       "src": "Strabo 5.1.11"
+    },
+    "THP": {
+      "name": "The Theatre of Pompey",
+      "icon": "🎭",
+      "blurb": "Rome's first stone theatre, still its largest.",
+      "today": "Rome, Italy",
+      "src": "Pliny, Natural History 36.115"
+    },
+    "DTR": {
+      "name": "Nero's Domus Transitoria",
+      "icon": "🏛️",
+      "blurb": "Nero's first palace, stretching from the Palatine to the Esquiline.",
+      "today": "Rome, Italy",
+      "src": "Suetonius, Nero 31"
+    },
+    "WAM": {
+      "name": "Nero's wooden amphitheatre",
+      "icon": "🏟️",
+      "blurb": "Nero built a timber amphitheatre on the Campus Martius in 57 for his shows.",
+      "today": "Campus Martius, Rome",
+      "src": "Suetonius, Nero 12; Tacitus, Annals 13.31"
     },
     "$AMB": {
       "name": "The amber road south",

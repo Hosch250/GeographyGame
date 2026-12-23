@@ -44,12 +44,12 @@
       "today": "St. Louis, Missouri, USA",
       "src": "Ambrose, Undaunted Courage"
     },
-    "YRK": {
-      "name": "York, Clark's enslaved man",
-      "icon": "👤",
-      "blurb": "York, enslaved by Clark, did a full share of the work and voted at Fort Clatsop. Clark refused to free him for years after.",
-      "today": "St. Louis, Missouri, USA",
-      "src": "Moulton, ed., Journals"
+    "BMD": {
+      "name": "The Big Mound",
+      "icon": "⛰️",
+      "blurb": "The largest of the ancient Indian mounds north of town.",
+      "today": "St. Louis, Missouri",
+      "src": "Brackenridge, Views of Louisiana (1814)"
     },
     "STC": {
       "name": "St. Charles",
@@ -72,6 +72,27 @@
       "today": "St. Charles, Missouri, USA",
       "src": "Moulton, ed., Journals"
     },
+    "CAH": {
+      "name": "Cahokia village",
+      "icon": "🏘️",
+      "blurb": "The French village across the Mississippi where Lewis gathered supplies and news.",
+      "today": "Cahokia, Illinois",
+      "src": "Ambrose, Undaunted Courage"
+    },
+    "KAS": {
+      "name": "Kaskaskia",
+      "icon": "🪖",
+      "blurb": "The old French town and army post where Lewis picked soldiers for the Corps.",
+      "today": "Kaskaskia, Illinois",
+      "src": "Ambrose, Undaunted Courage"
+    },
+    "CHT": {
+      "name": "The Chouteau house",
+      "icon": "🏠",
+      "blurb": "Auguste Chouteau's stone mansion, the grandest house in St. Louis, where Lewis was a guest.",
+      "today": "St. Louis, Missouri",
+      "src": "Ambrose, Undaunted Courage"
+    },
     "FRT": {
       "name": "Building the fort",
       "icon": "🏰",
@@ -87,25 +108,25 @@
       "src": "Moulton, ed., Journals"
     },
     "HDT": {
-      "name": "The Hidatsa",
+      "name": "The Hidatsa villages on the Knife",
       "icon": "🏘️",
-      "blurb": "The Hidatsa villages nearby told the captains about the route west.",
+      "blurb": "The Hidatsa earth-lodge villages up the Knife River, whose people told the captains about the route west.",
       "today": "North Dakota, USA",
       "src": "Moulton, ed., Journals"
     },
     "SAC": {
-      "name": "Sacagawea and Charbonneau",
+      "name": "Hiring interpreters",
       "icon": "👩",
       "blurb": "They hired the trader Charbonneau and his young Shoshone wife Sacagawea as interpreters.",
       "today": "North Dakota, USA",
       "src": "Moulton, ed., Journals"
     },
-    "BAP": {
-      "name": "Jean Baptiste is born",
-      "icon": "👶",
-      "blurb": "Sacagawea gave birth to Jean Baptiste on 11 February 1805, and carried him across the continent.",
-      "today": "North Dakota, USA",
-      "src": "Moulton, ed., Journals"
+    "CRN": {
+      "name": "Trading corn with the Mandan",
+      "icon": "🌽",
+      "blurb": "The Mandan grew corn and traded it for the blacksmiths' work.",
+      "today": "Washburn, North Dakota",
+      "src": "Lewis and Clark Journals, 1804–05"
     },
     "BUF": {
       "name": "The buffalo hunt",
@@ -114,12 +135,12 @@
       "today": "North Dakota, USA",
       "src": "Moulton, ed., Journals"
     },
-    "CLD": {
-      "name": "Forty below",
-      "icon": "🥶",
-      "blurb": "Clark recorded 40 below zero in December.",
-      "today": "North Dakota, USA",
-      "src": "Moulton, ed., Journals"
+    "HNT": {
+      "name": "Hunting elk downriver",
+      "icon": "🦌",
+      "blurb": "Clark led a hunting party down the frozen river for meat.",
+      "today": "Washburn, North Dakota",
+      "src": "Clark, Journals, February 1805"
     },
     "BLK": {
       "name": "The blacksmith's trade",
@@ -129,9 +150,9 @@
       "src": "Moulton, ed., Journals"
     },
     "KBR": {
-      "name": "Sending the keelboat home",
+      "name": "The keelboat landing",
       "icon": "⛵",
-      "blurb": "In April 1805 the keelboat went back with specimens for Jefferson, including a live prairie dog.",
+      "blurb": "The landing below the fort where the keelboat was loaded with specimens for Jefferson.",
       "today": "North Dakota, USA",
       "src": "Moulton, ed., Journals"
     },
@@ -142,6 +163,27 @@
       "today": "North Dakota, USA",
       "src": "Moulton, ed., Journals"
     },
+    "SHK": {
+      "name": "A Mandan chief's lodge",
+      "icon": "🛖",
+      "blurb": "The earth lodge of Sheheke, called Big White, a Mandan chief and friend to the Corps.",
+      "today": "Washburn, North Dakota",
+      "src": "Lewis and Clark Journals, 1804–05"
+    },
+    "AUR": {
+      "name": "Northern lights",
+      "icon": "🌌",
+      "blurb": "The guard woke Clark to see the aurora flaring over the fort.",
+      "today": "Washburn, North Dakota",
+      "src": "Clark, Journals, 5 November 1804"
+    },
+    "BDN": {
+      "name": "The buffalo dance",
+      "icon": "🦬",
+      "blurb": "A Mandan ceremony to call the herds near, which some of the men were invited to join.",
+      "today": "Washburn, North Dakota",
+      "src": "Clark, Journals, 5 January 1805"
+    },
     "CAM": {
       "name": "Camp Fortunate",
       "icon": "⛺",
@@ -150,9 +192,9 @@
       "src": "Moulton, ed., Journals"
     },
     "CMW": {
-      "name": "Cameahwait, Sacagawea's brother",
+      "name": "The Shoshone camp",
       "icon": "🤝",
-      "blurb": "The Shoshone chief Cameahwait turned out to be Sacagawea's brother.",
+      "blurb": "The Shoshone camp of Cameahwait, who turned out to be Sacagawea's brother.",
       "today": "Montana, USA",
       "src": "Moulton, ed., Journals"
     },
@@ -212,24 +254,45 @@
       "today": "Idaho, USA",
       "src": "Moulton, ed., Journals"
     },
+    "TOB": {
+      "name": "Hiring a mountain guide",
+      "icon": "🧭",
+      "blurb": "They hired Old Toby, a Shoshone guide who knew the trail north over the Bitterroots.",
+      "today": "Lemhi Valley, Idaho",
+      "src": "Lewis and Clark Journals, August 1805"
+    },
+    "ROS": {
+      "name": "Ross's Hole",
+      "icon": "🐎",
+      "blurb": "A mountain valley where they met a large Salish camp and traded for more horses.",
+      "today": "Sula, Montana",
+      "src": "Clark, Journals, 4 September 1805"
+    },
+    "WEI": {
+      "name": "The Nez Perce at Weippe Prairie",
+      "icon": "🐟",
+      "blurb": "Out of the mountains, the Nez Perce fed them camas roots and salmon and kept their horses.",
+      "today": "Weippe, Idaho",
+      "src": "Clark, Journals, 20 September 1805"
+    },
     "OCN": {
-      "name": "\"Ocian in view! O! the joy\"",
+      "name": "Station Camp",
       "icon": "🌊",
-      "blurb": "Clark wrote this on 7 November 1805, seeing the Columbia's wide estuary.",
+      "blurb": "The camp on the Columbia estuary where Clark wrote \"Ocian in view! O! the joy\".",
       "today": "Columbia estuary, Washington, USA",
       "src": "Moulton, ed., Journals"
     },
-    "VTE": {
-      "name": "The vote on where to winter",
-      "icon": "🗳️",
-      "blurb": "Everyone voted on where to winter, including York and Sacagawea.",
-      "today": "Washington, USA",
-      "src": "Moulton, ed., Journals"
+    "NET": {
+      "name": "The Netul river",
+      "icon": "🌲",
+      "blurb": "The river where they built Fort Clatsop, today the Lewis and Clark River.",
+      "today": "Astoria, Oregon",
+      "src": "Lewis and Clark Journals, December 1805"
     },
     "CLT": {
-      "name": "The Clatsop",
+      "name": "The Clatsop village",
       "icon": "🏘️",
-      "blurb": "The Clatsop people, neighbours of the winter fort.",
+      "blurb": "The village of the Clatsop, neighbours of the winter fort, who traded food and hats.",
       "today": "Oregon, USA",
       "src": "Moulton, ed., Journals"
     },
@@ -254,12 +317,12 @@
       "today": "Oregon, USA",
       "src": "Moulton, ed., Journals"
     },
-    "RAN": {
-      "name": "Rain",
-      "icon": "🌧️",
-      "blurb": "It rained on all but twelve days of the winter.",
-      "today": "Oregon, USA",
-      "src": "Moulton, ed., Journals"
+    "MCS": {
+      "name": "Sewing moccasins",
+      "icon": "🥿",
+      "blurb": "The men made 338 pairs of elk-hide moccasins over the winter.",
+      "today": "Astoria, Oregon",
+      "src": "Lewis and Clark Journals, March 1806"
     },
     "MAP": {
       "name": "Clark's map",
@@ -281,6 +344,27 @@
       "blurb": "The headland at the river's mouth.",
       "today": "Ilwaco, Washington, USA",
       "src": "Moulton, ed., Journals"
+    },
+    "TIL": {
+      "name": "Tillamook Head",
+      "icon": "⛰️",
+      "blurb": "Clark climbed the headland for a view he called the grandest he had ever seen.",
+      "today": "Tillamook Head, Oregon",
+      "src": "Clark, Journals, January 1806"
+    },
+    "YNG": {
+      "name": "Young's Bay",
+      "icon": "🌲",
+      "blurb": "The bay where Fort Clatsop stood, with elk in the woods around.",
+      "today": "Astoria, Oregon",
+      "src": "Lewis and Clark Journals, December 1805"
+    },
+    "BLB": {
+      "name": "Trading blue beads",
+      "icon": "📿",
+      "blurb": "The Chinook and Clatsop prized blue beads above all else in trade.",
+      "today": "Astoria, Oregon",
+      "src": "Lewis, Journals, January 1806"
     },
     "$UPM": {
       "name": "Up the Missouri",

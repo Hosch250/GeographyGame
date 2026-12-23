@@ -23,12 +23,12 @@
       "today": "Xi'an, China",
       "src": "Xiong, Sui-Tang Chang'an"
     },
-    "BAN": {
-      "name": "The ban on leaving",
-      "icon": "🚫",
-      "blurb": "The new Tang dynasty forbade travel abroad. Xuanzang's request was refused, so he left in secret.",
+    "KMP": {
+      "name": "The Kunming pool",
+      "icon": "🌊",
+      "blurb": "The old Han lake west of the city.",
       "today": "Xi'an, China",
-      "src": "Huili, Life of Xuanzang"
+      "src": "Xiong, Sui-Tang Chang'an"
     },
     "SUT": {
       "name": "Studying the sutras",
@@ -37,12 +37,12 @@
       "today": "Xi'an, China",
       "src": "Huili, Life of Xuanzang"
     },
-    "DRM": {
-      "name": "Xuanzang's dream of Mount Sumeru",
-      "icon": "⛰️",
-      "blurb": "He dreamt of crossing a great sea on stone lotus flowers to the world mountain, Sumeru.",
+    "DJS": {
+      "name": "The Dajue monastery",
+      "icon": "🛕",
+      "blurb": "The monastery where Xuanzang lodged and studied in Chang'an.",
       "today": "Xi'an, China",
-      "src": "Huili, Life of Xuanzang"
+      "src": "Huili, Biography of Xuanzang"
     },
     "PGD": {
       "name": "The Great Wild Goose Pagoda site",
@@ -72,10 +72,31 @@
       "today": "Wuwei, China",
       "src": "Huili, Life of Xuanzang"
     },
+    "QJP": {
+      "name": "The Qujiang pool",
+      "icon": "🌸",
+      "blurb": "A park lake in the city's southeast corner, loved for spring outings.",
+      "today": "Xi'an, China",
+      "src": "Xiong, Sui-Tang Chang'an"
+    },
+    "LZO": {
+      "name": "Liangzhou",
+      "icon": "🐫",
+      "blurb": "The busy frontier town where traders from the west gathered.",
+      "today": "Wuwei, China",
+      "src": "Huili, Biography of Xuanzang"
+    },
+    "HOR": {
+      "name": "Buying an old red horse",
+      "icon": "🐎",
+      "blurb": "An old man swapped him a thin red horse that had crossed the desert fifteen times and knew the way.",
+      "today": "Guazhou, China",
+      "src": "Huili, Biography of Xuanzang"
+    },
     "KNG": {
-      "name": "King Qu Wentai",
+      "name": "The king's palace",
       "icon": "👑",
-      "blurb": "King Qu Wentai of Gaochang, a devout Buddhist, wanted Xuanzang to stay as his teacher.",
+      "blurb": "The palace of King Qu Wentai of Gaochang, a devout Buddhist who wanted Xuanzang to stay as his teacher.",
       "today": "Gaochang ruins, Turpan, China",
       "src": "Huili, Life of Xuanzang"
     },
@@ -86,19 +107,19 @@
       "today": "Gaochang ruins, Turpan, China",
       "src": "Huili, Life of Xuanzang"
     },
-    "HNG": {
-      "name": "A hunger strike to leave",
-      "icon": "🍚",
-      "blurb": "When the king would not let him go, Xuanzang refused food for three days until he relented.",
-      "today": "Gaochang ruins, Turpan, China",
-      "src": "Huili, Life of Xuanzang"
+    "AST": {
+      "name": "The Astana tombs",
+      "icon": "⚱️",
+      "blurb": "The cemetery of Gaochang's people outside the walls.",
+      "today": "Turpan, China",
+      "src": "Stein, Innermost Asia"
     },
-    "GFT": {
-      "name": "Gifts for the journey",
-      "icon": "🎁",
-      "blurb": "The king gave him gold, silk, horses, servants and letters to 24 kings on the road.",
-      "today": "Gaochang ruins, Turpan, China",
-      "src": "Huili, Life of Xuanzang"
+    "TYQ": {
+      "name": "The Toyuq caves",
+      "icon": "🛕",
+      "blurb": "Buddhist cave temples in a gorge of the Flaming Mountains.",
+      "today": "Turpan, China",
+      "src": "Stein, Innermost Asia"
     },
     "BZK": {
       "name": "The Bezeklik caves",
@@ -143,8 +164,29 @@
       "today": "Kuqa, China",
       "src": "Records of the Western Regions, book 1"
     },
+    "BEA": {
+      "name": "The five beacon towers",
+      "icon": "🔥",
+      "blurb": "Past the Yumen pass he crept by the watchtowers at night, and an arrow nearly hit him at the first.",
+      "today": "Gansu, China",
+      "src": "Huili, Biography of Xuanzang"
+    },
+    "GCW": {
+      "name": "The walls of Gaochang",
+      "icon": "🧱",
+      "blurb": "The Qu kingdom's capital of rammed earth, whose ruins still stand east of Turpan.",
+      "today": "Turpan, China",
+      "src": "Huili, Biography of Xuanzang"
+    },
+    "JHE": {
+      "name": "Jiaohe",
+      "icon": "🏚️",
+      "blurb": "A walled town on a river island near Turpan, carved out of the earth.",
+      "today": "Turpan, China",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
+    },
     "KHG": {
-      "name": "The Western Turkic khagan",
+      "name": "The khagan's tent camp",
       "icon": "👑",
       "blurb": "The khagan of the Western Turks received him in a tent of gold brocade near Lake Issyk Kul and gave him safe conduct.",
       "today": "Near Tokmok, Kyrgyzstan",
@@ -213,8 +255,29 @@
       "today": "Balkh, Afghanistan",
       "src": "Records of the Western Regions, book 1"
     },
+    "CHC": {
+      "name": "Chach",
+      "icon": "🏙️",
+      "blurb": "The oasis kingdom he passed through on the way to Samarkand.",
+      "today": "Tashkent, Uzbekistan",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
+    },
+    "ISK": {
+      "name": "The warm lake",
+      "icon": "🌊",
+      "blurb": "A great lake that never freezes, which he called the Hot Sea.",
+      "today": "Issyk-Kul, Kyrgyzstan",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
+    },
+    "BAM": {
+      "name": "The Bamiyan Buddhas",
+      "icon": "🗿",
+      "blurb": "Two giant standing Buddhas cut into the cliff, gleaming with gold, he wrote.",
+      "today": "Bamyan, Afghanistan",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
+    },
     "SLB": {
-      "name": "Studying with Shilabhadra",
+      "name": "Studying with the abbot",
       "icon": "🙏",
       "blurb": "The aged abbot Shilabhadra, who had waited, he said, for a monk from China, taught him for years.",
       "today": "Nalanda, India",
@@ -282,6 +345,27 @@
       "blurb": "Harsha's capital.",
       "today": "Kannauj, India",
       "src": "Records of the Western Regions, book 5"
+    },
+    "VSL": {
+      "name": "Vaishali",
+      "icon": "🛕",
+      "blurb": "The ruined city where the Buddha often taught, already deserted when Xuanzang came.",
+      "today": "Bihar, India",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
+    },
+    "PRY": {
+      "name": "Prayag",
+      "icon": "🌊",
+      "blurb": "Where the Ganges meets the Yamuna, a great place of pilgrimage.",
+      "today": "Prayagraj, India",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
+    },
+    "SRN": {
+      "name": "Sarnath",
+      "icon": "🦌",
+      "blurb": "The deer park where the Buddha first preached; he counted 1,500 monks there.",
+      "today": "Sarnath, India",
+      "src": "Xuanzang, Great Tang Records on the Western Regions"
     },
     "$GBI": {
       "name": "Across the Gobi alone",

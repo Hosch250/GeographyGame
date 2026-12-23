@@ -23,12 +23,12 @@
       "today": "Rio de Janeiro, Brazil",
       "src": "Darwin, Journal of Researches, ch. 2"
     },
-    "SLV": {
-      "name": "Darwin sees slavery",
-      "icon": "⛓️",
-      "blurb": "Darwin was horrified by slavery in Brazil and quarrelled with FitzRoy about it.",
-      "today": "Brazil",
-      "src": "Darwin, Journal of Researches, ch. 21"
+    "GLR": {
+      "name": "The Glória hill church",
+      "icon": "⛪",
+      "blurb": "The white church of Nossa Senhora da Glória on its hill above the bay, built in the 1730s.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Graham, Journal of a Voyage to Brazil (1824)"
     },
     "BTF": {
       "name": "Botafogo cottage",
@@ -71,6 +71,27 @@
       "blurb": "The Beagle's anchorage.",
       "today": "Rio de Janeiro, Brazil",
       "src": "FitzRoy, Narrative"
+    },
+    "BAH": {
+      "name": "First forest at Bahia",
+      "icon": "🌴",
+      "blurb": "At Bahia Darwin first walked in a tropical forest: 'delight itself is a weak term'.",
+      "today": "Salvador, Brazil",
+      "src": "Darwin, Beagle Diary, 28 February 1832"
+    },
+    "FLY": {
+      "name": "Fireflies at dusk",
+      "icon": "✨",
+      "blurb": "Darwin studied the fireflies that lit the Botafogo hedges at night.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Darwin, Voyage of the Beagle, ch. 2"
+    },
+    "AQD": {
+      "name": "The Carioca aqueduct",
+      "icon": "🌉",
+      "blurb": "The colonial aqueduct whose double arches carried water into the city.",
+      "today": "Rio de Janeiro, Brazil",
+      "src": "Graham, Journal of a Voyage to Brazil (1824)"
     },
     "FGN": {
       "name": "Returning Jemmy Button",
@@ -142,6 +163,27 @@
       "today": "Strait of Magellan, Chile",
       "src": "Darwin, Journal of Researches, ch. 11"
     },
+    "PFM": {
+      "name": "Port Famine",
+      "icon": "⚓",
+      "blurb": "The ruined Spanish settlement on the strait where the Beagle anchored and Darwin climbed Mount Tarn.",
+      "today": "Puerto del Hambre, Chile",
+      "src": "Darwin, Voyage of the Beagle, ch. 11"
+    },
+    "SAR": {
+      "name": "Mount Sarmiento",
+      "icon": "🏔️",
+      "blurb": "An ice-covered peak rising from the Magellan channels, which Darwin admired from Port Famine.",
+      "today": "Tierra del Fuego, Chile",
+      "src": "Darwin, Voyage of the Beagle, ch. 11"
+    },
+    "MDR": {
+      "name": "Mount Darwin",
+      "icon": "🏔️",
+      "blurb": "FitzRoy named the highest peak in sight for Darwin on his 25th birthday, in February 1834.",
+      "today": "Cordillera Darwin, Chile",
+      "src": "FitzRoy, Narrative, vol. 2"
+    },
     "HLS": {
       "name": "The hills of the port",
       "icon": "🏘️",
@@ -177,12 +219,12 @@
       "today": "Chile",
       "src": "Darwin, Journal of Researches, ch. 16"
     },
-    "QKE": {
-      "name": "The Concepción earthquake",
-      "icon": "🌋",
-      "blurb": "On 20 February 1835 an earthquake levelled Concepción. Darwin saw the coast had been raised.",
-      "today": "Concepción, Chile",
-      "src": "Darwin, Journal of Researches, ch. 14"
+    "VAL": {
+      "name": "The forests of Valdivia",
+      "icon": "🌲",
+      "blurb": "Darwin rode through the dense forests south of Valdivia in February 1835.",
+      "today": "Valdivia, Chile",
+      "src": "Darwin, Voyage of the Beagle, ch. 14"
     },
     "CHL": {
       "name": "Chiloé",
@@ -211,6 +253,27 @@
       "blurb": "The road north to Lima's port.",
       "today": "Callao, Peru",
       "src": "Darwin, Journal of Researches, ch. 16"
+    },
+    "YAQ": {
+      "name": "The gold mines of Yaquil",
+      "icon": "⛏️",
+      "blurb": "Darwin watched miners carry 200-pound loads of ore up from the shafts on their backs.",
+      "today": "Nancagua, Chile",
+      "src": "Darwin, Voyage of the Beagle, ch. 13"
+    },
+    "PTR": {
+      "name": "Fossil trees on the Uspallata pass",
+      "icon": "🌲",
+      "blurb": "He found petrified trees still standing, once on a seashore, now 7,000 feet up.",
+      "today": "Mendoza, Argentina",
+      "src": "Darwin, Voyage of the Beagle, ch. 15"
+    },
+    "SLU": {
+      "name": "Cerro Santa Lucía",
+      "icon": "⛰️",
+      "blurb": "A rocky hill in the middle of Santiago that Darwin climbed for the view of the Andes.",
+      "today": "Santiago, Chile",
+      "src": "Darwin, Voyage of the Beagle, ch. 13"
     },
     "TRT": {
       "name": "Giant tortoises",
@@ -254,12 +317,12 @@
       "today": "Floreana, Galápagos, Ecuador",
       "src": "Darwin, Journal of Researches, ch. 17"
     },
-    "LAW": {
-      "name": "Governor Lawson's tortoises",
-      "icon": "🐢",
-      "blurb": "The vice-governor said he could tell which island a tortoise came from by its shell.",
-      "today": "Floreana, Galápagos, Ecuador",
-      "src": "Darwin, Journal of Researches, ch. 17"
+    "SLK": {
+      "name": "The salt lake crater",
+      "icon": "🧂",
+      "blurb": "A crater on James Island with a shallow lake of crystal salt.",
+      "today": "Santiago Island, Galápagos",
+      "src": "Darwin, Voyage of the Beagle, ch. 17"
     },
     "BCH": {
       "name": "Black lava beaches",
@@ -281,6 +344,27 @@
       "blurb": "He camped here for a week.",
       "today": "Santiago, Galápagos, Ecuador",
       "src": "Darwin, Journal of Researches, ch. 17"
+    },
+    "LIG": {
+      "name": "Land iguana burrows",
+      "icon": "🦎",
+      "blurb": "James Island was so riddled with land iguana burrows that Darwin could hardly find a place for his tent.",
+      "today": "Santiago Island, Ecuador",
+      "src": "Darwin, Voyage of the Beagle, ch. 17"
+    },
+    "RID": {
+      "name": "Riding a tortoise",
+      "icon": "🐢",
+      "blurb": "Darwin climbed on the backs of giant tortoises and found them hard to keep his balance on.",
+      "today": "Galápagos, Ecuador",
+      "src": "Darwin, Voyage of the Beagle, ch. 17"
+    },
+    "FLO": {
+      "name": "The Charles Island settlement",
+      "icon": "🏘️",
+      "blurb": "Two or three hundred people, mostly exiles from Ecuador, farmed the island's damp highlands.",
+      "today": "Floreana Island, Ecuador",
+      "src": "Darwin, Voyage of the Beagle, ch. 17"
     },
     "$PTG": {
       "name": "Down the Patagonian coast",

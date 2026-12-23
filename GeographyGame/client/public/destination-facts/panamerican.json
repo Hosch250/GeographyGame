@@ -92,6 +92,42 @@
         -149.89
       ]
     },
+    "EAR": {
+      "name": "Earthquake Park",
+      "icon": "🌋",
+      "blurb": "A park on land that slid into the inlet during the 1964 quake, the second-strongest ever recorded.",
+      "at": [
+        61.195,
+        -149.975
+      ]
+    },
+    "FLA": {
+      "name": "Flattop Mountain",
+      "icon": "⛰️",
+      "blurb": "Alaska's most climbed peak, a short steep hike above the city with views to Denali.",
+      "at": [
+        61.095,
+        -149.683
+      ]
+    },
+    "LAK": {
+      "name": "Lake Hood floatplane base",
+      "icon": "🛩️",
+      "blurb": "The world's busiest seaplane base, a lake crowded with floatplanes.",
+      "at": [
+        61.18,
+        -149.96
+      ]
+    },
+    "POR": {
+      "name": "Portage Glacier",
+      "icon": "🧊",
+      "blurb": "A glacier at the head of a lake, reached by boat past floating icebergs.",
+      "at": [
+        60.786,
+        -148.843
+      ]
+    },
     "ZOC": {
       "name": "Zócalo",
       "icon": "📍",
@@ -180,6 +216,51 @@
       "at": [
         19.428,
         -99.106
+      ]
+    },
+    "CAT": {
+      "name": "Metropolitan Cathedral",
+      "icon": "⛪",
+      "blurb": "The largest cathedral in the Americas, built over almost 250 years on the ruins of the Aztec sacred precinct.",
+      "at": [
+        19.4345,
+        -99.1331
+      ]
+    },
+    "PNA": {
+      "name": "National Palace murals",
+      "icon": "🖼️",
+      "blurb": "The seat of Mexico's government, whose staircase is covered in Diego Rivera's murals of Mexican history.",
+      "at": [
+        19.4323,
+        -99.131
+      ]
+    },
+    "BEL": {
+      "name": "Palacio de Bellas Artes",
+      "icon": "🎭",
+      "blurb": "A marble Art Nouveau palace with an Art Deco interior and murals by Rivera and Siqueiros, home to the Ballet Folklórico.",
+      "at": [
+        19.4352,
+        -99.1412
+      ]
+    },
+    "COY": {
+      "name": "Coyoacán market and plaza",
+      "icon": "🌮",
+      "blurb": "A colonial village with a lively plaza, churros and a market.",
+      "at": [
+        19.35,
+        -99.162
+      ]
+    },
+    "GUA": {
+      "name": "Basilica of Our Lady of Guadalupe",
+      "icon": "⛪",
+      "blurb": "The most visited Catholic shrine in the world, home to the image of the Virgin of Guadalupe.",
+      "at": [
+        19.4848,
+        -99.1172
       ]
     },
     "CAN": {
@@ -272,6 +353,42 @@
         -79.55
       ]
     },
+    "PVJ": {
+      "name": "Panamá Viejo ruins",
+      "icon": "🏚️",
+      "blurb": "Ruins of the first city.",
+      "at": [
+        9.007,
+        -79.485
+      ]
+    },
+    "CAU": {
+      "name": "Amador Causeway by bike",
+      "icon": "🚲",
+      "blurb": "A causeway of islands.",
+      "at": [
+        8.915,
+        -79.53
+      ]
+    },
+    "FIS": {
+      "name": "Mercado de Mariscos ceviche",
+      "icon": "🐟",
+      "blurb": "Ceviche stalls.",
+      "at": [
+        8.958,
+        -79.537
+      ]
+    },
+    "GAT": {
+      "name": "Gatún Lake boat and monkeys",
+      "icon": "🐒",
+      "blurb": "Monkey islands.",
+      "at": [
+        9.15,
+        -79.85
+      ]
+    },
     "END": {
       "name": "End of the World Train",
       "icon": "🚂",
@@ -362,6 +479,33 @@
         -68.3
       ]
     },
+    "MFM": {
+      "name": "Museo del Fin del Mundo",
+      "icon": "🏛️",
+      "blurb": "Local history.",
+      "at": [
+        -54.807,
+        -68.305
+      ]
+    },
+    "LES": {
+      "name": "Les Éclaireurs Lighthouse",
+      "icon": "🗼",
+      "blurb": "Lighthouse.",
+      "at": [
+        -54.87,
+        -68.09
+      ]
+    },
+    "LAP": {
+      "name": "Lapataia Bay",
+      "icon": "🏞️",
+      "blurb": "A bay.",
+      "at": [
+        -54.85,
+        -68.57
+      ]
+    },
     "$ALC": {
       "name": "Alaska Highway",
       "icon": "🚗",
@@ -396,6 +540,21 @@
       "name": "Flight via Bogotá and Buenos Aires",
       "icon": "✈️",
       "blurb": "Flights via Bogotá and Buenos Aires."
+    },
+    "$SEA": {
+      "name": "Flight via Seattle",
+      "icon": "✈️",
+      "blurb": "Down the Pacific coast through Seattle to Mexico City, about ten hours in the air."
+    },
+    "$COP": {
+      "name": "Copa flight to Panama",
+      "icon": "✈️",
+      "blurb": "A direct flight of about four hours from Mexico City to Copa's hub at Tocumen."
+    },
+    "$SCL": {
+      "name": "Flight via Santiago and Punta Arenas",
+      "icon": "✈️",
+      "blurb": "South down the Andes to Santiago, on to Punta Arenas, and across the Strait of Magellan to Ushuaia."
     }
   }
 }

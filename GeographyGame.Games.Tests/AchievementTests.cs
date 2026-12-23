@@ -287,7 +287,7 @@ public class AchievementTests
         // a backtracking search over the slots, as the route check doesn't count copies ahead
         var route = new Tile?[deck.RouteLength];
         var left = pool.Where(t => !deck.IsWeather(t)).GroupBy(t => t.ISO).ToDictionary(g => g.Key, g => g.Count());
-        var kinds = pool.Where(t => !deck.IsWeather(t)).Distinct().OrderByDescending(prefer).ToList();
+        var kinds = pool.Where(t => !deck.IsWeather(t)).Distinct().OrderByDescending(prefer).ThenBy(t => t.ISO, StringComparer.Ordinal).ToList();
         bool Fill(int i)
         {
             if (i == route.Length)
@@ -409,7 +409,7 @@ public class AchievementTests
     [Fact]
     public void EveryDebatedRouteCanBeWonWithThreeOfThem()
     {
-        Assert.Equal(["alexander", "hannibal", "tenthousand"], AchievementBook.Debated.Keys.Order());
+        Assert.Equal(["alexander", "hannibal", "norse1000", "tenthousand"], AchievementBook.Debated.Keys.Order());
         Assert.All(AchievementBook.Debated, entry =>
         {
             var game = WonRoute(GrandTour.ForThen(entry.Key)!.TileSet!.Value, t => entry.Value.Contains(t.ISO));

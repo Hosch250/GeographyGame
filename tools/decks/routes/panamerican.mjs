@@ -9,7 +9,7 @@ export const meta = {
   countries: ['USA', 'MEX', 'PAN', 'ARG'],
   tileSet: 'PanAmerican',
   region: 0,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.77); a game averages 44 rounds and 29.7 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.80); a game averages 37 rounds and 22.8 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const legs = [
@@ -25,6 +25,10 @@ export const legs = [
       ['KEN', 'Kenai Fjords', 1, 2],
       ['ANC', 'Anchorage Airport', 0.5, 2, null, true],
       ['ANS', 'Anchorage depot', 0.5, 2, null, true],
+      ['EAR', 'Earthquake Park', 0.5, 1],
+      ['FLA', 'Flattop Mountain', 0.5, 1],
+      ['LAK', 'Lake Hood floatplane base', 0.5, 1],
+      ['POR', 'Portage Glacier', 0.5, 1],
     ],
   },
   {
@@ -39,6 +43,11 @@ export const legs = [
       ['TAC', 'Tacos al pastor', 0.5, 2],
       ['MEX', 'Benito Juárez Airport', 0.5, 2, null, true],
       ['TAN', 'TAPO bus terminal', 0.5, 2, null, true],
+      ['CAT', 'Metropolitan Cathedral', 0.5, 1],
+      ['PNA', 'National Palace murals', 0.5, 1],
+      ['BEL', 'Palacio de Bellas Artes', 0.5, 1],
+      ['COY', 'Coyoacán market and plaza', 0.5, 1],
+      ['GUA', 'Basilica of Our Lady of Guadalupe', 0.5, 1],
     ],
   },
   {
@@ -53,6 +62,10 @@ export const legs = [
       ['GAM', 'Gamboa rainforest', 1, 2],
       ['PTY', 'Tocumen Airport', 0.5, 2, null, true],
       ['ABR', 'Albrook terminal', 0.5, 2, null, true],
+      ['PVJ', 'Panamá Viejo ruins', 0.5, 1],
+      ['CAU', 'Amador Causeway by bike', 0.5, 1],
+      ['FIS', 'Mercado de Mariscos ceviche', 0.5, 1],
+      ['GAT', 'Gatún Lake boat and monkeys', 0.5, 1],
     ],
   },
   {
@@ -67,6 +80,9 @@ export const legs = [
       ['KCD', 'King crab dinner', 0.5, 2, 'pm'],
       ['USH', 'Ushuaia Airport', 0.5, 2, null, true],
       ['USP', 'Ushuaia port', 0.5, 2, null, true],
+      ['MFM', 'Museo del Fin del Mundo', 0.5, 1],
+      ['LES', 'Les Éclaireurs Lighthouse', 0.5, 1],
+      ['LAP', 'Lapataia Bay', 0.5, 1],
     ],
   },
 ];
@@ -79,6 +95,9 @@ export const travel = [
   ['$RUT', 'Ruta 40 through Patagonia', 'ABR', 'USP', 2],
   ['$FLY', 'Flight via Houston', 'ANC', 'MEX', 2],
   ['$BOG', 'Flight via Bogotá and Buenos Aires', 'PTY', 'USH', 2],
+  ['$SEA', 'Flight via Seattle', 'ANC', 'MEX', 1],
+  ['$COP', 'Copa flight to Panama', 'MEX', 'PTY', 1],
+  ['$SCL', 'Flight via Santiago and Punta Arenas', 'PTY', 'USH', 1],
 ];
 
 // days count the travel days: Anchorage and Alaska 1-2, travel, Mexico City 4-6, travel, Panama City 8-10, travel, Ushuaia 12-13
@@ -96,15 +115,19 @@ export const icons = {
   END: '🚂', TDF: '🗺️', BEA: '⛴️', MAR: '🧊', PRI: '🏛️', PEN: '🐾', LAG: '💧', KCD: '🍽️', USH: '✈️', USP: '⚓',
   $ALC: '🚗', $BCC: '🚆', $CEN: '⛴️', $DAR: '⛴️', $RUT: '🚆', $FLY: '✈️', $BOG: '✈️', '~SNO': '🌨️', '~HUR': '🌀',
   '~RAI': '🌧️', '~WND': '🌬️',
+  EAR: '🌋', FLA: '⛰️', LAK: '🛩️', POR: '🧊', CAT: '⛪', PNA: '🖼️', BEL: '🎭', COY: '🌮', GUA: '⛪', PVJ: '🏚️',
+  CAU: '🚲', FIS: '🐟', GAT: '🐒', MFM: '🏛️', LES: '🗼', LAP: '🏞️', $SEA: '✈️', $COP: '✈️', $SCL: '✈️',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'ABR': 2, 'TAN': 2, 'ANS': 2, 'USP': 2, 'ANC': 2, 'MEX': 2, 'PTY': 2, 'USH': 2, 'AHL': 2, 'ALN': 2,
-  'ANM': 2, 'ANT': 2, 'BEA': 2, 'BIO': 2, 'CAN': 2, 'CAS': 2, 'CIN': 2, 'COA': 2, 'DEN': 2, 'END': 2,
-  'FRI': 2, 'GAM': 2, 'GLA': 2, 'KCD': 2, 'KEN': 2, 'LAG': 2, 'LUC': 2, 'MAR': 2, 'MAT': 2, 'MET': 2,
-  'PEN': 2, 'PRI': 2, 'SBL': 2, 'TAC': 2, 'TDF': 2, 'TEM': 2, 'TEO': 2, 'TUR': 2, 'XOC': 2, 'ZOC': 2,
-  '$ALC': 2, '$BCC': 2, '$BOG': 2, '$CEN': 2, '$DAR': 2, '$FLY': 2, '$RUT': 2,
+  '$ALC': 2, '$BCC': 2, '$BOG': 2, '$CEN': 2, '$COP': 1, '$DAR': 2, '$FLY': 2, '$RUT': 2, '$SCL': 1, '$SEA': 1,
+  'MEX': 2, 'TAN': 2, 'ABR': 2, 'PTY': 2, 'ANC': 2, 'ANS': 2, 'USH': 2, 'USP': 2, 'ANT': 2, 'BEL': 1,
+  'CAT': 1, 'COY': 1, 'FRI': 2, 'GUA': 1, 'LUC': 2, 'PNA': 1, 'TAC': 2, 'TEM': 2, 'TEO': 1, 'XOC': 1,
+  'ZOC': 1, 'AHL': 1, 'ALN': 1, 'ANM': 1, 'BIO': 1, 'CAN': 1, 'CAS': 1, 'CAU': 1, 'CIN': 1, 'COA': 1,
+  'DEN': 1, 'EAR': 1, 'FIS': 1, 'FLA': 1, 'GAM': 1, 'GAT': 1, 'GLA': 1, 'KEN': 1, 'LAK': 1, 'MAT': 1,
+  'MET': 1, 'POR': 1, 'PVJ': 1, 'SBL': 1, 'TUR': 1, 'BEA': 1, 'END': 1, 'KCD': 1, 'LAG': 1, 'LAP': 1,
+  'LES': 1, 'MAR': 1, 'MFM': 1, 'PEN': 1, 'PRI': 1, 'TDF': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

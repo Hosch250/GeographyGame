@@ -16,10 +16,10 @@
       "today": "Naousa, Greece",
       "src": "Plutarch, Alexander 7"
     },
-    "BUC": {
-      "name": "Taming Bucephalus",
+    "STB": {
+      "name": "Buying a Thessalian horse",
       "icon": "🐎",
-      "blurb": "As a boy Alexander tamed a horse no one could ride, by turning it to face the sun so it could not see its shadow.",
+      "blurb": "The royal stables at Pella were full of Thessalian horses, the best in Greece; Bucephalus was bought from a Thessalian dealer.",
       "today": "Pella, Greece",
       "src": "Plutarch, Alexander 6"
     },
@@ -39,7 +39,7 @@
       "debated": "Whether Tomb II at Vergina is Philip's is still argued."
     },
     "SAR": {
-      "name": "The sarissa phalanx",
+      "name": "Drilling with the sarissa phalanx",
       "icon": "🛡️",
       "blurb": "Pikemen with 5-metre spears formed the core of the army.",
       "today": "Macedonia, Greece",
@@ -52,12 +52,12 @@
       "today": "Pella, Greece",
       "src": "Plutarch, Alexander 9"
     },
-    "ANT": {
-      "name": "Antipater left as regent",
-      "icon": "👑",
-      "blurb": "Antipater was left to hold Macedonia and Greece.",
+    "LDS": {
+      "name": "The harbour on Lake Loudias",
+      "icon": "⛵",
+      "blurb": "Pella stood on a lake joined to the sea by a navigable river.",
       "today": "Pella, Greece",
-      "src": "Arrian, Anabasis 1.11"
+      "src": "Strabo, Geography 7 fr. 20"
     },
     "AMP": {
       "name": "Amphipolis",
@@ -73,16 +73,36 @@
       "today": "Near Eceabat, Turkey",
       "src": "Arrian, Anabasis 1.11"
     },
+    "DIO": {
+      "name": "The sanctuary of Zeus at Dion",
+      "icon": "🏛️",
+      "blurb": "Below Olympus, where Alexander held nine days of games and sacrifices before setting out for Asia.",
+      "today": "Dion, Greece",
+      "src": "Diodorus 17.16"
+    },
+    "AET": {
+      "name": "The theatre at Aegae",
+      "icon": "🎭",
+      "blurb": "The old royal city's theatre, where Philip was struck down in 336 BC.",
+      "today": "Vergina, Greece",
+      "src": "Diodorus 16.92–94"
+    },
+    "ELA": {
+      "name": "Elaeus",
+      "icon": "⛵",
+      "blurb": "At the tip of the Chersonese he sacrificed at the tomb of Protesilaus, first Greek ashore at Troy, before sailing.",
+      "today": "Near Seddülbahir, Turkey",
+      "src": "Arrian, Anabasis 1.11"
+    },
     "MEM": {
-      "name": "Crowned at Memphis",
+      "name": "The temple of Ptah at Memphis",
       "icon": "👑",
-      "blurb": "Egypt surrendered without a fight in 332 BC.",
+      "blurb": "The old temple of Egypt's creator god, where the pharaohs were crowned.",
       "today": "Mit Rahina, Egypt",
-      "src": "Arrian, Anabasis 3.1",
-      "debated": "Only the late Alexander Romance says he was crowned pharaoh."
+      "src": "Arrian, Anabasis 3.1"
     },
     "APS": {
-      "name": "The Apis bull",
+      "name": "Sacrificing to the Apis bull",
       "icon": "🐂",
       "blurb": "Alexander sacrificed to the Apis bull, unlike the Persian Cambyses, said to have killed one.",
       "today": "Mit Rahina, Egypt",
@@ -109,22 +129,23 @@
       "today": "Alexandria, Egypt",
       "src": "Plutarch, Alexander 26"
     },
-    "DST": {
-      "name": "The desert crossing to Siwa",
-      "icon": "🏜️",
-      "blurb": "The march to Siwa ran out of water until rain fell.",
-      "today": "Western Desert, Egypt",
+    "PRT": {
+      "name": "Paraetonium",
+      "icon": "🏖️",
+      "blurb": "The coast town where Alexander turned inland for Siwa.",
+      "today": "Mersa Matruh, Egypt",
       "src": "Arrian, Anabasis 3.3"
     },
-    "CRW": {
-      "name": "Ravens show the way",
-      "icon": "🐦‍⬛",
-      "blurb": "Lost in the sand, the army followed two ravens, says Aristobulus. Ptolemy says two talking snakes.",
-      "today": "Western Desert, Egypt",
-      "src": "Arrian, Anabasis 3.3"
+    "SPR": {
+      "name": "The Spring of the Sun",
+      "icon": "💧",
+      "blurb": "The oracle's spring, said to run warm at night and cold at noon.",
+      "today": "Siwa, Egypt",
+      "src": "Herodotus 4.181",
+      "debated": "Usually taken to be the spring of Ain Juba, Cleopatra's Spring, but that is not certain."
     },
     "GMS": {
-      "name": "Games at Memphis",
+      "name": "Watching the games at Memphis",
       "icon": "🏃",
       "blurb": "Athletic and musical contests at Memphis.",
       "today": "Mit Rahina, Egypt",
@@ -145,20 +166,40 @@
       "src": "Arrian, Anabasis 3.7",
       "debated": "Thapsacus has not been located for certain."
     },
-    "GAU": {
-      "name": "Gaugamela",
-      "icon": "⚔️",
-      "blurb": "On 1 October 331 BC Alexander broke Darius's much larger army.",
-      "today": "Near Mosul, Iraq",
-      "src": "Arrian, Anabasis 3.8–15",
-      "debated": "The battlefield's exact spot is unknown."
+    "MAR": {
+      "name": "Around Lake Mareotis",
+      "icon": "🌊",
+      "blurb": "He sailed down the Nile to Canopus and round Lake Mareotis, where he chose the site of Alexandria.",
+      "today": "Lake Mariout, Egypt",
+      "src": "Arrian, Anabasis 3.1"
     },
-    "ARB": {
-      "name": "Darius flees from Arbela",
-      "icon": "🏇",
-      "blurb": "Darius fled east; Alexander took his treasure and chariot at Arbela.",
-      "today": "Erbil, Iraq",
-      "src": "Arrian, Anabasis 3.15"
+    "NAU": {
+      "name": "Naucratis",
+      "icon": "🏺",
+      "blurb": "The Greek trading town in the Delta, home of Egypt's Greek merchants for 300 years.",
+      "today": "Naukratis, Egypt",
+      "src": "Herodotus 2.178"
+    },
+    "HEL": {
+      "name": "Heliopolis",
+      "icon": "☀️",
+      "blurb": "From Pelusium he marched to Heliopolis and crossed the Nile to Memphis.",
+      "today": "Cairo, Egypt",
+      "src": "Arrian, Anabasis 3.1"
+    },
+    "BRS": {
+      "name": "Borsippa",
+      "icon": "🏛️",
+      "blurb": "Babylon's sister city, with the temple and ziggurat of Nabu.",
+      "today": "Birs Nimrud, Iraq",
+      "src": "Strabo, Geography 16.1.7"
+    },
+    "SPL": {
+      "name": "Nebuchadnezzar's palace",
+      "icon": "👑",
+      "blurb": "The great Southern Palace by the Ishtar Gate, where Alexander lodged.",
+      "today": "Babylon, Iraq",
+      "src": "Koldewey, The Excavations at Babylon"
     },
     "ISH": {
       "name": "The Ishtar Gate",
@@ -190,18 +231,18 @@
       "debated": "No trace has been found; some think they stood at Nineveh."
     },
     "CHL": {
-      "name": "The Chaldean astronomers",
+      "name": "Consulting the Chaldean astronomers",
       "icon": "🌟",
-      "blurb": "Babylon's astronomer-priests. In 323 they warned Alexander not to enter the city.",
+      "blurb": "Babylon's astronomer-priests kept centuries of records of the sky.",
       "today": "Babylon, Iraq",
       "src": "Arrian, Anabasis 7.16"
     },
-    "MZS": {
-      "name": "Mazaeus surrenders the city",
-      "icon": "🤝",
-      "blurb": "The Persian commander Mazaeus handed over Babylon and was made its governor.",
+    "WLS": {
+      "name": "The walls of Babylon",
+      "icon": "🧱",
+      "blurb": "Walls so wide, Herodotus says, that a four-horse chariot could turn on top.",
       "today": "Babylon, Iraq",
-      "src": "Arrian, Anabasis 3.16; Curtius 5.1"
+      "src": "Herodotus 1.178–179"
     },
     "EUP": {
       "name": "The Euphrates",
@@ -217,13 +258,33 @@
       "today": "Iran",
       "src": "Arrian, Anabasis 3.16"
     },
-    "PRG": {
-      "name": "The Persian Gates",
-      "icon": "⛰️",
-      "blurb": "The satrap Ariobarzanes blocked a narrow pass; Alexander turned it by a mountain path.",
-      "today": "Zagros mountains, Iran",
-      "src": "Arrian, Anabasis 3.18",
-      "debated": "Which pass it was is argued; the Tang-e Meyran gorge is the usual choice."
+    "PRW": {
+      "name": "The Processional Way",
+      "icon": "🦁",
+      "blurb": "The walled road of glazed lions leading from the Ishtar Gate to the temples.",
+      "today": "Babylon, Iraq",
+      "src": "Koldewey, The Excavations at Babylon"
+    },
+    "BRG": {
+      "name": "The Euphrates bridge",
+      "icon": "🌉",
+      "blurb": "A bridge of stone piers and timber decking joining the two halves of the city.",
+      "today": "Babylon, Iraq",
+      "src": "Herodotus 1.186"
+    },
+    "TIG": {
+      "name": "The Tigris ford",
+      "icon": "🌊",
+      "blurb": "The army waded the Tigris unopposed, the current so strong that men held hands to cross.",
+      "today": "Near Mosul, Iraq",
+      "src": "Arrian, Anabasis 3.7"
+    },
+    "IST": {
+      "name": "Istakhr",
+      "icon": "🏘️",
+      "blurb": "The Persian town below the terrace of Persepolis.",
+      "today": "Marvdasht, Iran",
+      "src": "Diodorus 17.71"
     },
     "APD": {
       "name": "The Apadana",
@@ -253,13 +314,12 @@
       "today": "Persepolis, Iran",
       "src": "Schmidt, Persepolis"
     },
-    "FIR": {
-      "name": "The burning of the palace",
-      "icon": "🔥",
-      "blurb": "The palace burned in 330 BC.",
+    "BNQ": {
+      "name": "A banquet in the palace",
+      "icon": "🍷",
+      "blurb": "The Macedonians feasted in the palaces of the Persian kings.",
       "today": "Persepolis, Iran",
-      "src": "Arrian, Anabasis 3.18; Plutarch, Alexander 38",
-      "debated": "Arrian calls it revenge for Xerxes burning Athens; Plutarch blames a drunken party urged on by Thaïs."
+      "src": "Diodorus 17.72"
     },
     "PSG": {
       "name": "Cyrus's tomb at Pasargadae",
@@ -288,6 +348,27 @@
       "blurb": "The river past Persepolis.",
       "today": "The Pulvar, Iran",
       "src": "Diodorus 17.69"
+    },
+    "TMB": {
+      "name": "The royal tombs above the terrace",
+      "icon": "⚰️",
+      "blurb": "Rock tombs of later kings cut into the hill behind the palaces.",
+      "today": "Persepolis, Iran",
+      "src": "Schmidt, Persepolis"
+    },
+    "TCH": {
+      "name": "The Tachara",
+      "icon": "🏛️",
+      "blurb": "Darius's small palace of polished dark stone, its doorways carved with the king fighting monsters.",
+      "today": "Persepolis, Iran",
+      "src": "Schmidt, Persepolis"
+    },
+    "ARX": {
+      "name": "The Araxes bridge",
+      "icon": "🌉",
+      "blurb": "He bridged the river before Persepolis with timber from the villages around.",
+      "today": "Kor river, Iran",
+      "src": "Curtius 5.5.3–4"
     },
     "$GRN": {
       "name": "Across Asia Minor by the Granicus",

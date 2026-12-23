@@ -10,7 +10,7 @@
       "src": "Cook, Journals (Beaglehole ed.)"
     },
     "TRN": {
-      "name": "The transit of Venus",
+      "name": "Observing the transit of Venus",
       "icon": "🔭",
       "blurb": "On 3 June 1769 they timed Venus crossing the sun, to measure the distance to the sun.",
       "today": "Mahina, Tahiti, French Polynesia",
@@ -24,18 +24,18 @@
       "src": "Cook, Journals"
     },
     "PRS": {
-      "name": "Purea",
+      "name": "A chief's house at Papara",
       "icon": "👑",
-      "blurb": "A powerful chiefly woman, whom the British took for Tahiti's queen.",
+      "blurb": "The house of Purea, a powerful chiefly woman whom the British took for Tahiti's queen.",
       "today": "Tahiti, French Polynesia",
       "src": "Banks, Endeavour Journal"
     },
-    "TPA": {
-      "name": "Tupaia joins the ship",
-      "icon": "🧭",
-      "blurb": "Tupaia, a navigator-priest from Raiatea, sailed with Cook and drew a chart of over 70 islands.",
+    "TUV": {
+      "name": "Up the Tuauru valley",
+      "icon": "🏞️",
+      "blurb": "Banks followed the river into the mountains to see where the islanders lived.",
       "today": "Tahiti, French Polynesia",
-      "src": "Banks, Endeavour Journal"
+      "src": "Banks, Journal, July 1769"
     },
     "BNK": {
       "name": "Banks collecting plants",
@@ -72,6 +72,27 @@
       "today": "Huahine, French Polynesia",
       "src": "Cook, Journals"
     },
+    "BRF": {
+      "name": "The breadfruit groves",
+      "icon": "🌳",
+      "blurb": "Groves of breadfruit round every house, the islanders' staple food.",
+      "today": "Tahiti, French Polynesia",
+      "src": "Banks, Journal, 1769"
+    },
+    "TTU": {
+      "name": "Tatau",
+      "icon": "🖋️",
+      "blurb": "Cook described how Tahitians marked their skin, giving English the word tattoo.",
+      "today": "Tahiti, French Polynesia",
+      "src": "Cook, Journal, July 1769"
+    },
+    "RND": {
+      "name": "Round the island",
+      "icon": "🛶",
+      "blurb": "Cook and Banks went round Tahiti by boat and on foot in six days, charting its coast.",
+      "today": "Tahiti, French Polynesia",
+      "src": "Cook, Journal, 26 June 1769"
+    },
     "TUR": {
       "name": "Tūranganui-a-Kiwa",
       "icon": "⚓",
@@ -87,7 +108,7 @@
       "src": "Cook, Journals"
     },
     "MRC": {
-      "name": "The transit of Mercury",
+      "name": "Observing the transit of Mercury",
       "icon": "🔭",
       "blurb": "Cook observed the transit of Mercury here in November 1769.",
       "today": "Whitianga, New Zealand",
@@ -101,7 +122,7 @@
       "src": "Banks, Endeavour Journal"
     },
     "HAK": {
-      "name": "Haka on the shore",
+      "name": "Watching a haka on the shore",
       "icon": "💪",
       "blurb": "Warriors challenged the ship with war dances.",
       "today": "New Zealand",
@@ -142,20 +163,40 @@
       "today": "Golden Bay, New Zealand",
       "src": "Cook, Journals"
     },
+    "ANR": {
+      "name": "Anaura Bay",
+      "icon": "🏖️",
+      "blurb": "A bay north of Gisborne where the crew took on water and Banks collected plants.",
+      "today": "Anaura Bay, New Zealand",
+      "src": "Cook, Journal, October 1769"
+    },
+    "BOI": {
+      "name": "The Bay of Islands",
+      "icon": "🏝️",
+      "blurb": "Cook named the bay for its many islands, later the first centre of European settlement.",
+      "today": "Bay of Islands, New Zealand",
+      "src": "Cook, Journal, 27 November 1769"
+    },
+    "CKS": {
+      "name": "The strait between two islands",
+      "icon": "🌊",
+      "blurb": "Sailing through the strait proved New Zealand was two islands, not part of a southern continent.",
+      "today": "Cook Strait, New Zealand",
+      "src": "Cook, Journal, February 1770"
+    },
     "GWE": {
-      "name": "The Gweagal on the shore",
+      "name": "The Gweagal camp",
       "icon": "👥",
-      "blurb": "Two Gweagal men opposed the landing in April 1770; Cook fired at them.",
+      "blurb": "A camp of bark huts by the shore, its people fishing from canoes.",
       "today": "Kurnell, Sydney, Australia",
       "src": "Cook, Journals"
     },
-    "SHD": {
-      "name": "The shield",
-      "icon": "🛡️",
-      "blurb": "A shield was taken from the shore.",
-      "today": "Kurnell, Sydney, Australia",
-      "src": "Cook, Journals",
-      "debated": "Whether the shield in the British Museum is the one is disputed."
+    "MID": {
+      "name": "The shell middens",
+      "icon": "🐚",
+      "blurb": "Heaps of oyster and mussel shells by the old cooking fires on the shore.",
+      "today": "Kurnell, Australia",
+      "src": "Banks, Journal, May 1770"
     },
     "PLT": {
       "name": "Banks's plants",
@@ -172,7 +213,7 @@
       "src": "Banks, Endeavour Journal"
     },
     "STG": {
-      "name": "Stingrays",
+      "name": "Catching stingrays",
       "icon": "🐟",
       "blurb": "Cook first called it Stingray Harbour for the huge rays caught there.",
       "today": "Kurnell, Sydney, Australia",
@@ -213,12 +254,33 @@
       "today": "Sydney, Australia",
       "src": "Cook, Journals"
     },
-    "REF": {
-      "name": "Striking the reef",
-      "icon": "🪸",
-      "blurb": "On 11 June 1770 the Endeavour struck a reef and nearly sank; guns and ballast were thrown overboard.",
-      "today": "Great Barrier Reef, Australia",
-      "src": "Cook, Journals"
+    "SUT": {
+      "name": "Forby Sutherland's grave",
+      "icon": "🪦",
+      "blurb": "A seaman who died of consumption was buried on shore, and the point named for him.",
+      "today": "Kurnell, Australia",
+      "src": "Cook, Journal, 2 May 1770"
+    },
+    "TRE": {
+      "name": "The ship's name on a tree",
+      "icon": "🌳",
+      "blurb": "Before leaving Cook had the ship's name and the date cut into a tree by the watering place.",
+      "today": "Kurnell, Australia",
+      "src": "Cook, Journal, 6 May 1770"
+    },
+    "CNO": {
+      "name": "Bark canoes",
+      "icon": "🛶",
+      "blurb": "Banks noted canoes of a single sheet of bark, tied at the ends, the worst he had seen.",
+      "today": "Botany Bay, Australia",
+      "src": "Banks, Journal, April 1770"
+    },
+    "FSH": {
+      "name": "Seining fish in the river",
+      "icon": "🎣",
+      "blurb": "The crew hauled the net in the river for fresh fish while the ship was mended.",
+      "today": "Cooktown, Australia",
+      "src": "Cook, Journal, June 1770"
     },
     "REP": {
       "name": "Repairing the hull",
@@ -228,23 +290,23 @@
       "src": "Cook, Journals"
     },
     "GUG": {
-      "name": "The Guugu Yimithirr",
+      "name": "The Guugu Yimithirr camp",
       "icon": "👥",
-      "blurb": "The local people, the Guugu Yimithirr, met the crew.",
+      "blurb": "The camp of the river's people, the Guugu Yimithirr, who traded and talked with the crew.",
       "today": "Cooktown, Australia",
       "src": "Banks, Endeavour Journal"
     },
     "GNG": {
-      "name": "\"Gangurru\"",
+      "name": "Seeing the \"gangurru\"",
       "icon": "🦘",
       "blurb": "The crew learned the Guugu Yimithirr word for a large grey animal: kangaroo.",
       "today": "Cooktown, Australia",
       "src": "Banks, Endeavour Journal"
     },
     "TRT": {
-      "name": "The turtle dispute",
+      "name": "Catching green turtles",
       "icon": "🐢",
-      "blurb": "A quarrel over turtles taken by the crew ended with grass set alight, then a peace made.",
+      "blurb": "The crew took green turtles on the reef for fresh meat.",
       "today": "Cooktown, Australia",
       "src": "Cook, Journals"
     },
@@ -282,6 +344,27 @@
       "blurb": "Cook named the river for his ship.",
       "today": "Cooktown, Australia",
       "src": "Cook, Journals"
+    },
+    "LIZ": {
+      "name": "Lizard Island",
+      "icon": "🦎",
+      "blurb": "Cook climbed the island's summit to look for a passage out through the reef.",
+      "today": "Lizard Island, Australia",
+      "src": "Cook, Journal, August 1770"
+    },
+    "CBD": {
+      "name": "Cape Bedford",
+      "icon": "🏞️",
+      "blurb": "The headland north of the river mouth, named by Cook as he left.",
+      "today": "Cape Bedford, Australia",
+      "src": "Cook, Journal, August 1770"
+    },
+    "BOT": {
+      "name": "Botanising with Banks",
+      "icon": "🌿",
+      "blurb": "Banks and Solander collected plants and animals new to science around the river.",
+      "today": "Cooktown, Australia",
+      "src": "Banks, Journal, 1770"
     },
     "$TSM": {
       "name": "South to find the southern continent",
@@ -330,6 +413,12 @@
       "icon": "🤒",
       "blurb": "Cook fought scurvy with sauerkraut and fresh food; none of his crew died of it. It locks day 9 until the next turn of whoever drew it.",
       "src": "Cook, Journals"
+    },
+    "~REF": {
+      "name": "Striking the reef",
+      "icon": "🪸",
+      "blurb": "On 11 June 1770 the Endeavour ran onto the reef; the crew threw guns and ballast overboard to float her off and limped to the river for repairs. It locks day 10 until the next turn of whoever drew it.",
+      "src": "Cook, Journals, June 1770"
     }
   }
 }

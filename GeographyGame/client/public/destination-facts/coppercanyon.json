@@ -106,6 +106,24 @@
         -106.1
       ]
     },
+    "HID": {
+      "name": "Hidalgo's cell at Casa Chihuahua",
+      "icon": "⛓️",
+      "blurb": "The old Federal Palace, now a museum, keeps the dungeon where Miguel Hidalgo waited before his execution in 1811.",
+      "at": [
+        28.6375,
+        -106.077
+      ]
+    },
+    "JUA": {
+      "name": "Casa de Juárez",
+      "icon": "🏛️",
+      "blurb": "The house where Benito Juárez ran his government in exile from 1864 to 1866, now a museum of the Reform era.",
+      "at": [
+        28.6385,
+        -106.0745
+      ]
+    },
     "CRE": {
       "name": "Creel",
       "icon": "🏘️",
@@ -241,6 +259,42 @@
         -107.82
       ]
     },
+    "ELE": {
+      "name": "Elephant Rock",
+      "icon": "🐘",
+      "blurb": "A boulder shaped like an elephant's head on the road to Lake Arareko, on Rarámuri ejido land.",
+      "at": [
+        27.708,
+        -107.615
+      ]
+    },
+    "CRI": {
+      "name": "Cristo Rey lookout",
+      "icon": "✝️",
+      "blurb": "A statue of Christ on the hill above Creel, looking over the town and the railway.",
+      "at": [
+        27.756,
+        -107.638
+      ]
+    },
+    "REC": {
+      "name": "Recowata hot springs",
+      "icon": "♨️",
+      "blurb": "Thermal pools at the bottom of the Tararecua canyon, reached by a steep trail south of Creel.",
+      "at": [
+        27.633,
+        -107.58
+      ]
+    },
+    "SEB": {
+      "name": "A Rarámuri cave home",
+      "icon": "🛖",
+      "blurb": "A Rarámuri family's home in a rock overhang near Lake Arareko, open to visitors who buy their baskets.",
+      "at": [
+        27.716,
+        -107.613
+      ]
+    },
     "EFT": {
       "name": "El Fuerte's fort museum",
       "icon": "🏰",
@@ -354,6 +408,33 @@
         -109.0808
       ]
     },
+    "SAG": {
+      "name": "Sagrado Corazón church",
+      "icon": "⛪",
+      "blurb": "El Fuerte's 19th-century church on the plaza, built of local stone.",
+      "at": [
+        26.421,
+        -108.62
+      ]
+    },
+    "PLZ": {
+      "name": "El Fuerte municipal palace",
+      "icon": "🏛️",
+      "blurb": "The arcaded town hall on El Fuerte's plaza, its courtyard painted with murals of the town's history.",
+      "at": [
+        26.4213,
+        -108.6196
+      ]
+    },
+    "LMS": {
+      "name": "Los Mochis station",
+      "icon": "🚉",
+      "blurb": "The Pacific end of the Chihuahua al Pacífico railway, on the edge of Los Mochis.",
+      "at": [
+        25.77,
+        -108.964
+      ]
+    },
     "$CHX": {
       "name": "Chepe Express to Creel",
       "icon": "🚂",
@@ -373,6 +454,11 @@
       "name": "Temoris switchbacks",
       "icon": "🛤️",
       "blurb": "The line's dramatic loops and tunnels at Temoris."
+    },
+    "$CRL": {
+      "name": "Chepe Regional to Los Mochis",
+      "icon": "🚆",
+      "blurb": "Down through 86 tunnels and over 37 bridges from the canyon rim to the coast at Los Mochis."
     }
   }
 }

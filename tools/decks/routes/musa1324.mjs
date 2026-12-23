@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'MansaMusasHajj',
   era: 'then',
   year: 1324,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.61); a game averages 33 rounds and 20.0 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.72); a game averages 33 rounds and 18.6 tiles put back (0.1% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -23,22 +23,25 @@ export const legs = [
   {
     name: 'Niani', days: 2, full: [], places: [
       p('PLC', 'The royal palace'), p('AUD', 'The mansa\'s audience'), p('GRT', 'The griots'),
-      p('GLD', 'Loading the gold'), p('SLV', 'Five hundred servants with gold staffs'), p('CML', 'Eighty camels'),
+      p('GLD', 'Loading the gold'), p('TRS', 'The royal treasury'), p('CML', 'The camel lines'),
       p('MSQ', 'The mosque'), p('NGR', 'The Niger'), g('GTE', 'The town gate'), g('RVR', 'The river landing'),
+      p('SNK', 'The Sankarani river'), p('KLA', 'The kola market'), p('BMB', 'The goldfields'),
     ],
   },
   {
     name: 'Walata', days: 2, full: [], places: [
       p('MRK', 'The desert market'), p('SLT', 'Salt slabs'), p('PNT', 'Painted houses'),
-      p('GVR', 'The mansa\'s governor'), p('WLL', 'The wells'), p('MDM', 'The mud mosque'),
-      p('GDE', 'Hiring a takshif scout'), p('MSF', 'The Massufa guides'), g('CRV', 'The caravan camp'), g('DUN', 'The dunes road'),
+      p('GVR', 'The governor\'s house'), p('WLL', 'The wells'), p('MDM', 'The mud mosque'),
+      p('GDE', 'Hiring a takshif scout'), p('MSF', 'The Massufa tents'), g('CRV', 'The caravan camp'), g('DUN', 'The dunes road'),
+      p('TKD', 'Takedda copper'), p('TGZ', 'The salt mines of Taghaza'), p('TUA', 'The Tuat oases'),
     ],
   },
   {
     name: 'Cairo', days: 2, full: [], places: [
-      p('NSR', 'Sultan al-Nasir Muhammad'), p('PRS', 'Refusing to kiss the ground'), p('QRF', 'Camped at Qarafa'),
-      p('GFT', 'Gifts of gold'), p('PRC', 'The price of gold falls'), p('AZH', 'Al-Azhar'),
+      p('BYN', 'Bayn al-Qasrayn'), p('ITM', 'The mosque of Ibn Tulun'), p('QRF', 'The Qarafa camp'),
+      p('GFT', 'Gifts of gold'), p('GSM', 'The goldsmiths\' market'), p('AZH', 'Al-Azhar'),
       p('BKS', 'Buying books'), p('PYR', 'The pyramids'), g('BRK', 'Birkat al-Hajj'), g('NIL', 'The Nile quay'),
+      p('CTD', 'The Citadel'), p('BLQ', 'The port of Bulaq'), p('HRS', 'The horse market'),
     ],
   },
   {
@@ -46,6 +49,7 @@ export const legs = [
       p('KBA', 'The Kaaba'), p('ARF', 'Mount Arafat'), p('ZMZ', 'Zamzam'),
       p('MED', 'Medina'), p('SHR', 'Finding scholars to take home'), p('ALM', 'Alms to the poor'),
       p('IHR', 'The ihram'), p('MNA', 'Mina'), g('JDH', 'The Jeddah road'), g('HJZ', 'The Hijaz road'),
+      p('HRA', 'The cave of Hira'), p('BQI', 'Al-Baqi cemetery'), p('TAF', 'The gardens of Taif'),
     ],
   },
 ];
@@ -65,11 +69,13 @@ export const weather = [
 ];
 
 export const icons = {
-  PLC: '🏛️', AUD: '👑', GRT: '🗣️', GLD: '🪙', SLV: '🥇', CML: '🐫', MSQ: '🕌', NGR: '🌊', GTE: '🚪', RVR: '⚓',
+  PLC: '🏛️', AUD: '👑', GRT: '🗣️', GLD: '🪙', TRS: '💰', CML: '🐫', MSQ: '🕌', NGR: '🌊', GTE: '🚪', RVR: '⚓',
   MRK: '🧺', SLT: '🧂', PNT: '🎨', GVR: '👑', WLL: '💧', MDM: '🕌', GDE: '🏃', MSF: '🧭', CRV: '⛺', DUN: '🏜️',
-  NSR: '👑', PRS: '🙏', QRF: '⛺', GFT: '🎁', PRC: '📉', AZH: '🕌', BKS: '📚', PYR: '🔺', BRK: '💧', NIL: '🌊',
+  BYN: '🏛️', ITM: '🕌', QRF: '⛺', GFT: '🎁', GSM: '💍', AZH: '🕌', BKS: '📚', PYR: '🔺', BRK: '💧', NIL: '🌊',
   KBA: '🕋', ARF: '⛰️', ZMZ: '💧', MED: '🕌', SHR: '📖', ALM: '🤲', IHR: '🤍', MNA: '⛺', JDH: '🛣️', HJZ: '🛣️',
   $SAH: '🐫', $TMB: '🏘️', $TWT: '🌴', $GHT: '🌴', $AQB: '🏜️', $RED: '⛵', '~SAN': '🌪️', '~HEA': '☀️',
+  SNK: '🌊', KLA: '🌰', BMB: '🪙', TKD: '🥉', TGZ: '🧂', TUA: '🌴', CTD: '🏰', BLQ: '⚓', HRS: '🐎', HRA: '⛰️',
+  BQI: '🪦', TAF: '🍇',
 };
 
 // For the Guidebook. Mansa Musa of Mali made the pilgrimage to Mecca in 1324–25. Al-Umari, who wrote in Cairo a few
@@ -79,7 +85,7 @@ export const history = {
   AUD: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'The mansa sat under a silk canopy; subjects threw dust on their heads before him.' },
   GRT: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'Griots sang the history and praise of the kings.' },
   GLD: { now: 'Mali or Guinea', src: 'Al-Umari, Masalik al-Absar', text: 'Mali controlled the gold fields of West Africa.' },
-  SLV: { now: 'Mali or Guinea', src: 'Al-Umari; later chronicles', text: 'Later accounts tell of hundreds of servants carrying gold staffs.', debated: 'The numbers grew with each retelling.' },
+  TRS: { now: 'Mali', src: 'al-Umari, Masalik al-Absar', text: 'Where the mansa\'s gold was kept, some of it in nuggets too large to lift.' },
   CML: { now: 'Mali or Guinea', src: 'Ibn Khaldun, Kitab al-Ibar', text: 'Camels carried gold dust for the journey, 80 loads by one account.', debated: 'Accounts disagree on how much gold he took.' },
   MSQ: { now: 'Mali or Guinea', src: 'Ibn Battuta, Rihla', text: 'The royal mosque.' },
   NGR: { now: 'Mali', src: 'Ibn Battuta, Rihla', text: 'The Niger, Mali\'s highway.' },
@@ -95,11 +101,11 @@ export const history = {
   MSF: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'Berber guides of the Massufa led the caravans.' },
   CRV: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'The caravan camp.' },
   DUN: { now: 'Sahara', src: 'Ibn Battuta, Rihla', text: 'The road across the dunes.' },
-  NSR: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The Mamluk sultan al-Nasir Muhammad received him.' },
-  PRS: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'Musa refused at first to kiss the ground before the sultan, then bowed, saying he bowed to God.' },
+  BYN: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: 'The grand street of Cairo, lined with al-Nasir\'s and Qalawun\'s buildings.' },
+  ITM: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: 'Cairo\'s oldest great mosque, with its spiral minaret.' },
   QRF: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'He camped at the Qarafa, outside the city.' },
   GFT: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'He gave away gold to officials and to the poor.' },
-  PRC: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'So much gold flooded Cairo that its value was still low twelve years later.' },
+  GSM: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: 'The street of goldsmiths and money changers, where Mali\'s gold was sold.' },
   AZH: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The great mosque and school.' },
   BKS: { now: 'Cairo, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'Musa bought books of Maliki law to take home.' },
   PYR: { now: 'Giza, Egypt', src: 'Al-Umari, Masalik al-Absar', text: 'The pyramids across the river.' },
@@ -123,15 +129,28 @@ export const history = {
   $RED: { src: 'Al-Umari, Masalik al-Absar', text: 'Across the Red Sea.' },
   '~SAN': { src: 'Ibn Battuta, Rihla', text: 'Sandstorms in the desert. It locks day 3 until the next turn of whoever drew it.' },
   '~HEA': { src: 'Ibn Battuta, Rihla', text: 'Summer heat. It locks day 9 until the next turn of whoever drew it.' },
+  SNK: { now: 'Guinea and Mali', src: 'Levtzion, Ancient Ghana and Mali', text: 'The river by the capital, linking it to the Niger.' },
+  KLA: { now: 'Mali', src: 'Levtzion, Ancient Ghana and Mali', text: 'Kola nuts from the southern forests, chewed by everyone, were traded in the capital.' },
+  BMB: { now: 'Bambuk and Bure, Mali and Guinea', src: 'al-Umari, Masalik al-Absar', text: 'Musa\'s gold came from fields worked by peoples who paid tribute but kept the mining to themselves.' },
+  TKD: { now: 'Azelik, Niger', src: 'al-Umari, Masalik al-Absar', text: 'Musa said copper from a town in his realm, traded south for gold, was his best revenue after gold.' },
+  TGZ: { now: 'Taghaza, Mali', src: 'Ibn Battuta, Rihla', text: 'Mali\'s salt came from Taghaza, where even the houses were built of salt blocks.' },
+  TUA: { now: 'Touat, Algeria', src: 'Levtzion, Ancient Ghana and Mali', text: 'A chain of oases on the road north, where caravans watered before the long crossing.' },
+  CTD: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: 'Saladin\'s fortress on the Muqattam, seat of the Mamluk sultans, where Musa was received.' },
+  BLQ: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: 'The new river port on land the Nile had left, growing fast in al-Nasir\'s reign.' },
+  HRS: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: 'Horses were traded in the square below the Citadel.' },
+  HRA: { now: 'Mecca, Saudi Arabia', src: 'Ibn Jubayr, Rihla', text: 'The hill outside Mecca with the cave where the Prophet received his first revelation.' },
+  BQI: { now: 'Medina, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Medina\'s cemetery, where the Prophet\'s family and companions are buried.' },
+  TAF: { now: 'Taif, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The cool hill town above Mecca whose fruit fed the pilgrims.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'BRK': 2, 'CRV': 2, 'DUN': 2, 'NIL': 2, 'GTE': 2, 'HJZ': 2, 'JDH': 2, 'RVR': 2, 'ALM': 2, 'ARF': 2,
-  'AUD': 2, 'AZH': 2, 'BKS': 2, 'CML': 2, 'GDE': 2, 'GFT': 2, 'GLD': 2, 'GRT': 2, 'GVR': 2, 'IHR': 2,
-  'KBA': 2, 'MDM': 2, 'MED': 2, 'MNA': 2, 'MRK': 2, 'MSF': 2, 'MSQ': 2, 'NGR': 2, 'NSR': 2, 'PLC': 2,
-  'PNT': 2, 'PRC': 1, 'PRS': 1, 'PYR': 1, 'QRF': 1, 'SHR': 1, 'SLT': 1, 'SLV': 1, 'WLL': 1, 'ZMZ': 1,
-  '$AQB': 1, '$GHT': 1, '$RED': 1, '$SAH': 1, '$TMB': 1, '$TWT': 1,
+  '$AQB': 1, '$GHT': 1, '$RED': 1, '$SAH': 1, '$TMB': 1, '$TWT': 1, 'BRK': 2, 'CRV': 2, 'DUN': 2, 'NIL': 2,
+  'GTE': 2, 'HJZ': 2, 'JDH': 2, 'RVR': 2, 'ALM': 2, 'ARF': 2, 'AUD': 2, 'AZH': 2, 'BKS': 2, 'BLQ': 2,
+  'BMB': 2, 'BQI': 1, 'BYN': 1, 'CML': 2, 'CTD': 2, 'GDE': 1, 'GFT': 1, 'GLD': 1, 'GRT': 1, 'GSM': 1,
+  'GVR': 1, 'HRA': 1, 'HRS': 1, 'IHR': 1, 'ITM': 1, 'KBA': 1, 'KLA': 2, 'MDM': 1, 'MED': 1, 'MNA': 1,
+  'MRK': 1, 'MSF': 1, 'MSQ': 1, 'NGR': 1, 'PLC': 1, 'PNT': 1, 'PYR': 1, 'QRF': 1, 'SHR': 1, 'SLT': 1,
+  'SNK': 2, 'TAF': 1, 'TGZ': 1, 'TKD': 1, 'TRS': 1, 'TUA': 1, 'WLL': 1, 'ZMZ': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

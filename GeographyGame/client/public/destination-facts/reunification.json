@@ -119,6 +119,42 @@
         105.8411
       ]
     },
+    "ICT": {
+      "name": "Imperial Citadel of Thăng Long",
+      "icon": "🏯",
+      "blurb": "The imperial citadel.",
+      "at": [
+        21.034,
+        105.84
+      ]
+    },
+    "OPP": {
+      "name": "One Pillar Pagoda",
+      "icon": "🪷",
+      "blurb": "A pagoda on a single pillar.",
+      "at": [
+        21.0358,
+        105.8336
+      ]
+    },
+    "DON": {
+      "name": "Đồng Xuân Market",
+      "icon": "🧺",
+      "blurb": "Hanoi's largest covered market.",
+      "at": [
+        21.0383,
+        105.8495
+      ]
+    },
+    "LON": {
+      "name": "Long Biên Bridge",
+      "icon": "🌉",
+      "blurb": "A French-built steel bridge.",
+      "at": [
+        21.043,
+        105.859
+      ]
+    },
     "HUE": {
       "name": "Hue Imperial City",
       "icon": "🏘️",
@@ -245,6 +281,51 @@
         108.2097
       ]
     },
+    "FUJ": {
+      "name": "Fujian Assembly Hall",
+      "icon": "🛕",
+      "blurb": "A temple-like hall of Chinese traders.",
+      "at": [
+        15.8775,
+        108.331
+      ]
+    },
+    "CHA": {
+      "name": "Museum of Cham Sculpture",
+      "icon": "🗿",
+      "blurb": "Cham art.",
+      "at": [
+        16.06,
+        108.223
+      ]
+    },
+    "SON": {
+      "name": "Sơn Trà Peninsula and Lady Buddha",
+      "icon": "🙏",
+      "blurb": "A giant white statue.",
+      "at": [
+        16.1,
+        108.278
+      ]
+    },
+    "ANB": {
+      "name": "An Bàng Beach",
+      "icon": "🏖️",
+      "blurb": "A relaxed beach.",
+      "at": [
+        15.912,
+        108.34
+      ]
+    },
+    "DRG": {
+      "name": "Dragon Bridge fire show",
+      "icon": "🐉",
+      "blurb": "A bridge breathing fire.",
+      "at": [
+        16.061,
+        108.227
+      ]
+    },
     "BEN": {
       "name": "Ben Thanh Market",
       "icon": "🛍️",
@@ -349,6 +430,42 @@
         106.677
       ]
     },
+    "JAD": {
+      "name": "Jade Emperor Pagoda",
+      "icon": "🛕",
+      "blurb": "A Taoist pagoda of incense.",
+      "at": [
+        10.792,
+        106.698
+      ]
+    },
+    "OPE": {
+      "name": "Saigon Opera House",
+      "icon": "🎭",
+      "blurb": "A colonial opera house.",
+      "at": [
+        10.7765,
+        106.7032
+      ]
+    },
+    "BIN": {
+      "name": "Bình Tây Market",
+      "icon": "🧺",
+      "blurb": "Cholon's wholesale market.",
+      "at": [
+        10.75,
+        106.651
+      ]
+    },
+    "NGU": {
+      "name": "Nguyễn Huệ walking street",
+      "icon": "🚶",
+      "blurb": "A pedestrian boulevard.",
+      "at": [
+        10.774,
+        106.7035
+      ]
+    },
     "$SLP": {
       "name": "Soft sleeper to Hue",
       "icon": "🚂",
@@ -378,6 +495,11 @@
       "name": "Phong Nha caves stopover",
       "icon": "🍽️",
       "blurb": "A stop to explore the vast caves of Phong Nha."
+    },
+    "$SGF": {
+      "name": "Flight to Saigon",
+      "icon": "✈️",
+      "blurb": "An hour and a half down the coast from Da Nang to Tan Son Nhat."
     }
   }
 }

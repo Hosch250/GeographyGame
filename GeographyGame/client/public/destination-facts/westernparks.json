@@ -92,6 +92,51 @@
         -120.483
       ]
     },
+    "BRI": {
+      "name": "Bridalveil Fall",
+      "icon": "💦",
+      "blurb": "A 188-metre waterfall at the mouth of Yosemite Valley that the wind blows sideways into mist.",
+      "at": [
+        37.7166,
+        -119.6464
+      ]
+    },
+    "HET": {
+      "name": "Hetch Hetchy",
+      "icon": "🏞️",
+      "blurb": "A twin of Yosemite Valley drowned by a dam in 1923, the defeat that made John Muir's Sierra Club.",
+      "at": [
+        37.9469,
+        -119.7881
+      ]
+    },
+    "AHW": {
+      "name": "The Ahwahnee",
+      "icon": "🏨",
+      "blurb": "A 1927 hotel of granite and concrete timbers under the Royal Arches, built to lure wealthy visitors.",
+      "at": [
+        37.7461,
+        -119.5747
+      ]
+    },
+    "TEN": {
+      "name": "Tenaya Lake",
+      "icon": "🏞️",
+      "blurb": "A high-country lake on the Tioga Road ringed by bare granite domes.",
+      "at": [
+        37.836,
+        -119.456
+      ]
+    },
+    "FAT": {
+      "name": "Fresno Yosemite Airport",
+      "icon": "✈️",
+      "blurb": "The nearest big airport to Yosemite's southern entrance, with flights to Las Vegas.",
+      "at": [
+        36.7762,
+        -119.7181
+      ]
+    },
     "ANG": {
       "name": "Angels Landing",
       "icon": "🗺️",
@@ -191,6 +236,51 @@
         -115.1537
       ]
     },
+    "KOL": {
+      "name": "Kolob Canyons",
+      "icon": "🏜️",
+      "blurb": "Zion's quieter northwest corner, where red finger canyons cut into the Kolob Terrace.",
+      "at": [
+        37.453,
+        -113.225
+      ]
+    },
+    "CPT": {
+      "name": "Court of the Patriarchs",
+      "icon": "⛰️",
+      "blurb": "Three sandstone peaks in Zion Canyon named by a Methodist minister for Abraham, Isaac and Jacob.",
+      "at": [
+        37.2363,
+        -112.9614
+      ]
+    },
+    "NAV": {
+      "name": "Navajo Loop and Wall Street",
+      "icon": "🥾",
+      "blurb": "A trail switchbacking down into Bryce's hoodoos through a slot of towering fins.",
+      "at": [
+        37.623,
+        -112.166
+      ]
+    },
+    "CPS": {
+      "name": "Coral Pink Sand Dunes",
+      "icon": "🏜️",
+      "blurb": "Dunes of eroded Navajo sandstone near Kanab, coloured pink by iron oxide.",
+      "at": [
+        37.0373,
+        -112.731
+      ]
+    },
+    "KNB": {
+      "name": "Kanab",
+      "icon": "🚗",
+      "blurb": "A small Utah town between Zion, Bryce and the Grand Canyon, the base for the drive south.",
+      "at": [
+        37.0477,
+        -112.5263
+      ]
+    },
     "MAT": {
       "name": "Mather Point",
       "icon": "📍",
@@ -270,6 +360,60 @@
       "at": [
         35.1983,
         -111.6513
+      ]
+    },
+    "YAV": {
+      "name": "Yavapai Geology Museum",
+      "icon": "🪨",
+      "blurb": "A 1928 stone lookout on the South Rim that explains two billion years of rock layers.",
+      "at": [
+        36.0657,
+        -112.117
+      ]
+    },
+    "HOP": {
+      "name": "Hopi Point sunset",
+      "icon": "🌇",
+      "blurb": "A point on Hermit Road that juts into the canyon, the favourite place to watch the walls turn red.",
+      "at": [
+        36.0749,
+        -112.1546
+      ]
+    },
+    "HAV": {
+      "name": "Havasu Falls",
+      "icon": "💦",
+      "blurb": "Turquoise falls in a side canyon on the Havasupai reservation, reached by a 16-kilometre hike.",
+      "at": [
+        36.2552,
+        -112.6979
+      ]
+    },
+    "ELT": {
+      "name": "El Tovar and the Hopi House",
+      "icon": "🏨",
+      "blurb": "The 1905 rim-side hotel and Mary Colter's pueblo-style shop in Grand Canyon Village.",
+      "at": [
+        36.0571,
+        -112.1386
+      ]
+    },
+    "GCN": {
+      "name": "Grand Canyon Airport",
+      "icon": "✈️",
+      "blurb": "The small airport at Tusayan, just outside the South Rim, served by scenic flights from Las Vegas.",
+      "at": [
+        35.9524,
+        -112.147
+      ]
+    },
+    "PHX": {
+      "name": "Phoenix Sky Harbor",
+      "icon": "✈️",
+      "blurb": "Arizona's main airport, three and a half hours south of the canyon, with flights all over the West.",
+      "at": [
+        33.4342,
+        -112.0116
       ]
     },
     "OLD": {
@@ -353,6 +497,69 @@
         -110.7377
       ]
     },
+    "NOR": {
+      "name": "Norris Geyser Basin",
+      "icon": "♨️",
+      "blurb": "Yellowstone's hottest geyser basin, home of Steamboat, the world's tallest active geyser.",
+      "at": [
+        44.7265,
+        -110.7039
+      ]
+    },
+    "YLA": {
+      "name": "Yellowstone Lake",
+      "icon": "🏞️",
+      "blurb": "North America's largest high-altitude lake, filling part of the Yellowstone caldera.",
+      "at": [
+        44.46,
+        -110.37
+      ]
+    },
+    "MGP": {
+      "name": "Morning Glory Pool",
+      "icon": "♨️",
+      "blurb": "A hot spring named for its flower-blue colour, faded at the edges by coins thrown in.",
+      "at": [
+        44.4747,
+        -110.8434
+      ]
+    },
+    "JEN": {
+      "name": "Jenny Lake",
+      "icon": "🏞️",
+      "blurb": "A glacial lake at the foot of the Tetons, crossed by boat to Hidden Falls.",
+      "at": [
+        43.752,
+        -110.727
+      ]
+    },
+    "OXB": {
+      "name": "Oxbow Bend",
+      "icon": "🌄",
+      "blurb": "A bend of the Snake River that mirrors Mount Moran, best at dawn.",
+      "at": [
+        43.866,
+        -110.548
+      ]
+    },
+    "MRB": {
+      "name": "Mormon Row barns",
+      "icon": "🛖",
+      "blurb": "Homesteaders' barns from the 1890s on Antelope Flats, framed by the Teton Range.",
+      "at": [
+        43.664,
+        -110.664
+      ]
+    },
+    "BZN": {
+      "name": "Bozeman Yellowstone Airport",
+      "icon": "✈️",
+      "blurb": "Montana's busiest airport, ninety minutes from Yellowstone's north entrance.",
+      "at": [
+        45.7775,
+        -111.153
+      ]
+    },
     "$DRV": {
       "name": "Tioga Pass road trip",
       "icon": "🚗",
@@ -382,6 +589,26 @@
       "name": "RV rental",
       "icon": "🚆",
       "blurb": "A motorhome rented for the trip between parks."
+    },
+    "$FLV": {
+      "name": "Flight from Fresno to Las Vegas",
+      "icon": "✈️",
+      "blurb": "An hour over the Sierra and Death Valley from Fresno to Las Vegas."
+    },
+    "$KFL": {
+      "name": "Drive via Page and Cameron",
+      "icon": "🚗",
+      "blurb": "South from Kanab on US 89 past Lake Powell and the Painted Desert to Flagstaff."
+    },
+    "$GCS": {
+      "name": "Scenic flight to the Grand Canyon",
+      "icon": "🛩️",
+      "blurb": "A small plane over Hoover Dam and Lake Mead to the South Rim's airport at Tusayan."
+    },
+    "$BZF": {
+      "name": "Flight to Bozeman",
+      "icon": "✈️",
+      "blurb": "Two and a half hours north over Utah from Phoenix to Bozeman, the door to Yellowstone."
     }
   }
 }

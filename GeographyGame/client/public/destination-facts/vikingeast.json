@@ -31,7 +31,7 @@
       "src": "Ambrosiani & Clarke, Birka"
     },
     "FRS": {
-      "name": "Furs and slaves for sale",
+      "name": "The fur market",
       "icon": "🦊",
       "blurb": "Furs and captives were the Rus' main goods for the south.",
       "today": "Björkö, Sweden",
@@ -71,6 +71,27 @@
       "blurb": "The lake opening to the Baltic.",
       "today": "Lake Mälaren, Sweden",
       "src": "Ambrosiani & Clarke, Birka"
+    },
+    "RMP": {
+      "name": "The town rampart",
+      "icon": "🧱",
+      "blurb": "An earth rampart with wooden towers ringing the town.",
+      "today": "Björkö, Sweden",
+      "src": "Ambrosiani, Birka Studies"
+    },
+    "CMB": {
+      "name": "Antler comb makers",
+      "icon": "🦌",
+      "blurb": "Craftsmen sawed and riveted red deer antler into combs, sold all over the Baltic.",
+      "today": "Björkö, Sweden",
+      "src": "Graham-Campbell, The Viking World"
+    },
+    "GAR": {
+      "name": "The garrison hall",
+      "icon": "🛡️",
+      "blurb": "A warriors' hall below the hill fort, where shields, weapons and gaming pieces were found.",
+      "today": "Björkö, Sweden",
+      "src": "Holmquist, Birka's Garrison"
     },
     "FRT": {
       "name": "The fortress",
@@ -143,6 +164,28 @@
       "today": "Lovat river, Russia",
       "src": "Primary Chronicle (the route from the Varangians to the Greeks)"
     },
+    "OLE": {
+      "name": "Oleg's grave",
+      "icon": "🐍",
+      "blurb": "One chronicle says Prince Oleg died of a snakebite from his dead horse's skull, and was buried at Ladoga.",
+      "today": "Staraya Ladoga, Russia",
+      "src": "Novgorod First Chronicle",
+      "debated": "The Kiev chronicle puts his grave at Kiev instead."
+    },
+    "BLG": {
+      "name": "Down the Volga to Bulgar",
+      "icon": "🪙",
+      "blurb": "Rus traders took furs and slaves down the Volga to Bulgar, where they were paid in Arab silver.",
+      "today": "Bolgar, Russia",
+      "src": "Ibn Fadlan, Risala"
+    },
+    "VRP": {
+      "name": "The Volkhov rapids",
+      "icon": "🌊",
+      "blurb": "Rapids above Ladoga where boats were unloaded and hauled past.",
+      "today": "Volkhov, Russia",
+      "src": "Franklin and Shepard, The Emergence of Rus"
+    },
     "PDL": {
       "name": "The Podil traders",
       "icon": "🧺",
@@ -213,6 +256,27 @@
       "today": "Vytachiv, Ukraine",
       "src": "De Administrando Imperio 9"
     },
+    "ISK": {
+      "name": "Iskorosten",
+      "icon": "🏰",
+      "blurb": "The Drevlians' stronghold in the forests west of Kiev.",
+      "today": "Korosten, Ukraine",
+      "src": "Primary Chronicle, 946"
+    },
+    "CHG": {
+      "name": "The Black Grave",
+      "icon": "⛰️",
+      "blurb": "A great princely burial mound at Chernigov, up the Desna.",
+      "today": "Chernihiv, Ukraine",
+      "src": "Franklin and Shepard, The Emergence of Rus"
+    },
+    "SHS": {
+      "name": "Shestovitsa",
+      "icon": "⚔️",
+      "blurb": "A Norse trading camp and cemetery on the Desna, full of swords and scales.",
+      "today": "Shestovytsia, Ukraine",
+      "src": "Franklin and Shepard, The Emergence of Rus"
+    },
     "HSO": {
       "name": "Hagia Sophia",
       "icon": "⛪",
@@ -256,19 +320,19 @@
       "src": "Blöndal, The Varangians of Byzantium"
     },
     "GRF": {
-      "name": "Runes carved in Hagia Sophia",
+      "name": "Carving runes in Hagia Sophia",
       "icon": "✍️",
       "blurb": "Someone carved a runic name, Halfdan, into a gallery parapet.",
       "today": "Istanbul, Turkey",
       "src": "Blöndal, The Varangians of Byzantium",
       "debated": "Its date is unknown."
     },
-    "TRT": {
-      "name": "The trade treaty",
-      "icon": "📜",
-      "blurb": "Igor's treaty of 944 set the rules for Rus traders in the city.",
+    "GLG": {
+      "name": "The Golden Gate",
+      "icon": "🚪",
+      "blurb": "The marble triumphal gate in the land walls.",
       "today": "Istanbul, Turkey",
-      "src": "Primary Chronicle, 944"
+      "src": "Procopius, Buildings"
     },
     "BSP": {
       "name": "The Bosphorus",
@@ -283,6 +347,27 @@
       "blurb": "The harbour of Constantinople.",
       "today": "Istanbul, Turkey",
       "src": "Constantine VII, Book of Ceremonies"
+    },
+    "CON": {
+      "name": "The Forum of Constantine",
+      "icon": "🏛️",
+      "blurb": "Constantine's round forum on the Mese, with his statue on a porphyry column.",
+      "today": "Istanbul, Turkey",
+      "src": "Procopius, Buildings 1"
+    },
+    "SPN": {
+      "name": "The Serpent Column",
+      "icon": "🐍",
+      "blurb": "The bronze column of twisted snakes from Delphi, standing in the hippodrome.",
+      "today": "Istanbul, Turkey",
+      "src": "Procopius; Bassett, The Urban Image of Late Antique Constantinople"
+    },
+    "BAS": {
+      "name": "The Basilica Cistern",
+      "icon": "💧",
+      "blurb": "Justinian's underground cistern, its roof held up by 336 columns.",
+      "today": "Istanbul, Turkey",
+      "src": "Procopius, Buildings 1.11"
     },
     "$BAL": {
       "name": "Across the Baltic",

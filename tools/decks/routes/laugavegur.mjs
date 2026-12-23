@@ -11,7 +11,7 @@ export const meta = {
   country: 'ISL',
   tileSet: 'Laugavegur',
   region: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.69); a game averages 22 rounds and 16.4 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.69); a game averages 22 rounds and 16.4 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

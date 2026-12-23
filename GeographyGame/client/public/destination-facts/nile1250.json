@@ -44,12 +44,12 @@
       "today": "Saqqara, Egypt",
       "src": "Kitchen, Pharaoh Triumphant"
     },
-    "PRN": {
-      "name": "Prince Khaemwaset restoring the pyramids",
-      "icon": "🔨",
-      "blurb": "Khaemwaset, Ramesses's son, restored old pyramids and labelled them: an early Egyptologist.",
-      "today": "Saqqara, Egypt",
-      "src": "Kitchen, Pharaoh Triumphant"
+    "ABS": {
+      "name": "The pyramids of Abusir",
+      "icon": "🔺",
+      "blurb": "Pyramids and sun temples of the Fifth Dynasty south of Giza.",
+      "today": "Abusir, Egypt",
+      "src": "Kemp, Ancient Egypt"
     },
     "WSH": {
       "name": "The royal workshops",
@@ -70,6 +70,27 @@
       "name": "The quay of Ptah",
       "icon": "⚓",
       "blurb": "The river quay.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "WWL": {
+      "name": "The White Walls",
+      "icon": "🏛️",
+      "blurb": "Egypt's oldest capital, said to be founded by Menes, still the seat of the army and government.",
+      "today": "Mit Rahina, Egypt",
+      "src": "Herodotus 2.99"
+    },
+    "DHS": {
+      "name": "The pyramids of Dahshur",
+      "icon": "🔺",
+      "blurb": "Sneferu's Bent and Red pyramids at the south end of the Memphis cemeteries.",
+      "today": "Dahshur, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "HAT": {
+      "name": "The temple of Hathor",
+      "icon": "🐄",
+      "blurb": "A small temple of Hathor beside Ptah's, built under Ramesses II.",
       "today": "Mit Rahina, Egypt",
       "src": "Kitchen, Pharaoh Triumphant"
     },
@@ -143,6 +164,27 @@
       "today": "Abydos, Egypt",
       "src": "Kemp, Ancient Egypt"
     },
+    "KMS": {
+      "name": "Kom es-Sultan",
+      "icon": "🛕",
+      "blurb": "The mound of Osiris's old temple, crowded with pilgrims' offering chapels.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "SHN": {
+      "name": "The ancient enclosure",
+      "icon": "🧱",
+      "blurb": "A vast mudbrick enclosure of the early king Khasekhemwy, already 1,400 years old.",
+      "today": "Abydos, Egypt",
+      "src": "Kemp, Ancient Egypt"
+    },
+    "NSH": {
+      "name": "The Neshmet barque",
+      "icon": "⛵",
+      "blurb": "Osiris's sacred boat carried his image out to his tomb in the festival mysteries.",
+      "today": "Abydos, Egypt",
+      "src": "Stela of Ikhernofret"
+    },
     "KRN": {
       "name": "Karnak",
       "icon": "🛕",
@@ -213,6 +255,27 @@
       "today": "Luxor, Egypt",
       "src": "Kitchen, Pharaoh Triumphant"
     },
+    "MUT": {
+      "name": "The temple of Mut",
+      "icon": "🦁",
+      "blurb": "The temple of Amun's wife, ringed by hundreds of lion-headed statues of Sekhmet.",
+      "today": "Luxor, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "DBH": {
+      "name": "Hatshepsut's temple",
+      "icon": "🏛️",
+      "blurb": "The queen's terraced temple under the cliffs, by then two centuries old.",
+      "today": "Deir el-Bahari, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "MEM": {
+      "name": "The twin colossi",
+      "icon": "🗿",
+      "blurb": "Two giant statues of Amenhotep III, guarding his vanished temple.",
+      "today": "Luxor west bank, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
     "GRT": {
       "name": "The great temple",
       "icon": "🛕",
@@ -255,11 +318,11 @@
       "today": "Nubia, Egypt–Sudan",
       "src": "Kemp, Ancient Egypt"
     },
-    "VCR": {
-      "name": "The viceroy of Kush",
-      "icon": "👑",
-      "blurb": "The king's son of Kush governed Nubia.",
-      "today": "Nubia, Egypt–Sudan",
+    "ANI": {
+      "name": "Aniba",
+      "icon": "🏘️",
+      "blurb": "The town of Miam, seat of the deputy of Wawat, downriver from Abu Simbel.",
+      "today": "Aniba, Egypt",
       "src": "Kitchen, Pharaoh Triumphant"
     },
     "CLF": {
@@ -281,6 +344,27 @@
       "icon": "🪨",
       "blurb": "Workers landed here to cut the temples.",
       "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "MRS": {
+      "name": "The marriage stela",
+      "icon": "💍",
+      "blurb": "A stela tells how a Hittite princess came to marry Ramesses in his 34th year, sealing the peace.",
+      "today": "Abu Simbel, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "SEB": {
+      "name": "The temple at Wadi es-Sebua",
+      "icon": "🦁",
+      "blurb": "Another of Ramesses's Nubian temples, approached by an avenue of sphinxes.",
+      "today": "Lake Nasser, Egypt",
+      "src": "Kitchen, Pharaoh Triumphant"
+    },
+    "ABO": {
+      "name": "The chapel of Abu Oda",
+      "icon": "🪨",
+      "blurb": "Horemheb's small rock-cut chapel in the cliffs near Abu Simbel.",
+      "today": "Abu Oda, Egypt",
       "src": "Kitchen, Pharaoh Triumphant"
     },
     "$BRG": {

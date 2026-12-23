@@ -9,7 +9,7 @@ export const meta = {
   countries: ['TZA', 'IND', 'MYS'],
   tileSet: 'SpiceRoute',
   region: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.58); a game averages 25 rounds and 14.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.63); a game averages 24 rounds and 15.4 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const legs = [
@@ -27,6 +27,9 @@ export const legs = [
       ['MNE', 'Mnemba snorkel', 1, 2],
       ['ZNZ', 'Zanzibar Airport', 0.5, 2, null, true],
       ['ZPT', 'Zanzibar ferry port', 0.5, 2, null, true],
+      ['OLD', 'Old Fort', 0.5, 1],
+      ['PAL', 'Palace Museum', 0.5, 1],
+      ['DAR', 'Darajani Market', 0.5, 1, 'am'],
     ],
   },
   {
@@ -43,6 +46,9 @@ export const legs = [
       ['THE', 'Thekkady spice gardens', 1, 2],
       ['COK', 'Kochi Airport', 0.5, 2, null, true],
       ['ERN', 'Ernakulam port', 0.5, 2, null, true],
+      ['SFC', 'St Francis Church', 0.5, 1],
+      ['SCB', 'Santa Cruz Basilica', 0.5, 1],
+      ['DUT', 'Dutch Cemetery', 0.5, 1],
     ],
   },
   {
@@ -59,6 +65,9 @@ export const legs = [
       ['NAS', 'Nasi lemak', 0.5, 2],
       ['KUL', 'KLIA', 0.5, 2, null, true],
       ['PKL', 'Port Klang', 0.5, 2, null, true],
+      ['SAB', 'Sultan Abdul Samad Building', 0.5, 1],
+      ['PTS', 'Petaling Street', 0.5, 1, 'pm'],
+      ['MJM', 'Masjid Jamek', 0.5, 1],
     ],
   },
 ];
@@ -70,6 +79,7 @@ export const travel = [
   ['$CEY', 'Colombo stopover', 'ERN', 'PKL', 2],
   ['$CHE', 'Flight via Chennai', 'COK', 'KUL', 2],
   ['$MAL', 'Maldives stopover', 'ZNZ', 'COK', 2],
+  ['$AAX', 'AirAsia flight to Kuala Lumpur', 'COK', 'KUL', 1],
 ];
 
 // days count the travel days: Zanzibar 1-3, travel, Kochi and Kerala 5-7, travel, Melaka and Kuala Lumpur 9-10
@@ -85,15 +95,17 @@ export const icons = {
   MUN: '☕', THE: '🗺️', COK: '✈️', ERN: '⚓', MEL: '🗺️', JON: '🏘️', STP: '📍', BAB: '🏛️', PET: '🗼', BAT: '📍',
   JAL: '🍽️', CEN: '🛍️', MER: '🏙️', NAS: '📍', KUL: '✈️', PKL: '⚓', $DHW: '🚆', $FLY: '✈️', $FRE: '🏝️', $CEY: '🚆',
   $CHE: '✈️', $MAL: '🚆', '~MON': '🌧️', '~CYC': '🌀', '~HAZ': '🌫️',
+  OLD: '🏰', PAL: '🏛️', DAR: '🧺', SFC: '⛪', SCB: '⛪', DUT: '🪦', SAB: '🕰️', PTS: '🏮', MJM: '🕌', $AAX: '✈️',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'COK': 2, 'ERN': 2, 'PKL': 2, 'ZNZ': 2, 'KUL': 2, 'ZPT': 2, 'ALL': 2, 'BAB': 2, 'BAT': 2, 'CEN': 2,
-  'DHO': 2, 'FOR': 2, 'FTK': 2, 'HOW': 2, 'JAL': 2, 'JEW': 2, 'JON': 2, 'JOZ': 2, 'KAT': 1, 'MAT': 1,
-  'MEL': 1, 'MER': 1, 'MNE': 1, 'MUN': 1, 'NAS': 1, 'NET': 1, 'NUN': 1, 'PAR': 1, 'PEP': 1, 'PET': 1,
-  'PRI': 1, 'SLA': 1, 'SPI': 1, 'STO': 1, 'STP': 1, 'THE': 1, '$CEY': 1, '$CHE': 1, '$DHW': 1, '$FLY': 1,
-  '$FRE': 1, '$MAL': 1,
+  '$AAX': 1, '$CEY': 1, '$CHE': 1, '$DHW': 1, '$FLY': 1, '$FRE': 1, '$MAL': 1, 'COK': 2, 'ERN': 2, 'KUL': 2,
+  'PKL': 2, 'ZNZ': 2, 'ZPT': 2, 'ALL': 2, 'BAB': 2, 'BAT': 1, 'CEN': 1, 'DAR': 1, 'DHO': 1, 'DUT': 1,
+  'FOR': 1, 'FTK': 1, 'HOW': 1, 'JAL': 1, 'JEW': 1, 'JON': 1, 'JOZ': 1, 'KAT': 1, 'MAT': 1, 'MEL': 1,
+  'MER': 1, 'MJM': 1, 'MNE': 1, 'MUN': 1, 'NAS': 1, 'NET': 1, 'NUN': 1, 'OLD': 1, 'PAL': 1, 'PAR': 1,
+  'PEP': 1, 'PET': 1, 'PRI': 1, 'PTS': 1, 'SAB': 1, 'SCB': 1, 'SFC': 1, 'SLA': 1, 'SPI': 1, 'STO': 1,
+  'STP': 1, 'THE': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

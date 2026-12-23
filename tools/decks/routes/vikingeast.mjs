@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'VikingRoadEast',
   era: 'then',
   year: 950,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.72); a game averages 40 rounds and 26.3 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.71); a game averages 35 rounds and 26.6 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -23,8 +23,9 @@ export const legs = [
   {
     name: 'Birka', days: 2, full: [], places: [
       p('MKT', 'The market'), p('HLL', 'The hill fort'), p('GRV', 'The grave fields'),
-      p('SLV', 'Weighing Arab silver'), p('FRS', 'Furs and slaves for sale'), p('ANS', 'Ansgar\'s church'),
+      p('SLV', 'Weighing Arab silver'), p('FRS', 'The fur market'), p('ANS', 'Ansgar\'s church'),
       p('FST', 'A feast in the hall', 'pm'), p('ADL', 'Adelsö royal estate'), g('HRB', 'The harbour'), g('MLR', 'Lake Mälaren'),
+      p('RMP', 'The town rampart'), p('CMB', 'Antler comb makers'), p('GAR', 'The garrison hall'),
     ],
   },
   {
@@ -32,6 +33,7 @@ export const legs = [
       p('FRT', 'The fortress'), p('VLK', 'The Volkhov'), p('BSM', 'The bead makers'),
       p('RRK', 'Rurik\'s mound'), p('NVG', 'Novgorod\'s Gorodishche'), p('WIN', 'The winter market'),
       p('SNA', 'A bathhouse', 'pm'), p('PRT', 'Portage rollers'), g('LDG', 'The Ladoga landing'), g('LOV', 'The Lovat'),
+      p('OLE', 'Oleg\'s grave'), p('BLG', 'Down the Volga to Bulgar'), p('VRP', 'The Volkhov rapids'),
     ],
   },
   {
@@ -39,13 +41,15 @@ export const legs = [
       p('PDL', 'The Podil traders'), p('HIL', 'Olga\'s hill'), p('OLG', 'Princess Olga\'s court'),
       p('PRN', 'The idol of Perun'), p('POL', 'The polyudie tribute round'), p('MON', 'Building the monoxyla'),
       p('DRZ', 'A feast with the druzhina', 'pm'), p('VYS', 'Vyshgorod'), g('DNP', 'The Dnieper wharf'), g('VTC', 'Vitichev'),
+      p('ISK', 'Iskorosten'), p('CHG', 'The Black Grave'), p('SHS', 'Shestovitsa'),
     ],
   },
   {
     name: 'Constantinople', days: 2, full: [], places: [
       p('HSO', 'Hagia Sophia'), p('PAL', 'The Great Palace'), p('HPD', 'The Hippodrome'),
       p('MAM', 'The quarter of St Mamas'), p('SLK', 'The silk market'), p('VAR', 'The Varangian Guard'),
-      p('GRF', 'Runes carved in Hagia Sophia'), p('TRT', 'The trade treaty'), g('BSP', 'The Bosphorus'), g('GHN', 'The Golden Horn'),
+      p('GRF', 'Carving runes in Hagia Sophia'), p('GLG', 'The Golden Gate'), g('BSP', 'The Bosphorus'), g('GHN', 'The Golden Horn'),
+      p('CON', 'The Forum of Constantine'), p('SPN', 'The Serpent Column'), p('BAS', 'The Basilica Cistern'),
     ],
   },
 ];
@@ -68,8 +72,10 @@ export const icons = {
   MKT: '🧺', HLL: '🏰', GRV: '🪦', SLV: '⚖️', FRS: '🦊', ANS: '⛪', FST: '🍖', ADL: '👑', HRB: '⚓', MLR: '🌊',
   FRT: '🏰', VLK: '🌊', BSM: '📿', RRK: '⛰️', NVG: '🏘️', WIN: '❄️', SNA: '♨️', PRT: '🪵', LDG: '⚓', LOV: '🌊',
   PDL: '🧺', HIL: '⛰️', OLG: '👑', PRN: '⚡', POL: '🛷', MON: '🛶', DRZ: '🍺', VYS: '🏰', DNP: '⚓', VTC: '🏰',
-  HSO: '⛪', PAL: '🏛️', HPD: '🏇', MAM: '🏘️', SLK: '🧵', VAR: '🪓', GRF: '✍️', TRT: '📜', BSP: '🌊', GHN: '⚓',
+  HSO: '⛪', PAL: '🏛️', HPD: '🏇', MAM: '🏘️', SLK: '🧵', VAR: '🪓', GRF: '✍️', GLG: '🚪', BSP: '🌊', GHN: '⚓',
   $BAL: '⛵', $NEV: '🌊', $PTG: '🪵', $DVN: '🛶', $RAP: '🌊', $BLK: '⛵', '~ICE': '🧊', '~PCH': '🏹',
+  RMP: '🧱', CMB: '🦌', GAR: '🛡️', OLE: '🐍', BLG: '🪙', VRP: '🌊', ISK: '🏰', CHG: '⛰️', SHS: '⚔️', CON: '🏛️',
+  SPN: '🐍', BAS: '💧',
 };
 
 // For the Guidebook. Constantine VII's De Administrando Imperio, written around 950, describes the Rus' yearly
@@ -112,7 +118,7 @@ export const history = {
   SLK: { now: 'Istanbul, Turkey', src: 'Primary Chronicle, 944', text: 'Treaties limited how much silk the Rus could buy.' },
   VAR: { now: 'Istanbul, Turkey', src: 'Blöndal, The Varangians of Byzantium', text: 'Norsemen served the emperor as mercenaries. The Varangian Guard proper was formed in 988.' },
   GRF: { now: 'Istanbul, Turkey', src: 'Blöndal, The Varangians of Byzantium', text: 'Someone carved a runic name, Halfdan, into a gallery parapet.', debated: 'Its date is unknown.' },
-  TRT: { now: 'Istanbul, Turkey', src: 'Primary Chronicle, 944', text: 'Igor\'s treaty of 944 set the rules for Rus traders in the city.' },
+  GLG: { now: 'Istanbul, Turkey', src: 'Procopius, Buildings', text: 'The marble triumphal gate in the land walls.' },
   BSP: { now: 'Istanbul, Turkey', src: 'De Administrando Imperio 9', text: 'The strait at the end of the journey.' },
   GHN: { now: 'Istanbul, Turkey', src: 'Constantine VII, Book of Ceremonies', text: 'The harbour of Constantinople.' },
   $BAL: { src: 'Rimbert, Life of Ansgar', text: 'Across the Baltic by ship.' },
@@ -123,15 +129,28 @@ export const history = {
   $BLK: { src: 'De Administrando Imperio 9', text: 'Along the Black Sea coast past the Danube mouth.' },
   '~ICE': { src: 'De Administrando Imperio 9', text: 'The river froze in winter; boats waited for the ice to melt. It locks day 4 until the next turn of whoever drew it.' },
   '~PCH': { src: 'De Administrando Imperio 9', text: 'At the ford of Krarion the Pechenegs lay in wait for the Rus. It locks day 9 until the next turn of whoever drew it.' },
+  RMP: { now: 'Björkö, Sweden', src: 'Ambrosiani, Birka Studies', text: 'An earth rampart with wooden towers ringing the town.' },
+  CMB: { now: 'Björkö, Sweden', src: 'Graham-Campbell, The Viking World', text: 'Craftsmen sawed and riveted red deer antler into combs, sold all over the Baltic.' },
+  GAR: { now: 'Björkö, Sweden', src: 'Holmquist, Birka\'s Garrison', text: 'A warriors\' hall below the hill fort, where shields, weapons and gaming pieces were found.' },
+  OLE: { now: 'Staraya Ladoga, Russia', src: 'Novgorod First Chronicle', text: 'One chronicle says Prince Oleg died of a snakebite from his dead horse\'s skull, and was buried at Ladoga.', debated: 'The Kiev chronicle puts his grave at Kiev instead.' },
+  BLG: { now: 'Bolgar, Russia', src: 'Ibn Fadlan, Risala', text: 'Rus traders took furs and slaves down the Volga to Bulgar, where they were paid in Arab silver.' },
+  VRP: { now: 'Volkhov, Russia', src: 'Franklin and Shepard, The Emergence of Rus', text: 'Rapids above Ladoga where boats were unloaded and hauled past.' },
+  ISK: { now: 'Korosten, Ukraine', src: 'Primary Chronicle, 946', text: 'The Drevlians\' stronghold in the forests west of Kiev.' },
+  CHG: { now: 'Chernihiv, Ukraine', src: 'Franklin and Shepard, The Emergence of Rus', text: 'A great princely burial mound at Chernigov, up the Desna.' },
+  SHS: { now: 'Shestovytsia, Ukraine', src: 'Franklin and Shepard, The Emergence of Rus', text: 'A Norse trading camp and cemetery on the Desna, full of swords and scales.' },
+  CON: { now: 'Istanbul, Turkey', src: 'Procopius, Buildings 1', text: 'Constantine\'s round forum on the Mese, with his statue on a porphyry column.' },
+  SPN: { now: 'Istanbul, Turkey', src: 'Procopius; Bassett, The Urban Image of Late Antique Constantinople', text: 'The bronze column of twisted snakes from Delphi, standing in the hippodrome.' },
+  BAS: { now: 'Istanbul, Turkey', src: 'Procopius, Buildings 1.11', text: 'Justinian\'s underground cistern, its roof held up by 336 columns.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'LDG': 2, 'DNP': 2, 'VTC': 2, 'BSP': 2, 'GHN': 2, 'HRB': 2, 'LOV': 2, 'MLR': 2, 'ADL': 2, 'ANS': 2,
-  'BSM': 2, 'DRZ': 2, 'FRS': 2, 'FRT': 2, 'FST': 2, 'GRF': 2, 'GRV': 2, 'HIL': 2, 'HLL': 2, 'HPD': 2,
-  'HSO': 2, 'MAM': 2, 'MKT': 2, 'MON': 2, 'NVG': 2, 'OLG': 2, 'PAL': 2, 'PDL': 2, 'POL': 2, 'PRN': 2,
-  'PRT': 2, 'RRK': 2, 'SLK': 2, 'SLV': 2, 'SNA': 2, 'TRT': 2, 'VAR': 2, 'VLK': 2, 'VYS': 2, 'WIN': 2,
-  '$BAL': 2, '$BLK': 1, '$DVN': 1, '$NEV': 1, '$PTG': 1, '$RAP': 1,
+  '$BAL': 2, '$BLK': 2, '$DVN': 1, '$NEV': 1, '$PTG': 1, '$RAP': 1, 'LDG': 2, 'DNP': 2, 'VTC': 2, 'BSP': 2,
+  'GHN': 2, 'HRB': 2, 'LOV': 2, 'MLR': 2, 'ADL': 2, 'ANS': 2, 'BAS': 2, 'BLG': 2, 'BSM': 2, 'CHG': 1,
+  'CMB': 2, 'CON': 1, 'DRZ': 2, 'FRS': 2, 'FRT': 1, 'FST': 1, 'GAR': 1, 'GLG': 1, 'GRF': 1, 'GRV': 1,
+  'HIL': 1, 'HLL': 1, 'HPD': 1, 'HSO': 1, 'ISK': 1, 'MAM': 1, 'MKT': 1, 'MON': 1, 'NVG': 1, 'OLE': 1,
+  'OLG': 1, 'PAL': 1, 'PDL': 1, 'POL': 1, 'PRN': 1, 'PRT': 1, 'RMP': 2, 'RRK': 1, 'SHS': 1, 'SLK': 1,
+  'SLV': 1, 'SNA': 1, 'SPN': 1, 'VAR': 1, 'VLK': 1, 'VRP': 1, 'VYS': 1, 'WIN': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

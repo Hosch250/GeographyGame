@@ -18,7 +18,7 @@
       "src": "Ibn Battuta, Rihla"
     },
     "IND": {
-      "name": "Indian merchants",
+      "name": "The Indian merchants' quarter",
       "icon": "🧺",
       "blurb": "The port of the Indians, he called it, where great ships came from India.",
       "today": "Aden, Yemen",
@@ -45,10 +45,10 @@
       "today": "Aden, Yemen",
       "src": "Ibn Battuta, Rihla"
     },
-    "HOT": {
-      "name": "The heat",
-      "icon": "☀️",
-      "blurb": "A very hot place, he wrote.",
+    "SHM": {
+      "name": "Jabal Shamsan",
+      "icon": "⛰️",
+      "blurb": "The crater rim above the town, with paths up to the cisterns.",
       "today": "Aden, Yemen",
       "src": "Ibn Battuta, Rihla"
     },
@@ -71,6 +71,27 @@
       "icon": "⛵",
       "blurb": "The dirtiest and smelliest town in the world, he said, for its fish and slaughtered camels; he slept on the ship.",
       "today": "Zeila, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "ZEI": {
+      "name": "Zeila",
+      "icon": "🐟",
+      "blurb": "Across the strait, the dirtiest town he had seen, stinking of fish and camels' blood.",
+      "today": "Zeila, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SHP": {
+      "name": "Ships from Calicut and Cambay",
+      "icon": "⛵",
+      "blurb": "Aden was the port for India, and big ships came in from Calicut, Cambay and Quilon.",
+      "today": "Aden, Yemen",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "SIR": {
+      "name": "Sira island",
+      "icon": "🏝️",
+      "blurb": "The rocky island guarding Aden's harbour.",
+      "today": "Aden, Yemen",
       "src": "Ibn Battuta, Rihla"
     },
     "SHK": {
@@ -109,9 +130,9 @@
       "src": "Inscription of 1269"
     },
     "CML": {
-      "name": "Camel butchers",
+      "name": "The camel market",
       "icon": "🐫",
-      "blurb": "Hundreds of camels were slaughtered every day, he says.",
+      "blurb": "Hundreds of camels were sold and slaughtered every day, he says.",
       "today": "Mogadishu, Somalia",
       "src": "Ibn Battuta, Rihla"
     },
@@ -140,6 +161,27 @@
       "name": "The beach",
       "icon": "🏖️",
       "blurb": "The beach landing.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "BTL": {
+      "name": "Betel and rose water",
+      "icon": "🍃",
+      "blurb": "Guests were greeted with betel leaves, areca nuts and rose water.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "PRO": {
+      "name": "The sultan's procession",
+      "icon": "☂️",
+      "blurb": "On Fridays the sultan walked from the mosque under four silk canopies topped with golden birds.",
+      "today": "Mogadishu, Somalia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FIS": {
+      "name": "The fish market",
+      "icon": "🐟",
+      "blurb": "Fish and camel meat for a town that ate well, Ibn Battuta says.",
       "today": "Mogadishu, Somalia",
       "src": "Ibn Battuta, Rihla"
     },
@@ -192,12 +234,12 @@
       "today": "Malindi, Kenya",
       "src": "Horton & Middleton, The Swahili"
     },
-    "PEO": {
-      "name": "The pious townspeople",
-      "icon": "🙏",
-      "blurb": "He found the people religious, chaste and upright.",
+    "TUD": {
+      "name": "Tudor creek",
+      "icon": "🛶",
+      "blurb": "The island's sheltered creek, where dhows anchored.",
       "today": "Mombasa, Kenya",
-      "src": "Ibn Battuta, Rihla"
+      "src": "Kirkman, Men and Monuments on the East African Coast"
     },
     "OLD": {
       "name": "The old harbour",
@@ -213,6 +255,27 @@
       "today": "Mombasa, Kenya",
       "src": "Horton & Middleton, The Swahili"
     },
+    "JLM": {
+      "name": "Jumba la Mtwana",
+      "icon": "🏘️",
+      "blurb": "A stone town of coral houses and mosques up the coast at Mtwapa creek.",
+      "today": "Mtwapa, Kenya",
+      "src": "Kirkman, Men and Monuments on the East African Coast"
+    },
+    "GED": {
+      "name": "Gede",
+      "icon": "🌳",
+      "blurb": "A walled Swahili town in the forest near Malindi, with a great mosque and palace.",
+      "today": "Gede, Kenya",
+      "src": "Kirkman, Gedi: The Palace"
+    },
+    "JAM": {
+      "name": "Jammun fruit",
+      "icon": "🫒",
+      "blurb": "Besides bananas and lemons, the island grew a fruit like an olive with a stone, called jammun.",
+      "today": "Mombasa, Kenya",
+      "src": "Ibn Battuta, Rihla"
+    },
     "HSK": {
       "name": "Husuni Kubwa palace",
       "icon": "🏰",
@@ -227,10 +290,10 @@
       "today": "Kilwa Kisiwani, Tanzania",
       "src": "Chittick, Kilwa"
     },
-    "SLT": {
-      "name": "Sultan al-Hasan, \"father of gifts\"",
-      "icon": "🎁",
-      "blurb": "Sultan al-Hasan, generous and humble. Ibn Battuta saw him give away his own clothes.",
+    "MKT": {
+      "name": "The beach market",
+      "icon": "🐟",
+      "blurb": "Where boats unloaded fish and goods below the town.",
       "today": "Kilwa Kisiwani, Tanzania",
       "src": "Ibn Battuta, Rihla"
     },
@@ -281,6 +344,27 @@
       "icon": "🏘️",
       "blurb": "A stone town on the next island, built later in the century.",
       "today": "Songo Mnara, Tanzania",
+      "src": "Chittick, Kilwa"
+    },
+    "DOM": {
+      "name": "The hall of domes",
+      "icon": "🕌",
+      "blurb": "Sultan al-Hasan added a hall of domes and vaults to the Great Mosque.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "FRY": {
+      "name": "Friday prayer with the sultan",
+      "icon": "🙏",
+      "blurb": "Ibn Battuta prayed beside Sultan al-Hasan in the Great Mosque in 1331.",
+      "today": "Kilwa Kisiwani, Tanzania",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "POL": {
+      "name": "The palace pool",
+      "icon": "💧",
+      "blurb": "An eight-sided bathing pool in the courtyard of the cliff-top palace.",
+      "today": "Kilwa Kisiwani, Tanzania",
       "src": "Chittick, Kilwa"
     },
     "$DHW": {

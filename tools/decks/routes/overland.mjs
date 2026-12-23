@@ -11,7 +11,7 @@ export const meta = {
   country: 'AUS',
   tileSet: 'OverlandTrack',
   region: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.7 (mean 0.23); a game averages 20 rounds and 15.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.8 (mean 0.28); a game averages 19 rounds and 15.7 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

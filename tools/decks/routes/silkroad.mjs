@@ -10,7 +10,7 @@ export const meta = {
   countries: ['TUR', 'UZB', 'CHN'],
   tileSet: 'SilkRoad',
   region: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.2 (mean 0.53); a game averages 25 rounds and 14.8 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.59); a game averages 24 rounds and 15.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const legs = [

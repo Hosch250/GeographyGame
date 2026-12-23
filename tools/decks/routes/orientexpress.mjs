@@ -9,7 +9,7 @@ export const meta = {
   countries: ['FRA', 'ITA', 'AUT', 'TUR'],
   tileSet: 'OrientExpress',
   region: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.86); a game averages 52 rounds and 37.6 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.70); a game averages 34 rounds and 27.4 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const legs = [
@@ -26,6 +26,8 @@ export const legs = [
       ['CDG', 'Charles de Gaulle Airport', 0.5, 2, null, true],
       ['GDL', 'Gare de Lyon', 0.5, 2, null, true],
       ['GDE', 'Gare de l\'Est', 0.5, 2, null, true],
+      ['CON', 'Conciergerie', 0.5, 1],
+      ['ARC', 'Arc de Triomphe rooftop', 0.5, 1],
     ],
   },
   {
@@ -42,6 +44,7 @@ export const legs = [
       ['HAR', 'Harry\'s Bar Bellini', 0.5, 2, 'pm'],
       ['VCE', 'Marco Polo Airport', 0.5, 2, null, true],
       ['SLU', 'Santa Lucia Station', 0.5, 2, null, true],
+      ['CAM', 'Campanile di San Marco', 0.5, 1],
     ],
   },
   {
@@ -58,6 +61,8 @@ export const legs = [
       ['SRS', 'Spanish Riding School', 0.5, 2],
       ['VIE', 'Vienna Airport', 0.5, 2, null, true],
       ['WHB', 'Wien Hauptbahnhof', 0.5, 2, null, true],
+      ['KHM', 'Kunsthistorisches Museum', 0.5, 1],
+      ['NAS', 'Naschmarkt', 0.5, 1, 'am'],
     ],
   },
   {
@@ -73,6 +78,10 @@ export const legs = [
       ['TUR', 'Turkish delight and tea', 0.5, 2],
       ['IST', 'Istanbul Airport', 0.5, 2, null, true],
       ['SIR', 'Sirkeci Station', 0.5, 2, null, true],
+      ['GAL', 'Galata Tower', 0.5, 1],
+      ['PRI', 'Princes\' Islands (Büyükada)', 1, 1],
+      ['EDI', 'Edirne Selimiye Mosque', 1, 1],
+      ['BRS', 'Bursa and Uludağ', 1, 1],
     ],
   },
 ];
@@ -84,6 +93,9 @@ export const travel = [
   ['$DAN', 'Danube night train via Budapest', 'WHB', 'SIR', 2],
   ['$BUC', 'Bucharest stopover', 'WHB', 'SIR', 2],
   ['$NJT', 'Nightjet sleeper', 'SLU', 'WHB', 2],
+  ['$FVE', 'Flight from Paris to Venice', 'CDG', 'VCE', 1],
+  ['$FVI', 'Flight from Venice to Vienna', 'VCE', 'VIE', 1],
+  ['$FIS', 'Flight from Vienna to Istanbul', 'VIE', 'IST', 1],
 ];
 
 // days count the travel days: Paris 1-2, travel, Venice 4-5, travel, Vienna 7-8, travel, Istanbul 10-11
@@ -100,16 +112,19 @@ export const icons = {
   RIE: '📍', HEU: '🍷', SRS: '📍', VIE: '✈️', WHB: '🚉', HAS: '📍', TOP: '🏰', BLM: '🕌', GBZ: '🛍️', CIS: '⛪',
   BOS: '⛴️', PER: '🏰', HAM: '♨️', TUR: '☕', IST: '✈️', SIR: '🚉', $SIM: '🚂', $ALP: '🚆', $SEM: '🚂', $DAN: '🚂',
   $BUC: '🚆', $NJT: '🚂', '~SNO': '🌨️', '~ACQ': '🌊', '~STR': '🪧',
+  $FVE: '✈️', $FVI: '✈️', $FIS: '✈️', CON: '⛓️', ARC: '🏛️', CAM: '🗼', KHM: '🖼️', NAS: '🧺', GAL: '🗼',
+  PRI: '🚲', EDI: '🕌', BRS: '⛷️',
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'SLU': 3, 'WHB': 2, 'SIR': 2, 'BAS': 2, 'BEL': 2, 'BUR': 2, 'CIC': 2, 'DOG': 2, 'GCA': 2, 'GDE': 2,
-  'GDL': 2, 'GON': 2, 'HAR': 2, 'HEU': 2, 'HOF': 2, 'KAF': 2, 'MUR': 2, 'OPE': 2, 'RIA': 2, 'RIE': 2,
-  'SAC': 2, 'SCH': 2, 'SMS': 2, 'SRS': 2, 'STE': 2, 'VCE': 2, 'VIE': 2, 'BLM': 2, 'BOS': 2, 'CAF': 2,
-  'CDG': 2, 'CIS': 2, 'EIF': 2, 'GBZ': 2, 'HAM': 2, 'HAS': 2, 'IST': 2, 'LOU': 2, 'MON': 2, 'NDP': 2,
-  'ORS': 2, 'PER': 2, 'SEI': 2, 'TOP': 2, 'TRA': 2, 'TUR': 2, '$ALP': 2, '$BUC': 2, '$DAN': 2, '$NJT': 2,
-  '$SEM': 2, '$SIM': 2,
+  '$ALP': 2, '$BUC': 2, '$DAN': 2, '$FIS': 1, '$FVE': 1, '$FVI': 1, '$NJT': 2, '$SEM': 2, '$SIM': 2, 'WHB': 2,
+  'SIR': 2, 'SLU': 2, 'IST': 2, 'VIE': 2, 'VCE': 2, 'CDG': 1, 'GDE': 1, 'GDL': 1, 'BLM': 1, 'BOS': 1,
+  'BRS': 1, 'CIS': 1, 'EDI': 1, 'GAL': 1, 'GBZ': 1, 'HAM': 1, 'HAS': 1, 'PER': 1, 'PRI': 1, 'TOP': 1,
+  'TUR': 1, 'BEL': 1, 'HEU': 1, 'HOF': 1, 'KAF': 1, 'KHM': 1, 'NAS': 1, 'OPE': 1, 'RIE': 1, 'SAC': 1,
+  'SCH': 1, 'SRS': 1, 'STE': 1, 'ARC': 1, 'BAS': 1, 'BUR': 1, 'CAF': 1, 'CAM': 1, 'CIC': 1, 'CON': 1,
+  'DOG': 1, 'EIF': 1, 'GCA': 1, 'GON': 1, 'HAR': 1, 'LOU': 1, 'MON': 1, 'MUR': 1, 'NDP': 1, 'ORS': 1,
+  'RIA': 1, 'SEI': 1, 'SMS': 1, 'TRA': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

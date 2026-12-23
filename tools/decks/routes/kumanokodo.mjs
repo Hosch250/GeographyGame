@@ -11,7 +11,7 @@ export const meta = {
   country: 'JPN',
   tileSet: 'KumanoKodo',
   region: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.9 (mean 0.32); a game averages 23 rounds and 18.2 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.0 (mean 0.35); a game averages 21 rounds and 18.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

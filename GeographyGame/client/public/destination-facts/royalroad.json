@@ -72,6 +72,27 @@
       "today": "The Gediz valley, Turkey",
       "src": "Herodotus 5.52"
     },
+    "CYB": {
+      "name": "The temple of Cybebe",
+      "icon": "🛕",
+      "blurb": "The Lydian mother goddess's temple in the lower town.",
+      "today": "Sart, Turkey",
+      "src": "Herodotus 5.102"
+    },
+    "GYG": {
+      "name": "The Gygaean Lake",
+      "icon": "🌊",
+      "blurb": "The lake beside the royal burial mounds, said to be made by the Lydian kings.",
+      "today": "Marmara Gölü, Turkey",
+      "src": "Herodotus 1.93"
+    },
+    "GRF": {
+      "name": "The gold refinery",
+      "icon": "🔥",
+      "blurb": "Furnaces by the Pactolus where gold was parted from silver.",
+      "today": "Sart, Turkey",
+      "src": "Ramage and Craddock, King Croesus' Gold"
+    },
     "HLY": {
       "name": "The gates of the Halys",
       "icon": "🚪",
@@ -143,6 +164,27 @@
       "today": "The Euphrates, Turkey",
       "src": "Herodotus 5.52"
     },
+    "STN": {
+      "name": "A royal road station",
+      "icon": "🏠",
+      "blurb": "Herodotus counted 111 stations with fine inns on the road, three months' walk from Sardis to Susa.",
+      "today": "Central Anatolia, Turkey",
+      "src": "Herodotus 5.52–53"
+    },
+    "MID": {
+      "name": "Midas City",
+      "icon": "🗿",
+      "blurb": "Cliff façades carved by the Phrygians, one inscribed with Midas's name.",
+      "today": "Yazılıkaya, Turkey",
+      "src": "Haspels, The Highlands of Phrygia"
+    },
+    "PRS": {
+      "name": "Persian estates",
+      "icon": "🔥",
+      "blurb": "Persian nobles held lands here, and Cappadocia kept their fire rituals for centuries.",
+      "today": "Cappadocia, Turkey",
+      "src": "Strabo 15.3.15"
+    },
     "CTD": {
       "name": "The citadel",
       "icon": "🏰",
@@ -178,12 +220,12 @@
       "today": "Bisotun, Iran",
       "src": "The Behistun inscription"
     },
-    "ARM": {
-      "name": "Armenian traders",
-      "icon": "🧺",
-      "blurb": "Armenians floated wine down the river in round boats of hide.",
-      "today": "Northern Iraq",
-      "src": "Herodotus 1.194"
+    "ASR": {
+      "name": "The ruins of Assur",
+      "icon": "🏛️",
+      "blurb": "The old Assyrian capital on the Tigris, its temples in ruins.",
+      "today": "Qal'at Sherqat, Iraq",
+      "src": "Xenophon, Anabasis 2.4"
     },
     "PLM": {
       "name": "Date palms",
@@ -212,6 +254,27 @@
       "blurb": "When a sacred horse drowned in it, Cyrus punished the river by splitting it into 360 channels.",
       "today": "The Diyala, Iraq",
       "src": "Herodotus 1.189"
+    },
+    "RFT": {
+      "name": "Hide boats down the river",
+      "icon": "🛶",
+      "blurb": "Round boats of hide on willow frames floated cargo down from Armenia, carrying a donkey to walk home.",
+      "today": "Tigris, Iraq",
+      "src": "Herodotus 1.194"
+    },
+    "KAL": {
+      "name": "The ruins of Kalhu",
+      "icon": "🏚️",
+      "blurb": "Another fallen Assyrian capital on the Tigris, its great walls deserted.",
+      "today": "Nimrud, Iraq",
+      "src": "Xenophon, Anabasis 3.4"
+    },
+    "JRW": {
+      "name": "Sennacherib's aqueduct",
+      "icon": "🌉",
+      "blurb": "A stone aqueduct of 690 BC that carried water across a valley to Nineveh.",
+      "today": "Jerwan, Iraq",
+      "src": "Jacobsen and Lloyd, Sennacherib's Aqueduct at Jerwan"
     },
     "APD": {
       "name": "The Apadana",
@@ -282,6 +345,27 @@
       "blurb": "The gate of the royal city.",
       "today": "Shush, Iran",
       "src": "Herodotus 5.53"
+    },
+    "OIL": {
+      "name": "The wells of Ardericca",
+      "icon": "🛢️",
+      "blurb": "Near Susa a well gave bitumen, salt and oil, where Darius settled the captured Eretrians.",
+      "today": "Khuzestan, Iran",
+      "src": "Herodotus 6.119"
+    },
+    "PDS": {
+      "name": "The king's paradise garden",
+      "icon": "🌳",
+      "blurb": "A walled park of fruit trees and game, as every Persian palace had.",
+      "today": "Shush, Iran",
+      "src": "Xenophon, Oeconomicus 4.20–21"
+    },
+    "CZB": {
+      "name": "Chogha Zanbil",
+      "icon": "🏛️",
+      "blurb": "A vast Elamite ziggurat outside Susa, already 700 years old.",
+      "today": "Khuzestan, Iran",
+      "src": "Ghirshman, Tchoga Zanbil"
     },
     "$ANG": {
       "name": "The royal relay riders",

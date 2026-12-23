@@ -1,5 +1,5 @@
 // Plays bot games with a route deck (a trail or journey, routelib.mjs) and reports how long they take.
-//   node simulate.mjs incatrail [--players 4] [--games 1000] [--seed 1] [--cap 400]
+//   node simulate.mjs incatrail [--players 4] [--games 1000] [--seed 1] [--cap 400] [--shuffles 15]
 //
 // The rules are the game's (Game.Turns.cs): routes start empty; a turn is a draw (the deck, or the top of a discard pile
 // that isn't blocked by weather) and then a placement in an empty slot the tile fits, or a discard. A weather tile
@@ -12,14 +12,15 @@
 //
 // The bots take a discard tile when it fits their route, and place a tile where it leaves the most options open:
 // the sum over empty slots of log(1 + places that could still go there). A game still going after --cap rounds
-// (turns per player) counts as stalled, at cap + 1 rounds.
+// (turns per player) counts as stalled, at cap + 1 rounds, and so does one past --shuffles reshuffles (15, as the city
+// and country simulator stops); a stalled game counts as shuffles + 1 reshuffles.
 //
 // It reports rounds before a win and tiles put back per game (balance.mjs balances on the put-backs).
 //
-// As a library: createRouteSim({ buildDeck, slots, players, games, seed, cap }) gives { stats(counts, n), report }.
+// As a library: createRouteSim({ buildDeck, slots, players, games, seed, cap, shuffles }) gives { stats(counts, n), report }.
 import { isMain, loadRoute, parseArgs, rules, slotsOf } from './routelib.mjs';
 
-export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, seed: startSeed = 1, cap = 80 }) {
+export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, seed: startSeed = 1, cap = 80, shuffles: maxShuffles = 15 }) {
   let seed;
   const rand = () => {
     seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
@@ -107,9 +108,9 @@ export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, se
           }
           if (!deck.length) {
             const pool = piles.flatMap((pile) => pile.splice(0, pile.length - 1));
-            if (!pool.length) return { rounds: cap + 1, reshuffles, stalled: true };
+            if (!pool.length) return { rounds: cap + 1, reshuffles: maxShuffles + 1, stalled: true };
             deck.push(...shuffle(pool));
-            reshuffles++;
+            if (++reshuffles > maxShuffles) return { rounds: cap + 1, reshuffles: maxShuffles + 1, stalled: true };
           }
           const t = deck.shift();
           if (t.weatherDay) {
@@ -133,7 +134,7 @@ export function createRouteSim({ buildDeck, slots, players = 4, games = 1000, se
         refill();
       }
     }
-    return { rounds: cap + 1, reshuffles, stalled: true };
+    return { rounds: cap + 1, reshuffles: maxShuffles + 1, stalled: true };
   }
 
   function stats(counts = {}, n = games) {
@@ -168,7 +169,7 @@ if (isMain(import.meta.url)) {
   const args = parseArgs();
   const mod = await loadRoute(args._[0] ?? 'incatrail');
   const slots = slotsOf(mod);
-  const sim = createRouteSim({ buildDeck: mod.buildDeck, slots, players: Number(args.players ?? 4), games: Number(args.games ?? 1000), seed: Number(args.seed ?? 1), cap: Number(args.cap ?? 400) });
+  const sim = createRouteSim({ buildDeck: mod.buildDeck, slots, players: Number(args.players ?? 4), games: Number(args.games ?? 1000), seed: Number(args.seed ?? 1), cap: Number(args.cap ?? 400), shuffles: Number(args.shuffles ?? 15) });
   const t0 = Date.now();
   sim.report(sim.stats());
   console.log(`${((Date.now() - t0) / 1000).toFixed(1)} s`);

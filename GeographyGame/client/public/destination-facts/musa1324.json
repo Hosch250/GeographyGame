@@ -31,16 +31,15 @@
       "today": "Mali or Guinea",
       "src": "Al-Umari, Masalik al-Absar"
     },
-    "SLV": {
-      "name": "Five hundred servants with gold staffs",
-      "icon": "🥇",
-      "blurb": "Later accounts tell of hundreds of servants carrying gold staffs.",
-      "today": "Mali or Guinea",
-      "src": "Al-Umari; later chronicles",
-      "debated": "The numbers grew with each retelling."
+    "TRS": {
+      "name": "The royal treasury",
+      "icon": "💰",
+      "blurb": "Where the mansa's gold was kept, some of it in nuggets too large to lift.",
+      "today": "Mali",
+      "src": "al-Umari, Masalik al-Absar"
     },
     "CML": {
-      "name": "Eighty camels",
+      "name": "The camel lines",
       "icon": "🐫",
       "blurb": "Camels carried gold dust for the journey, 80 loads by one account.",
       "today": "Mali or Guinea",
@@ -75,6 +74,27 @@
       "today": "Mali",
       "src": "Ibn Battuta, Rihla"
     },
+    "SNK": {
+      "name": "The Sankarani river",
+      "icon": "🌊",
+      "blurb": "The river by the capital, linking it to the Niger.",
+      "today": "Guinea and Mali",
+      "src": "Levtzion, Ancient Ghana and Mali"
+    },
+    "KLA": {
+      "name": "The kola market",
+      "icon": "🌰",
+      "blurb": "Kola nuts from the southern forests, chewed by everyone, were traded in the capital.",
+      "today": "Mali",
+      "src": "Levtzion, Ancient Ghana and Mali"
+    },
+    "BMB": {
+      "name": "The goldfields",
+      "icon": "🪙",
+      "blurb": "Musa's gold came from fields worked by peoples who paid tribute but kept the mining to themselves.",
+      "today": "Bambuk and Bure, Mali and Guinea",
+      "src": "al-Umari, Masalik al-Absar"
+    },
     "MRK": {
       "name": "The desert market",
       "icon": "🧺",
@@ -97,7 +117,7 @@
       "src": "Ibn Battuta, Rihla"
     },
     "GVR": {
-      "name": "The mansa's governor",
+      "name": "The governor's house",
       "icon": "👑",
       "blurb": "The mansa's governor received merchants through an interpreter.",
       "today": "Oualata, Mauritania",
@@ -125,7 +145,7 @@
       "src": "Ibn Battuta, Rihla"
     },
     "MSF": {
-      "name": "The Massufa guides",
+      "name": "The Massufa tents",
       "icon": "🧭",
       "blurb": "Berber guides of the Massufa led the caravans.",
       "today": "Sahara",
@@ -145,22 +165,43 @@
       "today": "Sahara",
       "src": "Ibn Battuta, Rihla"
     },
-    "NSR": {
-      "name": "Sultan al-Nasir Muhammad",
-      "icon": "👑",
-      "blurb": "The Mamluk sultan al-Nasir Muhammad received him.",
-      "today": "Cairo, Egypt",
-      "src": "Al-Umari, Masalik al-Absar"
+    "TKD": {
+      "name": "Takedda copper",
+      "icon": "🥉",
+      "blurb": "Musa said copper from a town in his realm, traded south for gold, was his best revenue after gold.",
+      "today": "Azelik, Niger",
+      "src": "al-Umari, Masalik al-Absar"
     },
-    "PRS": {
-      "name": "Refusing to kiss the ground",
-      "icon": "🙏",
-      "blurb": "Musa refused at first to kiss the ground before the sultan, then bowed, saying he bowed to God.",
+    "TGZ": {
+      "name": "The salt mines of Taghaza",
+      "icon": "🧂",
+      "blurb": "Mali's salt came from Taghaza, where even the houses were built of salt blocks.",
+      "today": "Taghaza, Mali",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "TUA": {
+      "name": "The Tuat oases",
+      "icon": "🌴",
+      "blurb": "A chain of oases on the road north, where caravans watered before the long crossing.",
+      "today": "Touat, Algeria",
+      "src": "Levtzion, Ancient Ghana and Mali"
+    },
+    "BYN": {
+      "name": "Bayn al-Qasrayn",
+      "icon": "🏛️",
+      "blurb": "The grand street of Cairo, lined with al-Nasir's and Qalawun's buildings.",
       "today": "Cairo, Egypt",
-      "src": "Al-Umari, Masalik al-Absar"
+      "src": "al-Maqrizi, Khitat"
+    },
+    "ITM": {
+      "name": "The mosque of Ibn Tulun",
+      "icon": "🕌",
+      "blurb": "Cairo's oldest great mosque, with its spiral minaret.",
+      "today": "Cairo, Egypt",
+      "src": "al-Maqrizi, Khitat"
     },
     "QRF": {
-      "name": "Camped at Qarafa",
+      "name": "The Qarafa camp",
       "icon": "⛺",
       "blurb": "He camped at the Qarafa, outside the city.",
       "today": "Cairo, Egypt",
@@ -173,12 +214,12 @@
       "today": "Cairo, Egypt",
       "src": "Al-Umari, Masalik al-Absar"
     },
-    "PRC": {
-      "name": "The price of gold falls",
-      "icon": "📉",
-      "blurb": "So much gold flooded Cairo that its value was still low twelve years later.",
+    "GSM": {
+      "name": "The goldsmiths' market",
+      "icon": "💍",
+      "blurb": "The street of goldsmiths and money changers, where Mali's gold was sold.",
       "today": "Cairo, Egypt",
-      "src": "Al-Umari, Masalik al-Absar"
+      "src": "al-Maqrizi, Khitat"
     },
     "AZH": {
       "name": "Al-Azhar",
@@ -214,6 +255,27 @@
       "blurb": "The Nile.",
       "today": "Cairo, Egypt",
       "src": "Al-Umari, Masalik al-Absar"
+    },
+    "CTD": {
+      "name": "The Citadel",
+      "icon": "🏰",
+      "blurb": "Saladin's fortress on the Muqattam, seat of the Mamluk sultans, where Musa was received.",
+      "today": "Cairo, Egypt",
+      "src": "al-Maqrizi, Khitat"
+    },
+    "BLQ": {
+      "name": "The port of Bulaq",
+      "icon": "⚓",
+      "blurb": "The new river port on land the Nile had left, growing fast in al-Nasir's reign.",
+      "today": "Cairo, Egypt",
+      "src": "al-Maqrizi, Khitat"
+    },
+    "HRS": {
+      "name": "The horse market",
+      "icon": "🐎",
+      "blurb": "Horses were traded in the square below the Citadel.",
+      "today": "Cairo, Egypt",
+      "src": "al-Maqrizi, Khitat"
     },
     "KBA": {
       "name": "The Kaaba",
@@ -284,6 +346,27 @@
       "blurb": "The road through the Hijaz.",
       "today": "Saudi Arabia",
       "src": "Al-Umari, Masalik al-Absar"
+    },
+    "HRA": {
+      "name": "The cave of Hira",
+      "icon": "⛰️",
+      "blurb": "The hill outside Mecca with the cave where the Prophet received his first revelation.",
+      "today": "Mecca, Saudi Arabia",
+      "src": "Ibn Jubayr, Rihla"
+    },
+    "BQI": {
+      "name": "Al-Baqi cemetery",
+      "icon": "🪦",
+      "blurb": "Medina's cemetery, where the Prophet's family and companions are buried.",
+      "today": "Medina, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
+    },
+    "TAF": {
+      "name": "The gardens of Taif",
+      "icon": "🍇",
+      "blurb": "The cool hill town above Mecca whose fruit fed the pilgrims.",
+      "today": "Taif, Saudi Arabia",
+      "src": "Ibn Battuta, Rihla"
     },
     "$SAH": {
       "name": "Into the Sahara",

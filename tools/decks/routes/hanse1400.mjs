@@ -12,7 +12,7 @@ export const meta = {
   tileSet: 'HanseaticLeague',
   era: 'then',
   year: 1400,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.65); a game averages 34 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.68); a game averages 32 rounds and 18.7 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -22,8 +22,9 @@ export const legs = [
   {
     name: 'Bruges', days: 2, full: [], places: [
       p('KNT', 'The Hanse kontor'), p('BRS', 'The Bourse inn'), p('CLH', 'The cloth hall'),
-      p('BLF', 'The belfry'), p('CRN', 'The great crane'), p('ITL', 'Italian bankers'),
+      p('BLF', 'The belfry'), p('CRN', 'The great crane'), p('ITL', 'The Italian loggias'),
       p('TAV', 'A Flemish tavern', 'pm'), p('BEG', 'The beguinage'), g('DAM', 'Damme'), g('SLS', 'Sluis'),
+      p('MKT', 'The Markt'), p('STH', 'The new town hall'), p('BLD', 'The Holy Blood procession'),
     ],
   },
   {
@@ -31,20 +32,23 @@ export const legs = [
       p('HLT', 'The Holsten gate'), p('RTH', 'The town hall'), p('MAR', 'St Mary\'s'),
       p('DIE', 'The Hansetag'), p('SLT', 'The salt warehouses'), p('HSP', 'The Holy Spirit hospital'),
       p('SCH', 'The Schiffergesellschaft', 'pm'), p('CGH', 'A cog on the slip'), g('TRV', 'The Trave quay'), g('HMB', 'The road to Hamburg'),
+      p('BRK', 'The Burgkloster'), p('SCN', 'The Scania herring market'), p('STK', 'Stockfish from Bergen'),
     ],
   },
   {
     name: 'Visby', days: 2, full: [], places: [
       p('WLL', 'The ring wall'), p('KRT', 'The Kruttornet'), p('STM', 'St Mary\'s of the Germans'),
-      p('WRH', 'Stone warehouses'), p('GTL', 'Gotland farmers\' market'), p('LAW', 'The Visby sea law'),
-      p('VTL', 'The Victual Brothers', 'pm'), p('RUN', 'Church ruins'), g('HAV', 'The harbour'), g('ALM', 'Almedalen'),
+      p('WRH', 'Stone warehouses'), p('GTL', 'Gotland farmers\' market'), p('LRS', 'St Lars and St Drotten'),
+      p('ALE', 'A harbour alehouse', 'pm'), p('RUN', 'Church ruins'), g('HAV', 'The harbour'), g('ALM', 'Almedalen'),
+      p('CHU', 'Gotland\'s country churches'), p('SPT', 'The sea gate'), p('NIC', 'St Nicholas\'s friary'),
     ],
   },
   {
     name: 'Novgorod', days: 2, full: [], places: [
       p('PTH', 'The Peterhof'), p('STP', 'St Peter\'s church storehouse'), p('KRM', 'The Kremlin'),
-      p('SOF', 'St Sophia'), p('VCH', 'The veche bell'), p('FUR', 'Fur and wax market'),
-      p('BRB', 'Birch-bark letters'), p('YRS', 'Yaroslav\'s court'), g('VLK', 'The Volkhov wharf'), g('NVA', 'The Neva mouth'),
+      p('SOF', 'St Sophia'), p('VCH', 'The veche square'), p('FUR', 'Fur and wax market'),
+      p('YUR', 'The Yuriev monastery'), p('YRS', 'Yaroslav\'s court'), g('VLK', 'The Volkhov wharf'), g('NVA', 'The Neva mouth'),
+      p('GOT', 'The Gotland yard'), p('VBR', 'The great bridge'), p('NCK', 'St Nicholas at Yaroslav\'s Court'),
     ],
   },
 ];
@@ -66,9 +70,11 @@ export const weather = [
 export const icons = {
   KNT: '🏢', BRS: '🏨', CLH: '🧵', BLF: '🔔', CRN: '🏗️', ITL: '🏦', TAV: '🍺', BEG: '⛪', DAM: '⚓', SLS: '⚓',
   HLT: '🚪', RTH: '🏛️', MAR: '⛪', DIE: '⚖️', SLT: '🧂', HSP: '🏥', SCH: '🍺', CGH: '⛵', TRV: '⚓', HMB: '🛣️',
-  WLL: '🧱', KRT: '🗼', STM: '⛪', WRH: '📦', GTL: '🧺', LAW: '📜', VTL: '🏴‍☠️', RUN: '⛪', HAV: '⚓', ALM: '🌳',
-  PTH: '🏢', STP: '⛪', KRM: '🏰', SOF: '⛪', VCH: '🔔', FUR: '🦊', BRB: '📜', YRS: '🏛️', VLK: '⚓', NVA: '🌊',
+  WLL: '🧱', KRT: '🗼', STM: '⛪', WRH: '📦', GTL: '🧺', LRS: '⛪', ALE: '🍺', RUN: '⛪', HAV: '⚓', ALM: '🌳',
+  PTH: '🏢', STP: '⛪', KRM: '🏰', SOF: '⛪', VCH: '🔔', FUR: '🦊', YUR: '⛪', YRS: '🏛️', VLK: '⚓', NVA: '🌊',
   $ZND: '⛵', $OVR: '🛞', $COG: '⛵', $BAL: '⛵', $GLF: '⛵', $LDG: '🛶', '~STM': '🌊', '~PIR': '🏴‍☠️',
+  MKT: '🧺', STH: '🏛️', BLD: '✝️', BRK: '⛪', SCN: '🐟', STK: '🐟', CHU: '⛪', SPT: '🚪', NIC: '⛪', GOT: '🏬',
+  VBR: '🌉', NCK: '⛪',
 };
 
 // For the Guidebook. Around 1400 the German Hanse ran the trade of northern Europe from four great kontors: Bruges,
@@ -99,8 +105,8 @@ export const history = {
   STM: { now: 'Visby, Sweden', src: 'Yrwing, Visby', text: 'The German merchants\' church, consecrated in 1225, now the cathedral.' },
   WRH: { now: 'Visby, Sweden', src: 'Yrwing, Visby', text: 'Tall stone merchant houses with storerooms in their gables.' },
   GTL: { now: 'Visby, Sweden', src: 'Yrwing, Visby', text: 'Gotland\'s farmers had once traded far and wide themselves.' },
-  LAW: { now: 'Visby, Sweden', src: 'Dollinger, The German Hansa', text: 'A code of sea law known by Visby\'s name.' },
-  VTL: { now: 'Visby, Sweden', src: 'Dollinger, The German Hansa', text: 'Privateers turned pirates held Visby from 1394 until the Teutonic Order drove them out in 1398.' },
+  LRS: { now: 'Visby, Sweden', src: 'Yrwing, Visby: Hansestad på Gotland', text: 'Twin churches of the Gotland farmers in the town, side by side.' },
+  ALE: { now: 'Visby, Sweden', src: 'Yrwing, Visby: Hansestad på Gotland', text: 'Sailors and merchants drank by the harbour.' },
   RUN: { now: 'Visby, Sweden', src: 'Yrwing, Visby', text: 'Visby had over a dozen churches, all in use in 1400. Most fell to ruin after the 1500s.' },
   HAV: { now: 'Visby, Sweden', src: 'Yrwing, Visby', text: 'The harbour.' },
   ALM: { now: 'Visby, Sweden', src: 'Yrwing, Visby', text: 'The old harbour basin, later a park.' },
@@ -108,9 +114,9 @@ export const history = {
   STP: { now: 'Velikiy Novgorod, Russia', src: 'Dollinger, The German Hansa', text: 'The kontor\'s stone church doubled as its warehouse and strongroom.' },
   KRM: { now: 'Velikiy Novgorod, Russia', src: 'Birnbaum, Lord Novgorod the Great', text: 'The walled citadel by the river.' },
   SOF: { now: 'Velikiy Novgorod, Russia', src: 'Birnbaum, Lord Novgorod the Great', text: 'The cathedral of Holy Wisdom, built in the 1040s.' },
-  VCH: { now: 'Velikiy Novgorod, Russia', src: 'Birnbaum, Lord Novgorod the Great', text: 'The bell that called Novgorod\'s citizens\' assembly. Moscow carried it off in 1478.' },
+  VCH: { now: 'Velikiy Novgorod, Russia', src: 'Birnbaum, Lord Novgorod the Great', text: 'The square where the bell called Novgorod\'s citizens to their assembly.' },
   FUR: { now: 'Velikiy Novgorod, Russia', src: 'Dollinger, The German Hansa', text: 'Furs and wax went west; cloth, salt and silver came east.' },
-  BRB: { now: 'Velikiy Novgorod, Russia', src: 'Yanin, Novgorod birch-bark letters', text: 'Townspeople wrote notes on birch bark. Over a thousand have been dug up since 1951.' },
+  YUR: { now: 'Veliky Novgorod, Russia', src: 'Novgorod First Chronicle', text: 'A princely monastery south of town on the Volkhov.' },
   YRS: { now: 'Velikiy Novgorod, Russia', src: 'Birnbaum, Lord Novgorod the Great', text: 'The market side of the city, across the river from the citadel.' },
   VLK: { now: 'Velikiy Novgorod, Russia', src: 'Dollinger, The German Hansa', text: 'Goods came up the Volkhov in river boats.' },
   NVA: { now: 'Saint Petersburg, Russia', src: 'Dollinger, The German Hansa', text: 'Ships transferred cargo at the mouth of the Neva.' },
@@ -122,15 +128,28 @@ export const history = {
   $LDG: { src: 'Dollinger, The German Hansa', text: 'Up the Volkhov from Lake Ladoga in hired river boats.' },
   '~STM': { src: 'Dollinger, The German Hansa', text: 'Ships wintered in port; storms sank many that did not. It locks day 3 until the next turn of whoever drew it.' },
   '~PIR': { src: 'Dollinger, The German Hansa', text: 'Pirates like Klaus Störtebeker, executed in Hamburg in 1401, preyed on the cogs. It locks day 9 until the next turn of whoever drew it.' },
+  MKT: { now: 'Bruges, Belgium', src: 'Dollinger, The German Hansa', text: 'The great market square, at the heart of the richest trading city in northern Europe.' },
+  STH: { now: 'Bruges, Belgium', src: 'Nicholas, Medieval Flanders', text: 'The Gothic town hall on the Burg, begun in 1376 and one of the oldest in the Low Countries.' },
+  BLD: { now: 'Bruges, Belgium', src: 'Nicholas, Medieval Flanders', text: 'Every May the relic said to be Christ\'s blood was carried round the town, as it still is.' },
+  BRK: { now: 'Lübeck, Germany', src: 'Dollinger, The German Hansa', text: 'The Dominican friary at the north gate, built on the site of the old castle.' },
+  SCN: { now: 'Skanör, Sweden', src: 'Dollinger, The German Hansa', text: 'Each autumn the Hanse salted Baltic herring on the Scania beaches with Lüneburg salt shipped from Lübeck.' },
+  STK: { now: 'Bergen, Norway', src: 'Dollinger, The German Hansa', text: 'Dried cod from the Bergen kontor came south through Lübeck in exchange for grain.' },
+  CHU: { now: 'Gotland, Sweden', src: 'Roosval, Die Kirchen Gotlands', text: 'Over 90 stone churches built by Gotland\'s farmers stand around the island.' },
+  SPT: { now: 'Visby, Sweden', src: 'Yrwing, Visby: Hansestad på Gotland', text: 'The harbour gate in the ring wall, through which merchants carried goods from the ships.' },
+  NIC: { now: 'Visby, Sweden', src: 'Dollinger, The German Hansa', text: 'The Dominicans\' great church, founded in 1230, one of the town\'s many stone churches.' },
+  GOT: { now: 'Veliky Novgorod, Russia', src: 'Dollinger, The German Hansa', text: 'The Gotlanders\' older trading yard, with its church of St Olaf.' },
+  VBR: { now: 'Veliky Novgorod, Russia', src: 'Novgorod First Chronicle', text: 'The bridge over the Volkhov joining the Sophia side and the trading side.' },
+  NCK: { now: 'Veliky Novgorod, Russia', src: 'Novgorod First Chronicle', text: 'The prince\'s cathedral of 1113 on the trading side of the Volkhov, by the market.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'ALM': 2, 'HAV': 2, 'HMB': 2, 'TRV': 2, 'DAM': 2, 'NVA': 2, 'SLS': 2, 'VLK': 2, 'BEG': 2, 'BLF': 2,
-  'BRB': 2, 'BRS': 2, 'CGH': 2, 'CLH': 2, 'CRN': 2, 'DIE': 2, 'FUR': 2, 'GTL': 2, 'HLT': 2, 'HSP': 2,
-  'ITL': 2, 'KNT': 2, 'KRM': 2, 'KRT': 2, 'LAW': 2, 'MAR': 2, 'PTH': 2, 'RTH': 2, 'RUN': 2, 'SCH': 2,
-  'SLT': 2, 'SOF': 2, 'STM': 2, 'STP': 1, 'TAV': 1, 'VCH': 1, 'VTL': 1, 'WLL': 1, 'WRH': 1, 'YRS': 1,
-  '$BAL': 1, '$COG': 1, '$GLF': 1, '$LDG': 1, '$OVR': 1, '$ZND': 1,
+  '$BAL': 1, '$COG': 1, '$GLF': 1, '$LDG': 1, '$OVR': 1, '$ZND': 1, 'ALM': 2, 'HAV': 2, 'HMB': 2, 'TRV': 2,
+  'DAM': 2, 'NVA': 2, 'SLS': 2, 'VLK': 2, 'ALE': 1, 'BEG': 2, 'BLD': 2, 'BLF': 2, 'BRK': 1, 'BRS': 2,
+  'CGH': 2, 'CHU': 1, 'CLH': 2, 'CRN': 2, 'DIE': 2, 'FUR': 2, 'GOT': 1, 'GTL': 2, 'HLT': 1, 'HSP': 1,
+  'ITL': 1, 'KNT': 1, 'KRM': 1, 'KRT': 1, 'LRS': 1, 'MAR': 1, 'MKT': 1, 'NCK': 1, 'NIC': 1, 'PTH': 1,
+  'RTH': 1, 'RUN': 1, 'SCH': 1, 'SCN': 1, 'SLT': 1, 'SOF': 1, 'SPT': 1, 'STH': 1, 'STK': 1, 'STM': 1,
+  'STP': 1, 'TAV': 1, 'VBR': 1, 'VCH': 1, 'WLL': 1, 'WRH': 1, 'YRS': 1, 'YUR': 2,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

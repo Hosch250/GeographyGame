@@ -9,7 +9,7 @@ export const meta = {
   country: 'USA',
   tileSet: 'PacificCrestTrail',
   region: 0,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.2 (mean 0.03); a game averages 18 rounds and 11.2 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 0.2 (mean 0.02); a game averages 16 rounds and 11.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];

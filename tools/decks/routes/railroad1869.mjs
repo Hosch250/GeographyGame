@@ -12,7 +12,7 @@ export const meta = {
   tileSet: 'TranscontinentalRailroad',
   era: 'then',
   year: 1869,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.69); a game averages 35 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.72); a game averages 32 rounds and 18.1 tiles put back (0.1% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -24,6 +24,7 @@ export const legs = [
       p('UPD', 'The Union Pacific depot'), p('MSR', 'The Missouri ferry'), p('TKT', 'A ticket west'),
       p('PLM', 'A Pullman sleeper'), p('IMM', 'The emigrant car'), p('HTL', 'The Herndon House'),
       p('SHP', 'The railroad shops'), p('TEL', 'The telegraph office'), g('PLT', 'The Platte line'), g('CNB', 'Council Bluffs'),
+      p('CZN', 'The Cozzens House'), p('FTO', 'Sherman Barracks'), p('DOD', 'The Dodge house'),
     ],
   },
   {
@@ -31,20 +32,23 @@ export const legs = [
       p('HLT', 'Hell on Wheels town'), p('SHR', 'Sherman Summit'), p('DLB', 'Dale Creek Bridge'),
       p('FRT', 'Fort D. A. Russell'), p('CTL', 'Cattle pens'), p('SAL', 'A saloon', 'pm'),
       p('BUF', 'Buffalo from the train'), p('LRM', 'Laramie'), g('DEP', 'The Cheyenne depot'), g('YRD', 'The rail yard'),
+      p('MAG', 'The Magic City of the Plains'), p('FSN', 'Fort Sanders'), p('CSM', 'The Casements\' work train'),
     ],
   },
   {
     name: 'Promontory', days: 2, full: [], places: [
-      p('GSP', 'The golden spike'), p('DNE', '"DONE"'), p('JUP', 'The Jupiter'),
-      p('ENG', 'Engine No. 119'), p('TEN', 'Ten miles of track in a day'), p('CHN', 'Chinese track crews'),
-      p('IRS', 'Irish track crews'), p('OGD', 'Ogden'), g('UPE', 'The Union Pacific end'), g('CPE', 'The Central Pacific end'),
+      p('GSP', 'The golden spike ceremony'), p('GSL', 'The view of the Great Salt Lake'), p('JUP', 'The Jupiter'),
+      p('ENG', 'Engine No. 119'), p('TEN', 'Watching ten miles of track laid in a day'), p('CHN', 'The Chinese crews\' camp'),
+      p('BCT', 'The Big Trestle'), p('OGD', 'Ogden'), g('UPE', 'The Union Pacific end'), g('CPE', 'The Central Pacific end'),
+      p('CRN', 'Corinne'), p('TIE', 'The laurel tie'), p('BFL', 'The Big Fill'),
     ],
   },
   {
     name: 'Sacramento', days: 2, full: [], places: [
-      p('CPS', 'The Central Pacific station'), p('BIG', 'The Big Four'), p('CAP', 'The state capitol'),
+      p('CPS', 'The Central Pacific station'), p('STN', 'The Stanford mansion'), p('CAP', 'The state capitol'),
       p('RVR', 'The riverboats to San Francisco'), p('OLD', 'Old Sacramento'), p('GLD', 'Gold rush stores'),
       p('SUT', 'Sutter\'s Fort'), p('ORC', 'Fruit orchards'), g('FRN', 'Front Street'), g('LVL', 'The levee'),
+      p('HHS', 'Huntington & Hopkins hardware'), p('CHR', 'The Cape Horn ledge'), p('SUM', 'The Summit Tunnel'),
     ],
   },
 ];
@@ -66,9 +70,11 @@ export const weather = [
 export const icons = {
   UPD: '🚉', MSR: '⛴️', TKT: '🎫', PLM: '🛏️', IMM: '🚃', HTL: '🏨', SHP: '🔧', TEL: '📟', PLT: '🛤️', CNB: '🏘️',
   HLT: '⛺', SHR: '⛰️', DLB: '🌉', FRT: '🏰', CTL: '🐄', SAL: '🍺', BUF: '🦬', LRM: '🏘️', DEP: '🚉', YRD: '🛤️',
-  GSP: '🪙', DNE: '📟', JUP: '🚂', ENG: '🚂', TEN: '🛤️', CHN: '👷', IRS: '👷', OGD: '🏘️', UPE: '🛤️', CPE: '🛤️',
-  CPS: '🚉', BIG: '💰', CAP: '🏛️', RVR: '🚢', OLD: '🏘️', GLD: '🏪', SUT: '🏰', ORC: '🍑', FRN: '🛣️', LVL: '🌊',
+  GSP: '🪙', GSL: '🌊', JUP: '🚂', ENG: '🚂', TEN: '🛤️', CHN: '👷', BCT: '🌉', OGD: '🏘️', UPE: '🛤️', CPE: '🛤️',
+  CPS: '🚉', STN: '🏠', CAP: '🏛️', RVR: '🚢', OLD: '🏘️', GLD: '🏪', SUT: '🏰', ORC: '🍑', FRN: '🛣️', LVL: '🌊',
   $PLN: '🚂', $NBR: '🚂', $WAS: '⛰️', $ECH: '🏞️', $SRA: '🏔️', $SNS: '🚂', '~SNO': '❄️', '~HRD': '🦬',
+  CZN: '🏨', FTO: '🪖', DOD: '🏠', MAG: '✨', FSN: '🪖', CSM: '🚃', CRN: '🍺', TIE: '🪵', BFL: '⛰️', HHS: '🔧',
+  CHR: '🧗', SUM: '🚇',
 };
 
 // For the Guidebook. On 10 May 1869 the Union Pacific, building west from Omaha, met the Central Pacific, building east
@@ -95,17 +101,17 @@ export const history = {
   DEP: { now: 'Cheyenne, Wyoming, USA', src: 'Ambrose, Nothing Like It in the World', text: 'Cheyenne grew from nothing in 1867.' },
   YRD: { now: 'Cheyenne, Wyoming, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The rail yard.' },
   GSP: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'Leland Stanford tapped in a ceremonial golden spike on 10 May 1869.' },
-  DNE: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The telegraph flashed one word to the nation: DONE.' },
+  GSL: { now: 'Promontory, Utah', src: 'Ambrose, Nothing Like It in the World', text: 'From the summit the lake spreads out to the south.' },
   JUP: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The Central Pacific\'s locomotive at the ceremony.' },
   ENG: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The Union Pacific\'s locomotive, which met the Jupiter nose to nose.' },
   TEN: { now: 'Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'On 28 April 1869 a Central Pacific crew laid just over ten miles of track in a day, a record.' },
   CHN: { now: 'Promontory, Utah, USA', src: 'Chang, Ghosts of Gold Mountain', text: 'Most Central Pacific workers were Chinese. They did the hardest work and were left out of the celebration photographs.' },
-  IRS: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'Many Union Pacific workers were Irish immigrants and Civil War veterans.' },
+  BCT: { now: 'Blue Creek, Utah', src: 'Ambrose, Nothing Like It in the World', text: 'The Union Pacific\'s timber trestle across a ravine east of the summit.' },
   OGD: { now: 'Ogden, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'Soon to become the junction of the two lines.' },
   UPE: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The Union Pacific\'s end of track.' },
   CPE: { now: 'Promontory, Utah, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The Central Pacific\'s end of track.' },
   CPS: { now: 'Sacramento, California, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The Central Pacific began building east from here in 1863.' },
-  BIG: { now: 'Sacramento, California, USA', src: 'Ambrose, Nothing Like It in the World', text: 'Stanford, Huntington, Hopkins and Crocker, merchants who became railroad barons.' },
+  STN: { now: 'Sacramento, California', src: 'Ambrose, Nothing Like It in the World', text: 'Leland Stanford\'s house on N Street, also the governor\'s office.' },
   CAP: { now: 'Sacramento, California, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The state capitol, still being built, finished in 1874.' },
   RVR: { now: 'Sacramento, California, USA', src: 'Ambrose, Nothing Like It in the World', text: 'Riverboats carried passengers on to San Francisco.' },
   OLD: { now: 'Sacramento, California, USA', src: 'Ambrose, Nothing Like It in the World', text: 'The gold-rush town by the river.' },
@@ -122,15 +128,28 @@ export const history = {
   $SNS: { src: 'Ambrose, Nothing Like It in the World', text: 'Miles of wooden sheds kept snow off the track.' },
   '~SNO': { src: 'Ambrose, Nothing Like It in the World', text: 'Deep snow in the Sierra. It locks day 9 until the next turn of whoever drew it.' },
   '~HRD': { src: 'Isenberg, The Destruction of the Bison', text: 'A buffalo herd crossing the line. It locks day 3 until the next turn of whoever drew it.' },
+  CZN: { now: 'Omaha, Nebraska', src: 'Ambrose, Nothing Like It in the World', text: 'George Francis Train\'s hotel, built in 1867 for railroad travellers.' },
+  FTO: { now: 'Omaha, Nebraska', src: 'Ambrose, Nothing Like It in the World', text: 'The army post north of town, set up in 1868 to guard the line.' },
+  DOD: { now: 'Council Bluffs, Iowa', src: 'Ambrose, Nothing Like It in the World', text: 'Grenville Dodge\'s grand house on the Council Bluffs hillside, finished in 1869.' },
+  MAG: { now: 'Cheyenne, Wyoming', src: 'Ambrose, Nothing Like It in the World', text: 'Laid out in July 1867, Cheyenne had thousands of people before the rails arrived that November.' },
+  FSN: { now: 'Laramie, Wyoming', src: 'Ambrose, Nothing Like It in the World', text: 'The army post at Laramie that guarded the track crews.' },
+  CSM: { now: 'Wyoming', src: 'Ambrose, Nothing Like It in the World', text: 'Jack and Dan Casement\'s trains of bunk, kitchen and supply cars moved with the end of track.' },
+  CRN: { now: 'Corinne, Utah', src: 'Ambrose, Nothing Like It in the World', text: 'A rowdy new railroad town on the Bear River, the Gentile city of Utah.' },
+  TIE: { now: 'Promontory Summit, Utah', src: 'Ambrose, Nothing Like It in the World', text: 'The last tie was polished California laurel, swapped for an ordinary one after the ceremony.' },
+  BFL: { now: 'Promontory, Utah', src: 'Ambrose, Nothing Like It in the World', text: 'The Central Pacific\'s great earth fill across a ravine, built by hand.' },
+  HHS: { now: 'Sacramento, California', src: 'Ambrose, Nothing Like It in the World', text: 'The hardware store on K Street where the Central Pacific was planned.' },
+  CHR: { now: 'Colfax, California', src: 'Ambrose, Nothing Like It in the World', text: 'Chinese crews cut a ledge into a cliff 1,300 feet above the American River in 1865–66.' },
+  SUM: { now: 'Donner Pass, California', src: 'Ambrose, Nothing Like It in the World', text: 'Tunnel No. 6 was blasted through granite at Donner Pass, inches a day, with nitroglycerin.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'CPE': 2, 'DEP': 2, 'UPE': 2, 'YRD': 2, 'CNB': 2, 'FRN': 2, 'LVL': 2, 'PLT': 2, 'BIG': 2, 'BUF': 2,
-  'CAP': 2, 'CHN': 2, 'CPS': 2, 'CTL': 2, 'DLB': 2, 'DNE': 2, 'ENG': 2, 'FRT': 2, 'GLD': 2, 'GSP': 2,
-  'HLT': 2, 'HTL': 2, 'IMM': 2, 'IRS': 2, 'JUP': 2, 'LRM': 2, 'MSR': 2, 'OGD': 2, 'OLD': 2, 'ORC': 2,
-  'PLM': 2, 'RVR': 2, 'SAL': 2, 'SHP': 2, 'SHR': 1, 'SUT': 1, 'TEL': 1, 'TEN': 1, 'TKT': 1, 'UPD': 1,
-  '$ECH': 1, '$NBR': 1, '$PLN': 1, '$SNS': 1, '$SRA': 1, '$WAS': 1,
+  '$ECH': 1, '$NBR': 1, '$PLN': 1, '$SNS': 1, '$SRA': 1, '$WAS': 1, 'CPE': 2, 'DEP': 2, 'UPE': 2, 'YRD': 2,
+  'CNB': 2, 'FRN': 2, 'LVL': 2, 'PLT': 2, 'BCT': 1, 'BFL': 1, 'BUF': 2, 'CAP': 2, 'CHN': 2, 'CHR': 2,
+  'CPS': 2, 'CRN': 1, 'CSM': 2, 'CTL': 2, 'CZN': 1, 'DLB': 2, 'DOD': 1, 'ENG': 1, 'FRT': 1, 'FSN': 1,
+  'FTO': 2, 'GLD': 1, 'GSL': 2, 'GSP': 1, 'HHS': 1, 'HLT': 1, 'HTL': 1, 'IMM': 1, 'JUP': 1, 'LRM': 1,
+  'MAG': 1, 'MSR': 1, 'OGD': 1, 'OLD': 1, 'ORC': 1, 'PLM': 1, 'RVR': 1, 'SAL': 1, 'SHP': 1, 'SHR': 1,
+  'STN': 2, 'SUM': 1, 'SUT': 1, 'TEL': 1, 'TEN': 1, 'TIE': 1, 'TKT': 1, 'UPD': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

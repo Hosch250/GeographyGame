@@ -51,12 +51,12 @@
       "today": "Norway",
       "src": "Heimskringla"
     },
-    "BAP": {
-      "name": "A Christian baptism",
-      "icon": "✝️",
-      "blurb": "Olaf had Leif Eriksson baptised, the sagas say, and sent him to convert Greenland.",
-      "today": "Norway",
-      "src": "Heimskringla, Olaf Tryggvason's saga"
+    "MOS": {
+      "name": "The church at Moster",
+      "icon": "⛪",
+      "blurb": "Norway's first church, built where Olaf Tryggvason landed in 995.",
+      "today": "Bømlo, Norway",
+      "src": "Snorri, Heimskringla"
     },
     "SHT": {
       "name": "Hernar, the setting-out point",
@@ -72,6 +72,27 @@
       "today": "Bergen coast, Norway",
       "src": "Landnámabók"
     },
+    "LAD": {
+      "name": "Lade",
+      "icon": "🏠",
+      "blurb": "The earls' great estate on the fjord by Nidaros.",
+      "today": "Trondheim, Norway",
+      "src": "Snorri, Heimskringla"
+    },
+    "SOG": {
+      "name": "The Sognefjord",
+      "icon": "🏞️",
+      "blurb": "Norway's longest fjord, with farms on every shelf of land.",
+      "today": "Sognefjord, Norway",
+      "src": "Snorri, Heimskringla"
+    },
+    "AVA": {
+      "name": "Avaldsnes",
+      "icon": "👑",
+      "blurb": "A royal farm guarding the sea lane up the coast, the North Way.",
+      "today": "Avaldsnes, Norway",
+      "src": "Snorri, Heimskringla"
+    },
     "ALT": {
       "name": "The Althing at Thingvellir",
       "icon": "⚖️",
@@ -86,12 +107,12 @@
       "today": "Þingvellir, Iceland",
       "src": "Íslendingabók"
     },
-    "CNV": {
-      "name": "Iceland turns Christian",
-      "icon": "✝️",
-      "blurb": "In 999 or 1000 the lawspeaker Thorgeir lay under his cloak for a day and a night, then declared Iceland Christian.",
-      "today": "Þingvellir, Iceland",
-      "src": "Íslendingabók 7"
+    "BOR": {
+      "name": "Borg á Mýrum",
+      "icon": "🏠",
+      "blurb": "The great farm of Egil Skallagrimsson's family.",
+      "today": "Borgarnes, Iceland",
+      "src": "Egil's Saga"
     },
     "GYS": {
       "name": "The hot springs",
@@ -141,6 +162,27 @@
       "blurb": "Bjarni Herjólfsson sailed from Eyrar for Greenland, was blown off course and sighted America.",
       "today": "Eyrarbakki, Iceland",
       "src": "Saga of the Greenlanders 2"
+    },
+    "SNF": {
+      "name": "Snæfellsjökull",
+      "icon": "🏔️",
+      "blurb": "The ice-capped volcano Erik sailed west from to look for new land.",
+      "today": "Snæfellsnes, Iceland",
+      "src": "Erik the Red's Saga 2"
+    },
+    "GUD": {
+      "name": "Glaumbær",
+      "icon": "🏠",
+      "blurb": "Gudrid's farm in Skagafjord, where she later built a church.",
+      "today": "Skagafjörður, Iceland",
+      "src": "Saga of the Greenlanders 9"
+    },
+    "KOL": {
+      "name": "Kolkuós harbour",
+      "icon": "⚓",
+      "blurb": "The trading harbour in Skagafjord where ships from Norway came in.",
+      "today": "Skagafjörður, Iceland",
+      "src": "Byock, Viking Age Iceland"
     },
     "BRT": {
       "name": "Brattahlíð, Erik's farm",
@@ -212,6 +254,27 @@
       "today": "Ikigait, Greenland",
       "src": "Saga of the Greenlanders 2"
     },
+    "UNA": {
+      "name": "The warm spring of Uunartoq",
+      "icon": "♨️",
+      "blurb": "A hot spring on an island near the southern farms, where the Norse bathed.",
+      "today": "Uunartoq, Greenland",
+      "src": "Ívar Bárðarson, Description of Greenland"
+    },
+    "EIR": {
+      "name": "Eiriksey",
+      "icon": "🏝️",
+      "blurb": "The island where Erik spent his first winter exploring the coast.",
+      "today": "Eastern Settlement, Greenland",
+      "src": "Erik the Red's Saga 2"
+    },
+    "VOL": {
+      "name": "A seeress's feast",
+      "icon": "🔮",
+      "blurb": "A farm feast where the seeress Thorbjorg was asked about the year ahead.",
+      "today": "Herjolfsnes, Greenland",
+      "src": "Erik the Red's Saga 4"
+    },
     "LAM": {
       "name": "L'Anse aux Meadows",
       "icon": "🏘️",
@@ -249,9 +312,9 @@
       "src": "Ingstad, The Norse Discovery of America"
     },
     "SKR": {
-      "name": "Meeting the Skrælings",
+      "name": "Trading cloth with the Skrælings",
       "icon": "🤝",
-      "blurb": "The Norse traded cloth for furs with the people they called Skrælings, then fought them.",
+      "blurb": "The Norse traded red cloth for furs with the people they called Skrælings.",
       "today": "Eastern Canada",
       "src": "Saga of Erik the Red"
     },
@@ -283,6 +346,28 @@
       "blurb": "The shallow bay by the site.",
       "today": "L'Anse aux Meadows, Canada",
       "src": "Ingstad, The Norse Discovery of America"
+    },
+    "SFJ": {
+      "name": "Straumfjord",
+      "icon": "🌊",
+      "blurb": "The fjord of strong currents where Karlsefni's people made their first camp.",
+      "today": "Vinland",
+      "src": "Erik the Red's Saga 8"
+    },
+    "KJA": {
+      "name": "Kjalarnes, Keel Point",
+      "icon": "🛶",
+      "blurb": "The cape where Thorvald set up his ship's broken keel.",
+      "today": "Vinland",
+      "src": "Saga of the Greenlanders 5"
+    },
+    "HOP": {
+      "name": "Hóp, the tidal lagoon",
+      "icon": "🌊",
+      "blurb": "Karlsefni's people wintered by a lagoon where the river met the sea, with no snow at all.",
+      "today": "Vinland",
+      "src": "Erik the Red's Saga 10",
+      "debated": "Hóp has been placed anywhere from New Brunswick to New York; no site has been found."
     },
     "$FAR": {
       "name": "By the Faroes",

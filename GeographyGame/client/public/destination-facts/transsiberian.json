@@ -92,6 +92,42 @@
         37.6578
       ]
     },
+    "HIS": {
+      "name": "State Historical Museum",
+      "icon": "🏛️",
+      "blurb": "A red museum.",
+      "at": [
+        55.7553,
+        37.6178
+      ]
+    },
+    "NOV": {
+      "name": "Novodevichy Convent",
+      "icon": "⛪",
+      "blurb": "A convent.",
+      "at": [
+        55.7262,
+        37.5562
+      ]
+    },
+    "GOR": {
+      "name": "Gorky Park",
+      "icon": "🌳",
+      "blurb": "A riverside park.",
+      "at": [
+        55.7298,
+        37.601
+      ]
+    },
+    "CHR": {
+      "name": "Cathedral of Christ the Saviour",
+      "icon": "⛪",
+      "blurb": "A rebuilt golden cathedral.",
+      "at": [
+        55.7446,
+        37.6055
+      ]
+    },
     "IRK": {
       "name": "Irkutsk wooden houses",
       "icon": "🌲",
@@ -209,6 +245,42 @@
         104.265
       ]
     },
+    "THQ": {
+      "name": "130th Quarter",
+      "icon": "🏘️",
+      "blurb": "A restored quarter of wooden houses, cafés and shops.",
+      "at": [
+        52.278,
+        104.277
+      ]
+    },
+    "ZNA": {
+      "name": "Znamensky Monastery",
+      "icon": "⛪",
+      "blurb": "A monastery where Decembrist wives are buried.",
+      "at": [
+        52.296,
+        104.295
+      ]
+    },
+    "VOL": {
+      "name": "Volkonsky House-Museum",
+      "icon": "🏠",
+      "blurb": "An exiled prince's house.",
+      "at": [
+        52.282,
+        104.294
+      ]
+    },
+    "BMU": {
+      "name": "Baikal Museum and the nerpa seals",
+      "icon": "🦭",
+      "blurb": "Freshwater seals.",
+      "at": [
+        51.867,
+        104.827
+      ]
+    },
     "SUK": {
       "name": "Sükhbaatar Square",
       "icon": "🏙️",
@@ -308,6 +380,42 @@
         106.88
       ]
     },
+    "CHO": {
+      "name": "Choijin Lama Temple Museum",
+      "icon": "🏯",
+      "blurb": "A temple museum.",
+      "at": [
+        47.915,
+        106.92
+      ]
+    },
+    "BOG": {
+      "name": "Bogd Khan Winter Palace",
+      "icon": "🏯",
+      "blurb": "The last king's palace.",
+      "at": [
+        47.896,
+        106.907
+      ]
+    },
+    "DIN": {
+      "name": "Central Museum of Mongolian Dinosaurs",
+      "icon": "🦖",
+      "blurb": "Dinosaurs.",
+      "at": [
+        47.92,
+        106.922
+      ]
+    },
+    "TUR": {
+      "name": "Turtle Rock",
+      "icon": "🐢",
+      "blurb": "Turtle Rock.",
+      "at": [
+        47.907,
+        107.421
+      ]
+    },
     "FOR": {
       "name": "Forbidden City",
       "icon": "🏘️",
@@ -398,6 +506,42 @@
         116.4272
       ]
     },
+    "BEH": {
+      "name": "Beihai Park",
+      "icon": "⛩️",
+      "blurb": "An imperial garden around a lake, crowned by a white dagoba.",
+      "at": [
+        39.925,
+        116.388
+      ]
+    },
+    "JSH": {
+      "name": "Jingshan Park view",
+      "icon": "🌄",
+      "blurb": "A hill park with the best view over the Forbidden City's golden roofs.",
+      "at": [
+        39.925,
+        116.396
+      ]
+    },
+    "HOU": {
+      "name": "Houhai Lake bars",
+      "icon": "🍻",
+      "blurb": "A lake ringed by bars, skating in winter and boats in summer.",
+      "at": [
+        39.941,
+        116.383
+      ]
+    },
+    "MIN": {
+      "name": "Ming Tombs",
+      "icon": "⚱️",
+      "blurb": "The tombs of 13 Ming emperors.",
+      "at": [
+        40.29,
+        116.23
+      ]
+    },
     "$ROS": {
       "name": "Rossiya train",
       "icon": "🚂",
@@ -437,6 +581,16 @@
       "name": "S7 flight",
       "icon": "✈️",
       "blurb": "A flight that skips part of the long rail journey."
+    },
+    "$IUB": {
+      "name": "Flight to Ulaanbaatar",
+      "icon": "✈️",
+      "blurb": "A short flight over Lake Baikal and the Mongolian border, from Irkutsk to Ulaanbaatar."
+    },
+    "$MIA": {
+      "name": "MIAT flight to Beijing",
+      "icon": "✈️",
+      "blurb": "Two hours over the Gobi on Mongolia's national airline, from Ulaanbaatar to Beijing Capital."
     }
   }
 }

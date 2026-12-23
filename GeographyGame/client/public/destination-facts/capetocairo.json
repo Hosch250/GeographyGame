@@ -92,6 +92,42 @@
         18.4254
       ]
     },
+    "CAS": {
+      "name": "Castle of Good Hope",
+      "icon": "🏰",
+      "blurb": "South Africa's oldest surviving building, a star-shaped fort completed in 1679.",
+      "at": [
+        -33.9258,
+        18.4275
+      ]
+    },
+    "CAM": {
+      "name": "Camps Bay",
+      "icon": "🏖️",
+      "blurb": "A beach of palm trees and cafés below the Twelve Apostles mountains.",
+      "at": [
+        -33.951,
+        18.378
+      ]
+    },
+    "CHP": {
+      "name": "Chapman's Peak Drive",
+      "icon": "🚗",
+      "blurb": "A road carved into the cliffs, with 114 bends above the ocean.",
+      "at": [
+        -34.089,
+        18.36
+      ]
+    },
+    "ZMO": {
+      "name": "Zeitz MOCAA",
+      "icon": "🖼️",
+      "blurb": "The world's largest museum of contemporary African art, carved out of a grain silo by Thomas Heatherwick.",
+      "at": [
+        -33.9086,
+        18.4229
+      ]
+    },
     "FAL": {
       "name": "Victoria Falls rainforest walk",
       "icon": "💦",
@@ -180,6 +216,42 @@
       "at": [
         -17.93,
         25.835
+      ]
+    },
+    "ZAM": {
+      "name": "Knife-Edge Bridge, Zambian side",
+      "icon": "🌉",
+      "blurb": "Knife-edge bridge.",
+      "at": [
+        -17.93,
+        25.862
+      ]
+    },
+    "CAN": {
+      "name": "Upper Zambezi canoeing",
+      "icon": "🛶",
+      "blurb": "Canoeing.",
+      "at": [
+        -17.88,
+        25.78
+      ]
+    },
+    "RHI": {
+      "name": "Walking with rhinos",
+      "icon": "🦏",
+      "blurb": "White rhinos.",
+      "at": [
+        -17.88,
+        25.82
+      ]
+    },
+    "BOM": {
+      "name": "Boma dinner and drum show",
+      "icon": "🥁",
+      "blurb": "Boma dinner.",
+      "at": [
+        -17.915,
+        25.825
       ]
     },
     "GIR": {
@@ -281,6 +353,42 @@
         36.9
       ]
     },
+    "MAS": {
+      "name": "Maasai Market",
+      "icon": "🛍️",
+      "blurb": "A roving open-air market of beadwork, kikoi cloth, carvings and baskets, set up on a different site each day of the week.",
+      "at": [
+        -1.261,
+        36.803
+      ]
+    },
+    "NMU": {
+      "name": "Nairobi National Museum",
+      "icon": "🦴",
+      "blurb": "Kenya's national museum, home to early human fossils from Lake Turkana, birds and cultural exhibits, set in botanical gardens.",
+      "at": [
+        -1.274,
+        36.814
+      ]
+    },
+    "NGH": {
+      "name": "Ngong Hills hike",
+      "icon": "⛰️",
+      "blurb": "A ridge of rolling hills south-west of Nairobi with views over the Rift Valley and the city.",
+      "at": [
+        -1.4,
+        36.64
+      ]
+    },
+    "KAZ": {
+      "name": "Kazuri Beads workshop",
+      "icon": "📿",
+      "blurb": "A workshop where Kenyan women make handmade ceramic beads and jewellery.",
+      "at": [
+        -1.3425,
+        36.713
+      ]
+    },
     "GIZ": {
       "name": "Pyramids of Giza",
       "icon": "🏛️",
@@ -371,6 +479,42 @@
         31.2467
       ]
     },
+    "EGM": {
+      "name": "Egyptian Museum (Tahrir)",
+      "icon": "🏺",
+      "blurb": "The pink neoclassical museum on Tahrir Square, opened in 1902, crammed with statues, coffins and papyri from every age of ancient Egypt.",
+      "at": [
+        30.0478,
+        31.2336
+      ]
+    },
+    "AZH": {
+      "name": "Al-Azhar Mosque",
+      "icon": "🕌",
+      "blurb": "Founded in 970, the mosque is home to one of the world's oldest universities and the leading seat of Sunni learning.",
+      "at": [
+        30.0458,
+        31.2627
+      ]
+    },
+    "COP": {
+      "name": "Coptic Cairo",
+      "icon": "⛪",
+      "blurb": "Old Cairo's Christian quarter, built within a Roman fortress, with the Hanging Church perched over its gatehouse.",
+      "at": [
+        30.0053,
+        31.2302
+      ]
+    },
+    "NMC": {
+      "name": "Royal mummies at the NMEC",
+      "icon": "🧟",
+      "blurb": "A museum where 22 royal mummies, including Ramesses II, were moved in a grand parade in 2021.",
+      "at": [
+        30.0086,
+        31.248
+      ]
+    },
     "$ROV": {
       "name": "Rovos Rail through the Karoo",
       "icon": "🚂",
@@ -405,6 +549,16 @@
       "name": "Flight via Johannesburg",
       "icon": "✈️",
       "blurb": "A flight via Johannesburg."
+    },
+    "$KQV": {
+      "name": "Flight from Victoria Falls to Nairobi",
+      "icon": "✈️",
+      "blurb": "Kenya Airways links Victoria Falls with its Nairobi hub in about three and a half hours."
+    },
+    "$EGY": {
+      "name": "EgyptAir flight to Cairo",
+      "icon": "✈️",
+      "blurb": "A direct flight of about five hours up the Nile valley from Nairobi to Cairo."
     }
   }
 }

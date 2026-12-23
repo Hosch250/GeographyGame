@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'IbnBattuta',
   era: 'then',
   year: 1325,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.82); a game averages 35 rounds and 22.5 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.72); a game averages 35 rounds and 29.1 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -23,8 +23,9 @@ export const legs = [
   {
     name: 'Tangier', days: 2, full: [], places: [
       p('KSB', 'The kasbah'), p('MDN', 'The medina'), p('MSQ', 'The Great Mosque'),
-      p('FAM', 'Farewell to his parents'), p('STR', 'The Strait'), p('SCH', 'Studying law'),
+      p('BCH', 'The beach of Tangier bay'), p('STR', 'The Strait'), p('SCH', 'Studying law'),
       p('SUQ', 'The souk'), p('HRC', 'The Caves of Hercules'), g('BAB', 'The east gate'), g('PRT', 'The port'),
+      p('SPA', 'Cape Spartel'), p('CEU', 'Ceuta across the bay'), p('ASL', 'Asilah'),
     ],
   },
   {
@@ -32,20 +33,23 @@ export const legs = [
       p('AZH', 'Al-Azhar'), p('CTD', 'The citadel'), p('MRS', 'The Mansuri hospital'),
       p('NIL', 'The Nile'), p('PYR', 'The pyramids'), p('KHN', 'Khan el-Khalili'),
       p('SFI', 'A Sufi lodge', 'pm'), p('ALX', 'The lighthouse at Alexandria'), g('AYD', 'The road to Aydhab'), g('DMS', 'The road to Damascus'),
+      p('BYQ', 'Bayn al-Qasrayn'), p('NLM', 'The Nilometer'), p('QRF', 'The Qarafa'),
     ],
   },
   {
     name: 'Mecca', days: 2, full: [], places: [
       p('KBA', 'The Kaaba'), p('ZMZ', 'The well of Zamzam'), p('ARF', 'Mount Arafat'),
       p('MNA', 'Mina'), p('SAI', 'Between Safa and Marwa'), p('MED', 'The Prophet\'s mosque at Medina'),
-      p('IHR', 'Putting on the ihram'), p('CRV', 'The Iraqi caravan'), g('JDH', 'Jeddah'), g('NJD', 'The Najd road'),
+      p('IHR', 'Putting on the ihram'), p('CRV', 'Joining the Iraqi caravan'), g('JDH', 'Jeddah'), g('NJD', 'The Najd road'),
+      p('KSW', 'The Kiswa'), p('KEY', 'Inside the Kaaba'), p('QBS', 'Jabal Abu Qubays'),
     ],
   },
   {
     name: 'Delhi', days: 2, full: [], places: [
-      p('SLT', 'Sultan Muhammad bin Tughluq'), p('QTB', 'The Qutb Minar'), p('JDG', 'Made a judge'),
-      p('GFT', 'The sultan\'s gifts'), p('JHP', 'Jahanpanah'), p('HZK', 'Hauz Khas'),
-      p('DBT', 'Debts to repay', 'pm'), p('NZM', 'Nizamuddin\'s shrine'), g('MLT', 'The Multan road'), g('IND', 'The Indus crossing'),
+      p('ALD', 'The Alai Darwaza'), p('QTB', 'The Qutb Minar'), p('QWM', 'The Quwwat al-Islam mosque'),
+      p('SRI', 'Siri'), p('JHP', 'Jahanpanah'), p('HZK', 'Hauz Khas'),
+      p('TGQ', 'Tughlaqabad', 'pm'), p('NZM', 'Nizamuddin\'s shrine'), g('MLT', 'The Multan road'), g('IND', 'The Indus crossing'),
+      p('IRN', 'The iron pillar'), p('HZS', 'The Palace of a Thousand Pillars'), p('HSH', 'The Hauz-i Shamsi tank'),
     ],
   },
 ];
@@ -65,11 +69,13 @@ export const weather = [
 ];
 
 export const icons = {
-  KSB: '🏰', MDN: '🏘️', MSQ: '🕌', FAM: '👋', STR: '🌊', SCH: '📖', SUQ: '🧺', HRC: '🕳️', BAB: '🚪', PRT: '⚓',
+  KSB: '🏰', MDN: '🏘️', MSQ: '🕌', BCH: '🏖️', STR: '🌊', SCH: '📖', SUQ: '🧺', HRC: '🕳️', BAB: '🚪', PRT: '⚓',
   AZH: '🕌', CTD: '🏰', MRS: '🏥', NIL: '🌊', PYR: '🔺', KHN: '🏬', SFI: '🌀', ALX: '🗼', AYD: '🛣️', DMS: '🛣️',
   KBA: '🕋', ZMZ: '💧', ARF: '⛰️', MNA: '⛺', SAI: '🚶', MED: '🕌', IHR: '🤍', CRV: '🐫', JDH: '⚓', NJD: '🛣️',
-  SLT: '👑', QTB: '🗼', JDG: '⚖️', GFT: '🎁', JHP: '🏰', HZK: '💧', DBT: '💰', NZM: '🕌', MLT: '🛣️', IND: '🌊',
+  ALD: '🕌', QTB: '🗼', QWM: '🕌', SRI: '🏰', JHP: '🏰', HZK: '💧', TGQ: '🏯', NZM: '🕌', MLT: '🛣️', IND: '🌊',
   $TLM: '🛣️', $SHP: '⛵', $HAJ: '🐫', $RED: '⛵', $ANT: '🐎', $HKS: '🏔️', '~SIM': '🌪️', '~MNS': '🌧️',
+  SPA: '🌊', CEU: '🏰', ASL: '🌅', BYQ: '🛣️', NLM: '📏', QRF: '🪦', KSW: '🕋', KEY: '🗝️', QBS: '⛰️', IRN: '🗿',
+  HZS: '🏛️', HSH: '💧',
 };
 
 // For the Guidebook. Ibn Battuta left Tangier in 1325 at 21 and travelled for 29 years. His Rihla, dictated to Ibn
@@ -78,7 +84,7 @@ export const history = {
   KSB: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The fortress over the town.' },
   MDN: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The old walled town where Ibn Battuta grew up in a family of judges.' },
   MSQ: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The town\'s main mosque.' },
-  FAM: { now: 'Tangier, Morocco', src: 'Ibn Battuta, Rihla', text: 'He set out alone on 14 June 1325, leaving his parents in grief, he wrote, as a bird leaves its nest.' },
+  BCH: { now: 'Tangier, Morocco', src: 'al-Idrisi, Nuzhat al-Mushtaq', text: 'The long beach curving east from the port.' },
   STR: { now: 'Strait of Gibraltar', src: 'Dunn, The Adventures of Ibn Battuta', text: 'Tangier faces Spain across the strait.' },
   SCH: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'He had trained in Maliki law, which later won him posts as a judge abroad.' },
   SUQ: { now: 'Tangier, Morocco', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The market.' },
@@ -105,13 +111,13 @@ export const history = {
   CRV: { now: 'Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'After the hajj he joined the caravan going home to Iraq, and kept travelling.' },
   JDH: { now: 'Jeddah, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'Mecca\'s port.' },
   NJD: { now: 'Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The caravan road across Arabia to Iraq.' },
-  SLT: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'Muhammad bin Tughluq, Ibn Battuta wrote, loved giving gifts and shedding blood above all things.' },
+  ALD: { now: 'Mehrauli, Delhi', src: 'Ibn Battuta, Rihla', text: 'The domed red sandstone gate of the great mosque.' },
   QTB: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'A minaret with no equal in the lands of Islam, he said.' },
-  JDG: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'The sultan made him a judge of Delhi.' },
-  GFT: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'Gold, villages and robes, gifts that could turn to danger in a moment.' },
+  QWM: { now: 'Mehrauli, Delhi', src: 'Ibn Battuta, Rihla', text: 'Delhi\'s great mosque beside the Qutb Minar, with its iron pillar.' },
+  SRI: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'One of the four walled cities that made up Delhi, built by Ala al-Din.' },
   JHP: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'A new walled city the sultan built to join older parts of Delhi.' },
   HZK: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'A great reservoir outside the city.' },
-  DBT: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'Living far above his means, he ran up huge debts, which the sultan paid.' },
+  TGQ: { now: 'Delhi, India', src: 'Ibn Battuta, Rihla', text: 'The fortress city of the sultan\'s father, with his tomb by the walls.' },
   NZM: { now: 'Delhi, India', src: 'Dunn, The Adventures of Ibn Battuta', text: 'The shrine of the Sufi saint Nizamuddin Auliya, who died in 1325.' },
   MLT: { now: 'Multan, Pakistan', src: 'Ibn Battuta, Rihla', text: 'The road to Delhi from the west.' },
   IND: { now: 'Pakistan', src: 'Ibn Battuta, Rihla', text: 'He crossed the Indus in 1333; the sultan\'s spies reported his arrival.' },
@@ -123,15 +129,28 @@ export const history = {
   $HKS: { src: 'Ibn Battuta, Rihla', text: 'The mountains were called Hindu Kush, "Hindu killer", he says, for the slaves who died of cold there.' },
   '~SIM': { src: 'Ibn Battuta, Rihla', text: 'The poison wind of the desert dried up water skins. It locks day 6 until the next turn of whoever drew it.' },
   '~MNS': { src: 'Ibn Battuta, Rihla', text: 'The monsoon rains. It locks day 10 until the next turn of whoever drew it.' },
+  SPA: { now: 'Cape Spartel, Morocco', src: 'al-Idrisi, Nuzhat al-Mushtaq', text: 'The headland west of Tangier where the Atlantic meets the Strait.' },
+  CEU: { now: 'Ceuta, Spain', src: 'Ibn Battuta, Rihla', text: 'The walled port east of Tangier, facing Gibraltar across the strait.' },
+  ASL: { now: 'Asilah, Morocco', src: 'al-Idrisi, Nuzhat al-Mushtaq', text: 'A small walled port down the Atlantic coast from Tangier.' },
+  BYQ: { now: 'Cairo, Egypt', src: 'al-Maqrizi, Khitat', text: '\'Between the Two Palaces\', the Fatimid heart of the city, lined with Mamluk monuments.' },
+  NLM: { now: 'Roda Island, Cairo', src: 'Ibn Battuta, Rihla', text: 'A column in a well measured the Nile flood, which set the year\'s taxes.' },
+  QRF: { now: 'Cairo, Egypt', src: 'Ibn Battuta, Rihla', text: 'The great southern cemetery, where Cairenes built domed tombs and spent the night at them.' },
+  KSW: { now: 'Mecca, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The Kaaba\'s black silk covering, sent each year from Cairo with the Egyptian caravan.' },
+  KEY: { now: 'Mecca, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'On Fridays the Banu Shayba opened the Kaaba\'s door and pilgrims climbed in to pray.' },
+  QBS: { now: 'Mecca, Saudi Arabia', src: 'Ibn Battuta, Rihla', text: 'The hill overlooking the Haram, with a small mosque on top, which pilgrims climbed for the view.' },
+  IRN: { now: 'Mehrauli, Delhi', src: 'Ibn Battuta, Rihla', text: 'In the mosque court stood a pillar of a metal no one could name, which no file could scratch.' },
+  HZS: { now: 'Jahanpanah, Delhi', src: 'Ibn Battuta, Rihla', text: 'The sultan\'s great hall, where Ibn Battuta was received.' },
+  HSH: { now: 'Mehrauli, Delhi', src: 'Ibn Battuta, Rihla', text: 'A great reservoir outside the city, its water drunk by all of Delhi.' },
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'DMS': 2, 'JDH': 2, 'NJD': 2, 'AYD': 2, 'BAB': 2, 'IND': 2, 'MLT': 2, 'PRT': 2, 'ALX': 2, 'ARF': 2,
-  'AZH': 2, 'CRV': 2, 'CTD': 2, 'DBT': 2, 'FAM': 2, 'GFT': 2, 'HRC': 2, 'HZK': 2, 'IHR': 2, 'JDG': 2,
-  'JHP': 2, 'KBA': 2, 'KHN': 2, 'KSB': 2, 'MDN': 2, 'MED': 2, 'MNA': 2, 'MRS': 2, 'MSQ': 2, 'NIL': 2,
-  'NZM': 2, 'PYR': 1, 'QTB': 1, 'SAI': 1, 'SCH': 1, 'SFI': 1, 'SLT': 1, 'STR': 1, 'SUQ': 1, 'ZMZ': 1,
-  '$ANT': 1, '$HAJ': 1, '$HKS': 1, '$RED': 1, '$SHP': 1, '$TLM': 1,
+  '$ANT': 2, '$HAJ': 2, '$HKS': 2, '$RED': 1, '$SHP': 1, '$TLM': 1, 'DMS': 2, 'JDH': 2, 'NJD': 2, 'AYD': 2,
+  'BAB': 2, 'IND': 2, 'MLT': 2, 'PRT': 2, 'ALD': 1, 'ALX': 2, 'ARF': 2, 'ASL': 1, 'AZH': 2, 'BCH': 1,
+  'BYQ': 2, 'CEU': 1, 'CRV': 2, 'CTD': 2, 'HRC': 1, 'HSH': 2, 'HZK': 1, 'HZS': 1, 'IHR': 1, 'IRN': 1,
+  'JHP': 1, 'KBA': 1, 'KEY': 1, 'KHN': 1, 'KSB': 1, 'KSW': 1, 'MDN': 1, 'MED': 1, 'MNA': 1, 'MRS': 1,
+  'MSQ': 1, 'NIL': 1, 'NLM': 1, 'NZM': 1, 'PYR': 1, 'QBS': 1, 'QRF': 1, 'QTB': 1, 'QWM': 1, 'SAI': 1,
+  'SCH': 1, 'SFI': 1, 'SPA': 1, 'SRI': 1, 'STR': 1, 'SUQ': 1, 'TGQ': 2, 'ZMZ': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
