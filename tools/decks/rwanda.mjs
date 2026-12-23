@@ -6,13 +6,13 @@ export const meta = {
   className: 'RwandaDeck',
   title: 'Rwanda',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.6 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.75, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   kigali: [
-    ['KGL', 'Kigali Airport', 0.5, 3],
+    ['KGL', 'Kigali Airport', 0.5, 2],
     ['GEN', 'Kigali Genocide Memorial', 0.5, 2],
     ['KIM', 'Kimironko Market', 0.5, 2],
     ['INE', 'Inema Arts Center', 0.5, 2],
@@ -24,7 +24,7 @@ export const areas = {
     ['MIL', 'Hôtel des Mille Collines', 0.5, 2],
     ['QUE', 'Question Coffee', 0.5, 2],
     ['BRO', 'Brochettes and Primus', 0.5, 2, 'pm'],
-    ['REP', 'Repub Lounge', 0.5, 2, 'pm'],
+    ['REP', 'Repub Lounge', 0.5, 1, 'pm'],
     ['CAR', 'Car-free day', 0.5, 2, 'am'],
     ['MTK', 'Mount Kigali', 0.5, 2],
     ['NYD', 'Nyandungu Eco-Park', 0.5, 2],
@@ -70,19 +70,19 @@ export const areas = {
     ['NTA', 'Ntarama Church', 0.5, 2],
   ],
   akagera: [
-    ['AKA', 'Akagera', 1, 2],
-    ['GAM', 'Game drive', 0.5, 2],
-    ['BOA', 'Lake Ihema boat trip', 0.5, 2, 'pm'],
-    ['NIG', 'Night drive', 0.5, 2, 'pm'],
-    ['BEH', 'Behind the scenes with rangers', 1, 2],
-    ['RWE', 'Rwesero hills', 0.5, 2],
-    ['LAK', 'Lake Muhazi', 1, 2],
+    ['AKA', 'Akagera', 1, 1],
+    ['GAM', 'Game drive', 0.5, 1],
+    ['BOA', 'Lake Ihema boat trip', 0.5, 1, 'pm'],
+    ['NIG', 'Night drive', 0.5, 1, 'pm'],
+    ['BEH', 'Behind the scenes with rangers', 1, 1],
+    ['RWE', 'Rwesero hills', 0.5, 1],
+    ['LAK', 'Lake Muhazi', 1, 1],
   ],
   transport: [
-    ['$MOT', 'Moto taxi', 0.5, 2],
-    ['$BUS', 'Volcano Express bus', 1, 2],
-    ['$HEL', 'Akagera helicopter', 0.5, 2],
-    ['$BOT', 'Kivu boat', 1, 2],
+    ['$MOT', 'Moto taxi', 0.5, 1],
+    ['$BUS', 'Volcano Express bus', 1, 1],
+    ['$HEL', 'Akagera helicopter', 0.5, 1],
+    ['$BOT', 'Kivu boat', 1, 1],
   ],
 };
 

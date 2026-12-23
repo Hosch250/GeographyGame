@@ -6,8 +6,8 @@ export const meta = {
   className: 'NigeriaDeck',
   title: 'Nigeria',
   tripDays: 8,
-  templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 5,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.73, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -31,14 +31,14 @@ export const areas = {
   ],
   southwest: [
     ['ABK', 'Abeokuta', 1, 2],
-    ['OLU', 'Olumo Rock', 0.5, 2],
+    ['OLU', 'Olumo Rock', 0.5, 1],
     ['ADI', 'Adire dyeing', 0.5, 2],
     ['IBA', 'Ibadan', 1, 2],
     ['OSO', 'Osun-Osogbo Sacred Grove', 1, 2],
-    ['OSF', 'Osun festival', 1, 2],
-    ['IFE', 'Ile-Ife', 1, 2],
+    ['OSF', 'Osun festival', 1, 1],
+    ['IFE', 'Ile-Ife', 1, 1],
     ['ERI', 'Erin-Ijesha waterfall', 1, 2],
-    ['IKO', 'Ikogosi warm springs', 1, 2],
+    ['IKO', 'Ikogosi warm springs', 1, 1],
     ['IDA', 'Idanre Hills', 1, 2],
     ['OYO', 'Old Oyo park', 1, 1],
   ],

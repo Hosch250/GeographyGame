@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Ottoman Empire (AD 1683) empire tile set: 46 provinces and 7 seas and rivers, 60 tiles in all. A history
+/// The Ottoman Empire (AD 1683) empire tile set: 46 provinces and 7 seas and rivers, 64 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -38,7 +38,7 @@ public static class OttomanEmpireDeck
         new("Crimean Khanate", "CRK", 1, ["$BLK", "KFE", "MLD", "SLS"]),
         new("Cyprus", "CPS", 1, ["$MED"]),
         new("Damascus", "DMS", 2, ["$HAJ", "ALP", "HJZ", "MIS", "SID", "TRP"]),
-        new("Diyarbekir", "DYB", 1, ["$TIG", "DLK", "ERZ", "MSL", "RAQ", "SVS", "VAN"]),
+        new("Diyarbekir", "DYB", 2, ["$TIG", "DLK", "ERZ", "MSL", "RAQ", "SVS", "VAN"]),
         new("Eğri", "EGR", 1, ["BUD", "UYV", "VRD"]),
         new("Egypt", "MIS", 2, ["$HAJ", "$MED", "$RED", "DMS", "TRL"]),
         new("Erzurum", "ERZ", 1, ["CLD", "DYB", "KRS", "SVS", "TRB", "VAN"]),
@@ -55,12 +55,12 @@ public static class OttomanEmpireDeck
         new("Mosul", "MSL", 1, ["$TIG", "BAG", "DYB", "RAQ", "SHZ", "VAN"]),
         new("Ragusa", "RGS", 1, ["BSA"]),
         new("Raqqa", "RAQ", 1, ["$TIG", "ALP", "BAG", "DLK", "DYB", "MSL"]),
-        new("Rumelia", "RUM", 2, ["$BLK", "$DAN", "$MED", "ANA", "BSA", "CEZ", "MRA", "SLS", "TMS", "WLC"]),
+        new("Rumelia", "RUM", 3, ["$BLK", "$DAN", "$MED", "ANA", "BSA", "CEZ", "MRA", "SLS", "TMS", "WLC"]),
         new("Shahrizor", "SHZ", 1, ["BAG", "MSL", "VAN"]),
         new("Sidon", "SID", 1, ["$MED", "DMS", "TRP"]),
         new("Silistra", "SLS", 1, ["$BLK", "$DAN", "CRK", "MLD", "RUM", "WLC"]),
-        new("Sivas", "SVS", 1, ["$BLK", "ANA", "DLK", "DYB", "ERZ", "KRM", "TRB"]),
-        new("Temeşvar", "TMS", 1, ["$DAN", "BSA", "BUD", "RUM", "TRS", "VRD", "WLC"]),
+        new("Sivas", "SVS", 2, ["$BLK", "ANA", "DLK", "DYB", "ERZ", "KRM", "TRB"]),
+        new("Temeşvar", "TMS", 2, ["$DAN", "BSA", "BUD", "RUM", "TRS", "VRD", "WLC"]),
         new("The Archipelago", "CEZ", 1, ["$MED", "ANA", "RUM"]),
         new("Transylvania", "TRS", 1, ["MLD", "TMS", "VRD", "WLC"]),
         new("Trebizond", "TRB", 1, ["$BLK", "CLD", "ERZ", "SVS"]),

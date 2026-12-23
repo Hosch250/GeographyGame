@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'RoyalRoad',
   era: 'then',
   year: -500,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.7; a game averages 35 rounds and 19.7 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.66); a game averages 34 rounds and 19.4 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -130,7 +130,7 @@ export const copies = {
   'CLG': 2, 'EUP': 2, 'GYN': 2, 'TGR': 2, 'CHO': 2, 'HRM': 2, 'KNG': 2, 'ROD': 2, 'ACR': 2, 'APD': 2,
   'ARM': 2, 'ART': 2, 'AUD': 2, 'BHS': 2, 'BIN': 2, 'BZR': 2, 'CTD': 2, 'CVE': 2, 'ELA': 2, 'FRT': 2,
   'FRZ': 2, 'GDN': 2, 'GTE': 2, 'HLY': 2, 'HRS': 2, 'ISH': 2, 'MNT': 2, 'MZC': 2, 'NNV': 2, 'PCT': 2,
-  'PLM': 2, 'PRK': 2, 'PTR': 2, 'SAL': 2, 'SAT': 1, 'SHR': 1, 'STA': 1, 'TRS': 1, 'WHL': 1, 'ZAB': 1,
+  'PLM': 2, 'PRK': 1, 'PTR': 1, 'SAL': 1, 'SAT': 1, 'SHR': 1, 'STA': 1, 'TRS': 1, 'WHL': 1, 'ZAB': 1,
   '$ANG': 1, '$ARM': 1, '$CSS': 1, '$MAT': 1, '$PHR': 1, '$ZGR': 1,
 };
 

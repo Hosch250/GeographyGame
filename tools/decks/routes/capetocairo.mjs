@@ -9,7 +9,7 @@ export const meta = {
   countries: ['ZAF', 'ZWE', 'ZMB', 'KEN', 'EGY'],
   tileSet: 'CapeToCairo',
   region: 3,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.74); a game averages 40 rounds and 26.2 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const legs = [
@@ -100,6 +100,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'NRS': 2, 'VFS': 2, 'NBO': 2, 'RAM': 2, 'BAL': 2, 'CAI': 2, 'CAR': 2, 'CPT': 2, 'CTS': 2, 'ELE': 2,
+  'GIR': 2, 'KAR': 2, 'MAR': 2, 'MIG': 2, 'NAI': 2, 'NNP': 2, 'VFA': 2, 'BOK': 2, 'BOU': 2, 'BRI': 2,
+  'CAP': 2, 'CHO': 2, 'CIT': 2, 'DEV': 2, 'FAL': 2, 'FEL': 2, 'GEM': 2, 'GIZ': 2, 'HEL': 2, 'ISL': 2,
+  'KHA': 2, 'KIR': 2, 'LIV': 2, 'RAF': 2, 'ROB': 2, 'SAQ': 2, 'SPH': 2, 'SUN': 2, 'TAB': 2, 'WAT': 2,
+  'WIN': 2, '$FJO': 2, '$FLY': 2, '$LUS': 1, '$NIL': 1, '$OVL': 1, '$ROV': 1, '$TAZ': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

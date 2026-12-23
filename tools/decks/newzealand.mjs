@@ -7,15 +7,15 @@ export const meta = {
   title: 'New Zealand',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75, 0.0% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   auckland: [
-    ['AKL', 'Auckland Airport', 0.5, 2],
-    ['SKY', 'Sky Tower', 0.5, 2],
-    ['VIA', 'Viaduct Harbour & Wynyard Quarter', 0.5, 2],
-    ['AKM', 'Auckland War Memorial Museum & Domain', 0.5, 2],
+    ['AKL', 'Auckland Airport', 0.5, 3],
+    ['SKY', 'Sky Tower', 0.5, 3],
+    ['VIA', 'Viaduct Harbour & Wynyard Quarter', 0.5, 3],
+    ['AKM', 'Auckland War Memorial Museum & Domain', 0.5, 3],
   ],
   aucklandVolcanoes: [
     ['MTE', 'Maungawhau / Mount Eden', 0.5, 2],
@@ -48,8 +48,8 @@ export const areas = {
   ],
   hawkesBay: [['NAP', "Napier Art Deco & Hawke's Bay wineries", 1, 2]],
   wellington: [
-    ['WLG', 'Wellington Airport', 0.5, 2],
-    ['TEP', 'Te Papa museum', 0.5, 2],
+    ['WLG', 'Wellington Airport', 0.5, 3],
+    ['TEP', 'Te Papa museum', 0.5, 3],
     ['CAB', 'Wellington Cable Car & Botanic Garden', 0.5, 2],
     ['CUB', 'Cuba Street', 0.5, 2],
   ],
@@ -62,8 +62,8 @@ export const areas = {
   kaikoura: [['KAI', 'Kaikōura whale watching', 1, 2]],
   abelTasman: [['ABE', 'Abel Tasman Coast Track', 1, 2]],
   christchurch: [
-    ['CHC', 'Christchurch Airport', 0.5, 2],
-    ['CHB', 'Christchurch Botanic Gardens & Avon punting', 0.5, 2],
+    ['CHC', 'Christchurch Airport', 0.5, 3],
+    ['CHB', 'Christchurch Botanic Gardens & Avon punting', 0.5, 3],
     ['ANT', 'International Antarctic Centre', 0.5, 2],
   ],
   akaroa: [['AKA', 'Akaroa & Banks Peninsula', 1, 2]],
@@ -79,7 +79,7 @@ export const areas = {
   ],
   wanaka: [['WAN', 'Wānaka & Roys Peak', 1, 2]],
   queenstown: [
-    ['ZQN', 'Queenstown Airport', 0.5, 2],
+    ['ZQN', 'Queenstown Airport', 0.5, 3],
     ['SKG', 'Skyline gondola & luge', 0.5, 2],
     ['BUN', 'Kawarau Bridge bungy', 0.5, 2],
     ['SHO', 'Shotover Jet', 0.5, 2],
@@ -102,8 +102,8 @@ export const areas = {
   catlins: [['CAT', 'The Catlins', 1, 2]],
   stewart: [['STW', 'Stewart Island (Rakiura)', 1, 2]],
   transport: [
-    ['$NE', 'Northern Explorer train (Auckland–Wellington)', 1, 2],
-    ['$IF', 'Interislander ferry (Wellington–Picton)', 0.5, 2],
+    ['$NE', 'Northern Explorer train (Auckland–Wellington)', 1, 3],
+    ['$IF', 'Interislander ferry (Wellington–Picton)', 0.5, 3],
     ['$TA', 'TranzAlpine train (Christchurch–Greymouth)', 1, 2],
   ],
 };

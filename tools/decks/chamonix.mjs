@@ -7,7 +7,7 @@ export const meta = {
   title: 'Chamonix',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.75, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -41,21 +41,21 @@ export const areas = {
     ['PAR', 'Paragliding from Planpraz', 0.5, 1],
     ['LBL', 'Lac Blanc', 1, 1],
     ['LCH', 'Lacs des Chéserys', 0.5, 1],
-    ['FLE', 'La Flégère', 0.5, 1],
+    ['FLE', 'La Flégère', 0.5, 2],
   ],
   argentiereAndLeTour: [
-    ['GRM', 'Grands Montets', 1, 1],
+    ['GRM', 'Grands Montets', 1, 2],
     ['ARG', 'Argentière glacier', 0.5, 2],
-    ['TOU', 'Le Tour and Balme', 0.5, 1],
-    ['ALB', 'Albert 1er hut', 1, 1],
-    ['VAL', 'Vallorcine', 0.5, 1],
+    ['TOU', 'Le Tour and Balme', 0.5, 2],
+    ['ALB', 'Albert 1er hut', 1, 2],
+    ['VAL', 'Vallorcine', 0.5, 2],
   ],
   lesHouches: [
     ['HOU', 'Les Houches', 0.5, 2],
     ['MAP', 'Merlet animal park', 0.5, 1],
     ['CHR', 'Christ-Roi statue', 0.5, 1],
-    ['PRA', 'Prarion', 0.5, 1],
-    ['NID', 'Nid d\'Aigle on the Mont Blanc Tramway', 0.5, 1],
+    ['PRA', 'Prarion', 0.5, 2],
+    ['NID', 'Nid d\'Aigle on the Mont Blanc Tramway', 0.5, 2],
   ],
   mountainSports: [
     ['SKI', 'Skiing', 1, 2],
@@ -67,7 +67,7 @@ export const areas = {
     ['ICL', 'Ice climbing', 0.5, 2],
     ['MTB', 'Mountain biking', 0.5, 2],
     ['MBS', 'Mont Blanc summit', 1, 2],
-    ['HUT', 'Night in a refuge', 0.5, 1, 'pm'],
+    ['HUT', 'Night in a refuge', 0.5, 2, 'pm'],
     ['LUG', 'Alpine Coaster luge', 0.5, 2],
   ],
   dayTrips: [
@@ -84,7 +84,7 @@ export const areas = {
     ['$MBE', 'Mont Blanc Express', 0.5, 2],
     ['$MOT', 'Montenvers rack railway', 0.5, 1],
     ['$TMB', 'Mont Blanc Tramway', 0.5, 1],
-    ['$BUS', 'Chamonix bus', 0.5, 1],
+    ['$BUS', 'Chamonix bus', 0.5, 2],
     ['$TUN', 'Mont Blanc Tunnel', 0.5, 1],
   ],
 };

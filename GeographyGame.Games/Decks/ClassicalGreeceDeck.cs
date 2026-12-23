@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Classical Greece (431 BC) empire tile set: 36 provinces and 4 seas and rivers, 49 tiles in all. A history
+/// Classical Greece (431 BC) empire tile set: 36 provinces and 4 seas and rivers, 60 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -25,29 +25,29 @@ public static class ClassicalGreeceDeck
         new("Acarnania", "ACA", 1, ["$IOS", "AET", "EPI"]),
         new("Achaea", "ACH", 1, ["$GCO", "ARC", "ELI", "SCY"]),
         new("Aegina", "AIG", 1, ["$SAR", "ATT"]),
-        new("Aeolis", "AEO", 1, ["$AEG", "HEL", "ION", "LES", "LYD"]),
+        new("Aeolis", "AEO", 2, ["$AEG", "HEL", "ION", "LES", "LYD"]),
         new("Aetolia", "AET", 1, ["$GCO", "ACA", "LOC", "PHO"]),
-        new("Arcadia", "ARC", 2, ["ACH", "AGS", "ELI", "LAC", "MES", "SCY"]),
-        new("Argolis", "AGS", 1, ["$AEG", "$SAR", "ARC", "CRN", "LAC"]),
-        new("Attica", "ATT", 2, ["$AEG", "$SAR", "AIG", "BOE", "EUB", "MEG"]),
-        new("Boeotia", "BOE", 2, ["$GCO", "ATT", "EUB", "LOC", "MEG", "PHO"]),
+        new("Arcadia", "ARC", 3, ["ACH", "AGS", "ELI", "LAC", "MES", "SCY"]),
+        new("Argolis", "AGS", 2, ["$AEG", "$SAR", "ARC", "CRN", "LAC"]),
+        new("Attica", "ATT", 3, ["$AEG", "$SAR", "AIG", "BOE", "EUB", "MEG"]),
+        new("Boeotia", "BOE", 3, ["$GCO", "ATT", "EUB", "LOC", "MEG", "PHO"]),
         new("Caria", "CAR", 1, ["$AEG", "ION", "LYD", "RHO"]),
         new("Chalcidice", "CHA", 1, ["$AEG", "MCN", "THR"]),
         new("Chios", "CHI", 1, ["$AEG", "ION"]),
         new("Corcyra", "CRC", 1, ["$IOS", "EPI"]),
-        new("Corinthia", "CRN", 2, ["$GCO", "$SAR", "AGS", "MEG", "SCY"]),
+        new("Corinthia", "CRN", 3, ["$GCO", "$SAR", "AGS", "MEG", "SCY"]),
         new("Crete", "CRE", 1, ["$AEG"]),
         new("Elis", "ELI", 1, ["$IOS", "ACH", "ARC", "MES"]),
-        new("Epirus", "EPI", 1, ["$IOS", "ACA", "CRC", "MCN", "TSL"]),
+        new("Epirus", "EPI", 2, ["$IOS", "ACA", "CRC", "MCN", "TSL"]),
         new("Euboea", "EUB", 1, ["$AEG", "ATT", "BOE"]),
-        new("Ionia", "ION", 2, ["$AEG", "AEO", "CAR", "CHI", "LYD", "SAM"]),
+        new("Ionia", "ION", 3, ["$AEG", "AEO", "CAR", "CHI", "LYD", "SAM"]),
         new("Laconia", "LAC", 2, ["$AEG", "AGS", "ARC", "MES"]),
         new("Lesbos", "LES", 1, ["$AEG", "AEO"]),
-        new("Locris", "LOC", 1, ["$GCO", "AET", "BOE", "PHO", "TSL"]),
+        new("Locris", "LOC", 2, ["$GCO", "AET", "BOE", "PHO", "TSL"]),
         new("Lydia", "LYD", 1, ["AEO", "CAR", "ION"]),
-        new("Macedon", "MCN", 2, ["$AEG", "CHA", "EPI", "THR", "TSL"]),
+        new("Macedon", "MCN", 3, ["$AEG", "CHA", "EPI", "THR", "TSL"]),
         new("Magna Graecia", "MGR", 1, ["$IOS", "SRC"]),
-        new("Megaris", "MEG", 1, ["$GCO", "$SAR", "ATT", "BOE", "CRN"]),
+        new("Megaris", "MEG", 2, ["$GCO", "$SAR", "ATT", "BOE", "CRN"]),
         new("Messenia", "MES", 1, ["$IOS", "ARC", "ELI", "LAC"]),
         new("Phocis", "PHO", 1, ["$GCO", "AET", "BOE", "LOC"]),
         new("Rhodes", "RHO", 1, ["$AEG", "CAR"]),

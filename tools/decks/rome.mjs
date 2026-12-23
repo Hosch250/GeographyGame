@@ -7,21 +7,21 @@ export const meta = {
   title: 'Rome',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.72, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   vatican: [
     ['STP', "St Peter's Basilica", 0.5, 2],
     ['VMU', 'Vatican Museums & Sistine Chapel', 0.5, 2],
-    ['CAS', "Castel Sant'Angelo", 0.5, 2],
+    ['CAS', "Castel Sant'Angelo", 0.5, 3],
     ['PAP', 'Papal audience (Wednesday)', 0.5, 2, 'am'],
   ],
   centro: [
     ['PAN', 'Pantheon', 0.5, 2],
     ['NAV', 'Piazza Navona', 0.5, 2],
     ['CDF', "Campo de' Fiori market", 0.5, 2, 'am'],
-    ['TRE', 'Trevi Fountain', 0.5, 2],
+    ['TRE', 'Trevi Fountain', 0.5, 3],
   ],
   tridente: [
     ['SPA', 'Spanish Steps', 0.5, 2],
@@ -34,8 +34,8 @@ export const areas = {
   ancient: [
     ['COL', 'Colosseum', 0.5, 3],
     ['FOR', 'Roman Forum & Palatine Hill', 0.5, 2],
-    ['CAP', 'Capitoline Museums', 0.5, 2],
-    ['VIT', 'Vittoriano', 0.5, 2],
+    ['CAP', 'Capitoline Museums', 0.5, 3],
+    ['VIT', 'Vittoriano', 0.5, 3],
   ],
   monti: [
     ['MON', 'Monti', 0.5, 3],
@@ -59,7 +59,7 @@ export const areas = {
   appia: [
     ['APP', 'Appian Way by bike', 0.5, 2],
     ['CAT', 'Catacombs of San Callisto', 0.5, 2],
-    ['CAR', 'Baths of Caracalla', 0.5, 2],
+    ['CAR', 'Baths of Caracalla', 0.5, 3],
   ],
   airport: [['FCO', 'Fiumicino Airport', 0.5, 2]],
   ostia: [['OST', 'Ostia Antica', 0.5, 2]],

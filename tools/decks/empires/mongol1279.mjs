@@ -6,7 +6,7 @@
 // thinner on documented divisions than the others.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'MongolEmpireDeck', title: 'The Mongol Empire', year: 1279, tileSet: 'MongolEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'MongolEmpireDeck', title: 'The Mongol Empire', year: 1279, tileSet: 'MongolEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.78), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Mongolia and the Yuan
@@ -38,7 +38,7 @@ export const provinces = [
   ['BLK', 'Balkh', 1, 'Balkh', 'northern Afghanistan'],
   // The Ilkhanate
   ['KHR', 'Khurasan', 2, 'Nishapur and Herat', 'north-eastern Iran and western Afghanistan'],
-  ['AZB', 'Azerbaijan', 2, 'Tabriz and Maragheh', 'north-western Iran'],
+  ['AZB', 'Azerbaijan', 3, 'Tabriz and Maragheh', 'north-western Iran'],
   ['IRJ', 'Iraq-i Ajam', 1, 'Isfahan', 'central Iran'],
   ['IRA', 'Iraq-i Arab', 1, 'Baghdad', 'Iraq'],
   ['FRS', 'Fars', 1, 'Shiraz', 'Fars, Iran'],

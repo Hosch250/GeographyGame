@@ -5,7 +5,7 @@
 // with Persian Lydia behind the Ionian coast. Sources: Thucydides; the Athenian tribute lists.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'ClassicalGreeceDeck', title: 'Classical Greece', year: -431, tileSet: 'ClassicalGreece', summary: 'mean + 1 SD of reshuffles before a win is 1.4, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'ClassicalGreeceDeck', title: 'Classical Greece', year: -431, tileSet: 'ClassicalGreece', summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.78), 1 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   ['ATT', 'Attica', 3, 'Athens', 'Attica'],
@@ -32,7 +32,7 @@ export const provinces = [
   ['MES', 'Messenia', 1, '', 'Messenia, ruled by Sparta', 'Its people, the helots, farmed the land for Spartan masters and revolted whenever they could.'],
   ['AIG', 'Aegina', 1, 'Aegina', 'Aegina'],
   ['CRC', 'Corcyra', 1, 'Corcyra', 'Corfu'],
-  ['CYC', 'The Cyclades', 2, 'Delos', 'the Cyclades'],
+  ['CYC', 'The Cyclades', 1, 'Delos', 'the Cyclades'],
   ['CRE', 'Crete', 1, 'Gortyn and Knossos', 'Crete'],
   ['RHO', 'Rhodes', 1, 'Lindos and Ialysos', 'Rhodes'],
   ['LES', 'Lesbos', 1, 'Mytilene', 'Lesbos'],

@@ -12,7 +12,7 @@ export const meta = {
   tileSet: 'HanseaticLeague',
   era: 'then',
   year: 1400,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3; a game averages 34 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.65); a game averages 34 rounds and 19.3 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

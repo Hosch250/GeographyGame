@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'VikingRoadEast',
   era: 'then',
   year: 950,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5; a game averages 43 rounds and 34.9 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.72); a game averages 40 rounds and 26.3 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -131,7 +131,7 @@ export const copies = {
   'BSM': 2, 'DRZ': 2, 'FRS': 2, 'FRT': 2, 'FST': 2, 'GRF': 2, 'GRV': 2, 'HIL': 2, 'HLL': 2, 'HPD': 2,
   'HSO': 2, 'MAM': 2, 'MKT': 2, 'MON': 2, 'NVG': 2, 'OLG': 2, 'PAL': 2, 'PDL': 2, 'POL': 2, 'PRN': 2,
   'PRT': 2, 'RRK': 2, 'SLK': 2, 'SLV': 2, 'SNA': 2, 'TRT': 2, 'VAR': 2, 'VLK': 2, 'VYS': 2, 'WIN': 2,
-  '$BAL': 2, '$BLK': 2, '$DVN': 2, '$NEV': 2, '$PTG': 1, '$RAP': 1,
+  '$BAL': 2, '$BLK': 1, '$DVN': 1, '$NEV': 1, '$PTG': 1, '$RAP': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

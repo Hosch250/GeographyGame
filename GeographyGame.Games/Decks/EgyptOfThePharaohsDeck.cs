@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Egypt of the Pharaohs (1250 BC) empire tile set: 55 provinces and 6 seas and rivers, 68 tiles in all. A history
+/// Egypt of the Pharaohs (1250 BC) empire tile set: 55 provinces and 6 seas and rivers, 71 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -25,7 +25,7 @@ public static class EgyptOfThePharaohsDeck
         new("The Ways of Horus", "$WHR", 1, ["KNN", "L14", "SIN"]),
         new("Red Sea", "$RED", 1, ["EDS", "SIN", "WAW"]),
         new("Amurru", "AMR", 1, ["$MED", "KNN", "UPE"]),
-        new("Andjety", "L09", 1, ["$DLT", "L04", "L06", "L10", "L11", "L12"]),
+        new("Andjety", "L09", 2, ["$DLT", "L04", "L06", "L10", "L11", "L12"]),
         new("Behdet", "L17", 1, ["$MED", "L15", "L16"]),
         new("Canaan", "KNN", 1, ["$MED", "$WHR", "AMR", "SIN", "UPE"]),
         new("Dakhla Oasis", "DKH", 1, ["FRF", "KHA"]),
@@ -43,13 +43,13 @@ public static class EgyptOfThePharaohsDeck
         new("Sopdu", "L20", 1, ["L08", "L18"]),
         new("Southern Shield", "L04", 1, ["L02", "L03", "L05", "L09", "L10"]),
         new("Ta-Seti, the Land of the Bow", "U01", 1, ["$NUP", "U02", "WAW"]),
-        new("The Black Bull", "L10", 1, ["$DLT", "L02", "L04", "L09", "L11", "L13"]),
+        new("The Black Bull", "L10", 2, ["$DLT", "L02", "L04", "L09", "L11", "L13"]),
         new("The Calf and Cow", "L12", 1, ["$DLT", "L06", "L09", "L15", "L16"]),
         new("The Cobra", "U10", 1, ["$NMD", "U09", "U11"]),
         new("The Crocodile", "U06", 1, ["$NUP", "U05", "U07"]),
         new("The Eastern Desert", "EDS", 1, ["$RED", "SIN", "U02", "U05", "WAW"]),
         new("The Faiyum", "FAY", 1, ["U20", "U21"]),
-        new("The Fish", "L16", 1, ["$DLT", "L11", "L12", "L15", "L17", "L19"]),
+        new("The Fish", "L16", 2, ["$DLT", "L11", "L12", "L15", "L17", "L19"]),
         new("The Foreleg", "L02", 1, ["L01", "L03", "L04", "L10"]),
         new("The Foremost of the East", "L14", 1, ["$MED", "$WHR", "L08", "L19", "SIN"]),
         new("The Great Land", "U08", 2, ["$NMD", "$NUP", "KHA", "U07", "U09"]),

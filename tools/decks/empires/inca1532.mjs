@@ -6,7 +6,7 @@
 // Sources: Cieza de León, Crónica del Perú (1553); Guaman Poma (about 1615); the Inca road survey.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'IncaEmpireDeck', title: 'The Inca Empire', year: 1532, tileSet: 'IncaEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.79), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Cusco
@@ -62,7 +62,7 @@ export const provinces = [
   ['ARQ', 'Arequipa', 1, '', 'Arequipa, Peru', 'Valleys below the volcano Misti.'],
   ['CLC', 'Colcha', 1, '', 'the Colca valley, Peru', 'A deep canyon lined with terraces.'],
   ['ARC', 'Arica and Tarapacá', 1, '', 'the far south coast', 'Desert valleys and guano islands on the far south coast.'],
-  ['AYM', 'Aymaraes', 2, '', 'Apurímac, Peru', 'Highland valleys of Apurímac.'],
+  ['AYM', 'Aymaraes', 3, '', 'Apurímac, Peru', 'Highland valleys of Apurímac.'],
 ];
 
 export const borders = pairs(`

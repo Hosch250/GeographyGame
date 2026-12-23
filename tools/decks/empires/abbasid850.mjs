@@ -5,7 +5,7 @@
 // against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'AbbasidCaliphateDeck', title: 'The Abbasid Caliphate', year: 850, tileSet: 'AbbasidCaliphate', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'AbbasidCaliphateDeck', title: 'The Abbasid Caliphate', year: 850, tileSet: 'AbbasidCaliphate', summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.79), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   ['SWD', 'Iraq (the Sawad)', 3, 'Samarra and Baghdad', 'central and southern Iraq'],

@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'TransSaharanGoldRoad',
   era: 'then',
   year: 1352,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4; a game averages 40 rounds and 29.6 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.83); a game averages 42 rounds and 28.7 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -131,7 +131,7 @@ export const copies = {
   'CML': 2, 'CRV': 2, 'DJG': 2, 'DTS': 2, 'DUS': 2, 'FRB': 2, 'FST': 2, 'GFT': 2, 'GRT': 2, 'HEA': 2,
   'HIP': 2, 'JUS': 2, 'KBR': 2, 'KSR': 2, 'MLK': 2, 'MNS': 2, 'MNT': 2, 'MRK': 2, 'MSF': 2, 'MSM': 2,
   'MSQ': 2, 'PNT': 2, 'QRN': 2, 'SAH': 2, 'SLT': 2, 'SNK': 2, 'TGS': 2, 'WLL': 2, 'WMN': 2, 'ZIZ': 2,
-  '$BAO': 2, '$CNO': 2, '$OVL': 2, '$SAV': 2, '$TGZ': 1, '$TSR': 1,
+  '$BAO': 2, '$CNO': 1, '$OVL': 1, '$SAV': 1, '$TGZ': 1, '$TSR': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

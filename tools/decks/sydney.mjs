@@ -7,14 +7,14 @@ export const meta = {
   title: 'Sydney',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.72, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   circularQuay: [
     ['SYO', 'Sydney Opera House', 0.5, 3],
     ['HBC', 'Sydney Harbour Bridge climb', 0.5, 3],
-    ['ROC', 'The Rocks markets & pubs', 0.5, 3],
+    ['ROC', 'The Rocks markets & pubs', 0.5, 4],
     ['MCA', 'Museum of Contemporary Art', 0.5, 3],
   ],
   botanic: [
@@ -48,36 +48,36 @@ export const areas = {
   watsonsBay: [['WAT', 'Watsons Bay & The Gap', 0.5, 3]],
   manly: [
     ['MAN', 'Manly Beach', 0.5, 3],
-    ['SHW', 'North Head & Shelly Beach snorkel', 0.5, 2],
+    ['SHW', 'North Head & Shelly Beach snorkel', 0.5, 3],
   ],
   taronga: [['TAR', 'Taronga Zoo', 0.5, 3]],
   lunaPark: [['LUN', 'Luna Park', 0.5, 3, 'pm']],
   cockatoo: [['COC', 'Cockatoo Island', 0.5, 3]],
   parramatta: [['PAR', 'Parramatta', 0.5, 3]],
-  whales: [['WSF', 'Whale-watching cruise', 0.5, 2, 'am']],
+  whales: [['WSF', 'Whale-watching cruise', 0.5, 3, 'am']],
   airport: [['SYD', 'Sydney Airport', 0.5, 3]],
-  laPerouse: [['LAP', 'La Perouse & Kamay Botany Bay', 0.5, 3]],
-  palmBeach: [['PAL', 'Palm Beach & Barrenjoey lighthouse', 1, 2]],
-  kuringgai: [['KUR', 'Ku-ring-gai Chase & Aboriginal rock art', 1, 2]],
-  hawkesbury: [['HAW', 'Hawkesbury River cruise', 1, 2]],
+  laPerouse: [['LAP', 'La Perouse & Kamay Botany Bay', 0.5, 2]],
+  palmBeach: [['PAL', 'Palm Beach & Barrenjoey lighthouse', 1, 3]],
+  kuringgai: [['KUR', 'Ku-ring-gai Chase & Aboriginal rock art', 1, 3]],
+  hawkesbury: [['HAW', 'Hawkesbury River cruise', 1, 3]],
   blueMountains: [
-    ['BLM', 'Blue Mountains (Three Sisters, Scenic World)', 1, 2],
-    ['JEN', 'Jenolan Caves', 1, 2],
+    ['BLM', 'Blue Mountains (Three Sisters, Scenic World)', 1, 3],
+    ['JEN', 'Jenolan Caves', 1, 3],
   ],
   hunter: [
-    ['HUN', 'Hunter Valley wineries', 1, 2],
-    ['PST', 'Port Stephens dolphins & Stockton dunes', 1, 2],
+    ['HUN', 'Hunter Valley wineries', 1, 3],
+    ['PST', 'Port Stephens dolphins & Stockton dunes', 1, 3],
   ],
-  royalNational: [['RNP', 'Royal National Park', 1, 2]],
+  royalNational: [['RNP', 'Royal National Park', 1, 3]],
   southCoast: [
-    ['KIA', 'Kiama & the Grand Pacific Drive', 1, 2],
-    ['JER', 'Jervis Bay', 1, 2],
+    ['KIA', 'Kiama & the Grand Pacific Drive', 1, 3],
+    ['JER', 'Jervis Bay', 1, 3],
   ],
-  highlands: [['SOU', 'Southern Highlands (Bowral)', 1, 2]],
-  canberra: [['CAN', 'Canberra', 1, 2]],
+  highlands: [['SOU', 'Southern Highlands (Bowral)', 1, 3]],
+  canberra: [['CAN', 'Canberra', 1, 3]],
   transport: [
-    ['$FY', 'Sydney Ferries from Circular Quay', 0.5, 3],
-    ['$CS', 'Trains from Central Station', 0.5, 3],
+    ['$FY', 'Sydney Ferries from Circular Quay', 0.5, 4],
+    ['$CS', 'Trains from Central Station', 0.5, 4],
   ],
 };
 

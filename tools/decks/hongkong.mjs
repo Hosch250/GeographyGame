@@ -7,17 +7,17 @@ export const meta = {
   title: 'Hong Kong',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.1 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.75, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   centralAndThePeak: [
-    ['PEA', 'Victoria Peak', 0.5, 2],
-    ['PTR', 'Peak Tram', 0.5, 2],
+    ['PEA', 'Victoria Peak', 0.5, 3],
+    ['PTR', 'Peak Tram', 0.5, 3],
     ['LAN', 'Lan Kwai Fong nightlife', 0.5, 2, 'pm'],
-    ['SOH', 'SoHo and the Mid-Levels escalator', 0.5, 2],
+    ['SOH', 'SoHo and the Mid-Levels escalator', 0.5, 3],
     ['TAI', 'Tai Kwun', 0.5, 2],
-    ['PMQ', 'PMQ design studios', 0.5, 2],
+    ['PMQ', 'PMQ design studios', 0.5, 3],
     ['MAN', 'Man Mo Temple', 0.5, 3],
     ['HKP', 'Hong Kong Park and the aviary', 0.5, 3],
     ['IFC', 'IFC rooftop', 0.5, 2, 'pm'],
@@ -28,7 +28,7 @@ export const areas = {
     ['HKU', 'HKU and the old campus', 0.5, 2],
   ],
   wanChaiAndCausewayBay: [
-    ['WCH', 'Wan Chai markets', 0.5, 2],
+    ['WCH', 'Wan Chai markets', 0.5, 3],
     ['CBY', 'Causeway Bay shopping', 0.5, 3],
     ['HVR', 'Happy Valley races', 0.5, 2, 'pm'],
     ['VIC', 'Victoria Park', 0.5, 2],
@@ -36,21 +36,21 @@ export const areas = {
     ['BLU', 'Blue House', 0.5, 3],
   ],
   southside: [
-    ['ABE', 'Aberdeen sampan ride', 0.5, 2],
-    ['OCP', 'Ocean Park', 1, 2],
-    ['REP', 'Repulse Bay beach', 0.5, 2],
-    ['STA', 'Stanley Market', 0.5, 2],
+    ['ABE', 'Aberdeen sampan ride', 0.5, 3],
+    ['OCP', 'Ocean Park', 1, 3],
+    ['REP', 'Repulse Bay beach', 0.5, 3],
+    ['STA', 'Stanley Market', 0.5, 3],
     ['DRA', 'Dragon\'s Back hike', 0.5, 2, 'am'],
     ['SHE', 'Shek O', 0.5, 3],
   ],
   tsimShaTsui: [
-    ['AVE', 'Avenue of Stars', 0.5, 2],
+    ['AVE', 'Avenue of Stars', 0.5, 3],
     ['SYM', 'Symphony of Lights', 0.5, 2, 'pm'],
-    ['MPL', 'M+ Museum', 0.5, 2],
-    ['PAL', 'Hong Kong Palace Museum', 0.5, 2],
+    ['MPL', 'M+ Museum', 0.5, 3],
+    ['PAL', 'Hong Kong Palace Museum', 0.5, 3],
     ['PEN', 'Afternoon tea at the Peninsula', 0.5, 2, 'pm'],
-    ['CHU', 'Chungking Mansions curry', 0.5, 2],
-    ['KPK', 'Kowloon Park', 0.5, 2],
+    ['CHU', 'Chungking Mansions curry', 0.5, 3],
+    ['KPK', 'Kowloon Park', 0.5, 3],
     ['HKM', 'Hong Kong Museum of History', 0.5, 3],
   ],
   mongKokAndYauMaTei: [
@@ -59,10 +59,10 @@ export const areas = {
     ['BIR', 'Bird Garden and the Flower Market', 0.5, 2, 'am'],
     ['GOL', 'Goldfish Market', 0.5, 2],
     ['DIM', 'Dim sum breakfast', 0.5, 2, 'am'],
-    ['JAD', 'Jade Market', 0.5, 2],
+    ['JAD', 'Jade Market', 0.5, 3],
   ],
   newKowloon: [
-    ['WTS', 'Wong Tai Sin Temple', 0.5, 2],
+    ['WTS', 'Wong Tai Sin Temple', 0.5, 3],
     ['CHI', 'Chi Lin Nunnery and Nan Lian Garden', 0.5, 2],
     ['WAL', 'Kowloon Walled City Park', 0.5, 2],
     ['LIO', 'Lion Rock hike', 0.5, 3],
@@ -79,7 +79,7 @@ export const areas = {
   islandsAndBeyond: [
     ['LAM', 'Lamma Island', 1, 3],
     ['CHE', 'Cheung Chau', 1, 3],
-    ['MCU', 'Macau', 1, 2],
+    ['MCU', 'Macau', 1, 3],
     ['HKG', 'Hong Kong Airport', 0.5, 3],
   ],
   transport: [
@@ -87,7 +87,7 @@ export const areas = {
     ['$DIN', 'Ding Ding tram', 0.5, 3],
     ['$MTR', 'MTR', 0.5, 3],
     ['$NGP', 'Ngong Ping 360 cable car', 0.5, 2],
-    ['$TUR', 'TurboJET ferry', 0.5, 2],
+    ['$TUR', 'TurboJET ferry', 0.5, 3],
   ],
 };
 

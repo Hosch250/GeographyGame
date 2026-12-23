@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Achaemenid Persia (500 BC) empire tile set: 30 provinces and 7 seas and rivers, 49 tiles in all. A history
+/// Achaemenid Persia (500 BC) empire tile set: 30 provinces and 7 seas and rivers, 54 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -26,16 +26,16 @@ public static class AchaemenidPersiaDeck
         new("The Indus", "$IND", 1, ["GAN", "HIN", "STG"]),
         new("The Caspian Sea", "$CAS", 1, ["ARN", "HYR", "KHW", "MED"]),
         new("Across the River (Ebir-nari)", "EBR", 1, ["$MED", "ARB", "ASY", "CIL", "EGT"]),
-        new("Arabia", "ARB", 1, ["$CNL", "$PGF", "ASY", "BAB", "EBR", "EGT"]),
+        new("Arabia", "ARB", 2, ["$CNL", "$PGF", "ASY", "BAB", "EBR", "EGT"]),
         new("Arachosia", "ARC", 2, ["ARI", "BAC", "DRN", "MAK", "STG"]),
         new("Aria (Haraiva)", "ARI", 2, ["ARC", "BAC", "DRN", "PTH"]),
         new("Armenia (Armina)", "ARN", 1, ["$CAS", "$ROY", "ASY", "CPD", "MED"]),
-        new("Assyria (Athura)", "ASY", 2, ["$ROY", "ARB", "ARN", "BAB", "CIL", "CPD", "EBR", "MED"]),
+        new("Assyria (Athura)", "ASY", 3, ["$ROY", "ARB", "ARN", "BAB", "CIL", "CPD", "EBR", "MED"]),
         new("Babylonia", "BAB", 2, ["$PGF", "ARB", "ASY", "ELM", "MED"]),
         new("Bactria", "BAC", 2, ["$OXU", "ARC", "ARI", "GAN", "SOG"]),
-        new("Cappadocia (Katpatuka)", "CPD", 2, ["$ROY", "ARN", "ASY", "CIL", "PHR", "SPA"]),
+        new("Cappadocia (Katpatuka)", "CPD", 3, ["$ROY", "ARN", "ASY", "CIL", "PHR", "SPA"]),
         new("Chorasmia", "KHW", 1, ["$CAS", "$OXU", "HYR", "PTH", "SKA", "SOG"]),
-        new("Cilicia", "CIL", 1, ["$MED", "$ROY", "ASY", "CPD", "EBR", "SPA"]),
+        new("Cilicia", "CIL", 2, ["$MED", "$ROY", "ASY", "CPD", "EBR", "SPA"]),
         new("Drangiana", "DRN", 1, ["ARC", "ARI", "MAK"]),
         new("Egypt (Mudraya)", "EGT", 2, ["$CNL", "$MED", "ARB", "EBR", "KUS", "LIB"]),
         new("Elam", "ELM", 2, ["$PGF", "$ROY", "BAB", "MED", "PRS"]),
@@ -48,7 +48,7 @@ public static class AchaemenidPersiaDeck
         new("Libya (Putaya)", "LIB", 1, ["$MED", "EGT"]),
         new("Lydia (Sparda)", "SPA", 2, ["$MED", "$ROY", "CIL", "CPD", "PHR", "YAU"]),
         new("Maka", "MAK", 1, ["$PGF", "ARC", "DRN", "HIN", "PRS"]),
-        new("Media (Mada)", "MED", 2, ["$CAS", "ARN", "ASY", "BAB", "ELM", "HYR", "PRS", "PTH"]),
+        new("Media (Mada)", "MED", 3, ["$CAS", "ARN", "ASY", "BAB", "ELM", "HYR", "PRS", "PTH"]),
         new("Parthia", "PTH", 2, ["ARI", "HYR", "KHW", "MED"]),
         new("Persis (Pārsa)", "PRS", 2, ["$PGF", "ELM", "MAK", "MED"]),
         new("Sattagydia", "STG", 1, ["$IND", "ARC", "GAN", "HIN"]),

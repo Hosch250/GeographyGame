@@ -7,19 +7,19 @@ export const meta = {
   title: 'Cape Town',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.8 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.75, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   waterfront: [
-    ['VAW', 'V&A Waterfront', 0.5, 3],
-    ['ZMO', 'Zeitz MOCAA', 0.5, 2],
-    ['TWO', 'Two Oceans Aquarium', 0.5, 2],
+    ['VAW', 'V&A Waterfront', 0.5, 4],
+    ['ZMO', 'Zeitz MOCAA', 0.5, 3],
+    ['TWO', 'Two Oceans Aquarium', 0.5, 3],
   ],
-  robben: [['ROB', 'Robben Island', 0.5, 2]],
+  robben: [['ROB', 'Robben Island', 0.5, 3]],
   cityBowl: [
-    ['CGA', "Company's Garden & Iziko South African Museum", 0.5, 3],
-    ['BOK', 'Bo-Kaap', 0.5, 3],
+    ['CGA', "Company's Garden & Iziko South African Museum", 0.5, 4],
+    ['BOK', 'Bo-Kaap', 0.5, 4],
     ['DSM', 'District Six Museum', 0.5, 3],
     ['CAS', 'Castle of Good Hope', 0.5, 3],
     ['BRE', 'Bree Street dinner', 0.5, 3, 'pm'],
@@ -36,10 +36,10 @@ export const areas = {
     ['SEA', 'Sea Point promenade', 0.5, 3],
   ],
   woodstock: [['OLD', 'Old Biscuit Mill Saturday market', 0.5, 3, 'am']],
-  langa: [['LAN', 'Langa township tour', 0.5, 2]],
+  langa: [['LAN', 'Langa township tour', 0.5, 3]],
   kirstenbosch: [
     ['KIR', 'Kirstenbosch Botanical Garden', 0.5, 3],
-    ['KCS', 'Kirstenbosch sunset concert', 0.5, 2, 'pm'],
+    ['KCS', 'Kirstenbosch sunset concert', 0.5, 3, 'pm'],
   ],
   constantia: [['CON', 'Constantia wine estates', 0.5, 3]],
   houtBay: [
@@ -55,25 +55,25 @@ export const areas = {
     ['KAL', 'Kalk Bay harbour', 0.5, 3],
     ['MUI', 'Muizenberg surf', 0.5, 3],
   ],
-  airport: [['CPT', 'Cape Town International Airport', 0.5, 3]],
+  airport: [['CPT', 'Cape Town International Airport', 0.5, 4]],
   winelands: [
-    ['STE', 'Stellenbosch wine farms', 1, 2],
-    ['FRA', 'Franschhoek Wine Tram', 1, 2],
-    ['PAR', 'Paarl & Babylonstoren', 1, 2],
+    ['STE', 'Stellenbosch wine farms', 1, 3],
+    ['FRA', 'Franschhoek Wine Tram', 1, 3],
+    ['PAR', 'Paarl & Babylonstoren', 1, 3],
   ],
-  aquila: [['AQU', 'Aquila game reserve safari', 1, 2]],
-  bettysBay: [['BET', "Betty's Bay & Stony Point penguins", 1, 2]],
+  aquila: [['AQU', 'Aquila game reserve safari', 1, 3]],
+  bettysBay: [['BET', "Betty's Bay & Stony Point penguins", 1, 3]],
   overberg: [
-    ['HER', 'Hermanus whale watching', 1, 2],
-    ['GAN', 'Gansbaai shark cage diving', 1, 2],
-    ['CAG', 'Cape Agulhas (the southernmost tip)', 1, 2],
+    ['HER', 'Hermanus whale watching', 1, 3],
+    ['GAN', 'Gansbaai shark cage diving', 1, 3],
+    ['CAG', 'Cape Agulhas (the southernmost tip)', 1, 3],
   ],
   westCoast: [
-    ['WCN', 'West Coast National Park (Langebaan)', 1, 2],
-    ['CED', 'Cederberg rock art', 1, 2],
+    ['WCN', 'West Coast National Park (Langebaan)', 1, 3],
+    ['CED', 'Cederberg rock art', 1, 3],
   ],
   transport: [
-    ['$MY', 'MyCiTi bus', 0.5, 3],
+    ['$MY', 'MyCiTi bus', 0.5, 4],
     ['$SL', 'Southern Line train', 0.5, 3],
   ],
 };

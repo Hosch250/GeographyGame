@@ -11,7 +11,7 @@ export const meta = {
   countries: ['TUR', 'IRN', 'IND', 'NPL'],
   tileSet: 'HippieTrail',
   region: 4,
-  summary: 'tuned by hand to the other 4-leg journeys: a game averages 47.2 rounds (sd 18.5), reshuffles mean + sd 1.49, none stalled (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.73); a game averages 49 rounds and 38.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const legs = [
@@ -108,6 +108,16 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'ASR': 3, 'DEL': 3, 'NDL': 2, 'THR': 2, 'CHC': 2, 'GTM': 2, 'HAY': 2, 'HUM': 2, 'JAL': 2, 'JAM': 2,
+  'OTO': 2, 'PHG': 2, 'RED': 2, 'RSH': 2, 'TAJ': 2, 'WAG': 2, 'BLM': 2, 'BOS': 2, 'BUR': 2, 'CIS': 2,
+  'GBZ': 2, 'HAM': 2, 'HAS': 2, 'PRI': 2, 'PUD': 2, 'TOP': 2, 'ABY': 2, 'BAZ': 2, 'DAR': 2, 'GOL': 2,
+  'JEW': 2, 'KSH': 2, 'KTM': 2, 'NAQ': 2, 'RAT': 2, 'SHL': 2, 'SIO': 2, 'VNK': 2, 'BHK': 2, 'BOD': 2,
+  'DUR': 2, 'FRK': 2, 'NAG': 2, 'PAS': 2, 'POK': 2, 'SWY': 2, '$FKT': 2, '$KHY': 2, '$MAG': 2, '$SUN': 2,
+  '$VAN': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

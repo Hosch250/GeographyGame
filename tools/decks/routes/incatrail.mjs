@@ -10,7 +10,7 @@ export const meta = {
   country: 'PER',
   tileSet: 'IncaTrail',
   region: 1,
-  summary: 'a game averages 29.6 rounds to a win (sd 16.2), with 1.5% past 150 rounds (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.69); a game averages 30 rounds and 26.4 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -112,6 +112,16 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$TRN': 1, '$POR': 1, '$BUS': 1, '$MUL': 1, 'ORC': 1, 'PAU': 1, 'INB': 1, 'CHB': 1, 'WIN': 1, 'AGU': 1,
+  'CHA': 1, 'HTS': 1, 'INT': 1, 'PHU': 1, 'QUN': 1, 'RUN': 1, 'SAY': 1, 'TUN': 1, 'WAY': 1, 'CUS': 1,
+  'HOT': 1, 'LLA': 1, 'MIS': 1, 'PAT': 1, 'PAC': 1, 'RUK': 1, 'DWP': 1, 'INC': 1, 'LLU': 1, 'SUN': 1,
+  'CHL': 1, 'HUP': 1, 'KMC': 1, 'KMP': 1, 'MAC': 4, 'MPM': 1, 'HUM': 1, 'LLM': 1, 'OLL': 1, 'SAP': 1,
+  'COF': 1, 'HID': 1, 'LLP': 1, 'PAA': 1, 'CUY': 1, 'HUA': 1, 'IPA': 1, 'MOL': 1, 'SOR': 1, 'CLF': 1,
+  'COL': 1, 'LAR': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

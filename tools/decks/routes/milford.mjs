@@ -9,7 +9,7 @@ export const meta = {
   country: 'NZL',
   tileSet: 'MilfordTrack',
   region: 5,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.67); a game averages 29 rounds and 31.5 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -100,6 +100,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BOA': 1, '$COA': 1, '$HEL': 1, '$WAT': 1, 'ANE': 1, 'KEA': 1, 'LAK': 1, 'MAC': 1, 'MPA': 1, 'PAS': 1,
+  'TAR': 1, 'ZIG': 1, 'ARA': 1, 'BEL': 1, 'DUM': 1, 'GIA': 1, 'LAD': 1, 'MAK': 1, 'QUI': 1, 'ROA': 1,
+  'SAN': 1, 'SUT': 1, 'BEE': 1, 'BLV': 1, 'BUS': 1, 'HID': 1, 'HIR': 1, 'MIN': 1, 'POM': 1, 'PRA': 1,
+  'WAT': 1, 'CLH': 1, 'CLI': 1, 'GLH': 1, 'SWI': 1, 'TRO': 1, 'WET': 1, 'KAY': 1, 'MIT': 1, 'MSC': 2,
+  'SEA': 1, 'SFP': 2, 'STI': 1, 'UND': 1, 'BIR': 1, 'GLA': 1, 'GLW': 1, 'TDN': 1, 'TEA': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

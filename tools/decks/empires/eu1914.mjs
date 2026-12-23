@@ -4,12 +4,12 @@
 // ruled jointly; Russia into Russia proper, Congress Poland and the Grand Duchy of Finland.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1914Deck', title: 'Europe in 1914', year: 1914, tileSet: 'Europe1914', summary: 'mean + 1 SD of reshuffles before a win is 1.3, 1 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Europe1914Deck', title: 'Europe in 1914', year: 1914, tileSet: 'Europe1914', summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.74), 6 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
-  ['UKG', 'United Kingdom', 2, 'London', 'the United Kingdom and Ireland'],
+  ['UKG', 'United Kingdom', 1, 'London', 'the United Kingdom and Ireland'],
   ['FRC', 'France', 3, 'Paris', 'France'],
-  ['SPN', 'Spain', 2, 'Madrid', 'Spain'],
+  ['SPN', 'Spain', 1, 'Madrid', 'Spain'],
   ['PTG', 'Portugal', 1, 'Lisbon', 'Portugal'],
   ['ANR', 'Andorra', 1, 'Andorra la Vella', 'Andorra'],
   ['MNC', 'Monaco', 1, 'Monaco', 'Monaco'],

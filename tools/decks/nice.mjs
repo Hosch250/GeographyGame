@@ -7,7 +7,7 @@ export const meta = {
   title: 'Nice',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.73, 0.3% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -27,7 +27,7 @@ export const areas = {
     ['CHW', 'Castle Hill waterfall', 0.5, 2],
     ['RAU', 'Rauba Capeu and the I ♥ Nice sign', 0.5, 2],
     ['NEG', 'Hôtel Negresco', 0.5, 2, 'pm'],
-    ['MAS', 'Place Masséna', 0.5, 2],
+    ['MAS', 'Place Masséna', 0.5, 3],
     ['PRM', 'Promenade du Paillon', 0.5, 3],
   ],
   portAndTheEast: [
@@ -39,7 +39,7 @@ export const areas = {
     ['MAT', 'Musée Matisse', 0.5, 2],
     ['CHG', 'Musée Chagall', 0.5, 2],
     ['ARE', 'Roman arena of Cimiez', 0.5, 2],
-    ['MON', 'Cimiez Monastery gardens', 0.5, 2],
+    ['MON', 'Cimiez Monastery gardens', 0.5, 1],
   ],
   museumsAndTheWest: [
     ['MAM', 'MAMAC rooftop', 0.5, 2],
@@ -53,13 +53,13 @@ export const areas = {
     ['MKT', 'Libération market', 0.5, 2, 'am'],
   ],
   rivieraEast: [
-    ['VIL', 'Villefranche-sur-Mer', 0.5, 2],
-    ['CFE', 'Cap Ferrat coastal path', 0.5, 2],
+    ['VIL', 'Villefranche-sur-Mer', 0.5, 3],
+    ['CFE', 'Cap Ferrat coastal path', 0.5, 3],
     ['ROT', 'Villa Ephrussi de Rothschild', 0.5, 2],
-    ['BEA', 'Beaulieu-sur-Mer', 0.5, 2],
-    ['EZE', 'Èze village', 0.5, 2],
+    ['BEA', 'Beaulieu-sur-Mer', 0.5, 3],
+    ['EZE', 'Èze village', 0.5, 3],
     ['NIE', 'Nietzsche Path', 0.5, 2, 'am'],
-    ['MOC', 'Monaco and Monte-Carlo', 0.5, 3],
+    ['MOC', 'Monaco and Monte-Carlo', 0.5, 2],
     ['CAS', 'Monte-Carlo Casino', 0.5, 2, 'pm'],
     ['OCE', 'Oceanographic Museum', 0.5, 2],
     ['MEN', 'Menton', 1, 3],
@@ -67,13 +67,13 @@ export const areas = {
   rivieraWest: [
     ['ANT', 'Antibes and the Picasso Museum', 1, 3],
     ['JLP', 'Juan-les-Pins', 0.5, 2],
-    ['CAN', 'Cannes', 1, 2],
-    ['LER', 'Lérins Islands', 1, 2],
+    ['CAN', 'Cannes', 1, 3],
+    ['LER', 'Lérins Islands', 1, 3],
     ['STP', 'Saint-Paul-de-Vence', 0.5, 3],
-    ['FON', 'Fondation Maeght', 0.5, 2],
+    ['FON', 'Fondation Maeght', 0.5, 3],
     ['GRA', 'Grasse perfumeries', 1, 3],
-    ['EST', 'Esterel red rocks', 1, 2],
-    ['STT', 'Saint-Tropez', 1, 2],
+    ['EST', 'Esterel red rocks', 1, 3],
+    ['STT', 'Saint-Tropez', 1, 3],
   ],
   inland: [
     ['GRD', 'Gorges du Verdon', 1, 2],

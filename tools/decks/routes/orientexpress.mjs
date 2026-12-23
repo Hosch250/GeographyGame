@@ -9,7 +9,7 @@ export const meta = {
   countries: ['FRA', 'ITA', 'AUT', 'TUR'],
   tileSet: 'OrientExpress',
   region: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.86); a game averages 52 rounds and 37.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const legs = [
@@ -103,6 +103,16 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'SLU': 3, 'WHB': 2, 'SIR': 2, 'BAS': 2, 'BEL': 2, 'BUR': 2, 'CIC': 2, 'DOG': 2, 'GCA': 2, 'GDE': 2,
+  'GDL': 2, 'GON': 2, 'HAR': 2, 'HEU': 2, 'HOF': 2, 'KAF': 2, 'MUR': 2, 'OPE': 2, 'RIA': 2, 'RIE': 2,
+  'SAC': 2, 'SCH': 2, 'SMS': 2, 'SRS': 2, 'STE': 2, 'VCE': 2, 'VIE': 2, 'BLM': 2, 'BOS': 2, 'CAF': 2,
+  'CDG': 2, 'CIS': 2, 'EIF': 2, 'GBZ': 2, 'HAM': 2, 'HAS': 2, 'IST': 2, 'LOU': 2, 'MON': 2, 'NDP': 2,
+  'ORS': 2, 'PER': 2, 'SEI': 2, 'TOP': 2, 'TRA': 2, 'TUR': 2, '$ALP': 2, '$BUC': 2, '$DAN': 2, '$NJT': 2,
+  '$SEM': 2, '$SIM': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

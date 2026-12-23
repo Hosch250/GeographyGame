@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Mongol Empire (AD 1279) empire tile set: 48 provinces and 6 seas and rivers, 61 tiles in all. A history
+/// The Mongol Empire (AD 1279) empire tile set: 48 provinces and 6 seas and rivers, 62 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -51,7 +51,7 @@ public static class MongolEmpireDeck
         new("Kiev", "KYV", 1, ["DSK", "RYZ", "VLD"]),
         new("Lake Baikal", "BKL", 1, ["KNT", "KRK", "TVA"]),
         new("Liaoyang", "LYG", 1, ["GRY", "KNT", "SHD", "ZHL"]),
-        new("Lower Volga", "SRY", 2, ["$CAS", "$VLG", "$YAM", "BLG", "DRB", "DSK", "KHZ", "RYZ", "WHH"]),
+        new("Lower Volga", "SRY", 3, ["$CAS", "$VLG", "$YAM", "BLG", "DRB", "DSK", "KHZ", "RYZ", "WHH"]),
         new("Mawarannahr", "MWN", 2, ["$SLK", "$YAM", "BLK", "FRG", "KHR", "KHZ", "ZTS"]),
         new("Mazandaran", "MZN", 1, ["$CAS", "AZB", "IRJ", "KHR"]),
         new("Novgorod", "NVG", 1, ["$VLG", "VLD"]),

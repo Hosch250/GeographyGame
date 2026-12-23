@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'Camino1140',
   era: 'then',
   year: 1140,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 19 rounds and 3.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.63); a game averages 39 rounds and 38.2 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -136,13 +136,34 @@ export const history = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$FRY': 3, '$MUL': 3, 'BRG': 3, 'HOS': 3, 'SCL': 3, 'AST': 3, 'CAR': 3, 'FER': 3, 'FRO': 3, 'LEO': 3,
-  'ORB': 2, 'RAB': 2, 'SAH': 2, 'BUR': 2, 'HSP': 2, 'LOG': 2, 'NAJ': 2, 'OCA': 2, 'SDC': 1, 'SLD': 1,
-  'CEB': 1, 'LAV': 1, 'MGD': 1, 'PAL': 1, 'PDG': 2, 'PON': 1, 'PTM': 1, 'SCO': 2, 'TRI': 1, 'VFR': 1,
-  'CIS': 1, 'EST': 1, 'OST': 1, 'PAM': 1, 'PRN': 1, 'RLD': 1, 'RNC': 1, 'SJP': 1, 'SOM': 1,
+  'FER': 4, 'FRO': 4, 'LEO': 4, 'ORB': 3, 'RAB': 3, 'RLD': 2, 'SJP': 2, 'SOM': 2, 'TRI': 2, 'VFR': 1,
+  '$FRY': 3, '$MUL': 3, 'AST': 3, 'CAR': 3, 'CEB': 1, 'CIS': 1, 'EST': 1, 'LAV': 1, 'MGD': 1, 'OST': 1,
+  'PAL': 1, 'PAM': 1, 'PDG': 2, 'PON': 1, 'PRN': 1, 'PTM': 1, 'RNC': 1, 'SCO': 2, 'SLD': 1, 'OCA': 2,
+  'SAH': 2, 'SDC': 1, 'BUR': 2, 'HSP': 2, 'LOG': 2, 'NAJ': 2, 'BRG': 3, 'SCL': 3, 'HOS': 3,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
-export const cuts = [];
+export const cuts = [
+  ['$FRY', '$MUL'], ['$FRY', 'BRG'], ['$FRY', 'HOS'], ['$FRY', 'SCL'], ['$MUL', 'BRG'], ['$MUL', 'HOS'], ['$MUL', 'SCL'], ['BRG', 'HOS'],
+  ['BRG', 'SCL'], ['HOS', 'SCL'], ['$FRY', 'AST'], ['$FRY', 'CAR'], ['$FRY', 'FER'], ['$FRY', 'FRO'], ['$FRY', 'LEO'], ['$FRY', 'ORB'],
+  ['$FRY', 'RAB'], ['$FRY', 'SAH'], ['$MUL', 'AST'], ['$MUL', 'CAR'], ['$MUL', 'FER'], ['$MUL', 'FRO'], ['$MUL', 'LEO'], ['$MUL', 'ORB'],
+  ['$MUL', 'RAB'], ['BRG', 'BUR'], ['BRG', 'HSP'], ['BRG', 'LOG'], ['BRG', 'NAJ'], ['BRG', 'OCA'], ['BRG', 'SAH'], ['BRG', 'SDC'],
+  ['BRG', 'SLD'], ['BUR', 'HOS'], ['BUR', 'SCL'], ['HOS', 'HSP'], ['HOS', 'LOG'], ['HOS', 'NAJ'], ['HOS', 'OCA'], ['HOS', 'SAH'],
+  ['HOS', 'SDC'], ['HOS', 'SLD'], ['HSP', 'SCL'], ['LOG', 'SCL'], ['NAJ', 'SCL'], ['OCA', 'SCL'], ['SAH', 'SCL'], ['SCL', 'SDC'],
+  ['SCL', 'SLD'], ['AST', 'CAR'], ['AST', 'FER'], ['AST', 'FRO'], ['AST', 'LEO'], ['AST', 'ORB'], ['AST', 'RAB'], ['CAR', 'FER'],
+  ['CAR', 'FRO'], ['CAR', 'LEO'], ['CAR', 'ORB'], ['CAR', 'RAB'], ['FER', 'FRO'], ['FER', 'LEO'], ['FER', 'ORB'], ['FER', 'RAB'],
+  ['FRO', 'LEO'], ['FRO', 'ORB'], ['FRO', 'RAB'], ['LEO', 'ORB'], ['LEO', 'RAB'], ['ORB', 'RAB'], ['AST', 'BRG'], ['AST', 'HOS'],
+  ['$MUL', 'BUR'], ['$MUL', 'HSP'], ['$MUL', 'LOG'], ['$MUL', 'NAJ'], ['$MUL', 'OCA'], ['$MUL', 'SAH'], ['$MUL', 'SDC'], ['$MUL', 'SLD'],
+  ['$FRY', 'BUR'], ['$FRY', 'HSP'], ['$FRY', 'LOG'], ['$FRY', 'NAJ'], ['$FRY', 'OCA'], ['$FRY', 'SDC'], ['$FRY', 'SLD'], ['BUR', 'HSP'],
+  ['BUR', 'LOG'], ['BUR', 'NAJ'], ['BUR', 'OCA'], ['BUR', 'SAH'], ['BUR', 'SDC'], ['BUR', 'SLD'], ['CEB', 'SCL'], ['LAV', 'SCL'],
+  ['MGD', 'SCL'], ['PAL', 'SCL'], ['PDG', 'SCL'], ['PON', 'SCL'], ['PTM', 'SCL'], ['SCL', 'SCO'], ['SCL', 'TRI'], ['SCL', 'VFR'],
+  ['BRG', 'CEB'], ['BRG', 'LAV'], ['BRG', 'MGD'], ['BRG', 'PAL'], ['BRG', 'PDG'], ['BRG', 'PON'], ['BRG', 'PTM'], ['BRG', 'SCO'],
+  ['BRG', 'TRI'], ['BRG', 'VFR'], ['CAR', 'SCL'], ['FER', 'HOS'], ['FRO', 'HOS'], ['HOS', 'LEO'], ['HOS', 'ORB'], ['HOS', 'RAB'],
+  ['CAR', 'HOS'], ['CEB', 'HOS'], ['CIS', 'HOS'], ['EST', 'HOS'], ['HOS', 'LAV'], ['HOS', 'MGD'], ['HOS', 'OST'], ['HOS', 'PAL'],
+  ['HOS', 'PAM'], ['HOS', 'PDG'], ['HOS', 'PON'], ['HOS', 'PRN'], ['HOS', 'PTM'], ['HOS', 'RNC'], ['HOS', 'SCO'], ['HSP', 'SAH'],
+  ['LOG', 'SAH'], ['NAJ', 'SAH'], ['OCA', 'SAH'], ['SAH', 'SDC'], ['SAH', 'SLD'], ['HSP', 'LOG'], ['HSP', 'NAJ'], ['HSP', 'OCA'],
+  ['HSP', 'SDC'], ['HSP', 'SLD'], ['LOG', 'NAJ'], ['LOG', 'OCA'], ['LOG', 'SDC'], ['LOG', 'SLD'], ['NAJ', 'OCA'], ['NAJ', 'SDC'],
+  ['NAJ', 'SLD'], ['OCA', 'SDC'],
+];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

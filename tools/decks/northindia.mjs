@@ -7,22 +7,22 @@ export const meta = {
   title: 'North India',
   tripDays: 8,
   templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.3 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.76, 0.0% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   oldDelhi: [
-    ['RED', 'Red Fort', 0.5, 2],
+    ['RED', 'Red Fort', 0.5, 3],
     ['JAM', 'Jama Masjid', 0.5, 2],
-    ['CHC', 'Chandni Chowk food walk', 0.5, 2],
+    ['CHC', 'Chandni Chowk food walk', 0.5, 3],
   ],
   newDelhi: [
     ['IND', 'India Gate & Kartavya Path', 0.5, 3],
-    ['GUR', 'Gurudwara Bangla Sahib', 0.5, 2],
-    ['LOT', 'Lotus Temple', 0.5, 2],
+    ['GUR', 'Gurudwara Bangla Sahib', 0.5, 3],
+    ['LOT', 'Lotus Temple', 0.5, 3],
   ],
   nizamuddin: [
-    ['HUM', "Humayun's Tomb", 0.5, 2],
+    ['HUM', "Humayun's Tomb", 0.5, 3],
     ['NIZ', 'Nizamuddin Dargah qawwali', 0.5, 2, 'pm'],
   ],
   akshardham: [['AKS', 'Akshardham', 0.5, 2]],
@@ -42,31 +42,31 @@ export const areas = {
   jaipur: [
     ['HAW', 'Hawa Mahal', 0.5, 3],
     ['CIT', 'City Palace (Jaipur)', 0.5, 3],
-    ['JAN', 'Jantar Mantar', 0.5, 2],
-    ['JBZ', 'Johari & Bapu Bazaars', 0.5, 2],
+    ['JAN', 'Jantar Mantar', 0.5, 3],
+    ['JBZ', 'Johari & Bapu Bazaars', 0.5, 3],
   ],
   amber: [
     ['AMB', 'Amber Fort', 0.5, 2],
     ['NAH', 'Nahargarh Fort at sunset', 0.5, 2, 'pm'],
   ],
-  ranthambore: [['RAN', 'Ranthambore tiger safari', 1, 2]],
+  ranthambore: [['RAN', 'Ranthambore tiger safari', 1, 3]],
   pushkar: [
     ['PUS', 'Pushkar & its holy lake', 1, 2],
     ['AJM', 'Ajmer Sharif Dargah', 0.5, 2],
   ],
   jodhpur: [
-    ['MGF', 'Mehrangarh Fort', 0.5, 2],
-    ['BLU', 'Blue City walk', 0.5, 2],
+    ['MGF', 'Mehrangarh Fort', 0.5, 3],
+    ['BLU', 'Blue City walk', 0.5, 3],
     ['UMA', 'Umaid Bhawan Palace', 0.5, 2],
   ],
   mandore: [['MAN', 'Mandore Gardens', 0.5, 2]],
   jaisalmer: [
-    ['JSF', 'Jaisalmer Fort', 0.5, 2],
+    ['JSF', 'Jaisalmer Fort', 0.5, 3],
     ['PAT', 'Patwon ki Haveli', 0.5, 2],
     ['SAM', 'Sam sand dunes camel safari', 0.5, 2, 'pm'],
   ],
   udaipur: [
-    ['UCP', 'City Palace (Udaipur)', 0.5, 2],
+    ['UCP', 'City Palace (Udaipur)', 0.5, 3],
     ['PIC', 'Lake Pichola boat ride', 0.5, 2, 'pm'],
     ['JAG', 'Jagdish Temple', 0.5, 3],
   ],
@@ -77,23 +77,23 @@ export const areas = {
   ],
   chittor: [['CHI', 'Chittorgarh Fort', 1, 2]],
   mountAbu: [['ABU', 'Mount Abu & Dilwara temples', 1, 2]],
-  bundi: [['BUN', 'Bundi stepwells & palace', 1, 2]],
+  bundi: [['BUN', 'Bundi stepwells & palace', 1, 3]],
   varanasi: [
-    ['VNS', 'Varanasi ghats & Ganga aarti', 1, 2],
+    ['VNS', 'Varanasi ghats & Ganga aarti', 1, 3],
     ['SAR', 'Sarnath', 0.5, 2],
   ],
-  khajuraho: [['KHA', 'Khajuraho temples', 1, 2]],
+  khajuraho: [['KHA', 'Khajuraho temples', 1, 3]],
   rishikesh: [
     ['RIS', 'Rishikesh', 1, 2],
     ['HAR', 'Haridwar Ganga aarti', 0.5, 2, 'pm'],
   ],
   amritsar: [
-    ['GOL', 'Golden Temple (Amritsar)', 1, 2],
+    ['GOL', 'Golden Temple (Amritsar)', 1, 3],
     ['WAG', 'Wagah border ceremony', 0.5, 2, 'pm'],
   ],
   transport: [
     ['$GE', 'Gatimaan Express (Delhi–Agra)', 0.5, 2],
-    ['$SL', 'Overnight sleeper train', 1, 2],
+    ['$SL', 'Overnight sleeper train', 1, 3],
   ],
 };
 

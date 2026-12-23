@@ -8,9 +8,9 @@
 public static class SouthAmericaDeck
 {
     private static readonly Tile[] tiles = [
-        new("Atlantic Ocean", "$AO", 1, ["ARG", "BRA", "FLK", "GUF", "GUY", "SUR", "TTO", "URY", "VEN"]),
+        new("Atlantic Ocean", "$AO", 2, ["ARG", "BRA", "FLK", "GUF", "GUY", "SUR", "TTO", "URY", "VEN"]),
         new("Pacific Ocean", "$PO", 1, ["CHL", "COL", "ECU", "PER"]),
-        new("Caribbean Sea", "$CS", 1, ["COL", "TTO", "VEN"]),
+        new("Caribbean Sea", "$CS", 2, ["COL", "TTO", "VEN"]),
         new("Pan-American Highway", "$PH", 1, ["ARG", "CHL", "COL", "ECU", "PER"]),
         new("Interoceanic Highway", "$OH", 1, ["BOL", "BRA", "PER"]),
         new("Trans-Andean Railway", "$TA", 1, ["ARG", "BOL", "CHL"]),
@@ -18,16 +18,16 @@ public static class SouthAmericaDeck
         new("Argentina", "ARG", 4, ["$AO", "$PH", "$TA", "BOL", "BRA", "CHL", "FLK", "PRY", "URY"]),
         new("Bolivia", "BOL", 2, ["$OH", "$TA", "ARG", "BRA", "CHL", "PER", "PRY"]),
         new("Brazil", "BRA", 4, ["$AM", "$AO", "$OH", "ARG", "BOL", "COL", "GUF", "GUY", "PER", "PRY", "SUR", "URY", "VEN"]),
-        new("Chile", "CHL", 3, ["$PH", "$PO", "$TA", "ARG", "BOL", "PER"]),
+        new("Chile", "CHL", 2, ["$PH", "$PO", "$TA", "ARG", "BOL", "PER"]),
         new("Colombia", "COL", 3, ["$AM", "$CS", "$PH", "$PO", "BRA", "ECU", "PER", "VEN"]),
         new("Ecuador", "ECU", 2, ["$PH", "$PO", "COL", "PER"]),
         new("Falkland Islands", "FLK", 3, ["$AO", "ARG"]),
         new("French Guiana", "GUF", 3, ["$AO", "BRA", "SUR"]),
         new("Guyana", "GUY", 3, ["$AO", "BRA", "SUR", "VEN"]),
         new("Paraguay", "PRY", 2, ["ARG", "BOL", "BRA"]),
-        new("Peru", "PER", 3, ["$AM", "$OH", "$PH", "$PO", "BOL", "BRA", "CHL", "COL", "ECU"]),
+        new("Peru", "PER", 4, ["$AM", "$OH", "$PH", "$PO", "BOL", "BRA", "CHL", "COL", "ECU"]),
         new("Suriname", "SUR", 3, ["$AO", "BRA", "GUF", "GUY"]),
-        new("Trinidad and Tobago", "TTO", 3, ["$AO", "$CS", "VEN"]),
+        new("Trinidad and Tobago", "TTO", 2, ["$AO", "$CS", "VEN"]),
         new("Uruguay", "URY", 2, ["$AO", "ARG", "BRA"]),
         new("Venezuela", "VEN", 2, ["$AO", "$CS", "BRA", "COL", "GUY", "TTO"])
     ];

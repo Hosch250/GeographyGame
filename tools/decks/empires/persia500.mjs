@@ -5,7 +5,7 @@
 // Sources: the Behistun inscription; Herodotus 3.89–97.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'AchaemenidPersiaDeck', title: 'Achaemenid Persia', year: -500, tileSet: 'AchaemenidPersia', summary: 'mean + 1 SD of reshuffles before a win is 1.5, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'AchaemenidPersiaDeck', title: 'Achaemenid Persia', year: -500, tileSet: 'AchaemenidPersia', summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.84), 4 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   ['PRS', 'Persis (Pārsa)', 2, 'Persepolis and Pasargadae', 'Fars, Iran'],

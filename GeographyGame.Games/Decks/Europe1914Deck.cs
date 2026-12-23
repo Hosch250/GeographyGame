@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Europe in 1914 (AD 1914) empire tile set: 30 provinces and 9 seas and rivers, 50 tiles in all. A history
+/// Europe in 1914 (AD 1914) empire tile set: 30 provinces and 9 seas and rivers, 54 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -29,14 +29,14 @@ public static class Europe1914Deck
         new("Nord Express", "$NRD", 1, ["BLG", "FRC", "GER", "RSE"]),
         new("Albania", "ALN", 1, ["$ADR", "GRE", "MTG", "SER"]),
         new("Andorra", "ANR", 1, ["FRC", "SPN"]),
-        new("Austria (Cisleithania)", "OST", 2, ["$ADR", "$DAN", "$ORX", "BSN", "CPL", "GER", "HNG", "ITY", "LCH", "MTG", "ROM", "RSE", "SWI"]),
+        new("Austria (Cisleithania)", "OST", 3, ["$ADR", "$DAN", "$ORX", "BSN", "CPL", "GER", "HNG", "ITY", "LCH", "MTG", "ROM", "RSE", "SWI"]),
         new("Belgium", "BLG", 1, ["$NRD", "$NSE", "FRC", "GER", "LXB", "NTH"]),
         new("Bosnia and Herzegovina", "BSN", 1, ["HNG", "MTG", "OST", "SER"]),
         new("Bulgaria", "BUL", 1, ["$BLK", "$DAN", "$ORX", "GRE", "OTT", "ROM", "SER"]),
         new("Congress Poland", "CPL", 1, ["GER", "OST", "RSE"]),
         new("Denmark", "DNM", 1, ["$BAL", "$NSE", "GER"]),
-        new("France", "FRC", 2, ["$ATL", "$MED", "$NRD", "$NSE", "$ORX", "ANR", "BLG", "GER", "ITY", "LXB", "MNC", "SPN", "SWI", "UKG"]),
-        new("German Empire", "GER", 2, ["$BAL", "$DAN", "$NRD", "$NSE", "$ORX", "BLG", "CPL", "DNM", "FRC", "LXB", "NTH", "OST", "RSE", "SWI"]),
+        new("France", "FRC", 3, ["$ATL", "$MED", "$NRD", "$NSE", "$ORX", "ANR", "BLG", "GER", "ITY", "LXB", "MNC", "SPN", "SWI", "UKG"]),
+        new("German Empire", "GER", 3, ["$BAL", "$DAN", "$NRD", "$NSE", "$ORX", "BLG", "CPL", "DNM", "FRC", "LXB", "NTH", "OST", "RSE", "SWI"]),
         new("Grand Duchy of Finland", "FNL", 1, ["$BAL", "NRW", "RSE", "SWD"]),
         new("Greece", "GRE", 1, ["$MED", "ALN", "BUL", "OTT", "SER"]),
         new("Hungary (Transleithania)", "HNG", 2, ["$DAN", "$ORX", "BSN", "OST", "ROM", "SER"]),
@@ -50,7 +50,7 @@ public static class Europe1914Deck
         new("Ottoman Empire", "OTT", 2, ["$BLK", "$MED", "$ORX", "BUL", "GRE", "RSE"]),
         new("Portugal", "PTG", 1, ["$ATL", "SPN"]),
         new("Romania", "ROM", 2, ["$BLK", "$DAN", "BUL", "HNG", "OST", "RSE", "SER"]),
-        new("Russian Empire", "RSE", 2, ["$BAL", "$BLK", "$NRD", "CPL", "FNL", "GER", "NRW", "OST", "OTT", "ROM"]),
+        new("Russian Empire", "RSE", 3, ["$BAL", "$BLK", "$NRD", "CPL", "FNL", "GER", "NRW", "OST", "OTT", "ROM"]),
         new("San Marino", "SMA", 1, ["ITY"]),
         new("Serbia", "SER", 2, ["$DAN", "$ORX", "ALN", "BSN", "BUL", "GRE", "HNG", "MTG", "ROM"]),
         new("Spain", "SPN", 2, ["$ATL", "$MED", "ANR", "FRC", "PTG"]),

@@ -10,7 +10,7 @@ export const meta = {
   countries: ['MEX'],
   tileSet: 'CopperCanyon',
   region: 0,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.72); a game averages 27 rounds and 12.9 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const legs = [
@@ -93,6 +93,21 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'RAR': 2, 'SIG': 2, 'TEL': 2, 'BAS': 2, 'BAT': 2, 'CHS': 2, 'CUU': 2, 'DVS': 2, 'GOR': 2, 'MON': 2,
+  'ZOR': 1, 'AGU': 2, 'BUR': 1, 'CAT': 1, 'CTN': 1, 'EFP': 2, 'EFT': 2, 'LMM': 2, 'LMO': 2, 'LPZ': 1,
+  'MAS': 1, 'MAV': 1, 'MEN': 1, 'NDD': 1, 'PAQ': 1, 'PGO': 1, 'QGA': 1, 'RIV': 1, 'SFB': 1, 'STE': 1,
+  'TOP': 1, 'VIL': 1, 'ARE': 2, 'CRE': 2, 'CUS': 2, 'URI': 2, 'DIV': 2, 'ZIP': 2, 'CRS': 2, 'EFS': 2,
+  '$CHR': 1, '$CHX': 1, '$CUA': 1, '$TMS': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [
+  ['CRS', 'DVS'], ['ARE', 'CRS'], ['BAS', 'CRS'], ['BAS', 'DVS'], ['BAT', 'CRS'], ['BAT', 'DVS'], ['CRE', 'CRS'], ['CRS', 'CUS'],
+  ['CRS', 'GOR'], ['CRS', 'MON'], ['CRS', 'RAR'], ['CRS', 'SIG'], ['CRS', 'TEL'], ['DIV', 'ZIP'], ['URI', 'ZIP'], ['ARE', 'DIV'],
+  ['ARE', 'URI'], ['ARE', 'ZIP'], ['CRE', 'DIV'], ['CRE', 'URI'], ['CRE', 'ZIP'], ['CUS', 'DIV'], ['CUS', 'URI'], ['CUS', 'ZIP'],
+  ['DIV', 'DVS'], ['AGU', 'EFS'], ['EFP', 'EFS'], ['EFS', 'EFT'], ['EFS', 'LMM'], ['EFS', 'LMO'], ['EFS', 'LPZ'], ['EFS', 'MAS'],
+  ['EFS', 'MAV'], ['EFS', 'RIV'], ['EFS', 'SFB'], ['EFS', 'TOP'], ['GOR', 'MON'],
+];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

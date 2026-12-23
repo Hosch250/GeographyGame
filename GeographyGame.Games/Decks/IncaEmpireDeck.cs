@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Inca Empire (AD 1532) empire tile set: 49 provinces and 4 seas and rivers, 61 tiles in all. A history
+/// The Inca Empire (AD 1532) empire tile set: 49 provinces and 4 seas and rivers, 64 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -27,8 +27,8 @@ public static class IncaEmpireDeck
         new("Arequipa", "ARQ", 1, ["$CST", "ARC", "CLC", "CND"]),
         new("Arica and Tarapacá", "ARC", 1, ["$CST", "ARQ", "ATC", "LUP", "PCJ"]),
         new("Atacama", "ATC", 1, ["$CST", "ARC", "CHC", "DGT"]),
-        new("Aymaraes", "AYM", 1, ["ABN", "ADH", "CND", "CUZ", "NZC", "VLC"]),
-        new("Cajamarca", "CJM", 2, ["$QNN", "CHM", "CHP", "CNC", "LMB", "PYT"]),
+        new("Aymaraes", "AYM", 2, ["ABN", "ADH", "CND", "CUZ", "NZC", "VLC"]),
+        new("Cajamarca", "CJM", 3, ["$QNN", "CHM", "CHP", "CNC", "LMB", "PYT"]),
         new("Cañar", "CRA", 1, ["PRH", "TMP"]),
         new("Canas and Canchis", "CNS", 1, ["CLC", "CND", "CUZ", "QLL"]),
         new("Caranqui", "CRN", 1, ["PAS", "QIT"]),
@@ -44,7 +44,7 @@ public static class IncaEmpireDeck
         new("Colla", "QLL", 2, ["$QNN", "$TTC", "CNS", "LUP", "MDD"]),
         new("Conchucos", "CNC", 1, ["CJM", "HNU", "HYL"]),
         new("Condesuyos", "CND", 1, ["ARQ", "AYM", "CLC", "CNS", "NZC"]),
-        new("Cusco", "CUZ", 2, ["$QNN", "ABN", "AYM", "CNS", "PCT", "SVL", "VLB"]),
+        new("Cusco", "CUZ", 3, ["$QNN", "ABN", "AYM", "CNS", "PCT", "SVL", "VLB"]),
         new("Diaguita", "DGT", 1, ["$CST", "ATC", "CLE", "TCM"]),
         new("Huancabamba", "PYT", 1, ["CJM", "LMB", "TMB", "TMP"]),
         new("Huánuco", "HNU", 1, ["$QNN", "CHP", "CNC", "HYL", "PUM"]),

@@ -7,7 +7,7 @@
 // Codes: U01–U22 are the Upper Egyptian nomes, L01–L20 the Lower Egyptian ones.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'EgyptOfThePharaohsDeck', title: 'Egypt of the Pharaohs', year: -1250, tileSet: 'EgyptOfThePharaohs', summary: 'mean + 1 SD of reshuffles before a win is 1.6, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'EgyptOfThePharaohsDeck', title: 'Egypt of the Pharaohs', year: -1250, tileSet: 'EgyptOfThePharaohs', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.77), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Upper Egypt, south to north
@@ -42,8 +42,8 @@ export const provinces = [
   ['L06', 'The Mountain Bull', 1, 'Xois', 'Sakha'],
   ['L07', 'West Harpoon', 1, 'Metelis', 'Fuwa and Rosetta'],
   ['L08', 'East Harpoon', 1, 'Tjeku', 'Wadi Tumilat'],
-  ['L09', 'Andjety', 2, 'Busiris', 'Abusir Bana'],
-  ['L10', 'The Black Bull', 2, 'Athribis', 'Benha'],
+  ['L09', 'Andjety', 3, 'Busiris', 'Abusir Bana'],
+  ['L10', 'The Black Bull', 3, 'Athribis', 'Benha'],
   ['L11', 'The Heseb Bull', 1, 'Taremu', 'Tell el-Muqdam'],
   ['L12', 'The Calf and Cow', 1, 'Sebennytos', 'Samannud'],
   ['L13', 'The Prospering Sceptre', 2, 'Heliopolis', 'Cairo'],

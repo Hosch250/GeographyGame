@@ -1,6 +1,8 @@
 // Balances route decks (trails and journeys) and writes their C# decks.
 //   node balance.mjs incatrail [silkroad ...] [--target 6.5] [--cap 400] [--games 1000] [--coarse 200] [--seed 11]
-//                    [--no-cut] [--dry-run]
+//                    [--no-cut] [--measure mps|mean] [--dry-run]
+//
+// --measure mean balances the mean of reshuffles instead of mean + 1 SD (node balance.mjs x --measure mean --target 0.75).
 //
 // The target is the city and country decks' measure (../balance.mjs), set a little harder: mean + 1 SD of reshuffles
 // before a win with 4 players is 6-7 (--target 6.5, within 0.5; city decks aim at 5). A game still going after --cap
@@ -25,7 +27,7 @@ import { deckProblems, isMain, loadRoute, parseArgs, slotsOf, withCuts } from '.
 
 const PLAYERS = 4;
 
-export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000, coarse = 200, seed = 11, cut = true, log = console.log } = {}) {
+export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000, coarse = 200, seed = 11, cut = true, measure = 'mps', log = console.log } = {}) {
   const mod = await loadRoute(name);
   const slots = slotsOf(mod);
   // cuts already in the module are applied by mod.buildDeck; `added` are the ones made here
@@ -55,7 +57,9 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
 
   const run = (counts, g) => createRouteSim({ buildDeck: build, slots, games: g, seed, cap }).stats(counts, g);
   const say = (what, s) => log(`  ${name} ${what}: shuffles ${s.shuffles.toFixed(2)} (mean ${s.reshuffles.toFixed(2)}), ${s.mean.toFixed(0)} rounds, ${s.lifts.toFixed(1)} put back, stalled ${s.stalled}/${s.games}`);
-  const miss = (s) => Math.abs(s.shuffles - target);
+  // the measure balanced: mean + 1 SD of reshuffles (mps), or their mean (mean)
+  const val = (s) => (measure === 'mean' ? s.reshuffles : s.shuffles);
+  const miss = (s) => Math.abs(val(s) - target);
 
   /** The level nearest the target that never stalls, at `g` games: { level, s }. */
   const tune = (g) => {
@@ -77,14 +81,14 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
         hi = mid - 1;
       } else lo = mid + 1;
     }
-    if (at(hardest).shuffles <= target) return { level: hardest, s: at(hardest) };
+    if (val(at(hardest)) <= target) return { level: hardest, s: at(hardest) };
     // shuffles fall as copies rise: the lowest level at or under the target, or the one before it if that is nearer
     lo = hardest;
     hi = 3 * n;
     let under = 3 * n;
     while (lo <= hi) {
       const mid = Math.floor((lo + hi) / 2);
-      if (at(mid).shuffles <= target) {
+      if (val(at(mid)) <= target) {
         under = mid;
         hi = mid - 1;
       } else lo = mid + 1;
@@ -94,8 +98,8 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
   };
 
   let r = tune(coarse);
-  if (cut && r.s.shuffles < target - 0.5) {
-    log(`  ${name}: too easy at every copy count that never stalls (shuffles ${r.s.shuffles.toFixed(2)}); cutting links`);
+  if (cut && val(r.s) < target - (measure === 'mean' ? 0.15 : 0.5)) {
+    log(`  ${name}: too easy at every copy count that never stalls (${measure} ${val(r.s).toFixed(2)}); cutting links`);
     const sound = (extra) => !deckProblems(withCuts(build(), extra), slots).length;
     for (let step = 0; step < 80; step++) {
       const tiles = build();
@@ -116,7 +120,7 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
       added.push(...chosen);
       const s = run(countsAt(0), coarse);
       say(`${added.length} cuts`, s);
-      if (s.shuffles >= target - 0.25) break;
+      if (val(s) >= target - (measure === 'mean' ? 0.05 : 0.25)) break;
     }
     r = tune(coarse);
   }
@@ -134,10 +138,11 @@ export async function balanceRoute(name, { target = 6.5, cap = 400, games = 1000
   const cuts = [...mod.cuts, ...added];
   const problems = deckProblems(build(counts), slots);
   // without cuts, a deck still too easy at its fewest copies is kept as it is, and its summary says so
-  const quick = !cut && miss(s) > 0.5 && s.shuffles < target;
-  if (miss(s) > 0.5 && !quick) problems.push(`shuffles ${s.shuffles.toFixed(2)} is more than 0.5 from ${target}`);
+  const within = measure === 'mean' ? 0.15 : 0.5;
+  const quick = miss(s) > within && val(s) < target;
+  if (miss(s) > within && !quick) problems.push(`${measure} ${val(s).toFixed(2)} is more than ${within} from ${target}`);
   if (s.stalled) problems.push(`${s.stalled} of ${games} games stall`);
-  const summary = `mean + 1 SD of reshuffles before a win is ${s.shuffles.toFixed(1)}; a game averages ${s.mean.toFixed(0)} rounds and ${s.lifts.toFixed(1)} tiles put back (${games.toLocaleString('en-US')} games, seed ${seed}, 4 players)${quick ? `; quicker than the ${target} target even at its fewest copies` : ''}`;
+  const summary = `mean + 1 SD of reshuffles before a win is ${s.shuffles.toFixed(1)} (mean ${s.reshuffles.toFixed(2)}); a game averages ${s.mean.toFixed(0)} rounds and ${s.lifts.toFixed(1)} tiles put back (${games.toLocaleString('en-US')} games, seed ${seed}, 4 players)${quick ? `; quicker than the ${target} ${measure === 'mean' ? 'mean' : 'target'} even at its fewest copies` : ''}`;
   log(`${name}: level ${level}, ${added.length} new cuts, ${summary}${problems.length ? ` PROBLEMS ${problems.join('; ')}` : ''}`);
   return { mod, counts, cuts, summary, s, problems };
 }
@@ -166,7 +171,7 @@ if (isMain(import.meta.url)) {
   for (const name of args._) {
     const r = await balanceRoute(name, {
       target: Number(args.target ?? 6.5), cap: Number(args.cap ?? 400),
-      games: Number(args.games ?? 1000), coarse: Number(args.coarse ?? 200), seed: Number(args.seed ?? 11), cut: !args['no-cut'],
+      games: Number(args.games ?? 1000), coarse: Number(args.coarse ?? 200), seed: Number(args.seed ?? 11), cut: !args['no-cut'], measure: args.measure ?? 'mps',
     });
     if (args['dry-run']) continue;
     if (r.problems.length) {

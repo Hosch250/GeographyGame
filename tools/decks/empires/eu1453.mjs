@@ -4,15 +4,15 @@
 // shown as its larger states; Poland and Lithuania shared a king but are two tiles.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1453Deck', title: 'Europe in 1453', year: 1453, tileSet: 'Europe1453', summary: 'mean + 1 SD of reshuffles before a win is 1.0, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Europe1453Deck', title: 'Europe in 1453', year: 1453, tileSet: 'Europe1453', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.73), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
-  ['ENG', 'England', 2, 'London', 'England, Wales and Calais'],
+  ['ENG', 'England', 1, 'London', 'England, Wales and Calais'],
   ['SCO', 'Scotland', 1, 'Edinburgh', 'Scotland'],
   ['IRE', 'Ireland', 1, 'Dublin', 'Ireland'],
   ['FRC', 'France', 2, 'Paris', 'most of France'],
   ['BRE', 'Brittany', 1, 'Nantes', 'Brittany'],
-  ['BUR', 'Burgundian state', 2, 'Dijon and Brussels', 'Burgundy, Franche-Comté, Belgium, the Netherlands and Luxembourg'],
+  ['BUR', 'Burgundian state', 1, 'Dijon and Brussels', 'Burgundy, Franche-Comté, Belgium, the Netherlands and Luxembourg'],
   ['LOR', 'Lorraine', 1, 'Nancy', 'Lorraine'],
   ['RHI', 'The Rhine electorates', 1, 'Cologne, Mainz and Trier', 'the Rhineland and Westphalia'],
   ['PAL', 'Electoral Palatinate', 1, 'Heidelberg', 'the Palatinate and northern Baden'],
@@ -26,7 +26,7 @@ export const provinces = [
   ['PAP', 'Papal States', 1, 'Rome', 'central Italy'],
   ['NAP', 'Naples', 1, 'Naples', 'southern Italy'],
   ['SCL', 'Sicily', 1, 'Palermo', 'Sicily'],
-  ['CAS', 'Castile', 2, 'Valladolid', 'most of Spain'],
+  ['CAS', 'Castile', 1, 'Valladolid', 'most of Spain'],
   ['ARA', 'Crown of Aragon', 1, 'Barcelona and Zaragoza', 'Aragon, Catalonia, Valencia and the Balearics'],
   ['PTG', 'Portugal', 1, 'Lisbon', 'Portugal'],
   ['NAV', 'Navarre', 1, 'Pamplona', 'Navarre'],
@@ -37,9 +37,9 @@ export const provinces = [
   ['BRU', 'Brunswick-Lüneburg', 1, 'Brunswick', 'Lower Saxony'],
   ['BRD', 'Brandenburg', 1, 'Berlin', 'Brandenburg'],
   ['POM', 'Pomerania', 1, 'Stettin', 'Pomerania'],
-  ['BOH', 'Bohemia', 2, 'Prague', 'Czechia, Silesia and Lusatia'],
+  ['BOH', 'Bohemia', 1, 'Prague', 'Czechia, Silesia and Lusatia'],
   ['HNG', 'Hungary', 2, 'Buda', 'Hungary, Slovakia, Transylvania and Croatia'],
-  ['PLN', 'Poland', 2, 'Kraków', 'southern and central Poland'],
+  ['PLN', 'Poland', 1, 'Kraków', 'southern and central Poland'],
   ['LIT', 'Lithuania', 2, 'Vilnius', 'Lithuania, Belarus and much of Ukraine'],
   ['TEU', 'Teutonic Order', 1, 'Marienburg', 'northern Poland and Kaliningrad'],
   ['LIV', 'Livonian Order', 1, 'Riga', 'Latvia and Estonia'],

@@ -9,7 +9,7 @@ export const meta = {
   countries: ['IND'],
   tileSet: 'GoldenTriangle',
   region: 4,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.71); a game averages 44 rounds and 35.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const legs = [
@@ -101,6 +101,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'JPS': 4, 'NDL': 3, 'JAI': 2, 'AGC': 2, 'AKS': 2, 'AMB': 2, 'BAZ': 2, 'BLO': 2, 'BSB': 2, 'CHA': 2,
+  'CHO': 2, 'CIT': 2, 'DEL': 2, 'GUR': 2, 'HAW': 2, 'HUM': 2, 'IND': 2, 'JAL': 2, 'JAM': 2, 'JAN': 2,
+  'LOT': 2, 'NAH': 2, 'PAR': 2, 'QUT': 2, 'RAN': 2, 'RED': 2, 'VNS': 2, 'ASS': 2, 'BOA': 2, 'GAN': 2,
+  'KAS': 2, 'LAS': 2, 'MAN': 2, 'RAM': 2, 'SAR': 2, 'SIL': 2, 'AGF': 2, 'BAB': 2, 'FAT': 2, 'MAR': 2,
+  'MEH': 2, 'PET': 2, 'TAJ': 2, '$ABH': 2, '$FLY': 2, '$GAT': 2, '$SHA': 2, '$SLP': 2, '$YAM': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

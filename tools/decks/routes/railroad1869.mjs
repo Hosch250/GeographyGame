@@ -12,7 +12,7 @@ export const meta = {
   tileSet: 'TranscontinentalRailroad',
   era: 'then',
   year: 1869,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4; a game averages 35 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.69); a game averages 35 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

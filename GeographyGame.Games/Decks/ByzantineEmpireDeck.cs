@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Byzantine Empire (AD 1025) empire tile set: 41 provinces and 6 seas and rivers, 51 tiles in all. A history
+/// Byzantine Empire (AD 1025) empire tile set: 41 provinces and 6 seas and rivers, 60 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -25,28 +25,28 @@ public static class ByzantineEmpireDeck
         new("Danube", "$DAN", 1, ["BUL", "PRS", "SIR"]),
         new("Via Egnatia", "$EGN", 1, ["BUL", "DRA", "MKE", "STR", "TRK", "TSA"]),
         new("Aegean Sea", "AGE", 1, ["$AEG", "THK"]),
-        new("Anatolikon", "ANT", 2, ["BUK", "CPD", "KIB", "OPS", "SEL", "THK"]),
+        new("Anatolikon", "ANT", 3, ["BUK", "CPD", "KIB", "OPS", "SEL", "THK"]),
         new("Antioch", "ANC", 1, ["$MED", "TAR"]),
-        new("Armeniakon", "ARK", 1, ["$BLK", "BUK", "CHR", "CLD", "KOL", "PAP"]),
-        new("Boukellarion", "BUK", 1, ["ANT", "ARK", "CHR", "OPS", "OPT", "PAP"]),
-        new("Bulgaria", "BUL", 2, ["$DAN", "$EGN", "DRA", "HLL", "MKE", "NIK", "PRS", "SIR", "STR", "TSA"]),
+        new("Armeniakon", "ARK", 2, ["$BLK", "BUK", "CHR", "CLD", "KOL", "PAP"]),
+        new("Boukellarion", "BUK", 2, ["ANT", "ARK", "CHR", "OPS", "OPT", "PAP"]),
+        new("Bulgaria", "BUL", 3, ["$DAN", "$EGN", "DRA", "HLL", "MKE", "NIK", "PRS", "SIR", "STR", "TSA"]),
         new("Calabria", "CLB", 1, ["$ION", "$MED", "LGB"]),
         new("Cappadocia", "CPD", 1, ["ANT", "CHR", "LYK", "TAR"]),
         new("Chaldia", "CLD", 1, ["$BLK", "ARK", "IBR", "KOL"]),
-        new("Charsianon", "CHR", 1, ["ARK", "BUK", "CPD", "KOL", "LYK"]),
+        new("Charsianon", "CHR", 2, ["ARK", "BUK", "CPD", "KOL", "LYK"]),
         new("Cherson", "CHS", 1, ["$BLK"]),
         new("Crete", "CRT", 1, ["$AEG", "$MED"]),
         new("Cyprus", "CPS", 1, ["$MED"]),
         new("Dalmatia", "DLM", 1, ["$ION"]),
         new("Dyrrhachium", "DRA", 1, ["$EGN", "$ION", "BUL", "NIK"]),
-        new("Hellas", "HLL", 2, ["$AEG", "BUL", "NIK", "PEL", "TSA"]),
+        new("Hellas", "HLL", 3, ["$AEG", "BUL", "NIK", "PEL", "TSA"]),
         new("Iberia", "IBR", 1, ["CLD", "MSP", "TRN", "VAS"]),
         new("Kephallenia", "KEF", 1, ["$ION", "NIK"]),
         new("Kibyrrhaiotai", "KIB", 1, ["$MED", "ANT", "SEL", "THK"]),
-        new("Koloneia", "KOL", 1, ["ARK", "CHR", "CLD", "MLN", "MSP"]),
+        new("Koloneia", "KOL", 2, ["ARK", "CHR", "CLD", "MLN", "MSP"]),
         new("Longobardia", "LGB", 1, ["$ION", "CLB"]),
         new("Lykandos", "LYK", 1, ["CHR", "CPD", "MLN", "TAR"]),
-        new("Macedonia", "MKE", 1, ["$EGN", "BUL", "PRS", "STR", "TRK"]),
+        new("Macedonia", "MKE", 2, ["$EGN", "BUL", "PRS", "STR", "TRK"]),
         new("Melitene", "MLN", 1, ["KOL", "LYK", "MSP", "TRN"]),
         new("Mesopotamia", "MSP", 1, ["IBR", "KOL", "MLN", "TRN"]),
         new("Nikopolis", "NIK", 1, ["$ION", "BUL", "DRA", "HLL", "KEF"]),
@@ -63,7 +63,7 @@ public static class ByzantineEmpireDeck
         new("Tarsus", "TAR", 1, ["$MED", "ANC", "CPD", "LYK", "SEL"]),
         new("Thessalonica", "TSA", 1, ["$AEG", "$EGN", "BUL", "HLL", "STR"]),
         new("Thrace", "TRK", 2, ["$AEG", "$BLK", "$EGN", "MKE", "OPT"]),
-        new("Thrakesion", "THK", 1, ["$AEG", "AGE", "ANT", "KIB", "OPS", "SAM"]),
+        new("Thrakesion", "THK", 2, ["$AEG", "AGE", "ANT", "KIB", "OPS", "SAM"]),
         new("Vaspurakan", "VAS", 1, ["IBR", "TRN"])
     ];
 

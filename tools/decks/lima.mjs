@@ -7,17 +7,17 @@ export const meta = {
   title: 'Lima',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.9 (mean 0.63, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   historicCentre: [
-    ['PDA', 'Plaza de Armas', 0.5, 3],
+    ['PDA', 'Plaza de Armas', 0.5, 2],
     ['CAT', 'Lima Cathedral', 0.5, 3],
     ['SFC', 'San Francisco Monastery catacombs', 0.5, 3],
     ['GOV', 'Changing of the guard at the Government Palace', 0.5, 3, 'am'],
     ['SDO', 'Santo Domingo convent', 0.5, 3],
-    ['PSM', 'Plaza San Martín', 0.5, 3],
+    ['PSM', 'Plaza San Martín', 0.5, 4],
     ['JIR', 'Jirón de la Unión', 0.5, 3],
     ['CHI', 'Barrio Chino chifa', 0.5, 3],
     ['MER', 'Mercado Central', 0.5, 3, 'am'],
@@ -31,7 +31,7 @@ export const areas = {
     ['LAR', 'Larcomar', 0.5, 3],
     ['LOV', 'Parque del Amor', 0.5, 3],
     ['HUA', 'Huaca Pucllana', 0.5, 3],
-    ['KEN', 'Parque Kennedy cats', 0.5, 3],
+    ['KEN', 'Parque Kennedy cats', 0.5, 4],
     ['SUR', 'Surf at Waikiki beach', 0.5, 3, 'am'],
   ],
   barranco: [
@@ -39,7 +39,7 @@ export const areas = {
     ['BOS', 'Bridge of Sighs', 0.5, 3],
     ['MAC', 'MAC Lima', 0.5, 3],
     ['MAT', 'MATE photography museum', 0.5, 3],
-    ['PCM', 'Peña criolla music', 0.5, 2, 'pm'],
+    ['PCM', 'Peña criolla music', 0.5, 3, 'pm'],
     ['STR', 'Barranco street art', 0.5, 3],
   ],
   sanIsidroAndPuebloLibre: [
@@ -51,34 +51,34 @@ export const areas = {
   ],
   food: [
     ['CEV', 'Ceviche lunch', 0.5, 3],
-    ['TAS', 'Tasting menu at a top restaurant', 0.5, 2, 'pm'],
-    ['PIS', 'Pisco sour', 0.5, 2, 'pm'],
-    ['ANT', 'Anticuchos', 0.5, 2, 'pm'],
+    ['TAS', 'Tasting menu at a top restaurant', 0.5, 3, 'pm'],
+    ['PIS', 'Pisco sour', 0.5, 3, 'pm'],
+    ['ANT', 'Anticuchos', 0.5, 1, 'pm'],
     ['COO', 'Peruvian cooking class', 0.5, 3],
-    ['SUQ', 'Surquillo market', 0.5, 2, 'am'],
+    ['SUQ', 'Surquillo market', 0.5, 3, 'am'],
   ],
   coastAndThePort: [
     ['CAL', 'Callao\'s Real Felipe fortress', 0.5, 3],
     ['MON', 'Callao Monumental street art', 0.5, 3],
-    ['PAL', 'Palomino Islands sea lion swim', 0.5, 2],
+    ['PAL', 'Palomino Islands sea lion swim', 0.5, 3],
     ['PUN', 'Punta Hermosa', 1, 3],
   ],
   dayTrips: [
-    ['PAC', 'Pachacamac', 0.5, 3],
+    ['PAC', 'Pachacamac', 0.5, 4],
     ['CAR', 'Caral', 1, 3],
     ['PAT', 'Paracas and the Ballestas Islands', 1, 3],
     ['HUC', 'Huacachina dunes', 1, 3],
-    ['NAZ', 'Nazca Lines flight', 1, 3],
+    ['NAZ', 'Nazca Lines flight', 1, 4],
     ['LOM', 'Lomas de Lúcumo', 0.5, 3],
     ['MAR', 'Marcahuasi', 1, 3],
     ['APV', 'Antioquía painted village', 1, 3],
-    ['LIM', 'Jorge Chávez Airport', 0.5, 3],
+    ['LIM', 'Jorge Chávez Airport', 0.5, 4],
   ],
   transport: [
     ['$MET', 'Metropolitano bus', 0.5, 3],
     ['$CMB', 'Combi minibus', 0.5, 3],
     ['$CRU', 'Cruz del Sur bus', 0.5, 3],
-    ['$FLT', 'Flight to Cusco', 0.5, 2],
+    ['$FLT', 'Flight to Cusco', 0.5, 4],
   ],
 };
 

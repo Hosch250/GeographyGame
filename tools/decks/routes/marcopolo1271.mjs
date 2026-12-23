@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'MarcoPolo',
   era: 'then',
   year: 1271,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.9; a game averages 43 rounds and 30.7 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.9 (mean 0.85); a game averages 43 rounds and 30.7 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

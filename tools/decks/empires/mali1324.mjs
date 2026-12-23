@@ -7,7 +7,7 @@
 // Sources: al-Umari, Masalik al-absar (1330s); Ibn Battuta, Rihla (1350s); the Sunjata epic.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'MaliEmpireDeck', title: 'The Mali Empire', year: 1324, tileSet: 'MaliEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.6, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'MaliEmpireDeck', title: 'The Mali Empire', year: 1324, tileSet: 'MaliEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.80), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // The heartland
@@ -15,7 +15,7 @@ export const provinces = [
   ['KNG', 'Kangaba', 1, 'Kangaba', 'Kangaba, Mali'],
   ['SGB', 'Sangaran', 1, '', 'upper Niger, Guinea', 'A land on the upper Niger near the Manden heartland.'],
   ['BMB', 'Bambuk', 2, '', 'the Bambuk goldfields, Senegal and Mali', 'A goldfield between the Senegal and the Falémé, one source of Mali\'s wealth.'],
-  ['BUR', 'Bure', 2, 'Siguiri', 'the Bure goldfields, Guinea'],
+  ['BUR', 'Bure', 3, 'Siguiri', 'the Bure goldfields, Guinea'],
   ['WNG', 'Wangara', 1, '', 'the gold traders\' lands of the upper Niger', 'The name Arab writers gave to the gold traders of the south, whose mines were kept secret.'],
   ['KRT', 'Kri', 1, '', 'south of the Manden', 'A land south of the Manden heartland.'],
   ['DOD', 'Dodugu', 1, '', 'round Bamako', 'Country on the Niger round today\'s Bamako.'],
@@ -58,7 +58,7 @@ export const provinces = [
   ['BND', 'Bendugu', 1, '', 'between the Bani and the Niger', 'Farmland between the Bani and the Niger.'],
   ['KBA', 'Koulikoro', 1, 'Koulikoro', 'Koulikoro, Mali'],
   ['WAS', 'Wasulu', 1, '', 'southern Mali', 'Wooded savanna in the south.'],
-  ['FAL', 'Faleme valley', 1, '', 'the Falémé, Senegal and Mali', 'The Falémé river, on the edge of the Bambuk goldfields.'],
+  ['FAL', 'Faleme valley', 2, '', 'the Falémé, Senegal and Mali', 'The Falémé river, on the edge of the Bambuk goldfields.'],
 ];
 
 export const borders = pairs(`

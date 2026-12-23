@@ -6,8 +6,8 @@ export const meta = {
   className: 'GuatemalaDeck',
   title: 'Guatemala',
   tripDays: 8,
-  templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.5 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 3,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.9 (mean 0.71, 0.3% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -20,14 +20,14 @@ export const areas = {
     ['IXC', 'Ixchel Textile Museum', 0.5, 2],
     ['POP', 'Popol Vuh Museum', 0.5, 2],
     ['ZON', 'Zona 4', 0.5, 2, 'pm'],
-    ['KAM', 'Kaminaljuyú', 0.5, 2],
+    ['KAM', 'Kaminaljuyú', 0.5, 1],
   ],
   antigua: [
     ['ANT', 'Antigua\'s Parque Central', 0.5, 3],
     ['ARC', 'Santa Catalina Arch', 0.5, 2],
     ['MER', 'La Merced', 0.5, 2],
-    ['ACR', 'Antigua Cathedral ruins', 0.5, 2],
-    ['CER', 'Cerro de la Cruz', 0.5, 2, 'pm'],
+    ['ACR', 'Antigua Cathedral ruins', 0.5, 1],
+    ['CER', 'Cerro de la Cruz', 0.5, 1, 'pm'],
     ['CHO', 'ChocoMuseo', 0.5, 2],
     ['COF', 'Coffee farm', 0.5, 2],
     ['JAD', 'Jade factory', 0.5, 2],
@@ -60,9 +60,9 @@ export const areas = {
     ['NEB', 'Nebaj', 1, 2],
   ],
   peten: [
-    ['FRS', 'Flores', 1, 2],
+    ['FRS', 'Flores', 1, 1],
     ['TIK', 'Tikal', 1, 2],
-    ['TSN', 'Tikal sunrise', 0.5, 2, 'am'],
+    ['TSN', 'Tikal sunrise', 0.5, 3, 'am'],
     ['TEM', 'Temple IV', 0.5, 2],
     ['YAX', 'Yaxhá sunset', 1, 2],
     ['MIR', 'El Mirador trek', 1, 2],
@@ -85,7 +85,7 @@ export const areas = {
     ['$SHU', 'Tourist shuttle', 0.5, 2],
     ['$LAN', 'Lancha', 0.5, 2],
     ['$TUK', 'Tuk-tuk', 0.5, 2],
-    ['$FLT', 'Flight to Flores', 0.5, 2],
+    ['$FLT', 'Flight to Flores', 0.5, 1],
   ],
 };
 

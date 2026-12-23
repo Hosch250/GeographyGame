@@ -5,7 +5,7 @@
 // historic regions; borders follow the usual maps of 1520 and should be checked against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'India1520Deck', title: 'India in 1520', year: 1520, tileSet: 'India1520', summary: 'mean + 1 SD of reshuffles before a win is 1.0, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'India1520Deck', title: 'India in 1520', year: 1520, tileSet: 'India1520', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.78), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // The Lodi sultanate and the north
@@ -15,21 +15,21 @@ export const provinces = [
   ['JNP', 'Jaunpur', 1, 'Jaunpur', 'eastern Uttar Pradesh'],
   ['AWD', 'Awadh', 1, 'Ayodhya', 'central Uttar Pradesh'],
   ['BHA', 'Bihar', 1, 'Patna', 'Bihar'],
-  ['LHR', 'Lahore', 2, 'Lahore', 'Punjab'],
+  ['LHR', 'Lahore', 1, 'Lahore', 'Punjab'],
   ['MUL', 'Multan', 1, 'Multan', 'southern Punjab, Pakistan'],
   ['SND', 'Sindh', 1, 'Thatta', 'Sindh, Pakistan'],
   ['KSM', 'Kashmir', 1, 'Srinagar', 'Kashmir'],
   ['KBL', 'Kabul', 1, 'Kabul', 'eastern Afghanistan, held by Babur'],
   ['KMN', 'Kumaon', 1, 'Champawat', 'Uttarakhand'],
   // Rajputana, Gujarat, Malwa
-  ['MEW', 'Mewar', 2, 'Chittor', 'southern Rajasthan'],
+  ['MEW', 'Mewar', 1, 'Chittor', 'southern Rajasthan'],
   ['MRW', 'Marwar', 1, 'Jodhpur', 'western Rajasthan'],
   ['AMB', 'Amber', 1, 'Amber', 'Jaipur, Rajasthan'],
   ['JSL', 'Jaisalmer', 1, 'Jaisalmer', 'Jaisalmer, Rajasthan'],
   ['GWL', 'Gwalior', 1, 'Gwalior', 'Gwalior, Madhya Pradesh'],
   ['GUJ', 'Gujarat', 2, 'Ahmedabad', 'Gujarat'],
   ['KTH', 'Kathiawar', 1, 'Junagadh', 'Saurashtra, Gujarat'],
-  ['MLW', 'Malwa', 2, 'Mandu', 'western Madhya Pradesh'],
+  ['MLW', 'Malwa', 1, 'Mandu', 'western Madhya Pradesh'],
   ['KND', 'Khandesh', 1, 'Burhanpur', 'northern Maharashtra'],
   ['GDW', 'Gondwana', 1, 'Garha', 'eastern Madhya Pradesh'],
   ['BND', 'Bundelkhand', 1, 'Orchha', 'Bundelkhand'],
@@ -38,7 +38,7 @@ export const provinces = [
   ['SNG', 'Sonargaon', 1, 'Sonargaon', 'eastern Bangladesh'],
   ['KMR', 'Kamarupa', 1, 'Kamata', 'Assam'],
   ['AHM', 'Ahom kingdom', 1, 'Charaideo', 'upper Assam'],
-  ['ODS', 'Odisha', 2, 'Cuttack', 'Odisha, under the Gajapatis'],
+  ['ODS', 'Odisha', 1, 'Cuttack', 'Odisha, under the Gajapatis'],
   ['TRP', 'Tripura', 1, 'Udaipur', 'Tripura'],
   // The Deccan
   ['AHN', 'Ahmadnagar', 2, 'Ahmadnagar', 'western Maharashtra'],
@@ -47,9 +47,9 @@ export const provinces = [
   ['BJP', 'Bijapur', 2, 'Bijapur', 'northern Karnataka'],
   ['GLK', 'Golconda', 2, 'Golconda', 'Telangana'],
   ['KNK', 'Konkan', 1, 'Dabhol', 'the Konkan coast'],
-  ['GOA', 'Goa', 2, 'Velha Goa', 'Goa, Portuguese from 1510'],
+  ['GOA', 'Goa', 1, 'Velha Goa', 'Goa, Portuguese from 1510'],
   // Vijayanagara and the south
-  ['VJN', 'Vijayanagara', 2, 'Hampi', 'central Karnataka'],
+  ['VJN', 'Vijayanagara', 1, 'Hampi', 'central Karnataka'],
   ['RCR', 'Raichur Doab', 1, 'Raichur', 'Raichur, taken from Bijapur in 1520'],
   ['ANT', 'Andhra coast', 1, 'Kondavidu', 'coastal Andhra Pradesh'],
   ['PNK', 'Penukonda', 1, 'Penukonda', 'Rayalaseema, Andhra Pradesh'],
@@ -59,7 +59,7 @@ export const provinces = [
   ['MDR', 'Madurai', 1, 'Madurai', 'southern Tamil Nadu'],
   ['MSU', 'Mysore', 1, 'Srirangapatna', 'southern Karnataka'],
   ['TLV', 'Tulu Nadu', 1, 'Barkur', 'coastal Karnataka'],
-  ['CLC', 'Calicut', 2, 'Calicut', 'northern Kerala, under the Zamorin'],
+  ['CLC', 'Calicut', 1, 'Calicut', 'northern Kerala, under the Zamorin'],
   ['CCH', 'Cochin', 1, 'Cochin', 'central Kerala, Portuguese ally'],
   ['VND', 'Venad', 1, 'Kollam', 'southern Kerala'],
   ['KTE', 'Kotte', 1, 'Kotte', 'western Sri Lanka'],

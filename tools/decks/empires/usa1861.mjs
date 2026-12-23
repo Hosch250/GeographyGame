@@ -6,7 +6,7 @@
 // Write the C# with: node export-cs.mjs usa1861
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'UnitedStates1861Deck', title: 'The United States in 1861', year: 1861, tileSet: 'UnitedStates1861', summary: 'mean + 1 SD of reshuffles before a win is 1.3, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'UnitedStates1861Deck', title: 'The United States in 1861', year: 1861, tileSet: 'UnitedStates1861', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 // [code, name, copies, capital, today]
 export const provinces = [

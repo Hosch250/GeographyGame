@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Abbasid Caliphate (AD 850) empire tile set: 30 provinces and 6 seas and rivers, 49 tiles in all. A history
+/// The Abbasid Caliphate (AD 850) empire tile set: 30 provinces and 6 seas and rivers, 56 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -25,27 +25,27 @@ public static class AbbasidCaliphateDeck
         new("The Khurasan Road", "$KHR", 1, ["JIB", "KHU", "SWD", "TRX"]),
         new("Caspian Sea", "$CAS", 1, ["AZR", "JRJ", "KHW", "TAB"]),
         new("Arminiya", "ARN", 1, ["AZR", "JAZ"]),
-        new("Azerbaijan", "AZR", 2, ["$CAS", "ARN", "JAZ", "JIB", "TAB"]),
+        new("Azerbaijan", "AZR", 3, ["$CAS", "ARN", "JAZ", "JIB", "TAB"]),
         new("Bahrayn", "BAH", 1, ["$PGF", "SWD", "UMN", "YMM"]),
         new("Barqa", "BRQ", 1, ["$MED", "IFR", "MIS"]),
         new("Damascus", "DMS", 2, ["HJZ", "HMS", "URD"]),
         new("Egypt", "MIS", 2, ["$MED", "$RED", "BRQ", "FIL"]),
         new("Fars", "FRS", 2, ["$PGF", "JIB", "KHZ", "KRM"]),
         new("Filastin", "FIL", 1, ["$MED", "MIS", "URD"]),
-        new("Hijaz", "HJZ", 2, ["$RED", "DMS", "SWD", "YMM", "YMN"]),
+        new("Hijaz", "HJZ", 3, ["$RED", "DMS", "SWD", "YMM", "YMN"]),
         new("Hims", "HMS", 1, ["DMS", "QIN"]),
         new("Ifriqiya", "IFR", 2, ["$MED", "BRQ"]),
-        new("Iraq (the Sawad)", "SWD", 2, ["$KHR", "$PGF", "$TIG", "BAH", "HJZ", "JAZ", "JIB", "KHZ"]),
-        new("Jazira", "JAZ", 2, ["$TIG", "ARN", "AZR", "JIB", "QIN", "SWD", "THG"]),
-        new("Jibal", "JIB", 2, ["$KHR", "AZR", "FRS", "JAZ", "KHU", "KHZ", "SWD", "TAB"]),
+        new("Iraq (the Sawad)", "SWD", 3, ["$KHR", "$PGF", "$TIG", "BAH", "HJZ", "JAZ", "JIB", "KHZ"]),
+        new("Jazira", "JAZ", 3, ["$TIG", "ARN", "AZR", "JIB", "QIN", "SWD", "THG"]),
+        new("Jibal", "JIB", 3, ["$KHR", "AZR", "FRS", "JAZ", "KHU", "KHZ", "SWD", "TAB"]),
         new("Jurjan", "JRJ", 1, ["$CAS", "KHU", "TAB"]),
-        new("Khurasan", "KHU", 2, ["$KHR", "JIB", "JRJ", "KHW", "SIS", "TRX"]),
+        new("Khurasan", "KHU", 3, ["$KHR", "JIB", "JRJ", "KHW", "SIS", "TRX"]),
         new("Khuzistan", "KHZ", 2, ["$PGF", "FRS", "JIB", "SWD"]),
         new("Khwarazm", "KHW", 1, ["$CAS", "KHU", "TRX"]),
         new("Kirman", "KRM", 1, ["$PGF", "FRS", "MKR", "SIS"]),
         new("Makran", "MKR", 1, ["$PGF", "KRM", "SIS", "SND"]),
         new("Oman", "UMN", 1, ["$PGF", "BAH", "YMN"]),
-        new("Qinnasrin", "QIN", 2, ["$MED", "$TIG", "HMS", "JAZ", "THG"]),
+        new("Qinnasrin", "QIN", 3, ["$MED", "$TIG", "HMS", "JAZ", "THG"]),
         new("Sind", "SND", 1, ["MKR"]),
         new("Sistan", "SIS", 1, ["KHU", "KRM", "MKR"]),
         new("Tabaristan", "TAB", 1, ["$CAS", "AZR", "JIB", "JRJ"]),

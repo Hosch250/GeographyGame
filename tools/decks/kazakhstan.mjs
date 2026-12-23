@@ -6,8 +6,8 @@ export const meta = {
   className: 'KazakhstanDeck',
   title: 'Kazakhstan',
   tripDays: 8,
-  templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 6,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.9 (mean 0.73, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -49,7 +49,7 @@ export const areas = {
     ['PEA', 'Palace of Peace', 0.5, 1],
     ['NUR', 'Nur-Astana Mosque', 0.5, 1],
     ['HAZ', 'Hazret Sultan Mosque', 0.5, 1],
-    ['EXP', 'Nur Alem sphere', 0.5, 2],
+    ['EXP', 'Nur Alem sphere', 0.5, 1],
     ['NMK', 'National Museum', 0.5, 1],
     ['BUR', 'Burabay lakes', 1, 2],
     ['KOR', 'Korgalzhyn flamingos', 1, 1],

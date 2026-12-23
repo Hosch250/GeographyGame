@@ -10,17 +10,17 @@ export const meta = {
   className: 'RomanEmpireDeck',
   title: 'Roman Empire',
   year: 117,
-  tileSet: 'RomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.1, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)'
+  tileSet: 'RomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)'
 };
 
 // [code, name, copies, capital, today, note?]
 export const provinces = [
   ['BRI', 'Britannia', 1, 'Londinium', 'England, Wales and southern Scotland'],
   ['GBE', 'Gallia Belgica', 1, 'Durocortorum', 'Belgium, Luxembourg and north-eastern France'],
-  ['LUG', 'Gallia Lugdunensis', 2, 'Lugdunum', 'central and northern France'],
+  ['LUG', 'Gallia Lugdunensis', 1, 'Lugdunum', 'central and northern France'],
   ['AQU', 'Aquitania', 1, 'Mediolanum Santonum', 'south-western France'],
   ['NAR', 'Gallia Narbonensis', 2, 'Narbo Martius', 'southern France'],
-  ['TAR', 'Hispania Tarraconensis', 2, 'Tarraco', 'northern, central and eastern Spain'],
+  ['TAR', 'Hispania Tarraconensis', 1, 'Tarraco', 'northern, central and eastern Spain'],
   ['LUS', 'Lusitania', 1, 'Emerita Augusta', 'Portugal and western Spain'],
   ['BAE', 'Baetica', 1, 'Corduba', 'Andalusia, Spain'],
   ['GEI', 'Germania Inferior', 1, 'Colonia Agrippinensium', 'the southern Netherlands and the lower Rhineland'],
@@ -46,12 +46,12 @@ export const provinces = [
   ['COR', 'Corsica', 1, 'Aleria', 'Corsica'],
   ['MTI', 'Mauretania Tingitana', 1, 'Tingis', 'northern Morocco'],
   ['MCA', 'Mauretania Caesariensis', 1, 'Caesarea', 'northern Algeria'],
-  ['AFR', 'Africa Proconsularis', 2, 'Carthago', 'Tunisia, eastern Algeria and western Libya'],
+  ['AFR', 'Africa Proconsularis', 1, 'Carthago', 'Tunisia, eastern Algeria and western Libya'],
   ['CYR', 'Creta et Cyrenaica', 1, 'Gortyn', 'Crete and eastern Libya'],
   ['AEG', 'Aegyptus', 1, 'Alexandria', 'Egypt'],
-  ['ASI', 'Asia', 2, 'Ephesus', 'western Turkey'],
+  ['ASI', 'Asia', 1, 'Ephesus', 'western Turkey'],
   ['BIT', 'Bithynia et Pontus', 1, 'Nicomedia', 'northern Turkey'],
-  ['GAL', 'Galatia', 2, 'Ancyra', 'central Turkey'],
+  ['GAL', 'Galatia', 1, 'Ancyra', 'central Turkey'],
   ['LYC', 'Lycia et Pamphylia', 1, '', 'southern Turkey'],
   ['CIL', 'Cilicia', 1, 'Tarsus', 'south-eastern Turkey'],
   ['CAP', 'Cappadocia', 2, 'Caesarea', 'eastern Turkey'],

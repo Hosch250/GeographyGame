@@ -6,7 +6,7 @@
 // Source: the Codex Mendoza (about 1541), tribute section; Berdan and Anawalt's edition and maps.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Mesoamerica1519Deck', title: 'Mesoamerica in 1519', year: 1519, tileSet: 'Mesoamerica1519', summary: 'mean + 1 SD of reshuffles before a win is 1.4, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Mesoamerica1519Deck', title: 'Mesoamerica in 1519', year: 1519, tileSet: 'Mesoamerica1519', summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.74), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // The Valley of Mexico

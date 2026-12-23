@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// The Mali Empire (AD 1324) empire tile set: 45 provinces and 6 seas and rivers, 59 tiles in all. A history
+/// The Mali Empire (AD 1324) empire tile set: 45 provinces and 6 seas and rivers, 60 tiles in all. A history
 /// deck played like a continent. Borders are land borders plus short sea crossings between close neighbours; "$" tiles
 /// are seas and rivers that connect every province on them. Codes are the deck's own, never a real ISO code. Every
 /// border is listed on both tiles.
@@ -51,7 +51,7 @@ public static class MaliEmpireDeck
         new("Kong", "KNK", 1, ["$KLA", "BGH", "BND", "MSS", "WAS"]),
         new("Koulikoro", "KBA", 1, ["$NGR", "BLD", "DOD", "SGU"]),
         new("Kri", "KRT", 1, ["KSA", "MND", "WAS", "WNG"]),
-        new("Manden", "MND", 2, ["$NGR", "$WLR", "BUR", "KNG", "KRT", "SGB", "WAS"]),
+        new("Manden", "MND", 3, ["$NGR", "$WLR", "BUR", "KNG", "KRT", "SGB", "WAS"]),
         new("Masina", "MAS", 1, ["$NGR", "DGN", "DJN", "HOD", "SAH", "TMB"]),
         new("Mossi lands", "MSS", 1, ["DGN", "DND", "KNK"]),
         new("Sahel of Nioro", "SAH", 1, ["BLD", "DIA", "GHN", "HOD", "MAS", "SGU"]),

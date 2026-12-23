@@ -6,8 +6,8 @@ export const meta = {
   className: 'DubrovnikDeck',
   title: 'Dubrovnik',
   tripDays: 8,
-  templateFullDays: 3,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.9 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 2,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.72, 0.3% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -32,7 +32,7 @@ export const areas = {
     ['LOV', 'Fort Lovrijenac', 0.5, 3],
     ['MIN', 'Minčeta Tower', 0.5, 3],
     ['REV', 'Fort Revelin', 0.5, 3],
-    ['IMP', 'Fort Imperial on Mount Srđ', 0.5, 2, 'pm'],
+    ['IMP', 'Fort Imperial on Mount Srđ', 0.5, 3, 'pm'],
     ['HOM', 'Homeland War Museum', 0.5, 3],
   ],
   oldPortAndTheEast: [
@@ -40,18 +40,18 @@ export const areas = {
     ['BAN', 'Banje Beach', 0.5, 3],
     ['PLO', 'Ploče Gate', 0.5, 3],
     ['ART', 'Museum of Modern Art', 0.5, 3],
-    ['SUN', 'Sunset kayak round the walls', 0.5, 2, 'pm'],
+    ['SUN', 'Sunset kayak round the walls', 0.5, 3, 'pm'],
     ['SEA', 'Sea cave kayaking', 0.5, 3],
   ],
   lapadAndGruz: [
-    ['LAP', 'Lapad Bay promenade', 0.5, 2],
+    ['LAP', 'Lapad Bay promenade', 0.5, 3],
     ['GRU', 'Gruž market', 0.5, 3, 'am'],
-    ['PET', 'Mount Petka', 0.5, 2],
-    ['SVJ', 'Sveti Jakov beach', 0.5, 2],
+    ['PET', 'Mount Petka', 0.5, 3],
+    ['SVJ', 'Sveti Jakov beach', 0.5, 3],
   ],
   foodAndWine: [
     ['OYS', 'Ston oysters', 0.5, 3],
-    ['BLK', 'Black risotto dinner', 0.5, 2, 'pm'],
+    ['BLK', 'Black risotto dinner', 0.5, 3, 'pm'],
     ['WIN', 'Pelješac wine tasting', 1, 3],
     ['KON', 'Konoba lunch in Konavle', 0.5, 3],
   ],
@@ -80,7 +80,7 @@ export const areas = {
     ['DBV', 'Dubrovnik Airport', 0.5, 3],
   ],
   transport: [
-    ['$CAB', 'Cable car up Srđ', 0.5, 2],
+    ['$CAB', 'Cable car up Srđ', 0.5, 3],
     ['$FER', 'Jadrolinija ferry', 0.5, 3],
     ['$CAT', 'Catamaran', 0.5, 3],
     ['$BUS', 'Libertas bus', 0.5, 3],

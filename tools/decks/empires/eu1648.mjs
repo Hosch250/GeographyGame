@@ -4,17 +4,17 @@
 // and a few regions (Franconia, Swabia, the Rhine electorates); the rest of Europe is shown state by state.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'Europe1648Deck', title: 'Europe after Westphalia', year: 1648, tileSet: 'Europe1648', summary: 'mean + 1 SD of reshuffles before a win is 1.2, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'Europe1648Deck', title: 'Europe after Westphalia', year: 1648, tileSet: 'Europe1648', summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.82), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
-  ['ENG', 'England', 2, 'London', 'England and Wales'],
+  ['ENG', 'England', 1, 'London', 'England and Wales'],
   ['SCO', 'Scotland', 1, 'Edinburgh', 'Scotland'],
   ['IRE', 'Ireland', 1, 'Kilkenny and Dublin', 'Ireland'],
   ['FRC', 'France', 2, 'Paris', 'France, with Alsace newly won'],
-  ['SPN', 'Spain', 2, 'Madrid', 'Spain'],
+  ['SPN', 'Spain', 1, 'Madrid', 'Spain'],
   ['PTG', 'Portugal', 1, 'Lisbon', 'Portugal, independent again since 1640'],
   ['SNL', 'Spanish Netherlands', 1, 'Brussels', 'Belgium and Luxembourg'],
-  ['DUT', 'Dutch Republic', 2, 'The Hague', 'the Netherlands, its independence recognized in 1648'],
+  ['DUT', 'Dutch Republic', 1, 'The Hague', 'the Netherlands, its independence recognized in 1648'],
   ['FCH', 'Franche-Comté', 1, 'Dole', 'Franche-Comté'],
   ['LOR', 'Lorraine', 1, 'Nancy', 'Lorraine'],
   ['SWI', 'Swiss Confederacy', 1, 'Bern and Zürich', 'Switzerland, independent of the Empire from 1648'],
@@ -47,7 +47,7 @@ export const provinces = [
   ['PLN', 'Poland', 2, 'Warsaw', 'Poland and western Ukraine'],
   ['LIT', 'Lithuania', 1, 'Vilnius', 'Lithuania and Belarus'],
   ['CRL', 'Courland', 1, 'Mitau', 'western Latvia'],
-  ['MSC', 'Tsardom of Russia', 2, 'Moscow', 'Russia'],
+  ['MSC', 'Tsardom of Russia', 1, 'Moscow', 'Russia'],
   ['CRM', 'Crimean Khanate', 1, 'Bakhchysarai', 'Crimea and the steppe north of it'],
   ['OTT', 'Ottoman Empire', 2, 'Constantinople', 'the Balkans, Turkey and central Hungary'],
   ['HNG', 'Royal Hungary', 1, 'Pressburg', 'Slovakia, western Hungary and Croatia'],

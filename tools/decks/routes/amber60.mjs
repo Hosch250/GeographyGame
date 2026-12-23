@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'AmberRoad',
   era: 'then',
   year: 60,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5; a game averages 39 rounds and 26.1 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.77); a game averages 37 rounds and 25.3 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -131,7 +131,7 @@ export const copies = {
   'VPO': 2, 'DNB': 2, 'GTE': 2, 'CMP': 2, 'FLM': 2, 'OST': 2, 'PRT': 2, 'VIS': 2, 'AES': 2, 'AMP': 2,
   'BAN': 2, 'BAT': 2, 'BCH': 2, 'BTH': 2, 'CIR': 2, 'FIR': 2, 'FLT': 2, 'FOR': 2, 'FRM': 2, 'GLS': 2,
   'GMS': 2, 'GOV': 2, 'HRB': 2, 'LAG': 2, 'LGN': 2, 'MRK': 2, 'NEC': 2, 'NET': 2, 'PAL': 2, 'PAN': 2,
-  'RPT': 2, 'SAC': 2, 'SPS': 2, 'SPT': 2, 'TAV': 2, 'THR': 2, 'TMP': 2, 'TRD': 2, 'VIL': 2, 'WRK': 1,
+  'RPT': 2, 'SAC': 2, 'SPS': 2, 'SPT': 2, 'TAV': 2, 'THR': 1, 'TMP': 1, 'TRD': 1, 'VIL': 1, 'WRK': 1,
   '$ADR': 1, '$AMB': 1, '$EMO': 1, '$FLA': 1, '$MOR': 1, '$NOR': 1,
 };
 

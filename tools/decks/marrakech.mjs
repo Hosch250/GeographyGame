@@ -7,16 +7,16 @@ export const meta = {
   title: 'Marrakech',
   tripDays: 8,
   templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.2 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.75, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   jemaaElFnaa: [
     ['JEM', 'Jemaa el-Fnaa at dusk', 0.5, 2, 'pm'],
-    ['FOO', 'Night food stalls', 0.5, 2, 'pm'],
-    ['ROO', 'Café rooftop over the square', 0.5, 2, 'pm'],
+    ['FOO', 'Night food stalls', 0.5, 1, 'pm'],
+    ['ROO', 'Café rooftop over the square', 0.5, 3, 'pm'],
     ['KOU', 'Koutoubia Mosque', 0.5, 3],
-    ['JUI', 'Orange juice and snail stalls', 0.5, 2],
+    ['JUI', 'Orange juice and snail stalls', 0.5, 3],
   ],
   souks: [
     ['SOU', 'The souks', 0.5, 3],
@@ -31,7 +31,7 @@ export const areas = {
     ['BEN', 'Ben Youssef Madrasa', 0.5, 3],
     ['MDM', 'Musée de Marrakech', 0.5, 3],
     ['SEC', 'Le Jardin Secret', 0.5, 3],
-    ['TAN', 'The tanneries', 0.5, 2, 'am'],
+    ['TAN', 'The tanneries', 0.5, 3, 'am'],
     ['PHO', 'Maison de la Photographie', 0.5, 3],
     ['DAR', 'Dar el Bacha', 0.5, 3],
   ],
@@ -44,10 +44,10 @@ export const areas = {
     ['BAB', 'Bab Agnaou gate', 0.5, 3],
   ],
   riadsAndHammams: [
-    ['HAM', 'Hammam scrub', 0.5, 2],
-    ['RIA', 'Riad dinner', 0.5, 2, 'pm'],
-    ['COO', 'Moroccan cooking class', 0.5, 2],
-    ['TEA', 'Mint tea ceremony', 0.5, 2],
+    ['HAM', 'Hammam scrub', 0.5, 3],
+    ['RIA', 'Riad dinner', 0.5, 3, 'pm'],
+    ['COO', 'Moroccan cooking class', 0.5, 3],
+    ['TEA', 'Mint tea ceremony', 0.5, 3],
   ],
   guelizAndTheGardens: [
     ['MAJ', 'Jardin Majorelle', 0.5, 3, 'am'],
@@ -59,9 +59,9 @@ export const areas = {
     ['CYB', 'Cyber Park', 0.5, 3],
   ],
   palmeraie: [
-    ['PAL', 'Palmeraie camel ride', 0.5, 2],
-    ['QUA', 'Quad bikes in the Palmeraie', 0.5, 2],
-    ['ANI', 'Anima Garden', 0.5, 2],
+    ['PAL', 'Palmeraie camel ride', 0.5, 3],
+    ['QUA', 'Quad bikes in the Palmeraie', 0.5, 3],
+    ['ANI', 'Anima Garden', 0.5, 3],
     ['BAL', 'Hot-air balloon at dawn', 0.5, 2, 'am'],
   ],
   dayTrips: [
@@ -75,13 +75,13 @@ export const areas = {
     ['TIZ', 'Tizi n\'Tichka pass', 1, 3],
     ['LAL', 'Lalla Takerkoust lake', 0.5, 3],
     ['ASN', 'Asni Saturday market', 0.5, 3, 'am'],
-    ['RAK', 'Marrakech Menara Airport', 0.5, 3],
+    ['RAK', 'Marrakech Menara Airport', 0.5, 4],
   ],
   transport: [
     ['$CAL', 'Calèche horse carriage', 0.5, 3],
-    ['$TAX', 'Petit taxi', 0.5, 2],
+    ['$TAX', 'Petit taxi', 0.5, 3],
     ['$GTX', 'Grand taxi', 0.5, 3],
-    ['$ONC', 'ONCF train from Marrakech station', 0.5, 2],
+    ['$ONC', 'ONCF train from Marrakech station', 0.5, 3],
   ],
 };
 

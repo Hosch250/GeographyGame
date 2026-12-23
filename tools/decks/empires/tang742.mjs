@@ -6,7 +6,7 @@
 // Source: the 742 census in the Old Book of Tang (Jiu Tangshu), treatise on geography.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'TangChinaDeck', title: 'Tang China', year: 742, tileSet: 'TangChina', summary: 'mean + 1 SD of reshuffles before a win is 1.4, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'TangChinaDeck', title: 'Tang China', year: 742, tileSet: 'TangChina', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.73), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Guannei and the capital
@@ -38,7 +38,7 @@ export const provinces = [
   ['WEI', 'Weizhou', 1, 'Weizhou', 'Daming, Hebei'],
   ['CNZ', 'Cangzhou', 1, 'Cangzhou', 'Cangzhou, Hebei'],
   // Henan and the east
-  ['HNF', 'Henan', 2, 'Luoyang', 'Luoyang, Henan'],
+  ['HNF', 'Henan', 3, 'Luoyang', 'Luoyang, Henan'],
   ['BNZ', 'Bianzhou', 1, 'Chenliu', 'Kaifeng, Henan'],
   ['XUZ', 'Xuzhou', 1, 'Pengcheng', 'Xuzhou, Jiangsu'],
   ['YNZ', 'Yanzhou', 1, 'Lu', 'Qufu, Shandong'],

@@ -5,7 +5,7 @@
 // maps of 1683 and should be checked against an atlas.
 import { pairs } from './empirelib.mjs';
 
-export const meta = { className: 'OttomanEmpireDeck', title: 'The Ottoman Empire', year: 1683, tileSet: 'OttomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.6, 0 of 1000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
+export const meta = { className: 'OttomanEmpireDeck', title: 'The Ottoman Empire', year: 1683, tileSet: 'OttomanEmpire', summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.75), 0 of 2000 stalled (continent measure: 5 days, no full days, seed 11, 4 players)' };
 
 export const provinces = [
   // Europe
@@ -39,7 +39,7 @@ export const provinces = [
   ['KRS', 'Kars', 1, 'Kars', 'Kars'],
   ['CLD', 'Çıldır', 1, 'Ahıska', 'south-western Georgia and Ardahan'],
   ['VAN', 'Van', 1, 'Van', 'Van and Hakkari'],
-  ['DYB', 'Diyarbekir', 2, 'Diyarbekir', 'south-eastern Turkey'],
+  ['DYB', 'Diyarbekir', 3, 'Diyarbekir', 'south-eastern Turkey'],
   ['RAQ', 'Raqqa', 1, 'Urfa', 'Urfa and the Syrian Jazira'],
   ['MSL', 'Mosul', 1, 'Mosul', 'northern Iraq'],
   ['SHZ', 'Shahrizor', 1, 'Kirkuk', 'Kirkuk and Sulaymaniyah'],

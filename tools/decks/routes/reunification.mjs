@@ -9,7 +9,7 @@ export const meta = {
   countries: ['VNM'],
   tileSet: 'Reunification',
   region: 4,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.63); a game averages 28 rounds and 17.6 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const legs = [
@@ -93,6 +93,15 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  'DNS': 2, 'DAD': 2, 'HNS': 2, 'SGS': 2, 'ANC': 2, 'BIK': 2, 'CAO': 2, 'GOL': 2, 'HAI': 2, 'HAN': 2,
+  'HUE': 2, 'JAP': 2, 'LAN': 2, 'MAR': 2, 'MYS': 2, 'TAI': 2, 'TOM': 2, 'BUN': 2, 'EGG': 2, 'HAL': 2,
+  'HCM': 2, 'HOA': 2, 'NIN': 1, 'OLD': 1, 'PHO': 1, 'TEM': 1, 'TRA': 1, 'WAT': 1, 'BAN': 1, 'BEN': 1,
+  'CUC': 1, 'FLO': 1, 'IND': 1, 'MEK': 1, 'MOT': 1, 'NOT': 1, 'SGN': 1, 'SKY': 1, 'WAR': 1, '$FLY': 1,
+  '$MOT': 1, '$NHA': 1, '$PNK': 1, '$QUY': 1, '$SLP': 1,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });

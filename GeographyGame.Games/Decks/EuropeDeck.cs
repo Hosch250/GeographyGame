@@ -32,7 +32,7 @@ public static class EuropeDeck
         new("Finland", "FIN", 1, ["$BS", "EST", "NOR", "RUS", "SWE"]),
         new("France", "FRA", 2, ["$AO", "$MS", "$NS", "$OE", "$TE", "AND", "BEL", "CHE", "DEU", "ESP", "GBR", "ITA", "LUX", "MCO"]),
         new("Germany", "DEU", 2, ["$BS", "$DR", "$NS", "$OE", "$TE", "AUT", "BEL", "CHE", "CZE", "DNK", "FRA", "LUX", "NLD", "POL"]),
-        new("Greece", "GRC", 2, ["$FL", "$MS", "ALB", "BGR", "MKD", "TUR"]),
+        new("Greece", "GRC", 1, ["$FL", "$MS", "ALB", "BGR", "MKD", "TUR"]),
         new("Hungary", "HUN", 1, ["$DR", "$FL", "$OE", "AUT", "HRV", "ROU", "SRB", "SVK", "SVN", "UKR"]),
         new("Iceland", "ISL", 1, ["$AO"]),
         new("Ireland", "IRL", 1, ["$AO", "$FL", "GBR"]),
@@ -46,7 +46,7 @@ public static class EuropeDeck
         new("Moldova", "MDA", 1, ["$DR", "ROU", "UKR"]),
         new("Monaco", "MCO", 1, ["$MS", "FRA"]),
         new("Montenegro", "MNE", 1, ["$MS", "ALB", "BIH", "HRV", "SRB", "XKX"]),
-        new("Netherlands", "NLD", 2, ["$NS", "$TE", "BEL", "DEU"]),
+        new("Netherlands", "NLD", 1, ["$NS", "$TE", "BEL", "DEU"]),
         new("North Macedonia", "MKD", 1, ["ALB", "BGR", "GRC", "SRB", "XKX"]),
         new("Norway", "NOR", 1, ["$AO", "$NS", "FIN", "RUS", "SWE"]),
         new("Poland", "POL", 1, ["$BS", "$FL", "BLR", "CZE", "DEU", "LTU", "RUS", "SVK", "UKR"]),
@@ -57,12 +57,12 @@ public static class EuropeDeck
         new("Serbia", "SRB", 1, ["$DR", "BGR", "BIH", "HRV", "HUN", "MKD", "MNE", "ROU", "XKX"]),
         new("Slovakia", "SVK", 1, ["$DR", "AUT", "CZE", "HUN", "POL", "UKR"]),
         new("Slovenia", "SVN", 1, ["$MS", "AUT", "HRV", "HUN", "ITA"]),
-        new("Spain", "ESP", 2, ["$AO", "$FL", "$MS", "AND", "FRA", "PRT"]),
+        new("Spain", "ESP", 1, ["$AO", "$FL", "$MS", "AND", "FRA", "PRT"]),
         new("Sweden", "SWE", 1, ["$BS", "DNK", "FIN", "NOR"]),
         new("Switzerland", "CHE", 1, ["$TE", "AUT", "DEU", "FRA", "ITA", "LIE"]),
         new("Turkey", "TUR", 1, ["$BK", "$MS", "$OE", "BGR", "CYP", "GRC"]),
         new("Ukraine", "UKR", 1, ["$BK", "$DR", "BLR", "HUN", "MDA", "POL", "ROU", "RUS", "SVK"]),
-        new("United Kingdom", "GBR", 2, ["$AO", "$FL", "$NS", "FRA", "IRL"]),
+        new("United Kingdom", "GBR", 1, ["$AO", "$FL", "$NS", "FRA", "IRL"]),
         new("Vatican City", "VAT", 1, ["ITA"])
     ];
 

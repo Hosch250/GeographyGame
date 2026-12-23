@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'NorseAtlantic',
   era: 'then',
   year: 1000,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4; a game averages 35 rounds and 19.8 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.65); a game averages 33 rounds and 19.2 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -130,7 +130,7 @@ export const copies = {
   'BRF': 2, 'ESF': 2, 'EYR': 2, 'HRJ': 2, 'BAY': 2, 'BRG': 2, 'LFB': 2, 'SHT': 2, 'ALT': 2, 'BAP': 2,
   'BLD': 2, 'BRT': 2, 'BTN': 2, 'CNV': 2, 'FJD': 2, 'FST': 2, 'GRD': 2, 'GRP': 2, 'GYS': 2, 'HKL': 2,
   'HLL': 2, 'HUT': 2, 'ICE': 2, 'KNG': 2, 'LAM': 2, 'LAW': 2, 'LHS': 2, 'NID': 2, 'NRS': 2, 'SAG': 2,
-  'SAL': 2, 'SHE': 2, 'SKR': 2, 'SMT': 2, 'STF': 2, 'THG': 2, 'THJ': 1, 'TRE': 1, 'WAL': 1, 'WSE': 1,
+  'SAL': 2, 'SHE': 1, 'SKR': 1, 'SMT': 1, 'STF': 1, 'THG': 1, 'THJ': 1, 'TRE': 1, 'WAL': 1, 'WSE': 1,
   '$FAR': 1, '$GRN': 1, '$HEL': 1, '$IRM': 1, '$LBR': 1, '$OPN': 1,
 };
 

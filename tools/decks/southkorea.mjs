@@ -7,13 +7,13 @@ export const meta = {
   title: 'South Korea',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.4 (2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.75, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   seoul: [
     ['ICN', 'Incheon Airport', 0.5, 2],
-    ['GYE', 'Gyeongbokgung', 0.5, 1, 'am'],
+    ['GYE', 'Gyeongbokgung', 0.5, 2, 'am'],
     ['BUK', 'Bukchon Hanok Village', 0.5, 2],
     ['CHA', 'Changdeokgung Secret Garden', 0.5, 2],
     ['MYE', 'Myeongdong street food', 0.5, 1, 'pm'],
@@ -27,27 +27,27 @@ export const areas = {
     ['JJI', 'Jjimjilbang', 0.5, 1, 'pm'],
   ],
   aroundSeoul: [
-    ['DMZ', 'DMZ', 1, 1],
+    ['DMZ', 'DMZ', 1, 2],
     ['SUW', 'Suwon Hwaseong', 1, 2],
-    ['NAM', 'Nami Island', 1, 1],
+    ['NAM', 'Nami Island', 1, 2],
     ['EVE', 'Everland', 1, 1],
-    ['INC', 'Incheon Chinatown', 0.5, 1],
+    ['INC', 'Incheon Chinatown', 0.5, 2],
     ['GAP', 'Ganghwa Island', 1, 1],
   ],
   gangwon: [
     ['SEO', 'Seoraksan', 1, 1],
     ['SOK', 'Sokcho seafood', 1, 1],
-    ['GCS', 'Gangneung coffee street', 1, 1],
+    ['GCS', 'Gangneung coffee street', 1, 2],
     ['PYE', 'Pyeongchang skiing', 1, 1],
     ['JUN', 'Jeongdongjin sunrise', 0.5, 1, 'am'],
-    ['CHN', 'Chuncheon dakgalbi', 1, 1],
+    ['CHN', 'Chuncheon dakgalbi', 1, 2],
   ],
   central: [
     ['ANP', 'Andong Hahoe Village', 1, 2],
     ['DAN', 'Danyang paragliding', 1, 2],
     ['BUS', 'Buseoksa', 1, 1],
     ['SOC', 'Songnisan', 1, 1],
-    ['BOR', 'Boryeong Mud Festival', 1, 1],
+    ['BOR', 'Boryeong Mud Festival', 1, 2],
     ['GON', 'Gongju and Buyeo Baekje sites', 1, 2],
   ],
   gyeongju: [
@@ -61,12 +61,12 @@ export const areas = {
   busan: [
     ['PUS', 'Gimhae Airport, Busan', 0.5, 2],
     ['HAE', 'Haeundae Beach', 0.5, 2],
-    ['GAM', 'Gamcheon Culture Village', 0.5, 1],
+    ['GAM', 'Gamcheon Culture Village', 0.5, 2],
     ['JAG', 'Jagalchi Fish Market', 0.5, 1, 'am'],
-    ['HYO', 'Haedong Yonggungsa', 0.5, 1],
+    ['HYO', 'Haedong Yonggungsa', 0.5, 2],
     ['GWB', 'Gwangan Bridge at night', 0.5, 1, 'pm'],
-    ['TAE', 'Taejongdae', 0.5, 1],
-    ['BFF', 'Busan film district', 0.5, 1],
+    ['TAE', 'Taejongdae', 0.5, 2],
+    ['BFF', 'Busan film district', 0.5, 2],
   ],
   southwest: [
     ['JEO', 'Jeonju Hanok Village and bibimbap', 1, 2],
@@ -85,7 +85,7 @@ export const areas = {
     ['MAN', 'Manjanggul lava tube', 0.5, 2],
     ['HAY', 'Haenyeo divers', 0.5, 2],
     ['UDO', 'Udo Island', 1, 2],
-    ['OLL', 'Jeju Olle trail', 1, 1],
+    ['OLL', 'Jeju Olle trail', 1, 2],
     ['CHO', 'Cheonjiyeon Falls', 0.5, 2],
   ],
   experiences: [
