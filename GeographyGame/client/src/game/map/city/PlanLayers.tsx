@@ -1,5 +1,13 @@
-import { memo } from "react";
-import type { CityPlan } from "./cityMapFile";
+import { memo, type SVGProps } from "react";
+import type { CityPlan, LabelSide } from "./cityMapFile";
+
+/** A seat's name beside its dot, clear of the 1em dot: above, below, right or left. */
+const SEAT_SIDE: Record<LabelSide, SVGProps<SVGTextElement>> = {
+  n: { dy: "-1.15em" },
+  s: { dy: "1.2em" },
+  e: { dx: "0.8em", style: { textAnchor: "start" } },
+  w: { dx: "-0.8em", style: { textAnchor: "end" } },
+};
 
 /**
  * A history city's plan, over today's land and water: the plan's own parchment, then water, fields, quarters, squares,
@@ -48,8 +56,8 @@ export const PlanLayers = memo(function PlanLayers({ plan, part = "top", uid = "
         </>
       )}
       {plan.labels.map((l, i) => (
-        // a seat's name sits just above its dot
-        <text key={i} className={`pl-label ${l.k}`} dy={l.k === "seat" ? "-1.15em" : undefined} transform={`translate(${l.x} ${l.y})${l.r ? ` rotate(${l.r})` : ""}`}>
+        // a seat's name sits just above its dot, or on the side its seats file gives
+        <text key={i} className={`pl-label ${l.k}`} {...(l.k === "seat" ? SEAT_SIDE[l.s ?? "n"] : {})} transform={`translate(${l.x} ${l.y})${l.r ? ` rotate(${l.r})` : ""}`}>
           {l.t}
         </text>
       ))}

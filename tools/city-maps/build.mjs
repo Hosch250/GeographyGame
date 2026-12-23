@@ -638,7 +638,7 @@ function projectPlan(plan, p) {
     streets: paths(plan.streets, false),
     lanes: paths(plan.lanes, false),
     walls: paths(plan.walls, false),
-    labels: (plan.labels ?? []).map(([la, lo, t, k = "quarter", r = 0]) => { const [x, y] = p(la, lo); return { x: Math.round(x), y: Math.round(y), t, k, ...(r ? { r } : {}) }; }),
+    labels: (plan.labels ?? []).map(([la, lo, t, k = "quarter", r = 0, s]) => { const [x, y] = p(la, lo); return { x: Math.round(x), y: Math.round(y), t, k, ...(r ? { r } : {}), ...(s && s !== "n" ? { s } : {}) }; }),
     sources: plan.sources,
   };
 }
@@ -658,7 +658,7 @@ async function buildEmpire(e) {
     extent: "",
     streets: e.borders.map(([a, b]) => `${at[a]} ${at[b]}`),
     labels: [
-      ...e.provinces.map((q) => [q.lat, q.lon, q.name, "seat"]),
+      ...e.provinces.map((q) => [q.lat, q.lon, q.name, "seat", 0, q.side]),
       ...e.links.map((l) => [l.lat, l.lon, l.name, "water"]),
     ],
     sources: `the ${e.title} deck's provinces and borders (tools/decks/empires/${e.id}.mjs)`,

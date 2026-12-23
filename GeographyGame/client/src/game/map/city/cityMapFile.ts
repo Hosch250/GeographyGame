@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 
 export type Box = [number, number, number, number];
 
+/** Where a seat's name sits by its dot: above (the default), below, right or left. */
+export type LabelSide = "n" | "s" | "e" | "w";
+
 /** One level of detail: drawn inside its box, less the next finer tier's box (its hole). */
 export type Tier = {
   box: Box;
@@ -34,7 +37,7 @@ export type CityPlan = {
   streets: string;
   lanes: string;
   walls: string;
-  labels: { x: number; y: number; t: string; k: "quarter" | "street" | "water" | "place" | "seat"; r?: number }[];
+  labels: { x: number; y: number; t: string; k: "quarter" | "street" | "water" | "place" | "seat"; r?: number; s?: LabelSide }[];
   sources?: string;
 };
 

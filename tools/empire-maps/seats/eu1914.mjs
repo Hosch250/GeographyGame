@@ -18,3 +18,6 @@ export const seats = `
 `;
 
 export const labels = `$ATL 46.0,-10.0 $NSE 56.0,3.5 $BAL 56.5,18.5 $MED 38.0,5.0 $ADR 43.0,15.0 $BLK 43.2,34.0 $DAN 44.0,24.5 $ORX 45.3,21.6 $NRD 52.6,17.0`;
+
+// names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
+export const sides = `SWI w LCH e`;

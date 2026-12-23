@@ -33,6 +33,8 @@ export async function loadEmpires() {
     const mod = await import(pathToFileURL(path.join(ROOT, `tools/decks/empires/${id}.mjs`)).href);
     const seat = await import(pathToFileURL(path.join(HERE, 'seats', `${id}.mjs`)).href);
     const at = parseAt(seat.seats, id), labels = parseAt(seat.labels ?? '', id);
+    // a seat's name sits above its dot unless `sides` puts it below (s), right (e) or left (w)
+    const sides = Object.fromEntries([...(seat.sides ?? '').trim().matchAll(/(\S+)\s+([nsew])\b/g)].map(([, c, s]) => [c, s]));
     const tileSet = values[mod.meta.tileSet];
     if (tileSet == null) throw new Error(`${id}: no TileSet ${mod.meta.tileSet}`);
     const groupOf = {};
@@ -44,7 +46,7 @@ export async function loadEmpires() {
     }
     for (const [code] of mod.links) if (!labels[code]) problems.push(`no label for ${code}`);
     const known = new Set([...mod.provinces.map((p) => p[0]), ...mod.links.map((l) => l[0])]);
-    for (const c of [...Object.keys(at), ...Object.keys(labels), ...Object.keys(groupOf)]) if (!known.has(c)) problems.push(`${c} isn't in the deck`);
+    for (const c of [...Object.keys(at), ...Object.keys(labels), ...Object.keys(groupOf), ...Object.keys(sides)]) if (!known.has(c)) problems.push(`${c} isn't in the deck`);
     if (problems.length) throw new Error(`${id}: ${problems.join('; ')}`);
     out.push({
       id,
@@ -52,7 +54,7 @@ export async function loadEmpires() {
       title: mod.meta.title,
       year: mod.meta.year,
       groups: seat.groups.map(([name], i) => ({ name, color: GROUP_COLORS[i % GROUP_COLORS.length] })),
-      provinces: mod.provinces.map(([code, name]) => ({ code, name, group: groupOf[code], lat: at[code][0], lon: at[code][1] })),
+      provinces: mod.provinces.map(([code, name]) => ({ code, name, group: groupOf[code], lat: at[code][0], lon: at[code][1], side: sides[code] })),
       links: mod.links.map(([code, name, , on]) => ({ code, name, on, lat: labels[code][0], lon: labels[code][1] })),
       borders: mod.borders,
     });
