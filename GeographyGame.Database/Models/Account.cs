@@ -37,4 +37,13 @@ public class Account
     /// <summary>The ASP.NET Core Identity password hash (PBKDF2 with a salt); null until they register.</summary>
     [MaxLength(200)]
     public string? PasswordHash { get; set; }
+
+    /// <summary>
+    /// The code in the player's friend link (/invite/&lt;code&gt;): whoever opens it can send them a friend request.
+    /// Random, made the first time they look at their friends, and replaced when they ask for a new link.
+    /// </summary>
+    [MaxLength(FriendCodeLength)]
+    public string? FriendCode { get; set; }
+
+    public const int FriendCodeLength = 16;
 }

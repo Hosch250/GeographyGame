@@ -1,0 +1,208 @@
+/* Friends: the account page's section, a friend's profile, the friend-link page and "Add friend" after a game. */
+
+.fr-dot {
+  --c: var(--accent);
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  /* lightened, so the dark initial keeps over 4.5:1 on every account colour */
+  background: color-mix(in srgb, var(--c) 65%, #fff);
+  border: 2px solid var(--c);
+  color: #1a1a1a;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+/* the account page's section */
+.fr-section h3 {
+  margin: 16px 0 8px;
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--text);
+}
+.fr-section > p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.fr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fr-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(21, 36, 58, 0.6);
+}
+.fr-row .fr-who {
+  flex: 1;
+  min-width: 0;
+}
+.fr-row .fr-who b,
+.fr-row .fr-who a {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fr-row .fr-who a {
+  /* a 24 px target at least (WCAG 2.5.8) */
+  min-height: 24px;
+  line-height: 24px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fr-row .fr-who small {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+.fr-row .abtn {
+  min-height: 32px;
+}
+.fr-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.fr-link input {
+  flex: 1 1 260px;
+  min-width: 0;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+.fr-link .abtn {
+  min-height: 36px;
+}
+.fr-status {
+  min-height: 1.4em;
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--ok);
+}
+.fr-status.error {
+  color: #f2b8b8;
+}
+
+/* a friend's profile and the friend-link page */
+.fr-card .fr-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.fr-card .fr-dot {
+  width: 64px;
+  height: 64px;
+  font-size: 30px;
+}
+.fr-card .fr-name {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  color: var(--ink);
+}
+.fr-card p {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--paper-ink);
+  line-height: 1.45;
+}
+.fr-card .fr-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.fr-card .abtn {
+  min-height: 36px;
+}
+.fr-back {
+  align-self: flex-start;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 4px 0;
+}
+.fr-invite {
+  grid-template-columns: minmax(0, 480px);
+  justify-content: center;
+}
+
+/* after a game, and in its replay */
+.gg .fr-game {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.gg .fr-game-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.gg .fr-game .btn,
+.gg .fr-game .fr-asked {
+  min-height: 32px;
+  padding: 5px 12px;
+  font-size: 13px;
+}
+.gg .fr-game a.btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.gg .fr-asked {
+  display: inline-flex;
+  align-items: center;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-weight: 700;
+}
+/* in the replay's header, on a row of its own */
+.gg .rpl-head .fr-game,
+.gg .rpl-head .fr-game-note {
+  flex-basis: 100%;
+  margin-top: 0;
+}
+/* the game-over actions keep their own row of buttons; the friends go on the next line */
+.gg .over-acts .fr-game,
+.gg .over-acts .fr-game-note {
+  flex-basis: 100%;
+}
+.gg .fr-game-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.gg .fr-game-note a {
+  color: var(--accent);
+}

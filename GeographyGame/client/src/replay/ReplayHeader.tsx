@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import type { Replay } from "../api/replay";
 import { ActivityType, GameMode } from "../api/types";
+import { AddFriends } from "../friends/AddFriends";
 import { Brand } from "../game/primitives/Brand";
 import { titleOf, type Mark, type Move, type View } from "./model";
 
@@ -47,6 +48,7 @@ export function ReplayHeader({ replay, moves, marks, at, view }: { replay: Repla
       <Link className="rpl-btn" to={`/${replay.id}`}>
         Back to results
       </Link>
+      {replay.players.some((p) => p.isMe) && <AddFriends gameId={replay.id} />}
     </header>
   );
 }

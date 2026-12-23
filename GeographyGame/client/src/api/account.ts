@@ -38,7 +38,22 @@ export type Account = {
 export const ACCOUNT_COLORS = ["#f5b13d", "#34c18a", "#4f7fd1", "#d65a5a", "#8a6bd1", "#e8823a"];
 
 /** The server sends UTC timestamps without an offset; without a "Z" the browser would read them as local time. */
-const parseUtc = (value: string) => new Date(/(Z|[+-]\d\d:\d\d)$/.test(value) ? value : `${value}Z`);
+export const parseUtc = (value: string) => new Date(/(Z|[+-]\d\d:\d\d)$/.test(value) ? value : `${value}Z`);
+
+/** An account as the API sends it, its dates still strings. */
+export type RawAccount = Omit<Account, "since" | "games" | "achievements"> & {
+  since: string;
+  achievements: RawAchievements;
+  games: (Omit<AccountGame, "lastActiveOn"> & { lastActiveOn: string })[];
+};
+
+/** An account page's view, the player's own or a friend's, with its dates read. */
+export const parseAccount = (raw: RawAccount): Account => ({
+  ...raw,
+  since: parseUtc(raw.since),
+  games: raw.games.map((g) => ({ ...g, lastActiveOn: parseUtc(g.lastActiveOn) })),
+  achievements: { ...raw.achievements, earned: parseEarned(raw.achievements.earned) },
+});
 
 /** The player to play as after signing up or logging in. */
 export type SignedIn = Me & { username: string; color: string };
@@ -46,20 +61,7 @@ export type SignedIn = Me & { username: string; color: string };
 /** The signed-in player's account calls; the session cookie says who that is. */
 export function accountApi() {
   return {
-    async get(): Promise<Account> {
-      type Raw = Omit<Account, "since" | "games" | "achievements"> & {
-        since: string;
-        achievements: RawAchievements;
-        games: (Omit<AccountGame, "lastActiveOn"> & { lastActiveOn: string })[];
-      };
-      const raw = await request<Raw>("GET", "api/account");
-      return {
-        ...raw,
-        since: parseUtc(raw.since),
-        games: raw.games.map((g) => ({ ...g, lastActiveOn: parseUtc(g.lastActiveOn) })),
-        achievements: { ...raw.achievements, earned: parseEarned(raw.achievements.earned) },
-      };
-    },
+    get: async () => parseAccount(await request<RawAccount>("GET", "api/account")),
     saveProfile: (profile: { name?: string; color?: string }) =>
       request<{ name: string; color: string }>("POST", "api/account/profile", profile),
     /** Puts a username and password on the guest this browser plays as, keeping its games. */

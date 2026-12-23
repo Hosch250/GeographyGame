@@ -93,7 +93,7 @@ public sealed class Passport
                 firstEvent = first;
             }
 
-            games.Add(new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, lastActiveOn));
+            games.Add(new PlayedGame(game.Id, game.TileSet, game.Mode, result, players, turns, lastActiveOn, game.IsPrivate));
         }
 
         return new Passport(games, reviews, firstEvent);

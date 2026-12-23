@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
+import { AddFriends } from "../friends/AddFriends";
 import { useGame } from "./hooks/GameSessionContext";
 import { usePlayAgain } from "./hooks/usePlayAgain";
 
-/** The final board's way on: a new game on the same deck, or back to the lobby. */
+/** The final board's way on: a new game on the same deck, or back to the lobby, and the other players to befriend. */
 export function GameOverActions({ compact }: { compact?: boolean }) {
   const game = useGame();
   const { playAgain, starting } = usePlayAgain(game.tileSet, game.mode, game.isPrivate, game.goalsOn);
@@ -15,6 +16,7 @@ export function GameOverActions({ compact }: { compact?: boolean }) {
       <Link className="btn" to="/">
         Lobby
       </Link>
+      {inGame && !compact && <AddFriends gameId={game.id} />}
     </div>
   );
 }

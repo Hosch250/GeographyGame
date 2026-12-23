@@ -1,0 +1,58 @@
+/* the account page's tabs: Passport and Friends */
+.acct-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  align-self: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.acct-tabs [role="tab"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 16px;
+  border: 0;
+  border-radius: 9px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 750;
+  font-size: 15px;
+  cursor: pointer;
+}
+.acct-tabs [role="tab"]:hover {
+  color: var(--text);
+}
+.acct-tabs [role="tab"][aria-selected="true"] {
+  background: var(--accent);
+  color: #1a1a1a;
+}
+.acct-tabs [role="tab"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.acct-tab-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  /* white on this red is 5.6:1 */
+  background: #b23b3b;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+.acct-tabs [aria-selected="true"] .acct-tab-badge {
+  background: #1a1a1a;
+}
+.acct-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}

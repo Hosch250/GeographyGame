@@ -29,7 +29,11 @@ internal static class AccountService
         return row;
     }
 
-    public static async Task<AccountView> BuildViewAsync(ISqlContext db, GameReviewCache reviews, Account row)
+    /// <summary>
+    /// The account page's view of <paramref name="row"/>; <paramref name="forFriend"/> for a friend looking at it, who
+    /// sees no username, and of the games only the finished ones that aren't private.
+    /// </summary>
+    public static async Task<AccountView> BuildViewAsync(ISqlContext db, GameReviewCache reviews, Account row, bool forFriend = false)
     {
         var passport = await Passport.LoadAsync(db, reviews, row.Id);
 
@@ -40,11 +44,13 @@ internal static class AccountService
             row.Name,
             row.Color,
             DateTime.SpecifyKind(since, DateTimeKind.Utc),
-            row.Username,
+            forFriend ? null : row.Username,
             passport.Finished.Count,
             passport.Finished.Count(g => g.Result == GameResult.Won),
             [.. passport.Stamps],
-            [.. passport.Games.Take(RecentGames).Select(g => new AccountGame(g.Id.ToTinyUuid(), g.TileSet, g.Result, g.Players, g.Turns, g.LastActiveOn, g.Mode))],
+            [.. (forFriend
+                ? passport.Games.Where(g => g.Result is GameResult.Won or GameResult.Lost && !g.Private).Take(FriendEndpoints.ProfileGames)
+                : passport.Games.Take(RecentGames)).Select(g => new AccountGame(g.Id.ToTinyUuid(), g.TileSet, g.Result, g.Players, g.Turns, g.LastActiveOn, g.Mode))],
             AchievementEndpoints.View(await AchievementEndpoints.LoadAsync(db, passport, row.Id)));
     }
 }

@@ -1,11 +1,14 @@
 import { useCallback, useEffect, useState } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import AchievementsSection from "../achievements/AchievementsSection";
 import { ACCOUNT_COLORS } from "../api/account";
 import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
 import { AccountDialogs, type AccountDialogKind } from "./AccountDialogs";
 import { AccountStats } from "./AccountStats";
+import { FriendsSection, FriendsSignUp } from "../friends/FriendsSection";
+import { useFriends } from "../friends/useFriends";
+import { AccountTabs, type AccountTab } from "./AccountTabs";
 import { RecentGames } from "./games/RecentGames";
 import { PassportCard } from "./passport/PassportCard";
 import { VisaPanel } from "./passport/VisaPanel";
@@ -23,6 +26,11 @@ export default function AccountPage() {
   const [dialog, setDialog] = useState<AccountDialogKind>();
   const [toast, setToast] = useState<string>();
   const { hash } = useLocation();
+  const navigate = useNavigate();
+  const friends = useFriends(!!account?.username);
+  // the open tab is in the address, so a friend's page can link back to /account#friends
+  const tab: AccountTab = hash === "#friends" ? "friends" : "passport";
+  const onTab = (next: AccountTab) => navigate({ hash: next === "friends" ? "#friends" : "" }, { replace: true });
 
   // the end-of-game card links to #achievements, which only exists once the account has loaded
   const loaded = !!account;
@@ -79,12 +87,22 @@ export default function AccountPage() {
 
       <div className="acct-main">
         <h1>Your account</h1>
-        <AccountStats account={account} />
-        <div className="acct-cols">
-          <StampBook stamps={account.stamps} achievements={account.achievements} />
-          <RecentGames games={account.games} />
-        </div>
-        <AchievementsSection achievements={account.achievements} />
+        <AccountTabs tab={tab} onTab={onTab} requests={friends.friends?.incoming.length ?? 0}>
+          {tab === "passport" ? (
+            <>
+              <AccountStats account={account} />
+              <div className="acct-cols">
+                <StampBook stamps={account.stamps} achievements={account.achievements} />
+                <RecentGames games={account.games} />
+              </div>
+              <AchievementsSection achievements={account.achievements} />
+            </>
+          ) : account.username ? (
+            <FriendsSection state={friends} />
+          ) : (
+            <FriendsSignUp onSignUp={() => setDialog("register")} />
+          )}
+        </AccountTabs>
       </div>
 
       <section className="paper acct-id mob-only" aria-label={account.username ? "Signed in" : "Sign up"}>

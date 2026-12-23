@@ -14,6 +14,9 @@ const AccountPage = lazy(() => import("./account/AccountPage"));
 const GuidePage = lazy(() => import("./guide/GuidePage"));
 const ReplayPage = lazy(() => import("./replay/ReplayPage"));
 const DeckExplorerPage = lazy(() => import("./deck/DeckExplorerPage"));
+// a friend's passport, and what a friend link opens
+const FriendProfilePage = lazy(() => import("./friends/FriendProfilePage"));
+const InvitePage = lazy(() => import("./friends/InvitePage"));
 
 /** Jumps past the site header to the page's main content: a keyboard user's first Tab stop. */
 function skipToMain(e: MouseEvent<HTMLAnchorElement>) {
@@ -63,6 +66,22 @@ const router = createBrowserRouter([
         element: (
           <Suspense fallback={null}>
             <FeedbackReviewPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "friends/:friendId",
+        element: (
+          <Suspense fallback={null}>
+            <FriendProfilePage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "invite/:code",
+        element: (
+          <Suspense fallback={null}>
+            <InvitePage />
           </Suspense>
         ),
       },

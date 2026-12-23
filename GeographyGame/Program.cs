@@ -89,6 +89,7 @@ app.MapAccount();
 app.MapTour();
 app.MapAchievements();
 app.MapDecks();
+app.MapFriends();
 
 // the client's page for every other path, with link previews and the text search engines read: see SitePages
 app.MapSitePages();

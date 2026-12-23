@@ -11,8 +11,8 @@ const FILTERS: [Filter, string][] = [
   ["trip", "Trips"],
 ];
 
-/** The player's recent games, filtered by game type. */
-export function RecentGames({ games }: { games: AccountGame[] }) {
+/** The player's recent games (or a friend's), filtered by game type; `empty` says why there are none. */
+export function RecentGames({ games, empty = "No games yet. Your games show up here." }: { games: AccountGame[]; empty?: string }) {
   const [filter, setFilter] = useState<Filter>("all");
   const shown = games.filter((g) => filter === "all" || (filter === "trip") === !!destinationFor(g.tileSet));
 
@@ -35,7 +35,7 @@ export function RecentGames({ games }: { games: AccountGame[] }) {
           ))}
         </ul>
       ) : (
-        <p className="acct-empty">{games.length ? "No games of this type yet." : "No games yet. Your games show up here."}</p>
+        <p className="acct-empty">{games.length ? "No games of this type yet." : empty}</p>
       )}
     </section>
   );

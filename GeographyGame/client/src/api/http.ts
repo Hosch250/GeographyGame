@@ -26,7 +26,7 @@ async function toApiError(response: Response) {
  * it; the page and the API share an origin (in development through Vite's proxy), so the cookie goes along.
  */
 export async function request<T>(
-  method: "GET" | "POST",
+  method: "GET" | "POST" | "DELETE",
   path: string,
   body?: object,
   extraHeaders?: Record<string, string>,

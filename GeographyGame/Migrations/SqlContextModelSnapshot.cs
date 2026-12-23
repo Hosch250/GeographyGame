@@ -36,6 +36,10 @@ namespace GeographyGame.Migrations
                     b.Property<DateTime>("CreatedOn")
                         .HasColumnType("datetime2");
 
+                    b.Property<string>("FriendCode")
+                        .HasMaxLength(16)
+                        .HasColumnType("nvarchar(16)");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasMaxLength(40)
@@ -54,6 +58,10 @@ namespace GeographyGame.Migrations
                         .HasColumnType("nvarchar(20)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("FriendCode")
+                        .IsUnique()
+                        .HasFilter("[FriendCode] IS NOT NULL");
 
                     b.HasIndex("NormalizedUsername")
                         .IsUnique()
@@ -117,6 +125,27 @@ namespace GeographyGame.Migrations
                     b.HasIndex("UserId", "CreatedOn");
 
                     b.ToTable("Feedback");
+                });
+
+            modelBuilder.Entity("GeographyGame.Database.Models.Friend", b =>
+                {
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("FriendId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<bool>("Accepted")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("CreatedOn")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("UserId", "FriendId");
+
+                    b.HasIndex("FriendId", "Accepted");
+
+                    b.ToTable("Friends");
                 });
 
             modelBuilder.Entity("GeographyGame.Database.Models.Game", b =>

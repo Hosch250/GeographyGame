@@ -1,4 +1,5 @@
 import type { BrowserContext, Route } from "@playwright/test";
+import { FakeFriends } from "./fakeFriends";
 import type { AccountGame, AccountStamp } from "../src/api/account";
 import type { RawAchievements } from "../src/api/achievements";
 import type { FeedbackItem } from "../src/api/feedback";
@@ -92,6 +93,8 @@ export const utc = (date: Date) => date.toISOString().replace("Z", "");
 export class FakeApi {
   readonly users = new Map<string, FakeUser>();
   readonly games = new Map<string, FakeGame>();
+  /** Friendships, requests and friend links: see FakeFriends. */
+  readonly friends = new FakeFriends(this.users, this.games);
   /** Won games' replays, as the given player is sent them. A game without one is still being played. */
   readonly replays = new Map<string, (userId: string | undefined) => unknown>();
   /** /api/decks/<tileSet>: a deck's tiles and rules, by tile set. A tile set without one is not found. */
@@ -287,6 +290,7 @@ export class FakeApi {
     this.users.set(userId, user);
 
     if (path.startsWith("api/account")) return this.account(method, path, token, user, body);
+    if (path.startsWith("api/friends") || /^api\/games\/[^/]+\/friends/.test(path)) return this.friends.answer(method, path, user);
 
     if (method === "POST" && path === "api/feedback") {
       const id = this.nextFeedbackId++;
