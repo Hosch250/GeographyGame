@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'IbnBattuta',
   era: 'then',
   year: 1325,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.71); a game averages 36 rounds and 23.3 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.82); a game averages 35 rounds and 22.5 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

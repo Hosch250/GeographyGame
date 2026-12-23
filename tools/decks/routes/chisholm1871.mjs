@@ -15,7 +15,7 @@ export const meta = {
   tileSet: 'ChisholmTrail1871',
   era: 'then',
   year: 1871,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.3; a game averages 22 rounds and 5.8 tiles put back (1,000 games, seed 11, 4 players); at the fewest copies that keep 4 × 17 + 3 tiles, quicker than the 1.5 target',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.69); a game averages 37 rounds and 39.0 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W W C', 'W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -131,9 +131,43 @@ export const history = {
 
 // Copies: 2 of each place, with Wichita down to 1, the fewest that keep the 71 tiles RouteDeckTests needs for 4 players
 // (4 × 17 slots + 3). balance.mjs's fewest copies (41 tiles) break that, and reaching the 1.5 target by cuts takes 215 of them.
-export const copies = { WCH: 1 };
+// Copies balance.mjs settled on; they override the counts in the rows above.
+export const copies = {
+  'DRG': 2, 'NGD': 2, 'RRK': 2, 'RRX': 2, 'SAT': 2, 'SMK': 2, 'SMR': 2, 'STK': 1, 'ABL': 3, 'BEL': 2,
+  'BRA': 2, 'CAN': 2, 'CIM': 2, 'FTW': 2, 'LCK': 2, 'NEW': 2, 'RND': 2, 'ARK': 2, 'GTN': 2, 'JCR': 2,
+  'RRS': 2, 'RSP': 2, 'WSH': 2, 'KFC': 2, 'PND': 2, 'WAC': 2, 'XTB': 2, 'CDW': 2, 'DRC': 2, 'SAL': 2,
+  'WCH': 1, 'BED': 2, '$CHK': 2, '$RMD': 2, 'AUS': 2,
+};
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
-export const cuts = [];
+export const cuts = [
+  ['$CHK', '$RMD'], ['$CHK', 'BED'], ['$CHK', 'DRG'], ['$CHK', 'NGD'], ['$RMD', 'BED'], ['$RMD', 'DRG'], ['$RMD', 'NGD'], ['BED', 'DRG'],
+  ['BED', 'NGD'], ['DRG', 'NGD'], ['$CHK', 'BEL'], ['$CHK', 'CAN'], ['$CHK', 'CIM'], ['$CHK', 'FTW'], ['$CHK', 'JCR'], ['$CHK', 'KFC'],
+  ['$CHK', 'PND'], ['$CHK', 'RRS'], ['$CHK', 'RRX'], ['$CHK', 'RSP'], ['$CHK', 'SAL'], ['$RMD', 'WAC'], ['$RMD', 'WSH'], ['$RMD', 'XTB'],
+  ['BED', 'WAC'], ['BED', 'WSH'], ['BED', 'XTB'], ['DRG', 'WAC'], ['DRG', 'WSH'], ['DRG', 'XTB'], ['NGD', 'WAC'], ['NGD', 'WSH'],
+  ['NGD', 'XTB'], ['$RMD', 'BEL'], ['$RMD', 'CAN'], ['$RMD', 'CIM'], ['$RMD', 'FTW'], ['$RMD', 'JCR'], ['$RMD', 'KFC'], ['$RMD', 'PND'],
+  ['$RMD', 'RRS'], ['BED', 'RRX'], ['BED', 'RSP'], ['BED', 'SAL'], ['DRG', 'RRX'], ['DRG', 'RSP'], ['DRG', 'SAL'], ['NGD', 'RRX'],
+  ['NGD', 'RSP'], ['NGD', 'SAL'], ['BED', 'BEL'], ['BED', 'CAN'], ['BED', 'CIM'], ['BED', 'FTW'], ['BED', 'JCR'], ['BED', 'KFC'],
+  ['BED', 'PND'], ['BED', 'RRS'], ['BEL', 'DRG'], ['BEL', 'NGD'], ['CAN', 'CIM'], ['CAN', 'DRG'], ['CAN', 'FTW'], ['CAN', 'JCR'],
+  ['CAN', 'KFC'], ['CAN', 'NGD'], ['CAN', 'PND'], ['CAN', 'RRS'], ['CIM', 'DRG'], ['CIM', 'FTW'], ['CIM', 'JCR'], ['CIM', 'KFC'],
+  ['CIM', 'NGD'], ['CIM', 'PND'], ['CIM', 'RRS'], ['DRG', 'FTW'], ['DRG', 'JCR'], ['DRG', 'KFC'], ['RRX', 'RSP'], ['RRX', 'SAL'],
+  ['RRX', 'WAC'], ['RRX', 'WSH'], ['RRX', 'XTB'], ['RSP', 'SAL'], ['RSP', 'WAC'], ['RSP', 'WSH'], ['RSP', 'XTB'], ['SAL', 'WAC'],
+  ['SAL', 'WSH'], ['SAL', 'XTB'], ['WAC', 'WSH'], ['WAC', 'XTB'], ['WSH', 'XTB'], ['BEL', 'RRX'], ['BEL', 'RSP'], ['NGD', 'PND'],
+  ['NGD', 'RRS'], ['PND', 'RRS'], ['FTW', 'NGD'], ['FTW', 'PND'], ['FTW', 'RRS'], ['JCR', 'NGD'], ['JCR', 'PND'], ['JCR', 'RRS'],
+  ['KFC', 'NGD'], ['KFC', 'PND'], ['KFC', 'RRS'], ['ABL', 'NGD'], ['ABL', 'PND'], ['ARK', 'NGD'], ['ARK', 'PND'], ['$CHK', 'AUS'],
+  ['$CHK', 'BRA'], ['$CHK', 'CDW'], ['$CHK', 'DRC'], ['$CHK', 'GTN'], ['$CHK', 'LCK'], ['$CHK', 'NEW'], ['$CHK', 'RND'], ['$CHK', 'RRK'],
+  ['$CHK', 'SAT'], ['$CHK', 'SMK'], ['$CHK', 'SMR'], ['$CHK', 'STK'], ['$RMD', 'AUS'], ['$RMD', 'BRA'], ['BEL', 'GTN'], ['BEL', 'LCK'],
+  ['BEL', 'RND'], ['BEL', 'RRK'], ['BEL', 'SAT'], ['BEL', 'SMR'], ['CDW', 'WCH'], ['DRC', 'WCH'], ['DRG', 'WCH'], ['NEW', 'WCH'],
+  ['SMK', 'WCH'], ['STK', 'WCH'], ['$RMD', 'WCH'], ['ABL', 'WCH'], ['ARK', 'WCH'], ['AUS', 'BRA'], ['AUS', 'DRG'], ['AUS', 'FTW'],
+  ['AUS', 'GTN'], ['AUS', 'LCK'], ['AUS', 'RND'], ['AUS', 'RRK'], ['AUS', 'SAL'], ['AUS', 'SAT'], ['AUS', 'SMR'], ['AUS', 'WAC'],
+  ['AUS', 'XTB'], ['BRA', 'DRG'], ['BRA', 'FTW'], ['CDW', 'DRC'], ['CDW', 'JCR'], ['CDW', 'KFC'], ['CDW', 'NEW'], ['CDW', 'SMK'],
+  ['CDW', 'STK'], ['CDW', 'WSH'], ['DRC', 'JCR'], ['DRC', 'KFC'], ['DRC', 'NEW'], ['DRC', 'SMK'], ['DRC', 'STK'], ['DRC', 'WSH'],
+  ['$RMD', 'ABL'], ['$RMD', 'ARK'], ['$RMD', 'GTN'], ['$RMD', 'LCK'], ['$RMD', 'RND'], ['$RMD', 'RRK'], ['$RMD', 'RRX'], ['$RMD', 'RSP'],
+  ['$RMD', 'SAL'], ['$RMD', 'SAT'], ['$RMD', 'SMR'], ['ABL', 'ARK'], ['ABL', 'BED'], ['RRS', 'WAC'], ['RRS', 'XTB'], ['CAN', 'WAC'],
+  ['CAN', 'XTB'], ['CIM', 'WAC'], ['CIM', 'XTB'], ['DRG', 'RRS'], ['FTW', 'WAC'], ['FTW', 'XTB'], ['GTN', 'RRS'], ['GTN', 'WAC'],
+  ['GTN', 'XTB'], ['BED', 'LCK'], ['BED', 'NEW'], ['BED', 'RND'], ['BED', 'RRK'], ['BED', 'SAT'], ['BED', 'SMK'], ['BED', 'SMR'],
+  ['BED', 'STK'], ['JCR', 'KFC'], ['JCR', 'NEW'], ['JCR', 'RRX'], ['ARK', 'RSP'], ['ARK', 'WSH'], ['BRA', 'SAL'], ['KFC', 'RSP'],
+  ['KFC', 'SAL'], ['KFC', 'WSH'], ['LCK', 'SAL'], ['PND', 'RSP'], ['PND', 'SAL'], ['PND', 'WSH'], ['RND', 'SAL'],
+];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

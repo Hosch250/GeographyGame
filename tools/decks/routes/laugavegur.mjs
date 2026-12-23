@@ -11,7 +11,7 @@ export const meta = {
   country: 'ISL',
   tileSet: 'Laugavegur',
   region: 2,
-  summary: 'not balanced yet',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.69); a game averages 22 rounds and 16.4 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -111,6 +111,23 @@ export const icons = {
 };
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
-export const copies = {};
+export const copies = {
+  '$BAG': 1, '$SUP': 1, '$BUS': 2, 'HRA': 1, 'ICE': 1, 'JOK': 1, 'OBS': 1, 'SNO': 1, 'SOL': 1, 'STO': 1,
+  'SYD': 1, 'THR': 1, 'TIN': 1, 'VAL': 1, 'BIR': 1, 'BLF': 1, 'EMS': 1, 'ENT': 1, 'FAG': 1, 'INN': 1,
+  'MAE': 1, 'MAR': 1, 'STA': 1, 'ALF': 1, 'BAS': 1, 'BRA': 1, 'GRF': 1, 'HVA': 1, 'KAL': 1, 'STR': 1,
+  '$TRK': 1, 'BLA': 1, 'BRE': 1, 'FRO': 1, 'GRA': 1, 'HOT': 1, 'HUS': 1, 'LAN': 1, 'LAU': 1, 'LJO': 1,
+  'LML': 1, 'BAL': 1, 'FIM': 1, 'KAT': 1, 'MOD': 1, 'WAT': 1, 'THO': 2, 'SKO': 2,
+};
+
+// Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
+export const cuts = [
+  ['$BUS', '$SUP'], ['$BUS', '$TRK'], ['$SUP', '$TRK'], ['$BAG', '$BUS'], ['$BAG', '$SUP'], ['$BAG', '$TRK'], ['$BUS', 'BIR'], ['$BUS', 'BLF'],
+  ['$BUS', 'EMS'], ['$BUS', 'ENT'], ['$BUS', 'FAG'], ['$BUS', 'INN'], ['$BUS', 'MAE'], ['$BUS', 'MAR'], ['$BUS', 'STA'], ['$BUS', 'SYD'],
+  ['$BUS', 'THR'], ['$BUS', 'TIN'], ['$BUS', 'VAL'], ['$SUP', 'BIR'], ['$SUP', 'BLF'], ['$SUP', 'EMS'], ['$SUP', 'ENT'], ['$SUP', 'FAG'],
+  ['$SUP', 'INN'], ['$SUP', 'MAE'], ['$SUP', 'MAR'], ['$SUP', 'STA'], ['$TRK', 'HRA'], ['$TRK', 'ICE'], ['$TRK', 'JOK'], ['$TRK', 'OBS'],
+  ['$TRK', 'SNO'], ['$TRK', 'SOL'], ['$TRK', 'STO'], ['$TRK', 'SYD'], ['$TRK', 'THR'], ['$TRK', 'TIN'], ['$TRK', 'VAL'], ['$TRK', 'BIR'],
+  ['$TRK', 'BLF'], ['$TRK', 'EMS'], ['$TRK', 'ENT'], ['$TRK', 'FAG'], ['$TRK', 'INN'], ['$TRK', 'MAE'], ['$TRK', 'MAR'], ['$TRK', 'STA'],
+  ['$TRK', 'ALF'], ['$TRK', 'BRA'], ['$TRK', 'GRF'], ['$TRK', 'HVA'], ['$TRK', 'KAL'], ['$TRK', 'STR'],
+];
 
 export const buildDeck = (counts) => makeTrail({ stages, transport, weather, links }, { ...copies, ...counts });

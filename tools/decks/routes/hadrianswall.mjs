@@ -14,7 +14,7 @@ export const meta = {
   tileSet: 'HadriansWall',
   era: 'then',
   year: 122,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.1; a game averages 17 rounds and 7.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.62); a game averages 27 rounds and 24.3 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 export const days = ['S W C', 'W W C', 'W W C', 'W W C', 'W F'];
@@ -134,13 +134,41 @@ export const history = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$CRT': 2, '$MIL': 2, 'MLC': 2, 'TUR': 2, 'VAL': 2, 'AES': 2, 'MAG': 2, 'STL': 2, 'SYC': 2, 'TAB': 2,
-  'THR': 2, 'VER': 2, 'VND': 2, 'BRC': 2, 'BRG': 2, 'CIL': 2, 'COV': 2, 'LMT': 2, 'MIT': 1, 'ABA': 1,
-  'BAN': 1, 'BOW': 2, 'CAM': 1, 'COG': 1, 'LUG': 1, 'MAI': 2, 'TRF': 1, 'UXE': 1, 'WLW': 1, 'ARB': 1,
-  'CON': 1, 'COR': 1, 'HDN': 1, 'ONN': 1, 'PAE': 1, 'SEG': 1, 'VDB': 1,
+  'CIL': 2, 'VAL': 2, '$MIL': 2, 'HDN': 1, 'MLC': 2, 'ONN': 1, 'SYC': 2, 'TUR': 2, 'VER': 2, 'VND': 2,
+  'BAN': 1, 'COR': 1, 'LUG': 1, 'MAI': 2, 'SEG': 1, 'THR': 2, 'TRF': 1, 'UXE': 1, 'VDB': 1, 'WLW': 1,
+  '$CRT': 2, 'ABA': 1, 'AES': 2, 'BOW': 2, 'BRG': 2, 'LMT': 2, 'MIT': 1, 'PAE': 1, 'STL': 2, 'COV': 2,
+  'MAG': 2, 'TAB': 2, 'ARB': 1, 'BRC': 2, 'COG': 1, 'CON': 1, 'CAM': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
-export const cuts = [];
+export const cuts = [
+  ['$CRT', '$MIL'], ['$CRT', 'MLC'], ['$CRT', 'TUR'], ['$CRT', 'VAL'], ['$MIL', 'MLC'], ['$MIL', 'TUR'], ['$MIL', 'VAL'], ['MLC', 'TUR'],
+  ['MLC', 'VAL'], ['TUR', 'VAL'], ['$CRT', 'AES'], ['$CRT', 'MAG'], ['$CRT', 'STL'], ['$CRT', 'SYC'], ['$CRT', 'TAB'], ['$CRT', 'THR'],
+  ['$CRT', 'VER'], ['$CRT', 'VND'], ['$MIL', 'AES'], ['$MIL', 'MAG'], ['$MIL', 'STL'], ['$MIL', 'SYC'], ['$MIL', 'TAB'], ['MLC', 'THR'],
+  ['MLC', 'VER'], ['MLC', 'VND'], ['THR', 'TUR'], ['THR', 'VAL'], ['TUR', 'VER'], ['TUR', 'VND'], ['VAL', 'VER'], ['VAL', 'VND'],
+  ['AES', 'MLC'], ['AES', 'TUR'], ['AES', 'VAL'], ['BRC', 'MLC'], ['BRC', 'TUR'], ['BRC', 'VAL'], ['BRG', 'MLC'], ['BRG', 'TUR'],
+  ['BRG', 'VAL'], ['CIL', 'MLC'], ['CIL', 'TUR'], ['CIL', 'VAL'], ['COV', 'MLC'], ['$MIL', 'LMT'], ['$MIL', 'MIT'], ['$MIL', 'COV'],
+  ['LMT', 'MAG'], ['LMT', 'MIT'], ['LMT', 'STL'], ['LMT', 'SYC'], ['LMT', 'TAB'], ['MAG', 'MIT'], ['MAG', 'STL'], ['MAG', 'SYC'],
+  ['MAG', 'TAB'], ['MIT', 'STL'], ['MIT', 'SYC'], ['MIT', 'TAB'], ['STL', 'SYC'], ['STL', 'TAB'], ['SYC', 'TAB'], ['$MIL', 'THR'],
+  ['$MIL', 'VER'], ['$MIL', 'VND'], ['COV', 'TUR'], ['COV', 'VAL'], ['$CRT', 'COV'], ['$CRT', 'BRC'], ['$CRT', 'BRG'], ['$CRT', 'CIL'],
+  ['ABA', 'TUR'], ['ABA', 'VAL'], ['AES', 'COV'], ['BAN', 'TUR'], ['BAN', 'VAL'], ['BOW', 'TUR'], ['BOW', 'VAL'], ['BRC', 'COV'],
+  ['BRG', 'COV'], ['CAM', 'TUR'], ['CAM', 'VAL'], ['CIL', 'COV'], ['COG', 'TUR'], ['COG', 'VAL'], ['LUG', 'MLC'], ['MAI', 'MLC'],
+  ['MLC', 'TRF'], ['MLC', 'UXE'], ['MLC', 'WLW'], ['THR', 'VER'], ['THR', 'VND'], ['VER', 'VND'], ['AES', 'THR'], ['AES', 'VER'],
+  ['AES', 'VND'], ['LUG', 'THR'], ['LUG', 'VER'], ['LUG', 'VND'], ['MAG', 'MLC'], ['MAI', 'THR'], ['MAI', 'VER'], ['MAI', 'VND'],
+  ['MLC', 'STL'], ['$MIL', 'BRC'], ['$MIL', 'BRG'], ['$MIL', 'CIL'], ['$MIL', 'TRF'], ['$MIL', 'UXE'], ['$MIL', 'WLW'], ['BRC', 'BRG'],
+  ['BRC', 'CIL'], ['BRC', 'SYC'], ['BRC', 'TAB'], ['BRG', 'CIL'], ['BRG', 'SYC'], ['BRG', 'TAB'], ['CIL', 'SYC'], ['CIL', 'TAB'],
+  ['SYC', 'TRF'], ['SYC', 'UXE'], ['SYC', 'WLW'], ['$CRT', 'ABA'], ['$CRT', 'BAN'], ['$CRT', 'BOW'], ['$CRT', 'CAM'], ['$CRT', 'COG'],
+  ['$CRT', 'LMT'], ['$CRT', 'MIT'], ['ABA', 'BAN'], ['ABA', 'BOW'], ['ABA', 'CAM'], ['ABA', 'COG'], ['ABA', 'MAG'], ['ABA', 'STL'],
+  ['BAN', 'BOW'], ['BAN', 'CAM'], ['BAN', 'COG'], ['BAN', 'MAG'], ['AES', 'LMT'], ['AES', 'MIT'], ['AES', 'STL'], ['AES', 'TRF'],
+  ['AES', 'UXE'], ['AES', 'WLW'], ['LMT', 'TUR'], ['LMT', 'VAL'], ['MIT', 'TUR'], ['MIT', 'VAL'], ['STL', 'TRF'], ['STL', 'TUR'],
+  ['STL', 'UXE'], ['STL', 'VAL'], ['STL', 'WLW'], ['TRF', 'TUR'], ['ARB', 'CON'], ['ARB', 'COR'], ['ARB', 'HDN'], ['ARB', 'ONN'],
+  ['ARB', 'PAE'], ['ARB', 'SEG'], ['ARB', 'VDB'], ['CON', 'COR'], ['CON', 'HDN'], ['CON', 'ONN'], ['CON', 'PAE'], ['CON', 'SEG'],
+  ['CON', 'VDB'], ['COR', 'HDN'], ['COR', 'ONN'], ['LUG', 'MAG'], ['LUG', 'MAI'], ['LUG', 'TAB'], ['MAG', 'MAI'], ['MAG', 'THR'],
+  ['MAG', 'VER'], ['MAG', 'VND'], ['MAI', 'TAB'], ['TAB', 'THR'], ['TAB', 'VER'], ['TAB', 'VND'], ['BOW', 'LUG'], ['BOW', 'MAG'],
+  ['BOW', 'MAI'], ['BOW', 'TAB'], ['CAM', 'COG'], ['CAM', 'MLC'], ['CAM', 'UXE'], ['CAM', 'WLW'], ['COG', 'MLC'], ['COG', 'UXE'],
+  ['COG', 'WLW'], ['UXE', 'WLW'], ['CAM', 'THR'], ['CAM', 'TRF'], ['CAM', 'VER'], ['CAM', 'VND'], ['COG', 'THR'], ['COG', 'TRF'],
+  ['COV', 'LMT'], ['COV', 'MIT'], ['COV', 'PAE'], ['COV', 'SEG'], ['COV', 'VDB'], ['BRC', 'LMT'], ['BRC', 'MIT'], ['BRC', 'PAE'],
+  ['BRC', 'SEG'], ['BRC', 'VDB'], ['BRG', 'LMT'], ['BRG', 'MIT'], ['BRG', 'PAE'],
+];
 
 export const buildDeck = (counts) => makeTrail({ stages, anyStage, transport, weather, links }, { ...copies, ...counts });

@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'TransSaharanGoldRoad',
   era: 'then',
   year: 1352,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.83); a game averages 42 rounds and 28.7 tiles put back (1,000 games, seed 11, 4 players)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.86); a game averages 41 rounds and 28.0 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];

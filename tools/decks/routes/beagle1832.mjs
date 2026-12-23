@@ -13,7 +13,7 @@ export const meta = {
   tileSet: 'Beagle',
   era: 'then',
   year: 1832,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.9; a game averages 30 rounds and 19.9 tiles put back (1,000 games, seed 11, 4 players); quicker than the 1.5 target even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.73); a game averages 34 rounds and 22.0 tiles put back (1,000 games, seed 11, 4 players)',
 };
 
 const p = (code, name, only = null) => [code, name, 0.5, 2, only];
@@ -127,14 +127,24 @@ export const history = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  'CAL': 3, 'MGL': 3, 'PBC': 3, 'PRT': 3, 'ANC': 3, 'BAY': 3, 'CHA': 3, 'JAM': 3, 'AND': 3, 'BCH': 3,
-  'BGL': 3, 'BOT': 3, 'BTF': 3, 'BTL': 3, 'CAN': 3, 'CHL': 2, 'COR': 1, 'CRA': 1, 'FAZ': 1, 'FGN': 1,
-  'FIN': 1, 'FOR': 1, 'FST': 1, 'GLC': 1, 'GOO': 1, 'HLS': 1, 'HRN': 1, 'IGU': 1, 'LAW': 1, 'MNS': 1,
-  'MOC': 1, 'PST': 1, 'QKE': 1, 'QLT': 1, 'SHL': 1, 'SLV': 1, 'SNT': 1, 'SUG': 1, 'TRT': 1, 'WUL': 1,
-  '$CHI': 1, '$FLK': 1, '$LIM': 1, '$PAC': 1, '$PTG': 1, '$WST': 1,
+  'MGL': 3, 'PRT': 4, 'SNT': 1, 'BAY': 3, 'CAN': 3, 'CHL': 2, 'COR': 1, 'FAZ': 1, 'FOR': 1, 'FST': 1,
+  'GLC': 1, 'GOO': 1, 'HLS': 1, 'HRN': 1, 'IGU': 1, 'MNS': 1, 'PBC': 2, 'QKE': 1, 'QLT': 1, 'SHL': 1,
+  'SLV': 1, 'WUL': 1, 'BGL': 3, 'BOT': 3, 'BTL': 3, 'CRA': 1, 'FIN': 1, 'JAM': 3, 'SUG': 1, 'TRT': 1,
+  'BCH': 3, 'LAW': 1, 'MOC': 1, 'PST': 1, 'CAL': 3, 'BTF': 3, 'CHA': 3, 'FGN': 1, '$CHI': 1, '$FLK': 1,
+  '$LIM': 1, '$PAC': 1, '$PTG': 1, '$WST': 1, 'ANC': 3, 'AND': 3,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).
-export const cuts = [];
+export const cuts = [
+  ['CAL', 'PRT'], ['MGL', 'PBC'], ['ANC', 'BAY'], ['AND', 'CAL'], ['BGL', 'MGL'], ['CAL', 'CHL'], ['CAL', 'HLS'], ['CAL', 'MNS'],
+  ['CAL', 'QKE'], ['CAL', 'QLT'], ['CHA', 'JAM'], ['BCH', 'CHA'], ['BCH', 'JAM'], ['CAN', 'PBC'], ['CHA', 'CRA'], ['CHA', 'FIN'],
+  ['CHA', 'IGU'], ['CHA', 'LAW'], ['CHA', 'MOC'], ['PRT', 'SHL'], ['PRT', 'SNT'], ['ANC', 'BOT'], ['ANC', 'BTF'], ['ANC', 'BTL'],
+  ['ANC', 'COR'], ['ANC', 'FAZ'], ['ANC', 'FOR'], ['ANC', 'SLV'], ['BAY', 'SUG'], ['FGN', 'FST'], ['FGN', 'GLC'], ['FGN', 'GOO'],
+  ['FGN', 'HRN'], ['FGN', 'MGL'], ['FGN', 'WUL'], ['FST', 'GLC'], ['PST', 'TRT'], ['CRA', 'PST'], ['CRA', 'TRT'], ['FIN', 'PST'],
+  ['FIN', 'TRT'], ['GOO', 'PBC'], ['HRN', 'PBC'], ['IGU', 'PST'], ['AND', 'CHL'], ['AND', 'HLS'], ['AND', 'MNS'], ['AND', 'QKE'],
+  ['AND', 'QLT'], ['AND', 'SHL'], ['BAY', 'BOT'], ['BGL', 'CAN'], ['BGL', 'WUL'], ['BTF', 'BTL'], ['BTF', 'COR'], ['BTF', 'FAZ'],
+  ['BTF', 'FOR'], ['BTF', 'SLV'], ['JAM', 'LAW'], ['JAM', 'MOC'], ['LAW', 'MOC'], ['BCH', 'LAW'], ['BCH', 'MOC'], ['BOT', 'SUG'],
+  ['BTL', 'SUG'],
+];
 
 export const buildDeck = (counts) => makeJourney({ legs, travel, weather }, { ...copies, ...counts });
