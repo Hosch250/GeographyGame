@@ -129,7 +129,7 @@ All 108 decks of the tree are built and playable in the engine: 19 empires, 11 t
 - **Not yet:** province outlines for the empire maps. Some empires are approximate: the Mongol and Mali provinces, the borders in Tang, Ming and the Abbasid caliphate, Ottoman names and Egypt's Delta nomes.
 - **Achievements.** Jet-setter, Full passport and the trip hints count today's decks only. A new category, The past (Achievements/Rules/HistoryRule.cs), has Then and now (win a history deck and the deck of today's tree its `Today` link names, in either order: 35 decks have one), Time traveller (a win in each of the timeline's 6 eras) and Where exactly? (a win with 3 places on the route whose location is debated). A place counts when its `history` entry has `where: true`; a `debated` note about a date or a story doesn't. `node routes/export-debated.mjs` writes them to AchievementBook.Debated.cs, and only routes with 3 or more take part: Hannibal's march (11), the Ten Thousand (6) and Alexander's march (4). Seven more routes have one or two. Snowed in, a secret one, is winning any trail or journey after a weather tile locked a day.
 
-Still to do: a check of the approximate empires, and making tools/decks/then-facts.mjs write every deck's facts file.
+Still to do: a check of the approximate empires. `node then-facts.mjs` rewrites every history deck's facts file.
 
 ## Suggested order
 
