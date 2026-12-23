@@ -204,7 +204,7 @@ export default function GuidePage() {
   useEffect(() => markGuideSeen(), []);
 
   return (
-    <main className="guide">
+    <main id="main" className="guide">
       <Contents />
 
       <article className="gd-body">

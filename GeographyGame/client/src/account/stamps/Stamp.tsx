@@ -2,13 +2,14 @@ import type { CSSProperties } from "react";
 import type { AchievementDef } from "../../achievements/catalog";
 import type { AccountStamp } from "../../api/account";
 import { deckColor, deckName, type Deck } from "../../HomePage/decks";
+import { textSafe } from "../../ui/contrast";
 
 const shortName = (name: string) =>
   name.replace("North ", "N. ").replace("South ", "S. ").replace("New Zealand", "N. Zealand");
 
 /** Label letters scale to the longest word, so "Continental Divide Trail" fits its stamp as well as "Peru" does. */
 const labelStyle = (label: string, color: string) =>
-  ({ "--c": color, "--len": Math.max(5, ...label.split(/\s+/).map((w) => w.length)) }) as CSSProperties;
+  ({ "--c": textSafe(color), "--len": Math.max(5, ...label.split(/\s+/).map((w) => w.length)) }) as CSSProperties;
 
 type Props = {
   deck: Deck;

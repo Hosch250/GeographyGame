@@ -54,7 +54,7 @@
 
 /* the panel: desktop's right stack, half desktop's right stack, the phone's Goal tab */
 /* desktop and half desktop: a glass panel that collapses to one line, like Activity */
-.gg .d-goal, .gg .h-goal { background: rgba(14, 26, 43, .9); padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.gg .d-goal, .gg .h-goal { background: rgb(14, 26, 43); padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .gg .h-goal { width: 300px; max-width: 100%; }
 .gg .d-goal .fp-title, .gg .h-goal .fp-title { margin: 0; }
 .gg .g-toggle { margin-left: auto; flex: none; }
@@ -100,7 +100,7 @@
 .gg .gp-foot { display: flex; align-items: center; gap: 12px; justify-content: flex-end; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
 .gg .goal-picker.gp-mobile .gp-foot { margin-top: auto; }
 .gg .goal-picker.gp-mobile .gp-foot .btn { flex: 1 1 100%; }
-.gg .goal-reopen { position: fixed; z-index: 24; top: 150px; left: 50%; transform: translateX(-50%); border: 1px solid var(--accent); background: rgba(14, 26, 43, .92); color: var(--text); font-weight: 800; padding: 8px 16px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0, 0, 0, .4); }
+.gg .goal-reopen { position: fixed; z-index: 24; top: 150px; left: 50%; transform: translateX(-50%); border: 1px solid var(--accent); background: rgb(14, 26, 43); color: var(--text); font-weight: 800; padding: 8px 16px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0, 0, 0, .4); }
 
 /* the waiting room and the win card */
 .gg .center-card .goals-on { margin: 0; font-size: 14px; color: var(--muted); }

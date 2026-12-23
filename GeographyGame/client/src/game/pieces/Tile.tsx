@@ -1,6 +1,7 @@
-import type { CSSProperties, KeyboardEvent, ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import type { Tile as TileType } from "../../api/types";
 import { InfoButton } from "../../details/InfoButton";
+import { textSafe } from "../../ui/contrast";
 import { useLongPress } from "../../details/useLongPress";
 import { usePlaceParam } from "../../details/usePlaceParam";
 import { placeOf } from "../destination";
@@ -90,7 +91,8 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
 
   const style = {
     "--w": `${width}px`,
-    "--band": info?.subregion.color,
+    // the band carries white text: a light region or stage colour is darkened until it reads
+    "--band": textSafe(info?.subregion.color),
     "--name": info ? `${nameSize(info.name)}em` : undefined,
     "--fam": goalLit ? (goalHover.color ?? undefined) : myGoal ? FAMILY_COLOR[myGoal.family] : undefined,
   } as CSSProperties;
@@ -117,35 +119,22 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
         </div>
         <div className="t-name">{info.name}</div>
         <div className="t-foot">{game.route || info.transport ? `Links ${info.borders} ${info.borders === 1 ? "place" : "places"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
-        {hasInfo && openDetails && <InfoButton name={info.name} onOpen={openDetails} />}
         {counts && <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" />}
       </>
     );
   }
 
   const tooltip = title ?? (info ? `${info.name}${info.subregion.name ? ` · ${info.subregion.name}` : ""}` : undefined);
+  const infoButton = hasInfo && info ? <InfoButton name={info.name} onOpen={openDetails!} /> : null;
 
-  if (onClick && hasInfo) {
-    // A button can't hold the ⓘ button, so a playable tile with one acts as a button instead.
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.target === e.currentTarget && (e.key === "Enter" || e.key === " ")) {
-        e.preventDefault();
-        onClick();
-      }
-    };
+  if (onClick && infoButton) {
+    // A button can't hold the ⓘ button, so a playable tile with one is a plain box: a button the size of the tile plays
+    // it, and the ⓘ sits beside that button, above it.
     return (
-      <div
-        role="button"
-        tabIndex={0}
-        className={classes}
-        style={style}
-        title={tooltip}
-        onClick={onClick}
-        onKeyDown={onKeyDown}
-        {...hoverProps}
-        {...longPress}
-      >
+      <div className={classes} style={style} title={tooltip} {...hoverProps} {...longPress}>
         {content}
+        <button type="button" className="tile-hit" aria-label={tooltip} onClick={onClick} />
+        {infoButton}
       </div>
     );
   }
@@ -161,6 +150,7 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
   return (
     <div className={classes} style={style} title={tooltip} {...hoverProps} {...longPress}>
       {content}
+      {infoButton}
     </div>
   );
 }

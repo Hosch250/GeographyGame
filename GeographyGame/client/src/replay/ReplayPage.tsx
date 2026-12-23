@@ -58,7 +58,7 @@ export default function ReplayPage() {
 
   if (!replay) {
     return (
-      <div className="gg rpl-page">
+      <main className="gg rpl-page">
         <GlassPanel className="center-card">
           <Brand />
           <div>
@@ -66,7 +66,7 @@ export default function ReplayPage() {
             <p>{error ? (error.status === 404 ? "Check the link, or start a new game from the lobby." : error.message) : "Fetching every move."}</p>
           </div>
         </GlassPanel>
-      </div>
+      </main>
     );
   }
 

@@ -88,3 +88,44 @@ button:disabled {
 
 /* the chevron on menus and panels that open and close */
 .caret { display: inline-block; flex: none; width: 1.1em; height: 1.1em; vertical-align: -0.2em; }
+
+/* the first Tab stop on pages with the site header: hidden until it has focus */
+/* hidden until focused; then a button in its own row that pushes the header down instead of covering it */
+.skip-link {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: static;
+  display: block;
+  width: fit-content;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  margin: 12px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+main:focus {
+  outline: none;
+}
+
+/* motion off when the system asks for less: transitions and animations finish at once */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

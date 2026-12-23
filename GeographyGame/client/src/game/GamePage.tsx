@@ -61,9 +61,9 @@ export default function GamePage() {
   }
 
   return (
-    <div className="gg">
+    <main className="gg">
       {content}
       <Toast message={session.actionError} onDismiss={session.clearActionError} tone="error" className="game-toast" />
-    </div>
+    </main>
   );
 }

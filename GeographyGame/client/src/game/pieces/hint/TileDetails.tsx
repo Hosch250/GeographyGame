@@ -60,7 +60,7 @@ export function TileDetails({ tile, kicker, instruction, pile }: { tile: Tile; k
       </div>
       {info.transport && !trip && <div className="hd-warn">A transport link can't be your first or last stop.</div>}
       <WeatherNote />
-      <ul className="hd-chips" aria-label={info.transport || destination || trip ? "Places it links" : "Borders"}>
+      <ul className="hd-chips" tabIndex={0} aria-label={info.transport || destination || trip ? "Places it links" : "Borders"}>
         {[...tile.bordersISOs.filter((iso) => useful.has(iso)), ...tile.bordersISOs.filter((iso) => !useful.has(iso))].map((iso) => {
           const stop = useful.has(iso) ? stops.get(iso) : undefined;
           return (

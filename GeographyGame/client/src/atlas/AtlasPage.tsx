@@ -7,11 +7,11 @@ export default function AtlasPage() {
   const { atlas, error } = useAtlas();
   if (!atlas) {
     return (
-      <div className="atlas-page">
+      <main className="atlas-page">
         <div className="atlas loading">
           <div className="atlas-msg">{error ? `Couldn't load the map: ${error}` : "Loading the map…"}</div>
         </div>
-      </div>
+      </main>
     );
   }
   return <AtlasExplorer atlas={atlas} />;

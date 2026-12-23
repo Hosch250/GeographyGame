@@ -61,7 +61,7 @@ export default function DeckExplorerPage() {
 
 function DeckMessage({ error }: { error: ApiError | Error | null }) {
   return (
-    <div className="gg dx-page">
+    <main className="gg dx-page">
       <GlassPanel className="center-card">
         <Brand />
         <div>
@@ -69,7 +69,7 @@ function DeckMessage({ error }: { error: ApiError | Error | null }) {
           {error && <p>{error instanceof ApiError && error.status === 404 ? "Check the link, or pick a deck on the home page." : error.message}</p>}
         </div>
       </GlassPanel>
-    </div>
+    </main>
   );
 }
 

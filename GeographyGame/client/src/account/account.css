@@ -1,7 +1,7 @@
 /* Account page: a dashboard with a passport. */
 .acct {
   --ink: #1d2433;
-  --paper-ink: #8a7f66;
+  --paper-ink: #6e6550;
   display: grid;
   grid-template-columns: 372px minmax(0, 1fr);
   gap: 28px;
@@ -99,7 +99,7 @@
 }
 .acct-id .fields small {
   display: block;
-  font-size: 9.5px;
+  font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--paper-ink);
@@ -119,14 +119,16 @@
 .acct-id .edit {
   border: 0;
   background: none;
-  color: #4f7fd1;
+  color: #4670b8;
   font: inherit;
   font-family: "Segoe UI", system-ui, sans-serif;
   font-weight: 700;
   font-size: 12px;
-  padding: 0;
-  margin-left: 6px;
-  vertical-align: 3px;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 4px 6px;
+  margin-left: 0;
+  vertical-align: 1px;
   cursor: pointer;
 }
 .acct-id .swatches {
@@ -136,8 +138,8 @@
 }
 .acct .sw {
   --c: var(--accent);
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   border: 2px solid transparent;
   padding: 0;
@@ -275,7 +277,6 @@
 }
 .acct .stamp-tab small {
   font-weight: 700;
-  opacity: 0.75;
 }
 .acct .stamp-tab.on {
   background: var(--c);
@@ -316,7 +317,8 @@
 }
 .acct .stamps {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  /* four to a row leaves room for a name at a readable size */
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 9px 8px;
   margin: 0;
   padding: 0;
@@ -335,7 +337,6 @@
   text-align: center;
   padding: 6px;
   position: relative;
-  opacity: 0.88;
 }
 .acct .stamp.sq {
   border-radius: 10px;
@@ -363,10 +364,10 @@
   max-width: 100%;
   min-width: 0;
 }
-/* the longest word fills the stamp's inner width (--room: less in a circle than a square), capped at 10px */
+/* the longest word fills the stamp's inner width (--room: less in a circle than a square), capped at 11px */
 .acct .stamp b {
   display: block;
-  font-size: min(10px, calc(var(--room, 96cqi) / var(--len)));
+  font-size: min(11px, calc(var(--room, 96cqi) / var(--len)));
   overflow-wrap: anywhere;
   font-weight: 850;
   letter-spacing: 0.04em;
@@ -375,14 +376,15 @@
 }
 .acct .stamp small {
   display: block;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   margin-top: 3px;
   letter-spacing: 0.06em;
 }
 .acct .stamp.off {
-  --c: #c3b99f;
-  opacity: 0.55;
+  /* not stamped yet: a faded dashed outline in the deck's colour, its name in the page's ink so it still reads */
+  color: var(--paper-ink);
+  border-color: color-mix(in srgb, var(--c) 45%, transparent);
   border-style: dashed;
 }
 .acct .stamp.off::before {

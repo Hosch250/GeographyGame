@@ -20,7 +20,7 @@ export default function FeedbackReviewPage() {
   const items = data?.items.filter((item) => !kind || item.kind === kind) ?? [];
 
   return (
-    <main className="feedback-review">
+    <main id="main" className="feedback-review">
       <div className="fr-head">
         <h1>Feedback</h1>
         <div className="fr-tools">

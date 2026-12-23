@@ -88,7 +88,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   );
 
   return (
-    <div className="atlas-page">
+    <main className="atlas-page">
       <div className={cls} ref={rootRef} style={style}>
         {/* the panel covers part of the map: a clicked place is brought into the free part */}
         <MapView ref={mapRef} atlas={atlas} deck={deck} mode={mode} hover={hover} selected={tab === "route" ? null : sel} route={tab === "route" ? routePath : null}
@@ -126,6 +126,6 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
           )}
         </AtlasPanel>
       </div>
-    </div>
+    </main>
   );
 }

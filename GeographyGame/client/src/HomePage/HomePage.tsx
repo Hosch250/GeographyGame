@@ -91,7 +91,7 @@ export default function HomePage() {
   const quickJoinAny = () => quickJoin(games, playable, gameMode);
 
   return (
-    <main className="lobby lobby-tour">
+    <main id="main" className="lobby lobby-tour">
       <div className="lobby-main">
         <HomeHeading mode={mode} era={tour?.era} />
         <GamesStrip

@@ -128,10 +128,10 @@ export function Route(props: Props) {
     case "strip":
       return props.direction === "vertical" ? (
         <div className="vstrip">
-          <div className="strip">{items}</div>
+          <div className="strip" tabIndex={0} role="group" aria-label="Route">{items}</div>
         </div>
       ) : (
-        <div className="strip">{items}</div>
+        <div className="strip" tabIndex={0} role="group" aria-label="Route">{items}</div>
       );
     case "list":
       return (

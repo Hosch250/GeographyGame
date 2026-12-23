@@ -1,7 +1,7 @@
 /* Grand Tour home page. Scoped under .tour; the visa card is shared with the game. */
 
 .tour {
-  background: rgba(14, 26, 43, 0.6);
+  background: rgb(14, 26, 43);
   border: 1px solid var(--line);
   border-radius: 18px;
   overflow: hidden;
@@ -15,7 +15,7 @@
   gap: 12px 18px;
   padding: 14px 20px;
   border-bottom: 1px solid var(--line);
-  background: rgba(21, 36, 58, 0.7);
+  background: rgb(21, 36, 58);
 }
 .tour-bar .spacer { flex: 1; }
 .modes { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
@@ -65,17 +65,17 @@
 .tour .lvl-lead b { color: var(--accent); }
 .tour .stage { position: relative; margin-top: 4px; }
 .tour .stage svg.lines { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
-.tour .cloud-label { font-size: 10.5px; font-weight: 800; letter-spacing: 0.12em; fill: #5d7290; }
+.tour .cloud-label { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; fill: var(--muted); }
 
 /* ---------- nodes ---------- */
 .tour .node { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 6px; background: none; border: 0; padding: 0; color: inherit; width: 72px; }
 .tour .stage .node { width: 96px; animation: tour-pop 0.28s ease-out both; animation-delay: calc(var(--i, 0) * 12ms); }
 .tour .stage .node.top, .tour .stage .node.globe { animation: none; }
 .tour .stage .node.globe .face { border: 2px solid #4f7fd1; background: color-mix(in srgb, #4f7fd1 16%, var(--bg)); font-size: 34px; }
-.tour .stage .node .sum { font-size: 10px; color: #6f86a6; text-align: center; line-height: 1.2; margin-top: -3px; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg); }
+.tour .stage .node .sum { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.2; margin-top: -3px; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg); }
 .tour .stage .node.opens .face::after { content: "›"; position: absolute; bottom: -5px; left: 50%; translate: -50% 0; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-2); color: var(--accent); font-size: 13px; font-weight: 900; line-height: 15px; text-align: center; box-shadow: 0 0 0 1.5px var(--line); }
 .tour .face-wrap { position: relative; display: inline-block; }
-.tour .to-play { position: absolute; top: -6px; left: -12px; background: var(--accent); color: var(--ink); font-size: 10px; font-weight: 900; border-radius: 999px; padding: 1px 6px; z-index: 1; box-shadow: 0 0 0 2px var(--bg); white-space: nowrap; }
+.tour .to-play { position: absolute; top: -6px; left: -12px; background: var(--accent); color: var(--ink); font-size: 11px; font-weight: 900; border-radius: 999px; padding: 1px 6px; z-index: 1; box-shadow: 0 0 0 2px var(--bg); white-space: nowrap; }
 .tour .stage .node.fresh .face { animation: tour-fresh 1.4s ease-in-out 0.3s 4; }
 @keyframes tour-pop { from { opacity: 0; scale: 0.7; } to { opacity: 1; scale: 1; } }
 @keyframes tour-fresh { 50% { box-shadow: 0 0 0 9px rgba(245, 177, 61, 0.4); } }
@@ -89,7 +89,7 @@
 .tour .node.sel .face { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--accent); }
 .tour .node .name, .tour .node .sub { text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 6px var(--bg); }
 .tour .node .name { font-size: 11.5px; font-weight: 700; line-height: 1.15; text-align: center; }
-.tour .node .sub { font-size: 10.5px; color: var(--muted); text-align: center; line-height: 1.2; margin-top: -3px; }
+.tour .node .sub { font-size: 11.5px; color: var(--muted); text-align: center; line-height: 1.2; margin-top: -3px; }
 
 /* stamped: like the passport's stamps */
 .tour .node.stamped .face { border: 2.5px solid var(--c); color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--bg)); }
@@ -119,16 +119,16 @@
 
 /* ---------- details panel ---------- */
 .tour .p-cover { height: 96px; border-radius: 12px; background: var(--surface-2); display: grid; place-items: center; font-size: 46px; }
-.tour .p-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.tour .p-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
 .tour .p-name { font-size: 22px; font-weight: 800; margin: 2px 0; }
 .tour .p-blurb { color: var(--muted); font-size: 13px; line-height: 1.45; margin: 0; }
-.tour .p-details { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 700; color: var(--accent); }
+.tour .p-details { display: inline-block; margin-top: 2px; padding: 4px 0; font-size: 13px; font-weight: 700; color: var(--accent); }
 .tour .p-links { display: flex; flex-wrap: wrap; column-gap: 16px; }
 .tour .p-status { border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.45; background: var(--surface); border: 1px solid var(--line); }
 .tour .p-status.ok { border-color: color-mix(in srgb, var(--ok) 50%, var(--line)); }
 .tour .p-status.open { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
 .tour .p-status.planned { border-style: dotted; }
-.tour .p-status h4 { margin: 0 0 4px; font-size: 13px; }
+.tour .p-status h3 { margin: 0 0 4px; font-size: 13px; }
 .tour .req { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
 .tour .req li::before { content: "○ "; color: var(--muted); }
 .tour .req li.done::before { content: "✓ "; color: var(--ok); font-weight: 800; }
@@ -213,8 +213,8 @@
 .vstamp { --c: #4f7fd1; width: 88px; height: 88px; border-radius: 50%; border: 3px solid var(--c); color: var(--c); display: grid; place-items: center; text-align: center; padding: 6px; position: relative; animation: tour-thunk 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
 .vstamp.city { border-radius: 14px; }
 .vstamp::before { content: ""; position: absolute; inset: 4px; border-radius: inherit; border: 1px dashed var(--c); }
-.vstamp b { display: block; font-size: 10px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.1; }
-.vstamp small { display: block; font-size: 9px; font-weight: 800; letter-spacing: 0.1em; margin-top: 2px; }
+.vstamp b { display: block; font-size: 11px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.1; }
+.vstamp small { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.1em; margin-top: 2px; }
 .vstamp span { font-size: 22px; }
 @keyframes tour-thunk { 0% { transform: scale(1.8) rotate(-12deg); opacity: 0; } 100% { transform: scale(1) rotate(var(--r, -6deg)); opacity: 1; } }
 

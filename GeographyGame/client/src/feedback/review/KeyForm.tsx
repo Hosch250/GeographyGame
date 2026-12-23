@@ -8,7 +8,7 @@ export function KeyForm({ error, onSubmit }: { error?: string; onSubmit(key: str
     if (value.trim()) onSubmit(value.trim());
   };
   return (
-    <main className="feedback-review">
+    <main id="main" className="feedback-review">
       <form className="fr-key" onSubmit={submit}>
         <h1>Feedback review</h1>
         <p>Enter the review key set on the server as Feedback:ReviewKey. It's remembered in this browser.</p>

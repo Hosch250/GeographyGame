@@ -53,6 +53,12 @@
 .gd-play:hover {
   filter: brightness(1.08);
 }
+/* the contents' link colours would otherwise win: dark text on the amber, hovered or not */
+.gd-toc .gd-play,
+.gd-toc .gd-play:hover {
+  background: var(--accent);
+  color: var(--ink);
+}
 
 .gd-body h1 {
   margin: 0 0 8px;

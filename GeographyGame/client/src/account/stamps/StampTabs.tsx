@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { REGIONS } from "../../HomePage/regions";
+import { textSafe } from "../../ui/contrast";
 import type { StampPageData } from "./stampPages";
 
 type Props = { pages: StampPageData[]; at: number; onPage(index: number): void };
@@ -19,7 +20,7 @@ export function StampTabs({ pages, at, onPage }: Props) {
             key={region.tileSet}
             type="button"
             className={`stamp-tab${on ? " on" : ""}`}
-            style={{ "--c": region.color } as CSSProperties}
+            style={{ "--c": textSafe(region.color) } as CSSProperties}
             aria-current={on ? "page" : undefined}
             onClick={() => onPage(first)}
           >

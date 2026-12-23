@@ -1,4 +1,4 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, type MouseEvent } from "react";
 import { createBrowserRouter, Outlet, RouterProvider } from "react-router-dom";
 import HomePage from "./HomePage/HomePage";
 import SiteHeader from "./SiteHeader/SiteHeader";
@@ -15,9 +15,21 @@ const GuidePage = lazy(() => import("./guide/GuidePage"));
 const ReplayPage = lazy(() => import("./replay/ReplayPage"));
 const DeckExplorerPage = lazy(() => import("./deck/DeckExplorerPage"));
 
+/** Jumps past the site header to the page's main content: a keyboard user's first Tab stop. */
+function skipToMain(e: MouseEvent<HTMLAnchorElement>) {
+  const main = document.querySelector("main");
+  if (!main) return;
+  e.preventDefault();
+  main.setAttribute("tabindex", "-1");
+  main.focus();
+}
+
 function Layout() {
   return (
     <>
+      <a className="skip-link" href="#main" onClick={skipToMain}>
+        Skip to content
+      </a>
       <SiteHeader />
       <Outlet />
     </>

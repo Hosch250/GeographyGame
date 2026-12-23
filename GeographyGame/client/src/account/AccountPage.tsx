@@ -34,7 +34,7 @@ export default function AccountPage() {
 
   if (error) {
     return (
-      <main className="acct">
+      <main id="main" className="acct">
         <p className="acct-error" role="alert">
           {error}
         </p>
@@ -43,7 +43,7 @@ export default function AccountPage() {
   }
   if (!account || !me) {
     return (
-      <main className="acct">
+      <main id="main" className="acct">
         <p className="acct-loading">Loading your account…</p>
       </main>
     );
@@ -64,7 +64,7 @@ export default function AccountPage() {
     );
 
   return (
-    <main className="acct">
+    <main id="main" className="acct">
       <div className="acct-side">
         <PassportCard
           account={account}

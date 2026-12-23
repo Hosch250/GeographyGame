@@ -22,12 +22,14 @@ export function AtlasPanel({ tab, onTab, closed, onToggle, mobile, handle, detai
   return (
     <aside className="glass panel">
       {mobile && <div className="grab" {...handle} />}
-      <div className="tabs" role="tablist">
-        {(["place", "transport", "route"] as const).map((t) => (
-          <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => onTab(t)}>
-            {TAB_NAMES[t]}
-          </button>
-        ))}
+      <div className="tabs">
+        <div className="tablist" role="tablist">
+          {(["place", "transport", "route"] as const).map((t) => (
+            <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => onTab(t)}>
+              {TAB_NAMES[t]}
+            </button>
+          ))}
+        </div>
         <button type="button" className="pcollapse" aria-label={toggle} title={toggle} onClick={onToggle}>
           <Caret dir={mobile ? (closed ? "up" : "down") : "right"} />
         </button>

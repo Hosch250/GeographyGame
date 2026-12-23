@@ -10,7 +10,7 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
   if (d.kind === "region") {
     return (
       <div className="p-status open">
-        <h4>🗺️ A region</h4>
+        <h3>🗺️ A region</h3>
         It groups the decks of the past set in its lands, and gives no visa. Every empire inside is open to start.
       </div>
     );
@@ -20,7 +20,7 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
     case "free":
       return (
         <div className="p-status free">
-          <h4>🎲 Free play</h4>
+          <h3>🎲 Free play</h3>
           Open to everyone, and anyone can join. Free play games don't earn passport stamps, visas or achievements.
         </div>
       );
@@ -28,7 +28,7 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
       const next = !d.won && kids.length ? ` Win here to open ${kids.map((k) => k.name).join(", ")}.` : "";
       return (
         <div className="p-status ok">
-          <h4>🛂 Stamped</h4>
+          <h3>🛂 Stamped</h3>
           {d.played} game{d.played > 1 ? "s" : ""} played{d.won ? `, ${d.won} won ★` : ", none won yet"}.{next}
         </div>
       );
@@ -36,24 +36,24 @@ export function DeckStatus({ tour, deck: d, status }: Props) {
     case "open":
       return d.kind === "continent" ? (
         <div className="p-status open">
-          <h4>🌍 Open to everyone</h4>
+          <h3>🌍 Open to everyone</h3>
           Continents need no visa. Playing stamps your passport{nextVisas}.
         </div>
       ) : tour.isStart(d.id) ? (
         <div className="p-status open">
-          <h4>⏳ Open to everyone</h4>
+          <h3>⏳ Open to everyone</h3>
           No deck of the past sits above it, so it needs no visa. Playing stamps your passport{nextVisas}.
         </div>
       ) : (
         <div className="p-status open">
-          <h4>✈️ Visa granted</h4>
+          <h3>✈️ Visa granted</h3>
           You can play {d.name}. Playing stamps your passport{nextVisas}.
         </div>
       );
     default:
       return (
         <div className="p-status">
-          <h4>🔒 Visa needed</h4>
+          <h3>🔒 Visa needed</h3>
           <ul className="req">
             {tour.requirement(d.id).map((r) => (
               <li key={r.text} className={r.done ? "done" : ""}>

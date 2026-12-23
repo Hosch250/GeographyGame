@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ActivityType, GameState } from "../../api/types";
 import { Toast } from "../../ui/Toast";
 import { useGame, useGameSessionContext } from "../hooks/GameSessionContext";
@@ -28,6 +28,16 @@ export function GoalPicker({ view }: { view: ViewState }) {
   const offer = game.me?.goalOffer;
   const choosing = !!offer && game.gameState === GameState.InProgress;
 
+  const dialog = useRef<HTMLDivElement>(null);
+  const reopen = useRef<HTMLButtonElement>(null);
+  const wasOpen = useRef(false);
+  useEffect(() => {
+    if (!choosing) return;
+    if (!closed) dialog.current?.focus();
+    else if (wasOpen.current) reopen.current?.focus();
+    wasOpen.current = !closed;
+  }, [choosing, closed]);
+
   const keep = async () => {
     if (!selected) return;
     const next = await run((api) => api.chooseGoal(game.id, selected));
@@ -42,7 +52,7 @@ export function GoalPicker({ view }: { view: ViewState }) {
 
   if (closed) {
     return (
-      <button type="button" className="goal-reopen" onClick={() => setClosed(false)}>
+      <button type="button" className="goal-reopen" ref={reopen} onClick={() => setClosed(false)}>
         🎒 Pack your guidebook
       </button>
     );
@@ -53,7 +63,7 @@ export function GoalPicker({ view }: { view: ViewState }) {
   return (
     <>
       {!mobile && <div className="goal-scrim" onClick={() => setClosed(true)} />}
-      <div className={`goal-picker gp-${view}`} role="dialog" aria-labelledby="goal-picker-title">
+      <div className={`goal-picker gp-${view}`} role="dialog" aria-labelledby="goal-picker-title" tabIndex={-1} ref={dialog}>
         <div className="gp-head">
           <div>
             <h2 id="goal-picker-title">Pack your guidebook</h2>
