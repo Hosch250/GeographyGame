@@ -126,7 +126,7 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$ALA': 2, '$CKC': 2, '$CON': 2, '$DRV': 2, '$FAB': 2, '$FLA': 2, '$FSL': 2, '$KCA': 2, '$MOJ': 2, '$MOT': 2,
+  '$ALA': 1, '$CKC': 1, '$CON': 1, '$DRV': 1, '$FAB': 1, '$FLA': 1, '$FSL': 1, '$KCA': 1, '$MOJ': 1, '$MOT': 2,
   '$OZA': 2, '$SWC': 2, 'ABA': 2, 'LAX': 2, 'ALV': 2, 'STL': 2, 'LAU': 2, 'ORD': 2, 'UNI': 2, 'KCU': 2,
   'ABQ': 2, 'ACM': 1, 'BAG': 2, 'BIG': 2, 'BLH': 1, 'CAD': 1, 'GCA': 1, 'GOB': 1, 'GRE': 1, 'HWF': 1,
   'IPC': 1, 'KKT': 1, 'LOR': 1, 'MET': 1, 'MID': 1, 'OAT': 1, 'OLV': 1, 'PET': 1, 'PLZ': 1, 'ROY': 1,

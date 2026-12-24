@@ -146,7 +146,7 @@ export const history = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$ARM': 2, '$BDK': 1, '$HXI': 1, '$PMR': 1, '$PRS': 1, '$TKL': 1, 'PMR': 2, 'TBZ': 2, 'ACR': 2, 'BLK': 2,
+  '$ARM': 2, '$BDK': 2, '$HXI': 2, '$PMR': 2, '$PRS': 1, '$TKL': 1, 'PMR': 2, 'TBZ': 2, 'ACR': 2, 'BLK': 2,
   'DNH': 2, 'LDO': 2, 'NGT': 2, 'WGT': 2, 'ARB': 2, 'ARS': 2, 'BAL': 2, 'BZR': 2, 'CBN': 1, 'COL': 2,
   'CRF': 2, 'CTN': 2, 'DOG': 2, 'DRM': 2, 'DTS': 1, 'EMB': 2, 'FDT': 1, 'FST': 1, 'GLS': 1, 'GRD': 1,
   'GRN': 1, 'HNT': 1, 'HRS': 1, 'KHT': 1, 'KRM': 1, 'LGC': 1, 'LOP': 1, 'MER': 1, 'MRK': 1, 'NST': 1,

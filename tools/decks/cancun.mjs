@@ -6,8 +6,8 @@ export const meta = {
   className: 'CancunDeck',
   title: 'Cancún',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.2 (mean 1.10, 0.2% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.93, 0.0% of games stalled; 200 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -62,7 +62,7 @@ export const areas = {
     ['IKK', 'Ik Kil', 0.5, 2],
     ['SUY', 'Suytun', 0.5, 2],
     ['RUT', 'Ruta de los Cenotes', 1, 2],
-    ['CAL', 'Calavera cenote', 0.5, 1],
+    ['CAL', 'Calavera cenote', 0.5, 2],
     ['AZU', 'Cenote Azul', 0.5, 2],
     ['CHO', 'Cenote Chooj Ha', 0.5, 1],
   ],
@@ -98,7 +98,7 @@ export const areas = {
     ['$COZ', 'Ferry to Cozumel', 0.5, 1],
     ['$TMC', 'Tren Maya to Valladolid', 0.5, 2],
     ['$TMS', 'Tren Maya south', 0.5, 1],
-    ['$HOL', 'Bus and ferry to Holbox', 0.5, 2],
+    ['$HOL', 'Bus and ferry to Holbox', 0.5, 1],
     ['$RLB', 'Bus to Río Lagartos', 0.5, 1],
     ['$WSB', 'Whale shark boat', 0.5, 1],
     ['$RTC', 'Ruta de los Cenotes shuttle', 0.5, 1],

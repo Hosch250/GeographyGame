@@ -24,7 +24,7 @@ export const areas = {
     ['INR', 'Inti Raymi', 0.5, 1, 'am'], ['MMY', 'Royal mummies on parade', 0.5, 2], ['CHC', 'Chicha for the ancestors', 0.5, 1, 'pm'],
   ],
   palaces: [
-    ['CSN', 'Casana, Huayna Capac\'s palace', 0.5, 2], ['AMR', 'Amarucancha', 0.5, 1], ['HTR', 'Hatunrumiyoc\'s twelve-angled stone', 0.5, 2],
+    ['CSN', 'Casana, Huayna Capac\'s palace', 0.5, 2], ['AMR', 'Amarucancha', 0.5, 1], ['HTR', 'Hatunrumiyoc\'s twelve-angled stone', 0.5, 1],
     ['ACW', 'The Acllawasi', 0.5, 1], ['QPC', 'The quipu keepers', 0.5, 2],
   ],
   saqsaywaman: [
@@ -49,7 +49,7 @@ export const areas = {
     ['HNC', 'Huanacauri', 0.5, 1],
   ],
   transport: [
-    ['$QNN', 'The Qhapaq Ñan', 0.5, 2], ['$CHQ', 'A chasqui runner', 0.5, 2], ['$LTR', 'A litter', 0.5, 1],
+    ['$QNN', 'The Qhapaq Ñan', 0.5, 2], ['$CHQ', 'A chasqui runner', 0.5, 2], ['$LTR', 'A litter', 0.5, 2],
   ],
 };
 

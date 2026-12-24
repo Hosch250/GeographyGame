@@ -6,8 +6,8 @@ export const meta = {
   className: 'WindhoekDeck',
   title: 'Windhoek',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.84, 0.1% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.57, 0.0% of games stalled; 200 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {

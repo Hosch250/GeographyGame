@@ -7,7 +7,7 @@ export const meta = {
   title: 'Bahamas',
   tripDays: 8,
   templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.79, 0.0% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.71, 0.0% of games stalled; 200 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -37,7 +37,7 @@ export const areas = {
     ['CAA', 'Cabbage Beach', 0.5, 1],
     ['VER', 'Versailles Gardens', 0.5, 1],
     ['ROS', 'Rose Island', 1, 2],
-    ['BLU', 'Blue Lagoon Island', 1, 1],
+    ['BLU', 'Blue Lagoon Island', 1, 2],
     ['PIL', 'Paradise Island lighthouse', 0.5, 1],
   ],
   exumas: [
@@ -71,10 +71,10 @@ export const areas = {
     ['PET', 'Peterson Cay', 0.5, 1],
   ],
   outIslands: [
-    ['AND', 'Andros blue holes', 1, 1],
+    ['AND', 'Andros blue holes', 1, 2],
     ['DBH', 'Dean\'s Blue Hole, Long Island', 1, 1],
     ['BIM', 'Bimini', 1, 1],
-    ['ABA', 'Abaco', 1, 1],
+    ['ABA', 'Abaco', 1, 2],
     ['HOP', 'Hope Town lighthouse', 0.5, 1],
     ['CAT', 'Cat Island', 1, 1],
     ['INA', 'Inagua flamingos', 1, 1],
@@ -86,7 +86,7 @@ export const areas = {
   ],
   water: [
     ['SHA', 'Shark dive', 0.5, 2],
-    ['SNO', 'Snorkel the reef', 0.5, 1],
+    ['SNO', 'Snorkel the reef', 0.5, 2],
     ['BON', 'Bonefishing', 1, 2],
     ['SAI', 'Sailing day', 1, 2],
     ['KAY', 'Mangrove kayak', 0.5, 1],

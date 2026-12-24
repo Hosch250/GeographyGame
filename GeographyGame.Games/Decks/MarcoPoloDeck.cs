@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Marco Polo journey tile set: 58 places and 2 weather tiles, 79 tiles in all, over 19 slots in
+/// Marco Polo journey tile set: 58 places and 2 weather tiles, 82 tiles in all, over 19 slots in
 /// 11 days. A route fills as the game goes (<see cref="RouteDeck"/>). Borders link places a traveller can go
 /// straight between; every border is listed on both tiles.
 /// </summary>
@@ -99,10 +99,10 @@ public static class MarcoPoloDeck
         new(new("The bell tower", "CRF", 2, ["COL", "DRM", "FST", "GRN", "HNT", "LGC", "NGT", "PLC", "PPR", "WGT", "XND", "YAM"], "🔔"), [RouteSlotKind.Am, RouteSlotKind.Pm], Section: 4),
         new(new("Through Lesser Armenia", "$ARM", 2, ["ACR", "TBZ"], "🛣️"), [RouteSlotKind.Travel], Section: 1),
         new(new("Across Persia", "$PRS", 1, ["LDO", "TBZ"], "🐫"), [RouteSlotKind.Travel], Section: 1),
-        new(new("Through Badakhshan", "$BDK", 1, ["BLK", "PMR"], "💎"), [RouteSlotKind.Travel], Section: 2),
-        new(new("Over the Pamirs, the roof of the world", "$PMR", 1, ["PMR", "TBZ"], "🏔️"), [RouteSlotKind.Travel], Section: 2),
+        new(new("Through Badakhshan", "$BDK", 2, ["BLK", "PMR"], "💎"), [RouteSlotKind.Travel], Section: 2),
+        new(new("Over the Pamirs, the roof of the world", "$PMR", 2, ["PMR", "TBZ"], "🏔️"), [RouteSlotKind.Travel], Section: 2),
         new(new("Across the Taklamakan", "$TKL", 1, ["DNH", "WGT"], "🏜️"), [RouteSlotKind.Travel], Section: 3),
-        new(new("Through Tangut", "$HXI", 1, ["NGT", "PMR"], "🛣️"), [RouteSlotKind.Travel], Section: 3),
+        new(new("Through Tangut", "$HXI", 2, ["NGT", "PMR"], "🛣️"), [RouteSlotKind.Travel], Section: 3),
         new(new("Desert voices of the Lop", "~SAN", 1, [], "🌪️"), [], WeatherDay: 9),
         new(new("The burning wind of Hormuz", "~HEA", 1, [], "🔥"), [], WeatherDay: 4)
     ];

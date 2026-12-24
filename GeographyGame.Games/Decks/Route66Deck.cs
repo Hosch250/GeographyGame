@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Route 66 journey tile set: 69 places and 4 weather tiles, 96 tiles in all, over 18 slots in
+/// Route 66 journey tile set: 69 places and 4 weather tiles, 87 tiles in all, over 18 slots in
 /// 12 days. A route fills as the game goes (<see cref="RouteDeck"/>). Borders link places a traveller can go
 /// straight between; every border is listed on both tiles.
 /// </summary>
@@ -101,18 +101,18 @@ public static class Route66Deck
         new(new("Olvera Street", "OLV", 1, ["BAG", "GCA", "GOB", "HWF", "LAU", "LAX", "MET", "OAT", "PET", "ROY", "SAN", "SEL", "STA", "VEN", "WIG"], "🌮"), [RouteSlotKind.Am, RouteSlotKind.Pm], Section: 4),
         new(new("Venice Beach", "VEN", 1, ["BAG", "GCA", "GOB", "HWF", "LAU", "LAX", "MET", "OAT", "OLV", "PET", "ROY", "SAN", "SEL", "STA", "WIG"], "🛹"), [RouteSlotKind.Am, RouteSlotKind.Pm], Section: 4),
         new(new("Los Angeles Union Station", "LAU", 2, ["$ALA", "BAG", "GCA", "GOB", "HWF", "LAX", "MET", "OAT", "OLV", "PET", "ROY", "SAN", "SEL", "STA", "VEN", "WIG"], "🚉"), [RouteSlotKind.Am, RouteSlotKind.Pm], Section: 4, Gateway: true),
-        new(new("Long drive across the plains", "$DRV", 2, ["STL", "UNI"], "🚗"), [RouteSlotKind.Travel], Section: 1),
-        new(new("Across the Mojave", "$MOJ", 2, ["ABA", "LAX"], "🚆"), [RouteSlotKind.Travel], Section: 3),
+        new(new("Long drive across the plains", "$DRV", 1, ["STL", "UNI"], "🚗"), [RouteSlotKind.Travel], Section: 1),
+        new(new("Across the Mojave", "$MOJ", 1, ["ABA", "LAX"], "🚆"), [RouteSlotKind.Travel], Section: 3),
         new(new("Through the Ozarks", "$OZA", 2, ["ABA", "STL"], "🚆"), [RouteSlotKind.Travel], Section: 2),
         new(new("Southwest Chief train", "$SWC", 2, ["ABA", "LAX"], "🚂"), [RouteSlotKind.Travel], Section: 3),
-        new(new("Convertible rental", "$CON", 2, ["ORD", "STL"], "🚆"), [RouteSlotKind.Travel], Section: 1),
+        new(new("Convertible rental", "$CON", 1, ["ORD", "STL"], "🚆"), [RouteSlotKind.Travel], Section: 1),
         new(new("Harley-Davidson rental", "$MOT", 2, ["ABA", "STL"], "🚆"), [RouteSlotKind.Travel], Section: 2),
-        new(new("Southwest Chief to Kansas City", "$CKC", 2, ["KCU", "UNI"], "🚆"), [RouteSlotKind.Travel], Section: 1),
-        new(new("Southwest Chief across the plains", "$KCA", 2, ["ALV", "KCU"], "🚆"), [RouteSlotKind.Travel], Section: 2),
-        new(new("Southwest Chief to Los Angeles", "$ALA", 2, ["ALV", "LAU"], "🚆"), [RouteSlotKind.Travel], Section: 3),
-        new(new("Flight to St. Louis", "$FSL", 2, ["ORD", "STL"], "✈️"), [RouteSlotKind.Travel], Section: 1),
-        new(new("Southwest flight to Albuquerque", "$FAB", 2, ["ABA", "STL"], "✈️"), [RouteSlotKind.Travel], Section: 2),
-        new(new("Flight to Los Angeles", "$FLA", 2, ["ABA", "LAX"], "✈️"), [RouteSlotKind.Travel], Section: 3),
+        new(new("Southwest Chief to Kansas City", "$CKC", 1, ["KCU", "UNI"], "🚆"), [RouteSlotKind.Travel], Section: 1),
+        new(new("Southwest Chief across the plains", "$KCA", 1, ["ALV", "KCU"], "🚆"), [RouteSlotKind.Travel], Section: 2),
+        new(new("Southwest Chief to Los Angeles", "$ALA", 1, ["ALV", "LAU"], "🚆"), [RouteSlotKind.Travel], Section: 3),
+        new(new("Flight to St. Louis", "$FSL", 1, ["ORD", "STL"], "✈️"), [RouteSlotKind.Travel], Section: 1),
+        new(new("Southwest flight to Albuquerque", "$FAB", 1, ["ABA", "STL"], "✈️"), [RouteSlotKind.Travel], Section: 2),
+        new(new("Flight to Los Angeles", "$FLA", 1, ["ABA", "LAX"], "✈️"), [RouteSlotKind.Travel], Section: 3),
         new(new("Tornado warning", "~TOR", 1, [], "🌪️"), [], WeatherDay: 4),
         new(new("Mojave heat", "~HEA", 1, [], "🥵"), [], WeatherDay: 11),
         new(new("Panhandle dust storm", "~DUS", 1, [], "🌫️"), [], WeatherDay: 8),

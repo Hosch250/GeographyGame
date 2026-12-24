@@ -40,7 +40,7 @@ public static class Cusco1532Deck
         // palaces
         new("Casana, Huayna Capac's palace", "CSN", 2, ["ACW", "AMR", "ATH", "CHC", "HSC", "HTR", "QPC", "USN", "ZZG"], "🏛️"),
         new("Amarucancha", "AMR", 1, ["ACW", "CSN", "HTR", "QPC"], "🐍"),
-        new("Hatunrumiyoc's twelve-angled stone", "HTR", 2, ["$LTR", "ACW", "AMR", "CSN", "QPC"], "🪨"),
+        new("Hatunrumiyoc's twelve-angled stone", "HTR", 1, ["$LTR", "ACW", "AMR", "CSN", "QPC"], "🪨"),
         new("The Acllawasi", "ACW", 1, ["AMR", "CSN", "HTR", "QPC"], "🧶"),
         new("The quipu keepers", "QPC", 2, ["ACW", "AMR", "ATH", "CHC", "CSN", "HKP", "HSC", "HTR", "INR", "SXY", "USN"], "🪢"),
         // saqsaywaman
@@ -78,7 +78,7 @@ public static class Cusco1532Deck
         // transport
         new("The Qhapaq Ñan", "$QNN", 2, ["CHN", "CRM", "HRN", "PKL", "QSW", "RMP", "TPN"], "🛣️"),
         new("A chasqui runner", "$CHQ", 2, ["MRS", "MRY", "OLL", "PKP", "PSC"], "🏃"),
-        new("A litter", "$LTR", 1, ["HTR", "INR", "PSC"], "🪑")
+        new("A litter", "$LTR", 2, ["HTR", "INR", "PSC"], "🪑")
     ];
 
     /// <summary>Codes of the full-day places; every other place is a half day.</summary>

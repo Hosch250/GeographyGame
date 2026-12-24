@@ -6,8 +6,8 @@ export const meta = {
   className: 'VictoriafallsDeck',
   title: 'Victoria Falls',
   tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.2 (mean 1.01, 0.3% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.1 (mean 0.47, 0.0% of games stalled; 200 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
