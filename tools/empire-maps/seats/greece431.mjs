@@ -19,7 +19,7 @@ export const seats = `
   THS 40.78,24.71 LMN 39.87,25.06
 `;
 
-export const labels = `$AEG 39.0,25.0 $SAR 37.70,23.65 $GCO 38.16,22.50 $IOS 38.5,19.6`;
+export const labels = `$AEG 39.0,25.0 $SAR 37.42,23.90 $GCO 38.16,22.50 $IOS 38.5,19.6`;
 
 // names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
-export const sides = `DRS w LOC e PHO e AET s KPH s SCY w MEG s AIG s EUB e BOE w ARC w KOS s THS s`;
+export const sides = `MEG s BOE w PHO e LOC e DRS w EUB e AET s CRN w SCY w ARC w LAC s AIG s KPH w KOS s THS s SAM s`;

@@ -20,4 +20,7 @@ export const seats = `
   KBA 12.92,-7.50 WAS 11.20,-7.60 FAL 13.80,-11.80
 `;
 
-export const labels = `$NGR 15.4,-4.4 $SEN 15.6,-13.2 $SAL 21.0,-4.4 $WLR 16.6,-8.9 $KLA 9.8,-5.6 $ATL 14.2,-17.6`;
+export const labels = `$NGR 15.4,-4.4 $SEN 15.6,-13.2 $SAL 21.0,-4.4 $WLR 17.4,-9.8 $KLA 9.8,-5.6 $ATL 14.2,-17.6`;
+
+// names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
+export const sides = `MND w BMB s KRT s DOD e MAS w DIA s SIN e KBA e`;

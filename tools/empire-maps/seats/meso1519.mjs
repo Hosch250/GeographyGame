@@ -22,3 +22,9 @@ export const seats = `
 `;
 
 export const labels = `$TXL 19.45,-99.02 $GLF 20.5,-95.6 $PAC 15.6,-98.0 $CRB 19.8,-86.6 $PCH 17.4,-94.4`;
+
+// names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
+export const sides = `
+  TNC s TXC e TLP w CLO s XLT w ACL w HXP e CQT w TLC w OCU s MLN w TPT e QHN s HXT e TLA w TPC e YCT e TLL s
+  HXZ e CHO w KAQ s
+`;

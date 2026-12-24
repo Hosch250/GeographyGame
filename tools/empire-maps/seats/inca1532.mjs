@@ -21,3 +21,9 @@ export const seats = `
 `;
 
 export const labels = `$QNN -10.3,-76.4 $CST -12.8,-77.4 $TTC -15.85,-69.4 $PAC -9.0,-81.5`;
+
+// names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
+export const sides = `
+  CUZ e ABN s ADH w JAU s TRM e PUM w HNU e HYL e CJM e CHP s TMB s PCM w NZC w TMP s QIT s CRN e PNA w PCT e
+  CNS e LUP s TWK s PCJ s LPZ e PRC s CND w ARQ s CLC s AYM s
+`;

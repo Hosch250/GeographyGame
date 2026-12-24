@@ -52,7 +52,7 @@ export const EMPIRES: EmpireData[] = [
       "QUM": ["Qumis", 4, 54.34, 36.17],
     },
     links: {
-      "$TIG": ["Tigris and Euphrates", 43.8, 34, "DBK JAZ DMU QIN SWD BSR"],
+      "$TIG": ["Tigris and Euphrates", 45.4, 32.4, "DBK JAZ DMU QIN SWD BSR"],
       "$PGF": ["Persian Gulf", 51, 27, "BSR KHZ FRS KRM BAH UMN MKR"],
       "$MED": ["Mediterranean Sea", 31, 33.5, "THG QIN URD FIL MIS BRQ IFR"],
       "$RED": ["Red Sea", 38, 22, "MIS HJZ YMN"],
@@ -450,7 +450,7 @@ export const EMPIRES: EmpireData[] = [
     },
     links: {
       "$AEG": ["Aegean Sea", 25, 39, "ATT EUB TSL MCN CHA AMP THR THS CHS LMN HEL LES CHI SAM AEO ION CAR KOS CYC AGS LAC CRE RHO MLS"],
-      "$SAR": ["Saronic Gulf", 23.65, 37.7, "ATT AIG MEG CRN AGS"],
+      "$SAR": ["Saronic Gulf", 23.9, 37.42, "ATT AIG MEG CRN AGS"],
       "$GCO": ["Gulf of Corinth", 22.5, 38.16, "CRN SCY ACH PHO BOE LOC AET MEG"],
       "$IOS": ["Ionian Sea", 19.6, 38.5, "CRC EPI ACA KPH ELI MES SRC MGR"],
     },
@@ -732,7 +732,7 @@ export const EMPIRES: EmpireData[] = [
       "$NGR": ["The Niger", -4.4, 15.4, "SGB MND KNG KBA SGU DJN MAS TMB GAO DND"],
       "$SEN": ["The Senegal", -13.2, 15.6, "BMB FAL TKR KRB"],
       "$SAL": ["The salt road", -4.4, 21, "TMB ARW TGZ TWT"],
-      "$WLR": ["The Walata road", -8.9, 16.6, "WLT ADR TGZ MND"],
+      "$WLR": ["The Walata road", -9.8, 17.4, "WLT ADR TGZ MND"],
       "$KLA": ["The kola road", -5.6, 9.8, "DJN KNK BGH"],
       "$ATL": ["Atlantic coast", -17.6, 14.2, "JLF SIN GMR KAB SSO"],
     },

@@ -20,3 +20,6 @@ export const seats = `
 `;
 
 export const labels = `$ATL 36.0,-72.5 $GUL 27.0,-90.0 $MIS 34.0,-91.0 $OHR 38.4,-85.9 $GLK 44.6,-86.8 $PAC 40.0,-127.0 $ORT 42.6,-108.0 $OVL 32.7,-108.5 $PNY 40.4,-114.8`;
+
+// names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
+export const sides = `MA e RI s CT w NJ e DE s KY s IA s CA s NET w`;

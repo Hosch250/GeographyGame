@@ -23,3 +23,6 @@ export const seats = `
 export const labels = `
   $OCE 46.5,-6.5 $INT 36.2,17.5 $AGM 38.6,25.2 $ADR 42.8,15.8 $PON 43.3,34.5 $DAN 44.6,24.5 $EUP 36.0,39.3
 `;
+
+// names that would cover a neighbour's sit below (s), right (e) or left (w) of the dot instead of above it
+export const sides = `NAR s NRC s ITL s DAL e MSU s MIN e ACH s SYA s`;
