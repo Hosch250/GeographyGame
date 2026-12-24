@@ -101,6 +101,24 @@
         106.813
       ]
     },
+    "KOT": {
+      "name": "Kota tram station",
+      "icon": "🚉",
+      "blurb": "Jakarta's Art Deco railway terminus.",
+      "at": [
+        -6.137,
+        106.814
+      ]
+    },
+    "TOK": {
+      "name": "Toko Merah",
+      "icon": "🧱",
+      "blurb": "The red house of the Dutch governors.",
+      "at": [
+        -6.135,
+        106.811
+      ]
+    },
     "MON": {
       "name": "Monas, the National Monument",
       "icon": "🗼",
@@ -182,6 +200,42 @@
         106.826
       ]
     },
+    "TPA": {
+      "name": "Textile Museum",
+      "icon": "🧵",
+      "blurb": "Batik in an old colonial villa.",
+      "at": [
+        -6.188,
+        106.81
+      ]
+    },
+    "TAM": {
+      "name": "Taman Ismail Marzuki",
+      "icon": "🎭",
+      "blurb": "The city's arts centre and planetarium.",
+      "at": [
+        -6.19,
+        106.839
+      ]
+    },
+    "PMB": {
+      "name": "Pasar Mayestik batik",
+      "icon": "🛍️",
+      "blurb": "Fabric and batik by the metre.",
+      "at": [
+        -6.24,
+        106.79
+      ]
+    },
+    "GMB": {
+      "name": "Gambir station",
+      "icon": "🚉",
+      "blurb": "The station beside Monas for trains to Bandung.",
+      "at": [
+        -6.177,
+        106.831
+      ]
+    },
     "KEM": {
       "name": "Kemang nightlife",
       "icon": "🍸",
@@ -245,6 +299,24 @@
         106.802
       ]
     },
+    "SNA": {
+      "name": "Senayan night market",
+      "icon": "🌙",
+      "blurb": "Food stalls by the stadium.",
+      "at": [
+        -6.22,
+        106.8
+      ]
+    },
+    "TEB": {
+      "name": "Taman Literasi",
+      "icon": "📚",
+      "blurb": "A rooftop park and library at Blok M.",
+      "at": [
+        -6.244,
+        106.8
+      ]
+    },
     "TMI": {
       "name": "Taman Mini Indonesia Indah",
       "icon": "🏛️",
@@ -261,6 +333,24 @@
       "at": [
         -6.293,
         106.91
+      ]
+    },
+    "PSR": {
+      "name": "Pasar Rebo",
+      "icon": "🥭",
+      "blurb": "A busy fruit market at dawn.",
+      "at": [
+        -6.31,
+        106.86
+      ]
+    },
+    "KEB": {
+      "name": "Kebun Raya Cibubur",
+      "icon": "🌲",
+      "blurb": "Forest camping on the city edge.",
+      "at": [
+        -6.37,
+        106.9
       ]
     },
     "ANC": {
@@ -306,6 +396,24 @@
       "at": [
         -5.75,
         106.55
+      ]
+    },
+    "PIK2": {
+      "name": "Pantjoran PIK",
+      "icon": "🏮",
+      "blurb": "A new Chinatown by the sea.",
+      "at": [
+        -6.11,
+        106.74
+      ]
+    },
+    "KAL": {
+      "name": "Kalijodo park",
+      "icon": "🛹",
+      "blurb": "A skate park where a red-light district stood.",
+      "at": [
+        -6.13,
+        106.79
       ]
     },
     "NAS": {
@@ -443,30 +551,88 @@
         106.6559
       ]
     },
+    "BRG": {
+      "name": "Braga Street, Bandung",
+      "icon": "☕",
+      "blurb": "Art deco cafés in the old Dutch quarter.",
+      "at": [
+        -6.917,
+        107.609
+      ]
+    },
+    "CIB": {
+      "name": "Cibodas Botanical Garden",
+      "icon": "🌳",
+      "blurb": "Mountain gardens on the slopes of Gede.",
+      "at": [
+        -6.741,
+        107.006
+      ]
+    },
     "$MRT": {
-      "name": "MRT Jakarta",
+      "name": "MRT north-south line",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "From Lebak Bulus up Sudirman to the centre."
     },
-    "$TRJ": {
-      "name": "TransJakarta",
+    "$TJ1": {
+      "name": "TransJakarta corridor 1",
       "icon": "🚌",
-      "blurb": "Bus rapid transit."
+      "blurb": "The busway from Blok M to Kota."
     },
-    "$OJE": {
-      "name": "Ojek",
-      "icon": "🛵",
-      "blurb": "Motorbike taxis."
+    "$TJ9": {
+      "name": "TransJakarta corridor 9",
+      "icon": "🚌",
+      "blurb": "Across the south and east."
+    },
+    "$JAK": {
+      "name": "JakLingko microbus",
+      "icon": "🚐",
+      "blurb": "The little Angkot buses."
     },
     "$BAJ": {
       "name": "Bajaj",
       "icon": "🛺",
-      "blurb": "Three-wheelers."
+      "blurb": "A three-wheeler through the side streets."
     },
-    "$WHO": {
-      "name": "Whoosh high-speed train",
-      "icon": "🚄",
-      "blurb": "High-speed train to Bandung."
+    "$KRL": {
+      "name": "KRL commuter rail",
+      "icon": "🚆",
+      "blurb": "Out to Bogor from Kota."
+    },
+    "$LRT": {
+      "name": "LRT Jabodebek",
+      "icon": "🚈",
+      "blurb": "The elevated light rail to the east."
+    },
+    "$ANB": {
+      "name": "Bus to Ancol",
+      "icon": "🚌",
+      "blurb": "Along the waterfront."
+    },
+    "$SPB": {
+      "name": "Speedboat to the islands",
+      "icon": "🚤",
+      "blurb": "From Marina Ancol into the Bay."
+    },
+    "$WJB": {
+      "name": "Bus to West Java's coast",
+      "icon": "🚌",
+      "blurb": "West towards the Sunda Strait."
+    },
+    "$ARL": {
+      "name": "Airport rail",
+      "icon": "🚆",
+      "blurb": "From Soekarno-Hatta into the city."
+    },
+    "$BDG": {
+      "name": "Train to Bandung",
+      "icon": "🚆",
+      "blurb": "Three hours over the hills, or the fast train."
+    },
+    "$PUB": {
+      "name": "Bus to Puncak",
+      "icon": "🚌",
+      "blurb": "Up the pass to the tea gardens."
     }
   }
 }

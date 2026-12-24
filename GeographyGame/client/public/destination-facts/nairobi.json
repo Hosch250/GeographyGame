@@ -29,6 +29,51 @@
         36.817
       ]
     },
+    "NAR": {
+      "name": "Kenya National Archives",
+      "icon": "📜",
+      "blurb": "Old photographs and art in a former bank.",
+      "at": [
+        -1.285,
+        36.826
+      ]
+    },
+    "JAM": {
+      "name": "Jamia Mosque",
+      "icon": "🕌",
+      "blurb": "Silver domes off Banda Street.",
+      "at": [
+        -1.283,
+        36.82
+      ]
+    },
+    "NCH": {
+      "name": "Nyama choma lunch",
+      "icon": "🍖",
+      "blurb": "Roast goat with kachumbari.",
+      "at": [
+        -1.286,
+        36.823
+      ]
+    },
+    "THO": {
+      "name": "Thorn Tree Café",
+      "icon": "🌳",
+      "blurb": "The travellers' noticeboard café.",
+      "at": [
+        -1.284,
+        36.822
+      ]
+    },
+    "KRK": {
+      "name": "Kariakor market",
+      "icon": "🧺",
+      "blurb": "Sandals made from old tyres.",
+      "at": [
+        -1.273,
+        36.832
+      ]
+    },
     "UHU": {
       "name": "Uhuru Park",
       "icon": "🌳",
@@ -36,6 +81,15 @@
       "at": [
         -1.2915,
         36.814
+      ]
+    },
+    "CPN": {
+      "name": "Central Park",
+      "icon": "🌳",
+      "blurb": "A green park beside Uhuru Park.",
+      "at": [
+        -1.286,
+        36.816
       ]
     },
     "MAS": {
@@ -74,6 +128,15 @@
         36.815
       ]
     },
+    "NBG": {
+      "name": "National Museum botanic garden",
+      "icon": "🌿",
+      "blurb": "Gardens and nature trails by the museum.",
+      "at": [
+        -1.274,
+        36.814
+      ]
+    },
     "ARB": {
       "name": "Nairobi Arboretum",
       "icon": "🌲",
@@ -90,6 +153,15 @@
       "at": [
         -1.292,
         36.824
+      ]
+    },
+    "GOD": {
+      "name": "GoDown Arts Centre",
+      "icon": "🎭",
+      "blurb": "Art and music in an old warehouse.",
+      "at": [
+        -1.299,
+        36.84
       ]
     },
     "NYS": {
@@ -173,6 +245,15 @@
         36.803
       ]
     },
+    "UGM": {
+      "name": "Uhuru Gardens memorial",
+      "icon": "🕊️",
+      "blurb": "Where Kenya's flag was first raised.",
+      "at": [
+        -1.32,
+        36.8
+      ]
+    },
     "KBM": {
       "name": "Karen Blixen Museum",
       "icon": "🏡",
@@ -200,6 +281,33 @@
         36.713
       ]
     },
+    "TCG": {
+      "name": "Karen Blixen Coffee Garden",
+      "icon": "☕",
+      "blurb": "Lunch in the author's old coffee farm.",
+      "at": [
+        -1.35,
+        36.712
+      ]
+    },
+    "HUB": {
+      "name": "The Hub Karen market",
+      "icon": "🛍️",
+      "blurb": "A weekend market of food and crafts.",
+      "at": [
+        -1.322,
+        36.706
+      ]
+    },
+    "MTB": {
+      "name": "Matbronze foundry",
+      "icon": "🦒",
+      "blurb": "Bronze wildlife sculptures being cast.",
+      "at": [
+        -1.346,
+        36.72
+      ]
+    },
     "NRF": {
       "name": "Ngong Road Forest",
       "icon": "🌳",
@@ -207,6 +315,33 @@
       "at": [
         -1.305,
         36.752
+      ]
+    },
+    "KIB": {
+      "name": "Kibera walking tour",
+      "icon": "🚶",
+      "blurb": "A walk through one of Africa's biggest settlements.",
+      "at": [
+        -1.313,
+        36.788
+      ]
+    },
+    "TOI": {
+      "name": "Toi market",
+      "icon": "👕",
+      "blurb": "A vast second-hand market.",
+      "at": [
+        -1.307,
+        36.791
+      ]
+    },
+    "NRC": {
+      "name": "Ngong Racecourse",
+      "icon": "🏇",
+      "blurb": "Sunday races and a picnic.",
+      "at": [
+        -1.3,
+        36.766
       ]
     },
     "NGH": {
@@ -243,6 +378,15 @@
       "at": [
         -1.229,
         36.805
+      ]
+    },
+    "UNG": {
+      "name": "UN complex tour",
+      "icon": "🇺🇳",
+      "blurb": "The UN's African headquarters.",
+      "at": [
+        -1.234,
+        36.815
       ]
     },
     "TEA": {
@@ -425,10 +569,93 @@
         36.45
       ]
     },
+    "$BOD": {
+      "name": "Boda boda in town",
+      "icon": "🛵",
+      "blurb": "A motorbike taxi through the traffic."
+    },
+    "$MNG": {
+      "name": "Matatu along Ngong Road",
+      "icon": "🚐",
+      "blurb": "Loud, painted minibuses out to Karen and Ngong."
+    },
+    "$MLA": {
+      "name": "Matatu to Langata",
+      "icon": "🚐",
+      "blurb": "South past Wilson Airport to the park gate."
+    },
+    "$MWS": {
+      "name": "Matatu to Westlands and Gigiri",
+      "icon": "🚐",
+      "blurb": "Up Waiyaki Way and Limuru Road."
+    },
+    "$MKI": {
+      "name": "Matatu to Kiambu",
+      "icon": "🚐",
+      "blurb": "North into the tea hills."
+    },
+    "$MTH": {
+      "name": "Matatu up Thika Road",
+      "icon": "🚐",
+      "blurb": "North-east along the superhighway."
+    },
+    "$CMR": {
+      "name": "Commuter train to the airport",
+      "icon": "🚆",
+      "blurb": "From the old station to Embakasi."
+    },
+    "$KIT": {
+      "name": "Matatu to Kitengela",
+      "icon": "🚐",
+      "blurb": "South along Mombasa Road."
+    },
+    "$MAG": {
+      "name": "Magadi road",
+      "icon": "🚙",
+      "blurb": "Down the escarpment to the soda lake."
+    },
     "$SG": {
-      "name": "Madaraka Express to Mombasa",
+      "name": "Madaraka Express",
       "icon": "🚄",
-      "blurb": "Kenya's modern railway, opened in 2017, links Nairobi and Mombasa in about five hours, passing through Tsavo."
+      "blurb": "The standard gauge railway to Mombasa."
+    },
+    "$NAI": {
+      "name": "Matatu to Naivasha",
+      "icon": "🚐",
+      "blurb": "Down into the Rift Valley."
+    },
+    "$NAK": {
+      "name": "Bus to Nakuru",
+      "icon": "🚌",
+      "blurb": "West to the flamingo lake."
+    },
+    "$NYE": {
+      "name": "Bus to Nanyuki",
+      "icon": "🚌",
+      "blurb": "North to Mount Kenya's foothills."
+    },
+    "$SAF": {
+      "name": "Safari flight from Wilson",
+      "icon": "🛩️",
+      "blurb": "Bush planes to the Mara and Samburu."
+    },
+    "WES": {
+      "name": "Westlands nightlife",
+      "icon": "🍸",
+      "blurb": "Rooftop bars and live music.",
+      "at": [
+        -1.266,
+        36.804
+      ]
+    },
+    "SAR": {
+      "name": "Westlands Indian food",
+      "icon": "🍛",
+      "blurb": "Curries in Nairobi's Indian quarter.",
+      "at": [
+        -1.262,
+        36.806
+      ]
     }
   }
 }

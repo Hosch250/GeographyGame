@@ -389,6 +389,24 @@
         -157.81
       ]
     },
+    "OLO": {
+      "name": "Olomana three peaks hike",
+      "icon": "🧗",
+      "blurb": "A rope-and-ridge scramble over Kailua.",
+      "at": [
+        21.36,
+        -157.76
+      ]
+    },
+    "PMA": {
+      "name": "Kahana Valley and Crouching Lion",
+      "icon": "🌿",
+      "blurb": "A wild valley and its coastal trails.",
+      "at": [
+        21.55,
+        -157.88
+      ]
+    },
     "HLW": {
       "name": "Haleʻiwa town",
       "icon": "🏄",
@@ -488,10 +506,104 @@
         -157.9225
       ]
     },
-    "$BUS": {
-      "name": "TheBus",
-      "icon": "🚌",
-      "blurb": "Island buses."
+    "FSH": {
+      "name": "Deep-sea fishing charter",
+      "icon": "🎣",
+      "blurb": "A day out for marlin and mahi-mahi.",
+      "at": [
+        21.29,
+        -157.86
+      ]
+    },
+    "MAU": {
+      "name": "Maui and Haleakalā",
+      "icon": "🌋",
+      "blurb": "Sunrise over the crater, a short flight away.",
+      "at": [
+        20.71,
+        -156.25
+      ]
+    },
+    "BIG": {
+      "name": "Big Island volcanoes",
+      "icon": "🔥",
+      "blurb": "Lava fields of Hawaiʻi Volcanoes National Park.",
+      "at": [
+        19.42,
+        -155.29
+      ]
+    },
+    "KUI": {
+      "name": "Kauaʻi and Nā Pali",
+      "icon": "🏞️",
+      "blurb": "Sea cliffs and Waimea Canyon.",
+      "at": [
+        22.17,
+        -159.65
+      ]
+    },
+    "MOL": {
+      "name": "Molokaʻi",
+      "icon": "🐴",
+      "blurb": "The quiet island and the Kalaupapa cliffs.",
+      "at": [
+        21.13,
+        -157.02
+      ]
+    },
+    "LNI": {
+      "name": "Lānaʻi",
+      "icon": "🏝️",
+      "blurb": "Hulopoʻe Bay and red-dirt back roads.",
+      "at": [
+        20.83,
+        -156.92
+      ]
+    },
+    "PAI": {
+      "name": "Pāʻia town",
+      "icon": "🏄",
+      "blurb": "A surf town on the road to Hāna.",
+      "at": [
+        20.913,
+        -156.381
+      ]
+    },
+    "HFM": {
+      "name": "Hilo farmers market",
+      "icon": "🍍",
+      "blurb": "Tropical fruit on the rainy side of the island.",
+      "at": [
+        19.724,
+        -155.084
+      ]
+    },
+    "HNT": {
+      "name": "Hanalei town",
+      "icon": "🏞️",
+      "blurb": "Taro fields and a long bay on Kauaʻi's north shore.",
+      "at": [
+        22.204,
+        -159.5
+      ]
+    },
+    "KNK": {
+      "name": "Kaunakakai",
+      "icon": "🏘️",
+      "blurb": "Molokaʻi's one-street town by the long wharf.",
+      "at": [
+        21.09,
+        -157.023
+      ]
+    },
+    "LCY": {
+      "name": "Lānaʻi City",
+      "icon": "🌲",
+      "blurb": "A pine-lined plantation village.",
+      "at": [
+        20.828,
+        -156.92
+      ]
     },
     "$TRO": {
       "name": "Waikiki Trolley",
@@ -502,6 +614,51 @@
       "name": "Skyline rail",
       "icon": "🚈",
       "blurb": "Elevated rail."
+    },
+    "$B13": {
+      "name": "TheBus 13 and 20",
+      "icon": "🚌",
+      "blurb": "From Waikiki to Ala Moana and downtown."
+    },
+    "$B20": {
+      "name": "TheBus 20 to Pearl Harbor",
+      "icon": "🚌",
+      "blurb": "West to the memorials and the airport."
+    },
+    "$B52": {
+      "name": "TheBus 52 to the North Shore",
+      "icon": "🚌",
+      "blurb": "Up the middle of the island to Haleʻiwa."
+    },
+    "$B60": {
+      "name": "TheBus 60 round the windward side",
+      "icon": "🚌",
+      "blurb": "Over the Pali and up the coast to Lāʻie."
+    },
+    "$B23": {
+      "name": "TheBus 23 to Sea Life Park",
+      "icon": "🚌",
+      "blurb": "Round Koko Head to Makapuʻu."
+    },
+    "$B40": {
+      "name": "TheBus 40 to the Waiʻanae coast",
+      "icon": "🚌",
+      "blurb": "West to Ko Olina and Mākaha."
+    },
+    "$B4": {
+      "name": "Buses into the valleys",
+      "icon": "🚌",
+      "blurb": "Up to Mānoa and Nuʻuanu."
+    },
+    "$HAW": {
+      "name": "Inter-island flight",
+      "icon": "✈️",
+      "blurb": "A short hop to the outer islands."
+    },
+    "$MOK": {
+      "name": "Commuter flight to Molokaʻi and Lānaʻi",
+      "icon": "✈️",
+      "blurb": "Small planes to the quiet islands."
     }
   }
 }

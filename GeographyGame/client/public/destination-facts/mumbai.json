@@ -110,6 +110,24 @@
         72.835
       ]
     },
+    "AFG": {
+      "name": "Afghan Church",
+      "icon": "⛪",
+      "blurb": "A Gothic church at the tip of Colaba.",
+      "at": [
+        18.903,
+        72.809
+      ]
+    },
+    "SAS": {
+      "name": "Sassoon Dock at dawn",
+      "icon": "🐟",
+      "blurb": "The fish auction as the boats come in.",
+      "at": [
+        18.912,
+        72.825
+      ]
+    },
     "MAR": {
       "name": "Marine Drive at sunset",
       "icon": "🌅",
@@ -216,6 +234,33 @@
       "at": [
         18.95,
         72.832
+      ]
+    },
+    "KOT": {
+      "name": "Khotachiwadi",
+      "icon": "🏘️",
+      "blurb": "A village of old wooden East Indian houses.",
+      "at": [
+        18.954,
+        72.818
+      ]
+    },
+    "BDL": {
+      "name": "Bhau Daji Lad Museum",
+      "icon": "🏛️",
+      "blurb": "Mumbai's oldest museum in Byculla.",
+      "at": [
+        18.979,
+        72.835
+      ]
+    },
+    "JIJ": {
+      "name": "Jijamata Udyan",
+      "icon": "🌳",
+      "blurb": "Botanical garden and zoo in Byculla.",
+      "at": [
+        18.979,
+        72.835
       ]
     },
     "DHA": {
@@ -353,6 +398,24 @@
         72.807
       ]
     },
+    "VER": {
+      "name": "Versova Koliwada",
+      "icon": "⛵",
+      "blurb": "A fishing village of the Koli people.",
+      "at": [
+        19.134,
+        72.811
+      ]
+    },
+    "CAR": {
+      "name": "Carter Road promenade",
+      "icon": "🌅",
+      "blurb": "Bandra's seafront at sunset.",
+      "at": [
+        19.067,
+        72.822
+      ]
+    },
     "VAD": {
       "name": "Vada pav",
       "icon": "🍔",
@@ -414,6 +477,33 @@
       "at": [
         19,
         72.825
+      ]
+    },
+    "BSW": {
+      "name": "Bombay sandwich",
+      "icon": "🥪",
+      "blurb": "Chutney, vegetables and masala on toast.",
+      "at": [
+        18.93,
+        72.83
+      ]
+    },
+    "BDM": {
+      "name": "Kebabs at Bademiya",
+      "icon": "🍢",
+      "blurb": "Late-night kebabs behind the Taj.",
+      "at": [
+        18.923,
+        72.832
+      ]
+    },
+    "CHA": {
+      "name": "Cutting chai",
+      "icon": "🍵",
+      "blurb": "Half a glass of sweet tea on the street.",
+      "at": [
+        18.94,
+        72.83
       ]
     },
     "ELE": {
@@ -506,30 +596,150 @@
         72.8656
       ]
     },
-    "$LOC": {
-      "name": "Local train",
-      "icon": "🚆",
-      "blurb": "Local trains."
+    "PUN": {
+      "name": "Pune and Sinhagad",
+      "icon": "🏰",
+      "blurb": "The old Peshwa capital and a hill fort.",
+      "at": [
+        18.52,
+        73.856
+      ]
+    },
+    "MBW": {
+      "name": "Mahabaleshwar",
+      "icon": "🍓",
+      "blurb": "Strawberries and viewpoints in the hills.",
+      "at": [
+        17.925,
+        73.656
+      ]
+    },
+    "BHA": {
+      "name": "Bhandardara",
+      "icon": "💧",
+      "blurb": "A lake and waterfalls in the Sahyadris.",
+      "at": [
+        19.545,
+        73.75
+      ]
+    },
+    "LCH": {
+      "name": "Lonavala chikki shops",
+      "icon": "🥜",
+      "blurb": "Peanut brittle sold by the station.",
+      "at": [
+        18.754,
+        73.408
+      ]
+    },
+    "MBE": {
+      "name": "Murud beach",
+      "icon": "🏖️",
+      "blurb": "A palm-lined beach facing the island fort.",
+      "at": [
+        18.327,
+        72.964
+      ]
+    },
+    "BKM": {
+      "name": "Bibi ka Maqbara",
+      "icon": "🕌",
+      "blurb": "Aurangabad's mini Taj Mahal.",
+      "at": [
+        19.901,
+        75.32
+      ]
+    },
+    "SWD": {
+      "name": "Shaniwar Wada",
+      "icon": "🏰",
+      "blurb": "The Peshwas' fortified palace in old Pune.",
+      "at": [
+        18.519,
+        73.855
+      ]
+    },
+    "PGN": {
+      "name": "Panchgani tableland",
+      "icon": "⛰️",
+      "blurb": "A volcanic plateau near Mahabaleshwar.",
+      "at": [
+        17.925,
+        73.8
+      ]
+    },
+    "PNC": {
+      "name": "Panchavati ghats",
+      "icon": "🛕",
+      "blurb": "Temple steps on the Godavari.",
+      "at": [
+        20.007,
+        73.792
+      ]
+    },
+    "NRL": {
+      "name": "Neral junction",
+      "icon": "🚉",
+      "blurb": "Change here for the toy train up the hill.",
+      "at": [
+        19.027,
+        73.318
+      ]
     },
     "$FER": {
       "name": "Ferry from the Gateway",
       "icon": "⛴️",
       "blurb": "Ferries."
     },
-    "$MET": {
-      "name": "Mumbai Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
+    "$WRL": {
+      "name": "Western line local",
+      "icon": "🚆",
+      "blurb": "From Churchgate up the west coast."
     },
-    "$KAA": {
+    "$CRL": {
+      "name": "Central line local",
+      "icon": "🚆",
+      "blurb": "From CST through Byculla to Sion."
+    },
+    "$M1": {
+      "name": "Metro line 1",
+      "icon": "🚇",
+      "blurb": "Across the suburbs from Versova."
+    },
+    "$M3": {
+      "name": "Metro Aqua line",
+      "icon": "🚇",
+      "blurb": "Underground from Cuffe Parade to the airport."
+    },
+    "$TAX": {
       "name": "Kaali-peeli taxi",
       "icon": "🚕",
-      "blurb": "Black-and-yellow taxis."
+      "blurb": "A black-and-yellow Padmini round the old city."
     },
-    "$RIC": {
-      "name": "Auto-rickshaw",
-      "icon": "🛺",
-      "blurb": "Three-wheelers."
+    "$DEC": {
+      "name": "Deccan Queen to Pune",
+      "icon": "🚆",
+      "blurb": "Up the ghats from CST."
+    },
+    "$NER": {
+      "name": "Local to Neral",
+      "icon": "🚆",
+      "blurb": "For the toy train up to Matheran."
+    },
+    "$NAS": {
+      "name": "Train to Nashik",
+      "icon": "🚆",
+      "blurb": "North-east via Igatpuri."
+    },
+    "$AUR": {
+      "name": "Flight to Aurangabad",
+      "icon": "✈️",
+      "blurb": "For the cave temples."
+    },
+    "$MUB": {
+      "name": "Ferry and bus to Murud",
+      "icon": "⛴️",
+      "blurb": "Across the harbour and down the coast."
     }
   }
 }

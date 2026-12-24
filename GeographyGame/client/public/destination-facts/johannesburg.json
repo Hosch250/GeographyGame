@@ -101,6 +101,15 @@
         28.047
       ]
     },
+    "DRF": {
+      "name": "Drill Hall",
+      "icon": "🏛️",
+      "blurb": "Where the 1956 Treason Trial began.",
+      "at": [
+        -26.198,
+        28.044
+      ]
+    },
     "SOW": {
       "name": "Soweto",
       "icon": "🏘️",
@@ -171,6 +180,15 @@
       "at": [
         -26.239,
         27.907
+      ]
+    },
+    "REG": {
+      "name": "Regina Mundi church",
+      "icon": "⛪",
+      "blurb": "A church at the heart of the struggle.",
+      "at": [
+        -26.24,
+        27.9
       ]
     },
     "APA": {
@@ -290,6 +308,15 @@
         27.93
       ]
     },
+    "KEN": {
+      "name": "Keyes Art Mile",
+      "icon": "🎨",
+      "blurb": "Galleries and rooftops in Rosebank.",
+      "at": [
+        -26.14,
+        28.04
+      ]
+    },
     "BRI": {
       "name": "Braai",
       "icon": "🍖",
@@ -369,6 +396,15 @@
       "at": [
         -25.755,
         28.2
+      ]
+    },
+    "MOT": {
+      "name": "Melrose House",
+      "icon": "🏰",
+      "blurb": "Where the Boer War peace was signed.",
+      "at": [
+        -25.75,
+        28.19
       ]
     },
     "CRA": {
@@ -470,25 +506,97 @@
         28.246
       ]
     },
+    "MPU": {
+      "name": "Mapungubwe",
+      "icon": "🦏",
+      "blurb": "The ancient kingdom of the golden rhino.",
+      "at": [
+        -22.2,
+        29.38
+      ]
+    },
+    "DRA": {
+      "name": "Drakensberg",
+      "icon": "⛰️",
+      "blurb": "The great escarpment to the south.",
+      "at": [
+        -28.75,
+        29.05
+      ]
+    },
+    "CLA": {
+      "name": "Clarens",
+      "icon": "🎨",
+      "blurb": "A painters' village below the Maluti peaks.",
+      "at": [
+        -28.52,
+        28.42
+      ]
+    },
     "$GAU": {
-      "name": "Gautrain",
+      "name": "Gautrain north-south",
       "icon": "🚄",
-      "blurb": "Fast train."
+      "blurb": "From Park Station to Sandton and Pretoria."
+    },
+    "$GAE": {
+      "name": "Gautrain to the airport",
+      "icon": "🚄",
+      "blurb": "Fifteen minutes from Sandton."
     },
     "$REA": {
       "name": "Rea Vaya bus",
       "icon": "🚌",
-      "blurb": "Bus rapid transit."
+      "blurb": "The rapid bus to Soweto."
     },
     "$TAX": {
       "name": "Minibus taxi",
       "icon": "🚐",
-      "blurb": "Minibus taxis."
+      "blurb": "The city's real transport."
+    },
+    "$UBR": {
+      "name": "Ride share north",
+      "icon": "🚕",
+      "blurb": "Round the leafy suburbs."
+    },
+    "$STD": {
+      "name": "Matchday shuttle",
+      "icon": "🚌",
+      "blurb": "To the stadiums."
+    },
+    "$WCT": {
+      "name": "Road to the Cradle",
+      "icon": "🚗",
+      "blurb": "North-west to the caves."
+    },
+    "$SNC": {
+      "name": "Shuttle to Sun City",
+      "icon": "🚌",
+      "blurb": "To the resort and the reserve."
+    },
+    "$PTN": {
+      "name": "Road north-east of Pretoria",
+      "icon": "🚗",
+      "blurb": "To the mine and the reserve."
     },
     "$FLT": {
       "name": "Flight to Kruger",
       "icon": "✈️",
-      "blurb": "Flight to Kruger."
+      "blurb": "Into the lowveld."
+    },
+    "$N4": {
+      "name": "Coach down the N4",
+      "icon": "🚌",
+      "blurb": "East over the escarpment."
+    },
+    "$N1": {
+      "name": "Coach up the N1",
+      "icon": "🚌",
+      "blurb": "North to the Limpopo."
+    },
+    "$N3": {
+      "name": "Coach to the Free State and the Berg",
+      "icon": "🚌",
+      "blurb": "South-east."
     }
   }
 }

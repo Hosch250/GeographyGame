@@ -83,6 +83,24 @@
         -3.691
       ]
     },
+    "NAV": {
+      "name": "Naval Museum",
+      "icon": "⚓",
+      "blurb": "Model galleons and the first map of America.",
+      "at": [
+        40.417,
+        -3.693
+      ]
+    },
+    "MOY": {
+      "name": "Cuesta de Moyano bookstalls",
+      "icon": "📚",
+      "blurb": "Wooden book stalls by the Retiro.",
+      "at": [
+        40.41,
+        -3.689
+      ]
+    },
     "PLM": {
       "name": "Plaza Mayor",
       "icon": "🏛️",
@@ -173,6 +191,24 @@
         -3.7105
       ]
     },
+    "CAR": {
+      "name": "Carboneras convent cookies",
+      "icon": "🍪",
+      "blurb": "Cookies sold by cloistered nuns through a hatch.",
+      "at": [
+        40.414,
+        -3.709
+      ]
+    },
+    "PPI": {
+      "name": "Príncipe Pío station",
+      "icon": "🚉",
+      "blurb": "An old iron station turned bus and train hub.",
+      "at": [
+        40.421,
+        -3.72
+      ]
+    },
     "SOL": {
       "name": "Puerta del Sol",
       "icon": "🐻",
@@ -227,6 +263,33 @@
         -3.6966
       ]
     },
+    "LAB": {
+      "name": "Casa Labra cod croquettes",
+      "icon": "🐟",
+      "blurb": "Salt cod fritters where the Socialist party was founded.",
+      "at": [
+        40.418,
+        -3.704
+      ]
+    },
+    "RAB": {
+      "name": "Royal Academy of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "Goya and Velázquez off Calle Alcalá.",
+      "at": [
+        40.418,
+        -3.7
+      ]
+    },
+    "CCJ": {
+      "name": "Café Central jazz",
+      "icon": "🎷",
+      "blurb": "A jazz café on Plaza del Ángel.",
+      "at": [
+        40.414,
+        -3.701
+      ]
+    },
     "RAS": {
       "name": "El Rastro flea market",
       "icon": "🧺",
@@ -270,6 +333,42 @@
       "at": [
         40.392,
         -3.698
+      ]
+    },
+    "SFG": {
+      "name": "San Francisco el Grande",
+      "icon": "⛪",
+      "blurb": "A domed basilica with Goya paintings.",
+      "at": [
+        40.41,
+        -3.714
+      ]
+    },
+    "TAB": {
+      "name": "Tabacalera",
+      "icon": "🎨",
+      "blurb": "An old tobacco factory of street art.",
+      "at": [
+        40.405,
+        -3.703
+      ]
+    },
+    "ESB": {
+      "name": "Estación Sur bus station",
+      "icon": "🚌",
+      "blurb": "Coaches west to Ávila and Salamanca.",
+      "at": [
+        40.395,
+        -3.678
+      ]
+    },
+    "PEL": {
+      "name": "Plaza Elíptica",
+      "icon": "🚌",
+      "blurb": "Where the buses to Toledo leave.",
+      "at": [
+        40.385,
+        -3.718
       ]
     },
     "GRV": {
@@ -344,6 +443,60 @@
         -3.686
       ]
     },
+    "MAN": {
+      "name": "National Archaeological Museum",
+      "icon": "🏺",
+      "blurb": "The Lady of Elche and Roman mosaics.",
+      "at": [
+        40.424,
+        -3.689
+      ]
+    },
+    "SAN": {
+      "name": "Mercado de San Antón",
+      "icon": "🍤",
+      "blurb": "A food market with a rooftop terrace.",
+      "at": [
+        40.422,
+        -3.697
+      ]
+    },
+    "ROM": {
+      "name": "Museum of Romanticism",
+      "icon": "🕯️",
+      "blurb": "A 19th-century home as it was.",
+      "at": [
+        40.426,
+        -3.699
+      ]
+    },
+    "PES": {
+      "name": "Plaza de España",
+      "icon": "⛲",
+      "blurb": "Don Quixote's statue and new gardens.",
+      "at": [
+        40.423,
+        -3.712
+      ]
+    },
+    "CHM": {
+      "name": "Chamartín station",
+      "icon": "🚉",
+      "blurb": "The northern station, for trains to Segovia and the north.",
+      "at": [
+        40.472,
+        -3.682
+      ]
+    },
+    "PCA": {
+      "name": "Plaza de Castilla towers",
+      "icon": "🏙️",
+      "blurb": "The leaning Gate of Europe towers.",
+      "at": [
+        40.466,
+        -3.689
+      ]
+    },
     "BER": {
       "name": "Bernabéu tour",
       "icon": "🏟️",
@@ -398,6 +551,24 @@
         -3.663
       ]
     },
+    "ROS": {
+      "name": "Parque del Oeste rose garden",
+      "icon": "🌹",
+      "blurb": "Rose beds in a hillside park.",
+      "at": [
+        40.428,
+        -3.72
+      ]
+    },
+    "FAR": {
+      "name": "Faro de Moncloa",
+      "icon": "🗼",
+      "blurb": "A lookout tower over the west.",
+      "at": [
+        40.437,
+        -3.72
+      ]
+    },
     "TOL": {
       "name": "Toledo",
       "icon": "🏰",
@@ -407,10 +578,28 @@
         -4.0273
       ]
     },
+    "MZP": {
+      "name": "Marzipan in Toledo",
+      "icon": "🍬",
+      "blurb": "Nuns' marzipan from a convent hatch.",
+      "at": [
+        39.858,
+        -4.024
+      ]
+    },
     "SEG": {
       "name": "Segovia's aqueduct",
       "icon": "🏛️",
       "blurb": "A Roman aqueduct.",
+      "at": [
+        40.948,
+        -4.118
+      ]
+    },
+    "COC": {
+      "name": "Segovia's roast suckling pig",
+      "icon": "🍖",
+      "blurb": "Cochinillo carved with a plate.",
       "at": [
         40.948,
         -4.118
@@ -429,6 +618,15 @@
       "name": "Ávila's walls",
       "icon": "🧱",
       "blurb": "Medieval walls.",
+      "at": [
+        40.656,
+        -4.7
+      ]
+    },
+    "YEM": {
+      "name": "Yemas de Santa Teresa",
+      "icon": "🍮",
+      "blurb": "Ávila's egg-yolk sweets.",
       "at": [
         40.656,
         -4.7
@@ -488,25 +686,128 @@
         -3.5676
       ]
     },
-    "$MET": {
-      "name": "Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
+    "SIG": {
+      "name": "Sigüenza",
+      "icon": "🏰",
+      "blurb": "A medieval hill town with a castle parador.",
+      "at": [
+        41.068,
+        -2.643
+      ]
     },
-    "$CER": {
-      "name": "Cercanías train",
+    "MZR": {
+      "name": "Manzanares el Real",
+      "icon": "🏰",
+      "blurb": "A castle under the granite of La Pedriza.",
+      "at": [
+        40.727,
+        -3.862
+      ]
+    },
+    "$C3": {
+      "name": "Cercanías to Aranjuez",
       "icon": "🚆",
-      "blurb": "Commuter trains."
+      "blurb": "South to the royal palace and gardens."
+    },
+    "$C8": {
+      "name": "Cercanías to El Escorial",
+      "icon": "🚆",
+      "blurb": "Up into the hills to the monastery."
+    },
+    "$C2": {
+      "name": "Cercanías to Alcalá",
+      "icon": "🚆",
+      "blurb": "East to Cervantes' town."
+    },
+    "$C1": {
+      "name": "Cercanías to the airport",
+      "icon": "🚆",
+      "blurb": "The train out to Barajas."
     },
     "$AVE": {
-      "name": "AVE from Atocha",
+      "name": "High-speed train east",
       "icon": "🚄",
-      "blurb": "High-speed trains."
+      "blurb": "Half an hour to Toledo, an hour to Cuenca."
+    },
+    "$AVS": {
+      "name": "High-speed train to Segovia",
+      "icon": "🚄",
+      "blurb": "Under the mountains in 27 minutes."
+    },
+    "$AVL": {
+      "name": "Train to Ávila and Salamanca",
+      "icon": "🚆",
+      "blurb": "West over the Sierra de Guadarrama."
+    },
+    "$BTO": {
+      "name": "Bus to Toledo",
+      "icon": "🚌",
+      "blurb": "An hour across La Mancha."
+    },
+    "$BSE": {
+      "name": "Bus to Segovia",
+      "icon": "🚌",
+      "blurb": "From the Moncloa interchange over the pass."
+    },
+    "$BES": {
+      "name": "Bus to El Escorial",
+      "icon": "🚌",
+      "blurb": "From Moncloa to the monastery."
+    },
+    "$BAV": {
+      "name": "Bus to Ávila and Salamanca",
+      "icon": "🚌",
+      "blurb": "Coaches across Castile."
+    },
+    "$BCH": {
+      "name": "Bus to Chinchón",
+      "icon": "🚌",
+      "blurb": "From Conde de Casal to the old plaza."
+    },
+    "$SIT": {
+      "name": "Train to Sigüenza",
+      "icon": "🚆",
+      "blurb": "Up the Henares valley."
+    },
+    "$BMZ": {
+      "name": "Bus to Manzanares el Real",
+      "icon": "🚌",
+      "blurb": "North to the castle and La Pedriza."
+    },
+    "$L1": {
+      "name": "Metro Line 1",
+      "icon": "🚇",
+      "blurb": "The light-blue line down the middle."
+    },
+    "$L2": {
+      "name": "Metro Line 2",
+      "icon": "🚇",
+      "blurb": "Past the Retiro to Ópera."
+    },
+    "$L5": {
+      "name": "Metro Line 5",
+      "icon": "🚇",
+      "blurb": "From Madrid Río to Las Ventas."
+    },
+    "$L10": {
+      "name": "Metro Line 10",
+      "icon": "🚇",
+      "blurb": "North from Casa de Campo to Chamartín."
+    },
+    "$L6": {
+      "name": "Metro Line 6",
+      "icon": "🚇",
+      "blurb": "The circle line round the south."
+    },
+    "$L8": {
+      "name": "Metro Line 8",
+      "icon": "🚇",
+      "blurb": "From Nuevos Ministerios to the airport."
     },
     "$BIC": {
-      "name": "BiciMAD",
+      "name": "BiciMAD bike",
       "icon": "🚲",
-      "blurb": "E-bikes."
+      "blurb": "Along the river park."
     }
   }
 }

@@ -101,6 +101,42 @@
         -0.199
       ]
     },
+    "JFT": {
+      "name": "James Fort",
+      "icon": "🏰",
+      "blurb": "An old British fort and prison by the harbour.",
+      "at": [
+        5.533,
+        -0.213
+      ]
+    },
+    "BRZ": {
+      "name": "Brazil House",
+      "icon": "🏠",
+      "blurb": "Home of the Tabom, Afro-Brazilians who returned.",
+      "at": [
+        5.532,
+        -0.214
+      ]
+    },
+    "USF": {
+      "name": "Ussher Fort",
+      "icon": "🏰",
+      "blurb": "A Dutch fort with a slavery museum.",
+      "at": [
+        5.535,
+        -0.207
+      ]
+    },
+    "AAL": {
+      "name": "Accra Arts Centre drumming",
+      "icon": "🥁",
+      "blurb": "Drum makers and lessons by the sea.",
+      "at": [
+        5.545,
+        -0.2
+      ]
+    },
     "OXF": {
       "name": "Oxford Street, Osu",
       "icon": "🛍️",
@@ -182,6 +218,69 @@
         -0.17
       ]
     },
+    "HTC": {
+      "name": "Holy Trinity Cathedral",
+      "icon": "⛪",
+      "blurb": "An 1890s cathedral in the old centre.",
+      "at": [
+        5.548,
+        -0.205
+      ]
+    },
+    "JCF": {
+      "name": "Jamestown Café",
+      "icon": "☕",
+      "blurb": "An arts café and rooftop by the lighthouse.",
+      "at": [
+        5.533,
+        -0.211
+      ]
+    },
+    "NUB": {
+      "name": "Nubuke Foundation",
+      "icon": "🖼️",
+      "blurb": "A gallery and garden of Ghanaian art.",
+      "at": [
+        5.6,
+        -0.18
+      ]
+    },
+    "LBG": {
+      "name": "Legon Botanical Gardens",
+      "icon": "🌳",
+      "blurb": "Canopy walks and canoes by the university.",
+      "at": [
+        5.65,
+        -0.19
+      ]
+    },
+    "KWA": {
+      "name": "Kwame Nkrumah Circle market",
+      "icon": "🧺",
+      "blurb": "Phones, fabrics and food round the interchange.",
+      "at": [
+        5.57,
+        -0.215
+      ]
+    },
+    "SAN": {
+      "name": "Sankofa art at Labone",
+      "icon": "🎨",
+      "blurb": "Small galleries in quiet Labone streets.",
+      "at": [
+        5.56,
+        -0.17
+      ]
+    },
+    "AFR": {
+      "name": "Afrikiko riverside gardens",
+      "icon": "🌴",
+      "blurb": "Beer gardens and live music by the lagoon.",
+      "at": [
+        5.565,
+        -0.18
+      ]
+    },
     "JOL": {
       "name": "Jollof",
       "icon": "🍛",
@@ -245,6 +344,78 @@
         -0.185
       ]
     },
+    "WAK": {
+      "name": "Waakye breakfast",
+      "icon": "🍛",
+      "blurb": "Rice and beans from a street vendor.",
+      "at": [
+        5.56,
+        -0.2
+      ]
+    },
+    "RRD": {
+      "name": "Red red",
+      "icon": "🫘",
+      "blurb": "Bean stew with fried plantain.",
+      "at": [
+        5.56,
+        -0.19
+      ]
+    },
+    "FUF": {
+      "name": "Fufu and light soup",
+      "icon": "🍲",
+      "blurb": "Pounded cassava eaten with the hand.",
+      "at": [
+        5.57,
+        -0.19
+      ]
+    },
+    "SOB": {
+      "name": "Sobolo and street snacks",
+      "icon": "🥤",
+      "blurb": "Hibiscus drink and roasted plantain.",
+      "at": [
+        5.555,
+        -0.2
+      ]
+    },
+    "ROO": {
+      "name": "Rooftop bar in Osu",
+      "icon": "🍸",
+      "blurb": "Sundowners above the city lights.",
+      "at": [
+        5.556,
+        -0.18
+      ]
+    },
+    "KNK": {
+      "name": "Kenkey and fried fish",
+      "icon": "🐟",
+      "blurb": "Fermented corn balls with pepper sauce.",
+      "at": [
+        5.535,
+        -0.21
+      ]
+    },
+    "SUY": {
+      "name": "Suya by night",
+      "icon": "🍢",
+      "blurb": "Spiced grilled meat skewers from roadside grills.",
+      "at": [
+        5.57,
+        -0.19
+      ]
+    },
+    "SHW": {
+      "name": "Shito tasting",
+      "icon": "🌶️",
+      "blurb": "The fiery black pepper sauce on everything.",
+      "at": [
+        5.56,
+        -0.2
+      ]
+    },
     "LAB": {
       "name": "Labadi Beach",
       "icon": "🏖️",
@@ -279,6 +450,51 @@
       "at": [
         5.785,
         0.63
+      ]
+    },
+    "COC": {
+      "name": "Coco Beach",
+      "icon": "🥥",
+      "blurb": "A quieter beach east of Labadi.",
+      "at": [
+        5.59,
+        -0.1
+      ]
+    },
+    "SAK": {
+      "name": "Sakumono lagoon",
+      "icon": "🐦",
+      "blurb": "Wading birds in a coastal wetland.",
+      "at": [
+        5.61,
+        -0.03
+      ]
+    },
+    "AAG": {
+      "name": "Artists Alliance Gallery",
+      "icon": "🖼️",
+      "blurb": "Three floors of art by the beach road.",
+      "at": [
+        5.594,
+        -0.11
+      ]
+    },
+    "TES": {
+      "name": "Tema fishing harbour",
+      "icon": "🛶",
+      "blurb": "Canoes and the Greenwich meridian marker.",
+      "at": [
+        5.63,
+        0
+      ]
+    },
+    "LPB": {
+      "name": "Labadi beach horses",
+      "icon": "🐎",
+      "blurb": "Horse rides along the surf at sunset.",
+      "at": [
+        5.56,
+        -0.15
       ]
     },
     "ABU": {
@@ -407,6 +623,24 @@
         -1.281
       ]
     },
+    "CFM": {
+      "name": "Cape Coast fish market",
+      "icon": "🐟",
+      "blurb": "Painted canoes landing the catch.",
+      "at": [
+        5.1,
+        -1.24
+      ]
+    },
+    "EFH": {
+      "name": "Elmina fishing harbour",
+      "icon": "🛶",
+      "blurb": "Hundreds of boats below the castle.",
+      "at": [
+        5.08,
+        -1.35
+      ]
+    },
     "KUM": {
       "name": "Kumasi's Manhyia Palace",
       "icon": "👑",
@@ -443,6 +677,24 @@
         -0.1668
       ]
     },
+    "KCC": {
+      "name": "Kumasi Cultural Centre",
+      "icon": "🏛️",
+      "blurb": "Asante crafts and the Prempeh II museum.",
+      "at": [
+        6.7,
+        -1.62
+      ]
+    },
+    "BON": {
+      "name": "Bonwire kente village",
+      "icon": "🧵",
+      "blurb": "Kente woven on narrow looms.",
+      "at": [
+        6.8,
+        -1.44
+      ]
+    },
     "$TRO": {
       "name": "Tro-tro",
       "icon": "🚐",
@@ -462,6 +714,21 @@
       "name": "Flight to Kumasi",
       "icon": "🛫",
       "blurb": "A short domestic flight to Kumasi or Tamale saves hours on the road."
+    },
+    "$VTR": {
+      "name": "Tro-tro to the Volta Region",
+      "icon": "🚐",
+      "blurb": "A long ride from Tudu station to Hohoe and the falls."
+    },
+    "$KKB": {
+      "name": "Tro-tro west to Kokrobite",
+      "icon": "🚐",
+      "blurb": "Out to the surf beaches west of town."
+    },
+    "$WCB": {
+      "name": "Bus west along the coast",
+      "icon": "🚌",
+      "blurb": "To Busua and the stilt village."
     }
   }
 }

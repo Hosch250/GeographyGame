@@ -65,6 +65,15 @@
         85.3054
       ]
     },
+    "SEP": {
+      "name": "Seto Machindranath",
+      "icon": "🛕",
+      "blurb": "A busy temple off Asan.",
+      "at": [
+        27.703,
+        85.311
+      ]
+    },
     "THA": {
       "name": "Thamel",
       "icon": "🧭",
@@ -245,6 +254,15 @@
         85.323
       ]
     },
+    "KUB": {
+      "name": "Kumbheshwar Temple",
+      "icon": "🛕",
+      "blurb": "A five-roofed pagoda.",
+      "at": [
+        27.68,
+        85.32
+      ]
+    },
     "BHA": {
       "name": "Bhaktapur Durbar Square",
       "icon": "🏯",
@@ -279,6 +297,15 @@
       "at": [
         27.672,
         85.43
+      ]
+    },
+    "DAT": {
+      "name": "Dattatreya Square",
+      "icon": "🪵",
+      "blurb": "Peacock windows and woodcarving.",
+      "at": [
+        27.673,
+        85.436
       ]
     },
     "NAG": {
@@ -360,6 +387,24 @@
       "at": [
         27.57,
         85.4
+      ]
+    },
+    "GOK": {
+      "name": "Gokarna forest",
+      "icon": "🌳",
+      "blurb": "A Shiva temple and a forest walk.",
+      "at": [
+        27.73,
+        85.39
+      ]
+    },
+    "CHB": {
+      "name": "Chobhar gorge",
+      "icon": "🌉",
+      "blurb": "The gorge Manjushri cut with his sword.",
+      "at": [
+        27.66,
+        85.29
       ]
     },
     "YOG": {
@@ -488,25 +533,65 @@
         85.3591
       ]
     },
+    "$WLK": {
+      "name": "Walking the old city",
+      "icon": "🚶",
+      "blurb": "Through the lanes from Thamel to Durbar Square."
+    },
     "$TAX": {
-      "name": "Taxi",
+      "name": "Taxi to the stupas",
       "icon": "🚕",
-      "blurb": "Small taxis through the valley's busy streets."
+      "blurb": "Out to the holy sites."
+    },
+    "$TMP": {
+      "name": "Tempo to Patan",
+      "icon": "🛺",
+      "blurb": "Across the Bagmati."
+    },
+    "$BBS": {
+      "name": "Bus to Bhaktapur",
+      "icon": "🚌",
+      "blurb": "East along the Arniko road."
+    },
+    "$MBS": {
+      "name": "Microbus north",
+      "icon": "🚐",
+      "blurb": "Up to Budhanilkantha."
+    },
+    "$CHN": {
+      "name": "Cable car to Chandragiri",
+      "icon": "🚡",
+      "blurb": "Up the valley's west rim."
+    },
+    "$DHB": {
+      "name": "Bus to Dhulikhel",
+      "icon": "🚌",
+      "blurb": "Out of the valley east."
     },
     "$TBU": {
       "name": "Tourist bus to Pokhara",
       "icon": "🚌",
-      "blurb": "Tourist buses on the winding road to Pokhara."
+      "blurb": "Seven hours west."
+    },
+    "$CHB": {
+      "name": "Bus to Chitwan",
+      "icon": "🚌",
+      "blurb": "Down to the Terai."
     },
     "$FLT": {
-      "name": "Mountain flight to Lukla",
-      "icon": "🛩️",
-      "blurb": "A flight to Lukla's mountain airstrip."
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Short hops and the mountain flight."
     },
-    "$JEE": {
-      "name": "Jeep",
+    "$LJP": {
+      "name": "Jeep to Langtang",
       "icon": "🚙",
-      "blurb": "Jeeps on rough mountain roads."
+      "blurb": "North to Syabrubesi."
+    },
+    "$PHB": {
+      "name": "Bus to Phulchowki",
+      "icon": "🚌",
+      "blurb": "South to Godavari."
     }
   }
 }

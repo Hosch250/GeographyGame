@@ -317,6 +317,24 @@
         -3.1934
       ]
     },
+    "HYM": {
+      "name": "Haymarket station",
+      "icon": "🚉",
+      "blurb": "The west-end station for trains to Glasgow and the north.",
+      "at": [
+        55.946,
+        -3.218
+      ]
+    },
+    "SAB": {
+      "name": "St Andrew Square bus station",
+      "icon": "🚌",
+      "blurb": "Citylink coaches to the Highlands.",
+      "at": [
+        55.955,
+        -3.192
+      ]
+    },
     "STO": {
       "name": "Stockbridge Sunday market",
       "icon": "🧺",
@@ -515,25 +533,137 @@
         -3.3725
       ]
     },
+    "SKY": {
+      "name": "Isle of Skye",
+      "icon": "🏝️",
+      "blurb": "The Cuillin and the Old Man of Storr.",
+      "at": [
+        57.3,
+        -6.2
+      ]
+    },
+    "BOR": {
+      "name": "Borders abbeys",
+      "icon": "⛪",
+      "blurb": "Melrose and Scott's Abbotsford.",
+      "at": [
+        55.6,
+        -2.72
+      ]
+    },
+    "FIF": {
+      "name": "East Neuk of Fife",
+      "icon": "⚓",
+      "blurb": "Fishing villages along the Fife coast.",
+      "at": [
+        56.22,
+        -2.7
+      ]
+    },
+    "PIT": {
+      "name": "Pitlochry and Blair Castle",
+      "icon": "🏯",
+      "blurb": "Highland Perthshire and a white castle.",
+      "at": [
+        56.7,
+        -3.73
+      ]
+    },
+    "GLA": {
+      "name": "Glasgow",
+      "icon": "🎨",
+      "blurb": "Mackintosh and the Kelvingrove.",
+      "at": [
+        55.86,
+        -4.25
+      ]
+    },
+    "CLA": {
+      "name": "Clachaig Inn, Glencoe",
+      "icon": "🍺",
+      "blurb": "A climbers' pub under the Three Sisters.",
+      "at": [
+        56.668,
+        -5.058
+      ]
+    },
+    "DRU": {
+      "name": "Drumnadrochit",
+      "icon": "🏘️",
+      "blurb": "The Loch Ness village by Urquhart Castle.",
+      "at": [
+        57.335,
+        -4.476
+      ]
+    },
+    "PTH": {
+      "name": "Portree harbour",
+      "icon": "⚓",
+      "blurb": "Coloured houses round Skye's main harbour.",
+      "at": [
+        57.412,
+        -6.193
+      ]
+    },
     "$TRM": {
-      "name": "Edinburgh Trams",
+      "name": "Edinburgh tram",
       "icon": "🚋",
-      "blurb": "Trams."
+      "blurb": "From the airport through Princes Street to Leith."
     },
-    "$LOT": {
-      "name": "Lothian bus",
+    "$LB": {
+      "name": "Lothian bus to Holyrood",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "Down the Royal Mile to the palace."
     },
-    "$SCR": {
-      "name": "ScotRail from Waverley",
+    "$L23": {
+      "name": "Lothian bus 23",
+      "icon": "🚌",
+      "blurb": "Over the Mound to Stockbridge."
+    },
+    "$L26": {
+      "name": "Lothian bus to Portobello",
+      "icon": "🚌",
+      "blurb": "East to the beach."
+    },
+    "$L41": {
+      "name": "Lothian bus to Cramond",
+      "icon": "🚌",
+      "blurb": "Out to the causeway."
+    },
+    "$PEN": {
+      "name": "Bus to the Pentlands and Rosslyn",
+      "icon": "🚌",
+      "blurb": "South into the hills."
+    },
+    "$FIR": {
+      "name": "Train over the Forth Bridge",
       "icon": "🚆",
-      "blurb": "Trains in Scotland."
+      "blurb": "North into Fife."
     },
-    "$LNE": {
-      "name": "LNER to the south",
-      "icon": "🚄",
-      "blurb": "Trains to London."
+    "$NBW": {
+      "name": "Train to North Berwick",
+      "icon": "🚆",
+      "blurb": "East to the seabird coast."
+    },
+    "$BRL": {
+      "name": "Borders Railway",
+      "icon": "🚆",
+      "blurb": "South to Tweedbank."
+    },
+    "$GLW": {
+      "name": "Train to Glasgow",
+      "icon": "🚆",
+      "blurb": "Fifty minutes west, then on to Loch Lomond."
+    },
+    "$STI": {
+      "name": "Train to Stirling",
+      "icon": "🚆",
+      "blurb": "North past the Kelpies to Stirling and Pitlochry."
+    },
+    "$HTR": {
+      "name": "Coach to the Highlands",
+      "icon": "🚌",
+      "blurb": "Citylink up through Glencoe to Skye."
     }
   }
 }

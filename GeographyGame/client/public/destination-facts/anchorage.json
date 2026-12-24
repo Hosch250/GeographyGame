@@ -137,6 +137,78 @@
         -149.9983
       ]
     },
+    "DLP": {
+      "name": "Delaney Park Strip",
+      "icon": "🌳",
+      "blurb": "The old firebreak, now the city's green.",
+      "at": [
+        61.215,
+        -149.89
+      ]
+    },
+    "OSC": {
+      "name": "Oscar Anderson House",
+      "icon": "🏠",
+      "blurb": "Anchorage's first wood-frame house.",
+      "at": [
+        61.219,
+        -149.902
+      ]
+    },
+    "PAP": {
+      "name": "Point Woronzof",
+      "icon": "🌅",
+      "blurb": "Sunsets and planes over Cook Inlet.",
+      "at": [
+        61.2,
+        -150.02
+      ]
+    },
+    "KIN": {
+      "name": "Kincaid Park",
+      "icon": "🚲",
+      "blurb": "Moose, trails and inlet views.",
+      "at": [
+        61.155,
+        -150.05
+      ]
+    },
+    "ALC": {
+      "name": "Alaska Center for the Performing Arts",
+      "icon": "🎭",
+      "blurb": "Shows and the aurora film.",
+      "at": [
+        61.218,
+        -149.89
+      ]
+    },
+    "BOT": {
+      "name": "Alaska Botanical Garden",
+      "icon": "🌸",
+      "blurb": "Northern plants in the spruce woods.",
+      "at": [
+        61.18,
+        -149.73
+      ]
+    },
+    "CAM": {
+      "name": "Campbell Creek trail",
+      "icon": "🚶",
+      "blurb": "A greenbelt through the city.",
+      "at": [
+        61.17,
+        -149.8
+      ]
+    },
+    "GLE": {
+      "name": "Glen Alps trailhead",
+      "icon": "🥾",
+      "blurb": "The way into the Chugach front range.",
+      "at": [
+        61.105,
+        -149.68
+      ]
+    },
     "CHU": {
       "name": "Chugach State Park",
       "icon": "🏔️",
@@ -180,6 +252,33 @@
       "at": [
         60.95,
         -148.9
+      ]
+    },
+    "EKL": {
+      "name": "Eklutna Lake",
+      "icon": "🏞️",
+      "blurb": "Turquoise glacier water in the mountains.",
+      "at": [
+        61.41,
+        -149.13
+      ]
+    },
+    "EKV": {
+      "name": "Eklutna village",
+      "icon": "⛪",
+      "blurb": "Spirit houses and an old Russian church.",
+      "at": [
+        61.46,
+        -149.36
+      ]
+    },
+    "ARC": {
+      "name": "Arctic Valley",
+      "icon": "⛷️",
+      "blurb": "A small ski area with berry picking.",
+      "at": [
+        61.25,
+        -149.53
       ]
     },
     "SEW": {
@@ -243,6 +342,24 @@
       "at": [
         60.942,
         -149.166
+      ]
+    },
+    "IND": {
+      "name": "Indian Valley trail",
+      "icon": "🥾",
+      "blurb": "A creek trail up from the arm.",
+      "at": [
+        60.99,
+        -149.5
+      ]
+    },
+    "WIN": {
+      "name": "Winner Creek gorge",
+      "icon": "🌉",
+      "blurb": "A hand tram over a gorge.",
+      "at": [
+        60.98,
+        -149.1
       ]
     },
     "KFJ": {
@@ -315,6 +432,24 @@
       "at": [
         58.555,
         -155.777
+      ]
+    },
+    "HOP": {
+      "name": "Hope",
+      "icon": "🏚️",
+      "blurb": "A gold-rush village on the arm.",
+      "at": [
+        60.92,
+        -149.64
+      ]
+    },
+    "SEB": {
+      "name": "Seward boat harbor",
+      "icon": "⚓",
+      "blurb": "Fishing boats under the mountains.",
+      "at": [
+        60.11,
+        -149.44
       ]
     },
     "WHI": {
@@ -434,25 +569,74 @@
         -147.7164
       ]
     },
-    "$ARR": {
-      "name": "Alaska Railroad",
+    "PAL": {
+      "name": "Palmer",
+      "icon": "🥬",
+      "blurb": "Giant vegetables in the Matanuska valley.",
+      "at": [
+        61.6,
+        -149.11
+      ]
+    },
+    "$PPL": {
+      "name": "People Mover bus",
+      "icon": "🚌",
+      "blurb": "The city buses."
+    },
+    "$TRL": {
+      "name": "Coastal trail bike rental",
+      "icon": "🚲",
+      "blurb": "Along the inlet on two wheels."
+    },
+    "$GLN": {
+      "name": "Glenn Highway shuttle",
+      "icon": "🚐",
+      "blurb": "North-east along the Chugach front."
+    },
+    "$PMS": {
+      "name": "Valley bus to Palmer",
+      "icon": "🚌",
+      "blurb": "Into the Mat-Su valley."
+    },
+    "$GLA": {
+      "name": "Glacier Discovery train",
+      "icon": "🚆",
+      "blurb": "Along Turnagain Arm to Whittier."
+    },
+    "$SHW": {
+      "name": "Seward Highway shuttle",
+      "icon": "🚐",
+      "blurb": "Down the arm to Girdwood."
+    },
+    "$CSL": {
+      "name": "Coastal Classic train",
+      "icon": "🚆",
+      "blurb": "Through the mountains to Seward."
+    },
+    "$KHW": {
+      "name": "Bus down the Kenai",
+      "icon": "🚌",
+      "blurb": "Down the Sterling Highway to Homer."
+    },
+    "$DNL": {
+      "name": "Denali Star train",
       "icon": "🚂",
-      "blurb": "The railroad runs from Seward through Anchorage to Denali and Fairbanks."
+      "blurb": "North to Talkeetna, Denali and Fairbanks."
     },
     "$FLP": {
-      "name": "Floatplane",
+      "name": "Lake Hood floatplane",
       "icon": "🛩️",
-      "blurb": "Floatplanes are Alaska's taxis, landing on lakes and rivers beyond the roads."
+      "blurb": "Bush flights from the world's busiest seaplane base."
     },
     "$FER": {
-      "name": "Alaska Marine Highway",
+      "name": "Marine Highway ferry",
       "icon": "⛴️",
-      "blurb": "State ferries link coastal towns, including Whittier and Valdez."
+      "blurb": "Across Prince William Sound."
     },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "A rental car opens up the Seward, Glenn and Parks highways."
+    "$KFJ": {
+      "name": "Seward day-cruise boat",
+      "icon": "🛥️",
+      "blurb": "Out of Resurrection Bay."
     }
   }
 }

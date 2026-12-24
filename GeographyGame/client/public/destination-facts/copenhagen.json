@@ -74,6 +74,15 @@
         12.595
       ]
     },
+    "NYB": {
+      "name": "Nyboder",
+      "icon": "🏘️",
+      "blurb": "Rows of yellow sailors' houses.",
+      "at": [
+        55.687,
+        12.59
+      ]
+    },
     "STR": {
       "name": "Strøget",
       "icon": "🛍️",
@@ -182,6 +191,60 @@
         12.58
       ]
     },
+    "THO": {
+      "name": "Thorvaldsens Museum",
+      "icon": "🗿",
+      "blurb": "A sculptor's museum of painted halls.",
+      "at": [
+        55.677,
+        12.578
+      ]
+    },
+    "RLG": {
+      "name": "Royal Library Garden",
+      "icon": "🌳",
+      "blurb": "A quiet garden behind the palace.",
+      "at": [
+        55.675,
+        12.58
+      ]
+    },
+    "BOT": {
+      "name": "Botanical Garden and Palm House",
+      "icon": "🌴",
+      "blurb": "A Victorian glasshouse.",
+      "at": [
+        55.687,
+        12.574
+      ]
+    },
+    "POL": {
+      "name": "Hot dog from a pølsevogn",
+      "icon": "🌭",
+      "blurb": "A red sausage from a street wagon.",
+      "at": [
+        55.678,
+        12.572
+      ]
+    },
+    "PAS": {
+      "name": "Danish pastry",
+      "icon": "🥐",
+      "blurb": "A cinnamon swirl from a bakery.",
+      "at": [
+        55.678,
+        12.575
+      ]
+    },
+    "NRP": {
+      "name": "Nørreport station",
+      "icon": "🚉",
+      "blurb": "The busiest station, under a canopy of bike racks.",
+      "at": [
+        55.683,
+        12.571
+      ]
+    },
     "TIV": {
       "name": "Tivoli Gardens",
       "icon": "🎢",
@@ -207,6 +270,15 @@
       "at": [
         55.6761,
         12.5683
+      ]
+    },
+    "KBH": {
+      "name": "Copenhagen Central Station",
+      "icon": "🚉",
+      "blurb": "The 1911 station across from Tivoli.",
+      "at": [
+        55.672,
+        12.565
       ]
     },
     "CHR": {
@@ -263,6 +335,33 @@
         12.61
       ]
     },
+    "DAC": {
+      "name": "Danish Architecture Center",
+      "icon": "📐",
+      "blurb": "Design exhibitions on the harbour.",
+      "at": [
+        55.672,
+        12.581
+      ]
+    },
+    "KAY": {
+      "name": "Canal kayak",
+      "icon": "🛶",
+      "blurb": "Paddle through Christianshavn's canals.",
+      "at": [
+        55.676,
+        12.59
+      ]
+    },
+    "AMS": {
+      "name": "Amager Strand",
+      "icon": "🏖️",
+      "blurb": "A city beach on an artificial island.",
+      "at": [
+        55.65,
+        12.65
+      ]
+    },
     "MEA": {
       "name": "Meatpacking District",
       "icon": "🍸",
@@ -317,6 +416,24 @@
         12.56
       ]
     },
+    "VAE": {
+      "name": "Værnedamsvej",
+      "icon": "☕",
+      "blurb": "Copenhagen's 'little Paris' of cafés.",
+      "at": [
+        55.672,
+        12.546
+      ]
+    },
+    "HAL": {
+      "name": "Halmtorvet bars",
+      "icon": "🍸",
+      "blurb": "Bars in the old haymarket.",
+      "at": [
+        55.669,
+        12.56
+      ]
+    },
     "ZOO": {
       "name": "Copenhagen Zoo",
       "icon": "🐘",
@@ -360,6 +477,24 @@
       "at": [
         55.79,
         12.56
+      ]
+    },
+    "CIS": {
+      "name": "Cisternerne",
+      "icon": "💧",
+      "blurb": "An underground reservoir turned art space.",
+      "at": [
+        55.67,
+        12.53
+      ]
+    },
+    "FAE": {
+      "name": "Fælledparken",
+      "icon": "🌳",
+      "blurb": "The city's biggest park.",
+      "at": [
+        55.7,
+        12.57
       ]
     },
     "LOU": {
@@ -461,15 +596,77 @@
         12.6508
       ]
     },
-    "$MET": {
-      "name": "Copenhagen Metro",
-      "icon": "🚇",
-      "blurb": "A driverless metro."
+    "HEL": {
+      "name": "Helsingør harbour front",
+      "icon": "⚓",
+      "blurb": "Half-timbered lanes and the Culture Yard by the ferry.",
+      "at": [
+        56.035,
+        12.613
+      ]
     },
-    "$BIK": {
-      "name": "City bike",
-      "icon": "🚲",
-      "blurb": "The world's most bike-friendly city."
+    "HUM": {
+      "name": "Humlebæk fishing harbour",
+      "icon": "🎣",
+      "blurb": "A small harbour below the Louisiana museum.",
+      "at": [
+        55.962,
+        12.537
+      ]
+    },
+    "HIL": {
+      "name": "Hillerød Slotsgade",
+      "icon": "🛍️",
+      "blurb": "The town street up to the castle lake.",
+      "at": [
+        55.928,
+        12.3
+      ]
+    },
+    "RCA": {
+      "name": "Roskilde Cathedral",
+      "icon": "⛪",
+      "blurb": "The brick cathedral of the Danish kings.",
+      "at": [
+        55.642,
+        12.08
+      ]
+    },
+    "LIL": {
+      "name": "Lilla Torg, Malmö",
+      "icon": "🍺",
+      "blurb": "A cobbled square of cafés across the strait.",
+      "at": [
+        55.606,
+        13
+      ]
+    },
+    "HOJ": {
+      "name": "Højerup old church",
+      "icon": "⛪",
+      "blurb": "A church half fallen off the chalk cliff.",
+      "at": [
+        55.297,
+        12.448
+      ]
+    },
+    "STG": {
+      "name": "Stege old town",
+      "icon": "🏘️",
+      "blurb": "Møn's medieval gate town.",
+      "at": [
+        54.986,
+        12.284
+      ]
+    },
+    "LGH": {
+      "name": "LEGO House",
+      "icon": "🧱",
+      "blurb": "The brick-built home of LEGO in Billund.",
+      "at": [
+        55.733,
+        9.125
+      ]
     },
     "$HBB": {
       "name": "Harbour bus",
@@ -481,10 +678,70 @@
       "icon": "🛥️",
       "blurb": "Self-drive electric picnic boats."
     },
+    "$DRB": {
+      "name": "Bus to Dragør",
+      "icon": "🚌",
+      "blurb": "Out past the airport to the fishing village."
+    },
+    "$M2": {
+      "name": "Metro M2",
+      "icon": "🚇",
+      "blurb": "From the airport into the centre."
+    },
+    "$M3": {
+      "name": "Metro City Circle",
+      "icon": "🚇",
+      "blurb": "The ring under the inner city."
+    },
+    "$BIK": {
+      "name": "City bike",
+      "icon": "🚲",
+      "blurb": "Along the cycle tracks."
+    },
+    "$HHF": {
+      "name": "Ferry to Helsingborg",
+      "icon": "⛴️",
+      "blurb": "Past Kronborg across the sound."
+    },
+    "$KYS": {
+      "name": "Coast line north",
+      "icon": "🚆",
+      "blurb": "Up the Øresund coast to Humlebæk and Helsingør."
+    },
+    "$SAS": {
+      "name": "S-train to Hillerød",
+      "icon": "🚆",
+      "blurb": "To Frederiksborg Castle."
+    },
+    "$RVT": {
+      "name": "Train to Roskilde",
+      "icon": "🚆",
+      "blurb": "Twenty minutes west to the cathedral town."
+    },
     "$OBR": {
       "name": "Øresund train",
       "icon": "🚆",
-      "blurb": "Trains across the bridge to Sweden."
+      "blurb": "Over the bridge to Malmö."
+    },
+    "$STB": {
+      "name": "S-train and bus south",
+      "icon": "🚆",
+      "blurb": "Past Arken to the Stevns cliffs."
+    },
+    "$MOB": {
+      "name": "Train and bus to Møn",
+      "icon": "🚌",
+      "blurb": "South to the white cliffs."
+    },
+    "$LGT": {
+      "name": "Train to Jutland",
+      "icon": "🚆",
+      "blurb": "Across the Great Belt to Vejle and Billund."
+    },
+    "$FBL": {
+      "name": "Flight to Billund",
+      "icon": "✈️",
+      "blurb": "Forty minutes over to Jutland."
     }
   }
 }

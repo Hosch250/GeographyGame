@@ -506,30 +506,187 @@
         -87.9073
       ]
     },
-    "$ELL": {
-      "name": "The 'L'",
+    "MSU": {
+      "name": "Michigan wine and beach towns",
+      "icon": "🍷",
+      "blurb": "Lake Michigan's other shore.",
+      "at": [
+        42,
+        -86.5
+      ]
+    },
+    "SPR": {
+      "name": "Springfield and Lincoln's home",
+      "icon": "🎩",
+      "blurb": "Lincoln's town and tomb.",
+      "at": [
+        39.8,
+        -89.65
+      ]
+    },
+    "LAG": {
+      "name": "Lake Geneva",
+      "icon": "⛵",
+      "blurb": "A lakeshore of old mansions.",
+      "at": [
+        42.59,
+        -88.43
+      ]
+    },
+    "ROU": {
+      "name": "Route 66 drive",
+      "icon": "🛣️",
+      "blurb": "Where the Mother Road begins.",
+      "at": [
+        41.3,
+        -88.15
+      ]
+    },
+    "MAD": {
+      "name": "Madison",
+      "icon": "🧀",
+      "blurb": "Wisconsin's lake-ringed capital.",
+      "at": [
+        43.07,
+        -89.4
+      ]
+    },
+    "SSC": {
+      "name": "Shipwreck Coast kayaking",
+      "icon": "🛶",
+      "blurb": "The Calumet waterfront by kayak.",
+      "at": [
+        41.75,
+        -87.53
+      ]
+    },
+    "CPR": {
+      "name": "Cantigny and Morton Arboretum",
+      "icon": "🌳",
+      "blurb": "Gardens and woods in the western suburbs.",
+      "at": [
+        41.8,
+        -88.05
+      ]
+    },
+    "MPM": {
+      "name": "Milwaukee Public Market",
+      "icon": "🧀",
+      "blurb": "Cheese curds and custard in the Third Ward.",
+      "at": [
+        43.035,
+        -87.909
+      ]
+    },
+    "GLS": {
+      "name": "Geneva Lake shore path",
+      "icon": "🚶",
+      "blurb": "A public path past the lakeside mansions.",
+      "at": [
+        42.592,
+        -88.433
+      ]
+    },
+    "CSM": {
+      "name": "Capitol Square, Madison",
+      "icon": "🏛️",
+      "blurb": "Saturday farmers' market round the dome.",
+      "at": [
+        43.075,
+        -89.384
+      ]
+    },
+    "GMS": {
+      "name": "Galena Main Street",
+      "icon": "🏘️",
+      "blurb": "Brick storefronts in a Mississippi river town.",
+      "at": [
+        42.417,
+        -90.429
+      ]
+    },
+    "LHS": {
+      "name": "Lincoln Home, Springfield",
+      "icon": "🏠",
+      "blurb": "The only house Lincoln ever owned.",
+      "at": [
+        39.797,
+        -89.645
+      ]
+    },
+    "MCI": {
+      "name": "Michigan City lighthouse",
+      "icon": "🗼",
+      "blurb": "A pier lighthouse at the edge of the dunes.",
+      "at": [
+        41.728,
+        -86.909
+      ]
+    },
+    "$BLU": {
+      "name": "Blue Line",
       "icon": "🚇",
-      "blurb": "Elevated trains roaring around the Loop and out to the neighborhoods."
+      "blurb": "From O'Hare through the Loop to Oak Park."
+    },
+    "$RED": {
+      "name": "Red Line",
+      "icon": "🚇",
+      "blurb": "North-south through the city."
+    },
+    "$GRN": {
+      "name": "Green Line",
+      "icon": "🚇",
+      "blurb": "West and south from the Loop."
+    },
+    "$PNK": {
+      "name": "Pink Line",
+      "icon": "🚇",
+      "blurb": "South-west to Pilsen."
     },
     "$WTX": {
       "name": "Water taxi",
-      "icon": "🚤",
-      "blurb": "Water taxis on the Chicago River."
+      "icon": "🛥️",
+      "blurb": "Up the river and out to the lake."
+    },
+    "$146": {
+      "name": "Bus 146",
+      "icon": "🚌",
+      "blurb": "Michigan Avenue to the museums."
     },
     "$DIV": {
-      "name": "Divvy bike",
+      "name": "Divvy bike on the Lakefront Trail",
       "icon": "🚲",
-      "blurb": "The city's bike share, with docks everywhere."
+      "blurb": "Along the lake."
     },
-    "$MET": {
-      "name": "Metra",
+    "$MED": {
+      "name": "Metra Electric",
       "icon": "🚆",
-      "blurb": "Commuter trains to the suburbs."
+      "blurb": "South along the lake."
+    },
+    "$NSL": {
+      "name": "South Shore Line",
+      "icon": "🚆",
+      "blurb": "East to the dunes."
+    },
+    "$UPN": {
+      "name": "Metra UP-North",
+      "icon": "🚆",
+      "blurb": "Up the North Shore."
+    },
+    "$BNS": {
+      "name": "Metra BNSF",
+      "icon": "🚆",
+      "blurb": "West through the suburbs."
     },
     "$AMT": {
-      "name": "Amtrak from Union Station",
+      "name": "Amtrak west",
       "icon": "🚆",
-      "blurb": "Trains to Milwaukee and beyond from the grand Union Station."
+      "blurb": "Across Illinois."
+    },
+    "$VAN": {
+      "name": "Van Galder bus to Wisconsin",
+      "icon": "🚌",
+      "blurb": "North into Wisconsin."
     }
   }
 }

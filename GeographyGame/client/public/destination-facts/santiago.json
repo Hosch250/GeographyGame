@@ -119,6 +119,51 @@
         -70.668
       ]
     },
+    "BAR": {
+      "name": "Barrio Yungay",
+      "icon": "🏘️",
+      "blurb": "Old mansions and murals west of the centre.",
+      "at": [
+        -33.44,
+        -70.66
+      ]
+    },
+    "BNL": {
+      "name": "Biblioteca Nacional",
+      "icon": "📚",
+      "blurb": "A grand library on the Alameda.",
+      "at": [
+        -33.441,
+        -70.646
+      ]
+    },
+    "GAM": {
+      "name": "GAM cultural centre",
+      "icon": "🎭",
+      "blurb": "A Pinochet-era building reclaimed for culture.",
+      "at": [
+        -33.438,
+        -70.64
+      ]
+    },
+    "COM": {
+      "name": "Completo",
+      "icon": "🌭",
+      "blurb": "A hot dog buried under avocado.",
+      "at": [
+        -33.438,
+        -70.65
+      ]
+    },
+    "TAL": {
+      "name": "Terminal Alameda",
+      "icon": "🚌",
+      "blurb": "Coaches to the coast and the valleys.",
+      "at": [
+        -33.454,
+        -70.682
+      ]
+    },
     "SCR": {
       "name": "Cerro San Cristóbal",
       "icon": "⛪",
@@ -164,6 +209,15 @@
         -70.634
       ]
     },
+    "ZOO": {
+      "name": "Santiago Zoo",
+      "icon": "🦁",
+      "blurb": "On the slopes of San Cristóbal.",
+      "at": [
+        -33.427,
+        -70.635
+      ]
+    },
     "COS": {
       "name": "Gran Torre Costanera Sky",
       "icon": "🏙️",
@@ -207,6 +261,24 @@
       "at": [
         -33.447,
         -70.622
+      ]
+    },
+    "SKY": {
+      "name": "Sky Costanera at sunset",
+      "icon": "🌇",
+      "blurb": "The view from South America's tallest tower.",
+      "at": [
+        -33.417,
+        -70.606
+      ]
+    },
+    "PRS": {
+      "name": "Parque de las Esculturas",
+      "icon": "🗿",
+      "blurb": "Sculptures by the river.",
+      "at": [
+        -33.42,
+        -70.61
       ]
     },
     "MAI": {
@@ -398,6 +470,15 @@
         -70.7858
       ]
     },
+    "ALG": {
+      "name": "Algarrobo beaches",
+      "icon": "🏖️",
+      "blurb": "A beach town on the central coast.",
+      "at": [
+        -33.36,
+        -71.67
+      ]
+    },
     "COO": {
       "name": "Colo-Colo match",
       "icon": "⚽",
@@ -407,25 +488,70 @@
         -70.606
       ]
     },
-    "$MET": {
-      "name": "Santiago Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
-    },
-    "$BUS": {
-      "name": "Turbus to the coast",
-      "icon": "🚌",
-      "blurb": "Coach."
-    },
     "$TEL": {
       "name": "Teleférico",
       "icon": "🚡",
       "blurb": "Cable car."
     },
+    "$L1": {
+      "name": "Metro line 1",
+      "icon": "🚇",
+      "blurb": "Under the Alameda and Providencia."
+    },
+    "$L5": {
+      "name": "Metro line 5",
+      "icon": "🚇",
+      "blurb": "From Plaza de Armas to Baquedano."
+    },
     "$BIK": {
-      "name": "Bike",
+      "name": "Bike along the Mapocho",
       "icon": "🚲",
-      "blurb": "Bike."
+      "blurb": "The riverside cycle path."
+    },
+    "$AIR": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "From the airport to Los Héroes."
+    },
+    "$MAI": {
+      "name": "Metro to the Maipo wineries",
+      "icon": "🚇",
+      "blurb": "Line 4 south to Puente Alto."
+    },
+    "$CDM": {
+      "name": "Bus up the Cajón del Maipo",
+      "icon": "🚌",
+      "blurb": "Into the Andes canyon."
+    },
+    "$SKI": {
+      "name": "Ski bus to the Andes",
+      "icon": "🚌",
+      "blurb": "Up the switchbacks to the slopes."
+    },
+    "$ISN": {
+      "name": "Bus to Isla Negra",
+      "icon": "🚌",
+      "blurb": "Down to Neruda's house by the sea."
+    },
+    "$CAS": {
+      "name": "Bus to Casablanca",
+      "icon": "🚌",
+      "blurb": "To the cool-climate wineries."
+    },
+    "$COL": {
+      "name": "Bus to Santa Cruz",
+      "icon": "🚌",
+      "blurb": "South to Colchagua."
+    },
+    "$POR": {
+      "name": "Bus to Portillo",
+      "icon": "🚌",
+      "blurb": "Up the pass to the Argentine border."
+    },
+    "$VAP": {
+      "name": "Bus to Valparaíso",
+      "icon": "🚌",
+      "blurb": "To the port by the old road through Limache."
     }
   }
 }

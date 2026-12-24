@@ -83,6 +83,15 @@
         12.334
       ]
     },
+    "PGR": {
+      "name": "Palazzo Grassi",
+      "icon": "🖼️",
+      "blurb": "Contemporary art in a Grand Canal palace.",
+      "at": [
+        45.433,
+        12.327
+      ]
+    },
     "RIA": {
       "name": "Rialto Bridge",
       "icon": "🌉",
@@ -135,6 +144,15 @@
       "at": [
         45.4382,
         12.3362
+      ]
+    },
+    "CPE": {
+      "name": "Ca' Pesaro",
+      "icon": "🎨",
+      "blurb": "Modern art and an oriental museum.",
+      "at": [
+        45.441,
+        12.331
       ]
     },
     "ACC": {
@@ -245,6 +263,15 @@
         12.34
       ]
     },
+    "ORM": {
+      "name": "Fondamenta degli Ormesini",
+      "icon": "🍷",
+      "blurb": "Evening spritz along a quiet canal.",
+      "at": [
+        45.446,
+        12.326
+      ]
+    },
     "ARS": {
       "name": "The Arsenale",
       "icon": "⚓",
@@ -299,6 +326,15 @@
         12.365
       ]
     },
+    "QUE": {
+      "name": "Querini Stampalia",
+      "icon": "🏛️",
+      "blurb": "A patrician home with a Carlo Scarpa garden.",
+      "at": [
+        45.437,
+        12.341
+      ]
+    },
     "SGM": {
       "name": "San Giorgio Maggiore bell tower",
       "icon": "🗼",
@@ -324,6 +360,15 @@
       "at": [
         45.426,
         12.325
+      ]
+    },
+    "TOC": {
+      "name": "Casa dei Tre Oci",
+      "icon": "📷",
+      "blurb": "Photography in a Gothic-revival house.",
+      "at": [
+        45.428,
+        12.333
       ]
     },
     "GON": {
@@ -488,25 +533,139 @@
         12.3519
       ]
     },
-    "$VAP": {
-      "name": "Vaporetto",
-      "icon": "🛥️",
-      "blurb": "Water bus."
+    "TRV": {
+      "name": "Treviso",
+      "icon": "🏘️",
+      "blurb": "Canals and tiramisù on the mainland.",
+      "at": [
+        45.666,
+        12.243
+      ]
+    },
+    "VIC": {
+      "name": "Vicenza and Palladio's villas",
+      "icon": "🏛️",
+      "blurb": "The architect's city and La Rotonda.",
+      "at": [
+        45.548,
+        11.548
+      ]
+    },
+    "GAR": {
+      "name": "Lake Garda",
+      "icon": "⛵",
+      "blurb": "Sirmione's castle on Italy's largest lake.",
+      "at": [
+        45.6,
+        10.65
+      ]
+    },
+    "BOL": {
+      "name": "Bologna",
+      "icon": "🍝",
+      "blurb": "Towers, arcades and tortellini.",
+      "at": [
+        44.494,
+        11.343
+      ]
+    },
+    "GRD": {
+      "name": "Aquileia and Grado",
+      "icon": "🏖️",
+      "blurb": "Roman mosaics and a lagoon fishing town.",
+      "at": [
+        45.68,
+        13.38
+      ]
+    },
+    "ASO": {
+      "name": "Asolo and Bassano",
+      "icon": "🌉",
+      "blurb": "A hill town and the Alpini bridge.",
+      "at": [
+        45.8,
+        11.91
+      ]
+    },
+    "$V1": {
+      "name": "Vaporetto line 1",
+      "icon": "⛴️",
+      "blurb": "Slowly down the Grand Canal to the Lido."
+    },
+    "$V2": {
+      "name": "Vaporetto line 2",
+      "icon": "⛴️",
+      "blurb": "The fast Grand Canal line round to San Giorgio."
+    },
+    "$V4": {
+      "name": "Vaporetto 4.1",
+      "icon": "⛴️",
+      "blurb": "Round the outside of the city."
+    },
+    "$V12": {
+      "name": "Vaporetto 12",
+      "icon": "⛴️",
+      "blurb": "Across the northern lagoon."
+    },
+    "$V20": {
+      "name": "Vaporetto 20",
+      "icon": "⛴️",
+      "blurb": "To the Armenian island."
+    },
+    "$LDB": {
+      "name": "Bus and boat to Pellestrina",
+      "icon": "🚌",
+      "blurb": "Down the Lido's long sandbar."
     },
     "$ALI": {
-      "name": "Alilaguna water bus",
-      "icon": "🛥️",
-      "blurb": "Airport boat."
-    },
-    "$WTX": {
-      "name": "Water taxi",
+      "name": "Alilaguna from the airport",
       "icon": "🚤",
-      "blurb": "Water taxi."
+      "blurb": "Across the lagoon from Marco Polo."
     },
-    "$FRE": {
-      "name": "Frecciarossa from Santa Lucia",
+    "$BUS": {
+      "name": "Bus to the airport",
+      "icon": "🚌",
+      "blurb": "From Piazzale Roma."
+    },
+    "$TPV": {
+      "name": "Train to Padua and Vicenza",
+      "icon": "🚆",
+      "blurb": "West from Santa Lucia."
+    },
+    "$TVR": {
+      "name": "Train to Verona and Garda",
       "icon": "🚄",
-      "blurb": "Train."
+      "blurb": "On to Verona and Peschiera."
+    },
+    "$TBO": {
+      "name": "Train to Bologna",
+      "icon": "🚄",
+      "blurb": "South across the Po."
+    },
+    "$TTR": {
+      "name": "Train north to Treviso",
+      "icon": "🚆",
+      "blurb": "Towards the Prosecco hills."
+    },
+    "$ASB": {
+      "name": "Bus to Asolo and Bassano",
+      "icon": "🚌",
+      "blurb": "Into the foothills."
+    },
+    "$DOL": {
+      "name": "Bus to the Dolomites",
+      "icon": "🚌",
+      "blurb": "From Piazzale Roma to Cortina."
+    },
+    "$BRE": {
+      "name": "Burchiello boat up the Brenta",
+      "icon": "🛥️",
+      "blurb": "Past the villas to Padua."
+    },
+    "$GRD": {
+      "name": "Train to Aquileia and Grado",
+      "icon": "🚆",
+      "blurb": "East along the lagoon coast."
     }
   }
 }

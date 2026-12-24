@@ -119,6 +119,105 @@
         115.87
       ]
     },
+    "STM": {
+      "name": "St Mary's Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral of old and new halves.",
+      "at": [
+        -31.957,
+        115.865
+      ]
+    },
+    "HAY": {
+      "name": "Hay Street Mall",
+      "icon": "🛍️",
+      "blurb": "The pedestrian shopping street.",
+      "at": [
+        -31.954,
+        115.858
+      ]
+    },
+    "YAG": {
+      "name": "Yagan Square",
+      "icon": "🌿",
+      "blurb": "A square of Noongar art and food stalls.",
+      "at": [
+        -31.95,
+        115.857
+      ]
+    },
+    "GHG": {
+      "name": "Government House gardens",
+      "icon": "🌹",
+      "blurb": "Rose gardens open to the public.",
+      "at": [
+        -31.958,
+        115.862
+      ]
+    },
+    "MAT": {
+      "name": "Matagarup Bridge",
+      "icon": "🌉",
+      "blurb": "A footbridge with a zip line.",
+      "at": [
+        -31.954,
+        115.88
+      ]
+    },
+    "LEE": {
+      "name": "Leederville cafés",
+      "icon": "☕",
+      "blurb": "Cafés and an old cinema.",
+      "at": [
+        -31.935,
+        115.84
+      ]
+    },
+    "SUB": {
+      "name": "Subiaco markets",
+      "icon": "🧺",
+      "blurb": "Weekend markets and terraces.",
+      "at": [
+        -31.947,
+        115.825
+      ]
+    },
+    "HEI": {
+      "name": "Heirisson Island kangaroos",
+      "icon": "🦘",
+      "blurb": "Kangaroos on an island in the river.",
+      "at": [
+        -31.965,
+        115.882
+      ]
+    },
+    "DNA": {
+      "name": "DNA Tower, Kings Park",
+      "icon": "🗼",
+      "blurb": "A spiral staircase tower in the bush.",
+      "at": [
+        -31.962,
+        115.835
+      ]
+    },
+    "CHI": {
+      "name": "Perth Chinatown",
+      "icon": "🏮",
+      "blurb": "Dumplings in Northbridge.",
+      "at": [
+        -31.947,
+        115.858
+      ]
+    },
+    "PST": {
+      "name": "Perth station",
+      "icon": "🚉",
+      "blurb": "The main station for the suburban lines.",
+      "at": [
+        -31.951,
+        115.86
+      ]
+    },
     "COT": {
       "name": "Cottesloe Beach",
       "icon": "🏖️",
@@ -171,6 +270,24 @@
       "at": [
         -31.877,
         115.752
+      ]
+    },
+    "AQW": {
+      "name": "AQWA aquarium",
+      "icon": "🦈",
+      "blurb": "A shark tunnel by Hillarys.",
+      "at": [
+        -31.826,
+        115.737
+      ]
+    },
+    "MUL": {
+      "name": "Mullaloo beach",
+      "icon": "🏖️",
+      "blurb": "A quiet northern beach.",
+      "at": [
+        -31.78,
+        115.73
       ]
     },
     "FRE": {
@@ -234,6 +351,42 @@
       "at": [
         -32.0585,
         115.746
+      ]
+    },
+    "MAR": {
+      "name": "WA Maritime Museum",
+      "icon": "⛵",
+      "blurb": "The America's Cup yacht and a submarine.",
+      "at": [
+        -32.055,
+        115.74
+      ]
+    },
+    "BAT": {
+      "name": "Bathers Beach",
+      "icon": "🍹",
+      "blurb": "Sunset drinks by the old whaling tunnel.",
+      "at": [
+        -32.057,
+        115.744
+      ]
+    },
+    "ESP": {
+      "name": "Esplanade Park",
+      "icon": "🎡",
+      "blurb": "The big wheel and the fishing boat harbour.",
+      "at": [
+        -32.058,
+        115.746
+      ]
+    },
+    "FAC": {
+      "name": "Fremantle Arts Centre",
+      "icon": "🎨",
+      "blurb": "An old asylum turned gallery.",
+      "at": [
+        -32.045,
+        115.754
       ]
     },
     "ROT": {
@@ -315,6 +468,24 @@
       "at": [
         -31.88,
         116.08
+      ]
+    },
+    "GUI": {
+      "name": "Guildford antiques",
+      "icon": "🪑",
+      "blurb": "A historic town of antique shops.",
+      "at": [
+        -31.9,
+        115.97
+      ]
+    },
+    "FER": {
+      "name": "Feral Brewing",
+      "icon": "🍺",
+      "blurb": "A craft brewery among the vines.",
+      "at": [
+        -31.8,
+        116
       ]
     },
     "PIN": {
@@ -443,10 +614,86 @@
         115.9669
       ]
     },
-    "$TRA": {
-      "name": "Transperth train",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "CLS": {
+      "name": "Cervantes lobster shack",
+      "icon": "🦞",
+      "blurb": "Rock lobster straight off the boats.",
+      "at": [
+        -30.497,
+        115.067
+      ]
+    },
+    "YLG": {
+      "name": "Yanchep Lagoon",
+      "icon": "🏖️",
+      "blurb": "A sheltered reef lagoon at the end of the line.",
+      "at": [
+        -31.548,
+        115.632
+      ]
+    },
+    "KSW": {
+      "name": "Kalbarri Skywalk",
+      "icon": "🌄",
+      "blurb": "Walkways over the Murchison gorge.",
+      "at": [
+        -27.7,
+        114.344
+      ]
+    },
+    "RFS": {
+      "name": "Rockingham foreshore",
+      "icon": "🏖️",
+      "blurb": "A calm beach on the sound.",
+      "at": [
+        -32.276,
+        115.731
+      ]
+    },
+    "MDS": {
+      "name": "Mandurah station",
+      "icon": "🚉",
+      "blurb": "The end of the southern line.",
+      "at": [
+        -32.523,
+        115.759
+      ]
+    },
+    "BFS": {
+      "name": "Busselton foreshore",
+      "icon": "🏖️",
+      "blurb": "A grassy waterfront by the jetty.",
+      "at": [
+        -33.645,
+        115.346
+      ]
+    },
+    "MRT": {
+      "name": "Margaret River town",
+      "icon": "🍷",
+      "blurb": "The main street of wine and surf shops.",
+      "at": [
+        -33.955,
+        115.075
+      ]
+    },
+    "YRK": {
+      "name": "York",
+      "icon": "🏘️",
+      "blurb": "An old Avon Valley town on the way to Wave Rock.",
+      "at": [
+        -31.888,
+        116.768
+      ]
+    },
+    "EXM": {
+      "name": "Exmouth town",
+      "icon": "🐢",
+      "blurb": "The base for the reef.",
+      "at": [
+        -21.93,
+        114.123
+      ]
     },
     "$FER": {
       "name": "Rottnest ferry",
@@ -458,10 +705,50 @@
       "icon": "🚌",
       "blurb": "Free buses."
     },
+    "$FRL": {
+      "name": "Fremantle line",
+      "icon": "🚆",
+      "blurb": "West past Cottesloe."
+    },
+    "$AVB": {
+      "name": "Bus to the Wheatbelt",
+      "icon": "🚌",
+      "blurb": "East through the Avon Valley."
+    },
+    "$PEN": {
+      "name": "Ferry to Penguin Island",
+      "icon": "⛴️",
+      "blurb": "Across from Rockingham."
+    },
+    "$AIR": {
+      "name": "Airport line",
+      "icon": "🚆",
+      "blurb": "The train to the airport."
+    },
+    "$MAL": {
+      "name": "Mandurah line",
+      "icon": "🚆",
+      "blurb": "South down the freeway."
+    },
+    "$JOO": {
+      "name": "Yanchep line",
+      "icon": "🚆",
+      "blurb": "North up the freeway."
+    },
+    "$SWB": {
+      "name": "South West coach",
+      "icon": "🚌",
+      "blurb": "Down to Busselton and Margaret River."
+    },
+    "$NTH": {
+      "name": "Coach up the coast",
+      "icon": "🚌",
+      "blurb": "North on the Indian Ocean Drive."
+    },
     "$FLT": {
-      "name": "Flight to Exmouth",
+      "name": "Domestic flight",
       "icon": "✈️",
-      "blurb": "Flights."
+      "blurb": "North to Kalbarri and Exmouth."
     }
   }
 }

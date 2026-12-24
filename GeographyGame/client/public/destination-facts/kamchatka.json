@@ -92,6 +92,42 @@
         158.4
       ]
     },
+    "VMU": {
+      "name": "Volcano Museum",
+      "icon": "🌋",
+      "blurb": "Kamchatka's volcanoes explained, on the bay.",
+      "at": [
+        53.02,
+        158.65
+      ]
+    },
+    "CTH": {
+      "name": "Holy Trinity Cathedral",
+      "icon": "⛪",
+      "blurb": "Golden domes on the city's hill.",
+      "at": [
+        53.03,
+        158.64
+      ]
+    },
+    "CRF": {
+      "name": "Craft market",
+      "icon": "🧣",
+      "blurb": "Koryak beadwork and fur crafts.",
+      "at": [
+        53.04,
+        158.64
+      ]
+    },
+    "HEL": {
+      "name": "Khalaktyrka helipad",
+      "icon": "🚁",
+      "blurb": "Where most helicopter tours lift off.",
+      "at": [
+        53.03,
+        158.7
+      ]
+    },
     "PAR": {
       "name": "Paratunka hot springs",
       "icon": "♨️",
@@ -144,6 +180,24 @@
       "at": [
         52.5,
         158.2
+      ]
+    },
+    "ZEL": {
+      "name": "Zelenovskie Ozerki pools",
+      "icon": "♨️",
+      "blurb": "Open-air thermal pools in the forest.",
+      "at": [
+        52.93,
+        158.21
+      ]
+    },
+    "VIL": {
+      "name": "Vilyuchinsky waterfall",
+      "icon": "💧",
+      "blurb": "A waterfall below a perfect cone.",
+      "at": [
+        52.55,
+        158.32
       ]
     },
     "NLV": {
@@ -243,6 +297,33 @@
       "at": [
         56.05,
         159.87
+      ]
+    },
+    "EHP": {
+      "name": "Esso hot pool",
+      "icon": "♨️",
+      "blurb": "The village's steaming public pool.",
+      "at": [
+        55.93,
+        158.7
+      ]
+    },
+    "BYS": {
+      "name": "Bystrinsky park hike",
+      "icon": "🥾",
+      "blurb": "Larch forest trails above Esso.",
+      "at": [
+        55.95,
+        158.7
+      ]
+    },
+    "BBR": {
+      "name": "Bears on the Bystraya",
+      "icon": "🐻",
+      "blurb": "Watching bears fish for salmon.",
+      "at": [
+        55.95,
+        158.75
       ]
     },
     "VLY": {
@@ -380,25 +461,99 @@
         157.7
       ]
     },
-    "$HEL": {
-      "name": "Mi-8 helicopter",
-      "icon": "🚁",
-      "blurb": "The only way to reach the geysers and the bears."
+    "KSU": {
+      "name": "Ksudach caldera",
+      "icon": "🌋",
+      "blurb": "Crater lakes in a volcano's collapsed heart.",
+      "at": [
+        51.83,
+        157.53
+      ]
+    },
+    "VLC": {
+      "name": "Climb Vilyuchinsky",
+      "icon": "🏔️",
+      "blurb": "A long day to the summit of the cone.",
+      "at": [
+        52.7,
+        158.28
+      ]
+    },
+    "OZN": {
+      "name": "Ozernovsky village",
+      "icon": "🐟",
+      "blurb": "A salmon-fishing village near Kurile Lake.",
+      "at": [
+        51.5,
+        156.517
+      ]
+    },
+    "VLT": {
+      "name": "Vilyuchinsk",
+      "icon": "⚓",
+      "blurb": "A naval town under Vilyuchinsky volcano.",
+      "at": [
+        52.931,
+        158.405
+      ]
+    },
+    "MGS": {
+      "name": "Mutnovsky geothermal plant",
+      "icon": "♨️",
+      "blurb": "Steam pipes on the plateau below the crater.",
+      "at": [
+        52.533,
+        158.2
+      ]
+    },
+    "KLC": {
+      "name": "Klyuchi",
+      "icon": "🌋",
+      "blurb": "A village at the foot of the Klyuchevskaya group.",
+      "at": [
+        56.317,
+        160.85
+      ]
+    },
+    "$PTB": {
+      "name": "Bus to Paratunka",
+      "icon": "🚌",
+      "blurb": "South-west to the hot spring villages."
     },
     "$KMZ": {
-      "name": "KAMAZ truck",
+      "name": "Kamaz truck to the volcanoes",
       "icon": "🚛",
-      "blurb": "Six-wheel-drive trucks up volcano tracks."
+      "blurb": "Up the rough road to Mutnovsky and Gorely."
+    },
+    "$AVB": {
+      "name": "6x6 to Avachinsky base camp",
+      "icon": "🚙",
+      "blurb": "Up the riverbed to the volcano's foot."
     },
     "$BUS": {
-      "name": "Bus to Esso",
+      "name": "Bus north to Esso",
       "icon": "🚌",
-      "blurb": "Ten hours up the one long road north."
+      "blurb": "Nine hours up the peninsula."
+    },
+    "$TLB": {
+      "name": "Truck to Tolbachik",
+      "icon": "🚛",
+      "blurb": "North to the lava fields and the giant."
     },
     "$BOT": {
-      "name": "Boat from Avacha Bay",
-      "icon": "🚤",
-      "blurb": "Boats out past the Three Brothers."
+      "name": "Boat trip from Avacha Bay",
+      "icon": "🛥️",
+      "blurb": "Out of the bay to the islands and Russkaya Bay."
+    },
+    "$HKL": {
+      "name": "Helicopter south",
+      "icon": "🚁",
+      "blurb": "To the bears of Kurile Lake."
+    },
+    "$HVG": {
+      "name": "Helicopter to the geysers",
+      "icon": "🚁",
+      "blurb": "Over the volcanoes to the Valley of Geysers."
     }
   }
 }

@@ -217,11 +217,19 @@ export function createSimulator({ buildDeck, days = 8, players = 4, games = 1000
   }
   
   /** Stats over `n` games (default: the simulator's games); the first n games are the same for any n. */
-  function stats(full, counts, n = games) {
+  // stopStalls ends the sample early once that many games have stalled: the deck is clearly too hard by then, and
+  // stalled games are by far the slowest to play. The stats then cover only the games played.
+  function stats(full, counts, n = games, { stopStalls = Infinity } = {}) {
     seed = startSeed; // every count vector sees the same games, so comparisons are fair
     const tiles = prepare(buildDeck(counts));
     const results = [];
-    for (let g = 0; g < n; g++) results.push(play(tiles, full));
+    let stalls = 0;
+    for (let g = 0; g < n && stalls < stopStalls; g++) {
+      const r = play(tiles, full);
+      if (r.result === 'stalled') stalls++;
+      results.push(r);
+    }
+    n = results.length;
     const won = results.filter((r) => r.result === 'won');
     // Stalled and dry games count as cap + 1 reshuffles, so they still widen the spread rather than vanish.
     const xs = results.filter((r) => r.result !== 'undealt').map((r) => (r.result === 'won' ? r.reshuffles : maxReshuffles + 1));

@@ -83,6 +83,33 @@
         132.4545
       ]
     },
+    "TES": {
+      "name": "A-bomb survivor testimony",
+      "icon": "🕊️",
+      "blurb": "Hear a hibakusha tell their story.",
+      "at": [
+        34.392,
+        132.452
+      ]
+    },
+    "HYP": {
+      "name": "Hypocenter marker",
+      "icon": "📍",
+      "blurb": "The spot above which the bomb exploded.",
+      "at": [
+        34.394,
+        132.457
+      ]
+    },
+    "RES": {
+      "name": "Peace Park Rest House",
+      "icon": "🏚️",
+      "blurb": "A building that survived near the hypocenter.",
+      "at": [
+        34.394,
+        132.454
+      ]
+    },
     "CAS": {
       "name": "Hiroshima Castle",
       "icon": "🏯",
@@ -200,6 +227,123 @@
         132.74
       ]
     },
+    "EKI": {
+      "name": "Ekimae Hiroba okonomiyaki",
+      "icon": "🥞",
+      "blurb": "Okonomiyaki stalls by the station.",
+      "at": [
+        34.397,
+        132.476
+      ]
+    },
+    "GOK": {
+      "name": "Hiroshima Gokoku Shrine",
+      "icon": "⛩️",
+      "blurb": "A shrine in the castle grounds.",
+      "at": [
+        34.402,
+        132.459
+      ]
+    },
+    "PAM": {
+      "name": "Prefectural Art Museum",
+      "icon": "🖼️",
+      "blurb": "Dalí and Japanese painting beside Shukkeien.",
+      "at": [
+        34.4,
+        132.467
+      ]
+    },
+    "SHN": {
+      "name": "Shintenchi bars",
+      "icon": "🍶",
+      "blurb": "Izakaya alleys behind Hondori.",
+      "at": [
+        34.392,
+        132.464
+      ]
+    },
+    "FUD": {
+      "name": "Fudōin temple",
+      "icon": "🛕",
+      "blurb": "A temple that survived the bomb.",
+      "at": [
+        34.425,
+        132.473
+      ]
+    },
+    "CMU": {
+      "name": "Children's Museum",
+      "icon": "🧪",
+      "blurb": "Science and a planetarium for families.",
+      "at": [
+        34.397,
+        132.453
+      ]
+    },
+    "UJI": {
+      "name": "Ujina port",
+      "icon": "⛴️",
+      "blurb": "The harbour for the Inland Sea islands.",
+      "at": [
+        34.35,
+        132.47
+      ]
+    },
+    "KAG": {
+      "name": "Kagura night performance",
+      "icon": "👹",
+      "blurb": "Masked dance dramas with demons and drums.",
+      "at": [
+        34.395,
+        132.46
+      ]
+    },
+    "BOJ": {
+      "name": "Former Bank of Japan",
+      "icon": "🏦",
+      "blurb": "A bank that reopened two days after the bomb.",
+      "at": [
+        34.393,
+        132.459
+      ]
+    },
+    "OYB": {
+      "name": "Oyster boat restaurants",
+      "icon": "🦪",
+      "blurb": "Oysters on boats moored in the river.",
+      "at": [
+        34.39,
+        132.47
+      ]
+    },
+    "ASA": {
+      "name": "Asa Zoo",
+      "icon": "🦁",
+      "blurb": "A hillside zoo north of the city.",
+      "at": [
+        34.5,
+        132.53
+      ]
+    },
+    "MAN": {
+      "name": "Hiroshima City Manga Library",
+      "icon": "📚",
+      "blurb": "Comics in Hijiyama Park.",
+      "at": [
+        34.385,
+        132.475
+      ]
+    },
+    "HST": {
+      "name": "ekie food hall at Hiroshima Station",
+      "icon": "🍱",
+      "blurb": "Oysters, lemons and bento under the station.",
+      "at": [
+        34.397,
+        132.475
+      ]
+    },
     "TOR": {
       "name": "Itsukushima floating torii",
       "icon": "⛩️",
@@ -297,6 +441,69 @@
       "at": [
         34.2935,
         132.315
+      ]
+    },
+    "OMS": {
+      "name": "Omotesandō shopping street",
+      "icon": "🛍️",
+      "blurb": "Snacks and souvenirs on the way to the shrine.",
+      "at": [
+        34.298,
+        132.322
+      ]
+    },
+    "MJP": {
+      "name": "Momijidani Park",
+      "icon": "🍁",
+      "blurb": "Maple valley at the foot of Misen.",
+      "at": [
+        34.293,
+        132.322
+      ]
+    },
+    "TAH": {
+      "name": "Five-storey pagoda",
+      "icon": "🏯",
+      "blurb": "A red pagoda on the hill above the shrine.",
+      "at": [
+        34.295,
+        132.318
+      ]
+    },
+    "MHM": {
+      "name": "History and Folklore Museum",
+      "icon": "🏛️",
+      "blurb": "A merchant's house of island life.",
+      "at": [
+        34.295,
+        132.317
+      ]
+    },
+    "OMT": {
+      "name": "Ōmoto Park beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach and campsite on the island.",
+      "at": [
+        34.29,
+        132.3
+      ]
+    },
+    "SHA": {
+      "name": "Giant rice scoop",
+      "icon": "🥄",
+      "blurb": "The island's famous shamoji, and a shop of them.",
+      "at": [
+        34.298,
+        132.321
+      ]
+    },
+    "ANA": {
+      "name": "Anago-meshi lunch",
+      "icon": "🍱",
+      "blurb": "Grilled conger eel on rice.",
+      "at": [
+        34.31,
+        132.3
       ]
     },
     "KUR": {
@@ -443,10 +650,41 @@
         132.9194
       ]
     },
-    "$TRM": {
-      "name": "Hiroden streetcar",
-      "icon": "🚋",
-      "blurb": "Streetcars."
+    "SAI": {
+      "name": "Saijō sake breweries",
+      "icon": "🍶",
+      "blurb": "A street of brewery chimneys and tastings.",
+      "at": [
+        34.43,
+        132.74
+      ]
+    },
+    "TDJ": {
+      "name": "Tadanoumi port",
+      "icon": "⛴️",
+      "blurb": "The ferry port for Rabbit Island.",
+      "at": [
+        34.322,
+        132.988
+      ]
+    },
+    "SNC": {
+      "name": "Setoda town",
+      "icon": "🍋",
+      "blurb": "Lemon groves and the Kōsanji temple town on Ikuchijima.",
+      "at": [
+        34.305,
+        133.088
+      ]
+    },
+    "MYJ": {
+      "name": "Miyanoura port, Naoshima",
+      "icon": "🎃",
+      "blurb": "The ferry port with the red pumpkin.",
+      "at": [
+        34.46,
+        133.996
+      ]
     },
     "$FER": {
       "name": "Miyajima ferry",
@@ -458,15 +696,70 @@
       "icon": "🚡",
       "blurb": "Ropeway up Misen."
     },
-    "$SHI": {
-      "name": "Shinkansen",
-      "icon": "🚄",
-      "blurb": "Bullet trains."
-    },
     "$CRU": {
       "name": "Aqua Net river cruise",
       "icon": "🛥️",
       "blurb": "River boats."
+    },
+    "$TRM": {
+      "name": "Hiroden streetcar",
+      "icon": "🚋",
+      "blurb": "The city trams, some of which survived the bomb."
+    },
+    "$T2": {
+      "name": "Streetcar line 2 to Miyajima",
+      "icon": "🚋",
+      "blurb": "All the way out to the ferry pier."
+    },
+    "$SNY": {
+      "name": "JR Sanyo line west",
+      "icon": "🚆",
+      "blurb": "West to Miyajimaguchi and Iwakuni."
+    },
+    "$SPJ": {
+      "name": "Superjet to Matsuyama",
+      "icon": "🚤",
+      "blurb": "Across the Inland Sea."
+    },
+    "$ARP": {
+      "name": "Airport limousine",
+      "icon": "🚌",
+      "blurb": "To Hiroshima Airport."
+    },
+    "$KAB": {
+      "name": "JR Kabe line",
+      "icon": "🚆",
+      "blurb": "North up the Ōta valley."
+    },
+    "$UJB": {
+      "name": "Streetcar to Ujina port",
+      "icon": "🚋",
+      "blurb": "South to the ferry piers."
+    },
+    "$SKS": {
+      "name": "Sanyo Shinkansen",
+      "icon": "🚄",
+      "blurb": "East to Okayama and Himeji."
+    },
+    "$KRL": {
+      "name": "JR Kure line",
+      "icon": "🚆",
+      "blurb": "Along the Seto Inland Sea coast."
+    },
+    "$SNE": {
+      "name": "JR Sanyo line east",
+      "icon": "🚆",
+      "blurb": "East past Mazda to the sake town."
+    },
+    "$IZB": {
+      "name": "Highway bus to Izumo",
+      "icon": "🚌",
+      "blurb": "From the Bus Center over the mountains."
+    },
+    "$SDB": {
+      "name": "Bus to Sandankyō",
+      "icon": "🚌",
+      "blurb": "From the Bus Center into the gorge country."
     }
   }
 }

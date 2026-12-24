@@ -191,6 +191,15 @@
         129.036
       ]
     },
+    "BUS2": {
+      "name": "Busan Tower lookout bar",
+      "icon": "🍸",
+      "blurb": "Night views over the port.",
+      "at": [
+        35.101,
+        129.032
+      ]
+    },
     "TAE": {
       "name": "Taejongdae",
       "icon": "🪨",
@@ -362,6 +371,24 @@
         129.136
       ]
     },
+    "JAN": {
+      "name": "Jangsan hike",
+      "icon": "🥾",
+      "blurb": "The mountain behind Haeundae.",
+      "at": [
+        35.19,
+        129.18
+      ]
+    },
+    "SUY": {
+      "name": "Suyeong river boardwalk",
+      "icon": "🌉",
+      "blurb": "An evening walk under the bridges.",
+      "at": [
+        35.17,
+        129.12
+      ]
+    },
     "DWA": {
       "name": "Dwaeji gukbap pork soup",
       "icon": "🍲",
@@ -396,6 +423,15 @@
       "at": [
         35.091,
         129.04
+      ]
+    },
+    "GOM": {
+      "name": "Grilled eel at Jagalchi",
+      "icon": "🐟",
+      "blurb": "Busan's famous jangeo.",
+      "at": [
+        35.097,
+        129.03
       ]
     },
     "GYE": {
@@ -461,30 +497,101 @@
         128.9382
       ]
     },
-    "$MET": {
-      "name": "Busan Metro",
+    "ULS": {
+      "name": "Ulsan whale museum and Ganjeolgot",
+      "icon": "🐋",
+      "blurb": "The first sunrise on the mainland.",
+      "at": [
+        35.36,
+        129.36
+      ]
+    },
+    "HAP": {
+      "name": "Haeinsa and the Tripitaka",
+      "icon": "📜",
+      "blurb": "80,000 woodblocks in a mountain temple.",
+      "at": [
+        35.8,
+        128.1
+      ]
+    },
+    "NAM": {
+      "name": "Namhae German village",
+      "icon": "🏘️",
+      "blurb": "Terraced rice fields over the sea.",
+      "at": [
+        34.79,
+        127.92
+      ]
+    },
+    "DAE": {
+      "name": "Daegu",
+      "icon": "🍎",
+      "blurb": "Markets and the Kim Kwang-seok street.",
+      "at": [
+        35.87,
+        128.6
+      ]
+    },
+    "$L1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Busan's metro."
+      "blurb": "From Dadaepo through Nampo and Seomyeon to Beomeosa."
+    },
+    "$L2": {
+      "name": "Metro line 2",
+      "icon": "🚇",
+      "blurb": "Seomyeon along the coast to Haeundae."
+    },
+    "$L3": {
+      "name": "Metro line 3",
+      "icon": "🚇",
+      "blurb": "The northern line."
     },
     "$BHT": {
-      "name": "Haeundae Beach Train",
+      "name": "Haeundae Blueline Park",
       "icon": "🚃",
-      "blurb": "A coastal train along the old rail line."
+      "blurb": "Sky capsules along the old rail line."
+    },
+    "$CBL": {
+      "name": "Songdo cable car and bus",
+      "icon": "🚡",
+      "blurb": "Over the bay to Songdo."
+    },
+    "$YDB": {
+      "name": "Bus to Yeongdo",
+      "icon": "🚌",
+      "blurb": "Over the bridge to the island."
+    },
+    "$BSB": {
+      "name": "Bus 1003 to the east coast",
+      "icon": "🚌",
+      "blurb": "Up the coast to the sea temple."
+    },
+    "$DGL": {
+      "name": "Donghae line",
+      "icon": "🚆",
+      "blurb": "North to Ulsan and Gyeongju."
     },
     "$KTX": {
-      "name": "KTX",
+      "name": "KTX north",
       "icon": "🚄",
-      "blurb": "High-speed trains to Seoul."
+      "blurb": "Up the Gyeongbu line."
     },
     "$FER": {
-      "name": "Ferry to Japan",
-      "icon": "⛴️",
-      "blurb": "Ferries to Japan."
+      "name": "Ferry to Tsushima",
+      "icon": "🛳️",
+      "blurb": "Across the strait to Japan."
     },
-    "$BUS": {
-      "name": "Intercity bus from Seobu terminal",
+    "$WST": {
+      "name": "Intercity bus west",
       "icon": "🚌",
-      "blurb": "Intercity buses from Seobu terminal in Sasang run along the south coast to Geoje, Tongyeong and Jinhae."
+      "blurb": "Along the south coast."
+    },
+    "$AIR": {
+      "name": "Light rail to Gimhae",
+      "icon": "🚈",
+      "blurb": "To the airport."
     }
   }
 }

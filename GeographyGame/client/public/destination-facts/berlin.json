@@ -29,6 +29,15 @@
         13.3787
       ]
     },
+    "UDL": {
+      "name": "Unter den Linden",
+      "icon": "🌳",
+      "blurb": "The grand boulevard to the Brandenburg Gate.",
+      "at": [
+        52.517,
+        13.389
+      ]
+    },
     "TIE": {
       "name": "Tiergarten",
       "icon": "🌳",
@@ -45,6 +54,24 @@
       "at": [
         52.5145,
         13.3501
+      ]
+    },
+    "SWM": {
+      "name": "Soviet War Memorial",
+      "icon": "🎖️",
+      "blurb": "A 1945 memorial flanked by tanks.",
+      "at": [
+        52.516,
+        13.372
+      ]
+    },
+    "BAU": {
+      "name": "Bauhaus Archive",
+      "icon": "📐",
+      "blurb": "The museum of the design school.",
+      "at": [
+        52.506,
+        13.357
       ]
     },
     "GEM": {
@@ -72,6 +99,15 @@
       "at": [
         52.5096,
         13.376
+      ]
+    },
+    "NNG": {
+      "name": "Neue Nationalgalerie",
+      "icon": "🖼️",
+      "blurb": "Mies van der Rohe's glass temple of art.",
+      "at": [
+        52.507,
+        13.367
       ]
     },
     "HBF": {
@@ -137,6 +173,24 @@
         13.4029
       ]
     },
+    "PER": {
+      "name": "Pergamon Museum",
+      "icon": "🏛️",
+      "blurb": "The Ishtar Gate and ancient wonders.",
+      "at": [
+        52.521,
+        13.397
+      ]
+    },
+    "HUM": {
+      "name": "Humboldt Forum",
+      "icon": "🏰",
+      "blurb": "World cultures in the rebuilt palace.",
+      "at": [
+        52.517,
+        13.402
+      ]
+    },
     "FTV": {
       "name": "Fernsehturm (TV Tower)",
       "icon": "🗼",
@@ -155,6 +209,24 @@
         13.4132
       ]
     },
+    "NIK": {
+      "name": "Nikolaiviertel",
+      "icon": "⛪",
+      "blurb": "The rebuilt medieval heart of Berlin.",
+      "at": [
+        52.517,
+        13.408
+      ]
+    },
+    "RTH": {
+      "name": "Red Town Hall",
+      "icon": "🏛️",
+      "blurb": "Berlin's brick city hall.",
+      "at": [
+        52.519,
+        13.409
+      ]
+    },
     "GEN": {
       "name": "Gendarmenmarkt",
       "icon": "🎶",
@@ -171,6 +243,24 @@
       "at": [
         52.5199,
         13.387
+      ]
+    },
+    "BEB": {
+      "name": "Bebelplatz",
+      "icon": "📚",
+      "blurb": "The square of the 1933 book burning.",
+      "at": [
+        52.516,
+        13.394
+      ]
+    },
+    "DUS": {
+      "name": "Dussmann bookstore",
+      "icon": "📖",
+      "blurb": "A culture department store open late.",
+      "at": [
+        52.518,
+        13.389
       ]
     },
     "CHK": {
@@ -227,6 +317,33 @@
         13.4316
       ]
     },
+    "BGS": {
+      "name": "Bergmannstraße",
+      "icon": "🛍️",
+      "blurb": "Cafés and shops in old Kreuzberg.",
+      "at": [
+        52.489,
+        13.39
+      ]
+    },
+    "VPK": {
+      "name": "Viktoriapark",
+      "icon": "⛲",
+      "blurb": "A waterfall and the hill that named Kreuzberg.",
+      "at": [
+        52.488,
+        13.381
+      ]
+    },
+    "MDO": {
+      "name": "Döner at Mustafa's",
+      "icon": "🥙",
+      "blurb": "The queue for a famous vegetable kebab.",
+      "at": [
+        52.489,
+        13.388
+      ]
+    },
     "TEM": {
       "name": "Tempelhofer Feld (former airport)",
       "icon": "🛫",
@@ -243,6 +360,24 @@
       "at": [
         52.4811,
         13.435
+      ]
+    },
+    "KLU": {
+      "name": "Klunkerkranich",
+      "icon": "🍹",
+      "blurb": "A rooftop garden bar on a car park.",
+      "at": [
+        52.481,
+        13.431
+      ]
+    },
+    "KRP": {
+      "name": "Körnerpark",
+      "icon": "🌷",
+      "blurb": "A sunken garden in a former gravel pit.",
+      "at": [
+        52.47,
+        13.437
       ]
     },
     "ESG": {
@@ -263,6 +398,33 @@
         13.469
       ]
     },
+    "RAW": {
+      "name": "RAW-Gelände",
+      "icon": "🎨",
+      "blurb": "Clubs and climbing in an old rail yard.",
+      "at": [
+        52.507,
+        13.454
+      ]
+    },
+    "BOX": {
+      "name": "Boxhagener Platz market",
+      "icon": "🧺",
+      "blurb": "A weekend flea and farmers' market.",
+      "at": [
+        52.51,
+        13.459
+      ]
+    },
+    "KMA": {
+      "name": "Karl-Marx-Allee",
+      "icon": "🏢",
+      "blurb": "Stalin-era wedding-cake apartment blocks.",
+      "at": [
+        52.517,
+        13.437
+      ]
+    },
     "STA": {
       "name": "Stasi Museum",
       "icon": "🕵️",
@@ -270,6 +432,15 @@
       "at": [
         52.5145,
         13.487
+      ]
+    },
+    "HSH": {
+      "name": "Hohenschönhausen Memorial",
+      "icon": "🔒",
+      "blurb": "The Stasi prison, toured by former inmates.",
+      "at": [
+        52.541,
+        13.501
       ]
     },
     "GDW": {
@@ -326,6 +497,15 @@
         13.418
       ]
     },
+    "KBR": {
+      "name": "Kulturbrauerei",
+      "icon": "🍺",
+      "blurb": "A brewery turned culture centre.",
+      "at": [
+        52.539,
+        13.413
+      ]
+    },
     "HAK": {
       "name": "Hackesche Höfe",
       "icon": "🏛️",
@@ -360,6 +540,24 @@
       "at": [
         52.5079,
         13.3377
+      ]
+    },
+    "KWG": {
+      "name": "Kaiser Wilhelm Memorial Church",
+      "icon": "⛪",
+      "blurb": "A bombed spire kept as a reminder.",
+      "at": [
+        52.505,
+        13.335
+      ]
+    },
+    "BIK": {
+      "name": "Bikini Berlin",
+      "icon": "🐒",
+      "blurb": "A concept mall overlooking the zoo's apes.",
+      "at": [
+        52.505,
+        13.337
       ]
     },
     "CHP": {
@@ -551,15 +749,110 @@
         13.885
       ]
     },
-    "$BU": {
-      "name": "Bus 100 sightseeing route",
+    "$100": {
+      "name": "Bus 100",
       "icon": "🚌",
-      "blurb": "A regular city bus route, often double-decker, running past the Reichstag, Brandenburg Gate and Alexanderplatz."
+      "blurb": "The double-decker past the sights."
     },
-    "$SP": {
-      "name": "Spree river cruise",
-      "icon": "🛥️",
-      "blurb": "Boats cruise the Spree past Museum Island, the government quarter and the Reichstag."
+    "$U2": {
+      "name": "U2",
+      "icon": "🚇",
+      "blurb": "From the Zoo under Potsdamer Platz to Prenzlauer Berg."
+    },
+    "$U5": {
+      "name": "U5",
+      "icon": "🚇",
+      "blurb": "Under Unter den Linden and Karl-Marx-Allee."
+    },
+    "$U6": {
+      "name": "U6",
+      "icon": "🚇",
+      "blurb": "South under Friedrichstraße to Tempelhof."
+    },
+    "$U1": {
+      "name": "U1",
+      "icon": "🚇",
+      "blurb": "The elevated line across Kreuzberg."
+    },
+    "$U8": {
+      "name": "U8",
+      "icon": "🚇",
+      "blurb": "North to south through Kottbusser Tor."
+    },
+    "$U7": {
+      "name": "U7",
+      "icon": "🚇",
+      "blurb": "The longest line, from Spandau to Neukölln."
+    },
+    "$SST": {
+      "name": "S-Bahn Stadtbahn",
+      "icon": "🚆",
+      "blurb": "The east-west viaduct across the centre."
+    },
+    "$RNG": {
+      "name": "Ringbahn",
+      "icon": "🚆",
+      "blurb": "The S-Bahn loop around the inner city."
+    },
+    "$S1": {
+      "name": "S1",
+      "icon": "🚆",
+      "blurb": "North to Oranienburg, south to Wannsee."
+    },
+    "$S7W": {
+      "name": "S7 to Potsdam",
+      "icon": "🚆",
+      "blurb": "West through Grunewald and Wannsee."
+    },
+    "$S7E": {
+      "name": "S7 to Marzahn",
+      "icon": "🚆",
+      "blurb": "East from Ostkreuz to Marzahn."
+    },
+    "$S3": {
+      "name": "S3 to Köpenick",
+      "icon": "🚆",
+      "blurb": "South-east along the Spree."
+    },
+    "$FEX": {
+      "name": "Airport Express",
+      "icon": "🚆",
+      "blurb": "Twenty minutes to Brandenburg Airport."
+    },
+    "$SPR": {
+      "name": "Spree river boat",
+      "icon": "⛴️",
+      "blurb": "Sightseeing boats through the centre."
+    },
+    "$ICL": {
+      "name": "ICE to Leipzig",
+      "icon": "🚄",
+      "blurb": "South via Lutherstadt Wittenberg."
+    },
+    "$ICH": {
+      "name": "ICE to Hamburg",
+      "icon": "🚄",
+      "blurb": "Under two hours to Hamburg."
+    },
+    "$ECD": {
+      "name": "EC to Dresden",
+      "icon": "🚄",
+      "blurb": "South along the Elbe to Dresden."
+    },
+    "$RE2": {
+      "name": "RE2 to the Spreewald",
+      "icon": "🚆",
+      "blurb": "Regional trains south-east."
+    },
+    "$RE7": {
+      "name": "RE7 to Dessau",
+      "icon": "🚆",
+      "blurb": "Via Beelitz towards Dessau and Wörlitz."
+    },
+    "$RE3": {
+      "name": "RE3 north",
+      "icon": "🚆",
+      "blurb": "North to Eberswalde for Chorin and beyond."
     }
   }
 }

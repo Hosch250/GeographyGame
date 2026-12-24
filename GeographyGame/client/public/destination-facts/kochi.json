@@ -128,6 +128,87 @@
         76.2425
       ]
     },
+    "VAS": {
+      "name": "Vasco House",
+      "icon": "🏠",
+      "blurb": "One of the oldest Portuguese houses.",
+      "at": [
+        9.966,
+        76.242
+      ]
+    },
+    "PAR": {
+      "name": "Parade Ground football",
+      "icon": "⚽",
+      "blurb": "Evening games on the old colonial ground.",
+      "at": [
+        9.965,
+        76.243
+      ]
+    },
+    "DAV": {
+      "name": "David Hall gallery",
+      "icon": "🖼️",
+      "blurb": "A Dutch bungalow of art and pizza.",
+      "at": [
+        9.965,
+        76.243
+      ]
+    },
+    "PEP": {
+      "name": "Pepper House",
+      "icon": "🎨",
+      "blurb": "A Biennale venue in a spice warehouse.",
+      "at": [
+        9.964,
+        76.244
+      ]
+    },
+    "LOA": {
+      "name": "Loafer's Corner",
+      "icon": "☕",
+      "blurb": "A café at the old crossroads.",
+      "at": [
+        9.966,
+        76.243
+      ]
+    },
+    "SAD": {
+      "name": "Kerala sadya",
+      "icon": "🍛",
+      "blurb": "A feast on a banana leaf.",
+      "at": [
+        9.965,
+        76.245
+      ]
+    },
+    "BIK": {
+      "name": "Fort Kochi bicycle tour",
+      "icon": "🚲",
+      "blurb": "Ride the lanes at dawn.",
+      "at": [
+        9.966,
+        76.243
+      ]
+    },
+    "APP": {
+      "name": "Appam and stew breakfast",
+      "icon": "🥞",
+      "blurb": "Lacy rice pancakes with coconut stew.",
+      "at": [
+        9.965,
+        76.245
+      ]
+    },
+    "KAR": {
+      "name": "Karimeen pollichathu",
+      "icon": "🐟",
+      "blurb": "Pearl spot fish baked in banana leaf.",
+      "at": [
+        9.965,
+        76.244
+      ]
+    },
     "PAL": {
       "name": "Mattancherry Palace murals",
       "icon": "🏯",
@@ -180,6 +261,15 @@
       "at": [
         9.96,
         76.247
+      ]
+    },
+    "JAI": {
+      "name": "Jain temple pigeons",
+      "icon": "🕊️",
+      "blurb": "Feeding the pigeons at noon.",
+      "at": [
+        9.955,
+        76.258
       ]
     },
     "MAR": {
@@ -245,6 +335,69 @@
         76.27
       ]
     },
+    "SHV": {
+      "name": "Ernakulathappan temple",
+      "icon": "🛕",
+      "blurb": "A Shiva temple in the city centre.",
+      "at": [
+        9.98,
+        76.28
+      ]
+    },
+    "STM": {
+      "name": "St Mary's Basilica",
+      "icon": "⛪",
+      "blurb": "The cathedral of Ernakulam.",
+      "at": [
+        9.985,
+        76.28
+      ]
+    },
+    "QWW": {
+      "name": "Queen's Walkway",
+      "icon": "🚶",
+      "blurb": "A backwater promenade.",
+      "at": [
+        10,
+        76.29
+      ]
+    },
+    "MKH": {
+      "name": "Museum of Kerala History",
+      "icon": "🏛️",
+      "blurb": "Kerala's story in dioramas.",
+      "at": [
+        10.03,
+        76.3
+      ]
+    },
+    "WON": {
+      "name": "Wonderla",
+      "icon": "🎢",
+      "blurb": "A big water and theme park.",
+      "at": [
+        10.03,
+        76.43
+      ]
+    },
+    "ERS": {
+      "name": "Ernakulam Junction station",
+      "icon": "🚉",
+      "blurb": "The main station, for trains up and down Kerala.",
+      "at": [
+        9.969,
+        76.29
+      ]
+    },
+    "VYT": {
+      "name": "Vyttila bus hub",
+      "icon": "🚌",
+      "blurb": "State buses to the hills and the backwaters.",
+      "at": [
+        9.967,
+        76.32
+      ]
+    },
     "VYP": {
       "name": "Vypeen Island",
       "icon": "⛴️",
@@ -297,6 +450,33 @@
       "at": [
         9.89,
         76.29
+      ]
+    },
+    "KAD": {
+      "name": "Kadamakkudy islands",
+      "icon": "🛶",
+      "blurb": "Prawn farms and village toddy.",
+      "at": [
+        10.05,
+        76.27
+      ]
+    },
+    "WIL": {
+      "name": "Willingdon Island",
+      "icon": "⚓",
+      "blurb": "The man-made island of the port.",
+      "at": [
+        9.95,
+        76.27
+      ]
+    },
+    "LIG": {
+      "name": "Fort Vypeen lighthouse",
+      "icon": "🗼",
+      "blurb": "A lighthouse across the harbour mouth.",
+      "at": [
+        9.97,
+        76.24
       ]
     },
     "ALL": {
@@ -434,6 +614,69 @@
         76.4019
       ]
     },
+    "ALB": {
+      "name": "Alappuzha beach",
+      "icon": "🏖️",
+      "blurb": "An old pier and a lighthouse by the canals.",
+      "at": [
+        9.493,
+        76.317
+      ]
+    },
+    "KTJ": {
+      "name": "Kottayam boat jetty",
+      "icon": "⛴️",
+      "blurb": "Public ferries across the lake.",
+      "at": [
+        9.586,
+        76.517
+      ]
+    },
+    "MNM": {
+      "name": "Munnar town market",
+      "icon": "🧺",
+      "blurb": "Tea, cardamom and homemade chocolate.",
+      "at": [
+        10.088,
+        77.061
+      ]
+    },
+    "KML": {
+      "name": "Kumily spice market",
+      "icon": "🌶️",
+      "blurb": "Spice shops at the edge of the tiger reserve.",
+      "at": [
+        9.606,
+        77.168
+      ]
+    },
+    "VAD": {
+      "name": "Vadakkunnathan temple",
+      "icon": "🛕",
+      "blurb": "The temple at the heart of Thrissur Pooram.",
+      "at": [
+        10.524,
+        76.214
+      ]
+    },
+    "CHL": {
+      "name": "Chalakudy town",
+      "icon": "🏘️",
+      "blurb": "The road junction for the waterfalls.",
+      "at": [
+        10.3,
+        76.336
+      ]
+    },
+    "PAD": {
+      "name": "Padmanabhaswamy temple",
+      "icon": "🛕",
+      "blurb": "Thiruvananthapuram's great temple tank.",
+      "at": [
+        8.483,
+        76.944
+      ]
+    },
     "$WTM": {
       "name": "Water Metro",
       "icon": "⛴️",
@@ -444,20 +687,55 @@
       "icon": "⛴️",
       "blurb": "Ferries."
     },
-    "$MET": {
-      "name": "Kochi Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
-    },
     "$RIC": {
       "name": "Auto-rickshaw",
       "icon": "🛺",
       "blurb": "Three-wheelers."
     },
     "$TRN": {
-      "name": "Train to Trivandrum",
+      "name": "Train south",
       "icon": "🚆",
-      "blurb": "Trains."
+      "blurb": "Down the coast to Alappuzha and the capital."
+    },
+    "$NTR": {
+      "name": "Train north",
+      "icon": "🚆",
+      "blurb": "Up to Chalakudy and Thrissur."
+    },
+    "$KSB": {
+      "name": "Bus to Munnar",
+      "icon": "🚌",
+      "blurb": "Up the ghats into the tea."
+    },
+    "$KTB": {
+      "name": "Bus to Thekkady",
+      "icon": "🚌",
+      "blurb": "To the spice hills."
+    },
+    "$ALP": {
+      "name": "Bus to Alleppey",
+      "icon": "🚌",
+      "blurb": "South down the coast road."
+    },
+    "$KTM": {
+      "name": "Bus to Kumarakom",
+      "icon": "🚌",
+      "blurb": "To the lake via Kottayam."
+    },
+    "$GUB": {
+      "name": "Bus to Guruvayur",
+      "icon": "🚌",
+      "blurb": "From Thrissur to the temple town."
+    },
+    "$MET": {
+      "name": "Kochi Metro",
+      "icon": "🚇",
+      "blurb": "From Edappally to Tripunithura."
+    },
+    "$AIR": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "Into the city from the airport."
     }
   }
 }

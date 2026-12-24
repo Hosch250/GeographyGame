@@ -83,6 +83,15 @@
         114.158
       ]
     },
+    "ESC": {
+      "name": "Mid-Levels escalator",
+      "icon": "🛗",
+      "blurb": "The world's longest outdoor escalator.",
+      "at": [
+        22.282,
+        114.154
+      ]
+    },
     "DRY": {
       "name": "Dried seafood street",
       "icon": "🦐",
@@ -344,6 +353,15 @@
         114.17
       ]
     },
+    "SSP": {
+      "name": "Sham Shui Po markets",
+      "icon": "🔌",
+      "blurb": "Electronics, fabrics and street food.",
+      "at": [
+        22.33,
+        114.162
+      ]
+    },
     "WTS": {
       "name": "Wong Tai Sin Temple",
       "icon": "🛕",
@@ -443,6 +461,51 @@
         114.25
       ]
     },
+    "TLW": {
+      "name": "Tai Long Wan beaches",
+      "icon": "🏖️",
+      "blurb": "The best beaches in Hong Kong, by trail.",
+      "at": [
+        22.41,
+        114.38
+      ]
+    },
+    "LTT": {
+      "name": "Lantau Peak hike",
+      "icon": "⛰️",
+      "blurb": "Sunrise on Hong Kong's second-highest peak.",
+      "at": [
+        22.25,
+        113.92
+      ]
+    },
+    "SZX": {
+      "name": "Shenzhen",
+      "icon": "🏙️",
+      "blurb": "Across the border to the boom city.",
+      "at": [
+        22.54,
+        114.06
+      ]
+    },
+    "GZH": {
+      "name": "Guangzhou",
+      "icon": "🥟",
+      "blurb": "Cantonese food at its source.",
+      "at": [
+        23.13,
+        113.26
+      ]
+    },
+    "TPC": {
+      "name": "Tung Ping Chau",
+      "icon": "🪨",
+      "blurb": "A remote island of layered rock.",
+      "at": [
+        22.55,
+        114.43
+      ]
+    },
     "LAM": {
       "name": "Lamma Island",
       "icon": "🏝️",
@@ -479,6 +542,15 @@
         113.9185
       ]
     },
+    "MUI": {
+      "name": "Mui Wo",
+      "icon": "🚲",
+      "blurb": "A quiet ferry village on Lantau.",
+      "at": [
+        22.264,
+        113.999
+      ]
+    },
     "$STF": {
       "name": "Star Ferry",
       "icon": "⛴️",
@@ -489,20 +561,70 @@
       "icon": "🚋",
       "blurb": "Double-decker trams."
     },
-    "$MTR": {
-      "name": "MTR",
-      "icon": "🚇",
-      "blurb": "Metro."
-    },
     "$NGP": {
       "name": "Ngong Ping 360 cable car",
       "icon": "🚡",
       "blurb": "Cable car to the Buddha."
     },
-    "$TUR": {
-      "name": "TurboJET ferry",
-      "icon": "🛥️",
-      "blurb": "Fast ferry to Macau."
+    "$ISL": {
+      "name": "MTR Island line",
+      "icon": "🚇",
+      "blurb": "Along the north shore of Hong Kong Island."
+    },
+    "$TWL": {
+      "name": "MTR Tsuen Wan line",
+      "icon": "🚇",
+      "blurb": "Under the harbour up Nathan Road."
+    },
+    "$KTL": {
+      "name": "MTR Kwun Tong line",
+      "icon": "🚇",
+      "blurb": "East to Wong Tai Sin and Diamond Hill."
+    },
+    "$SIL": {
+      "name": "MTR South Island line",
+      "icon": "🚇",
+      "blurb": "Through the hills to Ocean Park."
+    },
+    "$B6": {
+      "name": "Bus 6 to Stanley",
+      "icon": "🚌",
+      "blurb": "A double-decker over the island to the beaches."
+    },
+    "$TCL": {
+      "name": "MTR Tung Chung line",
+      "icon": "🚇",
+      "blurb": "Out to Lantau and Disneyland."
+    },
+    "$AEL": {
+      "name": "Airport Express",
+      "icon": "🚄",
+      "blurb": "Twenty-four minutes to the airport."
+    },
+    "$EAL": {
+      "name": "MTR East Rail line",
+      "icon": "🚆",
+      "blurb": "North through Sha Tin to the border."
+    },
+    "$XRL": {
+      "name": "High-speed rail to Guangzhou",
+      "icon": "🚄",
+      "blurb": "From West Kowloon into China."
+    },
+    "$SKB": {
+      "name": "Bus to Sai Kung",
+      "icon": "🚌",
+      "blurb": "East to the seafood town and the geopark."
+    },
+    "$OIF": {
+      "name": "Outlying islands ferry",
+      "icon": "⛴️",
+      "blurb": "From the Central piers to the islands."
+    },
+    "$TJT": {
+      "name": "TurboJET to Macau",
+      "icon": "🚤",
+      "blurb": "From Shun Tak or the airport to Macau."
     }
   }
 }

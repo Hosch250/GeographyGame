@@ -65,6 +65,15 @@
         7.273
       ]
     },
+    "MIR": {
+      "name": "Marché aux puces",
+      "icon": "🪑",
+      "blurb": "Bric-a-brac by the port.",
+      "at": [
+        43.697,
+        7.285
+      ]
+    },
     "PRO": {
       "name": "Promenade des Anglais",
       "icon": "🌴",
@@ -164,6 +173,15 @@
         7.3
       ]
     },
+    "CLL": {
+      "name": "Coulée verte Mont Alban fort",
+      "icon": "🏰",
+      "blurb": "A 16th-century fort on the cape.",
+      "at": [
+        43.702,
+        7.3
+      ]
+    },
     "MAT": {
       "name": "Musée Matisse",
       "icon": "🖼️",
@@ -236,6 +254,24 @@
         7.215
       ]
     },
+    "BEL": {
+      "name": "Château de l'Anglais and Belle Époque villas",
+      "icon": "🏛️",
+      "blurb": "Grand villas on the hill.",
+      "at": [
+        43.69,
+        7.3
+      ]
+    },
+    "ART": {
+      "name": "Musée des Beaux-Arts",
+      "icon": "🎨",
+      "blurb": "A belle époque mansion of paintings.",
+      "at": [
+        43.694,
+        7.25
+      ]
+    },
     "NIC": {
       "name": "Salade niçoise lunch",
       "icon": "🥗",
@@ -261,6 +297,24 @@
       "at": [
         43.71,
         7.262
+      ]
+    },
+    "PAN": {
+      "name": "Pan bagnat at the beach",
+      "icon": "🥪",
+      "blurb": "The Niçoise sandwich.",
+      "at": [
+        43.695,
+        7.27
+      ]
+    },
+    "GLA": {
+      "name": "Fenocchio ice cream",
+      "icon": "🍦",
+      "blurb": "Ninety flavours in the old town.",
+      "at": [
+        43.697,
+        7.276
       ]
     },
     "VIL": {
@@ -461,30 +515,83 @@
         7.2159
       ]
     },
-    "$TRM": {
-      "name": "Nice tramway",
+    "MEC": {
+      "name": "Mercantour wolves",
+      "icon": "🐺",
+      "blurb": "Alpine valleys and the wolf park.",
+      "at": [
+        44.1,
+        7.2
+      ]
+    },
+    "SAO": {
+      "name": "Sospel and the Roya valley",
+      "icon": "🚂",
+      "blurb": "A mountain railway to Italy.",
+      "at": [
+        43.88,
+        7.45
+      ]
+    },
+    "$T1": {
+      "name": "Tram line 1",
       "icon": "🚋",
-      "blurb": "Tram."
+      "blurb": "Through the centre and up to Cimiez."
     },
-    "$TER": {
-      "name": "TER coast train",
-      "icon": "🚆",
-      "blurb": "Coast train."
+    "$T2": {
+      "name": "Tram line 2",
+      "icon": "🚋",
+      "blurb": "Along the coast from the airport to the port."
     },
-    "$BUS": {
-      "name": "Bus to Èze",
+    "$CHL": {
+      "name": "Castle Hill lift",
+      "icon": "🛗",
+      "blurb": "Up the cliff to the view."
+    },
+    "$BEB": {
+      "name": "Bus to Mont Boron",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "Over the eastern hill."
     },
-    "$HEL": {
-      "name": "Helicopter to Monaco",
-      "icon": "🚁",
-      "blurb": "Helicopter."
+    "$BEW": {
+      "name": "Bus west to the museums",
+      "icon": "🚌",
+      "blurb": "Along the Promenade."
     },
-    "$BOA": {
-      "name": "Boat to Saint-Tropez",
-      "icon": "🛥️",
-      "blurb": "Boats."
+    "$TRE": {
+      "name": "TER to Villefranche and Monaco",
+      "icon": "🚆",
+      "blurb": "East along the coast."
+    },
+    "$B15": {
+      "name": "Bus 15 round Cap Ferrat",
+      "icon": "🚌",
+      "blurb": "Round the millionaires' cape."
+    },
+    "$B82": {
+      "name": "Bus up to Èze village",
+      "icon": "🚌",
+      "blurb": "Up the Moyenne Corniche."
+    },
+    "$TRW": {
+      "name": "TER to Antibes and Cannes",
+      "icon": "🚆",
+      "blurb": "West along the coast."
+    },
+    "$B400": {
+      "name": "Bus to Saint-Paul-de-Vence",
+      "icon": "🚌",
+      "blurb": "Up into the hills."
+    },
+    "$B500": {
+      "name": "Bus to Grasse",
+      "icon": "🚌",
+      "blurb": "To the perfume town."
+    },
+    "$TRR": {
+      "name": "Train des Merveilles",
+      "icon": "🚂",
+      "blurb": "Up the Roya valley."
     }
   }
 }

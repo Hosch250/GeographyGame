@@ -83,6 +83,15 @@
         2.332
       ]
     },
+    "PAS": {
+      "name": "Covered passages",
+      "icon": "🛍️",
+      "blurb": "Nineteenth-century glass arcades.",
+      "at": [
+        48.871,
+        2.342
+      ]
+    },
     "ORS": {
       "name": "Musée d'Orsay",
       "icon": "🕰️",
@@ -146,6 +155,24 @@
         2.344
       ]
     },
+    "ARE": {
+      "name": "Arènes de Lutèce",
+      "icon": "🏟️",
+      "blurb": "A Roman arena hidden behind houses.",
+      "at": [
+        48.845,
+        2.353
+      ]
+    },
+    "MOU": {
+      "name": "Rue Mouffetard market",
+      "icon": "🧀",
+      "blurb": "A market street down the hill.",
+      "at": [
+        48.842,
+        2.35
+      ]
+    },
     "EIF": {
       "name": "Eiffel Tower summit",
       "icon": "🗼",
@@ -200,6 +227,15 @@
         2.3159
       ]
     },
+    "MMO": {
+      "name": "Musée Marmottan Monet",
+      "icon": "🎨",
+      "blurb": "Impression, Sunrise and the water lilies.",
+      "at": [
+        48.859,
+        2.267
+      ]
+    },
     "ARC": {
       "name": "Arc de Triomphe rooftop",
       "icon": "🏛️",
@@ -234,6 +270,15 @@
       "at": [
         48.87,
         2.3245
+      ]
+    },
+    "PPA": {
+      "name": "Petit Palais",
+      "icon": "🏛️",
+      "blurb": "A free museum in a gilded palace.",
+      "at": [
+        48.866,
+        2.315
       ]
     },
     "MAR": {
@@ -272,6 +317,15 @@
         2.359
       ]
     },
+    "CAR": {
+      "name": "Musée Carnavalet",
+      "icon": "🗝️",
+      "blurb": "The history of Paris in two mansions.",
+      "at": [
+        48.857,
+        2.363
+      ]
+    },
     "SAC": {
       "name": "Sacré-Cœur",
       "icon": "⛪",
@@ -308,6 +362,15 @@
         2.3405
       ]
     },
+    "SOF": {
+      "name": "Saint-Ouen flea market",
+      "icon": "🪑",
+      "blurb": "The world's biggest antiques market.",
+      "at": [
+        48.902,
+        2.343
+      ]
+    },
     "PLC": {
       "name": "Père Lachaise Cemetery",
       "icon": "🪦",
@@ -342,6 +405,24 @@
       "at": [
         48.872,
         2.385
+      ]
+    },
+    "CVR": {
+      "name": "Coulée verte",
+      "icon": "🌿",
+      "blurb": "A garden walk along an old railway viaduct.",
+      "at": [
+        48.849,
+        2.375
+      ]
+    },
+    "VIL": {
+      "name": "Parc de la Villette",
+      "icon": "🎡",
+      "blurb": "Science city and canals in the north-east.",
+      "at": [
+        48.894,
+        2.39
       ]
     },
     "CRU": {
@@ -479,20 +560,32 @@
         2.5479
       ]
     },
-    "$MET": {
-      "name": "Métro",
-      "icon": "🚇",
-      "blurb": "Métro."
+    "CHR": {
+      "name": "Chartres",
+      "icon": "⛪",
+      "blurb": "The cathedral of blue stained glass.",
+      "at": [
+        48.448,
+        1.488
+      ]
     },
-    "$RER": {
-      "name": "RER train",
-      "icon": "🚆",
-      "blurb": "Regional rail."
+    "PRV": {
+      "name": "Provins",
+      "icon": "🏰",
+      "blurb": "A medieval fair town with ramparts.",
+      "at": [
+        48.56,
+        3.299
+      ]
     },
-    "$TGV": {
-      "name": "TGV from Gare de Lyon or Gare de l'Est",
-      "icon": "🚄",
-      "blurb": "High-speed trains."
+    "ETR": {
+      "name": "Étretat",
+      "icon": "🌊",
+      "blurb": "White cliff arches on the Normandy coast.",
+      "at": [
+        49.707,
+        0.205
+      ]
     },
     "$VEL": {
       "name": "Vélib' bike",
@@ -503,6 +596,76 @@
       "name": "Batobus river shuttle",
       "icon": "🛥️",
       "blurb": "River shuttle."
+    },
+    "$M1": {
+      "name": "Métro 1",
+      "icon": "🚇",
+      "blurb": "Under the Champs-Élysées and the Rue de Rivoli."
+    },
+    "$M4": {
+      "name": "Métro 4",
+      "icon": "🚇",
+      "blurb": "North to south through Cité and Saint-Germain."
+    },
+    "$M6": {
+      "name": "Métro 6",
+      "icon": "🚝",
+      "blurb": "The elevated line with views of the tower."
+    },
+    "$M2": {
+      "name": "Métro 2",
+      "icon": "🚇",
+      "blurb": "Round the north past Pigalle and Belleville."
+    },
+    "$RRA": {
+      "name": "RER A",
+      "icon": "🚆",
+      "blurb": "East to Disneyland."
+    },
+    "$RRB": {
+      "name": "RER B",
+      "icon": "🚆",
+      "blurb": "North to Charles de Gaulle."
+    },
+    "$RRC": {
+      "name": "RER C",
+      "icon": "🚆",
+      "blurb": "Along the Seine to Versailles."
+    },
+    "$SLZ": {
+      "name": "Trains from Saint-Lazare",
+      "icon": "🚆",
+      "blurb": "To Giverny and the Normandy coast."
+    },
+    "$MSM": {
+      "name": "TGV to Mont-Saint-Michel",
+      "icon": "🚄",
+      "blurb": "From Montparnasse, then the bus to the bay."
+    },
+    "$REI": {
+      "name": "TGV to Reims",
+      "icon": "🚄",
+      "blurb": "From Gare de l'Est to the champagne houses."
+    },
+    "$LOI": {
+      "name": "Train to the Loire and Chartres",
+      "icon": "🚆",
+      "blurb": "South-west from Montparnasse."
+    },
+    "$GDL": {
+      "name": "Trains from Gare de Lyon",
+      "icon": "🚆",
+      "blurb": "South-east to Fontainebleau and Melun."
+    },
+    "$PRV": {
+      "name": "Train to Provins",
+      "icon": "🚆",
+      "blurb": "East from Gare de l'Est."
+    },
+    "$NRD": {
+      "name": "Trains from Gare du Nord",
+      "icon": "🚆",
+      "blurb": "North to Chantilly and Auvers."
     }
   }
 }

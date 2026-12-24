@@ -110,6 +110,42 @@
         -77.034
       ]
     },
+    "CLI": {
+      "name": "Casa de la Literatura",
+      "icon": "📚",
+      "blurb": "A library in the old Desamparados station.",
+      "at": [
+        -12.044,
+        -77.029
+      ]
+    },
+    "LNZ": {
+      "name": "Las Nazarenas church",
+      "icon": "⛪",
+      "blurb": "Home of the Lord of Miracles.",
+      "at": [
+        -12.05,
+        -77.034
+      ]
+    },
+    "CSC": {
+      "name": "Cerro San Cristóbal",
+      "icon": "⛰️",
+      "blurb": "The hill with the cross above Rímac.",
+      "at": [
+        -12.034,
+        -77.016
+      ]
+    },
+    "MBC": {
+      "name": "Central Reserve Bank Museum",
+      "icon": "🏺",
+      "blurb": "Gold, ceramics and Peruvian painting.",
+      "at": [
+        -12.048,
+        -77.031
+      ]
+    },
     "MAL": {
       "name": "Malecón clifftop walk",
       "icon": "🌅",
@@ -173,6 +209,33 @@
         -77.035
       ]
     },
+    "MIN": {
+      "name": "Mercado Indio",
+      "icon": "🧶",
+      "blurb": "Alpaca, silver and crafts.",
+      "at": [
+        -12.124,
+        -77.03
+      ]
+    },
+    "PIC": {
+      "name": "Picarones",
+      "icon": "🍩",
+      "blurb": "Sweet potato doughnuts in syrup.",
+      "at": [
+        -12.12,
+        -77.03
+      ]
+    },
+    "CAU": {
+      "name": "Causa limeña",
+      "icon": "🥔",
+      "blurb": "Layered potato with chili and fillings.",
+      "at": [
+        -12.121,
+        -77.029
+      ]
+    },
     "BAR": {
       "name": "Barranco",
       "icon": "🎨",
@@ -227,6 +290,33 @@
         -77.0215
       ]
     },
+    "BBA": {
+      "name": "Bajada de Baños",
+      "icon": "🌊",
+      "blurb": "The old path down to the sea.",
+      "at": [
+        -12.151,
+        -77.022
+      ]
+    },
+    "CHO": {
+      "name": "Chorrillos fishing pier",
+      "icon": "🐟",
+      "blurb": "Fishermen's wharf and seafood stalls.",
+      "at": [
+        -12.169,
+        -77.022
+      ]
+    },
+    "MSO": {
+      "name": "Morro Solar",
+      "icon": "🌄",
+      "blurb": "A headland of lookouts and the Christ statue.",
+      "at": [
+        -12.18,
+        -77.03
+      ]
+    },
     "OLI": {
       "name": "El Olivar park",
       "icon": "🫒",
@@ -270,6 +360,15 @@
       "at": [
         -12.07,
         -77.065
+      ]
+    },
+    "PLE": {
+      "name": "Parque de las Leyendas",
+      "icon": "🦙",
+      "blurb": "A zoo laid out like Peru's regions.",
+      "at": [
+        -12.069,
+        -77.087
       ]
     },
     "CEV": {
@@ -362,6 +461,15 @@
         -76.82
       ]
     },
+    "LPU": {
+      "name": "La Punta",
+      "icon": "⛵",
+      "blurb": "A breezy promenade at the tip of Callao.",
+      "at": [
+        -12.072,
+        -77.164
+      ]
+    },
     "PAC": {
       "name": "Pachacamac",
       "icon": "🏛️",
@@ -443,25 +551,55 @@
         -77.1143
       ]
     },
-    "$MET": {
-      "name": "Metropolitano bus",
-      "icon": "🚌",
-      "blurb": "Bus rapid transit."
-    },
-    "$CMB": {
-      "name": "Combi minibus",
-      "icon": "🚐",
-      "blurb": "Minibuses."
-    },
-    "$CRU": {
-      "name": "Cruz del Sur bus",
-      "icon": "🚌",
-      "blurb": "Intercity buses."
-    },
     "$FLT": {
       "name": "Flight to Cusco",
       "icon": "✈️",
       "blurb": "Flights."
+    },
+    "$MET": {
+      "name": "Metropolitano",
+      "icon": "🚌",
+      "blurb": "The rapid bus down the Vía Expresa."
+    },
+    "$AZU": {
+      "name": "Corredor Azul",
+      "icon": "🚌",
+      "blurb": "Blue buses along Avenida Arequipa."
+    },
+    "$CAL": {
+      "name": "Combi to Callao",
+      "icon": "🚐",
+      "blurb": "Minibuses west to the port."
+    },
+    "$PAN": {
+      "name": "Bus down the Panamericana",
+      "icon": "🚌",
+      "blurb": "South to Pachacámac and the beaches."
+    },
+    "$CIE": {
+      "name": "Combi to Cieneguilla",
+      "icon": "🚐",
+      "blurb": "Up the Lurín valley to Antioquía."
+    },
+    "$CHO": {
+      "name": "Bus up the Rímac valley",
+      "icon": "🚌",
+      "blurb": "Into the mountains towards San Pedro de Casta."
+    },
+    "$CRN": {
+      "name": "Bus north to Huacho",
+      "icon": "🚌",
+      "blurb": "Up the coast for Caral."
+    },
+    "$CRS": {
+      "name": "Cruz del Sur south",
+      "icon": "🚌",
+      "blurb": "The coast highway to Paracas, Ica and Nazca."
+    },
+    "$AIR": {
+      "name": "Airport Express Lima",
+      "icon": "🚌",
+      "blurb": "From the airport to Miraflores."
     }
   }
 }

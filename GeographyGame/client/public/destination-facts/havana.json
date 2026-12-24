@@ -119,6 +119,33 @@
         -82.348
       ]
     },
+    "PCR": {
+      "name": "Plaza del Cristo",
+      "icon": "⛪",
+      "blurb": "A local square away from the crowds.",
+      "at": [
+        23.136,
+        -82.355
+      ]
+    },
+    "ROF": {
+      "name": "Rooftop bar in Old Havana",
+      "icon": "🍹",
+      "blurb": "Mojitos above the rooftops.",
+      "at": [
+        23.138,
+        -82.352
+      ]
+    },
+    "BAC": {
+      "name": "Bacardí Building",
+      "icon": "🏢",
+      "blurb": "An art deco tower crowned with a bat.",
+      "at": [
+        23.139,
+        -82.356
+      ]
+    },
     "ELC": {
       "name": "El Capitolio",
       "icon": "🏛️",
@@ -290,6 +317,24 @@
         -82.4
       ]
     },
+    "HLB": {
+      "name": "Habana Libre lookout",
+      "icon": "🏨",
+      "blurb": "The view from the hotel Fidel took over.",
+      "at": [
+        23.139,
+        -82.383
+      ]
+    },
+    "NAP": {
+      "name": "Napoleonic Museum",
+      "icon": "🎩",
+      "blurb": "Napoleon's things in a Florentine palace.",
+      "at": [
+        23.135,
+        -82.381
+      ]
+    },
     "FUS": {
       "name": "Fusterlandia",
       "icon": "🎨",
@@ -326,6 +371,24 @@
         -82.41
       ]
     },
+    "CMM": {
+      "name": "Casa de la Música Miramar",
+      "icon": "🎺",
+      "blurb": "Timba and salsa till late.",
+      "at": [
+        23.114,
+        -82.419
+      ]
+    },
+    "ACU": {
+      "name": "National Aquarium",
+      "icon": "🐬",
+      "blurb": "Dolphins on the Miramar shore.",
+      "at": [
+        23.123,
+        -82.411
+      ]
+    },
     "MOR": {
       "name": "El Morro fortress",
       "icon": "🏰",
@@ -360,6 +423,15 @@
       "at": [
         23.13,
         -82.335
+      ]
+    },
+    "CHE": {
+      "name": "Che's headquarters at La Cabaña",
+      "icon": "🪖",
+      "blurb": "The fort where Che had his office.",
+      "at": [
+        23.144,
+        -82.349
       ]
     },
     "PAL": {
@@ -407,6 +479,15 @@
         -82.355
       ]
     },
+    "ROP": {
+      "name": "Ropa vieja",
+      "icon": "🍛",
+      "blurb": "Shredded beef stewed with peppers.",
+      "at": [
+        23.135,
+        -82.358
+      ]
+    },
     "HEM": {
       "name": "Finca Vigía, Hemingway's home",
       "icon": "🏡",
@@ -443,6 +524,15 @@
         -83.707
       ]
     },
+    "VTS": {
+      "name": "Viñales main street",
+      "icon": "🏘️",
+      "blurb": "Porches and rocking chairs in the tobacco town.",
+      "at": [
+        22.616,
+        -83.707
+      ]
+    },
     "LST": {
       "name": "Las Terrazas",
       "icon": "🌳",
@@ -450,6 +540,15 @@
       "at": [
         22.835,
         -82.95
+      ]
+    },
+    "CMR": {
+      "name": "Café de María, Las Terrazas",
+      "icon": "☕",
+      "blurb": "Mountain coffee on the lake terrace.",
+      "at": [
+        22.842,
+        -82.926
       ]
     },
     "MAT": {
@@ -470,6 +569,60 @@
         -81.25
       ]
     },
+    "TRI": {
+      "name": "Trinidad",
+      "icon": "🏘️",
+      "blurb": "A cobbled sugar town frozen in time.",
+      "at": [
+        21.8,
+        -79.98
+      ]
+    },
+    "CFG": {
+      "name": "Cienfuegos",
+      "icon": "⚓",
+      "blurb": "A French-built bay city.",
+      "at": [
+        22.15,
+        -80.44
+      ]
+    },
+    "SOR": {
+      "name": "Soroa orchid garden",
+      "icon": "🌸",
+      "blurb": "Waterfalls and orchids in the hills.",
+      "at": [
+        22.8,
+        -83.02
+      ]
+    },
+    "BOP": {
+      "name": "Bay of Pigs and Playa Girón",
+      "icon": "🤿",
+      "blurb": "Reef diving and the 1961 invasion museum.",
+      "at": [
+        22.07,
+        -81.03
+      ]
+    },
+    "MPM": {
+      "name": "Matanzas pharmacy museum",
+      "icon": "⚗️",
+      "blurb": "A 19th-century French pharmacy on the main square.",
+      "at": [
+        23.05,
+        -81.577
+      ]
+    },
+    "VBB": {
+      "name": "Varadero beach bar",
+      "icon": "🍹",
+      "blurb": "Mojitos on the long white beach.",
+      "at": [
+        23.15,
+        -81.25
+      ]
+    },
     "HAV": {
       "name": "José Martí Airport",
       "icon": "✈️",
@@ -479,25 +632,97 @@
         -82.4091
       ]
     },
-    "$CCO": {
-      "name": "Coco taxi",
-      "icon": "🛺",
-      "blurb": "Egg-shaped taxis."
+    "PMT": {
+      "name": "Plaza Mayor, Trinidad",
+      "icon": "🏛️",
+      "blurb": "Cobbles and pastel mansions in the colonial town.",
+      "at": [
+        21.805,
+        -79.985
+      ]
+    },
+    "CPR": {
+      "name": "Cienfuegos Prado",
+      "icon": "🌴",
+      "blurb": "A colonnaded boulevard down to the bay.",
+      "at": [
+        22.149,
+        -80.446
+      ]
+    },
+    "GIR": {
+      "name": "Playa Girón museum",
+      "icon": "🏛️",
+      "blurb": "The story of the 1961 invasion.",
+      "at": [
+        22.068,
+        -81.033
+      ]
     },
     "$FER": {
       "name": "Lancha ferry across the bay",
       "icon": "⛴️",
       "blurb": "Ferries across the bay."
     },
-    "$HSB": {
-      "name": "Hop-on bus",
+    "$HBT": {
+      "name": "HabanaBusTour T1",
       "icon": "🚌",
-      "blurb": "Tourist buses."
+      "blurb": "The open-top bus west to Miramar."
     },
-    "$VIA": {
-      "name": "Víazul bus",
+    "$T3": {
+      "name": "Beach bus",
       "icon": "🚌",
-      "blurb": "Intercity buses."
+      "blurb": "Through the tunnel east to the beaches."
+    },
+    "$CCO": {
+      "name": "Classic car ride",
+      "icon": "🚗",
+      "blurb": "A 1950s convertible along the Malecón."
+    },
+    "$COC": {
+      "name": "Coco-taxi",
+      "icon": "🛺",
+      "blurb": "A yellow egg on wheels through the tunnel."
+    },
+    "$MAQ": {
+      "name": "Shared almendrón",
+      "icon": "🚕",
+      "blurb": "Old cars running fixed routes."
+    },
+    "$HEM": {
+      "name": "Bus to San Francisco de Paula",
+      "icon": "🚌",
+      "blurb": "Out to Hemingway's farm."
+    },
+    "$VZW": {
+      "name": "Víazul to Viñales",
+      "icon": "🚌",
+      "blurb": "West to the tobacco valley."
+    },
+    "$VZE": {
+      "name": "Víazul to Varadero",
+      "icon": "🚌",
+      "blurb": "East along the coast."
+    },
+    "$AIR": {
+      "name": "Airport taxi",
+      "icon": "🚕",
+      "blurb": "From José Martí to the centre."
+    },
+    "$TRI": {
+      "name": "Viazul to Trinidad",
+      "icon": "🚌",
+      "blurb": "South-east to the colonial towns."
+    },
+    "$SOR": {
+      "name": "Bus to Soroa",
+      "icon": "🚌",
+      "blurb": "West to the orchid garden."
+    },
+    "$BMA": {
+      "name": "Bus to the Bay of Pigs",
+      "icon": "🚌",
+      "blurb": "South to the reef and the museum."
     }
   }
 }

@@ -29,6 +29,33 @@
         18.4171
       ]
     },
+    "NOB": {
+      "name": "Nobel Square",
+      "icon": "🕊️",
+      "blurb": "Statues of South Africa's four Nobel peace laureates.",
+      "at": [
+        -33.904,
+        18.421
+      ]
+    },
+    "WSH": {
+      "name": "Watershed craft market",
+      "icon": "🧺",
+      "blurb": "African design under one roof.",
+      "at": [
+        -33.905,
+        18.419
+      ]
+    },
+    "HCR": {
+      "name": "Harbour cruise",
+      "icon": "⛵",
+      "blurb": "A sunset sail out of Table Bay.",
+      "at": [
+        -33.906,
+        18.42
+      ]
+    },
     "ROB": {
       "name": "Robben Island",
       "icon": "⛓️",
@@ -83,6 +110,60 @@
         18.419
       ]
     },
+    "GMS": {
+      "name": "Greenmarket Square",
+      "icon": "🛍️",
+      "blurb": "A cobbled square of curio stalls.",
+      "at": [
+        -33.922,
+        18.42
+      ]
+    },
+    "LON": {
+      "name": "Long Street",
+      "icon": "🍻",
+      "blurb": "Bars and backpackers under iron balconies.",
+      "at": [
+        -33.924,
+        18.416
+      ]
+    },
+    "SLV": {
+      "name": "Slave Lodge",
+      "icon": "⛓️",
+      "blurb": "A museum of the Cape's enslaved people.",
+      "at": [
+        -33.925,
+        18.42
+      ]
+    },
+    "SAM": {
+      "name": "Iziko South African Museum",
+      "icon": "🦕",
+      "blurb": "Fossils and a whale hall in the gardens.",
+      "at": [
+        -33.929,
+        18.416
+      ]
+    },
+    "SGC": {
+      "name": "St George's Cathedral",
+      "icon": "⛪",
+      "blurb": "Desmond Tutu's cathedral.",
+      "at": [
+        -33.925,
+        18.419
+      ]
+    },
+    "TRU": {
+      "name": "Truth Coffee",
+      "icon": "☕",
+      "blurb": "A steampunk roastery.",
+      "at": [
+        -33.927,
+        18.425
+      ]
+    },
     "TMC": {
       "name": "Table Mountain cableway",
       "icon": "🚡",
@@ -119,6 +200,15 @@
         18.41
       ]
     },
+    "DEV": {
+      "name": "Devil's Peak hike",
+      "icon": "🥾",
+      "blurb": "A steep climb above the city.",
+      "at": [
+        -33.95,
+        18.44
+      ]
+    },
     "CAM": {
       "name": "Camps Bay",
       "icon": "🏖️",
@@ -146,6 +236,33 @@
         18.388
       ]
     },
+    "SPP": {
+      "name": "Sea Point pavilion pool",
+      "icon": "🏊",
+      "blurb": "A seawater pool on the promenade.",
+      "at": [
+        -33.914,
+        18.381
+      ]
+    },
+    "GPP": {
+      "name": "Green Point Park",
+      "icon": "🌳",
+      "blurb": "A biodiversity garden by the stadium.",
+      "at": [
+        -33.905,
+        18.403
+      ]
+    },
+    "LLA": {
+      "name": "Llandudno beach",
+      "icon": "🏖️",
+      "blurb": "A boulder-strewn cove at sunset.",
+      "at": [
+        -34.006,
+        18.341
+      ]
+    },
     "OLD": {
       "name": "Old Biscuit Mill Saturday market",
       "icon": "🧺",
@@ -155,6 +272,24 @@
         18.4575
       ]
     },
+    "WSA": {
+      "name": "Woodstock street art",
+      "icon": "🎨",
+      "blurb": "Murals through the old industrial streets.",
+      "at": [
+        -33.927,
+        18.447
+      ]
+    },
+    "OBS": {
+      "name": "Observatory cafés",
+      "icon": "☕",
+      "blurb": "Bohemian cafés near the university.",
+      "at": [
+        -33.937,
+        18.47
+      ]
+    },
     "LAN": {
       "name": "Langa township tour",
       "icon": "🏘️",
@@ -162,6 +297,24 @@
       "at": [
         -33.944,
         18.53
+      ]
+    },
+    "MZO": {
+      "name": "Mzoli's in Gugulethu",
+      "icon": "🍖",
+      "blurb": "A township butchery braai on Sundays.",
+      "at": [
+        -33.976,
+        18.57
+      ]
+    },
+    "GUG": {
+      "name": "Guga S'Thebe arts centre",
+      "icon": "🎭",
+      "blurb": "A colourful arts centre in Langa.",
+      "at": [
+        -33.944,
+        18.526
       ]
     },
     "KIR": {
@@ -182,6 +335,24 @@
         18.43
       ]
     },
+    "RHO": {
+      "name": "Rhodes Memorial",
+      "icon": "🏛️",
+      "blurb": "A memorial terrace with tea and views.",
+      "at": [
+        -33.952,
+        18.468
+      ]
+    },
+    "NEW": {
+      "name": "Newlands brewery tour",
+      "icon": "🍺",
+      "blurb": "South Africa's oldest brewery.",
+      "at": [
+        -33.972,
+        18.461
+      ]
+    },
     "CON": {
       "name": "Constantia wine estates",
       "icon": "🍷",
@@ -189,6 +360,15 @@
       "at": [
         -34.027,
         18.424
+      ]
+    },
+    "KLC": {
+      "name": "Klein Constantia",
+      "icon": "🍷",
+      "blurb": "Home of the sweet Vin de Constance.",
+      "at": [
+        -34.035,
+        18.414
       ]
     },
     "HOU": {
@@ -207,6 +387,15 @@
       "at": [
         -34.089,
         18.36
+      ]
+    },
+    "HBM": {
+      "name": "Hout Bay harbour market",
+      "icon": "🐟",
+      "blurb": "Weekend food stalls by the boats.",
+      "at": [
+        -34.051,
+        18.348
       ]
     },
     "CPO": {
@@ -252,6 +441,24 @@
       "at": [
         -34.107,
         18.47
+      ]
+    },
+    "STJ": {
+      "name": "St James tidal pool",
+      "icon": "🏖️",
+      "blurb": "Painted beach huts and a tidal pool.",
+      "at": [
+        -34.118,
+        18.458
+      ]
+    },
+    "KLK": {
+      "name": "Kalk Bay fish and chips",
+      "icon": "🍟",
+      "blurb": "Fresh fish on the harbour wall.",
+      "at": [
+        -34.128,
+        18.449
       ]
     },
     "CPT": {
@@ -353,15 +560,65 @@
         19.05
       ]
     },
-    "$MY": {
-      "name": "MyCiTi bus",
+    "$MYA": {
+      "name": "MyCiTi Atlantic route",
       "icon": "🚌",
-      "blurb": "Cape Town's rapid bus network, from the city to the airport and Atlantic coast."
+      "blurb": "Along the Atlantic seaboard to Hout Bay."
     },
-    "$SL": {
+    "$MYC": {
+      "name": "MyCiTi airport bus",
+      "icon": "🚌",
+      "blurb": "From the airport to the Civic Centre."
+    },
+    "$MYT": {
+      "name": "MyCiTi to the cableway",
+      "icon": "🚌",
+      "blurb": "Up Kloof Nek to the lower cable station."
+    },
+    "$SLR": {
       "name": "Southern Line train",
       "icon": "🚆",
-      "blurb": "A train along False Bay's coast to Muizenberg, Kalk Bay and Simon's Town."
+      "blurb": "South along the mountain to Simon's Town."
+    },
+    "$CPL": {
+      "name": "Central Line to Langa",
+      "icon": "🚆",
+      "blurb": "East to the township."
+    },
+    "$RBF": {
+      "name": "Robben Island ferry",
+      "icon": "⛴️",
+      "blurb": "From the Nelson Mandela Gateway."
+    },
+    "$CON": {
+      "name": "Ride to Constantia",
+      "icon": "🚕",
+      "blurb": "Over the hill to the wine estates."
+    },
+    "$CPD": {
+      "name": "Drive to Cape Point",
+      "icon": "🚗",
+      "blurb": "Over Chapman's Peak to the reserve."
+    },
+    "$WNT": {
+      "name": "Train to Stellenbosch and Paarl",
+      "icon": "🚆",
+      "blurb": "Out to the Winelands."
+    },
+    "$AQS": {
+      "name": "Shuttle to Aquila",
+      "icon": "🚐",
+      "blurb": "Two hours north-east to the Karoo."
+    },
+    "$WHC": {
+      "name": "Coach along the Whale Coast",
+      "icon": "🚐",
+      "blurb": "Round False Bay to Hermanus."
+    },
+    "$WCD": {
+      "name": "Drive up the West Coast",
+      "icon": "🚗",
+      "blurb": "North to the flower park and the Cederberg."
     }
   }
 }

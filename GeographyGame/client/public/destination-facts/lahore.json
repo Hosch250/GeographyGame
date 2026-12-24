@@ -74,6 +74,24 @@
         74.305
       ]
     },
+    "ROS": {
+      "name": "Roshnai Gate",
+      "icon": "🚪",
+      "blurb": "The gate of light between the fort and the mosque.",
+      "at": [
+        31.589,
+        74.31
+      ]
+    },
+    "ALA": {
+      "name": "Allama Iqbal's tomb",
+      "icon": "🕌",
+      "blurb": "The poet-philosopher's tomb by the Badshahi Mosque.",
+      "at": [
+        31.588,
+        74.311
+      ]
+    },
     "WZK": {
       "name": "Wazir Khan Mosque",
       "icon": "🎨",
@@ -155,6 +173,42 @@
         74.315
       ]
     },
+    "GRA": {
+      "name": "Gurdwara Dera Sahib",
+      "icon": "🛕",
+      "blurb": "A golden Sikh shrine by the fort.",
+      "at": [
+        31.587,
+        74.312
+      ]
+    },
+    "KAS": {
+      "name": "Kashmiri Bazaar",
+      "icon": "🧺",
+      "blurb": "Spices and bangles in the old city lanes.",
+      "at": [
+        31.582,
+        74.322
+      ]
+    },
+    "PAK": {
+      "name": "Paye breakfast",
+      "icon": "🍲",
+      "blurb": "Slow-cooked trotters with naan.",
+      "at": [
+        31.58,
+        74.32
+      ]
+    },
+    "LJS": {
+      "name": "Lahore Junction station",
+      "icon": "🚉",
+      "blurb": "A railway station built like a fortress in 1860.",
+      "at": [
+        31.578,
+        74.335
+      ]
+    },
     "LHM": {
       "name": "Lahore Museum",
       "icon": "🏺",
@@ -227,6 +281,42 @@
         74.344
       ]
     },
+    "FAQ": {
+      "name": "Fakir Khana Museum",
+      "icon": "🖼️",
+      "blurb": "A family museum of miniatures inside Bhati Gate.",
+      "at": [
+        31.578,
+        74.31
+      ]
+    },
+    "JIN": {
+      "name": "Lawrence Garden",
+      "icon": "🌳",
+      "blurb": "Gardens and a library hall.",
+      "at": [
+        31.555,
+        74.33
+      ]
+    },
+    "PCH": {
+      "name": "Punjab University old campus",
+      "icon": "🎓",
+      "blurb": "Colonial halls on the Mall.",
+      "at": [
+        31.57,
+        74.31
+      ]
+    },
+    "GUL": {
+      "name": "Gulberg cafés",
+      "icon": "☕",
+      "blurb": "Modern Lahore's cafés and boutiques.",
+      "at": [
+        31.51,
+        74.35
+      ]
+    },
     "SHL": {
       "name": "Shalimar Gardens",
       "icon": "⛲",
@@ -288,6 +378,42 @@
       "at": [
         31.576,
         74.32
+      ]
+    },
+    "DHA": {
+      "name": "DHA Phase 6 food street",
+      "icon": "🍢",
+      "blurb": "Late-night barbecue in the new city.",
+      "at": [
+        31.47,
+        74.45
+      ]
+    },
+    "ZOO": {
+      "name": "Lahore Zoo",
+      "icon": "🦁",
+      "blurb": "One of the oldest zoos in South Asia.",
+      "at": [
+        31.556,
+        74.327
+      ]
+    },
+    "EMP": {
+      "name": "Emporium Mall",
+      "icon": "🛍️",
+      "blurb": "A giant modern mall in Johar Town.",
+      "at": [
+        31.467,
+        74.266
+      ]
+    },
+    "DBT": {
+      "name": "Daewoo bus terminal",
+      "icon": "🚌",
+      "blurb": "Coaches up the motorway to the Salt Range.",
+      "at": [
+        31.474,
+        74.243
       ]
     },
     "WAG": {
@@ -371,25 +497,97 @@
         73.967
       ]
     },
-    "$MTR": {
+    "TXL": {
+      "name": "Taxila",
+      "icon": "🏛️",
+      "blurb": "Gandharan Buddhist ruins near Islamabad.",
+      "at": [
+        33.746,
+        72.787
+      ]
+    },
+    "MRE": {
+      "name": "Murree hills",
+      "icon": "🌲",
+      "blurb": "A pine-forest hill station above the capital.",
+      "at": [
+        33.907,
+        73.39
+      ]
+    },
+    "MUL": {
+      "name": "Multan",
+      "icon": "🕌",
+      "blurb": "The city of Sufi shrines with tiled domes.",
+      "at": [
+        30.198,
+        71.475
+      ]
+    },
+    "$OGL": {
       "name": "Orange Line metro",
       "icon": "🚇",
-      "blurb": "Pakistan's first metro line, across the city."
+      "blurb": "Lahore's elevated metro across the city."
+    },
+    "$MBS": {
+      "name": "Metro bus",
+      "icon": "🚌",
+      "blurb": "The rapid bus along Ferozepur Road."
     },
     "$RKS": {
-      "name": "Rickshaw",
+      "name": "Rickshaw through the old city",
       "icon": "🛺",
-      "blurb": "Motor rickshaws through the traffic."
+      "blurb": "Round the walls between the gates."
     },
-    "$BUS": {
-      "name": "Metrobus",
+    "$SHT": {
+      "name": "Rickshaw to Shalimar",
+      "icon": "🛺",
+      "blurb": "East along the Grand Trunk Road."
+    },
+    "$JHG": {
+      "name": "Rickshaw across the Ravi",
+      "icon": "🛺",
+      "blurb": "Over the river to the Mughal tombs."
+    },
+    "$AIR": {
+      "name": "Airport ride",
+      "icon": "🚕",
+      "blurb": "From the airport through Cantonment."
+    },
+    "$GTR": {
+      "name": "Train south to Sahiwal",
+      "icon": "🚆",
+      "blurb": "South-west to the Indus Valley ruins."
+    },
+    "$HRN": {
+      "name": "Bus to Sheikhupura",
       "icon": "🚌",
-      "blurb": "A bus rapid transit line down Ferozepur Road."
+      "blurb": "North-west to the Mughal hunting tower."
     },
-    "$TRN": {
-      "name": "Train from Lahore Junction",
-      "icon": "🚂",
-      "blurb": "A grand station built like a fort in 1860."
+    "$MTW": {
+      "name": "Coach up the motorway",
+      "icon": "🚌",
+      "blurb": "North to the Salt Range and Rohtas."
+    },
+    "$NKS": {
+      "name": "Train to Nankana Sahib",
+      "icon": "🚆",
+      "blurb": "To the Sikh shrines."
+    },
+    "$WAG": {
+      "name": "Taxi to Wagah",
+      "icon": "🚕",
+      "blurb": "East to the border for the flag ceremony."
+    },
+    "$ISB": {
+      "name": "Coach to Islamabad",
+      "icon": "🚌",
+      "blurb": "Up the motorway to the capital region."
+    },
+    "$MUL": {
+      "name": "Train to Multan",
+      "icon": "🚆",
+      "blurb": "South-west across the Punjab."
     }
   }
 }

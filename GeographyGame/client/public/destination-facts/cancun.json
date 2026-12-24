@@ -83,6 +83,33 @@
         -86.77
       ]
     },
+    "PCA": {
+      "name": "Playa Caracol",
+      "icon": "🏖️",
+      "blurb": "Calm water at the zone's bend.",
+      "at": [
+        21.137,
+        -86.746
+      ]
+    },
+    "PGA": {
+      "name": "Playa Gaviota Azul",
+      "icon": "🌊",
+      "blurb": "Surf at Punta Cancún.",
+      "at": [
+        21.128,
+        -86.75
+      ]
+    },
+    "CHA": {
+      "name": "Playa Chac Mool",
+      "icon": "🗿",
+      "blurb": "A beach with a Maya statue replica.",
+      "at": [
+        21.13,
+        -86.748
+      ]
+    },
     "PAR": {
       "name": "Parque de las Palapas street food",
       "icon": "🌮",
@@ -108,6 +135,33 @@
       "at": [
         21.184,
         -86.804
+      ]
+    },
+    "MER2": {
+      "name": "Mercado 23",
+      "icon": "🥭",
+      "blurb": "A real local market.",
+      "at": [
+        21.165,
+        -86.83
+      ]
+    },
+    "TAQ": {
+      "name": "Tacos al pastor on Tulum Avenue",
+      "icon": "🌮",
+      "blurb": "Late-night taquerías.",
+      "at": [
+        21.16,
+        -86.826
+      ]
+    },
+    "PAL": {
+      "name": "Parque de las Palapas night food",
+      "icon": "🌙",
+      "blurb": "Marquesitas and churros.",
+      "at": [
+        21.161,
+        -86.83
       ]
     },
     "NOR": {
@@ -153,6 +207,24 @@
       "at": [
         21.6,
         -86.7
+      ]
+    },
+    "ISC": {
+      "name": "Isla Mujeres town",
+      "icon": "🏘️",
+      "blurb": "Colourful streets on a small island.",
+      "at": [
+        21.257,
+        -86.75
+      ]
+    },
+    "MIA": {
+      "name": "Mia beach club",
+      "icon": "🍹",
+      "blurb": "A day pass on the lagoon side.",
+      "at": [
+        21.24,
+        -86.73
       ]
     },
     "PDC": {
@@ -245,6 +317,24 @@
         -86.922
       ]
     },
+    "FIF": {
+      "name": "Fifth Avenue, Playa del Carmen",
+      "icon": "🛍️",
+      "blurb": "The pedestrian strip.",
+      "at": [
+        20.63,
+        -87.07
+      ]
+    },
+    "PUN2": {
+      "name": "Punta Esmeralda",
+      "icon": "🏝️",
+      "blurb": "A cenote river mouth on the beach.",
+      "at": [
+        20.64,
+        -87.06
+      ]
+    },
     "DOS": {
       "name": "Dos Ojos",
       "icon": "💧",
@@ -297,6 +387,24 @@
       "at": [
         20.199,
         -87.498
+      ]
+    },
+    "AZU": {
+      "name": "Cenote Azul",
+      "icon": "💧",
+      "blurb": "A swimmable open pool.",
+      "at": [
+        20.47,
+        -87.24
+      ]
+    },
+    "CHO": {
+      "name": "Cenote Chooj Ha",
+      "icon": "🦇",
+      "blurb": "A cave cenote near Tulum.",
+      "at": [
+        20.24,
+        -87.46
       ]
     },
     "CHI": {
@@ -407,6 +515,15 @@
         -88.16
       ]
     },
+    "PUM": {
+      "name": "Puerto Morelos village",
+      "icon": "🐟",
+      "blurb": "A sleepy fishing town.",
+      "at": [
+        20.85,
+        -86.87
+      ]
+    },
     "COS": {
       "name": "Cochinita pibil",
       "icon": "🌮",
@@ -452,25 +569,60 @@
         -86.8771
       ]
     },
-    "$FER": {
-      "name": "Ultramar ferry",
+    "$R1": {
+      "name": "R-1 bus down the Hotel Zone",
+      "icon": "🚌",
+      "blurb": "Every few minutes, day and night."
+    },
+    "$ULT": {
+      "name": "Ultramar to Isla Mujeres",
       "icon": "⛴️",
-      "blurb": "Ferries to Isla Mujeres and Cozumel."
+      "blurb": "Across the bay."
     },
     "$ADO": {
-      "name": "ADO bus",
+      "name": "ADO bus down the Riviera",
       "icon": "🚌",
-      "blurb": "Comfortable long-distance buses throughout the Yucatán."
+      "blurb": "South to Playa del Carmen."
     },
     "$COL": {
-      "name": "Colectivo van",
+      "name": "Colectivo on Highway 307",
       "icon": "🚐",
-      "blurb": "Shared vans along the Riviera Maya highway."
+      "blurb": "Hop on and off down the coast."
     },
-    "$TRM": {
-      "name": "Tren Maya",
+    "$COZ": {
+      "name": "Ferry to Cozumel",
+      "icon": "⛴️",
+      "blurb": "From the Playa pier."
+    },
+    "$TMC": {
+      "name": "Tren Maya to Valladolid",
       "icon": "🚆",
-      "blurb": "The new train circling the Yucatán Peninsula."
+      "blurb": "West across the Yucatán."
+    },
+    "$TMS": {
+      "name": "Tren Maya south",
+      "icon": "🚆",
+      "blurb": "South to Tulum and Bacalar."
+    },
+    "$HOL": {
+      "name": "Bus and ferry to Holbox",
+      "icon": "🚌",
+      "blurb": "To Chiquilá and across."
+    },
+    "$RLB": {
+      "name": "Bus to Río Lagartos",
+      "icon": "🚌",
+      "blurb": "North to the pink lakes."
+    },
+    "$WSB": {
+      "name": "Whale shark boat",
+      "icon": "🚤",
+      "blurb": "Out into the deep blue."
+    },
+    "$RTC": {
+      "name": "Ruta de los Cenotes shuttle",
+      "icon": "🚐",
+      "blurb": "Inland from Puerto Morelos."
     }
   }
 }

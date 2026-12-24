@@ -146,6 +146,15 @@
         116.381
       ]
     },
+    "GLX": {
+      "name": "Guozijian Street",
+      "icon": "🏮",
+      "blurb": "A shaded lane of old academies.",
+      "at": [
+        39.947,
+        116.411
+      ]
+    },
     "TOH": {
       "name": "Temple of Heaven at dawn",
       "icon": "⛩️",
@@ -198,6 +207,15 @@
       "at": [
         39.885,
         116.36
+      ]
+    },
+    "DZS": {
+      "name": "Dongyue Temple",
+      "icon": "🏯",
+      "blurb": "A Taoist temple of 76 departments.",
+      "at": [
+        39.924,
+        116.437
       ]
     },
     "SUM": {
@@ -308,6 +326,15 @@
         116.675
       ]
     },
+    "CAP": {
+      "name": "Capital Museum",
+      "icon": "🏛️",
+      "blurb": "Bronzes and porcelain from Beijing's past.",
+      "at": [
+        39.906,
+        116.342
+      ]
+    },
     "DUC": {
       "name": "Peking duck dinner",
       "icon": "🦆",
@@ -378,6 +405,15 @@
       "at": [
         39.87,
         116.34
+      ]
+    },
+    "GHJ": {
+      "name": "Guijie hotpot street",
+      "icon": "🌶️",
+      "blurb": "Crayfish under red lanterns all night.",
+      "at": [
+        39.94,
+        116.43
       ]
     },
     "MUT": {
@@ -479,25 +515,93 @@
         116.6031
       ]
     },
-    "$SUB": {
-      "name": "Beijing Subway",
+    "SHH": {
+      "name": "Shidu karst gorge",
+      "icon": "🏞️",
+      "blurb": "Rafting and cliffs in the far west.",
+      "at": [
+        39.64,
+        115.48
+      ]
+    },
+    "PYO": {
+      "name": "Pingyao",
+      "icon": "🏘️",
+      "blurb": "A walled Ming town by fast train.",
+      "at": [
+        37.2,
+        112.18
+      ]
+    },
+    "$L1": {
+      "name": "Subway line 1",
       "icon": "🚇",
-      "blurb": "One of the world's largest subway systems."
+      "blurb": "Under Chang'an Avenue past Tiananmen."
+    },
+    "$L2": {
+      "name": "Subway loop line 2",
+      "icon": "🚇",
+      "blurb": "Round the old city walls."
+    },
+    "$L5": {
+      "name": "Subway line 5",
+      "icon": "🚇",
+      "blurb": "North-south through the east side."
+    },
+    "$L4": {
+      "name": "Subway line 4",
+      "icon": "🚇",
+      "blurb": "North-west to the Summer Palace."
+    },
+    "$L10": {
+      "name": "Subway line 10",
+      "icon": "🚇",
+      "blurb": "The outer loop past the CBD."
     },
     "$BIK": {
-      "name": "Shared bike",
+      "name": "Bike share through the hutongs",
       "icon": "🚲",
-      "blurb": "Dockless shared bikes."
+      "blurb": "Round the lakes and lanes."
     },
-    "$TOB": {
-      "name": "Mutianyu toboggan",
-      "icon": "🛷",
-      "blurb": "A toboggan run down from the wall."
+    "$WHB": {
+      "name": "Bus to the Western Hills",
+      "icon": "🚌",
+      "blurb": "Into the hills west of town."
+    },
+    "$AEX": {
+      "name": "Airport Express",
+      "icon": "🚇",
+      "blurb": "To Capital Airport."
+    },
+    "$MTB": {
+      "name": "Bus to the Ming Tombs",
+      "icon": "🚌",
+      "blurb": "North to the valley of tombs."
+    },
+    "$WLB": {
+      "name": "Great Wall bus",
+      "icon": "🚌",
+      "blurb": "North-east to the wild and restored wall."
+    },
+    "$S2": {
+      "name": "S2 train to Badaling",
+      "icon": "🚆",
+      "blurb": "Up the Guangou pass."
     },
     "$CRH": {
-      "name": "High-speed rail from Beijing South",
+      "name": "High-speed rail east",
       "icon": "🚄",
-      "blurb": "High-speed trains from Beijing South."
+      "blurb": "To Tianjin and Chengde."
+    },
+    "$CRW": {
+      "name": "High-speed rail west",
+      "icon": "🚄",
+      "blurb": "To Shanxi."
+    },
+    "$MTN": {
+      "name": "Bus to the western mountains",
+      "icon": "🚌",
+      "blurb": "Out to Mentougou and Fangshan."
     }
   }
 }

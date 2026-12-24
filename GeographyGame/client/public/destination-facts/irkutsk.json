@@ -164,6 +164,114 @@
         104.288
       ]
     },
+    "KIR": {
+      "name": "Kirov Square",
+      "icon": "⛲",
+      "blurb": "The central square by the Angara.",
+      "at": [
+        52.287,
+        104.28
+      ]
+    },
+    "GAT": {
+      "name": "Moscow Triumphal Gates",
+      "icon": "🏛️",
+      "blurb": "A rebuilt gate on the old Moscow road.",
+      "at": [
+        52.28,
+        104.28
+      ]
+    },
+    "SUK": {
+      "name": "Sukachev estate",
+      "icon": "🏠",
+      "blurb": "A merchant's wooden estate and greenhouse.",
+      "at": [
+        52.28,
+        104.3
+      ]
+    },
+    "PCH": {
+      "name": "Polish church",
+      "icon": "⛪",
+      "blurb": "A red-brick Gothic church of exiled Poles.",
+      "at": [
+        52.285,
+        104.28
+      ]
+    },
+    "KAZ": {
+      "name": "Kazan church",
+      "icon": "⛪",
+      "blurb": "A bright red and blue church with gold domes.",
+      "at": [
+        52.297,
+        104.29
+      ]
+    },
+    "GAG": {
+      "name": "Gagarin Boulevard",
+      "icon": "🚶",
+      "blurb": "The riverside boulevard to the icebreaker.",
+      "at": [
+        52.28,
+        104.275
+      ]
+    },
+    "PEL": {
+      "name": "Siberian pelmeni",
+      "icon": "🥟",
+      "blurb": "Dumplings with sour cream.",
+      "at": [
+        52.28,
+        104.28
+      ]
+    },
+    "PUP": {
+      "name": "Puppet theatre",
+      "icon": "🎭",
+      "blurb": "Irkutsk's well-loved puppet theatre.",
+      "at": [
+        52.28,
+        104.29
+      ]
+    },
+    "ICS": {
+      "name": "Ice sculpture festival",
+      "icon": "🧊",
+      "blurb": "Ice palaces in the winter squares.",
+      "at": [
+        52.28,
+        104.28
+      ]
+    },
+    "CRC": {
+      "name": "Irkutsk Circus",
+      "icon": "🎪",
+      "blurb": "A classic Soviet circus.",
+      "at": [
+        52.28,
+        104.3
+      ]
+    },
+    "PLN": {
+      "name": "Planetarium",
+      "icon": "🔭",
+      "blurb": "A planetarium in an old church.",
+      "at": [
+        52.27,
+        104.28
+      ]
+    },
+    "DAM": {
+      "name": "Angara dam",
+      "icon": "🌊",
+      "blurb": "The dam that raised the river.",
+      "at": [
+        52.24,
+        104.32
+      ]
+    },
     "LIS": {
       "name": "Listvyanka",
       "icon": "🏘️",
@@ -216,6 +324,42 @@
       "at": [
         51.86,
         104.89
+      ]
+    },
+    "NER": {
+      "name": "Nerpinarium",
+      "icon": "🦭",
+      "blurb": "Baikal seals perform.",
+      "at": [
+        51.85,
+        104.87
+      ]
+    },
+    "SOU": {
+      "name": "Listvyanka souvenir market",
+      "icon": "🧺",
+      "blurb": "Smoked fish and charoite jewellery.",
+      "at": [
+        51.86,
+        104.86
+      ]
+    },
+    "STN": {
+      "name": "St Nicholas church",
+      "icon": "⛪",
+      "blurb": "A wooden church in the village.",
+      "at": [
+        51.86,
+        104.83
+      ]
+    },
+    "CHA": {
+      "name": "Listvyanka chairlift",
+      "icon": "🚡",
+      "blurb": "Up to the view over the lake.",
+      "at": [
+        51.85,
+        104.87
       ]
     },
     "ICY": {
@@ -371,6 +515,15 @@
         105.4
       ]
     },
+    "KHM": {
+      "name": "Khuzhir museum",
+      "icon": "🏛️",
+      "blurb": "A village museum of Olkhon life.",
+      "at": [
+        53.19,
+        107.33
+      ]
+    },
     "ARS": {
       "name": "Arshan in the Tunka Valley",
       "icon": "⛰️",
@@ -441,6 +594,33 @@
       "at": [
         52.268,
         104.389
+      ]
+    },
+    "ASP": {
+      "name": "Arshan village springs",
+      "icon": "♨️",
+      "blurb": "Mineral springs at the foot of the Sayan peaks.",
+      "at": [
+        51.92,
+        102.427
+      ]
+    },
+    "BKS": {
+      "name": "Baikalsk",
+      "icon": "🏘️",
+      "blurb": "A lakeside town under the Mamai ski slopes.",
+      "at": [
+        51.513,
+        104.152
+      ]
+    },
+    "ULH": {
+      "name": "Ulan-Ude Arbat",
+      "icon": "🏛️",
+      "blurb": "The pedestrian street of the Buryat capital.",
+      "at": [
+        51.834,
+        107.584
       ]
     },
     "$TSB": {

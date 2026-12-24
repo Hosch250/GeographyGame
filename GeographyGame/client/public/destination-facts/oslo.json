@@ -110,6 +110,15 @@
         10.73
       ]
     },
+    "SOR": {
+      "name": "Sørenga seawater pool",
+      "icon": "🏊",
+      "blurb": "Swim in the harbour.",
+      "at": [
+        59.902,
+        10.756
+      ]
+    },
     "CTH": {
       "name": "City Hall",
       "icon": "🏛️",
@@ -225,6 +234,15 @@
       "at": [
         59.924,
         10.76
+      ]
+    },
+    "VUL": {
+      "name": "Vulkan and the Mathallen",
+      "icon": "🏭",
+      "blurb": "An old industrial site by the river.",
+      "at": [
+        59.922,
+        10.751
       ]
     },
     "VIG": {
@@ -479,25 +497,111 @@
         11.1004
       ]
     },
-    "$TBN": {
-      "name": "T-bane",
-      "icon": "🚇",
-      "blurb": "Metro."
+    "HAL": {
+      "name": "Halden and Fredriksten fortress",
+      "icon": "🏰",
+      "blurb": "A border fortress Sweden never took.",
+      "at": [
+        59.12,
+        11.38
+      ]
     },
-    "$FER": {
-      "name": "Fjord ferry",
+    "TON": {
+      "name": "Tønsberg and the Oseberg mound",
+      "icon": "⚓",
+      "blurb": "Norway's oldest town.",
+      "at": [
+        59.27,
+        10.41
+      ]
+    },
+    "RJU": {
+      "name": "Rjukan and the heavy water plant",
+      "icon": "⚛️",
+      "blurb": "A wartime sabotage site in the mountains.",
+      "at": [
+        59.88,
+        8.59
+      ]
+    },
+    "NOR2": {
+      "name": "Norefjell",
+      "icon": "⛷️",
+      "blurb": "Ski slopes above a long lake.",
+      "at": [
+        60.2,
+        9.5
+      ]
+    },
+    "$T1": {
+      "name": "T-bane line 1",
+      "icon": "🚇",
+      "blurb": "Up to Holmenkollen and the forest."
+    },
+    "$T5": {
+      "name": "T-bane line 5",
+      "icon": "🚇",
+      "blurb": "North to the lake."
+    },
+    "$TR12": {
+      "name": "Tram 12",
+      "icon": "🚋",
+      "blurb": "Round the centre to Vigeland Park."
+    },
+    "$TR11": {
+      "name": "Tram 11",
+      "icon": "🚋",
+      "blurb": "Up to Grünerløkka."
+    },
+    "$TR19": {
+      "name": "Tram 19",
+      "icon": "🚋",
+      "blurb": "Up the hill to Ekeberg."
+    },
+    "$B30": {
+      "name": "Bus 30 to Bygdøy",
+      "icon": "🚌",
+      "blurb": "Out to the museums."
+    },
+    "$B91": {
+      "name": "Bygdøy ferry",
       "icon": "⛴️",
-      "blurb": "Ferries."
+      "blurb": "Across the harbour in summer."
+    },
+    "$IHF": {
+      "name": "Island-hopping ferry",
+      "icon": "⛴️",
+      "blurb": "Round the inner fjord islands."
     },
     "$FLY": {
       "name": "Flytoget",
       "icon": "🚄",
-      "blurb": "Airport train."
+      "blurb": "To Gardermoen."
     },
-    "$BER": {
-      "name": "Bergen Railway",
+    "$DRF": {
+      "name": "Boat to Drøbak",
+      "icon": "🛥️",
+      "blurb": "Down the fjord."
+    },
+    "$OST": {
+      "name": "Train down the Østfold line",
       "icon": "🚆",
-      "blurb": "Bergen Railway."
+      "blurb": "South towards Sweden."
+    },
+    "$VST": {
+      "name": "Train down the Vestfold line",
+      "icon": "🚆",
+      "blurb": "West round the fjord."
+    },
+    "$DOV": {
+      "name": "Train to Lillehammer",
+      "icon": "🚆",
+      "blurb": "Up Lake Mjøsa."
+    },
+    "$HAB": {
+      "name": "Bus to Hadeland and the mountains",
+      "icon": "🚌",
+      "blurb": "North-west into the hills."
     }
   }
 }

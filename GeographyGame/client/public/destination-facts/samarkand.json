@@ -56,6 +56,15 @@
         66.9752
       ]
     },
+    "RSH": {
+      "name": "Registan craft shops",
+      "icon": "🧺",
+      "blurb": "Ceramics and suzanis in madrasa cells.",
+      "at": [
+        39.655,
+        66.976
+      ]
+    },
     "BIB": {
       "name": "Bibi-Khanym Mosque",
       "icon": "🕌",
@@ -135,6 +144,78 @@
       "at": [
         39.656,
         66.98
+      ]
+    },
+    "TSK": {
+      "name": "Tashkent Street",
+      "icon": "🚶",
+      "blurb": "The pedestrian street to Bibi-Khanym.",
+      "at": [
+        39.657,
+        66.978
+      ]
+    },
+    "BKM": {
+      "name": "Bibi-Khanym Mausoleum",
+      "icon": "🕌",
+      "blurb": "The queen's tomb across from her mosque.",
+      "at": [
+        39.661,
+        66.98
+      ]
+    },
+    "CHR": {
+      "name": "Chorsu gallery",
+      "icon": "🖼️",
+      "blurb": "Art under an old trading dome.",
+      "at": [
+        39.656,
+        66.976
+      ]
+    },
+    "ATS": {
+      "name": "Amir Temur statue",
+      "icon": "🗿",
+      "blurb": "The conqueror on his throne.",
+      "at": [
+        39.651,
+        66.968
+      ]
+    },
+    "RUS": {
+      "name": "Russian quarter boulevards",
+      "icon": "🌳",
+      "blurb": "Tsarist-era streets of plane trees.",
+      "at": [
+        39.65,
+        66.955
+      ]
+    },
+    "HAD": {
+      "name": "Hoja Abdu Darun",
+      "icon": "🕌",
+      "blurb": "A quiet shrine with a pool and old trees.",
+      "at": [
+        39.65,
+        66.99
+      ]
+    },
+    "ISH": {
+      "name": "Ishratkhana mausoleum",
+      "icon": "🏚️",
+      "blurb": "A ruined Timurid tomb.",
+      "at": [
+        39.645,
+        66.99
+      ]
+    },
+    "MAT": {
+      "name": "Al-Maturidi mausoleum",
+      "icon": "🕌",
+      "blurb": "The tomb of a great theologian.",
+      "at": [
+        39.64,
+        66.99
       ]
     },
     "AFR": {
@@ -270,6 +351,51 @@
       "at": [
         39.687,
         66.91
+      ]
+    },
+    "LAG": {
+      "name": "Lagman",
+      "icon": "🍜",
+      "blurb": "Hand-pulled noodles with lamb.",
+      "at": [
+        39.655,
+        66.97
+      ]
+    },
+    "DRY": {
+      "name": "Dried fruit stalls",
+      "icon": "🍑",
+      "blurb": "Apricots and raisins by the kilo.",
+      "at": [
+        39.66,
+        66.98
+      ]
+    },
+    "CER": {
+      "name": "Ceramics workshop",
+      "icon": "🏺",
+      "blurb": "Blue Samarkand pottery being glazed.",
+      "at": [
+        39.66,
+        66.98
+      ]
+    },
+    "COO": {
+      "name": "Uzbek cooking class",
+      "icon": "🧑‍🍳",
+      "blurb": "Make plov in a family courtyard.",
+      "at": [
+        39.655,
+        66.975
+      ]
+    },
+    "HAL": {
+      "name": "Halva",
+      "icon": "🍬",
+      "blurb": "Sweets from the bazaar.",
+      "at": [
+        39.66,
+        66.98
       ]
     },
     "SHS": {
@@ -461,6 +587,114 @@
         66.9838
       ]
     },
+    "CHM": {
+      "name": "Chor Minor, Bukhara",
+      "icon": "🕌",
+      "blurb": "A gatehouse with four turquoise minarets.",
+      "at": [
+        39.776,
+        64.42
+      ]
+    },
+    "SMD": {
+      "name": "Samanid mausoleum, Bukhara",
+      "icon": "🧱",
+      "blurb": "A tenth-century tomb of patterned brick.",
+      "at": [
+        39.777,
+        64.4
+      ]
+    },
+    "KHM": {
+      "name": "Khast Imam, Tashkent",
+      "icon": "🕌",
+      "blurb": "The oldest Quran in a Tashkent library.",
+      "at": [
+        41.34,
+        69.24
+      ]
+    },
+    "DTL": {
+      "name": "Dorut Tilovat, Shahrisabz",
+      "icon": "🕌",
+      "blurb": "The Timurid family mosque and tombs.",
+      "at": [
+        39.05,
+        66.833
+      ]
+    },
+    "TKP": {
+      "name": "Takhtakaracha pass",
+      "icon": "⛰️",
+      "blurb": "The mountain road between Samarkand and Shahrisabz.",
+      "at": [
+        39.3,
+        66.917
+      ]
+    },
+    "CCH": {
+      "name": "Chor-Chinor garden, Urgut",
+      "icon": "🌳",
+      "blurb": "Ancient plane trees by a spring above the bazaar.",
+      "at": [
+        39.398,
+        67.255
+      ]
+    },
+    "NFT": {
+      "name": "Nurata fortress and spring",
+      "icon": "🏰",
+      "blurb": "Alexander's fort above a holy fish pool.",
+      "at": [
+        40.56,
+        65.689
+      ]
+    },
+    "ASR": {
+      "name": "Asraf village",
+      "icon": "🏡",
+      "blurb": "A mountain village of walnut groves and homestays.",
+      "at": [
+        40.433,
+        66.3
+      ]
+    },
+    "PJB": {
+      "name": "Penjikent bazaar",
+      "icon": "🧺",
+      "blurb": "The market town over the border.",
+      "at": [
+        39.494,
+        67.609
+      ]
+    },
+    "MRG": {
+      "name": "Marguzor lake",
+      "icon": "🏞️",
+      "blurb": "The first and largest of the Seven Lakes.",
+      "at": [
+        39.143,
+        67.979
+      ]
+    },
+    "KKP": {
+      "name": "Khudayar Khan palace, Kokand",
+      "icon": "🏯",
+      "blurb": "A tiled palace at the gate of the valley.",
+      "at": [
+        40.535,
+        70.943
+      ]
+    },
+    "YDG": {
+      "name": "Yodgorlik silk factory, Margilan",
+      "icon": "🧵",
+      "blurb": "Ikat silk dyed and woven by hand.",
+      "at": [
+        40.471,
+        71.724
+      ]
+    },
     "$AFR": {
       "name": "Afrosiyob high-speed train",
       "icon": "🚄",
@@ -480,6 +714,16 @@
       "name": "Flight to Khiva",
       "icon": "✈️",
       "blurb": "Flight."
+    },
+    "$NUB": {
+      "name": "Shared taxi to Nurata",
+      "icon": "🚕",
+      "blurb": "North over the steppe to the lake camps."
+    },
+    "$FGT": {
+      "name": "Train to the Fergana Valley",
+      "icon": "🚆",
+      "blurb": "Through the Kamchik tunnel from Tashkent."
     }
   }
 }

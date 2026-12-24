@@ -83,6 +83,42 @@
         145.755
       ]
     },
+    "CAG": {
+      "name": "Cairns Art Gallery",
+      "icon": "🖼️",
+      "blurb": "North Queensland art in the old customs house.",
+      "at": [
+        -16.922,
+        145.779
+      ]
+    },
+    "TAN": {
+      "name": "Tanks Arts Centre",
+      "icon": "🎶",
+      "blurb": "Concerts in WWII fuel tanks.",
+      "at": [
+        -16.9,
+        145.749
+      ]
+    },
+    "CMU": {
+      "name": "Cairns Museum",
+      "icon": "🏛️",
+      "blurb": "The city's story from the gold rush on.",
+      "at": [
+        -16.921,
+        145.775
+      ]
+    },
+    "MUD": {
+      "name": "Muddy's playground",
+      "icon": "🛝",
+      "blurb": "A water park on the Esplanade.",
+      "at": [
+        -16.912,
+        145.771
+      ]
+    },
     "OUT": {
       "name": "Outer reef snorkel",
       "icon": "🤿",
@@ -254,6 +290,42 @@
         145.56
       ]
     },
+    "YOR": {
+      "name": "Yorkeys Knob",
+      "icon": "⛵",
+      "blurb": "A quiet bay with a sailing club.",
+      "at": [
+        -16.807,
+        145.718
+      ]
+    },
+    "CLI": {
+      "name": "Clifton Beach",
+      "icon": "🏖️",
+      "blurb": "A palm-lined beach north of the city.",
+      "at": [
+        -16.765,
+        145.672
+      ]
+    },
+    "MAC": {
+      "name": "Macrossan Street",
+      "icon": "🍹",
+      "blurb": "Port Douglas' main street of cafés.",
+      "at": [
+        -16.484,
+        145.465
+      ]
+    },
+    "PDM": {
+      "name": "Port Douglas Sunday market",
+      "icon": "🧺",
+      "blurb": "Stalls under the fig trees by the water.",
+      "at": [
+        -16.482,
+        145.462
+      ]
+    },
     "KUR": {
       "name": "Kuranda village",
       "icon": "🛍️",
@@ -342,6 +414,51 @@
       "at": [
         -16.1,
         145.44
+      ]
+    },
+    "KOA": {
+      "name": "Kuranda Koala Gardens",
+      "icon": "🐨",
+      "blurb": "Koalas and wallabies in the village.",
+      "at": [
+        -16.818,
+        145.635
+      ]
+    },
+    "RFN": {
+      "name": "Rainforestation",
+      "icon": "🦘",
+      "blurb": "Army Duck rides and Pamagirri dancers.",
+      "at": [
+        -16.812,
+        145.613
+      ]
+    },
+    "KMK": {
+      "name": "Kuranda markets",
+      "icon": "🛍️",
+      "blurb": "Craft markets in the rainforest.",
+      "at": [
+        -16.819,
+        145.637
+      ]
+    },
+    "JIN": {
+      "name": "Jindalba boardwalk",
+      "icon": "🌿",
+      "blurb": "A rainforest walk in the Daintree lowlands.",
+      "at": [
+        -16.12,
+        145.43
+      ]
+    },
+    "DIC": {
+      "name": "Daintree Ice Cream Company",
+      "icon": "🍨",
+      "blurb": "Tropical fruit ice creams on a farm.",
+      "at": [
+        -16.193,
+        145.411
       ]
     },
     "ATH": {
@@ -452,6 +569,42 @@
         145.77
       ]
     },
+    "YUN": {
+      "name": "Yungaburra",
+      "icon": "🏘️",
+      "blurb": "A heritage village on the Tablelands.",
+      "at": [
+        -17.271,
+        145.582
+      ]
+    },
+    "LBA": {
+      "name": "Lake Barrine",
+      "icon": "🛶",
+      "blurb": "A crater lake with a teahouse.",
+      "at": [
+        -17.248,
+        145.638
+      ]
+    },
+    "GAL": {
+      "name": "Gallo Dairyland",
+      "icon": "🧀",
+      "blurb": "Cheese and chocolate on a dairy farm.",
+      "at": [
+        -17.205,
+        145.44
+      ]
+    },
+    "GRG": {
+      "name": "Granite Gorge",
+      "icon": "🪨",
+      "blurb": "Rock wallabies among granite boulders.",
+      "at": [
+        -17.036,
+        145.343
+      ]
+    },
     "$SKY": {
       "name": "Skyrail Rainforest Cableway",
       "icon": "🚡",
@@ -462,15 +615,35 @@
       "icon": "🚂",
       "blurb": "A heritage train climbing past waterfalls through the rainforest."
     },
-    "$CAT": {
-      "name": "Reef catamaran",
-      "icon": "🛥️",
-      "blurb": "Fast catamarans to the reef and islands."
+    "$SBS": {
+      "name": "Sunbus to the beaches",
+      "icon": "🚌",
+      "blurb": "City buses north to Palm Cove."
     },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "A rental car for the coast road and the Tablelands."
+    "$PDS": {
+      "name": "Port Douglas shuttle",
+      "icon": "🚐",
+      "blurb": "Coaches up the coast road to Port Douglas."
+    },
+    "$DTC": {
+      "name": "Coach to the Daintree",
+      "icon": "🚐",
+      "blurb": "North from Port Douglas to the river ferry."
+    },
+    "$RFF": {
+      "name": "Reef Fleet ferry",
+      "icon": "⛴️",
+      "blurb": "Boats from the Cairns marina to the reef."
+    },
+    "$TBL": {
+      "name": "Tablelands bus",
+      "icon": "🚌",
+      "blurb": "Up the range to Kuranda, Mareeba and Atherton."
+    },
+    "$BRU": {
+      "name": "Coach down the Bruce Highway",
+      "icon": "🚌",
+      "blurb": "South past Babinda to Innisfail and Tully."
     }
   }
 }

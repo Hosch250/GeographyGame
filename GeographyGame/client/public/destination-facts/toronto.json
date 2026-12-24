@@ -83,6 +83,24 @@
         -79.354
       ]
     },
+    "FOY": {
+      "name": "Fort York",
+      "icon": "🏰",
+      "blurb": "Where the Americans burned the town in 1813.",
+      "at": [
+        43.639,
+        -79.403
+      ]
+    },
+    "TTP": {
+      "name": "Tommy Thompson Park",
+      "icon": "🦢",
+      "blurb": "A wild bird spit built from rubble.",
+      "at": [
+        43.63,
+        -79.33
+      ]
+    },
     "STL": {
       "name": "St Lawrence Market",
       "icon": "🧺",
@@ -180,6 +198,24 @@
       "at": [
         43.648,
         -79.4
+      ]
+    },
+    "ALL": {
+      "name": "Allan Gardens conservatory",
+      "icon": "🌺",
+      "blurb": "Victorian glasshouses of palms and cacti.",
+      "at": [
+        43.662,
+        -79.374
+      ]
+    },
+    "LIB": {
+      "name": "Toronto Reference Library",
+      "icon": "📚",
+      "blurb": "A soaring atrium of books in Yorkville.",
+      "at": [
+        43.672,
+        -79.387
       ]
     },
     "ROM": {
@@ -324,6 +360,15 @@
       "at": [
         43.6488,
         -79.3718
+      ]
+    },
+    "TRB": {
+      "name": "Trinity Bellwoods",
+      "icon": "🌳",
+      "blurb": "The neighbourhood's favourite park.",
+      "at": [
+        43.648,
+        -79.414
       ]
     },
     "CAS": {
@@ -488,15 +533,59 @@
         -79.6248
       ]
     },
-    "$TTC": {
-      "name": "TTC subway",
-      "icon": "🚇",
-      "blurb": "Subway."
+    "SJM": {
+      "name": "St Jacobs farmers' market",
+      "icon": "🧺",
+      "blurb": "Mennonite buggies and pies.",
+      "at": [
+        43.51,
+        -80.56
+      ]
     },
-    "$STC": {
-      "name": "Streetcar",
-      "icon": "🚋",
-      "blurb": "Streetcar."
+    "HAM": {
+      "name": "Hamilton waterfalls",
+      "icon": "💧",
+      "blurb": "The city of a hundred waterfalls.",
+      "at": [
+        43.255,
+        -79.87
+      ]
+    },
+    "MUS": {
+      "name": "Muskoka lakes",
+      "icon": "🛶",
+      "blurb": "Cottage country lakes and a steamship.",
+      "at": [
+        45.04,
+        -79.31
+      ]
+    },
+    "COL": {
+      "name": "Blue Mountain and Collingwood",
+      "icon": "⛷️",
+      "blurb": "Ski slopes and trails above Georgian Bay.",
+      "at": [
+        44.5,
+        -80.217
+      ]
+    },
+    "TOB": {
+      "name": "Tobermory and the Bruce",
+      "icon": "🏝️",
+      "blurb": "Turquoise water and the Grotto.",
+      "at": [
+        45.255,
+        -81.664
+      ]
+    },
+    "THI": {
+      "name": "Thousand Islands",
+      "icon": "🛥️",
+      "blurb": "Island castles in the St Lawrence.",
+      "at": [
+        44.33,
+        -76.16
+      ]
     },
     "$FER": {
       "name": "Island ferry",
@@ -508,10 +597,75 @@
       "icon": "🚆",
       "blurb": "Airport train."
     },
-    "$GOT": {
-      "name": "GO Train",
+    "$L1": {
+      "name": "Line 1 subway",
+      "icon": "🚇",
+      "blurb": "Up Yonge and University from Union Station."
+    },
+    "$L2": {
+      "name": "Line 2 Bloor-Danforth",
+      "icon": "🚇",
+      "blurb": "East to west under Bloor Street."
+    },
+    "$504": {
+      "name": "King streetcar",
+      "icon": "🚋",
+      "blurb": "Along King Street from Liberty Village to Leslieville."
+    },
+    "$501": {
+      "name": "Queen streetcar",
+      "icon": "🚋",
+      "blurb": "The long Queen Street line to the Beaches."
+    },
+    "$510": {
+      "name": "Spadina streetcar",
+      "icon": "🚋",
+      "blurb": "From the waterfront up through Chinatown."
+    },
+    "$BUS": {
+      "name": "Bus to the Science Centre",
+      "icon": "🚌",
+      "blurb": "North from Broadview through Flemingdon Park."
+    },
+    "$GON": {
+      "name": "GO train to Niagara",
       "icon": "🚆",
-      "blurb": "GO Train."
+      "blurb": "Round the lake to the falls."
+    },
+    "$GOL": {
+      "name": "GO Lakeshore East",
+      "icon": "🚆",
+      "blurb": "East along the lake to the Bluffs and the Rouge."
+    },
+    "$GOH": {
+      "name": "GO train to Hamilton",
+      "icon": "🚆",
+      "blurb": "West round the lake."
+    },
+    "$GOK": {
+      "name": "Train west to Stratford",
+      "icon": "🚆",
+      "blurb": "Through Kitchener to Stratford."
+    },
+    "$WON": {
+      "name": "GO bus to Wonderland",
+      "icon": "🚌",
+      "blurb": "North to the theme park."
+    },
+    "$ONT": {
+      "name": "Bus to Muskoka and Algonquin",
+      "icon": "🚌",
+      "blurb": "North to cottage country."
+    },
+    "$COL": {
+      "name": "Bus to Collingwood and Tobermory",
+      "icon": "🚌",
+      "blurb": "North-west to Georgian Bay."
+    },
+    "$VIA": {
+      "name": "VIA to Kingston",
+      "icon": "🚆",
+      "blurb": "East along the lake."
     }
   }
 }

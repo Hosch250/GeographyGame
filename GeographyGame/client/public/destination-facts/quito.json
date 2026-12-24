@@ -119,6 +119,33 @@
         -78.511
       ]
     },
+    "MCI": {
+      "name": "Museo de la Ciudad",
+      "icon": "🏛️",
+      "blurb": "Quito's story in an old hospital.",
+      "at": [
+        -0.223,
+        -78.515
+      ]
+    },
+    "SAG": {
+      "name": "San Agustín monastery",
+      "icon": "⛪",
+      "blurb": "Cloisters where independence was signed.",
+      "at": [
+        -0.219,
+        -78.511
+      ]
+    },
+    "HPA": {
+      "name": "Helado de paila",
+      "icon": "🍨",
+      "blurb": "Sorbet spun in a brass pan on ice.",
+      "at": [
+        -0.221,
+        -78.513
+      ]
+    },
     "MAR": {
       "name": "La Mariscal",
       "icon": "🍺",
@@ -180,6 +207,33 @@
       "at": [
         -0.208,
         -78.485
+      ]
+    },
+    "SCL": {
+      "name": "Santa Clara market",
+      "icon": "🥭",
+      "blurb": "Fruit juices and lunch stalls.",
+      "at": [
+        -0.205,
+        -78.497
+      ]
+    },
+    "MUN": {
+      "name": "National Museum",
+      "icon": "🏺",
+      "blurb": "Pre-Columbian gold and colonial art.",
+      "at": [
+        -0.21,
+        -78.495
+      ]
+    },
+    "FOC": {
+      "name": "Plaza Foch at night",
+      "icon": "🍻",
+      "blurb": "Bars and music in La Mariscal.",
+      "at": [
+        -0.203,
+        -78.49
       ]
     },
     "TEL": {
@@ -416,6 +470,42 @@
         -78.3575
       ]
     },
+    "CTC": {
+      "name": "Cotacachi leather town",
+      "icon": "👜",
+      "blurb": "A town of leather shops below the volcano.",
+      "at": [
+        0.302,
+        -78.264
+      ]
+    },
+    "BTH": {
+      "name": "Baños hot baths",
+      "icon": "♨️",
+      "blurb": "Volcanic pools under a waterfall.",
+      "at": [
+        -1.395,
+        -78.42
+      ]
+    },
+    "RCB": {
+      "name": "Waterfall road by bike",
+      "icon": "🚴",
+      "blurb": "Downhill past the waterfalls towards Puyo.",
+      "at": [
+        -1.4,
+        -78.35
+      ]
+    },
+    "MCH": {
+      "name": "Mindo chocolate tour",
+      "icon": "🍫",
+      "blurb": "Bean to bar in the cloud forest.",
+      "at": [
+        -0.05,
+        -78.775
+      ]
+    },
     "LOC": {
       "name": "Locro de papa",
       "icon": "🥔",
@@ -443,25 +533,83 @@
         -78.507
       ]
     },
+    "FAN": {
+      "name": "Fanesca",
+      "icon": "🥣",
+      "blurb": "The Easter soup of twelve grains.",
+      "at": [
+        -0.22,
+        -78.51
+      ]
+    },
+    "ENC": {
+      "name": "Encebollado",
+      "icon": "🐟",
+      "blurb": "The fish soup Quiteños swear by.",
+      "at": [
+        -0.2,
+        -78.49
+      ]
+    },
     "$TRO": {
       "name": "Trolebús",
       "icon": "🚎",
-      "blurb": "Trolleybus."
+      "blurb": "Trolleybuses through the long valley."
     },
     "$MET": {
       "name": "Quito Metro",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "The new metro under the city."
     },
-    "$TRN": {
-      "name": "Tren Ecuador",
-      "icon": "🚂",
-      "blurb": "Tourist train."
-    },
-    "$BUS": {
-      "name": "Intercity bus",
+    "$MDM": {
+      "name": "Bus to Mitad del Mundo",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "North from La Ofelia to the equator."
+    },
+    "$AIR": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "Down from Tababela to the city."
+    },
+    "$BNO": {
+      "name": "Bus to Otavalo",
+      "icon": "🚌",
+      "blurb": "North from Carcelén terminal."
+    },
+    "$BMI": {
+      "name": "Bus to Mindo",
+      "icon": "🚌",
+      "blurb": "Down the western slope to the cloud forest."
+    },
+    "$BLA": {
+      "name": "Bus to Latacunga",
+      "icon": "🚌",
+      "blurb": "South from Quitumbe along the Avenue of the Volcanoes."
+    },
+    "$BBA": {
+      "name": "Bus to Baños",
+      "icon": "🚌",
+      "blurb": "South via Ambato to Baños."
+    },
+    "$BRI": {
+      "name": "Bus to Riobamba",
+      "icon": "🚌",
+      "blurb": "South to Chimborazo and Alausí."
+    },
+    "$BTE": {
+      "name": "Bus east to Tena",
+      "icon": "🚌",
+      "blurb": "Over the Andes past Papallacta into the Amazon."
+    },
+    "$FCU": {
+      "name": "Flight to Cuenca",
+      "icon": "✈️",
+      "blurb": "A short hop south."
+    },
+    "$FGA": {
+      "name": "Flight to the Galápagos",
+      "icon": "✈️",
+      "blurb": "Out over the Pacific to the islands."
     }
   }
 }

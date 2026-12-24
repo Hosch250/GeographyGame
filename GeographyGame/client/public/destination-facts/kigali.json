@@ -191,6 +191,114 @@
         30.1395
       ]
     },
+    "RAM": {
+      "name": "Rwanda Art Museum",
+      "icon": "🖼️",
+      "blurb": "Contemporary art in the old presidential palace.",
+      "at": [
+        -1.966,
+        30.177
+      ]
+    },
+    "GRM": {
+      "name": "Nyamirambo Green Mosque",
+      "icon": "🕌",
+      "blurb": "Kigali's oldest mosque.",
+      "at": [
+        -1.98,
+        30.045
+      ]
+    },
+    "HEA": {
+      "name": "Heaven restaurant terrace",
+      "icon": "🌇",
+      "blurb": "Dinner over the city's hills.",
+      "at": [
+        -1.953,
+        30.064
+      ]
+    },
+    "BEL": {
+      "name": "Belgian peacekeepers memorial",
+      "icon": "🕯️",
+      "blurb": "Camp Kigali, where ten soldiers died in 1994.",
+      "at": [
+        -1.954,
+        30.06
+      ]
+    },
+    "IVK": {
+      "name": "Ivuka Arts",
+      "icon": "🎨",
+      "blurb": "An artists' collective in Kacyiru.",
+      "at": [
+        -1.94,
+        30.106
+      ]
+    },
+    "INZ": {
+      "name": "Inzora Rooftop Café",
+      "icon": "☕",
+      "blurb": "Books and coffee above Kiyovu.",
+      "at": [
+        -1.95,
+        30.104
+      ]
+    },
+    "IMI": {
+      "name": "Imigongo art workshop",
+      "icon": "🐄",
+      "blurb": "Geometric paintings made from cow dung.",
+      "at": [
+        -1.948,
+        30.1
+      ]
+    },
+    "NYD": {
+      "name": "Nyandungu Eco-Park",
+      "icon": "🌿",
+      "blurb": "Restored wetland trails on the edge of the city.",
+      "at": [
+        -1.945,
+        30.148
+      ]
+    },
+    "KCT": {
+      "name": "Kigali City Tower",
+      "icon": "🏙️",
+      "blurb": "The view from downtown's tallest building.",
+      "at": [
+        -1.946,
+        30.06
+      ]
+    },
+    "NBG": {
+      "name": "Nyabugogo market",
+      "icon": "🧺",
+      "blurb": "The bustling market by the bus park.",
+      "at": [
+        -1.938,
+        30.044
+      ]
+    },
+    "KCZ": {
+      "name": "Car-free zone",
+      "icon": "🚶",
+      "blurb": "Downtown's pedestrian boulevard.",
+      "at": [
+        -1.947,
+        30.061
+      ]
+    },
+    "BBE": {
+      "name": "Banana beer tasting",
+      "icon": "🍺",
+      "blurb": "Urwagwa, the home-brewed banana beer.",
+      "at": [
+        -1.95,
+        30.06
+      ]
+    },
     "NYZ": {
       "name": "Nyanza King's Palace and the inyambo cows",
       "icon": "🐄",
@@ -254,6 +362,15 @@
         29.11
       ]
     },
+    "HUY": {
+      "name": "Huye town",
+      "icon": "🎓",
+      "blurb": "Rwanda's university town and cathedral.",
+      "at": [
+        -2.597,
+        29.74
+      ]
+    },
     "GIS": {
       "name": "Gisenyi beach",
       "icon": "🏖️",
@@ -315,6 +432,24 @@
       "at": [
         -2.2,
         29.28
+      ]
+    },
+    "PBM": {
+      "name": "Petite Barrière market",
+      "icon": "🛒",
+      "blurb": "The busy border crossing into Goma.",
+      "at": [
+        -1.687,
+        29.256
+      ]
+    },
+    "KMC": {
+      "name": "Kibuye church memorial",
+      "icon": "🕯️",
+      "blurb": "A lakeside church and memorial.",
+      "at": [
+        -2.06,
+        29.35
       ]
     },
     "GOR": {
@@ -389,6 +524,33 @@
         29.73
       ]
     },
+    "MUM": {
+      "name": "Musanze market",
+      "icon": "🥔",
+      "blurb": "Potatoes and produce from the volcanic soils.",
+      "at": [
+        -1.5,
+        29.635
+      ]
+    },
+    "BUH": {
+      "name": "Buhanga eco-park",
+      "icon": "🌳",
+      "blurb": "A sacred forest of ancient kings.",
+      "at": [
+        -1.477,
+        29.611
+      ]
+    },
+    "RRC": {
+      "name": "Red Rocks cultural centre",
+      "icon": "🥁",
+      "blurb": "Village life, drumming and crafts.",
+      "at": [
+        -1.465,
+        29.57
+      ]
+    },
     "AKA": {
       "name": "Akagera Big Five safari",
       "icon": "🦁",
@@ -416,25 +578,67 @@
         30.7
       ]
     },
+    "MUH": {
+      "name": "Lake Muhazi lunch",
+      "icon": "🐟",
+      "blurb": "Tilapia by a long, quiet lake.",
+      "at": [
+        -1.84,
+        30.32
+      ]
+    },
+    "UWI": {
+      "name": "Uwinka visitor centre",
+      "icon": "🌳",
+      "blurb": "The rangers' base on the forest ridge.",
+      "at": [
+        -2.477,
+        29.2
+      ]
+    },
+    "NYG": {
+      "name": "Nyamagabe town",
+      "icon": "🏘️",
+      "blurb": "A hill town on the road to Nyungwe.",
+      "at": [
+        -2.476,
+        29.565
+      ]
+    },
     "$MOT": {
       "name": "Moto taxi",
       "icon": "🛵",
-      "blurb": "Motorbike taxis."
+      "blurb": "A helmet and a ride out of town."
     },
-    "$BUS": {
-      "name": "City bus",
+    "$VOL": {
+      "name": "Bus to Musanze",
       "icon": "🚌",
-      "blurb": "City buses."
+      "blurb": "North-west into the volcano country."
     },
-    "$CST": {
-      "name": "Coaster to the lakes",
-      "icon": "🚐",
-      "blurb": "Minibuses."
+    "$RUB": {
+      "name": "Bus to Rubavu",
+      "icon": "🚌",
+      "blurb": "On to the lakeshore at Gisenyi."
     },
-    "$FLT": {
-      "name": "Helicopter to Volcanoes",
-      "icon": "🚁",
-      "blurb": "Helicopter."
+    "$KAR": {
+      "name": "Bus to Karongi",
+      "icon": "🚌",
+      "blurb": "West to Kibuye on Lake Kivu."
+    },
+    "$HUY": {
+      "name": "Bus to Huye",
+      "icon": "🚌",
+      "blurb": "South to the royal capital and the university."
+    },
+    "$AKA": {
+      "name": "Safari drive to Akagera",
+      "icon": "🚙",
+      "blurb": "East to the savannah park."
+    },
+    "$FKA": {
+      "name": "Flight to Kamembe",
+      "icon": "✈️",
+      "blurb": "A short hop west to the tea country."
     }
   }
 }

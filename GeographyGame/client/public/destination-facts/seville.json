@@ -83,6 +83,15 @@
         -5.9895
       ]
     },
+    "MUR": {
+      "name": "Murillo Gardens",
+      "icon": "🌳",
+      "blurb": "Shady gardens beside the old Jewish quarter.",
+      "at": [
+        37.383,
+        -5.988
+      ]
+    },
     "SET": {
       "name": "Las Setas (Metropol Parasol) at sunset",
       "icon": "🍄",
@@ -153,6 +162,24 @@
       "at": [
         37.4,
         -5.994
+      ]
+    },
+    "FER": {
+      "name": "Calle Feria market",
+      "icon": "🧺",
+      "blurb": "A Thursday flea market and an old food hall.",
+      "at": [
+        37.398,
+        -5.99
+      ]
+    },
+    "GPO": {
+      "name": "Basílica del Gran Poder",
+      "icon": "⛪",
+      "blurb": "Seville's most revered Holy Week image.",
+      "at": [
+        37.398,
+        -5.995
       ]
     },
     "PES": {
@@ -281,6 +308,24 @@
         -6.001
       ]
     },
+    "CMA": {
+      "name": "Capilla de los Marineros",
+      "icon": "⛵",
+      "blurb": "The sailors' chapel of the Esperanza de Triana.",
+      "at": [
+        37.385,
+        -6.003
+      ]
+    },
+    "CMU": {
+      "name": "Triana Ceramics Centre",
+      "icon": "🏺",
+      "blurb": "Tiles and kilns in an old pottery.",
+      "at": [
+        37.384,
+        -6.004
+      ]
+    },
     "FLA": {
       "name": "Flamenco tablao",
       "icon": "💃",
@@ -353,6 +398,42 @@
         -5.996
       ]
     },
+    "MON": {
+      "name": "Montaditos",
+      "icon": "🥪",
+      "blurb": "Little sandwiches at a standing bar.",
+      "at": [
+        37.389,
+        -5.993
+      ]
+    },
+    "SLM": {
+      "name": "Salmorejo",
+      "icon": "🍅",
+      "blurb": "Cold tomato cream with jamón and egg.",
+      "at": [
+        37.389,
+        -5.992
+      ]
+    },
+    "ESP": {
+      "name": "Espinacas con garbanzos",
+      "icon": "🥘",
+      "blurb": "Spinach and chickpeas, a Moorish legacy.",
+      "at": [
+        37.388,
+        -5.994
+      ]
+    },
+    "CDM": {
+      "name": "Casa de la Memoria",
+      "icon": "💃",
+      "blurb": "Intimate flamenco in a patio.",
+      "at": [
+        37.393,
+        -5.991
+      ]
+    },
     "ISL": {
       "name": "Isla Mágica",
       "icon": "🎢",
@@ -387,6 +468,15 @@
       "at": [
         37.444,
         -6.046
+      ]
+    },
+    "TSV": {
+      "name": "Torre Sevilla lookout",
+      "icon": "🏙️",
+      "blurb": "The view from the city's only skyscraper.",
+      "at": [
+        37.397,
+        -6.009
       ]
     },
     "COR": {
@@ -479,30 +569,83 @@
         -5.8931
       ]
     },
-    "$TRM": {
+    "ACN": {
+      "name": "Sierra de Aracena",
+      "icon": "🌰",
+      "blurb": "Chestnut woods, jamón villages and a cave.",
+      "at": [
+        37.893,
+        -6.561
+      ]
+    },
+    "MLG": {
+      "name": "Málaga",
+      "icon": "🎨",
+      "blurb": "The Picasso Museum and the Alcazaba.",
+      "at": [
+        36.721,
+        -4.421
+      ]
+    },
+    "$T1": {
       "name": "Metrocentro tram",
       "icon": "🚋",
-      "blurb": "Tram."
+      "blurb": "From Plaza Nueva past the cathedral to San Bernardo."
     },
-    "$MET": {
-      "name": "Seville Metro",
+    "$M1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "Under the river to Los Remedios."
     },
     "$CAR": {
       "name": "Horse carriage",
-      "icon": "🐴",
-      "blurb": "Carriage."
-    },
-    "$AVE": {
-      "name": "AVE from Santa Justa",
-      "icon": "🚄",
-      "blurb": "High-speed train."
+      "icon": "🐎",
+      "blurb": "From the cathedral through María Luisa Park."
     },
     "$BIK": {
       "name": "Sevici bike",
       "icon": "🚲",
-      "blurb": "Bike."
+      "blurb": "City bikes along the river paths."
+    },
+    "$C2": {
+      "name": "Bus to the Cartuja",
+      "icon": "🚌",
+      "blurb": "Round the old Expo island."
+    },
+    "$EA": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "From the airport to Plaza de Armas."
+    },
+    "$AVC": {
+      "name": "AVE to Córdoba and Málaga",
+      "icon": "🚄",
+      "blurb": "East from Santa Justa."
+    },
+    "$CAD": {
+      "name": "Train to Jerez and Cádiz",
+      "icon": "🚆",
+      "blurb": "South to the sherry towns and the sea."
+    },
+    "$GRA": {
+      "name": "Bus to Granada",
+      "icon": "🚌",
+      "blurb": "East from Plaza de Armas."
+    },
+    "$RON": {
+      "name": "Bus to Ronda and the white villages",
+      "icon": "🚌",
+      "blurb": "South from Prado de San Sebastián."
+    },
+    "$OSU": {
+      "name": "Bus to Carmona and Osuna",
+      "icon": "🚌",
+      "blurb": "East across the plain."
+    },
+    "$DON": {
+      "name": "Bus to Doñana and Aracena",
+      "icon": "🚌",
+      "blurb": "West from Plaza de Armas."
     }
   }
 }

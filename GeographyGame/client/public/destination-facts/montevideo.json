@@ -119,6 +119,33 @@
         -56.2118
       ]
     },
+    "ZAB": {
+      "name": "Plaza Zabala",
+      "icon": "🌳",
+      "blurb": "A shady square on the old town's edge.",
+      "at": [
+        -34.907,
+        -56.207
+      ]
+    },
+    "CAB": {
+      "name": "Cabildo",
+      "icon": "🏛️",
+      "blurb": "The colonial town hall.",
+      "at": [
+        -34.906,
+        -56.204
+      ]
+    },
+    "GUR": {
+      "name": "Gurvich Museum",
+      "icon": "🎨",
+      "blurb": "Constructivist art by Torres García's pupil.",
+      "at": [
+        -34.907,
+        -56.203
+      ]
+    },
     "AVE": {
       "name": "Avenida 18 de Julio",
       "icon": "🛍️",
@@ -180,6 +207,33 @@
       "at": [
         -34.905,
         -56.187
+      ]
+    },
+    "IMM": {
+      "name": "Palacio Municipal lookout",
+      "icon": "🏙️",
+      "blurb": "A free view from the city hall roof.",
+      "at": [
+        -34.905,
+        -56.186
+      ]
+    },
+    "FER": {
+      "name": "Mercado Ferrando",
+      "icon": "🍷",
+      "blurb": "A food hall in an old building.",
+      "at": [
+        -34.902,
+        -56.177
+      ]
+    },
+    "ABU": {
+      "name": "Mercado de la Abundancia",
+      "icon": "🥘",
+      "blurb": "Tango and lunch in a market hall.",
+      "at": [
+        -34.901,
+        -56.188
       ]
     },
     "RAM": {
@@ -263,6 +317,15 @@
         -56.152
       ]
     },
+    "PGO": {
+      "name": "Punta Gorda",
+      "icon": "🌅",
+      "blurb": "A headland of sunsets and the Virgin.",
+      "at": [
+        -34.899,
+        -56.09
+      ]
+    },
     "PRA": {
       "name": "Parque Rodó",
       "icon": "🌳",
@@ -326,6 +389,42 @@
         -56.188
       ]
     },
+    "MNA": {
+      "name": "National Museum of Visual Arts",
+      "icon": "🖼️",
+      "blurb": "Uruguayan painting in Parque Rodó.",
+      "at": [
+        -34.912,
+        -56.164
+      ]
+    },
+    "BLA": {
+      "name": "Museo Blanes",
+      "icon": "🖌️",
+      "blurb": "Historical painting in a Prado villa.",
+      "at": [
+        -34.861,
+        -56.209
+      ]
+    },
+    "JJA": {
+      "name": "Japanese Garden",
+      "icon": "🎋",
+      "blurb": "Koi ponds behind the Blanes museum.",
+      "at": [
+        -34.861,
+        -56.208
+      ]
+    },
+    "JBO": {
+      "name": "Botanical Garden",
+      "icon": "🌿",
+      "blurb": "Trees from every corner of Uruguay.",
+      "at": [
+        -34.86,
+        -56.2
+      ]
+    },
     "COL": {
       "name": "Colonia del Sacramento",
       "icon": "🏘️",
@@ -333,6 +432,24 @@
       "at": [
         -34.471,
         -57.844
+      ]
+    },
+    "CAE": {
+      "name": "Canelones wineries",
+      "icon": "🍇",
+      "blurb": "Wineries.",
+      "at": [
+        -34.6,
+        -56.2
+      ]
+    },
+    "PIR": {
+      "name": "Piriápolis",
+      "icon": "🏖️",
+      "blurb": "A resort town.",
+      "at": [
+        -34.87,
+        -55.27
       ]
     },
     "PDE": {
@@ -389,24 +506,6 @@
         -53.54
       ]
     },
-    "PIR": {
-      "name": "Piriápolis",
-      "icon": "🏖️",
-      "blurb": "A resort town.",
-      "at": [
-        -34.87,
-        -55.27
-      ]
-    },
-    "CAE": {
-      "name": "Canelones wineries",
-      "icon": "🍇",
-      "blurb": "Wineries.",
-      "at": [
-        -34.6,
-        -56.2
-      ]
-    },
     "MVD": {
       "name": "Carrasco Airport",
       "icon": "✈️",
@@ -416,25 +515,60 @@
         -56.0308
       ]
     },
-    "$BUQ": {
-      "name": "Buquebus to Buenos Aires",
-      "icon": "⛴️",
-      "blurb": "Ferry to Argentina."
-    },
-    "$COT": {
-      "name": "COT coach",
+    "$RAM": {
+      "name": "Bus along the Rambla",
       "icon": "🚌",
-      "blurb": "Coaches."
+      "blurb": "East along the river shore to Carrasco."
     },
-    "$BUS": {
-      "name": "City bus",
+    "$B18": {
+      "name": "Bus down 18 de Julio",
       "icon": "🚌",
-      "blurb": "City buses."
+      "blurb": "Up the main avenue from the old town."
     },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "Rental car."
+    "$BPR": {
+      "name": "Bus to the Prado",
+      "icon": "🚌",
+      "blurb": "North to the parks and villas."
+    },
+    "$BCE": {
+      "name": "Bus to the Cerro",
+      "icon": "🚌",
+      "blurb": "Round the bay to the fortress hill."
+    },
+    "$BRO": {
+      "name": "Bus to Parque Rodó",
+      "icon": "🚌",
+      "blurb": "South to the park and the beach."
+    },
+    "$AIR": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "From Carrasco airport to Tres Cruces."
+    },
+    "$COL": {
+      "name": "Bus to Colonia",
+      "icon": "🚌",
+      "blurb": "West to the colonial town."
+    },
+    "$PDE": {
+      "name": "Bus to Punta del Este",
+      "icon": "🚌",
+      "blurb": "East along the coast."
+    },
+    "$ROC": {
+      "name": "Bus to the Rocha coast",
+      "icon": "🚌",
+      "blurb": "Far east to the wild beaches."
+    },
+    "$CAE": {
+      "name": "Bus to Canelones",
+      "icon": "🚌",
+      "blurb": "North to the wine country."
+    },
+    "$JIB": {
+      "name": "Bus to José Ignacio",
+      "icon": "🚌",
+      "blurb": "East along the coast from Punta del Este."
     }
   }
 }

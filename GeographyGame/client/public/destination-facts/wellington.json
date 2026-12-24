@@ -74,6 +74,24 @@
         174.777
       ]
     },
+    "WRW": {
+      "name": "Writers Walk",
+      "icon": "📖",
+      "blurb": "Quotes in concrete along the harbour.",
+      "at": [
+        -41.29,
+        174.78
+      ]
+    },
+    "SOL": {
+      "name": "Solace in the Wind",
+      "icon": "🗿",
+      "blurb": "A bronze figure leaning into the wind.",
+      "at": [
+        -41.293,
+        174.785
+      ]
+    },
     "CUB": {
       "name": "Cuba Street",
       "icon": "🎨",
@@ -164,6 +182,69 @@
         174.7765
       ]
     },
+    "OGB": {
+      "name": "Old Government Buildings",
+      "icon": "🏛️",
+      "blurb": "One of the world's largest wooden buildings.",
+      "at": [
+        -41.278,
+        174.78
+      ]
+    },
+    "WCP": {
+      "name": "Wellington Cathedral",
+      "icon": "⛪",
+      "blurb": "A modern cathedral by Parliament.",
+      "at": [
+        -41.277,
+        174.777
+      ]
+    },
+    "HAN": {
+      "name": "Hannah's Laneway",
+      "icon": "🍫",
+      "blurb": "A lane of chocolate, doughnuts and street art.",
+      "at": [
+        -41.29,
+        174.775
+      ]
+    },
+    "WCF": {
+      "name": "Wellington Chocolate Factory",
+      "icon": "🍫",
+      "blurb": "Bean-to-bar chocolate.",
+      "at": [
+        -41.293,
+        174.777
+      ]
+    },
+    "GAR": {
+      "name": "Garage Project brewery",
+      "icon": "🍺",
+      "blurb": "Experimental beers in an old garage.",
+      "at": [
+        -41.299,
+        174.77
+      ]
+    },
+    "BOL": {
+      "name": "Bolton Street Cemetery",
+      "icon": "🪦",
+      "blurb": "The pioneers' cemetery by the Botanic Garden.",
+      "at": [
+        -41.278,
+        174.773
+      ]
+    },
+    "WST": {
+      "name": "Wellington railway station",
+      "icon": "🚉",
+      "blurb": "The 1937 station for the suburban and regional lines.",
+      "at": [
+        -41.279,
+        174.781
+      ]
+    },
     "CCM": {
       "name": "Cable Car Museum",
       "icon": "🚞",
@@ -236,6 +317,33 @@
         174.73
       ]
     },
+    "OWB": {
+      "name": "Otari-Wilton's Bush",
+      "icon": "🌿",
+      "blurb": "Native plants and a canopy walk.",
+      "at": [
+        -41.27,
+        174.75
+      ]
+    },
+    "KAU": {
+      "name": "Mount Kaukau walk",
+      "icon": "🥾",
+      "blurb": "A summit view of the whole harbour.",
+      "at": [
+        -41.24,
+        174.78
+      ]
+    },
+    "SWW": {
+      "name": "Southern Walkway",
+      "icon": "🚶",
+      "blurb": "A ridge walk from Oriental Bay to Island Bay.",
+      "at": [
+        -41.31,
+        174.79
+      ]
+    },
     "WET": {
       "name": "Wētā Workshop",
       "icon": "🧌",
@@ -261,6 +369,24 @@
       "at": [
         -41.298,
         174.795
+      ]
+    },
+    "MIR": {
+      "name": "Miramar film tour",
+      "icon": "🎬",
+      "blurb": "Wellywood's studios and film sites.",
+      "at": [
+        -41.31,
+        174.81
+      ]
+    },
+    "ROX": {
+      "name": "Roxy cinema",
+      "icon": "🎞️",
+      "blurb": "A restored art deco cinema in Miramar.",
+      "at": [
+        -41.31,
+        174.82
       ]
     },
     "RED": {
@@ -333,6 +459,42 @@
       "at": [
         -41.26,
         174.64
+      ]
+    },
+    "SCO": {
+      "name": "Scorching Bay",
+      "icon": "🏖️",
+      "blurb": "A sheltered beach on the peninsula.",
+      "at": [
+        -41.29,
+        174.83
+      ]
+    },
+    "PET": {
+      "name": "Petone beach and Jackson Street",
+      "icon": "☕",
+      "blurb": "Old shops across the harbour.",
+      "at": [
+        -41.23,
+        174.87
+      ]
+    },
+    "DAY": {
+      "name": "Days Bay",
+      "icon": "⛴️",
+      "blurb": "A ferry ride to a summer beach.",
+      "at": [
+        -41.28,
+        174.91
+      ]
+    },
+    "OWH": {
+      "name": "Owhiro Bay",
+      "icon": "🌊",
+      "blurb": "The wild south coast road.",
+      "at": [
+        -41.34,
+        174.76
       ]
     },
     "MAR": {
@@ -434,25 +596,106 @@
         174.8053
       ]
     },
+    "MSQ": {
+      "name": "Martinborough square",
+      "icon": "🍷",
+      "blurb": "A village square laid out like a Union Jack.",
+      "at": [
+        -41.218,
+        175.459
+      ]
+    },
+    "MST": {
+      "name": "Masterton",
+      "icon": "🏘️",
+      "blurb": "The Wairarapa's main town.",
+      "at": [
+        -40.951,
+        175.658
+      ]
+    },
+    "PPB": {
+      "name": "Paraparaumu Beach",
+      "icon": "🏖️",
+      "blurb": "The boats to Kapiti Island leave from the beach.",
+      "at": [
+        -40.894,
+        174.982
+      ]
+    },
+    "PCT": {
+      "name": "Picton ferry terminal",
+      "icon": "⛴️",
+      "blurb": "Where the Interislander docks in Queen Charlotte Sound.",
+      "at": [
+        -41.289,
+        174.004
+      ]
+    },
     "$CCR": {
       "name": "Wellington Cable Car",
       "icon": "🚞",
       "blurb": "Cable car."
     },
+    "$TRN": {
+      "name": "Wairarapa train",
+      "icon": "🚆",
+      "blurb": "Through the Remutaka tunnel to Masterton."
+    },
+    "$KPL": {
+      "name": "Kāpiti train",
+      "icon": "🚆",
+      "blurb": "Up the coast to Paraparaumu and Ōtaki."
+    },
     "$INT": {
       "name": "Interislander ferry",
       "icon": "⛴️",
-      "blurb": "Ferry."
+      "blurb": "Three hours across Cook Strait."
+    },
+    "$MSB": {
+      "name": "Sounds water taxi",
+      "icon": "🚤",
+      "blurb": "Out to the bays of Queen Charlotte Sound."
+    },
+    "$MWB": {
+      "name": "Wine tour bus",
+      "icon": "🚌",
+      "blurb": "To the Blenheim vineyards."
+    },
+    "$CPT": {
+      "name": "Coastal Pacific train",
+      "icon": "🚆",
+      "blurb": "Down the coast to Kaikōura."
+    },
+    "$KBT": {
+      "name": "Boat to Kapiti Island",
+      "icon": "🛥️",
+      "blurb": "To the bird sanctuary."
+    },
+    "$B1": {
+      "name": "Bus to Island Bay",
+      "icon": "🚌",
+      "blurb": "South past the zoo to the coast."
+    },
+    "$B2": {
+      "name": "Bus to Miramar",
+      "icon": "🚌",
+      "blurb": "Round the bays to the film studios."
     },
     "$FER": {
       "name": "East by West ferry",
       "icon": "⛴️",
-      "blurb": "Harbor ferry."
+      "blurb": "Across the harbour via Somes Island."
     },
-    "$TRN": {
-      "name": "Metlink train",
-      "icon": "🚆",
-      "blurb": "Train."
+    "$AIR": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "Into town from the airport."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Short hops over the strait."
     }
   }
 }

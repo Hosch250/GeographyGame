@@ -47,6 +47,24 @@
         -54.617
       ]
     },
+    "MCI": {
+      "name": "Memorial of Indigenous Culture",
+      "icon": "🪶",
+      "blurb": "A Terena village in the city.",
+      "at": [
+        -20.48,
+        -54.61
+      ]
+    },
+    "MBA": {
+      "name": "Morada dos Baís",
+      "icon": "🏛️",
+      "blurb": "A historic house and crafts centre.",
+      "at": [
+        -20.462,
+        -54.616
+      ]
+    },
     "BRS": {
       "name": "Rio da Prata snorkel",
       "icon": "🤿",
@@ -146,6 +164,15 @@
         -56.481
       ]
     },
+    "AQN": {
+      "name": "Aquário Natural",
+      "icon": "🐟",
+      "blurb": "Float among thousands of fish in clear water.",
+      "at": [
+        -21.16,
+        -56.44
+      ]
+    },
     "RDP": {
       "name": "Estrada Parque",
       "icon": "🛤️",
@@ -227,6 +254,33 @@
         -56.23
       ]
     },
+    "PDL": {
+      "name": "Passo do Lontra",
+      "icon": "🛶",
+      "blurb": "A river lodge on the Estrada Parque.",
+      "at": [
+        -19.58,
+        -57.03
+      ]
+    },
+    "MIR": {
+      "name": "Miranda town",
+      "icon": "🏘️",
+      "blurb": "A cattle town and Terena craft market.",
+      "at": [
+        -20.24,
+        -56.38
+      ]
+    },
+    "CDP": {
+      "name": "Corumbá riverfront houses",
+      "icon": "🏚️",
+      "blurb": "The old port of the Paraguay River.",
+      "at": [
+        -19,
+        -57.65
+      ]
+    },
     "CGB": {
       "name": "Cuiabá Airport",
       "icon": "✈️",
@@ -297,6 +351,33 @@
       "at": [
         -16.65,
         -56.74
+      ]
+    },
+    "PJF": {
+      "name": "Porto Jofre",
+      "icon": "🐆",
+      "blurb": "The end of the Transpantaneira, jaguar country.",
+      "at": [
+        -17.36,
+        -56.77
+      ]
+    },
+    "ARS": {
+      "name": "Arsenal market, Cuiabá",
+      "icon": "🎶",
+      "blurb": "Friday music and food in an old arsenal.",
+      "at": [
+        -15.6,
+        -56.1
+      ]
+    },
+    "ORL": {
+      "name": "Cuiabá riverside",
+      "icon": "🌅",
+      "blurb": "Sunset by the Rio Cuiabá.",
+      "at": [
+        -15.62,
+        -56.1
       ]
     },
     "JAG": {
@@ -380,25 +461,135 @@
         -57.4
       ]
     },
-    "$BUS": {
-      "name": "Long-distance bus",
-      "icon": "🚌",
-      "blurb": "Buses from Campo Grande to Bonito and Corumbá."
+    "LMS": {
+      "name": "Lagoa Misteriosa dive",
+      "icon": "🤿",
+      "blurb": "A flooded sinkhole of startling blue.",
+      "at": [
+        -21.47,
+        -56.25
+      ]
+    },
+    "BJR": {
+      "name": "Bom Jardim snorkel",
+      "icon": "🐠",
+      "blurb": "Clear springs in the Nobres hills.",
+      "at": [
+        -14.27,
+        -56.38
+      ]
+    },
+    "VDN": {
+      "name": "Véu de Noiva falls",
+      "icon": "💧",
+      "blurb": "An 86-metre fall off the sandstone escarpment.",
+      "at": [
+        -15.408,
+        -55.832
+      ]
+    },
+    "CDM": {
+      "name": "Chapada town square",
+      "icon": "🏘️",
+      "blurb": "A hill town of crystal shops and cafés.",
+      "at": [
+        -15.461,
+        -55.75
+      ]
+    },
+    "AQE": {
+      "name": "Aquário Encantado",
+      "icon": "🐟",
+      "blurb": "A clear blue spring full of fish.",
+      "at": [
+        -14.72,
+        -56.33
+      ]
+    },
+    "AQD": {
+      "name": "Aquidauana",
+      "icon": "🏘️",
+      "blurb": "A river town at the gate to the southern Pantanal.",
+      "at": [
+        -20.471,
+        -55.787
+      ]
+    },
+    "FCO": {
+      "name": "Forte Coimbra",
+      "icon": "🏰",
+      "blurb": "An 18th-century fort on the Paraguay River.",
+      "at": [
+        -19.917,
+        -57.789
+      ]
+    },
+    "PQJ": {
+      "name": "Puerto Quijarro",
+      "icon": "🇧🇴",
+      "blurb": "The Bolivian border town across from Corumbá.",
+      "at": [
+        -19,
+        -57.717
+      ]
+    },
+    "AMO": {
+      "name": "Serra do Amolar",
+      "icon": "⛰️",
+      "blurb": "A remote river mountain range reached by boat from Corumbá.",
+      "at": [
+        -18.05,
+        -57.5
+      ]
+    },
+    "NAZ": {
+      "name": "Nascente Azul",
+      "icon": "💧",
+      "blurb": "A blue spring river for floating near Bonito.",
+      "at": [
+        -21.2,
+        -56.6
+      ]
     },
     "$FLY": {
       "name": "Domestic flight",
       "icon": "🛫",
       "blurb": "Flights between Campo Grande and Cuiabá."
     },
-    "$4X4": {
-      "name": "Safari truck",
-      "icon": "🛻",
-      "blurb": "Open-sided trucks on the dirt roads."
+    "$BCB": {
+      "name": "Bus to Bonito",
+      "icon": "🚌",
+      "blurb": "South-west to the clear rivers."
     },
-    "$TRF": {
-      "name": "Transfer van",
-      "icon": "🚐",
-      "blurb": "Shared vans from the airports to the lodges."
+    "$BCC": {
+      "name": "Bus to Corumbá",
+      "icon": "🚌",
+      "blurb": "West across the Pantanal via Miranda."
+    },
+    "$EPQ": {
+      "name": "4x4 on the Estrada Parque",
+      "icon": "🚙",
+      "blurb": "The dirt road through the southern wetlands."
+    },
+    "$TPN": {
+      "name": "4x4 down the Transpantaneira",
+      "icon": "🚙",
+      "blurb": "South over 120 wooden bridges."
+    },
+    "$CUI": {
+      "name": "Bus to the Chapada and Nobres",
+      "icon": "🚌",
+      "blurb": "North of Cuiabá to the plateau and the springs."
+    },
+    "$BJD": {
+      "name": "Bus to Jardim and Bodoquena",
+      "icon": "🚌",
+      "blurb": "South from Bonito into the hills."
+    },
+    "$CRU": {
+      "name": "River boat from Corumbá",
+      "icon": "🛥️",
+      "blurb": "Down the Paraguay River."
     }
   }
 }

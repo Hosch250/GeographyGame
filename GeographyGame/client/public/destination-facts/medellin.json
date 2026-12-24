@@ -92,6 +92,60 @@
         -75.558
       ]
     },
+    "VER": {
+      "name": "Iglesia de la Veracruz",
+      "icon": "⛪",
+      "blurb": "A colonial church by Plaza Botero.",
+      "at": [
+        6.252,
+        -75.569
+      ]
+    },
+    "CAR": {
+      "name": "Paseo Carabobo",
+      "icon": "🚶",
+      "blurb": "A pedestrian street of shops and preachers.",
+      "at": [
+        6.25,
+        -75.567
+      ]
+    },
+    "PPD": {
+      "name": "Parque de los Pies Descalzos",
+      "icon": "👣",
+      "blurb": "A barefoot park of sand and water.",
+      "at": [
+        6.245,
+        -75.578
+      ]
+    },
+    "BEP": {
+      "name": "EPM Library",
+      "icon": "📚",
+      "blurb": "A pyramid library by the barefoot park.",
+      "at": [
+        6.246,
+        -75.577
+      ]
+    },
+    "TPT": {
+      "name": "Teatro Pablo Tobón Uribe",
+      "icon": "🎭",
+      "blurb": "A theatre with concerts on its steps.",
+      "at": [
+        6.25,
+        -75.56
+      ]
+    },
+    "PRA": {
+      "name": "Barrio Prado",
+      "icon": "🏘️",
+      "blurb": "Old mansions of the 1920s rich.",
+      "at": [
+        6.26,
+        -75.56
+      ]
+    },
     "CGT": {
       "name": "Comuna 13 graffiti tour",
       "icon": "🎨",
@@ -173,6 +227,51 @@
         -75.59
       ]
     },
+    "ECA": {
+      "name": "Museo El Castillo",
+      "icon": "🏰",
+      "blurb": "A Gothic-style castle and gardens.",
+      "at": [
+        6.19,
+        -75.58
+      ]
+    },
+    "CDR": {
+      "name": "Parque Ciudad del Río",
+      "icon": "🛹",
+      "blurb": "A riverside park of skaters and food trucks.",
+      "at": [
+        6.22,
+        -75.57
+      ]
+    },
+    "PEP": {
+      "name": "Parque El Poblado",
+      "icon": "🌳",
+      "blurb": "The square where the city was founded.",
+      "at": [
+        6.21,
+        -75.57
+      ]
+    },
+    "VIA": {
+      "name": "Vía Primavera boutiques",
+      "icon": "👗",
+      "blurb": "Local designers in Provenza.",
+      "at": [
+        6.21,
+        -75.567
+      ]
+    },
+    "ZOO": {
+      "name": "Santa Fe Zoo",
+      "icon": "🦜",
+      "blurb": "Condors and macaws in the south.",
+      "at": [
+        6.224,
+        -75.575
+      ]
+    },
     "JBO": {
       "name": "Botanical Garden",
       "icon": "🌺",
@@ -236,6 +335,33 @@
         -75.58
       ]
     },
+    "PLN": {
+      "name": "Planetarium",
+      "icon": "🔭",
+      "blurb": "Shows under the dome by the science park.",
+      "at": [
+        6.27,
+        -75.566
+      ]
+    },
+    "MOR": {
+      "name": "Moravia hill garden",
+      "icon": "🌸",
+      "blurb": "A rubbish dump turned community garden.",
+      "at": [
+        6.276,
+        -75.565
+      ]
+    },
+    "SET": {
+      "name": "La Setenta bars",
+      "icon": "🍺",
+      "blurb": "Bars and arepas on Calle 70.",
+      "at": [
+        6.25,
+        -75.59
+      ]
+    },
     "ARV": {
       "name": "Parque Arví",
       "icon": "🌲",
@@ -272,6 +398,15 @@
         -75.58
       ]
     },
+    "PAL": {
+      "name": "Las Palmas lookout",
+      "icon": "🌃",
+      "blurb": "City lights from the road to the airport.",
+      "at": [
+        6.21,
+        -75.55
+      ]
+    },
     "BAN": {
       "name": "Bandeja paisa",
       "icon": "🍛",
@@ -306,6 +441,33 @@
       "at": [
         6.2575,
         -75.5715
+      ]
+    },
+    "MON": {
+      "name": "Mondongo soup",
+      "icon": "🍲",
+      "blurb": "Tripe soup with avocado and banana.",
+      "at": [
+        6.25,
+        -75.57
+      ]
+    },
+    "CHI": {
+      "name": "Chicharrón",
+      "icon": "🥓",
+      "blurb": "Huge crispy pork belly.",
+      "at": [
+        6.25,
+        -75.57
+      ]
+    },
+    "AGU": {
+      "name": "Aguardiente night",
+      "icon": "🥃",
+      "blurb": "Anise spirit shared in small cups.",
+      "at": [
+        6.21,
+        -75.57
       ]
     },
     "GUA": {
@@ -407,25 +569,50 @@
         -75.4231
       ]
     },
-    "$MET": {
-      "name": "Medellín Metro",
+    "$MLA": {
+      "name": "Metro line A",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "North to south along the river."
     },
-    "$CAB": {
-      "name": "Metrocable",
-      "icon": "🚡",
-      "blurb": "Cable cars."
+    "$MLB": {
+      "name": "Metro line B",
+      "icon": "🚇",
+      "blurb": "West from San Antonio to San Javier."
     },
     "$TRV": {
-      "name": "Tranvía",
+      "name": "Ayacucho tram",
       "icon": "🚋",
-      "blurb": "Tram."
+      "blurb": "East up the hill on rubber tyres."
     },
-    "$BUS": {
-      "name": "Coach",
+    "$ARV": {
+      "name": "Metrocable to Arví",
+      "icon": "🚡",
+      "blurb": "Up over the barrios to the forest."
+    },
+    "$PAL": {
+      "name": "Bus over Las Palmas",
       "icon": "🚌",
-      "blurb": "Coaches."
+      "blurb": "Up the mountain road to the airport."
+    },
+    "$TNO": {
+      "name": "Bus from Terminal Norte to the west",
+      "icon": "🚌",
+      "blurb": "North-west to Santa Fe de Antioquia."
+    },
+    "$TNE": {
+      "name": "Bus from Terminal Norte to the east",
+      "icon": "🚌",
+      "blurb": "East to Guatapé and the canyon."
+    },
+    "$TSU": {
+      "name": "Bus from Terminal Sur",
+      "icon": "🚌",
+      "blurb": "South to Jardín and Jericó."
+    },
+    "$CFT": {
+      "name": "Bus to the coffee region",
+      "icon": "🚌",
+      "blurb": "South to the coffee farms and Salento."
     }
   }
 }

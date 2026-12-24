@@ -146,6 +146,114 @@
         76.95
       ]
     },
+    "GOR": {
+      "name": "Central Park",
+      "icon": "🎡",
+      "blurb": "Rides and boating in the old Gorky park.",
+      "at": [
+        43.26,
+        76.96
+      ]
+    },
+    "OSQ": {
+      "name": "Old Square",
+      "icon": "🏛️",
+      "blurb": "The former government square.",
+      "at": [
+        43.256,
+        76.945
+      ]
+    },
+    "TOL": {
+      "name": "Tole Bi cafés",
+      "icon": "☕",
+      "blurb": "Cafés under the poplars.",
+      "at": [
+        43.255,
+        76.93
+      ]
+    },
+    "MOS": {
+      "name": "Soviet mosaics walk",
+      "icon": "🎨",
+      "blurb": "Space-age mosaics on Soviet blocks.",
+      "at": [
+        43.27,
+        76.94
+      ]
+    },
+    "HKZ": {
+      "name": "Hotel Kazakhstan",
+      "icon": "🏨",
+      "blurb": "The crown-topped Soviet tower.",
+      "at": [
+        43.246,
+        76.95
+      ]
+    },
+    "POR": {
+      "name": "Palace of the Republic",
+      "icon": "🏛️",
+      "blurb": "A modernist concert hall.",
+      "at": [
+        43.235,
+        76.95
+      ]
+    },
+    "CIR": {
+      "name": "Kazakh State Circus",
+      "icon": "🎪",
+      "blurb": "A flying-saucer circus building.",
+      "at": [
+        43.239,
+        76.91
+      ]
+    },
+    "ZOO": {
+      "name": "Almaty Zoo",
+      "icon": "🐯",
+      "blurb": "The city's old zoo.",
+      "at": [
+        43.264,
+        76.97
+      ]
+    },
+    "ABS": {
+      "name": "Abay Square",
+      "icon": "🗿",
+      "blurb": "The poet's statue and fountains.",
+      "at": [
+        43.239,
+        76.946
+      ]
+    },
+    "KUN": {
+      "name": "Kunaev museum",
+      "icon": "🏠",
+      "blurb": "A Soviet leader's flat, preserved.",
+      "at": [
+        43.255,
+        76.944
+      ]
+    },
+    "BAK": {
+      "name": "Barakholka flea market",
+      "icon": "🧺",
+      "blurb": "A vast bazaar on the city's edge.",
+      "at": [
+        43.27,
+        76.84
+      ]
+    },
+    "PRP": {
+      "name": "First President's Park",
+      "icon": "🌳",
+      "blurb": "A huge park under the mountains.",
+      "at": [
+        43.2,
+        76.93
+      ]
+    },
     "BES": {
       "name": "Beshbarmak",
       "icon": "🍖",
@@ -207,6 +315,42 @@
       "at": [
         43.26,
         76.947
+      ]
+    },
+    "LAG": {
+      "name": "Lagman noodles",
+      "icon": "🍜",
+      "blurb": "Hand-pulled noodles in a Uyghur café.",
+      "at": [
+        43.25,
+        76.94
+      ]
+    },
+    "BAU": {
+      "name": "Baursak and tea",
+      "icon": "🍩",
+      "blurb": "Fried dough with milky tea.",
+      "at": [
+        43.25,
+        76.94
+      ]
+    },
+    "SAM": {
+      "name": "Tandoor samsa",
+      "icon": "🥟",
+      "blurb": "Meat pastries from a clay oven.",
+      "at": [
+        43.27,
+        76.95
+      ]
+    },
+    "SHA": {
+      "name": "Shashlik",
+      "icon": "🍢",
+      "blurb": "Grilled lamb skewers.",
+      "at": [
+        43.24,
+        76.95
       ]
     },
     "KOK": {
@@ -287,6 +431,42 @@
       "blurb": "A walk through a gorge to a small waterfall near Medeu.",
       "at": [
         43.16,
+        77.07
+      ]
+    },
+    "ARA": {
+      "name": "Alma-Arasan hot spring",
+      "icon": "♨️",
+      "blurb": "A mountain hot spring up the gorge.",
+      "at": [
+        43.1,
+        76.9
+      ]
+    },
+    "KZH": {
+      "name": "Kok-Zhailau hike",
+      "icon": "🥾",
+      "blurb": "Alpine meadows between the gorges.",
+      "at": [
+        43.08,
+        77.03
+      ]
+    },
+    "SUN": {
+      "name": "Sunkar falcon centre",
+      "icon": "🦅",
+      "blurb": "Birds of prey shows.",
+      "at": [
+        43.17,
+        76.96
+      ]
+    },
+    "DAM": {
+      "name": "Medeu dam stairs",
+      "icon": "🪜",
+      "blurb": "842 steps up the mudflow dam.",
+      "at": [
+        43.15,
         77.07
       ]
     },
@@ -462,15 +642,40 @@
       "icon": "🚡",
       "blurb": "A cable car climbs from the city to Kok-Tobe."
     },
-    "$TAL": {
-      "name": "Talgo train to Astana",
-      "icon": "🚄",
-      "blurb": "Spanish-built trains link Almaty with Astana and other cities."
+    "$B12": {
+      "name": "Bus 12 to Medeu",
+      "icon": "🚌",
+      "blurb": "Up the gorge to the ice rink and the slopes."
     },
     "$MIN": {
-      "name": "Marshrutka",
+      "name": "Minibus to Big Almaty Lake",
       "icon": "🚐",
-      "blurb": "Shared minibuses run fixed routes around the city and to nearby towns."
+      "blurb": "Up the Bolshaya Almatinka gorge."
+    },
+    "$KOL": {
+      "name": "Tour to Charyn and Kolsai",
+      "icon": "🚐",
+      "blurb": "East to the canyon and the lakes."
+    },
+    "$ALT": {
+      "name": "Tour to Altyn-Emel",
+      "icon": "🚐",
+      "blurb": "North to the reservoir and the singing dune."
+    },
+    "$TLG": {
+      "name": "Road east to Talgar and Turgen",
+      "icon": "🚗",
+      "blurb": "Along the foot of the mountains."
+    },
+    "$KGZ": {
+      "name": "Bus to Bishkek",
+      "icon": "🚌",
+      "blurb": "Over the border to Kyrgyzstan."
+    },
+    "$TAL": {
+      "name": "Talgo train",
+      "icon": "🚆",
+      "blurb": "Across the steppe to Turkistan and Astana."
     }
   }
 }

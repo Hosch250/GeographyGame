@@ -74,6 +74,24 @@
         120.9705
       ]
     },
+    "BSD": {
+      "name": "Baluarte de San Diego",
+      "icon": "🏰",
+      "blurb": "A round bastion with gardens.",
+      "at": [
+        14.587,
+        120.975
+      ]
+    },
+    "BTS": {
+      "name": "Bahay Tsinoy",
+      "icon": "🏮",
+      "blurb": "The Chinese-Filipino heritage museum.",
+      "at": [
+        14.592,
+        120.973
+      ]
+    },
     "RIZ": {
       "name": "Rizal Park",
       "icon": "🌳",
@@ -137,6 +155,15 @@
         120.99
       ]
     },
+    "PAC": {
+      "name": "Paco Park",
+      "icon": "🌳",
+      "blurb": "A circular Spanish-era cemetery garden.",
+      "at": [
+        14.58,
+        120.987
+      ]
+    },
     "BIN": {
       "name": "Binondo, the oldest Chinatown",
       "icon": "🏮",
@@ -198,6 +225,15 @@
       "at": [
         14.63,
         120.984
+      ]
+    },
+    "ESC": {
+      "name": "Escolta",
+      "icon": "🏛️",
+      "blurb": "Art deco Manila's old main street.",
+      "at": [
+        14.597,
+        120.979
       ]
     },
     "AYA": {
@@ -272,6 +308,51 @@
         121.024
       ]
     },
+    "SSM": {
+      "name": "Salcedo Saturday market",
+      "icon": "🧺",
+      "blurb": "Food stalls under the trees.",
+      "at": [
+        14.561,
+        121.023
+      ]
+    },
+    "ATG": {
+      "name": "Ayala Triangle Gardens",
+      "icon": "🌃",
+      "blurb": "Lit-up trees among the towers.",
+      "at": [
+        14.557,
+        121.024
+      ]
+    },
+    "KAP": {
+      "name": "Kapitolyo food streets",
+      "icon": "🍜",
+      "blurb": "Pasig's neighbourhood of eateries.",
+      "at": [
+        14.571,
+        121.06
+      ]
+    },
+    "MAC": {
+      "name": "Manila American Cemetery",
+      "icon": "🕊️",
+      "blurb": "Rows of crosses for the Pacific War dead.",
+      "at": [
+        14.54,
+        121.05
+      ]
+    },
+    "PTX": {
+      "name": "PITX bus terminal",
+      "icon": "🚌",
+      "blurb": "The big terminal for buses south.",
+      "at": [
+        14.51,
+        120.991
+      ]
+    },
     "SMO": {
       "name": "SM Mall of Asia",
       "icon": "🛍️",
@@ -326,6 +407,24 @@
         121.059
       ]
     },
+    "LME": {
+      "name": "La Mesa Ecopark",
+      "icon": "🌲",
+      "blurb": "Forest trails by the reservoir.",
+      "at": [
+        14.712,
+        121.072
+      ]
+    },
+    "CUB": {
+      "name": "Cubao Expo",
+      "icon": "🎨",
+      "blurb": "Vintage shops and bars in an old shoe market.",
+      "at": [
+        14.618,
+        121.054
+      ]
+    },
     "ADO": {
       "name": "Adobo",
       "icon": "🍗",
@@ -378,6 +477,33 @@
       "at": [
         14.56,
         121.03
+      ]
+    },
+    "SIS": {
+      "name": "Sisig",
+      "icon": "🍳",
+      "blurb": "Sizzling chopped pork, Pampanga style.",
+      "at": [
+        14.6,
+        121
+      ]
+    },
+    "KKR": {
+      "name": "Kare-kare",
+      "icon": "🥜",
+      "blurb": "Oxtail stew in peanut sauce.",
+      "at": [
+        14.6,
+        121
+      ]
+    },
+    "PCT": {
+      "name": "Pancit",
+      "icon": "🍝",
+      "blurb": "Noodles for long life.",
+      "at": [
+        14.6,
+        121
       ]
     },
     "TAA": {
@@ -488,30 +614,124 @@
         121.0198
       ]
     },
-    "$JEE": {
-      "name": "Jeepney",
-      "icon": "🚙",
-      "blurb": "Jeepneys."
+    "PNT": {
+      "name": "Pinto Art Museum",
+      "icon": "🖼️",
+      "blurb": "A hillside villa of Filipino art in Antipolo.",
+      "at": [
+        14.588,
+        121.174
+      ]
     },
-    "$LRT": {
-      "name": "LRT",
-      "icon": "🚈",
-      "blurb": "Rail."
+    "LPB": {
+      "name": "Las Piñas Bamboo Organ",
+      "icon": "🎹",
+      "blurb": "A church organ made of bamboo.",
+      "at": [
+        14.479,
+        120.983
+      ]
     },
-    "$PAS": {
-      "name": "Pasig River ferry",
+    "CRS": {
+      "name": "Rizal Shrine, Calamba",
+      "icon": "🏠",
+      "blurb": "José Rizal's childhood home in Laguna.",
+      "at": [
+        14.212,
+        121.166
+      ]
+    },
+    "BTP": {
+      "name": "Batangas port",
       "icon": "⛴️",
-      "blurb": "River ferry."
+      "blurb": "Ferries to Mindoro and the dive coast.",
+      "at": [
+        13.757,
+        121.044
+      ]
+    },
+    "CTC": {
+      "name": "Caticlan jetty",
+      "icon": "⛴️",
+      "blurb": "The boat crossing to Boracay.",
+      "at": [
+        11.925,
+        121.952
+      ]
+    },
+    "ELT": {
+      "name": "El Nido town",
+      "icon": "🏝️",
+      "blurb": "Limestone cliffs over the town beach.",
+      "at": [
+        11.18,
+        119.39
+      ]
     },
     "$FLT": {
       "name": "Domestic flight",
       "icon": "✈️",
       "blurb": "Flights."
     },
-    "$TRI": {
-      "name": "Tricycle",
-      "icon": "🛺",
-      "blurb": "Tricycles."
+    "$LR1": {
+      "name": "LRT-1",
+      "icon": "🚈",
+      "blurb": "North to south along Taft Avenue."
+    },
+    "$LR2": {
+      "name": "LRT-2",
+      "icon": "🚈",
+      "blurb": "East to Cubao and Antipolo."
+    },
+    "$MRT": {
+      "name": "MRT-3",
+      "icon": "🚈",
+      "blurb": "Along EDSA from Pasay to Quezon City."
+    },
+    "$JEE": {
+      "name": "Jeepney",
+      "icon": "🚐",
+      "blurb": "The chrome-plated buses of the old city."
+    },
+    "$PAS": {
+      "name": "Pasig River ferry",
+      "icon": "⛴️",
+      "blurb": "Up the river from Escolta to Guadalupe."
+    },
+    "$UBE": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "From the terminals to Pasay."
+    },
+    "$PIN": {
+      "name": "Bus to Pampanga",
+      "icon": "🚌",
+      "blurb": "North for the Pinatubo trek."
+    },
+    "$COR": {
+      "name": "Ferry to Corregidor",
+      "icon": "⛴️",
+      "blurb": "From the Mall of Asia across the bay."
+    },
+    "$MAS": {
+      "name": "Ride to Masungi",
+      "icon": "🚗",
+      "blurb": "East into the Rizal hills."
+    },
+    "$TAG": {
+      "name": "Bus to Tagaytay",
+      "icon": "🚌",
+      "blurb": "Up the ridge above Taal Lake."
+    },
+    "$BAT": {
+      "name": "Bus to Batangas",
+      "icon": "🚌",
+      "blurb": "South to the port and the dive resorts."
+    },
+    "$LAG": {
+      "name": "Bus to Laguna",
+      "icon": "🚌",
+      "blurb": "To the hot springs and the falls."
     }
   }
 }

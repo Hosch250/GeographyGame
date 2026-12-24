@@ -137,6 +137,42 @@
         106.693
       ]
     },
+    "MOS": {
+      "name": "Saigon Central Mosque",
+      "icon": "🕌",
+      "blurb": "A small blue and white mosque.",
+      "at": [
+        10.776,
+        106.704
+      ]
+    },
+    "MAR": {
+      "name": "Mariamman temple",
+      "icon": "🛕",
+      "blurb": "A colourful Hindu temple.",
+      "at": [
+        10.772,
+        106.696
+      ]
+    },
+    "SQS": {
+      "name": "Saigon Square",
+      "icon": "🛍️",
+      "blurb": "Bargaining for knock-offs.",
+      "at": [
+        10.773,
+        106.7
+      ]
+    },
+    "BDW": {
+      "name": "Bạch Đằng wharf",
+      "icon": "⛴️",
+      "blurb": "The riverfront park and boat landing.",
+      "at": [
+        10.773,
+        106.706
+      ]
+    },
     "JAD": {
       "name": "Jade Emperor Pagoda",
       "icon": "🛕",
@@ -173,6 +209,33 @@
         106.683
       ]
     },
+    "TUL": {
+      "name": "Turtle Lake",
+      "icon": "⛲",
+      "blurb": "A roundabout pond of evening snacks.",
+      "at": [
+        10.783,
+        106.696
+      ]
+    },
+    "BCM": {
+      "name": "Bàn Cờ market",
+      "icon": "🧺",
+      "blurb": "A local market in a maze of alleys.",
+      "at": [
+        10.774,
+        106.685
+      ]
+    },
+    "MDB": {
+      "name": "Miền Đông bus station",
+      "icon": "🚌",
+      "blurb": "Buses up the coast.",
+      "at": [
+        10.815,
+        106.711
+      ]
+    },
     "BIN": {
       "name": "Bình Tây Market",
       "icon": "🧺",
@@ -207,6 +270,33 @@
       "at": [
         10.752,
         106.652
+      ]
+    },
+    "HRB": {
+      "name": "Herb street",
+      "icon": "🌿",
+      "blurb": "Traditional medicine shops by the dozen.",
+      "at": [
+        10.752,
+        106.664
+      ]
+    },
+    "HSP": {
+      "name": "Hào Sĩ Phường alley",
+      "icon": "🏘️",
+      "blurb": "A century-old Chinese housing alley.",
+      "at": [
+        10.752,
+        106.66
+      ]
+    },
+    "MTB": {
+      "name": "Miền Tây bus station",
+      "icon": "🚌",
+      "blurb": "Buses south to the Mekong Delta.",
+      "at": [
+        10.741,
+        106.619
       ]
     },
     "RCR": {
@@ -308,6 +398,42 @@
         106.695
       ]
     },
+    "PHO": {
+      "name": "Phở Hòa",
+      "icon": "🍜",
+      "blurb": "A famous phở house.",
+      "at": [
+        10.79,
+        106.69
+      ]
+    },
+    "BXE": {
+      "name": "Bánh xèo",
+      "icon": "🥞",
+      "blurb": "Crispy turmeric pancakes with herbs.",
+      "at": [
+        10.79,
+        106.69
+      ]
+    },
+    "SUG": {
+      "name": "Sugarcane juice",
+      "icon": "🥤",
+      "blurb": "Pressed on the street with kumquat.",
+      "at": [
+        10.77,
+        106.7
+      ]
+    },
+    "HUT": {
+      "name": "Hủ tiếu night",
+      "icon": "🍜",
+      "blurb": "Noodle soup from a night cart.",
+      "at": [
+        10.76,
+        106.69
+      ]
+    },
     "GDP": {
       "name": "Golden Dragon water puppets",
       "icon": "🎭",
@@ -351,6 +477,24 @@
       "at": [
         10.768,
         106.637
+      ]
+    },
+    "FIT": {
+      "name": "FITO medicine museum",
+      "icon": "🌿",
+      "blurb": "Traditional medicine in a wooden house.",
+      "at": [
+        10.785,
+        106.67
+      ]
+    },
+    "LVT": {
+      "name": "Lê Văn Tám park",
+      "icon": "🌳",
+      "blurb": "Badminton and dancing at dawn.",
+      "at": [
+        10.788,
+        106.69
       ]
     },
     "CCT": {
@@ -461,30 +605,129 @@
         106.6519
       ]
     },
-    "$BUS": {
+    "TNH": {
+      "name": "Tây Ninh market",
+      "icon": "🧺",
+      "blurb": "A provincial market near the Cao Đài Holy See.",
+      "at": [
+        11.312,
+        106.098
+      ]
+    },
+    "MYT": {
+      "name": "Mỹ Tho riverfront",
+      "icon": "⛵",
+      "blurb": "Where the delta boats leave.",
+      "at": [
+        10.355,
+        106.366
+      ]
+    },
+    "CTH": {
+      "name": "Ninh Kiều wharf, Cần Thơ",
+      "icon": "🌉",
+      "blurb": "The riverside promenade of the delta's capital.",
+      "at": [
+        10.033,
+        105.788
+      ]
+    },
+    "VTS": {
+      "name": "Vũng Tàu Back Beach seafood",
+      "icon": "🦐",
+      "blurb": "Grilled seafood on the sand.",
+      "at": [
+        10.346,
+        107.093
+      ]
+    },
+    "MNF": {
+      "name": "Mũi Né fishing village",
+      "icon": "🎣",
+      "blurb": "Basket boats on the bay.",
+      "at": [
+        10.932,
+        108.287
+      ]
+    },
+    "DDM": {
+      "name": "Dương Đông night market",
+      "icon": "🍢",
+      "blurb": "Phú Quốc's seafood stalls.",
+      "at": [
+        10.215,
+        103.96
+      ]
+    },
+    "$WBS": {
       "name": "Saigon Waterbus",
       "icon": "🛥️",
-      "blurb": "River buses."
+      "blurb": "Up the river."
+    },
+    "$ZOO": {
+      "name": "Walk to the zoo",
+      "icon": "🚶",
+      "blurb": "Up Lê Duẩn."
+    },
+    "$CGB": {
+      "name": "Ferry to Cần Giờ",
+      "icon": "⛴️",
+      "blurb": "South to the mangroves."
+    },
+    "$AIR": {
+      "name": "Airport bus 109",
+      "icon": "🚌",
+      "blurb": "Into the city."
     },
     "$MET": {
-      "name": "Metro Line 1",
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "From Bến Thành out to Thảo Điền."
     },
-    "$GRB": {
-      "name": "Grab motorbike",
+    "$BUS": {
+      "name": "City bus to Chợ Lớn",
+      "icon": "🚌",
+      "blurb": "West through Chinatown."
+    },
+    "$D3": {
+      "name": "Xe ôm to District 3",
       "icon": "🛵",
-      "blurb": "Motorbike taxis."
+      "blurb": "A motorbike taxi through the pagodas."
     },
-    "$CYC": {
-      "name": "Cyclo",
-      "icon": "🚲",
-      "blurb": "Pedal rickshaws."
+    "$CCT": {
+      "name": "Bus to Củ Chi and Tây Ninh",
+      "icon": "🚌",
+      "blurb": "North-west to the tunnels and the temple."
+    },
+    "$MKB": {
+      "name": "Bus to the Mekong Delta",
+      "icon": "🚌",
+      "blurb": "Down to Mỹ Tho and Cần Thơ."
+    },
+    "$MNB": {
+      "name": "Bus to Mũi Né",
+      "icon": "🚌",
+      "blurb": "Up the coast to the dunes."
     },
     "$FER": {
-      "name": "Ferry to Vũng Tàu",
+      "name": "Hydrofoil to Vũng Tàu",
       "icon": "⛴️",
-      "blurb": "Ferry to the coast."
+      "blurb": "Down the river to the sea."
+    },
+    "$VTB": {
+      "name": "Bus to Vũng Tàu",
+      "icon": "🚌",
+      "blurb": "Two hours to the beach."
+    },
+    "$CDF": {
+      "name": "Boat to Côn Đảo",
+      "icon": "🚢",
+      "blurb": "Overnight to the prison islands."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "To the islands."
     }
   }
 }

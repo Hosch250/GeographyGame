@@ -146,6 +146,33 @@
         30.388
       ]
     },
+    "LIT": {
+      "name": "Literary Café",
+      "icon": "🖋️",
+      "blurb": "Where Pushkin had his last coffee.",
+      "at": [
+        59.936,
+        30.32
+      ]
+    },
+    "PYS": {
+      "name": "Pyshki at Pyshechnaya",
+      "icon": "🍩",
+      "blurb": "Soviet-style doughnuts unchanged since 1958.",
+      "at": [
+        59.934,
+        30.333
+      ]
+    },
+    "VIT": {
+      "name": "Vitebsky station",
+      "icon": "🚉",
+      "blurb": "Russia's first station, in art nouveau splendour.",
+      "at": [
+        59.92,
+        30.329
+      ]
+    },
     "ISA": {
       "name": "St Isaac's Cathedral colonnade",
       "icon": "⛪",
@@ -200,6 +227,24 @@
         30.289
       ]
     },
+    "NAB": {
+      "name": "Nabokov Museum",
+      "icon": "🦋",
+      "blurb": "The writer's childhood home and butterflies.",
+      "at": [
+        59.932,
+        30.303
+      ]
+    },
+    "SEN": {
+      "name": "Sennaya Square",
+      "icon": "🏙️",
+      "blurb": "Dostoevsky's teeming Haymarket.",
+      "at": [
+        59.927,
+        30.318
+      ]
+    },
     "PPF": {
       "name": "Peter and Paul Fortress",
       "icon": "🏰",
@@ -245,6 +290,24 @@
         30.29
       ]
     },
+    "BOT": {
+      "name": "Botanical Garden",
+      "icon": "🌿",
+      "blurb": "Greenhouses of Peter the Great's apothecary garden.",
+      "at": [
+        59.97,
+        30.324
+      ]
+    },
+    "PCB": {
+      "name": "Peter the Great's cabin",
+      "icon": "🪵",
+      "blurb": "The tsar's first wooden house in the city.",
+      "at": [
+        59.953,
+        30.33
+      ]
+    },
     "SPI": {
       "name": "Strelka and the Rostral Columns",
       "icon": "🗼",
@@ -279,6 +342,24 @@
       "at": [
         59.939,
         30.297
+      ]
+    },
+    "SEV": {
+      "name": "Sevkabel Port",
+      "icon": "⚓",
+      "blurb": "Food stalls in an old cable factory by the gulf.",
+      "at": [
+        59.924,
+        30.24
+      ]
+    },
+    "ACA": {
+      "name": "Academy of Arts and the sphinxes",
+      "icon": "🗿",
+      "blurb": "Egyptian sphinxes on the Neva embankment.",
+      "at": [
+        59.937,
+        30.29
       ]
     },
     "CAN": {
@@ -362,6 +443,24 @@
         30.34
       ]
     },
+    "KUZ": {
+      "name": "Kuznechny market",
+      "icon": "🍯",
+      "blurb": "Honey, caviar and pickles under one roof.",
+      "at": [
+        59.927,
+        30.348
+      ]
+    },
+    "TAU": {
+      "name": "Tauride Garden",
+      "icon": "🌳",
+      "blurb": "A park round Potemkin's palace.",
+      "at": [
+        59.946,
+        30.37
+      ]
+    },
     "BOR": {
       "name": "Borscht and pirozhki",
       "icon": "🍲",
@@ -378,6 +477,24 @@
       "at": [
         59.9345,
         30.339
+      ]
+    },
+    "PEL": {
+      "name": "Pelmeni",
+      "icon": "🥟",
+      "blurb": "Dumplings with sour cream.",
+      "at": [
+        59.934,
+        30.32
+      ]
+    },
+    "GEO": {
+      "name": "Georgian dinner",
+      "icon": "🍷",
+      "blurb": "Khachapuri and khinkali, the city's favourite.",
+      "at": [
+        59.935,
+        30.34
       ]
     },
     "PET": {
@@ -470,25 +587,78 @@
         30.2625
       ]
     },
-    "$MET": {
-      "name": "Metro",
+    "ORE": {
+      "name": "Oreshek fortress",
+      "icon": "🏰",
+      "blurb": "An island fortress where the Neva leaves Lake Ladoga.",
+      "at": [
+        59.954,
+        31.039
+      ]
+    },
+    "REP": {
+      "name": "Repino and the gulf",
+      "icon": "🏖️",
+      "blurb": "Pine dunes and Repin's country house.",
+      "at": [
+        60.172,
+        29.869
+      ]
+    },
+    "$M2": {
+      "name": "Metro line 2",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "The blue line, and the bus on to Pulkovo."
+    },
+    "$M3": {
+      "name": "Metro line 3",
+      "icon": "🚇",
+      "blurb": "The green line under the Neva."
+    },
+    "$M5": {
+      "name": "Metro line 5",
+      "icon": "🚇",
+      "blurb": "The purple line from Admiralteyskaya."
+    },
+    "$TR7": {
+      "name": "Trolleybus up Nevsky",
+      "icon": "🚎",
+      "blurb": "From the Hermitage to the Smolny."
     },
     "$HYD": {
       "name": "Hydrofoil to Peterhof",
       "icon": "🚤",
-      "blurb": "Hydrofoil."
+      "blurb": "Across the gulf from the Hermitage pier."
     },
-    "$SAP": {
-      "name": "Sapsan to Moscow",
+    "$ELV": {
+      "name": "Elektrichka towards Vyborg",
+      "icon": "🚆",
+      "blurb": "From the Finland Station along the gulf."
+    },
+    "$ELS": {
+      "name": "Elektrichka to Pushkin",
+      "icon": "🚆",
+      "blurb": "From Vitebsky station to the tsars' village."
+    },
+    "$BAL": {
+      "name": "Train from the Baltic station",
+      "icon": "🚆",
+      "blurb": "South-west to Peterhof and Gatchina."
+    },
+    "$LAS": {
+      "name": "Lastochka to Novgorod",
       "icon": "🚄",
-      "blurb": "High-speed train."
+      "blurb": "South to Russia's oldest city."
     },
-    "$TRM": {
-      "name": "Tram",
-      "icon": "🚋",
-      "blurb": "Tram."
+    "$ORE": {
+      "name": "Bus to Shlisselburg",
+      "icon": "🚌",
+      "blurb": "East along the Neva to the fortress."
+    },
+    "$CRU": {
+      "name": "River cruise to Valaam and Kizhi",
+      "icon": "🛳️",
+      "blurb": "Up the Neva and across the great lakes."
     }
   }
 }

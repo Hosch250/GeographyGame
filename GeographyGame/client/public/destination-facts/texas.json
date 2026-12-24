@@ -74,6 +74,33 @@
         -96.8
       ]
     },
+    "BAD": {
+      "name": "Bishop Arts District",
+      "icon": "🎨",
+      "blurb": "Indie shops and restaurants in Oak Cliff.",
+      "at": [
+        32.748,
+        -96.828
+      ]
+    },
+    "PER": {
+      "name": "Perot Museum",
+      "icon": "🦖",
+      "blurb": "Science in a stone cube.",
+      "at": [
+        32.787,
+        -96.807
+      ]
+    },
+    "ARB": {
+      "name": "Dallas Arboretum",
+      "icon": "🌷",
+      "blurb": "Gardens on White Rock Lake.",
+      "at": [
+        32.823,
+        -96.716
+      ]
+    },
     "STY": {
       "name": "Fort Worth Stockyards",
       "icon": "🐂",
@@ -126,6 +153,15 @@
       "at": [
         32.7895,
         -97.3475
+      ]
+    },
+    "WTG": {
+      "name": "Water Gardens",
+      "icon": "⛲",
+      "blurb": "Terraced fountains downtown.",
+      "at": [
+        32.748,
+        -97.326
       ]
     },
     "CAP": {
@@ -191,6 +227,42 @@
         -97.74
       ]
     },
+    "ZIL": {
+      "name": "Zilker Park",
+      "icon": "🌳",
+      "blurb": "Austin's big green lawn.",
+      "at": [
+        30.267,
+        -97.773
+      ]
+    },
+    "MTB": {
+      "name": "Mount Bonnell",
+      "icon": "🌄",
+      "blurb": "Sunset over Lake Austin.",
+      "at": [
+        30.321,
+        -97.773
+      ]
+    },
+    "BLA": {
+      "name": "Blanton Museum",
+      "icon": "🖼️",
+      "blurb": "Ellsworth Kelly's chapel of light.",
+      "at": [
+        30.281,
+        -97.738
+      ]
+    },
+    "RAI": {
+      "name": "Rainey Street",
+      "icon": "🍺",
+      "blurb": "Bars in old bungalows.",
+      "at": [
+        30.258,
+        -97.739
+      ]
+    },
     "ALM": {
       "name": "The Alamo",
       "icon": "⛪",
@@ -245,6 +317,33 @@
         -98.49
       ]
     },
+    "TOA": {
+      "name": "Tower of the Americas",
+      "icon": "🗼",
+      "blurb": "A revolving view of the city.",
+      "at": [
+        29.418,
+        -98.484
+      ]
+    },
+    "JTG": {
+      "name": "Japanese Tea Garden",
+      "icon": "🎋",
+      "blurb": "A sunken garden in an old quarry.",
+      "at": [
+        29.461,
+        -98.476
+      ]
+    },
+    "SAM": {
+      "name": "San Antonio Museum of Art",
+      "icon": "🏺",
+      "blurb": "An old brewery of art.",
+      "at": [
+        29.437,
+        -98.482
+      ]
+    },
     "NAS": {
       "name": "Space Center Houston",
       "icon": "🚀",
@@ -297,6 +396,33 @@
       "at": [
         29.9902,
         -95.3368
+      ]
+    },
+    "MEN": {
+      "name": "Menil Collection",
+      "icon": "🖼️",
+      "blurb": "Surrealists in a calm neighbourhood museum.",
+      "at": [
+        29.737,
+        -95.398
+      ]
+    },
+    "DSG": {
+      "name": "Discovery Green",
+      "icon": "🌳",
+      "blurb": "A downtown park of concerts.",
+      "at": [
+        29.753,
+        -95.36
+      ]
+    },
+    "KEM": {
+      "name": "Kemah Boardwalk",
+      "icon": "🎡",
+      "blurb": "Rides and seafood on the bay.",
+      "at": [
+        29.546,
+        -95.02
       ]
     },
     "BBD": {
@@ -380,25 +506,73 @@
         -98.105
       ]
     },
-    "$TXE": {
-      "name": "Texas Eagle train",
-      "icon": "🚆",
-      "blurb": "Amtrak's train from Dallas through Austin to San Antonio."
+    "PAD": {
+      "name": "Padre Island",
+      "icon": "🐢",
+      "blurb": "The longest undeveloped barrier island in the world.",
+      "at": [
+        27.43,
+        -97.3
+      ]
     },
-    "$SWA": {
-      "name": "Southwest flight",
-      "icon": "🛫",
-      "blurb": "Short hops between Love Field, Hobby and Austin."
-    },
-    "$I35": {
-      "name": "Drive down I-35",
-      "icon": "🚗",
-      "blurb": "The interstate from Dallas through Waco and Austin to San Antonio."
+    "GUA": {
+      "name": "Guadalupe Mountains",
+      "icon": "⛰️",
+      "blurb": "Texas's highest peak.",
+      "at": [
+        31.89,
+        -104.86
+      ]
     },
     "$TRE": {
       "name": "Trinity Railway Express",
-      "icon": "🚉",
-      "blurb": "The commuter train between Dallas and Fort Worth."
+      "icon": "🚆",
+      "blurb": "Between Dallas and Fort Worth."
+    },
+    "$TXE": {
+      "name": "Amtrak Texas Eagle",
+      "icon": "🚆",
+      "blurb": "South through the state's big cities."
+    },
+    "$I35": {
+      "name": "Bus down I-35",
+      "icon": "🚌",
+      "blurb": "From Dallas through Waco and Austin to San Antonio."
+    },
+    "$SWA": {
+      "name": "Flight between Dallas and Houston",
+      "icon": "✈️",
+      "blurb": "An hour's hop."
+    },
+    "$MGB": {
+      "name": "Bus between Houston, Austin and San Antonio",
+      "icon": "🚌",
+      "blurb": "The triangle of Texas cities."
+    },
+    "$GVT": {
+      "name": "Drive to Galveston",
+      "icon": "🚗",
+      "blurb": "Down to the Gulf."
+    },
+    "$LCK": {
+      "name": "Drive to Lockhart",
+      "icon": "🚗",
+      "blurb": "South for barbecue."
+    },
+    "$FRD": {
+      "name": "Drive into the Hill Country",
+      "icon": "🚗",
+      "blurb": "West to the German towns and the granite dome."
+    },
+    "$BBD": {
+      "name": "Drive west to Big Bend",
+      "icon": "🚗",
+      "blurb": "Across the desert to the far west."
+    },
+    "$PAD": {
+      "name": "Drive to Padre Island",
+      "icon": "🚗",
+      "blurb": "South to the Gulf coast."
     }
   }
 }

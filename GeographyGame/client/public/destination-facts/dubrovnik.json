@@ -137,6 +137,42 @@
         18.1093
       ]
     },
+    "MMU": {
+      "name": "Maritime Museum",
+      "icon": "⚓",
+      "blurb": "Ragusa's ships in St John's Fortress.",
+      "at": [
+        42.64,
+        18.111
+      ]
+    },
+    "RUP": {
+      "name": "Rupe Ethnographic Museum",
+      "icon": "🌾",
+      "blurb": "A granary carved into the rock.",
+      "at": [
+        42.641,
+        18.106
+      ]
+    },
+    "GUN": {
+      "name": "Gundulić Square market",
+      "icon": "🍊",
+      "blurb": "Morning stalls of fruit and lavender.",
+      "at": [
+        42.64,
+        18.11
+      ]
+    },
+    "GRA": {
+      "name": "Gradac park",
+      "icon": "🌲",
+      "blurb": "A pine park with views of Lovrijenac.",
+      "at": [
+        42.643,
+        18.101
+      ]
+    },
     "LOV": {
       "name": "Fort Lovrijenac",
       "icon": "🏰",
@@ -236,6 +272,15 @@
         18.12
       ]
     },
+    "LAZ": {
+      "name": "Lazareti",
+      "icon": "🎪",
+      "blurb": "The old quarantine houses, now an arts hub.",
+      "at": [
+        42.641,
+        18.114
+      ]
+    },
     "LAP": {
       "name": "Lapad Bay promenade",
       "icon": "🌴",
@@ -270,6 +315,33 @@
       "at": [
         42.637,
         18.127
+      ]
+    },
+    "COP": {
+      "name": "Copacabana beach, Babin Kuk",
+      "icon": "🏖️",
+      "blurb": "A family beach on the Lapad peninsula.",
+      "at": [
+        42.66,
+        18.068
+      ]
+    },
+    "DAN": {
+      "name": "Danče beach",
+      "icon": "🪨",
+      "blurb": "A rocky cove below the walls.",
+      "at": [
+        42.642,
+        18.1
+      ]
+    },
+    "DBS": {
+      "name": "Dubrovnik bus station",
+      "icon": "🚌",
+      "blurb": "Coaches up the coast and over the borders.",
+      "at": [
+        42.659,
+        18.087
       ]
     },
     "OYS": {
@@ -362,6 +434,24 @@
         17.137
       ]
     },
+    "DSL": {
+      "name": "Lokrum's Dead Sea",
+      "icon": "🏊",
+      "blurb": "A salty lake on Lokrum island.",
+      "at": [
+        42.625,
+        18.123
+      ]
+    },
+    "SIP": {
+      "name": "Šipanska Luka",
+      "icon": "🏝️",
+      "blurb": "A sleepy harbour village on Šipan.",
+      "at": [
+        42.73,
+        17.862
+      ]
+    },
     "CAV": {
       "name": "Cavtat",
       "icon": "⛵",
@@ -396,6 +486,24 @@
       "at": [
         42.68,
         18.045
+      ]
+    },
+    "RAC": {
+      "name": "Račić Mausoleum, Cavtat",
+      "icon": "🕊️",
+      "blurb": "Meštrović's tomb above Cavtat.",
+      "at": [
+        42.583,
+        18.215
+      ]
+    },
+    "KHR": {
+      "name": "Konavle horse ride",
+      "icon": "🐴",
+      "blurb": "Riding through the Konavle valley.",
+      "at": [
+        42.55,
+        18.31
       ]
     },
     "KOT": {
@@ -470,25 +578,114 @@
         18.2682
       ]
     },
+    "KTN": {
+      "name": "Korčula old town",
+      "icon": "🏰",
+      "blurb": "A walled town on a fishbone of lanes.",
+      "at": [
+        42.962,
+        17.136
+      ]
+    },
+    "MBZ": {
+      "name": "Mostar bazaar",
+      "icon": "🧺",
+      "blurb": "Copper workshops by the Old Bridge.",
+      "at": [
+        43.337,
+        17.815
+      ]
+    },
+    "OPZ": {
+      "name": "Opuzen tangerine stalls",
+      "icon": "🍊",
+      "blurb": "Fruit stalls in the Neretva delta.",
+      "at": [
+        43.016,
+        17.567
+      ]
+    },
+    "SRV": {
+      "name": "Split Riva",
+      "icon": "🌴",
+      "blurb": "The palm promenade under Diocletian's Palace.",
+      "at": [
+        43.507,
+        16.439
+      ]
+    },
+    "HNV": {
+      "name": "Herceg Novi old town",
+      "icon": "🏰",
+      "blurb": "Stairs and forts at the mouth of the Bay of Kotor.",
+      "at": [
+        42.453,
+        18.537
+      ]
+    },
+    "POL": {
+      "name": "Polače harbour",
+      "icon": "⚓",
+      "blurb": "A Roman palace by the ferry quay on Mljet.",
+      "at": [
+        42.786,
+        17.437
+      ]
+    },
     "$CAB": {
       "name": "Cable car up Srđ",
       "icon": "🚡",
       "blurb": "Cable car to Srđ."
     },
-    "$FER": {
-      "name": "Jadrolinija ferry",
-      "icon": "⛴️",
-      "blurb": "Car ferries."
+    "$ABU": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "From Čilipi airport to the city gates."
+    },
+    "$LKB": {
+      "name": "Lokrum boat",
+      "icon": "⛵",
+      "blurb": "Ten minutes from the Old Port."
+    },
+    "$CVB": {
+      "name": "Boat to Cavtat",
+      "icon": "🛥️",
+      "blurb": "Down the coast from the Old Port."
+    },
+    "$B10": {
+      "name": "Bus 10 to Cavtat",
+      "icon": "🚌",
+      "blurb": "South along the coast road."
+    },
+    "$KOT": {
+      "name": "Bus to Montenegro",
+      "icon": "🚌",
+      "blurb": "Round the Bay of Kotor to Budva."
+    },
+    "$MOS": {
+      "name": "Bus to Mostar",
+      "icon": "🚌",
+      "blurb": "Up the Neretva into Herzegovina."
+    },
+    "$B12": {
+      "name": "Bus up the coast",
+      "icon": "🚌",
+      "blurb": "North past Trsteno to Ston."
     },
     "$CAT": {
-      "name": "Catamaran",
-      "icon": "🛥️",
-      "blurb": "Fast catamarans."
+      "name": "Catamaran north",
+      "icon": "⛴️",
+      "blurb": "Up the islands to Split."
     },
-    "$BUS": {
-      "name": "Libertas bus",
+    "$ELA": {
+      "name": "Elaphiti ferry",
+      "icon": "⛴️",
+      "blurb": "Out to the Elaphiti islands."
+    },
+    "$LIB": {
+      "name": "City bus",
       "icon": "🚌",
-      "blurb": "City buses."
+      "blurb": "Libertas buses from the gates to Lapad."
     }
   }
 }

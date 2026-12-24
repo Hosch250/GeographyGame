@@ -128,6 +128,24 @@
         44.806
       ]
     },
+    "JUM": {
+      "name": "Jumah Mosque",
+      "icon": "🕌",
+      "blurb": "A mosque shared by Sunni and Shia.",
+      "at": [
+        41.688,
+        44.809
+      ]
+    },
+    "SYN": {
+      "name": "Great Synagogue",
+      "icon": "🕍",
+      "blurb": "A brick synagogue on Leselidze Street.",
+      "at": [
+        41.691,
+        44.805
+      ]
+    },
     "RUS": {
       "name": "Rustaveli Avenue",
       "icon": "🏛️",
@@ -180,6 +198,33 @@
       "at": [
         41.6945,
         44.8025
+      ]
+    },
+    "WRH": {
+      "name": "Writers' House of Georgia",
+      "icon": "📖",
+      "blurb": "An art nouveau mansion with a garden café.",
+      "at": [
+        41.698,
+        44.793
+      ]
+    },
+    "KAS": {
+      "name": "Kashveti Church",
+      "icon": "⛪",
+      "blurb": "A stone church facing Parliament.",
+      "at": [
+        41.699,
+        44.795
+      ]
+    },
+    "TCS": {
+      "name": "Tbilisi Central Station",
+      "icon": "🚉",
+      "blurb": "Station Square, for trains west to the Black Sea.",
+      "at": [
+        41.722,
+        44.798
       ]
     },
     "FAB": {
@@ -272,6 +317,42 @@
         44.788
       ]
     },
+    "WF1": {
+      "name": "Wine Factory No. 1",
+      "icon": "🍷",
+      "blurb": "A brick winery turned food hall.",
+      "at": [
+        41.709,
+        44.79
+      ]
+    },
+    "VAK": {
+      "name": "Vake Park",
+      "icon": "🌳",
+      "blurb": "A long park climbing to the Turtle Lake cable car.",
+      "at": [
+        41.711,
+        44.75
+      ]
+    },
+    "LIS": {
+      "name": "Lisi Lake",
+      "icon": "🏞️",
+      "blurb": "A lake for walking and swimming above the city.",
+      "at": [
+        41.744,
+        44.737
+      ]
+    },
+    "AGM": {
+      "name": "Aghmashenebeli Avenue",
+      "icon": "🏛️",
+      "blurb": "A restored nineteenth-century boulevard.",
+      "at": [
+        41.71,
+        44.799
+      ]
+    },
     "KHA": {
       "name": "Khachapuri",
       "icon": "🧀",
@@ -333,6 +414,24 @@
       "at": [
         41.6948,
         44.8068
+      ]
+    },
+    "PKH": {
+      "name": "Pkhali",
+      "icon": "🥗",
+      "blurb": "Walnut and herb pâtés in bright colours.",
+      "at": [
+        41.69,
+        44.8
+      ]
+    },
+    "LOB": {
+      "name": "Lobio",
+      "icon": "🫘",
+      "blurb": "Bean stew in a clay pot.",
+      "at": [
+        41.69,
+        44.8
       ]
     },
     "MTS": {
@@ -479,6 +578,69 @@
         44.9547
       ]
     },
+    "KBC": {
+      "name": "Bagrati Cathedral, Kutaisi",
+      "icon": "⛪",
+      "blurb": "A restored cathedral on a hill above the Rioni.",
+      "at": [
+        42.277,
+        42.704
+      ]
+    },
+    "BBL": {
+      "name": "Batumi Boulevard",
+      "icon": "🌴",
+      "blurb": "A seafront promenade of palms and odd towers.",
+      "at": [
+        41.651,
+        41.636
+      ]
+    },
+    "MTW": {
+      "name": "Mestia's Svan towers",
+      "icon": "🏰",
+      "blurb": "Stone defence towers above every house.",
+      "at": [
+        43.046,
+        42.727
+      ]
+    },
+    "TLV": {
+      "name": "Telavi market",
+      "icon": "🍇",
+      "blurb": "Churchkhela and wine jugs in Kakheti's main town.",
+      "at": [
+        41.919,
+        45.473
+      ]
+    },
+    "BMP": {
+      "name": "Borjomi mineral water park",
+      "icon": "💧",
+      "blurb": "Drink from the spring in a gorge park.",
+      "at": [
+        41.84,
+        43.38
+      ]
+    },
+    "RAB": {
+      "name": "Rabati Castle, Akhaltsikhe",
+      "icon": "🏰",
+      "blurb": "A restored fortress town on the way to Vardzia.",
+      "at": [
+        41.639,
+        42.982
+      ]
+    },
+    "STV": {
+      "name": "Stepantsminda village",
+      "icon": "🏔️",
+      "blurb": "The village under Mount Kazbek.",
+      "at": [
+        42.657,
+        44.643
+      ]
+    },
     "$CAB": {
       "name": "Narikala cable car",
       "icon": "🚡",
@@ -489,15 +651,50 @@
       "icon": "🚞",
       "blurb": "Funicular."
     },
-    "$MET": {
-      "name": "Tbilisi Metro",
+    "$M1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "From Liberty Square under the river to Station Square."
     },
-    "$MAR": {
-      "name": "Marshrutka",
+    "$B37": {
+      "name": "Bus 37 to the airport",
+      "icon": "🚌",
+      "blurb": "From the airport along Rustaveli."
+    },
+    "$MTS": {
+      "name": "Marshrutka to Mtskheta",
       "icon": "🚐",
-      "blurb": "Minibus."
+      "blurb": "From Didube to the old capital."
+    },
+    "$KAZ": {
+      "name": "Marshrutka up the Military Road",
+      "icon": "🚐",
+      "blurb": "North to Kazbegi."
+    },
+    "$SIG": {
+      "name": "Marshrutka to Kakheti",
+      "icon": "🚐",
+      "blurb": "East from Samgori to the wine country."
+    },
+    "$DAV": {
+      "name": "Gareji shuttle",
+      "icon": "🚐",
+      "blurb": "South-east to the desert monastery."
+    },
+    "$BOR": {
+      "name": "Marshrutka to Borjomi",
+      "icon": "🚐",
+      "blurb": "West to the spa and the cave city."
+    },
+    "$TRN": {
+      "name": "Train west",
+      "icon": "🚆",
+      "blurb": "Across Georgia to Kutaisi and Batumi."
+    },
+    "$MES": {
+      "name": "Marshrutka to Mestia",
+      "icon": "🚐",
+      "blurb": "Up into Svaneti from Kutaisi."
     }
   }
 }

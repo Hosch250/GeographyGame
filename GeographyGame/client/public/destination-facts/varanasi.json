@@ -254,6 +254,33 @@
         83.01
       ]
     },
+    "CHK": {
+      "name": "Chowk market",
+      "icon": "🧺",
+      "blurb": "The old city's crowded bazaar.",
+      "at": [
+        25.313,
+        83.012
+      ]
+    },
+    "GOD": {
+      "name": "Godowlia market at dusk",
+      "icon": "🌆",
+      "blurb": "Bangles, brass and bustle before the aarti.",
+      "at": [
+        25.309,
+        83.007
+      ]
+    },
+    "VJN": {
+      "name": "Varanasi Junction",
+      "icon": "🚉",
+      "blurb": "The main station in the Cantonment.",
+      "at": [
+        25.327,
+        82.986
+      ]
+    },
     "DUR": {
       "name": "Durga Temple",
       "icon": "🛕",
@@ -416,6 +443,15 @@
         83.027
       ]
     },
+    "TIB": {
+      "name": "Tibetan temple, Sarnath",
+      "icon": "☸️",
+      "blurb": "Prayer wheels and a quiet shrine.",
+      "at": [
+        25.378,
+        83.023
+      ]
+    },
     "CHU": {
       "name": "Chunar Fort",
       "icon": "🏰",
@@ -479,25 +515,168 @@
         82.8593
       ]
     },
+    "KUS": {
+      "name": "Kushinagar",
+      "icon": "☸️",
+      "blurb": "Where the Buddha passed into nirvana.",
+      "at": [
+        26.741,
+        83.887
+      ]
+    },
+    "LUM": {
+      "name": "Lumbini",
+      "icon": "🪷",
+      "blurb": "The Buddha's birthplace across the Nepal border.",
+      "at": [
+        27.469,
+        83.276
+      ]
+    },
+    "AYO": {
+      "name": "Ayodhya",
+      "icon": "🛕",
+      "blurb": "Lord Ram's city on the Sarayu.",
+      "at": [
+        26.799,
+        82.204
+      ]
+    },
+    "NAL": {
+      "name": "Nalanda and Rajgir",
+      "icon": "🏛️",
+      "blurb": "The ruins of the great ancient university.",
+      "at": [
+        25.136,
+        85.443
+      ]
+    },
+    "SAS": {
+      "name": "Sasaram",
+      "icon": "🕌",
+      "blurb": "Sher Shah Suri's tomb in a lake.",
+      "at": [
+        24.951,
+        84.031
+      ]
+    },
+    "KHV": {
+      "name": "Khajuraho old village",
+      "icon": "🏘️",
+      "blurb": "Mud houses and a lake beside the temple groups.",
+      "at": [
+        24.849,
+        79.93
+      ]
+    },
+    "GVP": {
+      "name": "Vishnupad temple, Gaya",
+      "icon": "🛕",
+      "blurb": "A riverside temple where pilgrims make offerings.",
+      "at": [
+        24.774,
+        85.009
+      ]
+    },
+    "RHS": {
+      "name": "Rajgir hot springs",
+      "icon": "♨️",
+      "blurb": "Bathing tanks under the hills near Nalanda.",
+      "at": [
+        25.017,
+        85.42
+      ]
+    },
+    "APF": {
+      "name": "Anand Bhavan",
+      "icon": "🏛️",
+      "blurb": "The Nehru family home in Prayagraj.",
+      "at": [
+        25.459,
+        81.857
+      ]
+    },
+    "GKP": {
+      "name": "Gorakhpur station",
+      "icon": "🚉",
+      "blurb": "The rail town for Kushinagar and the Nepal border.",
+      "at": [
+        26.759,
+        83.381
+      ]
+    },
+    "SGH": {
+      "name": "Saryu ghats",
+      "icon": "🛕",
+      "blurb": "Evening lamps on the river at Ayodhya.",
+      "at": [
+        26.805,
+        82.2
+      ]
+    },
+    "MZG": {
+      "name": "Mirzapur ghats",
+      "icon": "🛕",
+      "blurb": "Steps and carpet workshops on the Ganges.",
+      "at": [
+        25.146,
+        82.569
+      ]
+    },
     "$BOA": {
-      "name": "Rowing boat on the Ganges",
+      "name": "Boat along the ghats",
       "icon": "🛶",
-      "blurb": "Rowing boat."
+      "blurb": "Rowing boats up and down the Ganges."
     },
     "$CYC": {
-      "name": "Cycle-rickshaw",
-      "icon": "🚲",
-      "blurb": "Rickshaw."
+      "name": "Cycle rickshaw",
+      "icon": "🛺",
+      "blurb": "Through the lanes from Dashashwamedh."
     },
     "$ETK": {
       "name": "E-rickshaw",
       "icon": "🛺",
-      "blurb": "E-rickshaw."
+      "blurb": "South past Assi to the university."
     },
-    "$VBE": {
-      "name": "Vande Bharat Express",
-      "icon": "🚄",
-      "blurb": "Express train."
+    "$ART": {
+      "name": "Auto to Sarnath",
+      "icon": "🛺",
+      "blurb": "North to the deer park."
+    },
+    "$AIR": {
+      "name": "Airport taxi",
+      "icon": "🚕",
+      "blurb": "From Babatpur into the city."
+    },
+    "$TKH": {
+      "name": "Overnight train to Khajuraho",
+      "icon": "🚆",
+      "blurb": "South-west to the temples."
+    },
+    "$KUS": {
+      "name": "Bus to Kushinagar",
+      "icon": "🚌",
+      "blurb": "North towards the Nepal border."
+    },
+    "$AYO": {
+      "name": "Train to Ayodhya",
+      "icon": "🚆",
+      "blurb": "North-west to Ram's city."
+    },
+    "$MIR": {
+      "name": "Bus to Mirzapur",
+      "icon": "🚌",
+      "blurb": "South-west along the river."
+    },
+    "$TPR": {
+      "name": "Train to Prayagraj",
+      "icon": "🚆",
+      "blurb": "West to the meeting of the rivers."
+    },
+    "$TGA": {
+      "name": "Train to Gaya",
+      "icon": "🚆",
+      "blurb": "East into Bihar and the Buddhist sites."
     }
   }
 }

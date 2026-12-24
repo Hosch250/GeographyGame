@@ -48,5 +48,21 @@
   "$STE": { "icon": "🚂", "blurb": "Steam train." },
   "$TRN": { "icon": "🚆", "blurb": "Train." },
   "$FLT": { "icon": "🛩️", "blurb": "Light aircraft." },
-  "$TRF": { "icon": "🚐", "blurb": "Van." }
+  "$TRF": { "icon": "🚐", "blurb": "Van." },
+  "CAT": { "icon": "🌊", "blurb": "The western end of the falls.", "at": [-17.9300, 25.8500] },
+  "RLE": { "icon": "🦓", "blurb": "Zebras on the lawn by the river.", "at": [-17.9200, 25.8600] },
+  "CRM": { "icon": "🧺", "blurb": "Stone and wood carvings.", "at": [-17.9300, 25.8350] },
+  "MAM": { "icon": "🍲", "blurb": "Sadza and stews with live music.", "at": [-17.9300, 25.8350] },
+  "STA": { "icon": "🫖", "blurb": "Tea on the hotel terrace by the bridge.", "at": [-17.9280, 25.8400] },
+  "CHI": { "icon": "🏘️", "blurb": "Meet the town's people.", "at": [-17.9200, 25.8300] },
+  "MOP": { "icon": "🐛", "blurb": "A crunchy local snack.", "at": [-17.9300, 25.8350] },
+  "BRD": { "icon": "🐦", "blurb": "Birding along the riverbank.", "at": [-17.9000, 25.8300] },
+  "ABS": { "icon": "🧗", "blurb": "Rope down the gorge walls.", "at": [-17.9300, 25.8600] },
+  "FOX": { "icon": "🪂", "blurb": "Zip across the gorge on a cable.", "at": [-17.9300, 25.8600] },
+  "LIO": { "icon": "🦁", "blurb": "Walk with young lions.", "at": [-17.9300, 25.8000] },
+  "SLR": { "icon": "🦏", "blurb": "A private reserve near town.", "at": [-17.9700, 25.8300] },
+  "MUK": { "icon": "🛖", "blurb": "A Leya chief's village in Zambia.", "at": [-17.9500, 25.9300] },
+  "$BRW": { "icon": "🚶", "blurb": "Cross the border on foot over the gorge.", "at": null },
+  "$TAX": { "icon": "🚕", "blurb": "A short ride anywhere around Victoria Falls.", "at": null },
+  "$GZB": { "icon": "🚌", "blurb": "Across the country to the ruins.", "at": null }
 }

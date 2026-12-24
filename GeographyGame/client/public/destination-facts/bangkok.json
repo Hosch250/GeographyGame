@@ -65,6 +65,15 @@
         100.493
       ]
     },
+    "WSU": {
+      "name": "Wat Suthat and the Giant Swing",
+      "icon": "🛕",
+      "blurb": "A red swing frame by a royal temple.",
+      "at": [
+        13.751,
+        100.501
+      ]
+    },
     "ARU": {
       "name": "Wat Arun at sunset",
       "icon": "🌇",
@@ -117,6 +126,24 @@
       "at": [
         13.704,
         100.503
+      ]
+    },
+    "WRK": {
+      "name": "Wat Rakhang",
+      "icon": "🔔",
+      "blurb": "Make merit and ring the bells.",
+      "at": [
+        13.752,
+        100.486
+      ]
+    },
+    "KCH": {
+      "name": "Khlong Bang Luang artist house",
+      "icon": "🎨",
+      "blurb": "Puppet shows on a canal.",
+      "at": [
+        13.73,
+        100.468
       ]
     },
     "KSR": {
@@ -198,6 +225,15 @@
       "at": [
         13.742,
         100.497
+      ]
+    },
+    "SOI": {
+      "name": "Soi Nana bars",
+      "icon": "🍸",
+      "blurb": "Tiny cocktail bars in old shophouses.",
+      "at": [
+        13.739,
+        100.512
       ]
     },
     "SIA": {
@@ -290,6 +326,24 @@
         100.53
       ]
     },
+    "SOM": {
+      "name": "Som Tam on Soi 38",
+      "icon": "🌶️",
+      "blurb": "Street food in Thong Lo.",
+      "at": [
+        13.722,
+        100.58
+      ]
+    },
+    "BAC": {
+      "name": "Bangkok Art and Culture Centre",
+      "icon": "🖼️",
+      "blurb": "Galleries in a spiral.",
+      "at": [
+        13.747,
+        100.53
+      ]
+    },
     "CHA": {
       "name": "Chatuchak Weekend Market",
       "icon": "🛍️",
@@ -333,6 +387,24 @@
       "at": [
         13.54,
         100.625
+      ]
+    },
+    "VIM": {
+      "name": "Vimanmek and Dusit",
+      "icon": "👑",
+      "blurb": "The royal quarter's teak palace.",
+      "at": [
+        13.772,
+        100.512
+      ]
+    },
+    "BKY": {
+      "name": "Bang Krachao",
+      "icon": "🚲",
+      "blurb": "Bangkok's green lung by bike.",
+      "at": [
+        13.68,
+        100.56
       ]
     },
     "AYU": {
@@ -425,30 +497,116 @@
         100.7501
       ]
     },
-    "$BTS": {
-      "name": "BTS Skytrain",
-      "icon": "🚝",
-      "blurb": "Elevated trains above the traffic."
+    "HUA": {
+      "name": "Hua Hin",
+      "icon": "🏖️",
+      "blurb": "The old royal beach town.",
+      "at": [
+        12.57,
+        99.96
+      ]
     },
-    "$BOA": {
+    "LOP": {
+      "name": "Lopburi monkeys",
+      "icon": "🐒",
+      "blurb": "Monkeys over Khmer ruins.",
+      "at": [
+        14.8,
+        100.61
+      ]
+    },
+    "SAK": {
+      "name": "Sangkhlaburi",
+      "icon": "🌉",
+      "blurb": "A wooden bridge over the reservoir.",
+      "at": [
+        15.16,
+        98.45
+      ]
+    },
+    "NAK": {
+      "name": "Nakhon Pathom",
+      "icon": "🛕",
+      "blurb": "The world's tallest stupa.",
+      "at": [
+        13.82,
+        100.06
+      ]
+    },
+    "$BTS": {
+      "name": "BTS Sukhumvit line",
+      "icon": "🚝",
+      "blurb": "The Skytrain along Sukhumvit to Mo Chit."
+    },
+    "$SIL": {
+      "name": "BTS Silom line",
+      "icon": "🚝",
+      "blurb": "Over the river to Thonburi."
+    },
+    "$MRT": {
+      "name": "MRT Blue line",
+      "icon": "🚇",
+      "blurb": "From Hua Lamphong under the old city to Chatuchak."
+    },
+    "$EXB": {
       "name": "Chao Phraya Express boat",
-      "icon": "⛴️",
-      "blurb": "Express boats along the Chao Phraya River."
+      "icon": "🛥️",
+      "blurb": "The river bus with the orange flag."
+    },
+    "$KSS": {
+      "name": "Khlong Saen Saep boat",
+      "icon": "🚤",
+      "blurb": "Down the canal at speed."
     },
     "$TUK": {
       "name": "Tuk-tuk",
       "icon": "🛺",
-      "blurb": "Three-wheeled tuk-tuks."
+      "blurb": "Around the old city."
     },
-    "$TRN": {
-      "name": "Train from Hua Lamphong",
+    "$LTB": {
+      "name": "Longtail through the khlongs",
+      "icon": "🛶",
+      "blurb": "Up the Thonburi canals."
+    },
+    "$CRS": {
+      "name": "River crossing to Bang Krachao",
+      "icon": "⛴️",
+      "blurb": "A ferry to the green lung."
+    },
+    "$ARL": {
+      "name": "Airport Rail Link",
+      "icon": "🚆",
+      "blurb": "Into the city from Suvarnabhumi."
+    },
+    "$SRN": {
+      "name": "Train north to Ayutthaya",
+      "icon": "🚆",
+      "blurb": "From Hua Lamphong up the plain."
+    },
+    "$SRW": {
+      "name": "Train west to Kanchanaburi",
       "icon": "🚂",
-      "blurb": "Trains to Ayutthaya and beyond."
+      "blurb": "On the Death Railway."
     },
-    "$CAN": {
-      "name": "Saen Saep canal boat",
-      "icon": "🛥️",
-      "blurb": "Fast boats on a canal through the city."
+    "$MKL": {
+      "name": "Maeklong railway",
+      "icon": "🚆",
+      "blurb": "To the market on the tracks."
+    },
+    "$SRE": {
+      "name": "Bus to the east coast",
+      "icon": "🚌",
+      "blurb": "Down to Pattaya and the islands."
+    },
+    "$HHN": {
+      "name": "Train to Hua Hin",
+      "icon": "🚆",
+      "blurb": "South to the royal beach station."
+    },
+    "$ANC": {
+      "name": "Bus to the Ancient City",
+      "icon": "🚌",
+      "blurb": "Out to Samut Prakan."
     }
   }
 }

@@ -110,6 +110,15 @@
         174.743
       ]
     },
+    "AOT": {
+      "name": "Aotea Square and the Civic",
+      "icon": "🎭",
+      "blurb": "An old picture palace with stars on the ceiling.",
+      "at": [
+        -36.852,
+        174.763
+      ]
+    },
     "MUS": {
       "name": "Auckland War Memorial Museum",
       "icon": "🏛️",
@@ -173,6 +182,15 @@
         174.805
       ]
     },
+    "ORK": {
+      "name": "Orakei Basin",
+      "icon": "🛶",
+      "blurb": "Paddleboards in an old crater.",
+      "at": [
+        -36.86,
+        174.81
+      ]
+    },
     "EDE": {
       "name": "Maungawhau / Mount Eden",
       "icon": "🌋",
@@ -225,6 +243,15 @@
       "at": [
         -36.787,
         174.862
+      ]
+    },
+    "MTA": {
+      "name": "Maungakiekie stonefields",
+      "icon": "🪨",
+      "blurb": "Old Māori gardens on lava flows.",
+      "at": [
+        -36.92,
+        174.82
       ]
     },
     "BRC": {
@@ -288,6 +315,15 @@
       "at": [
         -36.867,
         174.727
+      ]
+    },
+    "CHE": {
+      "name": "Cheltenham Beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach behind North Head.",
+      "at": [
+        -36.82,
+        174.81
       ]
     },
     "WAI": {
@@ -407,6 +443,15 @@
         174.492
       ]
     },
+    "BET": {
+      "name": "Bethells Beach",
+      "icon": "🌊",
+      "blurb": "Dunes and a lake behind the surf.",
+      "at": [
+        -36.89,
+        174.45
+      ]
+    },
     "HOB": {
       "name": "Hobbiton",
       "icon": "🏡",
@@ -488,25 +533,88 @@
         174.785
       ]
     },
-    "$FER": {
-      "name": "Fullers ferry",
-      "icon": "⛴️",
-      "blurb": "Ferries from downtown to Devonport, Waiheke and the gulf islands."
+    "WEN": {
+      "name": "Wenderholm park",
+      "icon": "🌳",
+      "blurb": "Pōhutukawa and a river beach.",
+      "at": [
+        -36.53,
+        174.71
+      ]
+    },
+    "PUH": {
+      "name": "Puhoi pub and cheese",
+      "icon": "🧀",
+      "blurb": "A Bohemian village pub.",
+      "at": [
+        -36.51,
+        174.66
+      ]
     },
     "$LNK": {
-      "name": "Link bus",
+      "name": "Inner Link bus",
       "icon": "🚌",
-      "blurb": "Loop buses around the city center and inner suburbs."
+      "blurb": "Round the inner city."
+    },
+    "$TMD": {
+      "name": "Bus along Tamaki Drive",
+      "icon": "🚌",
+      "blurb": "Out to Mission Bay."
     },
     "$TRN": {
-      "name": "Auckland train",
+      "name": "Southern line train",
       "icon": "🚆",
-      "blurb": "Suburban trains from Britomart."
+      "blurb": "South past the volcanoes."
+    },
+    "$WST": {
+      "name": "Western line train",
+      "icon": "🚆",
+      "blurb": "West to the zoo."
+    },
+    "$DEV": {
+      "name": "Devonport ferry",
+      "icon": "⛴️",
+      "blurb": "Across to the naval village."
+    },
+    "$NEX": {
+      "name": "Northern Express",
+      "icon": "🚌",
+      "blurb": "Over the bridge to the North Shore."
+    },
+    "$WAI": {
+      "name": "Waiheke ferry",
+      "icon": "⛴️",
+      "blurb": "Forty minutes to the island."
+    },
+    "$GUL": {
+      "name": "Gulf island ferries",
+      "icon": "⛴️",
+      "blurb": "Out into the Hauraki Gulf."
+    },
+    "$WCB": {
+      "name": "Road to the west coast",
+      "icon": "🚗",
+      "blurb": "Over the Waitākere Ranges."
+    },
+    "$NTH": {
+      "name": "Road north",
+      "icon": "🚗",
+      "blurb": "Up State Highway 1."
     },
     "$SBU": {
       "name": "SkyBus",
       "icon": "🚌",
-      "blurb": "Express buses between the airport and the city."
+      "blurb": "To the airport."
+    },
+    "$SOU": {
+      "name": "Coach south",
+      "icon": "🚌",
+      "blurb": "To Hobbiton and the geysers."
+    },
+    "$COR": {
+      "name": "Coach to the Coromandel",
+      "icon": "🚌",
+      "blurb": "Round the Firth of Thames."
     }
   }
 }

@@ -65,6 +65,33 @@
         153.024
       ]
     },
+    "SLQ": {
+      "name": "State Library of Queensland",
+      "icon": "📚",
+      "blurb": "A riverside library with free exhibitions.",
+      "at": [
+        -27.471,
+        153.018
+      ]
+    },
+    "NEP": {
+      "name": "Nepal Peace Pagoda",
+      "icon": "🛕",
+      "blurb": "A carved pagoda from the 1988 Expo.",
+      "at": [
+        -27.477,
+        153.021
+      ]
+    },
+    "GRE": {
+      "name": "Grey Street dining",
+      "icon": "🍝",
+      "blurb": "Restaurants along South Bank's boulevard.",
+      "at": [
+        -27.476,
+        153.02
+      ]
+    },
     "CIT": {
       "name": "City Hall and the Museum of Brisbane",
       "icon": "🕰️",
@@ -126,6 +153,69 @@
       "at": [
         -27.463,
         153.035
+      ]
+    },
+    "OSS": {
+      "name": "Old Windmill",
+      "icon": "🏚️",
+      "blurb": "The oldest building in Queensland.",
+      "at": [
+        -27.466,
+        153.023
+      ]
+    },
+    "STJ": {
+      "name": "St John's Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral finished in 2009.",
+      "at": [
+        -27.465,
+        153.03
+      ]
+    },
+    "PAR": {
+      "name": "Parliament House",
+      "icon": "🏛️",
+      "blurb": "Free tours of the French Renaissance parliament.",
+      "at": [
+        -27.475,
+        153.027
+      ]
+    },
+    "GOV": {
+      "name": "Old Government House",
+      "icon": "🏠",
+      "blurb": "The first governor's house, by the gardens.",
+      "at": [
+        -27.477,
+        153.03
+      ]
+    },
+    "CUS": {
+      "name": "Customs House",
+      "icon": "🏛️",
+      "blurb": "A copper dome by the river.",
+      "at": [
+        -27.465,
+        153.032
+      ]
+    },
+    "RSP": {
+      "name": "Roma Street Parkland",
+      "icon": "🌸",
+      "blurb": "A subtropical garden in the city.",
+      "at": [
+        -27.464,
+        153.019
+      ]
+    },
+    "SHB": {
+      "name": "Spring Hill baths",
+      "icon": "🏊",
+      "blurb": "Victorian baths still open for a swim.",
+      "at": [
+        -27.461,
+        153.023
       ]
     },
     "STO": {
@@ -263,6 +353,60 @@
         153.073
       ]
     },
+    "TEN": {
+      "name": "Teneriffe woolstores",
+      "icon": "🏭",
+      "blurb": "Old wool warehouses turned bars and lofts.",
+      "at": [
+        -27.455,
+        153.05
+      ]
+    },
+    "BUL": {
+      "name": "Bulimba's Oxford Street",
+      "icon": "☕",
+      "blurb": "Cafés reached by ferry across the river.",
+      "at": [
+        -27.452,
+        153.06
+      ]
+    },
+    "WEM": {
+      "name": "West End Saturday markets",
+      "icon": "🧺",
+      "blurb": "Food stalls and buskers in Davies Park.",
+      "at": [
+        -27.48,
+        153.01
+      ]
+    },
+    "BCH": {
+      "name": "Breakfast Creek Hotel",
+      "icon": "🍺",
+      "blurb": "Beer straight from the wooden keg.",
+      "at": [
+        -27.44,
+        153.05
+      ]
+    },
+    "WAN": {
+      "name": "Woolloongabba antiques",
+      "icon": "🪑",
+      "blurb": "Antique centres in old buildings.",
+      "at": [
+        -27.49,
+        153.035
+      ]
+    },
+    "FSH": {
+      "name": "Fish Lane",
+      "icon": "🎨",
+      "blurb": "Laneway art and small bars.",
+      "at": [
+        -27.476,
+        153.015
+      ]
+    },
     "COO": {
       "name": "Mount Coot-tha lookout",
       "icon": "🌄",
@@ -297,6 +441,33 @@
       "at": [
         -27.625,
         153.155
+      ]
+    },
+    "MTG": {
+      "name": "Mount Gravatt lookout",
+      "icon": "🌄",
+      "blurb": "A view over the southside suburbs.",
+      "at": [
+        -27.55,
+        153.07
+      ]
+    },
+    "PLN": {
+      "name": "Planetarium",
+      "icon": "🔭",
+      "blurb": "Shows under the dome at Mt Coot-tha.",
+      "at": [
+        -27.475,
+        152.976
+      ]
+    },
+    "WAL": {
+      "name": "Walkabout Creek",
+      "icon": "🦘",
+      "blurb": "Wildlife and walks in D'Aguilar National Park.",
+      "at": [
+        -27.4,
+        152.94
       ]
     },
     "MOR": {
@@ -342,6 +513,33 @@
       "at": [
         -27.565,
         153.33
+      ]
+    },
+    "MBH": {
+      "name": "Manly boat harbour",
+      "icon": "⛵",
+      "blurb": "Yachts and fish and chips on the bay.",
+      "at": [
+        -27.455,
+        153.19
+      ]
+    },
+    "WYN": {
+      "name": "Wynnum mangrove boardwalk",
+      "icon": "🦀",
+      "blurb": "A boardwalk through the mangroves.",
+      "at": [
+        -27.44,
+        153.17
+      ]
+    },
+    "SHO": {
+      "name": "Shorncliffe pier",
+      "icon": "🎣",
+      "blurb": "A long timber pier on Moreton Bay.",
+      "at": [
+        -27.33,
+        153.09
       ]
     },
     "GOL": {
@@ -452,25 +650,83 @@
         153.1175
       ]
     },
+    "MRY": {
+      "name": "Mooloolaba esplanade",
+      "icon": "🏖️",
+      "blurb": "Surf beach and seafood on the Sunshine Coast.",
+      "at": [
+        -26.68,
+        153.12
+      ]
+    },
+    "BUR": {
+      "name": "Burleigh Heads",
+      "icon": "🌊",
+      "blurb": "A headland park and point break on the Gold Coast.",
+      "at": [
+        -28.09,
+        153.45
+      ]
+    },
     "$CYC": {
       "name": "CityCat ferry",
       "icon": "⛴️",
       "blurb": "Fast catamarans on the river."
-    },
-    "$TRN": {
-      "name": "Citytrain",
-      "icon": "🚆",
-      "blurb": "Suburban trains."
     },
     "$GLI": {
       "name": "G:link tram",
       "icon": "🚋",
       "blurb": "The Gold Coast tram."
     },
-    "$FER": {
-      "name": "Ferry to the islands",
+    "$KCF": {
+      "name": "Cross-river ferry",
       "icon": "⛴️",
-      "blurb": "Ferries to the bay islands."
+      "blurb": "Little ferries hopping across the river."
+    },
+    "$BAY": {
+      "name": "Train to the bay",
+      "icon": "🚆",
+      "blurb": "Trains out to the bayside suburbs."
+    },
+    "$FER": {
+      "name": "Redland Bay ferries",
+      "icon": "⛴️",
+      "blurb": "Across Moreton Bay to Straddie and Coochie."
+    },
+    "$MIC": {
+      "name": "Ferry to Tangalooma",
+      "icon": "⛴️",
+      "blurb": "From Pinkenba wharf near the airport."
+    },
+    "$HIN": {
+      "name": "Hinterland bus",
+      "icon": "🚌",
+      "blurb": "Up into the rainforest from Surfers."
+    },
+    "$SCB": {
+      "name": "Sunshine Coast bus",
+      "icon": "🚌",
+      "blurb": "Up the coast to Noosa."
+    },
+    "$GCL": {
+      "name": "Gold Coast line",
+      "icon": "🚆",
+      "blurb": "Through South Bank, Central and the Valley to the coast."
+    },
+    "$SCL": {
+      "name": "Sunshine Coast line",
+      "icon": "🚆",
+      "blurb": "North to the Glass House Mountains and the coast."
+    },
+    "$BYR": {
+      "name": "Coach to Byron Bay",
+      "icon": "🚌",
+      "blurb": "From the Roma Street coach terminal."
+    },
+    "$AIR": {
+      "name": "Airtrain",
+      "icon": "🚆",
+      "blurb": "From the airport into the city."
     }
   }
 }

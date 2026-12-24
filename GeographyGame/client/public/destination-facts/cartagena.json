@@ -155,6 +155,24 @@
         -75.552
       ]
     },
+    "SCL": {
+      "name": "Santa Clara convent",
+      "icon": "🏨",
+      "blurb": "A cloister where García Márquez set a novel.",
+      "at": [
+        10.426,
+        -75.548
+      ]
+    },
+    "MAM": {
+      "name": "Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "Colombian art by the San Pedro square.",
+      "at": [
+        10.422,
+        -75.551
+      ]
+    },
     "GET": {
       "name": "Getsemaní street art",
       "icon": "🎨",
@@ -197,6 +215,24 @@
       "blurb": "Arepas, patacones and fresh juices on the street.",
       "at": [
         10.4215,
+        -75.548
+      ]
+    },
+    "ROO": {
+      "name": "Getsemaní rooftop bar",
+      "icon": "🍹",
+      "blurb": "Sunset cocktails over the old quarter.",
+      "at": [
+        10.42,
+        -75.546
+      ]
+    },
+    "CEN": {
+      "name": "Parque Centenario sloths",
+      "icon": "🦥",
+      "blurb": "Sloths and iguanas in the trees.",
+      "at": [
+        10.421,
         -75.548
       ]
     },
@@ -263,6 +299,24 @@
         -75.548
       ]
     },
+    "CGR": {
+      "name": "Castillogrande promenade",
+      "icon": "🌅",
+      "blurb": "A quiet bayside walk.",
+      "at": [
+        10.391,
+        -75.555
+      ]
+    },
+    "PAS": {
+      "name": "Fort of El Pastelillo",
+      "icon": "🏯",
+      "blurb": "A little fort turned seafood restaurant.",
+      "at": [
+        10.418,
+        -75.543
+      ]
+    },
     "RUM": {
       "name": "Rum tasting",
       "icon": "🥃",
@@ -297,6 +351,24 @@
       "at": [
         10.426,
         -75.551
+      ]
+    },
+    "ARE": {
+      "name": "Arepa de huevo",
+      "icon": "🥚",
+      "blurb": "A fried arepa with an egg inside.",
+      "at": [
+        10.42,
+        -75.545
+      ]
+    },
+    "LIM": {
+      "name": "Limonada de coco",
+      "icon": "🥥",
+      "blurb": "Coconut lemonade on a hot afternoon.",
+      "at": [
+        10.425,
+        -75.55
       ]
     },
     "ROS": {
@@ -443,25 +515,69 @@
         -75.513
       ]
     },
+    "KIT": {
+      "name": "Kitesurfing at La Boquilla",
+      "icon": "🪁",
+      "blurb": "Steady winds on the beach north of the city.",
+      "at": [
+        10.47,
+        -75.5
+      ]
+    },
+    "$TRC": {
+      "name": "Transcaribe",
+      "icon": "🚌",
+      "blurb": "Rapid buses through the city."
+    },
     "$CHI": {
       "name": "Chiva party bus",
       "icon": "🚌",
-      "blurb": "Open-sided party buses with music."
+      "blurb": "A painted bus with a band on board."
     },
-    "$LAN": {
-      "name": "Lancha speedboat",
+    "$LRO": {
+      "name": "Boat to the Rosario Islands",
       "icon": "🚤",
-      "blurb": "Speedboats to the islands."
+      "blurb": "Speedboats from the Bodeguita pier."
     },
-    "$TRC": {
-      "name": "TransCaribe bus",
+    "$LTB": {
+      "name": "Boat to Tierra Bomba",
+      "icon": "⛵",
+      "blurb": "Ten minutes from Bocagrande."
+    },
+    "$LSB": {
+      "name": "Boat to San Bernardo",
+      "icon": "🚤",
+      "blurb": "Far south to the coral islands."
+    },
+    "$BAR": {
+      "name": "Bus to Barú",
       "icon": "🚌",
-      "blurb": "The city's rapid bus."
+      "blurb": "Over the bridge to the Barú peninsula."
+    },
+    "$BOQ": {
+      "name": "Bus to La Boquilla",
+      "icon": "🚌",
+      "blurb": "North along the coast past the airport."
     },
     "$BER": {
-      "name": "Berlinas shuttle to Santa Marta",
+      "name": "Bus to Barranquilla and Santa Marta",
+      "icon": "🚌",
+      "blurb": "East along the Caribbean coast."
+    },
+    "$MOM": {
+      "name": "Bus to Mompox",
       "icon": "🚐",
-      "blurb": "Shuttle vans along the coast."
+      "blurb": "Inland to the river town."
+    },
+    "$SAP": {
+      "name": "Bus to Palenque",
+      "icon": "🚌",
+      "blurb": "To the first free town of the Americas."
+    },
+    "$TAY": {
+      "name": "Bus to Santa Marta and Tayrona",
+      "icon": "🚌",
+      "blurb": "East along the Caribbean coast."
     }
   }
 }

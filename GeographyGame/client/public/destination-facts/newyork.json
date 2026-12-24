@@ -290,6 +290,24 @@
         -73.9799
       ]
     },
+    "PSN": {
+      "name": "Penn Station",
+      "icon": "🚉",
+      "blurb": "Trains to Long Island, New Jersey and down the coast.",
+      "at": [
+        40.75,
+        -73.993
+      ]
+    },
+    "PAB": {
+      "name": "Port Authority Bus Terminal",
+      "icon": "🚌",
+      "blurb": "Buses up the Hudson.",
+      "at": [
+        40.757,
+        -73.991
+      ]
+    },
     "CPK": {
       "name": "Central Park",
       "icon": "🌳",
@@ -515,30 +533,233 @@
         -73.7781
       ]
     },
-    "$SUB": {
-      "name": "Subway",
+    "STI": {
+      "name": "Storm King Art Center",
+      "icon": "🗿",
+      "blurb": "Giant sculptures across Hudson Valley fields.",
+      "at": [
+        41.426,
+        -74.059
+      ]
+    },
+    "BEA": {
+      "name": "Bear Mountain",
+      "icon": "⛰️",
+      "blurb": "Hike above the Hudson Highlands.",
+      "at": [
+        41.311,
+        -73.988
+      ]
+    },
+    "BCN": {
+      "name": "Beacon and Dia",
+      "icon": "🏭",
+      "blurb": "Minimalist art in a Nabisco box factory.",
+      "at": [
+        41.5,
+        -73.982
+      ]
+    },
+    "JON": {
+      "name": "Jones Beach",
+      "icon": "🏖️",
+      "blurb": "Miles of Atlantic sand on Long Island.",
+      "at": [
+        40.596,
+        -73.509
+      ]
+    },
+    "FIR": {
+      "name": "Fire Island",
+      "icon": "🦌",
+      "blurb": "Car-free beach villages reached by ferry.",
+      "at": [
+        40.647,
+        -73.15
+      ]
+    },
+    "ROK": {
+      "name": "Rockaway Beach",
+      "icon": "🏄",
+      "blurb": "The subway to the surf.",
+      "at": [
+        40.583,
+        -73.816
+      ]
+    },
+    "PRI": {
+      "name": "Princeton",
+      "icon": "🎓",
+      "blurb": "Gothic colleges and a sleepy main street.",
+      "at": [
+        40.349,
+        -74.659
+      ]
+    },
+    "NHV": {
+      "name": "New Haven",
+      "icon": "🍕",
+      "blurb": "Yale's art museums and coal-fired pizza.",
+      "at": [
+        41.308,
+        -72.928
+      ]
+    },
+    "CSV": {
+      "name": "Cold Spring village",
+      "icon": "🏘️",
+      "blurb": "Antique shops by the river under Storm King.",
+      "at": [
+        41.42,
+        -73.955
+      ]
+    },
+    "BMI": {
+      "name": "Bear Mountain Inn",
+      "icon": "🏞️",
+      "blurb": "A stone lodge by the lake under the mountain.",
+      "at": [
+        41.312,
+        -73.989
+      ]
+    },
+    "HWS": {
+      "name": "Warren Street, Hudson",
+      "icon": "🛍️",
+      "blurb": "Antique shops in an old whaling town upriver.",
+      "at": [
+        42.25,
+        -73.79
+      ]
+    },
+    "SAG": {
+      "name": "Sag Harbor",
+      "icon": "⚓",
+      "blurb": "An old whaling village in the Hamptons.",
+      "at": [
+        41,
+        -72.294
+      ]
+    },
+    "BSF": {
+      "name": "Bay Shore ferry dock",
+      "icon": "⛴️",
+      "blurb": "Boats across to Fire Island.",
+      "at": [
+        40.72,
+        -73.248
+      ]
+    },
+    "LBB": {
+      "name": "Long Beach boardwalk",
+      "icon": "🏖️",
+      "blurb": "A surf town boardwalk on the South Shore.",
+      "at": [
+        40.584,
+        -73.657
+      ]
+    },
+    "RTM": {
+      "name": "Reading Terminal Market",
+      "icon": "🥪",
+      "blurb": "Cheesesteaks and Amish pastries under one roof.",
+      "at": [
+        39.953,
+        -75.159
+      ]
+    },
+    "NSS": {
+      "name": "Nassau Street, Princeton",
+      "icon": "🏫",
+      "blurb": "The college town's main street.",
+      "at": [
+        40.35,
+        -74.659
+      ]
+    },
+    "NHP": {
+      "name": "New Haven apizza",
+      "icon": "🍕",
+      "blurb": "Coal-fired clam pizza on Wooster Street.",
+      "at": [
+        41.303,
+        -72.917
+      ]
+    },
+    "$S1": {
+      "name": "1 train",
       "icon": "🚇",
-      "blurb": "Subway."
+      "blurb": "Up Seventh Avenue and Broadway."
+    },
+    "$S4": {
+      "name": "4, 5 and 6 trains",
+      "icon": "🚇",
+      "blurb": "Up the East Side to the Bronx."
+    },
+    "$SA": {
+      "name": "A and C trains",
+      "icon": "🚇",
+      "blurb": "From Inwood to Brooklyn, the Rockaways and the airport."
+    },
+    "$SL": {
+      "name": "L train",
+      "icon": "🚇",
+      "blurb": "Across 14th Street to Williamsburg."
+    },
+    "$S7": {
+      "name": "7 train",
+      "icon": "🚇",
+      "blurb": "The elevated line out to Flushing."
+    },
+    "$SQ": {
+      "name": "Q train",
+      "icon": "🚇",
+      "blurb": "Over the Manhattan Bridge to Coney Island."
     },
     "$FER": {
-      "name": "Staten Island Ferry",
+      "name": "NYC Ferry",
       "icon": "⛴️",
-      "blurb": "Free ferry."
+      "blurb": "East River boats from Wall Street."
     },
-    "$TRA": {
-      "name": "Roosevelt Island Tramway",
-      "icon": "🚡",
-      "blurb": "Aerial tram."
+    "$CTB": {
+      "name": "Citi Bike",
+      "icon": "🚲",
+      "blurb": "Blue bikes along the Hudson River Greenway."
+    },
+    "$BXZ": {
+      "name": "Bx bus to the zoo and gardens",
+      "icon": "🚌",
+      "blurb": "Across the Bronx to the zoo."
+    },
+    "$MNR": {
+      "name": "Metro-North Hudson line",
+      "icon": "🚆",
+      "blurb": "Up the river to Beacon."
+    },
+    "$MNH": {
+      "name": "Metro-North to New Haven",
+      "icon": "🚆",
+      "blurb": "Along the Connecticut shore."
+    },
+    "$LIR": {
+      "name": "Long Island Rail Road",
+      "icon": "🚆",
+      "blurb": "Out east to the beaches and the Hamptons."
+    },
+    "$NJT": {
+      "name": "NJ Transit",
+      "icon": "🚆",
+      "blurb": "To Princeton."
     },
     "$AMT": {
-      "name": "Amtrak from Penn Station",
+      "name": "Amtrak to Philadelphia",
       "icon": "🚆",
-      "blurb": "Trains."
+      "blurb": "An hour and a half south."
     },
-    "$CAB": {
-      "name": "Yellow cab",
-      "icon": "🚕",
-      "blurb": "Taxis."
+    "$SLB": {
+      "name": "Bus up the Hudson",
+      "icon": "🚌",
+      "blurb": "To Bear Mountain and Storm King."
     }
   }
 }

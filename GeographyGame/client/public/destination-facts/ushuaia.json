@@ -110,6 +110,60 @@
         -68.2958
       ]
     },
+    "PRE": {
+      "name": "Old prison museum",
+      "icon": "⛓️",
+      "blurb": "The penal colony that built the town.",
+      "at": [
+        -54.81,
+        -68.31
+      ]
+    },
+    "CAT": {
+      "name": "Ushuaia cathedral",
+      "icon": "⛪",
+      "blurb": "A white church on San Martín.",
+      "at": [
+        -54.807,
+        -68.307
+      ]
+    },
+    "YAM": {
+      "name": "Yámana museum",
+      "icon": "🛶",
+      "blurb": "The people who lived here naked in the cold.",
+      "at": [
+        -54.807,
+        -68.304
+      ]
+    },
+    "CAF": {
+      "name": "Ramos Generales café",
+      "icon": "☕",
+      "blurb": "An old general store on the waterfront.",
+      "at": [
+        -54.807,
+        -68.303
+      ]
+    },
+    "ART": {
+      "name": "Craft fair on the waterfront",
+      "icon": "🧶",
+      "blurb": "Wool and wood from Tierra del Fuego.",
+      "at": [
+        -54.808,
+        -68.302
+      ]
+    },
+    "FUE": {
+      "name": "Fuegian centolla market",
+      "icon": "🦀",
+      "blurb": "King crab straight off the boats.",
+      "at": [
+        -54.806,
+        -68.3
+      ]
+    },
     "MAT": {
       "name": "Martial Glacier",
       "icon": "🧊",
@@ -180,6 +234,42 @@
       "at": [
         -54.71,
         -68.05
+      ]
+    },
+    "ENC": {
+      "name": "Encerrada bay",
+      "icon": "🧊",
+      "blurb": "Skating when the bay freezes.",
+      "at": [
+        -54.8,
+        -68.29
+      ]
+    },
+    "VAL": {
+      "name": "Valle de Lobos",
+      "icon": "🐺",
+      "blurb": "A husky farm in a quiet valley.",
+      "at": [
+        -54.72,
+        -68.2
+      ]
+    },
+    "ACT": {
+      "name": "Martial chairlift",
+      "icon": "🚠",
+      "blurb": "Up to the glacier's foot.",
+      "at": [
+        -54.79,
+        -68.4
+      ]
+    },
+    "TRE": {
+      "name": "Tren del Fin del Mundo tea house",
+      "icon": "🍵",
+      "blurb": "A stop in the forest.",
+      "at": [
+        -54.83,
+        -68.4
       ]
     },
     "BEA": {
@@ -263,6 +353,33 @@
         -68.1
       ]
     },
+    "FAR": {
+      "name": "Faro San Juan de Salvamento",
+      "icon": "🗼",
+      "blurb": "Jules Verne's lighthouse.",
+      "at": [
+        -54.85,
+        -68.26
+      ]
+    },
+    "LOB": {
+      "name": "Isla de los Lobos",
+      "icon": "🦭",
+      "blurb": "Sea lions on the rocks.",
+      "at": [
+        -54.87,
+        -68.21
+      ]
+    },
+    "BRI": {
+      "name": "Bridges Islands walk",
+      "icon": "🚶",
+      "blurb": "A landing with shell middens.",
+      "at": [
+        -54.88,
+        -68.19
+      ]
+    },
     "TDF": {
       "name": "Tierra del Fuego National Park",
       "icon": "🌲",
@@ -333,6 +450,42 @@
       "at": [
         -54.845,
         -68.5
+      ]
+    },
+    "PAT": {
+      "name": "Pampa Alta lookout",
+      "icon": "🌄",
+      "blurb": "The channel and Chile across the water.",
+      "at": [
+        -54.84,
+        -68.45
+      ]
+    },
+    "ENS": {
+      "name": "Ensenada Zaratiegui",
+      "icon": "📮",
+      "blurb": "The end-of-the-world post office.",
+      "at": [
+        -54.85,
+        -68.49
+      ]
+    },
+    "LVE": {
+      "name": "Laguna Verde",
+      "icon": "🟢",
+      "blurb": "A green lake in the forest.",
+      "at": [
+        -54.82,
+        -68.55
+      ]
+    },
+    "ACI": {
+      "name": "Alakush visitor centre",
+      "icon": "🪵",
+      "blurb": "Exhibits on the Fuegians.",
+      "at": [
+        -54.83,
+        -68.57
       ]
     },
     "ESC": {
@@ -407,25 +560,97 @@
         -68.3
       ]
     },
+    "TIE": {
+      "name": "Tierra Mayor valley",
+      "icon": "❄️",
+      "blurb": "Dog-sled centre and snowshoeing.",
+      "at": [
+        -54.72,
+        -68.08
+      ]
+    },
+    "GAR": {
+      "name": "Garibaldi pass",
+      "icon": "⛰️",
+      "blurb": "A lookout on Route 3.",
+      "at": [
+        -54.68,
+        -67.85
+      ]
+    },
+    "MON": {
+      "name": "Monte Olivia view",
+      "icon": "🏔️",
+      "blurb": "The town's pyramid peak.",
+      "at": [
+        -54.77,
+        -68.21
+      ]
+    },
+    "$WLK": {
+      "name": "On foot along the waterfront",
+      "icon": "🚶",
+      "blurb": "The waterfront and San Martín."
+    },
+    "$TAX": {
+      "name": "Remis up to Martial",
+      "icon": "🚕",
+      "blurb": "Up the hill to the chairlift."
+    },
     "$TRN": {
-      "name": "End of the World Train",
+      "name": "Tren del Fin del Mundo",
       "icon": "🚂",
-      "blurb": "Steam train."
+      "blurb": "The convict railway into the park."
+    },
+    "$PKB": {
+      "name": "Park minibus",
+      "icon": "🚐",
+      "blurb": "Round the park's trails."
     },
     "$CAT": {
-      "name": "Catamaran",
+      "name": "Beagle Channel catamaran",
       "icon": "⛴️",
-      "blurb": "Catamaran."
+      "blurb": "Out to the lighthouse and the islands."
     },
-    "$CAB": {
-      "name": "Chairlift to Martial Glacier",
-      "icon": "🚡",
-      "blurb": "Chairlift."
+    "$HAR": {
+      "name": "Bus to Harberton",
+      "icon": "🚌",
+      "blurb": "East along the channel."
+    },
+    "$R3N": {
+      "name": "Route 3 shuttle north",
+      "icon": "🚐",
+      "blurb": "Up the valley to the winter centres."
+    },
+    "$R3P": {
+      "name": "Route 3 over Garibaldi",
+      "icon": "🚌",
+      "blurb": "Over the pass to the lakes."
+    },
+    "$4WD": {
+      "name": "4WD to the glaciers",
+      "icon": "🚙",
+      "blurb": "To the trailheads."
+    },
+    "$RGR": {
+      "name": "Bus to Río Grande",
+      "icon": "🚌",
+      "blurb": "North across the steppe."
+    },
+    "$PWF": {
+      "name": "Boat to Puerto Williams",
+      "icon": "🛥️",
+      "blurb": "Across to Chile."
     },
     "$FLT": {
-      "name": "Flight to El Calafate",
-      "icon": "✈️",
-      "blurb": "Flight."
+      "name": "Flight to Cape Horn",
+      "icon": "🛩️",
+      "blurb": "Over the southern tip."
+    },
+    "$ANT": {
+      "name": "Antarctica expedition ship",
+      "icon": "🚢",
+      "blurb": "Across the Drake Passage."
     }
   }
 }

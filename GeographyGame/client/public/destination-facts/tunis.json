@@ -101,6 +101,60 @@
         10.171
       ]
     },
+    "BER": {
+      "name": "Souk el Berka",
+      "icon": "💍",
+      "blurb": "The jewellers' souk, once a slave market.",
+      "at": [
+        36.799,
+        10.17
+      ]
+    },
+    "LAS": {
+      "name": "Dar Lasram",
+      "icon": "🏠",
+      "blurb": "A grand medina house of tiles and courtyards.",
+      "at": [
+        36.795,
+        10.166
+      ]
+    },
+    "MAH": {
+      "name": "Sidi Mahrez mosque",
+      "icon": "🕌",
+      "blurb": "White domes in the Ottoman style.",
+      "at": [
+        36.8,
+        10.172
+      ]
+    },
+    "SLI": {
+      "name": "Medersa Slimania",
+      "icon": "📜",
+      "blurb": "A quiet old Koranic school.",
+      "at": [
+        36.799,
+        10.168
+      ]
+    },
+    "BSK": {
+      "name": "Bab Souika by night",
+      "icon": "🌙",
+      "blurb": "Ramadan nights and cafés by the gate.",
+      "at": [
+        36.805,
+        10.17
+      ]
+    },
+    "TEA": {
+      "name": "Mint tea with pine nuts",
+      "icon": "🍵",
+      "blurb": "Tea in a medina café.",
+      "at": [
+        36.798,
+        10.17
+      ]
+    },
     "HAB": {
       "name": "Avenue Habib Bourguiba",
       "icon": "🌳",
@@ -164,6 +218,60 @@
         10.175
       ]
     },
+    "ART": {
+      "name": "Art nouveau façades walk",
+      "icon": "🏛️",
+      "blurb": "French-era buildings along the boulevards.",
+      "at": [
+        36.8,
+        10.18
+      ]
+    },
+    "CAF": {
+      "name": "Café de Paris",
+      "icon": "☕",
+      "blurb": "An old café on Avenue Bourguiba.",
+      "at": [
+        36.8,
+        10.18
+      ]
+    },
+    "LAC": {
+      "name": "Lac de Tunis promenade",
+      "icon": "🦩",
+      "blurb": "Flamingos and a lakeside walk.",
+      "at": [
+        36.83,
+        10.23
+      ]
+    },
+    "CDC": {
+      "name": "City of Culture",
+      "icon": "🎭",
+      "blurb": "Theatres and a cinema museum.",
+      "at": [
+        36.81,
+        10.18
+      ]
+    },
+    "OJJ": {
+      "name": "Ojja",
+      "icon": "🍳",
+      "blurb": "Eggs in spicy tomato sauce.",
+      "at": [
+        36.8,
+        10.18
+      ]
+    },
+    "MAK": {
+      "name": "Makroudh",
+      "icon": "🍯",
+      "blurb": "Date-filled semolina sweets.",
+      "at": [
+        36.8,
+        10.18
+      ]
+    },
     "BAR": {
       "name": "Bardo Museum mosaics",
       "icon": "🏛️",
@@ -171,6 +279,15 @@
       "at": [
         36.8094,
         10.1342
+      ]
+    },
+    "KSA": {
+      "name": "Ksar Said palace",
+      "icon": "🏛️",
+      "blurb": "The beys' palace near the Bardo.",
+      "at": [
+        36.82,
+        10.12
       ]
     },
     "CAR": {
@@ -236,6 +353,42 @@
         10.327
       ]
     },
+    "CNM": {
+      "name": "Carthage National Museum",
+      "icon": "🏛️",
+      "blurb": "Punic and Roman finds on Byrsa Hill.",
+      "at": [
+        36.853,
+        10.324
+      ]
+    },
+    "ACR": {
+      "name": "Acropolium",
+      "icon": "⛪",
+      "blurb": "A cathedral on the hill of Carthage.",
+      "at": [
+        36.853,
+        10.325
+      ]
+    },
+    "MLG": {
+      "name": "Malga cisterns",
+      "icon": "💧",
+      "blurb": "Giant Roman reservoirs.",
+      "at": [
+        36.86,
+        10.32
+      ]
+    },
+    "AMC": {
+      "name": "North Africa American Cemetery",
+      "icon": "🪖",
+      "blurb": "A WWII cemetery of white crosses.",
+      "at": [
+        36.87,
+        10.33
+      ]
+    },
     "SBS": {
       "name": "Sidi Bou Said",
       "icon": "🔵",
@@ -279,6 +432,42 @@
       "at": [
         36.818,
         10.305
+      ]
+    },
+    "ENN": {
+      "name": "Ennejma Ezzahra palace",
+      "icon": "🎶",
+      "blurb": "A baron's palace of Arab music.",
+      "at": [
+        36.87,
+        10.35
+      ]
+    },
+    "SAF": {
+      "name": "Saf-Saf café, La Marsa",
+      "icon": "☕",
+      "blurb": "A café round an old well turned by a camel.",
+      "at": [
+        36.88,
+        10.32
+      ]
+    },
+    "RAO": {
+      "name": "Raoued beach",
+      "icon": "🏖️",
+      "blurb": "A long beach north of the city.",
+      "at": [
+        36.95,
+        10.21
+      ]
+    },
+    "BAM": {
+      "name": "Bambalouni",
+      "icon": "🍩",
+      "blurb": "Sugary fried doughnuts in Sidi Bou Said.",
+      "at": [
+        36.87,
+        10.34
       ]
     },
     "DOU": {
@@ -452,25 +641,190 @@
         10.2272
       ]
     },
+    "SMD": {
+      "name": "Sousse medina",
+      "icon": "🕌",
+      "blurb": "The walled old town and its ribat.",
+      "at": [
+        35.827,
+        10.637
+      ]
+    },
+    "TZM": {
+      "name": "Tozeur's brick old town",
+      "icon": "🧱",
+      "blurb": "Ouled el Hadef's patterned brick lanes.",
+      "at": [
+        33.92,
+        8.13
+      ]
+    },
+    "HSK": {
+      "name": "Houmt Souk",
+      "icon": "🛍️",
+      "blurb": "Djerba's market town.",
+      "at": [
+        33.875,
+        10.857
+      ]
+    },
+    "HMD": {
+      "name": "Hammamet medina",
+      "icon": "🕌",
+      "blurb": "A walled old town on the beach.",
+      "at": [
+        36.4,
+        10.616
+      ]
+    },
+    "KRA": {
+      "name": "Kerkouane Punic town",
+      "icon": "🏛️",
+      "blurb": "The ruins of a Carthaginian town on the cape.",
+      "at": [
+        36.946,
+        11.099
+      ]
+    },
+    "BOP": {
+      "name": "Bizerte old port",
+      "icon": "⚓",
+      "blurb": "A fishing harbour under the kasbah.",
+      "at": [
+        37.274,
+        9.874
+      ]
+    },
+    "TST": {
+      "name": "Testour",
+      "icon": "🕌",
+      "blurb": "An Andalusian town on the road to Dougga.",
+      "at": [
+        36.551,
+        9.443
+      ]
+    },
+    "TCP": {
+      "name": "Tabarka coral port",
+      "icon": "🪸",
+      "blurb": "Coral jewellers below the Genoese fort.",
+      "at": [
+        36.957,
+        8.758
+      ]
+    },
+    "ZGT": {
+      "name": "Zaghouan old town",
+      "icon": "⛲",
+      "blurb": "A hill town below the Roman water temple.",
+      "at": [
+        36.402,
+        10.143
+      ]
+    },
+    "KMD": {
+      "name": "Kairouan medina",
+      "icon": "🕌",
+      "blurb": "Carpet shops and makroudh pastries inside the walls.",
+      "at": [
+        35.678,
+        10.098
+      ]
+    },
+    "PEK": {
+      "name": "Port El Kantaoui",
+      "icon": "⛵",
+      "blurb": "A marina resort north of Sousse.",
+      "at": [
+        35.892,
+        10.597
+      ]
+    },
+    "EJM": {
+      "name": "El Jem museum",
+      "icon": "🏺",
+      "blurb": "Roman mosaics in a villa by the amphitheatre.",
+      "at": [
+        35.288,
+        10.707
+      ]
+    },
+    "NEF": {
+      "name": "Nefta's Corbeille",
+      "icon": "🌴",
+      "blurb": "A palm-filled ravine in the oasis town.",
+      "at": [
+        33.873,
+        7.877
+      ]
+    },
+    "DZM": {
+      "name": "Douz market",
+      "icon": "🐪",
+      "blurb": "A Thursday souk at the edge of the Sahara.",
+      "at": [
+        33.457,
+        9.02
+      ]
+    },
+    "GHR": {
+      "name": "El Ghriba synagogue",
+      "icon": "🕍",
+      "blurb": "An ancient synagogue in a Djerba village.",
+      "at": [
+        33.814,
+        10.859
+      ]
+    },
     "$TGM": {
-      "name": "TGM light rail",
+      "name": "TGM suburban train",
       "icon": "🚆",
-      "blurb": "Light rail."
+      "blurb": "Across the lake to Carthage and Sidi Bou Said."
     },
-    "$LOU": {
-      "name": "Louage shared taxi",
+    "$MET": {
+      "name": "Métro léger",
+      "icon": "🚋",
+      "blurb": "The green trams out to the Bardo."
+    },
+    "$AIR": {
+      "name": "Taxi to the airport",
+      "icon": "🚕",
+      "blurb": "A short ride north."
+    },
+    "$LCB": {
+      "name": "Louage to Cap Bon",
       "icon": "🚐",
-      "blurb": "Shared taxi."
+      "blurb": "From Moncef Bey to the peninsula."
     },
-    "$TRN": {
-      "name": "SNCFT train",
+    "$LNW": {
+      "name": "Louage north and west",
+      "icon": "🚐",
+      "blurb": "From Bab Saadoun to Bizerte and the Roman towns."
+    },
+    "$TRS": {
+      "name": "Train south down the coast",
       "icon": "🚆",
-      "blurb": "Train."
+      "blurb": "To Sousse, Monastir and El Jem."
+    },
+    "$KAI": {
+      "name": "Louage to Kairouan",
+      "icon": "🚐",
+      "blurb": "Inland to the holy city."
+    },
+    "$SAH": {
+      "name": "Tour into the Sahara",
+      "icon": "🚙",
+      "blurb": "Across the salt lake to the dunes."
+    },
+    "$DJB": {
+      "name": "Bus from Djerba to Matmata",
+      "icon": "🚌",
+      "blurb": "Over the causeway to the cave homes."
     },
     "$FLT": {
-      "name": "Flight to Djerba",
+      "name": "Domestic flight",
       "icon": "✈️",
-      "blurb": "Flight."
+      "blurb": "South in an hour."
     }
   }
 }

@@ -65,6 +65,24 @@
         110.366
       ]
     },
+    "MGK": {
+      "name": "Masjid Gedhe Kauman",
+      "icon": "🕌",
+      "blurb": "The sultan's great mosque.",
+      "at": [
+        -7.804,
+        110.362
+      ]
+    },
+    "KRT": {
+      "name": "Kraton carriage museum",
+      "icon": "🐎",
+      "blurb": "Royal carriages of the sultanate.",
+      "at": [
+        -7.806,
+        110.363
+      ]
+    },
     "MAL": {
       "name": "Malioboro Street",
       "icon": "🛍️",
@@ -117,6 +135,33 @@
       "at": [
         -7.795,
         110.3655
+      ]
+    },
+    "TUG": {
+      "name": "Tugu monument",
+      "icon": "🗼",
+      "blurb": "The white pillar on the sultan's axis.",
+      "at": [
+        -7.783,
+        110.367
+      ]
+    },
+    "BAK": {
+      "name": "Bakpia Pathok",
+      "icon": "🥮",
+      "blurb": "Bean-filled pastries from the family bakeries.",
+      "at": [
+        -7.792,
+        110.36
+      ]
+    },
+    "KRG": {
+      "name": "Pasar Kranggan",
+      "icon": "🧺",
+      "blurb": "A morning market of snacks and flowers.",
+      "at": [
+        -7.783,
+        110.37
       ]
     },
     "BAT": {
@@ -189,6 +234,33 @@
       "at": [
         -7.82,
         110.369
+      ]
+    },
+    "JNM": {
+      "name": "Jogja National Museum",
+      "icon": "🎨",
+      "blurb": "Contemporary art in an old campus.",
+      "at": [
+        -7.8,
+        110.354
+      ]
+    },
+    "CEM": {
+      "name": "Cemeti art house",
+      "icon": "🖼️",
+      "blurb": "Indonesia's oldest contemporary gallery.",
+      "at": [
+        -7.818,
+        110.371
+      ]
+    },
+    "KAS": {
+      "name": "Kasongan pottery village",
+      "icon": "🏺",
+      "blurb": "Terracotta workshops south of the city.",
+      "at": [
+        -7.846,
+        110.34
       ]
     },
     "BOR": {
@@ -308,6 +380,24 @@
         110.5
       ]
     },
+    "KLS": {
+      "name": "Kalasan Temple",
+      "icon": "🛕",
+      "blurb": "An eighth-century Buddhist temple.",
+      "at": [
+        -7.767,
+        110.472
+      ]
+    },
+    "SAM": {
+      "name": "Sambisari Temple",
+      "icon": "⛩️",
+      "blurb": "A temple buried by Merapi's ash.",
+      "at": [
+        -7.762,
+        110.447
+      ]
+    },
     "MER": {
       "name": "Merapi lava tour jeep",
       "icon": "🌋",
@@ -333,6 +423,15 @@
       "at": [
         -7.595,
         110.425
+      ]
+    },
+    "MVM": {
+      "name": "Merapi Volcano Museum",
+      "icon": "🌋",
+      "blurb": "The story of the mountain's eruptions.",
+      "at": [
+        -7.615,
+        110.423
       ]
     },
     "JOM": {
@@ -396,6 +495,24 @@
       "at": [
         -8.02,
         110.32
+      ]
+    },
+    "IMO": {
+      "name": "Imogiri royal tombs",
+      "icon": "⚱️",
+      "blurb": "Stairs up to the tombs of the sultans.",
+      "at": [
+        -7.92,
+        110.395
+      ]
+    },
+    "NGL": {
+      "name": "Nglanggeran ancient volcano",
+      "icon": "⛰️",
+      "blurb": "A hike up an extinct volcano.",
+      "at": [
+        -7.84,
+        110.54
       ]
     },
     "DIE": {
@@ -464,22 +581,57 @@
     "$TRJ": {
       "name": "Trans Jogja bus",
       "icon": "🚌",
-      "blurb": "Bus."
+      "blurb": "City buses from Malioboro out to Prambanan."
     },
-    "$TRN": {
-      "name": "Prambanan Express train",
+    "$AND": {
+      "name": "Andong ride",
+      "icon": "🐴",
+      "blurb": "A horse cart from the market to the palace."
+    },
+    "$KRL": {
+      "name": "KRL commuter train to Solo",
       "icon": "🚆",
-      "blurb": "Train."
+      "blurb": "East from Tugu past Prambanan to Solo."
     },
-    "$SCO": {
-      "name": "Scooter",
-      "icon": "🛵",
-      "blurb": "Scooter."
+    "$YIA": {
+      "name": "Airport train",
+      "icon": "🚆",
+      "blurb": "West from Tugu to the new airport."
     },
-    "$JEE": {
-      "name": "Merapi jeep",
-      "icon": "🚙",
-      "blurb": "Jeep."
+    "$BOR": {
+      "name": "Bus to Borobudur",
+      "icon": "🚌",
+      "blurb": "North from Jombor to the temple."
+    },
+    "$KLU": {
+      "name": "Bus to Kaliurang",
+      "icon": "🚌",
+      "blurb": "Up the slopes of Merapi."
+    },
+    "$PAR": {
+      "name": "Bus to Parangtritis",
+      "icon": "🚌",
+      "blurb": "South to the dunes and the sea."
+    },
+    "$GUN": {
+      "name": "Bus to Gunung Kidul",
+      "icon": "🚌",
+      "blurb": "East into the limestone hills."
+    },
+    "$DIE": {
+      "name": "Bus to Dieng",
+      "icon": "🚌",
+      "blurb": "Via Magelang and Wonosobo to the plateau."
+    },
+    "$EJV": {
+      "name": "Train to East Java",
+      "icon": "🚆",
+      "blurb": "East to Probolinggo and Banyuwangi."
+    },
+    "$SOT": {
+      "name": "Train to Solo and the temples",
+      "icon": "🚆",
+      "blurb": "East to Solo and up Mount Lawu."
     }
   }
 }

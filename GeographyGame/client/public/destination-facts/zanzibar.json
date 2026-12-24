@@ -137,6 +137,24 @@
         39.1878
       ]
     },
+    "CHM": {
+      "name": "Christ Church on the slave market",
+      "icon": "⛪",
+      "blurb": "The altar where the whipping post stood.",
+      "at": [
+        -6.166,
+        39.192
+      ]
+    },
+    "PEP": {
+      "name": "Persian bathhouse at Mtoni",
+      "icon": "🛁",
+      "blurb": "A ruin by the beach road.",
+      "at": [
+        -6.13,
+        39.21
+      ]
+    },
     "PRI": {
       "name": "Prison Island tortoises",
       "icon": "🐢",
@@ -272,6 +290,15 @@
         39.31
       ]
     },
+    "TUM": {
+      "name": "Tumbatu island dhow",
+      "icon": "⛵",
+      "blurb": "A quiet island across the channel.",
+      "at": [
+        -5.82,
+        39.22
+      ]
+    },
     "PAJ": {
       "name": "Paje kitesurfing",
       "icon": "🪁",
@@ -344,6 +371,24 @@
         39.35
       ]
     },
+    "UZI": {
+      "name": "Uzi island",
+      "icon": "🦀",
+      "blurb": "A causeway island in the mangroves.",
+      "at": [
+        -6.3,
+        39.4
+      ]
+    },
+    "PON": {
+      "name": "Pongwe beach",
+      "icon": "🌴",
+      "blurb": "Palm trees and a lagoon.",
+      "at": [
+        -5.95,
+        39.37
+      ]
+    },
     "JOZ": {
       "name": "Jozani Forest red colobus",
       "icon": "🐒",
@@ -398,6 +443,15 @@
         39.35
       ]
     },
+    "KIK": {
+      "name": "Kikwajuni old Zanzibari quarter",
+      "icon": "🏘️",
+      "blurb": "A local market off the tourist trail.",
+      "at": [
+        -6.17,
+        39.2
+      ]
+    },
     "PEM": {
       "name": "Pemba Island",
       "icon": "🏝️",
@@ -423,6 +477,15 @@
       "at": [
         -7.9,
         39.7
+      ]
+    },
+    "CHU": {
+      "name": "Chumbe coral park",
+      "icon": "🐠",
+      "blurb": "A marine reserve with eco-bungalows.",
+      "at": [
+        -6.28,
+        39.17
       ]
     },
     "DES": {
@@ -461,25 +524,64 @@
         39.2249
       ]
     },
-    "$DAL": {
-      "name": "Dala-dala minibus",
+    "MIK": {
+      "name": "Mikumi National Park",
+      "icon": "🦁",
+      "blurb": "Lions on the Tanzam highway.",
+      "at": [
+        -7.38,
+        37
+      ]
+    },
+    "$WLK": {
+      "name": "On foot through Stone Town",
+      "icon": "🚶",
+      "blurb": "The maze of the old town."
+    },
+    "$D1": {
+      "name": "Dala-dala north",
       "icon": "🚐",
-      "blurb": "Minibus."
+      "blurb": "Up the Mkokotoni road."
+    },
+    "$D2": {
+      "name": "Dala-dala east",
+      "icon": "🚐",
+      "blurb": "Across to the east coast."
+    },
+    "$D3": {
+      "name": "Dala-dala south",
+      "icon": "🚐",
+      "blurb": "Past Jozani to Paje."
+    },
+    "$D4": {
+      "name": "Dala-dala to Kizimkazi",
+      "icon": "🚐",
+      "blurb": "Down to the dolphin coast."
     },
     "$BOA": {
-      "name": "Boat taxi",
+      "name": "Boat from Forodhani",
       "icon": "🛥️",
-      "blurb": "Boat taxi."
+      "blurb": "Out to the islands."
+    },
+    "$MNB": {
+      "name": "Boat to Mnemba",
+      "icon": "🚤",
+      "blurb": "From Matemwe to the atoll."
     },
     "$FER": {
-      "name": "Azam ferry to Dar es Salaam",
+      "name": "Fast ferry to Dar",
       "icon": "⛴️",
-      "blurb": "Ferry."
+      "blurb": "Two hours across the channel."
+    },
+    "$PEF": {
+      "name": "Ferry to Pemba",
+      "icon": "⛴️",
+      "blurb": "North to the green island."
     },
     "$PLN": {
-      "name": "Light aircraft",
+      "name": "Small plane",
       "icon": "🛩️",
-      "blurb": "Light aircraft."
+      "blurb": "Hops to the islands and the reserve."
     }
   }
 }

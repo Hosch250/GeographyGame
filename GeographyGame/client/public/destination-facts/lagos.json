@@ -83,6 +83,24 @@
         3.3925
       ]
     },
+    "OKO": {
+      "name": "Oko Baba sawmill",
+      "icon": "🪵",
+      "blurb": "Timber floating on the lagoon.",
+      "at": [
+        6.47,
+        3.39
+      ]
+    },
+    "STE": {
+      "name": "Idumota market",
+      "icon": "🛒",
+      "blurb": "The chaotic heart of the island.",
+      "at": [
+        6.458,
+        3.385
+      ]
+    },
     "NIK": {
       "name": "Nike Art Gallery",
       "icon": "🖼️",
@@ -218,6 +236,24 @@
         3.423
       ]
     },
+    "IKP": {
+      "name": "Ikoyi Park",
+      "icon": "🌳",
+      "blurb": "A quiet green space in the city.",
+      "at": [
+        6.45,
+        3.43
+      ]
+    },
+    "JAZ": {
+      "name": "Jazzhole record shop",
+      "icon": "🎷",
+      "blurb": "Old vinyl and coffee.",
+      "at": [
+        6.44,
+        3.42
+      ]
+    },
     "YAB": {
       "name": "Yaba tech hub",
       "icon": "💻",
@@ -281,6 +317,33 @@
         3.364
       ]
     },
+    "IKJ": {
+      "name": "Ikeja City Mall",
+      "icon": "🛍️",
+      "blurb": "The mainland's big mall.",
+      "at": [
+        6.6,
+        3.36
+      ]
+    },
+    "ALA": {
+      "name": "Alaba market",
+      "icon": "📻",
+      "blurb": "West Africa's biggest electronics market.",
+      "at": [
+        6.46,
+        3.19
+      ]
+    },
+    "OJU": {
+      "name": "Ojuelegba",
+      "icon": "🎶",
+      "blurb": "The crossroads Wizkid sang about.",
+      "at": [
+        6.51,
+        3.36
+      ]
+    },
     "TAR": {
       "name": "Tarkwa Bay",
       "icon": "🏖️",
@@ -333,6 +396,15 @@
       "at": [
         6.428,
         3.58
+      ]
+    },
+    "ATL": {
+      "name": "Atlantic coast at Eleko",
+      "icon": "🏖️",
+      "blurb": "A quieter beach far east.",
+      "at": [
+        6.42,
+        3.83
       ]
     },
     "EYO": {
@@ -452,30 +524,74 @@
         3.3212
       ]
     },
+    "EPE": {
+      "name": "Epe and the lagoon",
+      "icon": "🛶",
+      "blurb": "Fish markets on the far lagoon shore.",
+      "at": [
+        6.58,
+        3.98
+      ]
+    },
     "$DAN": {
-      "name": "Danfo bus",
+      "name": "Danfo minibus",
       "icon": "🚐",
-      "blurb": "Yellow minibuses."
-    },
-    "$FER": {
-      "name": "Lagos ferry",
-      "icon": "⛴️",
-      "blurb": "Ferries."
-    },
-    "$OKA": {
-      "name": "Okada motorbike",
-      "icon": "🏍️",
-      "blurb": "Motorbike taxis."
+      "blurb": "Yellow buses across the mainland."
     },
     "$BRT": {
       "name": "BRT bus",
       "icon": "🚌",
-      "blurb": "Bus rapid transit."
+      "blurb": "Over Third Mainland Bridge."
     },
-    "$RAI": {
+    "$LKB": {
+      "name": "Lekki-Epe bus",
+      "icon": "🚌",
+      "blurb": "Out along the Lekki peninsula."
+    },
+    "$OKA": {
+      "name": "Okada motorbike",
+      "icon": "🏍️",
+      "blurb": "Weaving through traffic."
+    },
+    "$KEK": {
+      "name": "Keke Napep",
+      "icon": "🛺",
+      "blurb": "A three-wheeler round the island."
+    },
+    "$FER": {
+      "name": "Lagoon ferry",
+      "icon": "🛥️",
+      "blurb": "Across the lagoon from the jetties."
+    },
+    "$BOA": {
+      "name": "Beach boat",
+      "icon": "🚤",
+      "blurb": "From the Marina to the island beaches."
+    },
+    "$BLU": {
       "name": "Blue Line rail",
+      "icon": "🚈",
+      "blurb": "West along the Badagry road."
+    },
+    "$RED": {
+      "name": "Red Line rail",
       "icon": "🚆",
-      "blurb": "Rail."
+      "blurb": "North through the mainland."
+    },
+    "$BAD": {
+      "name": "Bus to Badagry",
+      "icon": "🚌",
+      "blurb": "Down the coast to the slave route."
+    },
+    "$IBX": {
+      "name": "Train to Ibadan",
+      "icon": "🚄",
+      "blurb": "The new standard-gauge line."
+    },
+    "$SWB": {
+      "name": "Bus to the South-West",
+      "icon": "🚌",
+      "blurb": "Into Yorubaland."
     }
   }
 }

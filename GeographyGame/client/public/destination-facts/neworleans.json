@@ -128,6 +128,42 @@
         -90.062
       ]
     },
+    "URS": {
+      "name": "Old Ursuline Convent",
+      "icon": "⛪",
+      "blurb": "The oldest building in the Mississippi valley.",
+      "at": [
+        29.961,
+        -90.061
+      ]
+    },
+    "PHA": {
+      "name": "Pharmacy Museum",
+      "icon": "💊",
+      "blurb": "Leeches and voodoo potions in an old apothecary.",
+      "at": [
+        29.957,
+        -90.065
+      ]
+    },
+    "HGH": {
+      "name": "Hermann-Grima House",
+      "icon": "🏛️",
+      "blurb": "A Creole family's townhouse and courtyard.",
+      "at": [
+        29.957,
+        -90.066
+      ]
+    },
+    "PRL": {
+      "name": "Pralines",
+      "icon": "🍬",
+      "blurb": "Pecan pralines warm from the pot.",
+      "at": [
+        29.958,
+        -90.063
+      ]
+    },
     "FRE": {
       "name": "Frenchmen Street jazz",
       "icon": "🎺",
@@ -173,6 +209,15 @@
         -90.048
       ]
     },
+    "MBV": {
+      "name": "Music Box Village",
+      "icon": "🎶",
+      "blurb": "Playable houses made of found objects.",
+      "at": [
+        29.963,
+        -90.033
+      ]
+    },
     "GAR": {
       "name": "Garden District mansions",
       "icon": "🏡",
@@ -207,6 +252,15 @@
       "at": [
         29.925,
         -90.09
+      ]
+    },
+    "IRC": {
+      "name": "Irish Channel",
+      "icon": "☘️",
+      "blurb": "Shotgun houses and corner bars.",
+      "at": [
+        29.924,
+        -90.075
       ]
     },
     "AUD": {
@@ -317,6 +371,33 @@
         -90.072
       ]
     },
+    "PKY": {
+      "name": "Parkway Bakery po'boy",
+      "icon": "🥖",
+      "blurb": "A roast beef po'boy by the bayou.",
+      "at": [
+        29.979,
+        -90.087
+      ]
+    },
+    "BSJ": {
+      "name": "Bayou St John",
+      "icon": "🛶",
+      "blurb": "Paddle the city's old portage bayou.",
+      "at": [
+        29.979,
+        -90.085
+      ]
+    },
+    "DOO": {
+      "name": "Dooky Chase",
+      "icon": "🍗",
+      "blurb": "Leah Chase's legendary Creole kitchen.",
+      "at": [
+        29.97,
+        -90.078
+      ]
+    },
     "NWM": {
       "name": "National WWII Museum",
       "icon": "🪖",
@@ -369,6 +450,24 @@
       "at": [
         29.948,
         -90.063
+      ]
+    },
+    "SFB": {
+      "name": "Southern Food & Beverage Museum",
+      "icon": "🍹",
+      "blurb": "Cocktails and Southern food history.",
+      "at": [
+        29.955,
+        -90.087
+      ]
+    },
+    "JUL": {
+      "name": "Julia Street galleries",
+      "icon": "🖼️",
+      "blurb": "The city's gallery row.",
+      "at": [
+        29.945,
+        -90.07
       ]
     },
     "GUM": {
@@ -497,25 +596,197 @@
         -90.258
       ]
     },
-    "$STC": {
-      "name": "St Charles streetcar",
-      "icon": "🚋",
-      "blurb": "Streetcar."
+    "GUL": {
+      "name": "Mississippi Gulf Coast",
+      "icon": "🏖️",
+      "blurb": "Bay St Louis and the long white beaches.",
+      "at": [
+        30.307,
+        -89.33
+      ]
     },
-    "$FER": {
-      "name": "Algiers ferry",
-      "icon": "⛴️",
-      "blurb": "Ferry."
+    "TAB": {
+      "name": "Avery Island",
+      "icon": "🌶️",
+      "blurb": "The Tabasco factory and Jungle Gardens.",
+      "at": [
+        29.912,
+        -91.908
+      ]
+    },
+    "NAT": {
+      "name": "Natchez",
+      "icon": "🏛️",
+      "blurb": "Antebellum mansions on the bluff.",
+      "at": [
+        31.56,
+        -91.403
+      ]
+    },
+    "GRI": {
+      "name": "Grand Isle",
+      "icon": "🎣",
+      "blurb": "Louisiana's only inhabited barrier island.",
+      "at": [
+        29.236,
+        -90.003
+      ]
+    },
+    "ABI": {
+      "name": "Abita Springs and the North Shore",
+      "icon": "🍺",
+      "blurb": "A brewery town across Lake Pontchartrain.",
+      "at": [
+        30.478,
+        -90.037
+      ]
+    },
+    "HOU": {
+      "name": "Houma bayou country",
+      "icon": "🐊",
+      "blurb": "Cajun bayous south of the city.",
+      "at": [
+        29.596,
+        -90.719
+      ]
+    },
+    "ALG": {
+      "name": "Algiers Point",
+      "icon": "🏡",
+      "blurb": "A quiet village across the river.",
+      "at": [
+        29.952,
+        -90.054
+      ]
+    },
+    "VAC": {
+      "name": "Vacherie",
+      "icon": "🌾",
+      "blurb": "A sugar-cane village on the River Road.",
+      "at": [
+        30,
+        -90.7
+      ]
+    },
+    "OSC": {
+      "name": "Old State Capitol, Baton Rouge",
+      "icon": "🏰",
+      "blurb": "A Gothic castle of a capitol on the bluff.",
+      "at": [
+        30.448,
+        -91.189
+      ]
+    },
+    "BSL": {
+      "name": "Bay St. Louis",
+      "icon": "🏖️",
+      "blurb": "An old beach town on the Mississippi coast.",
+      "at": [
+        30.309,
+        -89.33
+      ]
+    },
+    "ABW": {
+      "name": "Abita Brewery",
+      "icon": "🍺",
+      "blurb": "Spring-water beer in the piney woods.",
+      "at": [
+        30.479,
+        -90.035
+      ]
+    },
+    "VML": {
+      "name": "Vermilionville",
+      "icon": "🪗",
+      "blurb": "A living Cajun and Creole village in Lafayette.",
+      "at": [
+        30.191,
+        -91.989
+      ]
+    },
+    "NUH": {
+      "name": "Natchez Under-the-Hill",
+      "icon": "⛵",
+      "blurb": "The old river landing below the bluff.",
+      "at": [
+        31.56,
+        -91.41
+      ]
     },
     "$PAD": {
       "name": "Steamboat Natchez",
       "icon": "🛳️",
       "blurb": "Steamboat."
     },
-    "$MUL": {
-      "name": "Mule-drawn carriage",
-      "icon": "🐴",
-      "blurb": "Carriage."
+    "$STC": {
+      "name": "St Charles streetcar",
+      "icon": "🚋",
+      "blurb": "The green streetcar under the oaks."
+    },
+    "$CNL": {
+      "name": "Canal streetcar",
+      "icon": "🚋",
+      "blurb": "Up Canal Street to City Park and the cemeteries."
+    },
+    "$RAM": {
+      "name": "Rampart streetcar",
+      "icon": "🚋",
+      "blurb": "Along the edge of the Quarter to Tremé and St Claude."
+    },
+    "$RIV": {
+      "name": "Riverfront streetcar",
+      "icon": "🚋",
+      "blurb": "Along the levee."
+    },
+    "$FER": {
+      "name": "Algiers ferry",
+      "icon": "⛴️",
+      "blurb": "Across the Mississippi from Canal Street."
+    },
+    "$E2": {
+      "name": "Airport express bus",
+      "icon": "🚌",
+      "blurb": "From the airport along Tulane Avenue."
+    },
+    "$SWT": {
+      "name": "Swamp tour shuttle",
+      "icon": "🚐",
+      "blurb": "Out to the bayous west of the river."
+    },
+    "$RRD": {
+      "name": "Plantation tour bus",
+      "icon": "🚌",
+      "blurb": "Up the River Road."
+    },
+    "$BRT": {
+      "name": "Bus to Baton Rouge and Natchez",
+      "icon": "🚌",
+      "blurb": "Up Interstate 10 and on to the bluff."
+    },
+    "$SUN": {
+      "name": "Amtrak Sunset Limited",
+      "icon": "🚆",
+      "blurb": "West to Cajun country."
+    },
+    "$GUL": {
+      "name": "Bus to the Gulf Coast",
+      "icon": "🚌",
+      "blurb": "East to Bay St Louis and Biloxi."
+    },
+    "$BAY": {
+      "name": "Drive to the bayous",
+      "icon": "🚗",
+      "blurb": "South through Houma to Grand Isle."
+    },
+    "$NSH": {
+      "name": "Causeway to the North Shore",
+      "icon": "🚗",
+      "blurb": "Across the world's longest bridge over water."
+    },
+    "$TBB": {
+      "name": "Drive to Avery Island",
+      "icon": "🚗",
+      "blurb": "West into Cajun country."
     }
   }
 }

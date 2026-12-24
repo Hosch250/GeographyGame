@@ -110,6 +110,69 @@
         32.643
       ]
     },
+    "OAM": {
+      "name": "Karnak open-air museum",
+      "icon": "🏛️",
+      "blurb": "A rebuilt chapel and blocks at Karnak.",
+      "at": [
+        25.72,
+        32.656
+      ]
+    },
+    "SAC": {
+      "name": "Karnak sacred lake",
+      "icon": "💧",
+      "blurb": "The priests' lake and its scarab.",
+      "at": [
+        25.718,
+        32.659
+      ]
+    },
+    "ABH": {
+      "name": "Abu Haggag mosque",
+      "icon": "🕌",
+      "blurb": "A mosque built on top of Luxor Temple.",
+      "at": [
+        25.7,
+        32.639
+      ]
+    },
+    "FUL": {
+      "name": "Ful and taameya breakfast",
+      "icon": "🧆",
+      "blurb": "Beans and falafel from a cart.",
+      "at": [
+        25.7,
+        32.64
+      ]
+    },
+    "KKD": {
+      "name": "Karkadeh",
+      "icon": "🍹",
+      "blurb": "Cold hibiscus tea.",
+      "at": [
+        25.7,
+        32.64
+      ]
+    },
+    "SHI": {
+      "name": "Shisha by the Nile",
+      "icon": "💨",
+      "blurb": "An evening pipe at a river café.",
+      "at": [
+        25.7,
+        32.64
+      ]
+    },
+    "LST": {
+      "name": "Luxor railway station",
+      "icon": "🚉",
+      "blurb": "A pharaonic-style station at the end of the avenue.",
+      "at": [
+        25.693,
+        32.645
+      ]
+    },
     "VOK": {
       "name": "Valley of the Kings",
       "icon": "⚰️",
@@ -152,6 +215,24 @@
       "blurb": "A huge family tomb.",
       "at": [
         25.74,
+        32.601
+      ]
+    },
+    "TTH": {
+      "name": "Tomb of Thutmose III",
+      "icon": "⚱️",
+      "blurb": "A steep climb into a hidden tomb.",
+      "at": [
+        25.736,
+        32.598
+      ]
+    },
+    "HMB": {
+      "name": "Tomb of Horemheb",
+      "icon": "⚱️",
+      "blurb": "Painted walls of the last 18th-dynasty king.",
+      "at": [
+        25.741,
         32.601
       ]
     },
@@ -254,6 +335,33 @@
         32.62
       ]
     },
+    "SQU": {
+      "name": "Temple of Seti I at Qurna",
+      "icon": "🏛️",
+      "blurb": "A quiet temple seldom visited.",
+      "at": [
+        25.733,
+        32.627
+      ]
+    },
+    "ASA": {
+      "name": "Tombs of Asasif",
+      "icon": "⚱️",
+      "blurb": "Nobles' tombs below Hatshepsut's temple.",
+      "at": [
+        25.737,
+        32.611
+      ]
+    },
+    "MER": {
+      "name": "Merenptah temple museum",
+      "icon": "🏛️",
+      "blurb": "A rebuilt temple and its museum.",
+      "at": [
+        25.72,
+        32.61
+      ]
+    },
     "BAL": {
       "name": "Hot-air balloon at dawn",
       "icon": "🎈",
@@ -314,6 +422,15 @@
       "blurb": "Ride the fields.",
       "at": [
         25.715,
+        32.62
+      ]
+    },
+    "BIK": {
+      "name": "West Bank bicycle ride",
+      "icon": "🚲",
+      "blurb": "Ride between temples and sugar cane.",
+      "at": [
+        25.72,
         32.62
       ]
     },
@@ -443,25 +560,138 @@
         32.7066
       ]
     },
-    "$CAL": {
-      "name": "Calèche carriage",
-      "icon": "🐎",
-      "blurb": "Horse carriages."
+    "ASK": {
+      "name": "Aswan souk",
+      "icon": "🧺",
+      "blurb": "A long market street of spices and baskets.",
+      "at": [
+        24.093,
+        32.901
+      ]
     },
-    "$FEL": {
-      "name": "Felucca",
+    "ELP": {
+      "name": "Nubian village on Elephantine",
+      "icon": "🏘️",
+      "blurb": "Painted houses on the island in the Nile.",
+      "at": [
+        24.087,
+        32.888
+      ]
+    },
+    "HDH": {
+      "name": "El Dahar old town",
+      "icon": "🏘️",
+      "blurb": "Hurghada's market quarter.",
+      "at": [
+        27.234,
+        33.837
+      ]
+    },
+    "GIF": {
+      "name": "Giftun Island snorkel",
+      "icon": "🤿",
+      "blurb": "Reefs off Hurghada.",
+      "at": [
+        27.201,
+        33.948
+      ]
+    },
+    "BAG": {
+      "name": "Bagawat necropolis",
+      "icon": "⛪",
+      "blurb": "Early Christian chapels in the desert.",
+      "at": [
+        25.472,
+        30.553
+      ]
+    },
+    "QEN": {
+      "name": "Qena pottery market",
+      "icon": "🏺",
+      "blurb": "Water jars stacked by the Nile at Qena.",
+      "at": [
+        26.164,
+        32.727
+      ]
+    },
+    "OSI": {
+      "name": "The Osireion",
+      "icon": "🏛️",
+      "blurb": "A sunken hall behind the Abydos temple.",
+      "at": [
+        26.184,
+        31.919
+      ]
+    },
+    "$CRU": {
+      "name": "Nile cruise boat",
+      "icon": "🛳️",
+      "blurb": "Upriver to Aswan."
+    },
+    "$DAH": {
+      "name": "Dahabiya from Esna",
       "icon": "⛵",
-      "blurb": "Sailboats."
+      "blurb": "Under sail on the Nile."
+    },
+    "$CAL": {
+      "name": "Calèche",
+      "icon": "🐴",
+      "blurb": "A horse carriage along the Corniche."
     },
     "$FER": {
-      "name": "Local ferry across the Nile",
+      "name": "Public ferry",
       "icon": "⛴️",
-      "blurb": "Ferry."
+      "blurb": "Across the Nile to the West Bank."
     },
-    "$SLP": {
-      "name": "Sleeper train to Cairo",
-      "icon": "🚂",
-      "blurb": "Night train."
+    "$TAX": {
+      "name": "West Bank taxi",
+      "icon": "🚕",
+      "blurb": "A driver for the day round the tombs."
+    },
+    "$BIK": {
+      "name": "West Bank bicycle",
+      "icon": "🚲",
+      "blurb": "Between the temples on the flat."
+    },
+    "$KHA": {
+      "name": "Bus to Kharga",
+      "icon": "🚌",
+      "blurb": "West over the plateau to the oasis."
+    },
+    "$ABU": {
+      "name": "Convoy to Abu Simbel",
+      "icon": "🚐",
+      "blurb": "Before dawn across the desert."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "South to Aswan and Abu Simbel."
+    },
+    "$ASW": {
+      "name": "Felucca at Aswan",
+      "icon": "⛵",
+      "blurb": "Round the islands to Philae."
+    },
+    "$TRN": {
+      "name": "Train to Aswan",
+      "icon": "🚆",
+      "blurb": "South along the Nile."
+    },
+    "$DEN": {
+      "name": "Train north",
+      "icon": "🚆",
+      "blurb": "To Qena and Balyana for the temples."
+    },
+    "$HUR": {
+      "name": "Bus to Hurghada",
+      "icon": "🚌",
+      "blurb": "Across the desert to the Red Sea."
+    },
+    "$AIR": {
+      "name": "Airport taxi",
+      "icon": "🚕",
+      "blurb": "Into town from the airport."
     }
   }
 }

@@ -65,6 +65,42 @@
         55.3004
       ]
     },
+    "ZAB": {
+      "name": "Zabeel Park",
+      "icon": "🌳",
+      "blurb": "A big park beside the Dubai Frame.",
+      "at": [
+        25.236,
+        55.3
+      ]
+    },
+    "CAN": {
+      "name": "Dubai Water Canal",
+      "icon": "🌉",
+      "blurb": "A waterfall bridge over the new canal.",
+      "at": [
+        25.19,
+        55.25
+      ]
+    },
+    "DDD": {
+      "name": "Dubai Design District",
+      "icon": "🎨",
+      "blurb": "Galleries and cafés in the design quarter.",
+      "at": [
+        25.186,
+        55.29
+      ]
+    },
+    "GLO": {
+      "name": "Dubai Garden Glow",
+      "icon": "💡",
+      "blurb": "A park of glowing sculptures at night.",
+      "at": [
+        25.23,
+        55.3
+      ]
+    },
     "ABR": {
       "name": "Abra across Dubai Creek",
       "icon": "⛵",
@@ -137,6 +173,96 @@
         55.308
       ]
     },
+    "COF": {
+      "name": "Coffee Museum",
+      "icon": "☕",
+      "blurb": "Old roasters and a tasting in Al Fahidi.",
+      "at": [
+        25.263,
+        55.3
+      ]
+    },
+    "TEX": {
+      "name": "Textile Souk",
+      "icon": "🧵",
+      "blurb": "Silks and pashminas by the creek.",
+      "at": [
+        25.263,
+        55.297
+      ]
+    },
+    "TEM": {
+      "name": "Temple street",
+      "icon": "🛕",
+      "blurb": "Hindu shrines and garland sellers.",
+      "at": [
+        25.262,
+        55.298
+      ]
+    },
+    "SEF": {
+      "name": "Al Seef waterfront",
+      "icon": "🏮",
+      "blurb": "A creekside promenade of old-style houses.",
+      "at": [
+        25.258,
+        55.3
+      ]
+    },
+    "FIS": {
+      "name": "Waterfront fish market",
+      "icon": "🐟",
+      "blurb": "Buy fish and have it cooked next door.",
+      "at": [
+        25.282,
+        55.31
+      ]
+    },
+    "ATH": {
+      "name": "Arabian Tea House",
+      "icon": "🍵",
+      "blurb": "Tea and dates in a courtyard.",
+      "at": [
+        25.264,
+        55.3
+      ]
+    },
+    "SHW": {
+      "name": "Shawarma at a corner stand",
+      "icon": "🌯",
+      "blurb": "A late-night shawarma, Dubai's street food.",
+      "at": [
+        25.233,
+        55.27
+      ]
+    },
+    "CCM": {
+      "name": "Crossroads of Civilizations Museum",
+      "icon": "🏛️",
+      "blurb": "Ancient finds in a private museum.",
+      "at": [
+        25.268,
+        55.295
+      ]
+    },
+    "UNB": {
+      "name": "Union bus station",
+      "icon": "🚌",
+      "blurb": "Intercity buses to Sharjah and the northern emirates.",
+      "at": [
+        25.266,
+        55.314
+      ]
+    },
+    "GHB": {
+      "name": "Al Ghubaiba bus station",
+      "icon": "🚌",
+      "blurb": "Buses down the coast to Abu Dhabi.",
+      "at": [
+        25.265,
+        55.289
+      ]
+    },
     "BUA": {
       "name": "Burj Al Arab afternoon tea",
       "icon": "🫖",
@@ -189,6 +315,33 @@
       "at": [
         25.207,
         55.262
+      ]
+    },
+    "JPB": {
+      "name": "Jumeirah Public Beach",
+      "icon": "🏖️",
+      "blurb": "A free beach with the skyline behind.",
+      "at": [
+        25.22,
+        55.25
+      ]
+    },
+    "SUN": {
+      "name": "Sunset Beach",
+      "icon": "🌅",
+      "blurb": "Surfers with the Burj Al Arab beside them.",
+      "at": [
+        25.14,
+        55.19
+      ]
+    },
+    "SAP": {
+      "name": "Safa Park",
+      "icon": "🌴",
+      "blurb": "A green park of lakes and lawns.",
+      "at": [
+        25.18,
+        55.24
       ]
     },
     "PAL": {
@@ -263,6 +416,24 @@
         55.138
       ]
     },
+    "BLU": {
+      "name": "Bluewaters Island",
+      "icon": "🏝️",
+      "blurb": "Shops and cafés under the big wheel.",
+      "at": [
+        25.08,
+        55.12
+      ]
+    },
+    "PWB": {
+      "name": "Palm West Beach",
+      "icon": "🍹",
+      "blurb": "Beach clubs on the Palm's trunk.",
+      "at": [
+        25.11,
+        55.13
+      ]
+    },
     "MIR": {
       "name": "Miracle Garden",
       "icon": "🌸",
@@ -326,6 +497,33 @@
         55.005
       ]
     },
+    "BUT": {
+      "name": "Dubai Butterfly Garden",
+      "icon": "🦋",
+      "blurb": "Domes full of butterflies.",
+      "at": [
+        25.06,
+        55.24
+      ]
+    },
+    "SFP": {
+      "name": "Dubai Safari Park",
+      "icon": "🦒",
+      "blurb": "Giraffes and lions out in Al Warqa.",
+      "at": [
+        25.17,
+        55.41
+      ]
+    },
+    "EXP": {
+      "name": "Expo City",
+      "icon": "🏙️",
+      "blurb": "The Expo 2020 pavilions and dome.",
+      "at": [
+        24.96,
+        55.15
+      ]
+    },
     "SAF": {
       "name": "Desert safari and dune bashing",
       "icon": "🏜️",
@@ -378,6 +576,24 @@
       "at": [
         24.8,
         56.13
+      ]
+    },
+    "SAN": {
+      "name": "Sandboarding",
+      "icon": "🏂",
+      "blurb": "Surf down the red dunes.",
+      "at": [
+        25,
+        55.6
+      ]
+    },
+    "BED": {
+      "name": "Bedouin dinner under the stars",
+      "icon": "🌌",
+      "blurb": "Grilled meat and dancing at a desert camp.",
+      "at": [
+        24.98,
+        55.62
       ]
     },
     "ADH": {
@@ -434,6 +650,114 @@
         55.3657
       ]
     },
+    "AJM": {
+      "name": "Ajman museum",
+      "icon": "🏰",
+      "blurb": "A small fort museum up the coast.",
+      "at": [
+        25.41,
+        55.44
+      ]
+    },
+    "SHA": {
+      "name": "Sharjah Heritage Area",
+      "icon": "🏛️",
+      "blurb": "Old merchant houses and museums.",
+      "at": [
+        25.36,
+        55.39
+      ]
+    },
+    "SHR": {
+      "name": "Sharjah arts and the Rain Room",
+      "icon": "🎨",
+      "blurb": "Installations and the Islamic museum.",
+      "at": [
+        25.35,
+        55.39
+      ]
+    },
+    "JAI": {
+      "name": "Jebel Jais",
+      "icon": "⛰️",
+      "blurb": "The UAE's highest peak and its zip line.",
+      "at": [
+        25.94,
+        56.15
+      ]
+    },
+    "RAK": {
+      "name": "Ras al-Khaimah forts",
+      "icon": "🏰",
+      "blurb": "Dhayah Fort over the palm groves.",
+      "at": [
+        25.79,
+        55.94
+      ]
+    },
+    "LIW": {
+      "name": "Liwa Oasis dunes",
+      "icon": "🏜️",
+      "blurb": "The tallest dunes on the edge of the Empty Quarter.",
+      "at": [
+        23.12,
+        53.77
+      ]
+    },
+    "KHB": {
+      "name": "Khasab harbour",
+      "icon": "⛵",
+      "blurb": "Where the dhows leave for the fjords.",
+      "at": [
+        26.18,
+        56.248
+      ]
+    },
+    "DIB": {
+      "name": "Dibba",
+      "icon": "🏘️",
+      "blurb": "A border town on the Gulf of Oman.",
+      "at": [
+        25.62,
+        56.272
+      ]
+    },
+    "RKC": {
+      "name": "Ras al-Khaimah old town",
+      "icon": "🏘️",
+      "blurb": "The old souk and the National Museum fort.",
+      "at": [
+        25.791,
+        55.943
+      ]
+    },
+    "JZB": {
+      "name": "Jebel Jais viewing deck",
+      "icon": "⛰️",
+      "blurb": "The road's end on the country's highest peak.",
+      "at": [
+        25.95,
+        56.13
+      ]
+    },
+    "ADC": {
+      "name": "Abu Dhabi Corniche",
+      "icon": "🌴",
+      "blurb": "Eight kilometres of beach and gardens.",
+      "at": [
+        24.476,
+        54.33
+      ]
+    },
+    "MRB": {
+      "name": "Moreeb Dune",
+      "icon": "🏜️",
+      "blurb": "One of the tallest dunes in the world.",
+      "at": [
+        22.997,
+        54.656
+      ]
+    },
     "$MET": {
       "name": "Dubai Metro",
       "icon": "🚇",
@@ -449,10 +773,35 @@
       "icon": "🚤",
       "blurb": "Water taxis on the creek and canals."
     },
-    "$BUS": {
-      "name": "Intercity bus to Abu Dhabi",
+    "$SHJ": {
+      "name": "Bus to Sharjah",
       "icon": "🚌",
-      "blurb": "Buses between Dubai and Abu Dhabi."
+      "blurb": "Across the creek to the arts city."
+    },
+    "$BUS": {
+      "name": "Bus to Abu Dhabi",
+      "icon": "🚌",
+      "blurb": "Two hours down the coast road."
+    },
+    "$LIW": {
+      "name": "Car to Liwa",
+      "icon": "🚗",
+      "blurb": "Deep south into the Empty Quarter."
+    },
+    "$RAK": {
+      "name": "Bus to Ras al-Khaimah",
+      "icon": "🚌",
+      "blurb": "North up the coast to the mountains."
+    },
+    "$FUJ": {
+      "name": "Bus to Fujairah",
+      "icon": "🚌",
+      "blurb": "Across the Hajar mountains to the east coast."
+    },
+    "$MSB": {
+      "name": "Bus to Khasab",
+      "icon": "🚌",
+      "blurb": "North over the Omani border."
     }
   }
 }

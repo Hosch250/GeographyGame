@@ -83,6 +83,51 @@
         77.231
       ]
     },
+    "FTM": {
+      "name": "Fatehpuri Masjid",
+      "icon": "🕌",
+      "blurb": "The mosque at the far end of Chandni Chowk.",
+      "at": [
+        28.656,
+        77.222
+      ]
+    },
+    "GHA": {
+      "name": "Ghalib ki Haveli",
+      "icon": "🏠",
+      "blurb": "The poet Mirza Ghalib's house.",
+      "at": [
+        28.65,
+        77.226
+      ]
+    },
+    "DAR": {
+      "name": "Daryaganj book market",
+      "icon": "📚",
+      "blurb": "A Sunday market of second-hand books.",
+      "at": [
+        28.64,
+        77.24
+      ]
+    },
+    "JAL": {
+      "name": "Old Famous Jalebi Wala",
+      "icon": "🍩",
+      "blurb": "Syrupy jalebis fried since 1884.",
+      "at": [
+        28.656,
+        77.231
+      ]
+    },
+    "ISB": {
+      "name": "Kashmere Gate bus terminal",
+      "icon": "🚌",
+      "blurb": "Buses north to the hills and Punjab.",
+      "at": [
+        28.668,
+        77.228
+      ]
+    },
     "IGA": {
       "name": "India Gate at dusk",
       "icon": "🏛️",
@@ -182,6 +227,60 @@
         77.233
       ]
     },
+    "RAK": {
+      "name": "Gurudwara Rakab Ganj",
+      "icon": "🙏",
+      "blurb": "A quiet gurudwara by Parliament.",
+      "at": [
+        28.618,
+        77.208
+      ]
+    },
+    "PAL": {
+      "name": "Palika Bazaar",
+      "icon": "🛍️",
+      "blurb": "An underground market below Connaught Place.",
+      "at": [
+        28.632,
+        77.219
+      ]
+    },
+    "JNP": {
+      "name": "Janpath market",
+      "icon": "🧣",
+      "blurb": "Street stalls of scarves and jewellery.",
+      "at": [
+        28.625,
+        77.218
+      ]
+    },
+    "RLM": {
+      "name": "National Rail Museum",
+      "icon": "🚂",
+      "blurb": "Steam engines and a toy train.",
+      "at": [
+        28.585,
+        77.18
+      ]
+    },
+    "NDL": {
+      "name": "New Delhi railway station",
+      "icon": "🚉",
+      "blurb": "The Paharganj side of the city's busiest station.",
+      "at": [
+        28.643,
+        77.219
+      ]
+    },
+    "BKH": {
+      "name": "Bikaner House",
+      "icon": "🚌",
+      "blurb": "Rajasthan's state buses leave from this old palace lawn.",
+      "at": [
+        28.611,
+        77.234
+      ]
+    },
     "HUM": {
       "name": "Humayun's Tomb",
       "icon": "🕌",
@@ -234,6 +333,33 @@
       "at": [
         28.5893,
         77.2253
+      ]
+    },
+    "ISA": {
+      "name": "Isa Khan's tomb",
+      "icon": "🕌",
+      "blurb": "An octagonal tomb beside Humayun's.",
+      "at": [
+        28.592,
+        77.25
+      ]
+    },
+    "LCA": {
+      "name": "Lodhi Colony street art",
+      "icon": "🎨",
+      "blurb": "Giant murals on government flats.",
+      "at": [
+        28.585,
+        77.225
+      ]
+    },
+    "HNZ": {
+      "name": "Hazrat Nizamuddin station",
+      "icon": "🚉",
+      "blurb": "Where the fast trains south to Agra start.",
+      "at": [
+        28.588,
+        77.253
       ]
     },
     "QUT": {
@@ -326,6 +452,51 @@
         77.218
       ]
     },
+    "CHA": {
+      "name": "Chhatarpur temple",
+      "icon": "🛕",
+      "blurb": "A huge marble temple complex.",
+      "at": [
+        28.5,
+        77.17
+      ]
+    },
+    "GFS": {
+      "name": "Garden of Five Senses",
+      "icon": "🌸",
+      "blurb": "Sculpture gardens near Mehrauli.",
+      "at": [
+        28.513,
+        77.197
+      ]
+    },
+    "DEP": {
+      "name": "Hauz Khas Deer Park",
+      "icon": "🦌",
+      "blurb": "Deer and a medieval reservoir.",
+      "at": [
+        28.555,
+        77.195
+      ]
+    },
+    "ISK": {
+      "name": "ISKCON temple",
+      "icon": "🛕",
+      "blurb": "Hare Krishna chanting and a vegetarian feast.",
+      "at": [
+        28.556,
+        77.245
+      ]
+    },
+    "CHG": {
+      "name": "Champa Gali cafés",
+      "icon": "☕",
+      "blurb": "A hidden lane of cafés.",
+      "at": [
+        28.52,
+        77.19
+      ]
+    },
     "STF": {
       "name": "Street food walk",
       "icon": "🥟",
@@ -369,6 +540,24 @@
       "at": [
         28.468,
         77.07
+      ]
+    },
+    "BUT": {
+      "name": "Butter chicken",
+      "icon": "🍗",
+      "blurb": "The dish invented in Daryaganj.",
+      "at": [
+        28.64,
+        77.24
+      ]
+    },
+    "KUL": {
+      "name": "Kulfi",
+      "icon": "🍦",
+      "blurb": "Dense frozen milk on a stick.",
+      "at": [
+        28.65,
+        77.23
       ]
     },
     "CRA": {
@@ -497,25 +686,107 @@
         77.1
       ]
     },
-    "$MET": {
-      "name": "Delhi Metro",
+    "AGF": {
+      "name": "Agra Fort",
+      "icon": "🏰",
+      "blurb": "The red sandstone fort along the Yamuna.",
+      "at": [
+        27.18,
+        78.021
+      ]
+    },
+    "KUR": {
+      "name": "Kurukshetra",
+      "icon": "🛕",
+      "blurb": "The battlefield of the Mahabharata and its holy tank.",
+      "at": [
+        29.969,
+        76.878
+      ]
+    },
+    "MUS": {
+      "name": "Mussoorie",
+      "icon": "🌲",
+      "blurb": "A colonial hill station above Dehradun.",
+      "at": [
+        30.459,
+        78.066
+      ]
+    },
+    "$YEL": {
+      "name": "Metro Yellow Line",
       "icon": "🚇",
-      "blurb": "A vast metro."
+      "blurb": "North to south through Rajiv Chowk."
+    },
+    "$VIO": {
+      "name": "Metro Violet Line",
+      "icon": "🚇",
+      "blurb": "Past the Red Fort and Khan Market."
+    },
+    "$BLU": {
+      "name": "Metro Blue Line",
+      "icon": "🚇",
+      "blurb": "East over the Yamuna to Akshardham."
+    },
+    "$PNK": {
+      "name": "Metro Pink Line",
+      "icon": "🚇",
+      "blurb": "The ring line round to Nizamuddin."
+    },
+    "$AEX": {
+      "name": "Airport Express",
+      "icon": "🚇",
+      "blurb": "From New Delhi station to the airport."
     },
     "$AUT": {
       "name": "Auto-rickshaw",
       "icon": "🛺",
-      "blurb": "Three-wheelers."
+      "blurb": "From Connaught Place down to Lodi."
     },
-    "$GTE": {
-      "name": "Gatimaan Express to Agra",
-      "icon": "🚄",
-      "blurb": "India's fast train."
+    "$CAR": {
+      "name": "Hired car to Agra",
+      "icon": "🚗",
+      "blurb": "Down the expressway, with a stop at Fatehpur Sikri."
     },
-    "$SHA": {
-      "name": "Shatabdi Express",
+    "$SAM": {
+      "name": "Shatabdi to Amritsar",
       "icon": "🚆",
-      "blurb": "Express trains."
+      "blurb": "North across Punjab to the Golden Temple."
+    },
+    "$SDD": {
+      "name": "Shatabdi to Haridwar",
+      "icon": "🚆",
+      "blurb": "Up to the Ganges and on to Rishikesh."
+    },
+    "$AJS": {
+      "name": "Shatabdi to Jaipur",
+      "icon": "🚆",
+      "blurb": "The morning train to the Pink City."
+    },
+    "$UKB": {
+      "name": "Bus to the hills",
+      "icon": "🚌",
+      "blurb": "North to Haridwar and Rishikesh."
+    },
+    "$PJB": {
+      "name": "Bus to Amritsar",
+      "icon": "🚌",
+      "blurb": "Overnight up the Grand Trunk Road."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "An hour to Amritsar or Jaipur."
+    },
+    "$AGT": {
+      "name": "Train to Agra",
+      "icon": "🚆",
+      "blurb": "Via Mathura to the Taj Mahal."
+    },
+    "$RJB": {
+      "name": "Rajasthan bus",
+      "icon": "🚌",
+      "blurb": "Past Neemrana Fort to Jaipur."
     }
   }
 }

@@ -74,6 +74,24 @@
         19.033
       ]
     },
+    "VKB": {
+      "name": "Castle Garden Bazaar",
+      "icon": "🏛️",
+      "blurb": "Neo-Renaissance terraces below the palace.",
+      "at": [
+        47.494,
+        19.04
+      ]
+    },
+    "DEL": {
+      "name": "Déli station",
+      "icon": "🚉",
+      "blurb": "The southern station under the Buda hills, for trains to Lake Balaton.",
+      "at": [
+        47.5,
+        19.024
+      ]
+    },
     "CIT": {
       "name": "Citadella and Liberty Statue",
       "icon": "🗽",
@@ -117,6 +135,15 @@
       "at": [
         47.512,
         19.038
+      ]
+    },
+    "LBR": {
+      "name": "Liberty Bridge",
+      "icon": "🌉",
+      "blurb": "A green bridge people climb on summer nights.",
+      "at": [
+        47.486,
+        19.055
       ]
     },
     "PAR": {
@@ -173,6 +200,24 @@
         19.047
       ]
     },
+    "NYU": {
+      "name": "Nyugati station",
+      "icon": "🚉",
+      "blurb": "An iron train hall built by Eiffel's firm.",
+      "at": [
+        47.511,
+        19.057
+      ]
+    },
+    "POS": {
+      "name": "Postal Savings Bank",
+      "icon": "🏦",
+      "blurb": "Ödön Lechner's tiled art nouveau roof.",
+      "at": [
+        47.502,
+        19.051
+      ]
+    },
     "GMH": {
       "name": "Great Market Hall",
       "icon": "🌶️",
@@ -207,6 +252,33 @@
       "at": [
         47.492,
         19.053
+      ]
+    },
+    "NMU": {
+      "name": "Hungarian National Museum",
+      "icon": "🏛️",
+      "blurb": "Where the 1848 revolution began.",
+      "at": [
+        47.491,
+        19.062
+      ]
+    },
+    "SZL": {
+      "name": "Szabó Ervin Library",
+      "icon": "📚",
+      "blurb": "A public library in a palace ballroom.",
+      "at": [
+        47.489,
+        19.062
+      ]
+    },
+    "PRU": {
+      "name": "Párisi udvar",
+      "icon": "✨",
+      "blurb": "A glowing art nouveau arcade.",
+      "at": [
+        47.493,
+        19.055
       ]
     },
     "DOH": {
@@ -252,6 +324,24 @@
       "at": [
         47.499,
         19.064
+      ]
+    },
+    "RUM": {
+      "name": "Rumbach Synagogue",
+      "icon": "🕍",
+      "blurb": "A Moorish-style synagogue reopened in 2021.",
+      "at": [
+        47.497,
+        19.06
+      ]
+    },
+    "KRV": {
+      "name": "Karaván street food",
+      "icon": "🌭",
+      "blurb": "Food trucks beside Szimpla.",
+      "at": [
+        47.497,
+        19.063
       ]
     },
     "AND": {
@@ -353,6 +443,24 @@
         19.075
       ]
     },
+    "LIS": {
+      "name": "Liszt Academy",
+      "icon": "🎹",
+      "blurb": "Concerts in a golden art nouveau hall.",
+      "at": [
+        47.503,
+        19.064
+      ]
+    },
+    "MUC": {
+      "name": "Műcsarnok Kunsthalle",
+      "icon": "🖼️",
+      "blurb": "Contemporary art on Heroes' Square.",
+      "at": [
+        47.515,
+        19.079
+      ]
+    },
     "CRU": {
       "name": "Danube night cruise",
       "icon": "🛳️",
@@ -396,6 +504,24 @@
       "at": [
         47.564,
         19.049
+      ]
+    },
+    "BLN": {
+      "name": "Bálna",
+      "icon": "🐋",
+      "blurb": "A glass 'whale' on the Pest riverbank.",
+      "at": [
+        47.484,
+        19.064
+      ]
+    },
+    "KOP": {
+      "name": "Kopaszi Dam",
+      "icon": "🏖️",
+      "blurb": "A riverside park of bars and lawns.",
+      "at": [
+        47.465,
+        19.068
       ]
     },
     "GOU": {
@@ -459,6 +585,24 @@
       "at": [
         47.426,
         18.998
+      ]
+    },
+    "NOR": {
+      "name": "Normafa",
+      "icon": "🎿",
+      "blurb": "A hilltop meadow famous for strudel.",
+      "at": [
+        47.505,
+        18.965
+      ]
+    },
+    "PVC": {
+      "name": "Pál-völgyi Cave",
+      "icon": "🦇",
+      "blurb": "A long limestone cave under the hills.",
+      "at": [
+        47.534,
+        19.016
       ]
     },
     "SZT": {
@@ -533,30 +677,180 @@
         19.2556
       ]
     },
-    "$MET": {
-      "name": "Metro Line 1",
-      "icon": "🚇",
-      "blurb": "Continental Europe's oldest underground line."
+    "PEC": {
+      "name": "Pécs",
+      "icon": "🕌",
+      "blurb": "A mosque turned church in the south.",
+      "at": [
+        46.07,
+        18.23
+      ]
     },
-    "$TRM": {
-      "name": "Tram 2",
-      "icon": "🚋",
-      "blurb": "A tram along the Danube."
+    "TKJ": {
+      "name": "Tokaj wine region",
+      "icon": "🍷",
+      "blurb": "Sweet aszú wines in cellars.",
+      "at": [
+        48.12,
+        21.41
+      ]
+    },
+    "KER": {
+      "name": "Kerepesi Cemetery",
+      "icon": "🪦",
+      "blurb": "A garden cemetery of the nation's greats.",
+      "at": [
+        47.495,
+        19.085
+      ]
+    },
+    "KEL": {
+      "name": "Keleti station",
+      "icon": "🚉",
+      "blurb": "The grand eastern terminus.",
+      "at": [
+        47.5,
+        19.083
+      ]
+    },
+    "TIH": {
+      "name": "Tihany abbey",
+      "icon": "⛪",
+      "blurb": "A hilltop abbey on a peninsula in the lake.",
+      "at": [
+        46.914,
+        17.889
+      ]
+    },
+    "KFP": {
+      "name": "Festetics Palace, Keszthely",
+      "icon": "🏰",
+      "blurb": "A baroque palace at the lake's west end.",
+      "at": [
+        46.769,
+        17.248
+      ]
+    },
+    "ECA": {
+      "name": "Eger Castle",
+      "icon": "🏰",
+      "blurb": "Where the town held off the Ottomans in 1552.",
+      "at": [
+        47.904,
+        20.379
+      ]
+    },
+    "ZSQ": {
+      "name": "Zsolnay Quarter, Pécs",
+      "icon": "🏺",
+      "blurb": "A ceramics factory turned arts quarter.",
+      "at": [
+        46.077,
+        18.249
+      ]
+    },
+    "TKC": {
+      "name": "Tokaj town cellars",
+      "icon": "🍷",
+      "blurb": "Mould-lined wine cellars under the little town.",
+      "at": [
+        48.122,
+        21.41
+      ]
+    },
+    "SZM": {
+      "name": "Szentendre Marzipan Museum",
+      "icon": "🍬",
+      "blurb": "A sugar workshop in the artists' town.",
+      "at": [
+        47.668,
+        19.076
+      ]
     },
     "$FUN": {
       "name": "Castle Hill funicular",
       "icon": "🚞",
       "blurb": "A funicular up to the castle."
     },
-    "$BOA": {
-      "name": "BKK river boat",
-      "icon": "🛥️",
-      "blurb": "River boats."
-    },
     "$HEV": {
-      "name": "HÉV suburban train",
+      "name": "HÉV to Szentendre",
       "icon": "🚆",
-      "blurb": "Suburban trains to Szentendre."
+      "blurb": "The suburban train north from Batthyány tér."
+    },
+    "$COG": {
+      "name": "Cogwheel railway",
+      "icon": "🚞",
+      "blurb": "Up into the Buda Hills from Városmajor."
+    },
+    "$PEC": {
+      "name": "Train to Pécs",
+      "icon": "🚆",
+      "blurb": "South to the Ottoman city."
+    },
+    "$TKJ": {
+      "name": "Train to Tokaj",
+      "icon": "🚆",
+      "blurb": "North-east to the wine hills."
+    },
+    "$M1": {
+      "name": "Metro M1",
+      "icon": "🚇",
+      "blurb": "The old yellow line under Andrássy Avenue."
+    },
+    "$M2": {
+      "name": "Metro M2",
+      "icon": "🚇",
+      "blurb": "The red line under the Danube."
+    },
+    "$M3": {
+      "name": "Metro M3",
+      "icon": "🚇",
+      "blurb": "The blue line north to south."
+    },
+    "$M4": {
+      "name": "Metro M4",
+      "icon": "🚇",
+      "blurb": "The green line from Gellért to Keleti."
+    },
+    "$T2": {
+      "name": "Tram 2",
+      "icon": "🚋",
+      "blurb": "Along the Pest bank of the Danube."
+    },
+    "$T46": {
+      "name": "Trams 4 and 6",
+      "icon": "🚋",
+      "blurb": "Round the Grand Boulevard."
+    },
+    "$T19": {
+      "name": "Tram 19",
+      "icon": "🚋",
+      "blurb": "Along the Buda bank."
+    },
+    "$BOA": {
+      "name": "Danube boat",
+      "icon": "⛴️",
+      "blurb": "The public river boat."
+    },
+    "$100": {
+      "name": "Airport bus 100E",
+      "icon": "🚌",
+      "blurb": "Straight into the centre."
+    },
+    "$TKE": {
+      "name": "Train from Keleti",
+      "icon": "🚆",
+      "blurb": "East to Gödöllő and Eger."
+    },
+    "$TDE": {
+      "name": "Train from Déli",
+      "icon": "🚆",
+      "blurb": "South-west to Lake Balaton."
+    },
+    "$TNY": {
+      "name": "Train from Nyugati",
+      "icon": "🚆",
+      "blurb": "Up the Danube Bend."
     }
   }
 }

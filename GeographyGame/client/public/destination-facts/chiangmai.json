@@ -92,6 +92,24 @@
         98.987
       ]
     },
+    "WPP": {
+      "name": "Wat Phan Tao",
+      "icon": "🛕",
+      "blurb": "A temple of dark teak.",
+      "at": [
+        18.787,
+        98.987
+      ]
+    },
+    "WLO": {
+      "name": "Wat Lok Molee",
+      "icon": "🧱",
+      "blurb": "A crumbling brick chedi by the moat.",
+      "at": [
+        18.795,
+        98.981
+      ]
+    },
     "NIM": {
       "name": "Nimmanhaemin cafés",
       "icon": "☕",
@@ -272,6 +290,15 @@
         98.996
       ]
     },
+    "SMM": {
+      "name": "Somphet Market",
+      "icon": "🍜",
+      "blurb": "A morning food market by the moat.",
+      "at": [
+        18.79,
+        98.991
+      ]
+    },
     "BOS": {
       "name": "Bo Sang umbrella village",
       "icon": "☂️",
@@ -315,6 +342,15 @@
       "at": [
         18.76,
         99.05
+      ]
+    },
+    "WGS": {
+      "name": "Wat Sri Suphan",
+      "icon": "✨",
+      "blurb": "The silver temple.",
+      "at": [
+        18.78,
+        98.985
       ]
     },
     "ELE": {
@@ -398,6 +434,33 @@
         99.001
       ]
     },
+    "HUA": {
+      "name": "Huay Tung Tao lake",
+      "icon": "🏞️",
+      "blurb": "Bamboo huts on the water.",
+      "at": [
+        18.86,
+        98.93
+      ]
+    },
+    "MSA": {
+      "name": "Mae Sa waterfall",
+      "icon": "💦",
+      "blurb": "Ten tiers in the forest.",
+      "at": [
+        18.9,
+        98.89
+      ]
+    },
+    "MHS": {
+      "name": "Mae Hong Son loop",
+      "icon": "🏍️",
+      "blurb": "Mountain roads to the Burmese border.",
+      "at": [
+        19.3,
+        97.97
+      ]
+    },
     "WRK": {
       "name": "Chiang Rai's White Temple",
       "icon": "🤍",
@@ -461,25 +524,79 @@
         98.9626
       ]
     },
-    "$SGT": {
-      "name": "Songthaew red truck",
-      "icon": "🛻",
-      "blurb": "Red shared pickup trucks."
+    "CDY": {
+      "name": "Chiang Dao hot springs and Doi Luang",
+      "icon": "⛰️",
+      "blurb": "Thailand's limestone giant.",
+      "at": [
+        19.42,
+        98.85
+      ]
+    },
+    "$RDT": {
+      "name": "Red songthaew round town",
+      "icon": "🚐",
+      "blurb": "The red shared trucks."
     },
     "$TUK": {
-      "name": "Tuk-tuk",
+      "name": "Tuk-tuk to Nimman",
       "icon": "🛺",
-      "blurb": "Tuk-tuks."
+      "blurb": "Across the moat to the west."
     },
-    "$SCO": {
-      "name": "Scooter",
+    "$SDS": {
+      "name": "Songthaew up Doi Suthep",
+      "icon": "🚐",
+      "blurb": "Up the mountain road."
+    },
+    "$WSG": {
+      "name": "White songthaew to San Kamphaeng",
+      "icon": "🚐",
+      "blurb": "East to the craft villages."
+    },
+    "$YSG": {
+      "name": "Yellow songthaew to Mae Rim",
+      "icon": "🚐",
+      "blurb": "North to the Mae Sa valley."
+    },
+    "$BIK": {
+      "name": "Bicycle round the moat",
+      "icon": "🚲",
+      "blurb": "Out to the forest temples."
+    },
+    "$SCN": {
+      "name": "Scooter to the hills",
       "icon": "🛵",
-      "blurb": "A rented scooter."
+      "blurb": "Into the countryside."
+    },
+    "$AIR": {
+      "name": "Taxi to the airport",
+      "icon": "🚕",
+      "blurb": "To the edge of town."
+    },
+    "$DIN": {
+      "name": "Driver to Doi Inthanon",
+      "icon": "🚗",
+      "blurb": "Up Thailand's highest mountain."
+    },
+    "$CDB": {
+      "name": "Bus north to Chiang Dao",
+      "icon": "🚌",
+      "blurb": "Towards the limestone."
+    },
+    "$GRN": {
+      "name": "Green bus to Chiang Rai",
+      "icon": "🚌",
+      "blurb": "North to the temples and the Mekong."
+    },
+    "$PAI": {
+      "name": "Minibus to Pai",
+      "icon": "🚐",
+      "blurb": "Over 762 curves."
     },
     "$SLP": {
-      "name": "Sleeper train to Bangkok",
-      "icon": "🛏️",
-      "blurb": "The overnight train to Bangkok."
+      "name": "Train to Lamphun and Lampang",
+      "icon": "🚆",
+      "blurb": "South on the northern line."
     }
   }
 }

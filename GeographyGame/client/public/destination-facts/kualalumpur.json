@@ -56,6 +56,24 @@
         101.718
       ]
     },
+    "GPE": {
+      "name": "Galeri Petronas",
+      "icon": "🖼️",
+      "blurb": "An art gallery inside the towers' mall.",
+      "at": [
+        3.158,
+        101.712
+      ]
+    },
+    "ASY": {
+      "name": "Asy-Syakirin mosque",
+      "icon": "🕌",
+      "blurb": "A mosque in KLCC Park.",
+      "at": [
+        3.155,
+        101.714
+      ]
+    },
     "JAL": {
       "name": "Jalan Alor night food",
       "icon": "🍢",
@@ -108,6 +126,24 @@
       "at": [
         3.152,
         101.701
+      ]
+    },
+    "HUT": {
+      "name": "Lot 10 Hutong food court",
+      "icon": "🍜",
+      "blurb": "Famous hawkers under one roof.",
+      "at": [
+        3.146,
+        101.711
+      ]
+    },
+    "BTS": {
+      "name": "Berjaya Times Square",
+      "icon": "🎢",
+      "blurb": "An indoor theme park in a mall.",
+      "at": [
+        3.142,
+        101.71
       ]
     },
     "MER": {
@@ -182,6 +218,24 @@
         101.7
       ]
     },
+    "RSC": {
+      "name": "Royal Selangor Club",
+      "icon": "🏏",
+      "blurb": "A mock-Tudor club by the padang.",
+      "at": [
+        3.149,
+        101.694
+      ]
+    },
+    "KLG": {
+      "name": "KL City Gallery",
+      "icon": "🏙️",
+      "blurb": "A giant model of the city.",
+      "at": [
+        3.148,
+        101.694
+      ]
+    },
     "PTS": {
       "name": "Petaling Street",
       "icon": "🏮",
@@ -227,6 +281,24 @@
         101.699
       ]
     },
+    "CSY": {
+      "name": "Chan See Shu Yuen temple",
+      "icon": "🛕",
+      "blurb": "A clan temple of ceramic friezes.",
+      "at": [
+        3.139,
+        101.698
+      ]
+    },
+    "MLN": {
+      "name": "Merchant's Lane café",
+      "icon": "☕",
+      "blurb": "Brunch in an old shophouse.",
+      "at": [
+        3.143,
+        101.698
+      ]
+    },
     "LIN": {
       "name": "Little India",
       "icon": "🌺",
@@ -261,6 +333,33 @@
       "at": [
         3.118,
         101.677
+      ]
+    },
+    "BLR": {
+      "name": "Banana leaf rice",
+      "icon": "🍛",
+      "blurb": "Curries served on a banana leaf.",
+      "at": [
+        3.13,
+        101.686
+      ]
+    },
+    "BMV": {
+      "name": "Buddhist Maha Vihara",
+      "icon": "☸️",
+      "blurb": "A Sri Lankan temple of 1894.",
+      "at": [
+        3.127,
+        101.686
+      ]
+    },
+    "BGS": {
+      "name": "Bangsar bars",
+      "icon": "🍸",
+      "blurb": "Bars and brunch in Bangsar.",
+      "at": [
+        3.13,
+        101.67
       ]
     },
     "PER": {
@@ -326,6 +425,15 @@
         101.6935
       ]
     },
+    "ROY": {
+      "name": "Royal Museum",
+      "icon": "👑",
+      "blurb": "The old royal palace, open to visitors.",
+      "at": [
+        3.137,
+        101.688
+      ]
+    },
     "KBA": {
       "name": "Kampung Baru nasi lemak",
       "icon": "🍛",
@@ -351,6 +459,15 @@
       "at": [
         3.161,
         101.706
+      ]
+    },
+    "MKB": {
+      "name": "Kampung Baru mosque",
+      "icon": "🕌",
+      "blurb": "The village's mosque among wooden houses.",
+      "at": [
+        3.165,
+        101.7
       ]
     },
     "ROT": {
@@ -380,6 +497,42 @@
         101.71
       ]
     },
+    "BKT": {
+      "name": "Bak kut teh in Klang",
+      "icon": "🍲",
+      "blurb": "Pork rib herbal soup where it began.",
+      "at": [
+        3.04,
+        101.45
+      ]
+    },
+    "DUR": {
+      "name": "Durian stall",
+      "icon": "🌵",
+      "blurb": "The king of fruits, smell and all.",
+      "at": [
+        3.12,
+        101.62
+      ]
+    },
+    "CEN": {
+      "name": "Cendol",
+      "icon": "🍧",
+      "blurb": "Shaved ice with palm sugar and green jelly.",
+      "at": [
+        3.14,
+        101.7
+      ]
+    },
+    "NLV": {
+      "name": "Nasi lemak",
+      "icon": "🍚",
+      "blurb": "Coconut rice with sambal and anchovies.",
+      "at": [
+        3.15,
+        101.62
+      ]
+    },
     "BAT": {
       "name": "Batu Caves",
       "icon": "🛕",
@@ -407,6 +560,15 @@
         101.7934
       ]
     },
+    "CSW": {
+      "name": "Chin Swee Caves Temple",
+      "icon": "🛕",
+      "blurb": "A cliffside temple in the clouds.",
+      "at": [
+        3.432,
+        101.787
+      ]
+    },
     "FRA": {
       "name": "Fraser's Hill",
       "icon": "🏡",
@@ -414,6 +576,15 @@
       "at": [
         3.712,
         101.736
+      ]
+    },
+    "FCT": {
+      "name": "Fraser's Hill clock tower",
+      "icon": "🕰️",
+      "blurb": "A stone clock tower in a colonial hill station.",
+      "at": [
+        3.712,
+        101.737
       ]
     },
     "CAM": {
@@ -425,6 +596,15 @@
         101.377
       ]
     },
+    "BRN": {
+      "name": "Brinchang night market",
+      "icon": "🍓",
+      "blurb": "Strawberries and corn soup in the cool air.",
+      "at": [
+        4.493,
+        101.389
+      ]
+    },
     "MEL": {
       "name": "Melaka",
       "icon": "🏛️",
@@ -432,6 +612,15 @@
       "at": [
         2.1896,
         102.2501
+      ]
+    },
+    "JON": {
+      "name": "Jonker Street",
+      "icon": "🏮",
+      "blurb": "Melaka's Peranakan night market street.",
+      "at": [
+        2.195,
+        102.247
       ]
     },
     "FIR": {
@@ -452,6 +641,15 @@
         101.22
       ]
     },
+    "RDG": {
+      "name": "Redang fishing village",
+      "icon": "🐟",
+      "blurb": "Seafood stalls by the Sekinchan beach.",
+      "at": [
+        3.708,
+        100.983
+      ]
+    },
     "KAN": {
       "name": "Kanching waterfalls",
       "icon": "💦",
@@ -470,6 +668,15 @@
         101.0901
       ]
     },
+    "IWC": {
+      "name": "Ipoh old town white coffee",
+      "icon": "☕",
+      "blurb": "Kopitiams in the tin-mining old town.",
+      "at": [
+        4.597,
+        101.077
+      ]
+    },
     "KUL": {
       "name": "KLIA Airport",
       "icon": "✈️",
@@ -479,20 +686,68 @@
         101.7099
       ]
     },
-    "$LRT": {
-      "name": "LRT and MRT",
-      "icon": "🚇",
-      "blurb": "Rail."
+    "PDS": {
+      "name": "Port Dickson beaches",
+      "icon": "🏖️",
+      "blurb": "The nearest sea beaches to the capital.",
+      "at": [
+        2.52,
+        101.8
+      ]
     },
-    "$MON": {
-      "name": "KL Monorail",
-      "icon": "🚝",
-      "blurb": "Monorail."
+    "KGE": {
+      "name": "Kuala Gandah elephant sanctuary",
+      "icon": "🐘",
+      "blurb": "Rescued elephants in the Pahang forest.",
+      "at": [
+        3.6,
+        102.14
+      ]
     },
-    "$GOK": {
-      "name": "Go KL free bus",
-      "icon": "🚌",
-      "blurb": "Free buses."
+    "SEK": {
+      "name": "Sekinchan paddy fields",
+      "icon": "🌾",
+      "blurb": "Rice fields to the horizon on the Selangor coast.",
+      "at": [
+        3.5,
+        101.1
+      ]
+    },
+    "TNG": {
+      "name": "Taman Negara",
+      "icon": "🌳",
+      "blurb": "A canopy walk in one of the oldest rainforests on earth.",
+      "at": [
+        4.38,
+        102.4
+      ]
+    },
+    "PDT": {
+      "name": "Teluk Kemang",
+      "icon": "🏖️",
+      "blurb": "A busy public beach south of Port Dickson.",
+      "at": [
+        2.459,
+        101.858
+      ]
+    },
+    "BEN": {
+      "name": "Bentong",
+      "icon": "🫚",
+      "blurb": "A ginger and durian town on the old road east.",
+      "at": [
+        3.522,
+        101.908
+      ]
+    },
+    "KTJ": {
+      "name": "Kuala Tahan jetty",
+      "icon": "🛶",
+      "blurb": "Floating restaurants at the edge of Taman Negara.",
+      "at": [
+        4.383,
+        102.4
+      ]
     },
     "$KLX": {
       "name": "KLIA Ekspres",
@@ -503,6 +758,56 @@
       "name": "ETS train",
       "icon": "🚆",
       "blurb": "Intercity train."
+    },
+    "$LRT": {
+      "name": "LRT Kelana Jaya line",
+      "icon": "🚇",
+      "blurb": "Driverless trains through the centre."
+    },
+    "$MON": {
+      "name": "KL Monorail",
+      "icon": "🚝",
+      "blurb": "The elevated monorail over Bukit Bintang."
+    },
+    "$GOK": {
+      "name": "Go KL free bus",
+      "icon": "🚌",
+      "blurb": "Free purple buses round the city."
+    },
+    "$KTM": {
+      "name": "Komuter to Batu Caves",
+      "icon": "🚆",
+      "blurb": "The suburban train to the cave temple."
+    },
+    "$GEN": {
+      "name": "Bus and Skyway to Genting",
+      "icon": "🚡",
+      "blurb": "Up into the cool highlands."
+    },
+    "$KKB": {
+      "name": "Komuter north and taxi up the hill",
+      "icon": "🚆",
+      "blurb": "To Rawang, Kuala Kubu Bharu and Fraser's Hill."
+    },
+    "$MLB": {
+      "name": "Bus to Melaka",
+      "icon": "🚌",
+      "blurb": "Two hours south from Bandar Tasik Selatan."
+    },
+    "$KSB": {
+      "name": "Bus to Kuala Selangor and Sekinchan",
+      "icon": "🚌",
+      "blurb": "West to the fireflies and the paddies."
+    },
+    "$PDB": {
+      "name": "Bus to Port Dickson",
+      "icon": "🚌",
+      "blurb": "South to the beaches."
+    },
+    "$KGB": {
+      "name": "Bus east to Kuala Gandah and Taman Negara",
+      "icon": "🚌",
+      "blurb": "Over the hills into Pahang."
     }
   }
 }

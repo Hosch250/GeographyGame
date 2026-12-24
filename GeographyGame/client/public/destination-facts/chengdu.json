@@ -200,6 +200,114 @@
         104.07
       ]
     },
+    "ANS": {
+      "name": "Anshun Bridge",
+      "icon": "🌉",
+      "blurb": "A covered bridge lit up over the Jin River.",
+      "at": [
+        30.65,
+        104.08
+      ]
+    },
+    "JYQ": {
+      "name": "Jiuyanqiao bar street",
+      "icon": "🍻",
+      "blurb": "Riverside bars and live music.",
+      "at": [
+        30.64,
+        104.09
+      ]
+    },
+    "WJP": {
+      "name": "Wangjiang Pavilion Park",
+      "icon": "🎋",
+      "blurb": "A park of 150 kinds of bamboo.",
+      "at": [
+        30.63,
+        104.09
+      ]
+    },
+    "ZOO": {
+      "name": "Chengdu Zoo",
+      "icon": "🐼",
+      "blurb": "Pandas and more in the north of the city.",
+      "at": [
+        30.71,
+        104.1
+      ]
+    },
+    "CMU": {
+      "name": "Chengdu Museum",
+      "icon": "🏛️",
+      "blurb": "Shadow puppets and the city's history.",
+      "at": [
+        30.66,
+        104.06
+      ]
+    },
+    "SJF": {
+      "name": "Shuijingfang distillery museum",
+      "icon": "🍶",
+      "blurb": "A 600-year-old baijiu workshop.",
+      "at": [
+        30.66,
+        104.09
+      ]
+    },
+    "DJM": {
+      "name": "Dongjiao Memory art zone",
+      "icon": "🏭",
+      "blurb": "Studios in an old electronics factory.",
+      "at": [
+        30.67,
+        104.12
+      ]
+    },
+    "HHX": {
+      "name": "Huanhuaxi Park",
+      "icon": "🌳",
+      "blurb": "Lakes and poets' statues by Du Fu's cottage.",
+      "at": [
+        30.66,
+        104.03
+      ]
+    },
+    "YUL": {
+      "name": "Yulin Road",
+      "icon": "🎸",
+      "blurb": "The little street of a famous folk song.",
+      "at": [
+        30.64,
+        104.07
+      ]
+    },
+    "TIB": {
+      "name": "Tibetan quarter",
+      "icon": "🙏",
+      "blurb": "Shops of prayer flags by Wuhou Shrine.",
+      "at": [
+        30.645,
+        104.05
+      ]
+    },
+    "TZS": {
+      "name": "Tazishan Park",
+      "icon": "🏯",
+      "blurb": "A nine-storey pagoda on a hill.",
+      "at": [
+        30.65,
+        104.12
+      ]
+    },
+    "FRN": {
+      "name": "Jin River night cruise",
+      "icon": "🛶",
+      "blurb": "Lights along the river by boat.",
+      "at": [
+        30.65,
+        104.08
+      ]
+    },
     "HOT": {
       "name": "Sichuan hot pot",
       "icon": "🌶️",
@@ -261,6 +369,42 @@
       "at": [
         30.81,
         103.89
+      ]
+    },
+    "ZHO": {
+      "name": "Zhong dumplings",
+      "icon": "🥟",
+      "blurb": "Dumplings in sweet chili oil.",
+      "at": [
+        30.66,
+        104.07
+      ]
+    },
+    "LCS": {
+      "name": "Long chaoshou wontons",
+      "icon": "🥣",
+      "blurb": "Wontons in clear or spicy broth.",
+      "at": [
+        30.655,
+        104.08
+      ]
+    },
+    "SWN": {
+      "name": "Sweet water noodles",
+      "icon": "🍜",
+      "blurb": "Thick noodles in sweet, nutty sauce.",
+      "at": [
+        30.66,
+        104.06
+      ]
+    },
+    "BOB": {
+      "name": "Bobo chicken",
+      "icon": "🍢",
+      "blurb": "Cold skewers in a bowl of chili oil.",
+      "at": [
+        30.65,
+        104.07
       ]
     },
     "OPE": {
@@ -416,25 +560,70 @@
         104.444
       ]
     },
-    "$MET": {
-      "name": "Chengdu Metro",
+    "$L1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Chengdu's metro."
+      "blurb": "North to south through Tianfu Square."
+    },
+    "$L3": {
+      "name": "Metro line 3",
+      "icon": "🚇",
+      "blurb": "North to the panda base."
+    },
+    "$L4": {
+      "name": "Metro line 4",
+      "icon": "🚇",
+      "blurb": "East to west across the centre."
     },
     "$BIK": {
-      "name": "Shared bike",
+      "name": "Bike share west",
       "icon": "🚲",
-      "blurb": "Shared bikes."
+      "blurb": "Out to Du Fu's cottage and Jinsha."
     },
-    "$CRH": {
-      "name": "High-speed rail",
+    "$L18": {
+      "name": "Metro line 18",
+      "icon": "🚇",
+      "blurb": "To Tianfu Airport."
+    },
+    "$CRW": {
+      "name": "Train to Dujiangyan and Qingcheng",
       "icon": "🚄",
-      "blurb": "High-speed trains."
+      "blurb": "North-west to the irrigation works."
     },
-    "$BUS": {
-      "name": "Bus to the mountains",
+    "$CRS": {
+      "name": "Train to Leshan and Emei",
+      "icon": "🚄",
+      "blurb": "South to the Buddha and the mountain."
+    },
+    "$ZGT": {
+      "name": "Train to Zigong",
+      "icon": "🚄",
+      "blurb": "South-east to the lantern city."
+    },
+    "$SXB": {
+      "name": "Bus to Sanxingdui",
       "icon": "🚌",
-      "blurb": "Buses into the mountains."
+      "blurb": "North to the bronze masks."
+    },
+    "$JZF": {
+      "name": "Flight to Jiuzhaigou",
+      "icon": "✈️",
+      "blurb": "Up to the travertine lakes."
+    },
+    "$SGB": {
+      "name": "Bus to Siguniang",
+      "icon": "🚌",
+      "blurb": "West into the Tibetan highlands."
+    },
+    "$ATB": {
+      "name": "Bus to the ancient towns",
+      "icon": "🚌",
+      "blurb": "Out to Anren and Huanglongxi."
+    },
+    "$LUB": {
+      "name": "Bus to Luodai",
+      "icon": "🚌",
+      "blurb": "East to the Hakka town."
     }
   }
 }

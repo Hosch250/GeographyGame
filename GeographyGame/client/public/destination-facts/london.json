@@ -65,6 +65,33 @@
         -0.128
       ]
     },
+    "WCA": {
+      "name": "Westminster Cathedral",
+      "icon": "⛪",
+      "blurb": "A striped Byzantine cathedral with a tower lift.",
+      "at": [
+        51.496,
+        -0.139
+      ]
+    },
+    "TBT": {
+      "name": "Tate Britain",
+      "icon": "🖼️",
+      "blurb": "Turner and British art by the river.",
+      "at": [
+        51.491,
+        -0.127
+      ]
+    },
+    "VIC": {
+      "name": "Victoria station",
+      "icon": "🚉",
+      "blurb": "Trains to the south coast and the coach station nearby.",
+      "at": [
+        51.495,
+        -0.144
+      ]
+    },
     "NGA": {
       "name": "National Gallery",
       "icon": "🖼️",
@@ -137,6 +164,33 @@
         -0.14
       ]
     },
+    "SDI": {
+      "name": "Seven Dials",
+      "icon": "🛍️",
+      "blurb": "Seven streets of shops meeting at a sundial.",
+      "at": [
+        51.514,
+        -0.127
+      ]
+    },
+    "LIB": {
+      "name": "Liberty department store",
+      "icon": "🧵",
+      "blurb": "A mock-Tudor store of fabrics.",
+      "at": [
+        51.514,
+        -0.14
+      ]
+    },
+    "FOR": {
+      "name": "Fortnum & Mason",
+      "icon": "🧺",
+      "blurb": "Tea hampers on Piccadilly.",
+      "at": [
+        51.508,
+        -0.138
+      ]
+    },
     "BMU": {
       "name": "British Museum",
       "icon": "🏛️",
@@ -170,6 +224,42 @@
       "blurb": "Shops in coal warehouses.",
       "at": [
         51.536,
+        -0.126
+      ]
+    },
+    "WEL": {
+      "name": "Wellcome Collection",
+      "icon": "🧠",
+      "blurb": "A museum of medicine and curiosities.",
+      "at": [
+        51.526,
+        -0.134
+      ]
+    },
+    "DIC": {
+      "name": "Charles Dickens Museum",
+      "icon": "🖋️",
+      "blurb": "The house where Dickens wrote Oliver Twist.",
+      "at": [
+        51.524,
+        -0.116
+      ]
+    },
+    "GSQ": {
+      "name": "Granary Square fountains",
+      "icon": "⛲",
+      "blurb": "Dancing fountains by the canal.",
+      "at": [
+        51.535,
+        -0.125
+      ]
+    },
+    "SPX": {
+      "name": "St Pancras International",
+      "icon": "🚉",
+      "blurb": "A Victorian Gothic station, for fast trains to Kent.",
+      "at": [
+        51.531,
         -0.126
       ]
     },
@@ -227,6 +317,42 @@
         -0.1086
       ]
     },
+    "SBC": {
+      "name": "Southbank Centre book market",
+      "icon": "📚",
+      "blurb": "Second-hand books under Waterloo Bridge.",
+      "at": [
+        51.507,
+        -0.116
+      ]
+    },
+    "LKS": {
+      "name": "Leake Street graffiti tunnel",
+      "icon": "🎨",
+      "blurb": "A tunnel of legal graffiti.",
+      "at": [
+        51.502,
+        -0.115
+      ]
+    },
+    "GMU": {
+      "name": "Garden Museum",
+      "icon": "🌿",
+      "blurb": "A museum of gardens in a church.",
+      "at": [
+        51.494,
+        -0.12
+      ]
+    },
+    "WLO": {
+      "name": "Waterloo station",
+      "icon": "🚉",
+      "blurb": "Britain's busiest station, for the south-west.",
+      "at": [
+        51.503,
+        -0.113
+      ]
+    },
     "TOW": {
       "name": "Tower of London and the Crown Jewels",
       "icon": "👑",
@@ -270,6 +396,33 @@
       "at": [
         51.5128,
         -0.0834
+      ]
+    },
+    "BAR": {
+      "name": "Barbican conservatory",
+      "icon": "🌴",
+      "blurb": "A jungle in a concrete arts centre.",
+      "at": [
+        51.52,
+        -0.094
+      ]
+    },
+    "PPK": {
+      "name": "Postman's Park",
+      "icon": "🕊️",
+      "blurb": "Tiles for ordinary heroes.",
+      "at": [
+        51.517,
+        -0.098
+      ]
+    },
+    "SDE": {
+      "name": "St Dunstan in the East",
+      "icon": "🌳",
+      "blurb": "A garden in a bombed church.",
+      "at": [
+        51.51,
+        -0.083
       ]
     },
     "NHM": {
@@ -326,6 +479,33 @@
         -0.1632
       ]
     },
+    "SER": {
+      "name": "Serpentine Gallery",
+      "icon": "🏛️",
+      "blurb": "Contemporary art and a yearly pavilion.",
+      "at": [
+        51.505,
+        -0.175
+      ]
+    },
+    "RAH": {
+      "name": "Royal Albert Hall",
+      "icon": "🎵",
+      "blurb": "The Proms under a glass dome.",
+      "at": [
+        51.501,
+        -0.177
+      ]
+    },
+    "PAD": {
+      "name": "Paddington station",
+      "icon": "🚉",
+      "blurb": "Brunel's iron station, for trains to the west and Heathrow.",
+      "at": [
+        51.516,
+        -0.177
+      ]
+    },
     "CAM": {
       "name": "Camden Market",
       "icon": "🛍️",
@@ -371,6 +551,24 @@
         -0.1779
       ]
     },
+    "RCW": {
+      "name": "Regent's Canal walk",
+      "icon": "🛶",
+      "blurb": "Towpath from Little Venice to Camden.",
+      "at": [
+        51.537,
+        -0.152
+      ]
+    },
+    "KEA": {
+      "name": "Keats House",
+      "icon": "📜",
+      "blurb": "The poet's home on Hampstead Heath.",
+      "at": [
+        51.556,
+        -0.168
+      ]
+    },
     "SRT": {
       "name": "Shoreditch street art",
       "icon": "🎨",
@@ -396,6 +594,24 @@
       "at": [
         51.529,
         -0.07
+      ]
+    },
+    "SPI": {
+      "name": "Old Spitalfields Market",
+      "icon": "🧺",
+      "blurb": "A Victorian market hall of stalls.",
+      "at": [
+        51.519,
+        -0.075
+      ]
+    },
+    "DSH": {
+      "name": "Dennis Severs' House",
+      "icon": "🕯️",
+      "blurb": "A candlelit house frozen in time.",
+      "at": [
+        51.52,
+        -0.077
       ]
     },
     "GRE": {
@@ -434,6 +650,33 @@
         -0.3378
       ]
     },
+    "ROB": {
+      "name": "Royal Observatory",
+      "icon": "🔭",
+      "blurb": "Stand on the Prime Meridian.",
+      "at": [
+        51.477,
+        -0.001
+      ]
+    },
+    "GMK": {
+      "name": "Greenwich Market",
+      "icon": "🧆",
+      "blurb": "Food stalls and crafts.",
+      "at": [
+        51.481,
+        -0.009
+      ]
+    },
+    "PHA": {
+      "name": "Painted Hall",
+      "icon": "🎨",
+      "blurb": "Britain's Sistine Chapel.",
+      "at": [
+        51.483,
+        -0.006
+      ]
+    },
     "WIN": {
       "name": "Windsor Castle",
       "icon": "🏰",
@@ -452,6 +695,15 @@
         -1.8262
       ]
     },
+    "SCA": {
+      "name": "Salisbury Cathedral",
+      "icon": "⛪",
+      "blurb": "England's tallest spire and a Magna Carta.",
+      "at": [
+        51.065,
+        -1.797
+      ]
+    },
     "BAT": {
       "name": "Bath",
       "icon": "♨️",
@@ -459,6 +711,15 @@
       "at": [
         51.3811,
         -2.359
+      ]
+    },
+    "PUL": {
+      "name": "Pulteney Bridge",
+      "icon": "🌉",
+      "blurb": "A bridge lined with shops over the Avon weir.",
+      "at": [
+        51.383,
+        -2.357
       ]
     },
     "OXF": {
@@ -470,6 +731,15 @@
         -1.2577
       ]
     },
+    "OCM": {
+      "name": "Oxford Covered Market",
+      "icon": "🧺",
+      "blurb": "Butchers, bakers and cake shops since 1774.",
+      "at": [
+        51.752,
+        -1.257
+      ]
+    },
     "CAB": {
       "name": "Cambridge",
       "icon": "🛶",
@@ -477,6 +747,15 @@
       "at": [
         52.2053,
         0.1218
+      ]
+    },
+    "PCA": {
+      "name": "Punting on the Cam",
+      "icon": "🛶",
+      "blurb": "Past the college backs on a flat boat.",
+      "at": [
+        52.204,
+        0.115
       ]
     },
     "WBS": {
@@ -497,6 +776,51 @@
         -1.8433
       ]
     },
+    "BTN": {
+      "name": "Brighton",
+      "icon": "🎡",
+      "blurb": "The pier and the Royal Pavilion.",
+      "at": [
+        50.82,
+        -0.14
+      ]
+    },
+    "CAT2": {
+      "name": "Canterbury",
+      "icon": "⛪",
+      "blurb": "Chaucer's cathedral city.",
+      "at": [
+        51.28,
+        1.08
+      ]
+    },
+    "DOV": {
+      "name": "White Cliffs of Dover",
+      "icon": "🏳️",
+      "blurb": "Chalk cliffs over the Channel.",
+      "at": [
+        51.13,
+        1.33
+      ]
+    },
+    "YRK": {
+      "name": "York",
+      "icon": "🏰",
+      "blurb": "The Minster and the Shambles.",
+      "at": [
+        53.96,
+        -1.08
+      ]
+    },
+    "MIM": {
+      "name": "Moreton-in-Marsh",
+      "icon": "🏘️",
+      "blurb": "A honey-stone market town with a station.",
+      "at": [
+        51.99,
+        -1.701
+      ]
+    },
     "LHR": {
       "name": "Heathrow Airport",
       "icon": "✈️",
@@ -506,30 +830,156 @@
         -0.4543
       ]
     },
-    "$TUB": {
-      "name": "The Tube",
-      "icon": "🚇",
-      "blurb": "The Underground."
+    "BPP": {
+      "name": "Brighton Palace Pier",
+      "icon": "🎡",
+      "blurb": "Rides and doughnuts over the sea.",
+      "at": [
+        50.817,
+        -0.137
+      ]
     },
-    "$BUS": {
-      "name": "Red double-decker bus",
+    "CWG": {
+      "name": "Canterbury Westgate",
+      "icon": "🏰",
+      "blurb": "The medieval gatehouse into the old city.",
+      "at": [
+        51.282,
+        1.075
+      ]
+    },
+    "DCA": {
+      "name": "Dover Castle",
+      "icon": "🏰",
+      "blurb": "A great castle above the white cliffs.",
+      "at": [
+        51.129,
+        1.321
+      ]
+    },
+    "SHM": {
+      "name": "The Shambles, York",
+      "icon": "🏘️",
+      "blurb": "A crooked medieval street of overhanging houses.",
+      "at": [
+        53.959,
+        -1.08
+      ]
+    },
+    "$CEN": {
+      "name": "Central line",
+      "icon": "🚇",
+      "blurb": "The red line straight across the centre."
+    },
+    "$PIC": {
+      "name": "Piccadilly line",
+      "icon": "🚇",
+      "blurb": "From Heathrow through the West End."
+    },
+    "$JUB": {
+      "name": "Jubilee line",
+      "icon": "🚇",
+      "blurb": "Under the river to North Greenwich."
+    },
+    "$NOR": {
+      "name": "Northern line",
+      "icon": "🚇",
+      "blurb": "North to south through Camden."
+    },
+    "$DIS": {
+      "name": "District line",
+      "icon": "🚇",
+      "blurb": "Along the north bank from Kew."
+    },
+    "$DLR": {
+      "name": "Docklands Light Railway",
+      "icon": "🚈",
+      "blurb": "Driverless trains to Greenwich."
+    },
+    "$OVG": {
+      "name": "Overground",
+      "icon": "🚆",
+      "blurb": "Round the north from Shoreditch to Kew."
+    },
+    "$ELZ": {
+      "name": "Elizabeth line",
+      "icon": "🚇",
+      "blurb": "Across London from Heathrow."
+    },
+    "$B24": {
+      "name": "Bus 24",
       "icon": "🚌",
-      "blurb": "Red buses."
+      "blurb": "From Hampstead down to Victoria."
+    },
+    "$B15": {
+      "name": "Heritage bus 15",
+      "icon": "🚌",
+      "blurb": "A Routemaster along the Strand."
     },
     "$CLI": {
       "name": "Thames Clipper",
-      "icon": "🛥️",
-      "blurb": "River boats."
+      "icon": "⛴️",
+      "blurb": "River bus down to Greenwich."
     },
-    "$GWR": {
-      "name": "Great Western train from Paddington",
-      "icon": "🚆",
-      "blurb": "Trains west."
+    "$WPS": {
+      "name": "Boat up the Thames",
+      "icon": "⛴️",
+      "blurb": "From Westminster pier to Kew and Hampton Court."
     },
     "$EXP": {
       "name": "Heathrow Express",
+      "icon": "🚆",
+      "blurb": "Fifteen minutes to the airport."
+    },
+    "$SWR": {
+      "name": "Train to Windsor",
+      "icon": "🚆",
+      "blurb": "To the castle."
+    },
+    "$WAT": {
+      "name": "Train to Watford",
+      "icon": "🚆",
+      "blurb": "From Euston to the Harry Potter studio."
+    },
+    "$SAL": {
+      "name": "Train to Salisbury",
+      "icon": "🚆",
+      "blurb": "Then the bus to Stonehenge."
+    },
+    "$GWB": {
+      "name": "Train to Bath",
+      "icon": "🚆",
+      "blurb": "West on the Great Western."
+    },
+    "$GWO": {
+      "name": "Train to Oxford",
+      "icon": "🚆",
+      "blurb": "To Oxford and on into the Cotswolds."
+    },
+    "$CAM": {
+      "name": "Train to Cambridge",
+      "icon": "🚆",
+      "blurb": "From King's Cross."
+    },
+    "$BTR": {
+      "name": "Train to Brighton",
+      "icon": "🚆",
+      "blurb": "An hour to the seaside."
+    },
+    "$CNT": {
+      "name": "High-speed train to Canterbury",
       "icon": "🚄",
-      "blurb": "Airport express."
+      "blurb": "Fifty minutes into Kent."
+    },
+    "$DOV": {
+      "name": "High-speed train to Dover",
+      "icon": "🚄",
+      "blurb": "To the white cliffs."
+    },
+    "$YRK": {
+      "name": "Train to York",
+      "icon": "🚆",
+      "blurb": "Two hours up the east coast line."
     }
   }
 }

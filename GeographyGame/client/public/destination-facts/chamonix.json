@@ -92,6 +92,33 @@
         6.855
       ]
     },
+    "PRA2": {
+      "name": "Place Balmat market",
+      "icon": "🧀",
+      "blurb": "Saturday cheese and sausage.",
+      "at": [
+        45.923,
+        6.869
+      ]
+    },
+    "CIN": {
+      "name": "Cinema and climbing wall",
+      "icon": "🧗",
+      "blurb": "A rainy-day plan.",
+      "at": [
+        45.92,
+        6.87
+      ]
+    },
+    "BIO": {
+      "name": "Bois du Bouchet woods",
+      "icon": "🌲",
+      "blurb": "A flat forest walk by the Arve.",
+      "at": [
+        45.93,
+        6.87
+      ]
+    },
     "AIG": {
       "name": "Aiguille du Midi",
       "icon": "🚠",
@@ -218,6 +245,15 @@
         6.884
       ]
     },
+    "PLP": {
+      "name": "Planpraz",
+      "icon": "🪂",
+      "blurb": "The midway station's café terrace.",
+      "at": [
+        45.94,
+        6.86
+      ]
+    },
     "GRM": {
       "name": "Grands Montets",
       "icon": "⛷️",
@@ -260,6 +296,24 @@
       "blurb": "A peaceful village beyond the Col des Montets.",
       "at": [
         46.03,
+        6.93
+      ]
+    },
+    "LOG": {
+      "name": "Lognan",
+      "icon": "⛰️",
+      "blurb": "The midway lake below Grands Montets.",
+      "at": [
+        45.96,
+        6.95
+      ]
+    },
+    "ARV": {
+      "name": "Argentière village",
+      "icon": "🏘️",
+      "blurb": "A climbers' village up the valley.",
+      "at": [
+        45.98,
         6.93
       ]
     },
@@ -306,6 +360,15 @@
       "at": [
         45.858,
         6.815
+      ]
+    },
+    "BET": {
+      "name": "Bellevue cable car",
+      "icon": "🚡",
+      "blurb": "To the Tramway du Mont-Blanc.",
+      "at": [
+        45.89,
+        6.77
       ]
     },
     "SKI": {
@@ -407,6 +470,24 @@
         6.86
       ]
     },
+    "SNO": {
+      "name": "Snowshoeing",
+      "icon": "❄️",
+      "blurb": "Quiet woods on rackets.",
+      "at": [
+        45.93,
+        6.88
+      ]
+    },
+    "SLE": {
+      "name": "Sledging at Les Planards",
+      "icon": "🛷",
+      "blurb": "Toboggans near the town.",
+      "at": [
+        45.92,
+        6.88
+      ]
+    },
     "COU": {
       "name": "Courmayeur, Italy",
       "icon": "🍝",
@@ -479,30 +560,60 @@
         6.109
       ]
     },
-    "$MBE": {
-      "name": "Mont Blanc Express",
-      "icon": "🚆",
-      "blurb": "A mountain train from Saint-Gervais through Chamonix to Switzerland."
-    },
-    "$MOT": {
-      "name": "Montenvers rack railway",
-      "icon": "🚂",
-      "blurb": "A red rack railway to the Mer de Glace."
-    },
-    "$TMB": {
-      "name": "Mont Blanc Tramway",
-      "icon": "🚂",
-      "blurb": "France's highest railway, climbing to the Nid d'Aigle."
-    },
     "$BUS": {
       "name": "Chamonix bus",
       "icon": "🚌",
-      "blurb": "Free buses run up and down the valley."
+      "blurb": "Up and down the valley."
+    },
+    "$MBE": {
+      "name": "Mont-Blanc Express",
+      "icon": "🚆",
+      "blurb": "From Saint-Gervais to Martigny."
+    },
+    "$MOT": {
+      "name": "Montenvers train",
+      "icon": "🚂",
+      "blurb": "Rack railway to the glacier."
+    },
+    "$AIG": {
+      "name": "Aiguille du Midi cable car",
+      "icon": "🚡",
+      "blurb": "To 3,842 metres."
+    },
+    "$BRV": {
+      "name": "Brévent and Flégère lifts",
+      "icon": "🚡",
+      "blurb": "Up the balcony side."
+    },
+    "$GMO": {
+      "name": "Grands Montets lifts",
+      "icon": "🚡",
+      "blurb": "Up from Argentière."
+    },
+    "$TOU": {
+      "name": "Le Tour lifts",
+      "icon": "🚡",
+      "blurb": "Up to the Balme pastures."
+    },
+    "$TMB": {
+      "name": "Tramway du Mont-Blanc",
+      "icon": "🚞",
+      "blurb": "France's highest railway."
+    },
+    "$GUI": {
+      "name": "Mountain guide",
+      "icon": "🧗",
+      "blurb": "A day with a guide."
     },
     "$TUN": {
-      "name": "Mont Blanc Tunnel",
-      "icon": "🚇",
-      "blurb": "An 11-kilometer road tunnel beneath Mont Blanc to Italy."
+      "name": "Bus through the tunnel",
+      "icon": "🚌",
+      "blurb": "Under Mont Blanc to Italy."
+    },
+    "$SAT": {
+      "name": "Bus to Annecy",
+      "icon": "🚌",
+      "blurb": "Down to the lakes and Geneva."
     }
   }
 }

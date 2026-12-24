@@ -200,6 +200,15 @@
         -73.5772
       ]
     },
+    "CHI": {
+      "name": "Chinatown",
+      "icon": "🥟",
+      "blurb": "A small Chinatown by the convention centre.",
+      "at": [
+        45.508,
+        -73.56
+      ]
+    },
     "MRY": {
       "name": "Mount Royal lookout",
       "icon": "🌄",
@@ -308,6 +317,15 @@
         -73.613
       ]
     },
+    "WAL": {
+      "name": "Wilensky's lunch counter",
+      "icon": "🥪",
+      "blurb": "The Special since 1932.",
+      "at": [
+        45.522,
+        -73.597
+      ]
+    },
     "OLY": {
       "name": "Olympic Stadium tower",
       "icon": "🏟️",
@@ -389,6 +407,24 @@
         -73.58
       ]
     },
+    "VER": {
+      "name": "Verdun beach",
+      "icon": "🏖️",
+      "blurb": "A city beach on the river.",
+      "at": [
+        45.46,
+        -73.57
+      ]
+    },
+    "PSC": {
+      "name": "Parc des Rapides",
+      "icon": "🌊",
+      "blurb": "Herons and rapids on the St Lawrence.",
+      "at": [
+        45.42,
+        -73.62
+      ]
+    },
     "TRE": {
       "name": "Mont-Tremblant",
       "icon": "⛷️",
@@ -452,30 +488,110 @@
         -73.7408
       ]
     },
-    "$MET": {
-      "name": "Montreal Metro",
+    "KAM": {
+      "name": "Kamouraska and the lower St Lawrence",
+      "icon": "🌅",
+      "blurb": "Sunsets on the wide river.",
+      "at": [
+        47.57,
+        -69.87
+      ]
+    },
+    "TAD": {
+      "name": "Tadoussac whales",
+      "icon": "🐋",
+      "blurb": "Belugas where the Saguenay meets the St Lawrence.",
+      "at": [
+        48.14,
+        -69.72
+      ]
+    },
+    "CHA": {
+      "name": "Charlevoix",
+      "icon": "🏞️",
+      "blurb": "Rolling hills on the river's north shore.",
+      "at": [
+        47.6,
+        -70.3
+      ]
+    },
+    "LAU": {
+      "name": "Laurentians lakes",
+      "icon": "🛶",
+      "blurb": "Lakes and villages north of the city.",
+      "at": [
+        46,
+        -74.2
+      ]
+    },
+    "MAU": {
+      "name": "La Mauricie",
+      "icon": "🌲",
+      "blurb": "A national park of lakes and forest.",
+      "at": [
+        46.75,
+        -72.97
+      ]
+    },
+    "$GRN": {
+      "name": "Metro green line",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "East-west under downtown to the Olympic Park."
+    },
+    "$ORG": {
+      "name": "Metro orange line",
+      "icon": "🚇",
+      "blurb": "The U-shaped line round the mountain."
+    },
+    "$YEL": {
+      "name": "Metro yellow line",
+      "icon": "🚇",
+      "blurb": "Under the river to the islands."
     },
     "$BIX": {
       "name": "BIXI bike",
       "icon": "🚲",
-      "blurb": "Bike share."
+      "blurb": "The city's bikes."
     },
-    "$REM": {
-      "name": "REM light rail",
-      "icon": "🚈",
-      "blurb": "Light rail."
-    },
-    "$VIA": {
-      "name": "VIA Rail",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "$711": {
+      "name": "Bus 11 over the mountain",
+      "icon": "🚌",
+      "blurb": "Over Mount Royal."
     },
     "$FER": {
-      "name": "Navette fluviale",
+      "name": "Old Port shuttle boat",
       "icon": "⛴️",
-      "blurb": "River shuttle."
+      "blurb": "Across to Jean-Drapeau."
+    },
+    "$747": {
+      "name": "747 airport bus",
+      "icon": "🚌",
+      "blurb": "To Trudeau."
+    },
+    "$VIA": {
+      "name": "VIA to Quebec City",
+      "icon": "🚆",
+      "blurb": "Down the river."
+    },
+    "$VOT": {
+      "name": "VIA to Ottawa",
+      "icon": "🚆",
+      "blurb": "West to the capital."
+    },
+    "$OKA": {
+      "name": "Bus to Oka",
+      "icon": "🚌",
+      "blurb": "To the beach and the abbey."
+    },
+    "$LAB": {
+      "name": "Bus to the Laurentians",
+      "icon": "🚌",
+      "blurb": "North up the 117."
+    },
+    "$EAS": {
+      "name": "Bus to the Townships",
+      "icon": "🚌",
+      "blurb": "East to the orchards."
     }
   }
 }

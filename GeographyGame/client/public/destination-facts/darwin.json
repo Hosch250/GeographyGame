@@ -155,6 +155,105 @@
         130.877
       ]
     },
+    "BIC": {
+      "name": "Bicentennial Park",
+      "icon": "🌳",
+      "blurb": "Clifftop paths and war memorials.",
+      "at": [
+        -12.46,
+        130.84
+      ]
+    },
+    "SSM": {
+      "name": "Smith Street Mall",
+      "icon": "🛍️",
+      "blurb": "The city's shopping street.",
+      "at": [
+        -12.463,
+        130.842
+      ]
+    },
+    "CTE": {
+      "name": "Chinese temple",
+      "icon": "🏮",
+      "blurb": "A temple rebuilt after the cyclone.",
+      "at": [
+        -12.46,
+        130.84
+      ]
+    },
+    "DSC": {
+      "name": "Darwin Ski Club sunset",
+      "icon": "🌅",
+      "blurb": "Sunset drinks on the beach.",
+      "at": [
+        -12.44,
+        130.83
+      ]
+    },
+    "NIG": {
+      "name": "Nightcliff jetty",
+      "icon": "🎣",
+      "blurb": "Sunday markets and fishing.",
+      "at": [
+        -12.38,
+        130.85
+      ]
+    },
+    "CAS": {
+      "name": "Casuarina beach",
+      "icon": "🏖️",
+      "blurb": "A long sandy beach in the north.",
+      "at": [
+        -12.35,
+        130.87
+      ]
+    },
+    "FBG": {
+      "name": "Fannie Bay Gaol",
+      "icon": "⛓️",
+      "blurb": "An old prison museum.",
+      "at": [
+        -12.43,
+        130.84
+      ]
+    },
+    "RFD": {
+      "name": "Royal Flying Doctor centre",
+      "icon": "✈️",
+      "blurb": "The bombing of Darwin in virtual reality.",
+      "at": [
+        -12.467,
+        130.85
+      ]
+    },
+    "CBU": {
+      "name": "Crocodile burger",
+      "icon": "🍔",
+      "blurb": "Croc and buffalo on the menu.",
+      "at": [
+        -12.46,
+        130.84
+      ]
+    },
+    "LEA": {
+      "name": "Leanyer water park",
+      "icon": "💦",
+      "blurb": "Free water slides.",
+      "at": [
+        -12.37,
+        130.89
+      ]
+    },
+    "CDP": {
+      "name": "Charles Darwin National Park",
+      "icon": "🌳",
+      "blurb": "Bike trails and wartime bunkers.",
+      "at": [
+        -12.45,
+        130.87
+      ]
+    },
     "BER": {
       "name": "Berry Springs",
       "icon": "🏊",
@@ -209,6 +308,33 @@
         130.8
       ]
     },
+    "HOW": {
+      "name": "Howard Springs",
+      "icon": "🏊",
+      "blurb": "A forest swimming hole.",
+      "at": [
+        -12.48,
+        131.05
+      ]
+    },
+    "WOW": {
+      "name": "Window on the Wetlands",
+      "icon": "🦅",
+      "blurb": "A lookout over the floodplains.",
+      "at": [
+        -12.67,
+        131.46
+      ]
+    },
+    "COR": {
+      "name": "Corroboree billabong cruise",
+      "icon": "🐊",
+      "blurb": "Crocodiles and birds on a quiet billabong.",
+      "at": [
+        -12.8,
+        131.5
+      ]
+    },
     "LIT": {
       "name": "Litchfield National Park",
       "icon": "💦",
@@ -260,6 +386,24 @@
       "blurb": "Sandstone towers.",
       "at": [
         -13.25,
+        130.75
+      ]
+    },
+    "TOL": {
+      "name": "Tolmer Falls",
+      "icon": "💦",
+      "blurb": "Falls dropping from a sandstone plateau.",
+      "at": [
+        -13.2,
+        130.71
+      ]
+    },
+    "CSC": {
+      "name": "The Cascades",
+      "icon": "💦",
+      "blurb": "A walk to a series of pools.",
+      "at": [
+        -13.2,
         130.75
       ]
     },
@@ -353,6 +497,24 @@
         132.97
       ]
     },
+    "BOW": {
+      "name": "Bowali visitor centre",
+      "icon": "🛖",
+      "blurb": "Kakadu's stories and art.",
+      "at": [
+        -12.67,
+        132.83
+      ]
+    },
+    "MAM": {
+      "name": "Mamukala wetlands",
+      "icon": "🦆",
+      "blurb": "Magpie geese by the thousand.",
+      "at": [
+        -12.57,
+        132.65
+      ]
+    },
     "KAT": {
       "name": "Katherine Gorge",
       "icon": "🏞️",
@@ -425,6 +587,33 @@
         128.74
       ]
     },
+    "KHS": {
+      "name": "Katherine Hot Springs",
+      "icon": "♨️",
+      "blurb": "Warm pools on the river at the edge of town.",
+      "at": [
+        -14.474,
+        132.256
+      ]
+    },
+    "KNU": {
+      "name": "Kununurra",
+      "icon": "🏘️",
+      "blurb": "The town at the gate of the East Kimberley.",
+      "at": [
+        -15.778,
+        128.739
+      ]
+    },
+    "WUR": {
+      "name": "Wurrumiyanga art centre",
+      "icon": "🎨",
+      "blurb": "Tiwi carving and printmaking on Bathurst Island.",
+      "at": [
+        -11.556,
+        130.64
+      ]
+    },
     "$FER": {
       "name": "Ferry to the Tiwi Islands",
       "icon": "⛴️",
@@ -444,6 +633,16 @@
       "name": "Scenic flight",
       "icon": "🛩️",
       "blurb": "Sightseeing flights."
+    },
+    "$KTB": {
+      "name": "Bus to Katherine",
+      "icon": "🚌",
+      "blurb": "Down the Stuart Highway to the gorge."
+    },
+    "$COB": {
+      "name": "Charter flight to Cobourg",
+      "icon": "🛩️",
+      "blurb": "Out to the Garig Gunak Barlu park."
     }
   }
 }

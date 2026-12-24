@@ -119,6 +119,42 @@
         -105.9
       ]
     },
+    "SMC": {
+      "name": "San Miguel Chapel",
+      "icon": "⛪",
+      "blurb": "The oldest church in the United States.",
+      "at": [
+        35.684,
+        -105.937
+      ]
+    },
+    "NMH": {
+      "name": "New Mexico History Museum",
+      "icon": "🏛️",
+      "blurb": "Four centuries behind the Palace of the Governors.",
+      "at": [
+        35.688,
+        -105.939
+      ]
+    },
+    "KAK": {
+      "name": "Kakawa Chocolate House",
+      "icon": "🍫",
+      "blurb": "Historic drinking chocolates.",
+      "at": [
+        35.684,
+        -105.943
+      ]
+    },
+    "FMK": {
+      "name": "Santa Fe Farmers' Market",
+      "icon": "🌶️",
+      "blurb": "Chiles and squash at the Railyard.",
+      "at": [
+        35.684,
+        -105.948
+      ]
+    },
     "ABQ": {
       "name": "Albuquerque Sunport",
       "icon": "✈️",
@@ -182,6 +218,33 @@
         -106.62
       ]
     },
+    "BBT": {
+      "name": "Breaking Bad tour",
+      "icon": "🧪",
+      "blurb": "The show's filming locations around town.",
+      "at": [
+        35.08,
+        -106.65
+      ]
+    },
+    "BIO": {
+      "name": "ABQ BioPark",
+      "icon": "🐢",
+      "blurb": "Zoo, aquarium and botanic garden by the river.",
+      "at": [
+        35.094,
+        -106.68
+      ]
+    },
+    "NOB": {
+      "name": "Nob Hill",
+      "icon": "🛍️",
+      "blurb": "Route 66 shops and neon.",
+      "at": [
+        35.08,
+        -106.6
+      ]
+    },
     "TPB": {
       "name": "Taos Pueblo",
       "icon": "🏠",
@@ -236,6 +299,24 @@
         -105.454
       ]
     },
+    "MRM": {
+      "name": "Millicent Rogers Museum",
+      "icon": "🏺",
+      "blurb": "Turquoise jewellery and pueblo pottery.",
+      "at": [
+        36.44,
+        -105.6
+      ]
+    },
+    "HAR": {
+      "name": "Harwood Museum",
+      "icon": "🖼️",
+      "blurb": "The Taos art colony.",
+      "at": [
+        36.405,
+        -105.578
+      ]
+    },
     "CHM": {
       "name": "El Santuario de Chimayó",
       "icon": "🙏",
@@ -272,6 +353,15 @@
         -105.928
       ]
     },
+    "NAM": {
+      "name": "Nambé Falls",
+      "icon": "💧",
+      "blurb": "A waterfall on Nambé Pueblo land.",
+      "at": [
+        35.85,
+        -105.9
+      ]
+    },
     "BAN": {
       "name": "Bandelier",
       "icon": "🪜",
@@ -297,6 +387,24 @@
       "at": [
         35.858,
         -106.528
+      ]
+    },
+    "BSM": {
+      "name": "Bradbury Science Museum",
+      "icon": "⚛️",
+      "blurb": "The Manhattan Project story in Los Alamos.",
+      "at": [
+        35.88,
+        -106.3
+      ]
+    },
+    "TSK": {
+      "name": "Tsankawi trail",
+      "icon": "🪜",
+      "blurb": "Ladders and cliff dwellings off the main park.",
+      "at": [
+        35.86,
+        -106.22
       ]
     },
     "GHR": {
@@ -380,20 +488,78 @@
         -105.7
       ]
     },
+    "WSA": {
+      "name": "White Sands",
+      "icon": "🏜️",
+      "blurb": "Gypsum dunes to sled down.",
+      "at": [
+        32.78,
+        -106.17
+      ]
+    },
+    "BIS": {
+      "name": "Bisti Badlands",
+      "icon": "🪨",
+      "blurb": "Hoodoos and petrified wood in the desert.",
+      "at": [
+        36.26,
+        -108.25
+      ]
+    },
     "$RRX": {
-      "name": "Rail Runner Express",
+      "name": "Rail Runner",
       "icon": "🚆",
-      "blurb": "The train from Albuquerque up to Santa Fe."
+      "blurb": "The commuter train from Albuquerque to the Railyard."
     },
-    "$I25": {
-      "name": "Drive up I-25",
+    "$CHB": {
+      "name": "Blue bus to Chimayó",
+      "icon": "🚌",
+      "blurb": "North on the High Road villages."
+    },
+    "$TAB": {
+      "name": "Bus to Taos",
+      "icon": "🚌",
+      "blurb": "Up the Rio Grande canyon."
+    },
+    "$ATM": {
+      "name": "Bus to Los Alamos",
+      "icon": "🚌",
+      "blurb": "Up to the mesa town."
+    },
+    "$ENC": {
+      "name": "Drive the Enchanted Circle",
       "icon": "🚗",
-      "blurb": "The interstate over La Bajada hill."
+      "blurb": "Round Wheeler Peak from Taos."
     },
-    "$LRD": {
-      "name": "The Low Road to Taos",
-      "icon": "🏞️",
-      "blurb": "The highway along the Rio Grande canyon."
+    "$CHV": {
+      "name": "Drive up the Chama valley",
+      "icon": "🚗",
+      "blurb": "North-west to O'Keeffe country."
+    },
+    "$CHA": {
+      "name": "Drive to Chaco and the Bisti",
+      "icon": "🚗",
+      "blurb": "North-west across the San Juan Basin."
+    },
+    "$ACM": {
+      "name": "Drive west on I-40",
+      "icon": "🚗",
+      "blurb": "To the mesa-top pueblo."
+    },
+    "$WSA": {
+      "name": "Drive south to White Sands",
+      "icon": "🚗",
+      "blurb": "Down the Rio Grande valley."
+    },
+    "$JMZ": {
+      "name": "Jemez Mountain Trail",
+      "icon": "🚗",
+      "blurb": "Through red cliffs to the caldera."
+    },
+    "$KKT": {
+      "name": "Drive to Tent Rocks",
+      "icon": "🚗",
+      "blurb": "South-west to the cones."
     }
   }
 }

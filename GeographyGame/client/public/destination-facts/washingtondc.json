@@ -101,6 +101,24 @@
         -77.039
       ]
     },
+    "DCW": {
+      "name": "DC War Memorial",
+      "icon": "🏛️",
+      "blurb": "A domed bandstand for the city's WWI dead.",
+      "at": [
+        38.886,
+        -77.042
+      ]
+    },
+    "EIN": {
+      "name": "Albert Einstein Memorial",
+      "icon": "🧑‍🔬",
+      "blurb": "A giant bronze Einstein to sit on.",
+      "at": [
+        38.892,
+        -77.048
+      ]
+    },
     "AIR": {
       "name": "National Air and Space Museum",
       "icon": "🚀",
@@ -200,6 +218,24 @@
         -77.0231
       ]
     },
+    "FRE": {
+      "name": "Freer Gallery",
+      "icon": "🏺",
+      "blurb": "Asian art and Whistler's Peacock Room.",
+      "at": [
+        38.888,
+        -77.027
+      ]
+    },
+    "HAU": {
+      "name": "Enid Haupt Garden",
+      "icon": "🌷",
+      "blurb": "A parterre garden behind the Castle.",
+      "at": [
+        38.888,
+        -77.026
+      ]
+    },
     "CAP": {
       "name": "US Capitol tour",
       "icon": "🏛️",
@@ -252,6 +288,33 @@
       "at": [
         38.8973,
         -77.0063
+      ]
+    },
+    "BRW": {
+      "name": "Barracks Row",
+      "icon": "🍽️",
+      "blurb": "Restaurants along 8th Street SE.",
+      "at": [
+        38.881,
+        -76.995
+      ]
+    },
+    "CON": {
+      "name": "Congressional Cemetery",
+      "icon": "🪦",
+      "blurb": "Dog walkers and J. Edgar Hoover's grave.",
+      "at": [
+        38.881,
+        -76.978
+      ]
+    },
+    "UNM": {
+      "name": "Union Market",
+      "icon": "🥡",
+      "blurb": "A food hall in an old wholesale market.",
+      "at": [
+        38.908,
+        -76.997
       ]
     },
     "WHI": {
@@ -333,6 +396,33 @@
       "at": [
         38.899,
         -77.055
+      ]
+    },
+    "CHN": {
+      "name": "Chinatown Friendship Arch",
+      "icon": "🏮",
+      "blurb": "The ornate gate over H Street.",
+      "at": [
+        38.9,
+        -77.021
+      ]
+    },
+    "NMW": {
+      "name": "National Museum of Women in the Arts",
+      "icon": "🖼️",
+      "blurb": "Art by women from five centuries.",
+      "at": [
+        38.9,
+        -77.029
+      ]
+    },
+    "OPO": {
+      "name": "Old Post Office clock tower",
+      "icon": "🕰️",
+      "blurb": "A free view from the tower.",
+      "at": [
+        38.894,
+        -77.028
       ]
     },
     "GEO": {
@@ -434,6 +524,42 @@
         -76.965
       ]
     },
+    "ADM": {
+      "name": "Adams Morgan",
+      "icon": "🌮",
+      "blurb": "Late-night food and bars on 18th Street.",
+      "at": [
+        38.921,
+        -77.042
+      ]
+    },
+    "MER": {
+      "name": "Meridian Hill Park drum circle",
+      "icon": "🥁",
+      "blurb": "Sunday drumming in a cascade park.",
+      "at": [
+        38.921,
+        -77.036
+      ]
+    },
+    "BCB": {
+      "name": "Ben's Chili Bowl",
+      "icon": "🌭",
+      "blurb": "Half-smokes on U Street since 1958.",
+      "at": [
+        38.917,
+        -77.029
+      ]
+    },
+    "RCP": {
+      "name": "Rock Creek Park",
+      "icon": "🌲",
+      "blurb": "A wild valley through the city.",
+      "at": [
+        38.94,
+        -77.05
+      ]
+    },
     "ARL": {
       "name": "Arlington National Cemetery",
       "icon": "🪦",
@@ -488,6 +614,15 @@
         -77.444
       ]
     },
+    "TRI": {
+      "name": "Theodore Roosevelt Island",
+      "icon": "🌳",
+      "blurb": "A wooded island memorial in the Potomac.",
+      "at": [
+        38.897,
+        -77.064
+      ]
+    },
     "MTV": {
       "name": "Mount Vernon",
       "icon": "🏡",
@@ -506,6 +641,15 @@
         -76.4922
       ]
     },
+    "ACD": {
+      "name": "Annapolis City Dock",
+      "icon": "⛵",
+      "blurb": "Sailboats and crab houses at the foot of Main Street.",
+      "at": [
+        38.977,
+        -76.486
+      ]
+    },
     "BAL": {
       "name": "Baltimore Inner Harbor",
       "icon": "⚓",
@@ -513,6 +657,15 @@
       "at": [
         39.2858,
         -76.6131
+      ]
+    },
+    "FPT": {
+      "name": "Fells Point",
+      "icon": "⚓",
+      "blurb": "Cobbled streets and old sailors' bars.",
+      "at": [
+        39.283,
+        -76.592
       ]
     },
     "GTB": {
@@ -524,6 +677,15 @@
         -77.2311
       ]
     },
+    "GTS": {
+      "name": "Gettysburg town square",
+      "icon": "🏛️",
+      "blurb": "Where Lincoln stayed the night before his address.",
+      "at": [
+        39.831,
+        -77.231
+      ]
+    },
     "HAR": {
       "name": "Harpers Ferry",
       "icon": "🏘️",
@@ -533,6 +695,15 @@
         -77.7389
       ]
     },
+    "MDH": {
+      "name": "Maryland Heights trail",
+      "icon": "🥾",
+      "blurb": "A climb to the view over the river junction.",
+      "at": [
+        39.333,
+        -77.729
+      ]
+    },
     "SHE": {
       "name": "Shenandoah's Skyline Drive",
       "icon": "🛣️",
@@ -540,6 +711,42 @@
       "at": [
         38.53,
         -78.44
+      ]
+    },
+    "PHL": {
+      "name": "Philadelphia",
+      "icon": "🔔",
+      "blurb": "Independence Hall and the Liberty Bell.",
+      "at": [
+        39.95,
+        -75.15
+      ]
+    },
+    "CHO": {
+      "name": "Charlottesville and Monticello",
+      "icon": "🏛️",
+      "blurb": "Jefferson's hilltop home.",
+      "at": [
+        38.01,
+        -78.45
+      ]
+    },
+    "CHE": {
+      "name": "Chesapeake's Eastern Shore",
+      "icon": "🦀",
+      "blurb": "Crab shacks and sailboats in St Michaels.",
+      "at": [
+        38.78,
+        -76.22
+      ]
+    },
+    "LUR": {
+      "name": "Luray Caverns",
+      "icon": "🕳️",
+      "blurb": "Caves with a stalactite organ.",
+      "at": [
+        38.664,
+        -78.483
       ]
     },
     "GFP": {
@@ -560,30 +767,112 @@
         -77.0402
       ]
     },
-    "$MET": {
-      "name": "Metrorail",
+    "RTM": {
+      "name": "Reading Terminal Market",
+      "icon": "🥪",
+      "blurb": "Cheesesteaks and Amish pastries under one roof.",
+      "at": [
+        39.953,
+        -75.159
+      ]
+    },
+    "UVA": {
+      "name": "The Lawn at UVA",
+      "icon": "🏛️",
+      "blurb": "Jefferson's university village.",
+      "at": [
+        38.035,
+        -78.503
+      ]
+    },
+    "SMH": {
+      "name": "St. Michaels harbour",
+      "icon": "🦀",
+      "blurb": "A maritime village on the Eastern Shore.",
+      "at": [
+        38.785,
+        -76.224
+      ]
+    },
+    "$MTV": {
+      "name": "Mount Vernon Trail",
+      "icon": "🚴",
+      "blurb": "A riverside path south to Washington's home."
+    },
+    "$MRC": {
+      "name": "MARC Penn Line",
+      "icon": "🚆",
+      "blurb": "Commuter trains to Baltimore."
+    },
+    "$MRB": {
+      "name": "MARC Brunswick Line",
+      "icon": "🚆",
+      "blurb": "Up the Potomac to Harpers Ferry."
+    },
+    "$PHL": {
+      "name": "Amtrak to Philadelphia",
+      "icon": "🚆",
+      "blurb": "North to the Liberty Bell."
+    },
+    "$CHO": {
+      "name": "Bus to Charlottesville",
+      "icon": "🚌",
+      "blurb": "South to Monticello."
+    },
+    "$CHE": {
+      "name": "Drive to the Chesapeake shore",
+      "icon": "🚗",
+      "blurb": "Across the Bay Bridge to St Michaels."
+    },
+    "$RED": {
+      "name": "Metro Red Line",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "From Union Station up to the zoo."
+    },
+    "$BLU": {
+      "name": "Metro Blue Line",
+      "icon": "🚇",
+      "blurb": "Under the Mall and over to Arlington."
+    },
+    "$ORG": {
+      "name": "Metro Orange and Silver Lines",
+      "icon": "🚇",
+      "blurb": "East to west, out to the Udvar-Hazy Center."
+    },
+    "$GRN": {
+      "name": "Metro Green Line",
+      "icon": "🚇",
+      "blurb": "From U Street down to the Navy Yard."
     },
     "$CBS": {
-      "name": "Capital Bikeshare",
-      "icon": "🚲",
-      "blurb": "Bikeshare."
-    },
-    "$CIR": {
-      "name": "DC Circulator",
+      "name": "Circulator round the Mall",
       "icon": "🚌",
-      "blurb": "Circulator."
+      "blurb": "A loop past the monuments."
+    },
+    "$GTN": {
+      "name": "Circulator to Georgetown",
+      "icon": "🚌",
+      "blurb": "West to Georgetown."
     },
     "$WTX": {
-      "name": "Potomac water taxi",
-      "icon": "🚤",
-      "blurb": "Water taxi."
+      "name": "Water taxi",
+      "icon": "⛴️",
+      "blurb": "Down the Potomac."
     },
-    "$AMT": {
-      "name": "Amtrak from Union Station",
-      "icon": "🚆",
-      "blurb": "Amtrak."
+    "$ANB": {
+      "name": "Bus to Annapolis",
+      "icon": "🚌",
+      "blurb": "East to the Naval Academy."
+    },
+    "$GTB": {
+      "name": "Bus to Gettysburg",
+      "icon": "🚌",
+      "blurb": "North to the battlefield."
+    },
+    "$SKY": {
+      "name": "Car to the Skyline Drive",
+      "icon": "🚗",
+      "blurb": "West into the Blue Ridge."
     }
   }
 }

@@ -164,6 +164,51 @@
         -4.9815
       ]
     },
+    "CHR": {
+      "name": "Cherratine madrasa",
+      "icon": "📜",
+      "blurb": "A quiet madrasa of carved cedar.",
+      "at": [
+        34.063,
+        -4.973
+      ]
+    },
+    "BGU": {
+      "name": "Bab Guissa",
+      "icon": "🚪",
+      "blurb": "A northern gate and its bird market.",
+      "at": [
+        34.07,
+        -4.975
+      ]
+    },
+    "CLK": {
+      "name": "Café Clock",
+      "icon": "☕",
+      "blurb": "A camel burger and storytelling in a riad café.",
+      "at": [
+        34.062,
+        -4.98
+      ]
+    },
+    "BIS": {
+      "name": "Bissara breakfast",
+      "icon": "🥣",
+      "blurb": "Fava bean soup with olive oil and cumin.",
+      "at": [
+        34.064,
+        -4.978
+      ]
+    },
+    "PAS": {
+      "name": "Pastilla",
+      "icon": "🥧",
+      "blurb": "Pigeon pie with cinnamon and sugar.",
+      "at": [
+        34.064,
+        -4.978
+      ]
+    },
     "AND": {
       "name": "Andalusian Mosque",
       "icon": "🕌",
@@ -189,6 +234,24 @@
       "at": [
         34.058,
         -4.962
+      ]
+    },
+    "BFT": {
+      "name": "Bab Ftouh cemetery",
+      "icon": "🪦",
+      "blurb": "White tombs on the hillside.",
+      "at": [
+        34.056,
+        -4.966
+      ]
+    },
+    "RCF": {
+      "name": "Er-Rcif square",
+      "icon": "🧺",
+      "blurb": "A busy food market square.",
+      "at": [
+        34.06,
+        -4.97
       ]
     },
     "ROY": {
@@ -245,6 +308,15 @@
         -4.988
       ]
     },
+    "MEC": {
+      "name": "Old Mechouar",
+      "icon": "🏛️",
+      "blurb": "The parade ground between the palace gates.",
+      "at": [
+        34.063,
+        -4.99
+      ]
+    },
     "MER": {
       "name": "Merenid Tombs at sunset",
       "icon": "🌅",
@@ -270,6 +342,15 @@
       "at": [
         34.056,
         -4.975
+      ]
+    },
+    "ZAL": {
+      "name": "Jbel Zalagh hike",
+      "icon": "🥾",
+      "blurb": "A ridge walk high above the medina.",
+      "at": [
+        34.09,
+        -4.98
       ]
     },
     "VNV": {
@@ -315,6 +396,51 @@
       "at": [
         34.064,
         -4.977
+      ]
+    },
+    "CMV": {
+      "name": "Central market",
+      "icon": "🧺",
+      "blurb": "Olives and flowers in the French town.",
+      "at": [
+        34.04,
+        -5
+      ]
+    },
+    "SCC": {
+      "name": "Sacré-Cœur church",
+      "icon": "⛪",
+      "blurb": "A white church of the protectorate.",
+      "at": [
+        34.04,
+        -5
+      ]
+    },
+    "HAS": {
+      "name": "Avenue Hassan II fountains",
+      "icon": "⛲",
+      "blurb": "An evening stroll along the boulevard.",
+      "at": [
+        34.035,
+        -5
+      ]
+    },
+    "FST": {
+      "name": "Fès railway station",
+      "icon": "🚉",
+      "blurb": "The Moorish-style station in the new town.",
+      "at": [
+        34.046,
+        -4.992
+      ]
+    },
+    "CTS": {
+      "name": "CTM bus station",
+      "icon": "🚌",
+      "blurb": "Coaches north, south and into the Sahara.",
+      "at": [
+        34.049,
+        -4.997
       ]
     },
     "VOL": {
@@ -443,10 +569,104 @@
         -4.9779
       ]
     },
-    "$PTX": {
-      "name": "Petit taxi",
-      "icon": "🚕",
-      "blurb": "Red taxis."
+    "OEH": {
+      "name": "Outa el Hammam square",
+      "icon": "🏘️",
+      "blurb": "The blue town's square under the kasbah.",
+      "at": [
+        35.169,
+        -5.262
+      ]
+    },
+    "RAM": {
+      "name": "Ras el Ma spring",
+      "icon": "💧",
+      "blurb": "Women washing wool at the stream above the blue town.",
+      "at": [
+        35.17,
+        -5.258
+      ]
+    },
+    "LIO": {
+      "name": "Ifrane's stone lion",
+      "icon": "🦁",
+      "blurb": "The town square in the Swiss-style resort.",
+      "at": [
+        33.533,
+        -5.108
+      ]
+    },
+    "DAO": {
+      "name": "Dayet Aoua lake",
+      "icon": "🌊",
+      "blurb": "A lake in the oak woods near Ifrane.",
+      "at": [
+        33.648,
+        -5.022
+      ]
+    },
+    "SMH": {
+      "name": "Sefrou mellah",
+      "icon": "🏘️",
+      "blurb": "The old Jewish quarter by the river.",
+      "at": [
+        33.83,
+        -4.836
+      ]
+    },
+    "TZO": {
+      "name": "Taza old medina",
+      "icon": "🕌",
+      "blurb": "A walled town on the pass to the east.",
+      "at": [
+        34.218,
+        -4.01
+      ]
+    },
+    "FRI": {
+      "name": "Friouato cave",
+      "icon": "🕳️",
+      "blurb": "Five hundred steps down into the Middle Atlas.",
+      "at": [
+        34.105,
+        -4.083
+      ]
+    },
+    "RIS": {
+      "name": "Rissani market",
+      "icon": "🐪",
+      "blurb": "A Sunday souk of donkeys and dates on the way to the dunes.",
+      "at": [
+        31.282,
+        -4.264
+      ]
+    },
+    "KHL": {
+      "name": "Khamlia Gnawa village",
+      "icon": "🥁",
+      "blurb": "Gnawa drumming in a village by the dunes.",
+      "at": [
+        31.04,
+        -4
+      ]
+    },
+    "LHD": {
+      "name": "Lahdim square, Meknes",
+      "icon": "🏛️",
+      "blurb": "The great square under Bab Mansour.",
+      "at": [
+        33.895,
+        -5.565
+      ]
+    },
+    "MLT": {
+      "name": "Moulay Idriss terrace",
+      "icon": "☕",
+      "blurb": "Mint tea above the holy town's two hills.",
+      "at": [
+        34.056,
+        -5.522
+      ]
     },
     "$DON": {
       "name": "Donkey cart in the medina",
@@ -454,14 +674,49 @@
       "blurb": "Donkeys in the car-free medina."
     },
     "$ONC": {
-      "name": "ONCF train",
+      "name": "Train to Meknes",
       "icon": "🚆",
-      "blurb": "Trains."
+      "blurb": "Forty minutes west."
     },
     "$CTM": {
-      "name": "CTM bus",
+      "name": "Bus to Chefchaouen",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "North into the Rif."
+    },
+    "$IFB": {
+      "name": "Bus to Ifrane and Azrou",
+      "icon": "🚌",
+      "blurb": "Up into the cedar forests."
+    },
+    "$SFB": {
+      "name": "Grand taxi to Sefrou",
+      "icon": "🚕",
+      "blurb": "South-east to the cherry town."
+    },
+    "$TZB": {
+      "name": "Train to Taza",
+      "icon": "🚆",
+      "blurb": "East along the corridor."
+    },
+    "$MZB": {
+      "name": "Bus to Merzouga",
+      "icon": "🚌",
+      "blurb": "Overnight over the Atlas to the dunes."
+    },
+    "$VOT": {
+      "name": "Grand taxi to Volubilis",
+      "icon": "🚕",
+      "blurb": "From Meknes to the Roman city."
+    },
+    "$PTX": {
+      "name": "Petit taxi",
+      "icon": "🚕",
+      "blurb": "A red taxi between the medina gates and the new town."
+    },
+    "$SID": {
+      "name": "Bus to Sidi Harazem",
+      "icon": "🚌",
+      "blurb": "East to the spring."
     }
   }
 }

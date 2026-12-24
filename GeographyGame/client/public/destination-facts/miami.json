@@ -83,6 +83,33 @@
         -80.135
       ]
     },
+    "ESW": {
+      "name": "Española Way",
+      "icon": "💃",
+      "blurb": "A Mediterranean-style lane of cafés.",
+      "at": [
+        25.786,
+        -80.132
+      ]
+    },
+    "BSS": {
+      "name": "The Bass",
+      "icon": "🖼️",
+      "blurb": "Contemporary art in a deco building.",
+      "at": [
+        25.8,
+        -80.128
+      ]
+    },
+    "MBG": {
+      "name": "Miami Beach Botanical Garden",
+      "icon": "🌺",
+      "blurb": "A quiet garden behind Lincoln Road.",
+      "at": [
+        25.794,
+        -80.136
+      ]
+    },
     "BAY": {
       "name": "Bayside Marketplace",
       "icon": "⛵",
@@ -144,6 +171,15 @@
       "at": [
         25.7781,
         -80.17
+      ]
+    },
+    "HIS": {
+      "name": "HistoryMiami Museum",
+      "icon": "🏛️",
+      "blurb": "Seminoles, rafters and the boom years.",
+      "at": [
+        25.775,
+        -80.197
       ]
     },
     "CAL": {
@@ -209,6 +245,15 @@
         -80.2185
       ]
     },
+    "CIG": {
+      "name": "Cigars at El Titan de Bronze",
+      "icon": "🚬",
+      "blurb": "Hand-rolled cigars on Calle Ocho.",
+      "at": [
+        25.766,
+        -80.218
+      ]
+    },
     "WYW": {
       "name": "Wynwood Walls",
       "icon": "🎨",
@@ -243,6 +288,24 @@
       "at": [
         25.827,
         -80.192
+      ]
+    },
+    "RUB": {
+      "name": "Rubell Museum",
+      "icon": "🎨",
+      "blurb": "A collector's museum in Allapattah.",
+      "at": [
+        25.787,
+        -80.208
+      ]
+    },
+    "ICA": {
+      "name": "ICA Miami",
+      "icon": "🗿",
+      "blurb": "Free contemporary art in the Design District.",
+      "at": [
+        25.814,
+        -80.193
       ]
     },
     "VIZ": {
@@ -290,6 +353,33 @@
         -80.273
       ]
     },
+    "MIR": {
+      "name": "Miracle Mile",
+      "icon": "🛍️",
+      "blurb": "Coral Gables' main street.",
+      "at": [
+        25.75,
+        -80.26
+      ]
+    },
+    "BAR": {
+      "name": "The Barnacle",
+      "icon": "🏡",
+      "blurb": "A pioneer's house on Biscayne Bay.",
+      "at": [
+        25.726,
+        -80.243
+      ]
+    },
+    "LOW": {
+      "name": "Lowe Art Museum",
+      "icon": "🏺",
+      "blurb": "Art on the University of Miami campus.",
+      "at": [
+        25.719,
+        -80.279
+      ]
+    },
     "KBY": {
       "name": "Crandon Park beach",
       "icon": "🏖️",
@@ -315,6 +405,15 @@
       "at": [
         25.693,
         -80.163
+      ]
+    },
+    "VKB": {
+      "name": "Virginia Key Beach",
+      "icon": "🏖️",
+      "blurb": "A historic beach park on the barrier island.",
+      "at": [
+        25.736,
+        -80.153
       ]
     },
     "ZOO": {
@@ -360,6 +459,15 @@
       "at": [
         25.958,
         -80.2389
+      ]
+    },
+    "DEE": {
+      "name": "Deering Estate",
+      "icon": "🌴",
+      "blurb": "A bayfront estate of mangroves and fossils.",
+      "at": [
+        25.615,
+        -80.307
       ]
     },
     "EVG": {
@@ -434,25 +542,92 @@
         -80.0364
       ]
     },
-    "$MMV": {
-      "name": "Metromover",
-      "icon": "🚝",
-      "blurb": "A free driverless train looping round downtown and Brickell."
+    "DRY": {
+      "name": "Dry Tortugas",
+      "icon": "🏰",
+      "blurb": "A fort on a remote island past Key West.",
+      "at": [
+        24.628,
+        -82.873
+      ]
+    },
+    "NAP": {
+      "name": "Naples and the Ten Thousand Islands",
+      "icon": "🛶",
+      "blurb": "Mangrove islands on the Gulf coast.",
+      "at": [
+        25.95,
+        -81.6
+      ]
+    },
+    "BIM": {
+      "name": "Bimini",
+      "icon": "🛥️",
+      "blurb": "A Bahamas island a ferry ride away.",
+      "at": [
+        25.73,
+        -79.28
+      ]
     },
     "$WTX": {
       "name": "Water taxi",
       "icon": "🚤",
       "blurb": "Boats across Biscayne Bay between the beach and downtown."
     },
-    "$BRL": {
-      "name": "Brightline train",
-      "icon": "🚄",
-      "blurb": "Fast trains up the coast from downtown."
+    "$MRL": {
+      "name": "Metrorail",
+      "icon": "🚆",
+      "blurb": "From downtown through the Grove to the airport."
     },
-    "$OVH": {
-      "name": "The Overseas Highway",
-      "icon": "🌉",
-      "blurb": "The road that hops 42 bridges down the Keys."
+    "$B120": {
+      "name": "Beach MAX bus",
+      "icon": "🚌",
+      "blurb": "Across the MacArthur Causeway."
+    },
+    "$B8": {
+      "name": "Bus up Calle Ocho",
+      "icon": "🚌",
+      "blurb": "West along SW 8th Street."
+    },
+    "$WYT": {
+      "name": "Bus to Wynwood",
+      "icon": "🚌",
+      "blurb": "North up Biscayne Boulevard."
+    },
+    "$KBB": {
+      "name": "Bus to Key Biscayne",
+      "icon": "🚌",
+      "blurb": "Over the Rickenbacker Causeway."
+    },
+    "$BRL": {
+      "name": "Brightline",
+      "icon": "🚄",
+      "blurb": "North up the coast to Fort Lauderdale and West Palm."
+    },
+    "$BSW": {
+      "name": "South Dade Busway",
+      "icon": "🚌",
+      "blurb": "South from Dadeland towards Homestead."
+    },
+    "$KEY": {
+      "name": "Bus down the Keys",
+      "icon": "🚌",
+      "blurb": "Down the Overseas Highway."
+    },
+    "$TAM": {
+      "name": "Drive the Tamiami Trail",
+      "icon": "🚗",
+      "blurb": "West across the Everglades to the Gulf."
+    },
+    "$BIM": {
+      "name": "Ferry to Bimini",
+      "icon": "🛳️",
+      "blurb": "Across the Gulf Stream to the Bahamas."
+    },
+    "$DRT": {
+      "name": "Ferry to the Dry Tortugas",
+      "icon": "⛴️",
+      "blurb": "Booked from Miami, sailing from Key West."
     }
   }
 }

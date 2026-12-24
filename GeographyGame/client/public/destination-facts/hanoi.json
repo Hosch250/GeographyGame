@@ -101,6 +101,51 @@
         105.849
       ]
     },
+    "HMS": {
+      "name": "Hàng Mã paper street",
+      "icon": "🏮",
+      "blurb": "Lanterns and paper offerings.",
+      "at": [
+        21.036,
+        105.85
+      ]
+    },
+    "CHA": {
+      "name": "Chả cá Lã Vọng",
+      "icon": "🐟",
+      "blurb": "Turmeric fish with dill, cooked at the table.",
+      "at": [
+        21.035,
+        105.849
+      ]
+    },
+    "BMI": {
+      "name": "Bánh mì 25",
+      "icon": "🥖",
+      "blurb": "A favourite bánh mì stand.",
+      "at": [
+        21.034,
+        105.849
+      ]
+    },
+    "PHU": {
+      "name": "Phùng Hưng murals",
+      "icon": "🎨",
+      "blurb": "Murals under the old railway arches.",
+      "at": [
+        21.036,
+        105.846
+      ]
+    },
+    "TAH": {
+      "name": "Tạ Hiện beer street",
+      "icon": "🍺",
+      "blurb": "Plastic stools and cold beer at night.",
+      "at": [
+        21.035,
+        105.852
+      ]
+    },
     "HKL": {
       "name": "Hoàn Kiếm Lake at dawn",
       "icon": "🐢",
@@ -173,6 +218,33 @@
         105.853
       ]
     },
+    "KEM": {
+      "name": "Tràng Tiền ice cream",
+      "icon": "🍦",
+      "blurb": "The city's classic ice cream parlour.",
+      "at": [
+        21.025,
+        105.854
+      ]
+    },
+    "NMH": {
+      "name": "National Museum of History",
+      "icon": "🏛️",
+      "blurb": "Bronze drums in a French building.",
+      "at": [
+        21.025,
+        105.86
+      ]
+    },
+    "BKS": {
+      "name": "Hanoi Book Street",
+      "icon": "📚",
+      "blurb": "A lane of bookshops and cafés.",
+      "at": [
+        21.027,
+        105.85
+      ]
+    },
     "MAU": {
       "name": "Ho Chi Minh Mausoleum",
       "icon": "🏛️",
@@ -236,6 +308,51 @@
         105.837
       ]
     },
+    "FLG": {
+      "name": "Hanoi Flag Tower",
+      "icon": "🚩",
+      "blurb": "A citadel tower that survived the French.",
+      "at": [
+        21.032,
+        105.84
+      ]
+    },
+    "BOT": {
+      "name": "Botanical garden",
+      "icon": "🌳",
+      "blurb": "A shady park by the presidential palace.",
+      "at": [
+        21.04,
+        105.832
+      ]
+    },
+    "HUU": {
+      "name": "Hữu Tiệp lake",
+      "icon": "✈️",
+      "blurb": "A B-52 wreck in a small lake.",
+      "at": [
+        21.042,
+        105.83
+      ]
+    },
+    "LEN": {
+      "name": "Lenin Park",
+      "icon": "🌳",
+      "blurb": "Joggers, dancers and a lake.",
+      "at": [
+        21.02,
+        105.84
+      ]
+    },
+    "GHN": {
+      "name": "Hanoi railway station",
+      "icon": "🚉",
+      "blurb": "The French-built station on Lê Duẩn.",
+      "at": [
+        21.024,
+        105.841
+      ]
+    },
     "WLA": {
       "name": "West Lake by bike",
       "icon": "🚲",
@@ -279,6 +396,24 @@
       "at": [
         21.05,
         105.828
+      ]
+    },
+    "PTH": {
+      "name": "Phủ Tây Hồ temple",
+      "icon": "🛕",
+      "blurb": "A lakeside temple of the Mother Goddess.",
+      "at": [
+        21.06,
+        105.82
+      ]
+    },
+    "BTH": {
+      "name": "Bánh tôm Hồ Tây",
+      "icon": "🦐",
+      "blurb": "Crispy shrimp cakes by the lake.",
+      "at": [
+        21.048,
+        105.836
       ]
     },
     "ETH": {
@@ -344,6 +479,33 @@
         105.913
       ]
     },
+    "LOD": {
+      "name": "Lotte observation deck",
+      "icon": "🏙️",
+      "blurb": "A glass floor 65 storeys up.",
+      "at": [
+        21.03,
+        105.81
+      ]
+    },
+    "HNM": {
+      "name": "Hanoi Museum",
+      "icon": "🏛️",
+      "blurb": "An upside-down pyramid museum.",
+      "at": [
+        21.01,
+        105.79
+      ]
+    },
+    "MDI": {
+      "name": "Mỹ Đình bus station",
+      "icon": "🚌",
+      "blurb": "Buses west and north to the mountains.",
+      "at": [
+        21.028,
+        105.778
+      ]
+    },
     "HLB": {
       "name": "Hạ Long Bay overnight cruise",
       "icon": "🛳️",
@@ -360,6 +522,33 @@
       "at": [
         20.77,
         107.07
+      ]
+    },
+    "CBI": {
+      "name": "Cát Bà Island",
+      "icon": "🏝️",
+      "blurb": "A jungle island.",
+      "at": [
+        20.727,
+        107.048
+      ]
+    },
+    "BCH": {
+      "name": "Bãi Cháy harbour",
+      "icon": "⚓",
+      "blurb": "Where the Hạ Long junks board.",
+      "at": [
+        20.951,
+        107.047
+      ]
+    },
+    "CBT": {
+      "name": "Cát Bà town",
+      "icon": "🏘️",
+      "blurb": "A harbour town of seafood restaurants.",
+      "at": [
+        20.724,
+        107.048
       ]
     },
     "NIN": {
@@ -389,6 +578,15 @@
         105.94
       ]
     },
+    "HLC": {
+      "name": "Hoa Lư ancient capital",
+      "icon": "🏯",
+      "blurb": "Temples of the 10th-century kings among the karsts.",
+      "at": [
+        20.286,
+        105.906
+      ]
+    },
     "PFP": {
       "name": "Perfume Pagoda",
       "icon": "🛕",
@@ -396,6 +594,15 @@
       "at": [
         20.617,
         105.747
+      ]
+    },
+    "YEN": {
+      "name": "Yến stream boat dock",
+      "icon": "🛶",
+      "blurb": "Rowing boats up through the karst to the pagoda.",
+      "at": [
+        20.613,
+        105.746
       ]
     },
     "DUO": {
@@ -407,6 +614,15 @@
         105.47
       ]
     },
+    "MIA": {
+      "name": "Mía Pagoda",
+      "icon": "🛕",
+      "blurb": "A 17th-century village pagoda full of statues.",
+      "at": [
+        21.153,
+        105.469
+      ]
+    },
     "MCH": {
       "name": "Mai Châu valley",
       "icon": "🌾",
@@ -414,6 +630,24 @@
       "at": [
         20.66,
         105.08
+      ]
+    },
+    "LAC": {
+      "name": "Lác village homestay",
+      "icon": "🏠",
+      "blurb": "A stilt house among the rice fields.",
+      "at": [
+        20.663,
+        105.084
+      ]
+    },
+    "MCM": {
+      "name": "Mai Châu market",
+      "icon": "🧺",
+      "blurb": "Thai weaving and rice wine in the valley town.",
+      "at": [
+        20.656,
+        105.083
       ]
     },
     "SAP": {
@@ -425,13 +659,13 @@
         103.8438
       ]
     },
-    "CBI": {
-      "name": "Cát Bà Island",
-      "icon": "🏝️",
-      "blurb": "A jungle island.",
+    "SPM": {
+      "name": "Sa Pa market",
+      "icon": "🧺",
+      "blurb": "Hmong and Dao traders in the town square.",
       "at": [
-        20.727,
-        107.048
+        22.336,
+        103.843
       ]
     },
     "HAG": {
@@ -443,6 +677,15 @@
         104.9836
       ]
     },
+    "DVQ": {
+      "name": "Đồng Văn old quarter",
+      "icon": "🏘️",
+      "blurb": "Stone houses near the Chinese border.",
+      "at": [
+        23.278,
+        105.362
+      ]
+    },
     "HAN": {
       "name": "Nội Bài Airport",
       "icon": "✈️",
@@ -452,30 +695,80 @@
         105.8042
       ]
     },
+    "$MET": {
+      "name": "Metro line 2A",
+      "icon": "🚈",
+      "blurb": "The elevated line west."
+    },
+    "$BAT": {
+      "name": "Bus 47 to Bát Tràng",
+      "icon": "🚌",
+      "blurb": "Across the river to the pottery village."
+    },
+    "$AIR": {
+      "name": "Airport bus 86",
+      "icon": "🚌",
+      "blurb": "From Nội Bài to the Old Quarter."
+    },
     "$CYC": {
       "name": "Cyclo",
-      "icon": "🚲",
-      "blurb": "Pedal rickshaws."
-    },
-    "$GRB": {
-      "name": "Grab motorbike",
-      "icon": "🛵",
-      "blurb": "Motorbike taxis."
-    },
-    "$MET": {
-      "name": "Hanoi Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
-    },
-    "$SLP": {
-      "name": "Sleeper train to Sa Pa",
-      "icon": "🚂",
-      "blurb": "Night train."
+      "icon": "🛺",
+      "blurb": "A pedalled seat round the Old Quarter and the lake."
     },
     "$BUS": {
-      "name": "Limousine van to Hạ Long",
-      "icon": "🚐",
-      "blurb": "Minivans."
+      "name": "City bus to Ba Đình",
+      "icon": "🚌",
+      "blurb": "Past the mausoleum to West Lake."
+    },
+    "$BIK": {
+      "name": "Bike round West Lake",
+      "icon": "🚲",
+      "blurb": "Along the dykes and over Long Biên."
+    },
+    "$HLB": {
+      "name": "Bus to Hạ Long",
+      "icon": "🚌",
+      "blurb": "East to the bay."
+    },
+    "$HPT": {
+      "name": "Train and ferry to Cát Bà",
+      "icon": "⛴️",
+      "blurb": "Via Hải Phòng to the island."
+    },
+    "$PFP": {
+      "name": "Car to the Perfume Pagoda",
+      "icon": "🚗",
+      "blurb": "To the boat dock at Bến Đục."
+    },
+    "$DLB": {
+      "name": "Bus to Sơn Tây",
+      "icon": "🚌",
+      "blurb": "West to the ancient village."
+    },
+    "$SLP": {
+      "name": "Sleeper train to Lào Cai",
+      "icon": "🚆",
+      "blurb": "Overnight, then up to Sa Pa."
+    },
+    "$SPB": {
+      "name": "Bus to Sa Pa",
+      "icon": "🚌",
+      "blurb": "Up the expressway in six hours."
+    },
+    "$HGB": {
+      "name": "Bus to Hà Giang",
+      "icon": "🚌",
+      "blurb": "North to the loop."
+    },
+    "$NBT": {
+      "name": "Train to Ninh Bình",
+      "icon": "🚆",
+      "blurb": "South to the river karsts."
+    },
+    "$MCB": {
+      "name": "Bus to Mai Châu",
+      "icon": "🚌",
+      "blurb": "Over the pass to the valley."
     }
   }
 }

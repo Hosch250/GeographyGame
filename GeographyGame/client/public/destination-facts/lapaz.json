@@ -128,6 +128,132 @@
         -68.13
       ]
     },
+    "SPE": {
+      "name": "San Pedro square",
+      "icon": "🏛️",
+      "blurb": "The square beside the famous prison.",
+      "at": [
+        -16.505,
+        -68.135
+      ]
+    },
+    "MUS": {
+      "name": "Museo Nacional de Arte",
+      "icon": "🖼️",
+      "blurb": "Colonial art in a Baroque palace.",
+      "at": [
+        -16.496,
+        -68.134
+      ]
+    },
+    "TEA": {
+      "name": "Teatro Municipal",
+      "icon": "🎭",
+      "blurb": "A 19th-century theatre.",
+      "at": [
+        -16.497,
+        -68.133
+      ]
+    },
+    "PRA": {
+      "name": "El Prado",
+      "icon": "🚶",
+      "blurb": "The main boulevard of statues and cafés.",
+      "at": [
+        -16.501,
+        -68.133
+      ]
+    },
+    "API": {
+      "name": "Api breakfast at Mercado Camacho",
+      "icon": "🥤",
+      "blurb": "Hot purple corn drink and fritters.",
+      "at": [
+        -16.499,
+        -68.129
+      ]
+    },
+    "LIN": {
+      "name": "Calle Linares crafts",
+      "icon": "🧶",
+      "blurb": "Alpaca knits and silver.",
+      "at": [
+        -16.497,
+        -68.138
+      ]
+    },
+    "CEM": {
+      "name": "Cementerio General murals",
+      "icon": "🎨",
+      "blurb": "A cemetery of niches painted with murals.",
+      "at": [
+        -16.491,
+        -68.149
+      ]
+    },
+    "ABA": {
+      "name": "Plaza Abaroa cafés",
+      "icon": "☕",
+      "blurb": "Leafy Sopocachi square.",
+      "at": [
+        -16.51,
+        -68.125
+      ]
+    },
+    "MON": {
+      "name": "Montículo lookout",
+      "icon": "🌄",
+      "blurb": "A small park with views of Illimani.",
+      "at": [
+        -16.513,
+        -68.127
+      ]
+    },
+    "ANT": {
+      "name": "Anticuchos at night",
+      "icon": "🍢",
+      "blurb": "Grilled heart skewers from street grills.",
+      "at": [
+        -16.5,
+        -68.13
+      ]
+    },
+    "LAI": {
+      "name": "Laikakota lookout",
+      "icon": "🌄",
+      "blurb": "A hill park over the city bowl.",
+      "at": [
+        -16.502,
+        -68.122
+      ]
+    },
+    "COS": {
+      "name": "Museo Costumbrista",
+      "icon": "🏛️",
+      "blurb": "Dioramas of old La Paz.",
+      "at": [
+        -16.494,
+        -68.136
+      ]
+    },
+    "CMA": {
+      "name": "Mercado Camacho",
+      "icon": "🥤",
+      "blurb": "Fruit juice and sandwiches at the old market.",
+      "at": [
+        -16.499,
+        -68.131
+      ]
+    },
+    "PQC": {
+      "name": "Parque Urbano Central",
+      "icon": "🌳",
+      "blurb": "A ravine park below the Laikakota lookout.",
+      "at": [
+        -16.502,
+        -68.125
+      ]
+    },
     "ALT": {
       "name": "El Alto 16 de Julio market",
       "icon": "🧺",
@@ -171,6 +297,15 @@
       "at": [
         -16.489,
         -68.129
+      ]
+    },
+    "BRU": {
+      "name": "Yatiris of El Alto",
+      "icon": "🔮",
+      "blurb": "Fortune tellers and offerings on the canyon edge.",
+      "at": [
+        -16.5,
+        -68.16
       ]
     },
     "MOO": {
@@ -227,6 +362,33 @@
         -68.09
       ]
     },
+    "CAL": {
+      "name": "Calacoto restaurants",
+      "icon": "🍽️",
+      "blurb": "The low, warm south of the city.",
+      "at": [
+        -16.54,
+        -68.08
+      ]
+    },
+    "JBC": {
+      "name": "Cota Cota botanical garden",
+      "icon": "🌵",
+      "blurb": "Andean plants at the university.",
+      "at": [
+        -16.54,
+        -68.06
+      ]
+    },
+    "ACH": {
+      "name": "Achumani market",
+      "icon": "🧺",
+      "blurb": "A neighbourhood market in the southern valley.",
+      "at": [
+        -16.53,
+        -68.07
+      ]
+    },
     "CHA": {
       "name": "Chacaltaya",
       "icon": "🏔️",
@@ -272,6 +434,24 @@
         -67.8
       ]
     },
+    "MLL": {
+      "name": "Milluni lake",
+      "icon": "🏔️",
+      "blurb": "A red lake below Huayna Potosí.",
+      "at": [
+        -16.35,
+        -68.17
+      ]
+    },
+    "ZON": {
+      "name": "Zongo valley",
+      "icon": "🏞️",
+      "blurb": "Glaciers dropping into the cloud forest.",
+      "at": [
+        -16.27,
+        -68.12
+      ]
+    },
     "COP": {
       "name": "Copacabana",
       "icon": "⛪",
@@ -315,6 +495,51 @@
       "at": [
         -16.22,
         -68.85
+      ]
+    },
+    "BAS": {
+      "name": "Copacabana basilica",
+      "icon": "⛪",
+      "blurb": "Cars blessed with flowers and beer.",
+      "at": [
+        -16.166,
+        -69.086
+      ]
+    },
+    "CCV": {
+      "name": "Cerro Calvario sunset",
+      "icon": "🌅",
+      "blurb": "A climb past the stations of the cross.",
+      "at": [
+        -16.162,
+        -69.093
+      ]
+    },
+    "TRU": {
+      "name": "Trout lunch",
+      "icon": "🐟",
+      "blurb": "Lake trout grilled on the beach.",
+      "at": [
+        -16.166,
+        -69.09
+      ]
+    },
+    "CHU": {
+      "name": "Chúa fishing village",
+      "icon": "🎣",
+      "blurb": "Reed boats on the lake shore.",
+      "at": [
+        -16.18,
+        -68.75
+      ]
+    },
+    "CMK": {
+      "name": "Copacabana lakeside stalls",
+      "icon": "🐟",
+      "blurb": "Grilled trout on the beach.",
+      "at": [
+        -16.166,
+        -69.09
       ]
     },
     "TIW": {
@@ -407,25 +632,88 @@
         -68.1923
       ]
     },
-    "$CAB": {
-      "name": "Teleférico",
+    "CPZ": {
+      "name": "Coroico plaza",
+      "icon": "🌴",
+      "blurb": "A warm town square after the Death Road.",
+      "at": [
+        -16.19,
+        -67.72
+      ]
+    },
+    "ORM": {
+      "name": "Oruro mining museum",
+      "icon": "⛏️",
+      "blurb": "A tunnel under the Socavón church.",
+      "at": [
+        -17.97,
+        -67.11
+      ]
+    },
+    "$TRJ": {
+      "name": "Teleférico red line",
       "icon": "🚡",
-      "blurb": "Cable cars."
+      "blurb": "Up from the cemetery to El Alto."
     },
-    "$MIN": {
-      "name": "Minibus",
+    "$TAM": {
+      "name": "Teleférico yellow line",
+      "icon": "🚡",
+      "blurb": "Along the rim of the canyon."
+    },
+    "$TVE": {
+      "name": "Teleférico green line",
+      "icon": "🚡",
+      "blurb": "Down to the southern valleys."
+    },
+    "$TCE": {
+      "name": "Teleférico white and sky-blue lines",
+      "icon": "🚡",
+      "blurb": "Over the centre."
+    },
+    "$MIC": {
+      "name": "Micro to Valle de la Luna",
       "icon": "🚐",
-      "blurb": "Minibuses."
+      "blurb": "South past the moon valley."
     },
-    "$BUS": {
-      "name": "Overnight bus to Uyuni",
+    "$CHB": {
+      "name": "Bus up to Chacaltaya",
       "icon": "🚌",
-      "blurb": "Night buses."
+      "blurb": "Into the Cordillera Real."
+    },
+    "$COP": {
+      "name": "Bus to Copacabana",
+      "icon": "🚌",
+      "blurb": "Along the lake across the Tiquina strait."
+    },
+    "$BOA": {
+      "name": "Boat to Isla del Sol",
+      "icon": "⛵",
+      "blurb": "Out to the Inca islands."
+    },
+    "$TIW": {
+      "name": "Bus to Tiwanaku",
+      "icon": "🚌",
+      "blurb": "Across the altiplano."
+    },
+    "$YUN": {
+      "name": "Minibus to the Yungas",
+      "icon": "🚐",
+      "blurb": "Down the cloud forest road."
+    },
+    "$SOR": {
+      "name": "Bus to Sorata",
+      "icon": "🚌",
+      "blurb": "North under Illampu."
+    },
+    "$SUD": {
+      "name": "Bus south",
+      "icon": "🚌",
+      "blurb": "Down the altiplano to Oruro and Potosí."
     },
     "$FLT": {
-      "name": "Flight to Rurrenabaque",
+      "name": "Domestic flight",
       "icon": "✈️",
-      "blurb": "Flights."
+      "blurb": "From El Alto."
     }
   }
 }

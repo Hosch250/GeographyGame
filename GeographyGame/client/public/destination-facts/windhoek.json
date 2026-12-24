@@ -128,6 +128,78 @@
         17.4709
       ]
     },
+    "ZOO": {
+      "name": "Zoo Park",
+      "icon": "🌳",
+      "blurb": "A small park in the centre.",
+      "at": [
+        -22.57,
+        17.085
+      ]
+    },
+    "KAI": {
+      "name": "Kaiserkrone",
+      "icon": "🏛️",
+      "blurb": "Colonial buildings round a garden.",
+      "at": [
+        -22.57,
+        17.088
+      ]
+    },
+    "PAR": {
+      "name": "Parliament gardens",
+      "icon": "🌺",
+      "blurb": "Lawns below the Tintenpalast.",
+      "at": [
+        -22.567,
+        17.093
+      ]
+    },
+    "MEA": {
+      "name": "Meteorite fountain",
+      "icon": "☄️",
+      "blurb": "Gibeon meteorites on Post Street.",
+      "at": [
+        -22.57,
+        17.084
+      ]
+    },
+    "OLD": {
+      "name": "Old Breweries craft market",
+      "icon": "🍺",
+      "blurb": "Crafts in an old brewery.",
+      "at": [
+        -22.567,
+        17.08
+      ]
+    },
+    "AVI": {
+      "name": "Avis Dam walk",
+      "icon": "🚶",
+      "blurb": "Trails round a reservoir.",
+      "at": [
+        -22.57,
+        17.15
+      ]
+    },
+    "SBG": {
+      "name": "Sanderburg castle",
+      "icon": "🏰",
+      "blurb": "One of three hilltop castles.",
+      "at": [
+        -22.58,
+        17.09
+      ]
+    },
+    "KAP": {
+      "name": "Kapana grilled meat",
+      "icon": "🥩",
+      "blurb": "Street braai in Katutura.",
+      "at": [
+        -22.53,
+        17.05
+      ]
+    },
     "NAU": {
       "name": "Naankuse wildlife sanctuary",
       "icon": "🐆",
@@ -162,6 +234,24 @@
       "at": [
         -21.98,
         16.91
+      ]
+    },
+    "DUS": {
+      "name": "Düsternbrook guest farm",
+      "icon": "🐆",
+      "blurb": "Leopards on an old farm.",
+      "at": [
+        -22.3,
+        16.85
+      ]
+    },
+    "GRO": {
+      "name": "Gross Barmen hot springs",
+      "icon": "♨️",
+      "blurb": "A resort with warm pools.",
+      "at": [
+        -22.12,
+        16.74
       ]
     },
     "SOS": {
@@ -272,6 +362,24 @@
         16
       ]
     },
+    "REH": {
+      "name": "Rehoboth",
+      "icon": "🏘️",
+      "blurb": "The Baster community's town.",
+      "at": [
+        -23.32,
+        17.08
+      ]
+    },
+    "KEE": {
+      "name": "Keetmanshoop",
+      "icon": "🌵",
+      "blurb": "The south's main town.",
+      "at": [
+        -26.58,
+        18.13
+      ]
+    },
     "SWA": {
       "name": "Swakopmund",
       "icon": "🏘️",
@@ -360,6 +468,33 @@
       "at": [
         -22.62,
         14.8
+      ]
+    },
+    "JET": {
+      "name": "Swakopmund jetty",
+      "icon": "⚓",
+      "blurb": "A long pier into the Atlantic.",
+      "at": [
+        -22.68,
+        14.52
+      ]
+    },
+    "CRY": {
+      "name": "Kristall Galerie",
+      "icon": "💎",
+      "blurb": "The world's largest quartz cluster.",
+      "at": [
+        -22.68,
+        14.53
+      ]
+    },
+    "SWM": {
+      "name": "Swakopmund museum",
+      "icon": "🏛️",
+      "blurb": "Desert and colonial history.",
+      "at": [
+        -22.68,
+        14.52
       ]
     },
     "SPI": {
@@ -452,25 +587,64 @@
         21.5
       ]
     },
-    "$CAR": {
-      "name": "4x4 with a rooftop tent",
+    "OUT": {
+      "name": "Outjo bakery",
+      "icon": "🥐",
+      "blurb": "A stop on the way to Etosha.",
+      "at": [
+        -20.11,
+        16.15
+      ]
+    },
+    "$TAX": {
+      "name": "Shared taxi round town",
+      "icon": "🚕",
+      "blurb": "Windhoek's shared cabs."
+    },
+    "$OKB": {
+      "name": "Road north to Okahandja",
+      "icon": "🚌",
+      "blurb": "Up the B1."
+    },
+    "$INT": {
+      "name": "Intercape to the south",
+      "icon": "🚌",
+      "blurb": "Down the B1 and across to the coast."
+    },
+    "$SSH": {
+      "name": "Shuttle to Sossusvlei",
+      "icon": "🚐",
+      "blurb": "Over the Spreetshoogte Pass."
+    },
+    "$DES": {
+      "name": "Desert Express",
+      "icon": "🚂",
+      "blurb": "Overnight to the coast."
+    },
+    "$TWN": {
+      "name": "Swakopmund on foot",
+      "icon": "🚶",
+      "blurb": "Round the coast town."
+    },
+    "$WVB": {
+      "name": "Walvis Bay taxi",
+      "icon": "🚕",
+      "blurb": "South to the lagoon."
+    },
+    "$DAM": {
+      "name": "4WD through Damaraland",
       "icon": "🚙",
-      "blurb": "4x4."
+      "blurb": "Into the red rock country."
+    },
+    "$ETB": {
+      "name": "Road to Etosha",
+      "icon": "🚙",
+      "blurb": "North past the cheetahs."
     },
     "$FLT": {
       "name": "Bush flight",
       "icon": "🛩️",
-      "blurb": "Bush flight."
-    },
-    "$DES": {
-      "name": "Desert Express train",
-      "icon": "🚂",
-      "blurb": "Train."
-    },
-    "$SHU": {
-      "name": "Intercape coach",
-      "icon": "🚌",
-      "blurb": "Coach."
+      "blurb": "Light aircraft to the remote north."
     }
   }
 }

@@ -128,6 +128,42 @@
         144.9645
       ]
     },
+    "BLA": {
+      "name": "Block Arcade",
+      "icon": "🛍️",
+      "blurb": "A mosaic-floored Victorian arcade.",
+      "at": [
+        -37.816,
+        144.965
+      ]
+    },
+    "PAR": {
+      "name": "Parliament House",
+      "icon": "🏛️",
+      "blurb": "Free tours of the gilded chambers.",
+      "at": [
+        -37.811,
+        144.973
+      ]
+    },
+    "SPC": {
+      "name": "St Paul's Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral opposite Flinders Street.",
+      "at": [
+        -37.817,
+        144.968
+      ]
+    },
+    "DOC": {
+      "name": "Docklands",
+      "icon": "🏟️",
+      "blurb": "The waterfront and Marvel Stadium.",
+      "at": [
+        -37.816,
+        144.947
+      ]
+    },
     "NGV": {
       "name": "NGV International",
       "icon": "🖼️",
@@ -162,6 +198,15 @@
       "at": [
         -37.82,
         144.965
+      ]
+    },
+    "SMM": {
+      "name": "South Melbourne Market",
+      "icon": "🦪",
+      "blurb": "Dim sims and oysters since 1867.",
+      "at": [
+        -37.832,
+        144.956
       ]
     },
     "MCG": {
@@ -317,6 +362,60 @@
         144.979
       ]
     },
+    "ABB": {
+      "name": "Abbotsford Convent",
+      "icon": "🕍",
+      "blurb": "Arts and a garden café in an old convent.",
+      "at": [
+        -37.802,
+        145.004
+      ]
+    },
+    "SYD": {
+      "name": "Sydney Road",
+      "icon": "🧆",
+      "blurb": "Brunswick's long street of Middle Eastern bakeries.",
+      "at": [
+        -37.77,
+        144.962
+      ]
+    },
+    "CER": {
+      "name": "CERES",
+      "icon": "🌱",
+      "blurb": "An urban farm and community garden.",
+      "at": [
+        -37.765,
+        144.985
+      ]
+    },
+    "FOO": {
+      "name": "Footscray food",
+      "icon": "🍜",
+      "blurb": "Vietnamese and Ethiopian food in the west.",
+      "at": [
+        -37.8,
+        144.9
+      ]
+    },
+    "YVL": {
+      "name": "Yarraville Sun Theatre",
+      "icon": "🎬",
+      "blurb": "An art deco cinema village.",
+      "at": [
+        -37.815,
+        144.89
+      ]
+    },
+    "SCI": {
+      "name": "Scienceworks",
+      "icon": "🔬",
+      "blurb": "Science museum in an old pumping station.",
+      "at": [
+        -37.828,
+        144.891
+      ]
+    },
     "STK": {
       "name": "St Kilda pier penguins",
       "icon": "🐧",
@@ -360,6 +459,15 @@
       "at": [
         -37.864,
         144.903
+      ]
+    },
+    "ELW": {
+      "name": "Elwood beach",
+      "icon": "🏖️",
+      "blurb": "A quieter beach south of St Kilda.",
+      "at": [
+        -37.885,
+        144.982
       ]
     },
     "GOR": {
@@ -479,20 +587,28 @@
         144.841
       ]
     },
-    "$TRM": {
-      "name": "Free tram zone",
-      "icon": "🚋",
-      "blurb": "Free trams."
+    "DAY": {
+      "name": "Daylesford",
+      "icon": "♨️",
+      "blurb": "Spa town of mineral springs.",
+      "at": [
+        -37.341,
+        144.142
+      ]
+    },
+    "BEN": {
+      "name": "Bendigo",
+      "icon": "🏛️",
+      "blurb": "Gold-rush grandeur and a Chinese dragon museum.",
+      "at": [
+        -36.758,
+        144.28
+      ]
     },
     "$CCT": {
       "name": "City Circle tram",
       "icon": "🚋",
       "blurb": "Heritage tram."
-    },
-    "$VLN": {
-      "name": "V/Line train",
-      "icon": "🚆",
-      "blurb": "Regional trains."
     },
     "$FER": {
       "name": "Ferry to Williamstown",
@@ -503,6 +619,91 @@
       "name": "SkyBus",
       "icon": "🚌",
       "blurb": "Airport bus."
+    },
+    "$T96": {
+      "name": "Tram 96",
+      "icon": "🚋",
+      "blurb": "From East Brunswick through the city to St Kilda beach."
+    },
+    "$T86": {
+      "name": "Tram 86",
+      "icon": "🚋",
+      "blurb": "From Docklands up Smith Street."
+    },
+    "$T1": {
+      "name": "Tram 1",
+      "icon": "🚋",
+      "blurb": "From Carlton down Swanston Street to South Melbourne."
+    },
+    "$T19": {
+      "name": "Tram 19",
+      "icon": "🚋",
+      "blurb": "North up Sydney Road."
+    },
+    "$T78": {
+      "name": "Tram 78",
+      "icon": "🚋",
+      "blurb": "Along Chapel Street."
+    },
+    "$T70": {
+      "name": "Tram 70",
+      "icon": "🚋",
+      "blurb": "Out past the stadiums to Richmond."
+    },
+    "$STK": {
+      "name": "St Kilda Road trams",
+      "icon": "🚋",
+      "blurb": "Down the boulevard past the gardens."
+    },
+    "$SAN": {
+      "name": "Sandringham line",
+      "icon": "🚆",
+      "blurb": "South to the bathing boxes."
+    },
+    "$WIL": {
+      "name": "Williamstown line",
+      "icon": "🚆",
+      "blurb": "West through Footscray to the old port."
+    },
+    "$VBA": {
+      "name": "V/Line to Ballarat",
+      "icon": "🚆",
+      "blurb": "West to the goldfields and the Grampians."
+    },
+    "$VBN": {
+      "name": "V/Line to Bendigo",
+      "icon": "🚆",
+      "blurb": "North via Woodend for Hanging Rock and the spa towns."
+    },
+    "$VGE": {
+      "name": "V/Line to Geelong",
+      "icon": "🚆",
+      "blurb": "For the Great Ocean Road."
+    },
+    "$BEL": {
+      "name": "Belgrave line",
+      "icon": "🚆",
+      "blurb": "Into the Dandenongs and the steam train."
+    },
+    "$LIL": {
+      "name": "Lilydale line to the Yarra Valley",
+      "icon": "🚆",
+      "blurb": "East for the wineries and the sanctuary."
+    },
+    "$FRK": {
+      "name": "Frankston line to the peninsula",
+      "icon": "🚆",
+      "blurb": "South down the bay."
+    },
+    "$PHI": {
+      "name": "Coach to Phillip Island",
+      "icon": "🚌",
+      "blurb": "For the penguin parade."
+    },
+    "$WPC": {
+      "name": "Coach to Wilsons Prom",
+      "icon": "🚌",
+      "blurb": "South-east to the wild headland."
     }
   }
 }

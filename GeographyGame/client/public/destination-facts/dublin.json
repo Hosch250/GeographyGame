@@ -308,6 +308,15 @@
         -6.2512
       ]
     },
+    "CNY": {
+      "name": "Connolly station",
+      "icon": "🚉",
+      "blurb": "The station for trains north to Belfast.",
+      "at": [
+        53.353,
+        -6.246
+      ]
+    },
     "PHX": {
       "name": "Phoenix Park deer",
       "icon": "🦌",
@@ -497,25 +506,187 @@
         -6.2701
       ]
     },
-    "$DRT": {
-      "name": "DART coastal train",
-      "icon": "🚆",
-      "blurb": "A coastal train."
+    "CON": {
+      "name": "Connemara",
+      "icon": "🐎",
+      "blurb": "Bogs, ponies and mountains in the west.",
+      "at": [
+        53.5,
+        -9.75
+      ]
     },
-    "$LUA": {
-      "name": "Luas tram",
+    "GAL": {
+      "name": "Galway",
+      "icon": "🎻",
+      "blurb": "Music in the pubs of the City of the Tribes.",
+      "at": [
+        53.27,
+        -9.05
+      ]
+    },
+    "ROC": {
+      "name": "Rock of Cashel",
+      "icon": "🏰",
+      "blurb": "The seat of Munster's kings.",
+      "at": [
+        52.52,
+        -7.89
+      ]
+    },
+    "WAT": {
+      "name": "Waterford and the Greenway",
+      "icon": "🚲",
+      "blurb": "Crystal, Vikings and a rail-trail.",
+      "at": [
+        52.26,
+        -7.11
+      ]
+    },
+    "DRG": {
+      "name": "Drogheda",
+      "icon": "🏘️",
+      "blurb": "A Boyne river town near the passage tombs.",
+      "at": [
+        53.718,
+        -6.348
+      ]
+    },
+    "SGM": {
+      "name": "St George's Market, Belfast",
+      "icon": "🧺",
+      "blurb": "A Victorian market hall of food and crafts.",
+      "at": [
+        54.597,
+        -5.922
+      ]
+    },
+    "BSH": {
+      "name": "Old Bushmills Distillery",
+      "icon": "🥃",
+      "blurb": "Whiskey made near the causeway since 1608.",
+      "at": [
+        55.203,
+        -6.517
+      ]
+    },
+    "KMM": {
+      "name": "Kilkenny's Medieval Mile",
+      "icon": "🏰",
+      "blurb": "Lanes from the castle to St Canice's.",
+      "at": [
+        52.652,
+        -7.253
+      ]
+    },
+    "CAH": {
+      "name": "Cahir Castle",
+      "icon": "🏰",
+      "blurb": "A river-island castle near the Rock of Cashel.",
+      "at": [
+        52.375,
+        -7.926
+      ]
+    },
+    "WCR": {
+      "name": "House of Waterford Crystal",
+      "icon": "💎",
+      "blurb": "Glass blowers and cutters at work.",
+      "at": [
+        52.259,
+        -7.108
+      ]
+    },
+    "EYS": {
+      "name": "Eyre Square, Galway",
+      "icon": "🎻",
+      "blurb": "Buskers and pubs off the city square.",
+      "at": [
+        53.274,
+        -9.049
+      ]
+    },
+    "DOO": {
+      "name": "Doolin",
+      "icon": "🎶",
+      "blurb": "A trad-music village near the cliffs.",
+      "at": [
+        53.017,
+        -9.378
+      ]
+    },
+    "ENK": {
+      "name": "Enniskerry",
+      "icon": "🏘️",
+      "blurb": "A village at the gates of Powerscourt.",
+      "at": [
+        53.193,
+        -6.17
+      ]
+    },
+    "$DRN": {
+      "name": "DART north",
+      "icon": "🚆",
+      "blurb": "Up the bay to Howth and Malahide."
+    },
+    "$DRS": {
+      "name": "DART south",
+      "icon": "🚆",
+      "blurb": "Along the coast to Dalkey."
+    },
+    "$LUG": {
+      "name": "Luas green line",
       "icon": "🚋",
-      "blurb": "Trams."
+      "blurb": "Down to St Stephen's Green."
     },
-    "$BUS": {
-      "name": "Dublin Bus",
+    "$LUR": {
+      "name": "Luas red line",
+      "icon": "🚋",
+      "blurb": "West along the Liffey."
+    },
+    "$DBK": {
+      "name": "Dublin Bikes",
+      "icon": "🚲",
+      "blurb": "The city's bike share."
+    },
+    "$B13": {
+      "name": "Bus to Glasnevin",
       "icon": "🚌",
-      "blurb": "Double-decker buses."
+      "blurb": "North to the cemetery."
     },
-    "$IRL": {
-      "name": "Irish Rail from Heuston",
+    "$AIR": {
+      "name": "Airlink bus",
+      "icon": "🚌",
+      "blurb": "From the airport into town."
+    },
+    "$GLB": {
+      "name": "St Kevin's bus to Glendalough",
+      "icon": "🚌",
+      "blurb": "Into the Wicklow Mountains."
+    },
+    "$IRK": {
+      "name": "Train south from Heuston",
       "icon": "🚆",
-      "blurb": "Trains across Ireland."
+      "blurb": "Down to Kilkenny and Munster."
+    },
+    "$IRG": {
+      "name": "Train west to Galway",
+      "icon": "🚆",
+      "blurb": "Across the midlands to the Atlantic."
+    },
+    "$ENT": {
+      "name": "Enterprise train",
+      "icon": "🚆",
+      "blurb": "Two hours north to Belfast."
+    },
+    "$CWB": {
+      "name": "Bus to the Causeway",
+      "icon": "🚌",
+      "blurb": "Up the Antrim coast."
+    },
+    "$BNB": {
+      "name": "Bus to Newgrange",
+      "icon": "🚌",
+      "blurb": "North to the Boyne valley."
     }
   }
 }

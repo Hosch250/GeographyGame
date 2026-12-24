@@ -182,6 +182,15 @@
         126.987
       ]
     },
+    "SEL": {
+      "name": "Seoullo 7017",
+      "icon": "🌿",
+      "blurb": "An old overpass turned into a garden.",
+      "at": [
+        37.556,
+        126.97
+      ]
+    },
     "HON": {
       "name": "Hongdae buskers",
       "icon": "🎸",
@@ -225,6 +234,15 @@
       "at": [
         37.557,
         126.925
+      ]
+    },
+    "SEN": {
+      "name": "Seonyudo Park",
+      "icon": "🌳",
+      "blurb": "A water plant turned into a park.",
+      "at": [
+        37.543,
+        126.9
       ]
     },
     "ITA": {
@@ -479,30 +497,106 @@
         126.4407
       ]
     },
-    "$SUB": {
-      "name": "Seoul Metro",
+    "JEO": {
+      "name": "Jeonju hanok village",
+      "icon": "🍲",
+      "blurb": "Bibimbap in Korea's old town.",
+      "at": [
+        35.815,
+        127.153
+      ]
+    },
+    "GYJ": {
+      "name": "Gyeongju",
+      "icon": "🏯",
+      "blurb": "The tombs and temples of Silla.",
+      "at": [
+        35.84,
+        129.21
+      ]
+    },
+    "SOR": {
+      "name": "Seoraksan",
+      "icon": "⛰️",
+      "blurb": "Granite peaks above the east sea.",
+      "at": [
+        38.12,
+        128.47
+      ]
+    },
+    "GAN2": {
+      "name": "Gangneung",
+      "icon": "🏖️",
+      "blurb": "Beaches and coffee street on the coast.",
+      "at": [
+        37.75,
+        128.9
+      ]
+    },
+    "$L3": {
+      "name": "Subway line 3",
       "icon": "🚇",
-      "blurb": "Subway."
+      "blurb": "From Gyeongbokgung under the river to Gangnam."
+    },
+    "$L2": {
+      "name": "Subway line 2",
+      "icon": "🚇",
+      "blurb": "The green circle line."
+    },
+    "$L4": {
+      "name": "Subway line 4",
+      "icon": "🚇",
+      "blurb": "Through Myeongdong to Yongsan."
+    },
+    "$L6": {
+      "name": "Subway line 6",
+      "icon": "🚇",
+      "blurb": "Hongdae to Itaewon."
     },
     "$CAB": {
       "name": "Namsan cable car",
       "icon": "🚡",
-      "blurb": "Cable car."
-    },
-    "$KTX": {
-      "name": "KTX from Seoul Station",
-      "icon": "🚄",
-      "blurb": "High-speed train."
-    },
-    "$ARX": {
-      "name": "AREX airport railroad",
-      "icon": "🚆",
-      "blurb": "Airport train."
+      "blurb": "Up to N Seoul Tower."
     },
     "$BIK": {
-      "name": "Ttareungyi bike",
+      "name": "Ttareungyi bike along the Han",
       "icon": "🚲",
-      "blurb": "Bike."
+      "blurb": "The green bikes on the river path."
+    },
+    "$BUB": {
+      "name": "Bus to Bukhansan",
+      "icon": "🚌",
+      "blurb": "North to the granite peaks."
+    },
+    "$ARX": {
+      "name": "AREX airport railway",
+      "icon": "🚆",
+      "blurb": "To Incheon and its Chinatown."
+    },
+    "$SUW": {
+      "name": "Line 1 to Suwon",
+      "icon": "🚇",
+      "blurb": "South to the fortress."
+    },
+    "$ITX": {
+      "name": "ITX train to Nami",
+      "icon": "🚆",
+      "blurb": "Up the river to Gapyeong."
+    },
+    "$DMZ": {
+      "name": "DMZ tour bus",
+      "icon": "🚌",
+      "blurb": "North to the border."
+    },
+    "$KTX": {
+      "name": "KTX high-speed rail",
+      "icon": "🚄",
+      "blurb": "South to Jeonju and Gyeongju."
+    },
+    "$KTE": {
+      "name": "KTX to Gangneung",
+      "icon": "🚄",
+      "blurb": "East over the mountains."
     }
   }
 }

@@ -28,10 +28,10 @@ public class DestinationGameTests
     [Fact]
     public void SlotsFollowTheTemplate()
     {
-        // Tokyo template A: 8 days, full on days 3 and 7 (0-based 2 and 6)
-        Assert.Equal([2, 6], Tokyo.Templates[0]);
+        // Tokyo template A: 8 days, full on day 5 (0-based 4)
+        Assert.Equal([4], Tokyo.Templates[0]);
         Assert.Equal(
-            [DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Full, DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Full, DaySlot.Am, DaySlot.Pm],
+            [DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Full, DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm, DaySlot.Am, DaySlot.Pm],
             Tokyo.SlotsFor(0));
     }
 
@@ -128,7 +128,7 @@ public class DestinationGameTests
     [Fact]
     public void ADrawSetsAsideTilesThatFitNoEmptySlotAndALaterDrawThatFitsTakesThemFirst()
     {
-        // both players use template A, with two full days
+        // both players use template A, with one full day
         var pool = Tokyo.NewDeck();
         Tile Take(Func<Tile, bool> match)
         {
@@ -138,8 +138,8 @@ public class DestinationGameTests
         }
 
         bool Half(Tile t) => !Tokyo.IsFullDay(t);
-        var (f0, h0, f1, h1, f2, h2) = (Take(Tokyo.IsFullDay), Take(Half), Take(Tokyo.IsFullDay), Take(Half), Take(Tokyo.IsFullDay), Take(Half));
-        var driver = new GameDriver(2, [f0, h0, f1, h1, f2, h2, .. pool], TileSet.Tokyo);
+        var (f0, h0, f1, h1) = (Take(Tokyo.IsFullDay), Take(Half), Take(Tokyo.IsFullDay), Take(Half));
+        var driver = new GameDriver(2, [f0, h0, f1, h1, .. pool], TileSet.Tokyo);
         driver.Start();
 
         void DrawAndPlace()
@@ -148,21 +148,19 @@ public class DestinationGameTests
             driver.ActAsCurrent(GameEventType.PlayTile, new PlayTileEvent(driver.FirstEmptySlotForHand()));
         }
 
-        // player 0 fills both full days with f0 and f1; player 1 places h0 and h1
-        for (var i = 0; i < 4; i++)
-        {
-            DrawAndPlace();
-        }
+        // player 0 fills their full day with f0; player 1 places h0
+        DrawAndPlace();
+        DrawAndPlace();
 
-        // f2 fits none of player 0's empty slots, so it is set aside and they get h2
+        // f1 fits none of player 0's empty slots, so it is set aside and they get h1
         driver.ActAsCurrent(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
-        Assert.Equal(h2, driver.Game.CurrentPlayer.TileInHand);
-        Assert.Equal([f2], driver.Game.SetAside);
+        Assert.Equal(h1, driver.Game.CurrentPlayer.TileInHand);
+        Assert.Equal([f1], driver.Game.SetAside);
         driver.ActAsCurrent(GameEventType.PlayTile, new PlayTileEvent(driver.FirstEmptySlotForHand()));
 
-        // player 1 still has a full day open, so their draw takes f2
+        // player 1 still has their full day open, so their draw takes f1
         driver.ActAsCurrent(GameEventType.DrawTile, new DrawTileEvent(DrawFromEnum.Deck));
-        Assert.Equal(f2, driver.Game.CurrentPlayer.TileInHand);
+        Assert.Equal(f1, driver.Game.CurrentPlayer.TileInHand);
         Assert.Empty(driver.Game.SetAside);
     }
 

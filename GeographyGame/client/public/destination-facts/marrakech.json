@@ -47,6 +47,24 @@
         -7.9888
       ]
     },
+    "SNL": {
+      "name": "Snail soup stall",
+      "icon": "🐌",
+      "blurb": "Spiced broth by the bowl on the square.",
+      "at": [
+        31.626,
+        -7.989
+      ]
+    },
+    "STY": {
+      "name": "Storytellers' circle",
+      "icon": "🗣️",
+      "blurb": "Halqa storytelling at dusk.",
+      "at": [
+        31.626,
+        -7.99
+      ]
+    },
     "SOU": {
       "name": "The souks",
       "icon": "🛍️",
@@ -110,6 +128,24 @@
         -7.9905
       ]
     },
+    "SEM": {
+      "name": "Souk Semmarine",
+      "icon": "🧵",
+      "blurb": "The main covered souk street.",
+      "at": [
+        31.629,
+        -7.988
+      ]
+    },
+    "LNT": {
+      "name": "Lantern souk",
+      "icon": "🏮",
+      "blurb": "Pierced brass lamps by the hundred.",
+      "at": [
+        31.63,
+        -7.987
+      ]
+    },
     "BEN": {
       "name": "Ben Youssef Madrasa",
       "icon": "🕌",
@@ -164,6 +200,24 @@
         -7.992
       ]
     },
+    "MMS": {
+      "name": "Mouassine Museum",
+      "icon": "🎶",
+      "blurb": "A painted merchant's house and music room.",
+      "at": [
+        31.631,
+        -7.99
+      ]
+    },
+    "DBJ": {
+      "name": "Dar Bellarj",
+      "icon": "🕊️",
+      "blurb": "A former stork hospital turned arts centre.",
+      "at": [
+        31.633,
+        -7.986
+      ]
+    },
     "BAH": {
       "name": "Bahia Palace",
       "icon": "🏰",
@@ -216,6 +270,15 @@
       "at": [
         31.618,
         -7.99
+      ]
+    },
+    "TSK": {
+      "name": "Tiskiwin Museum",
+      "icon": "🐪",
+      "blurb": "Crafts from the trans-Saharan caravan routes.",
+      "at": [
+        31.622,
+        -7.985
       ]
     },
     "HAM": {
@@ -317,6 +380,24 @@
         -7.998
       ]
     },
+    "GCP": {
+      "name": "Grand Café de la Poste",
+      "icon": "☕",
+      "blurb": "A 1925 colonial café.",
+      "at": [
+        31.634,
+        -8.01
+      ]
+    },
+    "MCE": {
+      "name": "Gueliz central market",
+      "icon": "🌸",
+      "blurb": "Flowers, olives and spices.",
+      "at": [
+        31.636,
+        -8.012
+      ]
+    },
     "PAL": {
       "name": "Palmeraie camel ride",
       "icon": "🐪",
@@ -351,6 +432,15 @@
       "at": [
         31.75,
         -7.95
+      ]
+    },
+    "POO": {
+      "name": "Pool day at a palm resort",
+      "icon": "🏊",
+      "blurb": "Lounging in the palm groves.",
+      "at": [
+        31.668,
+        -7.97
       ]
     },
     "OUR": {
@@ -452,25 +542,64 @@
         -8.0363
       ]
     },
+    "SET": {
+      "name": "Setti Fatma waterfalls",
+      "icon": "💧",
+      "blurb": "A scramble up the Ourika's waterfalls.",
+      "at": [
+        31.226,
+        -7.674
+      ]
+    },
     "$CAL": {
-      "name": "Calèche horse carriage",
+      "name": "Calèche ride",
       "icon": "🐎",
-      "blurb": "Carriages."
+      "blurb": "Horse carriages round the walls to the gardens."
+    },
+    "$ALS": {
+      "name": "City bus",
+      "icon": "🚌",
+      "blurb": "Buses from the square out to Gueliz."
     },
     "$TAX": {
       "name": "Petit taxi",
       "icon": "🚕",
-      "blurb": "Taxis."
+      "blurb": "Out to the palm groves."
     },
-    "$GTX": {
-      "name": "Grand taxi",
+    "$B19": {
+      "name": "Airport bus 19",
+      "icon": "🚌",
+      "blurb": "From the airport to the medina and Gueliz."
+    },
+    "$GTO": {
+      "name": "Grand taxi to the Ourika",
       "icon": "🚖",
-      "blurb": "Shared taxis."
+      "blurb": "Shared taxis up the Ourika valley."
     },
-    "$ONC": {
-      "name": "ONCF train from Marrakech station",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "$GTI": {
+      "name": "Grand taxi to Imlil",
+      "icon": "🚖",
+      "blurb": "Via Asni into the High Atlas."
+    },
+    "$GTL": {
+      "name": "Grand taxi to Lalla Takerkoust",
+      "icon": "🚖",
+      "blurb": "South-west to the lake and the stony desert."
+    },
+    "$CTM": {
+      "name": "Bus to Essaouira",
+      "icon": "🚌",
+      "blurb": "West to the windy coast."
+    },
+    "$BDK": {
+      "name": "Bus from Bab Doukkala",
+      "icon": "🚌",
+      "blurb": "North-east to the Ouzoud Falls."
+    },
+    "$TCH": {
+      "name": "Bus over the Tichka",
+      "icon": "🚌",
+      "blurb": "Over the High Atlas to Ouarzazate."
     }
   }
 }

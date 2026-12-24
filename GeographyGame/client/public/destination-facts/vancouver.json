@@ -533,30 +533,119 @@
         -123.1815
       ]
     },
-    "$SKY": {
-      "name": "SkyTrain",
-      "icon": "🚇",
-      "blurb": "SkyTrain."
+    "SQU": {
+      "name": "Squamish climbing and the Chief",
+      "icon": "🧗",
+      "blurb": "Granite walls above Howe Sound.",
+      "at": [
+        49.68,
+        -123.14
+      ]
+    },
+    "GAR": {
+      "name": "Garibaldi Lake",
+      "icon": "🏔️",
+      "blurb": "A turquoise lake below a glacier.",
+      "at": [
+        49.93,
+        -123.03
+      ]
+    },
+    "SSC": {
+      "name": "Sunshine Coast",
+      "icon": "🚢",
+      "blurb": "Ferry towns and forest trails.",
+      "at": [
+        49.47,
+        -123.75
+      ]
+    },
+    "HAR": {
+      "name": "Harrison Hot Springs",
+      "icon": "♨️",
+      "blurb": "A lakeside spa in the Fraser Valley.",
+      "at": [
+        49.3,
+        -121.78
+      ]
+    },
+    "SAL2": {
+      "name": "Salt Spring Island",
+      "icon": "🧀",
+      "blurb": "Markets and farms in the Gulf Islands.",
+      "at": [
+        48.82,
+        -123.5
+      ]
+    },
+    "FRA": {
+      "name": "Fraser Valley wineries and farms",
+      "icon": "🍇",
+      "blurb": "Berry farms and cideries.",
+      "at": [
+        49.1,
+        -122.4
+      ]
+    },
+    "$EXP": {
+      "name": "SkyTrain Expo Line",
+      "icon": "🚈",
+      "blurb": "From Waterfront out to the east."
+    },
+    "$CAN": {
+      "name": "Canada Line",
+      "icon": "🚈",
+      "blurb": "South to Richmond and the airport."
     },
     "$SBU": {
       "name": "SeaBus",
       "icon": "⛴️",
-      "blurb": "SeaBus."
+      "blurb": "Across the harbour."
+    },
+    "$NSB": {
+      "name": "North Shore buses",
+      "icon": "🚌",
+      "blurb": "Up to the canyons and Grouse."
     },
     "$AQB": {
-      "name": "Aquabus",
+      "name": "False Creek ferries",
       "icon": "🛥️",
-      "blurb": "Aquabus."
+      "blurb": "The little aquabuses."
     },
-    "$BCF": {
-      "name": "BC Ferries",
+    "$B99": {
+      "name": "99 B-Line to UBC",
+      "icon": "🚌",
+      "blurb": "Along Broadway to the university."
+    },
+    "$MOB": {
+      "name": "Mobi bike on the seawall",
+      "icon": "🚲",
+      "blurb": "Round the park."
+    },
+    "$SEA": {
+      "name": "Sea to Sky bus",
+      "icon": "🚌",
+      "blurb": "Up Howe Sound to Whistler."
+    },
+    "$HSB": {
+      "name": "Horseshoe Bay ferries",
       "icon": "⛴️",
-      "blurb": "Ferry."
+      "blurb": "To Bowen and the Sunshine Coast."
+    },
+    "$TSW": {
+      "name": "Tsawwassen ferry",
+      "icon": "⛴️",
+      "blurb": "Across the Strait of Georgia."
     },
     "$FLT": {
-      "name": "Floatplane",
+      "name": "Harbour seaplane",
       "icon": "🛩️",
-      "blurb": "Floatplane."
+      "blurb": "From Coal Harbour."
+    },
+    "$WCE": {
+      "name": "West Coast Express",
+      "icon": "🚆",
+      "blurb": "East up the Fraser."
     }
   }
 }

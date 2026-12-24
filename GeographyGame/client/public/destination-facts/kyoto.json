@@ -83,6 +83,15 @@
         135.773
       ]
     },
+    "RKH": {
+      "name": "Rokuharamitsu-ji",
+      "icon": "🛕",
+      "blurb": "A temple of strange Kamakura statues.",
+      "at": [
+        34.997,
+        135.773
+      ]
+    },
     "GIO": {
       "name": "Gion at dusk, spotting geiko",
       "icon": "👘",
@@ -134,6 +143,15 @@
       "blurb": "Matcha ritual.",
       "at": [
         35.002,
+        135.776
+      ]
+    },
+    "YKG": {
+      "name": "Yasui Konpira-gū",
+      "icon": "⛩️",
+      "blurb": "Crawl through the stone of broken ties.",
+      "at": [
+        35,
         135.776
       ]
     },
@@ -245,6 +263,15 @@
         135.772
       ]
     },
+    "SHM": {
+      "name": "Shimogamo Shrine",
+      "icon": "🌳",
+      "blurb": "An ancient shrine in a primeval forest.",
+      "at": [
+        35.039,
+        135.773
+      ]
+    },
     "FUS": {
       "name": "Fushimi Inari's torii gates",
       "icon": "⛩️",
@@ -299,6 +326,15 @@
         135.761
       ]
     },
+    "UME": {
+      "name": "Kyoto Railway Museum",
+      "icon": "🚂",
+      "blurb": "Steam locomotives in a roundhouse.",
+      "at": [
+        34.987,
+        135.742
+      ]
+    },
     "KIN": {
       "name": "Kinkaku-ji, the Golden Pavilion",
       "icon": "🏯",
@@ -342,6 +378,24 @@
       "at": [
         35.031,
         135.735
+      ]
+    },
+    "MYO": {
+      "name": "Myōshin-ji",
+      "icon": "🏯",
+      "blurb": "A walled city of Zen sub-temples.",
+      "at": [
+        35.022,
+        135.72
+      ]
+    },
+    "TOE": {
+      "name": "Toei Uzumasa movie park",
+      "icon": "🎬",
+      "blurb": "Samurai film sets and ninja shows.",
+      "at": [
+        35.017,
+        135.708
       ]
     },
     "BAM": {
@@ -396,6 +450,15 @@
       "at": [
         35.02,
         135.65
+      ]
+    },
+    "ADA": {
+      "name": "Adashino Nenbutsu-ji",
+      "icon": "🪨",
+      "blurb": "Thousands of stone Buddhas for the forgotten dead.",
+      "at": [
+        35.026,
+        135.668
       ]
     },
     "KUR": {
@@ -497,30 +560,116 @@
         135.244
       ]
     },
-    "$BUS": {
-      "name": "City bus",
-      "icon": "🚌",
-      "blurb": "City buses."
+    "BYO": {
+      "name": "Byōdō-in",
+      "icon": "🏛️",
+      "blurb": "The Phoenix Hall on the 10-yen coin.",
+      "at": [
+        34.889,
+        135.808
+      ]
     },
-    "$SUB": {
-      "name": "Subway",
-      "icon": "🚇",
-      "blurb": "Subway."
+    "KOB": {
+      "name": "Kobe",
+      "icon": "🥩",
+      "blurb": "The harbour, Kitano and Kobe beef.",
+      "at": [
+        34.69,
+        135.196
+      ]
+    },
+    "HIK": {
+      "name": "Hikone Castle and Lake Biwa",
+      "icon": "🏯",
+      "blurb": "An original castle on Japan's largest lake.",
+      "at": [
+        35.276,
+        136.252
+      ]
+    },
+    "KOY": {
+      "name": "Kōyasan",
+      "icon": "🙏",
+      "blurb": "A temple town in the mountains, with a night in a temple.",
+      "at": [
+        34.213,
+        135.586
+      ]
     },
     "$SAG": {
       "name": "Sagano Romantic Train",
       "icon": "🚂",
       "blurb": "Scenic train."
     },
-    "$SHI": {
-      "name": "Shinkansen from Kyoto Station",
-      "icon": "🚄",
-      "blurb": "Bullet trains."
-    },
     "$EIZ": {
       "name": "Eizan railway",
       "icon": "🚃",
       "blurb": "Mountain railway."
+    },
+    "$B100": {
+      "name": "Raku bus 100",
+      "icon": "🚌",
+      "blurb": "The sightseeing loop to Kiyomizu and Ginkaku-ji."
+    },
+    "$B205": {
+      "name": "Bus 205",
+      "icon": "🚌",
+      "blurb": "North to Kinkaku-ji."
+    },
+    "$KAR": {
+      "name": "Karasuma subway",
+      "icon": "🚇",
+      "blurb": "Straight north from Kyoto Station."
+    },
+    "$TOZ": {
+      "name": "Tōzai subway",
+      "icon": "🚇",
+      "blurb": "East-west from Nijō to Keage."
+    },
+    "$RAN": {
+      "name": "Randen tram",
+      "icon": "🚋",
+      "blurb": "The little tram to Arashiyama."
+    },
+    "$JRS": {
+      "name": "JR Sagano line",
+      "icon": "🚆",
+      "blurb": "West from Kyoto Station."
+    },
+    "$KEI": {
+      "name": "Keihan line",
+      "icon": "🚆",
+      "blurb": "South along the river to Fushimi and Uji."
+    },
+    "$JRN": {
+      "name": "JR Nara line",
+      "icon": "🚆",
+      "blurb": "South past Inari to Nara."
+    },
+    "$SKS": {
+      "name": "Shinkansen west",
+      "icon": "🚄",
+      "blurb": "Through Shin-Kobe to Himeji."
+    },
+    "$HAN": {
+      "name": "Hankyū to Osaka",
+      "icon": "🚆",
+      "blurb": "From Kawaramachi to Umeda."
+    },
+    "$HAR": {
+      "name": "Haruka airport express",
+      "icon": "🚄",
+      "blurb": "To Kansai Airport."
+    },
+    "$BIW": {
+      "name": "JR Biwako line",
+      "icon": "🚆",
+      "blurb": "East along Lake Biwa."
+    },
+    "$AMA": {
+      "name": "Hashidate express",
+      "icon": "🚆",
+      "blurb": "North to the Sea of Japan."
     }
   }
 }

@@ -488,25 +488,139 @@
         121.2342
       ]
     },
-    "$MRT": {
-      "name": "Taipei MRT",
-      "icon": "🚇",
-      "blurb": "MRT."
+    "YIL": {
+      "name": "Yilan and Jiaoxi hot springs",
+      "icon": "♨️",
+      "blurb": "Foot baths and spring towns over the mountains.",
+      "at": [
+        24.828,
+        121.771
+      ]
     },
-    "$YOU": {
-      "name": "YouBike",
-      "icon": "🚲",
-      "blurb": "Bike."
+    "FUL": {
+      "name": "Fulong beach",
+      "icon": "🏖️",
+      "blurb": "Golden sand on the northeast coast.",
+      "at": [
+        25.019,
+        121.944
+      ]
     },
-    "$HSR": {
-      "name": "Taiwan High Speed Rail",
-      "icon": "🚄",
-      "blurb": "High-speed rail."
+    "CAO": {
+      "name": "Old Caoling tunnel bike ride",
+      "icon": "🚴",
+      "blurb": "A coastal cycle path through an old rail tunnel.",
+      "at": [
+        25.012,
+        121.956
+      ]
+    },
+    "ALI": {
+      "name": "Alishan",
+      "icon": "🌲",
+      "blurb": "Sunrise over a sea of clouds and giant cypresses.",
+      "at": [
+        23.511,
+        120.802
+      ]
+    },
+    "TCH": {
+      "name": "Taichung",
+      "icon": "🌈",
+      "blurb": "Rainbow Village and the Gaomei wetlands.",
+      "at": [
+        24.147,
+        120.684
+      ]
+    },
+    "NEI": {
+      "name": "Neiwan line",
+      "icon": "🚃",
+      "blurb": "Hakka villages along a little branch line.",
+      "at": [
+        24.705,
+        121.183
+      ]
     },
     "$PXL": {
       "name": "Pingxi branch line",
       "icon": "🚂",
       "blurb": "Branch line."
+    },
+    "$RED": {
+      "name": "MRT Red line",
+      "icon": "🚇",
+      "blurb": "From Taipei 101 north to Beitou and Tamsui."
+    },
+    "$BLU": {
+      "name": "MRT Blue line",
+      "icon": "🚇",
+      "blurb": "East-west from Longshan Temple to City Hall."
+    },
+    "$BRN": {
+      "name": "MRT Brown line",
+      "icon": "🚝",
+      "blurb": "The elevated line to the zoo and the gondola."
+    },
+    "$GRN": {
+      "name": "MRT Green line",
+      "icon": "🚇",
+      "blurb": "Through Ximen to Nanjing Road."
+    },
+    "$ORG": {
+      "name": "MRT Orange line",
+      "icon": "🚇",
+      "blurb": "Through Daqiaotou to Xingtian Temple."
+    },
+    "$AIR": {
+      "name": "Airport MRT",
+      "icon": "🚆",
+      "blurb": "From Taoyuan to Taipei Main Station."
+    },
+    "$YOU": {
+      "name": "YouBike",
+      "icon": "🚲",
+      "blurb": "City bikes along the riverside paths."
+    },
+    "$HSR": {
+      "name": "High-speed rail",
+      "icon": "🚄",
+      "blurb": "South to Taichung and Chiayi."
+    },
+    "$TRA": {
+      "name": "Train down the east coast",
+      "icon": "🚆",
+      "blurb": "Round the northeast cape to Yilan and Hualien."
+    },
+    "$JIU": {
+      "name": "Bus 1062 to Jiufen",
+      "icon": "🚌",
+      "blurb": "Up the hills to the gold-mining town."
+    },
+    "$KEE": {
+      "name": "Bus to Keelung and Yehliu",
+      "icon": "🚌",
+      "blurb": "North to the port and the rock formations."
+    },
+    "$WUL": {
+      "name": "Bus 849 to Wulai",
+      "icon": "🚌",
+      "blurb": "South into the mountains of the Atayal."
+    },
+    "$YIN": {
+      "name": "Train to Yingge",
+      "icon": "🚆",
+      "blurb": "South-west to the pottery town."
+    },
+    "$NEI": {
+      "name": "Train to Hsinchu",
+      "icon": "🚆",
+      "blurb": "South for the Neiwan branch line."
+    },
+    "$YMS": {
+      "name": "Bus 260 to Yangmingshan",
+      "icon": "🚌",
+      "blurb": "Up to the volcanic park."
     }
   }
 }

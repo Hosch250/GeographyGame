@@ -137,6 +137,78 @@
         133.9022
       ]
     },
+    "OLD": {
+      "name": "Old Hartley Street School",
+      "icon": "🏫",
+      "blurb": "The town's first school.",
+      "at": [
+        -23.703,
+        133.882
+      ]
+    },
+    "ADE": {
+      "name": "Adelaide House",
+      "icon": "🏠",
+      "blurb": "John Flynn's bush hospital.",
+      "at": [
+        -23.699,
+        133.883
+      ]
+    },
+    "YUR": {
+      "name": "Yubu Napa gallery",
+      "icon": "🖼️",
+      "blurb": "Western Desert dot painting.",
+      "at": [
+        -23.698,
+        133.884
+      ]
+    },
+    "NAT": {
+      "name": "National Road Transport Hall of Fame",
+      "icon": "🚚",
+      "blurb": "Road trains and old trucks.",
+      "at": [
+        -23.77,
+        133.87
+      ]
+    },
+    "TOD2": {
+      "name": "Todd River bed walk",
+      "icon": "🏜️",
+      "blurb": "A dry river through the town.",
+      "at": [
+        -23.7,
+        133.885
+      ]
+    },
+    "OLI": {
+      "name": "Olive Pink Botanic Garden",
+      "icon": "🌵",
+      "blurb": "Desert plants and rock wallabies.",
+      "at": [
+        -23.71,
+        133.89
+      ]
+    },
+    "GHS": {
+      "name": "Ghan Heritage Museum",
+      "icon": "🚂",
+      "blurb": "The old narrow-gauge Ghan.",
+      "at": [
+        -23.77,
+        133.87
+      ]
+    },
+    "CAS": {
+      "name": "Casino night",
+      "icon": "🎰",
+      "blurb": "The Lasseters casino.",
+      "at": [
+        -23.72,
+        133.88
+      ]
+    },
     "SIM": {
       "name": "Simpsons Gap",
       "icon": "🪨",
@@ -227,6 +299,24 @@
         133.65
       ]
     },
+    "JAY": {
+      "name": "Jay Creek",
+      "icon": "🦘",
+      "blurb": "A shady creek camp.",
+      "at": [
+        -23.79,
+        133.53
+      ]
+    },
+    "BIR": {
+      "name": "Birthday Waterhole",
+      "icon": "💧",
+      "blurb": "A quiet waterhole off the track.",
+      "at": [
+        -23.77,
+        133.42
+      ]
+    },
     "EMI": {
       "name": "Emily and Jessie Gaps",
       "icon": "🖌️",
@@ -270,6 +360,24 @@
       "at": [
         -23.46,
         134.68
+      ]
+    },
+    "JES": {
+      "name": "Jessie Gap picnic",
+      "icon": "🧺",
+      "blurb": "Rock art in the gap.",
+      "at": [
+        -23.74,
+        133.96
+      ]
+    },
+    "RUS": {
+      "name": "Ross River Resort",
+      "icon": "🏕️",
+      "blurb": "An old homestead in the ranges.",
+      "at": [
+        -23.6,
+        134.48
       ]
     },
     "RAI": {
@@ -324,6 +432,24 @@
       "at": [
         -24.57,
         133.15
+      ]
+    },
+    "STU": {
+      "name": "Stuart's Well camel farm",
+      "icon": "🐪",
+      "blurb": "Camels and a roadhouse.",
+      "at": [
+        -24,
+        133.85
+      ]
+    },
+    "AIC": {
+      "name": "Ewaninga rock carvings",
+      "icon": "🪨",
+      "blurb": "Ancient petroglyphs on the claypan.",
+      "at": [
+        -23.98,
+        133.95
       ]
     },
     "ULU": {
@@ -416,6 +542,33 @@
         131.575
       ]
     },
+    "MUT": {
+      "name": "Mutitjulu waterhole",
+      "icon": "🌊",
+      "blurb": "A permanent waterhole at Uluru's foot.",
+      "at": [
+        -25.35,
+        131.03
+      ]
+    },
+    "CAM2": {
+      "name": "Camel ride at Uluru",
+      "icon": "🐪",
+      "blurb": "Desert sunset by camel.",
+      "at": [
+        -25.24,
+        131
+      ]
+    },
+    "MAR": {
+      "name": "Maruku Arts dot-painting class",
+      "icon": "🎨",
+      "blurb": "Learn with Anangu artists.",
+      "at": [
+        -25.24,
+        130.99
+      ]
+    },
     "DEV": {
       "name": "Devils Marbles",
       "icon": "🥚",
@@ -443,25 +596,55 @@
         130.976
       ]
     },
-    "$GHN": {
-      "name": "The Ghan",
-      "icon": "🚂",
-      "blurb": "The legendary train between Adelaide and Darwin, stopping at Alice Springs."
+    "$SHT": {
+      "name": "Town shuttle",
+      "icon": "🚐",
+      "blurb": "Round the sights in town."
     },
-    "$CAR": {
-      "name": "4x4 rental",
+    "$BIK": {
+      "name": "Bike path to Simpsons Gap",
+      "icon": "🚲",
+      "blurb": "A sealed track west into the range."
+    },
+    "$WMS": {
+      "name": "West MacDonnell shuttle",
+      "icon": "🚐",
+      "blurb": "Out along Namatjira Drive."
+    },
+    "$EMT": {
+      "name": "East MacDonnell tour",
       "icon": "🚙",
-      "blurb": "A four-wheel drive opens the dirt tracks to the gorges and remote sights."
+      "blurb": "East on the Ross Highway."
     },
-    "$COA": {
+    "$SST": {
+      "name": "South Stuart Highway coach",
+      "icon": "🚌",
+      "blurb": "South towards Erldunda."
+    },
+    "$4WD": {
+      "name": "4WD to Palm Valley",
+      "icon": "🚙",
+      "blurb": "Down the Finke riverbed."
+    },
+    "$UCO": {
       "name": "Coach to Uluru",
       "icon": "🚌",
-      "blurb": "Coaches run the 450 kilometers between Alice Springs and Uluru."
+      "blurb": "Five hours via Kings Canyon."
+    },
+    "$RES": {
+      "name": "Ayers Rock Resort shuttle",
+      "icon": "🚐",
+      "blurb": "Round the rock and the Olgas."
     },
     "$FLT": {
-      "name": "Scenic flight",
-      "icon": "🛩️",
-      "blurb": "A small plane covers the outback's long distances in a fraction of the time."
+      "name": "Flight to Ayers Rock",
+      "icon": "✈️",
+      "blurb": "An hour over the desert."
+    },
+    "$GHN": {
+      "name": "The Ghan north",
+      "icon": "🚂",
+      "blurb": "Up the line to Tennant Creek."
     }
   }
 }

@@ -74,6 +74,24 @@
         11.2533
       ]
     },
+    "PMR": {
+      "name": "Palazzo Medici Riccardi",
+      "icon": "🏰",
+      "blurb": "The Medici palace and its painted chapel.",
+      "at": [
+        43.775,
+        11.256
+      ]
+    },
+    "SLM": {
+      "name": "San Lorenzo leather market",
+      "icon": "👜",
+      "blurb": "Street stalls of bags and jackets.",
+      "at": [
+        43.776,
+        11.254
+      ]
+    },
     "UFF": {
       "name": "Uffizi Gallery",
       "icon": "🖼️",
@@ -146,6 +164,24 @@
         11.2568
       ]
     },
+    "REP": {
+      "name": "Piazza della Repubblica",
+      "icon": "🎠",
+      "blurb": "The carousel square on the Roman forum.",
+      "at": [
+        43.771,
+        11.254
+      ]
+    },
+    "POR": {
+      "name": "Mercato del Porcellino",
+      "icon": "🐗",
+      "blurb": "Rub the bronze boar's nose for luck.",
+      "at": [
+        43.77,
+        11.254
+      ]
+    },
     "ACC": {
       "name": "Accademia and Michelangelo's David",
       "icon": "🗿",
@@ -180,6 +216,15 @@
       "at": [
         43.7763,
         11.2612
+      ]
+    },
+    "OPD": {
+      "name": "Opificio delle Pietre Dure",
+      "icon": "💎",
+      "blurb": "Pictures made of inlaid stone.",
+      "at": [
+        43.777,
+        11.259
       ]
     },
     "SCR": {
@@ -225,6 +270,33 @@
       "at": [
         43.771,
         11.259
+      ]
+    },
+    "CBU": {
+      "name": "Casa Buonarroti",
+      "icon": "🗿",
+      "blurb": "Michelangelo's family house and early reliefs.",
+      "at": [
+        43.769,
+        11.263
+      ]
+    },
+    "SYN": {
+      "name": "Great Synagogue of Florence",
+      "icon": "🕍",
+      "blurb": "A green copper dome over a Moorish hall.",
+      "at": [
+        43.772,
+        11.267
+      ]
+    },
+    "LAM": {
+      "name": "Lampredotto stand",
+      "icon": "🥪",
+      "blurb": "A tripe sandwich, the Florentine street food.",
+      "at": [
+        43.769,
+        11.261
       ]
     },
     "PVE": {
@@ -317,6 +389,33 @@
         11.256
       ]
     },
+    "SPE": {
+      "name": "La Specola",
+      "icon": "🦋",
+      "blurb": "Wax anatomy models and stuffed animals.",
+      "at": [
+        43.764,
+        11.247
+      ]
+    },
+    "SNI": {
+      "name": "Via San Niccolò wine bars",
+      "icon": "🍷",
+      "blurb": "Wine bars under the old city gate.",
+      "at": [
+        43.764,
+        11.26
+      ]
+    },
+    "ROS": {
+      "name": "Rose garden",
+      "icon": "🌹",
+      "blurb": "Terraces of roses below Piazzale Michelangelo.",
+      "at": [
+        43.763,
+        11.261
+      ]
+    },
     "SMN": {
       "name": "Santa Maria Novella",
       "icon": "⛪",
@@ -369,6 +468,24 @@
       "at": [
         43.772,
         11.255
+      ]
+    },
+    "OGN": {
+      "name": "Ognissanti church",
+      "icon": "⛪",
+      "blurb": "Botticelli's tomb and Ghirlandaio's Last Supper.",
+      "at": [
+        43.772,
+        11.245
+      ]
+    },
+    "NOV": {
+      "name": "Museo Novecento",
+      "icon": "🎨",
+      "blurb": "Twentieth-century Italian art.",
+      "at": [
+        43.774,
+        11.249
       ]
     },
     "FIE": {
@@ -488,25 +605,119 @@
         11.2051
       ]
     },
-    "$TRM": {
-      "name": "Tram",
-      "icon": "🚋",
-      "blurb": "Trams."
+    "CMP": {
+      "name": "Piazza del Campo",
+      "icon": "🐚",
+      "blurb": "Siena's shell-shaped square under the tower.",
+      "at": [
+        43.318,
+        11.332
+      ]
     },
-    "$REG": {
-      "name": "Regional train from Santa Maria Novella",
+    "PGB": {
+      "name": "Poggibonsi bus station",
+      "icon": "🚌",
+      "blurb": "Where the buses split for San Gimignano and Volterra.",
+      "at": [
+        43.467,
+        11.148
+      ]
+    },
+    "PCI": {
+      "name": "Piazza della Cisterna gelato",
+      "icon": "🍨",
+      "blurb": "Prize-winning gelato in San Gimignano.",
+      "at": [
+        43.467,
+        11.043
+      ]
+    },
+    "ALB": {
+      "name": "Volterra alabaster workshop",
+      "icon": "🪨",
+      "blurb": "Carvers working the local white stone.",
+      "at": [
+        43.402,
+        10.861
+      ]
+    },
+    "SPZ": {
+      "name": "La Spezia station",
+      "icon": "🚉",
+      "blurb": "Change here for the Cinque Terre trains.",
+      "at": [
+        44.111,
+        9.832
+      ]
+    },
+    "PNZ": {
+      "name": "Pienza",
+      "icon": "🧀",
+      "blurb": "Pecorino shops in a Renaissance model town.",
+      "at": [
+        43.077,
+        11.679
+      ]
+    },
+    "$T1": {
+      "name": "Tram T1",
+      "icon": "🚊",
+      "blurb": "From the station out to the Cascine park."
+    },
+    "$T2": {
+      "name": "Tram T2",
+      "icon": "🚊",
+      "blurb": "From the airport to the city centre."
+    },
+    "$B7": {
+      "name": "Bus 7 to Fiesole",
+      "icon": "🚌",
+      "blurb": "Up the hill to the Etruscan town."
+    },
+    "$B10": {
+      "name": "Bus 10 to Settignano",
+      "icon": "🚌",
+      "blurb": "East to the stonecutters' village."
+    },
+    "$B12": {
+      "name": "Bus 12 to Piazzale Michelangelo",
+      "icon": "🚌",
+      "blurb": "Round the viale up to the viewpoint."
+    },
+    "$B37": {
+      "name": "Bus 37 to the Certosa",
+      "icon": "🚌",
+      "blurb": "South to the monastery on the hill."
+    },
+    "$BIK": {
+      "name": "Bike along the Arno",
+      "icon": "🚲",
+      "blurb": "City bikes on the riverside."
+    },
+    "$RPL": {
+      "name": "Train to Pisa and Lucca",
       "icon": "🚆",
-      "blurb": "Regional trains."
+      "blurb": "West down the Arno valley."
     },
-    "$FRE": {
-      "name": "Frecciarossa",
-      "icon": "🚄",
-      "blurb": "High-speed trains."
+    "$RSP": {
+      "name": "Train to La Spezia",
+      "icon": "🚆",
+      "blurb": "Via Pisa to the Cinque Terre."
     },
-    "$VES": {
-      "name": "Vespa",
-      "icon": "🛵",
-      "blurb": "Scooter through the hills."
+    "$BSI": {
+      "name": "Bus to Siena and San Gimignano",
+      "icon": "🚌",
+      "blurb": "South through the hills via Poggibonsi."
+    },
+    "$CHI": {
+      "name": "Bus into the Chianti",
+      "icon": "🚌",
+      "blurb": "Along the Chiantigiana road."
+    },
+    "$SBS": {
+      "name": "Bus to the Val d'Orcia",
+      "icon": "🚌",
+      "blurb": "South past Siena to the hill towns."
     }
   }
 }

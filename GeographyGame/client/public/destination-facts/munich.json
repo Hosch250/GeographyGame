@@ -83,6 +83,15 @@
         11.572
       ]
     },
+    "SEN": {
+      "name": "Sendlinger Tor and the Asamhof",
+      "icon": "🚪",
+      "blurb": "A medieval gate and a quiet courtyard.",
+      "at": [
+        48.134,
+        11.567
+      ]
+    },
     "RES": {
       "name": "Residenz palace",
       "icon": "🏰",
@@ -216,6 +225,15 @@
       "at": [
         48.1497,
         11.5916
+      ]
+    },
+    "KLE": {
+      "name": "Kleinhesseloher See",
+      "icon": "🛶",
+      "blurb": "Rowboats on the garden lake.",
+      "at": [
+        48.162,
+        11.596
       ]
     },
     "ALT": {
@@ -362,6 +380,15 @@
         11.556
       ]
     },
+    "WES": {
+      "name": "Westpark",
+      "icon": "🌸",
+      "blurb": "Asian gardens and summer concerts.",
+      "at": [
+        48.12,
+        11.51
+      ]
+    },
     "NYM": {
       "name": "Nymphenburg Palace",
       "icon": "🏰",
@@ -378,6 +405,15 @@
       "at": [
         48.249,
         11.568
+      ]
+    },
+    "BLU": {
+      "name": "Blutenburg Castle",
+      "icon": "🏰",
+      "blurb": "A moated hunting lodge.",
+      "at": [
+        48.163,
+        11.457
       ]
     },
     "NSW": {
@@ -497,30 +533,75 @@
         11.7861
       ]
     },
-    "$UBN": {
-      "name": "U-Bahn",
+    "$U3": {
+      "name": "U-Bahn U3/U6",
       "icon": "🚇",
-      "blurb": "Subway."
+      "blurb": "North-south under the old town."
     },
-    "$SBN": {
-      "name": "S-Bahn",
+    "$U2": {
+      "name": "U-Bahn U2",
+      "icon": "🚇",
+      "blurb": "From Königsplatz to the brewery quarter."
+    },
+    "$SST": {
+      "name": "S-Bahn trunk line",
       "icon": "🚆",
-      "blurb": "Commuter rail."
+      "blurb": "East-west under the centre."
     },
-    "$TRM": {
-      "name": "Tram",
+    "$T19": {
+      "name": "Tram 19",
       "icon": "🚋",
-      "blurb": "Trams."
+      "blurb": "Past the opera to Haidhausen."
+    },
+    "$T17": {
+      "name": "Tram 17 to Nymphenburg",
+      "icon": "🚋",
+      "blurb": "West to the palace."
+    },
+    "$BIK": {
+      "name": "Bike along the Isar",
+      "icon": "🚲",
+      "blurb": "Down the river paths."
+    },
+    "$S2": {
+      "name": "S-Bahn to Dachau",
+      "icon": "🚆",
+      "blurb": "North-west to the memorial."
+    },
+    "$S8": {
+      "name": "S-Bahn to the airport",
+      "icon": "🚆",
+      "blurb": "East to Erding."
+    },
+    "$S8A": {
+      "name": "S-Bahn to Ammersee",
+      "icon": "🚆",
+      "blurb": "Out to Herrsching and the monastery."
+    },
+    "$BOB": {
+      "name": "Train to Tegernsee",
+      "icon": "🚆",
+      "blurb": "South to the lake."
+    },
+    "$WRB": {
+      "name": "Werdenfels train",
+      "icon": "🚆",
+      "blurb": "To Garmisch and the Zugspitze."
+    },
+    "$FUS": {
+      "name": "Train and bus to Füssen",
+      "icon": "🚆",
+      "blurb": "To the fairy-tale castle."
+    },
+    "$MER": {
+      "name": "Meridian to Salzburg",
+      "icon": "🚆",
+      "blurb": "East past the Chiemsee."
     },
     "$ICE": {
-      "name": "ICE from the Hauptbahnhof",
+      "name": "ICE to Franconia",
       "icon": "🚄",
-      "blurb": "High-speed trains."
-    },
-    "$BRB": {
-      "name": "Regional train to the Alps",
-      "icon": "🚆",
-      "blurb": "Regional trains."
+      "blurb": "North towards Rothenburg."
     }
   }
 }

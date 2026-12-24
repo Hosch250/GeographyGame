@@ -38,6 +38,51 @@
         151.209
       ]
     },
+    "BAR": {
+      "name": "Barangaroo Reserve",
+      "icon": "🌳",
+      "blurb": "A sandstone headland park on the harbour.",
+      "at": [
+        -33.857,
+        151.202
+      ]
+    },
+    "OBS": {
+      "name": "Sydney Observatory",
+      "icon": "🔭",
+      "blurb": "Stargazing on Observatory Hill.",
+      "at": [
+        -33.859,
+        151.204
+      ]
+    },
+    "SUS": {
+      "name": "Susannah Place Museum",
+      "icon": "🏠",
+      "blurb": "Working-class terraces of the old Rocks.",
+      "at": [
+        -33.86,
+        151.208
+      ]
+    },
+    "CUS": {
+      "name": "Customs House",
+      "icon": "🏛️",
+      "blurb": "A city model under a glass floor.",
+      "at": [
+        -33.861,
+        151.21
+      ]
+    },
+    "MUS": {
+      "name": "Museum of Sydney",
+      "icon": "🏛️",
+      "blurb": "The first Government House site, now a city museum.",
+      "at": [
+        -33.864,
+        151.212
+      ]
+    },
     "RBG": {
       "name": "Royal Botanic Garden & Mrs Macquarie's Chair",
       "icon": "🌿",
@@ -54,6 +99,24 @@
       "at": [
         -33.8688,
         151.2173
+      ]
+    },
+    "MRS": {
+      "name": "Mrs Macquarie's Chair",
+      "icon": "🪑",
+      "blurb": "The classic view of the Opera House and bridge.",
+      "at": [
+        -33.86,
+        151.222
+      ]
+    },
+    "GOV": {
+      "name": "Government House",
+      "icon": "🏰",
+      "blurb": "A Gothic Revival house in the gardens.",
+      "at": [
+        -33.859,
+        151.215
       ]
     },
     "QVB": {
@@ -90,6 +153,60 @@
       "at": [
         -33.8705,
         151.2089
+      ]
+    },
+    "HYB": {
+      "name": "Hyde Park Barracks",
+      "icon": "⛓️",
+      "blurb": "Convict barracks turned museum.",
+      "at": [
+        -33.869,
+        151.213
+      ]
+    },
+    "STL": {
+      "name": "State Library of NSW",
+      "icon": "📚",
+      "blurb": "A grand reading room with free exhibitions.",
+      "at": [
+        -33.866,
+        151.213
+      ]
+    },
+    "MRT": {
+      "name": "Martin Place",
+      "icon": "🏦",
+      "blurb": "The city's grand civic plaza.",
+      "at": [
+        -33.868,
+        151.21
+      ]
+    },
+    "ARC": {
+      "name": "Strand Arcade",
+      "icon": "🛍️",
+      "blurb": "A Victorian shopping arcade of tiled floors.",
+      "at": [
+        -33.869,
+        151.207
+      ]
+    },
+    "GPO": {
+      "name": "GPO and Pitt Street Mall",
+      "icon": "🏬",
+      "blurb": "Shopping between the old post office and the mall.",
+      "at": [
+        -33.868,
+        151.208
+      ]
+    },
+    "STM": {
+      "name": "St Mary's Cathedral",
+      "icon": "⛪",
+      "blurb": "A sandstone Gothic cathedral by Hyde Park.",
+      "at": [
+        -33.871,
+        151.213
       ]
     },
     "DAR": {
@@ -137,6 +254,33 @@
         151.204
       ]
     },
+    "WLZ": {
+      "name": "WILD LIFE Sydney Zoo",
+      "icon": "🐨",
+      "blurb": "Koalas and kangaroos in the middle of the city.",
+      "at": [
+        -33.87,
+        151.202
+      ]
+    },
+    "PWM": {
+      "name": "Powerhouse Museum",
+      "icon": "🚂",
+      "blurb": "Steam engines and design in an old power station.",
+      "at": [
+        -33.879,
+        151.199
+      ]
+    },
+    "PYR": {
+      "name": "Pyrmont Bridge",
+      "icon": "🌉",
+      "blurb": "An old swing bridge across Darling Harbour.",
+      "at": [
+        -33.871,
+        151.2
+      ]
+    },
     "FSM": {
       "name": "Sydney Fish Market",
       "icon": "🦞",
@@ -164,6 +308,33 @@
         151.2247
       ]
     },
+    "CEN": {
+      "name": "Centennial Park",
+      "icon": "🐎",
+      "blurb": "Horse riding and picnics in a vast park.",
+      "at": [
+        -33.897,
+        151.234
+      ]
+    },
+    "SUR": {
+      "name": "Surry Hills cafés",
+      "icon": "☕",
+      "blurb": "Flat whites and brunch in old terraces.",
+      "at": [
+        -33.886,
+        151.212
+      ]
+    },
+    "PAM": {
+      "name": "Paddington Markets",
+      "icon": "🧺",
+      "blurb": "A Saturday market of designers in a church yard.",
+      "at": [
+        -33.884,
+        151.228
+      ]
+    },
     "NEW": {
       "name": "Newtown street art & bars",
       "icon": "🎨",
@@ -171,6 +342,42 @@
       "at": [
         -33.897,
         151.179
+      ]
+    },
+    "ENM": {
+      "name": "Enmore Theatre",
+      "icon": "🎸",
+      "blurb": "A live music hall on Enmore Road.",
+      "at": [
+        -33.9,
+        151.174
+      ]
+    },
+    "CRL": {
+      "name": "Carriageworks farmers market",
+      "icon": "🧺",
+      "blurb": "A Saturday market in old rail workshops.",
+      "at": [
+        -33.894,
+        151.19
+      ]
+    },
+    "GLE": {
+      "name": "Glebe markets",
+      "icon": "👗",
+      "blurb": "Vintage clothes and food on a Saturday.",
+      "at": [
+        -33.879,
+        151.185
+      ]
+    },
+    "MKV": {
+      "name": "Marrickville Saturday market",
+      "icon": "🥐",
+      "blurb": "Organic produce and cafés out west.",
+      "at": [
+        -33.91,
+        151.155
       ]
     },
     "BON": {
@@ -200,6 +407,33 @@
         151.274
       ]
     },
+    "TAM": {
+      "name": "Tamarama beach",
+      "icon": "🏖️",
+      "blurb": "A small, steep cove on the coastal walk.",
+      "at": [
+        -33.899,
+        151.27
+      ]
+    },
+    "BRT": {
+      "name": "Bronte baths",
+      "icon": "🏊",
+      "blurb": "A rock pool cut into the cliffs.",
+      "at": [
+        -33.904,
+        151.268
+      ]
+    },
+    "BSK": {
+      "name": "Bondi skate park & graffiti wall",
+      "icon": "🛹",
+      "blurb": "Skaters and murals on the promenade.",
+      "at": [
+        -33.892,
+        151.276
+      ]
+    },
     "WAT": {
       "name": "Watsons Bay & The Gap",
       "icon": "🐟",
@@ -207,6 +441,24 @@
       "at": [
         -33.844,
         151.282
+      ]
+    },
+    "CPC": {
+      "name": "Camp Cove",
+      "icon": "🏖️",
+      "blurb": "A calm little beach by the harbour mouth.",
+      "at": [
+        -33.84,
+        151.278
+      ]
+    },
+    "DOY": {
+      "name": "Fish and chips at Watsons Bay",
+      "icon": "🐟",
+      "blurb": "Fish and chips on the wharf.",
+      "at": [
+        -33.843,
+        151.28
       ]
     },
     "MAN": {
@@ -225,6 +477,33 @@
       "at": [
         -33.8,
         151.2935
+      ]
+    },
+    "MCO": {
+      "name": "Manly Corso",
+      "icon": "🍦",
+      "blurb": "The pedestrian street from wharf to beach.",
+      "at": [
+        -33.799,
+        151.285
+      ]
+    },
+    "SPI": {
+      "name": "Spit to Manly walk",
+      "icon": "🥾",
+      "blurb": "A harbour bushwalk past hidden beaches.",
+      "at": [
+        -33.8,
+        151.26
+      ]
+    },
+    "SHB": {
+      "name": "Shelly Beach snorkel",
+      "icon": "🐠",
+      "blurb": "A calm reserve of gropers and rays.",
+      "at": [
+        -33.8,
+        151.296
       ]
     },
     "TAR": {
@@ -263,6 +542,15 @@
         151.001
       ]
     },
+    "OGH": {
+      "name": "Old Government House",
+      "icon": "🏛️",
+      "blurb": "Australia's oldest public building.",
+      "at": [
+        -33.811,
+        151
+      ]
+    },
     "WSF": {
       "name": "Whale-watching cruise",
       "icon": "🐋",
@@ -287,6 +575,15 @@
       "blurb": "Kamay Botany Bay, where Cook first landed in 1770 and the Gweagal people met the Endeavour.",
       "at": [
         -33.988,
+        151.231
+      ]
+    },
+    "BAH": {
+      "name": "Bare Island fort",
+      "icon": "🏰",
+      "blurb": "A fort on an island reached by a footbridge.",
+      "at": [
+        -33.992,
         151.231
       ]
     },
@@ -403,10 +700,65 @@
       "icon": "⛴️",
       "blurb": "Green-and-gold ferries cross the harbour from Circular Quay to Manly, Taronga and beyond."
     },
-    "$CS": {
-      "name": "Trains from Central Station",
+    "$LR": {
+      "name": "Light rail",
+      "icon": "🚊",
+      "blurb": "Trams from Circular Quay to the Fish Market and Moore Park."
+    },
+    "$BB": {
+      "name": "Bus to Bondi",
+      "icon": "🚌",
+      "blurb": "The 333 bus from the city to the beach."
+    },
+    "$AIR": {
+      "name": "Airport line",
       "icon": "🚆",
-      "blurb": "Sydney's main station, with trains to the Blue Mountains, the coast and the country."
+      "blurb": "Thirteen minutes from the airport to the city."
+    },
+    "$BML": {
+      "name": "Blue Mountains line",
+      "icon": "🚆",
+      "blurb": "From Central through Parramatta up to Katoomba."
+    },
+    "$SCO": {
+      "name": "South Coast line",
+      "icon": "🚆",
+      "blurb": "Down the coast past the Royal National Park to Kiama."
+    },
+    "$SHL": {
+      "name": "Southern Highlands line",
+      "icon": "🚆",
+      "blurb": "South-west to Bowral and on to Canberra."
+    },
+    "$CCN": {
+      "name": "Central Coast and Newcastle line",
+      "icon": "🚆",
+      "blurb": "North over the Hawkesbury to Newcastle."
+    },
+    "$BLN": {
+      "name": "Northern Beaches B-Line",
+      "icon": "🚌",
+      "blurb": "Up the peninsula from Wynyard to the beaches."
+    },
+    "$IWL": {
+      "name": "Inner West train",
+      "icon": "🚆",
+      "blurb": "Through Redfern and Newtown to Parramatta."
+    },
+    "$B39": {
+      "name": "Bus 394 to La Perouse",
+      "icon": "🚌",
+      "blurb": "Down Anzac Parade to Botany Bay."
+    },
+    "$NSL": {
+      "name": "North Shore train",
+      "icon": "🚆",
+      "blurb": "Over the bridge and up to the Hawkesbury."
+    },
+    "$T4": {
+      "name": "T4 Eastern Suburbs line",
+      "icon": "🚆",
+      "blurb": "From Bondi Junction through the city to the Royal National Park."
     }
   }
 }

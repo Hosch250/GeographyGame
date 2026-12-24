@@ -65,6 +65,42 @@
         -72.5284
       ]
     },
+    "COS": {
+      "name": "Costanera bike path",
+      "icon": "🚲",
+      "blurb": "Along the Señoret Channel.",
+      "at": [
+        -51.73,
+        -72.51
+      ]
+    },
+    "CAF": {
+      "name": "Coffee and calafate pie",
+      "icon": "🥧",
+      "blurb": "The berry that brings you back.",
+      "at": [
+        -51.728,
+        -72.507
+      ]
+    },
+    "CRA": {
+      "name": "Handicraft market",
+      "icon": "🧶",
+      "blurb": "Wool and leather from the estancias.",
+      "at": [
+        -51.729,
+        -72.505
+      ]
+    },
+    "STO": {
+      "name": "Historical museum of Natales",
+      "icon": "🏛️",
+      "blurb": "Tehuelche and settler history.",
+      "at": [
+        -51.727,
+        -72.508
+      ]
+    },
     "MIL": {
       "name": "Cueva del Milodón",
       "icon": "🦥",
@@ -108,6 +144,33 @@
       "at": [
         -51.41,
         -72.61
+      ]
+    },
+    "PUB": {
+      "name": "Puerto Bories cold store",
+      "icon": "🏭",
+      "blurb": "An old meat-packing plant on the fjord.",
+      "at": [
+        -51.69,
+        -72.52
+      ]
+    },
+    "LAG": {
+      "name": "Laguna Sofía",
+      "icon": "🦅",
+      "blurb": "Condors nest on the cliffs.",
+      "at": [
+        -51.53,
+        -72.6
+      ]
+    },
+    "EST": {
+      "name": "Estancia lunch",
+      "icon": "🍖",
+      "blurb": "Lamb on the cross at a working ranch.",
+      "at": [
+        -51.6,
+        -72.55
       ]
     },
     "TOR": {
@@ -272,6 +335,42 @@
         -72.95
       ]
     },
+    "GLC": {
+      "name": "Glaciar Grey lookout",
+      "icon": "🧊",
+      "blurb": "Icebergs on the beach.",
+      "at": [
+        -51.06,
+        -73.18
+      ]
+    },
+    "LAZ": {
+      "name": "Laguna Azul",
+      "icon": "🔵",
+      "blurb": "The towers reflected from the north.",
+      "at": [
+        -50.86,
+        -72.72
+      ]
+    },
+    "CER": {
+      "name": "Cerro Paine trail",
+      "icon": "🥾",
+      "blurb": "A ridge trail above the lakes.",
+      "at": [
+        -50.95,
+        -72.96
+      ]
+    },
+    "CAS": {
+      "name": "Cascada Río Paine",
+      "icon": "💧",
+      "blurb": "A wide waterfall in the north of the park.",
+      "at": [
+        -50.85,
+        -72.85
+      ]
+    },
     "BAL": {
       "name": "Balmaceda and Serrano glaciers boat",
       "icon": "🛥️",
@@ -297,6 +396,24 @@
       "at": [
         -49.2,
         -74
+      ]
+    },
+    "SER": {
+      "name": "Serrano river boat",
+      "icon": "🚤",
+      "blurb": "Up the river to the park.",
+      "at": [
+        -51.33,
+        -73.11
+      ]
+    },
+    "BAL2": {
+      "name": "Balmaceda glacier walk",
+      "icon": "🧊",
+      "blurb": "A short walk to the ice.",
+      "at": [
+        -51.42,
+        -73.2
       ]
     },
     "CAL": {
@@ -342,6 +459,51 @@
       "at": [
         -49.2715,
         -73.043
+      ]
+    },
+    "LAP": {
+      "name": "Laguna Nimez",
+      "icon": "🦩",
+      "blurb": "Flamingos on the edge of El Calafate.",
+      "at": [
+        -50.33,
+        -72.27
+      ]
+    },
+    "CNT": {
+      "name": "Glaciarium",
+      "icon": "❄️",
+      "blurb": "The ice museum.",
+      "at": [
+        -50.33,
+        -72.33
+      ]
+    },
+    "ESP": {
+      "name": "Estancia Cristina",
+      "icon": "🐑",
+      "blurb": "A remote ranch reached by boat.",
+      "at": [
+        -49.95,
+        -73.14
+      ]
+    },
+    "CHO": {
+      "name": "Chorrillo del Salto",
+      "icon": "💦",
+      "blurb": "An easy waterfall near El Chaltén.",
+      "at": [
+        -49.28,
+        -72.93
+      ]
+    },
+    "LAT": {
+      "name": "Laguna Torre",
+      "icon": "🏔️",
+      "blurb": "Cerro Torre across the lake.",
+      "at": [
+        -49.32,
+        -73
       ]
     },
     "PUQ": {
@@ -425,25 +587,82 @@
         -70.37
       ]
     },
-    "$BUS": {
-      "name": "Bus to the park",
+    "PLA": {
+      "name": "Plaza de Armas and the Magellan statue",
+      "icon": "🗿",
+      "blurb": "Kiss the Indian's toe to return.",
+      "at": [
+        -53.163,
+        -70.908
+      ]
+    },
+    "REG": {
+      "name": "Regional museum in the Braun-Menéndez palace",
+      "icon": "🏰",
+      "blurb": "A wool baron's mansion.",
+      "at": [
+        -53.162,
+        -70.906
+      ]
+    },
+    "MIR2": {
+      "name": "Cerro de la Cruz lookout",
+      "icon": "🌄",
+      "blurb": "The Strait of Magellan from above.",
+      "at": [
+        -53.157,
+        -70.91
+      ]
+    },
+    "$PNB": {
+      "name": "Bus to Torres del Paine",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "Two hours into the park."
+    },
+    "$PSH": {
+      "name": "Park shuttle",
+      "icon": "🚐",
+      "blurb": "Laguna Amarga to the Pudeto pier."
     },
     "$CAT": {
-      "name": "Catamaran across Lake Pehoé",
+      "name": "Pehoé catamaran",
       "icon": "⛴️",
-      "blurb": "Lake catamaran."
+      "blurb": "Across the lake to the W trek."
     },
-    "$FER": {
-      "name": "Navimag ferry through the fjords",
-      "icon": "🛳️",
-      "blurb": "Fjord ferry."
+    "$GRB": {
+      "name": "Grey Lake boat",
+      "icon": "🚤",
+      "blurb": "Among the icebergs."
     },
-    "$CAR": {
-      "name": "4x4 rental",
-      "icon": "🚙",
-      "blurb": "4x4."
+    "$SER": {
+      "name": "Serrano river boat",
+      "icon": "🛥️",
+      "blurb": "Down the fjord and up the river."
+    },
+    "$CAL": {
+      "name": "Bus to El Calafate",
+      "icon": "🚌",
+      "blurb": "Over the border at Cerro Castillo."
+    },
+    "$CHB": {
+      "name": "Bus to El Chaltén",
+      "icon": "🚌",
+      "blurb": "North to the trekking capital."
+    },
+    "$ESB": {
+      "name": "Boat to Estancia Cristina",
+      "icon": "🛥️",
+      "blurb": "Across Lago Argentino."
+    },
+    "$PAB": {
+      "name": "Bus to Punta Arenas",
+      "icon": "🚌",
+      "blurb": "Three hours south across the steppe."
+    },
+    "$PIO": {
+      "name": "Fjord cruise to Pío XI",
+      "icon": "🚢",
+      "blurb": "North through the channels."
     }
   }
 }

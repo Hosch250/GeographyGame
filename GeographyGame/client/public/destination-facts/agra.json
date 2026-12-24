@@ -83,6 +83,15 @@
         78.042
       ]
     },
+    "TGJ": {
+      "name": "Tajganj lanes",
+      "icon": "🏘️",
+      "blurb": "The old craftsmen's quarter by the Taj's south gate.",
+      "at": [
+        27.168,
+        78.043
+      ]
+    },
     "FRT": {
       "name": "Agra Fort",
       "icon": "🏰",
@@ -128,6 +137,15 @@
         78.0205
       ]
     },
+    "AMS": {
+      "name": "Amar Singh Gate",
+      "icon": "🚪",
+      "blurb": "The fort's only open entrance.",
+      "at": [
+        27.177,
+        78.022
+      ]
+    },
     "BAB": {
       "name": "Baby Taj (Itimad-ud-Daulah)",
       "icon": "💎",
@@ -171,6 +189,15 @@
       "at": [
         27.177,
         78.039
+      ]
+    },
+    "ZBG": {
+      "name": "Zohra Bagh",
+      "icon": "🌳",
+      "blurb": "A ruined Mughal pleasure garden.",
+      "at": [
+        27.186,
+        78.033
       ]
     },
     "JMA": {
@@ -281,6 +308,33 @@
         78.009
       ]
     },
+    "GUR": {
+      "name": "Guru ka Taal",
+      "icon": "🛕",
+      "blurb": "A Sikh gurdwara on a Mughal reservoir.",
+      "at": [
+        27.229,
+        77.966
+      ]
+    },
+    "SHG": {
+      "name": "Shahi Hammam",
+      "icon": "🛁",
+      "blurb": "A 17th-century Mughal bathhouse.",
+      "at": [
+        27.183,
+        78.016
+      ]
+    },
+    "RAJ": {
+      "name": "Raja ki Mandi market",
+      "icon": "🛍️",
+      "blurb": "A busy local market by the station.",
+      "at": [
+        27.2,
+        78.004
+      ]
+    },
     "AKB": {
       "name": "Akbar's Tomb",
       "icon": "🏛️",
@@ -380,6 +434,15 @@
         77.52
       ]
     },
+    "CHM": {
+      "name": "Chambal river safari",
+      "icon": "🐊",
+      "blurb": "Gharials and river dolphins on the Chambal.",
+      "at": [
+        26.85,
+        78.6
+      ]
+    },
     "MAT": {
       "name": "Mathura, Krishna's birthplace",
       "icon": "🛕",
@@ -461,25 +524,124 @@
         77.9608
       ]
     },
-    "$TON": {
-      "name": "Tonga horse cart",
-      "icon": "🐴",
-      "blurb": "Horse-drawn carts carry visitors along the old city's streets and to the Taj gates."
+    "GOV": {
+      "name": "Govardhan hill parikrama",
+      "icon": "🙏",
+      "blurb": "The pilgrim walk around the sacred hill.",
+      "at": [
+        27.497,
+        77.463
+      ]
     },
-    "$AUT": {
-      "name": "Auto-rickshaw",
-      "icon": "🛺",
-      "blurb": "Three-wheeled auto-rickshaws, the quickest way around the city."
+    "VGH": {
+      "name": "Vishram Ghat, Mathura",
+      "icon": "🛕",
+      "blurb": "Evening aarti on the Yamuna at Krishna's birthplace.",
+      "at": [
+        27.505,
+        77.686
+      ]
+    },
+    "RRT": {
+      "name": "Radha Rani temple, Barsana",
+      "icon": "🛕",
+      "blurb": "A hilltop temple where the Lathmar Holi is played.",
+      "at": [
+        27.648,
+        77.379
+      ]
+    },
+    "JVP": {
+      "name": "Jai Vilas Palace, Gwalior",
+      "icon": "🏰",
+      "blurb": "A Scindia palace with chandeliers hung by elephants.",
+      "at": [
+        26.203,
+        78.169
+      ]
+    },
+    "BCE": {
+      "name": "Orchha cenotaphs",
+      "icon": "🏛️",
+      "blurb": "Royal chhatris on the Betwa river.",
+      "at": [
+        25.351,
+        78.641
+      ]
+    },
+    "LHG": {
+      "name": "Lohagarh Fort, Bharatpur",
+      "icon": "🏰",
+      "blurb": "The iron fort that held off the British.",
+      "at": [
+        27.218,
+        77.493
+      ]
+    },
+    "$TON": {
+      "name": "Tonga ride",
+      "icon": "🐎",
+      "blurb": "A horse cart between the Taj and the fort."
     },
     "$EVB": {
       "name": "Electric shuttle to the Taj",
       "icon": "🔋",
-      "blurb": "Polluting vehicles are banned near the Taj; electric buses run the last stretch."
+      "blurb": "No petrol cars near the Taj."
+    },
+    "$AUT": {
+      "name": "Auto rickshaw across the river",
+      "icon": "🛺",
+      "blurb": "Over the Yamuna to the Baby Taj."
+    },
+    "$CYR": {
+      "name": "Cycle rickshaw through the bazaars",
+      "icon": "🚲",
+      "blurb": "Down Kinari Bazaar to Jama Masjid."
+    },
+    "$CTB": {
+      "name": "City bus to Sikandra",
+      "icon": "🚌",
+      "blurb": "Up the Delhi road to Akbar's tomb."
+    },
+    "$FSB": {
+      "name": "Bus to Fatehpur Sikri",
+      "icon": "🚌",
+      "blurb": "An hour west to Akbar's city."
+    },
+    "$BHT": {
+      "name": "Bus to Bharatpur",
+      "icon": "🚌",
+      "blurb": "Across into Rajasthan."
+    },
+    "$WLD": {
+      "name": "Wildlife SOS jeep",
+      "icon": "🚙",
+      "blurb": "Out to the rescue centres."
+    },
+    "$MTB": {
+      "name": "Train to Mathura",
+      "icon": "🚆",
+      "blurb": "North to Krishna's country."
     },
     "$GTE": {
-      "name": "Gatimaan Express",
+      "name": "Gatimaan Express south",
       "icon": "🚄",
-      "blurb": "One of India's fastest trains, linking Delhi and Agra in under two hours."
+      "blurb": "India's fastest train, to Gwalior and Jhansi."
+    },
+    "$JPR": {
+      "name": "Bus to Jaipur road",
+      "icon": "🚌",
+      "blurb": "West along the Jaipur highway."
+    },
+    "$CHB": {
+      "name": "Jeep to the Chambal",
+      "icon": "🚙",
+      "blurb": "South-east to the ravines."
+    },
+    "$AIR": {
+      "name": "Taxi to Agra Airport",
+      "icon": "🚕",
+      "blurb": "Out to Kheria airfield."
     }
   }
 }

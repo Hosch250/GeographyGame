@@ -20,6 +20,33 @@
         -118.2396
       ]
     },
+    "UNS": {
+      "name": "Union Station",
+      "icon": "🚉",
+      "blurb": "A mission-style station of leather chairs and tiles.",
+      "at": [
+        34.056,
+        -118.236
+      ]
+    },
+    "CHT": {
+      "name": "Chinatown",
+      "icon": "🏮",
+      "blurb": "Dim sum and galleries in old Chinatown.",
+      "at": [
+        34.062,
+        -118.238
+      ]
+    },
+    "JAN": {
+      "name": "Japanese American National Museum",
+      "icon": "🏛️",
+      "blurb": "The story of Japanese Americans and the camps.",
+      "at": [
+        34.049,
+        -118.239
+      ]
+    },
     "ART": {
       "name": "Arts District",
       "icon": "🎨",
@@ -27,6 +54,24 @@
       "at": [
         34.0412,
         -118.2335
+      ]
+    },
+    "ACB": {
+      "name": "Angel City Brewery",
+      "icon": "🍺",
+      "blurb": "A brewery in an old wire factory.",
+      "at": [
+        34.046,
+        -118.233
+      ]
+    },
+    "HAW": {
+      "name": "Hauser & Wirth",
+      "icon": "🖼️",
+      "blurb": "A gallery in a former flour mill.",
+      "at": [
+        34.046,
+        -118.236
       ]
     },
     "GCM": {
@@ -63,6 +108,42 @@
       "at": [
         34.0478,
         -118.2497
+      ]
+    },
+    "ANF": {
+      "name": "Angels Flight",
+      "icon": "🚞",
+      "blurb": "The shortest railway in the world.",
+      "at": [
+        34.051,
+        -118.25
+      ]
+    },
+    "BRB": {
+      "name": "Bradbury Building",
+      "icon": "🏢",
+      "blurb": "A Victorian atrium from Blade Runner.",
+      "at": [
+        34.05,
+        -118.248
+      ]
+    },
+    "MOC": {
+      "name": "MOCA",
+      "icon": "🎨",
+      "blurb": "The Museum of Contemporary Art.",
+      "at": [
+        34.053,
+        -118.25
+      ]
+    },
+    "CHO": {
+      "name": "City Hall observation deck",
+      "icon": "🏛️",
+      "blurb": "A free view from the 27th floor.",
+      "at": [
+        34.054,
+        -118.243
       ]
     },
     "CRY": {
@@ -137,6 +218,15 @@
         -118.3006
       ]
     },
+    "KBQ": {
+      "name": "Korean barbecue",
+      "icon": "🥩",
+      "blurb": "Grill your own meat in K-town.",
+      "at": [
+        34.06,
+        -118.3
+      ]
+    },
     "LAC": {
       "name": "LACMA",
       "icon": "💡",
@@ -173,6 +263,15 @@
         -118.3613
       ]
     },
+    "FMK": {
+      "name": "Original Farmers Market",
+      "icon": "🧺",
+      "blurb": "Food stalls since 1934, by The Grove.",
+      "at": [
+        34.072,
+        -118.36
+      ]
+    },
     "MEL": {
       "name": "Melrose Avenue",
       "icon": "👟",
@@ -207,6 +306,33 @@
       "at": [
         34.1122,
         -118.3391
+      ]
+    },
+    "TCL": {
+      "name": "TCL Chinese Theatre",
+      "icon": "🎬",
+      "blurb": "Hand and footprints of the stars.",
+      "at": [
+        34.102,
+        -118.341
+      ]
+    },
+    "HFC": {
+      "name": "Hollywood Forever Cemetery",
+      "icon": "🪦",
+      "blurb": "Film-star graves and summer movie nights.",
+      "at": [
+        34.09,
+        -118.32
+      ]
+    },
+    "AMO": {
+      "name": "Amoeba Music",
+      "icon": "💿",
+      "blurb": "A giant record store.",
+      "at": [
+        34.098,
+        -118.329
       ]
     },
     "GPH": {
@@ -290,6 +416,33 @@
         -118.4695
       ]
     },
+    "TSP": {
+      "name": "Third Street Promenade",
+      "icon": "🛍️",
+      "blurb": "A pedestrian street of buskers.",
+      "at": [
+        34.016,
+        -118.497
+      ]
+    },
+    "ABK": {
+      "name": "Abbot Kinney Boulevard",
+      "icon": "☕",
+      "blurb": "Boutiques and coffee in Venice.",
+      "at": [
+        33.99,
+        -118.465
+      ]
+    },
+    "MUS": {
+      "name": "Muscle Beach",
+      "icon": "🏋️",
+      "blurb": "The outdoor gym on the boardwalk.",
+      "at": [
+        33.985,
+        -118.473
+      ]
+    },
     "GVI": {
       "name": "Getty Villa",
       "icon": "🏺",
@@ -335,6 +488,15 @@
         -118.4109
       ]
     },
+    "HER": {
+      "name": "Hermosa Beach",
+      "icon": "🏐",
+      "blurb": "Volleyball and a pier.",
+      "at": [
+        33.86,
+        -118.4
+      ]
+    },
     "SOF": {
       "name": "SoFi Stadium",
       "icon": "🏈",
@@ -353,6 +515,15 @@
         -118.287
       ]
     },
+    "IOW": {
+      "name": "Battleship Iowa",
+      "icon": "⚓",
+      "blurb": "A WWII battleship museum.",
+      "at": [
+        33.742,
+        -118.277
+      ]
+    },
     "LGB": {
       "name": "Long Beach (Queen Mary & Aquarium of the Pacific)",
       "icon": "🛳️",
@@ -360,6 +531,15 @@
       "at": [
         33.762,
         -118.1966
+      ]
+    },
+    "AQP": {
+      "name": "Aquarium of the Pacific",
+      "icon": "🐠",
+      "blurb": "Sharks and sea otters.",
+      "at": [
+        33.762,
+        -118.197
       ]
     },
     "CAT": {
@@ -396,6 +576,15 @@
       "at": [
         34.1613,
         -118.1676
+      ]
+    },
+    "OPA": {
+      "name": "Old Pasadena",
+      "icon": "🏘️",
+      "blurb": "Brick streets of shops and cafés.",
+      "at": [
+        34.145,
+        -118.15
       ]
     },
     "MWO": {
@@ -551,6 +740,56 @@
       "name": "Pacific Coast Highway drive",
       "icon": "🚗",
       "blurb": "California's Highway 1 hugs the coast through Malibu and beyond, one of the world's classic drives."
+    },
+    "$MB": {
+      "name": "Metro B Line",
+      "icon": "🚇",
+      "blurb": "The subway from Union Station to Hollywood and Universal City."
+    },
+    "$ME": {
+      "name": "Metro E Line",
+      "icon": "🚈",
+      "blurb": "Light rail from downtown to the beach."
+    },
+    "$MA": {
+      "name": "Metro A Line",
+      "icon": "🚈",
+      "blurb": "The long light-rail line from Pasadena to Long Beach."
+    },
+    "$MD": {
+      "name": "Metro D Line",
+      "icon": "🚇",
+      "blurb": "The Wilshire subway west to Museum Row."
+    },
+    "$BBB": {
+      "name": "Big Blue Bus",
+      "icon": "🚌",
+      "blurb": "Santa Monica's buses to Westwood and the airport."
+    },
+    "$CEX": {
+      "name": "Catalina Express",
+      "icon": "⛴️",
+      "blurb": "An hour across to Avalon."
+    },
+    "$TMB": {
+      "name": "Bus to Temecula",
+      "icon": "🚌",
+      "blurb": "South-east to wine country."
+    },
+    "$AVL": {
+      "name": "Metrolink Antelope Valley line",
+      "icon": "🚆",
+      "blurb": "North over the pass to the poppies."
+    },
+    "$JTB": {
+      "name": "Bus to Joshua Tree",
+      "icon": "🚌",
+      "blurb": "East into the desert."
+    },
+    "$SOB": {
+      "name": "Pacific Surfliner to Solvang",
+      "icon": "🚆",
+      "blurb": "North up the coast."
     }
   }
 }

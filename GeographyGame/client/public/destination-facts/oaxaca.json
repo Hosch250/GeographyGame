@@ -155,6 +155,24 @@
         -96.7235
       ]
     },
+    "CAR": {
+      "name": "Carmen Alto church",
+      "icon": "⛪",
+      "blurb": "A quiet church on the hill.",
+      "at": [
+        17.066,
+        -96.723
+      ]
+    },
+    "TRA": {
+      "name": "Teatro Macedonio Alcalá",
+      "icon": "🎭",
+      "blurb": "A belle-époque theatre.",
+      "at": [
+        17.063,
+        -96.722
+      ]
+    },
     "MBJ": {
       "name": "Mercado Benito Juárez",
       "icon": "🧺",
@@ -236,6 +254,24 @@
         -96.72
       ]
     },
+    "MEM": {
+      "name": "Memelas for breakfast",
+      "icon": "🫓",
+      "blurb": "Hand-pressed corn and black beans.",
+      "at": [
+        17.06,
+        -96.725
+      ]
+    },
+    "NIE": {
+      "name": "Nieve at the Soledad",
+      "icon": "🍧",
+      "blurb": "Sorbet in odd flavours.",
+      "at": [
+        17.062,
+        -96.73
+      ]
+    },
     "MAL": {
       "name": "Monte Albán",
       "icon": "🏛️",
@@ -279,6 +315,24 @@
       "at": [
         17.09,
         -96.78
+      ]
+    },
+    "DAI": {
+      "name": "Dainzú",
+      "icon": "🏺",
+      "blurb": "Ballplayer carvings on a hillside.",
+      "at": [
+        17,
+        -96.56
+      ]
+    },
+    "ZAA": {
+      "name": "Zaachila",
+      "icon": "🗿",
+      "blurb": "Painted tombs under the town.",
+      "at": [
+        16.95,
+        -96.75
       ]
     },
     "TEO": {
@@ -342,6 +396,24 @@
       "at": [
         16.87,
         -96.38
+      ]
+    },
+    "ATZ2": {
+      "name": "Atzompa green pottery",
+      "icon": "🏺",
+      "blurb": "Green-glazed clay.",
+      "at": [
+        17.1,
+        -96.78
+      ]
+    },
+    "SIT": {
+      "name": "San Antonino flower embroidery",
+      "icon": "🌸",
+      "blurb": "Blouses stitched with flowers.",
+      "at": [
+        16.92,
+        -96.72
       ]
     },
     "HIE": {
@@ -452,25 +524,69 @@
         -96.7266
       ]
     },
-    "$COL": {
-      "name": "Colectivo taxi",
-      "icon": "🚕",
-      "blurb": "Shared taxis."
+    "SAL": {
+      "name": "Salina Cruz and the Isthmus",
+      "icon": "🌬️",
+      "blurb": "Windy Tehuantepec and Zapotec markets.",
+      "at": [
+        16.17,
+        -95.2
+      ]
     },
-    "$ADO": {
-      "name": "ADO bus",
+    "$WLK": {
+      "name": "Andador walking",
+      "icon": "🚶",
+      "blurb": "Down the pedestrian streets."
+    },
+    "$COL": {
+      "name": "Colectivo east to Tlacolula",
+      "icon": "🚕",
+      "blurb": "Shared taxis out the Mitla road."
+    },
+    "$COS": {
+      "name": "Colectivo south to Ocotlán",
+      "icon": "🚕",
+      "blurb": "Down the craft-village valley."
+    },
+    "$MAB": {
+      "name": "Monte Albán shuttle",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "Up to the hilltop city."
+    },
+    "$HIE": {
+      "name": "Van to Hierve el Agua",
+      "icon": "🚐",
+      "blurb": "Up the mountain road from Mitla."
+    },
+    "$SNT": {
+      "name": "Van to the Sierra Norte",
+      "icon": "🚐",
+      "blurb": "Into the cloud forest."
+    },
+    "$APO": {
+      "name": "Van to the Mixteca",
+      "icon": "🚐",
+      "blurb": "North to Apoala."
     },
     "$VAN": {
-      "name": "Mountain van to the coast",
+      "name": "Van over the Sierra Sur",
       "icon": "🚐",
-      "blurb": "Mountain vans."
+      "blurb": "The winding road to the coast."
+    },
+    "$ADO": {
+      "name": "ADO bus to the coast",
+      "icon": "🚌",
+      "blurb": "East via the Isthmus."
+    },
+    "$CST": {
+      "name": "Coast colectivo",
+      "icon": "🚕",
+      "blurb": "Up and down Highway 200."
     },
     "$FLT": {
-      "name": "Small-plane flight to the coast",
-      "icon": "🛩️",
-      "blurb": "Small planes."
+      "name": "Flight to Puerto Escondido",
+      "icon": "✈️",
+      "blurb": "Over the mountains in 40 minutes."
     }
   }
 }

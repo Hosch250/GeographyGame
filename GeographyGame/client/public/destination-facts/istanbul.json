@@ -38,6 +38,51 @@
         28.975
       ]
     },
+    "LHS": {
+      "name": "Little Hagia Sophia",
+      "icon": "🕌",
+      "blurb": "A sixth-century church that inspired the great one.",
+      "at": [
+        41.003,
+        28.973
+      ]
+    },
+    "TIA": {
+      "name": "Turkish and Islamic Arts Museum",
+      "icon": "🧶",
+      "blurb": "Carpets in İbrahim Paşa's palace.",
+      "at": [
+        41.006,
+        28.975
+      ]
+    },
+    "ARA": {
+      "name": "Arasta Bazaar",
+      "icon": "🧺",
+      "blurb": "A quiet bazaar behind the Blue Mosque.",
+      "at": [
+        41.005,
+        28.977
+      ]
+    },
+    "MOS": {
+      "name": "Great Palace Mosaic Museum",
+      "icon": "🖼️",
+      "blurb": "Byzantine floor mosaics of hunters and beasts.",
+      "at": [
+        41.004,
+        28.977
+      ]
+    },
+    "KOF": {
+      "name": "Sultanahmet köfte",
+      "icon": "🍢",
+      "blurb": "Meatballs with bean salad since 1920.",
+      "at": [
+        41.008,
+        28.976
+      ]
+    },
     "TOP": {
       "name": "Topkapı Palace",
       "icon": "👑",
@@ -65,6 +110,15 @@
         28.9811
       ]
     },
+    "SOG": {
+      "name": "Soğukçeşme Street",
+      "icon": "🏘️",
+      "blurb": "Wooden Ottoman houses by the palace walls.",
+      "at": [
+        41.009,
+        28.98
+      ]
+    },
     "SEM": {
       "name": "Whirling dervishes (Hodjapasha)",
       "icon": "🌀",
@@ -72,6 +126,33 @@
       "at": [
         41.0151,
         28.976
+      ]
+    },
+    "SIR": {
+      "name": "Sirkeci station",
+      "icon": "🚂",
+      "blurb": "The end of the Orient Express line.",
+      "at": [
+        41.015,
+        28.977
+      ]
+    },
+    "HOC": {
+      "name": "Hocapaşa food street",
+      "icon": "🍲",
+      "blurb": "Lunch houses in a lane by the station.",
+      "at": [
+        41.014,
+        28.975
+      ]
+    },
+    "BEK": {
+      "name": "Balık ekmek at Eminönü",
+      "icon": "🐟",
+      "blurb": "Fish sandwiches grilled on rocking boats.",
+      "at": [
+        41.017,
+        28.972
       ]
     },
     "GBZ": {
@@ -119,6 +200,42 @@
         28.9716
       ]
     },
+    "VAL": {
+      "name": "Büyük Valide Han rooftop",
+      "icon": "🏚️",
+      "blurb": "A crumbling caravanserai roof with a view.",
+      "at": [
+        41.012,
+        28.969
+      ]
+    },
+    "MAH": {
+      "name": "Mahmutpaşa market",
+      "icon": "🛍️",
+      "blurb": "The locals' crowded shopping slope.",
+      "at": [
+        41.012,
+        28.971
+      ]
+    },
+    "SEH": {
+      "name": "Şehzade Mosque",
+      "icon": "🕌",
+      "blurb": "Sinan's first great mosque.",
+      "at": [
+        41.013,
+        28.956
+      ]
+    },
+    "VLN": {
+      "name": "Valens Aqueduct",
+      "icon": "🏛️",
+      "blurb": "A Roman aqueduct over a busy road.",
+      "at": [
+        41.016,
+        28.955
+      ]
+    },
     "GAL": {
       "name": "Galata Tower",
       "icon": "🗼",
@@ -155,6 +272,33 @@
         28.975
       ]
     },
+    "SAL": {
+      "name": "SALT Galata",
+      "icon": "📚",
+      "blurb": "A library in the old Ottoman Bank.",
+      "at": [
+        41.023,
+        28.974
+      ]
+    },
+    "KAM": {
+      "name": "Kamondo Stairs",
+      "icon": "🪜",
+      "blurb": "Art nouveau stairs down to Karaköy.",
+      "at": [
+        41.024,
+        28.974
+      ]
+    },
+    "BAK": {
+      "name": "Karaköy baklava",
+      "icon": "🍯",
+      "blurb": "Pistachio baklava at Güllüoğlu.",
+      "at": [
+        41.023,
+        28.978
+      ]
+    },
     "ISK": {
       "name": "İstiklal Avenue & the nostalgic tram",
       "icon": "🚋",
@@ -182,6 +326,33 @@
         28.9748
       ]
     },
+    "CUK": {
+      "name": "Çukurcuma antiques",
+      "icon": "🪑",
+      "blurb": "Antique shops on steep streets.",
+      "at": [
+        41.03,
+        28.98
+      ]
+    },
+    "CIH": {
+      "name": "Cihangir cafés",
+      "icon": "☕",
+      "blurb": "Bohemian cafés and many cats.",
+      "at": [
+        41.03,
+        28.985
+      ]
+    },
+    "INN": {
+      "name": "Museum of Innocence",
+      "icon": "🏛️",
+      "blurb": "Orhan Pamuk's museum of a novel.",
+      "at": [
+        41.03,
+        28.979
+      ]
+    },
     "DOL": {
       "name": "Dolmabahçe Palace",
       "icon": "🏛️",
@@ -198,6 +369,24 @@
       "at": [
         41.0405,
         29.0045
+      ]
+    },
+    "NAV": {
+      "name": "Naval Museum",
+      "icon": "⚓",
+      "blurb": "Sultans' caiques and naval history.",
+      "at": [
+        41.042,
+        29.005
+      ]
+    },
+    "YIL": {
+      "name": "Yıldız Park",
+      "icon": "🌳",
+      "blurb": "A hillside palace park.",
+      "at": [
+        41.048,
+        29.012
       ]
     },
     "ORT": {
@@ -227,6 +416,15 @@
         29.044
       ]
     },
+    "ARN": {
+      "name": "Arnavutköy",
+      "icon": "🏠",
+      "blurb": "Wooden mansions on the Bosphorus.",
+      "at": [
+        41.068,
+        29.043
+      ]
+    },
     "BAL": {
       "name": "Balat & Fener colourful streets",
       "icon": "🏘️",
@@ -254,6 +452,24 @@
         28.934
       ]
     },
+    "FEN": {
+      "name": "Greek Orthodox Patriarchate",
+      "icon": "⛪",
+      "blurb": "The seat of the Ecumenical Patriarch.",
+      "at": [
+        41.029,
+        28.952
+      ]
+    },
+    "BUL": {
+      "name": "Bulgarian Iron Church",
+      "icon": "⛪",
+      "blurb": "A church cast in iron in Vienna.",
+      "at": [
+        41.03,
+        28.95
+      ]
+    },
     "WAL": {
       "name": "Theodosian Walls",
       "icon": "🧱",
@@ -279,6 +495,15 @@
       "at": [
         40.981,
         29.027
+      ]
+    },
+    "BAG": {
+      "name": "Bağdat Avenue",
+      "icon": "🛍️",
+      "blurb": "A long avenue of shops and cafés.",
+      "at": [
+        40.97,
+        29.06
       ]
     },
     "USK": {
@@ -315,6 +540,15 @@
       "at": [
         41.0425,
         29.04
+      ]
+    },
+    "KUZ": {
+      "name": "Kuzguncuk",
+      "icon": "🏘️",
+      "blurb": "A village of churches, synagogues and mosques.",
+      "at": [
+        41.034,
+        29.033
       ]
     },
     "IST": {
@@ -434,20 +668,50 @@
         34.829
       ]
     },
-    "$BF": {
-      "name": "Bosphorus ferry",
-      "icon": "⛴️",
-      "blurb": "Ferries cross the Bosphorus between Europe and Asia, with tea served on deck."
-    },
-    "$MR": {
-      "name": "Marmaray rail tunnel",
-      "icon": "🚇",
-      "blurb": "A railway tunnel under the Bosphorus, linking Europe and Asia since 2013."
-    },
     "$FY": {
       "name": "Fast ferry from Yenikapı",
       "icon": "🚤",
       "blurb": "Fast ferries cross the Sea of Marmara from Yenikapı to Bursa and Yalova."
+    },
+    "$T1": {
+      "name": "T1 tram",
+      "icon": "🚋",
+      "blurb": "The tram from Sultanahmet over the Galata Bridge to Kabataş."
+    },
+    "$M2": {
+      "name": "M2 metro",
+      "icon": "🚇",
+      "blurb": "Under the Golden Horn to Taksim."
+    },
+    "$FUN": {
+      "name": "Kabataş funicular",
+      "icon": "🚞",
+      "blurb": "A short ride from Taksim down to the water."
+    },
+    "$MAR": {
+      "name": "Marmaray",
+      "icon": "🚆",
+      "blurb": "The rail tunnel under the Bosphorus."
+    },
+    "$BF": {
+      "name": "Bosphorus ferry",
+      "icon": "⛴️",
+      "blurb": "City ferries criss-crossing the strait."
+    },
+    "$BAL": {
+      "name": "Bus along the Golden Horn",
+      "icon": "🚌",
+      "blurb": "Buses up the Golden Horn to Fener and Balat."
+    },
+    "$M11": {
+      "name": "M11 airport metro",
+      "icon": "🚇",
+      "blurb": "The fast line from the new airport."
+    },
+    "$IZB": {
+      "name": "Bus to İznik",
+      "icon": "🚌",
+      "blurb": "Round the gulf to the tile town."
     }
   }
 }

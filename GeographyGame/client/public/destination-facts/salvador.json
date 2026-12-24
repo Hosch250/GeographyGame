@@ -128,6 +128,114 @@
         -38.5098
       ]
     },
+    "MUS": {
+      "name": "Museu da Misericórdia",
+      "icon": "🏛️",
+      "blurb": "A Baroque charity hospital, now a museum.",
+      "at": [
+        -12.972,
+        -38.511
+      ]
+    },
+    "CAS": {
+      "name": "Casa do Benin",
+      "icon": "🏠",
+      "blurb": "The ties between Bahia and West Africa.",
+      "at": [
+        -12.971,
+        -38.508
+      ]
+    },
+    "CRA": {
+      "name": "Carmo convent",
+      "icon": "⛪",
+      "blurb": "A hilltop convent above the old town.",
+      "at": [
+        -12.969,
+        -38.506
+      ]
+    },
+    "SAM": {
+      "name": "Santo Antônio Além do Carmo",
+      "icon": "🏘️",
+      "blurb": "A quiet quarter of pastel houses and bay views.",
+      "at": [
+        -12.965,
+        -38.505
+      ]
+    },
+    "BIM": {
+      "name": "Berimbau workshop",
+      "icon": "🪕",
+      "blurb": "Watch the capoeira bow made and play it.",
+      "at": [
+        -12.971,
+        -38.509
+      ]
+    },
+    "TAP": {
+      "name": "Tapioca breakfast",
+      "icon": "🥞",
+      "blurb": "Coconut tapioca crêpes from a street stall.",
+      "at": [
+        -12.972,
+        -38.51
+      ]
+    },
+    "OTE": {
+      "name": "Ordem Terceira church",
+      "icon": "⛪",
+      "blurb": "A façade carved in sandstone, rediscovered under plaster.",
+      "at": [
+        -12.973,
+        -38.509
+      ]
+    },
+    "DIQ": {
+      "name": "Dique do Tororó orixás",
+      "icon": "🗿",
+      "blurb": "Giant orixá statues standing in a lake.",
+      "at": [
+        -12.983,
+        -38.505
+      ]
+    },
+    "TCA": {
+      "name": "Campo Grande & Teatro Castro Alves",
+      "icon": "🎭",
+      "blurb": "A park square and the city's great theatre.",
+      "at": [
+        -12.987,
+        -38.52
+      ]
+    },
+    "FNV": {
+      "name": "Fonte Nova arena tour",
+      "icon": "⚽",
+      "blurb": "The World Cup stadium by the lake.",
+      "at": [
+        -12.979,
+        -38.504
+      ]
+    },
+    "MAB": {
+      "name": "Museu de Arte da Bahia",
+      "icon": "🖼️",
+      "blurb": "Colonial art and furniture in a mansion.",
+      "at": [
+        -12.988,
+        -38.52
+      ]
+    },
+    "ROD": {
+      "name": "Salvador bus station",
+      "icon": "🚌",
+      "blurb": "Coaches inland and down the coast.",
+      "at": [
+        -12.979,
+        -38.466
+      ]
+    },
     "LAC": {
       "name": "Lacerda Elevator",
       "icon": "🛗",
@@ -189,6 +297,51 @@
       "at": [
         -12.929,
         -38.516
+      ]
+    },
+    "CON": {
+      "name": "Conceição da Praia church",
+      "icon": "⛪",
+      "blurb": "A church built of Portuguese stone shipped as ballast.",
+      "at": [
+        -12.976,
+        -38.514
+      ]
+    },
+    "FOR": {
+      "name": "São Marcelo fort",
+      "icon": "🏰",
+      "blurb": "A round fort out in the harbour.",
+      "at": [
+        -12.974,
+        -38.518
+      ]
+    },
+    "GRF": {
+      "name": "Comércio street art",
+      "icon": "🎨",
+      "blurb": "Murals on the old trading district's warehouses.",
+      "at": [
+        -12.97,
+        -38.512
+      ]
+    },
+    "ELT": {
+      "name": "Taboão elevator & stairs",
+      "icon": "🪜",
+      "blurb": "The old link between upper and lower city.",
+      "at": [
+        -12.972,
+        -38.513
+      ]
+    },
+    "GAM": {
+      "name": "Gamboa de Baixo",
+      "icon": "🛶",
+      "blurb": "A fishing village under the cliffs.",
+      "at": [
+        -12.985,
+        -38.525
       ]
     },
     "FAR": {
@@ -261,6 +414,78 @@
       "at": [
         -13.008,
         -38.525
+      ]
+    },
+    "OND": {
+      "name": "Ondina beach",
+      "icon": "🏖️",
+      "blurb": "A city beach of rock pools.",
+      "at": [
+        -13.01,
+        -38.51
+      ]
+    },
+    "CRI": {
+      "name": "Cristo da Barra",
+      "icon": "✝️",
+      "blurb": "A hilltop Christ over Barra's beaches.",
+      "at": [
+        -13.008,
+        -38.517
+      ]
+    },
+    "JAL": {
+      "name": "Jardim de Alah",
+      "icon": "🌴",
+      "blurb": "A palm-lined beach park.",
+      "at": [
+        -12.995,
+        -38.44
+      ]
+    },
+    "PIT": {
+      "name": "Pituba promenade",
+      "icon": "🚲",
+      "blurb": "A long seafront cycle path.",
+      "at": [
+        -13,
+        -38.45
+      ]
+    },
+    "DIN": {
+      "name": "Acarajé da Dinha",
+      "icon": "🍤",
+      "blurb": "The most famous acarajé stand in town.",
+      "at": [
+        -13.012,
+        -38.49
+      ]
+    },
+    "CRV": {
+      "name": "Casa do Rio Vermelho",
+      "icon": "🏠",
+      "blurb": "Jorge Amado and Zélia Gattai's home.",
+      "at": [
+        -13.01,
+        -38.488
+      ]
+    },
+    "MRV": {
+      "name": "Rio Vermelho fish market",
+      "icon": "🐟",
+      "blurb": "Fresh catch and bars by Iemanjá's house.",
+      "at": [
+        -13.012,
+        -38.487
+      ]
+    },
+    "PDC": {
+      "name": "Parque da Cidade",
+      "icon": "🌳",
+      "blurb": "The city's big green park.",
+      "at": [
+        -12.995,
+        -38.465
       ]
     },
     "ITA": {
@@ -353,6 +578,15 @@
         -37.34
       ]
     },
+    "ARE": {
+      "name": "Arembepe hippie village",
+      "icon": "☮️",
+      "blurb": "A beach village where Janis Joplin stayed.",
+      "at": [
+        -12.76,
+        -38.17
+      ]
+    },
     "MOR": {
       "name": "Morro de São Paulo",
       "icon": "🏝️",
@@ -407,6 +641,33 @@
         -38.3225
       ]
     },
+    "VAL": {
+      "name": "Valença river port",
+      "icon": "⛵",
+      "blurb": "Where boats leave for Morro and Boipeba.",
+      "at": [
+        -13.37,
+        -39.073
+      ]
+    },
+    "ILH": {
+      "name": "Ilhéus",
+      "icon": "🍫",
+      "blurb": "Jorge Amado's cacao port town.",
+      "at": [
+        -14.789,
+        -39.049
+      ]
+    },
+    "LEN": {
+      "name": "Lençóis",
+      "icon": "🏘️",
+      "blurb": "An old diamond town at the gate to the Chapada.",
+      "at": [
+        -12.563,
+        -41.389
+      ]
+    },
     "$MET": {
       "name": "Salvador Metro",
       "icon": "🚇",
@@ -426,6 +687,41 @@
       "name": "Catamaran to Morro de São Paulo",
       "icon": "⛴️",
       "blurb": "Catamaran."
+    },
+    "$NCB": {
+      "name": "Bus to the north coast",
+      "icon": "🚌",
+      "blurb": "Linha Verde buses up the coast."
+    },
+    "$ONI": {
+      "name": "City bus to Barra",
+      "icon": "🚌",
+      "blurb": "From Campo Grande down the Corredor da Vitória to Barra and the beaches."
+    },
+    "$BAY": {
+      "name": "Boat round the bay islands",
+      "icon": "⛵",
+      "blurb": "From the Mercado Modelo pier."
+    },
+    "$LEB": {
+      "name": "Bus to Lençóis",
+      "icon": "🚌",
+      "blurb": "Six hours inland to the table mountains."
+    },
+    "$VLB": {
+      "name": "Bus to Valença",
+      "icon": "🚌",
+      "blurb": "South to the boats for the islands."
+    },
+    "$ILB": {
+      "name": "Bus to Ilhéus and Itacaré",
+      "icon": "🚌",
+      "blurb": "Down the cacao coast."
+    },
+    "$FLT": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "An hour south to Ilhéus."
     }
   }
 }

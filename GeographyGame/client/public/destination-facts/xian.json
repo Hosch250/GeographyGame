@@ -128,6 +128,24 @@
         108.952
       ]
     },
+    "CGT": {
+      "name": "City God Temple",
+      "icon": "⛩️",
+      "blurb": "A Ming temple off a busy street.",
+      "at": [
+        34.262,
+        108.944
+      ]
+    },
+    "WOL": {
+      "name": "Wolong Temple",
+      "icon": "🛕",
+      "blurb": "A working Buddhist temple inside the walls.",
+      "at": [
+        34.26,
+        108.958
+      ]
+    },
     "MUQ": {
       "name": "Muslim Quarter night food",
       "icon": "🍢",
@@ -180,6 +198,33 @@
       "at": [
         34.26,
         108.945
+      ]
+    },
+    "GAO": {
+      "name": "Gao family courtyard",
+      "icon": "🏠",
+      "blurb": "A Ming scholar's courtyard home with shadow puppets.",
+      "at": [
+        34.264,
+        108.94
+      ]
+    },
+    "PER": {
+      "name": "Persimmon cakes",
+      "icon": "🥮",
+      "blurb": "Fried persimmon cakes from a street stall.",
+      "at": [
+        34.264,
+        108.941
+      ]
+    },
+    "GTB": {
+      "name": "Guantang soup dumplings",
+      "icon": "🥟",
+      "blurb": "Dumplings you drink through a straw.",
+      "at": [
+        34.263,
+        108.942
       ]
     },
     "BGP": {
@@ -252,6 +297,15 @@
       "at": [
         34.2,
         108.985
+      ]
+    },
+    "TWM": {
+      "name": "Tang West Market Museum",
+      "icon": "🐫",
+      "blurb": "Where the Silk Road caravans traded.",
+      "at": [
+        34.253,
+        108.9
       ]
     },
     "GUA": {
@@ -380,6 +434,24 @@
         109.048
       ]
     },
+    "DMP": {
+      "name": "Daming Palace site",
+      "icon": "🏯",
+      "blurb": "The vast park of the Tang emperors' palace.",
+      "at": [
+        34.289,
+        108.958
+      ]
+    },
+    "SHA": {
+      "name": "Shaanxi folk opera",
+      "icon": "🎭",
+      "blurb": "Qinqiang opera at a local theatre.",
+      "at": [
+        34.258,
+        108.947
+      ]
+    },
     "HSH": {
       "name": "Mount Hua plank walk",
       "icon": "🧗",
@@ -461,25 +533,70 @@
         108.7516
       ]
     },
-    "$MET": {
-      "name": "Xi'an Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
-    },
     "$BIK": {
-      "name": "City wall bike",
+      "name": "Bike on the walls",
       "icon": "🚲",
-      "blurb": "Bike."
+      "blurb": "Fourteen kilometres round the top of the wall."
     },
-    "$BUS": {
-      "name": "Tourist Bus 5 to the warriors",
+    "$L2": {
+      "name": "Metro Line 2",
+      "icon": "🚇",
+      "blurb": "North to south under the Bell Tower."
+    },
+    "$L1": {
+      "name": "Metro Line 1",
+      "icon": "🚇",
+      "blurb": "East to west past Banpo."
+    },
+    "$L4": {
+      "name": "Metro Line 4",
+      "icon": "🚇",
+      "blurb": "From the Big Wild Goose Pagoda north to the palace site."
+    },
+    "$AIR": {
+      "name": "Airport shuttle bus",
       "icon": "🚌",
-      "blurb": "Tourist bus."
+      "blurb": "From Xianyang airport to the Bell Tower."
     },
-    "$CRH": {
-      "name": "High-speed rail from Xi'an North",
+    "$T5": {
+      "name": "Tourist bus 5",
+      "icon": "🚌",
+      "blurb": "From the station east to the warriors."
+    },
+    "$L9": {
+      "name": "Metro Line 9",
+      "icon": "🚇",
+      "blurb": "East to Lintong and the Huaqing hot springs."
+    },
+    "$TBW": {
+      "name": "Western tour bus",
+      "icon": "🚌",
+      "blurb": "West to the Tang tombs and Famen Temple."
+    },
+    "$GHE": {
+      "name": "High-speed train east",
       "icon": "🚄",
-      "blurb": "High-speed rail."
+      "blurb": "Down the Wei valley to Mount Hua and Luoyang."
+    },
+    "$GPY": {
+      "name": "Train to Pingyao",
+      "icon": "🚄",
+      "blurb": "North-east to the walled town."
+    },
+    "$GYA": {
+      "name": "Train to Yan'an",
+      "icon": "🚆",
+      "blurb": "North onto the loess plateau."
+    },
+    "$BTB": {
+      "name": "Bus to Taibai",
+      "icon": "🚌",
+      "blurb": "West into the Qinling mountains."
+    },
+    "$BZN": {
+      "name": "Bus to the Zhongnan Mountains",
+      "icon": "🚌",
+      "blurb": "South to the hermits' mountains."
     }
   }
 }

@@ -110,6 +110,78 @@
         -68.7929
       ]
     },
+    "PSA": {
+      "name": "Peatonal Sarmiento",
+      "icon": "☕",
+      "blurb": "The café-lined pedestrian street.",
+      "at": [
+        -32.889,
+        -68.84
+      ]
+    },
+    "PCE": {
+      "name": "Parque Central",
+      "icon": "🌳",
+      "blurb": "A park on the old railway yards.",
+      "at": [
+        -32.878,
+        -68.842
+      ]
+    },
+    "MPC": {
+      "name": "Museo del Pasado Cuyano",
+      "icon": "🏛️",
+      "blurb": "A colonial mansion of regional history.",
+      "at": [
+        -32.887,
+        -68.843
+      ]
+    },
+    "TIN": {
+      "name": "Teatro Independencia",
+      "icon": "🎭",
+      "blurb": "The city's 1925 theatre.",
+      "at": [
+        -32.892,
+        -68.846
+      ]
+    },
+    "BSF": {
+      "name": "Basílica de San Francisco",
+      "icon": "⛪",
+      "blurb": "Home of the Virgin of Cuyo.",
+      "at": [
+        -32.883,
+        -68.834
+      ]
+    },
+    "ECV": {
+      "name": "Avenida Emilio Civit",
+      "icon": "🏡",
+      "blurb": "Belle époque mansions to the park gates.",
+      "at": [
+        -32.891,
+        -68.856
+      ]
+    },
+    "EMN": {
+      "name": "Empanadas mendocinas",
+      "icon": "🥟",
+      "blurb": "Baked empanadas with onion and olive.",
+      "at": [
+        -32.889,
+        -68.845
+      ]
+    },
+    "ECO": {
+      "name": "Ecoparque",
+      "icon": "🦙",
+      "blurb": "The old zoo turned wildlife rescue park.",
+      "at": [
+        -32.894,
+        -68.873
+      ]
+    },
     "CAT": {
       "name": "Catena Zapata pyramid winery",
       "icon": "🔺",
@@ -173,6 +245,33 @@
         -69.11
       ]
     },
+    "CHC": {
+      "name": "Chacras de Coria",
+      "icon": "🏘️",
+      "blurb": "A leafy village of wine bars.",
+      "at": [
+        -32.987,
+        -68.871
+      ]
+    },
+    "RUC": {
+      "name": "Lunch at a Luján winery",
+      "icon": "🍷",
+      "blurb": "A long tasting lunch among the vines.",
+      "at": [
+        -33.033,
+        -68.853
+      ]
+    },
+    "LGD": {
+      "name": "Lagarde winery",
+      "icon": "🍇",
+      "blurb": "A family bodega from 1897.",
+      "at": [
+        -32.991,
+        -68.869
+      ]
+    },
     "MAI": {
       "name": "Maipú bodegas",
       "icon": "🍷",
@@ -198,6 +297,33 @@
       "at": [
         -33.01,
         -68.85
+      ]
+    },
+    "TRP": {
+      "name": "Trapiche winery",
+      "icon": "🏭",
+      "blurb": "A restored railway-side bodega.",
+      "at": [
+        -32.962,
+        -68.729
+      ]
+    },
+    "LAU": {
+      "name": "Olive oil at Laur",
+      "icon": "🫒",
+      "blurb": "Olive oil tasting in century-old groves.",
+      "at": [
+        -32.976,
+        -68.78
+      ]
+    },
+    "GIO": {
+      "name": "Historic Bodega Giol",
+      "icon": "🍾",
+      "blurb": "Once the world's biggest winery.",
+      "at": [
+        -32.958,
+        -68.785
       ]
     },
     "UCO": {
@@ -252,6 +378,24 @@
       "at": [
         -34.16,
         -69.7
+      ]
+    },
+    "CLS": {
+      "name": "Clos de los Siete",
+      "icon": "🏔️",
+      "blurb": "Wineries under the high Andes.",
+      "at": [
+        -33.629,
+        -69.172
+      ]
+    },
+    "DBQ": {
+      "name": "Domaine Bousquet",
+      "icon": "🌿",
+      "blurb": "An organic winery in Tupungato.",
+      "at": [
+        -33.573,
+        -69.181
       ]
     },
     "POT": {
@@ -416,25 +560,77 @@
         -69.82
       ]
     },
+    "VGR": {
+      "name": "Valle Grande",
+      "icon": "🚣",
+      "blurb": "A canyon reservoir for kayaks and rafts.",
+      "at": [
+        -34.838,
+        -68.513
+      ]
+    },
+    "SRW": {
+      "name": "San Rafael wine route",
+      "icon": "🍷",
+      "blurb": "Family bodegas along the Atuel.",
+      "at": [
+        -34.62,
+        -68.33
+      ]
+    },
+    "MLG": {
+      "name": "Malargüe town",
+      "icon": "🏘️",
+      "blurb": "A frontier town under the volcanoes.",
+      "at": [
+        -35.47,
+        -69.58
+      ]
+    },
     "$MET": {
       "name": "Metrotranvía",
       "icon": "🚋",
-      "blurb": "Light rail."
+      "blurb": "The light rail from the centre to Maipú."
     },
-    "$BUS": {
-      "name": "Andesmar bus",
+    "$BLU": {
+      "name": "Bus to Luján and Chacras",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "South to the old wine villages."
+    },
+    "$UCO": {
+      "name": "Bus to the Uco Valley",
+      "icon": "🚌",
+      "blurb": "South to Tunuyán and Tupungato."
     },
     "$BAN": {
-      "name": "Bus over the Andes to Santiago",
+      "name": "Bus over the Andes",
       "icon": "🚌",
-      "blurb": "Bus to Chile."
+      "blurb": "The international bus towards Chile."
     },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "Rental car."
+    "$VIL": {
+      "name": "Road over the Caracoles",
+      "icon": "🚐",
+      "blurb": "Through Villavicencio and its 365 curves."
+    },
+    "$BSR": {
+      "name": "Bus to San Rafael",
+      "icon": "🚌",
+      "blurb": "South across the plains to San Rafael."
+    },
+    "$BSM": {
+      "name": "Bus south to Malargüe",
+      "icon": "🚌",
+      "blurb": "Down Ruta 40 from San Rafael."
+    },
+    "$LLS": {
+      "name": "Ski shuttle to Las Leñas",
+      "icon": "🚐",
+      "blurb": "Up to the slopes."
+    },
+    "$LGD": {
+      "name": "4WD to Laguna del Diamante",
+      "icon": "🚙",
+      "blurb": "Up into the volcanic lake country."
     }
   }
 }

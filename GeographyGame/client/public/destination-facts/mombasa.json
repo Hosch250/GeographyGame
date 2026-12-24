@@ -137,6 +137,60 @@
         39.5942
       ]
     },
+    "NDI": {
+      "name": "Ndia Kuu street",
+      "icon": "🚪",
+      "blurb": "Carved Swahili doors on the old main street.",
+      "at": [
+        -4.063,
+        39.679
+      ]
+    },
+    "BOM": {
+      "name": "Bombolulu workshops",
+      "icon": "🧵",
+      "blurb": "Crafts by disabled artisans.",
+      "at": [
+        -4.01,
+        39.69
+      ]
+    },
+    "AKA": {
+      "name": "Akamba woodcarvers",
+      "icon": "🪵",
+      "blurb": "Hundreds of carvers at Changamwe.",
+      "at": [
+        -4.03,
+        39.66
+      ]
+    },
+    "LIC": {
+      "name": "Likoni ferry crossing",
+      "icon": "⛴️",
+      "blurb": "The busiest ferry in East Africa.",
+      "at": [
+        -4.08,
+        39.66
+      ]
+    },
+    "COF": {
+      "name": "Swahili coffee on the street",
+      "icon": "☕",
+      "blurb": "Kahawa chungu from brass pots.",
+      "at": [
+        -4.062,
+        39.678
+      ]
+    },
+    "MSJ": {
+      "name": "Mombasa Golf Club and lighthouse",
+      "icon": "⛳",
+      "blurb": "The old lighthouse on the point.",
+      "at": [
+        -4.07,
+        39.68
+      ]
+    },
     "NYA": {
       "name": "Nyali Beach",
       "icon": "🏖️",
@@ -263,6 +317,51 @@
         40.05
       ]
     },
+    "NGU": {
+      "name": "Nguuni nature sanctuary",
+      "icon": "🦒",
+      "blurb": "Giraffes and ostriches at sunset.",
+      "at": [
+        -3.96,
+        39.73
+      ]
+    },
+    "KUR": {
+      "name": "Kuruwitu marine reserve",
+      "icon": "🐠",
+      "blurb": "Community-run coral reef.",
+      "at": [
+        -3.83,
+        39.83
+      ]
+    },
+    "VIP": {
+      "name": "Vipingo beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach north of Mtwapa.",
+      "at": [
+        -3.81,
+        39.83
+      ]
+    },
+    "TAK": {
+      "name": "Takaungu",
+      "icon": "🛖",
+      "blurb": "A sleepy Swahili village on a creek.",
+      "at": [
+        -3.68,
+        39.86
+      ]
+    },
+    "MID": {
+      "name": "Mida Creek boardwalk",
+      "icon": "🦩",
+      "blurb": "A suspension bridge over the mangroves.",
+      "at": [
+        -3.34,
+        39.97
+      ]
+    },
     "DIA": {
       "name": "Diani Beach",
       "icon": "🏖️",
@@ -380,6 +479,42 @@
         39.44
       ]
     },
+    "SHO": {
+      "name": "Shimoni slave caves",
+      "icon": "🕳️",
+      "blurb": "Caves where slaves were held.",
+      "at": [
+        -4.65,
+        39.38
+      ]
+    },
+    "MSA": {
+      "name": "Msambweni beach",
+      "icon": "🏝️",
+      "blurb": "Wide empty sand south of Diani.",
+      "at": [
+        -4.47,
+        39.48
+      ]
+    },
+    "UKU": {
+      "name": "Ukunda village market",
+      "icon": "🥥",
+      "blurb": "Diani's local market.",
+      "at": [
+        -4.28,
+        39.56
+      ]
+    },
+    "KON": {
+      "name": "Kongo mosque",
+      "icon": "🕌",
+      "blurb": "A 16th-century mosque under baobabs.",
+      "at": [
+        -4.3,
+        39.59
+      ]
+    },
     "TSE": {
       "name": "Tsavo East",
       "icon": "🐘",
@@ -425,6 +560,24 @@
         37.2606
       ]
     },
+    "MAZ": {
+      "name": "Mazeras botanical gardens",
+      "icon": "🌿",
+      "blurb": "A green escape on the Nairobi road.",
+      "at": [
+        -3.96,
+        39.53
+      ]
+    },
+    "MRU": {
+      "name": "Mariakani palm wine",
+      "icon": "🌴",
+      "blurb": "Mnazi at a roadside bar.",
+      "at": [
+        -3.86,
+        39.47
+      ]
+    },
     "LAM": {
       "name": "Lamu",
       "icon": "🫏",
@@ -443,25 +596,60 @@
         40.95
       ]
     },
-    "$SGR": {
-      "name": "Madaraka Express to Nairobi",
-      "icon": "🚄",
-      "blurb": "A train to Nairobi past wildlife."
-    },
-    "$FER": {
-      "name": "Likoni Ferry",
-      "icon": "⛴️",
-      "blurb": "A ferry to the south coast."
-    },
     "$TUK": {
-      "name": "Tuk-tuk",
+      "name": "Tuk-tuk round the island",
       "icon": "🛺",
-      "blurb": "Tuk-tuks for short trips."
+      "blurb": "Through the island streets."
     },
-    "$MAT": {
-      "name": "Matatu",
+    "$LIC": {
+      "name": "Likoni ferry",
+      "icon": "⛴️",
+      "blurb": "Across to the south coast."
+    },
+    "$MTN": {
+      "name": "Matatu north",
       "icon": "🚐",
-      "blurb": "Kenya's shared minibuses."
+      "blurb": "Up the Malindi road."
+    },
+    "$MTF": {
+      "name": "Matatu up the coast",
+      "icon": "🚐",
+      "blurb": "North past Mtwapa creek."
+    },
+    "$MLB": {
+      "name": "Bus to Malindi",
+      "icon": "🚌",
+      "blurb": "Up the coast road."
+    },
+    "$MTS": {
+      "name": "Matatu to Diani",
+      "icon": "🚐",
+      "blurb": "Down the south coast road."
+    },
+    "$SHB": {
+      "name": "Bus to Shimoni",
+      "icon": "🚌",
+      "blurb": "To the dhow jetty."
+    },
+    "$SHH": {
+      "name": "Shimba Hills road",
+      "icon": "🚙",
+      "blurb": "Up into the forest."
+    },
+    "$SGR": {
+      "name": "Madaraka Express",
+      "icon": "🚄",
+      "blurb": "Inland across the plains."
+    },
+    "$TAB": {
+      "name": "Bus to Voi and the Taita Hills",
+      "icon": "🚌",
+      "blurb": "Up the Nairobi road."
+    },
+    "$FLT": {
+      "name": "Flight to Lamu",
+      "icon": "✈️",
+      "blurb": "North to the old island town."
     }
   }
 }

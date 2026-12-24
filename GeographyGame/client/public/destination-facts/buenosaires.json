@@ -101,6 +101,51 @@
         -58.3925
       ]
     },
+    "MZL": {
+      "name": "Manzana de las Luces",
+      "icon": "⛪",
+      "blurb": "Jesuit tunnels and the city's oldest church.",
+      "at": [
+        -34.611,
+        -58.374
+      ]
+    },
+    "PSM": {
+      "name": "Plaza San Martín",
+      "icon": "🌳",
+      "blurb": "Ombú trees on the Retiro bluff.",
+      "at": [
+        -34.595,
+        -58.375
+      ]
+    },
+    "KAV": {
+      "name": "Kavanagh Building",
+      "icon": "🏢",
+      "blurb": "An art deco tower built out of spite.",
+      "at": [
+        -34.596,
+        -58.374
+      ]
+    },
+    "GUE": {
+      "name": "Pizza at Güerrín",
+      "icon": "🍕",
+      "blurb": "Thick Buenos Aires pizza on Corrientes.",
+      "at": [
+        -34.604,
+        -58.386
+      ]
+    },
+    "RBT": {
+      "name": "Retiro bus terminal",
+      "icon": "🚌",
+      "blurb": "Long-distance coaches out across the pampas.",
+      "at": [
+        -34.588,
+        -58.373
+      ]
+    },
     "SAN": {
       "name": "San Telmo Sunday fair",
       "icon": "🧳",
@@ -155,6 +200,33 @@
         -58.369
       ]
     },
+    "PDF": {
+      "name": "Pasaje de la Defensa",
+      "icon": "🏚️",
+      "blurb": "An old mansion of tiny antique shops.",
+      "at": [
+        -34.618,
+        -58.372
+      ]
+    },
+    "FED": {
+      "name": "Bar El Federal",
+      "icon": "🍺",
+      "blurb": "A café-bar kept as it was in 1864.",
+      "at": [
+        -34.619,
+        -58.372
+      ]
+    },
+    "RUS": {
+      "name": "Russian Orthodox Cathedral",
+      "icon": "⛪",
+      "blurb": "Blue onion domes by Parque Lezama.",
+      "at": [
+        -34.627,
+        -58.37
+      ]
+    },
     "CAM": {
       "name": "Caminito",
       "icon": "🎨",
@@ -198,6 +270,15 @@
       "at": [
         -34.637,
         -58.36
+      ]
+    },
+    "USI": {
+      "name": "Usina del Arte",
+      "icon": "🎻",
+      "blurb": "A power station turned concert hall.",
+      "at": [
+        -34.629,
+        -58.358
       ]
     },
     "PMA": {
@@ -281,6 +362,24 @@
         -58.39
       ]
     },
+    "LBI": {
+      "name": "La Biela café",
+      "icon": "☕",
+      "blurb": "Coffee under the big rubber tree.",
+      "at": [
+        -34.588,
+        -58.391
+      ]
+    },
+    "PIL": {
+      "name": "Basílica del Pilar",
+      "icon": "⛪",
+      "blurb": "A colonial church by the cemetery.",
+      "at": [
+        -34.587,
+        -58.393
+      ]
+    },
     "PSO": {
       "name": "Palermo Soho",
       "icon": "🛍️",
@@ -360,6 +459,33 @@
       "at": [
         -34.565,
         -58.428
+      ]
+    },
+    "BOT": {
+      "name": "Botanical Garden",
+      "icon": "🌿",
+      "blurb": "Greenhouses and the city's many cats.",
+      "at": [
+        -34.582,
+        -58.417
+      ]
+    },
+    "LAG": {
+      "name": "Palermo lakes by pedal boat",
+      "icon": "🚣",
+      "blurb": "Pedal boats in the Bosques de Palermo.",
+      "at": [
+        -34.572,
+        -58.418
+      ]
+    },
+    "SER": {
+      "name": "Plaza Serrano fair",
+      "icon": "🛍️",
+      "blurb": "Designer stalls in Palermo Soho.",
+      "at": [
+        -34.588,
+        -58.43
       ]
     },
     "MIL": {
@@ -506,30 +632,221 @@
         -58.5358
       ]
     },
-    "$SUB": {
-      "name": "Subte",
-      "icon": "🚇",
-      "blurb": "Latin America's oldest subway."
+    "MDP": {
+      "name": "Mar del Plata beaches",
+      "icon": "🏖️",
+      "blurb": "The porteños' summer seaside.",
+      "at": [
+        -38,
+        -57.55
+      ]
     },
-    "$COL": {
-      "name": "Colectivo bus",
-      "icon": "🚌",
-      "blurb": "City buses."
+    "LUJ": {
+      "name": "Luján basilica",
+      "icon": "⛪",
+      "blurb": "A neo-Gothic pilgrimage church on the pampa.",
+      "at": [
+        -34.56,
+        -59.12
+      ]
     },
-    "$ECO": {
-      "name": "EcoBici",
-      "icon": "🚲",
-      "blurb": "The free bike share."
+    "IGU": {
+      "name": "Iguazú Falls",
+      "icon": "💦",
+      "blurb": "The great falls on the Brazilian border.",
+      "at": [
+        -25.69,
+        -54.44
+      ]
+    },
+    "GAR": {
+      "name": "Carlos Gardel House",
+      "icon": "🎙️",
+      "blurb": "The tango singer's home, now a museum.",
+      "at": [
+        -34.604,
+        -58.411
+      ]
+    },
+    "ABA": {
+      "name": "Abasto market hall",
+      "icon": "🏛️",
+      "blurb": "An art deco market turned mall.",
+      "at": [
+        -34.603,
+        -58.411
+      ]
+    },
+    "KON": {
+      "name": "Ciudad Cultural Konex",
+      "icon": "🥁",
+      "blurb": "Monday drumming shows in an old factory.",
+      "at": [
+        -34.604,
+        -58.413
+      ]
+    },
+    "CHN": {
+      "name": "Barrio Chino",
+      "icon": "🥟",
+      "blurb": "Buenos Aires' small Chinatown.",
+      "at": [
+        -34.559,
+        -58.448
+      ]
+    },
+    "BRR": {
+      "name": "Barrancas de Belgrano",
+      "icon": "🌳",
+      "blurb": "A hillside park with an outdoor milonga.",
+      "at": [
+        -34.561,
+        -58.449
+      ]
+    },
+    "MON": {
+      "name": "River Plate stadium tour",
+      "icon": "⚽",
+      "blurb": "The Monumental, home of River Plate.",
+      "at": [
+        -34.545,
+        -58.45
+      ]
+    },
+    "LPC": {
+      "name": "La Plata cathedral",
+      "icon": "⛪",
+      "blurb": "A neo-Gothic cathedral on the planned city's main square.",
+      "at": [
+        -34.922,
+        -57.956
+      ]
+    },
+    "MSL": {
+      "name": "Mar del Plata sea lions",
+      "icon": "🦭",
+      "blurb": "Sea lions lazing at the fishing port.",
+      "at": [
+        -38.042,
+        -57.534
+      ]
+    },
+    "LJP": {
+      "name": "Luján riverside",
+      "icon": "🌳",
+      "blurb": "Picnic grills along the river below the basilica.",
+      "at": [
+        -34.567,
+        -59.113
+      ]
+    },
+    "PIG": {
+      "name": "Puerto Iguazú",
+      "icon": "🏘️",
+      "blurb": "The border town where three countries meet.",
+      "at": [
+        -25.598,
+        -54.576
+      ]
+    },
+    "ASM": {
+      "name": "Areco silversmiths",
+      "icon": "🥈",
+      "blurb": "Gaucho silver and leather workshops.",
+      "at": [
+        -34.245,
+        -59.475
+      ]
     },
     "$BUQ": {
       "name": "Buquebus to Uruguay",
       "icon": "⛴️",
       "blurb": "Ferries across the river to Uruguay."
     },
+    "$SBA": {
+      "name": "Subte line A",
+      "icon": "🚇",
+      "blurb": "The old wooden-car line under Avenida de Mayo."
+    },
+    "$SBB": {
+      "name": "Subte line B",
+      "icon": "🚇",
+      "blurb": "Under Corrientes to the Abasto."
+    },
+    "$SBC": {
+      "name": "Subte line C",
+      "icon": "🚇",
+      "blurb": "From Retiro down to Constitución."
+    },
+    "$SBD": {
+      "name": "Subte line D",
+      "icon": "🚇",
+      "blurb": "North-west under Santa Fe to Belgrano."
+    },
+    "$SBH": {
+      "name": "Subte line H",
+      "icon": "🚇",
+      "blurb": "Crosstown from Las Heras to the Abasto."
+    },
+    "$C29": {
+      "name": "Colectivo 29",
+      "icon": "🚌",
+      "blurb": "The city bus from La Boca to Palermo."
+    },
+    "$C130": {
+      "name": "Colectivo 130",
+      "icon": "🚌",
+      "blurb": "Along the docks from La Boca to Retiro."
+    },
+    "$ECO": {
+      "name": "Ecobici downtown",
+      "icon": "🚲",
+      "blurb": "City bikes along the old port."
+    },
+    "$ECP": {
+      "name": "Ecobici in Palermo",
+      "icon": "🚲",
+      "blurb": "Bike lanes through the parks."
+    },
     "$TRN": {
-      "name": "Tren de la Costa",
+      "name": "Mitre train from Retiro",
       "icon": "🚆",
-      "blurb": "A riverside train to Tigre."
+      "blurb": "Suburban trains north to Tigre."
+    },
+    "$TRC": {
+      "name": "Tren de la Costa",
+      "icon": "🚃",
+      "blurb": "A riverside train through the northern suburbs."
+    },
+    "$ROC": {
+      "name": "Roca train to La Plata",
+      "icon": "🚆",
+      "blurb": "From Constitución south to La Plata."
+    },
+    "$TLN": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "Coaches from Ezeiza to the Madero terminal."
+    },
+    "$MDP": {
+      "name": "Bus to Mar del Plata",
+      "icon": "🚌",
+      "blurb": "South to the Atlantic beaches."
+    },
+    "$LUJ": {
+      "name": "Train to Luján",
+      "icon": "🚆",
+      "blurb": "West to the basilica."
+    },
+    "$IBE": {
+      "name": "Flight to Iguazú",
+      "icon": "✈️",
+      "blurb": "North to the falls."
+    },
+    "$ARB": {
+      "name": "Bus to San Antonio de Areco",
+      "icon": "🚌",
+      "blurb": "Two hours out to gaucho country."
     }
   }
 }

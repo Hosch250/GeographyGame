@@ -101,6 +101,87 @@
         -79.534
       ]
     },
+    "MER": {
+      "name": "Iglesia de la Merced",
+      "icon": "⛪",
+      "blurb": "A church whose façade was moved from Panamá Viejo.",
+      "at": [
+        8.953,
+        -79.535
+      ]
+    },
+    "TEA": {
+      "name": "Teatro Nacional",
+      "icon": "🎭",
+      "blurb": "A gilded theatre by the sea wall.",
+      "at": [
+        8.951,
+        -79.534
+      ]
+    },
+    "GAR": {
+      "name": "Palacio de las Garzas",
+      "icon": "🦩",
+      "blurb": "The president's palace with herons in the patio.",
+      "at": [
+        8.954,
+        -79.534
+      ]
+    },
+    "ARC": {
+      "name": "Arco Chato ruins",
+      "icon": "🏚️",
+      "blurb": "The ruined flat arch of Santo Domingo.",
+      "at": [
+        8.952,
+        -79.535
+      ]
+    },
+    "HER": {
+      "name": "Plaza Herrera",
+      "icon": "🌳",
+      "blurb": "A square of restored and ruined houses.",
+      "at": [
+        8.954,
+        -79.538
+      ]
+    },
+    "MOL": {
+      "name": "Mola shopping",
+      "icon": "🧵",
+      "blurb": "Guna textile panels from street sellers.",
+      "at": [
+        8.952,
+        -79.534
+      ]
+    },
+    "SEC": {
+      "name": "Seco Herrerano tasting",
+      "icon": "🥃",
+      "blurb": "Panama's sugar-cane spirit.",
+      "at": [
+        8.953,
+        -79.535
+      ]
+    },
+    "SAN": {
+      "name": "Sancocho",
+      "icon": "🍲",
+      "blurb": "Chicken soup with culantro.",
+      "at": [
+        8.953,
+        -79.536
+      ]
+    },
+    "PAT": {
+      "name": "Patacones",
+      "icon": "🍌",
+      "blurb": "Twice-fried green plantain.",
+      "at": [
+        8.954,
+        -79.536
+      ]
+    },
     "CIN": {
       "name": "Cinta Costera",
       "icon": "🚶",
@@ -191,6 +272,87 @@
         -79.55
       ]
     },
+    "MAC": {
+      "name": "Museo de Arte Contemporáneo",
+      "icon": "🖼️",
+      "blurb": "Panamanian art near Ancón.",
+      "at": [
+        8.957,
+        -79.545
+      ]
+    },
+    "PCU": {
+      "name": "Punta Culebra nature centre",
+      "icon": "🐢",
+      "blurb": "Smithsonian sloths and turtles.",
+      "at": [
+        8.91,
+        -79.53
+      ]
+    },
+    "AVC": {
+      "name": "Avenida Central shopping",
+      "icon": "🛍️",
+      "blurb": "A busy pedestrian street.",
+      "at": [
+        8.96,
+        -79.54
+      ]
+    },
+    "CGR": {
+      "name": "El Cangrejo bars",
+      "icon": "🍺",
+      "blurb": "Bars and food round Vía Argentina.",
+      "at": [
+        8.985,
+        -79.525
+      ]
+    },
+    "OMA": {
+      "name": "Parque Omar",
+      "icon": "🌳",
+      "blurb": "The city's big park.",
+      "at": [
+        9,
+        -79.505
+      ]
+    },
+    "MPU": {
+      "name": "Mi Pueblito",
+      "icon": "🏘️",
+      "blurb": "Replica villages of Panama's cultures.",
+      "at": [
+        8.955,
+        -79.553
+      ]
+    },
+    "CAR": {
+      "name": "Iglesia del Carmen",
+      "icon": "⛪",
+      "blurb": "A Gothic church on Vía España.",
+      "at": [
+        8.985,
+        -79.528
+      ]
+    },
+    "ANT": {
+      "name": "Anthropology museum",
+      "icon": "🗿",
+      "blurb": "Pre-Columbian gold and pottery.",
+      "at": [
+        8.985,
+        -79.54
+      ]
+    },
+    "BOA": {
+      "name": "Bridge of the Americas",
+      "icon": "🌉",
+      "blurb": "The arch bridge over the canal mouth.",
+      "at": [
+        8.94,
+        -79.56
+      ]
+    },
     "MIR": {
       "name": "Miraflores Locks",
       "icon": "🚢",
@@ -261,6 +423,33 @@
       "at": [
         9.25,
         -79.6
+      ]
+    },
+    "SUM": {
+      "name": "Summit Gardens",
+      "icon": "🦜",
+      "blurb": "A zoo and botanical garden by the canal.",
+      "at": [
+        9.06,
+        -79.65
+      ]
+    },
+    "GRT": {
+      "name": "Gamboa aerial tram",
+      "icon": "🚡",
+      "blurb": "A ride through the rainforest canopy.",
+      "at": [
+        9.12,
+        -79.7
+      ]
+    },
+    "PMI": {
+      "name": "Pedro Miguel locks",
+      "icon": "🚢",
+      "blurb": "Watch ships rise from the roadside.",
+      "at": [
+        9.02,
+        -79.61
       ]
     },
     "TAB": {
@@ -453,6 +642,51 @@
       "name": "Domestic flight",
       "icon": "✈️",
       "blurb": "Flights."
+    },
+    "$PDF": {
+      "name": "Ferry to the Pearl Islands",
+      "icon": "⛴️",
+      "blurb": "Out from the Causeway."
+    },
+    "$GAM": {
+      "name": "Bus to Gamboa",
+      "icon": "🚌",
+      "blurb": "Up the canal to the rainforest."
+    },
+    "$MIR": {
+      "name": "Bus to Miraflores",
+      "icon": "🚌",
+      "blurb": "To the locks and their viewing deck."
+    },
+    "$CLN": {
+      "name": "Road from Colón",
+      "icon": "🚌",
+      "blurb": "To the Atlantic locks and the fort."
+    },
+    "$POB": {
+      "name": "Bus to Portobelo",
+      "icon": "🚌",
+      "blurb": "Along the Caribbean coast."
+    },
+    "$GUN": {
+      "name": "4x4 to Guna Yala",
+      "icon": "🚙",
+      "blurb": "Over the mountains to the islands."
+    },
+    "$INT": {
+      "name": "Bus up the Interamericana",
+      "icon": "🚌",
+      "blurb": "West along the Pacific."
+    },
+    "$CHI": {
+      "name": "Night bus to Chiriquí",
+      "icon": "🚌",
+      "blurb": "To David and the highlands."
+    },
+    "$DAR": {
+      "name": "Bus to the Darién",
+      "icon": "🚌",
+      "blurb": "East to the end of the road."
     }
   }
 }

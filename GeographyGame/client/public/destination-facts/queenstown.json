@@ -92,6 +92,42 @@
         168.653
       ]
     },
+    "FRK": {
+      "name": "Frankton Track",
+      "icon": "🚶",
+      "blurb": "A lakeside path from town to Frankton.",
+      "at": [
+        -45.03,
+        168.7
+      ]
+    },
+    "PUB": {
+      "name": "Pub crawl on Searle Lane",
+      "icon": "🍺",
+      "blurb": "The town's late-night lanes.",
+      "at": [
+        -45.031,
+        168.661
+      ]
+    },
+    "FRI": {
+      "name": "Frisbee golf in the Gardens",
+      "icon": "🥏",
+      "blurb": "A course among the trees.",
+      "at": [
+        -45.035,
+        168.66
+      ]
+    },
+    "SHO": {
+      "name": "Shotover Street shops",
+      "icon": "🛍️",
+      "blurb": "Gear, souvenirs and pie shops.",
+      "at": [
+        -45.031,
+        168.659
+      ]
+    },
     "BUN": {
       "name": "Kawarau Bridge bungy",
       "icon": "🪂",
@@ -236,6 +272,24 @@
         168.51
       ]
     },
+    "SUN": {
+      "name": "Sunshine Bay track",
+      "icon": "🌅",
+      "blurb": "A lakeshore walk west of town.",
+      "at": [
+        -45.05,
+        168.62
+      ]
+    },
+    "TWE": {
+      "name": "Twelve Mile Delta",
+      "icon": "🏕️",
+      "blurb": "A campsite from Lord of the Rings.",
+      "at": [
+        -45.06,
+        168.56
+      ]
+    },
     "ARR": {
       "name": "Arrowtown's main street",
       "icon": "🏘️",
@@ -281,6 +335,24 @@
         168.8325
       ]
     },
+    "MIL2": {
+      "name": "Millbrook golf",
+      "icon": "⛳",
+      "blurb": "Resort golf below the Crown Range.",
+      "at": [
+        -44.98,
+        168.77
+      ]
+    },
+    "SAW": {
+      "name": "Sawpit Gully trail",
+      "icon": "🥾",
+      "blurb": "A gold-miner's loop from Arrowtown.",
+      "at": [
+        -44.95,
+        168.83
+      ]
+    },
     "GIB": {
       "name": "Gibbston Valley wine tasting",
       "icon": "🍷",
@@ -317,6 +389,24 @@
         168.675
       ]
     },
+    "KAW": {
+      "name": "Kawarau Gorge lookout",
+      "icon": "🌊",
+      "blurb": "Where the bungy began.",
+      "at": [
+        -45.01,
+        168.95
+      ]
+    },
+    "CHA": {
+      "name": "Chard Farm",
+      "icon": "🍇",
+      "blurb": "A winery on the edge of a gorge.",
+      "at": [
+        -45.01,
+        168.93
+      ]
+    },
     "GLE": {
       "name": "Glenorchy",
       "icon": "🏘️",
@@ -350,6 +440,24 @@
       "blurb": "Horse riding.",
       "at": [
         -44.86,
+        168.39
+      ]
+    },
+    "KIN": {
+      "name": "Kinloch",
+      "icon": "🛶",
+      "blurb": "A lakeside lodge across from Glenorchy.",
+      "at": [
+        -44.84,
+        168.36
+      ]
+    },
+    "LAG": {
+      "name": "Glenorchy lagoon boardwalk",
+      "icon": "🦆",
+      "blurb": "Mountains reflected in the wetlands.",
+      "at": [
+        -44.85,
         168.39
       ]
     },
@@ -470,25 +578,70 @@
         168.7392
       ]
     },
-    "$ORB": {
-      "name": "Orbus",
+    "$OR1": {
+      "name": "Orbus 1 to Frankton",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "From town round the lake to the airport."
+    },
+    "$OR2": {
+      "name": "Orbus to Arrowtown",
+      "icon": "🚌",
+      "blurb": "Through Frankton to the gold town."
+    },
+    "$GON": {
+      "name": "Skyline gondola",
+      "icon": "🚡",
+      "blurb": "Up Bob's Peak."
     },
     "$WTX": {
-      "name": "Water taxi",
-      "icon": "🚤",
-      "blurb": "Water taxi."
+      "name": "Water taxi on Lake Wakatipu",
+      "icon": "🛥️",
+      "blurb": "Across the lake."
     },
-    "$HEL": {
-      "name": "Helicopter",
-      "icon": "🚁",
-      "blurb": "Helicopter."
+    "$EAR": {
+      "name": "TSS Earnslaw",
+      "icon": "🚢",
+      "blurb": "The old steamer to the high-country farm."
     },
-    "$COA": {
+    "$GLR": {
+      "name": "Glenorchy road shuttle",
+      "icon": "🚐",
+      "blurb": "Along the lake to Glenorchy."
+    },
+    "$SHU": {
+      "name": "Adventure shuttle",
+      "icon": "🚐",
+      "blurb": "Pick-ups for the bungy and the jets."
+    },
+    "$GIB": {
+      "name": "Gibbston shuttle",
+      "icon": "🚐",
+      "blurb": "Out to the wineries."
+    },
+    "$SKB": {
+      "name": "Ski bus",
+      "icon": "🚌",
+      "blurb": "Up the mountain roads."
+    },
+    "$FLD": {
       "name": "Coach to Milford Sound",
       "icon": "🚌",
-      "blurb": "Coach."
+      "blurb": "Via Te Anau and the Homer Tunnel."
+    },
+    "$WAN": {
+      "name": "Bus to Wanaka",
+      "icon": "🚌",
+      "blurb": "Over the Crown Range."
+    },
+    "$CEN": {
+      "name": "Intercity to Central Otago",
+      "icon": "🚌",
+      "blurb": "North-east through the gold country."
+    },
+    "$HEL": {
+      "name": "Scenic flight",
+      "icon": "🛩️",
+      "blurb": "Over the Alps."
     }
   }
 }

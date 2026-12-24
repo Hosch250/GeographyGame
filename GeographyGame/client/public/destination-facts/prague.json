@@ -146,6 +146,24 @@
         14.402
       ]
     },
+    "KMU": {
+      "name": "Museum Kampa",
+      "icon": "🎨",
+      "blurb": "Central European modern art by the river.",
+      "at": [
+        50.084,
+        14.409
+      ]
+    },
+    "SMI": {
+      "name": "Smíchov station",
+      "icon": "🚉",
+      "blurb": "Trains west up the Berounka and buses to the south.",
+      "at": [
+        50.072,
+        14.408
+      ]
+    },
     "OTS": {
       "name": "Old Town Square",
       "icon": "🏛️",
@@ -227,6 +245,15 @@
         14.418
       ]
     },
+    "POW": {
+      "name": "Powder Tower",
+      "icon": "🗼",
+      "blurb": "A Gothic gate to the old town.",
+      "at": [
+        50.087,
+        14.428
+      ]
+    },
     "JEW": {
       "name": "Jewish Quarter synagogues",
       "icon": "🕍",
@@ -261,6 +288,15 @@
       "at": [
         50.09,
         14.415
+      ]
+    },
+    "UPM": {
+      "name": "Museum of Decorative Arts",
+      "icon": "🏺",
+      "blurb": "Glass, porcelain and posters.",
+      "at": [
+        50.09,
+        14.416
       ]
     },
     "WEN": {
@@ -333,6 +369,42 @@
       "at": [
         50.0815,
         14.4255
+      ]
+    },
+    "FRG": {
+      "name": "Franciscan Garden",
+      "icon": "🌹",
+      "blurb": "A quiet garden off Wenceslas Square.",
+      "at": [
+        50.083,
+        14.423
+      ]
+    },
+    "EMM": {
+      "name": "Emmaus Monastery",
+      "icon": "⛪",
+      "blurb": "Modern concrete spires on a medieval abbey.",
+      "at": [
+        50.073,
+        14.418
+      ]
+    },
+    "HLN": {
+      "name": "Prague main station",
+      "icon": "🚉",
+      "blurb": "The Art Nouveau Fanta building over the main station.",
+      "at": [
+        50.083,
+        14.435
+      ]
+    },
+    "FLB": {
+      "name": "Florenc bus station",
+      "icon": "🚌",
+      "blurb": "Coaches across Bohemia.",
+      "at": [
+        50.09,
+        14.44
       ]
     },
     "BEE": {
@@ -425,6 +497,51 @@
         14.442
       ]
     },
+    "RIE": {
+      "name": "Riegrovy sady beer garden",
+      "icon": "🍺",
+      "blurb": "Beer with a view of the castle at sunset.",
+      "at": [
+        50.078,
+        14.443
+      ]
+    },
+    "STM": {
+      "name": "Stromovka park",
+      "icon": "🌳",
+      "blurb": "The old royal game park.",
+      "at": [
+        50.105,
+        14.42
+      ]
+    },
+    "HOL": {
+      "name": "Holešovice market",
+      "icon": "🧺",
+      "blurb": "Stalls in an old slaughterhouse.",
+      "at": [
+        50.098,
+        14.446
+      ]
+    },
+    "SAR": {
+      "name": "Divoká Šárka",
+      "icon": "🏞️",
+      "blurb": "A wild gorge on the edge of the city.",
+      "at": [
+        50.093,
+        14.33
+      ]
+    },
+    "HLS": {
+      "name": "Holešovice station",
+      "icon": "🚉",
+      "blurb": "Trains north up the Elbe.",
+      "at": [
+        50.11,
+        14.44
+      ]
+    },
     "KUT": {
       "name": "Kutná Hora's bone church",
       "icon": "💀",
@@ -497,15 +614,131 @@
         14.26
       ]
     },
-    "$TRM": {
-      "name": "Tram",
-      "icon": "🚋",
-      "blurb": "Trams."
+    "MEL": {
+      "name": "Mělník and Kokořín",
+      "icon": "🍷",
+      "blurb": "A wine town on the Elbe and a fairytale castle.",
+      "at": [
+        50.35,
+        14.474
+      ]
     },
-    "$MET": {
-      "name": "Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
+    "KON": {
+      "name": "Konopiště Castle",
+      "icon": "🏰",
+      "blurb": "Franz Ferdinand's hunting castle.",
+      "at": [
+        49.779,
+        14.657
+      ]
+    },
+    "KRI": {
+      "name": "Křivoklát Castle",
+      "icon": "🌲",
+      "blurb": "A royal castle deep in the forest.",
+      "at": [
+        50.037,
+        13.871
+      ]
+    },
+    "BRN": {
+      "name": "Brno",
+      "icon": "🏙️",
+      "blurb": "Villa Tugendhat and Moravia's capital.",
+      "at": [
+        49.195,
+        16.608
+      ]
+    },
+    "SBC": {
+      "name": "St Barbara's Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral built by silver miners.",
+      "at": [
+        49.945,
+        15.264
+      ]
+    },
+    "KRF": {
+      "name": "Vltava rafting in Krumlov",
+      "icon": "🛶",
+      "blurb": "Paddling round the castle bend.",
+      "at": [
+        48.811,
+        14.315
+      ]
+    },
+    "PLZ": {
+      "name": "Republic Square, Plzeň",
+      "icon": "⛪",
+      "blurb": "A huge square under St Bartholomew's spire.",
+      "at": [
+        49.747,
+        13.378
+      ]
+    },
+    "KVC": {
+      "name": "Mill Colonnade",
+      "icon": "⛲",
+      "blurb": "Sipping hot spring water from a porcelain cup.",
+      "at": [
+        50.226,
+        12.882
+      ]
+    },
+    "TMF": {
+      "name": "Terezín Small Fortress",
+      "icon": "🏰",
+      "blurb": "The Gestapo prison across the river.",
+      "at": [
+        50.513,
+        14.163
+      ]
+    },
+    "MCW": {
+      "name": "Mělník chateau winery",
+      "icon": "🍷",
+      "blurb": "Wine cellars above the meeting of two rivers.",
+      "at": [
+        50.351,
+        14.474
+      ]
+    },
+    "HRE": {
+      "name": "Hřensko",
+      "icon": "🏞️",
+      "blurb": "A gorge village under the Pravčická gate.",
+      "at": [
+        50.874,
+        14.243
+      ]
+    },
+    "BNS": {
+      "name": "Benešov",
+      "icon": "🏘️",
+      "blurb": "The station town for Konopiště.",
+      "at": [
+        49.782,
+        14.687
+      ]
+    },
+    "BER": {
+      "name": "Beroun",
+      "icon": "🏘️",
+      "blurb": "A river town between Karlštejn and Křivoklát.",
+      "at": [
+        49.964,
+        14.072
+      ]
+    },
+    "SPB": {
+      "name": "Špilberk Castle, Brno",
+      "icon": "🏰",
+      "blurb": "A hilltop fortress and prison above Brno.",
+      "at": [
+        49.194,
+        16.6
+      ]
     },
     "$FUN": {
       "name": "Petřín funicular",
@@ -516,6 +749,81 @@
       "name": "Vltava river boat",
       "icon": "🛥️",
       "blurb": "River boat."
+    },
+    "$T22": {
+      "name": "Tram 22",
+      "icon": "🚋",
+      "blurb": "Up to the castle and out to Vinohrady."
+    },
+    "$T17": {
+      "name": "Tram 17",
+      "icon": "🚋",
+      "blurb": "Along the river from Vyšehrad to Troja."
+    },
+    "$MA": {
+      "name": "Metro A",
+      "icon": "🚇",
+      "blurb": "The green line under the river."
+    },
+    "$MB": {
+      "name": "Metro B",
+      "icon": "🚇",
+      "blurb": "The yellow line through Můstek."
+    },
+    "$MC": {
+      "name": "Metro C",
+      "icon": "🚇",
+      "blurb": "The red line to Vyšehrad and Holešovice."
+    },
+    "$AE": {
+      "name": "Airport Express bus",
+      "icon": "🚌",
+      "blurb": "From the airport to the main station."
+    },
+    "$KUT": {
+      "name": "Train to Kutná Hora",
+      "icon": "🚆",
+      "blurb": "An hour east to the silver town."
+    },
+    "$PIL": {
+      "name": "Train to Plzeň",
+      "icon": "🚆",
+      "blurb": "West to the brewery."
+    },
+    "$KVB": {
+      "name": "Bus to Karlovy Vary",
+      "icon": "🚌",
+      "blurb": "To the spa town."
+    },
+    "$TER": {
+      "name": "Bus to Terezín and Mělník",
+      "icon": "🚌",
+      "blurb": "North along the Elbe."
+    },
+    "$KRU": {
+      "name": "Bus to Český Krumlov",
+      "icon": "🚌",
+      "blurb": "South to the castle town."
+    },
+    "$KAR": {
+      "name": "Train to Karlštejn",
+      "icon": "🚆",
+      "blurb": "Up the Berounka valley."
+    },
+    "$BRN": {
+      "name": "Train to Brno",
+      "icon": "🚆",
+      "blurb": "To Moravia's capital."
+    },
+    "$KON": {
+      "name": "Train to Benešov",
+      "icon": "🚆",
+      "blurb": "For Konopiště Castle."
+    },
+    "$BOH": {
+      "name": "Train to Děčín",
+      "icon": "🚆",
+      "blurb": "Down the Elbe to the sandstone gorges."
     }
   }
 }

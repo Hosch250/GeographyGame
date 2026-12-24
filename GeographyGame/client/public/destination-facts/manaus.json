@@ -146,6 +146,141 @@
         -60.0497
       ]
     },
+    "MAT": {
+      "name": "Igreja Matriz",
+      "icon": "⛪",
+      "blurb": "The cathedral above the port.",
+      "at": [
+        -3.137,
+        -60.02
+      ]
+    },
+    "JUS": {
+      "name": "Palácio da Justiça",
+      "icon": "🏛️",
+      "blurb": "A palace of the rubber boom, now a museum.",
+      "at": [
+        -3.13,
+        -60.022
+      ]
+    },
+    "CPA": {
+      "name": "Centro Cultural Povos da Amazônia",
+      "icon": "🪶",
+      "blurb": "Indigenous cultures of the Amazon.",
+      "at": [
+        -3.14,
+        -59.99
+      ]
+    },
+    "BER": {
+      "name": "Rua Bernardo Ramos",
+      "icon": "🏘️",
+      "blurb": "The old centre's colourful houses.",
+      "at": [
+        -3.138,
+        -60.025
+      ]
+    },
+    "MSA": {
+      "name": "MUSA observation tower",
+      "icon": "🗼",
+      "blurb": "A tower over the forest canopy.",
+      "at": [
+        -3,
+        -59.94
+      ]
+    },
+    "ARE": {
+      "name": "Arena da Amazônia",
+      "icon": "⚽",
+      "blurb": "The World Cup stadium shaped like a basket.",
+      "at": [
+        -3.08,
+        -60.03
+      ]
+    },
+    "BAN": {
+      "name": "Feira da Banana",
+      "icon": "🍌",
+      "blurb": "Bananas by the boatload at the port.",
+      "at": [
+        -3.14,
+        -60.02
+      ]
+    },
+    "PRN": {
+      "name": "Rio Negro bridge",
+      "icon": "🌉",
+      "blurb": "A cable-stayed bridge over the river.",
+      "at": [
+        -3.11,
+        -60.09
+      ]
+    },
+    "PCC": {
+      "name": "Pirarucu de casaca",
+      "icon": "🐟",
+      "blurb": "The giant river fish, layered with farofa.",
+      "at": [
+        -3.13,
+        -60.02
+      ]
+    },
+    "XCA": {
+      "name": "X-caboquinho",
+      "icon": "🥪",
+      "blurb": "A sandwich of tucumã fruit and cheese.",
+      "at": [
+        -3.12,
+        -60.02
+      ]
+    },
+    "BOI": {
+      "name": "Boi-bumbá show",
+      "icon": "🐂",
+      "blurb": "The Parintins folk drama, on stage in town.",
+      "at": [
+        -3.13,
+        -60.02
+      ]
+    },
+    "MIN": {
+      "name": "Parque do Mindu",
+      "icon": "🦜",
+      "blurb": "Forest trails and tiny monkeys in the city.",
+      "at": [
+        -3.08,
+        -60
+      ]
+    },
+    "USI": {
+      "name": "Usina Chaminé",
+      "icon": "🏭",
+      "blurb": "An English sewage works turned museum.",
+      "at": [
+        -3.14,
+        -60.01
+      ]
+    },
+    "RDB": {
+      "name": "Manaus bus station",
+      "icon": "🚌",
+      "blurb": "Buses north up the BR-174.",
+      "at": [
+        -3.093,
+        -60.023
+      ]
+    },
+    "MDV": {
+      "name": "Marina do Davi",
+      "icon": "⛵",
+      "blurb": "Small boats up the Rio Negro beaches.",
+      "at": [
+        -3.05,
+        -60.11
+      ]
+    },
     "MEE": {
       "name": "Meeting of the Waters",
       "icon": "🌊",
@@ -236,6 +371,24 @@
         -60.26
       ]
     },
+    "RNS": {
+      "name": "Rio Negro sunset cruise",
+      "icon": "🌅",
+      "blurb": "The black river at dusk.",
+      "at": [
+        -3.1,
+        -60.05
+      ]
+    },
+    "CAT": {
+      "name": "Catalão floating village",
+      "icon": "🏘️",
+      "blurb": "Houses on logs where the rivers meet.",
+      "at": [
+        -3.17,
+        -59.92
+      ]
+    },
     "LOD": {
       "name": "Jungle lodge",
       "icon": "🛖",
@@ -297,6 +450,24 @@
       "at": [
         -3.355,
         -60.285
+      ]
+    },
+    "NJW": {
+      "name": "Night jungle walk",
+      "icon": "🔦",
+      "blurb": "Frogs and tarantulas by torchlight.",
+      "at": [
+        -3.25,
+        -60.2
+      ]
+    },
+    "MED": {
+      "name": "Medicinal plants walk",
+      "icon": "🌿",
+      "blurb": "A guide shows the forest's cures.",
+      "at": [
+        -3.25,
+        -60.2
       ]
     },
     "ANA": {
@@ -398,25 +569,85 @@
         -67.09
       ]
     },
-    "$BOA": {
-      "name": "Riverboat",
-      "icon": "🛳️",
-      "blurb": "Riverboats."
+    "NAW": {
+      "name": "Novo Airão waterfront",
+      "icon": "🏘️",
+      "blurb": "A river town at the gate to Anavilhanas and Jaú.",
+      "at": [
+        -2.621,
+        -60.944
+      ]
     },
-    "$SPE": {
-      "name": "Speedboat",
-      "icon": "🚤",
-      "blurb": "Speedboats."
+    "PFT": {
+      "name": "Presidente Figueiredo town",
+      "icon": "💧",
+      "blurb": "The town of a hundred waterfalls.",
+      "at": [
+        -2.048,
+        -60.025
+      ]
+    },
+    "BUM": {
+      "name": "Bumbódromo",
+      "icon": "🐂",
+      "blurb": "The arena of the Boi-Bumbá festival.",
+      "at": [
+        -2.628,
+        -56.736
+      ]
+    },
+    "TEF": {
+      "name": "Tefé waterfront",
+      "icon": "🛶",
+      "blurb": "The river town for Mamirauá.",
+      "at": [
+        -3.354,
+        -64.711
+      ]
+    },
+    "SGW": {
+      "name": "São Gabriel waterfront",
+      "icon": "🏘️",
+      "blurb": "Rapids and Indigenous crafts far upriver.",
+      "at": [
+        -0.13,
+        -67.088
+      ]
     },
     "$CAN": {
       "name": "Motorized canoe",
       "icon": "🛶",
       "blurb": "Canoes."
     },
+    "$BOA": {
+      "name": "Riverboat",
+      "icon": "🚢",
+      "blurb": "Hammocks on deck down the Amazon or up the Solimões."
+    },
+    "$SPE": {
+      "name": "Speedboat",
+      "icon": "🚤",
+      "blurb": "Up the Rio Negro to the beaches and islands."
+    },
     "$FLT": {
-      "name": "Seaplane",
-      "icon": "🛩️",
-      "blurb": "Seaplanes."
+      "name": "Seaplane and flights",
+      "icon": "✈️",
+      "blurb": "Far up and down the rivers."
+    },
+    "$NAB": {
+      "name": "Bus to Novo Airão",
+      "icon": "🚌",
+      "blurb": "Over the bridge and up the Rio Negro."
+    },
+    "$PFB": {
+      "name": "Bus to Presidente Figueiredo",
+      "icon": "🚌",
+      "blurb": "North to the waterfalls and caves."
+    },
+    "$JAB": {
+      "name": "Boat to Jaú",
+      "icon": "🛥️",
+      "blurb": "Up the river into the national park."
     }
   }
 }

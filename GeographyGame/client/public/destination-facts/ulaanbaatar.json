@@ -173,6 +173,114 @@
         106.6
       ]
     },
+    "VPP": {
+      "name": "Political Persecution Museum",
+      "icon": "🕯️",
+      "blurb": "The purges of the 1930s, in a small wooden house.",
+      "at": [
+        47.917,
+        106.918
+      ]
+    },
+    "IIM": {
+      "name": "International Intellectual Museum",
+      "icon": "🧩",
+      "blurb": "Mongolian puzzles and locks.",
+      "at": [
+        47.915,
+        106.95
+      ]
+    },
+    "BEA": {
+      "name": "Beatles monument",
+      "icon": "🎸",
+      "blurb": "A bronze shrine to the music of a Soviet youth.",
+      "at": [
+        47.917,
+        106.912
+      ]
+    },
+    "SEO": {
+      "name": "Seoul Street bars",
+      "icon": "🍻",
+      "blurb": "Ulaanbaatar's nightlife strip.",
+      "at": [
+        47.913,
+        106.91
+      ]
+    },
+    "CSH": {
+      "name": "Cashmere factory shop",
+      "icon": "🧣",
+      "blurb": "Mongolian cashmere at factory prices.",
+      "at": [
+        47.905,
+        106.89
+      ]
+    },
+    "DAS": {
+      "name": "Dashchoilin Monastery",
+      "icon": "🛕",
+      "blurb": "A monastery in three concrete gers.",
+      "at": [
+        47.93,
+        106.92
+      ]
+    },
+    "TAS": {
+      "name": "Tasgany Ovoo lookout",
+      "icon": "⛰️",
+      "blurb": "A hilltop shrine of prayer flags over the city.",
+      "at": [
+        47.93,
+        106.9
+      ]
+    },
+    "KBB": {
+      "name": "Khan Brau beer garden",
+      "icon": "🍺",
+      "blurb": "Mongolian lager and live music.",
+      "at": [
+        47.915,
+        106.915
+      ]
+    },
+    "TSU": {
+      "name": "Tsuivan noodles",
+      "icon": "🍜",
+      "blurb": "Hand-cut noodles with mutton.",
+      "at": [
+        47.92,
+        106.92
+      ]
+    },
+    "MKH": {
+      "name": "Morin khuur concert",
+      "icon": "🎻",
+      "blurb": "The horsehead fiddle in concert.",
+      "at": [
+        47.92,
+        106.92
+      ]
+    },
+    "THR": {
+      "name": "Throat-singing lesson",
+      "icon": "🎤",
+      "blurb": "Learn the overtone singing of the steppe.",
+      "at": [
+        47.92,
+        106.92
+      ]
+    },
+    "MCL": {
+      "name": "Mongolian script calligraphy",
+      "icon": "🖌️",
+      "blurb": "The vertical script with a brush.",
+      "at": [
+        47.92,
+        106.92
+      ]
+    },
     "CHG": {
       "name": "Chinggis Khaan Equestrian Statue",
       "icon": "🗽",
@@ -290,6 +398,42 @@
         103.68
       ]
     },
+    "C13": {
+      "name": "13th Century Complex",
+      "icon": "⛺",
+      "blurb": "A recreated camp of Chinggis's empire.",
+      "at": [
+        47.77,
+        107.62
+      ]
+    },
+    "ZUU": {
+      "name": "Zuunmod town",
+      "icon": "🏘️",
+      "blurb": "The small town below Bogd Khan Mountain.",
+      "at": [
+        47.71,
+        106.95
+      ]
+    },
+    "KHR": {
+      "name": "Khorkhog cooking",
+      "icon": "🍖",
+      "blurb": "Mutton cooked with hot stones at a ger camp.",
+      "at": [
+        47.85,
+        107.1
+      ]
+    },
+    "WRT": {
+      "name": "Wrestling training",
+      "icon": "🤼",
+      "blurb": "Train with young wrestlers at a camp.",
+      "at": [
+        47.88,
+        107
+      ]
+    },
     "KHA": {
       "name": "Kharkhorin and Erdene Zuu Monastery",
       "icon": "🏯",
@@ -342,6 +486,15 @@
       "at": [
         48.16,
         99.73
+      ]
+    },
+    "KMU": {
+      "name": "Kharkhorin Museum",
+      "icon": "🏺",
+      "blurb": "Treasures of the old Mongol capital.",
+      "at": [
+        47.2,
+        102.83
       ]
     },
     "KHB": {
@@ -398,6 +551,15 @@
         103.72
       ]
     },
+    "DAL": {
+      "name": "Dalanzadgad",
+      "icon": "🏘️",
+      "blurb": "The Gobi's main town.",
+      "at": [
+        43.57,
+        104.42
+      ]
+    },
     "LAK": {
       "name": "Lake Khövsgöl",
       "icon": "🏞️",
@@ -443,25 +605,79 @@
         106.8197
       ]
     },
-    "$TSB": {
-      "name": "Trans-Mongolian train",
-      "icon": "🚂",
-      "blurb": "Train."
-    },
-    "$JEE": {
-      "name": "Russian UAZ van",
-      "icon": "🚐",
-      "blurb": "Van."
+    "KHT": {
+      "name": "Khatgal village",
+      "icon": "⛵",
+      "blurb": "The lakeside village at the foot of Khövsgöl.",
+      "at": [
+        50.44,
+        100.16
+      ]
     },
     "$FLT": {
       "name": "Domestic flight",
       "icon": "✈️",
       "blurb": "Flight."
     },
-    "$BUS": {
-      "name": "City bus",
+    "$AIR": {
+      "name": "Airport bus",
       "icon": "🚌",
-      "blurb": "Bus."
+      "blurb": "From the new airport to the square."
+    },
+    "$TRL": {
+      "name": "Bus to Terelj",
+      "icon": "🚌",
+      "blurb": "East into the granite park."
+    },
+    "$CHG": {
+      "name": "Bus to the Chinggis statue",
+      "icon": "🚌",
+      "blurb": "East to the steel horseman."
+    },
+    "$ZUU": {
+      "name": "Bus to Zuunmod",
+      "icon": "🚌",
+      "blurb": "South over the mountain to the monastery ruins."
+    },
+    "$HUS": {
+      "name": "Jeep west to Hustai",
+      "icon": "🚙",
+      "blurb": "To the wild horses and the sand dunes."
+    },
+    "$KHA": {
+      "name": "Bus to Kharkhorin",
+      "icon": "🚌",
+      "blurb": "West to the old capital."
+    },
+    "$DAL": {
+      "name": "Bus to Dalanzadgad",
+      "icon": "🚌",
+      "blurb": "South into the Gobi."
+    },
+    "$GOB": {
+      "name": "Jeep across the Gobi",
+      "icon": "🚙",
+      "blurb": "Days of desert driving between the sights."
+    },
+    "$TSB": {
+      "name": "Train north to Darkhan",
+      "icon": "🚆",
+      "blurb": "On the Trans-Mongolian line."
+    },
+    "$MUR": {
+      "name": "Bus to Khövsgöl",
+      "icon": "🚌",
+      "blurb": "North-west via Mörön to the lake."
+    },
+    "$REI": {
+      "name": "Jeep to the reindeer herders",
+      "icon": "🐴",
+      "blurb": "Days into the taiga."
+    },
+    "$GAB": {
+      "name": "Jeep east to Gun-Galuut",
+      "icon": "🚙",
+      "blurb": "East to the crane wetlands."
     }
   }
 }

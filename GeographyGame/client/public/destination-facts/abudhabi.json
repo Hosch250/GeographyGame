@@ -38,6 +38,24 @@
         54.4943
       ]
     },
+    "MAQ": {
+      "name": "Al Maqta Fort",
+      "icon": "🏯",
+      "blurb": "A watchtower guarding the old island crossing.",
+      "at": [
+        24.402,
+        54.497
+      ]
+    },
+    "KHP": {
+      "name": "Khalifa Park",
+      "icon": "🌴",
+      "blurb": "A big park with a maritime museum.",
+      "at": [
+        24.426,
+        54.475
+      ]
+    },
     "LOU": {
       "name": "Louvre Abu Dhabi",
       "icon": "🖼️",
@@ -99,6 +117,15 @@
       "at": [
         24.5385,
         54.4012
+      ]
+    },
+    "MAM": {
+      "name": "Mamsha Al Saadiyat",
+      "icon": "🏖️",
+      "blurb": "A beachfront promenade by the museums.",
+      "at": [
+        24.535,
+        54.405
       ]
     },
     "COR": {
@@ -200,6 +227,51 @@
         54.38
       ]
     },
+    "FMM": {
+      "name": "Founder's Memorial",
+      "icon": "🌌",
+      "blurb": "A cloud of lights honouring Sheikh Zayed.",
+      "at": [
+        24.461,
+        54.32
+      ]
+    },
+    "WTC": {
+      "name": "World Trade Center souk",
+      "icon": "🧺",
+      "blurb": "A modern souk in the old centre.",
+      "at": [
+        24.487,
+        54.358
+      ]
+    },
+    "UAE": {
+      "name": "Umm Al Emarat Park",
+      "icon": "🌳",
+      "blurb": "Gardens, a shade house and animals.",
+      "at": [
+        24.456,
+        54.383
+      ]
+    },
+    "HAM": {
+      "name": "Hamdan Street shawarma",
+      "icon": "🥙",
+      "blurb": "Late-night shawarma in the old downtown.",
+      "at": [
+        24.49,
+        54.36
+      ]
+    },
+    "ABS": {
+      "name": "Abu Dhabi central bus station",
+      "icon": "🚌",
+      "blurb": "Intercity buses to Dubai and Al Ain.",
+      "at": [
+        24.472,
+        54.375
+      ]
+    },
     "FER": {
       "name": "Ferrari World",
       "icon": "🏎️",
@@ -272,6 +344,33 @@
         54.597
       ]
     },
+    "YMA": {
+      "name": "Yas Mall",
+      "icon": "🛍️",
+      "blurb": "A giant mall beside Ferrari World.",
+      "at": [
+        24.489,
+        54.608
+      ]
+    },
+    "YBW": {
+      "name": "Yas Bay Waterfront",
+      "icon": "🌊",
+      "blurb": "Bars and restaurants on the water.",
+      "at": [
+        24.468,
+        54.6
+      ]
+    },
+    "CLY": {
+      "name": "CLYMB indoor skydiving",
+      "icon": "🪂",
+      "blurb": "Wind tunnel and climbing wall.",
+      "at": [
+        24.49,
+        54.607
+      ]
+    },
     "MKY": {
       "name": "Mangrove kayak",
       "icon": "🛶",
@@ -324,6 +423,24 @@
       "at": [
         24.4085,
         54.699
+      ]
+    },
+    "MRY": {
+      "name": "Al Maryah Island promenade",
+      "icon": "🌃",
+      "blurb": "Waterfront dining under the towers.",
+      "at": [
+        24.501,
+        54.389
+      ]
+    },
+    "REM": {
+      "name": "Reem Central Park",
+      "icon": "🌿",
+      "blurb": "A new park on Reem Island.",
+      "at": [
+        24.497,
+        54.405
       ]
     },
     "EMI": {
@@ -452,25 +569,101 @@
         54.6511
       ]
     },
+    "JAH": {
+      "name": "Al Jahili Fort",
+      "icon": "🏰",
+      "blurb": "A mud-brick fort in Al Ain.",
+      "at": [
+        24.215,
+        55.749
+      ]
+    },
+    "HIL": {
+      "name": "Hili Archaeological Park",
+      "icon": "🏺",
+      "blurb": "Bronze Age tombs in Al Ain.",
+      "at": [
+        24.282,
+        55.776
+      ]
+    },
+    "MRF": {
+      "name": "Al Mirfa",
+      "icon": "🏖️",
+      "blurb": "A quiet beach town on the western coast.",
+      "at": [
+        24.115,
+        53.437
+      ]
+    },
+    "DLM": {
+      "name": "Delma Island",
+      "icon": "🏝️",
+      "blurb": "A pearling island with old merchants' houses.",
+      "at": [
+        24.508,
+        52.32
+      ]
+    },
+    "$SIR": {
+      "name": "Flight to Sir Bani Yas",
+      "icon": "✈️",
+      "blurb": "A short hop to the island reserve."
+    },
     "$BUS": {
-      "name": "Abu Dhabi bus",
+      "name": "City bus",
       "icon": "🚌",
-      "blurb": "City buses link downtown, the islands and the airport; fares are paid by Hafilat card."
+      "blurb": "From the Corniche to the Grand Mosque."
     },
     "$ART": {
-      "name": "Autonomous rapid transit",
-      "icon": "🚊",
-      "blurb": "Driverless rubber-tired trams that follow painted lines on the road along Saadiyat and Yas."
+      "name": "Bus to the islands",
+      "icon": "🚌",
+      "blurb": "Across the bridges to Al Maryah and Reem."
     },
-    "$ABR": {
-      "name": "Abra water taxi",
+    "$SAD": {
+      "name": "Bus to Saadiyat",
+      "icon": "🚌",
+      "blurb": "To the museum island."
+    },
+    "$YAS": {
+      "name": "Bus from Saadiyat to Yas",
+      "icon": "🚌",
+      "blurb": "Along the island highway."
+    },
+    "$A1": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "Into the city from the airport."
+    },
+    "$WTX": {
+      "name": "Water taxi",
       "icon": "⛵",
-      "blurb": "Small boats ferrying people across the canals and creeks."
+      "blurb": "Through the mangroves to the Louvre."
     },
-    "$ETR": {
-      "name": "Etihad Rail",
-      "icon": "🚆",
-      "blurb": "The UAE's new national railway, linking Abu Dhabi with Dubai and the other emirates."
+    "$DXB": {
+      "name": "Bus to Dubai",
+      "icon": "🚌",
+      "blurb": "Up the coast road to Dubai."
+    },
+    "$AIN": {
+      "name": "Bus to Al Ain",
+      "icon": "🚌",
+      "blurb": "Inland to the garden city."
+    },
+    "$LIW": {
+      "name": "Car to Liwa",
+      "icon": "🚗",
+      "blurb": "South into the Empty Quarter."
+    },
+    "$WCB": {
+      "name": "Bus to the western region",
+      "icon": "🚌",
+      "blurb": "Along the coast to Al Mirfa."
+    },
+    "$DLF": {
+      "name": "Ferry to Delma",
+      "icon": "⛴️",
+      "blurb": "Out across the shallows to the pearling island."
     }
   }
 }

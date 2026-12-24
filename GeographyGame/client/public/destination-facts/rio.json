@@ -209,6 +209,15 @@
         -43.174
       ]
     },
+    "CDS": {
+      "name": "Ilha Fiscal",
+      "icon": "🏰",
+      "blurb": "A neo-Gothic customs palace on an island.",
+      "at": [
+        -22.897,
+        -43.167
+      ]
+    },
     "LAP": {
       "name": "Lapa arches",
       "icon": "🌉",
@@ -335,6 +344,15 @@
         -43.198
       ]
     },
+    "PDM": {
+      "name": "Mirante Dona Marta",
+      "icon": "🌇",
+      "blurb": "Christ and Sugarloaf from the Santa Marta hill.",
+      "at": [
+        -22.9446,
+        -43.1966
+      ]
+    },
     "CHU": {
       "name": "Churrascaria dinner",
       "icon": "🥩",
@@ -396,6 +414,24 @@
       "at": [
         -22.975,
         -43.035
+      ]
+    },
+    "CAM": {
+      "name": "Campo de São Bento",
+      "icon": "🌳",
+      "blurb": "Niterói's shady park.",
+      "at": [
+        -22.9,
+        -43.11
+      ]
+    },
+    "STC": {
+      "name": "Fortaleza de Santa Cruz",
+      "icon": "🏯",
+      "blurb": "A 16th-century fort at the bay's mouth.",
+      "at": [
+        -22.93,
+        -43.13
       ]
     },
     "PET": {
@@ -461,30 +497,96 @@
         -43.2506
       ]
     },
-    "$MET": {
-      "name": "MetrôRio",
+    "TER": {
+      "name": "Teresópolis and the Serra dos Órgãos",
+      "icon": "⛰️",
+      "blurb": "The Finger of God peak.",
+      "at": [
+        -22.43,
+        -42.98
+      ]
+    },
+    "ANG": {
+      "name": "Angra dos Reis schooner",
+      "icon": "⛵",
+      "blurb": "Island-hopping in the green bay.",
+      "at": [
+        -23,
+        -44.32
+      ]
+    },
+    "SAQ": {
+      "name": "Saquarema surf",
+      "icon": "🏄",
+      "blurb": "Brazil's surf capital.",
+      "at": [
+        -22.92,
+        -42.51
+      ]
+    },
+    "VAS": {
+      "name": "Coffee fazendas of the Vale do Café",
+      "icon": "☕",
+      "blurb": "Old plantation houses.",
+      "at": [
+        -22.4,
+        -43.66
+      ]
+    },
+    "$M1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "From Ipanema up to the centre."
+    },
+    "$M2": {
+      "name": "Metro line 2",
+      "icon": "🚇",
+      "blurb": "North to the Maracanã."
     },
     "$VLT": {
-      "name": "VLT light rail",
+      "name": "VLT tram",
       "icon": "🚋",
-      "blurb": "Light rail."
+      "blurb": "Through the port zone."
     },
-    "$FER": {
-      "name": "Barcas ferry to Niterói",
-      "icon": "⛴️",
-      "blurb": "Ferry."
+    "$BON": {
+      "name": "Santa Teresa tram",
+      "icon": "🚋",
+      "blurb": "The old yellow bonde."
+    },
+    "$TRA": {
+      "name": "Corcovado train",
+      "icon": "🚞",
+      "blurb": "Up through the forest to Christ."
     },
     "$CAB": {
       "name": "Sugarloaf cable car",
       "icon": "🚡",
-      "blurb": "Cable car."
+      "blurb": "Up Urca hill."
     },
-    "$BUS": {
-      "name": "Rodoviária coach",
+    "$BRT": {
+      "name": "BRT to Barra",
       "icon": "🚌",
-      "blurb": "Coaches."
+      "blurb": "West along the coast."
+    },
+    "$BAR": {
+      "name": "Ferry to Niterói",
+      "icon": "⛴️",
+      "blurb": "Across the bay."
+    },
+    "$SER": {
+      "name": "Bus to the mountains",
+      "icon": "🚌",
+      "blurb": "Up to the imperial city."
+    },
+    "$CVR": {
+      "name": "Bus down the Costa Verde",
+      "icon": "🚌",
+      "blurb": "West to Angra and Paraty."
+    },
+    "$LAG": {
+      "name": "Bus to the Lakes Region",
+      "icon": "🚌",
+      "blurb": "East to the lagoons."
     }
   }
 }

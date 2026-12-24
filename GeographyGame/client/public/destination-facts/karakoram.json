@@ -56,6 +56,33 @@
         72.837
       ]
     },
+    "LOK": {
+      "name": "Lok Virsa museum",
+      "icon": "🎭",
+      "blurb": "Pakistan's folk heritage museum.",
+      "at": [
+        33.69,
+        73.07
+      ]
+    },
+    "SAI": {
+      "name": "Saidpur village",
+      "icon": "🏘️",
+      "blurb": "An old village on the Margalla slopes.",
+      "at": [
+        33.74,
+        73.07
+      ]
+    },
+    "MAR": {
+      "name": "Margalla Trail 3",
+      "icon": "🥾",
+      "blurb": "A steep hike above the capital.",
+      "at": [
+        33.74,
+        73.05
+      ]
+    },
     "GIL": {
       "name": "Gilgit",
       "icon": "🏙️",
@@ -108,6 +135,15 @@
       "at": [
         36.14,
         74.49
+      ]
+    },
+    "DAN": {
+      "name": "Danyor suspension bridge",
+      "icon": "🌉",
+      "blurb": "A swaying bridge over the Hunza River.",
+      "at": [
+        35.92,
+        74.36
       ]
     },
     "KAR": {
@@ -191,6 +227,24 @@
         74.68
       ]
     },
+    "GAN": {
+      "name": "Ganish village",
+      "icon": "🏚️",
+      "blurb": "The oldest settlement on the Silk Road in Hunza.",
+      "at": [
+        36.3,
+        74.67
+      ]
+    },
+    "HWC": {
+      "name": "Hunza water channel walk",
+      "icon": "💧",
+      "blurb": "A walk along the old irrigation channel.",
+      "at": [
+        36.32,
+        74.66
+      ]
+    },
     "ATL": {
       "name": "Attabad Lake",
       "icon": "💎",
@@ -263,6 +317,15 @@
         74.86
       ]
     },
+    "GCC": {
+      "name": "Gulmit carpet centre",
+      "icon": "🧶",
+      "blurb": "Women weaving Hunza carpets.",
+      "at": [
+        36.39,
+        74.86
+      ]
+    },
     "SKD": {
       "name": "Skardu",
       "icon": "🏜️",
@@ -288,6 +351,42 @@
       "at": [
         35.3,
         75.64
+      ]
+    },
+    "KAC": {
+      "name": "Upper Kachura Lake",
+      "icon": "🏞️",
+      "blurb": "A clear lake in the pines.",
+      "at": [
+        35.45,
+        75.47
+      ]
+    },
+    "SRF": {
+      "name": "Sarfaranga cold desert",
+      "icon": "🏜️",
+      "blurb": "Sand dunes under snow peaks.",
+      "at": [
+        35.38,
+        75.55
+      ]
+    },
+    "MAN": {
+      "name": "Manthokha waterfall",
+      "icon": "💦",
+      "blurb": "A high waterfall in the Kharmang valley.",
+      "at": [
+        35.25,
+        75.9
+      ]
+    },
+    "SBZ": {
+      "name": "Skardu bazaar",
+      "icon": "🛍️",
+      "blurb": "Dried apricots and climbing gear.",
+      "at": [
+        35.3,
+        75.63
       ]
     },
     "KHJ": {
@@ -371,30 +470,83 @@
         74.1
       ]
     },
-    "$KKH": {
-      "name": "The Karakoram Highway",
-      "icon": "🛣️",
-      "blurb": "The road over the mountains to China, finished in 1979."
+    "SHA": {
+      "name": "Shandur Pass",
+      "icon": "🏇",
+      "blurb": "The world's highest polo ground.",
+      "at": [
+        36.07,
+        72.55
+      ]
+    },
+    "RAM": {
+      "name": "Rama meadows",
+      "icon": "🌲",
+      "blurb": "Forest meadows below Nanga Parbat near Astore.",
+      "at": [
+        35.35,
+        74.8
+      ]
     },
     "$PIA": {
       "name": "Flight to Gilgit or Skardu",
       "icon": "🛩️",
       "blurb": "A flight between the peaks, if the weather allows."
     },
-    "$JEP": {
-      "name": "Jeep",
-      "icon": "🚙",
-      "blurb": "Hired jeeps up the side valleys."
-    },
-    "$NAT": {
-      "name": "NATCO bus",
-      "icon": "🚌",
-      "blurb": "The bus line of the Northern Areas."
-    },
     "$BOT": {
       "name": "Boat across Attabad Lake",
       "icon": "🚤",
       "blurb": "Boats that carried the road's traffic until the tunnels opened."
+    },
+    "$KKS": {
+      "name": "Bus up the Karakoram Highway",
+      "icon": "🚌",
+      "blurb": "From Rawalpindi through the Indus gorge to Gilgit."
+    },
+    "$GHZ": {
+      "name": "Bus from Gilgit to Hunza",
+      "icon": "🚐",
+      "blurb": "Up the valley past Rakaposhi."
+    },
+    "$UHZ": {
+      "name": "Bus into Upper Hunza",
+      "icon": "🚐",
+      "blurb": "Past Attabad Lake to the border town."
+    },
+    "$KHJ": {
+      "name": "Jeep to Khunjerab",
+      "icon": "🚙",
+      "blurb": "Up to the Chinese border at 4,700 metres."
+    },
+    "$SHM": {
+      "name": "Jeep to Shimshal",
+      "icon": "🚙",
+      "blurb": "The hair-raising road into a hidden valley."
+    },
+    "$NGR": {
+      "name": "Jeep to Nagar and Hopar",
+      "icon": "🚙",
+      "blurb": "Across the river to the glaciers."
+    },
+    "$NAL": {
+      "name": "Jeep to Naltar",
+      "icon": "🚙",
+      "blurb": "Up to the coloured lakes."
+    },
+    "$PHN": {
+      "name": "Jeep to Phander and Shandur",
+      "icon": "🚙",
+      "blurb": "West along the Ghizer river."
+    },
+    "$SKR": {
+      "name": "Road to Skardu",
+      "icon": "🚐",
+      "blurb": "Along the Indus to Baltistan."
+    },
+    "$DSI": {
+      "name": "Jeep to Deosai",
+      "icon": "🚙",
+      "blurb": "Across the high plains."
     }
   }
 }

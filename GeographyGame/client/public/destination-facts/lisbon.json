@@ -155,6 +155,15 @@
         -9.114
       ]
     },
+    "GRA": {
+      "name": "Graça and the Senhora do Monte viewpoint",
+      "icon": "🌇",
+      "blurb": "The highest viewpoint in the old city.",
+      "at": [
+        38.719,
+        -9.132
+      ]
+    },
     "BAI": {
       "name": "Bairro Alto nightlife",
       "icon": "🍺",
@@ -488,30 +497,106 @@
         -9.1342
       ]
     },
-    "$TRM": {
+    "TOM": {
+      "name": "Tomar",
+      "icon": "🛡️",
+      "blurb": "The Templars' Convent of Christ.",
+      "at": [
+        39.6,
+        -8.41
+      ]
+    },
+    "COS": {
+      "name": "Costa da Caparica",
+      "icon": "🏄",
+      "blurb": "Long Atlantic beaches across the river.",
+      "at": [
+        38.64,
+        -9.24
+      ]
+    },
+    "PNG": {
+      "name": "Peniche and the Berlengas",
+      "icon": "🐦",
+      "blurb": "Boats to a seabird island.",
+      "at": [
+        39.36,
+        -9.38
+      ]
+    },
+    "SET": {
+      "name": "Setúbal and Tróia dolphins",
+      "icon": "🐬",
+      "blurb": "Dolphins in the Sado estuary.",
+      "at": [
+        38.52,
+        -8.89
+      ]
+    },
+    "$T28": {
       "name": "Tram 28",
       "icon": "🚋",
-      "blurb": "Yellow tram."
+      "blurb": "The yellow tram over the hills."
     },
-    "$MET": {
-      "name": "Metro",
+    "$T15": {
+      "name": "Tram 15 to Belém",
+      "icon": "🚋",
+      "blurb": "Along the river to the monastery."
+    },
+    "$MBL": {
+      "name": "Metro blue line",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "Up the Avenida."
     },
-    "$FER": {
-      "name": "Cacilhas ferry",
-      "icon": "⛴️",
-      "blurb": "Ferry."
+    "$MRD": {
+      "name": "Metro red line",
+      "icon": "🚇",
+      "blurb": "To the airport and the Expo."
     },
-    "$CPT": {
-      "name": "CP train to Sintra and Cascais",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "$ELV": {
+      "name": "Elevadors and funiculars",
+      "icon": "🚠",
+      "blurb": "Up the hills the easy way."
     },
     "$TUK": {
       "name": "Tuk-tuk",
       "icon": "🛺",
-      "blurb": "Tuk-tuks."
+      "blurb": "Up the lanes of Alfama."
+    },
+    "$FER": {
+      "name": "Cacilhas ferry",
+      "icon": "⛴️",
+      "blurb": "Across to the south bank."
+    },
+    "$CPS": {
+      "name": "Train to Sintra",
+      "icon": "🚆",
+      "blurb": "From Rossio to the palaces."
+    },
+    "$CPC": {
+      "name": "Train to Cascais",
+      "icon": "🚆",
+      "blurb": "Down the coast line."
+    },
+    "$RDN": {
+      "name": "Bus north to Óbidos and Nazaré",
+      "icon": "🚌",
+      "blurb": "Up the Oeste coast."
+    },
+    "$RDF": {
+      "name": "Train to Fátima and Tomar",
+      "icon": "🚆",
+      "blurb": "North to the shrine and the Templars."
+    },
+    "$RDS": {
+      "name": "Bus south to Setúbal",
+      "icon": "🚌",
+      "blurb": "Over the bridge to the Arrábida."
+    },
+    "$EVO": {
+      "name": "Train to Évora",
+      "icon": "🚆",
+      "blurb": "East into the Alentejo."
     }
   }
 }

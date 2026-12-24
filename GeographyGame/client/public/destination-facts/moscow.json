@@ -110,6 +110,15 @@
         37.6195
       ]
     },
+    "KIT": {
+      "name": "Kitay-gorod lanes",
+      "icon": "⛪",
+      "blurb": "Old churches and merchant houses off Red Square.",
+      "at": [
+        55.755,
+        37.632
+      ]
+    },
     "BOL": {
       "name": "Bolshoi Theatre ballet",
       "icon": "🩰",
@@ -236,6 +245,24 @@
         37.645
       ]
     },
+    "MZN": {
+      "name": "Muzeon park of fallen monuments",
+      "icon": "🗿",
+      "blurb": "Soviet statues retired to a riverside park.",
+      "at": [
+        55.735,
+        37.607
+      ]
+    },
+    "DAN": {
+      "name": "Danilovsky market",
+      "icon": "🍲",
+      "blurb": "Food stalls from every corner of the old USSR.",
+      "at": [
+        55.711,
+        37.62
+      ]
+    },
     "MET": {
       "name": "Metro station tour",
       "icon": "🚇",
@@ -261,6 +288,24 @@
       "at": [
         55.7567,
         37.622
+      ]
+    },
+    "YRS": {
+      "name": "Yaroslavsky station",
+      "icon": "🚉",
+      "blurb": "The fairy-tale terminus of the Trans-Siberian.",
+      "at": [
+        55.777,
+        37.657
+      ]
+    },
+    "KZS": {
+      "name": "Kazansky station",
+      "icon": "🚉",
+      "blurb": "A Tatar-style tower over trains to the south-east.",
+      "at": [
+        55.774,
+        37.656
       ]
     },
     "SPA": {
@@ -360,6 +405,15 @@
       "at": [
         55.765,
         37.625
+      ]
+    },
+    "ARK": {
+      "name": "Arkhangelskoye estate",
+      "icon": "🏛️",
+      "blurb": "A princely estate on the Moskva.",
+      "at": [
+        55.786,
+        37.285
       ]
     },
     "BLI": {
@@ -470,10 +524,113 @@
         37.4146
       ]
     },
-    "$MET": {
-      "name": "Moscow Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
+    "KLM": {
+      "name": "Kolomna",
+      "icon": "🏰",
+      "blurb": "A kremlin town of pastila sweets.",
+      "at": [
+        55.103,
+        38.752
+      ]
+    },
+    "ZVE": {
+      "name": "Zvenigorod",
+      "icon": "⛪",
+      "blurb": "The Savvino-Storozhevsky monastery above the river.",
+      "at": [
+        55.731,
+        36.822
+      ]
+    },
+    "PER": {
+      "name": "Pereslavl-Zalessky",
+      "icon": "🛶",
+      "blurb": "A lake town where Peter built his first fleet.",
+      "at": [
+        56.737,
+        38.856
+      ]
+    },
+    "YAR": {
+      "name": "Yaroslavl",
+      "icon": "🏙️",
+      "blurb": "Painted churches on the Volga.",
+      "at": [
+        57.626,
+        39.894
+      ]
+    },
+    "TOY": {
+      "name": "Sergiev Posad toy museum",
+      "icon": "🪆",
+      "blurb": "Where the first matryoshka was carved.",
+      "at": [
+        56.311,
+        38.132
+      ]
+    },
+    "GGV": {
+      "name": "Golden Gate, Vladimir",
+      "icon": "🏛️",
+      "blurb": "A 12th-century gateway into the old capital.",
+      "at": [
+        56.127,
+        40.397
+      ]
+    },
+    "SKR": {
+      "name": "Suzdal kremlin",
+      "icon": "⛪",
+      "blurb": "Blue domes with gold stars by the river.",
+      "at": [
+        56.416,
+        40.437
+      ]
+    },
+    "RKR": {
+      "name": "Rostov kremlin",
+      "icon": "🏰",
+      "blurb": "Walls and bell towers on Lake Nero.",
+      "at": [
+        57.184,
+        39.415
+      ]
+    },
+    "YEM": {
+      "name": "Yaroslavl embankment",
+      "icon": "🌊",
+      "blurb": "A promenade where the Kotorosl meets the Volga.",
+      "at": [
+        57.627,
+        39.894
+      ]
+    },
+    "PLK": {
+      "name": "Lake Pleshcheyevo",
+      "icon": "🌊",
+      "blurb": "The lake where Peter the Great built his toy fleet.",
+      "at": [
+        56.75,
+        38.8
+      ]
+    },
+    "PAS": {
+      "name": "Kolomna pastila museum",
+      "icon": "🍬",
+      "blurb": "Apple sweets made the old way.",
+      "at": [
+        55.103,
+        38.752
+      ]
+    },
+    "TKR": {
+      "name": "Tula kremlin",
+      "icon": "🏰",
+      "blurb": "A red-brick fortress in the samovar town.",
+      "at": [
+        54.196,
+        37.62
+      ]
     },
     "$SAP": {
       "name": "Sapsan to St Petersburg",
@@ -485,10 +642,70 @@
       "icon": "🛥️",
       "blurb": "River boats."
     },
-    "$TSB": {
-      "name": "Trans-Siberian from Yaroslavsky Station",
-      "icon": "🚂",
-      "blurb": "Trans-Siberian."
+    "$M1": {
+      "name": "Metro line 1",
+      "icon": "🚇",
+      "blurb": "The red line south-west to Sparrow Hills."
+    },
+    "$M5": {
+      "name": "Circle line",
+      "icon": "🚇",
+      "blurb": "The brown ring of the grandest stations."
+    },
+    "$M6": {
+      "name": "Metro line 6",
+      "icon": "🚇",
+      "blurb": "The orange line north to VDNKh."
+    },
+    "$M2": {
+      "name": "Metro line 2",
+      "icon": "🚇",
+      "blurb": "The green line south to Kolomenskoye."
+    },
+    "$M3": {
+      "name": "Metro line 3",
+      "icon": "🚇",
+      "blurb": "The blue line east to Izmailovo."
+    },
+    "$AEX": {
+      "name": "Aeroexpress",
+      "icon": "🚆",
+      "blurb": "From Sheremetyevo to Belorussky station."
+    },
+    "$BOR": {
+      "name": "Train west to Borodino",
+      "icon": "🚆",
+      "blurb": "From Belorussky station."
+    },
+    "$ARK": {
+      "name": "Bus to Arkhangelskoye",
+      "icon": "🚌",
+      "blurb": "West past the towers to the estate."
+    },
+    "$SER": {
+      "name": "Train to Sergiev Posad",
+      "icon": "🚆",
+      "blurb": "North-east to the monastery."
+    },
+    "$YAR": {
+      "name": "Train to Yaroslavl",
+      "icon": "🚆",
+      "blurb": "Up the Golden Ring to the Volga."
+    },
+    "$VLA": {
+      "name": "Train to Vladimir",
+      "icon": "🚆",
+      "blurb": "East to the old capitals."
+    },
+    "$KLM": {
+      "name": "Train to Kolomna",
+      "icon": "🚆",
+      "blurb": "South-east to the kremlin and the sweets."
+    },
+    "$TUL": {
+      "name": "Train to Tula",
+      "icon": "🚆",
+      "blurb": "South to Tolstoy's estate."
     }
   }
 }

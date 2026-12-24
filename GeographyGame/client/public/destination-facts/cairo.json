@@ -20,6 +20,60 @@
         31.2336
       ]
     },
+    "THC": {
+      "name": "Talaat Harb cafés",
+      "icon": "☕",
+      "blurb": "Belle époque streets and old cafés.",
+      "at": [
+        30.048,
+        31.239
+      ]
+    },
+    "RIC": {
+      "name": "Café Riche",
+      "icon": "📰",
+      "blurb": "The café of writers and revolutionaries.",
+      "at": [
+        30.047,
+        31.238
+      ]
+    },
+    "ABD": {
+      "name": "Abdeen Palace",
+      "icon": "🏰",
+      "blurb": "The khedives' palace and its museums.",
+      "at": [
+        30.043,
+        31.248
+      ]
+    },
+    "KOS": {
+      "name": "Koshari at Abou Tarek",
+      "icon": "🍲",
+      "blurb": "Rice, lentils and pasta in spicy sauce.",
+      "at": [
+        30.05,
+        31.241
+      ]
+    },
+    "GRO": {
+      "name": "Groppi tea room",
+      "icon": "🍰",
+      "blurb": "A faded Swiss patisserie on Talaat Harb.",
+      "at": [
+        30.047,
+        31.24
+      ]
+    },
+    "FUL": {
+      "name": "Ful and taameya breakfast",
+      "icon": "🧆",
+      "blurb": "Fava beans and falafel from a street cart.",
+      "at": [
+        30.05,
+        31.245
+      ]
+    },
     "CTW": {
       "name": "Cairo Tower",
       "icon": "🗼",
@@ -45,6 +99,24 @@
       "at": [
         30.039,
         31.23
+      ]
+    },
+    "AFP": {
+      "name": "Aisha Fahmy Palace",
+      "icon": "🖼️",
+      "blurb": "A Nile-side palace turned art centre.",
+      "at": [
+        30.062,
+        31.222
+      ]
+    },
+    "DIW": {
+      "name": "Diwan bookshop",
+      "icon": "📚",
+      "blurb": "Zamalek's favourite bookshop.",
+      "at": [
+        30.061,
+        31.224
       ]
     },
     "KHA": {
@@ -81,6 +153,60 @@
       "at": [
         30.0453,
         31.2588
+      ]
+    },
+    "BZW": {
+      "name": "Bab Zuweila",
+      "icon": "🕌",
+      "blurb": "Climb the minarets of the medieval gate.",
+      "at": [
+        30.043,
+        31.258
+      ]
+    },
+    "HAK": {
+      "name": "Al-Hakim Mosque",
+      "icon": "🕌",
+      "blurb": "A great courtyard by the northern walls.",
+      "at": [
+        30.055,
+        31.263
+      ]
+    },
+    "SUH": {
+      "name": "Bayt al-Suhaymi",
+      "icon": "🏠",
+      "blurb": "An Ottoman merchant's house.",
+      "at": [
+        30.052,
+        31.262
+      ]
+    },
+    "FIS": {
+      "name": "El Fishawy café",
+      "icon": "🫖",
+      "blurb": "Mint tea in a mirrored alley.",
+      "at": [
+        30.048,
+        31.262
+      ]
+    },
+    "MIA": {
+      "name": "Museum of Islamic Art",
+      "icon": "🏺",
+      "blurb": "One of the world's great Islamic collections.",
+      "at": [
+        30.044,
+        31.252
+      ]
+    },
+    "TEN": {
+      "name": "Street of the Tentmakers",
+      "icon": "🧵",
+      "blurb": "Appliqué quilts sewn by hand.",
+      "at": [
+        30.043,
+        31.257
       ]
     },
     "AZP": {
@@ -164,6 +290,33 @@
         31.248
       ]
     },
+    "AMR": {
+      "name": "Mosque of Amr ibn al-As",
+      "icon": "🕌",
+      "blurb": "The first mosque in Africa.",
+      "at": [
+        30.01,
+        31.233
+      ]
+    },
+    "MAN": {
+      "name": "Manial Palace",
+      "icon": "🌴",
+      "blurb": "A prince's palace on Roda island.",
+      "at": [
+        30.027,
+        31.229
+      ]
+    },
+    "NIL": {
+      "name": "Nilometer",
+      "icon": "🌊",
+      "blurb": "How the pharaohs' heirs measured the flood.",
+      "at": [
+        30.007,
+        31.226
+      ]
+    },
     "PYR": {
       "name": "Pyramids of Giza",
       "icon": "🔺",
@@ -207,6 +360,15 @@
       "at": [
         29.97,
         31.125
+      ]
+    },
+    "PVD": {
+      "name": "Dinner with a pyramid view",
+      "icon": "🍽️",
+      "blurb": "Rooftop dinner facing the Sphinx.",
+      "at": [
+        29.977,
+        31.13
       ]
     },
     "SAQ": {
@@ -261,6 +423,15 @@
       "at": [
         30.086,
         31.33
+      ]
+    },
+    "KOR": {
+      "name": "Korba",
+      "icon": "🏛️",
+      "blurb": "Arcaded streets of the garden suburb.",
+      "at": [
+        30.091,
+        31.322
       ]
     },
     "FAY": {
@@ -371,15 +542,85 @@
         31.6258
       ]
     },
-    "$NS": {
-      "name": "Overnight sleeper train to Luxor & Aswan",
-      "icon": "🛏️",
-      "blurb": "An overnight sleeper train from Cairo up the Nile valley to Luxor and Aswan."
-    },
-    "$MT": {
-      "name": "Cairo Metro",
+    "$M1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Africa's first metro, opened in 1987, with women-only carriages."
+      "blurb": "From Sadat south to Mar Girgis."
+    },
+    "$M3": {
+      "name": "Metro line 3",
+      "icon": "🚇",
+      "blurb": "From Attaba across to Zamalek and out to Heliopolis."
+    },
+    "$UBR": {
+      "name": "Ride to Giza",
+      "icon": "🚕",
+      "blurb": "Across the river to the plateau."
+    },
+    "$TUK": {
+      "name": "Tuk-tuk through Islamic Cairo",
+      "icon": "🛺",
+      "blurb": "Through the medieval lanes and up the hill."
+    },
+    "$WAT": {
+      "name": "Nile water bus",
+      "icon": "⛴️",
+      "blurb": "River boats from Maspero."
+    },
+    "$SAQ": {
+      "name": "Taxi to Saqqara",
+      "icon": "🚕",
+      "blurb": "South through the palm groves to the step pyramid."
+    },
+    "$FAY": {
+      "name": "Microbus to Fayoum",
+      "icon": "🚐",
+      "blurb": "South-west into the oasis."
+    },
+    "$BAH": {
+      "name": "Bus to Bahariya",
+      "icon": "🚌",
+      "blurb": "Out across the Western Desert."
+    },
+    "$DSR": {
+      "name": "Bus up the desert road",
+      "icon": "🚌",
+      "blurb": "North past the monasteries to Alexandria."
+    },
+    "$TAL": {
+      "name": "Train to Alexandria",
+      "icon": "🚆",
+      "blurb": "Up the Delta from Ramses station."
+    },
+    "$SOK": {
+      "name": "Bus to Ain Sokhna",
+      "icon": "🚌",
+      "blurb": "East to the Red Sea."
+    },
+    "$SUZ": {
+      "name": "Bus to Ismailia",
+      "icon": "🚌",
+      "blurb": "North-east to the canal."
+    },
+    "$SIN": {
+      "name": "Bus to St Catherine",
+      "icon": "🚌",
+      "blurb": "Through the tunnel into Sinai."
+    },
+    "$NS": {
+      "name": "Sleeper train to Luxor and Aswan",
+      "icon": "🛏️",
+      "blurb": "Overnight up the Nile valley."
+    },
+    "$FLT": {
+      "name": "Flight to Upper Egypt",
+      "icon": "✈️",
+      "blurb": "South to Luxor, Aswan and Abu Simbel."
+    },
+    "$AIR": {
+      "name": "Airport bus",
+      "icon": "🚌",
+      "blurb": "From the airport to Tahrir."
     }
   }
 }

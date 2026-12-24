@@ -92,6 +92,42 @@
         75.811
       ]
     },
+    "CHP": {
+      "name": "Chandpole Bazaar",
+      "icon": "🧺",
+      "blurb": "Brassware and marble at the western gate.",
+      "at": [
+        26.926,
+        75.81
+      ]
+    },
+    "KAC": {
+      "name": "Rawat kachori",
+      "icon": "🥟",
+      "blurb": "Onion kachori from the famous shop.",
+      "at": [
+        26.92,
+        75.8
+      ]
+    },
+    "GHE": {
+      "name": "Ghevar",
+      "icon": "🍯",
+      "blurb": "A honeycomb sweet soaked in syrup.",
+      "at": [
+        26.92,
+        75.82
+      ]
+    },
+    "LMB": {
+      "name": "Laxmi Mishthan Bhandar",
+      "icon": "🍬",
+      "blurb": "An old sweet shop on Johari Bazaar.",
+      "at": [
+        26.922,
+        75.826
+      ]
+    },
     "AMB": {
       "name": "Amber Fort",
       "icon": "🏰",
@@ -155,6 +191,15 @@
         75.87
       ]
     },
+    "JST": {
+      "name": "Jagat Shiromani temple",
+      "icon": "🛕",
+      "blurb": "A carved temple in Amer town.",
+      "at": [
+        26.986,
+        75.85
+      ]
+    },
     "NAH": {
       "name": "Nahargarh Fort at sunset",
       "icon": "🌅",
@@ -207,6 +252,33 @@
       "at": [
         26.897,
         75.882
+      ]
+    },
+    "NBP": {
+      "name": "Nahargarh Biological Park",
+      "icon": "🐅",
+      "blurb": "Tigers and lions in the hills.",
+      "at": [
+        26.98,
+        75.87
+      ]
+    },
+    "KVG": {
+      "name": "Kanak Vrindavan garden",
+      "icon": "🌳",
+      "blurb": "Temples and gardens below the forts.",
+      "at": [
+        26.96,
+        75.84
+      ]
+    },
+    "WAX": {
+      "name": "Wax museum at Nahargarh",
+      "icon": "🕯️",
+      "blurb": "A glittering mirror palace inside the fort.",
+      "at": [
+        26.937,
+        75.815
       ]
     },
     "ALB": {
@@ -299,6 +371,51 @@
         75.813
       ]
     },
+    "STC": {
+      "name": "Statue Circle",
+      "icon": "🗿",
+      "blurb": "An evening hangout round a city founder's statue.",
+      "at": [
+        26.904,
+        75.8
+      ]
+    },
+    "CPK": {
+      "name": "Central Park",
+      "icon": "🌳",
+      "blurb": "A huge park with a giant flagpole.",
+      "at": [
+        26.9,
+        75.81
+      ]
+    },
+    "AJJ": {
+      "name": "Amar Jawan Jyoti",
+      "icon": "🕯️",
+      "blurb": "A war memorial lit up at night.",
+      "at": [
+        26.89,
+        75.8
+      ]
+    },
+    "JPS": {
+      "name": "Jaipur Junction station",
+      "icon": "🚉",
+      "blurb": "The pink-walled railway station.",
+      "at": [
+        26.92,
+        75.788
+      ]
+    },
+    "SCB": {
+      "name": "Sindhi Camp bus stand",
+      "icon": "🚌",
+      "blurb": "Buses out across Rajasthan.",
+      "at": [
+        26.923,
+        75.801
+      ]
+    },
     "BLO": {
       "name": "Block printing in Sanganer",
       "icon": "🖨️",
@@ -351,6 +468,24 @@
       "at": [
         26.925,
         75.825
+      ]
+    },
+    "SAN": {
+      "name": "Sanganer paper-making",
+      "icon": "📜",
+      "blurb": "Handmade paper and block prints.",
+      "at": [
+        26.82,
+        75.79
+      ]
+    },
+    "BAG": {
+      "name": "Bagru block printers",
+      "icon": "🎨",
+      "blurb": "A village of natural-dye printing.",
+      "at": [
+        26.81,
+        75.54
       ]
     },
     "JHA": {
@@ -407,6 +542,33 @@
         74.628
       ]
     },
+    "PGH": {
+      "name": "Pushkar ghats",
+      "icon": "🛕",
+      "blurb": "Fifty-two ghats round the holy lake.",
+      "at": [
+        26.488,
+        74.555
+      ]
+    },
+    "ANA": {
+      "name": "Ana Sagar lake",
+      "icon": "🌊",
+      "blurb": "Ajmer's lake with marble pavilions.",
+      "at": [
+        26.474,
+        74.625
+      ]
+    },
+    "ADJ": {
+      "name": "Adhai Din Ka Jhonpra",
+      "icon": "🕌",
+      "blurb": "A mosque said to be built in two and a half days.",
+      "at": [
+        26.455,
+        74.625
+      ]
+    },
     "SMD": {
       "name": "Samode Palace",
       "icon": "🏰",
@@ -414,6 +576,15 @@
       "at": [
         27.23,
         75.8
+      ]
+    },
+    "SBG": {
+      "name": "Samode Bagh",
+      "icon": "🌳",
+      "blurb": "A Mughal garden below the palace.",
+      "at": [
+        27.188,
+        75.783
       ]
     },
     "BHA": {
@@ -425,6 +596,15 @@
         76.29
       ]
     },
+    "ALW": {
+      "name": "Alwar City Palace",
+      "icon": "🏰",
+      "blurb": "A palace and museum below the Bala Qila.",
+      "at": [
+        27.566,
+        76.604
+      ]
+    },
     "SHK": {
       "name": "Shekhawati painted havelis",
       "icon": "🎨",
@@ -432,6 +612,15 @@
       "at": [
         28,
         75
+      ]
+    },
+    "MDW": {
+      "name": "Mandawa havelis",
+      "icon": "🎨",
+      "blurb": "Painted merchant houses round the fort.",
+      "at": [
+        28.055,
+        75.15
       ]
     },
     "UDA": {
@@ -443,6 +632,24 @@
         73.7125
       ]
     },
+    "LPB": {
+      "name": "Lake Pichola boat",
+      "icon": "🛶",
+      "blurb": "Across to the Lake Palace.",
+      "at": [
+        24.572,
+        73.68
+      ]
+    },
+    "CPU": {
+      "name": "City Palace, Udaipur",
+      "icon": "🏰",
+      "blurb": "The lakeside palace of the Mewar kings.",
+      "at": [
+        24.576,
+        73.684
+      ]
+    },
     "JOD": {
       "name": "Jodhpur",
       "icon": "💙",
@@ -450,6 +657,24 @@
       "at": [
         26.2389,
         73.0243
+      ]
+    },
+    "JCT": {
+      "name": "Jodhpur clock tower market",
+      "icon": "🕰️",
+      "blurb": "Spices under the blue city.",
+      "at": [
+        26.296,
+        73.024
+      ]
+    },
+    "MGF": {
+      "name": "Mehrangarh Fort",
+      "icon": "🏰",
+      "blurb": "A cliff-top fort over the blue city.",
+      "at": [
+        26.298,
+        73.018
       ]
     },
     "BUN": {
@@ -461,6 +686,15 @@
         75.638
       ]
     },
+    "RKB": {
+      "name": "Raniji ki Baori",
+      "icon": "🪜",
+      "blurb": "Bundi's carved stepwell.",
+      "at": [
+        25.441,
+        75.64
+      ]
+    },
     "JAA": {
       "name": "Jaipur Airport",
       "icon": "✈️",
@@ -470,25 +704,93 @@
         75.8122
       ]
     },
+    "RFT": {
+      "name": "Ranthambore Fort",
+      "icon": "🏰",
+      "blurb": "A hilltop fort inside the tiger reserve.",
+      "at": [
+        26.02,
+        76.456
+      ]
+    },
+    "DEV": {
+      "name": "Devyani tank, Sambhar",
+      "icon": "🛕",
+      "blurb": "A sacred tank in the salt town.",
+      "at": [
+        26.91,
+        75.18
+      ]
+    },
+    "$JHA": {
+      "name": "Jeep to Jhalana",
+      "icon": "🚙",
+      "blurb": "To the leopard reserve by the airport."
+    },
+    "$ABH": {
+      "name": "Bus to Abhaneri and Bhangarh",
+      "icon": "🚌",
+      "blurb": "East on the Agra road."
+    },
     "$MET": {
       "name": "Jaipur Metro",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "From Chandpole to the station."
     },
     "$AUT": {
       "name": "Auto-rickshaw",
       "icon": "🛺",
-      "blurb": "Three-wheelers."
+      "blurb": "Through the walled city to Albert Hall."
     },
-    "$CAM": {
-      "name": "Camel cart",
-      "icon": "🐪",
-      "blurb": "Camel carts."
+    "$AMB": {
+      "name": "Bus to Amber",
+      "icon": "🚌",
+      "blurb": "Past Jal Mahal to the fort."
     },
-    "$SHA": {
-      "name": "Shatabdi Express",
+    "$HIL": {
+      "name": "Tuk-tuk to the hills",
+      "icon": "🛺",
+      "blurb": "Up to the forts and temples above the city."
+    },
+    "$SNG": {
+      "name": "Bus to Sanganer",
+      "icon": "🚌",
+      "blurb": "South to the printing villages."
+    },
+    "$AIR": {
+      "name": "Airport taxi",
+      "icon": "🚕",
+      "blurb": "Into town from the airport."
+    },
+    "$RAN": {
+      "name": "Train to Sawai Madhopur",
       "icon": "🚆",
-      "blurb": "Express trains."
+      "blurb": "South to the tiger reserve and Bundi."
+    },
+    "$AJM": {
+      "name": "Train to Ajmer",
+      "icon": "🚆",
+      "blurb": "West to the dargah, then a bus over the hill."
+    },
+    "$SAM": {
+      "name": "Bus to Sambhar",
+      "icon": "🚌",
+      "blurb": "West to the salt lake."
+    },
+    "$SHK": {
+      "name": "Bus to Shekhawati",
+      "icon": "🚌",
+      "blurb": "North past Samode to the painted towns."
+    },
+    "$UDA": {
+      "name": "Train to Udaipur",
+      "icon": "🚆",
+      "blurb": "Overnight to the lake city."
+    },
+    "$JOD": {
+      "name": "Train to Jodhpur",
+      "icon": "🚆",
+      "blurb": "West to the blue city."
     }
   }
 }

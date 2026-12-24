@@ -65,6 +65,42 @@
         102.66
       ]
     },
+    "WHD": {
+      "name": "Western Hills Dragon Gate",
+      "icon": "⛰️",
+      "blurb": "Cliff paths carved above Dianchi Lake.",
+      "at": [
+        24.95,
+        102.63
+      ]
+    },
+    "BTM": {
+      "name": "Bamboo Temple",
+      "icon": "🛕",
+      "blurb": "Five hundred eccentric arhat statues.",
+      "at": [
+        25.08,
+        102.62
+      ]
+    },
+    "YPM": {
+      "name": "Yunnan Provincial Museum",
+      "icon": "🏛️",
+      "blurb": "Bronze drums of the ancient Dian kingdom.",
+      "at": [
+        24.95,
+        102.76
+      ]
+    },
+    "KMS": {
+      "name": "Kunming South station",
+      "icon": "🚉",
+      "blurb": "The high-speed hub for trains across the province.",
+      "at": [
+        24.89,
+        102.875
+      ]
+    },
     "DGC": {
       "name": "Dali Old Town",
       "icon": "🏯",
@@ -126,6 +162,42 @@
       "at": [
         25.695,
         100.164
+      ]
+    },
+    "SHL": {
+      "name": "Shuanglang",
+      "icon": "🏘️",
+      "blurb": "A fishing village on the east shore of Erhai.",
+      "at": [
+        25.9,
+        100.2
+      ]
+    },
+    "BUT": {
+      "name": "Butterfly Spring",
+      "icon": "🦋",
+      "blurb": "A spring under a giant tree.",
+      "at": [
+        25.88,
+        100.11
+      ]
+    },
+    "ECY": {
+      "name": "Cycling round Erhai",
+      "icon": "🚴",
+      "blurb": "A lakeside cycle path through Bai villages.",
+      "at": [
+        25.75,
+        100.2
+      ]
+    },
+    "DLS": {
+      "name": "Dali station",
+      "icon": "🚉",
+      "blurb": "Trains from Kunming and on to Lijiang.",
+      "at": [
+        25.587,
+        100.247
       ]
     },
     "LJO": {
@@ -191,6 +263,24 @@
         100.232
       ]
     },
+    "LHW": {
+      "name": "Wangu Tower",
+      "icon": "🗼",
+      "blurb": "A wooden tower over the old town's roofs.",
+      "at": [
+        26.87,
+        100.23
+      ]
+    },
+    "LJS": {
+      "name": "Lijiang station",
+      "icon": "🚉",
+      "blurb": "The rail terminus below the Jade Dragon range.",
+      "at": [
+        26.81,
+        100.255
+      ]
+    },
     "SGM": {
       "name": "Songzanlin Monastery",
       "icon": "🛕",
@@ -245,6 +335,15 @@
         99.707
       ]
     },
+    "GPW": {
+      "name": "Giant prayer wheel",
+      "icon": "☸️",
+      "blurb": "Turn the world's biggest prayer wheel.",
+      "at": [
+        27.82,
+        99.7
+      ]
+    },
     "SLN": {
       "name": "Stone Forest",
       "icon": "🪨",
@@ -297,6 +396,42 @@
       "at": [
         22.786,
         100.977
+      ]
+    },
+    "MTP": {
+      "name": "Manting Park",
+      "icon": "🌴",
+      "blurb": "Dai temples and peacocks in Jinghong.",
+      "at": [
+        21.99,
+        100.81
+      ]
+    },
+    "JCT": {
+      "name": "Jianshui Confucian Temple",
+      "icon": "🏯",
+      "blurb": "One of China's largest Confucian temples.",
+      "at": [
+        23.62,
+        102.83
+      ]
+    },
+    "WEV": {
+      "name": "Wild Elephant Valley",
+      "icon": "🐘",
+      "blurb": "A rainforest walkway in elephant country.",
+      "at": [
+        22.17,
+        100.87
+      ]
+    },
+    "BLG": {
+      "name": "Bulang tea mountain",
+      "icon": "🍵",
+      "blurb": "Ancient tea trees on the hills.",
+      "at": [
+        21.7,
+        100.5
       ]
     },
     "TLG": {
@@ -380,25 +515,83 @@
         103.18
       ]
     },
-    "$HSR": {
-      "name": "High-speed train",
-      "icon": "🚄",
-      "blurb": "Fast trains from Kunming to Dali, Lijiang and Jinghong."
+    "PZH": {
+      "name": "Puzhehei",
+      "icon": "🛶",
+      "blurb": "Boats through karst lakes and lotus fields.",
+      "at": [
+        24.18,
+        104.15
+      ]
     },
-    "$BUS": {
-      "name": "Long-distance bus",
+    "YBG": {
+      "name": "Yubeng village trek",
+      "icon": "🏔️",
+      "blurb": "A roadless village under the sacred peaks.",
+      "at": [
+        28.38,
+        98.79
+      ]
+    },
+    "$YYT": {
+      "name": "Bus to Yuanyang",
       "icon": "🚌",
-      "blurb": "Buses up the mountain roads to Shangri-La."
+      "blurb": "On from Jianshui to the rice terraces."
     },
-    "$FLY": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Short flights out of Kunming."
+    "$XSB": {
+      "name": "Bus into Xishuangbanna",
+      "icon": "🚌",
+      "blurb": "Out from Jinghong into the rainforest."
     },
-    "$TAX": {
-      "name": "Shared minivan",
-      "icon": "🚐",
-      "blurb": "Vans that leave when they fill up."
+    "$HSD": {
+      "name": "Train to Dali and Lijiang",
+      "icon": "🚄",
+      "blurb": "North-west across the plateau."
+    },
+    "$HJN": {
+      "name": "Train to Xishuangbanna",
+      "icon": "🚄",
+      "blurb": "South through Pu'er to the Laos border."
+    },
+    "$HJS": {
+      "name": "Train to Jianshui",
+      "icon": "🚆",
+      "blurb": "South-east to the old walled town."
+    },
+    "$SLN": {
+      "name": "Train to the Stone Forest",
+      "icon": "🚆",
+      "blurb": "East to the karst."
+    },
+    "$BSL": {
+      "name": "Bus to Shangri-La",
+      "icon": "🚌",
+      "blurb": "Past Tiger Leaping Gorge up to the Tibetan plateau."
+    },
+    "$BML": {
+      "name": "Bus to Meili",
+      "icon": "🚌",
+      "blurb": "North-west to the sacred mountain."
+    },
+    "$LGU": {
+      "name": "Bus to Lugu Lake",
+      "icon": "🚌",
+      "blurb": "Over the mountains to the Mosuo lake."
+    },
+    "$SHX": {
+      "name": "Bus to Shaxi",
+      "icon": "🚌",
+      "blurb": "To the old tea-horse market town."
+    },
+    "$JDS": {
+      "name": "Bus to Jade Dragon Snow Mountain",
+      "icon": "🚌",
+      "blurb": "Via Baisha to the cable car."
+    },
+    "$DWT": {
+      "name": "Car to Dongchuan",
+      "icon": "🚗",
+      "blurb": "North to the red fields."
     }
   }
 }

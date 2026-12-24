@@ -146,6 +146,123 @@
         131.8815
       ]
     },
+    "SVE": {
+      "name": "Svetlanskaya Street",
+      "icon": "🚶",
+      "blurb": "The old main street of merchant houses.",
+      "at": [
+        43.116,
+        131.89
+      ]
+    },
+    "CSQ": {
+      "name": "Central Square",
+      "icon": "🗿",
+      "blurb": "The square of the Revolution's fighters.",
+      "at": [
+        43.115,
+        131.885
+      ]
+    },
+    "LUT": {
+      "name": "St Paul's Lutheran church",
+      "icon": "⛪",
+      "blurb": "A brick church of the city's Germans.",
+      "at": [
+        43.118,
+        131.895
+      ]
+    },
+    "KHE": {
+      "name": "Khe fish salad",
+      "icon": "🐟",
+      "blurb": "Korean-style raw fish with spice.",
+      "at": [
+        43.115,
+        131.89
+      ]
+    },
+    "CIR": {
+      "name": "Vladivostok Circus",
+      "icon": "🎪",
+      "blurb": "A domed Soviet circus.",
+      "at": [
+        43.12,
+        131.89
+      ]
+    },
+    "PUS": {
+      "name": "Pushkin Theatre",
+      "icon": "🎭",
+      "blurb": "A merchants' club turned theatre.",
+      "at": [
+        43.115,
+        131.89
+      ]
+    },
+    "OKE": {
+      "name": "Okean cinema",
+      "icon": "🎞️",
+      "blurb": "A seafront cinema of film festivals.",
+      "at": [
+        43.118,
+        131.881
+      ]
+    },
+    "NAV": {
+      "name": "Navy Day parade",
+      "icon": "⚓",
+      "blurb": "Warships fill the bay in July.",
+      "at": [
+        43.11,
+        131.89
+      ]
+    },
+    "BOT": {
+      "name": "Botanical garden",
+      "icon": "🌲",
+      "blurb": "Forest trails of the Far East.",
+      "at": [
+        43.22,
+        131.99
+      ]
+    },
+    "ZOO": {
+      "name": "Sadgorod zoo",
+      "icon": "🐯",
+      "blurb": "Amur tigers north of the city.",
+      "at": [
+        43.25,
+        132
+      ]
+    },
+    "KHP": {
+      "name": "Khachapuri",
+      "icon": "🧀",
+      "blurb": "Georgian cheese bread, a local favourite.",
+      "at": [
+        43.115,
+        131.89
+      ]
+    },
+    "SUS": {
+      "name": "Fresh sushi",
+      "icon": "🍣",
+      "blurb": "Sushi from the morning's catch.",
+      "at": [
+        43.115,
+        131.89
+      ]
+    },
+    "SOU": {
+      "name": "Souvenir crab shells",
+      "icon": "🦀",
+      "blurb": "Crab claws and matryoshkas.",
+      "at": [
+        43.115,
+        131.89
+      ]
+    },
     "GOL": {
       "name": "Golden Horn Bridge",
       "icon": "🌉",
@@ -227,6 +344,24 @@
         131.843
       ]
     },
+    "KEM": {
+      "name": "Korabelnaya embankment",
+      "icon": "⚓",
+      "blurb": "The quay of the warships.",
+      "at": [
+        43.113,
+        131.885
+      ]
+    },
+    "WHE": {
+      "name": "Sports Harbour wheel",
+      "icon": "🎡",
+      "blurb": "A big wheel over the beach.",
+      "at": [
+        43.12,
+        131.88
+      ]
+    },
     "FOR": {
       "name": "Vladivostok Fortress Museum",
       "icon": "🏰",
@@ -252,6 +387,15 @@
       "at": [
         43.18,
         131.95
+      ]
+    },
+    "BEZ": {
+      "name": "Bezymyannaya battery",
+      "icon": "💣",
+      "blurb": "A coastal gun battery with a view.",
+      "at": [
+        43.1,
+        131.86
       ]
     },
     "RUS": {
@@ -299,6 +443,15 @@
         131.95
       ]
     },
+    "AJX": {
+      "name": "Ajax Bay",
+      "icon": "🏖️",
+      "blurb": "A university beach on Russky Island.",
+      "at": [
+        43.03,
+        131.89
+      ]
+    },
     "SHA": {
       "name": "Shamora beach",
       "icon": "🏖️",
@@ -342,6 +495,15 @@
       "at": [
         42.85,
         133.8
+      ]
+    },
+    "SAN": {
+      "name": "Sanatornaya beach",
+      "icon": "🏖️",
+      "blurb": "A pine-backed beach on Amur Bay.",
+      "at": [
+        43.21,
+        131.92
       ]
     },
     "LAN": {
@@ -407,6 +569,42 @@
         132.148
       ]
     },
+    "BRB": {
+      "name": "Barabash village",
+      "icon": "🐆",
+      "blurb": "The visitor centre for the leopard park.",
+      "at": [
+        43.2,
+        131.5
+      ]
+    },
+    "LZV": {
+      "name": "Lazo village",
+      "icon": "🌲",
+      "blurb": "The gateway to the Lazovsky reserve.",
+      "at": [
+        43.383,
+        133.9
+      ]
+    },
+    "NKP": {
+      "name": "Nakhodka port",
+      "icon": "⚓",
+      "blurb": "A harbour city east of Vladivostok.",
+      "at": [
+        42.81,
+        132.88
+      ]
+    },
+    "USS": {
+      "name": "Ussuriysk",
+      "icon": "🏘️",
+      "blurb": "A trading town on the road and railway north.",
+      "at": [
+        43.797,
+        131.951
+      ]
+    },
     "$TRN": {
       "name": "Trans-Siberian Railway",
       "icon": "🚂",
@@ -426,6 +624,21 @@
       "name": "City bus",
       "icon": "🚌",
       "blurb": "Bus."
+    },
+    "$LPB": {
+      "name": "Bus to the leopard park",
+      "icon": "🚌",
+      "blurb": "South-west along the Amur Bay."
+    },
+    "$LZB": {
+      "name": "Bus to Lazo",
+      "icon": "🚌",
+      "blurb": "East along the coast."
+    },
+    "$USB": {
+      "name": "Train to Ussuriysk",
+      "icon": "🚆",
+      "blurb": "North to the old trading town."
     }
   }
 }

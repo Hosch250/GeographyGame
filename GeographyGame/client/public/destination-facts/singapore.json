@@ -137,6 +137,24 @@
         103.8465
       ]
     },
+    "PER": {
+      "name": "Peranakan Museum",
+      "icon": "🏺",
+      "blurb": "Straits Chinese culture in an old school.",
+      "at": [
+        1.294,
+        103.849
+      ]
+    },
+    "CHJ": {
+      "name": "CHIJMES",
+      "icon": "⛪",
+      "blurb": "A convent turned courtyard of restaurants.",
+      "at": [
+        1.295,
+        103.852
+      ]
+    },
     "BTR": {
       "name": "Buddha Tooth Relic Temple",
       "icon": "🏮",
@@ -189,6 +207,15 @@
       "at": [
         1.2806,
         103.8504
+      ]
+    },
+    "TBM": {
+      "name": "Tiong Bahru market",
+      "icon": "🥣",
+      "blurb": "Breakfast in an art deco estate.",
+      "at": [
+        1.285,
+        103.832
       ]
     },
     "LIN": {
@@ -245,6 +272,15 @@
         103.8575
       ]
     },
+    "MHC": {
+      "name": "Malay Heritage Centre",
+      "icon": "🕌",
+      "blurb": "The sultan's palace of Kampong Glam.",
+      "at": [
+        1.303,
+        103.859
+      ]
+    },
     "ORC": {
       "name": "Orchard Road",
       "icon": "🛍️",
@@ -279,6 +315,15 @@
       "at": [
         1.304,
         103.81
+      ]
+    },
+    "NEW": {
+      "name": "Newton Food Centre",
+      "icon": "🦀",
+      "blurb": "Chilli crab and satay under the stars.",
+      "at": [
+        1.312,
+        103.839
       ]
     },
     "USS": {
@@ -333,6 +378,42 @@
       "at": [
         1.253,
         103.816
+      ]
+    },
+    "ACW": {
+      "name": "Adventure Cove Waterpark",
+      "icon": "🐠",
+      "blurb": "Snorkel with rays and ride the slides.",
+      "at": [
+        1.258,
+        103.818
+      ]
+    },
+    "PLW": {
+      "name": "Palawan beach day",
+      "icon": "🏝️",
+      "blurb": "A lazy day on Sentosa's beaches.",
+      "at": [
+        1.249,
+        103.822
+      ]
+    },
+    "SRH": {
+      "name": "Southern Ridges walk",
+      "icon": "🌉",
+      "blurb": "Henderson Waves and the canopy walk.",
+      "at": [
+        1.276,
+        103.807
+      ]
+    },
+    "GIL": {
+      "name": "Gillman Barracks",
+      "icon": "🖼️",
+      "blurb": "Galleries in an old British army camp.",
+      "at": [
+        1.278,
+        103.805
       ]
     },
     "ZOO": {
@@ -407,6 +488,15 @@
         103.782
       ]
     },
+    "KRA": {
+      "name": "Kranji farms and Sungei Buloh",
+      "icon": "🐊",
+      "blurb": "Countryside farms and a mangrove reserve.",
+      "at": [
+        1.446,
+        103.729
+      ]
+    },
     "EAS": {
       "name": "East Coast Park and chilli crab",
       "icon": "🦀",
@@ -461,6 +551,15 @@
         103.9915
       ]
     },
+    "RIR": {
+      "name": "Cycle the Round Island Route",
+      "icon": "🚴",
+      "blurb": "A long park-connector ride along the coast.",
+      "at": [
+        1.31,
+        103.93
+      ]
+    },
     "JHB": {
       "name": "Johor Bahru",
       "icon": "🇲🇾",
@@ -479,10 +578,41 @@
         104.05
       ]
     },
-    "$MRT": {
-      "name": "MRT",
-      "icon": "🚇",
-      "blurb": "MRT."
+    "MAL": {
+      "name": "Malacca",
+      "icon": "🏛️",
+      "blurb": "The old Straits port, a coach ride north.",
+      "at": [
+        2.195,
+        102.249
+      ]
+    },
+    "LEG": {
+      "name": "Legoland Malaysia",
+      "icon": "🧱",
+      "blurb": "Theme park just over the causeway.",
+      "at": [
+        1.427,
+        103.63
+      ]
+    },
+    "DES": {
+      "name": "Desaru coast",
+      "icon": "🌴",
+      "blurb": "Beaches across the strait in Johor.",
+      "at": [
+        1.58,
+        104.26
+      ]
+    },
+    "SJI": {
+      "name": "St John's and Lazarus islands",
+      "icon": "🏖️",
+      "blurb": "Quiet beaches a ferry ride south.",
+      "at": [
+        1.218,
+        103.85
+      ]
     },
     "$BUM": {
       "name": "Bumboat on the Singapore River",
@@ -494,10 +624,65 @@
       "icon": "🚡",
       "blurb": "Cable car."
     },
-    "$FER": {
-      "name": "Ferry from Changi Point",
+    "$NSL": {
+      "name": "MRT North-South line",
+      "icon": "🚇",
+      "blurb": "The red line from Marina Bay up through Orchard."
+    },
+    "$EWL": {
+      "name": "MRT East-West line",
+      "icon": "🚇",
+      "blurb": "The green line from Jurong to Changi."
+    },
+    "$DTL": {
+      "name": "MRT Downtown line",
+      "icon": "🚇",
+      "blurb": "The blue line to the Botanic Gardens and Bukit Timah."
+    },
+    "$NEL": {
+      "name": "MRT North-East line",
+      "icon": "🚇",
+      "blurb": "The purple line to HarbourFront."
+    },
+    "$CCL": {
+      "name": "MRT Circle line",
+      "icon": "🚇",
+      "blurb": "The orange loop round the centre."
+    },
+    "$TEL": {
+      "name": "MRT Thomson-East Coast line",
+      "icon": "🚇",
+      "blurb": "The brown line to the East Coast."
+    },
+    "$UBN": {
+      "name": "Bumboat to Pulau Ubin",
+      "icon": "🛶",
+      "blurb": "From Changi Point to the last kampong island."
+    },
+    "$SJI": {
+      "name": "Ferry to the Southern Islands",
       "icon": "⛴️",
-      "blurb": "Ferry."
+      "blurb": "From Marina South Pier."
+    },
+    "$BAT": {
+      "name": "Ferry to Batam and Bintan",
+      "icon": "⛴️",
+      "blurb": "From HarbourFront across to Indonesia."
+    },
+    "$MAL": {
+      "name": "Coach to Malacca",
+      "icon": "🚌",
+      "blurb": "From Golden Mile up the peninsula."
+    },
+    "$DES": {
+      "name": "Ferry to Desaru",
+      "icon": "⛴️",
+      "blurb": "From Tanah Merah across the strait."
+    },
+    "$JBB": {
+      "name": "Bus across the Causeway",
+      "icon": "🚌",
+      "blurb": "Into Johor to Legoland."
     }
   }
 }

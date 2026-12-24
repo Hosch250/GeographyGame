@@ -29,6 +29,51 @@
         -71.9756
       ]
     },
+    "COM": {
+      "name": "La Compañía church",
+      "icon": "⛪",
+      "blurb": "A Jesuit church built on an Inca palace.",
+      "at": [
+        -13.517,
+        -71.978
+      ]
+    },
+    "PSC": {
+      "name": "Pisco sour class",
+      "icon": "🍸",
+      "blurb": "Shake a pisco sour with a bartender.",
+      "at": [
+        -13.517,
+        -71.979
+      ]
+    },
+    "CUY": {
+      "name": "Cuy dinner",
+      "icon": "🍽️",
+      "blurb": "Roast guinea pig, the Andean feast dish.",
+      "at": [
+        -13.518,
+        -71.979
+      ]
+    },
+    "LOR": {
+      "name": "Inca walls of Loreto",
+      "icon": "🧱",
+      "blurb": "A lane between perfect Inca walls.",
+      "at": [
+        -13.518,
+        -71.979
+      ]
+    },
+    "SCA": {
+      "name": "Santa Catalina convent",
+      "icon": "⛪",
+      "blurb": "A convent museum on the House of the Chosen Women.",
+      "at": [
+        -13.517,
+        -71.977
+      ]
+    },
     "MIN": {
       "name": "Museo Inka",
       "icon": "🏺",
@@ -47,6 +92,33 @@
         -71.98
       ]
     },
+    "CGA": {
+      "name": "Casa Garcilaso",
+      "icon": "🏛️",
+      "blurb": "A regional museum in the chronicler's house.",
+      "at": [
+        -13.519,
+        -71.98
+      ]
+    },
+    "COC": {
+      "name": "Coca Museum",
+      "icon": "🌿",
+      "blurb": "The story of the sacred leaf.",
+      "at": [
+        -13.515,
+        -71.975
+      ]
+    },
+    "MCC": {
+      "name": "Casa Concha museum",
+      "icon": "🏛️",
+      "blurb": "Finds from Machu Picchu returned by Yale.",
+      "at": [
+        -13.516,
+        -71.977
+      ]
+    },
     "PSF": {
       "name": "Plaza San Francisco",
       "icon": "⛪",
@@ -54,6 +126,15 @@
       "at": [
         -13.5197,
         -71.9822
+      ]
+    },
+    "SCL": {
+      "name": "Santa Clara arch",
+      "icon": "🏛️",
+      "blurb": "A triumphal arch over the old road.",
+      "at": [
+        -13.519,
+        -71.983
       ]
     },
     "SBL": {
@@ -74,6 +155,33 @@
         -71.9772
       ]
     },
+    "SBC": {
+      "name": "San Blas church pulpit",
+      "icon": "⛪",
+      "blurb": "A pulpit carved from a single tree.",
+      "at": [
+        -13.514,
+        -71.974
+      ]
+    },
+    "MSB": {
+      "name": "San Blas lookout",
+      "icon": "🌄",
+      "blurb": "Red roofs and the cathedral from above.",
+      "at": [
+        -13.513,
+        -71.973
+      ]
+    },
+    "ART": {
+      "name": "San Blas workshops",
+      "icon": "🖌️",
+      "blurb": "Artisans' studios in the steep lanes.",
+      "at": [
+        -13.514,
+        -71.975
+      ]
+    },
     "QOR": {
       "name": "Qorikancha (Temple of the Sun)",
       "icon": "☀️",
@@ -90,6 +198,24 @@
       "at": [
         -13.5225,
         -71.9838
+      ]
+    },
+    "WAN": {
+      "name": "Wanchaq market",
+      "icon": "🧺",
+      "blurb": "A local market without the tourists.",
+      "at": [
+        -13.525,
+        -71.967
+      ]
+    },
+    "CQA": {
+      "name": "Centro Qosqo de Arte Nativo",
+      "icon": "💃",
+      "blurb": "Andean dances every evening.",
+      "at": [
+        -13.522,
+        -71.973
       ]
     },
     "AIR": {
@@ -126,6 +252,24 @@
       "at": [
         -13.5088,
         -71.975
+      ]
+    },
+    "LUN": {
+      "name": "Temple of the Moon",
+      "icon": "🌙",
+      "blurb": "A carved rock shrine in the hills.",
+      "at": [
+        -13.505,
+        -71.97
+      ]
+    },
+    "HOR": {
+      "name": "Horse ride to the temples",
+      "icon": "🐎",
+      "blurb": "Ride between the ruins above the city.",
+      "at": [
+        -13.5,
+        -71.97
       ]
     },
     "PLA": {
@@ -180,6 +324,24 @@
       "at": [
         -13.6731,
         -71.677
+      ]
+    },
+    "SAY": {
+      "name": "Saylla chicharrón",
+      "icon": "🥓",
+      "blurb": "Fried pork in the town famous for it.",
+      "at": [
+        -13.565,
+        -71.83
+      ]
+    },
+    "ORO": {
+      "name": "Oropesa bread",
+      "icon": "🍞",
+      "blurb": "The town that bakes Cusco's bread.",
+      "at": [
+        -13.59,
+        -71.76
       ]
     },
     "VIN": {
@@ -281,6 +443,15 @@
         -71.846
       ]
     },
+    "PBO": {
+      "name": "Pisac bread ovens",
+      "icon": "🍞",
+      "blurb": "Empanadas from clay ovens by the market.",
+      "at": [
+        -13.42,
+        -71.85
+      ]
+    },
     "HUC": {
       "name": "Huchuy Qosqo hike",
       "icon": "🥾",
@@ -308,6 +479,15 @@
         -72.17
       ]
     },
+    "SEM": {
+      "name": "Seminario ceramics",
+      "icon": "🏺",
+      "blurb": "A potter's workshop in Urubamba.",
+      "at": [
+        -13.3,
+        -72.12
+      ]
+    },
     "LAR": {
       "name": "Lares hot springs",
       "icon": "♨️",
@@ -323,6 +503,15 @@
       "blurb": "A hilltop village where weavers show how they spin, dye and weave alpaca wool, built on Inca terraces and walls.",
       "at": [
         -13.392,
+        -72.05
+      ]
+    },
+    "CHC": {
+      "name": "Chinchero church",
+      "icon": "⛪",
+      "blurb": "A painted adobe church on Inca walls.",
+      "at": [
+        -13.39,
         -72.05
       ]
     },
@@ -362,6 +551,15 @@
         -72.262
       ]
     },
+    "OOT": {
+      "name": "Ollantaytambo old town",
+      "icon": "🏘️",
+      "blurb": "A living Inca grid of stone streets.",
+      "at": [
+        -13.258,
+        -72.263
+      ]
+    },
     "AGC": {
       "name": "Aguas Calientes",
       "icon": "♨️",
@@ -369,6 +567,33 @@
       "at": [
         -13.155,
         -72.525
+      ]
+    },
+    "AHS": {
+      "name": "Aguas Calientes hot springs",
+      "icon": "♨️",
+      "blurb": "Soak after the citadel.",
+      "at": [
+        -13.153,
+        -72.52
+      ]
+    },
+    "MDR": {
+      "name": "Mandor waterfall",
+      "icon": "💦",
+      "blurb": "A riverside walk to a jungle waterfall.",
+      "at": [
+        -13.13,
+        -72.53
+      ]
+    },
+    "BUT": {
+      "name": "Butterfly house",
+      "icon": "🦋",
+      "blurb": "Butterflies of the cloud forest.",
+      "at": [
+        -13.15,
+        -72.53
       ]
     },
     "MPI": {
@@ -425,6 +650,16 @@
       "name": "PeruRail train to Puno",
       "icon": "🚂",
       "blurb": "A day-long train across the high Altiplano from Cusco to Puno on Lake Titicaca, past the La Raya pass."
+    },
+    "$TAX": {
+      "name": "Cusco taxi",
+      "icon": "🚕",
+      "blurb": "A cheap taxi anywhere in town and up to the ruins."
+    },
+    "$COL": {
+      "name": "Colectivo to the Sacred Valley",
+      "icon": "🚐",
+      "blurb": "Shared vans over the hills to the valley."
     }
   }
 }

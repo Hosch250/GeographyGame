@@ -74,6 +74,33 @@
         121.492
       ]
     },
+    "WBB": {
+      "name": "Waibaidu Bridge",
+      "icon": "🌉",
+      "blurb": "The old steel bridge over Suzhou Creek.",
+      "at": [
+        31.245,
+        121.49
+      ]
+    },
+    "PMU": {
+      "name": "Shanghai Post Museum",
+      "icon": "📮",
+      "blurb": "A grand post office with a rooftop garden.",
+      "at": [
+        31.246,
+        121.486
+      ]
+    },
+    "FZR": {
+      "name": "Fuzhou Road bookshops",
+      "icon": "📚",
+      "blurb": "The street of books and calligraphy brushes.",
+      "at": [
+        31.235,
+        121.48
+      ]
+    },
     "TOW": {
       "name": "Shanghai Tower observation deck",
       "icon": "🏙️",
@@ -146,6 +173,24 @@
         121.55
       ]
     },
+    "RSP": {
+      "name": "Pudong riverside promenade",
+      "icon": "🚶",
+      "blurb": "A riverside walk facing the Bund.",
+      "at": [
+        31.238,
+        121.5
+      ]
+    },
+    "MAP": {
+      "name": "Museum of Art Pudong",
+      "icon": "🖼️",
+      "blurb": "Jean Nouvel's museum on the river.",
+      "at": [
+        31.24,
+        121.493
+      ]
+    },
     "YUG": {
       "name": "Yu Garden",
       "icon": "🏯",
@@ -198,6 +243,24 @@
       "at": [
         31.223,
         121.484
+      ]
+    },
+    "WEN": {
+      "name": "Confucian Temple",
+      "icon": "🏯",
+      "blurb": "A quiet temple and Sunday book market.",
+      "at": [
+        31.219,
+        121.486
+      ]
+    },
+    "FAB": {
+      "name": "South Bund fabric market",
+      "icon": "🧵",
+      "blurb": "Tailored suits in a few days.",
+      "at": [
+        31.214,
+        121.5
       ]
     },
     "FRC": {
@@ -272,6 +335,24 @@
         121.46
       ]
     },
+    "SIN": {
+      "name": "Sinan Mansions",
+      "icon": "🏡",
+      "blurb": "Restored villas and terrace cafés.",
+      "at": [
+        31.216,
+        121.468
+      ]
+    },
+    "ANF": {
+      "name": "Anfu Road",
+      "icon": "☕",
+      "blurb": "Plane trees, boutiques and coffee.",
+      "at": [
+        31.215,
+        121.445
+      ]
+    },
     "JAT": {
       "name": "Jing'an Temple",
       "icon": "🏮",
@@ -308,6 +389,15 @@
         121.453
       ]
     },
+    "SCW": {
+      "name": "Suzhou Creek walk",
+      "icon": "🌊",
+      "blurb": "A new riverside path past old warehouses.",
+      "at": [
+        31.244,
+        121.45
+      ]
+    },
     "WBD": {
       "name": "West Bund galleries",
       "icon": "🖼️",
@@ -342,6 +432,24 @@
       "at": [
         31.205,
         121.495
+      ]
+    },
+    "XJC": {
+      "name": "Xujiahui Cathedral",
+      "icon": "⛪",
+      "blurb": "Twin spires of St Ignatius.",
+      "at": [
+        31.192,
+        121.432
+      ]
+    },
+    "YUZ": {
+      "name": "Yuz Museum",
+      "icon": "🎨",
+      "blurb": "Art in an old aircraft hangar.",
+      "at": [
+        31.177,
+        121.461
       ]
     },
     "SJB": {
@@ -470,30 +578,116 @@
         121.8083
       ]
     },
-    "$MET": {
-      "name": "Shanghai Metro",
-      "icon": "🚇",
-      "blurb": "Metro."
+    "DUO": {
+      "name": "Duolun Road",
+      "icon": "📖",
+      "blurb": "The street of 1930s writers.",
+      "at": [
+        31.266,
+        121.478
+      ]
     },
-    "$FER": {
-      "name": "Huangpu ferry",
-      "icon": "⛴️",
-      "blurb": "Ferry."
+    "JRM": {
+      "name": "Jewish Refugees Museum",
+      "icon": "🕍",
+      "blurb": "The Ohel Moshe synagogue of the Shanghai Ghetto.",
+      "at": [
+        31.257,
+        121.505
+      ]
+    },
+    "SLA": {
+      "name": "1933 slaughterhouse",
+      "icon": "🏛️",
+      "blurb": "A concrete maze of ramps and bridges.",
+      "at": [
+        31.258,
+        121.495
+      ]
+    },
+    "LUX": {
+      "name": "Lu Xun Park",
+      "icon": "🌳",
+      "blurb": "Tai chi, dancing and the writer's tomb.",
+      "at": [
+        31.274,
+        121.479
+      ]
     },
     "$SBT": {
       "name": "Bund Sightseeing Tunnel",
       "icon": "🌈",
       "blurb": "Light-show tunnel."
     },
-    "$CRH": {
-      "name": "High-speed rail from Hongqiao",
-      "icon": "🚄",
-      "blurb": "High-speed rail."
-    },
     "$MGL": {
       "name": "Maglev to Pudong Airport",
       "icon": "🚄",
       "blurb": "Maglev."
+    },
+    "$L2": {
+      "name": "Metro Line 2",
+      "icon": "🚇",
+      "blurb": "West to east under Nanjing Road and on to the airport."
+    },
+    "$L10": {
+      "name": "Metro Line 10",
+      "icon": "🚇",
+      "blurb": "Through Xintiandi and Yuyuan to Hongkou."
+    },
+    "$L1": {
+      "name": "Metro Line 1",
+      "icon": "🚇",
+      "blurb": "From People's Square under Huaihai Road."
+    },
+    "$L11": {
+      "name": "Metro Line 11",
+      "icon": "🚇",
+      "blurb": "Through Xujiahui and Longhua to Disneyland."
+    },
+    "$L9": {
+      "name": "Metro Line 9",
+      "icon": "🚇",
+      "blurb": "South-west to Qibao and Sheshan."
+    },
+    "$L12": {
+      "name": "Metro Line 12",
+      "icon": "🚇",
+      "blurb": "Along the north bank of Suzhou Creek."
+    },
+    "$L17": {
+      "name": "Metro to Zhujiajiao",
+      "icon": "🚇",
+      "blurb": "Line 2 to Hongqiao, then Line 17 to the water town."
+    },
+    "$FER": {
+      "name": "Huangpu ferry",
+      "icon": "⛴️",
+      "blurb": "Two yuan across the river."
+    },
+    "$CHO": {
+      "name": "Shenchong bus",
+      "icon": "🚌",
+      "blurb": "Through the tunnel and bridge to Chongming."
+    },
+    "$GSZ": {
+      "name": "High-speed train to Suzhou and Nanjing",
+      "icon": "🚄",
+      "blurb": "West from Shanghai station up the Yangtze."
+    },
+    "$GHZ": {
+      "name": "High-speed train to Hangzhou",
+      "icon": "🚄",
+      "blurb": "South-west to the West Lake."
+    },
+    "$BWZ": {
+      "name": "Bus to Wuzhen",
+      "icon": "🚌",
+      "blurb": "To the canal town from Shanghai South."
+    },
+    "$BZZ": {
+      "name": "Bus to Zhouzhuang",
+      "icon": "🚌",
+      "blurb": "To the water town from the stadium tour centre."
     }
   }
 }

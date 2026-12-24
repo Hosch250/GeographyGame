@@ -227,6 +227,24 @@
         23.729
       ]
     },
+    "KTL": {
+      "name": "Kifissos bus station",
+      "icon": "🚌",
+      "blurb": "KTEL coaches west and south.",
+      "at": [
+        38.009,
+        23.705
+      ]
+    },
+    "LRS": {
+      "name": "Larissa station",
+      "icon": "🚉",
+      "blurb": "Trains north to Thessaly.",
+      "at": [
+        37.992,
+        23.721
+      ]
+    },
     "NAM": {
       "name": "National Archaeological Museum",
       "icon": "🏺",
@@ -290,6 +308,15 @@
         23.735
       ]
     },
+    "STR": {
+      "name": "Strefi Hill",
+      "icon": "🌳",
+      "blurb": "A rough little hill above Exarchia.",
+      "at": [
+        37.987,
+        23.736
+      ]
+    },
     "VAR": {
       "name": "Varvakios central market",
       "icon": "🐟",
@@ -324,6 +351,15 @@
       "at": [
         37.969,
         23.73
+      ]
+    },
+    "KOU": {
+      "name": "Koukaki brunch",
+      "icon": "🥐",
+      "blurb": "Cafés on the streets behind the Acropolis.",
+      "at": [
+        37.966,
+        23.725
       ]
     },
     "PIR": {
@@ -369,6 +405,15 @@
       "at": [
         37.94,
         23.692
+      ]
+    },
+    "KAS": {
+      "name": "Kastella hill",
+      "icon": "🏘️",
+      "blurb": "Piraeus's hill of white houses.",
+      "at": [
+        37.938,
+        23.66
       ]
     },
     "SNO": {
@@ -479,35 +524,223 @@
         23.9445
       ]
     },
-    "$MTR": {
-      "name": "Metro",
+    "OLM": {
+      "name": "Ancient Olympia",
+      "icon": "🏃",
+      "blurb": "Where the Olympic Games began.",
+      "at": [
+        37.638,
+        21.63
+      ]
+    },
+    "EVI": {
+      "name": "Evia's north coast",
+      "icon": "🌲",
+      "blurb": "Pine forests and hot springs across the bridge.",
+      "at": [
+        38.9,
+        23.3
+      ]
+    },
+    "SPE": {
+      "name": "Spetses",
+      "icon": "🐴",
+      "blurb": "A car-free island of horse carriages.",
+      "at": [
+        37.26,
+        23.15
+      ]
+    },
+    "PLM": {
+      "name": "Palamidi fortress",
+      "icon": "🏰",
+      "blurb": "999 steps up to the Venetian fort above Nafplio.",
+      "at": [
+        37.562,
+        22.81
+      ]
+    },
+    "OMS": {
+      "name": "Olympia archaeological museum",
+      "icon": "🏛️",
+      "blurb": "The Hermes of Praxiteles and the temple pediments.",
+      "at": [
+        37.64,
+        21.627
+      ]
+    },
+    "AGP": {
+      "name": "Aegina pistachio stalls",
+      "icon": "🥜",
+      "blurb": "Bags of the island's famous nuts on the harbour.",
+      "at": [
+        37.747,
+        23.427
+      ]
+    },
+    "PCL": {
+      "name": "Poros clock tower",
+      "icon": "🕰️",
+      "blurb": "A view over the strait to the Peloponnese.",
+      "at": [
+        37.5,
+        23.455
+      ]
+    },
+    "ARC": {
+      "name": "Arachova",
+      "icon": "🏘️",
+      "blurb": "A mountain village on the road to Delphi.",
+      "at": [
+        38.479,
+        22.585
+      ]
+    },
+    "KAL": {
+      "name": "Kalambaka",
+      "icon": "🏘️",
+      "blurb": "The town under the Meteora rocks.",
+      "at": [
+        39.705,
+        21.626
+      ]
+    },
+    "CHK": {
+      "name": "Chalkida bridge",
+      "icon": "🌉",
+      "blurb": "Where the Euripus tide changes direction.",
+      "at": [
+        38.463,
+        23.594
+      ]
+    },
+    "GLX": {
+      "name": "Galaxidi",
+      "icon": "⚓",
+      "blurb": "A sea captains' harbour town below Delphi.",
+      "at": [
+        38.377,
+        22.383
+      ]
+    },
+    "DPH": {
+      "name": "Dapia harbour, Spetses",
+      "icon": "⛵",
+      "blurb": "Horse carriages and cafés by the old cannons.",
+      "at": [
+        37.264,
+        23.161
+      ]
+    },
+    "KST": {
+      "name": "Kastraki village",
+      "icon": "🏘️",
+      "blurb": "A village squeezed under the Meteora pillars.",
+      "at": [
+        39.713,
+        21.617
+      ]
+    },
+    "EDS": {
+      "name": "Edipsos hot springs",
+      "icon": "♨️",
+      "blurb": "Thermal water steaming into the sea.",
+      "at": [
+        38.856,
+        23.044
+      ]
+    },
+    "ACO": {
+      "name": "Ancient Corinth",
+      "icon": "🏛️",
+      "blurb": "The Temple of Apollo under the Acrocorinth.",
+      "at": [
+        37.906,
+        22.879
+      ]
+    },
+    "VLG": {
+      "name": "Lake Vouliagmeni",
+      "icon": "🌊",
+      "blurb": "A warm brackish lake under a cliff by the sea.",
+      "at": [
+        37.808,
+        23.785
+      ]
+    },
+    "KSM": {
+      "name": "Kaisariani Monastery",
+      "icon": "⛪",
+      "blurb": "A Byzantine monastery in the pines of Hymettus.",
+      "at": [
+        37.96,
+        23.797
+      ]
+    },
+    "$M1": {
+      "name": "Metro line 1",
       "icon": "🚇",
-      "blurb": "Athens' metro, whose stations display finds unearthed while digging it."
+      "blurb": "The old green line from Monastiraki to Piraeus."
+    },
+    "$M2": {
+      "name": "Metro line 2",
+      "icon": "🚇",
+      "blurb": "The red line under the centre."
+    },
+    "$M3": {
+      "name": "Metro line 3",
+      "icon": "🚇",
+      "blurb": "The blue line to the airport."
+    },
+    "$WLK": {
+      "name": "The archaeological promenade",
+      "icon": "🚶",
+      "blurb": "The car-free walk round the Acropolis."
     },
     "$TRM": {
-      "name": "Coastal tram",
+      "name": "Tram to the coast",
       "icon": "🚋",
-      "blurb": "Trams run from Syntagma down to the coast and along the beaches."
+      "blurb": "Down to the Saronic shore."
     },
-    "$FER": {
-      "name": "Ferry from Piraeus",
+    "$FUN": {
+      "name": "Lycabettus funicular",
+      "icon": "🚡",
+      "blurb": "Up through the hill to the summit."
+    },
+    "$CSB": {
+      "name": "Coastal bus to Sounion",
+      "icon": "🚌",
+      "blurb": "Along the Apollo Coast."
+    },
+    "$KTM": {
+      "name": "KTEL bus to Marathon",
+      "icon": "🚌",
+      "blurb": "From the Mavromateon terminal."
+    },
+    "$SAR": {
+      "name": "Saronic ferry",
       "icon": "⛴️",
-      "blurb": "Ferries from Piraeus serve the Saronic and Cycladic islands."
+      "blurb": "Island-hopping from Piraeus."
     },
-    "$FLY": {
-      "name": "Flying Dolphin hydrofoil",
-      "icon": "🚤",
-      "blurb": "Fast hydrofoils skim to the nearby islands in half the time."
+    "$PRK": {
+      "name": "Suburban rail to Corinth",
+      "icon": "🚆",
+      "blurb": "From the airport to the canal."
     },
-    "$KTL": {
-      "name": "KTEL coach",
+    "$DLB": {
+      "name": "Bus to Delphi",
       "icon": "🚌",
-      "blurb": "Regional coaches run from Athens to Delphi, Nafplio and Sounion."
+      "blurb": "Three hours up past Arachova."
     },
-    "$TOU": {
-      "name": "Day-tour coach from Syntagma",
+    "$PEL": {
+      "name": "Peloponnese coach",
       "icon": "🚌",
-      "blurb": "Organised day tours pick up in the centre for Delphi, Mycenae and Epidaurus, Cape Sounion and even Meteora."
+      "blurb": "Over the canal into the Peloponnese."
+    },
+    "$TMT": {
+      "name": "Train north",
+      "icon": "🚆",
+      "blurb": "To Chalkida and Kalambaka."
     }
   }
 }

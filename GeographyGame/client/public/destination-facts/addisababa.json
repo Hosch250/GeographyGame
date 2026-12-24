@@ -83,6 +83,78 @@
         38.747
       ]
     },
+    "AAM": {
+      "name": "Addis Ababa Museum",
+      "icon": "🏛️",
+      "blurb": "The city's story in an old mansion.",
+      "at": [
+        9.006,
+        38.765
+      ]
+    },
+    "YEK": {
+      "name": "Yekatit 12 monument",
+      "icon": "🗿",
+      "blurb": "A memorial to the victims of 1937.",
+      "at": [
+        9.035,
+        38.75
+      ]
+    },
+    "MSQ": {
+      "name": "Meskel Square",
+      "icon": "🔥",
+      "blurb": "The great square of the Meskel bonfire.",
+      "at": [
+        9.011,
+        38.761
+      ]
+    },
+    "SCM": {
+      "name": "Science Museum",
+      "icon": "🔬",
+      "blurb": "A new museum shaped like a ring.",
+      "at": [
+        9.02,
+        38.77
+      ]
+    },
+    "NHM": {
+      "name": "Natural History Museum",
+      "icon": "🦁",
+      "blurb": "Ethiopia's wildlife, stuffed and labelled.",
+      "at": [
+        9.04,
+        38.76
+      ]
+    },
+    "PAR": {
+      "name": "Parliament and Menelik's statue",
+      "icon": "🐎",
+      "blurb": "The emperor on horseback by the cathedral.",
+      "at": [
+        9.03,
+        38.75
+      ]
+    },
+    "TAI": {
+      "name": "Taitu Hotel",
+      "icon": "🏨",
+      "blurb": "The city's first hotel, built by the empress.",
+      "at": [
+        9.035,
+        38.752
+      ]
+    },
+    "ZOM": {
+      "name": "Zoma Museum",
+      "icon": "🎨",
+      "blurb": "Art and gardens built of mud and straw.",
+      "at": [
+        8.99,
+        38.77
+      ]
+    },
     "HTC": {
       "name": "Holy Trinity Cathedral",
       "icon": "⛪",
@@ -119,6 +191,33 @@
         38.758
       ]
     },
+    "ANW": {
+      "name": "Grand Anwar Mosque",
+      "icon": "🕌",
+      "blurb": "The city's largest mosque, by Merkato.",
+      "at": [
+        9.035,
+        38.74
+      ]
+    },
+    "RAG": {
+      "name": "Raguel church, Entoto",
+      "icon": "⛪",
+      "blurb": "An old church on the Entoto ridge.",
+      "at": [
+        9.09,
+        38.76
+      ]
+    },
+    "KID": {
+      "name": "Kidane Mehret church",
+      "icon": "⛪",
+      "blurb": "A painted church on the way up Entoto.",
+      "at": [
+        9.06,
+        38.76
+      ]
+    },
     "MER": {
       "name": "Merkato",
       "icon": "🧺",
@@ -144,6 +243,51 @@
       "at": [
         9.034,
         38.751
+      ]
+    },
+    "SHO": {
+      "name": "Shola market",
+      "icon": "🌶️",
+      "blurb": "Berbere and spices by the sack.",
+      "at": [
+        9.01,
+        38.81
+      ]
+    },
+    "SBH": {
+      "name": "Sabahar silk weavers",
+      "icon": "🧣",
+      "blurb": "Handwoven cotton and silk scarves.",
+      "at": [
+        8.98,
+        38.73
+      ]
+    },
+    "CHU": {
+      "name": "Churchill Avenue craft shops",
+      "icon": "🧺",
+      "blurb": "Crosses, baskets and scarves.",
+      "at": [
+        9.025,
+        38.75
+      ]
+    },
+    "SOL": {
+      "name": "Merkato spice lanes",
+      "icon": "🌶️",
+      "blurb": "Narrow lanes of berbere and incense.",
+      "at": [
+        9.033,
+        38.737
+      ]
+    },
+    "RCY": {
+      "name": "Merkato recyclers",
+      "icon": "♻️",
+      "blurb": "Tin, tyres and plastic remade by hand.",
+      "at": [
+        9.032,
+        38.735
       ]
     },
     "CER": {
@@ -218,6 +362,60 @@
         38.755
       ]
     },
+    "BEY": {
+      "name": "Beyaynetu fasting platter",
+      "icon": "🥗",
+      "blurb": "A rainbow of vegan stews on injera.",
+      "at": [
+        9.01,
+        38.76
+      ]
+    },
+    "KAL": {
+      "name": "Kaldi's coffee",
+      "icon": "☕",
+      "blurb": "Macchiato in a busy café chain.",
+      "at": [
+        9,
+        38.79
+      ]
+    },
+    "FEN": {
+      "name": "Fendika cultural centre",
+      "icon": "💃",
+      "blurb": "Eskista dance and azmari songs.",
+      "at": [
+        9.02,
+        38.77
+      ]
+    },
+    "SHI": {
+      "name": "Shiro wat lunch",
+      "icon": "🍲",
+      "blurb": "Spiced chickpea stew bubbling in clay.",
+      "at": [
+        9,
+        38.76
+      ]
+    },
+    "DUL": {
+      "name": "Dulet at a butcher's",
+      "icon": "🥩",
+      "blurb": "Minced tripe and liver with spices.",
+      "at": [
+        9.01,
+        38.75
+      ]
+    },
+    "MAR": {
+      "name": "Mama's kitchen class",
+      "icon": "🧑‍🍳",
+      "blurb": "Learn to make injera at home.",
+      "at": [
+        9,
+        38.78
+      ]
+    },
     "ENP": {
       "name": "Entoto Park",
       "icon": "🌲",
@@ -252,6 +450,51 @@
       "at": [
         9.02,
         38.768
+      ]
+    },
+    "YKP": {
+      "name": "Yeka hills park",
+      "icon": "🌲",
+      "blurb": "Eucalyptus trails above the east of the city.",
+      "at": [
+        9.05,
+        38.83
+      ]
+    },
+    "SHG": {
+      "name": "Sheger Park",
+      "icon": "⛲",
+      "blurb": "Riverside gardens below the palace.",
+      "at": [
+        9.025,
+        38.755
+      ]
+    },
+    "WEC": {
+      "name": "Mount Wechecha hike",
+      "icon": "🥾",
+      "blurb": "A volcanic summit west of the city.",
+      "at": [
+        8.95,
+        38.63
+      ]
+    },
+    "RUN": {
+      "name": "Running with athletes at Entoto",
+      "icon": "🏃",
+      "blurb": "Dawn runs where the champions train.",
+      "at": [
+        9.08,
+        38.77
+      ]
+    },
+    "ARK": {
+      "name": "Arat Kilo bookshops",
+      "icon": "📚",
+      "blurb": "Bookstalls by the university.",
+      "at": [
+        9.035,
+        38.76
       ]
     },
     "DEB": {
@@ -335,6 +578,15 @@
         38.65
       ]
     },
+    "HAW": {
+      "name": "Hawassa fish market",
+      "icon": "🐟",
+      "blurb": "Breakfast with marabou storks.",
+      "at": [
+        7.06,
+        38.48
+      ]
+    },
     "AWA": {
       "name": "Awash National Park",
       "icon": "🦓",
@@ -353,6 +605,15 @@
         42.125
       ]
     },
+    "HJW": {
+      "name": "Harar Jugol walls",
+      "icon": "🧱",
+      "blurb": "The old walled city's alleys.",
+      "at": [
+        9.31,
+        42.13
+      ]
+    },
     "LAL": {
       "name": "Lalibela rock churches",
       "icon": "⛪",
@@ -362,6 +623,15 @@
         39.041
       ]
     },
+    "LTM": {
+      "name": "Lalibela Saturday market",
+      "icon": "🧺",
+      "blurb": "Highland traders in the church town.",
+      "at": [
+        12.03,
+        39.04
+      ]
+    },
     "GON": {
       "name": "Gondar castles",
       "icon": "🏰",
@@ -369,6 +639,15 @@
       "at": [
         12.608,
         37.469
+      ]
+    },
+    "FAS": {
+      "name": "Fasilides' Bath",
+      "icon": "🏊",
+      "blurb": "A royal pool filled for Timkat.",
+      "at": [
+        12.61,
+        37.48
       ]
     },
     "SIM": {
@@ -398,6 +677,15 @@
         37.59
       ]
     },
+    "BDT": {
+      "name": "Bahir Dar lakeside",
+      "icon": "🌴",
+      "blurb": "Palm-lined promenade on Lake Tana.",
+      "at": [
+        11.6,
+        37.39
+      ]
+    },
     "AXU": {
       "name": "Axum obelisks",
       "icon": "🗿",
@@ -405,6 +693,15 @@
       "at": [
         14.13,
         38.72
+      ]
+    },
+    "AXM": {
+      "name": "Queen of Sheba's bath",
+      "icon": "💧",
+      "blurb": "An ancient reservoir outside town.",
+      "at": [
+        14.13,
+        38.73
       ]
     },
     "DAN": {
@@ -467,15 +764,65 @@
       "icon": "🚆",
       "blurb": "An electric railway runs from the capital to the port of Djibouti."
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Ethiopian Airlines' domestic network links the capital to the historic north in an hour."
+    "$BSS": {
+      "name": "Bus south to the Rift Valley",
+      "icon": "🚌",
+      "blurb": "Buses from Autobus Tera down the Rift Valley."
     },
-    "$CAR": {
-      "name": "Car and driver from Addis",
+    "$BSW": {
+      "name": "Bus west to Ambo",
+      "icon": "🚌",
+      "blurb": "West past Menagesha towards Ambo and Wenchi."
+    },
+    "$BSN": {
+      "name": "Bus north to Fiche",
+      "icon": "🚌",
+      "blurb": "North across the plateau to the Blue Nile gorge."
+    },
+    "$RID": {
+      "name": "Ride-hailing in the city",
+      "icon": "🚕",
+      "blurb": "A ride across town."
+    },
+    "$FLN": {
+      "name": "Flight on the northern circuit",
+      "icon": "✈️",
+      "blurb": "Ethiopian's historic route round the north."
+    },
+    "$FLM": {
+      "name": "Flight to Mekele",
+      "icon": "✈️",
+      "blurb": "North to the start of Danakil tours."
+    },
+    "$FLS": {
+      "name": "Flight to the south",
+      "icon": "✈️",
+      "blurb": "South to Jinka and Robe."
+    },
+    "$FLH": {
+      "name": "Flight to Dire Dawa",
+      "icon": "✈️",
+      "blurb": "East to the plain below Harar."
+    },
+    "$BSG": {
+      "name": "Bus Bahir Dar to Gondar",
+      "icon": "🚌",
+      "blurb": "Round Lake Tana."
+    },
+    "$BNC": {
+      "name": "Northern circuit bus",
+      "icon": "🚌",
+      "blurb": "Gondar, the Simiens, Axum and Lalibela."
+    },
+    "$BLM": {
+      "name": "Bus from Mekele to the Danakil",
       "icon": "🚙",
-      "blurb": "A hired car and driver from the hotel, the usual way to the monasteries, crater lakes and parks within a few hours of Addis."
+      "blurb": "Down into the depression."
+    },
+    "$BSH": {
+      "name": "Bus south from Hawassa",
+      "icon": "🚌",
+      "blurb": "To the Bale Mountains and the Omo."
     }
   }
 }

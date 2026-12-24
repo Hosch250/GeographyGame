@@ -74,6 +74,24 @@
         2.1508
       ]
     },
+    "PUN": {
+      "name": "Casa de les Punxes",
+      "icon": "🏰",
+      "blurb": "A castle-like apartment block with six towers.",
+      "at": [
+        41.397,
+        2.165
+      ]
+    },
+    "MCO": {
+      "name": "Mercat de la Concepció",
+      "icon": "💐",
+      "blurb": "A market of flowers open all night.",
+      "at": [
+        41.396,
+        2.168
+      ]
+    },
     "GUE": {
       "name": "Park Güell",
       "icon": "🦎",
@@ -119,6 +137,24 @@
         2.1144
       ]
     },
+    "LLI": {
+      "name": "Mercat de la Llibertat",
+      "icon": "🧺",
+      "blurb": "Gràcia's iron market hall.",
+      "at": [
+        41.399,
+        2.153
+      ]
+    },
+    "VER": {
+      "name": "Vermouth in Gràcia",
+      "icon": "🍸",
+      "blurb": "Sunday vermut on a village square.",
+      "at": [
+        41.402,
+        2.157
+      ]
+    },
     "CAT": {
       "name": "Barcelona Cathedral",
       "icon": "⛪",
@@ -162,6 +198,33 @@
       "at": [
         41.3852,
         2.181
+      ]
+    },
+    "SFN": {
+      "name": "Plaça Sant Felip Neri",
+      "icon": "⛲",
+      "blurb": "A quiet square still scarred by bombs.",
+      "at": [
+        41.383,
+        2.175
+      ]
+    },
+    "TEM": {
+      "name": "Temple of Augustus",
+      "icon": "🏛️",
+      "blurb": "Roman columns hidden in a courtyard.",
+      "at": [
+        41.383,
+        2.177
+      ]
+    },
+    "CAL": {
+      "name": "El Call",
+      "icon": "🕍",
+      "blurb": "The medieval Jewish quarter.",
+      "at": [
+        41.382,
+        2.174
       ]
     },
     "SMM": {
@@ -218,6 +281,33 @@
         2.18
       ]
     },
+    "STC": {
+      "name": "Mercat de Santa Caterina",
+      "icon": "🌈",
+      "blurb": "A market under a wavy mosaic roof.",
+      "at": [
+        41.386,
+        2.178
+      ]
+    },
+    "XOC": {
+      "name": "Chocolate Museum",
+      "icon": "🍫",
+      "blurb": "Chocolate history, with a ticket you can eat.",
+      "at": [
+        41.387,
+        2.181
+      ]
+    },
+    "ENB": {
+      "name": "Estació del Nord",
+      "icon": "🚌",
+      "blurb": "The coach station by the Arc de Triomf.",
+      "at": [
+        41.395,
+        2.183
+      ]
+    },
     "RAM": {
       "name": "La Rambla",
       "icon": "🚶",
@@ -270,6 +360,24 @@
       "at": [
         41.378,
         2.172
+      ]
+    },
+    "SPC": {
+      "name": "Sant Pau del Camp",
+      "icon": "⛪",
+      "blurb": "The city's oldest church.",
+      "at": [
+        41.376,
+        2.17
+      ]
+    },
+    "SAN": {
+      "name": "Mercat de Sant Antoni",
+      "icon": "📚",
+      "blurb": "A huge market with a Sunday book fair.",
+      "at": [
+        41.379,
+        2.162
       ]
     },
     "MNA": {
@@ -335,6 +443,15 @@
         2.1494
       ]
     },
+    "JBO": {
+      "name": "Montjuïc Botanical Garden",
+      "icon": "🌵",
+      "blurb": "Mediterranean plants on the hillside.",
+      "at": [
+        41.362,
+        2.157
+      ]
+    },
     "BAR": {
       "name": "Barceloneta beach",
       "icon": "🏖️",
@@ -398,6 +515,24 @@
         2.201
       ]
     },
+    "PVL": {
+      "name": "Port Vell",
+      "icon": "⛵",
+      "blurb": "Yachts and the wooden walkway.",
+      "at": [
+        41.375,
+        2.183
+      ]
+    },
+    "TGL": {
+      "name": "Torre Glòries",
+      "icon": "🌃",
+      "blurb": "A lookout cloud at the top of the tower.",
+      "at": [
+        41.403,
+        2.189
+      ]
+    },
     "FCB": {
       "name": "Camp Nou tour",
       "icon": "⚽",
@@ -423,6 +558,24 @@
       "at": [
         41.3955,
         2.1121
+      ]
+    },
+    "PPA": {
+      "name": "Pedralbes palace gardens",
+      "icon": "🌳",
+      "blurb": "Gardens with a Gaudí dragon fountain nearby.",
+      "at": [
+        41.387,
+        2.118
+      ]
+    },
+    "SNS": {
+      "name": "Barcelona Sants station",
+      "icon": "🚉",
+      "blurb": "The main station for the high-speed and regional trains.",
+      "at": [
+        41.379,
+        2.14
       ]
     },
     "MON": {
@@ -461,6 +614,15 @@
         2.959
       ]
     },
+    "ONY": {
+      "name": "Onyar river houses, Girona",
+      "icon": "🏘️",
+      "blurb": "Coloured houses leaning over the river.",
+      "at": [
+        41.985,
+        2.825
+      ]
+    },
     "COS": {
       "name": "Costa Brava coves",
       "icon": "🏝️",
@@ -470,6 +632,15 @@
         3.15
       ]
     },
+    "TOS": {
+      "name": "Tossa de Mar old town",
+      "icon": "🏰",
+      "blurb": "A walled town on a headland above the beach.",
+      "at": [
+        41.717,
+        2.933
+      ]
+    },
     "PEN": {
       "name": "Penedès cava cellars",
       "icon": "🍾",
@@ -477,6 +648,15 @@
       "at": [
         41.35,
         1.7
+      ]
+    },
+    "SSD": {
+      "name": "Sant Sadurní d'Anoia",
+      "icon": "🍾",
+      "blurb": "The cava town, cellars under the streets.",
+      "at": [
+        41.425,
+        1.785
       ]
     },
     "TAR": {
@@ -497,30 +677,116 @@
         2.0833
       ]
     },
-    "$MET": {
-      "name": "Metro",
-      "icon": "🚇",
-      "blurb": "Barcelona's metro."
+    "CDQ": {
+      "name": "Cadaqués",
+      "icon": "⛵",
+      "blurb": "A whitewashed fishing village at the end of the Costa Brava.",
+      "at": [
+        42.288,
+        3.277
+      ]
     },
-    "$FGC": {
-      "name": "FGC train",
-      "icon": "🚆",
-      "blurb": "Catalan trains to Montserrat and the hills."
+    "PLL": {
+      "name": "Portlligat bay",
+      "icon": "🎨",
+      "blurb": "The fishing cove beside Dalí's house.",
+      "at": [
+        42.293,
+        3.285
+      ]
+    },
+    "CRD": {
+      "name": "Cardona salt mountain",
+      "icon": "🏔️",
+      "blurb": "A castle above a mountain of salt.",
+      "at": [
+        41.913,
+        1.68
+      ]
+    },
+    "MNR": {
+      "name": "Manresa",
+      "icon": "⛪",
+      "blurb": "A basilica town between Montserrat and Cardona.",
+      "at": [
+        41.728,
+        1.824
+      ]
     },
     "$CAB": {
       "name": "Port cable car",
       "icon": "🚡",
       "blurb": "A cable car over the port to Montjuïc."
     },
-    "$AVE": {
-      "name": "AVE high-speed train from Sants",
-      "icon": "🚄",
-      "blurb": "High-speed trains to Madrid and France."
+    "$L3": {
+      "name": "Metro L3",
+      "icon": "🚇",
+      "blurb": "The green line from Sants up to Park Güell."
+    },
+    "$L4": {
+      "name": "Metro L4",
+      "icon": "🚇",
+      "blurb": "The yellow line down to the beach."
+    },
+    "$L5": {
+      "name": "Metro L5",
+      "icon": "🚇",
+      "blurb": "The blue line from Sagrada Família to Camp Nou."
+    },
+    "$L1": {
+      "name": "Metro L1",
+      "icon": "🚇",
+      "blurb": "The red line across the centre."
     },
     "$BIC": {
       "name": "Bicing bike",
       "icon": "🚲",
-      "blurb": "The city's bike share."
+      "blurb": "Round the old town and the beaches."
+    },
+    "$FGV": {
+      "name": "FGC train to the hills",
+      "icon": "🚞",
+      "blurb": "Up to Tibidabo and Pedralbes."
+    },
+    "$R5": {
+      "name": "Train to Montserrat",
+      "icon": "🚞",
+      "blurb": "From Plaça d'Espanya to the rack railway."
+    },
+    "$R2": {
+      "name": "Rodalies R2",
+      "icon": "🚆",
+      "blurb": "From the airport down the coast to Sitges."
+    },
+    "$R4": {
+      "name": "Rodalies R4",
+      "icon": "🚆",
+      "blurb": "Inland to the cava cellars."
+    },
+    "$AVN": {
+      "name": "High-speed train north",
+      "icon": "🚄",
+      "blurb": "To Girona and Figueres."
+    },
+    "$AVS": {
+      "name": "High-speed train south",
+      "icon": "🚄",
+      "blurb": "To Tarragona."
+    },
+    "$SAR": {
+      "name": "Bus to the Costa Brava",
+      "icon": "🚌",
+      "blurb": "Up the coast to the coves and Cadaqués."
+    },
+    "$CRB": {
+      "name": "Bus to Cardona",
+      "icon": "🚌",
+      "blurb": "Inland to the salt mountain."
+    },
+    "$AIR": {
+      "name": "Aerobus",
+      "icon": "🚌",
+      "blurb": "Airport to Plaça de Catalunya."
     }
   }
 }

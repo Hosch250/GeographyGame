@@ -119,6 +119,33 @@
         -115.571
       ]
     },
+    "BUF": {
+      "name": "Buffalo Nations Luxton Museum",
+      "icon": "🦬",
+      "blurb": "Plains peoples of the Rockies.",
+      "at": [
+        51.173,
+        -115.57
+      ]
+    },
+    "CAT2": {
+      "name": "Cascade Ponds",
+      "icon": "🦆",
+      "blurb": "A picnic spot below Cascade Mountain.",
+      "at": [
+        51.2,
+        -115.53
+      ]
+    },
+    "BRW": {
+      "name": "Banff Ave Brewing",
+      "icon": "🍺",
+      "blurb": "Local ale on the main street.",
+      "at": [
+        51.176,
+        -115.571
+      ]
+    },
     "GON": {
       "name": "Banff Gondola",
       "icon": "🚡",
@@ -263,6 +290,15 @@
         -116.216
       ]
     },
+    "FAI2": {
+      "name": "Fairview lookout",
+      "icon": "🌲",
+      "blurb": "The lake from above.",
+      "at": [
+        51.415,
+        -116.22
+      ]
+    },
     "BVP": {
       "name": "Bow Valley Parkway wildlife drive",
       "icon": "🦌",
@@ -324,6 +360,24 @@
       "at": [
         51.355,
         -116.337
+      ]
+    },
+    "WAP": {
+      "name": "Wapta Falls",
+      "icon": "💦",
+      "blurb": "A wide waterfall on the Kicking Horse.",
+      "at": [
+        51.2,
+        -116.6
+      ]
+    },
+    "FIE": {
+      "name": "Field village",
+      "icon": "🏘️",
+      "blurb": "A railway village in Yoho.",
+      "at": [
+        51.4,
+        -116.49
       ]
     },
     "ICE": {
@@ -515,25 +569,70 @@
         -114.0106
       ]
     },
-    "$ROA": {
-      "name": "Roam Transit",
+    "$R1": {
+      "name": "Roam route 1",
       "icon": "🚌",
-      "blurb": "Banff's local buses run around town, to Canmore and to Lake Louise."
+      "blurb": "Up to the gondola and the springs."
+    },
+    "$R2": {
+      "name": "Roam route 2",
+      "icon": "🚌",
+      "blurb": "Through town to the Fairmont."
+    },
+    "$R6": {
+      "name": "Roam to Lake Minnewanka",
+      "icon": "🚌",
+      "blurb": "The lake loop."
+    },
+    "$R8": {
+      "name": "Roam to Lake Louise",
+      "icon": "🚌",
+      "blurb": "Along the Bow Valley Parkway."
+    },
+    "$R3": {
+      "name": "Roam to Canmore",
+      "icon": "🚌",
+      "blurb": "Down the valley."
     },
     "$PCS": {
       "name": "Parks Canada shuttle",
       "icon": "🚐",
-      "blurb": "Park shuttles take visitors to Lake Louise and Moraine Lake."
+      "blurb": "Up to Moraine Lake."
+    },
+    "$YOH": {
+      "name": "Yoho shuttle",
+      "icon": "🚐",
+      "blurb": "Over the divide."
+    },
+    "$OHA": {
+      "name": "Lake O'Hara bus",
+      "icon": "🚌",
+      "blurb": "The lottery bus to the lake."
+    },
+    "$BRE": {
+      "name": "Brewster to Jasper",
+      "icon": "🚌",
+      "blurb": "Up the Icefields Parkway."
+    },
+    "$AIR": {
+      "name": "Airport shuttle",
+      "icon": "🚐",
+      "blurb": "From Calgary."
     },
     "$RMR": {
       "name": "Rocky Mountaineer",
       "icon": "🚂",
-      "blurb": "A luxury train with glass-domed cars through the Rockies."
+      "blurb": "On the rails through the passes."
     },
-    "$BRE": {
-      "name": "Brewster coach",
-      "icon": "🚌",
-      "blurb": "Coaches link Calgary airport with Banff, Lake Louise and Jasper."
+    "$RAD": {
+      "name": "Road to Radium",
+      "icon": "🚗",
+      "blurb": "Through Kootenay."
+    },
+    "$KAN": {
+      "name": "Kananaskis road",
+      "icon": "🚗",
+      "blurb": "Into the country south of Canmore."
     }
   }
 }

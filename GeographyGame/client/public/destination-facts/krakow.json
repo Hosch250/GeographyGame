@@ -137,6 +137,69 @@
         19.9385
       ]
     },
+    "BBC": {
+      "name": "Barbican",
+      "icon": "🏰",
+      "blurb": "A round brick fortification outside the walls.",
+      "at": [
+        50.065,
+        19.942
+      ]
+    },
+    "DOM": {
+      "name": "Dominican church",
+      "icon": "⛪",
+      "blurb": "A Gothic church and its cloister.",
+      "at": [
+        50.059,
+        19.938
+      ]
+    },
+    "FRA": {
+      "name": "Franciscan basilica",
+      "icon": "🪟",
+      "blurb": "Wyspiański's art nouveau stained glass.",
+      "at": [
+        50.059,
+        19.936
+      ]
+    },
+    "KAN": {
+      "name": "Kanonicza Street",
+      "icon": "🏘️",
+      "blurb": "Kraków's oldest street, below Wawel.",
+      "at": [
+        50.056,
+        19.937
+      ]
+    },
+    "MLK": {
+      "name": "Milk bar lunch",
+      "icon": "🥣",
+      "blurb": "Cheap communist-era canteen food.",
+      "at": [
+        50.062,
+        19.94
+      ]
+    },
+    "KGL": {
+      "name": "Kraków Główny station",
+      "icon": "🚉",
+      "blurb": "The main station under the Galeria mall.",
+      "at": [
+        50.068,
+        19.947
+      ]
+    },
+    "MDA": {
+      "name": "Kraków bus station",
+      "icon": "🚌",
+      "blurb": "Coaches and minibuses to the south.",
+      "at": [
+        50.067,
+        19.949
+      ]
+    },
     "WAW": {
       "name": "Wawel Castle",
       "icon": "🏰",
@@ -254,6 +317,42 @@
         19.943
       ]
     },
+    "PNM": {
+      "name": "Plac Nowy flea market",
+      "icon": "🧺",
+      "blurb": "Antiques and bric-a-brac on weekends.",
+      "at": [
+        50.051,
+        19.945
+      ]
+    },
+    "TEM": {
+      "name": "Tempel Synagogue",
+      "icon": "🕍",
+      "blurb": "A painted synagogue used for concerts.",
+      "at": [
+        50.054,
+        19.946
+      ]
+    },
+    "ISA": {
+      "name": "Isaac Synagogue",
+      "icon": "🕍",
+      "blurb": "The grandest of Kazimierz's synagogues.",
+      "at": [
+        50.052,
+        19.947
+      ]
+    },
+    "ETH": {
+      "name": "Ethnographic Museum",
+      "icon": "🎎",
+      "blurb": "Folk costumes in the old town hall.",
+      "at": [
+        50.051,
+        19.942
+      ]
+    },
     "SCH": {
       "name": "Schindler's Factory",
       "icon": "🏭",
@@ -308,6 +407,24 @@
         19.95
       ]
     },
+    "PHA": {
+      "name": "Pharmacy Under the Eagle",
+      "icon": "💊",
+      "blurb": "The ghetto pharmacy that helped its people.",
+      "at": [
+        50.047,
+        19.954
+      ]
+    },
+    "CRI": {
+      "name": "Cricoteka",
+      "icon": "🎭",
+      "blurb": "Tadeusz Kantor's theatre museum.",
+      "at": [
+        50.048,
+        19.946
+      ]
+    },
     "NOW": {
       "name": "Nowa Huta",
       "icon": "🏭",
@@ -351,6 +468,24 @@
       "at": [
         50.045,
         19.839
+      ]
+    },
+    "BLO": {
+      "name": "Błonia meadow",
+      "icon": "🌾",
+      "blurb": "A vast common for kites and picnics.",
+      "at": [
+        50.06,
+        19.91
+      ]
+    },
+    "AVI": {
+      "name": "Polish Aviation Museum",
+      "icon": "✈️",
+      "blurb": "Planes on an old airfield.",
+      "at": [
+        50.07,
+        19.96
       ]
     },
     "AUS": {
@@ -452,25 +587,170 @@
         19.7848
       ]
     },
+    "KRU": {
+      "name": "Krupówki street",
+      "icon": "🛍️",
+      "blurb": "Zakopane's main street of wooden houses and oscypek stalls.",
+      "at": [
+        49.297,
+        19.95
+      ]
+    },
+    "OSJ": {
+      "name": "Oświęcim Jewish Center",
+      "icon": "🕍",
+      "blurb": "The town's last synagogue, by the old market square.",
+      "at": [
+        50.038,
+        19.221
+      ]
+    },
+    "WRY": {
+      "name": "Wieliczka market square",
+      "icon": "🏘️",
+      "blurb": "The salt town's square above the mine.",
+      "at": [
+        49.987,
+        20.061
+      ]
+    },
+    "SZC": {
+      "name": "Szczawnica spa town",
+      "icon": "♨️",
+      "blurb": "Where the Dunajec rafts finish.",
+      "at": [
+        49.426,
+        20.484
+      ]
+    },
+    "PSK": {
+      "name": "Pieskowa Skała castle",
+      "icon": "🏰",
+      "blurb": "A Renaissance castle on a limestone crag.",
+      "at": [
+        50.244,
+        19.78
+      ]
+    },
+    "KRE": {
+      "name": "Kremówka in Wadowice",
+      "icon": "🍰",
+      "blurb": "The Pope's favourite cream cake on the square.",
+      "at": [
+        49.883,
+        19.493
+      ]
+    },
+    "KZB": {
+      "name": "Kalwaria Zebrzydowska",
+      "icon": "⛪",
+      "blurb": "A hillside pilgrimage park of chapels.",
+      "at": [
+        49.866,
+        19.675
+      ]
+    },
+    "NMP": {
+      "name": "Aleja NMP, Częstochowa",
+      "icon": "🌳",
+      "blurb": "The long avenue up to Jasna Góra.",
+      "at": [
+        50.811,
+        19.12
+      ]
+    },
+    "TAR": {
+      "name": "Tarnów old town",
+      "icon": "🏛️",
+      "blurb": "A Renaissance market square east of Kraków.",
+      "at": [
+        50.012,
+        20.987
+      ]
+    },
+    "NTG": {
+      "name": "Nowy Targ market",
+      "icon": "🧺",
+      "blurb": "A Thursday highlander market on the way to the Tatras.",
+      "at": [
+        49.477,
+        20.032
+      ]
+    },
+    "$ZTR": {
+      "name": "Train to Zakopane",
+      "icon": "🚆",
+      "blurb": "Slowly up into the Tatras."
+    },
+    "$ZBS": {
+      "name": "Minibus to Zakopane",
+      "icon": "🚐",
+      "blurb": "The fast road south."
+    },
+    "$MOB": {
+      "name": "Bus to Morskie Oko",
+      "icon": "🚐",
+      "blurb": "From Zakopane to the Palenica car park."
+    },
     "$TRM": {
-      "name": "Tram",
+      "name": "Tram through Kazimierz",
       "icon": "🚋",
-      "blurb": "Trams."
+      "blurb": "Round the Old Town and over the river."
+    },
+    "$T4": {
+      "name": "Tram to Nowa Huta",
+      "icon": "🚋",
+      "blurb": "East to the socialist new town."
     },
     "$GOL": {
-      "name": "Golf cart tour",
+      "name": "Golf-cart tour",
       "icon": "🛺",
-      "blurb": "Electric carts."
+      "blurb": "The Old Town, Kazimierz and the ghetto."
     },
-    "$TRN": {
-      "name": "PKP Intercity",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "$BOT": {
+      "name": "Boat to Tyniec",
+      "icon": "⛴️",
+      "blurb": "Up the Vistula to the abbey."
     },
-    "$BUS": {
-      "name": "Bus to Zakopane",
+    "$AUB": {
+      "name": "Bus to Oświęcim",
       "icon": "🚌",
-      "blurb": "Buses."
+      "blurb": "An hour and a half west."
+    },
+    "$WDB": {
+      "name": "Bus to Wadowice",
+      "icon": "🚌",
+      "blurb": "To the Pope's home town."
+    },
+    "$DUB": {
+      "name": "Bus to the Pieniny",
+      "icon": "🚌",
+      "blurb": "To the rafting at Sromowce."
+    },
+    "$OJB": {
+      "name": "Bus to Ojców",
+      "icon": "🚌",
+      "blurb": "North into the limestone valley."
+    },
+    "$CZT": {
+      "name": "Train to Częstochowa",
+      "icon": "🚆",
+      "blurb": "North to the Black Madonna."
+    },
+    "$ZLB": {
+      "name": "Bus to Zalipie",
+      "icon": "🚌",
+      "blurb": "From Tarnów to the painted village."
+    },
+    "$TTR": {
+      "name": "Train to Tarnów",
+      "icon": "🚆",
+      "blurb": "An hour east."
+    },
+    "$SKA": {
+      "name": "Train to Wieliczka and the airport",
+      "icon": "🚆",
+      "blurb": "The local line out of the main station."
     }
   }
 }

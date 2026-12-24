@@ -281,6 +281,60 @@
         104.68
       ]
     },
+    "BAT": {
+      "name": "Battambang and the bamboo train",
+      "icon": "🚃",
+      "blurb": "Colonial streets and a rail cart.",
+      "at": [
+        13.1,
+        103.2
+      ]
+    },
+    "SAM": {
+      "name": "Sambor Prei Kuk",
+      "icon": "🧱",
+      "blurb": "Pre-Angkor brick towers in the forest.",
+      "at": [
+        12.87,
+        105.04
+      ]
+    },
+    "BTS": {
+      "name": "Banteay Chhmar",
+      "icon": "🗿",
+      "blurb": "A remote temple of faces near Thailand.",
+      "at": [
+        14.07,
+        103.1
+      ]
+    },
+    "KMR": {
+      "name": "Phnom Penh",
+      "icon": "🏙️",
+      "blurb": "The capital's palace and its sad history.",
+      "at": [
+        11.56,
+        104.92
+      ]
+    },
+    "ANL": {
+      "name": "Anlong Veng",
+      "icon": "🪖",
+      "blurb": "The Khmer Rouge's last stronghold.",
+      "at": [
+        14.23,
+        104.08
+      ]
+    },
+    "TOT": {
+      "name": "Tonlé Sap boat to Battambang",
+      "icon": "⛴️",
+      "blurb": "A day on the lake and the river.",
+      "at": [
+        13.2,
+        103.6
+      ]
+    },
     "PUB": {
       "name": "Pub Street",
       "icon": "🍺",
@@ -389,6 +443,24 @@
         103.857
       ]
     },
+    "PUC": {
+      "name": "Pub Street bars",
+      "icon": "🍹",
+      "blurb": "Cheap draught beer and a bustling street.",
+      "at": [
+        13.354,
+        103.855
+      ]
+    },
+    "FCC": {
+      "name": "Psar Leu market",
+      "icon": "🥬",
+      "blurb": "Where locals do their shopping.",
+      "at": [
+        13.37,
+        103.88
+      ]
+    },
     "TON": {
       "name": "Tonlé Sap floating village",
       "icon": "🛶",
@@ -461,30 +533,92 @@
         104.224
       ]
     },
+    "KTH": {
+      "name": "Kampong Thom town",
+      "icon": "🏘️",
+      "blurb": "A river town on the road to Sambor Prei Kuk.",
+      "at": [
+        12.711,
+        104.889
+      ]
+    },
+    "PPR": {
+      "name": "Phnom Penh riverside",
+      "icon": "🌅",
+      "blurb": "The Sisowath Quay promenade on the Mekong.",
+      "at": [
+        11.57,
+        104.931
+      ]
+    },
+    "CKN": {
+      "name": "Chong Kneas boat dock",
+      "icon": "⛴️",
+      "blurb": "Where the boats leave for Battambang and the lake.",
+      "at": [
+        13.25,
+        103.83
+      ]
+    },
     "$TUK": {
-      "name": "Tuk-tuk",
+      "name": "Tuk-tuk small circuit",
       "icon": "🛺",
-      "blurb": "Tuk-tuk."
+      "blurb": "The classic day round the main temples."
+    },
+    "$TKG": {
+      "name": "Tuk-tuk grand circuit",
+      "icon": "🛺",
+      "blurb": "Out past Preah Khan and the Mebons."
     },
     "$EBK": {
       "name": "E-bike",
       "icon": "🚲",
-      "blurb": "E-bike."
+      "blurb": "Round town and up to Angkor."
+    },
+    "$ROL": {
+      "name": "Tuk-tuk to Roluos",
+      "icon": "🛺",
+      "blurb": "East along National Road 6."
+    },
+    "$LAK": {
+      "name": "Tuk-tuk to the lake",
+      "icon": "🛺",
+      "blurb": "South to the floating villages."
     },
     "$BAL": {
       "name": "Angkor balloon",
       "icon": "🎈",
-      "blurb": "Balloon."
+      "blurb": "Up over Angkor Wat."
+    },
+    "$LAN": {
+      "name": "Driver to the Landmine Museum",
+      "icon": "🚗",
+      "blurb": "North past Banteay Srei."
+    },
+    "$KUL": {
+      "name": "Driver to Kulen and Kbal Spean",
+      "icon": "🚗",
+      "blurb": "Up the mountain road."
+    },
+    "$BMK": {
+      "name": "Driver to Beng Mealea and Koh Ker",
+      "icon": "🚗",
+      "blurb": "Into the far north."
     },
     "$BOA": {
-      "name": "Boat to Battambang",
-      "icon": "🛶",
-      "blurb": "Boat."
+      "name": "Boat across the Tonlé Sap",
+      "icon": "⛴️",
+      "blurb": "Out across the great lake."
     },
-    "$CAR": {
-      "name": "Car and driver for the far temples",
-      "icon": "🚗",
-      "blurb": "A hired car and driver from town, the usual way out to Kulen, Beng Mealea, Koh Ker and Preah Vihear."
+    "$GBS": {
+      "name": "Giant Ibis bus",
+      "icon": "🚌",
+      "blurb": "To Phnom Penh and Battambang."
+    },
+    "$AIR": {
+      "name": "Taxi to the airport",
+      "icon": "🚕",
+      "blurb": "Out to the new airport."
     }
   }
 }
