@@ -8,7 +8,7 @@ using GeographyGame.Games.Decks;
 // Basic bot vs counting bot. Seats alternate between games so neither kind always sits first.
 //
 //   dotnet run -c Release -- [--family continent|destination|route|all] [--decks Europe,Rome,...] [--games 200]
-//                            [--players 2,4] [--sample 0] [--mirror] [--goals]
+//                            [--players 2,4] [--sample 0] [--mirror] [--goals] [--counting-only] [--csv games.csv]
 //
 // --games is games per deck per player count. --sample N plays N randomly chosen decks of each family (0: all).
 // --mirror also plays basic vs basic, to show how much the first seat is worth on its own.
@@ -76,6 +76,13 @@ foreach (var (fam, deck) in decks)
     {
         for (var g = 0; g < games; g++)
         {
+            // --counting-only: every seat a counting bot, for each deck's length and spread with the stronger bot
+            if (opts.ContainsKey("counting-only"))
+            {
+                jobs.Add((fam, deck, players, "C-vs-C", [.. Enumerable.Repeat(counting, players)], Enumerable.Repeat(true, players).ToArray()));
+                continue;
+            }
+
             // alternate seats: B C B C ... then C B C B ...
             var isCounting = Enumerable.Range(0, players).Select(s => (s + g) % 2 == 1).ToArray();
             jobs.Add((fam, deck, players, "B-vs-C", [.. isCounting.Select(c => c ? counting : basic)], isCounting));
@@ -100,6 +107,14 @@ Parallel.ForEach(jobs, new ParallelOptions { MaxDegreeOfParallelism = Environmen
     if (n % 2000 == 0) Console.Error.WriteLine($"  {n}/{jobs.Count} ({clock.Elapsed:mm\\:ss})");
 });
 Console.WriteLine($"Done in {clock.Elapsed:mm\\:ss}.\n");
+
+// --csv writes one line per game, for analysis outside the harness
+if (opts.TryGetValue("csv", out var csvPath))
+{
+    File.WriteAllLines(csvPath, ["family,deck,players,matchup,winner,turns,reshuffles,stall",
+        .. results.Select(r => $"{r.Family},{r.Deck},{r.Players},{r.Matchup},{r.Result.Winner},{r.Result.Turns},{r.Result.Reshuffles},{r.Result.Stall?.Replace(',', ';')}")]);
+    Console.WriteLine($"Wrote {results.Count} games to {csvPath}");
+}
 
 static string Ci(int wins, int n)
 {

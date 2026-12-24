@@ -176,7 +176,66 @@ public sealed class Bot(Catalog catalog, bool counting)
         var plan = Plan(view, know);
         var place = catalog.IndexOf(view.Me.TileInHand)!.Value;
         var best = BestWithGoal(view, plan, place, Stops(view, plan, place, false));
-        return best.Stop >= 0 && best.Score < Now(view, plan) - 1e-9 ? best.Stop : null;
+        if (best.Stop >= 0 && best.Score < Now(view, plan) - 1e-9) return best.Stop;
+        if (!Stalled(view)) return null;
+
+        // stalled: the drawn tile replaces a stop that doesn't link to both neighbours, better fit or not, until
+        // the route gains a link; of those stops, the one the planner minds losing least
+        var current = Current(view);
+        var loose = Stops(view, plan, place, false).Where(i => current[i] != place && Loose(current, i));
+        var escape = BestWithGoal(view, plan, place, loose);
+        return escape.Stop >= 0 ? escape.Stop : null;
+    }
+
+    // ---- stall escape (border chains and trips) ----
+
+    /// <summary>How many neighbouring stops of the route link to each other.</summary>
+    private int Links(int?[] route)
+    {
+        var links = 0;
+        for (var i = 0; i + 1 < route.Length; i++)
+        {
+            if (route[i] is int a && route[i + 1] is int b && catalog.AdjSet[a][b]) links++;
+        }
+
+        return links;
+    }
+
+    /// <summary>Whether a stop is empty or its place fails to link to a neighbour.</summary>
+    private bool Loose(int?[] route, int i)
+    {
+        if (route[i] is not int t) return true;
+        if (i > 0 && (route[i - 1] is not int before || !catalog.AdjSet[t][before])) return true;
+        return i + 1 < route.Length && (route[i + 1] is not int after || !catalog.AdjSet[t][after]);
+    }
+
+    /// <summary>
+    /// Stalled: in the last full pass through the deck (from one reshuffle to the next, or from the deal to the first)
+    /// and since, the route never had more links than its best before that pass. Worked out from this seat's own
+    /// placements in the activity log, walked back from the route it holds now.
+    /// </summary>
+    private bool Stalled(SeatView view)
+    {
+        var log = view.Activity.ToList();
+        var last = log.FindLastIndex(a => a.Type == ActivityType.DeckReshuffled);
+        if (last < 0) return false;
+        var previous = last == 0 ? -1 : log.FindLastIndex(last - 1, a => a.Type == ActivityType.DeckReshuffled);
+
+        // the most links the route has had since the previous reshuffle, against the most it had before it
+        var route = Current(view);
+        var recent = Links(route);
+        var record = 0;
+        for (var k = log.Count - 1; k >= 0; k--)
+        {
+            var a = log[k];
+            if (a.Type != ActivityType.PlacedTile || a.PlayerId != view.Me.Id || a.Stop is not int stop || stop >= route.Length) continue;
+            route[stop] = catalog.IndexOf(a.SwappedOut);
+            var links = Links(route);
+            if (k - 1 > previous) recent = Math.Max(recent, links);
+            else record = Math.Max(record, links);
+        }
+
+        return recent <= record;
     }
 
     public DiscardToEnum SwapDiscard(SeatView view)
