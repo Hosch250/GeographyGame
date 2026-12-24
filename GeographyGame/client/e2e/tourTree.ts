@@ -238,7 +238,7 @@ export const TOUR_TREE: [id: string, name: string, kind: number, parents: string
   ["camino", "Camino de Santiago", 3, ["spain"], 222],
   ["tmb", "Tour du Mont Blanc", 3, ["chamonix"], 223],
   ["laugavegur", "Laugavegur", 3, ["iceland"], 224],
-  ["kilimanjaro", "Kilimanjaro (Machame)", 3, ["tanzania"], 225],
+  ["kilimanjaro", "Kilimanjaro", 3, ["tanzania"], 225],
   ["everest", "Everest Base Camp", 3, ["kathmandu"], 226],
   ["kumanokodo", "Kumano Kodo", 3, ["kyoto"], 227],
   ["milford", "Milford Track", 3, ["queenstown"], 228],

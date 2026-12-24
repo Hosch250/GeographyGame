@@ -250,7 +250,7 @@ export const DECK_LOOKS: Record<string, TourDeckLook> = {
   camino: { name: "Camino de Santiago", icon: "🐚", blurb: "The Camino Francés from the Pyrenees to Santiago de Compostela" },
   tmb: { name: "Tour du Mont Blanc", icon: "🏔️", blurb: "Round Mont Blanc through France, Italy and Switzerland" },
   laugavegur: { name: "Laugavegur", icon: "🌋", blurb: "Landmannalaugar's rhyolite hills to the valley of Þórsmörk" },
-  kilimanjaro: { name: "Kilimanjaro (Machame)", icon: "🗻", blurb: "Machame Gate over the Barranco Wall to Uhuru Peak" },
+  kilimanjaro: { name: "Kilimanjaro", icon: "🗻", blurb: "West by the Barranco Wall or east by Rongai to Uhuru Peak" },
   everest: { name: "Everest Base Camp", icon: "🏔️", blurb: "Lukla, Namche Bazaar and Tengboche to Base Camp" },
   kumanokodo: { name: "Kumano Kodo", icon: "⛩️", blurb: "The Nakahechi pilgrimage to the Kumano shrines" },
   milford: { name: "Milford Track", icon: "🌧️", blurb: "Lake Te Anau over Mackinnon Pass to Milford Sound" },

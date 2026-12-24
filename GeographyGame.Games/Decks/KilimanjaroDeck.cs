@@ -1,7 +1,7 @@
 ﻿namespace GeographyGame.Games.Decks;
 
 /// <summary>
-/// Kilimanjaro (Machame) trail tile set: 50 places and 4 weather tiles, 56 tiles in all, over 13 slots in
+/// Kilimanjaro trail tile set: 50 places and 4 weather tiles, 56 tiles in all, over 13 slots in
 /// 5 days. A route fills as the game goes (<see cref="RouteDeck"/>). Borders link places a traveller can go
 /// straight between; every border is listed on both tiles.
 /// </summary>
@@ -13,7 +13,7 @@ public static class KilimanjaroDeck
 {
     public const RouteDeckKind Kind = RouteDeckKind.Trail;
 
-    public const string Title = "Kilimanjaro (Machame)";
+    public const string Title = "Kilimanjaro";
 
     /// <summary>ISO 3166 alpha-3 codes of the countries the route crosses.</summary>
     public static IReadOnlyList<string> Countries { get; } = ["TZA"];

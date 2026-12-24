@@ -1,5 +1,5 @@
-// Kilimanjaro (Machame) trail deck (Grand Tour plan, design/deck-tiles/kilimanjaro.md). Opens with a win on Tanzania.
-// Machame Gate over the Barranco Wall to Uhuru Peak, with the Lemosho, Umbwe and Rongai routes joining.
+// Kilimanjaro trail deck (Grand Tour plan, design/deck-tiles/kilimanjaro.md). Opens with a win on Tanzania.
+// Up through the rainforest to Lava Tower, then west by the Barranco Wall or east by Rongai to Uhuru Peak.
 // Branches: the western routes (Machame, Lemosho and Umbwe) meet at Lava Tower, cross the Barranco Wall and summit
 // from Barafu by Stella Point, then go down by Mweka; the eastern route (Rongai) climbs by Mawenzi Tarn, crosses the
 // Saddle to Kibo Hut, summits by Gilman's Point and goes down the Marangu side by Horombo.
@@ -7,7 +7,7 @@ import { makeTrail } from './routelib.mjs';
 
 export const meta = {
   className: 'KilimanjaroDeck',
-  title: 'Kilimanjaro (Machame)',
+  title: 'Kilimanjaro',
   kind: 'trail',
   country: 'TZA',
   tileSet: 'Kilimanjaro',

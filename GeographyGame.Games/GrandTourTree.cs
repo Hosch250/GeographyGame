@@ -243,7 +243,7 @@ internal static class GrandTourTree
         new("camino", "Camino de Santiago", TourDeckKind.Trail, ["spain"], TileSet.Camino),
         new("tmb", "Tour du Mont Blanc", TourDeckKind.Trail, ["chamonix"], TileSet.TourDuMontBlanc),
         new("laugavegur", "Laugavegur", TourDeckKind.Trail, ["iceland"], TileSet.Laugavegur),
-        new("kilimanjaro", "Kilimanjaro (Machame)", TourDeckKind.Trail, ["tanzania"], TileSet.Kilimanjaro),
+        new("kilimanjaro", "Kilimanjaro", TourDeckKind.Trail, ["tanzania"], TileSet.Kilimanjaro),
         new("everest", "Everest Base Camp", TourDeckKind.Trail, ["kathmandu"], TileSet.EverestBaseCamp),
         new("kumanokodo", "Kumano Kodo", TourDeckKind.Trail, ["kyoto"], TileSet.KumanoKodo),
         new("milford", "Milford Track", TourDeckKind.Trail, ["queenstown"], TileSet.MilfordTrack),
