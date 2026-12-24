@@ -56,6 +56,24 @@
         32.6598
       ]
     },
+    "PTH": {
+      "name": "The temple of Ptah at Karnak",
+      "icon": "🛕",
+      "blurb": "The small temple of the craftsman god just inside Karnak's north wall.",
+      "at": [
+        25.721,
+        32.66
+      ]
+    },
+    "MNT": {
+      "name": "The Montu precinct",
+      "icon": "🦅",
+      "blurb": "The enclosure of the old war god of Thebes, north of Karnak.",
+      "at": [
+        25.724,
+        32.659
+      ]
+    },
     "LXR": {
       "name": "Luxor temple",
       "icon": "🛕",
@@ -207,6 +225,51 @@
       "at": [
         25.7385,
         32.607
+      ]
+    },
+    "STQ": {
+      "name": "The temple of Seti I at Qurna",
+      "icon": "🛕",
+      "blurb": "The memorial temple of Ramesses's father at the north end of the west bank.",
+      "at": [
+        25.733,
+        32.628
+      ]
+    },
+    "MLQ": {
+      "name": "The Malqata palace",
+      "icon": "🏛️",
+      "blurb": "The ruins of Amenhotep III's palace town at the south of the west bank.",
+      "at": [
+        25.689,
+        32.596
+      ]
+    },
+    "BKH": {
+      "name": "The Birket Habu harbour",
+      "icon": "⚓",
+      "blurb": "The great harbour basin dug for Amenhotep III's festivals at Malqata.",
+      "at": [
+        25.683,
+        32.6
+      ]
+    },
+    "AHP": {
+      "name": "The temple of Amenhotep son of Hapu",
+      "icon": "🛕",
+      "blurb": "The memorial temple of Amenhotep III's great architect, honoured as a sage and healer.",
+      "at": [
+        25.723,
+        32.597
+      ]
+    },
+    "RKM": {
+      "name": "The tomb of Rekhmire",
+      "icon": "🎨",
+      "blurb": "The painted tomb of Thutmose III's vizier, showing craftsmen, envoys and the work of his office.",
+      "at": [
+        25.733,
+        32.611
       ]
     },
     "VKG": {
@@ -380,6 +443,24 @@
         32.48
       ]
     },
+    "TOD": {
+      "name": "Tod",
+      "icon": "🛕",
+      "blurb": "The temple of Montu at Tod, upstream of Armant.",
+      "at": [
+        25.583,
+        32.534
+      ]
+    },
+    "MDM": {
+      "name": "The temple at Medamud",
+      "icon": "🐂",
+      "blurb": "The temple of Montu and his sacred bull, north of Karnak.",
+      "at": [
+        25.735,
+        32.71
+      ]
+    },
     "$FRY": {
       "name": "The west bank ferry",
       "icon": "⛴️",
@@ -394,6 +475,16 @@
       "name": "A donkey",
       "icon": "🫏",
       "blurb": "A donkey."
+    },
+    "$FRN": {
+      "name": "The northern ferry",
+      "icon": "⛵",
+      "blurb": "A ferry across the Nile from Karnak's quays to the temples at the north of the west bank."
+    },
+    "$FRS": {
+      "name": "The southern ferry",
+      "icon": "⛵",
+      "blurb": "A ferry from Luxor's landing to Medinet Habu, Malqata and the Colossi on the west bank."
     }
   }
 }

@@ -245,6 +245,15 @@
         5.624
       ]
     },
+    "USL": {
+      "name": "Uselu",
+      "icon": "🏘️",
+      "blurb": "The town north of the city where the crown prince keeps his court.",
+      "at": [
+        6.37,
+        5.61
+      ]
+    },
     "MOA": {
       "name": "The city moat",
       "icon": "🕳️",
@@ -299,6 +308,24 @@
         5.63
       ]
     },
+    "IKP": {
+      "name": "The Ikpoba river",
+      "icon": "🏞️",
+      "blurb": "The river on the city's eastern side, where the road out crosses toward the east.",
+      "at": [
+        6.34,
+        5.655
+      ]
+    },
+    "EKW": {
+      "name": "The Ekenwan road",
+      "icon": "🛤️",
+      "blurb": "The road out of the west gate toward the river port of Ughoton.",
+      "at": [
+        6.33,
+        5.605
+      ]
+    },
     "UGH": {
       "name": "Ughoton port",
       "icon": "⚓",
@@ -315,15 +342,6 @@
       "at": [
         5.85,
         5.3
-      ]
-    },
-    "OLK": {
-      "name": "Olokun shrine",
-      "icon": "🌊",
-      "blurb": "A shrine of Olokun.",
-      "at": [
-        6.29,
-        5.55
       ]
     },
     "ISH": {
@@ -369,6 +387,15 @@
       "at": [
         6.35,
         5.27
+      ]
+    },
+    "OLK": {
+      "name": "Olokun shrine",
+      "icon": "🌊",
+      "blurb": "A shrine of Olokun.",
+      "at": [
+        6.29,
+        5.55
       ]
     },
     "$CNO": {

@@ -47,6 +47,24 @@
         -79.0753
       ]
     },
+    "GCH": {
+      "name": "The Gran Chimú compound",
+      "icon": "🏯",
+      "blurb": "The largest walled palace of the city, with its own plazas, storerooms and burial platform.",
+      "at": [
+        -8.103,
+        -79.075
+      ]
+    },
+    "LAB": {
+      "name": "The Laberinto compound",
+      "icon": "🌀",
+      "blurb": "A palace named for its maze of narrow corridors and audience rooms.",
+      "at": [
+        -8.105,
+        -79.0725
+      ]
+    },
     "RVR": {
       "name": "The Rivero compound",
       "icon": "🏛️",
@@ -90,6 +108,33 @@
       "at": [
         -8.1053,
         -79.0698
+      ]
+    },
+    "UHL": {
+      "name": "The Uhle compound",
+      "icon": "🧱",
+      "blurb": "A walled royal compound on the city's east side, its adobe walls patterned with friezes.",
+      "at": [
+        -8.107,
+        -79.069
+      ]
+    },
+    "CHY": {
+      "name": "The Chayhuac compound",
+      "icon": "🏚️",
+      "blurb": "The oldest of the royal palaces, built for one of the first Chimú kings.",
+      "at": [
+        -8.11,
+        -79.066
+      ]
+    },
+    "VEL": {
+      "name": "The Velarde compound",
+      "icon": "🏛️",
+      "blurb": "A palace compound on the north side, with long rows of storerooms.",
+      "at": [
+        -8.102,
+        -79.072
       ]
     },
     "BRR": {
@@ -245,6 +290,15 @@
         -79.115
       ]
     },
+    "HCH": {
+      "name": "Huanchaco",
+      "icon": "🛶",
+      "blurb": "The fishing village up the shore, where fishermen ride reed boats out through the surf.",
+      "at": [
+        -8.079,
+        -79.121
+      ]
+    },
     "CNL": {
       "name": "The irrigation canals",
       "icon": "💧",
@@ -288,24 +342,6 @@
       "at": [
         -8.1075,
         -79.0715
-      ]
-    },
-    "SOL": {
-      "name": "Huaca del Sol",
-      "icon": "🔺",
-      "blurb": "The huge Moche pyramid, already 800 years old.",
-      "at": [
-        -8.105,
-        -78.996
-      ]
-    },
-    "LUN": {
-      "name": "Huaca de la Luna",
-      "icon": "🛕",
-      "blurb": "The Moche temple with painted friezes of their god.",
-      "at": [
-        -8.134,
-        -78.991
       ]
     },
     "CAO": {
@@ -360,6 +396,24 @@
       "at": [
         -8.3,
         -78.9
+      ]
+    },
+    "SOL": {
+      "name": "Huaca del Sol",
+      "icon": "🔺",
+      "blurb": "The huge Moche pyramid, already 800 years old.",
+      "at": [
+        -8.105,
+        -78.996
+      ]
+    },
+    "LUN": {
+      "name": "Huaca de la Luna",
+      "icon": "🛕",
+      "blurb": "The Moche temple with painted friezes of their god.",
+      "at": [
+        -8.134,
+        -78.991
       ]
     },
     "$BLS": {

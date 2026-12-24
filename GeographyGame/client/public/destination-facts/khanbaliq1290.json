@@ -146,6 +146,15 @@
         116.3926
       ]
     },
+    "WNB": {
+      "name": "The Wanning bridge",
+      "icon": "🌉",
+      "blurb": "The stone bridge of 1285 where the canal entered the Jishuitan harbour, at the heart of the city.",
+      "at": [
+        39.94,
+        116.396
+      ]
+    },
     "MNT": {
       "name": "The paper money mint",
       "icon": "💴",
@@ -254,6 +263,42 @@
         116.395
       ]
     },
+    "TMI": {
+      "name": "The Imperial Ancestral Temple",
+      "icon": "🏯",
+      "blurb": "The temple in the east of the city where the Yuan emperors honoured their ancestors.",
+      "at": [
+        39.93,
+        116.425
+      ]
+    },
+    "DHR": {
+      "name": "The Western Temple",
+      "icon": "🛕",
+      "blurb": "The Dahuguo Renwang temple, a great Tibetan Buddhist temple Kublai founded in 1270.",
+      "at": [
+        39.925,
+        116.345
+      ]
+    },
+    "HGS": {
+      "name": "The Chongguo temple",
+      "icon": "🛕",
+      "blurb": "A Buddhist temple founded in 1284 in the northwest of the city.",
+      "at": [
+        39.938,
+        116.375
+      ]
+    },
+    "QSP": {
+      "name": "The Qingshou twin pagodas",
+      "icon": "🛕",
+      "blurb": "The two brick pagodas of the Qingshou temple, raised for two monks around 1257.",
+      "at": [
+        39.905,
+        116.37
+      ]
+    },
     "WRD": {
       "name": "The 50 wards",
       "icon": "🏘️",
@@ -317,15 +362,6 @@
         116.185
       ]
     },
-    "LGQ": {
-      "name": "The Lugou bridge",
-      "icon": "🌉",
-      "blurb": "The marble bridge with carved lions that Polo admired, now called the Marco Polo Bridge.",
-      "at": [
-        39.849,
-        116.213
-      ]
-    },
     "JYG": {
       "name": "Juyong Pass",
       "icon": "🏰",
@@ -362,15 +398,6 @@
         116.6
       ]
     },
-    "YQS": {
-      "name": "Jade Spring",
-      "icon": "💧",
-      "blurb": "Spring water for the palace.",
-      "at": [
-        39.996,
-        116.244
-      ]
-    },
     "ZHZ": {
       "name": "Zhuozhou",
       "icon": "🏘️",
@@ -378,6 +405,60 @@
       "at": [
         39.485,
         115.974
+      ]
+    },
+    "JDM": {
+      "name": "The Jiande gate",
+      "icon": "🚪",
+      "blurb": "The northwest gate of Dadu, on the road north through Juyong Pass to Shangdu.",
+      "at": [
+        39.99,
+        116.36
+      ]
+    },
+    "LZM": {
+      "name": "The Lizheng gate",
+      "icon": "🚪",
+      "blurb": "The great south gate of the city, in line with the palace.",
+      "at": [
+        39.907,
+        116.395
+      ]
+    },
+    "PZM": {
+      "name": "The Pingze gate",
+      "icon": "🚪",
+      "blurb": "The west gate, on the road to the Western Hills.",
+      "at": [
+        39.92,
+        116.35
+      ]
+    },
+    "QHM": {
+      "name": "The Qihua gate",
+      "icon": "🚪",
+      "blurb": "The east gate where grain and coal came in from Tongzhou.",
+      "at": [
+        39.923,
+        116.435
+      ]
+    },
+    "LGQ": {
+      "name": "The Lugou bridge",
+      "icon": "🌉",
+      "blurb": "The marble bridge with carved lions that Polo admired, now called the Marco Polo Bridge.",
+      "at": [
+        39.849,
+        116.213
+      ]
+    },
+    "YQS": {
+      "name": "Jade Spring",
+      "icon": "💧",
+      "blurb": "Spring water for the palace.",
+      "at": [
+        39.996,
+        116.244
       ]
     },
     "$ELE": {

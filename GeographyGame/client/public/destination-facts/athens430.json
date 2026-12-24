@@ -56,6 +56,15 @@
         23.7255
       ]
     },
+    "BRA": {
+      "name": "Sanctuary of Brauronian Artemis",
+      "icon": "🐻",
+      "blurb": "Artemis's precinct on the Acropolis, linked to her great shrine at Brauron.",
+      "at": [
+        37.9714,
+        23.7255
+      ]
+    },
     "AGO": {
       "name": "The Agora market",
       "icon": "🧺",
@@ -119,6 +128,42 @@
         23.724
       ]
     },
+    "ZEL": {
+      "name": "Stoa of Zeus Eleutherios",
+      "icon": "🏛️",
+      "blurb": "A new colonnade to Zeus the Liberator, where Socrates liked to walk and talk.",
+      "at": [
+        37.9755,
+        23.7218
+      ]
+    },
+    "TWG": {
+      "name": "Altar of the Twelve Gods",
+      "icon": "🔥",
+      "blurb": "A sanctuary in the Agora that was a refuge for suppliants and the point from which distances from Athens were measured.",
+      "at": [
+        37.9762,
+        23.723
+      ]
+    },
+    "RST": {
+      "name": "The Royal Stoa",
+      "icon": "📜",
+      "blurb": "The office of the king archon, where Athens's laws were displayed and religious cases were heard.",
+      "at": [
+        37.9759,
+        23.7219
+      ]
+    },
+    "ENN": {
+      "name": "The Southeast fountain house",
+      "icon": "⛲",
+      "blurb": "The Agora's public fountain, where Athenians queued to fill their water jars.",
+      "at": [
+        37.974,
+        23.724
+      ]
+    },
     "PNX": {
       "name": "The Assembly on the Pnyx",
       "icon": "✋",
@@ -162,6 +207,15 @@
       "at": [
         37.975,
         23.7226
+      ]
+    },
+    "MUS": {
+      "name": "The Hill of the Muses",
+      "icon": "⛰️",
+      "blurb": "The hill south of the Pnyx, looking straight across at the Acropolis.",
+      "at": [
+        37.9665,
+        23.719
       ]
     },
     "DIO": {
@@ -254,6 +308,15 @@
         23.7195
       ]
     },
+    "SAG": {
+      "name": "The Sacred Gate",
+      "icon": "🚪",
+      "blurb": "The gate where the Sacred Way left Athens for Eleusis, beside the stream Eridanos.",
+      "at": [
+        37.9781,
+        23.7186
+      ]
+    },
     "ACA": {
       "name": "The Academy's olive groves",
       "icon": "🫒",
@@ -297,6 +360,24 @@
       "at": [
         37.9693,
         23.7331
+      ]
+    },
+    "KOL": {
+      "name": "Kolonos Hippios",
+      "icon": "🐴",
+      "blurb": "The hill of Poseidon of the horses, north of the city, where Sophocles was born.",
+      "at": [
+        37.993,
+        23.711
+      ]
+    },
+    "KAL": {
+      "name": "The Kallirrhoe spring",
+      "icon": "💧",
+      "blurb": "The spring by the Ilissos, from which brides drew water for their wedding bath.",
+      "at": [
+        37.9672,
+        23.733
       ]
     },
     "PIR": {
@@ -371,20 +452,128 @@
         23.87
       ]
     },
-    "$LWL": {
-      "name": "The Long Walls",
-      "icon": "🧱",
-      "blurb": "The walled corridor joining the city to Piraeus, so Athens could be fed by sea while Spartans burned the fields."
+    "BRN": {
+      "name": "Brauron",
+      "icon": "🐻",
+      "blurb": "Artemis's sanctuary on the east coast, where Athenian girls served as her 'little bears'.",
+      "at": [
+        37.9254,
+        23.9965
+      ]
     },
-    "$CRT": {
-      "name": "A mule cart",
-      "icon": "🐴",
-      "blurb": "A mule cart along Attica's dusty roads."
+    "RHA": {
+      "name": "Rhamnous and the temple of Nemesis",
+      "icon": "🏛️",
+      "blurb": "A fortified deme on the northeast coast, its new marble temple of Nemesis still being built.",
+      "at": [
+        38.2176,
+        24.0275
+      ]
+    },
+    "ACH": {
+      "name": "Acharnae",
+      "icon": "🔥",
+      "blurb": "The largest deme of Attica, home of charcoal burners, whose fields the Spartans burned in 431 BC.",
+      "at": [
+        38.083,
+        23.735
+      ]
+    },
+    "PLT": {
+      "name": "Plataea, Athens's ally",
+      "icon": "🛡️",
+      "blurb": "The small Boeotian city over Mount Kithairon that fought beside Athens at Marathon, besieged by Sparta from 429 BC.",
+      "at": [
+        38.219,
+        23.273
+      ]
+    },
+    "EMP": {
+      "name": "The Emporion trading floor",
+      "icon": "⚖️",
+      "blurb": "Piraeus's market hall by the Kantharos harbour, where grain from the Black Sea was sold and taxed.",
+      "at": [
+        37.9447,
+        23.6433
+      ]
+    },
+    "ZEA": {
+      "name": "The shipsheds at Zea",
+      "icon": "⚓",
+      "blurb": "Long roofed slipways where Athens hauled its triremes out of the water to dry over winter.",
+      "at": [
+        37.9358,
+        23.6517
+      ]
+    },
+    "MUN": {
+      "name": "Munichia hill",
+      "icon": "⛰️",
+      "blurb": "The steep citadel above Piraeus, with a sanctuary of Artemis and a view over all three harbours.",
+      "at": [
+        37.9393,
+        23.6588
+      ]
+    },
+    "KAN": {
+      "name": "The Kantharos harbour",
+      "icon": "🚢",
+      "blurb": "Piraeus's great commercial harbour, laid out with Hippodamus's grid of streets behind it.",
+      "at": [
+        37.9426,
+        23.642
+      ]
+    },
+    "LYB": {
+      "name": "Lykabettos",
+      "icon": "⛰️",
+      "blurb": "The rocky peak northeast of the city, its slopes outside the walls and used for grazing.",
+      "at": [
+        37.9817,
+        23.7432
+      ]
+    },
+    "ARD": {
+      "name": "Ardettos hill",
+      "icon": "⚖️",
+      "blurb": "The hill across the Ilissos where the jurors of Athens swore their yearly oath.",
+      "at": [
+        37.967,
+        23.741
+      ]
+    },
+    "AGR": {
+      "name": "Agrai and the Lesser Mysteries",
+      "icon": "🌾",
+      "blurb": "The sanctuary by the Ilissos where people were purified in spring before the Mysteries at Eleusis.",
+      "at": [
+        37.9665,
+        23.7365
+      ]
+    },
+    "HYM": {
+      "name": "Bees on Mount Hymettus",
+      "icon": "🍯",
+      "blurb": "The long mountain east of Athens, famous for its thyme honey and marble.",
+      "at": [
+        37.95,
+        23.8
+      ]
     },
     "$TRI": {
       "name": "A trireme",
       "icon": "🚣",
       "blurb": "A warship rowed by 170 oarsmen, mostly poorer citizens: the backbone of Athenian power."
+    },
+    "$LWL": {
+      "name": "The Long Walls",
+      "icon": "🧱",
+      "blurb": "The two walls running six kilometres from Athens to Piraeus, making the city and its port one fortress."
+    },
+    "$CRT": {
+      "name": "A mule cart",
+      "icon": "🐴",
+      "blurb": "A hired cart along the roads of Attica, from the Dipylon gate to the demes."
     }
   }
 }

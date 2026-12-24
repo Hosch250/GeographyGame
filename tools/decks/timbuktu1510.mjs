@@ -8,53 +8,59 @@ import { makeDeck } from './lib.mjs';
 export const meta = {
   className: 'Timbuktu1510Deck',
   title: 'Timbuktu',
-  tripDays: 8,
+  tripDays: 5,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.1 (mean 0.10, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 3.2 (mean 0.89, 1.9% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1510,
 };
 
 export const areas = {
   djinguereber: [
-    ['DJG', 'The Djinguereber mosque', 0.5, 3], ['FRY', 'Friday prayers', 0.5, 2, 'am'], ['MSA', 'Mansa Musa\'s minaret', 0.5, 3],
-    ['PLS', 'Replastering the mosque', 0.5, 3], ['IMM', 'The imam\'s house', 0.5, 3],
+    ['DJG', 'The Djinguereber mosque', 0.5, 1], ['FRY', 'Friday prayers', 0.5, 1, 'am'], ['MSA', 'Mansa Musa\'s minaret', 0.5, 1],
+    ['PLS', 'Replastering the mosque', 0.5, 1], ['IMM', 'The imam\'s house', 0.5, 2],
   ],
   sankore: [
-    ['SNK', 'The Sankore mosque', 0.5, 2], ['SCH', 'Scholars teaching', 0.5, 2, 'am'], ['LBR', 'A family library', 0.5, 3],
-    ['CPY', 'Copying manuscripts', 0.5, 3], ['AST', 'Astronomy texts', 0.5, 3], ['QDI', 'The qadi\'s court', 0.5, 3],
+    ['SNK', 'The Sankore mosque', 0.5, 1], ['SCH', 'Scholars teaching', 0.5, 1, 'am'], ['LBR', 'A family library', 0.5, 2],
+    ['CPY', 'Copying manuscripts', 0.5, 2], ['AST', 'Astronomy texts', 0.5, 2], ['QDI', 'The qadi\'s court', 0.5, 2],
   ],
   market: [
-    ['MKT', 'The great market', 0.5, 2, 'am'], ['SLT', 'Salt slabs from Taghaza', 0.5, 3], ['GLD', 'Gold dust from the south', 0.5, 3],
-    ['BKS', 'Books sold for more than any goods', 0.5, 3], ['CLT', 'Cloth from the Maghreb', 0.5, 3], ['KOL', 'Kola nuts', 0.5, 3],
+    ['MKT', 'The great market', 0.5, 1, 'am'], ['SLT', 'Salt slabs from Taghaza', 0.5, 2], ['GLD', 'Gold dust from the south', 0.5, 2],
+    ['BKS', 'Books sold for more than any goods', 0.5, 2], ['CLT', 'Cloth from the Maghreb', 0.5, 2], ['KOL', 'Kola nuts', 0.5, 2],
   ],
   quarters: [
-    ['SDY', 'The Sidi Yahya mosque', 0.5, 3], ['HSE', 'Mud brick houses', 0.5, 3], ['WEV', 'Weavers', 0.5, 3],
-    ['TLR', 'Tailors\' workshops', 0.5, 3], ['MSC', 'Musicians', 0.5, 2, 'pm'], ['GRT', 'A griot', 0.5, 2, 'pm'],
+    ['SDY', 'The Sidi Yahya mosque', 0.5, 2], ['HSE', 'Mud brick houses', 0.5, 2], ['WEV', 'Weavers', 0.5, 2],
+    ['TLR', 'Tailors\' workshops', 0.5, 1], ['MSC', 'Musicians', 0.5, 2, 'pm'], ['GRT', 'A griot', 0.5, 2, 'pm'],
   ],
   palace: [
-    ['PAL', 'The governor\'s palace', 0.5, 2], ['AUD', 'The askia\'s governor', 0.5, 2, 'am'], ['GRD', 'The guards', 0.5, 2],
-    ['LEO', 'Leo Africanus\'s visit', 0.5, 2], ['FST', 'A feast', 0.5, 1, 'pm'],
+    ['PAL', 'The governor\'s palace', 0.5, 1], ['AUD', 'The askia\'s governor', 0.5, 1, 'am'], ['GRD', 'The guards', 0.5, 1],
+    ['LEO', 'Leo Africanus\'s visit', 0.5, 1], ['FST', 'A feast', 0.5, 1, 'pm'],
   ],
   edges: [
-    ['WEL', 'The wells', 0.5, 2], ['DUN', 'The dunes', 0.5, 2, 'pm'], ['TRG', 'Tuareg camps', 0.5, 3],
-    ['CML', 'The camel market', 0.5, 3], ['GRV', 'The Three Hundred and Thirty-three Saints\' tombs', 0.5, 3],
+    ['WEL', 'The wells', 0.5, 2], ['DUN', 'The dunes', 0.5, 2, 'pm'], ['TRG', 'Tuareg camps', 0.5, 1],
+    ['CML', 'The camel market', 0.5, 2], ['GRV', 'The Three Hundred and Thirty-three Saints\' tombs', 0.5, 2],
   ],
   dayTrips: [
-    ['KBR', 'Kabara port', 1, 2], ['NGR', 'The Niger', 1, 2], ['FGB', 'Lake Faguibine', 1, 2], ['ARW', 'Araouane', 1, 2],
-    ['DRE', 'Diré', 1, 2], ['GND', 'Goundam', 1, 2], ['TSK', 'The Tosaye narrows', 1, 2], ['SWT', 'The swamps of the inland delta', 1, 1],
+    ['NGR', 'The Niger', 1, 2], ['FGB', 'Lake Faguibine', 1, 2], ['ARW', 'Araouane', 1, 2],
+    ['DRE', 'Diré', 1, 2], ['GND', 'Goundam', 1, 2], ['TSK', 'The Tosaye narrows', 1, 2], ['SWT', 'The swamps of the inland delta', 1, 2],
   ],
+  kbr: [['KBR', 'Kabara port', 0.5, 2]],
   transport: [
-    ['$CNO', 'A pirogue', 0.5, 1], ['$CML', 'A camel', 0.5, 2], ['$DNK', 'A donkey', 0.5, 2],
+    ['$CNO', 'A pirogue', 0.5, 2], ['$CML', 'A camel', 0.5, 1], ['$DNK', 'A donkey', 0.5, 1],
   ],
 };
 
 export const links = [
-  ['djinguereber', 'market'], ['djinguereber', 'quarters'], ['sankore', 'market'], ['sankore', 'quarters'], ['market', 'palace'],
-  ['quarters', 'edges'], ['palace', 'djinguereber'], ['market', 'edges'],
-  ['$CNO', 'KBR'], ['$CNO', 'NGR'], ['$CNO', 'DRE'], ['$CNO', 'TSK'], ['$CNO', 'SWT'], ['$CML', 'edges'], ['$CML', 'ARW'],
-  ['$CML', 'GND'], ['$CML', 'FGB'], ['$DNK', 'market'], ['$DNK', 'KBR'], ['$DNK', 'quarters'],
-  ['KBR', 'NGR'], ['FGB', 'GND'], ['SWT', 'DRE'], ['KBR', 'edges'],
+  ['IMM', 'BKS'], ['FRY', 'CLT'], ['IMM', 'WEV'], ['FRY', 'SDY'], ['LBR', 'KOL'], ['QDI', 'SLT'], ['QDI', 'GRT'],
+  ['LBR', 'HSE'], ['CLT', 'LEO'], ['BKS', 'FST'], ['WEV', 'WEL'], ['SDY', 'GRV'], ['AUD', 'FRY'], ['PAL', 'IMM'],
+  ['BKS', 'WEL'], ['CLT', 'GRV'], ['$CNO', 'KBR'], ['$CNO', 'NGR'], ['$CNO', 'DRE'], ['$CNO', 'TSK'], ['$CNO', 'SWT'],
+  ['$CML', 'WEL'], ['$CML', 'ARW'], ['$CML', 'GND'], ['$CML', 'FGB'], ['$DNK', 'CLT'], ['$DNK', 'KBR'], ['$DNK', 'SDY'],
+  ['KBR', 'NGR'], ['FGB', 'GND'], ['SWT', 'DRE'], ['WEL', 'KBR'], ['KBR', 'MKT'],
+  // retune: transport lines and new links
+  ['SLT', 'MSC'], ['SLT', 'GRT'], ['BKS', 'MSC'], ['MKT', 'MSC'], ['MKT', 'GRT'], ['BKS', 'GRT'], ['KOL', 'GRT'],
+  ['SLT', 'HSE'], ['GLD', 'GRT'], ['GLD', 'MSC'], ['CLT', 'MSC'], ['KOL', 'MSC'],
+  // retune: transport lines and new links
+  ['FGB', 'DUN'], ['ARW', 'CML'], ['DRE', 'KBR'], ['GND', 'DUN'], ['TSK', 'KBR'], ['SWT', 'KBR'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

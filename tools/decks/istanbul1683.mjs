@@ -7,53 +7,71 @@ import { makeDeck } from './lib.mjs';
 export const meta = {
   className: 'Istanbul1683Deck',
   title: 'Istanbul',
-  tripDays: 8,
+  tripDays: 7,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.20, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 3.6 (mean 1.46, 1.6% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1683,
 };
 
 export const areas = {
   topkapi: [
-    ['TOP', 'Topkapı Palace', 0.5, 3], ['DVN', 'The Imperial Council', 0.5, 2, 'am'], ['HRM', 'The harem', 0.5, 3],
-    ['TRS', 'The treasury', 0.5, 3], ['KTC', 'The palace kitchens', 0.5, 3], ['JAN', 'Janissary pay day', 0.5, 2, 'am'],
+    ['TOP', 'Topkapı Palace', 0.5, 2], ['DVN', 'The Imperial Council', 0.5, 1, 'am'], ['HRM', 'The harem', 0.5, 2],
+    ['TRS', 'The treasury', 0.5, 1], ['KTC', 'The palace kitchens', 0.5, 2], ['JAN', 'Janissary pay day', 0.5, 1, 'am'],
   ],
   sultanahmet: [
-    ['HAS', 'Hagia Sophia mosque', 0.5, 3], ['BLU', 'The Blue Mosque', 0.5, 3], ['HIP', 'The At Meydanı', 0.5, 3],
-    ['CIS', 'The Basilica Cistern', 0.5, 3], ['IBP', 'Ibrahim Pasha\'s palace', 0.5, 3],
+    ['HAS', 'Hagia Sophia mosque', 0.5, 2], ['BLU', 'The Blue Mosque', 0.5, 2], ['HIP', 'The At Meydanı', 0.5, 2],
+    ['CIS', 'The Basilica Cistern', 0.5, 2], ['IBP', 'Ibrahim Pasha\'s palace', 0.5, 2],
+    ['SKM', 'The Sokollu Mehmed Pasha mosque', 0.5, 2],
+    ['KAS', 'The Little Hagia Sophia', 0.5, 2],
   ],
   bazaars: [
-    ['GBZ', 'The Grand Bazaar', 0.5, 3, 'am'], ['SPB', 'The Spice Bazaar', 0.5, 3, 'am'], ['BDS', 'The Bedesten', 0.5, 3],
-    ['HAN', 'The Büyük Valide Han', 0.5, 3], ['SLV', 'The slave market', 0.5, 3], ['GLD', 'Goldsmiths', 0.5, 3],
+    ['GBZ', 'The Grand Bazaar', 0.5, 1, 'am'], ['SPB', 'The Spice Bazaar', 0.5, 1, 'am'], ['BDS', 'The Bedesten', 0.5, 2],
+    ['HAN', 'The Büyük Valide Han', 0.5, 2], ['SLV', 'The slave market', 0.5, 2], ['GLD', 'Goldsmiths', 0.5, 2],
+    ['YNC', 'The Yeni Cami', 0.5, 2],
   ],
   sinan: [
-    ['SLM', 'The Süleymaniye', 0.5, 3], ['RUS', 'Rüstem Pasha\'s tiles', 0.5, 3], ['SHZ', 'The Şehzade mosque', 0.5, 3],
-    ['FTH', 'The Fatih mosque', 0.5, 3], ['MDR', 'A madrasa', 0.5, 3], ['IMR', 'An imaret soup kitchen', 0.5, 3],
+    ['SLM', 'The Süleymaniye', 0.5, 1], ['RUS', 'Rüstem Pasha\'s tiles', 0.5, 2], ['SHZ', 'The Şehzade mosque', 0.5, 2],
+    ['FTH', 'The Fatih mosque', 0.5, 2], ['MDR', 'A madrasa', 0.5, 1], ['IMR', 'An imaret soup kitchen', 0.5, 2],
   ],
   pleasures: [
-    ['COF', 'A coffeehouse', 0.5, 3, 'pm'], ['KRG', 'Karagöz shadow puppets', 0.5, 3, 'pm'], ['HMM', 'A hammam', 0.5, 3],
-    ['WHR', 'Whirling dervishes at Galata', 0.5, 3, 'pm'], ['MHT', 'The mehter band', 0.5, 2], ['TUL', 'A tulip garden', 0.5, 3],
+    ['COF', 'A coffeehouse', 0.5, 1, 'pm'], ['KRG', 'Karagöz shadow puppets', 0.5, 1, 'pm'], ['HMM', 'A hammam', 0.5, 2],
+    ['WHR', 'Whirling dervishes at Galata', 0.5, 1, 'pm'], ['MHT', 'The mehter band', 0.5, 1], ['TUL', 'A tulip garden', 0.5, 2],
   ],
   galata: [
-    ['GLT', 'The Galata Tower', 0.5, 3], ['PER', 'The ambassadors\' Pera', 0.5, 3], ['TPH', 'The Tophane cannon foundry', 0.5, 3],
-    ['ARS', 'The arsenal', 0.5, 3], ['HRN', 'The Golden Horn', 0.5, 3],
+    ['GLT', 'The Galata Tower', 0.5, 2], ['PER', 'The ambassadors\' Pera', 0.5, 1], ['TPH', 'The Tophane cannon foundry', 0.5, 2],
+    ['ARS', 'The arsenal', 0.5, 2], ['HRN', 'The Golden Horn', 0.5, 2],
+    ['KAP', 'The Kılıç Ali Pasha mosque', 0.5, 2],
   ],
   dayTrips: [
-    ['USK', 'Üsküdar', 1, 4], ['EYP', 'Eyüp', 1, 2], ['RUM', 'Rumeli Hisarı', 1, 2], ['BLG', 'The Belgrade forest', 1, 2],
-    ['PRN', 'The Princes\' Islands', 1, 2], ['SWT', 'The Sweet Waters of Asia', 1, 2], ['EDR', 'Edirne', 1, 3],
-    ['YDK', 'Yedikule', 1, 2],
+    ['RUM', 'Rumeli Hisarı', 1, 2], ['BLG', 'The Belgrade forest', 1, 2],
+    ['PRN', 'The Princes\' Islands', 1, 2], ['SWT', 'The Sweet Waters of Asia', 1, 2], ['EDR', 'Edirne', 1, 2],
   ],
+  westCity: [
+    ['KRY', 'The Kariye mosque', 0.5, 1],
+    ['EDK', 'The Edirne gate', 0.5, 2],
+    ['VAL', 'The Aqueduct of Valens', 0.5, 1],
+  ],
+  ydk: [['YDK', 'Yedikule', 0.5, 1]],
+  eyp: [['EYP', 'Eyüp', 0.5, 1]],
+  usk: [['USK', 'Üsküdar', 0.5, 1]],
   transport: [
-    ['$CQE', 'A caïque', 0.5, 3], ['$ARB', 'An araba', 0.5, 3], ['$HRS', 'A horse', 0.5, 2],
+    ['$CQE', 'A caïque', 0.5, 2], ['$ARB', 'An araba', 0.5, 2], ['$HRS', 'A horse', 0.5, 1],
   ],
 };
 
 export const links = [
-  ['topkapi', 'sultanahmet'], ['sultanahmet', 'bazaars'], ['bazaars', 'sinan'], ['bazaars', 'pleasures'], ['sinan', 'pleasures'],
-  ['sultanahmet', 'pleasures'], ['galata', 'pleasures'], ['topkapi', 'bazaars'],
-  ['$CQE', 'galata'], ['$CQE', 'topkapi'], ['$CQE', 'USK'], ['$CQE', 'EYP'], ['$CQE', 'RUM'], ['$CQE', 'PRN'], ['$CQE', 'SWT'],
-  ['$ARB', 'sinan'], ['$ARB', 'YDK'], ['$ARB', 'BLG'], ['$ARB', 'sultanahmet'], ['$HRS', 'EDR'], ['$HRS', 'BLG'], ['$HRS', 'bazaars'],
+  ['JAN', 'HAS'], ['DVN', 'CIS'], ['IBP', 'SLV'], ['HIP', 'BDS'], ['YNC', 'RUS'], ['SPB', 'IMR'], ['SLV', 'COF'],
+  ['BDS', 'HMM'], ['SHZ', 'KRG'], ['RUS', 'COF'], ['CIS', 'MHT'], ['IBP', 'HMM'], ['GLT', 'WHR'], ['HRN', 'KRG'],
+  ['JAN', 'SLV'], ['TOP', 'SPB'], ['$CQE', 'KAP'], ['$CQE', 'TOP'], ['$CQE', 'USK'], ['$CQE', 'EYP'], ['$CQE', 'RUM'],
+  ['$CQE', 'PRN'], ['$CQE', 'SWT'], ['$ARB', 'FTH'], ['$ARB', 'YDK'], ['$ARB', 'BLG'], ['$ARB', 'IBP'], ['$HRS', 'EDR'],
+  ['$HRS', 'BLG'], ['$HRS', 'YNC'], ['VAL', 'SHZ'], ['KRY', 'FTH'], ['EDK', 'EDR'], ['EDK', '$ARB'], ['EDK', 'BLG'],
+  ['YNC', '$CQE'], ['YDK', 'KAS'], ['EYP', 'EDK'],
+  // retune: transport lines and new links
+  ['HRM', 'TUL'], ['BDS', 'COF'], ['GBZ', 'COF'], ['SPB', 'RUS'], ['TOP', 'TUL'], ['GLD', 'COF'], ['DVN', 'TUL'],
+  ['TRS', 'TUL'], ['HAN', 'COF'], ['SLV', 'HMM'], ['KTC', 'TUL'], ['JAN', 'TUL'],
+  // retune: transport lines and new links
+  ['RUM', 'TPH'], ['PRN', 'USK'], ['SWT', 'USK'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

@@ -101,6 +101,24 @@
         11.2543
       ]
     },
+    "BAR": {
+      "name": "The Bargello",
+      "icon": "⚖️",
+      "blurb": "The fortress-like palace of the podestà, where criminals were judged and their portraits painted on the walls.",
+      "at": [
+        43.7703,
+        11.2577
+      ]
+    },
+    "BAD": {
+      "name": "The Badia Fiorentina",
+      "icon": "🔔",
+      "blurb": "The Benedictine abbey whose bell rang the hours of Florence's working day.",
+      "at": [
+        43.7705,
+        11.257
+      ]
+    },
     "PMR": {
       "name": "The Medici palace",
       "icon": "🏛️",
@@ -263,6 +281,33 @@
         11.26
       ]
     },
+    "SSP": {
+      "name": "Santo Spirito",
+      "icon": "⛪",
+      "blurb": "Brunelleschi's last church in the Oltrarno, its interior finished in the 1480s.",
+      "at": [
+        43.767,
+        11.248
+      ]
+    },
+    "PAG": {
+      "name": "The Rubaconte bridge",
+      "icon": "🌉",
+      "blurb": "The oldest bridge upstream of the Ponte Vecchio, lined with little chapels and hermit cells.",
+      "at": [
+        43.7645,
+        11.2593
+      ]
+    },
+    "SMM": {
+      "name": "San Miniato al Monte",
+      "icon": "⛪",
+      "blurb": "The green and white marble church on the hill above the Oltrarno, looking over the whole city.",
+      "at": [
+        43.7595,
+        11.265
+      ]
+    },
     "CAL": {
       "name": "Calcio in Piazza Santa Croce",
       "icon": "⚽",
@@ -378,6 +423,150 @@
       "at": [
         43.47,
         11.32
+      ]
+    },
+    "CAF": {
+      "name": "Cafaggiolo in the Mugello",
+      "icon": "🏰",
+      "blurb": "The fortified Medici villa in the valley where the family came from, used as a hunting retreat.",
+      "at": [
+        43.964,
+        11.284
+      ]
+    },
+    "ARZ": {
+      "name": "Arezzo",
+      "icon": "🎨",
+      "blurb": "The Tuscan city under Florence's rule, where Piero della Francesca painted the True Cross frescoes.",
+      "at": [
+        43.4633,
+        11.8796
+      ]
+    },
+    "VOL": {
+      "name": "Volterra",
+      "icon": "⛰️",
+      "blurb": "The hilltop town sacked by Florence's army in 1472 over its alum mines.",
+      "at": [
+        43.402,
+        10.86
+      ]
+    },
+    "SGM": {
+      "name": "San Gimignano",
+      "icon": "🗼",
+      "blurb": "The hill town of tall towers, under Florence's rule since 1353.",
+      "at": [
+        43.4677,
+        11.0432
+      ]
+    },
+    "VIN": {
+      "name": "Vinci",
+      "icon": "🎨",
+      "blurb": "The village on Monte Albano where Leonardo was born in 1452.",
+      "at": [
+        43.786,
+        10.926
+      ]
+    },
+    "INN": {
+      "name": "The Foundling Hospital",
+      "icon": "👶",
+      "blurb": "Brunelleschi's colonnaded orphanage on Piazza Santissima Annunziata, where abandoned babies were left at the wheel.",
+      "at": [
+        43.776,
+        11.261
+      ]
+    },
+    "SSA": {
+      "name": "Santissima Annunziata",
+      "icon": "🕯️",
+      "blurb": "The Servite church crowded with wax votive statues of grateful Florentines.",
+      "at": [
+        43.7767,
+        11.2595
+      ]
+    },
+    "STN": {
+      "name": "Santa Trinita",
+      "icon": "🎨",
+      "blurb": "The church where Ghirlandaio had just painted the Sassetti chapel, finished in 1485.",
+      "at": [
+        43.7697,
+        11.2513
+      ]
+    },
+    "PST": {
+      "name": "The Santa Trinita bridge",
+      "icon": "🌉",
+      "blurb": "The bridge across the Arno to the Oltrarno, below the new palaces of Via Tornabuoni.",
+      "at": [
+        43.769,
+        11.2502
+      ]
+    },
+    "RUC": {
+      "name": "The Palazzo Rucellai",
+      "icon": "🏛️",
+      "blurb": "The merchant Giovanni Rucellai's palace, with a classical front designed by Leon Battista Alberti.",
+      "at": [
+        43.7714,
+        11.2499
+      ]
+    },
+    "OGN": {
+      "name": "Ognissanti",
+      "icon": "⛪",
+      "blurb": "The Vespucci family's church by the Arno, with Botticelli's Saint Augustine.",
+      "at": [
+        43.7725,
+        11.247
+      ]
+    },
+    "SET": {
+      "name": "The stonecutters of Settignano",
+      "icon": "🪨",
+      "blurb": "The village on the hills east of Florence whose quarries and stonecutters supplied the city's sculptors.",
+      "at": [
+        43.784,
+        11.324
+      ]
+    },
+    "CAS": {
+      "name": "The Villa di Castello",
+      "icon": "🌳",
+      "blurb": "The country villa bought in 1477 by Lorenzo and Giovanni de' Medici, cousins of Lorenzo the Magnificent.",
+      "at": [
+        43.819,
+        11.231
+      ]
+    },
+    "CMP": {
+      "name": "The Campo of Siena",
+      "icon": "🐎",
+      "blurb": "Siena's shell-shaped square below the Palazzo Pubblico, where the Palio is raced.",
+      "at": [
+        43.3184,
+        11.3316
+      ]
+    },
+    "PTW": {
+      "name": "Pisa's leaning tower",
+      "icon": "🗼",
+      "blurb": "The cathedral's bell tower in the Field of Miracles, leaning since it was built.",
+      "at": [
+        43.723,
+        10.3966
+      ]
+    },
+    "PPU": {
+      "name": "Donatello's pulpit at Prato",
+      "icon": "⛪",
+      "blurb": "The outdoor pulpit on Prato cathedral, from which the Virgin's girdle was shown to the crowds.",
+      "at": [
+        43.881,
+        11.097
       ]
     },
     "$MUL": {

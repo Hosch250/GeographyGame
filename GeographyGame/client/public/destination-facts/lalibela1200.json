@@ -56,6 +56,24 @@
         39.0407
       ]
     },
+    "BMI": {
+      "name": "Bete Mikael",
+      "icon": "⛪",
+      "blurb": "A chapel cut into the rock in the northern group, joined to Bete Golgotha.",
+      "at": [
+        12.032,
+        39.042
+      ]
+    },
+    "BLH": {
+      "name": "Bete Lehem",
+      "icon": "⛪",
+      "blurb": "A small rock chapel named for Bethlehem, near the northern churches.",
+      "at": [
+        12.03,
+        39.044
+      ]
+    },
     "BAM": {
       "name": "Bete Amanuel",
       "icon": "⛪",
@@ -317,15 +335,6 @@
         39.057
       ]
     },
-    "NAK": {
-      "name": "Nakuto Lab",
-      "icon": "⛪",
-      "blurb": "A church in a cave named after Lalibela's successor.",
-      "at": [
-        12.017,
-        39.02
-      ]
-    },
     "ABN": {
       "name": "Abuna Yosef",
       "icon": "🏔️",
@@ -369,6 +378,15 @@
       "at": [
         12,
         39.1
+      ]
+    },
+    "NAK": {
+      "name": "Nakuto Lab",
+      "icon": "⛪",
+      "blurb": "A church in a cave named after Lalibela's successor.",
+      "at": [
+        12.017,
+        39.02
       ]
     },
     "$MUL": {

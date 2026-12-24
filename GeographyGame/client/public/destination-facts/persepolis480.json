@@ -47,6 +47,15 @@
         52.8935
       ]
     },
+    "TJR": {
+      "name": "The great gate at Tol-e Ajori",
+      "icon": "🚪",
+      "blurb": "A great glazed-brick gate on the plain west of the terrace, built like Babylon's Ishtar Gate.",
+      "at": [
+        29.97,
+        52.89
+      ]
+    },
     "APD": {
       "name": "The Apadana",
       "icon": "🏛️",
@@ -317,13 +326,31 @@
         53.167
       ]
     },
-    "NQR": {
-      "name": "Naqsh-e Rostam",
-      "icon": "⚰️",
-      "blurb": "Darius's rock-cut tomb, high on the cliff. Xerxes' would follow.",
+    "SHR": {
+      "name": "The road to Shiraz",
+      "icon": "🛣️",
+      "blurb": "The road south-west towards the Persian Gulf.",
       "at": [
-        29.989,
-        52.874
+        29.7,
+        52.6
+      ]
+    },
+    "DGT": {
+      "name": "The unfinished tomb at Dasht-e Gohar",
+      "icon": "🪦",
+      "blurb": "The half-built royal tomb on the plain near Persepolis, often thought to be for Cambyses.",
+      "at": [
+        29.967,
+        52.911
+      ]
+    },
+    "ANS": {
+      "name": "Anshan",
+      "icon": "🏺",
+      "blurb": "The ancient city in the Marv Dasht hills whose kings were Cyrus the Great's ancestors.",
+      "at": [
+        30.01,
+        52.41
       ]
     },
     "ISK": {
@@ -335,13 +362,13 @@
         52.909
       ]
     },
-    "PUL": {
-      "name": "The Pulvar valley",
-      "icon": "🏞️",
-      "blurb": "The river valley between Persepolis and Pasargadae.",
+    "NQR": {
+      "name": "Naqsh-e Rostam",
+      "icon": "⚰️",
+      "blurb": "Darius's rock-cut tomb, high on the cliff. Xerxes' would follow.",
       "at": [
-        30.1,
-        53.05
+        29.989,
+        52.874
       ]
     },
     "NQJ": {
@@ -353,13 +380,13 @@
         52.889
       ]
     },
-    "SHR": {
-      "name": "The road to Shiraz",
-      "icon": "🛣️",
-      "blurb": "The road south-west towards the Persian Gulf.",
+    "PUL": {
+      "name": "The Pulvar valley",
+      "icon": "🏞️",
+      "blurb": "The river valley between Persepolis and Pasargadae.",
       "at": [
-        29.7,
-        52.6
+        30.1,
+        53.05
       ]
     },
     "MRV": {

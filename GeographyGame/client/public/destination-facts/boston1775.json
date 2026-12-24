@@ -56,6 +56,15 @@
         -71.059
       ]
     },
+    "BRS": {
+      "name": "The Brattle Street church",
+      "icon": "⛪",
+      "blurb": "The meetinghouse the British army turned into a barracks during the siege.",
+      "at": [
+        42.36,
+        -71.059
+      ]
+    },
     "ONC": {
       "name": "The Old North Church",
       "icon": "⛪",
@@ -200,6 +209,15 @@
         -71.0625
       ]
     },
+    "PVH": {
+      "name": "The Province House",
+      "icon": "🏛️",
+      "blurb": "The royal governor's mansion on Marlborough Street, with a copper Indian weathervane on its cupola.",
+      "at": [
+        42.3575,
+        -71.059
+      ]
+    },
     "HAN": {
       "name": "John Hancock's house",
       "icon": "🏠",
@@ -317,15 +335,6 @@
         -71.351
       ]
     },
-    "BNK": {
-      "name": "Bunker Hill",
-      "icon": "⛰️",
-      "blurb": "In June 1775 the battle was fought mostly on Breed's Hill.",
-      "at": [
-        42.3763,
-        -71.0608
-      ]
-    },
     "CAM": {
       "name": "Cambridge and Harvard",
       "icon": "🎓",
@@ -333,15 +342,6 @@
       "at": [
         42.3744,
         -71.1182
-      ]
-    },
-    "CHL": {
-      "name": "Charlestown",
-      "icon": "🏘️",
-      "blurb": "The town burned by the British during Bunker Hill.",
-      "at": [
-        42.378,
-        -71.062
       ]
     },
     "DOR": {
@@ -369,6 +369,51 @@
       "at": [
         42.5195,
         -70.8967
+      ]
+    },
+    "BNK": {
+      "name": "Bunker Hill",
+      "icon": "⛰️",
+      "blurb": "In June 1775 the battle was fought mostly on Breed's Hill.",
+      "at": [
+        42.3763,
+        -71.0608
+      ]
+    },
+    "CHL": {
+      "name": "Charlestown",
+      "icon": "🏘️",
+      "blurb": "The town burned by the British during Bunker Hill.",
+      "at": [
+        42.378,
+        -71.062
+      ]
+    },
+    "CAW": {
+      "name": "Castle William",
+      "icon": "🏰",
+      "blurb": "The British fort on Castle Island in the harbour, where officials fled when the crowds rose.",
+      "at": [
+        42.338,
+        -71.012
+      ]
+    },
+    "RXB": {
+      "name": "The Roxbury meetinghouse",
+      "icon": "⛪",
+      "blurb": "The church on the hill beyond the Neck, held by the American army during the siege of Boston.",
+      "at": [
+        42.331,
+        -71.092
+      ]
+    },
+    "PSH": {
+      "name": "Prospect Hill",
+      "icon": "⛰️",
+      "blurb": "The American fort on the hill above Charlestown Neck, the strongest point of the siege lines.",
+      "at": [
+        42.382,
+        -71.095
       ]
     },
     "$ROW": {

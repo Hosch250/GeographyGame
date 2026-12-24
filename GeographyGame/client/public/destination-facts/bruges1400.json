@@ -101,6 +101,15 @@
         3.227
       ]
     },
+    "STN": {
+      "name": "The Steen prison",
+      "icon": "⛓️",
+      "blurb": "The old stone keep on the Burg used as the town's prison.",
+      "at": [
+        51.2085,
+        3.2255
+      ]
+    },
     "BRS": {
       "name": "The Ter Beurse inn",
       "icon": "💱",
@@ -209,6 +218,15 @@
         3.228
       ]
     },
+    "AUB": {
+      "name": "The Augustinian bridge",
+      "icon": "🌉",
+      "blurb": "The stone bridge over the Spiegelrei, built in 1391 and the oldest in the city.",
+      "at": [
+        51.2108,
+        3.2235
+      ]
+    },
     "OLV": {
       "name": "Church of Our Lady",
       "icon": "⛪",
@@ -252,6 +270,42 @@
       "at": [
         51.2075,
         3.2195
+      ]
+    },
+    "SSV": {
+      "name": "St Saviour's Church",
+      "icon": "⛪",
+      "blurb": "The great brick parish church of the southern quarter, its tower rising over the cloth market streets.",
+      "at": [
+        51.2055,
+        3.2215
+      ]
+    },
+    "GRT": {
+      "name": "The Gruuthuse palace",
+      "icon": "🏰",
+      "blurb": "The town house of the lords of Gruuthuse, who held the tax on the gruit herbs used in beer.",
+      "at": [
+        51.205,
+        3.226
+      ]
+    },
+    "VRM": {
+      "name": "The Friday market",
+      "icon": "🛒",
+      "blurb": "The great open market square by the western ramparts, where livestock and goods were sold each Friday.",
+      "at": [
+        51.204,
+        3.218
+      ]
+    },
+    "SMP": {
+      "name": "The Smedenpoort",
+      "icon": "🚪",
+      "blurb": "The Smiths' Gate on the road west to Ostend and Flanders' coast.",
+      "at": [
+        51.202,
+        3.216
       ]
     },
     "WEA": {
@@ -378,6 +432,96 @@
       "at": [
         51.273,
         3.447
+      ]
+    },
+    "DUN": {
+      "name": "The Abbey of the Dunes",
+      "icon": "⛪",
+      "blurb": "The great Cistercian abbey in the dunes at Koksijde, with a library and huge farms reclaimed from the sea.",
+      "at": [
+        51.118,
+        2.66
+      ]
+    },
+    "KOR": {
+      "name": "Kortrijk and the Golden Spurs",
+      "icon": "⚔️",
+      "blurb": "The Leie town where Flemish townsmen beat the French knights in 1302, and hung their golden spurs in the church.",
+      "at": [
+        50.828,
+        3.265
+      ]
+    },
+    "MID": {
+      "name": "Middelburg",
+      "icon": "🍷",
+      "blurb": "The Zeeland town across the Scheldt mouth, the staple for French wine shipped to Flanders.",
+      "at": [
+        51.499,
+        3.61
+      ]
+    },
+    "SJK": {
+      "name": "St James's Church",
+      "icon": "⛪",
+      "blurb": "The parish church of the rich merchants' quarter, filling with chapels paid for by its wealthy families.",
+      "at": [
+        51.2092,
+        3.2215
+      ]
+    },
+    "SGI": {
+      "name": "St Giles's Church",
+      "icon": "⛪",
+      "blurb": "The church of the northern quarter, among the craftsmen's streets.",
+      "at": [
+        51.2128,
+        3.226
+      ]
+    },
+    "LGR": {
+      "name": "The Langerei",
+      "icon": "🛶",
+      "blurb": "The long canal running north from the city centre towards Damme and the sea.",
+      "at": [
+        51.215,
+        3.23
+      ]
+    },
+    "POT": {
+      "name": "The Potterie hospital",
+      "icon": "🏥",
+      "blurb": "The hospice of Our Lady of the Potterie, caring for pilgrims and the sick since 1276.",
+      "at": [
+        51.216,
+        3.231
+      ]
+    },
+    "EZP": {
+      "name": "The Ezelpoort",
+      "icon": "🚪",
+      "blurb": "The 'Donkey Gate' on the northwest ramparts, where the road from the Zwin ports came in.",
+      "at": [
+        51.214,
+        3.214
+      ]
+    },
+    "KRP": {
+      "name": "The Kruispoort",
+      "icon": "🚪",
+      "blurb": "The Cross Gate on the road to Ghent, being rebuilt in stone in 1402.",
+      "at": [
+        51.209,
+        3.237
+      ]
+    },
+    "MAL": {
+      "name": "The castle of Male",
+      "icon": "🏰",
+      "blurb": "The moated castle outside the walls, a favourite residence of the Counts of Flanders.",
+      "at": [
+        51.208,
+        3.285
       ]
     },
     "$BOT": {

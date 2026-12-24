@@ -7,52 +7,59 @@ import { makeDeck } from './lib.mjs';
 export const meta = {
   className: 'Philadelphia1776Deck',
   title: 'Philadelphia',
-  tripDays: 8,
+  tripDays: 5,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.4 (mean 0.25, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.8 (mean 0.95, 1.1% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1776,
 };
 
 export const areas = {
   stateHouse: [
-    ['STH', 'The State House', 0.5, 3], ['CNG', 'Congress in session', 0.5, 3, 'am'], ['DEC', 'Reading the Declaration', 0.5, 3],
-    ['BEL', 'The State House bell', 0.5, 3], ['YRD', 'The State House yard', 0.5, 3],
+    ['STH', 'The State House', 0.5, 1], ['CNG', 'Congress in session', 0.5, 1, 'am'], ['DEC', 'Reading the Declaration', 0.5, 2],
+    ['BEL', 'The State House bell', 0.5, 1], ['YRD', 'The State House yard', 0.5, 2],
   ],
   franklin: [
-    ['FRK', 'Franklin Court', 0.5, 3], ['LIB', 'The Library Company', 0.5, 3], ['APS', 'The American Philosophical Society', 0.5, 3],
-    ['PST', 'The post office', 0.5, 3], ['FIR', 'The Union Fire Company', 0.5, 3], ['ALM', 'Poor Richard\'s Almanack', 0.5, 3],
+    ['FRK', 'Franklin Court', 0.5, 1], ['LIB', 'The Library Company', 0.5, 2], ['APS', 'The American Philosophical Society', 0.5, 2],
+    ['PST', 'The post office', 0.5, 2], ['FIR', 'The Union Fire Company', 0.5, 2], ['ALM', 'Poor Richard\'s Almanack', 0.5, 1],
   ],
   taverns: [
-    ['CTY', 'City Tavern', 0.5, 3, 'pm'], ['IND', 'The Indian King tavern', 0.5, 3, 'pm'], ['GRF', 'Graff House, Jefferson\'s lodgings', 0.5, 3],
-    ['CRP', 'Carpenters\' Hall', 0.5, 3], ['COF', 'The London Coffee House', 0.5, 1],
+    ['CTY', 'City Tavern', 0.5, 1, 'pm'], ['IND', 'The Indian King tavern', 0.5, 1, 'pm'], ['GRF', 'Graff House, Jefferson\'s lodgings', 0.5, 2],
+    ['CRP', 'Carpenters\' Hall', 0.5, 1], ['COF', 'The London Coffee House', 0.5, 1],
   ],
   churches: [
-    ['CHC', 'Christ Church', 0.5, 3], ['MTG', 'The Friends Meeting House', 0.5, 3], ['STP', 'St Peter\'s', 0.5, 3],
-    ['MKV', 'Mikveh Israel', 0.5, 3], ['BUR', 'Christ Church burial ground', 0.5, 3], ['BTS', 'Betsy Ross\'s upholstery', 0.5, 3],
+    ['CHC', 'Christ Church', 0.5, 2], ['MTG', 'The Friends Meeting House', 0.5, 2], ['STP', 'St Peter\'s', 0.5, 1],
+    ['MKV', 'Mikveh Israel', 0.5, 1], ['BUR', 'Christ Church burial ground', 0.5, 1], ['BTS', 'Betsy Ross\'s upholstery', 0.5, 1],
   ],
   wharves: [
-    ['WHF', 'The Delaware wharves', 0.5, 3], ['MKT', 'The High Street market', 0.5, 2, 'am'], ['ELF', 'Elfreth\'s Alley', 0.5, 3],
-    ['SHP', 'Shipyards', 0.5, 3], ['FRY', 'The Camden ferry', 0.5, 3], ['FLR', 'Flour for export', 0.5, 3],
+    ['WHF', 'The Delaware wharves', 0.5, 1], ['MKT', 'The High Street market', 0.5, 1, 'am'], ['ELF', 'Elfreth\'s Alley', 0.5, 1],
+    ['SHP', 'Shipyards', 0.5, 2], ['FRY', 'The Camden ferry', 0.5, 1], ['FLR', 'Flour for export', 0.5, 2],
   ],
   squares: [
-    ['WSQ', 'Southeast Square', 0.5, 3], ['HSP', 'Pennsylvania Hospital', 0.5, 3], ['WAL', 'The Walnut Street jail', 0.5, 3],
-    ['PRS', 'The printers\' row', 0.5, 3], ['CLG', 'The College of Philadelphia', 0.5, 3],
+    ['WSQ', 'Southeast Square', 0.5, 1], ['HSP', 'Pennsylvania Hospital', 0.5, 1], ['WAL', 'The Walnut Street jail', 0.5, 1],
+    ['PRS', 'The printers\' row', 0.5, 2], ['CLG', 'The College of Philadelphia', 0.5, 1],
   ],
   dayTrips: [
-    ['GER', 'Germantown', 1, 3], ['VFG', 'Valley Forge', 1, 2], ['BRT', 'Bartram\'s Garden', 1, 3], ['FTM', 'Fort Mifflin', 1, 3],
-    ['SCH', 'The Schuylkill falls', 1, 4], ['BRL', 'Burlington', 1, 3], ['TRT', 'Trenton', 1, 2], ['NCS', 'New Castle', 1, 1],
+    ['GER', 'Germantown', 1, 2], ['VFG', 'Valley Forge', 1, 2], ['FTM', 'Fort Mifflin', 1, 2],
+    ['SCH', 'The Schuylkill falls', 1, 2], ['BRL', 'Burlington', 1, 2], ['TRT', 'Trenton', 1, 2], ['NCS', 'New Castle', 1, 2],
   ],
+  brt: [['BRT', 'Bartram\'s Garden', 0.5, 1]],
   transport: [
-    ['$FRY', 'A Delaware ferry', 0.5, 3], ['$CRG', 'A chaise', 0.5, 2], ['$STG', 'The stage wagon', 0.5, 2],
+    ['$FRY', 'A Delaware ferry', 0.5, 1], ['$CRG', 'A chaise', 0.5, 1], ['$STG', 'The stage wagon', 0.5, 1],
   ],
 };
 
 export const links = [
-  ['stateHouse', 'franklin'], ['stateHouse', 'taverns'], ['stateHouse', 'squares'], ['franklin', 'churches'], ['taverns', 'churches'],
-  ['churches', 'wharves'], ['taverns', 'wharves'], ['franklin', 'taverns'],
-  ['$FRY', 'wharves'], ['$FRY', 'BRL'], ['$FRY', 'FTM'], ['$FRY', 'NCS'], ['$CRG', 'stateHouse'], ['$CRG', 'squares'], ['$CRG', 'GER'],
-  ['$CRG', 'BRT'], ['$CRG', 'SCH'], ['$STG', 'TRT'], ['$STG', 'VFG'], ['$STG', 'GER'], ['$STG', 'taverns'],
+  ['CNG', 'APS'], ['DEC', 'LIB'], ['DEC', 'CRP'], ['BEL', 'GRF'], ['YRD', 'WAL'], ['DEC', 'WSQ'], ['FIR', 'MTG'],
+  ['PST', 'CHC'], ['IND', 'CHC'], ['COF', 'MTG'], ['MTG', 'MKT'], ['BTS', 'ELF'], ['IND', 'MKT'], ['COF', 'FLR'],
+  ['LIB', 'CRP'], ['FIR', 'IND'], ['$FRY', 'MKT'], ['$FRY', 'BRL'], ['$FRY', 'FTM'], ['$FRY', 'NCS'], ['$CRG', 'YRD'],
+  ['$CRG', 'HSP'], ['$CRG', 'GER'], ['$CRG', 'BRT'], ['$CRG', 'SCH'], ['$STG', 'TRT'], ['$STG', 'VFG'], ['$STG', 'GER'],
+  ['$STG', 'GRF'],
+  // retune: transport lines and new links
+  ['FIR', 'MKT'], ['PST', 'PRS'], ['IND', 'MTG'], ['STH', 'APS'], ['MKT', 'PRS'], ['BEL', 'APS'], ['FIR', 'PRS'],
+  ['PST', 'MKT'], ['DEC', 'APS'], ['ALM', 'PRS'], ['COF', 'CHC'], ['YRD', 'APS'],
+  // retune: transport lines and new links
+  ['VFG', 'GRF'], ['BRT', 'HSP'], ['FTM', 'SHP'], ['SCH', 'GRF'], ['BRL', 'SHP'], ['TRT', 'SHP'], ['NCS', 'SHP'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

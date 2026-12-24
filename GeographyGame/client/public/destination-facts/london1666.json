@@ -56,6 +56,33 @@
         -0.0985
       ]
     },
+    "BOW": {
+      "name": "St Mary-le-Bow",
+      "icon": "🔔",
+      "blurb": "The Cheapside church whose bells marked out a true Londoner, born within their sound.",
+      "at": [
+        51.5138,
+        -0.0937
+      ]
+    },
+    "LDH": {
+      "name": "Leadenhall market",
+      "icon": "🥩",
+      "blurb": "The great covered market for meat, poultry and leather east of Cornhill.",
+      "at": [
+        51.5128,
+        -0.0835
+      ]
+    },
+    "BAY": {
+      "name": "Baynard's Castle",
+      "icon": "🏰",
+      "blurb": "The riverside palace below St Paul's, lost in the Great Fire of 1666.",
+      "at": [
+        51.511,
+        -0.1
+      ]
+    },
     "LBR": {
       "name": "London Bridge's houses",
       "icon": "🌉",
@@ -378,6 +405,177 @@
       "at": [
         51.492,
         0.064
+      ]
+    },
+    "CHA": {
+      "name": "Chatham dockyard",
+      "icon": "🚢",
+      "blurb": "The navy's great dockyard on the Medway, where the fleet's biggest ships were built and laid up.",
+      "at": [
+        51.395,
+        0.53
+      ]
+    },
+    "HAT": {
+      "name": "Hatfield House",
+      "icon": "🏰",
+      "blurb": "The Cecil family's Jacobean palace north of London.",
+      "at": [
+        51.764,
+        -0.205
+      ]
+    },
+    "OXF": {
+      "name": "Oxford",
+      "icon": "🎓",
+      "blurb": "The university city where the king and court took refuge from the plague in 1665.",
+      "at": [
+        51.752,
+        -1.2577
+      ]
+    },
+    "TUN": {
+      "name": "Tunbridge Wells",
+      "icon": "💧",
+      "blurb": "The spa town in Kent where the court went to take the waters.",
+      "at": [
+        51.132,
+        0.263
+      ]
+    },
+    "LDG": {
+      "name": "Ludgate",
+      "icon": "🚪",
+      "blurb": "The city gate at the foot of Ludgate Hill, with a debtors' prison above the arch.",
+      "at": [
+        51.5139,
+        -0.103
+      ]
+    },
+    "ALG": {
+      "name": "Aldgate",
+      "icon": "🚪",
+      "blurb": "The eastern gate, on the road out to Essex and Whitechapel.",
+      "at": [
+        51.5139,
+        -0.0757
+      ]
+    },
+    "BIS": {
+      "name": "Bishopsgate",
+      "icon": "🚪",
+      "blurb": "The northern gate on the road to Cambridge and the north.",
+      "at": [
+        51.517,
+        -0.082
+      ]
+    },
+    "CHH": {
+      "name": "Christ's Hospital",
+      "icon": "🎓",
+      "blurb": "The school for poor children inside Newgate, its pupils in long blue coats.",
+      "at": [
+        51.516,
+        -0.1
+      ]
+    },
+    "CHT": {
+      "name": "The Charterhouse",
+      "icon": "🏛️",
+      "blurb": "The old monastery outside the walls, now a school and almshouse for poor gentlemen.",
+      "at": [
+        51.521,
+        -0.099
+      ]
+    },
+    "SSV": {
+      "name": "St Saviour's, Southwark",
+      "icon": "⛪",
+      "blurb": "The great priory church at the south end of London Bridge.",
+      "at": [
+        51.506,
+        -0.09
+      ]
+    },
+    "TAB": {
+      "name": "The Tabard inn",
+      "icon": "🍺",
+      "blurb": "The Southwark coaching inn where Chaucer's pilgrims set out for Canterbury.",
+      "at": [
+        51.502,
+        -0.091
+      ]
+    },
+    "CLK": {
+      "name": "The Clink prison",
+      "icon": "⛓️",
+      "blurb": "The bishop of Winchester's prison on Bankside, which gave its name to all jails.",
+      "at": [
+        51.507,
+        -0.092
+      ]
+    },
+    "VAU": {
+      "name": "The New Spring Garden",
+      "icon": "🌸",
+      "blurb": "The pleasure garden at Vauxhall where Pepys went by boat to hear the nightingales.",
+      "at": [
+        51.487,
+        -0.124
+      ]
+    },
+    "LAM": {
+      "name": "Lambeth Palace",
+      "icon": "🏰",
+      "blurb": "The archbishop of Canterbury's palace across the river from Westminster.",
+      "at": [
+        51.495,
+        -0.119
+      ]
+    },
+    "CVG": {
+      "name": "Covent Garden piazza",
+      "icon": "🥕",
+      "blurb": "The arcaded square laid out by Inigo Jones, with a fruit and vegetable market since 1654.",
+      "at": [
+        51.5117,
+        -0.1229
+      ]
+    },
+    "LIF": {
+      "name": "Lincoln's Inn Fields",
+      "icon": "🌳",
+      "blurb": "The great square of lawyers' houses between the City and Westminster.",
+      "at": [
+        51.516,
+        -0.117
+      ]
+    },
+    "HYD": {
+      "name": "The Tour in Hyde Park",
+      "icon": "🐎",
+      "blurb": "The ring where fashionable London drove round and round in its coaches to see and be seen.",
+      "at": [
+        51.5073,
+        -0.1657
+      ]
+    },
+    "TYB": {
+      "name": "The Tyburn gallows",
+      "icon": "⚖️",
+      "blurb": "The triple gallows at the end of the Oxford road, where hangings drew huge crowds.",
+      "at": [
+        51.513,
+        -0.16
+      ]
+    },
+    "EXD": {
+      "name": "Execution Dock at Wapping",
+      "icon": "⚓",
+      "blurb": "The riverside gallows where pirates were hanged at low tide.",
+      "at": [
+        51.505,
+        -0.059
       ]
     },
     "$WTM": {

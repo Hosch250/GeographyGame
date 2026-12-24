@@ -164,6 +164,15 @@
         44.3685
       ]
     },
+    "DBT": {
+      "name": "The melon house",
+      "icon": "🍉",
+      "blurb": "Karkh's great fruit market, where melons came in from Khurasan packed in snow.",
+      "at": [
+        33.325,
+        44.37
+      ]
+    },
     "TGR": {
       "name": "The Tigris quays",
       "icon": "⚓",
@@ -362,15 +371,6 @@
         43.72
       ]
     },
-    "DIR": {
-      "name": "A Christian monastery's wine",
-      "icon": "🍷",
-      "blurb": "Christian monasteries around Baghdad sold wine, and poets sang of their gardens.",
-      "at": [
-        33.4,
-        44.28
-      ]
-    },
     "NHR": {
       "name": "The Nahrawan canal",
       "icon": "🌊",
@@ -378,6 +378,78 @@
       "at": [
         33.5,
         44.8
+      ]
+    },
+    "SHM": {
+      "name": "The Shammasiyya quarter",
+      "icon": "🏘️",
+      "blurb": "The quarter on the east bank north of Rusafa, where the caliph's army camped.",
+      "at": [
+        33.37,
+        44.39
+      ]
+    },
+    "BTQ": {
+      "name": "The Bab al-Taq",
+      "icon": "🚪",
+      "blurb": "The arched gate at the east end of the bridge of boats, busiest spot in the city.",
+      "at": [
+        33.36,
+        44.385
+      ]
+    },
+    "STH": {
+      "name": "The Tuesday market",
+      "icon": "🛒",
+      "blurb": "The old market on the east bank, older than the city, held on the site of a Persian village.",
+      "at": [
+        33.345,
+        44.395
+      ]
+    },
+    "KDM": {
+      "name": "The tomb of Musa al-Kadhim",
+      "icon": "🕌",
+      "blurb": "The grave in the Quraysh cemetery of the Shi'a imam who died in Harun's prison in 799.",
+      "at": [
+        33.38,
+        44.34
+      ]
+    },
+    "SHG": {
+      "name": "The Syria gate",
+      "icon": "🚪",
+      "blurb": "The northwest gate of the Round City, on the road to Anbar and Syria.",
+      "at": [
+        33.355,
+        44.35
+      ]
+    },
+    "BSG": {
+      "name": "The Basra gate",
+      "icon": "🚪",
+      "blurb": "The southeast gate of the Round City, leading to the Karkh market and the south.",
+      "at": [
+        33.33,
+        44.365
+      ]
+    },
+    "SLP": {
+      "name": "The tomb of Salman the Persian",
+      "icon": "🕌",
+      "blurb": "The shrine of the Prophet's Persian companion at al-Mada'in, beside the great arch.",
+      "at": [
+        33.089,
+        44.582
+      ]
+    },
+    "DIR": {
+      "name": "A Christian monastery's wine",
+      "icon": "🍷",
+      "blurb": "Christian monasteries around Baghdad sold wine, and poets sang of their gardens.",
+      "at": [
+        33.4,
+        44.28
       ]
     },
     "$ZAW": {

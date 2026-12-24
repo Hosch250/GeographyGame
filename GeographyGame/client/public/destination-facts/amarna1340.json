@@ -47,6 +47,15 @@
         30.9046
       ]
     },
+    "PNH": {
+      "name": "The house of Panehesy",
+      "icon": "🏠",
+      "blurb": "The house of the chief servant of the Aten, with its own chapel by the Great Temple.",
+      "at": [
+        27.645,
+        30.895
+      ]
+    },
     "GPL": {
       "name": "The Great Palace",
       "icon": "🏛️",
@@ -200,6 +209,15 @@
         30.894
       ]
     },
+    "KEN": {
+      "name": "Kom el-Nana",
+      "icon": "☀️",
+      "blurb": "A sun temple at the south edge of the city, with gardens and bakeries.",
+      "at": [
+        27.615,
+        30.905
+      ]
+    },
     "NPL": {
       "name": "The North Palace",
       "icon": "🏛️",
@@ -299,6 +317,15 @@
         30.94
       ]
     },
+    "DAL": {
+      "name": "The Desert Altars",
+      "icon": "🎁",
+      "blurb": "The platform out in the desert where Akhenaten received the great tribute of foreign lands in his twelfth year.",
+      "at": [
+        27.66,
+        30.915
+      ]
+    },
     "HRM": {
       "name": "Hermopolis",
       "icon": "🏛️",
@@ -353,15 +380,6 @@
         30.739
       ]
     },
-    "FLD": {
-      "name": "The west bank fields",
-      "icon": "🌾",
-      "blurb": "Farmland across the river that fed the city.",
-      "at": [
-        27.65,
-        30.85
-      ]
-    },
     "DSR": {
       "name": "Desert hunting",
       "icon": "🦌",
@@ -369,6 +387,24 @@
       "at": [
         27.64,
         30.98
+      ]
+    },
+    "SHS": {
+      "name": "The tombs of Sheikh Said",
+      "icon": "⚱️",
+      "blurb": "Old tombs of the governors of the Hare nome cut into the cliffs north of the city.",
+      "at": [
+        27.711,
+        30.882
+      ]
+    },
+    "FLD": {
+      "name": "The west bank fields",
+      "icon": "🌾",
+      "blurb": "Farmland across the river that fed the city.",
+      "at": [
+        27.65,
+        30.85
       ]
     },
     "$CHR": {

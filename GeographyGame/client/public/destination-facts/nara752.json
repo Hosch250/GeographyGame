@@ -209,6 +209,15 @@
         135.794
       ]
     },
+    "DAJ": {
+      "name": "Daian-ji",
+      "icon": "🛕",
+      "blurb": "One of the great official temples on the east side of the capital, where monks from abroad were housed.",
+      "at": [
+        34.674,
+        135.817
+      ]
+    },
     "YKS": {
       "name": "Yakushi-ji",
       "icon": "🛕",
@@ -353,15 +362,6 @@
         135.523
       ]
     },
-    "TKM": {
-      "name": "The Takamatsuzuka tombs",
-      "icon": "🖼️",
-      "blurb": "A small tomb near Asuka with wall paintings of court ladies and the four guardian beasts.",
-      "at": [
-        34.462,
-        135.806
-      ]
-    },
     "ISE": {
       "name": "Ise shrine",
       "icon": "⛩️",
@@ -380,6 +380,114 @@
         135.85
       ]
     },
+    "TMD": {
+      "name": "Taima-dera",
+      "icon": "🛕",
+      "blurb": "The temple at the foot of Mount Nijō, with its two ancient pagodas.",
+      "at": [
+        34.516,
+        135.702
+      ]
+    },
+    "ISO": {
+      "name": "The Isonokami shrine",
+      "icon": "⚔️",
+      "blurb": "The ancient shrine that kept the sacred swords of the Mononobe clan.",
+      "at": [
+        34.598,
+        135.851
+      ]
+    },
+    "HAS": {
+      "name": "Hase-dera",
+      "icon": "🛕",
+      "blurb": "The mountain temple of the eleven-headed Kannon in a narrow valley east of Nara.",
+      "at": [
+        34.536,
+        135.907
+      ]
+    },
+    "SYJ": {
+      "name": "Shin-Yakushi-ji",
+      "icon": "🛕",
+      "blurb": "The temple Empress Kōmyō founded in 747 to pray for Emperor Shōmu's health, with its twelve guardian generals.",
+      "at": [
+        34.676,
+        135.846
+      ]
+    },
+    "HKD": {
+      "name": "The Hokke-dō",
+      "icon": "🛕",
+      "blurb": "The oldest hall of Tōdai-ji, on the hillside above the Great Buddha.",
+      "at": [
+        34.689,
+        135.844
+      ]
+    },
+    "MKS": {
+      "name": "Mount Mikasa",
+      "icon": "🌕",
+      "blurb": "The round hill behind Kasuga, whose moonrise the envoy Abe no Nakamaro remembered from China.",
+      "at": [
+        34.687,
+        135.855
+      ]
+    },
+    "SKK": {
+      "name": "The Saki tombs",
+      "icon": "⛰️",
+      "blurb": "The great keyhole-shaped burial mounds of ancient rulers north of the palace.",
+      "at": [
+        34.699,
+        135.79
+      ]
+    },
+    "STJ": {
+      "name": "Shitennō-ji",
+      "icon": "🛕",
+      "blurb": "Prince Shōtoku's temple at Naniwa, the first temple of the state, by the port.",
+      "at": [
+        34.654,
+        135.516
+      ]
+    },
+    "CGJ": {
+      "name": "Chūgū-ji",
+      "icon": "🙏",
+      "blurb": "The nunnery beside Hōryū-ji, with its gentle wooden statue of the thinking Bodhisattva.",
+      "at": [
+        34.615,
+        135.738
+      ]
+    },
+    "ASD": {
+      "name": "Asuka-dera",
+      "icon": "🛕",
+      "blurb": "Japan's first full Buddhist temple, built in the old capital at Asuka, with its Great Buddha of 609.",
+      "at": [
+        34.479,
+        135.82
+      ]
+    },
+    "TKM": {
+      "name": "The Takamatsuzuka tombs",
+      "icon": "🖼️",
+      "blurb": "A small tomb near Asuka with wall paintings of court ladies and the four guardian beasts.",
+      "at": [
+        34.462,
+        135.806
+      ]
+    },
+    "IKM": {
+      "name": "Mount Ikoma",
+      "icon": "⛰️",
+      "blurb": "The mountain on the road between Nara and Naniwa, crossed by travellers to the coast.",
+      "at": [
+        34.678,
+        135.678
+      ]
+    },
     "$OXC": {
       "name": "An ox cart",
       "icon": "🐂",
@@ -394,6 +502,11 @@
       "name": "A boat on the Yamato river",
       "icon": "🛶",
       "blurb": "A boat down the Yamato river to Naniwa."
+    },
+    "$YMB": {
+      "name": "The Yamanobe road",
+      "icon": "🛤️",
+      "blurb": "The ancient road along the foot of the eastern hills, from Nara south past Isonokami and Miwa."
     }
   }
 }

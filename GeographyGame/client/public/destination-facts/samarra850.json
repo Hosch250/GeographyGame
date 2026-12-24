@@ -317,15 +317,6 @@
         43.85
       ]
     },
-    "ABD": {
-      "name": "The Abu Dulaf mosque",
-      "icon": "🕌",
-      "blurb": "The second great mosque, in the new northern city.",
-      "at": [
-        34.296,
-        43.854
-      ]
-    },
     "BGD": {
       "name": "Baghdad",
       "icon": "🏙️",
@@ -378,6 +369,24 @@
       "at": [
         34,
         44
+      ]
+    },
+    "QJS": {
+      "name": "The Qasr al-Jiss",
+      "icon": "🏰",
+      "blurb": "The square palace of plaster on the west bank of the Tigris, built for the caliph al-Mu'tasim.",
+      "at": [
+        34.264,
+        43.77
+      ]
+    },
+    "ABD": {
+      "name": "The Abu Dulaf mosque",
+      "icon": "🕌",
+      "blurb": "The second great mosque, in the new northern city.",
+      "at": [
+        34.296,
+        43.854
       ]
     },
     "$BOT": {

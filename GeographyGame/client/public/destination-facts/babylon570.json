@@ -317,15 +317,6 @@
         44.341
       ]
     },
-    "KSH": {
-      "name": "Kish",
-      "icon": "🏛️",
-      "blurb": "One of Mesopotamia's oldest cities, where kingship first came down from heaven.",
-      "at": [
-        32.54,
-        44.6
-      ]
-    },
     "SIP": {
       "name": "Sippar",
       "icon": "☀️",
@@ -362,13 +353,85 @@
         44.05
       ]
     },
-    "CNL": {
-      "name": "The royal canal",
-      "icon": "🌊",
-      "blurb": "Canals joined the Euphrates and Tigris and watered the fields.",
+    "DIL": {
+      "name": "Dilbat",
+      "icon": "🌾",
+      "blurb": "The farming town south of Babylon, famous for its fields of emmer wheat.",
       "at": [
-        32.8,
-        44.3
+        32.408,
+        44.472
+      ]
+    },
+    "URS": {
+      "name": "The Urash gate",
+      "icon": "🚪",
+      "blurb": "The southern gate of the inner city, named for an old god of the earth.",
+      "at": [
+        32.53,
+        44.43
+      ]
+    },
+    "MDG": {
+      "name": "The Marduk gate",
+      "icon": "🚪",
+      "blurb": "The eastern gate of the inner city, named for Babylon's own god.",
+      "at": [
+        32.542,
+        44.438
+      ]
+    },
+    "ZAB": {
+      "name": "The Zababa gate",
+      "icon": "🚪",
+      "blurb": "The northeast gate, named for the war god of Kish, on the road to Kish.",
+      "at": [
+        32.55,
+        44.439
+      ]
+    },
+    "NNR": {
+      "name": "The temple of Ninurta",
+      "icon": "🏹",
+      "blurb": "The warrior god's temple in the eastern quarter, rebuilt by Nabopolassar.",
+      "at": [
+        32.539,
+        44.426
+      ]
+    },
+    "GUL": {
+      "name": "The temple of Gula",
+      "icon": "⚕️",
+      "blurb": "The healing goddess's temple, where the sick brought offerings and dogs were sacred.",
+      "at": [
+        32.545,
+        44.428
+      ]
+    },
+    "NSK": {
+      "name": "The temple of Nabû of the tablets",
+      "icon": "📜",
+      "blurb": "The temple near Etemenanki where the crown prince was given the tablet of destinies.",
+      "at": [
+        32.542,
+        44.42
+      ]
+    },
+    "WCT": {
+      "name": "The western city",
+      "icon": "🏘️",
+      "blurb": "The new half of Babylon across the Euphrates, joined to the old by the bridge.",
+      "at": [
+        32.54,
+        44.415
+      ]
+    },
+    "KSH": {
+      "name": "Kish",
+      "icon": "🏛️",
+      "blurb": "One of Mesopotamia's oldest cities, where kingship first came down from heaven.",
+      "at": [
+        32.54,
+        44.6
       ]
     },
     "DTE": {
@@ -378,6 +441,15 @@
       "at": [
         32.5,
         44.4
+      ]
+    },
+    "CNL": {
+      "name": "The royal canal",
+      "icon": "🌊",
+      "blurb": "Canals joined the Euphrates and Tigris and watered the fields.",
+      "at": [
+        32.8,
+        44.3
       ]
     },
     "$BOT": {

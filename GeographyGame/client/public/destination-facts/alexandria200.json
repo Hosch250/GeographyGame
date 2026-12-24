@@ -101,6 +101,15 @@
         29.902
       ]
     },
+    "PSD": {
+      "name": "The Poseidium",
+      "icon": "🔱",
+      "blurb": "The temple of Poseidon on the harbour front, where sailors gave thanks for a safe return.",
+      "at": [
+        31.202,
+        29.899
+      ]
+    },
     "LIB": {
       "name": "The Library",
       "icon": "📚",
@@ -153,6 +162,24 @@
       "at": [
         31.2095,
         29.914
+      ]
+    },
+    "LOC": {
+      "name": "The Lochias cape",
+      "icon": "🌊",
+      "blurb": "The rocky cape closing the Great Harbour on the east, crowned by the oldest of the royal palaces.",
+      "at": [
+        31.215,
+        29.895
+      ]
+    },
+    "ARS": {
+      "name": "The Arsinoeion",
+      "icon": "🏛️",
+      "blurb": "The temple of Queen Arsinoe II, worshipped as a goddess by her brother and husband Ptolemy II.",
+      "at": [
+        31.2,
+        29.905
       ]
     },
     "SMA": {
@@ -362,13 +389,31 @@
         31.251
       ]
     },
-    "WNT": {
-      "name": "Wine estates of Mareotis",
-      "icon": "🍇",
-      "blurb": "Vineyards around Lake Mareotis.",
+    "MAR": {
+      "name": "Marea",
+      "icon": "⚓",
+      "blurb": "The port town on the south shore of Lake Mareotis, shipping the region's wine.",
       "at": [
-        31.05,
-        29.8
+        30.99,
+        29.66
+      ]
+    },
+    "SHT": {
+      "name": "The Shatby tombs",
+      "icon": "⚱️",
+      "blurb": "The oldest Greek cemetery of the city, east of the walls, with painted grave stelae.",
+      "at": [
+        31.21,
+        29.915
+      ]
+    },
+    "ENC": {
+      "name": "The eastern rock tombs",
+      "icon": "⚱️",
+      "blurb": "Underground family tombs cut in the rock on the road to Canopus, with Doric columns.",
+      "at": [
+        31.225,
+        29.95
       ]
     },
     "ELU": {
@@ -378,6 +423,15 @@
       "at": [
         31.23,
         29.97
+      ]
+    },
+    "WNT": {
+      "name": "Wine estates of Mareotis",
+      "icon": "🍇",
+      "blurb": "Vineyards around Lake Mareotis.",
+      "at": [
+        31.05,
+        29.8
       ]
     },
     "$CNL": {

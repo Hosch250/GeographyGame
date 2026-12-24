@@ -8,54 +8,85 @@ import { makeDeck } from './lib.mjs';
 export const meta = {
   className: 'Kaifeng1120Deck',
   title: 'Kaifeng',
-  tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.20, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  tripDays: 6,
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 2.6 (mean 0.98, 0.9% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1120,
 };
 
 export const areas = {
   palace: [
-    ['PAL', 'The palace city', 0.5, 4], ['XHM', 'The Xuande gate', 0.5, 4], ['ACA', 'Huizong\'s painting academy', 0.5, 4],
-    ['GEN', 'The Genyue garden', 0.5, 4], ['RCK', 'Taihu rocks for the emperor', 0.5, 4], ['AUD', 'A morning audience', 0.5, 2, 'am'],
+    ['PAL', 'The palace city', 0.5, 2], ['XHM', 'The Xuande gate', 0.5, 2], ['ACA', 'Huizong\'s painting academy', 0.5, 2],
+    ['GEN', 'The Genyue garden', 0.5, 2], ['RCK', 'Taihu rocks for the emperor', 0.5, 1], ['AUD', 'A morning audience', 0.5, 1, 'am'],
   ],
   imperialWay: [
-    ['IWY', 'The Imperial Way', 0.5, 4], ['XGS', 'Xiangguo temple market', 0.5, 4, 'am'], ['ZHU', 'The Zhou bridge', 0.5, 4],
-    ['TXL', 'The Taixue academy', 0.5, 4], ['EXM', 'The exam halls', 0.5, 4, 'am'],
+    ['IWY', 'The Imperial Way', 0.5, 2], ['XGS', 'Xiangguo temple market', 0.5, 1, 'am'], ['ZHU', 'The Zhou bridge', 0.5, 2],
+    ['TXL', 'The Taixue academy', 0.5, 2], ['EXM', 'The exam halls', 0.5, 1, 'am'],
+    ['KFF', 'The Kaifeng prefecture court', 0.5, 2],
+    ['SSC', 'Su Song\'s clock tower', 0.5, 2],
   ],
   bianRiver: [
-    ['HRB', 'The Rainbow bridge', 0.5, 4], ['GRN', 'Grain barges on the Bian', 0.5, 4], ['QMF', 'The Qingming festival', 0.5, 4],
-    ['TEA', 'A teahouse by the bridge', 0.5, 4], ['WIN', 'The wine shops', 0.5, 4, 'pm'], ['CRT', 'Camel trains at the gate', 0.5, 4],
+    ['HRB', 'The Rainbow bridge', 0.5, 2], ['GRN', 'Grain barges on the Bian', 0.5, 2], ['QMF', 'The Qingming festival', 0.5, 2],
+    ['TEA', 'A teahouse by the bridge', 0.5, 2], ['WIN', 'The wine shops', 0.5, 1, 'pm'], ['CRT', 'Camel trains at the gate', 0.5, 2],
   ],
   wazi: [
-    ['WAZ', 'The Sangjia wazi', 0.5, 3, 'pm'], ['PUP', 'Puppet shows', 0.5, 3, 'pm'], ['STY', 'Storytellers', 0.5, 4],
-    ['ACR', 'Acrobats', 0.5, 4], ['NGT', 'The night market', 0.5, 3, 'pm'], ['FAN', 'Fanlou restaurant', 0.5, 3, 'pm'],
+    ['WAZ', 'The Sangjia wazi', 0.5, 1, 'pm'], ['PUP', 'Puppet shows', 0.5, 1, 'pm'], ['STY', 'Storytellers', 0.5, 1],
+    ['ACR', 'Acrobats', 0.5, 1], ['NGT', 'The night market', 0.5, 2, 'pm'], ['FAN', 'Fanlou restaurant', 0.5, 2, 'pm'],
   ],
   temples: [
-    ['IRP', 'The Iron Pagoda', 0.5, 4], ['FTA', 'Fanta pagoda', 0.5, 4], ['YQG', 'Yanqing Daoist temple', 0.5, 4],
-    ['SYN', 'The Kaifeng Jews\' quarter', 0.5, 4], ['DCS', 'Daxiangguo\'s thousand-armed Guanyin', 0.5, 4],
+    ['IRP', 'The Iron Pagoda', 0.5, 1], ['FTA', 'Fanta pagoda', 0.5, 1], ['YQG', 'Yanqing Daoist temple', 0.5, 2],
+    ['SYN', 'The Kaifeng Jews\' quarter', 0.5, 2], ['DCS', 'Daxiangguo\'s thousand-armed Guanyin', 0.5, 2],
   ],
   trades: [
-    ['PRT', 'Movable type printers', 0.5, 4], ['PPR', 'Paper money office', 0.5, 4], ['CER', 'Ru ware ceramics', 0.5, 4],
-    ['SLK', 'The silk shops', 0.5, 4], ['MED', 'The imperial pharmacy', 0.5, 4], ['ICE', 'Ice drinks sellers', 0.5, 4],
+    ['PRT', 'Movable type printers', 0.5, 2], ['PPR', 'Paper money office', 0.5, 2], ['CER', 'Ru ware ceramics', 0.5, 2],
+    ['SLK', 'The silk shops', 0.5, 2], ['MED', 'The imperial pharmacy', 0.5, 2], ['ICE', 'Ice drinks sellers', 0.5, 2],
   ],
   dayTrips: [
-    ['JML', 'Jinming Pool regatta', 1, 4], ['YLR', 'The Yellow River dikes', 1, 3], ['GNG', 'Gongyi\'s Song tombs', 1, 4],
-    ['SHL', 'Shaolin monastery', 1, 3], ['LYG', 'Luoyang\'s peonies', 1, 4], ['LMN', 'The Longmen grottoes', 1, 4],
-    ['SGQ', 'Shangqiu', 1, 3], ['QML', 'The Qingming fields', 1, 3],
+    ['YLR', 'The Yellow River dikes', 1, 2], ['GNG', 'Gongyi\'s Song tombs', 1, 2],
+    ['SHL', 'Shaolin monastery', 1, 2], ['LYG', 'Luoyang\'s peonies', 1, 2], ['LMN', 'The Longmen grottoes', 1, 2],
+    ['SGQ', 'Shangqiu', 1, 2], 
+    ['SYA', 'Mount Song', 1, 2],
+    ['JUN', 'The Jun ware kilns', 1, 2],
   ],
+  west: [
+    ['QLY', 'The Qionglin park', 0.5, 1],
+  ],
+  outerGates: [
+    ['XZM', 'The Xinzheng gate', 0.5, 2],
+    ['FQM', 'The Fengqiu gate', 0.5, 1],
+    ['NXM', 'The Nanxun gate', 0.5, 1],
+    ['XSM', 'The Xinsong gate', 0.5, 1],
+  ],
+  jml: [['JML', 'Jinming Pool regatta', 0.5, 1]],
+  qml: [['QML', 'The Qingming fields', 0.5, 1]],
   transport: [
-    ['$BRG', 'A canal barge', 0.5, 4], ['$SDN', 'A sedan chair', 0.5, 4], ['$DNK', 'A hired donkey', 0.5, 4],
+    ['$BRG', 'A canal barge', 0.5, 2], ['$SDN', 'A sedan chair', 0.5, 1], ['$DNK', 'A hired donkey', 0.5, 2],
   ],
 };
 
 export const links = [
-  ['palace', 'imperialWay'], ['imperialWay', 'bianRiver'], ['imperialWay', 'wazi'], ['imperialWay', 'trades'],
-  ['bianRiver', 'wazi'], ['temples', 'trades'], ['temples', 'imperialWay'], ['bianRiver', 'trades'],
-  ['$BRG', 'bianRiver'], ['$BRG', 'YLR'], ['$BRG', 'SGQ'], ['$BRG', 'JML'], ['$SDN', 'palace'], ['$SDN', 'wazi'],
-  ['$SDN', 'temples'], ['$SDN', 'JML'], ['$DNK', 'GNG'], ['$DNK', 'SHL'], ['$DNK', 'LYG'], ['$DNK', 'LMN'], ['$DNK', 'QML'],
-  ['$DNK', 'trades'],
+  ['XHM', 'SSC'], ['XGS', 'GRN'], ['SSC', 'WIN'], ['ZHU', 'NGT'], ['SSC', 'FAN'], ['ZHU', 'ICE'],
+  ['SSC', 'PPR'], ['GRN', 'ACR'], ['WIN', 'PUP'], ['SYN', 'CER'], ['DCS', 'SLK'], ['DCS', 'XGS'], ['SYN', 'SSC'],
+  ['GRN', 'CER'], ['WIN', 'SLK'], ['$BRG', 'GRN'], ['$BRG', 'YLR'], ['$BRG', 'SGQ'], ['$BRG', 'JML'], 
+  ['$SDN', 'NGT'], ['$SDN', 'YQG'], ['$SDN', 'JML'], ['$DNK', 'GNG'], ['$DNK', 'SHL'], ['$DNK', 'LYG'], ['$DNK', 'LMN'],
+  ['$DNK', 'QML'], ['$DNK', 'CER'], ['$DNK', 'QLY'], ['QLY', 'JML'], ['SYA', 'SHL'], ['SYA', '$DNK'], ['JUN', '$DNK'],
+  ['JUN', 'GNG'], ['NGT', 'ICE'], ['FAN', 'SYN'], ['NGT', 'PRT'], ['FAN', 'CER'], ['ZHU', 'PRT'], ['XHM', 'PPR'],
+  ['IWY', 'NGT'], ['ZHU', 'MED'], ['IWY', 'PRT'], ['IWY', 'ICE'], ['FAN', 'SLK'], ['XZM', 'QLY'],
+  ['XZM', 'JML'], ['XZM', 'LYG'], ['XZM', 'LMN'], ['XZM', 'GNG'], ['XZM', '$DNK'], ['FQM', 'YLR'], ['FQM', 'QML'],
+  ['ACA', 'FQM'], ['NXM', 'JUN'], ['NXM', 'SYA'], ['NXM', 'SHL'], ['PRT', 'NXM'], ['XSM', 'SGQ'], ['XSM', '$BRG'],
+  ['TEA', 'XSM'],
+  // retune: transport lines and new links
+  ['HRB', 'XSM'], ['XHM', 'MED'], ['WIN', 'XSM'], ['FAN', 'PRT'], ['SYN', 'SLK'], ['IWY', 'SLK'],
+  ['GEN', 'IRP'], ['SYN', 'PPR'], ['QMF', 'XSM'],
+  // retune: transport lines and new links
+  ['SSC', 'ICE'], ['NGT', 'SLK'], ['ZHU', 'PPR'], ['NGT', 'MED'], ['ZHU', 'SLK'], ['FAN', 'ICE'], ['FAN', 'PPR'],
+  ['XHM', 'SYN'],
+];
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['XZM', 'FQM'], ['XZM', 'NXM'], ['XZM', 'XSM'], ['FQM', 'NXM'], ['FQM', 'XSM'], ['NXM', 'XSM'], ['HRB', 'XSM'], ['XHM', 'MED'],
+  ['WIN', 'XSM'], ['FAN', 'PRT'], ['SYN', 'SLK'], ['IWY', 'SLK'], ['GEN', 'IRP'], ['SYN', 'PPR'], ['QMF', 'XSM'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

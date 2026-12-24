@@ -299,15 +299,6 @@
         -74.006
       ]
     },
-    "BRK": {
-      "name": "Breuckelen",
-      "icon": "🏘️",
-      "blurb": "A village across the East River.",
-      "at": [
-        40.693,
-        -73.99
-      ]
-    },
     "HRL": {
       "name": "Nieuw Haarlem",
       "icon": "🏘️",
@@ -344,15 +335,6 @@
         -74.07
       ]
     },
-    "NUT": {
-      "name": "Nutten Island",
-      "icon": "🌰",
-      "blurb": "Nut Island, now Governors Island.",
-      "at": [
-        40.6895,
-        -74.0168
-      ]
-    },
     "FTO": {
       "name": "Fort Orange up the river",
       "icon": "🏰",
@@ -369,6 +351,24 @@
       "at": [
         40.67,
         -74.01
+      ]
+    },
+    "BRK": {
+      "name": "Breuckelen",
+      "icon": "🏘️",
+      "blurb": "A village across the East River.",
+      "at": [
+        40.693,
+        -73.99
+      ]
+    },
+    "NUT": {
+      "name": "Nutten Island",
+      "icon": "🌰",
+      "blurb": "Nut Island, now Governors Island.",
+      "at": [
+        40.6895,
+        -74.0168
       ]
     },
     "$FRY": {

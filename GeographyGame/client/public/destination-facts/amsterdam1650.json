@@ -308,6 +308,33 @@
         4.885
       ]
     },
+    "SPH": {
+      "name": "The Spinhuis",
+      "icon": "🧶",
+      "blurb": "The workhouse where women convicted of begging or theft spun wool.",
+      "at": [
+        52.371,
+        4.896
+      ]
+    },
+    "HCC": {
+      "name": "A hidden church in an attic",
+      "icon": "🕯️",
+      "blurb": "A Catholic church hidden in the roof of a merchant's house, tolerated as long as it could not be seen from the street.",
+      "at": [
+        52.3747,
+        4.8995
+      ]
+    },
+    "HOR": {
+      "name": "The Hortus Botanicus",
+      "icon": "🌿",
+      "blurb": "The city's physic garden, founded in 1638, growing plants brought back by the East India Company.",
+      "at": [
+        52.3667,
+        4.9081
+      ]
+    },
     "HAA": {
       "name": "Haarlem and Frans Hals",
       "icon": "🎨",
@@ -380,6 +407,177 @@
         4.92
       ]
     },
+    "MUI": {
+      "name": "Muiden castle",
+      "icon": "🏰",
+      "blurb": "The moated castle where the poet Pieter Hooft gathered writers and musicians in the summers.",
+      "at": [
+        52.334,
+        5.071
+      ]
+    },
+    "HRN": {
+      "name": "Hoorn",
+      "icon": "⛵",
+      "blurb": "The Zuiderzee port with its own East India Company chamber, home of the explorer Willem Schouten.",
+      "at": [
+        52.642,
+        5.059
+      ]
+    },
+    "NAA": {
+      "name": "Naarden",
+      "icon": "⭐",
+      "blurb": "The fortress town east of Amsterdam, rebuilt with star-shaped bastions.",
+      "at": [
+        52.296,
+        5.162
+      ]
+    },
+    "ALK": {
+      "name": "Alkmaar's cheese market",
+      "icon": "🧀",
+      "blurb": "The North Holland town, famous for its weigh house and for holding out against the Spanish siege in 1573.",
+      "at": [
+        52.6324,
+        4.7534
+      ]
+    },
+    "HAG": {
+      "name": "The Hague",
+      "icon": "🏛️",
+      "blurb": "The seat of the States General and the stadtholder's court.",
+      "at": [
+        52.08,
+        4.31
+      ]
+    },
+    "MON": {
+      "name": "The Montelbaanstoren",
+      "icon": "🗼",
+      "blurb": "The tower on the Oude Schans guarding the eastern shipyards, given a spire in 1606.",
+      "at": [
+        52.37,
+        4.905
+      ]
+    },
+    "LAS": {
+      "name": "The Lastage shipyards",
+      "icon": "🛠️",
+      "blurb": "The yards east of the old town where ships for the Baltic and East Indies were built.",
+      "at": [
+        52.373,
+        4.906
+      ]
+    },
+    "ZDK": {
+      "name": "The Zeedijk",
+      "icon": "⚓",
+      "blurb": "The sailors' street along the old sea dike, full of inns and taverns.",
+      "at": [
+        52.375,
+        4.901
+      ]
+    },
+    "ZUK": {
+      "name": "The Zuiderkerk",
+      "icon": "⛪",
+      "blurb": "The first Protestant church built in Amsterdam, by Hendrick de Keyser, finished in 1611.",
+      "at": [
+        52.37,
+        4.9
+      ]
+    },
+    "HPT": {
+      "name": "The Haarlemmerpoort",
+      "icon": "🚪",
+      "blurb": "The gate on the road west to Haarlem.",
+      "at": [
+        52.381,
+        4.887
+      ]
+    },
+    "NOK": {
+      "name": "The Noorderkerk",
+      "icon": "⛪",
+      "blurb": "The church built in 1623 for the poor of the Jordaan.",
+      "at": [
+        52.38,
+        4.884
+      ]
+    },
+    "BAV": {
+      "name": "St Bavo's in Haarlem",
+      "icon": "⛪",
+      "blurb": "Haarlem's great church on the Grote Markt, painted inside by Pieter Saenredam.",
+      "at": [
+        52.3812,
+        4.6372
+      ]
+    },
+    "LAT": {
+      "name": "Leiden's anatomy theatre",
+      "icon": "💀",
+      "blurb": "The university's round theatre for public dissections, its benches decorated with skeletons.",
+      "at": [
+        52.1572,
+        4.4855
+      ]
+    },
+    "DMT": {
+      "name": "The Dom tower of Utrecht",
+      "icon": "🗼",
+      "blurb": "The tallest church tower in the Republic, rising over Utrecht's cathedral.",
+      "at": [
+        52.0907,
+        5.1214
+      ]
+    },
+    "DPT": {
+      "name": "The Delft potteries",
+      "icon": "🏺",
+      "blurb": "The workshops turning out blue and white earthenware in imitation of Chinese porcelain.",
+      "at": [
+        52.0116,
+        4.3571
+      ]
+    },
+    "BIN": {
+      "name": "The Binnenhof",
+      "icon": "🏛️",
+      "blurb": "The old castle courtyard where the States General met.",
+      "at": [
+        52.0799,
+        4.3132
+      ]
+    },
+    "ZWM": {
+      "name": "The Zaan sawmills",
+      "icon": "🌬️",
+      "blurb": "The windmills along the Zaan that sawed timber for Holland's shipyards.",
+      "at": [
+        52.4389,
+        4.8137
+      ]
+    },
+    "HFT": {
+      "name": "The Hoofdtoren of Hoorn",
+      "icon": "🗼",
+      "blurb": "The harbour tower guarding the port of Hoorn on the Zuiderzee.",
+      "at": [
+        52.638,
+        5.064
+      ]
+    },
+    "AWG": {
+      "name": "Alkmaar's weigh house",
+      "icon": "⚖️",
+      "blurb": "The chapel turned into a weigh house, where cheese was weighed on the square outside.",
+      "at": [
+        52.632,
+        4.749
+      ]
+    },
     "$TRK": {
       "name": "A trekschuit barge",
       "icon": "🛶",
@@ -394,6 +592,16 @@
       "name": "The IJ ferry",
       "icon": "⛴️",
       "blurb": "The ferry across the IJ."
+    },
+    "$HTS": {
+      "name": "The Haarlem trekschuit",
+      "icon": "🛶",
+      "blurb": "The horse-drawn passenger barge on the straight canal dug to Haarlem in 1632, leaving every hour."
+    },
+    "$VCH": {
+      "name": "A Vecht barge to Utrecht",
+      "icon": "🛶",
+      "blurb": "A boat up the Vecht river past the country houses of Amsterdam's merchants to Utrecht."
     }
   }
 }

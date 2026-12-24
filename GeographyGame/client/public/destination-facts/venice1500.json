@@ -110,6 +110,24 @@
         12.334
       ]
     },
+    "SGR": {
+      "name": "San Giacomo di Rialto",
+      "icon": "🕰️",
+      "blurb": "The little church at the heart of the market, said to be the oldest in Venice.",
+      "at": [
+        45.4386,
+        12.3355
+      ]
+    },
+    "BOV": {
+      "name": "The Bovolo staircase",
+      "icon": "🐌",
+      "blurb": "The snail-shell spiral staircase being added to the Contarini palace around 1499.",
+      "at": [
+        45.4348,
+        12.3345
+      ]
+    },
     "ARS": {
       "name": "The Arsenal",
       "icon": "⚓",
@@ -308,6 +326,15 @@
         12.343
       ]
     },
+    "LAZ": {
+      "name": "The Lazzaretto island",
+      "icon": "🏥",
+      "blurb": "The island hospital where Venice sent the sick in plague time, the first of its kind in Europe.",
+      "at": [
+        45.4115,
+        12.361
+      ]
+    },
     "PAD": {
       "name": "Padua",
       "icon": "🎓",
@@ -360,6 +387,141 @@
       "at": [
         45.5455,
         11.5354
+      ]
+    },
+    "VER": {
+      "name": "Verona",
+      "icon": "🏟️",
+      "blurb": "The city on the Adige with its Roman arena, under Venice's rule since 1405.",
+      "at": [
+        45.4384,
+        10.9916
+      ]
+    },
+    "CFR": {
+      "name": "Castelfranco",
+      "icon": "🎨",
+      "blurb": "The walled town in the Venetian plain, birthplace of the young painter Giorgione.",
+      "at": [
+        45.672,
+        11.927
+      ]
+    },
+    "ARQ": {
+      "name": "Petrarch's house at Arquà",
+      "icon": "📜",
+      "blurb": "The poet's last home in the Euganean hills south of Padua, visited by admirers ever since.",
+      "at": [
+        45.27,
+        11.718
+      ]
+    },
+    "SZA": {
+      "name": "San Zaccaria",
+      "icon": "⛪",
+      "blurb": "The convent church of the noble nuns, where the doge came every Easter.",
+      "at": [
+        45.4343,
+        12.343
+      ]
+    },
+    "SGP": {
+      "name": "Santi Giovanni e Paolo",
+      "icon": "🐎",
+      "blurb": "The great Dominican church of the doges' tombs, where Verrocchio's statue of Colleoni was unveiled in 1496.",
+      "at": [
+        45.4394,
+        12.3412
+      ]
+    },
+    "MIR": {
+      "name": "Santa Maria dei Miracoli",
+      "icon": "💎",
+      "blurb": "A small jewel box of a church faced in coloured marble, finished in 1489.",
+      "at": [
+        45.4385,
+        12.3395
+      ]
+    },
+    "MDO": {
+      "name": "The Madonna dell'Orto",
+      "icon": "⛪",
+      "blurb": "The brick Gothic church in the north of the city, named for a miraculous statue found in a garden.",
+      "at": [
+        45.4462,
+        12.333
+      ]
+    },
+    "SMI": {
+      "name": "San Michele island",
+      "icon": "⛪",
+      "blurb": "The island monastery with the first Renaissance church in Venice, by Mauro Codussi.",
+      "at": [
+        45.4475,
+        12.347
+      ]
+    },
+    "CFO": {
+      "name": "Ca' Foscari",
+      "icon": "🏛️",
+      "blurb": "Doge Francesco Foscari's Gothic palace on the bend of the Grand Canal.",
+      "at": [
+        45.4343,
+        12.3264
+      ]
+    },
+    "DGM": {
+      "name": "The sea customs point",
+      "icon": "⚓",
+      "blurb": "The customs point at the tip of Dorsoduro, where ships from the sea declared their cargo.",
+      "at": [
+        45.4306,
+        12.3365
+      ]
+    },
+    "GIU": {
+      "name": "The Giudecca gardens",
+      "icon": "🌳",
+      "blurb": "The long island across the canal from the city, with the gardens and villas of the patricians.",
+      "at": [
+        45.4265,
+        12.329
+      ]
+    },
+    "MES": {
+      "name": "Mestre's landing",
+      "icon": "⛵",
+      "blurb": "The mainland town where boats from Venice landed travellers for the roads to Treviso and the Alps.",
+      "at": [
+        45.491,
+        12.242
+      ]
+    },
+    "SAN": {
+      "name": "The Basilica of St Anthony",
+      "icon": "⛪",
+      "blurb": "Padua's domed pilgrimage church, with Donatello's statue of the condottiere Gattamelata outside.",
+      "at": [
+        45.401,
+        11.881
+      ]
+    },
+    "SCV": {
+      "name": "The Scrovegni chapel",
+      "icon": "🎨",
+      "blurb": "The chapel painted all over by Giotto around 1305.",
+      "at": [
+        45.4115,
+        11.8795
+      ]
+    },
+    "CVV": {
+      "name": "Castelvecchio",
+      "icon": "🏰",
+      "blurb": "The Scaligeri lords' fortress and bridge over the Adige in Verona.",
+      "at": [
+        45.44,
+        10.988
       ]
     },
     "FUS": {

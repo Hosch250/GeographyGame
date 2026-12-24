@@ -56,6 +56,42 @@
         16.3617
       ]
     },
+    "LDT": {
+      "name": "Café Landtmann",
+      "icon": "☕",
+      "blurb": "The grand café on the Ring by the Burgtheater, where actors and politicians met.",
+      "at": [
+        48.2114,
+        16.3612
+      ]
+    },
+    "NHM": {
+      "name": "The Natural History Museum",
+      "icon": "🦕",
+      "blurb": "The twin of the art museum across the square, full of meteorites, dinosaurs and gems.",
+      "at": [
+        48.2052,
+        16.3599
+      ]
+    },
+    "STP": {
+      "name": "The Stadtpark and the Kursalon",
+      "icon": "🎻",
+      "blurb": "The park on the Ring where Strauss's orchestra played in the Kursalon.",
+      "at": [
+        48.205,
+        16.379
+      ]
+    },
+    "MAK": {
+      "name": "The Museum of Applied Arts",
+      "icon": "🏺",
+      "blurb": "The museum of design on the Stubenring, a model for the city's craftsmen.",
+      "at": [
+        48.2075,
+        16.3817
+      ]
+    },
     "HOF": {
       "name": "The Hofburg",
       "icon": "👑",
@@ -162,6 +198,33 @@
       "at": [
         48.2104,
         16.3655
+      ]
+    },
+    "ALB": {
+      "name": "The Albertina",
+      "icon": "🖼️",
+      "blurb": "The archdukes' palace on the old bastion, with its great collection of drawings.",
+      "at": [
+        48.2045,
+        16.368
+      ]
+    },
+    "STT": {
+      "name": "The Stadttempel",
+      "icon": "🕍",
+      "blurb": "Vienna's main synagogue, hidden behind a house front as the law once required.",
+      "at": [
+        48.2117,
+        16.3743
+      ]
+    },
+    "PET": {
+      "name": "The Peterskirche",
+      "icon": "⛪",
+      "blurb": "The baroque church off the Graben, its green dome squeezed among the houses.",
+      "at": [
+        48.2095,
+        16.37
       ]
     },
     "SEC": {
@@ -389,6 +452,150 @@
         15.52
       ]
     },
+    "LAX": {
+      "name": "Laxenburg",
+      "icon": "🏰",
+      "blurb": "The imperial summer palace south of Vienna, with a mock-medieval castle on a lake.",
+      "at": [
+        48.068,
+        16.354
+      ]
+    },
+    "KLO": {
+      "name": "Klosterneuburg abbey",
+      "icon": "⛪",
+      "blurb": "The great Augustinian monastery on the Danube, with the Verdun altar and its own vineyards.",
+      "at": [
+        48.305,
+        16.325
+      ]
+    },
+    "SEM": {
+      "name": "The Semmering railway",
+      "icon": "🚂",
+      "blurb": "The first mountain railway in Europe, climbing over viaducts to the hotels of the Semmering pass.",
+      "at": [
+        47.633,
+        15.83
+      ]
+    },
+    "PRS": {
+      "name": "Pressburg by steamer",
+      "icon": "⛴️",
+      "blurb": "The old Hungarian coronation town down the Danube, a day's steamer ride from Vienna.",
+      "at": [
+        48.143,
+        17.108
+      ]
+    },
+    "CRN": {
+      "name": "Roman Carnuntum",
+      "icon": "🏛️",
+      "blurb": "The excavated Roman legionary town on the Danube, with the Heathens' Gate arch.",
+      "at": [
+        48.115,
+        16.867
+      ]
+    },
+    "KRK": {
+      "name": "The Karlskirche",
+      "icon": "⛪",
+      "blurb": "The great baroque church with its two carved columns, across the Karlsplatz.",
+      "at": [
+        48.1983,
+        16.3719
+      ]
+    },
+    "TAW": {
+      "name": "The Theater an der Wien",
+      "icon": "🎭",
+      "blurb": "The old theatre where Beethoven's Fidelio and Strauss's Die Fledermaus had their premieres.",
+      "at": [
+        48.1997,
+        16.3637
+      ]
+    },
+    "MVR": {
+      "name": "The Musikverein",
+      "icon": "🎼",
+      "blurb": "The golden concert hall of the Vienna Philharmonic.",
+      "at": [
+        48.2004,
+        16.3725
+      ]
+    },
+    "NBH": {
+      "name": "The Nordbahnhof",
+      "icon": "🚂",
+      "blurb": "The terminus of the Northern Railway, where newcomers arrived from Moravia and Galicia.",
+      "at": [
+        48.2205,
+        16.391
+      ]
+    },
+    "AUG": {
+      "name": "The Augarten",
+      "icon": "🌳",
+      "blurb": "The old baroque park opened to the public by Joseph II.",
+      "at": [
+        48.227,
+        16.377
+      ]
+    },
+    "WBH": {
+      "name": "The Westbahnhof",
+      "icon": "🚂",
+      "blurb": "The station of the Empress Elisabeth railway to Linz and Salzburg.",
+      "at": [
+        48.1966,
+        16.3383
+      ]
+    },
+    "MHS": {
+      "name": "The Mariahilfer Strasse",
+      "icon": "🛍️",
+      "blurb": "Vienna's busy shopping street, with its new department stores.",
+      "at": [
+        48.198,
+        16.348
+      ]
+    },
+    "HIE": {
+      "name": "Wagner's court pavilion at Hietzing",
+      "icon": "🚉",
+      "blurb": "Otto Wagner's private Stadtbahn station for the emperor by Schönbrunn, finished in 1899.",
+      "at": [
+        48.187,
+        16.301
+      ]
+    },
+    "ZFH": {
+      "name": "The Central Cemetery",
+      "icon": "🪦",
+      "blurb": "The vast cemetery where Beethoven and Schubert were reburied beside Brahms and Strauss.",
+      "at": [
+        48.151,
+        16.44
+      ]
+    },
+    "SBH": {
+      "name": "The Südbahnhof",
+      "icon": "🚉",
+      "blurb": "The terminus of the Southern Railway to Baden, the Semmering and Trieste.",
+      "at": [
+        48.187,
+        16.377
+      ]
+    },
+    "NUS": {
+      "name": "Nussdorf",
+      "icon": "🍇",
+      "blurb": "The wine village on the Danube where the cog railway climbs the Kahlenberg and the steamers stop.",
+      "at": [
+        48.26,
+        16.37
+      ]
+    },
     "$TRM": {
       "name": "The electric tram",
       "icon": "🚋",
@@ -403,6 +610,16 @@
       "name": "The Stadtbahn",
       "icon": "🚂",
       "blurb": "Wagner's steam city railway."
+    },
+    "$SDB": {
+      "name": "The Southern Railway",
+      "icon": "🚂",
+      "blurb": "The line south from the Südbahnhof to Baden's spa and over the Semmering pass."
+    },
+    "$DSG": {
+      "name": "A Danube steamer",
+      "icon": "⛴️",
+      "blurb": "The DDSG paddle steamers up the Danube to the Wachau and down to Pressburg."
     }
   }
 }

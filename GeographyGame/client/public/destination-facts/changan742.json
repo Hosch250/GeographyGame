@@ -56,6 +56,24 @@
         108.942
       ]
     },
+    "LDH": {
+      "name": "The Linde Hall banquets",
+      "icon": "🍷",
+      "blurb": "The Daming Palace's banquet hall, where the emperor feasted envoys and hundreds of officials.",
+      "at": [
+        34.295,
+        108.955
+      ]
+    },
+    "TYP": {
+      "name": "The Taiye Pool",
+      "icon": "🌊",
+      "blurb": "The lake in the heart of the Daming Palace, with an island like the isles of the immortals.",
+      "at": [
+        34.292,
+        108.957
+      ]
+    },
     "IMP": {
       "name": "The Imperial City ministries",
       "icon": "🏛️",
@@ -362,6 +380,87 @@
         108.219
       ]
     },
+    "LGT": {
+      "name": "Louguantai",
+      "icon": "☯️",
+      "blurb": "The Daoist temple where Laozi was said to have handed down the Daodejing, honoured by the Tang as their ancestor.",
+      "at": [
+        34.064,
+        108.32
+      ]
+    },
+    "HUA": {
+      "name": "Mount Hua",
+      "icon": "⛰️",
+      "blurb": "The western sacred peak, with its steep paths up to the Daoist temples.",
+      "at": [
+        34.478,
+        110.082
+      ]
+    },
+    "ZHL": {
+      "name": "Zhaoling, Taizong's tomb",
+      "icon": "🐎",
+      "blurb": "The mountain tomb of the great emperor Taizong, with its reliefs of his six war horses.",
+      "at": [
+        34.63,
+        108.53
+      ]
+    },
+    "KYM": {
+      "name": "The Kaiyuan gate",
+      "icon": "🐫",
+      "blurb": "The west gate where the Silk Road caravans set out for Central Asia.",
+      "at": [
+        34.265,
+        108.88
+      ]
+    },
+    "CMG": {
+      "name": "The Chunming gate",
+      "icon": "🚪",
+      "blurb": "The east gate on the road to the Huaqing hot springs and Luoyang.",
+      "at": [
+        34.262,
+        109.01
+      ]
+    },
+    "MDM": {
+      "name": "The Mingde gate",
+      "icon": "🚪",
+      "blurb": "The main south gate at the end of the Zhuque avenue, the grandest of the city.",
+      "at": [
+        34.219,
+        108.948
+      ]
+    },
+    "GZJ": {
+      "name": "The Imperial Academy",
+      "icon": "🎓",
+      "blurb": "The state school where thousands of students studied the classics for the exams.",
+      "at": [
+        34.256,
+        108.95
+      ]
+    },
+    "LYY": {
+      "name": "The Leyou plain",
+      "icon": "🌄",
+      "blurb": "The high ground in the southeast of the city, where poets climbed to look out over Chang'an.",
+      "at": [
+        34.23,
+        108.99
+      ]
+    },
+    "XYF": {
+      "name": "The Wei ferry at Xianyang",
+      "icon": "⛴️",
+      "blurb": "The river crossing at Xianyang where travellers to the west said goodbye, willow twigs in hand.",
+      "at": [
+        34.33,
+        108.71
+      ]
+    },
     "WEI": {
       "name": "The Wei river bridge",
       "icon": "🌉",
@@ -378,6 +477,15 @@
       "at": [
         34.28,
         109.08
+      ]
+    },
+    "XJS": {
+      "name": "Xingjiao temple",
+      "icon": "🛕",
+      "blurb": "The temple south of the city where the monk Xuanzang was buried under a brick stupa.",
+      "at": [
+        34.143,
+        109.015
       ]
     },
     "$HRS": {

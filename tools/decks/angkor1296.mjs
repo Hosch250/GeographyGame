@@ -7,52 +7,74 @@ import { makeDeck } from './lib.mjs';
 export const meta = {
   className: 'Angkor1296Deck',
   title: 'Angkor',
-  tripDays: 8,
-  templateFullDays: 2,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.20, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  tripDays: 7,
+  templateFullDays: 1,
+  summary: 'mean + 1 SD of reshuffles before a win is 3.6 (mean 1.51, 1.6% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1296,
 };
 
 export const areas = {
   angkorThom: [
-    ['BYN', 'The Bayon', 0.5, 4], ['FCE', 'The stone faces', 0.5, 4], ['SGT', 'The south gate', 0.5, 4],
-    ['BPH', 'The Baphuon', 0.5, 4], ['MOA', 'The moat', 0.5, 4], ['GLD', 'The golden tower', 0.5, 4],
+    ['BYN', 'The Bayon', 0.5, 2], ['FCE', 'The stone faces', 0.5, 2], ['SGT', 'The south gate', 0.5, 2],
+    ['BPH', 'The Baphuon', 0.5, 2], ['MOA', 'The moat', 0.5, 2], ['GLD', 'The golden tower', 0.5, 2],
+    ['PPL', 'Preah Palilay', 0.5, 2],
+    ['TPN', 'Tep Pranam', 0.5, 2],
+    ['VGT', 'The Victory gate', 0.5, 2],
   ],
   palace: [
-    ['PAL', 'The royal palace', 0.5, 4], ['PMK', 'The Phimeanakas', 0.5, 4], ['ELT', 'The Elephant Terrace', 0.5, 4],
-    ['LEP', 'The Leper King Terrace', 0.5, 4], ['PRC', 'A royal procession', 0.5, 4, 'am'], ['AUD', 'The king\'s audience', 0.5, 4, 'am'],
+    ['PAL', 'The royal palace', 0.5, 2], ['PMK', 'The Phimeanakas', 0.5, 1], ['ELT', 'The Elephant Terrace', 0.5, 2],
+    ['LEP', 'The Leper King Terrace', 0.5, 2], ['PRC', 'A royal procession', 0.5, 1, 'am'], ['AUD', 'The king\'s audience', 0.5, 1, 'am'],
   ],
   angkorWat: [
-    ['AWT', 'Angkor Wat', 0.5, 4], ['SNR', 'Sunrise over the towers', 0.5, 4, 'am'], ['CHM', 'The Churning of the Ocean relief', 0.5, 4],
-    ['APS', 'The apsaras', 0.5, 4], ['CWY', 'The causeway', 0.5, 4],
+    ['AWT', 'Angkor Wat', 0.5, 1], ['SNR', 'Sunrise over the towers', 0.5, 1, 'am'], ['CHM', 'The Churning of the Ocean relief', 0.5, 2],
+    ['APS', 'The apsaras', 0.5, 1], ['CWY', 'The causeway', 0.5, 2],
   ],
   market: [
-    ['MKT', 'The women\'s market', 0.5, 4, 'am'], ['CHN', 'Chinese traders', 0.5, 4], ['RCE', 'Rice from three harvests', 0.5, 4],
-    ['SLK', 'Silk and porcelain', 0.5, 4], ['IVR', 'Ivory and kingfisher feathers', 0.5, 4], ['HSE', 'Stilt houses', 0.5, 4],
+    ['MKT', 'The women\'s market', 0.5, 1, 'am'], ['CHN', 'Chinese traders', 0.5, 2], ['RCE', 'Rice from three harvests', 0.5, 1],
+    ['SLK', 'Silk and porcelain', 0.5, 1], ['IVR', 'Ivory and kingfisher feathers', 0.5, 1], ['HSE', 'Stilt houses', 0.5, 2],
   ],
   temples: [
-    ['TPR', 'Ta Prohm', 0.5, 4], ['PRK', 'Preah Khan', 0.5, 4], ['BKG', 'Phnom Bakheng', 0.5, 4, 'pm'],
-    ['BTS', 'Banteay Kdei', 0.5, 4], ['TKV', 'Ta Keo', 0.5, 4], ['NPN', 'Neak Pean', 0.5, 4],
+    ['TPR', 'Ta Prohm', 0.5, 1], ['PRK', 'Preah Khan', 0.5, 1], ['BKG', 'Phnom Bakheng', 0.5, 1, 'pm'],
+    ['BTS', 'Banteay Kdei', 0.5, 2], ['TKV', 'Ta Keo', 0.5, 2], ['NPN', 'Neak Pean', 0.5, 2],
   ],
   barays: [
-    ['WBR', 'The West Baray', 0.5, 4], ['EBR', 'The East Baray', 0.5, 4], ['WMB', 'The West Mebon', 0.5, 4],
-    ['BTH', 'Bathing in the baray', 0.5, 4, 'pm'], ['SRS', 'Srah Srang', 0.5, 4],
+    ['WBR', 'The West Baray', 0.5, 1], ['EBR', 'The East Baray', 0.5, 2], ['WMB', 'The West Mebon', 0.5, 1],
+    ['BTH', 'Bathing in the baray', 0.5, 1, 'pm'], ['SRS', 'Srah Srang', 0.5, 2],
   ],
   dayTrips: [
-    ['TSP', 'The Tonle Sap', 1, 4], ['BSR', 'Banteay Srei', 1, 4], ['KBS', 'Kbal Spean', 1, 4], ['KLN', 'Phnom Kulen', 1, 4],
-    ['RLS', 'Roluos', 1, 4], ['BML', 'Beng Mealea', 1, 4], ['FSH', 'The fishing villages', 1, 4], ['PHN', 'Phnom Krom', 1, 4],
+    ['TSP', 'The Tonle Sap', 1, 2], ['BSR', 'Banteay Srei', 1, 2], ['KBS', 'Kbal Spean', 1, 2], ['KLN', 'Phnom Kulen', 1, 2],
+    ['RLS', 'Roluos', 1, 2], ['BML', 'Beng Mealea', 1, 1], ['FSH', 'The fishing villages', 1, 2], ['PHN', 'Phnom Krom', 1, 2],
+  ],
+  eastTemples: [
+    ['THM', 'Thommanon and Chau Say Tevoda', 0.5, 2],
+    ['TSM', 'Ta Som', 0.5, 2],
+    ['PRP', 'Pre Rup', 0.5, 2],
+    ['EMB', 'The East Mebon', 0.5, 2],
+    ['PKV', 'Prasat Kravan', 0.5, 2],
+    ['BSM', 'Banteay Samré', 0.5, 2],
   ],
   transport: [
-    ['$ELE', 'An elephant', 0.5, 4], ['$BOT', 'A boat', 0.5, 4], ['$PLQ', 'A palanquin', 0.5, 4],
+    ['$ELE', 'An elephant', 0.5, 2], ['$BOT', 'A boat', 0.5, 1], ['$PLQ', 'A palanquin', 0.5, 1],
   ],
 };
 
 export const links = [
-  ['angkorThom', 'palace'], ['angkorThom', 'temples'], ['angkorThom', 'market'], ['angkorWat', 'temples'], ['angkorWat', 'market'],
-  ['temples', 'barays'], ['palace', 'barays'],
-  ['$ELE', 'palace'], ['$ELE', 'BML'], ['$ELE', 'KLN'], ['$ELE', 'KBS'], ['$ELE', 'BSR'], ['$BOT', 'barays'], ['$BOT', 'TSP'],
-  ['$BOT', 'FSH'], ['$BOT', 'PHN'], ['$PLQ', 'angkorWat'], ['$PLQ', 'angkorThom'], ['$PLQ', 'RLS'], ['$PLQ', 'BSR'],
+  ['PPL', 'LEP'], ['TPN', 'PRC'], ['SGT', 'BKG'], ['VGT', 'TKV'], ['VGT', 'CHN'], ['FCE', 'MKT'], ['CWY', 'BKG'],
+  ['CHM', 'TPR'], ['CHM', 'RCE'], ['APS', 'HSE'], ['BTS', 'SRS'], ['NPN', 'EBR'], ['PRC', 'SRS'], ['ELT', 'EBR'],
+  ['$ELE', 'PRC'], ['$ELE', 'BML'], ['$ELE', 'KLN'], ['$ELE', 'KBS'], ['$ELE', 'BSR'], ['$BOT', 'BTH'], ['$BOT', 'TSP'],
+  ['$BOT', 'FSH'], ['$BOT', 'PHN'], ['$PLQ', 'CHM'], ['$PLQ', 'VGT'], ['$PLQ', 'RLS'], ['$PLQ', 'BSR'], ['EMB', 'EBR'],
+  ['PRP', 'SRS'], ['THM', 'TKV'], ['PKV', 'BTS'], ['VGT', 'THM'], ['VGT', '$ELE'], ['BSM', 'BML'], ['BSM', '$ELE'],
+  ['PRP', '$PLQ'],
+  // retune: transport lines and new links
+  ['TPN', 'LEP'], ['PPL', 'PMK'], ['TPN', 'AUD'], ['PPL', 'PAL'], ['BPH', 'PAL'], ['BPH', 'ELT'], ['FCE', 'ELT'],
+  ['BYN', 'ELT'], ['BPH', 'AUD'], ['GLD', 'ELT'], ['FCE', 'AUD'], ['BYN', 'AUD'],
+  // retune: transport lines and new links
+  ['TSP', 'CWY'], ['PHN', 'CWY'], ['KBS', 'TSM'], ['KLN', 'TSM'], ['RLS', 'BSM'], ['FSH', 'PKV'],
+  // retune: transport lines and new links
+  ['GLD', 'AUD'], ['BYN', 'PRC'], ['GLD', 'PRC'], ['ELT', 'MKT'],
+  // retune: transport lines and new links
+  ['PAL', 'MKT'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

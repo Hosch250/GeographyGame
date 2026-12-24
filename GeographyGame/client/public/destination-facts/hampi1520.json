@@ -56,6 +56,15 @@
         76.4718
       ]
     },
+    "UST": {
+      "name": "The underground Shiva temple",
+      "icon": "🛕",
+      "blurb": "The Prasanna Virupaksha temple, set below the ground level of the royal centre.",
+      "at": [
+        15.326,
+        76.469
+      ]
+    },
     "LTS": {
       "name": "The Lotus Mahal",
       "icon": "🪷",
@@ -254,6 +263,15 @@
         76.471
       ]
     },
+    "TGG": {
+      "name": "The Talarigatta gate",
+      "icon": "🚪",
+      "blurb": "The river gate where travellers crossed by coracle towards Anegundi.",
+      "at": [
+        15.342,
+        76.468
+      ]
+    },
     "MTG": {
       "name": "Matanga hill",
       "icon": "⛰️",
@@ -308,6 +326,33 @@
         76.459
       ]
     },
+    "MRT": {
+      "name": "The Malyavanta Raghunatha temple",
+      "icon": "🛕",
+      "blurb": "The temple on Malyavanta hill where Rama was said to have waited out the monsoon.",
+      "at": [
+        15.321,
+        76.487
+      ]
+    },
+    "BHG": {
+      "name": "Bhima's gateway",
+      "icon": "🚪",
+      "blurb": "A city gate on the road to Kamalapura, carved with scenes of the hero Bhima.",
+      "at": [
+        15.315,
+        76.48
+      ]
+    },
+    "GJT": {
+      "name": "The Ganigitti Jain temple",
+      "icon": "🛕",
+      "blurb": "The Jain temple built in 1385 by a minister of Harihara II.",
+      "at": [
+        15.32,
+        76.49
+      ]
+    },
     "ANG": {
       "name": "Anegundi",
       "icon": "🏰",
@@ -315,24 +360,6 @@
       "at": [
         15.35,
         76.49
-      ]
-    },
-    "ANJ": {
-      "name": "Anjanadri hill",
-      "icon": "🐒",
-      "blurb": "The hill held to be the birthplace of the monkey god Hanuman.",
-      "at": [
-        15.353,
-        76.488
-      ]
-    },
-    "KML": {
-      "name": "Kamalapura",
-      "icon": "🏘️",
-      "blurb": "A town south of the royal centre, with its own great tank.",
-      "at": [
-        15.305,
-        76.47
       ]
     },
     "HSP": {
@@ -378,6 +405,24 @@
       "at": [
         15.25,
         76.37
+      ]
+    },
+    "KML": {
+      "name": "Kamalapura",
+      "icon": "🏘️",
+      "blurb": "A town south of the royal centre, with its own great tank.",
+      "at": [
+        15.305,
+        76.47
+      ]
+    },
+    "ANJ": {
+      "name": "Anjanadri hill",
+      "icon": "🐒",
+      "blurb": "The hill held to be the birthplace of the monkey god Hanuman.",
+      "at": [
+        15.353,
+        76.488
       ]
     },
     "$PLQ": {

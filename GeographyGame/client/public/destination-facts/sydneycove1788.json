@@ -137,6 +137,15 @@
         151.208
       ]
     },
+    "CKB": {
+      "name": "Cockle Bay",
+      "icon": "🐚",
+      "blurb": "The bay west of the camp, where shell middens line the shore.",
+      "at": [
+        -33.872,
+        151.2005
+      ]
+    },
     "GDG": {
       "name": "The Gadigal",
       "icon": "🔥",
@@ -234,6 +243,51 @@
       "at": [
         -33.85,
         151.24
+      ]
+    },
+    "WLM": {
+      "name": "Woolloomooloo",
+      "icon": "🌿",
+      "blurb": "The Gadigal's bay east of Farm Cove, its shore of sandstone and mangroves.",
+      "at": [
+        -33.87,
+        151.22
+      ]
+    },
+    "CMP": {
+      "name": "Camp Cove",
+      "icon": "⛺",
+      "blurb": "The little beach inside the heads where Phillip's boats first landed in the harbour.",
+      "at": [
+        -33.8395,
+        151.2785
+      ]
+    },
+    "STH": {
+      "name": "South Head",
+      "icon": "🌊",
+      "blurb": "The sandstone cliff at the harbour mouth, looking out to the open Pacific.",
+      "at": [
+        -33.8335,
+        151.288
+      ]
+    },
+    "RSB": {
+      "name": "Rose Bay",
+      "icon": "🏖️",
+      "blurb": "A wide sandy bay on the south shore, where the Eora fished and camped.",
+      "at": [
+        -33.87,
+        151.265
+      ]
+    },
+    "SHK": {
+      "name": "Shark Island",
+      "icon": "🦈",
+      "blurb": "A small rocky island off Rose Bay, in the middle of the harbour.",
+      "at": [
+        -33.859,
+        151.2575
       ]
     },
     "MRN": {
@@ -335,15 +389,6 @@
         151.1
       ]
     },
-    "NRF": {
-      "name": "Norfolk Island ship",
-      "icon": "⛵",
-      "blurb": "A ship sent in February 1788 to settle a Pacific island.",
-      "at": [
-        -33.845,
-        151.27
-      ]
-    },
     "BLM": {
       "name": "The Blue Mountains seen from afar",
       "icon": "🏔️",
@@ -360,6 +405,15 @@
       "at": [
         -33.988,
         151.231
+      ]
+    },
+    "NRF": {
+      "name": "Norfolk Island ship",
+      "icon": "⛵",
+      "blurb": "A ship sent in February 1788 to settle a Pacific island.",
+      "at": [
+        -33.845,
+        151.27
       ]
     },
     "$ROW": {

@@ -56,6 +56,15 @@
         28.9793
       ]
     },
+    "BKS": {
+      "name": "The Basilica's booksellers",
+      "icon": "📚",
+      "blurb": "The colonnaded law-court square by the Augustaeum, home to lawyers, scribes and book stalls.",
+      "at": [
+        41.0085,
+        28.9775
+      ]
+    },
     "CHA": {
       "name": "The Chalke gate",
       "icon": "🚪",
@@ -108,6 +117,15 @@
       "at": [
         41.0027,
         28.979
+      ]
+    },
+    "MAG": {
+      "name": "The Magnaura",
+      "icon": "👑",
+      "blurb": "The palace hall where the emperor received foreign envoys.",
+      "at": [
+        41.008,
+        28.98
       ]
     },
     "HIP": {
@@ -218,6 +236,33 @@
         28.9775
       ]
     },
+    "BOU": {
+      "name": "The Forum of the Ox",
+      "icon": "🐂",
+      "blurb": "A square on the Mese named for its great bronze ox head, where criminals were sometimes executed.",
+      "at": [
+        41.009,
+        28.952
+      ]
+    },
+    "ARC": {
+      "name": "The Forum of Arcadius",
+      "icon": "🗿",
+      "blurb": "The square on the seventh hill, with a spiral column carved with Arcadius's victories.",
+      "at": [
+        41.004,
+        28.942
+      ]
+    },
+    "PHD": {
+      "name": "The Philadelphion",
+      "icon": "🤝",
+      "blurb": "The square where the Mese forks, named for the porphyry statues of embracing emperors.",
+      "at": [
+        41.011,
+        28.96
+      ]
+    },
     "BAS": {
       "name": "The Basilica Cistern",
       "icon": "💧",
@@ -261,6 +306,33 @@
       "at": [
         41.0092,
         28.9806
+      ]
+    },
+    "AET": {
+      "name": "The Cistern of Aetius",
+      "icon": "💧",
+      "blurb": "An open-air reservoir built in 421, filled from the aqueduct to hold the city's water.",
+      "at": [
+        41.028,
+        28.944
+      ]
+    },
+    "ASP": {
+      "name": "The Cistern of Aspar",
+      "icon": "💧",
+      "blurb": "A huge open reservoir named for the Gothic general Aspar, built in 459.",
+      "at": [
+        41.027,
+        28.952
+      ]
+    },
+    "POL": {
+      "name": "St Polyeuktos",
+      "icon": "⛪",
+      "blurb": "Anicia Juliana's dazzling church, finished about 527 and the largest in the city until Hagia Sophia.",
+      "at": [
+        41.016,
+        28.953
       ]
     },
     "HRN": {
@@ -308,6 +380,15 @@
         28.973
       ]
     },
+    "SYK": {
+      "name": "Sykai across the Horn",
+      "icon": "🏘️",
+      "blurb": "The suburb across the Golden Horn, which Justinian gave a new theatre and walls and renamed Justinianopolis.",
+      "at": [
+        41.025,
+        28.974
+      ]
+    },
     "GLD": {
       "name": "The Golden Gate",
       "icon": "🚪",
@@ -344,6 +425,24 @@
         28.939
       ]
     },
+    "MOK": {
+      "name": "The Cistern of Mocius",
+      "icon": "💧",
+      "blurb": "The largest open reservoir in the city, inside the Constantinian walls near the church of St Mocius.",
+      "at": [
+        41.006,
+        28.931
+      ]
+    },
+    "PEG": {
+      "name": "The spring at Pege",
+      "icon": "⛲",
+      "blurb": "A holy spring outside the land walls, with a church built by Justinian, where people came to be healed.",
+      "at": [
+        41.004,
+        28.916
+      ]
+    },
     "BOS": {
       "name": "Up the Bosphorus",
       "icon": "🌊",
@@ -353,15 +452,6 @@
         29.055
       ]
     },
-    "CHL": {
-      "name": "Chalcedon",
-      "icon": "🏘️",
-      "blurb": "The town across the water in Asia, where the great church council met in 451.",
-      "at": [
-        40.99,
-        29.025
-      ]
-    },
     "PRI": {
       "name": "The Princes' Islands",
       "icon": "🏝️",
@@ -369,15 +459,6 @@
       "at": [
         40.858,
         29.12
-      ]
-    },
-    "HEB": {
-      "name": "The Hebdomon parade ground",
-      "icon": "🎖️",
-      "blurb": "The army's parade ground and palace at the seventh milestone, where emperors were often acclaimed.",
-      "at": [
-        40.978,
-        28.872
       ]
     },
     "NIC": {
@@ -414,6 +495,78 @@
       "at": [
         40.6,
         29.5
+      ]
+    },
+    "PYT": {
+      "name": "The hot springs of Pythia",
+      "icon": "♨️",
+      "blurb": "The healing baths across the Sea of Marmara, where Empress Theodora went with a retinue of 4,000 in 529.",
+      "at": [
+        40.611,
+        29.173
+      ]
+    },
+    "LWT": {
+      "name": "The Long Walls of Thrace",
+      "icon": "🧱",
+      "blurb": "The Anastasian Wall, running 56 kilometres from the Black Sea to the Marmara to shield the city's farmland.",
+      "at": [
+        41.25,
+        28.3
+      ]
+    },
+    "RHE": {
+      "name": "The bridge at Rhegion",
+      "icon": "🌉",
+      "blurb": "The lagoon town west of the city, where Justinian rebuilt the long bridge on the road to Thrace.",
+      "at": [
+        41,
+        28.77
+      ]
+    },
+    "JUL": {
+      "name": "The Harbour of Julian",
+      "icon": "⚓",
+      "blurb": "A sheltered harbour on the Marmara shore below the Hippodrome, rebuilt and renamed for Sophia.",
+      "at": [
+        41.004,
+        28.969
+      ]
+    },
+    "THE": {
+      "name": "The Harbour of Theodosius",
+      "icon": "⚓",
+      "blurb": "The largest harbour on the Marmara shore, where the grain ships from Egypt unloaded.",
+      "at": [
+        41.002,
+        28.95
+      ]
+    },
+    "CHR": {
+      "name": "Chrysopolis",
+      "icon": "🏘️",
+      "blurb": "The town on the Asian shore across the Bosphorus, where the roads into Asia began.",
+      "at": [
+        41.025,
+        29.015
+      ]
+    },
+    "HEB": {
+      "name": "The Hebdomon parade ground",
+      "icon": "🎖️",
+      "blurb": "The army's parade ground and palace at the seventh milestone, where emperors were often acclaimed.",
+      "at": [
+        40.978,
+        28.872
+      ]
+    },
+    "CHL": {
+      "name": "Chalcedon",
+      "icon": "🏘️",
+      "blurb": "The town across the water in Asia, where the great church council met in 451.",
+      "at": [
+        40.99,
+        29.025
       ]
     },
     "$FRY": {

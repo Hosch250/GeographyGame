@@ -110,6 +110,15 @@
         77.6645
       ]
     },
+    "HMM": {
+      "name": "The royal baths",
+      "icon": "🛁",
+      "blurb": "The hammam of the palace, with its painted plaster vaults.",
+      "at": [
+        27.0935,
+        77.6635
+      ]
+    },
     "PCH": {
       "name": "Human pachisi in the courtyard",
       "icon": "🎲",
@@ -254,6 +263,15 @@
         77.6611
       ]
     },
+    "SCM": {
+      "name": "The stonecutters' mosque",
+      "icon": "🕌",
+      "blurb": "The little mosque the quarrymen built for Shaikh Salim Chishti before the city rose.",
+      "at": [
+        27.096,
+        77.659
+      ]
+    },
     "KRK": {
       "name": "The karkhanas",
       "icon": "🔨",
@@ -317,24 +335,6 @@
         78.0211
       ]
     },
-    "HRN": {
-      "name": "The Hiran Minar hunt",
-      "icon": "🦌",
-      "blurb": "A tower studded with stone elephant tusks, perhaps over the grave of Akbar's favourite elephant.",
-      "at": [
-        27.0985,
-        77.666
-      ]
-    },
-    "LAK": {
-      "name": "The great lake",
-      "icon": "🌊",
-      "blurb": "The artificial lake that supplied the city. It burst its dam in 1582.",
-      "at": [
-        27.105,
-        77.67
-      ]
-    },
     "BHR": {
       "name": "Bharatpur marshes",
       "icon": "🦢",
@@ -378,6 +378,69 @@
       "at": [
         27.025,
         77.59
+      ]
+    },
+    "HPL": {
+      "name": "The Hathi Pol",
+      "icon": "🐘",
+      "blurb": "The Elephant Gate, flanked by two stone elephants, leading down to the lake.",
+      "at": [
+        27.096,
+        77.663
+      ]
+    },
+    "AGT": {
+      "name": "The Agra gate",
+      "icon": "🚪",
+      "blurb": "The city gate on the road to Agra, 36 kilometres away.",
+      "at": [
+        27.088,
+        77.668
+      ]
+    },
+    "NBK": {
+      "name": "The Naubat Khana",
+      "icon": "🥁",
+      "blurb": "The drum house where musicians announced the emperor's arrival.",
+      "at": [
+        27.092,
+        77.665
+      ]
+    },
+    "DLG": {
+      "name": "The Delhi Gate of Agra Fort",
+      "icon": "🚪",
+      "blurb": "The grand ceremonial gate of Akbar's red fort at Agra, finished in 1568.",
+      "at": [
+        27.181,
+        78.021
+      ]
+    },
+    "VSG": {
+      "name": "The Vishram Ghat",
+      "icon": "🛕",
+      "blurb": "The main bathing steps on the Yamuna at Mathura, where Krishna was said to have rested.",
+      "at": [
+        27.506,
+        77.688
+      ]
+    },
+    "HRN": {
+      "name": "The Hiran Minar hunt",
+      "icon": "🦌",
+      "blurb": "A tower studded with stone elephant tusks, perhaps over the grave of Akbar's favourite elephant.",
+      "at": [
+        27.0985,
+        77.666
+      ]
+    },
+    "LAK": {
+      "name": "The great lake",
+      "icon": "🌊",
+      "blurb": "The artificial lake that supplied the city. It burst its dam in 1582.",
+      "at": [
+        27.105,
+        77.67
       ]
     },
     "$ELE": {

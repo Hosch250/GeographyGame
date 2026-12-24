@@ -101,6 +101,24 @@
         2.3515
       ]
     },
+    "HDU": {
+      "name": "The Hôtel-Dieu",
+      "icon": "🏥",
+      "blurb": "The city's ancient hospital beside Notre-Dame, crowded with several patients to a bed.",
+      "at": [
+        48.854,
+        2.348
+      ]
+    },
+    "PCH": {
+      "name": "The Pont au Change",
+      "icon": "🌉",
+      "blurb": "The bridge of the money changers between the Île de la Cité and the Place du Châtelet.",
+      "at": [
+        48.8565,
+        2.347
+      ]
+    },
     "BST": {
       "name": "The Bastille",
       "icon": "🏰",
@@ -207,6 +225,42 @@
       "at": [
         48.8566,
         2.3125
+      ]
+    },
+    "SSU": {
+      "name": "Saint-Sulpice",
+      "icon": "⛪",
+      "blurb": "The vast church of the Faubourg Saint-Germain, its towers still unfinished.",
+      "at": [
+        48.851,
+        2.335
+      ]
+    },
+    "SGP": {
+      "name": "Saint-Germain-des-Prés",
+      "icon": "⛪",
+      "blurb": "The great Benedictine abbey on the Left Bank, with its own prison and fair.",
+      "at": [
+        48.854,
+        2.334
+      ]
+    },
+    "MNA": {
+      "name": "The Hôtel des Monnaies",
+      "icon": "🪙",
+      "blurb": "The new royal mint on the quay, its long classical front facing the Louvre.",
+      "at": [
+        48.857,
+        2.339
+      ]
+    },
+    "FSG": {
+      "name": "The Faubourg Saint-Germain mansions",
+      "icon": "🏛️",
+      "blurb": "The quarter of noble town houses with gardens running down to the river.",
+      "at": [
+        48.856,
+        2.326
       ]
     },
     "TUI": {
@@ -378,6 +432,132 @@
       "at": [
         48.8427,
         2.4359
+      ]
+    },
+    "MRL": {
+      "name": "The château of Marly",
+      "icon": "⛲",
+      "blurb": "The king's retreat near Versailles, fed by a giant machine that pumped water up from the Seine.",
+      "at": [
+        48.87,
+        2.095
+      ]
+    },
+    "CHN": {
+      "name": "Chantilly",
+      "icon": "🐎",
+      "blurb": "The Prince of Condé's château with the great stables built for 240 horses.",
+      "at": [
+        49.194,
+        2.485
+      ]
+    },
+    "RMB": {
+      "name": "Rambouillet and the queen's dairy",
+      "icon": "🥛",
+      "blurb": "The royal hunting château, where Louis XVI built Marie Antoinette a dairy of marble.",
+      "at": [
+        48.644,
+        1.83
+      ]
+    },
+    "ERM": {
+      "name": "Rousseau's tomb at Ermenonville",
+      "icon": "🌳",
+      "blurb": "The landscape garden where Rousseau was buried on an island of poplars in 1778.",
+      "at": [
+        49.133,
+        2.695
+      ]
+    },
+    "JDR": {
+      "name": "The Jardin du Roi",
+      "icon": "🌿",
+      "blurb": "The royal botanical garden and cabinet of natural history run by the naturalist Buffon.",
+      "at": [
+        48.844,
+        2.359
+      ]
+    },
+    "OBS": {
+      "name": "The Observatory",
+      "icon": "🔭",
+      "blurb": "The royal observatory, where the Cassini family mapped France.",
+      "at": [
+        48.836,
+        2.337
+      ]
+    },
+    "VDG": {
+      "name": "The Val-de-Grâce",
+      "icon": "⛪",
+      "blurb": "The domed abbey church built by Anne of Austria to give thanks for the birth of Louis XIV.",
+      "at": [
+        48.84,
+        2.342
+      ]
+    },
+    "EML": {
+      "name": "The École Militaire",
+      "icon": "🎖️",
+      "blurb": "The officers' school on the Champ-de-Mars, where Napoleon Bonaparte had studied.",
+      "at": [
+        48.851,
+        2.304
+      ]
+    },
+    "MCU": {
+      "name": "The Parc Monceau",
+      "icon": "🌳",
+      "blurb": "The Duke of Orléans's garden of follies, with a pyramid, a windmill and a Dutch farm.",
+      "at": [
+        48.8797,
+        2.3088
+      ]
+    },
+    "PVI": {
+      "name": "The Place des Victoires",
+      "icon": "🏆",
+      "blurb": "The round square around a statue of Louis XIV crowned by Victory.",
+      "at": [
+        48.8656,
+        2.3412
+      ]
+    },
+    "SRC": {
+      "name": "Saint-Roch",
+      "icon": "⛪",
+      "blurb": "The church on the Rue Saint-Honoré, near the Tuileries.",
+      "at": [
+        48.865,
+        2.333
+      ]
+    },
+    "SLZ": {
+      "name": "The Saint-Lazare monastery",
+      "icon": "🌾",
+      "blurb": "The Lazarist house stuffed with grain, ransacked by the crowd on 13 July 1789.",
+      "at": [
+        48.877,
+        2.355
+      ]
+    },
+    "BVL": {
+      "name": "The Barrière de la Villette",
+      "icon": "🏛️",
+      "blurb": "One of Ledoux's new customs houses on the tax wall, which crowds set on fire in July 1789.",
+      "at": [
+        48.883,
+        2.37
+      ]
+    },
+    "TMP": {
+      "name": "The Temple",
+      "icon": "🏰",
+      "blurb": "The old fortress of the Knights Templar in the Marais, with its tall tower.",
+      "at": [
+        48.864,
+        2.36
       ]
     },
     "$FCR": {

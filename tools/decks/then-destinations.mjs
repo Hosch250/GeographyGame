@@ -45,13 +45,13 @@ function regionOf(id, seen = new Set()) {
 
 const folder = (d) => (d.kind === 'city' ? './' : d.kind === 'empire' ? './empires/' : './routes/');
 const summaryOf = (m) => m.meta?.summary;
-// a city counts once it plays like today's cities: mean + 1 SD of reshuffles from 4.4 to 5.7, their range
-const CITY = [4.4, 5.7];
+// a city counts once it plays near today's cities: a mean of 0.8 to 1.6 reshuffles before a win (past cities may run a little off)
+const CITY = [0.8, 1.6];
 const balanced = (m, d) => {
   const s = summaryOf(m);
   if (!s || s === 'not balanced yet') return false;
   if (d.kind !== 'city') return true;
-  const x = Number(s.match(/before a win is ([\d.]+)/)?.[1]);
+  const x = Number(s.match(/\(mean ([\d.]+)/)?.[1]);
   return x >= CITY[0] && x <= CITY[1];
 };
 

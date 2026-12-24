@@ -110,6 +110,51 @@
         31.263
       ]
     },
+    "BNS": {
+      "name": "Bab al-Nasr",
+      "icon": "🚪",
+      "blurb": "The Gate of Victory in the Fatimid north wall, where pilgrim caravans set out for Mecca.",
+      "at": [
+        30.055,
+        31.264
+      ]
+    },
+    "AQM": {
+      "name": "The Aqmar mosque",
+      "icon": "🕌",
+      "blurb": "The small Fatimid mosque with a carved stone front, on the main street.",
+      "at": [
+        30.053,
+        31.262
+      ]
+    },
+    "BBM": {
+      "name": "The mosque of Baybars",
+      "icon": "🕌",
+      "blurb": "The great mosque Sultan Baybars built outside the north walls in 1269.",
+      "at": [
+        30.063,
+        31.264
+      ]
+    },
+    "QBT": {
+      "name": "Qasr Bashtak",
+      "icon": "🏰",
+      "blurb": "The amir Bashtak's new palace on Bayn al-Qasrayn, finished in 1339, its upper windows screened with wooden lattice.",
+      "at": [
+        30.051,
+        31.261
+      ]
+    },
+    "SAY": {
+      "name": "The tomb of al-Salih Ayyub",
+      "icon": "🕌",
+      "blurb": "The domed tomb of the last Ayyubid sultan, beside his madrasa.",
+      "at": [
+        30.05,
+        31.261
+      ]
+    },
     "AZH": {
       "name": "Al-Azhar",
       "icon": "🕌",
@@ -326,24 +371,6 @@
         31.2165
       ]
     },
-    "MTR": {
-      "name": "Matariya's balsam garden",
-      "icon": "🌿",
-      "blurb": "The garden of balsam where the Holy Family is said to have rested.",
-      "at": [
-        30.126,
-        31.31
-      ]
-    },
-    "HLP": {
-      "name": "Heliopolis obelisk",
-      "icon": "🗼",
-      "blurb": "The last standing obelisk of ancient On.",
-      "at": [
-        30.1294,
-        31.3075
-      ]
-    },
     "ALX": {
       "name": "Alexandria",
       "icon": "⚓",
@@ -369,6 +396,51 @@
       "at": [
         30.32,
         30.35
+      ]
+    },
+    "MRD": {
+      "name": "The mosque of al-Maridani",
+      "icon": "🕌",
+      "blurb": "The mosque of the sultan's cupbearer, finished in 1340, with a minaret by the royal architect.",
+      "at": [
+        30.041,
+        31.259
+      ]
+    },
+    "BFL": {
+      "name": "The Birkat al-Fil",
+      "icon": "🌊",
+      "blurb": "The Elephant Pond, ringed by the mansions of Mamluk amirs, which filled with the Nile flood each year.",
+      "at": [
+        30.036,
+        31.247
+      ]
+    },
+    "KHL": {
+      "name": "The Khalij canal",
+      "icon": "🛶",
+      "blurb": "The canal running through the city from the Nile, opened each year when the flood came.",
+      "at": [
+        30.045,
+        31.255
+      ]
+    },
+    "MTR": {
+      "name": "Matariya's balsam garden",
+      "icon": "🌿",
+      "blurb": "The garden of balsam where the Holy Family is said to have rested.",
+      "at": [
+        30.126,
+        31.31
+      ]
+    },
+    "HLP": {
+      "name": "Heliopolis obelisk",
+      "icon": "🗼",
+      "blurb": "The last standing obelisk of ancient On.",
+      "at": [
+        30.1294,
+        31.3075
       ]
     },
     "FLD": {

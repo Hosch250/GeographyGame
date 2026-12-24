@@ -236,6 +236,51 @@
         -98.8505
       ]
     },
+    "VNT": {
+      "name": "La Ventilla",
+      "icon": "🏘️",
+      "blurb": "A neighbourhood of compounds south of the Ciudadela, with a plaza of painted glyphs.",
+      "at": [
+        19.683,
+        -98.85
+      ]
+    },
+    "XLL": {
+      "name": "The Xalla palace",
+      "icon": "🏛️",
+      "blurb": "A great walled palace complex between the Pyramids of the Sun and Moon.",
+      "at": [
+        19.699,
+        -98.844
+      ]
+    },
+    "YYH": {
+      "name": "Yayahuala",
+      "icon": "🏘️",
+      "blurb": "A large apartment compound in the west of the city, with rooms around patios.",
+      "at": [
+        19.689,
+        -98.857
+      ]
+    },
+    "OZT": {
+      "name": "Oztoyahualco",
+      "icon": "🏘️",
+      "blurb": "One of the oldest neighbourhoods, in the northwest of the city.",
+      "at": [
+        19.701,
+        -98.858
+      ]
+    },
+    "TPC": {
+      "name": "Teopancazco",
+      "icon": "🏠",
+      "blurb": "A compound on the city's south-east side, home to people from the Gulf coast.",
+      "at": [
+        19.6835,
+        -98.836
+      ]
+    },
     "OBS": {
       "name": "Obsidian workshops",
       "icon": "🔪",
@@ -290,6 +335,15 @@
         -98.8342
       ]
     },
+    "TLJ": {
+      "name": "The Tlajinga barrio",
+      "icon": "🏺",
+      "blurb": "The potters' district at the city's southern edge, beside the fields.",
+      "at": [
+        19.675,
+        -98.847
+      ]
+    },
     "PCH": {
       "name": "The Pachuca obsidian mines",
       "icon": "⛏️",
@@ -306,15 +360,6 @@
       "at": [
         19.5,
         -99
-      ]
-    },
-    "CRL": {
-      "name": "Cerro Colorado",
-      "icon": "⛰️",
-      "blurb": "A hill west of the city.",
-      "at": [
-        19.66,
-        -98.9
       ]
     },
     "TLX": {
@@ -344,6 +389,15 @@
         -98.76
       ]
     },
+    "AZC": {
+      "name": "Azcapotzalco",
+      "icon": "🏘️",
+      "blurb": "A town by the lake.",
+      "at": [
+        19.485,
+        -99.185
+      ]
+    },
     "CRP": {
       "name": "The farmlands",
       "icon": "🌽",
@@ -353,13 +407,13 @@
         -98.87
       ]
     },
-    "AZC": {
-      "name": "Azcapotzalco",
-      "icon": "🏘️",
-      "blurb": "A town by the lake.",
+    "CRL": {
+      "name": "Cerro Colorado",
+      "icon": "⛰️",
+      "blurb": "A hill west of the city.",
       "at": [
-        19.485,
-        -99.185
+        19.66,
+        -98.9
       ]
     },
     "$CNO": {

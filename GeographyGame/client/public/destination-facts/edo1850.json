@@ -56,6 +56,15 @@
         139.754
       ]
     },
+    "HIE": {
+      "name": "The Sannō shrine",
+      "icon": "⛩️",
+      "blurb": "The guardian shrine of Edo Castle, whose Sannō festival parade entered the castle grounds.",
+      "at": [
+        35.6747,
+        139.7397
+      ]
+    },
     "NHB": {
       "name": "The Nihonbashi bridge",
       "icon": "🌉",
@@ -263,6 +272,15 @@
         139.768
       ]
     },
+    "YST": {
+      "name": "Yushima Tenjin",
+      "icon": "⛩️",
+      "blurb": "The shrine to the god of learning, crowded with plum blossom and students praying for luck in exams.",
+      "at": [
+        35.7076,
+        139.768
+      ]
+    },
     "ZJJ": {
       "name": "Zōjō-ji",
       "icon": "🛕",
@@ -317,33 +335,6 @@
         139.75
       ]
     },
-    "SHG": {
-      "name": "Shinagawa",
-      "icon": "🏘️",
-      "blurb": "The first post station on the Tōkaidō, by the bay.",
-      "at": [
-        35.62,
-        139.74
-      ]
-    },
-    "MGR": {
-      "name": "Meguro Fudō",
-      "icon": "🛕",
-      "blurb": "A popular temple outing, with famous grilled sweet fish nearby.",
-      "at": [
-        35.628,
-        139.708
-      ]
-    },
-    "OJI": {
-      "name": "Ōji's maple valley",
-      "icon": "🍁",
-      "blurb": "A valley famous for autumn maples, and for foxes at New Year in Hiroshige's print.",
-      "at": [
-        35.753,
-        139.736
-      ]
-    },
     "KMK": {
       "name": "Kamakura",
       "icon": "🗿",
@@ -387,6 +378,150 @@
       "at": [
         35.786,
         140.318
+      ]
+    },
+    "OYM": {
+      "name": "The Ōyama pilgrimage",
+      "icon": "⛰️",
+      "blurb": "The mountain shrine west of Edo that townsmen climbed each summer in groups, carrying wooden swords.",
+      "at": [
+        35.44,
+        139.231
+      ]
+    },
+    "HKN": {
+      "name": "The Hakone checkpoint",
+      "icon": "🚧",
+      "blurb": "The barrier on the Tōkaidō by Lake Ashi, where travellers' papers were checked.",
+      "at": [
+        35.191,
+        139.025
+      ]
+    },
+    "KWG": {
+      "name": "Kawagoe",
+      "icon": "🏯",
+      "blurb": "The castle town northwest of Edo, called 'little Edo', supplying the city by river boats.",
+      "at": [
+        35.925,
+        139.486
+      ]
+    },
+    "KKR": {
+      "name": "Koishikawa Kōrakuen",
+      "icon": "🌳",
+      "blurb": "The Mito lords' landscape garden, with its stroll paths and full moon bridge.",
+      "at": [
+        35.7058,
+        139.7497
+      ]
+    },
+    "RKG": {
+      "name": "The Rikugien garden",
+      "icon": "🌳",
+      "blurb": "A strolling garden built to show 88 scenes from famous poems.",
+      "at": [
+        35.733,
+        139.746
+      ]
+    },
+    "ITB": {
+      "name": "Itabashi post town",
+      "icon": "🏮",
+      "blurb": "The first post town on the Nakasendō road to Kyoto through the mountains.",
+      "at": [
+        35.751,
+        139.709
+      ]
+    },
+    "SNJ": {
+      "name": "Senju post town",
+      "icon": "🏮",
+      "blurb": "The first post town on the road north to Nikkō, by the great Senju bridge.",
+      "at": [
+        35.749,
+        139.805
+      ]
+    },
+    "MKJ": {
+      "name": "The Mukōjima flower garden",
+      "icon": "🌸",
+      "blurb": "A garden of flowers and poems on the far bank of the Sumida, opened in 1804.",
+      "at": [
+        35.721,
+        139.817
+      ]
+    },
+    "NSJ": {
+      "name": "Naitō-Shinjuku",
+      "icon": "🏮",
+      "blurb": "The post town at the start of the Kōshū road west, with inns and teahouses.",
+      "at": [
+        35.688,
+        139.709
+      ]
+    },
+    "HMG": {
+      "name": "The Hama palace",
+      "icon": "🌊",
+      "blurb": "The shogun's seaside garden with a tidal pond and a duck-hunting ground.",
+      "at": [
+        35.66,
+        139.763
+      ]
+    },
+    "TKH": {
+      "name": "Tsukiji Hongan-ji",
+      "icon": "🛕",
+      "blurb": "The great temple on land reclaimed from the bay after the 1657 fire.",
+      "at": [
+        35.666,
+        139.772
+      ]
+    },
+    "KBA": {
+      "name": "The Kiba lumberyards",
+      "icon": "🪵",
+      "blurb": "The timber ponds of Fukagawa, where logs floated in the canals.",
+      "at": [
+        35.672,
+        139.807
+      ]
+    },
+    "TRG": {
+      "name": "Tsurugaoka Hachiman-gū",
+      "icon": "⛩️",
+      "blurb": "The great shrine of the Minamoto warriors at Kamakura.",
+      "at": [
+        35.326,
+        139.556
+      ]
+    },
+    "SHG": {
+      "name": "Shinagawa",
+      "icon": "🏘️",
+      "blurb": "The first post station on the Tōkaidō, by the bay.",
+      "at": [
+        35.62,
+        139.74
+      ]
+    },
+    "MGR": {
+      "name": "Meguro Fudō",
+      "icon": "🛕",
+      "blurb": "A popular temple outing, with famous grilled sweet fish nearby.",
+      "at": [
+        35.628,
+        139.708
+      ]
+    },
+    "OJI": {
+      "name": "Ōji's maple valley",
+      "icon": "🍁",
+      "blurb": "A valley famous for autumn maples, and for foxes at New Year in Hiroshige's print.",
+      "at": [
+        35.753,
+        139.736
       ]
     },
     "$KAG": {

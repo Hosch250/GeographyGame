@@ -101,6 +101,24 @@
         28.9745
       ]
     },
+    "SKM": {
+      "name": "The Sokollu Mehmed Pasha mosque",
+      "icon": "🕌",
+      "blurb": "Sinan's small hillside mosque, glowing with İznik tiles.",
+      "at": [
+        41.004,
+        28.972
+      ]
+    },
+    "KAS": {
+      "name": "The Little Hagia Sophia",
+      "icon": "🕌",
+      "blurb": "The old church of Sergius and Bacchus, now a mosque by the sea walls.",
+      "at": [
+        41.003,
+        28.974
+      ]
+    },
     "GBZ": {
       "name": "The Grand Bazaar",
       "icon": "🧺",
@@ -153,6 +171,15 @@
       "at": [
         41.0108,
         28.9678
+      ]
+    },
+    "YNC": {
+      "name": "The Yeni Cami",
+      "icon": "🕌",
+      "blurb": "The New Mosque by the Golden Horn, finished in 1665 by the Valide Sultan Turhan.",
+      "at": [
+        41.017,
+        28.971
       ]
     },
     "SLM": {
@@ -308,22 +335,13 @@
         28.96
       ]
     },
-    "USK": {
-      "name": "Üsküdar",
+    "KAP": {
+      "name": "The Kılıç Ali Pasha mosque",
       "icon": "🕌",
-      "blurb": "The Asian shore, starting point of the caravans and the army's march east.",
+      "blurb": "The admiral's mosque at Tophane, built by Sinan in 1580.",
       "at": [
-        41.026,
-        29.015
-      ]
-    },
-    "EYP": {
-      "name": "Eyüp",
-      "icon": "🕌",
-      "blurb": "The shrine of the Prophet's companion Ayyub, where new sultans were girded with a sword.",
-      "at": [
-        41.048,
-        28.934
+        41.027,
+        28.982
       ]
     },
     "RUM": {
@@ -371,6 +389,33 @@
         26.556
       ]
     },
+    "KRY": {
+      "name": "The Kariye mosque",
+      "icon": "🕌",
+      "blurb": "The old Chora church by the land walls, its mosaics plastered over.",
+      "at": [
+        41.031,
+        28.939
+      ]
+    },
+    "EDK": {
+      "name": "The Edirne gate",
+      "icon": "🚪",
+      "blurb": "The gate on the road to Edirne, where the army marched out to the west.",
+      "at": [
+        41.03,
+        28.935
+      ]
+    },
+    "VAL": {
+      "name": "The Aqueduct of Valens",
+      "icon": "🌉",
+      "blurb": "The Roman aqueduct still carrying water across the valley between the hills.",
+      "at": [
+        41.016,
+        28.956
+      ]
+    },
     "YDK": {
       "name": "Yedikule",
       "icon": "🏰",
@@ -378,6 +423,24 @@
       "at": [
         40.9935,
         28.9225
+      ]
+    },
+    "EYP": {
+      "name": "Eyüp",
+      "icon": "🕌",
+      "blurb": "The shrine of the Prophet's companion Ayyub, where new sultans were girded with a sword.",
+      "at": [
+        41.048,
+        28.934
+      ]
+    },
+    "USK": {
+      "name": "Üsküdar",
+      "icon": "🕌",
+      "blurb": "The Asian shore, starting point of the caravans and the army's march east.",
+      "at": [
+        41.026,
+        29.015
       ]
     },
     "$CQE": {

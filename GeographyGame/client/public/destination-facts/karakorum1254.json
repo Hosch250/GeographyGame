@@ -245,6 +245,15 @@
         102.835
       ]
     },
+    "SRG": {
+      "name": "The monk Sergius's chapel",
+      "icon": "✝️",
+      "blurb": "The little chapel of an Armenian monk at the khan's court, where William of Rubruck lodged in 1254.",
+      "at": [
+        47.201,
+        102.823
+      ]
+    },
     "ORK": {
       "name": "The Orkhon river",
       "icon": "🏞️",
@@ -353,15 +362,6 @@
         102.5
       ]
     },
-    "NAD": {
-      "name": "A summer naadam",
-      "icon": "🎉",
-      "blurb": "Summer gatherings with wrestling, racing and archery.",
-      "at": [
-        47.17,
-        102.8
-      ]
-    },
     "SPC": {
       "name": "Möngke's spring camp",
       "icon": "⛺",
@@ -369,6 +369,15 @@
       "at": [
         47.35,
         103
+      ]
+    },
+    "NAD": {
+      "name": "A summer naadam",
+      "icon": "🎉",
+      "blurb": "Summer gatherings with wrestling, racing and archery.",
+      "at": [
+        47.17,
+        102.8
       ]
     },
     "$HRS": {

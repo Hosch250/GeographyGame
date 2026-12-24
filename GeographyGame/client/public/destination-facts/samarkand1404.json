@@ -146,6 +146,15 @@
         66.978
       ]
     },
+    "RGS": {
+      "name": "The Registan square",
+      "icon": "🏜️",
+      "blurb": "The sandy square at the heart of the city, where proclamations were read and crowds gathered.",
+      "at": [
+        39.6547,
+        66.9758
+      ]
+    },
     "SHZ": {
       "name": "The Shah-i-Zinda tombs",
       "icon": "🕌",
@@ -189,6 +198,33 @@
       "at": [
         39.67,
         66.99
+      ]
+    },
+    "RUH": {
+      "name": "The Ruhabad mausoleum",
+      "icon": "🕌",
+      "blurb": "The tomb Timur built in 1380 for the Sufi sheikh Burhaneddin Sagardzhi.",
+      "at": [
+        39.651,
+        66.97
+      ]
+    },
+    "KAD": {
+      "name": "The Khoja Abdi Darun shrine",
+      "icon": "🕌",
+      "blurb": "The shrine of a 9th-century judge, with a pool under ancient plane trees.",
+      "at": [
+        39.648,
+        66.985
+      ]
+    },
+    "KDN": {
+      "name": "The tomb of Daniel",
+      "icon": "🕌",
+      "blurb": "The long tomb by the Siyob stream where Timur was said to have brought relics of the prophet Daniel.",
+      "at": [
+        39.675,
+        66.993
       ]
     },
     "DLK": {
@@ -243,6 +279,33 @@
       "at": [
         39.645,
         66.96
+      ]
+    },
+    "BCH": {
+      "name": "The Bagh-i Chinar",
+      "icon": "🌳",
+      "blurb": "Timur's Plane Tree garden west of the city, where Clavijo was received in 1404.",
+      "at": [
+        39.67,
+        66.93
+      ]
+    },
+    "BSM": {
+      "name": "The Bagh-i Shimal",
+      "icon": "🌳",
+      "blurb": "Timur's Northern garden, one of the ring of royal gardens around Samarkand.",
+      "at": [
+        39.685,
+        66.965
+      ]
+    },
+    "BDW": {
+      "name": "The Bagh-i Dawlatabad",
+      "icon": "🌳",
+      "blurb": "The garden of the Abode of Fortune south of the city, with its palace and pools.",
+      "at": [
+        39.63,
+        66.98
       ]
     },
     "KNG": {
@@ -353,13 +416,22 @@
         67.609
       ]
     },
-    "CHP": {
-      "name": "Chupan-Ata hill",
-      "icon": "⛰️",
-      "blurb": "A hill shrine north of the city.",
+    "DSA": {
+      "name": "The Dorus Saodat at Shahrisabz",
+      "icon": "🕌",
+      "blurb": "The family tomb Timur built in his hometown, where his eldest son Jahangir lies.",
       "at": [
-        39.68,
-        67
+        39.053,
+        66.834
+      ]
+    },
+    "KAL": {
+      "name": "The Kalyan minaret",
+      "icon": "🗼",
+      "blurb": "Bukhara's great minaret, so fine that Genghis Khan was said to have spared it.",
+      "at": [
+        39.7757,
+        64.4153
       ]
     },
     "DRG": {
@@ -369,6 +441,24 @@
       "at": [
         39.6,
         66.98
+      ]
+    },
+    "CHP": {
+      "name": "Chupan-Ata hill",
+      "icon": "⛰️",
+      "blurb": "A hill shrine north of the city.",
+      "at": [
+        39.68,
+        67
+      ]
+    },
+    "TKP": {
+      "name": "The Takhtakaracha pass",
+      "icon": "⛰️",
+      "blurb": "The mountain pass on the road south from Samarkand to Shahrisabz, Timur's hometown.",
+      "at": [
+        39.3,
+        66.92
       ]
     },
     "$HRS": {

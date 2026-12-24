@@ -7,55 +7,60 @@ import { makeDeck } from './lib.mjs';
 export const meta = {
   className: 'NewAmsterdam1660Deck',
   title: 'New Amsterdam',
-  tripDays: 8,
+  tripDays: 6,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.24, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 3.6 (mean 1.53, 1.4% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1660,
 };
 
 export const areas = {
   fort: [
-    ['FRT', 'Fort Amsterdam', 0.5, 3], ['CHR', 'St Nicholas church in the fort', 0.5, 3], ['GOV', 'Stuyvesant\'s house', 0.5, 3],
-    ['WML', 'The windmill', 0.5, 3], ['BWL', 'The Bowling Green parade ground', 0.5, 2, 'am'],
+    ['FRT', 'Fort Amsterdam', 0.5, 1], ['CHR', 'St Nicholas church in the fort', 0.5, 1], ['GOV', 'Stuyvesant\'s house', 0.5, 2],
+    ['WML', 'The windmill', 0.5, 2], ['BWL', 'The Bowling Green parade ground', 0.5, 1, 'am'],
   ],
   canal: [
-    ['HGR', 'The Heeren Gracht', 0.5, 3], ['STH', 'The Stadt Huys', 0.5, 3], ['TAV', 'A tavern', 0.5, 2, 'pm'],
-    ['BRW', 'A brewery', 0.5, 3], ['WHS', 'Warehouses on the strand', 0.5, 3], ['BRG', 'The canal bridge', 0.5, 3],
+    ['HGR', 'The Heeren Gracht', 0.5, 2], ['STH', 'The Stadt Huys', 0.5, 2], ['TAV', 'A tavern', 0.5, 1, 'pm'],
+    ['BRW', 'A brewery', 0.5, 1], ['WHS', 'Warehouses on the strand', 0.5, 2], ['BRG', 'The canal bridge', 0.5, 2],
   ],
   strand: [
-    ['STR', 'The East River strand', 0.5, 3], ['WHF', 'The wharf', 0.5, 3], ['FUR', 'Beaver pelts for Amsterdam', 0.5, 3],
-    ['WMP', 'Wampum as money', 0.5, 2], ['MKT', 'The market', 0.5, 3, 'am'], ['SHP', 'A ship from Holland', 0.5, 1],
+    ['STR', 'The East River strand', 0.5, 2], ['WHF', 'The wharf', 0.5, 2], ['FUR', 'Beaver pelts for Amsterdam', 0.5, 2],
+    ['WMP', 'Wampum as money', 0.5, 2], ['MKT', 'The market', 0.5, 1, 'am'], ['SHP', 'A ship from Holland', 0.5, 2],
   ],
   wall: [
-    ['WAL', 'The wall', 0.5, 3], ['LGT', 'The land gate', 0.5, 3], ['WTG', 'The water gate', 0.5, 3],
-    ['BRD', 'The Breede Wegh', 0.5, 3], ['GRD', 'The rattle watch', 0.5, 2, 'pm'],
+    ['WAL', 'The wall', 0.5, 1], ['LGT', 'The land gate', 0.5, 1], ['WTG', 'The water gate', 0.5, 2],
+    ['BRD', 'The Breede Wegh', 0.5, 2], ['GRD', 'The rattle watch', 0.5, 1, 'pm'],
   ],
   town: [
-    ['HSE', 'Step-gabled houses', 0.5, 3], ['GDN', 'Kitchen gardens', 0.5, 3], ['SCH', 'The Latin school', 0.5, 3],
-    ['SYN', 'The Jewish community', 0.5, 3], ['MSC', 'Music in the tavern', 0.5, 3, 'pm'], ['KLV', 'Kolf on the ice', 0.5, 3],
+    ['HSE', 'Step-gabled houses', 0.5, 2], ['GDN', 'Kitchen gardens', 0.5, 2], ['SCH', 'The Latin school', 0.5, 2],
+    ['SYN', 'The Jewish community', 0.5, 2], ['MSC', 'Music in the tavern', 0.5, 1, 'pm'], ['KLV', 'Kolf on the ice', 0.5, 2],
   ],
   farms: [
-    ['BWR', 'Stuyvesant\'s bouwerij', 0.5, 2], ['CLC', 'The Collect Pond', 0.5, 2], ['FRS', 'Free Black farms', 0.5, 2],
-    ['ORC', 'Orchards', 0.5, 2], ['LNP', 'The Lenape trail', 0.5, 3],
+    ['BWR', 'Stuyvesant\'s bouwerij', 0.5, 2], ['CLC', 'The Collect Pond', 0.5, 2], ['FRS', 'Free Black farms', 0.5, 1],
+    ['ORC', 'Orchards', 0.5, 1], ['LNP', 'The Lenape trail', 0.5, 2],
   ],
   dayTrips: [
-    ['BRK', 'Breuckelen', 1, 2], ['HRL', 'Nieuw Haarlem', 1, 1], ['FLT', 'Vlissingen', 1, 2], ['STI', 'Staten Island', 1, 2],
-    ['BGN', 'Bergen across the river', 1, 2], ['NUT', 'Nutten Island', 1, 1], ['FTO', 'Fort Orange up the river', 1, 1],
-    ['LIS', 'Long Island oyster beds', 1, 3],
+    ['HRL', 'Nieuw Haarlem', 1, 2], ['FLT', 'Vlissingen', 1, 2], ['STI', 'Staten Island', 1, 2],
+    ['BGN', 'Bergen across the river', 1, 2], ['FTO', 'Fort Orange up the river', 1, 2],
+    ['LIS', 'Long Island oyster beds', 1, 2],
   ],
+  brk: [['BRK', 'Breuckelen', 0.5, 1]],
+  nut: [['NUT', 'Nutten Island', 0.5, 1]],
   transport: [
-    ['$FRY', 'The Breuckelen ferry', 0.5, 2], ['$SLP', 'A Hudson sloop', 0.5, 2], ['$CNO', 'A Lenape canoe', 0.5, 3],
+    ['$FRY', 'The Breuckelen ferry', 0.5, 1], ['$SLP', 'A Hudson sloop', 0.5, 1], ['$CNO', 'A Lenape canoe', 0.5, 2],
   ],
 };
 
 export const links = [
-  ['fort', 'canal'], ['fort', 'strand'], ['canal', 'strand'], ['canal', 'town'], ['strand', 'wall'], ['town', 'wall'],
-  ['wall', 'farms'],
-  ['$FRY', 'strand'], ['$FRY', 'BRK'], ['$FRY', 'LIS'], ['$SLP', 'FTO'], ['$SLP', 'STI'], ['$SLP', 'BGN'], ['$SLP', 'fort'],
-  ['$CNO', 'NUT'], ['$CNO', 'HRL'], ['$CNO', 'FLT'], ['$CNO', 'farms'], ['$CNO', 'strand'],
-  // the Lenape trail runs up the island to Nieuw Haarlem
-  ['LNP', 'HRL'],
+  ['GOV', 'BRG'], ['BWL', 'TAV'], ['GOV', 'FUR'], ['CHR', 'MKT'], ['WHS', 'FUR'], ['STH', 'MKT'], ['TAV', 'MSC'],
+  ['HGR', 'SYN'], ['STR', 'GRD'], ['MKT', 'WTG'], ['SYN', 'GRD'], ['GDN', 'BRD'], ['WAL', 'LNP'], ['WTG', 'CLC'],
+  ['$FRY', 'SHP'], ['$FRY', 'BRK'], ['$FRY', 'LIS'], ['$SLP', 'FTO'], ['$SLP', 'STI'], ['$SLP', 'BGN'], ['$SLP', 'WML'],
+  ['$CNO', 'NUT'], ['$CNO', 'HRL'], ['$CNO', 'FLT'], ['$CNO', 'LNP'], ['$CNO', 'SHP'], ['LNP', 'HRL'],
+  // retune: transport lines and new links
+  ['TAV', 'SCH'], ['TAV', 'HSE'], ['HGR', 'MSC'], ['WHS', 'WMP'], ['STH', 'FUR'], ['BRG', 'FUR'], ['GRD', 'MSC'],
+  ['TAV', 'GRD'], ['WHS', 'MKT'], ['WHS', 'WHF'], ['GRD', 'SCH'], ['BRW', 'MSC'],
+  // retune: transport lines and new links
+  ['BRK', 'SHP'], ['FLT', 'BWR'], ['STI', 'SHP'], ['BGN', 'WML'], ['NUT', 'GOV'], ['FTO', 'SHP'], ['LIS', 'SHP'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

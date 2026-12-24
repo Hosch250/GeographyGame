@@ -101,6 +101,24 @@
         114.344
       ]
     },
+    "KFF": {
+      "name": "The Kaifeng prefecture court",
+      "icon": "⚖️",
+      "blurb": "The city's court, where the upright judge Bao Zheng had once given justice.",
+      "at": [
+        34.793,
+        114.347
+      ]
+    },
+    "SSC": {
+      "name": "Su Song's clock tower",
+      "icon": "🕰️",
+      "blurb": "The water-driven astronomical clock tower built for the emperor in 1092.",
+      "at": [
+        34.8,
+        114.35
+      ]
+    },
     "HRB": {
       "name": "The Rainbow bridge",
       "icon": "🌉",
@@ -308,15 +326,6 @@
         114.349
       ]
     },
-    "JML": {
-      "name": "Jinming Pool regatta",
-      "icon": "🚣",
-      "blurb": "The Jinming Pool west of the city, where the emperor watched dragon boat races each spring.",
-      "at": [
-        34.795,
-        114.305
-      ]
-    },
     "YLR": {
       "name": "The Yellow River dikes",
       "icon": "🌊",
@@ -369,6 +378,78 @@
       "at": [
         34.415,
         115.656
+      ]
+    },
+    "SYA": {
+      "name": "Mount Song",
+      "icon": "⛰️",
+      "blurb": "The central sacred peak, with the Songyang Academy and the Zhongyue temple.",
+      "at": [
+        34.488,
+        113.03
+      ]
+    },
+    "JUN": {
+      "name": "The Jun ware kilns",
+      "icon": "🏺",
+      "blurb": "The kilns in Yuzhou that fired glazes in deep blues and purples for the court.",
+      "at": [
+        34.16,
+        113.48
+      ]
+    },
+    "QLY": {
+      "name": "The Qionglin park",
+      "icon": "🌸",
+      "blurb": "The imperial park facing the Jinming Pool, where the new jinshi graduates were feasted.",
+      "at": [
+        34.79,
+        114.29
+      ]
+    },
+    "XZM": {
+      "name": "The Xinzheng gate",
+      "icon": "🚪",
+      "blurb": "The west gate of the outer city, on the road to the Jinming Pool and Luoyang.",
+      "at": [
+        34.793,
+        114.31
+      ]
+    },
+    "FQM": {
+      "name": "The Fengqiu gate",
+      "icon": "🚪",
+      "blurb": "The north gate of the outer city, on the road to the Yellow River crossing.",
+      "at": [
+        34.825,
+        114.345
+      ]
+    },
+    "NXM": {
+      "name": "The Nanxun gate",
+      "icon": "🚪",
+      "blurb": "The south gate of the outer city, where the Cai river canal came in.",
+      "at": [
+        34.77,
+        114.35
+      ]
+    },
+    "XSM": {
+      "name": "The Xinsong gate",
+      "icon": "🚪",
+      "blurb": "The east gate on the road to Shangqiu, where the Bian river barges left for the south.",
+      "at": [
+        34.795,
+        114.38
+      ]
+    },
+    "JML": {
+      "name": "Jinming Pool regatta",
+      "icon": "🚣",
+      "blurb": "The Jinming Pool west of the city, where the emperor watched dragon boat races each spring.",
+      "at": [
+        34.795,
+        114.305
       ]
     },
     "QML": {

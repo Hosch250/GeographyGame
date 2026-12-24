@@ -65,6 +65,51 @@
         12.4862
       ]
     },
+    "FAU": {
+      "name": "Forum of Augustus",
+      "icon": "⚔️",
+      "blurb": "Augustus's forum and the temple of Mars the Avenger, lined with statues of Rome's great men.",
+      "at": [
+        41.894,
+        12.487
+      ]
+    },
+    "PAX": {
+      "name": "The Temple of Peace",
+      "icon": "🕊️",
+      "blurb": "Vespasian's garden precinct, holding the spoils of Jerusalem and a great marble map of Rome.",
+      "at": [
+        41.8925,
+        12.4887
+      ]
+    },
+    "BJU": {
+      "name": "The Basilica Julia",
+      "icon": "⚖️",
+      "blurb": "The great law-court hall on the Forum, its steps scratched with gaming boards.",
+      "at": [
+        41.8918,
+        12.4846
+      ]
+    },
+    "FCA": {
+      "name": "Forum of Caesar",
+      "icon": "🏛️",
+      "blurb": "Julius Caesar's forum and the temple of Venus Genetrix, his family's divine ancestor.",
+      "at": [
+        41.8935,
+        12.485
+      ]
+    },
+    "SAT": {
+      "name": "The Temple of Saturn",
+      "icon": "💰",
+      "blurb": "One of Rome's oldest temples, holding the state treasury in its podium.",
+      "at": [
+        41.8924,
+        12.4844
+      ]
+    },
     "DOM": {
       "name": "The Domus Augustana",
       "icon": "👑",
@@ -155,6 +200,15 @@
         12.4945
       ]
     },
+    "CLA": {
+      "name": "The Temple of Claudius",
+      "icon": "🏛️",
+      "blurb": "The temple to the deified emperor Claudius on the Caelian hill, finished by Vespasian.",
+      "at": [
+        41.8869,
+        12.495
+      ]
+    },
     "PAN": {
       "name": "Building the new Pantheon",
       "icon": "🏗️",
@@ -209,6 +263,33 @@
         12.4731
       ]
     },
+    "ISI": {
+      "name": "The Temple of Isis",
+      "icon": "🐍",
+      "blurb": "The Egyptian goddess's sanctuary on the Campus Martius, with obelisks and sphinxes brought from Egypt.",
+      "at": [
+        41.8985,
+        12.4793
+      ]
+    },
+    "SAE": {
+      "name": "The Saepta Julia",
+      "icon": "🛍️",
+      "blurb": "The old voting hall, now a colonnade of luxury shops selling slaves, silverware and furniture.",
+      "at": [
+        41.8978,
+        12.48
+      ]
+    },
+    "ODD": {
+      "name": "Domitian's Odeon",
+      "icon": "🎵",
+      "blurb": "A roofed concert hall for music and poetry contests beside Domitian's stadium.",
+      "at": [
+        41.899,
+        12.472
+      ]
+    },
     "JUP": {
       "name": "Temple of Jupiter",
       "icon": "⚡",
@@ -252,6 +333,15 @@
       "at": [
         41.8888,
         12.4815
+      ]
+    },
+    "TIS": {
+      "name": "The Tiber Island",
+      "icon": "⚕️",
+      "blurb": "The boat-shaped island in the Tiber, with the healing temple of Aesculapius.",
+      "at": [
+        41.8907,
+        12.4778
       ]
     },
     "SUB": {
@@ -306,6 +396,15 @@
       "at": [
         41.8945,
         12.499
+      ]
+    },
+    "PMA": {
+      "name": "The Porta Maggiore arches",
+      "icon": "🌉",
+      "blurb": "Where the Aqua Claudia and Anio Novus aqueducts cross two roads on a great double arch.",
+      "at": [
+        41.8916,
+        12.5153
       ]
     },
     "OST": {
@@ -378,6 +477,105 @@
       "at": [
         42.023,
         12.402
+      ]
+    },
+    "TUS": {
+      "name": "Tusculum",
+      "icon": "🏡",
+      "blurb": "The hill town above the Alban Hills, full of villas of Roman senators, Cicero's once among them.",
+      "at": [
+        41.798,
+        12.71
+      ]
+    },
+    "ANT": {
+      "name": "Antium",
+      "icon": "🌊",
+      "blurb": "The seaside town where Nero was born and built his villa above the shore.",
+      "at": [
+        41.447,
+        12.619
+      ]
+    },
+    "LAU": {
+      "name": "The Laurentine shore",
+      "icon": "🏖️",
+      "blurb": "The coast south of Ostia, where Pliny the Younger kept a seaside villa he described in his letters.",
+      "at": [
+        41.67,
+        12.39
+      ]
+    },
+    "HOR": {
+      "name": "Horace's Sabine farm",
+      "icon": "🍇",
+      "blurb": "The poet's country estate up the Anio valley beyond Tibur, a gift from his patron Maecenas.",
+      "at": [
+        42.079,
+        12.892
+      ]
+    },
+    "JAN": {
+      "name": "The Janiculum",
+      "icon": "⛰️",
+      "blurb": "The ridge across the Tiber, with the best view over the city.",
+      "at": [
+        41.889,
+        12.465
+      ]
+    },
+    "NAU": {
+      "name": "The Naumachia of Augustus",
+      "icon": "🚢",
+      "blurb": "The vast basin Augustus dug across the Tiber for staged sea battles.",
+      "at": [
+        41.884,
+        12.47
+      ]
+    },
+    "VAT": {
+      "name": "The Vatican circus",
+      "icon": "🏟️",
+      "blurb": "Nero's racetrack on the Vatican plain, by the burial ground where Christians honoured the tomb of Peter.",
+      "at": [
+        41.9022,
+        12.4539
+      ]
+    },
+    "EMP": {
+      "name": "The Emporium docks",
+      "icon": "📦",
+      "blurb": "Rome's river port below the Aventine, where barges from Ostia unloaded grain, oil and marble.",
+      "at": [
+        41.877,
+        12.476
+      ]
+    },
+    "TES": {
+      "name": "The mountain of broken jars",
+      "icon": "🏺",
+      "blurb": "The growing hill of smashed olive-oil amphorae behind the Emporium warehouses.",
+      "at": [
+        41.876,
+        12.476
+      ]
+    },
+    "CES": {
+      "name": "The Pyramid of Cestius",
+      "icon": "🔺",
+      "blurb": "A marble pyramid built as a tomb for the magistrate Gaius Cestius around 12 BC.",
+      "at": [
+        41.8765,
+        12.4808
+      ]
+    },
+    "DIA": {
+      "name": "The Temple of Diana on the Aventine",
+      "icon": "🏹",
+      "blurb": "One of Rome's oldest shrines, the plebeians' sanctuary on the Aventine hill.",
+      "at": [
+        41.884,
+        12.481
       ]
     },
     "$LIT": {
