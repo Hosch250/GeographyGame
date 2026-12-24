@@ -119,6 +119,24 @@
         70
       ]
     },
+    "KUK": {
+      "name": "Kukeldash Madrasa",
+      "icon": "🕌",
+      "blurb": "A 16th-century madrasa beside Chorsu Bazaar.",
+      "at": [
+        41.326,
+        69.236
+      ]
+    },
+    "MMQ": {
+      "name": "Minor Mosque",
+      "icon": "🕌",
+      "blurb": "A white marble mosque on the Ankhor canal.",
+      "at": [
+        41.317,
+        69.256
+      ]
+    },
     "SKD": {
       "name": "Samarkand Airport",
       "icon": "✈️",
@@ -252,6 +270,24 @@
       "at": [
         39.059,
         66.829
+      ]
+    },
+    "HKM": {
+      "name": "Hazrat Khizr Mosque",
+      "icon": "🕌",
+      "blurb": "A painted wooden mosque on a hill above Siyob Bazaar.",
+      "at": [
+        39.662,
+        66.985
+      ]
+    },
+    "IBM": {
+      "name": "Imam al-Bukhari Mausoleum",
+      "icon": "🕌",
+      "blurb": "The shrine of the great collector of hadith.",
+      "at": [
+        39.784,
+        66.893
       ]
     },
     "BHK": {
@@ -389,6 +425,24 @@
         66.68
       ]
     },
+    "BHZ": {
+      "name": "Bolo Hauz Mosque",
+      "icon": "🕌",
+      "blurb": "Twenty carved wooden columns reflected in a pool.",
+      "at": [
+        39.777,
+        64.402
+      ]
+    },
+    "CAY": {
+      "name": "Chashma-Ayub",
+      "icon": "💧",
+      "blurb": "A shrine over a spring that Job is said to have struck.",
+      "at": [
+        39.776,
+        64.404
+      ]
+    },
     "UGC": {
       "name": "Urgench Airport",
       "icon": "✈️",
@@ -506,6 +560,15 @@
         59.45
       ]
     },
+    "TPK": {
+      "name": "Toprak Kala",
+      "icon": "🏚️",
+      "blurb": "A mud-brick palace of ancient Khorezm in the desert.",
+      "at": [
+        41.93,
+        60.83
+      ]
+    },
     "FER": {
       "name": "Fergana",
       "icon": "🏞️",
@@ -551,25 +614,39 @@
         72.3442
       ]
     },
+    "NBZ": {
+      "name": "Namangan bazaar",
+      "icon": "🍇",
+      "blurb": "Fruit, bread and knives in the north of the valley.",
+      "at": [
+        40.998,
+        71.672
+      ]
+    },
     "$AFR": {
       "name": "Afrosiyob high-speed train",
       "icon": "🚄",
       "blurb": "High-speed train."
-    },
-    "$SHA": {
-      "name": "Shared taxi",
-      "icon": "🚕",
-      "blurb": "Shared taxi."
     },
     "$SLP": {
       "name": "Sleeper train",
       "icon": "🚂",
       "blurb": "Sleeper."
     },
-    "$DOM": {
-      "name": "Domestic flight",
+    "$SKP": {
+      "name": "Shared taxi over the Kamchik Pass",
+      "icon": "🚕",
+      "blurb": "Shared cars over the mountains into the Fergana Valley."
+    },
+    "$FTN": {
+      "name": "Flight Tashkent–Nukus",
       "icon": "✈️",
-      "blurb": "Flight."
+      "blurb": "West across the Kyzylkum to Karakalpakstan."
+    },
+    "$JMY": {
+      "name": "Jeep to Moynaq",
+      "icon": "🚙",
+      "blurb": "North to the old port the Aral Sea left behind."
     }
   }
 }

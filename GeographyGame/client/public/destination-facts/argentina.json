@@ -560,16 +560,6 @@
         -58.41
       ]
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Domestic flights cover the vast distances between Buenos Aires and Patagonia."
-    },
-    "$BUS": {
-      "name": "Overnight bus",
-      "icon": "🚌",
-      "blurb": "Comfortable overnight buses with fully reclining seats crisscross the country."
-    },
     "$END": {
       "name": "End of the World Train",
       "icon": "🚂",
@@ -584,6 +574,41 @@
       "name": "Rental car",
       "icon": "🚗",
       "blurb": "Self-driving opens the long roads of the northwest and Patagonia."
+    },
+    "$FBI": {
+      "name": "Flight Buenos Aires–Iguazú",
+      "icon": "✈️",
+      "blurb": "Two hours north to the falls."
+    },
+    "$FBS": {
+      "name": "Flight Buenos Aires–Salta",
+      "icon": "✈️",
+      "blurb": "North-west to the colonial city in the Andes foothills."
+    },
+    "$FBU": {
+      "name": "Flight Buenos Aires–Ushuaia",
+      "icon": "✈️",
+      "blurb": "Three and a half hours to the end of the world."
+    },
+    "$FBC": {
+      "name": "Flight Bariloche–El Calafate",
+      "icon": "✈️",
+      "blurb": "South along the Andes to the glaciers."
+    },
+    "$BCM": {
+      "name": "Bus Retiro–Córdoba–Mendoza",
+      "icon": "🚌",
+      "blurb": "Overnight sleeper buses across the pampas."
+    },
+    "$BAC": {
+      "name": "Bus down the Atlantic coast",
+      "icon": "🚌",
+      "blurb": "South along the coast to Mar del Plata and Patagonia."
+    },
+    "$R40": {
+      "name": "Bus up the Ruta 40",
+      "icon": "🚌",
+      "blurb": "A long road along the Andes between the lakes and El Chaltén."
     }
   }
 }

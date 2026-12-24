@@ -7,7 +7,7 @@ export const meta = {
   title: 'Zimbabwe',
   tripDays: 8,
   templateFullDays: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.72, 0.3% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.74, 0.1% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -47,7 +47,7 @@ export const areas = {
     ['NGA', 'National Gallery', 0.5, 1],
     ['MBA', 'Mbare Musika', 0.5, 2],
     ['EAS', 'Eastgate Centre', 0.5, 2],
-    ['KOP', 'Kopje', 0.5, 2],
+    ['KOP', 'Kopje', 0.5, 1],
     ['DOM', 'Domboshawa rock', 1, 2],
     ['CHA', 'Chapungu Sculpture Park', 0.5, 2],
     ['LIO', 'Lion and Cheetah Park', 0.5, 1],
@@ -82,9 +82,10 @@ export const areas = {
   transport: [
     ['$TRN', 'Bulawayo–Victoria Falls train', 1, 1],
     ['$KOM', 'Kombi', 0.5, 1],
-    ['$DOM', 'Domestic flight', 0.5, 1],
     ['$FER', 'Kariba ferry', 1, 1],
     ['$BRT', 'Steam train dinner', 0.5, 1, 'pm'],
+    ['$FHV', 'Flight Harare–Victoria Falls', 0.5, 1],
+    ['$FHK', 'Flight Harare–Kariba', 0.5, 2],
   ],
 };
 
@@ -106,8 +107,10 @@ export const links = [
   ['CHM', 'BVF'], ['CHM', 'GON'], ['MUT', 'BVU'],
   // transport
   ['$TRN', 'VFA'], ['$TRN', 'HWA'], ['$TRN', 'BUL'], ['$KOM', 'HRE'], ['$KOM', 'MBA'], ['$KOM', 'MAS'],
-  ['$KOM', 'BUL'], ['$KOM', 'NYA'], ['$DOM', 'HRE'], ['$DOM', 'VFA'], ['$DOM', 'BUL'], ['$DOM', 'KAR'],
-  ['$DOM', 'MAA'], ['$FER', 'KAR'], ['$FER', 'MAT'], ['$FER', 'HOU'], ['$BRT', 'BRI'], ['$BRT', 'HOT'],
+  ['$KOM', 'BUL'], ['$KOM', 'NYA'], 
+  ['$FER', 'KAR'], ['$FER', 'MAT'], ['$FER', 'HOU'], ['$BRT', 'BRI'], ['$BRT', 'HOT'],
+  // retune: transport lines and new links
+  ['$FHV', 'HRE'], ['$FHV', 'VFA'], ['$FHK', 'HRE'], ['$FHK', 'KAR'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

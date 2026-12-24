@@ -137,6 +137,42 @@
         -77.556
       ]
     },
+    "FMO": {
+      "name": "Fort Montagu",
+      "icon": "🏰",
+      "blurb": "Nassau's oldest fort, guarding the eastern harbour.",
+      "at": [
+        25.078,
+        -77.307
+      ]
+    },
+    "LOV": {
+      "name": "Love Beach snorkel",
+      "icon": "🐠",
+      "blurb": "A quiet west-end beach with a reef just offshore.",
+      "at": [
+        25.068,
+        -77.49
+      ]
+    },
+    "POT": {
+      "name": "Potter's Cay conch shacks",
+      "icon": "🐚",
+      "blurb": "Conch cracked and served fresh under the Paradise Island bridge.",
+      "at": [
+        25.077,
+        -77.327
+      ]
+    },
+    "GHO": {
+      "name": "Government House",
+      "icon": "🏛️",
+      "blurb": "The pink governor-general's mansion with a statue of Columbus.",
+      "at": [
+        25.075,
+        -77.342
+      ]
+    },
     "ATL": {
       "name": "Atlantis Aquaventure",
       "icon": "🌊",
@@ -180,6 +216,15 @@
       "at": [
         25.09,
         -77.27
+      ]
+    },
+    "PIL": {
+      "name": "Paradise Island lighthouse",
+      "icon": "🗼",
+      "blurb": "The oldest lighthouse in the Bahamas, at the harbour mouth.",
+      "at": [
+        25.087,
+        -77.351
       ]
     },
     "PIG": {
@@ -254,6 +299,24 @@
         -75.76
       ]
     },
+    "STC": {
+      "name": "Staniel Cay",
+      "icon": "⛵",
+      "blurb": "A tiny yachting cay beside Thunderball Grotto.",
+      "at": [
+        24.17,
+        -76.44
+      ]
+    },
+    "TCB": {
+      "name": "Tropic of Cancer Beach",
+      "icon": "🏖️",
+      "blurb": "A curve of white sand right on the Tropic of Cancer.",
+      "at": [
+        23.47,
+        -75.65
+      ]
+    },
     "PIN": {
       "name": "Harbour Island pink sand",
       "icon": "🩷",
@@ -308,6 +371,24 @@
         -76.638
       ]
     },
+    "SUR": {
+      "name": "Surfer's Beach",
+      "icon": "🏄",
+      "blurb": "Eleuthera's Atlantic surf break.",
+      "at": [
+        25.08,
+        -76.15
+      ]
+    },
+    "LHB": {
+      "name": "Lighthouse Beach",
+      "icon": "🗼",
+      "blurb": "Pink sand at the island's wild southern tip.",
+      "at": [
+        24.62,
+        -76.15
+      ]
+    },
     "GBI": {
       "name": "Grand Bahama",
       "icon": "🏝️",
@@ -351,6 +432,15 @@
       "at": [
         26.509,
         -78.65
+      ]
+    },
+    "PET": {
+      "name": "Peterson Cay",
+      "icon": "🏝️",
+      "blurb": "A tiny national park cay with a reef for snorkelling.",
+      "at": [
+        26.55,
+        -78.52
       ]
     },
     "AND": {
@@ -434,6 +524,33 @@
         -74.5
       ]
     },
+    "MAH": {
+      "name": "Mount Alvernia Hermitage, Cat Island",
+      "icon": "⛪",
+      "blurb": "A hermit's stone chapel on the highest point in the Bahamas.",
+      "at": [
+        24.12,
+        -75.42
+      ]
+    },
+    "ABK": {
+      "name": "Androsia batik, Andros",
+      "icon": "🎨",
+      "blurb": "Hand-dyed batik made on Andros since the 1970s.",
+      "at": [
+        24.7,
+        -77.79
+      ]
+    },
+    "HAM": {
+      "name": "Hamilton's Cave, Long Island",
+      "icon": "🦇",
+      "blurb": "A long cave of bats and Lucayan artefacts.",
+      "at": [
+        23.2,
+        -75.07
+      ]
+    },
     "SHA": {
       "name": "Shark dive",
       "icon": "🦈",
@@ -470,20 +587,19 @@
         -77.3
       ]
     },
-    "$MAI": {
-      "name": "Mailboat",
-      "icon": "🚢",
-      "blurb": "Mailboats carry passengers and cargo to the out islands."
+    "KAY": {
+      "name": "Mangrove kayak",
+      "icon": "🛶",
+      "blurb": "Paddling creeks of mangroves among rays and baby sharks.",
+      "at": [
+        25.04,
+        -77.45
+      ]
     },
     "$FST": {
       "name": "Bahamas Fast Ferry",
       "icon": "⛴️",
       "blurb": "Fast ferries from Nassau to Eleuthera and Harbour Island."
-    },
-    "$FLT": {
-      "name": "Island-hopper flight",
-      "icon": "🛩️",
-      "blurb": "Small planes hop between the islands."
     },
     "$JIT": {
       "name": "Jitney bus",
@@ -494,6 +610,26 @@
       "name": "Golf cart",
       "icon": "🛺",
       "blurb": "Golf carts are the way around the small islands."
+    },
+    "$FGB": {
+      "name": "Flight Nassau–Grand Bahama",
+      "icon": "✈️",
+      "blurb": "A short flight north to Freeport."
+    },
+    "$FEX": {
+      "name": "Flight Nassau–Exuma",
+      "icon": "✈️",
+      "blurb": "South-east to George Town on Great Exuma."
+    },
+    "$FAB": {
+      "name": "Flight Nassau–Abaco",
+      "icon": "✈️",
+      "blurb": "North to Marsh Harbour on Abaco."
+    },
+    "$MAI": {
+      "name": "Mailboat",
+      "icon": "🚢",
+      "blurb": "Freight boats from Potter's Cay that carry passengers to the far islands."
     }
   }
 }

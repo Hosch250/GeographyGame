@@ -110,6 +110,15 @@
         10.685
       ]
     },
+    "EKE": {
+      "name": "Ekeberg sculpture park",
+      "icon": "🗿",
+      "blurb": "Sculptures in a forest on the hill where Munch saw The Scream's sunset.",
+      "at": [
+        59.899,
+        10.76
+      ]
+    },
     "KRS": {
       "name": "Kristiansand",
       "icon": "🏖️",
@@ -153,6 +162,15 @@
       "at": [
         59.879,
         8.593
+      ]
+    },
+    "LYN": {
+      "name": "Lyngør island village",
+      "icon": "⛵",
+      "blurb": "A car-free cluster of white wooden houses on skerries.",
+      "at": [
+        58.635,
+        9.15
       ]
     },
     "BGO": {
@@ -207,6 +225,15 @@
       "at": [
         60.329,
         5.333
+      ]
+    },
+    "KOD": {
+      "name": "KODE art museums",
+      "icon": "🖼️",
+      "blurb": "Four lakeside museums with Munch, Dahl and Norwegian silver.",
+      "at": [
+        60.39,
+        5.325
       ]
     },
     "NAE": {
@@ -371,6 +398,24 @@
         5.7331
       ]
     },
+    "LOE": {
+      "name": "Loen Skylift",
+      "icon": "🚡",
+      "blurb": "A steep cable car from the fjord to a 1,000-metre summit.",
+      "at": [
+        61.872,
+        6.85
+      ]
+    },
+    "HJO": {
+      "name": "Hjørundfjord",
+      "icon": "🏔️",
+      "blurb": "A narrow fjord under the Sunnmøre Alps, quieter than Geiranger.",
+      "at": [
+        62.17,
+        6.3
+      ]
+    },
     "JOT": {
       "name": "Jotunheimen and Besseggen",
       "icon": "🏔️",
@@ -423,6 +468,15 @@
       "at": [
         63.4269,
         10.3969
+      ]
+    },
+    "MUK": {
+      "name": "Munkholmen",
+      "icon": "🏝️",
+      "blurb": "A tiny island of a monastery, prison and fort in Trondheim's harbour.",
+      "at": [
+        63.451,
+        10.383
       ]
     },
     "LOF": {
@@ -560,6 +614,24 @@
         14.56
       ]
     },
+    "NUS": {
+      "name": "Nusfjord fishing village",
+      "icon": "🎣",
+      "blurb": "Red rorbu cabins and cod racks in a tight Lofoten harbour.",
+      "at": [
+        68.035,
+        13.35
+      ]
+    },
+    "ALT": {
+      "name": "Alta rock carvings",
+      "icon": "🦌",
+      "blurb": "Thousands of Stone Age carvings of reindeer, boats and hunters.",
+      "at": [
+        69.95,
+        23.19
+      ]
+    },
     "$FLB": {
       "name": "Flåm Railway",
       "icon": "🚂",
@@ -580,10 +652,25 @@
       "icon": "⛴️",
       "blurb": "Fjord ferries."
     },
-    "$FLT": {
-      "name": "Domestic flight",
+    "$FOT": {
+      "name": "Flight Oslo–Trondheim–Tromsø",
       "icon": "✈️",
-      "blurb": "Flights."
+      "blurb": "North up the country to Trondheim and on into the Arctic."
+    },
+    "$FOS": {
+      "name": "Flight Oslo–Stavanger",
+      "icon": "✈️",
+      "blurb": "West to Stavanger, the base for Preikestolen and the Lysefjord."
+    },
+    "$WID": {
+      "name": "Widerøe hop",
+      "icon": "🛩️",
+      "blurb": "Small propeller planes between Arctic towns and islands."
+    },
+    "$FSV": {
+      "name": "Flight to Svalbard",
+      "icon": "✈️",
+      "blurb": "From Tromsø to Longyearbyen, halfway to the North Pole."
     }
   }
 }

@@ -110,6 +110,15 @@
         52.11
       ]
     },
+    "MCA": {
+      "name": "Museum of Contemporary Art",
+      "icon": "🖼️",
+      "blurb": "Warhol, Pollock and Rothko in a museum shaped like a badgir.",
+      "at": [
+        35.711,
+        51.394
+      ]
+    },
     "FIN": {
       "name": "Fin Garden",
       "icon": "🌳",
@@ -162,6 +171,15 @@
       "at": [
         34.3,
         51.8
+      ]
+    },
+    "SAB": {
+      "name": "Sultan Amir Ahmad bathhouse",
+      "icon": "♨️",
+      "blurb": "A tiled Qajar bathhouse with domed rooftops to walk on.",
+      "at": [
+        33.979,
+        51.444
       ]
     },
     "IFN": {
@@ -263,6 +281,15 @@
         51.679
       ]
     },
+    "HAB": {
+      "name": "Hasht Behesht palace",
+      "icon": "🏛️",
+      "blurb": "The Eight Paradises pavilion in a garden of plane trees.",
+      "at": [
+        32.655,
+        51.67
+      ]
+    },
     "YZD": {
       "name": "Yazd Airport",
       "icon": "✈️",
@@ -351,6 +378,15 @@
       "at": [
         32.335,
         54.662
+      ]
+    },
+    "WMQ": {
+      "name": "Water Museum and qanats",
+      "icon": "💧",
+      "blurb": "Underground channels that carried water across the desert.",
+      "at": [
+        31.896,
+        54.369
       ]
     },
     "SYZ": {
@@ -452,6 +488,15 @@
         53.167
       ]
     },
+    "QAV": {
+      "name": "Qavam House",
+      "icon": "🌹",
+      "blurb": "A merchant's mansion with a mirrored porch and orange garden.",
+      "at": [
+        29.611,
+        52.545
+      ]
+    },
     "TBZ": {
       "name": "Tabriz Airport",
       "icon": "✈️",
@@ -506,6 +551,15 @@
         44.5464
       ]
     },
+    "ARG": {
+      "name": "Arg of Tabriz",
+      "icon": "🧱",
+      "blurb": "The towering brick wall of an unfinished 14th-century mosque.",
+      "at": [
+        38.074,
+        46.293
+      ]
+    },
     "RAS": {
       "name": "Rasht market",
       "icon": "🐟",
@@ -531,6 +585,15 @@
       "at": [
         36.92,
         50.66
+      ]
+    },
+    "LAH": {
+      "name": "Lahijan tea hills",
+      "icon": "🍵",
+      "blurb": "Tea gardens on green hills above the Caspian plain.",
+      "at": [
+        37.2,
+        50
       ]
     },
     "BND": {
@@ -578,25 +641,54 @@
         55.89
       ]
     },
-    "$TRN": {
-      "name": "Night train",
-      "icon": "🚂",
-      "blurb": "Sleeper trains link Tehran with the other cities."
+    "KIS": {
+      "name": "Kish Island",
+      "icon": "🏝️",
+      "blurb": "A Gulf resort island of coral beaches and a rusting Greek ship.",
+      "at": [
+        26.53,
+        53.98
+      ]
     },
-    "$BUS": {
-      "name": "VIP bus",
+    "$NTT": {
+      "name": "Night train Tehran–Tabriz",
+      "icon": "🚆",
+      "blurb": "An overnight train north-west to Tabriz."
+    },
+    "$VCA": {
+      "name": "VIP bus to the Caspian",
       "icon": "🚌",
-      "blurb": "Comfortable long-distance coaches."
+      "blurb": "Over the Alborz to Rasht and the green Caspian coast."
     },
-    "$SAV": {
-      "name": "Savari shared taxi",
+    "$SKI": {
+      "name": "Savari Kashan–Natanz–Isfahan",
       "icon": "🚕",
-      "blurb": "Shared taxis that leave when they are full."
+      "blurb": "Shared taxis south past Natanz to Isfahan."
     },
-    "$DOM": {
-      "name": "Domestic flight",
+    "$FSB": {
+      "name": "Flight Shiraz–Bandar Abbas",
       "icon": "✈️",
-      "blurb": "Short hops between the cities."
+      "blurb": "An hour south to the Gulf coast."
+    },
+    "$TKY": {
+      "name": "Train Tehran–Kashan–Yazd–Bandar Abbas",
+      "icon": "🚆",
+      "blurb": "South across the desert to the Gulf."
+    },
+    "$TIS": {
+      "name": "Train Tehran–Isfahan–Shiraz",
+      "icon": "🚆",
+      "blurb": "Overnight south to the city of poets."
+    },
+    "$VIY": {
+      "name": "VIP bus Isfahan–Yazd",
+      "icon": "🚌",
+      "blurb": "East past Meybod to the desert city."
+    },
+    "$FTK": {
+      "name": "Flight Tehran–Kish",
+      "icon": "✈️",
+      "blurb": "South to the island resort in the Gulf."
     }
   }
 }

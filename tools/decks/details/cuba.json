@@ -60,9 +60,19 @@
   "SAL": { "icon": "💃", "blurb": "Learn salsa.", "at": [23.1350, -82.3550] },
   "CIG": { "icon": "🚬", "blurb": "Rolling cigars.", "at": [23.1340, -82.3610] },
   "MOJ": { "icon": "🍹", "blurb": "Rum, lime, mint and sugar.", "at": [23.1405, -82.3505] },
-  "$VIA": { "icon": "🚌", "blurb": "Tourist buses between cities." },
-  "$COL": { "icon": "🚕", "blurb": "Shared classic-car taxis." },
   "$TRN": { "icon": "🚂", "blurb": "Slow trains." },
   "$FLT": { "icon": "🛫", "blurb": "Domestic flights." },
-  "$FER": { "icon": "⛴️", "blurb": "Ferries to the Isle of Youth." }
+  "$FER": { "icon": "⛴️", "blurb": "Ferries to the Isle of Youth." },
+  "HAM": { "icon": "🥁", "blurb": "Sunday rumba in an alley of Afro-Cuban murals.", "at": [23.1360, -82.3800] },
+  "PRV": { "icon": "🏛️", "blurb": "The vast square under the steel face of Che Guevara.", "at": [23.1230, -82.3870] },
+  "PCF": { "icon": "🚬", "blurb": "Rollers at work in the Francisco Donatién factory.", "at": [22.4170, -83.6980] },
+  "SAT": { "icon": "🏊", "blurb": "A cenote swim in a cave near Varadero.", "at": [23.0900, -81.4600] },
+  "HAN": { "icon": "🚤", "blurb": "A mountain lake in the Escambray, reached by boat.", "at": [22.1000, -80.0900] },
+  "CLB": { "icon": "🏝️", "blurb": "A small cay of white beaches at the start of the causeway cays.", "at": [22.6200, -79.1500] },
+  "SIB": { "icon": "🏖️", "blurb": "Santiago's local beach, near the farm where the revolution began.", "at": [19.9600, -75.7100] },
+  "GIB": { "icon": "🏘️", "blurb": "A sleepy colonial port where Columbus may have landed.", "at": [21.1100, -76.1300] },
+  "$VVI": { "icon": "🚌", "blurb": "Coaches west from Havana to the tobacco valley.", "at": null },
+  "$VCC": { "icon": "🚌", "blurb": "Coaches the length of the island through Santa Clara to Santiago.", "at": null },
+  "$VVT": { "icon": "🚌", "blurb": "Coaches from the beach resort to the colonial south coast.", "at": null },
+  "$CCW": { "icon": "🚕", "blurb": "Shared taxis along the sea causeway to the northern cays.", "at": null }
 }

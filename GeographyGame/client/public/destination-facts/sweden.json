@@ -569,11 +569,6 @@
         22.1547
       ]
     },
-    "$SJT": {
-      "name": "SJ train",
-      "icon": "🚆",
-      "blurb": "Train."
-    },
     "$NIG": {
       "name": "Night train to Narvik",
       "icon": "🚂",
@@ -589,10 +584,40 @@
       "icon": "⛴️",
       "blurb": "Boat."
     },
-    "$DOM": {
-      "name": "Domestic flight",
+    "$SSM": {
+      "name": "SJ Stockholm–Malmö",
+      "icon": "🚆",
+      "blurb": "South through the forests to Skåne."
+    },
+    "$SFA": {
+      "name": "SJ to Falun",
+      "icon": "🚆",
+      "blurb": "North-west through Uppsala to Dalarna."
+    },
+    "$FKI": {
+      "name": "Flight to Kiruna",
       "icon": "✈️",
-      "blurb": "Flight."
+      "blurb": "North past the Arctic Circle."
+    },
+    "$FLU": {
+      "name": "Flight to Luleå",
+      "icon": "✈️",
+      "blurb": "North up the Gulf of Bothnia to Luleå."
+    },
+    "$TAR": {
+      "name": "SJ to Åre",
+      "icon": "🚆",
+      "blurb": "Overnight west into the mountains of Jämtland."
+    },
+    "$THC": {
+      "name": "SJ north to the High Coast",
+      "icon": "🚆",
+      "blurb": "Up the Bothnian line to the rising coast."
+    },
+    "$SSG": {
+      "name": "SJ Stockholm–Gothenburg",
+      "icon": "🚆",
+      "blurb": "Three hours across the lakes to the west coast."
     }
   }
 }

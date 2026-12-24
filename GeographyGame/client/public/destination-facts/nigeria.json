@@ -562,10 +562,20 @@
       "icon": "🚆",
       "blurb": "Train."
     },
-    "$DOM": {
-      "name": "Domestic flight",
+    "$FLA": {
+      "name": "Flight Lagos–Abuja",
       "icon": "✈️",
-      "blurb": "Flights."
+      "blurb": "An hour north to the capital."
+    },
+    "$FAK": {
+      "name": "Flight Abuja–Kano",
+      "icon": "✈️",
+      "blurb": "North to the old Hausa city."
+    },
+    "$FLC": {
+      "name": "Flight Lagos–Calabar",
+      "icon": "✈️",
+      "blurb": "East along the coast to Calabar."
     }
   }
 }

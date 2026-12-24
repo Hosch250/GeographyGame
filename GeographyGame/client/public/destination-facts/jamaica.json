@@ -137,6 +137,33 @@
         -76.73
       ]
     },
+    "HGD": {
+      "name": "Hope Gardens",
+      "icon": "🌺",
+      "blurb": "The Caribbean's largest botanical garden, at the foot of the mountains.",
+      "at": [
+        18.023,
+        -76.748
+      ]
+    },
+    "CMK": {
+      "name": "Coronation Market",
+      "icon": "🧺",
+      "blurb": "Kingston's huge downtown market of yam, fruit and fish.",
+      "at": [
+        17.972,
+        -76.793
+      ]
+    },
+    "SHI": {
+      "name": "Strawberry Hill",
+      "icon": "🌄",
+      "blurb": "A hillside hotel where Bob Marley recovered, with views over Kingston.",
+      "at": [
+        18.073,
+        -76.712
+      ]
+    },
     "MBJ": {
       "name": "Sangster Airport",
       "icon": "✈️",
@@ -227,6 +254,15 @@
         -77.85
       ]
     },
+    "SSS": {
+      "name": "Sam Sharpe Square",
+      "icon": "🗽",
+      "blurb": "The square named for the leader of the 1831 slave rebellion.",
+      "at": [
+        18.474,
+        -77.921
+      ]
+    },
     "DUN": {
       "name": "Dunn's River Falls",
       "icon": "💦",
@@ -308,6 +344,24 @@
         -77.14
       ]
     },
+    "KON": {
+      "name": "Konoko Falls",
+      "icon": "💦",
+      "blurb": "Cascades and gardens above Ocho Rios.",
+      "at": [
+        18.395,
+        -77.115
+      ]
+    },
+    "COY": {
+      "name": "Coyaba gardens",
+      "icon": "🌿",
+      "blurb": "Water gardens and a museum of Jamaican history.",
+      "at": [
+        18.39,
+        -77.099
+      ]
+    },
     "POR": {
       "name": "Port Antonio",
       "icon": "⛵",
@@ -369,6 +423,24 @@
       "at": [
         18.172,
         -76.41
+      ]
+    },
+    "SOM": {
+      "name": "Somerset Falls",
+      "icon": "💦",
+      "blurb": "A gorge you enter by boat to swim under the falls.",
+      "at": [
+        18.19,
+        -76.55
+      ]
+    },
+    "LBS": {
+      "name": "Long Bay surf",
+      "icon": "🏄",
+      "blurb": "A wild beach of Atlantic waves on the east coast.",
+      "at": [
+        18.087,
+        -76.32
       ]
     },
     "TRA": {
@@ -443,6 +515,24 @@
         -77.75
       ]
     },
+    "LOC": {
+      "name": "Little Ochie seafood",
+      "icon": "🦞",
+      "blurb": "Seafood served in boats on the sand at Alligator Pond.",
+      "at": [
+        17.835,
+        -77.59
+      ]
+    },
+    "BLF": {
+      "name": "Bluefields beach",
+      "icon": "🏖️",
+      "blurb": "A quiet beach park of jerk stalls.",
+      "at": [
+        18.164,
+        -78.027
+      ]
+    },
     "NEG": {
       "name": "Seven Mile Beach",
       "icon": "🏖️",
@@ -479,6 +569,15 @@
         -78.13
       ]
     },
+    "RPR": {
+      "name": "Royal Palm Reserve",
+      "icon": "🌴",
+      "blurb": "A swamp forest of rare palms and birds.",
+      "at": [
+        18.35,
+        -78.32
+      ]
+    },
     "ACK": {
       "name": "Ackee and saltfish",
       "icon": "🍳",
@@ -506,25 +605,39 @@
         -77.925
       ]
     },
-    "$ROU": {
-      "name": "Route taxi",
-      "icon": "🚕",
-      "blurb": "Shared taxis on fixed routes."
+    "DOM": {
+      "name": "Rum bar domino night",
+      "icon": "🁢",
+      "blurb": "Slamming dominoes over white rum in a roadside bar.",
+      "at": [
+        18,
+        -76.8
+      ]
     },
     "$KNU": {
       "name": "Knutsford Express bus",
       "icon": "🚌",
       "blurb": "Express buses between the main towns."
     },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "A car, driving on the left."
-    },
     "$FLT": {
       "name": "Domestic hop",
       "icon": "🛩️",
       "blurb": "Small planes between Kingston and the north coast."
+    },
+    "$RSC": {
+      "name": "Route taxi along the south coast road",
+      "icon": "🚕",
+      "blurb": "Shared taxis from Negril along the south coast to Treasure Beach."
+    },
+    "$RNC": {
+      "name": "Route taxi along the north coast",
+      "icon": "🚕",
+      "blurb": "Shared taxis east from Ocho Rios to Port Antonio."
+    },
+    "$CAR": {
+      "name": "Rental car into the Blue Mountains",
+      "icon": "🚗",
+      "blurb": "Up the hairpins from Kingston to the coffee estates."
     }
   }
 }

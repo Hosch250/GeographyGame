@@ -59,7 +59,8 @@
   "TEA": { "icon": "🍵", "blurb": "Tea valley.", "at": [-18.4500, 32.9000] },
   "$TRN": { "icon": "🚂", "blurb": "Night train." },
   "$KOM": { "icon": "🚐", "blurb": "Minibus." },
-  "$DOM": { "icon": "✈️", "blurb": "Flight." },
   "$FER": { "icon": "⛴️", "blurb": "Ferry." },
-  "$BRT": { "icon": "🚂", "blurb": "Steam dinner." }
+  "$BRT": { "icon": "🚂", "blurb": "Steam dinner." },
+  "$FHV": { "icon": "✈️", "blurb": "An hour west to the falls.", "at": null },
+  "$FHK": { "icon": "✈️", "blurb": "A small plane to the lake.", "at": null }
 }

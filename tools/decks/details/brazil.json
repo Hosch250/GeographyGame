@@ -63,9 +63,12 @@
   "CHU": { "icon": "🥩", "blurb": "Waiters carving endless skewers of grilled meat.", "at": [-23.5700, -46.6700] },
   "CAI": { "icon": "🍹", "blurb": "Cachaça, lime and sugar on the beach.", "at": [-22.9800, -43.1950] },
   "FEJ": { "icon": "🍲", "blurb": "Black bean and pork stew, a Saturday tradition.", "at": [-22.9700, -43.1900] },
-  "$FLT": { "icon": "🛫", "blurb": "Flights over the vast country." },
-  "$BUS": { "icon": "🚌", "blurb": "Overnight buses." },
   "$RIV": { "icon": "🛳️", "blurb": "Hammock boats on the Amazon." },
   "$FER": { "icon": "⛴️", "blurb": "Ferries to the islands." },
-  "$MET": { "icon": "🚇", "blurb": "City metros." }
+  "$MET": { "icon": "🚇", "blurb": "City metros." },
+  "$FUC": { "icon": "✈️", "blurb": "North from Rio to Salvador and Recife.", "at": null },
+  "$FSM": { "icon": "✈️", "blurb": "Four hours north-west into the Amazon.", "at": null },
+  "$FBR": { "icon": "✈️", "blurb": "Up to the modernist capital on the plateau.", "at": null },
+  "$BCV": { "icon": "🚌", "blurb": "Along the green coast between Rio and São Paulo.", "at": null },
+  "$BOP": { "icon": "🚌", "blurb": "Inland to the gold towns of Minas Gerais.", "at": null }
 }

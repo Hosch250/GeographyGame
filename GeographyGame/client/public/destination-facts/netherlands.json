@@ -110,6 +110,15 @@
         4.885
       ]
     },
+    "NEM": {
+      "name": "NEMO roof",
+      "icon": "🏗️",
+      "blurb": "A sloping rooftop square above the harbour.",
+      "at": [
+        52.374,
+        4.912
+      ]
+    },
     "ZAA": {
       "name": "Zaanse Schans windmills",
       "icon": "🌬️",
@@ -182,6 +191,15 @@
         5.06
       ]
     },
+    "MUI": {
+      "name": "Muiderslot castle",
+      "icon": "🏰",
+      "blurb": "A moated medieval castle where the Vecht meets the sea.",
+      "at": [
+        52.334,
+        5.072
+      ]
+    },
     "KEU": {
       "name": "Keukenhof",
       "icon": "🌷",
@@ -216,6 +234,15 @@
       "at": [
         52.1601,
         4.497
+      ]
+    },
+    "NOO": {
+      "name": "Noordwijk beach",
+      "icon": "🏖️",
+      "blurb": "Wide sands at the edge of the bulb fields.",
+      "at": [
+        52.24,
+        4.43
       ]
     },
     "DHA": {
@@ -344,6 +371,24 @@
         4.67
       ]
     },
+    "KMH": {
+      "name": "Kunstmuseum Den Haag",
+      "icon": "🖼️",
+      "blurb": "The world's largest Mondrian collection.",
+      "at": [
+        52.09,
+        4.281
+      ]
+    },
+    "SCD": {
+      "name": "Schiedam windmills and jenever",
+      "icon": "🍸",
+      "blurb": "The world's tallest windmills and the gin they once ground for.",
+      "at": [
+        51.917,
+        4.399
+      ]
+    },
     "UTR": {
       "name": "Utrecht canals",
       "icon": "🛶",
@@ -416,6 +461,15 @@
         5.387
       ]
     },
+    "RSH": {
+      "name": "Rietveld Schröder House",
+      "icon": "🟥",
+      "blurb": "A house of moving walls in primary colours.",
+      "at": [
+        52.085,
+        5.147
+      ]
+    },
     "GIE": {
       "name": "Giethoorn",
       "icon": "🛶",
@@ -468,6 +522,15 @@
       "at": [
         53.006,
         7.191
+      ]
+    },
+    "WWC": {
+      "name": "Weerribben-Wieden canoe",
+      "icon": "🛶",
+      "blurb": "Paddling through reed marshes and peat lakes.",
+      "at": [
+        52.77,
+        6.08
       ]
     },
     "MAA": {
@@ -524,6 +587,15 @@
         3.61
       ]
     },
+    "THO": {
+      "name": "Thorn, the white village",
+      "icon": "🏘️",
+      "blurb": "A village of whitewashed houses by the Maas.",
+      "at": [
+        51.161,
+        5.842
+      ]
+    },
     "STR": {
       "name": "Stroopwafel and herring",
       "icon": "🧇",
@@ -542,16 +614,6 @@
         4.89
       ]
     },
-    "$NSI": {
-      "name": "NS intercity",
-      "icon": "🚆",
-      "blurb": "Trains."
-    },
-    "$BIK": {
-      "name": "Bike",
-      "icon": "🚲",
-      "blurb": "Bikes."
-    },
     "$FER": {
       "name": "Ferry to Texel",
       "icon": "⛴️",
@@ -561,6 +623,31 @@
       "name": "Tram",
       "icon": "🚋",
       "blurb": "Trams."
+    },
+    "$ICM": {
+      "name": "IC Amsterdam–Utrecht–Eindhoven–Maastricht",
+      "icon": "🚆",
+      "blurb": "Intercity trains south to Limburg."
+    },
+    "$ICR": {
+      "name": "IC Amsterdam–Leiden–The Hague–Rotterdam",
+      "icon": "🚆",
+      "blurb": "The busy line along the Randstad."
+    },
+    "$ICG": {
+      "name": "IC Utrecht–Zwolle–Groningen",
+      "icon": "🚆",
+      "blurb": "North-east to Groningen."
+    },
+    "$BBR": {
+      "name": "Bike the bulb route",
+      "icon": "🚲",
+      "blurb": "Cycle paths through the tulip fields."
+    },
+    "$BZS": {
+      "name": "Bike to Zaanse Schans",
+      "icon": "🚲",
+      "blurb": "A ride north along the Zaan to the windmills."
     }
   }
 }

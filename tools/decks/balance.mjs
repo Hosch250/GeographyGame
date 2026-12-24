@@ -107,8 +107,9 @@ export function writeCuts(src, cuts) {
   const rows = [];
   for (let i = 0; i < cuts.length; i += 8) rows.push('  ' + cuts.slice(i, i + 8).map(([a, b]) => `['${a}', '${b}']`).join(', ') + ',');
   const block = `// Links balance.mjs cut to make the deck hard enough (cut.mjs).\nexport const cuts = [${rows.length ? `\n${rows.join('\n')}\n` : ''}];\n`;
-  const existing = /(?:\/\/ Links balance\.mjs cut[^\n]*\n)?export const cuts = \[[\s\S]*?\];\n/;
-  let out = existing.test(src) ? src.replace(existing, () => block) : null;
+  const existing = /(?:\/\/ Links (?:balance\.mjs cut|that do not hold)[^\n]*\r?\n)?export const cuts = \[[\s\S]*?\];\r?\n/;
+  const nl = src.includes('\r\n') ? '\r\n' : '\n';
+  let out = existing.test(src) ? src.replace(existing, () => block.replaceAll('\n', nl)) : null;
   if (out === null) {
     const at = src.search(/^export const buildDeck\b/m);
     if (at < 0) throw new Error('buildDeck is missing from the module');

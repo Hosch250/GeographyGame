@@ -110,6 +110,42 @@
         -0.187
       ]
     },
+    "OCA": {
+      "name": "Osu Castle",
+      "icon": "🏰",
+      "blurb": "A Danish slave fort that was Ghana's seat of government.",
+      "at": [
+        5.547,
+        -0.183
+      ]
+    },
+    "JBG": {
+      "name": "Jamestown boxing gyms",
+      "icon": "🥊",
+      "blurb": "Open-air gyms that train Ghana's champion boxers.",
+      "at": [
+        5.534,
+        -0.213
+      ]
+    },
+    "BOJ": {
+      "name": "Bojo Beach",
+      "icon": "🏖️",
+      "blurb": "A clean beach across a lagoon by canoe.",
+      "at": [
+        5.51,
+        -0.36
+      ]
+    },
+    "AAG": {
+      "name": "Artists Alliance Gallery",
+      "icon": "🖼️",
+      "blurb": "Three floors of Ghanaian painting, sculpture and furniture.",
+      "at": [
+        5.58,
+        -0.13
+      ]
+    },
     "CCC": {
       "name": "Cape Coast Castle",
       "icon": "🏰",
@@ -209,6 +245,42 @@
         -1.09
       ]
     },
+    "BRE": {
+      "name": "Brenu Akyinim beach",
+      "icon": "🏖️",
+      "blurb": "A palm-lined beach west of Elmina.",
+      "at": [
+        5.07,
+        -1.43
+      ]
+    },
+    "FMC": {
+      "name": "Fort Metal Cross, Dixcove",
+      "icon": "🏰",
+      "blurb": "A small British fort above a fishing harbour.",
+      "at": [
+        4.795,
+        -1.953
+      ]
+    },
+    "ANK": {
+      "name": "Ankasa forest",
+      "icon": "🌳",
+      "blurb": "Wet evergreen rainforest near the Ivorian border.",
+      "at": [
+        5.27,
+        -2.64
+      ]
+    },
+    "EFM": {
+      "name": "Elmina fish market",
+      "icon": "🐟",
+      "blurb": "Painted canoes landing the catch below the castle.",
+      "at": [
+        5.084,
+        -1.348
+      ]
+    },
     "VOL": {
       "name": "Lake Volta",
       "icon": "🌊",
@@ -270,6 +342,24 @@
       "at": [
         6.53,
         0.68
+      ]
+    },
+    "XAV": {
+      "name": "Xavi bird sanctuary",
+      "icon": "🦜",
+      "blurb": "A canoe through river forest full of birds.",
+      "at": [
+        6.05,
+        0.7
+      ]
+    },
+    "KET": {
+      "name": "Keta lagoon",
+      "icon": "🌊",
+      "blurb": "A great lagoon and spit of fishing villages near Togo.",
+      "at": [
+        5.92,
+        0.99
       ]
     },
     "KUM": {
@@ -371,6 +461,42 @@
         -0.22
       ]
     },
+    "PJM": {
+      "name": "Prempeh II Jubilee Museum",
+      "icon": "👑",
+      "blurb": "Regalia of the Asante kings in a replica chief's house.",
+      "at": [
+        6.697,
+        -1.623
+      ]
+    },
+    "NTO": {
+      "name": "Ntonso adinkra village",
+      "icon": "🔣",
+      "blurb": "Where adinkra symbols are stamped onto cloth.",
+      "at": [
+        6.82,
+        -1.44
+      ]
+    },
+    "OWA": {
+      "name": "Owabi sanctuary",
+      "icon": "🐒",
+      "blurb": "A forest reserve around a reservoir near Kumasi.",
+      "at": [
+        6.73,
+        -1.7
+      ]
+    },
+    "KCC": {
+      "name": "Kumasi Cultural Centre",
+      "icon": "🎭",
+      "blurb": "Crafts, drumming and an Asante museum.",
+      "at": [
+        6.699,
+        -1.619
+      ]
+    },
     "TAM": {
       "name": "Tamale",
       "icon": "🏘️",
@@ -461,20 +587,28 @@
         -0.85
       ]
     },
-    "$TRO": {
-      "name": "Tro-tro",
-      "icon": "🚐",
-      "blurb": "Ghana's shared minibuses."
+    "BOL": {
+      "name": "Bolgatanga basket market",
+      "icon": "🧺",
+      "blurb": "Colourful woven baskets made in the Upper East.",
+      "at": [
+        10.786,
+        -0.851
+      ]
+    },
+    "NAL": {
+      "name": "Nalerigu defence walls",
+      "icon": "🧱",
+      "blurb": "Walls built to defend against slave raiders.",
+      "at": [
+        10.53,
+        -0.37
+      ]
     },
     "$OKA": {
       "name": "Okada",
       "icon": "🏍️",
       "blurb": "Motorbike taxis."
-    },
-    "$STC": {
-      "name": "STC coach",
-      "icon": "🚌",
-      "blurb": "Long-distance coaches."
     },
     "$FER": {
       "name": "Lake Volta ferry",
@@ -485,6 +619,21 @@
       "name": "Domestic flight to Tamale",
       "icon": "🛫",
       "blurb": "A flight to Tamale in the north."
+    },
+    "$SAK": {
+      "name": "STC Accra–Kumasi–Tamale",
+      "icon": "🚌",
+      "blurb": "State coaches north through Kumasi to Tamale."
+    },
+    "$SCC": {
+      "name": "STC to Cape Coast",
+      "icon": "🚌",
+      "blurb": "State coaches west along the coast to Cape Coast."
+    },
+    "$TTR": {
+      "name": "Tro-tro",
+      "icon": "🚐",
+      "blurb": "Packed minibuses between Tamale, Mole and the Upper East."
     }
   }
 }

@@ -587,11 +587,6 @@
         -73.3
       ]
     },
-    "$VIA": {
-      "name": "VIA Rail",
-      "icon": "🚆",
-      "blurb": "Canada's passenger railway, including the cross-country Canadian."
-    },
     "$RMR": {
       "name": "Rocky Mountaineer",
       "icon": "🚂",
@@ -607,10 +602,40 @@
       "icon": "🛩️",
       "blurb": "Floatplanes connect harbours and remote lakes."
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Flights cover Canada's enormous distances."
+    "$TCN": {
+      "name": "The Canadian",
+      "icon": "🚆",
+      "blurb": "Four nights by train from Vancouver through the Rockies to Toronto."
+    },
+    "$COR": {
+      "name": "Corridor train",
+      "icon": "🚆",
+      "blurb": "VIA trains between Toronto, Ottawa, Montreal and Quebec City."
+    },
+    "$OCE": {
+      "name": "The Ocean",
+      "icon": "🚆",
+      "blurb": "An overnight train from Montreal to Halifax."
+    },
+    "$FYK": {
+      "name": "Flight to Yellowknife",
+      "icon": "✈️",
+      "blurb": "North to the land of the northern lights."
+    },
+    "$FSJ": {
+      "name": "Flight to St John's",
+      "icon": "✈️",
+      "blurb": "East to Newfoundland."
+    },
+    "$TCH": {
+      "name": "Train to Churchill",
+      "icon": "🚆",
+      "blurb": "Two nights north across the muskeg to Hudson Bay."
+    },
+    "$FDC": {
+      "name": "Flight to Dawson City",
+      "icon": "✈️",
+      "blurb": "North to the Klondike gold-rush town."
     }
   }
 }

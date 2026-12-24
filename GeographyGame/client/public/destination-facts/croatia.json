@@ -74,6 +74,15 @@
         15.97
       ]
     },
+    "MIR": {
+      "name": "Mirogoj cemetery",
+      "icon": "🪦",
+      "blurb": "An arcaded garden cemetery of ivy-covered domes.",
+      "at": [
+        45.836,
+        15.984
+      ]
+    },
     "PLI": {
       "name": "Plitvice Lakes",
       "icon": "💧",
@@ -146,6 +155,15 @@
         19.0022
       ]
     },
+    "LON": {
+      "name": "Lonjsko Polje storks",
+      "icon": "🐦",
+      "blurb": "Wooden villages with storks nesting on every roof.",
+      "at": [
+        45.38,
+        16.67
+      ]
+    },
     "ROV": {
       "name": "Rovinj",
       "icon": "⛪",
@@ -216,6 +234,15 @@
       "at": [
         44.77,
         13.92
+      ]
+    },
+    "PAZ": {
+      "name": "Pazin cave and zipline",
+      "icon": "🕳️",
+      "blurb": "A castle above an abyss that inspired Jules Verne.",
+      "at": [
+        45.24,
+        13.933
       ]
     },
     "RIJ": {
@@ -344,6 +371,15 @@
         15.184
       ]
     },
+    "TEL": {
+      "name": "Telašćica nature park",
+      "icon": "⛵",
+      "blurb": "A bay of cliffs and a salt lake on Dugi Otok.",
+      "at": [
+        43.9,
+        15.15
+      ]
+    },
     "SPU": {
       "name": "Split Airport",
       "icon": "✈️",
@@ -461,6 +497,33 @@
         16.183
       ]
     },
+    "SGP": {
+      "name": "Stari Grad Plain, Hvar",
+      "icon": "🍇",
+      "blurb": "Fields laid out by Greek colonists 2,400 years ago.",
+      "at": [
+        43.19,
+        16.6
+      ]
+    },
+    "SOL": {
+      "name": "Šolta",
+      "icon": "🏝️",
+      "blurb": "A quiet island of olive groves and coves off Split.",
+      "at": [
+        43.38,
+        16.3
+      ]
+    },
+    "SIN": {
+      "name": "Sinjska alka",
+      "icon": "🐎",
+      "blurb": "Horsemen in costume lance a ring at full gallop.",
+      "at": [
+        43.703,
+        16.639
+      ]
+    },
     "DBV": {
       "name": "Dubrovnik Airport",
       "icon": "✈️",
@@ -551,30 +614,54 @@
         18.218
       ]
     },
-    "$CAT": {
-      "name": "Catamaran",
-      "icon": "🚤",
-      "blurb": "Fast catamarans between the islands."
+    "ELA": {
+      "name": "Elaphiti Islands",
+      "icon": "⛵",
+      "blurb": "Car-free islands of chapels and sandy coves off Dubrovnik.",
+      "at": [
+        42.69,
+        17.95
+      ]
     },
     "$FER": {
       "name": "Jadrolinija car ferry",
       "icon": "⛴️",
       "blurb": "Car ferries to the islands."
     },
-    "$BUS": {
-      "name": "Coach",
-      "icon": "🚌",
-      "blurb": "Coaches along the coast."
-    },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "A car for the coast road and the hills."
-    },
     "$YAC": {
       "name": "Sailing yacht",
       "icon": "⛵",
       "blurb": "A sailing yacht among the islands."
+    },
+    "$CAT": {
+      "name": "Catamaran",
+      "icon": "🛥️",
+      "blurb": "Fast catamarans from Split's Riva to the islands."
+    },
+    "$CZS": {
+      "name": "Coach Zagreb–Plitvice–Zadar–Split",
+      "icon": "🚌",
+      "blurb": "South through the lakes and down to the coast."
+    },
+    "$CSD": {
+      "name": "Coach Split–Dubrovnik",
+      "icon": "🚌",
+      "blurb": "Down the coast road, through the Neum corridor."
+    },
+    "$CZR": {
+      "name": "Coach Zagreb–Rijeka–Pula",
+      "icon": "🚌",
+      "blurb": "West to the Kvarner Gulf and down Istria."
+    },
+    "$DND": {
+      "name": "Drive past the Neretva delta",
+      "icon": "🚗",
+      "blurb": "Past the mandarin orchards of the delta to Ston and Dubrovnik."
+    },
+    "$TZO": {
+      "name": "Train Zagreb–Osijek",
+      "icon": "🚆",
+      "blurb": "East across the Slavonian plain."
     }
   }
 }

@@ -83,6 +83,24 @@
         37.04
       ]
     },
+    "DUL": {
+      "name": "Lake Duluti canoe",
+      "icon": "🛶",
+      "blurb": "A crater lake in the forest with views of Meru and Kilimanjaro.",
+      "at": [
+        -3.383,
+        36.783
+      ]
+    },
+    "CHG": {
+      "name": "Marangu Chagga caves",
+      "icon": "🕳️",
+      "blurb": "Tunnels the Chagga dug to hide from Maasai raids.",
+      "at": [
+        -3.28,
+        37.52
+      ]
+    },
     "SER": {
       "name": "Serengeti game drive",
       "icon": "🦁",
@@ -227,6 +245,33 @@
         34.85
       ]
     },
+    "EMP": {
+      "name": "Empakaai crater hike",
+      "icon": "🌋",
+      "blurb": "A walk down to a flamingo lake in a steep green crater.",
+      "at": [
+        -2.92,
+        35.83
+      ]
+    },
+    "SWS": {
+      "name": "Serengeti walking safari",
+      "icon": "🥾",
+      "blurb": "Tracking game on foot with an armed ranger.",
+      "at": [
+        -2.33,
+        34.83
+      ]
+    },
+    "MTO": {
+      "name": "Mto wa Mbu village by bike",
+      "icon": "🚲",
+      "blurb": "Banana farms and markets in a village of 120 tribes.",
+      "at": [
+        -3.37,
+        35.85
+      ]
+    },
     "NYE": {
       "name": "Nyerere (Selous) boat safari",
       "icon": "🛥️",
@@ -308,6 +353,15 @@
         31.85
       ]
     },
+    "KIT": {
+      "name": "Kitulo Plateau flowers",
+      "icon": "🌸",
+      "blurb": "The Garden of God: highland meadows of orchids and lilies.",
+      "at": [
+        -9.05,
+        33.95
+      ]
+    },
     "DAR": {
       "name": "Dar es Salaam Airport",
       "icon": "✈️",
@@ -387,6 +441,15 @@
       "at": [
         -5.43,
         38.97
+      ]
+    },
+    "KAK": {
+      "name": "Kariakoo market",
+      "icon": "🧺",
+      "blurb": "Dar's sprawling market of spices, fabrics and fruit.",
+      "at": [
+        -6.817,
+        39.273
       ]
     },
     "ZNZ": {
@@ -497,6 +560,24 @@
         39.75
       ]
     },
+    "KIZ": {
+      "name": "Kizimkazi dolphins",
+      "icon": "🐬",
+      "blurb": "Early boats out to swim near pods of dolphins.",
+      "at": [
+        -6.44,
+        39.47
+      ]
+    },
+    "MSC": {
+      "name": "Mangapwani slave caves",
+      "icon": "⛓️",
+      "blurb": "A coral cave where slaves were hidden after the trade was banned.",
+      "at": [
+        -5.98,
+        39.2
+      ]
+    },
     "MWZ": {
       "name": "Mwanza's Bismarck Rock",
       "icon": "🪨",
@@ -515,15 +596,14 @@
         33
       ]
     },
-    "$JEE": {
-      "name": "Safari jeep",
-      "icon": "🚙",
-      "blurb": "Jeep."
-    },
-    "$FLT": {
-      "name": "Bush flight",
-      "icon": "🛩️",
-      "blurb": "Bush flight."
+    "SNI": {
+      "name": "Saanane Island",
+      "icon": "🦎",
+      "blurb": "A tiny national park of rocks and monitor lizards off Mwanza.",
+      "at": [
+        -2.53,
+        32.89
+      ]
     },
     "$FER": {
       "name": "Ferry to Zanzibar",
@@ -539,6 +619,31 @@
       "name": "Dala-dala",
       "icon": "🚐",
       "blurb": "Minibus."
+    },
+    "$FKS": {
+      "name": "Flight Kilimanjaro–Serengeti–Mwanza",
+      "icon": "🛩️",
+      "blurb": "A bush plane hopping to Serengeti airstrips and on to Lake Victoria."
+    },
+    "$FAZ": {
+      "name": "Flight Arusha–Zanzibar–Dar",
+      "icon": "✈️",
+      "blurb": "From the safari country to the coast and the islands."
+    },
+    "$FSP": {
+      "name": "Flight to the southern parks",
+      "icon": "🛩️",
+      "blurb": "A light plane from Dar to the airstrips of Nyerere."
+    },
+    "$LTC": {
+      "name": "Lake Tanganyika charter",
+      "icon": "🛩️",
+      "blurb": "A charter flight west from Ruaha to Katavi and the chimpanzees of Mahale."
+    },
+    "$SJC": {
+      "name": "Safari jeep over the crater highlands",
+      "icon": "🚙",
+      "blurb": "Rough tracks from Ngorongoro to Lake Natron and the Serengeti."
     }
   }
 }

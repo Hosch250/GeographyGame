@@ -74,6 +74,15 @@
         -78.468
       ]
     },
+    "SFR": {
+      "name": "Iglesia de San Francisco",
+      "icon": "⛪",
+      "blurb": "The oldest church in the Americas, on a great cobbled plaza.",
+      "at": [
+        -0.22,
+        -78.515
+      ]
+    },
     "OTA": {
       "name": "Otavalo market",
       "icon": "🧶",
@@ -180,6 +189,24 @@
       "at": [
         -2.54,
         -78.875
+      ]
+    },
+    "COC": {
+      "name": "Cotacachi leather town",
+      "icon": "👜",
+      "blurb": "A street of leather workshops under Cotacachi volcano.",
+      "at": [
+        0.301,
+        -78.266
+      ]
+    },
+    "ANS": {
+      "name": "Antisana condors",
+      "icon": "🦅",
+      "blurb": "Andean condors over the páramo of a glaciered volcano.",
+      "at": [
+        -0.48,
+        -78.14
       ]
     },
     "CUE": {
@@ -299,6 +326,15 @@
         -77.66
       ]
     },
+    "JUC": {
+      "name": "Jumandy caves",
+      "icon": "🕳️",
+      "blurb": "River caves with stalactites near Archidona.",
+      "at": [
+        -0.88,
+        -77.8
+      ]
+    },
     "GYE": {
       "name": "Guayaquil Airport",
       "icon": "✈️",
@@ -387,6 +423,15 @@
       "at": [
         0.505,
         -80.03
+      ]
+    },
+    "FRA": {
+      "name": "Los Frailes beach",
+      "icon": "🏖️",
+      "blurb": "An unspoiled bay in Machalilla National Park.",
+      "at": [
+        -1.493,
+        -80.78
       ]
     },
     "GPS": {
@@ -515,6 +560,33 @@
         -90.45
       ]
     },
+    "GRI": {
+      "name": "Las Grietas swim",
+      "icon": "🏊",
+      "blurb": "A swim in a clear crack in the lava near Puerto Ayora.",
+      "at": [
+        -0.76,
+        -90.33
+      ]
+    },
+    "SNV": {
+      "name": "Sierra Negra volcano",
+      "icon": "🌋",
+      "blurb": "A hike along the rim of one of the world's largest calderas.",
+      "at": [
+        -0.83,
+        -91.17
+      ]
+    },
+    "BTC": {
+      "name": "Black Turtle Cove",
+      "icon": "🐢",
+      "blurb": "A mangrove lagoon of turtles, rays and baby sharks.",
+      "at": [
+        -0.49,
+        -90.29
+      ]
+    },
     "CEV": {
       "name": "Ecuadorian ceviche",
       "icon": "🦐",
@@ -538,11 +610,6 @@
       "icon": "✈️",
       "blurb": "Flights to the islands."
     },
-    "$BUS": {
-      "name": "Andean bus",
-      "icon": "🚌",
-      "blurb": "Buses through the Andes."
-    },
     "$TRN": {
       "name": "Tren Ecuador",
       "icon": "🚂",
@@ -557,6 +624,26 @@
       "name": "Motor canoe",
       "icon": "🛶",
       "blurb": "Amazon canoes."
+    },
+    "$BPA": {
+      "name": "Bus down the Panamericana",
+      "icon": "🚌",
+      "blurb": "Buses down the Avenue of the Volcanoes to Cuenca."
+    },
+    "$BCG": {
+      "name": "Bus Cuenca–Guayaquil",
+      "icon": "🚌",
+      "blurb": "Down from the Andes through El Cajas to the coast."
+    },
+    "$BTE": {
+      "name": "Bus to Tena",
+      "icon": "🚌",
+      "blurb": "Over the Andes and down into the Amazon."
+    },
+    "$ISB": {
+      "name": "Inter-island speedboat",
+      "icon": "🚤",
+      "blurb": "Fast launches between the inhabited islands."
     }
   }
 }

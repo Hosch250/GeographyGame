@@ -128,6 +128,24 @@
         120.89
       ]
     },
+    "MCA": {
+      "name": "Manila Cathedral",
+      "icon": "⛪",
+      "blurb": "A Romanesque cathedral rebuilt eight times after fires, quakes and war.",
+      "at": [
+        14.5915,
+        120.9735
+      ]
+    },
+    "BAM": {
+      "name": "Las Piñas Bamboo Organ",
+      "icon": "🎹",
+      "blurb": "A 19th-century church organ with pipes made of bamboo.",
+      "at": [
+        14.48,
+        120.98
+      ]
+    },
     "BAN": {
       "name": "Banaue rice terraces",
       "icon": "🌾",
@@ -272,6 +290,24 @@
         121.56
       ]
     },
+    "HUN": {
+      "name": "Hundred Islands",
+      "icon": "🏝️",
+      "blurb": "Over a hundred mushroom-shaped islets in the Lingayen Gulf.",
+      "at": [
+        16.2,
+        120.03
+      ]
+    },
+    "PUL": {
+      "name": "Mount Pulag sunrise",
+      "icon": "🌄",
+      "blurb": "A sea of clouds at dawn from Luzon's highest peak.",
+      "at": [
+        16.587,
+        120.887
+      ]
+    },
     "PPS": {
       "name": "Puerto Princesa",
       "icon": "🏙️",
@@ -378,6 +414,15 @@
       "at": [
         8.95,
         119.92
+      ]
+    },
+    "HON": {
+      "name": "Honda Bay island-hopping",
+      "icon": "🚤",
+      "blurb": "Sandbars and reefs off Puerto Princesa.",
+      "at": [
+        9.85,
+        118.78
       ]
     },
     "CEB": {
@@ -560,6 +605,24 @@
         122.37
       ]
     },
+    "GUI": {
+      "name": "Guimaras mangoes",
+      "icon": "🥭",
+      "blurb": "An island said to grow the sweetest mangoes in the world.",
+      "at": [
+        10.59,
+        122.63
+      ]
+    },
+    "BTY": {
+      "name": "Bantayan Island",
+      "icon": "🏖️",
+      "blurb": "Flat, white-sand island north of Cebu.",
+      "at": [
+        11.17,
+        123.73
+      ]
+    },
     "SIA": {
       "name": "Siargao",
       "icon": "🏄",
@@ -605,30 +668,64 @@
         125.4553
       ]
     },
-    "$BAN": {
-      "name": "Bangka boat",
-      "icon": "🚤",
-      "blurb": "Outrigger boats."
+    "SEB": {
+      "name": "Lake Sebu",
+      "icon": "🛶",
+      "blurb": "A highland lake of T'boli weavers and seven waterfalls.",
+      "at": [
+        6.22,
+        124.7
+      ]
     },
     "$TRI": {
       "name": "Tricycle",
       "icon": "🛺",
       "blurb": "Tricycles."
     },
-    "$FER": {
-      "name": "2GO ferry",
-      "icon": "⛴️",
-      "blurb": "Ferries."
-    },
-    "$DOM": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Flights."
-    },
     "$JEE": {
       "name": "Jeepney",
       "icon": "🚙",
       "blurb": "Jeepneys."
+    },
+    "$FMB": {
+      "name": "Flight Manila–Batanes",
+      "icon": "✈️",
+      "blurb": "North to the windswept islands of Batanes."
+    },
+    "$FMP": {
+      "name": "Flight Manila–Puerto Princesa",
+      "icon": "✈️",
+      "blurb": "An hour south-west to Palawan."
+    },
+    "$FCS": {
+      "name": "Flight Cebu–Siargao",
+      "icon": "✈️",
+      "blurb": "A short hop from Cebu to the surf island of Siargao."
+    },
+    "$GMC": {
+      "name": "2GO Manila–Cebu–Cagayan de Oro",
+      "icon": "🛳️",
+      "blurb": "An overnight ferry south through the islands to Mindanao."
+    },
+    "$GCO": {
+      "name": "2GO Manila–Coron",
+      "icon": "🛳️",
+      "blurb": "An overnight ferry to Coron in northern Palawan."
+    },
+    "$BCB": {
+      "name": "Bangka around Cebu and Bohol",
+      "icon": "🛶",
+      "blurb": "Outrigger boats between Cebu, Malapascua and Bohol."
+    },
+    "$FDS": {
+      "name": "Fast craft Dumaguete–Siquijor–Bohol",
+      "icon": "⛴️",
+      "blurb": "Fast ferries from Negros to Siquijor and Bohol."
+    },
+    "$NHB": {
+      "name": "Nautical Highway bus",
+      "icon": "🚌",
+      "blurb": "Buses that roll onto ferries from Manila down to Panay and Boracay."
     }
   }
 }

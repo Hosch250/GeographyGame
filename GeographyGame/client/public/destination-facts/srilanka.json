@@ -560,30 +560,45 @@
         79.76
       ]
     },
-    "$TRN": {
-      "name": "Kandy–Ella train",
-      "icon": "🚂",
-      "blurb": "Train."
-    },
-    "$TUK": {
-      "name": "Tuk-tuk",
-      "icon": "🛺",
-      "blurb": "Tuk-tuk."
-    },
-    "$BUS": {
-      "name": "Local bus",
-      "icon": "🚌",
-      "blurb": "Bus."
-    },
-    "$DRV": {
-      "name": "Car and driver",
-      "icon": "🚗",
-      "blurb": "Driver."
-    },
     "$SEA": {
       "name": "Seaplane",
       "icon": "🛩️",
       "blurb": "Seaplane."
+    },
+    "$MLH": {
+      "name": "Main line to the hills",
+      "icon": "🚆",
+      "blurb": "The slow blue train up through the tea country to Ella."
+    },
+    "$BKD": {
+      "name": "Bus Kandy–Dambulla",
+      "icon": "🚌",
+      "blurb": "North out of the hills to the cave temples."
+    },
+    "$BTA": {
+      "name": "Bus Tangalle–Arugam Bay",
+      "icon": "🚌",
+      "blurb": "Round the south-east past Yala to the surf."
+    },
+    "$DST": {
+      "name": "Driver from Sigiriya to Trincomalee",
+      "icon": "🚗",
+      "blurb": "North-east from the rock fortress to the beaches."
+    },
+    "$TSC": {
+      "name": "Tuk-tuk down the south coast",
+      "icon": "🛺",
+      "blurb": "Along the coast road from Galle to Mirissa."
+    },
+    "$CLG": {
+      "name": "Coast line to Galle",
+      "icon": "🚆",
+      "blurb": "Trains along the sea wall south to Galle and Matara."
+    },
+    "$NLJ": {
+      "name": "Northern line to Jaffna",
+      "icon": "🚆",
+      "blurb": "The Yal Devi north to the Tamil capital."
     }
   }
 }

@@ -57,7 +57,8 @@
   "RWE": { "icon": "⛰️", "blurb": "Hills.", "at": [-2.3400, 29.7500] },
   "LAK": { "icon": "🏞️", "blurb": "A lake.", "at": [-1.8500, 30.3300] },
   "$MOT": { "icon": "🏍️", "blurb": "Moto taxi." },
-  "$BUS": { "icon": "🚌", "blurb": "Bus." },
-  "$HEL": { "icon": "🚁", "blurb": "Helicopter." },
-  "$BOT": { "icon": "⛴️", "blurb": "Boat." }
+  "$BOT": { "icon": "⛴️", "blurb": "Boat." },
+  "$VEX": { "icon": "🚌", "blurb": "Buses north-west to the volcanoes and Lake Kivu.", "at": null },
+  "$BHU": { "icon": "🚌", "blurb": "South to the old royal capital and the university town.", "at": null },
+  "$HAK": { "icon": "🚁", "blurb": "A short flight east to the savannah park.", "at": null }
 }

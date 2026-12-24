@@ -64,9 +64,11 @@
   "BOJ": { "icon": "🌲", "blurb": "A large national park.", "at": [41.8500, 43.3000] },
   "GOR": { "icon": "🏛️", "blurb": "Stalin's birthplace.", "at": [41.9850, 44.1100] },
   "UPL": { "icon": "🏔️", "blurb": "An ancient rock-cut town.", "at": [41.9670, 44.2080] },
-  "$MAR": { "icon": "🚐", "blurb": "Minibuses." },
   "$TRN": { "icon": "🚆", "blurb": "Trains." },
   "$MET": { "icon": "🚇", "blurb": "Metro." },
   "$DOM": { "icon": "🛩️", "blurb": "Small planes to Mestia." },
-  "$TAX": { "icon": "🚕", "blurb": "App taxis." }
+  "$TAX": { "icon": "🚕", "blurb": "App taxis." },
+  "$MKZ": { "icon": "🚐", "blurb": "Minibuses up the Georgian Military Highway.", "at": null },
+  "$MSG": { "icon": "🚐", "blurb": "East into the wine country of Kakheti.", "at": null },
+  "$MKB": { "icon": "🚐", "blurb": "Over the Rikoti Pass between Imereti and the Borjomi gorge.", "at": null }
 }

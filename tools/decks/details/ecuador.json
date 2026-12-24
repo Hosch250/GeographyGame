@@ -59,8 +59,19 @@
   "CEV": { "icon": "🦐", "blurb": "Shrimp in a tomato broth.", "at": [-2.1900, -79.8900] },
   "CHO": { "icon": "🍫", "blurb": "Fine cacao.", "at": [-0.2100, -78.4900] },
   "$FLT": { "icon": "✈️", "blurb": "Flights to the islands." },
-  "$BUS": { "icon": "🚌", "blurb": "Buses through the Andes." },
   "$TRN": { "icon": "🚂", "blurb": "Tourist trains." },
   "$YAC": { "icon": "⛵", "blurb": "A cruise yacht." },
-  "$CAN": { "icon": "🛶", "blurb": "Amazon canoes." }
+  "$CAN": { "icon": "🛶", "blurb": "Amazon canoes." },
+  "SFR": { "icon": "⛪", "blurb": "The oldest church in the Americas, on a great cobbled plaza.", "at": [-0.2200, -78.5150] },
+  "COC": { "icon": "👜", "blurb": "A street of leather workshops under Cotacachi volcano.", "at": [0.3010, -78.2660] },
+  "ANS": { "icon": "🦅", "blurb": "Andean condors over the páramo of a glaciered volcano.", "at": [-0.4800, -78.1400] },
+  "JUC": { "icon": "🕳️", "blurb": "River caves with stalactites near Archidona.", "at": [-0.8800, -77.8000] },
+  "FRA": { "icon": "🏖️", "blurb": "An unspoiled bay in Machalilla National Park.", "at": [-1.4930, -80.7800] },
+  "GRI": { "icon": "🏊", "blurb": "A swim in a clear crack in the lava near Puerto Ayora.", "at": [-0.7600, -90.3300] },
+  "SNV": { "icon": "🌋", "blurb": "A hike along the rim of one of the world's largest calderas.", "at": [-0.8300, -91.1700] },
+  "BTC": { "icon": "🐢", "blurb": "A mangrove lagoon of turtles, rays and baby sharks.", "at": [-0.4900, -90.2900] },
+  "$BPA": { "icon": "🚌", "blurb": "Buses down the Avenue of the Volcanoes to Cuenca.", "at": null },
+  "$BCG": { "icon": "🚌", "blurb": "Down from the Andes through El Cajas to the coast.", "at": null },
+  "$BTE": { "icon": "🚌", "blurb": "Over the Andes and down into the Amazon.", "at": null },
+  "$ISB": { "icon": "🚤", "blurb": "Fast launches between the inhabited islands.", "at": null }
 }

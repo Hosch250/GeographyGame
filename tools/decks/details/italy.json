@@ -60,9 +60,13 @@
   "AGR": { "icon": "🏛️", "blurb": "Greek temples on a ridge.", "at": [37.2900, 13.5850] },
   "SYR": { "icon": "🏛️", "blurb": "A Greek city on an island old town.", "at": [37.0600, 15.2930] },
   "SAR": { "icon": "🏖️", "blurb": "Turquoise water and granite coves.", "at": [41.1000, 9.5400] },
-  "$FRE": { "icon": "🚄", "blurb": "Italy's high-speed trains." },
-  "$REG": { "icon": "🚆", "blurb": "Regional trains to every town." },
   "$FER": { "icon": "⛴️", "blurb": "Ferries to the islands." },
   "$CAR": { "icon": "🚗", "blurb": "A car for the countryside." },
-  "$FLT": { "icon": "🛫", "blurb": "Flights to Sicily and Sardinia." }
+  "$FMN": { "icon": "🚄", "blurb": "Italy's high-speed spine from Milan to Naples.", "at": null },
+  "$FMV": { "icon": "🚄", "blurb": "East across the Po plain to the lagoon.", "at": null },
+  "$FTM": { "icon": "🚄", "blurb": "Under an hour between Piedmont and Lombardy.", "at": null },
+  "$RFP": { "icon": "🚆", "blurb": "Local trains to the coast and the Cinque Terre.", "at": null },
+  "$RRO": { "icon": "🚆", "blurb": "North up the Tiber valley to the hill town.", "at": null },
+  "$FRP": { "icon": "✈️", "blurb": "South to Sicily.", "at": null },
+  "$FMB": { "icon": "✈️", "blurb": "Down to the heel of Italy.", "at": null }
 }

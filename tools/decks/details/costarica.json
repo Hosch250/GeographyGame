@@ -58,8 +58,19 @@
   "CAY": { "icon": "🧗", "blurb": "Rappelling down waterfalls.", "at": [10.4600, -84.6500] },
   "SUR": { "icon": "🏄", "blurb": "A surf lesson on gentle waves.", "at": [10.3000, -85.8380] },
   "TUR": { "icon": "🌙", "blurb": "Watch turtles lay their eggs at night.", "at": [10.5450, -83.5050] },
-  "$SHU": { "icon": "🚐", "blurb": "Tourist shuttle vans." },
   "$CAR": { "icon": "🚙", "blurb": "A 4x4 for unpaved roads." },
   "$BOA": { "icon": "🚤", "blurb": "Boats to remote areas." },
-  "$FLT": { "icon": "🛩️", "blurb": "Small planes between regions." }
+  "$FLT": { "icon": "🛩️", "blurb": "Small planes between regions." },
+  "BAM": { "icon": "🏠", "blurb": "Coffee barons' mansions in San José's old quarter.", "at": [9.9380, -84.0750] },
+  "BDT": { "icon": "💦", "blurb": "Blue Falls and Catarata del Toro in the cloud forest.", "at": [10.2140, -84.2930] },
+  "ATR": { "icon": "🌋", "blurb": "A walk over the lava flows of the 1968 eruption.", "at": [10.4700, -84.7400] },
+  "FLA": { "icon": "🏖️", "blurb": "A curve of pale sand on the Guanacaste coast.", "at": [10.4330, -85.7900] },
+  "BHC": { "icon": "🦇", "blurb": "A ladder down into limestone caverns.", "at": [10.1700, -85.3600] },
+  "ISL": { "icon": "⛓️", "blurb": "An island prison turned national park in the Gulf of Nicoya.", "at": [9.9400, -84.9100] },
+  "CUR": { "icon": "🐒", "blurb": "Monkeys and a quiet beach near Paquera.", "at": [9.7900, -84.9300] },
+  "SIE": { "icon": "🛶", "blurb": "A boat through mangroves on the way to Drake Bay.", "at": [8.8600, -83.4700] },
+  "PUV": { "icon": "🏖️", "blurb": "A palm-fringed cove south of Puerto Viejo.", "at": [9.6400, -82.6900] },
+  "$SAM": { "icon": "🚐", "blurb": "Tourist minibuses to the volcano and the cloud forest.", "at": null },
+  "$SMA": { "icon": "🚐", "blurb": "Down to the Pacific at Quepos.", "at": null },
+  "$SPV": { "icon": "🚐", "blurb": "Over the mountains to the southern Caribbean coast.", "at": null }
 }

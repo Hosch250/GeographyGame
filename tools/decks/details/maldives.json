@@ -62,9 +62,18 @@
   "LIV": { "icon": "🛥️", "blurb": "A dive boat cruising between atolls.", "at": [4.1000, 73.4500] },
   "KIT": { "icon": "🪁", "blurb": "Kitesurfing in a lagoon.", "at": [3.9000, 73.3500] },
   "CAS": { "icon": "🍽️", "blurb": "A private dinner on a deserted island.", "at": [4.3500, 73.4000] },
-  "$SEA": { "icon": "🛩️", "blurb": "Seaplanes from Malé to the resort islands." },
   "$SPE": { "icon": "🚤", "blurb": "Speedboats to nearby islands." },
   "$FER": { "icon": "⛴️", "blurb": "Public ferries between local islands." },
   "$DHO": { "icon": "⛵", "blurb": "Traditional wooden boats." },
-  "$DOM": { "icon": "🛫", "blurb": "Domestic flights to distant atolls." }
+  "NMU": { "icon": "🏛️", "blurb": "Sultans' thrones and coral-stone Buddhist relics in Sultan Park.", "at": [4.1750, 73.5100] },
+  "KDS": { "icon": "🏄", "blurb": "A reef break in South Malé Atoll.", "at": [3.9100, 73.4800] },
+  "KUD": { "icon": "🤿", "blurb": "A small underwater mountain covered in soft corals.", "at": [3.5600, 72.9200] },
+  "KHM": { "icon": "🪨", "blurb": "A mysterious finely cut stone platform from the Buddhist era.", "at": [2.6700, 72.8900] },
+  "GAN": { "icon": "🪖", "blurb": "Relics of the RAF base that stood here until 1976.", "at": [-0.6900, 73.1600] },
+  "CKC": { "icon": "🍛", "blurb": "Fish curry and roshi with a local family.", "at": [4.1800, 73.5000] },
+  "$SBA": { "icon": "🛩️", "blurb": "A seaplane north to Baa Atoll.", "at": null },
+  "$SAR": { "icon": "🛩️", "blurb": "A seaplane west to Ari Atoll.", "at": null },
+  "$FAD": { "icon": "✈️", "blurb": "An hour and a half south across the equator to Gan.", "at": null },
+  "$FHA": { "icon": "✈️", "blurb": "North to the far northern atolls.", "at": null },
+  "$FKL": { "icon": "✈️", "blurb": "South to Laamu Atoll.", "at": null }
 }

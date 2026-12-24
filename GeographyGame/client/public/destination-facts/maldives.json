@@ -128,6 +128,15 @@
         73.514
       ]
     },
+    "NMU": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Sultans' thrones and coral-stone Buddhist relics in Sultan Park.",
+      "at": [
+        4.175,
+        73.51
+      ]
+    },
     "BAN": {
       "name": "Banana Reef",
       "icon": "🐠",
@@ -206,6 +215,15 @@
       "blurb": "A massage above a glass floor over the lagoon.",
       "at": [
         4.29,
+        73.48
+      ]
+    },
+    "KDS": {
+      "name": "Kandooma surf break",
+      "icon": "🏄",
+      "blurb": "A reef break in South Malé Atoll.",
+      "at": [
+        3.91,
         73.48
       ]
     },
@@ -297,6 +315,15 @@
       "at": [
         4.27,
         73.02
+      ]
+    },
+    "KUD": {
+      "name": "Kudarah Thila dive",
+      "icon": "🤿",
+      "blurb": "A small underwater mountain covered in soft corals.",
+      "at": [
+        3.56,
+        72.92
       ]
     },
     "BAA": {
@@ -497,6 +524,24 @@
         73.09
       ]
     },
+    "KHM": {
+      "name": "Kudahuvadhoo mound",
+      "icon": "🪨",
+      "blurb": "A mysterious finely cut stone platform from the Buddhist era.",
+      "at": [
+        2.67,
+        72.89
+      ]
+    },
+    "GAN": {
+      "name": "Gan wartime sites, Addu",
+      "icon": "🪖",
+      "blurb": "Relics of the RAF base that stood here until 1976.",
+      "at": [
+        -0.69,
+        73.16
+      ]
+    },
     "BIO": {
       "name": "Bioluminescent beach",
       "icon": "✨",
@@ -569,10 +614,14 @@
         73.4
       ]
     },
-    "$SEA": {
-      "name": "Seaplane",
-      "icon": "🛩️",
-      "blurb": "Seaplanes from Malé to the resort islands."
+    "CKC": {
+      "name": "Island cooking class",
+      "icon": "🍛",
+      "blurb": "Fish curry and roshi with a local family.",
+      "at": [
+        4.18,
+        73.5
+      ]
     },
     "$SPE": {
       "name": "Speedboat",
@@ -589,10 +638,30 @@
       "icon": "⛵",
       "blurb": "Traditional wooden boats."
     },
-    "$DOM": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Domestic flights to distant atolls."
+    "$SBA": {
+      "name": "Seaplane to Baa",
+      "icon": "🛩️",
+      "blurb": "A seaplane north to Baa Atoll."
+    },
+    "$SAR": {
+      "name": "Seaplane to Ari",
+      "icon": "🛩️",
+      "blurb": "A seaplane west to Ari Atoll."
+    },
+    "$FAD": {
+      "name": "Flight to Addu",
+      "icon": "✈️",
+      "blurb": "An hour and a half south across the equator to Gan."
+    },
+    "$FHA": {
+      "name": "Flight to Hanimaadhoo",
+      "icon": "✈️",
+      "blurb": "North to the far northern atolls."
+    },
+    "$FKL": {
+      "name": "Flight to Kadhdhoo",
+      "icon": "✈️",
+      "blurb": "South to Laamu Atoll."
     }
   }
 }

@@ -7,127 +7,139 @@ export const meta = {
   title: 'Madagascar',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 2.1 (mean 0.77, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.86, 0.3% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
   antananarivo: [
-    ['TNR', 'Ivato Airport', 0.5, 3],
-    ['ROV', 'Rova palace', 0.5, 3],
-    ['ANA', 'Analakely Market', 0.5, 3],
-    ['LAK', 'Lake Anosy', 0.5, 3],
-    ['TSI', 'Tsimbazaza zoo', 0.5, 3],
+    ['TNR', 'Ivato Airport', 0.5, 2],
+    ['ROV', 'Rova palace', 0.5, 2],
+    ['ANA', 'Analakely Market', 0.5, 2],
+    ['LAK', 'Lake Anosy', 0.5, 2],
+    ['TSI', 'Tsimbazaza zoo', 0.5, 2],
     ['ROM', 'Romazava dinner', 0.5, 2, 'pm'],
     ['HIR', 'Hira gasy show', 0.5, 2, 'pm'],
+    ['AFP', 'Andafiavaratra Palace', 0.5, 2],
   ],
   ambohimanga: [
-    ['AMB', 'Ambohimanga', 1, 2],
+    ['AMB', 'Ambohimanga', 1, 1],
   ],
   lemursPark: [
-    ['LEM', 'Lemurs\' Park', 0.5, 2],
+    ['LEM', 'Lemurs\' Park', 0.5, 1],
   ],
   andasibe: [
-    ['AND', 'Andasibe-Mantadia', 1, 3],
-    ['IND', 'Indri call at dawn', 0.5, 2, 'am'],
-    ['NIG', 'Night walk', 0.5, 2, 'pm'],
-    ['VAK', 'Vakona reserve', 1, 3],
+    ['AND', 'Andasibe-Mantadia', 1, 2],
+    ['IND', 'Indri call at dawn', 0.5, 1, 'am'],
+    ['NIG', 'Night walk', 0.5, 1, 'pm'],
+    ['VAK', 'Vakona reserve', 1, 1],
+    ['MIT', 'Mitsinjo reserve', 0.5, 2],
   ],
   pangalanes: [
-    ['PAN', 'Pangalanes Canal', 1, 3],
+    ['PAN', 'Pangalanes Canal', 1, 2],
   ],
   toamasina: [
-    ['TAM', 'Toamasina', 1, 3],
+    ['TAM', 'Toamasina', 1, 2],
   ],
   masoala: [
-    ['MAS', 'Masoala', 1, 3],
-    ['NOS', 'Nosy Mangabe aye-aye', 1, 3],
+    ['MAS', 'Masoala', 1, 2],
+    ['NOS', 'Nosy Mangabe aye-aye', 1, 1],
+    ['MRP', 'Maroantsetra by pirogue', 0.5, 1],
   ],
   sainteMarie: [
-    ['SAI', 'Île Sainte-Marie', 1, 3],
-    ['WHA', 'Humpback whales', 0.5, 3],
+    ['SAI', 'Île Sainte-Marie', 1, 2],
+    ['WHA', 'Humpback whales', 0.5, 1],
     ['PIR', 'Pirate cemetery', 0.5, 2],
+    ['NAT', 'Île aux Nattes', 0.5, 2],
   ],
   nosyBe: [
-    ['NBE', 'Nosy Be', 1, 3],
-    ['LOK', 'Lokobe reserve', 1, 3],
-    ['NOK', 'Nosy Komba', 1, 3],
-    ['NTA', 'Nosy Tanikely snorkel', 1, 3],
-    ['NIR', 'Nosy Iranja', 1, 3],
-    ['YLA', 'Ylang-ylang distillery', 0.5, 3],
+    ['NBE', 'Nosy Be', 1, 2],
+    ['LOK', 'Lokobe reserve', 1, 2],
+    ['NOK', 'Nosy Komba', 1, 2],
+    ['NTA', 'Nosy Tanikely snorkel', 1, 2],
+    ['NIR', 'Nosy Iranja', 1, 2],
+    ['YLA', 'Ylang-ylang distillery', 0.5, 2],
+    ['MPS', 'Mont Passot sunset', 0.5, 1, 'pm'],
   ],
   diegoSuarez: [
-    ['DIE', 'Diego Suarez', 1, 3],
-    ['EME', 'Emerald Sea', 1, 3],
-    ['AMR', 'Amber Mountain', 1, 3],
-    ['TSR', 'Red Tsingy', 1, 3],
+    ['DIE', 'Diego Suarez', 1, 2],
+    ['EME', 'Emerald Sea', 1, 2],
+    ['AMR', 'Amber Mountain', 1, 2],
+    ['TSR', 'Red Tsingy', 1, 2],
+    ['TBA', 'Three Bays', 0.5, 2],
   ],
   ankarana: [
-    ['ANK', 'Ankarana', 1, 3],
+    ['ANK', 'Ankarana', 1, 2],
   ],
   antsirabe: [
-    ['ANT', 'Antsirabe', 1, 3],
-    ['POU', 'Pousse-pousse ride', 0.5, 2],
+    ['ANT', 'Antsirabe', 1, 2],
+    ['POU', 'Pousse-pousse ride', 0.5, 1],
   ],
   ambositra: [
-    ['AMV', 'Ambositra woodcarvers', 1, 3],
-    ['ZAF', 'Zafimaniry villages', 1, 2],
+    ['AMV', 'Ambositra woodcarvers', 1, 2],
+    ['ZAF', 'Zafimaniry villages', 1, 1],
   ],
   ranomafana: [
-    ['RAN', 'Ranomafana', 1, 3],
+    ['RAN', 'Ranomafana', 1, 1],
   ],
   fianarantsoa: [
-    ['FIA', 'Fianarantsoa', 1, 3],
+    ['FIA', 'Fianarantsoa', 1, 2],
   ],
   anjaAndTsaranoro: [
-    ['ANJ', 'Anja community reserve', 1, 3],
-    ['TSA', 'Tsaranoro Valley', 1, 3],
+    ['ANJ', 'Anja community reserve', 1, 1],
+    ['TSA', 'Tsaranoro Valley', 1, 1],
+    ['PBO', 'Andringitra\'s Pic Boby', 1, 1],
   ],
   isalo: [
-    ['ISA', 'Isalo', 1, 3],
-    ['PIS', 'Natural swimming pool', 0.5, 2],
+    ['ISA', 'Isalo', 1, 2],
+    ['PIS', 'Natural swimming pool', 0.5, 1],
     ['WIN', 'Isalo window at sunset', 0.5, 1, 'pm'],
+    ['CDM', 'Canyon des Makis', 0.5, 1],
   ],
   morondava: [
-    ['MOR', 'Morondava', 1, 3],
+    ['MOR', 'Morondava', 1, 1],
     ['BAO', 'Avenue of the Baobabs', 0.5, 1, 'pm'],
   ],
   kirindy: [
-    ['KIR', 'Kirindy forest', 1, 3],
+    ['KIR', 'Kirindy forest', 1, 1],
   ],
   tsingyDeBemaraha: [
-    ['TSB', 'Tsingy de Bemaraha', 1, 3],
+    ['TSB', 'Tsingy de Bemaraha', 1, 1],
     ['MAN', 'Manambolo gorge', 1, 1],
   ],
   tsiribihina: [
-    ['TRT', 'Tsiribihina river trip', 1, 3],
+    ['TRT', 'Tsiribihina river trip', 1, 1],
   ],
   beloSurMer: [
-    ['BEL', 'Belo-sur-Mer', 1, 3],
+    ['BEL', 'Belo-sur-Mer', 1, 1],
   ],
   anjajavy: [
-    ['ANZ', 'Anjajavy', 1, 3],
+    ['ANZ', 'Anjajavy', 1, 1],
   ],
   toliara: [
-    ['TUL', 'Toliara', 1, 3],
+    ['TUL', 'Toliara', 1, 2],
   ],
   ifaty: [
-    ['IFA', 'Ifaty', 1, 3],
-    ['SPI', 'Spiny forest', 1, 3],
+    ['IFA', 'Ifaty', 1, 1],
+    ['SPI', 'Spiny forest', 1, 1],
+    ['REN', 'Reniala baobab forest', 0.5, 1],
   ],
   anakao: [
-    ['ANS', 'Anakao', 1, 3],
-    ['NVE', 'Nosy Ve', 1, 3],
+    ['ANS', 'Anakao', 1, 1],
+    ['NVE', 'Nosy Ve', 1, 1],
+    ['VEZ', 'Vezo fishing pirogue', 0.5, 1],
   ],
   fortDauphin: [
-    ['FOR', 'Fort Dauphin', 1, 3],
-    ['BER', 'Berenty', 1, 3],
+    ['FOR', 'Fort Dauphin', 1, 1],
+    ['BER', 'Berenty', 1, 1],
   ],
   transport: [
-    ['$TAX', 'Taxi-brousse', 1, 3],
-    ['$TRN', 'FCE railway', 1, 3],
-    ['$DOM', 'Tsaradia flight', 0.5, 3],
-    ['$PIR', 'Pirogue', 0.5, 3],
-    ['$XWD', '4x4 with driver', 1, 3],
+    ['$DOM', 'Tsaradia flight', 0.5, 2],
+    ['$PIR', 'Pirogue', 0.5, 2],
+    ['$XWD', '4x4 with driver', 1, 2],
+    ['$TBR', 'Taxi-brousse on the RN7', 1, 2],
+    ['$TRN', 'FCE railway', 1, 1],
+    ['$TBA', 'Taxi-brousse on the RN2', 1, 2],
+    ['$BSM', 'Boat to Sainte-Marie', 0.5, 2],
   ],
 };
 
@@ -150,11 +162,14 @@ export const links = [
   // the southwest coast
   ['TUL', 'IFA'], ['TUL', 'ANS'], ['ANS', 'NVE'], ['IFA', 'SPI'], ['SPI', 'BER'], ['BER', 'FOR'],
   // transport
-  ['$TAX', 'TNR'], ['$TAX', 'ANT'], ['$TAX', 'FIA'], ['$TAX', 'ISA'], ['$TAX', 'TUL'], ['$TAX', 'MOR'],
-  ['$TAX', 'TAM'], ['$TRN', 'FIA'], ['$TRN', 'MAN'], ['$DOM', 'TNR'], ['$DOM', 'NBE'], ['$DOM', 'DIE'],
+  ['$DOM', 'TNR'], ['$DOM', 'NBE'], ['$DOM', 'DIE'],
   ['$DOM', 'SAI'], ['$DOM', 'MOR'], ['$DOM', 'TUL'], ['$DOM', 'FOR'], ['$DOM', 'MAS'], ['$DOM', 'ANZ'],
   ['$PIR', 'TRT'], ['$PIR', 'PAN'], ['$PIR', 'NOS'], ['$PIR', 'NVE'], ['$PIR', 'MAS'], ['$XWD', 'TSB'],
   ['$XWD', 'KIR'], ['$XWD', 'BEL'], ['$XWD', 'AMR'], ['$XWD', 'ANK'], ['$XWD', 'ANZ'],
+  // retune: transport lines and new links
+  ['$TBR', 'antananarivo'], ['$TBR', 'antsirabe'], ['$TBR', 'ambositra'], ['$TBR', 'fianarantsoa'], ['$TBR', 'isalo'], ['$TBR', 'toliara'],
+  // retune: transport lines and new links
+  ['$TRN', 'fianarantsoa'], ['$TRN', 'pangalanes'], ['$TBA', 'antananarivo'], ['$TBA', 'andasibe'], ['$TBA', 'toamasina'], ['$BSM', 'toamasina'], ['$BSM', 'sainteMarie'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

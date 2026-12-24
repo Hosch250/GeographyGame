@@ -92,6 +92,15 @@
         17.08
       ]
     },
+    "HER": {
+      "name": "Heroes' Acre",
+      "icon": "🎖️",
+      "blurb": "A hilltop war memorial with an obelisk and a giant bronze soldier.",
+      "at": [
+        -22.667,
+        17.087
+      ]
+    },
     "SOS": {
       "name": "Sossusvlei",
       "icon": "🏜️",
@@ -236,6 +245,24 @@
         16.54
       ]
     },
+    "NKF": {
+      "name": "Naukluft hike",
+      "icon": "🥾",
+      "blurb": "Kloofs, pools and mountain zebra in the Naukluft mountains.",
+      "at": [
+        -24.26,
+        16.24
+      ]
+    },
+    "BRU": {
+      "name": "Brukkaros crater",
+      "icon": "🌋",
+      "blurb": "A lone volcanic crater rising from the southern plains.",
+      "at": [
+        -25.87,
+        17.79
+      ]
+    },
     "SWA": {
       "name": "Swakopmund",
       "icon": "🏘️",
@@ -342,6 +369,15 @@
       "at": [
         -20.5,
         13.3
+      ]
+    },
+    "OYS": {
+      "name": "Swakopmund jetty oysters",
+      "icon": "🦪",
+      "blurb": "Fresh Walvis Bay oysters at the end of the old jetty.",
+      "at": [
+        -22.675,
+        14.523
       ]
     },
     "SPI": {
@@ -452,6 +488,24 @@
         12.3
       ]
     },
+    "VIN": {
+      "name": "Vingerklip",
+      "icon": "🪨",
+      "blurb": "A 35-metre finger of rock in the Ugab valley.",
+      "at": [
+        -20.39,
+        15.45
+      ]
+    },
+    "BMT": {
+      "name": "Burnt Mountain",
+      "icon": "🔥",
+      "blurb": "A hill of shale baked purple, red and black.",
+      "at": [
+        -20.58,
+        14.39
+      ]
+    },
     "ETO": {
       "name": "Etosha",
       "icon": "🦁",
@@ -551,25 +605,54 @@
         21.6
       ]
     },
-    "$ROO": {
-      "name": "Rooftop-tent 4x4",
-      "icon": "🚙",
-      "blurb": "Self-drive 4x4."
-    },
-    "$FLY": {
-      "name": "Fly-in safari",
-      "icon": "🛩️",
-      "blurb": "Fly-in safari."
+    "ONG": {
+      "name": "Onguma reserve",
+      "icon": "🦁",
+      "blurb": "A private reserve on Etosha's eastern edge.",
+      "at": [
+        -18.74,
+        17.03
+      ]
     },
     "$DES": {
       "name": "Desert Express train",
       "icon": "🚂",
       "blurb": "Train."
     },
-    "$INT": {
-      "name": "Intercape coach",
+    "$FSO": {
+      "name": "Fly-in to Sossusvlei",
+      "icon": "🛩️",
+      "blurb": "A light plane over the Naukluft to the dunes."
+    },
+    "$FSK": {
+      "name": "Fly-in to the Skeleton Coast",
+      "icon": "🛩️",
+      "blurb": "A light plane to remote camps on the Skeleton Coast and the Kunene."
+    },
+    "$ICO": {
+      "name": "Intercape to the coast",
       "icon": "🚌",
-      "blurb": "Coaches."
+      "blurb": "Coaches from Windhoek down to Swakopmund and Walvis Bay."
+    },
+    "$B4L": {
+      "name": "Gravel road B4 to Lüderitz",
+      "icon": "🚙",
+      "blurb": "Long gravel roads across the south to the coast at Lüderitz."
+    },
+    "$IZA": {
+      "name": "Intercape to the Zambezi",
+      "icon": "🚌",
+      "blurb": "North through Otjiwarongo and Grootfontein to the Caprivi Strip."
+    },
+    "$C14": {
+      "name": "4x4 on the C14",
+      "icon": "🚙",
+      "blurb": "Gravel road from the dunes over the Kuiseb to Walvis Bay."
+    },
+    "$C35": {
+      "name": "4x4 on the C35 through Damaraland",
+      "icon": "🚙",
+      "blurb": "Inland past Spitzkoppe and Brandberg to Twyfelfontein."
     }
   }
 }

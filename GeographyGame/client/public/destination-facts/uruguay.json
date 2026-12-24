@@ -110,6 +110,60 @@
         -56.148
       ]
     },
+    "MAG": {
+      "name": "Mercado Agrícola",
+      "icon": "🧺",
+      "blurb": "A restored iron market hall of food stalls and grocers.",
+      "at": [
+        -34.893,
+        -56.176
+      ]
+    },
+    "MCA": {
+      "name": "Carnival Museum",
+      "icon": "🎭",
+      "blurb": "Costumes, drums and murga history by the port.",
+      "at": [
+        -34.906,
+        -56.212
+      ]
+    },
+    "ROD": {
+      "name": "Parque Rodó",
+      "icon": "🌳",
+      "blurb": "A lakeside park with a Sunday fair, near the beach.",
+      "at": [
+        -34.913,
+        -56.166
+      ]
+    },
+    "MNV": {
+      "name": "National Museum of Visual Arts",
+      "icon": "🖼️",
+      "blurb": "Uruguayan painting in Parque Rodó.",
+      "at": [
+        -34.913,
+        -56.152
+      ]
+    },
+    "TGM": {
+      "name": "Torres García Museum",
+      "icon": "🧭",
+      "blurb": "The painter who drew South America upside down.",
+      "at": [
+        -34.9065,
+        -56.202
+      ]
+    },
+    "CER": {
+      "name": "Cerro de Montevideo fortress",
+      "icon": "🏰",
+      "blurb": "A hilltop fort across the bay that gave the city its name.",
+      "at": [
+        -34.887,
+        -56.26
+      ]
+    },
     "COL": {
       "name": "Colonia del Sacramento",
       "icon": "🏘️",
@@ -200,6 +254,51 @@
         -57.53
       ]
     },
+    "RSC": {
+      "name": "Real de San Carlos, Colonia",
+      "icon": "🏟️",
+      "blurb": "An abandoned bullring and pelota court on the Río de la Plata.",
+      "at": [
+        -34.44,
+        -57.83
+      ]
+    },
+    "CON": {
+      "name": "Conchillas",
+      "icon": "🏘️",
+      "blurb": "A brick village built by a British quarry company.",
+      "at": [
+        -34.18,
+        -58.03
+      ]
+    },
+    "DAY": {
+      "name": "Termas del Daymán",
+      "icon": "♨️",
+      "blurb": "Hot spring pools outside Salto.",
+      "at": [
+        -31.45,
+        -57.91
+      ]
+    },
+    "SGD": {
+      "name": "Salto Grande dam",
+      "icon": "⚡",
+      "blurb": "A great dam across the Uruguay River, shared with Argentina.",
+      "at": [
+        -31.27,
+        -57.94
+      ]
+    },
+    "CBK": {
+      "name": "Colonia by bike",
+      "icon": "🚲",
+      "blurb": "Cycling the riverfront and the old town's quiet streets.",
+      "at": [
+        -34.47,
+        -57.84
+      ]
+    },
     "CNL": {
       "name": "Canelones wineries",
       "icon": "🍷",
@@ -279,6 +378,51 @@
       "at": [
         -34.4,
         -55.27
+      ]
+    },
+    "BOU": {
+      "name": "Bodega Bouza",
+      "icon": "🍷",
+      "blurb": "A boutique winery with a vintage car collection.",
+      "at": [
+        -34.79,
+        -56.26
+      ]
+    },
+    "QDC": {
+      "name": "Quebrada de los Cuervos",
+      "icon": "🦅",
+      "blurb": "A hidden green gorge with vultures in the hill country.",
+      "at": [
+        -32.93,
+        -54.46
+      ]
+    },
+    "ARE": {
+      "name": "Cerro Arequita",
+      "icon": "⛰️",
+      "blurb": "A rocky hill with caves and views over the Lavalleja hills.",
+      "at": [
+        -34.28,
+        -55.27
+      ]
+    },
+    "SPE": {
+      "name": "Salto del Penitente",
+      "icon": "💦",
+      "blurb": "A waterfall in the hills east of Minas.",
+      "at": [
+        -34.37,
+        -55
+      ]
+    },
+    "COB": {
+      "name": "Cristo Obrero church, Atlántida",
+      "icon": "⛪",
+      "blurb": "Eladio Dieste's rippling brick church.",
+      "at": [
+        -34.75,
+        -55.85
       ]
     },
     "PIR": {
@@ -425,6 +569,69 @@
         -54.93
       ]
     },
+    "PBA": {
+      "name": "Punta Ballena",
+      "icon": "🌅",
+      "blurb": "A rocky headland between two bays near Punta del Este.",
+      "at": [
+        -34.91,
+        -55.04
+      ]
+    },
+    "PAL": {
+      "name": "La Paloma",
+      "icon": "🏖️",
+      "blurb": "A laid-back surf town under a lighthouse.",
+      "at": [
+        -34.66,
+        -54.16
+      ]
+    },
+    "FSM": {
+      "name": "Fortaleza de San Miguel",
+      "icon": "🏰",
+      "blurb": "A Spanish frontier fort near the Brazilian border.",
+      "at": [
+        -33.69,
+        -53.54
+      ]
+    },
+    "LME": {
+      "name": "Laguna Merín",
+      "icon": "🌊",
+      "blurb": "A huge freshwater lagoon shared with Brazil.",
+      "at": [
+        -32.8,
+        -53.55
+      ]
+    },
+    "AGD": {
+      "name": "Aguas Dulces",
+      "icon": "🏖️",
+      "blurb": "A fishing village of shacks on the Rocha coast.",
+      "at": [
+        -34.27,
+        -53.79
+      ]
+    },
+    "RAL": {
+      "name": "Museo Ralli",
+      "icon": "🖼️",
+      "blurb": "Latin American art in a villa in Punta del Este.",
+      "at": [
+        -34.93,
+        -54.93
+      ]
+    },
+    "FJI": {
+      "name": "José Ignacio lighthouse",
+      "icon": "🗼",
+      "blurb": "A white lighthouse on the point above the village.",
+      "at": [
+        -34.845,
+        -54.636
+      ]
+    },
     "ASA": {
       "name": "Asado",
       "icon": "🔥",
@@ -470,6 +677,33 @@
         -56.2115
       ]
     },
+    "CHO": {
+      "name": "Choripán at a street fair",
+      "icon": "🌭",
+      "blurb": "A chorizo sandwich off the grill.",
+      "at": [
+        -34.895,
+        -56.18
+      ]
+    },
+    "TOF": {
+      "name": "Torta frita",
+      "icon": "🥯",
+      "blurb": "Fried dough eaten on rainy days.",
+      "at": [
+        -34.905,
+        -56.19
+      ]
+    },
+    "GRA": {
+      "name": "Grappamiel",
+      "icon": "🍯",
+      "blurb": "Grappa sweetened with honey.",
+      "at": [
+        -34.907,
+        -56.21
+      ]
+    },
     "$BUQ": {
       "name": "Buquebus",
       "icon": "⛴️",
@@ -489,6 +723,11 @@
       "name": "Bike",
       "icon": "🚲",
       "blurb": "Bike."
+    },
+    "$COP": {
+      "name": "COPSA coast bus",
+      "icon": "🚌",
+      "blurb": "Buses east along the coast to Piriápolis and Punta del Este."
     }
   }
 }

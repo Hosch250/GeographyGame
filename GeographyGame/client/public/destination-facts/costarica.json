@@ -92,6 +92,24 @@
         -83.854
       ]
     },
+    "BAM": {
+      "name": "Barrio Amón walk",
+      "icon": "🏠",
+      "blurb": "Coffee barons' mansions in San José's old quarter.",
+      "at": [
+        9.938,
+        -84.075
+      ]
+    },
+    "BDT": {
+      "name": "Bajos del Toro waterfalls",
+      "icon": "💦",
+      "blurb": "Blue Falls and Catarata del Toro in the cloud forest.",
+      "at": [
+        10.214,
+        -84.293
+      ]
+    },
     "ARE": {
       "name": "Arenal Volcano",
       "icon": "🌋",
@@ -162,6 +180,15 @@
       "at": [
         10.54,
         -84.69
+      ]
+    },
+    "ATR": {
+      "name": "Arenal 1968 trail",
+      "icon": "🌋",
+      "blurb": "A walk over the lava flows of the 1968 eruption.",
+      "at": [
+        10.47,
+        -84.74
       ]
     },
     "MON": {
@@ -290,6 +317,24 @@
         -85.35
       ]
     },
+    "FLA": {
+      "name": "Playa Flamingo",
+      "icon": "🏖️",
+      "blurb": "A curve of pale sand on the Guanacaste coast.",
+      "at": [
+        10.433,
+        -85.79
+      ]
+    },
+    "BHC": {
+      "name": "Barra Honda caves",
+      "icon": "🦇",
+      "blurb": "A ladder down into limestone caverns.",
+      "at": [
+        10.17,
+        -85.36
+      ]
+    },
     "MAL": {
       "name": "Malpaís and Santa Teresa",
       "icon": "🏄",
@@ -389,6 +434,24 @@
         -83.8
       ]
     },
+    "ISL": {
+      "name": "Isla San Lucas",
+      "icon": "⛓️",
+      "blurb": "An island prison turned national park in the Gulf of Nicoya.",
+      "at": [
+        9.94,
+        -84.91
+      ]
+    },
+    "CUR": {
+      "name": "Curú wildlife refuge",
+      "icon": "🐒",
+      "blurb": "Monkeys and a quiet beach near Paquera.",
+      "at": [
+        9.79,
+        -84.93
+      ]
+    },
     "COR": {
       "name": "Corcovado",
       "icon": "🐆",
@@ -432,6 +495,15 @@
       "at": [
         8.65,
         -83.25
+      ]
+    },
+    "SIE": {
+      "name": "Sierpe mangroves",
+      "icon": "🛶",
+      "blurb": "A boat through mangroves on the way to Drake Bay.",
+      "at": [
+        8.86,
+        -83.47
       ]
     },
     "TOT": {
@@ -497,6 +569,15 @@
         -82.655
       ]
     },
+    "PUV": {
+      "name": "Punta Uva beach",
+      "icon": "🏖️",
+      "blurb": "A palm-fringed cove south of Puerto Viejo.",
+      "at": [
+        9.64,
+        -82.69
+      ]
+    },
     "PAC": {
       "name": "Pacuare River rafting",
       "icon": "🚣",
@@ -533,11 +614,6 @@
         -83.505
       ]
     },
-    "$SHU": {
-      "name": "Tourist shuttle",
-      "icon": "🚐",
-      "blurb": "Tourist shuttle vans."
-    },
     "$CAR": {
       "name": "4x4 rental",
       "icon": "🚙",
@@ -552,6 +628,21 @@
       "name": "Small-plane flight",
       "icon": "🛩️",
       "blurb": "Small planes between regions."
+    },
+    "$SAM": {
+      "name": "Shuttle San José–Arenal–Monteverde",
+      "icon": "🚐",
+      "blurb": "Tourist minibuses to the volcano and the cloud forest."
+    },
+    "$SMA": {
+      "name": "Shuttle to Manuel Antonio",
+      "icon": "🚐",
+      "blurb": "Down to the Pacific at Quepos."
+    },
+    "$SPV": {
+      "name": "Shuttle to Puerto Viejo",
+      "icon": "🚐",
+      "blurb": "Over the mountains to the southern Caribbean coast."
     }
   }
 }

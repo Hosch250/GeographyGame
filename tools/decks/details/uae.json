@@ -62,7 +62,18 @@
   "HMB": { "icon": "🚵", "blurb": "Mountain biking.", "at": [24.8100, 56.1200] },
   "$MET": { "icon": "🚇", "blurb": "Metro." },
   "$ETR": { "icon": "🚆", "blurb": "Rail." },
-  "$BUS": { "icon": "🚌", "blurb": "Bus." },
-  "$CAR": { "icon": "🚗", "blurb": "Car." },
-  "$SEA": { "icon": "🛩️", "blurb": "Seaplane." }
+  "$SEA": { "icon": "🛩️", "blurb": "Seaplane." },
+  "SHI": { "icon": "🏛️", "blurb": "Old Dubai's story in the creek-side houses of its rulers.", "at": [25.2690, 55.2930] },
+  "LAM": { "icon": "🏖️", "blurb": "A beach of cafés and murals in Jumeirah.", "at": [25.2300, 55.2530] },
+  "SAD": { "icon": "🐢", "blurb": "A long natural beach where turtles nest.", "at": [24.5450, 54.4350] },
+  "WBW": { "icon": "🎢", "blurb": "An indoor theme park on Yas Island.", "at": [24.4900, 54.5960] },
+  "QAS": { "icon": "🎡", "blurb": "A canal of cafés and the Eye of the Emirates wheel.", "at": [25.3220, 55.3770] },
+  "WSH": { "icon": "🥾", "blurb": "Trails, a dam and pools in the Hajar foothills.", "at": [25.1000, 56.0400] },
+  "KFK": { "icon": "🏟️", "blurb": "A Roman-style amphitheatre beside a bay ringed by mountains.", "at": [25.3500, 56.3500] },
+  "APM": { "icon": "🏰", "blurb": "The home of Sheikh Zayed beside the oasis.", "at": [24.2140, 55.7600] },
+  "$EBD": { "icon": "🚌", "blurb": "Buses down the coast road between the two big cities.", "at": null },
+  "$BSF": { "icon": "🚌", "blurb": "Buses across the mountains to the east coast.", "at": null },
+  "$BHT": { "icon": "🚌", "blurb": "Buses inland to the mountain enclave of Hatta.", "at": null },
+  "$DLW": { "icon": "🚙", "blurb": "A long drive south to the dunes of the Empty Quarter.", "at": null },
+  "$MHF": { "icon": "🚙", "blurb": "Through the Hajar mountains to the Gulf of Oman.", "at": null }
 }

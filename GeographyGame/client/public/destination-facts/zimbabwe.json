@@ -534,11 +534,6 @@
       "icon": "🚐",
       "blurb": "Minibus."
     },
-    "$DOM": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Flight."
-    },
     "$FER": {
       "name": "Kariba ferry",
       "icon": "⛴️",
@@ -548,6 +543,16 @@
       "name": "Steam train dinner",
       "icon": "🚂",
       "blurb": "Steam dinner."
+    },
+    "$FHV": {
+      "name": "Flight Harare–Victoria Falls",
+      "icon": "✈️",
+      "blurb": "An hour west to the falls."
+    },
+    "$FHK": {
+      "name": "Flight Harare–Kariba",
+      "icon": "✈️",
+      "blurb": "A small plane to the lake."
     }
   }
 }

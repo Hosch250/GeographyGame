@@ -65,6 +65,15 @@
         47.525
       ]
     },
+    "AFP": {
+      "name": "Andafiavaratra Palace",
+      "icon": "🏛️",
+      "blurb": "The prime minister's palace, now holding treasures saved from the Rova fire.",
+      "at": [
+        -18.923,
+        47.531
+      ]
+    },
     "AMB": {
       "name": "Ambohimanga",
       "icon": "👑",
@@ -119,6 +128,15 @@
         48.43
       ]
     },
+    "MIT": {
+      "name": "Mitsinjo reserve",
+      "icon": "🐒",
+      "blurb": "A community forest of lemurs and chameleons beside the park.",
+      "at": [
+        -18.935,
+        48.415
+      ]
+    },
     "PAN": {
       "name": "Pangalanes Canal",
       "icon": "🛶",
@@ -155,6 +173,15 @@
         49.76
       ]
     },
+    "MRP": {
+      "name": "Maroantsetra by pirogue",
+      "icon": "🛶",
+      "blurb": "Paddling the rivers and rice fields around the bay town.",
+      "at": [
+        -15.43,
+        49.74
+      ]
+    },
     "SAI": {
       "name": "Île Sainte-Marie",
       "icon": "🏝️",
@@ -180,6 +207,15 @@
       "at": [
         -17.09,
         49.82
+      ]
+    },
+    "NAT": {
+      "name": "Île aux Nattes",
+      "icon": "🏝️",
+      "blurb": "A car-free islet off the tip of Sainte-Marie.",
+      "at": [
+        -17.1,
+        49.81
       ]
     },
     "NBE": {
@@ -236,6 +272,15 @@
         48.25
       ]
     },
+    "MPS": {
+      "name": "Mont Passot sunset",
+      "icon": "🌅",
+      "blurb": "Nosy Be's highest point, over a ring of crater lakes.",
+      "at": [
+        -13.33,
+        48.24
+      ]
+    },
     "DIE": {
       "name": "Diego Suarez",
       "icon": "⚓",
@@ -270,6 +315,15 @@
       "at": [
         -12.47,
         49.41
+      ]
+    },
+    "TBA": {
+      "name": "Three Bays",
+      "icon": "🏖️",
+      "blurb": "Windy bays and empty beaches east of Diego Suarez.",
+      "at": [
+        -12.27,
+        49.35
       ]
     },
     "ANK": {
@@ -353,6 +407,15 @@
         46.77
       ]
     },
+    "PBO": {
+      "name": "Andringitra's Pic Boby",
+      "icon": "⛰️",
+      "blurb": "A climb to Madagascar's second-highest peak.",
+      "at": [
+        -22.19,
+        46.89
+      ]
+    },
     "ISA": {
       "name": "Isalo",
       "icon": "🏜️",
@@ -378,6 +441,15 @@
       "at": [
         -22.62,
         45.35
+      ]
+    },
+    "CDM": {
+      "name": "Canyon des Makis",
+      "icon": "🐒",
+      "blurb": "A narrow canyon where ring-tailed lemurs leap overhead.",
+      "at": [
+        -22.48,
+        45.38
       ]
     },
     "MOR": {
@@ -479,6 +551,15 @@
         43.7
       ]
     },
+    "REN": {
+      "name": "Reniala baobab forest",
+      "icon": "🌳",
+      "blurb": "Spiny forest and fat baobabs, one over a thousand years old.",
+      "at": [
+        -23.13,
+        43.62
+      ]
+    },
     "ANS": {
       "name": "Anakao",
       "icon": "🏖️",
@@ -495,6 +576,15 @@
       "at": [
         -23.64,
         43.6
+      ]
+    },
+    "VEZ": {
+      "name": "Vezo fishing pirogue",
+      "icon": "⛵",
+      "blurb": "Sailing with Vezo fishermen in an outrigger.",
+      "at": [
+        -23.67,
+        43.65
       ]
     },
     "FOR": {
@@ -515,16 +605,6 @@
         46.29
       ]
     },
-    "$TAX": {
-      "name": "Taxi-brousse",
-      "icon": "🚐",
-      "blurb": "Bush taxis."
-    },
-    "$TRN": {
-      "name": "FCE railway",
-      "icon": "🚂",
-      "blurb": "Jungle railway."
-    },
     "$DOM": {
       "name": "Tsaradia flight",
       "icon": "✈️",
@@ -539,6 +619,26 @@
       "name": "4x4 with driver",
       "icon": "🚙",
       "blurb": "4x4 with driver."
+    },
+    "$TBR": {
+      "name": "Taxi-brousse on the RN7",
+      "icon": "🚐",
+      "blurb": "Crowded minibuses down the RN7, the national road from the capital to the south-west coast."
+    },
+    "$TRN": {
+      "name": "FCE railway",
+      "icon": "🚂",
+      "blurb": "An old train down through the rainforest to the coast at Manakara."
+    },
+    "$TBA": {
+      "name": "Taxi-brousse on the RN2",
+      "icon": "🚐",
+      "blurb": "East from the capital through the rainforest to the port."
+    },
+    "$BSM": {
+      "name": "Boat to Sainte-Marie",
+      "icon": "🚤",
+      "blurb": "Up the coast and across to the island."
     }
   }
 }

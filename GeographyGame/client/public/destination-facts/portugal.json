@@ -101,6 +101,15 @@
         -9.114
       ]
     },
+    "LAD": {
+      "name": "Feira da Ladra",
+      "icon": "🛍️",
+      "blurb": "Lisbon's flea market behind São Vicente.",
+      "at": [
+        38.716,
+        -9.127
+      ]
+    },
     "SIN": {
       "name": "Sintra's Pena Palace",
       "icon": "🏰",
@@ -153,6 +162,15 @@
       "at": [
         38.963,
         -9.417
+      ]
+    },
+    "MAF": {
+      "name": "Mafra palace",
+      "icon": "🏰",
+      "blurb": "A vast baroque palace-convent with a famed library.",
+      "at": [
+        38.937,
+        -9.326
       ]
     },
     "OBI": {
@@ -261,6 +279,15 @@
       "at": [
         40.377,
         -8.365
+      ]
+    },
+    "CON": {
+      "name": "Conímbriga Roman ruins",
+      "icon": "🏛️",
+      "blurb": "Mosaic floors of a Roman town.",
+      "at": [
+        40.099,
+        -8.493
       ]
     },
     "OPO": {
@@ -380,6 +407,24 @@
         -8.834
       ]
     },
+    "SBS": {
+      "name": "São Bento station tiles",
+      "icon": "🚉",
+      "blurb": "Twenty thousand blue tiles of Portuguese history.",
+      "at": [
+        41.1455,
+        -8.6105
+      ]
+    },
+    "AMA": {
+      "name": "Amarante",
+      "icon": "🌉",
+      "blurb": "A riverside town with an old bridge and convent sweets.",
+      "at": [
+        41.27,
+        -8.08
+      ]
+    },
     "EVO": {
       "name": "Évora",
       "icon": "🏛️",
@@ -423,6 +468,15 @@
       "at": [
         38.38,
         -8.78
+      ]
+    },
+    "MER": {
+      "name": "Mértola",
+      "icon": "🕌",
+      "blurb": "A hilltop town whose church was once a mosque.",
+      "at": [
+        37.64,
+        -7.66
       ]
     },
     "FAO": {
@@ -497,6 +551,15 @@
         -8.44
       ]
     },
+    "DES": {
+      "name": "Ilha Deserta",
+      "icon": "🏝️",
+      "blurb": "An empty sandbar island off Faro.",
+      "at": [
+        36.96,
+        -7.88
+      ]
+    },
     "FNC": {
       "name": "Madeira's Funchal",
       "icon": "🌺",
@@ -542,15 +605,19 @@
         -25.67
       ]
     },
+    "PSB": {
+      "name": "Porto Santo beach",
+      "icon": "🏖️",
+      "blurb": "Nine kilometres of golden sand near Madeira.",
+      "at": [
+        33.06,
+        -16.34
+      ]
+    },
     "$ALF": {
       "name": "Alfa Pendular train",
       "icon": "🚄",
       "blurb": "Fast trains."
-    },
-    "$CPT": {
-      "name": "CP regional train",
-      "icon": "🚆",
-      "blurb": "Regional trains."
     },
     "$CAR": {
       "name": "Rental car",
@@ -562,10 +629,20 @@
       "icon": "🛥️",
       "blurb": "River boat."
     },
-    "$FLT": {
+    "$RTO": {
+      "name": "Regional to Tomar",
+      "icon": "🚆",
+      "blurb": "Trains up the Tagus valley to the Templar town."
+    },
+    "$ICA": {
+      "name": "Intercity to the Algarve",
+      "icon": "🚆",
+      "blurb": "Across the Tagus and south through the Alentejo."
+    },
+    "$FLI": {
       "name": "Flight to the islands",
       "icon": "✈️",
-      "blurb": "Flights."
+      "blurb": "Out into the Atlantic to Madeira and the Azores."
     }
   }
 }

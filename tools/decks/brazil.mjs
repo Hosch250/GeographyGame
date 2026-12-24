@@ -7,7 +7,7 @@ export const meta = {
   title: 'Brazil',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.77, 0.2% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.81, 0.1% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -17,12 +17,12 @@ export const areas = {
     ['SUG', 'Sugarloaf', 0.5, 1, 'pm'],
     ['COP', 'Copacabana', 0.5, 2],
     ['IPA', 'Ipanema', 0.5, 2],
-    ['ESC', 'Selarón Steps', 0.5, 1],
+    ['ESC', 'Selarón Steps', 0.5, 2],
     ['SAM', 'Lapa samba night', 0.5, 1, 'pm'],
     ['MAR', 'Maracanã football', 0.5, 1, 'pm'],
     ['CAR', 'Carnival parade', 0.5, 1, 'pm'],
     ['TIJ', 'Tijuca Forest', 0.5, 1],
-    ['HAN', 'Hang-gliding', 0.5, 1],
+    ['HAN', 'Hang-gliding', 0.5, 2],
   ],
   rioState: [
     ['PTY', 'Paraty', 1, 1],
@@ -79,13 +79,13 @@ export const areas = {
     ['PIP', 'Pipa', 1, 1],
   ],
   amazon: [
-    ['MAO', 'Manaus Airport', 0.5, 2],
+    ['MAO', 'Manaus Airport', 0.5, 1],
     ['TEA', 'Teatro Amazonas', 0.5, 1],
     ['MEE', 'Meeting of the Waters', 0.5, 1],
     ['LOD', 'Amazon jungle lodge', 1, 1],
     ['DOL', 'Pink river dolphins', 1, 1],
     ['ANA', 'Anavilhanas', 1, 1],
-    ['BEL', 'Belém\'s Ver-o-Peso market', 1, 2],
+    ['BEL', 'Belém\'s Ver-o-Peso market', 1, 1],
     ['ALT', 'Alter do Chão', 1, 1],
   ],
   experiences: [
@@ -94,11 +94,14 @@ export const areas = {
     ['FEJ', 'Feijoada', 0.5, 1],
   ],
   transport: [
-    ['$FLT', 'Domestic flight', 0.5, 2],
-    ['$BUS', 'Overnight bus', 0.5, 1],
     ['$RIV', 'Amazon riverboat', 0.5, 1],
     ['$FER', 'Ferry', 0.5, 1],
     ['$MET', 'Metro', 0.5, 1],
+    ['$FUC', 'Flight up the coast', 0.5, 1],
+    ['$FSM', 'Flight São Paulo–Manaus', 0.5, 1],
+    ['$FBR', 'Flight to Brasília', 0.5, 1],
+    ['$BCV', 'Bus on the Costa Verde', 0.5, 2],
+    ['$BOP', 'Bus to Ouro Preto', 0.5, 2],
   ],
 };
 
@@ -121,12 +124,14 @@ export const links = [
   ['BEL', 'LEN'], ['TRC', 'GIG'], ['CDI', 'BSB'], ['MAO', 'TEA'], ['MAO', 'MEE'], ['MEE', 'LOD'], ['LOD', 'DOL'],
   ['MAO', 'ANA'], ['BEL', 'ALT'],
   // transport
-  ['$FLT', 'GIG'], ['$FLT', 'GRU'], ['$FLT', 'SSA'], ['$FLT', 'MAO'], ['$FLT', 'IGU'], ['$FLT', 'BSB'],
-  ['$FLT', 'REC'], ['$FLT', 'FEN'], ['$FLT', 'BEL'], ['$FLT', 'FLN'], ['$FLT', 'BON'], ['$FLT', 'NAT'],
-  ['$BUS', 'GIG'], ['$BUS', 'GRU'], ['$BUS', 'PTY'], ['$BUS', 'OUR'], ['$BUS', 'SSA'], ['$BUS', 'CUR'],
-  ['$BUS', 'FLN'], ['$BUS', 'REC'], ['$RIV', 'MAO'], ['$RIV', 'LOD'], ['$RIV', 'ANA'], ['$RIV', 'ALT'],
+  
+  ['$RIV', 'MAO'], ['$RIV', 'LOD'], ['$RIV', 'ANA'], ['$RIV', 'ALT'],
   ['$RIV', 'BEL'], ['$FER', 'ILH'], ['$FER', 'MOR'], ['$FER', 'SSA'], ['$FER', 'ILB'], ['$FER', 'PTY'],
   ['$MET', 'GIG'], ['$MET', 'COP'], ['$MET', 'IPA'], ['$MET', 'PAU'], ['$MET', 'GRU'],
+  // retune: transport lines and new links
+  ['$FUC', 'GIG'], ['$FUC', 'SSA'], ['$FUC', 'REC'], ['$FSM', 'GRU'], ['$FSM', 'MAO'], ['$FBR', 'GRU'], ['$FBR', 'BSB'],
+  ['$BCV', 'rioDeJaneiro'], ['$BCV', 'PTY'], ['$BCV', 'ILH'], ['$BCV', 'ILB'], ['$BCV', 'GRU'], ['$BCV', 'PAU'], ['$BCV', 'IBI'],
+  ['$BCV', 'BEC'], ['$BCV', 'MUN'], ['$BOP', 'rioDeJaneiro'], ['$BOP', 'OUR'], ['$BOP', 'TIR'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

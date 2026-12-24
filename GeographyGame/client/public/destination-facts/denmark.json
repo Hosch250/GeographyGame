@@ -173,6 +173,42 @@
         12.57
       ]
     },
+    "GRU": {
+      "name": "Grundtvig's Church",
+      "icon": "⛪",
+      "blurb": "An expressionist church shaped like a giant yellow-brick organ.",
+      "at": [
+        55.716,
+        12.533
+      ]
+    },
+    "BOT": {
+      "name": "Botanical Garden palm house",
+      "icon": "🌴",
+      "blurb": "A Victorian glass palm house in the city centre.",
+      "at": [
+        55.687,
+        12.574
+      ]
+    },
+    "ASS": {
+      "name": "Nørrebro and Assistens Cemetery",
+      "icon": "🪦",
+      "blurb": "Andersen's grave in a park where locals picnic.",
+      "at": [
+        55.691,
+        12.55
+      ]
+    },
+    "KAS": {
+      "name": "Kastellet",
+      "icon": "⭐",
+      "blurb": "A star-shaped fort with grassy ramparts.",
+      "at": [
+        55.691,
+        12.595
+      ]
+    },
     "LOU": {
       "name": "Louisiana Museum",
       "icon": "🖼️",
@@ -272,6 +308,60 @@
         12.443
       ]
     },
+    "MMS": {
+      "name": "M/S Maritime Museum",
+      "icon": "⚓",
+      "blurb": "A museum sunk into an old dry dock at Helsingør.",
+      "at": [
+        56.037,
+        12.615
+      ]
+    },
+    "DRA": {
+      "name": "Dragør old village",
+      "icon": "🏘️",
+      "blurb": "Yellow cottages and cobbled lanes by the sea.",
+      "at": [
+        55.593,
+        12.672
+      ]
+    },
+    "HOR": {
+      "name": "Hornbæk beach",
+      "icon": "🏖️",
+      "blurb": "A sandy beach on the north coast.",
+      "at": [
+        56.092,
+        12.46
+      ]
+    },
+    "LEJ": {
+      "name": "Lejre Land of Legends",
+      "icon": "🛖",
+      "blurb": "Iron Age and Viking villages people still live in.",
+      "at": [
+        55.615,
+        11.967
+      ]
+    },
+    "KOG": {
+      "name": "Køge old town",
+      "icon": "🏘️",
+      "blurb": "Half-timbered houses round a market square.",
+      "at": [
+        55.458,
+        12.182
+      ]
+    },
+    "GIL": {
+      "name": "Gilleleje harbour",
+      "icon": "🐟",
+      "blurb": "A fishing harbour and its smokehouses.",
+      "at": [
+        56.124,
+        12.311
+      ]
+    },
     "ODE": {
       "name": "Odense",
       "icon": "🏘️",
@@ -324,6 +414,51 @@
       "at": [
         55.438,
         10.605
+      ]
+    },
+    "FAA": {
+      "name": "Faaborg",
+      "icon": "🏘️",
+      "blurb": "A cobbled harbour town on the South Funen archipelago.",
+      "at": [
+        55.095,
+        10.242
+      ]
+    },
+    "NYB": {
+      "name": "Nyborg Castle",
+      "icon": "🏰",
+      "blurb": "Where medieval kings met their nobles.",
+      "at": [
+        55.311,
+        10.79
+      ]
+    },
+    "FVL": {
+      "name": "Funen Village",
+      "icon": "🐄",
+      "blurb": "An open-air museum of old farms.",
+      "at": [
+        55.37,
+        10.389
+      ]
+    },
+    "VAL": {
+      "name": "Valdemar's Castle",
+      "icon": "🏰",
+      "blurb": "A baroque manor on Tåsinge.",
+      "at": [
+        55.013,
+        10.621
+      ]
+    },
+    "KER": {
+      "name": "Kerteminde",
+      "icon": "🐬",
+      "blurb": "A fishing town with porpoises in its marine centre.",
+      "at": [
+        55.45,
+        10.66
       ]
     },
     "AAR": {
@@ -506,6 +641,114 @@
         9.55
       ]
     },
+    "EBE": {
+      "name": "Ebeltoft and the frigate Jylland",
+      "icon": "⛵",
+      "blurb": "The world's longest wooden warship, in a town of crooked houses.",
+      "at": [
+        56.195,
+        10.68
+      ]
+    },
+    "RUB": {
+      "name": "Rubjerg Knude lighthouse",
+      "icon": "🗼",
+      "blurb": "A lighthouse that was moved inland on rails to escape a moving dune.",
+      "at": [
+        57.449,
+        9.774
+      ]
+    },
+    "MOL": {
+      "name": "Mols Bjerge",
+      "icon": "⛰️",
+      "blurb": "Rolling heath hills and beaches in a national park.",
+      "at": [
+        56.23,
+        10.57
+      ]
+    },
+    "KOL": {
+      "name": "Koldinghus",
+      "icon": "🏰",
+      "blurb": "A burnt-out royal castle, rebuilt in wood and steel.",
+      "at": [
+        55.491,
+        9.472
+      ]
+    },
+    "HVS": {
+      "name": "Hvide Sande",
+      "icon": "🪁",
+      "blurb": "Kitesurfing between the fjord and the North Sea.",
+      "at": [
+        56,
+        8.13
+      ]
+    },
+    "VIB": {
+      "name": "Viborg Cathedral",
+      "icon": "⛪",
+      "blurb": "Twin towers above Jutland's old capital.",
+      "at": [
+        56.451,
+        9.402
+      ]
+    },
+    "MLS": {
+      "name": "Mønsted limestone mines",
+      "icon": "🕳️",
+      "blurb": "Miles of lit tunnels where cheese now ripens.",
+      "at": [
+        56.456,
+        9.189
+      ]
+    },
+    "RAN": {
+      "name": "Randers Regnskov",
+      "icon": "🦥",
+      "blurb": "Rainforest under three domes.",
+      "at": [
+        56.46,
+        10.036
+      ]
+    },
+    "MAS": {
+      "name": "Men at Sea, Esbjerg",
+      "icon": "🗿",
+      "blurb": "Four nine-metre white figures on the shore.",
+      "at": [
+        55.493,
+        8.414
+      ]
+    },
+    "HIR": {
+      "name": "North Sea Oceanarium, Hirtshals",
+      "icon": "🐠",
+      "blurb": "Sunfish and shoals in a giant tank.",
+      "at": [
+        57.59,
+        9.96
+      ]
+    },
+    "SOR": {
+      "name": "Black sun starlings",
+      "icon": "🐦",
+      "blurb": "Starling flocks over the marshes at dusk.",
+      "at": [
+        55.1,
+        8.7
+      ]
+    },
+    "LAE": {
+      "name": "Læsø salt works",
+      "icon": "🧂",
+      "blurb": "Salt boiled from brine on a quiet Kattegat island.",
+      "at": [
+        57.27,
+        11.01
+      ]
+    },
     "BOR": {
       "name": "Bornholm",
       "icon": "🏝️",
@@ -551,10 +794,23 @@
         -6.79
       ]
     },
-    "$DSB": {
-      "name": "DSB train",
-      "icon": "🚆",
-      "blurb": "Danish trains."
+    "SAS": {
+      "name": "Samsø",
+      "icon": "🚲",
+      "blurb": "A green-energy island of new potatoes and bike paths.",
+      "at": [
+        55.87,
+        10.62
+      ]
+    },
+    "CHO": {
+      "name": "Christiansø",
+      "icon": "🏝️",
+      "blurb": "A fortress islet off Bornholm.",
+      "at": [
+        55.32,
+        15.185
+      ]
     },
     "$BIK": {
       "name": "City bike",
@@ -575,6 +831,11 @@
       "name": "Harbour bus",
       "icon": "🛥️",
       "blurb": "Harbour buses."
+    },
+    "$DSL": {
+      "name": "DSB train",
+      "icon": "🚆",
+      "blurb": "Intercity trains across the Great Belt bridge from Copenhagen to Jutland."
     }
   }
 }

@@ -38,6 +38,60 @@
         174.7779
       ]
     },
+    "PON": {
+      "name": "Ponsonby food",
+      "icon": "🍽️",
+      "blurb": "Auckland's café and restaurant strip.",
+      "at": [
+        -36.855,
+        174.745
+      ]
+    },
+    "DEV": {
+      "name": "Devonport ferry and Mount Victoria",
+      "icon": "⛴️",
+      "blurb": "A short ferry to a Victorian seaside village and its volcano.",
+      "at": [
+        -36.829,
+        174.797
+      ]
+    },
+    "AAG": {
+      "name": "Auckland Art Gallery",
+      "icon": "🖼️",
+      "blurb": "New Zealand's biggest art collection, under a timber canopy.",
+      "at": [
+        -36.851,
+        174.766
+      ]
+    },
+    "KEL": {
+      "name": "Kelly Tarlton's Sea Life",
+      "icon": "🐧",
+      "blurb": "Sharks overhead and king penguins in an old sewage tank.",
+      "at": [
+        -36.847,
+        174.817
+      ]
+    },
+    "MIS": {
+      "name": "Mission Bay",
+      "icon": "🏖️",
+      "blurb": "A city beach with ice cream and views of Rangitoto.",
+      "at": [
+        -36.849,
+        174.833
+      ]
+    },
+    "KRD": {
+      "name": "Karangahape Road",
+      "icon": "🎶",
+      "blurb": "Op shops, bars and late-night eats on K Road.",
+      "at": [
+        -36.858,
+        174.757
+      ]
+    },
     "MTE": {
       "name": "Maungawhau / Mount Eden",
       "icon": "🌋",
@@ -54,6 +108,15 @@
       "at": [
         -36.9,
         174.783
+      ]
+    },
+    "NHT": {
+      "name": "North Head tunnels, Devonport",
+      "icon": "🕳️",
+      "blurb": "Old military tunnels inside a volcano at the harbour mouth.",
+      "at": [
+        -36.827,
+        174.813
       ]
     },
     "WAI": {
@@ -74,6 +137,15 @@
         174.86
       ]
     },
+    "TIR": {
+      "name": "Tiritiri Matangi",
+      "icon": "🐦",
+      "blurb": "A pest-free island where rare birds hop across the path.",
+      "at": [
+        -36.6,
+        174.89
+      ]
+    },
     "PIH": {
       "name": "Piha & the Waitākere Ranges",
       "icon": "🏄",
@@ -81,6 +153,24 @@
       "at": [
         -36.954,
         174.471
+      ]
+    },
+    "KRH": {
+      "name": "Karekare",
+      "icon": "🏖️",
+      "blurb": "A wild black-sand beach below a waterfall.",
+      "at": [
+        -36.987,
+        174.474
+      ]
+    },
+    "MUR": {
+      "name": "Muriwai gannet colony",
+      "icon": "🐦",
+      "blurb": "Thousands of gannets nesting on the cliffs.",
+      "at": [
+        -36.82,
+        174.42
       ]
     },
     "BOI": {
@@ -110,6 +200,33 @@
         172.68
       ]
     },
+    "WTG": {
+      "name": "Waitangi Treaty Grounds",
+      "icon": "📜",
+      "blurb": "Where the Treaty of Waitangi was signed in 1840.",
+      "at": [
+        -35.269,
+        174.08
+      ]
+    },
+    "RUS": {
+      "name": "Russell",
+      "icon": "⚓",
+      "blurb": "Once the 'hellhole of the Pacific', now a sleepy waterfront.",
+      "at": [
+        -35.262,
+        174.122
+      ]
+    },
+    "KER": {
+      "name": "Kerikeri Stone Store",
+      "icon": "🏚️",
+      "blurb": "The country's oldest stone building, by the river basin.",
+      "at": [
+        -35.215,
+        173.963
+      ]
+    },
     "HOT": {
       "name": "Hot Water Beach & Cathedral Cove",
       "icon": "♨️",
@@ -117,6 +234,15 @@
       "at": [
         -36.86,
         175.81
+      ]
+    },
+    "COR": {
+      "name": "Coromandel town & Driving Creek",
+      "icon": "🚂",
+      "blurb": "A potter's narrow-gauge railway up through the bush.",
+      "at": [
+        -36.75,
+        175.5
       ]
     },
     "HOB": {
@@ -135,6 +261,24 @@
       "at": [
         -38.261,
         175.104
+      ]
+    },
+    "RAG": {
+      "name": "Raglan surf",
+      "icon": "🏄",
+      "blurb": "Long left-hand breaks at a laid-back surf town.",
+      "at": [
+        -37.8,
+        174.87
+      ]
+    },
+    "HAM": {
+      "name": "Hamilton Gardens",
+      "icon": "🌸",
+      "blurb": "Themed gardens from Mughal to Tudor to Māori.",
+      "at": [
+        -37.806,
+        175.3
       ]
     },
     "ROT": {
@@ -173,6 +317,42 @@
         176.273
       ]
     },
+    "WHK": {
+      "name": "Whakarewarewa living village",
+      "icon": "🛖",
+      "blurb": "A Māori village that cooks in its hot springs.",
+      "at": [
+        -38.164,
+        176.257
+      ]
+    },
+    "KUI": {
+      "name": "Kuirau Park",
+      "icon": "♨️",
+      "blurb": "A free park of steaming pools in the middle of town.",
+      "at": [
+        -38.13,
+        176.24
+      ]
+    },
+    "POL": {
+      "name": "Polynesian Spa",
+      "icon": "♨️",
+      "blurb": "Hot pools on the shore of Lake Rotorua.",
+      "at": [
+        -38.137,
+        176.258
+      ]
+    },
+    "SKR": {
+      "name": "Skyline Rotorua luge",
+      "icon": "🛷",
+      "blurb": "Ride the gondola up and race the luge down.",
+      "at": [
+        -38.124,
+        176.226
+      ]
+    },
     "TAU": {
       "name": "Lake Taupō & Huka Falls",
       "icon": "💦",
@@ -191,6 +371,24 @@
         175.65
       ]
     },
+    "CRA": {
+      "name": "Craters of the Moon",
+      "icon": "♨️",
+      "blurb": "A steaming walk through a young geothermal field.",
+      "at": [
+        -38.65,
+        176.08
+      ]
+    },
+    "ORA": {
+      "name": "Orakei Korako",
+      "icon": "♨️",
+      "blurb": "A boat across the lake to silica terraces and a cave.",
+      "at": [
+        -38.47,
+        176.15
+      ]
+    },
     "NAP": {
       "name": "Napier Art Deco & Hawke's Bay wineries",
       "icon": "🍷",
@@ -198,6 +396,15 @@
       "at": [
         -39.4928,
         176.912
+      ]
+    },
+    "TEM": {
+      "name": "Te Mata Peak",
+      "icon": "⛰️",
+      "blurb": "A ridge drive with views over the plains and the bay.",
+      "at": [
+        -39.71,
+        176.9
       ]
     },
     "WLG": {
@@ -236,6 +443,33 @@
         174.775
       ]
     },
+    "MVL": {
+      "name": "Mount Victoria lookout",
+      "icon": "🌄",
+      "blurb": "A hilltop view over the harbour and the city.",
+      "at": [
+        -41.296,
+        174.794
+      ]
+    },
+    "PRL": {
+      "name": "Parliament & the Beehive",
+      "icon": "🏛️",
+      "blurb": "A free tour of the round executive wing.",
+      "at": [
+        -41.278,
+        174.777
+      ]
+    },
+    "ORI": {
+      "name": "Oriental Bay",
+      "icon": "🏖️",
+      "blurb": "A sandy waterfront swim close to the city.",
+      "at": [
+        -41.29,
+        174.79
+      ]
+    },
     "ZEA": {
       "name": "Zealandia ecosanctuary",
       "icon": "🦜",
@@ -270,6 +504,15 @@
       "at": [
         -41.513,
         173.955
+      ]
+    },
+    "QCT": {
+      "name": "Queen Charlotte Track",
+      "icon": "🥾",
+      "blurb": "A ridge trail above the Sounds, with bags sent ahead by boat.",
+      "at": [
+        -41.1,
+        174.1
       ]
     },
     "KAI": {
@@ -317,6 +560,33 @@
         172.545
       ]
     },
+    "CGO": {
+      "name": "Christchurch Gondola",
+      "icon": "🚡",
+      "blurb": "A cable car up the Port Hills over Lyttelton Harbour.",
+      "at": [
+        -43.599,
+        172.714
+      ]
+    },
+    "CMU": {
+      "name": "Canterbury Museum",
+      "icon": "🏛️",
+      "blurb": "Moa bones and the Paua Shell House.",
+      "at": [
+        -43.531,
+        172.627
+      ]
+    },
+    "NWB": {
+      "name": "New Brighton pier",
+      "icon": "🌊",
+      "blurb": "A long walk out over the surf.",
+      "at": [
+        -43.506,
+        172.731
+      ]
+    },
     "AKA": {
       "name": "Akaroa & Banks Peninsula",
       "icon": "🐬",
@@ -342,6 +612,15 @@
       "at": [
         -43.388,
         170.183
+      ]
+    },
+    "HOK": {
+      "name": "Hokitika Gorge",
+      "icon": "🏞️",
+      "blurb": "A swing bridge over milky turquoise water.",
+      "at": [
+        -42.955,
+        171.02
       ]
     },
     "LMA": {
@@ -380,6 +659,15 @@
         170.465
       ]
     },
+    "TGB": {
+      "name": "Tasman Glacier boat",
+      "icon": "🧊",
+      "blurb": "A boat among icebergs on a glacier lake.",
+      "at": [
+        -43.69,
+        170.17
+      ]
+    },
     "WAN": {
       "name": "Wānaka & Roys Peak",
       "icon": "🌳",
@@ -387,6 +675,24 @@
       "at": [
         -44.7,
         169.132
+      ]
+    },
+    "PUZ": {
+      "name": "Puzzling World",
+      "icon": "🧩",
+      "blurb": "Leaning towers, illusion rooms and a giant maze.",
+      "at": [
+        -44.694,
+        169.17
+      ]
+    },
+    "WTR": {
+      "name": "That Wānaka Tree",
+      "icon": "🌳",
+      "blurb": "A lone willow growing out of the lake.",
+      "at": [
+        -44.697,
+        169.13
       ]
     },
     "ZQN": {
@@ -434,6 +740,42 @@
         168.835
       ]
     },
+    "EAR": {
+      "name": "TSS Earnslaw cruise",
+      "icon": "🚢",
+      "blurb": "A century-old steamship across Lake Wakatipu.",
+      "at": [
+        -45.033,
+        168.659
+      ]
+    },
+    "GIB": {
+      "name": "Gibbston Valley wineries",
+      "icon": "🍷",
+      "blurb": "Pinot noir and cheese in the Kawarau gorge.",
+      "at": [
+        -45.02,
+        168.92
+      ]
+    },
+    "QTG": {
+      "name": "Queenstown Gardens",
+      "icon": "🌳",
+      "blurb": "A lakeside park with a frisbee golf course.",
+      "at": [
+        -45.036,
+        168.66
+      ]
+    },
+    "FGB": {
+      "name": "Fergburger",
+      "icon": "🍔",
+      "blurb": "The burger queue that never seems to end.",
+      "at": [
+        -45.0317,
+        168.659
+      ]
+    },
     "GLE": {
       "name": "Glenorchy & Paradise",
       "icon": "🏔️",
@@ -479,6 +821,15 @@
         167.72
       ]
     },
+    "KEP": {
+      "name": "Kepler Track day hike",
+      "icon": "🥾",
+      "blurb": "Up through beech forest to the tops above Lake Te Anau.",
+      "at": [
+        -45.43,
+        167.67
+      ]
+    },
     "DUD": {
       "name": "Dunedin & Larnach Castle",
       "icon": "🏰",
@@ -495,6 +846,42 @@
       "at": [
         -45.785,
         170.73
+      ]
+    },
+    "BAS": {
+      "name": "Baldwin Street",
+      "icon": "⬆️",
+      "blurb": "One of the world's steepest residential streets.",
+      "at": [
+        -45.849,
+        170.533
+      ]
+    },
+    "TUN": {
+      "name": "Tunnel Beach",
+      "icon": "🪨",
+      "blurb": "A tunnel cut through the cliff to a hidden cove.",
+      "at": [
+        -45.92,
+        170.46
+      ]
+    },
+    "STC": {
+      "name": "St Clair beach",
+      "icon": "🏄",
+      "blurb": "Surfing and a hot salt-water pool on the esplanade.",
+      "at": [
+        -45.91,
+        170.49
+      ]
+    },
+    "OTM": {
+      "name": "Otago Museum",
+      "icon": "🦋",
+      "blurb": "A tropical butterfly house inside a museum.",
+      "at": [
+        -45.866,
+        170.511
       ]
     },
     "MOE": {
@@ -538,6 +925,21 @@
       "name": "TranzAlpine train (Christchurch–Greymouth)",
       "icon": "🚂",
       "blurb": "One of the world's great train journeys, crossing the Southern Alps over Arthur's Pass to the West Coast."
+    },
+    "$ICM": {
+      "name": "InterCity coach to Milford",
+      "icon": "🚌",
+      "blurb": "Coaches through Te Anau and the Homer Tunnel to Milford Sound."
+    },
+    "$FAQ": {
+      "name": "Flight Auckland–Queenstown",
+      "icon": "✈️",
+      "blurb": "Two hours south to the mountains."
+    },
+    "$CBI": {
+      "name": "Coach to the Bay of Islands",
+      "icon": "🚌",
+      "blurb": "Coaches north to Paihia and the Bay of Islands."
     }
   }
 }

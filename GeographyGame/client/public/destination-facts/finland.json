@@ -173,6 +173,87 @@
         23.516
       ]
     },
+    "SEU": {
+      "name": "Seurasaari open-air museum",
+      "icon": "🏚️",
+      "blurb": "Old farmhouses and a church on a wooded island.",
+      "at": [
+        60.185,
+        24.885
+      ]
+    },
+    "LNM": {
+      "name": "Linnanmäki",
+      "icon": "🎢",
+      "blurb": "A century-old amusement park with a wooden coaster.",
+      "at": [
+        60.188,
+        24.94
+      ]
+    },
+    "HIE": {
+      "name": "Hietaniemi beach",
+      "icon": "🏖️",
+      "blurb": "The city's sandy beach on the western shore.",
+      "at": [
+        60.173,
+        24.9
+      ]
+    },
+    "KAL": {
+      "name": "Kallio bars",
+      "icon": "🍺",
+      "blurb": "Cheap bars and record shops in the old working district.",
+      "at": [
+        60.184,
+        24.95
+      ]
+    },
+    "HAK": {
+      "name": "Hakaniemi market hall",
+      "icon": "🧺",
+      "blurb": "Fish, berries and rye bread under one roof.",
+      "at": [
+        60.179,
+        24.951
+      ]
+    },
+    "KAI": {
+      "name": "Kaivopuisto park",
+      "icon": "🌳",
+      "blurb": "A seaside park of picnics and sea views.",
+      "at": [
+        60.157,
+        24.957
+      ]
+    },
+    "NMF": {
+      "name": "National Museum of Finland",
+      "icon": "🏛️",
+      "blurb": "Finnish history in a castle-like building.",
+      "at": [
+        60.175,
+        24.931
+      ]
+    },
+    "KOR": {
+      "name": "Korkeasaari zoo",
+      "icon": "🐻",
+      "blurb": "Snow leopards and bears on an island.",
+      "at": [
+        60.175,
+        24.985
+      ]
+    },
+    "AMO": {
+      "name": "Amos Rex",
+      "icon": "🖼️",
+      "blurb": "An art museum under domed skylights in a square.",
+      "at": [
+        60.169,
+        24.937
+      ]
+    },
     "TUR": {
       "name": "Turku",
       "icon": "⛪",
@@ -261,6 +342,60 @@
       "at": [
         61.004,
         24.457
+      ]
+    },
+    "TCT": {
+      "name": "Turku Cathedral",
+      "icon": "⛪",
+      "blurb": "Finland's national shrine by the Aura river.",
+      "at": [
+        60.452,
+        22.278
+      ]
+    },
+    "FMA": {
+      "name": "Forum Marinum",
+      "icon": "⚓",
+      "blurb": "Tall ships and a maritime museum on the river.",
+      "at": [
+        60.44,
+        22.25
+      ]
+    },
+    "MMT": {
+      "name": "Moomin Museum, Tampere",
+      "icon": "📚",
+      "blurb": "Tove Jansson's original Moomin drawings.",
+      "at": [
+        61.497,
+        23.766
+      ]
+    },
+    "RAJ": {
+      "name": "Rajaportti sauna",
+      "icon": "🧖",
+      "blurb": "Finland's oldest public sauna still steaming.",
+      "at": [
+        61.5,
+        23.73
+      ]
+    },
+    "KAS": {
+      "name": "Kastelholm castle, Åland",
+      "icon": "🏰",
+      "blurb": "A medieval castle among Åland's farms.",
+      "at": [
+        60.23,
+        20.08
+      ]
+    },
+    "LAH": {
+      "name": "Lahti ski jumps",
+      "icon": "⛷️",
+      "blurb": "Ski jumps you can climb for a view over the lake.",
+      "at": [
+        60.98,
+        25.63
       ]
     },
     "SAV": {
@@ -378,6 +513,51 @@
       "at": [
         61.95,
         28.95
+      ]
+    },
+    "KER": {
+      "name": "Kerimäki church",
+      "icon": "⛪",
+      "blurb": "The world's largest wooden church.",
+      "at": [
+        61.91,
+        29.29
+      ]
+    },
+    "PUI": {
+      "name": "Puijo tower",
+      "icon": "🗼",
+      "blurb": "A tower over endless lakes and forest.",
+      "at": [
+        62.91,
+        27.66
+      ]
+    },
+    "VAL": {
+      "name": "Valamo monastery",
+      "icon": "☦️",
+      "blurb": "An Orthodox monastery with its own winery.",
+      "at": [
+        62.37,
+        28.62
+      ]
+    },
+    "PET": {
+      "name": "Petäjävesi old church",
+      "icon": "⛪",
+      "blurb": "A wooden church on the UNESCO list.",
+      "at": [
+        62.25,
+        25.19
+      ]
+    },
+    "BOM": {
+      "name": "Bomba house, Nurmes",
+      "icon": "🏚️",
+      "blurb": "A Karelian house and pies by Lake Pielinen.",
+      "at": [
+        63.55,
+        29.15
       ]
     },
     "ROV": {
@@ -578,10 +758,86 @@
         27.03
       ]
     },
-    "$VRT": {
-      "name": "VR train",
-      "icon": "🚆",
-      "blurb": "Finland's railway network."
+    "RAN": {
+      "name": "Ranua wildlife park",
+      "icon": "🐻",
+      "blurb": "Polar bears, lynx and wolverines.",
+      "at": [
+        65.93,
+        26.53
+      ]
+    },
+    "OUN": {
+      "name": "Ounasvaara",
+      "icon": "⛷️",
+      "blurb": "Rovaniemi's ski hill, close to town.",
+      "at": [
+        66.5,
+        25.79
+      ]
+    },
+    "AME": {
+      "name": "Lampivaara amethyst mine",
+      "icon": "💜",
+      "blurb": "Dig your own amethyst on a fell top.",
+      "at": [
+        67.1,
+        26.98
+      ]
+    },
+    "LEM": {
+      "name": "Lemmenjoki gold panning",
+      "icon": "🪙",
+      "blurb": "Pan for gold in a wilderness river.",
+      "at": [
+        68.65,
+        25.97
+      ]
+    },
+    "UTS": {
+      "name": "Utsjoki & the Teno river",
+      "icon": "🎣",
+      "blurb": "Salmon fishing on the Norwegian border.",
+      "at": [
+        69.91,
+        27.03
+      ]
+    },
+    "KII": {
+      "name": "Kiilopää fell & smoke sauna",
+      "icon": "🧖",
+      "blurb": "A fell walk and a smoke sauna.",
+      "at": [
+        68.35,
+        27.49
+      ]
+    },
+    "KIL": {
+      "name": "Kilpisjärvi & Saana fell",
+      "icon": "🏔️",
+      "blurb": "The arm of Finland where the highest fells are.",
+      "at": [
+        69.05,
+        20.8
+      ]
+    },
+    "KUK": {
+      "name": "Kukkolankoski rapids",
+      "icon": "🐟",
+      "blurb": "Whitefish netted the old way on the Torne river.",
+      "at": [
+        66,
+        24.07
+      ]
+    },
+    "HOS": {
+      "name": "Hossa national park",
+      "icon": "🛶",
+      "blurb": "Rock paintings and canoe routes.",
+      "at": [
+        65.45,
+        29.6
+      ]
     },
     "$SAN": {
       "name": "Santa Claus Express sleeper",
@@ -602,6 +858,21 @@
       "name": "Finnair domestic flight",
       "icon": "🛫",
       "blurb": "Flights from Helsinki to Lapland."
+    },
+    "$VRN": {
+      "name": "VR main line north",
+      "icon": "🚆",
+      "blurb": "North through Tampere and Oulu to Rovaniemi."
+    },
+    "$VRK": {
+      "name": "VR to Kuopio",
+      "icon": "🚆",
+      "blurb": "North-east into the lakes."
+    },
+    "$FKU": {
+      "name": "Flight to Kuusamo",
+      "icon": "✈️",
+      "blurb": "North-east to the fells of Ruka and Oulanka."
     }
   }
 }

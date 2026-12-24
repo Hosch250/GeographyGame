@@ -578,16 +578,6 @@
         -43.19
       ]
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Flights over the vast country."
-    },
-    "$BUS": {
-      "name": "Overnight bus",
-      "icon": "🚌",
-      "blurb": "Overnight buses."
-    },
     "$RIV": {
       "name": "Amazon riverboat",
       "icon": "🛳️",
@@ -602,6 +592,31 @@
       "name": "Metro",
       "icon": "🚇",
       "blurb": "City metros."
+    },
+    "$FUC": {
+      "name": "Flight up the coast",
+      "icon": "✈️",
+      "blurb": "North from Rio to Salvador and Recife."
+    },
+    "$FSM": {
+      "name": "Flight São Paulo–Manaus",
+      "icon": "✈️",
+      "blurb": "Four hours north-west into the Amazon."
+    },
+    "$FBR": {
+      "name": "Flight to Brasília",
+      "icon": "✈️",
+      "blurb": "Up to the modernist capital on the plateau."
+    },
+    "$BCV": {
+      "name": "Bus on the Costa Verde",
+      "icon": "🚌",
+      "blurb": "Along the green coast between Rio and São Paulo."
+    },
+    "$BOP": {
+      "name": "Bus to Ouro Preto",
+      "icon": "🚌",
+      "blurb": "Inland to the gold towns of Minas Gerais."
     }
   }
 }

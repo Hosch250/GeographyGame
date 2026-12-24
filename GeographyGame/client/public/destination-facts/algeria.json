@@ -110,6 +110,96 @@
         3.061
       ]
     },
+    "VAB": {
+      "name": "Villa Abdeltif",
+      "icon": "🏛️",
+      "blurb": "An Ottoman villa above the bay, home to visiting artists.",
+      "at": [
+        36.75,
+        3.07
+      ]
+    },
+    "PDR": {
+      "name": "Palais des Raïs",
+      "icon": "🏰",
+      "blurb": "Corsair captains' palaces on the seafront below the Casbah.",
+      "at": [
+        36.788,
+        3.064
+      ]
+    },
+    "MSQ": {
+      "name": "Martyrs' Square",
+      "icon": "🕊️",
+      "blurb": "The lower Casbah's busy square by the old mosques.",
+      "at": [
+        36.786,
+        3.063
+      ]
+    },
+    "SAB": {
+      "name": "Sidi Abderrahmane mausoleum",
+      "icon": "🕌",
+      "blurb": "The shrine of Algiers' patron saint, above the Casbah.",
+      "at": [
+        36.789,
+        3.059
+      ]
+    },
+    "MBA": {
+      "name": "National Museum of Fine Arts",
+      "icon": "🖼️",
+      "blurb": "Africa's largest art museum, above the Jardin d'Essai.",
+      "at": [
+        36.747,
+        3.073
+      ]
+    },
+    "DMC": {
+      "name": "Didouche Mourad cafés",
+      "icon": "☕",
+      "blurb": "Coffee and pastries on the city's grand boulevard.",
+      "at": [
+        36.769,
+        3.05
+      ]
+    },
+    "BEO": {
+      "name": "Bab El Oued market",
+      "icon": "🧺",
+      "blurb": "A loud morning market in the old working-class quarter.",
+      "at": [
+        36.793,
+        3.052
+      ]
+    },
+    "MOU": {
+      "name": "Musée du Moudjahid",
+      "icon": "🏛️",
+      "blurb": "The war of independence, under Maqam Echahid.",
+      "at": [
+        36.745,
+        3.07
+      ]
+    },
+    "TEL": {
+      "name": "Telemly stairways",
+      "icon": "🪜",
+      "blurb": "Steep stairs and terraces with views over the white city.",
+      "at": [
+        36.765,
+        3.045
+      ]
+    },
+    "SFJ": {
+      "name": "Sidi Fredj marina",
+      "icon": "⛵",
+      "blurb": "A seaside marina where the French landed in 1830.",
+      "at": [
+        36.76,
+        2.848
+      ]
+    },
     "TIP": {
       "name": "Tipasa",
       "icon": "🏛️",
@@ -153,6 +243,69 @@
       "at": [
         36.711,
         4.045
+      ]
+    },
+    "CCL": {
+      "name": "Cap Carbon lighthouse",
+      "icon": "🗼",
+      "blurb": "One of the world's highest lighthouses, on a cliff by Béjaïa.",
+      "at": [
+        36.775,
+        5.105
+      ]
+    },
+    "YGP": {
+      "name": "Yemma Gouraya park",
+      "icon": "🐒",
+      "blurb": "Forest trails with Barbary macaques above Béjaïa.",
+      "at": [
+        36.76,
+        5.075
+      ]
+    },
+    "AOK": {
+      "name": "Aokas beach and caves",
+      "icon": "🏖️",
+      "blurb": "Beaches and caves along the Béjaïa corniche.",
+      "at": [
+        36.63,
+        5.25
+      ]
+    },
+    "KHE": {
+      "name": "Kherrata gorge",
+      "icon": "🏞️",
+      "blurb": "A road squeezed through a deep canyon.",
+      "at": [
+        36.5,
+        5.28
+      ]
+    },
+    "TIG": {
+      "name": "Tigzirt Roman ruins",
+      "icon": "🏛️",
+      "blurb": "A Roman basilica by a Kabyle fishing port.",
+      "at": [
+        36.89,
+        4.12
+      ]
+    },
+    "AZE": {
+      "name": "Azeffoun",
+      "icon": "⚓",
+      "blurb": "A hill town above coves on the Kabyle coast.",
+      "at": [
+        36.89,
+        4.42
+      ]
+    },
+    "TCY": {
+      "name": "Tichy beach",
+      "icon": "🏖️",
+      "blurb": "Long sands on the Gulf of Béjaïa.",
+      "at": [
+        36.67,
+        5.17
       ]
     },
     "CBR": {
@@ -218,6 +371,51 @@
         6.613
       ]
     },
+    "CIM": {
+      "name": "Cirta Museum",
+      "icon": "🏛️",
+      "blurb": "Numidian and Roman finds from ancient Cirta.",
+      "at": [
+        36.36,
+        6.61
+      ]
+    },
+    "MIL": {
+      "name": "Mila old town",
+      "icon": "🏘️",
+      "blurb": "One of Algeria's oldest towns, with a Roman spring.",
+      "at": [
+        36.45,
+        6.26
+      ]
+    },
+    "SAS": {
+      "name": "Souk El Asser",
+      "icon": "🧺",
+      "blurb": "The old medina market of Constantine.",
+      "at": [
+        36.368,
+        6.612
+      ]
+    },
+    "HMK": {
+      "name": "Hammam Meskoutine",
+      "icon": "♨️",
+      "blurb": "Boiling springs that build stone cascades.",
+      "at": [
+        36.46,
+        7.27
+      ]
+    },
+    "OUA": {
+      "name": "Djebel El Ouahch forest",
+      "icon": "🌲",
+      "blurb": "Pine woods and lakes above the city.",
+      "at": [
+        36.37,
+        6.66
+      ]
+    },
     "ORN": {
       "name": "Oran",
       "icon": "🎶",
@@ -252,6 +450,69 @@
       "at": [
         35.698,
         -0.635
+      ]
+    },
+    "SEH": {
+      "name": "Sidi El Houari quarter",
+      "icon": "🏚️",
+      "blurb": "Oran's Spanish and Ottoman old town by the port.",
+      "at": [
+        35.705,
+        -0.648
+      ]
+    },
+    "FDM": {
+      "name": "Front de Mer, Oran",
+      "icon": "🌅",
+      "blurb": "The seafront boulevard above the port at sunset.",
+      "at": [
+        35.7,
+        -0.64
+      ]
+    },
+    "PNO": {
+      "name": "Place du 1er Novembre",
+      "icon": "🎭",
+      "blurb": "Oran's grand square and its opera house.",
+      "at": [
+        35.703,
+        -0.65
+      ]
+    },
+    "AND": {
+      "name": "Les Andalouses beach",
+      "icon": "🏖️",
+      "blurb": "A sandy bay west of Oran.",
+      "at": [
+        35.76,
+        -0.83
+      ]
+    },
+    "GMT": {
+      "name": "Great Mosque of Tlemcen",
+      "icon": "🕌",
+      "blurb": "An Almoravid mosque with carved stucco domes.",
+      "at": [
+        34.882,
+        -1.31
+      ]
+    },
+    "MAN": {
+      "name": "Mansourah ruins",
+      "icon": "🏛️",
+      "blurb": "The broken minaret of a besieging Marinid city.",
+      "at": [
+        34.87,
+        -1.34
+      ]
+    },
+    "LST": {
+      "name": "Lalla Setti plateau",
+      "icon": "🚡",
+      "blurb": "A cable car up to the park above Tlemcen.",
+      "at": [
+        34.87,
+        -1.32
       ]
     },
     "GHD": {
@@ -297,6 +558,60 @@
       "at": [
         29.263,
         0.23
+      ]
+    },
+    "KSM": {
+      "name": "Ksar of Melika",
+      "icon": "🕌",
+      "blurb": "A hilltop M'zab town of the Ghardaïa pentapolis.",
+      "at": [
+        32.49,
+        3.69
+      ]
+    },
+    "TAG": {
+      "name": "Taghit dunes",
+      "icon": "🏜️",
+      "blurb": "A ksar beneath the giant dunes of the Grand Erg Occidental.",
+      "at": [
+        30.92,
+        -2.03
+      ]
+    },
+    "GMS": {
+      "name": "Ghardaïa market square",
+      "icon": "🧺",
+      "blurb": "Carpets and spices under the old town's minaret.",
+      "at": [
+        32.49,
+        3.67
+      ]
+    },
+    "TKS": {
+      "name": "Ksar of Taghit",
+      "icon": "🏚️",
+      "blurb": "A mud-brick village below the great dunes.",
+      "at": [
+        30.92,
+        -2.03
+      ]
+    },
+    "FOG": {
+      "name": "Timimoun's foggaras",
+      "icon": "💧",
+      "blurb": "Ancient underground channels that water the oasis.",
+      "at": [
+        29.26,
+        0.23
+      ]
+    },
+    "BAB": {
+      "name": "Beni Abbès",
+      "icon": "🌴",
+      "blurb": "A white oasis town where the dunes meet the river.",
+      "at": [
+        30.13,
+        -2.17
       ]
     },
     "DJM": {
@@ -380,15 +695,113 @@
         7.75
       ]
     },
-    "$SNF": {
-      "name": "SNTF train",
-      "icon": "🚆",
-      "blurb": "Trains along the coast from Oran through Algiers to Constantine."
+    "BSA": {
+      "name": "Bou Saâda oasis",
+      "icon": "🌴",
+      "blurb": "The city of happiness, an oasis painted by Dinet.",
+      "at": [
+        35.21,
+        4.18
+      ]
     },
-    "$AIR": {
-      "name": "Air Algérie flight",
-      "icon": "🛫",
-      "blurb": "Flights from Algiers to the Sahara."
+    "KBH": {
+      "name": "Kalâa of Beni Hammad",
+      "icon": "🏰",
+      "blurb": "The ruined first capital of the Hammadid dynasty.",
+      "at": [
+        35.813,
+        4.79
+      ]
+    },
+    "MED": {
+      "name": "Medracen mausoleum",
+      "icon": "⚱️",
+      "blurb": "A round Numidian royal tomb older than Carthage's fall.",
+      "at": [
+        35.73,
+        6.44
+      ]
+    },
+    "EKP": {
+      "name": "El Kala National Park",
+      "icon": "🦢",
+      "blurb": "Lakes, cork oak forest and beaches on the Tunisian border.",
+      "at": [
+        36.89,
+        8.44
+      ]
+    },
+    "CHE": {
+      "name": "Chréa cedar forest",
+      "icon": "🌲",
+      "blurb": "Atlas cedars and macaques in the hills above Blida.",
+      "at": [
+        36.43,
+        2.88
+      ]
+    },
+    "TDR": {
+      "name": "Tadrart Rouge",
+      "icon": "🏜️",
+      "blurb": "Red dunes and rock art in the far south-east.",
+      "at": [
+        24.4,
+        10
+      ]
+    },
+    "ASF": {
+      "name": "Aïn Sefra dunes",
+      "icon": "🏜️",
+      "blurb": "Dunes that reach into a town in the Saharan Atlas.",
+      "at": [
+        32.75,
+        -0.58
+      ]
+    },
+    "BAU": {
+      "name": "Basilica of St Augustine, Annaba",
+      "icon": "⛪",
+      "blurb": "A basilica above the ruins where Augustine was bishop.",
+      "at": [
+        36.889,
+        7.747
+      ]
+    },
+    "DJA": {
+      "name": "Djanet",
+      "icon": "🏜️",
+      "blurb": "The oasis town at the gateway to the Tassili.",
+      "at": [
+        24.55,
+        9.48
+      ]
+    },
+    "TAM": {
+      "name": "Tamanrasset market",
+      "icon": "🐪",
+      "blurb": "Tuareg silver and camel traders in the deep south.",
+      "at": [
+        22.79,
+        5.52
+      ]
+    },
+    "BIS": {
+      "name": "Biskra palm groves",
+      "icon": "🌴",
+      "blurb": "Date palms by the thousand at the Sahara's door.",
+      "at": [
+        34.85,
+        5.73
+      ]
+    },
+    "SER": {
+      "name": "Seraïdi above Annaba",
+      "icon": "⛰️",
+      "blurb": "A mountain village with the whole bay below.",
+      "at": [
+        36.91,
+        7.67
+      ]
     },
     "$LOU": {
       "name": "Louage",
@@ -399,6 +812,26 @@
       "name": "Algiers metro and tram",
       "icon": "🚇",
       "blurb": "The metro from the Grande Poste and the tram along the bay."
+    },
+    "$SAO": {
+      "name": "SNTF Algiers–Oran",
+      "icon": "🚆",
+      "blurb": "Trains west along the coastal plain to Oran."
+    },
+    "$SEL": {
+      "name": "SNTF east line",
+      "icon": "🚆",
+      "blurb": "Trains east through Kabylie, with a branch to Béjaïa, on to Constantine."
+    },
+    "$FDS": {
+      "name": "Flight to the deep south",
+      "icon": "✈️",
+      "blurb": "Air Algérie to Ghardaïa and on to Tamanrasset for the Hoggar."
+    },
+    "$TCD": {
+      "name": "Taxi collectif to Djémila",
+      "icon": "🚕",
+      "blurb": "Shared taxis out of Constantine to the Roman ruins."
     }
   }
 }

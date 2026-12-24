@@ -83,6 +83,15 @@
         151.29
       ]
     },
+    "RBG": {
+      "name": "Royal Botanic Garden and Mrs Macquarie's Chair",
+      "icon": "🌺",
+      "blurb": "Harbourside gardens and a sandstone seat facing the Opera House.",
+      "at": [
+        -33.8642,
+        151.2166
+      ]
+    },
     "BYR": {
       "name": "Byron Bay",
       "icon": "🌊",
@@ -207,6 +216,15 @@
       "at": [
         -39.03,
         146.32
+      ]
+    },
+    "PBR": {
+      "name": "Puffing Billy",
+      "icon": "🚂",
+      "blurb": "A steam train through the fern gullies of the Dandenongs.",
+      "at": [
+        -37.91,
+        145.35
       ]
     },
     "BNE": {
@@ -335,6 +353,42 @@
         145.46
       ]
     },
+    "MAG": {
+      "name": "Magnetic Island koalas",
+      "icon": "🐨",
+      "blurb": "Wild koalas in the gums on an island off Townsville.",
+      "at": [
+        -19.15,
+        146.85
+      ]
+    },
+    "CGO": {
+      "name": "Carnarvon Gorge",
+      "icon": "🏞️",
+      "blurb": "A sandstone gorge of palms and Aboriginal rock art.",
+      "at": [
+        -25.07,
+        148.23
+      ]
+    },
+    "LEI": {
+      "name": "Lady Elliot Island",
+      "icon": "🐢",
+      "blurb": "A coral cay of manta rays and turtles at the reef's southern end.",
+      "at": [
+        -24.113,
+        152.715
+      ]
+    },
+    "MOS": {
+      "name": "Mossman Gorge",
+      "icon": "🌿",
+      "blurb": "Clear pools in the Daintree with Kuku Yalanji guides.",
+      "at": [
+        -16.47,
+        145.33
+      ]
+    },
     "ULU": {
       "name": "Uluru at sunset",
       "icon": "🌇",
@@ -378,6 +432,15 @@
       "at": [
         -23.698,
         133.8807
+      ]
+    },
+    "WMR": {
+      "name": "West MacDonnell Ranges",
+      "icon": "⛰️",
+      "blurb": "Gaps, gorges and waterholes west of Alice Springs.",
+      "at": [
+        -23.7,
+        132.7
       ]
     },
     "DRW": {
@@ -506,6 +569,15 @@
         113.72
       ]
     },
+    "FRE": {
+      "name": "Fremantle",
+      "icon": "⚓",
+      "blurb": "A port town of markets, breweries and a convict prison.",
+      "at": [
+        -32.056,
+        115.746
+      ]
+    },
     "HBA": {
       "name": "Hobart's MONA",
       "icon": "🖼️",
@@ -542,20 +614,10 @@
         147.851
       ]
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Domestic flights connect cities thousands of kilometers apart."
-    },
     "$GHN": {
       "name": "The Ghan",
       "icon": "🚂",
       "blurb": "The legendary train between Adelaide and Darwin, through the Red Centre."
-    },
-    "$CMV": {
-      "name": "Campervan",
-      "icon": "🚐",
-      "blurb": "A campervan for the open road, with campsites under the stars."
     },
     "$FER": {
       "name": "Ferry",
@@ -566,6 +628,36 @@
       "name": "Spirit of Tasmania",
       "icon": "🛳️",
       "blurb": "The overnight car ferry across Bass Strait from Melbourne to Tasmania."
+    },
+    "$FEC": {
+      "name": "Flight up the east coast",
+      "icon": "✈️",
+      "blurb": "Australia's busiest air corridor."
+    },
+    "$FCT": {
+      "name": "Flight to the Centre and the Top End",
+      "icon": "✈️",
+      "blurb": "Into the outback to Alice Springs and on to Darwin."
+    },
+    "$FPE": {
+      "name": "Flight across to Perth",
+      "icon": "✈️",
+      "blurb": "Four hours across the continent to the west coast."
+    },
+    "$ECC": {
+      "name": "East coast campervan",
+      "icon": "🚐",
+      "blurb": "A campervan up the Pacific coast from Byron Bay to Noosa."
+    },
+    "$CEW": {
+      "name": "Campervan up the Explorer's Way",
+      "icon": "🚐",
+      "blurb": "The Stuart Highway north from Adelaide through the outback to Alice Springs."
+    },
+    "$SQT": {
+      "name": "Spirit of Queensland train",
+      "icon": "🚆",
+      "blurb": "The tilt train up the coast from Brisbane to Cairns."
     }
   }
 }

@@ -57,8 +57,11 @@
   "KAP": { "icon": "🗻", "blurb": "Volcanic spires rising from the plain.", "at": [10.5100, 13.6100] },
   "MAO": { "icon": "🏘️", "blurb": "The Far North's capital.", "at": [10.5910, 14.3160] },
   "WAZ": { "icon": "🐘", "blurb": "A savanna park of elephants.", "at": [11.2000, 14.6000] },
-  "$BUS": { "icon": "🚌", "blurb": "Agency buses between cities." },
   "$MOT": { "icon": "🏍️", "blurb": "Motorbike taxis." },
   "$CAM": { "icon": "🚂", "blurb": "The sleeper train north." },
-  "$DOM": { "icon": "🛫", "blurb": "Domestic flights." }
+  "$DOM": { "icon": "🛫", "blurb": "Domestic flights." },
+  "$BDY": { "icon": "🚌", "blurb": "Agency buses between the port and the capital.", "at": null },
+  "$BGF": { "icon": "🚌", "blurb": "Up into the highlands to Bamenda.", "at": null },
+  "$BBU": { "icon": "🚌", "blurb": "To the foot of Mount Cameroon and the coast at Limbe.", "at": null },
+  "$BKR": { "icon": "🚌", "blurb": "South to the beaches and falls at Kribi.", "at": null }
 }

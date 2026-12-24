@@ -164,6 +164,42 @@
         85.307
       ]
     },
+    "KOP": {
+      "name": "Kopan Monastery",
+      "icon": "☸️",
+      "blurb": "A hilltop Tibetan monastery that teaches Buddhism to visitors.",
+      "at": [
+        27.742,
+        85.362
+      ]
+    },
+    "ASA": {
+      "name": "Asan Tole market",
+      "icon": "🧺",
+      "blurb": "A medieval crossroads of spice, grain and temple stalls.",
+      "at": [
+        27.707,
+        85.311
+      ]
+    },
+    "CHC": {
+      "name": "Chandragiri cable car",
+      "icon": "🚡",
+      "blurb": "A ride up to a Himalayan panorama on the valley rim.",
+      "at": [
+        27.68,
+        85.213
+      ]
+    },
+    "NMB": {
+      "name": "Namobuddha",
+      "icon": "🙏",
+      "blurb": "A hilltop monastery where the Buddha is said to have fed a tigress.",
+      "at": [
+        27.57,
+        85.585
+      ]
+    },
     "PKR": {
       "name": "Pokhara",
       "icon": "🏞️",
@@ -326,6 +362,42 @@
         84.408
       ]
     },
+    "IMM": {
+      "name": "International Mountain Museum",
+      "icon": "🏔️",
+      "blurb": "The story of the Himalaya's peaks, peoples and climbers.",
+      "at": [
+        28.186,
+        83.979
+      ]
+    },
+    "GUP": {
+      "name": "Gupteshwor cave",
+      "icon": "🕳️",
+      "blurb": "A cave temple below Davis Falls, with the water roaring through.",
+      "at": [
+        28.189,
+        83.959
+      ]
+    },
+    "MHT": {
+      "name": "Mardi Himal trek",
+      "icon": "🥾",
+      "blurb": "A ridge trek through rhododendron forest to the foot of Machhapuchhre.",
+      "at": [
+        28.42,
+        83.9
+      ]
+    },
+    "TAT": {
+      "name": "Tatopani hot springs",
+      "icon": "♨️",
+      "blurb": "Riverside hot pools on the old trekking route.",
+      "at": [
+        28.49,
+        83.65
+      ]
+    },
     "LUA": {
       "name": "Lukla",
       "icon": "🛬",
@@ -398,6 +470,15 @@
         88.15
       ]
     },
+    "ADB": {
+      "name": "Ama Dablam base camp",
+      "icon": "⛺",
+      "blurb": "A side trek to the base of the Khumbu's most graceful peak.",
+      "at": [
+        27.86,
+        86.86
+      ]
+    },
     "LAN": {
       "name": "Langtang Valley",
       "icon": "🏔️",
@@ -441,6 +522,15 @@
       "at": [
         28.38,
         81.5
+      ]
+    },
+    "HEL": {
+      "name": "Helambu trek",
+      "icon": "🥾",
+      "blurb": "Hyolmo villages and monasteries a short drive from Kathmandu.",
+      "at": [
+        28.03,
+        85.55
       ]
     },
     "CHI": {
@@ -506,30 +596,64 @@
         85.9263
       ]
     },
-    "$MTN": {
-      "name": "Mountain flight",
-      "icon": "🛩️",
-      "blurb": "Flights to mountain airstrips."
+    "KOS": {
+      "name": "Koshi Tappu bird reserve",
+      "icon": "🦅",
+      "blurb": "Wetlands on the Koshi river, full of migrating birds and wild water buffalo.",
+      "at": [
+        26.65,
+        87
+      ]
     },
     "$TOU": {
       "name": "Tourist bus",
       "icon": "🚌",
       "blurb": "Tourist buses between the cities."
     },
-    "$JEE": {
-      "name": "Shared jeep",
-      "icon": "🚙",
-      "blurb": "Shared jeeps on mountain roads."
-    },
-    "$POR": {
-      "name": "Porter",
-      "icon": "🎒",
-      "blurb": "A porter carries your pack on the trails."
-    },
     "$RAF": {
       "name": "Trishuli rafting",
       "icon": "🚣",
       "blurb": "Rafting down the Trishuli River."
+    },
+    "$FLU": {
+      "name": "Flight to Lukla",
+      "icon": "🛩️",
+      "blurb": "A short flight to one of the world's most dramatic airstrips."
+    },
+    "$FPO": {
+      "name": "Flight to Pokhara",
+      "icon": "✈️",
+      "blurb": "Half an hour along the Himalaya to Pokhara."
+    },
+    "$FNP": {
+      "name": "Flight to Nepalgunj",
+      "icon": "✈️",
+      "blurb": "West to Nepalgunj, the way to Bardia."
+    },
+    "$JBJ": {
+      "name": "Jeep Beni–Jomsom",
+      "icon": "🚙",
+      "blurb": "Shared jeeps up the Kali Gandaki gorge to Jomsom and Mustang."
+    },
+    "$JSY": {
+      "name": "Jeep to Syabrubesi",
+      "icon": "🚙",
+      "blurb": "North from Kathmandu to the Langtang trailheads."
+    },
+    "$NBJ": {
+      "name": "Night bus to Janakpur",
+      "icon": "🚌",
+      "blurb": "Down to the plains and the city of Sita."
+    },
+    "$FBH": {
+      "name": "Flight to Bhadrapur",
+      "icon": "✈️",
+      "blurb": "East to the tea hills of Ilam."
+    },
+    "$POR": {
+      "name": "Porter in the Khumbu",
+      "icon": "🎒",
+      "blurb": "A Sherpa porter carries your bag up the trail from Lukla."
     }
   }
 }

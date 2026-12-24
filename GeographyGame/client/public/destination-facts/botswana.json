@@ -83,6 +83,33 @@
         26.75
       ]
     },
+    "GDS": {
+      "name": "Gaborone Dam sunset",
+      "icon": "🌅",
+      "blurb": "Sundowners over the reservoir at the edge of the capital.",
+      "at": [
+        -24.7,
+        25.93
+      ]
+    },
+    "MNY": {
+      "name": "Manyana rock paintings",
+      "icon": "🎨",
+      "blurb": "Faded San paintings of giraffes and eland under a rock overhang.",
+      "at": [
+        -24.76,
+        25.6
+      ]
+    },
+    "PHU": {
+      "name": "Phuthadikobo Museum, Mochudi",
+      "icon": "🏛️",
+      "blurb": "A hilltop school turned museum in a Bakgatla village.",
+      "at": [
+        -24.41,
+        26.13
+      ]
+    },
     "MUB": {
       "name": "Maun",
       "icon": "🛩️",
@@ -218,6 +245,33 @@
         22.6
       ]
     },
+    "GCW": {
+      "name": "Gcwihaba caves",
+      "icon": "🦇",
+      "blurb": "Remote dripstone caves in the Kalahari, home to bats.",
+      "at": [
+        -20.02,
+        21.35
+      ]
+    },
+    "TIG": {
+      "name": "Panhandle tiger fishing",
+      "icon": "🎣",
+      "blurb": "Fishing for fierce tigerfish where the river enters the Delta.",
+      "at": [
+        -18.3,
+        21.9
+      ]
+    },
+    "OBR": {
+      "name": "Maun's Old Bridge",
+      "icon": "🌉",
+      "blurb": "A riverside bar and camp on the Thamalakane.",
+      "at": [
+        -19.99,
+        23.42
+      ]
+    },
     "BBK": {
       "name": "Kasane",
       "icon": "🛬",
@@ -288,6 +342,15 @@
       "at": [
         -17.82,
         25.13
+      ]
+    },
+    "PRT": {
+      "name": "Kasane baobab prison tree",
+      "icon": "🌳",
+      "blurb": "A hollow baobab once used as a jail.",
+      "at": [
+        -17.81,
+        25.15
       ]
     },
     "CKG": {
@@ -407,6 +470,42 @@
         20.6
       ]
     },
+    "GHZ": {
+      "name": "Ghanzi San dance",
+      "icon": "🔥",
+      "blurb": "A San healing dance around the fire.",
+      "at": [
+        -21.69,
+        21.65
+      ]
+    },
+    "JAC": {
+      "name": "Jack's Camp",
+      "icon": "⛺",
+      "blurb": "A tented camp of antiques on the edge of the pans.",
+      "at": [
+        -20.49,
+        25.23
+      ]
+    },
+    "KHU": {
+      "name": "Khutse Game Reserve",
+      "icon": "🦁",
+      "blurb": "Fossil riverbeds and pans in the southern Kalahari.",
+      "at": [
+        -23.35,
+        24.6
+      ]
+    },
+    "GWE": {
+      "name": "Gweta village",
+      "icon": "🛖",
+      "blurb": "A village of baobabs at the gateway to the pans.",
+      "at": [
+        -20.2,
+        25.26
+      ]
+    },
     "TUL": {
       "name": "Tuli Block",
       "icon": "🪨",
@@ -479,10 +578,23 @@
         27.4
       ]
     },
-    "$BSH": {
-      "name": "Bush plane",
-      "icon": "🛩️",
-      "blurb": "Small planes fly between remote camps."
+    "LEP": {
+      "name": "Lepokole hills rock art",
+      "icon": "🎨",
+      "blurb": "Granite hills with San paintings and old stone walls.",
+      "at": [
+        -21.78,
+        28.35
+      ]
+    },
+    "OPA": {
+      "name": "Old Palapye ruins",
+      "icon": "🏚️",
+      "blurb": "The ruined church of King Khama III's 1890s capital.",
+      "at": [
+        -22.65,
+        27.13
+      ]
     },
     "$SEL": {
       "name": "Self-drive 4x4",
@@ -494,15 +606,30 @@
       "icon": "🛶",
       "blurb": "A dugout canoe between delta camps."
     },
-    "$BUS": {
-      "name": "Intercity bus",
-      "icon": "🚌",
-      "blurb": "Buses between the towns."
-    },
     "$KAZ": {
       "name": "Kazungula ferry and bridge",
       "icon": "🌉",
       "blurb": "The bridge to Zambia where four countries meet."
+    },
+    "$BPL": {
+      "name": "Bush plane",
+      "icon": "🛩️",
+      "blurb": "Light planes from Maun to Kalahari and pan camps."
+    },
+    "$A1B": {
+      "name": "A1 bus Gaborone–Francistown",
+      "icon": "🚌",
+      "blurb": "North up the main road through Palapye to Francistown."
+    },
+    "$BNM": {
+      "name": "Bus Nata–Maun",
+      "icon": "🚌",
+      "blurb": "West along the edge of the pans to Maun."
+    },
+    "$BNK": {
+      "name": "Bus Nata–Kasane",
+      "icon": "🚌",
+      "blurb": "North through mopane bush to the Chobe."
     }
   }
 }

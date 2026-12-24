@@ -63,5 +63,15 @@
   "$JET": { "icon": "🚌", "blurb": "Buses." },
   "$CAR": { "icon": "🚗", "blurb": "The King's Highway." },
   "$HOR": { "icon": "🐎", "blurb": "Horses to the Siq." },
-  "$TRN": { "icon": "🚂", "blurb": "Ottoman railway." }
+  "$TRN": { "icon": "🚂", "blurb": "Ottoman railway." },
+  "WJC": { "icon": "🌿", "blurb": "A café and nature centre with views over the old city.", "at": [31.9540, 35.9330] },
+  "NYM": { "icon": "⛲", "blurb": "A Roman public fountain in downtown Amman.", "at": [31.9500, 35.9330] },
+  "IAA": { "icon": "🏛️", "blurb": "A Hellenistic palace of huge stone blocks west of Amman.", "at": [31.9130, 35.7520] },
+  "LOT": { "icon": "🕳️", "blurb": "A Byzantine monastery round the cave of Lot.", "at": [31.0480, 35.4970] },
+  "WHS": { "icon": "🥾", "blurb": "Wading up a canyon of hot springs and palms.", "at": [30.9500, 35.5300] },
+  "PKC": { "icon": "🍲", "blurb": "Cooking mezze and maqluba with local cooks.", "at": [30.3230, 35.4790] },
+  "JHA": { "icon": "⛰️", "blurb": "A long climb to Aaron's tomb on Petra's highest peak.", "at": [30.3170, 35.4040] },
+  "BER": { "icon": "🏖️", "blurb": "A beach club with a house reef on the Red Sea.", "at": [29.4500, 34.9740] },
+  "$MDH": { "icon": "🚐", "blurb": "Minibuses south from Wadi Musa to Rum and the Red Sea.", "at": null },
+  "$FAA": { "icon": "✈️", "blurb": "A short hop south to the Red Sea.", "at": null }
 }

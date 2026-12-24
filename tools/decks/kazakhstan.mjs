@@ -7,7 +7,7 @@ export const meta = {
   title: 'Kazakhstan',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.9 (mean 0.73, 0.4% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.70, 0.1% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -29,7 +29,7 @@ export const areas = {
     ['ART', 'Ile-Alatau hike', 1, 2],
   ],
   southeast: [
-    ['CHA', 'Charyn Canyon', 1, 2],
+    ['CHA', 'Charyn Canyon', 1, 1],
     ['VAL', 'Valley of Castles', 0.5, 1],
     ['KOL', 'Kolsai Lakes', 1, 1],
     ['KAI', 'Kaindy sunken forest', 1, 1],
@@ -40,21 +40,21 @@ export const areas = {
     ['KAP', 'Kapchagay', 1, 2],
     ['ASS', 'Assy Plateau', 1, 2],
     ['TUR', 'Turgen waterfalls', 1, 1],
-    ['BAL', 'Lake Balkhash', 1, 2],
+    ['BAL', 'Lake Balkhash', 1, 1],
   ],
   astana: [
     ['NQZ', 'Astana Airport', 0.5, 2],
     ['BAY', 'Bayterek', 0.5, 2],
-    ['KHA', 'Khan Shatyr', 0.5, 1],
+    ['KHA', 'Khan Shatyr', 0.5, 2],
     ['PEA', 'Palace of Peace', 0.5, 1],
     ['NUR', 'Nur-Astana Mosque', 0.5, 1],
-    ['HAZ', 'Hazret Sultan Mosque', 0.5, 1],
-    ['EXP', 'Nur Alem sphere', 0.5, 1],
-    ['NMK', 'National Museum', 0.5, 1],
-    ['BUR', 'Burabay lakes', 1, 2],
+    ['HAZ', 'Hazret Sultan Mosque', 0.5, 2],
+    ['EXP', 'Nur Alem sphere', 0.5, 2],
+    ['NMK', 'National Museum', 0.5, 2],
+    ['BUR', 'Burabay lakes', 1, 1],
     ['KOR', 'Korgalzhyn flamingos', 1, 1],
-    ['ALZ', 'ALZHIR memorial', 0.5, 2],
-    ['KAR', 'Karaganda', 1, 2],
+    ['ALZ', 'ALZHIR memorial', 0.5, 1],
+    ['KAR', 'Karaganda', 1, 1],
     ['KAL', 'Karlag museum', 0.5, 1],
   ],
   south: [
@@ -86,10 +86,13 @@ export const areas = {
   ],
   transport: [
     ['$TAL', 'Talgo train', 1, 1],
-    ['$SLP', 'Sleeper train', 1, 1],
     ['$MAR', 'Marshrutka', 0.5, 1],
-    ['$DOM', 'Domestic flight', 0.5, 1],
     ['$OFF', 'Off-road jeep', 1, 1],
+    ['$SAB', 'Sleeper Almaty–Balkhash–Astana', 1, 2],
+    ['$SAT', 'Sleeper Almaty–Taraz–Aral', 1, 2],
+    ['$FAK', 'Flight to Aktau', 0.5, 1],
+    ['$FAL', 'Flight to the Altai', 0.5, 1],
+    ['$TBU', 'Train to Burabay', 1, 1],
   ],
 };
 
@@ -113,11 +116,31 @@ export const links = [
   // the east
   ['KAT', 'BEL'], ['KAT', 'MAR'],
   // transport
-  ['$TAL', 'ALA'], ['$TAL', 'NQZ'], ['$TAL', 'SHM'], ['$TAL', 'TUK'], ['$TAL', 'KAR'], ['$SLP', 'ALA'],
-  ['$SLP', 'NQZ'], ['$SLP', 'TAR'], ['$SLP', 'BAI'], ['$SLP', 'ARL'], ['$SLP', 'BAL'], ['$MAR', 'ALA'],
-  ['$MAR', 'ZEN'], ['$MAR', 'MED'], ['$MAR', 'KAP'], ['$MAR', 'SHM'], ['$DOM', 'ALA'], ['$DOM', 'NQZ'],
-  ['$DOM', 'AKT'], ['$DOM', 'SHM'], ['$DOM', 'KAT'], ['$OFF', 'MAN'], ['$OFF', 'BOZ'], ['$OFF', 'ARL'],
+  ['$TAL', 'ALA'], ['$TAL', 'NQZ'], ['$TAL', 'SHM'], ['$TAL', 'TUK'], ['$TAL', 'KAR'], 
+  ['$MAR', 'ALA'],
+  ['$MAR', 'ZEN'], ['$MAR', 'MED'], ['$MAR', 'KAP'], ['$MAR', 'SHM'], 
+  ['$OFF', 'MAN'], ['$OFF', 'BOZ'], ['$OFF', 'ARL'],
   ['$OFF', 'BEL'], ['$OFF', 'ASS'],
+  // retune: transport lines and new links
+  ['$SAB', 'almaty'], ['$SAB', 'BAL'], ['$SAB', 'KAR'], ['$SAB', 'KAL'], ['$SAB', 'NQZ'], ['$SAB', 'BAY'], ['$SAB', 'KHA'],
+  ['$SAB', 'PEA'], ['$SAB', 'NUR'], ['$SAB', 'HAZ'], ['$SAB', 'EXP'], ['$SAB', 'NMK'], ['$SAT', 'almaty'], ['$SAT', 'TAR'],
+  ['$SAT', 'BAI'], ['$SAT', 'ARL'], ['$FAK', 'ALA'], ['$FAK', 'AKT'], ['$FAL', 'NQZ'], ['$FAL', 'KAT'],
+  // retune: transport lines and new links
+  ['$TBU', 'NQZ'], ['$TBU', 'BAY'], ['$TBU', 'KHA'], ['$TBU', 'PEA'], ['$TBU', 'NUR'], ['$TBU', 'HAZ'], ['$TBU', 'EXP'],
+  ['$TBU', 'NMK'], ['$TBU', 'BUR'],
+];
+// Links balance.mjs cut to make the deck hard enough (cut.mjs).
+export const cuts = [
+  ['CHA', 'ALT'], ['CHA', 'SIN'], ['CHA', 'BAL'], ['VAL', 'ALT'], ['VAL', 'SIN'], ['VAL', 'BAL'], ['KOL', 'ALT'], ['KOL', 'SIN'],
+  ['KOL', 'BAL'], ['KAI', 'ALT'], ['KAI', 'SIN'], ['KAI', 'BAL'], ['SAT', 'ALT'], ['SAT', 'SIN'], ['SAT', 'BAL'], ['TUR', 'ALT'],
+  ['TUR', 'SIN'], ['TUR', 'BAL'], ['BAL', 'ALT'], ['BAL', 'SIN'], ['BAL', 'TAM'], ['BAL', 'KAP'], ['BAL', 'ASS'], ['NQZ', 'BUR'],
+  ['NQZ', 'KAR'], ['NQZ', 'KAL'], ['BAY', 'BUR'], ['BAY', 'KAR'], ['BAY', 'KAL'], ['KHA', 'BUR'], ['KHA', 'KAR'], ['KHA', 'KAL'],
+  ['PEA', 'BUR'], ['PEA', 'KAR'], ['PEA', 'KAL'], ['NUR', 'BUR'], ['NUR', 'KAR'], ['NUR', 'KAL'], ['HAZ', 'BUR'], ['HAZ', 'KAR'],
+  ['HAZ', 'KAL'], ['EXP', 'BUR'], ['EXP', 'KAR'], ['EXP', 'KAL'], ['NMK', 'BUR'], ['NMK', 'KAR'], ['NMK', 'KAL'], ['ALZ', 'BUR'],
+  ['ALZ', 'KAR'], ['ALZ', 'KAL'], ['KOR', 'BUR'], ['KOR', 'KAR'], ['KOR', 'KAL'], ['BUR', 'KAR'], ['BUR', 'KAL'], ['BAI', 'SHM'],
+  ['BAI', 'SAI'], ['BAI', 'AKS'], ['BAI', 'TUK'], ['BAI', 'YAS'], ['BAI', 'OTR'], ['BAI', 'SAU'], ['BAI', 'ARS'], ['BAI', 'TAR'],
+  ['TAR', 'TUK'], ['TAR', 'YAS'], ['TAR', 'OTR'], ['TAR', 'SAU'], ['TAR', 'ARS'], ['ARL', 'AKT'], ['ARL', 'CAS'], ['ARL', 'MAN'],
+  ['ARL', 'BOZ'], ['ARL', 'TUS'], ['ARL', 'SHA'], ['ARL', 'BEK'],
 ];
 
-export const buildDeck = (counts) => makeDeck(areas, links, counts);
+export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

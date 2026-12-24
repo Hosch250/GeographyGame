@@ -128,6 +128,87 @@
         31.128
       ]
     },
+    "MUI": {
+      "name": "Al-Muizz Street",
+      "icon": "🕌",
+      "blurb": "A medieval street of mosques, madrasas and sabils.",
+      "at": [
+        30.05,
+        31.262
+      ]
+    },
+    "ITM": {
+      "name": "Ibn Tulun Mosque",
+      "icon": "🕌",
+      "blurb": "A vast 9th-century mosque with a spiral minaret.",
+      "at": [
+        30.0288,
+        31.2495
+      ]
+    },
+    "CTW": {
+      "name": "Cairo Tower at sunset",
+      "icon": "🌇",
+      "blurb": "A lattice tower on Gezira island with views to the pyramids.",
+      "at": [
+        30.0459,
+        31.2243
+      ]
+    },
+    "AZH": {
+      "name": "Al-Azhar Park",
+      "icon": "🌳",
+      "blurb": "Gardens with a view of the city's minarets.",
+      "at": [
+        30.04,
+        31.264
+      ]
+    },
+    "MAN": {
+      "name": "Manial Palace",
+      "icon": "🏛️",
+      "blurb": "A prince's palace of tiles and banyan trees.",
+      "at": [
+        30.027,
+        31.229
+      ]
+    },
+    "ZAM": {
+      "name": "Zamalek cafés",
+      "icon": "☕",
+      "blurb": "Leafy streets and cafés on the Nile island.",
+      "at": [
+        30.06,
+        31.22
+      ]
+    },
+    "BAB": {
+      "name": "Bab Zuweila",
+      "icon": "🕌",
+      "blurb": "A medieval gate you can climb for the view.",
+      "at": [
+        30.043,
+        31.258
+      ]
+    },
+    "GAY": {
+      "name": "Gayer-Anderson Museum",
+      "icon": "🏠",
+      "blurb": "Two Ottoman houses filled with curiosities.",
+      "at": [
+        30.028,
+        31.25
+      ]
+    },
+    "AMR": {
+      "name": "Mosque of Amr ibn al-As",
+      "icon": "🕌",
+      "blurb": "The first mosque in Africa.",
+      "at": [
+        30.01,
+        31.233
+      ]
+    },
     "SAQ": {
       "name": "Saqqara and the Step Pyramid",
       "icon": "🔺",
@@ -173,6 +254,33 @@
         30.043
       ]
     },
+    "WNM": {
+      "name": "Wadi Natrun monasteries",
+      "icon": "⛪",
+      "blurb": "Desert monasteries where Coptic monks have lived since the 4th century.",
+      "at": [
+        30.32,
+        30.35
+      ]
+    },
+    "SER": {
+      "name": "The Serapeum",
+      "icon": "🐂",
+      "blurb": "Tunnels of giant sarcophagi for sacred bulls.",
+      "at": [
+        29.875,
+        31.213
+      ]
+    },
+    "TUN": {
+      "name": "Tunis village pottery",
+      "icon": "🏺",
+      "blurb": "A potters' village above Lake Qarun.",
+      "at": [
+        29.42,
+        30.55
+      ]
+    },
     "ALX": {
       "name": "Alexandria's Bibliotheca",
       "icon": "📚",
@@ -216,6 +324,51 @@
       "at": [
         29.203,
         25.5195
+      ]
+    },
+    "MON": {
+      "name": "Montaza Palace gardens",
+      "icon": "🌴",
+      "blurb": "A royal palace in gardens by the sea.",
+      "at": [
+        31.29,
+        30.016
+      ]
+    },
+    "CRN": {
+      "name": "Corniche fish dinner",
+      "icon": "🐟",
+      "blurb": "Pick your fish and have it grilled by the sea.",
+      "at": [
+        31.21,
+        29.89
+      ]
+    },
+    "POM": {
+      "name": "Pompey's Pillar",
+      "icon": "🏛️",
+      "blurb": "A single Roman column on the old temple hill.",
+      "at": [
+        31.182,
+        29.896
+      ]
+    },
+    "ROS": {
+      "name": "Rosetta",
+      "icon": "📜",
+      "blurb": "The Nile-mouth town of Ottoman houses, and the stone.",
+      "at": [
+        31.4,
+        30.42
+      ]
+    },
+    "SHA": {
+      "name": "Shali fortress, Siwa",
+      "icon": "🏚️",
+      "blurb": "A melting mud-brick town in the oasis.",
+      "at": [
+        29.205,
+        25.52
       ]
     },
     "LXR": {
@@ -297,6 +450,51 @@
       "at": [
         26.185,
         31.919
+      ]
+    },
+    "CDM": {
+      "name": "Colossi of Memnon",
+      "icon": "🗿",
+      "blurb": "Two giant seated statues of Amenhotep III on the west bank.",
+      "at": [
+        25.7206,
+        32.6104
+      ]
+    },
+    "HOW": {
+      "name": "Howard Carter's House",
+      "icon": "🏠",
+      "blurb": "Where Tutankhamun's tomb was found from.",
+      "at": [
+        25.73,
+        32.61
+      ]
+    },
+    "DEM": {
+      "name": "Deir el-Medina",
+      "icon": "🏘️",
+      "blurb": "The village of the tomb builders.",
+      "at": [
+        25.728,
+        32.601
+      ]
+    },
+    "VOQ": {
+      "name": "Valley of the Queens",
+      "icon": "👑",
+      "blurb": "Painted tombs of queens and princes.",
+      "at": [
+        25.728,
+        32.593
+      ]
+    },
+    "MUS": {
+      "name": "Luxor Museum",
+      "icon": "🏛️",
+      "blurb": "Small, superb and quiet.",
+      "at": [
+        25.707,
+        32.644
       ]
     },
     "CRU": {
@@ -425,6 +623,51 @@
         31.626
       ]
     },
+    "TON": {
+      "name": "Tombs of the Nobles",
+      "icon": "⚱️",
+      "blurb": "Rock tombs of Aswan's governors high on the west bank.",
+      "at": [
+        24.1,
+        32.89
+      ]
+    },
+    "SIM": {
+      "name": "Monastery of St Simeon",
+      "icon": "⛪",
+      "blurb": "A desert monastery reached by camel.",
+      "at": [
+        24.095,
+        32.875
+      ]
+    },
+    "AGA": {
+      "name": "Aga Khan Mausoleum",
+      "icon": "🕌",
+      "blurb": "A tomb on a hill above the river.",
+      "at": [
+        24.09,
+        32.877
+      ]
+    },
+    "KAL": {
+      "name": "Kalabsha temple",
+      "icon": "🏛️",
+      "blurb": "A temple moved stone by stone above the dam.",
+      "at": [
+        23.96,
+        32.86
+      ]
+    },
+    "SOU": {
+      "name": "Aswan souk",
+      "icon": "🧺",
+      "blurb": "Spices, baskets and hibiscus by the river.",
+      "at": [
+        24.09,
+        32.9
+      ]
+    },
     "WHD": {
       "name": "White Desert camping",
       "icon": "🏜️",
@@ -459,6 +702,33 @@
       "at": [
         25.5,
         29
+      ]
+    },
+    "KGA": {
+      "name": "Kharga Oasis",
+      "icon": "🌴",
+      "blurb": "Temples and a Christian necropolis in the desert.",
+      "at": [
+        25.44,
+        30.55
+      ]
+    },
+    "FAR": {
+      "name": "Farafra",
+      "icon": "🏜️",
+      "blurb": "A small oasis and its hot spring.",
+      "at": [
+        27.06,
+        27.97
+      ]
+    },
+    "CRY": {
+      "name": "Crystal Mountain",
+      "icon": "💎",
+      "blurb": "A ridge of quartz in the open desert.",
+      "at": [
+        27.65,
+        28.43
       ]
     },
     "HRG": {
@@ -551,6 +821,69 @@
         33.68
       ]
     },
+    "WGM": {
+      "name": "Wadi El Gemal",
+      "icon": "🐪",
+      "blurb": "A desert park of acacias, gazelles and mangroves south of Marsa Alam.",
+      "at": [
+        24.68,
+        35.08
+      ]
+    },
+    "RAG": {
+      "name": "Ras Abu Galum",
+      "icon": "🏖️",
+      "blurb": "A Bedouin protected area of reefs reached on foot or by camel.",
+      "at": [
+        28.62,
+        34.55
+      ]
+    },
+    "NUW": {
+      "name": "Nuweiba",
+      "icon": "🏖️",
+      "blurb": "Beach huts on the Gulf of Aqaba.",
+      "at": [
+        29.03,
+        34.66
+      ]
+    },
+    "TPO": {
+      "name": "Three Pools, Dahab",
+      "icon": "🤿",
+      "blurb": "Easy snorkelling over a reef shelf.",
+      "at": [
+        28.43,
+        34.46
+      ]
+    },
+    "NAA": {
+      "name": "Naama Bay",
+      "icon": "🌃",
+      "blurb": "Sharm's promenade of cafés and dive shops.",
+      "at": [
+        27.91,
+        34.33
+      ]
+    },
+    "HMA": {
+      "name": "Hurghada marina",
+      "icon": "⛵",
+      "blurb": "Boats and seafood on the harbour front.",
+      "at": [
+        27.23,
+        33.84
+      ]
+    },
+    "ABD": {
+      "name": "Abu Dabbab bay",
+      "icon": "🐢",
+      "blurb": "Turtles grazing on sea grass by the shore.",
+      "at": [
+        25.34,
+        34.74
+      ]
+    },
     "$SLP": {
       "name": "Sleeper train",
       "icon": "🚂",
@@ -566,15 +899,20 @@
       "icon": "✈️",
       "blurb": "Domestic flights."
     },
-    "$MIC": {
-      "name": "Microbus",
-      "icon": "🚐",
-      "blurb": "Minibuses."
-    },
     "$FER": {
       "name": "Red Sea ferry",
       "icon": "⛴️",
       "blurb": "Red Sea ferries."
+    },
+    "$MFA": {
+      "name": "Microbus to Fayoum",
+      "icon": "🚐",
+      "blurb": "Shared minibuses south-west to the Fayoum oasis."
+    },
+    "$DBS": {
+      "name": "Desert road Bahariya–Siwa",
+      "icon": "🚙",
+      "blurb": "A 4x4 track across the Western Desert between the oases."
     }
   }
 }

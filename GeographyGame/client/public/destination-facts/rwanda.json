@@ -520,20 +520,25 @@
       "icon": "🏍️",
       "blurb": "Moto taxi."
     },
-    "$BUS": {
-      "name": "Volcano Express bus",
-      "icon": "🚌",
-      "blurb": "Bus."
-    },
-    "$HEL": {
-      "name": "Akagera helicopter",
-      "icon": "🚁",
-      "blurb": "Helicopter."
-    },
     "$BOT": {
       "name": "Kivu boat",
       "icon": "⛴️",
       "blurb": "Boat."
+    },
+    "$VEX": {
+      "name": "Volcano Express Kigali–Musanze–Gisenyi",
+      "icon": "🚌",
+      "blurb": "Buses north-west to the volcanoes and Lake Kivu."
+    },
+    "$BHU": {
+      "name": "Bus to Huye",
+      "icon": "🚌",
+      "blurb": "South to the old royal capital and the university town."
+    },
+    "$HAK": {
+      "name": "Helicopter to Akagera",
+      "icon": "🚁",
+      "blurb": "A short flight east to the savannah park."
     }
   }
 }

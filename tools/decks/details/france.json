@@ -58,9 +58,13 @@
   "ROC": { "icon": "⛪", "blurb": "A pilgrimage village stacked on a cliff.", "at": [44.7990, 1.6180] },
   "COR": { "icon": "🪨", "blurb": "Red granite cliffs above the sea.", "at": [42.2400, 8.6400] },
   "BON": { "icon": "🏘️", "blurb": "A citadel town on white cliffs.", "at": [41.3870, 9.1590] },
-  "$TGV": { "icon": "🚄", "blurb": "France's high-speed trains, up to 320 km/h." },
-  "$TER": { "icon": "🚆", "blurb": "Regional trains to smaller towns." },
   "$CAR": { "icon": "🚗", "blurb": "A car for the countryside." },
   "$FER": { "icon": "⛴️", "blurb": "Ferries from Marseille and Nice to Corsica." },
-  "$FLT": { "icon": "🛫", "blurb": "Domestic flights." }
+  "$FLT": { "icon": "🛫", "blurb": "Domestic flights." },
+  "$TSE": { "icon": "🚄", "blurb": "South through Lyon and Avignon to the Mediterranean.", "at": null },
+  "$TAT": { "icon": "🚄", "blurb": "Two hours south-west to Bordeaux.", "at": null },
+  "$TES": { "icon": "🚄", "blurb": "East to Strasbourg and Alsace.", "at": null },
+  "$TNO": { "icon": "🚄", "blurb": "An hour north to Lille.", "at": null },
+  "$TPC": { "icon": "🚆", "blurb": "Along the coast from Arles to Nice.", "at": null },
+  "$TLA": { "icon": "🚆", "blurb": "Into the Alps to the lake at Annecy.", "at": null }
 }

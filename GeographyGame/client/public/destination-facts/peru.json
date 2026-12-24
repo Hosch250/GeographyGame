@@ -29,6 +29,69 @@
         -77.0706
       ]
     },
+    "SFM": {
+      "name": "San Francisco Monastery catacombs",
+      "icon": "💀",
+      "blurb": "Bones of thousands of colonial Limeños under a yellow baroque church.",
+      "at": [
+        -12.0459,
+        -77.0277
+      ]
+    },
+    "MAL": {
+      "name": "Museo de Arte de Lima",
+      "icon": "🖼️",
+      "blurb": "Three thousand years of Peruvian art in a park pavilion.",
+      "at": [
+        -12.0606,
+        -77.0367
+      ]
+    },
+    "BCH": {
+      "name": "Central Market and Barrio Chino",
+      "icon": "🥢",
+      "blurb": "Lima's busy market and the chifa restaurants of its Chinatown.",
+      "at": [
+        -12.051,
+        -77.026
+      ]
+    },
+    "ALI": {
+      "name": "Casa de Aliaga",
+      "icon": "🏠",
+      "blurb": "A conquistador's mansion still lived in by his family.",
+      "at": [
+        -12.045,
+        -77.03
+      ]
+    },
+    "PSM": {
+      "name": "Plaza San Martín",
+      "icon": "🏛️",
+      "blurb": "A grand square of colonial-style arcades.",
+      "at": [
+        -12.051,
+        -77.035
+      ]
+    },
+    "CHI": {
+      "name": "Barrio Chino",
+      "icon": "🥡",
+      "blurb": "Chifa, Lima's Chinese-Peruvian cooking.",
+      "at": [
+        -12.051,
+        -77.03
+      ]
+    },
+    "CDC": {
+      "name": "Convento de Santo Domingo",
+      "icon": "⛪",
+      "blurb": "Tiled cloisters and the tombs of Lima's saints.",
+      "at": [
+        -12.044,
+        -77.03
+      ]
+    },
     "MIR": {
       "name": "Miraflores clifftops",
       "icon": "🌊",
@@ -56,6 +119,78 @@
         -77.0335
       ]
     },
+    "PCC": {
+      "name": "Pachacamac",
+      "icon": "🏛️",
+      "blurb": "Adobe temples and pyramids of a great oracle south of Lima.",
+      "at": [
+        -12.256,
+        -76.9
+      ]
+    },
+    "MWC": {
+      "name": "Magic Water Circuit",
+      "icon": "⛲",
+      "blurb": "Lit-up fountains and water shows in the Park of the Reserve.",
+      "at": [
+        -12.07,
+        -77.033
+      ]
+    },
+    "PGL": {
+      "name": "Miraflores paragliding",
+      "icon": "🪂",
+      "blurb": "Tandem flights off the clifftops over the Pacific.",
+      "at": [
+        -12.126,
+        -77.038
+      ]
+    },
+    "CEV": {
+      "name": "Ceviche lunch",
+      "icon": "🐟",
+      "blurb": "Raw fish cured in lime at a cevichería.",
+      "at": [
+        -12.12,
+        -77.03
+      ]
+    },
+    "PDV": {
+      "name": "Pantanos de Villa",
+      "icon": "🦩",
+      "blurb": "Marshes on Lima's edge, full of birds.",
+      "at": [
+        -12.21,
+        -77.02
+      ]
+    },
+    "PAL": {
+      "name": "Palomino Islands sea lions",
+      "icon": "🦭",
+      "blurb": "Swimming with sea lions off Callao.",
+      "at": [
+        -12.13,
+        -77.27
+      ]
+    },
+    "PDA": {
+      "name": "Parque del Amor",
+      "icon": "💑",
+      "blurb": "Mosaic benches above the Pacific.",
+      "at": [
+        -12.126,
+        -77.04
+      ]
+    },
+    "PBJ": {
+      "name": "Puente de los Suspiros",
+      "icon": "🌉",
+      "blurb": "A wooden bridge in bohemian Barranco.",
+      "at": [
+        -12.149,
+        -77.022
+      ]
+    },
     "PAR": {
       "name": "Paracas & Ballestas Islands",
       "icon": "🐧",
@@ -74,6 +209,42 @@
         -75.763
       ]
     },
+    "BOD": {
+      "name": "Pisco bodegas of Ica",
+      "icon": "🍇",
+      "blurb": "Family vineyards that distil Peru's grape brandy.",
+      "at": [
+        -14.07,
+        -75.73
+      ]
+    },
+    "RED": {
+      "name": "Paracas red beach",
+      "icon": "🏖️",
+      "blurb": "A beach of red sand below desert cliffs in the Paracas reserve.",
+      "at": [
+        -13.879,
+        -76.308
+      ]
+    },
+    "TCO": {
+      "name": "Tambo Colorado",
+      "icon": "🧱",
+      "blurb": "Inca adobe walls still painted red and yellow.",
+      "at": [
+        -13.64,
+        -75.88
+      ]
+    },
+    "MRI": {
+      "name": "Ica regional museum",
+      "icon": "💀",
+      "blurb": "Paracas mummies and elongated skulls.",
+      "at": [
+        -14.08,
+        -75.73
+      ]
+    },
     "NAZ": {
       "name": "Nazca Lines flight",
       "icon": "🛩️",
@@ -81,6 +252,42 @@
       "at": [
         -14.7,
         -75.13
+      ]
+    },
+    "CHU": {
+      "name": "Chauchilla Cemetery",
+      "icon": "⚱️",
+      "blurb": "Nazca mummies sitting in open tombs in the desert.",
+      "at": [
+        -14.92,
+        -74.95
+      ]
+    },
+    "CAN": {
+      "name": "Cantalloc aqueducts",
+      "icon": "🌀",
+      "blurb": "Spiral wells that still carry water.",
+      "at": [
+        -14.83,
+        -74.91
+      ]
+    },
+    "MRM": {
+      "name": "Maria Reiche museum",
+      "icon": "📐",
+      "blurb": "The home of the woman who mapped the Lines.",
+      "at": [
+        -14.83,
+        -75.1
+      ]
+    },
+    "PMP": {
+      "name": "Palpa lines",
+      "icon": "🔭",
+      "blurb": "Older figures on the hillsides north of Nazca.",
+      "at": [
+        -14.53,
+        -75.19
       ]
     },
     "CUS": {
@@ -110,6 +317,78 @@
         -71.9752
       ]
     },
+    "SPM": {
+      "name": "San Pedro Market",
+      "icon": "🧺",
+      "blurb": "Juice stalls, soup counters and herbs in Cusco's main market.",
+      "at": [
+        -13.522,
+        -71.984
+      ]
+    },
+    "CAT": {
+      "name": "Cusco Cathedral",
+      "icon": "⛪",
+      "blurb": "A cathedral on an Inca palace, with a Last Supper of roast guinea pig.",
+      "at": [
+        -13.5165,
+        -71.9785
+      ]
+    },
+    "SBL": {
+      "name": "San Blas quarter",
+      "icon": "🎨",
+      "blurb": "Steep lanes of artists' workshops above the Plaza de Armas.",
+      "at": [
+        -13.515,
+        -71.975
+      ]
+    },
+    "CHO": {
+      "name": "ChocoMuseo",
+      "icon": "🍫",
+      "blurb": "Making chocolate from the bean.",
+      "at": [
+        -13.517,
+        -71.98
+      ]
+    },
+    "MIN": {
+      "name": "Inca Museum",
+      "icon": "🏺",
+      "blurb": "Mummies, quipus and keros.",
+      "at": [
+        -13.515,
+        -71.979
+      ]
+    },
+    "TMB": {
+      "name": "Tambomachay and Q'enqo",
+      "icon": "⛲",
+      "blurb": "Inca baths and a carved shrine above the city.",
+      "at": [
+        -13.48,
+        -71.96
+      ]
+    },
+    "TWE": {
+      "name": "Twelve-angled stone",
+      "icon": "🪨",
+      "blurb": "An Inca wall stone fitted on twelve sides.",
+      "at": [
+        -13.516,
+        -71.976
+      ]
+    },
+    "CRB": {
+      "name": "Cristo Blanco",
+      "icon": "✝️",
+      "blurb": "A white Christ over the city.",
+      "at": [
+        -13.51,
+        -71.98
+      ]
+    },
     "VIN": {
       "name": "Rainbow Mountain (Vinicunca)",
       "icon": "🌈",
@@ -117,6 +396,33 @@
       "at": [
         -13.869,
         -71.303
+      ]
+    },
+    "AUS": {
+      "name": "Ausangate hot springs at Pacchanta",
+      "icon": "♨️",
+      "blurb": "Hot pools under the glaciers of Ausangate.",
+      "at": [
+        -13.76,
+        -71.24
+      ]
+    },
+    "RVA": {
+      "name": "Red Valley",
+      "icon": "🟥",
+      "blurb": "A deep red valley beside Rainbow Mountain.",
+      "at": [
+        -13.87,
+        -71.3
+      ]
+    },
+    "PCO": {
+      "name": "Palcoyo",
+      "icon": "🌈",
+      "blurb": "A quieter rainbow mountain with an easier walk.",
+      "at": [
+        -14.03,
+        -71.36
       ]
     },
     "PIS": {
@@ -137,6 +443,60 @@
         -72.197
       ]
     },
+    "CHN": {
+      "name": "Chinchero weavers",
+      "icon": "🧶",
+      "blurb": "Women spin, dye and weave alpaca wool in an Inca village.",
+      "at": [
+        -13.392,
+        -72.048
+      ]
+    },
+    "RAF": {
+      "name": "Urubamba river rafting",
+      "icon": "🚣",
+      "blurb": "Rapids on the river through the Sacred Valley.",
+      "at": [
+        -13.31,
+        -72.12
+      ]
+    },
+    "HQQ": {
+      "name": "Huchuy Qosqo trek",
+      "icon": "🥾",
+      "blurb": "A high trail to ruins above the Sacred Valley.",
+      "at": [
+        -13.4,
+        -71.93
+      ]
+    },
+    "SEM": {
+      "name": "Seminario ceramics",
+      "icon": "🏺",
+      "blurb": "A potter's workshop in Urubamba.",
+      "at": [
+        -13.31,
+        -72.12
+      ]
+    },
+    "AWA": {
+      "name": "Awana Kancha",
+      "icon": "🦙",
+      "blurb": "Feed llamas and alpacas, and watch the weaving.",
+      "at": [
+        -13.35,
+        -71.87
+      ]
+    },
+    "URU": {
+      "name": "Urubamba market",
+      "icon": "🥔",
+      "blurb": "A market of potatoes in every colour.",
+      "at": [
+        -13.3,
+        -72.12
+      ]
+    },
     "OLL": {
       "name": "Ollantaytambo",
       "icon": "🏯",
@@ -144,6 +504,24 @@
       "at": [
         -13.2588,
         -72.265
+      ]
+    },
+    "PIN": {
+      "name": "Pinkuylluna storehouses",
+      "icon": "🏚️",
+      "blurb": "Inca granaries on the mountainside facing the fortress.",
+      "at": [
+        -13.256,
+        -72.262
+      ]
+    },
+    "PUM": {
+      "name": "Pumamarca",
+      "icon": "🧱",
+      "blurb": "Little-visited ruins up the valley from Ollantaytambo.",
+      "at": [
+        -13.22,
+        -72.24
       ]
     },
     "MAP": {
@@ -161,6 +539,69 @@
       "blurb": "A one-day version of the classic Inca Trail, climbing past the ruins of Wiñay Wayna to arrive at Machu Picchu through the Sun Gate.",
       "at": [
         -13.192,
+        -72.53
+      ]
+    },
+    "HPI": {
+      "name": "Huayna Picchu",
+      "icon": "⛰️",
+      "blurb": "The steep peak behind Machu Picchu, climbed on Inca stairs.",
+      "at": [
+        -13.155,
+        -72.546
+      ]
+    },
+    "HUM": {
+      "name": "Humantay Lake",
+      "icon": "🏞️",
+      "blurb": "A turquoise lake under a glacier, on the way to Salkantay.",
+      "at": [
+        -13.383,
+        -72.58
+      ]
+    },
+    "SKT": {
+      "name": "Salkantay trek",
+      "icon": "🥾",
+      "blurb": "A high pass under a sacred peak, then down into cloud forest.",
+      "at": [
+        -13.334,
+        -72.545
+      ]
+    },
+    "AGU": {
+      "name": "Aguas Calientes hot springs",
+      "icon": "♨️",
+      "blurb": "Warm pools at the foot of Machu Picchu.",
+      "at": [
+        -13.15,
+        -72.52
+      ]
+    },
+    "MPM": {
+      "name": "Machu Picchu Mountain",
+      "icon": "⛰️",
+      "blurb": "A steep climb to look down on the citadel.",
+      "at": [
+        -13.16,
+        -72.55
+      ]
+    },
+    "ITP": {
+      "name": "Inti Punku, the Sun Gate",
+      "icon": "🌄",
+      "blurb": "The trail's end, high above the citadel.",
+      "at": [
+        -13.16,
+        -72.53
+      ]
+    },
+    "MPS": {
+      "name": "Mandor waterfall",
+      "icon": "💦",
+      "blurb": "A walk along the river to a jungle waterfall.",
+      "at": [
+        -13.13,
         -72.53
       ]
     },
@@ -182,6 +623,78 @@
         -71.5365
       ]
     },
+    "YAN": {
+      "name": "Yanahuara viewpoint",
+      "icon": "🌋",
+      "blurb": "White stone arches framing the Misti volcano.",
+      "at": [
+        -16.388,
+        -71.542
+      ]
+    },
+    "JUA": {
+      "name": "Juanita the Ice Maiden",
+      "icon": "❄️",
+      "blurb": "An Inca girl sacrificed on a volcano and found frozen 500 years later.",
+      "at": [
+        -16.4,
+        -71.537
+      ]
+    },
+    "PIC": {
+      "name": "Picantería lunch",
+      "icon": "🌶️",
+      "blurb": "Rocoto relleno and chicha in a traditional kitchen.",
+      "at": [
+        -16.4,
+        -71.53
+      ]
+    },
+    "ALP": {
+      "name": "Mundo Alpaca",
+      "icon": "🦙",
+      "blurb": "Alpacas, vicuñas and weavers at work.",
+      "at": [
+        -16.39,
+        -71.535
+      ]
+    },
+    "MCV": {
+      "name": "El Misti volcano",
+      "icon": "🌋",
+      "blurb": "Climb the perfect cone over the white city.",
+      "at": [
+        -16.29,
+        -71.41
+      ]
+    },
+    "CDS": {
+      "name": "Claustros de la Compañía",
+      "icon": "⛪",
+      "blurb": "Carved stone cloisters of the Jesuits.",
+      "at": [
+        -16.4,
+        -71.536
+      ]
+    },
+    "SAB": {
+      "name": "Sabandía mill",
+      "icon": "🏚️",
+      "blurb": "An old stone mill among green terraces.",
+      "at": [
+        -16.45,
+        -71.5
+      ]
+    },
+    "QSO": {
+      "name": "Queso helado",
+      "icon": "🍦",
+      "blurb": "Arequipa's cinnamon 'cheese' ice cream.",
+      "at": [
+        -16.398,
+        -71.537
+      ]
+    },
     "COL": {
       "name": "Colca Canyon & condors",
       "icon": "🦅",
@@ -189,6 +702,33 @@
       "at": [
         -15.612,
         -71.906
+      ]
+    },
+    "CHV": {
+      "name": "Chivay hot springs",
+      "icon": "♨️",
+      "blurb": "Thermal pools by the river in the Colca's main town.",
+      "at": [
+        -15.625,
+        -71.59
+      ]
+    },
+    "YAQ": {
+      "name": "Yanque dawn dances",
+      "icon": "💃",
+      "blurb": "Children dance the wititi in the plaza.",
+      "at": [
+        -15.65,
+        -71.66
+      ]
+    },
+    "UYO": {
+      "name": "Uyo Uyo ruins",
+      "icon": "🏚️",
+      "blurb": "A pre-Inca village above the terraces.",
+      "at": [
+        -15.64,
+        -71.62
       ]
     },
     "PUN": {
@@ -218,6 +758,60 @@
         -69.686
       ]
     },
+    "AMA": {
+      "name": "Amantaní homestay",
+      "icon": "🏡",
+      "blurb": "A night with a family on a lake island with no cars.",
+      "at": [
+        -15.66,
+        -69.72
+      ]
+    },
+    "SIL": {
+      "name": "Sillustani tombs",
+      "icon": "🗼",
+      "blurb": "Round stone burial towers on a lake peninsula.",
+      "at": [
+        -15.72,
+        -70.155
+      ]
+    },
+    "LLA": {
+      "name": "Llachón kayak",
+      "icon": "🛶",
+      "blurb": "Paddling from a peninsula village on Lake Titicaca.",
+      "at": [
+        -15.52,
+        -69.8
+      ]
+    },
+    "CDL": {
+      "name": "Candelaria festival",
+      "icon": "🎭",
+      "blurb": "Thousands of masked dancers in Puno.",
+      "at": [
+        -15.84,
+        -70.02
+      ]
+    },
+    "CHT": {
+      "name": "Chucuito fertility temple",
+      "icon": "🗿",
+      "blurb": "An odd garden of stone figures by the lake.",
+      "at": [
+        -15.89,
+        -69.89
+      ]
+    },
+    "JUL": {
+      "name": "Juli churches",
+      "icon": "⛪",
+      "blurb": "The 'little Rome' of the altiplano.",
+      "at": [
+        -16.21,
+        -69.46
+      ]
+    },
     "CHC": {
       "name": "Chan Chan",
       "icon": "🏛️",
@@ -236,6 +830,33 @@
         -79.12
       ]
     },
+    "HSL": {
+      "name": "Huacas del Sol y de la Luna",
+      "icon": "🔺",
+      "blurb": "Moche adobe pyramids with painted friezes.",
+      "at": [
+        -8.134,
+        -78.994
+      ]
+    },
+    "TRU": {
+      "name": "Trujillo's plaza and casonas",
+      "icon": "🏛️",
+      "blurb": "Colonial mansions painted in bright colours.",
+      "at": [
+        -8.112,
+        -79.029
+      ]
+    },
+    "BRU": {
+      "name": "El Brujo & the Señora de Cao",
+      "icon": "👸",
+      "blurb": "A tattooed Moche queen in a desert temple.",
+      "at": [
+        -7.92,
+        -79.3
+      ]
+    },
     "SIP": {
       "name": "Lord of Sipán Museum",
       "icon": "👑",
@@ -243,6 +864,42 @@
       "at": [
         -6.7017,
         -79.9067
+      ]
+    },
+    "TUC": {
+      "name": "Túcume pyramids",
+      "icon": "🔺",
+      "blurb": "A valley of 26 crumbling adobe pyramids.",
+      "at": [
+        -6.51,
+        -79.85
+      ]
+    },
+    "HRJ": {
+      "name": "Huaca Rajada",
+      "icon": "⚱️",
+      "blurb": "The tomb where the Lord of Sipán was found.",
+      "at": [
+        -6.8,
+        -79.6
+      ]
+    },
+    "WIT": {
+      "name": "Chiclayo witches' market",
+      "icon": "🪄",
+      "blurb": "Herbs, charms and healers.",
+      "at": [
+        -6.77,
+        -79.84
+      ]
+    },
+    "MSF": {
+      "name": "Monsefú market",
+      "icon": "🧺",
+      "blurb": "Straw hats and crafts in a village market.",
+      "at": [
+        -6.87,
+        -79.87
       ]
     },
     "CHA": {
@@ -272,6 +929,42 @@
         -77.889
       ]
     },
+    "KAR": {
+      "name": "Karajía sarcophagi",
+      "icon": "🗿",
+      "blurb": "Clay figures with long faces standing guard on a cliff.",
+      "at": [
+        -6.13,
+        -77.99
+      ]
+    },
+    "LEY": {
+      "name": "Leymebamba mummies",
+      "icon": "⚱️",
+      "blurb": "Over 200 Chachapoya mummies found at a cliff lake.",
+      "at": [
+        -6.71,
+        -77.8
+      ]
+    },
+    "REV": {
+      "name": "Revash tombs",
+      "icon": "🏠",
+      "blurb": "Little red-and-cream tomb houses on a cliff ledge.",
+      "at": [
+        -6.45,
+        -77.95
+      ]
+    },
+    "QUI": {
+      "name": "Quiocta cave",
+      "icon": "🦴",
+      "blurb": "A cave of stalactites and ancient bones.",
+      "at": [
+        -6.17,
+        -77.92
+      ]
+    },
     "HUZ": {
       "name": "Huaraz",
       "icon": "🏔️",
@@ -288,6 +981,51 @@
       "at": [
         -9.01,
         -77.611
+      ]
+    },
+    "PAS": {
+      "name": "Pastoruri glacier",
+      "icon": "🧊",
+      "blurb": "A shrinking glacier over 5,000 metres up, past giant puya plants.",
+      "at": [
+        -9.92,
+        -77.18
+      ]
+    },
+    "CDH": {
+      "name": "Chavín de Huántar",
+      "icon": "🗿",
+      "blurb": "A 3,000-year-old temple of underground galleries.",
+      "at": [
+        -9.59,
+        -77.18
+      ]
+    },
+    "CHR": {
+      "name": "Laguna Churup",
+      "icon": "🏞️",
+      "blurb": "A steep hike to a turquoise lake.",
+      "at": [
+        -9.48,
+        -77.42
+      ]
+    },
+    "LLG": {
+      "name": "Llanganuco lakes",
+      "icon": "🏞️",
+      "blurb": "Twin turquoise lakes under Huascarán.",
+      "at": [
+        -9.07,
+        -77.63
+      ]
+    },
+    "WIL": {
+      "name": "Wilcahuaín ruins",
+      "icon": "🏚️",
+      "blurb": "A small Wari temple above Huaraz.",
+      "at": [
+        -9.49,
+        -77.51
       ]
     },
     "IQU": {
@@ -308,6 +1046,51 @@
         -72.95
       ]
     },
+    "BEL": {
+      "name": "Belén floating market",
+      "icon": "🛶",
+      "blurb": "Stilt houses and canoes in a market that floods every year.",
+      "at": [
+        -3.76,
+        -73.25
+      ]
+    },
+    "PSR": {
+      "name": "Pacaya-Samiria",
+      "icon": "🐬",
+      "blurb": "Flooded forest and pink river dolphins.",
+      "at": [
+        -5,
+        -74.5
+      ]
+    },
+    "MAN": {
+      "name": "Manatee rescue centre",
+      "icon": "🦭",
+      "blurb": "Orphaned Amazon manatees, raised by hand.",
+      "at": [
+        -3.81,
+        -73.32
+      ]
+    },
+    "MON": {
+      "name": "Monkey Island",
+      "icon": "🐒",
+      "blurb": "A rescue island where monkeys climb on you.",
+      "at": [
+        -3.86,
+        -73.18
+      ]
+    },
+    "MLC": {
+      "name": "Malecón Tarapacá",
+      "icon": "🌅",
+      "blurb": "Rubber-boom mansions along the river.",
+      "at": [
+        -3.75,
+        -73.24
+      ]
+    },
     "PEM": {
       "name": "Puerto Maldonado",
       "icon": "🌿",
@@ -326,6 +1109,33 @@
         -69.28
       ]
     },
+    "SAN": {
+      "name": "Lake Sandoval",
+      "icon": "🦦",
+      "blurb": "An oxbow lake with giant otters and caimans.",
+      "at": [
+        -12.61,
+        -69.04
+      ]
+    },
+    "MAC": {
+      "name": "Macaw clay lick",
+      "icon": "🦜",
+      "blurb": "Hundreds of macaws on a riverbank at dawn.",
+      "at": [
+        -13.13,
+        -69.61
+      ]
+    },
+    "CNP": {
+      "name": "Canopy tower",
+      "icon": "🦜",
+      "blurb": "Dawn above the treetops with toucans.",
+      "at": [
+        -12.84,
+        -69.29
+      ]
+    },
     "$PR": {
       "name": "PeruRail to Aguas Calientes",
       "icon": "🚆",
@@ -340,6 +1150,21 @@
       "name": "Lima–Paracas coastal drive",
       "icon": "🚗",
       "blurb": "The Pan-American Highway runs south from Lima along the desert coast to Paracas, between the Pacific and the dunes."
+    },
+    "$FCU": {
+      "name": "Flight Lima–Cusco",
+      "icon": "✈️",
+      "blurb": "An hour over the Andes to Cusco."
+    },
+    "$FIQ": {
+      "name": "Flight Lima–Iquitos",
+      "icon": "✈️",
+      "blurb": "The only way to Iquitos, the largest city that no road reaches."
+    },
+    "$BAC": {
+      "name": "Bus Arequipa–Chivay",
+      "icon": "🚌",
+      "blurb": "Over a 4,900-metre pass from Arequipa into the Colca Canyon."
     }
   }
 }

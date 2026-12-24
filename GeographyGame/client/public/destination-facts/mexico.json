@@ -92,6 +92,78 @@
         -98.85
       ]
     },
+    "PBA": {
+      "name": "Palacio de Bellas Artes",
+      "icon": "🎭",
+      "blurb": "A marble art nouveau palace with Rivera murals and a Tiffany glass curtain.",
+      "at": [
+        19.4352,
+        -99.1412
+      ]
+    },
+    "CYC": {
+      "name": "Coyoacán",
+      "icon": "🌳",
+      "blurb": "Cobbled squares and a market of tostadas.",
+      "at": [
+        19.35,
+        -99.16
+      ]
+    },
+    "ROM": {
+      "name": "Roma & Condesa",
+      "icon": "☕",
+      "blurb": "Art deco streets of cafés and parks.",
+      "at": [
+        19.415,
+        -99.165
+      ]
+    },
+    "SOU": {
+      "name": "Museo Soumaya",
+      "icon": "🖼️",
+      "blurb": "Rodin and more in a shimmering silver building.",
+      "at": [
+        19.44,
+        -99.205
+      ]
+    },
+    "MCD": {
+      "name": "Mercado de la Merced",
+      "icon": "🌶️",
+      "blurb": "The city's vast old market.",
+      "at": [
+        19.425,
+        -99.122
+      ]
+    },
+    "TLA": {
+      "name": "Torre Latinoamericana",
+      "icon": "🏙️",
+      "blurb": "A lookout over the historic centre.",
+      "at": [
+        19.434,
+        -99.14
+      ]
+    },
+    "BAR": {
+      "name": "Casa Luis Barragán",
+      "icon": "🏠",
+      "blurb": "The architect's house of colour and light.",
+      "at": [
+        19.412,
+        -99.193
+      ]
+    },
+    "CHU": {
+      "name": "Churros at El Moro",
+      "icon": "🍫",
+      "blurb": "Churros and hot chocolate since 1935.",
+      "at": [
+        19.433,
+        -99.141
+      ]
+    },
     "PUE": {
       "name": "Puebla",
       "icon": "⛪",
@@ -182,6 +254,24 @@
         -103.3496
       ]
     },
+    "MOR": {
+      "name": "Morelia's cathedral and aqueduct",
+      "icon": "⛪",
+      "blurb": "A pink-stone colonial city with a 250-arch aqueduct.",
+      "at": [
+        19.702,
+        -101.192
+      ]
+    },
+    "RDC": {
+      "name": "Real de Catorce",
+      "icon": "🏚️",
+      "blurb": "A half-abandoned silver town reached through a mountain tunnel.",
+      "at": [
+        23.689,
+        -100.886
+      ]
+    },
     "OAX": {
       "name": "Oaxaca city",
       "icon": "🌶️",
@@ -261,6 +351,33 @@
       "at": [
         17.258,
         -92.114
+      ]
+    },
+    "MZT": {
+      "name": "Mazunte",
+      "icon": "🐢",
+      "blurb": "A hippie beach village with a turtle centre.",
+      "at": [
+        15.667,
+        -96.554
+      ]
+    },
+    "STD": {
+      "name": "Santo Domingo, Oaxaca",
+      "icon": "⛪",
+      "blurb": "A gilded church and its botanical garden.",
+      "at": [
+        17.066,
+        -96.723
+      ]
+    },
+    "ARB": {
+      "name": "El Tule tree",
+      "icon": "🌳",
+      "blurb": "A cypress with the stoutest trunk in the world.",
+      "at": [
+        17.047,
+        -96.636
       ]
     },
     "CUN": {
@@ -398,6 +515,105 @@
         -90.537
       ]
     },
+    "IZA": {
+      "name": "Izamal, the yellow city",
+      "icon": "💛",
+      "blurb": "A town painted egg-yolk yellow around a vast convent.",
+      "at": [
+        20.931,
+        -89.018
+      ]
+    },
+    "EKB": {
+      "name": "Ek Balam",
+      "icon": "🔺",
+      "blurb": "A Maya pyramid you can still climb, with a carved jaguar mouth.",
+      "at": [
+        20.891,
+        -88.136
+      ]
+    },
+    "CEL": {
+      "name": "Celestún flamingos",
+      "icon": "🦩",
+      "blurb": "Pink flamingos in a mangrove estuary on the Gulf.",
+      "at": [
+        20.858,
+        -90.4
+      ]
+    },
+    "AKU": {
+      "name": "Akumal turtles",
+      "icon": "🐢",
+      "blurb": "Snorkel with green turtles in the bay.",
+      "at": [
+        20.39,
+        -87.31
+      ]
+    },
+    "SIA": {
+      "name": "Sian Ka'an",
+      "icon": "🐬",
+      "blurb": "A biosphere reserve of lagoons and canals.",
+      "at": [
+        19.8,
+        -87.6
+      ]
+    },
+    "PMO": {
+      "name": "Puerto Morelos reef",
+      "icon": "🐠",
+      "blurb": "A quiet fishing town on the reef.",
+      "at": [
+        20.85,
+        -86.87
+      ]
+    },
+    "PMJ": {
+      "name": "Paseo de Montejo",
+      "icon": "🏛️",
+      "blurb": "Mérida's boulevard of henequen mansions.",
+      "at": [
+        20.98,
+        -89.62
+      ]
+    },
+    "PRO": {
+      "name": "Progreso beach",
+      "icon": "🏖️",
+      "blurb": "Mérida's beach and its long pier.",
+      "at": [
+        21.28,
+        -89.66
+      ]
+    },
+    "CUZ": {
+      "name": "Cuzamá cenotes",
+      "icon": "🐴",
+      "blurb": "A horse cart along old rails to three cenotes.",
+      "at": [
+        20.74,
+        -89.32
+      ]
+    },
+    "EDZ": {
+      "name": "Edzná",
+      "icon": "🏛️",
+      "blurb": "A Maya city of five storeys near Campeche.",
+      "at": [
+        19.6,
+        -90.23
+      ]
+    },
+    "COL": {
+      "name": "Las Coloradas pink lakes",
+      "icon": "🦩",
+      "blurb": "Salt ponds tinted bright pink.",
+      "at": [
+        21.6,
+        -87.99
+      ]
+    },
     "PVR": {
       "name": "Puerto Vallarta",
       "icon": "🌅",
@@ -515,6 +731,15 @@
         -100.58
       ]
     },
+    "TOS": {
+      "name": "Todos Santos",
+      "icon": "🎨",
+      "blurb": "An artists' town of surf beaches on the Tropic of Cancer.",
+      "at": [
+        23.446,
+        -110.226
+      ]
+    },
     "TAC": {
       "name": "Tacos al pastor",
       "icon": "🌮",
@@ -542,11 +767,6 @@
         -99.139
       ]
     },
-    "$ADO": {
-      "name": "ADO bus",
-      "icon": "🚌",
-      "blurb": "Buses."
-    },
     "$CHP": {
       "name": "El Chepe train",
       "icon": "🚂",
@@ -557,15 +777,30 @@
       "icon": "🚆",
       "blurb": "Maya train."
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Flights."
-    },
     "$FER": {
       "name": "Ferry to Cozumel",
       "icon": "⛴️",
       "blurb": "Ferries."
+    },
+    "$FCU": {
+      "name": "Flight to Cancún",
+      "icon": "✈️",
+      "blurb": "Two hours from the capital to the Caribbean."
+    },
+    "$FOA": {
+      "name": "Flight to Oaxaca",
+      "icon": "✈️",
+      "blurb": "An hour south over the mountains to Oaxaca."
+    },
+    "$FLC": {
+      "name": "Flight to Los Cabos",
+      "icon": "✈️",
+      "blurb": "North-west to the tip of the Baja peninsula."
+    },
+    "$ADY": {
+      "name": "ADO bus across the Yucatán",
+      "icon": "🚌",
+      "blurb": "First-class coaches along the highway from Cancún to Campeche."
     }
   }
 }

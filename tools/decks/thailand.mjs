@@ -7,7 +7,7 @@ export const meta = {
   title: 'Thailand',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.76, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.76, 0.1% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -32,12 +32,12 @@ export const areas = {
     ['LOP', 'Lopburi monkeys', 1, 1],
   ],
   north: [
-    ['CNX', 'Chiang Mai Airport', 0.5, 2],
+    ['CNX', 'Chiang Mai Airport', 0.5, 1],
     ['DSU', 'Doi Suthep', 0.5, 1, 'am'],
     ['CMO', 'Chiang Mai old city temples', 0.5, 2],
     ['NBZ', 'Chiang Mai Night Bazaar', 0.5, 1, 'pm'],
     ['ELE', 'Elephant sanctuary', 1, 1],
-    ['DIN', 'Doi Inthanon', 1, 2],
+    ['DIN', 'Doi Inthanon', 1, 1],
     ['WRK', 'Chiang Rai\'s White Temple', 1, 1],
     ['GOL', 'Golden Triangle', 1, 1],
     ['PAI', 'Pai', 1, 1],
@@ -87,10 +87,13 @@ export const areas = {
   ],
   transport: [
     ['$SLP', 'Sleeper train', 0.5, 1],
-    ['$FER', 'Island ferry', 0.5, 2],
+    ['$FER', 'Island ferry', 0.5, 1],
     ['$LTB', 'Long-tail boat', 0.5, 1],
     ['$FLT', 'Domestic flight', 0.5, 1],
     ['$TUK', 'Tuk-tuk', 0.5, 1],
+    ['$DRT', 'Death Railway train', 0.5, 1],
+    ['$RBA', 'River boat to Ayutthaya', 0.5, 1],
+    ['$MCP', 'Minivan Chiang Mai–Pai', 0.5, 1],
   ],
 };
 
@@ -121,6 +124,9 @@ export const links = [
   ['$FER', 'KCH'], ['$FER', 'RAI'], ['$LTB', 'RAI'], ['$LTB', 'PHI'], ['$LTB', 'MAY'], ['$LTB', 'HON'],
   ['$LTB', 'ARU'], ['$FLT', 'BKK'], ['$FLT', 'CNX'], ['$FLT', 'HKT'], ['$FLT', 'USM'], ['$FLT', 'KRA'],
   ['$TUK', 'GPA'], ['$TUK', 'KSR'], ['$TUK', 'YAO'], ['$TUK', 'CMO'], ['$TUK', 'PHO'],
+  // retune: transport lines and new links
+  ['$DRT', 'bangkok'], ['$DRT', 'KAN'], ['$RBA', 'GPA'], ['$RBA', 'WPH'], ['$RBA', 'ARU'], ['$RBA', 'AYU'], ['$MCP', 'CNX'],
+  ['$MCP', 'DSU'], ['$MCP', 'CMO'], ['$MCP', 'NBZ'], ['$MCP', 'PAI'], ['$MCP', 'MHS'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

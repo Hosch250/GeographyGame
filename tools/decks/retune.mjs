@@ -1,6 +1,13 @@
 // Balances a city deck to two targets at once: a mean of 0.75 reshuffles before a win and a mean + 1 SD of 1.6, with
 // fewer than 0.5% of games stalled.
-//   node retune.mjs <deck> [...] [--games 2000] [--coarse 300] [--seed 11] [--full 2,3] [--max 4] [--dry-run] [--no-export]
+//   node retune.mjs <deck> [...] [--games 2000] [--coarse 300] [--seed 11] [--full 2,3] [--max 4] [--base 2] [--no-swap]
+//                   [--level L --full F] [--window -1,0,1] [--dry-run] [--no-export]
+//
+// --level with a single --full skips the coarse search (step 1) and plays --window levels around L: the deep pass
+// after a quick one found the spot.
+//
+// --base 1 --max 2 starts every place at one copy and gives second copies to the best-linked places only (the country
+// retune in design/country-deck-retune.md); --no-swap then keeps step 3b from moving copies to poorly linked places.
 //
 // 1. For each number of full days the deck can be sized for (fullDayCandidates, plus 1–4 where they fit), it
 //    binary-searches the copy ladder (autotune.mjs): a level is too hard when it stalls more than the limit or its
@@ -28,6 +35,8 @@ export const score = (s) =>
   !s || !Number.isFinite(s.meanPlusSd) ? Infinity
     : (rate(s) >= TARGET.stall ? 10 + 100 * rate(s) : 0) + Math.abs(s.mean - TARGET.mean) / TARGET.mean + 0.25 * Math.abs(s.meanPlusSd - TARGET.mps) / TARGET.mps;
 const tooHard = (s) => !s || !Number.isFinite(s.meanPlusSd) || rate(s) >= TARGET.stall || s.mean > TARGET.mean;
+/** Close enough to the targets that a leaner deck (fewer extra copies) is worth more than a closer fit. */
+const near = (s) => !!s && Number.isFinite(s.meanPlusSd) && rate(s) < TARGET.stall && Math.abs(s.mean - TARGET.mean) <= 0.1 && Math.abs(s.meanPlusSd - TARGET.mps) <= 0.8;
 const fmt = (s) => (s ? `mean ${s.mean.toFixed(2)}, mean+sd ${s.meanPlusSd.toFixed(2)}, stalled ${(100 * rate(s)).toFixed(1)}%` : 'breaks the sizing rules');
 
 /**
@@ -35,10 +44,10 @@ const fmt = (s) => (s ? `mean ${s.mean.toFixed(2)}, mean+sd ${s.meanPlusSd.toFix
  * full-day places get one more copy each until there are enough, and AM-only and PM-only copies are trimmed to the
  * half-day slots left, so a deck with few full-day places is not forced up the ladder (and made easy) just to size them.
  */
-function sizedCounts(tiles, ladder, level, { days, full, players, max }) {
-  const counts = countsAt(tiles, ladder, level, { days, full, players, max });
+function sizedCounts(tiles, ladder, level, { days, full, players, max, base = 2 }) {
+  const counts = countsAt(tiles, ladder, level, { days, full, players, max, base });
   if (counts || !full) return counts;
-  const raw = countsAt(tiles, ladder, level, { days, full: 0, players, max }) ?? {};
+  const raw = countsAt(tiles, ladder, level, { days, full: 0, players, max, base }) ?? {};
   if (!Object.keys(raw).length) return null;
   const fulls = tiles.filter((t) => t.size === 1);
   const need = 2 * players * full;
@@ -65,7 +74,7 @@ function sizedCounts(tiles, ladder, level, { days, full, players, max }) {
 }
 
 export async function retune(name, opts = {}) {
-  const { games = 2000, coarse = 300, seed = 11, max = 4, dryRun = false, noExport = false, log = console.log } = opts;
+  const { games = 2000, coarse = 300, seed = 11, max = 4, base = 2, swap = true, dryRun = false, noExport = false, log = console.log } = opts;
   const mod = await loadDeck(name);
   const { meta, buildDeck } = mod;
   const days = meta.tripDays ?? 8;
@@ -73,8 +82,8 @@ export async function retune(name, opts = {}) {
   const ladder = rank(tiles);
   const n = ladder.length;
   const hasFull = tiles.some((t) => t.size === 1);
-  const fits = (f) => countsAt(tiles, ladder, 2 * n, { days, full: f, players: PLAYERS }) !== null;
-  let options = opts.full ?? [...new Set([...fullDayCandidates(tiles, days, PLAYERS), 1, 2, 3, 4])].filter((f) => f < days && fits(f));
+  const fits = (f) => sizedCounts(tiles, ladder, (max - base) * n, { days, full: f, players: PLAYERS, max, base }) !== null;
+  let options = opts.full ?? [...new Set([...fullDayCandidates(tiles, days, PLAYERS, max), 1, 2, 3, 4])].filter((f) => f < days && fits(f));
   if (!hasFull) options = [0];
   options.sort((a, b) => a - b);
   log(`== ${name}: ${n} places, ${days} days; full days [${options}]`);
@@ -87,17 +96,17 @@ export async function retune(name, opts = {}) {
 
   // 1. Coarse binary search per number of full days.
   const quick = createSimulator({ buildDeck, days, players: PLAYERS, games: coarse, seed });
-  const found = [];
-  for (const f of options) {
+  const found = opts.level !== undefined && options.length === 1 ? [{ f: options[0], level: opts.level, s: null }] : [];
+  for (const f of found.length ? [] : options) {
     const tried = new Map();
     const at = (level) => {
       if (!tried.has(level)) {
-        const counts = sizedCounts(tiles, ladder, level, { days, full: f, players: PLAYERS, max });
+        const counts = sizedCounts(tiles, ladder, level, { days, full: f, players: PLAYERS, max, base });
         tried.set(level, counts ? { ...quick.stats(f, counts), counts } : null);
       }
       return tried.get(level);
     };
-    let lo = -n, hi = (max - 2) * n;
+    let lo = base > 1 ? -n : 0, hi = (max - base) * n;
     while (lo <= hi) {
       const mid = Math.floor((lo + hi) / 2);
       if (tooHard(at(mid))) lo = mid + 1;
@@ -106,20 +115,23 @@ export async function retune(name, opts = {}) {
     const best = [...tried].filter(([, s]) => s).sort((a, b) => score(a[1]) - score(b[1]))[0];
     if (!best) continue;
     log(`  full days ${f}: level ${best[0]}, ${fmt(best[1])} at ${coarse} games`);
-    found.push({ f, level: best[0], s: best[1] });
+    found.push({ f, level: best[0], s: best[1], counts: best[1].counts });
   }
   if (!found.length) throw new Error(`${name}: no number of full days can be sized`);
 
   // 2. Full-length games around the best levels of the two best numbers of full days.
   const sim = createSimulator({ buildDeck, days, players: PLAYERS, games, seed });
+  // With --lean, a level near the targets is ranked by its share of extra copies, the fewest first.
+  const dupOf = (counts) => { const size = Object.values(counts).reduce((a, c) => a + c, 0); return (size - n) / size; };
+  const pick = (s, counts) => (opts.lean && counts ? (near(s) ? dupOf(counts) : 1 + score(s)) : score(s));
   let best = null;
-  for (const { f, level } of found.sort((a, b) => score(a.s) - score(b.s)).slice(0, 2)) {
-    for (const d of [-2, -1, 0, 1, 2, 3]) {
-      const counts = sizedCounts(tiles, ladder, level + d, { days, full: f, players: PLAYERS, max });
+  for (const { f, level } of found.sort((a, b) => pick(a.s, a.counts) - pick(b.s, b.counts)).slice(0, 2)) {
+    for (const d of opts.window ?? [-2, -1, 0, 1, 2, 3]) {
+      const counts = sizedCounts(tiles, ladder, level + d, { days, full: f, players: PLAYERS, max, base });
       if (!counts) continue;
       const s = sim.stats(f, counts);
       log(`  full days ${f} level ${level + d}: ${fmt(s)}`);
-      if ((!best || score(s) < score(best.s)) && sound(counts, f)) best = { f, level: level + d, counts, s };
+      if ((!best || pick(s, counts) < pick(best.s, best.counts)) && sound(counts, f)) best = { f, level: level + d, counts, s };
     }
   }
   if (!best) throw new Error(`${name}: no level near the targets passes the deck checks`);
@@ -141,13 +153,13 @@ export async function retune(name, opts = {}) {
     }
     return false;
   };
-  for (let pass = 0; pass < 4 && score(best.s) > 0.1; pass++) {
+  for (let pass = 0; pass < (opts.tweaks ?? 4) && score(best.s) > 0.1; pass++) {
     const dir = tooHard(best.s) ? 1 : -1;
     if (!tryOne(dir) && !tryOne(-dir)) break;
   }
 
   // Swaps: a copy more on a poorly linked place (fewer stalls) and one fewer on a hub (a harder deck), same size.
-  for (let pass = 0; pass < 6 && score(best.s) > 0.1; pass++) {
+  for (let pass = 0; swap && pass < 6 && score(best.s) > 0.1; pass++) {
     const low = [...ladder].reverse().filter((t) => best.counts[t.code] < max).slice(0, 6);
     const high = ladder.filter((t) => best.counts[t.code] > 1).slice(0, 6);
     let moved = false;
@@ -174,7 +186,10 @@ export async function retune(name, opts = {}) {
   const summary = `mean + 1 SD of reshuffles before a win is ${s.meanPlusSd.toFixed(1)} (mean ${s.mean.toFixed(2)}, ` +
     `${(100 * rate(s)).toFixed(1)}% of games stalled; ${games.toLocaleString('en-US')} games, seed ${seed}, set-aside-first deal, AM/PM slots)`;
   if (!dryRun) await saveBalance(name, { days, fullDays: best.f, counts: best.counts, cuts: mod.cuts, summary }, { noExport, log });
-  const result = { name, f: best.f, level: best.level, mean: s.mean, mps: s.meanPlusSd, stall: rate(s), ok, size: buildDeck(best.counts).reduce((a, t) => a + t.count, 0) };
+  const size = buildDeck(best.counts).reduce((a, t) => a + t.count, 0);
+  const extra = size - n;
+  if (extra > size / 3) log(`  NOTE: ${extra} of ${size} tiles (${Math.round((100 * extra) / size)}%) are extra copies, over a third`);
+  const result = { name, f: best.f, level: best.level, mean: s.mean, mps: s.meanPlusSd, stall: rate(s), ok, size, places: n, dup: extra / size };
   log('RESULT ' + JSON.stringify(result));
   return result;
 }
@@ -186,7 +201,8 @@ if (isMain(import.meta.url)) {
     try {
       const r = await retune(deck, {
         games: Number(args.games ?? 2000), coarse: Number(args.coarse ?? 300), seed: Number(args.seed ?? 11),
-        full: args.full ? String(args.full).split(',').map(Number) : undefined, max: Number(args.max ?? 4),
+        full: args.full ? String(args.full).split(',').map(Number) : undefined, tweaks: args.tweaks !== undefined ? Number(args.tweaks) : undefined, level: args.level !== undefined ? Number(args.level) : undefined, window: args.window ? String(args.window).split(',').map(Number) : undefined,
+        max: Number(args.max ?? 4), base: Number(args.base ?? 2), swap: !args['no-swap'], lean: !!args.lean,
         dryRun: Boolean(args['dry-run']), noExport: Boolean(args['no-export']),
       });
       if (!r.ok) failed = true;

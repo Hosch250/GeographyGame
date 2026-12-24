@@ -61,9 +61,14 @@
   "HAR": { "icon": "🐧", "blurb": "An island colony of Magellanic and gentoo penguins, walked among on guided visits.", "at": [-54.9100, -67.3800] },
   "ASA": { "icon": "🥩", "blurb": "Beef, sausages and offal grilled slowly over wood coals, Argentina's weekend ritual.", "at": [-34.6000, -58.4000] },
   "MAT": { "icon": "🧉", "blurb": "Yerba mate sipped through a metal straw from a shared gourd.", "at": [-34.5900, -58.4100] },
-  "$FLT": { "icon": "🛫", "blurb": "Domestic flights cover the vast distances between Buenos Aires and Patagonia." },
-  "$BUS": { "icon": "🚌", "blurb": "Comfortable overnight buses with fully reclining seats crisscross the country." },
   "$END": { "icon": "🚂", "blurb": "A steam train built on the old prison railway near Ushuaia." },
   "$FER": { "icon": "⛴️", "blurb": "Ferries cross the Río de la Plata from Buenos Aires to Uruguay." },
-  "$CAR": { "icon": "🚗", "blurb": "Self-driving opens the long roads of the northwest and Patagonia." }
+  "$CAR": { "icon": "🚗", "blurb": "Self-driving opens the long roads of the northwest and Patagonia." },
+  "$FBI": { "icon": "✈️", "blurb": "Two hours north to the falls.", "at": null },
+  "$FBS": { "icon": "✈️", "blurb": "North-west to the colonial city in the Andes foothills.", "at": null },
+  "$FBU": { "icon": "✈️", "blurb": "Three and a half hours to the end of the world.", "at": null },
+  "$FBC": { "icon": "✈️", "blurb": "South along the Andes to the glaciers.", "at": null },
+  "$BCM": { "icon": "🚌", "blurb": "Overnight sleeper buses across the pampas.", "at": null },
+  "$BAC": { "icon": "🚌", "blurb": "South along the coast to Mar del Plata and Patagonia.", "at": null },
+  "$R40": { "icon": "🚌", "blurb": "A long road along the Andes between the lakes and El Chaltén.", "at": null }
 }

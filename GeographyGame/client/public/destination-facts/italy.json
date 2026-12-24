@@ -551,16 +551,6 @@
         9.54
       ]
     },
-    "$FRE": {
-      "name": "Frecciarossa",
-      "icon": "🚄",
-      "blurb": "Italy's high-speed trains."
-    },
-    "$REG": {
-      "name": "Regional train",
-      "icon": "🚆",
-      "blurb": "Regional trains to every town."
-    },
     "$FER": {
       "name": "Ferry",
       "icon": "⛴️",
@@ -571,10 +561,40 @@
       "icon": "🚗",
       "blurb": "A car for the countryside."
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Flights to Sicily and Sardinia."
+    "$FMN": {
+      "name": "Frecciarossa Milan–Bologna–Florence–Rome–Naples",
+      "icon": "🚄",
+      "blurb": "Italy's high-speed spine from Milan to Naples."
+    },
+    "$FMV": {
+      "name": "Frecciarossa Milan–Verona–Venice",
+      "icon": "🚄",
+      "blurb": "East across the Po plain to the lagoon."
+    },
+    "$FTM": {
+      "name": "Frecciarossa Turin–Milan",
+      "icon": "🚄",
+      "blurb": "Under an hour between Piedmont and Lombardy."
+    },
+    "$RFP": {
+      "name": "Regionale Florence–Pisa–La Spezia",
+      "icon": "🚆",
+      "blurb": "Local trains to the coast and the Cinque Terre."
+    },
+    "$RRO": {
+      "name": "Regionale Rome–Orvieto",
+      "icon": "🚆",
+      "blurb": "North up the Tiber valley to the hill town."
+    },
+    "$FRP": {
+      "name": "Flight Rome–Palermo",
+      "icon": "✈️",
+      "blurb": "South to Sicily."
+    },
+    "$FMB": {
+      "name": "Flight Milan–Brindisi",
+      "icon": "✈️",
+      "blurb": "Down to the heel of Italy."
     }
   }
 }

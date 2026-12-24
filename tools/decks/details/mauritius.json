@@ -57,8 +57,20 @@
   "EUR": { "icon": "🏡", "blurb": "A colonial house with 109 doors.", "at": [-20.2050, 57.5150] },
   "TAA": { "icon": "💦", "blurb": "Seven waterfalls.", "at": [-20.3530, 57.4400] },
   "VAL": { "icon": "🌈", "blurb": "A nature park of colored earth and ziplines.", "at": [-20.4700, 57.5750] },
-  "$BUS": { "icon": "🚌", "blurb": "Buses around the island." },
-  "$TAX": { "icon": "🚕", "blurb": "A taxi with a driver for the day." },
   "$MET": { "icon": "🚊", "blurb": "A light rail between Port Louis and Curepipe." },
-  "$SPE": { "icon": "🚤", "blurb": "Speedboats to the islands." }
+  "$SPE": { "icon": "🚤", "blurb": "Speedboats to the islands." },
+  "MRP": { "icon": "⛪", "blurb": "A hillside shrine with a view over Port Louis.", "at": [-20.1700, 57.4950] },
+  "TRI": { "icon": "🛕", "blurb": "The island's largest Hindu temple.", "at": [-20.0580, 57.5470] },
+  "BBB": { "icon": "🏖️", "blurb": "A small beach facing Coin de Mire.", "at": [-19.9900, 57.6000] },
+  "IPH": { "icon": "🗼", "blurb": "A lighthouse islet off Mahébourg.", "at": [-20.3900, 57.7600] },
+  "VGP": { "icon": "🏚️", "blurb": "The ruins where the Dutch first settled the island.", "at": [-20.3870, 57.7180] },
+  "TEL": { "icon": "🌳", "blurb": "A garden of banyans on the wild south coast.", "at": [-20.5180, 57.5150] },
+  "FRE": { "icon": "🦌", "blurb": "Quad bikes through a deer reserve of forest and waterfalls.", "at": [-20.4500, 57.4000] },
+  "CMK": { "icon": "🧺", "blurb": "A covered market in the cool, rainy hill town.", "at": [-20.3170, 57.5260] },
+  "EBO": { "icon": "🌲", "blurb": "A forest being replanted with native ebony, with a lookout.", "at": [-20.4300, 57.3800] },
+  "ROD": { "icon": "🏝️", "blurb": "A remote, quiet island of lagoons and giant tortoises.", "at": [-19.7200, 63.4200] },
+  "$BGB": { "icon": "🚌", "blurb": "Buses up the coast to Grand Baie.", "at": null },
+  "$FRO": { "icon": "✈️", "blurb": "An hour and a half east to Rodrigues.", "at": null },
+  "$EPM": { "icon": "🚌", "blurb": "Across the island through the plateau towns to the south-east coast.", "at": null },
+  "$ATS": { "icon": "🚕", "blurb": "From the airport round the south coast to Le Morne and Flic en Flac.", "at": null }
 }

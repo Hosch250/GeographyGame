@@ -146,6 +146,24 @@
         57.53
       ]
     },
+    "MGM": {
+      "name": "Muscat Gate Museum",
+      "icon": "🚪",
+      "blurb": "A museum in the old city gate.",
+      "at": [
+        23.617,
+        58.588
+      ]
+    },
+    "AMO": {
+      "name": "Amouage perfume factory",
+      "icon": "🌸",
+      "blurb": "Frankincense and rose in luxury perfumes.",
+      "at": [
+        23.591,
+        58.376
+      ]
+    },
     "NIZ": {
       "name": "Nizwa",
       "icon": "🏘️",
@@ -299,6 +317,33 @@
         58.53
       ]
     },
+    "WBA": {
+      "name": "Wadi Bani Awf",
+      "icon": "🚙",
+      "blurb": "A hair-raising mountain track to Snake Canyon.",
+      "at": [
+        23.24,
+        57.45
+      ]
+    },
+    "BKM": {
+      "name": "Birkat al Mouz",
+      "icon": "🌴",
+      "blurb": "A ruined mud village among banana groves.",
+      "at": [
+        22.94,
+        57.66
+      ]
+    },
+    "SIN": {
+      "name": "Sinaw market",
+      "icon": "🐐",
+      "blurb": "A Bedouin market of goats, camels and silver.",
+      "at": [
+        22.5,
+        58.04
+      ]
+    },
     "SHA": {
       "name": "Wadi Shab",
       "icon": "🏊",
@@ -407,6 +452,24 @@
         57.7
       ]
     },
+    "QAL": {
+      "name": "Qalhat and Bibi Maryam's tomb",
+      "icon": "🕌",
+      "blurb": "A medieval port that Marco Polo and Ibn Battuta visited.",
+      "at": [
+        22.696,
+        59.374
+      ]
+    },
+    "FIN": {
+      "name": "Fins beach",
+      "icon": "🏖️",
+      "blurb": "White sand and limestone cliffs on the coast road.",
+      "at": [
+        22.9,
+        59.22
+      ]
+    },
     "KHS": {
       "name": "Khasab",
       "icon": "⛵",
@@ -441,6 +504,15 @@
       "at": [
         25.98,
         56.23
+      ]
+    },
+    "KNJ": {
+      "name": "Khor Najd",
+      "icon": "🌄",
+      "blurb": "A fjord viewpoint reached by a steep mountain road.",
+      "at": [
+        26.12,
+        56.35
       ]
     },
     "SLL": {
@@ -533,15 +605,14 @@
         52.5
       ]
     },
-    "$CAR": {
-      "name": "Rental 4WD",
-      "icon": "🚙",
-      "blurb": "4WD."
-    },
-    "$BUS": {
-      "name": "Mwasalat bus",
-      "icon": "🚌",
-      "blurb": "Buses."
+    "BLD": {
+      "name": "Al Baleed archaeological park",
+      "icon": "🏛️",
+      "blurb": "The ruins of the medieval port of Zafar.",
+      "at": [
+        17.001,
+        54.13
+      ]
     },
     "$FER": {
       "name": "Musandam ferry",
@@ -552,6 +623,36 @@
       "name": "Salalah flight",
       "icon": "✈️",
       "blurb": "Flight south."
+    },
+    "$CRS": {
+      "name": "Coast road to Sur",
+      "icon": "🚙",
+      "blurb": "The coastal highway past wadis and sinkholes to Sur."
+    },
+    "$WAH": {
+      "name": "4WD into Wahiba Sands",
+      "icon": "🚙",
+      "blurb": "Off the road at Al Wasil and into the dunes."
+    },
+    "$MNZ": {
+      "name": "Mwasalat to Nizwa",
+      "icon": "🚌",
+      "blurb": "Buses inland to the old capital."
+    },
+    "$MSL": {
+      "name": "Overnight Mwasalat to Salalah",
+      "icon": "🚌",
+      "blurb": "Twelve hours south across the desert."
+    },
+    "$D4U": {
+      "name": "Desert 4x4 to Ubar",
+      "icon": "🚙",
+      "blurb": "North from Salalah to the lost city and the sand sea."
+    },
+    "$FMD": {
+      "name": "Flight Muscat–Duqm",
+      "icon": "✈️",
+      "blurb": "South down the coast to the rock garden and the new port."
     }
   }
 }

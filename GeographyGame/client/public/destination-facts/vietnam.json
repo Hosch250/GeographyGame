@@ -47,6 +47,51 @@
         105.8458
       ]
     },
+    "BHC": {
+      "name": "Bia hơi corner",
+      "icon": "🍺",
+      "blurb": "Fresh draught beer on tiny plastic stools at a busy crossroads.",
+      "at": [
+        21.034,
+        105.851
+      ]
+    },
+    "EGC": {
+      "name": "Egg coffee",
+      "icon": "☕",
+      "blurb": "Whipped egg yolk and coffee in a hidden upstairs café.",
+      "at": [
+        21.034,
+        105.852
+      ]
+    },
+    "DXM": {
+      "name": "Đồng Xuân market",
+      "icon": "🧺",
+      "blurb": "Hanoi's biggest covered market.",
+      "at": [
+        21.038,
+        105.849
+      ]
+    },
+    "PHO": {
+      "name": "Phở for breakfast",
+      "icon": "🍜",
+      "blurb": "A steaming bowl on a plastic stool at dawn.",
+      "at": [
+        21.033,
+        105.85
+      ]
+    },
+    "STJ": {
+      "name": "St Joseph's Cathedral",
+      "icon": "⛪",
+      "blurb": "A neo-Gothic cathedral with cafés around it.",
+      "at": [
+        21.029,
+        105.849
+      ]
+    },
     "MAU": {
       "name": "Ho Chi Minh Mausoleum",
       "icon": "🏛️",
@@ -74,6 +119,42 @@
         105.8466
       ]
     },
+    "OPP": {
+      "name": "One Pillar Pagoda",
+      "icon": "🪷",
+      "blurb": "A tiny wooden pagoda on a single stone pillar in a lotus pond.",
+      "at": [
+        21.0359,
+        105.8336
+      ]
+    },
+    "OPH": {
+      "name": "Hanoi Opera House",
+      "icon": "🎭",
+      "blurb": "A French opera house in the colonial quarter.",
+      "at": [
+        21.024,
+        105.858
+      ]
+    },
+    "WOM": {
+      "name": "Vietnamese Women's Museum",
+      "icon": "👘",
+      "blurb": "Stories of women in war, work and family.",
+      "at": [
+        21.02,
+        105.853
+      ]
+    },
+    "MTH": {
+      "name": "Military History Museum",
+      "icon": "✈️",
+      "blurb": "Tanks and aircraft from the wars.",
+      "at": [
+        21.032,
+        105.84
+      ]
+    },
     "WLK": {
       "name": "West Lake (Tây Hồ)",
       "icon": "🌅",
@@ -92,6 +173,33 @@
         105.7985
       ]
     },
+    "TQP": {
+      "name": "Trấn Quốc Pagoda",
+      "icon": "🛕",
+      "blurb": "Hanoi's oldest pagoda, on an islet in West Lake.",
+      "at": [
+        21.048,
+        105.837
+      ]
+    },
+    "QBA": {
+      "name": "Quảng Bá flower market",
+      "icon": "🌸",
+      "blurb": "A night-time wholesale market of flowers.",
+      "at": [
+        21.068,
+        105.825
+      ]
+    },
+    "BTB": {
+      "name": "Bánh tôm by the lake",
+      "icon": "🦐",
+      "blurb": "Crispy shrimp fritters on the lakeshore.",
+      "at": [
+        21.048,
+        105.836
+      ]
+    },
     "HLB": {
       "name": "Ha Long Bay cruise",
       "icon": "🛳️",
@@ -108,6 +216,42 @@
       "at": [
         20.76,
         107.05
+      ]
+    },
+    "BTL": {
+      "name": "Bái Tử Long Bay cruise",
+      "icon": "🛥️",
+      "blurb": "Ha Long's quieter neighbour, with the same limestone islands.",
+      "at": [
+        20.95,
+        107.35
+      ]
+    },
+    "SSC": {
+      "name": "Sửng Sốt cave",
+      "icon": "🕳️",
+      "blurb": "The bay's biggest cave of strange formations.",
+      "at": [
+        20.86,
+        107.09
+      ]
+    },
+    "KYK": {
+      "name": "Kayaking the lagoons",
+      "icon": "🛶",
+      "blurb": "Paddle under rock arches into hidden lagoons.",
+      "at": [
+        20.8,
+        107.1
+      ]
+    },
+    "CBN": {
+      "name": "Cat Ba National Park",
+      "icon": "🥾",
+      "blurb": "A jungle climb to a lookout tower.",
+      "at": [
+        20.8,
+        106.99
       ]
     },
     "TAM": {
@@ -137,6 +281,33 @@
         105.932
       ]
     },
+    "BDP": {
+      "name": "Bái Đính Pagoda",
+      "icon": "🛕",
+      "blurb": "A vast temple complex with hundreds of stone arhats.",
+      "at": [
+        20.275,
+        105.865
+      ]
+    },
+    "HLU": {
+      "name": "Hoa Lư ancient capital",
+      "icon": "🏯",
+      "blurb": "Temples of the 10th-century kings.",
+      "at": [
+        20.28,
+        105.9
+      ]
+    },
+    "VLG": {
+      "name": "Vân Long nature reserve",
+      "icon": "🐒",
+      "blurb": "A quiet boat ride among langurs and herons.",
+      "at": [
+        20.37,
+        105.86
+      ]
+    },
     "PER": {
       "name": "Perfume Pagoda",
       "icon": "🛕",
@@ -162,6 +333,42 @@
       "at": [
         22.303,
         103.775
+      ]
+    },
+    "CCV": {
+      "name": "Cát Cát village",
+      "icon": "🛖",
+      "blurb": "A Hmong village of weavers and a waterfall below Sapa.",
+      "at": [
+        22.329,
+        103.832
+      ]
+    },
+    "TVN": {
+      "name": "Tả Van village",
+      "icon": "🌾",
+      "blurb": "A homestay among the rice terraces.",
+      "at": [
+        22.3,
+        103.9
+      ]
+    },
+    "BHM": {
+      "name": "Bắc Hà market",
+      "icon": "🐃",
+      "blurb": "The Sunday market of the Flower Hmong.",
+      "at": [
+        22.54,
+        104.29
+      ]
+    },
+    "LTR": {
+      "name": "Love waterfall",
+      "icon": "💦",
+      "blurb": "A forest walk to a waterfall below Fansipan.",
+      "at": [
+        22.35,
+        103.78
       ]
     },
     "HAG": {
@@ -209,6 +416,42 @@
         107.545
       ]
     },
+    "DBM": {
+      "name": "Đông Ba market street food",
+      "icon": "🍜",
+      "blurb": "Bún bò Huế and rice cakes in the old city's market.",
+      "at": [
+        16.473,
+        107.588
+      ]
+    },
+    "BHN": {
+      "name": "Bún bò Huế",
+      "icon": "🍜",
+      "blurb": "Spicy beef noodle soup from its home town.",
+      "at": [
+        16.47,
+        107.59
+      ]
+    },
+    "DRS": {
+      "name": "Dragon boat on the Perfume River",
+      "icon": "🐉",
+      "blurb": "A slow boat upriver to pagodas and tombs.",
+      "at": [
+        16.46,
+        107.58
+      ]
+    },
+    "THU": {
+      "name": "Thủy Biều village",
+      "icon": "🚲",
+      "blurb": "A cycle among garden houses and pomelo trees.",
+      "at": [
+        16.45,
+        107.55
+      ]
+    },
     "DMZ": {
       "name": "DMZ & Vịnh Mốc tunnels",
       "icon": "🪖",
@@ -234,6 +477,33 @@
       "at": [
         17.527,
         106.229
+      ]
+    },
+    "DCZ": {
+      "name": "Dark Cave zipline",
+      "icon": "🧗",
+      "blurb": "A zipline into a cave, then a swim and a mud bath inside.",
+      "at": [
+        17.58,
+        106.29
+      ]
+    },
+    "BTC": {
+      "name": "Botanic garden & Gió waterfall",
+      "icon": "💦",
+      "blurb": "Jungle trails in the national park.",
+      "at": [
+        17.52,
+        106.29
+      ]
+    },
+    "SDW": {
+      "name": "Sơn Đoòng viewpoint trek",
+      "icon": "🥾",
+      "blurb": "A day trek into the jungle around the giant caves.",
+      "at": [
+        17.46,
+        106.29
       ]
     },
     "HVP": {
@@ -270,6 +540,33 @@
       "at": [
         16.0611,
         108.227
+      ]
+    },
+    "LBU": {
+      "name": "Sơn Trà Lady Buddha",
+      "icon": "🙏",
+      "blurb": "A 67-metre white statue on the peninsula above the bay.",
+      "at": [
+        16.1,
+        108.278
+      ]
+    },
+    "HAM": {
+      "name": "Hàn market",
+      "icon": "🧺",
+      "blurb": "A busy market by the river.",
+      "at": [
+        16.068,
+        108.224
+      ]
+    },
+    "CHA": {
+      "name": "Museum of Cham Sculpture",
+      "icon": "🗿",
+      "blurb": "Carved gods from the Cham kingdoms.",
+      "at": [
+        16.06,
+        108.223
       ]
     },
     "MAR": {
@@ -326,6 +623,42 @@
         108.37
       ]
     },
+    "TQV": {
+      "name": "Trà Quế vegetable village",
+      "icon": "🥬",
+      "blurb": "Herb gardens farmed the old way, with a cooking class.",
+      "at": [
+        15.901,
+        108.338
+      ]
+    },
+    "JBR": {
+      "name": "Japanese Covered Bridge",
+      "icon": "🌉",
+      "blurb": "A 16th-century bridge with a temple inside.",
+      "at": [
+        15.877,
+        108.326
+      ]
+    },
+    "CKC": {
+      "name": "Cooking class",
+      "icon": "🍲",
+      "blurb": "Market shopping and a class making cao lầu.",
+      "at": [
+        15.88,
+        108.33
+      ]
+    },
+    "BMI": {
+      "name": "Bánh mì Phượng",
+      "icon": "🥖",
+      "blurb": "The bánh mì that made Hội An famous.",
+      "at": [
+        15.879,
+        108.333
+      ]
+    },
     "ANB": {
       "name": "An Bang beach",
       "icon": "🏖️",
@@ -362,6 +695,24 @@
         109.1967
       ]
     },
+    "PNT": {
+      "name": "Po Nagar Cham towers",
+      "icon": "🛕",
+      "blurb": "Red-brick towers above the river mouth.",
+      "at": [
+        12.265,
+        109.195
+      ]
+    },
+    "MUD": {
+      "name": "Mud baths",
+      "icon": "♨️",
+      "blurb": "Hot mineral mud and pools.",
+      "at": [
+        12.28,
+        109.18
+      ]
+    },
     "DLI": {
       "name": "Da Lat",
       "icon": "🌲",
@@ -371,6 +722,51 @@
         108.4583
       ]
     },
+    "CRH": {
+      "name": "Crazy House",
+      "icon": "🏚️",
+      "blurb": "A guesthouse built like a giant melting tree.",
+      "at": [
+        11.935,
+        108.43
+      ]
+    },
+    "DXH": {
+      "name": "Xuân Hương Lake",
+      "icon": "🚣",
+      "blurb": "Swan boats on the lake in the middle of town.",
+      "at": [
+        11.94,
+        108.44
+      ]
+    },
+    "DNM": {
+      "name": "Dalat night market",
+      "icon": "🍢",
+      "blurb": "Grilled rice paper and soy milk on cool nights.",
+      "at": [
+        11.943,
+        108.437
+      ]
+    },
+    "DTF": {
+      "name": "Datanla waterfall",
+      "icon": "🎢",
+      "blurb": "A mountain coaster down to the falls.",
+      "at": [
+        11.9,
+        108.45
+      ]
+    },
+    "LDF": {
+      "name": "Linh Phước pagoda",
+      "icon": "🛕",
+      "blurb": "A pagoda covered in broken-glass mosaic.",
+      "at": [
+        11.94,
+        108.5
+      ]
+    },
     "MNE": {
       "name": "Mui Ne sand dunes",
       "icon": "🏜️",
@@ -378,6 +774,24 @@
       "at": [
         10.95,
         108.29
+      ]
+    },
+    "FFS": {
+      "name": "Fairy Stream",
+      "icon": "🏞️",
+      "blurb": "Wade up a stream between red sand cliffs.",
+      "at": [
+        10.95,
+        108.29
+      ]
+    },
+    "MNK": {
+      "name": "Mũi Né kitesurfing",
+      "icon": "🪁",
+      "blurb": "Strong winds and long beaches.",
+      "at": [
+        10.95,
+        108.25
       ]
     },
     "SGN": {
@@ -434,6 +848,51 @@
         106.6936
       ]
     },
+    "SFS": {
+      "name": "Street food by scooter",
+      "icon": "🛵",
+      "blurb": "Riding pillion through the night markets of District 4 and 5.",
+      "at": [
+        10.772,
+        106.698
+      ]
+    },
+    "BIT": {
+      "name": "Bitexco Skydeck",
+      "icon": "🏙️",
+      "blurb": "City views from a tower shaped like a lotus bud.",
+      "at": [
+        10.7716,
+        106.7044
+      ]
+    },
+    "CPO": {
+      "name": "Central Post Office",
+      "icon": "✉️",
+      "blurb": "Eiffel's iron hall of old maps and phones.",
+      "at": [
+        10.78,
+        106.7
+      ]
+    },
+    "JDP": {
+      "name": "Jade Emperor Pagoda",
+      "icon": "🛕",
+      "blurb": "Incense and turtles in a Taoist temple.",
+      "at": [
+        10.792,
+        106.698
+      ]
+    },
+    "NGH": {
+      "name": "Nguyễn Huệ walking street",
+      "icon": "🌃",
+      "blurb": "A boulevard of fountains and evening crowds.",
+      "at": [
+        10.774,
+        106.703
+      ]
+    },
     "CHO": {
       "name": "Cholon (Chinatown) & Thien Hau Temple",
       "icon": "🏮",
@@ -488,6 +947,33 @@
         105.121
       ]
     },
+    "VLH": {
+      "name": "Vĩnh Long homestay",
+      "icon": "🏡",
+      "blurb": "A night with a family among fruit orchards and canals.",
+      "at": [
+        10.24,
+        105.97
+      ]
+    },
+    "COC": {
+      "name": "Coconut candy workshop",
+      "icon": "🥥",
+      "blurb": "Coconut sweets made by hand in Bến Tre.",
+      "at": [
+        10.24,
+        106.37
+      ]
+    },
+    "SAM": {
+      "name": "Sam Mountain, Châu Đốc",
+      "icon": "⛰️",
+      "blurb": "Pilgrim temples above the floodplain.",
+      "at": [
+        10.68,
+        105.08
+      ]
+    },
     "PQC": {
       "name": "Phu Quoc island",
       "icon": "🏝️",
@@ -495,6 +981,33 @@
       "at": [
         10.229,
         103.964
+      ]
+    },
+    "SAO": {
+      "name": "Sao beach",
+      "icon": "🏖️",
+      "blurb": "White sand and clear water on the south coast.",
+      "at": [
+        10.06,
+        104.04
+      ]
+    },
+    "PQN": {
+      "name": "Phú Quốc night market",
+      "icon": "🦑",
+      "blurb": "Grilled seafood by the river mouth.",
+      "at": [
+        10.215,
+        103.96
+      ]
+    },
+    "HTC": {
+      "name": "Hòn Thơm cable car",
+      "icon": "🚡",
+      "blurb": "One of the world's longest sea cable cars.",
+      "at": [
+        10.03,
+        104.01
       ]
     },
     "CON": {
@@ -510,6 +1023,40 @@
       "name": "Reunification Express",
       "icon": "🚆",
       "blurb": "The train between Hanoi and Saigon, over 1,700 kilometres, along the coast past the Hai Van Pass."
+    },
+    "$SLC": {
+      "name": "Sleeper train to Lào Cai",
+      "icon": "🚆",
+      "blurb": "An overnight train to the border town at the foot of Sapa."
+    },
+    "$HVM": {
+      "name": "Hải Vân Pass by motorbike",
+      "icon": "🏍️",
+      "blurb": "The coastal pass between Huế and Đà Nẵng, on two wheels."
+    },
+    "$MSB": {
+      "name": "Mekong speedboat",
+      "icon": "🚤",
+      "blurb": "Down the Saigon River and into the delta's canals."
+    },
+    "$FPQ": {
+      "name": "Flight to Phú Quốc",
+      "icon": "✈️",
+      "blurb": "An hour from Saigon to the island in the Gulf of Thailand."
+    },
+    "$LVN": {
+      "name": "Limousine van to Ninh Bình",
+      "icon": "🚐",
+      "blurb": "Leather-seated minivans from the Old Quarter to Ninh Bình."
+    },
+    "MCV": {
+      "name": "Mai Châu valley",
+      "icon": "🌾",
+      "blurb": "Rice fields and White Thai stilt houses in a mountain valley.",
+      "at": [
+        20.66,
+        105.08
+      ]
     }
   }
 }

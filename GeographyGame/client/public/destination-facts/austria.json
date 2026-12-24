@@ -110,6 +110,60 @@
         16.34
       ]
     },
+    "ALB": {
+      "name": "Albertina",
+      "icon": "🖼️",
+      "blurb": "A Habsburg palace of prints and paintings, from Dürer's hare to Monet.",
+      "at": [
+        48.2045,
+        16.3681
+      ]
+    },
+    "HUN": {
+      "name": "Hundertwasserhaus",
+      "icon": "🏘️",
+      "blurb": "Colourful flats with wavy floors and trees growing out of the windows.",
+      "at": [
+        48.2071,
+        16.3943
+      ]
+    },
+    "KAR": {
+      "name": "Karlskirche",
+      "icon": "⛪",
+      "blurb": "A baroque church with two columns like Trajan's.",
+      "at": [
+        48.198,
+        16.372
+      ]
+    },
+    "MQL": {
+      "name": "MuseumsQuartier and the Leopold Museum",
+      "icon": "🖼️",
+      "blurb": "Schiele and Klimt in the old imperial stables.",
+      "at": [
+        48.203,
+        16.359
+      ]
+    },
+    "CAF": {
+      "name": "Viennese coffee house",
+      "icon": "☕",
+      "blurb": "A melange and the newspapers in a marble-tabled café.",
+      "at": [
+        48.209,
+        16.365
+      ]
+    },
+    "ZEN": {
+      "name": "Central Cemetery",
+      "icon": "🪦",
+      "blurb": "The graves of Beethoven, Brahms and Strauss.",
+      "at": [
+        48.15,
+        16.44
+      ]
+    },
     "WAC": {
       "name": "Wachau Valley",
       "icon": "🍇",
@@ -171,6 +225,51 @@
       "at": [
         47.767,
         15.807
+      ]
+    },
+    "CRN": {
+      "name": "Carnuntum Roman city",
+      "icon": "🏛️",
+      "blurb": "A rebuilt Roman town and gate on the old Danube frontier.",
+      "at": [
+        48.111,
+        16.864
+      ]
+    },
+    "GOT": {
+      "name": "Göttweig Abbey",
+      "icon": "⛪",
+      "blurb": "A hilltop abbey above the Wachau.",
+      "at": [
+        48.367,
+        15.612
+      ]
+    },
+    "RAX": {
+      "name": "Rax cable car",
+      "icon": "🚡",
+      "blurb": "Up to the limestone plateau where Vienna gets its water.",
+      "at": [
+        47.716,
+        15.77
+      ]
+    },
+    "KLO": {
+      "name": "Klosterneuburg Abbey",
+      "icon": "⛪",
+      "blurb": "An abbey with its own vineyards on the Danube.",
+      "at": [
+        48.305,
+        16.325
+      ]
+    },
+    "OTS": {
+      "name": "Ötscher gorges",
+      "icon": "🥾",
+      "blurb": "Waterfalls and steep gorges below the Ötscher.",
+      "at": [
+        47.85,
+        15.27
       ]
     },
     "NEU": {
@@ -245,6 +344,42 @@
         15.53
       ]
     },
+    "EIS": {
+      "name": "Eisenstadt's Esterházy Palace",
+      "icon": "🎻",
+      "blurb": "The palace where Haydn wrote and played for the Esterházy princes.",
+      "at": [
+        47.848,
+        16.523
+      ]
+    },
+    "ZOT": {
+      "name": "Zotter chocolate factory",
+      "icon": "🍫",
+      "blurb": "A tasting tour through hundreds of flavours.",
+      "at": [
+        46.96,
+        15.92
+      ]
+    },
+    "MAZ": {
+      "name": "Mariazell basilica",
+      "icon": "⛪",
+      "blurb": "Central Europe's great pilgrimage church.",
+      "at": [
+        47.77,
+        15.32
+      ]
+    },
+    "BLU": {
+      "name": "Rogner Bad Blumau",
+      "icon": "♨️",
+      "blurb": "A spa designed by Hundertwasser.",
+      "at": [
+        47.11,
+        16.05
+      ]
+    },
     "LNZ": {
       "name": "Linz's Ars Electronica",
       "icon": "💡",
@@ -306,6 +441,33 @@
       "at": [
         48.257,
         14.501
+      ]
+    },
+    "MON": {
+      "name": "Mondsee wedding church",
+      "icon": "💒",
+      "blurb": "The yellow basilica where The Sound of Music wedding was filmed.",
+      "at": [
+        47.856,
+        13.35
+      ]
+    },
+    "STY": {
+      "name": "Steyr old town",
+      "icon": "🏘️",
+      "blurb": "Painted houses where two rivers meet.",
+      "at": [
+        48.039,
+        14.419
+      ]
+    },
+    "FLO": {
+      "name": "St Florian Abbey",
+      "icon": "🎹",
+      "blurb": "A baroque abbey where Bruckner played the organ.",
+      "at": [
+        48.206,
+        14.378
       ]
     },
     "SZG": {
@@ -443,6 +605,33 @@
         13.134
       ]
     },
+    "FES": {
+      "name": "Salzburg Festival",
+      "icon": "🎭",
+      "blurb": "Summer opera, concerts and Jedermann on the cathedral square.",
+      "at": [
+        47.798,
+        13.043
+      ]
+    },
+    "LIE": {
+      "name": "Liechtensteinklamm gorge",
+      "icon": "🏞️",
+      "blurb": "Walkways through a deep, narrow gorge of roaring water.",
+      "at": [
+        47.304,
+        13.195
+      ]
+    },
+    "AUG": {
+      "name": "Augustiner beer hall",
+      "icon": "🍺",
+      "blurb": "Beer poured from wooden barrels in a monks' brewery.",
+      "at": [
+        47.805,
+        13.034
+      ]
+    },
     "INN": {
       "name": "Innsbruck Airport",
       "icon": "✈️",
@@ -551,6 +740,42 @@
         9.737
       ]
     },
+    "HTI": {
+      "name": "Hall in Tirol mint",
+      "icon": "🪙",
+      "blurb": "The tower where the thaler, the ancestor of the dollar, was minted.",
+      "at": [
+        47.281,
+        11.51
+      ]
+    },
+    "BER": {
+      "name": "Bergisel ski jump",
+      "icon": "⛷️",
+      "blurb": "Zaha Hadid's ski jump above Innsbruck.",
+      "at": [
+        47.249,
+        11.4
+      ]
+    },
+    "RAT": {
+      "name": "Rattenberg glass town",
+      "icon": "🔮",
+      "blurb": "Austria's smallest town, full of glassblowers.",
+      "at": [
+        47.44,
+        11.894
+      ]
+    },
+    "FEL": {
+      "name": "Feldkirch old town",
+      "icon": "🏰",
+      "blurb": "Arcades and a castle near the Liechtenstein border.",
+      "at": [
+        47.237,
+        9.598
+      ]
+    },
     "WOR": {
       "name": "Wörthersee",
       "icon": "🏖️",
@@ -578,10 +803,50 @@
         14.451
       ]
     },
-    "$RJX": {
-      "name": "Railjet",
-      "icon": "🚄",
-      "blurb": "Austria's fast trains, linking Vienna, Salzburg and Innsbruck."
+    "MIN": {
+      "name": "Minimundus",
+      "icon": "🗼",
+      "blurb": "The world's landmarks in miniature at Klagenfurt.",
+      "at": [
+        46.619,
+        14.278
+      ]
+    },
+    "DOB": {
+      "name": "Villach and the Dobratsch",
+      "icon": "⛰️",
+      "blurb": "A mountain road to views over three countries.",
+      "at": [
+        46.6,
+        13.67
+      ]
+    },
+    "MIL": {
+      "name": "Millstätter See",
+      "icon": "🏊",
+      "blurb": "A deep, warm lake and its old abbey.",
+      "at": [
+        46.8,
+        13.58
+      ]
+    },
+    "GUR": {
+      "name": "Gurk Cathedral",
+      "icon": "⛪",
+      "blurb": "A Romanesque cathedral with a crypt of 100 columns.",
+      "at": [
+        46.875,
+        14.293
+      ]
+    },
+    "HBL": {
+      "name": "Heiligenblut",
+      "icon": "⛪",
+      "blurb": "A village church beneath the Grossglockner.",
+      "at": [
+        47.04,
+        12.84
+      ]
     },
     "$PSB": {
       "name": "Postbus",
@@ -602,6 +867,16 @@
       "name": "Rental car",
       "icon": "🚗",
       "blurb": "A car with a toll vignette for the mountain roads."
+    },
+    "$RJW": {
+      "name": "Railjet on the Westbahn",
+      "icon": "🚄",
+      "blurb": "Fast trains west through Linz and Salzburg to Innsbruck and on to Bregenz."
+    },
+    "$RJS": {
+      "name": "Railjet on the Südbahn",
+      "icon": "🚄",
+      "blurb": "Fast trains south over the Semmering to Graz."
     }
   }
 }

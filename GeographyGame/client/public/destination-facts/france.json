@@ -533,16 +533,6 @@
         9.159
       ]
     },
-    "$TGV": {
-      "name": "TGV",
-      "icon": "🚄",
-      "blurb": "France's high-speed trains, up to 320 km/h."
-    },
-    "$TER": {
-      "name": "TER regional train",
-      "icon": "🚆",
-      "blurb": "Regional trains to smaller towns."
-    },
     "$CAR": {
       "name": "Rental car",
       "icon": "🚗",
@@ -557,6 +547,36 @@
       "name": "Domestic flight",
       "icon": "🛫",
       "blurb": "Domestic flights."
+    },
+    "$TSE": {
+      "name": "TGV Sud-Est",
+      "icon": "🚄",
+      "blurb": "South through Lyon and Avignon to the Mediterranean."
+    },
+    "$TAT": {
+      "name": "TGV Atlantique",
+      "icon": "🚄",
+      "blurb": "Two hours south-west to Bordeaux."
+    },
+    "$TES": {
+      "name": "TGV Est",
+      "icon": "🚄",
+      "blurb": "East to Strasbourg and Alsace."
+    },
+    "$TNO": {
+      "name": "TGV Nord",
+      "icon": "🚄",
+      "blurb": "An hour north to Lille."
+    },
+    "$TPC": {
+      "name": "TER Provence–Côte d'Azur",
+      "icon": "🚆",
+      "blurb": "Along the coast from Arles to Nice."
+    },
+    "$TLA": {
+      "name": "TER Lyon–Annecy",
+      "icon": "🚆",
+      "blurb": "Into the Alps to the lake at Annecy."
     }
   }
 }

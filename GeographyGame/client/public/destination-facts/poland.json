@@ -119,6 +119,24 @@
         21.0287
       ]
     },
+    "NEO": {
+      "name": "Neon Museum",
+      "icon": "💡",
+      "blurb": "Cold War neon signs rescued from Poland's streets.",
+      "at": [
+        52.25,
+        21.05
+      ]
+    },
+    "SXG": {
+      "name": "Saxon Garden",
+      "icon": "🌳",
+      "blurb": "Warsaw's oldest public park and the Tomb of the Unknown Soldier.",
+      "at": [
+        52.241,
+        21.008
+      ]
+    },
     "KRK": {
       "name": "Balice Airport",
       "icon": "✈️",
@@ -225,6 +243,15 @@
       "at": [
         50.21,
         19.83
+      ]
+    },
+    "KMO": {
+      "name": "Kościuszko Mound",
+      "icon": "⛰️",
+      "blurb": "A man-made hill raised for a national hero, with views over Kraków.",
+      "at": [
+        50.055,
+        19.893
       ]
     },
     "ZAK": {
@@ -335,6 +362,15 @@
         20.85
       ]
     },
+    "KZB": {
+      "name": "Kalwaria Zebrzydowska",
+      "icon": "⛪",
+      "blurb": "A baroque pilgrimage park of chapels in the hills.",
+      "at": [
+        49.867,
+        19.675
+      ]
+    },
     "WRO": {
       "name": "Wrocław",
       "icon": "🏛️",
@@ -423,6 +459,15 @@
       "at": [
         53.01,
         18.605
+      ]
+    },
+    "CEN": {
+      "name": "Centennial Hall, Wrocław",
+      "icon": "🏟️",
+      "blurb": "A vast concrete dome of 1913 beside a singing fountain.",
+      "at": [
+        51.107,
+        17.077
       ]
     },
     "GDA": {
@@ -542,30 +587,72 @@
         23.87
       ]
     },
-    "$PKP": {
-      "name": "PKP Intercity",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "ELB": {
+      "name": "Elbląg Canal boat lifts",
+      "icon": "⛵",
+      "blurb": "Boats hauled over grassy hills on rails.",
+      "at": [
+        53.88,
+        19.58
+      ]
     },
-    "$TRM": {
-      "name": "Tram",
-      "icon": "🚋",
-      "blurb": "Trams."
+    "GNI": {
+      "name": "Gniew castle",
+      "icon": "🏰",
+      "blurb": "A red-brick Teutonic castle above the Vistula.",
+      "at": [
+        53.835,
+        18.825
+      ]
     },
-    "$BUS": {
-      "name": "FlixBus",
-      "icon": "🚌",
-      "blurb": "Buses."
-    },
-    "$LOT": {
-      "name": "LOT domestic flight",
-      "icon": "✈️",
-      "blurb": "Flights."
+    "KSZ": {
+      "name": "Kashubian Switzerland",
+      "icon": "🌲",
+      "blurb": "Lakes, hills and Kashubian villages west of Gdańsk.",
+      "at": [
+        54.27,
+        18.18
+      ]
     },
     "$FER": {
       "name": "Hel ferry",
       "icon": "⛴️",
       "blurb": "Ferry."
+    },
+    "$PWK": {
+      "name": "PKP Warsaw–Kraków",
+      "icon": "🚆",
+      "blurb": "Express trains between the capital and Kraków."
+    },
+    "$PWG": {
+      "name": "PKP Warsaw–Gdańsk",
+      "icon": "🚆",
+      "blurb": "Pendolino trains north through Malbork to the Tricity."
+    },
+    "$LWW": {
+      "name": "LOT Warsaw–Wrocław",
+      "icon": "✈️",
+      "blurb": "A short flight south-west to Wrocław."
+    },
+    "$RTM": {
+      "name": "Regional train to Masuria",
+      "icon": "🚆",
+      "blurb": "Trains east past Malbork to the lakes of Masuria."
+    },
+    "$PWP": {
+      "name": "PKP Warsaw–Poznań–Wrocław",
+      "icon": "🚆",
+      "blurb": "West to Poznań and south-west on to Wrocław."
+    },
+    "$FKZ": {
+      "name": "FlixBus Kraków–Zakopane",
+      "icon": "🚌",
+      "blurb": "South into the Tatra mountains."
+    },
+    "$PWT": {
+      "name": "PKP Warsaw–Toruń",
+      "icon": "🚆",
+      "blurb": "North-west to Copernicus's gingerbread town."
     }
   }
 }

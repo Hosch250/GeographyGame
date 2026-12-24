@@ -92,6 +92,51 @@
         -79.542
       ]
     },
+    "AFR": {
+      "name": "Afro-Antillean Museum",
+      "icon": "🏛️",
+      "blurb": "The story of the West Indian workers who built the railway and the canal.",
+      "at": [
+        8.956,
+        -79.544
+      ]
+    },
+    "PCM": {
+      "name": "Panama Canal Museum",
+      "icon": "🏛️",
+      "blurb": "The canal's French and American history, in the old canal company building.",
+      "at": [
+        8.9525,
+        -79.535
+      ]
+    },
+    "TEA": {
+      "name": "Teatro Nacional",
+      "icon": "🎭",
+      "blurb": "A gilded 1908 theatre in Casco Viejo.",
+      "at": [
+        8.952,
+        -79.535
+      ]
+    },
+    "GOL": {
+      "name": "Golden altar of San José",
+      "icon": "⛪",
+      "blurb": "An altar painted to hide it from the pirate Henry Morgan.",
+      "at": [
+        8.953,
+        -79.536
+      ]
+    },
+    "MPU": {
+      "name": "Mi Pueblito",
+      "icon": "🏘️",
+      "blurb": "Replica villages of Panama's peoples at the foot of Ancón.",
+      "at": [
+        8.955,
+        -79.547
+      ]
+    },
     "MIR": {
       "name": "Miraflores Locks",
       "icon": "🚢",
@@ -162,6 +207,33 @@
       "at": [
         9.28,
         -79.55
+      ]
+    },
+    "GTM": {
+      "name": "Gamboa rainforest aerial tram",
+      "icon": "🚡",
+      "blurb": "A canopy tram above the rainforest beside the canal.",
+      "at": [
+        9.12,
+        -79.7
+      ]
+    },
+    "SUM": {
+      "name": "Summit Nature Park",
+      "icon": "🦅",
+      "blurb": "Harpy eagles and jaguars by the canal.",
+      "at": [
+        9.06,
+        -79.65
+      ]
+    },
+    "BCI": {
+      "name": "Barro Colorado Island",
+      "icon": "🔬",
+      "blurb": "A rainforest research station in Gatún Lake.",
+      "at": [
+        9.15,
+        -79.85
       ]
     },
     "SBL": {
@@ -272,6 +344,69 @@
         -82.25
       ]
     },
+    "PER": {
+      "name": "Isla Perro shipwreck snorkel",
+      "icon": "🤿",
+      "blurb": "A sunken ship a few metres off a tiny Guna Yala island.",
+      "at": [
+        9.575,
+        -78.67
+      ]
+    },
+    "BIR": {
+      "name": "Bird Island, Bocas",
+      "icon": "🐦",
+      "blurb": "A rocky islet of nesting red-billed tropicbirds off Bocas del Toro.",
+      "at": [
+        9.48,
+        -82.3
+      ]
+    },
+    "PBC": {
+      "name": "Portobelo Black Christ festival",
+      "icon": "✝️",
+      "blurb": "Pilgrims in purple walk to a black Christ in a Spanish fort town every October.",
+      "at": [
+        9.552,
+        -79.655
+      ]
+    },
+    "NDD": {
+      "name": "Nombre de Dios",
+      "icon": "🏚️",
+      "blurb": "The first Spanish port on the isthmus.",
+      "at": [
+        9.58,
+        -79.47
+      ]
+    },
+    "CHO": {
+      "name": "Bocas chocolate farm",
+      "icon": "🍫",
+      "blurb": "Cacao grown by a Ngäbe family.",
+      "at": [
+        9.3,
+        -82.3
+      ]
+    },
+    "BDD": {
+      "name": "Boca del Drago",
+      "icon": "⭐",
+      "blurb": "A quiet beach on Isla Colón's northern tip.",
+      "at": [
+        9.42,
+        -82.33
+      ]
+    },
+    "MOL": {
+      "name": "Guna mola art",
+      "icon": "🧵",
+      "blurb": "Layered appliqué panels sewn by Guna women.",
+      "at": [
+        9.55,
+        -78.95
+      ]
+    },
     "TAB": {
       "name": "Taboga",
       "icon": "🌺",
@@ -380,6 +515,60 @@
         -82.1
       ]
     },
+    "SAB": {
+      "name": "Isla Saboga",
+      "icon": "🏝️",
+      "blurb": "A quiet Pearl Islands village beside Contadora.",
+      "at": [
+        8.62,
+        -79.06
+      ]
+    },
+    "CAM": {
+      "name": "Cambutal surf",
+      "icon": "🏄",
+      "blurb": "Empty point breaks on the southern tip of the Azuero.",
+      "at": [
+        7.265,
+        -80.49
+      ]
+    },
+    "PCH": {
+      "name": "Punta Chame kitesurf",
+      "icon": "🪁",
+      "blurb": "A windy sandy spit for kitesurfing an hour from the city.",
+      "at": [
+        8.65,
+        -79.7
+      ]
+    },
+    "PBL": {
+      "name": "Playa Blanca, Farallón",
+      "icon": "🏖️",
+      "blurb": "White sand on the Pacific beaches west of the capital.",
+      "at": [
+        8.35,
+        -80.1
+      ]
+    },
+    "PAL": {
+      "name": "El Palmar surf",
+      "icon": "🏄",
+      "blurb": "Easy waves at San Carlos.",
+      "at": [
+        8.42,
+        -79.95
+      ]
+    },
+    "BCH": {
+      "name": "Boca Chica",
+      "icon": "🎣",
+      "blurb": "Sport fishing and islands in the Gulf of Chiriquí.",
+      "at": [
+        8.21,
+        -82.2
+      ]
+    },
     "VAL": {
       "name": "El Valle de Antón",
       "icon": "🌋",
@@ -461,6 +650,69 @@
         -82.58
       ]
     },
+    "AMI": {
+      "name": "La Amistad International Park",
+      "icon": "🌲",
+      "blurb": "Cloud forest shared with Costa Rica, Central America's largest park.",
+      "at": [
+        8.9,
+        -82.62
+      ]
+    },
+    "FLE": {
+      "name": "Finca Lérida birding",
+      "icon": "🐦",
+      "blurb": "A coffee farm where quetzals feed in the morning.",
+      "at": [
+        8.815,
+        -82.473
+      ]
+    },
+    "VOL": {
+      "name": "Volcán coffee farm",
+      "icon": "☕",
+      "blurb": "Coffee on the western slopes of Barú.",
+      "at": [
+        8.77,
+        -82.64
+      ]
+    },
+    "FLO": {
+      "name": "Boquete Flower Fair",
+      "icon": "🌺",
+      "blurb": "A January fair of flowers and coffee.",
+      "at": [
+        8.78,
+        -82.43
+      ]
+    },
+    "MAC": {
+      "name": "Chorro El Macho",
+      "icon": "💦",
+      "blurb": "A waterfall in a cloud forest reserve.",
+      "at": [
+        8.61,
+        -80.16
+      ]
+    },
+    "PPP": {
+      "name": "Piedra Pintada",
+      "icon": "🪨",
+      "blurb": "A boulder covered with ancient petroglyphs.",
+      "at": [
+        8.62,
+        -80.13
+      ]
+    },
+    "SFV": {
+      "name": "Santa Fe de Veraguas",
+      "icon": "🌿",
+      "blurb": "Orchids, rivers and waterfalls in the central mountains.",
+      "at": [
+        8.51,
+        -81.07
+      ]
+    },
     "CHT": {
       "name": "Chitré",
       "icon": "🏘️",
@@ -488,30 +740,94 @@
         -77.7
       ]
     },
+    "GUA": {
+      "name": "Guararé's Mejorana festival",
+      "icon": "💃",
+      "blurb": "Folk dances, polleras and the mejorana guitar every September.",
+      "at": [
+        7.815,
+        -80.283
+      ]
+    },
+    "PAR": {
+      "name": "Parita church",
+      "icon": "⛪",
+      "blurb": "A colonial church with a carved altar.",
+      "at": [
+        8,
+        -80.52
+      ]
+    },
+    "SAR": {
+      "name": "Sarigua desert",
+      "icon": "🏜️",
+      "blurb": "A man-made desert and early village site.",
+      "at": [
+        8.03,
+        -80.48
+      ]
+    },
+    "ARE": {
+      "name": "La Arena pottery",
+      "icon": "🏺",
+      "blurb": "Pre-Columbian style ceramics.",
+      "at": [
+        7.97,
+        -80.46
+      ]
+    },
+    "DIA": {
+      "name": "Corpus Christi devils",
+      "icon": "👹",
+      "blurb": "Masked dancers in the streets of Villa de Los Santos.",
+      "at": [
+        7.93,
+        -80.42
+      ]
+    },
+    "OCU": {
+      "name": "Ocú hat weaving",
+      "icon": "👒",
+      "blurb": "Straw hats woven by hand.",
+      "at": [
+        7.94,
+        -80.78
+      ]
+    },
     "$CNR": {
       "name": "Panama Canal Railway",
       "icon": "🚂",
       "blurb": "Canal railway."
-    },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Flights."
     },
     "$LAN": {
       "name": "Lancha",
       "icon": "🚤",
       "blurb": "Boats."
     },
-    "$BUS": {
-      "name": "Diablo rojo bus",
-      "icon": "🚌",
-      "blurb": "Painted buses."
-    },
     "$FER": {
       "name": "Taboga ferry",
       "icon": "⛴️",
       "blurb": "Ferry."
+    },
+    "$FBO": {
+      "name": "Flight to Bocas",
+      "icon": "✈️",
+      "blurb": "An hour from the city to the Caribbean islands of Bocas del Toro."
+    },
+    "$FSB": {
+      "name": "Flight to San Blas",
+      "icon": "✈️",
+      "blurb": "A small plane to a grass strip in Guna Yala."
+    },
+    "$FDA": {
+      "name": "Flight to David",
+      "icon": "✈️",
+      "blurb": "West to David, the way up to Boquete."
+    },
+    "$INT": {
+      "name": "Bus along the Interamericana",
+      "icon": "🚌",
+      "blurb": "Buses west along the Pan-American past Coronado and Chitré to Chiriquí."
     }
   }
 }

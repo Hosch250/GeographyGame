@@ -64,9 +64,14 @@
   "ICB": { "icon": "🧊", "blurb": "Icebergs from Greenland drift down Newfoundland's coast in spring.", "at": [49.6500, -54.7600] },
   "HCK": { "icon": "🏒", "blurb": "An NHL game, Canada's national obsession.", "at": [43.6435, -79.3791] },
   "MAP": { "icon": "🍁", "blurb": "A spring feast at a cabane à sucre, with maple taffy on snow.", "at": [45.6000, -73.3000] },
-  "$VIA": { "icon": "🚆", "blurb": "Canada's passenger railway, including the cross-country Canadian." },
   "$RMR": { "icon": "🚂", "blurb": "A luxury train with glass-domed cars through the Rockies." },
   "$BCF": { "icon": "⛴️", "blurb": "Ferries between Vancouver and Vancouver Island." },
   "$FLP": { "icon": "🛩️", "blurb": "Floatplanes connect harbours and remote lakes." },
-  "$FLT": { "icon": "🛫", "blurb": "Flights cover Canada's enormous distances." }
+  "$TCN": { "icon": "🚆", "blurb": "Four nights by train from Vancouver through the Rockies to Toronto.", "at": null },
+  "$COR": { "icon": "🚆", "blurb": "VIA trains between Toronto, Ottawa, Montreal and Quebec City.", "at": null },
+  "$OCE": { "icon": "🚆", "blurb": "An overnight train from Montreal to Halifax.", "at": null },
+  "$FYK": { "icon": "✈️", "blurb": "North to the land of the northern lights.", "at": null },
+  "$FSJ": { "icon": "✈️", "blurb": "East to Newfoundland.", "at": null },
+  "$TCH": { "icon": "🚆", "blurb": "Two nights north across the muskeg to Hudson Bay.", "at": null },
+  "$FDC": { "icon": "✈️", "blurb": "North to the Klondike gold-rush town.", "at": null }
 }

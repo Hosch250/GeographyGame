@@ -83,6 +83,15 @@
         -90.552
       ]
     },
+    "SEX": {
+      "name": "Paseo de la Sexta",
+      "icon": "🚶",
+      "blurb": "The capital's pedestrian avenue of old cinemas and cafés.",
+      "at": [
+        14.64,
+        -90.513
+      ]
+    },
     "ANT": {
       "name": "Antigua's Parque Central",
       "icon": "⛲",
@@ -245,6 +254,33 @@
         -90.73
       ]
     },
+    "SAA": {
+      "name": "San Antonio Aguas Calientes weavers",
+      "icon": "🧶",
+      "blurb": "Backstrap looms in a village below the volcanoes.",
+      "at": [
+        14.541,
+        -90.77
+      ]
+    },
+    "CSD": {
+      "name": "Casa Santo Domingo",
+      "icon": "🕯️",
+      "blurb": "A monastery ruin turned hotel and museums.",
+      "at": [
+        14.559,
+        -90.728
+      ]
+    },
+    "CAP": {
+      "name": "Las Capuchinas convent",
+      "icon": "⛪",
+      "blurb": "A ruined convent of nuns' cells round a circular tower.",
+      "at": [
+        14.56,
+        -90.732
+      ]
+    },
     "PAN": {
       "name": "Panajachel",
       "icon": "🏞️",
@@ -308,6 +344,15 @@
         -91.22
       ]
     },
+    "SCL": {
+      "name": "Santa Cruz La Laguna",
+      "icon": "🏘️",
+      "blurb": "A village reached only by boat.",
+      "at": [
+        14.745,
+        -91.205
+      ]
+    },
     "CHI": {
       "name": "Chichicastenango market",
       "icon": "🧺",
@@ -360,6 +405,24 @@
       "at": [
         15.405,
         -91.147
+      ]
+    },
+    "LCH": {
+      "name": "Laguna Chicabal",
+      "icon": "🌋",
+      "blurb": "A sacred crater lake in the cloud forest.",
+      "at": [
+        14.787,
+        -91.657
+      ]
+    },
+    "IXI": {
+      "name": "Iximché ruins",
+      "icon": "🏛️",
+      "blurb": "The Kaqchikel Maya capital on a forested ridge.",
+      "at": [
+        14.736,
+        -90.996
       ]
     },
     "FRS": {
@@ -432,6 +495,15 @@
       "at": [
         17.393,
         -89.634
+      ]
+    },
+    "IXP": {
+      "name": "Ixpanpajul skyway",
+      "icon": "🌉",
+      "blurb": "Hanging bridges through the jungle canopy near Flores.",
+      "at": [
+        16.89,
+        -89.86
       ]
     },
     "SCP": {
@@ -515,15 +587,23 @@
         -90.48
       ]
     },
-    "$CHB": {
-      "name": "Chicken bus",
-      "icon": "🚌",
-      "blurb": "Painted school buses."
+    "FEP": {
+      "name": "Finca El Paraíso hot waterfall",
+      "icon": "♨️",
+      "blurb": "A hot waterfall pouring into a cold river.",
+      "at": [
+        15.527,
+        -89.213
+      ]
     },
-    "$SHU": {
-      "name": "Tourist shuttle",
-      "icon": "🚐",
-      "blurb": "Tourist vans."
+    "SIE": {
+      "name": "Siete Altares",
+      "icon": "💦",
+      "blurb": "A chain of waterfall pools near Lívingston.",
+      "at": [
+        15.83,
+        -88.74
+      ]
     },
     "$LAN": {
       "name": "Lancha",
@@ -539,6 +619,26 @@
       "name": "Flight to Flores",
       "icon": "✈️",
       "blurb": "Flights."
+    },
+    "$CBA": {
+      "name": "Chicken bus to Antigua",
+      "icon": "🚌",
+      "blurb": "Painted school buses up the hill to Antigua."
+    },
+    "$CBI": {
+      "name": "Chicken bus along the Interamericana",
+      "icon": "🚌",
+      "blurb": "West along the highway to Xela."
+    },
+    "$SAC": {
+      "name": "Shuttle Antigua–Atitlán–Chichi",
+      "icon": "🚐",
+      "blurb": "Tourist minibuses to the lake and the market."
+    },
+    "$SAF": {
+      "name": "Shuttle Antigua–Lanquín–Flores",
+      "icon": "🚐",
+      "blurb": "A long day through the mountains to Semuc Champey and Petén."
     }
   }
 }

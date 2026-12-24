@@ -6,8 +6,8 @@ export const meta = {
   className: 'GeorgiaDeck',
   title: 'Georgia',
   tripDays: 8,
-  templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.73, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  templateFullDays: 4,
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.77, 0.0% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -55,7 +55,7 @@ export const areas = {
     ['JUT', 'Juta', 1, 2],
     ['SVA', 'Svaneti', 1, 2],
     ['MES', 'Mestia', 1, 2],
-    ['USH', 'Ushguli', 1, 1],
+    ['USH', 'Ushguli', 1, 2],
     ['TOW', 'Svan towers', 0.5, 2],
     ['CHA', 'Chalaadi Glacier', 1, 2],
     ['KOR', 'Koruldi Lakes', 1, 2],
@@ -64,18 +64,18 @@ export const areas = {
   ],
   west: [
     ['KUT', 'Kutaisi', 1, 2],
-    ['GEL', 'Gelati Monastery', 0.5, 1],
-    ['BAG', 'Bagrati Cathedral', 0.5, 1],
-    ['PRO', 'Prometheus Cave', 1, 1],
+    ['GEL', 'Gelati Monastery', 0.5, 2],
+    ['BAG', 'Bagrati Cathedral', 0.5, 2],
+    ['PRO', 'Prometheus Cave', 1, 2],
     ['MAR', 'Martvili Canyon', 1, 1],
     ['OKA', 'Okatse Canyon', 1, 1],
     ['KAT', 'Katskhi Pillar', 0.5, 1],
-    ['TSK', 'Tskaltubo spa', 1, 1],
-    ['BAT', 'Batumi', 1, 1],
+    ['TSK', 'Tskaltubo spa', 1, 2],
+    ['BAT', 'Batumi', 1, 2],
     ['ALI', 'Ali and Nino statue', 0.5, 1, 'pm'],
     ['BOT', 'Batumi Botanical Garden', 0.5, 1],
     ['MAK', 'Makhuntseti waterfall', 0.5, 1],
-    ['ADJ', 'Adjarian khachapuri', 0.5, 1],
+    ['ADJ', 'Adjarian khachapuri', 0.5, 2],
     ['GON', 'Gonio Fortress', 0.5, 1],
   ],
   south: [
@@ -87,11 +87,13 @@ export const areas = {
     ['UPL', 'Uplistsikhe', 1, 1],
   ],
   transport: [
-    ['$MAR', 'Marshrutka', 0.5, 1],
     ['$TRN', 'Stadler train', 1, 1],
     ['$MET', 'Tbilisi Metro', 0.5, 1],
     ['$DOM', 'Mestia flight', 0.5, 1],
-    ['$TAX', 'Bolt taxi', 0.5, 1],
+    ['$TAX', 'Bolt taxi', 0.5, 2],
+    ['$MKZ', 'Marshrutka to Kazbegi', 0.5, 2],
+    ['$MSG', 'Marshrutka to Sighnaghi', 0.5, 2],
+    ['$MKB', 'Marshrutka Kutaisi–Borjomi', 0.5, 1],
   ],
 };
 
@@ -111,10 +113,14 @@ export const links = [
   ['BAT', 'ALI'], ['BAT', 'BOT'], ['BOT', 'MAK'], ['BAT', 'ADJ'], ['BAT', 'GON'], ['KUT', 'BAT'], ['MES', 'KUT'],
   ['VAR', 'RAB'], ['RAB', 'BOR'], ['BOR', 'BOJ'], ['BOR', 'GOR'], ['GOR', 'UPL'], ['GOR', 'MTK'], ['BOR', 'KUT'],
   // transport
-  ['$MAR', 'TBS'], ['$MAR', 'KAZ'], ['$MAR', 'SIG'], ['$MAR', 'KUT'], ['$MAR', 'MES'], ['$MAR', 'BOR'],
   ['$TRN', 'TBS'], ['$TRN', 'GOR'], ['$TRN', 'KUT'], ['$TRN', 'BAT'], ['$TRN', 'BOR'], ['$MET', 'TBS'],
   ['$MET', 'RUS'], ['$MET', 'DRY'], ['$MET', 'OLD'], ['$DOM', 'TBS'], ['$DOM', 'MES'], ['$DOM', 'KUT'],
   ['$TAX', 'OLD'], ['$TAX', 'RUS'], ['$TAX', 'FAB'], ['$TAX', 'MTA'],
+  // retune: transport lines and new links
+  ['$MKZ', 'tbilisi'], ['$MKZ', 'KAZ'], ['$MKZ', 'GER'], ['$MKZ', 'ANA'], ['$MKZ', 'GUD'], ['$MKZ', 'FRI'], ['$MKZ', 'TRU'],
+  ['$MKZ', 'JUT'], ['$MSG', 'tbilisi'], ['$MSG', 'SIG'], ['$MSG', 'BOD'], ['$MSG', 'TEL'], ['$MSG', 'ALA'], ['$MSG', 'QVE'],
+  ['$MSG', 'KIN'], ['$MSG', 'GRE'], ['$MKB', 'KUT'], ['$MKB', 'GEL'], ['$MKB', 'BAG'], ['$MKB', 'PRO'], ['$MKB', 'TSK'],
+  ['$MKB', 'BOR'], ['$MKB', 'BOJ'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

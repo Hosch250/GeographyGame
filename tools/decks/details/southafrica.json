@@ -60,7 +60,17 @@
   "TOW": { "icon": "🏘️", "blurb": "Township tour.", "at": [-34.0000, 18.6000] },
   "$BLU": { "icon": "🚂", "blurb": "Luxury train." },
   "$GAU": { "icon": "🚆", "blurb": "Gautrain." },
-  "$CAR": { "icon": "🚗", "blurb": "Car." },
-  "$FLT": { "icon": "✈️", "blurb": "Flight." },
-  "$CAB": { "icon": "🚡", "blurb": "Cableway." }
+  "$CAB": { "icon": "🚡", "blurb": "Cableway." },
+  "DSM": { "icon": "🏛️", "blurb": "A neighbourhood razed under apartheid, remembered.", "at": [-33.9280, 18.4230] },
+  "MUZ": { "icon": "🏖️", "blurb": "Painted huts and beginner surf on False Bay.", "at": [-34.1080, 18.4700] },
+  "BAB": { "icon": "🍐", "blurb": "A farm garden of fruit and herbs below the Simonsberg.", "at": [-33.8240, 18.9270] },
+  "RBG": { "icon": "🦭", "blurb": "A cliff walk past seal colonies at Plettenberg Bay.", "at": [-34.1000, 23.3800] },
+  "LIL": { "icon": "🏡", "blurb": "The farm where the ANC's armed wing hid in the 1960s.", "at": [-26.0440, 28.0530] },
+  "GGL": { "icon": "🛗", "blurb": "A glass lift down into a forest gorge.", "at": [-24.9360, 30.8410] },
+  "VSM": { "icon": "🌶️", "blurb": "Spices and curry powders by the scoop.", "at": [-29.8570, 31.0140] },
+  "VOD": { "icon": "🪨", "blurb": "Dolerite columns above the Karoo plains.", "at": [-32.2800, 24.4800] },
+  "$GRD": { "icon": "🚗", "blurb": "East along the coast past Hermanus to Knysna.", "at": null },
+  "$FJC": { "icon": "✈️", "blurb": "Two hours across the country.", "at": null },
+  "$FJD": { "icon": "✈️", "blurb": "An hour down to the coast.", "at": null },
+  "$FSK": { "icon": "✈️", "blurb": "A small plane into the Kruger.", "at": null }
 }

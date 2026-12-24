@@ -182,6 +182,24 @@
         55.65
       ]
     },
+    "SHI": {
+      "name": "Al Shindagha Museum",
+      "icon": "🏛️",
+      "blurb": "Old Dubai's story in the creek-side houses of its rulers.",
+      "at": [
+        25.269,
+        55.293
+      ]
+    },
+    "LAM": {
+      "name": "La Mer beach",
+      "icon": "🏖️",
+      "blurb": "A beach of cafés and murals in Jumeirah.",
+      "at": [
+        25.23,
+        55.253
+      ]
+    },
     "AUH": {
       "name": "Abu Dhabi Airport",
       "icon": "✈️",
@@ -272,6 +290,24 @@
         54.403
       ]
     },
+    "SAD": {
+      "name": "Saadiyat beach",
+      "icon": "🐢",
+      "blurb": "A long natural beach where turtles nest.",
+      "at": [
+        24.545,
+        54.435
+      ]
+    },
+    "WBW": {
+      "name": "Warner Bros. World",
+      "icon": "🎢",
+      "blurb": "An indoor theme park on Yas Island.",
+      "at": [
+        24.49,
+        54.596
+      ]
+    },
     "SHJ": {
       "name": "Sharjah Museum of Islamic Civilization",
       "icon": "🕌",
@@ -324,6 +360,15 @@
       "at": [
         25.329,
         55.39
+      ]
+    },
+    "QAS": {
+      "name": "Al Qasba",
+      "icon": "🎡",
+      "blurb": "A canal of cafés and the Eye of the Emirates wheel.",
+      "at": [
+        25.322,
+        55.377
       ]
     },
     "AJM": {
@@ -398,6 +443,15 @@
         55.94
       ]
     },
+    "WSH": {
+      "name": "Wadi Shawka",
+      "icon": "🥾",
+      "blurb": "Trails, a dam and pools in the Hajar foothills.",
+      "at": [
+        25.1,
+        56.04
+      ]
+    },
     "FUJ": {
       "name": "Fujairah Fort",
       "icon": "🏰",
@@ -452,6 +506,15 @@
         56
       ]
     },
+    "KFK": {
+      "name": "Khor Fakkan amphitheatre and beach",
+      "icon": "🏟️",
+      "blurb": "A Roman-style amphitheatre beside a bay ringed by mountains.",
+      "at": [
+        25.35,
+        56.35
+      ]
+    },
     "AIN": {
       "name": "Al Ain Oasis",
       "icon": "🌴",
@@ -495,6 +558,15 @@
       "at": [
         24.19,
         55.71
+      ]
+    },
+    "APM": {
+      "name": "Al Ain Palace Museum",
+      "icon": "🏰",
+      "blurb": "The home of Sheikh Zayed beside the oasis.",
+      "at": [
+        24.214,
+        55.76
       ]
     },
     "LIW": {
@@ -561,20 +633,35 @@
       "icon": "🚆",
       "blurb": "Rail."
     },
-    "$BUS": {
-      "name": "Intercity bus",
-      "icon": "🚌",
-      "blurb": "Bus."
-    },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "Car."
-    },
     "$SEA": {
       "name": "Seaplane",
       "icon": "🛩️",
       "blurb": "Seaplane."
+    },
+    "$EBD": {
+      "name": "E101 bus Dubai–Abu Dhabi",
+      "icon": "🚌",
+      "blurb": "Buses down the coast road between the two big cities."
+    },
+    "$BSF": {
+      "name": "Bus Sharjah–Fujairah",
+      "icon": "🚌",
+      "blurb": "Buses across the mountains to the east coast."
+    },
+    "$BHT": {
+      "name": "Bus to Hatta",
+      "icon": "🚌",
+      "blurb": "Buses inland to the mountain enclave of Hatta."
+    },
+    "$DLW": {
+      "name": "Drive to Liwa",
+      "icon": "🚙",
+      "blurb": "A long drive south to the dunes of the Empty Quarter."
+    },
+    "$MHF": {
+      "name": "Mountain road Hatta–Fujairah",
+      "icon": "🚙",
+      "blurb": "Through the Hajar mountains to the Gulf of Oman."
     }
   }
 }

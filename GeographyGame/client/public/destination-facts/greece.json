@@ -92,6 +92,51 @@
         24.024
       ]
     },
+    "PAN": {
+      "name": "Panathenaic Stadium",
+      "icon": "🏟️",
+      "blurb": "An ancient stadium rebuilt in marble for the first modern Olympics.",
+      "at": [
+        37.9683,
+        23.7411
+      ]
+    },
+    "MFM": {
+      "name": "Monastiraki flea market",
+      "icon": "🛍️",
+      "blurb": "Antiques and junk beneath the Acropolis.",
+      "at": [
+        37.976,
+        23.725
+      ]
+    },
+    "KER": {
+      "name": "Kerameikos",
+      "icon": "🏺",
+      "blurb": "The ancient cemetery outside the city walls.",
+      "at": [
+        37.978,
+        23.718
+      ]
+    },
+    "BEN": {
+      "name": "Benaki Museum",
+      "icon": "🏛️",
+      "blurb": "Greek art from antiquity to the present.",
+      "at": [
+        37.976,
+        23.74
+      ]
+    },
+    "ANA": {
+      "name": "Anafiotika",
+      "icon": "🏘️",
+      "blurb": "Island-style whitewashed houses below the Acropolis.",
+      "at": [
+        37.972,
+        23.729
+      ]
+    },
     "DEL": {
       "name": "Delphi",
       "icon": "🏛️",
@@ -200,6 +245,96 @@
         22.3586
       ]
     },
+    "KAL": {
+      "name": "Kalavryta rack railway",
+      "icon": "🚂",
+      "blurb": "A tiny cog railway up the Vouraikos Gorge.",
+      "at": [
+        38.032,
+        22.11
+      ]
+    },
+    "DIM": {
+      "name": "Dimitsana and the Lousios Gorge",
+      "icon": "🏞️",
+      "blurb": "A stone village above a gorge of cliff monasteries.",
+      "at": [
+        37.596,
+        22.041
+      ]
+    },
+    "MES": {
+      "name": "Ancient Messene",
+      "icon": "🏛️",
+      "blurb": "A whole ancient city, little visited.",
+      "at": [
+        37.18,
+        21.92
+      ]
+    },
+    "PYL": {
+      "name": "Pylos and Navarino Bay",
+      "icon": "⚓",
+      "blurb": "A sheltered bay and its Ottoman fortress.",
+      "at": [
+        36.91,
+        21.7
+      ]
+    },
+    "MYS": {
+      "name": "Mystras",
+      "icon": "⛪",
+      "blurb": "A Byzantine ghost town on a hillside.",
+      "at": [
+        37.07,
+        22.37
+      ]
+    },
+    "DIR": {
+      "name": "Diros caves",
+      "icon": "🛶",
+      "blurb": "Boats through flooded caves in the Mani.",
+      "at": [
+        36.64,
+        22.38
+      ]
+    },
+    "IOA": {
+      "name": "Ioannina lake and island",
+      "icon": "🏝️",
+      "blurb": "Ali Pasha's lakeside town.",
+      "at": [
+        39.67,
+        20.86
+      ]
+    },
+    "HOS": {
+      "name": "Hosios Loukas",
+      "icon": "⛪",
+      "blurb": "A monastery of golden mosaics.",
+      "at": [
+        38.4,
+        22.75
+      ]
+    },
+    "ARA": {
+      "name": "Arachova",
+      "icon": "🏘️",
+      "blurb": "A mountain village above Delphi.",
+      "at": [
+        38.48,
+        22.58
+      ]
+    },
+    "PLN": {
+      "name": "Pelion villages",
+      "icon": "🌳",
+      "blurb": "Stone villages and forests above the Pagasetic Gulf.",
+      "at": [
+        39.4,
+        23.05
+      ]
+    },
     "SKG": {
       "name": "Thessaloniki Airport",
       "icon": "✈️",
@@ -243,6 +378,42 @@
       "at": [
         40.25,
         24.2
+      ]
+    },
+    "ROT": {
+      "name": "Rotunda and Arch of Galerius",
+      "icon": "🏛️",
+      "blurb": "A Roman rotunda later used as a church and a mosque.",
+      "at": [
+        40.633,
+        22.952
+      ]
+    },
+    "KAS": {
+      "name": "Kastoria lake",
+      "icon": "🦢",
+      "blurb": "Fur traders' mansions round a misty lake.",
+      "at": [
+        40.52,
+        21.27
+      ]
+    },
+    "DIO": {
+      "name": "Dion",
+      "icon": "🏛️",
+      "blurb": "A sacred city at the foot of Olympus.",
+      "at": [
+        40.17,
+        22.49
+      ]
+    },
+    "ANO": {
+      "name": "Ano Poli",
+      "icon": "🏘️",
+      "blurb": "Thessaloniki's old upper town.",
+      "at": [
+        40.642,
+        22.959
       ]
     },
     "SAN": {
@@ -344,6 +515,42 @@
         24.92
       ]
     },
+    "SIF": {
+      "name": "Sifnos",
+      "icon": "🏝️",
+      "blurb": "A Cycladic island of potters, chapels and good food.",
+      "at": [
+        36.97,
+        24.71
+      ]
+    },
+    "TIN": {
+      "name": "Tinos",
+      "icon": "⛪",
+      "blurb": "A pilgrimage island of marble villages and dovecotes.",
+      "at": [
+        37.54,
+        25.16
+      ]
+    },
+    "AMO": {
+      "name": "Amorgos",
+      "icon": "⛪",
+      "blurb": "A monastery on a cliff above the sea.",
+      "at": [
+        36.83,
+        25.9
+      ]
+    },
+    "SYR": {
+      "name": "Syros's Ermoupoli",
+      "icon": "🏛️",
+      "blurb": "A neoclassical port and capital of the Cyclades.",
+      "at": [
+        37.44,
+        24.94
+      ]
+    },
     "HER": {
       "name": "Heraklion Airport",
       "icon": "✈️",
@@ -407,6 +614,51 @@
         25.738
       ]
     },
+    "RET": {
+      "name": "Rethymno old town",
+      "icon": "🏘️",
+      "blurb": "Venetian lanes, minarets and a fortress by the sea.",
+      "at": [
+        35.37,
+        24.473
+      ]
+    },
+    "PHA": {
+      "name": "Phaistos",
+      "icon": "🏛️",
+      "blurb": "A Minoan palace above the Mesara plain.",
+      "at": [
+        35.05,
+        24.81
+      ]
+    },
+    "MAT": {
+      "name": "Matala caves",
+      "icon": "🏖️",
+      "blurb": "Cliff caves cut as Roman tombs, once home to hippies.",
+      "at": [
+        34.99,
+        24.75
+      ]
+    },
+    "LAS": {
+      "name": "Lasithi plateau",
+      "icon": "🌾",
+      "blurb": "A high plateau and the cave where Zeus was born.",
+      "at": [
+        35.16,
+        25.47
+      ]
+    },
+    "HAM": {
+      "name": "Heraklion Archaeological Museum",
+      "icon": "🏺",
+      "blurb": "The Minoan frescoes from Knossos.",
+      "at": [
+        35.339,
+        25.137
+      ]
+    },
     "RHO": {
       "name": "Rhodes old town",
       "icon": "🏰",
@@ -450,6 +702,33 @@
       "at": [
         36.893,
         27.288
+      ]
+    },
+    "KAY": {
+      "name": "Kalymnos",
+      "icon": "🧗",
+      "blurb": "A sponge divers' island turned rock-climbing mecca.",
+      "at": [
+        36.95,
+        26.98
+      ]
+    },
+    "KAR": {
+      "name": "Olympos, Karpathos",
+      "icon": "🏘️",
+      "blurb": "A mountain village of old dialect and dress.",
+      "at": [
+        35.73,
+        27.17
+      ]
+    },
+    "NIS": {
+      "name": "Nisyros volcano",
+      "icon": "🌋",
+      "blurb": "Walk into a steaming volcanic crater.",
+      "at": [
+        36.58,
+        27.16
       ]
     },
     "CFU": {
@@ -506,6 +785,33 @@
         20.65
       ]
     },
+    "ITH": {
+      "name": "Ithaca",
+      "icon": "⛵",
+      "blurb": "Odysseus's island home, green and quiet.",
+      "at": [
+        38.37,
+        20.72
+      ]
+    },
+    "ACH": {
+      "name": "Achilleion",
+      "icon": "🏛️",
+      "blurb": "Empress Sisi's palace on Corfu.",
+      "at": [
+        39.56,
+        19.9
+      ]
+    },
+    "ASO": {
+      "name": "Assos",
+      "icon": "🏘️",
+      "blurb": "A village on a narrow isthmus in Kefalonia.",
+      "at": [
+        38.38,
+        20.54
+      ]
+    },
     "HYD": {
       "name": "Hydra",
       "icon": "🫏",
@@ -522,6 +828,24 @@
       "at": [
         37.747,
         23.428
+      ]
+    },
+    "POR": {
+      "name": "Poros",
+      "icon": "⛵",
+      "blurb": "A pine-covered island across a narrow strait.",
+      "at": [
+        37.5,
+        23.45
+      ]
+    },
+    "SPE": {
+      "name": "Spetses",
+      "icon": "🐎",
+      "blurb": "Horse carriages and sea captains' mansions.",
+      "at": [
+        37.26,
+        23.15
       ]
     },
     "TAV": {
@@ -542,6 +866,15 @@
         26.55
       ]
     },
+    "KAF": {
+      "name": "Greek coffee in a kafeneio",
+      "icon": "☕",
+      "blurb": "Thick coffee and backgammon with the old men.",
+      "at": [
+        37.97,
+        23.73
+      ]
+    },
     "$FER": {
       "name": "Blue Star ferry",
       "icon": "⛴️",
@@ -552,11 +885,6 @@
       "icon": "🛥️",
       "blurb": "Fast catamarans."
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Domestic flights."
-    },
     "$KTL": {
       "name": "KTEL bus",
       "icon": "🚌",
@@ -566,6 +894,21 @@
       "name": "Quad bike",
       "icon": "🏍️",
       "blurb": "Quad bikes on the islands."
+    },
+    "$FHR": {
+      "name": "Flight Athens–Heraklion–Rhodes",
+      "icon": "✈️",
+      "blurb": "Short hops from Athens to Crete and Rhodes."
+    },
+    "$FCF": {
+      "name": "Flight Athens–Corfu",
+      "icon": "✈️",
+      "blurb": "An hour west to Corfu."
+    },
+    "$HTR": {
+      "name": "Hellenic Train Athens–Kalambaka–Thessaloniki",
+      "icon": "🚆",
+      "blurb": "The main line north, with a branch to Kalambaka under Meteora."
     }
   }
 }

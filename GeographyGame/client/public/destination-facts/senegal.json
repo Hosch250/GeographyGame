@@ -146,6 +146,42 @@
         -17.46
       ]
     },
+    "GMD": {
+      "name": "Great Mosque of Dakar",
+      "icon": "🕌",
+      "blurb": "A green-and-white mosque with a tall minaret in the Médina.",
+      "at": [
+        14.6853,
+        -17.4507
+      ]
+    },
+    "KER": {
+      "name": "Marché Kermel",
+      "icon": "🧺",
+      "blurb": "A rebuilt colonial market hall of flowers, fish and crafts.",
+      "at": [
+        14.6692,
+        -17.4302
+      ]
+    },
+    "MAD": {
+      "name": "Île de la Madeleine",
+      "icon": "🐦",
+      "blurb": "A tiny volcanic national park off Dakar, home to seabirds and dwarf baobabs.",
+      "at": [
+        14.655,
+        -17.47
+      ]
+    },
+    "CSA": {
+      "name": "Cathédrale du Souvenir Africain",
+      "icon": "⛪",
+      "blurb": "Dakar's cathedral, built to honour Africans who died in France's wars.",
+      "at": [
+        14.6712,
+        -17.4351
+      ]
+    },
     "ROS": {
       "name": "Lake Retba (Lac Rose)",
       "icon": "🩷",
@@ -189,6 +225,15 @@
       "at": [
         14.791,
         -16.926
+      ]
+    },
+    "KMO": {
+      "name": "Keur Moussa monastery kora Mass",
+      "icon": "🎶",
+      "blurb": "Benedictine monks sing Sunday Mass to the kora.",
+      "at": [
+        14.7656,
+        -17.1214
       ]
     },
     "SAL": {
@@ -290,6 +335,24 @@
         -16.07
       ]
     },
+    "DJF": {
+      "name": "Djifer and the Pointe de Sangomar",
+      "icon": "🏖️",
+      "blurb": "A fishing village at the tip of a sand spit between the ocean and the delta.",
+      "at": [
+        13.955,
+        -16.748
+      ]
+    },
+    "DIO": {
+      "name": "Dioron Boumak shell mound",
+      "icon": "🐚",
+      "blurb": "An ancient mound of shells, part of the Saloum Delta's World Heritage site.",
+      "at": [
+        13.85,
+        -16.65
+      ]
+    },
     "STL": {
       "name": "Saint-Louis",
       "icon": "🏘️",
@@ -371,6 +434,24 @@
         -15.3
       ]
     },
+    "CAL": {
+      "name": "Saint-Louis colonial quarter by horse cart",
+      "icon": "🐴",
+      "blurb": "Pastel balconied houses on the island, seen from a calèche.",
+      "at": [
+        16.028,
+        -16.505
+      ]
+    },
+    "RTL": {
+      "name": "Richard-Toll's Folie du Baron Roger",
+      "icon": "🏚️",
+      "blurb": "A crumbling 1820s château in a park on the Senegal River.",
+      "at": [
+        16.462,
+        -15.695
+      ]
+    },
     "ZIG": {
       "name": "Ziguinchor",
       "icon": "🏘️",
@@ -434,6 +515,24 @@
         -16.73
       ]
     },
+    "DBG": {
+      "name": "Diembering",
+      "icon": "🌳",
+      "blurb": "A Diola village of giant kapok trees behind empty beaches.",
+      "at": [
+        12.45,
+        -16.76
+      ]
+    },
+    "MLO": {
+      "name": "Mlomp two-storey clay houses",
+      "icon": "🏠",
+      "blurb": "Rare two-storey mud houses in a Diola village.",
+      "at": [
+        12.56,
+        -16.59
+      ]
+    },
     "TAM": {
       "name": "Tambacounda",
       "icon": "🏘️",
@@ -479,10 +578,14 @@
         -12.6
       ]
     },
-    "$SEP": {
-      "name": "Sept-place taxi",
-      "icon": "🚕",
-      "blurb": "Shared taxi."
+    "IWO": {
+      "name": "Bedik village of Iwol",
+      "icon": "🛖",
+      "blurb": "A hilltop village of conical huts and an ancient kapok tree.",
+      "at": [
+        12.51,
+        -12.2
+      ]
     },
     "$TER": {
       "name": "TER train",
@@ -503,6 +606,26 @@
       "name": "Gorée chaloupe",
       "icon": "⛴️",
       "blurb": "Gorée boat."
+    },
+    "$STO": {
+      "name": "Sept-place to Touba",
+      "icon": "🚕",
+      "blurb": "Shared estate cars inland to the holy city of Touba."
+    },
+    "$SN1": {
+      "name": "Sept-place on the N1",
+      "icon": "🚕",
+      "blurb": "Shared estate cars east through Kaolack to Tambacounda."
+    },
+    "$SSL": {
+      "name": "Sept-place to Saint-Louis",
+      "icon": "🚕",
+      "blurb": "North up the coast road to the old capital."
+    },
+    "$FZC": {
+      "name": "Flight Dakar–Casamance",
+      "icon": "✈️",
+      "blurb": "An hour south over the Gambia to Ziguinchor or Cap Skirring."
     }
   }
 }

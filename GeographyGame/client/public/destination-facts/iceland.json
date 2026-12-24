@@ -20,6 +20,42 @@
         -21.925
       ]
     },
+    "NAT": {
+      "name": "National Museum of Iceland",
+      "icon": "🏛️",
+      "blurb": "Eleven centuries of Icelandic life, from Viking swords to turf-house tools.",
+      "at": [
+        64.1417,
+        -21.9486
+      ]
+    },
+    "TJO": {
+      "name": "Tjörnin pond & City Hall",
+      "icon": "🦆",
+      "blurb": "Feed the swans and ducks on the little lake beside City Hall.",
+      "at": [
+        64.1453,
+        -21.942
+      ]
+    },
+    "BAE": {
+      "name": "Bæjarins Beztu hot dog",
+      "icon": "🌭",
+      "blurb": "A lamb hot dog with everything from the famous harbour stand.",
+      "at": [
+        64.1485,
+        -21.9396
+      ]
+    },
+    "LGL": {
+      "name": "Laugardalslaug pool",
+      "icon": "🏊",
+      "blurb": "Soak in hot pots with the locals at the city's biggest pool.",
+      "at": [
+        64.146,
+        -21.877
+      ]
+    },
     "HAR": {
       "name": "Harpa concert hall",
       "icon": "🎼",
@@ -45,6 +81,33 @@
       "at": [
         64.152,
         -21.942
+      ]
+    },
+    "VID": {
+      "name": "Viðey island",
+      "icon": "🏝️",
+      "blurb": "A short ferry to an island with Yoko Ono's Imagine Peace Tower.",
+      "at": [
+        64.163,
+        -21.853
+      ]
+    },
+    "FLE": {
+      "name": "FlyOver Iceland",
+      "icon": "🎢",
+      "blurb": "A flight-ride over glaciers and canyons in the Grandi harbour district.",
+      "at": [
+        64.1536,
+        -21.9505
+      ]
+    },
+    "HAF": {
+      "name": "Hafnarhús art museum",
+      "icon": "🖼️",
+      "blurb": "Erró's pop art in an old harbour warehouse.",
+      "at": [
+        64.1503,
+        -21.9406
       ]
     },
     "PER": {
@@ -92,6 +155,24 @@
         -22.675
       ]
     },
+    "GUN": {
+      "name": "Gunnuhver hot spring",
+      "icon": "♨️",
+      "blurb": "A steaming mud pool named after a ghost.",
+      "at": [
+        63.819,
+        -22.682
+      ]
+    },
+    "KRV": {
+      "name": "Seltún & Kleifarvatn",
+      "icon": "♨️",
+      "blurb": "Boardwalks over bubbling mud pots beside a dark crater lake.",
+      "at": [
+        63.896,
+        -22.052
+      ]
+    },
     "THI": {
       "name": "Þingvellir National Park",
       "icon": "🏛️",
@@ -126,6 +207,42 @@
       "at": [
         64.3271,
         -20.1199
+      ]
+    },
+    "FRI": {
+      "name": "Friðheimar tomato greenhouse lunch",
+      "icon": "🍅",
+      "blurb": "Tomato soup among the vines in a geothermal greenhouse.",
+      "at": [
+        64.171,
+        -20.446
+      ]
+    },
+    "EFS": {
+      "name": "Efstidalur farm ice cream",
+      "icon": "🍦",
+      "blurb": "Ice cream from the cows you can watch through the barn window.",
+      "at": [
+        64.256,
+        -20.58
+      ]
+    },
+    "FON": {
+      "name": "Laugarvatn Fontana",
+      "icon": "♨️",
+      "blurb": "Lakeside steam baths and rye bread baked in the hot ground.",
+      "at": [
+        64.214,
+        -20.731
+      ]
+    },
+    "BRU": {
+      "name": "Brúarfoss",
+      "icon": "💦",
+      "blurb": "A small waterfall of startling bright blue water.",
+      "at": [
+        64.264,
+        -20.516
       ]
     },
     "KER": {
@@ -182,6 +299,42 @@
         -19.37
       ]
     },
+    "SVL": {
+      "name": "Seljavallalaug pool",
+      "icon": "🏊",
+      "blurb": "A 1920s pool fed by a hot spring in a mountain valley.",
+      "at": [
+        63.565,
+        -19.607
+      ]
+    },
+    "GLJ": {
+      "name": "Gljúfrabúi",
+      "icon": "💦",
+      "blurb": "Wade into a mossy gorge to find a waterfall hidden inside.",
+      "at": [
+        63.621,
+        -19.986
+      ]
+    },
+    "LHM": {
+      "name": "LAVA Centre, Hvolsvöllur",
+      "icon": "🌋",
+      "blurb": "An exhibition on Iceland's volcanoes and earthquakes.",
+      "at": [
+        63.752,
+        -20.224
+      ]
+    },
+    "PLN": {
+      "name": "Sólheimasandur plane wreck",
+      "icon": "🛩️",
+      "blurb": "A long walk over black sand to a crashed DC-3.",
+      "at": [
+        63.459,
+        -19.364
+      ]
+    },
     "DYR": {
       "name": "Dyrhólaey",
       "icon": "🌉",
@@ -198,6 +351,15 @@
       "at": [
         63.404,
         -19.044
+      ]
+    },
+    "ELD": {
+      "name": "Eldhraun moss lava field",
+      "icon": "🌿",
+      "blurb": "A vast lava flow under a thick blanket of green moss.",
+      "at": [
+        63.7,
+        -18.2
       ]
     },
     "VES": {
@@ -281,6 +443,15 @@
         -14.97
       ]
     },
+    "HFT": {
+      "name": "Hoffell hot tubs",
+      "icon": "♨️",
+      "blurb": "Rustic hot tubs by a glacier lagoon.",
+      "at": [
+        64.388,
+        -15.34
+      ]
+    },
     "EGI": {
       "name": "Egilsstaðir",
       "icon": "🌲",
@@ -306,6 +477,33 @@
       "at": [
         65.153,
         -15.305
+      ]
+    },
+    "BEP": {
+      "name": "Borgarfjörður eystri puffins",
+      "icon": "🐧",
+      "blurb": "A puffin colony you can watch from a few metres away.",
+      "at": [
+        65.53,
+        -13.8
+      ]
+    },
+    "HEN": {
+      "name": "Hengifoss",
+      "icon": "💦",
+      "blurb": "A tall waterfall framed by red and black layers of basalt.",
+      "at": [
+        65.072,
+        -14.88
+      ]
+    },
+    "DJV": {
+      "name": "Djúpivogur",
+      "icon": "⚓",
+      "blurb": "A quiet fishing village with a row of giant stone eggs.",
+      "at": [
+        64.656,
+        -14.283
       ]
     },
     "DET": {
@@ -335,6 +533,24 @@
         -17.338
       ]
     },
+    "HLJ": {
+      "name": "Hljóðaklettar echo rocks",
+      "icon": "🪨",
+      "blurb": "Twisted basalt columns that echo by the river.",
+      "at": [
+        65.94,
+        -16.52
+      ]
+    },
+    "GEO": {
+      "name": "GeoSea baths, Húsavík",
+      "icon": "♨️",
+      "blurb": "Sea baths on a cliff above Skjálfandi Bay.",
+      "at": [
+        66.05,
+        -17.35
+      ]
+    },
     "MYV": {
       "name": "Mývatn Nature Baths",
       "icon": "♨️",
@@ -362,6 +578,33 @@
         -16.91
       ]
     },
+    "GRJ": {
+      "name": "Grjótagjá cave",
+      "icon": "🕳️",
+      "blurb": "A lava cave with a hot blue pool inside.",
+      "at": [
+        65.626,
+        -16.883
+      ]
+    },
+    "SKU": {
+      "name": "Skútustaðagígar pseudocraters",
+      "icon": "🌋",
+      "blurb": "Grassy rings left where lava boiled over the lake's marsh.",
+      "at": [
+        65.565,
+        -17.036
+      ]
+    },
+    "KRF": {
+      "name": "Krafla & the Víti crater",
+      "icon": "🌋",
+      "blurb": "A steaming volcanic area with a turquoise crater lake.",
+      "at": [
+        65.716,
+        -16.755
+      ]
+    },
     "AEY": {
       "name": "Akureyri",
       "icon": "🏙️",
@@ -387,6 +630,33 @@
       "at": [
         65.689,
         -18.055
+      ]
+    },
+    "HRI": {
+      "name": "Hrísey island",
+      "icon": "🏝️",
+      "blurb": "A quiet island village in Eyjafjörður.",
+      "at": [
+        65.98,
+        -18.38
+      ]
+    },
+    "BOT": {
+      "name": "Akureyri botanical garden",
+      "icon": "🌸",
+      "blurb": "One of the world's most northerly botanical gardens.",
+      "at": [
+        65.677,
+        -18.093
+      ]
+    },
+    "HAU": {
+      "name": "Hauganes hot tubs",
+      "icon": "♨️",
+      "blurb": "Hot tubs on the black beach of Eyjafjörður.",
+      "at": [
+        65.92,
+        -18.31
       ]
     },
     "SIG": {
@@ -425,6 +695,24 @@
         -20.45
       ]
     },
+    "BRG": {
+      "name": "Settlement Centre, Borgarnes",
+      "icon": "📜",
+      "blurb": "The sagas of the first settlers, told where they lived.",
+      "at": [
+        64.538,
+        -21.92
+      ]
+    },
+    "KRS": {
+      "name": "Krauma baths",
+      "icon": "♨️",
+      "blurb": "Baths fed by Europe's most powerful hot spring.",
+      "at": [
+        64.65,
+        -21.41
+      ]
+    },
     "KIR": {
       "name": "Kirkjufell",
       "icon": "⛰️",
@@ -452,6 +740,42 @@
         -23.896
       ]
     },
+    "BUD": {
+      "name": "Búðir black church",
+      "icon": "⛪",
+      "blurb": "A lone black wooden church in a lava field.",
+      "at": [
+        64.822,
+        -23.384
+      ]
+    },
+    "SNJ": {
+      "name": "Snæfellsjökull",
+      "icon": "🏔️",
+      "blurb": "The glacier-capped volcano of Journey to the Centre of the Earth.",
+      "at": [
+        64.808,
+        -23.776
+      ]
+    },
+    "STY": {
+      "name": "Stykkishólmur",
+      "icon": "⚓",
+      "blurb": "A harbour town of painted wooden houses.",
+      "at": [
+        65.075,
+        -22.73
+      ]
+    },
+    "YTR": {
+      "name": "Ytri Tunga seals",
+      "icon": "🦭",
+      "blurb": "Seals lazing on the rocks of a golden beach.",
+      "at": [
+        64.8,
+        -23.08
+      ]
+    },
     "DYN": {
       "name": "Dynjandi",
       "icon": "💦",
@@ -468,6 +792,24 @@
       "at": [
         65.503,
         -24.53
+      ]
+    },
+    "ISA": {
+      "name": "Ísafjörður",
+      "icon": "⚓",
+      "blurb": "The little capital of the Westfjords, under steep mountains.",
+      "at": [
+        66.075,
+        -23.135
+      ]
+    },
+    "RAU": {
+      "name": "Rauðisandur",
+      "icon": "🏖️",
+      "blurb": "A wide beach of red-gold sand at the end of a winding road.",
+      "at": [
+        65.47,
+        -23.94
       ]
     },
     "KAT": {
@@ -542,6 +884,26 @@
       "name": "Domestic flight from Reykjavík",
       "icon": "🛩️",
       "blurb": "Flights from Reykjavík's city airport to Akureyri, Egilsstaðir and the Westfjords."
+    },
+    "$HER": {
+      "name": "Herjólfur ferry",
+      "icon": "⛴️",
+      "blurb": "A short crossing from Landeyjahöfn to Heimaey."
+    },
+    "$BAL": {
+      "name": "Baldur ferry across Breiðafjörður",
+      "icon": "⛴️",
+      "blurb": "From Stykkishólmur across the bay of islands to the Westfjords."
+    },
+    "$KJO": {
+      "name": "Kjölur highland bus",
+      "icon": "🚌",
+      "blurb": "A summer bus across the interior between two glaciers."
+    },
+    "$SAE": {
+      "name": "Sæfari ferry to Grímsey",
+      "icon": "⛴️",
+      "blurb": "Three hours to the island on the Arctic Circle."
     }
   }
 }

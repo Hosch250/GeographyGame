@@ -56,6 +56,60 @@
         -73.9969
       ]
     },
+    "NSM": {
+      "name": "9/11 Memorial",
+      "icon": "🕊️",
+      "blurb": "Two waterfall pools in the footprints of the Twin Towers.",
+      "at": [
+        40.7115,
+        -74.0134
+      ]
+    },
+    "HLN": {
+      "name": "The High Line",
+      "icon": "🌿",
+      "blurb": "A park on an old elevated railway.",
+      "at": [
+        40.748,
+        -74.005
+      ]
+    },
+    "ESB": {
+      "name": "Empire State Building",
+      "icon": "🏙️",
+      "blurb": "The view from the 86th floor.",
+      "at": [
+        40.7484,
+        -73.9857
+      ]
+    },
+    "CNY": {
+      "name": "Coney Island",
+      "icon": "🎢",
+      "blurb": "The boardwalk, the Cyclone and a hot dog.",
+      "at": [
+        40.575,
+        -73.98
+      ]
+    },
+    "GCT": {
+      "name": "Grand Central Terminal",
+      "icon": "🚉",
+      "blurb": "A starry ceiling over the main concourse.",
+      "at": [
+        40.7527,
+        -73.9772
+      ]
+    },
+    "MOM": {
+      "name": "MoMA",
+      "icon": "🖼️",
+      "blurb": "Van Gogh, Warhol and modern design.",
+      "at": [
+        40.7614,
+        -73.9776
+      ]
+    },
     "BOS": {
       "name": "Boston's Freedom Trail",
       "icon": "🔔",
@@ -110,6 +164,33 @@
         -71.3
       ]
     },
+    "GET": {
+      "name": "Gettysburg",
+      "icon": "⚔️",
+      "blurb": "The Civil War battlefield where Lincoln gave his address.",
+      "at": [
+        39.8309,
+        -77.2311
+      ]
+    },
+    "SLM": {
+      "name": "Salem",
+      "icon": "🧹",
+      "blurb": "The town of the 1692 witch trials.",
+      "at": [
+        42.52,
+        -70.897
+      ]
+    },
+    "NWP": {
+      "name": "Newport mansions",
+      "icon": "🏰",
+      "blurb": "Gilded Age 'cottages' on the Cliff Walk.",
+      "at": [
+        41.47,
+        -71.31
+      ]
+    },
     "IAD": {
       "name": "Dulles Airport",
       "icon": "✈️",
@@ -135,6 +216,42 @@
       "at": [
         38.8913,
         -77.0261
+      ]
+    },
+    "LIN": {
+      "name": "Lincoln Memorial",
+      "icon": "🏛️",
+      "blurb": "The seated Lincoln at the end of the Reflecting Pool.",
+      "at": [
+        38.8893,
+        -77.0502
+      ]
+    },
+    "ARL": {
+      "name": "Arlington National Cemetery",
+      "icon": "🪦",
+      "blurb": "Rows of white headstones and the changing of the guard.",
+      "at": [
+        38.877,
+        -77.072
+      ]
+    },
+    "USC": {
+      "name": "US Capitol",
+      "icon": "🏛️",
+      "blurb": "A tour under the dome where Congress meets.",
+      "at": [
+        38.8899,
+        -77.0091
+      ]
+    },
+    "MTV": {
+      "name": "Mount Vernon",
+      "icon": "🏡",
+      "blurb": "George Washington's estate on the Potomac.",
+      "at": [
+        38.729,
+        -77.107
       ]
     },
     "NOL": {
@@ -200,6 +317,33 @@
         -84.4277
       ]
     },
+    "ASH": {
+      "name": "Asheville and the Biltmore",
+      "icon": "🏰",
+      "blurb": "A mountain arts town and America's largest house.",
+      "at": [
+        35.54,
+        -82.552
+      ]
+    },
+    "MAM": {
+      "name": "Mammoth Cave",
+      "icon": "🕳️",
+      "blurb": "The longest known cave system on Earth.",
+      "at": [
+        37.19,
+        -86.1
+      ]
+    },
+    "BRP": {
+      "name": "Blue Ridge Parkway",
+      "icon": "🛣️",
+      "blurb": "A slow road along the crest of the Appalachians.",
+      "at": [
+        35.8,
+        -82.3
+      ]
+    },
     "MCO": {
       "name": "Orlando Airport",
       "icon": "✈️",
@@ -263,6 +407,33 @@
         -81.78
       ]
     },
+    "STA": {
+      "name": "St. Augustine",
+      "icon": "🏰",
+      "blurb": "The oldest city in the United States, with a Spanish stone fort.",
+      "at": [
+        29.894,
+        -81.314
+      ]
+    },
+    "DRY": {
+      "name": "Dry Tortugas",
+      "icon": "🏰",
+      "blurb": "A brick fort on a reef 70 miles past Key West.",
+      "at": [
+        24.63,
+        -82.87
+      ]
+    },
+    "LHV": {
+      "name": "Little Havana",
+      "icon": "☕",
+      "blurb": "Cuban coffee, cigars and dominoes on Calle Ocho.",
+      "at": [
+        25.765,
+        -80.22
+      ]
+    },
     "ORD": {
       "name": "O'Hare Airport",
       "icon": "✈️",
@@ -297,6 +468,33 @@
       "at": [
         43.8554,
         -102.3397
+      ]
+    },
+    "MOT": {
+      "name": "Motown Museum",
+      "icon": "🎤",
+      "blurb": "Hitsville U.S.A., the Detroit studio of the Supremes.",
+      "at": [
+        42.364,
+        -83.088
+      ]
+    },
+    "WRI": {
+      "name": "Wrigley Field",
+      "icon": "⚾",
+      "blurb": "Ivy-covered walls and Cubs baseball.",
+      "at": [
+        41.9484,
+        -87.6553
+      ]
+    },
+    "GAR": {
+      "name": "Gateway Arch",
+      "icon": "🌉",
+      "blurb": "A steel arch over the Mississippi at St. Louis.",
+      "at": [
+        38.6247,
+        -90.1848
       ]
     },
     "SAA": {
@@ -389,6 +587,42 @@
         -115.1537
       ]
     },
+    "BBE": {
+      "name": "Big Bend",
+      "icon": "🌵",
+      "blurb": "Desert, canyons and mountains on a bend of the Rio Grande.",
+      "at": [
+        29.25,
+        -103.25
+      ]
+    },
+    "HSC": {
+      "name": "Space Center Houston",
+      "icon": "🚀",
+      "blurb": "Mission Control and a Saturn V rocket.",
+      "at": [
+        29.552,
+        -95.098
+      ]
+    },
+    "CAV": {
+      "name": "Carlsbad Caverns",
+      "icon": "🦇",
+      "blurb": "A vast cave chamber and a bat flight at dusk.",
+      "at": [
+        32.175,
+        -104.444
+      ]
+    },
+    "HOO": {
+      "name": "Hoover Dam",
+      "icon": "⚡",
+      "blurb": "A concrete wall holding back Lake Mead.",
+      "at": [
+        36.016,
+        -114.738
+      ]
+    },
     "YEL": {
       "name": "Yellowstone",
       "icon": "♨️",
@@ -450,6 +684,33 @@
       "at": [
         48.7596,
         -113.787
+      ]
+    },
+    "MVE": {
+      "name": "Mesa Verde",
+      "icon": "🏚️",
+      "blurb": "Ancestral Puebloan cliff dwellings built into canyon walls.",
+      "at": [
+        37.23,
+        -108.46
+      ]
+    },
+    "GGO": {
+      "name": "Garden of the Gods",
+      "icon": "🪨",
+      "blurb": "Red rock fins beneath Pikes Peak.",
+      "at": [
+        38.878,
+        -104.87
+      ]
+    },
+    "MOA": {
+      "name": "Moab mountain biking",
+      "icon": "🚵",
+      "blurb": "Slickrock trails beside Arches.",
+      "at": [
+        38.573,
+        -109.55
       ]
     },
     "LAX": {
@@ -551,6 +812,51 @@
         -117.1611
       ]
     },
+    "SEQ": {
+      "name": "Sequoia's General Sherman",
+      "icon": "🌲",
+      "blurb": "The largest tree on Earth, in a grove of giant sequoias.",
+      "at": [
+        36.582,
+        -118.751
+      ]
+    },
+    "GTY": {
+      "name": "Getty Center",
+      "icon": "🖼️",
+      "blurb": "Art and gardens on a hill above Los Angeles.",
+      "at": [
+        34.078,
+        -118.474
+      ]
+    },
+    "TAH": {
+      "name": "Lake Tahoe",
+      "icon": "🏞️",
+      "blurb": "A clear alpine lake in the Sierra Nevada.",
+      "at": [
+        39.0968,
+        -120.0324
+      ]
+    },
+    "JOS": {
+      "name": "Joshua Tree",
+      "icon": "🌵",
+      "blurb": "Twisted yuccas and boulder piles in the desert.",
+      "at": [
+        33.87,
+        -115.9
+      ]
+    },
+    "MBA": {
+      "name": "Monterey Bay Aquarium",
+      "icon": "🦦",
+      "blurb": "Sea otters and a kelp forest tank.",
+      "at": [
+        36.618,
+        -121.902
+      ]
+    },
     "SEA": {
       "name": "Seattle's Pike Place Market",
       "icon": "🐟",
@@ -614,25 +920,105 @@
         -155.2885
       ]
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Flight."
+    "OLY": {
+      "name": "Olympic National Park",
+      "icon": "🌿",
+      "blurb": "Rainforest, glaciers and wild beaches on one peninsula.",
+      "at": [
+        47.8,
+        -123.6
+      ]
     },
-    "$AMT": {
-      "name": "Amtrak",
-      "icon": "🚆",
-      "blurb": "Train."
+    "NEE": {
+      "name": "Space Needle",
+      "icon": "🗼",
+      "blurb": "Seattle's 1962 World's Fair tower.",
+      "at": [
+        47.6205,
+        -122.3493
+      ]
+    },
+    "POR": {
+      "name": "Portland food carts",
+      "icon": "🚚",
+      "blurb": "Pods of food trucks across Portland.",
+      "at": [
+        45.52,
+        -122.68
+      ]
+    },
+    "CRA": {
+      "name": "Crater Lake",
+      "icon": "🌋",
+      "blurb": "A deep blue lake in a collapsed volcano.",
+      "at": [
+        42.94,
+        -122.1
+      ]
+    },
+    "PEA": {
+      "name": "Pearl Harbor",
+      "icon": "⚓",
+      "blurb": "The USS Arizona Memorial.",
+      "at": [
+        21.365,
+        -157.95
+      ]
     },
     "$RTE": {
       "name": "Route 66 road trip",
       "icon": "🛣️",
       "blurb": "Route 66."
     },
-    "$CAR": {
-      "name": "Rental car",
+    "$FEC": {
+      "name": "Flight down the East Coast",
+      "icon": "✈️",
+      "blurb": "New York to Atlanta and Orlando."
+    },
+    "$FCL": {
+      "name": "Flight Chicago–Las Vegas–Los Angeles",
+      "icon": "✈️",
+      "blurb": "Across the country from Chicago to the desert and the coast."
+    },
+    "$FHW": {
+      "name": "Flight to Hawaii",
+      "icon": "✈️",
+      "blurb": "Five hours over the Pacific to Honolulu."
+    },
+    "$NEC": {
+      "name": "Northeast Corridor",
+      "icon": "🚆",
+      "blurb": "Amtrak's busiest line, Boston to New York, Philadelphia and Washington."
+    },
+    "$CZE": {
+      "name": "California Zephyr",
+      "icon": "🚆",
+      "blurb": "Amtrak from Chicago over the Rockies and the Sierra to the Bay Area."
+    },
+    "$CST": {
+      "name": "Coast Starlight",
+      "icon": "🚆",
+      "blurb": "Amtrak down the Pacific coast from Seattle to Los Angeles."
+    },
+    "$GCR": {
+      "name": "Grand Circle road trip",
       "icon": "🚗",
-      "blurb": "Car."
+      "blurb": "A drive around the canyons and red rock parks of the Colorado Plateau."
+    },
+    "$BHY": {
+      "name": "Black Hills to Yellowstone",
+      "icon": "🚗",
+      "blurb": "A drive west from Mount Rushmore over the Bighorns to Yellowstone."
+    },
+    "$FSA": {
+      "name": "Flight Seattle–Anchorage",
+      "icon": "✈️",
+      "blurb": "North to Alaska, the way to Denali."
+    },
+    "$PCH": {
+      "name": "Pacific Coast Highway drive",
+      "icon": "🚗",
+      "blurb": "Highway 1 down the cliffs of Big Sur to Los Angeles."
     }
   }
 }

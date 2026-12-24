@@ -119,6 +119,24 @@
         19.35
       ]
     },
+    "DSM": {
+      "name": "District Six Museum and the Company's Garden",
+      "icon": "🏛️",
+      "blurb": "A neighbourhood razed under apartheid, remembered.",
+      "at": [
+        -33.928,
+        18.423
+      ]
+    },
+    "MUZ": {
+      "name": "Muizenberg beach huts",
+      "icon": "🏖️",
+      "blurb": "Painted huts and beginner surf on False Bay.",
+      "at": [
+        -34.108,
+        18.47
+      ]
+    },
     "STE": {
       "name": "Stellenbosch",
       "icon": "🍷",
@@ -180,6 +198,15 @@
       "at": [
         -34.833,
         20
+      ]
+    },
+    "BAB": {
+      "name": "Babylonstoren garden",
+      "icon": "🍐",
+      "blurb": "A farm garden of fruit and herbs below the Simonsberg.",
+      "at": [
+        -33.824,
+        18.927
       ]
     },
     "KNY": {
@@ -263,6 +290,15 @@
         24.92
       ]
     },
+    "RBG": {
+      "name": "Robberg Peninsula",
+      "icon": "🦭",
+      "blurb": "A cliff walk past seal colonies at Plettenberg Bay.",
+      "at": [
+        -34.1,
+        23.38
+      ]
+    },
     "JNB": {
       "name": "Johannesburg Airport",
       "icon": "✈️",
@@ -344,6 +380,15 @@
         27.092
       ]
     },
+    "LIL": {
+      "name": "Liliesleaf Farm",
+      "icon": "🏡",
+      "blurb": "The farm where the ANC's armed wing hid in the 1960s.",
+      "at": [
+        -26.044,
+        28.053
+      ]
+    },
     "KRU": {
       "name": "Kruger game drive",
       "icon": "🦁",
@@ -416,6 +461,15 @@
         30.756
       ]
     },
+    "GGL": {
+      "name": "Graskop Gorge lift",
+      "icon": "🛗",
+      "blurb": "A glass lift down into a forest gorge.",
+      "at": [
+        -24.936,
+        30.841
+      ]
+    },
     "DUR": {
       "name": "Durban's Golden Mile",
       "icon": "🏖️",
@@ -479,6 +533,15 @@
         30.65
       ]
     },
+    "VSM": {
+      "name": "Victoria Street Market, Durban",
+      "icon": "🌶️",
+      "blurb": "Spices and curry powders by the scoop.",
+      "at": [
+        -29.857,
+        31.014
+      ]
+    },
     "WIC": {
       "name": "Wild Coast",
       "icon": "🌊",
@@ -515,6 +578,15 @@
         17.8
       ]
     },
+    "VOD": {
+      "name": "Valley of Desolation, Graaff-Reinet",
+      "icon": "🪨",
+      "blurb": "Dolerite columns above the Karoo plains.",
+      "at": [
+        -32.28,
+        24.48
+      ]
+    },
     "BRA": {
       "name": "Braai",
       "icon": "🔥",
@@ -543,20 +615,30 @@
       "icon": "🚆",
       "blurb": "Gautrain."
     },
-    "$CAR": {
-      "name": "Rental car",
-      "icon": "🚗",
-      "blurb": "Car."
-    },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Flight."
-    },
     "$CAB": {
       "name": "Table Mountain cableway",
       "icon": "🚡",
       "blurb": "Cableway."
+    },
+    "$GRD": {
+      "name": "Garden Route drive",
+      "icon": "🚗",
+      "blurb": "East along the coast past Hermanus to Knysna."
+    },
+    "$FJC": {
+      "name": "Flight Johannesburg–Cape Town",
+      "icon": "✈️",
+      "blurb": "Two hours across the country."
+    },
+    "$FJD": {
+      "name": "Flight Johannesburg–Durban",
+      "icon": "✈️",
+      "blurb": "An hour down to the coast."
+    },
+    "$FSK": {
+      "name": "Flight to Skukuza",
+      "icon": "✈️",
+      "blurb": "A small plane into the Kruger."
     }
   }
 }

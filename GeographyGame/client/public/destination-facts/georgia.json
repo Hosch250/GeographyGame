@@ -587,11 +587,6 @@
         44.208
       ]
     },
-    "$MAR": {
-      "name": "Marshrutka",
-      "icon": "🚐",
-      "blurb": "Minibuses."
-    },
     "$TRN": {
       "name": "Stadler train",
       "icon": "🚆",
@@ -611,6 +606,21 @@
       "name": "Bolt taxi",
       "icon": "🚕",
       "blurb": "App taxis."
+    },
+    "$MKZ": {
+      "name": "Marshrutka to Kazbegi",
+      "icon": "🚐",
+      "blurb": "Minibuses up the Georgian Military Highway."
+    },
+    "$MSG": {
+      "name": "Marshrutka to Sighnaghi",
+      "icon": "🚐",
+      "blurb": "East into the wine country of Kakheti."
+    },
+    "$MKB": {
+      "name": "Marshrutka Kutaisi–Borjomi",
+      "icon": "🚐",
+      "blurb": "Over the Rikoti Pass between Imereti and the Borjomi gorge."
     }
   }
 }

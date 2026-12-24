@@ -92,6 +92,15 @@
         -6.248
       ]
     },
+    "LMD": {
+      "name": "Little Museum of Dublin",
+      "icon": "🏛️",
+      "blurb": "The city's 20th century told in a Georgian townhouse.",
+      "at": [
+        53.339,
+        -6.258
+      ]
+    },
     "GLE": {
       "name": "Glendalough",
       "icon": "⛪",
@@ -171,6 +180,15 @@
       "at": [
         52.124,
         -6.929
+      ]
+    },
+    "INS": {
+      "name": "Irish National Stud",
+      "icon": "🐎",
+      "blurb": "Thoroughbreds and a Japanese garden in Kildare.",
+      "at": [
+        53.153,
+        -6.9
       ]
     },
     "SNN": {
@@ -317,6 +335,33 @@
         -9.82
       ]
     },
+    "SPK": {
+      "name": "Spike Island",
+      "icon": "🏰",
+      "blurb": "An island fortress and prison in Cork Harbour.",
+      "at": [
+        51.835,
+        -8.285
+      ]
+    },
+    "MUC": {
+      "name": "Muckross House",
+      "icon": "🏡",
+      "blurb": "A Victorian mansion and gardens on the lakes of Killarney.",
+      "at": [
+        52.019,
+        -9.501
+      ]
+    },
+    "FOT": {
+      "name": "Fota Wildlife Park",
+      "icon": "🦒",
+      "blurb": "Giraffes and cheetahs roaming an island park near Cork.",
+      "at": [
+        51.89,
+        -8.31
+      ]
+    },
     "CLI": {
       "name": "Cliffs of Moher",
       "icon": "🌊",
@@ -414,6 +459,24 @@
       "at": [
         53.96,
         -10
+      ]
+    },
+    "DGO": {
+      "name": "Dunguaire and Galway Bay oysters",
+      "icon": "🦪",
+      "blurb": "A tower house on the shore and oysters in Kinvara.",
+      "at": [
+        53.142,
+        -8.926
+      ]
+    },
+    "ASF": {
+      "name": "Ashford Castle, Cong",
+      "icon": "🏰",
+      "blurb": "A lakeside castle hotel in the village of The Quiet Man.",
+      "at": [
+        53.537,
+        -9.283
       ]
     },
     "SLI": {
@@ -542,6 +605,15 @@
         -5.92
       ]
     },
+    "CRG": {
+      "name": "Crumlin Road Gaol",
+      "icon": "⛓️",
+      "blurb": "A Victorian prison that held suffragettes and paramilitaries.",
+      "at": [
+        54.609,
+        -5.94
+      ]
+    },
     "PUB": {
       "name": "Pub with a pint",
       "icon": "🍺",
@@ -560,11 +632,6 @@
         -8.63
       ]
     },
-    "$IRL": {
-      "name": "Irish Rail",
-      "icon": "🚆",
-      "blurb": "Trains."
-    },
     "$CAR": {
       "name": "Rental car",
       "icon": "🚗",
@@ -579,6 +646,26 @@
       "name": "Bus Éireann",
       "icon": "🚌",
       "blurb": "Buses."
+    },
+    "$IRC": {
+      "name": "Irish Rail to Cork",
+      "icon": "🚆",
+      "blurb": "Intercity trains from Heuston to Cork."
+    },
+    "$IRG": {
+      "name": "Irish Rail to Galway",
+      "icon": "🚆",
+      "blurb": "Trains across the midlands to Galway."
+    },
+    "$ENT": {
+      "name": "Enterprise to Belfast",
+      "icon": "🚆",
+      "blurb": "The cross-border train from Connolly to Belfast."
+    },
+    "$KTC": {
+      "name": "Kerry tour coach",
+      "icon": "🚌",
+      "blurb": "Day coaches from Killarney around the Ring of Kerry and Dingle."
     }
   }
 }

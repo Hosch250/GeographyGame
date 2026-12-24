@@ -119,6 +119,51 @@
         126.97
       ]
     },
+    "INS": {
+      "name": "Insadong",
+      "icon": "🍵",
+      "blurb": "Tea houses and craft shops in the old lanes.",
+      "at": [
+        37.574,
+        126.985
+      ]
+    },
+    "DDP": {
+      "name": "Dongdaemun Design Plaza",
+      "icon": "🛸",
+      "blurb": "A silver curve of design halls and night markets.",
+      "at": [
+        37.567,
+        127.009
+      ]
+    },
+    "CGY": {
+      "name": "Cheonggyecheon stream",
+      "icon": "💧",
+      "blurb": "A stream walk through the downtown towers.",
+      "at": [
+        37.569,
+        126.978
+      ]
+    },
+    "NMK": {
+      "name": "National Museum of Korea",
+      "icon": "🏛️",
+      "blurb": "Gold crowns and celadon in a vast free museum.",
+      "at": [
+        37.524,
+        126.98
+      ]
+    },
+    "IHW": {
+      "name": "Ihwa mural village",
+      "icon": "🎨",
+      "blurb": "Painted stairways on a hillside under the old wall.",
+      "at": [
+        37.579,
+        127.007
+      ]
+    },
     "DMZ": {
       "name": "DMZ",
       "icon": "🚧",
@@ -173,6 +218,15 @@
         126.487
       ]
     },
+    "KMV": {
+      "name": "Korean Folk Village",
+      "icon": "🏚️",
+      "blurb": "Thatched houses and tightrope walkers.",
+      "at": [
+        37.258,
+        127.12
+      ]
+    },
     "SEO": {
       "name": "Seoraksan",
       "icon": "🏔️",
@@ -225,6 +279,15 @@
       "at": [
         37.8813,
         127.7298
+      ]
+    },
+    "NAK": {
+      "name": "Naksansa",
+      "icon": "🛕",
+      "blurb": "A temple on the cliffs above the East Sea.",
+      "at": [
+        38.124,
+        128.63
       ]
     },
     "ANP": {
@@ -335,6 +398,24 @@
         129.258
       ]
     },
+    "GYO": {
+      "name": "Gyochon village",
+      "icon": "🏠",
+      "blurb": "The Choe family's hanok and its famous liquor.",
+      "at": [
+        35.83,
+        129.215
+      ]
+    },
+    "BMH": {
+      "name": "Bomun Lake",
+      "icon": "🌸",
+      "blurb": "Cherry blossom round a resort lake.",
+      "at": [
+        35.84,
+        129.28
+      ]
+    },
     "PUS": {
       "name": "Gimhae Airport, Busan",
       "icon": "✈️",
@@ -405,6 +486,42 @@
       "at": [
         35.171,
         129.127
+      ]
+    },
+    "BEO": {
+      "name": "Beomeosa",
+      "icon": "🛕",
+      "blurb": "A mountain temple above the city.",
+      "at": [
+        35.284,
+        129.068
+      ]
+    },
+    "SPA": {
+      "name": "Spa Land Centum City",
+      "icon": "♨️",
+      "blurb": "Hot springs in a department store.",
+      "at": [
+        35.169,
+        129.13
+      ]
+    },
+    "GKJ": {
+      "name": "Gukje Market",
+      "icon": "🧺",
+      "blurb": "Busan's sprawling post-war market.",
+      "at": [
+        35.1,
+        129.03
+      ]
+    },
+    "HSB": {
+      "name": "Huinnyeoul culture village",
+      "icon": "🌊",
+      "blurb": "A cliffside lane of cafés over the sea.",
+      "at": [
+        35.078,
+        129.045
       ]
     },
     "JEO": {
@@ -551,6 +668,33 @@
         126.554
       ]
     },
+    "OSU": {
+      "name": "O'sulloc tea museum",
+      "icon": "🍵",
+      "blurb": "Green tea fields and matcha ice cream.",
+      "at": [
+        33.306,
+        126.29
+      ]
+    },
+    "HYP": {
+      "name": "Hyeopjae beach",
+      "icon": "🏖️",
+      "blurb": "White sand and turquoise water facing a small island.",
+      "at": [
+        33.394,
+        126.24
+      ]
+    },
+    "JUS": {
+      "name": "Jusangjeolli cliffs",
+      "icon": "🪨",
+      "blurb": "Hexagonal lava columns at the sea's edge.",
+      "at": [
+        33.237,
+        126.425
+      ]
+    },
     "BBQ": {
       "name": "Korean barbecue",
       "icon": "🥩",
@@ -578,11 +722,6 @@
         127.073
       ]
     },
-    "$KTX": {
-      "name": "KTX",
-      "icon": "🚄",
-      "blurb": "High-speed train."
-    },
     "$SUB": {
       "name": "Subway",
       "icon": "🚇",
@@ -602,6 +741,21 @@
       "name": "Express bus",
       "icon": "🚌",
       "blurb": "Express bus."
+    },
+    "$KGB": {
+      "name": "KTX Gyeongbu line",
+      "icon": "🚄",
+      "blurb": "Bullet trains from Seoul through Gyeongju to Busan."
+    },
+    "$KHJ": {
+      "name": "KTX Honam and Jeolla lines",
+      "icon": "🚄",
+      "blurb": "South-west to Jeonju and down to Yeosu."
+    },
+    "$KGN": {
+      "name": "KTX to Gangneung",
+      "icon": "🚄",
+      "blurb": "East through the mountains to the coast."
     }
   }
 }

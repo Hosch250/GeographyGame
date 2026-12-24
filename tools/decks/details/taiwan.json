@@ -63,9 +63,20 @@
   "ORC": { "icon": "🏝️", "blurb": "Tao island.", "at": [22.0500, 121.5500] },
   "PEN": { "icon": "🏝️", "blurb": "Archipelago.", "at": [23.5700, 119.5800] },
   "KIN": { "icon": "🏝️", "blurb": "Frontline island.", "at": [24.4400, 118.3200] },
-  "$HSR": { "icon": "🚄", "blurb": "High-speed rail." },
-  "$TRA": { "icon": "🚆", "blurb": "Train." },
   "$MRT": { "icon": "🚇", "blurb": "MRT." },
   "$YOU": { "icon": "🚲", "blurb": "Bike." },
-  "$FER": { "icon": "⛴️", "blurb": "Ferry." }
+  "DWS": { "icon": "🌅", "blurb": "Food stalls and the sun going down over the Tamsui River.", "at": [25.0560, 121.5080] },
+  "SCT": { "icon": "🛕", "blurb": "A gilded Mazu temple at the gate of Raohe Night Market.", "at": [25.0510, 121.5780] },
+  "FUL": { "icon": "🏖️", "blurb": "Golden sand and a sand sculpture festival on the north-east coast.", "at": [25.0210, 121.9450] },
+  "GMJ": { "icon": "🥇", "blurb": "Old gold mine tunnels and a 220 kg gold bar.", "at": [25.1080, 121.8590] },
+  "CTC": { "icon": "🛕", "blurb": "A towering modern Buddhist monastery in Puli.", "at": [23.9890, 120.9590] },
+  "MEI": { "icon": "☂️", "blurb": "Oil-paper umbrellas and Hakka food in the hills.", "at": [22.8980, 120.5420] },
+  "DUL": { "icon": "🏄", "blurb": "A surf village of artists on the east coast.", "at": [22.8790, 121.2280] },
+  "LYL": { "icon": "🚲", "blurb": "A lake ringed by cycle paths in the hills near Hualien.", "at": [23.9220, 121.5040] },
+  "$HSR": { "icon": "🚄", "blurb": "Bullet trains down the west coast from Taipei to Kaohsiung.", "at": null },
+  "$TEC": { "icon": "🚆", "blurb": "Trains round the north-east cape to Yilan and Hualien.", "at": null },
+  "$TSL": { "icon": "🚆", "blurb": "Trains through the southern mountains to Taitung.", "at": null },
+  "$FTP": { "icon": "✈️", "blurb": "Out over the Taiwan Strait to the Penghu islands.", "at": null },
+  "$FTK": { "icon": "✈️", "blurb": "An hour west to the islands off the Chinese coast.", "at": null },
+  "$FER": { "icon": "⛴️", "blurb": "Boats from Taitung to Green Island and Orchid Island.", "at": null }
 }

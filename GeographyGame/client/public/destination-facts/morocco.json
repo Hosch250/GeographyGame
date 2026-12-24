@@ -29,6 +29,42 @@
         -7.675
       ]
     },
+    "HAB": {
+      "name": "Habous quarter",
+      "icon": "🥮",
+      "blurb": "A 1930s French-built medina of pastry shops and booksellers.",
+      "at": [
+        33.577,
+        -7.604
+      ]
+    },
+    "RIC": {
+      "name": "Rick's Café",
+      "icon": "🎹",
+      "blurb": "A piano bar built to match the film, in the old medina wall.",
+      "at": [
+        33.608,
+        -7.618
+      ]
+    },
+    "CMA": {
+      "name": "Central Market",
+      "icon": "🦪",
+      "blurb": "Oysters and grilled fish at the market stalls.",
+      "at": [
+        33.594,
+        -7.613
+      ]
+    },
+    "ART": {
+      "name": "Art deco downtown walk",
+      "icon": "🏢",
+      "blurb": "White 1930s façades along Boulevard Mohammed V.",
+      "at": [
+        33.592,
+        -7.617
+      ]
+    },
     "KAS": {
       "name": "Kasbah of the Udayas",
       "icon": "🏰",
@@ -56,6 +92,33 @@
         -6.821
       ]
     },
+    "SAL": {
+      "name": "Salé medina",
+      "icon": "🕌",
+      "blurb": "Rabat's twin city across the river, once a pirate republic.",
+      "at": [
+        34.036,
+        -6.8
+      ]
+    },
+    "MOH": {
+      "name": "Mohammed VI Museum of Modern Art",
+      "icon": "🖼️",
+      "blurb": "A century of Moroccan painting.",
+      "at": [
+        34.016,
+        -6.836
+      ]
+    },
+    "RMD": {
+      "name": "Rabat medina",
+      "icon": "🧺",
+      "blurb": "A calm medina of carpet and leather stalls.",
+      "at": [
+        34.025,
+        -6.836
+      ]
+    },
     "TNG": {
       "name": "Tangier medina & Kasbah",
       "icon": "🏘️",
@@ -72,6 +135,33 @@
       "at": [
         35.76,
         -5.938
+      ]
+    },
+    "GSC": {
+      "name": "Grand Socco and Café Hafa",
+      "icon": "☕",
+      "blurb": "Mint tea on terraces over the Strait, where writers drank.",
+      "at": [
+        35.786,
+        -5.813
+      ]
+    },
+    "AMR": {
+      "name": "American Legation",
+      "icon": "🏛️",
+      "blurb": "The first US public property abroad, now a museum.",
+      "at": [
+        35.784,
+        -5.813
+      ]
+    },
+    "PHO": {
+      "name": "Café Hafa",
+      "icon": "🍵",
+      "blurb": "Mint tea on cliff terraces looking at Spain.",
+      "at": [
+        35.789,
+        -5.818
       ]
     },
     "ASI": {
@@ -119,6 +209,24 @@
         -5.175
       ]
     },
+    "REM": {
+      "name": "Ras el Maa spring",
+      "icon": "💧",
+      "blurb": "A mountain spring where women wash clothes beside the blue town.",
+      "at": [
+        35.171,
+        -5.26
+      ]
+    },
+    "KCH": {
+      "name": "Chefchaouen Kasbah",
+      "icon": "🏰",
+      "blurb": "A red-walled kasbah and garden on Outa el-Hammam.",
+      "at": [
+        35.169,
+        -5.263
+      ]
+    },
     "FEZ": {
       "name": "Fes el-Bali medina",
       "icon": "🏘️",
@@ -153,6 +261,51 @@
       "at": [
         34.065,
         -4.976
+      ]
+    },
+    "MEL": {
+      "name": "Fes Mellah",
+      "icon": "🕍",
+      "blurb": "The old Jewish quarter with balconied houses and a synagogue.",
+      "at": [
+        34.055,
+        -4.988
+      ]
+    },
+    "AIN": {
+      "name": "Ain Nokbi potteries",
+      "icon": "🏺",
+      "blurb": "Workshops where the blue zellige tiles of Fes are made.",
+      "at": [
+        34.057,
+        -4.964
+      ]
+    },
+    "BJD": {
+      "name": "Bab Bou Jeloud",
+      "icon": "🚪",
+      "blurb": "The blue-tiled gate into the old medina.",
+      "at": [
+        34.062,
+        -4.984
+      ]
+    },
+    "JNN": {
+      "name": "Jnan Sbil gardens",
+      "icon": "🌳",
+      "blurb": "Shady royal gardens between the old and new towns.",
+      "at": [
+        34.06,
+        -4.99
+      ]
+    },
+    "ROY": {
+      "name": "Royal Palace gates",
+      "icon": "👑",
+      "blurb": "Seven golden doors of the palace.",
+      "at": [
+        34.054,
+        -4.991
       ]
     },
     "FMT": {
@@ -191,6 +344,24 @@
         -5.522
       ]
     },
+    "HSG": {
+      "name": "Heri es-Souani granaries",
+      "icon": "🏛️",
+      "blurb": "Vast vaulted granaries and stables of Moulay Ismail.",
+      "at": [
+        33.885,
+        -5.56
+      ]
+    },
+    "PLH": {
+      "name": "Place el-Hedim",
+      "icon": "🎪",
+      "blurb": "Storytellers and snail soup on the square.",
+      "at": [
+        33.894,
+        -5.565
+      ]
+    },
     "IFR": {
       "name": "Ifrane & the Azrou cedar forest",
       "icon": "🐒",
@@ -227,6 +398,24 @@
         -4.265
       ]
     },
+    "NOM": {
+      "name": "Nomad family visit, Erg Chebbi",
+      "icon": "⛺",
+      "blurb": "Tea in a nomad tent among the dunes.",
+      "at": [
+        31.15,
+        -3.98
+      ]
+    },
+    "DAY": {
+      "name": "Dayet Srij lake",
+      "icon": "🦩",
+      "blurb": "A seasonal lake of flamingos by the dunes.",
+      "at": [
+        31.12,
+        -4
+      ]
+    },
     "TOD": {
       "name": "Todra Gorge",
       "icon": "🧗",
@@ -254,6 +443,24 @@
         -5.532
       ]
     },
+    "KMG": {
+      "name": "Kelaat M'Gouna rose valley",
+      "icon": "🌹",
+      "blurb": "A valley of rose hedges and rosewater distillers.",
+      "at": [
+        31.24,
+        -6.13
+      ]
+    },
+    "MFG": {
+      "name": "Monkey Fingers, Dadès",
+      "icon": "🪨",
+      "blurb": "A scramble through strange rock folds.",
+      "at": [
+        31.5,
+        -5.98
+      ]
+    },
     "OUA": {
       "name": "Ouarzazate film studios",
       "icon": "🎬",
@@ -279,6 +486,24 @@
       "at": [
         31.29,
         -7.24
+      ]
+    },
+    "TAO": {
+      "name": "Taourirt Kasbah",
+      "icon": "🏰",
+      "blurb": "A sprawling mud-brick kasbah of the Glaoui lords.",
+      "at": [
+        30.92,
+        -6.91
+      ]
+    },
+    "OAS": {
+      "name": "Fint oasis",
+      "icon": "🌴",
+      "blurb": "A hidden palm oasis among black hills.",
+      "at": [
+        30.88,
+        -6.98
       ]
     },
     "RAK": {
@@ -335,6 +560,69 @@
         -7.989
       ]
     },
+    "JSE": {
+      "name": "Le Jardin Secret",
+      "icon": "🌿",
+      "blurb": "A restored Islamic garden hidden in the medina.",
+      "at": [
+        31.633,
+        -7.988
+      ]
+    },
+    "BYM": {
+      "name": "Ben Youssef Madrasa",
+      "icon": "🕌",
+      "blurb": "A Koranic school of carved cedar and stucco courtyards.",
+      "at": [
+        31.632,
+        -7.986
+      ]
+    },
+    "MLH": {
+      "name": "Marrakech Mellah",
+      "icon": "🕍",
+      "blurb": "The old Jewish quarter and its spice market.",
+      "at": [
+        31.62,
+        -7.985
+      ]
+    },
+    "MOC": {
+      "name": "Maison de la Photographie",
+      "icon": "📷",
+      "blurb": "Old photos of Morocco and a rooftop café.",
+      "at": [
+        31.633,
+        -7.986
+      ]
+    },
+    "HAM": {
+      "name": "Hammam scrub",
+      "icon": "🧖",
+      "blurb": "Steam and black soap in a medina bathhouse.",
+      "at": [
+        31.63,
+        -7.99
+      ]
+    },
+    "COO": {
+      "name": "Tagine cooking class",
+      "icon": "🍲",
+      "blurb": "Shop in the souk and cook lunch on a riad roof.",
+      "at": [
+        31.631,
+        -7.988
+      ]
+    },
+    "ELB": {
+      "name": "El Badi Palace",
+      "icon": "🏚️",
+      "blurb": "The ruined palace of the Saadians, full of storks.",
+      "at": [
+        31.618,
+        -7.986
+      ]
+    },
     "MAJ": {
       "name": "Jardin Majorelle & YSL Museum",
       "icon": "💙",
@@ -342,6 +630,24 @@
       "at": [
         31.641,
         -8.003
+      ]
+    },
+    "MEN": {
+      "name": "Menara gardens",
+      "icon": "🌴",
+      "blurb": "Olive groves and a pavilion by a pool.",
+      "at": [
+        31.614,
+        -8.022
+      ]
+    },
+    "CYB": {
+      "name": "Cyber Park",
+      "icon": "🌳",
+      "blurb": "An old royal garden on the edge of the medina.",
+      "at": [
+        31.629,
+        -8
       ]
     },
     "PAL": {
@@ -387,6 +693,33 @@
       "at": [
         31.3,
         -7.77
+      ]
+    },
+    "TBK": {
+      "name": "Toubkal summit",
+      "icon": "🏔️",
+      "blurb": "The highest peak in North Africa, 4,167 metres.",
+      "at": [
+        31.06,
+        -7.915
+      ]
+    },
+    "SET": {
+      "name": "Setti Fatma waterfalls",
+      "icon": "💦",
+      "blurb": "A climb to seven waterfalls in the Ourika.",
+      "at": [
+        31.22,
+        -7.68
+      ]
+    },
+    "ASN": {
+      "name": "Asni Saturday market",
+      "icon": "🫏",
+      "blurb": "Berber villages trade at the foot of the Atlas.",
+      "at": [
+        31.25,
+        -7.98
       ]
     },
     "ALH": {
@@ -470,6 +803,42 @@
         -9.798
       ]
     },
+    "GNA": {
+      "name": "Gnaoua festival",
+      "icon": "🥁",
+      "blurb": "Gnawa trance music and world music on the ramparts every June.",
+      "at": [
+        31.513,
+        -9.77
+      ]
+    },
+    "SKA": {
+      "name": "Skala de la Ville",
+      "icon": "🏰",
+      "blurb": "Cannons along the sea wall.",
+      "at": [
+        31.514,
+        -9.772
+      ]
+    },
+    "FPO": {
+      "name": "Fish grill at the port",
+      "icon": "🐟",
+      "blurb": "Pick fresh fish and have it grilled by the boats.",
+      "at": [
+        31.511,
+        -9.773
+      ]
+    },
+    "ARG": {
+      "name": "Argan cooperative",
+      "icon": "🌰",
+      "blurb": "Women pressing argan oil the old way.",
+      "at": [
+        31.45,
+        -9.6
+      ]
+    },
     "TAG": {
       "name": "Taghazout surf",
       "icon": "🏄",
@@ -477,6 +846,15 @@
       "at": [
         30.545,
         -9.708
+      ]
+    },
+    "IMS": {
+      "name": "Imsouane",
+      "icon": "🏄",
+      "blurb": "One of Africa's longest waves.",
+      "at": [
+        30.84,
+        -9.82
       ]
     },
     "AGD": {
@@ -497,6 +875,33 @@
         -9.5
       ]
     },
+    "SMN": {
+      "name": "Souss-Massa National Park",
+      "icon": "🦅",
+      "blurb": "Coastal dunes and estuaries, home to the rare bald ibis.",
+      "at": [
+        30.08,
+        -9.65
+      ]
+    },
+    "CRO": {
+      "name": "Crocoparc",
+      "icon": "🐊",
+      "blurb": "Nile crocodiles in a garden park.",
+      "at": [
+        30.39,
+        -9.43
+      ]
+    },
+    "AGS": {
+      "name": "Souk El Had",
+      "icon": "🧺",
+      "blurb": "Agadir's huge walled market.",
+      "at": [
+        30.41,
+        -9.58
+      ]
+    },
     "$AB": {
       "name": "Al Boraq high-speed train",
       "icon": "🚄",
@@ -506,6 +911,26 @@
       "name": "ONCF train (Casablanca–Fes–Marrakech)",
       "icon": "🚆",
       "blurb": "Morocco's national railway linking the major cities."
+    },
+    "$CTT": {
+      "name": "CTM over the Tizi n'Tichka",
+      "icon": "🚌",
+      "blurb": "Coaches over the High Atlas pass to Ouarzazate and the gorges."
+    },
+    "$SUE": {
+      "name": "Supratours to Essaouira",
+      "icon": "🚌",
+      "blurb": "Three hours west from Marrakech to the coast."
+    },
+    "$GTF": {
+      "name": "Grand taxi Fes–Chefchaouen",
+      "icon": "🚕",
+      "blurb": "Shared Mercedes taxis north into the Rif."
+    },
+    "$CNB": {
+      "name": "CTM night bus Fes–Merzouga",
+      "icon": "🚌",
+      "blurb": "An overnight bus over the Middle Atlas to the Sahara."
     }
   }
 }

@@ -182,6 +182,51 @@
         18.998
       ]
     },
+    "STS": {
+      "name": "St Stephen's Basilica",
+      "icon": "⛪",
+      "blurb": "Budapest's great domed basilica, with the Holy Right hand of St Stephen.",
+      "at": [
+        47.5008,
+        19.0539
+      ]
+    },
+    "HIR": {
+      "name": "Hospital in the Rock",
+      "icon": "🏥",
+      "blurb": "A secret hospital and nuclear bunker in the caves under Buda Castle.",
+      "at": [
+        47.5017,
+        19.0322
+      ]
+    },
+    "VAJ": {
+      "name": "Vajdahunyad Castle",
+      "icon": "🏰",
+      "blurb": "A fairytale castle in City Park that copies buildings from all over Hungary.",
+      "at": [
+        47.515,
+        19.082
+      ]
+    },
+    "AND": {
+      "name": "Andrássy Avenue",
+      "icon": "🌳",
+      "blurb": "A grand boulevard of villas from the Opera to Heroes' Square.",
+      "at": [
+        47.505,
+        19.062
+      ]
+    },
+    "HNM": {
+      "name": "Hungarian National Museum",
+      "icon": "🏛️",
+      "blurb": "The nation's history, from the Árpáds to 1989.",
+      "at": [
+        47.491,
+        19.062
+      ]
+    },
     "SZT": {
       "name": "Szentendre",
       "icon": "🎨",
@@ -225,6 +270,33 @@
       "at": [
         47.596,
         19.356
+      ]
+    },
+    "ZEB": {
+      "name": "Zebegény and the Szent Mihály lookout",
+      "icon": "🌄",
+      "blurb": "A hilltop chapel above the river where it bends south.",
+      "at": [
+        47.8,
+        18.91
+      ]
+    },
+    "RAM": {
+      "name": "Rám Gorge hike",
+      "icon": "🥾",
+      "blurb": "Ladders and streams up a gorge above Dömös.",
+      "at": [
+        47.75,
+        18.93
+      ]
+    },
+    "SKA": {
+      "name": "Skanzen open-air museum",
+      "icon": "🛖",
+      "blurb": "Village houses from every region of Hungary.",
+      "at": [
+        47.693,
+        19.045
       ]
     },
     "BAL": {
@@ -299,6 +371,60 @@
         17.89
       ]
     },
+    "SZL": {
+      "name": "Szigliget castle",
+      "icon": "🏰",
+      "blurb": "Castle ruins on a volcanic hill above the lake's north shore.",
+      "at": [
+        46.803,
+        17.43
+      ]
+    },
+    "SUM": {
+      "name": "Sümeg castle",
+      "icon": "🏰",
+      "blurb": "A hilltop castle with jousting shows.",
+      "at": [
+        46.98,
+        17.28
+      ]
+    },
+    "KBA": {
+      "name": "Kis-Balaton buffalo reserve",
+      "icon": "🐃",
+      "blurb": "Water buffalo and birds in the marshes west of the lake.",
+      "at": [
+        46.66,
+        17.24
+      ]
+    },
+    "HEG": {
+      "name": "Hegyestű basalt columns",
+      "icon": "🪨",
+      "blurb": "A quarried volcano with views over the lake.",
+      "at": [
+        46.93,
+        17.67
+      ]
+    },
+    "VES": {
+      "name": "Veszprém castle district",
+      "icon": "🏰",
+      "blurb": "The queens' town on a rocky ridge.",
+      "at": [
+        47.093,
+        17.907
+      ]
+    },
+    "HRD": {
+      "name": "Herend porcelain",
+      "icon": "🫖",
+      "blurb": "Hand-painted porcelain made since 1826.",
+      "at": [
+        47.134,
+        17.756
+      ]
+    },
     "PAN": {
       "name": "Pannonhalma Abbey",
       "icon": "⛪",
@@ -351,6 +477,33 @@
       "at": [
         46.87,
         16.32
+      ]
+    },
+    "KOS": {
+      "name": "Kőszeg",
+      "icon": "🏘️",
+      "blurb": "A tiny walled town on the Austrian border that held off the Ottomans in 1532.",
+      "at": [
+        47.389,
+        16.541
+      ]
+    },
+    "FET": {
+      "name": "Lake Fertő",
+      "icon": "🦆",
+      "blurb": "A reedy steppe lake on the Austrian border.",
+      "at": [
+        47.67,
+        16.73
+      ]
+    },
+    "JAK": {
+      "name": "Ják Abbey",
+      "icon": "⛪",
+      "blurb": "A Romanesque abbey church with a carved portal.",
+      "at": [
+        47.14,
+        16.58
       ]
     },
     "PEC": {
@@ -441,6 +594,42 @@
       "at": [
         46.418,
         20.33
+      ]
+    },
+    "OPU": {
+      "name": "Ópusztaszer's Feszty Panorama",
+      "icon": "🖼️",
+      "blurb": "A 120-metre round painting of the Magyars arriving in the Carpathian Basin.",
+      "at": [
+        46.487,
+        20.07
+      ]
+    },
+    "SZK": {
+      "name": "Szekszárd wine",
+      "icon": "🍷",
+      "blurb": "Red wines from the hills above the Danube plain.",
+      "at": [
+        46.35,
+        18.7
+      ]
+    },
+    "GEM": {
+      "name": "Gemenc forest railway",
+      "icon": "🚂",
+      "blurb": "A narrow-gauge train through Danube floodplain forest.",
+      "at": [
+        46.25,
+        18.8
+      ]
+    },
+    "SVC": {
+      "name": "Szeged Votive Church",
+      "icon": "⛪",
+      "blurb": "Twin towers built after the great flood of 1879.",
+      "at": [
+        46.247,
+        20.148
       ]
     },
     "EGR": {
@@ -542,6 +731,42 @@
         20.48
       ]
     },
+    "SPA": {
+      "name": "Sárospatak castle",
+      "icon": "🏰",
+      "blurb": "A Renaissance castle of the Rákóczi princes beside the Bodrog river.",
+      "at": [
+        48.319,
+        21.573
+      ]
+    },
+    "SZA": {
+      "name": "Szalajka Valley",
+      "icon": "🌲",
+      "blurb": "Trout streams and Lipizzaner horses at Szilvásvárad.",
+      "at": [
+        48.08,
+        20.4
+      ]
+    },
+    "FUZ": {
+      "name": "Füzér castle",
+      "icon": "🏰",
+      "blurb": "A castle on a volcanic crag in the Zemplén hills.",
+      "at": [
+        48.54,
+        21.46
+      ]
+    },
+    "GYU": {
+      "name": "Gyula castle and baths",
+      "icon": "♨️",
+      "blurb": "A brick castle beside a thermal spa near Romania.",
+      "at": [
+        46.65,
+        21.28
+      ]
+    },
     "GOU": {
       "name": "Goulash",
       "icon": "🍲",
@@ -569,10 +794,23 @@
         19.052
       ]
     },
-    "$MAV": {
-      "name": "MÁV train",
-      "icon": "🚆",
-      "blurb": "Trains."
+    "PLK": {
+      "name": "Pálinka",
+      "icon": "🥃",
+      "blurb": "Fruit brandy, usually apricot or plum.",
+      "at": [
+        47.497,
+        19.06
+      ]
+    },
+    "HAL": {
+      "name": "Fisherman's soup",
+      "icon": "🍲",
+      "blurb": "Spicy paprika fish soup from the rivers.",
+      "at": [
+        46.253,
+        20.15
+      ]
     },
     "$FER": {
       "name": "Balaton ferry",
@@ -588,6 +826,31 @@
       "name": "Danube hydrofoil",
       "icon": "🛥️",
       "blurb": "River boats."
+    },
+    "$MGY": {
+      "name": "MÁV to Győr and Sopron",
+      "icon": "🚆",
+      "blurb": "The main line west towards Vienna, through Győr to Sopron."
+    },
+    "$MBA": {
+      "name": "MÁV to Lake Balaton",
+      "icon": "🚆",
+      "blurb": "Summer trains to the lake's south shore at Siófok."
+    },
+    "$MPE": {
+      "name": "MÁV to Pécs",
+      "icon": "🚆",
+      "blurb": "Intercity trains south to Pécs and the Great Plain."
+    },
+    "$MED": {
+      "name": "MÁV to Eger and Debrecen",
+      "icon": "🚆",
+      "blurb": "Trains east to Eger, Miskolc and Debrecen."
+    },
+    "$HEV": {
+      "name": "HÉV suburban train",
+      "icon": "🚈",
+      "blurb": "Budapest's suburban railway north along the Danube to Szentendre."
     }
   }
 }

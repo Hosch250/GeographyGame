@@ -61,8 +61,19 @@
   "MOU": { "icon": "⛰️", "blurb": "Mountains to the sea.", "at": [54.1800, -5.9200] },
   "PUB": { "icon": "🍺", "blurb": "A pint.", "at": [53.2740, -9.0510] },
   "HUR": { "icon": "🏑", "blurb": "The fastest field game.", "at": [52.6600, -8.6300] },
-  "$IRL": { "icon": "🚆", "blurb": "Trains." },
   "$CAR": { "icon": "🚗", "blurb": "Drive on the left." },
   "$FER": { "icon": "⛴️", "blurb": "Ferries to islands." },
-  "$BUS": { "icon": "🚌", "blurb": "Buses." }
+  "$BUS": { "icon": "🚌", "blurb": "Buses." },
+  "LMD": { "icon": "🏛️", "blurb": "The city's 20th century told in a Georgian townhouse.", "at": [53.3390, -6.2580] },
+  "INS": { "icon": "🐎", "blurb": "Thoroughbreds and a Japanese garden in Kildare.", "at": [53.1530, -6.9000] },
+  "SPK": { "icon": "🏰", "blurb": "An island fortress and prison in Cork Harbour.", "at": [51.8350, -8.2850] },
+  "MUC": { "icon": "🏡", "blurb": "A Victorian mansion and gardens on the lakes of Killarney.", "at": [52.0190, -9.5010] },
+  "FOT": { "icon": "🦒", "blurb": "Giraffes and cheetahs roaming an island park near Cork.", "at": [51.8900, -8.3100] },
+  "DGO": { "icon": "🦪", "blurb": "A tower house on the shore and oysters in Kinvara.", "at": [53.1420, -8.9260] },
+  "ASF": { "icon": "🏰", "blurb": "A lakeside castle hotel in the village of The Quiet Man.", "at": [53.5370, -9.2830] },
+  "CRG": { "icon": "⛓️", "blurb": "A Victorian prison that held suffragettes and paramilitaries.", "at": [54.6090, -5.9400] },
+  "$IRC": { "icon": "🚆", "blurb": "Intercity trains from Heuston to Cork.", "at": null },
+  "$IRG": { "icon": "🚆", "blurb": "Trains across the midlands to Galway.", "at": null },
+  "$ENT": { "icon": "🚆", "blurb": "The cross-border train from Connolly to Belfast.", "at": null },
+  "$KTC": { "icon": "🚌", "blurb": "Day coaches from Killarney around the Ring of Kerry and Dingle.", "at": null }
 }

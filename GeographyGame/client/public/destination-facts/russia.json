@@ -47,6 +47,15 @@
         37.628
       ]
     },
+    "LEN": {
+      "name": "Lenin's Mausoleum",
+      "icon": "🪦",
+      "blurb": "Lenin's embalmed body in a granite tomb, open only in the morning.",
+      "at": [
+        55.7537,
+        37.6198
+      ]
+    },
     "BOL": {
       "name": "Bolshoi Theatre",
       "icon": "🩰",
@@ -63,6 +72,15 @@
       "at": [
         55.764,
         37.625
+      ]
+    },
+    "ELI": {
+      "name": "Eliseevsky food hall",
+      "icon": "🍾",
+      "blurb": "A grocery in a gilded merchant's palace on Tverskaya.",
+      "at": [
+        55.764,
+        37.605
       ]
     },
     "MET": {
@@ -90,6 +108,15 @@
       "at": [
         55.75,
         37.592
+      ]
+    },
+    "TSY": {
+      "name": "Tsaritsyno",
+      "icon": "🏰",
+      "blurb": "Catherine the Great's unfinished red-brick palace in a park.",
+      "at": [
+        55.615,
+        37.682
       ]
     },
     "TRE": {
@@ -245,6 +272,24 @@
         30.343
       ]
     },
+    "KZC": {
+      "name": "Kazan Cathedral",
+      "icon": "⛪",
+      "blurb": "A curved colonnade on Nevsky Prospekt, modelled on St Peter's in Rome.",
+      "at": [
+        59.9343,
+        30.3248
+      ]
+    },
+    "YUS": {
+      "name": "Yusupov Palace",
+      "icon": "🏛️",
+      "blurb": "A princely palace with a jewel-box theatre, where Rasputin was killed.",
+      "at": [
+        59.9294,
+        30.2994
+      ]
+    },
     "PET": {
       "name": "Peterhof",
       "icon": "⛲",
@@ -344,6 +389,15 @@
         40.926
       ]
     },
+    "PER": {
+      "name": "Pereslavl-Zalessky",
+      "icon": "⛪",
+      "blurb": "A lakeside town of monasteries where Peter the Great built his first fleet.",
+      "at": [
+        56.737,
+        38.854
+      ]
+    },
     "VEL": {
       "name": "Veliky Novgorod",
       "icon": "🏰",
@@ -387,6 +441,15 @@
       "at": [
         61.785,
         34.35
+      ]
+    },
+    "RUS": {
+      "name": "Ruskeala marble canyon",
+      "icon": "🏞️",
+      "blurb": "A flooded marble quarry of turquoise water and grottoes.",
+      "at": [
+        61.945,
+        30.58
       ]
     },
     "SOL": {
@@ -551,6 +614,15 @@
         107.3
       ]
     },
+    "LIS": {
+      "name": "Listvyanka",
+      "icon": "🐟",
+      "blurb": "A lakeside village of smoked omul fish, where the Angara leaves Baikal.",
+      "at": [
+        51.854,
+        104.87
+      ]
+    },
     "KAM": {
       "name": "Kamchatka volcanoes",
       "icon": "🌋",
@@ -578,11 +650,6 @@
         129.6755
       ]
     },
-    "$SAP": {
-      "name": "Sapsan train",
-      "icon": "🚄",
-      "blurb": "High-speed train."
-    },
     "$TSR": {
       "name": "Trans-Siberian sleeper",
       "icon": "🚂",
@@ -601,7 +668,52 @@
     "$MET": {
       "name": "Moscow Metro",
       "icon": "🚇",
-      "blurb": "Metro."
+      "blurb": "Marble stations under every corner of Moscow."
+    },
+    "$SAP": {
+      "name": "Sapsan train",
+      "icon": "🚄",
+      "blurb": "Four hours between Moscow and St Petersburg."
+    },
+    "$AEX": {
+      "name": "Aeroexpress",
+      "icon": "🚆",
+      "blurb": "Fast trains from the airport into the centre."
+    },
+    "$LGR": {
+      "name": "Lastochka to the Golden Ring",
+      "icon": "🚆",
+      "blurb": "Fast trains out to Sergiev Posad, Vladimir and Yaroslavl."
+    },
+    "$ELK": {
+      "name": "Elektrichka around St Petersburg",
+      "icon": "🚆",
+      "blurb": "Suburban trains out to the tsars' palaces."
+    },
+    "$MTR": {
+      "name": "Meteor hydrofoil",
+      "icon": "🚤",
+      "blurb": "Hydrofoils from the Hermitage across the Gulf of Finland."
+    },
+    "$TNP": {
+      "name": "Train to Novgorod and Pskov",
+      "icon": "🚆",
+      "blurb": "South to Russia's oldest towns."
+    },
+    "$TKA": {
+      "name": "Lastochka to Karelia",
+      "icon": "🚆",
+      "blurb": "North to the lakes and the marble canyon."
+    },
+    "$ARK": {
+      "name": "Arktika train",
+      "icon": "🚆",
+      "blurb": "North through Karelia past the Arctic Circle to Murmansk."
+    },
+    "$BSO": {
+      "name": "Boat to Solovetsky",
+      "icon": "⛴️",
+      "blurb": "Across the White Sea from Kem to the monastery islands."
     }
   }
 }

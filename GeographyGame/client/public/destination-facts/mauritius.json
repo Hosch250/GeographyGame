@@ -110,6 +110,15 @@
         57.53
       ]
     },
+    "MRP": {
+      "name": "Marie Reine de la Paix",
+      "icon": "⛪",
+      "blurb": "A hillside shrine with a view over Port Louis.",
+      "at": [
+        -20.17,
+        57.495
+      ]
+    },
     "GRB": {
       "name": "Grand Baie",
       "icon": "⛵",
@@ -218,6 +227,24 @@
         57.58
       ]
     },
+    "TRI": {
+      "name": "Triolet Shivala",
+      "icon": "🛕",
+      "blurb": "The island's largest Hindu temple.",
+      "at": [
+        -20.058,
+        57.547
+      ]
+    },
+    "BBB": {
+      "name": "Bain Boeuf beach",
+      "icon": "🏖️",
+      "blurb": "A small beach facing Coin de Mire.",
+      "at": [
+        -19.99,
+        57.6
+      ]
+    },
     "BEL": {
       "name": "Belle Mare",
       "icon": "🏖️",
@@ -306,6 +333,24 @@
       "at": [
         -20.43,
         57.72
+      ]
+    },
+    "IPH": {
+      "name": "Île aux Phares",
+      "icon": "🗼",
+      "blurb": "A lighthouse islet off Mahébourg.",
+      "at": [
+        -20.39,
+        57.76
+      ]
+    },
+    "VGP": {
+      "name": "Vieux Grand Port ruins",
+      "icon": "🏚️",
+      "blurb": "The ruins where the Dutch first settled the island.",
+      "at": [
+        -20.387,
+        57.718
       ]
     },
     "LMO": {
@@ -443,6 +488,24 @@
         57.404
       ]
     },
+    "TEL": {
+      "name": "Telfair garden, Souillac",
+      "icon": "🌳",
+      "blurb": "A garden of banyans on the wild south coast.",
+      "at": [
+        -20.518,
+        57.515
+      ]
+    },
+    "FRE": {
+      "name": "Frédérica reserve by quad",
+      "icon": "🦌",
+      "blurb": "Quad bikes through a deer reserve of forest and waterfalls.",
+      "at": [
+        -20.45,
+        57.4
+      ]
+    },
     "BRG": {
       "name": "Black River Gorges",
       "icon": "🌳",
@@ -524,15 +587,32 @@
         57.575
       ]
     },
-    "$BUS": {
-      "name": "Island bus",
-      "icon": "🚌",
-      "blurb": "Buses around the island."
+    "CMK": {
+      "name": "Curepipe market",
+      "icon": "🧺",
+      "blurb": "A covered market in the cool, rainy hill town.",
+      "at": [
+        -20.317,
+        57.526
+      ]
     },
-    "$TAX": {
-      "name": "Taxi with driver",
-      "icon": "🚕",
-      "blurb": "A taxi with a driver for the day."
+    "EBO": {
+      "name": "Ebony Forest",
+      "icon": "🌲",
+      "blurb": "A forest being replanted with native ebony, with a lookout.",
+      "at": [
+        -20.43,
+        57.38
+      ]
+    },
+    "ROD": {
+      "name": "Rodrigues Island",
+      "icon": "🏝️",
+      "blurb": "A remote, quiet island of lagoons and giant tortoises.",
+      "at": [
+        -19.72,
+        63.42
+      ]
     },
     "$MET": {
       "name": "Metro Express",
@@ -543,6 +623,26 @@
       "name": "Speedboat",
       "icon": "🚤",
       "blurb": "Speedboats to the islands."
+    },
+    "$BGB": {
+      "name": "Bus to Grand Baie",
+      "icon": "🚌",
+      "blurb": "Buses up the coast to Grand Baie."
+    },
+    "$FRO": {
+      "name": "Flight to Rodrigues",
+      "icon": "✈️",
+      "blurb": "An hour and a half east to Rodrigues."
+    },
+    "$EPM": {
+      "name": "Express bus Port Louis–Curepipe–Mahébourg",
+      "icon": "🚌",
+      "blurb": "Across the island through the plateau towns to the south-east coast."
+    },
+    "$ATS": {
+      "name": "Airport taxi to the southwest",
+      "icon": "🚕",
+      "blurb": "From the airport round the south coast to Le Morne and Flic en Flac."
     }
   }
 }

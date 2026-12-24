@@ -101,6 +101,33 @@
         36.788
       ]
     },
+    "KRF": {
+      "name": "Karura Forest",
+      "icon": "🌳",
+      "blurb": "A city forest of waterfalls, caves and bike trails.",
+      "at": [
+        -1.235,
+        36.835
+      ]
+    },
+    "RMU": {
+      "name": "Nairobi Railway Museum",
+      "icon": "🚂",
+      "blurb": "Old engines of the Lunatic Express that built the city.",
+      "at": [
+        -1.29,
+        36.817
+      ]
+    },
+    "NGH": {
+      "name": "Ngong Hills",
+      "icon": "⛰️",
+      "blurb": "A ridge walk above the Rift Valley, beloved of Karen Blixen.",
+      "at": [
+        -1.4,
+        36.64
+      ]
+    },
     "MMR": {
       "name": "Masai Mara game drive",
       "icon": "🦁",
@@ -162,6 +189,24 @@
       "at": [
         -1.45,
         35
+      ]
+    },
+    "NAB": {
+      "name": "Naboisho conservancy",
+      "icon": "🦁",
+      "blurb": "Maasai-owned land bordering the Mara, with walking safaris.",
+      "at": [
+        -1.37,
+        35.42
+      ]
+    },
+    "OMC": {
+      "name": "Olare Motorogi conservancy",
+      "icon": "🦁",
+      "blurb": "Lion prides and few vehicles.",
+      "at": [
+        -1.35,
+        35.3
       ]
     },
     "NAI": {
@@ -227,6 +272,24 @@
         36.08
       ]
     },
+    "ELM": {
+      "name": "Lake Elmenteita",
+      "icon": "🦩",
+      "blurb": "A soda lake of flamingos below the Sleeping Warrior hill.",
+      "at": [
+        -0.43,
+        36.24
+      ]
+    },
+    "MEN": {
+      "name": "Menengai crater",
+      "icon": "🌋",
+      "blurb": "One of the largest volcanic calderas in Africa.",
+      "at": [
+        -0.2,
+        36.07
+      ]
+    },
     "KEN": {
       "name": "Mount Kenya",
       "icon": "🏔️",
@@ -290,6 +353,24 @@
         35.286
       ]
     },
+    "THO": {
+      "name": "Thomson's Falls",
+      "icon": "💦",
+      "blurb": "A 74-metre waterfall at Nyahururu.",
+      "at": [
+        0.045,
+        36.37
+      ]
+    },
+    "LCS": {
+      "name": "Laikipia camel safari",
+      "icon": "🐪",
+      "blurb": "Walking with camels across the northern plains.",
+      "at": [
+        0.3,
+        36.9
+      ]
+    },
     "AMB": {
       "name": "Amboseli under Kilimanjaro",
       "icon": "🐘",
@@ -333,6 +414,33 @@
       "at": [
         -2.6,
         37.85
+      ]
+    },
+    "TTH": {
+      "name": "Taita Hills sanctuary",
+      "icon": "🦒",
+      "blurb": "A private reserve beside Tsavo, with a lodge on stilts.",
+      "at": [
+        -3.5,
+        38.32
+      ]
+    },
+    "LCH": {
+      "name": "Lake Chala",
+      "icon": "🏞️",
+      "blurb": "A crater lake on Kilimanjaro's slopes.",
+      "at": [
+        -3.32,
+        37.7
+      ]
+    },
+    "SHT": {
+      "name": "Shetani lava flow",
+      "icon": "🌋",
+      "blurb": "A black lava field from a 200-year-old eruption.",
+      "at": [
+        -2.93,
+        38
       ]
     },
     "MBA": {
@@ -443,6 +551,96 @@
         40.915
       ]
     },
+    "HAP": {
+      "name": "Haller Park",
+      "icon": "🐢",
+      "blurb": "An old cement quarry turned into a wildlife park.",
+      "at": [
+        -4.02,
+        39.73
+      ]
+    },
+    "KIL": {
+      "name": "Kilifi creek",
+      "icon": "⛵",
+      "blurb": "A wide creek of boats and baobabs on the coast road.",
+      "at": [
+        -3.63,
+        39.85
+      ]
+    },
+    "MID": {
+      "name": "Mida Creek boardwalk",
+      "icon": "🌿",
+      "blurb": "A mangrove boardwalk with wading birds near Watamu.",
+      "at": [
+        -3.34,
+        39.96
+      ]
+    },
+    "TIW": {
+      "name": "Tiwi beach",
+      "icon": "🏖️",
+      "blurb": "A quiet reef beach north of Diani.",
+      "at": [
+        -4.24,
+        39.6
+      ]
+    },
+    "COB": {
+      "name": "Colobus conservation, Diani",
+      "icon": "🐒",
+      "blurb": "Rope bridges that save monkeys from the road.",
+      "at": [
+        -4.3,
+        39.58
+      ]
+    },
+    "BAM": {
+      "name": "Bamburi beach",
+      "icon": "🏖️",
+      "blurb": "Mombasa's north-coast beach.",
+      "at": [
+        -3.99,
+        39.72
+      ]
+    },
+    "DON": {
+      "name": "Lamu donkey sanctuary",
+      "icon": "🫏",
+      "blurb": "The island's working donkeys, cared for.",
+      "at": [
+        -2.27,
+        40.9
+      ]
+    },
+    "TAK": {
+      "name": "Takwa ruins, Manda Island",
+      "icon": "🏚️",
+      "blurb": "A Swahili town abandoned in the forest.",
+      "at": [
+        -2.28,
+        40.92
+      ]
+    },
+    "ARA": {
+      "name": "Arabuko Sokoke forest",
+      "icon": "🦋",
+      "blurb": "Coastal forest of rare birds and elephant shrews.",
+      "at": [
+        -3.33,
+        39.85
+      ]
+    },
+    "MMP": {
+      "name": "Malindi marine park",
+      "icon": "🐠",
+      "blurb": "A glass-bottom boat over the coral gardens.",
+      "at": [
+        -3.25,
+        40.13
+      ]
+    },
     "KAK": {
       "name": "Kakamega Forest",
       "icon": "🐒",
@@ -479,6 +677,33 @@
         37.99
       ]
     },
+    "SAI": {
+      "name": "Saiwa Swamp sitatungas",
+      "icon": "🦌",
+      "blurb": "Kenya's smallest park, for the shy swamp antelope.",
+      "at": [
+        1.1,
+        35.12
+      ]
+    },
+    "RUS": {
+      "name": "Rusinga Island",
+      "icon": "🐟",
+      "blurb": "Fishing villages and fossil beds on Lake Victoria.",
+      "at": [
+        -0.4,
+        34.15
+      ]
+    },
+    "ELG": {
+      "name": "Mount Elgon caves",
+      "icon": "🐘",
+      "blurb": "Caves where elephants mine salt at night.",
+      "at": [
+        1.13,
+        34.55
+      ]
+    },
     "NYA": {
       "name": "Nyama choma",
       "icon": "🍖",
@@ -502,20 +727,30 @@
       "icon": "🚄",
       "blurb": "Train to Mombasa."
     },
-    "$FLT": {
-      "name": "Bush flight",
-      "icon": "🛩️",
-      "blurb": "Bush planes."
-    },
-    "$MAT": {
-      "name": "Matatu",
-      "icon": "🚐",
-      "blurb": "Minibuses."
-    },
     "$JEE": {
       "name": "Safari jeep",
       "icon": "🚙",
       "blurb": "Safari vehicles."
+    },
+    "$SLM": {
+      "name": "Safarilink to the Mara",
+      "icon": "🛩️",
+      "blurb": "A light plane from Wilson Airport to the Mara airstrips."
+    },
+    "$BFN": {
+      "name": "Bush flight north",
+      "icon": "🛩️",
+      "blurb": "North to Samburu and on to Lake Turkana."
+    },
+    "$FLA": {
+      "name": "Flight to Lamu",
+      "icon": "✈️",
+      "blurb": "To Manda island, a boat ride from Lamu town."
+    },
+    "$MCR": {
+      "name": "Matatu along the coast road",
+      "icon": "🚐",
+      "blurb": "Minibuses north from Mombasa to Watamu and Malindi."
     }
   }
 }

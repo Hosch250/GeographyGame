@@ -83,6 +83,15 @@
         117.239
       ]
     },
+    "LAM": {
+      "name": "Lama Temple",
+      "icon": "🛕",
+      "blurb": "Beijing's great Tibetan Buddhist temple, with a giant sandalwood Buddha.",
+      "at": [
+        39.947,
+        116.417
+      ]
+    },
     "PIN": {
       "name": "Pingyao",
       "icon": "🏘️",
@@ -218,6 +227,15 @@
         111
       ]
     },
+    "BWG": {
+      "name": "Big Wild Goose Pagoda",
+      "icon": "🛕",
+      "blurb": "A Tang pagoda built for sutras Xuanzang brought from India.",
+      "at": [
+        34.219,
+        108.964
+      ]
+    },
     "PVG": {
       "name": "Shanghai Pudong Airport",
       "icon": "✈️",
@@ -326,6 +344,15 @@
         118.7969
       ]
     },
+    "ZJJ": {
+      "name": "Zhujiajiao water town",
+      "icon": "🛶",
+      "blurb": "Stone bridges and canals an hour from Shanghai.",
+      "at": [
+        31.11,
+        121.05
+      ]
+    },
     "HKG": {
       "name": "Hong Kong",
       "icon": "🌃",
@@ -414,6 +441,15 @@
       "at": [
         18.2528,
         109.5119
+      ]
+    },
+    "KAI": {
+      "name": "Kaiping diaolou",
+      "icon": "🏯",
+      "blurb": "Fortified tower houses built by returning emigrants.",
+      "at": [
+        22.29,
+        112.56
       ]
     },
     "CTU": {
@@ -542,6 +578,33 @@
         102.75
       ]
     },
+    "DAZ": {
+      "name": "Dazu rock carvings",
+      "icon": "🗿",
+      "blurb": "Thousands of Buddhist carvings in the hills near Chongqing.",
+      "at": [
+        29.7,
+        105.71
+      ]
+    },
+    "DAN": {
+      "name": "Danba Tibetan villages",
+      "icon": "🏘️",
+      "blurb": "Stone villages and watchtowers in a western Sichuan valley.",
+      "at": [
+        30.88,
+        101.89
+      ]
+    },
+    "JLS": {
+      "name": "Jinli Street",
+      "icon": "🏮",
+      "blurb": "A lantern-lit lane of snacks and teahouses in Chengdu.",
+      "at": [
+        30.646,
+        104.049
+      ]
+    },
     "LHA": {
       "name": "Lhasa's Potala Palace",
       "icon": "🏯",
@@ -578,20 +641,14 @@
         100.13
       ]
     },
-    "$CRH": {
-      "name": "High-speed rail",
-      "icon": "🚄",
-      "blurb": "The world's largest high-speed rail network."
-    },
-    "$SLP": {
-      "name": "Sleeper train",
-      "icon": "🛏️",
-      "blurb": "Overnight sleeper trains between distant cities."
-    },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Domestic flights cover China's huge distances."
+    "KNS": {
+      "name": "Kanas Lake",
+      "icon": "🏞️",
+      "blurb": "A glacial lake in the Altai, said to hide a monster.",
+      "at": [
+        48.82,
+        87.03
+      ]
     },
     "$MGL": {
       "name": "Shanghai maglev",
@@ -602,6 +659,46 @@
       "name": "Qinghai–Tibet railway",
       "icon": "🚂",
       "blurb": "The world's highest railway, crossing 5,000-meter passes to Lhasa."
+    },
+    "$HBS": {
+      "name": "HSR Beijing–Shanghai",
+      "icon": "🚄",
+      "blurb": "Four and a half hours at 350 km/h between the two cities."
+    },
+    "$HBX": {
+      "name": "HSR Beijing–Xi'an–Chengdu",
+      "icon": "🚄",
+      "blurb": "High-speed trains south-west through Xi'an and over the Qinling to Chengdu."
+    },
+    "$HBG": {
+      "name": "HSR Beijing–Guangzhou–Hong Kong",
+      "icon": "🚄",
+      "blurb": "The world's longest high-speed line, down to Guangzhou and Hong Kong."
+    },
+    "$SHX": {
+      "name": "Sleeper along the Hexi Corridor",
+      "icon": "🚆",
+      "blurb": "Overnight trains west along the Silk Road to Dunhuang."
+    },
+    "$SPY": {
+      "name": "Sleeper to Pingyao",
+      "icon": "🚆",
+      "blurb": "An overnight train to the walled town of Pingyao."
+    },
+    "$FCL": {
+      "name": "Flight Chengdu–Lhasa",
+      "icon": "✈️",
+      "blurb": "Over the eastern Himalaya to the roof of the world."
+    },
+    "$FSY": {
+      "name": "Flight to Sanya",
+      "icon": "✈️",
+      "blurb": "South to the beaches of Hainan island."
+    },
+    "$YHS": {
+      "name": "Yunnan HSR Kunming–Dali–Lijiang",
+      "icon": "🚄",
+      "blurb": "Fast trains from Kunming to the old towns of Dali and Lijiang."
     }
   }
 }

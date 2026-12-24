@@ -110,6 +110,24 @@
         106.912
       ]
     },
+    "DMU": {
+      "name": "Central Museum of Mongolian Dinosaurs",
+      "icon": "🦖",
+      "blurb": "A Tarbosaurus skeleton returned to Mongolia after being smuggled out.",
+      "at": [
+        47.92,
+        106.918
+      ]
+    },
+    "ZFA": {
+      "name": "Zanabazar Fine Arts Museum",
+      "icon": "🖼️",
+      "blurb": "Buddhist bronzes by the 17th-century monk-artist Zanabazar.",
+      "at": [
+        47.918,
+        106.912
+      ]
+    },
     "CHG": {
       "name": "Chinggis Khaan statue",
       "icon": "🗿",
@@ -245,6 +263,33 @@
         99.85
       ]
     },
+    "KKH": {
+      "name": "Khögnö Khan mountain",
+      "icon": "⛰️",
+      "blurb": "A granite massif with a monastery ruin beside the dunes.",
+      "at": [
+        47.42,
+        103.68
+      ]
+    },
+    "OGI": {
+      "name": "Ögii Lake",
+      "icon": "🦢",
+      "blurb": "A bird-rich steppe lake with ger camps on its shore.",
+      "at": [
+        47.77,
+        102.76
+      ]
+    },
+    "KHB": {
+      "name": "Kharbukh Balgas ruins",
+      "icon": "🧱",
+      "blurb": "The walls of a 16th-century Khalkha town on the steppe.",
+      "at": [
+        47.88,
+        103.89
+      ]
+    },
     "DAL": {
       "name": "Dalanzadgad",
       "icon": "🏘️",
@@ -335,6 +380,15 @@
         102.4
       ]
     },
+    "IKH": {
+      "name": "Ikh Nart reserve",
+      "icon": "🐐",
+      "blurb": "Rocky outcrops where argali sheep and ibex live.",
+      "at": [
+        45.75,
+        108.65
+      ]
+    },
     "KHS": {
       "name": "Khövsgöl Lake",
       "icon": "🏞️",
@@ -378,6 +432,15 @@
       "at": [
         50.3,
         92.7
+      ]
+    },
+    "DKV": {
+      "name": "Darkhad Valley",
+      "icon": "🦌",
+      "blurb": "A remote valley of lakes and larch, home to shamans and reindeer herders.",
+      "at": [
+        51.3,
+        99.5
       ]
     },
     "BAA": {
@@ -441,6 +504,15 @@
       "at": [
         48.8,
         89.5
+      ]
+    },
+    "TSB": {
+      "name": "Tsambagarav mountain",
+      "icon": "🏔️",
+      "blurb": "A glaciered peak in the Altai with Kazakh and Uriankhai herders.",
+      "at": [
+        48.65,
+        90.87
       ]
     },
     "KHE": {
@@ -533,10 +605,14 @@
         107.3
       ]
     },
-    "$RUS": {
-      "name": "Russian van (furgon)",
-      "icon": "🚐",
-      "blurb": "UAZ vans."
+    "FEL": {
+      "name": "Felt-making with a herding family",
+      "icon": "🧶",
+      "blurb": "Beating and rolling sheep's wool into felt for a ger.",
+      "at": [
+        47.4,
+        104.5
+      ]
     },
     "$TRN": {
       "name": "Trans-Mongolian train",
@@ -552,6 +628,26 @@
       "name": "Horseback transfer",
       "icon": "🐎",
       "blurb": "Horses."
+    },
+    "$JOR": {
+      "name": "Jeep across the Orkhon",
+      "icon": "🚙",
+      "blurb": "Dirt tracks from Kharkhorin over the hills to the Tsenkher hot springs."
+    },
+    "$FKH": {
+      "name": "Furgon to Khövsgöl",
+      "icon": "🚐",
+      "blurb": "A long day north past Bulgan to the lake."
+    },
+    "$FKK": {
+      "name": "Furgon to Kharkhorin",
+      "icon": "🚐",
+      "blurb": "West across the steppe to the old capital and Arkhangai."
+    },
+    "$FGO": {
+      "name": "Furgon to the Gobi",
+      "icon": "🚐",
+      "blurb": "South through the middle Gobi to Dalanzadgad."
     }
   }
 }

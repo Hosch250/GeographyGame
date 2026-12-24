@@ -556,25 +556,40 @@
       "icon": "🚄",
       "blurb": "Spanish-built trains between the cities."
     },
-    "$SLP": {
-      "name": "Sleeper train",
-      "icon": "🛏️",
-      "blurb": "Sleeper trains across the steppe."
-    },
     "$MAR": {
       "name": "Marshrutka",
       "icon": "🚐",
       "blurb": "Shared minibuses."
     },
-    "$DOM": {
-      "name": "Domestic flight",
-      "icon": "🛫",
-      "blurb": "Domestic flights over the vast country."
-    },
     "$OFF": {
       "name": "Off-road jeep",
       "icon": "🚙",
       "blurb": "Off-road jeeps for the desert."
+    },
+    "$SAB": {
+      "name": "Sleeper Almaty–Balkhash–Astana",
+      "icon": "🚆",
+      "blurb": "Overnight north across the steppe past Lake Balkhash."
+    },
+    "$SAT": {
+      "name": "Sleeper Almaty–Taraz–Aral",
+      "icon": "🚆",
+      "blurb": "West along the old Turkestan line to the Aral Sea."
+    },
+    "$FAK": {
+      "name": "Flight to Aktau",
+      "icon": "✈️",
+      "blurb": "Across the country to the Caspian."
+    },
+    "$FAL": {
+      "name": "Flight to the Altai",
+      "icon": "✈️",
+      "blurb": "East to the mountains on the Russian border."
+    },
+    "$TBU": {
+      "name": "Train to Burabay",
+      "icon": "🚆",
+      "blurb": "North from Astana to the pine forests and lakes at Shchuchinsk."
     }
   }
 }

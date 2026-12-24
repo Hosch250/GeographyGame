@@ -38,6 +38,42 @@
         -3.7075
       ]
     },
+    "SGI": {
+      "name": "Chocolatería San Ginés",
+      "icon": "🍫",
+      "blurb": "Churros and thick hot chocolate, served day and night since 1894.",
+      "at": [
+        40.4168,
+        -3.707
+      ]
+    },
+    "GVI": {
+      "name": "Gran Vía",
+      "icon": "🏙️",
+      "blurb": "Madrid's grand avenue of theatres and rooftops.",
+      "at": [
+        40.42,
+        -3.705
+      ]
+    },
+    "CAV": {
+      "name": "Cava Baja tapas",
+      "icon": "🍤",
+      "blurb": "A street of tapas bars in La Latina.",
+      "at": [
+        40.411,
+        -3.709
+      ]
+    },
+    "MLS": {
+      "name": "Malasaña bars",
+      "icon": "🍸",
+      "blurb": "Vintage shops and late bars in the old barrio.",
+      "at": [
+        40.426,
+        -3.704
+      ]
+    },
     "RPL": {
       "name": "Royal Palace",
       "icon": "🏰",
@@ -54,6 +90,15 @@
       "at": [
         40.424,
         -3.7178
+      ]
+    },
+    "ALM": {
+      "name": "Almudena Cathedral",
+      "icon": "⛪",
+      "blurb": "Madrid's cathedral, facing the Royal Palace.",
+      "at": [
+        40.416,
+        -3.714
       ]
     },
     "PRA": {
@@ -92,6 +137,24 @@
         -3.6845
       ]
     },
+    "SOR": {
+      "name": "Sorolla Museum",
+      "icon": "🖼️",
+      "blurb": "The painter's house and garden, full of sunlit beach scenes.",
+      "at": [
+        40.4355,
+        -3.6925
+      ]
+    },
+    "CAX": {
+      "name": "CaixaForum Madrid",
+      "icon": "🖼️",
+      "blurb": "Exhibitions behind a vertical garden.",
+      "at": [
+        40.411,
+        -3.693
+      ]
+    },
     "BER": {
       "name": "Santiago Bernabéu",
       "icon": "⚽",
@@ -108,6 +171,15 @@
       "at": [
         39.8628,
         -4.0273
+      ]
+    },
+    "MZP": {
+      "name": "Toledo marzipan",
+      "icon": "🍬",
+      "blurb": "Marzipan made by nuns to an old recipe.",
+      "at": [
+        39.857,
+        -4.024
       ]
     },
     "SEG": {
@@ -218,6 +290,42 @@
         2.1753
       ]
     },
+    "BOR": {
+      "name": "El Born and Santa Maria del Mar",
+      "icon": "⛪",
+      "blurb": "A soaring Gothic church in a quarter of bars and boutiques.",
+      "at": [
+        41.3837,
+        2.182
+      ]
+    },
+    "BCT": {
+      "name": "Barcelona Cathedral",
+      "icon": "⛪",
+      "blurb": "A Gothic cathedral with geese in its cloister.",
+      "at": [
+        41.384,
+        2.176
+      ]
+    },
+    "CIU": {
+      "name": "Parc de la Ciutadella",
+      "icon": "🌳",
+      "blurb": "A park with a grand fountain and boating lake.",
+      "at": [
+        41.388,
+        2.187
+      ]
+    },
+    "RAV": {
+      "name": "El Raval & MACBA",
+      "icon": "🛹",
+      "blurb": "Skaters outside the white contemporary art museum.",
+      "at": [
+        41.383,
+        2.167
+      ]
+    },
     "BTA": {
       "name": "Barceloneta beach",
       "icon": "🏖️",
@@ -254,6 +362,24 @@
         2.1634
       ]
     },
+    "CVI": {
+      "name": "Casa Vicens",
+      "icon": "🏠",
+      "blurb": "Gaudí's first house, tiled with marigolds.",
+      "at": [
+        41.4035,
+        2.1508
+      ]
+    },
+    "HSP": {
+      "name": "Hospital de Sant Pau",
+      "icon": "🏥",
+      "blurb": "A modernista hospital of tiled pavilions.",
+      "at": [
+        41.411,
+        2.174
+      ]
+    },
     "MTJ": {
       "name": "Montjuïc",
       "icon": "⛰️",
@@ -270,6 +396,33 @@
       "at": [
         41.3809,
         2.1228
+      ]
+    },
+    "MNC": {
+      "name": "MNAC",
+      "icon": "🖼️",
+      "blurb": "Romanesque frescoes in a hilltop palace.",
+      "at": [
+        41.368,
+        2.153
+      ]
+    },
+    "POB": {
+      "name": "Poble Espanyol",
+      "icon": "🏘️",
+      "blurb": "A village of Spain's architecture in miniature.",
+      "at": [
+        41.369,
+        2.147
+      ]
+    },
+    "FMG": {
+      "name": "Magic Fountain",
+      "icon": "⛲",
+      "blurb": "Music and light shows on summer nights.",
+      "at": [
+        41.371,
+        2.152
       ]
     },
     "TIB": {
@@ -362,6 +515,42 @@
         -0.379
       ]
     },
+    "FAL": {
+      "name": "Las Fallas",
+      "icon": "🔥",
+      "blurb": "Giant satirical figures burned in the streets every March.",
+      "at": [
+        39.4699,
+        -0.3763
+      ]
+    },
+    "TUR": {
+      "name": "Turia gardens",
+      "icon": "🚲",
+      "blurb": "A river bed turned into a long park.",
+      "at": [
+        39.47,
+        -0.37
+      ]
+    },
+    "MVR": {
+      "name": "Malvarrosa beach",
+      "icon": "🏖️",
+      "blurb": "The city beach and its paella restaurants.",
+      "at": [
+        39.48,
+        -0.32
+      ]
+    },
+    "LON": {
+      "name": "La Lonja de la Seda",
+      "icon": "🏛️",
+      "blurb": "A Gothic silk exchange of twisted columns.",
+      "at": [
+        39.474,
+        -0.378
+      ]
+    },
     "ALB": {
       "name": "Albufera lagoon & paella",
       "icon": "🥘",
@@ -396,6 +585,33 @@
       "at": [
         37.3772,
         -5.9869
+      ]
+    },
+    "CPI": {
+      "name": "Casa de Pilatos",
+      "icon": "🏛️",
+      "blurb": "A Mudéjar palace of tiled patios and Roman statues.",
+      "at": [
+        37.392,
+        -5.988
+      ]
+    },
+    "ARE": {
+      "name": "Real Maestranza bullring",
+      "icon": "🏟️",
+      "blurb": "One of Spain's oldest bullrings, and its museum.",
+      "at": [
+        37.386,
+        -5.999
+      ]
+    },
+    "TDO": {
+      "name": "Torre del Oro",
+      "icon": "🗼",
+      "blurb": "A watchtower on the Guadalquivir.",
+      "at": [
+        37.382,
+        -5.996
       ]
     },
     "TRI": {
@@ -434,6 +650,24 @@
         -4.7794
       ]
     },
+    "PAT": {
+      "name": "Patios of Córdoba",
+      "icon": "🌸",
+      "blurb": "Flower-filled courtyards opened to visitors.",
+      "at": [
+        37.884,
+        -4.773
+      ]
+    },
+    "ALZ": {
+      "name": "Alcázar of the Christian Monarchs",
+      "icon": "🏰",
+      "blurb": "Gardens and pools of a royal fortress.",
+      "at": [
+        37.877,
+        -4.782
+      ]
+    },
     "GRA": {
       "name": "Granada Albaicín",
       "icon": "🏘️",
@@ -461,6 +695,33 @@
         -3.5881
       ]
     },
+    "GTC": {
+      "name": "Granada tapas crawl",
+      "icon": "🍷",
+      "blurb": "A free tapa with every drink in the bars below the Alhambra.",
+      "at": [
+        37.176,
+        -3.598
+      ]
+    },
+    "MIR": {
+      "name": "Mirador de San Nicolás",
+      "icon": "🌅",
+      "blurb": "The Alhambra at sunset, from the Albaicín.",
+      "at": [
+        37.181,
+        -3.593
+      ]
+    },
+    "CAP": {
+      "name": "Royal Chapel",
+      "icon": "⛪",
+      "blurb": "The tombs of Ferdinand and Isabella.",
+      "at": [
+        37.176,
+        -3.598
+      ]
+    },
     "SNV": {
       "name": "Sierra Nevada",
       "icon": "⛷️",
@@ -486,6 +747,33 @@
       "at": [
         36.7212,
         -4.4156
+      ]
+    },
+    "PMM": {
+      "name": "Picasso Museum Málaga",
+      "icon": "🖼️",
+      "blurb": "Picasso's works in the city of his birth.",
+      "at": [
+        36.721,
+        -4.418
+      ]
+    },
+    "MAG": {
+      "name": "Gibralfaro castle",
+      "icon": "🏰",
+      "blurb": "A castle on the hill over the bay.",
+      "at": [
+        36.723,
+        -4.41
+      ]
+    },
+    "MLG": {
+      "name": "Atarazanas market",
+      "icon": "🐟",
+      "blurb": "Fish and fried treats under stained glass.",
+      "at": [
+        36.719,
+        -4.424
       ]
     },
     "RON": {
@@ -524,6 +812,15 @@
         -2.9236
       ]
     },
+    "VIZ": {
+      "name": "Vizcaya Bridge",
+      "icon": "🌉",
+      "blurb": "The world's oldest transporter bridge.",
+      "at": [
+        43.323,
+        -3.017
+      ]
+    },
     "SSE": {
       "name": "San Sebastián & pintxos",
       "icon": "🍢",
@@ -531,6 +828,24 @@
       "at": [
         43.3183,
         -1.9812
+      ]
+    },
+    "CON": {
+      "name": "La Concha beach",
+      "icon": "🏖️",
+      "blurb": "A shell-shaped bay of golden sand.",
+      "at": [
+        43.318,
+        -1.986
+      ]
+    },
+    "MIG": {
+      "name": "Monte Igueldo",
+      "icon": "🎡",
+      "blurb": "A funicular up to an old fairground.",
+      "at": [
+        43.322,
+        -2.006
       ]
     },
     "RIO": {
@@ -569,6 +884,24 @@
         -8.5446
       ]
     },
+    "MDA": {
+      "name": "Mercado de Abastos",
+      "icon": "🦑",
+      "blurb": "Buy octopus and have it cooked on the spot.",
+      "at": [
+        42.88,
+        -8.54
+      ]
+    },
+    "FIN": {
+      "name": "Finisterre",
+      "icon": "🧭",
+      "blurb": "The cape where pilgrims went on to the end of the world.",
+      "at": [
+        42.88,
+        -9.27
+      ]
+    },
     "MLL": {
       "name": "Mallorca",
       "icon": "🏝️",
@@ -585,6 +918,24 @@
       "at": [
         38.98,
         1.43
+      ]
+    },
+    "PLM": {
+      "name": "Palma Cathedral",
+      "icon": "⛪",
+      "blurb": "La Seu, rising above the harbour of Palma.",
+      "at": [
+        39.567,
+        2.648
+      ]
+    },
+    "MEN": {
+      "name": "Menorca",
+      "icon": "🏝️",
+      "blurb": "Quiet coves and stone-age monuments.",
+      "at": [
+        39.95,
+        4.1
       ]
     },
     "TEI": {
@@ -614,10 +965,73 @@
         -15.58
       ]
     },
-    "$AV": {
-      "name": "AVE high-speed rail",
+    "LPS": {
+      "name": "La Palma stargazing",
+      "icon": "🔭",
+      "blurb": "Some of the darkest skies in Europe, beside the great telescopes.",
+      "at": [
+        28.754,
+        -17.889
+      ]
+    },
+    "ANA": {
+      "name": "Anaga forest",
+      "icon": "🌲",
+      "blurb": "Ancient laurel forest on Tenerife's peaks.",
+      "at": [
+        28.55,
+        -16.2
+      ]
+    },
+    "$RME": {
+      "name": "Regional train Madrid–El Escorial–Ávila",
+      "icon": "🚆",
+      "blurb": "Cercanías and regional trains into the Guadarrama hills."
+    },
+    "$ROD": {
+      "name": "Rodalies to Sitges",
+      "icon": "🚆",
+      "blurb": "Commuter trains down the coast to Sitges."
+    },
+    "$FBP": {
+      "name": "Ferry Barcelona–Palma",
+      "icon": "⛴️",
+      "blurb": "Overnight and fast ferries to Mallorca and Ibiza."
+    },
+    "$FMT": {
+      "name": "Flight Madrid–Tenerife",
+      "icon": "✈️",
+      "blurb": "Under three hours to the Canary Islands."
+    },
+    "$BWT": {
+      "name": "Bus through the white towns",
+      "icon": "🚌",
+      "blurb": "Buses through the hill villages of Andalusia from Málaga to Cádiz."
+    },
+    "$AVS": {
+      "name": "AVE Madrid–Córdoba–Seville–Málaga",
       "icon": "🚄",
-      "blurb": "Spain's high-speed trains run at up to 310 km/h, linking Madrid with Barcelona, Seville, Valencia and more. Spain has the largest high-speed network in Europe."
+      "blurb": "Spain's first high-speed line, south to Andalusia."
+    },
+    "$AVB": {
+      "name": "AVE Madrid–Zaragoza–Barcelona",
+      "icon": "🚄",
+      "blurb": "Under three hours between the two biggest cities."
+    },
+    "$AVV": {
+      "name": "AVE Madrid–Cuenca–Valencia",
+      "icon": "🚄",
+      "blurb": "East across La Mancha to the coast."
+    },
+    "$AVT": {
+      "name": "Avant to Toledo and Segovia",
+      "icon": "🚄",
+      "blurb": "Half-hour fast trains to the old cities near Madrid."
+    },
+    "$TMM": {
+      "name": "Train Madrid–Mérida",
+      "icon": "🚆",
+      "blurb": "West across Extremadura to the Roman city."
     }
   }
 }

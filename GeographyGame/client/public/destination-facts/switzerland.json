@@ -83,6 +83,15 @@
         8.859
       ]
     },
+    "FRA": {
+      "name": "Fraumünster's Chagall windows",
+      "icon": "🪟",
+      "blurb": "Five tall stained-glass windows by Marc Chagall.",
+      "at": [
+        47.37,
+        8.541
+      ]
+    },
     "LUZ": {
       "name": "Lucerne's Chapel Bridge",
       "icon": "🌉",
@@ -153,6 +162,15 @@
       "at": [
         46.82,
         8.408
+      ]
+    },
+    "BUR": {
+      "name": "Bürgenstock",
+      "icon": "🛗",
+      "blurb": "A cliff walk and Europe's fastest outdoor lift above Lake Lucerne.",
+      "at": [
+        46.996,
+        8.38
       ]
     },
     "INT": {
@@ -263,6 +281,24 @@
         7.91
       ]
     },
+    "HAK": {
+      "name": "Harder Kulm",
+      "icon": "🚞",
+      "blurb": "A funicular to a viewpoint over Interlaken's two lakes.",
+      "at": [
+        46.697,
+        7.851
+      ]
+    },
+    "BAL": {
+      "name": "Ballenberg open-air museum",
+      "icon": "🛖",
+      "blurb": "Farmhouses from all over Switzerland, rebuilt in a park.",
+      "at": [
+        46.751,
+        8.067
+      ]
+    },
     "BER": {
       "name": "Bern's old town",
       "icon": "🕰️",
@@ -324,6 +360,15 @@
       "at": [
         46.928,
         7.117
+      ]
+    },
+    "ZPK": {
+      "name": "Zentrum Paul Klee",
+      "icon": "🎨",
+      "blurb": "A wave-shaped museum holding thousands of Klee's works.",
+      "at": [
+        46.949,
+        7.474
       ]
     },
     "GVA": {
@@ -405,6 +450,15 @@
       "at": [
         46.427,
         6.985
+      ]
+    },
+    "CWV": {
+      "name": "Chaplin's World, Vevey",
+      "icon": "🎩",
+      "blurb": "Charlie Chaplin's last home, now a museum.",
+      "at": [
+        46.473,
+        6.837
       ]
     },
     "ZER": {
@@ -560,6 +614,24 @@
         9.017
       ]
     },
+    "SOG": {
+      "name": "Soglio",
+      "icon": "🏘️",
+      "blurb": "A stone village on a terrace above the Bregaglia valley.",
+      "at": [
+        46.342,
+        9.538
+      ]
+    },
+    "MTG": {
+      "name": "Morteratsch glacier",
+      "icon": "🧊",
+      "blurb": "A walk up to the snout of a retreating glacier.",
+      "at": [
+        46.44,
+        9.93
+      ]
+    },
     "FON": {
       "name": "Fondue",
       "icon": "🫕",
@@ -583,25 +655,35 @@
       "icon": "🚂",
       "blurb": "Glacier Express."
     },
-    "$BEX": {
-      "name": "Bernina Express",
-      "icon": "🚂",
-      "blurb": "Bernina Express."
-    },
     "$GPX": {
       "name": "GoldenPass Express",
       "icon": "🚂",
       "blurb": "GoldenPass."
     },
-    "$SBB": {
-      "name": "SBB train",
-      "icon": "🚆",
-      "blurb": "Train."
-    },
     "$BOA": {
       "name": "Lake steamer",
       "icon": "⛴️",
       "blurb": "Steamer."
+    },
+    "$IC1": {
+      "name": "IC1 Geneva–Bern–Zurich",
+      "icon": "🚆",
+      "blurb": "The main intercity line across the Swiss plateau."
+    },
+    "$GOT": {
+      "name": "Gotthard line",
+      "icon": "🚆",
+      "blurb": "Through the Gotthard base tunnel from Zurich and Lucerne to Ticino."
+    },
+    "$LOE": {
+      "name": "Lötschberg line",
+      "icon": "🚆",
+      "blurb": "Through the Lötschberg tunnel from Bern and Interlaken to the Valais."
+    },
+    "$BEX": {
+      "name": "Bernina Express",
+      "icon": "🚞",
+      "blurb": "The red train over the Bernina Pass from St Moritz to Lugano."
     }
   }
 }

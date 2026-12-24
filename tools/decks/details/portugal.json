@@ -60,8 +60,17 @@
   "AZO": { "icon": "🏞️", "blurb": "Twin crater lakes.", "at": [37.8600, -25.7800] },
   "WHA": { "icon": "🐋", "blurb": "Whales.", "at": [37.7400, -25.6700] },
   "$ALF": { "icon": "🚄", "blurb": "Fast trains." },
-  "$CPT": { "icon": "🚆", "blurb": "Regional trains." },
   "$CAR": { "icon": "🚗", "blurb": "Rental car." },
   "$DRB": { "icon": "🛥️", "blurb": "River boat." },
-  "$FLT": { "icon": "✈️", "blurb": "Flights." }
+  "LAD": { "icon": "🛍️", "blurb": "Lisbon's flea market behind São Vicente.", "at": [38.7160, -9.1270] },
+  "MAF": { "icon": "🏰", "blurb": "A vast baroque palace-convent with a famed library.", "at": [38.9370, -9.3260] },
+  "CON": { "icon": "🏛️", "blurb": "Mosaic floors of a Roman town.", "at": [40.0990, -8.4930] },
+  "SBS": { "icon": "🚉", "blurb": "Twenty thousand blue tiles of Portuguese history.", "at": [41.1455, -8.6105] },
+  "AMA": { "icon": "🌉", "blurb": "A riverside town with an old bridge and convent sweets.", "at": [41.2700, -8.0800] },
+  "MER": { "icon": "🕌", "blurb": "A hilltop town whose church was once a mosque.", "at": [37.6400, -7.6600] },
+  "DES": { "icon": "🏝️", "blurb": "An empty sandbar island off Faro.", "at": [36.9600, -7.8800] },
+  "PSB": { "icon": "🏖️", "blurb": "Nine kilometres of golden sand near Madeira.", "at": [33.0600, -16.3400] },
+  "$RTO": { "icon": "🚆", "blurb": "Trains up the Tagus valley to the Templar town.", "at": null },
+  "$ICA": { "icon": "🚆", "blurb": "Across the Tagus and south through the Alentejo.", "at": null },
+  "$FLI": { "icon": "✈️", "blurb": "Out into the Atlantic to Madeira and the Azores.", "at": null }
 }

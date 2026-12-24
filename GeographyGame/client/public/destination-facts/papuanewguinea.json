@@ -110,6 +110,33 @@
         147.195
       ]
     },
+    "PAG": {
+      "name": "Paga Hill lookout",
+      "icon": "🌅",
+      "blurb": "A headland above the harbour, with views over the city and the reef.",
+      "at": [
+        -9.48,
+        147.15
+      ]
+    },
+    "ADV": {
+      "name": "Adventure Park PNG",
+      "icon": "🦜",
+      "blurb": "Birds of paradise and an orchid garden outside the capital.",
+      "at": [
+        -9.38,
+        147.21
+      ]
+    },
+    "CRY": {
+      "name": "Crystal Rapids",
+      "icon": "🏞️",
+      "blurb": "A river picnic spot on the Sogeri plateau.",
+      "at": [
+        -9.39,
+        147.4
+      ]
+    },
     "KOO": {
       "name": "Kokoda Track",
       "icon": "🥾",
@@ -180,6 +207,33 @@
       "at": [
         -9.08,
         149.32
+      ]
+    },
+    "ORB": {
+      "name": "Oro Bay wartime wrecks",
+      "icon": "⚓",
+      "blurb": "Second World War ships and planes sunk in a quiet bay.",
+      "at": [
+        -8.89,
+        148.48
+      ]
+    },
+    "KVM": {
+      "name": "Kokoda village museum",
+      "icon": "🪖",
+      "blurb": "Relics of the 1942 campaign where the track ends.",
+      "at": [
+        -8.88,
+        147.74
+      ]
+    },
+    "LAM": {
+      "name": "Mount Lamington",
+      "icon": "🌋",
+      "blurb": "The volcano that buried Higaturu in 1951.",
+      "at": [
+        -8.95,
+        148.15
       ]
     },
     "GKA": {
@@ -317,6 +371,60 @@
         144.25
       ]
     },
+    "KUN": {
+      "name": "Kundiawa and the Chimbu caves",
+      "icon": "🦇",
+      "blurb": "Limestone caves once used as burial grounds, near Kundiawa.",
+      "at": [
+        -6.023,
+        144.967
+      ]
+    },
+    "ENG": {
+      "name": "Enga Show at Wabag",
+      "icon": "🪶",
+      "blurb": "A highland festival of Enga clans in feathers and paint.",
+      "at": [
+        -5.49,
+        143.72
+      ]
+    },
+    "KUT": {
+      "name": "Lake Kutubu",
+      "icon": "🏞️",
+      "blurb": "A remote lake of rare fish in the southern highlands.",
+      "at": [
+        -6.38,
+        143.32
+      ]
+    },
+    "MHM": {
+      "name": "Mount Hagen market",
+      "icon": "🥬",
+      "blurb": "Highland produce piled high in one of PNG's biggest markets.",
+      "at": [
+        -5.83,
+        144.3
+      ]
+    },
+    "BLM": {
+      "name": "Bilum weaving",
+      "icon": "🧶",
+      "blurb": "String bags looped by hand in bright patterns.",
+      "at": [
+        -6.08,
+        145.39
+      ]
+    },
+    "DAU": {
+      "name": "Daulo Pass",
+      "icon": "🌄",
+      "blurb": "The Highlands Highway's high pass above Goroka.",
+      "at": [
+        -6.03,
+        145.25
+      ]
+    },
     "WEW": {
       "name": "Wewak",
       "icon": "🏖️",
@@ -398,6 +506,42 @@
         143.2
       ]
     },
+    "AMU": {
+      "name": "Ambunti",
+      "icon": "🛶",
+      "blurb": "A river station on the upper Sepik, where canoe trips start.",
+      "at": [
+        -4.22,
+        142.83
+      ]
+    },
+    "KAM": {
+      "name": "Kambot storyboards",
+      "icon": "🪵",
+      "blurb": "Carved boards that tell village legends.",
+      "at": [
+        -4.63,
+        144.07
+      ]
+    },
+    "MUR": {
+      "name": "Murik Lakes",
+      "icon": "🛶",
+      "blurb": "Mangrove lagoons at the Sepik's mouth.",
+      "at": [
+        -3.8,
+        144.4
+      ]
+    },
+    "WOM": {
+      "name": "Cape Wom",
+      "icon": "🪖",
+      "blurb": "Where the Japanese army surrendered in 1945.",
+      "at": [
+        -3.56,
+        143.55
+      ]
+    },
     "MAD": {
       "name": "Madang",
       "icon": "🌴",
@@ -468,6 +612,42 @@
       "at": [
         -10.315,
         150.455
+      ]
+    },
+    "LWC": {
+      "name": "Lae War Cemetery",
+      "icon": "🪦",
+      "blurb": "Over 2,000 graves from the New Guinea campaign, in the botanic gardens.",
+      "at": [
+        -6.72,
+        146.99
+      ]
+    },
+    "BBP": {
+      "name": "Bilbil pottery village",
+      "icon": "🏺",
+      "blurb": "Clay pots once traded along the coast by canoe.",
+      "at": [
+        -5.3,
+        145.78
+      ]
+    },
+    "LBG": {
+      "name": "Lae Botanic Gardens",
+      "icon": "🌺",
+      "blurb": "Orchids and old forest in the middle of Lae.",
+      "at": [
+        -6.72,
+        146.99
+      ]
+    },
+    "SAM": {
+      "name": "Samarai Island",
+      "icon": "🏝️",
+      "blurb": "A tiny old colonial port at the tip of Milne Bay.",
+      "at": [
+        -10.61,
+        150.66
       ]
     },
     "RAB": {
@@ -605,30 +785,81 @@
         155.55
       ]
     },
-    "$DOM": {
-      "name": "Air Niugini flight",
-      "icon": "✈️",
-      "blurb": "Flights."
+    "DUK": {
+      "name": "Duke of York Islands",
+      "icon": "🏝️",
+      "blurb": "Small islands and lagoons between New Britain and New Ireland.",
+      "at": [
+        -4.17,
+        152.45
+      ]
     },
-    "$PMV": {
-      "name": "PMV bus",
-      "icon": "🚐",
-      "blurb": "Minibuses."
+    "KKP": {
+      "name": "Kokopo war museum",
+      "icon": "🪖",
+      "blurb": "Japanese guns, tanks and plane wrecks in a museum garden.",
+      "at": [
+        -4.34,
+        152.27
+      ]
+    },
+    "KMK": {
+      "name": "Kokopo market",
+      "icon": "🥥",
+      "blurb": "Betel nut, shell money and fresh fish.",
+      "at": [
+        -4.35,
+        152.27
+      ]
+    },
+    "NUS": {
+      "name": "Nusa Island, Kavieng",
+      "icon": "🏄",
+      "blurb": "Surf and snorkelling off New Ireland.",
+      "at": [
+        -2.57,
+        150.78
+      ]
     },
     "$DUG": {
       "name": "Dugout canoe",
       "icon": "🛶",
       "blurb": "Canoes."
     },
-    "$BAN": {
-      "name": "Banana boat",
-      "icon": "🚤",
-      "blurb": "Banana boats."
+    "$FHI": {
+      "name": "Flight to the Highlands",
+      "icon": "✈️",
+      "blurb": "Air Niugini over the ranges to Mount Hagen."
     },
-    "$CHA": {
-      "name": "Charter bush plane",
+    "$FNC": {
+      "name": "Flight to the north coast",
+      "icon": "✈️",
+      "blurb": "Air Niugini to Madang and Wewak."
+    },
+    "$FIS": {
+      "name": "Flight to the islands",
+      "icon": "✈️",
+      "blurb": "Air Niugini to Tokua, for Rabaul and Kokopo."
+    },
+    "$BBT": {
+      "name": "Banana boat Alotau–Trobriands",
+      "icon": "🚤",
+      "blurb": "An open fibreglass boat out of Milne Bay to the Trobriand Islands."
+    },
+    "$BPT": {
+      "name": "Bush plane Tari–Karawari",
       "icon": "🛩️",
-      "blurb": "Bush planes."
+      "blurb": "A charter hop from the Tari Valley to a lodge on the Karawari river."
+    },
+    "$CBK": {
+      "name": "Coastal boat Rabaul–Kavieng",
+      "icon": "🛥️",
+      "blurb": "A boat across St George's Channel from New Britain to New Ireland."
+    },
+    "$HHP": {
+      "name": "Highlands Highway PMV",
+      "icon": "🚐",
+      "blurb": "Crowded public minibuses along the Highlands Highway."
     }
   }
 }

@@ -61,9 +61,12 @@
   "DEL": { "icon": "🏝️", "blurb": "An island.", "at": [9.5100, 79.6900] },
   "WIL": { "icon": "🐆", "blurb": "Leopards.", "at": [8.4500, 80.0000] },
   "KAL": { "icon": "🪁", "blurb": "Kitesurf.", "at": [8.2300, 79.7600] },
-  "$TRN": { "icon": "🚂", "blurb": "Train." },
-  "$TUK": { "icon": "🛺", "blurb": "Tuk-tuk." },
-  "$BUS": { "icon": "🚌", "blurb": "Bus." },
-  "$DRV": { "icon": "🚗", "blurb": "Driver." },
-  "$SEA": { "icon": "🛩️", "blurb": "Seaplane." }
+  "$SEA": { "icon": "🛩️", "blurb": "Seaplane." },
+  "$MLH": { "icon": "🚆", "blurb": "The slow blue train up through the tea country to Ella.", "at": null },
+  "$BKD": { "icon": "🚌", "blurb": "North out of the hills to the cave temples.", "at": null },
+  "$BTA": { "icon": "🚌", "blurb": "Round the south-east past Yala to the surf.", "at": null },
+  "$DST": { "icon": "🚗", "blurb": "North-east from the rock fortress to the beaches.", "at": null },
+  "$TSC": { "icon": "🛺", "blurb": "Along the coast road from Galle to Mirissa.", "at": null },
+  "$CLG": { "icon": "🚆", "blurb": "Trains along the sea wall south to Galle and Matara.", "at": null },
+  "$NLJ": { "icon": "🚆", "blurb": "The Yal Devi north to the Tamil capital.", "at": null }
 }

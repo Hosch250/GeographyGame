@@ -137,6 +137,24 @@
         -82.15
       ]
     },
+    "HAM": {
+      "name": "Callejón de Hamel rumba",
+      "icon": "🥁",
+      "blurb": "Sunday rumba in an alley of Afro-Cuban murals.",
+      "at": [
+        23.136,
+        -82.38
+      ]
+    },
+    "PRV": {
+      "name": "Plaza de la Revolución",
+      "icon": "🏛️",
+      "blurb": "The vast square under the steel face of Che Guevara.",
+      "at": [
+        23.123,
+        -82.387
+      ]
+    },
     "VIN": {
       "name": "Viñales Valley",
       "icon": "⛰️",
@@ -209,6 +227,15 @@
         -84.5
       ]
     },
+    "PCF": {
+      "name": "Pinar del Río cigar factory",
+      "icon": "🚬",
+      "blurb": "Rollers at work in the Francisco Donatién factory.",
+      "at": [
+        22.417,
+        -83.698
+      ]
+    },
     "VAR": {
       "name": "Varadero beach",
       "icon": "🏖️",
@@ -261,6 +288,15 @@
       "at": [
         23.03,
         -81.54
+      ]
+    },
+    "SAT": {
+      "name": "Saturno cave",
+      "icon": "🏊",
+      "blurb": "A cenote swim in a cave near Varadero.",
+      "at": [
+        23.09,
+        -81.46
       ]
     },
     "CIE": {
@@ -389,6 +425,24 @@
         -79.44
       ]
     },
+    "HAN": {
+      "name": "Hanabanilla reservoir",
+      "icon": "🚤",
+      "blurb": "A mountain lake in the Escambray, reached by boat.",
+      "at": [
+        22.1,
+        -80.09
+      ]
+    },
+    "CLB": {
+      "name": "Cayo Las Brujas",
+      "icon": "🏝️",
+      "blurb": "A small cay of white beaches at the start of the causeway cays.",
+      "at": [
+        22.62,
+        -79.15
+      ]
+    },
     "SCU": {
       "name": "Santiago de Cuba",
       "icon": "🥁",
@@ -506,6 +560,24 @@
         -76.84
       ]
     },
+    "SIB": {
+      "name": "Playa Siboney",
+      "icon": "🏖️",
+      "blurb": "Santiago's local beach, near the farm where the revolution began.",
+      "at": [
+        19.96,
+        -75.71
+      ]
+    },
+    "GIB": {
+      "name": "Gibara",
+      "icon": "🏘️",
+      "blurb": "A sleepy colonial port where Columbus may have landed.",
+      "at": [
+        21.11,
+        -76.13
+      ]
+    },
     "IJU": {
       "name": "Isla de la Juventud",
       "icon": "🏝️",
@@ -551,16 +623,6 @@
         -82.3505
       ]
     },
-    "$VIA": {
-      "name": "Víazul bus",
-      "icon": "🚌",
-      "blurb": "Tourist buses between cities."
-    },
-    "$COL": {
-      "name": "Colectivo taxi",
-      "icon": "🚕",
-      "blurb": "Shared classic-car taxis."
-    },
     "$TRN": {
       "name": "Train",
       "icon": "🚂",
@@ -575,6 +637,26 @@
       "name": "Ferry",
       "icon": "⛴️",
       "blurb": "Ferries to the Isle of Youth."
+    },
+    "$VVI": {
+      "name": "Víazul to Viñales",
+      "icon": "🚌",
+      "blurb": "Coaches west from Havana to the tobacco valley."
+    },
+    "$VCC": {
+      "name": "Víazul down the Carretera Central",
+      "icon": "🚌",
+      "blurb": "Coaches the length of the island through Santa Clara to Santiago."
+    },
+    "$VVT": {
+      "name": "Víazul Varadero–Trinidad",
+      "icon": "🚌",
+      "blurb": "Coaches from the beach resort to the colonial south coast."
+    },
+    "$CCW": {
+      "name": "Colectivo over the causeway",
+      "icon": "🚕",
+      "blurb": "Shared taxis along the sea causeway to the northern cays."
     }
   }
 }

@@ -110,6 +110,33 @@
         10.29
       ]
     },
+    "DBA": {
+      "name": "Dar Ben Abdallah",
+      "icon": "🏛️",
+      "blurb": "An 18th-century medina palace of tiles and carved plaster.",
+      "at": [
+        36.795,
+        10.17
+      ]
+    },
+    "TBY": {
+      "name": "Tourbet el Bey",
+      "icon": "🕌",
+      "blurb": "The domed tombs of the Husainid beys in the medina.",
+      "at": [
+        36.794,
+        10.169
+      ]
+    },
+    "GOU": {
+      "name": "La Goulette fish restaurants",
+      "icon": "🐟",
+      "blurb": "Grilled fish by the old port fort.",
+      "at": [
+        36.818,
+        10.305
+      ]
+    },
     "BIZ": {
       "name": "Bizerte",
       "icon": "⚓",
@@ -207,6 +234,24 @@
       "at": [
         36.394,
         10.135
+      ]
+    },
+    "UTI": {
+      "name": "Utica",
+      "icon": "🏛️",
+      "blurb": "Ruins of a Phoenician port older than Carthage.",
+      "at": [
+        37.056,
+        10.062
+      ]
+    },
+    "HAO": {
+      "name": "El Haouaria caves",
+      "icon": "🪨",
+      "blurb": "Punic quarries carved into the cliffs of Cap Bon.",
+      "at": [
+        37.05,
+        11.01
       ]
     },
     "SOS": {
@@ -308,6 +353,24 @@
         11.2
       ]
     },
+    "PEK": {
+      "name": "Port El Kantaoui",
+      "icon": "⛵",
+      "blurb": "A whitewashed marina resort north of Sousse.",
+      "at": [
+        35.892,
+        10.598
+      ]
+    },
+    "SCT": {
+      "name": "Sousse catacombs",
+      "icon": "🕯️",
+      "blurb": "Early Christian tunnels lined with thousands of tombs.",
+      "at": [
+        35.82,
+        10.63
+      ]
+    },
     "DJE": {
       "name": "Djerba",
       "icon": "🏝️",
@@ -396,6 +459,24 @@
       "at": [
         33.354,
         10.505
+      ]
+    },
+    "GUE": {
+      "name": "Guellala pottery village",
+      "icon": "🏺",
+      "blurb": "Djerba's potters' village and its museum of island life.",
+      "at": [
+        33.73,
+        10.86
+      ]
+    },
+    "KHD": {
+      "name": "Ksar Hadada",
+      "icon": "🏚️",
+      "blurb": "A fortified granary of stacked vaults used in Star Wars.",
+      "at": [
+        33.09,
+        10.3
       ]
     },
     "DOZ": {
@@ -506,15 +587,23 @@
         7.877
       ]
     },
-    "$LOU": {
-      "name": "Louage",
-      "icon": "🚐",
-      "blurb": "Shared taxi."
+    "DSF": {
+      "name": "Douz Sahara Festival",
+      "icon": "🐪",
+      "blurb": "Camel races, poetry and horsemen at the gate of the desert.",
+      "at": [
+        33.46,
+        9.02
+      ]
     },
-    "$TRN": {
-      "name": "SNCFT train",
-      "icon": "🚆",
-      "blurb": "Train."
+    "SAB": {
+      "name": "Sabria dunes",
+      "icon": "🏜️",
+      "blurb": "A remote oasis and camp among the dunes of the Grand Erg.",
+      "at": [
+        33.37,
+        8.8
+      ]
     },
     "$TGM": {
       "name": "TGM light rail",
@@ -530,6 +619,26 @@
       "name": "Domestic flight",
       "icon": "✈️",
       "blurb": "Flight."
+    },
+    "$LTK": {
+      "name": "Louage Tunis–Kairouan",
+      "icon": "🚐",
+      "blurb": "Shared minibuses south to the Sahel and the holy city."
+    },
+    "$LTT": {
+      "name": "Louage Tunis–Tabarka",
+      "icon": "🚐",
+      "blurb": "West through the wheat country to the coral coast."
+    },
+    "$LSO": {
+      "name": "Louage across the south",
+      "icon": "🚐",
+      "blurb": "Between Djerba, the ksour and the edge of the Sahara."
+    },
+    "$SNC": {
+      "name": "SNCFT train",
+      "icon": "🚆",
+      "blurb": "Trains down the coast and inland to Tozeur."
     }
   }
 }

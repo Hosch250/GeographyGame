@@ -62,9 +62,14 @@
   "LUL": { "icon": "🏝️", "blurb": "Archipelago.", "at": [65.5000, 22.3000] },
   "GCT": { "icon": "⛪", "blurb": "Church town.", "at": [65.6460, 22.0280] },
   "SAU": { "icon": "🧖", "blurb": "Sauna.", "at": [65.5848, 22.1547] },
-  "$SJT": { "icon": "🚆", "blurb": "Train." },
   "$NIG": { "icon": "🚂", "blurb": "Night train." },
   "$FER": { "icon": "⛴️", "blurb": "Ferry." },
   "$BOA": { "icon": "⛴️", "blurb": "Boat." },
-  "$DOM": { "icon": "✈️", "blurb": "Flight." }
+  "$SSM": { "icon": "🚆", "blurb": "South through the forests to Skåne.", "at": null },
+  "$SFA": { "icon": "🚆", "blurb": "North-west through Uppsala to Dalarna.", "at": null },
+  "$FKI": { "icon": "✈️", "blurb": "North past the Arctic Circle.", "at": null },
+  "$FLU": { "icon": "✈️", "blurb": "North up the Gulf of Bothnia to Luleå.", "at": null },
+  "$TAR": { "icon": "🚆", "blurb": "Overnight west into the mountains of Jämtland.", "at": null },
+  "$THC": { "icon": "🚆", "blurb": "Up the Bothnian line to the rising coast.", "at": null },
+  "$SSG": { "icon": "🚆", "blurb": "Three hours across the lakes to the west coast.", "at": null }
 }

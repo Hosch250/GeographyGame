@@ -119,6 +119,69 @@
         101.71
       ]
     },
+    "JAM": {
+      "name": "Masjid Jamek",
+      "icon": "🕌",
+      "blurb": "KL's old mosque where the city's two rivers meet.",
+      "at": [
+        3.1488,
+        101.6958
+      ]
+    },
+    "CHK": {
+      "name": "Chow Kit market",
+      "icon": "🧺",
+      "blurb": "KL's biggest wet market of fruit, fish and spices.",
+      "at": [
+        3.164,
+        101.698
+      ]
+    },
+    "KLB": {
+      "name": "KL Bird Park",
+      "icon": "🦜",
+      "blurb": "A huge walk-in aviary in the Lake Gardens.",
+      "at": [
+        3.143,
+        101.688
+      ]
+    },
+    "LIT": {
+      "name": "Little India, Brickfields",
+      "icon": "🪔",
+      "blurb": "Banana-leaf rice and garland stalls.",
+      "at": [
+        3.13,
+        101.686
+      ]
+    },
+    "KAM": {
+      "name": "Kampung Baru",
+      "icon": "🏘️",
+      "blurb": "A Malay village of wooden houses below the towers.",
+      "at": [
+        3.165,
+        101.7
+      ]
+    },
+    "AQU": {
+      "name": "Aquaria KLCC",
+      "icon": "🦈",
+      "blurb": "A tunnel of sharks under the convention centre.",
+      "at": [
+        3.153,
+        101.713
+      ]
+    },
+    "NMM": {
+      "name": "National Museum",
+      "icon": "🏛️",
+      "blurb": "Malaysia's story in a building like a royal house.",
+      "at": [
+        3.137,
+        101.687
+      ]
+    },
     "KUL": {
       "name": "KLIA",
       "icon": "✈️",
@@ -137,6 +200,15 @@
         101.6964
       ]
     },
+    "PMQ": {
+      "name": "Putra Mosque",
+      "icon": "🕌",
+      "blurb": "A rose-pink mosque on the lake.",
+      "at": [
+        2.936,
+        101.69
+      ]
+    },
     "GEN": {
       "name": "Genting Highlands",
       "icon": "🎰",
@@ -144,6 +216,15 @@
       "at": [
         3.423,
         101.793
+      ]
+    },
+    "CHN": {
+      "name": "Chin Swee Caves Temple",
+      "icon": "🛕",
+      "blurb": "A hillside temple in the clouds.",
+      "at": [
+        3.43,
+        101.79
       ]
     },
     "KUA": {
@@ -209,6 +290,51 @@
         100.342
       ]
     },
+    "PPM": {
+      "name": "Pinang Peranakan Mansion",
+      "icon": "🏮",
+      "blurb": "A green mansion full of Straits Chinese treasures.",
+      "at": [
+        5.419,
+        100.34
+      ]
+    },
+    "BTF": {
+      "name": "Batu Ferringhi",
+      "icon": "🏖️",
+      "blurb": "A beach strip and its night market.",
+      "at": [
+        5.47,
+        100.24
+      ]
+    },
+    "BOT": {
+      "name": "Penang Botanic Gardens",
+      "icon": "🐒",
+      "blurb": "Old gardens full of monkeys.",
+      "at": [
+        5.437,
+        100.29
+      ]
+    },
+    "BLM": {
+      "name": "Blue Mansion",
+      "icon": "🏠",
+      "blurb": "An indigo Chinese courtyard mansion.",
+      "at": [
+        5.421,
+        100.335
+      ]
+    },
+    "ENT": {
+      "name": "Entopia butterfly farm",
+      "icon": "🦋",
+      "blurb": "Thousands of butterflies in a tropical garden.",
+      "at": [
+        5.45,
+        100.21
+      ]
+    },
     "IPO": {
       "name": "Ipoh",
       "icon": "☕",
@@ -225,6 +351,42 @@
       "at": [
         4.564,
         101.113
+      ]
+    },
+    "WCO": {
+      "name": "Ipoh old town white coffee",
+      "icon": "☕",
+      "blurb": "Coffee roasted in palm-oil margarine, in the town that made it famous.",
+      "at": [
+        4.597,
+        101.078
+      ]
+    },
+    "KEL": {
+      "name": "Kellie's Castle",
+      "icon": "🏰",
+      "blurb": "A Scottish planter's unfinished mansion.",
+      "at": [
+        4.47,
+        101.09
+      ]
+    },
+    "GUA": {
+      "name": "Gua Tempurung",
+      "icon": "🕳️",
+      "blurb": "A limestone cave with an underground river.",
+      "at": [
+        4.42,
+        101.19
+      ]
+    },
+    "CON": {
+      "name": "Concubine Lane",
+      "icon": "🏮",
+      "blurb": "A narrow lane of shophouses and snacks.",
+      "at": [
+        4.598,
+        101.08
       ]
     },
     "CAM": {
@@ -254,6 +416,24 @@
         101.38
       ]
     },
+    "SFA": {
+      "name": "Strawberry farms",
+      "icon": "🍓",
+      "blurb": "Pick-your-own strawberries in the cool highlands.",
+      "at": [
+        4.5,
+        101.39
+      ]
+    },
+    "BRI": {
+      "name": "Brinchang night market",
+      "icon": "🍓",
+      "blurb": "Strawberries and steamboat on cool evenings.",
+      "at": [
+        4.49,
+        101.39
+      ]
+    },
     "LAN": {
       "name": "Langkawi",
       "icon": "🏝️",
@@ -279,6 +459,33 @@
       "at": [
         6.41,
         99.86
+      ]
+    },
+    "PCE": {
+      "name": "Pantai Cenang",
+      "icon": "🏖️",
+      "blurb": "Langkawi's main beach, with sunset bars.",
+      "at": [
+        6.295,
+        99.728
+      ]
+    },
+    "TWS": {
+      "name": "Seven Wells waterfall",
+      "icon": "💦",
+      "blurb": "Pools and slides down a mountain stream.",
+      "at": [
+        6.38,
+        99.68
+      ]
+    },
+    "EAG": {
+      "name": "Eagle Square",
+      "icon": "🦅",
+      "blurb": "A giant eagle statue by the ferry jetty.",
+      "at": [
+        6.31,
+        99.85
       ]
     },
     "MEL": {
@@ -308,6 +515,42 @@
         102.249
       ]
     },
+    "MRC": {
+      "name": "Melaka river cruise",
+      "icon": "🚤",
+      "blurb": "A boat past murals and lit-up shophouses at night.",
+      "at": [
+        2.196,
+        102.248
+      ]
+    },
+    "AFA": {
+      "name": "A Famosa",
+      "icon": "🏰",
+      "blurb": "The last gate of the Portuguese fort.",
+      "at": [
+        2.192,
+        102.25
+      ]
+    },
+    "CHM": {
+      "name": "Cheng Hoon Teng",
+      "icon": "🛕",
+      "blurb": "Malaysia's oldest working Chinese temple.",
+      "at": [
+        2.196,
+        102.247
+      ]
+    },
+    "BAB": {
+      "name": "Baba Nyonya Heritage Museum",
+      "icon": "🏠",
+      "blurb": "A Peranakan family's townhouse.",
+      "at": [
+        2.196,
+        102.246
+      ]
+    },
     "PAN": {
       "name": "Pangkor Island",
       "icon": "🏝️",
@@ -335,6 +578,15 @@
         102.405
       ]
     },
+    "LBR": {
+      "name": "Lata Berkoh rapids",
+      "icon": "🚤",
+      "blurb": "A longboat upriver to swim in the rapids.",
+      "at": [
+        4.43,
+        102.38
+      ]
+    },
     "PER": {
       "name": "Perhentian Islands",
       "icon": "🏝️",
@@ -360,6 +612,15 @@
       "at": [
         2.8,
         104.15
+      ]
+    },
+    "JUA": {
+      "name": "Juara beach",
+      "icon": "🐢",
+      "blurb": "A quiet east-coast bay with a turtle project.",
+      "at": [
+        2.79,
+        104.2
       ]
     },
     "KOT": {
@@ -407,6 +668,24 @@
         116.02
       ]
     },
+    "GAY": {
+      "name": "Gaya Street Sunday market",
+      "icon": "🧺",
+      "blurb": "Pets, plants and snacks every Sunday morning.",
+      "at": [
+        5.98,
+        116.07
+      ]
+    },
+    "SIG": {
+      "name": "Signal Hill",
+      "icon": "🌅",
+      "blurb": "A lookout over the city and islands.",
+      "at": [
+        5.98,
+        116.075
+      ]
+    },
     "KIN": {
       "name": "Mount Kinabalu",
       "icon": "🏔️",
@@ -423,6 +702,24 @@
       "at": [
         6.005,
         116.542
+      ]
+    },
+    "POR": {
+      "name": "Poring hot springs",
+      "icon": "♨️",
+      "blurb": "Hot tubs and a canopy walk below the mountain.",
+      "at": [
+        6.05,
+        116.7
+      ]
+    },
+    "DES": {
+      "name": "Desa dairy farm",
+      "icon": "🐄",
+      "blurb": "Cows grazing under Mount Kinabalu.",
+      "at": [
+        5.98,
+        116.57
       ]
     },
     "SEP": {
@@ -515,6 +812,33 @@
         110.317
       ]
     },
+    "SCV": {
+      "name": "Sarawak Cultural Village",
+      "icon": "🛖",
+      "blurb": "Longhouses and dances of Sarawak's peoples under Mount Santubong.",
+      "at": [
+        1.75,
+        110.317
+      ]
+    },
+    "WAT": {
+      "name": "Kuching waterfront",
+      "icon": "🌅",
+      "blurb": "A riverside promenade and sampan crossings.",
+      "at": [
+        1.558,
+        110.346
+      ]
+    },
+    "CTM": {
+      "name": "Cat Museum",
+      "icon": "🐈",
+      "blurb": "A museum for the city whose name means cat.",
+      "at": [
+        1.6,
+        110.34
+      ]
+    },
     "LON": {
       "name": "Longhouse stay",
       "icon": "🛖",
@@ -553,28 +877,53 @@
     },
     "$ETS": {
       "name": "ETS train",
-      "icon": "🚄",
-      "blurb": "Electric trains along the west coast."
+      "icon": "🚆",
+      "blurb": "Electric trains up the west coast from KL to Ipoh and Butterworth."
     },
     "$GRB": {
-      "name": "Grab",
-      "icon": "🚗",
-      "blurb": "Ride-hailing."
+      "name": "Grab around KL",
+      "icon": "🚕",
+      "blurb": "Ride-hailing cars out to the airport, Putrajaya and the hills."
     },
-    "$FER": {
-      "name": "Island ferry",
+    "$FPL": {
+      "name": "Ferry Penang–Langkawi",
       "icon": "⛴️",
-      "blurb": "Ferries to the islands."
+      "blurb": "Three hours north up the Strait of Malacca."
+    },
+    "$BEI": {
+      "name": "Boat to the east-coast islands",
+      "icon": "🚤",
+      "blurb": "Speedboats out to the Perhentians and Redang."
     },
     "$JUN": {
       "name": "Jungle Railway",
-      "icon": "🚂",
-      "blurb": "A slow train through the jungle."
+      "icon": "🚆",
+      "blurb": "A slow train through the interior to the Kelantan coast."
     },
-    "$DOM": {
-      "name": "AirAsia flight",
-      "icon": "🛫",
-      "blurb": "Flights to Borneo."
+    "$FKB": {
+      "name": "Flight KL–Kota Kinabalu",
+      "icon": "✈️",
+      "blurb": "Across the South China Sea to Sabah."
+    },
+    "$FKC": {
+      "name": "Flight KL–Kuching",
+      "icon": "✈️",
+      "blurb": "Across the sea to Sarawak."
+    },
+    "$FCM": {
+      "name": "Flight Kuching–Mulu",
+      "icon": "✈️",
+      "blurb": "A small plane to the caves of Gunung Mulu."
+    },
+    "$FKL": {
+      "name": "Flight KL–Langkawi",
+      "icon": "✈️",
+      "blurb": "An hour north to the islands."
+    },
+    "$BKS": {
+      "name": "Bus Kota Kinabalu–Sandakan",
+      "icon": "🚌",
+      "blurb": "Over the shoulder of Mount Kinabalu to the east coast."
     }
   }
 }

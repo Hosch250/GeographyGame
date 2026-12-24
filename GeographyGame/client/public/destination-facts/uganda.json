@@ -137,6 +137,15 @@
         32.25
       ]
     },
+    "BAH": {
+      "name": "Bahá'í Temple",
+      "icon": "🛐",
+      "blurb": "Africa's mother temple of the Bahá'í faith on Kikaya Hill.",
+      "at": [
+        0.376,
+        32.56
+      ]
+    },
     "JIN": {
       "name": "Jinja",
       "icon": "🏞️",
@@ -227,6 +236,24 @@
         34.5
       ]
     },
+    "SUN": {
+      "name": "Sunset cruise on the Nile at Jinja",
+      "icon": "🌅",
+      "blurb": "A boat on the young Nile as the sun goes down.",
+      "at": [
+        0.44,
+        33.2
+      ]
+    },
+    "NYE": {
+      "name": "Nyero rock paintings",
+      "icon": "🎨",
+      "blurb": "Ancient red and white paintings under granite boulders.",
+      "at": [
+        1.49,
+        33.89
+      ]
+    },
     "MUR": {
       "name": "Murchison Falls",
       "icon": "💦",
@@ -306,6 +333,15 @@
       "at": [
         2.7746,
         32.299
+      ]
+    },
+    "PAT": {
+      "name": "Fort Patiko",
+      "icon": "🏰",
+      "blurb": "Samuel Baker's fort on a rocky hill, once a slave traders' camp.",
+      "at": [
+        3.01,
+        32.32
       ]
     },
     "KIB": {
@@ -443,6 +479,24 @@
         29.87
       ]
     },
+    "TKP": {
+      "name": "Toro Kingdom palace",
+      "icon": "👑",
+      "blurb": "The hilltop palace of the young king of Toro above Fort Portal.",
+      "at": [
+        0.665,
+        30.275
+      ]
+    },
+    "NKU": {
+      "name": "Lake Nkuruba",
+      "icon": "🐒",
+      "blurb": "A crater lake in forest full of colobus monkeys.",
+      "at": [
+        0.52,
+        30.3
+      ]
+    },
     "BWI": {
       "name": "Bwindi",
       "icon": "🌳",
@@ -533,30 +587,63 @@
         32
       ]
     },
+    "MUT": {
+      "name": "Lake Mutanda canoe",
+      "icon": "🛶",
+      "blurb": "Paddling among islands under the Virunga volcanoes.",
+      "at": [
+        -1.22,
+        29.68
+      ]
+    },
+    "IGO": {
+      "name": "Igongo cultural centre",
+      "icon": "🐄",
+      "blurb": "The culture of the Ankole cattle keepers, near Mbarara.",
+      "at": [
+        -0.62,
+        30.77
+      ]
+    },
     "$BOD": {
       "name": "Boda-boda",
       "icon": "🏍️",
       "blurb": "Moto taxi."
     },
-    "$MAT": {
-      "name": "Matatu",
-      "icon": "🚐",
-      "blurb": "Minibus."
-    },
-    "$AER": {
-      "name": "Aerolink flight",
-      "icon": "🛩️",
-      "blurb": "Flight."
-    },
-    "$SAF": {
-      "name": "Safari van",
-      "icon": "🚐",
-      "blurb": "Safari van."
-    },
     "$FER": {
       "name": "Lake Victoria ferry",
       "icon": "⛴️",
       "blurb": "Ferry."
+    },
+    "$MJI": {
+      "name": "Matatu to Jinja",
+      "icon": "🚐",
+      "blurb": "Minibuses east to Jinja and the source of the Nile."
+    },
+    "$MFP": {
+      "name": "Matatu to Fort Portal",
+      "icon": "🚐",
+      "blurb": "Minibuses west to Fort Portal and the crater lakes."
+    },
+    "$MMB": {
+      "name": "Matatu to Mbarara",
+      "icon": "🚐",
+      "blurb": "Minibuses south-west past Lake Mburo to Mbarara."
+    },
+    "$FKI": {
+      "name": "Flight to Kidepo",
+      "icon": "🛩️",
+      "blurb": "A light plane to the remote valley in the far north-east."
+    },
+    "$FWP": {
+      "name": "Flight to the western parks",
+      "icon": "🛩️",
+      "blurb": "Light planes to Queen Elizabeth and Bwindi's airstrips."
+    },
+    "$SVA": {
+      "name": "Safari van down the Albertine Rift",
+      "icon": "🚐",
+      "blurb": "A pop-top van from Kibale through Queen Elizabeth and Ishasha to Bwindi."
     }
   }
 }

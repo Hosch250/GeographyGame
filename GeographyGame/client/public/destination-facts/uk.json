@@ -110,6 +110,51 @@
         -0.2956
       ]
     },
+    "NHM": {
+      "name": "Natural History Museum",
+      "icon": "🦕",
+      "blurb": "Dinosaurs and a blue whale under a cathedral-like hall.",
+      "at": [
+        51.4967,
+        -0.1764
+      ]
+    },
+    "CAM": {
+      "name": "Camden Market",
+      "icon": "🛍️",
+      "blurb": "Street food and stalls by the canal locks.",
+      "at": [
+        51.5414,
+        -0.146
+      ]
+    },
+    "TAT": {
+      "name": "Tate Modern",
+      "icon": "🖼️",
+      "blurb": "Modern art in an old power station.",
+      "at": [
+        51.5076,
+        -0.0994
+      ]
+    },
+    "STP": {
+      "name": "St Paul's Cathedral",
+      "icon": "⛪",
+      "blurb": "Wren's dome and the Whispering Gallery.",
+      "at": [
+        51.5138,
+        -0.0984
+      ]
+    },
+    "HAM": {
+      "name": "Hampton Court Palace",
+      "icon": "🏰",
+      "blurb": "Henry VIII's palace and its maze.",
+      "at": [
+        51.4036,
+        -0.3378
+      ]
+    },
     "WIN": {
       "name": "Windsor Castle",
       "icon": "🏰",
@@ -236,6 +281,96 @@
         -4.7447
       ]
     },
+    "NEE": {
+      "name": "Isle of Wight's Needles",
+      "icon": "🗻",
+      "blurb": "Chalk stacks and a lighthouse at the island's western tip.",
+      "at": [
+        50.662,
+        -1.588
+      ]
+    },
+    "SAL": {
+      "name": "Salisbury Cathedral",
+      "icon": "⛪",
+      "blurb": "England's tallest spire and the best-kept Magna Carta.",
+      "at": [
+        51.065,
+        -1.797
+      ]
+    },
+    "POR": {
+      "name": "Portsmouth Historic Dockyard",
+      "icon": "⚓",
+      "blurb": "HMS Victory and the Mary Rose.",
+      "at": [
+        50.801,
+        -1.109
+      ]
+    },
+    "WCH": {
+      "name": "Winchester Cathedral",
+      "icon": "⛪",
+      "blurb": "Jane Austen's grave and the Round Table.",
+      "at": [
+        51.0606,
+        -1.3131
+      ]
+    },
+    "BLE": {
+      "name": "Blenheim Palace",
+      "icon": "🏰",
+      "blurb": "Churchill's birthplace near Oxford.",
+      "at": [
+        51.8414,
+        -1.3611
+      ]
+    },
+    "NFO": {
+      "name": "New Forest ponies",
+      "icon": "🐴",
+      "blurb": "Ponies roaming heath and woodland.",
+      "at": [
+        50.87,
+        -1.6
+      ]
+    },
+    "DMR": {
+      "name": "Dartmoor",
+      "icon": "🪨",
+      "blurb": "Granite tors and wild moorland.",
+      "at": [
+        50.57,
+        -3.92
+      ]
+    },
+    "TIN": {
+      "name": "Tintagel",
+      "icon": "🏰",
+      "blurb": "A clifftop castle tied to King Arthur.",
+      "at": [
+        50.66,
+        -4.76
+      ]
+    },
+    "LEE": {
+      "name": "Leeds Castle",
+      "icon": "🏰",
+      "blurb": "A castle in the middle of a lake in Kent.",
+      "at": [
+        51.249,
+        0.63
+      ]
+    },
+    "RYE": {
+      "name": "Rye",
+      "icon": "🏘️",
+      "blurb": "Cobbled lanes in an old smugglers' town.",
+      "at": [
+        50.95,
+        0.73
+      ]
+    },
     "STR": {
       "name": "Stratford-upon-Avon",
       "icon": "🎭",
@@ -353,6 +488,69 @@
         -2.275
       ]
     },
+    "WHT": {
+      "name": "Whitby",
+      "icon": "🦇",
+      "blurb": "A fishing town under a ruined abbey that inspired Dracula.",
+      "at": [
+        54.486,
+        -0.615
+      ]
+    },
+    "IRO": {
+      "name": "Ironbridge Gorge",
+      "icon": "🌉",
+      "blurb": "The world's first iron bridge, in the cradle of the Industrial Revolution.",
+      "at": [
+        52.627,
+        -2.485
+      ]
+    },
+    "LIN": {
+      "name": "Lincoln Cathedral",
+      "icon": "⛪",
+      "blurb": "Once the tallest building in the world.",
+      "at": [
+        53.2343,
+        -0.5361
+      ]
+    },
+    "FOU": {
+      "name": "Fountains Abbey",
+      "icon": "⛪",
+      "blurb": "Abbey ruins in a water garden.",
+      "at": [
+        54.11,
+        -1.58
+      ]
+    },
+    "BAM": {
+      "name": "Bamburgh and the Northumberland coast",
+      "icon": "🏰",
+      "blurb": "A castle on a rock above empty beaches.",
+      "at": [
+        55.61,
+        -1.71
+      ]
+    },
+    "LND": {
+      "name": "Lindisfarne",
+      "icon": "🏝️",
+      "blurb": "A holy island cut off by the tide.",
+      "at": [
+        55.68,
+        -1.8
+      ]
+    },
+    "CHO": {
+      "name": "Castle Howard",
+      "icon": "🏰",
+      "blurb": "A baroque palace in the Howardian Hills.",
+      "at": [
+        54.12,
+        -0.91
+      ]
+    },
     "CDF": {
       "name": "Cardiff Castle",
       "icon": "🏰",
@@ -387,6 +585,60 @@
       "at": [
         51.8,
         -5.1
+      ]
+    },
+    "PMR": {
+      "name": "Portmeirion",
+      "icon": "🏘️",
+      "blurb": "An Italianate fantasy village on the estuary.",
+      "at": [
+        52.91,
+        -4.1
+      ]
+    },
+    "BRE": {
+      "name": "Brecon Beacons",
+      "icon": "⛰️",
+      "blurb": "Grassy ridges and waterfalls in south Wales.",
+      "at": [
+        51.88,
+        -3.44
+      ]
+    },
+    "STD": {
+      "name": "St Davids Cathedral",
+      "icon": "⛪",
+      "blurb": "Britain's smallest city and its cathedral.",
+      "at": [
+        51.88,
+        -5.27
+      ]
+    },
+    "CAE": {
+      "name": "Caernarfon Castle",
+      "icon": "🏰",
+      "blurb": "Edward I's mighty castle on the Menai Strait.",
+      "at": [
+        53.14,
+        -4.28
+      ]
+    },
+    "HAY": {
+      "name": "Hay-on-Wye bookshops",
+      "icon": "📚",
+      "blurb": "A small town of secondhand bookshops.",
+      "at": [
+        52.07,
+        -3.13
+      ]
+    },
+    "BPT": {
+      "name": "Big Pit coal mine",
+      "icon": "⛏️",
+      "blurb": "A trip 90 metres underground with a miner.",
+      "at": [
+        51.77,
+        -3.1
       ]
     },
     "EDI": {
@@ -506,6 +758,69 @@
         -3.2
       ]
     },
+    "MUL": {
+      "name": "Mull and Tobermory",
+      "icon": "🌈",
+      "blurb": "A Hebridean island with a harbour of painted houses.",
+      "at": [
+        56.623,
+        -6.067
+      ]
+    },
+    "CUL": {
+      "name": "Culloden battlefield",
+      "icon": "⚔️",
+      "blurb": "The moor where the last Jacobite rising was crushed in 1746.",
+      "at": [
+        57.477,
+        -4.092
+      ]
+    },
+    "KEL": {
+      "name": "Kelvingrove",
+      "icon": "🖼️",
+      "blurb": "Glasgow's great art gallery and museum.",
+      "at": [
+        55.8686,
+        -4.2906
+      ]
+    },
+    "CRG": {
+      "name": "Cairngorms",
+      "icon": "🦌",
+      "blurb": "Britain's highest plateau and its reindeer.",
+      "at": [
+        57.1,
+        -3.7
+      ]
+    },
+    "ORK": {
+      "name": "Orkney's Skara Brae",
+      "icon": "🪨",
+      "blurb": "A Stone Age village older than the pyramids.",
+      "at": [
+        59.05,
+        -3.34
+      ]
+    },
+    "EIL": {
+      "name": "Eilean Donan",
+      "icon": "🏰",
+      "blurb": "A castle on an island at three lochs' meeting.",
+      "at": [
+        57.27,
+        -5.52
+      ]
+    },
+    "ROS": {
+      "name": "Rosslyn Chapel",
+      "icon": "⛪",
+      "blurb": "A chapel of strange carvings near Edinburgh.",
+      "at": [
+        55.86,
+        -3.16
+      ]
+    },
     "BEL": {
       "name": "Belfast's Titanic Quarter",
       "icon": "🚢",
@@ -531,6 +846,33 @@
       "at": [
         55.135,
         -6.38
+      ]
+    },
+    "CAR": {
+      "name": "Carrick-a-Rede rope bridge",
+      "icon": "🌉",
+      "blurb": "A rope bridge to a tiny island.",
+      "at": [
+        55.24,
+        -6.33
+      ]
+    },
+    "DER": {
+      "name": "Derry's walls",
+      "icon": "🧱",
+      "blurb": "Complete 17th-century city walls.",
+      "at": [
+        54.996,
+        -7.32
+      ]
+    },
+    "MOU": {
+      "name": "Mourne Mountains",
+      "icon": "⛰️",
+      "blurb": "Granite peaks rolling down to the sea.",
+      "at": [
+        54.18,
+        -5.92
       ]
     },
     "PUB": {

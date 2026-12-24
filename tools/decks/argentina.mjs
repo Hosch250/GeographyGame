@@ -7,7 +7,7 @@ export const meta = {
   title: 'Argentina',
   tripDays: 8,
   templateFullDays: 6,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.70, 0.3% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.7 (mean 0.75, 0.1% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -34,13 +34,13 @@ export const areas = {
   ],
   northwest: [
     ['SLA', 'Salta', 1, 2],
-    ['CAF', 'Cafayate wine', 1, 2],
-    ['QDC', 'Quebrada de las Conchas', 1, 2],
-    ['HUM', 'Quebrada de Humahuaca', 1, 2],
-    ['PUR', 'Purmamarca\'s Hill of Seven Colours', 1, 2],
-    ['HOR', 'Hornocal', 1, 2],
-    ['SAL', 'Salinas Grandes', 1, 2],
-    ['TRN', 'Train to the Clouds', 1, 2],
+    ['CAF', 'Cafayate wine', 1, 1],
+    ['QDC', 'Quebrada de las Conchas', 1, 1],
+    ['HUM', 'Quebrada de Humahuaca', 1, 1],
+    ['PUR', 'Purmamarca\'s Hill of Seven Colours', 1, 1],
+    ['HOR', 'Hornocal', 1, 1],
+    ['SAL', 'Salinas Grandes', 1, 1],
+    ['TRN', 'Train to the Clouds', 1, 1],
     ['TUC', 'Tucumán', 1, 2],
     ['TAL', 'Talampaya', 1, 2],
     ['ISC', 'Ischigualasto', 1, 2],
@@ -67,7 +67,7 @@ export const areas = {
     ['SMA', 'San Martín de los Andes', 1, 1],
     ['SLR', 'Seven Lakes Road', 1, 1],
     ['VLA', 'Villa La Angostura', 1, 1],
-    ['ELB', 'El Bolsón', 1, 2],
+    ['ELB', 'El Bolsón', 1, 1],
   ],
   atlanticCoast: [
     ['PVA', 'Península Valdés whales', 1, 1],
@@ -77,26 +77,31 @@ export const areas = {
   ],
   patagonia: [
     ['FTE', 'El Calafate Airport', 0.5, 2],
-    ['PMO', 'Perito Moreno Glacier', 1, 2],
-    ['ICE', 'Glacier ice trekking', 1, 2],
-    ['UPS', 'Upsala Glacier cruise', 1, 2],
+    ['PMO', 'Perito Moreno Glacier', 1, 1],
+    ['ICE', 'Glacier ice trekking', 1, 1],
+    ['UPS', 'Upsala Glacier cruise', 1, 1],
     ['CHL', 'El Chaltén', 1, 2],
-    ['FTZ', 'Laguna de los Tres, Fitz Roy', 1, 2],
-    ['USH', 'Ushuaia', 1, 2],
-    ['TDF', 'Tierra del Fuego National Park', 1, 2],
-    ['BEA', 'Beagle Channel', 1, 2],
-    ['HAR', 'Martillo Island penguins', 1, 2],
+    ['FTZ', 'Laguna de los Tres, Fitz Roy', 1, 1],
+    ['USH', 'Ushuaia', 1, 1],
+    ['TDF', 'Tierra del Fuego National Park', 1, 1],
+    ['BEA', 'Beagle Channel', 1, 1],
+    ['HAR', 'Martillo Island penguins', 1, 1],
   ],
   experiences: [
     ['ASA', 'Asado', 0.5, 1, 'pm'],
     ['MAT', 'Mate', 0.5, 1],
   ],
   transport: [
-    ['$FLT', 'Domestic flight', 0.5, 2],
-    ['$BUS', 'Overnight bus', 0.5, 2],
     ['$END', 'End of the World Train', 0.5, 1],
     ['$FER', 'Buquebus', 0.5, 1],
     ['$CAR', 'Rental car', 0.5, 1],
+    ['$FBI', 'Flight Buenos Aires–Iguazú', 0.5, 1],
+    ['$FBS', 'Flight Buenos Aires–Salta', 0.5, 1],
+    ['$FBU', 'Flight Buenos Aires–Ushuaia', 0.5, 1],
+    ['$FBC', 'Flight Bariloche–El Calafate', 0.5, 1],
+    ['$BCM', 'Bus Retiro–Córdoba–Mendoza', 0.5, 2],
+    ['$BAC', 'Bus down the Atlantic coast', 0.5, 2],
+    ['$R40', 'Bus up the Ruta 40', 0.5, 1],
   ],
 };
 
@@ -116,11 +121,14 @@ export const links = [
   ['FTE', 'PMO'], ['PMO', 'ICE'], ['FTE', 'UPS'], ['FTE', 'CHL'], ['CHL', 'FTZ'], ['USH', 'TDF'], ['USH', 'BEA'],
   ['BEA', 'HAR'],
   // transport
-  ['$FLT', 'EZE'], ['$FLT', 'MDZ'], ['$FLT', 'FTE'], ['$FLT', 'USH'], ['$FLT', 'BRC'], ['$FLT', 'IGU'],
-  ['$FLT', 'SLA'], ['$FLT', 'COR'], ['$FLT', 'PVA'], ['$BUS', 'EZE'], ['$BUS', 'MDZ'], ['$BUS', 'COR'],
-  ['$BUS', 'SLA'], ['$BUS', 'BRC'], ['$BUS', 'MDQ'], ['$BUS', 'CHL'], ['$BUS', 'PVA'], ['$END', 'USH'],
+  
+  ['$END', 'USH'],
   ['$END', 'TDF'], ['$FER', 'EZE'], ['$FER', 'PDM'], ['$CAR', 'SLA'], ['$CAR', 'MDZ'], ['$CAR', 'BRC'],
   ['$CAR', 'PVA'], ['$CAR', 'FTE'],
+  // retune: transport lines and new links
+  ['$FBI', 'EZE'], ['$FBI', 'IGU'], ['$FBS', 'EZE'], ['$FBS', 'SLA'], ['$FBU', 'EZE'], ['$FBU', 'USH'], ['$FBC', 'BRC'],
+  ['$FBC', 'FTE'], ['$BCM', 'buenosAires'], ['$BCM', 'cordoba'], ['$BCM', 'cuyo'], ['$BAC', 'buenosAires'], ['$BAC', 'MDQ'], ['$BAC', 'PVA'],
+  ['$BAC', 'GAI'], ['$R40', 'lakeDistrict'], ['$R40', 'CHL'], ['$R40', 'FTZ'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

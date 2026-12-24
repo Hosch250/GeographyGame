@@ -63,5 +63,7 @@
   "$OKA": { "icon": "🏍️", "blurb": "Motorbike taxis." },
   "$KEK": { "icon": "🛺", "blurb": "Tricycles." },
   "$TRN": { "icon": "🚆", "blurb": "Train." },
-  "$DOM": { "icon": "✈️", "blurb": "Flights." }
+  "$FLA": { "icon": "✈️", "blurb": "An hour north to the capital.", "at": null },
+  "$FAK": { "icon": "✈️", "blurb": "North to the old Hausa city.", "at": null },
+  "$FLC": { "icon": "✈️", "blurb": "East along the coast to Calabar.", "at": null }
 }

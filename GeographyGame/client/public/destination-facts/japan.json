@@ -101,6 +101,24 @@
         139.79
       ]
     },
+    "UEN": {
+      "name": "Ueno Park museums",
+      "icon": "🏛️",
+      "blurb": "The National Museum, a zoo and temples in one park.",
+      "at": [
+        35.715,
+        139.774
+      ]
+    },
+    "GGB": {
+      "name": "Golden Gai bars",
+      "icon": "🍶",
+      "blurb": "Tiny bars of six seats each in Shinjuku's back alleys.",
+      "at": [
+        35.694,
+        139.704
+      ]
+    },
     "FUJ": {
       "name": "Mount Fuji and the Five Lakes",
       "icon": "🗻",
@@ -200,6 +218,15 @@
         135.775
       ]
     },
+    "NKM": {
+      "name": "Nishiki Market",
+      "icon": "🍡",
+      "blurb": "Kyoto's kitchen: a covered street of pickles, tofu and sweets.",
+      "at": [
+        35.005,
+        135.765
+      ]
+    },
     "KIX": {
       "name": "Kansai Airport",
       "icon": "✈️",
@@ -281,6 +308,15 @@
         135.1955
       ]
     },
+    "ARI": {
+      "name": "Arima Onsen",
+      "icon": "♨️",
+      "blurb": "One of Japan's oldest hot spring towns, with golden water.",
+      "at": [
+        34.797,
+        135.248
+      ]
+    },
     "TAK": {
       "name": "Takayama",
       "icon": "🏘️",
@@ -344,6 +380,15 @@
         137.58
       ]
     },
+    "KMK": {
+      "name": "Kamikōchi",
+      "icon": "🏔️",
+      "blurb": "A valley of clear rivers under the Northern Alps.",
+      "at": [
+        36.249,
+        137.638
+      ]
+    },
     "HIR": {
       "name": "Hiroshima Peace Park",
       "icon": "🕊️",
@@ -398,6 +443,15 @@
         132.6855
       ]
     },
+    "ONO": {
+      "name": "Onomichi and the Shimanami Kaidō",
+      "icon": "🚲",
+      "blurb": "A cycling road over bridges across the Inland Sea islands.",
+      "at": [
+        34.409,
+        133.205
+      ]
+    },
     "FUK": {
       "name": "Fukuoka yatai",
       "icon": "🍜",
@@ -450,6 +504,15 @@
       "at": [
         26.2124,
         127.6809
+      ]
+    },
+    "TKG": {
+      "name": "Takachiho Gorge",
+      "icon": "🚣",
+      "blurb": "Rowing under a waterfall in a basalt gorge of legends.",
+      "at": [
+        32.703,
+        131.3
       ]
     },
     "SAP": {
@@ -515,6 +578,15 @@
         140.53
       ]
     },
+    "HMM": {
+      "name": "Hakodate morning market",
+      "icon": "🦀",
+      "blurb": "Crab, squid and sea urchin bowls by the harbour.",
+      "at": [
+        41.773,
+        140.726
+      ]
+    },
     "ONS": {
       "name": "Ryokan and onsen night",
       "icon": "♨️",
@@ -542,11 +614,6 @@
         139.7
       ]
     },
-    "$SHI": {
-      "name": "Shinkansen",
-      "icon": "🚄",
-      "blurb": "Bullet trains."
-    },
     "$JRP": {
       "name": "JR Pass local train",
       "icon": "🚆",
@@ -557,15 +624,30 @@
       "icon": "⛴️",
       "blurb": "Ferries."
     },
-    "$FLT": {
-      "name": "Domestic flight",
-      "icon": "✈️",
-      "blurb": "Domestic flights."
-    },
     "$NBS": {
       "name": "Night bus",
       "icon": "🚌",
       "blurb": "Night buses."
+    },
+    "$TSS": {
+      "name": "Tōkaidō–San'yō Shinkansen",
+      "icon": "🚄",
+      "blurb": "The bullet train from Tokyo past Fuji to Kyoto, Osaka, Hiroshima and Fukuoka."
+    },
+    "$HKS": {
+      "name": "Hokuriku Shinkansen",
+      "icon": "🚄",
+      "blurb": "The bullet train over the mountains to Kanazawa."
+    },
+    "$THS": {
+      "name": "Tōhoku Shinkansen",
+      "icon": "🚄",
+      "blurb": "The bullet train north to Sendai and on to Hokkaido."
+    },
+    "$FHF": {
+      "name": "Domestic flight",
+      "icon": "✈️",
+      "blurb": "Flights from Haneda to Fukuoka and Okinawa."
     }
   }
 }

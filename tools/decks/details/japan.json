@@ -59,9 +59,19 @@
   "ONS": { "icon": "♨️", "blurb": "A night at a ryokan.", "at": [35.2400, 139.0500] },
   "SUM": { "icon": "🤼", "blurb": "A sumo tournament.", "at": [35.6970, 139.7930] },
   "KAR": { "icon": "🎤", "blurb": "Sing in a private room.", "at": [35.6600, 139.7000] },
-  "$SHI": { "icon": "🚄", "blurb": "Bullet trains." },
   "$JRP": { "icon": "🚆", "blurb": "Local trains." },
   "$FER": { "icon": "⛴️", "blurb": "Ferries." },
-  "$FLT": { "icon": "✈️", "blurb": "Domestic flights." },
-  "$NBS": { "icon": "🚌", "blurb": "Night buses." }
+  "$NBS": { "icon": "🚌", "blurb": "Night buses." },
+  "UEN": { "icon": "🏛️", "blurb": "The National Museum, a zoo and temples in one park.", "at": [35.7150, 139.7740] },
+  "GGB": { "icon": "🍶", "blurb": "Tiny bars of six seats each in Shinjuku's back alleys.", "at": [35.6940, 139.7040] },
+  "NKM": { "icon": "🍡", "blurb": "Kyoto's kitchen: a covered street of pickles, tofu and sweets.", "at": [35.0050, 135.7650] },
+  "ARI": { "icon": "♨️", "blurb": "One of Japan's oldest hot spring towns, with golden water.", "at": [34.7970, 135.2480] },
+  "KMK": { "icon": "🏔️", "blurb": "A valley of clear rivers under the Northern Alps.", "at": [36.2490, 137.6380] },
+  "ONO": { "icon": "🚲", "blurb": "A cycling road over bridges across the Inland Sea islands.", "at": [34.4090, 133.2050] },
+  "HMM": { "icon": "🦀", "blurb": "Crab, squid and sea urchin bowls by the harbour.", "at": [41.7730, 140.7260] },
+  "TKG": { "icon": "🚣", "blurb": "Rowing under a waterfall in a basalt gorge of legends.", "at": [32.7030, 131.3000] },
+  "$TSS": { "icon": "🚄", "blurb": "The bullet train from Tokyo past Fuji to Kyoto, Osaka, Hiroshima and Fukuoka.", "at": null },
+  "$HKS": { "icon": "🚄", "blurb": "The bullet train over the mountains to Kanazawa.", "at": null },
+  "$THS": { "icon": "🚄", "blurb": "The bullet train north to Sendai and on to Hokkaido.", "at": null },
+  "$FHF": { "icon": "✈️", "blurb": "Flights from Haneda to Fukuoka and Okinawa.", "at": null }
 }

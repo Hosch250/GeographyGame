@@ -59,8 +59,19 @@
   "HOR": { "icon": "🐎", "blurb": "Horse safari.", "at": [-0.6000, 30.9700] },
   "EQU": { "icon": "🌐", "blurb": "Equator.", "at": [0.0000, 32.0000] },
   "$BOD": { "icon": "🏍️", "blurb": "Moto taxi." },
-  "$MAT": { "icon": "🚐", "blurb": "Minibus." },
-  "$AER": { "icon": "🛩️", "blurb": "Flight." },
-  "$SAF": { "icon": "🚐", "blurb": "Safari van." },
-  "$FER": { "icon": "⛴️", "blurb": "Ferry." }
+  "$FER": { "icon": "⛴️", "blurb": "Ferry." },
+  "BAH": { "icon": "🛐", "blurb": "Africa's mother temple of the Bahá'í faith on Kikaya Hill.", "at": [0.3760, 32.5600] },
+  "SUN": { "icon": "🌅", "blurb": "A boat on the young Nile as the sun goes down.", "at": [0.4400, 33.2000] },
+  "NYE": { "icon": "🎨", "blurb": "Ancient red and white paintings under granite boulders.", "at": [1.4900, 33.8900] },
+  "PAT": { "icon": "🏰", "blurb": "Samuel Baker's fort on a rocky hill, once a slave traders' camp.", "at": [3.0100, 32.3200] },
+  "TKP": { "icon": "👑", "blurb": "The hilltop palace of the young king of Toro above Fort Portal.", "at": [0.6650, 30.2750] },
+  "NKU": { "icon": "🐒", "blurb": "A crater lake in forest full of colobus monkeys.", "at": [0.5200, 30.3000] },
+  "MUT": { "icon": "🛶", "blurb": "Paddling among islands under the Virunga volcanoes.", "at": [-1.2200, 29.6800] },
+  "IGO": { "icon": "🐄", "blurb": "The culture of the Ankole cattle keepers, near Mbarara.", "at": [-0.6200, 30.7700] },
+  "$MJI": { "icon": "🚐", "blurb": "Minibuses east to Jinja and the source of the Nile.", "at": null },
+  "$MFP": { "icon": "🚐", "blurb": "Minibuses west to Fort Portal and the crater lakes.", "at": null },
+  "$MMB": { "icon": "🚐", "blurb": "Minibuses south-west past Lake Mburo to Mbarara.", "at": null },
+  "$FKI": { "icon": "🛩️", "blurb": "A light plane to the remote valley in the far north-east.", "at": null },
+  "$FWP": { "icon": "🛩️", "blurb": "Light planes to Queen Elizabeth and Bwindi's airstrips.", "at": null },
+  "$SVA": { "icon": "🚐", "blurb": "A pop-top van from Kibale through Queen Elizabeth and Ishasha to Bwindi.", "at": null }
 }

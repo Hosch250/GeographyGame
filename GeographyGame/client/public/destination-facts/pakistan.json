@@ -92,6 +92,51 @@
         73.08
       ]
     },
+    "RWL": {
+      "name": "Rawal Lake",
+      "icon": "🚣",
+      "blurb": "A reservoir with boats and a view garden below the Margallas.",
+      "at": [
+        33.7,
+        73.13
+      ]
+    },
+    "PIR": {
+      "name": "Pir Sohawa",
+      "icon": "🌄",
+      "blurb": "A hilltop lookout with restaurants above the city.",
+      "at": [
+        33.77,
+        73.09
+      ]
+    },
+    "GOL": {
+      "name": "Golra Sharif",
+      "icon": "🕌",
+      "blurb": "A Sufi shrine where qawwali is sung on Thursday nights.",
+      "at": [
+        33.699,
+        72.985
+      ]
+    },
+    "NHM": {
+      "name": "Natural History Museum",
+      "icon": "🦕",
+      "blurb": "Fossils, gemstones and a whale skeleton.",
+      "at": [
+        33.69,
+        73.08
+      ]
+    },
+    "SAD": {
+      "name": "Shah Allah Ditta caves",
+      "icon": "🕳️",
+      "blurb": "Buddhist meditation caves and a banyan tree in an old village.",
+      "at": [
+        33.71,
+        72.95
+      ]
+    },
     "LHE": {
       "name": "Lahore Airport",
       "icon": "✈️",
@@ -162,6 +207,42 @@
       "at": [
         31.5867,
         74.3108
+      ]
+    },
+    "LMU": {
+      "name": "Lahore Museum",
+      "icon": "🏛️",
+      "blurb": "Gandhara sculpture, including the Fasting Buddha, behind Kipling's cannon.",
+      "at": [
+        31.568,
+        74.308
+      ]
+    },
+    "ANK": {
+      "name": "Anarkali Bazaar",
+      "icon": "🛍️",
+      "blurb": "One of South Asia's oldest markets, named after a legendary dancer.",
+      "at": [
+        31.566,
+        74.311
+      ]
+    },
+    "JTM": {
+      "name": "Jahangir's Tomb",
+      "icon": "🕌",
+      "blurb": "A Mughal emperor's tomb of inlaid marble and minarets.",
+      "at": [
+        31.622,
+        74.302
+      ]
+    },
+    "SHH": {
+      "name": "Shahi Hammam",
+      "icon": "♨️",
+      "blurb": "A 17th-century Persian bathhouse covered in frescoes.",
+      "at": [
+        31.583,
+        74.323
       ]
     },
     "KHI": {
@@ -236,6 +317,42 @@
         67.013
       ]
     },
+    "TOO": {
+      "name": "Tooba Mosque",
+      "icon": "🕌",
+      "blurb": "A mosque with one of the world's largest single-span domes.",
+      "at": [
+        24.813,
+        67.056
+      ]
+    },
+    "MAN": {
+      "name": "Manora Island",
+      "icon": "🏝️",
+      "blurb": "A short ferry to a lighthouse, a temple and a beach.",
+      "at": [
+        24.8,
+        66.98
+      ]
+    },
+    "CRB": {
+      "name": "Crab boat dinner",
+      "icon": "🦀",
+      "blurb": "Crabbing in the harbour, then eating the catch on board.",
+      "at": [
+        24.83,
+        66.99
+      ]
+    },
+    "PGR": {
+      "name": "Port Grand",
+      "icon": "🍢",
+      "blurb": "A food street built on an old wharf.",
+      "at": [
+        24.844,
+        66.992
+      ]
+    },
     "PEW": {
       "name": "Peshawar Airport",
       "icon": "✈️",
@@ -281,6 +398,24 @@
         71.5448
       ]
     },
+    "BHI": {
+      "name": "Bala Hisar",
+      "icon": "🏰",
+      "blurb": "A massive fort above the old city, gateway to the Khyber.",
+      "at": [
+        34.012,
+        71.565
+      ]
+    },
+    "TKB": {
+      "name": "Takht-i-Bahi",
+      "icon": "🛕",
+      "blurb": "A Buddhist monastery on a hilltop, one of Gandhara's best preserved.",
+      "at": [
+        34.286,
+        71.946
+      ]
+    },
     "MLT": {
       "name": "Shrines of Multan",
       "icon": "🔷",
@@ -306,6 +441,15 @@
       "at": [
         29.377,
         71.687
+      ]
+    },
+    "DMH": {
+      "name": "Darbar Mahal, Bahawalpur",
+      "icon": "🏛️",
+      "blurb": "A red-and-white palace of the nawabs of Bahawalpur.",
+      "at": [
+        29.394,
+        71.69
       ]
     },
     "TXL": {
@@ -407,25 +551,98 @@
         67.9046
       ]
     },
-    "$PIA": {
-      "name": "PIA flight",
+    "FMN": {
+      "name": "Fairy Meadows and Nanga Parbat",
+      "icon": "🏔️",
+      "blurb": "A meadow camp facing the world's ninth-highest peak.",
+      "at": [
+        35.39,
+        74.58
+      ]
+    },
+    "NRN": {
+      "name": "Naran and Lake Saiful Muluk",
+      "icon": "🏞️",
+      "blurb": "A legendary alpine lake in the Kaghan Valley.",
+      "at": [
+        34.88,
+        73.69
+      ]
+    },
+    "SKD": {
+      "name": "Skardu and Shangrila Lake",
+      "icon": "🏞️",
+      "blurb": "A lake resort in Baltistan, gateway to the Karakoram's giants.",
+      "at": [
+        35.42,
+        75.62
+      ]
+    },
+    "DEO": {
+      "name": "Deosai Plains",
+      "icon": "🐻",
+      "blurb": "A high plateau of wildflowers and brown bears.",
+      "at": [
+        35.04,
+        75.48
+      ]
+    },
+    "NEE": {
+      "name": "Neelum Valley",
+      "icon": "🌲",
+      "blurb": "A forested river valley along the Line of Control.",
+      "at": [
+        34.58,
+        73.9
+      ]
+    },
+    "THR": {
+      "name": "Thar desert at Mithi",
+      "icon": "🏜️",
+      "blurb": "Dunes, peacocks and Hindu temples in the Thar.",
+      "at": [
+        24.74,
+        69.8
+      ]
+    },
+    "RNK": {
+      "name": "Ranikot Fort",
+      "icon": "🧱",
+      "blurb": "The Great Wall of Sindh, one of the world's largest forts.",
+      "at": [
+        25.89,
+        67.91
+      ]
+    },
+    "$ML1": {
+      "name": "Pakistan Railways ML-1",
+      "icon": "🚆",
+      "blurb": "The main line from Karachi through Multan, Lahore and Rawalpindi to Peshawar."
+    },
+    "$PTR": {
+      "name": "PIA trunk route",
       "icon": "✈️",
-      "blurb": "Pakistan International Airlines between the cities."
+      "blurb": "Flights between Karachi, Lahore and Islamabad."
     },
-    "$TRN": {
-      "name": "Pakistan Railways train",
-      "icon": "🚂",
-      "blurb": "Trains on the British-built line from Karachi to Peshawar."
+    "$FSK": {
+      "name": "Flight to Skardu",
+      "icon": "✈️",
+      "blurb": "A flight past Nanga Parbat into Baltistan."
     },
-    "$MWY": {
-      "name": "Motorway coach",
+    "$M21": {
+      "name": "Coach on the M-2 and M-1",
       "icon": "🚌",
-      "blurb": "Express coaches on the M-2 and the other motorways."
+      "blurb": "Motorway coaches from Lahore to Islamabad and Peshawar."
     },
-    "$RKS": {
-      "name": "Rickshaw",
+    "$KKH": {
+      "name": "Karakoram Highway coach",
+      "icon": "🚌",
+      "blurb": "Coaches north up the Karakoram Highway into the mountain valleys."
+    },
+    "$RMK": {
+      "name": "Rickshaw to Makli",
       "icon": "🛺",
-      "blurb": "Motor rickshaws through the bazaars."
+      "blurb": "A rickshaw out of Karachi towards Thatta and its necropolis."
     }
   }
 }

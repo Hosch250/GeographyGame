@@ -61,8 +61,11 @@
   "BEL": { "icon": "🏔️", "blurb": "The highest peak of the Altai.", "at": [49.8000, 86.5900] },
   "MAR": { "icon": "🏞️", "blurb": "A remote mountain lake.", "at": [48.7500, 85.7500] },
   "$TAL": { "icon": "🚄", "blurb": "Spanish-built trains between the cities." },
-  "$SLP": { "icon": "🛏️", "blurb": "Sleeper trains across the steppe." },
   "$MAR": { "icon": "🚐", "blurb": "Shared minibuses." },
-  "$DOM": { "icon": "🛫", "blurb": "Domestic flights over the vast country." },
-  "$OFF": { "icon": "🚙", "blurb": "Off-road jeeps for the desert." }
+  "$OFF": { "icon": "🚙", "blurb": "Off-road jeeps for the desert." },
+  "$SAB": { "icon": "🚆", "blurb": "Overnight north across the steppe past Lake Balkhash.", "at": null },
+  "$SAT": { "icon": "🚆", "blurb": "West along the old Turkestan line to the Aral Sea.", "at": null },
+  "$FAK": { "icon": "✈️", "blurb": "Across the country to the Caspian.", "at": null },
+  "$FAL": { "icon": "✈️", "blurb": "East to the mountains on the Russian border.", "at": null },
+  "$TBU": { "icon": "🚆", "blurb": "North from Astana to the pine forests and lakes at Shchuchinsk.", "at": null }
 }

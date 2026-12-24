@@ -64,8 +64,18 @@
   "FON": { "icon": "🫕", "blurb": "Fondue.", "at": [46.5820, 7.0830] },
   "SKI": { "icon": "⛷️", "blurb": "Ski day.", "at": [46.0100, 7.7500] },
   "$GEX": { "icon": "🚂", "blurb": "Glacier Express." },
-  "$BEX": { "icon": "🚂", "blurb": "Bernina Express." },
   "$GPX": { "icon": "🚂", "blurb": "GoldenPass." },
-  "$SBB": { "icon": "🚆", "blurb": "Train." },
-  "$BOA": { "icon": "⛴️", "blurb": "Steamer." }
+  "$BOA": { "icon": "⛴️", "blurb": "Steamer." },
+  "FRA": { "icon": "🪟", "blurb": "Five tall stained-glass windows by Marc Chagall.", "at": [47.3700, 8.5410] },
+  "BUR": { "icon": "🛗", "blurb": "A cliff walk and Europe's fastest outdoor lift above Lake Lucerne.", "at": [46.9960, 8.3800] },
+  "HAK": { "icon": "🚞", "blurb": "A funicular to a viewpoint over Interlaken's two lakes.", "at": [46.6970, 7.8510] },
+  "BAL": { "icon": "🛖", "blurb": "Farmhouses from all over Switzerland, rebuilt in a park.", "at": [46.7510, 8.0670] },
+  "ZPK": { "icon": "🎨", "blurb": "A wave-shaped museum holding thousands of Klee's works.", "at": [46.9490, 7.4740] },
+  "CWV": { "icon": "🎩", "blurb": "Charlie Chaplin's last home, now a museum.", "at": [46.4730, 6.8370] },
+  "SOG": { "icon": "🏘️", "blurb": "A stone village on a terrace above the Bregaglia valley.", "at": [46.3420, 9.5380] },
+  "MTG": { "icon": "🧊", "blurb": "A walk up to the snout of a retreating glacier.", "at": [46.4400, 9.9300] },
+  "$IC1": { "icon": "🚆", "blurb": "The main intercity line across the Swiss plateau.", "at": null },
+  "$GOT": { "icon": "🚆", "blurb": "Through the Gotthard base tunnel from Zurich and Lucerne to Ticino.", "at": null },
+  "$LOE": { "icon": "🚆", "blurb": "Through the Lötschberg tunnel from Bern and Interlaken to the Valais.", "at": null },
+  "$BEX": { "icon": "🚞", "blurb": "The red train over the Bernina Pass from St Moritz to Lugano.", "at": null }
 }

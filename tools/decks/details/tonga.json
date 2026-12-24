@@ -52,8 +52,10 @@
   "ECA": { "icon": "🕳️", "blurb": "Cliffs and caves.", "at": [-21.4000, -174.9100] },
   "NIU": { "icon": "🏝️", "blurb": "Remote island.", "at": [-15.9600, -173.7700] },
   "NFO": { "icon": "🥫", "blurb": "Tin Can Island.", "at": [-15.6000, -175.6300] },
-  "$FER": { "icon": "⛴️", "blurb": "Ferry." },
-  "$DOM": { "icon": "🛩️", "blurb": "Flight." },
   "$YAC": { "icon": "⛵", "blurb": "Yacht." },
-  "$TAX": { "icon": "🚕", "blurb": "Taxi." }
+  "$TAX": { "icon": "🚕", "blurb": "Taxi." },
+  "$FHV": { "icon": "⛴️", "blurb": "The overnight ferry north through the island groups.", "at": null },
+  "$FEU": { "icon": "⛴️", "blurb": "Two hours across to the oldest island.", "at": null },
+  "$FTV": { "icon": "✈️", "blurb": "An hour north to Vava'u.", "at": null },
+  "$FNI": { "icon": "✈️", "blurb": "A rare flight far north to Niuatoputapu.", "at": null }
 }

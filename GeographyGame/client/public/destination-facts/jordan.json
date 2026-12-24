@@ -119,6 +119,24 @@
         35.93
       ]
     },
+    "WJC": {
+      "name": "Wild Jordan Center",
+      "icon": "🌿",
+      "blurb": "A café and nature centre with views over the old city.",
+      "at": [
+        31.954,
+        35.933
+      ]
+    },
+    "NYM": {
+      "name": "Nymphaeum",
+      "icon": "⛲",
+      "blurb": "A Roman public fountain in downtown Amman.",
+      "at": [
+        31.95,
+        35.933
+      ]
+    },
     "JER": {
       "name": "Jerash",
       "icon": "🏛️",
@@ -200,6 +218,15 @@
         36.82
       ]
     },
+    "IAA": {
+      "name": "Iraq al-Amir",
+      "icon": "🏛️",
+      "blurb": "A Hellenistic palace of huge stone blocks west of Amman.",
+      "at": [
+        31.913,
+        35.752
+      ]
+    },
     "DSF": {
       "name": "Floating in the Dead Sea",
       "icon": "🏊",
@@ -272,6 +299,15 @@
         35.623
       ]
     },
+    "LOT": {
+      "name": "Lot's Cave",
+      "icon": "🕳️",
+      "blurb": "A Byzantine monastery round the cave of Lot.",
+      "at": [
+        31.048,
+        35.497
+      ]
+    },
     "KER": {
       "name": "Kerak Castle",
       "icon": "🏰",
@@ -324,6 +360,15 @@
       "at": [
         30.6,
         35.5
+      ]
+    },
+    "WHS": {
+      "name": "Wadi Hasa hike",
+      "icon": "🥾",
+      "blurb": "Wading up a canyon of hot springs and palms.",
+      "at": [
+        30.95,
+        35.53
       ]
     },
     "SIQ": {
@@ -423,6 +468,24 @@
       "at": [
         30.321,
         35.477
+      ]
+    },
+    "PKC": {
+      "name": "Petra Kitchen cooking class",
+      "icon": "🍲",
+      "blurb": "Cooking mezze and maqluba with local cooks.",
+      "at": [
+        30.323,
+        35.479
+      ]
+    },
+    "JHA": {
+      "name": "Jabal Haroun",
+      "icon": "⛰️",
+      "blurb": "A long climb to Aaron's tomb on Petra's highest peak.",
+      "at": [
+        30.317,
+        35.404
       ]
     },
     "JEE": {
@@ -551,6 +614,15 @@
         34.995
       ]
     },
+    "BER": {
+      "name": "Berenice beach",
+      "icon": "🏖️",
+      "blurb": "A beach club with a house reef on the Red Sea.",
+      "at": [
+        29.45,
+        34.974
+      ]
+    },
     "$JET": {
       "name": "JETT bus",
       "icon": "🚌",
@@ -570,6 +642,16 @@
       "name": "Hejaz Railway",
       "icon": "🚂",
       "blurb": "Ottoman railway."
+    },
+    "$MDH": {
+      "name": "Minibus down the Desert Highway",
+      "icon": "🚐",
+      "blurb": "Minibuses south from Wadi Musa to Rum and the Red Sea."
+    },
+    "$FAA": {
+      "name": "Flight Amman–Aqaba",
+      "icon": "✈️",
+      "blurb": "A short hop south to the Red Sea."
     }
   }
 }

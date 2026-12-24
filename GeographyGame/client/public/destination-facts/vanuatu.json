@@ -182,6 +182,78 @@
         168.38
       ]
     },
+    "HAN": {
+      "name": "Seafront handicraft market",
+      "icon": "🧺",
+      "blurb": "Carvings, baskets and island dresses by the harbour.",
+      "at": [
+        -17.74,
+        168.311
+      ]
+    },
+    "HAV": {
+      "name": "Havannah Harbour",
+      "icon": "⚓",
+      "blurb": "A calm north-west bay where US warships gathered in the Second World War.",
+      "at": [
+        -17.56,
+        168.29
+      ]
+    },
+    "PAN": {
+      "name": "Pango Point reef walk",
+      "icon": "🐠",
+      "blurb": "Snorkel off the rocky point at the end of the Pango road.",
+      "at": [
+        -17.77,
+        168.28
+      ]
+    },
+    "TAK": {
+      "name": "Takara hot springs",
+      "icon": "♨️",
+      "blurb": "Warm mud pools beside a black-sand beach on the north coast.",
+      "at": [
+        -17.53,
+        168.52
+      ]
+    },
+    "IFI": {
+      "name": "Ifira Island",
+      "icon": "🏝️",
+      "blurb": "A short boat across the harbour to a village island.",
+      "at": [
+        -17.75,
+        168.3
+      ]
+    },
+    "ACM": {
+      "name": "Aelan chocolate makers",
+      "icon": "🍫",
+      "blurb": "Bean-to-bar chocolate from island cacao.",
+      "at": [
+        -17.74,
+        168.31
+      ]
+    },
+    "RRD": {
+      "name": "Efate Ring Road drive",
+      "icon": "🚙",
+      "blurb": "A day round the island past villages and beaches.",
+      "at": [
+        -17.6,
+        168.4
+      ]
+    },
+    "MGL": {
+      "name": "Mangaliliu village",
+      "icon": "🛶",
+      "blurb": "The village whose canoes go out to Roi Mata's Hat Island.",
+      "at": [
+        -17.62,
+        168.18
+      ]
+    },
     "TAN": {
       "name": "Tanna",
       "icon": "🌋",
@@ -270,6 +342,33 @@
       "at": [
         -19.5,
         169.3
+      ]
+    },
+    "LEN": {
+      "name": "Lenakel market",
+      "icon": "🥥",
+      "blurb": "Tanna's main market of root crops and kava.",
+      "at": [
+        -19.53,
+        169.27
+      ]
+    },
+    "WGR": {
+      "name": "White Grass ocean cliffs",
+      "icon": "🌊",
+      "blurb": "Wild horses graze above the blowholes on the west coast.",
+      "at": [
+        -19.46,
+        169.23
+      ]
+    },
+    "LWF": {
+      "name": "Lenuanatuan waterfall",
+      "icon": "💦",
+      "blurb": "A jungle walk to a swimming hole below the falls.",
+      "at": [
+        -19.5,
+        169.33
       ]
     },
     "SON": {
@@ -378,6 +477,60 @@
       "at": [
         -15.05,
         166.87
+      ]
+    },
+    "LOR": {
+      "name": "Loru coconut crabs",
+      "icon": "🦀",
+      "blurb": "A forest reserve where giant coconut crabs live.",
+      "at": [
+        -15.27,
+        167.2
+      ]
+    },
+    "RAT": {
+      "name": "Ratua Island",
+      "icon": "🏝️",
+      "blurb": "A private island of restored Javanese houses off Santo.",
+      "at": [
+        -15.59,
+        167.18
+      ]
+    },
+    "PBA": {
+      "name": "Peterson Bay",
+      "icon": "🛶",
+      "blurb": "Paddle up a clear freshwater river to a blue pool.",
+      "at": [
+        -15.38,
+        167.2
+      ]
+    },
+    "TUB": {
+      "name": "Turtle Bay",
+      "icon": "🐢",
+      "blurb": "A quiet bay of turtles and calm water.",
+      "at": [
+        -15.38,
+        167.18
+      ]
+    },
+    "ULM": {
+      "name": "Luganville market",
+      "icon": "🥥",
+      "blurb": "Fruit, root crops and island cooking by the main road.",
+      "at": [
+        -15.52,
+        167.17
+      ]
+    },
+    "QHU": {
+      "name": "WWII Quonset huts",
+      "icon": "🪖",
+      "blurb": "The half-pipe huts left when the US base closed.",
+      "at": [
+        -15.51,
+        167.18
       ]
     },
     "PEN": {
@@ -524,30 +677,126 @@
         167.8
       ]
     },
-    "$AIR": {
-      "name": "Air Vanuatu flight",
-      "icon": "🛩️",
-      "blurb": "Flight."
+    "MEW": {
+      "name": "Melsisi waterfalls, Pentecost",
+      "icon": "💦",
+      "blurb": "Falls and pools on Pentecost's west coast.",
+      "at": [
+        -15.77,
+        168.17
+      ]
     },
-    "$CAR": {
-      "name": "Cargo boat",
-      "icon": "🚢",
-      "blurb": "Cargo boat."
+    "URI": {
+      "name": "Uripiv Island, Malekula",
+      "icon": "🐢",
+      "blurb": "A small island with a turtle project off Malekula.",
+      "at": [
+        -16.07,
+        167.44
+      ]
+    },
+    "ERR": {
+      "name": "Erromango's kauri forest",
+      "icon": "🌲",
+      "blurb": "Giant kauri trees and skull caves on a quiet southern island.",
+      "at": [
+        -18.8,
+        169.15
+      ]
+    },
+    "LAM": {
+      "name": "Lamen Bay turtles, Epi",
+      "icon": "🐢",
+      "blurb": "Swim with turtles in the bay where the dugongs graze.",
+      "at": [
+        -16.6,
+        168.17
+      ]
+    },
+    "PSW": {
+      "name": "Port Sandwich, Malekula",
+      "icon": "⚓",
+      "blurb": "A deep harbour among Malekula's south-east villages.",
+      "at": [
+        -16.43,
+        167.77
+      ]
+    },
+    "RNN": {
+      "name": "Ranon black sand, Ambrym",
+      "icon": "🖤",
+      "blurb": "Carved tamtam drums on a black-sand beach.",
+      "at": [
+        -16.15,
+        168.14
+      ]
+    },
+    "VLW": {
+      "name": "Sasara waterfalls, Vanua Lava",
+      "icon": "💦",
+      "blurb": "Waterfalls straight into the sea in the Banks Islands.",
+      "at": [
+        -13.83,
+        167.45
+      ]
+    },
+    "LET": {
+      "name": "Lake Letas, Gaua",
+      "icon": "🌋",
+      "blurb": "Vanuatu's largest lake, under a smoking volcano.",
+      "at": [
+        -14.27,
+        167.53
+      ]
+    },
+    "LOL": {
+      "name": "Lolowai, Ambae",
+      "icon": "⚓",
+      "blurb": "A crater harbour on the island of the green lake.",
+      "at": [
+        -15.29,
+        168
+      ]
     },
     "$MIN": {
       "name": "Minibus",
       "icon": "🚐",
       "blurb": "Minibus."
     },
-    "$BAN": {
-      "name": "Banana boat",
-      "icon": "🚤",
-      "blurb": "Banana boat."
+    "$FVT": {
+      "name": "Flight Vila–Tanna",
+      "icon": "✈️",
+      "blurb": "Air Vanuatu south to Tanna and on to Aneityum."
     },
-    "$TRU": {
-      "name": "Truck taxi",
-      "icon": "🛻",
-      "blurb": "Truck taxi."
+    "$FVS": {
+      "name": "Flight Vila–Santo",
+      "icon": "✈️",
+      "blurb": "Air Vanuatu north to Luganville."
+    },
+    "$FSB": {
+      "name": "Flight Santo–Banks Islands",
+      "icon": "✈️",
+      "blurb": "A Twin Otter north to the Banks Islands."
+    },
+    "$CBV": {
+      "name": "Cargo boat Vila–Malekula–Santo",
+      "icon": "🚢",
+      "blurb": "A slow inter-island boat north via Epi and Malekula to Luganville."
+    },
+    "$FVA": {
+      "name": "Flight to Ambrym",
+      "icon": "✈️",
+      "blurb": "A small plane to the island of volcanoes."
+    },
+    "$FPE": {
+      "name": "Flight to Pentecost",
+      "icon": "✈️",
+      "blurb": "A grass airstrip near the land-diving towers."
+    },
+    "$FAM": {
+      "name": "Flight to Ambae",
+      "icon": "✈️",
+      "blurb": "East from Santo to the island of the crater lakes."
     }
   }
 }

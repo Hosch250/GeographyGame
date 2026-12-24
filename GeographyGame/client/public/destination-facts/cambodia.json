@@ -191,6 +191,33 @@
         103.856
       ]
     },
+    "ANM": {
+      "name": "Angkor Night Market",
+      "icon": "🏮",
+      "blurb": "Stalls of silk, carvings and street snacks after dark.",
+      "at": [
+        13.354,
+        103.851
+      ]
+    },
+    "ANN": {
+      "name": "Angkor National Museum",
+      "icon": "🏛️",
+      "blurb": "Khmer statues and a gallery of a thousand Buddhas.",
+      "at": [
+        13.367,
+        103.859
+      ]
+    },
+    "PTB": {
+      "name": "Prek Toal bird sanctuary",
+      "icon": "🦢",
+      "blurb": "Storks, pelicans and ibises nesting on the Tonlé Sap.",
+      "at": [
+        13.17,
+        103.65
+      ]
+    },
     "PNH": {
       "name": "Techo Airport",
       "icon": "✈️",
@@ -317,6 +344,24 @@
         104.74
       ]
     },
+    "IDM": {
+      "name": "Independence Monument",
+      "icon": "🗼",
+      "blurb": "A lotus-shaped stupa built for independence from France.",
+      "at": [
+        11.556,
+        104.928
+      ]
+    },
+    "OUN": {
+      "name": "Wat Ounalom",
+      "icon": "🛕",
+      "blurb": "The seat of Cambodian Buddhism, facing the riverfront.",
+      "at": [
+        11.577,
+        104.931
+      ]
+    },
     "SHV": {
       "name": "Sihanoukville",
       "icon": "🏖️",
@@ -434,6 +479,24 @@
         103.53
       ]
     },
+    "OTR": {
+      "name": "Otres Beach",
+      "icon": "🏖️",
+      "blurb": "A long, quiet beach south of Sihanoukville.",
+      "at": [
+        10.58,
+        103.55
+      ]
+    },
+    "KSF": {
+      "name": "Kampot salt fields",
+      "icon": "🧂",
+      "blurb": "Flat pans where seawater is dried into salt by hand.",
+      "at": [
+        10.62,
+        104.22
+      ]
+    },
     "BAT": {
       "name": "Battambang",
       "icon": "🏘️",
@@ -533,30 +596,54 @@
         105.044
       ]
     },
-    "$TUK": {
-      "name": "Tuk-tuk",
-      "icon": "🛺",
-      "blurb": "Motorbike-drawn carriages, the way to tour the temples."
-    },
-    "$REM": {
-      "name": "Remork",
-      "icon": "🛺",
-      "blurb": "Cambodia's trailer tuk-tuks, pulled by a motorbike."
-    },
-    "$BUS": {
-      "name": "Giant Ibis bus",
-      "icon": "🚌",
-      "blurb": "Comfortable buses between Phnom Penh, Siem Reap and the coast."
+    "BCH": {
+      "name": "Banteay Chhmar",
+      "icon": "🛕",
+      "blurb": "A remote Angkorian temple of carved faces near the Thai border.",
+      "at": [
+        14.07,
+        103.1
+      ]
     },
     "$BOT": {
       "name": "Siem Reap–Battambang boat",
       "icon": "⛵",
       "blurb": "A riverboat through floating villages and the Tonlé Sap."
     },
-    "$TRN": {
-      "name": "Royal Railway",
-      "icon": "🚂",
-      "blurb": "Cambodia's revived railway links Phnom Penh with Kampot and Sihanoukville."
+    "$RFT": {
+      "name": "Remork to the far temples",
+      "icon": "🛺",
+      "blurb": "A motorbike carriage out to the jungle temples beyond Angkor."
+    },
+    "$BKA": {
+      "name": "Bus to Kampot",
+      "icon": "🚌",
+      "blurb": "South to the pepper country and the crab town of Kep."
+    },
+    "$BKR": {
+      "name": "Bus to Kratie and the highlands",
+      "icon": "🚌",
+      "blurb": "North-east up the Mekong and on into the hills."
+    },
+    "$BN6": {
+      "name": "Bus on National Road 6",
+      "icon": "🚌",
+      "blurb": "Six hours across the rice plains between the capital and Siem Reap."
+    },
+    "$TRS": {
+      "name": "Royal Railway south line",
+      "icon": "🚆",
+      "blurb": "Slow trains from Phnom Penh to Kampot and the coast."
+    },
+    "$TRB": {
+      "name": "Royal Railway north line",
+      "icon": "🚆",
+      "blurb": "North-west across the plains to Battambang."
+    },
+    "$CBC": {
+      "name": "Driver to Banteay Chhmar",
+      "icon": "🚗",
+      "blurb": "A long day out from Siem Reap to the jungle temple near the Thai border."
     }
   }
 }

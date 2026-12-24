@@ -92,6 +92,33 @@
         38.755
       ]
     },
+    "SGC": {
+      "name": "St George's Cathedral",
+      "icon": "⛪",
+      "blurb": "An octagonal cathedral where Haile Selassie was crowned.",
+      "at": [
+        9.037,
+        38.752
+      ]
+    },
+    "ETM": {
+      "name": "Ethnological Museum",
+      "icon": "🏛️",
+      "blurb": "Haile Selassie's palace, now a museum of Ethiopia's peoples.",
+      "at": [
+        9.045,
+        38.763
+      ]
+    },
+    "RTM": {
+      "name": "Red Terror Martyrs' Museum",
+      "icon": "🕯️",
+      "blurb": "A memorial to the victims of the Derg's terror in the 1970s.",
+      "at": [
+        9.011,
+        38.762
+      ]
+    },
     "LAL": {
       "name": "Lalibela rock churches",
       "icon": "⛪",
@@ -236,6 +263,33 @@
         39.019
       ]
     },
+    "GOR": {
+      "name": "Gorgora on Lake Tana",
+      "icon": "⛵",
+      "blurb": "A quiet lakeshore town with an old Jesuit church.",
+      "at": [
+        12.24,
+        37.3
+      ]
+    },
+    "NAK": {
+      "name": "Na'akuto La'ab",
+      "icon": "⛪",
+      "blurb": "A cave church built over holy springs near Lalibela.",
+      "at": [
+        12.07,
+        39.03
+      ]
+    },
+    "KAL": {
+      "name": "Tomb of King Kaleb, Axum",
+      "icon": "⚱️",
+      "blurb": "Underground tombs of Aksumite kings on a hill above Axum.",
+      "at": [
+        14.14,
+        38.73
+      ]
+    },
     "SIM": {
       "name": "Simien Mountains",
       "icon": "⛰️",
@@ -308,6 +362,15 @@
         40.85
       ]
     },
+    "CHE": {
+      "name": "Chennek camp in the Simiens",
+      "icon": "⛺",
+      "blurb": "A high camp where geladas graze beside the tents.",
+      "at": [
+        13.26,
+        38.18
+      ]
+    },
     "TIG": {
       "name": "Gheralta rock churches",
       "icon": "⛪",
@@ -362,6 +425,15 @@
         40.28
       ]
     },
+    "DDA": {
+      "name": "Debre Damo monastery",
+      "icon": "🧗",
+      "blurb": "A clifftop monastery that monks reach by climbing a leather rope.",
+      "at": [
+        14.37,
+        39.29
+      ]
+    },
     "HOT": {
       "name": "Harar old town",
       "icon": "🏘️",
@@ -405,6 +477,15 @@
       "at": [
         8.9,
         40
+      ]
+    },
+    "BAB": {
+      "name": "Babile elephant sanctuary",
+      "icon": "🐘",
+      "blurb": "A dry valley reserve for a rare herd of desert elephants.",
+      "at": [
+        9,
+        42.4
       ]
     },
     "RIF": {
@@ -515,15 +596,23 @@
         36.2
       ]
     },
-    "$FLT": {
-      "name": "Ethiopian Airlines domestic flight",
-      "icon": "✈️",
-      "blurb": "Domestic flights."
+    "KON": {
+      "name": "Konso terraces",
+      "icon": "🌾",
+      "blurb": "Stone-walled terraces and walled villages, a World Heritage landscape.",
+      "at": [
+        5.34,
+        37.43
+      ]
     },
-    "$JEE": {
-      "name": "4x4",
-      "icon": "🚙",
-      "blurb": "A 4x4."
+    "WEN": {
+      "name": "Wenchi crater lake",
+      "icon": "🌋",
+      "blurb": "A green crater lake with an island monastery.",
+      "at": [
+        8.78,
+        37.9
+      ]
     },
     "$TRN": {
       "name": "Addis–Djibouti railway",
@@ -534,6 +623,31 @@
       "name": "Sky Bus",
       "icon": "🚌",
       "blurb": "Long-distance buses."
+    },
+    "$FHI": {
+      "name": "Flight on the historic route",
+      "icon": "✈️",
+      "blurb": "Ethiopian Airlines north to Lalibela."
+    },
+    "$FSO": {
+      "name": "Flight to the south",
+      "icon": "✈️",
+      "blurb": "Ethiopian Airlines south to Arba Minch."
+    },
+    "$JSI": {
+      "name": "4x4 into the Simiens",
+      "icon": "🚙",
+      "blurb": "North from Gondar up the escarpment to Debark."
+    },
+    "$JRB": {
+      "name": "4x4 from the Rift Valley to Bale",
+      "icon": "🚙",
+      "blurb": "East from the lakes up to the Sanetti Plateau."
+    },
+    "$FAX": {
+      "name": "Flight to Axum",
+      "icon": "✈️",
+      "blurb": "North to the obelisks and the Tigray highlands."
     }
   }
 }

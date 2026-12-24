@@ -155,6 +155,24 @@
         121.44
       ]
     },
+    "DWS": {
+      "name": "Dadaocheng wharf at sunset",
+      "icon": "🌅",
+      "blurb": "Food stalls and the sun going down over the Tamsui River.",
+      "at": [
+        25.056,
+        121.508
+      ]
+    },
+    "SCT": {
+      "name": "Songshan Ciyou Temple",
+      "icon": "🛕",
+      "blurb": "A gilded Mazu temple at the gate of Raohe Night Market.",
+      "at": [
+        25.051,
+        121.578
+      ]
+    },
     "JIU": {
       "name": "Jiufen",
       "icon": "🏮",
@@ -252,6 +270,24 @@
       "at": [
         24.8138,
         120.9675
+      ]
+    },
+    "FUL": {
+      "name": "Fulong beach",
+      "icon": "🏖️",
+      "blurb": "Golden sand and a sand sculpture festival on the north-east coast.",
+      "at": [
+        25.021,
+        121.945
+      ]
+    },
+    "GMJ": {
+      "name": "Gold Museum, Jinguashi",
+      "icon": "🥇",
+      "blurb": "Old gold mine tunnels and a 220 kg gold bar.",
+      "at": [
+        25.108,
+        121.859
       ]
     },
     "TXG": {
@@ -371,6 +407,15 @@
         120.435
       ]
     },
+    "CTC": {
+      "name": "Chung Tai Chan Monastery",
+      "icon": "🛕",
+      "blurb": "A towering modern Buddhist monastery in Puli.",
+      "at": [
+        23.989,
+        120.959
+      ]
+    },
     "TNN": {
       "name": "Tainan",
       "icon": "🏯",
@@ -468,6 +513,15 @@
       "at": [
         22.34,
         120.37
+      ]
+    },
+    "MEI": {
+      "name": "Meinong Hakka town",
+      "icon": "☂️",
+      "blurb": "Oil-paper umbrellas and Hakka food in the hills.",
+      "at": [
+        22.898,
+        120.542
       ]
     },
     "HUN": {
@@ -578,15 +632,23 @@
         118.32
       ]
     },
-    "$HSR": {
-      "name": "High-speed rail",
-      "icon": "🚄",
-      "blurb": "High-speed rail."
+    "DUL": {
+      "name": "Dulan",
+      "icon": "🏄",
+      "blurb": "A surf village of artists on the east coast.",
+      "at": [
+        22.879,
+        121.228
+      ]
     },
-    "$TRA": {
-      "name": "TRA train",
-      "icon": "🚆",
-      "blurb": "Train."
+    "LYL": {
+      "name": "Liyu Lake",
+      "icon": "🚲",
+      "blurb": "A lake ringed by cycle paths in the hills near Hualien.",
+      "at": [
+        23.922,
+        121.504
+      ]
     },
     "$MRT": {
       "name": "MRT",
@@ -598,10 +660,35 @@
       "icon": "🚲",
       "blurb": "Bike."
     },
+    "$HSR": {
+      "name": "High-speed rail",
+      "icon": "🚄",
+      "blurb": "Bullet trains down the west coast from Taipei to Kaohsiung."
+    },
+    "$TEC": {
+      "name": "TRA east coast line",
+      "icon": "🚆",
+      "blurb": "Trains round the north-east cape to Yilan and Hualien."
+    },
+    "$TSL": {
+      "name": "TRA South-Link line",
+      "icon": "🚆",
+      "blurb": "Trains through the southern mountains to Taitung."
+    },
+    "$FTP": {
+      "name": "Flight Taipei–Penghu",
+      "icon": "✈️",
+      "blurb": "Out over the Taiwan Strait to the Penghu islands."
+    },
+    "$FTK": {
+      "name": "Flight Taipei–Kinmen",
+      "icon": "✈️",
+      "blurb": "An hour west to the islands off the Chinese coast."
+    },
     "$FER": {
       "name": "Island ferry",
       "icon": "⛴️",
-      "blurb": "Ferry."
+      "blurb": "Boats from Taitung to Green Island and Orchid Island."
     }
   }
 }

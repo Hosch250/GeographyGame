@@ -7,7 +7,7 @@ export const meta = {
   title: 'Nigeria',
   tripDays: 8,
   templateFullDays: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.6 (mean 0.73, 0.1% of games stalled; 2,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.76, 0.0% of games stalled; 1,500 games, seed 11, set-aside-first deal, AM/PM slots)',
 };
 
 export const areas = {
@@ -36,9 +36,9 @@ export const areas = {
     ['IBA', 'Ibadan', 1, 2],
     ['OSO', 'Osun-Osogbo Sacred Grove', 1, 2],
     ['OSF', 'Osun festival', 1, 1],
-    ['IFE', 'Ile-Ife', 1, 1],
+    ['IFE', 'Ile-Ife', 1, 2],
     ['ERI', 'Erin-Ijesha waterfall', 1, 2],
-    ['IKO', 'Ikogosi warm springs', 1, 1],
+    ['IKO', 'Ikogosi warm springs', 1, 2],
     ['IDA', 'Idanre Hills', 1, 2],
     ['OYO', 'Old Oyo park', 1, 1],
   ],
@@ -86,7 +86,9 @@ export const areas = {
     ['$OKA', 'Okada', 0.5, 1],
     ['$KEK', 'Keke napep', 0.5, 1],
     ['$TRN', 'Lagos–Ibadan train', 1, 1],
-    ['$DOM', 'Domestic flight', 0.5, 1],
+    ['$FLA', 'Flight Lagos–Abuja', 0.5, 1],
+    ['$FAK', 'Flight Abuja–Kano', 0.5, 1],
+    ['$FLC', 'Flight Lagos–Calabar', 0.5, 1],
   ],
 };
 
@@ -110,8 +112,9 @@ export const links = [
   // transport
   ['$DAN', 'LOS'], ['$DAN', 'BAL'], ['$DAN', 'TBS'], ['$DAN', 'VIC'], ['$OKA', 'LEK'], ['$OKA', 'BAL'],
   ['$OKA', 'IBA'], ['$OKA', 'OSO'], ['$KEK', 'KAN'], ['$KEK', 'ABV'], ['$KEK', 'BEN'], ['$KEK', 'CAL'],
-  ['$TRN', 'LOS'], ['$TRN', 'IBA'], ['$DOM', 'LOS'], ['$DOM', 'ABV'], ['$DOM', 'KAN'], ['$DOM', 'CAL'],
-  ['$DOM', 'PHC'], ['$DOM', 'JOS'], ['$DOM', 'BEN'],
+  ['$TRN', 'LOS'], ['$TRN', 'IBA'], 
+  // retune: transport lines and new links
+  ['$FLA', 'LOS'], ['$FLA', 'ABV'], ['$FAK', 'ABV'], ['$FAK', 'KAN'], ['$FLC', 'LOS'], ['$FLC', 'CAL'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);

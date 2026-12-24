@@ -479,16 +479,6 @@
         -175.63
       ]
     },
-    "$FER": {
-      "name": "Inter-island ferry",
-      "icon": "⛴️",
-      "blurb": "Ferry."
-    },
-    "$DOM": {
-      "name": "Lulutai flight",
-      "icon": "🛩️",
-      "blurb": "Flight."
-    },
     "$YAC": {
       "name": "Charter yacht",
       "icon": "⛵",
@@ -498,6 +488,26 @@
       "name": "Taxi",
       "icon": "🚕",
       "blurb": "Taxi."
+    },
+    "$FHV": {
+      "name": "Ferry Nuku'alofa–Ha'apai–Vava'u",
+      "icon": "⛴️",
+      "blurb": "The overnight ferry north through the island groups."
+    },
+    "$FEU": {
+      "name": "Ferry to 'Eua",
+      "icon": "⛴️",
+      "blurb": "Two hours across to the oldest island."
+    },
+    "$FTV": {
+      "name": "Flight Tongatapu–Vava'u",
+      "icon": "✈️",
+      "blurb": "An hour north to Vava'u."
+    },
+    "$FNI": {
+      "name": "Flight to the Niuas",
+      "icon": "✈️",
+      "blurb": "A rare flight far north to Niuatoputapu."
     }
   }
 }

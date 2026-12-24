@@ -101,6 +101,33 @@
         -67.727
       ]
     },
+    "SFC": {
+      "name": "San Francisco church",
+      "icon": "⛪",
+      "blurb": "A baroque church carved with Andean motifs, with a rooftop walk.",
+      "at": [
+        -16.496,
+        -68.137
+      ]
+    },
+    "VAN": {
+      "name": "Valle de las Ánimas",
+      "icon": "🪨",
+      "blurb": "A canyon of eroded spires on the edge of La Paz.",
+      "at": [
+        -16.55,
+        -68.05
+      ]
+    },
+    "KIL": {
+      "name": "Killi Killi lookout",
+      "icon": "🌃",
+      "blurb": "A hilltop view over the bowl of La Paz and Illimani.",
+      "at": [
+        -16.49,
+        -68.125
+      ]
+    },
     "COP": {
       "name": "Copacabana",
       "icon": "⛪",
@@ -135,6 +162,15 @@
       "at": [
         -15.77,
         -68.65
+      ]
+    },
+    "CCA": {
+      "name": "Cerro Calvario at sunset",
+      "icon": "🌅",
+      "blurb": "A stations-of-the-cross path to a hilltop over Copacabana bay.",
+      "at": [
+        -16.162,
+        -69.095
       ]
     },
     "UYU": {
@@ -245,6 +281,42 @@
         -66.94
       ]
     },
+    "CLC": {
+      "name": "Colchani salt cooperative",
+      "icon": "🧂",
+      "blurb": "A village that digs, dries and packs the salar's salt.",
+      "at": [
+        -20.3,
+        -66.93
+      ]
+    },
+    "HED": {
+      "name": "Laguna Hedionda",
+      "icon": "🦩",
+      "blurb": "A sulphurous lagoon of flamingos under volcanoes.",
+      "at": [
+        -21.57,
+        -68.05
+      ]
+    },
+    "VRO": {
+      "name": "Valle de Rocas",
+      "icon": "🪨",
+      "blurb": "A maze of wind-carved volcanic rocks on the altiplano.",
+      "at": [
+        -21.2,
+        -67.8
+      ]
+    },
+    "PUL": {
+      "name": "Pulacayo ghost town",
+      "icon": "🚂",
+      "blurb": "An abandoned silver town where Butch Cassidy's train was robbed.",
+      "at": [
+        -20.41,
+        -66.69
+      ]
+    },
     "POT": {
       "name": "Potosí silver mines",
       "icon": "⛏️",
@@ -308,6 +380,24 @@
         -65.45
       ]
     },
+    "OJO": {
+      "name": "Ojos del Inca hot lake",
+      "icon": "♨️",
+      "blurb": "A round, warm crater lake for swimming near Potosí.",
+      "at": [
+        -19.54,
+        -65.62
+      ]
+    },
+    "GLO": {
+      "name": "Castillo de la Glorieta",
+      "icon": "🏰",
+      "blurb": "A princely palace of mixed styles outside Sucre.",
+      "at": [
+        -19.08,
+        -65.27
+      ]
+    },
     "CBB": {
       "name": "Cochabamba Cristo de la Concordia",
       "icon": "✝️",
@@ -351,6 +441,24 @@
       "at": [
         -18.11,
         -68.88
+      ]
+    },
+    "CAN": {
+      "name": "La Cancha market",
+      "icon": "🧺",
+      "blurb": "One of the biggest open-air markets in South America.",
+      "at": [
+        -17.4,
+        -66.155
+      ]
+    },
+    "MAC": {
+      "name": "Parque Machía",
+      "icon": "🐒",
+      "blurb": "A jungle refuge for rescued monkeys at Villa Tunari.",
+      "at": [
+        -16.97,
+        -65.42
       ]
     },
     "SCZ": {
@@ -425,6 +533,33 @@
         -60.8
       ]
     },
+    "GUE": {
+      "name": "Biocentro Güembé",
+      "icon": "🦋",
+      "blurb": "A butterfly dome, orchid garden and pools outside Santa Cruz.",
+      "at": [
+        -17.74,
+        -63.27
+      ]
+    },
+    "LOM": {
+      "name": "Lomas de Arena dunes",
+      "icon": "🏜️",
+      "blurb": "Sand dunes and lagoons in a park just south of Santa Cruz.",
+      "at": [
+        -17.91,
+        -63.17
+      ]
+    },
+    "TRI": {
+      "name": "Trinidad and the Mamoré",
+      "icon": "🐬",
+      "blurb": "A Beni river town where pink river dolphins swim.",
+      "at": [
+        -14.83,
+        -64.9
+      ]
+    },
     "TJA": {
       "name": "Tarija wine",
       "icon": "🍇",
@@ -461,15 +596,14 @@
         -68.135
       ]
     },
-    "$FLT": {
-      "name": "BoA domestic flight",
-      "icon": "🛫",
-      "blurb": "Domestic flights save long overland journeys."
-    },
-    "$BUS": {
-      "name": "Overnight bus",
-      "icon": "🚌",
-      "blurb": "Night buses connect the cities on mountain roads."
+    "MAN": {
+      "name": "Sopa de maní lunch",
+      "icon": "🥜",
+      "blurb": "Peanut soup topped with fries, a Bolivian lunch staple.",
+      "at": [
+        -17.39,
+        -66.16
+      ]
     },
     "$JEE": {
       "name": "Salt flat 4x4",
@@ -485,6 +619,36 @@
       "name": "Uyuni train",
       "icon": "🚂",
       "blurb": "Trains link Oruro with Uyuni and the Argentine border."
+    },
+    "$FLU": {
+      "name": "Flight La Paz–Uyuni",
+      "icon": "✈️",
+      "blurb": "Under an hour from El Alto to the edge of the salt flat."
+    },
+    "$FLR": {
+      "name": "Flight La Paz–Rurrenabaque",
+      "icon": "✈️",
+      "blurb": "Down from the Andes to the Amazon in a small plane."
+    },
+    "$FST": {
+      "name": "Flight Santa Cruz–Sucre–Tarija",
+      "icon": "✈️",
+      "blurb": "BoA hops between the lowlands, the white city and wine country."
+    },
+    "$BLO": {
+      "name": "Bus La Paz–Oruro–Uyuni",
+      "icon": "🚌",
+      "blurb": "Night buses across the altiplano through Oruro."
+    },
+    "$BUP": {
+      "name": "Bus Uyuni–Potosí",
+      "icon": "🚌",
+      "blurb": "Four hours from the salt flat up to the silver city."
+    },
+    "$BCO": {
+      "name": "Bus to Copacabana",
+      "icon": "🚌",
+      "blurb": "Along Lake Titicaca and across the Strait of Tiquina by barge."
     }
   }
 }

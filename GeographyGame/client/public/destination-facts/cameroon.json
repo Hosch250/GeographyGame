@@ -524,11 +524,6 @@
         14.6
       ]
     },
-    "$BUS": {
-      "name": "Agency bus",
-      "icon": "🚌",
-      "blurb": "Agency buses between cities."
-    },
     "$MOT": {
       "name": "Moto-taxi",
       "icon": "🏍️",
@@ -543,6 +538,26 @@
       "name": "Domestic flight",
       "icon": "🛫",
       "blurb": "Domestic flights."
+    },
+    "$BDY": {
+      "name": "Bus Douala–Yaoundé",
+      "icon": "🚌",
+      "blurb": "Agency buses between the port and the capital."
+    },
+    "$BGF": {
+      "name": "Bus to the Grassfields",
+      "icon": "🚌",
+      "blurb": "Up into the highlands to Bamenda."
+    },
+    "$BBU": {
+      "name": "Bus to Buea",
+      "icon": "🚌",
+      "blurb": "To the foot of Mount Cameroon and the coast at Limbe."
+    },
+    "$BKR": {
+      "name": "Bus to Kribi",
+      "icon": "🚌",
+      "blurb": "South to the beaches and falls at Kribi."
     }
   }
 }

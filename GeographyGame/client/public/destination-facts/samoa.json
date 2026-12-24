@@ -182,6 +182,60 @@
         -171.765
       ]
     },
+    "MUL": {
+      "name": "Mulinu'u peninsula",
+      "icon": "🏛️",
+      "blurb": "Parliament, royal tombs and the old observatory on a strip of land.",
+      "at": [
+        -13.815,
+        -171.78
+      ]
+    },
+    "BHW": {
+      "name": "Bahá'í House of Worship",
+      "icon": "🛐",
+      "blurb": "A domed temple in the hills above Apia.",
+      "at": [
+        -13.88,
+        -171.79
+      ]
+    },
+    "HSS": {
+      "name": "Harbour sunset sail",
+      "icon": "⛵",
+      "blurb": "A sail out of Apia harbour as the sun goes down.",
+      "at": [
+        -13.83,
+        -171.76
+      ]
+    },
+    "KAV": {
+      "name": "Kava ceremony",
+      "icon": "🥥",
+      "blurb": "The ava ceremony that welcomes guests to a village.",
+      "at": [
+        -13.835,
+        -171.765
+      ]
+    },
+    "WEA": {
+      "name": "Weaving workshop",
+      "icon": "🧺",
+      "blurb": "Weaving pandanus mats with village women.",
+      "at": [
+        -13.84,
+        -171.77
+      ]
+    },
+    "RUG": {
+      "name": "Rugby at Apia Park",
+      "icon": "🏉",
+      "blurb": "Club rugby in the national stadium.",
+      "at": [
+        -13.841,
+        -171.755
+      ]
+    },
     "TOS": {
       "name": "To Sua Ocean Trench",
       "icon": "🕳️",
@@ -317,6 +371,78 @@
         -172.35
       ]
     },
+    "LLN": {
+      "name": "Lake Lanoto'o",
+      "icon": "🏞️",
+      "blurb": "A crater lake in the highlands, full of goldfish.",
+      "at": [
+        -13.91,
+        -171.83
+      ]
+    },
+    "LMP": {
+      "name": "Le Mafa Pass",
+      "icon": "🌄",
+      "blurb": "A mountain road with views down to the east coast.",
+      "at": [
+        -13.96,
+        -171.58
+      ]
+    },
+    "FFF": {
+      "name": "Falefa Falls",
+      "icon": "💦",
+      "blurb": "A waterfall by the road on the north-east coast.",
+      "at": [
+        -13.89,
+        -171.57
+      ]
+    },
+    "AIS": {
+      "name": "Aleipata islands snorkel",
+      "icon": "🐠",
+      "blurb": "Reefs around the islets off Upolu's eastern tip.",
+      "at": [
+        -14.03,
+        -171.42
+      ]
+    },
+    "MTR": {
+      "name": "Matareva beach",
+      "icon": "🏖️",
+      "blurb": "Sheltered pools and sand on the south-west coast.",
+      "at": [
+        -14.01,
+        -171.85
+      ]
+    },
+    "VAV": {
+      "name": "Vavau beach",
+      "icon": "🏖️",
+      "blurb": "A quiet village beach with clear water.",
+      "at": [
+        -14.02,
+        -171.51
+      ]
+    },
+    "UAF": {
+      "name": "Uafato woodcarvers",
+      "icon": "🪵",
+      "blurb": "A remote village of carvers among native forest.",
+      "at": [
+        -13.93,
+        -171.45
+      ]
+    },
+    "PPF": {
+      "name": "Papapapaitai Falls",
+      "icon": "💦",
+      "blurb": "A 100-metre waterfall into a gorge on the cross-island road.",
+      "at": [
+        -13.92,
+        -171.77
+      ]
+    },
     "SAV": {
       "name": "Savai'i",
       "icon": "🏝️",
@@ -434,15 +560,37 @@
         -172.15
       ]
     },
+    "MPF": {
+      "name": "Mu Pagoa Falls",
+      "icon": "💦",
+      "blurb": "A waterfall that pours straight into the sea.",
+      "at": [
+        -13.79,
+        -172.3
+      ]
+    },
+    "PEA": {
+      "name": "Peapea cave",
+      "icon": "🦇",
+      "blurb": "A lava tube where swiftlets nest.",
+      "at": [
+        -13.49,
+        -172.37
+      ]
+    },
+    "APO": {
+      "name": "Apolima Island",
+      "icon": "🏝️",
+      "blurb": "A tiny volcanic crater island entered through a gap in the rim.",
+      "at": [
+        -13.82,
+        -172.15
+      ]
+    },
     "$FER": {
       "name": "Upolu–Savai'i ferry",
       "icon": "⛴️",
       "blurb": "Ferry."
-    },
-    "$BUS": {
-      "name": "Painted wooden bus",
-      "icon": "🚌",
-      "blurb": "Bus."
     },
     "$TAX": {
       "name": "Taxi",
@@ -453,6 +601,16 @@
       "name": "Rental car",
       "icon": "🚗",
       "blurb": "Car."
+    },
+    "$FFM": {
+      "name": "Flight Faleolo–Maota",
+      "icon": "✈️",
+      "blurb": "A ten-minute hop across the strait to Savai'i."
+    },
+    "$PWB": {
+      "name": "Painted wooden bus",
+      "icon": "🚌",
+      "blurb": "Brightly painted wooden buses with loud music, out of Apia market."
     }
   }
 }
