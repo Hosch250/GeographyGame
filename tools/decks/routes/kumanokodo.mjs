@@ -11,7 +11,7 @@ export const meta = {
   country: 'JPN',
   tileSet: 'KumanoKodo',
   region: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.0 (mean 0.35); a game averages 21 rounds and 18.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.65); a game averages 23 rounds and 19.8 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -59,10 +59,12 @@ export const stages = [
     ['WAT', 'Watarase onsen', 'camp', 2, 'all'],
     ['DAI', 'Dainichi-goe', 'walk', 2, 'all'],
   ]],
-  ['Kogumotori-goe and Ogumotori-goe', [
+  ['Kogumotori-goe', [
     ['UKE', 'Ukegawa', 'walk', 2, 'all'],
     ['KOG', 'Kogumotori-goe', 'walk', 2, 'all'],
     ['HYA', 'Hyakken-gura lookout', 'walk', 2, 'all'],
+  ]],
+  ['Ogumotori-goe', [
     ['KOT', 'Koguchi', 'camp', 2, 'all'],
     ['OGU', 'Ogumotori-goe', 'walk', 2, 'all'],
     ['ECH', 'Echizen-toge pass', 'walk', 2, 'all'],
@@ -73,17 +75,19 @@ export const stages = [
     ['SEI', 'Seiganto-ji pagoda', 'walk', 2, 'all'],
     ['NFA', 'Nachi Falls', 'finish', 2, 'all'],
     ['DSS', 'Daimon-zaka stone steps', 'walk', 2, 'all'],
-    ['HAY', 'Kumano Hayatama Taisha', 'finish', 2, 'all'],
     ['KAT', 'Katsuura tuna market', 'walk', 2, 'all'],
     ['SHI', 'Shingu Kamikura shrine', 'walk', 2, 'all'],
+  ]],
+  ['Shingū', [
+    ['HAY', 'Kumano Hayatama Taisha', 'finish', 2, 'all'],
   ]],
 ];
 
 export const transport = [
-  ['$BUS', 'Ryujin bus', 2, 'all'],
-  ['$BOT', 'Kumano River boat', 2, 'all'],
+  ['$BUS', 'Ryujin bus', 2, 'all', 'Into the hills'],
+  ['$BOT', 'Kumano River boat', 2, 'all', 'To Hongū'],
   ['$BAG', 'Luggage transfer', 2, 'all'],
-  ['$TRN', 'Kuroshio express', 2, 'all'],
+  ['$TRN', 'Kuroshio express', 2, 'all', 'Trailheads'],
 ];
 
 export const weather = [
@@ -110,11 +114,11 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$BAG': 1, '$BOT': 1, '$BUS': 1, '$TRN': 1, 'ECH': 1, 'FUN': 1, 'HYA': 1, 'KOG': 1, 'KOT': 1, 'OGU': 1,
-  'UKE': 1, 'DAI': 1, 'HON': 1, 'KAM': 1, 'KAW': 1, 'KUM': 1, 'OYU': 1, 'SEN': 1, 'TSB': 1, 'WAT': 1,
-  'YUN': 1, 'FUS': 1, 'HOS': 1, 'CHI': 1, 'GYU': 1, 'JUJ': 1, 'MIN': 1, 'NOJ': 1, 'TSU': 1, 'DSS': 1,
-  'HAY': 2, 'KAT': 1, 'NAC': 1, 'NFA': 2, 'SEI': 1, 'SHI': 1, 'KIR': 1, 'TAI': 1, 'TKH': 1, 'TKK': 1,
-  'TOT': 1, 'KOY': 1, 'MIU': 1, 'OBA': 1, 'OKU': 1, 'OMA': 1, 'SHU': 1, 'TAK': 1, 'TAN': 1, 'TCI': 1,
+  '$BAG': 1, '$BUS': 1, 'HON': 1, 'KAM': 1, 'KUM': 1, 'OYU': 1, '$BOT': 1, 'FUS': 1, 'HOS': 1, 'CHI': 1,
+  'GYU': 1, 'JUJ': 1, 'MIN': 1, 'NOJ': 1, 'TSU': 1, '$TRN': 1, 'DAI': 1, 'KAW': 1, 'SEN': 1, 'TSB': 1,
+  'WAT': 1, 'YUN': 1, 'KIR': 1, 'TAI': 1, 'TKH': 1, 'TKK': 1, 'ECH': 1, 'FUN': 1, 'HYA': 1, 'KOG': 1,
+  'KOT': 1, 'OGU': 1, 'TOT': 1, 'UKE': 1, 'DSS': 1, 'KAT': 1, 'NAC': 1, 'NFA': 2, 'SEI': 1, 'SHI': 1,
+  'KOY': 1, 'MIU': 1, 'OBA': 1, 'OKU': 1, 'OMA': 1, 'SHU': 1, 'TAK': 1, 'TAN': 1, 'TCI': 1, 'HAY': 2,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

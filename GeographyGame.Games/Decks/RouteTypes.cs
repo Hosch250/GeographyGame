@@ -36,7 +36,20 @@ public sealed record RouteSlot(int Day, RouteSlotKind Kind, int? Leg = null, boo
 /// </param>
 /// <param name="Gateway">Journeys: an airport, station or port where a leg hands over to a travel day.</param>
 /// <param name="WeatherDay">Weather tiles: the 1-based day the tile locks when it's drawn.</param>
-public sealed record RoutePlace(Tile Tile, RouteSlotKind[] Fits, int? Section = null, bool Gateway = false, int? WeatherDay = null)
+/// <param name="Branches">
+/// Trails with branches: the indexes into <see cref="RouteDeck.Branches"/> of the branches the place is on; null for a
+/// place every branch shares.
+/// </param>
+public sealed record RoutePlace(Tile Tile, RouteSlotKind[] Fits, int? Section = null, bool Gateway = false, int? WeatherDay = null, int[]? Branches = null)
 {
     public bool IsWeather => WeatherDay is not null;
 }
+
+/// <summary>
+/// One of a trail's branches: a route takes one, as places of one branch don't link to places of another (Kilimanjaro's
+/// western routes or the eastern Rongai route). The game enforces it through the links; this names it for players.
+/// </summary>
+/// <param name="Name">"West".</param>
+/// <param name="About">The routes it covers: "Machame, Lemosho and Umbwe".</param>
+/// <param name="Sections">The stage names on this branch, in order, one per stage of the trail.</param>
+public sealed record RouteBranch(string Name, string About, IReadOnlyList<string> Sections);

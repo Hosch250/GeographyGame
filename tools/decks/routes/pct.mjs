@@ -9,50 +9,62 @@ export const meta = {
   country: 'USA',
   tileSet: 'PacificCrestTrail',
   region: 0,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.2 (mean 0.02); a game averages 16 rounds and 11.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.66); a game averages 27 rounds and 17.3 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
 
 export const stages = [
-  ['Southern California desert', [
+  ['San Diego backcountry', [
     ['CAM', 'Campo southern terminus', 'start', 2],
     ['LAK', 'Lake Morena', 'camp', 2],
     ['MLG', 'Mount Laguna', 'walk', 2],
     ['WAR', 'Warner Springs', 'camp', 2],
+  ]],
+  ['San Jacinto and San Bernardino', [
     ['IDY', 'Idyllwild', 'camp', 2],
     ['SJP', 'San Jacinto Peak', 'walk', 2],
     ['BIG', 'Big Bear', 'camp', 2],
     ['DEE', 'Deep Creek hot springs', 'walk', 2],
     ['CAJ', 'Cajon Pass McDonald\'s', 'walk', 2],
+  ]],
+  ['San Gabriels', [
     ['WRI', 'Wrightwood', 'camp', 2],
     ['BAD', 'Mount Baden-Powell', 'walk', 2],
     ['AGU', 'Agua Dulce', 'camp', 2],
     ['VAS', 'Vasquez Rocks', 'walk', 2],
+  ]],
+  ['Mojave', [
     ['HKS', 'Hiker Town', 'camp', 2],
     ['AQD', 'LA Aqueduct night walk', 'walk', 2],
     ['TEH', 'Tehachapi', 'camp', 2],
     ['KEN', 'Kennedy Meadows', 'camp', 2],
   ]],
-  ['High Sierra', [
+  ['Southern High Sierra', [
     ['CHI', 'Chicken Spring Lake', 'walk', 2],
     ['WHI', 'Mount Whitney side trip', 'walk', 2],
     ['FOR', 'Forester Pass', 'walk', 2],
     ['RAE', 'Rae Lakes', 'walk', 2],
+  ]],
+  ['John Muir Trail', [
     ['MUI', 'Muir Pass and hut', 'walk', 2],
     ['EVO', 'Evolution Basin', 'walk', 2],
     ['VVR', 'Vermilion Valley Resort', 'camp', 2],
     ['MAM', 'Mammoth Lakes', 'camp', 2],
     ['RED', 'Red\'s Meadow', 'camp', 2],
     ['THO', 'Thousand Island Lake', 'walk', 2],
+  ]],
+  ['Yosemite', [
     ['TUO', 'Tuolumne Meadows', 'camp', 2],
     ['SON', 'Sonora Pass', 'walk', 2],
   ]],
-  ['Northern California', [
+  ['Tahoe and the Feather River', [
     ['TAH', 'South Lake Tahoe', 'camp', 2],
     ['DES', 'Desolation Wilderness', 'walk', 2],
     ['SIE', 'Sierra City', 'camp', 2],
     ['HAL', 'Halfway point', 'walk', 2],
+  ]],
+  ['Lassen and Shasta', [
     ['CHE', 'Chester', 'camp', 2],
     ['LAS', 'Lassen', 'walk', 2],
     ['BUR', 'Burney Falls', 'walk', 2],
@@ -71,12 +83,14 @@ export const stages = [
     ['EAG', 'Eagle Creek alternate', 'walk', 2],
     ['TUN', 'Tunnel Falls', 'walk', 2],
   ]],
-  ['Washington', [
+  ['Southern Washington', [
     ['BOG', 'Bridge of the Gods', 'walk', 2],
     ['CAC', 'Cascade Locks', 'camp', 2],
     ['GOA', 'Goat Rocks Knife\'s Edge', 'walk', 2],
     ['WAN', 'White Pass', 'camp', 2],
     ['SNO', 'Snoqualmie Pass', 'camp', 2],
+  ]],
+  ['North Cascades', [
     ['STE', 'Stevens Pass', 'camp', 2],
     ['GLA', 'Glacier Peak wilderness', 'walk', 2],
     ['STH', 'Stehekin bakery', 'camp', 2],
@@ -88,10 +102,10 @@ export const stages = [
 ];
 
 export const transport = [
-  ['$HIT', 'Hitch to town', 2],
-  ['$SHU', 'Trail angel ride', 2],
-  ['$FER', 'Stehekin shuttle bus', 2],
-  ['$BUS', 'YARTS bus to Tuolumne', 2],
+  ['$HIT', 'Hitch to town', 2, 'main'],
+  ['$SHU', 'Trail angel ride', 2, 'main', 'Mojave'],
+  ['$FER', 'Stehekin shuttle bus', 2, 'main', 'North Cascades'],
+  ['$BUS', 'YARTS bus to Tuolumne', 2, 'main', 'Yosemite'],
 ];
 
 export const weather = [
@@ -115,13 +129,13 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$BUS': 1, '$FER': 1, '$HIT': 1, '$SHU': 1, 'CHI': 1, 'EVO': 1, 'FOR': 1, 'MAM': 1, 'MUI': 1, 'RAE': 1,
-  'RED': 1, 'SON': 1, 'THO': 1, 'TUO': 1, 'VVR': 1, 'WHI': 1, 'ASH': 1, 'BUR': 1, 'CAS': 1, 'CHE': 1,
-  'CRL': 1, 'DES': 1, 'DUN': 1, 'EAG': 1, 'HAL': 1, 'LAS': 1, 'MAZ': 1, 'OBS': 1, 'SEI': 1, 'SHA': 1,
-  'SIE': 1, 'SIS': 1, 'TAH': 1, 'TIM': 1, 'TUN': 1, 'AGU': 1, 'AQD': 1, 'BAD': 1, 'BIG': 1, 'CAJ': 1,
-  'CAM': 1, 'DEE': 1, 'HKS': 1, 'IDY': 1, 'KEN': 1, 'LAK': 1, 'MLG': 1, 'SJP': 1, 'TEH': 1, 'VAS': 1,
-  'WAR': 1, 'WRI': 1, 'BOG': 1, 'CAC': 1, 'GLA': 1, 'GOA': 1, 'HAR': 1, 'MAN': 2, 'MON': 2, 'RAI': 1,
-  'SNO': 1, 'STE': 1, 'STH': 1, 'WAN': 1,
+  '$HIT': 1, 'BOG': 1, 'CAC': 1, 'GOA': 1, 'SNO': 1, 'WAN': 1, 'ASH': 1, 'CRL': 1, 'EAG': 1, 'MAZ': 1,
+  'OBS': 1, 'SIS': 1, 'TIM': 1, 'TUN': 1, 'BUR': 1, 'CAS': 1, 'CHE': 1, 'DUN': 1, 'LAS': 1, 'SEI': 1,
+  'SHA': 1, 'CHI': 1, 'FOR': 1, 'RAE': 1, 'WHI': 1, 'AGU': 1, 'BAD': 1, 'DES': 1, 'HAL': 1, 'SIE': 1,
+  'TAH': 1, 'VAS': 1, 'WRI': 1, '$BUS': 1, '$FER': 1, '$SHU': 1, 'AQD': 1, 'BIG': 1, 'CAJ': 1, 'DEE': 1,
+  'EVO': 1, 'GLA': 1, 'HAR': 1, 'HKS': 1, 'IDY': 1, 'KEN': 1, 'MAM': 1, 'MAN': 2, 'MON': 2, 'MUI': 1,
+  'RAI': 1, 'RED': 1, 'SJP': 1, 'SON': 1, 'STE': 1, 'STH': 1, 'TEH': 1, 'THO': 1, 'TUO': 1, 'VVR': 1,
+  'CAM': 1, 'LAK': 1, 'MLG': 1, 'WAR': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

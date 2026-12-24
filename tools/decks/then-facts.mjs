@@ -21,7 +21,7 @@ const OUT = repo('GeographyGame/client/public/destination-facts/');
 function namesOf(className) {
   const cs = readFileSync(repo(`GeographyGame.Games/Decks/${className}.cs`), 'utf8');
   const names = {};
-  for (const m of cs.matchAll(/new\("((?:[^"\\]|\\.)*)", "([^"]+)"/g)) names[m[2]] = m[1].replace(/\\(.)/g, '$1');
+  for (const m of cs.matchAll(/new\("((?:[^"\\]|\\.)*)", "([^"]+)", \d+, \[/g)) names[m[2]] = m[1].replace(/\\(.)/g, '$1');
   return names;
 }
 

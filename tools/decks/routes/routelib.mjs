@@ -13,7 +13,8 @@
 //   stages:    [[stageName, [[code, name, kind, copies, tracks?], ...]], ...]  kind: start | walk | camp | finish;
 //              tracks: space-separated track names ('classic salkantay'), default 'main'
 //   anyStage:  [[code, name, kind, copies], ...]  fit any stage and link to every place of their neighbouring kind
-//   transport: [[code, name, copies, tracks?], ...]  "$" walk tiles with no stage; they link along their tracks
+//   transport: [[code, name, copies, tracks?, stage?], ...]  "$" walk tiles; with a stage name they run there and link
+//              like its places, and without one they have no stage and link along their tracks anywhere
 //   weather:   [[code, name, day, copies], ...]  day: the 1-based day the tile locks
 //   links:     [[a, b], ...]  extra links; cuts: [[a, b], ...] links to drop
 //   buildDeck = (counts) => makeTrail(module, counts)
@@ -50,9 +51,12 @@ export function makeTrail(mod, counts = {}) {
     }
   });
   for (const [code, name, kind, count] of mod.anyStage ?? []) add({ code, name, kinds: [kind], stage: null, tracks: null, count, any: true });
-  for (const [code, name, count, tracks = 'main'] of mod.transport ?? []) {
+  for (const [code, name, count, tracks = 'main', where = null] of mod.transport ?? []) {
     if (!code.startsWith('$')) throw new Error(`transport ${code} needs a $ code`);
-    add({ code, name, kinds: ['walk'], stage: null, tracks: new Set(tracks.split(' ')), count });
+    // a transport tile runs in one stage (named) and links like a place there; without one it links along its tracks anywhere
+    const stage = where === null ? null : mod.stages.findIndex(([n]) => n === where) + 1;
+    if (stage === 0) throw new Error(`transport ${code}: no stage ${where}`);
+    add({ code, name, kinds: ['walk'], stage, tracks: new Set(tracks.split(' ')), count });
   }
   for (const [code, name, day, count = 1] of mod.weather ?? []) {
     if (!code.startsWith('~')) throw new Error(`weather ${code} needs a ~ code`);

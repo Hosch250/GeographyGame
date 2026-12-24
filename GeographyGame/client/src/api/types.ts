@@ -111,6 +111,18 @@ export type RoutePlace = {
   gateway: boolean;
   weatherDay: number | null;
   copies: number;
+  /** Trails that split: the branches the place is on (indexes into Route.branches); null when every branch shares it. */
+  branches?: number[] | null;
+};
+
+/** One of a trail's branches: a route takes one, as places of one don't link to places of another. */
+export type RouteBranch = {
+  /** "West". */
+  name: string;
+  /** The routes it covers: "Machame, Lemosho and Umbwe". */
+  about: string;
+  /** Its stage names, one per stage. */
+  sections: string[];
 };
 
 /** A trail or journey's rules. Routes start empty and fill as the game goes; placed tiles stay put. */
@@ -124,6 +136,8 @@ export type Route = {
   tripDays: number;
   slots: RouteSlot[];
   places: RoutePlace[];
+  /** Trails that split: the branches a route chooses between; empty otherwise. */
+  branches?: RouteBranch[];
 };
 
 /** Weather in play: it locks `day` for everyone until `player` (a seat) starts their next turn. */

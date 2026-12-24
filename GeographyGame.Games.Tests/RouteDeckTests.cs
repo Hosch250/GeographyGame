@@ -42,6 +42,34 @@ public class RouteDeckTests
 
     [Theory]
     [MemberData(nameof(RouteTileSets))]
+    public void BranchesNameEveryStageAndNeverLinkAcross(TileSet tileSet)
+    {
+        var deck = Deck(tileSet);
+        Assert.All(deck.BranchList, b => Assert.Equal(deck.Sections.Count, b.Sections.Count));
+        Assert.All(deck.Places, p => Assert.All(p.Branches ?? [], i => Assert.InRange(i, 0, deck.BranchList.Count - 1)));
+        // the stage list hides the other branch once a route is on one, so no place may link across: the game's links
+        // are what keep a route on its branch
+        var byCode = deck.Places.ToDictionary(p => p.Tile.ISO);
+        var across = deck.Places
+            .Where(p => p.Branches is { Length: > 0 })
+            .SelectMany(p => p.Tile.BordersISOs
+                .Where(b => byCode[b].Branches is { Length: > 0 } other && !other.Intersect(p.Branches!).Any())
+                .Select(b => $"{p.Tile.ISO}-{b}"));
+        Assert.Empty(across);
+    }
+
+    [Fact]
+    public void KilimanjaroSplitsIntoWestAndEast()
+    {
+        var deck = Deck(TileSet.Kilimanjaro);
+        Assert.Equal(["West", "East"], deck.BranchList.Select(b => b.Name));
+        Assert.Equal("Mawenzi Tarn", deck.BranchList[1].Sections[4]);
+        Assert.Equal([1], deck.PlaceOf(deck.Places.Single(p => p.Tile.ISO == "KIB").Tile).Branches);
+        Assert.Null(deck.Places.Single(p => p.Tile.ISO == "UHU").Branches);
+    }
+
+    [Theory]
+    [MemberData(nameof(RouteTileSets))]
     public void WeatherLocksADayOfTheTrip(TileSet tileSet)
     {
         var deck = Deck(tileSet);

@@ -11,64 +11,76 @@ export const meta = {
   country: 'AUS',
   tileSet: 'OverlandTrack',
   region: 5,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.8 (mean 0.28); a game averages 19 rounds and 15.7 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.5 (mean 0.68); a game averages 25 rounds and 22.5 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
 
 export const stages = [
-  ['Cradle Valley', [
+  ['Ronny Creek', [
     ['RON', 'Ronny Creek', 'start', 2, 'all'],
     ['CRV', 'Cradle Mountain visitor centre', 'start', 2, 'all'],
     ['ENC', 'Enchanted Walk', 'walk', 2, 'all'],
     ['WOM', 'Wombats at Ronny Creek', 'walk', 2, 'all'],
+  ]],
+  ['Crater Lake', [
     ['CRA', 'Crater Falls', 'walk', 2, 'all'],
     ['CRL', 'Crater Lake', 'walk', 2, 'all'],
     ['MAR', 'Marions Lookout', 'walk', 2, 'all'],
     ['DOV', 'Dove Lake', 'walk', 2, 'all'],
   ]],
-  ['Cradle Mountain', [
+  ['Kitchen Hut and the summit', [
     ['KIT', 'Kitchen Hut', 'walk', 2, 'all'],
     ['CRS', 'Cradle Mountain summit', 'walk', 2, 'all'],
+  ]],
+  ['Waterfall Valley', [
     ['BAR', 'Barn Bluff', 'walk', 2, 'all'],
     ['WAT', 'Waterfall Valley', 'camp', 2, 'all'],
     ['WIL', 'Lake Will', 'walk', 2, 'all'],
   ]],
-  ['The plains', [
+  ['Lake Windermere', [
     ['BUT', 'Button grass plains', 'walk', 2, 'all'],
     ['WIN', 'Windermere Hut', 'camp', 2, 'all'],
     ['LAW', 'Lake Windermere swim', 'walk', 2, 'all'],
     ['FOR', 'Forth River lookout', 'walk', 2, 'all'],
+  ]],
+  ['Pelion Plains', [
     ['PEL', 'Pelion Plains', 'walk', 2, 'all'],
     ['NEW', 'New Pelion Hut', 'camp', 2, 'all'],
     ['OLD', 'Old Pelion Hut', 'walk', 2, 'all'],
     ['DOU', 'Douglas Creek', 'walk', 2, 'all'],
     ['QUO', 'Quoll at night', 'walk', 2, 'all'],
   ]],
-  ['Mount Ossa', [
+  ['Pelion Gap', [
     ['PEG', 'Pelion Gap', 'walk', 2, 'all'],
     ['OSS', 'Mount Ossa', 'walk', 2, 'all'],
     ['PEE', 'Mount Pelion East', 'walk', 2, 'all'],
+  ]],
+  ['Kia Ora', [
     ['KIA', 'Kia Ora Hut', 'camp', 2, 'all'],
     ['DUC', 'Du Cane Hut', 'walk', 2, 'all'],
     ['PEN', 'Pencil pines', 'walk', 2, 'all'],
   ]],
-  ['Waterfall Valley', [
+  ['The falls', [
     ['DCF', 'D\'Alton Falls', 'walk', 2, 'all'],
     ['FER', 'Fergusson Falls', 'walk', 2, 'all'],
     ['HAR', 'Hartnett Falls', 'walk', 2, 'all'],
     ['MYR', 'Myrtle forest', 'walk', 2, 'all'],
+  ]],
+  ['Du Cane Gap and Pine Valley', [
     ['BER', 'Bert Nichols Hut', 'camp', 2, 'all'],
     ['DUG', 'Du Cane Gap', 'walk', 2, 'all'],
     ['PIN', 'Pine Valley Hut', 'camp', 2, 'all'],
     ['ACR', 'The Acropolis', 'walk', 2, 'all'],
     ['LAB', 'The Labyrinth', 'walk', 2, 'all'],
   ]],
-  ['Lake St Clair', [
+  ['Narcissus and Echo Point', [
     ['NAR', 'Narcissus Hut', 'camp', 2, 'ferry'],
     ['ECH', 'Echo Point Hut', 'camp', 2, 'walk'],
     ['CUV', 'Cuvier Valley', 'walk', 2, 'walk'],
     ['PLA', 'Platypus Bay', 'walk', 2, 'walk'],
+  ]],
+  ['Cynthia Bay', [
     ['LSC', 'Cynthia Bay, Lake St Clair', 'finish', 2, 'all'],
     ['DER', 'Derwent Bridge', 'finish', 2, 'all'],
   ]],
@@ -82,10 +94,10 @@ export const anyStage = [
 ];
 
 export const transport = [
-  ['$FER', 'Lake St Clair ferry from Narcissus', 2, 'ferry'],
-  ['$SHU', 'Cradle shuttle bus', 2, 'all'],
-  ['$BUS', 'Overland Track transport bus', 2, 'all'],
-  ['$FLY', 'Flight to Launceston', 2, 'all'],
+  ['$FER', 'Lake St Clair ferry from Narcissus', 2, 'ferry', 'Narcissus and Echo Point'],
+  ['$SHU', 'Cradle shuttle bus', 2, 'all', 'Ronny Creek'],
+  ['$BUS', 'Overland Track transport bus', 2, 'all', 'Cynthia Bay'],
+  ['$FLY', 'Flight to Launceston', 2, 'all', 'Ronny Creek'],
 ];
 
 export const weather = [
@@ -107,12 +119,12 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$BUS': 1, '$FLY': 1, '$SHU': 1, 'CAM': 1, 'DEV': 1, 'PAD': 1, 'SNA': 1, '$FER': 1, 'DUC': 1, 'KIA': 1,
-  'OSS': 1, 'PEE': 1, 'PEG': 1, 'PEN': 1, 'BAR': 1, 'CRS': 1, 'KIT': 1, 'WAT': 1, 'WIL': 1, 'ACR': 1,
-  'BER': 1, 'DCF': 1, 'DUG': 1, 'FER': 1, 'HAR': 1, 'LAB': 1, 'MYR': 1, 'PIN': 1, 'BUT': 1, 'DOU': 1,
-  'FOR': 1, 'LAW': 1, 'NEW': 1, 'OLD': 1, 'PEL': 1, 'QUO': 1, 'WIN': 1, 'DER': 2, 'LSC': 2, 'CRA': 1,
-  'CRL': 1, 'CRV': 1, 'CUV': 1, 'DOV': 1, 'ECH': 1, 'ENC': 1, 'MAR': 1, 'PLA': 1, 'RON': 1, 'WOM': 1,
-  'NAR': 1,
+  'CAM': 1, 'DEV': 1, 'PAD': 1, 'SNA': 1, 'ACR': 1, 'BER': 1, 'DUG': 1, 'LAB': 1, 'PIN': 1, 'BUT': 1,
+  'CRA': 1, 'CRL': 1, 'DCF': 1, 'DOU': 1, 'DOV': 1, 'FER': 1, 'FOR': 1, 'HAR': 1, 'LAW': 1, 'MAR': 1,
+  'MYR': 1, 'NEW': 1, 'OLD': 1, 'PEL': 1, 'QUO': 1, 'WIN': 1, 'CUV': 1, 'ECH': 1, 'OSS': 1, 'PEE': 1,
+  'PEG': 1, 'PLA': 1, '$FER': 1, '$FLY': 1, '$SHU': 1, 'CRV': 1, 'DUC': 1, 'ENC': 1, 'KIA': 1, 'NAR': 1,
+  'PEN': 1, 'RON': 1, 'WOM': 1, 'BAR': 1, 'CRS': 1, 'KIT': 1, 'WAT': 1, 'WIL': 1, '$BUS': 1, 'DER': 2,
+  'LSC': 2,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

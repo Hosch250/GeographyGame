@@ -73,6 +73,26 @@ export function trailStageBounds(route: Route, tiles: (Tile | null)[]): [number,
   return bounds;
 }
 
+/**
+ * Trails that split: the branch the route is on, once its placed tiles leave only one (a tile shared by every branch
+ * says nothing); null before that, or on a trail that doesn't split.
+ */
+export function trailBranch(route: Route, tiles: (Tile | null)[]): number | null {
+  if (!route.branches?.length) return null;
+  let on: number[] | null = null;
+  for (const tile of tiles) {
+    const b = tile ? tripPlace(route, tile.iso)?.branches : null;
+    if (b?.length) on = on ? on.filter((x) => b.includes(x)) : [...b];
+  }
+  return on?.length === 1 ? on[0] : null;
+}
+
+/** A stage's name (1-based): on a branch, that branch's own name for it ("Mawenzi Tarn"); otherwise the trail's. */
+export function stageName(route: Route, stage: number, branch: number | null = null): string {
+  const own = branch != null ? route.branches?.[branch]?.sections[stage - 1] : undefined;
+  return own ?? route.sections[stage - 1];
+}
+
 /** "Stage 2" for one stage, "Stages 2–3" for a span; `named` adds the stage's name: "Stage 2 · Up through Texas". */
 export function stageSpan(route: Route, first: number, last: number, named = false): string {
   if (first !== last) return `Stages ${first}–${last}`;
@@ -174,10 +194,13 @@ export function tripKind(route: Route, tile: Tile): string {
   const kinds = place.fits.includes(RouteSlotKind.Am) && place.fits.includes(RouteSlotKind.Pm)
     ? "Half day"
     : place.fits.map((k) => KIND_NAME[k]).join(" or ");
+  // a place on one branch of a trail that splits goes by that branch's stage name and says which branch it is
+  const own = place.branches?.length === 1 ? place.branches[0] : null;
+  const side = own != null && route.branches?.[own] ? ` · ${route.branches[own].name}` : "";
   const section =
     place.section != null
       ? isTrail(route) && route.sections.length > 1
-        ? `stage ${place.section}, ${route.sections[place.section - 1]}`
+        ? `stage ${place.section}, ${stageName(route, place.section, own)}${side}`
         : route.sections[place.section - 1]
       : isTrail(route)
         ? "any stage"

@@ -1,6 +1,6 @@
 import type { Game, Tile } from "../../api/types";
 import { dayKind, placeOf } from "../destination";
-import { isTrail, stageColor, tripPlace } from "../trip";
+import { isTrail, stageColor, stageName, tripPlace } from "../trip";
 import { RouteSlotKind } from "../../api/types";
 import { DECK_GEO, LINK_SUBREGION, type DeckGeo, type LonLat, type Subregion } from "./deckGeo";
 
@@ -62,7 +62,7 @@ function tripPlaceInfo(game: Game, tile: Tile) {
       : place.section != null
         ? // a trail's stages go in order: the band numbers them
           isTrail(route) && route.sections.length > 1
-          ? `${place.section} · ${route.sections[place.section - 1]}`
+          ? `${place.section} · ${stageName(route, place.section, place.branches?.length === 1 ? place.branches[0] : null)}`
           : route.sections[place.section - 1]
         : transport
           ? isTrail(route) ? "Transport · any stage" : "Travel day"

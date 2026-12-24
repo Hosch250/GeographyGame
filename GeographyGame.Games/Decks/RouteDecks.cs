@@ -31,7 +31,7 @@ public static partial class RouteDecks
         new(TileSet.HippieTrail, HippieTrailDeck.Title, HippieTrailDeck.Kind, HippieTrailDeck.Countries, HippieTrailDeck.Sections, HippieTrailDeck.Slots, HippieTrailDeck.Places),
         new(TileSet.IbnBattuta, IbnBattutaDeck.Title, IbnBattutaDeck.Kind, IbnBattutaDeck.Countries, IbnBattutaDeck.Sections, IbnBattutaDeck.Slots, IbnBattutaDeck.Places),
         new(TileSet.IncaTrail, IncaTrailDeck.Title, IncaTrailDeck.Kind, IncaTrailDeck.Countries, IncaTrailDeck.Sections, IncaTrailDeck.Slots, IncaTrailDeck.Places),
-        new(TileSet.Kilimanjaro, KilimanjaroDeck.Title, KilimanjaroDeck.Kind, KilimanjaroDeck.Countries, KilimanjaroDeck.Sections, KilimanjaroDeck.Slots, KilimanjaroDeck.Places),
+        new(TileSet.Kilimanjaro, KilimanjaroDeck.Title, KilimanjaroDeck.Kind, KilimanjaroDeck.Countries, KilimanjaroDeck.Sections, KilimanjaroDeck.Slots, KilimanjaroDeck.Places, KilimanjaroDeck.Branches),
         new(TileSet.KumanoKodo, KumanoKodoDeck.Title, KumanoKodoDeck.Kind, KumanoKodoDeck.Countries, KumanoKodoDeck.Sections, KumanoKodoDeck.Slots, KumanoKodoDeck.Places),
         new(TileSet.Laugavegur, LaugavegurDeck.Title, LaugavegurDeck.Kind, LaugavegurDeck.Countries, LaugavegurDeck.Sections, LaugavegurDeck.Slots, LaugavegurDeck.Places),
         new(TileSet.LewisAndClark, LewisAndClarkDeck.Title, LewisAndClarkDeck.Kind, LewisAndClarkDeck.Countries, LewisAndClarkDeck.Sections, LewisAndClarkDeck.Slots, LewisAndClarkDeck.Places),

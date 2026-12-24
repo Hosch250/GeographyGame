@@ -30,7 +30,7 @@ export function Route(props: Props) {
   if (props.variant === "row" && trip) {
     return (
       <>
-        <TrailStages trip={trip} />
+        <TrailStages trip={trip} tiles={route} />
         <TripBoard tileWidth={props.tileWidth} gap={props.gap} stop={stop} />
       </>
     );
@@ -136,7 +136,7 @@ export function Route(props: Props) {
     case "list":
       return (
         <>
-          {trip && !props.compact && <TrailStages trip={trip} />}
+          {trip && !props.compact && <TrailStages trip={trip} tiles={route} />}
           <div className={`route-list ${props.compact ? "compact" : ""}`}>{items}</div>
         </>
       );

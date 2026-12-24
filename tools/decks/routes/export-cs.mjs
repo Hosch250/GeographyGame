@@ -22,6 +22,31 @@ function defaultIcon(t) {
   return { start: '🎒', walk: '🥾', camp: '⛺', finish: '🏁', travel: '🚆', full: '🗺️' }[k] ?? (t.gateway ? '✈️' : '📍');
 }
 
+/**
+ * A trail's branches, from its `branches` export ([[name, about, tracks], ...]): each with its own stage names, and
+ * each place's branches (indexes; none for a place every branch shares). A stage named "West: Barranco · East: Mawenzi
+ * Tarn" is Barranco on the West branch and Mawenzi Tarn on the East; any other stage name is the same on every branch.
+ */
+export function trailBranches(mod, tiles) {
+  if (!isTrail(mod) || !mod.branches?.length) return null;
+  const list = mod.branches.map(([name, about, tracks]) => ({ name, about, tracks: new Set(tracks.split(' ')) }));
+  const sections = list.map((b) =>
+    mod.stages.map(([stage]) => {
+      const parts = Object.fromEntries(stage.split(' · ').map((s) => s.match(/^(\w+): (.+)$/)?.slice(1) ?? [null, stage]));
+      if (!list.some((x) => x.name in parts)) return stage;
+      if (!parts[b.name]) throw new Error(`stage "${stage}" has no ${b.name} name`);
+      return parts[b.name];
+    }),
+  );
+  const of = (t) => {
+    if (!t.tracks || t.tracks.has('all')) return [];
+    const on = list.flatMap((b, i) => ([...t.tracks].some((x) => b.tracks.has(x)) ? [i] : []));
+    if (!on.length) throw new Error(`${t.code} is on no branch`);
+    return on.length === list.length ? [] : on;
+  };
+  return { list, sections, of: new Map(tiles.filter((t) => !t.weatherDay).map((t) => [t.code, of(t)])) };
+}
+
 export async function exportRoute(nameOrPath) {
   const mod = await loadRoute(nameOrPath);
   const { meta, file } = mod;
@@ -36,6 +61,7 @@ export async function exportRoute(nameOrPath) {
     return `        new(${s.day}, RouteSlotKind.${KIND[s.kind]}${extra}),`;
   });
   slotLines[slotLines.length - 1] = slotLines.at(-1).replace(/,$/, '');
+  const branches = trailBranches(mod, tiles);
   const placeLines = tiles.map((t) => {
     const tile = `new(${q(t.name)}, ${q(t.code)}, ${t.count}, [${[...t.borders].sort().map(q).join(', ')}], ${q(icons[t.code] ?? defaultIcon(t))})`;
     if (t.weatherDay) return `        new(${tile}, [], WeatherDay: ${t.weatherDay}),`;
@@ -44,6 +70,8 @@ export async function exportRoute(nameOrPath) {
     const args = [tile, fits];
     if (section != null) args.push(`Section: ${section}`);
     if (t.gateway) args.push('Gateway: true');
+    const on = branches?.of.get(t.code) ?? [];
+    if (on.length) args.push(`Branches: [${on.join(', ')}]`);
     return `        new(${args.join(', ')}),`;
   });
   placeLines[placeLines.length - 1] = placeLines.at(-1).replace(/,$/, '');
@@ -74,7 +102,12 @@ public static class ${meta.className}
 
     /// <summary>The ${trail ? 'stage' : 'leg'} names, in order.</summary>
     public static IReadOnlyList<string> Sections { get; } = [${sections.map(q).join(', ')}];
-
+${branches ? `
+    /// <summary>The trail's branches: a route takes one, and places of one don't link to places of another.</summary>
+    public static IReadOnlyList<RouteBranch> Branches { get; } = [
+${branches.list.map((b, i) => `        new(${q(b.name)}, ${q(b.about)}, [${branches.sections[i].map(q).join(', ')}])`).join(',\n')}
+    ];
+` : ''}
     /// <summary>The route's slots in play order.</summary>
     public static IReadOnlyList<RouteSlot> Slots { get; } = [
 ${slotLines.join('\n')}

@@ -2,6 +2,15 @@
   "deck": "kilimanjaro",
   "title": "Kilimanjaro (Machame)",
   "tiles": {
+    "MOS": {
+      "name": "Moshi briefing",
+      "icon": "🎒",
+      "blurb": "The town at Kilimanjaro's foot where climbers meet their guides before the climb.",
+      "at": [
+        -3.3349,
+        37.3404
+      ]
+    },
     "MAC": {
       "name": "Machame Gate",
       "icon": "🎒",
@@ -20,24 +29,6 @@
         37.1
       ]
     },
-    "MAR": {
-      "name": "Marangu Gate",
-      "icon": "🎒",
-      "blurb": "The gate of the Marangu route, the only one with huts to sleep in.",
-      "at": [
-        -3.2367,
-        37.5233
-      ]
-    },
-    "RON": {
-      "name": "Rongai Gate",
-      "icon": "🎒",
-      "blurb": "The gate of the Rongai route, near the Kenyan border on the mountain's dry north side.",
-      "at": [
-        -3.015,
-        37.495
-      ]
-    },
     "UMB": {
       "name": "Umbwe Gate",
       "icon": "🎒",
@@ -47,13 +38,13 @@
         37.3
       ]
     },
-    "MOS": {
-      "name": "Moshi briefing",
+    "RON": {
+      "name": "Rongai Gate",
       "icon": "🎒",
-      "blurb": "The town at Kilimanjaro's foot where climbers meet their guides before the climb.",
+      "blurb": "The gate of the Rongai route, near the Kenyan border on the mountain's dry north side.",
       "at": [
-        -3.3349,
-        37.3404
+        -3.015,
+        37.495
       ]
     },
     "RAI": {
@@ -92,22 +83,13 @@
         37.14
       ]
     },
-    "MAN": {
-      "name": "Mandara Huts",
-      "icon": "🛖",
-      "blurb": "A cluster of A-frame huts in the forest, the first stop on the Marangu route.",
+    "UMC": {
+      "name": "Umbwe Cave Camp",
+      "icon": "⛺",
+      "blurb": "A camp on the steep Umbwe ridge, sheltered by a rock overhang.",
       "at": [
-        -3.2053,
-        37.5
-      ]
-    },
-    "MAU": {
-      "name": "Maundi Crater",
-      "icon": "🌋",
-      "blurb": "A small crater near Mandara with views over the plains.",
-      "at": [
-        -3.2,
-        37.51
+        -3.15,
+        37.3
       ]
     },
     "SIM": {
@@ -117,15 +99,6 @@
       "at": [
         -3.03,
         37.48
-      ]
-    },
-    "UMC": {
-      "name": "Umbwe Cave Camp",
-      "icon": "⛺",
-      "blurb": "A camp on the steep Umbwe ridge, sheltered by a rock overhang.",
-      "at": [
-        -3.15,
-        37.3
       ]
     },
     "HEA": {
@@ -164,24 +137,6 @@
         37.28
       ]
     },
-    "HOR": {
-      "name": "Horombo Huts",
-      "icon": "🛖",
-      "blurb": "Huts on the moorland of the Marangu route, where climbers rest to acclimatise.",
-      "at": [
-        -3.1222,
-        37.4486
-      ]
-    },
-    "ZEB": {
-      "name": "Zebra Rocks",
-      "icon": "🥾",
-      "blurb": "Rocks striped black and white by water running over their face.",
-      "at": [
-        -3.11,
-        37.45
-      ]
-    },
     "KIK": {
       "name": "Kikelewa Caves",
       "icon": "⛺",
@@ -189,15 +144,6 @@
       "at": [
         -3.05,
         37.45
-      ]
-    },
-    "MAW": {
-      "name": "Mawenzi Tarn",
-      "icon": "💧",
-      "blurb": "A camp beside a small lake under the jagged peaks of Mawenzi.",
-      "at": [
-        -3.0833,
-        37.4667
       ]
     },
     "LAV": {
@@ -252,6 +198,15 @@
       "at": [
         -3.088,
         37.342
+      ]
+    },
+    "MAW": {
+      "name": "Mawenzi Tarn",
+      "icon": "💧",
+      "blurb": "A camp beside a small lake under the jagged peaks of Mawenzi.",
+      "at": [
+        -3.0833,
+        37.4667
       ]
     },
     "KAR": {
@@ -416,6 +371,33 @@
         37.35
       ]
     },
+    "HOR": {
+      "name": "Horombo Huts",
+      "icon": "🛖",
+      "blurb": "Huts on the moorland of the Marangu route, where climbers rest to acclimatise.",
+      "at": [
+        -3.1222,
+        37.4486
+      ]
+    },
+    "MFT": {
+      "name": "Mweka forest trail",
+      "icon": "🌳",
+      "blurb": "The muddy descent through rainforest from Mweka Camp to the gate.",
+      "at": [
+        -3.17,
+        37.385
+      ]
+    },
+    "MAU": {
+      "name": "Maundi Crater",
+      "icon": "🌋",
+      "blurb": "A small crater near Mandara with views over the plains.",
+      "at": [
+        -3.2,
+        37.51
+      ]
+    },
     "MWG": {
       "name": "Mweka Gate certificate",
       "icon": "🏁",
@@ -436,7 +418,7 @@
     },
     "$POR": {
       "name": "Porter team",
-      "icon": "⛴️",
+      "icon": "🎒",
       "blurb": "The porters who carry tents, food and gear up the mountain, often singing as they go."
     },
     "$CHF": {

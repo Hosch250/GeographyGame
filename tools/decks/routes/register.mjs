@@ -83,7 +83,7 @@ if (isMain(import.meta.url)) {
   // 1. the registry
   const rows = decks.map((d) => {
     const c = d.meta.className;
-    return `        new(TileSet.${d.meta.tileSet}, ${c}.Title, ${c}.Kind, ${c}.Countries, ${c}.Sections, ${c}.Slots, ${c}.Places),`;
+    return `        new(TileSet.${d.meta.tileSet}, ${c}.Title, ${c}.Kind, ${c}.Countries, ${c}.Sections, ${c}.Slots, ${c}.Places${d.branches?.length ? `, ${c}.Branches` : ''}),`;
   });
   if (rows.length) rows[rows.length - 1] = rows.at(-1).replace(/,$/, '');
   out.registry = `namespace GeographyGame.Games.Decks;

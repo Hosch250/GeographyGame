@@ -11,7 +11,7 @@ export const meta = {
   country: 'CHL',
   tileSet: 'WTrek',
   region: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.6 (mean 0.17); a game averages 18 rounds and 13.5 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.0 (mean 0.74); a game averages 26 rounds and 25.2 tiles put back (0.2% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -39,6 +39,8 @@ export const stages = [
     ['ICE', 'Grey Glacier ice hike', 'walk', 2, 'all'],
     ['KAY', 'Kayaking among the icebergs', 'walk', 2, 'all'],
     ['BRI', 'Suspension bridges', 'walk', 2, 'all'],
+  ]],
+  ['John Gardner Pass', [
     ['PAS', 'Paso camp', 'camp', 2, 'o'],
     ['JOH', 'John Gardner Pass', 'walk', 2, 'o'],
     ['PER', 'Los Perros', 'camp', 2, 'o'],
@@ -80,9 +82,9 @@ export const stages = [
 ];
 
 export const transport = [
-  ['$CTM', 'Pehoé catamaran', 2, 'w'],
-  ['$SHU', 'Las Torres shuttle', 2, 'o'],
-  ['$HOR', 'Horse to Chileno', 2, 'all'],
+  ['$CTM', 'Pehoé catamaran', 2, 'w', 'Lake Pehoé and the start'],
+  ['$SHU', 'Las Torres shuttle', 2, 'o', 'Towards the Towers'],
+  ['$HOR', 'Horse to Chileno', 2, 'all', 'Towards the Towers'],
   ['$BUS', 'Bus from Puerto Natales', 2, 'all'],
 ];
 
@@ -105,11 +107,11 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$BUS': 2, '$HOR': 2, '$SHU': 1, '$CTM': 1, 'CUE': 1, 'FRA': 1, 'ITA': 1, 'NOR': 1, 'SKO': 1, 'BRI': 1,
-  'GRE': 1, 'ICE': 1, 'KAY': 1, 'MGR': 1, 'AVA': 1, 'CON': 1, 'GUA': 1, 'MBR': 1, 'MFR': 1, 'PUM': 1,
-  'VFR': 1, 'ATA': 1, 'CHI': 1, 'CHL': 1, 'LEN': 1, 'TOR': 1, 'WIN': 1, 'DIC': 1, 'JOH': 1, 'PAS': 1,
-  'PER': 1, 'LGR': 1, 'PDI': 1, 'SER': 1, 'BAS': 1, 'CAT': 1, 'MIR': 1, 'MOR': 1, 'PGR': 1, 'SAL': 1,
-  'SNR': 1, 'FIN': 2, 'GRY': 1, 'PNT': 2, 'PUD': 1, 'CEN': 1, 'HTL': 1, 'LAA': 1,
+  '$BUS': 2, 'AVA': 1, 'CON': 1, 'GUA': 1, 'MBR': 1, 'MFR': 1, 'PUM': 1, 'VFR': 1, '$HOR': 2, '$SHU': 1,
+  'ATA': 1, 'CHI': 1, 'CHL': 1, 'LEN': 1, 'TOR': 1, 'WIN': 1, 'BRI': 1, 'GRE': 1, 'ICE': 1, 'KAY': 1,
+  'MGR': 1, 'CUE': 1, 'FRA': 1, 'ITA': 1, 'NOR': 1, 'SKO': 1, 'DIC': 1, 'JOH': 1, 'PAS': 1, 'PER': 1,
+  '$CTM': 1, 'BAS': 1, 'CAT': 1, 'MIR': 1, 'MOR': 1, 'PGR': 1, 'SAL': 1, 'SNR': 1, 'LGR': 1, 'PDI': 1,
+  'SER': 1, 'GRY': 1, 'PUD': 1, 'CEN': 1, 'FIN': 2, 'HTL': 1, 'LAA': 1, 'PNT': 2,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

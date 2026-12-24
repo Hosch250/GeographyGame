@@ -11,7 +11,7 @@ export const meta = {
   country: 'NPL',
   tileSet: 'EverestBaseCamp',
   region: 4,
-  summary: 'mean + 1 SD of reshuffles before a win is 0.3 (mean 0.07); a game averages 15 rounds and 7.1 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.3 (mean 0.61); a game averages 23 rounds and 21.0 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -22,15 +22,19 @@ export const stages = [
     ['JIR', 'Jiri walk-in', 'start', 2, 'all'],
     ['SAL', 'Salleri jeep road', 'start', 2, 'all'],
     ['TEN', 'Tenzing-Hillary Airport', 'walk', 2, 'all'],
+  ]],
+  ['Phakding', [
     ['PHA', 'Phakding', 'camp', 2, 'all'],
     ['GHA', 'Ghat mani walls', 'walk', 2, 'all'],
   ]],
-  ['The Dudh Kosi', [
+  ['Namche Bazaar', [
     ['HIL', 'Hillary Suspension Bridge', 'walk', 2, 'all'],
     ['MON', 'Monjo', 'camp', 2, 'all'],
     ['SAG', 'Sagarmatha park gate', 'walk', 2, 'all'],
     ['NAM', 'Namche Bazaar', 'camp', 2, 'all'],
     ['SAT', 'Saturday market in Namche', 'walk', 2, 'all'],
+  ]],
+  ['Khumjung and Thame', [
     ['SHE', 'Sherpa Culture Museum', 'walk', 2, 'all'],
     ['EVV', 'Everest View Hotel', 'walk', 2, 'all'],
     ['KHU', 'Khumjung yeti scalp', 'walk', 2, 'all'],
@@ -45,11 +49,14 @@ export const stages = [
     ['PAN', 'Pangboche', 'camp', 2, 'ebc'],
     ['AMA', 'Ama Dablam views', 'walk', 2, 'ebc'],
   ]],
-  ['High valleys', [
+  ['Dingboche and Chhukung', [
     ['DIN', 'Dingboche', 'camp', 2, 'ebc'],
     ['NAN', 'Nangkartshang Peak', 'walk', 2, 'ebc'],
     ['CHU', 'Chhukung', 'camp', 2, 'ebc'],
     ['CHR', 'Chhukung Ri', 'walk', 2, 'ebc'],
+    ['KON', 'Kongma La', 'walk', 2, 'ebc'],
+  ]],
+  ['Pheriche to Lobuche', [
     ['PHE', 'Pheriche', 'camp', 2, 'ebc'],
     ['HRA', 'Himalayan Rescue Association talk', 'walk', 2, 'ebc'],
     ['THU', 'Thukla Pass memorials', 'walk', 2, 'ebc'],
@@ -64,7 +71,6 @@ export const stages = [
     ['CHL', 'Cho La Pass', 'walk', 2, 'gokyo'],
     ['DZO', 'Dzongla', 'camp', 2, 'gokyo'],
     ['REN', 'Renjo La', 'walk', 2, 'gokyo'],
-    ['KON', 'Kongma La', 'walk', 2, 'ebc'],
   ]],
   ['Base Camp', [
     ['GSH', 'Gorak Shep', 'camp', 2, 'all'],
@@ -81,9 +87,9 @@ export const stages = [
 
 export const transport = [
   ['$POR', 'Porter', 2, 'all'],
-  ['$YAK', 'Yak train', 2, 'all'],
-  ['$HEL', 'Helicopter out', 2, 'all'],
-  ['$FLY', 'Twin Otter to Lukla', 2, 'all'],
+  ['$YAK', 'Yak train', 2, 'all', 'Namche Bazaar'],
+  ['$HEL', 'Helicopter out', 2, 'all', 'Base Camp'],
+  ['$FLY', 'Twin Otter to Lukla', 2, 'all', 'Arrival'],
 ];
 
 export const weather = [
@@ -113,11 +119,11 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$FLY': 1, '$HEL': 1, '$POR': 1, '$YAK': 1, 'AMA': 1, 'DEB': 1, 'PAN': 1, 'PHU': 1, 'PUJ': 1, 'TBO': 1,
-  'KHU': 1, 'NAM': 1, 'KUN': 1, 'THM': 1, 'EVV': 1, 'HIL': 1, 'MON': 1, 'SAG': 1, 'SAT': 1, 'SHE': 1,
-  'CHR': 1, 'CHU': 1, 'DIN': 1, 'GHA': 1, 'HRA': 1, 'JIR': 1, 'KON': 1, 'LOB': 1, 'LUK': 1, 'MAC': 1,
-  'NAN': 1, 'PHA': 1, 'PHE': 1, 'PYR': 1, 'SAL': 1, 'TEN': 1, 'THU': 1, 'EBC': 2, 'EBS': 1, 'GOK': 1,
-  'GSH': 1, 'KHG': 1, 'KHI': 1, 'KPA': 1, 'REN': 1, 'CHL': 1, 'DZO': 1, 'GOR': 1, 'NGO': 1, 'LFO': 2,
+  '$POR': 1, 'KHU': 1, 'KUN': 1, 'THM': 1, 'EVV': 1, 'MAC': 1, 'SHE': 1, 'AMA': 1, 'CHR': 1, 'CHU': 1,
+  'DEB': 1, 'DIN': 1, 'GOK': 1, 'KON': 1, 'NAN': 1, 'PAN': 1, 'PHU': 1, 'PUJ': 1, 'TBO': 1, '$HEL': 1,
+  'EBC': 2, 'EBS': 1, 'GSH': 1, 'KHG': 1, 'KHI': 1, 'KPA': 1, 'NAM': 1, 'REN': 1, 'CHL': 1, 'DZO': 1,
+  'GOR': 1, 'NGO': 1, '$YAK': 1, 'GHA': 1, 'HIL': 1, 'MON': 1, 'PHA': 1, 'SAG': 1, 'SAT': 1, 'HRA': 1,
+  'LOB': 1, 'PHE': 1, 'PYR': 1, 'THU': 1, 'LFO': 2, '$FLY': 1, 'JIR': 1, 'LUK': 1, 'SAL': 1, 'TEN': 1,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

@@ -74,11 +74,17 @@ public record NetworkDestination(string Title, string Country, int TripDays, int
             deck.AmOnlyCodes.Contains(t.ISO) ? DaySlot.Am : deck.PmOnlyCodes.Contains(t.ISO) ? DaySlot.Pm : null,
             t.CountInDeck))]) { }
 }
-/// <summary>A place in a trail or journey: the slot kinds it fits, its stage or leg, and whether it is a gateway.</summary>
-public record NetworkRoutePlace(string Code, string Name, RouteSlotKind[] Fits, int? Section, bool Gateway, int? WeatherDay, int Copies);
+/// <summary>
+/// A place in a trail or journey: the slot kinds it fits, its stage or leg, whether it is a gateway, and on a trail
+/// that splits, the branches it is on (indexes into <see cref="NetworkRoute.Branches"/>; null when every branch shares it).
+/// </summary>
+public record NetworkRoutePlace(string Code, string Name, RouteSlotKind[] Fits, int? Section, bool Gateway, int? WeatherDay, int Copies, int[]? Branches = null);
 
-/// <summary>A trail or journey's rules: its slots, stage or leg names and every place.</summary>
-public record NetworkRoute(string Title, RouteDeckKind Kind, string[] Countries, string[] Sections, int TripDays, RouteSlot[] Slots, NetworkRoutePlace[] Places)
+/// <summary>A trail's branch: its name, the routes it covers and its own stage names.</summary>
+public record NetworkRouteBranch(string Name, string About, string[] Sections);
+
+/// <summary>A trail or journey's rules: its slots, stage or leg names, every place, and a trail's branches.</summary>
+public record NetworkRoute(string Title, RouteDeckKind Kind, string[] Countries, string[] Sections, int TripDays, RouteSlot[] Slots, NetworkRoutePlace[] Places, NetworkRouteBranch[] Branches)
 {
     public NetworkRoute(RouteDeck deck) : this(
         deck.Title,
@@ -87,7 +93,8 @@ public record NetworkRoute(string Title, RouteDeckKind Kind, string[] Countries,
         [.. deck.Sections],
         deck.TripDays,
         [.. deck.Slots],
-        [.. deck.Places.Select(p => new NetworkRoutePlace(p.Tile.ISO, p.Tile.Name, p.Fits, p.Section, p.Gateway, p.WeatherDay, p.Tile.CountInDeck))]) { }
+        [.. deck.Places.Select(p => new NetworkRoutePlace(p.Tile.ISO, p.Tile.Name, p.Fits, p.Section, p.Gateway, p.WeatherDay, p.Tile.CountInDeck, p.Branches))],
+        [.. deck.BranchList.Select(b => new NetworkRouteBranch(b.Name, b.About, [.. b.Sections]))]) { }
 }
 
 /// <summary>Route games: the weather in play, the day it locks and the seat of the player who drew it.</summary>

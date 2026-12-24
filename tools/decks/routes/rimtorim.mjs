@@ -11,7 +11,7 @@ export const meta = {
   country: 'USA',
   tileSet: 'RimToRim',
   region: 0,
-  summary: 'mean + 1 SD of reshuffles before a win is 1.1 (mean 0.43); a game averages 27 rounds and 23.5 tiles put back (1,000 games, seed 11, 4 players); quicker than the 0.75 mean even at its fewest copies',
+  summary: 'mean + 1 SD of reshuffles before a win is 1.8 (mean 0.82); a game averages 28 rounds and 29.1 tiles put back (0.0% of games stalled; 1,000 games, seed 11, 4 players, at most 2 copies)',
 };
 
 export const days = ['S W C', 'W C', 'W W C', 'W W C', 'W F'];
@@ -24,6 +24,7 @@ export const stages = [
     ['IMP', 'Point Imperial', 'walk', 2, 'all'],
     ['CAP', 'Cape Royal', 'walk', 2, 'all'],
     ['UNS', 'Uncle Jim Trail', 'walk', 2, 'all'],
+    ['NRC', 'North Rim Campground', 'camp', 1, 'all'],
   ]],
   ['Down the North Kaibab', [
     ['COC', 'Coconino Overlook', 'walk', 2, 'all'],
@@ -68,6 +69,7 @@ export const stages = [
     ['ELT', 'El Tovar', 'camp', 2, 'all'],
     ['BAT', 'Bright Angel trailhead', 'finish', 2, 'ba'],
     ['SKT', 'South Kaibab trailhead', 'finish', 2, 'sk'],
+    ['BAL', 'Bright Angel Lodge', 'camp', 1, 'all'],
   ]],
 ];
 
@@ -88,6 +90,8 @@ export const weather = [
 export const links = [];
 
 export const icons = {
+  BAL: '⛺',
+  NRC: '⛺',
   NKT: '🎒', GCL: '🏞️', BAN: '🥾', IMP: '🥾', CAP: '🥾', UNS: '🥾', COC: '🌄', SUP: '🥾', RED: '🌉', ROA: '🥾',
   MAN: '🥾', RIB: '💦', COT: '⛺', BOX: '🥾', PHA: '⛺', BRC: '⛺', CAN: '🥾', STE: '🍽️', MUL: '🫏', BLB: '🌉',
   SIL: '🌉', COL: '🏞️', CLR: '🏞️', PIP: '🏞️', DEV: '🥾', HAV: '⛺', PLA: '🥾', JAC: '🥾', TIP: '🥾', SKE: '🥾',
@@ -98,11 +102,11 @@ export const icons = {
 
 // Copies balance.mjs settled on; they override the counts in the rows above.
 export const copies = {
-  '$BUS': 2, '$SHU': 2, '$TRN': 2, '$MUL': 2, 'BOX': 2, 'BRC': 2, 'CAN': 2, 'CLR': 2, 'COL': 2, 'MUL': 2,
-  'PHA': 2, 'STE': 1, 'COC': 1, 'COT': 1, 'DEV': 1, 'HAV': 1, 'JAC': 1, 'MAN': 1, 'PIP': 1, 'PLA': 1,
-  'RED': 1, 'RIB': 1, 'ROA': 1, 'SUP': 1, 'SIL': 1, 'BLB': 1, 'DES': 1, 'ELT': 1, 'HER': 1, 'MAT': 1,
-  'YAV': 1, 'CED': 1, 'OOA': 1, 'SKE': 1, 'TIP': 1, 'BAT': 2, 'KOL': 1, 'MLR': 1, 'THM': 1, 'BAN': 1,
-  'CAP': 1, 'GCL': 1, 'IMP': 1, 'NKT': 1, 'UNS': 1, 'SKT': 2,
+  '$BUS': 2, '$SHU': 1, '$TRN': 1, '$MUL': 1, 'BOX': 1, 'BRC': 1, 'CAN': 1, 'CLR': 1, 'COL': 1, 'MUL': 1,
+  'PHA': 1, 'STE': 1, 'COC': 1, 'COT': 1, 'DEV': 1, 'HAV': 1, 'JAC': 1, 'MAN': 1, 'PIP': 1, 'PLA': 1,
+  'RED': 1, 'RIB': 1, 'ROA': 1, 'SUP': 1, 'SIL': 1, 'BAL': 1, 'DES': 1, 'ELT': 1, 'HER': 1, 'MAT': 1,
+  'YAV': 1, 'BLB': 1, 'CED': 1, 'OOA': 1, 'SKE': 1, 'TIP': 1, 'BAT': 2, 'KOL': 1, 'MLR': 1, 'THM': 1,
+  'BAN': 1, 'CAP': 1, 'GCL': 1, 'IMP': 1, 'NKT': 1, 'NRC': 1, 'UNS': 1, 'SKT': 2,
 };
 
 // Links balance.mjs cut to make the deck hard enough (routelib.loadRoute applies them).

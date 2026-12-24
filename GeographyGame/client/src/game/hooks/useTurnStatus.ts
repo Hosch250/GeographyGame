@@ -72,6 +72,14 @@ export function useTurnStatus(short = false): { text: string; state: StatusState
 
   if (turn.trip) {
     const where = tripKind(turn.trip, hand);
+    if (!turn.openSlots?.length) {
+      return {
+        text: short
+          ? `${name} fits no slot: discard it`
+          : `${name}${where ? ` (${where})` : ""} fits none of your open slots now. Discard it onto ${pile} to end your turn.`,
+        state: "mine",
+      };
+    }
     return {
       text: short
         ? `Place ${name} or discard it`

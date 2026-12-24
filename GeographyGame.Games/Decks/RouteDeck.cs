@@ -9,6 +9,7 @@
 /// </summary>
 /// <param name="Countries">ISO 3166 alpha-3 codes of the countries the route crosses, for framing the map.</param>
 /// <param name="Sections">The trail's stage names or the journey's leg names, in order.</param>
+/// <param name="Branches">Trails that split: the branches a route chooses between; empty otherwise.</param>
 public sealed record RouteDeck(
     TileSet TileSet,
     string Title,
@@ -16,8 +17,11 @@ public sealed record RouteDeck(
     IReadOnlyList<string> Countries,
     IReadOnlyList<string> Sections,
     IReadOnlyList<RouteSlot> Slots,
-    IReadOnlyList<RoutePlace> Places)
+    IReadOnlyList<RoutePlace> Places,
+    IReadOnlyList<RouteBranch>? Branches = null)
 {
+    public IReadOnlyList<RouteBranch> BranchList => Branches ?? [];
+
     private readonly Dictionary<string, RoutePlace> byCode = Places.ToDictionary(p => p.Tile.ISO);
 
     public int TripDays => Slots[^1].Day;
