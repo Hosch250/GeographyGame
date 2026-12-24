@@ -6631,7 +6631,7 @@ export const DESTINATIONS: Destination[] = [
     country: "MEX",
     region: 0,
     blurb: "The Avenue of the Dead and the pyramids, at the city's height",
-    places: 49,
+    places: 50,
     fullDays: 1,
     year: 450,
     highlights: [
@@ -6970,7 +6970,7 @@ export const DESTINATIONS: Destination[] = [
     country: "PER",
     region: 1,
     blurb: "Pachacuti's estate on the ridge",
-    places: 49,
+    places: 52,
     fullDays: 1,
     year: 1500,
     highlights: [

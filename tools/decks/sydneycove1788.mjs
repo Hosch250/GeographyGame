@@ -9,7 +9,7 @@ export const meta = {
   title: 'Sydney Cove',
   tripDays: 6,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.0 (mean 1.32, 2.8% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.5 (mean 0.97, 0.7% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1788,
 };
@@ -26,11 +26,11 @@ export const areas = {
   rocks: [
     ['RCK', 'The Rocks', 0.5, 1], ['CNV', 'Convict huts', 0.5, 2], ['WRK', 'Work gangs', 0.5, 1, 'am'],
     ['BRK', 'Brickmaking', 0.5, 2], ['DWS', 'Dawes Point observatory', 0.5, 2],
-    ['CKB', 'Cockle Bay', 0.5, 1],
+    ['CKB', 'Cockle Bay', 0.5, 2],
   ],
   eora: [
-    ['GDG', 'The Gadigal', 0.5, 2], ['BNL', 'Bennelong', 0.5, 2], ['FSH', 'Women fishing from nawi canoes', 0.5, 1, 'am'],
-    ['ENG', 'Rock engravings', 0.5, 2], ['FIR', 'Fires along the shore', 0.5, 1, 'pm'], ['SMP', 'Smallpox', 0.5, 1],
+    ['GDG', 'The Gadigal', 0.5, 1], ['BNL', 'Bennelong', 0.5, 1], ['FSH', 'Women fishing from nawi canoes', 0.5, 1, 'am'],
+    ['ENG', 'Rock engravings', 0.5, 2], ['FIR', 'Fires along the shore', 0.5, 1, 'pm'], 
   ],
   harbour: [
     ['BNG', 'Bennelong Point', 0.5, 2], ['GRD', 'Garden Island', 0.5, 2], ['FRM', 'Farm Cove', 0.5, 2],
@@ -40,10 +40,13 @@ export const areas = {
     ['STH', 'South Head', 0.5, 2],
     ['RSB', 'Rose Bay', 0.5, 2],
     ['SHK', 'Shark Island', 0.5, 2],
+    ['MDH', 'Middle Head', 0.5, 2],
+    ['NTH', 'North Head', 0.5, 2],
   ],
   camp: [
-    ['MRN', 'The marines\' camp', 0.5, 1], ['DRL', 'Drill', 0.5, 1, 'am'], ['HNG', 'Hunger rations', 0.5, 2],
-    ['TNC', 'Watkin Tench\'s journal', 0.5, 1], ['SNG', 'Songs in the evening', 0.5, 1, 'pm'], ['THF', 'Thieves in the stores', 0.5, 2],
+    ['MRN', 'The marines\' camp', 0.5, 1], ['DRL', 'Drill', 0.5, 1, 'am'], 
+    ['TNC', 'Watkin Tench\'s journal', 0.5, 2], ['SNG', 'Songs in the evening', 0.5, 1, 'pm'], 
+    ['WMC', 'The women\'s camp', 0.5, 1],
   ],
   dayTrips: [
     ['BTB', 'Botany Bay', 1, 2], ['RSH', 'Rose Hill farm', 1, 2], ['MNL', 'Manly', 1, 2], ['BKB', 'Broken Bay', 1, 2],
@@ -52,26 +55,26 @@ export const areas = {
   ],
   nrf: [['NRF', 'Norfolk Island ship', 1, 1]],
   transport: [
-    ['$ROW', 'A rowing boat', 0.5, 1], ['$WLK', 'A bush track', 0.5, 2], ['$NAW', 'A nawi canoe', 0.5, 1],
+    ['$ROW', 'A rowing boat', 0.5, 2], ['$WLK', 'A bush track', 0.5, 2], ['$NAW', 'A nawi canoe', 0.5, 1],
   ],
 };
 
 export const links = [
-  ['FLG', 'GVH'], ['LND', 'HSP'], ['LND', 'WRK'], ['CVE', 'CNV'], ['LND', 'SNG'], ['CVE', 'THF'], ['STR', 'THF'],
+  ['FLG', 'GVH'], ['LND', 'HSP'], ['LND', 'WRK'], ['CVE', 'CNV'], ['LND', 'SNG'], 
   ['HSP', 'SNG'], ['DWS', 'BNG'], ['WRK', 'FRM'], ['BNG', 'BNL'], ['PNP', 'FIR'], ['GVG', 'FRM'], ['STR', 'BNG'],
-  ['GDG', 'HNG'], ['SMP', 'MRN'], ['$ROW', 'HRB'], ['$ROW', 'MNL'], ['$ROW', 'PRR'], ['$ROW', 'BKB'], ['$ROW', 'NRF'],
+  ['$ROW', 'HRB'], ['$ROW', 'MNL'], ['$ROW', 'PRR'], ['$ROW', 'BKB'], ['$ROW', 'NRF'],
   ['$WLK', 'BTB'], ['$WLK', 'RSH'], ['$WLK', 'LPR'], ['$WLK', 'BLM'], ['$WLK', 'TNC'], ['$NAW', 'ENG'], ['$NAW', 'MNL'],
   ['$NAW', 'HRB'],
   // retune: transport lines and new links
-  ['STR', 'HNG'], ['WRK', 'SNG'], ['CNV', 'SNG'], ['STR', 'MRN'], ['HSP', 'WRK'], ['SMP', 'BNG'], ['STR', 'DRL'],
-  ['CRT', 'THF'], ['STR', 'TNC'], ['CRT', 'MRN'], ['CRT', 'HNG'], ['CRT', 'DRL'],
+  ['WRK', 'SNG'], ['CNV', 'SNG'], ['STR', 'MRN'], ['HSP', 'WRK'], ['STR', 'DRL'],
+  ['STR', 'TNC'], ['CRT', 'MRN'], ['CRT', 'DRL'],
   // retune: transport lines and new links
   ['BTB', 'BRK'], ['RSH', 'HRB'], ['BKB', 'ENG'], ['PRR', 'HRB'], ['NRF', 'HRB'], ['BLM', 'RCK'], ['LPR', 'BRK'],
 ];
 // Links balance.mjs cut to make the deck hard enough (cut.mjs).
 export const cuts = [
-  ['STR', 'HNG'], ['WRK', 'SNG'], ['CNV', 'SNG'], ['STR', 'MRN'], ['HSP', 'WRK'], ['SMP', 'BNG'], ['STR', 'DRL'], ['CRT', 'THF'],
-  ['STR', 'TNC'], ['CRT', 'MRN'], ['CRT', 'HNG'], ['CRT', 'DRL'], ['BLM', 'RCK'], ['LPR', 'BRK'],
+  ['WRK', 'SNG'], ['CNV', 'SNG'], ['STR', 'MRN'], ['HSP', 'WRK'], ['STR', 'DRL'], ['STR', 'TNC'], ['CRT', 'MRN'], ['CRT', 'DRL'],
+  ['BLM', 'RCK'], ['LPR', 'BRK'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts, cuts);

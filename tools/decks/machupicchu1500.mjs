@@ -9,7 +9,7 @@ export const meta = {
   title: 'Machu Picchu',
   tripDays: 6,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 4.7 (mean 1.54, 4.1% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 2.7 (mean 1.00, 1.0% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1500,
 };
@@ -23,7 +23,7 @@ export const areas = {
   ],
   royal: [
     ['RYL', 'The royal residence', 0.5, 2], ['PCH', 'Pachacuti\'s court', 0.5, 2], ['BTH', 'The royal bath', 0.5, 2],
-    ['FNT', 'The sixteen fountains', 0.5, 2], ['FST', 'A royal feast', 0.5, 1, 'pm'],
+    ['FNT', 'The sixteen fountains', 0.5, 2], ['FST', 'A royal feast', 0.5, 2, 'pm'],
     ['TRP', 'The Three Doorways', 0.5, 2],
     ['IMC', 'Intimachay', 0.5, 2],
   ],
@@ -32,8 +32,8 @@ export const areas = {
     ['GRD', 'The guardhouse', 0.5, 1, 'am'], ['FNR', 'The funerary rock', 0.5, 1],
   ],
   plaza: [
-    ['PLZ', 'The main plaza', 0.5, 2], ['LLM', 'Llamas grazing', 0.5, 1], ['SCR', 'The Sacred Rock', 0.5, 1],
-    ['QYC', 'Quechua music', 0.5, 1, 'pm'], ['CHC', 'Chicha', 0.5, 2, 'pm'],
+    ['PLZ', 'The main plaza', 0.5, 2], ['LLM', 'Llamas grazing', 0.5, 2], ['SCR', 'The Sacred Rock', 0.5, 1],
+    ['QYC', 'Quechua music', 0.5, 1, 'pm'], ['CHC', 'Chicha', 0.5, 1, 'pm'],
   ],
   workers: [
     ['WKS', 'The workers\' quarter', 0.5, 1], ['QRY', 'The quarry', 0.5, 2], ['MSN', 'Inca stonemasons', 0.5, 2],
@@ -47,12 +47,17 @@ export const areas = {
   ],
   dayTrips: [
     ['LLC', 'Llactapata', 1, 2], ['OLL', 'Ollantaytambo', 1, 2],
-    ['VTC', 'Vitcos', 1, 2], ['PTL', 'Patallacta', 1, 2], ['CHQ', 'Choquequirao', 1, 2], ['SLK', 'Salkantay\'s glaciers', 1, 2],
+    ['VTC', 'Vitcos', 1, 2], ['PTL', 'Patallacta', 1, 1], ['CHQ', 'Choquequirao', 1, 2], ['SLK', 'Salkantay\'s glaciers', 1, 2],
   ],
   urb: [['URB', 'The Urubamba river', 1, 1]],
   win: [['WIN', 'Wiñay Wayna', 1, 1]],
+  incaTrail: [
+    ['RNK', 'Runkurakay', 0.5, 1],
+    ['SYM', 'Sayacmarca', 0.5, 1],
+    ['PHY', 'Phuyupatamarca', 0.5, 1],
+  ],
   transport: [
-    ['$TRL', 'The Inca trail', 0.5, 1], ['$CHQ', 'A chasqui runner', 0.5, 1], ['$LTR', 'The royal litter', 0.5, 1],
+    ['$TRL', 'The Inca trail', 0.5, 2], ['$CHQ', 'A chasqui runner', 0.5, 1], ['$LTR', 'The royal litter', 0.5, 1],
   ],
 };
 
@@ -68,6 +73,10 @@ export const links = [
   ['URB', 'INB'], ['WIN', 'SNG'], ['LLC', 'INB'], ['VTC', 'INB'], ['PTL', 'SNG'], ['CHQ', 'INB'], ['SLK', 'SNG'],
   // retune: transport lines and new links
   ['URB', 'PTC'], ['URB', 'HNP'],
+  // retune: transport lines and new links
+  ['WIN', 'URB'],
+  // retune: transport lines and new links
+  ['RNK', 'PTL'], ['PHY', 'WIN'],
 ];
 // Links balance.mjs cut to make the deck hard enough (cut.mjs).
 export const cuts = [];

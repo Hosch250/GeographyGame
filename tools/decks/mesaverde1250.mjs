@@ -11,7 +11,7 @@ export const meta = {
   title: 'Mesa Verde',
   tripDays: 5,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 3.1 (mean 1.01, 1.6% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 3.3 (mean 0.94, 2.1% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 1250,
 };
@@ -23,23 +23,24 @@ export const areas = {
   ],
   balcony: [
     ['BLC', 'Balcony House', 0.5, 1], ['TNL', 'The crawl tunnel', 0.5, 1], ['LDR', 'The long ladder', 0.5, 1],
-    ['SPR', 'The spring at the back', 0.5, 1], ['VEW', 'Views over Soda Canyon', 0.5, 2, 'pm'],
+    ['SPR', 'The spring at the back', 0.5, 2], ['VEW', 'Views over Soda Canyon', 0.5, 1, 'pm'],
   ],
   spruceTree: [
     ['SPT', 'Spruce Tree House', 0.5, 2], ['RFK', 'A roofed kiva', 0.5, 2], ['GRN', 'Grinding corn', 0.5, 1, 'am'],
     ['PTT', 'Black-on-white pottery', 0.5, 2], ['TRK', 'Turkey pens', 0.5, 1],
   ],
   mesaTop: [
-    ['FRM', 'Maize, beans and squash', 0.5, 2], ['CHK', 'Check dams', 0.5, 1], ['RSV', 'Morefield reservoir', 0.5, 2],
+    ['FRM', 'Maize, beans and squash', 0.5, 2], ['CHK', 'Check dams', 0.5, 2], ['RSV', 'Morefield reservoir', 0.5, 2],
     ['SUN', 'Sun Temple', 0.5, 2], ['FPT', 'Far View pueblo', 0.5, 2], ['PTH', 'Mesa-top paths', 0.5, 2],
+    ['CTT', 'Cedar Tree Tower', 0.5, 2],
   ],
   canyons: [
     ['SQT', 'Square Tower House', 0.5, 1], ['LNG', 'Long House', 0.5, 1], ['STE', 'Step House', 0.5, 1],
-    ['OAK', 'Oak Tree House', 0.5, 1], ['PTR', 'Petroglyph Point', 0.5, 1],
+    ['OAK', 'Oak Tree House', 0.5, 1], ['PTR', 'Petroglyph Point', 0.5, 2],
   ],
   life: [
-    ['WEV', 'Weaving turkey-feather blankets', 0.5, 2], ['YUC', 'Yucca sandals', 0.5, 2], ['DNC', 'A kiva ceremony', 0.5, 1, 'pm'],
-    ['STR', 'Stories by the fire', 0.5, 1, 'pm'], ['DRT', 'The drought years', 0.5, 1], ['HNT', 'Deer hunting', 0.5, 1, 'am'],
+    ['WEV', 'Weaving turkey-feather blankets', 0.5, 2], ['YUC', 'Yucca sandals', 0.5, 1], ['DNC', 'A kiva ceremony', 0.5, 1, 'pm'],
+    ['STR', 'Stories by the fire', 0.5, 1, 'pm'], ['HNT', 'Deer hunting', 0.5, 1, 'am'],
   ],
   dayTrips: [
     ['SND', 'Sand Canyon pueblo', 1, 2], ['YLJ', 'Yellow Jacket', 1, 2], ['HVN', 'Hovenweep towers', 1, 2], ['LWY', 'Lowry pueblo', 1, 2],

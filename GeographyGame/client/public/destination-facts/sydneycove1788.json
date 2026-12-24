@@ -191,15 +191,6 @@
         151.225
       ]
     },
-    "SMP": {
-      "name": "Smallpox",
-      "icon": "⚠️",
-      "blurb": "In 1789 smallpox would kill a great part of the Eora.",
-      "at": [
-        -33.8575,
-        151.215
-      ]
-    },
     "BNG": {
       "name": "Bennelong Point",
       "icon": "🪨",
@@ -290,6 +281,24 @@
         151.2575
       ]
     },
+    "MDH": {
+      "name": "Middle Head",
+      "icon": "🪨",
+      "blurb": "The sandstone headland between the harbour's two arms, its rock platforms cut with Eora engravings.",
+      "at": [
+        -33.827,
+        151.259
+      ]
+    },
+    "NTH": {
+      "name": "North Head",
+      "icon": "🌊",
+      "blurb": "The high northern cliff at the harbour mouth, looking out over the Pacific.",
+      "at": [
+        -33.82,
+        151.295
+      ]
+    },
     "MRN": {
       "name": "The marines' camp",
       "icon": "⛺",
@@ -306,15 +315,6 @@
       "at": [
         -33.8616,
         151.2116
-      ]
-    },
-    "HNG": {
-      "name": "Hunger rations",
-      "icon": "🍞",
-      "blurb": "Crops failed and rations were cut again and again.",
-      "at": [
-        -33.8612,
-        151.2112
       ]
     },
     "TNC": {
@@ -335,13 +335,13 @@
         151.2078
       ]
     },
-    "THF": {
-      "name": "Thieves in the stores",
-      "icon": "🔒",
-      "blurb": "Marines were hanged for robbing the stores.",
+    "WMC": {
+      "name": "The women's camp",
+      "icon": "⛺",
+      "blurb": "The female convicts' tents on the east side of the Tank Stream, set up after they landed in February.",
       "at": [
-        -33.8611,
-        151.2109
+        -33.8615,
+        151.2105
       ]
     },
     "BTB": {

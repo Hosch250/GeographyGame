@@ -11,7 +11,7 @@ export const meta = {
   title: 'Teotihuacan',
   tripDays: 6,
   templateFullDays: 1,
-  summary: 'mean + 1 SD of reshuffles before a win is 5.0 (mean 1.55, 5.1% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
+  summary: 'mean + 1 SD of reshuffles before a win is 3.7 (mean 0.98, 3.0% of games stalled; 1,000 games, seed 11, set-aside-first deal, AM/PM slots)',
   era: 'then',
   year: 450,
 };
@@ -26,7 +26,7 @@ export const areas = {
     ['SPL', 'The Sun plaza', 0.5, 1], ['VEW', 'The view of the valley', 0.5, 1, 'pm'],
   ],
   moon: [
-    ['MON', 'The Pyramid of the Moon', 0.5, 2], ['OFR', 'Offerings in the pyramid', 0.5, 2], ['CRG', 'Cerro Gordo behind it', 0.5, 1],
+    ['MON', 'The Pyramid of the Moon', 0.5, 1], ['OFR', 'Offerings in the pyramid', 0.5, 2], ['CRG', 'Cerro Gordo behind it', 0.5, 1],
     ['GDS', 'The Great Goddess', 0.5, 2], ['PMA', 'Platform temples', 0.5, 2],
   ],
   ciudadela: [
@@ -41,6 +41,7 @@ export const areas = {
     ['YYH', 'Yayahuala', 0.5, 2],
     ['OZT', 'Oztoyahualco', 0.5, 2],
     ['TPC', 'Teopancazco', 0.5, 2],
+    ['TML', 'Tlamimilolpa', 0.5, 2],
   ],
   crafts: [
     ['OBS', 'Obsidian workshops', 0.5, 2], ['THN', 'Thin Orange pottery', 0.5, 1], ['MSK', 'Stone masks', 0.5, 2],
@@ -48,7 +49,7 @@ export const areas = {
     ['TLJ', 'The Tlajinga barrio', 0.5, 1],
   ],
   dayTrips: [
-    ['PCH', 'The Pachuca obsidian mines', 1, 2], ['LTX', 'Lake Texcoco', 1, 2], 
+    ['PCH', 'The Pachuca obsidian mines', 1, 1], ['LTX', 'Lake Texcoco', 1, 2], 
     ['TLX', 'The Tlaxcala valley', 1, 1], ['CHL', 'Cholula', 1, 2], ['OTB', 'Otumba springs', 1, 2], 
     ['AZC', 'Azcapotzalco', 1, 2],
   ],
@@ -78,7 +79,11 @@ export const links = [
   // retune: transport lines and new links
   ['GDS', 'XLL'], ['PLZ', 'XLL'], ['GRC', 'VNT'], ['SUN', 'MSK'], ['PRC', 'SUN'],
   // retune: transport lines and new links
-  ['TLJ', 'CRP'],
+ 
+  // retune: transport lines and new links
+ 
+  // retune: transport lines and new links
+  ['TML', 'OTB'],
 ];
 
 export const buildDeck = (counts) => makeDeck(areas, links, counts);
