@@ -67,10 +67,17 @@ export type Move = { frame: number; entry: GameActivity };
 export const movesOf = (replay: Replay): Move[] =>
   replay.frames.flatMap((f, frame) => f.activity.map((entry) => ({ frame, entry })));
 
-/** A move in words, as `view` saw it. "You" is always the signed-in player, whichever view is shown. */
+/**
+ * Whether `view` speaks to the signed-in player as "you": everything, or their own seat. Another player's view names
+ * everyone, so "you" never means someone other than the player whose view it is.
+ */
+export const speaksToMe = (replay: Replay, view: View) => view === "all" || !!replay.players[view]?.isMe;
+
+/** A move in words, as `view` saw it: "You" is the signed-in player in their own view and in everything. */
 export function moveText(replay: Replay, move: Move, view: View): string {
   const entry = forViewer(move.entry, view);
-  return describe(frameGame(replay, replay.frames[move.frame], entry.player), entry);
+  const game = frameGame(replay, replay.frames[move.frame], entry.player);
+  return describe(speaksToMe(replay, view) ? game : { ...game, players: game.players.map((p) => ({ ...p, isMe: false })) }, entry);
 }
 
 /**
@@ -98,9 +105,11 @@ export const unitOf = (replay: Replay) => (replay.destination || replay.route ? 
 /** The deck's title: the trail, journey or trip, or the continent. */
 export const titleOf = (replay: Replay) => replay.route?.title ?? replay.destination?.title ?? gameRegionFor(replay.tileSet).name;
 
-/** "completed their route", "finished the trail"… */
-export const finishedText = (replay: Replay) =>
-  replay.route ? (replay.route.kind === RouteDeckKind.Trail ? "finished the trail" : "finished the journey") : "completed their route";
+/** "completed their route" ("your route" when `mine`), "finished the trail"… */
+export const finishedText = (replay: Replay, mine = false) =>
+  replay.route
+    ? replay.route.kind === RouteDeckKind.Trail ? "finished the trail" : "finished the journey"
+    : `completed ${mine ? "your" : "their"} route`;
 
 /** A point on the timeline worth jumping to. */
 export type Mark = { frame: number; icon: string; label: string; seat?: number };

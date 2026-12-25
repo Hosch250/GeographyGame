@@ -154,7 +154,7 @@ test.describe("replay", () => {
     await page.goto(`/${game.id}/replay#move=4&view=1`);
 
     await expect(banner(page)).toContainText("Rowan drew from the deck.");
-    await expect(page.getByRole("button", { name: "Ash", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByRole("button", { name: "As Ash saw it" })).toHaveAttribute("aria-pressed", "true");
   });
 
   test("a game still being played goes to the game", async ({ page, fake, playAs }) => {

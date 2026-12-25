@@ -93,7 +93,7 @@ function ReplayScreen({ replay }: { replay: Replay }) {
 
   const views: { value: View; label: string }[] = [
     { value: "all", label: "Everything" },
-    ...replay.players.map((p, seat) => ({ value: seat as View, label: p.isMe ? "As you saw it" : p.name })),
+    ...replay.players.map((p, seat) => ({ value: seat as View, label: p.isMe ? "As you saw it" : `As ${p.name} saw it` })),
   ];
 
   return (

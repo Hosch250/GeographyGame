@@ -1,14 +1,15 @@
 import type { Replay } from "../api/replay";
 import { ActivityType } from "../api/types";
-import { finishedText, moveText, type Move, type View } from "./model";
+import { finishedText, moveText, speaksToMe, type Move, type View } from "./model";
 
 /** Where the move sits in the game, and then who won or who plays next once a turn has passed on. */
-function caption(replay: Replay, at: number, now: Move[]): string {
+function caption(replay: Replay, at: number, now: Move[], view: View): string {
   const frame = replay.frames[at];
   const where = `${frame.turn === 0 ? "Dealing the routes" : `Turn ${frame.turn} of ${replay.turns}`} · move ${at + 1} of ${replay.frames.length}`;
   if (at === replay.frames.length - 1) {
     const winner = replay.players[replay.winningPlayerIndex];
-    return `${where} · ${winner?.isMe ? "You" : winner?.name} ${finishedText(replay)}.`;
+    const you = !!winner?.isMe && speaksToMe(replay, view);
+    return `${where} · ${you ? "You" : winner?.name} ${finishedText(replay, you)}.`;
   }
   const passedOn = now.some((m) => m.entry.type === ActivityType.Discarded || m.entry.type === ActivityType.ReturnedTile);
   if (frame.player == null || !passedOn) return where;
@@ -24,7 +25,7 @@ export function NowLine({ replay, moves, at, view }: { replay: Replay; moves: Mo
       <div className="rpl-now-icon">{won ? "🏆" : "▸"}</div>
       <div>
         <div className="rpl-now-text">{now.map((m) => moveText(replay, m, view)).join(" ") || "The game begins."}</div>
-        <small>{caption(replay, at, now)}</small>
+        <small>{caption(replay, at, now, view)}</small>
       </div>
     </div>
   );

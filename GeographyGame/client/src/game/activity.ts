@@ -54,7 +54,7 @@ export function describe(game: Game, entry: GameActivity): string {
           : `${who} started the game. Fill your route, then link 10 places that border each other.`;
     case ActivityType.ChoseGoal: {
       const kept = isMe && game.me?.goal && game.me.goal.id === entry.goal ? game.me.goal : null;
-      return kept ? `You kept ${kept.icon} ${kept.title} as your goal.` : `${who} packed their guidebook: a goal, kept secret.`;
+      return kept ? `You kept ${kept.icon} ${kept.title} as your goal.` : `${who} packed ${isMe ? "your" : "their"} guidebook: a goal, kept secret.`;
     }
     case ActivityType.ChoseTemplate:
       return `${who} picked template ${templateLetter(entry.template ?? 0)}.`;
@@ -64,7 +64,7 @@ export function describe(game: Game, entry: GameActivity): string {
       return `${who} took ${tile} from ${pile}.`;
     case ActivityType.PlacedTile:
       if (!tile || entry.stop == null) {
-        return `${who} placed a tile in their route.`;
+        return `${who} placed a tile in ${isMe ? "your" : "their"} route.`;
       }
       return entry.swappedOut
         ? `${who} swapped ${tile} into ${stop(entry.stop)}, taking out ${entry.swappedOut.name}.`
