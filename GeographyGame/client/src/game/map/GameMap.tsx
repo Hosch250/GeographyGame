@@ -160,6 +160,7 @@ export function GameMap({ tileSet, route, held, country }: { tileSet?: number; r
       hover={hover ?? ext}
       selected={selected}
       rings={rings}
+      held={held}
       placeMaxK={6}
       onHover={onHover}
       onLeave={onLeave}
@@ -180,5 +181,5 @@ export function GameBackdrop() {
   if (game.route) {
     return <GameMap tileSet={game.tileSet} route={route} held={held} country={game.route.countries[0]} />;
   }
-  return <GameMap tileSet={game.tileSet} route={route} />;
+  return <GameMap tileSet={game.tileSet} route={route} held={held} />;
 }

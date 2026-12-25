@@ -28,18 +28,21 @@ type PlaceArgs = {
   routeAndRings: Set<string>;
   neighbours: Iterable<string>;
   focus: string | null;
+  /** The tile in the viewer's hand: lit over a ring or a neighbour, under the focus. */
+  held?: string | null;
 };
 
 /**
  * The places to draw over the dimmed map, each with its highlight class, in drawing order. A place keeps the first
- * class it gets, except that the focus always wins.
+ * class it gets, except that the held tile beats the rest and the focus always wins.
  */
-export function highlightedPlaces(atlas: Atlas, { deckId, mode, month, themeHi, routeAndRings, neighbours, focus }: PlaceArgs) {
+export function highlightedPlaces(atlas: Atlas, { deckId, mode, month, themeHi, routeAndRings, neighbours, focus, held }: PlaceArgs) {
   const places = new Map<string, string>();
   const add = (c: string, cls: string) => {
     if (!atlas.places[c]) return;
-    if (!places.has(c) || cls === "focus") places.set(c, cls);
+    if (!places.has(c) || cls === "focus" || cls === "held") places.set(c, cls);
   };
+  if (held && held !== focus) add(held, "held");
   if (themeHi) {
     for (const p of Object.values(atlas.places)) {
       if (themeLit(p, themeHi, mode, month) && inView(p, deckId)) add(p.code, "theme-hi");

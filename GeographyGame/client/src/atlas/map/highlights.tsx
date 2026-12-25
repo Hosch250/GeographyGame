@@ -20,6 +20,8 @@ type Args = {
   route: RoutePath | null;
   /** Places to ring in gold, space-separated. */
   ringKey: string;
+  /** A place lit a little: the tile in the viewer's hand. */
+  held: string | null;
   themeHi: string | null;
 };
 
@@ -27,7 +29,7 @@ type Args = {
  * The small highlight layers drawn over the dimmed map: the focus and its neighbours, a theme hovered in the key, a
  * found route with numbered stops, lit transport. Only these redraw on hover.
  */
-export function highlights({ atlas, deckId, mode, month, uid, hover, selected, route, ringKey, themeHi }: Args) {
+export function highlights({ atlas, deckId, mode, month, uid, hover, selected, route, ringKey, held, themeHi }: Args) {
   const f = hover ?? selected;
   const rel = related(atlas, f, deckId);
   const routeOn = route && atlas.deckById[route.deck] ? route : null;
@@ -40,6 +42,7 @@ export function highlights({ atlas, deckId, mode, month, uid, hover, selected, r
     routeAndRings: new Set([...(routeOn?.path ?? []), ...(ringKey ? ringKey.split(" ") : [])]),
     neighbours: rel.places,
     focus: f?.t === "place" ? f.c : null,
+    held,
   });
   const { on, named } = litLinks(rel, f, routeOn);
   const transport = transportLayers(atlas, on, rel, f, routeOn);
@@ -61,19 +64,29 @@ export function highlights({ atlas, deckId, mode, month, uid, hover, selected, r
   };
 }
 
-/** The highlighted places, filled as on the main map: a dot for a small place, its shape otherwise. */
+/**
+ * The highlighted places, filled as on the main map: a dot for a small place, its shape otherwise. The held tile gets a
+ * white wash over its own fill as well.
+ */
 function landLayer(atlas: Atlas, places: Map<string, string>, deckId: string | null, mode: FillMode, month: number, uid: string) {
-  return [...places].map(([c, cls]) => {
-    const fl = fillFor(atlas, c, deckId, mode, month);
-    const style = fillStyle(fl, uid);
-    const klass = [cls, fl.cls].filter(Boolean).join(" ");
-    if (atlas.dots.has(c)) {
-      const [x, y] = atlas.dotPos(c);
-      return <circle key={c} data-c={c} cx={x} cy={y} className={`dot ${klass}`} style={style} />;
-    }
-    const s = atlas.shapes[c];
-    return s ? <path key={c} data-c={c} d={s.d} className={klass} style={style} /> : null;
+  return [...places].flatMap(([c, cls]) => {
+    const shape = placeShape(atlas, c, cls, deckId, mode, month, uid);
+    if (cls !== "held" || atlas.dots.has(c) || !atlas.shapes[c]) return [shape];
+    return [shape, <path key={`${c}-tint`} className="held-tint" d={atlas.shapes[c].d} />];
   });
+}
+
+/** One highlighted place, a dot or its shape, with its highlight class and the main map's fill. */
+function placeShape(atlas: Atlas, c: string, cls: string, deckId: string | null, mode: FillMode, month: number, uid: string) {
+  const fl = fillFor(atlas, c, deckId, mode, month);
+  const style = fillStyle(fl, uid);
+  const klass = [cls, fl.cls].filter(Boolean).join(" ");
+  if (atlas.dots.has(c)) {
+    const [x, y] = atlas.dotPos(c);
+    return <circle key={c} data-c={c} cx={x} cy={y} className={`dot ${klass}`} style={style} />;
+  }
+  const s = atlas.shapes[c];
+  return s ? <path key={c} data-c={c} d={s.d} className={klass} style={style} /> : null;
 }
 
 /** Arcs from the focus to its neighbours over land, or along the found route when there is one. */
