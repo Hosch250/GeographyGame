@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties, HTMLAttributes, ReactNode } from "react";
 import type { Tile as TileType } from "../../api/types";
 import { InfoButton } from "../../details/InfoButton";
 import { textSafe } from "../../ui/contrast";
@@ -40,6 +40,9 @@ type Props = {
   onClick?(): void;
 };
 
+type PlaceInfo = ReturnType<typeof gamePlaceInfo>;
+type DayPlace = ReturnType<typeof placeOf>;
+
 const Compass = () => (
   <svg viewBox="0 0 40 40" aria-hidden="true">
     <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" strokeWidth="1.5" opacity=".6" />
@@ -55,6 +58,9 @@ const nameSize = (name: string) => (name.length > 20 ? 0.72 : name.length > 14 ?
 /** Face-up tiles at least this wide get an ⓘ details button; smaller ones open their details with a long press. */
 const INFO_MIN_WIDTH = 60;
 
+/** Size classes for a face-up tile of this width. */
+const sizeClass = (width: number) => (width < 60 ? "sm xs" : width < 84 ? "sm" : "");
+
 /**
  * The single tile renderer: a face-up place, the deck's back, or an empty slot. Size classes follow `width`.
  * A face leads with where the place is (a locator map) and its full name; there is no ISO code.
@@ -67,7 +73,6 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
   // a hovered goal card lights up the tiles that count toward it
   const goalHover = useGoalHover();
   const goalLit = kind === "face" && !!tile && goalHover.isos.includes(tile.iso);
-  const counts = states.includes("goal");
   const myGoal = game.me?.goal;
   const [, openPlace] = usePlaceParam();
 
@@ -76,80 +81,143 @@ export function Tile({ tile, width, variant, states = [], label, title, tall, on
   const place = destination && tile ? placeOf(destination, tile.iso) : undefined;
   const longPress = useLongPress(openDetails);
   const hasInfo = !!openDetails && width >= INFO_MIN_WIDTH;
-  const size = width < 60 ? "sm xs" : width < 84 ? "sm" : "";
-  const classes = [
-    "tile",
-    kind === "face" ? size : kind,
-    info?.transport ? "link" : "",
-    ...states.filter((s): s is TileState => !!s).map((s) => STATE_CLASS[s]),
-    highlighted || goalLit ? "hl" : "",
-    goalLit ? "goal-hl" : "",
-    hasInfo ? "has-info" : "",
-    tall ? "tall" : "",
-    place ? (place.fullDay ? "full-day" : "half-day") : "",
-  ].join(" ");
 
-  const style = {
+  const classes = tileClasses({ kind, width, info, states, lit: highlighted || goalLit, goalLit, hasInfo, tall, place });
+  const style = tileStyle(width, info, goalLit ? (goalHover.color ?? undefined) : myGoal ? FAMILY_COLOR[myGoal.family] : undefined);
+
+  const content =
+    kind === "back" ? (
+      <div className="back-art">
+        <Compass />
+      </div>
+    ) : kind === "empty" || !tile || !info ? (
+      <span>{label ?? "Empty"}</span>
+    ) : (
+      <TileFace tile={tile} info={info} place={place} linksCount={!!game.route || !!info.transport} counts={states.includes("goal")} />
+    );
+
+  const tooltip = title ?? (info ? `${info.name}${info.subregion.name ? ` · ${info.subregion.name}` : ""}` : undefined);
+
+  return (
+    <TileFrame
+      className={classes}
+      style={style}
+      title={tooltip}
+      onClick={onClick}
+      infoButton={hasInfo && info ? <InfoButton name={info.name} onOpen={openDetails!} /> : null}
+      boxProps={{ ...hoverProps, ...longPress }}
+    >
+      {content}
+    </TileFrame>
+  );
+}
+
+type ClassArgs = {
+  kind: "face" | "back" | "empty";
+  width: number;
+  info: PlaceInfo | undefined;
+  states: (TileState | false | null | undefined)[];
+  /** Hovered, or counting toward a hovered goal card. */
+  lit: boolean;
+  goalLit: boolean;
+  hasInfo: boolean;
+  tall: boolean | undefined;
+  place: DayPlace | undefined;
+};
+
+/** The tile's CSS classes: kind or size, states, highlights and the day it fills. */
+function tileClasses({ kind, width, info, states, lit, goalLit, hasInfo, tall, place }: ClassArgs) {
+  const day = place ? (place.fullDay ? "full-day" : "half-day") : "";
+  return [
+    "tile",
+    kind === "face" ? sizeClass(width) : kind,
+    info?.transport && "link",
+    ...states.filter((s): s is TileState => !!s).map((s) => STATE_CLASS[s]),
+    lit && "hl",
+    goalLit && "goal-hl",
+    hasInfo && "has-info",
+    tall && "tall",
+    day,
+  ]
+    .map((c) => c || "")
+    .join(" ");
+}
+
+/** The tile's CSS variables: width, band colour, name size, and the goal family colour. */
+function tileStyle(width: number, info: PlaceInfo | undefined, family: string | undefined) {
+  return {
     "--w": `${width}px`,
     // the band carries white text: a light region or stage colour is darkened until it reads
     "--band": textSafe(info?.subregion.color),
     "--name": info ? `${nameSize(info.name)}em` : undefined,
-    "--fam": goalLit ? (goalHover.color ?? undefined) : myGoal ? FAMILY_COLOR[myGoal.family] : undefined,
+    "--fam": family,
   } as CSSProperties;
+}
 
-  let content: ReactNode;
-  if (kind === "back") {
-    content = (
-      <div className="back-art">
-        <Compass />
+type FaceProps = {
+  tile: TileType;
+  info: PlaceInfo;
+  place: DayPlace | undefined;
+  /** Route games and transport tiles count links, not borders. */
+  linksCount: boolean;
+  /** The tile counts toward your goal. */
+  counts: boolean;
+};
+
+/** A face-up tile's insides: region band, locator map, name and border count. */
+function TileFace({ tile, info, place, linksCount, counts }: FaceProps) {
+  const plural = info.borders === 1 ? "" : "s";
+  return (
+    <>
+      <div className="t-band">
+        <span>{info.subregion.name}</span>
+        {/* a stop's place in the route is plain from where it sits: the band only marks a full or half day */}
+        {place && <b title={place.fullDay ? "Full day" : "Half day"}>{place.fullDay ? "1" : "½"}</b>}
       </div>
-    );
-  } else if (kind === "empty" || !tile || !info) {
-    content = <span>{label ?? "Empty"}</span>;
-  } else {
-    content = (
-      <>
-        <div className="t-band">
-          <span>{info.subregion.name}</span>
-          {/* a stop's place in the route is plain from where it sits: the band only marks a full or half day */}
-          {place && <b title={place.fullDay ? "Full day" : "Half day"}>{place.fullDay ? "1" : "½"}</b>}
-        </div>
-        <div className="t-map">
-          <Locator tile={tile} />
-        </div>
-        <div className="t-name">{info.name}</div>
-        <div className="t-foot">{game.route || info.transport ? `Links ${info.borders} ${info.borders === 1 ? "place" : "places"}` : `${info.borders} ${info.borders === 1 ? "border" : "borders"}`}</div>
-        {counts && <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" />}
-      </>
-    );
-  }
+      <div className="t-map">
+        <Locator tile={tile} />
+      </div>
+      <div className="t-name">{info.name}</div>
+      <div className="t-foot">{linksCount ? `Links ${info.borders} place${plural}` : `${info.borders} border${plural}`}</div>
+      {counts && <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" />}
+    </>
+  );
+}
 
-  const tooltip = title ?? (info ? `${info.name}${info.subregion.name ? ` · ${info.subregion.name}` : ""}` : undefined);
-  const infoButton = hasInfo && info ? <InfoButton name={info.name} onOpen={openDetails!} /> : null;
+type FrameProps = {
+  className: string;
+  style: CSSProperties;
+  title: string | undefined;
+  onClick: (() => void) | undefined;
+  infoButton: ReactNode;
+  /** Hover and long-press handlers for the outer box. */
+  boxProps: HTMLAttributes<HTMLElement>;
+  children: ReactNode;
+};
 
+/** The tile's outer box: a button when it can be played, a plain box otherwise. */
+function TileFrame({ className, style, title, onClick, infoButton, boxProps, children }: FrameProps) {
   if (onClick && infoButton) {
     // A button can't hold the ⓘ button, so a playable tile with one is a plain box: a button the size of the tile plays
     // it, and the ⓘ sits beside that button, above it.
     return (
-      <div className={classes} style={style} title={tooltip} {...hoverProps} {...longPress}>
-        {content}
-        <button type="button" className="tile-hit" aria-label={tooltip} onClick={onClick} />
+      <div className={className} style={style} title={title} {...boxProps}>
+        {children}
+        <button type="button" className="tile-hit" aria-label={title} onClick={onClick} />
         {infoButton}
       </div>
     );
   }
-
   if (onClick) {
     return (
-      <button type="button" className={classes} style={style} title={tooltip} onClick={onClick} {...hoverProps} {...longPress}>
-        {content}
+      <button type="button" className={className} style={style} title={title} onClick={onClick} {...boxProps}>
+        {children}
       </button>
     );
   }
-
   return (
-    <div className={classes} style={style} title={tooltip} {...hoverProps} {...longPress}>
-      {content}
+    <div className={className} style={style} title={title} {...boxProps}>
+      {children}
       {infoButton}
     </div>
   );

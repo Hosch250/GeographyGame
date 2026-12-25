@@ -3,13 +3,11 @@ import type { Atlas } from "../data";
 import { arcPath, smoothPath } from "../geo";
 import type { FillMode, RoutePath } from "../MapView";
 import type { Target } from "../target";
-import { holidaysIn } from "../holidays/catalog";
 import { fillFor, fillStyle } from "./fills";
+import { highlightedPlaces, isLink, litLinks, type Related } from "./highlightSets";
 import { TLine } from "./layers/TLine";
 import { NameTag } from "./NameTag";
 import { related } from "./related";
-
-const isLink = (c: string) => c.startsWith("$");
 
 type Args = {
   atlas: Atlas;
@@ -33,26 +31,39 @@ export function highlights({ atlas, deckId, mode, month, uid, hover, selected, r
   const f = hover ?? selected;
   const rel = related(atlas, f, deckId);
   const routeOn = route && atlas.deckById[route.deck] ? route : null;
-  const rset = new Set([...(routeOn?.path ?? []), ...(ringKey ? ringKey.split(" ") : [])]);
-  const focusC = f?.t === "place" ? f.c : null;
 
-  // places to draw over the dimmed map
-  const hiPlaces = new Map<string, string>();
-  const add = (c: string, cls: string) => {
-    if (!atlas.places[c]) return;
-    if (!hiPlaces.has(c) || cls === "focus") hiPlaces.set(c, cls);
+  const places = highlightedPlaces(atlas, {
+    deckId,
+    mode,
+    month,
+    themeHi,
+    routeAndRings: new Set([...(routeOn?.path ?? []), ...(ringKey ? ringKey.split(" ") : [])]),
+    neighbours: rel.places,
+    focus: f?.t === "place" ? f.c : null,
+  });
+  const { on, named } = litLinks(rel, f, routeOn);
+  const transport = transportLayers(atlas, on, rel, f, routeOn);
+
+  return {
+    focus: !!f || !!routeOn,
+    land: <g className="land hi">{landLayer(atlas, places, deckId, mode, month, uid)}</g>,
+    water: <g className="water hi">{transport.water}</g>,
+    lines: <g className="tlines hi">{transport.lines}</g>,
+    ovl: (
+      <g className="ovl">
+        {arcs(atlas, rel, routeOn)}
+        {transport.ovl}
+        {nameTags(atlas, named)}
+        {routeOn && stopMarkers(atlas, routeOn)}
+      </g>
+    ),
+    on,
   };
-  if (themeHi) {
-    for (const p of Object.values(atlas.places)) {
-      const lit = mode === "zone" ? p.climate?.z === themeHi : mode === "holiday" ? holidaysIn(p.holidays, month).some((h) => h.k === themeHi) : p.themes.includes(themeHi);
-      if (lit && (!deckId || p.decks.some((x) => x.d.id === deckId)) && (deckId || p.decks.length)) add(p.code, "theme-hi");
-    }
-  }
-  for (const c of rset) add(c, "rt");
-  for (const c of rel.places) add(c, "nb");
-  if (focusC) add(focusC, "focus");
+}
 
-  const land = [...hiPlaces].map(([c, cls]) => {
+/** The highlighted places, filled as on the main map: a dot for a small place, its shape otherwise. */
+function landLayer(atlas: Atlas, places: Map<string, string>, deckId: string | null, mode: FillMode, month: number, uid: string) {
+  return [...places].map(([c, cls]) => {
     const fl = fillFor(atlas, c, deckId, mode, month);
     const style = fillStyle(fl, uid);
     const klass = [cls, fl.cls].filter(Boolean).join(" ");
@@ -63,69 +74,68 @@ export function highlights({ atlas, deckId, mode, month, uid, hover, selected, r
     const s = atlas.shapes[c];
     return s ? <path key={c} data-c={c} d={s.d} className={klass} style={style} /> : null;
   });
+}
 
-  // transport in focus: lit seas, lines, flights and cruises
-  const on = new Set(rel.links.map((l) => l.d + l.c));
-  if (routeOn) for (const c of routeOn.path) if (isLink(c)) on.add(routeOn.deck + c);
-  const named: [string, string][] = [];
-  if (f?.t === "link") named.push([f.d, f.c]);
-  if (routeOn) for (const c of routeOn.path) if (isLink(c)) named.push([routeOn.deck, c]);
+/** Arcs from the focus to its neighbours over land, or along the found route when there is one. */
+function arcs(atlas: Atlas, rel: Related, routeOn: RoutePath | null): ReactNode[] {
+  if (!routeOn) return rel.arcs.map(([a, b], i) => <path key={`a${i}`} className="arc land-arc" d={arcPath(a, b)} />);
+  const d = atlas.deckById[routeOn.deck];
+  const pts = routeOn.path.map((c) => d.pts[c]).filter(Boolean);
+  return pts.slice(1).map((p, i) => <path key={`r${i + 1}`} className="arc route" d={arcPath(pts[i], p)} />);
+}
+
+/** Lit transport: seas in the water layer, rivers, roads and rail in the line layer, flights and cruises over the map. */
+function transportLayers(atlas: Atlas, on: Set<string>, rel: Related, f: Target | null, routeOn: RoutePath | null) {
   const water: ReactNode[] = [], lines: ReactNode[] = [], ovl: ReactNode[] = [];
-
-  if (!routeOn) rel.arcs.forEach(([a, b], i) => ovl.push(<path key={`a${i}`} className="arc land-arc" d={arcPath(a, b)} />));
-  if (routeOn) {
-    const d = atlas.deckById[routeOn.deck];
-    const pts = routeOn.path.map((c) => d.pts[c]).filter(Boolean);
-    for (let i = 1; i < pts.length; i++) ovl.push(<path key={`r${i}`} className="arc route" d={arcPath(pts[i - 1], pts[i])} />);
-  }
   for (const k of on) {
     const l = atlas.linkByKey[k];
     if (!l) continue;
     const focusLink = (f?.t === "link" && f.d === l.d.id && f.c === l.c) || (routeOn && routeOn.deck === l.d.id && routeOn.path.includes(l.c));
-    if (l.g.kind === "water" && l.g.d) water.push(<path key={k} className="on" data-td={l.d.id} data-tc={l.c} d={l.g.d} />);
-    if (["river", "road", "rail"].includes(l.g.kind) && l.g.d) {
+    const { kind, d, anchor } = l.g;
+    if (kind === "water" && d) water.push(<path key={k} className="on" data-td={l.d.id} data-tc={l.c} d={d} />);
+    if ((kind === "river" || kind === "road" || kind === "rail") && d) {
       lines.push(
         <g key={k} className="on" data-td={l.d.id} data-tc={l.c}>
-          <TLine d={l.g.d} kind={l.g.kind} />
+          <TLine d={d} kind={kind} />
         </g>,
       );
     }
-    if (l.g.kind === "air") {
+    if (kind === "air") {
+      // a focused hub shows all its flights; otherwise only the flights to the focus
       const to = focusLink ? [...l.d.adj[l.c]].filter((c) => !isLink(c)) : rel.links.filter((x) => x.d + x.c === k).map((x) => x.from!);
-      for (const c of to) if (l.d.pts[c]) ovl.push(<path key={`${k}>${c}`} className="arc air" d={arcPath(l.g.anchor, l.d.pts[c])} />);
-      ovl.push(<circle key={`${k}hub`} className="hubdot" cx={l.g.anchor[0]} cy={l.g.anchor[1]} />);
+      for (const c of to) if (l.d.pts[c]) ovl.push(<path key={`${k}>${c}`} className="arc air" d={arcPath(anchor, l.d.pts[c])} />);
+      ovl.push(<circle key={`${k}hub`} className="hubdot" cx={anchor[0]} cy={anchor[1]} />);
     }
-    if (l.g.kind === "ship" && focusLink && l.g.cruise) {
+    if (kind === "ship" && focusLink && l.g.cruise) {
       ovl.push(<path key={`${k}cr`} className="arc ship" d={smoothPath(l.g.cruise, false)} />);
-      ovl.push(<circle key={`${k}hub`} className="hubdot ship" cx={l.g.anchor[0]} cy={l.g.anchor[1]} />);
+      ovl.push(<circle key={`${k}hub`} className="hubdot ship" cx={anchor[0]} cy={anchor[1]} />);
     }
   }
-  for (const [dId, c] of named) {
+  return { water, lines, ovl };
+}
+
+/** Name tags on the focused link and the found route's links. */
+function nameTags(atlas: Atlas, named: [string, string][]) {
+  return named.map(([dId, c]) => {
     const d = atlas.deckById[dId];
     const g = d?.tgeo[c];
-    if (g) ovl.push(<NameTag key={`t${dId}${c}`} at={g.anchor} text={d.tile[c].n} />);
-  }
-  if (routeOn) {
-    const d = atlas.deckById[routeOn.deck];
-    routeOn.path.forEach((c, i) => {
-      if (isLink(c) || !d.pts[c]) return;
-      const [x, y] = d.pts[c];
-      ovl.push(
-        <g key={`s${c}`} className="stop" data-c={c} transform={`translate(${x} ${y})`}>
-          <g>
-            <circle r={9} />
-            <text>{i + 1}</text>
-          </g>
-        </g>,
-      );
-    });
-  }
-  return {
-    focus: !!f || !!routeOn,
-    land: <g className="land hi">{land}</g>,
-    water: <g className="water hi">{water}</g>,
-    lines: <g className="tlines hi">{lines}</g>,
-    ovl: <g className="ovl">{ovl}</g>,
-    on,
-  };
+    return g ? <NameTag key={`t${dId}${c}`} at={g.anchor} text={d.tile[c].n} /> : null;
+  });
+}
+
+/** The found route's stops, numbered in order. */
+function stopMarkers(atlas: Atlas, routeOn: RoutePath) {
+  const d = atlas.deckById[routeOn.deck];
+  return routeOn.path.map((c, i) => {
+    if (isLink(c) || !d.pts[c]) return null;
+    const [x, y] = d.pts[c];
+    return (
+      <g key={`s${c}`} className="stop" data-c={c} transform={`translate(${x} ${y})`}>
+        <g>
+          <circle r={9} />
+          <text>{i + 1}</text>
+        </g>
+      </g>
+    );
+  });
 }
