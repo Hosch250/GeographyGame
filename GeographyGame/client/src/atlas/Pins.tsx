@@ -44,6 +44,8 @@ function Pin({ p, cls, label }: { p: PinSpot; cls: string; label: Side | null })
         ) : (
           <>
             <path className="pin-body" d={BODY} />
+            {/* the icon keeps a light face, so a gold pin shows as a ring and the icon stays readable */}
+            <circle className="pin-face" cy={-15.5} r={6.6} />
             <text className="pin-icon" y={-15.5}>
               {p.icon}
             </text>
