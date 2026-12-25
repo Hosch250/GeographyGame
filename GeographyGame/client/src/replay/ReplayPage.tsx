@@ -13,7 +13,7 @@ import { useUser } from "../user/userContext";
 import { frameGame, idleSession, linksByFrame, marksOf, movesOf, publicHands, type View } from "./model";
 import { MoveList } from "./MoveList";
 import { NowLine } from "./NowLine";
-import { ReplayControls } from "./ReplayControls";
+import { ReplayControls, ReplayPlayBar } from "./ReplayControls";
 import { ReplayHeader } from "./ReplayHeader";
 import { ReplayRows } from "./ReplayRows";
 import { ReplayTable } from "./ReplayTable";
@@ -140,7 +140,8 @@ function ReplayScreen({ replay }: { replay: Replay }) {
               </aside>
             </main>
 
-            <ReplayControls replay={replay} links={links} marks={marks} view={view} playback={playback} />
+            <ReplayControls replay={replay} links={links} marks={marks} view={view} playback={playback} chartOnly={layout === "mobile"} />
+            {layout === "mobile" && <ReplayPlayBar replay={replay} playback={playback} />}
           </div>
           <GamePlaceSheet view={layout} />
         </div>

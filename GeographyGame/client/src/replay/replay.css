@@ -78,7 +78,7 @@
 .gg .rpl-sys { background: #8fa3bd; }
 
 /* playback */
-.gg .rpl-foot { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 14px 18px; }
+.gg .rpl-foot { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center; padding: 14px 18px; }
 .gg .rpl-ctls { display: flex; gap: 6px; align-items: center; }
 .gg .rpl-ctl { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font-size: 14px; display: grid; place-items: center; padding: 0; }
 .gg .rpl-ctl:hover { border-color: var(--accent); }
@@ -95,8 +95,17 @@
 .gg .rpl-legend { display: flex; gap: 12px; flex-wrap: wrap; }
 .gg .rpl-legend span { display: inline-flex; gap: 5px; align-items: center; }
 .gg .rpl-legend i { width: 14px; height: 3px; border-radius: 2px; background: var(--pc); }
-.gg .rpl-speed { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
-.gg .rpl-speed small { font-size: 11.5px; color: var(--muted); }
+/* the step and play buttons, the speed under them */
+.gg .rpl-play { display: flex; flex-direction: column; gap: 8px; align-items: center; }
+/* a phone: the buttons and speed float at the bottom of the screen, settling under the timeline at the page's end */
+.gg .rpl-playbar { position: sticky; bottom: 8px; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 8px; }
+.gg .rpl-playbar .rpl-ctls { gap: 4px; }
+.gg .rpl-playbar .rpl-ctl { width: 30px; height: 30px; font-size: 12px; }
+.gg .rpl-playbar .rpl-ctl.play { width: 38px; height: 38px; font-size: 16px; }
+.gg .rpl-playbar .seg button { padding-left: 8px; padding-right: 8px; }
+.gg .rpl:has(> .rpl-playbar) { grid-template-rows: auto 1fr auto auto; }
+.gg .rpl-foot.chart-only { grid-template-columns: minmax(0, 1fr); }
+.gg .rpl-chart-note { display: block; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
 
 @media (max-width: 1180px) {
   .gg .rpl-main { grid-template-columns: minmax(0, 1fr); }
@@ -107,6 +116,6 @@
   .gg .rpl-row { grid-template-columns: minmax(0, 1fr) auto; }
   .gg .rpl-who { grid-column: 1 / -1; }
   .gg .rpl-foot { grid-template-columns: minmax(0, 1fr); }
-  .gg .rpl-speed { align-items: flex-start; }
+  .gg .rpl-play { align-items: flex-start; }
   .gg .rpl-views .seg { overflow-x: auto; max-width: 100%; }
 }
