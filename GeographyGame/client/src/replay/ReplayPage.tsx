@@ -102,6 +102,7 @@ function ReplayScreen({ replay }: { replay: Replay }) {
         <div className="gg rpl-page">
           <div className="rpl">
             <ReplayHeader replay={replay} moves={moves} marks={marks} at={at} view={view} />
+            {layout !== "mobile" && <ReplayPlayBar replay={replay} playback={playback} edge="top" />}
 
             <main className="rpl-main">
               <section className="glass rpl-panel">
@@ -140,8 +141,8 @@ function ReplayScreen({ replay }: { replay: Replay }) {
               </aside>
             </main>
 
-            <ReplayControls replay={replay} links={links} marks={marks} view={view} playback={playback} chartOnly={layout === "mobile"} />
-            {layout === "mobile" && <ReplayPlayBar replay={replay} playback={playback} />}
+            <ReplayControls replay={replay} links={links} marks={marks} view={view} playback={playback} />
+            {layout === "mobile" && <ReplayPlayBar replay={replay} playback={playback} edge="bottom" />}
           </div>
           <GamePlaceSheet view={layout} />
         </div>

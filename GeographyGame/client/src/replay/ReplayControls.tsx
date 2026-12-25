@@ -13,8 +13,6 @@ type Props = {
   marks: Mark[];
   view: View;
   playback: Playback;
-  /** A phone: the buttons and speed float in their own bar (ReplayPlayBar), so the footer holds only the timeline. */
-  chartOnly?: boolean;
 };
 
 /** The buttons' icons, drawn on a 16-unit square: glyphs like ⏩ come out as coloured emoji on some systems. */
@@ -82,30 +80,27 @@ function SpeedPicker({ playback }: { playback: Playback }) {
   );
 }
 
-/** A phone's play bar: the step and play buttons and the speed, floating at the bottom of the screen as the page scrolls. */
-export function ReplayPlayBar({ replay, playback }: { replay: Replay; playback: Playback }) {
+/**
+ * The play bar: the step and play buttons and the speed. It floats as the page scrolls: under the header at the top, or
+ * on a phone at the bottom of the screen, where a thumb reaches it, settling under the timeline at the page's end.
+ */
+export function ReplayPlayBar({ replay, playback, edge }: { replay: Replay; playback: Playback; edge: "top" | "bottom" }) {
   return (
-    <section className="glass rpl-playbar" aria-label="Playback">
+    <section className={`glass rpl-playbar ${edge}`} aria-label="Playback">
       <PlayButtons replay={replay} playback={playback} />
       <SpeedPicker playback={playback} />
     </section>
   );
 }
 
-/** The replay's footer: step and play buttons over the playback speed, and the timeline to scrub; on a phone, only the timeline. */
-export function ReplayControls({ replay, links, marks, view, playback, chartOnly }: Props) {
+/** The replay's footer: the timeline to scrub, with each route's links move by move. The buttons are in ReplayPlayBar. */
+export function ReplayControls({ replay, links, marks, view, playback }: Props) {
   const { at, go } = playback;
   const frames = replay.frames;
   const frame = frames[at];
   const unit = replay.destination || replay.route ? "Links" : "Borders";
   return (
-    <footer className={`glass rpl-foot${chartOnly ? " chart-only" : ""}`}>
-      {!chartOnly && (
-        <div className="rpl-play">
-          <PlayButtons replay={replay} playback={playback} />
-          <SpeedPicker playback={playback} />
-        </div>
-      )}
+    <footer className="glass rpl-foot">
       <div className="rpl-scrub-wrap">
         <Timeline replay={replay} links={links} marks={marks} at={at} view={view} onGo={go} />
         <div className="rpl-scrub-foot">
