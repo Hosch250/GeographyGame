@@ -1,5 +1,6 @@
 import { ActionType, GameState, ROUTE_LENGTH, type DiscardTo, type Tile } from "../../api/types";
 import { fits, mySlots } from "../destination";
+import { isTransport } from "../geo/geo";
 import { useGame, useGameSessionContext } from "./GameSessionContext";
 
 const emptyRoutes = new Map<number, (Tile | null)[]>();
@@ -49,6 +50,15 @@ export function useTurn() {
     openSlots
       ? canPlace && openSlots.includes(index)
       : canPlace && (!seeding || route[index] === null) && (!hand || fitsAt(hand, index));
+  /**
+   * Whether to light up route position `index` as a place for the tile in hand: every stop it may go in, except that
+   * while seeding a transport tile isn't suggested for the first or last stop (a route can't win with transport at
+   * either end) unless no other empty stop takes it. Those stops can still be clicked.
+   */
+  const end = (index: number) => index === 0 || index === route.length - 1;
+  const suggestAt = (index: number) =>
+    canPlaceAt(index) &&
+    !(seeding && hand && isTransport(hand.iso) && end(index) && route.some((_, j) => !end(j) && canPlaceAt(j)));
   /** Route games: the route can no longer be finished, so a placed tile may go back on a pile in place of a draw. */
   const canPutBack = actions.includes(ActionType.ReturnTile);
   /** Goal games: you still have to keep one of your three goals. */
@@ -73,6 +83,7 @@ export function useTurn() {
     canDiscardTo,
     canDrawFrom,
     canPlaceAt,
+    suggestAt,
     trip,
     openSlots,
     pileOpenSlots,

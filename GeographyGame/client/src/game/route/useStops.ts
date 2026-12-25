@@ -83,7 +83,8 @@ export function useStops(): (i: number) => StopView {
 
   return (i: number) => {
     const tile = route[i];
-    const target = turn.canPlaceAt(i);
+    const target = turn.suggestAt(i);
+    const placeable = turn.canPlaceAt(i);
     const returnable = !!(tile && turn.canPutBack);
     // trails and journeys: the tile in hand or a previewed discard dims every slot the server says it can't go in;
     // without the server's word, the slots of the wrong kind
@@ -91,7 +92,7 @@ export function useStops(): (i: number) => StopView {
     return {
       tile,
       target,
-      onClick: target ? () => swap(i) : returnable ? () => putBack(i, turn.discardTarget ?? "Discard1") : undefined,
+      onClick: placeable ? () => swap(i) : returnable ? () => putBack(i, turn.discardTarget ?? "Discard1") : undefined,
       borders: !!(focus && linkCounts(turn, focus, i, focusOpen)),
       misfit: trip ? tripMisfit : !!(focus && slots && !turn.fitsAt(focus, i)),
       label: trip ? (tile ? tripLabel(trip, i) : slotHint(trip, i)) : slots ? slotLabel(slots, i) : `Stop ${i + 1}`,
