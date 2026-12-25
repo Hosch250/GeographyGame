@@ -6,6 +6,8 @@ import { boxOf, unwrapAround, W, type Box, type Pt } from "../geo";
 import type { Insets, MapHandle, MapViewProps } from "../MapView";
 
 const NO_INSETS: Insets = { t: 0, r: 0, b: 0, l: 0 };
+/** How far past its top or bottom edge the map pans, as a share of the view's height. */
+const SLACK = 0.4;
 
 export type Camera = { x: number; y: number; k: number; vw: number; vh: number; anim: number; patK: number; zoomPending: boolean; placed: boolean };
 
@@ -68,8 +70,11 @@ export function useMapCamera(
     const minK = C.vw / W;
     C.k = Math.max(minK, Math.min(60, C.k));
     C.x = ((C.x % W) + W) % W;
-    const half = C.vh / 2 / C.k;
-    C.y = atlas.H < 2 * half ? atlas.H / 2 : Math.max(half, Math.min(atlas.H - half, C.y));
+    // the map's top and bottom edges may come up to near the middle of the view, so a place under a panel (the route
+    // and hand on a phone) can be dragged out from under it, also when the whole map is shorter than the view
+    const half = C.vh / 2 / C.k, slack = (C.vh * SLACK) / C.k;
+    const lo = half - slack, hi = atlas.H - half + slack;
+    C.y = lo > hi ? atlas.H / 2 : Math.max(lo, Math.min(hi, C.y));
     camRef.current?.setAttribute("transform", `translate(${C.vw / 2 - C.x * C.k} ${C.vh / 2 - C.y * C.k}) scale(${C.k})`);
     const svg = svgRef.current;
     if (svg) {
