@@ -59,21 +59,13 @@ function CountryBody({ code, facts, onSelectPlace }: { code: string; facts: Coun
   );
 }
 
-/** Everything under the sheet's header, once the facts have loaded. */
+/** Everything under the sheet's header, once the facts have loaded: the blurb, the place's borders or links, then the facts. */
 export function PlaceBody({ code, facts, deckFacts, routeIsos, onSelectPlace, connections, connectionsNote }: Props) {
   const nameOf = (iso: string) => deckFacts.tiles[iso]?.name ?? iso;
   return (
     <>
       <Blurb facts={facts} />
-      {!facts.transport && <CountryBody code={code} facts={facts} onSelectPlace={onSelectPlace} />}
-      {facts.transport && facts.article && (
-        <section className="pd-sec">
-          <h4>Read more</h4>
-          <a className="pd-chip" href={facts.article.url} target="_blank" rel="noopener noreferrer">
-            {facts.article.title} on Wikipedia ↗
-          </a>
-        </section>
-      )}
+      {/* what a player looks for most, so straight under the blurb */}
       {connections && (
         <ConnectionsSection
           heading={facts.transport ? "Connects" : "Borders in this deck"}
@@ -83,6 +75,15 @@ export function PlaceBody({ code, facts, deckFacts, routeIsos, onSelectPlace, co
           onSelectPlace={onSelectPlace}
           note={connectionsNote}
         />
+      )}
+      {!facts.transport && <CountryBody code={code} facts={facts} onSelectPlace={onSelectPlace} />}
+      {facts.transport && facts.article && (
+        <section className="pd-sec">
+          <h4>Read more</h4>
+          <a className="pd-chip" href={facts.article.url} target="_blank" rel="noopener noreferrer">
+            {facts.article.title} on Wikipedia ↗
+          </a>
+        </section>
       )}
       <SourcesSection sources={facts.sources} />
     </>
