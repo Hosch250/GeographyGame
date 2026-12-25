@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { Replay } from "../api/replay";
 import { ActivityType, GameMode } from "../api/types";
@@ -8,8 +8,19 @@ import { titleOf, type Mark, type Move, type View } from "./model";
 
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
-/** The replay's title bar: the deck, who won and how, a link to this move and view, and the way back. */
-export function ReplayHeader({ replay, moves, marks, at, view }: { replay: Replay; moves: Move[]; marks: Mark[]; at: number; view: View }) {
+type Props = {
+  replay: Replay;
+  moves: Move[];
+  marks: Mark[];
+  at: number;
+  view: View;
+  /** The play controls, centred in the bar; `row` puts them on a row of their own and keeps the bar in view on scroll. */
+  controls?: ReactNode;
+  row?: boolean;
+};
+
+/** The replay's title bar: the deck, who won and how, the play controls, a link to this move and view, and the way back. */
+export function ReplayHeader({ replay, moves, marks, at, view, controls, row }: Props) {
   const [copied, setCopied] = useState(false);
   const winner = replay.players[replay.winningPlayerIndex];
   // a round is a turn for everyone, so it matches the turns each player counts on their account page
@@ -30,7 +41,7 @@ export function ReplayHeader({ replay, moves, marks, at, view }: { replay: Repla
   };
 
   return (
-    <header className="glass rpl-head">
+    <header className={`glass rpl-head${controls ? " with-ctl" : ""}${row ? " ctl-row" : ""}`}>
       <Brand />
       <span className="rpl-pill">Replay</span>
       <div className="rpl-title">
@@ -42,6 +53,8 @@ export function ReplayHeader({ replay, moves, marks, at, view }: { replay: Repla
         </span>
       </div>
       <div className="rpl-spacer" />
+      {controls}
+      {controls && <div className="rpl-spacer" />}
       <button type="button" className="rpl-btn" onClick={copyLink}>
         {copied ? "Copied" : "Copy replay link"}
       </button>

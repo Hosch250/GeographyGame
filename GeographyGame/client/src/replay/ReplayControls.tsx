@@ -80,13 +80,23 @@ function SpeedPicker({ playback }: { playback: Playback }) {
   );
 }
 
-/**
- * The play bar: the step and play buttons and the speed. It floats as the page scrolls: under the header at the top, or
- * on a phone at the bottom of the screen, where a thumb reaches it, settling under the timeline at the page's end.
- */
-export function ReplayPlayBar({ replay, playback, edge }: { replay: Replay; playback: Playback; edge: "top" | "bottom" }) {
+/** The step and play buttons and the speed, for the header on a wider screen. */
+export function PlayControls({ replay, playback }: { replay: Replay; playback: Playback }) {
   return (
-    <section className={`glass rpl-playbar ${edge}`} aria-label="Playback">
+    <div className="rpl-head-ctl" role="group" aria-label="Playback">
+      <PlayButtons replay={replay} playback={playback} />
+      <SpeedPicker playback={playback} />
+    </div>
+  );
+}
+
+/**
+ * A phone's play bar: the step and play buttons and the speed, floating at the bottom of the screen where a thumb
+ * reaches it, settling under the timeline at the page's end.
+ */
+export function ReplayPlayBar({ replay, playback }: { replay: Replay; playback: Playback }) {
+  return (
+    <section className="glass rpl-playbar" aria-label="Playback">
       <PlayButtons replay={replay} playback={playback} />
       <SpeedPicker playback={playback} />
     </section>

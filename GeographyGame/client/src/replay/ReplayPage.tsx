@@ -13,7 +13,7 @@ import { useUser } from "../user/userContext";
 import { frameGame, idleSession, linksByFrame, marksOf, movesOf, publicHands, type View } from "./model";
 import { MoveList } from "./MoveList";
 import { NowLine } from "./NowLine";
-import { ReplayControls, ReplayPlayBar } from "./ReplayControls";
+import { PlayControls, ReplayControls, ReplayPlayBar } from "./ReplayControls";
 import { ReplayHeader } from "./ReplayHeader";
 import { ReplayRows } from "./ReplayRows";
 import { ReplayTable } from "./ReplayTable";
@@ -101,8 +101,15 @@ function ReplayScreen({ replay }: { replay: Replay }) {
       <HoverIsoProvider>
         <div className="gg rpl-page">
           <div className="rpl">
-            <ReplayHeader replay={replay} moves={moves} marks={marks} at={at} view={view} />
-            {layout !== "mobile" && <ReplayPlayBar replay={replay} playback={playback} edge="top" />}
+            <ReplayHeader
+              replay={replay}
+              moves={moves}
+              marks={marks}
+              at={at}
+              view={view}
+              controls={layout !== "mobile" ? <PlayControls replay={replay} playback={playback} /> : undefined}
+              row={layout === "half"}
+            />
 
             <main className="rpl-main">
               <section className="glass rpl-panel">
@@ -142,7 +149,7 @@ function ReplayScreen({ replay }: { replay: Replay }) {
             </main>
 
             <ReplayControls replay={replay} links={links} marks={marks} view={view} playback={playback} />
-            {layout === "mobile" && <ReplayPlayBar replay={replay} playback={playback} edge="bottom" />}
+            {layout === "mobile" && <ReplayPlayBar replay={replay} playback={playback} />}
           </div>
           <GamePlaceSheet view={layout} />
         </div>
