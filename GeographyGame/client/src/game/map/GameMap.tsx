@@ -68,7 +68,7 @@ function usePinHandler(setPlace: (code: string) => void, setHoverIso: (code: str
  * country lit up; a city deck has its own street map (CityMap), and so does an empire deck (its road map). Destination codes can match country codes ("CAN" is
  * Canberra in Sydney), so they never light up a country.
  */
-export function GameMap({ tileSet, route, country }: { tileSet?: number; route?: string[]; country?: string }) {
+export function GameMap({ tileSet, route, held, country }: { tileSet?: number; route?: string[]; held?: string | null; country?: string }) {
   const { atlas } = useAtlas();
   const { hoverIso, setHoverIso } = useHoverIsoState();
   const [place, setPlace] = usePlaceParam();
@@ -95,8 +95,8 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
   const selected = country ? null : targetIn(atlas, deck, place);
   const rings = useMemo(() => route?.filter((c) => !c.startsWith("$")), [route]);
   const pinState = useMemo<PinState>(
-    () => ({ route: new Set(rings), hover: hoverIso, selected: country ? place : null }),
-    [rings, hoverIso, country, place],
+    () => ({ route: new Set(rings), hover: hoverIso, held, selected: country ? place : null }),
+    [rings, hoverIso, held, country, place],
   );
   const onPin = usePinHandler(setPlace, setHoverIso);
 
@@ -172,11 +172,13 @@ export function GameMap({ tileSet, route, country }: { tileSet?: number; route?:
 export function GameBackdrop() {
   const game = useGame();
   const route = useMemo(() => (game.me?.tileSet ?? []).flatMap((t) => (t ? [t.iso] : [])), [game.me]);
+  // only the viewer's own tile in hand: the deck's top tile stays hidden
+  const held = game.me?.tileInHand?.iso ?? null;
   if (game.destination) {
-    return <GameMap tileSet={game.tileSet} route={route} country={game.destination.country} />;
+    return <GameMap tileSet={game.tileSet} route={route} held={held} country={game.destination.country} />;
   }
   if (game.route) {
-    return <GameMap tileSet={game.tileSet} route={route} country={game.route.countries[0]} />;
+    return <GameMap tileSet={game.tileSet} route={route} held={held} country={game.route.countries[0]} />;
   }
   return <GameMap tileSet={game.tileSet} route={route} />;
 }

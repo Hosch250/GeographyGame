@@ -78,4 +78,4 @@
 .city-svg .pl-label.water { font-size: calc(11px * var(--inv, 1)); }
 .city-map.then .pins .pin.dot .pin-body { fill: #f3e7c9; stroke: #5b4426; filter: none; }
 .city-map.then .pins .pin.dot.route .pin-body { fill: #9b2d20; stroke: #f3e7c9; }
-.city-map.then .pins .pin.dot.hover .pin-body, .city-map.then .pins .pin.dot.sel .pin-body { fill: #f5b13d; stroke: #5b4426; }
+.city-map.then .pins .pin.dot.hover .pin-body, .city-map.then .pins .pin.dot.held .pin-body, .city-map.then .pins .pin.dot.sel .pin-body { fill: #f5b13d; stroke: #5b4426; }
