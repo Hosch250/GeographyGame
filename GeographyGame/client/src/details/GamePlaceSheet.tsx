@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { deckForTileSet as atlasDeckFor, useAtlas } from "../atlas/data";
 import type { Game, Tile } from "../api/types";
 import { placeOf } from "../game/destination";
 import { gamePlaceInfo, gamePlaceName } from "../game/geo/geo";
@@ -36,6 +37,48 @@ function connectionsFor(game: Game, code: string): { codes: string[]; partial: b
   return { codes, partial: true };
 }
 
+/**
+ * How many copies of a place the game's deck holds, from its tile when the game has shown it, else from the trip's or
+ * route's rules. Null when neither knows: a continent place that hasn't come up yet.
+ */
+function copiesOf(game: Game, code: string): number | null {
+  const seen = seenTiles(game).find((t) => t.iso === code);
+  if (seen && seen.countInDeck > 0) return seen.countInDeck;
+  const rule = game.destination?.places.find((p) => p.code === code) ?? game.route?.places.find((p) => p.code === code);
+  return rule?.copies ?? null;
+}
+
+/** The copies bar for a continent place the game hasn't shown yet: the atlas knows each deck's copies. */
+function AtlasCopiesBar({ tileSet, code, mine }: { tileSet: number; code: string; mine: Mine }): ReactNode {
+  const { atlas } = useAtlas();
+  const deck = atlas ? atlasDeckFor(atlas, tileSet) : null;
+  const copies = atlas?.places[code]?.decks.find((x) => x.d === deck)?.copies;
+  return copies ? <CopiesBar copies={copies} mine={mine} /> : null;
+}
+
+/**
+ * The place against the viewer's route: how many copies of it are on it, and the stops it links (`noun`: "links", or
+ * "borders" on a continent).
+ */
+type Mine = { onRoute: number; linked: string[]; noun: string };
+
+/** The bar pinned under a game's guidebook: the place's copies in the deck, and how it stands with the viewer's route. */
+function CopiesBar({ copies, mine }: { copies: number; mine: Mine }): ReactNode {
+  const { onRoute, linked, noun } = mine;
+  const parts = [
+    onRoute > 0 && `${onRoute} on your route`,
+    linked.length ? `${noun} ${linked.length} of your stops: ${linked.join(", ")}` : `${noun} none of your stops`,
+  ].filter(Boolean);
+  return (
+    <div className="pd-copies" role="status" aria-label={`${copies} ${copies === 1 ? "copy" : "copies"} in the deck`}>
+      <span className="pd-copies-n">×{copies}</span>
+      <span className="pd-copies-text">
+        {copies === 1 ? "1 copy in the deck" : `${copies} copies in the deck`}
+        <small>{parts.join(" · ")}</small>
+      </span>
+    </div>
+  );
+}
 
 /**
  * The details sheet in a game, opened by `?place=<code>`: a side panel on desktop that leaves the game playable, a
@@ -80,6 +123,20 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
     return null;
   }
 
+  const copies = copiesOf(game, place);
+  // the stops it links, either way round: an unseen place's own links may be missing, but each stop's tile has its own
+  const stops = (game.me?.tileSet ?? []).filter((t): t is Tile => !!t && t.iso !== place);
+  const linked = [...new Set(stops.filter((t) => connections.codes.includes(t.iso) || t.bordersISOs.includes(place)).map((t) => gamePlaceInfo(game, t).name))];
+  const mine: Mine = {
+    onRoute: routeIsos.filter((c) => c === place).length,
+    linked,
+    noun: game.destination || game.route || history ? "links" : "borders",
+  };
+  const bar =
+    copies != null ? <CopiesBar copies={copies} mine={mine} />
+    : deck ? <AtlasCopiesBar tileSet={game.tileSet} code={place} mine={mine} />
+    : undefined;
+
   let details;
   if (destinationDeck) {
     const destination = game.destination;
@@ -102,6 +159,7 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
         connections={connections.codes}
         connectionsNote={connections.partial ? "This place hasn't come up in the game yet, so only the places seen so far that link to it are listed." : undefined}
         nameOf={nameOf}
+        bar={bar}
       />
     );
   } else if (deck) {
@@ -114,6 +172,7 @@ export function GamePlaceSheet({ view }: { view: "mobile" | "half" | "desktop" }
         onSelectPlace={(code) => setPlace(code)}
         connections={connections.codes}
         connectionsNote={connections.partial ? "This place hasn't come up in the game yet, so only the places seen so far that border it are listed." : undefined}
+        bar={bar}
       />
     );
   }

@@ -29,6 +29,8 @@ type Props = {
   connections?: string[];
   /** Shown under the connections, e.g. when they were pieced together from the tiles seen in a game. */
   connectionsNote?: ReactNode;
+  /** A bar pinned under the sheet's text (a game puts the tile's copies there). */
+  bar?: ReactNode;
 };
 
 function subregionOf(deck: string, code: string) {
@@ -55,9 +57,9 @@ function Skeleton() {
 
 /**
  * The details sheet for one place: outline and flag, blurb, an at-a-glance box, population, trade, land, climate, history,
- * culture, connections and sources, with the date the facts were generated. Fills its container (a side panel or a bottom sheet) and scrolls inside.
+ * culture, connections and sources, with the date the facts were generated at the end. Fills its container (a side panel or a bottom sheet) and scrolls inside.
  */
-export function PlaceDetails({ deck, code, routeIsos, onClose, header, onSelectPlace, connections, connectionsNote }: Props) {
+export function PlaceDetails({ deck, code, routeIsos, onClose, header, onSelectPlace, connections, connectionsNote, bar }: Props) {
   const { facts: deckFacts, error } = useCountryFactsEntry(deck);
   const facts = deckFacts?.tiles[code];
   const sub = subregionOf(deck, code);
@@ -99,14 +101,15 @@ export function PlaceDetails({ deck, code, routeIsos, onClose, header, onSelectP
         ) : (
           <Skeleton />
         )}
+        <footer className="pd-foot">
+          <span>{deckFacts ? <>Facts generated <b>{fmtDate(deckFacts.generatedAt)}</b></> : "Facts"}</span>
+          <span>Figures show the year they describe</span>
+          <FeedbackLink className="feedback-link" context={{ deck, place: code, placeName: name }}>
+            Report a problem
+          </FeedbackLink>
+        </footer>
       </div>
-      <footer className="pd-foot">
-        <span>{deckFacts ? <>Facts generated <b>{fmtDate(deckFacts.generatedAt)}</b></> : "Facts"}</span>
-        <span>Figures show the year they describe</span>
-        <FeedbackLink className="feedback-link" context={{ deck, place: code, placeName: name }}>
-          Report a problem
-        </FeedbackLink>
-      </footer>
+      {bar}
     </article>
   );
 }

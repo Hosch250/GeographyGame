@@ -27,6 +27,8 @@ type Props = {
   connectionsNote?: ReactNode;
   /** Names of places by code, for the connection chips. */
   nameOf: (code: string) => string;
+  /** A bar pinned under the sheet's text (a game puts the tile's copies there). */
+  bar?: ReactNode;
 };
 
 /**
@@ -47,6 +49,7 @@ export function DestinationPlaceDetails({
   connections,
   connectionsNote,
   nameOf,
+  bar,
 }: Props) {
   const { facts: deckFacts, error } = useDestinationFactsEntry(deck);
   const place = deckFacts?.tiles[code];
@@ -116,13 +119,14 @@ export function DestinationPlaceDetails({
           onSelectPlace={onSelectPlace}
           note={connectionsNote}
         />
+        <footer className="pd-foot">
+          <span>Written for Geo.Games</span>
+          <FeedbackLink className="feedback-link" context={{ deck, place: code, placeName: title }}>
+            Report a problem
+          </FeedbackLink>
+        </footer>
       </div>
-      <footer className="pd-foot">
-        <span>Written for Geo.Games</span>
-        <FeedbackLink className="feedback-link" context={{ deck, place: code, placeName: title }}>
-          Report a problem
-        </FeedbackLink>
-      </footer>
+      {bar}
     </article>
   );
 }

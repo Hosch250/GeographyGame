@@ -107,6 +107,13 @@ button.pd-chip { cursor: pointer; }
 .pd-sources a { color: var(--text); overflow-wrap: anywhere; }
 .pd-foot { flex: none; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 10px 16px; font-size: 11.5px; color: var(--muted); background: rgba(0, 0, 0, .18); border-top: 1px solid var(--line); }
 .pd-foot b { color: var(--text); }
+/* the facts' date and the feedback link close the text, scrolling with it */
+.pd-body > .pd-foot { margin: 14px -16px -6px; }
+/* a game's tile: how many copies the deck holds, pinned under the text */
+.pd-copies { flex: none; display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-top: 1px solid var(--line); background: color-mix(in srgb, var(--accent, #f5b13d) 14%, var(--surface)); }
+.pd-copies-n { flex: none; min-width: 44px; padding: 3px 10px; border-radius: 10px; text-align: center; font-size: 22px; font-weight: 900; line-height: 1.2; color: #1b1405; background: var(--accent, #f5b13d); }
+.pd-copies-text { display: flex; flex-direction: column; min-width: 0; font-size: 14px; font-weight: 700; }
+.pd-copies-text small { font-size: 12px; font-weight: 600; color: var(--muted); }
 
 .pd-loading { padding: 14px 0; }
 .pd-skel { height: 11px; border-radius: 6px; margin: 8px 0; background: linear-gradient(90deg, rgba(143, 163, 189, .12), rgba(143, 163, 189, .24), rgba(143, 163, 189, .12)); background-size: 200% 100%; animation: pd-sh 1.6s infinite linear; }
