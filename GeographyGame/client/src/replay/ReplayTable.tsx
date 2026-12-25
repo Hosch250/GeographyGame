@@ -2,8 +2,10 @@ import type { Replay } from "../api/replay";
 import { Tile } from "../game/pieces/Tile";
 import type { View } from "./model";
 
-const DECK_SHOWN = 8;
+const DECK_SHOWN = 5;
 const PILE_SHOWN = 8;
+/** Wide enough for a long name like "Strait of Magellan" at the tiles' smallest type. */
+const TILE = 52;
 
 /**
  * The deck and the discard piles at the frame. In Everything the deck is face up in draw order, next tile first; in
@@ -22,14 +24,14 @@ export function ReplayTable({ replay, at, view }: { replay: Replay; at: number; 
           {view === "all" ? (
             <>
               {deck.slice(0, DECK_SHOWN).map((t, i) => (
-                <Tile key={i} tile={t} width={44} title={i === 0 ? `Next: ${t.name}` : `${i + 1}. ${t.name}`} />
+                <Tile key={i} tile={t} width={TILE} title={i === 0 ? `Next: ${t.name}` : `${i + 1}. ${t.name}`} />
               ))}
               {deck.length > DECK_SHOWN && <span className="rpl-more">+{deck.length - DECK_SHOWN} more</span>}
               {deck.length === 0 && <span className="rpl-more">Empty: the next draw reshuffles</span>}
             </>
           ) : (
             <>
-              {deck.length > 0 && <Tile variant="back" width={44} states={["stacked"]} />}
+              {deck.length > 0 && <Tile variant="back" width={TILE} states={["stacked"]} />}
               <span className="rpl-more">Face down, as it was in play</span>
             </>
           )}
@@ -48,7 +50,8 @@ export function ReplayTable({ replay, at, view }: { replay: Replay; at: number; 
             <div className="rpl-fan pile">
               {pile.length > shown.length && <span className="rpl-more below">+{pile.length - shown.length} below</span>}
               {shown.map((t, i) => (
-                <Tile key={i} tile={t} width={44} />
+                // only the top tile's name shows; the ones under it say theirs on hover
+                <Tile key={i} tile={t} width={TILE} title={i === shown.length - 1 ? undefined : t.name} />
               ))}
               {pile.length === 0 && <span className="rpl-more">Empty</span>}
             </div>
