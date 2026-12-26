@@ -88,9 +88,9 @@
 
   /* the passport page and stamps as the game draws them (client/src/account/account.css): round for a border chain,
      square for a trip, arched for a trail, ringed for a journey; dashed until earned; a star once won */
-  .passport { --paper-ink: #6e6550; border: 1px dashed rgba(29,36,51,.18); border-radius: 10px; padding: 10px 12px 12px; }
+  .passport { --paper-ink: #9fb0c6; background: var(--navy); border-radius: .12in; padding: 11px 13px 14px; }
   .passport-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 9px; font-size: 8pt; color: var(--paper-ink); }
-  .passport-head b { letter-spacing: .08em; text-transform: uppercase; }
+  .passport-head b { color: #fff; letter-spacing: .08em; text-transform: uppercase; }
   .stamps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px 8px; margin: 0; padding: 0; list-style: none; }
   .stamp { --c: #4670b8; --len: 5; container-type: inline-size; aspect-ratio: 1; border-radius: 50%; border: 2.5px solid var(--c); color: var(--c); display: grid; place-items: center; text-align: center; padding: 4px; position: relative; }
   .stamp.sq { border-radius: 10px; --room: 118cqi; }
@@ -102,10 +102,8 @@
   .stamp small { display: block; font-size: 10px; font-weight: 700; margin-top: 3px; letter-spacing: .06em; }
   .stamp.off { color: var(--paper-ink); border-color: color-mix(in srgb, var(--c) 45%, transparent); border-style: dashed; }
   .stamp.off::before { display: none; }
-  .stamp:nth-child(3n) { transform: rotate(-8deg); }
-  .stamp:nth-child(3n + 1) { transform: rotate(5deg); }
-  .stamp:nth-child(4n + 2) { transform: rotate(-3deg); }
-  .stamp .star { position: absolute; top: -4px; right: -2px; background: var(--c); color: var(--paper); width: 18px; height: 18px; border-radius: 50%; font-size: 10px; display: grid; place-items: center; font-weight: 800; }
+  .stamp { transform: rotate(var(--r, -4deg)); }
+  .stamp .star { position: absolute; top: -4px; right: -2px; background: var(--c); color: var(--navy); width: 18px; height: 18px; border-radius: 50%; font-size: 10px; display: grid; place-items: center; font-weight: 800; }
   .feature { display: grid; grid-template-columns: .3in 1fr; gap: .08in; }
   .feature i { font-style: normal; font-size: 15pt; line-height: 1; }
   .feature b { display: block; color: var(--navy); }
@@ -261,14 +259,14 @@
     <div class="passport" aria-hidden="true">
       <div class="passport-head"><b>Passport</b><span>7 decks stamped</span></div>
       <ul class="stamps">
-        <li class="stamp" style="--c:#4670b8;--len:6"><div><b>Europe</b><small>×6</small></div><span class="star">★</span></li>
-        <li class="stamp sq" style="--c:#4670b8;--len:7"><div><b>Iceland</b><small>×2</small></div><span class="star">★</span></li>
-        <li class="stamp sq" style="--c:#4670b8;--len:5"><div><b>Rome</b><small>×3</small></div></li>
-        <li class="stamp sq" style="--c:#4670b8;--len:7"><div><b>Pompeii</b><small>×1</small></div><span class="star">★</span></li>
-        <li class="stamp sq journey" style="--c:#a25b29;--len:7"><div><b>Route 66</b><small>×2</small></div><span class="star">★</span></li>
-        <li class="stamp sq trail" style="--c:#a25b29;--len:11"><div><b>Appalachian Trail</b><small>×1</small></div></li>
-        <li class="stamp" style="--c:#b64c4c;--len:5"><div><b>Asia</b><small>×4</small></div><span class="star">★</span></li>
-        <li class="stamp sq off" style="--c:#257d5a;--len:6"><div><b>Machu Picchu</b><small>—</small></div></li>
+        <li class="stamp" style="--c:#86aaf0;--len:6;--r:-4deg"><div><b>Europe</b><small>×6</small></div><span class="star">★</span></li>
+        <li class="stamp sq" style="--c:#86aaf0;--len:7;--r:3deg"><div><b>Iceland</b><small>×2</small></div><span class="star">★</span></li>
+        <li class="stamp sq" style="--c:#86aaf0;--len:5;--r:-2deg"><div><b>Rome</b><small>×3</small></div></li>
+        <li class="stamp sq" style="--c:#86aaf0;--len:7;--r:5deg"><div><b>Pompeii</b><small>×1</small></div><span class="star">★</span></li>
+        <li class="stamp sq journey" style="--c:#f2a265;--len:7;--r:-6deg"><div><b>Route 66</b><small>×2</small></div><span class="star">★</span></li>
+        <li class="stamp sq trail" style="--c:#f2a265;--len:11;--r:4deg"><div><b>Appalachian Trail</b><small>×1</small></div></li>
+        <li class="stamp" style="--c:#f08a8a;--len:5;--r:-3deg"><div><b>Asia</b><small>×4</small></div><span class="star">★</span></li>
+        <li class="stamp sq off" style="--c:#5fd0a0;--len:6;--r:6deg"><div><b>Machu Picchu</b><small>—</small></div></li>
       </ul>
     </div>
     <div class="feature"><i>🏅</i><div><b>Achievements</b>Earn them for the trips you finish, the decks you open and the routes you pull off.</div></div>
