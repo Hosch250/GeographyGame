@@ -46,8 +46,9 @@
 .gg .rpl-meter { display: flex; gap: 2px; margin-top: 3px; }
 .gg .rpl-meter i { width: 9px; height: 3px; border-radius: 2px; background: var(--line); }
 .gg .rpl-meter i.on { background: var(--pc); }
-.gg .rpl-route { overflow-x: auto; padding: 6px 4px; min-width: 0; }
-.gg .rpl-route .route-row { display: flex; align-items: center; }
+.gg .rpl-route { overflow-x: auto; padding: 0; min-width: 0; }
+/* the padding is inside the scrolled row, so the ring round the moved tile (an outline 5px out) is never cut off */
+.gg .rpl-route .route-row { display: flex; align-items: center; padding: 6px; }
 .gg .rpl-backs { display: flex; gap: 6px; align-items: center; }
 .gg .rpl-hand { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .gg .rpl-hand > span { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
