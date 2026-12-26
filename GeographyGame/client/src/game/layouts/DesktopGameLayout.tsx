@@ -6,6 +6,7 @@ import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
 import { MapModeControl } from "../map/MapModeControl";
 import { GuideLink } from "../primitives/GuideLink";
+import ThemeToggle from "../../ui/ThemeToggle";
 import { GoalPanel } from "../goals/GoalPanel";
 import { HandHint } from "../pieces/HandHint";
 import { HandTile } from "../pieces/HandTile";
@@ -41,6 +42,7 @@ export function DesktopGameLayout() {
           <RoutePosControl prefs={prefs} setPref={setPref} />
           <MapModeControl />
           <GuideLink />
+          <ThemeToggle className="game-theme" />
         </GlassPanel>
 
         {prefs.routePos === "bottom" && (

@@ -26,6 +26,11 @@
   font-weight: 650;
 }
 
+/* white on the cream page needs an edge */
+:root[data-theme="light"] .toast.notice {
+  border: 1px solid var(--line);
+}
+
 @keyframes toast-pop {
   from {
     opacity: 0;

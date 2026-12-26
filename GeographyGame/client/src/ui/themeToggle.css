@@ -1,0 +1,42 @@
+/* the dark/light switch: a round icon button that sits with the other header buttons */
+.theme-toggle {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+}
+.theme-toggle:hover {
+  border-color: var(--accent);
+}
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+/* in the game's top panel, the size of the "?" guide button beside it */
+.gg .theme-toggle.game-theme {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: var(--bg);
+}
+.gg .theme-toggle.game-theme svg {
+  width: 15px;
+  height: 15px;
+}
+/* in the atlas's top bar, flat like the bar's other buttons */
+.atlas .theme-toggle.atlas-theme {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+}
+.atlas .theme-toggle.atlas-theme:hover {
+  background: rgb(var(--muted-rgb) / 0.16);
+}

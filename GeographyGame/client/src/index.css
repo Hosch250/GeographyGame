@@ -1,20 +1,72 @@
-/* Palette shared by the lobby and the game. */
+/*
+ * Palette shared by every page, in two themes. Dark is the default; [data-theme="light"] on <html> (set by
+ * public/theme-init.js and src/ui/theme.ts) switches to light. The *-rgb values are the same colours as channels,
+ * for see-through tints: rgb(var(--muted-rgb) / 0.2). Tiles stay cream paper in both themes (--paper, --ink).
+ */
 :root {
   --bg: #0e1a2b;
+  --bg-rgb: 14 26 43;
   --surface: #15243a;
+  --surface-rgb: 21 36 58;
   --surface-2: #1d3150;
   --line: #2a3f5f;
+  --line-rgb: 42 63 95;
   --text: #e8eef7;
   --muted: #8fa3bd;
+  --muted-rgb: 143 163 189;
   --accent: #f5b13d;
+  /* the accent as text or a thin line on the page */
+  --accent-ink: #f5b13d;
+  /* text on an accent fill */
+  --on-accent: #0e1a2b;
   --ok: #34c18a;
   --paper: #fbf6ea;
   --ink: #1d2433;
+  /* an empty slot: a well darker than the page */
+  --well: #09121f;
+  --well-ink: var(--well-ink);
+  /* links between places, in chips */
+  --link-ink: #cfe0f5;
+  /* the soft light at the top of the page */
+  --glow: #1f3a5e;
+  /* the sea behind the lobby's maps */
+  --map-sea: #0b1626;
+  /* status text: good, warning, bad */
+  --good-ink: #8ff0c6;
+  --warn-ink: #ffd58a;
+  --bad-ink: #f2b8b8;
 
   color-scheme: dark;
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   color: var(--text);
   background: var(--bg);
+}
+
+:root[data-theme="light"] {
+  --bg: #efeade;
+  --bg-rgb: 239 234 222;
+  --surface: #fffdf8;
+  --surface-rgb: 255 253 248;
+  --surface-2: #ebe3d0;
+  --line: #d6c9ab;
+  --line-rgb: 168 152 118;
+  --text: #1d2433;
+  --muted: #505b6c;
+  --muted-rgb: 80 91 108;
+  --accent: #f5b13d;
+  --accent-ink: #8a5300;
+  --on-accent: #0e1a2b;
+  --ok: #1d8358;
+  --well: #e6dec9;
+  --well-ink: #4f5868;
+  --link-ink: #23558c;
+  --glow: #fff6dc;
+  --map-sea: #dce7ef;
+  --good-ink: #17694a;
+  --warn-ink: #8a5300;
+  --bad-ink: #a8322c;
+
+  color-scheme: light;
 }
 
 * {
@@ -24,7 +76,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: radial-gradient(1200px 600px at 75% -10%, #1f3a5e 0%, transparent 60%), var(--bg);
+  background: radial-gradient(1200px 600px at 75% -10%, var(--glow) 0%, transparent 60%), var(--bg);
   background-repeat: no-repeat;
 }
 
@@ -70,7 +122,7 @@ button:disabled {
 .btn-gold {
   border: 0;
   background: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
   font-weight: 800;
   border-radius: 9px;
   padding: 9px 16px;

@@ -1,7 +1,14 @@
 /* Account page: a dashboard with a passport. */
+/* the passport's pages: navy in the dark theme, cream paper in the light one */
 .acct {
-  --ink: #1d2433;
-  --paper-ink: #6e6550;
+  --pp: #13223a;
+  --pp-ink: #e8eef7;
+  --pp-muted: #a9b6c8;
+  --pp-soft: #b9c3d1;
+  --pp-line: 232 238 247;
+  --pp-link: #86aaf0;
+  /* how the pages sit on the page: a closed book's edge on navy, a tile's lift on cream */
+  --pp-lift: 0 4px 0 #1a2c46, 0 18px 40px rgba(0, 0, 0, 0.4);
   display: grid;
   grid-template-columns: 372px minmax(0, 1fr);
   gap: 28px;
@@ -9,6 +16,25 @@
   max-width: 1400px;
   margin: 0 auto;
   padding: 30px 40px 40px;
+}
+/* a deck's colour on the page: darkened for cream (in Stamp.tsx), lightened here for navy */
+.acct .stamp,
+.acct .stamp-tab {
+  --sc: color-mix(in srgb, var(--c) 55%, #fff);
+}
+:root[data-theme="light"] .acct {
+  --pp: var(--paper);
+  --pp-ink: #1d2433;
+  --pp-muted: #6e6550;
+  --pp-soft: #5f5a4c;
+  --pp-line: 29 36 51;
+  --pp-link: #4670b8;
+  /* the same lift as a tile's (.gg .tile in game.css) */
+  --pp-lift: 0 2px 0 rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+:root[data-theme="light"] .acct .stamp,
+:root[data-theme="light"] .acct .stamp-tab {
+  --sc: var(--c);
 }
 .acct-side {
   display: flex;
@@ -34,7 +60,7 @@
   padding: 60px 0;
 }
 .acct-error {
-  color: #f2b8b8;
+  color: var(--bad-ink);
 }
 .mob-only {
   display: none;
@@ -42,11 +68,11 @@
 
 /* paper: the passport pages */
 .acct .paper {
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--pp);
+  color: var(--pp-ink);
   border-radius: 14px;
-  box-shadow: 0 4px 0 #1a2c46, 0 18px 40px rgba(0, 0, 0, 0.4);
-  background-image: repeating-linear-gradient(135deg, rgba(29, 36, 51, 0.025) 0 2px, transparent 2px 9px);
+  box-shadow: var(--pp-lift);
+  background-image: repeating-linear-gradient(135deg, rgb(var(--pp-line) / 0.025) 0 2px, transparent 2px 9px);
   padding: 18px 20px;
 }
 .acct .paper h2 {
@@ -54,7 +80,7 @@
   font-size: 11px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--paper-ink);
+  color: var(--pp-muted);
   font-weight: 800;
   display: flex;
   justify-content: space-between;
@@ -74,14 +100,14 @@
   display: grid;
   place-items: end center;
   overflow: hidden;
-  border: 1px solid rgba(29, 36, 51, 0.15);
+  border: 1px solid rgb(var(--pp-line) / 0.15);
 }
 .acct-id .photo b {
   width: 74px;
   height: 74px;
   border-radius: 50% 50% 0 0;
   background: var(--c);
-  color: var(--bg);
+  color: var(--on-accent);
   display: grid;
   place-items: center;
   font-size: 34px;
@@ -102,7 +128,7 @@
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--paper-ink);
+  color: var(--pp-muted);
   font-weight: 700;
 }
 .acct-id .fields b {
@@ -119,7 +145,7 @@
 .acct-id .edit {
   border: 0;
   background: none;
-  color: #4670b8;
+  color: var(--pp-link);
   font: inherit;
   font-family: "Segoe UI", system-ui, sans-serif;
   font-weight: 700;
@@ -147,19 +173,19 @@
   cursor: pointer;
 }
 .acct .sw[aria-checked="true"] {
-  border-color: var(--ink);
-  box-shadow: 0 0 0 2px var(--paper) inset;
+  border-color: var(--pp-ink);
+  box-shadow: 0 0 0 2px var(--pp) inset;
 }
 .acct-id .mrz {
   margin-top: 14px;
   font-family: Consolas, "Cascadia Mono", monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
-  color: #5f5a4c;
+  color: var(--pp-soft);
   line-height: 1.5;
   white-space: nowrap;
   overflow: hidden;
-  border-top: 1px solid rgba(29, 36, 51, 0.15);
+  border-top: 1px solid rgb(var(--pp-line) / 0.15);
   padding-top: 10px;
 }
 .acct-visa {
@@ -168,26 +194,26 @@
   flex-wrap: wrap;
   gap: 8px 10px;
   align-items: center;
-  border: 2px dashed rgba(29, 36, 51, 0.22);
+  border: 2px dashed rgb(var(--pp-line) / 0.22);
   border-radius: 10px;
   padding: 10px 14px;
 }
 .acct-visa .t {
   flex-basis: 100%;
   font-size: 12.5px;
-  color: #5f5a4c;
+  color: var(--pp-soft);
   line-height: 1.4;
 }
 .acct-visa .t b {
   display: block;
-  color: var(--ink);
+  color: var(--pp-ink);
   font-size: 13.5px;
 }
 .acct-visa .pbtn,
 .acct .stamp-turn .pbtn {
   border: 0;
-  background: var(--ink);
-  color: #fff;
+  background: var(--pp-ink);
+  color: var(--pp);
   border-radius: 8px;
   padding: 7px 12px;
   font: inherit;
@@ -197,13 +223,13 @@
 }
 .acct-visa .pbtn.alt,
 .acct .stamp-turn .pbtn.alt {
-  background: var(--paper-ink);
+  background: var(--pp-muted);
 }
 .acct-forget {
   align-self: center;
   border: 0;
   background: none;
-  color: #f2b8b8;
+  color: var(--bad-ink);
   font: inherit;
   font-size: 12.5px;
   font-weight: 650;
@@ -223,7 +249,7 @@
   gap: 12px;
 }
 .acct-stats .stat {
-  background: rgba(21, 36, 58, 0.75);
+  background: rgb(var(--surface-rgb) / 0.75);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 14px 16px;
@@ -239,7 +265,7 @@
   color: var(--muted);
 }
 .acct-stats .stat.hl > b {
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .acct-stats .of {
   font-size: 16px;
@@ -262,9 +288,9 @@
 }
 .acct .stamp-tab {
   --c: #4f7fd1;
-  border: 1.5px solid var(--c);
+  border: 1.5px solid var(--sc);
   background: transparent;
-  color: var(--c);
+  color: var(--sc);
   border-radius: 999px;
   padding: 4px 10px;
   font: inherit;
@@ -279,11 +305,11 @@
   font-weight: 700;
 }
 .acct .stamp-tab.on {
-  background: var(--c);
-  color: var(--paper);
+  background: var(--sc);
+  color: var(--pp);
 }
 .acct .stamp-page {
-  border: 1px dashed rgba(29, 36, 51, 0.18);
+  border: 1px dashed rgb(var(--pp-line) / 0.18);
   border-radius: 10px;
   padding: 12px 12px 10px;
 }
@@ -293,7 +319,7 @@
   align-items: baseline;
   margin-bottom: 10px;
   font-size: 12px;
-  color: var(--paper-ink);
+  color: var(--pp-muted);
 }
 .acct .stamp-page-head b {
   font-size: 12px;
@@ -309,7 +335,7 @@
   align-items: center;
   margin-top: 12px;
   font-size: 12px;
-  color: var(--paper-ink);
+  color: var(--pp-muted);
 }
 .acct .stamp-turn .pbtn:disabled {
   opacity: 0.4;
@@ -330,8 +356,8 @@
   container-type: inline-size;
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 2.5px solid var(--c);
-  color: var(--c);
+  border: 2.5px solid var(--sc);
+  color: var(--sc);
   display: grid;
   place-items: center;
   text-align: center;
@@ -349,7 +375,7 @@
 }
 .acct .stamp.journey {
   border-radius: 6px;
-  outline: 1.5px dashed color-mix(in srgb, var(--c) 60%, transparent);
+  outline: 1.5px dashed color-mix(in srgb, var(--sc) 60%, transparent);
   outline-offset: 2.5px;
 }
 .acct .stamp::before {
@@ -357,7 +383,7 @@
   position: absolute;
   inset: 3px;
   border-radius: inherit;
-  border: 1px solid var(--c);
+  border: 1px solid var(--sc);
   opacity: 0.6;
 }
 .acct .stamp > div {
@@ -383,8 +409,8 @@
 }
 .acct .stamp.off {
   /* not stamped yet: a faded dashed outline in the deck's colour, its name in the page's ink so it still reads */
-  color: var(--paper-ink);
-  border-color: color-mix(in srgb, var(--c) 45%, transparent);
+  color: var(--pp-muted);
+  border-color: color-mix(in srgb, var(--sc) 45%, transparent);
   border-style: dashed;
 }
 .acct .stamp.off::before {
@@ -403,8 +429,8 @@
   position: absolute;
   top: -4px;
   right: -2px;
-  background: var(--c);
-  color: var(--paper);
+  background: var(--sc);
+  color: var(--pp);
   width: 18px;
   height: 18px;
   border-radius: 50%;
@@ -421,7 +447,7 @@
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: var(--paper);
+  background: var(--pp);
   box-shadow: 0 0 0 1.5px #b8860b;
   display: grid;
   place-items: center;
@@ -430,7 +456,7 @@
 .acct .stamp-key {
   margin-top: 12px;
   font-size: 11.5px;
-  color: var(--paper-ink);
+  color: var(--pp-muted);
   display: flex;
   flex-wrap: wrap;
   gap: 4px 12px;
@@ -460,7 +486,7 @@
 
 /* recent games */
 .acct-card {
-  background: rgba(21, 36, 58, 0.75);
+  background: rgb(var(--surface-rgb) / 0.75);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 20px;
@@ -521,7 +547,7 @@
   border: 1px solid var(--line);
   border-left: 4px solid var(--band);
   border-radius: 10px;
-  background: rgba(21, 36, 58, 0.6);
+  background: rgb(var(--surface-rgb) / 0.6);
 }
 .grow .gi {
   flex: 1;
@@ -553,20 +579,20 @@
 }
 .rpill.won {
   background: rgba(52, 193, 138, 0.18);
-  color: #7fe0b8;
+  color: var(--good-ink);
 }
 .rpill.lost {
-  background: rgba(143, 163, 189, 0.15);
+  background: rgb(var(--muted-rgb) / 0.15);
   color: var(--muted);
 }
 .rpill.playing,
 .rpill.waiting {
   background: rgba(245, 177, 61, 0.18);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .rpill.left {
   background: rgba(214, 90, 90, 0.15);
-  color: #f2b8b8;
+  color: var(--bad-ink);
 }
 .acct-empty {
   margin: 0;
@@ -578,7 +604,7 @@
   border-radius: 10px;
 }
 .acct-accent {
-  color: var(--accent);
+  color: var(--accent-ink);
   font-family: Consolas, "Cascadia Mono", monospace;
 }
 .acct :focus-visible {

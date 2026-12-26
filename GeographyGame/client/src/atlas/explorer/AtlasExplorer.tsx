@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useSearchParams } from "react-router-dom";
 import { usePlaceParam } from "../../details";
-import { isFlatMode, isMonthlyMode } from "../climate";
+import { isMonthlyMode } from "../climate";
 import type { Atlas, Deck } from "../data";
 import { MapView, type FillMode, type MapHandle, type RoutePath } from "../MapView";
 import type { Target } from "../target";
@@ -44,7 +44,6 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   const [tab, setTab] = useState<Tab>(() => (params.get("tab") === "route" ? "route" : params.get("tab") === "transport" ? "transport" : "place"));
   const [mode, setMode] = useState<FillMode>("land");
   const { month, setMonth, playing, setPlaying } = useMonthPlayer(isMonthlyMode(mode));
-  const [showKey, setShowKey] = useState(false);
   const [layersOpen, setLayersOpen] = useState(false);
   const [themeHi, setThemeHi] = useState<string | null>(null);
   const [route, setRoute] = useState<RoutePath | { err: string } | null>(null);
@@ -68,8 +67,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
     return () => window.removeEventListener("keydown", key);
   }, [setPlace]);
 
-  // the colour modes mean nothing without their key, so it shows whatever the toggle says
-  const cls = ["atlas", mobile && "mobile", panel.closed && "pclosed", mobile && panel.full && !panel.closed && "pfull", panel.dragging && "dragging", (showKey || isFlatMode(mode)) && "key"].filter(Boolean).join(" ");
+  const cls = ["atlas", mobile && "mobile", panel.closed && "pclosed", mobile && panel.full && !panel.closed && "pfull", panel.dragging && "dragging"].filter(Boolean).join(" ");
   const sheet = heights[panel.stop];
   const style = { "--sheet": panel.dragging ? draggedHeight(`${sheet}px`, panel.offset) : `${sheet}px`, "--pr": `${!mobile && !panel.closed ? 360 : 0}px`, "--pb": `${mobile ? Math.min(sheet, heights.half) : 0}px` } as CSSProperties;
   const layers = (
@@ -82,8 +80,6 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
         setThemeHi(null);
         setPlaying(false);
       }}
-      showKey={showKey}
-      onShowKey={setShowKey}
     />
   );
 

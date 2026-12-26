@@ -1,5 +1,5 @@
 /* The replay of a won game (/<game>/replay). Builds on game.css: tiles, links, avatars and .seg come from there. */
-.gg.rpl-page { overflow-y: auto; background: radial-gradient(1200px 600px at 75% -10%, #1f3a5e 0%, transparent 60%), var(--bg); }
+.gg.rpl-page { overflow-y: auto; background: radial-gradient(1200px 600px at 75% -10%, var(--glow) 0%, transparent 60%), var(--bg); }
 .gg .rpl { min-height: 100%; padding: 16px; display: grid; grid-template-rows: auto 1fr auto; gap: 14px; max-width: 1560px; margin: 0 auto; }
 /* a wide screen fits it all, with the routes and the move list scrolling inside their panels */
 @media (min-width: 1181px) {
@@ -27,7 +27,7 @@
 /* the table keeps its full height; the move list under it takes the squeeze, and scrolls */
 .gg .rpl-side > .rpl-panel:not(.rpl-log) { min-height: auto; }
 .gg .rpl-panel { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; min-height: 0; }
-.gg .rpl-h { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.gg .rpl-h { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink); }
 .gg .rpl-h-views { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .gg .rpl-views { display: inline-flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: 0; }
 .gg .rpl-views .seg button { white-space: nowrap; }
@@ -35,8 +35,8 @@
 
 /* routes */
 .gg .rpl-rows { display: flex; flex-direction: column; gap: 10px; }
-.gg .rpl-row { --pc: #fff; display: grid; grid-template-columns: 170px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 12px; border-radius: 14px; background: rgb(21, 36, 58); border: 1px solid transparent; }
-.gg .rpl-row.active { border-color: color-mix(in srgb, var(--pc) 70%, transparent); background: color-mix(in srgb, var(--pc) 8%, rgb(21, 36, 58)); }
+.gg .rpl-row { --pc: #fff; display: grid; grid-template-columns: 170px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 12px; border-radius: 14px; background: var(--surface); border: 1px solid transparent; }
+.gg .rpl-row.active { border-color: color-mix(in srgb, var(--pc) 70%, transparent); background: color-mix(in srgb, var(--pc) 8%, var(--surface)); }
 .gg .rpl-row.winner { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
 .gg .rpl-who { display: flex; gap: 10px; align-items: center; min-width: 0; }
 .gg .rpl-who > div { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
@@ -53,9 +53,9 @@
 .gg .rpl-hand { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .gg .rpl-hand > span { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
 /* stays in sight at the foot of the routes panel when tall boards scroll it */
-.gg .rpl-now { display: flex; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); position: sticky; bottom: 0; z-index: 2; box-shadow: 0 -10px 20px rgba(14, 26, 43, .6); }
+.gg .rpl-now { display: flex; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); position: sticky; bottom: 0; z-index: 2; box-shadow: 0 -10px 20px rgb(var(--bg-rgb) / .6); }
 .gg .rpl-now.won { border-color: var(--accent); }
-.gg .rpl-now-icon { font-size: 20px; color: var(--accent); }
+.gg .rpl-now-icon { font-size: 20px; color: var(--accent-ink); }
 .gg .rpl-now-text { font-size: 14.5px; font-weight: 600; }
 .gg .rpl-now small { color: var(--muted); font-size: 12px; }
 
@@ -81,11 +81,12 @@
 .gg .rpl-moves { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; min-height: 0; position: relative; }
 .gg .rpl-moves li button { width: 100%; display: grid; grid-template-columns: 22px 1fr auto; gap: 9px; align-items: start; text-align: left; background: none; border: 1px solid transparent; border-radius: 9px; color: var(--text); padding: 6px 8px; font-size: 13px; line-height: 1.35; }
 .gg .rpl-moves li button:hover { background: var(--surface-2); }
-.gg .rpl-moves li.past button { opacity: .62; }
+.gg .rpl-moves li.past button { color: var(--muted); }
+.gg .rpl-moves li.past button > :first-child { opacity: .62; }
 .gg .rpl-moves li.cur button { background: var(--surface-2); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 .gg .rpl-moves li button small { color: var(--muted); font-size: 11px; padding-top: 2px; }
 .gg .rpl-turn { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px 8px 3px; }
-.gg .rpl-sys { background: #8fa3bd; }
+.gg .rpl-sys { background: var(--muted); }
 
 /* playback */
 .gg .rpl-foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: center; padding: 14px 18px; }

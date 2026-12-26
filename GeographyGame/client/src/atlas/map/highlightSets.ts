@@ -9,8 +9,12 @@ type Place = Atlas["places"][string];
 
 export const isLink = (c: string) => c.startsWith("$");
 
-/** Whether a place carries the theme hovered in the key: a climate zone, a holiday this month, or a theme. */
+/** How the key names a deck's subregion when it is hovered: the same name can turn up in more than one deck. */
+export const subregionKey = (deckId: string, sub: string) => `${deckId}:${sub}`;
+
+/** Whether a place carries the theme hovered in the key: a climate zone, a holiday this month, a deck subregion, or a theme. */
 function themeLit(p: Place, themeHi: string, mode: FillMode, month: number) {
+  if (mode === "region") return p.decks.some((x) => subregionKey(x.d.id, x.sub) === themeHi);
   if (mode === "zone") return p.climate?.z === themeHi;
   if (mode === "holiday") return holidaysIn(p.holidays, month).some((h) => h.k === themeHi);
   return p.themes.includes(themeHi);

@@ -77,7 +77,7 @@
   flex: 1;
   border: 0;
   background: linear-gradient(135deg, #f5b13d, #f08c3a);
-  color: var(--bg);
+  color: var(--on-accent);
 }
 
 .games-strip-join:disabled {
@@ -89,7 +89,7 @@
   .games-strip { margin: 0 0 18px; }
   .games-strip button { flex: none; padding: 0 22px; min-height: 46px; font-size: 15px; }
   .games-strip-join { order: -1; }
-  .games-strip-see { background: none; border: 0; padding: 0 6px; color: var(--accent); font-size: 14px; }
+  .games-strip-see { background: none; border: 0; padding: 0 6px; color: var(--accent-ink); font-size: 14px; }
 }
 
 .quick-join {
@@ -104,7 +104,7 @@
   margin-bottom: 18px;
   text-align: left;
   background: linear-gradient(135deg, #f5b13d, #f08c3a);
-  color: var(--bg);
+  color: var(--on-accent);
   box-shadow: 0 10px 26px -10px rgba(245, 177, 61, 0.7);
   transition: transform 0.15s;
 }
@@ -225,7 +225,7 @@
   width: 18px;
   height: 6px;
   border-radius: 3px;
-  background: rgba(143, 163, 189, 0.22);
+  background: rgb(var(--muted-rgb) / 0.22);
 }
 
 .seat-meter i.on {
@@ -254,7 +254,7 @@
   border-radius: 10px;
   background: rgba(214, 90, 90, 0.15);
   border: 1px solid rgba(214, 90, 90, 0.5);
-  color: #f2b8b8;
+  color: var(--bad-ink);
   font-size: 13px;
 }
 
@@ -426,10 +426,10 @@
 
 .badge.tour {
   background: rgba(245, 177, 61, 0.16);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .badge.free {
-  background: rgba(143, 163, 189, 0.16);
+  background: rgb(var(--muted-rgb) / 0.16);
   color: var(--muted);
 }

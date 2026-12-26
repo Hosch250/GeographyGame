@@ -1,10 +1,10 @@
 /* The deck explorer (/deck/<tileSet>). Builds on game.css: tiles, glass, buttons and fields come from there. */
-.gg.dx-page { overflow-y: auto; background: radial-gradient(1200px 600px at 75% -10%, #1f3a5e 0%, transparent 60%), var(--bg); }
+.gg.dx-page { overflow-y: auto; background: radial-gradient(1200px 600px at 75% -10%, var(--glow) 0%, transparent 60%), var(--bg); }
 .gg .dx-head, .gg .dx-main { max-width: 1400px; margin: 0 auto; }
 .gg .dx-head { margin-top: 16px; padding: 14px 18px; display: grid; gap: 8px; }
 .gg .dx-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .gg .dx-head h1 { margin: 4px 0 0; font-size: 22px; }
-.gg .dx-count { margin: 0; color: var(--accent); font-weight: 700; font-size: 13px; }
+.gg .dx-count { margin: 0; color: var(--accent-ink); font-weight: 700; font-size: 13px; }
 .gg .dx-blurb { margin: 0; font-size: 15px; line-height: 1.45; max-width: 75ch; }
 .gg .dx-related { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .gg .dx-related .btn { margin-right: 6px; }
@@ -28,7 +28,7 @@
 .gg .dx-pick-head h2 { margin: 0; font-size: 18px; }
 .gg .dx-close { padding: 2px 9px; }
 .gg .dx-kind { margin: 0; color: var(--muted); font-size: 13px; }
-.gg .dx-side h3 { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.gg .dx-side h3 { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink); }
 .gg .dx-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .gg .dx-links .chip { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font-size: 13px; padding: 4px 10px; border-radius: 99px; }
 .gg .dx-links .chip:hover { border-color: var(--accent); }
@@ -42,6 +42,6 @@
   .gg .dx-grid { gap: 10px; }
   /* a tile picked from a link scrolls clear of the bar */
   .gg .dx-tile { scroll-margin-bottom: 46vh; }
-  .gg .dx-side { position: fixed; left: 8px; right: 8px; bottom: 8px; top: auto; max-height: 42vh; z-index: 5; background: rgba(14, 26, 43, .97); }
+  .gg .dx-side { position: fixed; left: 8px; right: 8px; bottom: 8px; top: auto; max-height: 42vh; z-index: 5; background: rgb(var(--bg-rgb) / .97); }
   .gg .dx-side:not(.open) { padding: 10px 14px; }
 }

@@ -82,7 +82,7 @@
 .gd-body h3 {
   margin: 18px 0 6px;
   font-size: 16px;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .gd-body p,
 .gd-body li {
@@ -98,7 +98,7 @@
   padding-left: 22px;
 }
 .gd-body a:not(.gd-play) {
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .gd-steps li {
   margin-bottom: 6px;
@@ -136,7 +136,7 @@
 }
 .gd-stop.transport {
   border-style: dashed;
-  color: #9fd0ff;
+  color: var(--link-ink);
 }
 .gd-link {
   width: 26px;

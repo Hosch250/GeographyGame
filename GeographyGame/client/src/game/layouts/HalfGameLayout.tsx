@@ -6,6 +6,7 @@ import { useWindowWidth } from "../hooks/useViewState";
 import { GameBackdrop } from "../map/GameMap";
 import { MapModeControl } from "../map/MapModeControl";
 import { GuideLink } from "../primitives/GuideLink";
+import ThemeToggle from "../../ui/ThemeToggle";
 import { GoalPanel } from "../goals/GoalPanel";
 import { HandTile } from "../pieces/HandTile";
 import { Piles } from "../pieces/Piles";
@@ -43,6 +44,7 @@ export function HalfGameLayout() {
           <RoutePosControl prefs={prefs} setPref={setPref} />
           <MapModeControl />
           <GuideLink />
+          <ThemeToggle className="game-theme" />
           <PlayerList style="stack" />
         </GlassPanel>
 

@@ -24,9 +24,37 @@ function zoomDetail(svg: SVGSVGElement, C: Camera) {
   }
   // Altitude: the detail tiles once zoomed in (atlas.css)
   svg.dataset.altz = C.k >= ALT_DETAIL_K ? "hi" : "lo";
+  placeLabels(svg, C.k);
+}
+
+/** A name's height on screen, and the spots it tries, as shares of its width and height: its own, then left, right, above, below. */
+const LABEL_H = 14;
+const LABEL_SPOTS = [[0, 0], [-0.5, 0], [0.5, 0], [0, -1], [0, 1]];
+
+/**
+ * Names shown once their place is wide enough on screen for them. Bigger places (by main landmass) go first and keep
+ * their spot; a smaller name that would overlap one moves to the first free spot beside its own, or waits for a closer zoom.
+ */
+function placeLabels(svg: SVGSVGElement, k: number) {
+  const fits: SVGTextElement[] = [];
   svg.querySelectorAll<SVGTextElement>(".labels text").forEach((el) => {
-    el.classList.toggle("show", +el.dataset.w! * C.k > +el.dataset.n! * 6.6 + 10);
+    if (+el.dataset.w! * k > +el.dataset.n! * 6.6 + 10) fits.push(el);
+    else el.classList.remove("show");
   });
+  fits.sort((a, b) => +b.dataset.p! - +a.dataset.p!);
+  // in screen pixels from the map's origin: a name's centre and half its width
+  const placed: { x: number; y: number; hw: number }[] = [];
+  for (const el of fits) {
+    const x0 = +el.dataset.x! * k, y0 = +el.dataset.y! * k;
+    const w = +el.dataset.n! * 6.6 + 6;
+    const spot = LABEL_SPOTS.map(([dx, dy]) => ({ x: x0 + dx * w, y: y0 + dy * LABEL_H, hw: w / 2 }))
+      .find((c) => placed.every((p) => Math.abs(c.x - p.x) >= c.hw + p.hw || Math.abs(c.y - p.y) >= LABEL_H));
+    el.classList.toggle("show", !!spot);
+    if (!spot) continue;
+    placed.push(spot);
+    el.setAttribute("x", String(spot.x / k));
+    el.setAttribute("y", String(spot.y / k));
+  }
 }
 
 /** The camera that fits `box` in the part of the view the insets leave free, taking the short way round the world. */

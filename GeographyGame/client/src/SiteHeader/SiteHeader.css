@@ -4,7 +4,7 @@
   justify-content: space-between;
   gap: 12px;
   padding: 18px 40px;
-  border-bottom: 1px solid rgba(143, 163, 189, 0.14);
+  border-bottom: 1px solid rgb(var(--muted-rgb) / 0.14);
 }
 
 .brand {
@@ -21,7 +21,7 @@
 
 .brand b {
   font-weight: 800;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .brand svg {
@@ -78,7 +78,7 @@
   height: 32px;
   border-radius: 50%;
   background: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
   display: grid;
   place-items: center;
   font-weight: 800;

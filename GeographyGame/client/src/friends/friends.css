@@ -45,7 +45,7 @@
   padding: 8px 12px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: rgba(21, 36, 58, 0.6);
+  background: rgb(var(--surface-rgb) / 0.6);
 }
 .fr-row .fr-who {
   flex: 1;
@@ -104,7 +104,7 @@
   color: var(--ok);
 }
 .fr-status.error {
-  color: #f2b8b8;
+  color: var(--bad-ink);
 }
 
 /* a friend's profile and the friend-link page */
@@ -145,7 +145,7 @@
 }
 .fr-back {
   align-self: flex-start;
-  color: var(--accent);
+  color: var(--accent-ink);
   font-weight: 700;
   font-size: 14px;
   padding: 4px 0;
@@ -204,5 +204,5 @@
   color: var(--muted);
 }
 .gg .fr-game-note a {
-  color: var(--accent);
+  color: var(--accent-ink);
 }

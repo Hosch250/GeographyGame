@@ -25,7 +25,7 @@ export const ZONES = {
   oceanic: { name: "Oceanic", color: "#6f97c7", why: "Mild and damp, no harsh season" },
   continental: { name: "Continental", color: "#8b7cc4", why: "Warm summers, winters below freezing" },
   subarctic: { name: "Subarctic", color: "#5b6aa8", why: "Short summers, long hard winters" },
-  polar: { name: "Polar", color: "#d8e6f2", why: "No month warmer than 10 °C" },
+  polar: { name: "Polar", color: "#f1f4f7", why: "No month warmer than 10 °C" },
 } as const;
 export type ZoneKey = keyof typeof ZONES;
 export const ZONE_KEYS = Object.keys(ZONES) as ZoneKey[];

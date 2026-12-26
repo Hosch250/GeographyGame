@@ -6,7 +6,7 @@ const IW = W - L - R;
 // Two panels on one month axis: temperature on top, rain below, each with its own scale.
 const PANEL = 64, LABEL = 15, GAP = 26, MONTH_ROW = 16;
 const T0 = LABEL, R0 = T0 + PANEL + GAP, H = R0 + PANEL + MONTH_ROW;
-const TEMP_INK = { fill: "var(--accent)" };
+const TEMP_INK = { fill: "var(--accent-ink)" };
 const RAIN_INK = { fill: "rgba(140, 190, 240, .95)" };
 
 /** Round temperature bounds out to a step that gives three to five gridlines. */

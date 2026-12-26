@@ -12,7 +12,7 @@
   display: grid;
   place-items: center;
   font-size: 30px;
-  background: radial-gradient(circle, color-mix(in srgb, var(--c) 16%, var(--paper)) 55%, transparent 56%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--c) 16%, var(--pp, var(--paper))) 55%, transparent 56%);
   border: 3px double var(--c);
   color: var(--c);
   transform: rotate(-6deg);
@@ -60,7 +60,7 @@
 }
 .ach-section .count {
   font-size: 13px;
-  color: var(--paper-ink);
+  color: var(--pp-muted, #6e6550);
 }
 .ach-section .count b {
   color: #b8860b;
@@ -77,7 +77,7 @@
   font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--paper-ink);
+  color: var(--pp-muted, #6e6550);
   display: flex;
   gap: 8px;
   align-items: center;
@@ -109,7 +109,7 @@
   cursor: pointer;
 }
 .ach:hover {
-  background: rgba(29, 36, 51, 0.06);
+  background: rgb(var(--pp-line, 29 36 51) / 0.06);
 }
 .ach b {
   font-size: 13.5px;
@@ -135,8 +135,8 @@
   position: absolute;
   right: -6px;
   bottom: -2px;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--pp-ink, var(--ink));
+  color: var(--pp, var(--paper));
   font-size: 11px;
   font-weight: 800;
   border-radius: 999px;
@@ -146,7 +146,7 @@
   width: 70%;
   height: 5px;
   border-radius: 3px;
-  background: rgba(29, 36, 51, 0.12);
+  background: rgb(var(--pp-line, 29 36 51) / 0.12);
   overflow: hidden;
 }
 .ach .prog i {
@@ -174,8 +174,8 @@
   border: 0;
   padding: 0;
   border-radius: 16px;
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--pp, var(--paper));
+  color: var(--pp-ink, var(--ink));
   width: min(440px, calc(100vw - 32px));
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
 }
@@ -207,7 +207,7 @@
   line-height: 1.45;
 }
 .ach-detail .how {
-  background: rgba(29, 36, 51, 0.06);
+  background: rgb(var(--pp-line, 29 36 51) / 0.06);
   border-radius: 10px;
   padding: 10px 12px;
   font-size: 14px;
@@ -225,7 +225,7 @@
 .ach-detail .chips span {
   font-size: 12px;
   background: #fff;
-  border: 1px solid rgba(29, 36, 51, 0.15);
+  border: 1px solid rgb(var(--pp-line, 29 36 51) / 0.15);
   border-radius: 999px;
   padding: 3px 9px;
 }
@@ -253,7 +253,7 @@
   gap: 6px;
 }
 .ach-detail .rung {
-  border: 1.5px dashed rgba(29, 36, 51, 0.25);
+  border: 1.5px dashed rgb(var(--pp-line, 29 36 51) / 0.25);
   border-radius: 10px;
   padding: 6px 10px;
   font-size: 13px;
@@ -268,7 +268,7 @@
 .ach-detail .rung.got {
   border-style: solid;
   border-color: var(--c);
-  color: var(--ink);
+  color: var(--pp-ink, var(--ink));
 }
 .ach-detail .rung.here {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 30%, transparent);
@@ -282,9 +282,9 @@
   margin-top: 16px;
 }
 .ach-detail .acts button {
-  border: 1px solid rgba(29, 36, 51, 0.2);
+  border: 1px solid rgb(var(--pp-line, 29 36 51) / 0.2);
   background: #fff;
-  color: var(--ink);
+  color: var(--pp-ink, var(--ink));
   border-radius: 10px;
   padding: 7px 14px;
   font-weight: 600;
@@ -308,7 +308,7 @@
   overflow-y: auto;
   padding: 22px 24px 20px;
   color: var(--text);
-  background: rgba(21, 36, 58, 0.94);
+  background: rgb(var(--surface-rgb) / 0.94);
   border: 1px solid var(--line);
   border-radius: 16px;
   backdrop-filter: blur(8px);
@@ -324,7 +324,7 @@
   height: 54px;
   border-radius: 50%;
   background: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
   display: grid;
   place-items: center;
   font-size: 28px;
@@ -350,7 +350,7 @@
   font-size: 13px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .earned-title span {
   color: var(--muted);
@@ -448,7 +448,7 @@
 .win-card .wbtn.gold {
   background: var(--accent);
   border-color: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
 }
 .win-card .wbtn.ghost {
   background: none;

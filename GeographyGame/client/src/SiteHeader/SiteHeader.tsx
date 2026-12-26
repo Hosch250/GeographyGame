@@ -1,6 +1,7 @@
 import { useCallback, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import AuthDialog, { type AuthMode } from "../account/AuthDialog";
+import ThemeToggle from "../ui/ThemeToggle";
 import { Toast } from "../ui/Toast";
 import { useUser } from "../user/userContext";
 import NameDialog from "./NameDialog";
@@ -9,7 +10,7 @@ import "./SiteHeader.css";
 function Brand() {
   return (
     <Link to="/" className="brand">
-      <svg viewBox="0 0 32 32" fill="none" stroke="var(--accent)" strokeWidth="2" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none" stroke="var(--accent-ink)" strokeWidth="2" aria-hidden="true">
         <circle cx="16" cy="16" r="13" />
         <ellipse cx="16" cy="16" rx="6" ry="13" />
         <path d="M3 16h26M5 9h22M5 23h22" />
@@ -94,6 +95,7 @@ export default function SiteHeader() {
     <header className="site-header">
       <Brand />
       <div className="header-end">
+        <ThemeToggle />
         <AuthButtons />
         <PlayerPill />
       </div>

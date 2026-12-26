@@ -1,8 +1,11 @@
+import { useState } from "react";
+import { Caret } from "../../ui/Caret";
 import { ALT_STOPS, placeHeight } from "../altitude";
 import { barPos, gradient, MONTH_RAIN_STOPS, MONTHS, TEMP_STOPS, ZONE_KEYS, ZONES } from "../climate";
 import { HOLIDAY_OFF, holidayCounts, holidayKeyOf } from "../holidays/catalog";
 import type { Atlas, Deck } from "../data";
 import type { FillMode } from "../MapView";
+import { subregionKey } from "../map/highlightSets";
 import { ThemeSwatch } from "../ThemeSwatch";
 import { THEME_KEYS, themeOf } from "../themes";
 
@@ -67,7 +70,7 @@ type Hi = { onThemeHi(key: string | null): void };
 function ZoneKey({ onThemeHi }: Hi) {
   return (
     <>
-      <h5>Climate zones · hover to find them</h5>
+      <h5>Climate zones<span className="h-hint"> · hover to find them</span></h5>
       <div className="items" onMouseLeave={() => onThemeHi(null)}>
         {ZONE_KEYS.map((k) => (
           <span key={k} className="it" title={ZONES[k].why} onMouseEnter={() => onThemeHi(k)}>
@@ -109,7 +112,7 @@ function HolidayKey({ places, onThemeHi, ...months }: Hi & MonthProps & { places
 function LandKey({ onThemeHi }: Hi) {
   return (
     <>
-      <h5>Landscapes · hover to find them</h5>
+      <h5>Landscapes<span className="h-hint"> · hover to find them</span></h5>
       <div className="items" onMouseLeave={() => onThemeHi(null)}>
         {THEME_KEYS.map((k) => (
           <span key={k} className="it" onMouseEnter={() => onThemeHi(k)}>
@@ -124,15 +127,15 @@ function LandKey({ onThemeHi }: Hi) {
   );
 }
 
-/** The tile colours: the deck's subregions, or every deck's. */
-function SubregionKey({ atlas, deck }: { atlas: Atlas; deck: Deck | null }) {
+/** The tile colours: the deck's subregions, or every deck's, each lit on the map while hovered. */
+function SubregionKey({ atlas, deck, onThemeHi }: Hi & { atlas: Atlas; deck: Deck | null }) {
   return (
     <>
-      <h5>Tile colours · deck subregions</h5>
-      <div className={`items${deck ? "" : " scroll"}`}>
+      <h5>Tile colours<span className="h-hint"> · hover to find them</span></h5>
+      <div className={`items${deck ? "" : " scroll"}`} onMouseLeave={() => onThemeHi(null)}>
         {(deck ? [deck] : atlas.decks).flatMap((d) =>
           Object.entries(d.subregions).map(([k, s]) => (
-            <span key={d.id + k} className="it">
+            <span key={d.id + k} className="it" onMouseEnter={() => onThemeHi(subregionKey(d.id, k))}>
               <span className="sw" style={{ background: s.color }} />
               {s.name}
               {!deck && <span className="a-meta"> · {d.name}</span>}
@@ -184,14 +187,18 @@ function ModeKey({ atlas, deck, mode, hoverCode, onThemeHi, ...months }: Props) 
     case "land":
       return <LandKey onThemeHi={onThemeHi} />;
     default:
-      return <SubregionKey atlas={atlas} deck={deck} />;
+      return <SubregionKey atlas={atlas} deck={deck} onThemeHi={onThemeHi} />;
   }
 }
 
-/** The key for the colour mode, and the line styles under it. */
+/** The key for the colour mode, and the line styles under it. It folds down to its heading, to clear the map. */
 export function Legend(props: Props) {
+  const [folded, setFolded] = useState(false);
   return (
-    <div className="glass legend">
+    <div className={`glass legend${folded ? " folded" : ""}`}>
+      <button type="button" className="fold" aria-expanded={!folded} aria-label={folded ? "Show the key" : "Hide the key"} title={folded ? "Show the key" : "Hide the key"} onClick={() => setFolded(!folded)}>
+        <Caret dir={folded ? "up" : "down"} />
+      </button>
       <ModeKey {...props} />
       <div className="keys">
         <span><i />neighbour</span>

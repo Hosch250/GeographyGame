@@ -6,6 +6,7 @@ import { GameBackdrop } from "../map/GameMap";
 import { MapModeControl } from "../map/MapModeControl";
 import { DeckChip } from "../primitives/DeckChip";
 import { GuideLink } from "../primitives/GuideLink";
+import ThemeToggle from "../../ui/ThemeToggle";
 import { PlayerList } from "../players/PlayerList";
 import { TurnStatus } from "../players/TurnStatus";
 import { Route } from "../route/Route";
@@ -32,6 +33,7 @@ export function MobileGameLayout() {
         <PlayerList style="avatars" />
         <MapModeControl />
         <GuideLink />
+        <ThemeToggle className="game-theme" />
         <TurnStatus short pill />
       </div>
       <div className="mob-deck">

@@ -1,4 +1,3 @@
-import { isFlatMode } from "../climate";
 import { FILL_MODES } from "../fillModes";
 import type { FillMode } from "../MapView";
 import { Caret } from "../../ui/Caret";
@@ -8,12 +7,10 @@ type Props = {
   onOpen(open: boolean): void;
   mode: FillMode;
   onMode(mode: FillMode): void;
-  showKey: boolean;
-  onShowKey(show: boolean): void;
 };
 
-/** The Layers menu: how places are filled, and whether to show the key. */
-export function LayersMenu({ open, onOpen, mode, onMode, showKey, onShowKey }: Props) {
+/** The Layers menu: how places are filled. */
+export function LayersMenu({ open, onOpen, mode, onMode }: Props) {
   return (
     <div className={`layers${open ? " open" : ""}`}>
       <button type="button" className="iconbtn" aria-haspopup="true" aria-expanded={open} onClick={() => onOpen(!open)}>
@@ -31,9 +28,6 @@ export function LayersMenu({ open, onOpen, mode, onMode, showKey, onShowKey }: P
                 </button>
               ))}
             </div>
-            <button type="button" className="tog" aria-pressed={showKey || isFlatMode(mode)} disabled={isFlatMode(mode)} onClick={() => onShowKey(!showKey)}>
-              Show key <i />
-            </button>
           </div>
         </>
       )}

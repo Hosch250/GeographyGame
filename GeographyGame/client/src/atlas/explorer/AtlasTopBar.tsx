@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { Atlas } from "../data";
+import ThemeToggle from "../../ui/ThemeToggle";
 
 const short = (n: string) => n.replace("North ", "N. ").replace("South ", "S. ");
 
@@ -69,6 +70,7 @@ export function AtlasTopBar({ atlas, deckId, onDeck, names, byName, onFind, laye
         </datalist>
         <span className="sep" />
         {layers}
+        <ThemeToggle className="atlas-theme" />
       </div>
     </div>
   );

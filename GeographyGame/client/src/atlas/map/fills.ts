@@ -60,7 +60,8 @@ export function patternDefs(atlas: Atlas, deckId: string | null, mode: FillMode,
     }
     seen.set(f.pat, patternMarkup(`${uid}p-${f.pat}`, f.themes, f.base, (t) => (f.ink === "white" ? "rgba(255,255,255,.38)" : themeOf(t).ink)));
   }
+  // the sea's colours come from atlas.css (--wave-*), so they follow the theme
   const wave = (id: string, bg: string, ink: string, w: number) =>
-    `<pattern id="${uid}${id}" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" fill="${bg}"/><path d="M1 5q2-2 4 0t4 0M9 13q2-2 4 0t4 0" stroke="${ink}" fill="none" stroke-width="${w}" stroke-linecap="round"/></pattern>`;
-  return [...seen.values()].join("") + wave("p-water", "rgba(95,160,230,.10)", "rgba(140,190,240,.38)", 1.1) + wave("p-water-on", "rgba(95,160,230,.28)", "rgba(190,225,255,.9)", 1.2);
+    `<pattern id="${uid}${id}" class="pat" patternUnits="userSpaceOnUse" width="16" height="16"><rect width="16" height="16" style="fill: var(${bg})"/><path d="M1 5q2-2 4 0t4 0M9 13q2-2 4 0t4 0" style="stroke: var(${ink})" fill="none" stroke-width="${w}" stroke-linecap="round"/></pattern>`;
+  return [...seen.values()].join("") + wave("p-water", "--wave-bg", "--wave-ink", 1.1) + wave("p-water-on", "--wave-on-bg", "--wave-on-ink", 1.2);
 }

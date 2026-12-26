@@ -58,7 +58,8 @@ export function ReplayRows({ replay, at, view, links, publicHands }: Props) {
                 </div>
               </div>
             </div>
-            <div className="rpl-route">
+            {/* scrolls sideways on a phone, so it takes focus for the arrow keys */}
+            <div className="rpl-route" tabIndex={0} role="group" aria-label={`${player.name}'s route`}>
               {shown ? (
                 <GameSessionContext.Provider value={{ ...idleSession, game: frameGame(replay, frame, seat) }}>
                   <MovedStopContext.Provider value={sees(view, seat) ? (placed.get(seat) ?? null) : null}>

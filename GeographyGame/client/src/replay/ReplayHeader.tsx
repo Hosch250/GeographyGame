@@ -4,6 +4,7 @@ import type { Replay } from "../api/replay";
 import { ActivityType, GameMode } from "../api/types";
 import { AddFriends } from "../friends/AddFriends";
 import { Brand } from "../game/primitives/Brand";
+import ThemeToggle from "../ui/ThemeToggle";
 import { titleOf, type Mark, type Move, type View } from "./model";
 
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
@@ -55,6 +56,7 @@ export function ReplayHeader({ replay, moves, marks, at, view, controls, row }: 
       <div className="rpl-spacer" />
       {controls}
       {controls && <div className="rpl-spacer" />}
+      <ThemeToggle />
       <button type="button" className="rpl-btn" onClick={copyLink}>
         {copied ? "Copied" : "Copy replay link"}
       </button>
