@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Geo.Games tri-fold</title>
+<style>
+  /* US Letter, landscape, printed both sides (flip on the short edge), folded in thirds.
+     Sheet 1 is the outside (inner flap | back cover | front cover); sheet 2 is the inside. */
+  @page { size: 11in 8.5in; margin: 0; }
+  :root {
+    --navy: #0e1a2b; --navy-2: #15243a; --ink: #1d2733; --muted: #5b6878; --paper: #fbf6ea; --cream: #f3ead4;
+    --gold: #f5b13d; --gold-deep: #c98a1c; --green: #2fae74; --sea: #5b8fd6; --line: #e2d7bc;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #8a8f98; }
+  body { font: 10.8pt/1.45 "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 11in; height: 8.5in; margin: .4in auto; display: grid; grid-template-columns: repeat(3, 1fr); background: var(--paper); box-shadow: 0 10px 30px rgba(0,0,0,.35); position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+  .sheet:last-child { page-break-after: auto; break-after: auto; }
+  /* fold lines on screen only */
+  .sheet::before, .sheet::after { content: ""; position: absolute; top: 0; bottom: 0; border-left: 1px dashed rgba(0,0,0,.18); }
+  .sheet::before { left: 33.333%; } .sheet::after { left: 66.666%; }
+  @media print { html, body { background: none; } .sheet { margin: 0; box-shadow: none; } .sheet::before, .sheet::after { display: none; } .screen-note { display: none; } }
+  .screen-note { max-width: 11in; margin: .3in auto 0; color: #fff; font-size: 10pt; }
+  .screen-note b { color: var(--gold); }
+
+  .panel { padding: .45in .38in; display: flex; flex-direction: column; gap: .17in; position: relative; min-width: 0; }
+  .panel.dark { background: var(--navy); color: #e8eef7; }
+  .panel.dark .muted { color: #9fb0c6; }
+  h1, h2, h3 { margin: 0; font-family: Georgia, "Times New Roman", serif; line-height: 1.1; }
+  h2 { font-size: 19pt; color: var(--navy); }
+  .dark h2 { color: #fff; }
+  h3 { font-size: 11.5pt; color: var(--navy); }
+  p { margin: 0; }
+  .kicker { font: 800 8pt/1 "Segoe UI", Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); }
+  .dark .kicker { color: var(--gold); }
+  .muted { color: var(--muted); }
+  .rule { height: 3px; width: .6in; background: var(--gold); border-radius: 2px; }
+
+  /* brand */
+  .brand { display: flex; align-items: center; gap: .09in; font: 700 15pt/1 "Segoe UI", Arial, sans-serif; color: #fff; }
+  .brand b { color: var(--gold); font-weight: 800; }
+  .globe { width: .34in; height: .34in; }
+
+  /* tiles, after the game's own */
+  .tiles { display: flex; align-items: center; }
+  .tile { width: .78in; aspect-ratio: 3 / 4; background: var(--paper); border-radius: .07in; box-shadow: 0 2px 0 rgba(0,0,0,.25), 0 5px 12px rgba(0,0,0,.28); display: flex; flex-direction: column; overflow: hidden; flex: none; color: var(--ink); }
+  .tile .band { height: .1in; background: var(--band, #888); }
+  .tile .pic { flex: 1.1; display: grid; place-items: center; font-size: 17pt; }
+  .tile .nm { flex: 1; display: grid; place-items: center; text-align: center; padding: 0 .04in .06in; font: 800 8pt/1.05 "Segoe UI", Arial, sans-serif; }
+  .tile.link { background: #e6eef9; } .tile.link .nm { font-style: italic; }
+  .tile.gold { outline: 2.5px solid var(--gold); outline-offset: 2px; }
+  .link-bar { width: .12in; height: 4px; background: var(--green); flex: none; }
+  .link-bar.open { background: repeating-linear-gradient(90deg, #a8b3c2 0 3px, transparent 3px 6px); }
+
+  /* front cover */
+  .cover { justify-content: space-between; background: radial-gradient(4in 3in at 80% 0%, #24456f 0%, transparent 70%), var(--navy); color: #fff; }
+  .cover h1 { font-size: 34pt; letter-spacing: -.01em; }
+  .cover h1 em { font-style: normal; color: var(--gold); }
+  .cover .lede { font-size: 11.5pt; color: #cdd8e6; }
+  .cover .fan { position: relative; height: 2.3in; margin: 0 -.06in; }
+  .cover .fan .tile { position: absolute; width: .92in; }
+  .cover .fan .tile .nm { font-size: 8.3pt; padding: 0 .05in .08in; }
+  .cover .fan .tile .pic { font-size: 23pt; }
+  .cover .chips { display: flex; flex-wrap: wrap; gap: .06in; }
+  .chip { font: 700 8pt/1 "Segoe UI", Arial, sans-serif; padding: .06in .1in; border-radius: 99px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); color: #e8eef7; }
+  .chip.gold { background: var(--gold); border-color: var(--gold); color: #1b1405; }
+
+  /* inside */
+  .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .16in; counter-reset: s; }
+  .steps li { display: grid; grid-template-columns: .32in 1fr; gap: .1in; align-items: start; }
+  .steps li::before { counter-increment: s; content: counter(s); width: .32in; height: .32in; border-radius: 50%; background: var(--navy); color: var(--gold); display: grid; place-items: center; font: 800 11pt/1 Georgia, serif; }
+  .steps b { color: var(--navy); }
+  .board { background: var(--navy); border-radius: .1in; padding: .14in .12in; display: flex; flex-direction: column; gap: .08in; }
+  .board .cap { font: 700 7.5pt/1.2 "Segoe UI", Arial, sans-serif; color: #9fb0c6; letter-spacing: .06em; text-transform: uppercase; }
+  .board .tiles .tile { width: .56in; }
+  .board .tiles .tile .pic { font-size: 12pt; } .board .tiles .tile .nm { font-size: 6.8pt; }
+  .callout { background: var(--cream); border-left: 3px solid var(--gold); padding: .09in .12in; border-radius: 0 .06in .06in 0; font-size: 9.5pt; }
+
+  .big { font: 800 44pt/0.95 Georgia, serif; color: var(--navy); }
+  .big small { display: block; font: 700 10pt/1.3 "Segoe UI", Arial, sans-serif; color: var(--muted); margin-top: .05in; }
+  .counts { display: grid; grid-template-columns: 1fr 1fr; gap: .07in .12in; }
+  .count { display: flex; align-items: baseline; gap: .06in; border-bottom: 1px solid var(--line); padding-bottom: .04in; }
+  .count b { font: 800 14pt/1 Georgia, serif; color: var(--navy); min-width: .38in; }
+  .count span { font-size: 9pt; }
+  .era { font: 800 8pt/1 "Segoe UI", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: .03in; }
+  .names { font-size: 9.6pt; color: var(--muted); }
+  .names b { color: var(--ink); font-weight: 700; }
+
+  /* the passport page and stamps as the game draws them (client/src/account/account.css): round for a border chain,
+     square for a trip, arched for a trail, ringed for a journey; dashed until earned; a star once won */
+  .passport { --paper-ink: #6e6550; border: 1px dashed rgba(29,36,51,.18); border-radius: 10px; padding: 10px 12px 12px; }
+  .passport-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 9px; font-size: 8pt; color: var(--paper-ink); }
+  .passport-head b { letter-spacing: .08em; text-transform: uppercase; }
+  .stamps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px 8px; margin: 0; padding: 0; list-style: none; }
+  .stamp { --c: #4670b8; --len: 5; container-type: inline-size; aspect-ratio: 1; border-radius: 50%; border: 2.5px solid var(--c); color: var(--c); display: grid; place-items: center; text-align: center; padding: 4px; position: relative; }
+  .stamp.sq { border-radius: 10px; --room: 118cqi; }
+  .stamp.trail { border-radius: 50% 50% 10px 10px; --room: 108cqi; }
+  .stamp.journey { border-radius: 6px; outline: 1.5px dashed color-mix(in srgb, var(--c) 60%, transparent); outline-offset: 2.5px; }
+  .stamp::before { content: ""; position: absolute; inset: 3px; border-radius: inherit; border: 1px solid var(--c); opacity: .6; }
+  .stamp > div { max-width: 100%; min-width: 0; }
+  .stamp b { display: block; font-size: min(10px, calc(var(--room, 96cqi) / var(--len))); overflow-wrap: anywhere; font-weight: 850; letter-spacing: .04em; text-transform: uppercase; line-height: 1.05; }
+  .stamp small { display: block; font-size: 10px; font-weight: 700; margin-top: 3px; letter-spacing: .06em; }
+  .stamp.off { color: var(--paper-ink); border-color: color-mix(in srgb, var(--c) 45%, transparent); border-style: dashed; }
+  .stamp.off::before { display: none; }
+  .stamp:nth-child(3n) { transform: rotate(-8deg); }
+  .stamp:nth-child(3n + 1) { transform: rotate(5deg); }
+  .stamp:nth-child(4n + 2) { transform: rotate(-3deg); }
+  .stamp .star { position: absolute; top: -4px; right: -2px; background: var(--c); color: var(--paper); width: 18px; height: 18px; border-radius: 50%; font-size: 10px; display: grid; place-items: center; font-weight: 800; }
+  .feature { display: grid; grid-template-columns: .3in 1fr; gap: .08in; }
+  .feature i { font-style: normal; font-size: 15pt; line-height: 1; }
+  .feature b { display: block; color: var(--navy); }
+  .dark .feature b { color: #fff; }
+
+  /* guidebook card */
+  .guide { background: #fff; border-radius: .1in; box-shadow: 0 4px 14px rgba(0,0,0,.14); overflow: hidden; }
+  .guide .gh { background: var(--navy-2); color: #fff; padding: .1in .12in; display: flex; gap: .1in; align-items: center; }
+  .guide .gh .em { width: .42in; height: .42in; border-radius: .07in; background: #22385a; display: grid; place-items: center; font-size: 16pt; }
+  .guide .gh small { display: block; font: 800 6.8pt/1 "Segoe UI", Arial, sans-serif; letter-spacing: .12em; color: #9fd8b9; text-transform: uppercase; margin-bottom: .03in; }
+  .guide .gh b { font: 700 12pt/1 Georgia, serif; }
+  .guide .gb { padding: .1in .12in; font: 9pt/1.4 Georgia, serif; color: #2a3340; }
+  .guide .gb .drop { float: left; font: 700 24pt/.8 Georgia, serif; color: var(--green); margin: .03in .05in 0 0; }
+  .guide .gl { padding: 0 .12in .1in; display: flex; flex-wrap: wrap; gap: .05in; }
+  .guide .gl span { font: 700 7.5pt/1 "Segoe UI", Arial, sans-serif; padding: .04in .07in; border-radius: 99px; background: #eef2f7; color: #33445a; }
+  .guide .gl span.on { background: #d9f3e6; color: #17794c; }
+  .guide .gf { display: flex; align-items: center; gap: .08in; padding: .07in .12in; background: #fff4dc; border-top: 1px solid #f0e2bd; font: 700 8.5pt/1.2 "Segoe UI", Arial, sans-serif; }
+  .guide .gf .n { background: var(--gold); color: #1b1405; border-radius: .05in; padding: .02in .07in; font: 900 11pt/1.1 "Segoe UI", Arial, sans-serif; }
+
+  /* back cover */
+  .cta { background: var(--gold); color: #1b1405; border-radius: .12in; padding: .16in; display: flex; flex-direction: column; gap: .08in; }
+  .cta h3 { color: #1b1405; font-size: 15pt; }
+  .url { font: 800 12pt/1.2 "Segoe UI", Arial, sans-serif; background: #fff; border-radius: .06in; padding: .07in .1in; text-align: center; border: 1.5px dashed #b07a18; }
+  .qr { width: 1.25in; height: 1.25in; border: 1.5px dashed #b07a18; border-radius: .08in; display: grid; place-items: center; text-align: center; font: 700 7.5pt/1.25 "Segoe UI", Arial, sans-serif; color: #8a5f12; background: #fff; align-self: center; }
+  .facts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .07in; }
+  .facts li { display: flex; gap: .08in; align-items: baseline; }
+  .facts li::before { content: ""; width: .07in; height: .07in; border-radius: 50%; background: var(--gold); flex: none; transform: translateY(-.01in); }
+  .foot { margin-top: auto; font-size: 7.5pt; color: #7f8da0; }
+  .fill { color: #b07a18; }
+</style>
+</head>
+<body>
+
+<p class="screen-note"><b>Print:</b> US Letter, landscape, both sides, flip on the short edge, no scaling ("Actual size"), background graphics on. Fold the right panel (the cover) over the middle, then the left flap in under it. Dashed fold lines show on screen only. Gold dashed boxes are yours to fill in.</p>
+
+<!-- ============ SHEET 1: OUTSIDE ============ -->
+<section class="sheet" aria-label="Outside">
+
+  <!-- inner flap: the first panel seen when the cover opens -->
+  <div class="panel">
+    <div class="kicker">Learn as you play</div>
+    <h2>Every tile is a place worth knowing.</h2>
+    <div class="rule"></div>
+    <p>Tap any tile to open its guidebook: what makes the place special, its neighbours in the deck, and for countries a look at people, trade, land, climate, history and culture, each fact with its source.</p>
+    <div class="guide" aria-hidden="true">
+      <div class="gh"><div class="em">🏛️</div><div><small>Half day</small><b>The Forum</b></div></div>
+      <div class="gb"><span class="drop">T</span>he civic heart: a long paved square ringed by temples and halls. In AD 79 parts of it were still being repaired after the earthquake of 62.</div>
+      <div class="gl"><span class="on">Basilica ✓</span><span>Temple of Apollo</span><span>Macellum</span></div>
+      <div class="gf"><span class="n">×2</span> 2 copies in the deck · links 1 of your stops</div>
+    </div>
+    <p class="muted">The guidebook tells you facts and rules, never which move to make. The thinking is yours.</p>
+    <div class="feature"><i>🎬</i><div><b>Watch it back</b>Every finished game has a replay: step through each move, or see the game as any player saw it.</div></div>
+  </div>
+
+  <!-- back cover -->
+  <div class="panel">
+    <div class="kicker">Start a game</div>
+    <h2>Pull up a chair.</h2>
+    <ul class="facts">
+      <li>2 to 4 players, at the same table or across the world</li>
+      <li>Play friends, or computer opponents when nobody's free</li>
+      <li>Phone, tablet or computer, right in the browser</li>
+      <li>No sign-up needed to start: play as a guest, and make an account later to keep your passport</li>
+      <li>A game takes about <span class="fill">[__] minutes</span></li>
+    </ul>
+    <div class="cta">
+      <h3>Play at</h3>
+      <div class="url fill">[ your web address ]</div>
+      <div class="qr">QR code<br>to the game<br>[ paste here ]</div>
+    </div>
+    <div class="foot">Map outlines and names follow the US view of disputed territories. Place facts are drawn from public sources, cited in each guidebook.</div>
+  </div>
+
+  <!-- front cover -->
+  <div class="panel cover">
+    <div class="brand"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="#f5b13d" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19M4 7h16M4 17h16"/></svg><span>Geo.<b>Games</b></span></div>
+    <div>
+      <h1>Race across<br>the <em>map.</em></h1>
+      <p class="lede" style="margin-top:.14in">A tile game of borders, trips and journeys. Build a route where every stop links to the next, and finish it before anyone else.</p>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <div class="tile" style="--band:#3b7dd8; left:0in; top:.62in; transform:rotate(-8deg)"><div class="band"></div><div class="pic">🗼</div><div class="nm">France</div></div>
+      <div class="tile link" style="--band:#5b8fd6; left:.98in; top:.3in; transform:rotate(-1deg)"><div class="band"></div><div class="pic">⛴️</div><div class="nm">English Channel</div></div>
+      <div class="tile gold" style="--band:#2fae74; left:1.96in; top:.55in; transform:rotate(7deg)"><div class="band"></div><div class="pic">🏰</div><div class="nm">United Kingdom</div></div>
+    </div>
+    <div class="chips">
+      <span class="chip gold">365 decks</span><span class="chip">Today &amp; history</span><span class="chip">2–4 players</span><span class="chip">Phone or computer</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHEET 2: INSIDE ============ -->
+<section class="sheet" aria-label="Inside">
+
+  <!-- how it plays -->
+  <div class="panel">
+    <div class="kicker">How it plays</div>
+    <h2>Draw. Swap. Link.</h2>
+    <div class="rule"></div>
+    <ol class="steps">
+      <li><div><b>Fill your route.</b> Everyone starts by dealing their tiles into empty stops: they don't have to link yet.</div></li>
+      <li><div><b>Draw a tile</b> from the deck, or take the top of one of three open discard piles.</div></li>
+      <li><div><b>Swap it in</b> and discard what was there, or throw the new tile away. Then play passes on.</div></li>
+      <li><div><b>Link every stop.</b> The first route where each place borders or links to the next wins.</div></li>
+    </ol>
+    <div class="board" aria-hidden="true">
+      <div class="cap">Your route, almost there</div>
+      <div class="tiles">
+        <div class="tile" style="--band:#3b7dd8"><div class="band"></div><div class="pic">🍷</div><div class="nm">Portugal</div></div>
+        <div class="link-bar"></div>
+        <div class="tile" style="--band:#3b7dd8"><div class="band"></div><div class="pic">💃</div><div class="nm">Spain</div></div>
+        <div class="link-bar"></div>
+        <div class="tile" style="--band:#3b7dd8"><div class="band"></div><div class="pic">🗼</div><div class="nm">France</div></div>
+        <div class="link-bar open"></div>
+        <div class="tile" style="--band:#2fae74"><div class="band"></div><div class="pic">🧊</div><div class="nm">Iceland</div></div>
+      </div>
+      <div class="cap" style="text-transform:none; letter-spacing:0">Iceland doesn't border France. Find a ferry, or a better neighbour.</div>
+    </div>
+    <div class="callout">The discards are open to everyone. Watch what your rivals throw away, and what they snap up.</div>
+  </div>
+
+  <!-- the decks -->
+  <div class="panel">
+    <div class="kicker">The decks</div>
+    <div class="big">365<small>decks: one for every day of the year</small></div>
+    <div>
+      <div class="era">Today</div>
+      <div class="counts">
+        <div class="count"><b>6</b><span>continents</span></div>
+        <div class="count"><b>88</b><span>countries</span></div>
+        <div class="count"><b>133</b><span>cities</span></div>
+        <div class="count"><b>30</b><span>trails &amp; journeys</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="era">History</div>
+      <div class="counts">
+        <div class="count"><b>19</b><span>empires</span></div>
+        <div class="count"><b>58</b><span>past cities</span></div>
+        <div class="count"><b>31</b><span>old roads &amp; marches</span></div>
+      </div>
+    </div>
+    <p class="names"><b>Plan a trip</b> of full and half days in Tokyo, Marrakech or Rio. <b>Walk a trail</b> stage by stage up Kilimanjaro or along the Inca Trail. <b>Take a journey</b> on the Trans-Siberian or Route 66, with a gateway before every travel day, and weather that can close a day for everyone.</p>
+    <p class="names"><b>Step back in time</b> to Pompeii in AD 79, Angkor in 1296, Edo in 1850, the Roman Empire at its height, or Hannibal's march over the Alps.</p>
+  </div>
+
+  <!-- grand tour -->
+  <div class="panel">
+    <div class="kicker">The Grand Tour</div>
+    <h2>Fill your passport.</h2>
+    <div class="rule"></div>
+    <p>The six continents are open to everyone. Win on a deck to earn visas for the decks inside it: win Europe, and Spain, Iceland, Berlin and Rome open up. Every game you finish stamps your passport.</p>
+    <div class="passport" aria-hidden="true">
+      <div class="passport-head"><b>Passport</b><span>7 decks stamped</span></div>
+      <ul class="stamps">
+        <li class="stamp" style="--c:#4670b8;--len:6"><div><b>Europe</b><small>×6</small></div><span class="star">★</span></li>
+        <li class="stamp sq" style="--c:#4670b8;--len:7"><div><b>Iceland</b><small>×2</small></div><span class="star">★</span></li>
+        <li class="stamp sq" style="--c:#4670b8;--len:5"><div><b>Rome</b><small>×3</small></div></li>
+        <li class="stamp sq" style="--c:#4670b8;--len:7"><div><b>Pompeii</b><small>×1</small></div><span class="star">★</span></li>
+        <li class="stamp sq journey" style="--c:#a25b29;--len:7"><div><b>Route 66</b><small>×2</small></div><span class="star">★</span></li>
+        <li class="stamp sq trail" style="--c:#a25b29;--len:11"><div><b>Appalachian Trail</b><small>×1</small></div></li>
+        <li class="stamp" style="--c:#b64c4c;--len:5"><div><b>Asia</b><small>×4</small></div><span class="star">★</span></li>
+        <li class="stamp sq off" style="--c:#257d5a;--len:6"><div><b>Machu Picchu</b><small>—</small></div></li>
+      </ul>
+    </div>
+    <div class="feature"><i>🏅</i><div><b>Achievements</b>Earn them for the trips you finish, the decks you open and the routes you pull off.</div></div>
+    <div class="feature"><i>🎯</i><div><b>Secret goals</b>Turn on goal cards: keep one of three goals hidden from the table, and meet it as you link your route.</div></div>
+    <div class="feature"><i>🗺️</i><div><b>Free play</b>Any deck, any time, with nothing to unlock.</div></div>
+  </div>
+</section>
+
+</body>
+</html>
