@@ -53,6 +53,13 @@ const Compass = () => (
 );
 
 /** Longer names get smaller type so they fit in two or three lines. */
+/**
+ * A name with soft hyphens inside its long words, so a word too wide for a small tile breaks with a hyphen
+ * ("Turkmen-istan") even where the browser has no hyphenation dictionary (Chrome on Windows). They stay invisible
+ * unless a word breaks there, and never leave fewer than four letters on either side.
+ */
+const breakable = (name: string) => name.replace(/\p{L}{9,}/gu, (w) => w.slice(0, 4) + [...w.slice(4, -4)].map((c) => c + "\u00AD").join("") + w.slice(-4));
+
 const nameSize = (name: string) => (name.length > 20 ? 0.72 : name.length > 14 ? 0.84 : name.length > 9 ? 0.98 : 1.12);
 
 /** Face-up tiles at least this wide get an ⓘ details button; smaller ones open their details with a long press. */
@@ -177,7 +184,7 @@ function TileFace({ tile, info, place, linksCount, counts }: FaceProps) {
       <div className="t-map">
         <Locator tile={tile} />
       </div>
-      <div className="t-name">{info.name}</div>
+      <div className="t-name">{breakable(info.name)}</div>
       <div className="t-foot">{linksCount ? `Links ${info.borders} place${plural}` : `${info.borders} border${plural}`}</div>
       {counts && <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" />}
     </>

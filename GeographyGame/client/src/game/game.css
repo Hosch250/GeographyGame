@@ -156,7 +156,8 @@
 .gg .link.v.compact { height: 14px; }
 
 /* ---------- route ---------- */
-.gg .route-row { display: flex; align-items: center; justify-content: center; flex: none; }
+/* safe: a row too wide for its scroller starts at the left, so its first stops can be scrolled to */
+.gg .route-row { display: flex; align-items: center; justify-content: safe center; flex: none; }
 .gg .strip { display: flex; align-items: center; overflow-x: auto; padding: 4px 2px; scrollbar-width: none; min-width: 0; }
 .gg .vstrip .strip { flex-direction: column; padding: 0; overflow: visible; }
 .gg .vstrip .pill { width: 52px; padding: 5px 0 4px; }
