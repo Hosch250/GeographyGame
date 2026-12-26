@@ -48,7 +48,7 @@ npx playwright test e2e/replay.spec.ts --project desktop
 - Playwright runs **Firefox only** (no Chromium installed). Its projects are `desktop` (1440×900) and `phone` (390×844, tests tagged `@phone`). The tests run against a fake API (`e2e/fakeApi.ts`, with the `fake` and `playAs` fixtures in `e2e/fixtures.ts`).
 - The dev server uses port 5310 with `--strictPort`, so **never run two Playwright runs at once**.
 - For screenshots, write a throwaway `e2e/zz-*.spec.ts`, then delete it before any full run (a leftover one has made the suite fail).
-- Known flaky tests that pass alone: `header-auth.spec.ts` "a returning guest keeps their player id", and sometimes `account.spec.ts:42`.
+- Known flaky test that passes alone: sometimes `account.spec.ts:42` (40 repeats passed on 2026-12-26).
 
 From the repo root: `dotnet test` (the runner is Microsoft.Testing.Platform, set in `global.json`).
 

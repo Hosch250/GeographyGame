@@ -23,7 +23,8 @@ test.describe("site header", () => {
     // the session cookie names the player: no new guest is made
     expect(fake.callsTo("GET", "api/me").map((c) => c.userId)).toContain(rowan.userId);
     expect(fake.users.size).toBe(1);
-    expect(fake.callsTo("GET", "api/games/joinable")[0].userId).toBe(rowan.userId);
+    // the lobby asks for joinable games after the header has its name: wait for that call
+    await expect.poll(() => fake.callsTo("GET", "api/games/joinable")[0]?.userId).toBe(rowan.userId);
   });
 
   test("edits the player's name", async ({ page, fake, playAs, cookieUser }) => {
