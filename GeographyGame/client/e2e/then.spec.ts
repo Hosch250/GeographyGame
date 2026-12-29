@@ -91,6 +91,8 @@ const hand = (extra: Partial<PlayerHand>): PlayerHand => ({ tileSet: Array(10).f
 test("an empire game carries its year, and its guidebook tells each province's history", async ({ page, fake, playAs }) => {
   // the game screen loads the whole atlas, which takes a while when the suite runs in parallel
   test.slow();
+  // the tile in hand floats without end, and a click waits for its target to hold still
+  await page.emulateMedia({ reducedMotion: "reduce" });
   const rowan = fake.guest("Rowan");
   const ash = fake.guest("Ash");
   const italia = tile("ITL", "Italia", ["$INT", "ALM", "ACO", "APN", "RAE", "NRC", "PSU", "DAL", "SIC", "$ADR"]);
