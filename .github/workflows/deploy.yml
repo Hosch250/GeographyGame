@@ -1,5 +1,6 @@
 # Test, build the image, and deploy it. A push to main deploys to development; production is deployed by hand
 # (Actions → Deploy → Run workflow → production). One-time setup per environment: infra/README.md
+# A change to GeographyGame.CoreTests waits for a person to approve it before anything deploys.
 name: Deploy
 
 on:
@@ -43,8 +44,72 @@ jobs:
       - name: .NET tests
         run: dotnet test --solution GeographyGame.slnx
 
+  ui-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: GeographyGame/client
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: GeographyGame/client/package-lock.json
+      - run: npm ci
+      - name: Install Firefox
+        run: npx playwright install --with-deps firefox
+      - name: Playwright tests
+        run: npm run test:ui
+      - name: Keep the traces of failed tests
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-traces
+          path: GeographyGame/client/test-results/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  # Whether GeographyGame.CoreTests differs from the version last approved; the diff is in the run's summary
+  core-tests-check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: read
+      actions: read
+    outputs:
+      changed: ${{ steps.check.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Compare the core tests with the approved version
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/core-tests-check.sh
+
+  # Waits for the core-tests environment's required reviewer. Its success is the record of the approval.
+  core-tests-approval:
+    needs: [test, ui-tests, core-tests-check]
+    if: needs.core-tests-check.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment: core-tests
+    permissions: {}
+    steps:
+      - run: echo "The core tests at $GITHUB_SHA are approved."
+
   image:
-    needs: test
+    needs: [test, ui-tests, core-tests-check, core-tests-approval]
+    # the approval is skipped when the core tests are unchanged, and GitHub would skip this job along with it
+    if: >-
+      !cancelled() &&
+      needs.test.result == 'success' &&
+      needs.ui-tests.result == 'success' &&
+      needs.core-tests-check.result == 'success' &&
+      (needs.core-tests-approval.result == 'success' ||
+      (needs.core-tests-approval.result == 'skipped' && needs.core-tests-check.outputs.changed == 'false'))
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -73,6 +138,8 @@ jobs:
 
   deploy:
     needs: image
+    # said outright, as a skipped approval further up would otherwise skip this too
+    if: ${{ !cancelled() && needs.image.result == 'success' }}
     uses: ./.github/workflows/deploy-environment.yml
     with:
       environment: ${{ github.event.inputs.environment || 'development' }}

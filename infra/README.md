@@ -90,6 +90,10 @@ If Windows refuses to run the scripts, start them with `powershell -ExecutionPol
 
    For `production`, also turn on *Required reviewers* (yourself), so a production deploy waits for a click.
 
+   Once for the repository, also create an environment named `core-tests` with *Required reviewers* (yourself) and
+   nothing else. Leave *Prevent self-review* off, or you can't approve your own pushes. Deploys fail without it
+   whenever the core tests change.
+
 5. **Database users.** The app's identity and the deploy identity need users in the database, and only an admin
    connected to the database can create them (the Azure CLI can't). Once step 3 has run: in the Azure portal,
    open the database, choose *Query editor*, sign in with your account (allow your IP address if it asks), and
@@ -137,6 +141,17 @@ Commands use dev; swap in `prod` for production.
 - **Backups:** Azure SQL keeps 7 days of point-in-time restore, included in the free offer.
 - **Database allowance:** if a month's free vCore-seconds run out, the database pauses until the 1st. The portal's
   database overview shows how much is left.
+
+## Changing the core tests
+
+`GeographyGame.CoreTests` holds the rules players are told. When anything in it changes, the Deploy run stops after the
+tests pass and waits for you, even though they passed.
+
+1. Open the run under *Actions*. Its summary shows what changed since the version you last approved.
+2. Choose *Review deployments*, tick `core-tests`, then *Approve and deploy*, or *Reject* to fail the run.
+
+Until you approve, later pushes wait too, even ones that don't touch the core tests. After a rejection, the next run asks
+again unless the folder is back to the approved version.
 
 ## Building the image locally
 

@@ -10,6 +10,7 @@ A multiplayer tile-swapping geography game. Players draw and swap tiles until ev
 | `GeographyGame.Games/` | The game engine, with no web code: `Game*.cs` (partials by concern), `EventApplier`, `GameReplay`, `Bots/`, `Goals/`, `Achievements/`, `GrandTour*.cs`, `HistoryTree.cs` |
 | `GeographyGame.Games/Decks/` | One generated C# class per deck. **Don't hand-edit**: they come from `tools/decks` |
 | `GeographyGame.Games.Tests/`, `GeographyGame.Tests/` | Engine tests, and API tests (`ApiFactory`, EF in-memory) |
+| `GeographyGame.CoreTests/` | The rules players are told, tested through the public API. **Don't edit** (see Checks) |
 | `GeographyGame/client/` | React 19 + TypeScript + Vite (rolldown-vite) client |
 | `tools/decks/` | One `.mjs` module per deck. `balance.mjs` tunes the copy counts and writes the C#; `routes/` holds trails and journeys, `empires/` holds empires. Read its README first |
 | `tools/country-facts/`, `tools/city-maps/`, `tools/atlas-map/`, `tools/empire-maps/` | Offline generators for the committed files in `client/public/` |
@@ -51,6 +52,14 @@ npx playwright test e2e/replay.spec.ts --project desktop
 - Known flaky test that passes alone: sometimes `account.spec.ts:42` (40 repeats passed on 2026-12-26).
 
 From the repo root: `dotnet test` (the runner is Microsoft.Testing.Platform, set in `global.json`).
+
+CI (`.github/workflows/deploy.yml`) runs the client lint and build, `dotnet test` and the whole Playwright suite before it deploys.
+
+**`GeographyGame.CoreTests` is not to be edited unless the user asks for a change to it.** Any change there, even a passing one, stops the deploy until a person approves it on GitHub.
+
+- If a core test fails, fix the code. If the rule itself is meant to change, stop and ask.
+- Tests for new features go in the other test projects.
+- Never approve the change on GitHub, or edit the workflow or `.github/scripts/core-tests-check.sh` to get past it.
 
 Deck changes: run `node balance.mjs <deck>` in `tools/decks` (about 4 minutes a deck). It checks the same rules as `DestinationDeckTests.cs`.
 
