@@ -17,7 +17,8 @@
   <ItemGroup>
     <ProjectReference Include="..\GeographyGame.Database\GeographyGame.Database.csproj" />
     <ProjectReference Include="..\GeographyGame.Games\GeographyGame.Games.csproj" />
-    <!-- the browser app: its files are served as this app's static assets, and none of its code is called here -->
-    <ProjectReference Include="..\GeographyGame.Client\GeographyGame.Client.csproj" />
+    <!-- the browser app: its files are served as this app's static assets, and none of its code is called here.
+         The migration bundle sets WithoutClient: it's built for Linux, and the client only builds for the browser -->
+    <ProjectReference Include="..\GeographyGame.Client\GeographyGame.Client.csproj" Condition="'$(WithoutClient)' != 'true'" />
   </ItemGroup>
 </Project>

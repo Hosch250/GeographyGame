@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  DOTNET_VERSION: 10.0.x
+  DOTNET_VERSION: 11.0.x
   NODE_VERSION: 22
 
 jobs:
@@ -30,44 +30,39 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: ${{ env.DOTNET_VERSION }}
-      - uses: actions/setup-node@v4
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: npm
-          cache-dependency-path: GeographyGame/client/package-lock.json
-      - name: Client lint and build
-        working-directory: GeographyGame/client
-        run: |
-          npm ci
-          npm run lint
-          npm run build
       - name: .NET tests
         run: dotnet test --solution GeographyGame.slnx
 
   ui-tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     defaults:
       run:
-        working-directory: GeographyGame/client
+        working-directory: e2e
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-          cache-dependency-path: GeographyGame/client/package-lock.json
+          cache-dependency-path: e2e/package-lock.json
       - run: npm ci
       - name: Install Firefox
         run: npx playwright install --with-deps firefox
+      # Playwright starts the client itself, and only waits two minutes for it: build it first
+      - name: Build the client
+        run: dotnet build ../GeographyGame.Client -c Release
       - name: Playwright tests
-        run: npm run test:ui
+        run: npm test
       - name: Keep the traces of failed tests
         if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: playwright-traces
-          path: GeographyGame/client/test-results/
+          path: e2e/test-results/
           retention-days: 7
           if-no-files-found: ignore
 
