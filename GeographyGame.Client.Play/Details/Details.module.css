@@ -2,8 +2,8 @@
 
 /* ---------- containers in the game ---------- */
 .pd-panel { position: fixed; z-index: 20; top: 16px; right: 16px; bottom: 16px; width: min(400px, calc(100vw - 32px)); display: flex; animation: pd-in .2s ease-out; }
-/* on a half-width screen it's on the left, clear of the piles and the route's later days */
-.pd-panel.half { left: 16px; right: auto; width: min(380px, calc(100vw - 32px)); }
+/* on a half-width screen it leaves the top bar's first row clear */
+.pd-panel.half { top: 76px; width: min(380px, calc(100vw - 32px)); }
 .pd-panel .pd-sheet { flex: 1; }
 @keyframes pd-in { from { transform: translateX(24px); opacity: 0; } }
 

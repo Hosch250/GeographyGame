@@ -7,6 +7,9 @@
   justify-content: space-between;
   margin-bottom: 14px;
 }
+.ach-section .ach-head h2 {
+  margin-bottom: 4px;
+}
 .ach-section .count {
   font-size: 13px;
   color: var(--pp-muted, #6e6550);
