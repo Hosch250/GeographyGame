@@ -8,7 +8,7 @@ Node SourceRef(int? index, IReadOnlyList<FactSource> sources) {
     return null;
   }
   return (
-    <sup className="pd-ref">
+    <sup className={DetailsStyles.PdRef}>
       <a href={source.Url} target="_blank" rel="noopener noreferrer" title={source.Label}>
         [{index.Value + 1}]
       </a>

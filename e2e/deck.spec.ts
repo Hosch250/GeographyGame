@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 import type { FakeApi } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const PERU = 6;
 
@@ -35,7 +35,7 @@ function peruDeck(fake: FakeApi) {
 }
 
 const group = (page: Page, name: string) => page.getByRole("region", { name });
-const side = (page: Page) => page.locator(".dx-side");
+const side = (page: Page) => page.locator(css(".dx-side"));
 
 test("a deck's panel opens every tile in the deck", async ({ page, fake, playAs }) => {
   peruDeck(fake);
@@ -43,8 +43,8 @@ test("a deck's panel opens every tile in the deck", async ({ page, fake, playAs 
   await page.goto("/");
 
   await page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Free play/ }).click();
-  await page.locator("section.tour .stage").getByRole("button", { name: /^South America\b/ }).click();
-  await page.locator("section.tour .stage").getByRole("button", { name: /^Peru\b/ }).click();
+  await page.locator(css("section.tour .stage")).getByRole("button", { name: /^South America\b/ }).click();
+  await page.locator(css("section.tour .stage")).getByRole("button", { name: /^Peru\b/ }).click();
   await page.getByRole("complementary", { name: "Deck details" }).getByRole("link", { name: "Explore every tile →" }).click();
 
   await expect(page).toHaveURL(`/deck/${PERU}`);
@@ -62,8 +62,8 @@ test("the explorer's back button still returns to the last page after a reload",
   await page.getByRole("banner").getByRole("link").first().click();
   await expect(page).toHaveURL("/");
   await page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Free play/ }).click();
-  await page.locator("section.tour .stage").getByRole("button", { name: /^South America\b/ }).click();
-  await page.locator("section.tour .stage").getByRole("button", { name: /^Peru\b/ }).click();
+  await page.locator(css("section.tour .stage")).getByRole("button", { name: /^South America\b/ }).click();
+  await page.locator(css("section.tour .stage")).getByRole("button", { name: /^Peru\b/ }).click();
   await page.getByRole("complementary", { name: "Deck details" }).getByRole("link", { name: "Explore every tile →" }).click();
   await expect(page).toHaveURL(`/deck/${PERU}`);
   await page.reload();
@@ -91,16 +91,16 @@ test("the explorer groups the tiles, counts their copies and shows what each lin
   await expect(group(page, "Full day")).toContainText("Lake Titicaca");
   await expect(group(page, "Half day")).toContainText("Cusco");
   await expect(group(page, "Morning only")).toContainText("Lima");
-  await expect(page.locator("#dx-CUS .dx-copies")).toHaveText("×3");
-  await expect(page.locator("#dx-TIT .dx-copies")).toHaveCount(0);
+  await expect(page.locator(css("#dx-CUS .dx-copies"))).toHaveText("×3");
+  await expect(page.locator(css("#dx-TIT .dx-copies"))).toHaveCount(0);
   await expect(side(page)).toHaveText("Pick a tile to see what it links to.");
 
-  await page.locator("#dx-CUS .tile").click();
+  await page.locator(css("#dx-CUS .tile")).click();
   await expect(side(page).getByRole("heading", { name: "Cusco" })).toBeVisible();
   await expect(side(page)).toContainText("Half day · 3 copies");
   await expect(side(page)).toContainText("Links to 3 places");
-  await expect(page.locator("#dx-MAC .tile")).toHaveClass(/borders/);
-  await expect(page.locator("#dx-TIT .tile")).toHaveClass(/misfit/);
+  await expect(page.locator(css("#dx-MAC .tile"))).toHaveClass(/borders/);
+  await expect(page.locator(css("#dx-TIT .tile"))).toHaveClass(/misfit/);
 
   // a link picks the place it names
   await side(page).getByRole("button", { name: "PeruRail" }).click();
@@ -108,7 +108,7 @@ test("the explorer groups the tiles, counts their copies and shows what each lin
   await expect(side(page)).toContainText("Links to 4 places");
 
   await side(page).getByRole("button", { name: "Clear the pick" }).click();
-  await expect(page.locator("#dx-TIT .tile")).not.toHaveClass(/misfit/);
+  await expect(page.locator(css("#dx-TIT .tile"))).not.toHaveClass(/misfit/);
 });
 
 test("the explorer finds a place by name", async ({ page, fake }) => {
@@ -116,7 +116,7 @@ test("the explorer finds a place by name", async ({ page, fake }) => {
   await page.goto(`/deck/${PERU}`);
 
   await page.getByRole("searchbox", { name: "Find a place" }).fill("lake");
-  await expect(page.locator(".dx-tile")).toHaveCount(1);
+  await expect(page.locator(css(".dx-tile"))).toHaveCount(1);
   await expect(group(page, "Full day")).toContainText("Lake Titicaca");
 
   await page.getByRole("searchbox", { name: "Find a place" }).fill("nowhere");
@@ -133,7 +133,7 @@ test("a phone shows the picked tile in a bar along the bottom @phone", async ({ 
   peruDeck(fake);
   await page.goto(`/deck/${PERU}`);
 
-  await page.locator("#dx-LIM .tile").click();
+  await page.locator(css("#dx-LIM .tile")).click();
 
   await expect(side(page)).toContainText("Morning only · 3 copies");
   const box = (await side(page).boundingBox())!;

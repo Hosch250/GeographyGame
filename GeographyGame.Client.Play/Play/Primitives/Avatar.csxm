@@ -4,17 +4,17 @@ public enum AvatarSize { Small, Medium, Large }
 Node Avatar(string name, int index, AvatarSize size = AvatarSize.Medium, bool? turn, string? title, Node? badge) {
   return (
     <span
-      className={$"av {AvatarParts.SizeClass(size)} {(turn == true ? "turn" : "")}"}
+      className={$"{GameStyles.Av} {AvatarParts.SizeClass(size)} {(turn == true ? GameStyles.Turn : "")}"}
       style={new() { ["--pc"] = PlayerColors.PlayerColor(index) }}
       title={title}
       aria-label={title ?? name}
     >
       {PlayerColors.InitialOf(name, index)}
-      {badge is not null ? <span className="badge">{badge}</span> : null}
+      {badge is not null ? <span className={GameStyles.Badge}>{badge}</span> : null}
     </span>
   );
 }
 
 internal static class AvatarParts {
-  public static string SizeClass(AvatarSize size) => size switch { AvatarSize.Small => "sm", AvatarSize.Large => "lg", _ => "" };
+  public static string SizeClass(AvatarSize size) => size switch { AvatarSize.Small => GameStyles.Sm, AvatarSize.Large => GameStyles.Lg, _ => "" };
 }

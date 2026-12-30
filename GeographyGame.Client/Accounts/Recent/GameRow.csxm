@@ -5,21 +5,21 @@ Node GameRow(AccountGame game) {
   var deck = Destinations.GameRegionFor(game.TileSet);
   var live = game.Result is GameResult.Playing or GameResult.Waiting;
   return (
-    <li className="grow" style={new() { ["--band"] = deck.Color }}>
-      <div className="gi">
+    <li className={AccountStyles.Grow} style={new() { ["--band"] = deck.Color }}>
+      <div className={AccountStyles.Gi}>
         <b>
-          {deck.Name} <span className={$"rpill {ResultClass(game.Result)}"}>{ResultLabels[game.Result]}</span>
+          {deck.Name} <span className={$"{AccountStyles.Rpill} {ResultClass(game.Result)}"}>{ResultLabels[game.Result]}</span>
         </b>
         <small>
           {Destinations.DestinationFor(game.TileSet) is not null ? "Trip" : "Border chain"} · {game.Players} player
           {game.Players == 1 ? "" : "s"} · {LobbyFormat.ActiveAgo(game.LastActiveOn)} · {GameNote(game)}
         </small>
       </div>
-      <Link to={$"/{game.Id}"} className={live ? "abtn gold" : "abtn"}>
+      <Link to={$"/{game.Id}"} className={live ? $"{AccountDialogStyles.Abtn} {AccountDialogStyles.Gold}" : AccountDialogStyles.Abtn}>
         {live ? "Resume" : "View"}
       </Link>
       {game.Result is GameResult.Won or GameResult.Lost ? (
-        <Link to={$"/{game.Id}/replay"} className="abtn">
+        <Link to={$"/{game.Id}/replay"} className={AccountDialogStyles.Abtn}>
           ▶ Replay
         </Link>
       ) : null}
@@ -37,11 +37,11 @@ public static class GameRowParts {
   };
 
   public static string ResultClass(GameResult result) => result switch {
-    GameResult.Waiting => "waiting",
-    GameResult.Playing => "playing",
-    GameResult.Won => "won",
-    GameResult.Lost => "lost",
-    _ => "left",
+    GameResult.Waiting => AccountStyles.Waiting,
+    GameResult.Playing => AccountStyles.Playing,
+    GameResult.Won => AccountStyles.Won,
+    GameResult.Lost => AccountStyles.Lost,
+    _ => AccountStyles.Left,
   };
 
   public static string GameNote(AccountGame game) {

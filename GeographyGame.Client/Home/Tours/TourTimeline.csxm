@@ -9,19 +9,19 @@ public sealed record TimelineLane(TourNode Region, IReadOnlyList<TourNode> Decks
 Node TourTimeline(Tour tour, GameMode mode, string selected, Action<string> onPick) {
   var lanes = UseMemo(() => DecksByRegion(tour), [tour]);
   return (
-    <div className="tl" aria-label="Timeline">
-      <h3 className="tl-head">Timeline</h3>
-      <p className="tl-lead">Every deck at its year, one lane per region. The scale stretches where the decks crowd.</p>
-      <div className="tl-axis" aria-hidden="true">
+    <div className={TourStyles.Tl} aria-label="Timeline">
+      <h3 className={TourStyles.TlHead}>Timeline</h3>
+      <p className={TourStyles.TlLead}>Every deck at its year, one lane per region. The scale stretches where the decks crowd.</p>
+      <div className={TourStyles.TlAxis} aria-hidden="true">
         {Ticks.Select(t => (
           <span key={t} style={new() { left = $"{Position(t) * 100}%" }}>
             {TickLabel(t)}
           </span>
         ))}
       </div>
-      <div className="tl-lanes">
+      <div className={TourStyles.TlLanes}>
         {Ticks.Select(t => (
-          <i key={t} className="tl-grid" style={new() { left = $"calc(var(--tl-label) + (100% - var(--tl-label)) * {Position(t)})" }} aria-hidden="true" />
+          <i key={t} className={TourStyles.TlGrid} style={new() { left = $"calc(var(--tl-label) + (100% - var(--tl-label)) * {Position(t)})" }} aria-hidden="true" />
         ))}
         {lanes.Select(item => (
           <Lane key={item.Region.Id} tour={tour} mode={mode} region={item.Region} decks={item.Decks} selected={selected} onPick={onPick} />
@@ -45,11 +45,11 @@ Node Lane(Tour tour, GameMode mode, TourNode region, IReadOnlyList<TourNode> dec
   }).ToList();
   var height = MaxRows * RowHeight + 2 * LanePad;
   return (
-    <section className="tl-lane" style={new() { ["--c"] = tour.ColorOf(region), height = height }} aria-label={region.Name}>
-      <button type="button" className="tl-region" aria-pressed={selected == region.Id} onClick={() => onPick(region.Id)}>
+    <section className={TourStyles.TlLane} style={new() { ["--c"] = tour.ColorOf(region), height = height }} aria-label={region.Name}>
+      <button type="button" className={TourStyles.TlRegion} aria-pressed={selected == region.Id} onClick={() => onPick(region.Id)}>
         {region.Name}
       </button>
-      <div className="tl-track">
+      <div className={TourStyles.TlTrack}>
         {placed.Select(item => {
           var st = tour.Standing(item.deck.Id, mode);
           var picked = selected == item.deck.Id;
@@ -57,7 +57,7 @@ Node Lane(Tour tour, GameMode mode, TourNode region, IReadOnlyList<TourNode> dec
             <button
               key={item.deck.Id}
               type="button"
-              className={$"tl-dot node {item.deck.Kind.Slug()} {st.Slug()}{(picked ? " sel" : "")}"}
+              className={$"{TourStyles.TlDot} {TourStyles.Node} {item.deck.Kind.ClassOf()} {st.ClassOf()} {(picked ? TourStyles.Sel : "")}"}
               style={new() { left = $"calc({item.x * 100}% - {Dot / 2.0}px)", top = LanePad + item.row * RowHeight }}
               aria-pressed={picked}
               aria-label={$"{item.deck.Name}, {Destinations.YearText(item.deck.Year!.Value)}, {TourModel.KindName[item.deck.Kind]}"}
@@ -65,8 +65,8 @@ Node Lane(Tour tour, GameMode mode, TourNode region, IReadOnlyList<TourNode> dec
               onClick={() => onPick(item.deck.Id)}
             >
               <DeckFace tour={tour} node={item.deck} status={st} size={Dot - 4} />
-              {/* shown for the picked deck, and on hover or focus (tour.css), so the tags don't bury each other */}
-              <span className="tl-tag" aria-hidden="true">
+              {/* shown for the picked deck, and on hover or focus (Tour.module.css), so the tags don't bury each other */}
+              <span className={TourStyles.TlTag} aria-hidden="true">
                 {item.deck.Name} · {Destinations.YearText(item.deck.Year!.Value)}
               </span>
             </button>
@@ -93,7 +93,7 @@ Node TourTimelineList(Tour tour, GameMode mode, string selected, Action<string> 
     var e = EraOf(d.Year!.Value);
     if (e != era) {
       era = e;
-      rows.Add(<h3 key={$"era-{e}"} className="tl-era">
+      rows.Add(<h3 key={$"era-{e}"} className={TourStyles.TlEra}>
           {Eras[e].Item2}
         </h3>);
     }
@@ -103,17 +103,17 @@ Node TourTimelineList(Tour tour, GameMode mode, string selected, Action<string> 
     rows.Add(<button
         key={d.Id}
         type="button"
-        className={$"tl-row {st.Slug()}"}
+        className={$"{TourStyles.TlRow} {st.ClassOf()}"}
         style={new() { ["--c"] = tour.ColorOf(tour.ContinentOf(d)) }}
         aria-pressed={selected == d.Id}
         onClick={() => onPick(d.Id)}
       >
-        <span className="tl-year">{Destinations.YearText(d.Year!.Value)}</span>
-        <span className="tl-pin" aria-hidden="true" />
-        <span className={$"node {d.Kind.Slug()} {st.Slug()}"}>
+        <span className={TourStyles.TlYear}>{Destinations.YearText(d.Year!.Value)}</span>
+        <span className={TourStyles.TlPin} aria-hidden="true" />
+        <span className={$"{TourStyles.Node} {d.Kind.ClassOf()} {st.ClassOf()}"}>
           <DeckFace tour={tour} node={d} status={st} size={32} />
         </span>
-        <span className="txt">
+        <span className={TourStyles.Txt}>
           <b>{d.Name}</b>
           <span>
             {TourModel.KindName[d.Kind]} · {tour.ContinentOf(d).Name}
@@ -124,7 +124,7 @@ Node TourTimelineList(Tour tour, GameMode mode, string selected, Action<string> 
   }
   return (
     <div className="tl-list" aria-label="Timeline">
-      <div className="tl-regions" role="group" aria-label="Region">
+      <div className={TourStyles.TlRegions} role="group" aria-label="Region">
         <button type="button" aria-pressed={region == "all"} onClick={() => setRegion("all")}>
           All <i>{dated.Count}</i>
         </button>
@@ -135,7 +135,7 @@ Node TourTimelineList(Tour tour, GameMode mode, string selected, Action<string> 
           </button>
         ))}
       </div>
-      <div className="tl-spine">{rows}</div>
+      <div className={TourStyles.TlSpine}>{rows}</div>
     </div>
   );
 }

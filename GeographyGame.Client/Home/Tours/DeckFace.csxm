@@ -1,14 +1,14 @@
 /// <summary>A deck's round (or, for a city, rounded-square) face: its icon, a star once won, a lock while it needs a visa.</summary>
 Node DeckFace(Tour tour, TourNode node, DeckStanding status, int size) {
   return (
-    <span className="face" style={new() { ["--c"] = tour.ColorOf(node), width = size, height = size }} aria-hidden="true">
+    <span className={TourStyles.Face} style={new() { ["--c"] = tour.ColorOf(node), width = size, height = size }} aria-hidden="true">
       {node.Icon}
       {node.Won > 0 && status != DeckStanding.Free ? (
-        <i className="won" title="Won">
+        <i className={TourStyles.Won} title="Won">
           ★
         </i>
       ) : null}
-      {status == DeckStanding.Locked ? <i className="lock">🔒</i> : null}
+      {status == DeckStanding.Locked ? <i className={TourStyles.Lock}>🔒</i> : null}
     </span>
   );
 }

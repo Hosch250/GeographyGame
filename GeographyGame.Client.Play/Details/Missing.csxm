@@ -4,7 +4,7 @@ using static GeographyGame.Client.Details.MissingParts;
 Node Missing(Children children, CountryFacts facts, string name) {
   var url = facts.Article?.Url ?? WikiSearch(name);
   return (
-    <div className="pd-missing">
+    <div className={DetailsStyles.PdMissing}>
       {children}{" "}
       <a href={url} target="_blank" rel="noopener noreferrer">
         Read about {facts.Article?.Title ?? name} on Wikipedia
@@ -16,9 +16,9 @@ Node Missing(Children children, CountryFacts facts, string name) {
 /// <summary>The year a figure describes, flagged when it's more than five years old.</summary>
 Node YearTag(int? year) {
   if (year is null) {
-    return <span className="pd-meta">year not given</span>;
+    return <span className={DetailsStyles.PdMeta}>year not given</span>;
   }
-  return FactFormat.IsDated(year.Value) ? <span className="pd-dated">DATED · {year}</span> : <span className="pd-meta">{year}</span>;
+  return FactFormat.IsDated(year.Value) ? <span className={DetailsStyles.PdDated}>DATED · {year}</span> : <span className={DetailsStyles.PdMeta}>{year}</span>;
 }
 
 public static class MissingParts {

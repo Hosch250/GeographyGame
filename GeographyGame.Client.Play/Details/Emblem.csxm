@@ -20,7 +20,7 @@ Node Emblem(string code, CountryFacts? facts, string name) {
   }
   return (
     <svg viewBox="0 0 100 100" role="img" aria-label={$"Outline of {name}"}>
-      <path d={outline} className="pd-shape" fillRule="evenodd" />
+      <path d={outline} className={DetailsStyles.PdShape} fillRule="evenodd" />
     </svg>
   );
 }

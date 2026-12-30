@@ -36,7 +36,7 @@ Node WaitingRoom() {
   return (
     <>
       <GameBackdrop />
-      <GlassPanel className={$"center-card {(destination is not null ? "wide" : "")}"}>
+      <GlassPanel className={$"{GameStyles.CenterCard} {(destination is not null ? GameStyles.Wide : "")}"}>
         <Brand />
         <div>
           <h2>{deckName}: waiting for players</h2>

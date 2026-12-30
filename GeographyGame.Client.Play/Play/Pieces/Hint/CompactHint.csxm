@@ -17,20 +17,20 @@ Node CompactHint(Action? onOpenLinks) {
     // gives way to the buttons here: the bar is narrow, and the outlined pile already says what is previewed.
     var pile = DrawFrom.Discard1 + peek.Pile;
     return (
-      <div className="hand-col">
-        <div className="hint">
-          <span className="hint-pile">
+      <div className={GameStyles.HandCol}>
+        <div className={GameStyles.Hint}>
+          <span className={GameStyles.HintPile}>
             Discard {peek.Pile + 1} ·{" "}
-            <button type="button" className="pd-hint-link" onClick={onOpenLinks}>
+            <button type="button" className={GameStyles.PdHintLink} onClick={onOpenLinks}>
               Links
             </button>
           </span>
           <b>{GameGeo.GamePlaceInfo(game, peek.Tile).Name}</b>
-          {!string.IsNullOrEmpty(HintText.KindOf(turn, peek.Tile)) ? <span className="hint-kind">{HintText.KindOf(turn, peek.Tile)}</span> : null}
-          <span className="hint-acts">
+          {!string.IsNullOrEmpty(HintText.KindOf(turn, peek.Tile)) ? <span className={GameStyles.HintKind}>{HintText.KindOf(turn, peek.Tile)}</span> : null}
+          <span className={GameStyles.HintActs}>
             <button
               type="button"
-              className="btn primary"
+              className={$"{GameStyles.Btn} {GameStyles.Primary}"}
               disabled={busy}
               onClick={() => {
                 setPeek(null);
@@ -39,7 +39,7 @@ Node CompactHint(Action? onOpenLinks) {
             >
               Take it
             </button>
-            <button type="button" className="btn" onClick={() => setPeek(null)}>
+            <button type="button" className={GameStyles.Btn} onClick={() => setPeek(null)}>
               Cancel
             </button>
           </span>
@@ -49,18 +49,18 @@ Node CompactHint(Action? onOpenLinks) {
   }
 
   return (
-    <div className="hand-col">
+    <div className={GameStyles.HandCol}>
       <HandTile width={50} />
       {/* holding a tile, the whole hint opens its links: a bigger target than the link alone */}
-      <div className={$"hint {(hand is not null ? "tappable" : "")}"} onClick={hand is not null ? onOpenLinks : null}>
+      <div className={$"{GameStyles.Hint} {(hand is not null ? GameStyles.Tappable : "")}"} onClick={hand is not null ? onOpenLinks : null}>
         <b>{hand is not null ? GameGeo.GamePlaceInfo(game, hand).Name : "Empty hand"}</b>
-        {hand is not null && !string.IsNullOrEmpty(HintText.KindOf(turn, hand)) ? <span className="hint-kind">{HintText.KindOf(turn, hand)}</span> : null}
+        {hand is not null && !string.IsNullOrEmpty(HintText.KindOf(turn, hand)) ? <span className={GameStyles.HintKind}>{HintText.KindOf(turn, hand)}</span> : null}
         <WeatherNote compact />
         {HintText.Instruction(turn, true)}
         {hand is not null ? (
           <>
             {" · "}
-            <button type="button" className="pd-hint-link">
+            <button type="button" className={GameStyles.PdHintLink}>
               Links
             </button>
           </>

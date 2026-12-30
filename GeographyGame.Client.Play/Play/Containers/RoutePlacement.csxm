@@ -5,7 +5,7 @@ Node RoutePlacement(LayoutPrefs prefs, Action<Func<LayoutPrefs, LayoutPrefs>> ch
       <RouteDock tileWidth={tileWidth} gap={gap} tray={tray} open={prefs.DockOpen} onToggle={() => change(p => p with { DockOpen = !p.DockOpen })} />
     </div>
   ) : (
-    <div className={$"stack {columnSlot}"}>
+    <div className={$"{GameStyles.Stack} {columnSlot}"}>
       <RouteColumn header={header} slimHeader={slimHeader} open={prefs.ColOpen} onToggle={() => change(p => p with { ColOpen = !p.ColOpen })} />
     </div>
   );
@@ -19,8 +19,8 @@ Node RoutePosControl(LayoutPrefs prefs, Action<Func<LayoutPrefs, LayoutPrefs>> c
       value={prefs.RoutePos}
       onChange={value => change(p => p with { RoutePos = value })}
       options={[
-        new(RoutePos.Bottom, "Bottom", <i className="rp-icon bottom" />),
-        new(RoutePos.Left, "Left", <i className="rp-icon left" />),
+        new(RoutePos.Bottom, "Bottom", <i className={$"{GameStyles.RpIcon} {GameStyles.Bottom}"} />),
+        new(RoutePos.Left, "Left", <i className={$"{GameStyles.RpIcon} {GameStyles.Left}"} />),
       ]}
     />
   );

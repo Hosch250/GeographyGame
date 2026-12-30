@@ -14,20 +14,20 @@ Node TemplatePicker(Game game, Destination destination, Action<int>? onPick, boo
   var fullDays = destination.Templates.FirstOrDefault()?.Count ?? 0;
 
   return (
-    <section className="tpl-picker" aria-labelledby="tpl-title">
-      <div className="tpl-head">
+    <section className={GameStyles.TplPicker} aria-labelledby="tpl-title">
+      <div className={GameStyles.TplHead}>
         <h3 id="tpl-title">Pick your itinerary</h3>
         <span>
           {destination.Title} · {destination.TripDays} days · {fullDays} full
         </span>
       </div>
-      <p className="tpl-note">
+      <p className={GameStyles.TplNote}>
         A template fixes which days are full days; every other day has a morning and an afternoon.{" "}
         {joining is not null
           ? "Pick one to join; you can change it until the game starts."
           : $"It's locked when the game starts{(me is not null && mine is null ? ", and you get template A if you don't pick" : "")}."}
       </p>
-      <div className="tpls" role="radiogroup" aria-labelledby="tpl-title">
+      <div className={GameStyles.Tpls} role="radiogroup" aria-labelledby="tpl-title">
         {destination.Templates.Select((full, t) => {
           var pickers = game.Players.Index().Where(p => p.Item.Template == t).ToList();
           var selected = mine == t;
@@ -37,22 +37,22 @@ Node TemplatePicker(Game game, Destination destination, Action<int>? onPick, boo
               type="button"
               role="radio"
               aria-checked={selected}
-              className={$"tpl {(selected ? "sel" : "")}"}
+              className={$"{GameStyles.Tpl} {(selected ? GameStyles.Sel : "")}"}
               disabled={onPick is null || busy}
               onClick={() => onPick?.Invoke(t)}
             >
-              <span className="tpl-name">
+              <span className={GameStyles.TplName}>
                 Template {DestinationRules.TemplateLetter(t)}
                 <small>{full.Count == 1 ? "Day" : "Days"} {DayList(full)} full</small>
               </span>
-              <span className="tpl-strip" aria-hidden="true">
+              <span className={GameStyles.TplStrip} aria-hidden="true">
                 {Enumerable.Range(0, destination.TripDays).Select(d => (
-                  <span key={d} className={$"tpl-day {(full.Contains(d) ? "f" : "s")}"}>
+                  <span key={d} className={$"{GameStyles.TplDay} {(full.Contains(d) ? GameStyles.F : GameStyles.S)}"}>
                     <b>{d + 1}</b>
                   </span>
                 ))}
               </span>
-              <span className="tpl-who">
+              <span className={GameStyles.TplWho}>
                 {pickers.Count != 0 ? (
                   pickers.Select(p => <Avatar key={p.Index} name={p.Item.Name} index={p.Index} size={AvatarSize.Small} title={p.Item.IsMe ? "You" : p.Item.Name} />)
                 ) : (
@@ -63,12 +63,12 @@ Node TemplatePicker(Game game, Destination destination, Action<int>? onPick, boo
           );
         })}
       </div>
-      <div className="tpl-legend" aria-hidden="true">
+      <div className={GameStyles.TplLegend} aria-hidden="true">
         <span>
-          <i className="f" /> Full day
+          <i className={GameStyles.F} /> Full day
         </span>
         <span>
-          <i className="s" /> Morning and afternoon
+          <i className={GameStyles.S} /> Morning and afternoon
         </span>
       </div>
     </section>

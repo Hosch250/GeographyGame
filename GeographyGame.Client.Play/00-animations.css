@@ -1,0 +1,3 @@
+/* Animations that more than one page's module uses. A module keeps its own in its file. */
+@keyframes pd-up { from { transform: translateY(40%); } }
+@keyframes pd-fade { from { opacity: 0; } }

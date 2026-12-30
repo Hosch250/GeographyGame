@@ -20,7 +20,7 @@ Node BorderLink(Tile? a, Tile? b, LinkOrientation orientation, double size = 20,
 
   return (
     <div
-      className={$"link {OrientationClass(orientation)} {state} {(compact == true ? "compact" : "")}"}
+      className={$"{GameStyles.Link} {OrientationClass(orientation)} {state} {(compact == true ? GameStyles.Compact : "")}"}
       style={new() { ["--ls"] = $"{size}px" }}
       title={title}
       role="img"
@@ -39,7 +39,7 @@ Node ElbowLink(Tile? a, Tile? b, double width, double height, double fromY, doub
   var title = linkOf.Title;
   var mid = width / 2;
   return (
-    <svg className={$"link elbow {state}"} width={width} height={height} role="img" aria-label={title}>
+    <svg className={$"{GameStyles.Link} {GameStyles.Elbow} {state}"} width={width} height={height} role="img" aria-label={title}>
       <title>{title}</title>
       <path d={$"M-2 {fromY}H{mid}V{toY}H{width + 2}"} />
     </svg>
@@ -47,13 +47,13 @@ Node ElbowLink(Tile? a, Tile? b, double width, double height, double fromY, doub
 }
 
 public static class BorderLinkParts {
-  public static string StateClass(LinkState state) => state switch { LinkState.Ok => "ok", LinkState.Bad => "bad", _ => "none" };
+  public static string StateClass(LinkState state) => state switch { LinkState.Ok => GameStyles.Ok, LinkState.Bad => GameStyles.Bad, _ => GameStyles.None };
 
   public static string OrientationClass(LinkOrientation orientation) => orientation switch {
-    LinkOrientation.Horizontal => "h",
-    LinkOrientation.Vertical => "v",
-    LinkOrientation.Midday => "vs",
-    _ => "strip",
+    LinkOrientation.Horizontal => GameStyles.H,
+    LinkOrientation.Vertical => GameStyles.V,
+    LinkOrientation.Midday => GameStyles.Vs,
+    _ => GameStyles.Strip,
   };
 
   /// <summary>How a link between `a` and `b` looks and reads.</summary>

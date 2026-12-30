@@ -42,38 +42,38 @@ Node SeatControls(int? joinTemplate) {
   return (
     <>
       {!removed ? (
-        <label className="row">
-          <input className="field" value={draftName} maxLength={40} placeholder="Your name" aria-label="Your name" onChange={e => setDraftName(e.Target.Value)} />
+        <label className={GameStyles.Row}>
+          <input className={GameStyles.Field} value={draftName} maxLength={40} placeholder="Your name" aria-label="Your name" onChange={e => setDraftName(e.Target.Value)} />
           {inGame ? (
-            <button type="button" className="btn" disabled={busy || !nameChanged} onClick={Rename}>
+            <button type="button" className={GameStyles.Btn} disabled={busy || !nameChanged} onClick={Rename}>
               Rename
             </button>
           ) : null}
         </label>
       ) : null}
 
-      <div className="row">
+      <div className={GameStyles.Row}>
         {removed ? <p>The host removed you from this game.</p> : null}
         {!inGame && !removed ? (
-          <button type="button" className="btn primary" disabled={busy || full || user is null || needsTemplate} onClick={Join}>
+          <button type="button" className={$"{GameStyles.Btn} {GameStyles.Primary}"} disabled={busy || full || user is null || needsTemplate} onClick={Join}>
             {full ? "Game is full" : needsTemplate ? "Pick a template to join" : "Join game"}
           </button>
         ) : null}
         {isHost ? (
-          <button type="button" className="btn primary" disabled={busy || !canStart} onClick={() => run(api => api.StartGame(game.Id))}>
+          <button type="button" className={$"{GameStyles.Btn} {GameStyles.Primary}"} disabled={busy || !canStart} onClick={() => run(api => api.StartGame(game.Id))}>
             Start game
           </button>
         ) : null}
         {inGame && !isHost ? <p>Waiting for the host to start…</p> : null}
         {!removed ? <InviteLinkButton /> : null}
         {inGame ? (
-          <button type="button" className="btn" disabled={busy} onClick={Leave}>
+          <button type="button" className={GameStyles.Btn} disabled={busy} onClick={Leave}>
             Leave
           </button>
         ) : null}
       </div>
       {isHost && missing > 0 ? (
-        <p className="start-why">
+        <p className={GameStyles.StartWhy}>
           Start needs {missing == 1 ? "one more player" : $"{missing} more players"}. Share the invite link, or add a bot to an open
           seat.
         </p>

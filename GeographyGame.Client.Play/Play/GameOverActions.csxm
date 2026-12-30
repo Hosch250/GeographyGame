@@ -4,11 +4,11 @@ Node GameOverActions(bool? compact) {
   var (playAgain, starting) = PlayAgainHook.UsePlayAgain(game.TileSet, game.Mode, game.IsPrivate == true, game.GoalsOn == true);
   var inGame = game.Players.Any(p => p.IsMe);
   return (
-    <div className={$"over-acts {(compact == true ? "compact" : "")}"}>
-      <button type="button" className="btn primary" disabled={starting} onClick={playAgain}>
+    <div className={$"{GameStyles.OverActs} {AddFriendsStyles.OverActs} {(compact == true ? GameStyles.Compact : "")}"}>
+      <button type="button" className={$"{GameStyles.Btn} {GameStyles.Primary}"} disabled={starting} onClick={playAgain}>
         {inGame ? "Play again" : "Play this deck"}
       </button>
-      <Link className="btn" to="/">
+      <Link className={GameStyles.Btn} to="/">
         Lobby
       </Link>
       {inGame && compact != true ? <AddFriends gameId={game.Id} /> : null}

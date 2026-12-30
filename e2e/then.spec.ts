@@ -1,11 +1,11 @@
 import type { Page } from "@playwright/test";
 import type { PlayerHand, Tile } from "./api/types";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 import { HISTORY_TREE } from "./historyTree";
 
-const tour = (page: Page) => page.locator("section.tour");
+const tour = (page: Page) => page.locator(css("section.tour"));
 const panel = (page: Page) => page.getByRole("complementary", { name: "Deck details" });
-const stage = (page: Page) => tour(page).locator(".stage");
+const stage = (page: Page) => tour(page).locator(css(".stage"));
 const node = (page: Page, name: string) => stage(page).getByRole("button", { name: new RegExp(`^${name}\\b`) });
 const toThen = (page: Page) => page.getByRole("group", { name: "Era" }).getByRole("button", { name: /Then/ }).click();
 
@@ -19,13 +19,13 @@ test.describe("the past", () => {
 
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("The Grand Tour, in the past.");
     const built = HISTORY_TREE.filter(([, , kind, , tileSet]) => kind !== 6 && tileSet !== null).length;
-    await expect(tour(page).locator(".meter")).toContainText(`Then 0 of ${built} built decks stamped`);
+    await expect(tour(page).locator(css(".meter"))).toContainText(`Then 0 of ${built} built decks stamped`);
 
     await node(page, "Europe").click();
     await expect(node(page, "Roman Empire")).toContainText("AD 117");
     await node(page, "Roman Empire").click();
     await expect(panel(page)).toContainText("Empire · inside Europe, Africa, Asia");
-    await expect(panel(page).locator(".p-year")).toHaveText(/AD 117/);
+    await expect(panel(page).locator(css(".p-year"))).toHaveText(/AD 117/);
     await expect(panel(page)).toContainText("Open to everyone");
     await expect(panel(page).getByRole("button", { name: "Play Roman Empire" })).toBeEnabled();
 
@@ -45,7 +45,7 @@ test.describe("the past", () => {
     await page.goto("/?era=then&at=rom117");
 
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("The Grand Tour, in the past.");
-    await expect(tour(page).locator(".meter")).toContainText("Then 1 of");
+    await expect(tour(page).locator(css(".meter"))).toContainText("Then 1 of");
     await node(page, "Pompeii").click();
     await expect(panel(page)).toContainText("Visa granted");
     await panel(page).getByRole("button", { name: "Play Pompeii" }).click();
@@ -60,7 +60,7 @@ test.describe("the past", () => {
     const timeline = tour(page).getByLabel("Timeline");
     await expect(timeline.getByRole("region")).toHaveCount(6);
     await timeline.getByRole("button", { name: /^Hannibal's march, 218 BC/ }).click();
-    await expect(timeline.locator(".tl-dot.sel .tl-tag")).toHaveText("Hannibal's march · 218 BC");
+    await expect(timeline.locator(css(".tl-dot.sel .tl-tag"))).toHaveText("Hannibal's march · 218 BC");
     await expect(panel(page).getByRole("heading", { name: "Hannibal's march" })).toBeVisible();
     await expect(panel(page)).toContainText("Polybius; Livy");
   });
@@ -73,7 +73,7 @@ test("a phone shows the past as a list, and its timeline as rows in year order @
 
   await page.getByRole("group", { name: "View" }).getByRole("button", { name: "Timeline" }).click();
   await page.getByRole("group", { name: "Region" }).getByRole("button", { name: "Europe" }).click();
-  const years = await tour(page).locator(".tl-list .tl-year").allTextContents();
+  const years = await tour(page).locator(css(".tl-list .tl-year")).allTextContents();
   const value = (y: string) => (y.endsWith(" BC") ? -parseInt(y) : parseInt(y.replace("AD ", "")));
   expect(years.length).toBeGreaterThan(5);
   expect(years.map(value)).toEqual([...years.map(value)].sort((a, b) => a - b));
@@ -107,13 +107,13 @@ test("an empire game carries its year, and its guidebook tells each province's h
   await playAs(rowan);
   await page.goto(`/${game.id}`);
 
-  await expect(page.locator(".deck-chip").first()).toContainText("Roman Empire⏳ AD 117");
+  await expect(page.locator(css(".deck-chip")).first()).toContainText("Roman Empire⏳ AD 117");
   await page.getByRole("button", { name: "Italia in the guidebook" }).first().click();
   const guide = page.getByRole("article", { name: "Guidebook: Italia" });
   await expect(guide).toContainText("Italy, the Alps and the islands");
   // the history comes from the deck's facts file, fetched when the guidebook first opens
   await expect(guide).toContainText("Rome's homeland, not a province", { timeout: 30_000 });
-  await expect(guide.locator(".pd-hist")).toHaveText([/^Today\s*Italy$/]);
+  await expect(guide.locator(css(".pd-hist"))).toHaveText([/^Today\s*Italy$/]);
   // neighbours show by their Latin names, not their codes
   await expect(guide.getByRole("button", { name: /Dalmatia/ })).toBeVisible();
 });

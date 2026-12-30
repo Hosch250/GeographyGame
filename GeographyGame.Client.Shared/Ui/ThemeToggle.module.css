@@ -19,24 +19,24 @@
   height: 18px;
 }
 /* in the game's top panel, the size of the "?" guide button beside it */
-.gg .theme-toggle.game-theme {
+.theme-toggle.game-theme {
   width: 30px;
   height: 30px;
   border-radius: 10px;
   background: var(--bg);
 }
-.gg .theme-toggle.game-theme svg {
+.theme-toggle.game-theme svg {
   width: 15px;
   height: 15px;
 }
 /* in the atlas's top bar, flat like the bar's other buttons */
-.atlas .theme-toggle.atlas-theme {
+.theme-toggle.atlas-theme {
   width: 30px;
   height: 30px;
   border: 0;
   border-radius: 8px;
   background: none;
 }
-.atlas .theme-toggle.atlas-theme:hover {
+.theme-toggle.atlas-theme:hover {
   background: rgb(var(--muted-rgb) / 0.16);
 }

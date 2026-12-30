@@ -3,7 +3,7 @@
 /// white wash over its own fill as well.
 /// </summary>
 Node LitLand(Atlas atlas, MapLook look, Lit lit) => (
-  <g className="land hi">
+  <g className={$"{MapViewStyles.Land} {MapViewStyles.Hi}"}>
     {lit.Places.Select(place => <LitPlace key={place.code} atlas={atlas} look={look} code={place.code} className={place.className} />)}
   </g>
 );
@@ -14,29 +14,29 @@ Node LitPlace(Atlas atlas, MapLook look, string code, string className) {
   var classes = new[] { className, fill.ClassName }.Classes();
   if (atlas.Dots.Contains(code)) {
     var (x, y) = atlas.DotPos(code);
-    return <circle data-c={code} cx={x} cy={y} className={$"dot {classes}"} style={style} />;
+    return <circle data-c={code} cx={x} cy={y} className={$"{MapViewStyles.Dot} {classes}"} style={style} />;
   }
   if (atlas.Shapes.GetValueOrDefault(code) is not { } shape) return null;
   return (
     <>
       <path data-c={code} d={shape.D} className={classes} style={style} />
-      {className == "held" ? <path className="held-tint" d={shape.D} /> : null}
+      {className == MapViewStyles.Held ? <path className={MapViewStyles.HeldTint} d={shape.D} /> : null}
     </>
   );
 }
 
 /// <summary>The lit seas.</summary>
 Node LitWater(Atlas atlas, Lit lit) => (
-  <g className="water hi">
-    {LitLinks.Of(atlas, lit, LinkKind.Water).Select(link => <path key={link.Key} className="on" data-td={link.D.Id} data-tc={link.C} d={link.G.D} />)}
+  <g className={$"{MapViewStyles.Water} {MapViewStyles.Hi}"}>
+    {LitLinks.Of(atlas, lit, LinkKind.Water).Select(link => <path key={link.Key} className={$"on"} data-td={link.D.Id} data-tc={link.C} d={link.G.D} />)}
   </g>
 );
 
 /// <summary>The lit rivers, roads and railways.</summary>
 Node LitLines(Atlas atlas, Lit lit) => (
-  <g className="tlines hi">
+  <g className={$"{MapViewStyles.Tlines} {MapViewStyles.Hi}"}>
     {LitLinks.Of(atlas, lit, LinkKind.River, LinkKind.Road, LinkKind.Rail).Select(link => (
-      <g key={link.Key} className="on" data-td={link.D.Id} data-tc={link.C}>
+      <g key={link.Key} className={$"on"} data-td={link.D.Id} data-tc={link.C}>
         <TLine d={link.G.D!} kind={link.G.Kind} />
       </g>
     ))}
@@ -45,10 +45,10 @@ Node LitLines(Atlas atlas, Lit lit) => (
 
 /// <summary>What goes over the whole map: arcs, flights and cruises, name tags, and a found route's numbered stops.</summary>
 Node LitOverlay(Atlas atlas, Lit lit) => (
-  <g className="ovl">
+  <g className={MapViewStyles.Ovl}>
     {lit.Route is { } route
-      ? LitLinks.RouteArcs(atlas, route).Select((arc, i) => <path key={$"r{i}"} className="arc route" d={arc} />)
-      : lit.Related.Arcs.Select((arc, i) => <path key={$"a{i}"} className="arc land-arc" d={MapMath.ArcPath(arc.Item1, arc.Item2)} />)}
+      ? LitLinks.RouteArcs(atlas, route).Select((arc, i) => <path key={$"r{i}"} className={$"{MapViewStyles.Arc} {MapViewStyles.Route}"} d={arc} />)
+      : lit.Related.Arcs.Select((arc, i) => <path key={$"a{i}"} className={$"{MapViewStyles.Arc} {MapViewStyles.LandArc}"} d={MapMath.ArcPath(arc.Item1, arc.Item2)} />)}
     {LitLinks.Of(atlas, lit, LinkKind.Air, LinkKind.Ship).Select(link => <Crossing key={link.Key} link={link} lit={lit} />)}
     {lit.Named.Select(name => atlas.DeckById.GetValueOrDefault(name.deck) is { } deck && deck.Tgeo.TryGetValue(name.code, out var geo)
       ? <NameTag key={name.deck + name.code} at={geo.Anchor} text={deck.Tile[name.code].N} />
@@ -65,15 +65,15 @@ Node Crossing(AtlasLink link, Lit lit) {
   if (link.G.Kind == LinkKind.Ship) {
     return lit.IsMain(link) && link.G.Cruise is { } cruise ? (
       <>
-        <path className="arc ship" d={MapMath.SmoothPath(cruise, false)} />
-        <circle className="hubdot ship" cx={x} cy={y} />
+        <path className={$"{MapViewStyles.Arc} {MapViewStyles.Ship}"} d={MapMath.SmoothPath(cruise, false)} />
+        <circle className={$"{MapViewStyles.Hubdot} {MapViewStyles.Ship}"} cx={x} cy={y} />
       </>
     ) : null;
   }
   return (
     <>
-      {LitLinks.Flights(link, lit).Select(code => <path key={code} className="arc air" d={MapMath.ArcPath(link.G.Anchor, link.D.Pts[code])} />)}
-      <circle className="hubdot" cx={x} cy={y} />
+      {LitLinks.Flights(link, lit).Select(code => <path key={code} className={$"{MapViewStyles.Arc} {MapViewStyles.Air}"} d={MapMath.ArcPath(link.G.Anchor, link.D.Pts[code])} />)}
+      <circle className={MapViewStyles.Hubdot} cx={x} cy={y} />
     </>
   );
 }
@@ -84,7 +84,7 @@ Node StopMarkers(AtlasDeck deck, RoutePath route) => (
     {route.Path.Select((code, i) => {
       if (AtlasData.IsLink(code) || !deck.Pts.TryGetValue(code, out var point)) return null;
       return (
-        <g key={code} className="stop" data-c={code} transform={$"translate({point.Item1} {point.Item2})"}>
+        <g key={code} className={MapViewStyles.Stop} data-c={code} transform={$"translate({point.Item1} {point.Item2})"}>
           <g>
             <circle r={9} />
             <text>{i + 1}</text>

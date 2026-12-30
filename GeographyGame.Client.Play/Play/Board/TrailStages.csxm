@@ -11,7 +11,7 @@ Node TrailStages(Route trip, IReadOnlyList<Tile?> tiles) {
   var branch = TripRules.TrailBranch(trip, tiles);
   var chosen = branch is not null ? branches[branch.Value] : null;
   return (
-    <div className="trail-stages" aria-label="Stages in order">
+    <div className={GameStyles.TrailStages} aria-label="Stages in order">
       <h4>Stages, in order</h4>
       <ol>
         {trip.Sections.Select((_, i) => (

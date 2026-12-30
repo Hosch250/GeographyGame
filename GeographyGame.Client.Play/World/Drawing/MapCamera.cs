@@ -132,10 +132,10 @@ internal static class ZoomDetail {
   }
 
   private static void PlaceLabels(SvgElement svg, double k) {
-    var labels = svg.QuerySelectorAll(".labels text").ToList();
+    var labels = svg.QuerySelectorAll($".{MapViewStyles.Labels} text").ToList();
     var spots = LabelPlacement.Place(labels.Select(ReadLabel).ToList(), k);
     foreach (var (label, spot) in labels.Zip(spots)) {
-      label.ClassList.Toggle("show", spot is not null);
+      label.ClassList.Toggle(MapViewStyles.Show, spot is not null);
       if (spot is not var (x, y)) continue;
       label.SetAttribute("x", $"{x}");
       label.SetAttribute("y", $"{y}");

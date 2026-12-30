@@ -10,7 +10,7 @@ Node HalfGameLayout() {
     : (int)Math.Clamp((width - 106 - 9 * gap) / 10, 40, 72);
 
   var feed = (
-    <GlassPanel className="h-feed">
+    <GlassPanel className={GameStyles.HFeed}>
       <HalfFeed prefs={prefs} change={change} />
     </GlassPanel>
   );
@@ -18,38 +18,38 @@ Node HalfGameLayout() {
   return (
     <>
       <GameBackdrop />
-      <div className={$"overlay half {(prefs.RoutePos == RoutePos.Bottom ? "bottom" : "left")}"}>
-        <GlassPanel className="h-top">
+      <div className={$"{GameStyles.Overlay} {GameStyles.Half} {(prefs.RoutePos == RoutePos.Bottom ? GameStyles.Bottom : GameStyles.Left)}"}>
+        <GlassPanel className={GameStyles.HTop}>
           <Brand />
           <DeckChip />
           <TurnStatus short />
           <RoutePosControl prefs={prefs} change={change} />
           <MapModeControl />
           <GuideLink />
-          <ThemeToggle className="game-theme" />
+          <ThemeToggle className={ThemeToggleStyles.GameTheme} />
           <PlayerList style={PlayerListStyle.Stack} />
         </GlassPanel>
 
-        {prefs.RoutePos == RoutePos.Bottom ? <div className="stack h-left">{feed}</div> : null}
+        {prefs.RoutePos == RoutePos.Bottom ? <div className={$"{GameStyles.Stack} {GameStyles.HLeft}"}>{feed}</div> : null}
 
-        <div className="stack h-right">
-          <GlassPanel className="h-piles">
+        <div className={$"{GameStyles.Stack} {GameStyles.HRight}"}>
+          <GlassPanel className={GameStyles.HPiles}>
             <Piles width={52} short />
-            <div className="sep" />
-            <div className="pile-wrap">
+            <div className={GameStyles.Sep} />
+            <div className={GameStyles.PileWrap}>
               <HandTile width={60} />
-              <div className="pile-lbl">In hand</div>
+              <div className={GameStyles.PileLbl}>In hand</div>
             </div>
           </GlassPanel>
-          <GoalPanel className="h-goal" open={prefs.GoalOpen} onToggle={() => change(p => p with { GoalOpen = !p.GoalOpen })} />
+          <GoalPanel className={GoalsStyles.HGoal} open={prefs.GoalOpen} onToggle={() => change(p => p with { GoalOpen = !p.GoalOpen })} />
           {prefs.RoutePos == RoutePos.Left ? feed : null}
         </div>
 
         <RoutePlacement
           prefs={prefs}
           change={change}
-          dockSlot="h-dock"
-          columnSlot="h-left"
+          dockSlot={GameStyles.HDock}
+          columnSlot={GameStyles.HLeft}
           tileWidth={tileWidth}
           gap={gap}
           tray

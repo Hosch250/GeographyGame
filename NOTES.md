@@ -67,7 +67,8 @@ The React app's unions of string literals, such as `"tree" | "map"`, aren't a ga
 - `["aria-label"] = …` in a props object, and `Html.SvgProps`.
 - How a hook returns handlers to spread on an element (`Details/LongPressHook.cs`).
 - CSS variables: `style={new() { ["--w"] = "40px" }}`.
-- Global `.css` files are bundled in the order of their names. Files in `Styles` have numbers for that reason. Those of `Shared` come first and those of `Play` last, so rules for the same element belong in one project.
+- `.css` files, modules or not, are bundled in the order of their paths. Those of `Shared` come first and those of `Play` last, so a rule in one module that has to beat a rule in another needs to be more specific.
+- A module's classes are `internal`. A project that uses another's needs `InternalsVisibleTo`.
 
 ### Browser APIs
 - Submit handlers get a `SubmitEvent`.

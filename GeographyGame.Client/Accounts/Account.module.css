@@ -17,7 +17,7 @@
   margin: 0 auto;
   padding: 30px 40px 40px;
 }
-/* a deck's colour on the page: darkened for cream (in Stamp.tsx), lightened here for navy */
+/* a deck's colour on the page: darkened for cream (in Stamp.csxm), lightened here for navy */
 .acct .stamp,
 .acct .stamp-tab {
   --sc: color-mix(in srgb, var(--c) 55%, #fff);
@@ -29,7 +29,7 @@
   --pp-soft: #5f5a4c;
   --pp-line: 29 36 51;
   --pp-link: #4670b8;
-  /* the same lift as a tile's (.gg .tile in game.css) */
+  /* the same lift as a tile's (.gg .tile in Game.module.css) */
   --pp-lift: 0 2px 0 rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.25);
 }
 :root[data-theme="light"] .acct .stamp,

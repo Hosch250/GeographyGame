@@ -20,8 +20,8 @@ Node HalfFeed(LayoutPrefs prefs, Action<Func<LayoutPrefs, LayoutPrefs>> change) 
   }
 
   return (
-    <div className="fpanel open hand-tab">
-      <div className="fp-head">{tabs}</div>
+    <div className={$"{GameStyles.Fpanel} {GameStyles.Open} {GameStyles.HandTab}"}>
+      <div className={GameStyles.FpHead}>{tabs}</div>
       <HandHint variant={HintVariant.Full} />
     </div>
   );

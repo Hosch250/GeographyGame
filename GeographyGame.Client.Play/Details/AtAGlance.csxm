@@ -2,7 +2,7 @@ using static GeographyGame.Client.Details.AtAGlanceParts;
 
 Node Row(string label, Children children) {
   return (
-    <div className="pd-row">
+    <div className={DetailsStyles.PdRow}>
       <dt>{label}</dt>
       <dd>{children}</dd>
     </div>
@@ -14,7 +14,7 @@ Node SimilarArea(SimilarPlace place, bool first, Action<string>? onSelectPlace) 
     <>
       {first ? "About" : "about"} the size of{" "}
       {onSelectPlace is not null ? (
-        <button type="button" className="pd-link" title={$"{place.Name} in the guidebook"} onClick={() => onSelectPlace(place.Code)}>
+        <button type="button" className={DetailsStyles.PdLink} title={$"{place.Name} in the guidebook"} onClick={() => onSelectPlace(place.Code)}>
           {place.Name}
         </button>
       ) : (
@@ -41,22 +41,22 @@ Node AtAGlance(CountryFacts facts, Profile profile, Action<string>? onSelectPlac
     (capital is not null ? (
       <Row key="capital" label={CapitalParts(capital.Name).Count > 1 ? "Capitals" : "Capital"}>
         {CapitalParts(capital.Name).Select((part, i) => (
-          <span key={i} className="pd-line">
+          <span key={i} className={DetailsStyles.PdLine}>
             <b>{part.main}</b>
-            {!string.IsNullOrEmpty(part.aside) ? <span className="pd-aside"> ({part.aside})</span> : null}
+            {!string.IsNullOrEmpty(part.aside) ? <span className={DetailsStyles.PdAside}> ({part.aside})</span> : null}
             {i == CapitalParts(capital.Name).Count - 1 ? <SourceRef index={capital.Source} sources={sources} /> : null}
           </span>
         ))}
-        {!string.IsNullOrEmpty(capital.Note) ? <span className="pd-note">{capital.Note}.</span> : null}
+        {!string.IsNullOrEmpty(capital.Note) ? <span className={DetailsStyles.PdNote}>{capital.Note}.</span> : null}
       </Row>
     ) : null),
     (area is not null ? (
       <Row key="area" label="Area">
         <b>{FactFormat.FmtArea(area.Value)}</b>
-        {area.Year is not null ? <span className="pd-meta"> · {area.Year}</span> : null}
+        {area.Year is not null ? <span className={DetailsStyles.PdMeta}> · {area.Year}</span> : null}
         <SourceRef index={area.Source} sources={sources} />
         {(deckRanks.Area is not null || deckRanks.SimilarArea is not null) ? (
-          <span className="pd-note">
+          <span className={DetailsStyles.PdNote}>
             {deckRanks.Area is not null ? AreaRankText(deckRanks.Area) : null}
             {deckRanks.Area is not null && deckRanks.SimilarArea is not null ? ", " : null}
             {deckRanks.SimilarArea is not null ? (
@@ -69,7 +69,7 @@ Node AtAGlance(CountryFacts facts, Profile profile, Action<string>? onSelectPlac
     (density is not null ? (
       <Row key="density" label="Density">
         <b>{FactFormat.FmtDensity(density.Value)}</b>
-        <span className="pd-meta">
+        <span className={DetailsStyles.PdMeta}>
           {" "}
           · {density.Year is not null ? $"{density.Year.Value}, " : ""}from population and area
         </span>
@@ -77,25 +77,25 @@ Node AtAGlance(CountryFacts facts, Profile profile, Action<string>? onSelectPlac
     ) : null),
     (languages is not null && languages.Items.Count > 0 ? (
       <Row key="languages" label={languages.Items.Count > 1 ? "Languages" : "Language"}>
-        <span className="pd-inline">
+        <span className={DetailsStyles.PdInline}>
           {languages.Items.Select(item => (
             <span key={item.Name}>
               <bdi>{item.Name}</bdi>
-              {item.Share is not null ? <span className="pd-aside"> {item.Share}%</span> : null}
+              {item.Share is not null ? <span className={DetailsStyles.PdAside}> {item.Share}%</span> : null}
             </span>
           ))}
         </span>
-        {languages.Year is not null ? <span className="pd-meta"> · {languages.Year}</span> : null}
+        {languages.Year is not null ? <span className={DetailsStyles.PdMeta}> · {languages.Year}</span> : null}
         <SourceRef index={languages.Source} sources={sources} />
       </Row>
     ) : null),
     (currency is not null && currency.Items.Count > 0 ? (
       <Row key="currency" label={currency.Items.Count > 1 ? "Currencies" : "Currency"}>
-        <span className="pd-inline">
+        <span className={DetailsStyles.PdInline}>
           {currency.Items.Select(item => (
             <span key={item.Name}>
               <bdi>{item.Name}</bdi>
-              {!string.IsNullOrEmpty(item.Code) ? <span className="pd-aside"> {item.Code}</span> : null}
+              {!string.IsNullOrEmpty(item.Code) ? <span className={DetailsStyles.PdAside}> {item.Code}</span> : null}
             </span>
           ))}
         </span>
@@ -106,25 +106,25 @@ Node AtAGlance(CountryFacts facts, Profile profile, Action<string>? onSelectPlac
       <Row key="time" label="Time zone">
         <b>{timeZones.Capital}</b>
         {timeZones.Count is not null && timeZones.Count > 1 ? (
-          <span className="pd-aside"> in the capital · {timeZones.Count} zones in all</span>
+          <span className={DetailsStyles.PdAside}> in the capital · {timeZones.Count} zones in all</span>
         ) : null}
         <SourceRef index={timeZones.Source} sources={sources} />
-        {!string.IsNullOrEmpty(timeZones.Note) && SayMore(timeZones.Note) ? <span className="pd-note">{timeZones.Note}</span> : null}
+        {!string.IsNullOrEmpty(timeZones.Note) && SayMore(timeZones.Note) ? <span className={DetailsStyles.PdNote}>{timeZones.Note}</span> : null}
       </Row>
     ) : null),
     ((callingCode is not null || webDomain is not null) ? (
       <Row key="codes" label="Codes">
-        <span className="pd-codes">
+        <span className={DetailsStyles.PdCodes}>
           {callingCode is not null ? (
             <span>
-              <span className="pd-aside">phone </span>
+              <span className={DetailsStyles.PdAside}>phone </span>
               {callingCode.Value}
               <SourceRef index={callingCode.Source} sources={sources} />
             </span>
           ) : null}
           {webDomain is not null ? (
             <span>
-              <span className="pd-aside">web </span>
+              <span className={DetailsStyles.PdAside}>web </span>
               {webDomain.Value}
               <SourceRef index={webDomain.Source} sources={sources} />
             </span>
@@ -138,9 +138,9 @@ Node AtAGlance(CountryFacts facts, Profile profile, Action<string>? onSelectPlac
     return null;
   }
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>At a glance</h4>
-      <dl className="pd-facts">{rows}</dl>
+      <dl className={DetailsStyles.PdFacts}>{rows}</dl>
     </section>
   );
 }

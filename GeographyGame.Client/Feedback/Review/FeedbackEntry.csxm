@@ -1,17 +1,17 @@
 /// <summary>One note: who sent it and when, the message, where it was sent from, and buttons to resolve, reopen or delete it.</summary>
 Node FeedbackEntry(FeedbackItem item, bool busy, Action<FeedbackAction> onAct) {
   return (
-    <li className={$"fr-item{(item.ResolvedOn is not null ? " resolved" : "")}"}>
-      <div className="fr-item-head">
-        <span className={$"fr-kind fr-kind-{item.Kind}"}>{ReviewLabels.KindLabels[item.Kind]}</span>
-        <span className="fr-from">
+    <li className={$"{FeedbackReviewStyles.FrItem} {(item.ResolvedOn is not null ? FeedbackReviewStyles.Resolved : "")}"}>
+      <div className={FeedbackReviewStyles.FrItemHead}>
+        <span className={$"{FeedbackReviewStyles.FrKind} {FeedbackEntryParts.KindClass(item.Kind)}"}>{ReviewLabels.KindLabels[item.Kind]}</span>
+        <span className={FeedbackReviewStyles.FrFrom}>
           {Text.Or(item.Name, "No name")} <small title={item.UserId}>· {Text.First(item.UserId, 8)}</small>
         </span>
         <time dateTime={item.CreatedOn.ToString("O")}>{ReviewLabels.When(item.CreatedOn)}</time>
       </div>
-      <p className="fr-message">{item.Message}</p>
-      <div className="fr-item-foot">
-        <span className="fr-context">
+      <p className={FeedbackReviewStyles.FrMessage}>{item.Message}</p>
+      <div className={FeedbackReviewStyles.FrItemFoot}>
+        <span className={FeedbackReviewStyles.FrContext}>
           {!string.IsNullOrEmpty(item.Place) ? (
             <>
               📍 <b>{item.PlaceName ?? item.Place}</b> ({item.Deck} · {item.Place.Replace("$", "")}){" "}
@@ -24,21 +24,31 @@ Node FeedbackEntry(FeedbackItem item, bool busy, Action<FeedbackAction> onAct) {
           ) : null}
           {item.ResolvedOn is not null ? <> · resolved {ReviewLabels.When(item.ResolvedOn.Value)}</> : null}
         </span>
-        <span className="fr-actions">
+        <span className={FeedbackReviewStyles.FrActions}>
           {item.ResolvedOn is not null ? (
-            <button type="button" className="btn-ghost" disabled={busy} onClick={() => onAct(FeedbackAction.Reopen)}>
+            <button type="button" className={ControlsStyles.BtnGhost} disabled={busy} onClick={() => onAct(FeedbackAction.Reopen)}>
               Reopen
             </button>
           ) : (
-            <button type="button" className="btn-gold" disabled={busy} onClick={() => onAct(FeedbackAction.Resolve)}>
+            <button type="button" className={$"{ControlsStyles.BtnGold} {FeedbackReviewStyles.BtnGold}"} disabled={busy} onClick={() => onAct(FeedbackAction.Resolve)}>
               ✓ Resolve
             </button>
           )}
-          <button type="button" className="btn-ghost" disabled={busy} onClick={() => onAct(FeedbackAction.Remove)}>
+          <button type="button" className={ControlsStyles.BtnGhost} disabled={busy} onClick={() => onAct(FeedbackAction.Remove)}>
             Delete
           </button>
         </span>
       </div>
     </li>
   );
+}
+
+internal static class FeedbackEntryParts {
+  /// <summary>The kind's colour; a note of no particular kind keeps the plain one.</summary>
+  public static string? KindClass(FeedbackKind kind) => kind switch {
+    FeedbackKind.Bug => FeedbackReviewStyles.FrKindBug,
+    FeedbackKind.WrongFact => FeedbackReviewStyles.FrKindWrongFact,
+    FeedbackKind.Idea => FeedbackReviewStyles.FrKindIdea,
+    _ => null,
+  };
 }

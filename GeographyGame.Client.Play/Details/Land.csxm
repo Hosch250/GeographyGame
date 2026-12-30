@@ -1,9 +1,9 @@
 Node Height(string label, ElevationPoint point) {
   return (
-    <div className="pd-fact">
-      <div className="k">{label}</div>
-      <div className="v">{FactFormat.FmtMetres(point.Metres)}</div>
-      <div className="v2">{point.Name}</div>
+    <div className={DetailsStyles.PdFact}>
+      <div className={DetailsStyles.K}>{label}</div>
+      <div className={DetailsStyles.V}>{FactFormat.FmtMetres(point.Metres)}</div>
+      <div className={DetailsStyles.V2}>{point.Name}</div>
     </div>
   );
 }
@@ -26,27 +26,27 @@ Node LandSection(CountryFacts facts, Profile profile) {
   }
 
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>Land</h4>
       {terrain is not null ? (
-        <p className="pd-runin">
+        <p className={DetailsStyles.PdRunin}>
           <b>Terrain.</b> {terrain.Text}
           <SourceRef index={terrain.Source} sources={sources} />
         </p>
       ) : null}
       {climateSummary is not null ? (
-        <p className="pd-runin">
+        <p className={DetailsStyles.PdRunin}>
           <b>Climate.</b> {climateSummary.Text}
           <SourceRef index={climateSummary.Source} sources={sources} />
         </p>
       ) : null}
       {heights is not null ? (
         <>
-          <div className="pd-subh">
+          <div className={DetailsStyles.PdSubh}>
             Elevation
             <SourceRef index={heights.Source} sources={sources} />
           </div>
-          <div className="pd-clim pd-heights">
+          <div className={$"{DetailsStyles.PdClim} {DetailsStyles.PdHeights}"}>
             {heights.Highest is not null ? <Height label="highest point" point={heights.Highest} /> : null}
             {heights.Lowest is not null ? <Height label="lowest point" point={heights.Lowest} /> : null}
           </div>
@@ -54,13 +54,13 @@ Node LandSection(CountryFacts facts, Profile profile) {
       ) : null}
       {resources is not null && items.Count > 0 ? (
         <>
-          <div className="pd-subh">
+          <div className={DetailsStyles.PdSubh}>
             Natural resources
             <SourceRef index={resources.Source} sources={sources} />
           </div>
-          <div className="pd-chips">
+          <div className={DetailsStyles.PdChips}>
             {items.Select(item => (
-              <span key={item} className="pd-chip plain">
+              <span key={item} className={$"{DetailsStyles.PdChip} {DetailsStyles.Plain}"}>
                 {item}
               </span>
             ))}
@@ -68,7 +68,7 @@ Node LandSection(CountryFacts facts, Profile profile) {
         </>
       ) : null}
       {resources is not null && negligible == true ? (
-        <p className="pd-runin">
+        <p className={DetailsStyles.PdRunin}>
           <b>Natural resources.</b> None of any significance.
           <SourceRef index={resources.Source} sources={sources} />
         </p>

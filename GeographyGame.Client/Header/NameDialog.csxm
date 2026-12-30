@@ -14,7 +14,7 @@ Node NameDialog(bool open, string name, Action<string> onSave, Action onClose) {
   return (
     <Dialog
       open={open}
-      className="name-dialog"
+      className={NameDialogStyles.NameDialog}
       aria-labelledby="name-dialog-title"
       onClose={onClose}
       onOpen={() => inputRef.Current?.Select()}
@@ -29,11 +29,11 @@ Node NameDialog(bool open, string name, Action<string> onSave, Action onClose) {
           maxLength={MaxNameLength}
           onChange={ev => setValue(ev.Target.Value)}
         />
-        <div className="actions">
-          <button type="button" className="btn-ghost" onClick={onClose}>
+        <div className={NameDialogStyles.Actions}>
+          <button type="button" className={ControlsStyles.BtnGhost} onClick={onClose}>
             Cancel
           </button>
-          <button type="submit" className="btn-gold" disabled={string.IsNullOrEmpty(value.Trim())}>
+          <button type="submit" className={ControlsStyles.BtnGold} disabled={string.IsNullOrEmpty(value.Trim())}>
             Save
           </button>
         </div>

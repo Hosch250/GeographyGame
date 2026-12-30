@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 import { utc } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const feedbackDialog = (page: Page) => page.getByRole("dialog", { name: /Send feedback|Thanks!/ });
 
@@ -89,7 +89,7 @@ test.describe("reviewing feedback", () => {
     await page.getByLabel("Review key").fill(fake.reviewKey);
     await page.getByRole("button", { name: "Open" }).click();
 
-    const items = page.locator(".fr-item");
+    const items = page.locator(css(".fr-item"));
     await expect(items).toHaveCount(2);
     await expect(items.filter({ hasText: "Lima's population" })).toContainText("📍 Lima (peru · LIM)");
 
@@ -116,7 +116,7 @@ test.describe("reviewing feedback", () => {
     await page.getByRole("button", { name: "Open" }).click();
 
     await page.getByRole("group", { name: "Kind" }).getByRole("button", { name: "🐞 Bug" }).click();
-    await expect(page.locator(".fr-item")).toHaveCount(1);
-    await expect(page.locator(".fr-item")).toContainText("The map is blank");
+    await expect(page.locator(css(".fr-item"))).toHaveCount(1);
+    await expect(page.locator(css(".fr-item"))).toContainText("The map is blank");
   });
 });

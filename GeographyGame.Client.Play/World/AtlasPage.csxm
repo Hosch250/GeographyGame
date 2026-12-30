@@ -4,9 +4,9 @@ public Node AtlasPage() {
   var (atlas, error) = AtlasData.UseAtlas();
   if (atlas is null) {
     return (
-      <main className="atlas-page">
-        <div className="atlas loading">
-          <div className="atlas-msg">{error is not null ? $"Couldn't load the map: {error}" : "Loading the map…"}</div>
+      <main className={AtlasStyles.AtlasPage}>
+        <div className={$"{AtlasStyles.Atlas} {AtlasStyles.Loading}"}>
+          <div className={AtlasStyles.AtlasMsg}>{error is not null ? $"Couldn't load the map: {error}" : "Loading the map…"}</div>
         </div>
       </main>
     );

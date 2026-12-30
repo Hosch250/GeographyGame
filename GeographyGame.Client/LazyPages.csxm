@@ -20,17 +20,17 @@ Node LazyPageFailed(Action retry) {
   }, [path, retry]);
 
   return (
-    <main className="page-loading" role="alert">
+    <main className={LazyPagesStyles.PageLoading} role="alert">
       <p>This page couldn't be loaded.</p>
-      <button type="button" className="btn-gold" onClick={retry}>Try again</button>
+      <button type="button" className={ControlsStyles.BtnGold} onClick={retry}>Try again</button>
     </main>
   );
 }
 
-/// <summary>The message only shows after a moment (page-loading.css), so that it doesn't flash on a fast connection.</summary>
+/// <summary>The message only shows after a moment (LazyPages.module.css), so that it doesn't flash on a fast connection.</summary>
 Node LazyPageLoading() => (
-  <main className="page-loading">
-    <p className="page-loading-text" role="status">Loading…</p>
+  <main className={LazyPagesStyles.PageLoading}>
+    <p className={LazyPagesStyles.PageLoadingText} role="status">Loading…</p>
   </main>
 );
 

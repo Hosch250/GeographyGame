@@ -1,19 +1,19 @@
 Node TierLayers(Tier t) => (
   <>
-    {!string.IsNullOrEmpty(t.Urban) ? <path className="cm-urban" d={t.Urban} /> : null}
-    {!string.IsNullOrEmpty(t.Reserve) ? <path className="cm-reserve" d={t.Reserve} /> : null}
-    {!string.IsNullOrEmpty(t.Park) ? <path className="cm-park" d={t.Park} /> : null}
-    {!string.IsNullOrEmpty(t.Water) ? <path className="cm-water" d={t.Water} /> : null}
-    {!string.IsNullOrEmpty(t.River) ? <path className="cm-river" d={t.River} /> : null}
+    {!string.IsNullOrEmpty(t.Urban) ? <path className={CityMapStyles.CmUrban} d={t.Urban} /> : null}
+    {!string.IsNullOrEmpty(t.Reserve) ? <path className={CityMapStyles.CmReserve} d={t.Reserve} /> : null}
+    {!string.IsNullOrEmpty(t.Park) ? <path className={CityMapStyles.CmPark} d={t.Park} /> : null}
+    {!string.IsNullOrEmpty(t.Water) ? <path className={CityMapStyles.CmWater} d={t.Water} /> : null}
+    {!string.IsNullOrEmpty(t.River) ? <path className={CityMapStyles.CmRiver} d={t.River} /> : null}
     {!string.IsNullOrEmpty(t.Rail) ? (
       <>
-        <path className="cm-rail-ties" d={t.Rail} />
-        <path className="cm-rail" d={t.Rail} />
+        <path className={CityMapStyles.CmRailTies} d={t.Rail} />
+        <path className={CityMapStyles.CmRail} d={t.Rail} />
       </>
     ) : null}
-    {!string.IsNullOrEmpty(t.Roads.Primary) ? <path className="cm-road primary" d={t.Roads.Primary} /> : null}
-    {!string.IsNullOrEmpty(t.Roads.Trunk) ? <path className="cm-road trunk" d={t.Roads.Trunk} /> : null}
-    {!string.IsNullOrEmpty(t.Roads.Motorway) ? <path className="cm-road motorway" d={t.Roads.Motorway} /> : null}
+    {!string.IsNullOrEmpty(t.Roads.Primary) ? <path className={$"{CityMapStyles.CmRoad} {CityMapStyles.Primary}"} d={t.Roads.Primary} /> : null}
+    {!string.IsNullOrEmpty(t.Roads.Trunk) ? <path className={$"{CityMapStyles.CmRoad} {CityMapStyles.Trunk}"} d={t.Roads.Trunk} /> : null}
+    {!string.IsNullOrEmpty(t.Roads.Motorway) ? <path className={$"{CityMapStyles.CmRoad} {CityMapStyles.Motorway}"} d={t.Roads.Motorway} /> : null}
   </>
 );
 
@@ -33,14 +33,14 @@ Node CityMapLayers(CityMapFile m, string uid) {
           </clipPath>
         ))}
       </defs>
-      <rect className="cm-land" x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
+      <rect className={CityMapStyles.CmLand} x={x0} y={y0} width={x1 - x0} height={y1 - y0} />
       {m.Plan is not null ? <PlanLayers plan={m.Plan} part={PlanPart.Ground} /> : null}
       {m.Tiers.Select((t, i) => (
         <g key={i} clipPath={$"url(#{uid}t{i})"}>
           <TierLayers t={t} />
         </g>
       ))}
-      {!string.IsNullOrEmpty(m.Limits) ? <path className="cm-limits" d={m.Limits} /> : null}
+      {!string.IsNullOrEmpty(m.Limits) ? <path className={CityMapStyles.CmLimits} d={m.Limits} /> : null}
       {m.Plan is not null ? <PlanLayers plan={m.Plan} uid={uid} /> : null}
     </>
   );

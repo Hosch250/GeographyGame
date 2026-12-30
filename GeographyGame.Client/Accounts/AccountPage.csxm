@@ -25,8 +25,8 @@ Node AccountPage() {
 
   if (!string.IsNullOrEmpty(error)) {
     return (
-      <main id="main" className="acct">
-        <p className="acct-error" role="alert">
+      <main id="main" className={AccountStyles.Acct}>
+        <p className={AccountStyles.AcctError} role="alert">
           {error}
         </p>
       </main>
@@ -34,8 +34,8 @@ Node AccountPage() {
   }
   if (account is null || me is null) {
     return (
-      <main id="main" className="acct">
-        <p className="acct-loading">Loading your account…</p>
+      <main id="main" className={AccountStyles.Acct}>
+        <p className={AccountStyles.AcctLoading}>Loading your account…</p>
       </main>
     );
   }
@@ -48,14 +48,14 @@ Node AccountPage() {
   }
   var visa = <VisaPanel username={account.Username} onOpen={kind => setDialog(kind)} />;
   Node ForgetButton(string where) => (account.Username is null ? (
-      <button type="button" className={$"acct-forget {where}"} onClick={() => setDialog(AccountDialogKind.Forget)}>
+      <button type="button" className={$"{AccountStyles.AcctForget} {where}"} onClick={() => setDialog(AccountDialogKind.Forget)}>
         Forget me on this device
       </button>
     ) : null);
 
   return (
-    <main id="main" className="acct">
-      <div className="acct-side">
+    <main id="main" className={AccountStyles.Acct}>
+      <div className={AccountStyles.AcctSide}>
         <PassportCard
           account={account}
           name={name}
@@ -64,16 +64,16 @@ Node AccountPage() {
           onPickColor={PickColor}
           visa={visa}
         />
-        {ForgetButton("desk-only")}
+        {ForgetButton(AccountStyles.DeskOnly)}
       </div>
 
-      <div className="acct-main">
+      <div className={AccountStyles.AcctMain}>
         <h1>Your account</h1>
         <AccountTabs tab={tab} onTab={OnTab} requests={friends.Friends?.Incoming.Count ?? 0}>
           {tab == AccountTab.Passport ? (
             <>
               <AccountStats account={account} />
-              <div className="acct-cols">
+              <div className={AccountStyles.AcctCols}>
                 <StampBook stamps={account.Stamps} achievements={account.Achievements} />
                 <RecentGames games={account.Games} />
               </div>
@@ -87,10 +87,10 @@ Node AccountPage() {
         </AccountTabs>
       </div>
 
-      <section className="paper acct-id mob-only" aria-label={account.Username is not null ? "Signed in" : "Sign up"}>
+      <section className={$"{AccountStyles.Paper} {AccountStyles.AcctId} {AccountStyles.MobOnly}"} aria-label={account.Username is not null ? "Signed in" : "Sign up"}>
         {visa}
       </section>
-      {ForgetButton("mob-only")}
+      {ForgetButton(AccountStyles.MobOnly)}
 
       <AccountDialogs
         open={dialog}

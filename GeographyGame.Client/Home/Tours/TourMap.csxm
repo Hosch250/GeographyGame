@@ -16,14 +16,14 @@ Node TourMap(Tour tour, GameMode mode, string focus, string selected, Action<str
   var pins = TourMapFile.PinDecks(tour);
 
   return (
-    <div className="map-wrap">
-      <svg className="map" viewBox={$"{x} {y} {width} {height}"} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Decks on the map">
+    <div className={TourStyles.MapWrap}>
+      <svg className={TourStyles.Map} viewBox={$"{x} {y} {width} {height}"} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Decks on the map">
         {world is not null ? <TourLand tour={tour} mode={mode} world={world} scale={scale} /> : null}
         {pins.Select(deck => (
           <TourPin key={deck.Id} tour={tour} mode={mode} deck={deck} scale={scale} selected={selected == deck.Id} named={focus != "world"} onPick={onPick} />
         ))}
       </svg>
-      <div className="map-key">
+      <div className={TourStyles.MapKey}>
         {failed ? <span>The map outlines didn't load.</span> : null}
         {mode == GameMode.FreePlay ? (
           <span><i style={new() { background = "#4f7fd1" }} />Deck</span>
@@ -44,7 +44,7 @@ Node TourMap(Tour tour, GameMode mode, string focus, string selected, Action<str
 
 /// <summary>The continents' outlines, brighter when they're open to play.</summary>
 Node TourLand(Tour tour, GameMode mode, IReadOnlyDictionary<string, string> world, double scale) => (
-  <g className="land">
+  <g className={TourStyles.Land}>
     {tour.Continents.Select(c => {
       var open = mode == GameMode.FreePlay || c.Visa;
       return <path key={c.Id} d={world.GetValueOrDefault(c.Id)} fill={open ? tour.ColorOf(c) : "#3a4f6e"} fillOpacity={open ? 0.28 : 0.35} strokeWidth={0.6 * scale} />;
@@ -66,7 +66,7 @@ Node TourPin(Tour tour, GameMode mode, TourNode deck, double scale, bool selecte
   }
 
   return (
-    <g className={$"pin {status.Slug()}"} role="button" tabIndex={0} aria-label={$"{deck.Name}: {about}"} onClick={() => onPick(deck.Id)} onKeyDown={OnKey}>
+    <g className={$"{TourStyles.Pin} {status.ClassOf()}"} role="button" tabIndex={0} aria-label={$"{deck.Name}: {about}"} onClick={() => onPick(deck.Id)} onKeyDown={OnKey}>
       <title>{$"{deck.Name} · {about}"}</title>
       <circle cx={x} cy={y} r={9 * scale} fill="#000" fillOpacity={0} />
       <g fill={fill} stroke={selected ? "#fff" : "#0b1626"} strokeWidth={(selected ? 2 : 1.2) * scale}>

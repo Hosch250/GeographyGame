@@ -3,7 +3,7 @@ Node NameTag(Pt at, string text) {
   var (element, measured) = TextWidthHook.UseTextWidth(text, text.Length * 7.2);
   var width = measured + 22;
   return (
-    <g className="tname" transform={$"translate({at.Item1} {at.Item2})"}>
+    <g className={MapViewStyles.Tname} transform={$"translate({at.Item1} {at.Item2})"}>
       <g>
         <rect x={-width / 2} y={-11} width={width} height={22} rx={11} />
         <text ref={element} y={0.5}>{text}</text>

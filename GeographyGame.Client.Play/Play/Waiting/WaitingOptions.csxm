@@ -10,7 +10,7 @@ Node GameSettings() {
   return (
     <>
       {isHost ? (
-        <label className="privacy">
+        <label className={GameStyles.Privacy}>
           <input type="checkbox" checked={game.IsPrivate == true} disabled={busy} onChange={e => run(api => api.SetPrivate(game.Id, e.Target.Checked))} />
           <span>
             <strong>Private game.</strong> It isn't listed on the home page, so only people you send the invite link to can join.
@@ -18,7 +18,7 @@ Node GameSettings() {
         </label>
       ) : null}
       {canSetGoals ? (
-        <label className="privacy">
+        <label className={GameStyles.Privacy}>
           <input type="checkbox" checked={game.GoalsOn == true} disabled={busy} onChange={e => run(api => api.SetGoals(game.Id, e.Target.Checked))} />
           <span>
             <strong>🎒 Goal cards.</strong> Everyone is dealt three secret goals at the start and keeps one, like "3 places exporting
@@ -27,7 +27,7 @@ Node GameSettings() {
         </label>
       ) : null}
       {game.GoalsOn == true && !isHost ? (
-        <p className="goals-on">
+        <p className={GameStyles.GoalsOn}>
           🎒 <strong>Goal cards are on.</strong> You'll keep one of three secret goals at the start, and your route only wins if it
           meets it.
         </p>
@@ -42,11 +42,11 @@ Node ExploreLinks(int tileSet) {
   var atlasDeck = AtlasData.DeckIds.At(tileSet);
   return (
     <>
-      <a className="btn explore" href={$"/deck/{tileSet}"} target="_blank" rel="noopener">
+      <a className={$"{GameStyles.Btn} {GameStyles.Explore}"} href={$"/deck/{tileSet}"} target="_blank" rel="noopener">
         🧩 See every tile in the deck
       </a>
       {!string.IsNullOrEmpty(atlasDeck) ? (
-        <a className="btn explore" href={$"/atlas?deck={atlasDeck}&tab=route"} target="_blank" rel="noopener">
+        <a className={$"{GameStyles.Btn} {GameStyles.Explore}"} href={$"/atlas?deck={atlasDeck}&tab=route"} target="_blank" rel="noopener">
           🧭 Explore the {!string.IsNullOrEmpty(factsDeck) ? FactDecks.DeckLabels[factsDeck] : ""} deck on the atlas
         </a>
       ) : null}

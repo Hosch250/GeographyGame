@@ -6,8 +6,8 @@ Node KeyForm(string? error, Action<string> onSubmit) {
     if (!string.IsNullOrEmpty(value.Trim())) onSubmit(value.Trim());
   }
   return (
-    <main id="main" className="feedback-review">
-      <form className="fr-key" onSubmit={Submit}>
+    <main id="main" className={FeedbackReviewStyles.FeedbackReview}>
+      <form className={FeedbackReviewStyles.FrKey} onSubmit={Submit}>
         <h1>Feedback review</h1>
         <p>Enter the review key set on the server as Feedback:ReviewKey. It's remembered in this browser.</p>
         <input
@@ -19,11 +19,11 @@ Node KeyForm(string? error, Action<string> onSubmit) {
           autoFocus
         />
         {!string.IsNullOrEmpty(error) ? (
-          <p className="feedback-error" role="alert">
+          <p className={FeedbackReviewStyles.FeedbackError} role="alert">
             {error}
           </p>
         ) : null}
-        <button type="submit" className="btn-gold" disabled={string.IsNullOrEmpty(value.Trim())}>
+        <button type="submit" className={ControlsStyles.BtnGold} disabled={string.IsNullOrEmpty(value.Trim())}>
           Open
         </button>
       </form>

@@ -12,10 +12,10 @@ Node Timeline(Replay replay, IReadOnlyList<IReadOnlyList<int>> links, IReadOnlyL
   var grid = new List<int> { 0, Num.Round((double)max / 3), Num.Round((double)(2 * max) / 3), max };
 
   return (
-    <div className="rpl-scrub">
-      <svg className="rpl-chart" viewBox={$"0 0 {W} {H}"} preserveAspectRatio="none" aria-hidden="true">
+    <div className={ReplayStyles.RplScrub}>
+      <svg className={ReplayStyles.RplChart} viewBox={$"0 0 {W} {H}"} preserveAspectRatio="none" aria-hidden="true">
         {grid.Select(n => (
-          <line key={n} x1={0} x2={W} y1={Y(n)} y2={Y(n)} className="grid" />
+          <line key={n} x1={0} x2={W} y1={Y(n)} y2={Y(n)} className={ReplayStyles.Grid} />
         ))}
         {replay.Players.Select((_, seat) => ReplayModel.Sees(view, seat) ? (
             <polyline
@@ -24,9 +24,9 @@ Node Timeline(Replay replay, IReadOnlyList<IReadOnlyList<int>> links, IReadOnlyL
               stroke={PlayerColors.PlayerColor(seat)}
             />
           ) : null)}
-        <line x1={X(at)} x2={X(at)} y1={0} y2={H} className="now" />
+        <line x1={X(at)} x2={X(at)} y1={0} y2={H} className={ReplayStyles.Now} />
       </svg>
-      <div className="rpl-marks">
+      <div className={ReplayStyles.RplMarks}>
         {marks
           .Where(m => m.Seat is null || ReplayModel.Sees(view, m.Seat.Value))
           .Select(m => (

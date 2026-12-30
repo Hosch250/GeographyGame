@@ -12,23 +12,23 @@ Node RouteFinder(Atlas atlas, RouteEndsInfo ends, Action<string, string> onFind,
   }
 
   return (
-    <div className="rf">
-      <div className="a-meta" style={new() { fontSize = 13, lineHeight = 1.5 }}>
+    <div className={AtlasStyles.Rf}>
+      <div className={AtlasStyles.AMeta} style={new() { fontSize = 13, lineHeight = 1.5 }}>
         Pick two places to see the fewest tiles that would join them. No tiles needed: it's a way to learn the deck before you play.
       </div>
       <label htmlFor="rf-a">From</label>
       <input id="rf-a" list="atlas-names" value={from} onChange={e => setFrom(e.Target.Value)} onKeyDown={FindOnEnter} />
       <label htmlFor="rf-b">To</label>
       <input id="rf-b" list="atlas-names" value={to} onChange={e => setTo(e.Target.Value)} onKeyDown={FindOnEnter} />
-      <div className="row">
-        <button type="button" className="a-btn" onClick={() => onFind(from, to)}>
+      <div className={AtlasStyles.Row}>
+        <button type="button" className={AtlasStyles.ABtn} onClick={() => onFind(from, to)}>
           Find route
         </button>
-        <button type="button" className="a-btn ghost" onClick={Swap}>
+        <button type="button" className={$"{AtlasStyles.ABtn} {AtlasStyles.Ghost}"} onClick={Swap}>
           ⇅ Swap
         </button>
       </div>
-      {route?.Error is { } error ? <div className="rfmsg">{error}</div> : null}
+      {route?.Error is { } error ? <div className={AtlasStyles.Rfmsg}>{error}</div> : null}
       {route?.Path is { } path ? <RouteSteps atlas={atlas} deck={atlas.DeckById[path.Deck]} path={path.Path} onSelect={onSelect} /> : null}
     </div>
   );
@@ -38,15 +38,15 @@ Node RouteSteps(Atlas atlas, AtlasDeck deck, IReadOnlyList<string> path, Action<
   var links = path.Count(AtlasData.IsLink);
   return (
     <>
-      <div className="rfmsg">
+      <div className={AtlasStyles.Rfmsg}>
         Shortest chain in the <b>{deck.Name}</b> deck: <b>{path.Count} tiles</b> ({path.Count - links} places, {links} transport). Transport tiles can sit in the middle of a route but never at either end.
       </div>
-      <ol className="steps">
+      <ol className={AtlasStyles.Steps}>
         {path.Select(code => {
           var tile = deck.Tile[code];
           var link = AtlasData.IsLink(code);
           return (
-            <li key={code} className={link ? "l" : ""}>
+            <li key={code} className={link ? AtlasStyles.L : ""}>
               <button type="button" onClick={() => onSelect(link ? new(code, deck.Id) : new(code))}>
                 {link ? tile.N : atlas.Places[code].Name}
                 <small>{link ? Themes.LinkKindName[Themes.LinkKindOf(tile.N)] : tile.K > 1 ? $"{tile.K} copies" : "1 copy"}</small>

@@ -3,7 +3,7 @@ Node CultureSection(CountryFacts facts, bool hasBlurb) {
   var culture = facts.Culture;
   if (culture is null) {
     return hasBlurb ? null : (
-      <section className="pd-sec">
+      <section className={DetailsStyles.PdSec}>
         <h4>Culture</h4>
         <Missing facts={facts} name={facts.Name}>
           No culture summary from an allowed source.
@@ -16,18 +16,18 @@ Node CultureSection(CountryFacts facts, bool hasBlurb) {
     return null;
   }
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>Culture</h4>
       {summary is not null ? (
-        <p className="pd-summary">
+        <p className={DetailsStyles.PdSummary}>
           {summary}
           <SourceRef index={culture.Source} sources={facts.Sources} />
         </p>
       ) : null}
       {culture.Sections.Count > 0 ? (
-        <div className="pd-chips">
+        <div className={DetailsStyles.PdChips}>
           {culture.Sections.Select(s => (
-            <a key={s.Url} className="pd-chip" href={s.Url} target="_blank" rel="noopener noreferrer">
+            <a key={s.Url} className={DetailsStyles.PdChip} href={s.Url} target="_blank" rel="noopener noreferrer">
               {s.Title} ↗
             </a>
           ))}

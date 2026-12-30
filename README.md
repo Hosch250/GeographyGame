@@ -34,7 +34,15 @@ cd e2e; npm ci; npx playwright install firefox; npm test
 - **JSON types** that only `Play` reads go in `PlayJson`, and others in `AppJson`.
 - All three have the same namespaces.
 
-Each project has its styles in `Styles`. The files are bundled in the order of their names, and some rules count on a later file winning. That's why they have numbers. Across projects, `Shared` comes first, then `Client`, and `Play` last.
+## Styles
+
+Each feature has its styles in a CSS module beside its components, such as `Play/Game.module.css`. Its classes are constants (`.tile-hit` is `GameStyles.TileHit`), and each gets an ending of its own in the page, so two modules can use the same name.
+
+- **An element that two modules style** gets a class from each, such as `$"{GameStyles.Btn} {GoalsStyles.Btn}"`.
+- **Order:** files are bundled in the order of their paths, `Shared` first, then `Client`, and `Play` last. Where two modules set the same thing on one element, make the rule that should win more specific.
+- **`.gg`** stays a plain class (`:global(.gg)`), as most of the game's modules use it to scope their rules. So do `.panning` and `.dragging`, which `PanZoom` sets on a map.
+- **`00-base.css`** in `Shared` has the palette and the rules for the whole page. Animations that several modules use are in `00-animations.css` in `Play`.
+- **Browser tests** find elements by these names with `css(".tile .gdot")` from `e2e/fixtures.ts`.
 
 ## Tools that still write TypeScript
 

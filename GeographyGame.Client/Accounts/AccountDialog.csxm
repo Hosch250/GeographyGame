@@ -24,20 +24,20 @@ Node AccountDialog(bool open, string title, Node? text, string confirm, bool dan
   }
 
   return (
-    <Dialog open={open} className="acct-dialog" aria-label={title} onClose={Close}>
+    <Dialog open={open} className={AccountDialogStyles.AcctDialog} aria-label={title} onClose={Close}>
       <form onSubmit={Submit}>
         <h3>{title}</h3>
         <p>{text}</p>
         {!string.IsNullOrEmpty(error) ? (
-          <p className="acct-dialog-error" role="alert">
+          <p className={AccountDialogStyles.AcctDialogError} role="alert">
             {error}
           </p>
         ) : null}
-        <div className="acts">
-          <button type="button" className="abtn" onClick={Close}>
+        <div className={AccountDialogStyles.Acts}>
+          <button type="button" className={AccountDialogStyles.Abtn} onClick={Close}>
             Cancel
           </button>
-          <button type="submit" className={danger ? "abtn danger" : "abtn gold"} disabled={busy}>
+          <button type="submit" className={danger ? $"{AccountDialogStyles.Abtn} {AccountDialogStyles.Danger}" : $"{AccountDialogStyles.Abtn} {AccountDialogStyles.Gold}"} disabled={busy}>
             {busy ? "…" : confirm}
           </button>
         </div>

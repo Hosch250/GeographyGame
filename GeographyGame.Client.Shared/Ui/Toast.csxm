@@ -7,7 +7,7 @@ public Node Toast(string? message, Action onDismiss, ToastTone tone = ToastTone.
 
   if (string.IsNullOrEmpty(message)) return null;
   return (
-    <div className={new[] { "toast", tone == ToastTone.Error ? "error" : "notice", className }.Classes()} role={tone == ToastTone.Error ? "alert" : "status"} onClick={onDismiss}>
+    <div className={new[] { ToastStyles.Toast, tone == ToastTone.Error ? ToastStyles.Error : ToastStyles.Notice, className }.Classes()} role={tone == ToastTone.Error ? "alert" : "status"} onClick={onDismiss}>
       {message}
     </div>
   );

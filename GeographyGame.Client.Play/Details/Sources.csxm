@@ -4,9 +4,9 @@ Node SourcesSection(IReadOnlyList<FactSource> sources) {
     return null;
   }
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>Sources</h4>
-      <ol className="pd-sources">
+      <ol className={DetailsStyles.PdSources}>
         {sources.Select((s, i) => (
           <li key={i}>
             <a href={s.Url} target="_blank" rel="noopener noreferrer">

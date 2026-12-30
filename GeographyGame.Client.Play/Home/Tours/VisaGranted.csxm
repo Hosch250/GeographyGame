@@ -6,15 +6,15 @@ using static GeographyGame.Client.Home.Tours.VisaGrantedParts;
 /// </summary>
 Node VisaGranted(Tour tour, TourNode from, IReadOnlyList<TourNode> decks, Action onSeeTour, Action onClose) {
   return (
-    <div className="visa-scrim" onClick={e => { if (e.Target == e.CurrentTarget) onClose(); }}>
-      <div className="visa" role="dialog" aria-modal="true" aria-labelledby="visa-title">
+    <div className={VisaGrantedStyles.VisaScrim} onClick={e => { if (e.Target == e.CurrentTarget) onClose(); }}>
+      <div className={VisaGrantedStyles.Visa} role="dialog" aria-modal="true" aria-labelledby="visa-title">
         <h3 id="visa-title">Visa granted</h3>
         <p>{from.Name} is in your passport. You can now play:</p>
-        <div className="visa-stamps">
+        <div className={VisaGrantedStyles.VisaStamps}>
           {decks.Select((d, i) => (
             <div
               key={d.Id}
-              className={$"vstamp{(d.Kind == TourDeckKind.City ? " city" : "")}"}
+              className={$"{VisaGrantedStyles.Vstamp} {(d.Kind == TourDeckKind.City ? VisaGrantedStyles.City : "")}"}
               style={new() { ["--c"] = tour.ColorOf(d), ["--r"] = $"{Tilt[i % 4]}deg", animationDelay = $"{0.15 + i * 0.18}s" }}
             >
               <div>
@@ -25,7 +25,7 @@ Node VisaGranted(Tour tour, TourNode from, IReadOnlyList<TourNode> decks, Action
             </div>
           ))}
         </div>
-        <button type="button" className="btn primary" onClick={onSeeTour} autoFocus>
+        <button type="button" className={$"{VisaGrantedStyles.Btn} {VisaGrantedStyles.Primary}"} onClick={onSeeTour} autoFocus>
           See the tour
         </button>
       </div>

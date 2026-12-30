@@ -5,15 +5,15 @@
 Node GamesStrip(int openCount, bool loading, bool disabled, bool pending, Action onQuickJoin) {
   var count = loading && openCount == 0 ? "Open games" : $"{openCount} open game{(openCount == 1 ? "" : "s")}";
   return (
-    <div className="games-strip">
+    <div className={LobbyStyles.GamesStrip}>
       <button
         type="button"
-        className="games-strip-see"
+        className={LobbyStyles.GamesStripSee}
         onClick={() => Document.GetElementById("open-games")?.ScrollIntoView(behavior: "smooth", block: "start")}
       >
         {count} <span aria-hidden="true">↓</span>
       </button>
-      <button type="button" className="games-strip-join" disabled={disabled} onClick={onQuickJoin}>
+      <button type="button" className={LobbyStyles.GamesStripJoin} disabled={disabled} onClick={onQuickJoin}>
         {pending ? "Finding a seat…" : "Quick join"} <span aria-hidden="true">→</span>
       </button>
     </div>

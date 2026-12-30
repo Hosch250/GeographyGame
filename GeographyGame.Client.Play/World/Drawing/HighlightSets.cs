@@ -25,15 +25,15 @@ public static class HighlightSets {
     void Add(string code, string className) {
       if (!atlas.Places.ContainsKey(code)) return;
       if (!classes.ContainsKey(code)) order.Add(code);
-      if (!classes.ContainsKey(code) || className is "focus" or "held") classes[code] = className;
+      if (!classes.ContainsKey(code) || className is MapViewStyles.Focus or MapViewStyles.Held) classes[code] = className;
     }
-    if (args.Held is { } held && held != args.Focus) Add(held, "held");
+    if (args.Held is { } held && held != args.Focus) Add(held, MapViewStyles.Held);
     if (args.ThemeHi is { } theme) {
-      foreach (var place in atlas.Places.Values.Where(p => ThemeLit(p, theme, args.Mode, args.Month) && InView(p, args.DeckId))) Add(place.Code, "theme-hi");
+      foreach (var place in atlas.Places.Values.Where(p => ThemeLit(p, theme, args.Mode, args.Month) && InView(p, args.DeckId))) Add(place.Code, MapViewStyles.ThemeHi);
     }
-    foreach (var code in args.RouteAndRings) Add(code, "rt");
-    foreach (var code in args.Neighbours) Add(code, "nb");
-    if (args.Focus is { } focus) Add(focus, "focus");
+    foreach (var code in args.RouteAndRings) Add(code, MapViewStyles.Rt);
+    foreach (var code in args.Neighbours) Add(code, MapViewStyles.Nb);
+    if (args.Focus is { } focus) Add(focus, MapViewStyles.Focus);
     return order.Select(code => (code, classes[code])).ToList();
   }
 

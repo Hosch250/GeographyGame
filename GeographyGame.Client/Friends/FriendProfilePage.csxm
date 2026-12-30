@@ -18,8 +18,8 @@ Node FriendProfilePage(string friendId) {
 
   if (error is not null || friend is null) {
     return (
-      <main id="main" className="acct">
-        <p className={error is not null ? "acct-error" : "acct-loading"} role={error is not null ? "alert" : null}>
+      <main id="main" className={AccountStyles.Acct}>
+        <p className={error is not null ? AccountStyles.AcctError : AccountStyles.AcctLoading} role={error is not null ? "alert" : null}>
           {error ?? "Loading your friend's passport…"}
         </p>
       </main>
@@ -27,24 +27,24 @@ Node FriendProfilePage(string friendId) {
   }
 
   return (
-    <main id="main" className="acct">
-      <div className="acct-side">
-        <Link className="fr-back" to="/account#friends">
+    <main id="main" className={AccountStyles.Acct}>
+      <div className={AccountStyles.AcctSide}>
+        <Link className={FriendsStyles.FrBack} to="/account#friends">
           ← Your friends
         </Link>
-        <section className="paper fr-card" aria-label={$"{friend.Name}'s passport"}>
-          <div className="fr-head">
+        <section className={$"{AccountStyles.Paper} {FriendsStyles.FrCard}"} aria-label={$"{friend.Name}'s passport"}>
+          <div className={FriendsStyles.FrHead}>
             <FriendDot name={friend.Name} color={friend.Color} />
-            <div className="fr-name">{friend.Name}</div>
+            <div className={FriendsStyles.FrName}>{friend.Name}</div>
           </div>
           <p>Playing since {FriendFormat.DayText(friend.Since)}.</p>
         </section>
       </div>
 
-      <div className="acct-main">
+      <div className={AccountStyles.AcctMain}>
         <h1>{friend.Name}'s passport</h1>
         <AccountStats account={friend} />
-        <div className="acct-cols">
+        <div className={AccountStyles.AcctCols}>
           <StampBook stamps={friend.Stamps} achievements={friend.Achievements} />
           <RecentGames games={friend.Games} empty={$"{friend.Name} hasn't finished a game yet."} />
         </div>

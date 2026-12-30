@@ -9,7 +9,7 @@ public sealed record PinState(IReadOnlySet<string> Route, string? Hover = null, 
   public bool Names(string code) => code == Hover || code == Held || code == Selected;
 
   public string ClassesOf(string code) =>
-    (Route.Contains(code) ? " route" : "") + (code == Hover ? " hover" : "") + (code == Held ? " held" : "") + (code == Selected ? " sel" : "");
+    new[] { Route.Contains(code) ? PinsStyles.Route : null, code == Hover ? PinsStyles.Hover : null, code == Held ? PinsStyles.Held : null, code == Selected ? PinsStyles.Sel : null }.Classes();
 }
 
 /// <summary>The side of a pin its name goes on.</summary>
@@ -23,7 +23,7 @@ Node PinTag(string name, string at, PinSide side) {
   var (text, width) = TextWidthHook.UseTextWidth(name, name.Length * 7);
   var x = side == PinSide.Left ? -(width + 18) : 0;
   return (
-    <g className="pin-tag" transform={at}>
+    <g className={PinsStyles.PinTag} transform={at}>
       <rect x={x} y={-11} width={width + 18} height={22} rx={11} />
       <text ref={text} x={x + 9} y={0.5}>
         {name}
@@ -38,14 +38,14 @@ Node Pin(PinSpot spot, string classes, PinSide? label) {
   var dot = spot.Icon == "";
   var near = (label == PinSide.Left ? -1 : 1) * (dot ? 9 : 13);
   return (
-    <g className={$"pin{classes}{(dot ? " dot" : "")}"} data-pin={spot.Code} transform={$"translate({spot.X} {spot.Y})"}>
+    <g className={$"{PinsStyles.Pin} {classes} {(dot ? PinsStyles.Dot : "")}"} data-pin={spot.Code} transform={$"translate({spot.X} {spot.Y})"}>
       <g>
-        {dot ? <circle className="pin-body" r={5} /> : (
+        {dot ? <circle className={PinsStyles.PinBody} r={5} /> : (
           <>
-            <path className="pin-body" d="M0 0C-2.6-5.2-9-9.2-9-15.5a9 9 0 1 1 18 0C9-9.2 2.6-5.2 0 0Z" />
+            <path className={PinsStyles.PinBody} d="M0 0C-2.6-5.2-9-9.2-9-15.5a9 9 0 1 1 18 0C9-9.2 2.6-5.2 0 0Z" />
             {/* the icon keeps a light face, so a gold pin shows as a ring and the icon stays readable */}
-            <circle className="pin-face" cy={-15.5} r={6.6} />
-            <text className="pin-icon" y={-15.5}>
+            <circle className={PinsStyles.PinFace} cy={-15.5} r={6.6} />
+            <text className={PinsStyles.PinIcon} y={-15.5}>
               {spot.Icon}
             </text>
           </>
@@ -61,14 +61,15 @@ Node Pin(PinSpot spot, string classes, PinSide? label) {
 /// Lower pins are drawn over higher ones, and the route, hovered and open places over the rest.
 /// Names sit to the right of their pins; when more than one is up, the leftmost pin's name goes to its left instead,
 /// so the two run apart and never cover each other however close the pins are.
+/// `past` is for a map of the past: its seats are drawn in the old map's ink.
 /// </summary>
 [Memo]
-Node PinLayer(IReadOnlyList<PinSpot> pins, PinState state) {
+Node PinLayer(IReadOnlyList<PinSpot> pins, PinState state, bool past = false) {
   int Rank(PinSpot pin) => state.Names(pin.Code) ? 2 : state.Route.Contains(pin.Code) ? 1 : 0;
   var named = pins.Where(pin => state.Names(pin.Code)).ToList();
   var leftmost = named.Count > 1 ? named.MinBy(pin => pin.X)!.Code : null;
   return (
-    <g className="pins">
+    <g className={past ? $"{PinsStyles.Pins} {PinsStyles.Past}" : PinsStyles.Pins}>
       {pins.OrderBy(Rank).ThenBy(pin => pin.Y).Select(pin => (
         <Pin key={pin.Code} spot={pin} classes={state.ClassesOf(pin.Code)} label={state.Names(pin.Code) ? (pin.Code == leftmost ? PinSide.Left : PinSide.Right) : null} />
       ))}

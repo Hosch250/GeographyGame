@@ -1,9 +1,9 @@
 Node StatTile(Node? value, int? of, string label, bool? highlight) {
   return (
-    <div className={highlight == true ? "stat hl" : "stat"}>
+    <div className={highlight == true ? $"{AccountStyles.Stat} {AccountStyles.Hl}" : AccountStyles.Stat}>
       <b>
         {value}
-        {of is not null ? <span className="of"> / {of}</span> : null}
+        {of is not null ? <span className={AccountStyles.Of}> / {of}</span> : null}
       </b>
       <span>{label}</span>
     </div>
@@ -15,7 +15,7 @@ Node AccountStats(Account account) {
   var winRate = account.Played != 0 ? $"{Num.Round((double)(100 * account.Won) / account.Played)}%" : "–";
   var achievements = new HashSet<string>(account.Achievements.Earned.Select(e => e.Id)).Count;
   return (
-    <div className="acct-stats">
+    <div className={AccountStyles.AcctStats}>
       <StatTile value={account.Played} label="Games played" />
       <StatTile value={account.Won} label="Wins" highlight />
       <StatTile value={winRate} label="Win rate" />

@@ -2,19 +2,19 @@
 Node PlaceHeader(string code, CountryFacts? facts, string name, string kicker, string deckLabel, Action onClose) {
   var transport = GameGeo.IsTransport(code);
   return (
-    <header className="pd-head">
-      <div className={$"pd-outline {(transport ? "link" : "")}"}>
+    <header className={DetailsStyles.PdHead}>
+      <div className={$"{DetailsStyles.PdOutline} {(transport ? DetailsStyles.Link : "")}"}>
         <Emblem code={code} facts={facts} name={name} />
         {!transport ? <Flag facts={facts} name={name} /> : null}
       </div>
-      <div className="pd-titles">
-        <div className="pd-kicker">{kicker}</div>
-        <h2 className="pd-title">{name}</h2>
-        <div className="pd-sub">
+      <div className={DetailsStyles.PdTitles}>
+        <div className={DetailsStyles.PdKicker}>{kicker}</div>
+        <h2 className={DetailsStyles.PdTitle}>{name}</h2>
+        <div className={DetailsStyles.PdSub}>
           {deckLabel} deck · {code.Replace("$", "")}
         </div>
       </div>
-      <button type="button" className="pd-close" aria-label="Close the guidebook" title="Close" onClick={onClose}>
+      <button type="button" className={DetailsStyles.PdClose} aria-label="Close the guidebook" title="Close" onClick={onClose}>
         ✕
       </button>
     </header>

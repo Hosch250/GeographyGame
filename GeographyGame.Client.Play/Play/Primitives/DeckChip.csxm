@@ -8,10 +8,10 @@ Node DeckChip() {
   var mode = game.Mode == GameMode.FreePlay ? "Free play" : "Grand Tour";
   var year = Destinations.DestinationFor(game.TileSet)?.Year;
   return (
-    <div className="deck-chip" style={new() { ["--c"] = deck.Color }} aria-label={$"{deck.Name}{(year is not null ? $", {Destinations.YearText(year.Value)}" : "")}, {mode}"}>
+    <div className={GameStyles.DeckChip} style={new() { ["--c"] = deck.Color }} aria-label={$"{deck.Name}{(year is not null ? $", {Destinations.YearText(year.Value)}" : "")}, {mode}"}>
       <i aria-hidden="true" />
       <b>{deck.Name}</b>
-      {year is not null ? <em className="era">⏳ {Destinations.YearText(year.Value)}</em> : null}
+      {year is not null ? <em className={GameStyles.Era}>⏳ {Destinations.YearText(year.Value)}</em> : null}
       <span>{mode}</span>
     </div>
   );

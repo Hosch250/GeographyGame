@@ -18,9 +18,9 @@ Node BottomSheet(bool open, Action onToggle, SheetTab tab, Action<SheetTab> onTa
   var resting = stop switch { SheetStop.Closed => "258px", SheetStop.Open => "calc(100% - 72px)", _ => "100%" };
 
   return (
-    <section className={$"sheet {(open ? "open" : "")}{(full ? " full" : "")}{(drag.Dragging ? " dragging" : "")}"} style={drag.Dragging ? new Style { height = SheetDragHook.DraggedHeight(resting, drag.Offset) } : null}>
-      <div className="grab" {...drag.Handle} />
-      <div className="sheet-head">
+    <section className={$"{GameStyles.Sheet} {(open ? GameStyles.Open : "")} {(full ? GameStyles.Full : "")} {(drag.Dragging ? GameStyles.Dragging : "")}"} style={drag.Dragging ? new Style { height = SheetDragHook.DraggedHeight(resting, drag.Offset) } : null}>
+      <div className={GameStyles.Grab} {...drag.Handle} />
+      <div className={GameStyles.SheetHead}>
         <SegmentedControl
           value={tab}
           onChange={onTab}
@@ -32,7 +32,7 @@ Node BottomSheet(bool open, Action onToggle, SheetTab tab, Action<SheetTab> onTa
         />
         <CollapseToggle open={open} direction={CollapseDirection.Down} onToggle={onToggle} label={tab switch { SheetTab.Route => "itinerary", SheetTab.Activity => "activity", _ => "goal" }} />
       </div>
-      <div className="sheet-body">{children}</div>
+      <div className={GameStyles.SheetBody}>{children}</div>
     </section>
   );
 }

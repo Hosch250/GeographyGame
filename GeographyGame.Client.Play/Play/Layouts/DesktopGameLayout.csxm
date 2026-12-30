@@ -12,36 +12,36 @@ Node DesktopGameLayout() {
   return (
     <>
       <GameBackdrop />
-      <div className={$"overlay desk {(prefs.RoutePos == RoutePos.Bottom ? "bottom" : "left")}"}>
-        <GlassPanel className="d-brand">
+      <div className={$"{GameStyles.Overlay} {GameStyles.Desk} {(prefs.RoutePos == RoutePos.Bottom ? GameStyles.Bottom : GameStyles.Left)}"}>
+        <GlassPanel className={GameStyles.DBrand}>
           <Brand />
           <DeckChip />
           <RoutePosControl prefs={prefs} change={change} />
           <MapModeControl />
           <GuideLink />
-          <ThemeToggle className="game-theme" />
+          <ThemeToggle className={ThemeToggleStyles.GameTheme} />
         </GlassPanel>
 
         {prefs.RoutePos == RoutePos.Bottom ? (
-          <div className="stack d-left">
+          <div className={$"{GameStyles.Stack} {GameStyles.DLeft}"}>
             <PlayerList style={PlayerListStyle.Cards} />
           </div>
         ) : null}
 
-        <div className="d-status">
+        <div className={GameStyles.DStatus}>
           <TurnStatus pill />
         </div>
 
-        <div className="stack d-right">
-          <GlassPanel className="d-piles">
+        <div className={$"{GameStyles.Stack} {GameStyles.DRight}"}>
+          <GlassPanel className={GameStyles.DPiles}>
             <Piles width={78} />
-            <div className="hand-row">
+            <div className={GameStyles.HandRow}>
               <HandTile width={112} />
               <HandHint variant={HintVariant.Full} />
             </div>
           </GlassPanel>
-          <GoalPanel className="d-goal" open={prefs.GoalOpen} onToggle={() => change(p => p with { GoalOpen = !p.GoalOpen })} />
-          <GlassPanel className="d-activity">
+          <GoalPanel className={GoalsStyles.DGoal} open={prefs.GoalOpen} onToggle={() => change(p => p with { GoalOpen = !p.GoalOpen })} />
+          <GlassPanel className={GameStyles.DActivity}>
             <ActivityPanel open={prefs.FeedOpen} onToggle={() => change(p => p with { FeedOpen = !p.FeedOpen })} />
           </GlassPanel>
         </div>
@@ -49,8 +49,8 @@ Node DesktopGameLayout() {
         <RoutePlacement
           prefs={prefs}
           change={change}
-          dockSlot="d-dock"
-          columnSlot="d-left"
+          dockSlot={GameStyles.DDock}
+          columnSlot={GameStyles.DLeft}
           tileWidth={tileWidth}
           gap={DockGap}
           header={<PlayerList style={PlayerListStyle.Stack} />}

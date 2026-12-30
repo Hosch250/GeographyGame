@@ -1,15 +1,15 @@
 Node TradeTotal(string label, Figure? figure, IReadOnlyList<FactSource> sources) {
   if (figure is null) {
-    return <div className="pd-stat pd-meta">{label} not listed</div>;
+    return <div className={$"{DetailsStyles.PdStat} {DetailsStyles.PdMeta}"}>{label} not listed</div>;
   }
   return (
-    <div className="pd-stat">
-      <div className="pd-meta">
+    <div className={DetailsStyles.PdStat}>
+      <div className={DetailsStyles.PdMeta}>
         {label}
         {figure.Year is not null ? $" · {figure.Year.Value}" : null}
         <SourceRef index={figure.Source} sources={sources} />
       </div>
-      <div className="v">{FactFormat.FmtMoney(figure.Value)}</div>
+      <div className={DetailsStyles.V}>{FactFormat.FmtMoney(figure.Value)}</div>
     </div>
   );
 }
@@ -19,7 +19,7 @@ Node GoodsBlock(string label, Goods? goods, CountryFacts facts) {
   if (goods is null || goods.Items.Count == 0) {
     return (
       <>
-        <div className="pd-subh">{label}</div>
+        <div className={DetailsStyles.PdSubh}>{label}</div>
         <Missing facts={facts} name={facts.Name}>
           Not listed by an allowed source.
         </Missing>
@@ -29,24 +29,24 @@ Node GoodsBlock(string label, Goods? goods, CountryFacts facts) {
   var maxShare = goods.Items.Max(item => item.Share ?? 0);
   return (
     <>
-      <div className="pd-subh">
+      <div className={DetailsStyles.PdSubh}>
         {label} <YearTag year={goods.Year} />
         <SourceRef index={goods.Source} sources={facts.Sources} />
       </div>
       {maxShare > 0 ? (
-        <div className="pd-goods">
+        <div className={DetailsStyles.PdGoods}>
           {goods.Items.Select(item => (
-            <div className="pd-good" key={item.Name}>
+            <div className={DetailsStyles.PdGood} key={item.Name}>
               <span>{item.Name}</span>
               <b>{item.Share is not null ? $"{item.Share.Value}%" : ""}</b>
-              <div className="pd-gbar">
+              <div className={DetailsStyles.PdGbar}>
                 <i style={new() { width = $"{(((item.Share ?? 0) / maxShare) * 100)}%" }} />
               </div>
             </div>
           ))}
         </div>
       ) : (
-        <ul className="pd-list">
+        <ul className={DetailsStyles.PdList}>
           {goods.Items.Select(item => (
             <li key={item.Name}>{item.Name}</li>
           ))}
@@ -59,10 +59,10 @@ Node GoodsBlock(string label, Goods? goods, CountryFacts facts) {
 /// <summary>Export and import totals, then the main goods each way.</summary>
 Node TradeSection(CountryFacts facts) {
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>Trade</h4>
       {facts.Exports is not null || facts.Imports is not null ? (
-        <div className="pd-stats">
+        <div className={DetailsStyles.PdStats}>
           <TradeTotal label="Exports" figure={facts.Exports} sources={facts.Sources} />
           <TradeTotal label="Imports" figure={facts.Imports} sources={facts.Sources} />
         </div>

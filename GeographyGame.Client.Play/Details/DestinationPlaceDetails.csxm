@@ -18,51 +18,51 @@ Node DestinationPlaceDetails(string deck, string deckTitle, string code, string 
   }, [code]);
 
   return (
-    <article className="pd-sheet" style={new() { ["--band"] = color }} aria-label={$"Guidebook: {title}"}>
-      <header className="pd-head">
-        <div className={$"pd-outline pd-icon {(transport ? "link" : "")}"} aria-hidden="true">
+    <article className={DetailsStyles.PdSheet} style={new() { ["--band"] = color }} aria-label={$"Guidebook: {title}"}>
+      <header className={DetailsStyles.PdHead}>
+        <div className={$"{DetailsStyles.PdOutline} {DetailsStyles.PdIcon} {(transport ? DetailsStyles.Link : "")}"} aria-hidden="true">
           {emblem}
         </div>
-        <div className="pd-titles">
-          <div className="pd-kicker">{kicker}</div>
-          <h2 className="pd-title">{title}</h2>
-          <div className="pd-sub">
+        <div className={DetailsStyles.PdTitles}>
+          <div className={DetailsStyles.PdKicker}>{kicker}</div>
+          <h2 className={DetailsStyles.PdTitle}>{title}</h2>
+          <div className={DetailsStyles.PdSub}>
             {deckTitle} deck · {code.Replace("$", "")}
           </div>
         </div>
-        <button type="button" className="pd-close" aria-label="Close the guidebook" title="Close" onClick={onClose}>
+        <button type="button" className={DetailsStyles.PdClose} aria-label="Close the guidebook" title="Close" onClick={onClose}>
           ✕
         </button>
       </header>
-      <div className="pd-body" ref={bodyRef}>
+      <div className={DetailsStyles.PdBody} ref={bodyRef}>
         {place is not null ? (
           <>
-            <p className="pd-blurb">{place.Blurb}</p>
+            <p className={DetailsStyles.PdBlurb}>{place.Blurb}</p>
             {!string.IsNullOrEmpty(place.Today) ? (
-              <p className="pd-hist">
+              <p className={DetailsStyles.PdHist}>
                 <b>Today</b> {place.Today}
               </p>
             ) : null}
             {!string.IsNullOrEmpty(place.Debated) ? (
-              <p className="pd-hist">
+              <p className={DetailsStyles.PdHist}>
                 <b>Still argued over</b> {place.Debated}
               </p>
             ) : null}
             {!string.IsNullOrEmpty(place.Src) ? (
-              <p className="pd-hist src">
+              <p className={$"{DetailsStyles.PdHist} {DetailsStyles.Src}"}>
                 <b>Sources</b> {place.Src}
               </p>
             ) : null}
           </>
         ) : error == true ? (
-          <div className="pd-missing">Couldn't load the details for the {deckTitle} deck. Check your connection and try again.</div>
+          <div className={DetailsStyles.PdMissing}>Couldn't load the details for the {deckTitle} deck. Check your connection and try again.</div>
         ) : deckFacts is not null ? (
-          <div className="pd-missing">There are no details for this place yet.</div>
+          <div className={DetailsStyles.PdMissing}>There are no details for this place yet.</div>
         ) : (
-          <div className="pd-loading" aria-label="Loading">
-            <div className="pd-skel" style={new() { width = "92%" }} />
-            <div className="pd-skel" style={new() { width = "86%" }} />
-            <div className="pd-skel" style={new() { width = "60%" }} />
+          <div className={DetailsStyles.PdLoading} aria-label="Loading">
+            <div className={DetailsStyles.PdSkel} style={new() { width = "92%" }} />
+            <div className={DetailsStyles.PdSkel} style={new() { width = "86%" }} />
+            <div className={DetailsStyles.PdSkel} style={new() { width = "60%" }} />
           </div>
         )}
         <ConnectionsSection
@@ -73,9 +73,9 @@ Node DestinationPlaceDetails(string deck, string deckTitle, string code, string 
           onSelectPlace={onSelectPlace}
           note={connectionsNote}
         />
-        <footer className="pd-foot">
+        <footer className={DetailsStyles.PdFoot}>
           <span>Written for Geo.Games</span>
-          <FeedbackLink className="feedback-link" context={new FeedbackContext(deck, code, title)}>
+          <FeedbackLink className={FeedbackDialogStyles.FeedbackLink} context={new FeedbackContext(deck, code, title)}>
             Report a problem
           </FeedbackLink>
         </footer>

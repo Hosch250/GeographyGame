@@ -11,7 +11,7 @@ Node InviteLinkButton() {
     }
   }
   return (
-    <button type="button" className="btn" onClick={Copy}>
+    <button type="button" className={GameStyles.Btn} onClick={Copy}>
       {copied ? "Link copied" : "Copy invite link"}
     </button>
   );

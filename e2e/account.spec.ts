@@ -1,9 +1,9 @@
 import type { Page } from "@playwright/test";
 import { utc } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const passport = (page: Page) => page.getByRole("region", { name: "Your passport" });
-const stat = (page: Page, label: string) => page.locator(".acct-stats .stat", { hasText: label }).locator("b").first();
+const stat = (page: Page, label: string) => page.locator(css(".acct-stats .stat"), { hasText: label }).locator("b").first();
 const hoursAgo = (h: number) => utc(new Date(Date.now() - h * 3_600_000));
 
 test.describe("a guest's account page", () => {
@@ -33,7 +33,7 @@ test.describe("a guest's account page", () => {
     await dialog.getByLabel("Password", { exact: true }).fill("correct horse 1");
     await dialog.getByRole("button", { name: "Create account" }).click();
 
-    await expect(page.locator(".toast")).toHaveText("You're signed up as rowan");
+    await expect(page.locator(css(".toast"))).toHaveText("You're signed up as rowan");
     await expect(passport(page)).toContainText("No. rowan");
     await expect(passport(page)).toContainText("Signed in as rowan");
     await expect(page.getByRole("button", { name: "Forget me on this device" })).toHaveCount(0);
@@ -50,7 +50,7 @@ test.describe("a guest's account page", () => {
     await dialog.getByLabel("Password", { exact: true }).fill("correct horse 1");
     await dialog.getByRole("button", { name: "Log in" }).click();
 
-    await expect(page.locator(".toast")).toHaveText("Welcome back, Marlo");
+    await expect(page.locator(css(".toast"))).toHaveText("Welcome back, Marlo");
     await expect(passport(page)).toContainText("Signed in as marlo");
     await expect(stat(page, "Games played")).toHaveText("7");
   });
@@ -64,7 +64,7 @@ test.describe("a guest's account page", () => {
     const dialog = page.getByRole("dialog", { name: "Forget me on this device?" });
     await dialog.getByRole("button", { name: "Forget me" }).click();
 
-    await expect(page.locator(".toast")).toHaveText("This browser is a new player now");
+    await expect(page.locator(css(".toast"))).toHaveText("This browser is a new player now");
     await expect(passport(page)).toContainText("No name yet");
     const me = await cookieUser();
     expect(me?.userId).toBeTruthy();
@@ -112,15 +112,15 @@ test.describe("a member's account page", () => {
     await expect(stat(page, "Stamps collected")).toContainText("2");
 
     // the stamp book opens at the first continent with a stamp; its tabs turn to the others
-    const stamps = page.locator(".stamps .stamp:not(.off)");
+    const stamps = page.locator(css(".stamps .stamp:not(.off)"));
     await expect(stamps).toHaveCount(1);
-    await expect(page.locator('.stamp[title="Europe: 1 played, 1 won"]').getByLabel("won")).toBeVisible();
+    await expect(page.locator(css('.stamp[title="Europe: 1 played, 1 won"]')).getByLabel("won")).toBeVisible();
     await page.getByRole("navigation", { name: "Continents" }).getByRole("button", { name: /^Asia/ }).click();
     await expect(stamps).toHaveCount(1);
-    await expect(page.locator('.stamp[title="Asia: 1 played, 0 won"]')).toBeVisible();
-    await expect(page.locator('.stamp[title="Asia: 1 played, 0 won"]').getByLabel("won")).toHaveCount(0);
+    await expect(page.locator(css('.stamp[title="Asia: 1 played, 0 won"]'))).toBeVisible();
+    await expect(page.locator(css('.stamp[title="Asia: 1 played, 0 won"]')).getByLabel("won")).toHaveCount(0);
 
-    const rows = page.locator(".grows .grow");
+    const rows = page.locator(css(".grows .grow"));
     await expect(rows).toHaveCount(3);
     await expect(rows.nth(0)).toContainText("Waiting");
     await expect(rows.nth(0)).toContainText("Waiting for players");
@@ -156,7 +156,7 @@ test.describe("a member's account page", () => {
 
     await dialog.getByLabel("Current password").fill("correct horse 1");
     await dialog.getByRole("button", { name: "Change password" }).click();
-    await expect(page.locator(".toast")).toHaveText("Password changed");
+    await expect(page.locator(css(".toast"))).toHaveText("Password changed");
     expect(fake.users.get(marlo.userId)?.password).toBe("brand new pass");
   });
 
@@ -180,7 +180,7 @@ test.describe("a member's account page", () => {
     await passport(page).getByRole("button", { name: "Log out" }).click();
     await page.getByRole("dialog", { name: "Log out of marlo?" }).getByRole("button", { name: "Log out" }).click();
 
-    await expect(page.locator(".toast")).toHaveText("Logged out");
+    await expect(page.locator(css(".toast"))).toHaveText("Logged out");
     await expect(passport(page)).toContainText("Guest");
     await expect(stat(page, "Games played")).toHaveText("0");
     const me = await cookieUser();
@@ -251,7 +251,7 @@ test.describe("achievements", () => {
 
     await expect(stat(page, "Achievements")).toHaveText("4 / 36");
     await expect(section(page)).toContainText("4 of 36 earned");
-    await expect(page.locator(".stamp", { hasText: "Rome" }).locator(".tier-mark")).toHaveAttribute("aria-label", "Resident");
+    await expect(page.locator(css(".stamp"), { hasText: "Rome" }).locator(css(".tier-mark"))).toHaveAttribute("aria-label", "Resident");
 
     // a tier earned on two decks, newest first; one under way shows the run
     const local = group(page, "Home turf").getByRole("button", { name: /^Local/ });
@@ -267,8 +267,8 @@ test.describe("achievements", () => {
     const detail = page.getByRole("dialog", { name: "Local" });
     // dates follow the browser's locale
     await expect(detail).toContainText(/Earned (2 Apr|Apr 2),? 2026/);
-    await expect(detail.locator(".rung.got")).toHaveCount(2);
-    await expect(detail.locator(".chips span")).toHaveText([/^Europe · (2 May|May 2),? 2026$/, /^Rome · (2 Apr|Apr 2),? 2026$/]);
+    await expect(detail.locator(css(".rung.got"))).toHaveCount(2);
+    await expect(detail.locator(css(".chips span"))).toHaveText([/^Europe · (2 May|May 2),? 2026$/, /^Rome · (2 Apr|Apr 2),? 2026$/]);
     await detail.getByRole("button", { name: "Close" }).click();
     await expect(detail).toHaveCount(0);
 
@@ -277,20 +277,20 @@ test.describe("achievements", () => {
     await expect(offbeat).toContainText("×2");
     await expect(offbeat).toContainText("Rome, Europe");
     await offbeat.click();
-    await expect(page.getByRole("dialog", { name: "Off the beaten track" }).locator(".chips span")).toHaveText([
+    await expect(page.getByRole("dialog", { name: "Off the beaten track" }).locator(css(".chips span"))).toHaveText([
       "Rome · Appian Way: one copy, 2 links",
       "Europe · Iceland: one copy, 1 link",
     ]);
     await page.keyboard.press("Escape");
 
     await group(page, "Trips").getByRole("button", { name: /^Dawn to dusk/ }).click();
-    await expect(page.getByRole("dialog", { name: "Dawn to dusk" }).locator(".chips")).toHaveText("Cape Town · Sunrise hike → Sunset");
+    await expect(page.getByRole("dialog", { name: "Dawn to dusk" }).locator(css(".chips"))).toHaveText("Cape Town · Sunrise hike → Sunset");
     await page.keyboard.press("Escape");
 
     await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Earned" }).click();
-    await expect(section(page).locator(".ach")).toHaveCount(4);
+    await expect(section(page).locator(css(".ach"))).toHaveCount(4);
     await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Not yet" }).click();
-    await expect(section(page).locator(".ach")).toHaveCount(32);
+    await expect(section(page).locator(css(".ach"))).toHaveCount(32);
   });
 
   test("a new player has none yet", async ({ page, fake, playAs }) => {

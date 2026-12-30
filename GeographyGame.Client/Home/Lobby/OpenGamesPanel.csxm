@@ -4,7 +4,7 @@ Node OpenGamesPanel(IReadOnlyList<JoinableGame> games, bool loading, string? err
   var sorted = games.Sorted((a, b) => a.Mode - b.Mode);
 
   return (
-    <section id="open-games" className="open-games" aria-labelledby="open-games-title">
+    <section id="open-games" className={LobbyStyles.OpenGames} aria-labelledby="open-games-title">
       <QuickJoinButton
         tourFirst={games.Any(game => game.Mode == GameMode.GrandTour)}
         openCount={games.Count}
@@ -12,23 +12,23 @@ Node OpenGamesPanel(IReadOnlyList<JoinableGame> games, bool loading, string? err
         pending={pending?.Kind == PendingKind.QuickJoin && pending.TileSet is null}
         onClick={onQuickJoin}
       />
-      <div className="open-games-head">
+      <div className={LobbyStyles.OpenGamesHead}>
         <h2 id="open-games-title">
           Open games<span>{firstLoad ? "" : games.Count}</span>
         </h2>
-        <button type="button" className="btn-ghost" onClick={onRefresh} disabled={loading}>
+        <button type="button" className={ControlsStyles.BtnGhost} onClick={onRefresh} disabled={loading}>
           {loading ? "Refreshing…" : "↻ Refresh"}
         </button>
       </div>
       {!string.IsNullOrEmpty(error) ? (
-        <p className="list-error" role="alert">
+        <p className={LobbyStyles.ListError} role="alert">
           Couldn't load open games: {error}
         </p>
       ) : null}
       {firstLoad ? (
-        <p className="list-loading">Loading open games…</p>
+        <p className={LobbyStyles.ListLoading}>Loading open games…</p>
       ) : games.Count != 0 ? (
-        <ul className="open-games-list">
+        <ul className={LobbyStyles.OpenGamesList}>
           {sorted.Select(game => (
             <OpenGameRow
               key={game.Id}

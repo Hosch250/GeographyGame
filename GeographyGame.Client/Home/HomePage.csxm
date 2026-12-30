@@ -37,7 +37,7 @@ Node HomePage() {
   void QuickJoinAny() => _ = quickJoin(games, playable, mode, null);
 
   return (
-    <main id="main" className="lobby lobby-tour">
+    <main id="main" className={$"{LobbyStyles.Lobby} {LobbyStyles.LobbyTour}"}>
       <div className="lobby-main">
         <HomeHeading mode={mode} era={tour?.Era ?? Era.Now} />
         <GamesStrip
@@ -47,11 +47,11 @@ Node HomePage() {
           pending={pending?.Kind == PendingKind.QuickJoin && pending.TileSet is null}
           onQuickJoin={QuickJoinAny}
         />
-        <section className="tour" aria-label={mode == GameMode.GrandTour ? "Grand Tour" : "Free play"}>
+        <section className={TourStyles.Tour} aria-label={mode == GameMode.GrandTour ? "Grand Tour" : "Free play"}>
           <TourBar tour={tour} mode={mode} onMode={setMode} era={tour?.Era ?? Era.Now} onEra={thenTour is not null ? onEra : null} />
           {/* a tree from earlier (or a new player's) still shows, but its stamps and visas may be out of date */}
           {tour is not null && node is not null && !string.IsNullOrEmpty(tourError) ? (
-            <p className="tour-error" role="alert">
+            <p className={TourStyles.TourError} role="alert">
               Couldn't load the game: {tourError}
             </p>
           ) : null}
@@ -80,7 +80,7 @@ Node HomePage() {
               }
             />
           ) : (
-            <p className="tour-error" role={!string.IsNullOrEmpty(tourError) ? "alert" : null}>
+            <p className={TourStyles.TourError} role={!string.IsNullOrEmpty(tourError) ? "alert" : null}>
               {!string.IsNullOrEmpty(tourError) ? $"Couldn't load the game: {tourError}" : "Loading the game…"}
             </p>
           )}

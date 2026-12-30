@@ -10,10 +10,10 @@ Node AtlasPlacePanel(Atlas atlas, Target sel, string? deckId, IReadOnlyList<stri
     return (
       <div className="a-nodeck">
         {header}
-        <div className="empty">
+        <div className={AtlasStyles.Empty}>
           <h3>{place.Name}</h3>
           Not in any deck, so it has no tile, no connections and no facts yet.
-          <button type="button" className="a-btn ghost" style={new() { marginTop = 12 }} onClick={() => onSelect(null)}>
+          <button type="button" className={$"{AtlasStyles.ABtn} {AtlasStyles.Ghost}"} style={new() { marginTop = 12 }} onClick={() => onSelect(null)}>
             Close
           </button>
         </div>
@@ -42,12 +42,12 @@ Node PlaceSheet(AtlasDeck deck, string code, Node header, IReadOnlyList<string>?
 /// <summary>A place's copies in the deck, and the other decks it's in.</summary>
 Node DeckNote(PlaceInDeck shown, IReadOnlyList<AtlasDeck> others, Action<string?> onDeck) => (
   <>
-    <span className="a-meta" style={new() { display = "block", marginTop = 6 }}>
+    <span className={AtlasStyles.AMeta} style={new() { display = "block", marginTop = 6 }}>
       {shown.Copies} {shown.Copies == 1 ? "tile" : "tiles"} in the {shown.D.Name} deck
       {others.Count > 0 ? <> · also in the {string.Join(" and ", others.Select(deck => deck.Name))} deck</> : null}
     </span>
     {others.Select(deck => (
-      <button key={deck.Id} type="button" className="a-chip link" style={new() { marginTop = 6 }} onClick={() => onDeck(deck.Id)}>
+      <button key={deck.Id} type="button" className={$"{AtlasStyles.AChip} {AtlasStyles.Link}"} style={new() { marginTop = 6 }} onClick={() => onDeck(deck.Id)}>
         Show the {deck.Name} deck
       </button>
     ))}

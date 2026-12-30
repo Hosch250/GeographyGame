@@ -6,12 +6,12 @@ public enum SendState { Idle, Sending, Sent }
 /// <summary>What's shown once it's sent.</summary>
 Node Thanks(Action onDone) {
   return (
-    <div className="feedback-sent">
+    <div className={FeedbackDialogStyles.FeedbackSent}>
       <span aria-hidden="true">🙏</span>
       <h2 id="feedback-title">Thanks!</h2>
       <p>Your feedback was sent. It's read by the person who makes Geo.Games.</p>
-      <div className="actions">
-        <button type="button" className="btn-gold" onClick={onDone} autoFocus>
+      <div className={FeedbackDialogStyles.Actions}>
+        <button type="button" className={ControlsStyles.BtnGold} onClick={onDone} autoFocus>
           Done
         </button>
       </div>
@@ -22,9 +22,9 @@ Node Thanks(Action onDone) {
 /// <summary>Bug, wrong fact, idea or other.</summary>
 Node KindPicker(FeedbackKind kind, Action<FeedbackKind> onKind) {
   return (
-    <div className="feedback-kinds" role="radiogroup" aria-label="Kind of feedback">
+    <div className={FeedbackDialogStyles.FeedbackKinds} role="radiogroup" aria-label="Kind of feedback">
       {Kinds.Select(k => (
-        <button key={k.id} type="button" role="radio" aria-checked={kind == k.id} className="feedback-kind" onClick={() => onKind(k.id)}>
+        <button key={k.id} type="button" role="radio" aria-checked={kind == k.id} className={FeedbackDialogStyles.FeedbackKind} onClick={() => onKind(k.id)}>
           {k.label}
         </button>
       ))}
@@ -73,7 +73,7 @@ public Node FeedbackDialog(bool open, FeedbackContext? context, Action onClose) 
     <Dialog
       open={open}
       portal
-      className="feedback-dialog"
+      className={FeedbackDialogStyles.FeedbackDialog}
       aria-labelledby="feedback-title"
       onClose={Close}
       onOpen={() => textRef.Current?.Focus()}
@@ -100,22 +100,22 @@ public Node FeedbackDialog(bool open, FeedbackContext? context, Action onClose) 
             placeholder={Placeholder(kind)}
             onChange={ev => setMessage(ev.Target.Value)}
           />
-          <div className="feedback-meta">
+          <div className={FeedbackDialogStyles.FeedbackMeta}>
             <span>{!string.IsNullOrEmpty(me?.Name) ? $"Sent as {me.Name}" : "Sent without a name"}</span>
             <span>
               {message.Length} / {MaxLength}
             </span>
           </div>
           {!string.IsNullOrEmpty(error) ? (
-            <p className="feedback-error" role="alert">
+            <p className={FeedbackDialogStyles.FeedbackError} role="alert">
               {error}
             </p>
           ) : null}
-          <div className="actions">
-            <button type="button" className="btn-ghost" onClick={Close}>
+          <div className={FeedbackDialogStyles.Actions}>
+            <button type="button" className={$"{ControlsStyles.BtnGhost} {FeedbackDialogStyles.BtnGhost}"} onClick={Close}>
               Cancel
             </button>
-            <button type="submit" className="btn-gold" disabled={me is null || string.IsNullOrEmpty(message.Trim()) || sending == SendState.Sending}>
+            <button type="submit" className={ControlsStyles.BtnGold} disabled={me is null || string.IsNullOrEmpty(message.Trim()) || sending == SendState.Sending}>
               {sending == SendState.Sending ? "Sending…" : "Send"}
             </button>
           </div>

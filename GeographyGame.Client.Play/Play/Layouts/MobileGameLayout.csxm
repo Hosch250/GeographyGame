@@ -13,14 +13,14 @@ Node MobileGameLayout() {
   return (
     <>
       <GameBackdrop />
-      <div className="mob-top">
+      <div className={GameStyles.MobTop}>
         <PlayerList style={PlayerListStyle.Avatars} />
         <MapModeControl />
         <GuideLink />
-        <ThemeToggle className="game-theme" />
+        <ThemeToggle className={ThemeToggleStyles.GameTheme} />
         <TurnStatus short pill />
       </div>
-      <div className="mob-deck">
+      <div className={GameStyles.MobDeck}>
         <DeckChip />
       </div>
       <BottomSheet
@@ -41,7 +41,7 @@ Node MobileGameLayout() {
         ) : prefs.SheetOpen ? (
           <RouteView variant={RouteVariant.List} compact />
         ) : (
-          <div className="mob-peek">
+          <div className={GoalsStyles.MobPeek}>
             <RouteView variant={RouteVariant.Strip} />
             <MobileGoalPeek chip />
           </div>

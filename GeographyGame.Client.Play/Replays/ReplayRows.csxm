@@ -14,7 +14,7 @@ Node ReplayRows(Replay replay, int at, int? view, IReadOnlyList<IReadOnlyList<in
   var tile = TileWidth(replay);
 
   return (
-    <div className="rpl-rows">
+    <div className={ReplayStyles.RplRows}>
       {replay.Players.Select((player, seat) => {
         var winner = won && seat == replay.WinningPlayerIndex;
         var shown = ReplayModel.Sees(view, seat) || winner;
@@ -26,10 +26,10 @@ Node ReplayRows(Replay replay, int at, int? view, IReadOnlyList<IReadOnlyList<in
         return (
           <div
             key={seat}
-            className={$"rpl-row {(active ? "active" : "")} {(winner ? "winner" : "")}"}
+            className={$"{ReplayStyles.RplRow} {(active ? ReplayStyles.Active : "")} {(winner ? ReplayStyles.Winner : "")}"}
             style={new() { ["--pc"] = PlayerColors.PlayerColor(seat) }}
           >
-            <div className="rpl-who">
+            <div className={ReplayStyles.RplWho}>
               <Avatar name={player.Name} index={seat} turn={active} />
               <div>
                 <b>
@@ -37,15 +37,15 @@ Node ReplayRows(Replay replay, int at, int? view, IReadOnlyList<IReadOnlyList<in
                   {player.IsMe ? <em> (you)</em> : null}
                 </b>
                 <span>{status}</span>
-                <div className="rpl-meter" aria-hidden="true">
+                <div className={ReplayStyles.RplMeter} aria-hidden="true">
                   {Enumerable.Range(0, total).Select(i => (
-                    <i key={i} className={shown && i < n ? "on" : ""} />
+                    <i key={i} className={shown && i < n ? ReplayStyles.On : ""} />
                   ))}
                 </div>
               </div>
             </div>
             {/* scrolls sideways on a phone, so it takes focus for the arrow keys */}
-            <div className="rpl-route" tabIndex={0} role="group" aria-label={$"{player.Name}'s route"}>
+            <div className={$"{ReplayStyles.RplRoute} {GameStyles.RplRoute}"} tabIndex={0} role="group" aria-label={$"{player.Name}'s route"}>
               {shown ? (
                 <GameSessionContext value={ReplayModel.IdleSession(ReplayModel.FrameGame(replay, frame, seat))}>
                   <MovedStopContext value={ReplayModel.Sees(view, seat) && placed.TryGetValue(seat, out var stop) ? stop : null}>
@@ -53,14 +53,14 @@ Node ReplayRows(Replay replay, int at, int? view, IReadOnlyList<IReadOnlyList<in
                   </MovedStopContext>
                 </GameSessionContext>
               ) : (
-                <div className="rpl-backs">
+                <div className={ReplayStyles.RplBacks}>
                   {frame.Routes[seat].Select((t, i) => (
                     <TileView key={i} variant={t is not null ? TileVariant.Back : TileVariant.Empty} width={tile * 0.8} label={$"{i + 1}"} />
                   ))}
                 </div>
               )}
             </div>
-            <div className="rpl-hand">
+            <div className={ReplayStyles.RplHand}>
               {hand is not null ? <TileView tile={hand} width={tile} variant={handShown ? TileVariant.Face : TileVariant.Back} /> : <TileView width={tile} label="—" />}
               <span>In hand</span>
             </div>

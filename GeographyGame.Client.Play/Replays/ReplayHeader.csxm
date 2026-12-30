@@ -22,10 +22,10 @@ Node ReplayHeader(Replay replay, IReadOnlyList<Move> moves, IReadOnlyList<Mark> 
   }
 
   return (
-    <header className={$"glass rpl-head{(controls is not null ? " with-ctl" : "")}{(row ? " ctl-row" : "")}"}>
+    <header className={$"{GameStyles.Glass} {ReplayStyles.RplHead} {AddFriendsStyles.RplHead} {(controls is not null ? "with-ctl" : "")} {(row ? ReplayStyles.CtlRow : "")}"}>
       <Brand />
-      <span className="rpl-pill">Replay</span>
-      <div className="rpl-title">
+      <span className={ReplayStyles.RplPill}>Replay</span>
+      <div className={ReplayStyles.RplTitle}>
         <strong>
           {ReplayModel.TitleOf(replay)} · {replay.Mode == GameMode.FreePlay ? "Free play" : "Grand Tour"}
         </strong>
@@ -33,14 +33,14 @@ Node ReplayHeader(Replay replay, IReadOnlyList<Move> moves, IReadOnlyList<Mark> 
           {winner?.IsMe == true ? "You won" : $"Won by {(winner?.Name)}"} in {summary}
         </span>
       </div>
-      <div className="rpl-spacer" />
+      <div className={ReplayStyles.RplSpacer} />
       {controls}
-      {controls is not null ? <div className="rpl-spacer" /> : null}
+      {controls is not null ? <div className={ReplayStyles.RplSpacer} /> : null}
       <ThemeToggle />
-      <button type="button" className="rpl-btn" onClick={CopyLink}>
+      <button type="button" className={ReplayStyles.RplBtn} onClick={CopyLink}>
         {copied ? "Copied" : "Copy replay link"}
       </button>
-      <Link className="rpl-btn" to={$"/{replay.Id}"}>
+      <Link className={ReplayStyles.RplBtn} to={$"/{replay.Id}"}>
         Back to results
       </Link>
       {replay.Players.Any(p => p.IsMe) ? <AddFriends gameId={replay.Id} /> : null}

@@ -18,18 +18,18 @@ Node MapModeControl() {
   if (city) return null;
 
   return (
-    <div className={$"mm {(open ? "open" : "")}"} ref={rootRef}>
-      <button type="button" className="mm-btn" aria-haspopup="true" aria-expanded={open} title="How the map colours places" onClick={() => setOpen(!open)}>
+    <div className={$"{GameStyles.Mm} {(open ? GameStyles.Open : "")}"} ref={rootRef}>
+      <button type="button" className={GameStyles.MmBtn} aria-haspopup="true" aria-expanded={open} title="How the map colours places" onClick={() => setOpen(!open)}>
         <svg viewBox="0 0 16 16" aria-hidden="true">
           <path d="M1.5 3.5l4-1.5 5 1.5 4-1.5v10.5l-4 1.5-5-1.5-4 1.5z M5.5 2v10.5 M10.5 3.5V14" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
         </svg>
-        <span className="mm-lbl">{label}</span>
-        <Caret />
+        <span className={GameStyles.MmLbl}>{label}</span>
+        <Caret className={GameStyles.Caret} />
       </button>
       {open ? (
-        <div className="glass mm-menu" role="dialog" aria-label="Map colours">
+        <div className={$"{GameStyles.Glass} {GameStyles.MmMenu}"} role="dialog" aria-label="Map colours">
           <h6>Colour the map by</h6>
-          <div className="mm-grid">
+          <div className={GameStyles.MmGrid}>
             {MapModeHook.ModesFor(destination).Select(m => (
               <button key={m.Mode} type="button" aria-pressed={mode == m.Mode} title={m.Title} onClick={() => setting.SetMode(m.Mode)}>
                 {m.Label}

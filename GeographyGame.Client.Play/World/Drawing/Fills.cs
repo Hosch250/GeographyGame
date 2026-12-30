@@ -8,7 +8,7 @@ public enum DeckShare { Shown, Other, None }
 /// holiday mode a place with more than one holiday in the month is striped in their colours.
 /// </summary>
 public sealed record Fill(DeckShare Share = DeckShare.Shown, string Pat = "", string Base = "", IReadOnlyList<string>? Themes = null, bool WhiteInk = false, IReadOnlyList<string>? Stripes = null) {
-  public string ClassName => Share switch { DeckShare.Shown => "", DeckShare.Other => "off", _ => "none" };
+  public string ClassName => Share switch { DeckShare.Shown => "", DeckShare.Other => MapViewStyles.Off, _ => MapViewStyles.None };
 }
 
 public static class Fills {
@@ -32,7 +32,7 @@ public static class Fills {
 
   /// <summary>
   /// The SVG patterns the fills use: one per theme mix and base colour in use (or holiday mix), plus the sea's waves,
-  /// whose colours come from 11-atlas.css so they follow the page's theme.
+  /// whose colours come from MapView.module.css so they follow the page's theme.
   /// </summary>
   public static string PatternDefs(Atlas atlas, MapLook look) {
     var patterns = atlas.Places.Keys.Select(code => FillFor(atlas, code, look)).Where(fill => fill.Pat != "").DistinctBy(fill => fill.Pat);
@@ -49,7 +49,7 @@ public static class Fills {
   }
 
   private static string FlatColor(AtlasPlace place, MapLook look) {
-    // shapes show the height image through (see 11-atlas.css); this colours the dots
+    // shapes show the height image through (see MapView.module.css); this colours the dots
     if (look.Mode == FillMode.Altitude) return Altitude.ColorOf(Altitude.PlaceHeight(place.Code) ?? 0);
     if (place.Climate is not { } climate) return ClimateFills.NoData;
     return look.Mode switch {

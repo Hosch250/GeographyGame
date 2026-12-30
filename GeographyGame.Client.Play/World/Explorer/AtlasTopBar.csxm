@@ -11,12 +11,12 @@ Node AtlasTopBar(Atlas atlas, string? deckId, Action<string?> onDeck, IReadOnlyL
   }
 
   return (
-    <div className="topbar">
-      <div className="glass bar">
-        <Link to="/" className="brand" title="Back to the lobby">
+    <div className={AtlasStyles.Topbar}>
+      <div className={$"{AtlasStyles.Glass} {AtlasStyles.Bar}"}>
+        <Link to="/" className={AtlasStyles.Brand} title="Back to the lobby">
           🧭<span> Atlas</span>
         </Link>
-        <div className="decks">
+        <div className={AtlasStyles.Decks}>
           <button type="button" aria-pressed={deckId is null} onClick={() => onDeck(null)}>
             All
           </button>
@@ -26,7 +26,7 @@ Node AtlasTopBar(Atlas atlas, string? deckId, Action<string?> onDeck, IReadOnlyL
             </button>
           ))}
         </div>
-        <select className="deck-sel" aria-label="Deck" value={deckId ?? ""} onChange={e => onDeck(e.Target.Value is "" ? null : e.Target.Value)}>
+        <select className={AtlasStyles.DeckSel} aria-label="Deck" value={deckId ?? ""} onChange={e => onDeck(e.Target.Value is "" ? null : e.Target.Value)}>
           <option value="">All decks</option>
           {atlas.Decks.Select(d => (
             <option key={d.Id} value={d.Id}>
@@ -34,8 +34,8 @@ Node AtlasTopBar(Atlas atlas, string? deckId, Action<string?> onDeck, IReadOnlyL
             </option>
           ))}
         </select>
-        <span className="sep" />
-        <label className="search" title="Find a place">
+        <span className={AtlasStyles.Sep} />
+        <label className={AtlasStyles.Search} title="Find a place">
           🔎
           <input
             list="atlas-names"
@@ -50,9 +50,9 @@ Node AtlasTopBar(Atlas atlas, string? deckId, Action<string?> onDeck, IReadOnlyL
             <option key={p.Code} value={p.Name} />
           ))}
         </datalist>
-        <span className="sep" />
+        <span className={AtlasStyles.Sep} />
         {layers}
-        <ThemeToggle className="atlas-theme" />
+        <ThemeToggle className={ThemeToggleStyles.AtlasTheme} />
       </div>
     </div>
   );

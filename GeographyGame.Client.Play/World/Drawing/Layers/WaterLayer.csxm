@@ -3,7 +3,7 @@
 /// </summary>
 [Memo]
 Node WaterLayer(Atlas atlas, string? deckId) => (
-  <g className="water">
+  <g className={MapViewStyles.Water}>
     {atlas.Links.Where(link => deckId is not null && link.D.Id == deckId && link.G is { Kind: LinkKind.Water, D: { Length: > 0 } })
       .OrderByDescending(link => link.D.Tile[link.C].N.Contains("Ocean"))
       .Select(link => <path key={link.Key} data-td={link.D.Id} data-tc={link.C} d={link.G.D} />)}

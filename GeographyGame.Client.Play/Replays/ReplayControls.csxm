@@ -28,15 +28,15 @@ Node PlayButtons(Replay replay, ReplayPlayback playback) {
     new(PlayIcons.End, "The winning move (End)", "The winning move", last),
   ];
   Node StepButton(ReplayStep s) => (
-    <button key={s.Label} type="button" className="rpl-ctl" title={s.Title} aria-label={s.Label} onClick={() => go(s.To)}>
+    <button key={s.Label} type="button" className={ReplayStyles.RplCtl} title={s.Title} aria-label={s.Label} onClick={() => go(s.To)}>
       <PlayIcon d={s.Icon} />
     </button>
   );
 
   return (
-    <div className="rpl-ctls">
+    <div className={ReplayStyles.RplCtls}>
       {back.Select(StepButton)}
-      <button type="button" className="rpl-ctl play" title="Play or pause (Space)" aria-label={running ? "Pause" : "Play"} onClick={togglePlay}>
+      <button type="button" className={$"{ReplayStyles.RplCtl} {ReplayStyles.Play}"} title="Play or pause (Space)" aria-label={running ? "Pause" : "Play"} onClick={togglePlay}>
         <PlayIcon d={running ? PlayIcons.Pause : PlayIcons.Play} size={18} />
       </button>
       {ahead.Select(StepButton)}
@@ -49,9 +49,9 @@ Node SpeedPicker(ReplayPlayback playback) {
   var speed = playback.Speed;
   var setSpeed = playback.SetSpeed;
   return (
-    <div className="seg" role="group" aria-label="Speed">
+    <div className={$"{GameStyles.Seg} {ReplayStyles.Seg}"} role="group" aria-label="Speed">
       {ReplayPlaybackHook.Speeds.Select(s => (
-        <button key={s} type="button" className={speed == s ? "on" : ""} aria-pressed={speed == s} onClick={() => setSpeed(s)}>
+        <button key={s} type="button" className={speed == s ? GameStyles.On : ""} aria-pressed={speed == s} onClick={() => setSpeed(s)}>
           {s}×
         </button>
       ))}
@@ -62,7 +62,7 @@ Node SpeedPicker(ReplayPlayback playback) {
 /// <summary>The step and play buttons and the speed, for the header on a wider screen.</summary>
 Node PlayControls(Replay replay, ReplayPlayback playback) {
   return (
-    <div className="rpl-head-ctl" role="group" aria-label="Playback">
+    <div className={ReplayStyles.RplHeadCtl} role="group" aria-label="Playback">
       <PlayButtons replay={replay} playback={playback} />
       <SpeedPicker playback={playback} />
     </div>
@@ -75,7 +75,7 @@ Node PlayControls(Replay replay, ReplayPlayback playback) {
 /// </summary>
 Node ReplayPlayBar(Replay replay, ReplayPlayback playback) {
   return (
-    <section className="glass rpl-playbar" aria-label="Playback">
+    <section className={$"{GameStyles.Glass} {ReplayStyles.RplPlaybar}"} aria-label="Playback">
       <PlayButtons replay={replay} playback={playback} />
       <SpeedPicker playback={playback} />
     </section>
@@ -90,14 +90,14 @@ Node ReplayControls(Replay replay, IReadOnlyList<IReadOnlyList<int>> links, IRea
   var frame = frames[at];
   var unit = replay.Destination is not null || replay.Route is not null ? "Links" : "Borders";
   return (
-    <footer className="glass rpl-foot">
+    <footer className={$"{GameStyles.Glass} {ReplayStyles.RplFoot}"}>
       <div className="rpl-scrub-wrap">
         <Timeline replay={replay} links={links} marks={marks} at={at} view={view} onGo={go} />
-        <div className="rpl-scrub-foot">
+        <div className={ReplayStyles.RplScrubFoot}>
           <span>
             {frame.Turn == 0 ? "Dealing" : $"Turn {frame.Turn} of {replay.Turns}"} · move {at + 1} of {frames.Count}
           </span>
-          <span className="rpl-legend">
+          <span className={ReplayStyles.RplLegend}>
             {replay.Players.Select((p, seat) => (
               <span key={seat} style={new() { ["--pc"] = PlayerColors.PlayerColor(seat) }}>
                 <i />
@@ -106,7 +106,7 @@ Node ReplayControls(Replay replay, IReadOnlyList<IReadOnlyList<int>> links, IRea
             ))}
           </span>
         </div>
-        <small className="rpl-chart-note">{unit} in each route, move by move</small>
+        <small className={ReplayStyles.RplChartNote}>{unit} in each route, move by move</small>
       </div>
     </footer>
   );

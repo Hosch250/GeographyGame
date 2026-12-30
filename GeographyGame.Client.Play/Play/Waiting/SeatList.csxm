@@ -16,27 +16,27 @@ Node SeatList(Game game, SeatHost? host) {
   var seats = Enumerable.Range(0, game.MaxPlayers).Select(i => game.Players.At(i)).ToList();
   var destination = game.Destination;
   return (
-    <ul className="seats">
+    <ul className={GameStyles.Seats}>
       {seats.Select((player, i) => player is not null ? (
-          <li key={i} className={$"seat {(player.Bot is not null ? "bot" : "")}"}>
+          <li key={i} className={$"{GameStyles.Seat} {(player.Bot is not null ? "bot" : "")}"}>
             <Avatar name={player.Name} index={i} />
             <span>
               {player.Name}
               {player.IsMe ? " (you)" : null}
             </span>
             {player.Bot is not null ? (
-              <span className="tag bot-tag">🤖 Bot</span>
+              <span className={$"{GameStyles.Tag} {GameStyles.BotTag}"}>🤖 Bot</span>
             ) : null}
             {destination is not null ? (
-              <span className={$"tag tpl-tag {(player.Template is null ? "none" : "")}"}>
+              <span className={$"{GameStyles.Tag} {GameStyles.TplTag} {(player.Template is null ? GameStyles.None : "")}"}>
                 {player.Template is null ? "No template yet" : $"Template {DestinationRules.TemplateLetter(player.Template.Value)}"}
               </span>
             ) : null}
-            {i == 0 ? <span className={$"tag {(destination is not null ? "host" : "")}"}>Host</span> : null}
+            {i == 0 ? <span className={$"{GameStyles.Tag} {(destination is not null ? GameStyles.Host : "")}"}>Host</span> : null}
             {host is not null && i > 0 ? (
               <button
                 type="button"
-                className="btn seat-remove"
+                className={$"{GameStyles.Btn} {GameStyles.SeatRemove}"}
                 disabled={host.Busy}
                 aria-label={$"Remove {player.Name}"}
                 onClick={() => { if (player.BotId is { } bot) host.OnRemoveBot(bot); else host.OnRemovePlayer(i, player.Name); }}
@@ -46,11 +46,11 @@ Node SeatList(Game game, SeatHost? host) {
             ) : null}
           </li>
         ) : (
-          <li key={i} className="seat open">
+          <li key={i} className={$"{GameStyles.Seat} {GameStyles.Open}"}>
             <span>Open seat</span>
             {host is not null ? (
               <select
-                className="field seat-bot"
+                className={$"{GameStyles.Field} {GameStyles.SeatBot}"}
                 aria-label={$"Seat {i + 1}: add a bot"}
                 value=""
                 disabled={host.Busy}

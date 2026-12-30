@@ -27,8 +27,8 @@ Node ReplayLoading(ApiError? error) {
     _ => ("Could not load the replay", error.Message),
   };
   return (
-    <main className="gg rpl-page">
-      <GlassPanel className="center-card">
+    <main className={$"gg {ReplayStyles.RplPage}"}>
+      <GlassPanel className={GameStyles.CenterCard}>
         <Brand />
         <div>
           <h2>{title}</h2>
@@ -59,8 +59,8 @@ Node ReplayScreen(Replay replay) {
   return (
     <GameSessionContext value={session}>
       <HoverIsoProvider>
-        <div className="gg rpl-page">
-          <div className="rpl">
+        <div className={$"gg {ReplayStyles.RplPage}"}>
+          <div className={ReplayStyles.Rpl}>
             <ReplayHeader
               replay={replay}
               moves={moves}
@@ -71,21 +71,21 @@ Node ReplayScreen(Replay replay) {
               row={layout == ViewState.Half}
             />
 
-            <main className="rpl-main">
-              <section className="glass rpl-panel">
+            <main className={ReplayStyles.RplMain}>
+              <section className={$"{GameStyles.Glass} {ReplayStyles.RplPanel}"}>
                 <ViewPicker replay={replay} view={view} onView={setView} />
                 <ReplayRows replay={replay} at={at} view={view} links={links} publicHands={hands} />
                 <NowLine replay={replay} moves={moves} at={at} view={view} />
               </section>
-              <aside className="rpl-side">
-                <section className="glass rpl-panel">
-                  <div className="rpl-h">
+              <aside className={ReplayStyles.RplSide}>
+                <section className={$"{GameStyles.Glass} {ReplayStyles.RplPanel}"}>
+                  <div className={ReplayStyles.RplH}>
                     The table <small>{view is null ? "the deck in draw order, next tile first" : "as it was in play"}</small>
                   </div>
                   <ReplayTable replay={replay} at={at} view={view} />
                 </section>
-                <section className="glass rpl-panel rpl-log">
-                  <div className="rpl-h">
+                <section className={$"{GameStyles.Glass} {ReplayStyles.RplPanel} {ReplayStyles.RplLog}"}>
+                  <div className={ReplayStyles.RplH}>
                     Every move <small>click one to jump to it</small>
                   </div>
                   <MoveList replay={replay} moves={moves} at={at} view={view} onGo={playback.Go} />
@@ -107,19 +107,19 @@ Node ReplayScreen(Replay replay) {
 Node ViewPicker(Replay replay, int? view, Action<int?> onView) {
   var seen = view is { } seat ? replay.Players[seat] : null;
   return (
-    <div className="rpl-h rpl-h-views">
+    <div className={$"{ReplayStyles.RplH} {ReplayStyles.RplHViews}"}>
       <span>
         Every route {seen is not null ? <small>as {seen.IsMe ? "you" : seen.Name} saw it during play</small> : null}
       </span>
-      <span className="rpl-views">
-        <span className="rpl-seg-label">Show</span>
-        <span className="seg" role="group" aria-label="Show">
-          <button type="button" className={view is null ? "on" : ""} aria-pressed={view is null} onClick={() => onView(null)}>
+      <span className={ReplayStyles.RplViews}>
+        <span className={ReplayStyles.RplSegLabel}>Show</span>
+        <span className={$"{GameStyles.Seg} {ReplayStyles.Seg}"} role="group" aria-label="Show">
+          <button type="button" className={view is null ? GameStyles.On : ""} aria-pressed={view is null} onClick={() => onView(null)}>
             👁Everything
           </button>
           {replay.Players.Select((p, i) => (
-            <button key={$"{i}"} type="button" className={view == i ? "on" : ""} aria-pressed={view == i} onClick={() => onView(i)}>
-              <i className="rpl-dot" style={new() { background = PlayerColors.PlayerColor(i) }} />
+            <button key={$"{i}"} type="button" className={view == i ? GameStyles.On : ""} aria-pressed={view == i} onClick={() => onView(i)}>
+              <i className={ReplayStyles.RplDot} style={new() { background = PlayerColors.PlayerColor(i) }} />
               {p.IsMe ? "As you saw it" : $"As {p.Name} saw it"}
             </button>
           ))}

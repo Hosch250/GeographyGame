@@ -2,12 +2,12 @@
 Node TLine(string d, LinkKind kind) {
   return (
     <>
-      {kind == LinkKind.Rail ? <path className="tl ties" d={d} /> : null}
-      <path className={$"tl {TLineParts.ClassOf(kind)}"} d={d} />
+      {kind == LinkKind.Rail ? <path className={$"{MapViewStyles.Tl} {MapViewStyles.Ties}"} d={d} /> : null}
+      <path className={$"{MapViewStyles.Tl} {TLineParts.ClassOf(kind)}"} d={d} />
     </>
   );
 }
 
 internal static class TLineParts {
-  public static string ClassOf(LinkKind kind) => kind switch { LinkKind.River => "river", LinkKind.Road => "road", _ => "rail" };
+  public static string ClassOf(LinkKind kind) => kind switch { LinkKind.River => MapViewStyles.River, LinkKind.Road => MapViewStyles.Road, _ => MapViewStyles.Rail };
 }

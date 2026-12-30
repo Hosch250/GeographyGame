@@ -33,7 +33,7 @@ Node TripBoard(int tileWidth, int gap, Func<int, StopView> stop) {
         : $"{TripRules.TripLabel(trip, i)} (empty)";
 
   return (
-    <div className="day-board trip-board" style={style}>
+    <div className={$"{GameStyles.DayBoard} {GameStyles.TripBoard}"} style={style}>
       {days.Select((day, d) => {
         var prev = d > 0 ? days[d - 1] : null;
         var locked = weather?.Day == day.Day;
@@ -44,14 +44,14 @@ Node TripBoard(int tileWidth, int gap, Func<int, StopView> stop) {
         return (
           <Fragment key={day.Day}>
             <div
-              className={$"db-day {(day.Travel ? "travel" : "")} {(locked ? "locked" : "")}"}
+              className={$"{GameStyles.DbDay} {(day.Travel ? GameStyles.Travel : "")} {(locked ? GameStyles.Locked : "")}"}
               style={new() { gridColumn = Column(d), gridRow = 1 }}
               title={locked ? "Locked by the weather until it clears" : null}
             >
               {locked ? "⛈ " : ""}Day {day.Day}
               {!string.IsNullOrEmpty(name) ? (
                 <span
-                  className={$"db-stage {(city is not (null or 0) ? "city" : "")}"}
+                  className={$"{GameStyles.DbStage} {(city is not (null or 0) ? GameStyles.City : "")}"}
                   style={city is not (null or 0) ? (new Style { ["--stage"] = TripRules.StageColor(city.Value) }) : null}
                   title={name}
                 >
@@ -59,9 +59,9 @@ Node TripBoard(int tileWidth, int gap, Func<int, StopView> stop) {
                 </span>
               ) : null}
             </div>
-            {locked ? <div className="db-locked" style={new() { gridColumn = Column(d), gridRow = $"2 / span {2 * rows - 1}" }} /> : null}
+            {locked ? <div className={GameStyles.DbLocked} style={new() { gridColumn = Column(d), gridRow = $"2 / span {2 * rows - 1}" }} /> : null}
             {prev is not null ? (
-              <div className="db-link" style={new() { gridColumn = Column(d) - 1, gridRow = $"2 / span {2 * rows - 1}" }}>
+              <div className={GameStyles.DbLink} style={new() { gridColumn = Column(d) - 1, gridRow = $"2 / span {2 * rows - 1}" }}>
                 <ElbowLink
                   a={route[prev.Last]}
                   b={route[day.First]}
@@ -77,11 +77,11 @@ Node TripBoard(int tileWidth, int gap, Func<int, StopView> stop) {
               return (
                 <Fragment key={i}>
                   {k > 0 ? (
-                    <div className="db-mid" style={new() { gridColumn = Column(d), gridRow = Row(k) - 1 }}>
+                    <div className={GameStyles.DbMid} style={new() { gridColumn = Column(d), gridRow = Row(k) - 1 }}>
                       <BorderLink a={route[i - 1]} b={route[i]} orientation={LinkOrientation.Midday} />
                     </div>
                   ) : null}
-                  <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = Row(k) }}>
+                  <div className={GameStyles.DbCell} style={new() { gridColumn = Column(d), gridRow = Row(k) }}>
                     <TileView tile={s.Tile} width={tileWidth} states={StopsHook.StopStates(s)} label={s.Label} title={Title(s, i)} onClick={s.OnClick} />
                   </div>
                 </Fragment>

@@ -6,21 +6,21 @@ Node PassportCard(Account account, string name, string color, Action onEditName,
   var mrzId = Text.First(Regex.Replace((account.Username ?? "guest").ToUpperInvariant(), "[^A-Z0-9]", ""), 10);
 
   return (
-    <section className="paper acct-id" aria-label="Your passport">
+    <section className={$"{AccountStyles.Paper} {AccountStyles.AcctId}"} aria-label="Your passport">
       <h2>
         <span>Geo.Games · Passport</span>
         <span>{!string.IsNullOrEmpty(account.Username) ? $"No. {account.Username}" : "Guest"}</span>
       </h2>
-      <div className="idrow">
-        <div className="photo" style={new() { ["--c"] = color }} aria-hidden="true">
+      <div className={AccountStyles.Idrow}>
+        <div className={AccountStyles.Photo} style={new() { ["--c"] = color }} aria-hidden="true">
           <b>{name is "" ? "?" : name[..1].ToUpperInvariant()}</b>
         </div>
-        <div className="fields">
-          <div className="name">
+        <div className={AccountStyles.Fields}>
+          <div className={AccountStyles.Name}>
             <small>Name</small>
             <b>
               {Text.Or(name, "No name yet")}
-              <button type="button" className="edit" onClick={onEditName}>
+              <button type="button" className={AccountStyles.Edit} onClick={onEditName}>
                 Edit
               </button>
             </b>
@@ -35,12 +35,12 @@ Node PassportCard(Account account, string name, string color, Action onEditName,
           </div>
         </div>
       </div>
-      <div className="mrz" aria-hidden="true">
+      <div className={AccountStyles.Mrz} aria-hidden="true">
         P&lt;GEO{mrzName}&lt;&lt;{string.Concat(Enumerable.Repeat("<", Math.Max(2, 22 - mrzName.Length)))}
         <br />
         {mrzId}&lt;{account.Played}W{account.Won}&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
       </div>
-      <div className="visa-desk">{visa}</div>
+      <div className={AccountStyles.VisaDesk}>{visa}</div>
     </section>
   );
 }

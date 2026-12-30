@@ -15,8 +15,8 @@ Node HandTile(int width) {
 
   if (hand is not null) {
     return (
-      <div className={held is not null ? "hand-with-weather" : null}>
-        <div className="hand-flip" key={hand.Iso}>
+      <div className={held is not null ? GameStyles.HandWithWeather : null}>
+        <div className={GameStyles.HandFlip} key={hand.Iso}>
           <TileView tile={hand} width={width} states={[TileState.InHand]} />
         </div>
         {held is not null ? <WeatherCard weather={held} width={Math.Max(30, Num.Round(width * 0.42))} small /> : null}
@@ -26,7 +26,7 @@ Node HandTile(int width) {
 
   if (held is not null) {
     return (
-      <div className="hand-flip" key={held.Tile.Iso}>
+      <div className={GameStyles.HandFlip} key={held.Tile.Iso}>
         <WeatherCard weather={held} width={width} />
       </div>
     );

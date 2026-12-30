@@ -39,7 +39,7 @@ Node TileView(Tile? tile, double width, TileVariant? variant, IReadOnlyList<Tile
   var style = TileStyle(width, info, goalLit ? (goalHover.Color ?? null) : myGoal is not null ? GoalText.FamilyColor[myGoal.Family] : null);
 
   var content = kind == TileVariant.Back ? (
-      <div className="back-art">
+      <div className={GameStyles.BackArt}>
         <Compass />
       </div>
     ) : kind == TileVariant.Empty || tile is null || info is null ? (
@@ -70,17 +70,17 @@ Node TileFace(Tile tile, PlaceFacts info, DestinationPlace? place, bool linksCou
   var plural = info.Borders == 1 ? "" : "s";
   return (
     <>
-      <div className="t-band">
+      <div className={GameStyles.TBand}>
         <span>{info.Subregion.Name}</span>
         {/* a stop's place in the route is plain from where it sits: the band only marks a full or half day */}
         {place is not null ? <b title={place.FullDay ? "Full day" : "Half day"}>{place.FullDay ? "1" : "½"}</b> : null}
       </div>
-      <div className="t-map">
+      <div className={GameStyles.TMap}>
         <Locator tile={tile} />
       </div>
-      <div className="t-name">{Breakable(info.Name)}</div>
-      <div className="t-foot">{linksCount ? $"Links {info.Borders} place{plural}" : $"{info.Borders} border{plural}"}</div>
-      {counts ? <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" /> : null}
+      <div className={GameStyles.TName}>{Breakable(info.Name)}</div>
+      <div className={GameStyles.TFoot}>{linksCount ? $"Links {info.Borders} place{plural}" : $"{info.Borders} border{plural}"}</div>
+      {counts ? <i className={GameStyles.Gdot} title="Counts toward your goal" aria-label="counts toward your goal" /> : null}
     </>
   );
 }
@@ -93,7 +93,7 @@ Node TileFrame(string className, Style style, string? title, Action? onClick, No
     return (
       <div className={className} style={style} title={title} {...hoverProps} {...longPress}>
         {children}
-        <button type="button" className="tile-hit" aria-label={title} onClick={onClick} />
+        <button type="button" className={GameStyles.TileHit} aria-label={title} onClick={onClick} />
         {infoButton}
       </div>
     );
@@ -115,16 +115,16 @@ Node TileFrame(string className, Style style, string? title, Action? onClick, No
 
 public static class TileParts {
   public static readonly IReadOnlyDictionary<TileState, string> StateClass = new Dictionary<TileState, string> {
-    [TileState.Can] = "can",
-    [TileState.Target] = "target",
-    [TileState.InHand] = "in-hand",
-    [TileState.Stacked] = "stacked",
-    [TileState.Borders] = "borders",
-    [TileState.Peek] = "peek",
-    [TileState.Misfit] = "misfit",
-    [TileState.Locked] = "locked",
-    [TileState.Moved] = "moved",
-    [TileState.Goal] = "goal",
+    [TileState.Can] = GameStyles.Can,
+    [TileState.Target] = GameStyles.Target,
+    [TileState.InHand] = GameStyles.InHand,
+    [TileState.Stacked] = GameStyles.Stacked,
+    [TileState.Borders] = GameStyles.Borders,
+    [TileState.Peek] = GameStyles.Peek,
+    [TileState.Misfit] = GameStyles.Misfit,
+    [TileState.Locked] = GameStyles.Locked,
+    [TileState.Moved] = GameStyles.Moved,
+    [TileState.Goal] = GoalsStyles.Goal,
   };
 
   /// <summary>
@@ -142,20 +142,20 @@ public static class TileParts {
   public const int InfoMinWidth = 60;
 
   /// <summary>Size classes for a face-up tile of this width.</summary>
-  public static string SizeClass(double width) => (width < 60 ? "sm xs" : width < 84 ? "sm" : "");
+  public static string SizeClass(double width) => (width < 60 ? $"{GameStyles.Sm} {GameStyles.Xs}" : width < 84 ? GameStyles.Sm : "");
 
   /// <summary>The tile's CSS classes: kind or size, states, highlights and the day it fills.</summary>
   public static string TileClasses(TileVariant kind, double width, PlaceFacts? info, IReadOnlyList<TileState?> states, bool lit, bool goalLit, bool hasInfo, bool? tall, DestinationPlace? place) {
-    var day = place is not null ? (place.FullDay ? "full-day" : "half-day") : "";
+    var day = place is not null ? (place.FullDay ? GameStyles.FullDay : GameStyles.HalfDay) : "";
     return string.Join(" ", ((List<string?>)[
-      "tile",
-      kind == TileVariant.Face ? SizeClass(width) : kind == TileVariant.Back ? "back" : "empty",
-      (info?.Transport == true ? "link" : null),
+      GameStyles.Tile,
+      kind == TileVariant.Face ? SizeClass(width) : kind == TileVariant.Back ? GameStyles.Back : GameStyles.Empty,
+      (info?.Transport == true ? GameStyles.Link : null),
       .. states.OfType<TileState>().Select(state => StateClass[state]),
-      (lit ? "hl" : null),
-      (goalLit ? "goal-hl" : null),
-      (hasInfo ? "has-info" : null),
-      (tall == true ? "tall" : null),
+      (lit ? GameStyles.Hl : null),
+      (goalLit ? GameStyles.GoalHl : null),
+      (hasInfo ? GameStyles.HasInfo : null),
+      (tall == true ? GameStyles.Tall : null),
       day,
     ]));
   }

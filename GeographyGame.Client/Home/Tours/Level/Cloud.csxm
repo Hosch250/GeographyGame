@@ -27,7 +27,7 @@ Node Cloud(CloudLayout cloud, double parentX, bool live, string color) {
         strokeDasharray={dash}
         opacity={0.8}
       />
-      <text x={cx - w / 2 + 24} y={LevelLayout.CloudTop - 10} className="cloud-label">
+      <text x={cx - w / 2 + 24} y={LevelLayout.CloudTop - 10} className={TourStyles.CloudLabel}>
         {title.ToUpperInvariant()} · {decks.Count}
       </text>
     </g>

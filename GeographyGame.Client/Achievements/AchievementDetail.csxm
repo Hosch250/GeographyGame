@@ -2,8 +2,8 @@
 Node NoteChips(string note, Children children) {
   return (
     <>
-      <p className="note">{note}</p>
-      <div className="chips">{children}</div>
+      <p className={AchievementsStyles.Note}>{note}</p>
+      <div className={AchievementsStyles.Chips}>{children}</div>
     </>
   );
 }
@@ -14,17 +14,17 @@ Node HomeTurf(AchievementItem item, IReadOnlyList<AchievementItem> items) {
   var progress = item.Progress;
   return (
     <>
-      <div className="ladder">
+      <div className={AchievementsStyles.Ladder}>
         {AchievementCatalog.Tiers.Select((t, i) => {
           var got = items.FirstOrDefault(x => x.Def.Id == t.Id)?.Earned;
           return (
-            <span key={t.Id} className="ladder-step">
+            <span key={t.Id} className={AchievementsStyles.LadderStep}>
               {i > 0 ? (
-                <span className="arrow" aria-hidden="true">
+                <span className={AchievementsStyles.Arrow} aria-hidden="true">
                   →
                 </span>
               ) : null}
-              <span className={$"rung{(got is not null ? " got" : "")}{(t.Id == def.Id ? " here" : "")}"}>
+              <span className={$"{AchievementsStyles.Rung} {(got is not null ? AchievementsStyles.Got : "")} {(t.Id == def.Id ? AchievementsStyles.Here : "")}"}>
                 {t.Icon} {t.Name}
                 <small>{t.Need} in a row</small>
               </span>
@@ -42,7 +42,7 @@ Node HomeTurf(AchievementItem item, IReadOnlyList<AchievementItem> items) {
         </NoteChips>
       ) : null}
       {progress?.Deck is not null ? (
-        <p className="run">
+        <p className={AchievementsStyles.Run}>
           Current run: {AchievementModel.DeckLabel(progress.Deck.Value)}, {progress.Have} in a row
         </p>
       ) : null}
@@ -98,7 +98,7 @@ Node Extra(AchievementItem item, IReadOnlyList<AchievementItem> items, Achieveme
       </NoteChips>
     );
   }
-  if (def.Id == "tmpl" && progress?.Done?.Count is not (null or 0)) return <p className="note">Won with template {string.Join(" and ", progress.Done)} so far.</p>;
+  if (def.Id == "tmpl" && progress?.Done?.Count is not (null or 0)) return <p className={AchievementsStyles.Note}>Won with template {string.Join(" and ", progress.Done)} so far.</p>;
   return null;
 }
 
@@ -112,30 +112,30 @@ Node AchievementDetail(AchievementItem item, IReadOnlyList<AchievementItem> item
   var cat = AchievementCatalog.CategoryOf(def);
 
   return (
-    <Dialog className="ach-detail" aria-labelledby="ach-detail-title" onClose={onClose}>
-      <div className="detail" style={new() { ["--c"] = cat.Color }}>
-        <div className="detail-top">
+    <Dialog className={AchievementsStyles.AchDetail} aria-labelledby="ach-detail-title" onClose={onClose}>
+      <div className={AchievementsStyles.Detail} style={new() { ["--c"] = cat.Color }}>
+        <div className={AchievementsStyles.DetailTop}>
           <Medal def={def} locked={locked} />
           <div>
-            <div className="cat">{cat.Name}</div>
+            <div className={AchievementsStyles.Cat}>{cat.Name}</div>
             <h3 id="ach-detail-title">{hidden == true ? "A secret achievement" : def.Name}</h3>
           </div>
         </div>
         {earned is not null ? (
-          <p className="earned-on">
+          <p className={AchievementsStyles.EarnedOn}>
             ✓ Earned {AchievementModel.FormatDay(earned.On)}
             {!string.IsNullOrEmpty(earned.Why) && def.Need is null or 0 && def.PerDeck != true ? $": {earned.Why}" : ""}
           </p>
         ) : progress is not null && def.Need is null or 0 ? (
-          <p className="earned-on so-far">
+          <p className={$"{AchievementsStyles.EarnedOn} {AchievementsStyles.SoFar}"}>
             {progress.Have} of {progress.Need} so far
           </p>
         ) : null}
-        <p className="how">
+        <p className={AchievementsStyles.How}>
           {hidden == true ? "It's a surprise. It turns up when you do something unusual in a game." : def.How}
         </p>
         {hidden != true ? <Extra item={item} items={items} hints={hints} /> : null}
-        <div className="acts">
+        <div className={AchievementsStyles.Acts}>
           <button type="button" autoFocus onClick={onClose}>
             Close
           </button>

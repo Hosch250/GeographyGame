@@ -1,7 +1,7 @@
 /// <summary>Bottom route: full tiles when open, a strip of small cards when collapsed. Collapses downward.</summary>
 Node RouteDock(bool open, Action onToggle, int tileWidth, int gap, bool? tray) {
   return (
-    <div className={$"dock {(tray == true ? "tray" : "glass")} {(open ? "" : "min")}"} aria-label="Your route">
+    <div className={$"{GameStyles.Dock} {(tray == true ? GameStyles.Tray : GameStyles.Glass)} {(open ? "" : GameStyles.Min)}"} aria-label="Your route">
       {open ? <RouteView variant={RouteVariant.Row} tileWidth={tileWidth} gap={gap} /> : <RouteView variant={RouteVariant.Strip} />}
       <CollapseToggle open={open} direction={CollapseDirection.Down} onToggle={onToggle} label="route" />
     </div>

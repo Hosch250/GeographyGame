@@ -16,10 +16,10 @@ Node TourLevel(Tour tour, GameMode mode, string at, string selected, IReadOnlySe
   var starts = clouds.Select((_, g) => clouds.Take(g).Sum(c => c.Decks.Count)).ToList();
 
   return (
-    <div className={$"lvl {ZoomClass(motion.Zoom)}"} style={new() { transformOrigin = motion.Origin }}>
+    <div className={$"{TourStyles.Lvl} {ZoomClass(motion.Zoom)}"} style={new() { transformOrigin = motion.Origin }}>
       <LevelNav tour={tour} top={top} onGo={onGo} />
       {top is not null && sm is not null && mode != GameMode.FreePlay ? (
-        <p className="lvl-lead">
+        <p className={TourStyles.LvlLead}>
           {sm.Stamped} of {sm.Built} decks inside {top.Name} stamped
           {sm.ToPlay > 0 ? (
             <>
@@ -29,8 +29,8 @@ Node TourLevel(Tour tour, GameMode mode, string at, string selected, IReadOnlySe
           ) : null}
         </p>
       ) : null}
-      <div className="stage" style={new() { height = height }}>
-        <svg className="lines" width="100%" height={height} aria-hidden="true">
+      <div className={TourStyles.Stage} style={new() { height = height }}>
+        <svg className={TourStyles.Lines} width="100%" height={height} aria-hidden="true">
           {clouds.Select(cloud => {
             var anyLive = cloud.Decks.Any(Live);
             var color = anyLive ? (top is not null ? tour.ColorOf(top) : "#4f7fd1") : "#3a4f6e";
@@ -58,7 +58,7 @@ Node TourLevel(Tour tour, GameMode mode, string at, string selected, IReadOnlySe
 }
 
 public static class TourLevelParts {
-  public static string ZoomClass(LevelZoom zoom) => zoom switch { LevelZoom.In => "zoom-in", LevelZoom.Out => "zoom-out", _ => "" };
+  public static string ZoomClass(LevelZoom zoom) => zoom switch { LevelZoom.In => TourStyles.ZoomIn, LevelZoom.Out => TourStyles.ZoomOut, _ => "" };
 
   /// <summary>A level's decks by kind, one cloud each; the world has just the continents.</summary>
   public static IReadOnlyList<(string, IReadOnlyList<TourNode>)> GroupsOf(Tour tour, TourNode? top) {

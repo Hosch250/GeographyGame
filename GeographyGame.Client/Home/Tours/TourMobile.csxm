@@ -19,7 +19,7 @@ Node TourMobile(Tour tour, GameMode mode, string selected, Action<string> onPick
   return (
     <div className="m-tour">
       {onView is not null ? (
-        <div className="m-views" role="group" aria-label="View">
+        <div className={TourStyles.MViews} role="group" aria-label="View">
           <button type="button" aria-pressed={view == TreeView.Tree} onClick={() => onView(TreeView.Tree)}>
             Tree
           </button>

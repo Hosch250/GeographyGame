@@ -7,14 +7,14 @@ Node CityMapView(CityMapFile map, IReadOnlyList<PinSpot>? spots, PinState pinSta
   var uid = "cm" + Text.PlainId(UseId());
   var layers = UseMemo(() => <CityMapLayers m={map} uid={uid} />, [map, uid]);
   return (
-    <div className={new[] { "atlas-map", "city-map", CityMapViewParts.StyleClass(map.Style), className }.Classes()}>
-      <svg ref={svgRef} className="atlas-svg city-svg" aria-label={$"Map of {map.Deck}"}>
+    <div className={new[] { MapViewStyles.AtlasMap, CityMapStyles.CityMap, CityMapViewParts.StyleClass(map.Style), map.Style is null ? null : MapViewStyles.Past, className }.Classes()}>
+      <svg ref={svgRef} className={$"{MapViewStyles.AtlasSvg} {CityMapStyles.CitySvg}"} aria-label={$"Map of {map.Deck}"}>
         <g ref={camRef}>
           {layers}
-          {spots is not null ? <PinLayer pins={spots} state={pinState} /> : null}
+          {spots is not null ? <PinLayer pins={spots} state={pinState} past={map.Style is not null} /> : null}
         </g>
       </svg>
-      <div className="city-map-credit">
+      <div className={CityMapStyles.CityMapCredit}>
         {map.Plan is not null ? <span title={!string.IsNullOrEmpty(map.Plan.Sources) ? $"Plan after {map.Plan.Sources}" : null}>Plan drawn for Geo.Games ·</span> : null}
         <a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a>{" "}
         <a href="https://www.openmaptiles.org" target="_blank" rel="noreferrer">© OpenMapTiles</a>{" "}
@@ -27,8 +27,8 @@ Node CityMapView(CityMapFile map, IReadOnlyList<PinSpot>? spots, PinState pinSta
 internal static class CityMapViewParts {
   public static string? StyleClass(PastStyle? style) => style switch {
     null => null,
-    PastStyle.Plan => "then plan",
-    PastStyle.Parchment => "then parchment",
-    _ => "then empire",
+    PastStyle.Plan => $"{CityMapStyles.Then} plan",
+    PastStyle.Parchment => $"{CityMapStyles.Then} parchment",
+    _ => $"{CityMapStyles.Then} {CityMapStyles.Empire}",
   };
 }

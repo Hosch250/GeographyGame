@@ -14,7 +14,7 @@ Node InfoButton(string name, Action onOpen) {
   return (
     <button
       type="button"
-      className="pd-info"
+      className={GameStyles.PdInfo}
       title={$"{name} in the guidebook"}
       aria-label={$"{name} in the guidebook"}
       onPointerDown={e => {

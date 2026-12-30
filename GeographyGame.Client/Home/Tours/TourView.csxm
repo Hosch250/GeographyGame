@@ -7,7 +7,7 @@ Node FocusBar(Tour tour, GameMode mode, string focus, TreeView view, Action<Tree
   // a past deck can sit in several regions (the Roman Empire is in three), so a region counts every deck inside it
   int InContinent(string c) => then ? tour.Summary(c, mode).Built : tour.Decks.Where(d => tour.ContinentOf(d).Id == c).ToList().Count;
   return (
-    <div className="focus">
+    <div className={TourStyles.Focus}>
       <button type="button" aria-pressed={focus == "world"} onClick={() => onFocus("world")}>
         {then ? "⏳" : "🌍"} World<i>{tour.Decks.Count + (then ? 0 : tour.Continents.Count)}</i>
       </button>
@@ -23,7 +23,7 @@ Node FocusBar(Tour tour, GameMode mode, string focus, TreeView view, Action<Tree
           <i>{InContinent(c.Id) + (then ? 0 : 1)}</i>
         </button>
       ))}
-      <span className="tv" role="group" aria-label="View">
+      <span className={TourStyles.Tv} role="group" aria-label="View">
         <button type="button" aria-pressed={view == TreeView.Tree} onClick={() => onView(TreeView.Tree)}>
           🌳 Tree
         </button>
@@ -83,8 +83,8 @@ Node TourView(Tour tour, GameMode mode, string at, string selected, IReadOnlySet
   }
 
   return (
-    <div className="tour-body">
-      <div className="tree-wrap" ref={wrap}>
+    <div className={TourStyles.TourBody}>
+      <div className={TourStyles.TreeWrap} ref={wrap}>
         <FocusBar
           tour={tour}
           mode={mode}
@@ -118,7 +118,7 @@ Node TourView(Tour tour, GameMode mode, string at, string selected, IReadOnlySet
           />
         )}
       </div>
-      <aside className="panel" aria-label="Deck details">
+      <aside className={TourStyles.Panel} aria-label="Deck details">
         {panel}
       </aside>
     </div>

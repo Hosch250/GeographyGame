@@ -5,10 +5,10 @@ Node NowLine(Replay replay, IReadOnlyList<Move> moves, int at, int? view) {
   var won = at == replay.Frames.Count - 1;
   var now = moves.Where(m => m.Frame == at).ToList();
   return (
-    <div className={$"rpl-now {(won ? "won" : "")}"} role="status">
-      <div className="rpl-now-icon">{won ? "🏆" : "▸"}</div>
+    <div className={$"{ReplayStyles.RplNow} {(won ? ReplayStyles.Won : "")}"} role="status">
+      <div className={ReplayStyles.RplNowIcon}>{won ? "🏆" : "▸"}</div>
       <div>
-        <div className="rpl-now-text">{Text.Or(string.Join(" ", now.Select(m => ReplayModel.MoveText(replay, m, view))), "The game begins.")}</div>
+        <div className={ReplayStyles.RplNowText}>{Text.Or(string.Join(" ", now.Select(m => ReplayModel.MoveText(replay, m, view))), "The game begins.")}</div>
         <small>{Caption(replay, at, now, view)}</small>
       </div>
     </div>

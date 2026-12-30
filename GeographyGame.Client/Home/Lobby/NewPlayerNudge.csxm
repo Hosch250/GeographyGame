@@ -3,16 +3,16 @@ Node NewPlayerNudge() {
   var (hidden, setHidden) = UseState(GuideSeen.IsSeen);
   if (hidden) return null;
   return (
-    <div className="guide-nudge" role="note">
+    <div className={LobbyStyles.GuideNudge} role="note">
       <span>
         <b>New here?</b> The guide explains a turn and the kinds of deck in a couple of minutes.
       </span>
-      <Link to="/guide" className="guide-nudge-go">
+      <Link to="/guide" className={LobbyStyles.GuideNudgeGo}>
         Read the guide
       </Link>
       <button
         type="button"
-        className="guide-nudge-x"
+        className={LobbyStyles.GuideNudgeX}
         aria-label="Dismiss"
         onClick={() => {
           GuideSeen.Mark();

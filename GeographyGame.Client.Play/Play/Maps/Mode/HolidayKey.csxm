@@ -5,20 +5,20 @@ Node HolidayKey(int tileSet, int month, Action<int> setMonth) {
   var places = atlas?.Places.Values.Where(place => deck is null ? place.Decks.Count > 0 : place.Decks.Any(x => x.D == deck)) ?? [];
   return (
     <>
-      <div className="mm-items">
+      <div className={GameStyles.MmItems}>
         {HolidayCatalog.HolidayCounts(places, month).Select(holiday => (
-          <span key={holiday.Key} className="mm-it">
-            <i className="mm-sw" style={new() { background = holiday.Color }} />
+          <span key={holiday.Key} className={GameStyles.MmIt}>
+            <i className={GameStyles.MmSw} style={new() { background = holiday.Color }} />
             {holiday.Name} ({holiday.Count})
           </span>
         ))}
-        <span className="mm-it">
-          <i className="mm-sw" style={new() { background = HolidayCatalog.HolidayOff }} />
+        <span className={GameStyles.MmIt}>
+          <i className={GameStyles.MmSw} style={new() { background = HolidayCatalog.HolidayOff }} />
           None
         </span>
       </div>
       <MonthSlider month={month} setMonth={setMonth} />
-      <p className="mm-note">Festivals &amp; holidays in {ClimateFills.Months[month]}: each place's two biggest and its national day.</p>
+      <p className={GameStyles.MmNote}>Festivals &amp; holidays in {ClimateFills.Months[month]}: each place's two biggest and its national day.</p>
     </>
   );
 }

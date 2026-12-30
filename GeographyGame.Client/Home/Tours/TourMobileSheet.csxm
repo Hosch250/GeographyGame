@@ -16,16 +16,16 @@ Node TourMobileSheet(Children children, Action onClose) {
 
   return (
     <>
-      <div className="m-sheet-scrim" onClick={onClose} />
+      <div className={TourStyles.MSheetScrim} onClick={onClose} />
       <div
-        className={$"m-sheet{(full ? " full" : "")}{(drag.Dragging ? " dragging" : "")}"}
+        className={$"{TourStyles.MSheet} {(full ? TourStyles.Full : "")} {(drag.Dragging ? TourStyles.Dragging : "")}"}
         role="dialog"
         aria-modal="true"
         aria-label="Deck details"
         style={drag.Dragging ? new() { height = SheetDragHook.DraggedHeight(full ? "100dvh" : "82dvh", drag.Offset), maxHeight = "none" } : null}
       >
-        <div className="grab" {...drag.Handle} />
-        <div className="panel">{children}</div>
+        <div className={TourStyles.Grab} {...drag.Handle} />
+        <div className={TourStyles.Panel}>{children}</div>
       </div>
     </>
   );

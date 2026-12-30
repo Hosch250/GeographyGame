@@ -16,9 +16,9 @@ Node ClimateSection(ClimateFacts? climate, string name, IReadOnlyList<FactSource
   var main = climate is not null ? (climate.Station ?? climate.Model) : null;
   if (climate is null || main is null) {
     return (
-      <section className="pd-sec">
+      <section className={DetailsStyles.PdSec}>
         <h4>Climate</h4>
-        <div className="pd-missing">No climate data. The World Bank climate portal has no country average for {name}.</div>
+        <div className={DetailsStyles.PdMissing}>No climate data. The World Bank climate portal has no country average for {name}.</div>
       </section>
     );
   }
@@ -33,53 +33,53 @@ Node ClimateSection(ClimateFacts? climate, string name, IReadOnlyList<FactSource
   var tOff = tGap > 1.5;
 
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>
         Climate <span>{climate.Period} average</span>
         <SourceRef index={climate.Source} sources={sources} />
       </h4>
-      <div className="pd-clim">
-        <div className="pd-fact">
-          <div className="v">{FactFormat.FmtTemp(m.Mean)}</div>
-          <div className="k">mean temperature</div>
-          {a is not null ? <div className="v2">model: {FactFormat.FmtTemp(a.Mean)}</div> : null}
+      <div className={DetailsStyles.PdClim}>
+        <div className={DetailsStyles.PdFact}>
+          <div className={DetailsStyles.V}>{FactFormat.FmtTemp(m.Mean)}</div>
+          <div className={DetailsStyles.K}>mean temperature</div>
+          {a is not null ? <div className={DetailsStyles.V2}>model: {FactFormat.FmtTemp(a.Mean)}</div> : null}
         </div>
-        <div className="pd-fact">
-          <div className="v">{FactFormat.FmtMm(m.Rain)}</div>
-          <div className="k">rain a year</div>
-          {a is not null ? <div className="v2">model: {FactFormat.FmtMm(a.Rain)}</div> : null}
+        <div className={DetailsStyles.PdFact}>
+          <div className={DetailsStyles.V}>{FactFormat.FmtMm(m.Rain)}</div>
+          <div className={DetailsStyles.K}>rain a year</div>
+          {a is not null ? <div className={DetailsStyles.V2}>model: {FactFormat.FmtMm(a.Rain)}</div> : null}
         </div>
-        <div className="pd-fact">
-          <div className="v">{Swing(m)}</div>
-          <div className="k">yearly swing</div>
-          {a is not null ? <div className="v2">model: {Swing(a)}</div> : null}
+        <div className={DetailsStyles.PdFact}>
+          <div className={DetailsStyles.V}>{Swing(m)}</div>
+          <div className={DetailsStyles.K}>yearly swing</div>
+          {a is not null ? <div className={DetailsStyles.V2}>model: {Swing(a)}</div> : null}
         </div>
       </div>
       <Climograph main={main} alt={alt} mainName={mainName} />
-      <div className="pd-ckey">
+      <div className={DetailsStyles.PdCkey}>
         <span>
           <i />
           rain, {mainName}
         </span>
         <span>
-          <i className="t" />
+          <i className={DetailsStyles.T} />
           temperature, {mainName}
         </span>
         {alt is not null ? (
           <>
             <span>
-              <i className="b2" />
+              <i className={DetailsStyles.B2} />
               rain, model
             </span>
             <span>
-              <i className="t2" />
+              <i className={DetailsStyles.T2} />
               temperature, model
             </span>
           </>
         ) : null}
       </div>
       {a is not null && (rainOff || tOff) ? (
-        <div className="pd-disagree">
+        <div className={DetailsStyles.PdDisagree}>
           The two sources disagree:{" "}
           {rainOff ? $"rain {FactFormat.FmtMm(m.Rain)} from stations vs {FactFormat.FmtMm(a.Rain)} from the model" : null}
           {rainOff && tOff ? "; " : null}
@@ -87,13 +87,13 @@ Node ClimateSection(ClimateFacts? climate, string name, IReadOnlyList<FactSource
           deserts, mountains and on small islands, and the model smooths over places smaller than its 25 km grid.
         </div>
       ) : null}
-      <p className="pd-meta pd-lines">
+      <p className={$"{DetailsStyles.PdMeta} {DetailsStyles.PdLines}"}>
         Warmest {FactFormat.Months[m.IMax]} ({FactFormat.FmtTemp(m.TempC[m.IMax])}), coldest {FactFormat.Months[m.IMin]} ({FactFormat.FmtTemp(m.TempC[m.IMin])}). Wettest{" "}
         {FactFormat.Months[m.IWet]} ({Num.Round(m.RainMm[m.IWet])} mm), driest {FactFormat.Months[m.IDry]} ({Num.Round(m.RainMm[m.IDry])} mm)
         {alt is not null ? ", from stations" : ""}.
       </p>
-      {climate.Station is null ? <p className="pd-meta pd-lines">Model only: no weather-station average exists for {name}.</p> : null}
-      {climate.Station is not null && climate.Model is null ? <p className="pd-meta pd-lines">Only station figures exist for {name}.</p> : null}
+      {climate.Station is null ? <p className={$"{DetailsStyles.PdMeta} {DetailsStyles.PdLines}"}>Model only: no weather-station average exists for {name}.</p> : null}
+      {climate.Station is not null && climate.Model is null ? <p className={$"{DetailsStyles.PdMeta} {DetailsStyles.PdLines}"}>Only station figures exist for {name}.</p> : null}
     </section>
   );
 }

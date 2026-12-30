@@ -1,6 +1,6 @@
 import type { Tile } from "./api/types";
 import type { FakeApi, FakeUser } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
 
@@ -92,8 +92,8 @@ function wonGame(fake: FakeApi, rowan: FakeUser) {
   return game;
 }
 
-const banner = (page: import("@playwright/test").Page) => page.locator(".rpl-now");
-const row = (page: import("@playwright/test").Page, name: string) => page.locator(".rpl-row", { hasText: name });
+const banner = (page: import("@playwright/test").Page) => page.locator(css(".rpl-now"));
+const row = (page: import("@playwright/test").Page, name: string) => page.locator(css(".rpl-row"), { hasText: name });
 
 test.describe("replay", () => {
   test("opens on the winning move, from the finished board", async ({ page, fake, playAs }) => {
@@ -119,9 +119,9 @@ test.describe("replay", () => {
     await expect(banner(page)).toContainText("You drew Austria from the deck.");
     await page.keyboard.press("Shift+ArrowLeft");
     await expect(banner(page)).toContainText("Ash drew Iceland from the deck.");
-    await expect(row(page, "Ash").locator(".rpl-hand")).toContainText("Iceland");
+    await expect(row(page, "Ash").locator(css(".rpl-hand"))).toContainText("Iceland");
     // the deck, face up in draw order
-    await expect(page.locator(".rpl-fan.deck")).toContainText("Austria");
+    await expect(page.locator(css(".rpl-fan.deck"))).toContainText("Austria");
 
     await page.getByRole("button", { name: /Ash discarded Iceland/ }).click();
     await expect(banner(page)).toContainText("Ash discarded Iceland to Discard 1.");
@@ -139,8 +139,8 @@ test.describe("replay", () => {
     await page.getByRole("button", { name: "As you saw it" }).click();
     await expect(banner(page)).toContainText("Ash drew from the deck.");
     await expect(row(page, "Ash")).toContainText("Route hidden");
-    await expect(row(page, "Ash").locator(".rpl-hand")).not.toContainText("Iceland");
-    await expect(page.locator(".rpl-fan.deck")).toContainText("Face down");
+    await expect(row(page, "Ash").locator(css(".rpl-hand"))).not.toContainText("Iceland");
+    await expect(page.locator(css(".rpl-fan.deck"))).toContainText("Face down");
 
     // at the end the winner's route is shown, as the finished board shows it
     await page.keyboard.press("End");

@@ -2,7 +2,7 @@ using static GeographyGame.Client.Details.HistoryParts;
 
 Node RunIn(string label, SourcedText text, CountryFacts facts) {
   return (
-    <p className="pd-runin">
+    <p className={DetailsStyles.PdRunin}>
       <b>{label}.</b> {Sentence(char.ToUpperInvariant(text.Text[0]) + text.Text[1..])}
       <SourceRef index={text.Source} sources={facts.Sources} />
     </p>
@@ -19,13 +19,13 @@ Node HistorySection(string code, CountryFacts facts, Profile profile) {
     return null;
   }
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>History</h4>
       {nameOrigin is not null ? <RunIn label="The name" text={nameOrigin} facts={facts} /> : null}
       {independence is not null ? <RunIn label="Independence" text={independence} facts={facts} /> : null}
       {nationalHoliday is not null ? <RunIn label="National day" text={nationalHoliday} facts={facts} /> : null}
       {swap is not null ? (
-        <p className="pd-runin">
+        <p className={DetailsStyles.PdRunin}>
           On the Holidays map, {facts.Name} shows {swap.Name}, {swap.Date}, in its place: a day far more people there and abroad
           know.
         </p>

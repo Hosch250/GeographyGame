@@ -18,23 +18,23 @@ Node TourPanel(Tour tour, GameMode mode, string id, int openCount, bool disabled
   var kidsTitle = status == DeckStanding.Free ? "Inside" : d.Kind == TourDeckKind.Continent ? "Visas for" : "Opens";
 
   return (
-    <div className="panel-body" aria-live="polite">
-      <div className="p-cover" style={new() { background = $"linear-gradient(135deg, {tour.ColorOf(d)}55, var(--surface-2))" }}>
+    <div className={TourStyles.PanelBody} aria-live="polite">
+      <div className={TourStyles.PCover} style={new() { background = $"linear-gradient(135deg, {tour.ColorOf(d)}55, var(--surface-2))" }}>
         <span aria-hidden="true">{d.Icon}</span>
-        {d.Year is not null ? <span className="p-year">⏳ {Destinations.YearText(d.Year.Value)}</span> : null}
+        {d.Year is not null ? <span className={TourStyles.PYear}>⏳ {Destinations.YearText(d.Year.Value)}</span> : null}
       </div>
       <div>
-        <div className="p-kicker">{kicker}</div>
-        <h2 className="p-name">{d.Name}</h2>
-        <p className="p-blurb">{d.Blurb}</p>
-        <div className="p-links">
+        <div className={TourStyles.PKicker}>{kicker}</div>
+        <h2 className={TourStyles.PName}>{d.Name}</h2>
+        <p className={TourStyles.PBlurb}>{d.Blurb}</p>
+        <div className={TourStyles.PLinks}>
           {d.TileSet is not null ? (
-            <Link className="p-details" to={$"/deck/{d.TileSet.Value}"}>
+            <Link className={TourStyles.PDetails} to={$"/deck/{d.TileSet.Value}"}>
               Explore every tile →
             </Link>
           ) : null}
           {!string.IsNullOrEmpty(atlas) ? (
-            <Link className="p-details" to={atlas}>
+            <Link className={TourStyles.PDetails} to={atlas}>
               See {d.Name} on the atlas →
             </Link>
           ) : null}
@@ -46,7 +46,7 @@ Node TourPanel(Tour tour, GameMode mode, string id, int openCount, bool disabled
       {kids.Count > 0 ? (
         <ChipSection title={kidsTitle}>
           {kids.Select(k => (
-            <span key={k.Id} className={$"chip {tour.Standing(k.Id, mode).Slug()}"}>
+            <span key={k.Id} className={$"{TourStyles.Chip} {tour.Standing(k.Id, mode).ClassOf()}"}>
               {k.Icon} {k.Name}
             </span>
           ))}
@@ -54,29 +54,29 @@ Node TourPanel(Tour tour, GameMode mode, string id, int openCount, bool disabled
       ) : null}
       {continent is not null ? (
         <ChipSection title="In the deck">
-          <span className="chip">{continent.Countries} countries</span>
-          <span className="chip">sea and transport links</span>
+          <span className={TourStyles.Chip}>{continent.Countries} countries</span>
+          <span className={TourStyles.Chip}>sea and transport links</span>
         </ChipSection>
       ) : null}
       {!string.IsNullOrEmpty(d.Thin) ? (
-        <div className="p-thin">
+        <div className={TourStyles.PThin}>
           <b>? Thin sources.</b> {d.Thin}
         </div>
       ) : null}
       {!string.IsNullOrEmpty(d.Today) ? (
         <ChipSection title="Today">
-          <span className="chip now">🧭 {d.Today}</span>
+          <span className={$"{TourStyles.Chip} {TourStyles.Now}"}>🧭 {d.Today}</span>
         </ChipSection>
       ) : null}
       {!string.IsNullOrEmpty(d.Src) ? (
         <ChipSection title="Sources">
-          <span className="p-src">{d.Src}</span>
+          <span className={TourStyles.PSrc}>{d.Src}</span>
         </ChipSection>
       ) : null}
       {destination is not null ? (
         <ChipSection title="Highlights">
           {destination.Highlights.Select(highlight => (
-            <span key={highlight.Item2} className="chip">
+            <span key={highlight.Item2} className={TourStyles.Chip}>
               {highlight.Item1} {highlight.Item2}
             </span>
           ))}

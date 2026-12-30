@@ -1,5 +1,5 @@
 import type { Page } from "@playwright/test";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const theme = (page: Page) => page.evaluate(() => document.documentElement.dataset.theme);
 
@@ -24,7 +24,7 @@ test.describe("the colour theme", () => {
     await page.emulateMedia({ colorScheme: "light" });
     await page.emulateMedia({ colorScheme: "dark" });
     await page.goto("/atlas");
-    await expect(page.locator(".atlas svg").first()).toBeVisible();
+    await expect(page.locator(css(".atlas svg")).first()).toBeVisible();
     expect(await theme(page)).toBe("light");
     await expect(page.getByRole("button", { name: "Switch to dark mode" })).toBeVisible();
   });
@@ -46,8 +46,8 @@ test.describe("the atlas's key", () => {
     await page.getByRole("button", { name: "Layers" }).click();
     await page.getByRole("button", { name: "Tile colours" }).click();
     await page.keyboard.press("Escape");
-    await expect(page.locator(".atlas-svg .theme-hi")).toHaveCount(0);
-    await page.locator(".legend .it").first().hover();
-    await expect(page.locator(".atlas-svg .theme-hi").first()).toBeAttached();
+    await expect(page.locator(css(".atlas-svg .theme-hi"))).toHaveCount(0);
+    await page.locator(css(".legend .it")).first().hover();
+    await expect(page.locator(css(".atlas-svg .theme-hi")).first()).toBeAttached();
   });
 });

@@ -1,7 +1,7 @@
-/// <summary>An achievement's badge: a round stamp (square for trip achievements), greyed until earned, a "?" while secret.</summary>
-public Node Medal(AchievementDef def, bool locked = false) {
+/// <summary>An achievement's badge: a round stamp (square for trip achievements), greyed until earned, a "?" while secret. `className` is for where it sits.</summary>
+public Node Medal(AchievementDef def, bool locked = false, string? className = null) {
   var hidden = def.Secret == true && locked;
-  var cls = new[] { "medal", def.Sq == true ? "sq" : "", hidden == true ? "secret" : locked ? "locked" : "" }.Classes();
+  var cls = new[] { MedalStyles.Medal, def.Sq == true ? MedalStyles.Sq : "", hidden == true ? MedalStyles.Secret : locked ? MedalStyles.Locked : "", className }.Classes();
   return (
     <span className={cls} style={new() { ["--c"] = AchievementCatalog.CategoryOf(def).Color }} aria-hidden="true">
       {hidden == true ? "?" : def.Icon}

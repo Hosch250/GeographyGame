@@ -16,8 +16,8 @@ Node GameMap(int? tileSet = null, IReadOnlyList<string>? route = null, string? h
     () => new PinState((route ?? []).ToHashSet(), hoverIso.Iso, held, country is null ? null : place),
     [route, hoverIso.Iso, held, country, place]);
 
-  if (destination?.Kind == DestinationKind.City) return <CityMap className="game-map" deck={destination.Id} pins={pins} pinState={pinState} onPin={onPin} />;
-  if (empire is not null) return <CityMap className="game-map" deck={empire.Id} pins={empirePins} pinState={pinState} onPin={onPin} />;
+  if (destination?.Kind == DestinationKind.City) return <CityMap className={MapViewStyles.GameMap} deck={destination.Id} pins={pins} pinState={pinState} onPin={onPin} />;
+  if (empire is not null) return <CityMap className={MapViewStyles.GameMap} deck={empire.Id} pins={empirePins} pinState={pinState} onPin={onPin} />;
   if (country is not null) return <CountryMap country={country} pins={pins} pinState={pinState} onPin={onPin} />;
   return <ContinentMap tileSet={tileSet} route={route ?? []} held={held} />;
 }
@@ -33,7 +33,7 @@ Node ContinentMap(int? tileSet, IReadOnlyList<string> route, string? held) {
   var (hover, setHover) = UseState<Target?>(null);
   var (mode, month) = MapModeHook.UseMapMode();
   var rings = UseMemo(() => route.Where(code => !AtlasData.IsLink(code)).ToList(), [route]);
-  if (atlas is null) return <div className="game-map-msg" aria-hidden="true" />;
+  if (atlas is null) return <div className={MapViewStyles.GameMapMsg} aria-hidden="true" />;
 
   var deck = tileSet is { } set ? AtlasData.DeckForTileSet(atlas, set) : null;
 
@@ -49,7 +49,7 @@ Node ContinentMap(int? tileSet, IReadOnlyList<string> route, string? held) {
 
   return (
     <MapView
-      className="game-map"
+      className={MapViewStyles.GameMap}
       atlas={atlas}
       deck={deck}
       mode={MapModeHook.ShownMode(mode, destination: false)}
@@ -83,11 +83,11 @@ Node CountryMap(string country, IReadOnlyList<PlacePin>? pins, PinState pinState
     else map.Current?.Show(new(country));
   }, [atlas, country, spots]);
 
-  if (atlas is null) return <div className="game-map-msg" aria-hidden="true" />;
+  if (atlas is null) return <div className={MapViewStyles.GameMapMsg} aria-hidden="true" />;
   return (
     <MapView
       handle={map}
-      className="game-map"
+      className={MapViewStyles.GameMap}
       atlas={atlas}
       mode={MapModeHook.ShownMode(mode, destination: true)}
       month={month}

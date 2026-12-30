@@ -8,28 +8,28 @@ Node MoveList(Replay replay, IReadOnlyList<Move> moves, int at, int? view, Actio
   // keep the current move in the middle of the list, without scrolling the page
   UseEffect(() => {
     var ol = list.Current;
-    var current = ol?.QuerySelector("li.cur")?.As<HtmlElement>();
+    var current = ol?.QuerySelector($"li.{ReplayStyles.Cur}")?.As<HtmlElement>();
     if (ol is not null && current is not null) {
       ol.ScrollTop = current.OffsetTop - ol.OffsetTop - ol.ClientHeight / 2 + current.OffsetHeight / 2;
     }
   }, [at]);
 
   return (
-    <ol className="rpl-moves" ref={list}>
+    <ol className={ReplayStyles.RplMoves} ref={list}>
       {moves.Select((move, i) => {
         var turn = replay.Frames[move.Frame].Turn;
         var heading = i == 0 || replay.Frames[moves[i - 1].Frame].Turn != turn;
-        var state = move.Frame < at ? "past" : move.Frame == at ? "cur" : "";
+        var state = move.Frame < at ? ReplayStyles.Past : move.Frame == at ? ReplayStyles.Cur : "";
         var seat = move.Entry.Player;
         return (
           <Fragment key={move.Entry.Seq}>
-            {heading ? <li className="rpl-turn">{TurnName(turn)}</li> : null}
+            {heading ? <li className={ReplayStyles.RplTurn}>{TurnName(turn)}</li> : null}
             <li className={state}>
               <button type="button" onClick={() => onGo(move.Frame)}>
                 {seat is not null ? (
                   <Avatar name={replay.Players.At(seat.Value)?.Name ?? "?"} index={seat.Value} size={AvatarSize.Small} />
                 ) : (
-                  <span className="av sm rpl-sys" aria-hidden="true">
+                  <span className={$"{GameStyles.Av} {GameStyles.Sm} {ReplayStyles.RplSys}"} aria-hidden="true">
                     ★
                   </span>
                 )}

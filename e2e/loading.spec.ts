@@ -1,4 +1,4 @@
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 /** What GeographyGame.Client.Play brings: the code of the game, atlas, deck and replay pages, their styles, and SignalR. */
 const PLAY = /GeographyGame\.Client\.Play|SignalR/;
@@ -27,7 +27,7 @@ test.describe("loading the pages on demand", () => {
 
     await page.unroute(PLAY);
     await page.getByRole("button", { name: "Try again" }).click();
-    await expect(page.locator(".atlas svg").first()).toBeVisible();
+    await expect(page.locator(css(".atlas svg")).first()).toBeVisible();
   });
 
   test("a page that couldn't be loaded doesn't block the next one", async ({ page }) => {

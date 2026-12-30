@@ -29,16 +29,16 @@ Node PlayerList(PlayerListStyle style, bool? column) {
 
   if (style == PlayerListStyle.Cards) {
     return (
-      <div className="pcards">
+      <div className={GameStyles.Pcards}>
         {players.Select(p => (
-          <div key={p.Index} className={$"pcard {(p.Turn ? "turn" : "")}"} style={new() { ["--pc"] = PlayerColors.PlayerColor(p.Index) }}>
+          <div key={p.Index} className={$"{GameStyles.Pcard} {(p.Turn ? GameStyles.Turn : "")}"} style={new() { ["--pc"] = PlayerColors.PlayerColor(p.Index) }}>
             <Avatar name={p.Name} index={p.Index} />
-            <div className="pinfo">
-              <div className="pname">
+            <div className={GameStyles.Pinfo}>
+              <div className={GameStyles.Pname}>
                 {p.Name}
                 {p.You ? <em> (you)</em> : null}
               </div>
-              <div className="psub">
+              <div className={GameStyles.Psub}>
                 {p.Turn ? <b>{p.State}</b> : p.State}
                 {p.Links is not null ? $" · {p.Links.Value}/{p.Total} {unit}" : null}
               </div>
@@ -51,9 +51,9 @@ Node PlayerList(PlayerListStyle style, bool? column) {
 
   if (style == PlayerListStyle.Stack) {
     return (
-      <div className="pstack">
+      <div className={GameStyles.Pstack}>
         {players.Select(p => p.Turn ? (
-            <div key={p.Index} className="pstk" style={new() { ["--pc"] = PlayerColors.PlayerColor(p.Index) }}>
+            <div key={p.Index} className={GameStyles.Pstk} style={new() { ["--pc"] = PlayerColors.PlayerColor(p.Index) }}>
               <Avatar name={p.Name} index={p.Index} />
               <div>
                 {p.You ? "You" : p.Name}
@@ -68,7 +68,7 @@ Node PlayerList(PlayerListStyle style, bool? column) {
   }
 
   return (
-    <div className={$"pavs {(column == true ? "column" : "")}"}>
+    <div className={$"{GameStyles.Pavs} {(column == true ? GameStyles.Column : "")}"}>
       {players.Select(p => (
         <Avatar
           key={p.Index}

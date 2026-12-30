@@ -7,7 +7,7 @@ Node Readiness(Goal goal) {
   var progress = goal.Progress;
 
   return (
-    <div className={$"g-ready{(goal.RouteComplete == true ? " amber" : "")}"} role="status" aria-live="polite">
+    <div className={$"{GoalsStyles.GReady} {(goal.RouteComplete == true ? GoalsStyles.Amber : "")}"} role="status" aria-live="polite">
       <span>
         Route {links} of {total} links
       </span>
@@ -25,9 +25,9 @@ Node Reveal(Game game) {
   var wonGoal = won?.Goal;
 
   return (
-    <div className="g-reveal">
+    <div className={GoalsStyles.GReveal}>
       {won is not null && wonGoal is not null ? (
-        <p className="g-won" style={new() { ["--fam"] = GoalText.FamilyColor[wonGoal.Family] }}>
+        <p className={GoalsStyles.GWon} style={new() { ["--fam"] = GoalText.FamilyColor[wonGoal.Family] }}>
           {won.IsMe ? "Your" : $"{won.Name}'s"} route met{" "}
           <b>
             {wonGoal.Icon} {wonGoal.Title}
@@ -47,14 +47,14 @@ Node RevealRow(Game game, Player player, Goal goal) {
   var progress = goal.Progress;
   return (
     <li style={new() { ["--fam"] = GoalText.FamilyColor[goal.Family] }} title={string.Join(", ", GoalText.CountingNames(game, progress)) is { Length: > 0 } names ? names : null}>
-      <span className="who">
+      <span className={GoalsStyles.Who}>
         {player.IsMe ? "You" : player.Name}
         {player.Bot is not null ? <small> (bot)</small> : null}
       </span>
       <span className="what">
         <span aria-hidden="true">{goal.Icon}</span> {goal.Title}
       </span>
-      <span className="how">
+      <span className={GoalsStyles.How}>
         {progress is not null ? <GoalProgressView progress={progress} words={false} /> : null}
         {progress?.Met == true ? "met" : progress is not null ? GoalText.ProgressText(progress) : ""}
         {goal.RouteComplete == true ? " · route complete" : null}
@@ -72,13 +72,13 @@ Node GoalPanelBody(bool? noLookIn) {
     return <Reveal game={game} />;
   }
   if (game.Me?.GoalOffer is not null) {
-    return <p className="g-none">Pack your guidebook first: keep one of your three goals.</p>;
+    return <p className={GoalsStyles.GNone}>Pack your guidebook first: keep one of your three goals.</p>;
   }
   if (goal is null) {
     return null;
   }
   return (
-    <div className="g-panel">
+    <div className={GoalsStyles.GPanel}>
       <GoalCard goal={goal} variant={GoalCardVariant.Compact} noLookIn={noLookIn == true} />
       <Readiness goal={goal} />
     </div>
@@ -89,35 +89,36 @@ Node GoalPanelBody(bool? noLookIn) {
 Node GoalSummary() {
   var game = GameSessionHook.UseGame();
   var goal = game.Me?.Goal;
-  if (game.GameState == GameState.Finished) return <span className="fp-txt">Everyone's goals</span>;
-  if (goal is null) return <span className="fp-txt">🎒 Pack your guidebook</span>;
+  if (game.GameState == GameState.Finished) return <span className={GameStyles.FpTxt}>Everyone's goals</span>;
+  if (goal is null) return <span className={GameStyles.FpTxt}>🎒 Pack your guidebook</span>;
   var progress = goal.Progress;
   return (
-    <span className={$"g-sum{(goal.RouteComplete == true ? " amber" : "")}"} style={new() { ["--fam"] = GoalText.FamilyColor[goal.Family] }}>
+    <span className={$"{GoalsStyles.GSum} {(goal.RouteComplete == true ? GoalsStyles.Amber : "")}"} style={new() { ["--fam"] = GoalText.FamilyColor[goal.Family] }}>
       <span aria-hidden="true">{goal.Icon}</span>
-      <span className="fp-txt">{goal.Title}</span>
-      {progress is not null ? <span className="g-sum-prog">{GoalText.ProgressText(progress)}</span> : null}
+      <span className={GameStyles.FpTxt}>{goal.Title}</span>
+      {progress is not null ? <span className={GoalsStyles.GSumProg}>{GoalText.ProgressText(progress)}</span> : null}
     </span>
   );
 }
 
 /// <summary>Desktop and half desktop: the Goal glass panel, collapsible like Activity. Expands downward, so it collapses up.</summary>
 Node GoalPanel(bool open, Action onToggle, string className) {
+  var titleId = UseId();
   var game = GameSessionHook.UseGame();
   if (game.GoalsOn != true) return null;
   var finished = game.GameState == GameState.Finished;
   return (
-    <section className={$"glass {className}{(open ? " open" : "")}"} aria-labelledby={$"{className}-title"}>
-      <div className="fp-head" onClick={onToggle}>
-        <h3 id={$"{className}-title"} className="fp-title">
+    <section className={$"{GameStyles.Glass} {className} {(open ? GameStyles.Open : "")}"} aria-labelledby={titleId}>
+      <div className={GameStyles.FpHead} onClick={onToggle}>
+        <h3 id={titleId} className={$"{GameStyles.FpTitle} {GoalsStyles.FpTitle}"}>
           {finished ? "Goals" : "Your goal"}
         </h3>
         {!open ? (
-          <span className="fp-last">
+          <span className={GameStyles.FpLast}>
             <GoalSummary />
           </span>
         ) : null}
-        <span className="g-toggle">
+        <span className={GoalsStyles.GToggle}>
           <CollapseToggle open={open} direction={CollapseDirection.Up} onToggle={onToggle} label="goal" size={IconButtonSize.Small} />
         </span>
       </div>

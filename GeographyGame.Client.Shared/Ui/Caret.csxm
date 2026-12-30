@@ -4,7 +4,7 @@ public enum CaretDirection { Down, Up, Left, Right }
 public Node Caret(CaretDirection dir = CaretDirection.Down, string className = "") {
   var turn = dir switch { CaretDirection.Up => 180, CaretDirection.Right => -90, CaretDirection.Left => 90, _ => 0 };
   return (
-    <svg className={$"caret {className}".Trim()} viewBox="0 0 16 16" aria-hidden="true" style={new() { rotate = $"{turn}deg" }}>
+    <svg className={$"{CaretStyles.Caret} {className}".Trim()} viewBox="0 0 16 16" aria-hidden="true" style={new() { rotate = $"{turn}deg" }}>
       <path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>
   );

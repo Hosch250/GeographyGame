@@ -1,0 +1,18 @@
+/* ---------- visa granted ---------- */
+.visa-scrim { position: fixed; inset: 0; background: rgba(5, 10, 18, 0.6); display: grid; place-items: center; z-index: 40; }
+.visa { width: min(440px, calc(100vw - 32px)); background: var(--paper); color: var(--ink); border-radius: 16px; padding: 22px 22px 18px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); text-align: center; position: relative; }
+.visa h3 { margin: 0 0 4px; font-size: 20px; letter-spacing: 0.02em; }
+.visa p { margin: 0 0 14px; color: #4b5568; font-size: 13.5px; }
+.visa-stamps { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.vstamp { --c: #4f7fd1; width: 88px; height: 88px; border-radius: 50%; border: 3px solid var(--c); color: var(--c); display: grid; place-items: center; text-align: center; padding: 6px; position: relative; animation: tour-thunk 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+.vstamp.city { border-radius: 14px; }
+.vstamp::before { content: ""; position: absolute; inset: 4px; border-radius: inherit; border: 1px dashed var(--c); }
+.vstamp b { display: block; font-size: 11px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.1; }
+.vstamp small { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.1em; margin-top: 2px; }
+.vstamp span { font-size: 22px; }
+@keyframes tour-thunk { 0% { transform: scale(1.8) rotate(-12deg); opacity: 0; } 100% { transform: scale(1) rotate(var(--r, -6deg)); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .vstamp { animation: none; }
+}
+.visa .btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 10px; padding: 9px 16px; font-weight: 700; font-size: 14px; }
+.visa .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--ink); }

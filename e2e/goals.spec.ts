@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 import type { Goal, PlayerHand, Tile } from "./api/types";
 import type { FakeApi, FakeUser } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
 
@@ -56,7 +56,7 @@ function goalGame(fake: FakeApi, me: FakeUser, mine: Partial<PlayerHand>, ash: P
   return { game, ash: other };
 }
 
-const status = (page: Page) => page.locator(".status-pill [role=status]");
+const status = (page: Page) => page.locator(css(".status-pill [role=status]"));
 const SHOTS = process.env.GOAL_SHOTS;
 const shot = async (page: Page, name: string) => {
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/${name}.png` });
@@ -101,11 +101,11 @@ test.describe("goal cards", () => {
     expect(fake.callsTo("POST", `api/games/${game.id}/act/13`)[0].body).toEqual({ goal: "cars" });
     await expect(picker).toBeHidden();
     await expect(page.getByText("Packed. Waiting for Ash.")).toBeVisible();
-    const panel = page.locator(".d-goal");
+    const panel = page.locator(css(".d-goal"));
     await expect(panel).toContainText("Motor Show");
     await expect(panel).toContainText("5 places exporting cars");
     await expect(panel.getByRole("status")).toHaveText("Route 0 of 9 links·Goal 2 of 5");
-    await expect(page.locator(".d-activity")).toContainText("You kept 🚗 Motor Show as your goal.");
+    await expect(page.locator(css(".d-activity"))).toContainText("You kept 🚗 Motor Show as your goal.");
   });
 
   test("the picker closes to look at the map and a pill brings it back", async ({ page, fake, playAs }) => {
@@ -127,26 +127,26 @@ test.describe("goal cards", () => {
     await playAs(rowan);
     await page.goto(`/${game.id}`);
 
-    const goalStatus = page.locator(".d-goal").getByRole("status");
+    const goalStatus = page.locator(css(".d-goal")).getByRole("status");
     await expect(goalStatus).toHaveText("Route 9 of 9 links·Goal 2 of 3");
     await expect(goalStatus).toHaveClass(/amber/);
     await expect(status(page)).toHaveText("Your route is complete, but it doesn't meet your goal yet. Draw, and keep working on it.");
-    await expect(page.locator(".tile .gdot")).toHaveCount(2);
-    await expect(page.locator(".d-goal")).toContainText("Belgium, Netherlands");
+    await expect(page.locator(css(".tile .gdot"))).toHaveCount(2);
+    await expect(page.locator(css(".d-goal"))).toContainText("Belgium, Netherlands");
 
     // hovering the goal lights up the places that count
-    await page.locator(".d-goal .g-compact").hover();
-    await expect(page.locator(".tile.goal-hl")).toHaveCount(2);
+    await page.locator(css(".d-goal .g-compact")).hover();
+    await expect(page.locator(css(".tile.goal-hl"))).toHaveCount(2);
     await shot(page, "in-game-desktop");
 
     // it collapses to one line, like Activity, and stays that way
     await page.getByRole("button", { name: "Collapse goal" }).click();
-    await expect(page.locator(".d-goal .g-compact")).toBeHidden();
-    await expect(page.locator(".d-goal .g-sum")).toContainText("City Lights");
-    await expect(page.locator(".d-goal .g-sum")).toContainText("2 of 3");
+    await expect(page.locator(css(".d-goal .g-compact"))).toBeHidden();
+    await expect(page.locator(css(".d-goal .g-sum"))).toContainText("City Lights");
+    await expect(page.locator(css(".d-goal .g-sum"))).toContainText("2 of 3");
     await shot(page, "in-game-desktop-collapsed");
     await page.reload();
-    await expect(page.locator(".d-goal .g-sum")).toBeVisible();
+    await expect(page.locator(css(".d-goal .g-sum"))).toBeVisible();
   });
 
   test("once the game is won, everyone's goals are shown", async ({ page, fake, playAs }) => {
@@ -163,7 +163,7 @@ test.describe("goal cards", () => {
     await playAs(rowan);
     await page.goto(`/${game.id}`);
 
-    const panel = page.locator(".d-goal");
+    const panel = page.locator(css(".d-goal"));
     await expect(panel).toContainText("Ash's route met 🚗 Motor Show: Spain, France, Belgium, Germany, Poland");
     const rows = panel.locator("li");
     await expect(rows).toHaveCount(2);
@@ -182,7 +182,7 @@ test.describe("goal cards", () => {
     await playAs(rowan);
     await page.goto(`/${game.id}`);
 
-    const panel = page.locator(".h-goal");
+    const panel = page.locator(css(".h-goal"));
     await expect(panel).toContainText("3 places over 80% urban");
     await expect(panel.getByRole("status")).toHaveText("Route 9 of 9 links·Goal 2 of 3");
     // the card's title shows once: in the card, not again above it
@@ -190,9 +190,9 @@ test.describe("goal cards", () => {
     await shot(page, "in-game-half");
 
     await page.getByRole("button", { name: "Collapse goal" }).click();
-    await expect(panel.locator(".g-compact")).toBeHidden();
-    await expect(panel.locator(".g-sum")).toContainText("City Lights");
-    await expect(panel.locator(".g-sum")).toContainText("2 of 3");
+    await expect(panel.locator(css(".g-compact"))).toBeHidden();
+    await expect(panel.locator(css(".g-sum"))).toContainText("City Lights");
+    await expect(panel.locator(css(".g-sum"))).toContainText("2 of 3");
     await shot(page, "in-game-half-collapsed");
   });
 
@@ -223,14 +223,14 @@ test.describe("goal cards on a phone @phone", () => {
     await expect(picker).toBeHidden();
 
     // the closed sheet's peek ends with the goal chip; the Goal tab holds the card
-    await expect(page.locator(".mob-peek .g-chip")).toBeVisible();
+    await expect(page.locator(css(".mob-peek .g-chip"))).toBeVisible();
     await page.getByRole("button", { name: "Goal" }).click();
     await page
       .getByRole("button", { name: /Expand sheet/ })
       .first()
       .click();
-    await expect(page.locator(".sheet")).toContainText("3 places over 80% urban");
-    await expect(page.locator(".sheet [role=status]").last()).toHaveText("Route 9 of 9 links·Goal 2 of 3");
+    await expect(page.locator(css(".sheet"))).toContainText("3 places over 80% urban");
+    await expect(page.locator(css(".sheet [role=status]")).last()).toHaveText("Route 9 of 9 links·Goal 2 of 3");
     await shot(page, "in-game-phone");
   });
 });

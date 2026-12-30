@@ -1,6 +1,6 @@
 Node EmptyState() {
   return (
-    <div className="empty-state">
+    <div className={LobbyStyles.EmptyState}>
       <b>No open games right now</b>
       Start one and it will show up here for others to join.
     </div>

@@ -29,10 +29,10 @@ Node MapView(
   var ringed = string.Join(' ', rings ?? []);
   var lit = UseMemo(() => Lit.Of(atlas, look, hover ?? selected, route, ringed, held, themeHi), [atlas, look, hover, selected, route, ringed, held, themeHi]);
 
-  var classes = new[] { "atlas-map", lit.Dims ? "has-focus" : null, themeHi is null ? null : "has-theme", mode == FillMode.Altitude ? "alt-mode" : null, className }.Classes();
+  var classes = new[] { MapViewStyles.AtlasMap, lit.Dims ? MapViewStyles.HasFocus : null, themeHi is null ? null : MapViewStyles.HasTheme, mode == FillMode.Altitude ? MapViewStyles.AltMode : null, className }.Classes();
   return (
     <div className={classes} style={new() { ["--water"] = $"url(#{uid}p-water)", ["--water-on"] = $"url(#{uid}p-water-on)" }}>
-      <svg ref={svg} className="atlas-svg" aria-label="World map">
+      <svg ref={svg} className={MapViewStyles.AtlasSvg} aria-label="World map">
         <defs dangerouslySetInnerHTML={new() { __html = patterns }} />
         <g ref={layer}>
           {/* the world goes round: a copy on either side, for looking across the date line */}

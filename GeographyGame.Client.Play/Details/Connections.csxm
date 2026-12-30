@@ -2,17 +2,17 @@
 Node ConnectionsSection(string heading, IReadOnlyList<string> connections, IReadOnlyList<string>? routeIsos, Func<string, string> nameOf, Action<string>? onSelectPlace, Node? note) {
   var inRoute = new HashSet<string>(routeIsos ?? []);
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>
         {heading} <span>{connections.Count}</span>
       </h4>
       {connections.Count == 0 ? (
-        <div className="pd-meta">None.</div>
+        <div className={DetailsStyles.PdMeta}>None.</div>
       ) : (
-        <div className="pd-chips">
+        <div className={DetailsStyles.PdChips}>
           {connections.Select(iso => {
             var on = inRoute.Contains(iso);
-            var className = $"pd-chip {(on ? "inroute" : "")} {(GameGeo.IsTransport(iso) ? "link" : "")}";
+            var className = $"{DetailsStyles.PdChip} {(on ? DetailsStyles.Inroute : "")} {(GameGeo.IsTransport(iso) ? DetailsStyles.Link : "")}";
             var label = (
               <>
                 {nameOf(iso)}
@@ -37,7 +37,7 @@ Node ConnectionsSection(string heading, IReadOnlyList<string> connections, IRead
           })}
         </div>
       )}
-      {note is not null ? <p className="pd-meta pd-lines">{note}</p> : null}
+      {note is not null ? <p className={$"{DetailsStyles.PdMeta} {DetailsStyles.PdLines}"}>{note}</p> : null}
     </section>
   );
 }

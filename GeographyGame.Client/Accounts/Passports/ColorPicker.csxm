@@ -1,7 +1,7 @@
 /// <summary>The player's colour, picked from the account colours.</summary>
 Node ColorPicker(string color, Action<string> onPick) {
   return (
-    <span className="swatches" role="radiogroup" aria-label="Your colour">
+    <span className={AccountStyles.Swatches} role="radiogroup" aria-label="Your colour">
       {AccountApi.Colors.Select((c, i) => (
         <button
           key={c}
@@ -9,7 +9,7 @@ Node ColorPicker(string color, Action<string> onPick) {
           role="radio"
           aria-checked={color == c}
           aria-label={$"Colour {i + 1}"}
-          className="sw"
+          className={AccountStyles.Sw}
           style={new() { ["--c"] = c }}
           onClick={() => onPick(c)}
         />

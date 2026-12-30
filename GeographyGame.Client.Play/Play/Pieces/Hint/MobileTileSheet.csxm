@@ -18,9 +18,9 @@ Node MobileTileSheet(bool open, Action onClose) {
 
   return (
     <>
-      <div className="tile-scrim" onClick={onClose} />
-      <section className="tile-sheet" aria-label="Tile links">
-        <button type="button" className="tile-sheet-x" onClick={onClose} aria-label="Close">
+      <div className={GameStyles.TileScrim} onClick={onClose} />
+      <section className={GameStyles.TileSheet} aria-label="Tile links">
+        <button type="button" className={GameStyles.TileSheetX} onClick={onClose} aria-label="Close">
           ×
         </button>
         <TileDetails tile={tile} kicker={kicker} instruction={next} pile={turn.Hand is not null ? (int?)null : peek!.Pile} />

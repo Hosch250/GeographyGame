@@ -22,17 +22,17 @@ Node TileDetails(Tile tile, string kicker, string? instruction, int? pile) {
   var kind = HintText.KindOf(turn, tile);
 
   return (
-    <div className="hand-details">
-      <div className="hd-kicker">{kicker}</div>
+    <div className={GameStyles.HandDetails}>
+      <div className={GameStyles.HdKicker}>{kicker}</div>
       <h3>
         {info.Name}{" "}
-        <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.Iso)}>
+        <button type="button" className={GameStyles.PdHintLink} onClick={() => openPlace(tile.Iso)}>
           Guidebook
         </button>
       </h3>
-      <div className="hd-sub">
+      <div className={GameStyles.HdSub}>
         {!string.IsNullOrEmpty(kind) ? (
-          <span className="hd-kind" style={new() { color = info.Subregion.Color }}>
+          <span className={GameStyles.HdKind} style={new() { color = info.Subregion.Color }}>
             {/* a trip's kind already names the stage or city */}
             {!string.IsNullOrEmpty(info.Subregion.Name) && trip is null ? $"{info.Subregion.Name}, " : ""}
             {kind}
@@ -49,20 +49,20 @@ Node TileDetails(Tile tile, string kicker, string? instruction, int? pile) {
             ? $"{noun} {onRoute} of your stops"
             : $"{noun} none of your stops"}
       </div>
-      {info.Transport && trip is null ? <div className="hd-warn">A transport link can't be your first or last stop.</div> : null}
+      {info.Transport && trip is null ? <div className={GameStyles.HdWarn}>A transport link can't be your first or last stop.</div> : null}
       <WeatherNote />
-      <ul className="hd-chips" tabIndex={0} aria-label={info.Transport || destination is not null || trip is not null ? "Places it links" : "Borders"}>
+      <ul className={GameStyles.HdChips} tabIndex={0} aria-label={info.Transport || destination is not null || trip is not null ? "Places it links" : "Borders"}>
         {((List<string>)[.. tile.BordersISOs.Where(iso => useful.Contains(iso)), .. tile.BordersISOs.Where(iso => !useful.Contains(iso))]).Select(iso => {
           var stop = useful.Contains(iso) ? stops.GetValueOrDefault(iso) : (int?)null;
           return (
-            <li key={iso} className={stop is not null ? "on" : ""}>
+            <li key={iso} className={stop is not null ? GameStyles.On : ""}>
               {GameGeo.GamePlaceName(game, iso)}
               {stop is not null ? <i>{StopName(stop.Value)}</i> : null}
             </li>
           );
         })}
       </ul>
-      {!string.IsNullOrEmpty(instruction) ? <div className="hd-next">{instruction}</div> : null}
+      {!string.IsNullOrEmpty(instruction) ? <div className={GameStyles.HdNext}>{instruction}</div> : null}
     </div>
   );
 }

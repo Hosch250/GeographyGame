@@ -1,7 +1,7 @@
 /// <summary>Zoom in, zoom out, and fit the deck.</summary>
 Node ZoomControls(Ref<MapHandle> map) {
   return (
-    <div className="glass zoom">
+    <div className={$"{AtlasStyles.Glass} {AtlasStyles.Zoom}"}>
       <button type="button" title="Zoom in" onClick={() => map.Current?.ZoomBy(1.6)}>
         +
       </button>

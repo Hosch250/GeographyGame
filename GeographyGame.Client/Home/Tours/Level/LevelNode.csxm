@@ -9,24 +9,24 @@ Node LevelNode(Tour tour, GameMode mode, TourNode node, double x, double y, int 
   return (
     <button
       type="button"
-      className={$"node {node.Kind.Slug()} {st.Slug()}{(selected ? " sel" : "")}{(fresh ? " fresh" : "")}{(opens ? " opens" : "")}"}
+      className={$"{TourStyles.Node} {node.Kind.ClassOf()} {st.ClassOf()} {(selected ? TourStyles.Sel : "")} {(fresh ? TourStyles.Fresh : "")} {(opens ? TourStyles.Opens : "")}"}
       style={new() { left = x, top = y, ["--i"] = i }}
       title={opens ? $"Open {node.Name}" : null}
       aria-pressed={selected}
       onClick={e => onPick(node.Id, opens ? e.CurrentTarget?.As<HtmlElement>() : null)}
     >
-      <span className="face-wrap">
+      <span className={TourStyles.FaceWrap}>
         <DeckFace tour={tour} node={node} status={st} size={node.Kind == TourDeckKind.Continent ? 64 : 54} />
         {s is not null && s.ToPlay > 0 ? (
-          <span className="to-play" title="Decks inside with a visa to play" aria-hidden="true">
+          <span className={TourStyles.ToPlay} title="Decks inside with a visa to play" aria-hidden="true">
             ✈ {s.ToPlay}
           </span>
         ) : null}
       </span>
-      <span className="name">{!string.IsNullOrEmpty(node.Country) ? $"{node.Name}, {node.Country}" : node.Name}</span>
-      {s is not null && s.ToPlay > 0 ? <span className="visually-hidden">, {s.ToPlay} inside to play</span> : null}
-      <span className="sub">{tour.SubText(node.Id, mode)}</span>
-      {!string.IsNullOrEmpty(sum) ? <span className="sum">{sum}</span> : null}
+      <span className={TourStyles.Name}>{!string.IsNullOrEmpty(node.Country) ? $"{node.Name}, {node.Country}" : node.Name}</span>
+      {s is not null && s.ToPlay > 0 ? <span className={ControlsStyles.VisuallyHidden}>, {s.ToPlay} inside to play</span> : null}
+      <span className={TourStyles.Sub}>{tour.SubText(node.Id, mode)}</span>
+      {!string.IsNullOrEmpty(sum) ? <span className={TourStyles.Sum}>{sum}</span> : null}
     </button>
   );
 }

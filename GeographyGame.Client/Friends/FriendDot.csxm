@@ -1,7 +1,7 @@
 /// <summary>A player's colour and initial, beside their name: decoration, so screen readers skip it.</summary>
 Node FriendDot(string name, string color) {
   return (
-    <span className="fr-dot" style={new() { ["--c"] = color }} aria-hidden="true">
+    <span className={FriendsStyles.FrDot} style={new() { ["--c"] = color }} aria-hidden="true">
       {Text.Or(name.Trim()[0].ToString().ToUpperInvariant(), "?")}
     </span>
   );

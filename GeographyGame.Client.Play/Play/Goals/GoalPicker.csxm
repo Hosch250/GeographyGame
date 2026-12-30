@@ -36,12 +36,12 @@ Node GoalPicker(ViewState view) {
     }
   }
 
-  var notice = <Toast message={toast} onDismiss={() => setToast(null)} ms={4000} className="game-toast" />;
+  var notice = <Toast message={toast} onDismiss={() => setToast(null)} ms={4000} className={GameStyles.GameToast} />;
   if (!choosing) return notice;
 
   if (closed) {
     return (
-      <button type="button" className="goal-reopen" ref={reopen} onClick={() => setClosed(false)}>
+      <button type="button" className={GoalsStyles.GoalReopen} ref={reopen} onClick={() => setClosed(false)}>
         🎒 Pack your guidebook
       </button>
     );
@@ -51,18 +51,18 @@ Node GoalPicker(ViewState view) {
   var mobile = view == ViewState.Mobile;
   return (
     <>
-      {!mobile ? <div className="goal-scrim" onClick={() => setClosed(true)} /> : null}
-      <div className={$"goal-picker gp-{view.Slug()}"} role="dialog" aria-labelledby="goal-picker-title" tabIndex={-1} ref={dialog}>
-        <div className="gp-head">
+      {!mobile ? <div className={GoalsStyles.GoalScrim} onClick={() => setClosed(true)} /> : null}
+      <div className={$"{GoalsStyles.GoalPicker} {(mobile ? GoalsStyles.GpMobile : view == ViewState.Half ? GoalsStyles.GpHalf : "")}"} role="dialog" aria-labelledby="goal-picker-title" tabIndex={-1} ref={dialog}>
+        <div className={GoalsStyles.GpHead}>
           <div>
             <h2 id="goal-picker-title">Pack your guidebook</h2>
             <p>Keep 1 goal. Your route only wins if it meets it. It's secret until the end.</p>
           </div>
-          <button type="button" className="gp-close" onClick={() => setClosed(true)} aria-label="Close, to look at the map">
+          <button type="button" className={GoalsStyles.GpClose} onClick={() => setClosed(true)} aria-label="Close, to look at the map">
             ✕
           </button>
         </div>
-        <div className="gp-cards" role="radiogroup" aria-label="Keep 1 goal">
+        <div className={GoalsStyles.GpCards} role="radiogroup" aria-label="Keep 1 goal">
           {offer!.Select(goal => (
             <GoalCard
               key={goal.Id}
@@ -74,13 +74,13 @@ Node GoalPicker(ViewState view) {
           ))}
         </div>
         {mobile ? (
-          <div className="gp-route">
+          <div className={GoalsStyles.GpRoute}>
             <RouteView variant={RouteVariant.Strip} />
           </div>
         ) : null}
-        <div className="gp-foot">
+        <div className={GoalsStyles.GpFoot}>
           <span>Your choice is final for this game.</span>
-          <button type="button" className="btn primary" disabled={busy || chosen is null} onClick={Keep}>
+          <button type="button" className={$"{GameStyles.Btn} {GoalsStyles.Btn} {GameStyles.Primary}"} disabled={busy || chosen is null} onClick={Keep}>
             {chosen is not null ? $"Keep {chosen.Title}" : "Pick a goal to keep"}
           </button>
         </div>

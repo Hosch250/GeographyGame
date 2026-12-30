@@ -2,13 +2,13 @@
 Node StampPage(StampPageData page, IReadOnlyList<AccountStamp> stamps, PlayerAchievements achievements) {
   return (
     <>
-      <div className="stamp-page-head">
+      <div className={AccountStyles.StampPageHead}>
         <b>{page.Region.Name}</b>
         <span>
           {page.Got} of {page.Total} collected{page.Parts > 1 ? $" · page {page.Part} of {page.Parts}" : ""}
         </span>
       </div>
-      <ul className="stamps">
+      <ul className={AccountStyles.Stamps}>
         {page.Decks.Select(deck => {
           var tileSet = LobbyDecks.DeckTileSet(deck);
           var stamp = stamps.FirstOrDefault(s => s.TileSet == tileSet);
@@ -18,7 +18,7 @@ Node StampPage(StampPageData page, IReadOnlyList<AccountStamp> stamps, PlayerAch
         })}
         {/* empty slots keep every page the same height */}
         {Enumerable.Range(0, StampPages.StampsPerPage - page.Decks.Count).Select(i => (
-          <li key={$"blank-{i}"} className="stamp-blank" aria-hidden="true" />
+          <li key={$"blank-{i}"} className={AccountStyles.StampBlank} aria-hidden="true" />
         ))}
       </ul>
     </>

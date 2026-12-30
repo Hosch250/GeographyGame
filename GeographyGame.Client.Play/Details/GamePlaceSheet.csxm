@@ -33,9 +33,9 @@ Node CopiesBar(int copies, Mine mine) {
     linked.Count != 0 ? $"{noun} {linked.Count} of your stops: {string.Join(", ", linked)}" : $"{noun} none of your stops",
    ];
   return (
-    <div className="pd-copies" role="status" aria-label={$"{copies} {(copies == 1 ? "copy" : "copies")} in the deck"}>
-      <span className="pd-copies-n">×{copies}</span>
-      <span className="pd-copies-text">
+    <div className={DetailsStyles.PdCopies} role="status" aria-label={$"{copies} {(copies == 1 ? "copy" : "copies")} in the deck"}>
+      <span className={DetailsStyles.PdCopiesN}>×{copies}</span>
+      <span className={DetailsStyles.PdCopiesText}>
         {copies == 1 ? "1 copy in the deck" : $"{copies} copies in the deck"}
         <small>{string.Join(" · ", parts)}</small>
       </span>
@@ -133,14 +133,14 @@ Node GamePlaceSheet(ViewState view) {
   }
 
   if (!mobile) {
-    return <aside className={$"pd-panel {view.Slug()}"}>{details}</aside>;
+    return <aside className={$"{DetailsStyles.PdPanel} {(view == ViewState.Half ? DetailsStyles.Half : "")}"}>{details}</aside>;
   }
 
   return (
     <>
-      <div className="pd-scrim" onClick={() => setPlace(null)} />
-      <aside className={$"pd-bottom{(full ? " full" : "")}{(drag.Dragging ? " dragging" : "")}"} style={drag.Dragging ? new Style { height = SheetDragHook.DraggedHeight(full ? "100%" : "78%", drag.Offset) } : null}>
-        <div className="pd-grab" {...drag.Handle}>
+      <div className={DetailsStyles.PdScrim} onClick={() => setPlace(null)} />
+      <aside className={$"{DetailsStyles.PdBottom} {(full ? DetailsStyles.Full : "")} {(drag.Dragging ? DetailsStyles.Dragging : "")}"} style={drag.Dragging ? new Style { height = SheetDragHook.DraggedHeight(full ? "100%" : "78%", drag.Offset) } : null}>
+        <div className={DetailsStyles.PdGrab} {...drag.Handle}>
           <i />
         </div>
         {details}

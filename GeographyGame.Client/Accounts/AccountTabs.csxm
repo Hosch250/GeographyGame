@@ -20,7 +20,7 @@ Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, int requests, Childre
 
   return (
     <>
-      <div className="acct-tabs" role="tablist" aria-label="Your account" onKeyDown={OnKeyDown}>
+      <div className={AccountTabsStyles.AcctTabs} role="tablist" aria-label="Your account" onKeyDown={OnKeyDown}>
         {AccountTabsParts.Tabs.Select(t => (
           <button
             key={t.tab}
@@ -35,15 +35,15 @@ Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, int requests, Childre
           >
             {t.label}
             {t.tab == AccountTab.Friends && requests > 0 ? (
-              <span className="acct-tab-badge">
+              <span className={AccountTabsStyles.AcctTabBadge}>
                 {requests}
-                <span className="visually-hidden"> {requests == 1 ? "request" : "requests"}</span>
+                <span className={ControlsStyles.VisuallyHidden}> {requests == 1 ? "request" : "requests"}</span>
               </span>
             ) : null}
           </button>
         ))}
       </div>
-      <div className="acct-panel" id={$"acct-panel-{shown.id}"} role="tabpanel" aria-labelledby={$"acct-tab-{shown.id}"}>
+      <div className={AccountTabsStyles.AcctPanel} id={$"acct-panel-{shown.id}"} role="tabpanel" aria-labelledby={$"acct-tab-{shown.id}"}>
         {children}
       </div>
     </>

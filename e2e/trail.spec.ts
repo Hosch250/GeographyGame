@@ -1,6 +1,6 @@
 import type { PlayerHand, Route, Tile } from "./api/types";
 import type { FakeApi, FakeGame, FakeUser } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
 
@@ -68,9 +68,9 @@ test("a trail shows its stages in order, and which stages each day can still hol
   const stages = page.getByLabel("Stages in order");
   await expect(stages.locator("li")).toHaveText(["1 Sacred Valley", "2 Dead Woman's Pass", "3 Cloud forest"]);
   // Pacaymayu is stage 2, so the day after it can only be stage 2 or 3, and the days before it stage 1 or 2
-  await expect(page.locator(".trip-board .db-day .db-stage")).toHaveText(["Stages 1–2", "Stages 1–2", "Stages 2–3"]);
+  await expect(page.locator(css(".trip-board .db-day .db-stage"))).toHaveText(["Stages 1–2", "Stages 1–2", "Stages 2–3"]);
   // a placed tile's band numbers its stage
-  await expect(page.locator(".trip-board .tile .t-band").first()).toContainText("1 · Sacred Valley");
+  await expect(page.locator(css(".trip-board .tile .t-band")).first()).toContainText("1 · Sacred Valley");
 });
 
 test("a held tile lights a linked stop only when an open slot beside it can take the tile", async ({ page, fake, playAs }) => {
@@ -80,17 +80,17 @@ test("a held tile lights a linked stop only when an open slot beside it can take
   await playAs(me);
   await page.goto(`/${game.id}`);
 
-  const details = page.locator(".hand-details");
-  await expect(details.locator(".hd-sub")).toContainText("fits none of your open slots now");
-  await expect(details.locator(".hd-chips li.on")).toHaveCount(0);
-  await expect(page.locator(".trip-board .tile.borders")).toHaveCount(0);
+  const details = page.locator(css(".hand-details"));
+  await expect(details.locator(css(".hd-sub"))).toContainText("fits none of your open slots now");
+  await expect(details.locator(css(".hd-chips li.on"))).toHaveCount(0);
+  await expect(page.locator(css(".trip-board .tile.borders"))).toHaveCount(0);
 
   // the slot after Pacaymayu is open to it: now the link counts
   game.hands[me.userId] = hand({ tileInHand: CHA, nextActionTypes: [5, 6], openSlots: [4] });
   await page.reload();
-  await expect(details.locator(".hd-sub")).toContainText("fits 1 open slot, beside 1 of your stops");
-  await expect(details.locator(".hd-chips li.on")).toHaveText(["Pacaymayuday 2 Camp"]);
-  await expect(page.locator(".trip-board .tile.borders")).toHaveCount(1);
+  await expect(details.locator(css(".hd-sub"))).toContainText("fits 1 open slot, beside 1 of your stops");
+  await expect(details.locator(css(".hd-chips li.on"))).toHaveText(["Pacaymayuday 2 Camp"]);
+  await expect(page.locator(css(".trip-board .tile.borders"))).toHaveCount(1);
 });
 
 test("a previewed discard lights the slots the server says it could take", async ({ page, fake, playAs }) => {
@@ -100,8 +100,8 @@ test("a previewed discard lights the slots the server says it could take", async
   await page.goto(`/${game.id}`);
 
   await page.locator('[title="Take Chaquicocha from Discard 1"]').hover();
-  await expect(page.locator(".hand-details .hd-sub")).toContainText("fits 1 open slot, beside 1 of your stops");
-  await expect(page.locator(".trip-board .tile.borders")).toHaveCount(1);
+  await expect(page.locator(css(".hand-details .hd-sub"))).toContainText("fits 1 open slot, beside 1 of your stops");
+  await expect(page.locator(css(".trip-board .tile.borders"))).toHaveCount(1);
 });
 
 test("weather you drew stays in your hand until your next turn, and you're told to draw again", async ({ page, fake, playAs }) => {
@@ -110,7 +110,7 @@ test("weather you drew stays in your hand until your next turn, and you're told 
   await playAs(me);
   await page.goto(`/${game.id}`);
 
-  const card = page.locator(".weather-card").first();
+  const card = page.locator(css(".weather-card")).first();
   await expect(card).toContainText("Rain on the pass");
   await expect(card).toContainText("Locks day 2");
   await expect(page.getByText("You drew Rain on the pass: it locks day 2 for everyone until your next turn. Draw again.")).toBeVisible();
@@ -118,7 +118,7 @@ test("weather you drew stays in your hand until your next turn, and you're told 
   // once the second draw arrives the weather stays, pinned to the tile drawn after it
   game.hands[me.userId] = hand({ tileInHand: CHA, nextActionTypes: [5, 6], openSlots: [4] });
   await page.reload();
-  await expect(page.locator(".hand-with-weather .weather-card.small")).toContainText("Day 2 locked");
+  await expect(page.locator(css(".hand-with-weather .weather-card.small"))).toContainText("Day 2 locked");
 });
 
 test("the ⓘ on a trail tile opens its guidebook", async ({ page, fake, playAs }) => {
@@ -131,5 +131,5 @@ test("the ⓘ on a trail tile opens its guidebook", async ({ page, fake, playAs 
   await page.getByRole("button", { name: "Machu Picchu in the guidebook" }).first().press("Enter");
   const sheet = page.getByRole("article", { name: "Guidebook: Machu Picchu" });
   await expect(sheet).toBeVisible();
-  await expect(sheet.locator(".pd-blurb")).not.toBeEmpty();
+  await expect(sheet.locator(css(".pd-blurb"))).not.toBeEmpty();
 });

@@ -1,4 +1,4 @@
-/* City destination maps (CityMap.tsx): OpenStreetMap shapes on the atlas's night-blue palette. */
+/* City destination maps (CityMapView.csxm): OpenStreetMap shapes on the atlas's night-blue palette. */
 .city-map .city-svg { background: #0b1626; }
 .city-svg .cm-land { fill: #1d2e45; }
 .city-svg .cm-urban { fill: #26384f; }
@@ -24,7 +24,7 @@
 .city-svg[data-zoom="far"] .cm-road.primary, .city-svg[data-zoom="far"] .cm-river { display: none; }
 .city-svg[data-zoom="far"] .cm-road.trunk { stroke-width: 1.1px; }
 .city-svg[data-zoom="far"] .cm-road.motorway { stroke-width: 1.5px; }
-.city-svg.panning .cm-rail-ties { display: none; }
+.city-svg:global(.panning) .cm-rail-ties { display: none; }
 /* the city's limits: a faint dashed line over the map, under the pins */
 .city-svg .cm-limits { fill: none; stroke: rgba(214, 228, 250, .5); stroke-width: 1.2px; stroke-dasharray: 5 4; stroke-linejoin: round; pointer-events: none; }
 .city-svg[data-zoom="far"] .cm-limits { stroke-width: 1px; stroke-dasharray: 4 3; }
@@ -35,7 +35,7 @@
 /* The past's cities (tools/city-maps/plans): parchment, with the plan in sepia ink over today's land and water. A city
  * with no plan ("parchment") keeps today's roads and railways, faintly. */
 /* (beating the game map's night-blue ocean, .gg .atlas-map.game-map .atlas-svg) */
-.city-map.then .city-svg, .gg .atlas-map.game-map.then .atlas-svg { background: #c9b98f; --ink: #5b4426; --ink-2: #8a6a3d; }
+.city-map.then .city-svg { background: #c9b98f; --ink: #5b4426; --ink-2: #8a6a3d; }
 .city-map.then .city-svg .cm-land { fill: #e2d2a6; }
 .city-map.then .city-svg .cm-urban { fill: #d6c495; }
 .city-map.then .city-svg .cm-reserve { fill: rgba(122, 140, 86, .12); }
@@ -65,7 +65,8 @@
 .city-svg .pl-towers { stroke: var(--ink); stroke-width: 6px; stroke-dasharray: 2 26; stroke-linecap: butt; }
 .city-svg[data-zoom="far"] .pl-lane, .city-svg[data-zoom="far"] .pl-towers { display: none; }
 .city-svg .pl-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; text-anchor: middle; dominant-baseline: central; pointer-events: none;
-  font-size: calc(12px * var(--inv, 1)); fill: var(--ink); paint-order: stroke; stroke: rgba(236, 223, 184, .85); stroke-width: calc(3px * var(--inv, 1)); }
+  font-size: calc(12px * var(--inv, 1)); fill: var(--ink); paint-order: stroke; stroke: rgba(236, 223, 184, .85); stroke-width: calc(3px * var(--inv, 1));
+}
 .city-svg .pl-label.quarter { font-style: normal; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: calc(10.5px * var(--inv, 1)); fill: rgba(91, 68, 38, .75); }
 .city-svg .pl-label.street { font-size: calc(10.5px * var(--inv, 1)); fill: var(--ink-2); }
 .city-svg .pl-label.water { fill: #4f6f6a; stroke: rgba(169, 191, 184, .8); letter-spacing: .06em; }
@@ -74,8 +75,5 @@
 
 /* an empire's road map: borders as dotted sepia lines between seats, the seats' names always shown */
 .city-map.empire .city-svg .pl-street { stroke: rgba(91, 68, 38, .55); stroke-width: 1.3px; stroke-dasharray: 3 3; }
-.city-svg .pl-label.seat { font-size: calc(10.5px * var(--inv, 1)); fill: var(--ink); }
+.city-svg .pl-label.seat { font-weight: 600; font-size: calc(10.5px * var(--inv, 1)); fill: var(--ink); }
 .city-svg .pl-label.water { font-size: calc(11px * var(--inv, 1)); }
-.city-map.then .pins .pin.dot .pin-body { fill: #f3e7c9; stroke: #5b4426; filter: none; }
-.city-map.then .pins .pin.dot.route .pin-body { fill: #9b2d20; stroke: #f3e7c9; }
-.city-map.then .pins .pin.dot.hover .pin-body, .city-map.then .pins .pin.dot.held .pin-body, .city-map.then .pins .pin.dot.sel .pin-body { fill: #f5b13d; stroke: #5b4426; }

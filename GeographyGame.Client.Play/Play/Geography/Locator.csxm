@@ -8,7 +8,7 @@ Node DayGlyph(Destination destination, Tile tile, string className) {
   var place = DestinationRules.PlaceOf(destination, tile.Iso);
   var art = place switch {
     { Only: DaySlot.Am } => (
-      <g className="dg-sun">
+      <g className={GameStyles.DgSun}>
         <circle cx={40} cy={25} r={9} />
         {Enumerable.Range(0, 8).Select(i => {
           var (sin, cos) = Math.SinCos(i * Math.PI / 4);
@@ -16,17 +16,17 @@ Node DayGlyph(Destination destination, Tile tile, string className) {
         })}
       </g>
     ),
-    { Only: DaySlot.Pm } => <path className="dg-moon" d="M46 9a16 16 0 1 0 0 32a13 13 0 1 1 0-32z" />,
-    { FullDay: true } => <circle className="dg-full" cx={40} cy={25} r={15} />,
+    { Only: DaySlot.Pm } => <path className={GameStyles.DgMoon} d="M46 9a16 16 0 1 0 0 32a13 13 0 1 1 0-32z" />,
+    { FullDay: true } => <circle className={GameStyles.DgFull} cx={40} cy={25} r={15} />,
     _ => (
-      <g className="dg-half">
+      <g className={GameStyles.DgHalf}>
         <circle cx={40} cy={25} r={15} />
         <path d="M40 10a15 15 0 0 0 0 30z" />
       </g>
     ),
   };
   return (
-    <svg className={$"locator day-glyph {className}"} viewBox={Vehicles.VehicleViewbox} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+    <svg className={$"{GameStyles.Locator} day-glyph {className}"} viewBox={Vehicles.VehicleViewbox} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
       {art}
     </svg>
   );
@@ -35,7 +35,7 @@ Node DayGlyph(Destination destination, Tile tile, string className) {
 /// <summary>A destination place's own icon (an emoji from tools/decks/details), centred in the locator's frame.</summary>
 Node PlaceIcon(string icon, string className) {
   return (
-    <svg className={$"locator place-icon {className}"} viewBox={Vehicles.VehicleViewbox} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+    <svg className={$"{GameStyles.Locator} place-icon {className}"} viewBox={Vehicles.VehicleViewbox} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
       <text x="40" y="26" textAnchor="middle" dominantBaseline="central" fontSize="38">
         {icon}
       </text>
@@ -62,7 +62,7 @@ Node Locator(Tile tile, string className = "") {
   if (vehicle is { } drawn) {
     return (
       <svg
-        className={$"locator vehicle {className}"}
+        className={$"{GameStyles.Locator} vehicle {className}"}
         viewBox={Vehicles.VehicleViewbox}
         preserveAspectRatio="xMidYMid meet"
         aria-hidden="true"
@@ -86,22 +86,22 @@ Node LocatorMap(LocatorShape shape, string className) {
   var maskId = $"loc-mask-{Text.PlainId(UseId())}";
   var (water, view, pin) = (shape.Water, shape.View, shape.Pin);
   return (
-    <svg className={$"locator {className}"} viewBox={$"{view.X} {view.Y} {view.W} {view.H}"} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+    <svg className={$"{GameStyles.Locator} {className}"} viewBox={$"{view.X} {view.Y} {view.W} {view.H}"} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
       {water is { Over: false } ? (
         <mask id={maskId} maskUnits="userSpaceOnUse" x={view.X} y={view.Y} width={view.W} height={view.H}>
           <rect x={view.X} y={view.Y} width={view.W} height={view.H} fill="#fff" />
           <path d={shape.Path} fill="#000" />
         </mask>
       ) : null}
-      <path className="loc-land" d={shape.Path} strokeWidth={shape.Stroke} />
+      <path className={GameStyles.LocLand} d={shape.Path} strokeWidth={shape.Stroke} />
       {water is not null ? (
-        <path className="loc-water" d={water.Path} strokeWidth={shape.Stroke} mask={water.Over ? null : $"url(#{maskId})"} />
+        <path className={GameStyles.LocWater} d={water.Path} strokeWidth={shape.Stroke} mask={water.Over ? null : $"url(#{maskId})"} />
       ) : null}
-      {shape.Dots.Select((d, i) => <circle key={i} className="loc-dot" cx={d.X} cy={d.Y} r={d.R} />)}
+      {shape.Dots.Select((d, i) => <circle key={i} className={GameStyles.LocDot} cx={d.X} cy={d.Y} r={d.R} />)}
       {pin is not null ? (
         <g>
-          <circle className="loc-ring" cx={pin.X} cy={pin.Y} r={pin.R * 2.1} strokeWidth={pin.R * 0.45} />
-          <circle className="loc-pin" cx={pin.X} cy={pin.Y} r={pin.R} strokeWidth={pin.R * 0.35} />
+          <circle className={GameStyles.LocRing} cx={pin.X} cy={pin.Y} r={pin.R * 2.1} strokeWidth={pin.R * 0.45} />
+          <circle className={GameStyles.LocPin} cx={pin.X} cy={pin.Y} r={pin.R} strokeWidth={pin.R * 0.35} />
         </g>
       ) : null}
     </svg>

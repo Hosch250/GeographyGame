@@ -14,17 +14,6 @@ public static class TourModel {
     [TourDeckKind.Region] = "Region",
   };
 
-  /// <summary>The kind's name in the page's CSS.</summary>
-  public static string Slug(this TourDeckKind kind) => kind switch {
-    TourDeckKind.Continent => "continent",
-    TourDeckKind.Country => "country",
-    TourDeckKind.Trail => "trail",
-    TourDeckKind.Journey => "journey",
-    TourDeckKind.Empire => "empire",
-    TourDeckKind.Region => "region",
-    _ => "city",
-  };
-
   /// <summary>A newer server can send a kind this page doesn't know: it shows as a city.</summary>
   private static TourDeckKind KnownKind(TourDeckKind kind) => KindName.ContainsKey(kind) ? kind : TourDeckKind.City;
 

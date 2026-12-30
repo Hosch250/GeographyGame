@@ -7,13 +7,13 @@ Node StampBook(IReadOnlyList<AccountStamp> stamps, PlayerAchievements achievemen
   var collected = stamps.Count;
 
   return (
-    <section className="paper acct-stamps" aria-labelledby="stamps-title">
+    <section className={$"{AccountStyles.Paper} acct-stamps"} aria-labelledby="stamps-title">
       <h2 id="stamps-title">
         <span>Stamps</span>
         <span>{collected != 0 ? $"{collected} of {StampPages.StampDecks.Count}" : "Finish any game to earn one"}</span>
       </h2>
       <StampTabs pages={pages} at={at} onPage={p => setPage(p)} />
-      <div className="stamp-page">
+      <div className={AccountStyles.StampPage}>
         <StampPage page={pages[at]} stamps={stamps} achievements={achievements} />
         <StampPager at={at} count={pages.Count} onPage={p => setPage(p)} />
       </div>

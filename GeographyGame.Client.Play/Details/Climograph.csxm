@@ -23,22 +23,22 @@ Node Climograph(ClimateSeries main, ClimateSeries? alt, string mainName) {
     ));
 
   return (
-    <svg className="pd-climo" viewBox={$"0 0 {W} {H}"} role="img" aria-label={$"Monthly temperature and rain, {mainName}"}>
+    <svg className={DetailsStyles.PdClimo} viewBox={$"0 0 {W} {H}"} role="img" aria-label={$"Monthly temperature and rain, {mainName}"}>
       <text x={L} y={T0 - 6} style={TempInk} fontWeight={600}>
         Temperature, °C
       </text>
       {ticks.Select(t => (
         <g key={t}>
-          <line className={t == 0 && tLo < 0 ? "pd-z" : "pd-g"} x1={L} x2={W - R} y1={Ty(t)} y2={Ty(t)} />
+          <line className={t == 0 && tLo < 0 ? DetailsStyles.PdZ : DetailsStyles.PdG} x1={L} x2={W - R} y1={Ty(t)} y2={Ty(t)} />
           <text x={L - 4} y={Ty(t) + 3} textAnchor="end" style={TempInk}>
             {t}°
           </text>
         </g>
       ))}
-      {alt is not null ? <path className="pd-t2" d={Line(alt.TempC)} /> : null}
-      <path className="pd-t" d={Line(main.TempC)} />
+      {alt is not null ? <path className={DetailsStyles.PdT2} d={Line(alt.TempC)} /> : null}
+      <path className={DetailsStyles.PdT} d={Line(main.TempC)} />
       {main.TempC.Select((v, i) => (
-        <circle key={i} className="pd-td" cx={Bx(i)} cy={Ty(v)} r={2.6}>
+        <circle key={i} className={DetailsStyles.PdTd} cx={Bx(i)} cy={Ty(v)} r={2.6}>
           <title>{$"{FactFormat.Months[i]}: {FactFormat.FmtTemp(v)}{suffix}"}</title>
         </circle>
       ))}
@@ -50,15 +50,15 @@ Node Climograph(ClimateSeries main, ClimateSeries? alt, string mainName) {
         var v = (double)(pMax * k) / 2;
         return (
           <g key={k}>
-            <line className="pd-g" x1={L} x2={W - R} y1={Py(v)} y2={Py(v)} />
+            <line className={DetailsStyles.PdG} x1={L} x2={W - R} y1={Py(v)} y2={Py(v)} />
             <text x={L - 4} y={Py(v) + 3} textAnchor="end" style={RainInk}>
               {Num.Round(v)}
             </text>
           </g>
         );
       })}
-      {Bars(main.RainMm, "pd-bar", suffix)}
-      {alt is not null ? Bars(alt.RainMm, "pd-bar2", " (model)") : null}
+      {Bars(main.RainMm, DetailsStyles.PdBar, suffix)}
+      {alt is not null ? Bars(alt.RainMm, DetailsStyles.PdBar2, " (model)") : null}
 
       {FactFormat.Months.Select((m, i) => (
         <text key={m} x={Bx(i)} y={H - 4} textAnchor="middle">

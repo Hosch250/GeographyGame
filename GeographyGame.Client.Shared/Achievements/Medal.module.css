@@ -1,0 +1,44 @@
+/* an achievement's badge, on the account page and in the card at the end of a game */
+.medal {
+  --c: #4f7fd1;
+  position: relative;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  flex: none;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c) 16%, var(--pp, var(--paper))) 55%, transparent 56%);
+  border: 3px double var(--c);
+  color: var(--c);
+  transform: rotate(-6deg);
+}
+.medal::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  border: 1.5px dashed color-mix(in srgb, var(--c) 60%, transparent);
+}
+.medal.sq {
+  border-radius: 14px;
+}
+.medal.sq::after {
+  border-radius: 9px;
+}
+.medal.locked {
+  --c: #b3ab97;
+  filter: grayscale(1);
+  opacity: 0.55;
+  background: none;
+  border-style: dashed;
+}
+.medal.secret {
+  --c: #b3ab97;
+  background: none;
+  border-style: dashed;
+  color: #9c947f;
+  font-weight: 800;
+  font-family: Georgia, serif;
+}

@@ -11,6 +11,14 @@ type Fixtures = {
   cookieUser(): Promise<Me | null>;
 };
 
+/**
+ * A selector for elements by the class names in the stylesheets. The CSS modules give each name an ending of its own
+ * ("tile" is "tile_3f9a1c" in the page), so ".tile .gdot" looks for classes that start with "tile_" and "gdot_". A class
+ * with no styles has no ending and matches as it is.
+ */
+export const css = (selector: string) =>
+  selector.replace(/\.([a-z][\w-]*)(?=[^"\]]*(?:$|\[|"[^"]*"))/g, (_, name: string) => `:is([class^="${name}_"], [class*=" ${name}_"], .${name})`);
+
 export const test = base.extend<Fixtures>({
   // every test gets one, used or not, so no page ever reaches a real server
   fake: [

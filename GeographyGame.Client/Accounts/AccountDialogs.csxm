@@ -15,7 +15,7 @@ Node AccountDialogs(AccountDialogKind? open, string name, string? username, Acti
         text={
           <>
             This browser starts over as a new guest, and this guest's games and stamps can't be brought back.{" "}
-            <b className="acct-accent">Create an account first</b> to keep them.
+            <b className={AccountStyles.AcctAccent}>Create an account first</b> to keep them.
           </>
         }
         confirm="Forget me"

@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 import type { Destination, PlayerHand, Tile } from "./api/types";
 import { utc, type FakeApi, type FakeGame, type FakeUser } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 import { TOUR_TREE } from "./tourTree";
 
 const tile = (iso: string, name: string, borders: string[]): Tile => ({ name, iso, countInDeck: 1, bordersISOs: borders, icon: null });
@@ -52,7 +52,7 @@ function europeGame(fake: FakeApi, me: FakeUser, mine: Partial<PlayerHand>, extr
   );
 }
 
-const status = (page: Page) => page.locator(".status-pill [role=status]");
+const status = (page: Page) => page.locator(css(".status-pill [role=status]"));
 const byTitle = (page: Page, title: string) => page.locator(`[title="${title}"]`);
 
 test.describe("waiting room", () => {
@@ -68,9 +68,9 @@ test.describe("waiting room", () => {
     await page.goto(`/${game.id}`);
 
     await expect(page.getByText("1 of 4 seats taken.")).toBeVisible();
-    await expect(page.locator(".seat").first()).toContainText("Rowan (you)");
-    await expect(page.locator(".seat").first()).toContainText("Host");
-    await expect(page.locator(".seat.open")).toHaveCount(3);
+    await expect(page.locator(css(".seat")).first()).toContainText("Rowan (you)");
+    await expect(page.locator(css(".seat")).first()).toContainText("Host");
+    await expect(page.locator(css(".seat.open"))).toHaveCount(3);
     await expect(page.getByRole("button", { name: "Start game" })).toBeDisabled();
 
     // Ash joins from another browser; the page picks it up the next time it loads the game
@@ -95,7 +95,7 @@ test.describe("waiting room", () => {
     await page.getByRole("textbox", { name: "Your name" }).fill("Ro");
     await page.getByRole("button", { name: "Join game" }).click();
 
-    await expect(page.locator(".seat").nth(1)).toContainText("Ro (you)");
+    await expect(page.locator(css(".seat")).nth(1)).toContainText("Ro (you)");
     await expect(page.getByText("Waiting for the host to start…")).toBeVisible();
     expect(fake.callsTo("POST", `api/games/${game.id}/act/2`)[0].body).toEqual({ id: rowan.userId, name: "Ro", template: null });
   });
@@ -120,7 +120,7 @@ test.describe("waiting room", () => {
     await page.getByRole("textbox", { name: "Your name" }).fill("Rowan B");
     await rename.click();
 
-    await expect(page.locator(".seat").first()).toContainText("Rowan B (you)");
+    await expect(page.locator(css(".seat")).first()).toContainText("Rowan B (you)");
     expect(fake.callsTo("POST", `api/games/${game.id}/act/7`)[0].body).toEqual({ id: rowan.userId, newName: "Rowan B" });
     expect((await cookieUser())?.name).toBe("Rowan B");
   });
@@ -205,17 +205,17 @@ test.describe("waiting room", () => {
     await page.goto(`/${game.id}`);
 
     await expect(page.getByRole("heading", { name: "Peru: waiting for players" })).toBeVisible();
-    await expect(page.locator(".seat").first()).toContainText("Template A");
+    await expect(page.locator(css(".seat")).first()).toContainText("Template A");
     const join = page.getByRole("button", { name: "Pick a template to join" });
     await expect(join).toBeDisabled();
 
-    const templates = page.locator(".tpls");
+    const templates = page.locator(css(".tpls"));
     await templates.getByRole("radio", { name: /^Template B/ }).click();
     await expect(templates.getByRole("radio", { name: /^Template B/ })).toHaveAttribute("aria-checked", "true");
     await page.getByRole("button", { name: "Join game" }).click();
 
-    await expect(page.locator(".seat").nth(1)).toContainText("Rowan (you)");
-    await expect(page.locator(".seat").nth(1)).toContainText("Template B");
+    await expect(page.locator(css(".seat")).nth(1)).toContainText("Rowan (you)");
+    await expect(page.locator(css(".seat")).nth(1)).toContainText("Template B");
     expect(fake.callsTo("POST", `api/games/${game.id}/act/2`)[0].body).toEqual({ id: rowan.userId, name: "Rowan", template: 1 });
   });
 
@@ -226,9 +226,9 @@ test.describe("waiting room", () => {
     await page.goto(`/${game.id}`);
 
     await expect(page.getByText("you get template A if you don't pick")).toBeVisible();
-    await page.locator(".tpls").getByRole("radio", { name: /^Template C/ }).click();
+    await page.locator(css(".tpls")).getByRole("radio", { name: /^Template C/ }).click();
 
-    await expect(page.locator(".seat").first()).toContainText("Template C");
+    await expect(page.locator(css(".seat")).first()).toContainText("Template C");
     expect(fake.callsTo("POST", `api/games/${game.id}/act/9`)[0].body).toEqual({ id: rowan.userId, template: 2 });
   });
 });
@@ -331,7 +331,7 @@ test.describe("playing", () => {
 
     await byTitle(page, "Draw from the deck").click();
 
-    await expect(page.locator(".game-toast")).toHaveText("The deck is empty");
+    await expect(page.locator(css(".game-toast"))).toHaveText("The deck is empty");
     await expect(status(page)).toHaveText("Your turn. Draw a tile to fill an empty stop on your route.");
   });
 
@@ -370,9 +370,9 @@ test.describe("game over", () => {
 
     const card = page.getByRole("dialog", { name: "Route complete. You win!" });
     await expect(card).toContainText("2 new");
-    await expect(card.locator(".earned-item b")).toHaveText(["First stampNEW", "CrossroadsNEW"]);
-    await expect(card.locator(".earned-item small").nth(1)).toHaveText("Germany has 9 borders");
-    await expect(card.locator(".nearly")).toHaveText(/Globetrotter: 1 of 6/);
+    await expect(card.locator(css(".earned-item b"))).toHaveText(["First stampNEW", "CrossroadsNEW"]);
+    await expect(card.locator(css(".earned-item small")).nth(1)).toHaveText("Germany has 9 borders");
+    await expect(card.locator(css(".nearly"))).toHaveText(/Globetrotter: 1 of 6/);
     await expect(page.getByRole("dialog", { name: "Visa granted" })).toHaveCount(0);
 
     await card.getByRole("button", { name: "Close" }).click();
@@ -435,11 +435,11 @@ test.describe("visa granted", () => {
     const opened = TOUR_TREE.filter(([, , , parents, tileSet]) => tileSet !== null && parents.length === 1 && parents[0] === "eu");
     const card = page.getByRole("dialog", { name: "Visa granted" });
     await expect(card).toContainText("Europe is in your passport.");
-    await expect(card.locator(".vstamp b")).toHaveText(opened.map(([, name]) => name));
+    await expect(card.locator(css(".vstamp b"))).toHaveText(opened.map(([, name]) => name));
     await card.getByRole("button", { name: "See the tour" }).click();
 
     await expect(page).toHaveURL(`/?at=eu&fresh=${opened.map(([id]) => id).join(",")}`);
-    await expect(page.locator(".stage .node.fresh")).toHaveCount(opened.length);
+    await expect(page.locator(css(".stage .node.fresh"))).toHaveCount(opened.length);
   });
 
   test("a later win, or a Free play win, shows no card", async ({ page, fake, playAs }) => {

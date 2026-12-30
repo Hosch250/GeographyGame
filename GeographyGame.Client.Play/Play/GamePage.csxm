@@ -13,7 +13,7 @@ public Node GamePage(string gameId) {
       ) : (
         <GameLoading error={session.LoadError} />
       )}
-      <Toast message={session.ActionError} onDismiss={session.ClearActionError} tone={ToastTone.Error} ms={5000} className="game-toast" />
+      <Toast message={session.ActionError} onDismiss={session.ClearActionError} tone={ToastTone.Error} ms={5000} className={GameStyles.GameToast} />
     </main>
   );
 }
@@ -27,7 +27,7 @@ Node GameLoading(ApiError? error) {
   return (
     <>
       <GameMap />
-      <GlassPanel className="center-card">
+      <GlassPanel className={GameStyles.CenterCard}>
         <Brand />
         <div>
           <h2>{title}</h2>

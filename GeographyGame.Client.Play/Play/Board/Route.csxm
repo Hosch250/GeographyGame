@@ -112,20 +112,20 @@ Node RouteView(RouteVariant variant, int tileWidth = 0, int gap = 0, bool compac
 
   switch (variant) {
     case RouteVariant.Row:
-      return <div className="route-row">{items}</div>;
+      return <div className={GameStyles.RouteRow}>{items}</div>;
     case RouteVariant.Strip:
       return vertical ? (
-        <div className="vstrip">
-          <div className="strip" tabIndex={0} role="group" aria-label="Route">{items}</div>
+        <div className={GameStyles.Vstrip}>
+          <div className={GameStyles.Strip} tabIndex={0} role="group" aria-label="Route">{items}</div>
         </div>
       ) : (
-        <div className="strip" tabIndex={0} role="group" aria-label="Route">{items}</div>
+        <div className={GameStyles.Strip} tabIndex={0} role="group" aria-label="Route">{items}</div>
       );
     default:
       return (
         <>
           {trip is not null && !compact ? <TrailStages trip={trip} tiles={route} /> : null}
-          <div className={$"route-list {(compact ? "compact" : "")}"}>{items}</div>
+          <div className={$"{GameStyles.RouteList} {(compact ? GameStyles.Compact : "")}"}>{items}</div>
         </>
       );
   }

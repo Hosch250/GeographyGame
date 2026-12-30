@@ -2,7 +2,7 @@
 Node RouteColumn(bool open, Action onToggle, Node? header, Node? slimHeader) {
   if (!open) {
     return (
-      <div className="rcol slim glass" aria-label="Your route">
+      <div className={$"{GameStyles.Rcol} {GameStyles.Slim} {GameStyles.Glass}"} aria-label="Your route">
         <CollapseToggle open={false} direction={CollapseDirection.Left} onToggle={onToggle} label="route" />
         {slimHeader}
         <RouteView variant={RouteVariant.Strip} vertical />
@@ -11,9 +11,9 @@ Node RouteColumn(bool open, Action onToggle, Node? header, Node? slimHeader) {
   }
 
   return (
-    <div className="rcol glass" aria-label="Your route">
-      {header is not null ? <div className="rcol-players">{header}</div> : null}
-      <div className="rcol-head">
+    <div className={$"{GameStyles.Rcol} {GameStyles.Glass}"} aria-label="Your route">
+      {header is not null ? <div className={GameStyles.RcolPlayers}>{header}</div> : null}
+      <div className={GameStyles.RcolHead}>
         <h3>Your route</h3>
         <CollapseToggle open direction={CollapseDirection.Left} onToggle={onToggle} label="route" size={IconButtonSize.Small} />
       </div>

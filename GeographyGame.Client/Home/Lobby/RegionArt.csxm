@@ -3,6 +3,6 @@ public enum ArtTone { Dark, Light }
 
 /// <summary>The region's silhouette.</summary>
 Node RegionArt(Region region, ArtTone tone, string className = "") {
-  if (string.IsNullOrEmpty(region.Cover)) return <span className={$"region-art {className}"} aria-hidden="true" />;
-  return <img className={$"region-art region-art-{(tone == ArtTone.Dark ? "dark" : "light")} {className}"} src={region.Cover} alt="" aria-hidden="true" />;
+  if (string.IsNullOrEmpty(region.Cover)) return <span className={$"{LobbyStyles.RegionArt} {className}"} aria-hidden="true" />;
+  return <img className={$"{LobbyStyles.RegionArt} {(tone == ArtTone.Dark ? LobbyStyles.RegionArtDark : "")} {className}"} src={region.Cover} alt="" aria-hidden="true" />;
 }

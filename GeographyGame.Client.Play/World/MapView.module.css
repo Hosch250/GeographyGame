@@ -1,0 +1,100 @@
+/* Atlas map, ported from tools/atlas-map/template.html. */
+
+/* ---------- the map (shared by /atlas and the game backdrop) ---------- */
+.atlas-map { position: absolute; inset: 0; overflow: hidden; user-select: none; -webkit-user-select: none;
+  --ocean: #10233b; --ocean-2: #0b1a2d; --link: #6fa3dc; --accent: #f5b13d;
+  /* the sea's waves (Fills.cs), at rest and lit */
+  --wave-bg: rgba(95,160,230,.10); --wave-ink: rgba(140,190,240,.38); --wave-on-bg: rgba(95,160,230,.28); --wave-on-ink: rgba(190,225,255,.9);
+}
+.atlas-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none;
+  background: radial-gradient(1200px 700px at 45% 40%, var(--ocean) 0%, var(--ocean-2) 100%);
+}
+.atlas-svg:global(.dragging) { cursor: grabbing; }
+.atlas-svg .land path, .atlas-svg .dots circle, .atlas-svg .land circle { fill: var(--f); stroke: rgba(9,18,32,.85); stroke-width: .7px; vector-effect: non-scaling-stroke; stroke-linejoin: round; transition: opacity .15s; }
+.atlas-svg:global(.panning) .land path { fill: var(--b); }
+.atlas-svg .land .off, .atlas-svg .dots .off { fill: #20314a; stroke: rgba(9,18,32,.7); }
+.atlas-svg .land .none, .atlas-svg .dots .none { fill: #2a3a52; }
+/* Altitude: the height picture (altitude.ts) shows through the shapes of the places in play; a focus is shown by
+   its outlines alone, since lighting the picture inside a shape costs the browser too much */
+.alt-mode .atlas-svg .land path:not(.off):not(.none) { fill: transparent; }
+.atlas-svg .alt-img { pointer-events: none; }
+.atlas-svg:not([data-altz="hi"]) .alt-hi { display: none; }
+.atlas-svg .dots circle, .atlas-svg .land circle.dot { r: var(--dotr); stroke: rgba(255,255,255,.75); stroke-width: 1px; }
+.atlas-svg .dots circle.off { stroke: rgba(255,255,255,.15); }
+.has-focus .atlas-svg .land:not(.hi) path, .has-focus .atlas-svg .dots circle { opacity: .38; }
+.has-theme .atlas-svg .land:not(.hi) path, .has-theme .atlas-svg .dots circle { opacity: .3; }
+.atlas-svg .land.hi > * { stroke-width: 1.6px; }
+.atlas-svg .land.hi .nb { stroke: rgba(255,226,163,.45); stroke-width: 1px; opacity: .72; }
+.atlas-svg .land.hi .focus { stroke: #fff; stroke-width: 3px; filter: drop-shadow(0 0 1.5px rgba(0,0,0,.9)) drop-shadow(0 0 4px rgba(255,255,255,.45)); }
+.atlas-svg .land.hi .rt { stroke: var(--accent); stroke-width: 2.2px; }
+/* the tile in hand: a white wash over its own colours and a white edge, so it reads as lit rather than as another
+   region's colour; a step below the focus */
+.atlas-svg .land.hi .held { stroke: #fff; stroke-width: 2.6px; filter: drop-shadow(0 0 4px rgba(255, 255, 255, .6)); }
+.atlas-svg .land.hi .held-tint { fill: #fff; fill-opacity: .3; stroke: none; pointer-events: none; }
+.atlas-svg .land.hi .theme-hi { stroke: #fff; stroke-width: 1.6px; }
+.atlas-svg .graticule { stroke: rgb(var(--muted-rgb) / .08); stroke-width: 1px; vector-effect: non-scaling-stroke; fill: none; }
+.atlas-svg .labels text { font-size: 11px; font-weight: 700; fill: #fff; paint-order: stroke; stroke: rgba(9,18,32,.75); stroke-width: 3px; stroke-linejoin: round;
+  text-anchor: middle; pointer-events: none; transform: scale(var(--inv)); transform-box: fill-box; transform-origin: center; display: none;
+}
+.atlas-svg .labels text.show { display: block; }
+.atlas-svg .labels, .atlas-svg .ovl { pointer-events: none; }
+.atlas-svg .ovl .stop { pointer-events: all; cursor: pointer; }
+.atlas-svg .arc { fill: none; stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; pointer-events: none; }
+.atlas-svg .arc.land-arc { stroke: #ffd27a; stroke-width: 1.4px; opacity: .45; }
+.atlas-svg .arc.link-arc { stroke: var(--link); stroke-dasharray: 5 4; }
+.atlas-svg .arc.route { stroke: var(--accent); stroke-width: 4px; }
+/* transport: seas as texture under the land, routes as lines over it; names only on focus */
+.atlas-svg .water path { fill: var(--water); opacity: .6; transition: opacity .15s; cursor: pointer; pointer-events: all; }
+.atlas-svg .water.hi path { fill: var(--water-on); opacity: 1; stroke: rgba(143,196,245,.8); stroke-width: 1.2px; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
+.has-focus .atlas-svg .water:not(.hi) path { opacity: .25; }
+.atlas-svg .tlines g { opacity: .8; transition: opacity .15s; }
+.has-focus .atlas-svg .tlines:not(.hi) g { opacity: .22; }
+.atlas-svg .tlines.hi g { opacity: 1; pointer-events: none; }
+.atlas-svg .tl { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.atlas-svg .tl.river { stroke: #5fa8e8; stroke-width: 1.8px; }
+.atlas-svg .tl.road { stroke: #e0bd72; stroke-width: 1.5px; stroke-dasharray: 6 4; }
+.atlas-svg .tl.rail { stroke: #c3ccd8; stroke-width: 1.3px; }
+.atlas-svg .tl.ties { stroke: #c3ccd8; stroke-width: 5px; stroke-dasharray: 1.2 5; stroke-linecap: butt; }
+.atlas-svg .tlines.hi .tl.river { stroke: #9fd0ff; stroke-width: 4px; }
+.atlas-svg .tlines.hi .tl.road { stroke: #ffd98a; stroke-width: 3.2px; }
+.atlas-svg .tlines.hi .tl.rail { stroke: #fff; stroke-width: 2.6px; }
+.atlas-svg .tlines.hi .tl.ties { stroke: #fff; stroke-width: 8px; }
+.atlas-svg .tlhit { fill: none; stroke: transparent; stroke-width: 12px; vector-effect: non-scaling-stroke; pointer-events: stroke; cursor: pointer; }
+.atlas-svg .arc.air { stroke: #dbe8f7; stroke-width: 1.5px; stroke-dasharray: 2 5; }
+.atlas-svg .arc.ship { stroke: #7fd3ea; stroke-width: 2px; stroke-dasharray: 7 5; }
+.atlas-svg .hubdot { r: var(--dotr); fill: #dbe8f7; stroke: #0e1a2b; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.atlas-svg .hubdot.ship { fill: #7fd3ea; }
+.atlas-svg .tname > g { transform: scale(var(--inv)); }
+.atlas-svg .tname rect { fill: rgba(14,26,43,.88); stroke: rgba(143,196,245,.8); stroke-width: 1px; }
+.atlas-svg .tname text { font-size: 12px; font-weight: 700; fill: #e3eefb; text-anchor: middle; dominant-baseline: central; }
+.atlas-svg .stop circle { fill: var(--accent); stroke: #0e1a2b; stroke-width: 2px; }
+.atlas-svg .stop text { font-size: 11px; font-weight: 800; fill: #0e1a2b; text-anchor: middle; dominant-baseline: central; }
+.atlas-svg .stop > g { transform: scale(var(--inv)); }
+
+/* in a game the map sits behind the panels: no hover on touch, a quieter ocean */
+:global(.gg) .atlas-map.game-map .atlas-svg { background: radial-gradient(ellipse at 50% 45%, #14385a, var(--ocean) 70%); }
+.game-map-msg { position: absolute; inset: 0; display: grid; place-items: center; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: rgb(var(--muted-rgb) / .45); font-weight: 700;
+  background: radial-gradient(ellipse at 50% 45%, #14385a, #0f2c47 70%);
+}
+
+/* light theme: a sky-blue sea, stone land outside the deck, and darker inks for whatever crosses the water */
+:root[data-theme="light"] .atlas-map {
+  --ocean: #c6e4f6; --ocean-2: #a9d2ee; --link: #2d6db3;
+  --wave-bg: rgba(40,110,190,.08); --wave-ink: rgba(40,110,190,.32); --wave-on-bg: rgba(40,110,190,.2); --wave-on-ink: rgba(25,85,165,.75);
+}
+:root[data-theme="light"] :global(.gg) .atlas-map.game-map .atlas-svg { background: radial-gradient(ellipse at 50% 45%, #d8eefa, var(--ocean) 70%); }
+:root[data-theme="light"] .atlas-svg .land .off, :root[data-theme="light"] .atlas-svg .dots .off { fill: #dcd6c8; stroke: rgba(60,55,45,.35); }
+:root[data-theme="light"] .atlas-svg .land .none, :root[data-theme="light"] .atlas-svg .dots .none { fill: #d3cdbf; stroke: rgba(60,55,45,.4); }
+:root[data-theme="light"] .atlas-svg .dots circle.off { stroke: rgba(60,55,45,.3); }
+:root[data-theme="light"] .atlas-svg .water.hi path { stroke: rgba(25,85,165,.75); }
+:root[data-theme="light"] .atlas-svg .arc.land-arc { stroke: #b8780f; opacity: .7; }
+:root[data-theme="light"] .atlas-svg .arc.air { stroke: #3b5b86; }
+:root[data-theme="light"] .atlas-svg .arc.ship { stroke: #1c7aa6; }
+:root[data-theme="light"] .atlas-svg .hubdot.ship { fill: #1c7aa6; }
+:root[data-theme="light"] .atlas-svg .tl.river { stroke: #3f8fd8; }
+:root[data-theme="light"] .atlas-svg .tl.road { stroke: #b8892e; }
+:root[data-theme="light"] .atlas-svg .tl.rail, :root[data-theme="light"] .atlas-svg .tl.ties { stroke: #6f7a89; }
+:root[data-theme="light"] .atlas-svg .tlines.hi .tl.river { stroke: #2b78c2; }
+:root[data-theme="light"] .atlas-svg .tlines.hi .tl.road { stroke: #9a6a10; }
+:root[data-theme="light"] .atlas-svg .tlines.hi .tl.rail, :root[data-theme="light"] .atlas-svg .tlines.hi .tl.ties { stroke: #3d4757; }
+:global(.gg) .atlas-map.game-map.past .atlas-svg { background: #c9b98f; --ink: #5b4426; --ink-2: #8a6a3d; }

@@ -8,6 +8,11 @@
     <RootNamespace>GeographyGame.Client</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <!-- a stylesheet's classes are internal: these two use the shared components' -->
+    <InternalsVisibleTo Include="GeographyGame.Client" />
+    <InternalsVisibleTo Include="GeographyGame.Client.Play" />
+  </ItemGroup>
+  <ItemGroup>
     <PackageReference Include="Fibra.Sdk" Version="0.2.0" />
     <PackageReference Include="Fibra.Router" Version="0.2.0" />
   </ItemGroup>

@@ -1,11 +1,11 @@
 import type { Page } from "@playwright/test";
 import { utc } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 import { TOUR_TREE } from "./tourTree";
 
-const tour = (page: Page) => page.locator("section.tour");
+const tour = (page: Page) => page.locator(css("section.tour"));
 const panel = (page: Page) => page.getByRole("complementary", { name: "Deck details" });
-const stage = (page: Page) => tour(page).locator(".stage");
+const stage = (page: Page) => tour(page).locator(css(".stage"));
 const openGames = (page: Page) => page.getByRole("region", { name: /Open games/ });
 const minutesAgo = (m: number) => utc(new Date(Date.now() - m * 60_000));
 /** A deck's node on the level that's open. */
@@ -19,8 +19,8 @@ test.describe("Grand Tour", () => {
     await expect(page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Grand Tour/ })).toHaveAttribute("aria-pressed", "true");
     // continents need no visa, so they don't count among the visas
     const needVisa = TOUR_TREE.filter(([, , kind, , tileSet]) => kind !== 0 && tileSet !== null).length;
-    await expect(tour(page).locator(".meter")).toContainText(`Visas 0 of ${needVisa}`);
-    await expect(stage(page).locator(".node.open")).toHaveCount(6);
+    await expect(tour(page).locator(css(".meter"))).toContainText(`Visas 0 of ${needVisa}`);
+    await expect(stage(page).locator(css(".node.open"))).toHaveCount(6);
   });
 
   test("a continent opens its level, and a deck without a visa says what it needs", async ({ page }) => {
@@ -47,7 +47,7 @@ test.describe("Grand Tour", () => {
     await playAs(rowan);
     await page.goto("/");
 
-    await expect(tour(page).locator(".meter")).toContainText("Stamps 1");
+    await expect(tour(page).locator(css(".meter"))).toContainText("Stamps 1");
     await node(page, "Europe").click();
     await node(page, "Spain").click();
     await expect(panel(page)).toContainText("Visa granted");
@@ -64,7 +64,7 @@ test.describe("Grand Tour", () => {
 
     await page.getByRole("group", { name: "Game mode" }).getByRole("button", { name: /Free play/ }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Free play.");
-    await expect(tour(page).locator(".meter")).toHaveCount(0);
+    await expect(tour(page).locator(css(".meter"))).toHaveCount(0);
     await node(page, "South America").click();
     await node(page, "Peru").click();
     await expect(panel(page)).toContainText("Free play games don't earn passport stamps");
@@ -79,7 +79,7 @@ test.describe("Grand Tour", () => {
     await page.goto("/");
 
     await tour(page).getByRole("button", { name: "🗺️ Map" }).click();
-    await tour(page).locator(".focus").getByRole("button", { name: /South America/ }).click();
+    await tour(page).locator(css(".focus")).getByRole("button", { name: /South America/ }).click();
     await tour(page).getByRole("button", { name: /^Cusco: Win Peru/ }).click();
 
     await expect(panel(page).getByRole("heading", { name: "Cusco" })).toBeVisible();
@@ -89,7 +89,7 @@ test.describe("Grand Tour", () => {
     await page.goto("/?at=eu&fresh=spain,iceland");
 
     await expect(tour(page).getByRole("navigation", { name: "Where you are" }).locator("[aria-current]")).toHaveText("Europe");
-    await expect(stage(page).locator(".node.fresh")).toHaveCount(2);
+    await expect(stage(page).locator(css(".node.fresh"))).toHaveCount(2);
   });
 });
 
@@ -115,7 +115,7 @@ test.describe("starting and joining games", () => {
     await rows.first().getByRole("button", { name: /^Join Europe game/ }).click();
 
     await expect(page).toHaveURL(`/${game.id}`);
-    await expect(page.locator(".seat").nth(1)).toContainText("Rowan (you)");
+    await expect(page.locator(css(".seat")).nth(1)).toContainText("Rowan (you)");
     expect(fake.callsTo("POST", `api/games/${game.id}/act/2`)[0].body).toEqual({ id: rowan.userId, name: "Rowan", template: null });
   });
 
@@ -143,7 +143,7 @@ test.describe("starting and joining games", () => {
     fake.joinable = [];
     await openGames(page).getByRole("button", { name: /^Join Africa game/ }).click();
 
-    await expect(page.locator(".toast")).toHaveText("That game is no longer open. The list has been refreshed.");
+    await expect(page.locator(css(".toast"))).toHaveText("That game is no longer open. The list has been refreshed.");
     await expect(openGames(page).getByRole("listitem")).toHaveCount(0);
     await expect(page).toHaveURL("/");
   });
@@ -161,7 +161,7 @@ test.describe("starting and joining games", () => {
     await page.goto("/");
 
     await node(page, "Europe").click();
-    await stage(page).locator(".node.top").click();
+    await stage(page).locator(css(".node.top")).click();
     await panel(page).getByRole("button", { name: "Join an open game · 2" }).click();
 
     await expect(page).toHaveURL(`/${newer.id}`);
@@ -188,7 +188,7 @@ test.describe("starting and joining games", () => {
 
     await panel(page).getByRole("button", { name: "Play Europe" }).click();
 
-    await expect(page.locator(".toast")).toHaveText("Couldn't create a Europe game: Out of tiles");
+    await expect(page.locator(css(".toast"))).toHaveText("Couldn't create a Europe game: Out of tiles");
   });
 
   test("says so when open games can't be loaded", async ({ page, fake }) => {
@@ -231,7 +231,7 @@ test("a phone shows the tour as one list, with a deck's details in a sheet @phon
 
   // the handle fills the screen with the sheet, and Escape closes it
   await sheet.getByRole("button", { name: "Expand the details" }).click();
-  await expect(sheet).toHaveClass(/\bfull\b/);
+  await expect(sheet).toHaveClass(/\bfull_/);
   await page.keyboard.press("Escape");
   await expect(sheet).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
@@ -241,7 +241,7 @@ test("a phone shows the open games in a strip above the tree, and jumps down to 
   await page.goto("/");
 
   // with no deck picked every continent starts folded
-  await expect(tour(page).locator(".m-fold[aria-expanded=true]")).toHaveCount(0);
+  await expect(tour(page).locator(css(".m-fold[aria-expanded=true]"))).toHaveCount(0);
   const strip = page.getByRole("button", { name: /^(\d+ )?open games?$/i });
   await expect(strip).toBeVisible();
   await expect(page.getByRole("button", { name: "Quick join", exact: true })).toBeVisible();

@@ -3,7 +3,7 @@ Node EventDot(ActivityEvent @event) {
   var game = GameSessionHook.UseGame();
   if (@event.Player is null) {
     return (
-      <span className="av sm" style={new() { background = "#8fa3bd" }} aria-hidden="true">
+      <span className={$"{GameStyles.Av} {GameStyles.Sm}"} style={new() { background = "#8fa3bd" }} aria-hidden="true">
         ★
       </span>
     );
@@ -17,8 +17,8 @@ Node ActivityFeed(int? limit) {
   var events = log.Reverse().Take(limit ?? log.Count).ToList();
 
   return (
-    <ul className="feed">
-      {events.Count == 0 ? <li className="empty-feed">Nothing yet.</li> : null}
+    <ul className={GameStyles.Feed}>
+      {events.Count == 0 ? <li className={GameStyles.EmptyFeed}>Nothing yet.</li> : null}
       {events.Select(@event => (
         <li key={@event.Id}>
           <EventDot event={@event} />

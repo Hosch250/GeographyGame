@@ -25,7 +25,7 @@ Node AddFriends(string gameId) {
 
   if (!seen.SignedUp) {
     return (
-      <p className="fr-game-note">
+      <p className={AddFriendsStyles.FrGameNote}>
         <Link to="/account">Sign up</Link> to add {List(seen.Players.Select(p => p.Name).ToList())} as {seen.Players.Count == 1 ? "a friend" : "friends"}.
       </p>
     );
@@ -47,26 +47,26 @@ Node AddFriends(string gameId) {
   }
 
   return (
-    <div className="fr-game" role="group" aria-labelledby={$"fr-game-{gameId}"}>
-      <span id={$"fr-game-{gameId}"} className="fr-game-label">
+    <div className={AddFriendsStyles.FrGame} role="group" aria-labelledby={$"fr-game-{gameId}"}>
+      <span id={$"fr-game-{gameId}"} className={AddFriendsStyles.FrGameLabel}>
         Friends:
       </span>
       {seen.Players.Select(p => p.State == FriendState.Friends && !string.IsNullOrEmpty(p.FriendId) ? (
-          <Link key={p.Seat} className="btn" to={$"/friends/{p.FriendId}"}>
+          <Link key={p.Seat} className={$"{GameStyles.Btn} {AddFriendsStyles.Btn}"} to={$"/friends/{p.FriendId}"}>
             <span aria-hidden="true">✓ </span>
-            <span className="visually-hidden">Friends with </span>
+            <span className={ControlsStyles.VisuallyHidden}>Friends with </span>
             {p.Name}
           </Link>
         ) : p.State == FriendState.Sent ? (
-          <span key={p.Seat} className="fr-asked">
+          <span key={p.Seat} className={AddFriendsStyles.FrAsked}>
             Asked {p.Name}
           </span>
         ) : (
-          <button key={p.Seat} type="button" className="btn" disabled={busy} onClick={() => Ask(p)}>
+          <button key={p.Seat} type="button" className={$"{GameStyles.Btn} {AddFriendsStyles.Btn}"} disabled={busy} onClick={() => Ask(p)}>
             {p.State == FriendState.Received ? $"Accept {p.Name}" : $"Add {p.Name}"}
           </button>
         ))}
-      <span className="visually-hidden" role="status">
+      <span className={ControlsStyles.VisuallyHidden} role="status">
         {status}
       </span>
     </div>

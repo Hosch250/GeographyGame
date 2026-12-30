@@ -6,7 +6,7 @@ Node Stamp(Deck deck, AccountStamp? stamp, AchievementDef? tier) {
   var label = ShortName(deckLabel);
   return (
     <li
-      className={$"stamp{ShapeOf(deck)}{(stamp is not null ? "" : " off")}"}
+      className={$"{AccountStyles.Stamp} {ShapeOf(deck)} {(stamp is not null ? "" : AccountStyles.Off)}"}
       style={LabelStyle(label, LobbyDecks.DeckColor(deck))}
       title={
         stamp is not null
@@ -19,12 +19,12 @@ Node Stamp(Deck deck, AccountStamp? stamp, AchievementDef? tier) {
         <small>{stamp is not null ? $"×{stamp.Played}" : "—"}</small>
       </div>
       {tier is not null ? (
-        <span className="tier-mark" aria-label={tier.Name}>
+        <span className={AccountStyles.TierMark} aria-label={tier.Name}>
           {tier.Icon}
         </span>
       ) : null}
       {stamp is not null && stamp.Won > 0 ? (
-        <span className="star" aria-label="won">
+        <span className={AccountStyles.Star} aria-label="won">
           ★
         </span>
       ) : null}
@@ -41,8 +41,8 @@ public static class StampParts {
   /// <summary>The stamp's shape, as on the Grand Tour tree: round for a border chain, square for a trip, arched for a trail, ringed for a journey.</summary>
   public static string ShapeOf(Deck deck) {
     if (deck.Kind == DeckKind.Chain) return "";
-    if (deck.Destination!.Kind == DestinationKind.Trail) return " sq trail";
-    if (deck.Destination!.Kind == DestinationKind.Journey) return " sq journey";
-    return " sq";
+    if (deck.Destination!.Kind == DestinationKind.Trail) return $"{AccountStyles.Sq} {AccountStyles.Trail}";
+    if (deck.Destination!.Kind == DestinationKind.Journey) return $"{AccountStyles.Sq} {AccountStyles.Journey}";
+    return AccountStyles.Sq;
   }
 }

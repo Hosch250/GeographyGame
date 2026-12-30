@@ -2,13 +2,13 @@
 Node LevelNav(Tour tour, TourNode? top, Action<string> onGo) {
   IReadOnlyList<TourNode> crumbs = top is not null ? tour.PathTo(top.Id) : [];
   return (
-    <div className="lvl-top">
+    <div className={TourStyles.LvlTop}>
       {top is not null ? (
-        <button type="button" className="back" onClick={() => onGo(top.Parents.FirstOrDefault() ?? "world")}>
+        <button type="button" className={TourStyles.Back} onClick={() => onGo(top.Parents.FirstOrDefault() ?? "world")}>
           ‹ Back
         </button>
       ) : null}
-      <nav className="crumbs-nav" aria-label="Where you are">
+      <nav className={TourStyles.CrumbsNav} aria-label="Where you are">
         {top is not null ? (
           <button type="button" onClick={() => onGo("world")}>
             🌍 World
@@ -17,8 +17,8 @@ Node LevelNav(Tour tour, TourNode? top, Action<string> onGo) {
           <b>🌍 World</b>
         )}
         {crumbs.Select((c, i) => (
-          <span key={c.Id} className="crumb">
-            <span className="sep" aria-hidden="true">
+          <span key={c.Id} className={TourStyles.Crumb}>
+            <span className={TourStyles.Sep} aria-hidden="true">
               ›
             </span>
             {i == crumbs.Count - 1 ? (

@@ -25,7 +25,7 @@ Node SiteLayout(Children children) {
   LazyPages.UsePreload();
   return (
     <>
-      <a className="skip-link" href="#main" onClick={AppParts.SkipToMain}>Skip to content</a>
+      <a className={AppStyles.SkipLink} href="#main" onClick={AppParts.SkipToMain}>Skip to content</a>
       <SiteHeader/>
       {children}
     </>

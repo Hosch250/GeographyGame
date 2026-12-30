@@ -1,7 +1,7 @@
 /// <summary>Picks the month the temperature, rain and holiday modes show.</summary>
 Node MonthSlider(int month, Action<int> setMonth) {
   return (
-    <label className="mm-month">
+    <label className={GameStyles.MmMonth}>
       <input type="range" min={0} max={11} step={1} value={month} aria-label="Month" aria-valuetext={ClimateFills.Months[month]} onChange={e => setMonth(int.Parse(e.Target.Value))} />
       <span>{ClimateFills.Months[month]}</span>
     </label>

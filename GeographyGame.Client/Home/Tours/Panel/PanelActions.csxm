@@ -2,12 +2,12 @@
 Node PanelActions(string name, DeckStanding status, int openCount, bool disabled, bool creating, bool joining, Action onPlay, Action onQuickJoin) {
   var playable = status != DeckStanding.Locked;
   return (
-    <div className="p-actions">
-      <button type="button" className="btn primary" disabled={!playable || disabled} onClick={onPlay}>
+    <div className={TourStyles.PActions}>
+      <button type="button" className={$"{TourStyles.Btn} {TourStyles.Primary}"} disabled={!playable || disabled} onClick={onPlay}>
         {creating ? "Starting…" : status == DeckStanding.Stamped ? "Play again" : $"Play {name}"}
       </button>
       {playable && openCount > 0 ? (
-        <button type="button" className="btn" disabled={disabled} onClick={onQuickJoin}>
+        <button type="button" className={TourStyles.Btn} disabled={disabled} onClick={onQuickJoin}>
           {joining ? "Finding a seat…" : $"Join an open game · {openCount}"}
         </button>
       ) : null}

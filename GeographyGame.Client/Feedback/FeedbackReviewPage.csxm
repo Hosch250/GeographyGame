@@ -21,30 +21,30 @@ Node FeedbackReviewPage() {
   var items = data?.Items.Where(item => kind is null || item.Kind == kind).ToList() ?? [];
 
   return (
-    <main id="main" className="feedback-review">
-      <div className="fr-head">
+    <main id="main" className={FeedbackReviewStyles.FeedbackReview}>
+      <div className={FeedbackReviewStyles.FrHead}>
         <h1>Feedback</h1>
-        <div className="fr-tools">
-          <button type="button" className="btn-ghost" onClick={load} disabled={loading}>
+        <div className={FeedbackReviewStyles.FrTools}>
+          <button type="button" className={ControlsStyles.BtnGhost} onClick={load} disabled={loading}>
             {loading ? "Refreshing…" : "↻ Refresh"}
           </button>
-          <button type="button" className="btn-ghost" onClick={() => forgetKey(null)}>
+          <button type="button" className={ControlsStyles.BtnGhost} onClick={() => forgetKey(null)}>
             Forget key
           </button>
         </div>
       </div>
       <ReviewFilters status={status} onStatus={setStatus} kind={kind} onKind={setKind} counts={data} />
       {!string.IsNullOrEmpty(error) ? (
-        <p className="feedback-error" role="alert">
+        <p className={FeedbackReviewStyles.FeedbackError} role="alert">
           {error}
         </p>
       ) : null}
       {data is null ? (
-        <p className="fr-empty">Loading…</p>
+        <p className={FeedbackReviewStyles.FrEmpty}>Loading…</p>
       ) : items.Count == 0 ? (
-        <p className="fr-empty">{status == FeedbackStatus.Open ? "Nothing open. All caught up." : "No feedback here."}</p>
+        <p className={FeedbackReviewStyles.FrEmpty}>{status == FeedbackStatus.Open ? "Nothing open. All caught up." : "No feedback here."}</p>
       ) : (
-        <ul className="fr-list">
+        <ul className={FeedbackReviewStyles.FrList}>
           {items.Select(item => (
             <FeedbackEntry key={item.Id} item={item} busy={busy == item.Id} onAct={action => act(item, action)} />
           ))}

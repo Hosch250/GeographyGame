@@ -10,19 +10,19 @@ Node HomeHeading(GameMode mode, Era era = Era.Now) {
   var heading = (era == Era.Then ? ThenHeadings : NowHeadings).GetValueOrDefault(mode)!;
   return (
     <>
-      <div className="start-head">
+      <div className={LobbyStyles.StartHead}>
         <h1>{heading.Title}</h1>
-        <div className="start-links">
-          <Link to="/guide" className="atlas-link" title="How to play: the goal, a turn and the kinds of deck.">
+        <div className={LobbyStyles.StartLinks}>
+          <Link to="/guide" className={LobbyStyles.AtlasLink} title="How to play: the goal, a turn and the kinds of deck.">
             📖 How to play
           </Link>
-          <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
+          <Link to="/atlas" className={LobbyStyles.AtlasLink} title="Explore every deck on a map. No account or game needed.">
             🧭 Atlas
           </Link>
-          <FeedbackLink className="atlas-link" />
+          <FeedbackLink className={LobbyStyles.AtlasLink} />
         </div>
       </div>
-      <p className="lead">{heading.Lead}</p>
+      <p className={LobbyStyles.Lead}>{heading.Lead}</p>
       <NewPlayerNudge />
     </>
   );

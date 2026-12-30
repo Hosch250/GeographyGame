@@ -15,7 +15,7 @@ Node WeatherNote(bool? compact) {
   return compact == true ? (
     <span className="hint-weather">⛈ Day {weather.Day} locked · </span>
   ) : (
-    <div className="hd-warn hd-weather">
+    <div className={$"{GameStyles.HdWarn} hd-weather"}>
       ⛈ {weather.Tile.Name}: day {weather.Day} is locked for everyone until {until}.
     </div>
   );

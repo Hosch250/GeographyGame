@@ -2,10 +2,10 @@
 Node Field(string label, string? hint = null, bool alert = false, [Rest] Html.InputProps? input = null) {
   var id = UseId();
   return (
-    <div className="auth-field">
+    <div className={AccountDialogStyles.AuthField}>
       <label htmlFor={id}>{label}</label>
       <input id={id} aria-describedby={hint is null ? null : $"{id}-hint"} aria-invalid={alert ? true : null} {...input} />
-      {hint is null ? null : <small id={$"{id}-hint"} className={alert ? "auth-hint bad" : "auth-hint"}>{hint}</small>}
+      {hint is null ? null : <small id={$"{id}-hint"} className={alert ? $"{AccountDialogStyles.AuthHint} {AccountDialogStyles.Bad}" : AccountDialogStyles.AuthHint}>{hint}</small>}
     </div>
   );
 }
@@ -15,9 +15,9 @@ Node ModeSwitch(AuthMode mode, Action<AuthMode> onSwitch) {
   if (mode == AuthMode.Password) return null;
   var (ask, next, label) = mode == AuthMode.Login ? ("New here?", AuthMode.Register, "Create an account") : ("Already have one?", AuthMode.Login, "Log in");
   return (
-    <p className="auth-switch">
+    <p className={AccountDialogStyles.AuthSwitch}>
       {ask}{" "}
-      <button type="button" className="linkish" onClick={() => onSwitch(next)}>
+      <button type="button" className={AccountDialogStyles.Linkish} onClick={() => onSwitch(next)}>
         {label}
       </button>
     </p>
@@ -68,7 +68,7 @@ Node AuthDialog(bool open, AuthMode mode, Action<string> onDone, Action onClose)
   var passwordType = show ? "text" : "password";
 
   return (
-    <Dialog open={open} className="acct-dialog auth-dialog" aria-label={text.Title} onClose={onClose}>
+    <Dialog open={open} className={$"{AccountDialogStyles.AcctDialog} {AccountDialogStyles.AuthDialog}"} aria-label={text.Title} onClose={onClose}>
       <form onSubmit={Submit}>
         <h3>{text.Title}</h3>
         <p>{text.Lead}</p>
@@ -104,16 +104,16 @@ Node AuthDialog(bool open, AuthMode mode, Action<string> onDone, Action onClose)
           hint={shown == AuthMode.Login ? null : (newProblem ?? $"{CredentialRules.PasswordMin} characters or more. A few unrelated words work well.")}
           alert={newProblem is not null}
         />
-        <label className="auth-show">
+        <label className={AccountDialogStyles.AuthShow}>
           <input type="checkbox" checked={show} onChange={e => setShow(e.Target.Checked)} />
           Show password
         </label>
-        {error is not null ? <p className="acct-dialog-error" role="alert">{error}</p> : null}
-        <div className="acts">
-          <button type="button" className="abtn" onClick={onClose}>
+        {error is not null ? <p className={AccountDialogStyles.AcctDialogError} role="alert">{error}</p> : null}
+        <div className={AccountDialogStyles.Acts}>
+          <button type="button" className={AccountDialogStyles.Abtn} onClick={onClose}>
             Cancel
           </button>
-          <button type="submit" className="abtn gold" disabled={busy || !ready || me is null}>
+          <button type="submit" className={$"{AccountDialogStyles.Abtn} {AccountDialogStyles.Gold}"} disabled={busy || !ready || me is null}>
             {busy ? "…" : text.Submit}
           </button>
         </div>

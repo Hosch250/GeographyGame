@@ -13,7 +13,7 @@ public static class LevelMotionHook {
     var goTo = UseCallback((string next, HtmlElement? from) => {
       int DepthOf(string id) => id == "world" ? 0 : tour.PathTo(id).Count;
       var origin = "50% 0";
-      if (from is not null && wrap.Current?.QuerySelector(".lvl") is { } level) {
+      if (from is not null && wrap.Current?.QuerySelector($".{TourStyles.Lvl}") is { } level) {
         var a = level.GetBoundingClientRect();
         var b = from.GetBoundingClientRect();
         origin = $"{b.Left + b.Width / 2 - a.Left}px {b.Top + b.Height / 2 - a.Top}px";

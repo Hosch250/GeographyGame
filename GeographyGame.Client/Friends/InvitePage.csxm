@@ -40,55 +40,55 @@ Node InvitePage(string code) {
   }
 
   return (
-    <main id="main" className="acct fr-invite">
-      <section className="paper fr-card" aria-labelledby="invite-title">
+    <main id="main" className={$"{AccountStyles.Acct} {FriendsStyles.FrInvite}"}>
+      <section className={$"{AccountStyles.Paper} {FriendsStyles.FrCard}"} aria-labelledby="invite-title">
         {invite is null ? (
-          <h1 id="invite-title" className="fr-name">
+          <h1 id="invite-title" className={FriendsStyles.FrName}>
             {error is not null ? "This friend link doesn't work" : "Opening the friend link…"}
           </h1>
         ) : (
           <>
-            <div className="fr-head">
+            <div className={FriendsStyles.FrHead}>
               <FriendDot name={invite.Name} color={invite.Color} />
-              <h1 id="invite-title" className="fr-name">
+              <h1 id="invite-title" className={FriendsStyles.FrName}>
                 {Heading(invite)}
               </h1>
             </div>
             <p role="status">{Message(invite, signedUp)}</p>
-            <div className="fr-acts">
+            <div className={FriendsStyles.FrActs}>
               {invite.State == FriendState.None && signedUp ? (
-                <button type="button" className="abtn gold" disabled={busy} onClick={Ask}>
+                <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} disabled={busy} onClick={Ask}>
                   Ask {invite.Name} to be friends
                 </button>
               ) : null}
               {invite.State == FriendState.Received && signedUp ? (
-                <button type="button" className="abtn gold" disabled={busy} onClick={Ask}>
+                <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} disabled={busy} onClick={Ask}>
                   Accept {invite.Name}'s request
                 </button>
               ) : null}
               {invite.State == FriendState.Friends && !string.IsNullOrEmpty(invite.FriendId) ? (
-                <Link className="abtn gold" to={$"/friends/{invite.FriendId}"}>
+                <Link className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} to={$"/friends/{invite.FriendId}"}>
                   See {invite.Name}'s passport
                 </Link>
               ) : null}
               {!signedUp && invite.State != FriendState.Self ? (
                 <>
-                  <button type="button" className="abtn gold" onClick={() => setAuth(AuthMode.Register)}>
+                  <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} onClick={() => setAuth(AuthMode.Register)}>
                     Sign up
                   </button>
-                  <button type="button" className="abtn" onClick={() => setAuth(AuthMode.Login)}>
+                  <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} onClick={() => setAuth(AuthMode.Login)}>
                     Log in
                   </button>
                 </>
               ) : null}
-              <Link className="abtn" to="/">
+              <Link className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} to="/">
                 Go to the game
               </Link>
             </div>
           </>
         )}
         {error is not null ? (
-          <p className="fr-status error" role="alert">
+          <p className={$"{FriendsStyles.FrStatus} {FriendsStyles.Error}"} role="alert">
             {error}
           </p>
         ) : null}

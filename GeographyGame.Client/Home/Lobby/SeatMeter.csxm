@@ -1,8 +1,8 @@
 Node SeatMeter(int playerCount) {
   return (
-    <span className="seat-meter" role="img" aria-label={$"{playerCount} of {GameRules.MaxPlayers} players"}>
+    <span className={LobbyStyles.SeatMeter} role="img" aria-label={$"{playerCount} of {GameRules.MaxPlayers} players"}>
       {Enumerable.Range(0, GameRules.MaxPlayers).Select(i => (
-        <i key={i} className={i < playerCount ? "on" : null} />
+        <i key={i} className={i < playerCount ? LobbyStyles.On : null} />
       ))}
     </span>
   );

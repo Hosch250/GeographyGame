@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 import type { PlayerHand } from "./api/types";
 import type { FakeApi, FakeUser } from "./fakeApi";
-import { expect, test } from "./fixtures";
+import { css, expect, test } from "./fixtures";
 
 const friendsCard = (page: Page) => page.getByRole("region", { name: /^Friends/ });
 
@@ -97,7 +97,7 @@ test.describe("a friend's passport", () => {
     await page.goto(`/friends/${ash.userId}`);
 
     await expect(page.getByRole("heading", { level: 1, name: "Ash's passport" })).toBeVisible();
-    await expect(page.locator(".acct-stats .stat", { hasText: "Wins" }).locator("b").first()).toHaveText("2");
+    await expect(page.locator(css(".acct-stats .stat"), { hasText: "Wins" }).locator("b").first()).toHaveText("2");
     await expect(page.getByText("Ash hasn't finished a game yet.")).toBeVisible();
     await expect(page.getByRole("link", { name: "← Your friends" })).toHaveAttribute("href", "/account#friends");
   });

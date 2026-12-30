@@ -5,8 +5,8 @@
 Node TourBar(Tour? tour, GameMode mode, Action<GameMode> onMode, Era era, Action<Era>? onEra) {
   var c = tour?.Counts();
   return (
-    <div className="tour-bar">
-      <div className="modes" role="group" aria-label="Game mode">
+    <div className={TourStyles.TourBar}>
+      <div className={TourStyles.Modes} role="group" aria-label="Game mode">
         <button type="button" aria-pressed={mode == GameMode.GrandTour} onClick={() => onMode(GameMode.GrandTour)}>
           🛂 Grand Tour
         </button>
@@ -15,32 +15,32 @@ Node TourBar(Tour? tour, GameMode mode, Action<GameMode> onMode, Era era, Action
         </button>
       </div>
       {onEra is not null ? (
-        <div className="modes eras" role="group" aria-label="Era">
+        <div className={$"{TourStyles.Modes} {TourStyles.Eras}"} role="group" aria-label="Era">
           <button type="button" aria-pressed={era == Era.Now} onClick={() => onEra(Era.Now)}>
             Now
           </button>
-          <button type="button" className="then" aria-pressed={era == Era.Then} onClick={() => onEra(Era.Then)}>
+          <button type="button" className={TourStyles.Then} aria-pressed={era == Era.Then} onClick={() => onEra(Era.Then)}>
             ⏳ Then
           </button>
         </div>
       ) : null}
-      <div className="spacer" />
+      <div className={TourStyles.Spacer} />
       {mode == GameMode.GrandTour && c is not null && era == Era.Then ? (
-        <div className="meter">
+        <div className={TourStyles.Meter}>
           Then <b>{c.Stamped}</b> of {c.Built} built decks stamped
-          <div className="track" role="progressbar" aria-label="Decks stamped" aria-valuemin={0} aria-valuemax={c.Built} aria-valuenow={c.Stamped}>
-            <div className="fill" style={new() { width = $"{(c.Built != 0 ? 100.0 * c.Stamped / c.Built : 0)}%" }} />
+          <div className={TourStyles.Track} role="progressbar" aria-label="Decks stamped" aria-valuemin={0} aria-valuemax={c.Built} aria-valuenow={c.Stamped}>
+            <div className={TourStyles.Fill} style={new() { width = $"{(c.Built != 0 ? 100.0 * c.Stamped / c.Built : 0)}%" }} />
           </div>
         </div>
       ) : null}
       {mode == GameMode.GrandTour && c is not null && era == Era.Now ? (
-        <div className="meter">
+        <div className={TourStyles.Meter}>
           Visas{" "}
           <b>
             {c.Visas} of {c.Total}
           </b>
-          <div className="track" role="progressbar" aria-label="Visas" aria-valuemin={0} aria-valuemax={c.Total} aria-valuenow={c.Visas}>
-            <div className="fill" style={new() { width = $"{100.0 * c.Visas / c.Total}%" }} />
+          <div className={TourStyles.Track} role="progressbar" aria-label="Visas" aria-valuemin={0} aria-valuemax={c.Total} aria-valuenow={c.Visas}>
+            <div className={TourStyles.Fill} style={new() { width = $"{100.0 * c.Visas / c.Total}%" }} />
           </div>
           Stamps <b>{c.Stamped}</b>
         </div>

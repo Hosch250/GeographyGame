@@ -4,28 +4,28 @@ Node ActivityPanel(bool open, Action onToggle, Node? title) {
   var last = log.LastOrDefault();
 
   return (
-    <div className={$"fpanel {(open ? "open" : "")}"}>
-      <div className="fp-head" onClick={onToggle}>
+    <div className={$"{GameStyles.Fpanel} {(open ? GameStyles.Open : "")}"}>
+      <div className={GameStyles.FpHead} onClick={onToggle}>
         {title is not null ? (
-          <span className="fp-tabs" onClick={e => e.StopPropagation()}>
+          <span className={GameStyles.FpTabs} onClick={e => e.StopPropagation()}>
             {title}
           </span>
         ) : (
-          <span className="fp-title">Activity</span>
+          <span className={GameStyles.FpTitle}>Activity</span>
         )}
         {open ? (
-          <span className="fp-count">
+          <span className={GameStyles.FpCount}>
             {log.Count} event{log.Count == 1 ? "" : "s"}
           </span>
         ) : (
-          <span className="fp-last">
+          <span className={GameStyles.FpLast}>
             {last is not null ? (
               <>
                 <EventDot event={last} />
-                <span className="fp-txt">{last.Text}</span>
+                <span className={GameStyles.FpTxt}>{last.Text}</span>
               </>
             ) : (
-              <span className="fp-txt">No moves yet</span>
+              <span className={GameStyles.FpTxt}>No moves yet</span>
             )}
           </span>
         )}

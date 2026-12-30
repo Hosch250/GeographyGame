@@ -2,7 +2,7 @@
 Node StampTabs(IReadOnlyList<StampPageData> pages, int at, Action<int> onPage) {
   var current = pages[at].Region.TileSet;
   return (
-    <nav className="stamp-tabs" aria-label="Continents">
+    <nav className={AccountStyles.StampTabs} aria-label="Continents">
       {Regions.All.Select(region => {
         var first = pages.FindIndex(p => p.Region.TileSet == region.TileSet);
         if (first < 0) return null;
@@ -14,7 +14,7 @@ Node StampTabs(IReadOnlyList<StampPageData> pages, int at, Action<int> onPage) {
           <button
             key={region.TileSet}
             type="button"
-            className={$"stamp-tab{(on ? " on" : "")}"}
+            className={$"{AccountStyles.StampTab} {(on ? AccountStyles.On : "")}"}
             style={new() { ["--c"] = Contrast.TextSafe(region.Color) }}
             aria-current={on ? "page" : null}
             onClick={() => onPage(first)}

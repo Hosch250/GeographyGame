@@ -2,13 +2,13 @@
 [Memo]
 Node LandLayer(Atlas atlas, MapLook look) => (
   <>
-    <g className="land">
+    <g className={MapViewStyles.Land}>
       {atlas.Shapes.Select(shape => {
         var fill = Fills.FillFor(atlas, shape.Key, look);
         return <path key={shape.Key} data-c={shape.Key} d={shape.Value.D} className={fill.ClassName} style={Fills.FillStyle(fill, look.Uid)} />;
       })}
     </g>
-    <g className="dots">
+    <g className={MapViewStyles.Dots}>
       {atlas.Dots.Select(code => {
         var fill = Fills.FillFor(atlas, code, look);
         var (x, y) = atlas.DotPos(code);

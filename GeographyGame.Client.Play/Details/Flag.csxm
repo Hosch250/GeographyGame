@@ -5,12 +5,12 @@ Node Flag(CountryFacts? facts, string name) {
   if (flag is null) {
     return null;
   }
-  var img = <img className="pd-flag" src={flag.Image} alt={$"Flag of {name}"} loading="lazy" />;
+  var img = <img className={DetailsStyles.PdFlag} src={flag.Image} alt={$"Flag of {name}"} loading="lazy" />;
   return source is not null ? (
-    <a className="pd-flagwrap" href={source.Url} target="_blank" rel="noopener noreferrer" title={$"Flag: {source.Label}"}>
+    <a className={DetailsStyles.PdFlagwrap} href={source.Url} target="_blank" rel="noopener noreferrer" title={$"Flag: {source.Label}"}>
       {img}
     </a>
   ) : (
-    <span className="pd-flagwrap">{img}</span>
+    <span className={DetailsStyles.PdFlagwrap}>{img}</span>
   );
 }

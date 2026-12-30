@@ -26,13 +26,13 @@ Node HandHint(HintVariant variant, Action? onOpenLinks) {
   }
 
   return (
-    <div className="hand-details">
-      <div className="hd-kicker">In hand</div>
+    <div className={GameStyles.HandDetails}>
+      <div className={GameStyles.HdKicker}>In hand</div>
       <WeatherNote />
-      <p className="hd-next">{HintText.Instruction(turn, false)}</p>
+      <p className={GameStyles.HdNext}>{HintText.Instruction(turn, false)}</p>
       {turn.Finished ? <GameOverActions /> : null}
       {turn.CanDraw ? (
-        <p className="hd-tip">
+        <p className={GameStyles.HdTip}>
           {turn.Trip is not null
             ? "Hover a discard pile to see what it links to and which of your open slots it could take before you take it."
             : turn.Destination is not null

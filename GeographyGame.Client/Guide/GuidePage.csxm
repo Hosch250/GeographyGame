@@ -19,16 +19,16 @@ Node Section(string id, Children children) {
 /// <summary>A row of stops with the links between them: a tick where two stops join up, a cross where they don't.</summary>
 Node RouteDemo(IReadOnlyList<DemoStop> stops, string caption) {
   return (
-    <figure className="gd-demo">
+    <figure className={GuidePageStyles.GdDemo}>
       <ol aria-label={caption}>
         {stops.Select((s, i) => (
           <li key={s.Name}>
             {i > 0 ? (
-              <span className={s.Linked == true ? "gd-link ok" : "gd-link no"} aria-label={s.Linked == true ? "links" : "doesn't link"}>
+              <span className={s.Linked == true ? $"{GuidePageStyles.GdLink} {GuidePageStyles.Ok}" : $"{GuidePageStyles.GdLink} {GuidePageStyles.No}"} aria-label={s.Linked == true ? "links" : "doesn't link"}>
                 {s.Linked == true ? "✓" : "✗"}
               </span>
             ) : null}
-            <span className={s.Transport == true ? "gd-stop transport" : "gd-stop"}>{s.Name}</span>
+            <span className={s.Transport == true ? $"{GuidePageStyles.GdStop} {GuidePageStyles.Transport}" : GuidePageStyles.GdStop}>{s.Name}</span>
           </li>
         ))}
       </ol>
@@ -40,7 +40,7 @@ Node RouteDemo(IReadOnlyList<DemoStop> stops, string caption) {
 /// <summary>The contents list, with a way back to the games.</summary>
 Node Contents() {
   return (
-    <nav className="gd-toc" aria-label="On this page">
+    <nav className={GuidePageStyles.GdToc} aria-label="On this page">
       <h2>On this page</h2>
       <ol>
         {Sections.Select(section => (
@@ -49,7 +49,7 @@ Node Contents() {
           </li>
         ))}
       </ol>
-      <Link to="/" className="gd-play">
+      <Link to="/" className={GuidePageStyles.GdPlay}>
         Find a game →
       </Link>
     </nav>
@@ -90,7 +90,7 @@ Node StartSection() {
 Node TurnSection() {
   return (
     <Section id="turn">
-      <ol className="gd-steps">
+      <ol className={GuidePageStyles.GdSteps}>
         <li>
           <b>Draw one tile:</b> the top of the deck, or the top tile of one of the three discard piles.
         </li>
@@ -173,7 +173,7 @@ Node TipsSection() {
         <li>The Map menu colours the map by landscape, altitude, climate, rain or holidays. It's there to explore, not for points.</li>
         <li>A tile in the middle of your route needs two neighbours, so places with many borders are easier to fit.</li>
       </ul>
-      <Link to="/" className="gd-play">
+      <Link to="/" className={GuidePageStyles.GdPlay}>
         Find a game →
       </Link>
     </Section>
@@ -185,12 +185,12 @@ Node GuidePage() {
   UseEffect(() => GuideSeen.Mark(), Deps.Once);
 
   return (
-    <main id="main" className="guide">
+    <main id="main" className={GuidePageStyles.Guide}>
       <Contents />
 
-      <article className="gd-body">
+      <article className={GuidePageStyles.GdBody}>
         <h1>How to play</h1>
-        <p className="gd-lead">
+        <p className={GuidePageStyles.GdLead}>
           Geo.Games is a race to plan a trip. Everyone builds a route across the same map one tile at a time, and the first to finish a
           route that joins up wins. 2 to 4 players.
         </p>

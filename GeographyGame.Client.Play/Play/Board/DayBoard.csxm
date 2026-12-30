@@ -38,19 +38,19 @@ Node DayBoard(int tileWidth, int gap, Func<int, StopView> stop) {
   };
 
   return (
-    <div className="day-board" style={style}>
-      <div className="db-slot am" style={new() { gridRow = 2 }}>AM</div>
-      <div className="db-slot pm" style={new() { gridRow = 4 }}>PM</div>
+    <div className={GameStyles.DayBoard} style={style}>
+      <div className={$"{GameStyles.DbSlot} {GameStyles.Am}"} style={new() { gridRow = 2 }}>AM</div>
+      <div className={$"{GameStyles.DbSlot} {GameStyles.Pm}"} style={new() { gridRow = 4 }}>PM</div>
       {days.Select((day, d) => {
         var prev = d > 0 ? days[d - 1] : null;
         return (
           <Fragment key={day.Day}>
-            <div className={$"db-day {(day.Full ? "full" : "")}"} style={new() { gridColumn = Column(d), gridRow = 1 }}>
+            <div className={$"{GameStyles.DbDay} {(day.Full ? GameStyles.Full : "")}"} style={new() { gridColumn = Column(d), gridRow = 1 }}>
               Day {day.Day}
               {day.Full ? <span> · full</span> : null}
             </div>
             {prev is not null ? (
-              <div className="db-link" style={new() { gridColumn = Column(d) - 1, gridRow = "2 / span 3" }}>
+              <div className={GameStyles.DbLink} style={new() { gridColumn = Column(d) - 1, gridRow = "2 / span 3" }}>
                 <ElbowLink
                   a={route[prev.Last]}
                   b={route[day.First]}
@@ -62,18 +62,18 @@ Node DayBoard(int tileWidth, int gap, Func<int, StopView> stop) {
               </div>
             ) : null}
             {day.Full ? (
-              <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = "2 / span 3" }}>
+              <div className={GameStyles.DbCell} style={new() { gridColumn = Column(d), gridRow = "2 / span 3" }}>
                 {Tile(day.First, true)}
               </div>
             ) : (
               <>
-                <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = 2 }}>
+                <div className={GameStyles.DbCell} style={new() { gridColumn = Column(d), gridRow = 2 }}>
                   {Tile(day.First)}
                 </div>
-                <div className="db-mid" style={new() { gridColumn = Column(d), gridRow = 3 }}>
+                <div className={GameStyles.DbMid} style={new() { gridColumn = Column(d), gridRow = 3 }}>
                   <BorderLink a={route[day.First]} b={route[day.Last]} orientation={LinkOrientation.Midday} />
                 </div>
-                <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = 4 }}>
+                <div className={GameStyles.DbCell} style={new() { gridColumn = Column(d), gridRow = 4 }}>
                   {Tile(day.Last)}
                 </div>
               </>
@@ -86,6 +86,6 @@ Node DayBoard(int tileWidth, int gap, Func<int, StopView> stop) {
 }
 
 public static class DayBoardParts {
-  /// <summary>The row between a morning and an afternoon, as game.css sizes it.</summary>
+  /// <summary>The row between a morning and an afternoon, as Game.module.css sizes it.</summary>
   public const int Mid = 12;
 }

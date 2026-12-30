@@ -1,10 +1,10 @@
 /// <summary>The Altitude picture under the land: the world overview, and the detail tiles the camera shows once zoomed in.</summary>
 [Memo]
 Node AltLayer(double height) => (
-  <g className="alt-img">
+  <g className={MapViewStyles.AltImg}>
     <image href={Altitude.Overview} x={0} y={0} width={MapMath.W} height={height} preserveAspectRatio="none" />
     {AltitudePlaces.AltTiles.Select(tile => (
-      <image key={tile.File} className="alt-hi" href={Altitude.Folder + tile.File} x={tile.X} y={tile.Y} width={tile.Width} height={tile.Height} preserveAspectRatio="none" />
+      <image key={tile.File} className={MapViewStyles.AltHi} href={Altitude.Folder + tile.File} x={tile.X} y={tile.Y} width={tile.Width} height={tile.Height} preserveAspectRatio="none" />
     ))}
   </g>
 );

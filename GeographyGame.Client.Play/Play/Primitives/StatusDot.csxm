@@ -1,4 +1,4 @@
 /// <summary>Accent for your turn, green once someone has won, grey while waiting. Colour comes from the parent `.status` class.</summary>
 Node StatusDot(StatusState state) {
-  return <span className="dot" data-state={state.Slug()} aria-hidden="true" />;
+  return <span className={GameStyles.Dot} data-state={state.Slug()} aria-hidden="true" />;
 }

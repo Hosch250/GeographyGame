@@ -2,7 +2,7 @@
 Node BlurbText(CountryFacts facts) {
   if (facts.Blurb is not null) {
     return (
-      <p className="pd-blurb">
+      <p className={DetailsStyles.PdBlurb}>
         {facts.Blurb.Text}
         <SourceRef index={facts.Blurb.Source} sources={facts.Sources} />
       </p>
@@ -10,7 +10,7 @@ Node BlurbText(CountryFacts facts) {
   }
   if (facts.Transport == true && facts.About is not null) {
     return (
-      <p className="pd-blurb plain">
+      <p className={$"{DetailsStyles.PdBlurb} {DetailsStyles.Plain}"}>
         {facts.About.Summary}
         <SourceRef index={facts.About.Source} sources={facts.Sources} />
       </p>
@@ -54,9 +54,9 @@ Node PlaceBody(string code, CountryFacts facts, DeckFacts deckFacts, IReadOnlyLi
       ) : null}
       {!facts.Transport ? <CountryBody code={code} facts={facts} onSelectPlace={onSelectPlace} /> : null}
       {facts.Transport == true && facts.Article is not null ? (
-        <section className="pd-sec">
+        <section className={DetailsStyles.PdSec}>
           <h4>Read more</h4>
-          <a className="pd-chip" href={facts.Article.Url} target="_blank" rel="noopener noreferrer">
+          <a className={DetailsStyles.PdChip} href={facts.Article.Url} target="_blank" rel="noopener noreferrer">
             {facts.Article.Title} on Wikipedia ↗
           </a>
         </section>

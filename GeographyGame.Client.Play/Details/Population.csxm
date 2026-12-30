@@ -2,10 +2,10 @@ using static GeographyGame.Client.Details.PopulationParts;
 
 Node Fact(Figure figure, string label, Func<double, string> format, IReadOnlyList<FactSource> sources) {
   return (
-    <div className="pd-fact">
-      <div className="v">{format(figure.Value)}</div>
-      <div className="k">{label}</div>
-      <div className="v2">
+    <div className={DetailsStyles.PdFact}>
+      <div className={DetailsStyles.V}>{format(figure.Value)}</div>
+      <div className={DetailsStyles.K}>{label}</div>
+      <div className={DetailsStyles.V2}>
         {figure.Year is { } year ? $"{year}" : "year not given"}
         <SourceRef index={figure.Source} sources={sources} />
       </div>
@@ -28,12 +28,12 @@ Node PopulationSection(CountryFacts facts) {
   var cities = profile?.Cities is not null && (list.Count > 1 || (list.Count == 1 && list[0].Capital != true)) ? profile.Cities : null;
 
   return (
-    <section className="pd-sec">
+    <section className={DetailsStyles.PdSec}>
       <h4>Population</h4>
       {facts.Population is not null ? (
         <>
-          <div className="pd-big">{FactFormat.FmtNumber(facts.Population.Value)}</div>
-          <div className="pd-meta">
+          <div className={DetailsStyles.PdBig}>{FactFormat.FmtNumber(facts.Population.Value)}</div>
+          <div className={DetailsStyles.PdMeta}>
             {facts.Population.Year is not null ? $"{facts.Population.Year.Value} estimate" : "Year not given"}
             <SourceRef index={facts.Population.Source} sources={sources} />
             {rank is not null ? <> · {RankText(rank)}</> : null}
@@ -44,19 +44,19 @@ Node PopulationSection(CountryFacts facts) {
           Not listed by an allowed source.
         </Missing>
       )}
-      {living.Any(fact => fact is not null) ? <div className="pd-clim pd-people">{living}</div> : null}
+      {living.Any(fact => fact is not null) ? <div className={$"{DetailsStyles.PdClim} {DetailsStyles.PdPeople}"}>{living}</div> : null}
       {cities is not null ? (
         <>
-          <div className="pd-subh">
+          <div className={DetailsStyles.PdSubh}>
             {cities.Items.Count > 1 ? "Largest cities" : "Main town"} <YearTag year={cities.Year} />
             <SourceRef index={cities.Source} sources={sources} />
           </div>
-          <ol className="pd-cities">
+          <ol className={DetailsStyles.PdCities}>
             {cities.Items.Select(city => (
               <li key={city.Name}>
                 <span>
                   {city.Name}
-                  {city.Capital == true ? <span className="pd-tag">capital</span> : null}
+                  {city.Capital == true ? <span className={DetailsStyles.PdTag}>capital</span> : null}
                 </span>
                 <b>{FactFormat.FmtNumber(city.Population)}</b>
               </li>

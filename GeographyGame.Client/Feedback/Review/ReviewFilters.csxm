@@ -3,18 +3,18 @@ using static GeographyGame.Client.Feedback.Review.ReviewFiltersParts;
 /// <summary>Filters for the list: open, resolved or all, and one kind of feedback.</summary>
 Node ReviewFilters(FeedbackStatus status, Action<FeedbackStatus> onStatus, FeedbackKind? kind, Action<FeedbackKind?> onKind, FeedbackList? counts) {
   return (
-    <div className="fr-filters">
-      <div className="feedback-kinds" role="group" aria-label="Status">
+    <div className={FeedbackReviewStyles.FrFilters}>
+      <div className={FeedbackDialogStyles.FeedbackKinds} role="group" aria-label="Status">
         {Statuses.Select(s => (
-          <button key={s.id} type="button" className="feedback-kind" aria-pressed={status == s.id} onClick={() => onStatus(s.id)}>
+          <button key={s.id} type="button" className={$"{FeedbackDialogStyles.FeedbackKind} {FeedbackReviewStyles.FeedbackKind}"} aria-pressed={status == s.id} onClick={() => onStatus(s.id)}>
             {s.label}
-            {counts is not null && s.id != FeedbackStatus.All ? <span className="fr-count">{(s.id == FeedbackStatus.Open ? counts.Open : counts.Resolved)}</span> : null}
+            {counts is not null && s.id != FeedbackStatus.All ? <span className={FeedbackReviewStyles.FrCount}>{(s.id == FeedbackStatus.Open ? counts.Open : counts.Resolved)}</span> : null}
           </button>
         ))}
       </div>
-      <div className="feedback-kinds" role="group" aria-label="Kind">
+      <div className={FeedbackDialogStyles.FeedbackKinds} role="group" aria-label="Kind">
         {ReviewLabels.KindLabels.Keys.Select(k => (
-          <button key={k} type="button" className="feedback-kind" aria-pressed={kind == k} onClick={() => onKind(kind == k ? null : k)}>
+          <button key={k} type="button" className={$"{FeedbackDialogStyles.FeedbackKind} {FeedbackReviewStyles.FeedbackKind}"} aria-pressed={kind == k} onClick={() => onKind(kind == k ? null : k)}>
             {ReviewLabels.KindLabels[k]}
           </button>
         ))}

@@ -4,7 +4,7 @@ namespace GeographyGame.Client.Play.Hooks;
 public enum StatusState { Mine, Won, Waiting }
 
 public static class StatusStates {
-  /// <summary>The state's name in the page's CSS.</summary>
+  /// <summary>The state's name in the page's data-state attributes.</summary>
   public static string Slug(this StatusState state) => state switch {
     StatusState.Mine => "mine",
     StatusState.Won => "won",

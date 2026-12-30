@@ -9,44 +9,44 @@ Node ReplayTable(Replay replay, int at, int? view) {
   var frame = replay.Frames[at];
   var deck = frame.Deck;
   return (
-    <div className="rpl-table">
-      <div className="rpl-stack">
-        <div className="rpl-label">
+    <div className={ReplayStyles.RplTable}>
+      <div className={ReplayStyles.RplStack}>
+        <div className={ReplayStyles.RplLabel}>
           Deck<small>{deck.Count} left</small>
         </div>
-        <div className="rpl-fan deck">
+        <div className={$"{ReplayStyles.RplFan} {GameStyles.RplFan} {ReplayStyles.Deck}"}>
           {view is null ? (
             <>
               {deck.Take(DeckShown).Select((t, i) => (
                 <TileView key={i} tile={t} width={TileWidth} title={i == 0 ? $"Next: {t.Name}" : $"{i + 1}. {t.Name}"} />
               ))}
-              {deck.Count == 0 ? <span className="rpl-more">Empty: the next draw reshuffles</span> : null}
+              {deck.Count == 0 ? <span className={ReplayStyles.RplMore}>Empty: the next draw reshuffles</span> : null}
             </>
           ) : (
             <>
               {deck.Count > 0 ? <TileView variant={TileVariant.Back} width={TileWidth} states={[TileState.Stacked]} /> : null}
-              <span className="rpl-more">Face down, as it was in play</span>
+              <span className={ReplayStyles.RplMore}>Face down, as it was in play</span>
             </>
           )}
         </div>
       </div>
-      <div className="rpl-piles">
+      <div className={ReplayStyles.RplPiles}>
         {frame.Discards.Select((pile, k) => {
           var shown = pile.TakeLast(PileShown).ToList();
           return (
-            <div key={k} className="rpl-pile">
-              <div className="rpl-label">
+            <div key={k} className={ReplayStyles.RplPile}>
+              <div className={ReplayStyles.RplLabel}>
                 Discard {k + 1}
                 <small>
                   {pile.Count} {pile.Count == 1 ? "tile" : "tiles"}
                 </small>
               </div>
-              <div className="rpl-fan pile">
+              <div className={$"{ReplayStyles.RplFan} {GameStyles.RplFan} {GameStyles.Pile}"}>
                 {shown.Select((t, i) => (
                   // only the top tile's name shows; the ones under it say theirs on hover
                   <TileView key={i} tile={t} width={TileWidth} title={i == shown.Count - 1 ? null : t.Name} />
                 ))}
-                {pile.Count == 0 ? <span className="rpl-more">Empty</span> : null}
+                {pile.Count == 0 ? <span className={ReplayStyles.RplMore}>Empty</span> : null}
               </div>
             </div>
           );

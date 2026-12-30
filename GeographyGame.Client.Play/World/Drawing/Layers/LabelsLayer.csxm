@@ -1,7 +1,7 @@
 /// <summary>Place names, shown by the camera once a place is wide enough on screen for its name.</summary>
 [Memo]
 Node LabelsLayer(Atlas atlas, string? deckId) => (
-  <g className="labels">
+  <g className={MapViewStyles.Labels}>
     {atlas.Places.Values.Select(place => {
       var deck = place.Decks.FirstOrDefault(x => deckId is null || x.D.Id == deckId)?.D;
       if (deck is null || atlas.Shapes.GetValueOrDefault(place.Code) is not { } shape) return null;

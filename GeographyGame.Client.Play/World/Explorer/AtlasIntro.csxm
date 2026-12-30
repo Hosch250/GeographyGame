@@ -2,9 +2,9 @@
 Node AtlasIntro(Atlas atlas, AtlasDeck? deck, Action<Target?> onSelect) {
   var codes = deck is null ? ["SVK", "NER", "DMA", "JPN", "PER", "FJI"] : deck.Tiles.Where(tile => !AtlasData.IsLink(tile.C) && tile.K > 1).Take(6).Select(tile => tile.C);
   return (
-    <div className="empty">
+    <div className={AtlasStyles.Empty}>
       <h3>Explore before you play</h3>
-      <div className="a-meta" style={new() { margin = "-2px 0 8px" }}>
+      <div className={AtlasStyles.AMeta} style={new() { margin = "-2px 0 8px" }}>
         <DeckInfo atlas={atlas} deck={deck} />
       </div>
       <ul>
@@ -14,7 +14,7 @@ Node AtlasIntro(Atlas atlas, AtlasDeck? deck, Action<Target?> onSelect) {
         <li>The Transport tab lists every sea, river, road, railway, flight and cruise.</li>
       </ul>
       Try one:
-      <div className="tryrow">
+      <div className={AtlasStyles.Tryrow}>
         {codes.Select(code => atlas.Places.GetValueOrDefault(code)).OfType<AtlasPlace>().Select(place => (
           <PlaceChip key={place.Code} place={place} deck={deck} onSelect={onSelect} />
         ))}
@@ -26,8 +26,8 @@ Node AtlasIntro(Atlas atlas, AtlasDeck? deck, Action<Target?> onSelect) {
 Node PlaceChip(AtlasPlace place, AtlasDeck? deck, Action<Target?> onSelect) {
   var shown = place.Decks.FirstOrDefault(x => x.D == deck) ?? place.Decks.At(0);
   return (
-    <button type="button" className="a-chip" onClick={() => onSelect(new(place.Code))}>
-      <span className="dot" style={new() { background = shown?.D.Subregions.GetValueOrDefault(shown.Sub)?.Color ?? "#8fa3bd" }} />
+    <button type="button" className={AtlasStyles.AChip} onClick={() => onSelect(new(place.Code))}>
+      <span className={AtlasStyles.Dot} style={new() { background = shown?.D.Subregions.GetValueOrDefault(shown.Sub)?.Color ?? "#8fa3bd" }} />
       {place.Name}
     </button>
   );

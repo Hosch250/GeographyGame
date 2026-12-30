@@ -6,17 +6,21 @@ Node TurnStatus(bool? @short, bool? pill) {
   var game = GameSessionHook.UseGame();
   var id = game.Id;
   return (
-    <div className={$"status {state.Slug()} {(pill == true ? "glass status-pill" : "")}"}>
+    <div className={$"{GameStyles.Status} {TurnStatusParts.StateClass(state)} {(pill == true ? $"{GameStyles.Glass} {GameStyles.StatusPill}" : "")}"}>
       <StatusDot state={state} />
       {/* the live region is the text alone, so the replay link isn't read out with every change */}
       <span role="status" aria-live="polite">
         {text}
       </span>
       {state == StatusState.Won ? (
-        <Link className="replay-link" to={$"/{id}/replay"}>
+        <Link className={GameStyles.ReplayLink} to={$"/{id}/replay"}>
           ▶ {@short == true ? "Replay" : "Watch the replay"}
         </Link>
       ) : null}
     </div>
   );
+}
+
+internal static class TurnStatusParts {
+  public static string? StateClass(StatusState state) => state switch { StatusState.Mine => GameStyles.Mine, StatusState.Won => GameStyles.Won, _ => null };
 }

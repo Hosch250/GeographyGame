@@ -10,13 +10,13 @@ Node TilePill(Tile? tile, int index, bool? target, bool? borders, bool? misfit, 
   var (_, openPlace) = PlaceParamHook.UsePlaceParam();
   var longPress = LongPressHook.UseLongPress(tile is not null ? () => openPlace(tile.Iso) : null);
   var number = label ?? $"{index + 1}";
-  var className = new[] { "pill", tile is not null ? "" : "empty", info?.Transport == true ? "link" : "", target == true ? "target" : "", borders == true ? "borders" : "", misfit == true ? "misfit" : "", highlighted ? "hl" : "" }.Classes();
+  var className = new[] { GameStyles.Pill, tile is not null ? "" : GameStyles.Empty, info?.Transport == true ? GameStyles.Link : "", target == true ? GameStyles.Target : "", borders == true ? GameStyles.Borders : "", misfit == true ? GameStyles.Misfit : "", highlighted ? GameStyles.Hl : "" }.Classes();
   var style = new Style { ["--band"] = info?.Subregion.Color };
   var title = tile is not null && info is not null ? $"{number}. {info.Name}" : $"Stop {number} (empty)";
   var content = (
     <>
-      {tile is not null ? <Locator tile={tile} className="pill-map" /> : <b>—</b>}
-      {tile is not null && info is not null ? <em className="pill-name">{info.Name}</em> : null}
+      {tile is not null ? <Locator tile={tile} className={GameStyles.PillMap} /> : <b>—</b>}
+      {tile is not null && info is not null ? <em className={GameStyles.PillName}>{info.Name}</em> : null}
       {(tile is null || !string.IsNullOrEmpty(label)) ? <span>{number}</span> : null}
     </>
   );

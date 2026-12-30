@@ -53,18 +53,18 @@ Node AtlasExplorer(Atlas atlas) {
   );
 
   return (
-    <main className="atlas-page">
+    <main className={AtlasStyles.AtlasPage}>
       <div className={ExplorerParts.Classes(layout, sheet)} ref={layout.Root} style={ExplorerParts.Sizes(layout, sheet)}>
         {/* the panel covers part of the map: a clicked place is brought into the free part */}
         <MapView handle={map} atlas={atlas} deck={deck} mode={mode} hover={hover} selected={tab == AtlasTab.Route ? null : sel} route={tab == AtlasTab.Route ? route?.Path : null}
           themeHi={themeHi} month={months.Month} insets={layout.Insets} onHover={tip.OnHover} onLeave={tip.OnLeave} onSelect={target => nav.Select(target, Fly.Center)} />
         <AtlasTopBar atlas={atlas} deckId={deck?.Id} onDeck={nav.SetDeck} names={nav.Names} byName={nav.ByName} onFind={code => Pick(new(code))} layers={layers} />
-        <button type="button" className="glass pshow" onClick={OpenPanel}>
+        <button type="button" className={$"{AtlasStyles.Glass} {AtlasStyles.Pshow}"} onClick={OpenPanel}>
           ‹ Guidebook
         </button>
         <Legend atlas={atlas} deck={deck} mode={mode} hoverCode={hover is { IsPlace: true } ? hover.Code : null} onThemeHi={setThemeHi} months={months} />
         <ZoomControls map={map} />
-        <div className="glass tip" ref={tip.TipRef}>
+        <div className={$"{AtlasStyles.Glass} {AtlasStyles.Tip}"} ref={tip.TipRef}>
           <HoverTip atlas={atlas} target={hover} deckId={deck?.Id} mode={mode} month={months.Month} />
         </div>
         <AtlasPanel
@@ -103,11 +103,11 @@ internal static class ExplorerParts {
   }
 
   public static string Classes(AtlasLayoutInfo layout, AtlasSheetInfo sheet) => new[] {
-    "atlas",
-    layout.Mobile ? "mobile" : null,
-    sheet.Closed ? "pclosed" : null,
-    layout.Mobile && sheet.Full ? "pfull" : null,
-    sheet.Drag.Dragging ? "dragging" : null,
+    AtlasStyles.Atlas,
+    layout.Mobile ? AtlasStyles.Mobile : null,
+    sheet.Closed ? AtlasStyles.Pclosed : null,
+    layout.Mobile && sheet.Full ? AtlasStyles.Pfull : null,
+    sheet.Drag.Dragging ? AtlasStyles.Dragging : null,
   }.Classes();
 
   /// <summary>The panel's size, for the page's CSS.</summary>

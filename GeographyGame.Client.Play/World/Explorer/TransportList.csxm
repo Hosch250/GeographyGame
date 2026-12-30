@@ -5,19 +5,19 @@ Node TransportList(Atlas atlas, AtlasDeck? deck, Target? hover, Target? sel, Act
   IReadOnlyList<AtlasDeck> decks = deck is null ? atlas.Decks : [deck];
   return (
     <>
-      <div className="tl-head">
+      <div className={AtlasStyles.TlHead}>
         <DeckInfo atlas={atlas} deck={deck} />
         <br />
         Hover a link to see where it runs and what it joins.
       </div>
-      <div className="tl-rows" onMouseLeave={() => onHover(null)}>
+      <div className={AtlasStyles.TlRows} onMouseLeave={() => onHover(null)}>
         {decks.Select(shown => (
           <div key={shown.Id}>
-            {deck is null ? <div className="tgroup">{shown.Name}</div> : null}
+            {deck is null ? <div className={AtlasStyles.Tgroup}>{shown.Name}</div> : null}
             {TransportRows.Sorted(shown).Select(code => {
               var link = new Target(code, shown.Id);
-              var state = lit.Contains(link) ? "on" : focus is not null ? "dim" : null;
-              return <TransportRow key={code} deck={shown} link={link} className={new[] { "trow", state, sel == link ? "sel" : null }.Classes()} onHover={onHover} onSelect={onSelect} />;
+              var state = lit.Contains(link) ? AtlasStyles.On : focus is not null ? AtlasStyles.Dim : null;
+              return <TransportRow key={code} deck={shown} link={link} className={new[] { AtlasStyles.Trow, state, sel == link ? AtlasStyles.Sel : null }.Classes()} onHover={onHover} onSelect={onSelect} />;
             })}
           </div>
         ))}

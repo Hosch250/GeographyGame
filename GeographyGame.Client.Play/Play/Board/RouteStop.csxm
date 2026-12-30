@@ -6,18 +6,18 @@ Node RouteStop(Tile? tile, int index, bool target, bool? borders, Tile? hand, bo
   var (_, openPlace) = PlaceParamHook.UsePlaceParam();
   var longPress = LongPressHook.UseLongPress(tile is not null ? () => openPlace(tile.Iso) : null);
   var handName = hand is not null ? GameGeo.GamePlaceInfo(game, hand).Name : "";
-  var className = new[] { "stop", tile is not null ? "" : "empty", target ? "target" : "", borders == true ? "borders" : "", misfit == true ? "misfit" : "", highlighted ? "hl" : "", !string.IsNullOrEmpty(label) ? "labelled" : "" }.Classes();
+  var className = new[] { GameStyles.Stop, tile is not null ? "" : GameStyles.Empty, target ? GameStyles.Target : "", borders == true ? GameStyles.Borders : "", misfit == true ? GameStyles.Misfit : "", highlighted ? GameStyles.Hl : "", !string.IsNullOrEmpty(label) ? GameStyles.Labelled : "" }.Classes();
   var style = new Style { ["--band"] = info?.Subregion.Color };
 
   var content = (
     <>
-      <div className="stop-n">{label ?? $"{index + 1}"}</div>
-      <div className={$"stop-map {(info?.Transport == true ? "link" : "")}"}>{tile is not null ? <Locator tile={tile} /> : "—"}</div>
-      <div className="stop-meta">
+      <div className={GameStyles.StopN}>{label ?? $"{index + 1}"}</div>
+      <div className={$"{GameStyles.StopMap} {(info?.Transport == true ? GameStyles.Link : "")}"}>{tile is not null ? <Locator tile={tile} /> : "—"}</div>
+      <div className={GameStyles.StopMeta}>
         <b>{info is not null ? info.Name : "Empty stop"}</b>
         <span>{info is not null ? info.Subregion.Name : " "}</span>
       </div>
-      <div className="stop-swap">{target && hand is not null ? $"{(tile is not null ? "⇄" : "+")} {handName}" : borders == true ? "Borders" : ""}</div>
+      <div className={GameStyles.StopSwap}>{target && hand is not null ? $"{(tile is not null ? "⇄" : "+")} {handName}" : borders == true ? "Borders" : ""}</div>
     </>
   );
 

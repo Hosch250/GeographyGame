@@ -6,10 +6,10 @@ Node RecentGames(IReadOnlyList<AccountGame> games, string empty = "No games yet.
   var shown = games.Where(g => filter is null || (filter == DeckKind.Trip) == Destinations.DestinationFor(g.TileSet) is not null).ToList();
 
   return (
-    <section className="acct-card acct-games" aria-labelledby="games-title">
-      <div className="hist-head">
+    <section className={$"{AccountStyles.AcctCard} acct-games"} aria-labelledby="games-title">
+      <div className={AccountStyles.HistHead}>
         <h2 id="games-title">Recent games</h2>
-        <div className="gseg" role="group" aria-label="Game type">
+        <div className={AccountStyles.Gseg} role="group" aria-label="Game type">
           {Filters.Select(show => (
             <button key={show.label} type="button" aria-pressed={filter == show.kind} onClick={() => setFilter(show.kind)}>
               {show.label}
@@ -18,13 +18,13 @@ Node RecentGames(IReadOnlyList<AccountGame> games, string empty = "No games yet.
         </div>
       </div>
       {shown.Count != 0 ? (
-        <ul className="grows">
+        <ul className={AccountStyles.Grows}>
           {shown.Select(g => (
             <GameRow key={g.Id} game={g} />
           ))}
         </ul>
       ) : (
-        <p className="acct-empty">{games.Count != 0 ? "No games of this type yet." : empty}</p>
+        <p className={AccountStyles.AcctEmpty}>{games.Count != 0 ? "No games of this type yet." : empty}</p>
       )}
     </section>
   );

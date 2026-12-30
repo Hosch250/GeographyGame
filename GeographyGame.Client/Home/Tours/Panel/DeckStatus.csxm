@@ -5,7 +5,7 @@ Node DeckStatus(Tour tour, TourNode deck, DeckStanding status) {
 
   if (deck.Kind == TourDeckKind.Region) {
     return (
-      <div className="p-status open">
+      <div className={$"{TourStyles.PStatus} {TourStyles.Open}"}>
         <h3>🗺️ A region</h3>
         It groups the decks of the past set in its lands, and gives no visa. Every empire inside is open to start.
       </div>
@@ -15,7 +15,7 @@ Node DeckStatus(Tour tour, TourNode deck, DeckStanding status) {
   switch (status) {
     case DeckStanding.Free:
       return (
-        <div className="p-status free">
+        <div className={$"{TourStyles.PStatus} {TourStyles.Free}"}>
           <h3>🎲 Free play</h3>
           Open to everyone, and anyone can join. Free play games don't earn passport stamps, visas or achievements.
         </div>
@@ -23,7 +23,7 @@ Node DeckStatus(Tour tour, TourNode deck, DeckStanding status) {
     case DeckStanding.Stamped: {
       var next = deck.Won == 0 && kids.Count != 0 ? $" Win here to open {string.Join(", ", kids.Select(k => k.Name))}." : "";
       return (
-        <div className="p-status ok">
+        <div className={$"{TourStyles.PStatus} {TourStyles.Ok}"}>
           <h3>🛂 Stamped</h3>
           {deck.Played} game{deck.Played > 1 ? "s" : ""} played{deck.Won != 0 ? $", {deck.Won} won ★" : ", none won yet"}.{next}
         </div>
@@ -31,33 +31,33 @@ Node DeckStatus(Tour tour, TourNode deck, DeckStanding status) {
     }
     case DeckStanding.Open:
       return deck.Kind == TourDeckKind.Continent ? (
-        <div className="p-status open">
+        <div className={$"{TourStyles.PStatus} {TourStyles.Open}"}>
           <h3>🌍 Open to everyone</h3>
           Continents need no visa. Playing stamps your passport{nextVisas}.
         </div>
       ) : tour.IsStart(deck.Id) ? (
-        <div className="p-status open">
+        <div className={$"{TourStyles.PStatus} {TourStyles.Open}"}>
           <h3>⏳ Open to everyone</h3>
           No deck of the past sits above it, so it needs no visa. Playing stamps your passport{nextVisas}.
         </div>
       ) : (
-        <div className="p-status open">
+        <div className={$"{TourStyles.PStatus} {TourStyles.Open}"}>
           <h3>✈️ Visa granted</h3>
           You can play {deck.Name}. Playing stamps your passport{nextVisas}.
         </div>
       );
     default:
       return (
-        <div className="p-status">
+        <div className={TourStyles.PStatus}>
           <h3>🔒 Visa needed</h3>
-          <ul className="req">
+          <ul className={TourStyles.Req}>
             {tour.Requirement(deck.Id).Select(r => (
-              <li key={r.Text} className={r.Done ? "done" : ""}>
+              <li key={r.Text} className={r.Done ? TourStyles.Done : ""}>
                 {r.Text}
               </li>
             ))}
           </ul>
-          <p className="p-blurb">Until then you can't start or join a Grand Tour game on {deck.Name}.</p>
+          <p className={TourStyles.PBlurb}>Until then you can't start or join a Grand Tour game on {deck.Name}.</p>
         </div>
       );
   }

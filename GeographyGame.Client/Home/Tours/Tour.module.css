@@ -1,4 +1,4 @@
-/* Grand Tour home page. Scoped under .tour; the visa card is shared with the game. */
+/* Grand Tour home page. Scoped under .tour. */
 
 .tour {
   background: var(--bg);
@@ -140,8 +140,8 @@
 .tour .chip.locked { color: var(--muted); }
 .tour .chip.planned { opacity: 0.6; border: 1px dotted var(--muted); }
 .tour .p-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
-.tour .btn, .visa .btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 10px; padding: 9px 16px; font-weight: 700; font-size: 14px; }
-.tour .btn.primary, .visa .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.tour .btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 10px; padding: 9px 16px; font-weight: 700; font-size: 14px; }
+.tour .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--ink); }
 .tour .btn:disabled { opacity: 0.45; }
 
 /* ---------- map ---------- */
@@ -178,7 +178,7 @@
 /* a country's fold, at the left end of its row: a caret over the number of decks inside */
 .tour .m-twist { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 44px; min-height: 48px; margin-left: 8px; padding: 0; border: 0; border-radius: 10px; background: none; color: var(--text); }
 .tour .m-twist:active { background: rgb(var(--line-rgb) / 0.5); }
-.tour .m-twist .caret { width: 18px; height: 18px; }
+.tour .m-twist svg { width: 18px; height: 18px; }
 .tour .m-twist small { font-size: 11px; font-weight: 800; color: var(--muted); }
 .tour .m-twist.toplay small { color: var(--accent-ink); }
 .tour .m-twist-gap { flex: none; width: 44px; margin-left: 8px; }
@@ -188,7 +188,7 @@
 .tour .m-fold { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 8px 14px 8px 70px; background: rgb(var(--line-rgb) / 0.25); border: 0; border-top: 1px solid rgb(var(--line-rgb) / 0.6); color: var(--muted); font-size: 13px; font-weight: 700; text-align: left; }
 .tour .m-fold > span:first-child { flex: 1; }
 .tour .m-fold .m-toplay { color: var(--accent-ink); }
-.tour .m-fold .caret { width: 16px; height: 16px; color: var(--text); opacity: 0.75; }
+.tour .m-fold svg { width: 16px; height: 16px; color: var(--text); opacity: 0.75; }
 .tour .m-sheet-scrim { position: fixed; inset: 0; background: rgba(5, 10, 18, 0.5); z-index: 30; }
 .tour .m-sheet { position: fixed; left: 0; right: 0; bottom: 0; max-height: 82vh; overflow-y: auto; background: var(--surface); border-radius: 18px 18px 0 0; border-top: 1px solid var(--line); z-index: 31; }
 .tour .m-sheet { transition: height .2s ease-out; }
@@ -204,29 +204,9 @@
   .tour-bar .meter .track { flex: 1; width: auto; }
 }
 
-/* ---------- visa granted (also shown on the game screen) ---------- */
-.visa-scrim { position: fixed; inset: 0; background: rgba(5, 10, 18, 0.6); display: grid; place-items: center; z-index: 40; }
-.visa { width: min(440px, calc(100vw - 32px)); background: var(--paper); color: var(--ink); border-radius: 16px; padding: 22px 22px 18px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); text-align: center; position: relative; }
-.visa h3 { margin: 0 0 4px; font-size: 20px; letter-spacing: 0.02em; }
-.visa p { margin: 0 0 14px; color: #4b5568; font-size: 13.5px; }
-.visa-stamps { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
-.vstamp { --c: #4f7fd1; width: 88px; height: 88px; border-radius: 50%; border: 3px solid var(--c); color: var(--c); display: grid; place-items: center; text-align: center; padding: 6px; position: relative; animation: tour-thunk 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
-.vstamp.city { border-radius: 14px; }
-.vstamp::before { content: ""; position: absolute; inset: 4px; border-radius: inherit; border: 1px dashed var(--c); }
-.vstamp b { display: block; font-size: 11px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.1; }
-.vstamp small { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.1em; margin-top: 2px; }
-.vstamp span { font-size: 22px; }
-@keyframes tour-thunk { 0% { transform: scale(1.8) rotate(-12deg); opacity: 0; } 100% { transform: scale(1) rotate(var(--r, -6deg)); opacity: 1; } }
-
 @media (prefers-reduced-motion: reduce) {
-  .tour .lvl, .tour .stage .node, .tour .node.open .face, .tour .stage .node.fresh .face, .vstamp { animation: none; }
+  .tour .lvl, .tour .stage .node, .tour .node.open .face, .tour .stage .node.fresh .face { animation: none; }
 }
-
-/* ---------- the home page around the tour: open games sit under the tree ---------- */
-.lobby.lobby-tour { display: flex; flex-direction: column; align-items: stretch; gap: 26px; }
-.lobby.lobby-tour .lead { max-width: 820px; }
-.lobby.lobby-tour .open-games { position: static; max-height: none; width: 100%; max-width: 640px; }
-.lobby.lobby-tour .open-games-list { overflow: visible; }
 
 /* ---------- the past ---------- */
 /* Then is drawn like an old map: parchment and a serif where the past shows. */
