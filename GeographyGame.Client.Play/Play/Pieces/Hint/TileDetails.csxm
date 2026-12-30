@@ -12,7 +12,8 @@ Node TileDetails(Tile tile, string kicker, string? instruction, int? pile) {
   var trip = turn.Trip;
   var (_, openPlace) = PlaceParamHook.UsePlaceParam();
   var info = GameGeo.GamePlaceInfo(game, tile);
-  var stops = route.Index().Where(x => x.Item is not null).ToDictionary(x => x.Item!.Iso, x => x.Index);
+  // a route can hold two copies of a card: the later stop's number shows
+  var stops = route.Index().Where(x => x.Item is not null).GroupBy(x => x.Item!.Iso, x => x.Index).ToDictionary(copies => copies.Key, copies => copies.Last());
   var open = StopsHook.TripOpenSlots(turn, tile, pile ?? null);
   // the stops whose link helps: any linked stop, or on a trail or journey one beside a slot open to the tile
   var useful = route.Index().Where(x => x.Item is not null && StopsHook.LinkCounts(turn, tile, x.Index, open)).Select(x => x.Item!.Iso).ToHashSet();

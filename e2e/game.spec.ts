@@ -287,6 +287,19 @@ test.describe("playing", () => {
     expect(fake.callsTo("POST", `api/games/${game.id}/act/4`)[0].body).toEqual({ drawFrom: "Discard1" });
   });
 
+  test("shows a discard's hint when the route holds two copies of a card", async ({ page, fake, playAs }) => {
+    const rowan = fake.guest("Rowan");
+    const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE.slice(0, 9), SPAIN], nextActionTypes: [4] }, { discards: [[FRANCE], [], []] });
+    await playAs(rowan);
+    await page.goto(`/${game.id}`);
+
+    await byTitle(page, "Take France from Discard 1").hover();
+
+    const details = page.locator(css(".hand-details"));
+    await expect(details.locator(css(".hd-sub"))).toContainText("borders 3 of your stops");
+    await expect(details.locator("li").filter({ hasText: "Spain" })).toContainText("stop 10");
+  });
+
   test("discards onto the first empty pile to end the turn", async ({ page, fake, playAs }) => {
     const rowan = fake.guest("Rowan");
     const game = europeGame(fake, rowan, { tileSet: [...FULL_ROUTE], tileInHand: FRANCE, nextActionTypes: [5, 6] }, {
