@@ -1,0 +1,47 @@
+/// <summary>A small confirm dialog for the account page. `onConfirm` may throw: its message is shown and the dialog stays open.</summary>
+Node AccountDialog(bool open, string title, Node? text, string confirm, bool danger = false, Func<Task> onConfirm, Action onClose) {
+  var (busy, setBusy) = UseState(false);
+  var (error, setError) = UseState<string?>(null);
+
+  void Close() {
+    setError(null);
+    onClose();
+  }
+
+  async Task Submit(SubmitEvent ev) {
+    ev.PreventDefault();
+    if (busy) return;
+    setBusy(true);
+    setError(null);
+    try {
+      await onConfirm();
+      Close();
+    } catch (Exception e) {
+      setError(e.Message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <Dialog open={open} className="acct-dialog" aria-label={title} onClose={Close}>
+      <form onSubmit={Submit}>
+        <h3>{title}</h3>
+        <p>{text}</p>
+        {!string.IsNullOrEmpty(error) ? (
+          <p className="acct-dialog-error" role="alert">
+            {error}
+          </p>
+        ) : null}
+        <div className="acts">
+          <button type="button" className="abtn" onClick={Close}>
+            Cancel
+          </button>
+          <button type="submit" className={danger ? "abtn danger" : "abtn gold"} disabled={busy}>
+            {busy ? "…" : confirm}
+          </button>
+        </div>
+      </form>
+    </Dialog>
+  );
+}

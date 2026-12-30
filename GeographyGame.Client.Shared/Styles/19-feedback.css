@@ -1,0 +1,125 @@
+/* The feedback form: a modal dialog in the page's top layer. */
+.feedback-dialog {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--text);
+  border-radius: 16px;
+  width: 460px;
+  max-width: 92vw;
+  padding: 20px;
+  font-family: inherit;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.feedback-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+.feedback-dialog h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+.feedback-dialog p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.feedback-dialog p b {
+  color: var(--text);
+}
+.feedback-kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.feedback-kind {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  border-radius: 16px;
+  padding: 6px 11px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.feedback-kind:hover {
+  color: var(--text);
+}
+.feedback-kind[aria-checked="true"] {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+}
+.feedback-dialog textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 110px;
+  font: inherit;
+  font-size: 14.5px;
+  line-height: 1.45;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+}
+.feedback-dialog textarea:focus {
+  border-color: var(--accent);
+}
+.feedback-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+.feedback-dialog .feedback-error {
+  margin: 10px 0 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(214, 90, 90, 0.15);
+  border: 1px solid rgba(214, 90, 90, 0.5);
+  color: var(--bad-ink);
+}
+.feedback-dialog .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+.feedback-dialog .btn-ghost {
+  font-size: 14px;
+  padding: 8px 14px;
+}
+.feedback-sent {
+  text-align: center;
+}
+.feedback-sent > span {
+  font-size: 40px;
+}
+.feedback-sent .actions {
+  justify-content: center;
+}
+.feedback-kind:focus-visible,
+.feedback-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* The link in a details sheet's footer */
+.feedback-link {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.feedback-link:hover {
+  text-decoration: underline;
+}

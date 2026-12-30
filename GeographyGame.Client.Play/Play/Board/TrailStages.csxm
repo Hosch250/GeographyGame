@@ -1,0 +1,40 @@
+/// <summary>
+/// A trail's stages in the order the route must take them, and the rule that orders them. Only for trails with more
+/// than one stage: a journey's legs are fixed to their days and named in the day headings. On a trail that splits, the
+/// branches are named until the route's tiles commit it to one; then only that branch's stage names show.
+/// </summary>
+Node TrailStages(Route trip, IReadOnlyList<Tile?> tiles) {
+  if (!TripRules.IsTrail(trip) || trip.Sections.Count < 2) {
+    return null;
+  }
+  var branches = trip.Branches ?? [];
+  var branch = TripRules.TrailBranch(trip, tiles);
+  var chosen = branch is not null ? branches[branch.Value] : null;
+  return (
+    <div className="trail-stages" aria-label="Stages in order">
+      <h4>Stages, in order</h4>
+      <ol>
+        {trip.Sections.Select((_, i) => (
+          <li key={i}>
+            <b style={new() { ["--stage"] = TripRules.StageColor(i + 1) }}>{i + 1}</b> {TripRules.StageName(trip, i + 1, branch)}
+          </li>
+        ))}
+      </ol>
+      <p>
+        Stages go in order: no place can come before one from an earlier stage, and a place can link only to its own stage and
+        the next. Places marked “any stage” fit in any of them.
+      </p>
+      {branches.Count > 1 ? (chosen is not null ? (
+          <p>
+            Your route is on the {chosen.Name} branch ({chosen.About}). The other branch&apos;s places don&apos;t link to it,
+            so they won&apos;t fit in your route.
+          </p>
+        ) : (
+          <p>
+            The trail splits: {string.Join(" or ", branches.Select(b => $"{b.Name} ({b.About})"))}. Once your route has a place on
+            one branch, it stays on that branch: the other&apos;s places won&apos;t link to it.
+          </p>
+        )) : null}
+    </div>
+  );
+}

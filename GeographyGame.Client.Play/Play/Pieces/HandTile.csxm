@@ -1,0 +1,49 @@
+/// <summary>
+/// The tile in your hand, floating; flips in whenever a new tile arrives. With an empty hand it shows the
+/// "No tile in hand" placeholder, even while you preview a discard: the previewed pile is outlined instead, so
+/// the preview never looks like a tile you hold.
+/// Weather you drew stays in your hand area until your next turn, when it clears: on its own while you draw again,
+/// then pinned to the corner of the tile you drew after it.
+/// </summary>
+Node HandTile(int width) {
+  var turn = TurnHook.UseTurn();
+  var hand = turn.Hand;
+  var weather = turn.Weather;
+  var meIndex = turn.MeIndex;
+  var finished = turn.Finished;
+  var held = weather is not null && weather.Player == meIndex && !finished ? weather : null;
+
+  if (hand is not null) {
+    return (
+      <div className={held is not null ? "hand-with-weather" : null}>
+        <div className="hand-flip" key={hand.Iso}>
+          <TileView tile={hand} width={width} states={[TileState.InHand]} />
+        </div>
+        {held is not null ? <WeatherCard weather={held} width={Math.Max(30, Num.Round(width * 0.42))} small /> : null}
+      </div>
+    );
+  }
+
+  if (held is not null) {
+    return (
+      <div className="hand-flip" key={held.Tile.Iso}>
+        <WeatherCard weather={held} width={width} />
+      </div>
+    );
+  }
+
+  return (
+    <TileView
+      variant={TileVariant.Empty}
+      width={width}
+      label={
+        <>
+          No tile
+          <br />
+          in hand
+        </>
+      }
+      title="No tile in hand"
+    />
+  );
+}

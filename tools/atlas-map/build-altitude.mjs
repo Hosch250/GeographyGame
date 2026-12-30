@@ -1,4 +1,4 @@
-// Builds the atlas's Altitude map: GeographyGame/client/public/atlas/altitude/, the land coloured by height and
+// Builds the atlas's Altitude map: GeographyGame.Client/wwwroot/atlas/altitude/, the land coloured by height and
 // shaded by its slopes, in the atlas's own Miller projection and transparent over the sea (a small overview and
 // detail tiles), and
 // GeographyGame/client/src/atlas/altitudePlaces.ts, each place's typical height (for the key, and places drawn as dots).

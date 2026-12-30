@@ -1,0 +1,54 @@
+using static GeographyGame.Client.Home.Lobby.HomeHeadingParts;
+
+public sealed record Heading {
+  public required string Title { get; init; }
+  public required string Lead { get; init; }
+}
+
+/// <summary>The home page's title and lead for the mode, with links to the guide, the atlas and to send feedback.</summary>
+Node HomeHeading(GameMode mode, Era era = Era.Now) {
+  var heading = (era == Era.Then ? ThenHeadings : NowHeadings).GetValueOrDefault(mode)!;
+  return (
+    <>
+      <div className="start-head">
+        <h1>{heading.Title}</h1>
+        <div className="start-links">
+          <Link to="/guide" className="atlas-link" title="How to play: the goal, a turn and the kinds of deck.">
+            📖 How to play
+          </Link>
+          <Link to="/atlas" className="atlas-link" title="Explore every deck on a map. No account or game needed.">
+            🧭 Atlas
+          </Link>
+          <FeedbackLink className="atlas-link" />
+        </div>
+      </div>
+      <p className="lead">{heading.Lead}</p>
+      <NewPlayerNudge />
+    </>
+  );
+}
+
+public static class HomeHeadingParts {
+  public static readonly IReadOnlyDictionary<GameMode, Heading> NowHeadings = new Dictionary<GameMode, Heading> {
+    [GameMode.GrandTour] = new Heading {
+      Title = "The Grand Tour.",
+      Lead = "Win a game on a deck to earn visas for the decks inside it: Europe opens Spain, Iceland, Berlin and Rome. Every game you finish stamps your passport. 2 to 4 players.",
+    },
+    [GameMode.FreePlay] = new Heading {
+      Title = "Free play.",
+      Lead = "Every deck is open and anyone can join. Free play games don't earn passport stamps, visas or achievements. 2 to 4 players.",
+    },
+  };
+
+  /// <summary>The past: its own tree, which takes no visas from today's decks.</summary>
+  public static readonly IReadOnlyDictionary<GameMode, Heading> ThenHeadings = new Dictionary<GameMode, Heading> {
+    [GameMode.GrandTour] = new Heading {
+      Title = "The Grand Tour, in the past.",
+      Lead = "Decks set in one year of the past: empires as they were, old cities, trails and journeys. Today's visas don't count here. Every empire, and every deck with no empire above it, is open to start; a win on an empire opens the decks inside it.",
+    },
+    [GameMode.FreePlay] = new Heading {
+      Title = "Free play, in the past.",
+      Lead = "Every deck of the past is open and anyone can join. Free play games don't earn passport stamps, visas or achievements. 2 to 4 players.",
+    },
+  };
+}

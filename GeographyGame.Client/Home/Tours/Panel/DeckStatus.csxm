@@ -1,0 +1,64 @@
+/// <summary>The deck's standing: free play, stamped, open, or the visa it still needs and why.</summary>
+Node DeckStatus(Tour tour, TourNode deck, DeckStanding status) {
+  var kids = tour.ChildrenOf(deck.Id);
+  var nextVisas = kids.Count != 0 ? "; winning earns the next visas" : "";
+
+  if (deck.Kind == TourDeckKind.Region) {
+    return (
+      <div className="p-status open">
+        <h3>🗺️ A region</h3>
+        It groups the decks of the past set in its lands, and gives no visa. Every empire inside is open to start.
+      </div>
+    );
+  }
+
+  switch (status) {
+    case DeckStanding.Free:
+      return (
+        <div className="p-status free">
+          <h3>🎲 Free play</h3>
+          Open to everyone, and anyone can join. Free play games don't earn passport stamps, visas or achievements.
+        </div>
+      );
+    case DeckStanding.Stamped: {
+      var next = deck.Won == 0 && kids.Count != 0 ? $" Win here to open {string.Join(", ", kids.Select(k => k.Name))}." : "";
+      return (
+        <div className="p-status ok">
+          <h3>🛂 Stamped</h3>
+          {deck.Played} game{deck.Played > 1 ? "s" : ""} played{deck.Won != 0 ? $", {deck.Won} won ★" : ", none won yet"}.{next}
+        </div>
+      );
+    }
+    case DeckStanding.Open:
+      return deck.Kind == TourDeckKind.Continent ? (
+        <div className="p-status open">
+          <h3>🌍 Open to everyone</h3>
+          Continents need no visa. Playing stamps your passport{nextVisas}.
+        </div>
+      ) : tour.IsStart(deck.Id) ? (
+        <div className="p-status open">
+          <h3>⏳ Open to everyone</h3>
+          No deck of the past sits above it, so it needs no visa. Playing stamps your passport{nextVisas}.
+        </div>
+      ) : (
+        <div className="p-status open">
+          <h3>✈️ Visa granted</h3>
+          You can play {deck.Name}. Playing stamps your passport{nextVisas}.
+        </div>
+      );
+    default:
+      return (
+        <div className="p-status">
+          <h3>🔒 Visa needed</h3>
+          <ul className="req">
+            {tour.Requirement(deck.Id).Select(r => (
+              <li key={r.Text} className={r.Done ? "done" : ""}>
+                {r.Text}
+              </li>
+            ))}
+          </ul>
+          <p className="p-blurb">Until then you can't start or join a Grand Tour game on {deck.Name}.</p>
+        </div>
+      );
+  }
+}

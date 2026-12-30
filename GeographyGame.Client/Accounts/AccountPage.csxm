@@ -1,0 +1,116 @@
+/// <summary>
+/// The player's account: a passport-style ID card with their name and colour, their stats, a stamp for every deck
+/// they've finished a game on, and their recent games. Works for guests too, who can sign up from here to keep it all.
+/// </summary>
+Node AccountPage() {
+  var user = UserHook.UseUser();
+  var me = user.Me;
+  var (account, setAccount, error, clear, reload) = AccountHook.UseAccount();
+  var (dialog, setDialog) = UseState<AccountDialogKind?>(null);
+  var (toast, setToast) = UseState<string?>(null);
+  var hash = Routing.UseAddress().Hash;
+  var navigation = Routing.UseNavigation();
+  var friends = FriendsHook.UseFriends(account?.Username is not null);
+  // the open tab is in the address, so a friend's page can link back to /account#friends
+  var tab = hash == "friends" ? AccountTab.Friends : AccountTab.Passport;
+  void OnTab(AccountTab next) => navigation.To(next == AccountTab.Friends ? "/account#friends" : "/account", replace: true);
+
+  // the end-of-game card links to #achievements, which only exists once the account has loaded
+  var loaded = account is not null;
+  UseEffect(() => {
+    if (loaded && hash == "achievements") Document.GetElementById("achievements")?.ScrollIntoView(block: "start");
+  }, [loaded, hash]);
+
+  var dismissToast = UseCallback(() => setToast(null), Deps.Once);
+
+  if (!string.IsNullOrEmpty(error)) {
+    return (
+      <main id="main" className="acct">
+        <p className="acct-error" role="alert">
+          {error}
+        </p>
+      </main>
+    );
+  }
+  if (account is null || me is null) {
+    return (
+      <main id="main" className="acct">
+        <p className="acct-loading">Loading your account…</p>
+      </main>
+    );
+  }
+
+  var name = me.Name.Trim();
+  var color = me.Color ?? account.Color ?? AccountApi.Colors[0];
+  void PickColor(string c) {
+    user.SetColor(c);
+    setAccount.Update(a => (a is not null ? a with { Color = c } : a));
+  }
+  var visa = <VisaPanel username={account.Username} onOpen={kind => setDialog(kind)} />;
+  Node ForgetButton(string where) => (account.Username is null ? (
+      <button type="button" className={$"acct-forget {where}"} onClick={() => setDialog(AccountDialogKind.Forget)}>
+        Forget me on this device
+      </button>
+    ) : null);
+
+  return (
+    <main id="main" className="acct">
+      <div className="acct-side">
+        <PassportCard
+          account={account}
+          name={name}
+          color={color}
+          onEditName={() => setDialog(AccountDialogKind.Name)}
+          onPickColor={PickColor}
+          visa={visa}
+        />
+        {ForgetButton("desk-only")}
+      </div>
+
+      <div className="acct-main">
+        <h1>Your account</h1>
+        <AccountTabs tab={tab} onTab={OnTab} requests={friends.Friends?.Incoming.Count ?? 0}>
+          {tab == AccountTab.Passport ? (
+            <>
+              <AccountStats account={account} />
+              <div className="acct-cols">
+                <StampBook stamps={account.Stamps} achievements={account.Achievements} />
+                <RecentGames games={account.Games} />
+              </div>
+              <AchievementsSection achievements={account.Achievements} />
+            </>
+          ) : account.Username is not null ? (
+            <FriendsSection state={friends} />
+          ) : (
+            <FriendsSignUp onSignUp={() => setDialog(AccountDialogKind.Register)} />
+          )}
+        </AccountTabs>
+      </div>
+
+      <section className="paper acct-id mob-only" aria-label={account.Username is not null ? "Signed in" : "Sign up"}>
+        {visa}
+      </section>
+      {ForgetButton("mob-only")}
+
+      <AccountDialogs
+        open={dialog}
+        name={me.Name}
+        username={account.Username}
+        onSaveName={user.SetName}
+        onLeave={message => {
+          clear();
+          user.Forget();
+          setToast(message);
+        }}
+        onAuthDone={(mode, message) => {
+          // a new sign-in is a different account; a changed password isn't
+          if (mode != AuthMode.Password) reload();
+          setDialog(null);
+          setToast(message);
+        }}
+        onClose={() => setDialog(null)}
+      />
+      <Toast message={toast} onDismiss={dismissToast} ms={2400} />
+    </main>
+  );
+}

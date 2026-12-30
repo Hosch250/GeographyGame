@@ -1,0 +1,132 @@
+/// <summary>How the route is drawn: full tiles in a row, small cards in a strip, or a list of stops.</summary>
+public enum RouteVariant { Row, Strip, List }
+
+/// <summary>
+/// The player's stops with a border link between each pair: 10 in a continent game, the trip's slots in a destination
+/// game. Shared logic lives here; the variant only picks the item (tile, pill, stop) and how the link is drawn.
+/// A destination route in the row variant is a day board: mornings above afternoons, full days spanning both.
+/// </summary>
+Node RouteView(RouteVariant variant, int tileWidth = 0, int gap = 0, bool compact = false, bool vertical = false) {
+  var turn = TurnHook.UseTurn();
+  var route = turn.Route;
+  var hand = turn.Hand;
+  var slots = turn.Slots;
+  var trip = turn.Trip;
+  var weather = turn.Weather;
+  var stop = StopsHook.UseStops();
+
+  if (variant == RouteVariant.Row && trip is not null) {
+    return (
+      <>
+        <TrailStages trip={trip} tiles={route} />
+        <TripBoard tileWidth={tileWidth} gap={gap} stop={stop} />
+      </>
+    );
+  }
+
+  if (variant == RouteVariant.Row && slots is not null) {
+    return <DayBoard tileWidth={tileWidth} gap={gap} stop={stop} />;
+  }
+
+  var days = slots is not null ? DestinationRules.TripDays(slots) : null;
+  var bounds = trip is not null ? TripRules.TrailStageBounds(trip, route) : null;
+
+  var items = route.Select((_, i) => {
+    var s = stop(i);
+    var prev = i > 0 ? route[i - 1] : null;
+
+    Node? link = null;
+    Node? heading = null;
+    Node? item = null;
+    switch (variant) {
+      case RouteVariant.Row:
+        link = (i > 0 ? <BorderLink a={prev} b={s.Tile} orientation={LinkOrientation.Horizontal} size={gap} /> : null);
+        item = (
+          <TileView
+            tile={s.Tile}
+            width={tileWidth}
+            states={StopsHook.StopStates(s)}
+            label={s.Label}
+            title={s.Tile is not null ? $"{i + 1}. {s.Tile.Name}" : $"{s.Label} (empty)"}
+            onClick={s.OnClick}
+          />
+        );
+        break;
+      case RouteVariant.Strip:
+        link = (i > 0 ? <BorderLink a={prev} b={s.Tile} orientation={LinkOrientation.Strip} /> : null);
+        item = (
+          <TilePill
+            tile={s.Tile}
+            index={i}
+            target={s.Target}
+            borders={s.Borders}
+            misfit={s.Misfit}
+            label={trip is not null ? TripRules.TripShort(trip, i) : slots is not null ? DestinationRules.SlotShort(slots, i) : null}
+            onClick={s.OnClick}
+          />
+        );
+        break;
+      case RouteVariant.List: {
+        link = (i > 0 ? <BorderLink a={prev} b={s.Tile} orientation={LinkOrientation.Vertical} compact={compact} /> : null);
+        var day = days?.FirstOrDefault(d => d.First == i);
+        var tripDay = trip is not null ? TripRules.TripDayGroups(trip).FirstOrDefault(d => d.First == i) : null;
+        if (day is not null) {
+          heading = <DayHeading day={day} />;
+        } else if (trip is not null && tripDay is not null) {
+          heading = <TripDayHeading day={tripDay} name={TripRules.TripDayName(trip, tripDay, bounds)} locked={weather?.Day == tripDay.Day} />;
+        }
+        item = (
+          <RouteStop
+            tile={s.Tile}
+            index={i}
+            target={s.Target}
+            borders={s.Borders}
+            misfit={s.Misfit}
+            hand={hand}
+            label={
+              trip is not null
+                ? TripRules.KindName(trip.Slots[i].Kind)
+                : slots is not null
+                  ? slots[i] == DaySlot.Am
+                    ? "AM"
+                    : slots[i] == DaySlot.Pm
+                      ? "PM"
+                      : "Day"
+                  : null
+            }
+            onClick={s.OnClick}
+          />
+        );
+        break;
+      }
+    }
+
+    return (
+      <Fragment key={i}>
+        {link}
+        {heading}
+        {item}
+      </Fragment>
+    );
+  }).ToList();
+
+  switch (variant) {
+    case RouteVariant.Row:
+      return <div className="route-row">{items}</div>;
+    case RouteVariant.Strip:
+      return vertical ? (
+        <div className="vstrip">
+          <div className="strip" tabIndex={0} role="group" aria-label="Route">{items}</div>
+        </div>
+      ) : (
+        <div className="strip" tabIndex={0} role="group" aria-label="Route">{items}</div>
+      );
+    default:
+      return (
+        <>
+          {trip is not null && !compact ? <TrailStages trip={trip} tiles={route} /> : null}
+          <div className={$"route-list {(compact ? "compact" : "")}"}>{items}</div>
+        </>
+      );
+  }
+}

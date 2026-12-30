@@ -1,0 +1,50 @@
+using static GeographyGame.Client.Accounts.Passports.PassportCardParts;
+
+/// <summary>The passport's ID page: photo initial, name, issue date, colour and the machine-readable lines.</summary>
+Node PassportCard(Account account, string name, string color, Action onEditName, Action<string> onPickColor, Node? visa) {
+  var mrzName = Text.Or(Text.First(Regex.Replace(name.ToUpperInvariant(), "[^A-Z]", ""), 12), "PLAYER");
+  var mrzId = Text.First(Regex.Replace((account.Username ?? "guest").ToUpperInvariant(), "[^A-Z0-9]", ""), 10);
+
+  return (
+    <section className="paper acct-id" aria-label="Your passport">
+      <h2>
+        <span>Geo.Games · Passport</span>
+        <span>{!string.IsNullOrEmpty(account.Username) ? $"No. {account.Username}" : "Guest"}</span>
+      </h2>
+      <div className="idrow">
+        <div className="photo" style={new() { ["--c"] = color }} aria-hidden="true">
+          <b>{name is "" ? "?" : name[..1].ToUpperInvariant()}</b>
+        </div>
+        <div className="fields">
+          <div className="name">
+            <small>Name</small>
+            <b>
+              {Text.Or(name, "No name yet")}
+              <button type="button" className="edit" onClick={onEditName}>
+                Edit
+              </button>
+            </b>
+          </div>
+          <div>
+            <small>Issued</small>
+            <b>{SinceText(account.Since)}</b>
+          </div>
+          <div>
+            <small>Colour</small>
+            <ColorPicker color={color} onPick={onPickColor} />
+          </div>
+        </div>
+      </div>
+      <div className="mrz" aria-hidden="true">
+        P&lt;GEO{mrzName}&lt;&lt;{string.Concat(Enumerable.Repeat("<", Math.Max(2, 22 - mrzName.Length)))}
+        <br />
+        {mrzId}&lt;{account.Played}W{account.Won}&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
+      </div>
+      <div className="visa-desk">{visa}</div>
+    </section>
+  );
+}
+
+public static class PassportCardParts {
+  public static string SinceText(DateTimeOffset since) => DateTimeOffset.Now - since < TimeSpan.FromDays(1) ? "today" : Locale.MonthYear(since);
+}

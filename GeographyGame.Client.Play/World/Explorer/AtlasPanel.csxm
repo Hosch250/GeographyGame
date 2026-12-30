@@ -1,0 +1,24 @@
+public enum AtlasTab { Place, Transport, Route }
+
+/// <summary>The panel beside the map (a bottom sheet on a phone): the Place, Transport and Route tabs over the tab's body.</summary>
+Node AtlasPanel(AtlasTab tab, Action<AtlasTab> onTab, bool closed, Action onToggle, bool mobile, Html.HtmlProps handle, bool details, Children children) {
+  var toggle = closed ? "Show panel" : "Hide panel";
+  return (
+    <aside className="glass panel">
+      {mobile ? <div className="grab" {...handle} /> : null}
+      <div className="tabs">
+        <div className="tablist" role="tablist">
+          {new[] { (id: AtlasTab.Place, label: "Place"), (id: AtlasTab.Transport, label: "Transport"), (id: AtlasTab.Route, label: "Route") }.Select(t => (
+            <button key={t.id} type="button" role="tab" aria-selected={tab == t.id} onClick={() => onTab(t.id)}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+        <button type="button" className="pcollapse" aria-label={toggle} title={toggle} onClick={onToggle}>
+          <Caret dir={mobile ? (closed ? CaretDirection.Up : CaretDirection.Down) : CaretDirection.Right} />
+        </button>
+      </div>
+      <div className={$"pbody{(details ? " details" : "")}"}>{children}</div>
+    </aside>
+  );
+}

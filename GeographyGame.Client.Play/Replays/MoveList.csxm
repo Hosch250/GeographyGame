@@ -1,0 +1,49 @@
+using static GeographyGame.Client.Replays.MoveListParts;
+
+/// <summary>Every move, grouped by turn. The ones at the frame shown are marked; clicking one jumps to it.</summary>
+Node MoveList(Replay replay, IReadOnlyList<Move> moves, int at, int? view, Action<int> onGo) {
+  var list = UseRef<HtmlOListElement>();
+  var texts = UseMemo(() => moves.Select(m => ReplayModel.MoveText(replay, m, view)).ToList(), [replay, moves, view]);
+
+  // keep the current move in the middle of the list, without scrolling the page
+  UseEffect(() => {
+    var ol = list.Current;
+    var current = ol?.QuerySelector("li.cur")?.As<HtmlElement>();
+    if (ol is not null && current is not null) {
+      ol.ScrollTop = current.OffsetTop - ol.OffsetTop - ol.ClientHeight / 2 + current.OffsetHeight / 2;
+    }
+  }, [at]);
+
+  return (
+    <ol className="rpl-moves" ref={list}>
+      {moves.Select((move, i) => {
+        var turn = replay.Frames[move.Frame].Turn;
+        var heading = i == 0 || replay.Frames[moves[i - 1].Frame].Turn != turn;
+        var state = move.Frame < at ? "past" : move.Frame == at ? "cur" : "";
+        var seat = move.Entry.Player;
+        return (
+          <Fragment key={move.Entry.Seq}>
+            {heading ? <li className="rpl-turn">{TurnName(turn)}</li> : null}
+            <li className={state}>
+              <button type="button" onClick={() => onGo(move.Frame)}>
+                {seat is not null ? (
+                  <Avatar name={replay.Players.At(seat.Value)?.Name ?? "?"} index={seat.Value} size={AvatarSize.Small} />
+                ) : (
+                  <span className="av sm rpl-sys" aria-hidden="true">
+                    ★
+                  </span>
+                )}
+                <span>{texts[i]}</span>
+                <small>{move.Frame + 1}</small>
+              </button>
+            </li>
+          </Fragment>
+        );
+      })}
+    </ol>
+  );
+}
+
+public static class MoveListParts {
+  public static string TurnName(int turn) => (turn == 0 ? "Dealing the routes" : $"Turn {turn}");
+}

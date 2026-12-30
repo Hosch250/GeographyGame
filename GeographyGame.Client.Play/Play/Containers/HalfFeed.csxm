@@ -1,0 +1,28 @@
+/// <summary>
+/// Half desktop's feed panel, with two tabs. Hand: the desktop tile details (what you hold, or the discard you
+/// hover, and which of your stops it borders); it is short, so it is always shown in full. Activity: the
+/// collapsible feed.
+/// </summary>
+Node HalfFeed(LayoutPrefs prefs, Action<Func<LayoutPrefs, LayoutPrefs>> change) {
+  var tabs = (
+    <SegmentedControl
+      value={prefs.FeedTab}
+      onChange={tab => change(p => p with { FeedTab = tab })}
+      options={[
+        new(FeedTab.Hand, "Hand"),
+        new(FeedTab.Activity, "Activity"),
+      ]}
+    />
+  );
+
+  if (prefs.FeedTab == FeedTab.Activity) {
+    return <ActivityPanel open={prefs.FeedOpen} onToggle={() => change(p => p with { FeedOpen = !p.FeedOpen })} title={tabs} />;
+  }
+
+  return (
+    <div className="fpanel open hand-tab">
+      <div className="fp-head">{tabs}</div>
+      <HandHint variant={HintVariant.Full} />
+    </div>
+  );
+}

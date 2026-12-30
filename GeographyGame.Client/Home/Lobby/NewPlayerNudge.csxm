@@ -1,0 +1,26 @@
+/// <summary>A first visit's nudge towards the guide, until it's opened or dismissed.</summary>
+Node NewPlayerNudge() {
+  var (hidden, setHidden) = UseState(GuideSeen.IsSeen);
+  if (hidden) return null;
+  return (
+    <div className="guide-nudge" role="note">
+      <span>
+        <b>New here?</b> The guide explains a turn and the kinds of deck in a couple of minutes.
+      </span>
+      <Link to="/guide" className="guide-nudge-go">
+        Read the guide
+      </Link>
+      <button
+        type="button"
+        className="guide-nudge-x"
+        aria-label="Dismiss"
+        onClick={() => {
+          GuideSeen.Mark();
+          setHidden(true);
+        }}
+      >
+        ×
+      </button>
+    </div>
+  );
+}

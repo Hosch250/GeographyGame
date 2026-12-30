@@ -1,0 +1,39 @@
+using System.Collections.Immutable;
+
+/// <summary>
+/// The tree as one list on a phone: each continent's card with its decks indented beneath it. Istanbul, with two
+/// continents, is listed under its first. The continents start folded, and so do the countries in them, all but the
+/// ones a picked deck sits in, so the open games below are a short scroll away. Cities don't fold: the few decks under
+/// them are trails and journeys. Picking a row opens its details in a bottom sheet, which drags up to fill the screen
+/// and down to close.
+/// </summary>
+Node TourMobile(Tour tour, GameMode mode, string selected, Action<string> onPick, Action onCloseSheet, TreeView view = TreeView.Tree, Action<TreeView>? onView = null, Node? sheet = null) {
+  // the continents and countries whose decks are showing: at first only those the picked deck sits in, when it's inside
+  // one (a visa card's "See the tour"); the home page's own pick is a continent, and then all start folded
+  var (unfolded, setUnfolded) = UseState<ImmutableHashSet<string>>(() => {
+    var picked = tour.ById.GetValueOrDefault(selected);
+    return picked is null or { Kind: TourDeckKind.Continent or TourDeckKind.Region } ? [] : tour.PathTo(picked.Id).Select(n => n.Id).ToImmutableHashSet();
+  });
+  void Toggle(string id) => setUnfolded(was => was.Contains(id) ? was.Remove(id) : was.Add(id));
+
+  return (
+    <div className="m-tour">
+      {onView is not null ? (
+        <div className="m-views" role="group" aria-label="View">
+          <button type="button" aria-pressed={view == TreeView.Tree} onClick={() => onView(TreeView.Tree)}>
+            Tree
+          </button>
+          <button type="button" aria-pressed={view == TreeView.Timeline} onClick={() => onView(TreeView.Timeline)}>
+            Timeline
+          </button>
+        </div>
+      ) : null}
+      {view == TreeView.Timeline ? (
+        <TourTimelineList tour={tour} mode={mode} selected={selected} onPick={onPick} />
+      ) : (
+        <TourMobileList tour={tour} mode={mode} selected={selected} onPick={onPick} unfolded={unfolded} onToggle={Toggle} />
+      )}
+      {sheet is not null ? <TourMobileSheet onClose={onCloseSheet}>{sheet}</TourMobileSheet> : null}
+    </div>
+  );
+}

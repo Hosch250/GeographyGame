@@ -12,7 +12,7 @@ public class StaticFileTests(ApiFactory api) : IClassFixture<ApiFactory>
     private static CancellationToken Ct => TestContext.Current.CancellationToken;
 
     /// <summary>
-    /// public/tour-tree.json: both Grand Tour trees as /api/tour gives them to a player with no games, so the home page
+    /// wwwroot/tour-tree.json: both Grand Tour trees as /api/tour gives them to a player with no games, so the home page
     /// can draw the tree before the server answers (and without a session). Stamps and visas come from the API after.
     /// </summary>
     [Fact]
@@ -22,7 +22,7 @@ public class StaticFileTests(ApiFactory api) : IClassFixture<ApiFactory>
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
         var live = JsonNode.Parse(await response.Content.ReadAsStringAsync(Ct))!;
 
-        var file = RepoPaths.Client("public", "tour-tree.json");
+        var file = RepoPaths.Client("tour-tree.json");
         if (Environment.GetEnvironmentVariable("UPDATE_STATIC_FILES") == "1")
         {
             await File.WriteAllTextAsync(file, live.ToJsonString() + "\r\n", Ct);
@@ -30,7 +30,7 @@ public class StaticFileTests(ApiFactory api) : IClassFixture<ApiFactory>
 
         Assert.True(File.Exists(file), $"{file} is missing: run the tests with UPDATE_STATIC_FILES=1");
         var saved = JsonNode.Parse(await File.ReadAllTextAsync(file, Ct));
-        Assert.True(JsonNode.DeepEquals(live, saved), "public/tour-tree.json is out of date: run the tests with UPDATE_STATIC_FILES=1");
+        Assert.True(JsonNode.DeepEquals(live, saved), "wwwroot/tour-tree.json is out of date: run the tests with UPDATE_STATIC_FILES=1");
     }
 }
 
@@ -39,7 +39,7 @@ public static class RepoPaths
 {
     public static readonly string Root = FindRoot();
 
-    public static string Client(params string[] parts) => Path.Combine([Root, "GeographyGame", "client", .. parts]);
+    public static string Client(params string[] parts) => Path.Combine([Root, "GeographyGame.Client", "wwwroot", .. parts]);
 
     private static string FindRoot()
     {

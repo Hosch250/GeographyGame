@@ -1,0 +1,44 @@
+/// <summary>One note: who sent it and when, the message, where it was sent from, and buttons to resolve, reopen or delete it.</summary>
+Node FeedbackEntry(FeedbackItem item, bool busy, Action<FeedbackAction> onAct) {
+  return (
+    <li className={$"fr-item{(item.ResolvedOn is not null ? " resolved" : "")}"}>
+      <div className="fr-item-head">
+        <span className={$"fr-kind fr-kind-{item.Kind}"}>{ReviewLabels.KindLabels[item.Kind]}</span>
+        <span className="fr-from">
+          {Text.Or(item.Name, "No name")} <small title={item.UserId}>· {Text.First(item.UserId, 8)}</small>
+        </span>
+        <time dateTime={item.CreatedOn.ToString("O")}>{ReviewLabels.When(item.CreatedOn)}</time>
+      </div>
+      <p className="fr-message">{item.Message}</p>
+      <div className="fr-item-foot">
+        <span className="fr-context">
+          {!string.IsNullOrEmpty(item.Place) ? (
+            <>
+              📍 <b>{item.PlaceName ?? item.Place}</b> ({item.Deck} · {item.Place.Replace("$", "")}){" "}
+            </>
+          ) : null}
+          {!string.IsNullOrEmpty(item.Page) ? (
+            <>
+              from <Link to={item.Page}>{item.Page}</Link>
+            </>
+          ) : null}
+          {item.ResolvedOn is not null ? <> · resolved {ReviewLabels.When(item.ResolvedOn.Value)}</> : null}
+        </span>
+        <span className="fr-actions">
+          {item.ResolvedOn is not null ? (
+            <button type="button" className="btn-ghost" disabled={busy} onClick={() => onAct(FeedbackAction.Reopen)}>
+              Reopen
+            </button>
+          ) : (
+            <button type="button" className="btn-gold" disabled={busy} onClick={() => onAct(FeedbackAction.Resolve)}>
+              ✓ Resolve
+            </button>
+          )}
+          <button type="button" className="btn-ghost" disabled={busy} onClick={() => onAct(FeedbackAction.Remove)}>
+            Delete
+          </button>
+        </span>
+      </div>
+    </li>
+  );
+}

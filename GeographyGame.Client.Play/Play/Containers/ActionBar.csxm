@@ -1,0 +1,29 @@
+/// <summary>
+/// Mobile floating bar: your hand with a hint, and the piles (Play again and Lobby once the game is over). Tapping a discard previews it here first; the hint
+/// opens the tile's links in a short sheet.
+/// </summary>
+Node ActionBar() {
+  var game = GameSessionHook.UseGame();
+  var turn = TurnHook.UseTurn();
+  var (peek, setPeek) = PeekHook.UsePeek();
+  var (linksOpen, setLinksOpen) = UseState(false);
+
+  // a tap preview lasts while you may still take that tile: drop it once you draw, or someone covers the pile
+  var stale = peek is not null && (!turn.CanDrawFrom(peek.Pile) || game.Discards[peek.Pile].LastOrDefault()?.Iso != peek.Tile.Iso);
+  UseEffect(() => {
+    if (stale) {
+      setPeek(null);
+    }
+  }, [stale, setPeek]);
+
+  return (
+    <>
+      <GlassPanel className="action-bar">
+        <HandHint variant={HintVariant.Compact} onOpenLinks={() => setLinksOpen(true)} />
+        {/* once it's over the piles mean nothing: the way on takes their place */}
+        {turn.Finished ? <GameOverActions compact /> : <Piles width={40} short tapToPreview />}
+      </GlassPanel>
+      <MobileTileSheet open={linksOpen} onClose={() => setLinksOpen(false)} />
+    </>
+  );
+}

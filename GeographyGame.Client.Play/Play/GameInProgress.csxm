@@ -1,0 +1,18 @@
+/// <summary>Picks the layout shell for the current view state. Also used once the game is finished.</summary>
+Node GameInProgress() {
+  var view = ViewStateHook.UseViewState();
+
+  return (
+    <HoverIsoProvider>
+      <GoalHoverProvider>
+        <PeekProvider>
+          {view == ViewState.Mobile ? <MobileGameLayout /> : null}
+          {view == ViewState.Half ? <HalfGameLayout /> : null}
+          {view == ViewState.Desktop ? <DesktopGameLayout /> : null}
+          <GoalPicker view={view} />
+          <GamePlaceSheet view={view} />
+        </PeekProvider>
+      </GoalHoverProvider>
+    </HoverIsoProvider>
+  );
+}

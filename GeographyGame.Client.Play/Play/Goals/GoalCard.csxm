@@ -1,0 +1,158 @@
+/// <summary>The sizes of a goal card.</summary>
+public enum GoalCardVariant { Full, Compact, Chip }
+
+/// <summary>For a card the player can pick: whether it's picked, and what picking it does.</summary>
+public sealed record GoalPick(bool Selected, Action OnSelect);
+
+/// <summary>Pips, a bar or a tick for a goal's progress, with the same thing in words beside it.</summary>
+Node GoalProgressView(GoalProgress progress, bool words = true) {
+  var shape = GoalText.ShapeOf(progress);
+  var text = GoalText.ProgressText(progress);
+  return (
+    <span className="g-prog" aria-label={$"Goal {text}"}>
+      {shape == ProgressShape.Pips ? (
+        <span className="pips" aria-hidden="true">
+          {Enumerable.Range(0, (int)progress.Need).Select(i => (
+            <i key={i} className={i < progress.Have ? "on" : ""} />
+          ))}
+        </span>
+      ) : null}
+      {shape == ProgressShape.Bar ? (
+        <span className="g-bar" aria-hidden="true">
+          <i
+            style={new() {
+              width = $"{Math.Min(100, (100 * progress.Have) / progress.Need)}%",
+            }}
+          />
+        </span>
+      ) : null}
+      {shape == ProgressShape.Check ? (
+        <span className="g-check" aria-hidden="true">
+          {progress.Met ? "✓" : "✗"}
+        </span>
+      ) : null}
+      {words && shape != ProgressShape.Check ? <span>{text}</span> : null}
+    </span>
+  );
+}
+
+Node Difficulty(double rate) {
+  var n = GoalText.Difficulty(rate);
+  return (
+    <span className="g-diff" title={$"{GoalText.DifficultyText[n]}: about {Num.Round(rate)}% of routes on this deck meet it"}>
+      <span aria-hidden="true">{new string('●', n) + new string('○', 3 - n)}</span>
+      <span className="visually-hidden">{GoalText.DifficultyText[n]}</span>
+    </span>
+  );
+}
+
+/// <summary>"📖 Look in: Trade › Exports": opens the Guidebook on a place that counts, or else the first place on the route.</summary>
+Node LookIn(Goal goal) {
+  var game = GameSessionHook.UseGame();
+  var (_, openPlace) = PlaceParamHook.UsePlaceParam();
+  var first = goal.Progress?.Counting.FirstOrDefault() ?? game.Me?.TileSet.FirstOrDefault(t => t is not null && !t.Iso.StartsWith("$", StringComparison.Ordinal))?.Iso;
+  if (string.IsNullOrEmpty(first)) return <span className="g-look">📖 Look in: {GoalText.LookInText(goal)}</span>;
+  return (
+    <button type="button" className="g-look" onClick={() => openPlace(first)}>
+      📖 Look in: {GoalText.LookInText(goal)}
+    </button>
+  );
+}
+
+/// <summary>A goal card in one of its three sizes. Hovering or focusing it lights up the tiles that count toward it.</summary>
+Node GoalCard(Goal goal, GoalCardVariant variant, GoalPick? pick, bool? noLookIn) {
+  var game = GameSessionHook.UseGame();
+  var hover = GoalText.UseGoalHover();
+  var color = GoalText.FamilyColor.GetValueOrDefault(goal.Family);
+  var style = new Style { ["--fam"] = color };
+  var progress = goal.Progress;
+  var names = GoalText.CountingNames(game, progress);
+  var met = progress?.Met == true;
+  var counts = progress?.Counting.Count > 0;
+  void LightUp() => hover.Set(progress!.Counting, color);
+  void Dim() => hover.Set([], null);
+  var hoverProps = !counts ? new Html.HtmlProps() : new() {
+    onMouseEnter = Html.onMouseEnter.Of(LightUp),
+    onMouseLeave = Html.onMouseLeave.Of(Dim),
+    onFocus = Html.onFocus.Of(LightUp),
+    onBlur = Html.onBlur.Of(Dim),
+  };
+
+  if (variant == GoalCardVariant.Chip) {
+    return (
+      <span className={$"g-chip{(goal.RouteComplete == true ? " amber" : "")}{(met ? " met" : "")}"} style={style} {...hoverProps}>
+        <span aria-hidden="true">{goal.Icon}</span>
+        <span className="visually-hidden">{goal.Title}:</span>
+        {progress is not null ? <GoalProgressView progress={progress} words={false} /> : null}
+      </span>
+    );
+  }
+
+  if (variant == GoalCardVariant.Compact) {
+    return (
+      <div className={$"g-compact{(met ? " met" : "")}"} style={style} tabIndex={counts ? 0 : null} {...hoverProps}>
+        <div className="g-row">
+          <span className="ic" aria-hidden="true">
+            {goal.Icon}
+          </span>
+          <b>
+            {met ? <span aria-hidden="true">✓ </span> : null}
+            {goal.Title}
+          </b>
+          {progress is not null ? <GoalProgressView progress={progress} words={false} /> : null}
+        </div>
+        <div className="g-rule">{goal.Rule}</div>
+        {names.Count > 0 ? <div className="g-who">{string.Join(", ", names)}</div> : null}
+        {noLookIn != true ? <LookIn goal={goal} /> : null}
+      </div>
+    );
+  }
+
+  var body = (
+    <>
+      <div className="g-band">
+        <span>{goal.Family.ToString()}</span>
+        {pick is not null ? <Difficulty rate={goal.Rate} /> : null}
+        {met ? <span className="g-met">✓ met</span> : null}
+      </div>
+      <div className="g-body">
+        <div className="g-title">
+          <span className="ic" aria-hidden="true">
+            {goal.Icon}
+          </span>
+          {goal.Title}
+        </div>
+        <div className="g-rule">{goal.Rule}</div>
+        {progress is not null ? <GoalProgressView progress={progress} /> : null}
+        {names.Count > 0 ? <div className="g-who">{string.Join(", ", names)}</div> : null}
+        {noLookIn != true && pick is null ? <LookIn goal={goal} /> : null}
+        {pick is not null ? (
+          <span className="g-radio" aria-hidden="true">
+            <i /> Keep
+          </span>
+        ) : null}
+      </div>
+    </>
+  );
+
+  if (pick is not null) {
+    return (
+      <button
+        type="button"
+        role="radio"
+        aria-checked={pick.Selected}
+        className={$"goal pick{(pick.Selected ? " sel" : "")}"}
+        style={style}
+        onClick={pick.OnSelect}
+      >
+        {body}
+      </button>
+    );
+  }
+
+  return (
+    <div className={$"goal{(met ? " met" : "")}"} style={style} {...hoverProps}>
+      {body}
+    </div>
+  );
+}

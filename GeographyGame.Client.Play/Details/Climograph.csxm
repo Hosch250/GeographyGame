@@ -1,0 +1,110 @@
+using static GeographyGame.Client.Details.ClimographParts;
+
+/// <summary>
+/// Monthly temperature (line) above monthly rain (bars), sharing the month axis. Each panel has its own scale, so the
+/// chart doesn't suggest a relationship between the two. The main series is solid; when both sources exist, the model
+/// is a dashed overlay so they can be compared month by month.
+/// </summary>
+Node Climograph(ClimateSeries main, ClimateSeries? alt, string mainName) {
+  var ticks = TempTicks(alt is not null ? main.TempC.Concat(alt.TempC).ToList() : main.TempC);
+  var tLo = ticks[0]; var tHi = ticks[^1];
+  var allP = alt is not null ? main.RainMm.Concat(alt.RainMm).ToList() : main.RainMm;
+  var pMax = Math.Max(50, Num.Ceil(allP.Max() / 50) * 50);
+  double Bx(int i) => L + ((i + 0.5) * Iw) / 12;
+  double Ty(double v) => T0 + Panel - ((v - tLo) / (tHi - tLo)) * Panel;
+  double Py(double v) => R0 + Panel - (v / pMax) * Panel;
+  var bw = (double)Iw / 15;
+  string Line(IReadOnlyList<double> t) => string.Join("", t.Select((v, i) => $"{(i != 0 ? "L" : "M")}{Bx(i).ToFixed(1)} {Ty(v).ToFixed(1)}"));
+  var suffix = alt is not null ? $" ({mainName})" : "";
+  IEnumerable<Element> Bars(IReadOnlyList<double> rain, string cls, string label) => rain.Select((v, i) => (
+      <rect key={i} className={cls} x={Bx(i) - bw / 2} width={bw} y={Py(v)} height={R0 + Panel - Py(v)} rx={1.5}>
+        <title>{$"{FactFormat.Months[i]}: {Num.Round(v)} mm{label}"}</title>
+      </rect>
+    ));
+
+  return (
+    <svg className="pd-climo" viewBox={$"0 0 {W} {H}"} role="img" aria-label={$"Monthly temperature and rain, {mainName}"}>
+      <text x={L} y={T0 - 6} style={TempInk} fontWeight={600}>
+        Temperature, °C
+      </text>
+      {ticks.Select(t => (
+        <g key={t}>
+          <line className={t == 0 && tLo < 0 ? "pd-z" : "pd-g"} x1={L} x2={W - R} y1={Ty(t)} y2={Ty(t)} />
+          <text x={L - 4} y={Ty(t) + 3} textAnchor="end" style={TempInk}>
+            {t}°
+          </text>
+        </g>
+      ))}
+      {alt is not null ? <path className="pd-t2" d={Line(alt.TempC)} /> : null}
+      <path className="pd-t" d={Line(main.TempC)} />
+      {main.TempC.Select((v, i) => (
+        <circle key={i} className="pd-td" cx={Bx(i)} cy={Ty(v)} r={2.6}>
+          <title>{$"{FactFormat.Months[i]}: {FactFormat.FmtTemp(v)}{suffix}"}</title>
+        </circle>
+      ))}
+
+      <text x={L} y={R0 - 6} style={RainInk} fontWeight={600}>
+        Rain, mm a month
+      </text>
+      {new[] { 0, 1, 2 }.Select(k => {
+        var v = (double)(pMax * k) / 2;
+        return (
+          <g key={k}>
+            <line className="pd-g" x1={L} x2={W - R} y1={Py(v)} y2={Py(v)} />
+            <text x={L - 4} y={Py(v) + 3} textAnchor="end" style={RainInk}>
+              {Num.Round(v)}
+            </text>
+          </g>
+        );
+      })}
+      {Bars(main.RainMm, "pd-bar", suffix)}
+      {alt is not null ? Bars(alt.RainMm, "pd-bar2", " (model)") : null}
+
+      {FactFormat.Months.Select((m, i) => (
+        <text key={m} x={Bx(i)} y={H - 4} textAnchor="middle">
+          {m[0]}
+        </text>
+      ))}
+    </svg>
+  );
+}
+
+public static class ClimographParts {
+  public const int W = 344;
+
+  public const int L = 30;
+
+  public const int R = 8;
+
+  public static readonly int Iw = W - L - R;
+
+  // Two panels on one month axis: temperature on top, rain below, each with its own scale.
+  public const int Panel = 64;
+
+  public const int Label = 15;
+
+  public const int Gap = 26;
+
+  public const int MonthRow = 16;
+
+  public static readonly int T0 = Label;
+
+  public static readonly int R0 = T0 + Panel + Gap;
+
+  public static readonly int H = R0 + Panel + MonthRow;
+
+  public static readonly Style TempInk = new() { fill = "var(--accent-ink)" };
+
+  public static readonly Style RainInk = new() { fill = "rgba(140, 190, 240, .95)" };
+
+  /// <summary>Round temperature bounds out to a step that gives three to five gridlines.</summary>
+  public static IReadOnlyList<int> TempTicks(IReadOnlyList<double> values) {
+    var lo = values.Min(); var hi = values.Max();
+    var step = hi - lo > 30 ? 20 : hi - lo > 12 ? 10 : 5;
+    var from = Num.Floor(lo / step) * step;
+    var to = Math.Max(from + 2 * step, Num.Ceil(hi / step) * step);
+    List<int> ticks = [];
+    for (int t = from; t <= to; t += step) ticks.Add(t);
+    return ticks;
+  }
+}

@@ -1,0 +1,43 @@
+/// <summary>The places a tile borders or links, as chips; those on the viewer's route are ticked.</summary>
+Node ConnectionsSection(string heading, IReadOnlyList<string> connections, IReadOnlyList<string>? routeIsos, Func<string, string> nameOf, Action<string>? onSelectPlace, Node? note) {
+  var inRoute = new HashSet<string>(routeIsos ?? []);
+  return (
+    <section className="pd-sec">
+      <h4>
+        {heading} <span>{connections.Count}</span>
+      </h4>
+      {connections.Count == 0 ? (
+        <div className="pd-meta">None.</div>
+      ) : (
+        <div className="pd-chips">
+          {connections.Select(iso => {
+            var on = inRoute.Contains(iso);
+            var className = $"pd-chip {(on ? "inroute" : "")} {(GameGeo.IsTransport(iso) ? "link" : "")}";
+            var label = (
+              <>
+                {nameOf(iso)}
+                {on ? " ✓" : null}
+              </>
+            );
+            return onSelectPlace is not null ? (
+              <button
+                key={iso}
+                type="button"
+                className={className}
+                title={on ? $"{nameOf(iso)} is in your route" : $"{nameOf(iso)} in the guidebook"}
+                onClick={() => onSelectPlace(iso)}
+              >
+                {label}
+              </button>
+            ) : (
+              <span key={iso} className={className}>
+                {label}
+              </span>
+            );
+          })}
+        </div>
+      )}
+      {note is not null ? <p className="pd-meta pd-lines">{note}</p> : null}
+    </section>
+  );
+}

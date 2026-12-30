@@ -1,0 +1,67 @@
+/// <summary>The blurb at the top: the deck's own, else a transport link's summary.</summary>
+Node BlurbText(CountryFacts facts) {
+  if (facts.Blurb is not null) {
+    return (
+      <p className="pd-blurb">
+        {facts.Blurb.Text}
+        <SourceRef index={facts.Blurb.Source} sources={facts.Sources} />
+      </p>
+    );
+  }
+  if (facts.Transport == true && facts.About is not null) {
+    return (
+      <p className="pd-blurb plain">
+        {facts.About.Summary}
+        <SourceRef index={facts.About.Source} sources={facts.Sources} />
+      </p>
+    );
+  }
+  return null;
+}
+
+/// <summary>A country's sections: at a glance, people, trade, land, climate, history and culture.</summary>
+Node CountryBody(string code, CountryFacts facts, Action<string>? onSelectPlace) {
+  var profile = facts.Profile;
+  return (
+    <>
+      {profile is not null ? <AtAGlance facts={facts} profile={profile} onSelectPlace={onSelectPlace} /> : null}
+      <PopulationSection facts={facts} />
+      <TradeSection facts={facts} />
+      {profile is not null ? <LandSection facts={facts} profile={profile} /> : null}
+      <ClimateSection climate={facts.Climate} name={facts.Name} sources={facts.Sources} />
+      {profile is not null ? <HistorySection code={code} facts={facts} profile={profile} /> : null}
+      <CultureSection facts={facts} hasBlurb={facts.Blurb is not null} />
+    </>
+  );
+}
+
+/// <summary>Everything under the sheet's header, once the facts have loaded: the blurb, the place's borders or links, then the facts.</summary>
+Node PlaceBody(string code, CountryFacts facts, DeckFacts deckFacts, IReadOnlyList<string>? routeIsos, Action<string>? onSelectPlace, IReadOnlyList<string>? connections, Node? connectionsNote) {
+  string NameOf(string iso) => deckFacts.Tiles.GetValueOrDefault(iso)?.Name ?? iso;
+  return (
+    <>
+      <BlurbText facts={facts} />
+      {/* what a player looks for most, so straight under the blurb */}
+      {connections is not null ? (
+        <ConnectionsSection
+          heading={facts.Transport == true ? "Connects" : "Borders in this deck"}
+          connections={connections}
+          routeIsos={routeIsos}
+          nameOf={NameOf}
+          onSelectPlace={onSelectPlace}
+          note={connectionsNote}
+        />
+      ) : null}
+      {!facts.Transport ? <CountryBody code={code} facts={facts} onSelectPlace={onSelectPlace} /> : null}
+      {facts.Transport == true && facts.Article is not null ? (
+        <section className="pd-sec">
+          <h4>Read more</h4>
+          <a className="pd-chip" href={facts.Article.Url} target="_blank" rel="noopener noreferrer">
+            {facts.Article.Title} on Wikipedia ↗
+          </a>
+        </section>
+      ) : null}
+      <SourcesSection sources={facts.Sources} />
+    </>
+  );
+}

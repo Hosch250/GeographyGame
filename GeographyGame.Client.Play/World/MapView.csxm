@@ -1,0 +1,66 @@
+/// <summary>The destination pins over the map, and what a pin does when it's hovered or clicked (`select`).</summary>
+public sealed record MapPins(IReadOnlyList<PinSpot>? Spots, PinState State, Action<string?, bool> OnPin);
+
+/// <summary>
+/// The world map: every place and transport link, with the deck's in colour. `rings` are places to ring in gold without
+/// dimming the rest (the viewer's route in a game), and `held` one to light a little (the tile in the viewer's hand).
+/// `themeHi` lights up the places with a theme (a climate zone in the zone mode); `route` draws a found route as numbered
+/// gold stops. `insets` says how much of the map the surrounding panels cover.
+/// </summary>
+Node MapView(
+  Atlas atlas, AtlasDeck? deck = null, FillMode mode = FillMode.Land, int month = 0, Target? hover = null, Target? selected = null, RoutePath? route = null,
+  IReadOnlyList<string>? rings = null, string? held = null, string? themeHi = null, Func<Insets>? insets = null, double placeMaxK = 9, MapPins? pins = null,
+  Action<Target?, PointerEvent>? onHover = null, Action? onLeave = null, Action<Target?>? onSelect = null, string? className = null, Ref<MapHandle>? handle = null) {
+
+  var uid = "m" + Text.PlainId(UseId());
+  // the month only changes the fill in the modes that use it, so the outlines don't redraw for nothing
+  var shownMonth = ClimateFills.IsMonthlyMode(mode) ? month : 0;
+  var look = UseMemo(() => new MapLook(deck?.Id, mode, shownMonth, uid), [deck, mode, shownMonth, uid]);
+
+  var svg = UseRef<SvgElement>();
+  var layer = UseRef<SvgElement>();
+  var camera = MapCameraHook.UseMapCamera(svg, layer, atlas, new(deck, insets, placeMaxK), handle);
+  MapPointerHook.UseMapPointer(svg, camera, new() { OnHover = onHover, OnLeave = onLeave, OnSelect = onSelect, OnPin = pins?.OnPin });
+
+  var patterns = UseMemo(() => Fills.PatternDefs(atlas, look), [atlas, look]);
+  // new patterns need the current scale, and a new deck's labels need showing or hiding for the zoom
+  UseLayoutEffect(() => camera.RefreshPatterns(), [camera, patterns, look]);
+
+  var ringed = string.Join(' ', rings ?? []);
+  var lit = UseMemo(() => Lit.Of(atlas, look, hover ?? selected, route, ringed, held, themeHi), [atlas, look, hover, selected, route, ringed, held, themeHi]);
+
+  var classes = new[] { "atlas-map", lit.Dims ? "has-focus" : null, themeHi is null ? null : "has-theme", mode == FillMode.Altitude ? "alt-mode" : null, className }.Classes();
+  return (
+    <div className={classes} style={new() { ["--water"] = $"url(#{uid}p-water)", ["--water-on"] = $"url(#{uid}p-water-on)" }}>
+      <svg ref={svg} className="atlas-svg" aria-label="World map">
+        <defs dangerouslySetInnerHTML={new() { __html = patterns }} />
+        <g ref={layer}>
+          {/* the world goes round: a copy on either side, for looking across the date line */}
+          {new[] { -MapMath.W, 0, MapMath.W }.Select(shift => (
+            <g key={$"{shift}"} transform={$"translate({shift} 0)"}>
+              <WorldLayers atlas={atlas} look={look} lit={lit} />
+              {pins?.Spots is { } spots ? <PinLayer pins={spots} state={pins.State} /> : null}
+            </g>
+          ))}
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+/// <summary>One world, bottom to top. Only the lit parts redraw on hover.</summary>
+[Memo]
+Node WorldLayers(Atlas atlas, MapLook look, Lit lit) => (
+  <>
+    <Graticule height={atlas.H} />
+    <WaterLayer atlas={atlas} deckId={look.DeckId} />
+    <LitWater atlas={atlas} lit={lit} />
+    {look.Mode == FillMode.Altitude ? <AltLayer height={atlas.H} /> : null}
+    <LandLayer atlas={atlas} look={look} />
+    <LitLand atlas={atlas} look={look} lit={lit} />
+    <LinesLayer atlas={atlas} deckId={look.DeckId} />
+    <LitLines atlas={atlas} lit={lit} />
+    <LabelsLayer atlas={atlas} deckId={look.DeckId} />
+    <LitOverlay atlas={atlas} lit={lit} />
+  </>
+);

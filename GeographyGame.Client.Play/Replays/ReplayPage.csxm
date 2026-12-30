@@ -1,0 +1,130 @@
+/// <summary>The replay of a won game, at `/&lt;game&gt;/replay`. A game that isn't won yet goes back to the game itself.</summary>
+[Lazy]
+public Node ReplayPage(string gameId) {
+  var userId = UserHook.UseUser().Me?.UserId;
+  var navigation = Routing.UseNavigation();
+  var (replay, setReplay) = UseState<Replay?>(null);
+  var (error, setError) = UseState<ApiError?>(null);
+
+  UseEffect(async cancel => {
+    if (userId is null) return;
+    try {
+      var loaded = await ReplayCalls.GetReplay(gameId);
+      if (!cancel.IsCancellationRequested) setReplay(loaded);
+    } catch (Exception e) when (!cancel.IsCancellationRequested) {
+      if (e is ApiError { Status: 400 }) navigation.To($"/{gameId}", replace: true);
+      else setError(e as ApiError ?? new(0, e.Message));
+    }
+  }, [gameId, userId, navigation]);
+
+  return replay is null ? <ReplayLoading error={error}/> : <ReplayScreen replay={replay}/>;
+}
+
+Node ReplayLoading(ApiError? error) {
+  var (title, text) = error switch {
+    null => ("Loading the replay…", "Fetching every move."),
+    { Status: 404 } => ("Game not found", "Check the link, or start a new game from the lobby."),
+    _ => ("Could not load the replay", error.Message),
+  };
+  return (
+    <main className="gg rpl-page">
+      <GlassPanel className="center-card">
+        <Brand />
+        <div>
+          <h2>{title}</h2>
+          <p>{text}</p>
+        </div>
+      </GlassPanel>
+    </main>
+  );
+}
+
+Node ReplayScreen(Replay replay) {
+  var frames = replay.Frames;
+  var (start, _) = UseState(() => ReplayLink.Read(Window.Location.Hash, frames.Count, replay.Players.Count));
+  var playback = ReplayPlaybackHook.UseReplayPlayback(frames, start.At);
+  var at = playback.At;
+  var (view, setView) = UseState(start.View);
+  var layout = ViewStateHook.UseViewState();
+
+  var moves = UseMemo(() => ReplayModel.MovesOf(replay), [replay]);
+  var links = UseMemo(() => ReplayModel.LinksByFrame(replay), [replay]);
+  var marks = UseMemo(() => ReplayModel.MarksOf(replay, links), [replay, links]);
+  var hands = UseMemo(() => ReplayModel.PublicHands(replay), [replay]);
+  // the place sheet draws on every tile of the game, so it can list a place's links in full
+  var session = UseMemo(() => ReplayModel.IdleSession(ReplayModel.FrameGame(replay, frames[at], null) with {
+    WinningPlayer = new() { TileSet = replay.Tiles, NextActionTypes = [] },
+  }), [replay, frames, at]);
+
+  return (
+    <GameSessionContext value={session}>
+      <HoverIsoProvider>
+        <div className="gg rpl-page">
+          <div className="rpl">
+            <ReplayHeader
+              replay={replay}
+              moves={moves}
+              marks={marks}
+              at={at}
+              view={view}
+              controls={layout != ViewState.Mobile ? <PlayControls replay={replay} playback={playback} /> : null}
+              row={layout == ViewState.Half}
+            />
+
+            <main className="rpl-main">
+              <section className="glass rpl-panel">
+                <ViewPicker replay={replay} view={view} onView={setView} />
+                <ReplayRows replay={replay} at={at} view={view} links={links} publicHands={hands} />
+                <NowLine replay={replay} moves={moves} at={at} view={view} />
+              </section>
+              <aside className="rpl-side">
+                <section className="glass rpl-panel">
+                  <div className="rpl-h">
+                    The table <small>{view is null ? "the deck in draw order, next tile first" : "as it was in play"}</small>
+                  </div>
+                  <ReplayTable replay={replay} at={at} view={view} />
+                </section>
+                <section className="glass rpl-panel rpl-log">
+                  <div className="rpl-h">
+                    Every move <small>click one to jump to it</small>
+                  </div>
+                  <MoveList replay={replay} moves={moves} at={at} view={view} onGo={playback.Go} />
+                </section>
+              </aside>
+            </main>
+
+            <ReplayControls replay={replay} links={links} marks={marks} view={view} playback={playback} />
+            {layout == ViewState.Mobile ? <ReplayPlayBar replay={replay} playback={playback} /> : null}
+          </div>
+          <GamePlaceSheet view={layout} />
+        </div>
+      </HoverIsoProvider>
+    </GameSessionContext>
+  );
+}
+
+/// <summary>Everything, or the game as one seat saw it while it was played.</summary>
+Node ViewPicker(Replay replay, int? view, Action<int?> onView) {
+  var seen = view is { } seat ? replay.Players[seat] : null;
+  return (
+    <div className="rpl-h rpl-h-views">
+      <span>
+        Every route {seen is not null ? <small>as {seen.IsMe ? "you" : seen.Name} saw it during play</small> : null}
+      </span>
+      <span className="rpl-views">
+        <span className="rpl-seg-label">Show</span>
+        <span className="seg" role="group" aria-label="Show">
+          <button type="button" className={view is null ? "on" : ""} aria-pressed={view is null} onClick={() => onView(null)}>
+            👁Everything
+          </button>
+          {replay.Players.Select((p, i) => (
+            <button key={$"{i}"} type="button" className={view == i ? "on" : ""} aria-pressed={view == i} onClick={() => onView(i)}>
+              <i className="rpl-dot" style={new() { background = PlayerColors.PlayerColor(i) }} />
+              {p.IsMe ? "As you saw it" : $"As {p.Name} saw it"}
+            </button>
+          ))}
+        </span>
+      </span>
+    </div>
+  );
+}

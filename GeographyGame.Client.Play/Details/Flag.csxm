@@ -1,0 +1,16 @@
+/// <summary>A small flag pinned to the outline's corner; it links to where the image comes from.</summary>
+Node Flag(CountryFacts? facts, string name) {
+  var flag = facts is not null && !facts.Transport ? facts.Profile?.Flag : null;
+  var source = flag is not null ? facts?.Sources[flag.Source] : null;
+  if (flag is null) {
+    return null;
+  }
+  var img = <img className="pd-flag" src={flag.Image} alt={$"Flag of {name}"} loading="lazy" />;
+  return source is not null ? (
+    <a className="pd-flagwrap" href={source.Url} target="_blank" rel="noopener noreferrer" title={$"Flag: {source.Label}"}>
+      {img}
+    </a>
+  ) : (
+    <span className="pd-flagwrap">{img}</span>
+  );
+}

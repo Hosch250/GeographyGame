@@ -1,0 +1,51 @@
+/* "Add friend" after a game, and in its replay */
+.gg .fr-game {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.gg .fr-game-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.gg .fr-game .btn,
+.gg .fr-game .fr-asked {
+  min-height: 32px;
+  padding: 5px 12px;
+  font-size: 13px;
+}
+.gg .fr-game a.btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.gg .fr-asked {
+  display: inline-flex;
+  align-items: center;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-weight: 700;
+}
+/* in the replay's header, on a row of its own */
+.gg .rpl-head .fr-game,
+.gg .rpl-head .fr-game-note {
+  flex-basis: 100%;
+  margin-top: 0;
+}
+/* the game-over actions keep their own row of buttons; the friends go on the next line */
+.gg .over-acts .fr-game,
+.gg .over-acts .fr-game-note {
+  flex-basis: 100%;
+}
+.gg .fr-game-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.gg .fr-game-note a {
+  color: var(--accent-ink);
+}

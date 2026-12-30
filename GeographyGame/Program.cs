@@ -73,7 +73,7 @@ if (!app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseStaticFiles(new StaticFileOptions { OnPrepareResponse = StaticCaching.Apply });
+app.UseStaticCaching();
 app.UseRouting();
 app.UseCors("allowClientOrigins");
 
@@ -81,6 +81,9 @@ app.UseAuthentication();
 app.UseAuthorization();
 app.UseRateLimiter();
 app.MapHub<GameHub>("/gameHub");
+
+// the client's files, compressed when the app is published
+app.MapStaticAssets();
 
 app.MapMe();
 app.MapGames();

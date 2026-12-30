@@ -1,0 +1,24 @@
+/// <summary>The holiday mode's key: the month's festivals and holidays in the game's deck, most widely kept first.</summary>
+Node HolidayKey(int tileSet, int month, Action<int> setMonth) {
+  var atlas = AtlasData.UseAtlas().Atlas;
+  var deck = atlas is null ? null : AtlasData.DeckForTileSet(atlas, tileSet);
+  var places = atlas?.Places.Values.Where(place => deck is null ? place.Decks.Count > 0 : place.Decks.Any(x => x.D == deck)) ?? [];
+  return (
+    <>
+      <div className="mm-items">
+        {HolidayCatalog.HolidayCounts(places, month).Select(holiday => (
+          <span key={holiday.Key} className="mm-it">
+            <i className="mm-sw" style={new() { background = holiday.Color }} />
+            {holiday.Name} ({holiday.Count})
+          </span>
+        ))}
+        <span className="mm-it">
+          <i className="mm-sw" style={new() { background = HolidayCatalog.HolidayOff }} />
+          None
+        </span>
+      </div>
+      <MonthSlider month={month} setMonth={setMonth} />
+      <p className="mm-note">Festivals &amp; holidays in {ClimateFills.Months[month]}: each place's two biggest and its national day.</p>
+    </>
+  );
+}

@@ -1,0 +1,125 @@
+/// <summary>A button that moves the replay to a frame.</summary>
+public sealed record ReplayStep(string Icon, string Title, string Label, int To);
+
+Node PlayIcon(string d, int size = 14) {
+  return (
+    <svg viewBox="0 0 16 16" width={size} height={size} aria-hidden="true">
+      <path d={d} fill="currentColor" />
+    </svg>
+  );
+}
+
+/// <summary>Step and play buttons.</summary>
+Node PlayButtons(Replay replay, ReplayPlayback playback) {
+  var at = playback.At;
+  var last = playback.Last;
+  var go = playback.Go;
+  var running = playback.Running;
+  var togglePlay = playback.TogglePlay;
+  var frames = replay.Frames;
+  IReadOnlyList<ReplayStep> back = [
+    new(PlayIcons.Start, "Start (Home)", "Start", 0),
+    new(PlayIcons.PrevTurn, "Previous turn (Shift+←)", "Previous turn", ReplayModel.TurnStep(frames, at, -1)),
+    new(PlayIcons.Prev, "Previous move (←)", "Previous move", at - 1),
+  ];
+  IReadOnlyList<ReplayStep> ahead = [
+    new(PlayIcons.Next, "Next move (→)", "Next move", at + 1),
+    new(PlayIcons.NextTurn, "Next turn (Shift+→)", "Next turn", ReplayModel.TurnStep(frames, at, 1)),
+    new(PlayIcons.End, "The winning move (End)", "The winning move", last),
+  ];
+  Node StepButton(ReplayStep s) => (
+    <button key={s.Label} type="button" className="rpl-ctl" title={s.Title} aria-label={s.Label} onClick={() => go(s.To)}>
+      <PlayIcon d={s.Icon} />
+    </button>
+  );
+
+  return (
+    <div className="rpl-ctls">
+      {back.Select(StepButton)}
+      <button type="button" className="rpl-ctl play" title="Play or pause (Space)" aria-label={running ? "Pause" : "Play"} onClick={togglePlay}>
+        <PlayIcon d={running ? PlayIcons.Pause : PlayIcons.Play} size={18} />
+      </button>
+      {ahead.Select(StepButton)}
+    </div>
+  );
+}
+
+/// <summary>The playback speed.</summary>
+Node SpeedPicker(ReplayPlayback playback) {
+  var speed = playback.Speed;
+  var setSpeed = playback.SetSpeed;
+  return (
+    <div className="seg" role="group" aria-label="Speed">
+      {ReplayPlaybackHook.Speeds.Select(s => (
+        <button key={s} type="button" className={speed == s ? "on" : ""} aria-pressed={speed == s} onClick={() => setSpeed(s)}>
+          {s}×
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/// <summary>The step and play buttons and the speed, for the header on a wider screen.</summary>
+Node PlayControls(Replay replay, ReplayPlayback playback) {
+  return (
+    <div className="rpl-head-ctl" role="group" aria-label="Playback">
+      <PlayButtons replay={replay} playback={playback} />
+      <SpeedPicker playback={playback} />
+    </div>
+  );
+}
+
+/// <summary>
+/// A phone's play bar: the step and play buttons and the speed, floating at the bottom of the screen where a thumb
+/// reaches it, settling under the timeline at the page's end.
+/// </summary>
+Node ReplayPlayBar(Replay replay, ReplayPlayback playback) {
+  return (
+    <section className="glass rpl-playbar" aria-label="Playback">
+      <PlayButtons replay={replay} playback={playback} />
+      <SpeedPicker playback={playback} />
+    </section>
+  );
+}
+
+/// <summary>The replay's footer: the timeline to scrub, with each route's links move by move. The buttons are in ReplayPlayBar.</summary>
+Node ReplayControls(Replay replay, IReadOnlyList<IReadOnlyList<int>> links, IReadOnlyList<Mark> marks, int? view, ReplayPlayback playback) {
+  var at = playback.At;
+  var go = playback.Go;
+  var frames = replay.Frames;
+  var frame = frames[at];
+  var unit = replay.Destination is not null || replay.Route is not null ? "Links" : "Borders";
+  return (
+    <footer className="glass rpl-foot">
+      <div className="rpl-scrub-wrap">
+        <Timeline replay={replay} links={links} marks={marks} at={at} view={view} onGo={go} />
+        <div className="rpl-scrub-foot">
+          <span>
+            {frame.Turn == 0 ? "Dealing" : $"Turn {frame.Turn} of {replay.Turns}"} · move {at + 1} of {frames.Count}
+          </span>
+          <span className="rpl-legend">
+            {replay.Players.Select((p, seat) => (
+              <span key={seat} style={new() { ["--pc"] = PlayerColors.PlayerColor(seat) }}>
+                <i />
+                {p.Name}
+              </span>
+            ))}
+          </span>
+        </div>
+        <small className="rpl-chart-note">{unit} in each route, move by move</small>
+      </div>
+    </footer>
+  );
+}
+
+/// <summary>The buttons' icons, drawn on a 16-unit square: glyphs like ⏩ come out as coloured emoji on some systems.</summary>
+internal static class PlayIcons {
+  public const string Start = "M2 3h2v10H2zM14 3 5 8l9 5z";
+  public const string PrevTurn = "M8 3 1 8l7 5zM15 3 8 8l7 5z";
+  public const string Prev = "M12 3 4 8l8 5z";
+  public const string Play = "M5 3l8 5-8 5z";
+  public const string Pause = "M4 3h3v10H4zM9 3h3v10H9z";
+  public const string Next = "M4 3l8 5-8 5z";
+  public const string NextTurn = "M1 3l7 5-7 5zM8 3l7 5-7 5z";
+  public const string End = "M2 3l9 5-9 5zM12 3h2v10h-2z";
+}

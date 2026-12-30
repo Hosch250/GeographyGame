@@ -1,4 +1,4 @@
-// Builds the atlas map data the client serves from GeographyGame/client/public/atlas/. See README.md.
+// Builds the atlas map data the client serves from GeographyGame.Client/wwwroot/atlas/. See README.md.
 //
 //   outlines.json  every country outline (Natural Earth, US worldview), Miller projection, whole globe
 //   decks.json     each deck's tiles and connections (from the C# decks), transport geometry and landscape themes

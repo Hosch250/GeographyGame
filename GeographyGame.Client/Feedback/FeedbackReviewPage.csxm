@@ -1,0 +1,55 @@
+/// <summary>
+/// The owner's view of the feedback players have sent: open notes first, newest first, each with where it was sent
+/// from. Needs the review key configured on the server (Feedback:ReviewKey).
+/// </summary>
+Node FeedbackReviewPage() {
+  var (status, setStatus) = UseState(FeedbackStatus.Open);
+  var (kind, setKind) = UseState<FeedbackKind?>(null);
+  var feedbackReview = FeedbackReviewHook.UseFeedbackReview(status);
+  var hasKey = feedbackReview.HasKey;
+  var data = feedbackReview.Data;
+  var loading = feedbackReview.Loading;
+  var error = feedbackReview.Error;
+  var busy = feedbackReview.Busy;
+  var load = feedbackReview.Load;
+  var act = feedbackReview.Act;
+  var saveKey = feedbackReview.SaveKey;
+  var forgetKey = feedbackReview.ForgetKey;
+
+  if (!hasKey) return <KeyForm error={error} onSubmit={saveKey} />;
+
+  var items = data?.Items.Where(item => kind is null || item.Kind == kind).ToList() ?? [];
+
+  return (
+    <main id="main" className="feedback-review">
+      <div className="fr-head">
+        <h1>Feedback</h1>
+        <div className="fr-tools">
+          <button type="button" className="btn-ghost" onClick={load} disabled={loading}>
+            {loading ? "Refreshing…" : "↻ Refresh"}
+          </button>
+          <button type="button" className="btn-ghost" onClick={() => forgetKey(null)}>
+            Forget key
+          </button>
+        </div>
+      </div>
+      <ReviewFilters status={status} onStatus={setStatus} kind={kind} onKind={setKind} counts={data} />
+      {!string.IsNullOrEmpty(error) ? (
+        <p className="feedback-error" role="alert">
+          {error}
+        </p>
+      ) : null}
+      {data is null ? (
+        <p className="fr-empty">Loading…</p>
+      ) : items.Count == 0 ? (
+        <p className="fr-empty">{status == FeedbackStatus.Open ? "Nothing open. All caught up." : "No feedback here."}</p>
+      ) : (
+        <ul className="fr-list">
+          {items.Select(item => (
+            <FeedbackEntry key={item.Id} item={item} busy={busy == item.Id} onAct={action => act(item, action)} />
+          ))}
+        </ul>
+      )}
+    </main>
+  );
+}

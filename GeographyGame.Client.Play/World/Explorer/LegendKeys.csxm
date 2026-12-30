@@ -1,0 +1,70 @@
+/// <summary>One colour of a key, lit on the map while hovered.</summary>
+Node KeyItem(Node swatch, Children children, string? title = null, Action? onEnter = null) => (
+  <span className="it" title={title} onMouseEnter={onEnter}>
+    {swatch}
+    {children}
+  </span>
+);
+
+Node ColorSwatch(string color) => <span className="sw" style={new() { background = color }} />;
+
+/// <summary>The climate zones, each lit on the map while hovered.</summary>
+Node ZoneKey(Action<string?> onThemeHi) => (
+  <>
+    <h5>Climate zones<span className="h-hint"> · hover to find them</span></h5>
+    <div className="items" onMouseLeave={() => onThemeHi(null)}>
+      {ClimateFills.Zones.Select(zone => (
+        <KeyItem key={zone.Key} swatch={<ColorSwatch color={zone.Value.Color} />} title={zone.Value.Why} onEnter={() => onThemeHi(zone.Key)}>
+          {zone.Value.Name}
+        </KeyItem>
+      ))}
+    </div>
+    <p className="lnote">Worked out from each country's average month by month, after Köppen. Mountain climates don't show at country scale.</p>
+  </>
+);
+
+/// <summary>The month's festivals in the places shown, with how many places keep each.</summary>
+Node FestivalKey(IEnumerable<AtlasPlace> places, Action<string?> onThemeHi, MonthPlayer months) => (
+  <>
+    <h5>Festivals &amp; holidays · {ClimateFills.Months[months.Month]}</h5>
+    <div className="items scroll" onMouseLeave={() => onThemeHi(null)}>
+      {HolidayCatalog.HolidayCounts(places, months.Month).Select(holiday => (
+        <KeyItem key={holiday.Key} swatch={<ColorSwatch color={holiday.Color} />} onEnter={() => onThemeHi(holiday.Key)}>
+          {holiday.Name} ({holiday.Count})
+        </KeyItem>
+      ))}
+      <KeyItem swatch={<ColorSwatch color={HolidayCatalog.HolidayOff} />}>None this month</KeyItem>
+    </div>
+    <MonthBar months={months} />
+    <p className="lnote">Each place's two biggest festivals and its national day, dated for {DateTime.Now.Year}. Hover one in the key to find its places.</p>
+  </>
+);
+
+/// <summary>The landscapes, each lit on the map while hovered.</summary>
+Node LandKey(Action<string?> onThemeHi) => (
+  <>
+    <h5>Landscapes<span className="h-hint"> · hover to find them</span></h5>
+    <div className="items" onMouseLeave={() => onThemeHi(null)}>
+      {Themes.All.Select(theme => (
+        <KeyItem key={theme.Key} swatch={<span className="sw"><ThemeSwatch theme={theme.Key} /></span>} onEnter={() => onThemeHi(theme.Key)}>
+          {theme.Value.Name}
+        </KeyItem>
+      ))}
+    </div>
+  </>
+);
+
+/// <summary>The tile colours: the deck's subregions, or every deck's, each lit on the map while hovered.</summary>
+Node SubregionKey(Atlas atlas, AtlasDeck? deck, Action<string?> onThemeHi) => (
+  <>
+    <h5>Tile colours<span className="h-hint"> · hover to find them</span></h5>
+    <div className={deck is null ? "items scroll" : "items"} onMouseLeave={() => onThemeHi(null)}>
+      {(deck is null ? atlas.Decks : [deck]).SelectMany(shown => shown.Subregions.Select(region => (
+        <KeyItem key={shown.Id + region.Key} swatch={<ColorSwatch color={region.Value.Color} />} onEnter={() => onThemeHi(HighlightSets.SubregionKey(shown.Id, region.Key))}>
+          {region.Value.Name}
+          {deck is null ? <span className="a-meta"> · {shown.Name}</span> : null}
+        </KeyItem>
+      )))}
+    </div>
+  </>
+);

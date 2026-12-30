@@ -6,7 +6,7 @@ namespace GeographyGame.Tests;
 
 /// <summary>
 /// The pages link previews and search engines read: the client's page with each path's title, description, picture
-/// and text filled in (SitePages), from client/public/site/decks.json and the guidebook facts.
+/// and text filled in (SitePages), from GeographyGame.Client/wwwroot/site/decks.json and the guidebook facts.
 /// </summary>
 public class SitePageTests(ApiFactory api) : IClassFixture<ApiFactory>
 {

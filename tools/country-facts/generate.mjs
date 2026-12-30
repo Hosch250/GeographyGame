@@ -20,7 +20,7 @@ import { FIPS, OUTLINES, SKIP_SECTIONS, TRANSPORT_ARTICLES, WIKIDATA_ITEMS } fro
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = join(here, "..", "..");
 const DECKS_DIR = join(repo, "GeographyGame.Games", "Decks");
-const OUT_DIR = join(repo, "GeographyGame", "client", "public", "country-facts");
+const OUT_DIR = join(repo, "GeographyGame.Client", "wwwroot", "country-facts");
 const BLURBS_DIR = join(here, "blurbs");
 
 const args = process.argv.slice(2);

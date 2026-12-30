@@ -1,0 +1,54 @@
+using static GeographyGame.Client.Replays.TimelineParts;
+
+/// <summary>
+/// Each route's links over the game, one line per seat (only the seats the view saw), with markers for the reveal,
+/// reshuffles, weather and the win, and a scrubber under it.
+/// </summary>
+Node Timeline(Replay replay, IReadOnlyList<IReadOnlyList<int>> links, IReadOnlyList<Mark> marks, int at, int? view, Action<int> onGo) {
+  var last = replay.Frames.Count - 1;
+  var max = replay.RouteLength - 1;
+  double X(double i) => (last == 0 ? 0 : (i / last) * W);
+  double Y(int n) => H - 4 - ((double)n / max) * (H - 10);
+  var grid = new List<int> { 0, Num.Round((double)max / 3), Num.Round((double)(2 * max) / 3), max };
+
+  return (
+    <div className="rpl-scrub">
+      <svg className="rpl-chart" viewBox={$"0 0 {W} {H}"} preserveAspectRatio="none" aria-hidden="true">
+        {grid.Select(n => (
+          <line key={n} x1={0} x2={W} y1={Y(n)} y2={Y(n)} className="grid" />
+        ))}
+        {replay.Players.Select((_, seat) => ReplayModel.Sees(view, seat) ? (
+            <polyline
+              key={seat}
+              points={string.Join(" ", links.Select((l, i) => $"{X(i).ToFixed(1)},{Y(l[seat]).ToFixed(1)}"))}
+              stroke={PlayerColors.PlayerColor(seat)}
+            />
+          ) : null)}
+        <line x1={X(at)} x2={X(at)} y1={0} y2={H} className="now" />
+      </svg>
+      <div className="rpl-marks">
+        {marks
+          .Where(m => m.Seat is null || ReplayModel.Sees(view, m.Seat.Value))
+          .Select(m => (
+            <button
+              key={$"{m.Frame}-{m.Icon}-{m.Seat}"}
+              type="button"
+              title={m.Label}
+              aria-label={m.Label}
+              style={new() { left = $"{(last == 0 ? 0 : ((double)m.Frame / last) * 100)}%", color = m.Seat is not null ? PlayerColors.PlayerColor(m.Seat.Value) : null }}
+              onClick={() => onGo(m.Frame)}
+            >
+              {m.Icon}
+            </button>
+          ))}
+      </div>
+      <input type="range" min={0} max={last} value={at} onChange={e => onGo(int.Parse(e.Target.Value))} aria-label="Move" />
+    </div>
+  );
+}
+
+public static class TimelineParts {
+  public const int W = 1000;
+
+  public const int H = 70;
+}

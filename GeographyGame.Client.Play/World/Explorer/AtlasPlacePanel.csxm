@@ -1,0 +1,55 @@
+/// <summary>The Place tab with something picked: its details sheet under a postcard, or a note when it's in no deck.</summary>
+Node AtlasPlacePanel(Atlas atlas, Target sel, string? deckId, IReadOnlyList<string>? routeIsos, Action<Target?> onSelect, Action<string?> onDeck) {
+  if (sel.Deck is { } linkDeck) {
+    var deck = atlas.DeckById[linkDeck];
+    return <PlaceSheet deck={deck} code={sel.Code} header={<LinkPostcard kind={deck.Tgeo[sel.Code].Kind} />} routeIsos={routeIsos} onSelect={onSelect} />;
+  }
+  var place = atlas.Places[sel.Code];
+  var header = <Postcard key={sel.Code} themes={place.Themes} />;
+  if ((place.Decks.FirstOrDefault(x => x.D.Id == deckId) ?? place.Decks.At(0)) is not { } shown) {
+    return (
+      <div className="a-nodeck">
+        {header}
+        <div className="empty">
+          <h3>{place.Name}</h3>
+          Not in any deck, so it has no tile, no connections and no facts yet.
+          <button type="button" className="a-btn ghost" style={new() { marginTop = 12 }} onClick={() => onSelect(null)}>
+            Close
+          </button>
+        </div>
+      </div>
+    );
+  }
+  var others = place.Decks.Where(x => x != shown).Select(x => x.D).ToList();
+  var note = <DeckNote shown={shown} others={others} onDeck={onDeck} />;
+  return <PlaceSheet deck={shown.D} code={sel.Code} header={header} note={note} routeIsos={routeIsos} onSelect={onSelect} />;
+}
+
+Node PlaceSheet(AtlasDeck deck, string code, Node header, IReadOnlyList<string>? routeIsos, Action<Target?> onSelect, Node? note = null) => (
+  <PlaceDetails
+    key={deck.Id + code}
+    deck={deck.Facts}
+    code={code}
+    header={header}
+    onClose={() => onSelect(null)}
+    onSelectPlace={next => onSelect(AtlasData.IsLink(next) ? new(next, deck.Id) : new(next))}
+    connections={[.. deck.Adj.GetValueOrDefault(code) ?? []]}
+    routeIsos={routeIsos}
+    connectionsNote={note}
+  />
+);
+
+/// <summary>A place's copies in the deck, and the other decks it's in.</summary>
+Node DeckNote(PlaceInDeck shown, IReadOnlyList<AtlasDeck> others, Action<string?> onDeck) => (
+  <>
+    <span className="a-meta" style={new() { display = "block", marginTop = 6 }}>
+      {shown.Copies} {shown.Copies == 1 ? "tile" : "tiles"} in the {shown.D.Name} deck
+      {others.Count > 0 ? <> · also in the {string.Join(" and ", others.Select(deck => deck.Name))} deck</> : null}
+    </span>
+    {others.Select(deck => (
+      <button key={deck.Id} type="button" className="a-chip link" style={new() { marginTop = 6 }} onClick={() => onDeck(deck.Id)}>
+        Show the {deck.Name} deck
+      </button>
+    ))}
+  </>
+);

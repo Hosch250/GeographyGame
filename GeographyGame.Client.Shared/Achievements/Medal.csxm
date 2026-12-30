@@ -1,0 +1,10 @@
+/// <summary>An achievement's badge: a round stamp (square for trip achievements), greyed until earned, a "?" while secret.</summary>
+public Node Medal(AchievementDef def, bool locked = false) {
+  var hidden = def.Secret == true && locked;
+  var cls = new[] { "medal", def.Sq == true ? "sq" : "", hidden == true ? "secret" : locked ? "locked" : "" }.Classes();
+  return (
+    <span className={cls} style={new() { ["--c"] = AchievementCatalog.CategoryOf(def).Color }} aria-hidden="true">
+      {hidden == true ? "?" : def.Icon}
+    </span>
+  );
+}

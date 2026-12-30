@@ -1,0 +1,28 @@
+/// <summary>The node the clouds hang from: the level's own deck, or the globe on the world level.</summary>
+Node LevelTop(Tour tour, GameMode mode, TourNode? top, double x, bool selected, Action<string, HtmlElement?> onPick) {
+  if (top is null) {
+    var then = tour.Era == Era.Then;
+    return (
+      <div className={$"node top globe{(then ? " then" : "")}"} style={new() { left = x, top = LevelLayout.TopY }}>
+        <span className="face" style={new() { width = 72, height = 72 }} aria-hidden="true">
+          {then ? "⏳" : "🌍"}
+        </span>
+        <span className="name">{then ? "Then" : "World"}</span>
+        <span className="sub">{then ? $"{tour.Continents.Count} regions · {tour.Decks.Count} decks" : $"{tour.Continents.Count} continents"}</span>
+      </div>
+    );
+  }
+  var status = tour.Standing(top.Id, mode);
+  return (
+    <button
+      type="button"
+      className={$"node {top.Kind.Slug()} {status.Slug()} {(selected ? "sel" : "")} top"}
+      style={new() { left = x, top = LevelLayout.TopY }}
+      onClick={() => onPick(top.Id, null)}
+    >
+      <DeckFace tour={tour} node={top} status={status} size={72} />
+      <span className="name">{top.Name}</span>
+      <span className="sub">{tour.SubText(top.Id, mode)}</span>
+    </button>
+  );
+}

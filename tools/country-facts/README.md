@@ -1,6 +1,6 @@
 # Country facts generator
 
-Builds the details shown when a player opens a tile (see `design/country-details-options.html`): an outline, population, trade totals, main exports and imports, a culture summary, a monthly climate chart, a short encyclopedia entry (the blurb), and the sources for each. It writes one file per deck to `GeographyGame/client/public/country-facts/<deck>.json`. Those files are committed; the game never calls these APIs while people play.
+Builds the details shown when a player opens a tile (see `design/country-details-options.html`): an outline, population, trade totals, main exports and imports, a culture summary, a monthly climate chart, a short encyclopedia entry (the blurb), and the sources for each. It writes one file per deck to `GeographyGame.Client/wwwroot/country-facts/<deck>.json`. Those files are committed; the game never calls these APIs while people play.
 
 ```
 cd tools/country-facts
@@ -32,7 +32,7 @@ Each field takes the first source that has a value.
 | Blurb | Written by hand in `blurbs/<deck>.json`, in an active, encyclopedic "Civilopedia" voice, grounded in the tile's Wikipedia article, which is cited as "Written for Geo.Games from Wikipedia, “Title”". A tile with no entry has none. Flight and cruise tiles have no article, so their blurb's `source` is `null`. |
 | Transport tiles | The Wikipedia article in `overrides.mjs` (`TRANSPORT_ARTICLES`), else the tile's name; flight and cruise tiles have none |
 | Profile: name origin, capital, largest cities, area, highest and lowest points, languages, web domain, climate and terrain text, independence, national holiday, time zones, natural resources | CIA World Factbook text, parsed in `lib/profile.mjs`. Capital falls back to Wikidata P36, and area to Wikidata P2046 (the Factbook rounds Vatican City to 0 sq km). The Factbook writes surnames and cities in capitals ("Amerigo VESPUCCI", "BERLIN"); they're put back in normal case, apart from known acronyms. Independence keeps only the first clause. HTML entities ("Carb&oacute;n") are decoded. Elevation names lose the Factbook's asides in brackets ("(highest point in Africa)"), keeping short alternative names ("Labe (Elbe) River"). Natural resources drop "Negl", "None" and tourism entries; a place left with none is marked `negligible`. Time zones use a real minus sign and hours:minutes ("UTC−3", "UTC+5:30"). |
-| Profile: flag | Wikidata P41 → the Commons file, downloaded as a 320 px wide PNG to `client/public/flags/<code>.png` so the game makes no outside requests. Western Sahara has none. |
+| Profile: flag | Wikidata P41 → the Commons file, downloaded as a 320 px wide PNG to `GeographyGame.Client/wwwroot/flags/<code>.png` so the game makes no outside requests. Western Sahara has none. |
 | Profile: currency, calling code | Wikidata P38 (with its ISO 4217 code, P498) and P474. Currencies whose statement has an end date are skipped, and only those with an ISO code are shown unless `CURRENCIES` in `overrides.mjs` picks them. Currency falls back to the Factbook's exchange-rate line |
 | Profile: GDP per person, life expectancy, urban share | World Bank `NY.GDP.PCAP.CD`, `SP.DYN.LE00.IN`, `SP.URB.TOTL.IN.ZS`, or the Factbook's figure when it's newer (not for GDP: the Factbook's is in PPP dollars) |
 | Profile: density | Population ÷ area, so it has no source of its own |

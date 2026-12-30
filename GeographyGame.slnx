@@ -1,4 +1,8 @@
 <Solution>
+  <Project Path="GeographyGame.Client.Tests/GeographyGame.Client.Tests.csproj" />
+  <Project Path="GeographyGame.Client.Play/GeographyGame.Client.Play.csproj" />
+  <Project Path="GeographyGame.Client.Shared/GeographyGame.Client.Shared.csproj" />
+  <Project Path="GeographyGame.Client/GeographyGame.Client.csproj" />
   <Project Path="GeographyGame.CoreTests/GeographyGame.CoreTests.csproj" />
   <Project Path="GeographyGame.Database/GeographyGame.Database.csproj" Id="d632bc2b-2ea6-4212-9316-bc94d4d3bcc0" />
   <Project Path="GeographyGame.Games.Tests/GeographyGame.Games.Tests.csproj" />

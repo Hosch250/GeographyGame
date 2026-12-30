@@ -1,0 +1,48 @@
+using static GeographyGame.Client.Accounts.Stamps.StampParts;
+
+/// <summary>One deck's stamp, in its kind's shape, dashed until earned.</summary>
+Node Stamp(Deck deck, AccountStamp? stamp, AchievementDef? tier) {
+  var deckLabel = LobbyDecks.DeckName(deck);
+  var label = ShortName(deckLabel);
+  return (
+    <li
+      className={$"stamp{ShapeOf(deck)}{(stamp is not null ? "" : " off")}"}
+      style={LabelStyle(label, LobbyDecks.DeckColor(deck))}
+      title={
+        stamp is not null
+          ? $"{deckLabel}: {stamp.Played} played, {stamp.Won} won{(tier is not null ? $", {tier.Name} ({tier.Need} in a row)" : "")}"
+          : $"{deckLabel}: not finished yet"
+      }
+    >
+      <div>
+        <b>{label}</b>
+        <small>{stamp is not null ? $"×{stamp.Played}" : "—"}</small>
+      </div>
+      {tier is not null ? (
+        <span className="tier-mark" aria-label={tier.Name}>
+          {tier.Icon}
+        </span>
+      ) : null}
+      {stamp is not null && stamp.Won > 0 ? (
+        <span className="star" aria-label="won">
+          ★
+        </span>
+      ) : null}
+    </li>
+  );
+}
+
+public static class StampParts {
+  public static string ShortName(string name) => name.Replace("North ", "N. ").Replace("South ", "S. ").Replace("New Zealand", "N. Zealand");
+
+  /// <summary>Label letters scale to the longest word, so "Continental Divide Trail" fits its stamp as well as "Peru" does.</summary>
+  public static Style LabelStyle(string label, string color) => new Style { ["--c"] = Contrast.TextSafe(color), ["--len"] = label.Split(' ').Append("12345").Max(word => word.Length) };
+
+  /// <summary>The stamp's shape, as on the Grand Tour tree: round for a border chain, square for a trip, arched for a trail, ringed for a journey.</summary>
+  public static string ShapeOf(Deck deck) {
+    if (deck.Kind == DeckKind.Chain) return "";
+    if (deck.Destination!.Kind == DestinationKind.Trail) return " sq trail";
+    if (deck.Destination!.Kind == DestinationKind.Journey) return " sq journey";
+    return " sq";
+  }
+}

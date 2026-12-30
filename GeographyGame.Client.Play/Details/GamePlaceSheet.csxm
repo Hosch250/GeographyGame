@@ -1,0 +1,188 @@
+using static GeographyGame.Client.Details.GamePlaceSheetParts;
+
+/// <summary>
+/// The place against the viewer's route: how many copies of it are on it, and the stops it links (`noun`: "links", or
+/// "borders" on a continent).
+/// </summary>
+public sealed record Mine {
+  public required int OnRoute { get; init; }
+  public required IReadOnlyList<string> Linked { get; init; }
+  public required string Noun { get; init; }
+}
+
+public sealed record ConnectionsForResult {
+  public required IReadOnlyList<string> Codes { get; init; }
+  public required bool Partial { get; init; }
+}
+
+/// <summary>The copies bar for a continent place the game hasn't shown yet: the atlas knows each deck's copies.</summary>
+Node AtlasCopiesBar(int tileSet, string code, Mine mine) {
+  var atlas = AtlasData.UseAtlas().Atlas;
+  var deck = atlas is not null ? AtlasData.DeckForTileSet(atlas, tileSet) : null;
+  var copies = atlas?.Places.GetValueOrDefault(code)?.Decks.FirstOrDefault(x => x.D == deck)?.Copies;
+  return copies is { } count and not 0 ? <CopiesBar copies={count} mine={mine} /> : null;
+}
+
+/// <summary>The bar pinned under a game's guidebook: the place's copies in the deck, and how it stands with the viewer's route.</summary>
+Node CopiesBar(int copies, Mine mine) {
+  var onRoute = mine.OnRoute;
+  var linked = mine.Linked;
+  var noun = mine.Noun;
+  string[] parts = [
+    .. (onRoute > 0 ? (string[])[$"{onRoute} on your route"] : []),
+    linked.Count != 0 ? $"{noun} {linked.Count} of your stops: {string.Join(", ", linked)}" : $"{noun} none of your stops",
+   ];
+  return (
+    <div className="pd-copies" role="status" aria-label={$"{copies} {(copies == 1 ? "copy" : "copies")} in the deck"}>
+      <span className="pd-copies-n">×{copies}</span>
+      <span className="pd-copies-text">
+        {copies == 1 ? "1 copy in the deck" : $"{copies} copies in the deck"}
+        <small>{string.Join(" · ", parts)}</small>
+      </span>
+    </div>
+  );
+}
+
+/// <summary>
+/// The details sheet in a game, opened by `?place=&lt;code&gt;`: a side panel on desktop that leaves the game playable, a
+/// bottom sheet (78% tall) on a phone that drags up to fill the screen, and closes when dragged down or when the scrim
+/// is tapped.
+/// </summary>
+Node GamePlaceSheet(ViewState view) {
+  var game = GameSessionHook.UseGame();
+  var (place, setPlace) = PlaceParamHook.UsePlaceParam();
+  var deck = FactDecks.DeckForTileSet(game.TileSet);
+  var mobile = view == ViewState.Mobile;
+
+  var routeIsos = UseMemo(() => (game.Me?.TileSet ?? []).OfType<Tile>().Select(t => t.Iso).ToList(), [game.Me]);
+  var connections = UseMemo(() => (!string.IsNullOrEmpty(place) ? ConnectionsFor(game, place) : null), [game, place]);
+
+  UseEffect(() => place is null ? null : Window.Listen("keydown", (KeyboardEvent e) => {
+    if (e.Key == "Escape") setPlace(null);
+  }), [place, setPlace]);
+
+  // drag the grab bar up to fill the screen, down to shrink back, or further down to close
+  var (full, setFull) = UseState(false);
+  // a closed sheet opens at its resting height again
+  if (string.IsNullOrEmpty(place) && full) setFull(false);
+  var drag = SheetDragHook.UseSheetDrag(
+    full ? SheetStop.Full : SheetStop.Open,
+    onStop: s => { if (s == SheetStop.Closed) setPlace(null); else setFull(s == SheetStop.Full); },
+    onTap: () => setFull(!full),
+    label: full ? "Shrink the guidebook" : "Expand the guidebook");
+
+  // a history deck's trail or empire has history entries in a facts file too (tools/decks/then-facts.mjs), and so do
+  // today's trails and journeys (tools/decks/routes/route-facts.mjs)
+  var history = Destinations.DestinationFor(game.TileSet)?.Year is not null;
+  var destinationDeck = game.Destination is not null || game.Route is not null || history ? FactDecks.DestinationDeckForTileSet(game.TileSet) : null;
+  if (string.IsNullOrEmpty(place) || connections is null || (string.IsNullOrEmpty(deck) && string.IsNullOrEmpty(destinationDeck))) {
+    return null;
+  }
+
+  var copies = CopiesOf(game, place);
+  // the stops it links, either way round: an unseen place's own links may be missing, but each stop's tile has its own
+  var stops = (game.Me?.TileSet ?? []).OfType<Tile>().Where(t => t.Iso != place).ToList();
+  var linked = stops.Where(t => connections.Codes.Contains(t.Iso) || t.BordersISOs.Contains(place)).Select(t => GameGeo.GamePlaceInfo(game, t).Name).Distinct().ToList();
+  var mine = new Mine {
+    OnRoute = routeIsos.Count(c => c == place),
+    Linked = linked,
+    Noun = game.Destination is not null || game.Route is not null || history ? "links" : "borders",
+  };
+  var bar = copies is { } count ? <CopiesBar copies={count} mine={mine} />
+    : !string.IsNullOrEmpty(deck) ? <AtlasCopiesBar tileSet={game.TileSet} code={place} mine={mine} />
+    : null;
+
+  Node? details = null;
+  if (!string.IsNullOrEmpty(destinationDeck)) {
+    var destination = game.Destination;
+    string NameOf(string code) => (destination is not null ? (DestinationRules.PlaceOf(destination, code)?.Name ?? code) : GameGeo.GamePlaceName(game, code));
+    var seen = SeenTiles(game).FirstOrDefault(t => t.Iso == place);
+    var tile = seen ?? new Tile { Name = NameOf(place), Iso = place, CountInDeck = 0, BordersISOs = connections.Codes };
+    var info = GameGeo.GamePlaceInfo(game, tile);
+    details = (
+      <DestinationPlaceDetails
+        deck={destinationDeck}
+        deckTitle={destination?.Title ?? game.Route?.Title ?? Destinations.DestinationFor(game.TileSet)!.Name}
+        code={place}
+        name={info.Name}
+        kicker={info.Transport ? "Transport link" : info.Subregion.Name}
+        color={info.Subregion.Color}
+        icon={seen?.Icon}
+        routeIsos={routeIsos}
+        onClose={() => setPlace(null)}
+        onSelectPlace={code => setPlace(code)}
+        connections={connections.Codes}
+        connectionsNote={connections.Partial ? "This place hasn't come up in the game yet, so only the places seen so far that link to it are listed." : null}
+        nameOf={NameOf}
+        bar={bar}
+      />
+    );
+  } else if (!string.IsNullOrEmpty(deck)) {
+    details = (
+      <PlaceDetails
+        deck={deck}
+        code={place}
+        routeIsos={routeIsos}
+        onClose={() => setPlace(null)}
+        onSelectPlace={code => setPlace(code)}
+        connections={connections.Codes}
+        connectionsNote={connections.Partial ? "This place hasn't come up in the game yet, so only the places seen so far that border it are listed." : null}
+        bar={bar}
+      />
+    );
+  }
+
+  if (!mobile) {
+    return <aside className={$"pd-panel {view.Slug()}"}>{details}</aside>;
+  }
+
+  return (
+    <>
+      <div className="pd-scrim" onClick={() => setPlace(null)} />
+      <aside className={$"pd-bottom{(full ? " full" : "")}{(drag.Dragging ? " dragging" : "")}"} style={drag.Dragging ? new Style { height = SheetDragHook.DraggedHeight(full ? "100%" : "78%", drag.Offset) } : null}>
+        <div className="pd-grab" {...drag.Handle}>
+          <i />
+        </div>
+        {details}
+      </aside>
+    </>
+  );
+}
+
+public static class GamePlaceSheetParts {
+  /// <summary>Every tile this player can see in the game: route, hand, discards, the winner's route and the activity.</summary>
+  public static IReadOnlyList<Tile> SeenTiles(Game game) {
+    IReadOnlyList<Tile?> tiles = [
+      .. (game.Me?.TileSet ?? []),
+      game.Me?.TileInHand,
+      .. game.Discards.SelectMany(x => x),
+      .. (game.WinningPlayer?.TileSet ?? []),
+      .. game.Activity.SelectMany(a => (Tile?[])[a.Tile, a.SwappedOut]),
+    ];
+    return tiles.OfType<Tile>().ToList();
+  }
+
+  /// <summary>
+  /// A place's connections. The facts files don't carry them, so they come from the place's own tile when this game has
+  /// shown it; otherwise they're pieced together from the tiles that border it, which may miss some.
+  /// </summary>
+  public static ConnectionsForResult ConnectionsFor(Game game, string code) {
+    var tiles = SeenTiles(game);
+    var own = tiles.FirstOrDefault(t => t.Iso == code);
+    if (own is not null) {
+      return new ConnectionsForResult { Codes = own.BordersISOs, Partial = false };
+    }
+    var codes = tiles.Where(t => t.BordersISOs.Contains(code)).Select(t => t.Iso).Distinct().ToList();
+    return new ConnectionsForResult { Codes = codes, Partial = true };
+  }
+
+  /// <summary>
+  /// How many copies of a place the game's deck holds, from its tile when the game has shown it, else from the trip's or
+  /// route's rules. Null when neither knows: a continent place that hasn't come up yet.
+  /// </summary>
+  public static int? CopiesOf(Game game, string code) {
+    var seen = SeenTiles(game).FirstOrDefault(t => t.Iso == code);
+    if (seen is not null && seen.CountInDeck > 0) return seen.CountInDeck;
+    return game.Destination?.Places.FirstOrDefault(p => p.Code == code)?.Copies ?? game.Route?.Places.FirstOrDefault(p => p.Code == code)?.Copies;
+  }
+}

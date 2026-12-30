@@ -1,0 +1,54 @@
+/// <summary>The Transport tab: every link in the deck shown (or every deck), by kind; those touching the focus light up.</summary>
+Node TransportList(Atlas atlas, AtlasDeck? deck, Target? hover, Target? sel, Action<Target?> onHover, Action<Target?> onSelect) {
+  var focus = hover ?? sel;
+  var lit = Related.To(atlas, focus, null).Links.Select(link => new Target(link.Code, link.Deck)).ToHashSet();
+  IReadOnlyList<AtlasDeck> decks = deck is null ? atlas.Decks : [deck];
+  return (
+    <>
+      <div className="tl-head">
+        <DeckInfo atlas={atlas} deck={deck} />
+        <br />
+        Hover a link to see where it runs and what it joins.
+      </div>
+      <div className="tl-rows" onMouseLeave={() => onHover(null)}>
+        {decks.Select(shown => (
+          <div key={shown.Id}>
+            {deck is null ? <div className="tgroup">{shown.Name}</div> : null}
+            {TransportRows.Sorted(shown).Select(code => {
+              var link = new Target(code, shown.Id);
+              var state = lit.Contains(link) ? "on" : focus is not null ? "dim" : null;
+              return <TransportRow key={code} deck={shown} link={link} className={new[] { "trow", state, sel == link ? "sel" : null }.Classes()} onHover={onHover} onSelect={onSelect} />;
+            })}
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+Node TransportRow(AtlasDeck deck, Target link, string className, Action<Target?> onHover, Action<Target?> onSelect) {
+  var kind = deck.Tgeo[link.Code].Kind;
+  var joins = deck.Adj[link.Code].Count(code => !AtlasData.IsLink(code));
+  return (
+    <button
+      type="button"
+      className={className}
+      title={$"{Themes.LinkKindName[kind]} · joins {joins} places"}
+      onMouseEnter={() => onHover(link)}
+      onFocus={() => onHover(link)}
+      onClick={() => onSelect(link)}
+    >
+      <svg width="18" height="16" viewBox="-7 -7 14 14" aria-hidden="true">
+        <g fill="none" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" dangerouslySetInnerHTML={new() { __html = Themes.LinkIcon[kind] }} />
+      </svg>
+      {deck.Tile[link.Code].N}
+      <small>{joins}</small>
+    </button>
+  );
+}
+
+internal static class TransportRows {
+  /// <summary>A deck's links by kind, then by name.</summary>
+  public static IEnumerable<string> Sorted(AtlasDeck deck) =>
+    deck.Tgeo.OrderBy(link => link.Value.Kind).ThenBy(link => deck.Tile[link.Key].N, StringComparer.InvariantCulture).Select(link => link.Key);
+}

@@ -1,0 +1,115 @@
+/// <summary>
+/// The highlighted places, filled as on the main map: a dot for a small place, its shape otherwise. The held tile gets a
+/// white wash over its own fill as well.
+/// </summary>
+Node LitLand(Atlas atlas, MapLook look, Lit lit) => (
+  <g className="land hi">
+    {lit.Places.Select(place => <LitPlace key={place.code} atlas={atlas} look={look} code={place.code} className={place.className} />)}
+  </g>
+);
+
+Node LitPlace(Atlas atlas, MapLook look, string code, string className) {
+  var fill = Fills.FillFor(atlas, code, look);
+  var style = Fills.FillStyle(fill, look.Uid);
+  var classes = new[] { className, fill.ClassName }.Classes();
+  if (atlas.Dots.Contains(code)) {
+    var (x, y) = atlas.DotPos(code);
+    return <circle data-c={code} cx={x} cy={y} className={$"dot {classes}"} style={style} />;
+  }
+  if (atlas.Shapes.GetValueOrDefault(code) is not { } shape) return null;
+  return (
+    <>
+      <path data-c={code} d={shape.D} className={classes} style={style} />
+      {className == "held" ? <path className="held-tint" d={shape.D} /> : null}
+    </>
+  );
+}
+
+/// <summary>The lit seas.</summary>
+Node LitWater(Atlas atlas, Lit lit) => (
+  <g className="water hi">
+    {LitLinks.Of(atlas, lit, LinkKind.Water).Select(link => <path key={link.Key} className="on" data-td={link.D.Id} data-tc={link.C} d={link.G.D} />)}
+  </g>
+);
+
+/// <summary>The lit rivers, roads and railways.</summary>
+Node LitLines(Atlas atlas, Lit lit) => (
+  <g className="tlines hi">
+    {LitLinks.Of(atlas, lit, LinkKind.River, LinkKind.Road, LinkKind.Rail).Select(link => (
+      <g key={link.Key} className="on" data-td={link.D.Id} data-tc={link.C}>
+        <TLine d={link.G.D!} kind={link.G.Kind} />
+      </g>
+    ))}
+  </g>
+);
+
+/// <summary>What goes over the whole map: arcs, flights and cruises, name tags, and a found route's numbered stops.</summary>
+Node LitOverlay(Atlas atlas, Lit lit) => (
+  <g className="ovl">
+    {lit.Route is { } route
+      ? LitLinks.RouteArcs(atlas, route).Select((arc, i) => <path key={$"r{i}"} className="arc route" d={arc} />)
+      : lit.Related.Arcs.Select((arc, i) => <path key={$"a{i}"} className="arc land-arc" d={MapMath.ArcPath(arc.Item1, arc.Item2)} />)}
+    {LitLinks.Of(atlas, lit, LinkKind.Air, LinkKind.Ship).Select(link => <Crossing key={link.Key} link={link} lit={lit} />)}
+    {lit.Named.Select(name => atlas.DeckById.GetValueOrDefault(name.deck) is { } deck && deck.Tgeo.TryGetValue(name.code, out var geo)
+      ? <NameTag key={name.deck + name.code} at={geo.Anchor} text={deck.Tile[name.code].N} />
+      : null)}
+    {lit.Route is not null ? <StopMarkers deck={atlas.DeckById[lit.Route.Deck]} route={lit.Route} /> : null}
+  </g>
+);
+
+/// <summary>
+/// Flights: a focused hub shows all of them, otherwise only the ones to the focus. A focused cruise shows its course.
+/// </summary>
+Node Crossing(AtlasLink link, Lit lit) {
+  var (x, y) = link.G.Anchor;
+  if (link.G.Kind == LinkKind.Ship) {
+    return lit.IsMain(link) && link.G.Cruise is { } cruise ? (
+      <>
+        <path className="arc ship" d={MapMath.SmoothPath(cruise, false)} />
+        <circle className="hubdot ship" cx={x} cy={y} />
+      </>
+    ) : null;
+  }
+  return (
+    <>
+      {LitLinks.Flights(link, lit).Select(code => <path key={code} className="arc air" d={MapMath.ArcPath(link.G.Anchor, link.D.Pts[code])} />)}
+      <circle className="hubdot" cx={x} cy={y} />
+    </>
+  );
+}
+
+/// <summary>The found route's stops, numbered in order.</summary>
+Node StopMarkers(AtlasDeck deck, RoutePath route) => (
+  <>
+    {route.Path.Select((code, i) => {
+      if (AtlasData.IsLink(code) || !deck.Pts.TryGetValue(code, out var point)) return null;
+      return (
+        <g key={code} className="stop" data-c={code} transform={$"translate({point.Item1} {point.Item2})"}>
+          <g>
+            <circle r={9} />
+            <text>{i + 1}</text>
+          </g>
+        </g>
+      );
+    })}
+  </>
+);
+
+internal static class LitLinks {
+  /// <summary>The lit links of these kinds that have a course to draw.</summary>
+  public static List<AtlasLink> Of(Atlas atlas, Lit lit, params LinkKind[] kinds) =>
+    lit.Links.Select(key => atlas.LinkByKey.GetValueOrDefault(key)).OfType<AtlasLink>()
+      .Where(link => kinds.Contains(link.G.Kind) && (link.G.Kind is LinkKind.Air or LinkKind.Ship || !string.IsNullOrEmpty(link.G.D))).ToList();
+
+  /// <summary>The places a hub's lit flights go to.</summary>
+  public static IEnumerable<string> Flights(AtlasLink link, Lit lit) {
+    var ends = lit.IsMain(link) ? link.D.Adj[link.C].Where(code => !AtlasData.IsLink(code)) : lit.Related.Links.Where(l => l.Deck + l.Code == link.Key).Select(l => l.From!);
+    return ends.Where(code => code is not null && link.D.Pts.ContainsKey(code)).Distinct();
+  }
+
+  /// <summary>One arc from each stop to the next.</summary>
+  public static IEnumerable<string> RouteArcs(Atlas atlas, RoutePath route) {
+    var points = route.Path.Where(atlas.DeckById[route.Deck].Pts.ContainsKey).Select(code => atlas.DeckById[route.Deck].Pts[code]).ToList();
+    return points.Skip(1).Select((point, i) => MapMath.ArcPath(points[i], point));
+  }
+}

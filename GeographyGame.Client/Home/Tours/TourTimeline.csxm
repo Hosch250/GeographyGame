@@ -1,0 +1,198 @@
+using static GeographyGame.Client.Home.Tours.TourTimelineParts;
+
+public sealed record TimelineLane(TourNode Region, IReadOnlyList<TourNode> Decks);
+
+/// <summary>
+/// The past's decks at their years, one lane per region, for a wide screen. Decks too close to share a row stack up
+/// inside their lane. The picked deck, and the one under the pointer, carries its name and year.
+/// </summary>
+Node TourTimeline(Tour tour, GameMode mode, string selected, Action<string> onPick) {
+  var lanes = UseMemo(() => DecksByRegion(tour), [tour]);
+  return (
+    <div className="tl" aria-label="Timeline">
+      <h3 className="tl-head">Timeline</h3>
+      <p className="tl-lead">Every deck at its year, one lane per region. The scale stretches where the decks crowd.</p>
+      <div className="tl-axis" aria-hidden="true">
+        {Ticks.Select(t => (
+          <span key={t} style={new() { left = $"{Position(t) * 100}%" }}>
+            {TickLabel(t)}
+          </span>
+        ))}
+      </div>
+      <div className="tl-lanes">
+        {Ticks.Select(t => (
+          <i key={t} className="tl-grid" style={new() { left = $"calc(var(--tl-label) + (100% - var(--tl-label)) * {Position(t)})" }} aria-hidden="true" />
+        ))}
+        {lanes.Select(item => (
+          <Lane key={item.Region.Id} tour={tour} mode={mode} region={item.Region} decks={item.Decks} selected={selected} onPick={onPick} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+Node Lane(Tour tour, GameMode mode, TourNode region, IReadOnlyList<TourNode> decks, string selected, Action<string> onPick) {
+  // stack the dots: each goes in the first row whose last dot it clears (a fraction of the lane, about a dot apart);
+  // when all three rows are taken it goes in the one whose last dot is furthest back, overlapping it
+  List<double> rows = [];
+  var placed = decks.Select(d => {
+    var x = Position(d.Year!.Value);
+    var row = rows.FindIndex(last => x - last > 0.03);
+    if (row == -1) row = rows.Count < MaxRows ? rows.Count : rows.IndexOf(rows.Min());
+    if (row == rows.Count) rows.Add(x);
+    else rows[row] = x;
+    return (deck: d, x, row);
+  }).ToList();
+  var height = MaxRows * RowHeight + 2 * LanePad;
+  return (
+    <section className="tl-lane" style={new() { ["--c"] = tour.ColorOf(region), height = height }} aria-label={region.Name}>
+      <button type="button" className="tl-region" aria-pressed={selected == region.Id} onClick={() => onPick(region.Id)}>
+        {region.Name}
+      </button>
+      <div className="tl-track">
+        {placed.Select(item => {
+          var st = tour.Standing(item.deck.Id, mode);
+          var picked = selected == item.deck.Id;
+          return (
+            <button
+              key={item.deck.Id}
+              type="button"
+              className={$"tl-dot node {item.deck.Kind.Slug()} {st.Slug()}{(picked ? " sel" : "")}"}
+              style={new() { left = $"calc({item.x * 100}% - {Dot / 2.0}px)", top = LanePad + item.row * RowHeight }}
+              aria-pressed={picked}
+              aria-label={$"{item.deck.Name}, {Destinations.YearText(item.deck.Year!.Value)}, {TourModel.KindName[item.deck.Kind]}"}
+              title={$"{item.deck.Name} · {Destinations.YearText(item.deck.Year!.Value)}"}
+              onClick={() => onPick(item.deck.Id)}
+            >
+              <DeckFace tour={tour} node={item.deck} status={st} size={Dot - 4} />
+              {/* shown for the picked deck, and on hover or focus (tour.css), so the tags don't bury each other */}
+              <span className="tl-tag" aria-hidden="true">
+                {item.deck.Name} · {Destinations.YearText(item.deck.Year!.Value)}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
+/// <summary>
+/// The timeline on a phone: the decks run down the page in year order under era headings, on a line with a dot in
+/// each deck's region colour. Chips filter it to one region.
+/// </summary>
+Node TourTimelineList(Tour tour, GameMode mode, string selected, Action<string> onPick) {
+  var (region, setRegion) = UseState("all");
+  var dated = tour.Decks.Where(d => d.Year is not null).ToList();
+  var decks = dated
+    .Where(d => region == "all" || d.Parents.Contains(region) || tour.ContinentOf(d).Id == region)
+    .Sorted((a, b) => a.Year!.Value - b.Year!.Value);
+  List<Node?> rows = [];
+  var era = -1;
+  foreach (var d in decks) {
+    var e = EraOf(d.Year!.Value);
+    if (e != era) {
+      era = e;
+      rows.Add(<h3 key={$"era-{e}"} className="tl-era">
+          {Eras[e].Item2}
+        </h3>);
+    }
+    var st = tour.Standing(d.Id, mode);
+    // the status without the year, which the row already leads with
+    var status = string.Join(" · ", tour.SubText(d.Id, mode).Split(" · ").Skip(1));
+    rows.Add(<button
+        key={d.Id}
+        type="button"
+        className={$"tl-row {st.Slug()}"}
+        style={new() { ["--c"] = tour.ColorOf(tour.ContinentOf(d)) }}
+        aria-pressed={selected == d.Id}
+        onClick={() => onPick(d.Id)}
+      >
+        <span className="tl-year">{Destinations.YearText(d.Year!.Value)}</span>
+        <span className="tl-pin" aria-hidden="true" />
+        <span className={$"node {d.Kind.Slug()} {st.Slug()}"}>
+          <DeckFace tour={tour} node={d} status={st} size={32} />
+        </span>
+        <span className="txt">
+          <b>{d.Name}</b>
+          <span>
+            {TourModel.KindName[d.Kind]} · {tour.ContinentOf(d).Name}
+            {!string.IsNullOrEmpty(status) ? $" · {status}" : ""}
+          </span>
+        </span>
+      </button>);
+  }
+  return (
+    <div className="tl-list" aria-label="Timeline">
+      <div className="tl-regions" role="group" aria-label="Region">
+        <button type="button" aria-pressed={region == "all"} onClick={() => setRegion("all")}>
+          All <i>{dated.Count}</i>
+        </button>
+        {tour.Continents.Select(c => (
+          <button key={c.Id} type="button" aria-pressed={region == c.Id} style={new() { ["--c"] = tour.ColorOf(c) }} onClick={() => setRegion(c.Id)}>
+            <b aria-hidden="true" />
+            {c.Name}
+          </button>
+        ))}
+      </div>
+      <div className="tl-spine">{rows}</div>
+    </div>
+  );
+}
+
+public static class TourTimelineParts {
+  /// <summary>
+  /// The years the axis is marked at, and where each sits along it (0 to 1). The scale stretches where the decks crowd:
+  /// the centuries after AD 500 get more room than the millennium before 500 BC.
+  /// </summary>
+  public static readonly IReadOnlyList<(double year, double at)> Knots = [
+    (-1500, 0),
+    (-500, 0.13),
+    (1, 0.23),
+    (500, 0.35),
+    (1000, 0.49),
+    (1500, 0.69),
+    (1750, 0.84),
+    (1950, 1),
+  ];
+
+  public static readonly IReadOnlyList<double> Ticks = Knots.Select(pair => pair.Item1).ToList();
+
+  public const int Dot = 26;
+
+  public const int RowHeight = 26;
+
+  public const int LanePad = 8;
+
+  /// <summary>Every lane is the same height: at most this many rows of dots, and a crowded stretch overlaps.</summary>
+  public const int MaxRows = 3;
+
+  /// <summary>0 to 1 along the axis.</summary>
+  public static double Position(double year) {
+    var y = Math.Min(Math.Max(year, Knots[0].Item1), Knots[^1].Item1);
+    var i = Math.Max(1, Knots.FindIndex(pair => y <= pair.Item1));
+    var (a, fa) = Knots[i - 1];
+    var (b, fb) = Knots[i];
+    return fa + ((y - a) / (b - a)) * (fb - fa);
+  }
+
+  public static string TickLabel(double t) => (t == 1 ? "AD 1" : t < 0 ? $"{-t} BC" : t < 1000 ? $"AD {t}" : $"{t}");
+
+  /// <summary>Each deck once, in its first region, sorted by year.</summary>
+  public static IReadOnlyList<TimelineLane> DecksByRegion(Tour tour) {
+    return tour.Continents.Select(region => new TimelineLane(region,
+      tour.Decks.Where(d => d.Year is not null && tour.ContinentOf(d).Id == region.Id).Sorted((a, b) => a.Year!.Value - b.Year!.Value))).ToList();
+  }
+
+  /// <summary>The phone timeline's era headings: the first year of each, and its label.</summary>
+  public static readonly IReadOnlyList<(int from, string name)> Eras = [
+    (int.MinValue, "Before 500 BC"),
+    (-500, "500 BC to AD 500"),
+    (500, "500 to 1000"),
+    (1000, "1000 to 1500"),
+    (1500, "1500 to 1750"),
+    (1750, "1750 to 1950"),
+  ];
+
+  public static int EraOf(int year) => Eras.Where(pair => year >= pair.Item1).Count() - 1;
+}

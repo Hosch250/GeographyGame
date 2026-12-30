@@ -1,0 +1,30 @@
+/// <summary>Marker for one event: the player's avatar, or a star for game events.</summary>
+Node EventDot(ActivityEvent @event) {
+  var game = GameSessionHook.UseGame();
+  if (@event.Player is null) {
+    return (
+      <span className="av sm" style={new() { background = "#8fa3bd" }} aria-hidden="true">
+        ★
+      </span>
+    );
+  }
+  return <Avatar name={game.Players.At(@event.Player.Value)?.Name ?? "?"} index={@event.Player.Value} size={AvatarSize.Small} />;
+}
+
+/// <summary>Newest first; every event unless `limit` is given. Scrolls inside its panel.</summary>
+Node ActivityFeed(int? limit) {
+  var log = GameSessionHook.UseActivity();
+  var events = log.Reverse().Take(limit ?? log.Count).ToList();
+
+  return (
+    <ul className="feed">
+      {events.Count == 0 ? <li className="empty-feed">Nothing yet.</li> : null}
+      {events.Select(@event => (
+        <li key={@event.Id}>
+          <EventDot event={@event} />
+          <span>{@event.Text}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}

@@ -1,0 +1,12 @@
+/// <summary>Rivers, roads and railways: the shown deck's, or every deck's in the All view.</summary>
+[Memo]
+Node LinesLayer(Atlas atlas, string? deckId) => (
+  <g className="tlines">
+    {atlas.Links.Where(link => (deckId is null || link.D.Id == deckId) && link.G is { Kind: LinkKind.River or LinkKind.Road or LinkKind.Rail, D: { Length: > 0 } }).Select(link => (
+      <g key={link.Key} data-td={link.D.Id} data-tc={link.C}>
+        <TLine d={link.G.D!} kind={link.G.Kind} />
+        <path className="tlhit" d={link.G.D} />
+      </g>
+    ))}
+  </g>
+);

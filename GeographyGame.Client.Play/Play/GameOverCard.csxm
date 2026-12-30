@@ -1,0 +1,111 @@
+/// <summary>Who won, the deck, and the goal the winner's route met.</summary>
+Node WinHead(Game game) {
+  var winner = game.Players[game.WinningPlayerIndex!.Value];
+  var won = winner.IsMe;
+  var trip = game.Destination is not null;
+  var route = game.Route ?? null;
+  var done = route is not null ? (route.Kind == RouteDeckKind.Trail ? "Trail complete" : "Journey complete") : trip ? "Trip planned" : "Route complete";
+  var finished = route is not null ? (route.Kind == RouteDeckKind.Trail ? "finished the trail" : "finished the journey") : trip ? "planned their trip" : "completed their route";
+  var title = won ? $"{done}. You win!" : $"{winner.Name} {finished} and wins!";
+  return (
+    <div className="win-head">
+      <div className="trophy" aria-hidden="true">
+        {won ? "🏆" : "🧭"}
+      </div>
+      <div>
+        <h2 id="win-title">{title}</h2>
+        <p>
+          {AchievementModel.DeckLabel(game.TileSet)} · {game.Players.Count} players
+        </p>
+        {winner.Goal is not null ? (
+          <p className="win-goal">
+            {won ? "Your" : $"{winner.Name}'s"} route met {winner.Goal.Icon} {winner.Goal.Title}.
+          </p>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
+/// <summary>The achievements earned, each turning up after the one before.</summary>
+Node EarnedList(IReadOnlyList<AchievementEarned> earned) {
+  return (
+    <ul className="earned">
+      {earned.Select((e, i) => {
+        var def = AchievementCatalog.AchievementById.GetValueOrDefault(e.Id);
+        if (def is null) return null;
+        return (
+          <li
+            key={$"{e.Id}-{e.Deck}"}
+            className="earned-item"
+            style={new() { animationDelay = $"{0.25 + i * 0.45}s", ["--c"] = AchievementCatalog.CategoryOf(def).Color }}
+          >
+            <Medal def={def} />
+            <div>
+              <b>
+                {AchievementModel.EarnedTitle(def, e)}
+                <span className="new">NEW</span>
+              </b>
+              <small>{e.Why ?? def.How}</small>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/// <summary>
+/// When a Grand Tour game the player is in ends, says who won and shows the achievements the game earned them, one
+/// after another, with the one they're closest to next. Once per game, and only when there's something to show; `onDone` runs when it's closed or not shown.
+/// </summary>
+Node GameOverCard(Game game, Action onDone) {
+  var (result, clear) = GameAchievementsHook.UseGameAchievements(game, onDone);
+  var (playAgain, starting) = PlayAgainHook.UsePlayAgain(game.TileSet, game.Mode, game.IsPrivate ?? false, game.GoalsOn ?? false);
+
+  if (result is null) return null;
+
+  void Close() {
+    clear();
+    onDone();
+  }
+  var won = game.Players[game.WinningPlayerIndex!.Value].IsMe;
+  var nearly = result.Nearly is null ? null : AchievementCatalog.AchievementById.GetValueOrDefault(result.Nearly.Id);
+
+  return (
+    <div className="ach-scrim" onClick={e => { if (e.Target == e.CurrentTarget) Close(); }}>
+      <div className="win-card" role="dialog" aria-modal="true" aria-labelledby="win-title">
+        <WinHead game={game} />
+        <div className="earned-title">
+          <h3>Achievements earned</h3>
+          <span>{result.Earned.Count != 0 ? $"{result.Earned.Count} new" : "None new this time"}</span>
+        </div>
+        {result.Earned.Count > 0 ? <EarnedList earned={result.Earned} /> : null}
+        {!won && result.Earned.Count > 0 ? <p className="loser-note">Losing still counts: every finished game moves you along.</p> : null}
+        {nearly is not null && result.Nearly is not null ? (
+          <div className="nearly">
+            <span aria-hidden="true">{nearly.Icon}</span>
+            <span>{AchievementModel.ProgressText(nearly, result.Nearly)}</span>
+            <span className="bar" aria-hidden="true">
+              <i style={new() { width = $"{(double)(100 * result.Nearly.Have) / result.Nearly.Need}%" }} />
+            </span>
+          </div>
+        ) : null}
+        <div className="win-actions">
+          <button type="button" className="wbtn gold" onClick={playAgain} disabled={starting} autoFocus>
+            Play again
+          </button>
+          <Link className="wbtn" to={$"/{game.Id}/replay"}>
+            ▶ Watch the replay
+          </Link>
+          <Link className="wbtn" to="/account#achievements">
+            See all achievements
+          </Link>
+          <button type="button" className="wbtn ghost" onClick={Close}>
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

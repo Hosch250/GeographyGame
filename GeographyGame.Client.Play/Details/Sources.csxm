@@ -1,0 +1,20 @@
+/// <summary>The numbered list the sheet's source marks point to.</summary>
+Node SourcesSection(IReadOnlyList<FactSource> sources) {
+  if (sources.Count == 0) {
+    return null;
+  }
+  return (
+    <section className="pd-sec">
+      <h4>Sources</h4>
+      <ol className="pd-sources">
+        {sources.Select((s, i) => (
+          <li key={i}>
+            <a href={s.Url} target="_blank" rel="noopener noreferrer">
+              {s.Label}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}

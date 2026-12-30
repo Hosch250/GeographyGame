@@ -1,0 +1,86 @@
+using static GeographyGame.Client.Details.PlaceDetailsParts;
+
+/// <summary>Grey bars standing in for the sheet's text while the facts load.</summary>
+Node Skeleton() {
+  return (
+    <div className="pd-loading" aria-label="Loading">
+      <div className="pd-skel" style={new() { width = "92%" }} />
+      <div className="pd-skel" style={new() { width = "86%" }} />
+      <div className="pd-skel" style={new() { width = "60%" }} />
+      <div className="pd-skel tall" />
+      <div className="pd-skel" style={new() { width = "70%" }} />
+    </div>
+  );
+}
+
+/// <summary>
+/// The details sheet for one place: outline and flag, blurb, an at-a-glance box, population, trade, land, climate, history,
+/// culture, connections and sources, with the date the facts were generated at the end. Fills its container (a side panel or a bottom sheet) and scrolls inside.
+/// </summary>
+Node PlaceDetails(string deck, string code, IReadOnlyList<string>? routeIsos, Action onClose, Node? header, Action<string>? onSelectPlace, IReadOnlyList<string>? connections, Node? connectionsNote, Node? bar) {
+  var countryFactsEntry = CountryFactsHook.UseCountryFactsEntry(deck);
+  var deckFacts = countryFactsEntry.Facts;
+  var error = countryFactsEntry.Error;
+  var facts = deckFacts?.Tiles.GetValueOrDefault(code);
+  var sub = SubregionOf(deck, code);
+  var name = facts?.Name ?? (GameGeo.PlaceName(FactDecks.TileSetForDeck(deck), code));
+  var deckLabel = FactDecks.DeckLabels.GetValueOrDefault(deck) ?? deck;
+
+  // a new place starts at the top of the sheet
+  var bodyRef = UseRef<HtmlDivElement>();
+  UseEffect(() => {
+    bodyRef.Current?.ScrollTo(0, 0);
+  }, [code]);
+
+  return (
+    <article className="pd-sheet" style={new() { ["--band"] = sub.Color }} aria-label={$"Guidebook: {name}"}>
+      {header is not null ? <div className="pd-header-slot">{header}</div> : null}
+      <PlaceHeader
+        code={code}
+        facts={facts}
+        name={name}
+        kicker={GameGeo.IsTransport(code) ? "Transport link" : sub.Name}
+        deckLabel={deckLabel}
+        onClose={onClose}
+      />
+      <div className="pd-body" ref={bodyRef}>
+        {facts is not null && deckFacts is not null ? (
+          <PlaceBody
+            code={code}
+            facts={facts}
+            deckFacts={deckFacts}
+            routeIsos={routeIsos}
+            onSelectPlace={onSelectPlace}
+            connections={connections}
+            connectionsNote={connectionsNote}
+          />
+        ) : error == true ? (
+          <div className="pd-missing">Couldn't load the facts for the {deckLabel} deck. Check your connection and try again.</div>
+        ) : deckFacts is not null ? (
+          <div className="pd-missing">There are no facts for this place yet.</div>
+        ) : (
+          <Skeleton />
+        )}
+        <footer className="pd-foot">
+          <span>{deckFacts is not null ? <>Facts generated <b>{FactFormat.FmtDate(deckFacts.GeneratedAt)}</b></> : "Facts"}</span>
+          <span>Figures show the year they describe</span>
+          <FeedbackLink className="feedback-link" context={new FeedbackContext(deck, code, name)}>
+            Report a problem
+          </FeedbackLink>
+        </footer>
+      </div>
+      {bar}
+    </article>
+  );
+}
+
+public static class PlaceDetailsParts {
+  public static Subregion SubregionOf(string deck, string code) {
+    if (GameGeo.IsTransport(code)) {
+      return DeckMaps.LinkSubregion;
+    }
+    var geo = DeckMaps.ByTileSet.GetValueOrDefault(FactDecks.TileSetForDeck(deck));
+    var subregion = geo?.Places.GetValueOrDefault(code).subregion;
+    return geo?.Subregions.GetValueOrDefault(subregion ?? "") ?? GameGeo.UnknownSubregion;
+  }
+}

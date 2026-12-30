@@ -6,7 +6,7 @@ A multiplayer tile-swapping geography game. Players draw and swap tiles until ev
 
 | Path | What it is |
 | --- | --- |
-| `GeographyGame/` | ASP.NET Core host (.NET 10): endpoints by feature (`Games/`, `Accounts/`, `Tour/`, `Friends/`…), `SignalR/GameHub.cs`, EF migrations |
+| `GeographyGame/` | ASP.NET Core host (.NET 11): endpoints by feature (`Games/`, `Accounts/`, `Tour/`, `Friends/`…), `SignalR/GameHub.cs`, EF migrations |
 | `GeographyGame.Games/` | The game engine, with no web code: `Game*.cs` (partials by concern), `EventApplier`, `GameReplay`, `Bots/`, `Goals/`, `Achievements/`, `GrandTour*.cs`, `HistoryTree.cs` |
 | `GeographyGame.Games/Decks/` | One generated C# class per deck. **Don't hand-edit**: they come from `tools/decks` |
 | `GeographyGame.Games.Tests/`, `GeographyGame.Tests/` | Engine tests, and API tests (`ApiFactory`, EF in-memory) |

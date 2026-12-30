@@ -1,0 +1,6 @@
+/// <summary>Holds the tiles a hovered or focused goal card lights up, in its family's colour.</summary>
+Node GoalHoverProvider(Children children) {
+  var (lit, setLit) = UseState<(IReadOnlyList<string> isos, string? color)>(([], null));
+  var value = UseMemo(() => new GoalHover(lit.isos, lit.color, (isos, color) => setLit((isos, color))), [lit]);
+  return <GoalHoverContext value={value}>{children}</GoalHoverContext>;
+}

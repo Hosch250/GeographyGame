@@ -1,0 +1,91 @@
+using static GeographyGame.Client.Play.Board.DayBoardParts;
+
+/// <summary>
+/// The destination route as a board: one column per day, the morning above the afternoon and a full day as one tall
+/// tile. Links run morning → afternoon inside a day. Between days, an elbow runs from the side of the day's last tile to
+/// the side of the next day's first, so the route reads as one path down each day and up into the next.
+/// </summary>
+Node DayBoard(int tileWidth, int gap, Func<int, StopView> stop) {
+  var turn = TurnHook.UseTurn();
+  var route = turn.Route;
+  var slots = turn.Slots;
+  var days = DestinationRules.TripDays(slots!);
+  int Column(int d) => 2 + 2 * d;
+  // heights within the morning, middle and afternoon rows: a tile's middle, or a full day's
+  var height = 2 * tileWidth + Mid;
+  var am = (double)tileWidth / 2;
+  var pm = tileWidth + Mid + (double)tileWidth / 2;
+  var full = (double)height / 2;
+
+  Node Tile(int i, bool? tall = null) {
+    var s = stop(i);
+    return (
+      <TileView
+        tile={s.Tile}
+        width={tileWidth}
+        tall={tall == true}
+        states={[(s.Target ? TileState.Target : null), (s.Borders ? TileState.Borders : null), (s.Misfit ? TileState.Misfit : null), (s.Moved ? TileState.Moved : null)]}
+        label={s.Label}
+        title={s.Tile is not null ? $"{s.Label}: {s.Tile.Name}" : $"{s.Label} (empty)"}
+        onClick={s.OnClick}
+      />
+    );
+  }
+
+  var style = new Style {
+    gridTemplateColumns = $"auto {tileWidth}px repeat({days.Count - 1}, {gap}px {tileWidth}px)",
+    ["--db-w"] = $"{tileWidth}px",
+  };
+
+  return (
+    <div className="day-board" style={style}>
+      <div className="db-slot am" style={new() { gridRow = 2 }}>AM</div>
+      <div className="db-slot pm" style={new() { gridRow = 4 }}>PM</div>
+      {days.Select((day, d) => {
+        var prev = d > 0 ? days[d - 1] : null;
+        return (
+          <Fragment key={day.Day}>
+            <div className={$"db-day {(day.Full ? "full" : "")}"} style={new() { gridColumn = Column(d), gridRow = 1 }}>
+              Day {day.Day}
+              {day.Full ? <span> · full</span> : null}
+            </div>
+            {prev is not null ? (
+              <div className="db-link" style={new() { gridColumn = Column(d) - 1, gridRow = "2 / span 3" }}>
+                <ElbowLink
+                  a={route[prev.Last]}
+                  b={route[day.First]}
+                  width={gap}
+                  height={height}
+                  fromY={prev.Full ? full : pm}
+                  toY={day.Full ? full : am}
+                />
+              </div>
+            ) : null}
+            {day.Full ? (
+              <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = "2 / span 3" }}>
+                {Tile(day.First, true)}
+              </div>
+            ) : (
+              <>
+                <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = 2 }}>
+                  {Tile(day.First)}
+                </div>
+                <div className="db-mid" style={new() { gridColumn = Column(d), gridRow = 3 }}>
+                  <BorderLink a={route[day.First]} b={route[day.Last]} orientation={LinkOrientation.Midday} />
+                </div>
+                <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = 4 }}>
+                  {Tile(day.Last)}
+                </div>
+              </>
+            )}
+          </Fragment>
+        );
+      })}
+    </div>
+  );
+}
+
+public static class DayBoardParts {
+  /// <summary>The row between a morning and an afternoon, as game.css sizes it.</summary>
+  public const int Mid = 12;
+}

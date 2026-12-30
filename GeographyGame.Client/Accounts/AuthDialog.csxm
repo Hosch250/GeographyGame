@@ -1,0 +1,124 @@
+/// <summary>A labelled field; its hint is described by, not part of, the field's name.</summary>
+Node Field(string label, string? hint = null, bool alert = false, [Rest] Html.InputProps? input = null) {
+  var id = UseId();
+  return (
+    <div className="auth-field">
+      <label htmlFor={id}>{label}</label>
+      <input id={id} aria-describedby={hint is null ? null : $"{id}-hint"} aria-invalid={alert ? true : null} {...input} />
+      {hint is null ? null : <small id={$"{id}-hint"} className={alert ? "auth-hint bad" : "auth-hint"}>{hint}</small>}
+    </div>
+  );
+}
+
+/// <summary>Between logging in and signing up.</summary>
+Node ModeSwitch(AuthMode mode, Action<AuthMode> onSwitch) {
+  if (mode == AuthMode.Password) return null;
+  var (ask, next, label) = mode == AuthMode.Login ? ("New here?", AuthMode.Register, "Create an account") : ("Already have one?", AuthMode.Login, "Log in");
+  return (
+    <p className="auth-switch">
+      {ask}{" "}
+      <button type="button" className="linkish" onClick={() => onSwitch(next)}>
+        {label}
+      </button>
+    </p>
+  );
+}
+
+/// <summary>
+/// Log in, sign up or change the password. Opened from the home page and the account page; `mode` is where it starts,
+/// and it can be switched between log in and sign up from inside. Remount it (a new key) to start with empty fields.
+/// </summary>
+Node AuthDialog(bool open, AuthMode mode, Action<string> onDone, Action onClose) {
+  var user = UserHook.UseUser();
+  var me = user.Me;
+  var (shown, setShown) = UseState(mode);
+  var (username, setUsername) = UseState("");
+  var (current, setCurrent) = UseState("");
+  var (password, setPassword) = UseState("");
+  var (show, setShow) = UseState(false);
+  var (busy, setBusy) = UseState(false);
+  var (error, setError) = UseState<string?>(null);
+
+  var name = username.Trim();
+  var nameProblem = shown == AuthMode.Register && name != "" ? AuthForms.UsernameProblem(name) : null;
+  // a new password, when signing up or changing it: the server's rules, but for its list of common passwords
+  var newProblem = shown != AuthMode.Login && password != "" ? CredentialRules.PasswordProblem(password, shown == AuthMode.Register ? name : me?.Username) : null;
+  var ready = password != "" && newProblem is null && (shown == AuthMode.Password ? current != "" : name != "" && nameProblem is null);
+
+  void SwitchMode(AuthMode next) {
+    setShown(next);
+    setError(null);
+  }
+
+  async Task Submit(SubmitEvent e) {
+    e.PreventDefault();
+    if (busy || !ready || me is null) return;
+    setBusy(true);
+    setError(null);
+    try {
+      onDone(await AuthForms.Send(shown, name, current, password, me, user.SwitchTo));
+    } catch (Exception failed) {
+      setError(failed.Message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  var text = AuthForms.TextOf(shown);
+  var passwordType = show ? "text" : "password";
+
+  return (
+    <Dialog open={open} className="acct-dialog auth-dialog" aria-label={text.Title} onClose={onClose}>
+      <form onSubmit={Submit}>
+        <h3>{text.Title}</h3>
+        <p>{text.Lead}</p>
+        {shown != AuthMode.Password ? (
+          <Field
+            label="Username"
+            value={username}
+            maxLength={CredentialRules.UsernameMax}
+            autoComplete="username"
+            autoCapitalize="off"
+            spellCheck={false}
+            onChange={e => setUsername(e.Target.Value)}
+            autoFocus
+            hint={shown == AuthMode.Register ? (nameProblem ?? "Only you see it. Your name in games stays as it is.") : null}
+            alert={nameProblem is not null}
+          />
+        ) : (
+          <Field
+            label="Current password"
+            type={passwordType}
+            value={current}
+            autoComplete="current-password"
+            onChange={e => setCurrent(e.Target.Value)}
+            autoFocus
+          />
+        )}
+        <Field
+          label={shown == AuthMode.Password ? "New password" : "Password"}
+          type={passwordType}
+          value={password}
+          autoComplete={shown == AuthMode.Login ? "current-password" : "new-password"}
+          onChange={e => setPassword(e.Target.Value)}
+          hint={shown == AuthMode.Login ? null : (newProblem ?? $"{CredentialRules.PasswordMin} characters or more. A few unrelated words work well.")}
+          alert={newProblem is not null}
+        />
+        <label className="auth-show">
+          <input type="checkbox" checked={show} onChange={e => setShow(e.Target.Checked)} />
+          Show password
+        </label>
+        {error is not null ? <p className="acct-dialog-error" role="alert">{error}</p> : null}
+        <div className="acts">
+          <button type="button" className="abtn" onClick={onClose}>
+            Cancel
+          </button>
+          <button type="submit" className="abtn gold" disabled={busy || !ready || me is null}>
+            {busy ? "…" : text.Submit}
+          </button>
+        </div>
+        <ModeSwitch mode={shown} onSwitch={SwitchMode} />
+      </form>
+    </Dialog>
+  );
+}

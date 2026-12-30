@@ -1,0 +1,24 @@
+/// <summary>Shared hover highlight: hovering a tile, pill or stop lights up every element showing the same place.</summary>
+public sealed record HoverIso(string? Iso, Action<string?> Set);
+
+public sealed partial class HoverIsoContext : Context<HoverIso> {
+  public static HoverIso Default => new(null, _ => { });
+}
+
+Node HoverIsoProvider(Children children) {
+  var (iso, setIso) = UseState<string?>(null);
+  var value = UseMemo(() => new HoverIso(iso, setIso.Invoke), [iso]);
+  return <HoverIsoContext value={value}>{children}</HoverIsoContext>;
+}
+
+public static class HoverIsoHook {
+  /// <summary>Whether `iso` is highlighted, and the mouse handlers that set the highlight.</summary>
+  public static (bool highlighted, Html.HtmlProps hoverProps) UseHoverIso(string? iso) {
+    var hover = HoverIsoContext.Use();
+    if (string.IsNullOrEmpty(iso)) return (false, new());
+    return (hover.Iso == iso, new() {
+      onMouseEnter = Html.onMouseEnter.Of(() => hover.Set(iso)),
+      onMouseLeave = Html.onMouseLeave.Of(() => hover.Set(null)),
+    });
+  }
+}

@@ -1,0 +1,53 @@
+using static GeographyGame.Client.Details.InfoButtonParts;
+
+/// <summary>
+/// The ⓘ in a tile's band corner. Its own button: it never plays, draws or discards the tile it sits on.
+/// 
+/// The tile under it can move while it is pressed (the tile in hand floats, a playable tile lifts on hover), and a
+/// release over another element would turn into a click on the tile. So the button captures the pointer when pressed
+/// and opens on the release, wherever the button has moved to; the click that follows is skipped. A keyboard click
+/// (no pointer) opens it as usual.
+/// </summary>
+Node InfoButton(string name, Action onOpen) {
+  var press = UseRef<(double id, double x, double y)?>();
+
+  return (
+    <button
+      type="button"
+      className="pd-info"
+      title={$"{name} in the guidebook"}
+      aria-label={$"{name} in the guidebook"}
+      onPointerDown={e => {
+        e.StopPropagation();
+        if (e.Button != 0) return;
+        press.Current = (e.PointerId, e.ClientX, e.ClientY);
+        e.CurrentTarget?.SetPointerCapture(e.PointerId);
+      }}
+      onPointerUp={e => {
+        e.StopPropagation();
+        var pressed = press.Current;
+        press.Current = null;
+        if (pressed is var (id, x, y) && id == e.PointerId && Num.Hypot(e.ClientX - x, e.ClientY - y) <= Slop) {
+          onOpen();
+        }
+      }}
+      onPointerCancel={() => {
+        press.Current = null;
+      }}
+      onClick={e => {
+        e.StopPropagation();
+        e.PreventDefault();
+        // a pointer press already opened it on release; only a keyboard click (detail 0) opens it here
+        if (e.Detail == 0) onOpen();
+      }}
+      onKeyDown={e => e.StopPropagation()}
+    >
+      i
+    </button>
+  );
+}
+
+public static class InfoButtonParts {
+  /// <summary>How far the pointer may travel between press and release and still count as a tap.</summary>
+  public const int Slop = 12;
+}

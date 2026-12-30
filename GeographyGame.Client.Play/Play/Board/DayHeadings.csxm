@@ -1,0 +1,20 @@
+/// <summary>A destination day's heading in the route list: full, or morning and afternoon.</summary>
+Node DayHeading(TripDay day) {
+  return (
+    <div className={$"day-heading {(day.Full ? "full" : "")}"}>
+      Day {day.Day}
+      <span>{day.Full ? "Full day" : "Morning · afternoon"}</span>
+    </div>
+  );
+}
+
+/// <summary>A trail or journey day's heading in the route list, with its name and whether the weather has locked it.</summary>
+Node TripDayHeading(TripDayGroup day, string name, bool locked) {
+  return (
+    <div className={$"day-heading {(day.Travel ? "travel" : "")} {(locked ? "locked" : "")}"}>
+      Day {day.Day}
+      {!string.IsNullOrEmpty(name) ? <span>{name}</span> : null}
+      {locked ? <span className="locked-note">Locked by weather</span> : null}
+    </div>
+  );
+}

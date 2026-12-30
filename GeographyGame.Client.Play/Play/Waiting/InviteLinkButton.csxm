@@ -1,0 +1,18 @@
+/// <summary>Copies the game's address to invite others, and says so for a moment.</summary>
+Node InviteLinkButton() {
+  var (copied, setCopied) = UseState(false);
+  async Task Copy() {
+    try {
+      await Window.Navigator.Clipboard.WriteText(Window.Location.Href);
+      setCopied(true);
+      Window.SetTimeout(() => setCopied(false), 2000);
+    } catch {
+      // clipboard blocked: the address bar still has the link
+    }
+  }
+  return (
+    <button type="button" className="btn" onClick={Copy}>
+      {copied ? "Link copied" : "Copy invite link"}
+    </button>
+  );
+}

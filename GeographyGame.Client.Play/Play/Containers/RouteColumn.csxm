@@ -1,0 +1,23 @@
+/// <summary>Left itinerary column: the stop list when open, a slim vertical strip when collapsed. Collapses to the left.</summary>
+Node RouteColumn(bool open, Action onToggle, Node? header, Node? slimHeader) {
+  if (!open) {
+    return (
+      <div className="rcol slim glass" aria-label="Your route">
+        <CollapseToggle open={false} direction={CollapseDirection.Left} onToggle={onToggle} label="route" />
+        {slimHeader}
+        <RouteView variant={RouteVariant.Strip} vertical />
+      </div>
+    );
+  }
+
+  return (
+    <div className="rcol glass" aria-label="Your route">
+      {header is not null ? <div className="rcol-players">{header}</div> : null}
+      <div className="rcol-head">
+        <h3>Your route</h3>
+        <CollapseToggle open direction={CollapseDirection.Left} onToggle={onToggle} label="route" size={IconButtonSize.Small} />
+      </div>
+      <RouteView variant={RouteVariant.List} />
+    </div>
+  );
+}

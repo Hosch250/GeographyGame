@@ -1,0 +1,43 @@
+/// <summary>The account page's dialogs, one open at a time.</summary>
+Node AccountDialogs(AccountDialogKind? open, string name, string? username, Action<string> onSaveName, Action<string> onLeave, Action<AuthMode, string> onAuthDone, Action onClose) {
+  AuthMode? auth = open switch {
+    AccountDialogKind.Login => AuthMode.Login,
+    AccountDialogKind.Register => AuthMode.Register,
+    AccountDialogKind.Password => AuthMode.Password,
+    _ => null,
+  };
+  return (
+    <>
+      <NameDialog key={open == AccountDialogKind.Name ? "open" : "closed"} open={open == AccountDialogKind.Name} name={name} onSave={onSaveName} onClose={onClose} />
+      <AccountDialog
+        open={open == AccountDialogKind.Forget}
+        title="Forget me on this device?"
+        text={
+          <>
+            This browser starts over as a new guest, and this guest's games and stamps can't be brought back.{" "}
+            <b className="acct-accent">Create an account first</b> to keep them.
+          </>
+        }
+        confirm="Forget me"
+        danger
+        onConfirm={async () => onLeave("This browser is a new player now")}
+        onClose={onClose}
+      />
+      <AccountDialog
+        open={open == AccountDialogKind.Logout}
+        title={$"Log out of {(username ?? "your account")}?"}
+        text="This browser plays as a new guest until you log in again. Your account keeps everything."
+        confirm="Log out"
+        onConfirm={async () => onLeave("Logged out")}
+        onClose={onClose}
+      />
+      <AuthDialog
+        key={auth?.ToString() ?? "auth-closed"}
+        open={auth is not null}
+        mode={auth ?? AuthMode.Register}
+        onDone={message => onAuthDone(auth ?? AuthMode.Register, message)}
+        onClose={onClose}
+      />
+    </>
+  );
+}

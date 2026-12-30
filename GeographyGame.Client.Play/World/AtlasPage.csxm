@@ -1,0 +1,15 @@
+/// <summary>/atlas?deck=Europe&amp;place=SVK: the explorable map of every deck. No account or game needed.</summary>
+[Lazy]
+public Node AtlasPage() {
+  var (atlas, error) = AtlasData.UseAtlas();
+  if (atlas is null) {
+    return (
+      <main className="atlas-page">
+        <div className="atlas loading">
+          <div className="atlas-msg">{error is not null ? $"Couldn't load the map: {error}" : "Loading the map…"}</div>
+        </div>
+      </main>
+    );
+  }
+  return <AtlasExplorer atlas={atlas} />;
+}

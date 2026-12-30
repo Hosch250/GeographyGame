@@ -1,0 +1,11 @@
+/// <summary>
+/// At rest only the shown deck's seas (oceans first so the smaller seas sit on top); the All view keeps the water clear.
+/// </summary>
+[Memo]
+Node WaterLayer(Atlas atlas, string? deckId) => (
+  <g className="water">
+    {atlas.Links.Where(link => deckId is not null && link.D.Id == deckId && link.G is { Kind: LinkKind.Water, D: { Length: > 0 } })
+      .OrderByDescending(link => link.D.Tile[link.C].N.Contains("Ocean"))
+      .Select(link => <path key={link.Key} data-td={link.D.Id} data-tc={link.C} d={link.G.D} />)}
+  </g>
+);

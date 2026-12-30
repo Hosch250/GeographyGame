@@ -1,5 +1,5 @@
 // Writes the Guidebook's history entries for every history deck in then.mjs (design/historical-geography.md) to
-// GeographyGame/client/public/destination-facts/<deck>.json, the file the game's guidebook sheet reads:
+// GeographyGame.Client/wwwroot/destination-facts/<deck>.json, the file the game's guidebook sheet reads:
 //   node then-facts.mjs [greece431 ... | empire]
 //
 // Names come from the generated C# decks, so the entries match the tiles the game deals. The text comes from:
@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { THEN, moduleOf } from './then.mjs';
 
 const repo = (path) => fileURLToPath(new URL(`../../${path}`, import.meta.url));
-const OUT = repo('GeographyGame/client/public/destination-facts/');
+const OUT = repo('GeographyGame.Client/wwwroot/destination-facts/');
 
 /** Every tile's name by code, from a generated C# deck: `new("Name", "CODE", …)`. */
 function namesOf(className) {

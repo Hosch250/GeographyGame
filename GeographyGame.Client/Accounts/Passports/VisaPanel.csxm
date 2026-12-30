@@ -1,0 +1,31 @@
+/// <summary>Signing in, out and up: a guest is offered an account, a signed-in player can log out or change their password.</summary>
+Node VisaPanel(string? username, Action<AccountDialogKind> onOpen) {
+  return !string.IsNullOrEmpty(username) ? (
+    <div className="acct-visa">
+      <div className="t">
+        <b>Signed in as {username}</b>
+        Log in with your username and password on any device to play as this account.
+      </div>
+      <button type="button" className="pbtn" onClick={() => onOpen(AccountDialogKind.Logout)}>
+        Log out
+      </button>
+      <button type="button" className="pbtn alt" onClick={() => onOpen(AccountDialogKind.Password)}>
+        Change password
+      </button>
+    </div>
+  ) : (
+    <div className="acct-visa">
+      <div className="t">
+        <b>Visa: keep your passport</b>
+        You're playing as a guest. Create an account to keep your stamps and play on any device; your games so far come
+        with you.
+      </div>
+      <button type="button" className="pbtn" onClick={() => onOpen(AccountDialogKind.Register)}>
+        Create account
+      </button>
+      <button type="button" className="pbtn alt" onClick={() => onOpen(AccountDialogKind.Login)}>
+        Log in
+      </button>
+    </div>
+  );
+}

@@ -1,0 +1,17 @@
+/// <summary>The final board's way on: a new game on the same deck, or back to the lobby, and the other players to befriend.</summary>
+Node GameOverActions(bool? compact) {
+  var game = GameSessionHook.UseGame();
+  var (playAgain, starting) = PlayAgainHook.UsePlayAgain(game.TileSet, game.Mode, game.IsPrivate == true, game.GoalsOn == true);
+  var inGame = game.Players.Any(p => p.IsMe);
+  return (
+    <div className={$"over-acts {(compact == true ? "compact" : "")}"}>
+      <button type="button" className="btn primary" disabled={starting} onClick={playAgain}>
+        {inGame ? "Play again" : "Play this deck"}
+      </button>
+      <Link className="btn" to="/">
+        Lobby
+      </Link>
+      {inGame && compact != true ? <AddFriends gameId={game.Id} /> : null}
+    </div>
+  );
+}

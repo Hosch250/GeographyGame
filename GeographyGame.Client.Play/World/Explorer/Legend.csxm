@@ -1,0 +1,92 @@
+/// <summary>The key for the colour mode, and the line styles under it. It folds down to its heading, to clear the map.</summary>
+Node Legend(Atlas atlas, AtlasDeck? deck, FillMode mode, string? hoverCode, Action<string?> onThemeHi, MonthPlayer months) {
+  var (folded, setFolded) = UseState(false);
+  var action = folded ? "Show the key" : "Hide the key";
+
+  return (
+    <div className={folded ? "glass legend folded" : "glass legend"}>
+      <button type="button" className="fold" aria-expanded={!folded} aria-label={action} title={action} onClick={() => setFolded(!folded)}>
+        <Caret dir={folded ? CaretDirection.Up : CaretDirection.Down} />
+      </button>
+      <ModeKey atlas={atlas} deck={deck} mode={mode} hover={hoverCode is null ? null : atlas.Places.GetValueOrDefault(hoverCode)} onThemeHi={onThemeHi} months={months} />
+      <div className="keys">
+        <span><i />neighbour</span>
+        <span><i className="sea" />sea</span>
+        <span><i className="rv" />river</span>
+        <span><i className="rd" />road</span>
+        <span><i className="rl" />rail</span>
+        <span><i className="r" />route</span>
+      </div>
+    </div>
+  );
+}
+
+Node ModeKey(Atlas atlas, AtlasDeck? deck, FillMode mode, AtlasPlace? hover, Action<string?> onThemeHi, MonthPlayer months) {
+  var month = ClimateFills.Months[months.Month];
+  return mode switch {
+    FillMode.Temperature => (
+      <>
+        <h5>Average temperature · {month}</h5>
+        <ScaleBar stops={ClimateFills.TempStops} ticks={[(-30, "−30°"), (-15, "−15°"), (0, "0°"), (10, "10°"), (20, "20°"), (30, "30 °C")]} mark={hover?.Climate?.T[months.Month]} />
+        <MonthBar months={months} />
+        <p className="lnote">1991–2020 averages over each country, from weather stations where there are any.</p>
+      </>
+    ),
+    FillMode.Rain => (
+      <>
+        <h5>Average rain · {month}</h5>
+        <ScaleBar stops={ClimateFills.MonthRainStops} log ticks={[(4, "4"), (20, "20"), (50, "50"), (100, "100"), (300, "300 mm")]} mark={hover?.Climate?.R[months.Month]} />
+        <MonthBar months={months} />
+        <p className="lnote">1991–2020 averages. Hover a place for its yearly total and its wettest and driest months.</p>
+      </>
+    ),
+    FillMode.Altitude => (
+      <>
+        <h5>Altitude</h5>
+        <ScaleBar stops={Altitude.Stops} ticks={[(0, "0"), (1000, "1,000"), (2000, "2,000"), (4000, "4,000"), (6000, "6,000 m")]} mark={hover is null ? null : Altitude.PlaceHeight(hover.Code)} />
+        <p className="lnote">Height of the land, shaded by its slopes. Hover a place for its typical height. Terrain Tiles (Mapzen): ETOPO1, GMTED2010, SRTM.</p>
+      </>
+    ),
+    FillMode.Zone => <ZoneKey onThemeHi={onThemeHi} />,
+    FillMode.Holiday => <FestivalKey places={atlas.Places.Values.Where(place => deck is null ? place.Decks.Count > 0 : place.Decks.Any(x => x.D == deck))} onThemeHi={onThemeHi} months={months} />,
+    FillMode.Land => <LandKey onThemeHi={onThemeHi} />,
+    _ => <SubregionKey atlas={atlas} deck={deck} onThemeHi={onThemeHi} />,
+  };
+}
+
+/// <summary>A colour bar with its ticks and, for a hovered place, a mark at its value.</summary>
+Node ScaleBar(IReadOnlyList<ColorStop> stops, IReadOnlyList<(int at, string text)> ticks, double? mark, bool log = false) => (
+  <div className="scale">
+    <div className="bar" style={new() { background = ColorScales.Gradient(stops, log) }}>
+      {mark is { } value ? <i style={new() { left = $"{ColorScales.BarPosition(stops, value, log)}%" }} /> : null}
+    </div>
+    <div className="ticks">
+      {ticks.Select(tick => (
+        <span key={tick.text} style={new() { left = $"{ColorScales.BarPosition(stops, tick.at, log)}%" }}>
+          {tick.text}
+        </span>
+      ))}
+    </div>
+  </div>
+);
+
+/// <summary>The month slider, with a button that plays through the year.</summary>
+Node MonthBar(MonthPlayer months) {
+  var (month, setMonth, playing, setPlaying) = months;
+  var action = playing ? "Pause" : "Play the year";
+
+  void Pick(int next) {
+    setMonth(next);
+    setPlaying(false);
+  }
+
+  return (
+    <div className="months">
+      <button type="button" className="play" aria-label={action} title={action} onClick={() => setPlaying(!playing)}>
+        {playing ? "❚❚" : "▶"}
+      </button>
+      <input type="range" min={0} max={11} step={1} value={month} aria-label="Month" aria-valuetext={ClimateFills.Months[month]} onChange={e => Pick(int.Parse(e.Target.Value))} />
+      <span className="mname">{ClimateFills.Months[month]}</span>
+    </div>
+  );
+}

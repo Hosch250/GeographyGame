@@ -1,0 +1,167 @@
+using static GeographyGame.Client.Details.AtAGlanceParts;
+
+Node Row(string label, Children children) {
+  return (
+    <div className="pd-row">
+      <dt>{label}</dt>
+      <dd>{children}</dd>
+    </div>
+  );
+}
+
+Node SimilarArea(SimilarPlace place, bool first, Action<string>? onSelectPlace) {
+  return (
+    <>
+      {first ? "About" : "about"} the size of{" "}
+      {onSelectPlace is not null ? (
+        <button type="button" className="pd-link" title={$"{place.Name} in the guidebook"} onClick={() => onSelectPlace(place.Code)}>
+          {place.Name}
+        </button>
+      ) : (
+        place.Name
+      )}
+    </>
+  );
+}
+
+/// <summary>The almanac box after the blurb: capital, size, languages, money and clocks. Rows without data are left out.</summary>
+Node AtAGlance(CountryFacts facts, Profile profile, Action<string>? onSelectPlace) {
+  var sources = facts.Sources;
+  var capital = profile.Capital;
+  var area = profile.Area;
+  var density = profile.Density;
+  var languages = profile.Languages;
+  var currency = profile.Currency;
+  var timeZones = profile.TimeZones;
+  var callingCode = profile.CallingCode;
+  var webDomain = profile.WebDomain;
+  var deckRanks = profile.DeckRanks;
+
+  Node?[] rows = [
+    (capital is not null ? (
+      <Row key="capital" label={CapitalParts(capital.Name).Count > 1 ? "Capitals" : "Capital"}>
+        {CapitalParts(capital.Name).Select((part, i) => (
+          <span key={i} className="pd-line">
+            <b>{part.main}</b>
+            {!string.IsNullOrEmpty(part.aside) ? <span className="pd-aside"> ({part.aside})</span> : null}
+            {i == CapitalParts(capital.Name).Count - 1 ? <SourceRef index={capital.Source} sources={sources} /> : null}
+          </span>
+        ))}
+        {!string.IsNullOrEmpty(capital.Note) ? <span className="pd-note">{capital.Note}.</span> : null}
+      </Row>
+    ) : null),
+    (area is not null ? (
+      <Row key="area" label="Area">
+        <b>{FactFormat.FmtArea(area.Value)}</b>
+        {area.Year is not null ? <span className="pd-meta"> · {area.Year}</span> : null}
+        <SourceRef index={area.Source} sources={sources} />
+        {(deckRanks.Area is not null || deckRanks.SimilarArea is not null) ? (
+          <span className="pd-note">
+            {deckRanks.Area is not null ? AreaRankText(deckRanks.Area) : null}
+            {deckRanks.Area is not null && deckRanks.SimilarArea is not null ? ", " : null}
+            {deckRanks.SimilarArea is not null ? (
+              <SimilarArea place={deckRanks.SimilarArea} first={deckRanks.Area is null} onSelectPlace={onSelectPlace} />
+            ) : null}
+          </span>
+        ) : null}
+      </Row>
+    ) : null),
+    (density is not null ? (
+      <Row key="density" label="Density">
+        <b>{FactFormat.FmtDensity(density.Value)}</b>
+        <span className="pd-meta">
+          {" "}
+          · {density.Year is not null ? $"{density.Year.Value}, " : ""}from population and area
+        </span>
+      </Row>
+    ) : null),
+    (languages is not null && languages.Items.Count > 0 ? (
+      <Row key="languages" label={languages.Items.Count > 1 ? "Languages" : "Language"}>
+        <span className="pd-inline">
+          {languages.Items.Select(item => (
+            <span key={item.Name}>
+              <bdi>{item.Name}</bdi>
+              {item.Share is not null ? <span className="pd-aside"> {item.Share}%</span> : null}
+            </span>
+          ))}
+        </span>
+        {languages.Year is not null ? <span className="pd-meta"> · {languages.Year}</span> : null}
+        <SourceRef index={languages.Source} sources={sources} />
+      </Row>
+    ) : null),
+    (currency is not null && currency.Items.Count > 0 ? (
+      <Row key="currency" label={currency.Items.Count > 1 ? "Currencies" : "Currency"}>
+        <span className="pd-inline">
+          {currency.Items.Select(item => (
+            <span key={item.Name}>
+              <bdi>{item.Name}</bdi>
+              {!string.IsNullOrEmpty(item.Code) ? <span className="pd-aside"> {item.Code}</span> : null}
+            </span>
+          ))}
+        </span>
+        <SourceRef index={currency.Source} sources={sources} />
+      </Row>
+    ) : null),
+    (timeZones is not null ? (
+      <Row key="time" label="Time zone">
+        <b>{timeZones.Capital}</b>
+        {timeZones.Count is not null && timeZones.Count > 1 ? (
+          <span className="pd-aside"> in the capital · {timeZones.Count} zones in all</span>
+        ) : null}
+        <SourceRef index={timeZones.Source} sources={sources} />
+        {!string.IsNullOrEmpty(timeZones.Note) && SayMore(timeZones.Note) ? <span className="pd-note">{timeZones.Note}</span> : null}
+      </Row>
+    ) : null),
+    ((callingCode is not null || webDomain is not null) ? (
+      <Row key="codes" label="Codes">
+        <span className="pd-codes">
+          {callingCode is not null ? (
+            <span>
+              <span className="pd-aside">phone </span>
+              {callingCode.Value}
+              <SourceRef index={callingCode.Source} sources={sources} />
+            </span>
+          ) : null}
+          {webDomain is not null ? (
+            <span>
+              <span className="pd-aside">web </span>
+              {webDomain.Value}
+              <SourceRef index={webDomain.Source} sources={sources} />
+            </span>
+          ) : null}
+        </span>
+      </Row>
+    ) : null),
+  ];
+
+  if (rows.All(row => row is null)) {
+    return null;
+  }
+  return (
+    <section className="pd-sec">
+      <h4>At a glance</h4>
+      <dl className="pd-facts">{rows}</dl>
+    </section>
+  );
+}
+
+public static class AtAGlanceParts {
+  /// <summary>"Pretoria (administrative capital); Cape Town (legislative capital)" → one line per capital, the aside dimmed.</summary>
+  public static IReadOnlyList<(string main, string? aside)> CapitalParts(string name) {
+    return Regex.Split(name, @";\s*|(?<=\)),\s*").Where(part => part != "").Select(part => {
+      var match = Regex.Match(part, @"^([^(]+?)\s*\((.+)\)\.?$");
+      var main = match.Success ? match.Groups[1].Value : part;
+      return (char.ToUpperInvariant(main[0]) + main[1..], match.Success ? match.Groups[2].Value : null);
+    }).ToList();
+  }
+
+  public static string AreaRankText(Rank place) {
+    var (rank, of) = (place.Place, place.Of);
+    if (rank == 1) return $"Largest of {of} in this deck";
+    if (rank == of) return $"Smallest of {of} in this deck";
+    return $"{FactFormat.Ordinal(rank)} largest of {of} in this deck";
+  }
+
+  /// <summary>A note that only repeats the count ("Canada has six time zones.") adds nothing.</summary>
+  public static bool SayMore(string note) => !Regex.IsMatch(note, @"^[^,;]* has \w+ time zones\.?$");
+}

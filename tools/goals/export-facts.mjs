@@ -2,8 +2,8 @@
 // facts the goal cards read, so the engine judges goals against exactly what players can look up.
 //
 // Sources, all as the client ships them:
-//   client/public/country-facts/<deck>.json  population, cities, area, elevation, trade, money, ranks…
-//   client/public/atlas/decks.json           climate normals, national days and landscapes (themes)
+//   GeographyGame.Client/wwwroot/country-facts/<deck>.json  population, cities, area, elevation, trade, money, ranks…
+//   GeographyGame.Client/wwwroot/atlas/decks.json           climate normals, national days and landscapes (themes)
 //   client/src/atlas/holidays/catalog.ts     each place's two biggest festivals (the PICKS table)
 //
 // Run with `node tools/goals/export-facts.mjs` after the facts or a deck change, then rerun the tuner (tools/goals).

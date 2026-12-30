@@ -1,0 +1,16 @@
+using static GeographyGame.Client.Play.Pieces.PilesParts;
+
+/// <summary>The deck and the three discard piles, wired to the game actions.</summary>
+Node Piles(int width, bool @short = false, bool tapToPreview = false) {
+  return (
+    <div className={$"piles {(@short ? "short" : "")}"}>
+      {Sources.Select(source => (
+        <Pile key={source} source={source} width={width} short={@short} tapToPreview={tapToPreview} />
+      ))}
+    </div>
+  );
+}
+
+public static class PilesParts {
+  public static readonly IReadOnlyList<DrawFrom> Sources = [DrawFrom.Deck, DrawFrom.Discard1, DrawFrom.Discard2, DrawFrom.Discard3];
+}

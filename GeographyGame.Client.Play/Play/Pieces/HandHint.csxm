@@ -1,0 +1,45 @@
+public enum HintVariant {
+  /// <summary>
+  /// Desktop: what you hold, where it came from and what it borders; with an empty hand, the discard you are previewing,
+  /// or what to do next.
+  /// </summary>
+  Full,
+  /// <summary>The mobile action bar: the hand tile with a two-line hint.</summary>
+  Compact,
+}
+
+/// <summary>What the tile in hand is good for.</summary>
+Node HandHint(HintVariant variant, Action? onOpenLinks) {
+  var turn = TurnHook.UseTurn();
+  var peek = PeekHook.UsePeek().Peek;
+  var source = HandSourceHook.UseHandSource();
+  var hand = turn.Hand;
+
+  if (variant == HintVariant.Compact) {
+    return <CompactHint onOpenLinks={onOpenLinks} />;
+  }
+  if (hand is not null) {
+    return <TileDetails tile={hand} kicker={source} instruction={HintText.Instruction(turn, false)} />;
+  }
+  if (peek is not null) {
+    return <TileDetails tile={peek.Tile} kicker={$"Top of Discard {peek.Pile + 1}"} pile={peek.Pile} />;
+  }
+
+  return (
+    <div className="hand-details">
+      <div className="hd-kicker">In hand</div>
+      <WeatherNote />
+      <p className="hd-next">{HintText.Instruction(turn, false)}</p>
+      {turn.Finished ? <GameOverActions /> : null}
+      {turn.CanDraw ? (
+        <p className="hd-tip">
+          {turn.Trip is not null
+            ? "Hover a discard pile to see what it links to and which of your open slots it could take before you take it."
+            : turn.Destination is not null
+              ? "Hover a discard pile to see what it links to and which of your slots it fits before you take it."
+              : "Hover a discard pile to see what it borders before you take it."}
+        </p>
+      ) : null}
+    </div>
+  );
+}

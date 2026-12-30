@@ -1,0 +1,76 @@
+using static GeographyGame.Client.Home.Tours.TourLevelParts;
+
+/// <summary>
+/// One level of the tree. The world hangs the continents off a globe; a deck's level has the deck at the top and
+/// lines down to clouds of the decks inside it (countries, cities, trails, journeys), in staggered rows. A deck with
+/// decks inside opens its own level; any deck shows its details.
+/// </summary>
+Node TourLevel(Tour tour, GameMode mode, string at, string selected, IReadOnlySet<string> fresh, double width, LevelMotion motion, Action<string, HtmlElement?> onPick, Action<string> onGo) {
+  var top = at == "world" ? null : tour.ById[at];
+  var layout = LevelLayout.LayoutLevel(GroupsOf(tour, top), width, id => tour.ChildrenOf(id).Count > 0);
+  var (parentX, clouds, height) = layout;
+  bool Live(TourNode d) => mode == GameMode.FreePlay || d.Visa || d.Played > 0;
+  // a new deck pulses where it sits and on the cards that lead to it, such as a country holding a new city
+  bool HoldsFresh(string id) => fresh.Contains(id) || tour.Inside(id).Any(d => fresh.Contains(d.Id));
+  var sm = top is not null ? tour.Summary(top.Id, mode) : null;
+  var starts = clouds.Select((_, g) => clouds.Take(g).Sum(c => c.Decks.Count)).ToList();
+
+  return (
+    <div className={$"lvl {ZoomClass(motion.Zoom)}"} style={new() { transformOrigin = motion.Origin }}>
+      <LevelNav tour={tour} top={top} onGo={onGo} />
+      {top is not null && sm is not null && mode != GameMode.FreePlay ? (
+        <p className="lvl-lead">
+          {sm.Stamped} of {sm.Built} decks inside {top.Name} stamped
+          {sm.ToPlay > 0 ? (
+            <>
+              {" · "}
+              <b>{sm.ToPlay} with a visa to play</b>
+            </>
+          ) : null}
+        </p>
+      ) : null}
+      <div className="stage" style={new() { height = height }}>
+        <svg className="lines" width="100%" height={height} aria-hidden="true">
+          {clouds.Select(cloud => {
+            var anyLive = cloud.Decks.Any(Live);
+            var color = anyLive ? (top is not null ? tour.ColorOf(top) : "#4f7fd1") : "#3a4f6e";
+            return <Cloud key={cloud.Title} cloud={cloud} parentX={parentX} live={anyLive} color={color} />;
+          })}
+        </svg>
+        <LevelTop tour={tour} mode={mode} top={top} x={parentX} selected={top is not null && selected == top.Id} onPick={onPick} />
+        {clouds.SelectMany((cloud, g) => cloud.Decks.Select((d, k) => (
+            <LevelNode
+              key={d.Id}
+              tour={tour}
+              mode={mode}
+              node={d}
+              x={cloud.Points[k].X}
+              y={cloud.Points[k].Y}
+              i={starts[g] + k}
+              selected={selected == d.Id}
+              fresh={HoldsFresh(d.Id)}
+              onPick={onPick}
+            />
+          )))}
+      </div>
+    </div>
+  );
+}
+
+public static class TourLevelParts {
+  public static string ZoomClass(LevelZoom zoom) => zoom switch { LevelZoom.In => "zoom-in", LevelZoom.Out => "zoom-out", _ => "" };
+
+  /// <summary>A level's decks by kind, one cloud each; the world has just the continents.</summary>
+  public static IReadOnlyList<(string, IReadOnlyList<TourNode>)> GroupsOf(Tour tour, TourNode? top) {
+    if (top is null) return [(tour.Era == Era.Then ? "Regions" : "Continents", tour.Continents)];
+    var items = tour.ChildrenOf(top.Id);
+    (string, IReadOnlyList<TourNode>)[] groups = [
+        ("Empires", items.Where(d => d.Kind == TourDeckKind.Empire).ToList()),
+        ("Countries", items.Where(d => d.Kind == TourDeckKind.Country).ToList()),
+        ("Cities", items.Where(d => d.Kind == TourDeckKind.City).ToList()),
+        ("Trails", items.Where(d => d.Kind == TourDeckKind.Trail).ToList()),
+        ("Journeys", items.Where(d => d.Kind == TourDeckKind.Journey).ToList()),
+      ];
+    return groups.Where(pair => pair.Item2.Count != 0).ToList();
+  }
+}

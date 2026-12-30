@@ -1,0 +1,146 @@
+/// <summary>A note over a row of chips.</summary>
+Node NoteChips(string note, Children children) {
+  return (
+    <>
+      <p className="note">{note}</p>
+      <div className="chips">{children}</div>
+    </>
+  );
+}
+
+/// <summary>A Home turf tier: the ladder of tiers, the decks it was earned for, and the current run.</summary>
+Node HomeTurf(AchievementItem item, IReadOnlyList<AchievementItem> items) {
+  var def = item.Def;
+  var progress = item.Progress;
+  return (
+    <>
+      <div className="ladder">
+        {AchievementCatalog.Tiers.Select((t, i) => {
+          var got = items.FirstOrDefault(x => x.Def.Id == t.Id)?.Earned;
+          return (
+            <span key={t.Id} className="ladder-step">
+              {i > 0 ? (
+                <span className="arrow" aria-hidden="true">
+                  →
+                </span>
+              ) : null}
+              <span className={$"rung{(got is not null ? " got" : "")}{(t.Id == def.Id ? " here" : "")}"}>
+                {t.Icon} {t.Name}
+                <small>{t.Need} in a row</small>
+              </span>
+            </span>
+          );
+        })}
+      </div>
+      {item.Decks.Count > 0 ? (
+        <NoteChips note="Earned for:">
+          {item.Decks.Select(e => (
+            <span key={e.GameId}>
+              <b>{AchievementModel.DeckLabel(e.Deck!.Value)}</b> · {AchievementModel.FormatDay(e.On)}
+            </span>
+          ))}
+        </NoteChips>
+      ) : null}
+      {progress?.Deck is not null ? (
+        <p className="run">
+          Current run: {AchievementModel.DeckLabel(progress.Deck.Value)}, {progress.Have} in a row
+        </p>
+      ) : null}
+    </>
+  );
+}
+
+/// <summary>What else there is to know about one achievement, if anything.</summary>
+Node Extra(AchievementItem item, IReadOnlyList<AchievementItem> items, AchievementHints hints) {
+  var def = item.Def;
+  var earned = item.Earned;
+  var progress = item.Progress;
+  if (def.Need is not (null or 0)) return <HomeTurf item={item} items={items} />;
+  if (def.PerDeck == true && item.Decks.Count > 0) {
+    return (
+      <NoteChips note="Earned for:">
+        {item.Decks.Select(e => (
+          <span key={e.GameId}>
+            <b>{AchievementModel.DeckLabel(e.Deck!.Value)}</b> · {e.Why ?? AchievementModel.FormatDay(e.On)}
+          </span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.Id == "triple") {
+    return (
+      <NoteChips note="The three trails:">
+        {AchievementCatalog.TripleCrown.Select(t => (
+          <span key={t.Id}>
+            {t.Icon} <b>{t.Name}</b> · {progress?.Done?.Contains(t.Id) == true || earned is not null ? "won" : "coming later"}
+          </span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.Id == "early" || def.Id == "owl") {
+    return (
+      <NoteChips note="Possible in these decks:">
+        {(def.Id == "early" ? hints.EarlyBird : hints.NightOwl).Select(t => (
+          <span key={t}>{AchievementModel.DeckLabel(t)}</span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.Id == "dawn") {
+    return (
+      <NoteChips note="Pairs that border each other:">
+        {hints.DawnToDusk.Select(p => (
+          <span key={p.TileSet}>
+            <b>{AchievementModel.DeckLabel(p.TileSet)}</b> · {p.Morning} → {p.Evening}
+          </span>
+        ))}
+      </NoteChips>
+    );
+  }
+  if (def.Id == "tmpl" && progress?.Done?.Count is not (null or 0)) return <p className="note">Won with template {string.Join(" and ", progress.Done)} so far.</p>;
+  return null;
+}
+
+/// <summary>How to earn an achievement, when it was earned, and what's done so far, in a dialog.</summary>
+Node AchievementDetail(AchievementItem item, IReadOnlyList<AchievementItem> items, AchievementHints hints, Action onClose) {
+  var def = item.Def;
+  var earned = item.Earned;
+  var progress = item.Progress;
+  var locked = earned is null;
+  var hidden = def.Secret == true && locked;
+  var cat = AchievementCatalog.CategoryOf(def);
+
+  return (
+    <Dialog className="ach-detail" aria-labelledby="ach-detail-title" onClose={onClose}>
+      <div className="detail" style={new() { ["--c"] = cat.Color }}>
+        <div className="detail-top">
+          <Medal def={def} locked={locked} />
+          <div>
+            <div className="cat">{cat.Name}</div>
+            <h3 id="ach-detail-title">{hidden == true ? "A secret achievement" : def.Name}</h3>
+          </div>
+        </div>
+        {earned is not null ? (
+          <p className="earned-on">
+            ✓ Earned {AchievementModel.FormatDay(earned.On)}
+            {!string.IsNullOrEmpty(earned.Why) && def.Need is null or 0 && def.PerDeck != true ? $": {earned.Why}" : ""}
+          </p>
+        ) : progress is not null && def.Need is null or 0 ? (
+          <p className="earned-on so-far">
+            {progress.Have} of {progress.Need} so far
+          </p>
+        ) : null}
+        <p className="how">
+          {hidden == true ? "It's a surprise. It turns up when you do something unusual in a game." : def.How}
+        </p>
+        {hidden != true ? <Extra item={item} items={items} hints={hints} /> : null}
+        <div className="acts">
+          <button type="button" autoFocus onClick={onClose}>
+            Close
+          </button>
+        </div>
+      </div>
+    </Dialog>
+  );
+}

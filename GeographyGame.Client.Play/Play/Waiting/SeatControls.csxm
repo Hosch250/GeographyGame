@@ -1,0 +1,83 @@
+/// <summary>
+/// The waiting room's own controls: your name (renamed once seated), join, leave, the invite link, and for the host,
+/// start, with what start still needs. `joinTemplate` is the itinerary a visitor picked in a destination game.
+/// </summary>
+Node SeatControls(int? joinTemplate) {
+  var game = GameSessionHook.UseGame();
+  var gameSessionContext = GameSessionHook.UseSession();
+  var run = gameSessionContext.Run;
+  var busy = gameSessionContext.Busy;
+  var userState = UserHook.UseUser();
+  var user = userState.Me;
+  var setName = userState.SetName;
+  var navigation = Routing.UseNavigation();
+
+  var meIndex = game.Players.FindIndex(p => p.IsMe);
+  var inGame = meIndex != -1;
+  var isHost = meIndex == 0;
+  var full = game.Players.Count >= game.MaxPlayers;
+  // the host took this visitor out of the waiting room; the server won't let them join again
+  var removed = !inGame && game.RemovedMe == true;
+  var canStart = isHost && game.Players.Count >= game.MinPlayers;
+  var missing = game.MinPlayers - game.Players.Count;
+  // destination games: the server requires a template to join
+  var needsTemplate = game.Destination is not null && joinTemplate is null;
+
+  var (draftName, setDraftName) = UseState(user?.Name ?? "");
+  var currentName = inGame ? game.Players[meIndex].Name : (user?.Name ?? "");
+  var nameChanged = draftName.Trim() != currentName && draftName.Trim() != "";
+
+  async Task Join() {
+    var name = draftName.Trim();
+    if (await run(api => api.JoinGame(game.Id, name, game.Destination is not null ? (joinTemplate ?? null) : (int?)null)) is not null) setName(name);
+  }
+  async Task Rename() {
+    var name = draftName.Trim();
+    if (await run(api => api.ChangeName(game.Id, name)) is not null) setName(name);
+  }
+  async Task Leave() {
+    if (await run(api => api.LeaveGame(game.Id)) is not null) navigation.To("/");
+  }
+
+  return (
+    <>
+      {!removed ? (
+        <label className="row">
+          <input className="field" value={draftName} maxLength={40} placeholder="Your name" aria-label="Your name" onChange={e => setDraftName(e.Target.Value)} />
+          {inGame ? (
+            <button type="button" className="btn" disabled={busy || !nameChanged} onClick={Rename}>
+              Rename
+            </button>
+          ) : null}
+        </label>
+      ) : null}
+
+      <div className="row">
+        {removed ? <p>The host removed you from this game.</p> : null}
+        {!inGame && !removed ? (
+          <button type="button" className="btn primary" disabled={busy || full || user is null || needsTemplate} onClick={Join}>
+            {full ? "Game is full" : needsTemplate ? "Pick a template to join" : "Join game"}
+          </button>
+        ) : null}
+        {isHost ? (
+          <button type="button" className="btn primary" disabled={busy || !canStart} onClick={() => run(api => api.StartGame(game.Id))}>
+            Start game
+          </button>
+        ) : null}
+        {inGame && !isHost ? <p>Waiting for the host to start…</p> : null}
+        {!removed ? <InviteLinkButton /> : null}
+        {inGame ? (
+          <button type="button" className="btn" disabled={busy} onClick={Leave}>
+            Leave
+          </button>
+        ) : null}
+      </div>
+      {isHost && missing > 0 ? (
+        <p className="start-why">
+          Start needs {missing == 1 ? "one more player" : $"{missing} more players"}. Share the invite link, or add a bot to an open
+          seat.
+        </p>
+      ) : null}
+    </>
+  );
+}

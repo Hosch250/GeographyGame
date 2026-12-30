@@ -1,0 +1,16 @@
+/// <summary>Zoom in, zoom out, and fit the deck.</summary>
+Node ZoomControls(Ref<MapHandle> map) {
+  return (
+    <div className="glass zoom">
+      <button type="button" title="Zoom in" onClick={() => map.Current?.ZoomBy(1.6)}>
+        +
+      </button>
+      <button type="button" title="Zoom out" onClick={() => map.Current?.ZoomBy(1 / 1.6)}>
+        −
+      </button>
+      <button type="button" title="Fit deck" onClick={() => map.Current?.Home()}>
+        ⌂
+      </button>
+    </div>
+  );
+}

@@ -1,0 +1,33 @@
+/// <summary>One row of the itinerary list: number, locator map, name, subregion and the swap hint.</summary>
+Node RouteStop(Tile? tile, int index, bool target, bool? borders, Tile? hand, bool? misfit, string? label, Action? onClick) {
+  var game = GameSessionHook.UseGame();
+  var (highlighted, hoverProps) = HoverIsoHook.UseHoverIso(tile?.Iso);
+  var info = tile is not null ? GameGeo.GamePlaceInfo(game, tile) : null;
+  var (_, openPlace) = PlaceParamHook.UsePlaceParam();
+  var longPress = LongPressHook.UseLongPress(tile is not null ? () => openPlace(tile.Iso) : null);
+  var handName = hand is not null ? GameGeo.GamePlaceInfo(game, hand).Name : "";
+  var className = new[] { "stop", tile is not null ? "" : "empty", target ? "target" : "", borders == true ? "borders" : "", misfit == true ? "misfit" : "", highlighted ? "hl" : "", !string.IsNullOrEmpty(label) ? "labelled" : "" }.Classes();
+  var style = new Style { ["--band"] = info?.Subregion.Color };
+
+  var content = (
+    <>
+      <div className="stop-n">{label ?? $"{index + 1}"}</div>
+      <div className={$"stop-map {(info?.Transport == true ? "link" : "")}"}>{tile is not null ? <Locator tile={tile} /> : "—"}</div>
+      <div className="stop-meta">
+        <b>{info is not null ? info.Name : "Empty stop"}</b>
+        <span>{info is not null ? info.Subregion.Name : " "}</span>
+      </div>
+      <div className="stop-swap">{target && hand is not null ? $"{(tile is not null ? "⇄" : "+")} {handName}" : borders == true ? "Borders" : ""}</div>
+    </>
+  );
+
+  return onClick is not null ? (
+    <button type="button" className={className} style={style} onClick={onClick} {...hoverProps} {...longPress}>
+      {content}
+    </button>
+  ) : (
+    <div className={className} style={style} {...hoverProps} {...longPress}>
+      {content}
+    </div>
+  );
+}

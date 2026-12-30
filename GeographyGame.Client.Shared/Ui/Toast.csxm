@@ -1,0 +1,14 @@
+/// <summary>Whether a message tells of a problem; screen readers read an error out at once.</summary>
+public enum ToastTone { Notice, Error }
+
+/// <summary>A short message at the bottom of the screen; a click dismisses it, and so does time when `ms` is set.</summary>
+public Node Toast(string? message, Action onDismiss, ToastTone tone = ToastTone.Notice, int? ms = null, string? className = null) {
+  UseEffect(() => message is not null && ms is { } time ? Window.SetTimeout(onDismiss, time) : null, [message, ms, onDismiss]);
+
+  if (string.IsNullOrEmpty(message)) return null;
+  return (
+    <div className={new[] { "toast", tone == ToastTone.Error ? "error" : "notice", className }.Classes()} role={tone == ToastTone.Error ? "alert" : "status"} onClick={onDismiss}>
+      {message}
+    </div>
+  );
+}

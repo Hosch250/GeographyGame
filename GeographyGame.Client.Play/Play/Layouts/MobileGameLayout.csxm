@@ -1,0 +1,53 @@
+/// <summary>The closed sheet's goal line: the chip on any tab, or the compact card on the Goal tab.</summary>
+Node MobileGoalPeek(bool? chip) {
+  var goal = GameSessionHook.UseGame().Me?.Goal;
+  if (goal is null) return chip == true ? null : <GoalPanelBody />;
+  return chip == true ? <GoalCard goal={goal} variant={GoalCardVariant.Chip} /> : <GoalCard goal={goal} variant={GoalCardVariant.Compact} noLookIn />;
+}
+
+/// <summary>Mobile "Itinerary sheet": avatars and status on top, a bottom sheet with tabs, a floating action bar.</summary>
+Node MobileGameLayout() {
+  var (prefs, change) = LayoutPrefsHook.UseLayoutPrefs(ViewState.Mobile);
+  var game = GameSessionHook.UseGame();
+
+  return (
+    <>
+      <GameBackdrop />
+      <div className="mob-top">
+        <PlayerList style={PlayerListStyle.Avatars} />
+        <MapModeControl />
+        <GuideLink />
+        <ThemeToggle className="game-theme" />
+        <TurnStatus short pill />
+      </div>
+      <div className="mob-deck">
+        <DeckChip />
+      </div>
+      <BottomSheet
+        open={prefs.SheetOpen}
+        onToggle={() => change(p => p with { SheetOpen = !p.SheetOpen })}
+        tab={prefs.SheetTab == SheetTab.Goal && game.GoalsOn != true ? SheetTab.Route : prefs.SheetTab}
+        goals={game.GoalsOn == true}
+        onTab={tab => change(p => p with { SheetTab = tab })}
+      >
+        {prefs.SheetTab == SheetTab.Goal && game.GoalsOn == true ? (
+          prefs.SheetOpen ? (
+            <GoalPanelBody />
+          ) : (
+            <MobileGoalPeek />
+          )
+        ) : prefs.SheetTab == SheetTab.Activity ? (
+          <ActivityFeed limit={prefs.SheetOpen ? (int?)null : 2} />
+        ) : prefs.SheetOpen ? (
+          <RouteView variant={RouteVariant.List} compact />
+        ) : (
+          <div className="mob-peek">
+            <RouteView variant={RouteVariant.Strip} />
+            <MobileGoalPeek chip />
+          </div>
+        )}
+      </BottomSheet>
+      <ActionBar />
+    </>
+  );
+}

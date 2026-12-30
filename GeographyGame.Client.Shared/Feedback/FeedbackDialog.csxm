@@ -1,0 +1,139 @@
+using static GeographyGame.Client.Feedback.FeedbackDialogParts;
+
+/// <summary>How far sending a note is.</summary>
+public enum SendState { Idle, Sending, Sent }
+
+/// <summary>What's shown once it's sent.</summary>
+Node Thanks(Action onDone) {
+  return (
+    <div className="feedback-sent">
+      <span aria-hidden="true">🙏</span>
+      <h2 id="feedback-title">Thanks!</h2>
+      <p>Your feedback was sent. It's read by the person who makes Geo.Games.</p>
+      <div className="actions">
+        <button type="button" className="btn-gold" onClick={onDone} autoFocus>
+          Done
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/// <summary>Bug, wrong fact, idea or other.</summary>
+Node KindPicker(FeedbackKind kind, Action<FeedbackKind> onKind) {
+  return (
+    <div className="feedback-kinds" role="radiogroup" aria-label="Kind of feedback">
+      {Kinds.Select(k => (
+        <button key={k.id} type="button" role="radio" aria-checked={kind == k.id} className="feedback-kind" onClick={() => onKind(k.id)}>
+          {k.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/// <summary>
+/// A modal form for sending feedback. `context` names the place it's about when opened from a details sheet. Rendered
+/// into the body, so it isn't clipped or restyled by the panel that opened it.
+/// </summary>
+public Node FeedbackDialog(bool open, FeedbackContext? context, Action onClose) {
+  var user = UserHook.UseUser();
+  var me = user.Me;
+  var textRef = UseRef<HtmlTextAreaElement>();
+  var (kind, setKind) = UseState(!string.IsNullOrEmpty(context?.Place) ? FeedbackKind.WrongFact : FeedbackKind.Idea);
+  var (message, setMessage) = UseState("");
+  var (sending, setSending) = UseState(SendState.Idle);
+  var (error, setError) = UseState<string?>(null);
+
+  void Close() {
+    onClose();
+    // a sent note leaves the form fresh for the next one
+    if (sending == SendState.Sent) {
+      setMessage("");
+      setSending(SendState.Idle);
+    }
+    setError(null);
+  }
+
+  async Task Submit(SubmitEvent ev) {
+    ev.PreventDefault();
+    if (me is null || string.IsNullOrEmpty(message.Trim()) || sending == SendState.Sending) return;
+    setSending(SendState.Sending);
+    setError(null);
+    try {
+      await FeedbackCalls.Send(kind, message.Trim(), me.Name, $"{Window.Location.Pathname}{Window.Location.Search}", context);
+      setSending(SendState.Sent);
+    } catch (Exception e) {
+      setSending(SendState.Idle);
+      setError(e.Message);
+    }
+  }
+
+  return (
+    <Dialog
+      open={open}
+      portal
+      className="feedback-dialog"
+      aria-labelledby="feedback-title"
+      onClose={Close}
+      onOpen={() => textRef.Current?.Focus()}
+    >
+      {sending == SendState.Sent ? (
+        <Thanks onDone={Close} />
+      ) : (
+        <form onSubmit={Submit}>
+          <h2 id="feedback-title">Send feedback</h2>
+          {!string.IsNullOrEmpty(context?.Place) ? (
+            <p>
+              About <b>{context.PlaceName ?? context.Place}</b>. Tell us what's wrong or missing in its details.
+            </p>
+          ) : (
+            <p>Found a bug, a wrong fact or have an idea? Tell us.</p>
+          )}
+          <KindPicker kind={kind} onKind={setKind} />
+          <textarea
+            ref={textRef}
+            aria-label="Your feedback"
+            value={message}
+            maxLength={MaxLength}
+            rows={6}
+            placeholder={Placeholder(kind)}
+            onChange={ev => setMessage(ev.Target.Value)}
+          />
+          <div className="feedback-meta">
+            <span>{!string.IsNullOrEmpty(me?.Name) ? $"Sent as {me.Name}" : "Sent without a name"}</span>
+            <span>
+              {message.Length} / {MaxLength}
+            </span>
+          </div>
+          {!string.IsNullOrEmpty(error) ? (
+            <p className="feedback-error" role="alert">
+              {error}
+            </p>
+          ) : null}
+          <div className="actions">
+            <button type="button" className="btn-ghost" onClick={Close}>
+              Cancel
+            </button>
+            <button type="submit" className="btn-gold" disabled={me is null || string.IsNullOrEmpty(message.Trim()) || sending == SendState.Sending}>
+              {sending == SendState.Sending ? "Sending…" : "Send"}
+            </button>
+          </div>
+        </form>
+      )}
+    </Dialog>
+  );
+}
+
+internal static class FeedbackDialogParts {
+  public const int MaxLength = 2000;
+
+  public static readonly IReadOnlyList<(FeedbackKind id, string label)> Kinds =
+    [(FeedbackKind.Bug, "🐞 Something's broken"), (FeedbackKind.WrongFact, "📍 A fact is wrong"), (FeedbackKind.Idea, "💡 Idea"), (FeedbackKind.Other, "💬 Other")];
+
+  public static string Placeholder(FeedbackKind kind) => kind switch {
+    FeedbackKind.WrongFact => "What's wrong, and what should it say? A source helps.",
+    FeedbackKind.Bug => "What happened, and what did you expect?",
+    _ => "What's on your mind?",
+  };
+}

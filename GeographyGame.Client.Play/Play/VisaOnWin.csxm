@@ -1,0 +1,54 @@
+/// <summary>The decks a win opened, in the tree they're in.</summary>
+public sealed record VisaCard(Tour Tour, TourNode From, IReadOnlyList<TourNode> Decks);
+
+/// <summary>
+/// When the player wins a Grand Tour game that opens new decks, shows the Visa granted card, once per game. "See the
+/// tour" goes home to the level the new decks are on, where they pulse; for a history deck, in the past's tree.
+/// </summary>
+Node VisaOnWin(Game game) {
+  var me = UserHook.UseUser().Me;
+  var navigation = Routing.UseNavigation();
+  var (card, setCard) = UseState<VisaCard?>(null);
+  var asked = UseRef(false);
+  var won = game is { GameState: GameState.Finished, Mode: GameMode.GrandTour, WinningPlayerIndex: { } winner } && game.Players[winner].IsMe;
+
+  UseEffect(async () => {
+    var seenKey = $"visa-seen-{game.Id}";
+    if (!won || me is null || asked.Current || Saved.Get(seenKey) is not null) return;
+    asked.Current = true;
+    try {
+      var trees = await TourTrees.Get();
+      Saved.Set(seenKey, "1");
+      setCard(VisaCards.For(trees, game.TileSet));
+    } catch (Exception) {
+      // no card is better than an error over the winning board; the home page shows the new visas anyway
+    }
+  }, [won, me, game.Id, game.TileSet]);
+
+  if (card is null) return null;
+  return (
+    <VisaGranted
+      tour={card.Tour}
+      from={card.From}
+      decks={card.Decks}
+      onClose={() => setCard(null)}
+      onSeeTour={() => navigation.To(VisaCards.TourLink(card))}
+    />
+  );
+}
+
+public static class VisaCards {
+  /// <summary>Null when the win opened nothing. A history deck's win opens decks in the past's tree.</summary>
+  public static VisaCard? For(TourTrees trees, int tileSet) {
+    var past = trees.Then?.Any(deck => deck.TileSet == tileSet) == true;
+    var tour = past ? TourModel.BuildTour(trees.Then!, Era.Then) : TourModel.BuildTour(trees.Decks);
+    var granted = TourModel.VisasFromWin(tour, tileSet);
+    return granted.Count > 0 && tour.Nodes.FirstOrDefault(node => node.TileSet == tileSet) is { } from ? new(tour, from, granted) : null;
+  }
+
+  public static string TourLink(VisaCard card) {
+    var level = card.Tour.ChildrenOf(card.From.Id).Count > 0 ? card.From.Id : card.From.Parents.At(0) ?? "world";
+    var fresh = string.Join(",", card.Decks.Select(deck => Uri.EscapeDataString(deck.Id)));
+    return $"/?at={Uri.EscapeDataString(level)}&fresh={fresh}{(card.Tour.Era == Era.Then ? "&era=then" : "")}";
+  }
+}

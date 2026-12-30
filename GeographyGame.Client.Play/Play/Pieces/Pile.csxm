@@ -1,0 +1,136 @@
+using static GeographyGame.Client.Play.Pieces.PileParts;
+
+public sealed record ActionArgs {
+  public required string Name { get; init; }
+  public Tile? Top { get; init; }
+  public Tile? Hand { get; init; }
+  /// <summary>Touch screens: the first tap previews a discard you could take.</summary>
+  public required bool Preview { get; init; }
+  public required bool CanTake { get; init; }
+  public required bool CanDrop { get; init; }
+  public required bool Blocked { get; init; }
+  public int? LockedDay { get; init; }
+  public required Action OnPreview { get; init; }
+  public required Action OnTake { get; init; }
+  public required Action OnDrop { get; init; }
+}
+
+public sealed record DiscardActionResult {
+  public Action? OnClick { get; init; }
+  public required string Title { get; init; }
+}
+
+/// <summary>
+/// The deck and the three discards share this component: wrapper, label, enabled outline and click handling.
+/// The deck draws; a discard draws its top tile when your hand is empty, or takes your tile when it is full.
+/// </summary>
+Node Pile(DrawFrom source, int width, bool @short = false, bool tapToPreview = false) {
+  return source == DrawFrom.Deck ? (
+    <DeckPile width={width} />
+  ) : (
+    <DiscardPile source={source} width={width} short={@short} tapToPreview={tapToPreview} />
+  );
+}
+
+/// <summary>The deck: face down, drawn from when your turn allows it.</summary>
+Node DeckPile(int width) {
+  var turn = TurnHook.UseTurn();
+  var gameActions = GameActionsHook.UseGameActions();
+  var draw = gameActions.Draw;
+  var setPeek = PeekHook.UsePeek().SetPeek;
+  var enabled = turn.CanDraw;
+  void DrawFromDeck() {
+    setPeek(null);
+    draw(DrawFrom.Deck);
+  }
+  return (
+    <div className="pile-wrap">
+      <TileView
+        variant={TileVariant.Back}
+        width={width}
+        states={[(enabled ? TileState.Can : null)]}
+        title={enabled ? "Draw from the deck" : "Deck"}
+        onClick={enabled ? DrawFromDeck : null}
+      />
+      <div className="pile-lbl">Deck</div>
+    </div>
+  );
+}
+
+/// <summary>A discard pile: only its top tile shows.</summary>
+Node DiscardPile(DrawFrom source, int width, bool @short = false, bool tapToPreview = false) {
+  var game = GameSessionHook.UseGame();
+  var turn = TurnHook.UseTurn();
+  var gameActions = GameActionsHook.UseGameActions();
+  var draw = gameActions.Draw;
+  var discard = gameActions.Discard;
+  var (peek, setPeek) = PeekHook.UsePeek();
+
+  var index = source - DrawFrom.Discard1;
+  var pile = game.Discards[index];
+  var top = pile.LastOrDefault();
+  var canTake = turn.CanDrawFrom(index);
+  var canDrop = turn.CanDiscardTo(index);
+  var enabled = canTake || canDrop;
+  var name = $"Discard {index + 1}";
+  var peeked = top is not null && peek?.Pile == index && peek.Tile.Iso == top.Iso;
+  // trails and journeys: a top that only fits the day the weather has locked can't be taken until it clears
+  var blocked = (top is not null && turn.MyTurn && turn.Hand is null && turn.Me?.BlockedPiles?[index] == true);
+
+  var discardAction = DiscardAction(new ActionArgs {
+    Name = name,
+    Top = top,
+    Hand = turn.Hand,
+    Preview = tapToPreview && canTake && !peeked,
+    CanTake = canTake,
+    CanDrop = canDrop,
+    Blocked = blocked,
+    LockedDay = turn.Weather?.Day,
+    OnPreview = () => setPeek(new(top!, index)),
+    OnTake = () => {
+      setPeek(null);
+      draw(source);
+    },
+    OnDrop = () => discard(source),
+  });
+  var onClick = discardAction.OnClick;
+  var title = discardAction.Title;
+
+  // with a mouse, hovering or focusing a discard previews its top tile in the hand details and on the route;
+  // touch screens preview on tap instead (the emulated hover of a tap would clear the preview on the next tap)
+  var peekProps = top is null || tapToPreview ? new Html.HtmlProps() : new() {
+    onMouseEnter = Html.onMouseEnter.Of(() => setPeek(new(top, index))),
+    onMouseLeave = Html.onMouseLeave.Of(() => setPeek(null)),
+    onFocus = Html.onFocus.Of(() => setPeek(new(top, index))),
+    onBlur = Html.onBlur.Of(() => setPeek(null)),
+  };
+
+  return (
+    <div className="pile-wrap" {...peekProps}>
+      {top is not null ? (
+        <TileView
+          tile={top}
+          width={width}
+          states={[(enabled ? TileState.Can : null), (pile.Count > 1 ? TileState.Stacked : null), (peeked ? TileState.Peek : null), (blocked ? TileState.Locked : null)]}
+          title={title}
+          onClick={onClick}
+        />
+      ) : (
+        <TileView variant={TileVariant.Empty} width={width} states={[(enabled ? TileState.Can : null)]} label={canDrop ? "Drop" : "Empty"} title={title} onClick={onClick} />
+      )}
+      {/* only the top tile shows: how many lie under it isn't given away */}
+      <div className="pile-lbl">{@short ? $"D{index + 1}" : name}</div>
+    </div>
+  );
+}
+
+public static class PileParts {
+  /// <summary>What clicking a discard does, and the tooltip that says so. The checks run in order of priority.</summary>
+  public static DiscardActionResult DiscardAction(ActionArgs a) {
+    if (a.Preview) return new DiscardActionResult { OnClick = a.OnPreview, Title = $"Preview {a.Top!.Name} from {a.Name}" };
+    if (a.CanTake) return new DiscardActionResult { OnClick = a.OnTake, Title = $"Take {a.Top!.Name} from {a.Name}" };
+    if (a.CanDrop) return new DiscardActionResult { OnClick = a.OnDrop, Title = $"Discard {a.Hand!.Name} to {a.Name}" };
+    if (a.Blocked) return new DiscardActionResult { OnClick = null, Title = $"{a.Top!.Name} only fits day {a.LockedDay}, which the weather has locked" };
+    return new DiscardActionResult { OnClick = null, Title = a.Name };
+  }
+}

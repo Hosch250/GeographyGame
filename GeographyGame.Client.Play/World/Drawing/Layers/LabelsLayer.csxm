@@ -1,0 +1,19 @@
+/// <summary>Place names, shown by the camera once a place is wide enough on screen for its name.</summary>
+[Memo]
+Node LabelsLayer(Atlas atlas, string? deckId) => (
+  <g className="labels">
+    {atlas.Places.Values.Select(place => {
+      var deck = place.Decks.FirstOrDefault(x => deckId is null || x.D.Id == deckId)?.D;
+      if (deck is null || atlas.Shapes.GetValueOrDefault(place.Code) is not { } shape) return null;
+      var (x, y) = deck.Pts.TryGetValue(place.Code, out var point) ? point : atlas.DotPos(place.Code);
+      // which name gets its spot first: the main landmass's width, so far-off islands (Portugal's Azores) don't put a
+      // small place ahead of its neighbour
+      var main = atlas.MainBox(place.Code)?.Box ?? shape.Box;
+      return (
+        <text key={place.Code} x={x} y={y} data-x={x} data-y={y} data-w={shape.Box.Item3 - shape.Box.Item1} data-p={main.Item3 - main.Item1} data-n={place.Name.Length}>
+          {place.Name}
+        </text>
+      );
+    })}
+  </g>
+);

@@ -1,5 +1,5 @@
 // Writes GeographyGame.Games/Decks/<ClassName>.cs from a deck module, so the game's deck matches the balanced one,
-// and GeographyGame/client/public/destination-facts/<name>.json from details/<name>.json, each place's icon, blurb and
+// and GeographyGame.Client/wwwroot/destination-facts/<name>.json from details/<name>.json, each place's icon, blurb and
 // position (its pin on the destination map).
 //   node export-cs.mjs peru spain ./path/to/deck.mjs ...   (no names: every deck in decks.mjs)
 //
@@ -119,7 +119,7 @@ ${lines.join('\n')}
     console.log(`  facts file skipped, details/${name}.json is incomplete: ${incomplete}`);
     return;
   }
-  const factsDir = new URL('../../GeographyGame/client/public/destination-facts/', import.meta.url);
+  const factsDir = new URL('../../GeographyGame.Client/wwwroot/destination-facts/', import.meta.url);
   mkdirSync(factsDir, { recursive: true });
   const facts = {
     deck: name,

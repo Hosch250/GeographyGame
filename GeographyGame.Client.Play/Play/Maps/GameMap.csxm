@@ -1,0 +1,110 @@
+/// <summary>
+/// The map behind the game panels, for the game's deck. `country` is set for a destination game: it shows a pin for each
+/// place in the deck instead; hovering a pin lights up its tiles and the other way round, and clicking one opens its
+/// details. A country deck frames the pins on the atlas with the country lit up; a city deck has its own street map
+/// (CityMap), and so does an empire deck (its road map). Without a tile set (the game is still loading) it shows the
+/// whole world.
+/// </summary>
+Node GameMap(int? tileSet = null, IReadOnlyList<string>? route = null, string? held = null, string? country = null) {
+  var hoverIso = HoverIsoContext.Use();
+  var (place, setPlace) = PlaceParamHook.UsePlaceParam();
+  var (destination, pins) = DestinationPinsHook.UseDestinationPins(country is null ? null : tileSet);
+  var empire = Empires.All.FirstOrDefault(e => e.TileSet == tileSet);
+  var empirePins = UseMemo(() => empire is null ? null : GameMapParts.PinsOf(empire), [empire]);
+  var onPin = GameMapParts.UsePinHandler(setPlace, hoverIso.Set);
+  var pinState = UseMemo(
+    () => new PinState((route ?? []).ToHashSet(), hoverIso.Iso, held, country is null ? null : place),
+    [route, hoverIso.Iso, held, country, place]);
+
+  if (destination?.Kind == DestinationKind.City) return <CityMap className="game-map" deck={destination.Id} pins={pins} pinState={pinState} onPin={onPin} />;
+  if (empire is not null) return <CityMap className="game-map" deck={empire.Id} pins={empirePins} pinState={pinState} onPin={onPin} />;
+  if (country is not null) return <CountryMap country={country} pins={pins} pinState={pinState} onPin={onPin} />;
+  return <ContinentMap tileSet={tileSet} route={route ?? []} held={held} />;
+}
+
+/// <summary>
+/// The atlas on the game's deck; the viewer's route places get gold rings; hovering a tile lights up its country (and
+/// hovering a country lights up its tiles); clicking a place opens the same details sheet as the tile ⓘ, through ?place=.
+/// </summary>
+Node ContinentMap(int? tileSet, IReadOnlyList<string> route, string? held) {
+  var atlas = AtlasData.UseAtlas().Atlas;
+  var hoverIso = HoverIsoContext.Use();
+  var (place, setPlace) = PlaceParamHook.UsePlaceParam();
+  var (hover, setHover) = UseState<Target?>(null);
+  var (mode, month) = MapModeHook.UseMapMode();
+  var rings = UseMemo(() => route.Where(code => !AtlasData.IsLink(code)).ToList(), [route]);
+  if (atlas is null) return <div className="game-map-msg" aria-hidden="true" />;
+
+  var deck = tileSet is { } set ? AtlasData.DeckForTileSet(atlas, set) : null;
+
+  void Hover(Target? target) {
+    setHover(target);
+    if (target?.Code != hoverIso.Iso) hoverIso.Set(target?.Code);
+  }
+  // only places and links in this game's deck have details
+  void Select(Target? target) {
+    if (target is null || deck is null) return;
+    if (!target.IsPlace || atlas.Places[target.Code].Decks.Any(x => x.D == deck)) setPlace(target.Code);
+  }
+
+  return (
+    <MapView
+      className="game-map"
+      atlas={atlas}
+      deck={deck}
+      mode={MapModeHook.ShownMode(mode, destination: false)}
+      month={month}
+      hover={hover ?? GameMapParts.TargetIn(atlas, deck, hoverIso.Iso)}
+      selected={GameMapParts.TargetIn(atlas, deck, place)}
+      rings={rings}
+      held={held}
+      placeMaxK={6}
+      onHover={(target, _) => Hover(target)}
+      onLeave={() => Hover(null)}
+      onSelect={Select}
+    />
+  );
+}
+
+/// <summary>
+/// A country deck's pins on the atlas. Destination codes can match country codes ("CAN" is Canberra in Sydney), so
+/// they never light up a country.
+/// </summary>
+Node CountryMap(string country, IReadOnlyList<PlacePin>? pins, PinState pinState, Action<string?, bool> onPin) {
+  var atlas = AtlasData.UseAtlas().Atlas;
+  var (hover, setHover) = UseState<Target?>(null);
+  var (mode, month) = MapModeHook.UseMapMode();
+  var map = UseRef<MapHandle>();
+  var spots = UseMemo(() => pins?.Select(pin => GameMapParts.OnTheAtlas(pin)).ToList(), [pins]);
+
+  UseEffect(() => {
+    if (atlas is null) return;
+    if (spots is { Count: > 0 }) map.Current?.FlyTo(MapMath.BoxOf(GameMapParts.MainCluster(spots.Select(spot => (spot.X, spot.Y)).ToList()), 6), new(MaxK: 12));
+    else map.Current?.Show(new(country));
+  }, [atlas, country, spots]);
+
+  if (atlas is null) return <div className="game-map-msg" aria-hidden="true" />;
+  return (
+    <MapView
+      handle={map}
+      className="game-map"
+      atlas={atlas}
+      mode={MapModeHook.ShownMode(mode, destination: true)}
+      month={month}
+      hover={hover}
+      selected={GameMapParts.TargetIn(atlas, null, country)}
+      placeMaxK={6}
+      pins={new(spots, pinState, onPin)}
+      onHover={(target, _) => setHover(target)}
+      onLeave={() => setHover(null)}
+    />
+  );
+}
+
+/// <summary>The map for a game screen: the game's deck, with the viewer's route ringed. Needs the game session.</summary>
+Node GameBackdrop() {
+  var game = GameSessionHook.UseGame();
+  var route = UseMemo(() => (game.Me?.TileSet ?? []).OfType<Tile>().Select(tile => tile.Iso).ToList(), [game.Me]);
+  // only the viewer's own tile in hand: the deck's top tile stays hidden
+  return <GameMap tileSet={game.TileSet} route={route} held={game.Me?.TileInHand?.Iso} country={game.Destination?.Country ?? game.Route?.Countries[0]} />;
+}

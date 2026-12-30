@@ -23,8 +23,8 @@ public sealed record SitePlace(string Name, string? Blurb);
 
 /// <summary>
 /// What the public pages say about the decks, read from the built client: site/decks.json (written by
-/// tools/site/export-site.mjs) and the guidebook facts. A published server finds them in its web root; in development
-/// and in tests, where Vite serves the client and there is no web root, they come from client/public.
+/// tools/site/export-site.mjs) and the guidebook facts. A published server finds them in its web root, as does one in
+/// development; in tests, which have no web root, they come from the client project's own.
 /// </summary>
 public sealed class SiteData
 {
@@ -38,14 +38,17 @@ public sealed class SiteData
     {
         files = env.WebRootFileProvider.GetFileInfo("site/decks.json").Exists
             ? env.WebRootFileProvider
-            : Directory.Exists(Path.Combine(env.ContentRootPath, "client", "public"))
-                ? new PhysicalFileProvider(Path.Combine(env.ContentRootPath, "client", "public"))
+            : Directory.Exists(ClientRoot(env))
+                ? new PhysicalFileProvider(ClientRoot(env))
                 : new NullFileProvider();
         decks = new(LoadDecks);
         Index = files.GetFileInfo("index.html") is { Exists: true } index ? ReadText(index) : null;
     }
 
-    /// <summary>The built client's page, or null where Vite serves it.</summary>
+    private static string ClientRoot(IWebHostEnvironment env) =>
+        Path.GetFullPath(Path.Combine(env.ContentRootPath, "..", "GeographyGame.Client", "wwwroot"));
+
+    /// <summary>The client's page, or null where the client isn't there.</summary>
     public string? Index { get; }
 
     public IReadOnlyList<SiteDeck> All => decks.Value.List;

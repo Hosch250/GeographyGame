@@ -1,0 +1,17 @@
+/// <summary>A numbered citation, [n], linking to the source it indexes.</summary>
+Node SourceRef(int? index, IReadOnlyList<FactSource> sources) {
+  if (index is null) {
+    return null;
+  }
+  var source = sources[index.Value];
+  if (source is null) {
+    return null;
+  }
+  return (
+    <sup className="pd-ref">
+      <a href={source.Url} target="_blank" rel="noopener noreferrer" title={source.Label}>
+        [{index.Value + 1}]
+      </a>
+    </sup>
+  );
+}

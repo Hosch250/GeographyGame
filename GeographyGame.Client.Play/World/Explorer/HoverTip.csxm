@@ -1,0 +1,73 @@
+/// <summary>What the hovered place or link is: for a place, a line for the colour mode, its decks and its connections.</summary>
+Node HoverTip(Atlas atlas, Target? target, string? deckId, FillMode mode, int month) {
+  if (target is null) return null;
+  if (target.Deck is { } linkDeck) return <LinkTip deck={atlas.DeckById[linkDeck]} code={target.Code} />;
+  if (atlas.Places.GetValueOrDefault(target.Code) is not { } place) return null;
+  if (place.Decks.Count == 0) return <><b>{place.Name}</b><span>Not in any deck</span></>;
+  var joined = place.Decks.Where(x => deckId is null || x.D.Id == deckId).SelectMany(x => x.D.Adj[place.Code]).Distinct().Count();
+  return (
+    <>
+      <b>{place.Name}</b>
+      <span>
+        <ModeLine place={place} mode={mode} month={month} />
+        <br />
+        {string.Join(", ", place.Decks.Select(x => x.Copies > 1 ? $"{x.D.Name} ×{x.Copies}" : x.D.Name))}
+        <br />
+        {joined} connection{joined == 1 ? "" : "s"} · click for details
+      </span>
+    </>
+  );
+}
+
+Node LinkTip(AtlasDeck deck, string code) {
+  if (deck.Tile.GetValueOrDefault(code) is not { } tile) return null;
+  return (
+    <>
+      <b>{tile.N}</b>
+      <span>
+        Transport · {Themes.LinkKindName[Themes.LinkKindOf(tile.N)]} · {deck.Name}
+        <br />
+        Joins {deck.Adj[code].Count(place => !AtlasData.IsLink(place))} places · click for details
+      </span>
+    </>
+  );
+}
+
+/// <summary>What the map's colours say about the place.</summary>
+Node ModeLine(AtlasPlace place, FillMode mode, int month) => mode switch {
+  FillMode.Temperature or FillMode.Rain or FillMode.Zone => place.Climate is { } climate ? <ClimateLine climate={climate} mode={mode} month={month} /> : <>No climate data</>,
+  FillMode.Altitude => Altitude.PlaceHeight(place.Code) is { } metres ? <>Typical height <b>{metres.Grouped()} m</b></> : <>No height data</>,
+  FillMode.Holiday => <HolidayLines holidays={place.Holidays ?? []} month={month} />,
+  _ => <>{string.Join(" · ", place.Themes.Select(theme => Themes.ThemeOf(theme).Name))}</>,
+};
+
+Node ClimateLine(PlaceClimate climate, FillMode mode, int month) {
+  static string Celsius(double value) => $"{Regex.Replace(value.ToFixed(1), @"\.0$", "").Replace('-', '−')} °C";
+  static string Mm(double value) => $"{Num.Round(value).Grouped()} mm";
+  static string MonthOf(IReadOnlyList<double> values, double value) => ClimateFills.Months[values.IndexOf(value)];
+
+  var name = ClimateFills.Months[month];
+  var (cold, hot, dry, wet) = (climate.T.Min(), climate.T.Max(), climate.R.Min(), climate.R.Max());
+  return mode switch {
+    FillMode.Temperature => <>{name}: <b>{Celsius(climate.T[month])}</b> · coldest {MonthOf(climate.T, cold)[..3]} {Celsius(cold)}, warmest {MonthOf(climate.T, hot)[..3]} {Celsius(hot)}</>,
+    FillMode.Rain => <>{name}: <b>{Mm(climate.R[month])}</b> · {Mm(climate.YearRain)} a year · wettest {MonthOf(climate.R, wet)} ({Mm(wet)}), driest {MonthOf(climate.R, dry)} ({Mm(dry)})</>,
+    _ => <><b>{ClimateFills.Zones[climate.Z].Name}</b> · {ClimateFills.Zones[climate.Z].Why.ToLowerInvariant()}</>,
+  };
+}
+
+Node HolidayLines(IReadOnlyList<PlaceHoliday> holidays, int month) {
+  if (holidays.Count == 0) return <>No holidays listed</>;
+  var now = HolidayCatalog.HolidaysIn(holidays, month);
+  var rest = holidays.Except(now).ToList();
+  return (
+    <>
+      {now.Select(holiday => <span key={holiday.K} style={new() { display = "block" }}><b>{holiday.Name}</b>, {holiday.Date}</span>)}
+      {now.Count == 0 ? <span style={new() { display = "block" }}>Nothing big in {ClimateFills.Months[month]}</span> : null}
+      {rest.Count > 0 ? (
+        <span style={new() { display = "block" }}>
+          {now.Count > 0 ? "Also" : "Its holidays"}: {string.Join("; ", rest.Select(holiday => $"{holiday.Name}, {holiday.Date}"))}
+        </span>
+      ) : null}
+    </>
+  );
+}

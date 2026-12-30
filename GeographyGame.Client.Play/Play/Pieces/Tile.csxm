@@ -1,0 +1,173 @@
+using static GeographyGame.Client.Play.Pieces.TileParts;
+
+public enum TileVariant { Face, Back, Empty }
+
+/// <summary>What a tile can show about itself; it can be in several at once.</summary>
+public enum TileState { Can, Target, InHand, Stacked, Borders, Peek, Misfit, Locked, Moved, Goal }
+
+Node Compass() => (
+  <svg viewBox="0 0 40 40" aria-hidden="true">
+    <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" strokeWidth="1.5" opacity=".6" />
+    <path d="M20 4l4 16-4 16-4-16z" fill="#ffb547" />
+    <path d="M4 20l16-4 16 4-16 4z" fill="currentColor" opacity=".55" />
+    <circle cx="20" cy="20" r="2.5" fill="#14233a" />
+  </svg>
+);
+
+/// <summary>
+/// The single tile renderer: a face-up place, the deck's back, or an empty slot. Size classes follow `width`.
+/// A face leads with where the place is (a locator map) and its full name; there is no ISO code.
+/// </summary>
+Node TileView(Tile? tile, double width, TileVariant? variant, IReadOnlyList<TileState?>? states, Node? label, string? title, bool? tall, Action? onClick) {
+  var game = GameSessionHook.UseGame();
+  var destination = game.Destination;
+  var kind = variant ?? (tile is not null ? TileVariant.Face : TileVariant.Empty);
+  var (highlighted, hoverProps) = HoverIsoHook.UseHoverIso(kind == TileVariant.Face ? tile?.Iso : null);
+  // a hovered goal card lights up the tiles that count toward it
+  var goalHover = GoalText.UseGoalHover();
+  var goalLit = kind == TileVariant.Face && tile is not null && goalHover.Isos.Contains(tile.Iso);
+  var myGoal = game.Me?.Goal;
+  var (_, openPlace) = PlaceParamHook.UsePlaceParam();
+
+  var info = tile is not null && kind == TileVariant.Face ? GameGeo.GamePlaceInfo(game, tile) : null;
+  Action? openDetails = info is not null && tile is not null ? () => openPlace(tile.Iso) : null;
+  var place = destination is not null && tile is not null ? DestinationRules.PlaceOf(destination, tile.Iso) : null;
+  var longPress = LongPressHook.UseLongPress(openDetails);
+  var hasInfo = openDetails is not null && width >= InfoMinWidth;
+
+  var classes = TileClasses(kind: kind, width: width, info: info, states: states ?? [], lit: highlighted || goalLit, goalLit: goalLit, hasInfo: hasInfo, tall: tall, place: place);
+  var style = TileStyle(width, info, goalLit ? (goalHover.Color ?? null) : myGoal is not null ? GoalText.FamilyColor[myGoal.Family] : null);
+
+  var content = kind == TileVariant.Back ? (
+      <div className="back-art">
+        <Compass />
+      </div>
+    ) : kind == TileVariant.Empty || tile is null || info is null ? (
+      <span>{label ?? "Empty"}</span>
+    ) : (
+      <TileFace tile={tile} info={info} place={place} linksCount={game.Route is not null || info.Transport} counts={states?.Contains(TileState.Goal) == true} />
+    );
+
+  var tooltip = title ?? (info is not null ? $"{info.Name}{(!string.IsNullOrEmpty(info.Subregion.Name) ? $" · {info.Subregion.Name}" : "")}" : null);
+
+  return (
+    <TileFrame
+      className={classes}
+      style={style}
+      title={tooltip}
+      onClick={onClick}
+      infoButton={hasInfo && info is not null ? <InfoButton name={info.Name} onOpen={openDetails!} /> : null}
+      hoverProps={hoverProps}
+      longPress={longPress}
+    >
+      {content}
+    </TileFrame>
+  );
+}
+
+/// <summary>A face-up tile's insides: region band, locator map, name and border count.</summary>
+Node TileFace(Tile tile, PlaceFacts info, DestinationPlace? place, bool linksCount, bool counts) {
+  var plural = info.Borders == 1 ? "" : "s";
+  return (
+    <>
+      <div className="t-band">
+        <span>{info.Subregion.Name}</span>
+        {/* a stop's place in the route is plain from where it sits: the band only marks a full or half day */}
+        {place is not null ? <b title={place.FullDay ? "Full day" : "Half day"}>{place.FullDay ? "1" : "½"}</b> : null}
+      </div>
+      <div className="t-map">
+        <Locator tile={tile} />
+      </div>
+      <div className="t-name">{Breakable(info.Name)}</div>
+      <div className="t-foot">{linksCount ? $"Links {info.Borders} place{plural}" : $"{info.Borders} border{plural}"}</div>
+      {counts ? <i className="gdot" title="Counts toward your goal" aria-label="counts toward your goal" /> : null}
+    </>
+  );
+}
+
+/// <summary>The tile's outer box: a button when it can be played, a plain box otherwise.</summary>
+Node TileFrame(string className, Style style, string? title, Action? onClick, Node? infoButton, Html.HtmlProps hoverProps, Html.HtmlProps longPress, Children children) {
+  if (onClick is not null && infoButton is not null) {
+    // A button can't hold the ⓘ button, so a playable tile with one is a plain box: a button the size of the tile plays
+    // it, and the ⓘ sits beside that button, above it.
+    return (
+      <div className={className} style={style} title={title} {...hoverProps} {...longPress}>
+        {children}
+        <button type="button" className="tile-hit" aria-label={title} onClick={onClick} />
+        {infoButton}
+      </div>
+    );
+  }
+  if (onClick is not null) {
+    return (
+      <button type="button" className={className} style={style} title={title} onClick={onClick} {...hoverProps} {...longPress}>
+        {children}
+      </button>
+    );
+  }
+  return (
+    <div className={className} style={style} title={title} {...hoverProps} {...longPress}>
+      {children}
+      {infoButton}
+    </div>
+  );
+}
+
+public static class TileParts {
+  public static readonly IReadOnlyDictionary<TileState, string> StateClass = new Dictionary<TileState, string> {
+    [TileState.Can] = "can",
+    [TileState.Target] = "target",
+    [TileState.InHand] = "in-hand",
+    [TileState.Stacked] = "stacked",
+    [TileState.Borders] = "borders",
+    [TileState.Peek] = "peek",
+    [TileState.Misfit] = "misfit",
+    [TileState.Locked] = "locked",
+    [TileState.Moved] = "moved",
+    [TileState.Goal] = "goal",
+  };
+
+  /// <summary>
+  /// A name with soft hyphens inside its long words, so a word too wide for a small tile breaks with a hyphen
+  /// ("Turkmen-istan") even where the browser has no hyphenation dictionary (Chrome on Windows). They stay invisible
+  /// unless a word breaks there, and never leave fewer than four letters on either side.
+  /// </summary>
+  public static string Breakable(string name) =>
+    Regex.Replace(name, @"\p{L}{9,}", word => $"{word.Value[..4]}{string.Concat(word.Value[4..^4].Select(letter => $"{letter}\u00AD"))}{word.Value[^4..]}");
+
+  /// <summary>Longer names get smaller type so they fit in two or three lines.</summary>
+  public static double NameSize(string name) => (name.Length > 20 ? 0.72 : name.Length > 14 ? 0.84 : name.Length > 9 ? 0.98 : 1.12);
+
+  /// <summary>Face-up tiles at least this wide get an ⓘ details button; smaller ones open their details with a long press.</summary>
+  public const int InfoMinWidth = 60;
+
+  /// <summary>Size classes for a face-up tile of this width.</summary>
+  public static string SizeClass(double width) => (width < 60 ? "sm xs" : width < 84 ? "sm" : "");
+
+  /// <summary>The tile's CSS classes: kind or size, states, highlights and the day it fills.</summary>
+  public static string TileClasses(TileVariant kind, double width, PlaceFacts? info, IReadOnlyList<TileState?> states, bool lit, bool goalLit, bool hasInfo, bool? tall, DestinationPlace? place) {
+    var day = place is not null ? (place.FullDay ? "full-day" : "half-day") : "";
+    return string.Join(" ", ((List<string?>)[
+      "tile",
+      kind == TileVariant.Face ? SizeClass(width) : kind == TileVariant.Back ? "back" : "empty",
+      (info?.Transport == true ? "link" : null),
+      .. states.OfType<TileState>().Select(state => StateClass[state]),
+      (lit ? "hl" : null),
+      (goalLit ? "goal-hl" : null),
+      (hasInfo ? "has-info" : null),
+      (tall == true ? "tall" : null),
+      day,
+    ]));
+  }
+
+  /// <summary>The tile's CSS variables: width, band colour, name size, and the goal family colour.</summary>
+  public static Style TileStyle(double width, PlaceFacts? info, string? family) {
+    return new Style {
+      ["--w"] = $"{width}px",
+      // the band carries white text: a light region or stage colour is darkened until it reads
+      ["--band"] = Contrast.TextSafe(info?.Subregion.Color),
+      ["--name"] = info is not null ? $"{NameSize(info.Name)}em" : null,
+      ["--fam"] = family,
+    };
+  }
+}

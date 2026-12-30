@@ -1,0 +1,9 @@
+/// <summary>A titled row of chips in the deck panel.</summary>
+Node ChipSection(string title, Children children) {
+  return (
+    <section className="p-sec" aria-label={title}>
+      <h3>{title}</h3>
+      <div className="chips">{children}</div>
+    </section>
+  );
+}

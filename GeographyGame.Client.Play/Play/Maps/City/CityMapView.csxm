@@ -1,0 +1,34 @@
+/// <summary>The loaded city map with its pins, its camera, and the map data's credits.</summary>
+Node CityMapView(CityMapFile map, IReadOnlyList<PinSpot>? spots, PinState pinState, Action<string?, bool> onPin, string? className) {
+  var svgRef = UseRef<SvgElement>();
+  var camRef = UseRef<SvgElement>();
+  CityCameraHook.UseCityCamera(svgRef, camRef, map, onPin);
+
+  var uid = "cm" + Text.PlainId(UseId());
+  var layers = UseMemo(() => <CityMapLayers m={map} uid={uid} />, [map, uid]);
+  return (
+    <div className={new[] { "atlas-map", "city-map", CityMapViewParts.StyleClass(map.Style), className }.Classes()}>
+      <svg ref={svgRef} className="atlas-svg city-svg" aria-label={$"Map of {map.Deck}"}>
+        <g ref={camRef}>
+          {layers}
+          {spots is not null ? <PinLayer pins={spots} state={pinState} /> : null}
+        </g>
+      </svg>
+      <div className="city-map-credit">
+        {map.Plan is not null ? <span title={!string.IsNullOrEmpty(map.Plan.Sources) ? $"Plan after {map.Plan.Sources}" : null}>Plan drawn for Geo.Games ·</span> : null}
+        <a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a>{" "}
+        <a href="https://www.openmaptiles.org" target="_blank" rel="noreferrer">© OpenMapTiles</a>{" "}
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a>
+      </div>
+    </div>
+  );
+}
+
+internal static class CityMapViewParts {
+  public static string? StyleClass(PastStyle? style) => style switch {
+    null => null,
+    PastStyle.Plan => "then plan",
+    PastStyle.Parchment => "then parchment",
+    _ => "then empire",
+  };
+}

@@ -1,0 +1,32 @@
+/// <summary>One deck in a cloud: its face, name and status, and for a deck with decks inside, how many are stamped and to play.</summary>
+Node LevelNode(Tour tour, GameMode mode, TourNode node, double x, double y, int i, bool selected, bool fresh, Action<string, HtmlElement?> onPick) {
+  var st = tour.Standing(node.Id, mode);
+  var opens = tour.ChildrenOf(node.Id).Count > 0;
+  var s = opens ? tour.Summary(node.Id, mode) : null;
+  var sum = s is not null
+    ? mode == GameMode.FreePlay ? $"{s.Built} deck{(s.Built == 1 ? "" : "s")} inside" : s.Built != 0 ? $"{s.Stamped} of {s.Built} stamped" : ""
+    : "";
+  return (
+    <button
+      type="button"
+      className={$"node {node.Kind.Slug()} {st.Slug()}{(selected ? " sel" : "")}{(fresh ? " fresh" : "")}{(opens ? " opens" : "")}"}
+      style={new() { left = x, top = y, ["--i"] = i }}
+      title={opens ? $"Open {node.Name}" : null}
+      aria-pressed={selected}
+      onClick={e => onPick(node.Id, opens ? e.CurrentTarget?.As<HtmlElement>() : null)}
+    >
+      <span className="face-wrap">
+        <DeckFace tour={tour} node={node} status={st} size={node.Kind == TourDeckKind.Continent ? 64 : 54} />
+        {s is not null && s.ToPlay > 0 ? (
+          <span className="to-play" title="Decks inside with a visa to play" aria-hidden="true">
+            ✈ {s.ToPlay}
+          </span>
+        ) : null}
+      </span>
+      <span className="name">{!string.IsNullOrEmpty(node.Country) ? $"{node.Name}, {node.Country}" : node.Name}</span>
+      {s is not null && s.ToPlay > 0 ? <span className="visually-hidden">, {s.ToPlay} inside to play</span> : null}
+      <span className="sub">{tour.SubText(node.Id, mode)}</span>
+      {!string.IsNullOrEmpty(sum) ? <span className="sum">{sum}</span> : null}
+    </button>
+  );
+}

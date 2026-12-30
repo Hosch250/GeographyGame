@@ -1,0 +1,121 @@
+using static GeographyGame.Client.Play.Geography.LocatorParts;
+
+/// <summary>
+/// A destination place has no map data, so it shows the kind of day it takes: a sun (morning only), a moon (afternoon
+/// only), a half disc (half day) or a whole disc (full day).
+/// </summary>
+Node DayGlyph(Destination destination, Tile tile, string className) {
+  var place = DestinationRules.PlaceOf(destination, tile.Iso);
+  var art = place switch {
+    { Only: DaySlot.Am } => (
+      <g className="dg-sun">
+        <circle cx={40} cy={25} r={9} />
+        {Enumerable.Range(0, 8).Select(i => {
+          var (sin, cos) = Math.SinCos(i * Math.PI / 4);
+          return <line key={i} x1={40 + cos * 13} y1={25 + sin * 13} x2={40 + cos * 18} y2={25 + sin * 18} />;
+        })}
+      </g>
+    ),
+    { Only: DaySlot.Pm } => <path className="dg-moon" d="M46 9a16 16 0 1 0 0 32a13 13 0 1 1 0-32z" />,
+    { FullDay: true } => <circle className="dg-full" cx={40} cy={25} r={15} />,
+    _ => (
+      <g className="dg-half">
+        <circle cx={40} cy={25} r={15} />
+        <path d="M40 10a15 15 0 0 0 0 30z" />
+      </g>
+    ),
+  };
+  return (
+    <svg className={$"locator day-glyph {className}"} viewBox={Vehicles.VehicleViewbox} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      {art}
+    </svg>
+  );
+}
+
+/// <summary>A destination place's own icon (an emoji from tools/decks/details), centred in the locator's frame.</summary>
+Node PlaceIcon(string icon, string className) {
+  return (
+    <svg className={$"locator place-icon {className}"} viewBox={Vehicles.VehicleViewbox} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <text x="40" y="26" textAnchor="middle" dominantBaseline="central" fontSize="38">
+        {icon}
+      </text>
+    </svg>
+  );
+}
+
+/// <summary>
+/// A small map of the deck's continent with a pin on the place. A sea or ocean is shaded in instead, and a road,
+/// railway, river or flight shows its vehicle rather than a map. Caribbean places zoom in to the Caribbean.
+/// A destination place shows its own icon; tiles from games started before places had icons fall back to a vehicle or
+/// the day glyph. Decorative: the tile's name says the same thing in words.
+/// </summary>
+Node Locator(Tile tile, string className = "") {
+  var game = GameSessionHook.UseGame();
+  var tileSet = game.TileSet;
+  var destination = game.Destination;
+  var vehicle = destination is not null ? (GameGeo.IsTransport(tile.Iso) ? VehicleByName(tile.Name) : null) : Vehicles.VehicleFor(tile.Iso);
+  var shape = UseMemo(() => (vehicle is not null || destination is not null ? null : Locators.For(tileSet, tile)), [vehicle, destination, tileSet, tile]);
+
+  if (destination is not null && !string.IsNullOrEmpty(tile.Icon)) {
+    return <PlaceIcon icon={tile.Icon} className={className} />;
+  }
+  if (vehicle is { } drawn) {
+    return (
+      <svg
+        className={$"locator vehicle {className}"}
+        viewBox={Vehicles.VehicleViewbox}
+        preserveAspectRatio="xMidYMid meet"
+        aria-hidden="true"
+        focusable="false"
+        // static artwork from vehicles.ts, never user data
+        dangerouslySetInnerHTML={new() { __html = Vehicles.VehicleSvg(drawn) }}
+      />
+    );
+  }
+  if (destination is not null) {
+    return <DayGlyph destination={destination} tile={tile} className={className} />;
+  }
+  if (shape is null) {
+    return null;
+  }
+
+  return <LocatorMap shape={shape} className={className} />;
+}
+
+Node LocatorMap(LocatorShape shape, string className) {
+  var maskId = $"loc-mask-{Text.PlainId(UseId())}";
+  var (water, view, pin) = (shape.Water, shape.View, shape.Pin);
+  return (
+    <svg className={$"locator {className}"} viewBox={$"{view.X} {view.Y} {view.W} {view.H}"} preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      {water is { Over: false } ? (
+        <mask id={maskId} maskUnits="userSpaceOnUse" x={view.X} y={view.Y} width={view.W} height={view.H}>
+          <rect x={view.X} y={view.Y} width={view.W} height={view.H} fill="#fff" />
+          <path d={shape.Path} fill="#000" />
+        </mask>
+      ) : null}
+      <path className="loc-land" d={shape.Path} strokeWidth={shape.Stroke} />
+      {water is not null ? (
+        <path className="loc-water" d={water.Path} strokeWidth={shape.Stroke} mask={water.Over ? null : $"url(#{maskId})"} />
+      ) : null}
+      {shape.Dots.Select((d, i) => <circle key={i} className="loc-dot" cx={d.X} cy={d.Y} r={d.R} />)}
+      {pin is not null ? (
+        <g>
+          <circle className="loc-ring" cx={pin.X} cy={pin.Y} r={pin.R * 2.1} strokeWidth={pin.R * 0.45} />
+          <circle className="loc-pin" cx={pin.X} cy={pin.Y} r={pin.R} strokeWidth={pin.R * 0.35} />
+        </g>
+      ) : null}
+    </svg>
+  );
+}
+
+internal static class LocatorParts {
+  /// <summary>Destination transport codes repeat across decks with different meanings, so the vehicle comes from the name.</summary>
+  public static Vehicle VehicleByName(string name) {
+    if (Regex.IsMatch(name, @"flight", RegexOptions.IgnoreCase)) return Vehicle.Jet;
+    if (Regex.IsMatch(name, @"river|water bus", RegexOptions.IgnoreCase)) return Vehicle.Riverboat;
+    if (Regex.IsMatch(name, @"ferry|boat|cruise", RegexOptions.IgnoreCase)) return Vehicle.Cruise;
+    if (Regex.IsMatch(name, @"high-speed|frecciarossa|whoosh|boraq", RegexOptions.IgnoreCase)) return Vehicle.HighSpeed;
+    if (Regex.IsMatch(name, @"drive|highway|road|bus", RegexOptions.IgnoreCase)) return Vehicle.Car;
+    return Vehicle.Diesel;
+  }
+}

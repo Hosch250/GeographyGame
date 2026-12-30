@@ -1,0 +1,47 @@
+Node OpenGamesPanel(IReadOnlyList<JoinableGame> games, bool loading, string? error, bool disabled, PendingAction? pending, Action onRefresh, Action<string, int> onJoin, Action onQuickJoin) {
+  var firstLoad = loading && games.Count == 0;
+  // one list for both modes, Grand Tour games first; the server leaves out those the player has no visa for
+  var sorted = games.Sorted((a, b) => a.Mode - b.Mode);
+
+  return (
+    <section id="open-games" className="open-games" aria-labelledby="open-games-title">
+      <QuickJoinButton
+        tourFirst={games.Any(game => game.Mode == GameMode.GrandTour)}
+        openCount={games.Count}
+        disabled={disabled || firstLoad}
+        pending={pending?.Kind == PendingKind.QuickJoin && pending.TileSet is null}
+        onClick={onQuickJoin}
+      />
+      <div className="open-games-head">
+        <h2 id="open-games-title">
+          Open games<span>{firstLoad ? "" : games.Count}</span>
+        </h2>
+        <button type="button" className="btn-ghost" onClick={onRefresh} disabled={loading}>
+          {loading ? "Refreshing…" : "↻ Refresh"}
+        </button>
+      </div>
+      {!string.IsNullOrEmpty(error) ? (
+        <p className="list-error" role="alert">
+          Couldn't load open games: {error}
+        </p>
+      ) : null}
+      {firstLoad ? (
+        <p className="list-loading">Loading open games…</p>
+      ) : games.Count != 0 ? (
+        <ul className="open-games-list">
+          {sorted.Select(game => (
+            <OpenGameRow
+              key={game.Id}
+              game={game}
+              disabled={disabled}
+              pending={pending?.Kind == PendingKind.Join && pending.GameId == game.Id}
+              onJoin={onJoin}
+            />
+          ))}
+        </ul>
+      ) : (
+        (string.IsNullOrEmpty(error) ? <EmptyState /> : null)
+      )}
+    </section>
+  );
+}

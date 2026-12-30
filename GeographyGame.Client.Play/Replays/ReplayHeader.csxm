@@ -1,0 +1,53 @@
+using static GeographyGame.Client.Replays.ReplayHeaderParts;
+
+/// <summary>The replay's title bar: the deck, who won and how, the play controls, a link to this move and view, and the way back.</summary>
+Node ReplayHeader(Replay replay, IReadOnlyList<Move> moves, IReadOnlyList<Mark> marks, int at, int? view, Node? controls, bool row = false) {
+  var (copied, setCopied) = UseState(false);
+  var winner = replay.Players[replay.WinningPlayerIndex];
+  // a round is a turn for everyone, so it matches the turns each player counts on their account page
+  var rounds = Num.Ceil((double)replay.Turns / replay.Players.Count);
+  var reshuffles = marks.Where(m => m.Icon == "↻").ToList().Count;
+  var taken = moves.Where(m => m.Entry.Type == ActivityType.TookFromDiscard).ToList().Count;
+  var summary = string.Join(" · ", new List<string> { Count(rounds, "round", "rounds"), Count(reshuffles, "reshuffle", "reshuffles"), $"{Count(taken, "discard", "discards")} taken" });
+
+  async Task CopyLink() {
+    var url = $"{Window.Location.Origin}/{replay.Id}/replay#move={at + 1}&view={(view is { } seat ? $"{seat}" : "all")}";
+    try {
+      await Window.Navigator.Clipboard.WriteText(url);
+      setCopied(true);
+      Window.SetTimeout(() => setCopied(false), 1800);
+    } catch {
+      Window.Prompt("Copy the replay link", url);
+    }
+  }
+
+  return (
+    <header className={$"glass rpl-head{(controls is not null ? " with-ctl" : "")}{(row ? " ctl-row" : "")}"}>
+      <Brand />
+      <span className="rpl-pill">Replay</span>
+      <div className="rpl-title">
+        <strong>
+          {ReplayModel.TitleOf(replay)} · {replay.Mode == GameMode.FreePlay ? "Free play" : "Grand Tour"}
+        </strong>
+        <span>
+          {winner?.IsMe == true ? "You won" : $"Won by {(winner?.Name)}"} in {summary}
+        </span>
+      </div>
+      <div className="rpl-spacer" />
+      {controls}
+      {controls is not null ? <div className="rpl-spacer" /> : null}
+      <ThemeToggle />
+      <button type="button" className="rpl-btn" onClick={CopyLink}>
+        {copied ? "Copied" : "Copy replay link"}
+      </button>
+      <Link className="rpl-btn" to={$"/{replay.Id}"}>
+        Back to results
+      </Link>
+      {replay.Players.Any(p => p.IsMe) ? <AddFriends gameId={replay.Id} /> : null}
+    </header>
+  );
+}
+
+public static class ReplayHeaderParts {
+  public static string Count(int n, string one, string many) => $"{n} {(n == 1 ? one : many)}";
+}

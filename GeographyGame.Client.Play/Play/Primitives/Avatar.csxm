@@ -1,0 +1,20 @@
+public enum AvatarSize { Small, Medium, Large }
+
+/// <summary>Initial in a circle of the player's colour; `turn` adds the pulsing ring.</summary>
+Node Avatar(string name, int index, AvatarSize size = AvatarSize.Medium, bool? turn, string? title, Node? badge) {
+  return (
+    <span
+      className={$"av {AvatarParts.SizeClass(size)} {(turn == true ? "turn" : "")}"}
+      style={new() { ["--pc"] = PlayerColors.PlayerColor(index) }}
+      title={title}
+      aria-label={title ?? name}
+    >
+      {PlayerColors.InitialOf(name, index)}
+      {badge is not null ? <span className="badge">{badge}</span> : null}
+    </span>
+  );
+}
+
+internal static class AvatarParts {
+  public static string SizeClass(AvatarSize size) => size switch { AvatarSize.Small => "sm", AvatarSize.Large => "lg", _ => "" };
+}

@@ -1,0 +1,56 @@
+/// <summary>
+/// The player playing in this browser. Anyone can play without doing anything: on a first visit the server makes a
+/// guest with a new user id and signs the browser in with a session cookie, which is HttpOnly so no script here can
+/// read it. The user id is only an identifier. Signing up or logging in gives the browser the account's session;
+/// logging out ends it. Name and colour changes are saved to the player's account, which is where `/api/me` reads them
+/// from; that save is best effort and never blocks play.
+/// </summary>
+Node UserProvider(Children children) {
+  var (me, setMe) = UseState<Me?>(null);
+
+  UseEffect(async cancel => {
+    if (me is not null) return;
+    try {
+      var fetched = await Http.StartSession();
+      if (!cancel.IsCancellationRequested) setMe(fetched);
+    } catch (Exception e) when (e is ApiError or HttpRequestException) {
+      // the API is down: the pages say so as their own calls fail, and a reload asks again
+    }
+  }, [me]);
+
+  // this page keeps a change that can't be saved; the account catches up the next time it's saved
+  var update = UseCallback(async (string? name, string? color) => {
+    if (me is null) return;
+    setMe(me with { Name = name ?? me.Name, Color = color ?? me.Color });
+    try {
+      await AccountApi.SaveProfile(name, color);
+    } catch (Exception e) when (e is ApiError or HttpRequestException) { }
+  }, [me]);
+
+  // a name can't be blank: the account refuses one, so this page mustn't take it either
+  var setName = UseCallback((string name) => {
+    var trimmed = name.Trim();
+    if (trimmed != "") _ = update(trimmed, null);
+  }, [update]);
+  var setColor = UseCallback((string color) => { _ = update(null, color); }, [update]);
+
+  // the server has already given the browser the account's session
+  var switchTo = UseCallback((Me account) => setMe(account), Deps.Once);
+
+  // once the session has ended, /api/me makes the browser a new guest
+  var forget = UseCallback(async void () => {
+    try {
+      await AccountApi.Logout();
+    } catch (Exception e) when (e is ApiError or HttpRequestException) {
+      // the session may already be gone; starting over as a guest is still right
+    }
+    Http.EndSession();
+    setMe(null);
+  }, Deps.Once);
+
+  return (
+    <UserContext value={new() { Me = me, SetName = setName, SetColor = setColor, SwitchTo = switchTo, Forget = forget }}>
+      {children}
+    </UserContext>
+  );
+}

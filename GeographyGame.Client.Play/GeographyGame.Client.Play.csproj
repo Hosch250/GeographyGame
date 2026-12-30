@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The game, the atlas, the decks and the replays. Their pages are [Lazy], so all this is downloaded when one of them opens. -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- the drawings set as HTML are the project's own, never a player's text -->
+    <NoWarn>$(NoWarn);CSX0202</NoWarn>
+    <!-- one set of namespaces for the three client projects -->
+    <RootNamespace>GeographyGame.Client</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Fibra.Sdk" Version="0.2.0" />
+    <PackageReference Include="Fibra.Router" Version="0.2.0" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.0" />
+    <ProjectReference Include="../GeographyGame.Client.Shared/GeographyGame.Client.Shared.csproj" />
+  </ItemGroup>
+</Project>

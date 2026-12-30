@@ -1,0 +1,18 @@
+/// <summary>
+/// Which game this is, once it has started: the deck's colour and name, and Grand Tour or Free play. A history deck
+/// also carries its year, so a game in the past never reads as today's.
+/// </summary>
+Node DeckChip() {
+  var game = GameSessionHook.UseGame();
+  var deck = Destinations.GameRegionFor(game.TileSet);
+  var mode = game.Mode == GameMode.FreePlay ? "Free play" : "Grand Tour";
+  var year = Destinations.DestinationFor(game.TileSet)?.Year;
+  return (
+    <div className="deck-chip" style={new() { ["--c"] = deck.Color }} aria-label={$"{deck.Name}{(year is not null ? $", {Destinations.YearText(year.Value)}" : "")}, {mode}"}>
+      <i aria-hidden="true" />
+      <b>{deck.Name}</b>
+      {year is not null ? <em className="era">⏳ {Destinations.YearText(year.Value)}</em> : null}
+      <span>{mode}</span>
+    </div>
+  );
+}

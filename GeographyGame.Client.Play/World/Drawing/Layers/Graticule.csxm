@@ -1,0 +1,4 @@
+/// <summary>Lines of longitude every 30°.</summary>
+[Memo]
+Node Graticule(double height) =>
+  <path className="graticule" d={string.Join("", Enumerable.Range(0, 13).Select(i => $"M{i / 12.0 * MapMath.W} 0V{height}"))} />;

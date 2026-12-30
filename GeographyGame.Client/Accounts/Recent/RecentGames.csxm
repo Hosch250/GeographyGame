@@ -1,0 +1,40 @@
+using static GeographyGame.Client.Accounts.Recent.RecentGamesParts;
+
+/// <summary>The player's recent games (or a friend's), filtered by game type; `empty` says why there are none.</summary>
+Node RecentGames(IReadOnlyList<AccountGame> games, string empty = "No games yet. Your games show up here.") {
+  var (filter, setFilter) = UseState<DeckKind?>(null);
+  var shown = games.Where(g => filter is null || (filter == DeckKind.Trip) == Destinations.DestinationFor(g.TileSet) is not null).ToList();
+
+  return (
+    <section className="acct-card acct-games" aria-labelledby="games-title">
+      <div className="hist-head">
+        <h2 id="games-title">Recent games</h2>
+        <div className="gseg" role="group" aria-label="Game type">
+          {Filters.Select(show => (
+            <button key={show.label} type="button" aria-pressed={filter == show.kind} onClick={() => setFilter(show.kind)}>
+              {show.label}
+            </button>
+          ))}
+        </div>
+      </div>
+      {shown.Count != 0 ? (
+        <ul className="grows">
+          {shown.Select(g => (
+            <GameRow key={g.Id} game={g} />
+          ))}
+        </ul>
+      ) : (
+        <p className="acct-empty">{games.Count != 0 ? "No games of this type yet." : empty}</p>
+      )}
+    </section>
+  );
+}
+
+public static class RecentGamesParts {
+  /// <summary>Null shows every game.</summary>
+  public static readonly IReadOnlyList<(DeckKind? kind, string label)> Filters = [
+    (null, "All"),
+    (DeckKind.Chain, "Border chain"),
+    (DeckKind.Trip, "Trips"),
+  ];
+}

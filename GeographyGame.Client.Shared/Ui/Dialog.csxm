@@ -1,0 +1,28 @@
+/// <summary>
+/// A modal on the native `dialog` element: Escape and a click on the backdrop close it. `open` is for one that stays
+/// mounted, `onOpen` runs once it shows (to focus a field, say), and `portal` renders it into the body, so the panel
+/// that opened it doesn't clip or restyle it.
+/// </summary>
+public Node Dialog(Action onClose, Children children, bool open = true, Action? onOpen = null, string? className = null, bool portal = false, [Rest] Html.DialogProps? rest = null) {
+  var box = UseRef<HtmlDialogElement>();
+  // the latest onOpen, without reopening the dialog when it changes
+  var opened = UseEffectEvent(() => onOpen?.Invoke());
+
+  UseEffect(() => {
+    if (box.Current is not { } dialog) return;
+    if (open && !dialog.Open) {
+      dialog.ShowModal();
+      opened();
+    } else if (!open && dialog.Open) {
+      dialog.Close();
+    }
+  }, [open]);
+
+  // a click on the backdrop lands on the dialog element itself
+  void CloseOnBackdrop(MouseEvent e) {
+    if (e.Target == box.Current) onClose();
+  }
+
+  var dialog = <dialog ref={box} className={className} {...rest} onClose={onClose} onClick={CloseOnBackdrop}>{children}</dialog>;
+  return portal ? <Portal target={Document.Body}>{dialog}</Portal> : dialog;
+}

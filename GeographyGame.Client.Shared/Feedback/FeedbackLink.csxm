@@ -1,0 +1,13 @@
+/// <summary>A button that opens the feedback form; `context` ties the note to a place when it's in a details sheet.</summary>
+public Node FeedbackLink(string? className = null, FeedbackContext? context = null, Children children = default) {
+  var (open, setOpen) = UseState(false);
+  return (
+    <>
+      <button type="button" className={className} onClick={() => setOpen(true)}>
+        {children.Any() ? children : "💬 Feedback"}
+      </button>
+      {/* keyed on the place so a sheet that moves to another place starts a fresh note */}
+      <FeedbackDialog key={context?.Place} open={open} context={context} onClose={() => setOpen(false)} />
+    </>
+  );
+}

@@ -1,0 +1,68 @@
+/// <summary>
+/// Name, subregion and every neighbour of a tile; neighbours already on your route show their stop number. On a trail or
+/// journey a neighbour lights up only when the tile could go in an empty slot beside it now (tiles only go in empty
+/// slots there), and the summary counts the open slots. `pile`: the tile is the top of that discard pile, previewed.
+/// </summary>
+Node TileDetails(Tile tile, string kicker, string? instruction, int? pile) {
+  var game = GameSessionHook.UseGame();
+  var turn = TurnHook.UseTurn();
+  var route = turn.Route;
+  var slots = turn.Slots;
+  var destination = turn.Destination;
+  var trip = turn.Trip;
+  var (_, openPlace) = PlaceParamHook.UsePlaceParam();
+  var info = GameGeo.GamePlaceInfo(game, tile);
+  var stops = route.Index().Where(x => x.Item is not null).ToDictionary(x => x.Item!.Iso, x => x.Index);
+  var open = StopsHook.TripOpenSlots(turn, tile, pile ?? null);
+  // the stops whose link helps: any linked stop, or on a trail or journey one beside a slot open to the tile
+  var useful = route.Index().Where(x => x.Item is not null && StopsHook.LinkCounts(turn, tile, x.Index, open)).Select(x => x.Item!.Iso).ToHashSet();
+  var onRoute = useful.Count;
+  string StopName(int i) => trip is not null ? $"day {TripRules.TripShort(trip, i)}" : slots is not null ? $"day {DestinationRules.SlotShort(slots, i)}" : $"stop {i + 1}";
+  var noun = destination is not null || trip is not null ? "links" : "borders";
+  var kind = HintText.KindOf(turn, tile);
+
+  return (
+    <div className="hand-details">
+      <div className="hd-kicker">{kicker}</div>
+      <h3>
+        {info.Name}{" "}
+        <button type="button" className="pd-hint-link" onClick={() => openPlace(tile.Iso)}>
+          Guidebook
+        </button>
+      </h3>
+      <div className="hd-sub">
+        {!string.IsNullOrEmpty(kind) ? (
+          <span className="hd-kind" style={new() { color = info.Subregion.Color }}>
+            {/* a trip's kind already names the stage or city */}
+            {!string.IsNullOrEmpty(info.Subregion.Name) && trip is null ? $"{info.Subregion.Name}, " : ""}
+            {kind}
+          </span>
+        ) : (
+          info.Subregion.Name
+        )}
+        {!string.IsNullOrEmpty(info.Subregion.Name) ? " · " : null}
+        {trip is not null && open is not null
+          ? open.Count != 0
+            ? $"fits {open.Count} open {(open.Count == 1 ? "slot" : "slots")}{(onRoute != 0 ? $", beside {onRoute} of your stops" : "")}"
+            : "fits none of your open slots now"
+          : onRoute != 0
+            ? $"{noun} {onRoute} of your stops"
+            : $"{noun} none of your stops"}
+      </div>
+      {info.Transport && trip is null ? <div className="hd-warn">A transport link can't be your first or last stop.</div> : null}
+      <WeatherNote />
+      <ul className="hd-chips" tabIndex={0} aria-label={info.Transport || destination is not null || trip is not null ? "Places it links" : "Borders"}>
+        {((List<string>)[.. tile.BordersISOs.Where(iso => useful.Contains(iso)), .. tile.BordersISOs.Where(iso => !useful.Contains(iso))]).Select(iso => {
+          var stop = useful.Contains(iso) ? stops.GetValueOrDefault(iso) : (int?)null;
+          return (
+            <li key={iso} className={stop is not null ? "on" : ""}>
+              {GameGeo.GamePlaceName(game, iso)}
+              {stop is not null ? <i>{StopName(stop.Value)}</i> : null}
+            </li>
+          );
+        })}
+      </ul>
+      {!string.IsNullOrEmpty(instruction) ? <div className="hd-next">{instruction}</div> : null}
+    </div>
+  );
+}

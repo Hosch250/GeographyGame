@@ -1,0 +1,122 @@
+/// <summary>
+/// The map with its top bar, legend and zoom, and the panel beside it (a bottom sheet on a phone) with the Place,
+/// Transport and Route tabs. The deck and the picked place live in the address.
+/// </summary>
+Node AtlasExplorer(Atlas atlas) {
+  var query = Routing.UseAddress().Query;
+  var (place, setPlace) = PlaceParamHook.UsePlaceParam();
+  var deck = atlas.DeckById.GetValueOrDefault(query["deck"] ?? "");
+  var sel = UseMemo(() => ExplorerParts.Selection(atlas, deck, place), [atlas, deck, place]);
+
+  var (tab, setTab) = UseState(() => query["tab"] switch { "route" => AtlasTab.Route, "transport" => AtlasTab.Transport, _ => AtlasTab.Place });
+  var (mode, setMode) = UseState(FillMode.Land);
+  var months = MonthPlayerHook.UseMonthPlayer(ClimateFills.IsMonthlyMode(mode));
+  var (layersOpen, setLayersOpen) = UseState(false);
+  var (themeHi, setThemeHi) = UseState<string?>(null);
+  var (route, setRoute) = UseState<RouteAnswer?>(null);
+  var ends = RouteEndsHook.UseRouteEnds(atlas, deck);
+
+  var map = UseRef<MapHandle>();
+  var sheet = AtlasSheetHook.UseAtlasSheet();
+  var layout = AtlasLayoutHook.UseAtlasLayout(sheet.Closed);
+  var tip = HoverTipHook.UseHoverTip(layout.Root);
+  var hover = tip.Hover;
+
+  void OpenPanel() {
+    if (sheet.Closed) sheet.SetStop(SheetStop.Open);
+  }
+  void OpenPlace() {
+    setTab(AtlasTab.Place);
+    OpenPanel();
+  }
+  var nav = AtlasNavHook.UseAtlasNav(atlas, deck, sel, setPlace, map, OpenPlace, setRoute.Invoke);
+  void Pick(Target? target) => nav.Select(target, Fly.Show);
+
+  UseEffect(() => Window.Listen("keydown", (KeyboardEvent e) => {
+    if (e.Key != "Escape") return;
+    setRoute(null);
+    setPlace(null);
+    setLayersOpen(false);
+  }), [setPlace]);
+
+  var layers = (
+    <LayersMenu
+      open={layersOpen}
+      onOpen={setLayersOpen}
+      mode={mode}
+      onMode={next => {
+        setMode(next);
+        setThemeHi(null);
+        months.SetPlaying(false);
+      }}
+    />
+  );
+
+  return (
+    <main className="atlas-page">
+      <div className={ExplorerParts.Classes(layout, sheet)} ref={layout.Root} style={ExplorerParts.Sizes(layout, sheet)}>
+        {/* the panel covers part of the map: a clicked place is brought into the free part */}
+        <MapView handle={map} atlas={atlas} deck={deck} mode={mode} hover={hover} selected={tab == AtlasTab.Route ? null : sel} route={tab == AtlasTab.Route ? route?.Path : null}
+          themeHi={themeHi} month={months.Month} insets={layout.Insets} onHover={tip.OnHover} onLeave={tip.OnLeave} onSelect={target => nav.Select(target, Fly.Center)} />
+        <AtlasTopBar atlas={atlas} deckId={deck?.Id} onDeck={nav.SetDeck} names={nav.Names} byName={nav.ByName} onFind={code => Pick(new(code))} layers={layers} />
+        <button type="button" className="glass pshow" onClick={OpenPanel}>
+          ‹ Guidebook
+        </button>
+        <Legend atlas={atlas} deck={deck} mode={mode} hoverCode={hover is { IsPlace: true } ? hover.Code : null} onThemeHi={setThemeHi} months={months} />
+        <ZoomControls map={map} />
+        <div className="glass tip" ref={tip.TipRef}>
+          <HoverTip atlas={atlas} target={hover} deckId={deck?.Id} mode={mode} month={months.Month} />
+        </div>
+        <AtlasPanel
+          tab={tab}
+          onTab={next => {
+            setTab(next);
+            OpenPanel();
+          }}
+          closed={sheet.Closed}
+          onToggle={() => sheet.SetStop(sheet.Closed ? SheetStop.Open : SheetStop.Closed)}
+          mobile={layout.Mobile}
+          handle={sheet.Drag.Handle}
+          details={tab == AtlasTab.Place && sel is not null}
+        >
+          {tab == AtlasTab.Transport ? (
+            <TransportList atlas={atlas} deck={deck} hover={hover} sel={sel} onHover={tip.SetHover} onSelect={Pick} />
+          ) : tab == AtlasTab.Route ? (
+            <RouteFinder atlas={atlas} ends={ends} onFind={nav.RunRoute} route={route} onSelect={Pick} />
+          ) : sel is not null ? (
+            <AtlasPlacePanel atlas={atlas} sel={sel} deckId={deck?.Id} routeIsos={route?.Path?.Path} onSelect={Pick} onDeck={nav.SetDeck} />
+          ) : (
+            <AtlasIntro atlas={atlas} deck={deck} onSelect={Pick} />
+          )}
+        </AtlasPanel>
+      </div>
+    </main>
+  );
+}
+
+internal static class ExplorerParts {
+  /// <summary>The picked place or link, from ?place= ("$DR" for a transport link of the deck shown).</summary>
+  public static Target? Selection(Atlas atlas, AtlasDeck? deck, string? place) {
+    if (place is null) return null;
+    if (AtlasData.IsLink(place)) return deck?.Tile.ContainsKey(place) == true ? new(place, deck.Id) : null;
+    return atlas.Places.ContainsKey(place) ? new(place) : null;
+  }
+
+  public static string Classes(AtlasLayoutInfo layout, AtlasSheetInfo sheet) => new[] {
+    "atlas",
+    layout.Mobile ? "mobile" : null,
+    sheet.Closed ? "pclosed" : null,
+    layout.Mobile && sheet.Full ? "pfull" : null,
+    sheet.Drag.Dragging ? "dragging" : null,
+  }.Classes();
+
+  /// <summary>The panel's size, for the page's CSS.</summary>
+  public static Style Sizes(AtlasLayoutInfo layout, AtlasSheetInfo sheet) {
+    var height = layout.SheetHeight(sheet.Stop);
+    return new() {
+      ["--sheet"] = sheet.Drag.Dragging ? SheetDragHook.DraggedHeight($"{height}px", sheet.Drag.Offset) : $"{height}px",
+      ["--pr"] = $"{(!layout.Mobile && !sheet.Closed ? 360 : 0)}px",
+      ["--pb"] = $"{(layout.Mobile ? Math.Min(height, layout.SheetHeight(SheetStop.Open)) : 0)}px",
+    };
+  }
+}

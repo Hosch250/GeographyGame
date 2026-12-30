@@ -1,0 +1,119 @@
+using static GeographyGame.Client.Details.ClimateParts;
+
+public sealed record ClimateStats {
+  public required IReadOnlyList<double> TempC { get; init; }
+  public required IReadOnlyList<double> RainMm { get; init; }
+  public required double Mean { get; init; }
+  public required double Rain { get; init; }
+  public required int IMax { get; init; }
+  public required int IMin { get; init; }
+  public required int IWet { get; init; }
+  public required int IDry { get; init; }
+}
+
+/// <summary>The climate section: headline figures, the climograph, and notes on which source the figures come from.</summary>
+Node ClimateSection(ClimateFacts? climate, string name, IReadOnlyList<FactSource> sources) {
+  var main = climate is not null ? (climate.Station ?? climate.Model) : null;
+  if (climate is null || main is null) {
+    return (
+      <section className="pd-sec">
+        <h4>Climate</h4>
+        <div className="pd-missing">No climate data. The World Bank climate portal has no country average for {name}.</div>
+      </section>
+    );
+  }
+
+  var alt = climate.Station is not null && climate.Model is not null ? climate.Model : null;
+  var m = StatsOf(main);
+  var a = alt is not null ? StatsOf(alt) : null;
+  var mainName = climate.Station is not null ? "stations" : "model";
+  var rainGap = a is not null ? Math.Abs(m.Rain - a.Rain) / Math.Max(Math.Max(m.Rain, a.Rain), 1) : 0;
+  var tGap = a is not null ? Math.Abs(m.Mean - a.Mean) : 0;
+  var rainOff = rainGap > 0.25;
+  var tOff = tGap > 1.5;
+
+  return (
+    <section className="pd-sec">
+      <h4>
+        Climate <span>{climate.Period} average</span>
+        <SourceRef index={climate.Source} sources={sources} />
+      </h4>
+      <div className="pd-clim">
+        <div className="pd-fact">
+          <div className="v">{FactFormat.FmtTemp(m.Mean)}</div>
+          <div className="k">mean temperature</div>
+          {a is not null ? <div className="v2">model: {FactFormat.FmtTemp(a.Mean)}</div> : null}
+        </div>
+        <div className="pd-fact">
+          <div className="v">{FactFormat.FmtMm(m.Rain)}</div>
+          <div className="k">rain a year</div>
+          {a is not null ? <div className="v2">model: {FactFormat.FmtMm(a.Rain)}</div> : null}
+        </div>
+        <div className="pd-fact">
+          <div className="v">{Swing(m)}</div>
+          <div className="k">yearly swing</div>
+          {a is not null ? <div className="v2">model: {Swing(a)}</div> : null}
+        </div>
+      </div>
+      <Climograph main={main} alt={alt} mainName={mainName} />
+      <div className="pd-ckey">
+        <span>
+          <i />
+          rain, {mainName}
+        </span>
+        <span>
+          <i className="t" />
+          temperature, {mainName}
+        </span>
+        {alt is not null ? (
+          <>
+            <span>
+              <i className="b2" />
+              rain, model
+            </span>
+            <span>
+              <i className="t2" />
+              temperature, model
+            </span>
+          </>
+        ) : null}
+      </div>
+      {a is not null && (rainOff || tOff) ? (
+        <div className="pd-disagree">
+          The two sources disagree:{" "}
+          {rainOff ? $"rain {FactFormat.FmtMm(m.Rain)} from stations vs {FactFormat.FmtMm(a.Rain)} from the model" : null}
+          {rainOff && tOff ? "; " : null}
+          {tOff ? $"mean temperature {FactFormat.FmtTemp(m.Mean)} from stations vs {FactFormat.FmtTemp(a.Mean)} from the model" : null}. Stations are sparse in
+          deserts, mountains and on small islands, and the model smooths over places smaller than its 25 km grid.
+        </div>
+      ) : null}
+      <p className="pd-meta pd-lines">
+        Warmest {FactFormat.Months[m.IMax]} ({FactFormat.FmtTemp(m.TempC[m.IMax])}), coldest {FactFormat.Months[m.IMin]} ({FactFormat.FmtTemp(m.TempC[m.IMin])}). Wettest{" "}
+        {FactFormat.Months[m.IWet]} ({Num.Round(m.RainMm[m.IWet])} mm), driest {FactFormat.Months[m.IDry]} ({Num.Round(m.RainMm[m.IDry])} mm)
+        {alt is not null ? ", from stations" : ""}.
+      </p>
+      {climate.Station is null ? <p className="pd-meta pd-lines">Model only: no weather-station average exists for {name}.</p> : null}
+      {climate.Station is not null && climate.Model is null ? <p className="pd-meta pd-lines">Only station figures exist for {name}.</p> : null}
+    </section>
+  );
+}
+
+public static class ClimateParts {
+  public static ClimateStats StatsOf(ClimateSeries series) {
+    var (tempC, rainMm) = (series.TempC, series.RainMm);
+    var mean = tempC.Average();
+    var rain = rainMm.Sum();
+    return new ClimateStats {
+      TempC = tempC,
+      RainMm = rainMm,
+      Mean = mean,
+      Rain = rain,
+      IMax = tempC.IndexOf(tempC.Max()),
+      IMin = tempC.IndexOf(tempC.Min()),
+      IWet = rainMm.IndexOf(rainMm.Max()),
+      IDry = rainMm.IndexOf(rainMm.Min()),
+    };
+  }
+
+  public static string Swing(ClimateStats s) => $"{(s.TempC[s.IMax] - s.TempC[s.IMin]).ToFixed(1)} °C";
+}

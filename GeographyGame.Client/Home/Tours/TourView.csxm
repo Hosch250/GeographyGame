@@ -1,0 +1,126 @@
+/// <summary>How the tree is drawn: today's has a map, the past's a timeline.</summary>
+public enum TreeView { Tree, Map, Timeline }
+
+/// <summary>The world and region buttons, with their deck counts, and the view switch.</summary>
+Node FocusBar(Tour tour, GameMode mode, string focus, TreeView view, Action<TreeView> onView, Action<string> onFocus) {
+  var then = tour.Era == Era.Then;
+  // a past deck can sit in several regions (the Roman Empire is in three), so a region counts every deck inside it
+  int InContinent(string c) => then ? tour.Summary(c, mode).Built : tour.Decks.Where(d => tour.ContinentOf(d).Id == c).ToList().Count;
+  return (
+    <div className="focus">
+      <button type="button" aria-pressed={focus == "world"} onClick={() => onFocus("world")}>
+        {then ? "⏳" : "🌍"} World<i>{tour.Decks.Count + (then ? 0 : tour.Continents.Count)}</i>
+      </button>
+      {tour.Continents.Select(c => (
+        <button
+          key={c.Id}
+          type="button"
+          aria-pressed={focus == c.Id}
+          style={new() { ["--c"] = tour.ColorOf(c) }}
+          onClick={() => onFocus(c.Id)}
+        >
+          {c.Icon} {c.Name}
+          <i>{InContinent(c.Id) + (then ? 0 : 1)}</i>
+        </button>
+      ))}
+      <span className="tv" role="group" aria-label="View">
+        <button type="button" aria-pressed={view == TreeView.Tree} onClick={() => onView(TreeView.Tree)}>
+          🌳 Tree
+        </button>
+        {then ? (
+          <button type="button" aria-pressed={view == TreeView.Timeline} onClick={() => onView(TreeView.Timeline)}>
+            ⏳ Timeline
+          </button>
+        ) : (
+          <button type="button" aria-pressed={view == TreeView.Map} onClick={() => onView(TreeView.Map)}>
+            🗺️ Map
+          </button>
+        )}
+      </span>
+    </div>
+  );
+}
+
+/// <summary>
+/// The tree, one level at a time, or the map, beside the picked deck's details; on a phone, one list with the details
+/// in a sheet. `at` is the level open, `selected` the deck in the panel, `fresh` decks a new visa just opened (they pulse).
+/// </summary>
+Node TourView(Tour tour, GameMode mode, string at, string selected, IReadOnlySet<string> fresh, Action<string> onAt, Action<string> onSelect, Node? panel) {
+  var phone = ViewStateHook.UseIsPhone();
+  // today's tree has a map; the past's has a timeline in its place
+  var (view, setView) = UseState(TreeView.Tree);
+  var then = tour.Era == Era.Then;
+  var (sheet, setSheet) = UseState(false);
+  var wrap = UseRef<HtmlDivElement>();
+  var (width, setWidth) = UseState<double>(1080);
+  var (motion, goTo) = LevelMotionHook.UseLevelMotion(wrap, tour, at, onAt);
+
+  UseLayoutEffect(() => {
+    if (wrap.Current is not { } element) return null;
+    var observer = new ResizeObserver(_ => setWidth(element.ClientWidth));
+    observer.Observe(element);
+    setWidth(element.ClientWidth);
+    return observer.Dispose;
+  }, [phone]);
+
+  var focus = at == "world" ? "world" : tour.ContinentOf(tour.ById[at]).Id;
+  if (phone) {
+    return (
+      <TourMobile
+        tour={tour}
+        mode={mode}
+        view={then && view == TreeView.Timeline ? TreeView.Timeline : TreeView.Tree}
+        onView={then ? setView.Invoke : null}
+        selected={selected}
+        sheet={sheet ? panel : null}
+        onPick={id => {
+          onSelect(id);
+          setSheet(true);
+        }}
+        onCloseSheet={() => setSheet(false)}
+      />
+    );
+  }
+
+  return (
+    <div className="tour-body">
+      <div className="tree-wrap" ref={wrap}>
+        <FocusBar
+          tour={tour}
+          mode={mode}
+          focus={focus}
+          view={view}
+          onView={setView}
+          onFocus={id => {
+            if (id != "world") onSelect(id);
+            goTo(id, null);
+          }}
+        />
+        {view == TreeView.Timeline && then ? (
+          <TourTimeline tour={tour} mode={mode} selected={selected} onPick={onSelect} />
+        ) : view == TreeView.Map && !then ? (
+          <TourMap tour={tour} mode={mode} focus={focus} selected={selected} onPick={onSelect} />
+        ) : (
+          <TourLevel
+            key={at}
+            tour={tour}
+            mode={mode}
+            at={at}
+            selected={selected}
+            fresh={fresh}
+            width={width}
+            motion={motion}
+            onPick={(id, from) => {
+              onSelect(id);
+              if (from is not null) goTo(id, from);
+            }}
+            onGo={next => goTo(next, null)}
+          />
+        )}
+      </div>
+      <aside className="panel" aria-label="Deck details">
+        {panel}
+      </aside>
+    </div>
+  );
+}

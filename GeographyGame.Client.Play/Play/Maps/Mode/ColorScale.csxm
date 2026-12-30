@@ -1,0 +1,13 @@
+/// <summary>A colour bar with its ticks; `log` spaces the colours on a log scale.</summary>
+Node ColorScale(IReadOnlyList<ColorStop> stops, IReadOnlyList<(int at, string text)> ticks, bool log = false) => (
+  <div className="mm-scale">
+    <div className="mm-bar" style={new() { background = ColorScales.Gradient(stops, log) }} />
+    <div className="mm-ticks">
+      {ticks.Select(tick => (
+        <span key={tick.text} style={new() { left = $"{ColorScales.BarPosition(stops, tick.at, log)}%" }}>
+          {tick.text}
+        </span>
+      ))}
+    </div>
+  </div>
+);

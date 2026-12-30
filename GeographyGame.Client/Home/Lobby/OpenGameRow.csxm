@@ -1,0 +1,29 @@
+Node OpenGameRow(JoinableGame game, bool disabled, bool pending, Action<string, int> onJoin) {
+  var region = Destinations.GameRegionFor(game.Region);
+
+  return (
+    <li className="open-game" style={new() { ["--band"] = region.Color }}>
+      <RegionArt region={region} tone={ArtTone.Dark} />
+      <div className="info">
+        <b>
+          {region.Name}
+          {game.Mode == GameMode.FreePlay ? <span className="badge free">🎲 Free play</span> : <span className="badge tour">🛂 Grand Tour</span>}{" "}
+          <small>· {LobbyFormat.RoomCode(game.Id)}</small>
+        </b>
+        <small>
+          {game.PlayerCount} of {GameRules.MaxPlayers} players · active {LobbyFormat.ActiveAgo(game.LastActiveOn)}
+        </small>
+        <SeatMeter playerCount={game.PlayerCount} />
+      </div>
+      <button
+        type="button"
+        className="btn-gold"
+        disabled={disabled}
+        onClick={() => onJoin(game.Id, game.Region)}
+        aria-label={$"Join {region.Name} game {LobbyFormat.RoomCode(game.Id)}"}
+      >
+        {pending ? "Joining…" : "Join"}
+      </button>
+    </li>
+  );
+}

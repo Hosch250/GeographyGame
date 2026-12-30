@@ -1,0 +1,38 @@
+/// <summary>A short culture summary and links to articles on the country's culture.</summary>
+Node CultureSection(CountryFacts facts, bool hasBlurb) {
+  var culture = facts.Culture;
+  if (culture is null) {
+    return hasBlurb ? null : (
+      <section className="pd-sec">
+        <h4>Culture</h4>
+        <Missing facts={facts} name={facts.Name}>
+          No culture summary from an allowed source.
+        </Missing>
+      </section>
+    );
+  }
+  var summary = (!hasBlurb ? culture.Summary : null);
+  if (summary is null && culture.Sections.Count == 0) {
+    return null;
+  }
+  return (
+    <section className="pd-sec">
+      <h4>Culture</h4>
+      {summary is not null ? (
+        <p className="pd-summary">
+          {summary}
+          <SourceRef index={culture.Source} sources={facts.Sources} />
+        </p>
+      ) : null}
+      {culture.Sections.Count > 0 ? (
+        <div className="pd-chips">
+          {culture.Sections.Select(s => (
+            <a key={s.Url} className="pd-chip" href={s.Url} target="_blank" rel="noopener noreferrer">
+              {s.Title} ↗
+            </a>
+          ))}
+        </div>
+      ) : null}
+    </section>
+  );
+}

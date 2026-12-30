@@ -1,39 +1,41 @@
-using Microsoft.AspNetCore.StaticFiles;
 using Microsoft.Net.Http.Headers;
 
 namespace GeographyGame;
 
 /// <summary>
-/// Cache headers for the built client. Vite's bundles in /assets carry a content hash in their names, so they never
-/// change and are cached for a year. The page itself is always revalidated, so a deploy shows up on the next visit.
-/// The map data (atlas, city maps, flags, facts) keeps fixed names: a day's caching saves returning players from
-/// downloading it again without leaving them on old data for long.
+/// Cache headers for the client's map data. MapStaticAssets already caches files with a hash in their names for good, and
+/// has the browser check the others on each visit. The map data (atlas, city maps, flags, facts) keeps fixed names, so a
+/// day's caching saves returning players those checks without leaving them on old data for long.
 /// </summary>
 public static class StaticCaching
 {
-    private const string Immutable = "public, max-age=31536000, immutable";
     private const string OneDay = "public, max-age=86400";
-    private const string Revalidate = "no-cache";
 
-    public static void Apply(StaticFileResponseContext context)
+    private static readonly PathString[] DataFolders =
+    [
+        "/atlas", "/city-maps", "/country-facts", "/destination-facts", "/flags", "/grand-tour", "/north-america-svgs",
+        "/og", "/region-covers", "/tour-tree.json",
+    ];
+
+    public static IApplicationBuilder UseStaticCaching(this IApplicationBuilder app) =>
+        app.Use((context, next) =>
+        {
+            if (DataFolders.Any(folder => context.Request.Path.StartsWithSegments(folder, out var rest) && IsFile(folder, rest)))
+            {
+                context.Response.OnStarting(() => CacheForADay(context.Response));
+            }
+            return next();
+        });
+
+    /// <summary>/atlas is a page too, so only paths to a file count.</summary>
+    private static bool IsFile(PathString folder, PathString rest) => Path.HasExtension(rest.HasValue ? rest.Value : folder.Value);
+
+    private static Task CacheForADay(HttpResponse response)
     {
-        var path = context.Context.Request.Path;
-        var name = context.File.Name;
-
-        string value;
-        if (path.StartsWithSegments("/assets"))
+        if (response.StatusCode is StatusCodes.Status200OK or StatusCodes.Status304NotModified)
         {
-            value = Immutable;
+            response.Headers[HeaderNames.CacheControl] = OneDay;
         }
-        else if (name.EndsWith(".html", StringComparison.OrdinalIgnoreCase))
-        {
-            value = Revalidate;
-        }
-        else
-        {
-            value = OneDay;
-        }
-
-        context.Context.Response.Headers[HeaderNames.CacheControl] = value;
+        return Task.CompletedTask;
     }
 }

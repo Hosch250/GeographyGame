@@ -1,0 +1,5 @@
+/* While a page's code is on its way, and when it doesn't arrive (LazyPages.csxm). */
+.page-loading { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; color: var(--muted); font-size: 14px; }
+.page-loading p { margin: 0; }
+.page-loading-text { animation: page-loading-show 0s 400ms both; }
+@keyframes page-loading-show { from { visibility: hidden; } }

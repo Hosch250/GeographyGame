@@ -1,0 +1,19 @@
+public sealed record SegmentOption<T>(T Value, string Label, Node? Icon = null);
+
+/// <summary>A row of buttons, one of them on: which value `T` has.</summary>
+Node SegmentedControl<T>(IReadOnlyList<SegmentOption<T>> options, T value, Action<T> onChange, string? title = null) where T : struct, Enum => (
+  <div className="seg" role="group" title={title} aria-label={title}>
+    {options.Select(option => (
+      <button
+        key={option.Value}
+        type="button"
+        className={option.Value.Equals(value) ? "on" : ""}
+        aria-pressed={option.Value.Equals(value)}
+        onClick={() => onChange(option.Value)}
+      >
+        {option.Icon}
+        {option.Label}
+      </button>
+    ))}
+  </div>
+);

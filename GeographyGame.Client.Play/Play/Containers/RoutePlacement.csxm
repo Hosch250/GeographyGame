@@ -1,0 +1,27 @@
+/// <summary>Picks the bottom dock or the left column from the Bottom/Left setting.</summary>
+Node RoutePlacement(LayoutPrefs prefs, Action<Func<LayoutPrefs, LayoutPrefs>> change, string dockSlot, string columnSlot, int tileWidth, int gap, bool tray = false, Node? header = null, Node? slimHeader = null) {
+  return prefs.RoutePos == RoutePos.Bottom ? (
+    <div className={dockSlot}>
+      <RouteDock tileWidth={tileWidth} gap={gap} tray={tray} open={prefs.DockOpen} onToggle={() => change(p => p with { DockOpen = !p.DockOpen })} />
+    </div>
+  ) : (
+    <div className={$"stack {columnSlot}"}>
+      <RouteColumn header={header} slimHeader={slimHeader} open={prefs.ColOpen} onToggle={() => change(p => p with { ColOpen = !p.ColOpen })} />
+    </div>
+  );
+}
+
+/// <summary>The Bottom/Left switch for where the route sits.</summary>
+Node RoutePosControl(LayoutPrefs prefs, Action<Func<LayoutPrefs, LayoutPrefs>> change) {
+  return (
+    <SegmentedControl
+      title="Where your route tiles sit"
+      value={prefs.RoutePos}
+      onChange={value => change(p => p with { RoutePos = value })}
+      options={[
+        new(RoutePos.Bottom, "Bottom", <i className="rp-icon bottom" />),
+        new(RoutePos.Left, "Left", <i className="rp-icon left" />),
+      ]}
+    />
+  );
+}

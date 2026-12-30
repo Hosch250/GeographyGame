@@ -1,0 +1,32 @@
+/// <summary>A deck's details as a phone's bottom sheet, which drags up to fill the screen and down (or Escape) to close.</summary>
+Node TourMobileSheet(Children children, Action onClose) {
+  var (full, setFull) = UseState(false);
+  var drag = SheetDragHook.UseSheetDrag(
+    stop: full ? SheetStop.Full : SheetStop.Open,
+    onStop: stop => {
+      if (stop == SheetStop.Closed) onClose();
+      else setFull(stop == SheetStop.Full);
+    },
+    onTap: () => setFull(!full),
+    label: full ? "Shrink the details" : "Expand the details");
+
+  UseEffect(() => Window.Listen("keydown", (KeyboardEvent e) => {
+    if (e.Key == "Escape") onClose();
+  }), [onClose]);
+
+  return (
+    <>
+      <div className="m-sheet-scrim" onClick={onClose} />
+      <div
+        className={$"m-sheet{(full ? " full" : "")}{(drag.Dragging ? " dragging" : "")}"}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Deck details"
+        style={drag.Dragging ? new() { height = SheetDragHook.DraggedHeight(full ? "100dvh" : "82dvh", drag.Offset), maxHeight = "none" } : null}
+      >
+        <div className="grab" {...drag.Handle} />
+        <div className="panel">{children}</div>
+      </div>
+    </>
+  );
+}

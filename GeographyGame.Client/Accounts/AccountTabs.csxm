@@ -1,0 +1,56 @@
+/// <summary>
+/// The account page's tabs, as the ARIA tabs pattern has them: arrow keys, Home and End move between the tabs and
+/// open the one they land on; Tab moves on into the open panel. `requests` badges the Friends tab.
+/// </summary>
+Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, int requests, Children children) {
+  var buttons = UseRef(new Dictionary<AccountTab, HtmlButtonElement>());
+
+  var shown = AccountTabsParts.Tabs.First(t => t.tab == tab);
+
+  void OnKeyDown(KeyboardEvent e) {
+    var tabs = AccountTabsParts.Tabs;
+    var at = tabs.FindIndex(t => t.tab == tab);
+    int? to = e.Key switch { "ArrowRight" => at + 1, "ArrowLeft" => at - 1, "Home" => 0, "End" => tabs.Count - 1, _ => null };
+    if (to is null) return;
+    e.PreventDefault();
+    var next = tabs[(to.Value + tabs.Count) % tabs.Count].tab;
+    onTab(next);
+    buttons.Current!.GetValueOrDefault(next)?.Focus();
+  }
+
+  return (
+    <>
+      <div className="acct-tabs" role="tablist" aria-label="Your account" onKeyDown={OnKeyDown}>
+        {AccountTabsParts.Tabs.Select(t => (
+          <button
+            key={t.tab}
+            ref={button => { buttons.Current![t.tab] = button; return () => buttons.Current!.Remove(t.tab); }}
+            id={$"acct-tab-{t.id}"}
+            type="button"
+            role="tab"
+            aria-selected={tab == t.tab}
+            aria-controls={$"acct-panel-{t.id}"}
+            tabIndex={tab == t.tab ? 0 : -1}
+            onClick={() => onTab(t.tab)}
+          >
+            {t.label}
+            {t.tab == AccountTab.Friends && requests > 0 ? (
+              <span className="acct-tab-badge">
+                {requests}
+                <span className="visually-hidden"> {requests == 1 ? "request" : "requests"}</span>
+              </span>
+            ) : null}
+          </button>
+        ))}
+      </div>
+      <div className="acct-panel" id={$"acct-panel-{shown.id}"} role="tabpanel" aria-labelledby={$"acct-tab-{shown.id}"}>
+        {children}
+      </div>
+    </>
+  );
+}
+
+internal static class AccountTabsParts {
+  public static readonly IReadOnlyList<(AccountTab tab, string id, string label)> Tabs =
+    [(AccountTab.Passport, "passport", "Passport"), (AccountTab.Friends, "friends", "Friends")];
+}

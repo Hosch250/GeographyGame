@@ -1,4 +1,4 @@
-// Writes GeographyGame/client/public/site/decks.json: one entry per deck for the pages a link or a search engine sees
+// Writes GeographyGame.Client/wwwroot/site/decks.json: one entry per deck for the pages a link or a search engine sees
 // (GeographyGame/Site/SitePages.cs), the deck explorer's readable URLs (/deck/<slug>) and the preview pictures
 // (og-images.mjs):
 //   node export-site.mjs

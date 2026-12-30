@@ -1,0 +1,76 @@
+public enum PlanPart { Ground, Top }
+
+/// <summary>
+/// A history city's plan, over today's land and water: the plan's own parchment, then water, fields, quarters, squares,
+/// buildings, streets and walls, with labels on top. Line widths and label sizes stay the same on screen at any zoom
+/// (cityMap.css scales them by the camera's --inv).
+/// 
+/// Most plans sit on today's coasts and rivers, so their fields and quarters go under today's water (the ground
+/// part, drawn before the tiers) and only show again over the ground a `land` patch gives back. A plan with an `extent`
+/// hides today's water there and draws all its own, so it draws everything on top.
+/// </summary>
+[Memo]
+Node PlanLayers(CityPlan plan, PlanPart part = PlanPart.Top, string uid = "") {
+  var ground = (
+    <>
+      {!string.IsNullOrEmpty(plan.Green) ? <path className="pl-green" d={plan.Green} /> : null}
+      {!string.IsNullOrEmpty(plan.Built) ? <path className="pl-built" d={plan.Built} /> : null}
+    </>
+  );
+  if (part == PlanPart.Ground) return !string.IsNullOrEmpty(plan.Extent) ? null : <g className="cm-plan">{ground}</g>;
+  return (
+    <g className="cm-plan">
+      {!string.IsNullOrEmpty(plan.Extent) ? <path className="pl-extent" d={plan.Extent} /> : null}
+      {!string.IsNullOrEmpty(plan.Land) ? (
+        <>
+          <clipPath id={$"{uid}land"}>
+            <path d={plan.Land} />
+          </clipPath>
+          <path className="pl-extent" d={plan.Land} />
+          {string.IsNullOrEmpty(plan.Extent) ? <g clipPath={$"url(#{uid}land)"}>{ground}</g> : null}
+        </>
+      ) : null}
+      {!string.IsNullOrEmpty(plan.Extent) ? ground : null}
+      {!string.IsNullOrEmpty(plan.Water) ? <path className="pl-water" d={plan.Water} /> : null}
+      {plan.Rivers.Select((r, i) => (
+        // rivers keep their real width, so they widen as the map zooms in
+        <path key={i} className="pl-river" d={r.D} style={new() { strokeWidth = r.W }} />
+      ))}
+      {!string.IsNullOrEmpty(plan.Canals) ? <path className="pl-canal" d={plan.Canals} /> : null}
+      {!string.IsNullOrEmpty(plan.Squares) ? <path className="pl-square" d={plan.Squares} /> : null}
+      {!string.IsNullOrEmpty(plan.Buildings) ? <path className="pl-building" d={plan.Buildings} /> : null}
+      {!string.IsNullOrEmpty(plan.Lanes) ? <path className="pl-lane" d={plan.Lanes} /> : null}
+      {!string.IsNullOrEmpty(plan.Streets) ? <path className="pl-street" d={plan.Streets} /> : null}
+      {!string.IsNullOrEmpty(plan.Walls) ? (
+        <>
+          <path className="pl-wall" d={plan.Walls} />
+          <path className="pl-towers" d={plan.Walls} />
+        </>
+      ) : null}
+      {plan.Labels.Select((l, i) => (
+        // a seat's name sits just above its dot, or on the side its seats file gives
+        <text key={i} className={$"pl-label {PlanLayersParts.LabelClass(l.K)}"} {...(l.K == LabelKind.Seat ? PlanLayersParts.SeatSide(l.S) : null)} transform={$"translate({l.X} {l.Y}){(l.R is { } turn and not 0 ? $" rotate({turn})" : "")}"}>
+          {l.T}
+        </text>
+      ))}
+    </g>
+  );
+}
+
+internal static class PlanLayersParts {
+  public static string LabelClass(LabelKind kind) => kind switch {
+    LabelKind.Quarter => "quarter",
+    LabelKind.Street => "street",
+    LabelKind.Water => "water",
+    LabelKind.Place => "place",
+    _ => "seat",
+  };
+
+  /// <summary>A seat's name beside its dot, clear of the 1em dot: above, below, right or left.</summary>
+  public static Html.SvgProps SeatSide(LabelSide? side) => side switch {
+    LabelSide.South => new() { dy = "1.2em" },
+    LabelSide.East => new() { dx = "0.8em", style = new() { textAnchor = "start" } },
+    LabelSide.West => new() { dx = "-0.8em", style = new() { textAnchor = "end" } },
+    _ => new() { dy = "-1.15em" },
+  };
+}

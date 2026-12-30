@@ -1,0 +1,55 @@
+/// <summary>The host's switches (a private game; goal cards, on continent decks), or for a guest, a note that goals are on.</summary>
+Node GameSettings() {
+  var game = GameSessionHook.UseGame();
+  var gameSessionContext = GameSessionHook.UseSession();
+  var run = gameSessionContext.Run;
+  var busy = gameSessionContext.Busy;
+  var isHost = game.Players.FindIndex(p => p.IsMe) == 0;
+  // the server offers goal cards on continent decks only
+  var canSetGoals = isHost && game.Me?.NextActionTypes.Contains(ActionType.SetGoals) == true;
+  return (
+    <>
+      {isHost ? (
+        <label className="privacy">
+          <input type="checkbox" checked={game.IsPrivate == true} disabled={busy} onChange={e => run(api => api.SetPrivate(game.Id, e.Target.Checked))} />
+          <span>
+            <strong>Private game.</strong> It isn't listed on the home page, so only people you send the invite link to can join.
+          </span>
+        </label>
+      ) : null}
+      {canSetGoals ? (
+        <label className="privacy">
+          <input type="checkbox" checked={game.GoalsOn == true} disabled={busy} onChange={e => run(api => api.SetGoals(game.Id, e.Target.Checked))} />
+          <span>
+            <strong>🎒 Goal cards.</strong> Everyone is dealt three secret goals at the start and keeps one, like "3 places exporting
+            coffee". A finished route only wins if it meets your goal.
+          </span>
+        </label>
+      ) : null}
+      {game.GoalsOn == true && !isHost ? (
+        <p className="goals-on">
+          🎒 <strong>Goal cards are on.</strong> You'll keep one of three secret goals at the start, and your route only wins if it
+          meets it.
+        </p>
+      ) : null}
+    </>
+  );
+}
+
+/// <summary>Links that open the game's deck in the deck explorer and, for an atlas deck, on the atlas.</summary>
+Node ExploreLinks(int tileSet) {
+  var factsDeck = FactDecks.DeckForTileSet(tileSet);
+  var atlasDeck = AtlasData.DeckIds.At(tileSet);
+  return (
+    <>
+      <a className="btn explore" href={$"/deck/{tileSet}"} target="_blank" rel="noopener">
+        🧩 See every tile in the deck
+      </a>
+      {!string.IsNullOrEmpty(atlasDeck) ? (
+        <a className="btn explore" href={$"/atlas?deck={atlasDeck}&tab=route"} target="_blank" rel="noopener">
+          🧭 Explore the {!string.IsNullOrEmpty(factsDeck) ? FactDecks.DeckLabels[factsDeck] : ""} deck on the atlas
+        </a>
+      ) : null}
+    </>
+  );
+}

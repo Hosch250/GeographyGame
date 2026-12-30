@@ -1,4 +1,4 @@
-// Builds the city destination maps the client serves from GeographyGame/client/public/city-maps/<deck>.json. See README.md.
+// Builds the city destination maps the client serves from GeographyGame.Client/wwwroot/city-maps/<deck>.json. See README.md.
 //
 //   node tools/city-maps/build.mjs              every city deck, from cached tiles where there are any
 //   node tools/city-maps/build.mjs tokyo rome   only these
@@ -18,7 +18,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "../..");
 const CACHE = path.join(HERE, ".cache");
-const OUT = path.join(ROOT, "GeographyGame/client/public/city-maps");
+const OUT = path.join(ROOT, "GeographyGame.Client/wwwroot/city-maps");
 const DETAILS = path.join(ROOT, "tools/decks/details");
 const REFRESH = process.argv.includes("--refresh");
 const TILEJSON = "https://tiles.openfreemap.org/planet";

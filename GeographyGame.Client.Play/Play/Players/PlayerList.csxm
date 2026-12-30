@@ -1,0 +1,117 @@
+using static GeographyGame.Client.Play.Players.PlayerListParts;
+
+public sealed record PlayerView {
+  public required int Index { get; init; }
+  public required string Name { get; init; }
+  public required bool You { get; init; }
+  public required bool Turn { get; init; }
+  public required string State { get; init; }
+  /// <summary>Border count, only once someone has won, and only for players we can see (you and the winner).</summary>
+  public int? Links { get; init; }
+  /// <summary>Links in a complete route: one fewer than the stops.</summary>
+  public required int Total { get; init; }
+}
+
+public enum PlayerListStyle {
+  /// <summary>Desktop bottom mode.</summary>
+  Cards,
+  /// <summary>Overlapping avatars with the active player expanded.</summary>
+  Stack,
+  /// <summary>A row (or column) of avatars, for mobile and slim columns.</summary>
+  Avatars,
+}
+
+/// <summary>Who plays and whose turn it is. Progress stays hidden until someone wins.</summary>
+Node PlayerList(PlayerListStyle style, bool? column) {
+  var players = UsePlayers();
+  var game = GameSessionHook.UseGame();
+  var unit = game.Destination is not null || game.Route is not null ? "links" : "borders";
+
+  if (style == PlayerListStyle.Cards) {
+    return (
+      <div className="pcards">
+        {players.Select(p => (
+          <div key={p.Index} className={$"pcard {(p.Turn ? "turn" : "")}"} style={new() { ["--pc"] = PlayerColors.PlayerColor(p.Index) }}>
+            <Avatar name={p.Name} index={p.Index} />
+            <div className="pinfo">
+              <div className="pname">
+                {p.Name}
+                {p.You ? <em> (you)</em> : null}
+              </div>
+              <div className="psub">
+                {p.Turn ? <b>{p.State}</b> : p.State}
+                {p.Links is not null ? $" · {p.Links.Value}/{p.Total} {unit}" : null}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  if (style == PlayerListStyle.Stack) {
+    return (
+      <div className="pstack">
+        {players.Select(p => p.Turn ? (
+            <div key={p.Index} className="pstk" style={new() { ["--pc"] = PlayerColors.PlayerColor(p.Index) }}>
+              <Avatar name={p.Name} index={p.Index} />
+              <div>
+                {p.You ? "You" : p.Name}
+                <small>{p.State}</small>
+              </div>
+            </div>
+          ) : (
+            <Avatar key={p.Index} name={p.Name} index={p.Index} title={$"{p.Name}{(p.You ? " (you)" : "")} · {p.State}{(p.Links is not null ? $" · {p.Links.Value}/{p.Total}" : "")}"} />
+          ))}
+      </div>
+    );
+  }
+
+  return (
+    <div className={$"pavs {(column == true ? "column" : "")}"}>
+      {players.Select(p => (
+        <Avatar
+          key={p.Index}
+          name={p.Name}
+          index={p.Index}
+          size={AvatarSize.Large}
+          turn={p.Turn}
+          title={$"{p.Name}{(p.You ? " (you)" : "")} · {p.State}"}
+          badge={p.Links is { } links ? links : null}
+        />
+      ))}
+    </div>
+  );
+}
+
+public static class PlayerListParts {
+  public static IReadOnlyList<PlayerView> UsePlayers() {
+    var game = GameSessionHook.UseGame();
+    var turn = TurnHook.UseTurn();
+    var n = game.Players.Count;
+    var maxLinks = game.RouteLength - 1;
+
+    return game.Players.Select((player, index) => {
+      var isTurn = !turn.Finished && index == game.CurrentPlayerIndex;
+      string? state = null;
+      if (turn.Finished) {
+        state = index == game.WinningPlayerIndex ? "Winner" : "Final";
+      } else if (isTurn) {
+        state = player.IsMe ? "Your turn" : player.Bot is not null ? "Thinking…" : "Playing…";
+      } else {
+        state = index == (game.CurrentPlayerIndex + 1) % n ? "Up next" : "Waiting";
+      }
+
+      int? links = null;
+      if (turn.Finished) {
+        if (index == game.WinningPlayerIndex && game.WinningPlayer is not null) {
+          links = TurnHook.CountLinks(game.WinningPlayer.TileSet);
+        } else if (player.IsMe) {
+          links = TurnHook.CountLinks(turn.Route);
+        }
+      }
+
+      return new PlayerView { Index = index, Name = player.Name, You = player.IsMe, Turn = isTurn, State = state, Links = links, Total = maxLinks };
+    }).ToList();
+  }
+}

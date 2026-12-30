@@ -13,5 +13,11 @@
 tools
 GeographyGame.Tests
 GeographyGame.Games.Tests
+GeographyGame.CoreTests
 GeographyGame.ServiceDefaults
-GeographyGame/client/e2e/.auth
+
+# the tests: the image doesn't need them
+e2e
+GeographyGame.Client.Tests
+**/*.user
+NOTES.md

@@ -1,0 +1,35 @@
+/// <summary>A group's cloud on the level's backdrop, with its label and the line down to it from the top deck.</summary>
+Node Cloud(CloudLayout cloud, double parentX, bool live, string color) {
+  var (title, decks, cx, w, h) = (cloud.Title, cloud.Decks, cloud.Cx, cloud.W, cloud.H);
+  var dash = live ? null : "4 5";
+  var y1 = LevelLayout.TopY + 74;
+  var y2 = LevelLayout.CloudTop;
+  var middle = (y1 + y2) / 2.0;
+  return (
+    <g>
+      <rect
+        x={cx - w / 2}
+        y={LevelLayout.CloudTop}
+        width={w}
+        height={h}
+        rx={Math.Min(60, w / 2)}
+        fill={color}
+        fillOpacity={live ? 0.07 : 0.04}
+        stroke={color}
+        strokeOpacity={live ? 0.4 : 0.55}
+        strokeDasharray={dash}
+      />
+      <path
+        d={$"M{parentX},{y1} C{parentX},{middle} {cx},{middle} {cx},{y2}"}
+        fill="none"
+        stroke={color}
+        strokeWidth={live ? 2.5 : 1.5}
+        strokeDasharray={dash}
+        opacity={0.8}
+      />
+      <text x={cx - w / 2 + 24} y={LevelLayout.CloudTop - 10} className="cloud-label">
+        {title.ToUpperInvariant()} · {decks.Count}
+      </text>
+    </g>
+  );
+}

@@ -1,0 +1,61 @@
+/// <summary>
+/// Before the game starts: seats, join or leave, change your name, and (host only) start. In a destination game each
+/// player also picks an itinerary template.
+/// </summary>
+Node WaitingRoom() {
+  var game = GameSessionHook.UseGame();
+  var gameSessionContext = GameSessionHook.UseSession();
+  var run = gameSessionContext.Run;
+  var busy = gameSessionContext.Busy;
+  var userState = UserHook.UseUser();
+  var user = userState.Me;
+  var view = ViewStateHook.UseViewState();
+
+  var meIndex = game.Players.FindIndex(p => p.IsMe);
+  var inGame = meIndex != -1;
+  var isHost = meIndex == 0;
+  var full = game.Players.Count >= game.MaxPlayers;
+  var removed = !inGame && game.RemovedMe == true;
+
+  // destination games: the template a visitor picks before joining; a seated player changes theirs
+  var (joinTemplate, setJoinTemplate) = UseState<int?>(null);
+  Action<int>? pickTemplate = inGame ? template => _ = run(api => api.ChooseTemplate(game.Id, template))
+    : full || user is null || removed ? null
+    : template => setJoinTemplate(template);
+
+  SeatHost? hostSeats = !isHost ? null : new SeatHost {
+    Busy = busy,
+    OnAddBot = bot => _ = run(api => api.AddBot(game.Id, bot)),
+    OnRemoveBot = botId => _ = run(api => api.RemoveBot(game.Id, botId)),
+    OnRemovePlayer = (seat, name) => _ = run(api => api.RemovePlayer(game.Id, seat, name)),
+  };
+
+  var destination = game.Destination;
+  var deckName = destination?.Title ?? Destinations.GameRegionFor(game.TileSet).Name;
+
+  return (
+    <>
+      <GameBackdrop />
+      <GlassPanel className={$"center-card {(destination is not null ? "wide" : "")}"}>
+        <Brand />
+        <div>
+          <h2>{deckName}: waiting for players</h2>
+          <DeckChip />
+          <p>
+            {game.Players.Count} of {game.MaxPlayers} seats taken. The host starts the game once at least {game.MinPlayers} players have
+            joined{isHost ? ", and can fill any open seat with a bot" : ""}.
+            {game.IsPrivate == true && !isHost ? " This game is private: it isn't listed on the home page." : null}
+          </p>
+        </div>
+        <SeatList game={game} host={hostSeats} />
+        <GameSettings />
+        {destination is not null ? (
+          <TemplatePicker game={game} destination={destination} busy={busy} onPick={pickTemplate} joining={inGame || full || removed ? null : new PropsJoining { Template = joinTemplate }} />
+        ) : null}
+        <SeatControls joinTemplate={joinTemplate} />
+        <ExploreLinks tileSet={game.TileSet} />
+      </GlassPanel>
+      <GamePlaceSheet view={view} />
+    </>
+  );
+}

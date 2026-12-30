@@ -1,0 +1,32 @@
+using static GeographyGame.Client.Replays.NowLineParts;
+
+/// <summary>The move just made, in words as `view` saw it, under the routes.</summary>
+Node NowLine(Replay replay, IReadOnlyList<Move> moves, int at, int? view) {
+  var won = at == replay.Frames.Count - 1;
+  var now = moves.Where(m => m.Frame == at).ToList();
+  return (
+    <div className={$"rpl-now {(won ? "won" : "")}"} role="status">
+      <div className="rpl-now-icon">{won ? "🏆" : "▸"}</div>
+      <div>
+        <div className="rpl-now-text">{Text.Or(string.Join(" ", now.Select(m => ReplayModel.MoveText(replay, m, view))), "The game begins.")}</div>
+        <small>{Caption(replay, at, now, view)}</small>
+      </div>
+    </div>
+  );
+}
+
+public static class NowLineParts {
+  /// <summary>Where the move sits in the game, and then who won or who plays next once a turn has passed on.</summary>
+  public static string Caption(Replay replay, int at, IReadOnlyList<Move> now, int? view) {
+    var frame = replay.Frames[at];
+    var where = $"{(frame.Turn == 0 ? "Dealing the routes" : $"Turn {frame.Turn} of {replay.Turns}")} · move {at + 1} of {replay.Frames.Count}";
+    if (at == replay.Frames.Count - 1) {
+      var winner = replay.Players[replay.WinningPlayerIndex];
+      var you = winner?.IsMe == true && ReplayModel.SpeaksToMe(replay, view);
+      return $"{where} · {(you ? "You" : winner?.Name)} {ReplayModel.FinishedText(replay, you)}.";
+    }
+    var passedOn = now.Any(m => m.Entry.Type == ActivityType.Discarded || m.Entry.Type == ActivityType.ReturnedTile);
+    if (frame.Player is null || !passedOn) return where;
+    return $"{where} · {(replay.Players[(frame.Player.Value + 1) % replay.Players.Count]?.Name)} is up next.";
+  }
+}

@@ -1,0 +1,78 @@
+using static GeographyGame.Client.Friends.AddFriendsParts;
+
+/// <summary>
+/// The other signed-up players in a game the player was in, each with a way to ask them to be friends: after the game
+/// and in its replay. Nothing shows when there's no one to add, and a guest is pointed to signing up.
+/// </summary>
+Node AddFriends(string gameId) {
+  var me = UserHook.UseUser().Me;
+  var (seen, setSeen) = UseState<GameFriends?>(null);
+  var (status, setStatus) = UseState("");
+  var (busy, setBusy) = UseState(false);
+
+  UseEffect(async cancel => {
+    if (me is null) return;
+    GameFriends? players = null;
+    try {
+      players = await FriendsApi.InGame(gameId);
+    } catch (Exception) {
+      // a game the player wasn't in has no one for them to add: nothing shows
+    }
+    if (!cancel.IsCancellationRequested) setSeen(players);
+  }, [gameId, me]);
+
+  if (seen is null || seen.Players.Count == 0) return null;
+
+  if (!seen.SignedUp) {
+    return (
+      <p className="fr-game-note">
+        <Link to="/account">Sign up</Link> to add {List(seen.Players.Select(p => p.Name).ToList())} as {seen.Players.Count == 1 ? "a friend" : "friends"}.
+      </p>
+    );
+  }
+
+  async Task Ask(GameFriend player) {
+    setBusy(true);
+    try {
+      var result = await FriendsApi.AskFromGame(gameId, player.Seat);
+      setSeen(s => s is null ? null : s with {
+        Players = s.Players.Select(p => p.Seat == player.Seat ? p with { State = result.State, FriendId = result.FriendId } : p).ToList(),
+      });
+      setStatus(result.State == FriendState.Friends ? $"You and {player.Name} are friends now." : $"Asked {player.Name} to be friends.");
+    } catch (Exception e) {
+      setStatus(e.Message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="fr-game" role="group" aria-labelledby={$"fr-game-{gameId}"}>
+      <span id={$"fr-game-{gameId}"} className="fr-game-label">
+        Friends:
+      </span>
+      {seen.Players.Select(p => p.State == FriendState.Friends && !string.IsNullOrEmpty(p.FriendId) ? (
+          <Link key={p.Seat} className="btn" to={$"/friends/{p.FriendId}"}>
+            <span aria-hidden="true">✓ </span>
+            <span className="visually-hidden">Friends with </span>
+            {p.Name}
+          </Link>
+        ) : p.State == FriendState.Sent ? (
+          <span key={p.Seat} className="fr-asked">
+            Asked {p.Name}
+          </span>
+        ) : (
+          <button key={p.Seat} type="button" className="btn" disabled={busy} onClick={() => Ask(p)}>
+            {p.State == FriendState.Received ? $"Accept {p.Name}" : $"Add {p.Name}"}
+          </button>
+        ))}
+      <span className="visually-hidden" role="status">
+        {status}
+      </span>
+    </div>
+  );
+}
+
+public static class AddFriendsParts {
+  public static string List(IReadOnlyList<string> names) => (names.Count <= 1 ? string.Join("", names) : $"{string.Join(", ", names.SkipLast(1))} and {names[^1]}");
+}

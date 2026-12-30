@@ -1,0 +1,60 @@
+/// <summary>Half desktop "Map view": top bar, piles panel, collapsible feed, route as a bottom tray or a left column.</summary>
+Node HalfGameLayout() {
+  var (prefs, change) = LayoutPrefsHook.UseLayoutPrefs(ViewState.Half);
+  var width = ViewStateHook.UseWindowWidth();
+  var gap = width < 800 ? 8 : 14;
+  var days = GameSessionHook.UseGame().Destination?.TripDays;
+  // inset (32) + tray padding (32) + gap and toggle (42) + the nine links; a day board adds its AM/PM labels
+  var tileWidth = days is { } count and not 0
+    ? (int)Math.Clamp((width - 136 - (count - 1) * gap) / count, 44, 64)
+    : (int)Math.Clamp((width - 106 - 9 * gap) / 10, 40, 72);
+
+  var feed = (
+    <GlassPanel className="h-feed">
+      <HalfFeed prefs={prefs} change={change} />
+    </GlassPanel>
+  );
+
+  return (
+    <>
+      <GameBackdrop />
+      <div className={$"overlay half {(prefs.RoutePos == RoutePos.Bottom ? "bottom" : "left")}"}>
+        <GlassPanel className="h-top">
+          <Brand />
+          <DeckChip />
+          <TurnStatus short />
+          <RoutePosControl prefs={prefs} change={change} />
+          <MapModeControl />
+          <GuideLink />
+          <ThemeToggle className="game-theme" />
+          <PlayerList style={PlayerListStyle.Stack} />
+        </GlassPanel>
+
+        {prefs.RoutePos == RoutePos.Bottom ? <div className="stack h-left">{feed}</div> : null}
+
+        <div className="stack h-right">
+          <GlassPanel className="h-piles">
+            <Piles width={52} short />
+            <div className="sep" />
+            <div className="pile-wrap">
+              <HandTile width={60} />
+              <div className="pile-lbl">In hand</div>
+            </div>
+          </GlassPanel>
+          <GoalPanel className="h-goal" open={prefs.GoalOpen} onToggle={() => change(p => p with { GoalOpen = !p.GoalOpen })} />
+          {prefs.RoutePos == RoutePos.Left ? feed : null}
+        </div>
+
+        <RoutePlacement
+          prefs={prefs}
+          change={change}
+          dockSlot="h-dock"
+          columnSlot="h-left"
+          tileWidth={tileWidth}
+          gap={gap}
+          tray
+        />
+      </div>
+    </>
+  );
+}

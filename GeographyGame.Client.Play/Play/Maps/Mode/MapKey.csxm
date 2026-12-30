@@ -1,0 +1,54 @@
+/// <summary>What the colours mean in the current mode.</summary>
+Node MapKey(FillMode mode, int month, Action<int> setMonth, int tileSet) {
+  switch (mode) {
+    case FillMode.Land:
+      return (
+        <div className="mm-items">
+          {Themes.All.Keys.Select(k => (
+            <span key={k} className="mm-it">
+              <ThemeSwatch theme={k} />
+              {Themes.ThemeOf(k).Name}
+            </span>
+          ))}
+        </div>
+      );
+    case FillMode.Region:
+      return <p className="mm-note">Each place takes the colour of its band on the tiles.</p>;
+    case FillMode.Altitude:
+      return (
+        <>
+          <ColorScale stops={Altitude.Stops} ticks={[(0, "0"), (2000, "2,000"), (4000, "4,000"), (6000, "6,000 m")]} />
+          <p className="mm-note">Height of the land, shaded by its slopes.</p>
+        </>
+      );
+    case FillMode.Temperature:
+      return (
+        <>
+          <ColorScale stops={ClimateFills.TempStops} ticks={[(-30, "−30°"), (0, "0°"), (15, "15°"), (30, "30 °C")]} />
+          <MonthSlider month={month} setMonth={setMonth} />
+          <p className="mm-note">Average temperature in {ClimateFills.Months[month]}, 1991–2020.</p>
+        </>
+      );
+    case FillMode.Rain:
+      return (
+        <>
+          <ColorScale stops={ClimateFills.MonthRainStops} log ticks={[(4, "4"), (50, "50"), (300, "300 mm")]} />
+          <MonthSlider month={month} setMonth={setMonth} />
+          <p className="mm-note">Average rain in {ClimateFills.Months[month]}, 1991–2020.</p>
+        </>
+      );
+    case FillMode.Zone:
+      return (
+        <div className="mm-items">
+          {ClimateFills.Zones.Keys.Select(k => (
+            <span key={k} className="mm-it" title={ClimateFills.Zones[k].Why}>
+              <i className="mm-sw" style={new() { background = ClimateFills.Zones[k].Color }} />
+              {ClimateFills.Zones[k].Name}
+            </span>
+          ))}
+        </div>
+      );
+    default:
+      return <HolidayKey tileSet={tileSet} month={month} setMonth={setMonth} />;
+  }
+}

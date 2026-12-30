@@ -1,0 +1,38 @@
+/// <summary>
+/// Mobile sheet with Itinerary/Activity tabs. It expands upward, so its toggle collapses down. Its grab bar drags it
+/// between collapsed, open (below the status bar) and the full screen; a tap moves it up a step, or back from full.
+/// </summary>
+Node BottomSheet(bool open, Action onToggle, SheetTab tab, Action<SheetTab> onTab, bool goals, Children children) {
+  var (full, setFull) = UseState(false);
+  if (!open && full) setFull(false);
+  var stop = !open ? SheetStop.Closed : full ? SheetStop.Full : SheetStop.Open;
+  void GoTo(SheetStop s) {
+    if ((s == SheetStop.Closed) == open) onToggle();
+    setFull(s == SheetStop.Full);
+  }
+  var drag = SheetDragHook.UseSheetDrag(
+    stop,
+    onStop: GoTo,
+    onTap: () => GoTo(stop == SheetStop.Open ? SheetStop.Full : SheetStop.Open),
+    label: stop switch { SheetStop.Open => "Fill the screen with the sheet", SheetStop.Full => "Shrink the sheet", _ => "Expand sheet" });
+  var resting = stop switch { SheetStop.Closed => "258px", SheetStop.Open => "calc(100% - 72px)", _ => "100%" };
+
+  return (
+    <section className={$"sheet {(open ? "open" : "")}{(full ? " full" : "")}{(drag.Dragging ? " dragging" : "")}"} style={drag.Dragging ? new Style { height = SheetDragHook.DraggedHeight(resting, drag.Offset) } : null}>
+      <div className="grab" {...drag.Handle} />
+      <div className="sheet-head">
+        <SegmentedControl
+          value={tab}
+          onChange={onTab}
+          options={[
+            new(SheetTab.Route, "Itinerary"),
+            new(SheetTab.Activity, "Activity"),
+            .. (goals ? (IEnumerable<SegmentOption<SheetTab>>)[new(SheetTab.Goal, "Goal")] : []),
+          ]}
+        />
+        <CollapseToggle open={open} direction={CollapseDirection.Down} onToggle={onToggle} label={tab switch { SheetTab.Route => "itinerary", SheetTab.Activity => "activity", _ => "goal" }} />
+      </div>
+      <div className="sheet-body">{children}</div>
+    </section>
+  );
+}

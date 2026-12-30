@@ -1,0 +1,59 @@
+/// <summary>The bar across the top: back to the lobby, the deck picker, the place search, the Layers menu and the theme.</summary>
+Node AtlasTopBar(Atlas atlas, string? deckId, Action<string?> onDeck, IReadOnlyList<AtlasPlace> names, Func<string, AtlasPlace?> byName, Action<string> onFind, Node layers) {
+  var (query, setQuery) = UseState("");
+
+  void Find(ChangeEvent<HtmlInputElement> e) {
+    var place = byName(e.Target.Value);
+    setQuery(place is null ? e.Target.Value : "");
+    if (place is null) return;
+    onFind(place.Code);
+    e.Target.Blur();
+  }
+
+  return (
+    <div className="topbar">
+      <div className="glass bar">
+        <Link to="/" className="brand" title="Back to the lobby">
+          🧭<span> Atlas</span>
+        </Link>
+        <div className="decks">
+          <button type="button" aria-pressed={deckId is null} onClick={() => onDeck(null)}>
+            All
+          </button>
+          {atlas.Decks.Select(d => (
+            <button key={d.Id} type="button" aria-pressed={deckId == d.Id} onClick={() => onDeck(d.Id)}>
+              {d.Name.Replace("North ", "N. ").Replace("South ", "S. ")}
+            </button>
+          ))}
+        </div>
+        <select className="deck-sel" aria-label="Deck" value={deckId ?? ""} onChange={e => onDeck(e.Target.Value is "" ? null : e.Target.Value)}>
+          <option value="">All decks</option>
+          {atlas.Decks.Select(d => (
+            <option key={d.Id} value={d.Id}>
+              {d.Name}
+            </option>
+          ))}
+        </select>
+        <span className="sep" />
+        <label className="search" title="Find a place">
+          🔎
+          <input
+            list="atlas-names"
+            placeholder="Find…"
+            autoComplete="off"
+            value={query}
+            onChange={Find}
+          />
+        </label>
+        <datalist id="atlas-names">
+          {names.Select(p => (
+            <option key={p.Code} value={p.Name} />
+          ))}
+        </datalist>
+        <span className="sep" />
+        {layers}
+        <ThemeToggle className="atlas-theme" />
+      </div>
+    </div>
+  );
+}

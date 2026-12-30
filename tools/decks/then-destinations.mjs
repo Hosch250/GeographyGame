@@ -57,7 +57,7 @@ const balanced = (m, d) => {
 
 function facts(id) {
   try {
-    return JSON.parse(read(`GeographyGame/client/public/destination-facts/${id}.json`)).tiles ?? {};
+    return JSON.parse(read(`GeographyGame.Client/wwwroot/destination-facts/${id}.json`)).tiles ?? {};
   } catch {
     return {};
   }

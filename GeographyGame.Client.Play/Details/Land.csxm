@@ -1,0 +1,78 @@
+Node Height(string label, ElevationPoint point) {
+  return (
+    <div className="pd-fact">
+      <div className="k">{label}</div>
+      <div className="v">{FactFormat.FmtMetres(point.Metres)}</div>
+      <div className="v2">{point.Name}</div>
+    </div>
+  );
+}
+
+/// <summary>
+/// The lie of the land in words (terrain and climate), its highest and lowest points, and what it yields. Sits just before
+/// the climate figures, so the climate summary here reads as their introduction.
+/// </summary>
+Node LandSection(CountryFacts facts, Profile profile) {
+  var sources = facts.Sources;
+  var terrain = profile.Terrain;
+  var climateSummary = profile.ClimateSummary;
+  var elevation = profile.Elevation;
+  var resources = profile.Resources;
+  var heights = elevation is not null && (elevation.Highest is not null || elevation.Lowest is not null) ? elevation : null;
+  var items = resources?.Items.Where(item => item.Trim() != "").ToList() ?? [];
+  var negligible = resources?.Negligible == true && items.Count == 0;
+  if (terrain is null && climateSummary is null && heights is null && items.Count == 0 && negligible != true) {
+    return null;
+  }
+
+  return (
+    <section className="pd-sec">
+      <h4>Land</h4>
+      {terrain is not null ? (
+        <p className="pd-runin">
+          <b>Terrain.</b> {terrain.Text}
+          <SourceRef index={terrain.Source} sources={sources} />
+        </p>
+      ) : null}
+      {climateSummary is not null ? (
+        <p className="pd-runin">
+          <b>Climate.</b> {climateSummary.Text}
+          <SourceRef index={climateSummary.Source} sources={sources} />
+        </p>
+      ) : null}
+      {heights is not null ? (
+        <>
+          <div className="pd-subh">
+            Elevation
+            <SourceRef index={heights.Source} sources={sources} />
+          </div>
+          <div className="pd-clim pd-heights">
+            {heights.Highest is not null ? <Height label="highest point" point={heights.Highest} /> : null}
+            {heights.Lowest is not null ? <Height label="lowest point" point={heights.Lowest} /> : null}
+          </div>
+        </>
+      ) : null}
+      {resources is not null && items.Count > 0 ? (
+        <>
+          <div className="pd-subh">
+            Natural resources
+            <SourceRef index={resources.Source} sources={sources} />
+          </div>
+          <div className="pd-chips">
+            {items.Select(item => (
+              <span key={item} className="pd-chip plain">
+                {item}
+              </span>
+            ))}
+          </div>
+        </>
+      ) : null}
+      {resources is not null && negligible == true ? (
+        <p className="pd-runin">
+          <b>Natural resources.</b> None of any significance.
+          <SourceRef index={resources.Source} sources={sources} />
+        </p>
+      ) : null}
+    </section>
+  );
+}

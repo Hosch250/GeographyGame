@@ -1,0 +1,72 @@
+using static GeographyGame.Client.Play.Layouts.DesktopGameLayoutParts;
+
+/// <summary>Desktop "Map-first": full-bleed map, glass panels floating over it, Bottom/Left route switch.</summary>
+Node DesktopGameLayout() {
+  var (prefs, change) = LayoutPrefsHook.UseLayoutPrefs(ViewState.Desktop);
+  var width = ViewStateHook.UseWindowWidth();
+  var days = GameSessionHook.UseGame().Destination?.TripDays;
+  var tileWidth = days is { } count and not 0
+    ? (int)Math.Clamp((width - BoardChrome - (count - 1) * DockGap) / count, 60, 92)
+    : (int)Math.Clamp((width - DockChrome) / 10, 60, 98);
+
+  return (
+    <>
+      <GameBackdrop />
+      <div className={$"overlay desk {(prefs.RoutePos == RoutePos.Bottom ? "bottom" : "left")}"}>
+        <GlassPanel className="d-brand">
+          <Brand />
+          <DeckChip />
+          <RoutePosControl prefs={prefs} change={change} />
+          <MapModeControl />
+          <GuideLink />
+          <ThemeToggle className="game-theme" />
+        </GlassPanel>
+
+        {prefs.RoutePos == RoutePos.Bottom ? (
+          <div className="stack d-left">
+            <PlayerList style={PlayerListStyle.Cards} />
+          </div>
+        ) : null}
+
+        <div className="d-status">
+          <TurnStatus pill />
+        </div>
+
+        <div className="stack d-right">
+          <GlassPanel className="d-piles">
+            <Piles width={78} />
+            <div className="hand-row">
+              <HandTile width={112} />
+              <HandHint variant={HintVariant.Full} />
+            </div>
+          </GlassPanel>
+          <GoalPanel className="d-goal" open={prefs.GoalOpen} onToggle={() => change(p => p with { GoalOpen = !p.GoalOpen })} />
+          <GlassPanel className="d-activity">
+            <ActivityPanel open={prefs.FeedOpen} onToggle={() => change(p => p with { FeedOpen = !p.FeedOpen })} />
+          </GlassPanel>
+        </div>
+
+        <RoutePlacement
+          prefs={prefs}
+          change={change}
+          dockSlot="d-dock"
+          columnSlot="d-left"
+          tileWidth={tileWidth}
+          gap={DockGap}
+          header={<PlayerList style={PlayerListStyle.Stack} />}
+          slimHeader={<PlayerList style={PlayerListStyle.Avatars} column />}
+        />
+      </div>
+    </>
+  );
+}
+
+public static class DesktopGameLayoutParts {
+  public const int DockGap = 22;
+
+  // inset (48) + dock padding (38) + gap and toggle (44) + the nine links
+  public static readonly int DockChrome = 48 + 38 + 44 + 9 * DockGap;
+
+  // a destination's day board: the same chrome plus the AM/PM labels, one column per day
+  public static readonly int BoardChrome = 48 + 38 + 44 + 30;
+}

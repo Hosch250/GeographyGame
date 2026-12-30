@@ -1,0 +1,102 @@
+/// <summary>
+/// The home page: the Grand Tour tree, every time. Free play is one tap away and uses the same tree with every deck
+/// open, and Then swaps today's tree for the past's. A visa card's "See the tour" lands here with
+/// ?at=&lt;level&gt;&amp;fresh=&lt;decks&gt; (and &amp;era=then for the past), and the new decks pulse.
+/// </summary>
+Node HomePage() {
+  var me = UserHook.UseUser().Me;
+  var userId = me?.UserId;
+  var api = UseMemo(() => userId is null ? null : new GamesApi(userId), [userId]);
+  var (games, loading, listError, refresh) = JoinableGamesHook.UseJoinableGames(api);
+  var (nowTour, thenTour, tourError, refreshTour) = TourHook.UseTour(userId);
+  var onListStale = UseCallback(() => {
+    _ = refresh();
+    _ = refreshTour();
+  }, [refresh, refreshTour]);
+  var (pending, error, dismissError, create, join, quickJoin) = LobbyActionsHook.UseLobbyActions(api, me, onListStale);
+
+  // nothing can be done until we know who the player is, and only one action runs at a time
+  var disabled = me is null || pending is not null;
+
+  var (mode, setMode) = UseState(GameMode.GrandTour);
+  var (era, onEra, at, onAt, selected, onSelect, fresh, home) = TourNavHook.UseTourNav(nowTour, thenTour);
+  // the past shows once the server sends it; until then the page stays on today's tree
+  var tour = era == Era.Then && thenTour is not null ? thenTour : nowTour;
+
+  // a level or deck from the address that the tree doesn't have falls back to the world
+  var level = tour is not null && at != "world" && !tour.ById.ContainsKey(at) ? "world" : at;
+  var pick = tour is null || tour.ById.ContainsKey(selected) ? selected : tour.ById.ContainsKey(home) ? home : tour.Continents.At(0)?.Id ?? home;
+  var node = tour?.ById.GetValueOrDefault(pick);
+  var tileSet = node?.TileSet;
+  var deckGames = games.Where(g => g.Region == tileSet && g.Mode == mode).ToList();
+
+  // what the lobby-wide quick join may start when nothing is open: any built deck in Free play, a deck with a visa in Grand Tour
+  IReadOnlyList<int> playable = tour is not null
+    ? tour.Nodes.Where(n => n.TileSet is not null && (mode == GameMode.FreePlay || n.Visa || n.Played > 0)).Select(n => n.TileSet!.Value).ToList()
+    : [];
+  void QuickJoinAny() => _ = quickJoin(games, playable, mode, null);
+
+  return (
+    <main id="main" className="lobby lobby-tour">
+      <div className="lobby-main">
+        <HomeHeading mode={mode} era={tour?.Era ?? Era.Now} />
+        <GamesStrip
+          openCount={games.Count}
+          loading={loading}
+          disabled={disabled || tour is null || (loading && games.Count == 0)}
+          pending={pending?.Kind == PendingKind.QuickJoin && pending.TileSet is null}
+          onQuickJoin={QuickJoinAny}
+        />
+        <section className="tour" aria-label={mode == GameMode.GrandTour ? "Grand Tour" : "Free play"}>
+          <TourBar tour={tour} mode={mode} onMode={setMode} era={tour?.Era ?? Era.Now} onEra={thenTour is not null ? onEra : null} />
+          {/* a tree from earlier (or a new player's) still shows, but its stamps and visas may be out of date */}
+          {tour is not null && node is not null && !string.IsNullOrEmpty(tourError) ? (
+            <p className="tour-error" role="alert">
+              Couldn't load the game: {tourError}
+            </p>
+          ) : null}
+          {tour is not null && node is not null ? (
+            <TourView
+              key={tour.Era}
+              tour={tour}
+              mode={mode}
+              at={level}
+              selected={pick}
+              fresh={fresh}
+              onAt={onAt}
+              onSelect={onSelect}
+              panel={
+                <TourPanel
+                  tour={tour}
+                  mode={mode}
+                  id={pick}
+                  openCount={deckGames.Count}
+                  disabled={disabled}
+                  creating={pending?.Kind == PendingKind.Create && pending.TileSet == tileSet}
+                  joining={pending?.Kind == PendingKind.QuickJoin && pending.TileSet == tileSet}
+                  onPlay={() => { if (tileSet is { } deck) _ = create(deck, mode); }}
+                  onQuickJoin={() => { if (tileSet is { } deck) _ = quickJoin(deckGames, [deck], mode, deck); }}
+                />
+              }
+            />
+          ) : (
+            <p className="tour-error" role={!string.IsNullOrEmpty(tourError) ? "alert" : null}>
+              {!string.IsNullOrEmpty(tourError) ? $"Couldn't load the game: {tourError}" : "Loading the game…"}
+            </p>
+          )}
+        </section>
+      </div>
+      <OpenGamesPanel
+        games={games}
+        loading={loading}
+        error={listError}
+        disabled={disabled || tour is null}
+        pending={pending}
+        onRefresh={() => _ = refresh()}
+        onJoin={(id, region) => _ = join(id, region)}
+        onQuickJoin={QuickJoinAny}
+      />
+      <Toast message={error} onDismiss={dismissError} tone={ToastTone.Error} ms={5000} />
+    </main>
+  );
+}

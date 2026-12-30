@@ -1,0 +1,199 @@
+using static GeographyGame.Client.DeckPages.DeckExplorerPageParts;
+
+/// <summary>Every tile in a deck, before or during a game on it: `/deck/&lt;slug&gt;`, or `/deck/&lt;tileSet&gt;` as games link to it.</summary>
+[Lazy]
+public Node DeckExplorerPage(string tileSet) {
+  var (site, setSite) = UseState<IReadOnlyList<SiteDeck>?>(null);
+  var (deck, setDeck) = UseState<DeckView?>(null);
+  var (error, setError) = UseState<Exception?>(null);
+
+  UseEffect(async cancel => {
+    var decks = await DeckCalls.GetSiteDecks();
+    if (!cancel.IsCancellationRequested) setSite(decks);
+  }, Deps.Once);
+
+  var entry = site is null ? null : DeckCalls.FindSiteDeck(site, tileSet);
+  // a number is the tile set itself; a name waits for the deck list
+  var number = int.TryParse(tileSet, NumberStyles.None, CultureInfo.InvariantCulture, out var given) ? given : entry?.TileSet;
+
+  UseEffect(async cancel => {
+    if (number is null) return;
+    try {
+      var view = await DeckCalls.GetDeck(number.Value);
+      if (!cancel.IsCancellationRequested) setDeck(view);
+    } catch (Exception e) when (!cancel.IsCancellationRequested) {
+      setError(e);
+    }
+  }, [number]);
+
+  if (site is not null && number is null) return <DeckMessage error={new ApiError(404, "Deck not found")} />;
+  if (deck is null || deck.TileSet != number) return <DeckMessage error={error} />;
+  return <DeckExplorer deck={deck} site={site ?? []} entry={entry} />;
+}
+
+Node DeckMessage(Exception? error) {
+  var missing = error is ApiError { Status: 404 };
+  return (
+    <main className="gg dx-page">
+      <GlassPanel className="center-card">
+        <Brand />
+        <div>
+          <h2>{error is not null ? (missing ? "Deck not found" : "Could not load the deck") : "Loading the deck…"}</h2>
+          {error is not null ? <p>{missing ? "Check the link, or pick a deck on the home page." : error.Message}</p> : null}
+        </div>
+      </GlassPanel>
+    </main>
+  );
+}
+
+Node DeckExplorer(DeckView deck, IReadOnlyList<SiteDeck> site, SiteDeck? entry) {
+  var game = UseMemo(() => DeckPageModel.DeckGame(deck), [deck]);
+  var session = UseMemo(() => ReplayModel.IdleSession(game), [game]);
+  var view = ViewStateHook.UseViewState();
+  var navigation = Routing.UseNavigation();
+  var (search, setSearch) = UseState("");
+  var (selected, setSelected) = UseState<string?>(null);
+  var groups = UseMemo(() => DeckPageModel.GroupTiles(game, deck.Tiles, search), [game, deck.Tiles, search]);
+  var byIso = UseMemo(() => deck.Tiles.ToDictionary(t => t.Iso), [deck.Tiles]);
+  var pick = byIso.GetValueOrDefault(selected ?? "") ?? null;
+  var links = (pick?.BordersISOs ?? []).ToHashSet();
+  var copies = deck.Tiles.Sum(t => t.CountInDeck);
+  var name = DeckPageModel.DeckName(deck);
+  var width = view == ViewState.Mobile ? 84 : 100;
+
+  UseEffect(() => {
+    Document.Title = $"{name} deck · Geo.Games";
+  }, [name]);
+
+  void Select(string? iso) {
+    setSelected(iso);
+    if (iso is not null) Document.GetElementById($"dx-{iso}")?.ScrollIntoView(block: "nearest", behavior: "smooth");
+  }
+
+  // back where the player came from (the home page or a game), or home when the explorer was opened on its own
+  void Back() {
+    if (navigation.CanGoBack) navigation.Back();
+    else navigation.To("/");
+  }
+
+  return (
+    <GameSessionContext value={session}>
+      <HoverIsoProvider>
+        <div className="gg dx-page">
+          <header className="glass dx-head">
+            <div className="dx-top">
+              <Brand />
+              <button type="button" className="btn" onClick={Back}>
+                ← Back
+              </button>
+            </div>
+            <h1>{name}: every tile</h1>
+            <p className="dx-count">
+              {deck.Tiles.Count} places · {copies} tiles in the deck
+            </p>
+            {entry is not null ? <p className="dx-blurb">{entry.Blurb}.</p> : null}
+            <p className="dx-rules">{DeckPageModel.DeckRules(deck)}</p>
+            {entry is not null ? (
+              <nav className="dx-related" aria-label="This deck in the Grand Tour">
+                <Link className="btn primary" to={DeckCalls.PlayLink(entry)}>
+                  Play this deck
+                </Link>
+                {Related(site, entry).Select(d => (
+                  <Link key={d.TileSet} className="chip" to={$"/deck/{d.Slug}"}>
+                    {d.Name}
+                  </Link>
+                ))}
+              </nav>
+            ) : null}
+            <input
+              className="field dx-search"
+              type="search"
+              value={search}
+              placeholder="Find a place"
+              aria-label="Find a place"
+              onChange={e => setSearch(e.Target.Value)}
+            />
+          </header>
+
+          <main className="dx-main">
+            <div className="dx-groups">
+              {groups.Count == 0 ? <p className="dx-none">No place in this deck matches “{search}”.</p> : null}
+              {groups.Select(group => (
+                <section key={group.Name} className="dx-group" aria-label={group.Name}>
+                  <h2>
+                    <i style={new() { background = group.Color }} aria-hidden="true" />
+                    {group.Name} <small>{group.Tiles.Count}</small>
+                  </h2>
+                  <ul className="dx-grid">
+                    {group.Tiles.Select(tile => (
+                      <li key={tile.Iso} id={$"dx-{tile.Iso}"} className="dx-tile">
+                        <TileView
+                          tile={tile}
+                          width={width}
+                          states={pick is not null ? [(tile.Iso == pick.Iso ? TileState.Can : null), (links.Contains(tile.Iso) ? TileState.Borders : null), (tile.Iso != pick.Iso && !links.Contains(tile.Iso) ? TileState.Misfit : null)] : []}
+                          onClick={() => Select(tile.Iso == selected ? null : tile.Iso)}
+                        />
+                        {tile.CountInDeck > 1 ? (
+                          <span className="dx-copies" title={$"{tile.CountInDeck} copies in the deck"}>
+                            ×{tile.CountInDeck}
+                          </span>
+                        ) : null}
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ))}
+            </div>
+
+            <aside className={$"glass dx-side {(pick is not null ? "open" : "")}"} aria-live="polite">
+              {pick is not null ? <Picked tile={pick} onSelect={Select} /> : <p className="dx-hint">Pick a tile to see what it links to.</p>}
+            </aside>
+          </main>
+        </div>
+        <GamePlaceSheet view={view} />
+      </HoverIsoProvider>
+    </GameSessionContext>
+  );
+}
+
+/// <summary>The picked tile: its kind, its copies and every place it links to, each a button that picks that place.</summary>
+Node Picked(Tile tile, Action<string?> onSelect) {
+  var game = GameSessionHook.UseGame();
+  var info = GameGeo.GamePlaceInfo(game, tile);
+  var kind = game.Route is not null ? TripRules.TripKind(game.Route, tile) : game.Destination is not null ? DestinationRules.DayKind(game.Destination, tile) : info.Subregion.Name;
+  var names = tile.BordersISOs.Select(iso => (iso, name: GameGeo.GamePlaceName(game, iso))).OrderBy(n => n.name, StringComparer.CurrentCulture).ToList();
+  return (
+    <>
+      <div className="dx-pick-head">
+        <h2>{info.Name}</h2>
+        <button type="button" className="btn dx-close" aria-label="Clear the pick" onClick={() => onSelect(null)}>
+          ✕
+        </button>
+      </div>
+      <p className="dx-kind">
+        {kind}
+        {!string.IsNullOrEmpty(kind) ? " · " : null}
+        {tile.CountInDeck == 1 ? "1 copy" : $"{tile.CountInDeck} copies"}
+      </p>
+      <h3>Links to {names.Count == 1 ? "1 place" : $"{names.Count} places"}</h3>
+      <ul className="dx-links">
+        {names.Select(n => (
+          <li key={n.iso}>
+            <button type="button" className="chip" onClick={() => onSelect(n.iso)}>
+              {n.name}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+internal static class DeckExplorerPageParts {
+  /// <summary>The decks a deck sits under and the ones under it, in its era.</summary>
+  public static IEnumerable<SiteDeck> Related(IReadOnlyList<SiteDeck> site, SiteDeck entry) {
+    var up = entry.Parents.Select(id => site.FirstOrDefault(d => d.Id == id && d.Era == entry.Era) ?? site.FirstOrDefault(d => d.Id == id));
+    var down = site.Where(d => d.Era == entry.Era && d.Parents.Contains(entry.Id));
+    return up.OfType<SiteDeck>().Concat(down);
+  }
+}

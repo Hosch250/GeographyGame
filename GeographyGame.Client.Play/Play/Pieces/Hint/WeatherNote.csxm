@@ -1,0 +1,22 @@
+/// <summary>Trails and journeys: the weather in play, and when it clears.</summary>
+Node WeatherNote(bool? compact) {
+  var game = GameSessionHook.UseGame();
+  var turn = TurnHook.UseTurn();
+  var weather = turn.Weather;
+  var hand = turn.Hand;
+  var canDraw = turn.CanDraw;
+  var meIndex = turn.MeIndex;
+  // you just drew it: the instruction says so, and asks you to draw again
+  if (weather is null || (weather.Player == meIndex && hand is null && canDraw)) {
+    return null;
+  }
+  var who = game.Players[weather.Player];
+  var until = who?.IsMe == true ? "your next turn" : $"{(who?.Name ?? "its drawer")}'s next turn";
+  return compact == true ? (
+    <span className="hint-weather">⛈ Day {weather.Day} locked · </span>
+  ) : (
+    <div className="hd-warn hd-weather">
+      ⛈ {weather.Tile.Name}: day {weather.Day} is locked for everyone until {until}.
+    </div>
+  );
+}

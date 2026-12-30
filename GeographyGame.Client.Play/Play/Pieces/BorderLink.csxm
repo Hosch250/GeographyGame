@@ -1,0 +1,68 @@
+using static GeographyGame.Client.Play.Pieces.BorderLinkParts;
+
+/// <summary>How a link runs. Midday is the short one between a day's morning and afternoon.</summary>
+public enum LinkOrientation { Horizontal, Vertical, Midday, Strip }
+
+/// <summary>Whether the tiles border each other, or a stop is still empty.</summary>
+public enum LinkState { None, Ok, Bad }
+
+public sealed record LinkOfInfo {
+  public required LinkState State { get; init; }
+  public required string Title { get; init; }
+}
+
+/// <summary>Solid green when `a` borders `b`, dashed red when it does not, dashed grey while a stop is still empty.</summary>
+Node BorderLink(Tile? a, Tile? b, LinkOrientation orientation, double size = 20, bool? compact) {
+  // the link's colour and dashes say it; the words are in the tooltip, not printed between the stops
+  var linkOf = LinkOf(a, b);
+  var state = StateClass(linkOf.State);
+  var title = linkOf.Title;
+
+  return (
+    <div
+      className={$"link {OrientationClass(orientation)} {state} {(compact == true ? "compact" : "")}"}
+      style={new() { ["--ls"] = $"{size}px" }}
+      title={title}
+      role="img"
+      aria-label={title}
+    />
+  );
+}
+
+/// <summary>
+/// A link between two tiles in neighbouring columns at different heights, as from one day's afternoon to the next
+/// day's morning: out of `a`'s side, along the middle of the gap, and into `b`'s side. Coloured as BorderLink.
+/// </summary>
+Node ElbowLink(Tile? a, Tile? b, double width, double height, double fromY, double toY) {
+  var linkOf = LinkOf(a, b);
+  var state = StateClass(linkOf.State);
+  var title = linkOf.Title;
+  var mid = width / 2;
+  return (
+    <svg className={$"link elbow {state}"} width={width} height={height} role="img" aria-label={title}>
+      <title>{title}</title>
+      <path d={$"M-2 {fromY}H{mid}V{toY}H{width + 2}"} />
+    </svg>
+  );
+}
+
+public static class BorderLinkParts {
+  public static string StateClass(LinkState state) => state switch { LinkState.Ok => "ok", LinkState.Bad => "bad", _ => "none" };
+
+  public static string OrientationClass(LinkOrientation orientation) => orientation switch {
+    LinkOrientation.Horizontal => "h",
+    LinkOrientation.Vertical => "v",
+    LinkOrientation.Midday => "vs",
+    _ => "strip",
+  };
+
+  /// <summary>How a link between `a` and `b` looks and reads.</summary>
+  public static LinkOfInfo LinkOf(Tile? a, Tile? b) {
+    var known = (a is not null && b is not null);
+    var ok = RouteBorders.Borders(a, b);
+    return new LinkOfInfo {
+      State = !known ? LinkState.None : ok ? LinkState.Ok : LinkState.Bad,
+      Title = !known ? "Empty stop" : $"{a!.Name} {(ok ? "borders" : "does not border")} {b!.Name}",
+    };
+  }
+}

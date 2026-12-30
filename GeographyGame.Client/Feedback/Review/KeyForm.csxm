@@ -1,0 +1,32 @@
+/// <summary>Asks for the review key before the list can load.</summary>
+Node KeyForm(string? error, Action<string> onSubmit) {
+  var (value, setValue) = UseState("");
+  void Submit(SubmitEvent ev) {
+    ev.PreventDefault();
+    if (!string.IsNullOrEmpty(value.Trim())) onSubmit(value.Trim());
+  }
+  return (
+    <main id="main" className="feedback-review">
+      <form className="fr-key" onSubmit={Submit}>
+        <h1>Feedback review</h1>
+        <p>Enter the review key set on the server as Feedback:ReviewKey. It's remembered in this browser.</p>
+        <input
+          type="password"
+          autoComplete="current-password"
+          aria-label="Review key"
+          value={value}
+          onChange={ev => setValue(ev.Target.Value)}
+          autoFocus
+        />
+        {!string.IsNullOrEmpty(error) ? (
+          <p className="feedback-error" role="alert">
+            {error}
+          </p>
+        ) : null}
+        <button type="submit" className="btn-gold" disabled={string.IsNullOrEmpty(value.Trim())}>
+          Open
+        </button>
+      </form>
+    </main>
+  );
+}

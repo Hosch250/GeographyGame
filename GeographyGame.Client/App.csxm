@@ -1,0 +1,43 @@
+Node App() => <UserProvider><Router><CurrentPage/></Router></UserProvider>;
+
+/// <summary>
+/// The page for the address. The game screens are full-bleed with the brand on their own floating panels, and the
+/// atlas and the decks need no account, so none of those has the site header.
+/// </summary>
+Node CurrentPage() {
+  var address = Routing.UseAddress();
+  return address.Segments switch {
+    [] => <SiteLayout><HomePage/></SiteLayout>,
+    ["account"] => <SiteLayout><AccountPage/></SiteLayout>,
+    ["guide"] => <SiteLayout><GuidePage/></SiteLayout>,
+    ["feedback"] => <SiteLayout><FeedbackReviewPage/></SiteLayout>,
+    ["friends", var friendId] => <SiteLayout><FriendProfilePage friendId={friendId}/></SiteLayout>,
+    ["invite", var code] => <SiteLayout><InvitePage code={code}/></SiteLayout>,
+    ["atlas"] => <LazyPage><AtlasPage/></LazyPage>,
+    ["deck", var tileSet] => <LazyPage><DeckExplorerPage tileSet={tileSet}/></LazyPage>,
+    [var gameId] => <LazyPage><GamePage gameId={gameId}/></LazyPage>,
+    [var gameId, "replay"] => <LazyPage><ReplayPage gameId={gameId}/></LazyPage>,
+    _ => null
+  };
+}
+
+Node SiteLayout(Children children) {
+  LazyPages.UsePreload();
+  return (
+    <>
+      <a className="skip-link" href="#main" onClick={AppParts.SkipToMain}>Skip to content</a>
+      <SiteHeader/>
+      {children}
+    </>
+  );
+}
+
+internal static class AppParts {
+  /// <summary>Jumps past the site header to the page's main content: a keyboard user's first Tab stop.</summary>
+  public static void SkipToMain(MouseEvent e) {
+    if (Document.QuerySelector("main")?.As<HtmlElement>() is not { } main) return;
+    e.PreventDefault();
+    main.SetAttribute("tabindex", "-1");
+    main.Focus();
+  }
+}

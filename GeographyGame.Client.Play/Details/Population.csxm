@@ -1,0 +1,78 @@
+using static GeographyGame.Client.Details.PopulationParts;
+
+Node Fact(Figure figure, string label, Func<double, string> format, IReadOnlyList<FactSource> sources) {
+  return (
+    <div className="pd-fact">
+      <div className="v">{format(figure.Value)}</div>
+      <div className="k">{label}</div>
+      <div className="v2">
+        {figure.Year is { } year ? $"{year}" : "year not given"}
+        <SourceRef index={figure.Source} sources={sources} />
+      </div>
+    </div>
+  );
+}
+
+/// <summary>Head count, its deck rank, how people live (towns, lifespan, income) and the largest cities.</summary>
+Node PopulationSection(CountryFacts facts) {
+  var sources = facts.Sources;
+  var profile = facts.Profile;
+  var rank = profile?.DeckRanks.Population;
+  Node?[] living = [
+    profile?.UrbanShare is { } urban ? <Fact key="urban" figure={urban} label="urban population" format={FactFormat.FmtPercent} sources={sources} /> : null,
+    profile?.LifeExpectancy is { } life ? <Fact key="life" figure={life} label="life expectancy" format={FactFormat.FmtYears} sources={sources} /> : null,
+    profile?.GdpPerPerson is { } gdp ? <Fact key="gdp" figure={gdp} label="GDP per person" format={FactFormat.FmtDollars} sources={sources} /> : null,
+  ];
+  // a city-state whose one city is its capital (Vatican City, Monaco) has nothing to add here
+  var list = profile?.Cities?.Items ?? [];
+  var cities = profile?.Cities is not null && (list.Count > 1 || (list.Count == 1 && list[0].Capital != true)) ? profile.Cities : null;
+
+  return (
+    <section className="pd-sec">
+      <h4>Population</h4>
+      {facts.Population is not null ? (
+        <>
+          <div className="pd-big">{FactFormat.FmtNumber(facts.Population.Value)}</div>
+          <div className="pd-meta">
+            {facts.Population.Year is not null ? $"{facts.Population.Year.Value} estimate" : "Year not given"}
+            <SourceRef index={facts.Population.Source} sources={sources} />
+            {rank is not null ? <> · {RankText(rank)}</> : null}
+          </div>
+        </>
+      ) : (
+        <Missing facts={facts} name={facts.Name}>
+          Not listed by an allowed source.
+        </Missing>
+      )}
+      {living.Any(fact => fact is not null) ? <div className="pd-clim pd-people">{living}</div> : null}
+      {cities is not null ? (
+        <>
+          <div className="pd-subh">
+            {cities.Items.Count > 1 ? "Largest cities" : "Main town"} <YearTag year={cities.Year} />
+            <SourceRef index={cities.Source} sources={sources} />
+          </div>
+          <ol className="pd-cities">
+            {cities.Items.Select(city => (
+              <li key={city.Name}>
+                <span>
+                  {city.Name}
+                  {city.Capital == true ? <span className="pd-tag">capital</span> : null}
+                </span>
+                <b>{FactFormat.FmtNumber(city.Population)}</b>
+              </li>
+            ))}
+          </ol>
+        </>
+      ) : null}
+    </section>
+  );
+}
+
+public static class PopulationParts {
+  public static string RankText(Rank place) {
+    var (rank, of) = (place.Place, place.Of);
+    if (rank == 1) return $"most populous of {of} in this deck";
+    if (rank == of) return $"least populous of {of} in this deck";
+    return $"{FactFormat.Ordinal(rank)} most populous of {of} in this deck";
+  }
+}

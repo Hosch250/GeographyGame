@@ -1,6 +1,6 @@
 # City maps
 
-`build.mjs` writes the maps for the city destination decks: `GeographyGame/client/public/city-maps/<deck>.json`, one per
+`build.mjs` writes the maps for the city destination decks: `GeographyGame.Client/wwwroot/city-maps/<deck>.json`, one per
 deck in its `CITIES` table. The game draws them behind a city destination game (`client/src/game/map/CityMap.tsx`), with
 a pin for each place. Country destination decks don't need one: their pins go on the atlas map.
 

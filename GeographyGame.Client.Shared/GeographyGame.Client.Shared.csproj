@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- What the app and GeographyGame.Client.Play both use. It loads at startup, so what only one of them needs goes there. -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- one set of namespaces for the three client projects -->
+    <RootNamespace>GeographyGame.Client</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Fibra.Sdk" Version="0.2.0" />
+    <PackageReference Include="Fibra.Router" Version="0.2.0" />
+  </ItemGroup>
+</Project>

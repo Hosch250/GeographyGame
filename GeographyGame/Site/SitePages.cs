@@ -11,7 +11,7 @@ namespace GeographyGame;
 /// <summary>
 /// The client's page, served for every path that isn't the API or a file, with what a link preview or a search engine
 /// reads filled in: the title, a description and a picture (og: and twitter: tags), and in the root element the page's
-/// text as plain HTML. React replaces that text when the app starts, so players see the app as before; a reader that
+/// text as plain HTML. Fibra replaces that text when the app starts, so players see the app as before; a reader that
 /// runs no script sees a page about the deck. Game links say which deck the game is on and nothing about its players.
 /// </summary>
 public static partial class SitePages
@@ -19,7 +19,7 @@ public static partial class SitePages
     private const string SiteName = "Geo.Games";
     private const string Tagline = "A geography board game: chain borders, plan trips and walk trails. Play free online.";
 
-    /// <summary>The page when the client isn't built here (in development Vite serves it): the tags and text alone.</summary>
+    /// <summary>The page when the client isn't there: the tags and text alone.</summary>
     private const string Shell = "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<title>Geo.Games</title>\n</head>\n<body>\n<div id=\"root\"></div>\n</body>\n</html>\n";
 
     /// <summary>Styles the text the page shows before the app starts, so it doesn't flash up unstyled.</summary>

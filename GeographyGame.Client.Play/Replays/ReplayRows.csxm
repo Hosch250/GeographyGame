@@ -1,0 +1,79 @@
+using static GeographyGame.Client.Replays.ReplayRowsParts;
+
+/// <summary>
+/// Every seat's route at the frame, drawn with the game's own board (a row, a day board or a trail board), each inside
+/// a game whose `me` is that seat. In one seat's view, the other routes are face down, as they were in play, until the
+/// winner's is shown at the end.
+/// </summary>
+Node ReplayRows(Replay replay, int at, int? view, IReadOnlyList<IReadOnlyList<int>> links, IReadOnlyList<IReadOnlyList<bool>> publicHands) {
+  var frame = replay.Frames[at];
+  var won = at == replay.Frames.Count - 1;
+  var placed = ReplayModel.PlacedAt(frame);
+  var unit = ReplayModel.UnitOf(replay);
+  var total = replay.RouteLength - 1;
+  var tile = TileWidth(replay);
+
+  return (
+    <div className="rpl-rows">
+      {replay.Players.Select((player, seat) => {
+        var winner = won && seat == replay.WinningPlayerIndex;
+        var shown = ReplayModel.Sees(view, seat) || winner;
+        var hand = frame.Hands[seat];
+        var handShown = ReplayModel.Sees(view, seat) || publicHands[at][seat];
+        var active = frame.Player == seat;
+        var n = links[at][seat];
+        var status = winner ? $"Winner · {n}/{total} {unit}" : shown ? $"{n}/{total} {unit}" : "Route hidden";
+        return (
+          <div
+            key={seat}
+            className={$"rpl-row {(active ? "active" : "")} {(winner ? "winner" : "")}"}
+            style={new() { ["--pc"] = PlayerColors.PlayerColor(seat) }}
+          >
+            <div className="rpl-who">
+              <Avatar name={player.Name} index={seat} turn={active} />
+              <div>
+                <b>
+                  {player.Name}
+                  {player.IsMe ? <em> (you)</em> : null}
+                </b>
+                <span>{status}</span>
+                <div className="rpl-meter" aria-hidden="true">
+                  {Enumerable.Range(0, total).Select(i => (
+                    <i key={i} className={shown && i < n ? "on" : ""} />
+                  ))}
+                </div>
+              </div>
+            </div>
+            {/* scrolls sideways on a phone, so it takes focus for the arrow keys */}
+            <div className="rpl-route" tabIndex={0} role="group" aria-label={$"{player.Name}'s route"}>
+              {shown ? (
+                <GameSessionContext value={ReplayModel.IdleSession(ReplayModel.FrameGame(replay, frame, seat))}>
+                  <MovedStopContext value={ReplayModel.Sees(view, seat) && placed.TryGetValue(seat, out var stop) ? stop : null}>
+                    <RouteView variant={RouteVariant.Row} tileWidth={tile} gap={Gap} />
+                  </MovedStopContext>
+                </GameSessionContext>
+              ) : (
+                <div className="rpl-backs">
+                  {frame.Routes[seat].Select((t, i) => (
+                    <TileView key={i} variant={t is not null ? TileVariant.Back : TileVariant.Empty} width={tile * 0.8} label={$"{i + 1}"} />
+                  ))}
+                </div>
+              )}
+            </div>
+            <div className="rpl-hand">
+              {hand is not null ? <TileView tile={hand} width={tile} variant={handShown ? TileVariant.Face : TileVariant.Back} /> : <TileView width={tile} label="—" />}
+              <span>In hand</span>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+public static class ReplayRowsParts {
+  /// <summary>A day board stacks a day's slots, so it has room for larger tiles than a continent's row of ten.</summary>
+  public static int TileWidth(Replay replay) => (replay.Destination is not null || replay.Route is not null ? 62 : 52);
+
+  public const int Gap = 12;
+}

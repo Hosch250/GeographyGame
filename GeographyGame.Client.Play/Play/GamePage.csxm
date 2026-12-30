@@ -1,0 +1,39 @@
+/// <summary>A game, from its waiting room to who won.</summary>
+[Lazy]
+public Node GamePage(string gameId) {
+  var session = GameSessionHook.UseGameSession(gameId);
+  return (
+    <main className="gg">
+      {session.Game is { } game ? (
+        <GameSessionContext value={new(game, session.Log, session.Busy, session.Run)}>
+          {game.GameState == GameState.NotStarted ? <WaitingRoom /> : <GameInProgress />}
+          {/* keyed so Play again starts the next game fresh */}
+          <GameOver key={game.Id} game={game} />
+        </GameSessionContext>
+      ) : (
+        <GameLoading error={session.LoadError} />
+      )}
+      <Toast message={session.ActionError} onDismiss={session.ClearActionError} tone={ToastTone.Error} ms={5000} className="game-toast" />
+    </main>
+  );
+}
+
+Node GameLoading(ApiError? error) {
+  var (title, text) = error switch {
+    null => ("Loading game…", "Fetching the latest state."),
+    { Status: 404 } => ("Game not found", "Check the link, or start a new game from the lobby."),
+    _ => ("Could not load the game", error.Message),
+  };
+  return (
+    <>
+      <GameMap />
+      <GlassPanel className="center-card">
+        <Brand />
+        <div>
+          <h2>{title}</h2>
+          <p>{text}</p>
+        </div>
+      </GlassPanel>
+    </>
+  );
+}

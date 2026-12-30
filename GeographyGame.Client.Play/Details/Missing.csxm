@@ -1,0 +1,26 @@
+using static GeographyGame.Client.Details.MissingParts;
+
+/// <summary>Stands in for a figure no allowed source gives, with a way to read about the place instead.</summary>
+Node Missing(Children children, CountryFacts facts, string name) {
+  var url = facts.Article?.Url ?? WikiSearch(name);
+  return (
+    <div className="pd-missing">
+      {children}{" "}
+      <a href={url} target="_blank" rel="noopener noreferrer">
+        Read about {facts.Article?.Title ?? name} on Wikipedia
+      </a>
+    </div>
+  );
+}
+
+/// <summary>The year a figure describes, flagged when it's more than five years old.</summary>
+Node YearTag(int? year) {
+  if (year is null) {
+    return <span className="pd-meta">year not given</span>;
+  }
+  return FactFormat.IsDated(year.Value) ? <span className="pd-dated">DATED · {year}</span> : <span className="pd-meta">{year}</span>;
+}
+
+public static class MissingParts {
+  public static string WikiSearch(string name) => $"https://en.wikipedia.org/w/index.php?search={Uri.EscapeDataString(name)}";
+}

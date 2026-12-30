@@ -1,0 +1,50 @@
+/// <summary>
+/// Around the pages in GeographyGame.Client.Play, which are downloaded when one of them opens. The styles are in this
+/// project, because those of the pages aren't there yet.
+/// </summary>
+Node LazyPage(Children children) => (
+  <ErrorBoundary onError={error => Console.Error.WriteLine(error)} fallback={(_, retry) => <LazyPageFailed retry={retry}/>}>
+    <Suspense fallback={<LazyPageLoading/>}>{children}</Suspense>
+  </ErrorBoundary>
+);
+
+/// <summary>
+/// Also tries again when the address changes. The error boundary stays in place from one page to the next, and with it
+/// the error of a page that's gone.
+/// </summary>
+Node LazyPageFailed(Action retry) {
+  var path = Routing.UseAddress().Path;
+  var failedPath = UseRef(path);
+  UseEffect(() => {
+    if (failedPath.Current != path) retry();
+  }, [path, retry]);
+
+  return (
+    <main className="page-loading" role="alert">
+      <p>This page couldn't be loaded.</p>
+      <button type="button" className="btn-gold" onClick={retry}>Try again</button>
+    </main>
+  );
+}
+
+/// <summary>The message only shows after a moment (page-loading.css), so that it doesn't flash on a fast connection.</summary>
+Node LazyPageLoading() => (
+  <main className="page-loading">
+    <p className="page-loading-text" role="status">Loading…</p>
+  </main>
+);
+
+internal static class LazyPages {
+  private const int Delay = 2000;
+
+  /// <summary>Downloads the pages once this one has settled, so that opening a game doesn't have to wait.</summary>
+  public static void UsePreload() => UseEffect(() => Window.SetTimeout(() => _ = Preload(), Delay), Deps.Once);
+
+  private static async Task Preload() {
+    try {
+      await GamePage.Preload();
+    } catch (Exception) {
+      // the page itself tries again, and says so if it fails
+    }
+  }
+}

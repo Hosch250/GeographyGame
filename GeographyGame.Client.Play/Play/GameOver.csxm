@@ -1,0 +1,11 @@
+/// <summary>What a game shows when it ends: the achievements card, then the visas a Grand Tour win opened.</summary>
+Node GameOver(Game game) {
+  var (cardDone, setCardDone) = UseState(false);
+  var done = UseCallback(() => setCardDone(true), Deps.Once);
+  return (
+    <>
+      <GameOverCard game={game} onDone={done} />
+      {cardDone ? <VisaOnWin game={game} /> : null}
+    </>
+  );
+}

@@ -1,0 +1,30 @@
+/// <summary>
+/// Mobile: the desktop tile details in a short bottom sheet, opened from the action bar's hint. It shows the tile
+/// you hold, or the discard you are previewing, and closes on ×, the scrim, or once there is no such tile.
+/// The name's Details link opens the full place facts above it.
+/// </summary>
+Node MobileTileSheet(bool open, Action onClose) {
+  var turn = TurnHook.UseTurn();
+  var peek = PeekHook.UsePeek().Peek;
+  var source = HandSourceHook.UseHandSource();
+  var tile = turn.Hand ?? peek?.Tile ?? null;
+
+  if (!open || tile is null) {
+    return null;
+  }
+
+  var kicker = turn.Hand is not null ? source : $"Top of Discard {peek!.Pile + 1}";
+  var next = turn.Hand is not null ? HintText.Instruction(turn, false) : "Take it, or cancel to keep looking.";
+
+  return (
+    <>
+      <div className="tile-scrim" onClick={onClose} />
+      <section className="tile-sheet" aria-label="Tile links">
+        <button type="button" className="tile-sheet-x" onClick={onClose} aria-label="Close">
+          ×
+        </button>
+        <TileDetails tile={tile} kicker={kicker} instruction={next} pile={turn.Hand is not null ? (int?)null : peek!.Pile} />
+      </section>
+    </>
+  );
+}

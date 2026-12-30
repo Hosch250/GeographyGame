@@ -1,0 +1,55 @@
+/// <summary>A friend's passport, as only their friends can see it: stats, stamps, achievements and recent finished games.</summary>
+Node FriendProfilePage(string friendId) {
+  var (friend, setFriend) = UseState<Account?>(null);
+  var (error, setError) = UseState<string?>(null);
+
+  UseEffect(async cancel => {
+    try {
+      var loaded = await FriendsApi.Profile(friendId);
+      if (!cancel.IsCancellationRequested) setFriend(loaded);
+    } catch (Exception e) when (!cancel.IsCancellationRequested) {
+      setError(e.Message);
+    }
+  }, [friendId]);
+
+  UseEffect(() => {
+    Document.Title = friend is not null ? $"{friend.Name}'s passport · Geo.Games" : "A friend's passport · Geo.Games";
+  }, [friend]);
+
+  if (error is not null || friend is null) {
+    return (
+      <main id="main" className="acct">
+        <p className={error is not null ? "acct-error" : "acct-loading"} role={error is not null ? "alert" : null}>
+          {error ?? "Loading your friend's passport…"}
+        </p>
+      </main>
+    );
+  }
+
+  return (
+    <main id="main" className="acct">
+      <div className="acct-side">
+        <Link className="fr-back" to="/account#friends">
+          ← Your friends
+        </Link>
+        <section className="paper fr-card" aria-label={$"{friend.Name}'s passport"}>
+          <div className="fr-head">
+            <FriendDot name={friend.Name} color={friend.Color} />
+            <div className="fr-name">{friend.Name}</div>
+          </div>
+          <p>Playing since {FriendFormat.DayText(friend.Since)}.</p>
+        </section>
+      </div>
+
+      <div className="acct-main">
+        <h1>{friend.Name}'s passport</h1>
+        <AccountStats account={friend} />
+        <div className="acct-cols">
+          <StampBook stamps={friend.Stamps} achievements={friend.Achievements} />
+          <RecentGames games={friend.Games} empty={$"{friend.Name} hasn't finished a game yet."} />
+        </div>
+        <AchievementsSection achievements={friend.Achievements} />
+      </div>
+    </main>
+  );
+}

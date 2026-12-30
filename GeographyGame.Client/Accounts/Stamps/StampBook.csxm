@@ -1,0 +1,23 @@
+/// <summary>The passport's stamp book: a stamp for every deck, a page at a time, with a tab for each continent.</summary>
+Node StampBook(IReadOnlyList<AccountStamp> stamps, PlayerAchievements achievements) {
+  var pages = UseMemo(() => StampPages.PagesOf(stamps), [stamps]);
+  // The page picked; until one is, the first page with a stamp.
+  var (page, setPage) = UseState<int?>(null);
+  var at = Math.Min(page ?? Math.Max(0, pages.FindIndex(p => p.Got > 0)), pages.Count - 1);
+  var collected = stamps.Count;
+
+  return (
+    <section className="paper acct-stamps" aria-labelledby="stamps-title">
+      <h2 id="stamps-title">
+        <span>Stamps</span>
+        <span>{collected != 0 ? $"{collected} of {StampPages.StampDecks.Count}" : "Finish any game to earn one"}</span>
+      </h2>
+      <StampTabs pages={pages} at={at} onPage={p => setPage(p)} />
+      <div className="stamp-page">
+        <StampPage page={pages[at]} stamps={stamps} achievements={achievements} />
+        <StampPager at={at} count={pages.Count} onPage={p => setPage(p)} />
+      </div>
+      <StampKey />
+    </section>
+  );
+}

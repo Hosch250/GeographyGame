@@ -1,0 +1,22 @@
+/// <summary>
+/// The weather tile its drawer holds while it lasts: weather is played the moment it's drawn, so this is what shows
+/// the draw happened. It stays in the drawer's hand area until their next turn, when the weather clears.
+/// </summary>
+Node WeatherCard(Weather weather, int width, bool? small) {
+  var title = $"{weather.Tile.Name}: day {weather.Day} is locked for everyone until your next turn";
+  return (
+    <div className={$"weather-card {(small == true ? "small" : "")}"} style={new() { ["--w"] = $"{width}px" }} title={title} aria-label={title}>
+      <span className="wc-icon" aria-hidden="true">
+        {Text.Or(weather.Tile.Icon, "⛈")}
+      </span>
+      {small != true ? (
+        <>
+          <span className="wc-name">{weather.Tile.Name}</span>
+          <span className="wc-day">Locks day {weather.Day}</span>
+          <span className="wc-until">until your next turn</span>
+        </>
+      ) : null}
+      {small == true ? <span className="wc-day">Day {weather.Day} locked</span> : null}
+    </div>
+  );
+}

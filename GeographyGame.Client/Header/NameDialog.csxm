@@ -1,0 +1,47 @@
+using static GeographyGame.Client.Header.NameDialogParts;
+
+Node NameDialog(bool open, string name, Action<string> onSave, Action onClose) {
+  var inputRef = UseRef<HtmlInputElement>();
+  var (value, setValue) = UseState(name);
+
+  void Submit(SubmitEvent ev) {
+    ev.PreventDefault();
+    var trimmed = value.Trim();
+    if (!string.IsNullOrEmpty(trimmed)) onSave(trimmed);
+    onClose();
+  }
+
+  return (
+    <Dialog
+      open={open}
+      className="name-dialog"
+      aria-labelledby="name-dialog-title"
+      onClose={onClose}
+      onOpen={() => inputRef.Current?.Select()}
+    >
+      <form onSubmit={Submit}>
+        <h2 id="name-dialog-title">Your name</h2>
+        <p>Other players see this in the game.</p>
+        <input
+          ref={inputRef}
+          aria-label="Your name"
+          value={value}
+          maxLength={MaxNameLength}
+          onChange={ev => setValue(ev.Target.Value)}
+        />
+        <div className="actions">
+          <button type="button" className="btn-ghost" onClick={onClose}>
+            Cancel
+          </button>
+          <button type="submit" className="btn-gold" disabled={string.IsNullOrEmpty(value.Trim())}>
+            Save
+          </button>
+        </div>
+      </form>
+    </Dialog>
+  );
+}
+
+public static class NameDialogParts {
+  public const int MaxNameLength = 40;
+}

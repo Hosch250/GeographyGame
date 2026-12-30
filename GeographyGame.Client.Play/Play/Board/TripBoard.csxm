@@ -1,0 +1,100 @@
+using static GeographyGame.Client.Play.Board.TripBoardParts;
+
+/// <summary>
+/// A trail or journey as a board: one column per day, its slots top to bottom. Links run down a day, and an elbow runs
+/// from the side of a day's last stop to the side of the next day's first, so the route reads as one path. The day the
+/// weather has locked is shaded.
+/// </summary>
+Node TripBoard(int tileWidth, int gap, Func<int, StopView> stop) {
+  var turn = TurnHook.UseTurn();
+  var route = turn.Route;
+  var maybeTrip = turn.Trip;
+  var weather = turn.Weather;
+  var trip = maybeTrip!;
+  var days = TripRules.TripDayGroups(trip);
+  var bounds = TripRules.TrailStageBounds(trip, route);
+  var rows = days.Select(d => d.Last - d.First + 1).Max();
+  int Column(int d) => 1 + 2 * d;
+  int Row(int k) => 2 + 2 * k;
+  // the middle of a day's k-th stop, from the top of the first
+  double Middle(int k) => k * (tileWidth + Mid) + (double)tileWidth / 2;
+  var height = rows * tileWidth + (rows - 1) * Mid;
+
+  var style = new Style {
+    gridTemplateColumns = $"{tileWidth}px repeat({days.Count - 1}, {gap}px {tileWidth}px)",
+    gridTemplateRows = $"auto repeat({rows - 1}, var(--db-w) {Mid}px) var(--db-w)",
+    ["--db-w"] = $"{tileWidth}px",
+  };
+
+  string Title(StopView s, int i) => s.Returnable
+      ? $"{TripRules.TripLabel(trip, i)}: {s.Tile!.Name}. Your route can't be finished: put this back on a pile"
+      : s.Tile is not null
+        ? $"{TripRules.TripLabel(trip, i)}: {s.Tile.Name}"
+        : $"{TripRules.TripLabel(trip, i)} (empty)";
+
+  return (
+    <div className="day-board trip-board" style={style}>
+      {days.Select((day, d) => {
+        var prev = d > 0 ? days[d - 1] : null;
+        var locked = weather?.Day == day.Day;
+        var name = TripRules.TripDayName(trip, day, bounds);
+        // a journey's day is in one city: a bar in its colour matches the bands of the places there
+        var city = !TripRules.IsTrail(trip) && !day.Travel && day.Leg is not (null or 0) && trip.Sections.Count > 1 ? day.Leg.Value : (int?)null;
+        var indexes = Enumerable.Range(0, day.Last - day.First + 1).Select(k => day.First + k).ToList();
+        return (
+          <Fragment key={day.Day}>
+            <div
+              className={$"db-day {(day.Travel ? "travel" : "")} {(locked ? "locked" : "")}"}
+              style={new() { gridColumn = Column(d), gridRow = 1 }}
+              title={locked ? "Locked by the weather until it clears" : null}
+            >
+              {locked ? "⛈ " : ""}Day {day.Day}
+              {!string.IsNullOrEmpty(name) ? (
+                <span
+                  className={$"db-stage {(city is not (null or 0) ? "city" : "")}"}
+                  style={city is not (null or 0) ? (new Style { ["--stage"] = TripRules.StageColor(city.Value) }) : null}
+                  title={name}
+                >
+                  {name}
+                </span>
+              ) : null}
+            </div>
+            {locked ? <div className="db-locked" style={new() { gridColumn = Column(d), gridRow = $"2 / span {2 * rows - 1}" }} /> : null}
+            {prev is not null ? (
+              <div className="db-link" style={new() { gridColumn = Column(d) - 1, gridRow = $"2 / span {2 * rows - 1}" }}>
+                <ElbowLink
+                  a={route[prev.Last]}
+                  b={route[day.First]}
+                  width={gap}
+                  height={height}
+                  fromY={Middle(prev.Last - prev.First)}
+                  toY={Middle(0)}
+                />
+              </div>
+            ) : null}
+            {indexes.Select((i, k) => {
+              var s = stop(i);
+              return (
+                <Fragment key={i}>
+                  {k > 0 ? (
+                    <div className="db-mid" style={new() { gridColumn = Column(d), gridRow = Row(k) - 1 }}>
+                      <BorderLink a={route[i - 1]} b={route[i]} orientation={LinkOrientation.Midday} />
+                    </div>
+                  ) : null}
+                  <div className="db-cell" style={new() { gridColumn = Column(d), gridRow = Row(k) }}>
+                    <TileView tile={s.Tile} width={tileWidth} states={StopsHook.StopStates(s)} label={s.Label} title={Title(s, i)} onClick={s.OnClick} />
+                  </div>
+                </Fragment>
+              );
+            })}
+          </Fragment>
+        );
+      })}
+    </div>
+  );
+}
+
+public static class TripBoardParts {
+  /// <summary>The row between two stops of a day, as the grid below sizes it.</summary>
+  public const int Mid = 12;
+}

@@ -1,0 +1,2 @@
+/// <summary>Blurred translucent surface that floats over the map.</summary>
+Node GlassPanel(Children children, string? className = null) => <div className={$"glass {className}"}>{children}</div>;

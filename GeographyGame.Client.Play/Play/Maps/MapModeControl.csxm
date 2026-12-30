@@ -1,0 +1,44 @@
+/// <summary>
+/// The Map button: picks how the game map fills places, and shows the key for the pick. Every mode fills the world
+/// map, which a city game doesn't show (it has its own street map), so a city game has no button.
+/// </summary>
+Node MapModeControl() {
+  var game = GameSessionHook.UseGame();
+  var destination = game.Destination is not null || game.Route is not null;
+  // city and empire maps are their own, not the world map the modes colour
+  var city = Destinations.DestinationFor(game.TileSet)?.Kind == DestinationKind.City || Empires.All.Any(e => e.TileSet == game.TileSet);
+  var setting = MapModeHook.UseMapMode();
+  var (open, setOpen) = UseState(false);
+  var close = UseCallback(() => setOpen(false), Deps.Once);
+  var mode = MapModeHook.ShownMode(setting.Mode, destination);
+  var rootRef = UseRef<HtmlElement>();
+
+  CloseOnOutsideHook.UseCloseOnOutside(open, rootRef, close);
+  var label = FillModes.Of(mode).Label;
+  if (city) return null;
+
+  return (
+    <div className={$"mm {(open ? "open" : "")}"} ref={rootRef}>
+      <button type="button" className="mm-btn" aria-haspopup="true" aria-expanded={open} title="How the map colours places" onClick={() => setOpen(!open)}>
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M1.5 3.5l4-1.5 5 1.5 4-1.5v10.5l-4 1.5-5-1.5-4 1.5z M5.5 2v10.5 M10.5 3.5V14" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
+        </svg>
+        <span className="mm-lbl">{label}</span>
+        <Caret />
+      </button>
+      {open ? (
+        <div className="glass mm-menu" role="dialog" aria-label="Map colours">
+          <h6>Colour the map by</h6>
+          <div className="mm-grid">
+            {MapModeHook.ModesFor(destination).Select(m => (
+              <button key={m.Mode} type="button" aria-pressed={mode == m.Mode} title={m.Title} onClick={() => setting.SetMode(m.Mode)}>
+                {m.Label}
+              </button>
+            ))}
+          </div>
+          <MapKey mode={mode} month={setting.Month} setMonth={setting.SetMonth} tileSet={game.TileSet} />
+        </div>
+      ) : null}
+    </div>
+  );
+}

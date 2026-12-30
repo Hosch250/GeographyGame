@@ -1,0 +1,79 @@
+using static GeographyGame.Client.Play.Waiting.SeatListParts;
+
+public sealed record SeatHost {
+  public required bool Busy { get; init; }
+  public required Action<BotKind> OnAddBot { get; init; }
+  public required Action<string> OnRemoveBot { get; init; }
+  /// <summary>A person, by the seat and name the host sees.</summary>
+  public required Action<int, string> OnRemovePlayer { get; init; }
+}
+
+/// <summary>
+/// Every seat: who sits there, with their template in a destination game and the host marked, or open. The host can
+/// put a bot in any open seat (the bot then plays that seat's turns) and take anyone else out of theirs.
+/// </summary>
+Node SeatList(Game game, SeatHost? host) {
+  var seats = Enumerable.Range(0, game.MaxPlayers).Select(i => game.Players.At(i)).ToList();
+  var destination = game.Destination;
+  return (
+    <ul className="seats">
+      {seats.Select((player, i) => player is not null ? (
+          <li key={i} className={$"seat {(player.Bot is not null ? "bot" : "")}"}>
+            <Avatar name={player.Name} index={i} />
+            <span>
+              {player.Name}
+              {player.IsMe ? " (you)" : null}
+            </span>
+            {player.Bot is not null ? (
+              <span className="tag bot-tag">🤖 Bot</span>
+            ) : null}
+            {destination is not null ? (
+              <span className={$"tag tpl-tag {(player.Template is null ? "none" : "")}"}>
+                {player.Template is null ? "No template yet" : $"Template {DestinationRules.TemplateLetter(player.Template.Value)}"}
+              </span>
+            ) : null}
+            {i == 0 ? <span className={$"tag {(destination is not null ? "host" : "")}"}>Host</span> : null}
+            {host is not null && i > 0 ? (
+              <button
+                type="button"
+                className="btn seat-remove"
+                disabled={host.Busy}
+                aria-label={$"Remove {player.Name}"}
+                onClick={() => { if (player.BotId is { } bot) host.OnRemoveBot(bot); else host.OnRemovePlayer(i, player.Name); }}
+              >
+                Remove
+              </button>
+            ) : null}
+          </li>
+        ) : (
+          <li key={i} className="seat open">
+            <span>Open seat</span>
+            {host is not null ? (
+              <select
+                className="field seat-bot"
+                aria-label={$"Seat {i + 1}: add a bot"}
+                value=""
+                disabled={host.Busy}
+                onChange={e => { if (e.Target.Value != "") host.OnAddBot((BotKind)int.Parse(e.Target.Value)); }}
+              >
+                <option value="">Add a bot…</option>
+                {Enum.GetValues<BotKind>().Select(kind => (
+                  <option key={(int)kind} value={$"{(int)kind}"}>
+                    {BotLabels[kind]}
+                  </option>
+                ))}
+              </select>
+            ) : null}
+          </li>
+        ))}
+    </ul>
+  );
+}
+
+public static class SeatListParts {
+  /// <summary>How each bot is offered: one simple, one stronger, and nothing about how they play.</summary>
+  public static readonly IReadOnlyDictionary<BotKind, string> BotLabels = new Dictionary<BotKind, string> {
+    [BotKind.Basic] = "Basic bot",
+    [BotKind.Counting] = "Advanced bot",
+  };
+}

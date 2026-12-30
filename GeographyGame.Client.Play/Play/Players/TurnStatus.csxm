@@ -1,0 +1,22 @@
+/// <summary>Whose turn it is and what to do next, or who won and a way into the replay. `pill` puts it on its own glass pill.</summary>
+Node TurnStatus(bool? @short, bool? pill) {
+  var turnStatus = TurnStatusHook.UseTurnStatus(@short == true);
+  var text = turnStatus.Text;
+  var state = turnStatus.State;
+  var game = GameSessionHook.UseGame();
+  var id = game.Id;
+  return (
+    <div className={$"status {state.Slug()} {(pill == true ? "glass status-pill" : "")}"}>
+      <StatusDot state={state} />
+      {/* the live region is the text alone, so the replay link isn't read out with every change */}
+      <span role="status" aria-live="polite">
+        {text}
+      </span>
+      {state == StatusState.Won ? (
+        <Link className="replay-link" to={$"/{id}/replay"}>
+          ▶ {@short == true ? "Replay" : "Watch the replay"}
+        </Link>
+      ) : null}
+    </div>
+  );
+}

@@ -1,0 +1,7 @@
+/// <summary>A city's street map, or an empire's road map, with the deck's places as pins.</summary>
+Node CityMap(string deck, IReadOnlyList<PlacePin>? pins, PinState pinState, Action<string?, bool> onPin, string? className = null) {
+  var (map, error) = CityMaps.UseCityMap(deck);
+  var spots = UseMemo(() => map is null ? null : pins?.Select(map.Proj.Place).ToList(), [map, pins]);
+  if (map is null) return <div className={$"game-map-msg {className}"} aria-hidden="true">{error ? "Map unavailable" : null}</div>;
+  return <CityMapView map={map} spots={spots} pinState={pinState} onPin={onPin} className={className} />;
+}

@@ -1,5 +1,5 @@
 // Writes a Guidebook facts file for every trail and journey of today's Grand Tour, to
-// GeographyGame/client/public/destination-facts/<deck>.json, the file the game's guidebook sheet reads:
+// GeographyGame.Client/wwwroot/destination-facts/<deck>.json, the file the game's guidebook sheet reads:
 //   node route-facts.mjs [deck ...]
 //
 // Names come from the generated C# deck and icons from the route module. A place's blurb and map pin come from the
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { loadRoute } from './routelib.mjs';
 
 const repo = (path) => fileURLToPath(new URL(`../../../${path}`, import.meta.url));
-const OUT = repo('GeographyGame/client/public/destination-facts/');
+const OUT = repo('GeographyGame.Client/wwwroot/destination-facts/');
 const DECKS = repo('tools/decks/');
 
 /** Every tile's name by code, from a generated C# deck: `new("Name", "CODE", …)`. */

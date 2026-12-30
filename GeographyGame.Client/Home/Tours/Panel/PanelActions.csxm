@@ -1,0 +1,16 @@
+/// <summary>Start a game on the deck, or join an open one.</summary>
+Node PanelActions(string name, DeckStanding status, int openCount, bool disabled, bool creating, bool joining, Action onPlay, Action onQuickJoin) {
+  var playable = status != DeckStanding.Locked;
+  return (
+    <div className="p-actions">
+      <button type="button" className="btn primary" disabled={!playable || disabled} onClick={onPlay}>
+        {creating ? "Starting…" : status == DeckStanding.Stamped ? "Play again" : $"Play {name}"}
+      </button>
+      {playable && openCount > 0 ? (
+        <button type="button" className="btn" disabled={disabled} onClick={onQuickJoin}>
+          {joining ? "Finding a seat…" : $"Join an open game · {openCount}"}
+        </button>
+      ) : null}
+    </div>
+  );
+}

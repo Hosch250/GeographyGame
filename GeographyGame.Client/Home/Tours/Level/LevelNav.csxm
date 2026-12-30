@@ -1,0 +1,36 @@
+/// <summary>The back button and the breadcrumbs from the world down to this level.</summary>
+Node LevelNav(Tour tour, TourNode? top, Action<string> onGo) {
+  IReadOnlyList<TourNode> crumbs = top is not null ? tour.PathTo(top.Id) : [];
+  return (
+    <div className="lvl-top">
+      {top is not null ? (
+        <button type="button" className="back" onClick={() => onGo(top.Parents.FirstOrDefault() ?? "world")}>
+          ‹ Back
+        </button>
+      ) : null}
+      <nav className="crumbs-nav" aria-label="Where you are">
+        {top is not null ? (
+          <button type="button" onClick={() => onGo("world")}>
+            🌍 World
+          </button>
+        ) : (
+          <b>🌍 World</b>
+        )}
+        {crumbs.Select((c, i) => (
+          <span key={c.Id} className="crumb">
+            <span className="sep" aria-hidden="true">
+              ›
+            </span>
+            {i == crumbs.Count - 1 ? (
+              <b aria-current="location">{c.Name}</b>
+            ) : (
+              <button type="button" onClick={() => onGo(c.Id)}>
+                {c.Name}
+              </button>
+            )}
+          </span>
+        ))}
+      </nav>
+    </div>
+  );
+}

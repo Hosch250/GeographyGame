@@ -1,0 +1,20 @@
+/// <summary>Where a panel goes when it collapses.</summary>
+public enum CollapseDirection { Left, Down, Up }
+
+/// <summary>The one collapse control every collapsible panel uses.</summary>
+Node CollapseToggle(bool open, CollapseDirection direction, Action onToggle, string label, IconButtonSize size = IconButtonSize.Medium) => (
+  <IconButton
+    icon={(direction, open) switch {
+      (CollapseDirection.Left, true) => IconName.CollapseLeft,
+      (CollapseDirection.Left, false) => IconName.ExpandRight,
+      (CollapseDirection.Down, true) => IconName.CollapseDown,
+      (CollapseDirection.Down, false) => IconName.ExpandUp,
+      (CollapseDirection.Up, true) => IconName.CollapseUp,
+      _ => IconName.ExpandDown,
+    }}
+    title={$"{(open ? "Collapse" : "Expand")} {label}"}
+    onClick={onToggle}
+    size={size}
+    expanded={open}
+  />
+);

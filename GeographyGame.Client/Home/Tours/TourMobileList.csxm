@@ -1,0 +1,82 @@
+/// <summary>
+/// The phone's tree as one list: each continent's card with its decks indented beneath it, the continents and countries
+/// folding the decks under them. Cities don't fold: the few decks under them are trails and journeys.
+/// </summary>
+Node TourMobileList(Tour tour, GameMode mode, string selected, Action<string> onPick, IReadOnlySet<string> unfolded, Action<string> onToggle) {
+  Node Row(TourNode deck, int depth) => <TourRow key={$"{depth}-{deck.Id}"} tour={tour} mode={mode} deck={deck} depth={depth} selected={selected == deck.Id} onPick={onPick}/>;
+
+  // each deck is listed under its first parent only (Istanbul under its first continent)
+  List<TourNode> Kids(TourNode deck) => tour.ChildrenOf(deck.Id).Where(kid => kid.Parents[0] == deck.Id).ToList();
+
+  List<Node> Below(TourNode deck, int depth) => Kids(deck).SelectMany(kid => (Node[])[Row(kid, depth), .. Below(kid, depth + 1)]).ToList();
+
+  // a country (or the odd city right under a continent), with the fold for the decks beneath it
+  Node Country(TourNode deck) => (
+    <TourCountry key={deck.Id} deck={deck} decks={Below(deck, 2)} toPlay={tour.Summary(deck.Id, mode).ToPlay} open={unfolded.Contains(deck.Id)} onToggle={onToggle}>
+      {Row(deck, 1)}
+    </TourCountry>
+  );
+
+  return (
+    <div className="m-list">
+      {tour.Continents.Select(c => {
+        var open = unfolded.Contains(c.Id);
+        var toPlay = tour.Summary(c.Id, mode).ToPlay;
+        return (
+          <section key={c.Id} className="m-sec" aria-label={c.Name}>
+            {Row(c, 0)}
+            <button type="button" className="m-fold" aria-expanded={open} aria-controls={$"m-decks-{c.Id}"} onClick={() => onToggle(c.Id)}>
+              <span>{open ? $"Hide {c.Name}'s decks" : $"Show {Below(c, 1).Count} decks"}</span>
+              {!open && toPlay > 0 ? <span className="m-toplay">✈ {toPlay} to play</span> : null}
+              <Caret dir={open ? CaretDirection.Up : CaretDirection.Down} />
+            </button>
+            <div id={$"m-decks-{c.Id}"} hidden={!open}>
+              {open ? Kids(c).Select(Country) : null}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+/// <summary>One deck's line, larger for a continent and indented by its depth.</summary>
+Node TourRow(Tour tour, GameMode mode, TourNode deck, int depth, bool selected, Action<string> onPick) {
+  var status = tour.Standing(deck.Id, mode);
+  var indent = depth switch { 0 => "cont", 1 => "child", 2 => "grand", _ => "deep" };
+  return (
+    <button type="button" className={$"m-row {indent} {status.Slug()}"} aria-pressed={selected} onClick={() => onPick(deck.Id)}>
+      <span className={$"node {deck.Kind.Slug()} {status.Slug()}"}>
+        <DeckFace tour={tour} node={deck} status={status} size={depth == 0 ? 48 : 40} />
+      </span>
+      <span className="txt">
+        <b>{deck.Country is { } country ? $"{deck.Name}, {country}" : deck.Name}</b>
+        <span>{tour.SubText(deck.Id, mode)}</span>
+      </span>
+      <Caret dir={CaretDirection.Right} className="chev" />
+    </button>
+  );
+}
+
+/// <summary>A country's line (`children`) after the fold for the decks under it, and those decks while it's open.</summary>
+Node TourCountry(TourNode deck, IReadOnlyList<Node> decks, int toPlay, bool open, Action<string> onToggle, Children children) {
+  // a space where the fold would be, so the faces line up
+  if (decks.Count == 0) return <div className="m-line"><span className="m-twist-gap" />{children}</div>;
+  var play = !open && toPlay > 0;
+  var label = open ? $"Hide {deck.Name}'s decks" : $"Show {deck.Name}'s {decks.Count} decks{(play ? $", {toPlay} to play" : "")}";
+  return (
+    <>
+      {/* the fold is at the left end and the details chevron at the right, so one isn't tapped for the other */}
+      <div className="m-line">
+        <button type="button" className={$"m-twist{(play ? " toplay" : "")}"} aria-expanded={open} aria-controls={$"m-decks-{deck.Id}"} aria-label={label} onClick={() => onToggle(deck.Id)}>
+          <Caret dir={open ? CaretDirection.Down : CaretDirection.Right} />
+          <small aria-hidden="true">{play ? $"✈{toPlay}" : $"{decks.Count}"}</small>
+        </button>
+        {children}
+      </div>
+      <div id={$"m-decks-{deck.Id}"} hidden={!open}>
+        {open ? decks : null}
+      </div>
+    </>
+  );
+}

@@ -1,0 +1,25 @@
+/// <summary>The Layers menu: how places are filled.</summary>
+Node LayersMenu(bool open, Action<bool> onOpen, FillMode mode, Action<FillMode> onMode) {
+  return (
+    <div className={$"layers{(open ? " open" : "")}"}>
+      <button type="button" className="iconbtn" aria-haspopup="true" aria-expanded={open} onClick={() => onOpen(!open)}>
+        Layers <Caret />
+      </button>
+      {open ? (
+        <>
+          <div className="menu-scrim" onPointerDown={() => onOpen(false)} />
+          <div className="glass menu" role="menu">
+            <h6>Fill places by</h6>
+            <div className="seg grid">
+              {FillModes.All.Select(m => (
+                <button key={m.Mode} type="button" aria-pressed={mode == m.Mode} title={m.Title} onClick={() => onMode(m.Mode)}>
+                  {m.Label}
+                </button>
+              ))}
+            </div>
+          </div>
+        </>
+      ) : null}
+    </div>
+  );
+}

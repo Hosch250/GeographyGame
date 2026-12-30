@@ -1,0 +1,100 @@
+using static GeographyGame.Client.Play.Goals.GoalPickerParts;
+
+/// <summary>
+/// "Pack your guidebook": the three goals dealt to the player at the start, to keep one. A tray over the map on desktop
+/// and half desktop, a sheet on a phone. It can be closed to look at the map, and a pill brings it back. Shown until the
+/// player has chosen; only drawing waits on it.
+/// </summary>
+Node GoalPicker(ViewState view) {
+  var game = GameSessionHook.UseGame();
+  var gameSessionContext = GameSessionHook.UseSession();
+  var run = gameSessionContext.Run;
+  var busy = gameSessionContext.Busy;
+  var (selected, setSelected) = UseState<string?>(null);
+  var (closed, setClosed) = UseState(false);
+  var (toast, setToast) = UseState<string?>(null);
+
+  var offer = game.Me?.GoalOffer;
+  var choosing = offer is not null && game.GameState == GameState.InProgress;
+
+  var dialog = UseRef<HtmlDivElement>();
+  var reopen = UseRef<HtmlButtonElement>();
+  var wasOpen = UseRef<bool>(false);
+  UseEffect(() => {
+    if (!choosing) return;
+    if (!closed) dialog.Current?.Focus();
+    else if (wasOpen.Current) reopen.Current?.Focus();
+    wasOpen.Current = !closed;
+  }, [choosing, closed]);
+
+  async Task Keep() {
+    if (string.IsNullOrEmpty(selected)) return;
+    var next = await run(api => api.ChooseGoal(game.Id, selected));
+    if (next is not null) {
+      var chose = next.Activity.Where(a => a.Type == ActivityType.ChoseGoal).Select(a => a.Player).ToHashSet();
+      setToast(WaitingFor(next.Players.Where((p, i) => !p.IsMe && !chose.Contains(i)).Select(p => p.Name).ToList()));
+    }
+  }
+
+  var notice = <Toast message={toast} onDismiss={() => setToast(null)} ms={4000} className="game-toast" />;
+  if (!choosing) return notice;
+
+  if (closed) {
+    return (
+      <button type="button" className="goal-reopen" ref={reopen} onClick={() => setClosed(false)}>
+        🎒 Pack your guidebook
+      </button>
+    );
+  }
+
+  var chosen = offer!.FirstOrDefault(g => g.Id == selected);
+  var mobile = view == ViewState.Mobile;
+  return (
+    <>
+      {!mobile ? <div className="goal-scrim" onClick={() => setClosed(true)} /> : null}
+      <div className={$"goal-picker gp-{view.Slug()}"} role="dialog" aria-labelledby="goal-picker-title" tabIndex={-1} ref={dialog}>
+        <div className="gp-head">
+          <div>
+            <h2 id="goal-picker-title">Pack your guidebook</h2>
+            <p>Keep 1 goal. Your route only wins if it meets it. It's secret until the end.</p>
+          </div>
+          <button type="button" className="gp-close" onClick={() => setClosed(true)} aria-label="Close, to look at the map">
+            ✕
+          </button>
+        </div>
+        <div className="gp-cards" role="radiogroup" aria-label="Keep 1 goal">
+          {offer!.Select(goal => (
+            <GoalCard
+              key={goal.Id}
+              goal={goal}
+              variant={GoalCardVariant.Full}
+              noLookIn={view != ViewState.Desktop}
+              pick={new(goal.Id == selected, () => setSelected(goal.Id))}
+            />
+          ))}
+        </div>
+        {mobile ? (
+          <div className="gp-route">
+            <RouteView variant={RouteVariant.Strip} />
+          </div>
+        ) : null}
+        <div className="gp-foot">
+          <span>Your choice is final for this game.</span>
+          <button type="button" className="btn primary" disabled={busy || chosen is null} onClick={Keep}>
+            {chosen is not null ? $"Keep {chosen.Title}" : "Pick a goal to keep"}
+          </button>
+        </div>
+        {notice}
+      </div>
+    </>
+  );
+}
+
+public static class GoalPickerParts {
+  /// <summary>"Waiting for Ben and Chloe": the players who haven't kept a goal yet, by the activity feed.</summary>
+  public static string WaitingFor(IReadOnlyList<string> names) {
+    if (names.Count == 0) return "Packed.";
+    var list = names.Count == 1 ? names[0] : $"{string.Join(", ", names.SkipLast(1))} and {names[^1]}";
+    return $"Packed. Waiting for {list}.";
+  }
+}

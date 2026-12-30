@@ -1,0 +1,18 @@
+/// <summary>The discard top being previewed (hovered or focused), shown in the hand details and on the route.</summary>
+public sealed record PeekedTile(Tile Tile, int Pile);
+
+public sealed record PeekState(PeekedTile? Peek, Action<PeekedTile?> SetPeek);
+
+public sealed partial class PeekContext : Context<PeekState> {
+  public static PeekState Default => new(null, _ => { });
+}
+
+Node PeekProvider(Children children) {
+  var (peek, setPeek) = UseState<PeekedTile?>(null);
+  var value = UseMemo(() => new PeekState(peek, setPeek.Invoke), [peek]);
+  return <PeekContext value={value}>{children}</PeekContext>;
+}
+
+public static class PeekHook {
+  public static PeekState UsePeek() => PeekContext.Use();
+}

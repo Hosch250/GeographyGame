@@ -1,5 +1,5 @@
 // Draws the 1200×630 pictures a shared link previews with (og:image), one per deck in public/site/decks.json and one
-// for the site, to GeographyGame/client/public/og/<slug>.png and default.png:
+// for the site, to GeographyGame.Client/wwwroot/og/<slug>.png and default.png:
 //   node og-images.mjs [slug ...]
 //
 // Each is the atlas map (public/atlas/outlines.json, Miller projection) framed on the deck: its countries lit, its

@@ -1,0 +1,22 @@
+/// <summary>The sheet's title bar: emblem and flag, the place's name and deck, and the close button.</summary>
+Node PlaceHeader(string code, CountryFacts? facts, string name, string kicker, string deckLabel, Action onClose) {
+  var transport = GameGeo.IsTransport(code);
+  return (
+    <header className="pd-head">
+      <div className={$"pd-outline {(transport ? "link" : "")}"}>
+        <Emblem code={code} facts={facts} name={name} />
+        {!transport ? <Flag facts={facts} name={name} /> : null}
+      </div>
+      <div className="pd-titles">
+        <div className="pd-kicker">{kicker}</div>
+        <h2 className="pd-title">{name}</h2>
+        <div className="pd-sub">
+          {deckLabel} deck · {code.Replace("$", "")}
+        </div>
+      </div>
+      <button type="button" className="pd-close" aria-label="Close the guidebook" title="Close" onClick={onClose}>
+        ✕
+      </button>
+    </header>
+  );
+}

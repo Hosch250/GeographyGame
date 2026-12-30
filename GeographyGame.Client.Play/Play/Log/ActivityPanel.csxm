@@ -1,0 +1,37 @@
+/// <summary>Collapsed: the latest event on one line. Expanded: the feed. Expands downward, so it collapses up.</summary>
+Node ActivityPanel(bool open, Action onToggle, Node? title) {
+  var log = GameSessionHook.UseActivity();
+  var last = log.LastOrDefault();
+
+  return (
+    <div className={$"fpanel {(open ? "open" : "")}"}>
+      <div className="fp-head" onClick={onToggle}>
+        {title is not null ? (
+          <span className="fp-tabs" onClick={e => e.StopPropagation()}>
+            {title}
+          </span>
+        ) : (
+          <span className="fp-title">Activity</span>
+        )}
+        {open ? (
+          <span className="fp-count">
+            {log.Count} event{log.Count == 1 ? "" : "s"}
+          </span>
+        ) : (
+          <span className="fp-last">
+            {last is not null ? (
+              <>
+                <EventDot event={last} />
+                <span className="fp-txt">{last.Text}</span>
+              </>
+            ) : (
+              <span className="fp-txt">No moves yet</span>
+            )}
+          </span>
+        )}
+        <CollapseToggle open={open} direction={CollapseDirection.Up} onToggle={onToggle} label="activity" size={IconButtonSize.Small} />
+      </div>
+      {open ? <ActivityFeed /> : null}
+    </div>
+  );
+}

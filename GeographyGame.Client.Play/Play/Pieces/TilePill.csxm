@@ -1,0 +1,33 @@
+/// <summary>
+/// Small card used in collapsed route strips: the place's locator map and its name (cut to fit). A placed tile shows no
+/// stop number, which its place in the strip already gives; an empty stop keeps it, and a trip's slot label ("3 AM")
+/// stays, since it says more than the position.
+/// </summary>
+Node TilePill(Tile? tile, int index, bool? target, bool? borders, bool? misfit, string? label, Action? onClick) {
+  var game = GameSessionHook.UseGame();
+  var (highlighted, hoverProps) = HoverIsoHook.UseHoverIso(tile?.Iso);
+  var info = tile is not null ? GameGeo.GamePlaceInfo(game, tile) : null;
+  var (_, openPlace) = PlaceParamHook.UsePlaceParam();
+  var longPress = LongPressHook.UseLongPress(tile is not null ? () => openPlace(tile.Iso) : null);
+  var number = label ?? $"{index + 1}";
+  var className = new[] { "pill", tile is not null ? "" : "empty", info?.Transport == true ? "link" : "", target == true ? "target" : "", borders == true ? "borders" : "", misfit == true ? "misfit" : "", highlighted ? "hl" : "" }.Classes();
+  var style = new Style { ["--band"] = info?.Subregion.Color };
+  var title = tile is not null && info is not null ? $"{number}. {info.Name}" : $"Stop {number} (empty)";
+  var content = (
+    <>
+      {tile is not null ? <Locator tile={tile} className="pill-map" /> : <b>—</b>}
+      {tile is not null && info is not null ? <em className="pill-name">{info.Name}</em> : null}
+      {(tile is null || !string.IsNullOrEmpty(label)) ? <span>{number}</span> : null}
+    </>
+  );
+
+  return onClick is not null ? (
+    <button type="button" className={className} style={style} title={title} aria-label={title} onClick={onClick} {...hoverProps} {...longPress}>
+      {content}
+    </button>
+  ) : (
+    <div className={className} style={style} title={title} {...hoverProps} {...longPress}>
+      {content}
+    </div>
+  );
+}
