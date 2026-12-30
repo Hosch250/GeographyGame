@@ -15,6 +15,12 @@ public class SessionAuthenticationHandler(
 {
     protected override async Task<AuthenticateResult> HandleAuthenticateAsync()
     {
+        // only the API asks who the player is. Pages, files and the hub don't, so they work while the database can't be reached
+        if (!Request.Path.StartsWithSegments("/api"))
+        {
+            return AuthenticateResult.NoResult();
+        }
+
         if (Request.Cookies[Sessions.CookieName] is not { Length: > 0 } token)
         {
             return AuthenticateResult.NoResult();

@@ -65,8 +65,7 @@ jobs:
       - name: Apply migrations
         if: steps.applied.outputs.cache-hit != 'true'
         # No password: "Active Directory Default" signs in with the Azure CLI login above, as the deploy identity,
-        # which has db_owner in the database. The free database may be paused; the bundle's connection retries
-        # give it time to resume.
+        # which has db_owner in the database.
         env:
           CONNECTION: >-
             Server=tcp:${{ vars.AZURE_SQL_SERVER }}.database.windows.net,1433;

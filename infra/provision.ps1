@@ -3,7 +3,7 @@
 One-time Azure setup for one GeographyGame environment (dev or prod).
 
 .DESCRIPTION
-Creates a free serverless Azure SQL database and a Container App that scales to zero, in the subscription named
+Creates a Basic Azure SQL database (about $5 a month) and a Container App that scales to zero, in the subscription named
 for the environment. Run it once per environment with the Azure CLI signed in (az login). Safe to read top to
 bottom before running; see infra/README.md for what to do before and after.
 
@@ -86,18 +86,17 @@ Invoke-AzChecked provider register -n Microsoft.App --wait -o none
 Write-Host "== resource group $ResourceGroup ($Location)"
 Invoke-AzChecked group create -n $ResourceGroup -l $Location -o none
 
-Write-Host "== SQL server $SqlServer (Entra sign-in only, admin $adminName) and free database $Database"
+Write-Host "== SQL server $SqlServer (Entra sign-in only, admin $adminName) and Basic database $Database"
 Invoke-AzChecked sql server create -g $ResourceGroup -n $SqlServer -l $Location `
     --enable-ad-only-auth --external-admin-principal-type User `
     --external-admin-name $adminName --external-admin-sid $adminId -o none
 # 0.0.0.0 is Azure's "allow Azure services" rule, which lets the Container App connect
 Invoke-AzChecked sql server firewall-rule create -g $ResourceGroup -s $SqlServer -n AllowAzureServices `
     --start-ip-address 0.0.0.0 --end-ip-address 0.0.0.0 -o none
-# The free offer: serverless, 100k vCore-seconds and 32 GB a month. When the month's allowance runs out the
-# database pauses until the next month instead of billing.
+# Basic: the cheapest tier with a fixed price, about $5 a month, always on, up to 2 GB. The free serverless offer
+# pauses for the rest of the month when its allowance runs out, which took the site down (infra/README.md).
 Invoke-AzChecked sql db create -g $ResourceGroup -s $SqlServer -n $Database `
-    --edition GeneralPurpose --compute-model Serverless --family Gen5 --capacity 2 `
-    --use-free-limit --free-limit-exhaustion-behavior AutoPause `
+    --edition Basic --capacity 5 --max-size 2GB `
     --backup-storage-redundancy Local -o none
 
 # no password: the app signs in as its system-assigned managed identity

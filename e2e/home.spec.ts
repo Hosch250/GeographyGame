@@ -255,3 +255,25 @@ test("a wide screen shows Quick join at the top too, without scrolling", async (
   await page.getByRole("button", { name: /^(\d+ )?open games?$/i }).click();
   await expect(page.getByRole("heading", { name: /^Open games/ })).toBeInViewport();
 });
+
+test("a home page nobody is using stops asking for open games, until the player is back", async ({ page, fake }) => {
+  const asked = () => fake.callsTo("GET", "api/games/joinable").length;
+  await page.clock.install();
+  await page.goto("/");
+  await expect.poll(asked).toBeGreaterThan(0);
+  await page.mouse.move(300, 300);
+
+  const first = asked();
+  await page.clock.runFor(16_000);
+  await expect.poll(asked).toBeGreaterThan(first);
+
+  await page.clock.runFor(5 * 60_000);
+  await page.waitForTimeout(300);
+  const idle = asked();
+  await page.clock.runFor(10 * 60_000);
+  await page.waitForTimeout(300);
+  expect(asked()).toBe(idle);
+
+  await page.mouse.move(320, 320);
+  await expect.poll(asked).toBeGreaterThan(idle);
+});

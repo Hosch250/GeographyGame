@@ -1,8 +1,8 @@
 # Deploying GeographyGame
 
 The game runs as one container on **Azure Container Apps**: the API, the SignalR hub and the built client, all on
-one origin. The data lives in a **free serverless Azure SQL database**. At low traffic both stay inside their free
-allowances, so the bill is $0 apart from an optional domain.
+one origin. The data lives in an **Azure SQL database on the Basic tier**. At low traffic the app stays inside its
+free allowance, so the bill is about $5 a month for each environment's database, apart from an optional domain.
 
 There are two environments, each with its own subscription, resources, database and GitHub secrets:
 
@@ -19,15 +19,14 @@ Studio subscription. Don't put the public game there.
 | Piece | Where | Cost at low traffic |
 |---|---|---|
 | App | Azure Container Apps, consumption plan, 0–1 replicas | Free grant per subscription: ~180k vCPU-seconds, 2M requests a month |
-| Database | Azure SQL Database free offer | Free: 100k vCore-seconds, 32 GB a month; pauses instead of billing |
+| Database | Azure SQL Database, Basic (5 DTU, up to 2 GB) | About $5 a month, always on |
 | Images | GitHub Container Registry (private), shared by both | Free |
 | Build and deploy | GitHub Actions ([deploy.yml](../.github/workflows/deploy.yml)) | Free minutes |
 | HTTPS | Container Apps managed certificate | Free |
 
-**Cold starts.** After a quiet spell the app scales to zero, and the database pauses after about an hour idle. The
-first visitor then waits a few seconds for the container and up to a minute for the database to resume. The
-client shows "Loading game…" and SignalR reconnects by itself. To remove the wait in production later, set
-`--min-replicas 1` (a few dollars a month) or move to App Service B1 (~$13 a month).
+**Cold starts.** After a quiet spell the app scales to zero, and the first visitor then waits a few seconds for the
+container. The client shows "Loading game…" and SignalR reconnects by itself. To remove the wait in production later,
+set `--min-replicas 1` (a few dollars a month) or move to App Service B1 (~$13 a month).
 
 **One replica at most.** SignalR keeps each game's connections in memory, so the app must not scale past one
 replica without adding a backplane (Azure SignalR Service or Redis).
@@ -62,8 +61,7 @@ If Windows refuses to run the scripts, start them with `powershell -ExecutionPol
    `$env:GHCR_TOKEN` and `$env:FEEDBACK_REVIEW_KEY` first.
 
    It prints the app URL, the SQL server name, and the SQL for step 5. The app shows a placeholder page until the
-   first deploy. If the free database is refused on the subscription, replace the `--use-free-limit` options in
-   the script with `--edition Basic` (about $5 a month).
+   first deploy.
 
 3. **Let GitHub Actions deploy** (OpenID Connect, no stored Azure password) with
    [github-login.ps1](github-login.ps1). Each environment gets its own Azure identity, allowed into its own resource
@@ -138,9 +136,10 @@ Commands use dev; swap in `prod` for production.
   Migrations don't roll back with it; a migration that drops data needs its own plan.
 - **Promote:** a production deploy rebuilds from the commit you run it on, so run it on the `main` commit that dev
   has been running.
-- **Backups:** Azure SQL keeps 7 days of point-in-time restore, included in the free offer.
-- **Database allowance:** if a month's free vCore-seconds run out, the database pauses until the 1st. The portal's
-  database overview shows how much is left.
+- **Backups:** Azure SQL keeps 7 days of point-in-time restore, included in the price.
+- **Why not the free database:** Azure's free serverless offer (100k vCore-seconds a month) ran out on dev in December
+  2026. It then pauses until the 1st, and everything that needs it answers 500. Basic is the cheapest paid tier, and
+  its price doesn't depend on use.
 
 ## Changing the core tests
 
