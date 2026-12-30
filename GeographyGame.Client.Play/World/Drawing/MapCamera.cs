@@ -10,7 +10,7 @@ public sealed class MapCamera(Atlas atlas, Ref<SvgElement> svgRef, Ref<SvgElemen
   /// <summary>How far past its top or bottom edge the map pans, as a share of the view's height.</summary>
   private const double Slack = 0.4;
 
-  private double patternScale;
+  private readonly ZoomDetail detail = new();
   private bool detailPending;
 
   public double ClampK(double k) => Math.Max(Vw / World, Math.Min(60, k));
@@ -39,13 +39,13 @@ public sealed class MapCamera(Atlas atlas, Ref<SvgElement> svgRef, Ref<SvgElemen
     detailPending = true;
     Window.RequestAnimationFrame(() => {
       detailPending = false;
-      if (svgRef.Current is { } svg) ZoomDetail.Update(svg, K, ref patternScale);
+      if (svgRef.Current is { } svg) detail.Update(svg, K);
     });
   }
 
-  /// <summary>New patterns need the current scale set on them.</summary>
+  /// <summary>New patterns need the current scale set on them, and new names their spots.</summary>
   public void RefreshPatterns() {
-    patternScale = 0;
+    detail.Reset();
     UpdateDetail();
   }
 
@@ -118,8 +118,23 @@ public sealed class MapCamera(Atlas atlas, Ref<SvgElement> svgRef, Ref<SvgElemen
   }
 }
 
-internal static class ZoomDetail {
-  public static void Update(SvgElement svg, double k, ref double patternScale) {
+/// <summary>
+/// The patterns and names for a zoom. Each call to the page is slow from C#, and there are hundreds of names, so it
+/// remembers what it wrote: panning writes nothing, and zooming only what changes.
+/// </summary>
+internal sealed class ZoomDetail {
+  private double zoom;
+  private double patternScale;
+  private List<DomElement>? names;
+  private List<MapLabel> labels = [];
+  private Pt?[]? spots;
+
+  /// <summary>The map was drawn again: everything needs writing.</summary>
+  public void Reset() => (zoom, patternScale, names, spots) = (0, 0, null, null);
+
+  public void Update(SvgElement svg, double k) {
+    if (k == zoom) return;
+    zoom = k;
     // patterns keep a constant on-screen size, in steps so they don't redraw every frame
     var step = Math.Pow(1.35, Num.Round(Math.Log(k) / Math.Log(1.35)));
     if (step != patternScale) {
@@ -131,15 +146,19 @@ internal static class ZoomDetail {
     PlaceLabels(svg, k);
   }
 
-  private static void PlaceLabels(SvgElement svg, double k) {
-    var labels = svg.QuerySelectorAll($".{MapViewStyles.Labels} text").ToList();
-    var spots = LabelPlacement.Place(labels.Select(ReadLabel).ToList(), k);
-    foreach (var (label, spot) in labels.Zip(spots)) {
-      label.ClassList.Toggle(MapViewStyles.Show, spot is not null);
-      if (spot is not var (x, y)) continue;
-      label.SetAttribute("x", $"{x}");
-      label.SetAttribute("y", $"{y}");
+  private void PlaceLabels(SvgElement svg, double k) {
+    if (names is null) {
+      names = svg.QuerySelectorAll($".{MapViewStyles.Labels} text").ToList();
+      labels = names.Select(ReadLabel).ToList();
     }
+    var next = LabelPlacement.Place(labels, k);
+    for (var i = 0; i < next.Length; i++) {
+      if (spots is null || spots[i] is null != next[i] is null) names[i].ClassList.Toggle(MapViewStyles.Show, next[i] is not null);
+      if (next[i] is not var (x, y) || spots?[i] == next[i]) continue;
+      names[i].SetAttribute("x", $"{x}");
+      names[i].SetAttribute("y", $"{y}");
+    }
+    spots = next;
   }
 
   private static MapLabel ReadLabel(DomElement label) {

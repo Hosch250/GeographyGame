@@ -479,6 +479,37 @@ test("a game that doesn't exist says so", async ({ page }) => {
   await expect(page.getByText("Check the link, or start a new game from the lobby.")).toBeVisible();
 });
 
+test("dragging the map leaves its place names as they are, and zooming places them again", async ({ page, fake, playAs }) => {
+  const rowan = fake.guest("Rowan");
+  const game = europeGame(fake, rowan, { nextActionTypes: [4] });
+  await playAs(rowan);
+  await page.goto(`/${game.id}`);
+  const shown = page.locator(css(".labels text.show"));
+  await expect(shown.filter({ hasText: "France" }).first()).toBeAttached();
+  const layer = page.locator('svg[aria-label="World map"] > g');
+  const before = await layer.getAttribute("transform");
+
+  // placing hundreds of names is slow, so a drag that writes to them makes the map stutter
+  await page.evaluate(() => {
+    const seen = { writes: 0 };
+    Object.assign(window, { nameWrites: seen });
+    const watch = new MutationObserver((changes) => (seen.writes += changes.length));
+    for (const name of document.querySelectorAll("svg text[data-w]")) watch.observe(name, { attributes: true });
+  });
+  const writes = () => page.evaluate(() => (window as unknown as { nameWrites: { writes: number } }).nameWrites.writes);
+  await page.mouse.move(700, 400);
+  await page.mouse.down();
+  await page.mouse.move(600, 380, { steps: 5 });
+  await page.mouse.up();
+  await expect(layer).not.toHaveAttribute("transform", before!);
+  // the names would be written in the next frame
+  await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+  expect(await writes()).toBe(0);
+
+  await page.mouse.wheel(0, 600);
+  await expect.poll(writes).toBeGreaterThan(0);
+});
+
 test("a phone shows the short turn status @phone", async ({ page, fake, playAs }) => {
   const rowan = fake.guest("Rowan");
   const game = europeGame(fake, rowan, { nextActionTypes: [4] });
