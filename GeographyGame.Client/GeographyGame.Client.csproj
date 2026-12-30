@@ -1,4 +1,4 @@
-<Project Sdk="Fibra.Sdk/0.2.0">
+<Project Sdk="Fibra.Sdk/0.3.0">
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <!-- the drawings set as HTML are the project's own, never a player's text -->
@@ -6,7 +6,7 @@
     <RootNamespace>GeographyGame.Client</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Fibra.Router" Version="0.2.0" />
+    <PackageReference Include="Fibra.Router" Version="0.3.0" />
     <ProjectReference Include="../GeographyGame.Client.Play/GeographyGame.Client.Play.csproj" />
     <ProjectReference Include="../GeographyGame.Client.Shared/GeographyGame.Client.Shared.csproj" />
   </ItemGroup>

@@ -10,7 +10,6 @@ The geography game with its client in [Fibra](https://github.com/Hosch250/Fibra)
 | `GeographyGame.Client.Shared` | what both of them use: components such as `Dialog` and `Toast`, the calls to the API, the player and the tour |
 | `GeographyGame.Games`, `GeographyGame.Database` | the rules and the data |
 | `e2e` | browser tests of the client, with a stand-in for the API |
-| `packages` | Fibra's packages, which aren't on nuget.org. After replacing them, delete `.nuget` and the `bin` and `obj` folders of the three client projects, which keep the old ones |
 
 ## Run it
 
@@ -41,7 +40,7 @@ Each feature has its styles in a CSS module beside its components, such as `Play
 - **An element that two modules style** gets a class from each, such as `$"{GameStyles.Btn} {GoalsStyles.Btn}"`.
 - **Order:** files are bundled in the order of their paths, `Shared` first, then `Client`, and `Play` last. Where two modules set the same thing on one element, make the rule that should win more specific.
 - **`.gg`** stays a plain class (`:global(.gg)`), as most of the game's modules use it to scope their rules. So do `.panning` and `.dragging`, which `PanZoom` sets on a map.
-- **`00-base.css`** in `Shared` has the palette and the rules for the whole page. Animations that several modules use are in `00-animations.css` in `Play`.
+- **`00-base.css`** in `Shared` has the palette and the rules for the whole page. An animation's name is unique to its module too, so those that several modules use are in `00-animations.css` in `Play`.
 - **Browser tests** find elements by these names with `css(".tile .gdot")` from `e2e/fixtures.ts`.
 
 ## Tools that still write TypeScript
