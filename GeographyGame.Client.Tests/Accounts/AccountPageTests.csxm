@@ -37,4 +37,38 @@ public class AccountPageTests {
     Assert.NotNull(screen.QueryByRole("tab", "Friends"));
     Assert.Null(screen.QueryByRole("alert"));
   }
+
+  [Fact]
+  public async Task AddressOpensTheTab() {
+    var screen = TestPlayers.Screen()
+      .Stub(AccountData.Current, TestPlayers.AccountOf(TestPlayers.Guest));
+    Window.Location.Href = "/account#achievements";
+    screen.Render(Page(TestPlayers.Guest));
+
+    await screen.FindByRole("heading", text => text.StartsWith("Achievements"));
+    Assert.Equal("true", screen.GetByRole("tab", "Achievements").Attribute("aria-selected"));
+  }
+
+  [Fact]
+  public void ShowsTheStampsOfTheLatestGamesFirst() {
+    AccountGame Game(int tileSet) => new($"game-{tileSet}", tileSet, GameResult.Won, 2, 9, DateTimeOffset.Now, 0);
+    var account = TestPlayers.AccountOf(TestPlayers.Rowan) with {
+      Stamps = [new(2, 1, 0), new(4, 1, 1), new(6, 1, 0), new(21, 1, 0)],
+      Games = [Game(21), Game(4), Game(21)],
+    };
+
+    var shown = SomeStampsParts.Pick(account, 3).Select(LobbyDecks.DeckTileSet);
+
+    Assert.Equal([21, 4, 2], shown);
+  }
+
+  [Fact]
+  public void NextAchievementsAreTheClosestAndNeverASecret() {
+    var items = AchievementModel.AchievementItems(new([], [new("globe", 1, 6, null, null), new("native", 7, 10, 21, null)], new([], [], [])));
+
+    var next = AchievementModel.Closest(items, items.Count);
+
+    Assert.Equal(["native", "globe", "first"], next.Take(3).Select(i => i.Def.Id));
+    Assert.DoesNotContain(next, i => i.Def.Secret == true);
+  }
 }

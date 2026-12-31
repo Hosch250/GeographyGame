@@ -1,0 +1,10 @@
+/// <summary>The achievements the player is closest to.</summary>
+Node NextAchievements(PlayerAchievements achievements) {
+  var items = UseMemo(() => AchievementModel.AchievementItems(achievements), [achievements]);
+  var next = AchievementModel.Closest(items, 5);
+  return next.Count == 0 ? (
+    <p className={AccountStyles.AcctEmpty}>Every achievement is earned.</p>
+  ) : (
+    <AchievementList shown={next} items={items} hints={achievements.Hints} className={OverviewStyles.Next} />
+  );
+}

@@ -1,18 +1,18 @@
 /// <summary>What the stamp shapes and marks mean.</summary>
 Node StampKey() {
   return (
-    <div className={AccountStyles.StampKey}>
+    <div className={StampsStyles.StampKey}>
       <span>
-        <i className={AccountStyles.KeyShape} aria-hidden="true" /> Border chain
+        <i className={StampsStyles.KeyShape} aria-hidden="true" /> Border chain
       </span>
       <span>
-        <i className={$"{AccountStyles.KeyShape} {AccountStyles.Sq}"} aria-hidden="true" /> Trip
+        <i className={$"{StampsStyles.KeyShape} {StampsStyles.Sq}"} aria-hidden="true" /> Trip
       </span>
       <span>
-        <i className={$"{AccountStyles.KeyShape} {AccountStyles.Trail}"} aria-hidden="true" /> Trail
+        <i className={$"{StampsStyles.KeyShape} {StampsStyles.Trail}"} aria-hidden="true" /> Trail
       </span>
       <span>
-        <i className={$"{AccountStyles.KeyShape} {AccountStyles.Journey}"} aria-hidden="true" /> Journey
+        <i className={$"{StampsStyles.KeyShape} {StampsStyles.Journey}"} aria-hidden="true" /> Journey
       </span>
       <span>★ Won there</span>
       <span>Dashed: not finished yet</span>

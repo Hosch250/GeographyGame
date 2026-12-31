@@ -23,6 +23,7 @@ Node FriendProfileMessage(string? error = null) {
 
 Node FriendProfile(Guid friendId) {
   var friend = UseTask(FriendData.Profile, friendId);
+  var address = Routing.UseAddress().Path;
   UseEffect(() => { Document.Title = $"{friend.Name}'s passport · Geo.Games"; }, [friend.Name]);
 
   return (
@@ -42,12 +43,12 @@ Node FriendProfile(Guid friendId) {
 
       <div className={AccountStyles.AcctMain}>
         <h1>{friend.Name}'s passport</h1>
-        <AccountStats account={friend} />
-        <div className={AccountStyles.AcctCols}>
-          <StampBook stamps={friend.Stamps} achievements={friend.Achievements} />
-          <RecentGames games={friend.Games} empty={$"{friend.Name} hasn't finished a game yet."} />
-        </div>
-        <AchievementsSection achievements={friend.Achievements} />
+        <AccountRecord
+          account={friend}
+          address={address}
+          label={$"{friend.Name}'s passport"}
+          noGames={$"{friend.Name} hasn't finished a game yet."}
+        />
       </div>
     </main>
   );

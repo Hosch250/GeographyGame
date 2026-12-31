@@ -1,0 +1,11 @@
+/// <summary>The last few games; `empty` says why there are none.</summary>
+Node LatestGames(IReadOnlyList<AccountGame> games, string empty) =>
+  games.Count == 0 ? (
+    <p className={AccountStyles.AcctEmpty}>{empty}</p>
+  ) : (
+    <ul className={AccountStyles.Grows}>
+      {games.Take(5).Select(g => (
+        <GameRow key={g.Id} game={g} brief />
+      ))}
+    </ul>
+  );

@@ -1,7 +1,7 @@
 using static GeographyGame.Client.Accounts.Recent.GameRowParts;
 
-/// <summary>One past or running game, with a link to resume or view it.</summary>
-Node GameRow(AccountGame game) {
+/// <summary>One past or running game, with links to resume, view or replay it. A `brief` one has less to say, and no replay.</summary>
+Node GameRow(AccountGame game, bool brief = false) {
   var deck = Destinations.GameRegionFor(game.TileSet);
   var live = game.Result is GameResult.Playing or GameResult.Waiting;
   return (
@@ -11,14 +11,14 @@ Node GameRow(AccountGame game) {
           {deck.Name} <span className={$"{AccountStyles.Rpill} {ResultClass(game.Result)}"}>{ResultLabels[game.Result]}</span>
         </b>
         <small>
-          {Destinations.DestinationFor(game.TileSet) is not null ? "Trip" : "Border chain"} · {game.Players} player
-          {game.Players == 1 ? "" : "s"} · {LobbyFormat.ActiveAgo(game.LastActiveOn)} · {GameNote(game)}
+          {brief ? "" : KindAndPlayers(game)}
+          {LobbyFormat.ActiveAgo(game.LastActiveOn)} · {GameNote(game)}
         </small>
       </div>
       <Link to={$"/{game.Id}"} className={live ? $"{AccountDialogStyles.Abtn} {AccountDialogStyles.Gold}" : AccountDialogStyles.Abtn}>
         {live ? "Resume" : "View"}
       </Link>
-      {game.Result is GameResult.Won or GameResult.Lost ? (
+      {!brief && game.Result is (GameResult.Won or GameResult.Lost) ? (
         <Link to={$"/{game.Id}/replay"} className={AccountDialogStyles.Abtn}>
           ▶ Replay
         </Link>
@@ -43,6 +43,9 @@ public static class GameRowParts {
     GameResult.Lost => AccountStyles.Lost,
     _ => AccountStyles.Left,
   };
+
+  public static string KindAndPlayers(AccountGame game) =>
+    $"{(Destinations.DestinationFor(game.TileSet) is not null ? "Trip" : "Border chain")} · {game.Players} player{(game.Players == 1 ? "" : "s")} · ";
 
   public static string GameNote(AccountGame game) {
     var turns = $"{game.Turns} turn{(game.Turns == 1 ? "" : "s")}";

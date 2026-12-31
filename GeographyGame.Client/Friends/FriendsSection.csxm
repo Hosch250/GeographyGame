@@ -20,7 +20,7 @@ Node FriendsSignUp(Action onSignUp) => (
 
 /// <summary>The card, with the number of friends in its title once it's known.</summary>
 Node FriendsCard(int? count = null, Children children) => (
-  <section id="friends" className={$"{AccountStyles.AcctCard} {FriendsStyles.FrSection}"} aria-labelledby="friends-title">
+  <section className={$"{AccountStyles.AcctCard} {FriendsStyles.FrSection}"} aria-labelledby="friends-title">
     <div className={AccountStyles.HistHead}>
       <h2 id="friends-title">Friends{count is null ? "" : $" · {count}"}</h2>
     </div>

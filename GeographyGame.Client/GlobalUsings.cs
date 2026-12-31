@@ -3,6 +3,7 @@ global using System.Text;
 global using System.Text.RegularExpressions;
 global using GeographyGame.Client;
 global using GeographyGame.Client.Accounts;
+global using GeographyGame.Client.Accounts.Overview;
 global using GeographyGame.Client.Accounts.Passports;
 global using GeographyGame.Client.Accounts.Recent;
 global using GeographyGame.Client.Accounts.Stamps;

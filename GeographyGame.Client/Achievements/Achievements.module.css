@@ -1,123 +1,102 @@
 /* ---------- account page ---------- */
-.ach-section .ach-head {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  align-items: flex-start;
-  justify-content: space-between;
-  margin-bottom: 14px;
-}
-.ach-section .ach-head h2 {
-  margin-bottom: 4px;
-}
-.ach-section .count {
+.intro {
+  margin: -4px 0 12px;
   font-size: 13px;
-  color: var(--pp-muted, #6e6550);
-}
-.ach-section .count b {
-  color: #b8860b;
-  font-size: 18px;
-}
-.ach-group {
-  margin-bottom: 20px;
-}
-.ach-group:last-of-type {
-  margin-bottom: 4px;
-}
-.ach-group h3 {
-  margin: 0 0 10px;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--pp-muted, #6e6550);
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-.ach-group h3 i {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--c);
-  display: inline-block;
+  color: var(--pp-muted);
 }
 .ach-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 14px 10px;
+  grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+  gap: 4px 8px;
 }
 .ach {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 54px;
+  padding: 5px 7px;
   border: 0;
+  border-radius: 10px;
   background: none;
   color: inherit;
-  display: grid;
-  justify-items: center;
-  align-content: start;
-  gap: 6px;
-  padding: 8px 4px;
-  border-radius: 12px;
-  text-align: center;
+  text-align: left;
   font: inherit;
   cursor: pointer;
 }
 .ach:hover {
-  background: rgb(var(--pp-line, 29 36 51) / 0.06);
+  background: rgb(var(--pp-line) / 0.07);
+}
+.ach .text {
+  flex: 1;
+  min-width: 0;
 }
 .ach b {
+  display: block;
   font-size: 13.5px;
   line-height: 1.2;
 }
 .ach small {
-  font-size: 11.5px;
-  color: var(--pp-muted, #6e6550);
-  line-height: 1.25;
-}
-.ach .tier {
   display: block;
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--pp-muted, #6e6550);
+  font-size: 12px;
+  color: var(--pp-muted);
+  line-height: 1.25;
 }
 .medal-wrap {
   position: relative;
+  flex: none;
+}
+.ach .medal {
+  width: 42px;
+  height: 42px;
+  font-size: 18px;
+}
+/* the dashed ring inside needs a bigger medal */
+.ach .medal::after {
+  display: none;
 }
 .medal-wrap .times {
   position: absolute;
   right: -6px;
-  bottom: -2px;
-  background: var(--pp-ink, var(--ink));
-  color: var(--pp, var(--paper));
-  font-size: 11px;
+  bottom: -3px;
+  background: var(--pp-ink);
+  color: var(--pp);
+  font-size: 10.5px;
   font-weight: 800;
   border-radius: 999px;
-  padding: 2px 6px;
+  padding: 1px 5px;
 }
 .ach .prog {
-  width: 70%;
+  display: block;
   height: 5px;
+  margin: 4px 0 3px;
   border-radius: 3px;
-  background: rgb(var(--pp-line, 29 36 51) / 0.12);
+  background: rgb(var(--pp-line) / 0.14);
   overflow: hidden;
 }
 .ach .prog i {
   display: block;
   height: 100%;
+  border-radius: 3px;
   background: var(--c);
 }
 @media (max-width: 759.98px) {
   .ach-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px 6px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 6px;
   }
-  .ach .medal {
-    width: 60px;
-    height: 60px;
-    font-size: 24px;
+  .ach-grid .ach {
+    gap: 8px;
+    min-height: 46px;
+    padding: 4px;
   }
-  .ach small {
+  .ach-grid small {
     display: none;
+  }
+  .ach-grid .medal {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
   }
 }
 

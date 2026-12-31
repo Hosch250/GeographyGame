@@ -1,0 +1,42 @@
+/* the Overview tab: three boxes beside each other, of one height */
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.more {
+  border: 0;
+  background: none;
+  color: var(--pp-link);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  min-height: 24px;
+  /* keeps the heading as high as one without a button */
+  margin: -6px -6px -6px 0;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+.more:hover {
+  text-decoration: underline;
+}
+.next {
+  display: grid;
+  gap: 4px;
+}
+
+@media (max-width: 1199.98px) {
+  .boxes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .boxes > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 959.98px) {
+  .boxes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

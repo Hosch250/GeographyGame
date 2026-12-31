@@ -1,0 +1,47 @@
+/// <summary>An achievement in a list: its medal, its name and how far along it is.</summary>
+Node AchievementButton(AchievementItem item, Action onOpen) {
+  var def = item.Def;
+  var locked = item.Earned is null;
+  return (
+    <button type="button" className={AchievementsStyles.Ach} style={new() { ["--c"] = AchievementCatalog.CategoryOf(def).Color }} onClick={onOpen}>
+      <span className={AchievementsStyles.MedalWrap}>
+        <Medal def={def} locked={locked} className={AchievementsStyles.Medal} />
+        {item.Decks.Count > 1 ? <span className={AchievementsStyles.Times} aria-hidden="true">×{item.Decks.Count}</span> : null}
+      </span>
+      <span className={AchievementsStyles.Text}>
+        <b>{def.Secret == true && locked ? "Secret" : def.Name}</b>
+        <AchievementLine item={item} />
+      </span>
+    </button>
+  );
+}
+
+/// <summary>Under an achievement's name: the decks it was earned for, how far along it is, when it was earned, or how to get it.</summary>
+Node AchievementLine(AchievementItem item) {
+  var def = item.Def;
+  if (item.Decks.Count != 0) {
+    // newest first; a long list shortens to the latest two (the details have them all)
+    var names = item.Decks.Select(e => AchievementModel.DeckLabel(e.Deck!.Value)).ToList();
+    return (
+      <small>
+        {string.Join(", ", names.Take(2))}
+        {names.Count > 2 ? $" +{names.Count - 2}" : ""}
+      </small>
+    );
+  }
+  if (item.Earned is { } earned) return <small>Earned {AchievementModel.FormatDay(earned.On)}</small>;
+  if (item.Progress is { Have: > 0 } progress) {
+    return (
+      <>
+        <span className={AchievementsStyles.Prog} aria-hidden="true">
+          <i style={new() { width = $"{100.0 * progress.Have / progress.Need}%" }} />
+        </span>
+        <small>
+          {progress.Deck is not null ? $"{AchievementModel.DeckLabel(progress.Deck.Value)}: " : ""}
+          {progress.Have} of {progress.Need}
+        </small>
+      </>
+    );
+  }
+  return <small>{def.Secret == true ? "Keep playing to find it" : def.Short}</small>;
+}

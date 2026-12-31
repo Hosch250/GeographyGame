@@ -1,0 +1,12 @@
+/// <summary>The stamps of some decks, side by side.</summary>
+Node StampGrid(IReadOnlyList<Deck> decks, IReadOnlyList<AccountStamp> stamps, PlayerAchievements achievements) => (
+  <ul className={StampsStyles.Stamps}>
+    {decks.Select(deck => {
+      var tileSet = LobbyDecks.DeckTileSet(deck);
+      var stamp = stamps.FirstOrDefault(s => s.TileSet == tileSet);
+      return (
+        <Stamp key={tileSet} deck={deck} stamp={stamp} tier={stamp is not null ? AchievementModel.TierOn(achievements, tileSet) : null} />
+      );
+    })}
+  </ul>
+);

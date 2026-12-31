@@ -26,11 +26,14 @@ test.describe("friends on the account page", () => {
     await playAs(rowan);
     await page.goto("/account");
 
-    const passport = page.getByRole("tab", { name: "Passport" });
-    await expect(passport).toHaveAttribute("aria-selected", "true");
+    const overview = page.getByRole("tab", { name: "Overview" });
+    await expect(overview).toHaveAttribute("aria-selected", "true");
     await expect(page.getByRole("tab", { name: "Friends 1 request" })).toBeVisible();
-    await passport.focus();
+    await overview.focus();
     await page.keyboard.press("ArrowRight");
+    await expect(page.getByRole("tab", { name: "Stamps" })).toBeFocused();
+    await expect(page).toHaveURL(/\/account#stamps$/);
+    await page.keyboard.press("End");
 
     await expect(page.getByRole("tab", { name: /^Friends/ })).toBeFocused();
     await expect(page.getByRole("tabpanel", { name: /^Friends/ })).toContainText("Asked to be your friend");
@@ -99,6 +102,11 @@ test.describe("a friend's passport", () => {
     await expect(page.getByRole("heading", { level: 1, name: "Ash's passport" })).toBeVisible();
     await expect(page.locator(css(".acct-stats .stat"), { hasText: "Wins" }).locator("b").first()).toHaveText("2");
     await expect(page.getByText("Ash hasn't finished a game yet.")).toBeVisible();
+    // their friends are their own
+    await expect(page.getByRole("tab")).toHaveText(["Overview", "Stamps", "Achievements", "Games"]);
+    await page.getByRole("button", { name: "See all games" }).click();
+    await expect(page).toHaveURL(new RegExp(`/friends/${ash.userId}#games$`));
+    await expect(page.getByRole("tabpanel", { name: "Games" })).toContainText("Ash hasn't finished a game yet.");
     await expect(page.getByRole("link", { name: "← Your friends" })).toHaveAttribute("href", "/account#friends");
   });
 

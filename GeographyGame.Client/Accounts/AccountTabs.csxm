@@ -1,51 +1,45 @@
 /// <summary>
-/// The account page's tabs, as the ARIA tabs pattern has them: arrow keys, Home and End move between the tabs and
-/// open the one they land on; Tab moves on into the open panel. `friendsBadge` goes on the Friends tab.
+/// The tabs of an account, as the ARIA tabs pattern has them: arrow keys, Home and End move between the tabs and open
+/// the one they land on; Tab moves on into the open panel. `countOf` is what stands behind a tab's name.
 /// </summary>
-Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, Node? friendsBadge, Children children) {
-  var buttons = UseRef(new Dictionary<AccountTab, HtmlButtonElement>());
-
-  var shown = AccountTabsParts.Tabs.First(t => t.tab == tab);
+Node AccountTabs(IReadOnlyList<AccountTabInfo> tabs, AccountTab tab, Action<AccountTab> onTab, Func<AccountTab, Node?> countOf, string label, Children children) {
+  var shown = AccountTabList.Info(tab);
 
   void OnKeyDown(KeyboardEvent e) {
-    var tabs = AccountTabsParts.Tabs;
-    var at = tabs.FindIndex(t => t.tab == tab);
+    var at = tabs.FindIndex(t => t.Tab == tab);
     int? to = e.Key switch { "ArrowRight" => at + 1, "ArrowLeft" => at - 1, "Home" => 0, "End" => tabs.Count - 1, _ => null };
     if (to is null) return;
     e.PreventDefault();
-    var next = tabs[(to.Value + tabs.Count) % tabs.Count].tab;
+    var next = tabs[(to.Value + tabs.Count) % tabs.Count].Tab;
     onTab(next);
-    buttons.Current!.GetValueOrDefault(next)?.Focus();
+    AccountTabList.Focus(next);
   }
 
   return (
     <>
-      <div className={AccountTabsStyles.AcctTabs} role="tablist" aria-label="Your account" onKeyDown={OnKeyDown}>
-        {AccountTabsParts.Tabs.Select(t => (
+      <div className={AccountTabsStyles.AcctTabs} role="tablist" aria-label={label} onKeyDown={OnKeyDown}>
+        {tabs.Select(t => (
           <button
-            key={t.tab}
-            ref={button => { buttons.Current![t.tab] = button; return () => buttons.Current!.Remove(t.tab); }}
-            id={$"acct-tab-{t.id}"}
+            key={t.Id}
+            id={t.TabId}
             type="button"
             role="tab"
-            aria-selected={tab == t.tab}
-            aria-controls={$"acct-panel-{t.id}"}
-            tabIndex={tab == t.tab ? 0 : -1}
-            onClick={() => onTab(t.tab)}
+            aria-selected={tab == t.Tab}
+            aria-controls={t.PanelId}
+            tabIndex={tab == t.Tab ? 0 : -1}
+            onClick={() => onTab(t.Tab)}
           >
-            {t.label}
-            {t.tab == AccountTab.Friends ? friendsBadge : null}
+            {t.Label}
+            {countOf(t.Tab)}
           </button>
         ))}
       </div>
-      <div className={AccountTabsStyles.AcctPanel} id={$"acct-panel-{shown.id}"} role="tabpanel" aria-labelledby={$"acct-tab-{shown.id}"}>
+      <div className={AccountTabsStyles.AcctPanel} id={shown.PanelId} role="tabpanel" aria-labelledby={shown.TabId}>
         {children}
       </div>
     </>
   );
 }
 
-internal static class AccountTabsParts {
-  public static readonly IReadOnlyList<(AccountTab tab, string id, string label)> Tabs =
-    [(AccountTab.Passport, "passport", "Passport"), (AccountTab.Friends, "friends", "Friends")];
-}
+/// <summary>A number behind a tab's name. Nothing for none.</summary>
+Node TabCount(int count) => count == 0 ? null : <small className={AccountTabsStyles.AcctTabCount}>{count}</small>;

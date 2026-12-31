@@ -1,22 +1,23 @@
-/// <summary>The passport's stamp book: a stamp for every deck, a page at a time, with a tab for each continent.</summary>
+/// <summary>The passport's stamp book: a stamp for every deck, a continent at a time.</summary>
 Node StampBook(IReadOnlyList<AccountStamp> stamps, PlayerAchievements achievements) {
-  var pages = UseMemo(() => StampPages.PagesOf(stamps), [stamps]);
-  // The page picked; until one is, the first page with a stamp.
+  var pages = UseMemo(() => StampBookPages.Of(stamps), [stamps]);
+  // The page picked; until one is, the first with a stamp.
   var (page, setPage) = UseState<int?>(null);
-  var at = Math.Min(page ?? Math.Max(0, pages.FindIndex(p => p.Got > 0)), pages.Count - 1);
-  var collected = stamps.Count;
+  var at = page ?? Math.Max(0, pages.FindIndex(p => p.Got > 0));
 
   return (
-    <section className={$"{AccountStyles.Paper} acct-stamps"} aria-labelledby="stamps-title">
+    <section className={AccountStyles.Paper} aria-labelledby="stamps-title">
       <h2 id="stamps-title">
         <span>Stamps</span>
-        <span>{collected != 0 ? $"{collected} of {StampPages.StampDecks.Count}" : "Finish any game to earn one"}</span>
+        <span>{stamps.Count != 0 ? $"{stamps.Count} of {StampBookPages.Decks.Count}" : "Finish any game to earn one"}</span>
       </h2>
-      <StampTabs pages={pages} at={at} onPage={p => setPage(p)} />
-      <div className={AccountStyles.StampPage}>
-        <StampPage page={pages[at]} stamps={stamps} achievements={achievements} />
-        <StampPager at={at} count={pages.Count} onPage={p => setPage(p)} />
-      </div>
+      <FilterChips
+        label="Continents"
+        chips={pages.Select(p => new FilterChip(p.Region.Name, p.Region.Color, $"{p.Got}/{p.Decks.Count}")).ToList()}
+        picked={at}
+        onPick={i => setPage(i)}
+      />
+      <StampGrid decks={pages[at].Decks} stamps={stamps} achievements={achievements} />
       <StampKey />
     </section>
   );

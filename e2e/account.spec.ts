@@ -4,6 +4,7 @@ import { css, expect, test } from "./fixtures";
 
 const passport = (page: Page) => page.getByRole("region", { name: "Your passport" });
 const stat = (page: Page, label: string) => page.locator(css(".acct-stats .stat"), { hasText: label }).locator("b").first();
+const openTab = (page: Page, name: string) => page.getByRole("tab", { name: new RegExp(`^${name}`) }).click();
 const hoursAgo = (h: number) => utc(new Date(Date.now() - h * 3_600_000));
 
 test.describe("a guest's account page", () => {
@@ -111,15 +112,24 @@ test.describe("a member's account page", () => {
     await expect(stat(page, "Win rate")).toHaveText("50%");
     await expect(stat(page, "Stamps collected")).toContainText("2");
 
-    // the stamp book opens at the first continent with a stamp; its tabs turn to the others
+    // the overview has the collected stamps and the latest games, without replays
+    await expect(page.getByRole("region", { name: "Stamps" }).getByRole("listitem")).toHaveCount(2);
+    await expect(page.getByRole("region", { name: "Recent games" }).getByRole("listitem")).toHaveCount(3);
+    await expect(page.getByRole("link", { name: "▶ Replay" })).toHaveCount(0);
+
+    // the stamp book opens at the first continent with a stamp; its chips turn to the others
+    await page.getByRole("button", { name: "See all stamps" }).click();
+    await expect(page).toHaveURL(/\/account#stamps$/);
+    await expect(page.getByRole("tab", { name: "Stamps 2" })).toBeFocused();
     const stamps = page.locator(css(".stamps .stamp:not(.off)"));
     await expect(stamps).toHaveCount(1);
     await expect(page.locator(css('.stamp[title="Europe: 1 played, 1 won"]')).getByLabel("won")).toBeVisible();
-    await page.getByRole("navigation", { name: "Continents" }).getByRole("button", { name: /^Asia/ }).click();
+    await page.getByRole("group", { name: "Continents" }).getByRole("button", { name: /^Asia/ }).click();
     await expect(stamps).toHaveCount(1);
     await expect(page.locator(css('.stamp[title="Asia: 1 played, 0 won"]'))).toBeVisible();
     await expect(page.locator(css('.stamp[title="Asia: 1 played, 0 won"]')).getByLabel("won")).toHaveCount(0);
 
+    await openTab(page, "Games");
     const rows = page.locator(css(".grows .grow"));
     await expect(rows).toHaveCount(3);
     await expect(rows.nth(0)).toContainText("Waiting");
@@ -220,13 +230,22 @@ test("the account page fits a phone @phone", async ({ page, fake, playAs }) => {
   // the sign-up box moves below the games on a phone
   await expect(page.getByRole("region", { name: "Sign up" }).getByRole("button", { name: "Create account" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+
+  // every tab fits too, and is on the screen without swiping
+  for (const name of ["Stamps", "Achievements", "Games", "Friends"]) {
+    await openTab(page, name);
+    await expect(page.getByRole("tabpanel", { name: new RegExp(`^${name}`) })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), name).toBeLessThanOrEqual(390);
+  }
+  expect(await page.getByRole("tablist").evaluate((tabs) => tabs.scrollWidth <= tabs.clientWidth)).toBe(true);
 });
 
 test.describe("achievements", () => {
   const section = (page: Page) => page.getByRole("region", { name: "Achievements" });
-  const group = (page: Page, name: string) => section(page).getByRole("region", { name });
+  const button = (page: Page, name: RegExp) => section(page).getByRole("button", { name });
+  const show = (page: Page, name: string) => section(page).getByRole("group", { name: "Show" }).getByRole("button", { name, exact: true }).click();
 
-  test("lists every achievement by category, earned or not, with how to get each", async ({ page, fake, playAs }) => {
+  test("lists every achievement, earned or not, with how to get each", async ({ page, fake, playAs }) => {
     await playAs(
       fake.guest("Rowan", {
         stamps: [{ tileSet: 21, played: 5, won: 2 }],
@@ -250,19 +269,30 @@ test.describe("achievements", () => {
     await page.goto("/account");
 
     await expect(stat(page, "Achievements")).toHaveText("4 / 36");
-    await expect(section(page)).toContainText("4 of 36 earned");
+    // the overview leads with what's closest to done
+    const next = page.getByRole("region", { name: "Next achievements" }).locator(css(".ach"));
+    await expect(next).toHaveCount(5);
+    await expect(next.nth(0)).toContainText("Rome: 7 of 10");
+    await expect(next.nth(1)).toContainText("4 of 6");
     await expect(page.locator(css(".stamp"), { hasText: "Rome" }).locator(css(".tier-mark"))).toHaveAttribute("aria-label", "Resident");
 
+    await openTab(page, "Achievements");
+    await expect(page).toHaveURL(/\/account#achievements$/);
+    await expect(section(page)).toContainText("4 of 36");
+    await expect(section(page).locator(css(".ach"))).toHaveCount(36);
+
     // a tier earned on two decks, newest first; one under way shows the run
-    const local = group(page, "Home turf").getByRole("button", { name: /^Local/ });
+    const local = button(page, /^Local/);
     await expect(local).toContainText("×2");
     await expect(local).toContainText("Europe, Rome");
-    await expect(group(page, "Home turf").getByRole("button", { name: /^Native/ })).toContainText("Rome: 7 / 10");
-    await expect(group(page, "Passport").getByRole("button", { name: /^Globetrotter/ })).toContainText("4 / 6");
+    await expect(button(page, /^Native/)).toContainText("Rome: 7 of 10");
+    await expect(button(page, /^Globetrotter/)).toContainText("4 of 6");
 
     // secrets stay hidden until earned
-    await expect(group(page, "Secret").getByRole("button")).toHaveText(["?SecretKeep playing to find it", "?SecretKeep playing to find it", "?SecretKeep playing to find it"]);
+    await show(page, "Secret");
+    await expect(section(page).locator(css(".ach"))).toHaveText(["?SecretKeep playing to find it", "?SecretKeep playing to find it", "?SecretKeep playing to find it"]);
 
+    await show(page, "All");
     await local.click();
     const detail = page.getByRole("dialog", { name: "Local" });
     // dates follow the browser's locale
@@ -273,7 +303,7 @@ test.describe("achievements", () => {
     await expect(detail).toHaveCount(0);
 
     // earned once for each deck, in one game: the details say what earned it on each
-    const offbeat = group(page, "Geography").getByRole("button", { name: /^Off the beaten track/ });
+    const offbeat = button(page, /^Off the beaten track/);
     await expect(offbeat).toContainText("×2");
     await expect(offbeat).toContainText("Rome, Europe");
     await offbeat.click();
@@ -283,13 +313,13 @@ test.describe("achievements", () => {
     ]);
     await page.keyboard.press("Escape");
 
-    await group(page, "Trips").getByRole("button", { name: /^Dawn to dusk/ }).click();
+    await button(page, /^Dawn to dusk/).click();
     await expect(page.getByRole("dialog", { name: "Dawn to dusk" }).locator(css(".chips"))).toHaveText("Cape Town · Sunrise hike → Sunset");
     await page.keyboard.press("Escape");
 
-    await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Earned" }).click();
+    await show(page, "Earned");
     await expect(section(page).locator(css(".ach"))).toHaveCount(4);
-    await section(page).getByRole("group", { name: "Show" }).getByRole("button", { name: "Not yet" }).click();
+    await show(page, "Not yet");
     await expect(section(page).locator(css(".ach"))).toHaveCount(32);
   });
 
@@ -298,6 +328,9 @@ test.describe("achievements", () => {
     await page.goto("/account");
 
     await expect(stat(page, "Achievements")).toHaveText("0 / 36");
-    await expect(section(page).getByRole("button", { name: /^First stamp/ })).toContainText("Finish a game");
+    await expect(page.getByRole("button", { name: /First stamp/ })).toContainText("Finish a game");
+    await openTab(page, "Achievements");
+    await show(page, "Earned");
+    await expect(section(page)).toContainText("None yet.");
   });
 });

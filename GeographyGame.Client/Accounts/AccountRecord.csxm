@@ -1,0 +1,38 @@
+/// <summary>
+/// What an account has collected and played, the player's own or a friend's, in tabs. The open tab is in the address, so
+/// that other pages can link to it. `friends` is the content of the Friends tab, which is left out without it.
+/// </summary>
+Node AccountRecord(Account account, string address, string label, string noGames = "No games yet. Your games show up here.", Node? friendsCount = null, Node? friends = null) {
+  var hash = Routing.UseAddress().Hash;
+  var navigation = Routing.UseNavigation();
+  var tabs = friends is null ? AccountTabList.FriendPage : AccountTabList.OwnPage;
+  var tab = tabs.FirstOrDefault(t => t.Id == hash)?.Tab ?? AccountTab.Overview;
+
+  void Open(AccountTab next) =>
+    navigation.To(next == AccountTab.Overview ? address : $"{address}#{AccountTabList.Info(next).Id}", replace: true, keepScroll: true);
+
+  // the link that opened the tab goes away with the overview, so the focus moves to the tab
+  void OpenFromOverview(AccountTab next) {
+    Open(next);
+    AccountTabList.Focus(next);
+  }
+
+  Node? CountOf(AccountTab of) => of switch {
+    AccountTab.Stamps => <TabCount count={account.Stamps.Count} />,
+    AccountTab.Achievements => <TabCount count={AchievementModel.EarnedCount(account.Achievements)} />,
+    AccountTab.Friends => friendsCount,
+    _ => null,
+  };
+
+  return (
+    <AccountTabs tabs={tabs} tab={tab} onTab={Open} countOf={CountOf} label={label}>
+      {tab switch {
+        AccountTab.Stamps => <StampBook stamps={account.Stamps} achievements={account.Achievements} />,
+        AccountTab.Achievements => <AchievementsSection achievements={account.Achievements} />,
+        AccountTab.Games => <RecentGames games={account.Games} empty={noGames} />,
+        AccountTab.Friends => friends,
+        _ => <AccountSummary account={account} noGames={noGames} onOpen={OpenFromOverview} />,
+      }}
+    </AccountTabs>
+  );
+}

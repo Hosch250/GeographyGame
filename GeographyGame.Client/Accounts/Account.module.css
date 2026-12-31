@@ -11,17 +11,12 @@
   /* how the pages sit on the page: a closed book's edge on navy, a tile's lift on cream */
   --pp-lift: 0 4px 0 #1a2c46, 0 18px 40px rgba(0, 0, 0, 0.4);
   display: grid;
-  grid-template-columns: 372px minmax(0, 1fr);
-  gap: 28px;
+  grid-template-columns: 330px minmax(0, 1fr);
+  gap: 24px;
   align-items: start;
   max-width: 1400px;
   margin: 0 auto;
   padding: 30px 40px 40px;
-}
-/* a deck's colour on the page: darkened for cream (in Stamp.csxm), lightened here for navy */
-.acct .stamp,
-.acct .stamp-tab {
-  --sc: color-mix(in srgb, var(--c) 55%, #fff);
 }
 :root[data-theme="light"] .acct {
   --pp: var(--paper);
@@ -33,10 +28,6 @@
   --pp-good: #2f7a57;
   /* the same lift as a tile's (.gg .tile in Game.module.css) */
   --pp-lift: 0 2px 0 rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.25);
-}
-:root[data-theme="light"] .acct .stamp,
-:root[data-theme="light"] .acct .stamp-tab {
-  --sc: var(--c);
 }
 .acct-side {
   display: flex;
@@ -161,10 +152,11 @@
 }
 .acct-id .swatches {
   display: flex;
-  gap: 7px;
+  gap: 5px;
   margin-top: 4px;
 }
 .acct .sw {
+  flex: none;
   --c: var(--accent);
   width: 24px;
   height: 24px;
@@ -211,8 +203,7 @@
   color: var(--pp-ink);
   font-size: 13.5px;
 }
-.acct-visa .pbtn,
-.acct .stamp-turn .pbtn {
+.acct-visa .pbtn {
   border: 0;
   background: var(--pp-ink);
   color: var(--pp);
@@ -223,8 +214,7 @@
   font-size: 12.5px;
   cursor: pointer;
 }
-.acct-visa .pbtn.alt,
-.acct .stamp-turn .pbtn.alt {
+.acct-visa .pbtn.alt {
   background: var(--pp-muted);
 }
 .acct-forget {
@@ -274,218 +264,6 @@
   color: var(--muted);
   font-weight: 700;
 }
-.acct-cols {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  gap: 22px;
-  align-items: start;
-}
-
-/* stamps: a book of pages, one continent at a time, with a bookmark tab per continent */
-.acct .stamp-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 12px;
-}
-.acct .stamp-tab {
-  --c: #4f7fd1;
-  border: 1.5px solid var(--sc);
-  background: transparent;
-  color: var(--sc);
-  border-radius: 999px;
-  padding: 4px 10px;
-  font: inherit;
-  font-size: 11.5px;
-  font-weight: 800;
-  cursor: pointer;
-  display: inline-flex;
-  gap: 6px;
-  align-items: baseline;
-}
-.acct .stamp-tab small {
-  font-weight: 700;
-}
-.acct .stamp-tab.on {
-  background: var(--sc);
-  color: var(--pp);
-}
-.acct .stamp-page {
-  border: 1px dashed rgb(var(--pp-line) / 0.18);
-  border-radius: 10px;
-  padding: 12px 12px 10px;
-}
-.acct .stamp-page-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 10px;
-  font-size: 12px;
-  color: var(--pp-muted);
-}
-.acct .stamp-page-head b {
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.acct .stamp-blank {
-  aspect-ratio: 1;
-}
-.acct .stamp-turn {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: 12px;
-  font-size: 12px;
-  color: var(--pp-muted);
-}
-.acct .stamp-turn .pbtn:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-.acct .stamps {
-  display: grid;
-  /* four to a row leaves room for a name at a readable size */
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 9px 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.acct .stamp {
-  --c: #4f7fd1;
-  --len: 5;
-  container-type: inline-size;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 2.5px solid var(--sc);
-  color: var(--sc);
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 6px;
-  position: relative;
-}
-.acct .stamp.sq {
-  border-radius: 10px;
-  --room: 118cqi;
-}
-/* trails and journeys take their Grand Tour tree shapes: an arch, and a square ringed by a dashed outline */
-.acct .stamp.trail {
-  border-radius: 50% 50% 10px 10px;
-  --room: 108cqi;
-}
-.acct .stamp.journey {
-  border-radius: 6px;
-  outline: 1.5px dashed color-mix(in srgb, var(--sc) 60%, transparent);
-  outline-offset: 2.5px;
-}
-.acct .stamp::before {
-  content: "";
-  position: absolute;
-  inset: 3px;
-  border-radius: inherit;
-  border: 1px solid var(--sc);
-  opacity: 0.6;
-}
-.acct .stamp > div {
-  max-width: 100%;
-  min-width: 0;
-}
-/* the longest word fills the stamp's inner width (--room: less in a circle than a square), capped at 11px */
-.acct .stamp b {
-  display: block;
-  font-size: min(11px, calc(var(--room, 96cqi) / var(--len)));
-  overflow-wrap: anywhere;
-  font-weight: 850;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  line-height: 1.05;
-}
-.acct .stamp small {
-  display: block;
-  font-size: 10px;
-  font-weight: 700;
-  margin-top: 3px;
-  letter-spacing: 0.06em;
-}
-.acct .stamp.off {
-  /* not stamped yet: a faded dashed outline in the deck's colour, its name in the page's ink so it still reads */
-  color: var(--pp-muted);
-  border-color: color-mix(in srgb, var(--sc) 45%, transparent);
-  border-style: dashed;
-}
-.acct .stamp.off::before {
-  display: none;
-}
-.acct .stamp:nth-child(3n) {
-  transform: rotate(-8deg);
-}
-.acct .stamp:nth-child(3n + 1) {
-  transform: rotate(5deg);
-}
-.acct .stamp:nth-child(4n + 2) {
-  transform: rotate(-3deg);
-}
-.acct .stamp .star {
-  position: absolute;
-  top: -4px;
-  right: -2px;
-  background: var(--sc);
-  color: var(--pp);
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  font-size: 10px;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-}
-/* the highest Home turf tier earned on the deck: Local, Resident or Native */
-.acct .stamp .tier-mark {
-  position: absolute;
-  bottom: -5px;
-  right: -5px;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: var(--pp);
-  box-shadow: 0 0 0 1.5px #b8860b;
-  display: grid;
-  place-items: center;
-  font-size: 11px;
-}
-.acct .stamp-key {
-  margin-top: 12px;
-  font-size: 11.5px;
-  color: var(--pp-muted);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 12px;
-}
-.acct .stamp-key span {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-}
-.acct .key-shape {
-  width: 10px;
-  height: 10px;
-  border: 1.5px solid currentColor;
-  border-radius: 50%;
-}
-.acct .key-shape.sq {
-  border-radius: 2px;
-}
-.acct .key-shape.trail {
-  border-radius: 50% 50% 2px 2px;
-}
-.acct .key-shape.journey {
-  border-radius: 1px;
-  outline: 1px dashed currentColor;
-  outline-offset: 1.5px;
-}
-
 /* recent games */
 .acct-card {
   background: rgb(var(--surface-rgb) / 0.75);
@@ -549,7 +327,7 @@
   border: 1px solid var(--line);
   border-left: 4px solid var(--band);
   border-radius: 10px;
-  background: rgb(var(--surface-rgb) / 0.6);
+  background: rgb(var(--pp-line) / 0.05);
 }
 .grow .gi {
   flex: 1;
@@ -565,7 +343,7 @@
 .grow .gi small {
   display: block;
   font-size: 12px;
-  color: var(--muted);
+  color: var(--pp-muted);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -600,9 +378,9 @@
   margin: 0;
   padding: 18px;
   text-align: center;
-  color: var(--muted);
+  color: var(--pp-muted);
   font-size: 13px;
-  border: 1px dashed var(--line);
+  border: 1px dashed rgb(var(--pp-line) / 0.25);
   border-radius: 10px;
 }
 .acct-accent {
@@ -614,18 +392,27 @@
   outline-offset: 2px;
 }
 
-/* narrower desktops: the main column stacks its two cards */
+/* narrower desktops */
 @media (max-width: 1199.98px) {
   .acct {
-    grid-template-columns: 340px minmax(0, 1fr);
+    grid-template-columns: 300px minmax(0, 1fr);
     padding: 24px;
   }
-  .acct-cols {
-    grid-template-columns: minmax(0, 1fr);
+  .acct-id .idrow {
+    grid-template-columns: 76px 1fr;
+  }
+  .acct-id .photo {
+    width: 76px;
+    height: 100px;
+  }
+  .acct-id .photo b {
+    width: 56px;
+    height: 56px;
+    font-size: 26px;
   }
 }
 
-/* phone: one column; ID page, stats, stamps, games, then the device code */
+/* phone: one column; a small ID page, the tabs, then signing in or out */
 @media (max-width: 759.98px) {
   .acct {
     display: flex;
@@ -652,38 +439,44 @@
   .acct-forget.mob-only {
     align-self: center;
   }
-  .acct-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+  /* the small ID page leaves out the date and the lines for machines */
+  .acct .paper {
+    padding: 14px 16px;
   }
-  .acct-stats .stat:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
+  .acct-id .idrow {
+    grid-template-columns: 56px 1fr;
+    gap: 14px;
+    align-items: center;
+  }
+  .acct-id .photo {
+    width: 56px;
+    height: 68px;
+  }
+  .acct-id .photo b {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+    transform: translateY(6px);
+  }
+  .acct-id .fields small,
+  .acct-id .issued,
+  .acct-id .mrz {
+    display: none;
+  }
+  .acct-stats {
+    /* three tiles over two */
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .acct-stats .stat {
+    grid-column: span 2;
+    padding: 9px 12px;
+  }
+  .acct-stats .stat:nth-child(n + 4) {
+    grid-column: span 3;
   }
   .acct-stats .stat > b {
     font-size: 24px;
-  }
-  .acct-cols {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 14px;
-  }
-  .acct .stamps {
-    gap: 7px 5px;
-  }
-  .acct .stamp {
-    padding: 3px;
-  }
-  .acct .stamp b {
-    font-size: min(8px, calc(var(--room, 96cqi) / var(--len)));
-  }
-  .acct .stamp small {
-    display: none;
-  }
-  .acct .stamp .star {
-    width: 14px;
-    height: 14px;
-    font-size: 8px;
   }
   .acct-card {
     padding: 16px;

@@ -1,0 +1,16 @@
+/// <summary>Some of the player's `items`, each a button that opens its details.</summary>
+Node AchievementList(IReadOnlyList<AchievementItem> shown, IReadOnlyList<AchievementItem> items, AchievementHints hints, string className, string? empty = null) {
+  var (open, setOpen) = UseState<AchievementItem?>(null);
+  return (
+    <>
+      {shown.Count == 0 && empty is not null ? <p className={AccountStyles.AcctEmpty}>{empty}</p> : (
+        <div className={className}>
+          {shown.Select(item => (
+            <AchievementButton key={item.Def.Id} item={item} onOpen={() => setOpen(item)} />
+          ))}
+        </div>
+      )}
+      {open is not null ? <AchievementDetail item={open} items={items} hints={hints} onClose={() => setOpen(null)} /> : null}
+    </>
+  );
+}

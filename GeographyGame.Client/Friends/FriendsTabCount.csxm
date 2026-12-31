@@ -1,0 +1,22 @@
+/// <summary>On the account page's Friends tab: how many friends there are, and how many requests wait for an answer. Nothing until that's known.</summary>
+Node FriendsTabCount() => (
+  <DataBoundary loading={null} failed={_ => null}>
+    <FriendsAndRequests />
+  </DataBoundary>
+);
+
+Node FriendsAndRequests() {
+  var friends = UseTask(FriendData.List);
+  var requests = friends.Incoming.Count;
+  return (
+    <>
+      <TabCount count={friends.Friends.Count} />
+      {requests == 0 ? null : (
+        <span className={AccountTabsStyles.AcctTabBadge}>
+          {requests}
+          <span className={ControlsStyles.VisuallyHidden}> {requests == 1 ? "request" : "requests"}</span>
+        </span>
+      )}
+    </>
+  );
+}

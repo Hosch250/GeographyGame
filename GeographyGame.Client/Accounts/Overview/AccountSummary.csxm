@@ -1,0 +1,30 @@
+/// <summary>The Overview tab: the totals, and a little of each of the other tabs.</summary>
+Node AccountSummary(Account account, string noGames, Action<AccountTab> onOpen) => (
+  <>
+    <AccountStats account={account} />
+    <div className={OverviewStyles.Boxes}>
+      <SummaryBox title="Next achievements" all="achievements" onMore={() => onOpen(AccountTab.Achievements)}>
+        <NextAchievements achievements={account.Achievements} />
+      </SummaryBox>
+      <SummaryBox title="Stamps" all="stamps" onMore={() => onOpen(AccountTab.Stamps)}>
+        <SomeStamps account={account} />
+      </SummaryBox>
+      <SummaryBox title="Recent games" all="games" onMore={() => onOpen(AccountTab.Games)}>
+        <LatestGames games={account.Games} empty={noGames} />
+      </SummaryBox>
+    </div>
+  </>
+);
+
+/// <summary>A part of the overview, with a button to the tab that has them `all`.</summary>
+Node SummaryBox(string title, string all, Action onMore, Children children) => (
+  <section className={AccountStyles.Paper} aria-label={title}>
+    <h2>
+      <span>{title}</span>
+      <button type="button" className={OverviewStyles.More} onClick={onMore}>
+        See all<span className={ControlsStyles.VisuallyHidden}> {all}</span>
+      </button>
+    </h2>
+    {children}
+  </section>
+);

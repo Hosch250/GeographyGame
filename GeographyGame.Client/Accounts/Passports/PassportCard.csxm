@@ -25,7 +25,7 @@ Node PassportCard(Account account, string name, string color, Action onEditName,
               </button>
             </b>
           </div>
-          <div>
+          <div className={AccountStyles.Issued}>
             <small>Issued</small>
             <b>{SinceText(account.Since)}</b>
           </div>

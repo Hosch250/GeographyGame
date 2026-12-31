@@ -1,22 +1,12 @@
-/// <summary>The account once it's loaded: the passport beside the Passport and Friends tabs.</summary>
+/// <summary>The account once it's loaded: the passport beside the tabs.</summary>
 Node AccountOverview(Me me, Action<AccountDialogKind> onOpen) {
   var user = UserHook.UseUser();
   var account = AccountHook.UseAccount();
-  var hash = Routing.UseAddress().Hash;
-  var navigation = Routing.UseNavigation();
-  // the open tab is in the address, so a friend's page can link back to /account#friends
-  var tab = hash == "friends" ? AccountTab.Friends : AccountTab.Passport;
-  void OnTab(AccountTab next) => navigation.To(next == AccountTab.Friends ? "/account#friends" : "/account", replace: true);
-
-  // the end-of-game card links to #achievements
-  UseEffect(() => {
-    if (hash == "achievements") Document.GetElementById("achievements")?.ScrollIntoView(block: "start");
-  }, [hash]);
-
+  var signedUp = account.Username is not null;
   var name = me.Name.Trim();
   var color = me.Color ?? account.Color ?? AccountApi.Colors[0];
   var visa = <VisaPanel username={account.Username} onOpen={onOpen} />;
-  Node ForgetButton(string where) => (account.Username is null ? (
+  Node ForgetButton(string where) => (!signedUp ? (
       <button type="button" className={$"{AccountStyles.AcctForget} {where}"} onClick={() => onOpen(AccountDialogKind.Forget)}>
         Forget me on this device
       </button>
@@ -38,25 +28,16 @@ Node AccountOverview(Me me, Action<AccountDialogKind> onOpen) {
 
       <div className={AccountStyles.AcctMain}>
         <h1>Your account</h1>
-        <AccountTabs tab={tab} onTab={OnTab} friendsBadge={account.Username is not null ? <FriendRequestsBadge /> : null}>
-          {tab == AccountTab.Passport ? (
-            <>
-              <AccountStats account={account} />
-              <div className={AccountStyles.AcctCols}>
-                <StampBook stamps={account.Stamps} achievements={account.Achievements} />
-                <RecentGames games={account.Games} />
-              </div>
-              <AchievementsSection achievements={account.Achievements} />
-            </>
-          ) : account.Username is not null ? (
-            <FriendsSection />
-          ) : (
-            <FriendsSignUp onSignUp={() => onOpen(AccountDialogKind.Register)} />
-          )}
-        </AccountTabs>
+        <AccountRecord
+          account={account}
+          address="/account"
+          label="Your account"
+          friendsCount={signedUp ? <FriendsTabCount /> : null}
+          friends={signedUp ? <FriendsSection /> : <FriendsSignUp onSignUp={() => onOpen(AccountDialogKind.Register)} />}
+        />
       </div>
 
-      <section className={$"{AccountStyles.Paper} {AccountStyles.AcctId} {AccountStyles.MobOnly}"} aria-label={account.Username is not null ? "Signed in" : "Sign up"}>
+      <section className={$"{AccountStyles.Paper} {AccountStyles.AcctId} {AccountStyles.MobOnly}"} aria-label={signedUp ? "Signed in" : "Sign up"}>
         {visa}
       </section>
       {ForgetButton(AccountStyles.MobOnly)}

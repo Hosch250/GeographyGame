@@ -1,12 +1,12 @@
 using static GeographyGame.Client.Accounts.Recent.RecentGamesParts;
 
 /// <summary>The player's recent games (or a friend's), filtered by game type; `empty` says why there are none.</summary>
-Node RecentGames(IReadOnlyList<AccountGame> games, string empty = "No games yet. Your games show up here.") {
+Node RecentGames(IReadOnlyList<AccountGame> games, string empty) {
   var (filter, setFilter) = UseState<DeckKind?>(null);
   var shown = games.Where(g => filter is null || (filter == DeckKind.Trip) == Destinations.DestinationFor(g.TileSet) is not null).ToList();
 
   return (
-    <section className={$"{AccountStyles.AcctCard} acct-games"} aria-labelledby="games-title">
+    <section className={AccountStyles.Paper} aria-labelledby="games-title">
       <div className={AccountStyles.HistHead}>
         <h2 id="games-title">Recent games</h2>
         <div className={AccountStyles.Gseg} role="group" aria-label="Game type">

@@ -25,6 +25,16 @@ public static class AchievementModel {
     }).ToList();
   }
 
+  /// <summary>How many achievements are earned; one earned on several decks counts once.</summary>
+  public static int EarnedCount(PlayerAchievements achievements) => achievements.Earned.Select(e => e.Id).Distinct().Count();
+
+  /// <summary>What to go for next: the ones not earned yet, those closest to done first. Leaves out the secrets.</summary>
+  public static IReadOnlyList<AchievementItem> Closest(IReadOnlyList<AchievementItem> items, int count) =>
+    items.Where(i => i.Earned is null && i.Def.Secret != true)
+      .OrderByDescending(i => i.Progress is { Need: > 0 } p ? (double)p.Have / p.Need : 0)
+      .Take(count)
+      .ToList();
+
   /// <summary>The highest Home turf tier earned on a deck, for its passport stamp.</summary>
   public static AchievementDef? TierOn(PlayerAchievements achievements, int tileSet) {
     return AchievementCatalog.Tiers.Reverse().FirstOrDefault(t => achievements.Earned.Any(e => e.Id == t.Id && e.Deck == tileSet));

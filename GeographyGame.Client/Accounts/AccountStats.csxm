@@ -13,14 +13,13 @@ Node StatTile(Node? value, int? of, string label, bool? highlight) {
 /// <summary>The player's totals: games, wins, win rate, stamps and achievements.</summary>
 Node AccountStats(Account account) {
   var winRate = account.Played != 0 ? $"{Num.Round((double)(100 * account.Won) / account.Played)}%" : "–";
-  var achievements = new HashSet<string>(account.Achievements.Earned.Select(e => e.Id)).Count;
   return (
     <div className={AccountStyles.AcctStats}>
       <StatTile value={account.Played} label="Games played" />
       <StatTile value={account.Won} label="Wins" highlight />
       <StatTile value={winRate} label="Win rate" />
-      <StatTile value={account.Stamps.Count} of={StampPages.StampDecks.Count} label="Stamps collected" />
-      <StatTile value={achievements} of={AchievementCatalog.All.Count} label="Achievements" />
+      <StatTile value={account.Stamps.Count} of={StampBookPages.Decks.Count} label="Stamps collected" />
+      <StatTile value={AchievementModel.EarnedCount(account.Achievements)} of={AchievementCatalog.All.Count} label="Achievements" />
     </div>
   );
 }

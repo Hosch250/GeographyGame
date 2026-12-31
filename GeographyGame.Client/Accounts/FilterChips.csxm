@@ -1,0 +1,21 @@
+/// <summary>One choice in a row of chips. `Count` stands behind its name.</summary>
+public sealed record FilterChip(string Name, string Color, string? Count = null);
+
+/// <summary>A row of chips to pick one of; on a phone, it's swiped sideways.</summary>
+Node FilterChips(string label, IReadOnlyList<FilterChip> chips, int picked, Action<int> onPick) => (
+  <div className={FilterChipsStyles.Chips} role="group" aria-label={label}>
+    {chips.Select((chip, i) => (
+      <button
+        key={chip.Name}
+        type="button"
+        className={FilterChipsStyles.Chip}
+        style={new() { ["--c"] = Contrast.TextSafe(chip.Color) }}
+        aria-pressed={i == picked}
+        onClick={() => onPick(i)}
+      >
+        {chip.Name}
+        {chip.Count is not null ? <small>{chip.Count}</small> : null}
+      </button>
+    ))}
+  </div>
+);

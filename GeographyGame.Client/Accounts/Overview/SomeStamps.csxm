@@ -1,0 +1,18 @@
+/// <summary>A few of the collected stamps, those of the latest games first.</summary>
+Node SomeStamps(Account account) {
+  var decks = UseMemo(() => SomeStampsParts.Pick(account, 9), [account]);
+  return decks.Count == 0 ? (
+    <p className={AccountStyles.AcctEmpty}>Finish any game to earn a stamp.</p>
+  ) : (
+    <StampGrid decks={decks} stamps={account.Stamps} achievements={account.Achievements} />
+  );
+}
+
+public static class SomeStampsParts {
+  public static IReadOnlyList<Deck> Pick(Account account, int count) {
+    // the games come newest first; a stamp has no date of its own
+    var latest = account.Games.Select(g => g.TileSet).Distinct().ToList();
+    int Place(Deck deck) => latest.IndexOf(LobbyDecks.DeckTileSet(deck)) is var at and >= 0 ? at : latest.Count;
+    return StampBookPages.Decks.Where(d => account.Stamps.Any(s => s.TileSet == LobbyDecks.DeckTileSet(d))).OrderBy(Place).Take(count).ToList();
+  }
+}

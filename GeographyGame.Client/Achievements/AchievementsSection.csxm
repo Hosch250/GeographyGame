@@ -1,99 +1,25 @@
-/// <summary>Which achievements to list.</summary>
-public enum AchievementFilter { All, Earned, Locked }
-
-/// <summary>The account page's achievements: every one by category, earned or not, with a dialog on how to get each.</summary>
+/// <summary>The account page's achievements: every one, earned or not, by category.</summary>
 Node AchievementsSection(PlayerAchievements achievements) {
   var items = UseMemo(() => AchievementModel.AchievementItems(achievements), [achievements]);
-  var (filter, setFilter) = UseState(AchievementFilter.All);
-  var (open, setOpen) = UseState<AchievementItem?>(null);
-  var earnedCount = items.Count(i => i.Earned is not null);
+  var (picked, setPicked) = UseState(0);
 
   return (
-    <section className={$"{AccountStyles.Paper} {AchievementsStyles.AchSection}"} id="achievements" aria-labelledby="ach-title">
-      <div className={AchievementsStyles.AchHead}>
-        <div>
-          <h2 id="ach-title">
-            <span>Achievements</span>
-          </h2>
-          <span className={AchievementsStyles.Count}>
-            <b>{earnedCount}</b> of {items.Count} earned · from Grand Tour games. Tap one to see how to get it.
-          </span>
-        </div>
-        <div className={AccountStyles.Gseg} role="group" aria-label="Show">
-          {new[] { (id: AchievementFilter.All, label: "All"), (id: AchievementFilter.Earned, label: "Earned"), (id: AchievementFilter.Locked, label: "Not yet") }.Select(show => (
-            <button key={show.id} type="button" aria-pressed={filter == show.id} onClick={() => setFilter(show.id)}>
-              {show.label}
-            </button>
-          ))}
-        </div>
-      </div>
-      {AchievementCatalog.Categories.Select(cat => {
-        var list = items.Where(i => i.Def.Cat == cat.Id && (filter == AchievementFilter.All || (filter == AchievementFilter.Earned) == i.Earned is not null)).ToList();
-        if (list.Count == 0) return null;
-        return (
-          <section key={cat.Id} className={AchievementsStyles.AchGroup} style={new() { ["--c"] = cat.Color }} aria-label={cat.Name}>
-            <h3>
-              <i aria-hidden="true" />
-              {cat.Name}
-            </h3>
-            <div className={AchievementsStyles.AchGrid}>
-              {list.Select(item => (
-                <AchievementButton key={item.Def.Id} item={item} onOpen={() => setOpen(item)} />
-              ))}
-            </div>
-          </section>
-        );
-      })}
-      {open is not null ? <AchievementDetail item={open} items={items} hints={achievements.Hints} onClose={() => setOpen(null)} /> : null}
-    </section>
-  );
-}
-
-Node AchievementButton(AchievementItem item, Action onOpen) {
-  var def = item.Def;
-  var earned = item.Earned;
-  var progress = item.Progress;
-  var decks = item.Decks;
-  var locked = earned is null;
-  var hidden = def.Secret == true && locked;
-
-  Node? line = null;
-  if (decks.Count != 0) {
-    // newest first; a long list shortens to the latest two (the details have them all)
-    var names = decks.Select(e => AchievementModel.DeckLabel(e.Deck!.Value)).ToList();
-    line = (
-      <small>
-        {string.Join(", ", names.Take(2))}
-        {names.Count > 2 ? $" +{names.Count - 2}" : ""}
-      </small>
-    );
-  } else if (locked && progress is not null && progress.Have > 0) {
-    line = (
-      <>
-        <span className={AchievementsStyles.Prog} aria-hidden="true">
-          <i style={new() { width = $"{100.0 * progress.Have / progress.Need}%" }} />
+    <section className={AccountStyles.Paper} aria-labelledby="ach-title">
+      <h2 id="ach-title">
+        <span>Achievements</span>
+        <span>
+          {items.Count(i => i.Earned is not null)} of {items.Count}
         </span>
-        <small>
-          {progress.Deck is not null ? $"{AchievementModel.DeckLabel(progress.Deck.Value)}: " : ""}
-          {progress.Have} / {progress.Need}
-        </small>
-      </>
-    );
-  } else {
-    line = <small>{hidden == true ? "Keep playing to find it" : earned is not null ? $"Earned {AchievementModel.FormatDay(earned.On)}" : def.Short}</small>;
-  }
-
-  return (
-    <button type="button" className={$"{AchievementsStyles.Ach} {(locked ? $"locked" : "")}"} onClick={onOpen}>
-      <span className={AchievementsStyles.MedalWrap}>
-        <Medal def={def} locked={locked} className={AchievementsStyles.Medal} />
-        {decks.Count > 1 ? <span className={AchievementsStyles.Times} aria-hidden="true">×{decks.Count}</span> : null}
-      </span>
-      <b>
-        {hidden == true ? "Secret" : def.Name}
-        {def.Need is not (null or 0) ? <span className={AchievementsStyles.Tier}>{def.Need} in a row</span> : null}
-      </b>
-      {line}
-    </button>
+      </h2>
+      <p className={AchievementsStyles.Intro}>Earned in Grand Tour games. Pick one to see how to get it.</p>
+      <FilterChips label="Show" chips={AchievementFilters.Chips} picked={picked} onPick={setPicked} />
+      <AchievementList
+        shown={items.Where(AchievementFilters.All[picked].Shows).ToList()}
+        items={items}
+        hints={achievements.Hints}
+        className={AchievementsStyles.AchGrid}
+        empty="None yet. They're earned in Grand Tour games."
+      />
+    </section>
   );
 }

@@ -1,0 +1,153 @@
+/* the stamps of the passport */
+.stamps {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.stamp {
+  --c: #4f7fd1;
+  /* the deck's colour on the page: darkened for cream (in Stamp.csxm), lightened here for navy */
+  --sc: color-mix(in srgb, var(--c) 55%, #fff);
+  --len: 5;
+  container-type: inline-size;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid var(--sc);
+  color: var(--sc);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 3px;
+  position: relative;
+}
+:root[data-theme="light"] .stamp {
+  --sc: var(--c);
+}
+.stamp.sq {
+  border-radius: 10px;
+  --room: 128cqi;
+}
+/* trails and journeys take their Grand Tour tree shapes: an arch, and a square ringed by a dashed outline */
+.stamp.trail {
+  border-radius: 50% 50% 10px 10px;
+  --room: 118cqi;
+}
+.stamp.journey {
+  border-radius: 6px;
+  outline: 1.5px dashed color-mix(in srgb, var(--sc) 60%, transparent);
+  outline-offset: 2.5px;
+}
+.stamp::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: inherit;
+  border: 1px solid var(--sc);
+  opacity: 0.6;
+}
+.stamp > div {
+  max-width: 100%;
+  min-width: 0;
+}
+/* the longest word fills the stamp's inner width (--room: less in a circle than a square), capped at 10.5px */
+.stamp b {
+  display: block;
+  font-size: min(10.5px, calc(var(--room, 108cqi) / var(--len)));
+  overflow-wrap: anywhere;
+  font-weight: 850;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+.stamp small {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  margin-top: 1px;
+  letter-spacing: 0.06em;
+}
+.stamp.off {
+  /* not stamped yet: a faded dashed outline in the deck's colour, its name in the page's ink so it still reads */
+  color: var(--pp-muted);
+  border-color: color-mix(in srgb, var(--sc) 45%, transparent);
+  border-style: dashed;
+}
+.stamp.off::before {
+  display: none;
+}
+.stamp:nth-child(3n) {
+  transform: rotate(-8deg);
+}
+.stamp:nth-child(3n + 1) {
+  transform: rotate(5deg);
+}
+.stamp:nth-child(4n + 2) {
+  transform: rotate(-3deg);
+}
+.stamp .star {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: var(--sc);
+  color: var(--pp);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  font-size: 9px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+/* the highest Home turf tier earned on the deck: Local, Resident or Native */
+.stamp .tier-mark {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--pp);
+  box-shadow: 0 0 0 1.5px #b8860b;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+}
+.stamp-key {
+  margin-top: 12px;
+  font-size: 11.5px;
+  color: var(--pp-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.stamp-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.key-shape {
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+.key-shape.sq {
+  border-radius: 2px;
+}
+.key-shape.trail {
+  border-radius: 50% 50% 2px 2px;
+}
+.key-shape.journey {
+  border-radius: 1px;
+  outline: 1px dashed currentColor;
+  outline-offset: 1.5px;
+}
+
+@media (max-width: 759.98px) {
+  .stamps {
+    grid-template-columns: repeat(auto-fill, minmax(58px, 1fr));
+    gap: 7px;
+  }
+}
