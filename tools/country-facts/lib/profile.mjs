@@ -4,7 +4,7 @@
 // code and currency, and the World Bank for per-person figures.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { CURRENCIES, ELEVATION_OVERRIDES, RESOURCE_NAMES } from "../overrides.mjs";
+import { CITIES, CURRENCIES, ELEVATION_OVERRIDES, RESOURCE_NAMES } from "../overrides.mjs";
 import { getBytes } from "./http.mjs";
 import { parseYear } from "./parse.mjs";
 import { lookupDetails } from "./wikidata.mjs";
@@ -79,7 +79,9 @@ export function countryProfile({ code, data, wikidataEntry, fb, population, cite
     capital: raw.capital
       ? sourced({ name: clean(raw.capital), note: firstSentence(raw.capitalNote) }, fromFactbook)
       : sourced(wd?.capitals.length ? { name: wd.capitals.join("; "), note: null } : null, fromWikidata),
-    cities: sourced(parseCities(raw.cities), fromFactbook),
+    cities: CITIES[code]
+      ? { items: CITIES[code].items, year: CITIES[code].year, source: cite(...CITIES[code].source) }
+      : sourced(parseCities(raw.cities), fromFactbook),
     area: factbookArea ? { ...factbookArea, source: fromFactbook() } : sourced(wd?.areaKm2 ? { value: round(wd.areaKm2, 2), year: null } : null, fromWikidata),
     density: population && area ? { value: round(population.value / area.value, population.value / area.value < 10 ? 1 : 0), year: population.year } : null,
     elevation: sourced(parseElevation(raw.highest, raw.lowest, ELEVATION_OVERRIDES[code]), fromFactbook),

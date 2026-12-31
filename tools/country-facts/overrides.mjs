@@ -74,6 +74,22 @@ export const ELEVATION_OVERRIDES = {
   NLD: { highest: { name: "Mount Scenery, Saba", metres: 862 } },
 };
 
+/** Largest cities where the Factbook's figure is old or counts a whole island group, so it was more than the territory's population. */
+export const CITIES = {
+  SPM: {
+    items: [{ name: "Saint-Pierre", population: 5223, capital: true }], year: 2022,
+    source: ["Wikipedia, “Saint-Pierre, Saint Pierre and Miquelon”", "https://en.wikipedia.org/wiki/Saint-Pierre,_Saint_Pierre_and_Miquelon"],
+  },
+  ASM: {
+    items: [{ name: "Pago Pago (greater area)", population: 15000, capital: true }], year: 2010,
+    source: ["Wikipedia, “Pago Pago, American Samoa”", "https://en.wikipedia.org/wiki/Pago_Pago,_American_Samoa"],
+  },
+  MNP: {
+    items: [{ name: "Saipan", population: 43385, capital: true }], year: 2020,
+    source: ["Wikipedia, “Saipan”", "https://en.wikipedia.org/wiki/Saipan"],
+  },
+};
+
 /** Natural resources the Factbook describes in a sentence, shortened to the resource. */
 export const RESOURCE_NAMES = {
   "Coastal climate and soils allow for important tea and citrus growth": "Soils for tea and citrus",
