@@ -61,10 +61,11 @@
   min-width: 0;
 }
 
-/* phone: all five in one row, without their counts */
+/* phone: all five in one row, without their counts. In a very wide font they wrap */
 @media (max-width: 759.98px) {
   .acct-tabs {
     align-self: stretch;
+    flex-wrap: wrap;
     gap: 0;
     padding: 3px;
   }
@@ -72,8 +73,8 @@
     flex: 1 1 auto;
     justify-content: center;
     position: relative;
-    padding: 6px 5px;
-    font-size: 13px;
+    padding: 6px 3px;
+    font-size: 12.5px;
   }
   .acct-tab-count {
     display: none;
