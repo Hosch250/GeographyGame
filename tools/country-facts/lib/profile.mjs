@@ -279,7 +279,9 @@ function parseCities(text) {
   const body = stripNote(text).replace(/\((?:FY)?\s*(?:19|20)\d{2}[^()]*\)\s*\.?\s*$/, "");
   const city = /(\d[\d.,]*)\s*(million|thousand)?\s+(.+?)(?=,\s*\d[\d.,]*\s*(?:million|thousand)?\s+\D|;|$)/g;
   const items = [...body.matchAll(city)].map(([, num, scale, rawName]) => {
-    const value = Number(num.replace(/,/g, "")) * (scale === "million" ? 1e6 : scale === "thousand" ? 1e3 : 1);
+    const written = Number(num.replace(/,/g, ""));
+    // The Factbook has "872,000 million Hufuf-Mubarraz": a number that long is already the whole population.
+    const value = written * (written >= 1000 ? 1 : scale === "million" ? 1e6 : scale === "thousand" ? 1e3 : 1);
     const capital = /\((?:[\w ]+ )?capital\)/i.test(rawName);
     const name = uncap(rawName.replace(/\s*\((?:[\w ]+ )?capital\)/gi, "").replace(/[,.\s]+$/, "")).trim();
     return { name, population: Math.round(value), ...(capital ? { capital: true } : {}) };
