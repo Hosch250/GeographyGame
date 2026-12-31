@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build GeographyGame",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/GeographyGame/GeographyGame.csproj", "/property:GenerateFullPaths=true"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}

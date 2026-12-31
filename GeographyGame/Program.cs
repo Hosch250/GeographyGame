@@ -66,7 +66,15 @@ app.UseForwardedHeaders();
 app.UseSecurityHeaders();
 app.UseExceptionHandler();
 
-if (!app.Environment.IsDevelopment())
+if (app.Environment.IsDevelopment())
+{
+    // the proxy between VS Code and the browser, for breakpoints in the client's .csxm and .cs files
+    // it is marked obsolete because VS Code debugs Blazor without it, but the Fibra extension still connects through it
+#pragma warning disable ASPDEPR011
+    app.UseWebAssemblyDebugging();
+#pragma warning restore ASPDEPR011
+}
+else
 {
     // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();

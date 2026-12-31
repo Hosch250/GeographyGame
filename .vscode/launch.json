@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // Breakpoints in the server. It also serves the client, which can't run on its own: it calls the API at its own address.
+      // Not "type": "dotnet", which tries to debug the client too and only knows Blazor's SDK, not Fibra's.
+      "name": "GeographyGame",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build GeographyGame",
+      "program": "${workspaceFolder}/GeographyGame/bin/Debug/net11.0/GeographyGame.dll",
+      "cwd": "${workspaceFolder}/GeographyGame",
+      "launchSettingsProfile": "http",
+      "console": "internalConsole",
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "Now listening on: +http://",
+        "uriFormat": "http://geographygame.dev.localhost:5161"
+      }
+    },
+    {
+      // Breakpoints in the client's .csxm and .cs files. Runs the server with dotnet watch, or uses the one that's running.
+      "name": "GeographyGame (client)",
+      "type": "fibra",
+      "request": "launch",
+      "project": "${workspaceFolder}/GeographyGame/GeographyGame.csproj"
+    }
+  ]
+}
