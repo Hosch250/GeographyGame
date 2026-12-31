@@ -11,13 +11,14 @@ Node CurrentPage() {
     ["account"] => <SiteLayout><AccountPage/></SiteLayout>,
     ["guide"] => <SiteLayout><GuidePage/></SiteLayout>,
     ["feedback"] => <SiteLayout><FeedbackReviewPage/></SiteLayout>,
-    ["friends", var friendId] => <SiteLayout><FriendProfilePage friendId={friendId}/></SiteLayout>,
+    ["friends", { AsTinyUuid: Guid friendId }] => <SiteLayout><FriendProfilePage friendId={friendId}/></SiteLayout>,
     ["invite", var code] => <SiteLayout><InvitePage code={code}/></SiteLayout>,
     ["atlas"] => <LazyPage><AtlasPage/></LazyPage>,
-    ["deck", var tileSet] => <LazyPage><DeckExplorerPage tileSet={tileSet}/></LazyPage>,
-    [var gameId] => <LazyPage><GamePage gameId={gameId}/></LazyPage>,
-    [var gameId, "replay"] => <LazyPage><ReplayPage gameId={gameId}/></LazyPage>,
-    _ => null
+    ["deck", { AsInt: int tileSet }] => <LazyPage><DeckExplorerPage tileSet={tileSet}/></LazyPage>,
+    ["deck", var slug] => <LazyPage><DeckExplorerPage slug={slug}/></LazyPage>,
+    [{ AsTinyUuid: Guid gameId }] => <LazyPage><GamePage gameId={gameId}/></LazyPage>,
+    [{ AsTinyUuid: Guid gameId }, "replay"] => <LazyPage><ReplayPage gameId={gameId}/></LazyPage>,
+    _ => <SiteLayout><NotFoundPage/></SiteLayout>
   };
 }
 

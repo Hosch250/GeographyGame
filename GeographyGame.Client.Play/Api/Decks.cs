@@ -15,14 +15,12 @@ public sealed record SiteDeck(int TileSet, string Slug, string Id, Era Era, stri
 
 public sealed record SiteDecksFile(IReadOnlyList<SiteDeck>? Decks);
 
-public static class DeckCalls {
-  private static Task<IReadOnlyList<SiteDeck>>? siteDecks;
+public static class DeckData {
+  /// <summary>A deck by its tile set. Needs no account, like the atlas.</summary>
+  public static readonly Query<int, DeckView> Deck = new(tileSet => Http.Request<DeckView>(HttpMethod.Get, $"api/decks/{tileSet}"));
 
-  /// <summary>Needs no account, like the atlas.</summary>
-  public static Task<DeckView> GetDeck(int tileSet) => Http.Request<DeckView>(HttpMethod.Get, $"api/decks/{tileSet}");
-
-  /// <summary>Every deck's name, blurb and place in the tree: a static file, loaded once. Empty if it can't load.</summary>
-  public static Task<IReadOnlyList<SiteDeck>> GetSiteDecks() => siteDecks ??= LoadSiteDecks();
+  /// <summary>Every deck's name, blurb and place in the tree: a static file. Empty if it can't load.</summary>
+  public static readonly Query<IReadOnlyList<SiteDeck>> SiteDecks = new(LoadSiteDecks);
 
   private static async Task<IReadOnlyList<SiteDeck>> LoadSiteDecks() {
     try {
@@ -32,12 +30,11 @@ public static class DeckCalls {
     }
   }
 
-  /// <summary>A deck by its slug, its tour id or its tile set's number.</summary>
+  /// <summary>A deck by its slug or its tour id.</summary>
   public static SiteDeck? FindSiteDeck(IReadOnlyList<SiteDeck> decks, string key) =>
     decks.FirstOrDefault(d => d.Slug == key)
     ?? decks.FirstOrDefault(d => d.Id == key && d.Era == Era.Now)
-    ?? decks.FirstOrDefault(d => d.Id == key)
-    ?? decks.FirstOrDefault(d => d.TileSet.ToString() == key);
+    ?? decks.FirstOrDefault(d => d.Id == key);
 
   /// <summary>Where the home page opens on the deck, in its era.</summary>
   public static string PlayLink(SiteDeck deck) => deck.Era == Era.Then ? $"/?era=then&at={deck.Id}" : $"/?at={deck.Id}";

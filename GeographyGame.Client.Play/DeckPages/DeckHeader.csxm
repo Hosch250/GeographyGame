@@ -1,0 +1,49 @@
+/// <summary>What the deck is, its rules, the decks near it in the Grand Tour, and the search box.</summary>
+Node DeckHeader(DeckView deck, IReadOnlyList<SiteDeck> site, SiteDeck? entry, string search, Action<string> onSearch) {
+  var navigation = Routing.UseNavigation();
+
+  // back where the player came from (the home page or a game), or home when the explorer was opened on its own
+  void Back() {
+    if (navigation.CanGoBack) navigation.Back();
+    else navigation.To("/");
+  }
+
+  return (
+    <header className={$"{GameStyles.Glass} {DeckExplorerStyles.DxHead}"}>
+      <div className={DeckExplorerStyles.DxTop}>
+        <Brand />
+        <button type="button" className={$"{GameStyles.Btn} {DeckExplorerStyles.Btn}"} onClick={Back}>
+          ← Back
+        </button>
+      </div>
+      <h1>{DeckPageModel.DeckName(deck)}: every tile</h1>
+      <p className={DeckExplorerStyles.DxCount}>
+        {deck.Tiles.Count} places · {deck.Tiles.Sum(t => t.CountInDeck)} tiles in the deck
+      </p>
+      {entry is not null ? <p className={DeckExplorerStyles.DxBlurb}>{entry.Blurb}.</p> : null}
+      <p className={DeckExplorerStyles.DxRules}>{DeckPageModel.DeckRules(deck)}</p>
+      {entry is not null ? <RelatedDecks site={site} entry={entry} /> : null}
+      <input
+        className={$"{GameStyles.Field} {DeckExplorerStyles.DxSearch}"}
+        type="search"
+        value={search}
+        placeholder="Find a place"
+        aria-label="Find a place"
+        onChange={e => onSearch(e.Target.Value)}
+      />
+    </header>
+  );
+}
+
+Node RelatedDecks(IReadOnlyList<SiteDeck> site, SiteDeck entry) => (
+  <nav className={DeckExplorerStyles.DxRelated} aria-label="This deck in the Grand Tour">
+    <Link className={$"{GameStyles.Btn} {DeckExplorerStyles.Btn} {GameStyles.Primary}"} to={DeckData.PlayLink(entry)}>
+      Play this deck
+    </Link>
+    {DeckPageModel.Related(site, entry).Select(d => (
+      <Link key={d.TileSet} className={DeckExplorerStyles.Chip} to={$"/deck/{d.Slug}"}>
+        {d.Name}
+      </Link>
+    ))}
+  </nav>
+);

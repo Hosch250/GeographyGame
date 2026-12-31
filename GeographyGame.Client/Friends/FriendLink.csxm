@@ -1,0 +1,24 @@
+/// <summary>The player's friend link, to copy or to replace.</summary>
+Node FriendLink(string code, bool busy, RunFriendChange run) {
+  var url = FriendsApi.InviteUrl(code);
+
+  async Task Copy() {
+    try {
+      await Window.Navigator.Clipboard.WriteText(url);
+    } catch (Exception e) {
+      throw new InvalidOperationException("Couldn't copy the link: select it and copy it yourself.", e);
+    }
+  }
+
+  return (
+    <>
+      <h3>Your friend link</h3>
+      <p>Whoever opens it can ask to be your friend; you still choose whether to accept. Make a new link to stop the old one working.</p>
+      <div className={FriendsStyles.FrLink}>
+        <input id="friend-link" type="text" readOnly value={url} aria-label="Your friend link" onFocus={e => e.Target!.As<HtmlInputElement>().Select()} />
+        <FriendsButton tone={AccountDialogStyles.Gold} onClick={() => run(Copy, "Friend link copied.")}>Copy link</FriendsButton>
+        <FriendsButton disabled={busy} onClick={() => run(FriendData.RenewInvite, "Made a new friend link. The old one no longer works.")}>New link</FriendsButton>
+      </div>
+    </>
+  );
+}

@@ -7,6 +7,7 @@
   --pp-soft: #b9c3d1;
   --pp-line: 232 238 247;
   --pp-link: #86aaf0;
+  --pp-good: #7fd0a8;
   /* how the pages sit on the page: a closed book's edge on navy, a tile's lift on cream */
   --pp-lift: 0 4px 0 #1a2c46, 0 18px 40px rgba(0, 0, 0, 0.4);
   display: grid;
@@ -29,6 +30,7 @@
   --pp-soft: #5f5a4c;
   --pp-line: 29 36 51;
   --pp-link: #4670b8;
+  --pp-good: #2f7a57;
   /* the same lift as a tile's (.gg .tile in Game.module.css) */
   --pp-lift: 0 2px 0 rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.25);
 }

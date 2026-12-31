@@ -1,6 +1,6 @@
 /// <summary>The replay of a won game, at `/&lt;game&gt;/replay`. A game that isn't won yet goes back to the game itself.</summary>
 [Lazy]
-public Node ReplayPage(string gameId) {
+public Node ReplayPage(Guid gameId) {
   var userId = UserHook.UseUser().Me?.UserId;
   var navigation = Routing.UseNavigation();
   var (replay, setReplay) = UseState<Replay?>(null);
@@ -9,10 +9,10 @@ public Node ReplayPage(string gameId) {
   UseEffect(async cancel => {
     if (userId is null) return;
     try {
-      var loaded = await ReplayCalls.GetReplay(gameId);
+      var loaded = await ReplayCalls.GetReplay(gameId.ToTinyUuid());
       if (!cancel.IsCancellationRequested) setReplay(loaded);
     } catch (Exception e) when (!cancel.IsCancellationRequested) {
-      if (e is ApiError { Status: 400 }) navigation.To($"/{gameId}", replace: true);
+      if (e is ApiError { Status: 400 }) navigation.To($"/{gameId.ToTinyUuid()}", replace: true);
       else setError(e as ApiError ?? new(0, e.Message));
     }
   }, [gameId, userId, navigation]);
@@ -115,7 +115,7 @@ Node ViewPicker(Replay replay, int? view, Action<int?> onView) {
         <span className={ReplayStyles.RplSegLabel}>Show</span>
         <span className={$"{GameStyles.Seg} {ReplayStyles.Seg}"} role="group" aria-label="Show">
           <button type="button" className={view is null ? GameStyles.On : ""} aria-pressed={view is null} onClick={() => onView(null)}>
-            👁Everything
+            👁 Everything
           </button>
           {replay.Players.Select((p, i) => (
             <button key={$"{i}"} type="button" className={view == i ? GameStyles.On : ""} aria-pressed={view == i} onClick={() => onView(i)}>

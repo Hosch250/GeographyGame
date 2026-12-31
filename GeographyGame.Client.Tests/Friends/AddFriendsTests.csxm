@@ -1,0 +1,26 @@
+public class AddFriendsTests {
+  private static Node Players => <SeenBy me={TestPlayers.Rowan}><AddFriends gameId="game"/></SeenBy>;
+
+  [Fact]
+  public async Task AsksAPlayer() {
+    var screen = new TestScreen()
+      .Stub(FriendData.InGame, _ => new GameFriends(true, [new(1, "Ash", FriendState.None, null), new(2, "Bea", FriendState.None, null)]))
+      .StubSave(FriendData.InGame);
+    screen.Render(Players);
+
+    (await screen.FindByRole("button", "Add Ash")).Click();
+
+    await screen.FindByText("Asked Ash to be friends.");
+    Assert.Null(screen.QueryByRole("button", "Add Ash"));
+    Assert.NotNull(screen.QueryByRole("button", "Add Bea"));
+  }
+
+  [Fact]
+  public void ShowsNothingForAGameThePlayerWasNotIn() {
+    var screen = new TestScreen().Stub(FriendData.InGame, _ => throw new ApiError(404, "Game not found"));
+    screen.Render(Players);
+
+    Assert.Null(screen.QueryByRole("group"));
+    Assert.Null(screen.QueryByRole("alert"));
+  }
+}

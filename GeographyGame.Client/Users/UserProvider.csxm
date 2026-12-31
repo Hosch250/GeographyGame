@@ -23,7 +23,9 @@ Node UserProvider(Children children) {
     if (me is null) return;
     setMe(me with { Name = name ?? me.Name, Color = color ?? me.Color });
     try {
-      await AccountApi.SaveProfile(name, color);
+      await AccountData.Current.UpdateAsync(
+        account => account with { Name = name ?? account.Name, Color = color ?? account.Color },
+        () => AccountApi.SaveProfile(name, color));
     } catch (Exception e) when (e is ApiError or HttpRequestException) { }
   }, [me]);
 
@@ -38,13 +40,14 @@ Node UserProvider(Children children) {
   var switchTo = UseCallback((Me account) => setMe(account), Deps.Once);
 
   // once the session has ended, /api/me makes the browser a new guest
-  var forget = UseCallback(async void () => {
+  var forget = UseCallback(async Task () => {
     try {
       await AccountApi.Logout();
     } catch (Exception e) when (e is ApiError or HttpRequestException) {
       // the session may already be gone; starting over as a guest is still right
     }
     Http.EndSession();
+    Query.Clear();
     setMe(null);
   }, Deps.Once);
 

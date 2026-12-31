@@ -1,176 +1,29 @@
-/// <summary>
-/// The account page's friends, for a signed-up player: requests waiting for an answer, friends (each opening their
-/// profile), requests sent, and the player's friend link. Each change is announced in the status line under it. The
-/// account page loads them (`useFriends`), so its tab can count the requests.
-/// </summary>
-Node FriendsSection(FriendsState state) {
-  var (friends, error, load) = state;
-  var (status, setStatus) = UseState<(string text, bool failed)>(("", false));
-  var (busy, setBusy) = UseState<string?>(null);
-  // the friend whose Remove was pressed once: a second press removes them
-  var (removing, setRemoving) = UseState<string?>(null);
+/// <summary>The account page's friends, for a signed-up player.</summary>
+Node FriendsSection() => (
+  <DataBoundary
+    loading={<FriendsCard><p>Loading your friends…</p></FriendsCard>}
+    failed={error => <FriendsCard><FriendsLoadError message={error.Message} /></FriendsCard>}
+  >
+    <FriendsList />
+  </DataBoundary>
+);
 
-  async Task Act(string key, Func<Task> work, string done) {
-    setBusy(key);
-    try {
-      await work();
-      await load();
-      setStatus((done, false));
-    } catch (Exception e) {
-      setStatus((e.Message, true));
-    } finally {
-      setBusy(null);
-      setRemoving(null);
-    }
-  }
-
-  async Task Copy(string code) {
-    try {
-      await Window.Navigator.Clipboard.WriteText(FriendsApi.InviteUrl(code));
-      setStatus(("Friend link copied.", false));
-    } catch {
-      setStatus(("Couldn't copy the link: select it and copy it yourself.", true));
-    }
-  }
-
-  return (
-    <section id="friends" className={$"{AccountStyles.AcctCard} {FriendsStyles.FrSection}"} aria-labelledby="friends-title">
-      <div className={AccountStyles.HistHead}>
-        <h2 id="friends-title">Friends{friends is not null ? $" · {friends.Friends.Count}" : ""}</h2>
-      </div>
-      {!string.IsNullOrEmpty(error) ? (
-        <p className={$"{FriendsStyles.FrStatus} {FriendsStyles.Error}"} role="alert">
-          {error}
-        </p>
-      ) : null}
-      {friends is null && string.IsNullOrEmpty(error) ? <p>Loading your friends…</p> : null}
-      {friends is not null ? (
-        <>
-          {friends.Incoming.Count > 0 ? (
-            <>
-              <h3>Asked to be your friend</h3>
-              <ul className={FriendsStyles.FrList}>
-                {friends.Incoming.Select(f => (
-                  <FriendRow key={f.Id} friend={f} note={$"Asked {LobbyFormat.ActiveAgo(f.Since)}"}>
-                    <button
-                      type="button"
-                      className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"}
-                      disabled={busy is not null}
-                      onClick={() => Act(f.Id, () => FriendsApi.Accept(f.Id), $"You and {f.Name} are friends now.")}
-                    >
-                      Accept
-                    </button>
-                    <button
-                      type="button"
-                      className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"}
-                      disabled={busy is not null}
-                      onClick={() => Act(f.Id, () => FriendsApi.Remove(f.Id), $"Declined {f.Name}'s request.")}
-                    >
-                      Decline
-                    </button>
-                  </FriendRow>
-                ))}
-              </ul>
-            </>
-          ) : null}
-
-          <h3>Your friends</h3>
-          {friends.Friends.Count != 0 ? (
-            <ul className={FriendsStyles.FrList}>
-              {friends.Friends.Select(f => (
-                <FriendRow key={f.Id} friend={f} note={$"Friends since {FriendFormat.DayText(f.Since)}"} link>
-                  {removing == f.Id ? (
-                    <>
-                      <button
-                        type="button"
-                        className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Danger}"}
-                        disabled={busy is not null}
-                        // the button pressed has gone: focus stays on the choice that replaced it
-                        autoFocus
-                        onClick={() => Act(f.Id, () => FriendsApi.Remove(f.Id), $"Removed {f.Name} from your friends.")}
-                      >
-                        Remove {f.Name}
-                      </button>
-                      <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} onClick={() => setRemoving(null)}>
-                        Keep
-                      </button>
-                    </>
-                  ) : (
-                    <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} disabled={busy is not null} onClick={() => setRemoving(f.Id)}>
-                      Remove
-                    </button>
-                  )}
-                </FriendRow>
-              ))}
-            </ul>
-          ) : (
-            <p className={AccountStyles.AcctEmpty}>No friends yet. Add the players you meet when a game ends, or send someone your friend link.</p>
-          )}
-
-          {friends.Outgoing.Count > 0 ? (
-            <>
-              <h3>Waiting for an answer</h3>
-              <ul className={FriendsStyles.FrList}>
-                {friends.Outgoing.Select(f => (
-                  <FriendRow key={f.Id} friend={f} note={$"Asked {LobbyFormat.ActiveAgo(f.Since)}"}>
-                    <button
-                      type="button"
-                      className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"}
-                      disabled={busy is not null}
-                      onClick={() => Act(f.Id, () => FriendsApi.Remove(f.Id), $"Took back your request to {f.Name}.")}
-                    >
-                      Take back
-                    </button>
-                  </FriendRow>
-                ))}
-              </ul>
-            </>
-          ) : null}
-
-          <h3>Your friend link</h3>
-          <p>Whoever opens it can ask to be your friend; you still choose whether to accept. Make a new link to stop the old one working.</p>
-          <div className={FriendsStyles.FrLink}>
-            <input id="friend-link" type="text" readOnly value={FriendsApi.InviteUrl(friends.InviteCode)} aria-label="Your friend link" onFocus={e => e.Target!.As<HtmlInputElement>().Select()} />
-            <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} onClick={() => Copy(friends.InviteCode)}>
-              Copy link
-            </button>
-            <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} disabled={busy is not null} onClick={() => Act("invite", FriendsApi.NewInvite, "Made a new friend link. The old one no longer works.")}>
-              New link
-            </button>
-          </div>
-        </>
-      ) : null}
-      <p className={$"{FriendsStyles.FrStatus} {(status.failed ? FriendsStyles.Error : "")}"} role="status">
-        {status.text}
-      </p>
-    </section>
-  );
-}
-
-Node FriendRow(Friend friend, string note, Children children, bool link = false) {
-  return (
-    <li className={FriendsStyles.FrRow}>
-      <FriendDot name={friend.Name} color={friend.Color} />
-      <div className={FriendsStyles.FrWho}>
-        {link ? <Link to={$"/friends/{friend.Id}"}>{friend.Name}</Link> : <b>{friend.Name}</b>}
-        <small>{note}</small>
-      </div>
-      {children}
-    </li>
-  );
-}
+Node FriendsLoadError(string message) => <p className={$"{FriendsStyles.FrStatus} {FriendsStyles.Error}"} role="alert">{message}</p>;
 
 /// <summary>For a guest: why there's no friends list, and the way to one.</summary>
-Node FriendsSignUp(Action onSignUp) {
-  return (
-    <section id="friends" className={$"{AccountStyles.AcctCard} {FriendsStyles.FrSection}"} aria-labelledby="friends-title">
-      <div className={AccountStyles.HistHead}>
-        <h2 id="friends-title">Friends</h2>
-      </div>
-      <p>Sign up to add the players you meet as friends and see each other's passports.</p>
-      <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} onClick={onSignUp}>
-        Sign up
-      </button>
-    </section>
-  );
-}
+Node FriendsSignUp(Action onSignUp) => (
+  <FriendsCard>
+    <p>Sign up to add the players you meet as friends and see each other's passports.</p>
+    <FriendsButton tone={AccountDialogStyles.Gold} onClick={onSignUp}>Sign up</FriendsButton>
+  </FriendsCard>
+);
+
+/// <summary>The card, with the number of friends in its title once it's known.</summary>
+Node FriendsCard(int? count = null, Children children) => (
+  <section id="friends" className={$"{AccountStyles.AcctCard} {FriendsStyles.FrSection}"} aria-labelledby="friends-title">
+    <div className={AccountStyles.HistHead}>
+      <h2 id="friends-title">Friends{count is null ? "" : $" · {count}"}</h2>
+    </div>
+    {children}
+  </section>
+);

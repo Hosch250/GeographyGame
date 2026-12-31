@@ -1,0 +1,25 @@
+/// <summary>Players for the tests, and what their pages need around them.</summary>
+internal static class TestPlayers {
+  public static readonly Me Rowan = new() { UserId = "rowan-id", Name = "Rowan", Username = "rowan" };
+
+  public static readonly Me Guest = new() { UserId = "guest-id", Name = "Rowan" };
+
+  public static Friend Friend(string name) => new(Id(name).ToTinyUuid(), name, "#4f7fd1", DateTimeOffset.Now.AddDays(-3));
+
+  /// <summary>A screen whose browser writes every date as "a date".</summary>
+  public static TestScreen Screen() => new TestScreen().Stub("Date", _ => new Dictionary<string, object?> {
+    ["toLocaleString"] = (Func<object?[], object?>)(_ => "a date"),
+  });
+
+  /// <summary>The same id for a name each time.</summary>
+  public static Guid Id(string name) => new(name[0], 0, 0, new byte[8]);
+
+  public static Account AccountOf(Me me) => new(
+    me.Name, "#f5b13d", DateTimeOffset.Now.AddYears(-1), me.Username, 4, 1, [], [], new([], [], new([], [], [])));
+}
+
+/// <summary>A page as `me` sees it.</summary>
+Node SeenBy(Me? me, Children children) {
+  var user = new UserContextValue { Me = me, SetName = _ => { }, SetColor = _ => { }, SwitchTo = _ => { }, Forget = () => Task.CompletedTask };
+  return <UserContext value={user}><Router>{children}</Router></UserContext>;
+}

@@ -1,0 +1,35 @@
+public class DeckExplorerPageTests {
+  private static readonly SiteDeck Peru = new(6, "peru", "per", Era.Now, "Peru", "country", "Mountains and coast", null, []);
+
+  private static TestScreen Screen(List<int> asked) => new TestScreen()
+    .Stub(DeckData.SiteDecks, [Peru])
+    .Stub(DeckData.Deck, tileSet => { asked.Add(tileSet); throw new ApiError(tileSet == 6 ? 500 : 404, "The database is having a nap."); });
+
+  [Fact]
+  public async Task FindsADeckByItsName() {
+    var asked = new List<int>();
+    var screen = Screen(asked);
+    screen.Render(<SeenBy me={null}><Suspense><DeckExplorerPage slug="peru"/></Suspense></SeenBy>);
+
+    await screen.FindByText("The database is having a nap.");
+    Assert.Equal([6], asked);
+  }
+
+  [Fact]
+  public async Task SaysThatADeckIsMissing() {
+    var asked = new List<int>();
+    var screen = Screen(asked);
+    screen.Render(<SeenBy me={null}><Suspense><DeckExplorerPage slug="atlantis"/></Suspense></SeenBy>);
+
+    await screen.FindByRole("heading", "Deck not found");
+    Assert.Empty(asked);
+  }
+
+  [Fact]
+  public async Task SaysThatANumberIsMissing() {
+    var screen = Screen([]);
+    screen.Render(<SeenBy me={null}><Suspense><DeckExplorerPage tileSet={9999}/></Suspense></SeenBy>);
+
+    await screen.FindByRole("heading", "Deck not found");
+  }
+}

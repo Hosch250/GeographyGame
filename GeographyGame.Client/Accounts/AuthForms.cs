@@ -25,6 +25,8 @@ public static class AuthForms {
 
   private static async Task<string> LogIn(string name, string password, Action<Me> switchTo) {
     var signed = await AccountApi.Login(name, password);
+    // what's loaded is the guest's
+    Query.Clear();
     switchTo(signed);
     return $"Welcome back, {Text.Or(signed.Name, signed.Username ?? name)}";
   }
@@ -34,6 +36,8 @@ public static class AuthForms {
     // with no name on the account (its save never got there), the server falls back to the username: keep the name played under
     var kept = me.Name.Trim();
     if (kept != "" && kept != signed.Name) _ = AccountApi.TrySaveName(kept);
+    // what's loaded says the player hasn't signed up
+    Query.Clear();
     switchTo(signed with { Name = Text.Or(kept, signed.Name), Color = me.Color ?? signed.Color });
     return $"You're signed up as {signed.Username}";
   }

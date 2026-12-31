@@ -1,0 +1,39 @@
+public class InvitePageTests {
+  private const string Code = "ashcode123456789";
+
+  private static TestScreen Screen(FriendState state) => new TestScreen()
+    .Stub(FriendData.Invite, _ => new FriendInvite("Ash", "#4f7fd1", state, state == FriendState.None ? null : TestPlayers.Friend("Ash").Id));
+
+  [Theory]
+  [InlineData(FriendState.None, "Ask Ash to be friends", "You asked Ash")]
+  [InlineData(FriendState.Received, "Accept Ash's request", "Ash is your friend")]
+  public async Task Asks(FriendState before, string button, string heading) {
+    var screen = Screen(before).StubSave(FriendData.Invite);
+    screen.Render(<SeenBy me={TestPlayers.Rowan}><InvitePage code={Code}/></SeenBy>);
+
+    (await screen.FindByRole("button", button)).Click();
+
+    await screen.FindByRole("heading", heading);
+    Assert.Null(screen.QueryByRole("alert"));
+  }
+
+  [Fact]
+  public async Task SaysWhyAskingFailed() {
+    var screen = Screen(FriendState.None).StubSave(FriendData.Invite, () => throw new ApiError(409, "You have 200 friends."));
+    screen.Render(<SeenBy me={TestPlayers.Rowan}><InvitePage code={Code}/></SeenBy>);
+
+    (await screen.FindByRole("button", "Ask Ash to be friends")).Click();
+
+    Assert.Equal("You have 200 friends.", (await screen.FindByRole("alert")).Text);
+    Assert.NotNull(screen.QueryByRole("button", "Ask Ash to be friends"));
+  }
+
+  [Fact]
+  public async Task AsksAGuestToSignUpFirst() {
+    var screen = Screen(FriendState.None);
+    screen.Render(<SeenBy me={TestPlayers.Guest}><InvitePage code={Code}/></SeenBy>);
+
+    await screen.FindByRole("button", "Sign up");
+    Assert.Null(screen.QueryByRole("button", "Ask Ash to be friends"));
+  }
+}

@@ -1,0 +1,40 @@
+/// <summary>A deck's page once it's loaded: what the deck is, its tiles, and what the picked one links to.</summary>
+Node DeckExplorer(DeckView deck, IReadOnlyList<SiteDeck> site, SiteDeck? entry) {
+  var game = UseMemo(() => DeckPageModel.DeckGame(deck), [deck]);
+  var session = UseMemo(() => ReplayModel.IdleSession(game), [game]);
+  var view = ViewStateHook.UseViewState();
+  var (search, setSearch) = UseState("");
+  var (selected, setSelected) = UseState<string?>(null);
+  var groups = UseMemo(() => DeckPageModel.GroupTiles(game, deck.Tiles, search), [game, deck.Tiles, search]);
+  var pick = UseMemo(() => deck.Tiles.FirstOrDefault(t => t.Iso == selected), [deck.Tiles, selected]);
+  var name = DeckPageModel.DeckName(deck);
+
+  UseEffect(() => {
+    Document.Title = $"{name} deck · Geo.Games";
+  }, [name]);
+
+  void Select(string? iso) {
+    setSelected(iso);
+    if (iso is not null) Document.GetElementById($"dx-{iso}")?.ScrollIntoView(block: "nearest", behavior: "smooth");
+  }
+
+  return (
+    <GameSessionContext value={session}>
+      <HoverIsoProvider>
+        <div className={$"gg {DeckExplorerStyles.DxPage}"}>
+          <DeckHeader deck={deck} site={site} entry={entry} search={search} onSearch={text => setSearch(text)} />
+          <main className={DeckExplorerStyles.DxMain}>
+            <div className={DeckExplorerStyles.DxGroups}>
+              {groups.Count == 0 ? <p className={DeckExplorerStyles.DxNone}>No place in this deck matches “{search}”.</p> : null}
+              {groups.Select(group => <DeckTileGroup key={group.Name} group={group} pick={pick} width={view == ViewState.Mobile ? 84 : 100} onSelect={Select} />)}
+            </div>
+            <aside className={$"{GameStyles.Glass} {DeckExplorerStyles.DxSide} {(pick is not null ? DeckExplorerStyles.Open : "")}"} aria-live="polite">
+              {pick is not null ? <PickedTile tile={pick} onSelect={Select} /> : <p className={DeckExplorerStyles.DxHint}>Pick a tile to see what it links to.</p>}
+            </aside>
+          </main>
+        </div>
+        <GamePlaceSheet view={view} />
+      </HoverIsoProvider>
+    </GameSessionContext>
+  );
+}

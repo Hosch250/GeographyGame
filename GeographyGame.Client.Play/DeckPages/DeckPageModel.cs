@@ -75,4 +75,11 @@ public static class DeckPageModel {
       .ThenBy(g => g.Name, StringComparer.CurrentCulture)
       .ToList();
   }
+
+  /// <summary>The decks a deck sits under and the ones under it, in its era.</summary>
+  public static IEnumerable<SiteDeck> Related(IReadOnlyList<SiteDeck> site, SiteDeck entry) {
+    var up = entry.Parents.Select(id => site.FirstOrDefault(d => d.Id == id && d.Era == entry.Era) ?? site.FirstOrDefault(d => d.Id == id));
+    var down = site.Where(d => d.Era == entry.Era && d.Parents.Contains(entry.Id));
+    return up.OfType<SiteDeck>().Concat(down);
+  }
 }

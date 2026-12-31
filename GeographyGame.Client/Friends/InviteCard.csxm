@@ -1,0 +1,62 @@
+/// <summary>Whose the link is, where the player stands with them, and what the player can do about it.</summary>
+Node InviteCard(string code, bool signedUp, Action<AuthMode> onAuth) {
+  var invite = UseTask(FriendData.Invite, code);
+  var (error, setError) = UseState<string?>(null);
+  var (busy, setBusy) = UseState(false);
+  UseEffect(() => { Document.Title = $"Be friends with {invite.Name} · Geo.Games"; }, [invite.Name]);
+
+  async Task Ask() {
+    setBusy(true);
+    setError(null);
+    try {
+      await FriendData.AskByInvite(code);
+    } catch (Exception e) {
+      setError(e.Message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <>
+      <div className={FriendsStyles.FrHead}>
+        <FriendDot name={invite.Name} color={invite.Color} />
+        <h1 id="invite-title" className={FriendsStyles.FrName}>
+          {InviteText.Heading(invite)}
+        </h1>
+      </div>
+      <p role="status">{InviteText.Message(invite, signedUp)}</p>
+      <div className={FriendsStyles.FrActs}>
+        {invite.State == FriendState.None && signedUp ? (
+          <FriendsButton tone={AccountDialogStyles.Gold} disabled={busy} onClick={Ask}>
+            Ask {invite.Name} to be friends
+          </FriendsButton>
+        ) : null}
+        {invite.State == FriendState.Received && signedUp ? (
+          <FriendsButton tone={AccountDialogStyles.Gold} disabled={busy} onClick={Ask}>
+            Accept {invite.Name}'s request
+          </FriendsButton>
+        ) : null}
+        {invite.State == FriendState.Friends && !string.IsNullOrEmpty(invite.FriendId) ? (
+          <Link className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} to={$"/friends/{invite.FriendId}"}>
+            See {invite.Name}'s passport
+          </Link>
+        ) : null}
+        {!signedUp && invite.State != FriendState.Self ? (
+          <>
+            <FriendsButton tone={AccountDialogStyles.Gold} onClick={() => onAuth(AuthMode.Register)}>
+              Sign up
+            </FriendsButton>
+            <FriendsButton onClick={() => onAuth(AuthMode.Login)}>
+              Log in
+            </FriendsButton>
+          </>
+        ) : null}
+        <Link className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} to="/">
+          Go to the game
+        </Link>
+      </div>
+      <InviteError error={error} />
+    </>
+  );
+}

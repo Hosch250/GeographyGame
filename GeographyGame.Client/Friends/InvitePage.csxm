@@ -1,131 +1,40 @@
-using static GeographyGame.Client.Friends.InvitePageParts;
-
 /// <summary>
 /// What a friend link opens: whose it is, and a button to ask them to be friends. A guest signs up or logs in here
 /// first, then asks.
 /// </summary>
 Node InvitePage(string code) {
-  var me = UserHook.UseUser().Me;
-  var (invite, setInvite) = UseState<FriendInvite?>(null);
-  var (error, setError) = UseState<string?>(null);
-  var (busy, setBusy) = UseState(false);
+  var username = UserHook.UseUser().Me?.Username;
   var (auth, setAuth) = UseState<AuthMode?>(null);
-  var signedUp = me?.Username is not null;
-
-  // the state depends on who's looking, so it loads again once a guest signs in
-  UseEffect(async cancel => {
-    if (me is null) return;
-    try {
-      var loaded = await FriendsApi.Invite(code);
-      if (!cancel.IsCancellationRequested) setInvite(loaded);
-    } catch (Exception e) when (!cancel.IsCancellationRequested) {
-      setError(e.Message);
-    }
-  }, [code, me]);
-
-  UseEffect(() => {
-    Document.Title = invite is not null ? $"Be friends with {invite.Name} · Geo.Games" : "A friend link · Geo.Games";
-  }, [invite]);
-
-  async Task Ask() {
-    setBusy(true);
-    try {
-      var result = await FriendsApi.AskByInvite(code);
-      setInvite(i => i is null ? null : i with { State = result.State, FriendId = result.FriendId });
-    } catch (Exception e) {
-      setError(e.Message);
-    } finally {
-      setBusy(false);
-    }
-  }
-
   return (
     <main id="main" className={$"{AccountStyles.Acct} {FriendsStyles.FrInvite}"}>
       <section className={$"{AccountStyles.Paper} {FriendsStyles.FrCard}"} aria-labelledby="invite-title">
-        {invite is null ? (
-          <h1 id="invite-title" className={FriendsStyles.FrName}>
-            {error is not null ? "This friend link doesn't work" : "Opening the friend link…"}
-          </h1>
-        ) : (
-          <>
-            <div className={FriendsStyles.FrHead}>
-              <FriendDot name={invite.Name} color={invite.Color} />
-              <h1 id="invite-title" className={FriendsStyles.FrName}>
-                {Heading(invite)}
-              </h1>
-            </div>
-            <p role="status">{Message(invite, signedUp)}</p>
-            <div className={FriendsStyles.FrActs}>
-              {invite.State == FriendState.None && signedUp ? (
-                <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} disabled={busy} onClick={Ask}>
-                  Ask {invite.Name} to be friends
-                </button>
-              ) : null}
-              {invite.State == FriendState.Received && signedUp ? (
-                <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} disabled={busy} onClick={Ask}>
-                  Accept {invite.Name}'s request
-                </button>
-              ) : null}
-              {invite.State == FriendState.Friends && !string.IsNullOrEmpty(invite.FriendId) ? (
-                <Link className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} to={$"/friends/{invite.FriendId}"}>
-                  See {invite.Name}'s passport
-                </Link>
-              ) : null}
-              {!signedUp && invite.State != FriendState.Self ? (
-                <>
-                  <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn} {AccountDialogStyles.Gold}"} onClick={() => setAuth(AuthMode.Register)}>
-                    Sign up
-                  </button>
-                  <button type="button" className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} onClick={() => setAuth(AuthMode.Login)}>
-                    Log in
-                  </button>
-                </>
-              ) : null}
-              <Link className={$"{AccountDialogStyles.Abtn} {FriendsStyles.Abtn}"} to="/">
-                Go to the game
-              </Link>
-            </div>
-          </>
-        )}
-        {error is not null ? (
-          <p className={$"{FriendsStyles.FrStatus} {FriendsStyles.Error}"} role="alert">
-            {error}
-          </p>
-        ) : null}
+        {/* keyed so that someone who logs in after an error, or opens another link, starts over */}
+        <DataBoundary
+          key={(code, username)}
+          loading={<InviteMessage title="Opening the friend link…" />}
+          failed={error => <InviteMessage title="This friend link doesn't work" error={error.Message} />}
+        >
+          <InviteCard code={code} signedUp={username is not null} onAuth={mode => setAuth(mode)} />
+        </DataBoundary>
       </section>
       <AuthDialog key={auth?.ToString() ?? "closed"} open={auth is not null} mode={auth ?? AuthMode.Register} onDone={_ => setAuth(null)} onClose={() => setAuth(null)} />
     </main>
   );
 }
 
-public static class InvitePageParts {
-  public static string Heading(FriendInvite invite) {
-    switch (invite.State) {
-      case FriendState.Self:
-        return "This is your friend link";
-      case FriendState.Friends:
-        return $"{invite.Name} is your friend";
-      case FriendState.Sent:
-        return $"You asked {invite.Name}";
-      default:
-        return $"Be friends with {invite.Name}?";
-    }
-  }
-
-  public static string Message(FriendInvite invite, bool signedUp) {
-    switch (invite.State) {
-      case FriendState.Self:
-        return "Send it to someone you've played with, so they can ask to be your friend.";
-      case FriendState.Friends:
-        return $"You and {invite.Name} are friends.";
-      case FriendState.Sent:
-        return $"You asked {invite.Name} to be friends. They'll see it on their account page.";
-      case FriendState.Received:
-        return $"{invite.Name} has already asked to be your friend.";
-      default:
-        return signedUp
-          ? $"{invite.Name} sent you their friend link. Friends can see each other's stats, stamps and games."
-          : $"{invite.Name} sent you their friend link. Sign up or log in to ask them to be friends.";
-    }
-  }
+/// <summary>While the link opens, or when it can't.</summary>
+Node InviteMessage(string title, string? error = null) {
+  UseEffect(() => { Document.Title = "A friend link · Geo.Games"; }, Deps.Once);
+  return (
+    <>
+      <h1 id="invite-title" className={FriendsStyles.FrName}>{title}</h1>
+      <InviteError error={error} />
+    </>
+  );
 }
+
+Node InviteError(string? error) => error is null ? null : (
+  <p className={$"{FriendsStyles.FrStatus} {FriendsStyles.Error}"} role="alert">
+    {error}
+  </p>
+);

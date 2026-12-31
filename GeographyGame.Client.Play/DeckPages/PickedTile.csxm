@@ -1,0 +1,32 @@
+/// <summary>The picked tile: its kind, its copies and every place it links to, each a button that picks that place.</summary>
+Node PickedTile(Tile tile, Action<string?> onSelect) {
+  var game = GameSessionHook.UseGame();
+  var info = GameGeo.GamePlaceInfo(game, tile);
+  var kind = game.Route is not null ? TripRules.TripKind(game.Route, tile) : game.Destination is not null ? DestinationRules.DayKind(game.Destination, tile) : info.Subregion.Name;
+  var names = tile.BordersISOs.Select(iso => (iso, name: GameGeo.GamePlaceName(game, iso))).OrderBy(n => n.name, StringComparer.CurrentCulture).ToList();
+  return (
+    <>
+      <div className={DeckExplorerStyles.DxPickHead}>
+        <h2>{info.Name}</h2>
+        <button type="button" className={$"{GameStyles.Btn} {DeckExplorerStyles.Btn} {DeckExplorerStyles.DxClose}"} aria-label="Clear the pick" onClick={() => onSelect(null)}>
+          ✕
+        </button>
+      </div>
+      <p className={DeckExplorerStyles.DxKind}>
+        {kind}
+        {!string.IsNullOrEmpty(kind) ? " · " : null}
+        {tile.CountInDeck == 1 ? "1 copy" : $"{tile.CountInDeck} copies"}
+      </p>
+      <h3>Links to {names.Count == 1 ? "1 place" : $"{names.Count} places"}</h3>
+      <ul className={DeckExplorerStyles.DxLinks}>
+        {names.Select(n => (
+          <li key={n.iso}>
+            <button type="button" className={DeckExplorerStyles.Chip} onClick={() => onSelect(n.iso)}>
+              {n.name}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}

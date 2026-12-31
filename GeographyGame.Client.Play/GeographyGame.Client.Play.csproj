@@ -10,8 +10,11 @@
     <RootNamespace>GeographyGame.Client</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Fibra.Sdk" Version="0.3.0" />
-    <PackageReference Include="Fibra.Router" Version="0.3.0" />
+    <InternalsVisibleTo Include="GeographyGame.Client.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Fibra.Sdk" Version="0.5.0" />
+    <PackageReference Include="Fibra.Router" Version="0.5.0" />
     <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.0" />
     <ProjectReference Include="../GeographyGame.Client.Shared/GeographyGame.Client.Shared.csproj" />
   </ItemGroup>

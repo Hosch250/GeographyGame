@@ -1,8 +1,8 @@
 /// <summary>
 /// The account page's tabs, as the ARIA tabs pattern has them: arrow keys, Home and End move between the tabs and
-/// open the one they land on; Tab moves on into the open panel. `requests` badges the Friends tab.
+/// open the one they land on; Tab moves on into the open panel. `friendsBadge` goes on the Friends tab.
 /// </summary>
-Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, int requests, Children children) {
+Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, Node? friendsBadge, Children children) {
   var buttons = UseRef(new Dictionary<AccountTab, HtmlButtonElement>());
 
   var shown = AccountTabsParts.Tabs.First(t => t.tab == tab);
@@ -34,12 +34,7 @@ Node AccountTabs(AccountTab tab, Action<AccountTab> onTab, int requests, Childre
             onClick={() => onTab(t.tab)}
           >
             {t.label}
-            {t.tab == AccountTab.Friends && requests > 0 ? (
-              <span className={AccountTabsStyles.AcctTabBadge}>
-                {requests}
-                <span className={ControlsStyles.VisuallyHidden}> {requests == 1 ? "request" : "requests"}</span>
-              </span>
-            ) : null}
+            {t.tab == AccountTab.Friends ? friendsBadge : null}
           </button>
         ))}
       </div>

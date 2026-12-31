@@ -1,6 +1,6 @@
 # Notes from the move to Fibra
 
-The client was rewritten from the React app in December 2026, on .NET 11 and Fibra 0.1.0 (built from Fibra's commit `b7faa71`). It now uses 0.3.0 from nuget.org. It started from the React code, not from an earlier port, and has the React app's changes up to its commit `f82487d`. The rewrite used only Fibra's skill, the metadata of its packages and compiler errors. It never needed Fibra's source, but whoever did it had worked on Fibra before, so this isn't a clean test of the skill.
+The client was rewritten from the React app in December 2026, on .NET 11 and Fibra 0.1.0 (built from Fibra's commit `b7faa71`). It now uses 0.5.0 from nuget.org. It started from the React code, not from an earlier port, and has the React app's changes up to its commit `f82487d`. The rewrite used only Fibra's skill, the metadata of its packages and compiler errors. It never needed Fibra's source, but whoever did it had worked on Fibra before, so this isn't a clean test of the skill.
 
 These notes are for whoever works on Fibra or its skills. The client is now three projects: `GeographyGame.Client`, `GeographyGame.Client.Play` with the pages that load on demand, and `GeographyGame.Client.Shared` for both. The paths below are in one of them.
 

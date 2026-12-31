@@ -1,7 +1,7 @@
 /// <summary>A game, from its waiting room to who won.</summary>
 [Lazy]
-public Node GamePage(string gameId) {
-  var session = GameSessionHook.UseGameSession(gameId);
+public Node GamePage(Guid gameId) {
+  var session = GameSessionHook.UseGameSession(gameId.ToTinyUuid());
   return (
     <main className="gg">
       {session.Game is { } game ? (

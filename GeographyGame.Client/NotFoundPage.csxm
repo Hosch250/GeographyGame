@@ -1,0 +1,7 @@
+/// <summary>For an address that isn't a page. A game that doesn't exist has an address like any other; the game page says so.</summary>
+Node NotFoundPage() => (
+  <main id="main" className={NotFoundPageStyles.NotFound}>
+    <h1>Page not found</h1>
+    <p>Check the link, or <Link to="/">start a new game from the lobby</Link>.</p>
+  </main>
+);

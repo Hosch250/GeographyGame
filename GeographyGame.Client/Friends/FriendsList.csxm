@@ -1,0 +1,65 @@
+/// <summary>Runs a change to the friends and announces that it's done, or why it failed.</summary>
+public delegate Task RunFriendChange(Func<Task> change, string done);
+
+/// <summary>
+/// Requests waiting for an answer, friends (each opening their profile), requests sent, and the player's friend link.
+/// Each change shows at once, and is announced in the status line under it when it's saved.
+/// </summary>
+Node FriendsList() {
+  var friends = UseTask(FriendData.List);
+  var (status, setStatus) = UseState<(string text, bool failed)>(("", false));
+  var (busy, setBusy) = UseState(false);
+
+  async Task Run(Func<Task> change, string done) {
+    setBusy(true);
+    try {
+      await change();
+      setStatus((done, false));
+    } catch (Exception e) {
+      setStatus((e.Message, true));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <FriendsCard count={friends.Friends.Count}>
+      <RequestsReceived friends={friends.Incoming} busy={busy} run={Run} />
+      <CurrentFriends friends={friends.Friends} busy={busy} run={Run} />
+      <RequestsSent friends={friends.Outgoing} busy={busy} run={Run} />
+      <FriendLink code={friends.InviteCode} busy={busy} run={Run} />
+      <p className={$"{FriendsStyles.FrStatus} {(status.failed ? FriendsStyles.Error : "")}"} role="status">
+        {status.text}
+      </p>
+    </FriendsCard>
+  );
+}
+
+Node RequestsReceived(IReadOnlyList<Friend> friends, bool busy, RunFriendChange run) => friends.Count == 0 ? null : (
+  <>
+    <h3>Asked to be your friend</h3>
+    <ul className={FriendsStyles.FrList}>
+      {friends.Select(f => (
+        <FriendRow key={f.Id} friend={f} note={$"Asked {LobbyFormat.ActiveAgo(f.Since)}"}>
+          <FriendsButton tone={AccountDialogStyles.Gold} disabled={busy} onClick={() => run(() => FriendData.Accept(f), $"You and {f.Name} are friends now.")}>
+            Accept
+          </FriendsButton>
+          <FriendsButton disabled={busy} onClick={() => run(() => FriendData.Remove(f), $"Declined {f.Name}'s request.")}>Decline</FriendsButton>
+        </FriendRow>
+      ))}
+    </ul>
+  </>
+);
+
+Node RequestsSent(IReadOnlyList<Friend> friends, bool busy, RunFriendChange run) => friends.Count == 0 ? null : (
+  <>
+    <h3>Waiting for an answer</h3>
+    <ul className={FriendsStyles.FrList}>
+      {friends.Select(f => (
+        <FriendRow key={f.Id} friend={f} note={$"Asked {LobbyFormat.ActiveAgo(f.Since)}"}>
+          <FriendsButton disabled={busy} onClick={() => run(() => FriendData.Remove(f), $"Took back your request to {f.Name}.")}>Take back</FriendsButton>
+        </FriendRow>
+      ))}
+    </ul>
+  </>
+);

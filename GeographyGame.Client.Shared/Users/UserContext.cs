@@ -8,15 +8,15 @@ public sealed record UserContextValue {
   /// <summary>Play as this account from now on (after signing up or logging in).</summary>
   public required Action<Me> SwitchTo { get; init; }
   /// <summary>Log out, or forget a guest: this browser starts over as a new guest.</summary>
-  public required Action Forget { get; init; }
+  public required Func<Task> Forget { get; init; }
 }
 
 public sealed partial class UserContext : Context<UserContextValue> {
-  public static UserContextValue Default => new() { SetName = Missing, SetColor = Missing, SwitchTo = Missing, Forget = Missing };
+  public static UserContextValue Default => new() { SetName = Missing, SetColor = Missing, SwitchTo = Missing, Forget = () => throw NoProvider };
 
-  private static void Missing() => throw new InvalidOperationException("UserProvider is missing");
+  private static InvalidOperationException NoProvider => new("UserProvider is missing");
 
-  private static void Missing<T>(T value) => Missing();
+  private static void Missing<T>(T value) => throw NoProvider;
 }
 
 public static class UserHook {

@@ -310,10 +310,13 @@
 /* ---------- Desktop: map-first ---------- */
 /* rows: brand / free space / dock. The right column stops above the dock, which spans the full width. */
 :global(.gg) .desk { inset: 20px 24px; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto minmax(0, 1fr) auto; gap: 16px; }
-:global(.gg) .desk .d-brand { grid-column: 1; grid-row: 1; justify-self: start; display: flex; align-items: center; gap: 18px; padding: 8px 10px 8px 16px; }
+:global(.gg) .desk .d-brand { grid-column: 1; grid-row: 1; justify-self: start; align-self: start; display: flex; align-items: center; gap: 18px; padding: 8px 10px 8px 16px; }
 :global(.gg) .desk .d-left { grid-column: 1; grid-row: 2; }
 :global(.gg) .desk.left .d-left { grid-row: 2 / span 2; }
 :global(.gg) .desk .d-status { grid-column: 2; grid-row: 1; justify-self: center; align-self: start; max-width: 100%; }
+/* the replay link goes under the text where there's no room beside it */
+:global(.gg) .desk .status.won { flex-wrap: wrap; justify-content: center; }
+:global(.gg) .desk .status.won [role="status"] { flex: 1 1 140px; }
 :global(.gg) .desk .d-right { grid-column: 3; grid-row: 1 / span 2; align-items: stretch; min-width: 0; }
 :global(.gg) .desk.left .d-right { grid-row: 1 / span 3; }
 :global(.gg) .desk .d-piles { padding: 16px 18px; display: grid; gap: 14px; justify-items: start; }

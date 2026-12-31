@@ -1,116 +1,48 @@
 /// <summary>
 /// The player's account: a passport-style ID card with their name and colour, their stats, a stamp for every deck
 /// they've finished a game on, and their recent games. Works for guests too, who can sign up from here to keep it all.
+/// The dialogs and the toast stay while the account loads, as it does for whoever signed in with one of them.
 /// </summary>
 Node AccountPage() {
   var user = UserHook.UseUser();
   var me = user.Me;
-  var (account, setAccount, error, clear, reload) = AccountHook.UseAccount();
   var (dialog, setDialog) = UseState<AccountDialogKind?>(null);
   var (toast, setToast) = UseState<string?>(null);
-  var hash = Routing.UseAddress().Hash;
-  var navigation = Routing.UseNavigation();
-  var friends = FriendsHook.UseFriends(account?.Username is not null);
-  // the open tab is in the address, so a friend's page can link back to /account#friends
-  var tab = hash == "friends" ? AccountTab.Friends : AccountTab.Passport;
-  void OnTab(AccountTab next) => navigation.To(next == AccountTab.Friends ? "/account#friends" : "/account", replace: true);
-
-  // the end-of-game card links to #achievements, which only exists once the account has loaded
-  var loaded = account is not null;
-  UseEffect(() => {
-    if (loaded && hash == "achievements") Document.GetElementById("achievements")?.ScrollIntoView(block: "start");
-  }, [loaded, hash]);
-
   var dismissToast = UseCallback(() => setToast(null), Deps.Once);
 
-  if (!string.IsNullOrEmpty(error)) {
-    return (
-      <main id="main" className={AccountStyles.Acct}>
-        <p className={AccountStyles.AcctError} role="alert">
-          {error}
-        </p>
-      </main>
-    );
-  }
-  if (account is null || me is null) {
-    return (
-      <main id="main" className={AccountStyles.Acct}>
-        <p className={AccountStyles.AcctLoading}>Loading your account…</p>
-      </main>
-    );
-  }
-
-  var name = me.Name.Trim();
-  var color = me.Color ?? account.Color ?? AccountApi.Colors[0];
-  void PickColor(string c) {
-    user.SetColor(c);
-    setAccount.Update(a => (a is not null ? a with { Color = c } : a));
-  }
-  var visa = <VisaPanel username={account.Username} onOpen={kind => setDialog(kind)} />;
-  Node ForgetButton(string where) => (account.Username is null ? (
-      <button type="button" className={$"{AccountStyles.AcctForget} {where}"} onClick={() => setDialog(AccountDialogKind.Forget)}>
-        Forget me on this device
-      </button>
-    ) : null);
-
   return (
-    <main id="main" className={AccountStyles.Acct}>
-      <div className={AccountStyles.AcctSide}>
-        <PassportCard
-          account={account}
-          name={name}
-          color={color}
-          onEditName={() => setDialog(AccountDialogKind.Name)}
-          onPickColor={PickColor}
-          visa={visa}
-        />
-        {ForgetButton(AccountStyles.DeskOnly)}
-      </div>
-
-      <div className={AccountStyles.AcctMain}>
-        <h1>Your account</h1>
-        <AccountTabs tab={tab} onTab={OnTab} requests={friends.Friends?.Incoming.Count ?? 0}>
-          {tab == AccountTab.Passport ? (
-            <>
-              <AccountStats account={account} />
-              <div className={AccountStyles.AcctCols}>
-                <StampBook stamps={account.Stamps} achievements={account.Achievements} />
-                <RecentGames games={account.Games} />
-              </div>
-              <AchievementsSection achievements={account.Achievements} />
-            </>
-          ) : account.Username is not null ? (
-            <FriendsSection state={friends} />
-          ) : (
-            <FriendsSignUp onSignUp={() => setDialog(AccountDialogKind.Register)} />
-          )}
-        </AccountTabs>
-      </div>
-
-      <section className={$"{AccountStyles.Paper} {AccountStyles.AcctId} {AccountStyles.MobOnly}"} aria-label={account.Username is not null ? "Signed in" : "Sign up"}>
-        {visa}
-      </section>
-      {ForgetButton(AccountStyles.MobOnly)}
-
+    <>
+      {me is null ? <AccountMessage /> : (
+        // keyed so that an error doesn't outlast the player it was for
+        <DataBoundary key={(me.UserId, me.Username)} loading={<AccountMessage />} failed={error => <AccountMessage error={error.Message} />}>
+          <AccountOverview me={me} onOpen={kind => setDialog(kind)} />
+        </DataBoundary>
+      )}
       <AccountDialogs
         open={dialog}
-        name={me.Name}
-        username={account.Username}
+        name={me?.Name ?? ""}
+        username={me?.Username}
         onSaveName={user.SetName}
-        onLeave={message => {
-          clear();
-          user.Forget();
+        onLeave={async message => {
+          await user.Forget();
           setToast(message);
         }}
-        onAuthDone={(mode, message) => {
-          // a new sign-in is a different account; a changed password isn't
-          if (mode != AuthMode.Password) reload();
+        onAuthDone={(_, message) => {
           setDialog(null);
           setToast(message);
         }}
         onClose={() => setDialog(null)}
       />
       <Toast message={toast} onDismiss={dismissToast} ms={2400} />
-    </main>
+    </>
   );
 }
+
+/// <summary>While the account loads, or when it can't.</summary>
+Node AccountMessage(string? error = null) => (
+  <main id="main" className={AccountStyles.Acct}>
+    <p className={error is not null ? AccountStyles.AcctError : AccountStyles.AcctLoading} role={error is not null ? "alert" : null}>
+      {error ?? "Loading your account…"}
+    </p>
+  </main>
+);

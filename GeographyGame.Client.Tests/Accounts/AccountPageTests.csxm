@@ -1,0 +1,40 @@
+public class AccountPageTests {
+  private static Node Page(Me? me) => <SeenBy me={me}><AccountPage/></SeenBy>;
+
+  [Fact]
+  public async Task BadgeCountsTheRequests() {
+    var screen = TestPlayers.Screen()
+      .Stub(AccountData.Current, TestPlayers.AccountOf(TestPlayers.Rowan))
+      .Stub(FriendData.List, new FriendsView([], [TestPlayers.Friend("Ash"), TestPlayers.Friend("Bea")], [], "code1"));
+    screen.Render(Page(TestPlayers.Rowan));
+
+    // the stylesheet, which tests don't load, puts the space between them
+    await screen.FindByRole("tab", "Friends2 requests");
+    Assert.Empty(screen.Warnings);
+  }
+
+  [Fact]
+  public async Task GuestHasNoFriendsToLoad() {
+    var loads = 0;
+    var screen = TestPlayers.Screen()
+      .Stub(AccountData.Current, TestPlayers.AccountOf(TestPlayers.Guest))
+      .Stub(FriendData.List, () => { loads++; throw new ApiError(403, "Sign up to add friends."); });
+    Window.Location.Href = "/account#friends";
+    screen.Render(Page(TestPlayers.Guest));
+
+    await screen.FindByText(text => text.StartsWith("Sign up to add the players you meet"));
+    Assert.Equal(0, loads);
+  }
+
+  [Fact]
+  public async Task AccountStaysWhenTheFriendsDoNotLoad() {
+    var screen = TestPlayers.Screen()
+      .Stub(AccountData.Current, TestPlayers.AccountOf(TestPlayers.Rowan))
+      .Stub(FriendData.List, () => throw new ApiError(500, "The database is having a nap."));
+    screen.Render(Page(TestPlayers.Rowan));
+
+    await screen.FindByRole("heading", "Your account");
+    Assert.NotNull(screen.QueryByRole("tab", "Friends"));
+    Assert.Null(screen.QueryByRole("alert"));
+  }
+}

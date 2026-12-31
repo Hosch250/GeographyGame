@@ -1,0 +1,46 @@
+/// <summary>The player's friends. Removing one takes a second press.</summary>
+Node CurrentFriends(IReadOnlyList<Friend> friends, bool busy, RunFriendChange run) {
+  // the friend whose Remove was pressed once
+  var (removing, setRemoving) = UseState<string?>(null);
+
+  async Task Remove(Friend friend) {
+    await run(() => FriendData.Remove(friend), $"Removed {friend.Name} from your friends.");
+    setRemoving(null);
+  }
+
+  return (
+    <>
+      <h3>Your friends</h3>
+      {friends.Count == 0 ? (
+        <p className={AccountStyles.AcctEmpty}>No friends yet. Add the players you meet when a game ends, or send someone your friend link.</p>
+      ) : (
+        <ul className={FriendsStyles.FrList}>
+          {friends.Select(f => (
+            <FriendRow key={f.Id} friend={f} note={$"Friends since {FriendFormat.DayText(f.Since)}"} link>
+              {removing == f.Id ? (
+                <>
+                  {/* the button pressed has gone: focus stays on the choice that replaced it */}
+                  <FriendsButton tone={AccountDialogStyles.Danger} disabled={busy} autoFocus onClick={() => Remove(f)}>Remove {f.Name}</FriendsButton>
+                  <FriendsButton onClick={() => setRemoving(null)}>Keep</FriendsButton>
+                </>
+              ) : (
+                <FriendsButton disabled={busy} onClick={() => setRemoving(f.Id)}>Remove</FriendsButton>
+              )}
+            </FriendRow>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
+Node FriendRow(Friend friend, string note, Children children, bool link = false) => (
+  <li className={FriendsStyles.FrRow}>
+    <FriendDot name={friend.Name} color={friend.Color} />
+    <div className={FriendsStyles.FrWho}>
+      {link ? <Link to={$"/friends/{friend.Id}"}>{friend.Name}</Link> : <b>{friend.Name}</b>}
+      <small>{note}</small>
+    </div>
+    {children}
+  </li>
+);

@@ -1,30 +1,29 @@
 /// <summary>A friend's passport, as only their friends can see it: stats, stamps, achievements and recent finished games.</summary>
-Node FriendProfilePage(string friendId) {
-  var (friend, setFriend) = UseState<Account?>(null);
-  var (error, setError) = UseState<string?>(null);
+Node FriendProfilePage(Guid friendId) {
+  var username = UserHook.UseUser().Me?.Username;
+  return (
+    // keyed so that someone who logs in after an error, or opens another friend, starts over
+    <DataBoundary key={(friendId, username)} loading={<FriendProfileMessage />} failed={error => <FriendProfileMessage error={error.Message} />}>
+      <FriendProfile friendId={friendId} />
+    </DataBoundary>
+  );
+}
 
-  UseEffect(async cancel => {
-    try {
-      var loaded = await FriendsApi.Profile(friendId);
-      if (!cancel.IsCancellationRequested) setFriend(loaded);
-    } catch (Exception e) when (!cancel.IsCancellationRequested) {
-      setError(e.Message);
-    }
-  }, [friendId]);
+/// <summary>While the passport loads, or when it can't.</summary>
+Node FriendProfileMessage(string? error = null) {
+  UseEffect(() => { Document.Title = "A friend's passport · Geo.Games"; }, Deps.Once);
+  return (
+    <main id="main" className={AccountStyles.Acct}>
+      <p className={error is not null ? AccountStyles.AcctError : AccountStyles.AcctLoading} role={error is not null ? "alert" : null}>
+        {error ?? "Loading your friend's passport…"}
+      </p>
+    </main>
+  );
+}
 
-  UseEffect(() => {
-    Document.Title = friend is not null ? $"{friend.Name}'s passport · Geo.Games" : "A friend's passport · Geo.Games";
-  }, [friend]);
-
-  if (error is not null || friend is null) {
-    return (
-      <main id="main" className={AccountStyles.Acct}>
-        <p className={error is not null ? AccountStyles.AcctError : AccountStyles.AcctLoading} role={error is not null ? "alert" : null}>
-          {error ?? "Loading your friend's passport…"}
-        </p>
-      </main>
-    );
-  }
+Node FriendProfile(Guid friendId) {
+  var friend = UseTask(FriendData.Profile, friendId);
+  UseEffect(() => { Document.Title = $"{friend.Name}'s passport · Geo.Games"; }, [friend.Name]);
 
   return (
     <main id="main" className={AccountStyles.Acct}>

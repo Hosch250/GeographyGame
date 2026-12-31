@@ -1,0 +1,60 @@
+public class FriendsSectionTests {
+  private static readonly Friend Ash = TestPlayers.Friend("Ash"), Bea = TestPlayers.Friend("Bea"), Cy = TestPlayers.Friend("Cy");
+
+  private static TestScreen Screen() => TestPlayers.Screen().Stub(FriendData.List, new FriendsView([Ash], [Bea], [Cy], "code1"));
+
+  private static Node Section => <SeenBy me={TestPlayers.Rowan}><FriendsSection/></SeenBy>;
+
+  [Fact]
+  public async Task AcceptedRequestShowsBeforeItIsSaved() {
+    var saved = new TaskCompletionSource();
+    var screen = Screen().StubSave(FriendData.List, () => saved.Task);
+    screen.Render(Section);
+
+    (await screen.FindByRole("button", "Accept")).Click();
+
+    Assert.NotNull(screen.QueryByRole("heading", "Friends · 2"));
+    Assert.Null(screen.QueryByText("Asked to be your friend"));
+    Assert.Equal("", screen.GetByRole("status").Text);
+
+    screen.Act(() => saved.SetResult());
+    await screen.FindByText("You and Bea are friends now.");
+    Assert.NotNull(screen.QueryByRole("heading", "Friends · 2"));
+    Assert.Empty(screen.Warnings);
+  }
+
+  [Fact]
+  public async Task FriendComesBackWhenRemovingFails() {
+    var saved = new TaskCompletionSource();
+    var screen = Screen().StubSave(FriendData.List, () => saved.Task);
+    screen.Render(Section);
+
+    (await screen.FindByRole("button", "Remove")).Click();
+    screen.GetByRole("button", "Remove Ash").Click();
+    Assert.NotNull(screen.QueryByRole("heading", "Friends · 0"));
+
+    screen.Act(() => saved.SetException(new ApiError(500, "The database is having a nap.")));
+    await screen.FindByText("The database is having a nap.");
+    Assert.NotNull(screen.QueryByRole("link", "Ash"));
+  }
+
+  [Fact]
+  public async Task TakesBackARequest() {
+    var screen = Screen().StubSave(FriendData.List);
+    screen.Render(Section);
+
+    (await screen.FindByRole("button", "Take back")).Click();
+
+    await screen.FindByText("Took back your request to Cy.");
+    Assert.Null(screen.QueryByText("Waiting for an answer"));
+  }
+
+  [Fact]
+  public async Task SaysWhyTheFriendsDoNotLoad() {
+    var screen = TestPlayers.Screen().Stub(FriendData.List, () => throw new ApiError(500, "The database is having a nap."));
+    screen.Render(Section);
+
+    Assert.Equal("The database is having a nap.", (await screen.FindByRole("alert")).Text);
+    Assert.NotNull(screen.QueryByRole("heading", "Friends"));
+  }
+}

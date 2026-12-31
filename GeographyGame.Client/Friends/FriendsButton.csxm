@@ -1,0 +1,6 @@
+/// <summary>A button of the friends pages. `tone` is a class for how it stands out: gold for the main one, danger for removing.</summary>
+Node FriendsButton(string? tone = null, [Rest] Html.ButtonProps? button = null, Children children) => (
+  <button type="button" className={new[] { AccountDialogStyles.Abtn, FriendsStyles.Abtn, tone }.Classes()} {...button}>
+    {children}
+  </button>
+);

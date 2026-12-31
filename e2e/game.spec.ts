@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 import type { Destination, PlayerHand, Tile } from "./api/types";
-import { utc, type FakeApi, type FakeGame, type FakeUser } from "./fakeApi";
+import { tinyUuid, utc, type FakeApi, type FakeGame, type FakeUser } from "./fakeApi";
 import { css, expect, test } from "./fixtures";
 import { TOUR_TREE } from "./tourTree";
 
@@ -473,10 +473,18 @@ test.describe("visa granted", () => {
 });
 
 test("a game that doesn't exist says so", async ({ page }) => {
-  await page.goto("/no-such-game");
+  await page.goto(`/${tinyUuid()}`);
 
   await expect(page.getByRole("heading", { name: "Game not found" })).toBeVisible();
   await expect(page.getByText("Check the link, or start a new game from the lobby.")).toBeVisible();
+});
+
+test("an address that isn't a page says so", async ({ page }) => {
+  await page.goto("/no-such-page");
+
+  await expect(page.getByRole("heading", { level: 1, name: "Page not found" })).toBeVisible();
+  await page.getByRole("link", { name: "start a new game from the lobby" }).click();
+  await expect(page).toHaveURL("/");
 });
 
 test("dragging the map leaves its place names as they are, and zooming places them again", async ({ page, fake, playAs }) => {

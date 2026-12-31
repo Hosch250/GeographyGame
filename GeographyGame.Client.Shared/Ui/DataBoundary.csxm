@@ -1,0 +1,16 @@
+/// <summary>
+/// Around components that load data: `loading` shows until it's there, and `failed` if it can't be loaded. Give it a key
+/// if an error mustn't outlast what it was about, such as another friend's page.
+/// </summary>
+public Node DataBoundary(Node? loading, Func<Exception, Node?> failed, Children children) => (
+  <ErrorBoundary onError={DataBoundaryParts.Log} fallback={(error, _) => failed(error)}>
+    <Suspense fallback={loading}>{children}</Suspense>
+  </ErrorBoundary>
+);
+
+internal static class DataBoundaryParts {
+  /// <summary>An answer of the API, such as "Deck not found", is for the player. Anything else is for whoever looks into it.</summary>
+  public static void Log(Exception error) {
+    if (error is not ApiError) Console.Error.WriteLine(error);
+  }
+}

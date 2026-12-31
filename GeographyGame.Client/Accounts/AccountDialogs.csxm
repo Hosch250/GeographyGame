@@ -1,5 +1,5 @@
 /// <summary>The account page's dialogs, one open at a time.</summary>
-Node AccountDialogs(AccountDialogKind? open, string name, string? username, Action<string> onSaveName, Action<string> onLeave, Action<AuthMode, string> onAuthDone, Action onClose) {
+Node AccountDialogs(AccountDialogKind? open, string name, string? username, Action<string> onSaveName, Func<string, Task> onLeave, Action<AuthMode, string> onAuthDone, Action onClose) {
   AuthMode? auth = open switch {
     AccountDialogKind.Login => AuthMode.Login,
     AccountDialogKind.Register => AuthMode.Register,
@@ -20,7 +20,7 @@ Node AccountDialogs(AccountDialogKind? open, string name, string? username, Acti
         }
         confirm="Forget me"
         danger
-        onConfirm={async () => onLeave("This browser is a new player now")}
+        onConfirm={() => onLeave("This browser is a new player now")}
         onClose={onClose}
       />
       <AccountDialog
@@ -28,7 +28,7 @@ Node AccountDialogs(AccountDialogKind? open, string name, string? username, Acti
         title={$"Log out of {(username ?? "your account")}?"}
         text="This browser plays as a new guest until you log in again. Your account keeps everything."
         confirm="Log out"
-        onConfirm={async () => onLeave("Logged out")}
+        onConfirm={() => onLeave("Logged out")}
         onClose={onClose}
       />
       <AuthDialog

@@ -18,6 +18,9 @@ import { TOUR_TREE } from "./tourTree";
  */
 export const SESSION_COOKIE = "session";
 
+/** A new id as the server writes them: a Guid in 22 characters. The client refuses other text in an address. */
+export const tinyUuid = () => Buffer.from(crypto.getRandomValues(new Uint8Array(16))).toString("base64url");
+
 export type FakeUser = {
   userId: string;
   name: string;
@@ -114,7 +117,7 @@ export class FakeApi {
   /** A guest this test plays as, or another player. */
   guest(name = "", extra: Partial<FakeUser> = {}): FakeUser {
     const user: FakeUser = {
-      userId: crypto.randomUUID(),
+      userId: tinyUuid(),
       name,
       color: COLORS[0],
       since: utc(new Date()),
@@ -146,7 +149,7 @@ export class FakeApi {
   /** A game waiting for players, hosted by the first of `seats`. */
   waitingGame(tileSet: number, seats: Seat[], extra: Partial<FakeGame> = {}): FakeGame {
     return this.addGame({
-      id: crypto.randomUUID().replaceAll("-", "").slice(0, 22),
+      id: tinyUuid(),
       tileSet,
       gameState: 0,
       seats,

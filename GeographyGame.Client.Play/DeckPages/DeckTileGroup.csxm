@@ -1,0 +1,36 @@
+/// <summary>A group of the deck's tiles, such as a region. The tiles show how they stand to the picked one.</summary>
+Node DeckTileGroup(TileGroup group, Tile? pick, int width, Action<string?> onSelect) => (
+  <section className={DeckExplorerStyles.DxGroup} aria-label={group.Name}>
+    <h2>
+      <i style={new() { background = group.Color }} aria-hidden="true" />
+      {group.Name} <small>{group.Tiles.Count}</small>
+    </h2>
+    <ul className={DeckExplorerStyles.DxGrid}>
+      {group.Tiles.Select(tile => (
+        <li key={tile.Iso} id={$"dx-{tile.Iso}"} className={DeckExplorerStyles.DxTile}>
+          <TileView
+            tile={tile}
+            width={width}
+            states={DeckTileGroupParts.StatesOf(tile, pick)}
+            onClick={() => onSelect(tile.Iso == pick?.Iso ? null : tile.Iso)}
+          />
+          {tile.CountInDeck > 1 ? (
+            <span className={DeckExplorerStyles.DxCopies} title={$"{tile.CountInDeck} copies in the deck"}>
+              ×{tile.CountInDeck}
+            </span>
+          ) : null}
+        </li>
+      ))}
+    </ul>
+  </section>
+);
+
+internal static class DeckTileGroupParts {
+  /// <summary>The picked tile stands out, and so does what it links to; the rest steps back.</summary>
+  public static IReadOnlyList<TileState?> StatesOf(Tile tile, Tile? pick) {
+    if (pick is null) return [];
+    var picked = tile.Iso == pick.Iso;
+    var linked = pick.BordersISOs.Contains(tile.Iso);
+    return [picked ? TileState.Can : null, linked ? TileState.Borders : null, !picked && !linked ? TileState.Misfit : null];
+  }
+}

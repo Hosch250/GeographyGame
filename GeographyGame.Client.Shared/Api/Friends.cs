@@ -42,7 +42,7 @@ public static class FriendsApi {
   /// <summary>Removes a friend, declines their request, or takes back one sent.</summary>
   public static Task<FriendResult> Remove(string id) => Http.Request<FriendResult>(HttpMethod.Delete, $"api/friends/{Uri.EscapeDataString(id)}");
 
-  public static Task<Account> Profile(string id) => Http.Request<Account>(HttpMethod.Get, $"api/friends/{Uri.EscapeDataString(id)}/profile");
+  public static Task<Account> Profile(Guid id) => Http.Request<Account>(HttpMethod.Get, $"api/friends/{id.ToTinyUuid()}/profile");
 
   public static Task<GameFriends> InGame(string gameId) => Http.Request<GameFriends>(HttpMethod.Get, $"api/games/{Uri.EscapeDataString(gameId)}/friends");
 

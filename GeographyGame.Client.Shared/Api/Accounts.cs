@@ -26,6 +26,11 @@ public sealed record Account(
 
 public sealed record ProfileSaved(string Name, string Color);
 
+/// <summary>The player's account, shared by the components that show it.</summary>
+public static class AccountData {
+  public static readonly Query<Account> Current = new(AccountApi.Get);
+}
+
 /// <summary>The signed-in player's account calls; the session cookie says who that is.</summary>
 public static class AccountApi {
   /// <summary>The colours the server accepts, as in AccountEndpoints.Colors; the first is the default.</summary>
